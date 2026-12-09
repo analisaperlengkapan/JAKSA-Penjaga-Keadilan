@@ -673,8 +673,10 @@ window.GAME_DATA = {
     { id: 'record_700', name: 'Rekor 700', icon: 'chart', desc: 'Capai total skor minimal 700 dari 800.' },
     { id: 'daily_first', name: 'Disiplin Harian', icon: 'calendar', desc: 'Selesaikan Tantangan Harian pertamamu.' },
     { id: 'daily_streak3', name: 'Tiga Hari Berturut', icon: 'flame', desc: 'Selesaikan Tantangan Harian tiga hari berturut-turut.' },
-    { id: 'ops_first', name: 'Operasi Bersih', icon: 'shield', desc: 'Selesaikan Operasi Khusus tiga fase.' },
-    { id: 'ops_perfect', name: 'Tanpa Noda', icon: 'crown', desc: 'Raih 300/300 pada Operasi Khusus.' },
+    { id: 'ops_first', name: 'Operasi Bersih', icon: 'shield', desc: 'Selesaikan Operasi Khusus I tiga fase.' },
+    { id: 'ops_perfect', name: 'Tanpa Noda', icon: 'crown', desc: 'Raih 300/300 pada Operasi Khusus I.' },
+    { id: 'ops2_first', name: 'Pelacak Aset', icon: 'search', desc: 'Selesaikan Operasi Khusus II tiga fase.' },
+    { id: 'ops2_perfect', name: 'Jejak Sempurna', icon: 'crown', desc: 'Raih 300/300 pada Operasi Khusus II.' },
     { id: 'glossary_reader', name: 'Pembelajar', icon: 'book', desc: 'Buka Glosarium Adhyaksa.' }
   ],
 
@@ -746,6 +748,74 @@ window.GAME_DATA = {
     ]
   },
 
+  special2: {
+    title: 'Jejak Uang',
+    caseNo: 'OPS-02/NK/2026',
+    brief: 'Pencucian Uang Hasil Korupsi Bantuan Sosial',
+    facts: 'Aliran dana Rp 4,8 miliar dari kasus bantuan sosial diduga dicuci melalui perusahaan cangkang, pembelian properti, dan transaksi tunai. Kamu memimpin pelacakan aset dan penyiapan penuntutan TPPU.',
+    tag: 'Kasus Khusus · TPPU',
+    actions: [
+      { t: 'Menelusuri aliran dana melalui rekening dan perusahaan cangkang', valid: true, why: 'Pelacakan transaksi menunjukkan hubungan antara dana korupsi, rekening, dan pihak penerima manfaat.' },
+      { t: 'Meminta data transaksi ke PPATK melalui mekanisme resmi', valid: true, why: 'Permintaan melalui jalur resmi menjaga legalitas dan kerahasiaan data keuangan.' },
+      { t: 'Menyusun kronologi transaksi dan profil aset', valid: true, why: 'Kronologi dan profil aset memudahkan penyidik membuktikan pola pencucian uang.' },
+      { t: 'Berkoordinasi dengan penyidik dan pengelola aset', valid: true, why: 'Koordinasi lintas instansi diperlukan untuk pelacakan, pemblokiran, dan penyitaan aset.' },
+      { t: 'Membekukan rekening tanpa dasar kewenangan', valid: false, why: 'Pemblokiran harus melalui mekanisme dan kewenangan yang sah, bukan tindakan sepihak.' },
+      { t: 'Menyebarkan identitas tersangka ke media sosial', valid: false, why: 'Menyebarkan identitas tersangka melanggar praduga tak bersalah dan merusak proses hukum.' },
+      { t: 'Memakai data nasabah dari bocoran', valid: false, why: 'Data nasabah yang diperoleh secara tidak sah tidak dapat dijadikan dasar tindakan dan melanggar privasi.' },
+      { t: 'Menyita properti tanpa penetapan', valid: false, why: 'Penyitaan aset memerlukan dasar dan prosedur yang sah agar dapat dipertanggungjawabkan.' }
+    ],
+    evidence: [
+      { t: 'Laporan transaksi keuangan mencurigakan dari PPATK', valid: true, why: 'LTKM merupakan informasi resmi yang menjadi pintu masuk analisis TPPU.' },
+      { t: 'Rekening koran dan mutasi perusahaan cangkang', valid: true, why: 'Mutasi menunjukkan pergerakan dana dan keterkaitan dengan rekening lain.' },
+      { t: 'Akta pendirian dan dokumen kepemilikan properti', valid: true, why: 'Dokumen ini menghubungkan perusahaan, aset, dan pihak yang mengendalikannya.' },
+      { t: 'Keterangan saksi notaris dan staf keuangan', valid: true, why: 'Keterangan saksi menjelaskan peran pihak-pihak dalam transaksi dan pendirian perusahaan.' },
+      { t: 'Keterangan ahli pencucian uang', valid: true, why: 'Ahli membantu menjelaskan pola dan tahapan pencucian uang di persidangan.' },
+      { t: 'Berita acara penyitaan dan penetapan pengadilan', valid: true, why: 'Dokumen ini menjaga legalitas penyitaan dan kesinambungan rantai bukti.' },
+      { t: 'Daftar kekayaan dari bocoran data pribadi', valid: false, why: 'Bocoran data pribadi bukan alat bukti yang sah dan berpotensi melanggar hak.' },
+      { t: 'Rekaman percakapan tanpa izin', valid: false, why: 'Rekaman yang diperoleh tanpa dasar hukum dapat ditolak dan melanggar privasi.' },
+      { t: 'Kabar burung di media sosial', valid: false, why: 'Informasi media sosial belum terverifikasi dan bukan alat bukti yang sah.' },
+      { t: 'Dokumen hasil peretasan', valid: false, why: 'Dokumen yang diperoleh melalui peretasan tidak sah dan merusak integritas pembuktian.' }
+    ],
+    quiz: [
+      { q: 'Tujuan utama tindak pidana pencucian uang adalah...', opts: [
+        { t: 'Menyamarkan asal harta hasil tindak pidana', correct: true },
+        { t: 'Menghapus seluruh utang pelaku', correct: false },
+        { t: 'Mempercepat pengembalian pajak', correct: false },
+        { t: 'Mengalihkan perkara ke perdata', correct: false }
+      ], why: 'TPPU menyamarkan asal-usul harta agar tampak sah dan sulit dilacak sebagai hasil kejahatan.' },
+      { q: 'Tahapan umum pencucian uang adalah...', opts: [
+        { t: 'Penempatan, pelapisan, integrasi', correct: true },
+        { t: 'Penyelidikan, penyidikan, penuntutan', correct: false },
+        { t: 'Pemeriksaan, penyitaan, lelang', correct: false },
+        { t: 'Dakwaan, tuntutan, putusan', correct: false }
+      ], why: 'Dana ditempatkan, dilapisi melalui transaksi berlapis, lalu diintegrasikan ke dalam aset yang tampak sah.' },
+      { q: 'Lembaga yang menerima dan menganalisis laporan transaksi keuangan mencurigakan adalah...', opts: [
+        { t: 'PPATK', correct: true },
+        { t: 'BPK', correct: false },
+        { t: 'OJK', correct: false },
+        { t: 'KPK', correct: false }
+      ], why: 'PPATK menerima, menganalisis, dan meneruskan hasil analisis transaksi keuangan mencurigakan kepada penegak hukum.' },
+      { q: 'Alat bukti yang sah untuk membuktikan TPPU antara lain...', opts: [
+        { t: 'Dokumen transaksi, keterangan ahli, dan bukti elektronik yang sah', correct: true },
+        { t: 'Kabar media sosial yang viral', correct: false },
+        { t: 'Bocoran data pribadi', correct: false },
+        { t: 'Asumsi penyidik tanpa dokumen', correct: false }
+      ], why: 'Pembuktian TPPU memerlukan dokumen transaksi, keterangan ahli, dan bukti elektronik yang diperoleh secara sah.' },
+      { q: 'Pemulihan aset dalam perkara TPPU dilakukan melalui...', opts: [
+        { t: 'Pelacakan, pemblokiran, penyitaan, dan pengembalian aset', correct: true },
+        { t: 'Penghapusan rekening tanpa prosedur', correct: false },
+        { t: 'Pembebasan pelaku tanpa syarat', correct: false },
+        { t: 'Pengalihan aset ke media massa', correct: false }
+      ], why: 'Pemulihan aset membutuhkan rangkaian tindakan hukum untuk menemukan, mengamankan, dan mengembalikan aset.' },
+      { q: 'Undang-undang yang menjadi dasar utama pemberantasan TPPU adalah...', opts: [
+        { t: 'UU No. 8 Tahun 2010', correct: true },
+        { t: 'UU No. 16 Tahun 2004', correct: false },
+        { t: 'UU No. 11 Tahun 2021', correct: false },
+        { t: 'KUHP', correct: false }
+      ], why: 'UU No. 8 Tahun 2010 mengatur pencegahan dan pemberantasan tindak pidana pencucian uang.' }
+    ]
+  },
+
   glossary: [
     { term: 'Adhyaksa', tag: 'Umum', def: 'Sebutan bagi jaksa; dalam tradisi Kejaksaan bermakna penegak kebenaran dan keadilan.' },
     { term: 'Jaksa', tag: 'Umum', def: 'Pejabat fungsional yang diberi wewenang oleh undang-undang untuk bertindak sebagai penuntut umum serta melaksanakan putusan pengadilan.' },
@@ -775,6 +845,9 @@ window.GAME_DATA = {
     { term: 'Gratifikasi', tag: 'Pidsus', def: 'Pemberian dalam arti luas kepada pejabat yang berhubungan dengan jabatan dan bertentangan dengan kewajibannya.' },
     { term: 'Tipikor', tag: 'Pidsus', def: 'Tindak Pidana Korupsi, yaitu perbuatan melawan hukum yang merugikan keuangan negara atau perekonomian negara.' },
     { term: 'TPPU', tag: 'Pidsus', def: 'Tindak Pidana Pencucian Uang, yaitu menyamarkan asal harta hasil tindak pidana.' },
+    { term: 'LTKM', tag: 'Pidsus', def: 'Laporan Transaksi Keuangan Mencurigakan yang disampaikan kepada PPATK untuk dianalisis.' },
+    { term: 'Perusahaan Cangkang', tag: 'Pidsus', def: 'Perusahaan yang didirikan tanpa kegiatan usaha nyata dan digunakan untuk menyamarkan aliran dana atau kepemilikan aset.' },
+    { term: 'Pemulihan Aset', tag: 'Eksekusi', def: 'Rangkaian tindakan untuk melacak, mengamankan, dan mengembalikan aset hasil tindak pidana kepada negara atau korban.' },
     { term: 'Pidsus', tag: 'Bidang', def: 'Bidang Tindak Pidana Khusus, menangani antara lain korupsi, suap, gratifikasi, dan TPPU.' },
     { term: 'Pidum', tag: 'Bidang', def: 'Bidang Tindak Pidana Umum, menangani perkara pidana umum dan narkotika.' },
     { term: 'Datun', tag: 'Bidang', def: 'Bidang Perdata dan Tata Usaha Negara yang mewakili negara di luar perkara pidana.' },
@@ -804,7 +877,7 @@ window.GAME_DATA = {
       { h: '6. Audit Berkas', p: 'Tandai pelanggaran prosedur dalam dua berkas perkara.' },
       { h: '7. Manajemen Krisis', p: 'Ambil keputusan tepat dalam empat situasi krisis.' },
       { h: '8. Sidang Paripurna', p: 'Hadapi lima belas soal campuran dengan waktu terbatas.' },
-      { h: '9. Operasi Khusus', p: 'Setelah delapan tahap selesai, tangani kasus korupsi tiga fase: penyelidikan, penyidikan, dan penuntutan.' }
+      { h: '9. Operasi Khusus I & II', p: 'Setelah delapan tahap selesai, tangani kasus korupsi lalu TPPU. Masing-masing tiga fase: penyelidikan, penyidikan, dan penuntutan.' }
     ],
     duties: [
       { h: 'Penuntutan', p: 'Melakukan penuntutan perkara pidana di pengadilan sebagai Jaksa Penuntut Umum.' },

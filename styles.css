@@ -1414,6 +1414,8 @@ svg { display: block; }
 }
 .special-card.is-locked { opacity: 0.72; }
 .special-card.is-done { border-color: rgba(87, 196, 140, 0.32); }
+.special-card.case-two::after { content: "TPPU"; }
+.special-card.case-two .special-seal { color: var(--green); border-color: rgba(87, 196, 140, 0.32); background: rgba(87, 196, 140, 0.07); }
 .special-main { display: flex; align-items: flex-start; gap: 16px; position: relative; z-index: 1; }
 .special-seal {
   width: 48px;
