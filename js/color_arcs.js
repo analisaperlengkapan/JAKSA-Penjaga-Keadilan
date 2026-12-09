@@ -367,6 +367,82 @@
         { id: 'lepas', title: 'Jejak yang Lepas', text: 'Berkas ekstradisi tersangkut. Buronan tetap di luar negeri, dan jaringan belajar bahwa hukum bisa dihentikan oleh jarak.' }
       ],
       disclaimer: 'Berkas Merah Muda: Buronan adalah cerita fiktif tentang ekstradisi. Tidak merujuk orang atau instansi nyata.'
+    },
+    {
+      id: 'tikus', title: 'Berkas Hijau: Tikus Kantor', color: 'Hijau Muda', bidang: 'Intelijen · Kontra-Intelijen',
+      kicker: 'Berkas Lanjutan XI · Kontra-Intelijen',
+      intro: 'Rencana penyerahan buronan bocor ke jaringan Nusa Karya. Hanya lima orang di ruangan yang tahu jam dan rute. Salah satunya membocorkan. Kamu harus mencari tikus di kantor sendiri tanpa membuat seluruh institusi saling curiga.',
+      locked: 'Berkas Tikus Kantor terbuka setelah Berkas Buronan selesai.',
+      axes: ['informasi', 'kepercayaan'],
+      axisLabels: ['Informasi', 'Kepercayaan'],
+      scenes: [
+        {
+          id: 'bocoran', label: 'Adegan 01', title: 'Bocoran', place: 'Ruang Operasi · Lantai Tertutup', time: 'Hari 452 · 07.30',
+          text: 'Rute penyerahan buronan berubah di menit terakhir. Di luar, sebuah mobil hitam sudah menunggu di jalur lama. Hanya lima orang tahu rute itu. Salah satunya mengirim pesan singkat ke nomor tak dikenal.',
+          question: 'Apa langkah pertamamu?',
+          options: [
+            { id: 'audit', label: 'Audit log akses, pesan, dan kamera ruangan.', result: 'Log menunjukkan satu pesan keluar. Bukti kuat, tetapi belum cukup untuk menuduh.', informasi: 2, kepercayaan: 1 },
+            { id: 'percaya', label: 'Panggil kelima orang dan minta mereka menjaga rahasia.', result: 'Tim tetap solid. Namun bocoran berikutnya bisa terjadi kapan saja.', informasi: 1, kepercayaan: 2 },
+            { id: 'sapu', label: 'Sapu ruangan dan ganti semua perangkat.', result: 'Perangkat baru dipasang. Namun jejak digital lama ikut hilang.', informasi: 1, kepercayaan: 1 }
+          ]
+        },
+        {
+          id: 'nama', label: 'Adegan 02', title: 'Tiga Nama', place: 'Ruang Intelijen · Meja Kaca', time: 'Hari 455 · 14.10',
+          text: 'Tiga nama muncul: staf protokol yang punya utang, analis muda yang sering lembur, dan sopir yang baru bekerja. Masing-masing punya alasan. Tidak ada yang mengaku.',
+          question: 'Bagaimana kamu mempersempit tersangka?',
+          options: [
+            { id: 'forensik', label: 'Cocokkan metadata pesan dan lokasi ponsel.', result: 'Metadata mengarah ke satu nama. Namun analisis butuh izin dan waktu.', informasi: 2, kepercayaan: 1 },
+            { id: 'wawancara', label: 'Wawancara empat mata dengan jaminan kerahasiaan.', result: 'Salah satu tersangka mulai terbuka. Namun ia meminta perlindungan untuk keluarganya.', informasi: 1, kepercayaan: 2 },
+            { id: 'isolasi', label: 'Isolasi ketiganya dari operasi sampai jelas.', result: 'Operasi aman. Namun tim kehilangan tenaga dan semangat.', informasi: 1, kepercayaan: 1 }
+          ]
+        },
+        {
+          id: 'umpan', label: 'Adegan 03', title: 'Umpan', place: 'Ruang Rapat · Peta Rute Palsu', time: 'Hari 458 · 21.00',
+          text: 'Kamu bisa memasang umpan: rute palsu dengan jam berbeda. Jika tikus menggigit, ia akan mengirim pesan. Tetapi umpan juga berisiko; jika gagal, buronan bisa benar-benar lolos.',
+          question: 'Apakah kamu memasang umpan?',
+          options: [
+            { id: 'rencana', label: 'Pasang umpan rute palsu dan awasi semua saluran.', result: 'Umpan berhasil. Satu pesan keluar ke nomor yang sama.', informasi: 2, kepercayaan: 1 },
+            { id: 'lindungi', label: 'Batalkan umpan dan lindungi operasi dengan tim kecil.', result: 'Operasi aman. Namun tikus tetap di dalam dan bisa menunggu.', informasi: 1, kepercayaan: 2 },
+            { id: 'tunda', label: 'Tunda operasi sampai tikus ditemukan.', result: 'Tidak ada risiko bocor. Namun buronan mendapat waktu dan opini publik memburuk.', informasi: 1, kepercayaan: 1 }
+          ]
+        },
+        {
+          id: 'keluarga', label: 'Adegan 04', title: 'Keluarga Pegawai', place: 'Rumah Dinas · Teras Belakang', time: 'Hari 461 · 18.20',
+          text: 'Istri salah satu tersangka menghubungimu. Ia mengatakan suaminya diancam oleh seseorang yang mengenal jam kerja kantor. Anak mereka baru masuk sekolah. Ia takut suaminya dijadikan kambing hitam.',
+          question: 'Bagaimana kamu menanggapinya?',
+          options: [
+            { id: 'lindungi', label: 'Lindungi keluarga dan tawarkan jalur saksi pelapor.', result: 'Keluarga bersedia membantu. Namun tikus utama belum tentu orang yang sama.', informasi: 1, kepercayaan: 2 },
+            { id: 'periksa', label: 'Periksa ancaman itu sebagai bagian dari penyelidikan.', result: 'Ancaman terbukti nyata. Kasus melebar ke pihak luar kantor.', informasi: 2, kepercayaan: 1 },
+            { id: 'jaga', label: 'Minta keluarga bersabar dan tetap tenang.', result: 'Tidak ada janji yang berlebihan. Namun keluarga merasa tidak dilindungi.', informasi: 1, kepercayaan: 1 }
+          ]
+        },
+        {
+          id: 'rapat', label: 'Adegan 05', title: 'Rapat Tertutup', place: 'Ruang Rapat · Pintu Terkunci', time: 'Hari 464 · 08.00',
+          text: 'Lima orang duduk di ruangan yang sama. Bukti sudah cukup untuk satu nama, tetapi belum cukup untuk pidana. Kamu bisa membuka bukti, menawarkan pengakuan, atau menyerahkan ke pengawasan.',
+          question: 'Bagaimana kamu menutup rapat?',
+          options: [
+            { id: 'buka', label: 'Buka bukti dan minta penjelasan langsung.', result: 'Satu orang mengaku. Tim terkejut, tetapi proses berjalan transparan.', informasi: 2, kepercayaan: 1 },
+            { id: 'pengakuan', label: 'Tawarkan jalur pengakuan dan perlindungan.', result: 'Pengakuan datang dengan syarat. Jaringan di luar kantor ikut terungkap.', informasi: 1, kepercayaan: 2 },
+            { id: 'serah', label: 'Serahkan seluruh berkas ke pengawasan.', result: 'Tidak ada konfrontasi. Namun tikus tetap bekerja sampai pengawasan bergerak.', informasi: 1, kepercayaan: 1 }
+          ]
+        },
+        {
+          id: 'hijau', label: 'Adegan 06', title: 'Berkas Hijau', place: 'Ruang Intelijen · Meja Akhir', time: 'Hari 470 · 09.00',
+          text: 'Berkas Tikus Kantor selesai. Kamu bisa menutupnya dengan reformasi prosedur, membuka seluruh temuan ke publik, atau menyimpannya sebagai berkas rahasia. Setiap pilihan punya harga.',
+          question: 'Apa rekomendasi terakhirmu?',
+          options: [
+            { id: 'bersih', label: 'Tutup dengan sanksi, pemulihan tim, dan prosedur baru.', result: 'Tikus ditindak dan tim dipulihkan. Institusi belajar tanpa kehilangan kepercayaan.', informasi: 2, kepercayaan: 1 },
+            { id: 'paranoia', label: 'Perketat pengawasan pada semua orang.', result: 'Bocoran berhenti. Namun setiap pegawai merasa diawasi dan saling mencurigai.', informasi: 1, kepercayaan: 2 },
+            { id: 'bocor', label: 'Simpan berkas rahasia dan lanjutkan operasi.', result: 'Operasi berjalan. Namun tikus yang belum tertangkap bisa membocorkan lagi.', informasi: 1, kepercayaan: 1 }
+          ]
+        }
+      ],
+      endings: [
+        { id: 'bersih', title: 'Tikus Tertangkap', text: 'Informasi dan kepercayaan berjalan bersama. Tikus ditindak, tim dipulihkan, dan prosedur baru mencegah bocoran berikutnya.' },
+        { id: 'paranoia', title: 'Kantor Tanpa Percaya', text: 'Bocoran berhenti, tetapi kantor berubah menjadi ruang saling curiga. Setiap rapat terasa seperti interogasi.' },
+        { id: 'bocor', title: 'Operasi Bocor', text: 'Berkas disimpan rapat, tetapi tikus masih di dalam. Operasi berikutnya sudah diketahui sebelum dimulai.' }
+      ],
+      disclaimer: 'Berkas Hijau: Tikus Kantor adalah cerita fiktif tentang kontra-intelijen. Tidak merujuk orang atau instansi nyata.'
     }
   ];
 

@@ -23,7 +23,7 @@ window.GAME_DATA = {
   story: {
     title: 'Jejak Keadilan',
     subtitle: 'Berkas Nusa Karya',
-    tagline: 'Satu laporan dari desa, delapan posisi playable, sembilan jenjang fungsional, tiga jalur investigasi, tiga strategi akhir, Berkas Bayangan, Berkas Hitam, Berkas Merah, Berkas Kuning, Berkas Biru, Berkas Hijau, Berkas Kuning Tua, Berkas Merah Tua, Berkas Putih, Berkas Buronan, dan pilihan-pilihan yang menentukan akhir cerita.',
+    tagline: 'Satu laporan dari desa, delapan posisi playable, sembilan jenjang fungsional, tiga jalur investigasi, tiga strategi akhir, Berkas Bayangan, Berkas Hitam, Berkas Merah, Berkas Kuning, Berkas Biru, Berkas Hijau, Berkas Kuning Tua, Berkas Merah Tua, Berkas Putih, Berkas Buronan, Berkas Tikus Kantor, dan pilihan-pilihan yang menentukan akhir cerita.',
     disclaimer: 'Cerita fiktif untuk edukasi. Nama, tempat, dan peristiwa tidak merujuk orang atau instansi nyata.',
     prologue: {
       label: 'Prolog · Senin, 05.40',
@@ -1410,6 +1410,10 @@ window.GAME_DATA = {
     { id: 'buronan_pulang', name: 'Buronan Pulang', icon: 'scale', desc: 'Seimbangkan diplomasi dan keadilan di Berkas Buronan.' },
     { id: 'buronan_lambat', name: 'Keadilan Terlambat', icon: 'clock', desc: 'Akhiri Berkas Buronan dengan proses yang panjang.' },
     { id: 'buronan_lepas', name: 'Jejak yang Lepas', icon: 'alert', desc: 'Akhiri Berkas Buronan dengan buronan tetap di luar negeri.' },
+    { id: 'tikus_done', name: 'Berkas Tikus Kantor', icon: 'folder', desc: 'Selesaikan enam adegan Berkas Hijau: Tikus Kantor.' },
+    { id: 'tikus_bersih', name: 'Tikus Tertangkap', icon: 'shield', desc: 'Seimbangkan informasi dan kepercayaan di Berkas Tikus Kantor.' },
+    { id: 'tikus_paranoia', name: 'Kantor Tanpa Percaya', icon: 'eye', desc: 'Akhiri Berkas Tikus Kantor dengan saling curiga.' },
+    { id: 'tikus_bocor', name: 'Operasi Bocor', icon: 'alert', desc: 'Akhiri Berkas Tikus Kantor dengan tikus masih di dalam.' },
     { id: 'glossary_reader', name: 'Pembelajar', icon: 'book', desc: 'Buka Glosarium Adhyaksa.' }
   ],
 
@@ -1651,7 +1655,8 @@ window.GAME_DATA = {
       { h: '21. Berkas Kuning', p: 'Setelah Berkas Merah selesai, buka Berkas Kuning. Tiga adegan awal, pilihan Litigasi/Negosiasi/Mediasi, dua adegan jalur, dan satu adegan akhir dengan empat ending.' },
       { h: '22. Kode Warna Berkas', p: 'Putih untuk pimpinan; Kuning Tua untuk Pembinaan/Pemulihan Aset; Hijau Muda untuk Intelijen; Merah Tua untuk Pidum; Merah Muda untuk Pidsus; Kuning Muda untuk Datun; Biru Muda untuk Pengawasan.' },
       { h: '23. Berkas Merah Tua dan Putih', p: 'Berkas Merah Tua menutup pidana umum; Berkas Putih adalah berkas kebijakan pimpinan setelah semua berkas bidang selesai.' },
-      { h: '24. Berkas Buronan', p: 'Berkas Merah Muda: Buronan adalah arc ekstradisi enam adegan. Nilai Diplomasi dan Keadilan menentukan apakah bankir Nusa Karya pulang, terlambat, atau lepas.' }
+      { h: '24. Berkas Buronan', p: 'Berkas Merah Muda: Buronan adalah arc ekstradisi enam adegan. Nilai Diplomasi dan Keadilan menentukan apakah bankir Nusa Karya pulang, terlambat, atau lepas.' },
+      { h: '25. Berkas Tikus Kantor', p: 'Berkas Hijau: Tikus Kantor adalah arc kontra-intelijen enam adegan. Nilai Informasi dan Kepercayaan menentukan apakah tikus tertangkap, kantor jadi paranoid, atau operasi bocor.' }
     ],
     duties: [
       { h: 'Penuntutan', p: 'Melakukan penuntutan perkara pidana di pengadilan sebagai Jaksa Penuntut Umum.' },
