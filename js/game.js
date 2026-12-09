@@ -118,7 +118,10 @@
       review: {},
       bandingRuns: 0,
       bandingDone: 0,
-      bandingClears: 0
+      bandingClears: 0,
+      practiceRuns: 0,
+      practiceDone: 0,
+      practiceBest: 0
     };
     try {
       var raw = localStorage.getItem(STORE_KEY);
@@ -150,6 +153,9 @@
         var bandingRuns = typeof s.bandingRuns === 'number' && isFinite(s.bandingRuns) && s.bandingRuns >= 0 ? Math.floor(s.bandingRuns) : 0;
         var bandingDone = typeof s.bandingDone === 'number' && isFinite(s.bandingDone) && s.bandingDone >= 0 ? Math.floor(s.bandingDone) : 0;
         var bandingClears = typeof s.bandingClears === 'number' && isFinite(s.bandingClears) && s.bandingClears >= 0 ? Math.floor(s.bandingClears) : 0;
+        var practiceRuns = typeof s.practiceRuns === 'number' && isFinite(s.practiceRuns) && s.practiceRuns >= 0 ? Math.floor(s.practiceRuns) : 0;
+        var practiceDone = typeof s.practiceDone === 'number' && isFinite(s.practiceDone) && s.practiceDone >= 0 ? Math.floor(s.practiceDone) : 0;
+        var practiceBest = typeof s.practiceBest === 'number' && isFinite(s.practiceBest) ? clamp(Math.floor(s.practiceBest), 0, 100) : 0;
         return {
           scores: scores,
           sound: s.sound !== false,
@@ -168,7 +174,10 @@
           review: review,
           bandingRuns: bandingRuns,
           bandingDone: bandingDone,
-          bandingClears: bandingClears
+          bandingClears: bandingClears,
+          practiceRuns: practiceRuns,
+          practiceDone: practiceDone,
+          practiceBest: practiceBest
         };
       }
     } catch (e) { /* penyimpanan tidak tersedia */ }
@@ -241,6 +250,8 @@
       case 'agung_3500': return state.gauntletBest >= 3500;
       case 'banding_first': return state.bandingDone >= 1;
       case 'banding_clear': return state.bandingClears >= 1 || reviewCleared();
+      case 'practice_first': return state.practiceDone >= 1;
+      case 'practice_perfect': return state.practiceBest >= 100;
       case 'glossary_reader': return !!state.stats.glossaryOpened;
       default: return false;
     }
@@ -388,6 +399,67 @@
   function reviewCleared() {
     var summary = reviewSummary();
     return summary.wrong > 0 && summary.weak === 0;
+  }
+
+  function areaQuestions(areaId) {
+    return reviewCatalog().filter(function (item) { return item.area === areaId; });
+  }
+
+  function areaStats(areaId) {
+    var questions = areaQuestions(areaId);
+    var attempted = 0, weak = 0, wrong = 0, right = 0;
+    questions.forEach(function (item) {
+      var r = state.review[item.q];
+      if (!r) return;
+      attempted++;
+      wrong += r.wrong;
+      right += r.right;
+      if (r.wrong > 0 && !r.lastCorrect) weak++;
+    });
+    var total = questions.length;
+    var accuracy = wrong + right ? Math.round(right / (wrong + right) * 100) : 0;
+    var coverage = total ? Math.round(attempted / total * 100) : 0;
+    var level = 'Belum Teruji', levelClass = 'is-empty';
+    if (attempted) {
+      if (weak === 0 && coverage >= 80) { level = 'Mahir'; levelClass = 'is-strong'; }
+      else if (weak === 0 && accuracy >= 70 && coverage >= 40) { level = 'Baik'; levelClass = 'is-good'; }
+      else if (weak === 0 || accuracy >= 70) { level = 'Cukup'; levelClass = 'is-good'; }
+      else { level = 'Perlu Latihan'; levelClass = 'is-warn'; }
+    }
+    return {
+      attempted: attempted,
+      total: total,
+      weak: weak,
+      wrong: wrong,
+      right: right,
+      accuracy: accuracy,
+      coverage: coverage,
+      level: level,
+      levelClass: levelClass,
+      bar: attempted ? Math.round(accuracy * 0.75 + coverage * 0.25) : 0
+    };
+  }
+
+  function competencyHtml() {
+    var touched = 0;
+    var cards = D.areas.map(function (area) {
+      var s = areaStats(area.id);
+      if (s.attempted) touched++;
+      return '<article class="competency-card">' +
+        '<div class="competency-top">' +
+          '<span class="competency-icon">' + icon(area.icon) + '</span>' +
+          '<div class="competency-copy"><h4>' + area.name + '</h4><p>' + area.desc + '</p></div>' +
+          '<strong>' + (s.attempted ? s.accuracy + '%' : '—') + '</strong>' +
+        '</div>' +
+        '<div class="competency-bar"><span style="width:' + s.bar + '%"></span></div>' +
+        '<div class="competency-meta"><span>' + s.attempted + '/' + s.total + ' soal · ' + s.weak + ' belum tuntas</span>' +
+          '<em class="' + s.levelClass + '">' + s.level + '</em></div>' +
+        '<button class="btn btn-ghost btn-small" data-practice-area="' + area.id + '" type="button">Latih ' + Math.min(6, s.total) + ' Soal</button>' +
+      '</article>';
+    }).join('');
+    return '<h3>Peta Kompetensi <span class="count-chip">' + touched + '/' + D.areas.length + '</span></h3>' +
+      '<p class="competency-lede">Akurasi dihitung dari jawaban kuis yang tercatat. Pilih area lalu asah soal area itu lewat Latihan Terarah.</p>' +
+      '<div class="competency-grid">' + cards + '</div>';
   }
   function resultBadgesHtml(list) {
     if (!list || !list.length) return '';
@@ -2408,6 +2480,97 @@
     if (retry) retry.onclick = function () { Sound.click(); startBanding(); };
   }
 
+  function startAreaPractice(areaId) {
+    var area = D.areas.filter(function (a) { return a.id === areaId; })[0];
+    if (!area) { toast('Area latihan tidak ditemukan.', 'bad'); return; }
+    var pool = areaQuestions(area.id);
+    if (!pool.length) { toast('Belum ada soal untuk area ini.', 'bad'); return; }
+    state.practiceRuns = (state.practiceRuns || 0) + 1;
+    save();
+    if (modalEl && modalEl.open) closeModal();
+    cleanupStage();
+    showScreen('screen-stage');
+    Sound.unlock();
+    var chosen = shuffle(pool).slice(0, 6);
+    startQuizStage({
+      meta: {
+        role: 'Latihan Terarah',
+        id: 'LATIH',
+        kicker: 'Peta Kompetensi',
+        title: 'Latihan Terarah',
+        eyebrow: area.name + ' · Latihan Terarah',
+        progress: '<strong>' + chosen.length + ' soal</strong> · 20 detik'
+      },
+      questions: chosen,
+      seconds: 20,
+      prefix: 'latih',
+      area: area.id,
+      speaker: 'Pelatih Kompetensi',
+      leftAvatar: 'JPU',
+      leftLabel: 'Jaksa Penuntut Umum',
+      rightAvatar: 'PEL',
+      rightLabel: 'Pelatih',
+      stampOk: 'Tepat',
+      stampBad: 'Perbaiki',
+      lede: 'Latihan terarah untuk ' + area.name.toLowerCase() + '. Fokus pada pemahaman, bukan sekadar mengejar skor.',
+      resultMessage: 'Latihan Terarah memperkuat area yang paling perlu diasah.',
+      finishLabel: 'Selesaikan Latihan',
+      onComplete: function (result) { finishAreaPractice(area.id, result); }
+    });
+  }
+
+  function finishAreaPractice(areaId, result) {
+    cleanupStage();
+    state.practiceDone = (state.practiceDone || 0) + 1;
+    state.practiceBest = Math.max(state.practiceBest || 0, result.score);
+    save();
+    var fresh = awardBadges();
+    if (fresh.length) toast('Lencana baru: ' + fresh.map(function (b) { return b.name; }).join(', '), 'good');
+    var area = D.areas.filter(function (a) { return a.id === areaId; })[0] || { name: areaId };
+    var stats = areaStats(areaId);
+    var remainingText = stats.weak
+      ? stats.weak + ' soal area ini masih masuk Berkas Evaluasi. Tinjau pembahasannya sebelum mengulang.'
+      : stats.coverage < 100
+        ? 'Sesi ini bersih. ' + (stats.total - stats.attempted) + ' soal area ini belum tercatat; lanjutkan latihan untuk cakupan penuh.'
+        : 'Seluruh soal area ini bersih. Pertahankan pemahamanmu.';
+    var verdict = result.score === 100 ? 'Sempurna' : result.score >= 80 ? 'Latihan Kuat' : result.score >= 60 ? 'Cukup' : 'Perlu Ulang';
+    stageRoot.innerHTML =
+      '<div class="result-panel practice-result">' +
+        '<p class="result-kicker">Latihan Terarah · ' + area.name + '</p>' +
+        '<div class="score-ring" id="score-ring" style="--p:0">' +
+          '<div class="ring-inner"><strong id="ring-num">0</strong><span>dari 100</span></div>' +
+        '</div>' +
+        '<h2 class="result-title">' + verdict + '</h2>' +
+        '<p class="result-sub">' + remainingText + '</p>' +
+        '<div class="result-stats">' +
+          '<span class="stat-pill ' + (result.correct >= Math.ceil(result.total * 0.8) ? 'good' : result.correct < Math.ceil(result.total * 0.5) ? 'bad' : '') + '">Benar <strong>' + result.correct + '/' + result.total + '</strong></span>' +
+          '<span class="stat-pill">Salah <strong>' + (result.total - result.correct) + '</strong></span>' +
+          '<span class="stat-pill ' + (result.score >= 80 ? 'good' : result.score < 40 ? 'bad' : '') + '">Akurasi <strong>' + result.score + '%</strong></span>' +
+          '<span class="stat-pill">Cakupan <strong>' + stats.coverage + '%</strong></span>' +
+        '</div>' +
+        '<div class="practice-mastery">' +
+          '<div class="practice-mastery-head"><span>Penguasaan ' + area.name + '</span><strong class="' + stats.levelClass + '">' + stats.level + '</strong></div>' +
+          '<div class="competency-bar"><span style="width:' + stats.bar + '%"></span></div>' +
+          '<p>' + stats.attempted + '/' + stats.total + ' soal tercatat · ' + stats.weak + ' belum tuntas · akurasi ' + stats.accuracy + '%</p>' +
+        '</div>' +
+        resultBadgesHtml(fresh) +
+        '<div class="result-actions">' +
+          '<button class="btn btn-ghost btn-small" id="latih-map" type="button">Peta Karier</button>' +
+          '<button class="btn btn-ghost btn-small" id="latih-progress" type="button">Peta Kompetensi</button>' +
+          '<button class="btn btn-ghost btn-small" id="latih-review" type="button">Buka Berkas</button>' +
+          '<button class="btn btn-gold btn-small" id="latih-retry" type="button">Latih Lagi</button>' +
+        '</div>' +
+      '</div>';
+
+    animateScoreRing(result.score, 100);
+    if (result.score === 100) { confetti(); Sound.fanfare(); } else if (result.score >= 60) Sound.correct(); else Sound.stamp();
+
+    document.getElementById('latih-map').onclick = function () { Sound.click(); renderMap(); showScreen('screen-map'); };
+    document.getElementById('latih-progress').onclick = function () { Sound.click(); openProgress(); };
+    document.getElementById('latih-review').onclick = function () { Sound.click(); openReview(); };
+    document.getElementById('latih-retry').onclick = function () { Sound.click(); startAreaPractice(areaId); };
+  }
+
   function openReview() {
     var weak = weakReviewItems(), summary = reviewSummary();
     var rows = weak.length
@@ -2732,7 +2895,7 @@
   function confirmReset() {
     openModal(
       '<h2>Mulai dari awal?</h2>' +
-      '<p class="modal-lede">Seluruh skor delapan tahap, lencana, statistik, progres kedua Operasi Khusus, catatan Sidang Agung, dan Berkas Evaluasi akan dihapus. Kamu memulai karier sebagai Jaksa Fungsional dari tahap pertama. Rekor terbaik tetap tersimpan.</p>' +
+      '<p class="modal-lede">Seluruh skor delapan tahap, lencana, statistik, progres kedua Operasi Khusus, catatan Sidang Agung, Berkas Evaluasi, dan riwayat Latihan Terarah akan dihapus. Kamu memulai karier sebagai Jaksa Fungsional dari tahap pertama. Rekor terbaik tetap tersimpan.</p>' +
       '<div class="result-actions" style="justify-content:flex-start">' +
         '<button class="btn btn-ghost btn-small" id="reset-cancel" type="button">Batal</button>' +
         '<button class="btn btn-gold btn-small" id="reset-ok" type="button">Ya, mulai ulang</button>' +
@@ -2753,6 +2916,9 @@
       state.bandingRuns = 0;
       state.bandingDone = 0;
       state.bandingClears = 0;
+      state.practiceRuns = 0;
+      state.practiceDone = 0;
+      state.practiceBest = 0;
       save();
       closeModal();
       renderMap();
@@ -2810,7 +2976,9 @@
       ['Streak terbaik Agung', state.gauntletStreak ? state.gauntletStreak : '—'],
       ['Berkas terbuka', review.weak + ' soal'],
       ['Akurasi kuis', review.attempted ? review.accuracy + '%' : '—'],
-      ['Sesi Banding', state.bandingDone]
+      ['Sesi Banding', state.bandingDone],
+      ['Latihan terarah', state.practiceDone],
+      ['Rekor latihan', state.practiceBest ? state.practiceBest + '%' : '—']
     ].map(function (row) {
       return '<div class="progress-stat"><span>' + row[0] + '</span><strong>' + row[1] + '</strong></div>';
     }).join('');
@@ -2825,7 +2993,9 @@
     }).join('');
 
     return '<h2>Lencana &amp; Statistik</h2>' +
-      '<p class="modal-lede">Rekam jejak karier dan lencana yang kamu kumpulkan. Semua tersimpan otomatis di perangkat ini.</p>' +
+      '<p class="modal-lede">Rekam jejak karier, peta penguasaan per area, dan lencana yang kamu kumpulkan. Semua tersimpan otomatis di perangkat ini.</p>' +
+      competencyHtml() +
+      '<h3>Statistik Karier</h3>' +
       '<div class="progress-grid">' + stats + '</div>' +
       '<h3>Koleksi lencana <span class="count-chip">' + unlocked + '/' + D.badges.length + '</span></h3>' +
       '<div class="badge-grid">' + cards + '</div>' +
@@ -2836,6 +3006,12 @@
     openModal(progressHtml());
     var link = document.getElementById('progress-glossary');
     if (link) link.onclick = function () { Sound.click(); openGlossary(); };
+    $$('[data-practice-area]').forEach(function (btn) {
+      btn.onclick = function () {
+        Sound.click();
+        startAreaPractice(btn.dataset.practiceArea);
+      };
+    });
   }
 
   function glossaryHtml() {

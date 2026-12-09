@@ -1,6 +1,25 @@
 /* Data edukatif bertema tugas & fungsi Kejaksaan Republik Indonesia.
    Acuan: UU No. 16 Tahun 2004 jo. UU No. 11 Tahun 2021 tentang Kejaksaan RI. */
 window.GAME_DATA = {
+  areas: [
+    {
+      id: 'Tugas & Fungsi', name: 'Tugas & Fungsi', kicker: 'Dasar Kejaksaan', icon: 'scale',
+      desc: 'Penuntutan, eksekusi, penyidikan, dan kewenangan lain Kejaksaan.'
+    },
+    {
+      id: 'Ujian Karier', name: 'Ujian Karier', kicker: 'Sidang Paripurna', icon: 'gavel',
+      desc: 'Materi campuran seluruh jenjang karier dan tugas Adhyaksa.'
+    },
+    {
+      id: 'Operasi Khusus I', name: 'Operasi Khusus I', kicker: 'Korupsi', icon: 'shield',
+      desc: 'Penyelidikan, penyidikan, dan penuntutan kasus korupsi.'
+    },
+    {
+      id: 'Operasi Khusus II', name: 'Operasi Khusus II', kicker: 'TPPU', icon: 'coins',
+      desc: 'Pelacakan aset dan penuntutan tindak pidana pencucian uang.'
+    }
+  ],
+
   zones: [
     {
       id: 'pidsus', name: 'Pidsus', full: 'Tindak Pidana Khusus', icon: 'coins',
@@ -682,6 +701,8 @@ window.GAME_DATA = {
     { id: 'agung_3500', name: 'Rekor Agung', icon: 'chart', desc: 'Raih minimal 3500 poin di Sidang Agung.' },
     { id: 'banding_first', name: 'Meja Banding', icon: 'gavel', desc: 'Selesaikan satu sesi Sidang Banding.' },
     { id: 'banding_clear', name: 'Berkas Bersih', icon: 'check', desc: 'Tuntaskan semua soal yang pernah salah di Berkas Evaluasi.' },
+    { id: 'practice_first', name: 'Ruang Latihan', icon: 'medal', desc: 'Selesaikan satu sesi Latihan Terarah.' },
+    { id: 'practice_perfect', name: 'Latihan Sempurna', icon: 'star', desc: 'Raih nilai 100 pada Latihan Terarah.' },
     { id: 'glossary_reader', name: 'Pembelajar', icon: 'book', desc: 'Buka Glosarium Adhyaksa.' }
   ],
 
@@ -884,7 +905,8 @@ window.GAME_DATA = {
       { h: '8. Sidang Paripurna', p: 'Hadapi lima belas soal campuran dengan waktu terbatas.' },
       { h: '9. Operasi Khusus I & II', p: 'Setelah delapan tahap selesai, tangani kasus korupsi lalu TPPU. Masing-masing tiga fase: penyelidikan, penyidikan, dan penuntutan.' },
       { h: '10. Sidang Agung', p: 'Setelah kedua operasi selesai, hadapi dua puluh soal acak dengan tiga nyawa. Jawaban cepat dan beruntun menambah poin; kejar rekor 4000.' },
-      { h: '11. Berkas Evaluasi & Sidang Banding', p: 'Soal yang jawaban terakhirmu belum tepat masuk ke Berkas Evaluasi. Tinjau rekap dan pembahasan, lalu tuntaskan lewat Sidang Banding.' }
+      { h: '11. Berkas Evaluasi & Sidang Banding', p: 'Soal yang jawaban terakhirmu belum tepat masuk ke Berkas Evaluasi. Tinjau rekap dan pembahasan, lalu tuntaskan lewat Sidang Banding.' },
+      { h: '12. Peta Kompetensi & Latihan Terarah', p: 'Buka Lencana & Statistik untuk melihat penguasaan per area. Pilih area terlemah dan asah soalnya lewat Latihan Terarah.' }
     ],
     duties: [
       { h: 'Penuntutan', p: 'Melakukan penuntutan perkara pidana di pengadilan sebagai Jaksa Penuntut Umum.' },
