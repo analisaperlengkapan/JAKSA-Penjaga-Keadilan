@@ -20,6 +20,95 @@ window.GAME_DATA = {
     }
   ],
 
+  story: {
+    title: 'Jejak Keadilan',
+    subtitle: 'Berkas Nusa Karya',
+    tagline: 'Satu laporan dari desa, delapan jenjang karier, dan satu jaringan yang bersembunyi di balik dokumen.',
+    disclaimer: 'Cerita fiktif untuk edukasi. Nama, tempat, dan peristiwa tidak merujuk orang atau instansi nyata.',
+    prologue: {
+      label: 'Prolog · Senin, 05.40',
+      title: 'Laporan dari Suka Maju',
+      text: 'Hujan belum reda ketika Rina Prameswari, guru SD Suka Maju, meletakkan map kusam di meja jaga. Di dalamnya ada foto ruang kelas yang retak, kuitansi proyek senilai Rp1,8 miliar, dan satu nama yang muncul di setiap dokumen: PT Nusa Karya. "Kami hanya ingin anak-anak punya ruang kelas yang tidak bocor," katanya. Kamu, Jaksa Fungsional baru di Kejari Nusa Karya, membuka berkas pertama hari itu.',
+      quote: 'Berkas ini terlalu rapi untuk sebuah kebetulan.'
+    },
+    cast: [
+      { initials: 'RP', name: 'Rina Prameswari', role: 'Guru SD Suka Maju · Pelapor', desc: 'Berani membawa bukti kecil yang membuka perkara besar.' },
+      { initials: 'HW', name: 'Harun Wibawa', role: 'Kepala Desa Suka Maju · Saksi', desc: 'Tahu banyak, tetapi keluarganya terus ditekan.' },
+      { initials: 'RK', name: 'Ratna Kusuma', role: 'Auditor Forensik · Mitra', desc: 'Membaca angka seperti peta dan tidak percaya pada kebetulan.' },
+      { initials: 'BA', name: 'Baron Aditama', role: 'Direktur PT Nusa Karya · Tersangka', desc: 'Selalu punya dokumen yang tampak sempurna.' },
+      { initials: 'SP', name: 'Seno Pratama', role: 'Perantara · Penghubung', desc: 'Menjual akses, mencari celah, dan menghilang saat dibutuhkan.' },
+      { initials: 'BW', name: 'Baskara Wardana', role: 'Bupati Nusa Karya · Aktor Intelektual', desc: 'Tersenyum di depan kamera, menandatangani dari balik meja.' }
+    ],
+    chapters: [
+      {
+        stage: 1, tier: 'Dasar', title: 'Laporan yang Terlalu Rapi', place: 'Meja Verifikasi · Kejari Nusa Karya', time: 'Hari 1',
+        brief: 'Laporan Rina tenggelam di antara aduan rutin. Pola nama PT Nusa Karya membuatmu berhenti membaca.',
+        text: 'Pagi pertama dimulai dengan tumpukan laporan: pencurian, narkotika, sengketa tanah, dan satu map dari Suka Maju. Saat memilah, kamu menyadari tiga proyek desa berbeda memakai nomor kuitansi yang berurutan dan satu rekanan yang sama. Tidak ada yang mencurigakan secara sendiri-sendiri. Justru itu yang membuatnya mencurigakan.',
+        clue: 'Cocokkan nomor proyek, tanggal, dan nama rekanan sebelum menentukan bidang.',
+        after: 'Tiga proyek mengarah ke PT Nusa Karya. Berkas naik ke meja penyidikan; pintu pertama menuju jaringan yang lebih besar terbuka.'
+      },
+      {
+        stage: 2, tier: 'Dasar', title: 'Berkas yang Bicara', place: 'Ruang Penyusunan Berkas · Kejari Nusa Karya', time: 'Hari 12',
+        brief: 'Saksi mulai berani bicara. Setiap alat bukti harus berdiri di atas prosedur, bukan hanya keyakinan.',
+        text: 'Harun Wibawa datang dengan tangan gemetar. Ia mengaku diminta menandatangani laporan proyek yang tidak pernah dikerjakan. Di kantor lain, Ratna mengirim tabel arus kas yang menunjukkan pembayaran ke rekening perusahaan cangkang. Baron Aditama tersenyum lewat kuasa hukumnya dan menantang: "Buktikan mana yang sah."',
+        clue: 'Alat bukti yang sah lebih berharga daripada kesaksian yang dramatis.',
+        after: 'Berkas dilimpahkan ke pengadilan. Di lembar memo yang terselip, nama Bupati Baskara Wardana muncul untuk pertama kali.'
+      },
+      {
+        stage: 3, tier: 'Menengah', title: 'Meja Hijau', place: 'Pengadilan Negeri Nusa Karya', time: 'Hari 47',
+        brief: 'Pembela mencoba membalik fakta. Kamu harus menjaga konstruksi dakwaan tetap utuh di bawah tekanan.',
+        text: 'Ruang sidang penuh. Penasihat hukum menyebut laporan audit "hanya dugaan" dan menyorot setiap celah prosedur. Rina hadir, kali ini bukan sebagai pelapor, melainkan saksi. Saat ia menunjukkan foto ruang kelas yang retak, ruangan hening. Kamu menyadari perkara ini bukan tentang satu proyek, melainkan tentang siapa yang boleh mengambil uang rakyat.',
+        clue: 'Jawab bantahan dengan pasal dan alat bukti, bukan dengan emosi.',
+        after: 'Baron divonis di tingkat pertama. Namun uang negara belum kembali, dan jejak asetnya mulai menghilang.'
+      },
+      {
+        stage: 4, tier: 'Menengah', title: 'Aset yang Menghilang', place: 'Ruang Eksekusi · Kejaksaan Negeri', time: 'Hari 70',
+        brief: 'Putusan tidak otomatis mengembalikan uang rakyat. Ada rekening, tanah, dan kendaraan yang berpindah tangan.',
+        text: 'Satu per satu aset Baron diperiksa. Sebuah rumah sudah dialihkan ke nama kerabat, dua kendaraan dijual di bawah harga pasar, dan rekening perusahaan kosong. Di sudut ruang eksekusi, Ratna menyerahkan berkas baru: aliran dana berujung ke yayasan pendidikan yang tidak pernah memiliki siswa.',
+        clue: 'Bedakan putusan, upaya hukum, dan tindakan eksekusi yang tepat.',
+        after: 'Jejak aset mengarah ke yayasan dan rekening di luar daerah. Perkara bergerak dari korupsi menuju pencucian uang.'
+      },
+      {
+        stage: 5, tier: 'Lanjut', title: 'Peta Aliran Dana', place: 'Tim Khusus · Kejaksaan Tinggi', time: 'Hari 95',
+        brief: 'Aliran dana membentuk pola. Setiap simpul membawa nama baru, termasuk pejabat yang selama ini diam.',
+        text: 'Di ruang koordinasi, peta aliran dana dipasang di dinding. Garis merah menghubungkan proyek desa, bantuan sosial, yayasan, dan sebuah perusahaan konsultan. Seno Pratama, perantara yang selalu muncul di persimpangan, ternyata menerima transfer dari dua sumber berbeda. Semakin dalam kamu menggali, semakin jelas bahwa ini bukan perbuatan tunggal.',
+        clue: 'Susun urutan peristiwa dari laporan masyarakat sampai eksekusi; jangan melompati tahap.',
+        after: 'Kamu menemukan bukti bahwa dana bansos dipakai menutup kerugian proyek. Baskara mulai menyiapkan pembelaan.'
+      },
+      {
+        stage: 6, tier: 'Lanjut', title: 'Audit di Balik Pintu', place: 'Pengawasan Internal · Kejaksaan Agung', time: 'Hari 120',
+        brief: 'Ada kebocoran di dalam tim. Audit menguji bukan hanya berkas, tetapi juga integritas penuntut.',
+        text: 'Sebuah dokumen rahasia muncul di grup percakapan yang seharusnya tidak tahu apa-apa. Ratna menemukan tanda tangan yang hilang dan tanggal penyitaan yang tidak cocok. Tim mulai saling curiga. Di tengah tekanan, kamu harus memilih: menutupi celah agar perkara terlihat rapi, atau membukanya meski nama baik sendiri dipertaruhkan.',
+        clue: 'Rantai bukti dan hak tersangka tidak boleh dikorbankan demi hasil cepat.',
+        after: 'Satu oknum diamankan. Baskara kehilangan kendali, tetapi serangan balik justru baru dimulai.'
+      },
+      {
+        stage: 7, tier: 'Sulit', title: 'Badai di Nusa Karya', place: 'Ruang Krisis · Kejaksaan Tinggi', time: 'Hari 140',
+        brief: 'Tekanan politik, berita palsu, dan ancaman kepada saksi datang bersamaan. Keputusanmu menentukan kepercayaan publik.',
+        text: 'Seorang penyebar informasi mengunggah video yang menyebut kasus ini "rekayasa". Rumah Rina dilempari batu, dan Harun mencabut kesaksiannya karena takut. Di ruang krisis, telepon terus berbunyi: ada yang menawarkan damai, ada yang mengancam. Kamu sadar satu keputusan salah bisa menghapus bertahun-tahun kerja.',
+        clue: 'Lindungi saksi, jaga data, dan komunikasikan proses hukum secara terbuka.',
+        after: 'Dengan perlindungan saksi dan keterbukaan, jaringan mulai retak. Baskara dan Baron bersiap menghadapi babak akhir.'
+      },
+      {
+        stage: 8, tier: 'Puncak', title: 'Sidang Paripurna', place: 'Kejaksaan Agung · Jakarta', time: 'Hari 180',
+        brief: 'Semua benang bertemu. Baskara, Baron, dan jaringan penggelapan dana rakyat diadili di bawah sorotan.',
+        text: 'Berkas Nusa Karya kini setebal tiga lemari. Di ruang paripurna, para pemangku kepentingan mendengar rangkaian temuan: proyek fiktif, bantuan sosial yang dibelokkan, yayasan tanpa siswa, dan aliran dana lintas daerah. Kamu berdiri di podium, bukan sebagai satu jaksa, tetapi sebagai penjaga keadilan yang mewakili banyak orang yang pernah diam.',
+        clue: 'Gunakan seluruh pengetahuan tugas, fungsi, struktur, dan etika Kejaksaan.',
+        after: 'Baskara dan Baron dinyatakan bersalah. Uang negara dikembalikan, sekolah Suka Maju dibangun ulang, dan nama Rina kembali disebut—bukan sebagai korban, tetapi sebagai orang yang berani.'
+      }
+    ],
+    after: [
+      { label: 'Operasi Khusus I', title: 'Buku Kas Bansos', text: 'Dari berkas Nusa Karya, tim menemukan mark-up bantuan sosial Rp4,8 miliar. Tiga fase penyelidikan, penyidikan, dan penuntutan menanti.' },
+      { label: 'Operasi Khusus II', title: 'Jejak TPPU', text: 'Uang hasil korupsi tidak pernah diam. Lacak aliran dana, aset, dan perusahaan cangkang yang menyembunyikannya.' },
+      { label: 'Sidang Agung', title: 'Bersihkan Sisa Jaringan', text: 'Dua puluh soal, tiga nyawa, dan satu tujuan: memastikan tidak ada celah bagi jaringan untuk bangkit kembali.' }
+    ],
+    epilogue: {
+      title: 'Ruang Kelas yang Baru',
+      short: 'Baron dan Baskara dijatuhi hukuman. Uang negara kembali, sekolah Suka Maju berdiri lagi, dan Rina mengirim foto kelas baru. Di meja Jaksa Agung, kamu menulis: keadilan bukan satu putusan, tetapi rangkaian keberanian kecil yang dijaga sampai akhir.',
+      text: 'Enam bulan kemudian, Rina mengirim foto ruang kelas baru. Jendelanya bening, dindingnya tidak retak, dan anak-anak tertawa di bawah lampu. Di sudut foto, Harun berdiri dengan topi tua di tangan. Kamu menyimpan foto itu di dalam berkas Nusa Karya—bukan sebagai penutup, tetapi sebagai pengingat mengapa berkas itu dibuka sejak awal.'
+    }
+  },
+
   zones: [
     {
       id: 'pidsus', name: 'Pidsus', full: 'Tindak Pidana Khusus', icon: 'coins',
@@ -906,7 +995,8 @@ window.GAME_DATA = {
       { h: '9. Operasi Khusus I & II', p: 'Setelah delapan tahap selesai, tangani kasus korupsi lalu TPPU. Masing-masing tiga fase: penyelidikan, penyidikan, dan penuntutan.' },
       { h: '10. Sidang Agung', p: 'Setelah kedua operasi selesai, hadapi dua puluh soal acak dengan tiga nyawa. Jawaban cepat dan beruntun menambah poin; kejar rekor 4000.' },
       { h: '11. Berkas Evaluasi & Sidang Banding', p: 'Soal yang jawaban terakhirmu belum tepat masuk ke Berkas Evaluasi. Tinjau rekap dan pembahasan, lalu tuntaskan lewat Sidang Banding.' },
-      { h: '12. Peta Kompetensi & Latihan Terarah', p: 'Buka Lencana & Statistik untuk melihat penguasaan per area. Pilih area terlemah dan asah soalnya lewat Latihan Terarah.' }
+      { h: '12. Peta Kompetensi & Latihan Terarah', p: 'Buka Lencana & Statistik untuk melihat penguasaan per area. Pilih area terlemah dan asah soalnya lewat Latihan Terarah.' },
+      { h: '13. Jejak Keadilan', p: 'Berkas Nusa Karya adalah cerita penghubung delapan jenjang. Baca prolog, bab yang sedang dibuka, dan epilog lewat tombol Berkas Cerita di kanan atas atau kartu cerita di Peta Karier.' }
     ],
     duties: [
       { h: 'Penuntutan', p: 'Melakukan penuntutan perkara pidana di pengadilan sebagai Jaksa Penuntut Umum.' },

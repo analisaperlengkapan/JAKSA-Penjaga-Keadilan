@@ -461,6 +461,130 @@
       '<p class="competency-lede">Akurasi dihitung dari jawaban kuis yang tercatat. Pilih area lalu asah soal area itu lewat Latihan Terarah.</p>' +
       '<div class="competency-grid">' + cards + '</div>';
   }
+
+  /* ---------------- cerita ---------------- */
+  function storyDoneCount() {
+    return Math.min(completedCount(), D.story.chapters.length);
+  }
+
+  function storyExcerpt(text, max) {
+    text = String(text || '');
+    if (text.length <= max) return text;
+    return text.slice(0, max).replace(/\s+\S*$/, '') + '…';
+  }
+
+  function storyBriefHtml(stageId) {
+    var n = Number(stageId);
+    if (!isFinite(n) || !D.story || !D.story.chapters[n - 1]) return '';
+    var ch = D.story.chapters[n - 1];
+    return '<div class="stage-story">' +
+      '<div class="stage-story-head"><span class="story-chapter-label">Bab ' + pad2(n) + ' · ' + ch.tier + ' · ' + ch.place + '</span><span class="story-time">' + ch.time + '</span></div>' +
+      '<p class="stage-story-text"><strong>' + ch.title + '</strong> — ' + ch.brief + '</p>' +
+      '<p class="stage-story-clue"><span>Petunjuk</span>' + ch.clue + '</p>' +
+    '</div>';
+  }
+
+  function storyBeatHtml(index, score) {
+    var ch = D.story && D.story.chapters[index];
+    if (!ch || !ch.after) return '';
+    var next = D.story.chapters[index + 1];
+    var note = score < 65
+      ? '<p class="story-beat-note">Hasil ini belum final. Ulangi tahap untuk memperkuat berkas sebelum melanjutkan.</p>'
+      : '';
+    return '<div class="story-beat">' +
+      '<p class="story-beat-label">Jejak Berkas</p>' +
+      '<p>' + ch.after + '</p>' +
+      note +
+      '<p class="story-beat-next">' + (next
+        ? 'Bab berikutnya: <strong>' + next.title + '</strong>'
+        : 'Berkas utama selesai. Baca epilog di rapor karier.') + '</p>' +
+    '</div>';
+  }
+
+  function storyStripHtml() {
+    var done = storyDoneCount();
+    var complete = done >= D.story.chapters.length;
+    var ch = complete ? D.story.epilogue : D.story.chapters[done];
+    var label = complete ? 'Epilog' : 'Bab ' + pad2(done + 1) + '/08';
+    var text = complete ? ch.short : ch.brief;
+    return '<div class="story-strip">' +
+      '<div class="story-strip-seal">' + icon('book') + '</div>' +
+      '<div class="story-strip-copy">' +
+        '<p class="eyebrow">Jejak Keadilan · ' + label + '</p>' +
+        '<h2>' + ch.title + (complete ? '' : '<span class="story-tier-chip">' + ch.tier + '</span>') + '</h2>' +
+        '<p>' + storyExcerpt(text, 190) + '</p>' +
+      '</div>' +
+      '<button class="btn btn-ghost btn-small" id="map-story" type="button">' + (complete ? 'Baca Epilog' : 'Baca Berkas') + '</button>' +
+    '</div>';
+  }
+
+  function storyChapterHtml(ch, index, done) {
+    var status = index < done ? 'done' : index === done && done < D.story.chapters.length ? 'current' : 'locked';
+    var labels = { done: 'Selesai', current: 'Sedang Dibuka', locked: 'Terkunci' };
+    var body = status === 'locked'
+      ? '<p class="story-locked">Selesaikan bab sebelumnya untuk membuka lembar ini.</p>'
+      : '<p class="story-text">' + ch.text + '</p>' +
+        '<p class="story-clue"><span>Petunjuk berkas</span>' + ch.clue + '</p>';
+    return '<article class="story-chapter ' + status + '">' +
+      '<div class="story-chapter-head">' +
+        '<span class="story-num">' + pad2(ch.stage) + '</span>' +
+        '<div class="story-chapter-title"><span class="story-chapter-meta">' + ch.tier + ' · ' + ch.time + ' · ' + ch.place + '</span><h4>' + ch.title + '</h4></div>' +
+        '<span class="story-status">' + labels[status] + '</span>' +
+      '</div>' +
+      body +
+    '</article>';
+  }
+
+  function storyHtml() {
+    var done = storyDoneCount();
+    var complete = done >= D.story.chapters.length;
+    var pct = Math.round(done / D.story.chapters.length * 100);
+    var chapters = D.story.chapters.map(function (ch, i) {
+      return storyChapterHtml(ch, i, done);
+    }).join('');
+    var cast = D.story.cast.map(function (p) {
+      return '<article class="story-person">' +
+        '<span class="cast-avatar">' + p.initials + '</span>' +
+        '<div><strong>' + p.name + '</strong><em>' + p.role + '</em><p>' + p.desc + '</p></div>' +
+      '</article>';
+    }).join('');
+    var after = D.story.after.map(function (a) {
+      return '<article class="story-after-card"><span>' + a.label + '</span><strong>' + a.title + '</strong><p>' + a.text + '</p></article>';
+    }).join('');
+    var epilogue = complete
+      ? '<div class="story-epilogue"><p class="story-beat-label">Epilog · ' + D.story.epilogue.title + '</p><p>' + D.story.epilogue.text + '</p></div>'
+      : '<p class="story-epilogue-locked">Epilog terbuka setelah Bab 08 selesai. Selesaikan berkas utama untuk melihat akhir perjalanan.</p>';
+
+    return '<div class="story-modal">' +
+      '<p class="story-kicker">Berkas Cerita · Fiksi Edukasi</p>' +
+      '<h2 class="story-title">' + D.story.title + '</h2>' +
+      '<p class="story-subtitle">' + D.story.subtitle + '</p>' +
+      '<p class="story-tagline">' + D.story.tagline + '</p>' +
+      '<div class="story-meter"><span style="width:' + pct + '%"></span></div>' +
+      '<div class="story-meter-meta"><span>' + (complete ? 'Epilog' : 'Bab ' + pad2(done + 1) + ' · ' + D.story.chapters[done].tier) + '</span><span>' + done + ' bab tuntas</span></div>' +
+      '<div class="story-prologue">' +
+        '<p class="story-chapter-meta">' + D.story.prologue.label + '</p>' +
+        '<h3>' + D.story.prologue.title + '</h3>' +
+        '<p>' + D.story.prologue.text + '</p>' +
+        '<blockquote>' + D.story.prologue.quote + '</blockquote>' +
+      '</div>' +
+      '<h3>Berkas Perkara <span class="count-chip">' + done + '/08</span></h3>' +
+      '<div class="story-chapters">' + chapters + '</div>' +
+      '<h3>Lanjutan Berkas</h3>' +
+      '<div class="story-after">' + after + '</div>' +
+      '<h3>Tokoh Berkas</h3>' +
+      '<div class="story-cast">' + cast + '</div>' +
+      epilogue +
+      '<p class="story-disclaimer">' + D.story.disclaimer + '</p>' +
+      '<div class="progress-actions"><button class="btn btn-ghost btn-small" id="story-close" type="button">Tutup Berkas</button></div>' +
+    '</div>';
+  }
+
+  function openStory() {
+    openModal(storyHtml());
+    var close = document.getElementById('story-close');
+    if (close) close.onclick = closeModal;
+  }
   function resultBadgesHtml(list) {
     if (!list || !list.length) return '';
     return '<div class="new-badges"><p class="eyebrow">Lencana Baru</p><div class="badge-mini-row">' +
@@ -516,7 +640,7 @@
       '<div class="stage-topbar">' +
         '<button class="back-btn" id="btn-back" type="button">' + icon('back') + 'Peta Karier</button>' +
         '<div class="stage-progress"><span class="progress-role">' + meta.role + '</span><span>' + (meta.progress || ('Tahap <strong>' + meta.id + '</strong> dari ' + D.stages.length)) + '</span></div>' +
-      '</div>' + headHtml + bodyHtml;
+      '</div>' + storyBriefHtml(meta.id) + headHtml + bodyHtml;
     var back = document.getElementById('btn-back');
     if (back) {
       back.addEventListener('click', function () {
@@ -576,6 +700,7 @@
         '<div class="result-stats">' + stats.map(function (s) {
           return '<span class="stat-pill ' + (s.cls || '') + '">' + s.label + ' <strong>' + s.value + '</strong></span>';
         }).join('') + '</div>' +
+        storyBeatHtml(index, score) +
         resultBadgesHtml(fresh) +
         (extraHtml || '') +
         '<div class="result-actions">' +
@@ -2774,7 +2899,7 @@
         '<div>' +
           '<p class="eyebrow">Peta Karier</p>' +
           '<h1 class="map-title">Jalur Karier Adhyaksa</h1>' +
-          '<p class="map-sub">Selesaikan delapan jenjang karier, dari Jaksa Fungsional hingga Jaksa Agung RI. Setiap tahap bernilai maksimal 100 poin, lalu dua operasi khusus menanti.</p>' +
+          '<p class="map-sub">Satu berkas dari Desa Suka Maju menuntunmu melewati delapan jenjang, dari verifikasi laporan sampai meja Jaksa Agung. Setiap tahap bernilai maksimal 100 poin, lalu dua operasi khusus menanti.</p>' +
         '</div>' +
         '<div class="map-status">' +
           '<div class="rank-chip"><span>Jabatan saat ini</span><strong>' + rank.name + '</strong></div>' +
@@ -2782,6 +2907,7 @@
           '<div class="predikat-chip"><span>Predikat kinerja</span><strong>' + pred.name + '</strong></div>' +
         '</div>' +
       '</div>' +
+      storyStripHtml() +
       '<div class="daily-card ' + (daily ? 'is-done' : '') + '">' +
         '<div class="daily-copy">' +
           '<p class="eyebrow">Tantangan Harian</p>' +
@@ -2817,6 +2943,7 @@
       });
     });
     document.getElementById('map-material').onclick = function () { Sound.click(); openModal(materialHtml()); };
+    document.getElementById('map-story').onclick = function () { Sound.click(); openStory(); };
     document.getElementById('map-daily').onclick = function () { Sound.click(); startDaily(); };
     document.getElementById('map-progress').onclick = function () { Sound.click(); openProgress(); };
     document.getElementById('map-glossary').onclick = function () { Sound.click(); openGlossary(); };
@@ -2855,6 +2982,7 @@
           '<div class="final-predikat">Predikat <strong>' + pred.name + '</strong> · ' + pred.desc + '</div>' +
           '<div class="final-score"><strong>' + total + '</strong><span>/ ' + max + ' poin</span></div>' +
           '<p class="final-meta">Lencana <strong>' + state.badges.length + '/' + D.badges.length + '</strong> · Operasi I <strong>' + specialMeta + '</strong> · Operasi II <strong>' + specialMeta2 + '</strong> · Sidang Agung <strong>' + agungMeta + '</strong> · Tantangan harian <strong>' + state.stats.dailyCount + '</strong> · Streak <strong>' + currentStreak() + ' hari</strong></p>' +
+          '<div class="final-story"><p class="story-beat-label">Epilog · ' + D.story.epilogue.title + '</p><p>' + D.story.epilogue.short + '</p></div>' +
         '</div>' +
         '<div class="stage-bars">' + D.stages.map(function (s, i) {
           var v = state.scores[i] || 0;
@@ -3165,6 +3293,14 @@
     document.getElementById('btn-learn').addEventListener('click', function () {
       Sound.click();
       openModal(materialHtml());
+    });
+    document.getElementById('btn-story-intro').addEventListener('click', function () {
+      Sound.click();
+      openStory();
+    });
+    document.getElementById('btn-story').addEventListener('click', function () {
+      Sound.click();
+      openStory();
     });
     document.getElementById('btn-info').addEventListener('click', function () {
       Sound.click();
