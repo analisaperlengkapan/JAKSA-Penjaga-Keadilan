@@ -87,8 +87,7 @@
   var toastTimer = null;
 
   function showScreen(id) {
-    var cf = document.getElementById('confetti');
-    if (cf) cf.innerHTML = '';
+    $$('.confetti').forEach(function (c) { c.remove(); });
     $$('.screen').forEach(function (s) { s.classList.toggle('is-active', s.id === id); });
     window.scrollTo(0, 0);
   }
