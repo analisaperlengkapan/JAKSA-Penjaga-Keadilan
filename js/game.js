@@ -51,16 +51,19 @@
       var raw = localStorage.getItem(STORE_KEY);
       if (raw) {
         var s = JSON.parse(raw);
+        var saved = Array.isArray(s.scores) ? s.scores : [];
+        var scores = D.stages.map(function (_, i) {
+          var v = saved[i];
+          return typeof v === 'number' ? clamp(Math.round(v), 0, 100) : null;
+        });
         return {
-          scores: Array.isArray(s.scores) && s.scores.length === 4
-            ? s.scores.map(function (v) { return typeof v === 'number' ? clamp(Math.round(v), 0, 100) : null; })
-            : [null, null, null, null],
+          scores: scores,
           sound: s.sound !== false,
           best: typeof s.best === 'number' ? s.best : 0
         };
       }
     } catch (e) { /* penyimpanan tidak tersedia */ }
-    return { scores: [null, null, null, null], sound: true, best: 0 };
+    return { scores: D.stages.map(function () { return null; }), sound: true, best: 0 };
   })();
 
   function save() {
@@ -73,11 +76,20 @@
   function completedCount() {
     return state.scores.filter(function (s) { return s !== null; }).length;
   }
-  function rankFor(total) {
-    for (var i = 0; i < D.ranks.length; i++) {
-      if (total >= D.ranks[i].min) return D.ranks[i];
+  function careerRank() {
+    return D.ranks[Math.min(completedCount(), D.ranks.length - 1)];
+  }
+  function averageScore() {
+    var done = completedCount();
+    return done ? totalScore() / done : 0;
+  }
+  function predikatFor() {
+    if (!completedCount()) return { name: 'Belum dinilai', desc: 'Selesaikan tahap pertama untuk mendapatkan predikat kinerja.' };
+    var avg = averageScore();
+    for (var i = 0; i < D.predikat.length; i++) {
+      if (avg >= D.predikat[i].min) return D.predikat[i];
     }
-    return D.ranks[D.ranks.length - 1];
+    return D.predikat[D.predikat.length - 1];
   }
 
   /* ---------------- elemen global ---------------- */
@@ -125,7 +137,7 @@
     stageRoot.innerHTML =
       '<div class="stage-topbar">' +
         '<button class="back-btn" id="btn-back" type="button">' + icon('back') + 'Peta Karier</button>' +
-        '<div class="stage-progress">Tahap <strong>' + meta.id + '</strong> dari 4</div>' +
+        '<div class="stage-progress"><span class="progress-role">' + meta.role + '</span><span>Tahap <strong>' + meta.id + '</strong> dari ' + D.stages.length + '</span></div>' +
       '</div>' + headHtml + bodyHtml;
     var back = document.getElementById('btn-back');
     if (back) {
@@ -377,13 +389,16 @@
     var caseIndex = 0;
     var phase = 'evidence';
     var selected = {};
+    var perCase = 100 / D.cases.length;
+    var evMax = perCase / 2;
+    var artMax = perCase / 2;
     var evScore = 0, artScore = 0;
     var locked = false;
 
     function dotsHtml() {
       var step = caseIndex * 2 + (phase === 'article' ? 1 : 0);
       var out = '';
-      for (var i = 0; i < 4; i++) {
+      for (var i = 0; i < D.cases.length * 2; i++) {
         out += '<span class="' + (i < step ? 'done' : i === step ? 'on' : '') + '"></span>';
       }
       return out;
@@ -394,12 +409,12 @@
         '<div>' +
           '<p class="eyebrow">Tahap 2 · ' + meta.kicker + '</p>' +
           '<h1>' + meta.title + '</h1>' +
-          '<p class="lede">Pilih alat bukti yang sah, lalu tentukan pasal yang paling tepat. Berkas yang lemah bisa gugur di persidangan.</p>' +
+          '<p class="lede">Pilih alat bukti yang sah, lalu tentukan pasal yang paling tepat untuk ' + D.cases.length + ' berkas. Berkas yang lemah bisa gugur di persidangan.</p>' +
         '</div>' +
         '<div class="hud">' +
-          hudItem('Berkas', (caseIndex + 1) + '/2') +
+          hudItem('Berkas', (caseIndex + 1) + '/' + D.cases.length) +
           hudItem('Skor', Math.round(evScore + artScore), 's2-score') +
-          hudItem('Langkah', (caseIndex * 2 + (phase === 'article' ? 2 : 1)) + '/4') +
+          hudItem('Langkah', (caseIndex * 2 + (phase === 'article' ? 2 : 1)) + '/' + (D.cases.length * 2)) +
         '</div>' +
       '</div>';
     }
@@ -489,18 +504,18 @@
         if (pick || e.valid) appendWhy(el, e.why);
       });
 
-      var pts = clamp(25 * (pickedValid - pickedInvalid) / validTotal, 0, 25);
+      var pts = clamp(evMax * (pickedValid - pickedInvalid) / validTotal, 0, evMax);
       evScore += pts;
       var scoreEl = document.getElementById('s2-score');
       if (scoreEl) scoreEl.textContent = Math.round(evScore + artScore);
-      var tone = pts >= 20 ? 'ok' : pts >= 10 ? '' : 'bad';
+      var tone = pts >= evMax * 0.8 ? 'ok' : pts >= evMax * 0.4 ? '' : 'bad';
       var note = pickedInvalid > 0
         ? 'Ada alat bukti tidak sah yang ikut dimasukkan.'
         : missedValid > 0
           ? 'Masih ada alat bukti sah yang terlewat.'
           : 'Semua alat bukti sah berhasil dikumpulkan.';
       document.getElementById('s2-feedback').innerHTML =
-        '<div class="feedback ' + tone + '"><strong>' + Math.round(pts) + ' / 25 poin.</strong> ' + note + '</div>';
+        '<div class="feedback ' + tone + '"><strong>' + Math.round(pts) + ' / ' + Math.round(evMax) + ' poin.</strong> ' + note + '</div>';
 
       var actions = document.getElementById('s2-actions');
       actions.innerHTML = '<button class="btn btn-gold btn-small" id="s2-next" type="button">Lanjut ke Pasal</button>';
@@ -538,12 +553,12 @@
         if (i === pick && !c.articles[i].correct) el.classList.add('incorrect');
       });
 
-      if (ok) { artScore += 25; Sound.correct(); } else Sound.wrong();
+      if (ok) { artScore += artMax; Sound.correct(); } else Sound.wrong();
       var scoreEl = document.getElementById('s2-score');
       if (scoreEl) scoreEl.textContent = Math.round(evScore + artScore);
       document.getElementById('s2-feedback').innerHTML =
         '<div class="feedback ' + (ok ? 'ok' : 'bad') + '"><strong>' +
-        (ok ? 'Pasal tepat. +25 poin.' : 'Pasal kurang tepat.') + '</strong> ' + chosen.why +
+        (ok ? 'Pasal tepat. +' + Math.round(artMax) + ' poin.' : 'Pasal kurang tepat.') + '</strong> ' + chosen.why +
         (ok ? '' : ' Pasal yang tepat: <strong>' + right.t + '</strong>.') + '</div>';
 
       var actions = document.getElementById('s2-actions');
@@ -566,9 +581,9 @@
     function finish() {
       cleanupStage();
       finishStage(1, evScore + artScore, [
-        { label: 'Alat bukti', value: Math.round(evScore) + '/50', cls: evScore >= 35 ? 'good' : evScore < 20 ? 'bad' : '' },
-        { label: 'Pasal', value: Math.round(artScore) + '/50', cls: artScore >= 40 ? 'good' : artScore < 25 ? 'bad' : '' },
-        { label: 'Berkas', value: '2/2' }
+        { label: 'Alat bukti', value: Math.round(evScore) + '/' + Math.round(evMax * D.cases.length), cls: evScore >= evMax * D.cases.length * 0.7 ? 'good' : evScore < evMax * D.cases.length * 0.4 ? 'bad' : '' },
+        { label: 'Pasal', value: Math.round(artScore) + '/' + Math.round(artMax * D.cases.length), cls: artScore >= artMax * D.cases.length * 0.8 ? 'good' : artScore < artMax * D.cases.length * 0.5 ? 'bad' : '' },
+        { label: 'Berkas', value: D.cases.length + '/' + D.cases.length }
       ], 'Berkas yang kuat dibangun dari alat bukti yang sah dan pasal yang tepat. Penuntut umum harus mampu membuktikan unsur pasal satu per satu di persidangan.');
     }
 
@@ -593,62 +608,65 @@
   /* ================================================================
      TAHAP 3 — RUANG SIDANG
      ================================================================ */
-  function startStage3() {
-    var meta = D.stages[2];
+  function startQuizStage(cfg) {
+    var meta = D.stages[cfg.index];
+    var questions = cfg.questions;
+    var seconds = cfg.seconds;
+    var p = cfg.prefix;
     var qIndex = 0, correctCount = 0;
     var answers = [];
-    var remaining = 20, timer = null;
+    var remaining = seconds, timer = null;
     var locked = false, finished = false;
 
     function headHtml() {
       return '<div class="stage-head">' +
         '<div>' +
-          '<p class="eyebrow">Tahap 3 · ' + meta.kicker + '</p>' +
+          '<p class="eyebrow">Tahap ' + meta.id + ' · ' + meta.kicker + '</p>' +
           '<h1>' + meta.title + '</h1>' +
-          '<p class="lede">Penasihat hukum menguji penguasaanmu tentang tugas, fungsi, dan asas kejaksaan. Jawab sebelum waktu habis.</p>' +
+          '<p class="lede">' + cfg.lede + '</p>' +
         '</div>' +
         '<div class="hud">' +
-          hudItem('Soal', (qIndex + 1) + '/' + D.quiz.length, 's3-count') +
-          hudItem('Benar', correctCount, 's3-correct') +
-          hudItem('Skor', correctCount * 10, 's3-score') +
+          hudItem('Soal', (qIndex + 1) + '/' + questions.length, p + '-count') +
+          hudItem('Benar', correctCount, p + '-correct') +
+          hudItem('Skor', Math.round(correctCount / questions.length * 100), p + '-score') +
         '</div>' +
       '</div>';
     }
 
     function renderQuestion() {
-      var q = D.quiz[qIndex];
-      var dots = D.quiz.map(function (_, i) {
+      var q = questions[qIndex];
+      var dots = questions.map(function (_, i) {
         var cls = answers[i] === true ? 'ok' : answers[i] === false ? 'no' : i === qIndex ? 'on' : '';
         return '<span class="' + cls + '"></span>';
       }).join('');
 
       var body =
         '<div class="q-meta">' +
-          '<div class="q-dots">' + dots + '</div>' +
-          '<div class="q-timer" id="s3-timer">20s</div>' +
+          '<div class="q-dots" id="' + p + '-dots">' + dots + '</div>' +
+          '<div class="q-timer" id="' + p + '-timer">' + seconds + 's</div>' +
         '</div>' +
         '<div class="court">' +
-          '<div class="court-side"><div class="avatar">JPU</div><span>Jaksa Penuntut Umum</span></div>' +
+          '<div class="court-side"><div class="avatar">' + cfg.leftAvatar + '</div><span>' + cfg.leftLabel + '</span></div>' +
           '<div class="speech">' +
-            '<span class="speaker">Penasihat Hukum</span>' +
+            '<span class="speaker">' + cfg.speaker + '</span>' +
             '<p>' + q.q + '</p>' +
-            '<div class="verdict-stamp" id="s3-stamp"></div>' +
+            '<div class="verdict-stamp" id="' + p + '-stamp"></div>' +
           '</div>' +
-          '<div class="court-side ph"><div class="avatar">PH</div><span>Penasihat Hukum</span></div>' +
+          '<div class="court-side ' + (cfg.rightClass || 'ph') + '"><div class="avatar">' + cfg.rightAvatar + '</div><span>' + cfg.rightLabel + '</span></div>' +
         '</div>' +
-        '<div class="quiz-options" id="s3-opts">' + q.opts.map(function (o, i) {
+        '<div class="quiz-options" id="' + p + '-opts">' + q.opts.map(function (o, i) {
           return '<button class="q-opt" type="button" data-i="' + i + '">' +
             '<span class="key">' + (i + 1) + '</span><span>' + o.t + '</span>' +
           '</button>';
         }).join('') + '</div>' +
-        '<div id="s3-feedback"></div>' +
-        '<div class="stage-actions" id="s3-actions"></div>';
+        '<div id="' + p + '-feedback"></div>' +
+        '<div class="stage-actions" id="' + p + '-actions"></div>';
 
       stageShell(meta, headHtml(), body);
-      $$('#s3-opts .q-opt').forEach(function (el) {
+      $$('#' + p + '-opts .q-opt').forEach(function (el) {
         el.addEventListener('click', function () { answer(+el.dataset.i); });
       });
-      remaining = 20;
+      remaining = seconds;
       updateTimer();
       startTimer();
     }
@@ -669,22 +687,22 @@
     }
 
     function updateTimer() {
-      var el = document.getElementById('s3-timer');
+      var el = document.getElementById(p + '-timer');
       if (!el) return;
       el.textContent = Math.ceil(remaining) + 's';
-      el.classList.toggle('low', remaining <= 7);
+      el.classList.toggle('low', remaining <= Math.max(5, seconds * 0.35));
     }
 
     function answer(pick) {
       if (locked || finished) return;
       locked = true;
       clearInterval(timer);
-      var q = D.quiz[qIndex];
+      var q = questions[qIndex];
       var isCorrect = pick >= 0 && q.opts[pick].correct;
       answers[qIndex] = isCorrect;
       if (isCorrect) { correctCount++; Sound.correct(); } else Sound.wrong();
 
-      $$('#s3-opts .q-opt').forEach(function (el) {
+      $$('#' + p + '-opts .q-opt').forEach(function (el) {
         var i = +el.dataset.i;
         el.classList.add('locked');
         if (q.opts[i].correct) el.classList.add('correct');
@@ -692,31 +710,32 @@
         else el.classList.add('dim');
       });
 
-      var stamp = document.getElementById('s3-stamp');
-      var dot = document.querySelectorAll('.q-dots span')[qIndex];
+      var stamp = document.getElementById(p + '-stamp');
+      var dot = document.querySelectorAll('#' + p + '-dots span')[qIndex];
       if (dot) dot.className = isCorrect ? 'ok' : 'no';
       if (isCorrect) {
         stamp.className = 'verdict-stamp show';
-        stamp.textContent = 'Bantahan Ditolak';
+        stamp.textContent = cfg.stampOk;
       } else {
         stamp.className = 'verdict-stamp show bad';
-        stamp.textContent = pick < 0 ? 'Waktu Habis' : 'Bantahan Diterima';
+        stamp.textContent = pick < 0 ? 'Waktu Habis' : cfg.stampBad;
       }
+      if (stamp.parentNode) stamp.parentNode.classList.add('has-stamp');
 
-      document.getElementById('s3-feedback').innerHTML =
+      document.getElementById(p + '-feedback').innerHTML =
         '<div class="feedback ' + (isCorrect ? 'ok' : 'bad') + '"><strong>' +
-        (isCorrect ? 'Tepat.' : 'Belum tepat.') + '</strong> ' + q.why + '</div>';
+        (isCorrect ? 'Tepat.' : pick < 0 ? 'Waktu habis.' : 'Belum tepat.') + '</strong> ' + q.why + '</div>';
 
-      document.getElementById('s3-correct').textContent = correctCount;
-      document.getElementById('s3-score').textContent = correctCount * 10;
+      document.getElementById(p + '-correct').textContent = correctCount;
+      document.getElementById(p + '-score').textContent = Math.round(correctCount / questions.length * 100);
 
-      var actions = document.getElementById('s3-actions');
-      actions.innerHTML = '<button class="btn btn-gold btn-small" id="s3-next" type="button">' +
-        (qIndex < D.quiz.length - 1 ? 'Soal Berikutnya' : 'Selesaikan Tahap') + '</button>';
-      document.getElementById('s3-next').onclick = function () {
+      var actions = document.getElementById(p + '-actions');
+      actions.innerHTML = '<button class="btn btn-gold btn-small" id="' + p + '-next" type="button">' +
+        (qIndex < questions.length - 1 ? 'Soal Berikutnya' : 'Selesaikan Tahap') + '</button>';
+      document.getElementById(p + '-next').onclick = function () {
         Sound.click();
         qIndex++;
-        if (qIndex >= D.quiz.length) { finish(); return; }
+        if (qIndex >= questions.length) { finish(); return; }
         locked = false;
         renderQuestion();
       };
@@ -726,11 +745,14 @@
       if (finished) return;
       finished = true;
       clearInterval(timer);
-      finishStage(2, correctCount * 10, [
-        { label: 'Jawaban benar', value: correctCount + '/' + D.quiz.length, cls: correctCount >= 8 ? 'good' : correctCount < 5 ? 'bad' : '' },
-        { label: 'Salah', value: (D.quiz.length - correctCount), cls: correctCount < D.quiz.length ? 'bad' : '' },
-        { label: 'Skor', value: correctCount * 10 + '/100' }
-      ], 'Kamu menjawab ' + correctCount + ' dari ' + D.quiz.length + ' pertanyaan dengan benar. Penguasaan tugas dan fungsi kejaksaan adalah fondasi penuntutan yang profesional.');
+      var score = correctCount / questions.length * 100;
+      var good = correctCount >= Math.ceil(questions.length * 0.8);
+      var bad = correctCount < Math.ceil(questions.length * 0.5);
+      finishStage(cfg.index, score, [
+        { label: 'Jawaban benar', value: correctCount + '/' + questions.length, cls: good ? 'good' : bad ? 'bad' : '' },
+        { label: 'Salah', value: (questions.length - correctCount), cls: correctCount < questions.length ? 'bad' : '' },
+        { label: 'Skor', value: Math.round(score) + '/100' }
+      ], cfg.resultMessage);
     }
 
     currentKeyHandler = function (ev) {
@@ -744,6 +766,43 @@
     renderQuestion();
 
     currentCleanup = function () { clearInterval(timer); };
+  }
+
+  function startStage3() {
+    startQuizStage({
+      index: 2,
+      questions: D.quiz,
+      seconds: 20,
+      prefix: 's3',
+      speaker: 'Penasihat Hukum',
+      leftAvatar: 'JPU',
+      leftLabel: 'Jaksa Penuntut Umum',
+      rightAvatar: 'PH',
+      rightLabel: 'Penasihat Hukum',
+      stampOk: 'Bantahan Ditolak',
+      stampBad: 'Bantahan Diterima',
+      lede: 'Penasihat hukum menguji penguasaanmu tentang tugas, fungsi, dan asas kejaksaan. Jawab sebelum waktu habis.',
+      resultMessage: 'Penguasaan tugas dan fungsi kejaksaan adalah fondasi penuntutan yang profesional. Jawaban benar menunjukkan kesiapanmu menghadapi bantahan di ruang sidang.'
+    });
+  }
+
+  function startStage8() {
+    startQuizStage({
+      index: 7,
+      questions: D.exam,
+      seconds: 12,
+      prefix: 's8',
+      speaker: 'Ketua Majelis',
+      leftAvatar: 'MAJ',
+      leftLabel: 'Majelis Hakim',
+      rightAvatar: 'JA',
+      rightLabel: 'Jaksa Agung',
+      rightClass: '',
+      stampOk: 'Lulus',
+      stampBad: 'Perlu Perbaikan',
+      lede: 'Ujian akhir karier: lima belas soal campuran dari seluruh jenjang. Waktu hanya dua belas detik per soal.',
+      resultMessage: 'Sidang paripurna menguji penguasaan hukum, struktur kejaksaan, dan integritas kepemimpinan. Hasil ini melengkapi rapor kariermu sebagai Jaksa Agung RI.'
+    });
   }
 
   /* ================================================================
@@ -761,7 +820,7 @@
     var first = null;
     var locked = false, finished = false;
     var matched = 0, mismatches = 0;
-    var duration = 100, remaining = duration;
+    var duration = 110, remaining = duration;
     var timer = null, finishTimer = null;
     var startedAt = Date.now();
 
@@ -770,10 +829,10 @@
         '<div>' +
           '<p class="eyebrow">Tahap 4 · ' + meta.kicker + '</p>' +
           '<h1>' + meta.title + '</h1>' +
-          '<p class="lede">Balik kartu dan cocokkan setiap putusan atau upaya hukum dengan tindakan eksekusi yang benar.</p>' +
+          '<p class="lede">Balik kartu dan cocokkan delapan pasangan putusan atau upaya hukum dengan tindakan eksekusi yang benar.</p>' +
         '</div>' +
         '<div class="hud">' +
-          hudItem('Pasangan', '0/6', 's4-pairs') +
+          hudItem('Pasangan', '0/' + D.pairs.length, 's4-pairs') +
           hudItem('Salah', '0', 's4-miss') +
           hudItem('Waktu', duration + 's', 's4-time') +
         '</div>' +
@@ -789,7 +848,7 @@
           '</div>' +
         '</button>';
       }).join('') + '</div>' +
-      '<div class="memory-foot"><span>Pasangan <strong id="mem-pairs">0</strong>/6</span><span>Salah cocok <strong id="mem-miss">0</strong></span><span>Waktu <strong id="mem-time">100s</strong></span></div>';
+      '<div class="memory-foot"><span>Pasangan <strong id="mem-pairs">0</strong>/' + D.pairs.length + '</span><span>Salah cocok <strong id="mem-miss">0</strong></span><span>Waktu <strong id="mem-time">' + duration + 's</strong></span></div>';
 
     stageShell(meta, head, body);
 
@@ -874,7 +933,7 @@
           return '<li><strong>' + p.a + '</strong> → ' + p.b + '. ' + p.why + '</li>';
         }).join('') + '</ul></div>';
       finishStage(3, score, [
-        { label: 'Pasangan', value: matched + '/6', cls: matched === 6 ? 'good' : '' },
+        { label: 'Pasangan', value: matched + '/' + D.pairs.length, cls: matched === D.pairs.length ? 'good' : '' },
         { label: 'Salah cocok', value: mismatches, cls: mismatches ? 'bad' : '' },
         { label: 'Waktu', value: elapsed + 's' }
       ], 'Eksekusi adalah pelaksanaan putusan yang telah berkekuatan hukum tetap. Pemulihan aset dan perampasan barang bukti merupakan bagian penting dari penegakan hukum.', pairsHtml);
@@ -887,12 +946,493 @@
   }
 
   /* ================================================================
+     TAHAP 5 — REKONSTRUKSI ALUR PERKARA
+     ================================================================ */
+  function startStage5() {
+    var meta = D.stages[4];
+    var steps = D.order;
+    var total = steps.length;
+    var pool = shuffle(steps.map(function (s, i) { return { i: i, t: s.t }; }));
+    var placed = 0, mistakes = 0;
+    var duration = 90, remaining = duration;
+    var timer = null, finishTimer = null;
+    var locked = false, finished = false;
+    var startedAt = Date.now();
+
+    var head =
+      '<div class="stage-head">' +
+        '<div>' +
+          '<p class="eyebrow">Tahap 5 · ' + meta.kicker + '</p>' +
+          '<h1>' + meta.title + '</h1>' +
+          '<p class="lede">Susun alur penanganan perkara pidana dari laporan masyarakat hingga eksekusi. Klik langkah berikutnya yang benar.</p>' +
+        '</div>' +
+        '<div class="hud">' +
+          hudItem('Langkah', '0/' + total, 's5-count') +
+          hudItem('Salah urut', '0', 's5-miss') +
+          hudItem('Waktu', duration + 's', 's5-time') +
+        '</div>' +
+      '</div>' +
+      '<div class="timebar" id="s5-timebar"><span id="s5-bar"></span></div>';
+
+    var body =
+      '<div class="order-layout">' +
+        '<section class="panel order-timeline">' +
+          '<p class="section-label">Alur penanganan perkara</p>' +
+          '<div class="order-slots" id="s5-slots">' + steps.map(function (_, i) {
+            return '<div class="order-slot' + (i === 0 ? ' current' : '') + '" data-slot="' + i + '">' +
+              '<span class="slot-num">' + (i + 1) + '</span>' +
+              '<span class="slot-text">Menunggu langkah...</span>' +
+            '</div>';
+          }).join('') + '</div>' +
+        '</section>' +
+        '<section class="panel order-pool-panel">' +
+          '<p class="section-label">Pilih langkah berikutnya</p>' +
+          '<div class="order-pool" id="s5-pool">' + pool.map(function (s) {
+            return '<button class="order-item" type="button" data-i="' + s.i + '">' +
+              '<span class="order-dot"></span><span>' + s.t + '</span>' +
+            '</button>';
+          }).join('') + '</div>' +
+          '<div id="s5-feedback"></div>' +
+        '</section>' +
+      '</div>';
+
+    stageShell(meta, head, body);
+
+    $$('#s5-pool .order-item').forEach(function (el) {
+      el.addEventListener('click', function () { pick(el); });
+    });
+
+    function pick(el) {
+      if (locked || finished) return;
+      var i = +el.dataset.i;
+      if (i === placed) {
+        placed++;
+        el.classList.add('used');
+        el.disabled = true;
+        var slot = document.querySelector('.order-slot[data-slot="' + (placed - 1) + '"]');
+        if (slot) {
+          slot.classList.remove('current');
+          slot.classList.add('filled');
+          slot.querySelector('.slot-text').textContent = steps[i].t;
+        }
+        var next = document.querySelector('.order-slot[data-slot="' + placed + '"]');
+        if (next) next.classList.add('current');
+        document.getElementById('s5-count').textContent = placed + '/' + total;
+        document.getElementById('s5-feedback').innerHTML =
+          '<div class="feedback ok"><strong>Langkah ' + placed + ' tepat.</strong> ' + steps[i].why + '</div>';
+        Sound.correct();
+        if (placed === total) finishTimer = setTimeout(finish, 700);
+      } else {
+        mistakes++;
+        document.getElementById('s5-miss').textContent = mistakes;
+        el.classList.add('shake');
+        setTimeout(function () { el.classList.remove('shake'); }, 420);
+        Sound.wrong();
+        document.getElementById('s5-feedback').innerHTML =
+          '<div class="feedback bad"><strong>Belum tepat.</strong> Langkah itu belum menjadi urutan berikutnya. Perhatikan tahapan penanganan perkara.</div>';
+        locked = true;
+        setTimeout(function () { locked = false; }, 350);
+      }
+    }
+
+    function tick() {
+      if (finished) return;
+      remaining -= 0.1;
+      if (remaining <= 0) {
+        remaining = 0;
+        updateTimer();
+        finish();
+        return;
+      }
+      updateTimer();
+    }
+
+    function updateTimer() {
+      var el = document.getElementById('s5-time');
+      var bar = document.getElementById('s5-bar');
+      var wrap = document.getElementById('s5-timebar');
+      if (el) el.textContent = Math.ceil(remaining) + 's';
+      if (bar) bar.style.width = (remaining / duration * 100) + '%';
+      if (wrap) wrap.classList.toggle('low', remaining <= 20);
+    }
+
+    function finish() {
+      if (finished) return;
+      finished = true;
+      clearInterval(timer);
+      clearTimeout(finishTimer);
+      var elapsed = Math.min(duration, Math.round((Date.now() - startedAt) / 1000));
+      var score = clamp(Math.round(100 * placed / total - mistakes * 6), 0, 100);
+      var list = '<div class="mat-note" style="text-align:left">' +
+        '<strong style="color:var(--gold-2)">Alur yang benar</strong>' +
+        '<ol class="help-list" style="margin-top:8px">' + steps.map(function (s) {
+          return '<li><strong>' + s.t + '</strong> — ' + s.why + '</li>';
+        }).join('') + '</ol></div>';
+      finishStage(4, score, [
+        { label: 'Langkah', value: placed + '/' + total, cls: placed === total ? 'good' : '' },
+        { label: 'Salah urut', value: mistakes, cls: mistakes ? 'bad' : '' },
+        { label: 'Waktu', value: elapsed + 's' }
+      ], 'Alur perkara yang benar menjaga legalitas dan akuntabilitas penanganan perkara. Setiap tahap memiliki konsekuensi hukum dan administrasi.', list);
+    }
+
+    timer = setInterval(tick, 100);
+    updateTimer();
+
+    currentCleanup = function () { clearInterval(timer); clearTimeout(finishTimer); };
+  }
+
+  /* ================================================================
+     TAHAP 6 — AUDIT BERKAS
+     ================================================================ */
+  function startStage6() {
+    var meta = D.stages[5];
+    var dossierIndex = 0;
+    var selected = {};
+    var auditScore = 0;
+    var completedDossiers = 0;
+    var locked = false, finished = false;
+    var duration = 85, remaining = duration;
+    var timer = null;
+    var startedAt = Date.now();
+
+    function headHtml() {
+      return '<div class="stage-head">' +
+        '<div>' +
+          '<p class="eyebrow">Tahap 6 · ' + meta.kicker + '</p>' +
+          '<h1>' + meta.title + '</h1>' +
+          '<p class="lede">Tandai pernyataan yang merupakan pelanggaran prosedur. Berkas yang bersih adalah fondasi penuntutan yang kuat.</p>' +
+        '</div>' +
+        '<div class="hud">' +
+          hudItem('Berkas', (dossierIndex + 1) + '/' + D.audits.length) +
+          hudItem('Skor', Math.round(auditScore), 's6-score') +
+          hudItem('Waktu', duration + 's', 's6-time') +
+        '</div>' +
+      '</div>' +
+      '<div class="timebar" id="s6-timebar"><span id="s6-bar"></span></div>';
+    }
+
+    function dotsHtml() {
+      var out = '';
+      for (var i = 0; i < D.audits.length; i++) {
+        out += '<span class="' + (i < dossierIndex ? 'done' : i === dossierIndex ? 'on' : '') + '"></span>';
+      }
+      return out;
+    }
+
+    function render() {
+      var a = D.audits[dossierIndex];
+      var body =
+        '<div class="case-grid">' +
+          '<aside class="panel brief">' +
+            '<div class="brief-label"><span>Audit Kepatuhan</span><span class="brief-no">' + a.no + '</span></div>' +
+            '<h2 class="brief-title">' + a.title + '</h2>' +
+            '<p class="brief-facts">' + a.facts + '</p>' +
+            '<span class="brief-tag">Pengawasan Internal</span>' +
+          '</aside>' +
+          '<section class="panel">' +
+            '<div class="step-dots">' + dotsHtml() + '</div>' +
+            '<p class="section-label">Tandai pernyataan yang melanggar prosedur</p>' +
+            '<div id="s6-body"><div class="ev-list">' + a.items.map(function (item, i) {
+              return '<button class="ev-item" type="button" data-i="' + i + '" aria-pressed="false">' +
+                '<span class="ev-check">' + icon('check') + '</span>' +
+                '<span class="ev-main">' + item.t + '</span>' +
+              '</button>';
+            }).join('') + '</div></div>' +
+            '<div id="s6-feedback"></div>' +
+            '<div class="stage-actions" id="s6-actions"></div>' +
+          '</section>' +
+        '</div>';
+
+      stageShell(meta, headHtml(), body);
+      bind();
+    }
+
+    function bind() {
+      $$('#s6-body .ev-item').forEach(function (el) {
+        el.addEventListener('click', function () {
+          if (locked) return;
+          var i = el.dataset.i;
+          if (selected[i]) delete selected[i]; else selected[i] = true;
+          el.classList.toggle('selected');
+          el.setAttribute('aria-pressed', selected[i] ? 'true' : 'false');
+          Sound.click();
+        });
+      });
+      var actions = document.getElementById('s6-actions');
+      actions.innerHTML = '<button class="btn btn-gold btn-small" id="s6-submit" type="button">Periksa Audit</button>';
+      document.getElementById('s6-submit').onclick = evaluate;
+    }
+
+    function evaluate() {
+      if (locked) return;
+      locked = true;
+      var a = D.audits[dossierIndex];
+      var violations = a.items.filter(function (x) { return x.violation; }).length;
+      var per = 50 / violations;
+      var picked = 0, falsePos = 0;
+
+      $$('#s6-body .ev-item').forEach(function (el) {
+        var i = +el.dataset.i;
+        var item = a.items[i];
+        var pick = !!selected[i];
+        el.classList.add('locked');
+        if (pick && item.violation) {
+          picked++;
+          el.classList.add('correct');
+          markEvidence(el, 'Pelanggaran', false);
+        } else if (pick && !item.violation) {
+          falsePos++;
+          el.classList.add('incorrect');
+          markEvidence(el, 'Bukan pelanggaran', true);
+        } else if (!pick && item.violation) {
+          el.classList.add('missed');
+          markEvidence(el, 'Terlewat', true);
+        }
+        if (pick || item.violation) appendWhy(el, item.why);
+      });
+
+      var pts = clamp(per * (picked - falsePos), 0, 50);
+      auditScore += pts;
+      completedDossiers++;
+      var scoreEl = document.getElementById('s6-score');
+      if (scoreEl) scoreEl.textContent = Math.round(auditScore);
+      var tone = pts >= 40 ? 'ok' : pts >= 20 ? '' : 'bad';
+      var note = falsePos > 0
+        ? 'Ada pernyataan sah yang ikut ditandai.'
+        : picked < violations
+          ? 'Masih ada pelanggaran yang terlewat.'
+          : 'Semua pelanggaran berhasil ditandai.';
+      document.getElementById('s6-feedback').innerHTML =
+        '<div class="feedback ' + tone + '"><strong>' + Math.round(pts) + ' / 50 poin.</strong> ' + note + '</div>';
+
+      var actions = document.getElementById('s6-actions');
+      actions.innerHTML = '<button class="btn btn-gold btn-small" id="s6-next" type="button">' +
+        (dossierIndex < D.audits.length - 1 ? 'Berkas Berikutnya' : 'Selesaikan Tahap') + '</button>';
+      document.getElementById('s6-next').onclick = function () {
+        Sound.click();
+        if (dossierIndex < D.audits.length - 1) {
+          dossierIndex++;
+          selected = {};
+          locked = false;
+          render();
+        } else {
+          finish();
+        }
+      };
+      if (pts >= 40) Sound.correct(); else Sound.wrong();
+    }
+
+    function tick() {
+      if (finished) return;
+      remaining -= 0.1;
+      if (remaining <= 0) {
+        remaining = 0;
+        updateTimer();
+        finish();
+        return;
+      }
+      updateTimer();
+    }
+
+    function updateTimer() {
+      var el = document.getElementById('s6-time');
+      var bar = document.getElementById('s6-bar');
+      var wrap = document.getElementById('s6-timebar');
+      if (el) el.textContent = Math.ceil(remaining) + 's';
+      if (bar) bar.style.width = (remaining / duration * 100) + '%';
+      if (wrap) wrap.classList.toggle('low', remaining <= 20);
+    }
+
+    function finish() {
+      if (finished) return;
+      finished = true;
+      clearInterval(timer);
+      var elapsed = Math.min(duration, Math.round((Date.now() - startedAt) / 1000));
+      finishStage(5, auditScore, [
+        { label: 'Berkas', value: completedDossiers + '/' + D.audits.length, cls: completedDossiers === D.audits.length ? 'good' : '' },
+        { label: 'Skor audit', value: Math.round(auditScore) + '/100', cls: auditScore >= 70 ? 'good' : auditScore < 40 ? 'bad' : '' },
+        { label: 'Waktu', value: elapsed + 's' }
+      ], 'Audit berkas memastikan prosedur penanganan perkara dipatuhi. Pelanggaran sekecil apa pun dapat merusak alat bukti dan kepercayaan publik.');
+    }
+
+    timer = setInterval(tick, 100);
+    updateTimer();
+    render();
+
+    currentCleanup = function () { clearInterval(timer); };
+  }
+
+  /* ================================================================
+     TAHAP 7 — MANAJEMEN KRISIS
+     ================================================================ */
+  function startStage7() {
+    var meta = D.stages[6];
+    var index = 0;
+    var correct = 0, wrong = 0;
+    var answers = [];
+    var remaining = 20, timer = null;
+    var locked = false, finished = false;
+
+    function headHtml() {
+      return '<div class="stage-head">' +
+        '<div>' +
+          '<p class="eyebrow">Tahap 7 · ' + meta.kicker + '</p>' +
+          '<h1>' + meta.title + '</h1>' +
+          '<p class="lede">Empat situasi krisis, satu keputusan terbaik untuk setiap situasi. Jaga stabilitas dan integritas lembaga.</p>' +
+        '</div>' +
+        '<div class="hud">' +
+          hudItem('Krisis', (index + 1) + '/' + D.crisis.length, 's7-count') +
+          hudItem('Skor', Math.round(correct / D.crisis.length * 100), 's7-score') +
+          hudItem('Stabilitas', clamp(100 - wrong * 25, 0, 100) + '%', 's7-stability') +
+        '</div>' +
+      '</div>';
+    }
+
+    function render() {
+      var c = D.crisis[index];
+      var dots = D.crisis.map(function (_, i) {
+        var cls = answers[i] === true ? 'ok' : answers[i] === false ? 'no' : i === index ? 'on' : '';
+        return '<span class="' + cls + '"></span>';
+      }).join('');
+
+      var body =
+        '<div class="q-meta">' +
+          '<div class="q-dots" id="s7-dots">' + dots + '</div>' +
+          '<div class="q-timer" id="s7-timer">20s</div>' +
+        '</div>' +
+        '<div class="crisis-board">' +
+          '<div class="crisis-card">' +
+            '<span class="crisis-severity">' + c.severity + '</span>' +
+            '<h2>' + c.title + '</h2>' +
+            '<p>' + c.text + '</p>' +
+            '<div class="verdict-stamp" id="s7-stamp"></div>' +
+          '</div>' +
+          '<div class="crisis-meter-label"><span>Stabilitas lembaga</span><strong id="s7-meter-text">' + clamp(100 - wrong * 25, 0, 100) + '%</strong></div>' +
+          '<div class="crisis-meter"><span id="s7-meter" style="width:' + clamp(100 - wrong * 25, 0, 100) + '%"></span></div>' +
+          '<div class="quiz-options" id="s7-opts">' + c.opts.map(function (o, i) {
+            return '<button class="q-opt" type="button" data-i="' + i + '">' +
+              '<span class="key">' + (i + 1) + '</span><span>' + o.t + '</span>' +
+            '</button>';
+          }).join('') + '</div>' +
+          '<div id="s7-feedback"></div>' +
+          '<div class="stage-actions" id="s7-actions"></div>' +
+        '</div>';
+
+      stageShell(meta, headHtml(), body);
+      $$('#s7-opts .q-opt').forEach(function (el) {
+        el.addEventListener('click', function () { answer(+el.dataset.i); });
+      });
+      remaining = 20;
+      updateTimer();
+      startTimer();
+    }
+
+    function startTimer() {
+      clearInterval(timer);
+      timer = setInterval(function () {
+        if (locked || finished) return;
+        remaining -= 0.1;
+        if (remaining <= 0) {
+          remaining = 0;
+          updateTimer();
+          answer(-1);
+          return;
+        }
+        updateTimer();
+      }, 100);
+    }
+
+    function updateTimer() {
+      var el = document.getElementById('s7-timer');
+      if (!el) return;
+      el.textContent = Math.ceil(remaining) + 's';
+      el.classList.toggle('low', remaining <= 7);
+    }
+
+    function answer(pick) {
+      if (locked || finished) return;
+      locked = true;
+      clearInterval(timer);
+      var c = D.crisis[index];
+      var isCorrect = pick >= 0 && c.opts[pick].correct;
+      answers[index] = isCorrect;
+      if (isCorrect) { correct++; Sound.correct(); } else { wrong++; Sound.wrong(); }
+
+      $$('#s7-opts .q-opt').forEach(function (el) {
+        var i = +el.dataset.i;
+        el.classList.add('locked');
+        if (c.opts[i].correct) el.classList.add('correct');
+        else if (i === pick) el.classList.add('incorrect');
+        else el.classList.add('dim');
+      });
+
+      var stamp = document.getElementById('s7-stamp');
+      stamp.className = 'verdict-stamp show' + (isCorrect ? '' : ' bad');
+      stamp.textContent = isCorrect ? 'Keputusan Tepat' : 'Kurang Tepat';
+      if (stamp.parentNode) stamp.parentNode.classList.add('has-stamp');
+
+      var dot = document.querySelectorAll('#s7-dots span')[index];
+      if (dot) dot.className = isCorrect ? 'ok' : 'no';
+      var chosen = pick >= 0 ? c.opts[pick] : null;
+      document.getElementById('s7-feedback').innerHTML =
+        '<div class="feedback ' + (isCorrect ? 'ok' : 'bad') + '"><strong>' +
+        (isCorrect ? 'Keputusan tepat.' : pick < 0 ? 'Waktu habis.' : 'Keputusan kurang tepat.') + '</strong> ' +
+        (chosen ? chosen.why : 'Waktu habis sebelum keputusan diambil.') +
+        (isCorrect ? '' : ' Pilihan terbaik: <strong>' + c.opts.filter(function (o) { return o.correct; })[0].t + '</strong>.') + '</div>';
+
+      var stability = clamp(100 - wrong * 25, 0, 100);
+      document.getElementById('s7-score').textContent = Math.round(correct / D.crisis.length * 100);
+      document.getElementById('s7-stability').textContent = stability + '%';
+      document.getElementById('s7-meter-text').textContent = stability + '%';
+      document.getElementById('s7-meter').style.width = stability + '%';
+      document.getElementById('s7-meter').className = stability >= 70 ? '' : stability >= 40 ? 'warn' : 'bad';
+
+      var actions = document.getElementById('s7-actions');
+      actions.innerHTML = '<button class="btn btn-gold btn-small" id="s7-next" type="button">' +
+        (index < D.crisis.length - 1 ? 'Krisis Berikutnya' : 'Selesaikan Tahap') + '</button>';
+      document.getElementById('s7-next').onclick = function () {
+        Sound.click();
+        index++;
+        if (index >= D.crisis.length) { finish(); return; }
+        locked = false;
+        render();
+      };
+    }
+
+    function finish() {
+      if (finished) return;
+      finished = true;
+      clearInterval(timer);
+      var score = correct / D.crisis.length * 100;
+      var stability = clamp(100 - wrong * 25, 0, 100);
+      finishStage(6, score, [
+        { label: 'Krisis tertangani', value: correct + '/' + D.crisis.length, cls: correct === D.crisis.length ? 'good' : correct < 2 ? 'bad' : '' },
+        { label: 'Stabilitas', value: stability + '%', cls: stability >= 70 ? 'good' : stability < 40 ? 'bad' : '' },
+        { label: 'Skor', value: Math.round(score) + '/100' }
+      ], 'Kepemimpinan krisis menuntut kecepatan, integritas, dan koordinasi. Keputusan yang tepat menjaga kepercayaan publik dan marwah lembaga.');
+    }
+
+    currentKeyHandler = function (ev) {
+      var n = parseInt(ev.key, 10);
+      if (n >= 1 && n <= 4 && !locked) {
+        ev.preventDefault();
+        answer(n - 1);
+      }
+    };
+
+    render();
+
+    currentCleanup = function () { clearInterval(timer); };
+  }
+
+  /* ================================================================
      PETA KARIER & RAPOR
      ================================================================ */
   function renderMap() {
     var total = totalScore();
     var done = completedCount();
-    var rank = rankFor(total);
+    var rank = careerRank();
+    var pred = predikatFor();
 
     var cards = D.stages.map(function (s, i) {
       var sc = state.scores[i];
@@ -910,6 +1450,7 @@
           '<span class="stage-state">' + stateLabel + '</span>' +
         '</div>' +
         '<div class="stage-body">' +
+          '<p class="stage-role">' + s.role + '</p>' +
           '<p class="stage-kicker">' + s.kicker + '</p>' +
           '<h2>' + s.title + '</h2>' +
           '<p class="stage-desc">' + s.desc + '</p>' +
@@ -928,18 +1469,19 @@
       '<div class="map-head">' +
         '<div>' +
           '<p class="eyebrow">Peta Karier</p>' +
-          '<h1 class="map-title">Hari Pertama di Kejaksaan</h1>' +
-          '<p class="map-sub">Selesaikan empat tahap untuk menguji pemahamanmu tentang tugas dan fungsi kejaksaan. Setiap tahap bernilai maksimal 100 poin.</p>' +
+          '<h1 class="map-title">Jalur Karier Adhyaksa</h1>' +
+          '<p class="map-sub">Selesaikan delapan jenjang karier, dari Jaksa Fungsional hingga Jaksa Agung RI. Setiap tahap bernilai maksimal 100 poin.</p>' +
         '</div>' +
         '<div class="map-status">' +
-          '<div class="rank-chip"><span>Pangkat saat ini</span><strong>' + rank.name + '</strong></div>' +
-          '<div class="total-chip"><span>Total skor</span><strong>' + total + ' / 400</strong></div>' +
+          '<div class="rank-chip"><span>Jabatan saat ini</span><strong>' + rank.name + '</strong></div>' +
+          '<div class="total-chip"><span>Total skor</span><strong>' + total + ' / ' + (D.stages.length * 100) + '</strong></div>' +
+          '<div class="predikat-chip"><span>Predikat kinerja</span><strong>' + pred.name + '</strong></div>' +
         '</div>' +
       '</div>' +
       '<div class="stage-grid">' + cards + '</div>' +
       '<div class="map-foot">' +
         '<button class="btn btn-ghost btn-small" id="map-material" type="button">Lihat Materi</button>' +
-        '<button class="btn btn-gold btn-small" id="map-final" type="button"' + (done < 4 ? ' disabled' : '') + '>Lihat Rapor Karier</button>' +
+        '<button class="btn btn-gold btn-small" id="map-final" type="button"' + (done < D.stages.length ? ' disabled' : '') + '>Lihat Rapor Karier</button>' +
       '</div>';
 
     $$('[data-stage]', mapRoot).forEach(function (btn) {
@@ -955,16 +1497,23 @@
 
   function renderFinal() {
     var total = totalScore();
-    var rank = rankFor(total);
+    var done = completedCount();
+    var rank = careerRank();
+    var pred = predikatFor();
+    var max = D.stages.length * 100;
+    var title = done === D.stages.length
+      ? 'Karier puncak: <em>' + rank.name + '</em>'
+      : 'Kamu menjabat sebagai <em>' + rank.name + '</em>';
 
     finalRoot.innerHTML =
       '<div class="final-wrap">' +
         '<div class="final-hero">' +
           '<div class="rank-badge">' + icon('scale') + '</div>' +
           '<p class="eyebrow" style="justify-content:center">Rapor Karier</p>' +
-          '<h1 class="final-title">Kamu diangkat sebagai <em>' + rank.name + '</em></h1>' +
+          '<h1 class="final-title">' + title + '</h1>' +
           '<p class="final-sub">' + rank.desc + '</p>' +
-          '<div class="final-score"><strong>' + total + '</strong><span>/ 400 poin</span></div>' +
+          '<div class="final-predikat">Predikat <strong>' + pred.name + '</strong> · ' + pred.desc + '</div>' +
+          '<div class="final-score"><strong>' + total + '</strong><span>/ ' + max + ' poin</span></div>' +
         '</div>' +
         '<div class="stage-bars">' + D.stages.map(function (s, i) {
           var v = state.scores[i] || 0;
@@ -985,7 +1534,7 @@
     requestAnimationFrame(function () {
       $$('.bar-fill', finalRoot).forEach(function (b) { b.style.width = b.dataset.w + '%'; });
     });
-    if (total >= 240) { confetti(); Sound.fanfare(); }
+    if (total >= max * 0.6) { confetti(); Sound.fanfare(); }
 
     document.getElementById('final-map').onclick = function () { Sound.click(); renderMap(); showScreen('screen-map'); };
     document.getElementById('final-material').onclick = function () { Sound.click(); openModal(materialHtml()); };
@@ -995,7 +1544,7 @@
   function confirmReset() {
     openModal(
       '<h2>Mulai dari awal?</h2>' +
-      '<p class="modal-lede">Seluruh skor tahap akan dihapus dan kamu memulai karier sebagai Jaksa muda dari tahap pertama.</p>' +
+      '<p class="modal-lede">Seluruh skor delapan tahap akan dihapus dan kamu memulai karier sebagai Jaksa Fungsional dari tahap pertama.</p>' +
       '<div class="result-actions" style="justify-content:flex-start">' +
         '<button class="btn btn-ghost btn-small" id="reset-cancel" type="button">Batal</button>' +
         '<button class="btn btn-gold btn-small" id="reset-ok" type="button">Ya, mulai ulang</button>' +
@@ -1003,7 +1552,7 @@
     );
     document.getElementById('reset-cancel').onclick = closeModal;
     document.getElementById('reset-ok').onclick = function () {
-      state.scores = [null, null, null, null];
+      state.scores = D.stages.map(function () { return null; });
       save();
       closeModal();
       renderMap();
@@ -1015,6 +1564,10 @@
     var m = D.material;
     return '<h2>Tugas &amp; Fungsi Kejaksaan</h2>' +
       '<p class="modal-lede">' + m.intro + '</p>' +
+      '<h3>Jenjang karier</h3>' +
+      '<div class="mat-grid">' + m.career.map(function (d) {
+        return '<div class="mat-item"><h4>' + d.h + '</h4><p>' + d.p + '</p></div>';
+      }).join('') + '</div>' +
       '<h3>Fungsi utama</h3>' +
       '<div class="mat-grid">' + m.duties.map(function (d) {
         return '<div class="mat-item"><h4>' + d.h + '</h4><p>' + d.p + '</p></div>';
@@ -1028,12 +1581,9 @@
         return '<div class="mat-item"><h4>' + d.h + '</h4><p>' + d.p + '</p></div>';
       }).join('') + '</div>' +
       '<h3>Cara bermain</h3>' +
-      '<ul class="help-list">' +
-        '<li><strong>Verifikasi Laporan</strong> — seret kartu laporan ke bidang yang tepat, atau ketuk bidangnya.</li>' +
-        '<li><strong>Berkas Penuntutan</strong> — pilih alat bukti yang sah lalu tentukan pasal yang tepat.</li>' +
-        '<li><strong>Ruang Sidang</strong> — jawab 10 pertanyaan sebelum waktu habis.</li>' +
-        '<li><strong>Eksekusi &amp; Pemulihan Aset</strong> — cocokkan putusan dengan tindakan eksekusi yang benar.</li>' +
-      '</ul>' +
+      '<ul class="help-list">' + m.howto.map(function (h) {
+        return '<li><strong>' + h.h + '</strong> — ' + h.p + '</li>';
+      }).join('') + '</ul>' +
       '<p class="mat-note">Acuan: UU No. 16 Tahun 2004 tentang Kejaksaan Republik Indonesia jo. UU No. 11 Tahun 2021. Game ini dibuat untuk edukasi dan bukan simulasi hukum resmi.</p>';
   }
 
@@ -1064,6 +1614,10 @@
     else if (n === 2) startStage2();
     else if (n === 3) startStage3();
     else if (n === 4) startStage4();
+    else if (n === 5) startStage5();
+    else if (n === 6) startStage6();
+    else if (n === 7) startStage7();
+    else if (n === 8) startStage8();
   }
 
   /* ---------------- suara ---------------- */

@@ -99,6 +99,21 @@ window.GAME_DATA = {
       id: 'R-15', cat: 'was', title: 'Laporan pungutan liar',
       text: 'Masyarakat mengeluh adanya pungutan tidak resmi saat mengurus surat di kantor kejaksaan.',
       why: 'Pengawasan internal menindak pelanggaran yang dilakukan pegawai kejaksaan.'
+    },
+    {
+      id: 'R-16', cat: 'pidsus', title: 'Gratifikasi izin tambang',
+      text: 'Seorang pejabat diduga menerima fasilitas mewah dari perusahaan yang mengurus izin tambang di daerahnya.',
+      why: 'Gratifikasi yang terkait kewenangan pejabat merupakan ranah Pidsus.'
+    },
+    {
+      id: 'R-17', cat: 'pidum', title: 'Penipuan investasi online',
+      text: 'Korban melaporkan investasi bodong yang menjanjikan keuntungan tetap. Pelaku mengumpulkan dana dari ratusan peserta.',
+      why: 'Penipuan merupakan tindak pidana umum yang ditangani Pidum.'
+    },
+    {
+      id: 'R-18', cat: 'datun', title: 'Gugatan ganti rugi aset daerah',
+      text: 'Pemerintah daerah menggugat pihak swasta yang menempati lahan aset daerah tanpa perjanjian.',
+      why: 'Sengketa perdata atas aset daerah ditangani Datun.'
     }
   ],
 
@@ -143,6 +158,27 @@ window.GAME_DATA = {
         { t: 'Pasal 112 ayat (2) UU No. 35 Tahun 2009 tentang Narkotika', correct: true, why: 'Menguasai atau menyimpan narkotika golongan I memenuhi unsur Pasal 112.' },
         { t: 'Pasal 362 KUHP tentang pencurian', correct: false, why: 'Tidak ada unsur pengambilan barang milik orang lain.' },
         { t: 'Pasal 2 UU Tipikor', correct: false, why: 'Tidak ada penyalahgunaan kewenangan atau kerugian keuangan negara.' }
+      ]
+    },
+    {
+      no: 'BP/031/Pidsus/2026',
+      title: 'Pencucian Uang Hasil Investasi Bodong',
+      unit: 'Tindak Pidana Khusus',
+      facts: 'Tersangka mengumpulkan dana masyarakat melalui investasi fiktif, lalu memindahkan dana ke beberapa rekening perusahaan cangkang. Penyidik menemukan aliran dana ke pembelian properti mewah.',
+      evidence: [
+        { t: 'Keterangan para korban investasi', valid: true, why: 'Keterangan korban menjelaskan modus dan kerugian yang dialami.' },
+        { t: 'Rekening koran dan mutasi antarrekening', valid: true, why: 'Menunjukkan aliran dana dari korban ke rekening tersangka.' },
+        { t: 'Akta pendirian perusahaan cangkang', valid: true, why: 'Membuktikan keberadaan kendaraan usaha yang digunakan untuk menyamarkan dana.' },
+        { t: 'Laporan analisis transaksi keuangan dari PPATK', valid: true, why: 'Analisis transaksi keuangan membantu melacak pola pencucian uang.' },
+        { t: 'Bukti pembelian properti mewah', valid: true, why: 'Menunjukkan harta yang diduga berasal dari hasil tindak pidana.' },
+        { t: 'Selebaran promosi tanpa izin OJK', valid: false, why: 'Selebaran saja tidak membuktikan aliran dana; perlu dikaitkan dengan bukti lain.' },
+        { t: 'Keterangan saksi yang hanya mendengar kabar', valid: false, why: 'Keterangan tidak langsung tanpa dukungan bukti lain bersifat lemah.' },
+        { t: 'Dokumen keuangan tanpa tanda tangan dan tidak dapat diverifikasi', valid: false, why: 'Dokumen yang tidak dapat diverifikasi tidak layak dijadikan alat bukti.' }
+      ],
+      articles: [
+        { t: 'Pasal 3 UU No. 8 Tahun 2010 tentang TPPU', correct: true, why: 'Unsur menyembunyikan atau menyamarkan asal-usul harta kekayaan hasil tindak pidana terpenuhi.' },
+        { t: 'Pasal 378 KUHP tentang penipuan', correct: false, why: 'Penipuan dapat menjadi tindak pidana asal, tetapi fokus berkas ini adalah pencucian uangnya.' },
+        { t: 'Pasal 372 KUHP tentang penggelapan', correct: false, why: 'Dana tidak dititipkan kepada tersangka, melainkan dihimpun melalui investasi fiktif.' }
       ]
     }
   ],
@@ -247,6 +283,26 @@ window.GAME_DATA = {
         { t: 'Integritas, Profesional, dan Sinergi', correct: false }
       ],
       why: 'Tri Krama Adhyaksa meliputi Satya (kesetiaan), Adhi (keutamaan), dan Wicaksana (kebijaksanaan).'
+    },
+    {
+      q: 'Kepala Cabang Kejaksaan Negeri (Kacabjari) bertanggung jawab kepada...',
+      opts: [
+        { t: 'Kepala Kejaksaan Negeri', correct: true },
+        { t: 'Jaksa Agung', correct: false },
+        { t: 'Kepala Kejaksaan Tinggi', correct: false },
+        { t: 'Menteri Hukum', correct: false }
+      ],
+      why: 'Cabang Kejaksaan Negeri merupakan bagian dari Kejaksaan Negeri, sehingga Kacabjari bertanggung jawab kepada Kepala Kejaksaan Negeri.'
+    },
+    {
+      q: 'Tahap pra-penuntutan dalam perkara pidana dilakukan oleh...',
+      opts: [
+        { t: 'Jaksa Penuntut Umum', correct: true },
+        { t: 'Penyidik Kepolisian', correct: false },
+        { t: 'Hakim Pengadilan Negeri', correct: false },
+        { t: 'Panitera Pengadilan', correct: false }
+      ],
+      why: 'Pra-penuntutan dilakukan oleh JPU untuk meneliti kelengkapan berkas sebelum pelimpahan ke pengadilan.'
     }
   ],
 
@@ -280,42 +336,346 @@ window.GAME_DATA = {
       a: 'Terpidana penjara', ai: 'lock',
       b: 'Dikirim ke LAPAS', bi: 'lock',
       why: 'Eksekusi pidana penjara dilaksanakan di lembaga pemasyarakatan.'
+    },
+    {
+      a: 'Restitusi', ai: 'user',
+      b: 'Korban tindak pidana', bi: 'user',
+      why: 'Restitusi adalah ganti kerugian yang dibayarkan kepada korban atau keluarganya.'
+    },
+    {
+      a: 'Pidana tambahan', ai: 'gavel',
+      b: 'Pencabutan hak tertentu', bi: 'gavel',
+      why: 'Pidana tambahan dapat berupa pencabutan hak tertentu, perampasan barang, dan pengumuman putusan.'
+    }
+  ],
+
+  order: [
+    { t: 'Laporan atau pengaduan masyarakat diterima', why: 'Laporan menjadi pintu masuk penanganan perkara.' },
+    { t: 'Penyelidikan untuk mencari bukti awal', why: 'Penyelidikan menentukan apakah ada peristiwa pidana yang layak ditindaklanjuti.' },
+    { t: 'Penyidikan dan penetapan tersangka', why: 'Penyidikan mengumpulkan alat bukti dan menetapkan tersangka.' },
+    { t: 'Pra-penuntutan oleh Jaksa Penuntut Umum', why: 'JPU meneliti kelengkapan berkas sebelum pelimpahan.' },
+    { t: 'Pelimpahan tersangka dan barang bukti kepada JPU', why: 'Tanggung jawab penanganan perkara beralih kepada JPU.' },
+    { t: 'Dakwaan dibacakan di persidangan', why: 'Dakwaan menjadi dasar pemeriksaan perkara di pengadilan.' },
+    { t: 'Putusan berkekuatan hukum tetap', why: 'Putusan yang tidak lagi dapat diupayakan hukum menjadi dasar eksekusi.' },
+    { t: 'Eksekusi putusan oleh Jaksa', why: 'Jaksa melaksanakan putusan yang telah berkekuatan hukum tetap.' }
+  ],
+
+  audits: [
+    {
+      no: 'AUD/01/Pidsus/2026',
+      title: 'Audit Berkas Korupsi Dana Desa',
+      facts: 'Berkas dugaan korupsi dana desa senilai Rp1,2 miliar telah dilimpahkan ke pengadilan. Tim pengawasan menemukan sejumlah catatan dalam proses penanganan.',
+      items: [
+        { t: 'Tersangka diperiksa tanpa diberitahu hak didampingi penasihat hukum', violation: true, why: 'Hak tersangka untuk didampingi penasihat hukum wajib diberitahukan.' },
+        { t: 'Penyidik menyita dokumen tanpa surat izin pengadilan', violation: true, why: 'Penyitaan memerlukan izin pengadilan, kecuali keadaan mendesak yang harus segera dilaporkan.' },
+        { t: 'JPU melimpahkan berkas tanpa penelitian pra-penuntutan', violation: true, why: 'Pra-penuntutan wajib untuk memastikan kelengkapan berkas.' },
+        { t: 'Tersangka didampingi penasihat hukum saat pemeriksaan', violation: false, why: 'Pendampingan penasihat hukum adalah hak tersangka.' },
+        { t: 'Dakwaan dibacakan di sidang pengadilan', violation: false, why: 'Pembacaan dakwaan adalah bagian dari proses persidangan.' },
+        { t: 'JPU menuntut pidana penjara dan denda', violation: false, why: 'Tuntutan pidana merupakan kewenangan JPU.' },
+        { t: 'Hakim memutus berdasarkan keyakinan dan alat bukti', violation: false, why: 'Putusan harus berdasarkan keyakinan hakim yang didukung alat bukti yang sah.' },
+        { t: 'Eksekusi dilakukan sebelum putusan berkekuatan hukum tetap', violation: true, why: 'Eksekusi hanya dapat dilakukan setelah putusan berkekuatan hukum tetap, kecuali yang ditentukan undang-undang.' }
+      ]
+    },
+    {
+      no: 'AUD/02/Pidum/2026',
+      title: 'Audit Berkas Narkotika',
+      facts: 'Berkas perkara kepemilikan narkotika golongan I dengan barang bukti 250 gram sabu. Tim pengawasan memeriksa kepatuhan prosedur.',
+      items: [
+        { t: 'Penyadapan dilakukan tanpa izin pengadilan', violation: true, why: 'Penyadapan memerlukan izin pengadilan.' },
+        { t: 'Tersangka ditahan 40 hari tanpa perpanjangan', violation: true, why: 'Penahanan awal 20 hari dan perpanjangan 40 hari harus melalui izin pejabat berwenang.' },
+        { t: 'Barang bukti narkotika tidak disegel dan tidak dicatat', violation: true, why: 'Barang bukti wajib disegel dan dicatat agar rantai bukti terjaga.' },
+        { t: 'Uji laboratorium forensik dilakukan', violation: false, why: 'Uji laboratorium membuktikan jenis dan berat narkotika.' },
+        { t: 'Saksi diperiksa dengan tidak disumpah', violation: false, why: 'Pemeriksaan saksi pada tahap penyidikan umumnya dilakukan tanpa sumpah, kecuali ada alasan tertentu.' },
+        { t: 'JPU membacakan dakwaan di persidangan', violation: false, why: 'Pembacaan dakwaan adalah bagian dari penuntutan.' },
+        { t: 'JPU mengajukan kasasi sebelum putusan berkekuatan hukum tetap', violation: true, why: 'Kasasi diajukan setelah putusan tingkat akhir dan dalam tenggat yang ditentukan.' },
+        { t: 'Terpidana dikirim ke LAPAS setelah putusan berkekuatan hukum tetap', violation: false, why: 'Eksekusi pidana penjara dilakukan setelah putusan berkekuatan hukum tetap.' }
+      ]
+    }
+  ],
+
+  crisis: [
+    {
+      title: 'Kebakaran di Gudang Barang Bukti',
+      severity: 'Kritis',
+      text: 'Api muncul di gudang barang bukti. Sejumlah barang bukti perkara besar terancam rusak. Apa tindakan pertama yang paling tepat?',
+      opts: [
+        { t: 'Evakuasi barang bukti yang masih bisa diselamatkan, hubungi pemadam, dan buat berita acara', correct: true, why: 'Keselamatan, penyelamatan barang bukti, dan dokumentasi adalah prioritas.' },
+        { t: 'Menunggu perintah Jaksa Agung sebelum bertindak', correct: false, why: 'Krisis membutuhkan tindakan cepat; atasan dapat diinformasikan sambil bertindak.' },
+        { t: 'Mengumumkan insiden ke media sosial agar publik tahu', correct: false, why: 'Informasi yang belum terverifikasi dapat menimbulkan kepanikan.' },
+        { t: 'Memindahkan barang bukti ke rumah pejabat terdekat', correct: false, why: 'Pemindahan harus melalui prosedur dan menjaga rantai bukti.' }
+      ]
+    },
+    {
+      title: 'Oknum Jaksa Diduga Menerima Suap',
+      severity: 'Tinggi',
+      text: 'Seorang jaksa dilaporkan menerima uang dari pihak yang berperkara. Apa langkah yang paling tepat?',
+      opts: [
+        { t: 'Laporkan ke Pengawasan Internal dan hentikan penanganan perkara oleh yang bersangkutan', correct: true, why: 'Integritas dan imparsialitas harus dijaga melalui mekanisme pengawasan.' },
+        { t: 'Selesaikan secara kekeluargaan agar nama lembaga tidak tercoreng', correct: false, why: 'Pelanggaran tidak boleh ditutupi; proses etik harus berjalan.' },
+        { t: 'Diamkan sampai ada bukti yang benar-benar kuat', correct: false, why: 'Diam dapat memperbesar risiko dan merusak kepercayaan publik.' },
+        { t: 'Minta uang dikembalikan lalu beri sanksi lisan', correct: false, why: 'Pengembalian uang tidak menghapus dugaan pelanggaran.' }
+      ]
+    },
+    {
+      title: 'Demo Massa Menuntut Penuntasan Kasus',
+      severity: 'Sedang',
+      text: 'Massa berunjuk rasa menuntut perkara segera dituntaskan. Apa respons yang paling tepat?',
+      opts: [
+        { t: 'Terima perwakilan, jelaskan tahapan perkara, dan pastikan proses sesuai prosedur', correct: true, why: 'Komunikasi publik yang transparan dan tetap berpegang pada prosedur.' },
+        { t: 'Janjikan vonis tertentu agar massa bubar', correct: false, why: 'Penuntutan tidak boleh dipengaruhi tekanan atau janji politik.' },
+        { t: 'Bubarkan paksa tanpa koordinasi aparat keamanan', correct: false, why: 'Tindakan represif tanpa koordinasi berisiko melanggar hak dan memperbesar konflik.' },
+        { t: 'Abaikan karena massa tidak memahami hukum', correct: false, why: 'Aspirasi publik perlu dijawab dengan penjelasan yang baik.' }
+      ]
+    },
+    {
+      title: 'Data Perkara Bocor ke Publik',
+      severity: 'Tinggi',
+      text: 'Dokumen perkara yang bersifat rahasia beredar di grup percakapan. Apa tindakan yang paling tepat?',
+      opts: [
+        { t: 'Audit akses, perketat keamanan data, dan koordinasikan dengan tim TI', correct: true, why: 'Kebocoran harus dihentikan, ditelusuri, dan dicegah berulang.' },
+        { t: 'Hapus semua data perkara agar tidak ada yang bocor lagi', correct: false, why: 'Penghapusan data dapat merusak berkas dan menghilangkan bukti.' },
+        { t: 'Umumkan nama terduga pembocor tanpa proses pemeriksaan', correct: false, why: 'Penetapan pelanggaran harus melalui proses yang sah.' },
+        { t: 'Biarkan karena data sudah terlanjur tersebar', correct: false, why: 'Pembiaran memperbesar dampak dan tidak menyelesaikan akar masalah.' }
+      ]
+    }
+  ],
+
+  exam: [
+    {
+      q: 'Kejaksaan sebagai dominus litis dalam sistem peradilan pidana berarti...',
+      opts: [
+        { t: 'Mengendalikan perkara dan menentukan apakah perkara diajukan ke pengadilan', correct: true },
+        { t: 'Menjatuhkan putusan akhir atas perkara pidana', correct: false },
+        { t: 'Menjadi penasihat hukum bagi terdakwa', correct: false },
+        { t: 'Menjadi satu-satunya penyidik seluruh perkara pidana', correct: false }
+      ],
+      why: 'Sebagai dominus litis, Kejaksaan mengendalikan proses perkara, termasuk menentukan layak atau tidaknya perkara diajukan ke pengadilan.'
+    },
+    {
+      q: 'Perbedaan utama penyelidikan dan penyidikan adalah...',
+      opts: [
+        { t: 'Penyelidikan mencari bukti awal, sedangkan penyidikan mengumpulkan alat bukti dan menetapkan tersangka', correct: true },
+        { t: 'Penyelidikan dilakukan hakim, sedangkan penyidikan dilakukan jaksa', correct: false },
+        { t: 'Penyelidikan hanya untuk perkara perdata', correct: false },
+        { t: 'Keduanya sama saja, hanya berbeda istilah', correct: false }
+      ],
+      why: 'Penyelidikan mencari dan menemukan peristiwa yang diduga pidana; penyidikan mengumpulkan alat bukti dan mencari tersangka.'
+    },
+    {
+      q: 'Tahap pra-penuntutan dalam perkara pidana dilakukan oleh...',
+      opts: [
+        { t: 'Jaksa Penuntut Umum', correct: true },
+        { t: 'Penyidik Kepolisian', correct: false },
+        { t: 'Hakim Pengadilan Negeri', correct: false },
+        { t: 'Oditur Militer', correct: false }
+      ],
+      why: 'Pra-penuntutan dilakukan JPU untuk meneliti kelengkapan berkas sebelum pelimpahan ke pengadilan.'
+    },
+    {
+      q: 'Kepala Cabang Kejaksaan Negeri (Kacabjari) bertanggung jawab kepada...',
+      opts: [
+        { t: 'Kepala Kejaksaan Negeri', correct: true },
+        { t: 'Jaksa Agung', correct: false },
+        { t: 'Kepala Kejaksaan Tinggi', correct: false },
+        { t: 'Menteri Hukum', correct: false }
+      ],
+      why: 'Cabang Kejaksaan Negeri merupakan bagian dari Kejaksaan Negeri, sehingga Kacabjari bertanggung jawab kepada Kepala Kejaksaan Negeri.'
+    },
+    {
+      q: 'Kepala Kejaksaan Negeri memimpin kejaksaan di wilayah...',
+      opts: [
+        { t: 'Kabupaten/kota', correct: true },
+        { t: 'Provinsi', correct: false },
+        { t: 'Nasional', correct: false },
+        { t: 'Kecamatan', correct: false }
+      ],
+      why: 'Kejaksaan Negeri berkedudukan di kabupaten/kota dan dipimpin oleh Kepala Kejaksaan Negeri.'
+    },
+    {
+      q: 'Kepala Kejaksaan Tinggi berkedudukan di...',
+      opts: [
+        { t: 'Ibu kota provinsi', correct: true },
+        { t: 'Ibu kota kabupaten', correct: false },
+        { t: 'Ibu kota negara', correct: false },
+        { t: 'Setiap kecamatan', correct: false }
+      ],
+      why: 'Kejaksaan Tinggi berkedudukan di ibu kota provinsi dan dipimpin oleh Kepala Kejaksaan Tinggi.'
+    },
+    {
+      q: 'Jaksa Agung Muda Bidang Tindak Pidana Khusus menangani perkara...',
+      opts: [
+        { t: 'Korupsi, suap, dan pencucian uang', correct: true },
+        { t: 'Narkotika dan pencurian', correct: false },
+        { t: 'Sengketa tanah dan perdata', correct: false },
+        { t: 'Pelanggaran kode etik jaksa', correct: false }
+      ],
+      why: 'Bidang Pidsus menangani tindak pidana khusus seperti korupsi, suap, gratifikasi, dan TPPU.'
+    },
+    {
+      q: 'Wakil Jaksa Agung bertugas...',
+      opts: [
+        { t: 'Membantu Jaksa Agung dalam menjalankan tugas dan kewenangannya', correct: true },
+        { t: 'Memimpin Kejaksaan Negeri', correct: false },
+        { t: 'Menjadi hakim agung', correct: false },
+        { t: 'Mengawasi Dewan Perwakilan Rakyat', correct: false }
+      ],
+      why: 'Wakil Jaksa Agung membantu Jaksa Agung dalam menjalankan tugas dan kewenangannya.'
+    },
+    {
+      q: 'Eksekusi putusan pidana yang telah berkekuatan hukum tetap dilaksanakan oleh...',
+      opts: [
+        { t: 'Jaksa', correct: true },
+        { t: 'Kepolisian', correct: false },
+        { t: 'Hakim', correct: false },
+        { t: 'Panitera', correct: false }
+      ],
+      why: 'Jaksa melaksanakan putusan pengadilan yang telah berkekuatan hukum tetap.'
+    },
+    {
+      q: 'Asas praduga tak bersalah berarti...',
+      opts: [
+        { t: 'Seseorang dianggap tidak bersalah sampai putusan berkekuatan hukum tetap', correct: true },
+        { t: 'Tersangka harus membuktikan bahwa dirinya tidak bersalah', correct: false },
+        { t: 'Semua tersangka harus ditahan', correct: false },
+        { t: 'Putusan hakim tidak perlu alat bukti', correct: false }
+      ],
+      why: 'Asas praduga tak bersalah menempatkan beban pembuktian pada penuntut umum, bukan pada tersangka.'
+    },
+    {
+      q: 'Upaya hukum setelah putusan Pengadilan Negeri adalah...',
+      opts: [
+        { t: 'Banding ke Pengadilan Tinggi', correct: true },
+        { t: 'Kasasi langsung ke Mahkamah Agung', correct: false },
+        { t: 'Grasi kepada Presiden', correct: false },
+        { t: 'Amnesti kepada Presiden', correct: false }
+      ],
+      why: 'Banding diajukan ke pengadilan tinggi; kasasi merupakan upaya hukum setelah putusan tingkat banding.'
+    },
+    {
+      q: 'Grasi diberikan oleh...',
+      opts: [
+        { t: 'Presiden', correct: true },
+        { t: 'Mahkamah Agung', correct: false },
+        { t: 'Dewan Perwakilan Rakyat', correct: false },
+        { t: 'Menteri Hukum', correct: false }
+      ],
+      why: 'Grasi diberikan oleh Presiden kepada terpidana.'
+    },
+    {
+      q: 'Restitusi dalam perkara pidana adalah...',
+      opts: [
+        { t: 'Ganti kerugian yang dibayarkan kepada korban', correct: true },
+        { t: 'Pengurangan masa hukuman', correct: false },
+        { t: 'Pembebasan dari tuntutan pidana', correct: false },
+        { t: 'Biaya administrasi pengadilan', correct: false }
+      ],
+      why: 'Restitusi adalah ganti kerugian yang dibayarkan kepada korban atau keluarganya.'
+    },
+    {
+      q: 'Seorang JPU menemukan alat bukti yang diperoleh tanpa izin. Tindakan paling tepat adalah...',
+      opts: [
+        { t: 'Tidak menggunakan alat bukti itu dan mencari bukti lain yang sah', correct: true },
+        { t: 'Tetap menggunakan karena perkara dianggap penting', correct: false },
+        { t: 'Menghapus alat bukti itu tanpa catatan', correct: false },
+        { t: 'Mengumumkan alat bukti itu ke media', correct: false }
+      ],
+      why: 'Alat bukti yang diperoleh secara melanggar prosedur tidak boleh digunakan; penuntut umum harus mencari bukti yang sah.'
+    },
+    {
+      q: 'Fungsi Intelijen Kejaksaan adalah...',
+      opts: [
+        { t: 'Deteksi dini dan pemetaan kerawanan', correct: true },
+        { t: 'Menjatuhkan putusan perkara', correct: false },
+        { t: 'Mewakili negara dalam sengketa perdata', correct: false },
+        { t: 'Melaksanakan eksekusi putusan', correct: false }
+      ],
+      why: 'Intelijen Kejaksaan melakukan deteksi dini, pemetaan kerawanan, dan penyelidikan intelijen.'
     }
   ],
 
   stages: [
     {
-      id: 1, icon: 'folder', title: 'Verifikasi Laporan', kicker: 'Intelijen & Klasifikasi',
+      id: 1, role: 'Jaksa Fungsional', icon: 'folder', title: 'Verifikasi Laporan', kicker: 'Intelijen & Klasifikasi',
       desc: 'Laporan masyarakat menumpuk. Klasifikasikan setiap laporan ke bidang yang berwenang sebelum terlambat.',
       skill: 'Mengenal bidang Pidsus, Pidum, Datun, Intelijen, dan Pengawasan.'
     },
     {
-      id: 2, icon: 'doc', title: 'Berkas Penuntutan', kicker: 'Penyusunan Berkas',
-      desc: 'Susun alat bukti yang sah dan tentukan pasal yang tepat untuk dua berkas perkara.',
+      id: 2, role: 'Kacabjari', icon: 'doc', title: 'Berkas Penuntutan', kicker: 'Penyusunan Berkas',
+      desc: 'Susun alat bukti yang sah dan tentukan pasal yang tepat untuk tiga berkas perkara.',
       skill: 'Memahami alat bukti dan kualifikasi pasal.'
     },
     {
-      id: 3, icon: 'scale', title: 'Ruang Sidang', kicker: 'Uji Kompetensi',
-      desc: 'Penasihat hukum mengajukan bantahan. Jawab dengan tepat sebelum waktu habis.',
+      id: 3, role: 'Kajari', icon: 'scale', title: 'Ruang Sidang', kicker: 'Uji Kompetensi',
+      desc: 'Penasihat hukum mengajukan bantahan. Jawab dua belas pertanyaan sebelum waktu habis.',
       skill: 'Menguasai tugas, fungsi, dan asas Kejaksaan.'
     },
     {
-      id: 4, icon: 'gavel', title: 'Eksekusi & Pemulihan Aset', kicker: 'Pelaksanaan Putusan',
-      desc: 'Cocokkan setiap putusan dengan tindakan eksekusi yang benar.',
+      id: 4, role: 'Wakajati', icon: 'gavel', title: 'Eksekusi & Pemulihan Aset', kicker: 'Pelaksanaan Putusan',
+      desc: 'Cocokkan delapan pasangan putusan atau upaya hukum dengan tindakan eksekusi yang benar.',
       skill: 'Memahami upaya hukum dan pelaksanaan putusan.'
+    },
+    {
+      id: 5, role: 'Kajati', icon: 'search', title: 'Rekonstruksi Alur Perkara', kicker: 'Koordinasi Penuntutan',
+      desc: 'Susun alur penanganan perkara pidana dari laporan masyarakat hingga eksekusi putusan.',
+      skill: 'Memahami tahapan penyelidikan, penyidikan, penuntutan, dan eksekusi.'
+    },
+    {
+      id: 6, role: 'Jaksa Agung Muda', icon: 'check', title: 'Audit Berkas', kicker: 'Pengawasan Mutu',
+      desc: 'Temukan pelanggaran prosedur dalam dua berkas perkara sebelum berkas itu merusak penuntutan.',
+      skill: 'Menguasai kepatuhan prosedur, hak tersangka, dan rantai bukti.'
+    },
+    {
+      id: 7, role: 'Wakil Jaksa Agung', icon: 'shield', title: 'Manajemen Krisis', kicker: 'Kepemimpinan Operasional',
+      desc: 'Ambil keputusan tepat dalam empat situasi krisis yang menguji integritas dan koordinasi.',
+      skill: 'Mengelola risiko, integritas, komunikasi publik, dan keamanan data.'
+    },
+    {
+      id: 8, role: 'Jaksa Agung RI', icon: 'star', title: 'Sidang Paripurna', kicker: 'Ujian Akhir Karier',
+      desc: 'Hadapi ujian campuran dari seluruh jenjang. Buktikan penguasaan hukum dan kepemimpinanmu.',
+      skill: 'Menguasai tugas, fungsi, struktur, dan etika Kejaksaan.'
     }
   ],
 
   ranks: [
-    { min: 360, name: 'Jaksa Agung', desc: 'Kepemimpinan, integritas, dan penguasaan hukum yang luar biasa.' },
-    { min: 300, name: 'Kepala Kejaksaan Tinggi', desc: 'Kompetensi tinggi dalam mengelola penuntutan dan pengawasan.' },
-    { min: 240, name: 'Kepala Kejaksaan Negeri', desc: 'Mampu memimpin satuan kerja dengan baik.' },
-    { min: 180, name: 'Jaksa', desc: 'Kompetensi dasar sudah dikuasai. Teruslah belajar.' },
-    { min: 0, name: 'Jaksa Muda', desc: 'Awal yang baik. Pelajari kembali tugas dan fungsi kejaksaan.' }
+    { name: 'Jaksa Fungsional', short: 'Fungsional', desc: 'Jaksa yang melaksanakan tugas penuntutan dan tugas lain sesuai penugasan.' },
+    { name: 'Kepala Cabang Kejaksaan Negeri', short: 'Kacabjari', desc: 'Memimpin cabang kejaksaan negeri di wilayah kerja yang ditetapkan.' },
+    { name: 'Kepala Kejaksaan Negeri', short: 'Kajari', desc: 'Memimpin Kejaksaan Negeri di wilayah kabupaten/kota.' },
+    { name: 'Wakil Kepala Kejaksaan Tinggi', short: 'Wakajati', desc: 'Membantu Kepala Kejaksaan Tinggi mengoordinasikan penuntutan dan pengawasan.' },
+    { name: 'Kepala Kejaksaan Tinggi', short: 'Kajati', desc: 'Memimpin Kejaksaan Tinggi di wilayah provinsi.' },
+    { name: 'Jaksa Agung Muda', short: 'JAM', desc: 'Memimpin bidang tertentu di Kejaksaan Agung.' },
+    { name: 'Wakil Jaksa Agung', short: 'WJA', desc: 'Membantu Jaksa Agung dalam menjalankan tugas dan kewenangannya.' },
+    { name: 'Jaksa Agung Republik Indonesia', short: 'Jaksa Agung RI', desc: 'Pimpinan tertinggi Kejaksaan Republik Indonesia.' }
+  ],
+
+  predikat: [
+    { min: 90, name: 'Adhyaksa Utama', desc: 'Penguasaan hukum, integritas, dan kepemimpinan luar biasa.' },
+    { min: 80, name: 'Adhyaksa Madya', desc: 'Kompetensi tinggi dengan pemahaman yang kuat.' },
+    { min: 70, name: 'Adhyaksa Muda', desc: 'Kompetensi baik; teruskan pengembangan diri.' },
+    { min: 0, name: 'Perlu Pembinaan', desc: 'Pelajari kembali materi dan ulangi tahap yang lemah.' }
   ],
 
   material: {
     intro: 'Kejaksaan Republik Indonesia adalah lembaga pemerintah yang melaksanakan kekuasaan negara di bidang penuntutan serta kewenangan lain berdasarkan undang-undang (Pasal 2 UU No. 16 Tahun 2004 jo. UU No. 11 Tahun 2021).',
+    career: [
+      { h: 'Jaksa Fungsional', p: 'Melaksanakan tugas penuntutan dan tugas lain sesuai penugasan di satuan kerja.' },
+      { h: 'Kacabjari', p: 'Memimpin cabang kejaksaan negeri dan bertanggung jawab kepada Kepala Kejaksaan Negeri.' },
+      { h: 'Kajari', p: 'Memimpin Kejaksaan Negeri di wilayah kabupaten/kota.' },
+      { h: 'Wakajati', p: 'Membantu Kepala Kejaksaan Tinggi dalam mengoordinasikan penuntutan dan pengawasan.' },
+      { h: 'Kajati', p: 'Memimpin Kejaksaan Tinggi di wilayah provinsi.' },
+      { h: 'Jaksa Agung Muda', p: 'Memimpin bidang tertentu di Kejaksaan Agung, seperti Pidsus, Pidum, Datun, Intelijen, atau Pengawasan.' },
+      { h: 'Wakil Jaksa Agung', p: 'Membantu Jaksa Agung dalam menjalankan tugas dan kewenangannya.' },
+      { h: 'Jaksa Agung RI', p: 'Pimpinan tertinggi Kejaksaan Republik Indonesia.' }
+    ],
+    howto: [
+      { h: '1. Verifikasi Laporan', p: 'Klasifikasikan laporan ke bidang Pidsus, Pidum, Datun, Intelijen, atau Pengawasan.' },
+      { h: '2. Berkas Penuntutan', p: 'Pilih alat bukti sah dan tentukan pasal untuk tiga berkas perkara.' },
+      { h: '3. Ruang Sidang', p: 'Jawab dua belas pertanyaan tentang tugas dan fungsi Kejaksaan.' },
+      { h: '4. Eksekusi & Pemulihan Aset', p: 'Cocokkan delapan pasangan putusan dengan tindakan eksekusi.' },
+      { h: '5. Rekonstruksi Alur Perkara', p: 'Susun delapan tahap penanganan perkara dari laporan hingga eksekusi.' },
+      { h: '6. Audit Berkas', p: 'Tandai pelanggaran prosedur dalam dua berkas perkara.' },
+      { h: '7. Manajemen Krisis', p: 'Ambil keputusan tepat dalam empat situasi krisis.' },
+      { h: '8. Sidang Paripurna', p: 'Hadapi lima belas soal campuran dengan waktu terbatas.' }
+    ],
     duties: [
       { h: 'Penuntutan', p: 'Melakukan penuntutan perkara pidana di pengadilan sebagai Jaksa Penuntut Umum.' },
       { h: 'Eksekusi', p: 'Melaksanakan penetapan hakim dan putusan pengadilan yang telah berkekuatan hukum tetap.' },
