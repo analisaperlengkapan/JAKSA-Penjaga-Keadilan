@@ -605,6 +605,82 @@
         { id: 'simbolik', title: 'Vonis Simbolik', text: 'Sidang selesai dengan putusan yang rapi. Namun korban pulang dengan tangan kosong dan jaringan belajar bahwa hukum bisa ditawar.' }
       ],
       disclaimer: 'Berkas Merah Muda: Sidang Jaringan adalah cerita fiktif tentang penuntutan korupsi. Tidak merujuk orang atau instansi nyata.'
+    },
+    {
+      id: 'banding', title: 'Berkas Merah Muda: Banding', color: 'Merah Muda', bidang: 'Pidana Khusus · Banding',
+      kicker: 'Berkas Lanjutan XIV · Banding',
+      intro: 'Putusan tingkat pertama tidak final. Pengacara terdakwa mengajukan banding, dan sebagian saksi mulai menarik kesaksian. Kamu harus menjaga putusan tetap berdiri tanpa mengorbankan keadilan bagi korban.',
+      locked: 'Berkas Banding terbuka setelah Berkas Sidang Jaringan selesai.',
+      axes: ['ketahanan', 'keadilan'],
+      axisLabels: ['Ketahanan', 'Keadilan'],
+      scenes: [
+        {
+          id: 'memori', label: 'Adegan 01', title: 'Memori Banding', place: 'Ruang Kerja · Berkas Banding', time: 'Hari 530 · 08.30',
+          text: 'Memori banding terdakwa setebal tiga ratus halaman. Mereka menyerang rantai bukti, kesaksian ahli, dan proses penyitaan. Kamu harus memilih fokus jawaban.',
+          question: 'Apa fokus jawaban bandingmu?',
+          options: [
+            { id: 'rantai', label: 'Perkuat rantai bukti dan otentikasi dokumen.', result: 'Rantai bukti menjadi kuat. Namun sebagian argumen keadilan korban belum terjawab.', ketahanan: 2, keadilan: 1 },
+            { id: 'korban', label: 'Perkuat dampak korban dan pemulihan.', result: 'Korban mendapat ruang. Namun serangan teknis terhadap bukti belum sepenuhnya dipatahkan.', ketahanan: 1, keadilan: 2 },
+            { id: 'ringkas', label: 'Ajukan jawaban ringkas dan tunggu sidang.', result: 'Waktu tersimpan. Namun pengacara terdakwa mengisi ruang kosong dengan narasi baru.', ketahanan: 1, keadilan: 1 }
+          ]
+        },
+        {
+          id: 'bukti', label: 'Adegan 02', title: 'Bukti Baru', place: 'Ruang Barang Bukti · Meja Panjang', time: 'Hari 534 · 14.00',
+          text: 'Terdakwa menyerahkan “bukti baru”: catatan internal yang katanya membuktikan dana itu sumbangan sah. Dokumen itu muncul setelah putusan, tanpa metadata asli.',
+          question: 'Bagaimana kamu menanganinya?',
+          options: [
+            { id: 'verifikasi', label: 'Uji forensik dokumen sebelum diterima.', result: 'Dokumen terbukti dibuat belakangan. Namun proses verifikasi memakan waktu sidang.', ketahanan: 2, keadilan: 1 },
+            { id: 'tolak', label: 'Tolak langsung karena diajukan terlambat.', result: 'Bukti baru ditolak. Namun publik menilai proses terlalu kaku.', ketahanan: 1, keadilan: 2 },
+            { id: 'terima', label: 'Terima dulu dan bantah di persidangan.', result: 'Sidang berjalan. Namun dokumen palsu sempat masuk ke berkas.', ketahanan: 1, keadilan: 1 }
+          ]
+        },
+        {
+          id: 'saksi', label: 'Adegan 03', title: 'Saksi yang Berubah', place: 'Ruang Saksi · Kursi Tunggu', time: 'Hari 538 · 10.15',
+          text: 'Mantan bendahara yang sebelumnya bersaksi kini menarik kesaksiannya. Ia mengaku ditekan oleh pihak lain. Rekaman kesaksian lama masih ada.',
+          question: 'Apa yang kamu lakukan?',
+          options: [
+            { id: 'lindungi', label: 'Lindungi saksi dan periksa tekanan yang dialaminya.', result: 'Saksi merasa aman. Namun kesaksian barunya tetap melemahkan putusan.', ketahanan: 1, keadilan: 2 },
+            { id: 'konfrontasi', label: 'Konfrontasi dengan rekaman kesaksian lama.', result: 'Rekaman membongkar perubahan cerita. Namun saksi terlihat tertekan di ruang sidang.', ketahanan: 2, keadilan: 1 },
+            { id: 'abaikan', label: 'Biarkan majelis menilai kesaksian yang berubah.', result: 'Tidak ada intervensi. Namun putusan menjadi lebih rapuh.', ketahanan: 1, keadilan: 1 }
+          ]
+        },
+        {
+          id: 'korban', label: 'Adegan 04', title: 'Korban di Tingkat Banding', place: 'Ruang Tunggu Pengadilan Tinggi', time: 'Hari 542 · 09.00',
+          text: 'Rina dan warga datang lagi ke pengadilan. Mereka tidak dijadwalkan bicara, tetapi ingin memastikan suara mereka tidak hilang di tingkat banding.',
+          question: 'Bagaimana kamu melibatkan korban?',
+          options: [
+            { id: 'suara', label: 'Ajukan agar korban didengar kembali.', result: 'Korban bersaksi. Namun waktu sidang bertambah dan fokus teknis terpecah.', ketahanan: 1, keadilan: 2 },
+            { id: 'dokumen', label: 'Masukkan dampak korban ke dalam dokumen banding.', result: 'Suara korban tercatat. Namun mereka tidak bisa berbicara langsung.', ketahanan: 2, keadilan: 1 },
+            { id: 'jelaskan', label: 'Jelaskan prosesnya dan minta mereka menunggu.', result: 'Korban memahami proses. Namun mereka pulang dengan ketidakpastian.', ketahanan: 1, keadilan: 1 }
+          ]
+        },
+        {
+          id: 'majelis', label: 'Adegan 05', title: 'Majelis Tinggi', place: 'Pengadilan Tinggi · Ruang Sidang', time: 'Hari 546 · 13.30',
+          text: 'Majelis tinggi mendengar argumen kedua pihak. Salah satu hakim bertanya: “Apakah putusan ini memberi keadilan, atau hanya memenuhi prosedur?” Ruang sidang menjadi sunyi.',
+          question: 'Bagaimana kamu menjawab?',
+          options: [
+            { id: 'prosedur', label: 'Tegaskan bahwa prosedur adalah dasar keadilan.', result: 'Jawaban kuat secara hukum. Namun sebagian korban merasa dingin.', ketahanan: 2, keadilan: 1 },
+            { id: 'keadilan', label: 'Hubungkan prosedur dengan pemulihan korban.', result: 'Jawaban menyentuh hakim. Namun lawan mempertanyakan dasar teknisnya.', ketahanan: 1, keadilan: 2 },
+            { id: 'diam', label: 'Biarkan berkas berbicara sendiri.', result: 'Tidak ada kesalahan retorika. Namun pertanyaan hakim menggantung.', ketahanan: 1, keadilan: 1 }
+          ]
+        },
+        {
+          id: 'banding', label: 'Adegan 06', title: 'Berkas Banding', place: 'Ruang Kerja · Berkas Final', time: 'Hari 552 · 09.00',
+          text: 'Putusan banding akan dibacakan. Kamu bisa meminta putusan yang tegas, menerima perbaikan teknis dengan pemulihan korban, atau menyiapkan kasasi jika putusan melemahkan jaringan.',
+          question: 'Apa langkah terakhirmu?',
+          options: [
+            { id: 'kuat', label: 'Pertahankan putusan dan peta jaringan.', result: 'Putusan diperkuat. Namun sebagian perbaikan pemulihan korban harus menunggu.', ketahanan: 2, keadilan: 1 },
+            { id: 'teknis', label: 'Terima perbaikan teknis dengan jaminan pemulihan.', result: 'Putusan lebih rapi dan korban dilindungi. Namun sebagian nama besar lolos dari hukuman berat.', ketahanan: 1, keadilan: 2 },
+            { id: 'batal', label: 'Siapkan kasasi untuk semua pihak.', result: 'Perkara berlanjut. Namun ketidakpastian membuat korban lelah.', ketahanan: 1, keadilan: 1 }
+          ]
+        }
+      ],
+      endings: [
+        { id: 'kuat', title: 'Putusan yang Kuat', text: 'Ketahanan dan keadilan berjalan bersama. Putusan diperkuat, jaringan tetap terbongkar, dan pemulihan korban tidak dilupakan.' },
+        { id: 'teknis', title: 'Kemenangan Teknis', text: 'Putusan bertahan secara hukum, tetapi beberapa pelaku besar lolos dari hukuman berat. Korban mendapat pemulihan, bukan kepastian.' },
+        { id: 'batal', title: 'Putusan yang Batal', text: 'Banding membatalkan sebagian putusan. Jaringan kembali bergerak, dan korban harus menunggu babak hukum berikutnya.' }
+      ],
+      disclaimer: 'Berkas Merah Muda: Banding adalah cerita fiktif tentang proses banding. Tidak merujuk orang atau instansi nyata.'
     }
   ];
 

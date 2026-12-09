@@ -23,7 +23,7 @@ window.GAME_DATA = {
   story: {
     title: 'Jejak Keadilan',
     subtitle: 'Berkas Nusa Karya',
-    tagline: 'Satu laporan dari desa, delapan posisi playable, sembilan jenjang fungsional, tiga jalur investigasi, tiga strategi akhir, Berkas Bayangan, Berkas Hitam, Berkas Merah, Berkas Kuning, Berkas Biru, Berkas Hijau, Berkas Kuning Tua, Berkas Merah Tua, Berkas Putih, Berkas Buronan, Berkas Tikus Kantor, Berkas Audit Total, Berkas Sidang Jaringan, dan pilihan-pilihan yang menentukan akhir cerita.',
+    tagline: 'Satu laporan dari desa, delapan posisi playable, sembilan jenjang fungsional, tiga jalur investigasi, tiga strategi akhir, Berkas Bayangan, Berkas Hitam, Berkas Merah, Berkas Kuning, Berkas Biru, Berkas Hijau, Berkas Kuning Tua, Berkas Merah Tua, Berkas Putih, Berkas Buronan, Berkas Tikus Kantor, Berkas Audit Total, Berkas Sidang Jaringan, Berkas Banding, dan pilihan-pilihan yang menentukan akhir cerita.',
     disclaimer: 'Cerita fiktif untuk edukasi. Nama, tempat, dan peristiwa tidak merujuk orang atau instansi nyata.',
     prologue: {
       label: 'Prolog · Senin, 05.40',
@@ -1422,6 +1422,10 @@ window.GAME_DATA = {
     { id: 'jaringan_terbongkar', name: 'Jaringan Terbongkar', icon: 'scale', desc: 'Seimbangkan pembuktian dan keadilan di Berkas Sidang Jaringan.' },
     { id: 'jaringan_akar', name: 'Sidang Tanpa Akar', icon: 'eye', desc: 'Akhiri Berkas Sidang Jaringan tanpa menyentuh akar jaringan.' },
     { id: 'jaringan_simbolik', name: 'Vonis Simbolik', icon: 'gavel', desc: 'Akhiri Berkas Sidang Jaringan dengan putusan simbolik.' },
+    { id: 'banding_done', name: 'Berkas Banding', icon: 'folder', desc: 'Selesaikan enam adegan Berkas Merah Muda: Banding.' },
+    { id: 'banding_kuat', name: 'Putusan yang Kuat', icon: 'scale', desc: 'Seimbangkan ketahanan dan keadilan di Berkas Banding.' },
+    { id: 'banding_teknis', name: 'Kemenangan Teknis', icon: 'doc', desc: 'Akhiri Berkas Banding dengan putusan yang bertahan secara teknis.' },
+    { id: 'banding_batal', name: 'Putusan yang Batal', icon: 'alert', desc: 'Akhiri Berkas Banding dengan putusan yang dibatalkan.' },
     { id: 'glossary_reader', name: 'Pembelajar', icon: 'book', desc: 'Buka Glosarium Adhyaksa.' }
   ],
 
@@ -1666,7 +1670,8 @@ window.GAME_DATA = {
       { h: '24. Berkas Buronan', p: 'Berkas Merah Muda: Buronan adalah arc ekstradisi enam adegan. Nilai Diplomasi dan Keadilan menentukan apakah bankir Nusa Karya pulang, terlambat, atau lepas.' },
       { h: '25. Berkas Tikus Kantor', p: 'Berkas Hijau: Tikus Kantor adalah arc kontra-intelijen enam adegan. Nilai Informasi dan Kepercayaan menentukan apakah tikus tertangkap, kantor jadi paranoid, atau operasi bocor.' },
       { h: '26. Berkas Audit Total', p: 'Berkas Biru: Audit Total adalah arc pengawasan enam adegan. Nilai Akuntabilitas dan Pemulihan menentukan apakah pengawasan menyembuhkan, membekukan, atau hanya menjadi sanksi tanpa perubahan.' },
-      { h: '27. Berkas Sidang Jaringan', p: 'Berkas Merah Muda: Sidang Jaringan adalah arc penuntutan tujuh adegan. Nilai Pembuktian dan Keadilan menentukan apakah jaringan terbongkar, hanya menyentuh pelaku kecil, atau berakhir sebagai vonis simbolik.' }
+      { h: '27. Berkas Sidang Jaringan', p: 'Berkas Merah Muda: Sidang Jaringan adalah arc penuntutan tujuh adegan. Nilai Pembuktian dan Keadilan menentukan apakah jaringan terbongkar, hanya menyentuh pelaku kecil, atau berakhir sebagai vonis simbolik.' },
+      { h: '28. Berkas Banding', p: 'Berkas Merah Muda: Banding adalah arc banding enam adegan. Nilai Ketahanan dan Keadilan menentukan apakah putusan tetap kuat, menang secara teknis, atau dibatalkan.' }
     ],
     duties: [
       { h: 'Penuntutan', p: 'Melakukan penuntutan perkara pidana di pengadilan sebagai Jaksa Penuntut Umum.' },
