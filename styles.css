@@ -1427,6 +1427,17 @@ svg { display: block; }
 .special-card.agung-card .special-seal { color: var(--gold-2); border-color: rgba(217, 180, 91, 0.45); background: rgba(151, 54, 45, 0.18); }
 .special-card.agung-card .special-score strong { color: var(--gold-2); }
 .special-card.agung-card .special-score em { color: var(--gold-2); }
+.special-card.review-card {
+  border-color: rgba(87, 196, 140, 0.3);
+  background:
+    radial-gradient(circle at 100% 0, rgba(87, 196, 140, 0.1), transparent 46%),
+    linear-gradient(120deg, rgba(87, 196, 140, 0.06), rgba(255, 255, 255, 0.012)),
+    var(--panel);
+}
+.special-card.review-card::after { content: "EVAL"; font-size: 6.5rem; color: rgba(87, 196, 140, 0.045); }
+.special-card.review-card .special-seal { color: var(--green); border-color: rgba(87, 196, 140, 0.32); background: rgba(87, 196, 140, 0.07); }
+.special-card.review-card .special-score strong { color: var(--green); }
+.special-card.review-card .special-score em { color: var(--green); }
 .special-main { display: flex; align-items: flex-start; gap: 16px; position: relative; z-index: 1; }
 .special-seal {
   width: 48px;
@@ -1472,6 +1483,23 @@ svg { display: block; }
 .special-brief-note { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); font-size: 0.7rem; line-height: 1.55; color: var(--muted-2); }
 .special-brief-note strong { color: var(--gold-2); }
 .special-result .result-kicker { color: var(--gold); }
+.review-summary { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 16px 0; }
+.review-stat { border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; background: rgba(255, 255, 255, 0.02); }
+.review-stat span { display: block; font-size: 0.55rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted-2); margin-bottom: 3px; }
+.review-stat strong { font-family: var(--serif); color: var(--gold-2); font-size: 1.1rem; font-weight: 500; }
+.review-stat.good strong { color: var(--green); }
+.review-stat.bad strong { color: var(--red-2); }
+.review-list { display: flex; flex-direction: column; gap: 8px; max-height: 42vh; overflow: auto; margin: 12px 0; padding-right: 4px; }
+.review-row { border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; background: rgba(255, 255, 255, 0.02); }
+.review-row-top { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin-bottom: 4px; }
+.review-area { font-size: 0.54rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); }
+.review-meta { font-size: 0.62rem; color: var(--muted-2); white-space: nowrap; }
+.review-row p { font-size: 0.78rem; line-height: 1.48; color: var(--ink); }
+.review-details { margin-top: 6px; }
+.review-details summary { cursor: pointer; font-size: 0.58rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); }
+.review-details p { margin-top: 6px; font-size: 0.74rem; line-height: 1.5; color: var(--muted); }
+.review-details strong { color: var(--ink); }
+.review-empty { padding: 20px; border: 1px dashed var(--line-strong); border-radius: 10px; text-align: center; color: var(--muted); font-size: 0.8rem; line-height: 1.5; }
 
 /* ---------- lencana & statistik ---------- */
 .progress-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-bottom: 26px; }

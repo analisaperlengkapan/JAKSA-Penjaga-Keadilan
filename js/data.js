@@ -680,6 +680,8 @@ window.GAME_DATA = {
     { id: 'agung_first', name: 'Meja Agung', icon: 'gavel', desc: 'Selesaikan Sidang Agung 20 soal.' },
     { id: 'agung_streak10', name: 'Rentetan Emas', icon: 'flame', desc: 'Capai streak 10 jawaban benar di Sidang Agung.' },
     { id: 'agung_3500', name: 'Rekor Agung', icon: 'chart', desc: 'Raih minimal 3500 poin di Sidang Agung.' },
+    { id: 'banding_first', name: 'Meja Banding', icon: 'gavel', desc: 'Selesaikan satu sesi Sidang Banding.' },
+    { id: 'banding_clear', name: 'Berkas Bersih', icon: 'check', desc: 'Tuntaskan semua soal yang pernah salah di Berkas Evaluasi.' },
     { id: 'glossary_reader', name: 'Pembelajar', icon: 'book', desc: 'Buka Glosarium Adhyaksa.' }
   ],
 
@@ -881,7 +883,8 @@ window.GAME_DATA = {
       { h: '7. Manajemen Krisis', p: 'Ambil keputusan tepat dalam empat situasi krisis.' },
       { h: '8. Sidang Paripurna', p: 'Hadapi lima belas soal campuran dengan waktu terbatas.' },
       { h: '9. Operasi Khusus I & II', p: 'Setelah delapan tahap selesai, tangani kasus korupsi lalu TPPU. Masing-masing tiga fase: penyelidikan, penyidikan, dan penuntutan.' },
-      { h: '10. Sidang Agung', p: 'Setelah kedua operasi selesai, hadapi dua puluh soal acak dengan tiga nyawa. Jawaban cepat dan beruntun menambah poin; kejar rekor 4000.' }
+      { h: '10. Sidang Agung', p: 'Setelah kedua operasi selesai, hadapi dua puluh soal acak dengan tiga nyawa. Jawaban cepat dan beruntun menambah poin; kejar rekor 4000.' },
+      { h: '11. Berkas Evaluasi & Sidang Banding', p: 'Soal yang jawaban terakhirmu belum tepat masuk ke Berkas Evaluasi. Tinjau rekap dan pembahasan, lalu tuntaskan lewat Sidang Banding.' }
     ],
     duties: [
       { h: 'Penuntutan', p: 'Melakukan penuntutan perkara pidana di pengadilan sebagai Jaksa Penuntut Umum.' },

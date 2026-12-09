@@ -78,6 +78,27 @@
     });
   }
 
+  function normalizeReview(raw) {
+    var out = {};
+    if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return out;
+    Object.keys(raw).slice(0, 200).forEach(function (key) {
+      var r = raw[key];
+      if (!r || typeof r !== 'object') return;
+      var wrong = Number(r.wrong), right = Number(r.right);
+      wrong = isFinite(wrong) && wrong >= 0 ? Math.min(Math.floor(wrong), 99) : 0;
+      right = isFinite(right) && right >= 0 ? Math.min(Math.floor(right), 99) : 0;
+      if (!wrong && !right) return;
+      out[key] = {
+        wrong: wrong,
+        right: right,
+        lastCorrect: r.lastCorrect === true,
+        area: typeof r.area === 'string' ? r.area.slice(0, 60) : 'Evaluasi',
+        last: typeof r.last === 'number' && isFinite(r.last) ? r.last : 0
+      };
+    });
+    return out;
+  }
+
   var state = (function () {
     var fallback = {
       scores: D.stages.map(function () { return null; }),
@@ -93,7 +114,11 @@
       gauntletBest: 0,
       gauntletRuns: 0,
       gauntletWins: 0,
-      gauntletStreak: 0
+      gauntletStreak: 0,
+      review: {},
+      bandingRuns: 0,
+      bandingDone: 0,
+      bandingClears: 0
     };
     try {
       var raw = localStorage.getItem(STORE_KEY);
@@ -121,6 +146,10 @@
         var gauntletRuns = typeof s.gauntletRuns === 'number' && isFinite(s.gauntletRuns) && s.gauntletRuns >= 0 ? Math.floor(s.gauntletRuns) : 0;
         var gauntletWins = typeof s.gauntletWins === 'number' && isFinite(s.gauntletWins) && s.gauntletWins >= 0 ? Math.floor(s.gauntletWins) : 0;
         var gauntletStreak = typeof s.gauntletStreak === 'number' && isFinite(s.gauntletStreak) ? clamp(Math.floor(s.gauntletStreak), 0, 20) : 0;
+        var review = normalizeReview(s.review);
+        var bandingRuns = typeof s.bandingRuns === 'number' && isFinite(s.bandingRuns) && s.bandingRuns >= 0 ? Math.floor(s.bandingRuns) : 0;
+        var bandingDone = typeof s.bandingDone === 'number' && isFinite(s.bandingDone) && s.bandingDone >= 0 ? Math.floor(s.bandingDone) : 0;
+        var bandingClears = typeof s.bandingClears === 'number' && isFinite(s.bandingClears) && s.bandingClears >= 0 ? Math.floor(s.bandingClears) : 0;
         return {
           scores: scores,
           sound: s.sound !== false,
@@ -135,7 +164,11 @@
           gauntletBest: gauntletBest,
           gauntletRuns: gauntletRuns,
           gauntletWins: gauntletWins,
-          gauntletStreak: gauntletStreak
+          gauntletStreak: gauntletStreak,
+          review: review,
+          bandingRuns: bandingRuns,
+          bandingDone: bandingDone,
+          bandingClears: bandingClears
         };
       }
     } catch (e) { /* penyimpanan tidak tersedia */ }
@@ -206,6 +239,8 @@
       case 'agung_first': return state.gauntletWins >= 1;
       case 'agung_streak10': return state.gauntletStreak >= 10;
       case 'agung_3500': return state.gauntletBest >= 3500;
+      case 'banding_first': return state.bandingDone >= 1;
+      case 'banding_clear': return state.bandingClears >= 1 || reviewCleared();
       case 'glossary_reader': return !!state.stats.glossaryOpened;
       default: return false;
     }
@@ -280,6 +315,79 @@
   }
   function agungUnlocked() {
     return specialDone(0) && specialDone(1);
+  }
+
+  var reviewCatalogCache = null;
+  function reviewCatalog() {
+    if (reviewCatalogCache) return reviewCatalogCache;
+    var seen = {}, items = [];
+    function add(list, area) {
+      list.forEach(function (q) {
+        if (!q || !q.q || seen[q.q]) return;
+        seen[q.q] = true;
+        items.push({ q: q.q, opts: q.opts, why: q.why, area: area });
+      });
+    }
+    add(D.quiz, 'Tugas & Fungsi');
+    add(D.exam, 'Ujian Karier');
+    add(D.special.quiz, 'Operasi Khusus I');
+    add(D.special2.quiz, 'Operasi Khusus II');
+    reviewCatalogCache = items;
+    return items;
+  }
+
+  function reviewAreaFor(text, fallback) {
+    var items = reviewCatalog();
+    for (var i = 0; i < items.length; i++) {
+      if (items[i].q === text) return items[i].area;
+    }
+    return fallback || 'Evaluasi';
+  }
+
+  function recordAnswer(q, fallbackArea, isCorrect) {
+    if (!q || !q.q) return;
+    var area = reviewAreaFor(q.q, fallbackArea);
+    var rec = state.review[q.q] || { wrong: 0, right: 0, lastCorrect: false, area: area, last: 0 };
+    rec.area = area;
+    if (isCorrect) rec.right++; else rec.wrong++;
+    rec.lastCorrect = !!isCorrect;
+    rec.last = Date.now();
+    state.review[q.q] = rec;
+    save();
+  }
+
+  function reviewSummary() {
+    var items = reviewCatalog(), attempted = 0, weak = 0, wrong = 0, right = 0;
+    items.forEach(function (item) {
+      var r = state.review[item.q];
+      if (!r) return;
+      attempted++;
+      wrong += r.wrong;
+      right += r.right;
+      if (r.wrong > 0 && !r.lastCorrect) weak++;
+    });
+    return {
+      attempted: attempted,
+      weak: weak,
+      wrong: wrong,
+      right: right,
+      total: items.length,
+      accuracy: wrong + right ? Math.round(right / (wrong + right) * 100) : 0
+    };
+  }
+
+  function weakReviewItems() {
+    return reviewCatalog().filter(function (item) {
+      var r = state.review[item.q];
+      return r && r.wrong > 0 && !r.lastCorrect;
+    }).sort(function (a, b) {
+      return state.review[b.q].wrong - state.review[a.q].wrong;
+    });
+  }
+
+  function reviewCleared() {
+    var summary = reviewSummary();
+    return summary.wrong > 0 && summary.weak === 0;
   }
   function resultBadgesHtml(list) {
     if (!list || !list.length) return '';
@@ -913,6 +1021,7 @@
       var q = questions[qIndex];
       var isCorrect = pick >= 0 && q.opts[pick].correct;
       answers[qIndex] = isCorrect;
+      recordAnswer(q, cfg.area || (cfg.meta && cfg.meta.kicker) || 'Latihan', isCorrect);
       var earned = 0;
       if (isCorrect) {
         correctCount++;
@@ -965,7 +1074,7 @@
       var outOfLives = gauntlet && lives <= 0;
       var actions = document.getElementById(p + '-actions');
       actions.innerHTML = '<button class="btn btn-gold btn-small" id="' + p + '-next" type="button">' +
-        (outOfLives ? 'Lihat Hasil' : qIndex < questions.length - 1 ? 'Soal Berikutnya' : (gauntlet ? 'Selesaikan Sidang' : 'Selesaikan Tahap')) + '</button>';
+        (outOfLives ? 'Lihat Hasil' : qIndex < questions.length - 1 ? 'Soal Berikutnya' : (cfg.finishLabel || (gauntlet ? 'Selesaikan Sidang' : 'Selesaikan Tahap'))) + '</button>';
       document.getElementById(p + '-next').onclick = function () {
         Sound.click();
         if (outOfLives) { finish(); return; }
@@ -1020,6 +1129,7 @@
   function startStage3() {
     startQuizStage({
       index: 2,
+      area: 'Tugas & Fungsi',
       questions: D.quiz,
       seconds: 20,
       prefix: 's3',
@@ -1038,6 +1148,7 @@
   function startStage8() {
     startQuizStage({
       index: 7,
+      area: 'Ujian Karier',
       questions: D.exam,
       seconds: 12,
       prefix: 's8',
@@ -1732,6 +1843,7 @@
         eyebrow: 'Tantangan Harian · Misi Harian',
         progress: '6 soal · 15 detik per soal'
       },
+      area: 'Tantangan Harian',
       questions: dailyQuestions(),
       seconds: 15,
       prefix: 'sd',
@@ -2048,6 +2160,7 @@
       questions: data.quiz,
       seconds: 20,
       prefix: caseIdx === 1 ? 'ops2q' : 'opsq',
+      area: specialCaseLabel(caseIdx),
       speaker: 'Ketua Majelis',
       leftAvatar: 'JPU',
       leftLabel: 'Jaksa Penuntut Umum',
@@ -2147,6 +2260,7 @@
       questions: shuffle(gauntletPool()).slice(0, 20),
       seconds: 12,
       prefix: 'agung',
+      area: 'Sidang Agung',
       speaker: 'Ketua Majelis Agung',
       leftAvatar: 'JPU',
       leftLabel: 'Jaksa Penuntut Umum',
@@ -2205,6 +2319,156 @@
     document.getElementById('agung-final-progress').onclick = function () { Sound.click(); openProgress(); };
     document.getElementById('agung-final-report').onclick = function () { Sound.click(); renderFinal(); };
     document.getElementById('agung-final-retry').onclick = function () { Sound.click(); startGauntlet(); };
+  }
+
+  function startBanding() {
+    var weak = weakReviewItems();
+    if (!weak.length) {
+      toast('Berkas evaluasi sudah bersih. Tidak ada soal untuk dibanding.', 'good');
+      return;
+    }
+    state.bandingRuns = (state.bandingRuns || 0) + 1;
+    save();
+    if (modalEl && modalEl.open) closeModal();
+    cleanupStage();
+    showScreen('screen-stage');
+    Sound.unlock();
+    var chosen = shuffle(weak).slice(0, 10);
+    startQuizStage({
+      meta: {
+        role: 'Sidang Banding',
+        id: 'BANDING',
+        kicker: 'Evaluasi Berkas',
+        title: 'Sidang Banding',
+        eyebrow: 'Sidang Banding · Evaluasi Berkas',
+        progress: '<strong>' + chosen.length + ' soal</strong> · 15 detik'
+      },
+      questions: chosen,
+      seconds: 15,
+      prefix: 'banding',
+      area: 'Sidang Banding',
+      speaker: 'Ketua Majelis Banding',
+      leftAvatar: 'JPU',
+      leftLabel: 'Jaksa Penuntut Umum',
+      rightAvatar: 'MA',
+      rightLabel: 'Majelis Banding',
+      stampOk: 'Banding Diterima',
+      stampBad: 'Banding Ditolak',
+      lede: 'Soal-soal ini diambil dari Berkas Evaluasi, yaitu pertanyaan yang jawaban terakhirmu belum tepat. Jawab dengan tenang untuk menutup berkas.',
+      resultMessage: 'Sidang Banding menguji apakah pembahasan sebelumnya sudah benar-benar dipahami.',
+      finishLabel: 'Selesaikan Banding',
+      onComplete: finishBanding
+    });
+  }
+
+  function finishBanding(result) {
+    cleanupStage();
+    var remaining = weakReviewItems().length;
+    state.bandingDone = (state.bandingDone || 0) + 1;
+    if (!remaining) state.bandingClears = (state.bandingClears || 0) + 1;
+    save();
+    var fresh = awardBadges();
+    if (fresh.length) toast('Lencana baru: ' + fresh.map(function (b) { return b.name; }).join(', '), 'good');
+    var clean = !remaining;
+    var verdict = clean ? 'Berkas Bersih' : result.score >= 85 ? 'Banding Kuat' : result.score >= 60 ? 'Cukup' : 'Perlu Ditinjau';
+    stageRoot.innerHTML =
+      '<div class="result-panel banding-result">' +
+        '<p class="result-kicker">Sidang Banding · Berkas Diperbarui</p>' +
+        '<div class="score-ring" id="score-ring" style="--p:0">' +
+          '<div class="ring-inner"><strong id="ring-num">0</strong><span>dari 100</span></div>' +
+        '</div>' +
+        '<h2 class="result-title">' + verdict + '</h2>' +
+        '<p class="result-sub">' + (clean
+          ? 'Semua soal yang pernah salah sudah dituntaskan. Berkas evaluasi bersih.'
+          : remaining + ' soal masih perlu ditinjau. Buka Berkas Evaluasi untuk melihat catatannya.') + '</p>' +
+        '<div class="result-stats">' +
+          '<span class="stat-pill ' + (result.correct >= Math.ceil(result.total * 0.8) ? 'good' : result.correct < Math.ceil(result.total * 0.5) ? 'bad' : '') + '">Benar <strong>' + result.correct + '/' + result.total + '</strong></span>' +
+          '<span class="stat-pill">Salah <strong>' + (result.total - result.correct) + '</strong></span>' +
+          '<span class="stat-pill ' + (remaining ? 'bad' : 'good') + '">Sisa <strong>' + remaining + '</strong></span>' +
+          '<span class="stat-pill ' + (result.score >= 80 ? 'good' : result.score < 40 ? 'bad' : '') + '">Akurasi <strong>' + result.score + '%</strong></span>' +
+        '</div>' +
+        resultBadgesHtml(fresh) +
+        '<div class="result-actions">' +
+          '<button class="btn btn-ghost btn-small" id="banding-final-map" type="button">Peta Karier</button>' +
+          '<button class="btn btn-ghost btn-small" id="banding-final-progress" type="button">Lencana &amp; Statistik</button>' +
+          '<button class="btn btn-ghost btn-small" id="banding-final-report" type="button">Rapor Karier</button>' +
+          '<button class="btn btn-ghost btn-small" id="banding-final-review" type="button">Buka Berkas</button>' +
+          (remaining ? '<button class="btn btn-gold btn-small" id="banding-final-retry" type="button">Lanjut Banding</button>' : '') +
+        '</div>' +
+      '</div>';
+
+    animateScoreRing(result.score, 100);
+    if (clean) { confetti(); Sound.fanfare(); } else if (result.score >= 60) Sound.correct(); else Sound.stamp();
+
+    document.getElementById('banding-final-map').onclick = function () { Sound.click(); renderMap(); showScreen('screen-map'); };
+    document.getElementById('banding-final-progress').onclick = function () { Sound.click(); openProgress(); };
+    document.getElementById('banding-final-report').onclick = function () { Sound.click(); renderFinal(); };
+    document.getElementById('banding-final-review').onclick = function () { Sound.click(); openReview(); };
+    var retry = document.getElementById('banding-final-retry');
+    if (retry) retry.onclick = function () { Sound.click(); startBanding(); };
+  }
+
+  function openReview() {
+    var weak = weakReviewItems(), summary = reviewSummary();
+    var rows = weak.length
+      ? weak.map(function (item) {
+        var rec = state.review[item.q];
+        var correct = item.opts.filter(function (o) { return o.correct; })[0];
+        return '<div class="review-row">' +
+          '<div class="review-row-top"><span class="review-area">' + item.area + '</span>' +
+          '<span class="review-meta">Salah ' + rec.wrong + '× · Benar ' + rec.right + '×</span></div>' +
+          '<p>' + item.q + '</p>' +
+          '<details class="review-details"><summary>Lihat pembahasan</summary>' +
+            '<p><strong>Jawaban tepat:</strong> ' + (correct ? correct.t : '—') + '</p>' +
+            '<p>' + item.why + '</p>' +
+          '</details>' +
+        '</div>';
+      }).join('')
+      : '<div class="review-empty">' + (summary.attempted
+        ? 'Semua soal yang pernah salah sudah dituntaskan. Pertahankan ketajamanmu.'
+        : 'Belum ada jawaban kuis yang tercatat. Mainkan tahap kuis untuk membuka berkas evaluasi.') + '</div>';
+    openModal(
+      '<h2>Berkas Evaluasi</h2>' +
+      '<p class="modal-lede">Catatan ini dibuat dari jawaban kuis di seluruh mode. Soal yang jawaban terakhirmu belum tepat masuk ke berkas banding; maksimal sepuluh soal per sesi.</p>' +
+      '<div class="review-summary">' +
+        '<div class="review-stat"><span>Soal dicatat</span><strong>' + summary.attempted + '/' + summary.total + '</strong></div>' +
+        '<div class="review-stat ' + (summary.weak ? 'bad' : 'good') + '"><span>Belum tuntas</span><strong>' + summary.weak + '</strong></div>' +
+        '<div class="review-stat"><span>Akurasi</span><strong>' + (summary.attempted ? summary.accuracy + '%' : '—') + '</strong></div>' +
+      '</div>' +
+      '<div class="review-list">' + rows + '</div>' +
+      '<div class="result-actions" style="justify-content:flex-start">' +
+        (weak.length ? '<button class="btn btn-gold btn-small" id="review-start" type="button">Mulai Sidang Banding</button>' : '') +
+        '<button class="btn btn-ghost btn-small" id="review-close" type="button">Tutup</button>' +
+      '</div>'
+    );
+    document.getElementById('review-close').onclick = closeModal;
+    var start = document.getElementById('review-start');
+    if (start) start.onclick = function () { Sound.click(); closeModal(); startBanding(); };
+  }
+
+  function reviewCardHtml() {
+    var summary = reviewSummary();
+    var label = summary.weak ? 'Perlu Ditinjau' : summary.attempted ? 'Bersih' : 'Belum Ada';
+    var note = !summary.attempted
+      ? 'Belum ada jawaban kuis yang tercatat.'
+      : summary.weak
+        ? 'Salah ' + summary.wrong + '× · akurasi ' + summary.accuracy + '%.'
+        : 'Semua soal yang pernah salah sudah tuntas. Akurasi ' + summary.accuracy + '%.';
+    return '<div class="special-card review-card">' +
+      '<div class="special-main">' +
+        '<div class="special-seal">' + icon('folder') + '</div>' +
+        '<div class="special-copy">' +
+          '<p class="eyebrow">Berkas Evaluasi · Pembelajaran</p>' +
+          '<h2>Sidang Banding</h2>' +
+          '<p class="special-desc">Tinjau kembali soal yang jawaban terakhirmu belum tepat, lalu tuntaskan lewat sesi banding.</p>' +
+        '</div>' +
+        '<div class="special-score"><strong>' + summary.weak + '</strong><span>dari ' + summary.total + ' soal</span><em>' + label + '</em></div>' +
+      '</div>' +
+      '<div class="special-foot">' +
+        '<span class="special-note">' + note + '</span>' +
+        '<button class="btn btn-gold btn-small" id="map-review" type="button">' + (summary.weak ? 'Buka Berkas' : 'Lihat Berkas') + '</button>' +
+      '</div>' +
+    '</div>';
   }
 
   /* ================================================================
@@ -2374,6 +2638,7 @@
       specialCardHtml(1) +
       '<div class="stage-grid">' + cards + '</div>' +
       agungCardHtml() +
+      reviewCardHtml() +
       '<div class="map-foot">' +
         '<button class="btn btn-ghost btn-small" id="map-material" type="button">Lihat Materi</button>' +
         '<button class="btn btn-ghost btn-small" id="map-progress" type="button">Lencana &amp; Statistik</button>' +
@@ -2398,6 +2663,8 @@
     if (specialBtn2El) specialBtn2El.onclick = function () { Sound.click(); startSpecial(1); };
     var agungBtnEl = document.getElementById('map-agung');
     if (agungBtnEl) agungBtnEl.onclick = function () { Sound.click(); startGauntlet(); };
+    var reviewBtnEl = document.getElementById('map-review');
+    if (reviewBtnEl) reviewBtnEl.onclick = function () { Sound.click(); openReview(); };
     document.getElementById('map-final').onclick = function () { Sound.click(); renderFinal(); };
   }
 
@@ -2465,7 +2732,7 @@
   function confirmReset() {
     openModal(
       '<h2>Mulai dari awal?</h2>' +
-      '<p class="modal-lede">Seluruh skor delapan tahap, lencana, statistik, progres kedua Operasi Khusus, dan catatan Sidang Agung akan dihapus. Kamu memulai karier sebagai Jaksa Fungsional dari tahap pertama. Rekor terbaik tetap tersimpan.</p>' +
+      '<p class="modal-lede">Seluruh skor delapan tahap, lencana, statistik, progres kedua Operasi Khusus, catatan Sidang Agung, dan Berkas Evaluasi akan dihapus. Kamu memulai karier sebagai Jaksa Fungsional dari tahap pertama. Rekor terbaik tetap tersimpan.</p>' +
       '<div class="result-actions" style="justify-content:flex-start">' +
         '<button class="btn btn-ghost btn-small" id="reset-cancel" type="button">Batal</button>' +
         '<button class="btn btn-gold btn-small" id="reset-ok" type="button">Ya, mulai ulang</button>' +
@@ -2482,6 +2749,10 @@
       state.gauntletRuns = 0;
       state.gauntletWins = 0;
       state.gauntletStreak = 0;
+      state.review = {};
+      state.bandingRuns = 0;
+      state.bandingDone = 0;
+      state.bandingClears = 0;
       save();
       closeModal();
       renderMap();
@@ -2518,6 +2789,7 @@
 
   function progressHtml() {
     var unlocked = state.badges.length;
+    var review = reviewSummary();
     var stats = [
       ['Tahap selesai', completedCount() + '/' + D.stages.length],
       ['Tahap sempurna', perfectCount() + '/' + D.stages.length],
@@ -2535,7 +2807,10 @@
       ['Rekor operasi II', state.special2Best ? state.special2Best + '/300' : '—'],
       ['Sidang Agung dimainkan', state.gauntletRuns],
       ['Rekor Sidang Agung', state.gauntletBest ? state.gauntletBest + '/4000' : '—'],
-      ['Streak terbaik Agung', state.gauntletStreak ? state.gauntletStreak : '—']
+      ['Streak terbaik Agung', state.gauntletStreak ? state.gauntletStreak : '—'],
+      ['Berkas terbuka', review.weak + ' soal'],
+      ['Akurasi kuis', review.attempted ? review.accuracy + '%' : '—'],
+      ['Sesi Banding', state.bandingDone]
     ].map(function (row) {
       return '<div class="progress-stat"><span>' + row[0] + '</span><strong>' + row[1] + '</strong></div>';
     }).join('');
