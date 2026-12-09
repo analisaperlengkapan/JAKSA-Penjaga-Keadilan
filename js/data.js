@@ -23,7 +23,7 @@ window.GAME_DATA = {
   story: {
     title: 'Jejak Keadilan',
     subtitle: 'Berkas Nusa Karya',
-    tagline: 'Satu laporan dari desa, delapan jenjang karier, dan pilihan-pilihan yang menentukan akhir cerita.',
+    tagline: 'Satu laporan dari desa, delapan jenjang karier, tiga jalur investigasi, dan pilihan-pilihan yang menentukan akhir cerita.',
     disclaimer: 'Cerita fiktif untuk edukasi. Nama, tempat, dan peristiwa tidak merujuk orang atau instansi nyata.',
     prologue: {
       label: 'Prolog · Senin, 05.40',
@@ -52,6 +52,11 @@ window.GAME_DATA = {
         brief: 'Saksi mulai berani bicara. Setiap alat bukti harus berdiri di atas prosedur, bukan hanya keyakinan.',
         text: 'Harun Wibawa datang dengan tangan gemetar. Ia mengaku diminta menandatangani laporan proyek yang tidak pernah dikerjakan. Di kantor lain, Ratna mengirim tabel arus kas yang menunjukkan pembayaran ke rekening perusahaan cangkang. Baron Aditama tersenyum lewat kuasa hukumnya dan menantang: "Buktikan mana yang sah."',
         clue: 'Alat bukti yang sah lebih berharga daripada kesaksian yang dramatis.',
+        reactions: {
+          terima: 'Amplop itu membuat Seno merasa punya pegangan. Ia mulai mengirim pesan-pesan kecil, seolah menguji seberapa jauh kamu bisa dibeli.',
+          laporkan: 'Laporanmu membuat pengawasan mencurigai kebocoran. Seno menarik diri, tetapi jejak teleponnya tertinggal.',
+          diam: 'Tidak ada catatan, tetapi Seno membaca keheninganmu sebagai celah. Ia kembali menawarkan bantuan pada pertemuan berikutnya.'
+        },
         after: 'Berkas dilimpahkan ke pengadilan. Di lembar memo yang terselip, nama Bupati Baskara Wardana muncul untuk pertama kali.'
       },
       {
@@ -59,6 +64,11 @@ window.GAME_DATA = {
         brief: 'Pembela mencoba membalik fakta. Kamu harus menjaga konstruksi dakwaan tetap utuh di bawah tekanan.',
         text: 'Ruang sidang penuh. Penasihat hukum menyebut laporan audit "hanya dugaan" dan menyorot setiap celah prosedur. Rina hadir, kali ini bukan sebagai pelapor, melainkan saksi. Saat ia menunjukkan foto ruang kelas yang retak, ruangan hening. Kamu menyadari perkara ini bukan tentang satu proyek, melainkan tentang siapa yang boleh mengambil uang rakyat.',
         clue: 'Jawab bantahan dengan pasal dan alat bukti, bukan dengan emosi.',
+        reactions: {
+          lindungi: 'Harun bersaksi lebih tenang. Ia menyebut nama seorang pejabat desa yang menerima setoran dari proyek fiktif.',
+          paksa: 'Harun bersaksi, tetapi matanya terus ke pintu. Sebagian keterangannya goyah saat pembela menekan.',
+          tunda: 'Kesaksian Harun tertunda. Jaksa pembela memanfaatkan waktu untuk menyusun bantahan baru.'
+        },
         after: 'Baron divonis di tingkat pertama. Namun uang negara belum kembali, dan jejak asetnya mulai menghilang.'
       },
       {
@@ -66,6 +76,11 @@ window.GAME_DATA = {
         brief: 'Putusan tidak otomatis mengembalikan uang rakyat. Ada rekening, tanah, dan kendaraan yang berpindah tangan.',
         text: 'Satu per satu aset Baron diperiksa. Sebuah rumah sudah dialihkan ke nama kerabat, dua kendaraan dijual di bawah harga pasar, dan rekening perusahaan kosong. Di sudut ruang eksekusi, Ratna menyerahkan berkas baru: aliran dana berujung ke yayasan pendidikan yang tidak pernah memiliki siswa.',
         clue: 'Bedakan putusan, upaya hukum, dan tindakan eksekusi yang tepat.',
+        reactions: {
+          tolak: 'Tawaran damai gagal. Tim pembela menyiapkan serangan baru, tetapi kamu punya waktu untuk memperkuat alat bukti.',
+          terima: 'Uang kembali, tetapi Baron tersenyum. Ia tahu ada celah yang bisa dipakai untuk menekan proses hukum.',
+          tunda: 'Penundaan memberi Baron waktu memindahkan aset. Ratna mencatat perpindahan itu sebagai temuan baru.'
+        },
         after: 'Jejak aset mengarah ke yayasan dan rekening di luar daerah. Perkara bergerak dari korupsi menuju pencucian uang.'
       },
       {
@@ -73,6 +88,16 @@ window.GAME_DATA = {
         brief: 'Aliran dana membentuk pola. Setiap simpul membawa nama baru, termasuk pejabat yang selama ini diam.',
         text: 'Di ruang koordinasi, peta aliran dana dipasang di dinding. Garis merah menghubungkan proyek desa, bantuan sosial, yayasan, dan sebuah perusahaan konsultan. Seno Pratama, perantara yang selalu muncul di persimpangan, ternyata menerima transfer dari dua sumber berbeda. Semakin dalam kamu menggali, semakin jelas bahwa ini bukan perbuatan tunggal.',
         clue: 'Susun urutan peristiwa dari laporan masyarakat sampai eksekusi; jangan melompati tahap.',
+        route: {
+          dana: 'Kamu memilih mengikuti arus uang. Ratna memetakan rekening yayasan dan menemukan pembayaran ke perusahaan konsultan yang tidak punya kantor. Nama Baskara muncul di dua dokumen berbeda.',
+          saksi: 'Kamu memilih mengamankan saksi. Rina dan Harun dipindahkan ke rumah aman; dari balik pintu, Harun menyebut seorang pejabat desa yang menerima setoran bulanan.',
+          politik: 'Kamu memilih membongkar jalur politik. Seno ternyata menghubungkan Baskara dengan dua pengusaha yang mendapat proyek tanpa tender; telepon mereka terekam dalam catatan kunjungan.'
+        },
+        reactions: {
+          sesuai: 'Eksekusi berjalan. Anak-anak Baron dipindahkan dengan pendampingan sosial; tetangga mulai bicara tentang aset lain.',
+          lepas: 'Aset dilepas. Ratna mencatat kejanggalan, tetapi jalan untuk memulihkannya menjadi lebih panjang.',
+          tunda: 'Aset bergerak. Bukti baru muncul, tetapi sebagian uang sudah berpindah tangan.'
+        },
         after: 'Kamu menemukan bukti bahwa dana bansos dipakai menutup kerugian proyek. Baskara mulai menyiapkan pembelaan.'
       },
       {
@@ -80,6 +105,16 @@ window.GAME_DATA = {
         brief: 'Ada kebocoran di dalam tim. Audit menguji bukan hanya berkas, tetapi juga integritas penuntut.',
         text: 'Sebuah dokumen rahasia muncul di grup percakapan yang seharusnya tidak tahu apa-apa. Ratna menemukan tanda tangan yang hilang dan tanggal penyitaan yang tidak cocok. Tim mulai saling curiga. Di tengah tekanan, kamu harus memilih: menutupi celah agar perkara terlihat rapi, atau membukanya meski nama baik sendiri dipertaruhkan.',
         clue: 'Rantai bukti dan hak tersangka tidak boleh dikorbankan demi hasil cepat.',
+        route: {
+          dana: 'Berkas rekening mengarah ke yayasan pendidikan yang tidak memiliki siswa. Ratna menemukan dana bantuan sosial diputar melalui tiga rekening sebelum kembali ke proyek.',
+          saksi: 'Kesaksian Harun menguat. Ia mengaku diminta menandatangani laporan palsu oleh seorang pejabat yang kini berusaha menghubunginya lagi.',
+          politik: 'Jejak Baskara makin jelas. Dokumen perjalanan dan jadwal pertemuan menunjukkan ia hadir saat proyek-proyek itu disetujui.'
+        },
+        reactions: {
+          verifikasi: 'Memo terverifikasi. Sumber dilindungi dan temuanmu masuk ke rantai bukti resmi.',
+          sebar: 'Memo tersebar. Penyelidikan menjadi sorotan, tetapi sejumlah saksi menarik diri karena takut.',
+          abaikan: 'Memo hilang dari peredaran. Peluang menghubungkan dokumen itu dengan tersangka lain tertutup.'
+        },
         after: 'Satu oknum diamankan. Baskara kehilangan kendali, tetapi serangan balik justru baru dimulai.'
       },
       {
@@ -87,6 +122,16 @@ window.GAME_DATA = {
         brief: 'Tekanan politik, berita palsu, dan ancaman kepada saksi datang bersamaan. Keputusanmu menentukan kepercayaan publik.',
         text: 'Seorang penyebar informasi mengunggah video yang menyebut kasus ini "rekayasa". Rumah Rina dilempari batu, dan Harun mencabut kesaksiannya karena takut. Di ruang krisis, telepon terus berbunyi: ada yang menawarkan damai, ada yang mengancam. Kamu sadar satu keputusan salah bisa menghapus bertahun-tahun kerja.',
         clue: 'Lindungi saksi, jaga data, dan komunikasikan proses hukum secara terbuka.',
+        route: {
+          dana: 'Serangan balik menyasar audit. Seseorang mengirim surat yang menyebut Ratna melanggar prosedur; kamu harus menjaga rantai bukti tetap utuh.',
+          saksi: 'Tekanan beralih ke Rina. Kamu menambah pengamanan dan menyiapkan pernyataan publik yang menenangkan warga.',
+          politik: 'Manuver Baskara tercium. Ia mencoba memindahkan dana kampanye ke rekening keluarga, tetapi timmu sudah menandai polanya.'
+        },
+        reactions: {
+          lindungi: 'Rina terlindungi dan bersedia menjadi saksi utama. Kesaksiannya menjadi jangkar di tengah badai.',
+          diam: 'Rina menarik diri. Kesaksian melemah, dan ruang sidang kehilangan suara yang paling gigih.',
+          pindah: 'Perkara berpindah. Koordinasi terhambat, meski berkas tetap berjalan.'
+        },
         after: 'Dengan perlindungan saksi dan keterbukaan, jaringan mulai retak. Baskara dan Baron bersiap menghadapi babak akhir.'
       },
       {
@@ -94,9 +139,29 @@ window.GAME_DATA = {
         brief: 'Semua benang bertemu. Baskara, Baron, dan jaringan penggelapan dana rakyat diadili di bawah sorotan.',
         text: 'Berkas Nusa Karya kini setebal tiga lemari. Di ruang paripurna, para pemangku kepentingan mendengar rangkaian temuan: proyek fiktif, bantuan sosial yang dibelokkan, yayasan tanpa siswa, dan aliran dana lintas daerah. Kamu berdiri di podium, bukan sebagai satu jaksa, tetapi sebagai penjaga keadilan yang mewakili banyak orang yang pernah diam.',
         clue: 'Gunakan seluruh pengetahuan tugas, fungsi, struktur, dan etika Kejaksaan.',
+        route: {
+          dana: 'Di podium, kamu membuka peta aliran dana: proyek desa, bansos, yayasan, dan konsultan menjadi satu rantai yang sulit dibantah.',
+          saksi: 'Di podium, kamu mengutip kesaksian Rina dan Harun. Ruang sidang hening ketika nama-nama yang selama ini diam disebut satu per satu.',
+          politik: 'Di podium, kamu membuka dokumen pertemuan dan aliran dana politik. Baskara menyadari bahwa koneksinya tidak lagi cukup melindunginya.'
+        },
+        reactions: {
+          tolak: 'Intervensi tercatat. Pengawasan turun, dan permintaan itu justru menjadi bukti tambahan.',
+          turut: 'Permintaan itu membuka celah. Tim kehilangan arah, dan sebagian berkas harus disusun ulang.',
+          tunda: 'Waktu habis. Keputusan menunda menjadi beban yang harus kamu bawa ke ruang paripurna.'
+        },
         after: 'Baskara dan Baron dinyatakan bersalah. Uang negara dikembalikan, sekolah Suka Maju dibangun ulang, dan nama Rina kembali disebut—bukan sebagai korban, tetapi sebagai orang yang berani.'
       }
     ],
+    routes: [
+      { id: 'dana', title: 'Aliran Dana', short: 'Ikuti rekening, yayasan, dan perusahaan cangkang.', desc: 'Ratna membantu memetakan aliran uang dari proyek desa sampai dana bantuan sosial.' },
+      { id: 'saksi', title: 'Perlindungan Saksi', short: 'Amankan Rina, Harun, dan suara warga.', desc: 'Keselamatan saksi menjadi prioritas; keterangan mereka membuka nama-nama baru.' },
+      { id: 'politik', title: 'Jejak Politik', short: 'Bongkar hubungan Baskara dan para penyandang dana.', desc: 'Seno, dokumen perjalanan, dan jadwal pertemuan membuka jalur kekuasaan di balik proyek.' }
+    ],
+    routeEnd: {
+      dana: 'Jalur aliran dana yang kamu pilih membuat pemulihan aset menjadi lebih terukur: setiap rekening yang dibuka menutup satu celah bagi jaringan.',
+      saksi: 'Jalur perlindungan saksi yang kamu pilih membuat keberanian warga menjadi bagian dari putusan; tanpa mereka, berkas ini tidak akan pernah sampai ke meja hakim.',
+      politik: 'Jalur politik yang kamu pilih membuka kotak koneksi yang selama ini terlindungi; sebagian nama besar harus menjelaskan pertemuan dan dana mereka.'
+    },
     endings: [
       {
         min: 80, title: 'Adhyaksa Utama',
@@ -889,6 +954,9 @@ window.GAME_DATA = {
     { id: 'prestige_1', name: 'Karier Baru+', icon: 'crown', desc: 'Mulai karier baru setelah menuntaskan delapan tahap.' },
     { id: 'prestige_3', name: 'Veteran Adhyaksa', icon: 'medal', desc: 'Mulai karier baru untuk ketiga kalinya.' },
     { id: 'prestige_5', name: 'Legenda Keadilan', icon: 'star', desc: 'Mulai karier baru untuk kelima kalinya.' },
+    { id: 'route_dana', name: 'Peta Uang', icon: 'coins', desc: 'Pilih jalur investigasi aliran dana.' },
+    { id: 'route_saksi', name: 'Perisai Saksi', icon: 'shield', desc: 'Pilih jalur perlindungan saksi.' },
+    { id: 'route_politik', name: 'Jejak Kekuasaan', icon: 'eye', desc: 'Pilih jalur investigasi politik.' },
     { id: 'glossary_reader', name: 'Pembelajar', icon: 'book', desc: 'Buka Glosarium Adhyaksa.' }
   ],
 
@@ -1094,7 +1162,8 @@ window.GAME_DATA = {
       { h: '11. Berkas Evaluasi & Sidang Banding', p: 'Soal yang jawaban terakhirmu belum tepat masuk ke Berkas Evaluasi. Tinjau rekap dan pembahasan, lalu tuntaskan lewat Sidang Banding.' },
       { h: '12. Peta Kompetensi & Latihan Terarah', p: 'Buka Lencana & Statistik untuk melihat penguasaan per area. Pilih area terlemah dan asah soalnya lewat Latihan Terarah.' },
       { h: '13. Jejak Keadilan & Dilema Adhyaksa', p: 'Berkas Nusa Karya menghubungkan delapan jenjang. Setiap bab punya dilema etika dan hukum; pilihanmu membentuk Jejak Integritas dan salah satu dari tiga akhir cerita.' },
-      { h: '14. Karier Baru+', p: 'Setelah delapan tahap selesai, mulai karier baru dengan Prestise. Lencana, rekor, dan statistik utama tetap; skor tahap, cerita, dan dilema dimulai ulang dengan integritas awal yang lebih tinggi.' }
+      { h: '14. Karier Baru+', p: 'Setelah delapan tahap selesai, mulai karier baru dengan Prestise. Lencana, rekor, dan statistik utama tetap; skor tahap, cerita, dan dilema dimulai ulang dengan integritas awal yang lebih tinggi.' },
+      { h: '15. Cabang Investigasi', p: 'Setelah Bab 04, pilih Aliran Dana, Perlindungan Saksi, atau Jejak Politik. Pilihan ini mengubah teks Bab 05–08, menambah lencana jalur, dan memberi paragraf epilog khusus.' }
     ],
     duties: [
       { h: 'Penuntutan', p: 'Melakukan penuntutan perkara pidana di pengadilan sebagai Jaksa Penuntut Umum.' },
