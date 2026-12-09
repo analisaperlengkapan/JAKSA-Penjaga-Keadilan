@@ -23,7 +23,7 @@ window.GAME_DATA = {
   story: {
     title: 'Jejak Keadilan',
     subtitle: 'Berkas Nusa Karya',
-    tagline: 'Satu laporan dari desa, delapan posisi playable, sembilan jenjang fungsional, tiga jalur investigasi, tiga strategi akhir, Berkas Bayangan, Berkas Hitam, Berkas Merah, dan pilihan-pilihan yang menentukan akhir cerita.',
+    tagline: 'Satu laporan dari desa, delapan posisi playable, sembilan jenjang fungsional, tiga jalur investigasi, tiga strategi akhir, Berkas Bayangan, Berkas Hitam, Berkas Merah, Berkas Biru, dan pilihan-pilihan yang menentukan akhir cerita.',
     disclaimer: 'Cerita fiktif untuk edukasi. Nama, tempat, dan peristiwa tidak merujuk orang atau instansi nyata.',
     prologue: {
       label: 'Prolog · Senin, 05.40',
@@ -393,6 +393,146 @@ window.GAME_DATA = {
         { id: 'tertutup', title: 'Berkas yang Tertutup', text: 'Tidak ada pihak yang cukup kuat untuk menang. Berkas Merah disimpan kembali ke lemari, dan pertanyaan-pertanyaannya menunggu jaksa lain yang belum lahir.' }
       ],
       disclaimer: 'Berkas Merah adalah epilog fiktif untuk pendidikan. Nama, tempat, dan peristiwa tidak merujuk orang atau instansi nyata.'
+    },
+    blue: {
+      title: 'Berkas Biru',
+      subtitle: 'Tanah, sertifikat, dan tiga cara mempertahankan negara.',
+      kicker: 'Berkas Lanjutan IV · Negara Menggugat',
+      intro: 'Sertifikat tanah sekolah Suka Maju hilang dari arsip desa dan muncul di meja sebuah perusahaan properti. Rina membawa salinan surat peringatan: dalam tiga puluh hari, anak-anak bisa kehilangan sekolah. Kali ini kamu tidak hanya menuntut pidana; kamu harus memilih cara mempertahankan tanah negara—lewat pengadilan, perundingan, atau mediasi warga.',
+      introByEnding: {
+        utuh: 'Berkas Merah berakhir dengan keadilan yang utuh. Namun putusan itu membuka satu pertanyaan yang tidak pernah diajukan: tanah sekolah Suka Maju masih tercatat atas nama yayasan yang kini dibekukan. Negara harus menggugat, dan kamu yang memegang mandatnya.',
+        hukum: 'Berkas Merah berakhir dengan putusan hukum yang kuat, tetapi warga merasa suara mereka tidak didengar. Ketika sertifikat tanah sekolah hilang, kepercayaan itu menjadi ujian baru: menang di pengadilan belum tentu mengembalikan tanah.',
+        manusia: 'Berkas Merah berakhir dengan perlindungan saksi yang kuat. Rina dan warga percaya kepadamu, tetapi sertifikat tanah sekolah tetap di tangan perusahaan. Kali ini kepercayaan itu harus diubah menjadi kekuatan hukum.',
+        institusi: 'Berkas Merah berakhir dengan penguatan institusi. Namun reformasi belum menyentuh aset daerah. Ketika sertifikat sekolah hilang, kamu harus membuktikan bahwa institusi yang rapi juga bisa memenangkan kembali tanah rakyat.',
+        tertutup: 'Berkas Merah ditutup tanpa penyelesaian. Beberapa bulan kemudian, sertifikat tanah sekolah muncul di meja lelang. Tidak ada berkas pidana yang bisa dipakai; hanya hukum perdata yang tersisa.'
+      },
+      locked: 'Berkas Biru terbuka setelah enam adegan Berkas Merah selesai.',
+      start: [
+        {
+          id: 'sertifikat', label: 'Adegan 01', title: 'Sertifikat di Laci', place: 'Kantor Desa · Suka Maju', time: 'Hari 240 · 08.15',
+          text: 'Di laci meja kepala desa, kamu menemukan salinan sertifikat tanah sekolah atas nama Yayasan Nusa Cendana—yayasan yang dibekukan dalam Berkas Hitam. Di belakangnya ada tanda tangan notaris dan stempel perusahaan properti. Kepala desa mengaku tidak pernah melihat dokumen itu.',
+          question: 'Langkah pertama apa yang kamu ambil?',
+          options: [
+            { id: 'verifikasi', label: 'Verifikasi sertifikat ke BPN dan minta salinan resmi.', result: 'Dokumen asli ditemukan di arsip BPN. Jalur hukum terbuka, tetapi prosesnya memakan waktu.', mandat: 2, komunitas: 1 },
+            { id: 'warga', label: 'Duduk bersama warga dan jelaskan status tanah.', result: 'Warga memahami duduk perkara. Mereka membentuk tim pemantau, tetapi belum ada langkah hukum resmi.', mandat: 1, komunitas: 2 },
+            { id: 'somasi', label: 'Kirim somasi ke perusahaan dan umumkan ke publik.', result: 'Perusahaan merespons cepat. Publik mengawasi, tetapi somasi tanpa verifikasi mudah dibantah.', mandat: 1, komunitas: 1 }
+          ]
+        },
+        {
+          id: 'rapat', label: 'Adegan 02', title: 'Rapat Desa', place: 'Balai Desa · Suka Maju', time: 'Hari 242 · 19.30',
+          text: 'Rapat desa terbelah. Sebagian warga ingin tanah dijual kepada perusahaan agar mendapat uang cepat; sebagian lain menuntut sekolah dipertahankan. Rina membawa surat dari orang tua murid. Di sudut ruangan, seorang utusan perusahaan menawarkan “kompensasi” untuk desa.',
+          question: 'Bagaimana kamu memimpin rapat itu?',
+          options: [
+            { id: 'transparan', label: 'Buka semua dokumen dan biarkan warga memutuskan.', result: 'Warga melihat peta dan sertifikat. Keputusan menjadi milik mereka, tetapi perdebatan berlangsung panas.', mandat: 1, komunitas: 2 },
+            { id: 'bantuan', label: 'Tawarkan pendampingan hukum gratis dan tunda keputusan.', result: 'Warga mendapat waktu untuk berpikir. Perusahaan menuduh negara memperlambat investasi.', mandat: 2, komunitas: 1 },
+            { id: 'mediasi', label: 'Ajak perusahaan duduk dalam mediasi desa.', result: 'Semua pihak bicara. Kesepakatan belum tercapai, tetapi kekerasan verbal mereda.', mandat: 1, komunitas: 1 }
+          ]
+        },
+        {
+          id: 'jalur', label: 'Adegan 03', title: 'Tiga Pintu', place: 'Ruang Kerja · Kejaksaan Negeri', time: 'Hari 245 · 10.00',
+          text: 'Mandat Datun sudah di tanganmu. Ada tiga pintu: menggugat ke pengadilan, bernegosiasi dengan perusahaan, atau membangun mediasi warga. Setiap pintu punya biaya politik dan risiko yang berbeda. Tidak ada pilihan yang bisa ditarik kembali.',
+          question: 'Pintu mana yang kamu buka?',
+          options: [
+            { id: 'litigasi', label: 'Litigasi — bawa perkara ke pengadilan perdata.', result: 'Gugatan didaftarkan. Perusahaan menyiapkan tim hukum besar, dan publik menunggu putusan.', route: 'litigasi', mandat: 0, komunitas: 0 },
+            { id: 'negosiasi', label: 'Negosiasi — tawarkan pengembalian tanah dengan kompensasi terukur.', result: 'Perusahaan membuka ruang negosiasi. Warga khawatir tanah mereka dijadikan alat tawar.', route: 'negosiasi', mandat: 0, komunitas: 0 },
+            { id: 'mediasi', label: 'Mediasi — libatkan tokoh desa dan mediator independen.', result: 'Mediasi dimulai. Prosesnya lambat, tetapi semua pihak punya kursi di meja.', route: 'mediasi', mandat: 0, komunitas: 0 }
+          ]
+        }
+      ],
+      routes: {
+        litigasi: {
+          label: 'Jalur Litigasi',
+          scenes: [
+            {
+              id: 'sidang', label: 'Adegan 04', title: 'Ruang Sidang Perdata', place: 'Pengadilan Negeri · Ruang II', time: 'Hari 260 · 09.30',
+              text: 'Sidang pertama dimulai. Kuasa hukum perusahaan menyerang legitimasi negara: “Sertifikat ini sah, dan negara tidak punya standing.” Di mejamu ada salinan BPN, keterangan notaris, dan saksi warga yang menandatangani surat pernyataan.',
+              question: 'Apa senjata utama yang kamu ajukan?',
+              options: [
+                { id: 'ahli', label: 'Ajukan ahli hukum tanah dan bukti BPN.', result: 'Ahli menerangkan cacat prosedur sertifikat. Hakim meminta perusahaan menyerahkan dokumen asli.', mandat: 2, komunitas: 1 },
+                { id: 'warga', label: 'Hadirkan warga sebagai saksi penggunaan tanah.', result: 'Warga menceritakan sekolah sejak puluhan tahun. Perusahaan menilai ini sentimen, bukan hukum.', mandat: 1, komunitas: 2 },
+                { id: 'dokumen', label: 'Fokus pada rantai dokumen dan tanda tangan notaris.', result: 'Dokumen mulai terbaca. Sidang berjalan teknis, dan warga merasa tidak dilibatkan.', mandat: 2, komunitas: 0 }
+              ]
+            },
+            {
+              id: 'putusan', label: 'Adegan 05', title: 'Putusan Sela', place: 'Pengadilan Negeri · Ruang II', time: 'Hari 275 · 14.00',
+              text: 'Hakim mengeluarkan putusan sela: sertifikat perusahaan ditangguhkan, tetapi sekolah belum bisa dipakai sampai putusan akhir. Perusahaan menawarkan banding. Warga menuntut agar sekolah segera dibuka.',
+              question: 'Bagaimana kamu merespons putusan sela itu?',
+              options: [
+                { id: 'eksekusi', label: 'Ajukan eksekusi agar sekolah segera dipakai.', result: 'Sekolah dibuka kembali. Perusahaan mengajukan banding, dan konflik hukum berlanjut.', mandat: 2, komunitas: 1 },
+                { id: 'banding', label: 'Siapkan jawaban banding dan jaga bukti.', result: 'Berkas banding disusun rapi. Warga harus menunggu lebih lama, tetapi putusan akhir lebih kuat.', mandat: 2, komunitas: 0 },
+                { id: 'dialog', label: 'Buka dialog dengan warga dan perusahaan.', result: 'Ketegangan mereda. Sekolah belum dibuka, tetapi tidak ada bentrokan.', mandat: 1, komunitas: 2 }
+              ]
+            }
+          ]
+        },
+        negosiasi: {
+          label: 'Jalur Negosiasi',
+          scenes: [
+            {
+              id: 'meja', label: 'Adegan 04', title: 'Meja Perundingan', place: 'Hotel Daerah · Ruang Nusa', time: 'Hari 260 · 13.00',
+              text: 'Perusahaan menawarkan tiga opsi: membeli tanah dengan harga pasar, menukar dengan tanah di luar desa, atau membangun sekolah baru di lokasi lain. Warga menginginkan sekolah tetap di tempat yang sama.',
+              question: 'Opsi mana yang kamu dukung?',
+              options: [
+                { id: 'nilai', label: 'Tolak jual dan minta pengembalian tanah tanpa syarat.', result: 'Perusahaan menolak. Negosiasi memanas, tetapi posisi negara jelas.', mandat: 2, komunitas: 1 },
+                { id: 'warga', label: 'Minta sekolah dibangun ulang di lokasi asal sebagai syarat.', result: 'Perusahaan membuka ruang. Warga merasa didengar, tetapi biaya pembangunan menjadi perdebatan.', mandat: 1, komunitas: 2 },
+                { id: 'bertahap', label: 'Terima kompensasi bertahap sambil mengajukan gugatan cadangan.', result: 'Kesepakatan awal tercapai. Namun sebagian warga menilai ini jalan menuju penjualan.', mandat: 1, komunitas: 1 }
+              ]
+            },
+            {
+              id: 'koperasi', label: 'Adegan 05', title: 'Koperasi Desa', place: 'Koperasi Suka Maju', time: 'Hari 270 · 16.20',
+              text: 'Koperasi desa menawarkan membeli kembali tanah dengan dana kolektif. Perusahaan bersedia menjual jika harga cocok. Rina menghitung iuran warga; angkanya jauh dari harga pasar.',
+              question: 'Apa yang kamu lakukan?',
+              options: [
+                { id: 'dukung', label: 'Dukung koperasi dan carikan pendampingan pembiayaan.', result: 'Koperasi mendapat pendamping. Warga merasa memiliki tanah, tetapi prosesnya panjang.', mandat: 1, komunitas: 2 },
+                { id: 'tekan', label: 'Tekan perusahaan agar menurunkan harga.', result: 'Harga turun sedikit. Perusahaan menuntut konsesi lain, dan sebagian warga curiga.', mandat: 2, komunitas: 1 },
+                { id: 'cadangan', label: 'Siapkan gugatan jika negosiasi gagal.', result: 'Dua jalur berjalan. Negosiasi tetap hidup, tetapi perusahaan menuduh negara bernegosiasi dengan pistol di meja.', mandat: 2, komunitas: 0 }
+              ]
+            }
+          ]
+        },
+        mediasi: {
+          label: 'Jalur Mediasi',
+          scenes: [
+            {
+              id: 'mediator', label: 'Adegan 04', title: 'Mediator Desa', place: 'Balai Desa · Ruang Bundar', time: 'Hari 260 · 10.00',
+              text: 'Mediator independen membuka pertemuan. Perusahaan, warga, dan pemerintah desa duduk melingkar. Rina membawa foto sekolah; perwakilan perusahaan membawa peta. Tidak ada meja untuk berdebat, hanya satu papan untuk menulis kepentingan.',
+              question: 'Apa yang kamu tulis sebagai kepentingan utama?',
+              options: [
+                { id: 'sekolah', label: 'Sekolah tetap di lokasi asal dan dapat dipakai selama sengketa.', result: 'Semua pihak setuju sementara. Perusahaan meminta jaminan kompensasi di kemudian hari.', mandat: 1, komunitas: 2 },
+                { id: 'hukum', label: 'Status tanah harus jelas sebelum sekolah dipakai.', result: 'Warga kecewa karena sekolah belum dibuka. Namun tidak ada keputusan di atas dokumen yang belum sah.', mandat: 2, komunitas: 0 },
+                { id: 'bersama', label: 'Bentuk tim pemantau bersama warga dan perusahaan.', result: 'Kepercayaan mulai tumbuh. Tim pemantau tidak punya kewenangan memutus, tetapi konflik mereda.', mandat: 1, komunitas: 1 }
+              ]
+            },
+            {
+              id: 'peta', label: 'Adegan 05', title: 'Peta Tanah', place: 'Balai Desa · Meja Peta', time: 'Hari 270 · 15.00',
+              text: 'Peta lama desa menunjukkan batas sekolah yang berbeda dari sertifikat perusahaan. Seorang tetua mengatakan batas itu disepakati puluhan tahun lalu. Perusahaan meminta pengukuran ulang; warga takut tanah mereka ikut tergerus.',
+              question: 'Bagaimana kamu menyikapi perbedaan peta?',
+              options: [
+                { id: 'ukur', label: 'Minta pengukuran ulang independen dan buka hasilnya.', result: 'Pengukuran membuktikan selisih batas. Warga lega, tetapi proses hukum tetap harus berjalan.', mandat: 2, komunitas: 1 },
+                { id: 'tetua', label: 'Dengarkan tetua dan dokumentasikan kesaksian sejarah.', result: 'Kesaksian tetua memperkuat cerita desa. Perusahaan menilai itu bukan bukti hukum.', mandat: 1, komunitas: 2 },
+                { id: 'tunda', label: 'Tunda mediasi sampai dokumen resmi lengkap.', result: 'Mediasi berhenti sementara. Warga merasa ditinggalkan, tetapi tidak ada keputusan tergesa-gesa.', mandat: 1, komunitas: 0 }
+              ]
+            }
+          ]
+        }
+      },
+      final: {
+        id: 'tanah', label: 'Adegan 06', title: 'Tanah Terakhir', place: 'Suka Maju · Halaman Sekolah', time: 'Hari 290 · 08.00',
+        text: 'Hari putusan tiba. Di halaman sekolah, warga memasang spanduk; perusahaan memasang papan proyek. Kamu memegang tiga map: putusan, kesepakatan, dan rancangan mediasi. Apa pun yang kamu pilih, ada pihak yang akan merasa kalah.',
+        question: 'Apa yang kamu letakkan di meja terakhir?',
+        options: [
+          { id: 'eksekusi', label: 'Eksekusi putusan dan kembalikan tanah kepada negara.', result: 'Tanah kembali ke negara. Sekolah dibuka, tetapi perusahaan melawan di tingkat banding.', mandat: 2, komunitas: 1 },
+          { id: 'damai', label: 'Tandatangani kesepakatan damai dengan jaminan sekolah tetap.', result: 'Warga mendapatkan sekolah. Perusahaan mendapatkan kompensasi, dan sebagian pihak menilai negara terlalu lunak.', mandat: 1, komunitas: 2 },
+          { id: 'tunda', label: 'Tunda keputusan dan serahkan ke pengadilan yang lebih tinggi.', result: 'Tidak ada yang menang hari ini. Sekolah tetap menunggu, dan warga mulai kehilangan kepercayaan.', mandat: 0, komunitas: 0 }
+        ]
+      },
+      endings: [
+        { id: 'kembali', title: 'Tanah Kembali', text: 'Tanah sekolah kembali kepada negara dan warga. Kemenangan ini bukan hanya soal sertifikat; ia membuktikan bahwa hukum perdata bisa menjadi alat perlindungan, bukan hanya penyelesaian sengketa.' },
+        { id: 'damai', title: 'Damai yang Mahal', text: 'Sekolah tetap berdiri, tetapi negara harus membayar kompensasi dan perusahaan mendapat konsesi. Warga pulang dengan sekolah, sementara sebagian keadilan masih tertinggal di meja perundingan.' },
+        { id: 'kertas', title: 'Putusan di Atas Kertas', text: 'Putusan berpihak pada negara, tetapi pelaksanaannya tersendat. Dokumen menjadi kuat, sementara warga masih menunggu tanahnya bisa dipakai.' },
+        { id: 'menunggu', title: 'Desa yang Menunggu', text: 'Tidak ada keputusan final. Sekolah tetap berdiri di atas tanah yang statusnya diperdebatkan, dan warga belajar bahwa keadilan kadang hanya berpindah ruang tunggu.' }
+      ],
+      disclaimer: 'Berkas Biru adalah epilog fiktif untuk pendidikan. Nama, tempat, dan peristiwa tidak merujuk orang atau instansi nyata.'
     },
     routeEnd: {
       dana: 'Jalur aliran dana yang kamu pilih membuat pemulihan aset menjadi lebih terukur: setiap rekening yang dibuka menutup satu celah bagi jaringan.',
@@ -1241,6 +1381,11 @@ window.GAME_DATA = {
     { id: 'red_manusia', name: 'Perlindungan yang Menang', icon: 'shield', desc: 'Akhiri Berkas Merah dengan jalur perlindungan.' },
     { id: 'red_institusi', name: 'Institusi yang Bertahan', icon: 'check', desc: 'Akhiri Berkas Merah dengan jalur institusi.' },
     { id: 'red_tertutup', name: 'Berkas yang Tertutup', icon: 'folder', desc: 'Akhiri Berkas Merah dengan berkas yang kembali tertutup.' },
+    { id: 'blue_done', name: 'Berkas Biru', icon: 'folder', desc: 'Selesaikan enam adegan aktif Berkas Biru.' },
+    { id: 'blue_kembali', name: 'Tanah Kembali', icon: 'scale', desc: 'Akhiri Berkas Biru dengan pengembalian tanah.' },
+    { id: 'blue_damai', name: 'Damai yang Mahal', icon: 'check', desc: 'Akhiri Berkas Biru dengan kesepakatan damai.' },
+    { id: 'blue_kertas', name: 'Putusan di Atas Kertas', icon: 'doc', desc: 'Akhiri Berkas Biru dengan putusan yang tersendat.' },
+    { id: 'blue_menunggu', name: 'Desa yang Menunggu', icon: 'clock', desc: 'Akhiri Berkas Biru tanpa keputusan final.' },
     { id: 'glossary_reader', name: 'Pembelajar', icon: 'book', desc: 'Buka Glosarium Adhyaksa.' }
   ],
 
@@ -1478,7 +1623,8 @@ window.GAME_DATA = {
       { h: '17. Berkas Bayangan', p: 'Setelah Bab 08, buka Berkas Bayangan di Berkas Cerita. Empat adegan, tiga pilihan sikap, dan tiga akhir tambahan menanti.' },
       { h: '18. Jenjang & Eselon', p: 'Buka Materi untuk melihat sembilan jenjang fungsional jaksa, jabatan struktural, dan eselon I–V. Delapan tahap permainan adalah versi terkompresi dari lintasan itu.' },
       { h: '19. Berkas Hitam', p: 'Setelah Berkas Bayangan selesai, buka Berkas Hitam. Lima adegan, pilihan bukti dan kepercayaan, serta empat akhir menanti.' },
-      { h: '20. Berkas Merah', p: 'Setelah Berkas Hitam selesai, buka Berkas Merah. Enam adegan peninjauan kembali dengan tiga jalur—hukum, kemanusiaan, institusi—dan lima akhir.' }
+      { h: '20. Berkas Merah', p: 'Setelah Berkas Hitam selesai, buka Berkas Merah. Enam adegan peninjauan kembali dengan tiga jalur—hukum, kemanusiaan, institusi—dan lima akhir.' },
+      { h: '21. Berkas Biru', p: 'Setelah Berkas Merah selesai, buka Berkas Biru. Tiga adegan awal, pilihan Litigasi/Negosiasi/Mediasi, dua adegan jalur, dan satu adegan akhir dengan empat ending.' }
     ],
     duties: [
       { h: 'Penuntutan', p: 'Melakukan penuntutan perkara pidana di pengadilan sebagai Jaksa Penuntut Umum.' },
