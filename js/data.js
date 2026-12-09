@@ -23,7 +23,7 @@ window.GAME_DATA = {
   story: {
     title: 'Jejak Keadilan',
     subtitle: 'Berkas Nusa Karya',
-    tagline: 'Satu laporan dari desa, delapan posisi playable, sembilan jenjang fungsional, tiga jalur investigasi, tiga strategi akhir, Berkas Bayangan, Berkas Hitam, Berkas Merah, Berkas Biru, dan pilihan-pilihan yang menentukan akhir cerita.',
+    tagline: 'Satu laporan dari desa, delapan posisi playable, sembilan jenjang fungsional, tiga jalur investigasi, tiga strategi akhir, Berkas Bayangan, Berkas Hitam, Berkas Merah, Berkas Kuning, Berkas Biru, Berkas Hijau, Berkas Kuning Tua, dan pilihan-pilihan yang menentukan akhir cerita.',
     disclaimer: 'Cerita fiktif untuk edukasi. Nama, tempat, dan peristiwa tidak merujuk orang atau instansi nyata.',
     prologue: {
       label: 'Prolog · Senin, 05.40',
@@ -394,8 +394,8 @@ window.GAME_DATA = {
       ],
       disclaimer: 'Berkas Merah adalah epilog fiktif untuk pendidikan. Nama, tempat, dan peristiwa tidak merujuk orang atau instansi nyata.'
     },
-    blue: {
-      title: 'Berkas Biru',
+    yellow: {
+      title: 'Berkas Kuning',
       subtitle: 'Tanah, sertifikat, dan tiga cara mempertahankan negara.',
       kicker: 'Berkas Lanjutan IV · Negara Menggugat',
       intro: 'Sertifikat tanah sekolah Suka Maju hilang dari arsip desa dan muncul di meja sebuah perusahaan properti. Rina membawa salinan surat peringatan: dalam tiga puluh hari, anak-anak bisa kehilangan sekolah. Kali ini kamu tidak hanya menuntut pidana; kamu harus memilih cara mempertahankan tanah negara—lewat pengadilan, perundingan, atau mediasi warga.',
@@ -406,7 +406,7 @@ window.GAME_DATA = {
         institusi: 'Berkas Merah berakhir dengan penguatan institusi. Namun reformasi belum menyentuh aset daerah. Ketika sertifikat sekolah hilang, kamu harus membuktikan bahwa institusi yang rapi juga bisa memenangkan kembali tanah rakyat.',
         tertutup: 'Berkas Merah ditutup tanpa penyelesaian. Beberapa bulan kemudian, sertifikat tanah sekolah muncul di meja lelang. Tidak ada berkas pidana yang bisa dipakai; hanya hukum perdata yang tersisa.'
       },
-      locked: 'Berkas Biru terbuka setelah enam adegan Berkas Merah selesai.',
+      locked: 'Berkas Kuning terbuka setelah enam adegan Berkas Merah selesai.',
       start: [
         {
           id: 'sertifikat', label: 'Adegan 01', title: 'Sertifikat di Laci', place: 'Kantor Desa · Suka Maju', time: 'Hari 240 · 08.15',
@@ -532,7 +532,7 @@ window.GAME_DATA = {
         { id: 'kertas', title: 'Putusan di Atas Kertas', text: 'Putusan berpihak pada negara, tetapi pelaksanaannya tersendat. Dokumen menjadi kuat, sementara warga masih menunggu tanahnya bisa dipakai.' },
         { id: 'menunggu', title: 'Desa yang Menunggu', text: 'Tidak ada keputusan final. Sekolah tetap berdiri di atas tanah yang statusnya diperdebatkan, dan warga belajar bahwa keadilan kadang hanya berpindah ruang tunggu.' }
       ],
-      disclaimer: 'Berkas Biru adalah epilog fiktif untuk pendidikan. Nama, tempat, dan peristiwa tidak merujuk orang atau instansi nyata.'
+      disclaimer: 'Berkas Kuning adalah epilog fiktif untuk pendidikan. Nama, tempat, dan peristiwa tidak merujuk orang atau instansi nyata.'
     },
     routeEnd: {
       dana: 'Jalur aliran dana yang kamu pilih membuat pemulihan aset menjadi lebih terukur: setiap rekening yang dibuka menutup satu celah bagi jaringan.',
@@ -1381,11 +1381,23 @@ window.GAME_DATA = {
     { id: 'red_manusia', name: 'Perlindungan yang Menang', icon: 'shield', desc: 'Akhiri Berkas Merah dengan jalur perlindungan.' },
     { id: 'red_institusi', name: 'Institusi yang Bertahan', icon: 'check', desc: 'Akhiri Berkas Merah dengan jalur institusi.' },
     { id: 'red_tertutup', name: 'Berkas yang Tertutup', icon: 'folder', desc: 'Akhiri Berkas Merah dengan berkas yang kembali tertutup.' },
-    { id: 'blue_done', name: 'Berkas Biru', icon: 'folder', desc: 'Selesaikan enam adegan aktif Berkas Biru.' },
-    { id: 'blue_kembali', name: 'Tanah Kembali', icon: 'scale', desc: 'Akhiri Berkas Biru dengan pengembalian tanah.' },
-    { id: 'blue_damai', name: 'Damai yang Mahal', icon: 'check', desc: 'Akhiri Berkas Biru dengan kesepakatan damai.' },
-    { id: 'blue_kertas', name: 'Putusan di Atas Kertas', icon: 'doc', desc: 'Akhiri Berkas Biru dengan putusan yang tersendat.' },
-    { id: 'blue_menunggu', name: 'Desa yang Menunggu', icon: 'clock', desc: 'Akhiri Berkas Biru tanpa keputusan final.' },
+    { id: 'yellow_done', name: 'Berkas Kuning', icon: 'folder', desc: 'Selesaikan enam adegan aktif Berkas Kuning.' },
+    { id: 'yellow_kembali', name: 'Tanah Kembali', icon: 'scale', desc: 'Akhiri Berkas Kuning dengan pengembalian tanah.' },
+    { id: 'yellow_damai', name: 'Damai yang Mahal', icon: 'check', desc: 'Akhiri Berkas Kuning dengan kesepakatan damai.' },
+    { id: 'yellow_kertas', name: 'Putusan di Atas Kertas', icon: 'doc', desc: 'Akhiri Berkas Kuning dengan putusan yang tersendat.' },
+    { id: 'yellow_menunggu', name: 'Desa yang Menunggu', icon: 'clock', desc: 'Akhiri Berkas Kuning tanpa keputusan final.' },
+    { id: 'blue_done', name: 'Berkas Biru', icon: 'folder', desc: 'Selesaikan empat adegan Berkas Biru.' },
+    { id: 'blue_bersih', name: 'Pengawasan Bersih', icon: 'shield', desc: 'Seimbangkan integritas dan kepercayaan di Berkas Biru.' },
+    { id: 'blue_diam', name: 'Kebenaran Diredam', icon: 'folder', desc: 'Akhiri Berkas Biru dengan suara yang dibungkam.' },
+    { id: 'blue_seremonial', name: 'Audit Seremonial', icon: 'doc', desc: 'Akhiri Berkas Biru dengan pengawasan tanpa gigi.' },
+    { id: 'green_done', name: 'Berkas Hijau', icon: 'folder', desc: 'Selesaikan empat adegan Berkas Hijau.' },
+    { id: 'green_cerdas', name: 'Intelijen Cerdas', icon: 'eye', desc: 'Seimbangkan informasi dan pencegahan di Berkas Hijau.' },
+    { id: 'green_buta', name: 'Operasi Tanpa Arah', icon: 'eye', desc: 'Akhiri Berkas Hijau dengan informasi yang tidak menjadi tindakan.' },
+    { id: 'green_terbuka', name: 'Peringatan Terlambat', icon: 'alert', desc: 'Akhiri Berkas Hijau dengan peringatan setelah kerugian.' },
+    { id: 'asset_done', name: 'Berkas Kuning Tua', icon: 'folder', desc: 'Selesaikan empat adegan Berkas Kuning Tua.' },
+    { id: 'asset_pulih', name: 'Aset Pulih', icon: 'scale', desc: 'Seimbangkan aset dan pemulihan di Berkas Kuning Tua.' },
+    { id: 'asset_negara', name: 'Aset Negara', icon: 'doc', desc: 'Akhiri Berkas Kuning Tua dengan aset kembali ke negara.' },
+    { id: 'asset_hilang', name: 'Jejak yang Hilang', icon: 'clock', desc: 'Akhiri Berkas Kuning Tua dengan aset yang tidak terlacak.' },
     { id: 'glossary_reader', name: 'Pembelajar', icon: 'book', desc: 'Buka Glosarium Adhyaksa.' }
   ],
 
@@ -1624,7 +1636,8 @@ window.GAME_DATA = {
       { h: '18. Jenjang & Eselon', p: 'Buka Materi untuk melihat sembilan jenjang fungsional jaksa, jabatan struktural, dan eselon I–V. Delapan tahap permainan adalah versi terkompresi dari lintasan itu.' },
       { h: '19. Berkas Hitam', p: 'Setelah Berkas Bayangan selesai, buka Berkas Hitam. Lima adegan, pilihan bukti dan kepercayaan, serta empat akhir menanti.' },
       { h: '20. Berkas Merah', p: 'Setelah Berkas Hitam selesai, buka Berkas Merah. Enam adegan peninjauan kembali dengan tiga jalur—hukum, kemanusiaan, institusi—dan lima akhir.' },
-      { h: '21. Berkas Biru', p: 'Setelah Berkas Merah selesai, buka Berkas Biru. Tiga adegan awal, pilihan Litigasi/Negosiasi/Mediasi, dua adegan jalur, dan satu adegan akhir dengan empat ending.' }
+      { h: '21. Berkas Kuning', p: 'Setelah Berkas Merah selesai, buka Berkas Kuning. Tiga adegan awal, pilihan Litigasi/Negosiasi/Mediasi, dua adegan jalur, dan satu adegan akhir dengan empat ending.' },
+      { h: '22. Kode Warna Berkas', p: 'Putih untuk pimpinan; Kuning Tua untuk Pembinaan/Pemulihan Aset; Hijau Muda untuk Intelijen; Merah Tua untuk Pidum; Merah Muda untuk Pidsus; Kuning Muda untuk Datun; Biru Muda untuk Pengawasan.' }
     ],
     duties: [
       { h: 'Penuntutan', p: 'Melakukan penuntutan perkara pidana di pengadilan sebagai Jaksa Penuntut Umum.' },
