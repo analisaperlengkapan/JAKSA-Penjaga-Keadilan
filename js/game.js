@@ -23,6 +23,15 @@
     box: '<path d="M3.5 8L12 4l8.5 4L12 12z"/><path d="M3.5 8v8L12 20l8.5-4V8"/><path d="M12 12v8"/>',
     lock: '<rect x="5" y="10.5" width="14" height="9.5" rx="2.2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/>',
     star: '<path d="M12 3.6l2.6 5.3 5.9.8-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.5 9.7l5.9-.8z"/>',
+    foot: '<path d="M8 3.5c2.2 0 3.5 1.8 3.5 4.4 0 2.2-.7 3.3-1.4 4.7-.5 1-.9 2-.9 3.4 0 2-1.2 3.5-3.1 3.5-2.1 0-3.1-1.6-3.1-3.7 0-2.7 1.7-4.1 2.8-6 .8-1.4 1.1-2.8 1.1-4.3z"/><path d="M14.5 15.5c1.9.2 3.2 1.4 3.2 3.1 0 1.4-1 2.4-2.4 2.4-1.5 0-2.4-1-2.4-2.4 0-1 .5-1.8 1.6-3.1z"/>',
+    medal: '<circle cx="12" cy="14" r="5"/><path d="M8.5 3.5l2 5M15.5 3.5l-2 5M12 11.5v5M10 13.5h4"/>',
+    crown: '<path d="M4 8l4 3 4-6 4 6 4-3-2 11H6z"/><path d="M6 19h12"/>',
+    chart: '<path d="M4 4v16h16"/><path d="M7 16l4-5 3 2 5-7"/>',
+    flame: '<path d="M12 3c3 4 5 6 5 9a5 5 0 0 1-10 0c0-2 1-3.5 2.5-5 .3 1.4 1 2.2 2 2.7C11.2 7.8 11.3 5.4 12 3z"/>',
+    calendar: '<rect x="4" y="5.5" width="16" height="15" rx="2"/><path d="M8 3.5v4M16 3.5v4M4 10h16"/><path d="M8 14h2M12 14h2M16 14h.1M8 17.5h2M12 17.5h2"/>',
+    book: '<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v18H6.5A2.5 2.5 0 0 1 4 18.5z"/><path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H12v18h5.5a2.5 2.5 0 0 0 2.5-2.5z"/>',
+    eye: '<path d="M2.5 12s3.5-7 9.5-7 9.5 7 9.5 7-3.5 7-9.5 7S2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/>',
+    spark: '<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/>',
     back: '<path d="M15 5l-7 7 7 7"/>',
     next: '<path d="M9 5l7 7-7 7"/>'
   };
@@ -46,7 +55,30 @@
   function pad2(n) { return n < 10 ? '0' + n : '' + n; }
 
   /* ---------------- state ---------------- */
+  function defaultStats() {
+    return { plays: 0, dailyCount: 0, lastDaily: null, streak: 0, bestDaily: 0, glossaryOpened: false };
+  }
+
+  function normalizeStats(raw) {
+    var stats = defaultStats();
+    if (!raw || typeof raw !== 'object') return stats;
+    ['plays', 'dailyCount', 'streak', 'bestDaily'].forEach(function (key) {
+      var n = Number(raw[key]);
+      if (isFinite(n) && n >= 0) stats[key] = Math.floor(n);
+    });
+    if (typeof raw.lastDaily === 'string') stats.lastDaily = raw.lastDaily;
+    stats.glossaryOpened = !!raw.glossaryOpened;
+    return stats;
+  }
+
   var state = (function () {
+    var fallback = {
+      scores: D.stages.map(function () { return null; }),
+      sound: true,
+      best: 0,
+      badges: [],
+      stats: defaultStats()
+    };
     try {
       var raw = localStorage.getItem(STORE_KEY);
       if (raw) {
@@ -56,14 +88,24 @@
           var v = saved[i];
           return typeof v === 'number' ? clamp(Math.round(v), 0, 100) : null;
         });
+        var known = {};
+        D.badges.forEach(function (b) { known[b.id] = true; });
+        var badges = Array.isArray(s.badges) ? s.badges.filter(function (id) {
+          return typeof id === 'string' && known[id];
+        }) : [];
+        badges = badges.filter(function (id, i) { return badges.indexOf(id) === i; });
+        var total = scores.reduce(function (a, b) { return a + (b || 0); }, 0);
+        var savedBest = typeof s.best === 'number' && isFinite(s.best) ? s.best : 0;
         return {
           scores: scores,
           sound: s.sound !== false,
-          best: typeof s.best === 'number' ? s.best : 0
+          best: Math.max(savedBest, total),
+          badges: badges,
+          stats: normalizeStats(s.stats)
         };
       }
     } catch (e) { /* penyimpanan tidak tersedia */ }
-    return { scores: D.stages.map(function () { return null; }), sound: true, best: 0 };
+    return fallback;
   })();
 
   function save() {
@@ -90,6 +132,88 @@
       if (avg >= D.predikat[i].min) return D.predikat[i];
     }
     return D.predikat[D.predikat.length - 1];
+  }
+
+  function starCount() {
+    var thresholds = [40, 65, 85];
+    return state.scores.reduce(function (sum, score) {
+      if (score === null) return sum;
+      return sum + thresholds.filter(function (t) { return score >= t; }).length;
+    }, 0);
+  }
+  function perfectCount() {
+    return state.scores.filter(function (s) { return s === 100; }).length;
+  }
+  function checkBadge(id) {
+    var s = state.scores;
+    switch (id) {
+      case 'first_step': return completedCount() >= 1;
+      case 'stage1_expert': return (s[0] || 0) >= 85;
+      case 'stage2_expert': return (s[1] || 0) >= 85;
+      case 'stage3_expert': return (s[2] || 0) >= 85;
+      case 'stage4_expert': return (s[3] || 0) >= 85;
+      case 'stage5_expert': return (s[4] || 0) >= 85;
+      case 'stage6_expert': return (s[5] || 0) >= 85;
+      case 'stage7_expert': return (s[6] || 0) >= 85;
+      case 'stage8_expert': return (s[7] || 0) >= 85;
+      case 'perfect_stage': return perfectCount() >= 1;
+      case 'three_perfect': return perfectCount() >= 3;
+      case 'all_perfect': return completedCount() === D.stages.length && perfectCount() === D.stages.length;
+      case 'jaksa_agung': return completedCount() === D.stages.length;
+      case 'star_collector': return starCount() >= 18;
+      case 'star_full': return starCount() >= 24;
+      case 'record_700': return totalScore() >= 700;
+      case 'daily_first': return state.stats.dailyCount >= 1;
+      case 'daily_streak3': return currentStreak() >= 3;
+      case 'glossary_reader': return !!state.stats.glossaryOpened;
+      default: return false;
+    }
+  }
+  function awardBadges() {
+    var fresh = [];
+    D.badges.forEach(function (b) {
+      if (state.badges.indexOf(b.id) === -1 && checkBadge(b.id)) {
+        state.badges.push(b.id);
+        fresh.push(b);
+      }
+    });
+    if (fresh.length) save();
+    return fresh;
+  }
+  function dateKey(date) {
+    date = date || new Date();
+    return date.getFullYear() + '-' + pad2(date.getMonth() + 1) + '-' + pad2(date.getDate());
+  }
+  function yesterdayKey() {
+    var d = new Date();
+    d.setDate(d.getDate() - 1);
+    return dateKey(d);
+  }
+  function dailyDone() {
+    return state.stats.lastDaily === dateKey();
+  }
+  function currentStreak() {
+    if (!state.stats.lastDaily) return 0;
+    if (state.stats.lastDaily === dateKey() || state.stats.lastDaily === yesterdayKey()) {
+      return state.stats.streak || 0;
+    }
+    return 0;
+  }
+  function recordDaily(score) {
+    var today = dateKey();
+    if (state.stats.lastDaily === today) return;
+    state.stats.streak = state.stats.lastDaily === yesterdayKey() ? (state.stats.streak || 0) + 1 : 1;
+    state.stats.dailyCount = (state.stats.dailyCount || 0) + 1;
+    state.stats.lastDaily = today;
+    state.stats.bestDaily = Math.max(state.stats.bestDaily || 0, score);
+    save();
+  }
+  function resultBadgesHtml(list) {
+    if (!list || !list.length) return '';
+    return '<div class="new-badges"><p class="eyebrow">Lencana Baru</p><div class="badge-mini-row">' +
+      list.map(function (b) {
+        return '<span class="badge-mini">' + icon(b.icon) + '<span>' + b.name + '</span></span>';
+      }).join('') + '</div></div>';
   }
 
   /* ---------------- elemen global ---------------- */
@@ -124,6 +248,7 @@
 
   function openModal(html) {
     $('#modal-content').innerHTML = html;
+    if (modalEl.open) return;
     if (typeof modalEl.showModal === 'function') modalEl.showModal();
     else modalEl.setAttribute('open', '');
   }
@@ -137,7 +262,7 @@
     stageRoot.innerHTML =
       '<div class="stage-topbar">' +
         '<button class="back-btn" id="btn-back" type="button">' + icon('back') + 'Peta Karier</button>' +
-        '<div class="stage-progress"><span class="progress-role">' + meta.role + '</span><span>Tahap <strong>' + meta.id + '</strong> dari ' + D.stages.length + '</span></div>' +
+        '<div class="stage-progress"><span class="progress-role">' + meta.role + '</span><span>' + (meta.progress || ('Tahap <strong>' + meta.id + '</strong> dari ' + D.stages.length)) + '</span></div>' +
       '</div>' + headHtml + bodyHtml;
     var back = document.getElementById('btn-back');
     if (back) {
@@ -155,12 +280,29 @@
   }
 
   /* ---------------- hasil tahap ---------------- */
+  function animateScoreRing(score) {
+    var ring = document.getElementById('score-ring');
+    var num = document.getElementById('ring-num');
+    if (!ring || !num) return;
+    var start = Date.now();
+    function step() {
+      var t = Math.min(1, (Date.now() - start) / 700);
+      var eased = 1 - Math.pow(1 - t, 3);
+      num.textContent = Math.round(score * eased);
+      ring.style.setProperty('--p', (score * eased).toFixed(1));
+      if (t < 1) setTimeout(step, 16);
+    }
+    step();
+  }
+
   function finishStage(index, rawScore, stats, message, extraHtml) {
     cleanupStage();
     var score = clamp(Math.round(rawScore), 0, 100);
     state.scores[index] = score;
     state.best = Math.max(state.best || 0, totalScore());
     save();
+    var fresh = awardBadges();
+    if (fresh.length) toast('Lencana baru: ' + fresh.map(function (b) { return b.name; }).join(', '), 'good');
     var bestEl = document.getElementById('best-score');
     if (bestEl) bestEl.textContent = state.best || '—';
 
@@ -179,6 +321,7 @@
         '<div class="result-stats">' + stats.map(function (s) {
           return '<span class="stat-pill ' + (s.cls || '') + '">' + s.label + ' <strong>' + s.value + '</strong></span>';
         }).join('') + '</div>' +
+        resultBadgesHtml(fresh) +
         (extraHtml || '') +
         '<div class="result-actions">' +
           '<button class="btn btn-ghost btn-small" id="res-map" type="button">Peta Karier</button>' +
@@ -187,19 +330,7 @@
         '</div>' +
       '</div>';
 
-    var ring = document.getElementById('score-ring');
-    var num = document.getElementById('ring-num');
-    var start = null;
-    function animate(ts) {
-      if (!start) start = ts;
-      var t = Math.min(1, (ts - start) / 700);
-      var eased = 1 - Math.pow(1 - t, 3);
-      var val = Math.round(score * eased);
-      num.textContent = val;
-      ring.style.setProperty('--p', (score * eased).toFixed(1));
-      if (t < 1) requestAnimationFrame(animate);
-    }
-    requestAnimationFrame(animate);
+    animateScoreRing(score);
     if (score >= 65) Sound.correct(); else Sound.stamp();
 
     document.getElementById('res-map').onclick = function () {
@@ -609,7 +740,7 @@
      TAHAP 3 — RUANG SIDANG
      ================================================================ */
   function startQuizStage(cfg) {
-    var meta = D.stages[cfg.index];
+    var meta = cfg.meta || D.stages[cfg.index];
     var questions = cfg.questions;
     var seconds = cfg.seconds;
     var p = cfg.prefix;
@@ -617,11 +748,12 @@
     var answers = [];
     var remaining = seconds, timer = null;
     var locked = false, finished = false;
+    var startedAt = Date.now();
 
     function headHtml() {
       return '<div class="stage-head">' +
         '<div>' +
-          '<p class="eyebrow">Tahap ' + meta.id + ' · ' + meta.kicker + '</p>' +
+          '<p class="eyebrow">' + (meta.eyebrow || ('Tahap ' + meta.id + ' · ' + meta.kicker)) + '</p>' +
           '<h1>' + meta.title + '</h1>' +
           '<p class="lede">' + cfg.lede + '</p>' +
         '</div>' +
@@ -746,6 +878,11 @@
       finished = true;
       clearInterval(timer);
       var score = correctCount / questions.length * 100;
+      var elapsed = Math.min(seconds * questions.length, Math.round((Date.now() - startedAt) / 1000));
+      if (cfg.onComplete) {
+        cfg.onComplete({ score: Math.round(score), correct: correctCount, total: questions.length, elapsed: elapsed });
+        return;
+      }
       var good = correctCount >= Math.ceil(questions.length * 0.8);
       var bad = correctCount < Math.ceil(questions.length * 0.5);
       finishStage(cfg.index, score, [
@@ -1426,6 +1563,118 @@
   }
 
   /* ================================================================
+     TANTANGAN HARIAN
+     ================================================================ */
+  function seededRandom(seedStr) {
+    var h = 2166136261;
+    for (var i = 0; i < seedStr.length; i++) {
+      h ^= seedStr.charCodeAt(i);
+      h = Math.imul(h, 16777619);
+    }
+    h = h >>> 0;
+    return function () {
+      h += 0x6D2B79F5;
+      var t = h;
+      t = Math.imul(t ^ (t >>> 15), t | 1);
+      t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+
+  function seededShuffle(arr, rand) {
+    var a = arr.slice();
+    for (var i = a.length - 1; i > 0; i--) {
+      var j = Math.floor(rand() * (i + 1));
+      var t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+
+  function dailyQuestions() {
+    var seen = {};
+    var pool = D.quiz.concat(D.exam).filter(function (q) {
+      if (seen[q.q]) return false;
+      seen[q.q] = true;
+      return true;
+    });
+    var rand = seededRandom(dateKey());
+    return seededShuffle(pool, rand).slice(0, 6).map(function (q) {
+      return { q: q.q, why: q.why, opts: seededShuffle(q.opts, rand) };
+    });
+  }
+
+  function startDaily() {
+    if (dailyDone()) {
+      toast('Tantangan hari ini sudah selesai. Kembali besok untuk melanjutkan streak.', 'bad');
+      return;
+    }
+    cleanupStage();
+    showScreen('screen-stage');
+    Sound.unlock();
+    startQuizStage({
+      meta: {
+        role: 'Tantangan Harian',
+        id: 'Harian',
+        kicker: 'Misi Harian',
+        title: 'Tantangan Harian',
+        eyebrow: 'Tantangan Harian · Misi Harian',
+        progress: '6 soal · 15 detik per soal'
+      },
+      questions: dailyQuestions(),
+      seconds: 15,
+      prefix: 'sd',
+      speaker: 'Penguji Harian',
+      leftAvatar: 'ADH',
+      leftLabel: 'Adhyaksa',
+      rightAvatar: 'JA',
+      rightLabel: 'Jaksa Agung',
+      stampOk: 'Lulus',
+      stampBad: 'Perlu Ulang',
+      lede: 'Enam soal campuran dari seluruh jenjang. Waktu lima belas detik per soal; selesaikan untuk menjaga streak harianmu.',
+      resultMessage: 'Tantangan harian menjaga ketajaman hukum dan disiplin belajar. Kembali besok untuk memperpanjang streak.',
+      onComplete: finishDaily
+    });
+  }
+
+  function finishDaily(result) {
+    cleanupStage();
+    recordDaily(result.score);
+    var fresh = awardBadges();
+    save();
+    if (fresh.length) toast('Lencana baru: ' + fresh.map(function (b) { return b.name; }).join(', '), 'good');
+
+    var verdict = result.score >= 85 ? 'Luar biasa' : result.score >= 65 ? 'Baik' : result.score >= 40 ? 'Cukup' : 'Perlu latihan lagi';
+    var streak = currentStreak();
+    stageRoot.innerHTML =
+      '<div class="result-panel daily-result">' +
+        '<p class="result-kicker">Tantangan Harian · ' + new Date().toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' }) + '</p>' +
+        '<div class="score-ring" id="score-ring" style="--p:0">' +
+          '<div class="ring-inner"><strong id="ring-num">0</strong><span>dari 100</span></div>' +
+        '</div>' +
+        '<h2 class="result-title">' + verdict + '</h2>' +
+        '<p class="result-sub">Tantangan hari ini selesai. Skor terbaik harianmu adalah <strong>' + (state.stats.bestDaily || 0) + '</strong>.</p>' +
+        '<div class="result-stats">' +
+          '<span class="stat-pill ' + (result.correct >= 5 ? 'good' : result.correct < 3 ? 'bad' : '') + '">Benar <strong>' + result.correct + '/' + result.total + '</strong></span>' +
+          '<span class="stat-pill">Waktu <strong>' + result.elapsed + 's</strong></span>' +
+          '<span class="stat-pill good">Streak <strong>' + streak + ' hari</strong></span>' +
+        '</div>' +
+        resultBadgesHtml(fresh) +
+        '<div class="result-actions">' +
+          '<button class="btn btn-ghost btn-small" id="daily-map" type="button">Peta Karier</button>' +
+          '<button class="btn btn-ghost btn-small" id="daily-progress" type="button">Lencana &amp; Statistik</button>' +
+          '<button class="btn btn-gold btn-small" id="daily-glossary" type="button">Glosarium</button>' +
+        '</div>' +
+      '</div>';
+
+    animateScoreRing(result.score);
+    if (result.score >= 85) { confetti(); Sound.fanfare(); } else if (result.score >= 65) Sound.correct(); else Sound.stamp();
+
+    document.getElementById('daily-map').onclick = function () { Sound.click(); renderMap(); showScreen('screen-map'); };
+    document.getElementById('daily-progress').onclick = function () { Sound.click(); openProgress(); };
+    document.getElementById('daily-glossary').onclick = function () { Sound.click(); openGlossary(); };
+  }
+
+  /* ================================================================
      PETA KARIER & RAPOR
      ================================================================ */
   function renderMap() {
@@ -1433,6 +1682,9 @@
     var done = completedCount();
     var rank = careerRank();
     var pred = predikatFor();
+    var daily = dailyDone();
+    var streak = currentStreak();
+    var dailyBest = state.stats.bestDaily || 0;
 
     var cards = D.stages.map(function (s, i) {
       var sc = state.scores[i];
@@ -1478,9 +1730,26 @@
           '<div class="predikat-chip"><span>Predikat kinerja</span><strong>' + pred.name + '</strong></div>' +
         '</div>' +
       '</div>' +
+      '<div class="daily-card ' + (daily ? 'is-done' : '') + '">' +
+        '<div class="daily-copy">' +
+          '<p class="eyebrow">Tantangan Harian</p>' +
+          '<h2>' + (daily ? 'Selesai untuk hari ini' : 'Enam soal, satu streak') + '</h2>' +
+          '<p>' + (daily
+            ? 'Skor terbaik harianmu <strong>' + dailyBest + '</strong>. Kembali besok untuk menjaga momentum.'
+            : 'Latihan campuran dari seluruh jenjang. Jawab enam soal, masing-masing lima belas detik.') + '</p>' +
+        '</div>' +
+        '<div class="daily-side">' +
+          (streak ? '<span class="daily-streak">' + streak + ' hari berturut</span>' : '') +
+          '<button class="btn ' + (daily ? 'btn-ghost' : 'btn-gold') + ' btn-small" id="map-daily" type="button"' + (daily ? ' disabled' : '') + '>' +
+            (daily ? 'Selesai Hari Ini' : 'Mulai Tantangan') +
+          '</button>' +
+        '</div>' +
+      '</div>' +
       '<div class="stage-grid">' + cards + '</div>' +
       '<div class="map-foot">' +
         '<button class="btn btn-ghost btn-small" id="map-material" type="button">Lihat Materi</button>' +
+        '<button class="btn btn-ghost btn-small" id="map-progress" type="button">Lencana &amp; Statistik</button>' +
+        '<button class="btn btn-ghost btn-small" id="map-glossary" type="button">Glosarium</button>' +
         '<button class="btn btn-gold btn-small" id="map-final" type="button"' + (done < D.stages.length ? ' disabled' : '') + '>Lihat Rapor Karier</button>' +
       '</div>';
 
@@ -1492,6 +1761,9 @@
       });
     });
     document.getElementById('map-material').onclick = function () { Sound.click(); openModal(materialHtml()); };
+    document.getElementById('map-daily').onclick = function () { Sound.click(); startDaily(); };
+    document.getElementById('map-progress').onclick = function () { Sound.click(); openProgress(); };
+    document.getElementById('map-glossary').onclick = function () { Sound.click(); openGlossary(); };
     document.getElementById('map-final').onclick = function () { Sound.click(); renderFinal(); };
   }
 
@@ -1512,8 +1784,10 @@
           '<p class="eyebrow" style="justify-content:center">Rapor Karier</p>' +
           '<h1 class="final-title">' + title + '</h1>' +
           '<p class="final-sub">' + rank.desc + '</p>' +
+          '<p class="final-cert-line">Program Edukasi JAKSA: Penjaga Keadilan · ' + new Date().toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' }) + '</p>' +
           '<div class="final-predikat">Predikat <strong>' + pred.name + '</strong> · ' + pred.desc + '</div>' +
           '<div class="final-score"><strong>' + total + '</strong><span>/ ' + max + ' poin</span></div>' +
+          '<p class="final-meta">Lencana <strong>' + state.badges.length + '/' + D.badges.length + '</strong> · Tantangan harian <strong>' + state.stats.dailyCount + '</strong> · Streak <strong>' + currentStreak() + ' hari</strong></p>' +
         '</div>' +
         '<div class="stage-bars">' + D.stages.map(function (s, i) {
           var v = state.scores[i] || 0;
@@ -1526,7 +1800,14 @@
         '<div class="final-actions">' +
           '<button class="btn btn-ghost btn-small" id="final-map" type="button">Peta Karier</button>' +
           '<button class="btn btn-ghost btn-small" id="final-material" type="button">Lihat Materi</button>' +
+          '<button class="btn btn-ghost btn-small" id="final-progress" type="button">Lencana &amp; Statistik</button>' +
+          '<button class="btn btn-ghost btn-small" id="final-glossary" type="button">Glosarium</button>' +
+          '<button class="btn btn-ghost btn-small" id="final-print" type="button">Cetak / Simpan PDF</button>' +
           '<button class="btn btn-gold btn-small" id="final-replay" type="button">Main Lagi</button>' +
+        '</div>' +
+        '<div class="print-only print-foot">' +
+          '<div><span>Jakarta, ' + new Date().toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' }) + '</span><small>Tanggal rapor</small></div>' +
+          '<div><span>Jaksa Agung RI</span><small>Simulasi edukasi</small></div>' +
         '</div>' +
       '</div>';
 
@@ -1538,13 +1819,16 @@
 
     document.getElementById('final-map').onclick = function () { Sound.click(); renderMap(); showScreen('screen-map'); };
     document.getElementById('final-material').onclick = function () { Sound.click(); openModal(materialHtml()); };
+    document.getElementById('final-progress').onclick = function () { Sound.click(); openProgress(); };
+    document.getElementById('final-glossary').onclick = function () { Sound.click(); openGlossary(); };
+    document.getElementById('final-print').onclick = function () { Sound.click(); window.print(); };
     document.getElementById('final-replay').onclick = function () { Sound.click(); confirmReset(); };
   }
 
   function confirmReset() {
     openModal(
       '<h2>Mulai dari awal?</h2>' +
-      '<p class="modal-lede">Seluruh skor delapan tahap akan dihapus dan kamu memulai karier sebagai Jaksa Fungsional dari tahap pertama.</p>' +
+      '<p class="modal-lede">Seluruh skor delapan tahap, lencana, dan statistik akan dihapus. Kamu memulai karier sebagai Jaksa Fungsional dari tahap pertama. Rekor terbaik tetap tersimpan.</p>' +
       '<div class="result-actions" style="justify-content:flex-start">' +
         '<button class="btn btn-ghost btn-small" id="reset-cancel" type="button">Batal</button>' +
         '<button class="btn btn-gold btn-small" id="reset-ok" type="button">Ya, mulai ulang</button>' +
@@ -1553,6 +1837,8 @@
     document.getElementById('reset-cancel').onclick = closeModal;
     document.getElementById('reset-ok').onclick = function () {
       state.scores = D.stages.map(function () { return null; });
+      state.badges = [];
+      state.stats = defaultStats();
       save();
       closeModal();
       renderMap();
@@ -1587,6 +1873,120 @@
       '<p class="mat-note">Acuan: UU No. 16 Tahun 2004 tentang Kejaksaan Republik Indonesia jo. UU No. 11 Tahun 2021. Game ini dibuat untuk edukasi dan bukan simulasi hukum resmi.</p>';
   }
 
+  function progressHtml() {
+    var unlocked = state.badges.length;
+    var stats = [
+      ['Tahap selesai', completedCount() + '/' + D.stages.length],
+      ['Tahap sempurna', perfectCount() + '/' + D.stages.length],
+      ['Bintang', starCount() + '/24'],
+      ['Total skor', totalScore() + '/' + (D.stages.length * 100)],
+      ['Rekor terbaik', state.best || '—'],
+      ['Tahap dimainkan', state.stats.plays],
+      ['Tantangan harian', state.stats.dailyCount],
+      ['Streak harian', currentStreak() + ' hari'],
+      ['Skor harian terbaik', state.stats.bestDaily || '—']
+    ].map(function (row) {
+      return '<div class="progress-stat"><span>' + row[0] + '</span><strong>' + row[1] + '</strong></div>';
+    }).join('');
+
+    var cards = D.badges.map(function (b) {
+      var on = state.badges.indexOf(b.id) !== -1;
+      return '<article class="badge-card ' + (on ? 'on' : 'locked') + '">' +
+        '<span class="badge-icon">' + icon(b.icon) + '</span>' +
+        '<div class="badge-copy"><h4>' + b.name + '</h4><p>' + b.desc + '</p></div>' +
+        '<span class="badge-status">' + (on ? 'Terbuka' : 'Terkunci') + '</span>' +
+      '</article>';
+    }).join('');
+
+    return '<h2>Lencana &amp; Statistik</h2>' +
+      '<p class="modal-lede">Rekam jejak karier dan lencana yang kamu kumpulkan. Semua tersimpan otomatis di perangkat ini.</p>' +
+      '<div class="progress-grid">' + stats + '</div>' +
+      '<h3>Koleksi lencana <span class="count-chip">' + unlocked + '/' + D.badges.length + '</span></h3>' +
+      '<div class="badge-grid">' + cards + '</div>' +
+      '<div class="progress-actions"><button class="btn btn-ghost btn-small" id="progress-glossary" type="button">Buka Glosarium</button></div>';
+  }
+
+  function openProgress() {
+    openModal(progressHtml());
+    var link = document.getElementById('progress-glossary');
+    if (link) link.onclick = function () { Sound.click(); openGlossary(); };
+  }
+
+  function glossaryHtml() {
+    var tags = [];
+    D.glossary.forEach(function (g) { if (tags.indexOf(g.tag) === -1) tags.push(g.tag); });
+    var items = D.glossary.map(function (g) {
+      return '<article class="gloss-item" data-tag="' + g.tag + '" data-search="' + (g.term + ' ' + g.def).toLowerCase() + '">' +
+        '<div class="gloss-head"><h4>' + g.term + '</h4><span>' + g.tag + '</span></div>' +
+        '<p>' + g.def + '</p>' +
+      '</article>';
+    }).join('');
+
+    return '<h2>Glosarium Adhyaksa</h2>' +
+      '<p class="modal-lede">Istilah penting dalam tugas dan fungsi Kejaksaan. Cari, saring, lalu hubungkan dengan pengalaman bermainmu.</p>' +
+      '<div class="gloss-tools">' +
+        '<input id="gloss-search" type="search" placeholder="Cari istilah atau makna..." aria-label="Cari istilah glosarium">' +
+        '<div class="gloss-tags" id="gloss-tags">' +
+          '<button class="gloss-tag is-active" data-gloss-tag="" type="button" aria-pressed="true">Semua</button>' +
+          tags.map(function (t) { return '<button class="gloss-tag" data-gloss-tag="' + t + '" type="button" aria-pressed="false">' + t + '</button>'; }).join('') +
+        '</div>' +
+      '</div>' +
+      '<div class="gloss-list" id="gloss-list">' + items + '</div>' +
+      '<p class="mat-note">Acuan: UU No. 16 Tahun 2004 jo. UU No. 11 Tahun 2021 tentang Kejaksaan RI, KUHAP, dan bahan edukasi Kejaksaan. Bukan nasihat hukum.</p>';
+  }
+
+  function bindGlossary() {
+    var list = document.getElementById('gloss-list');
+    var search = document.getElementById('gloss-search');
+    var tagWrap = document.getElementById('gloss-tags');
+    if (!list || !search || !tagWrap) return;
+    var activeTag = '';
+
+    function filter() {
+      var query = search.value.trim().toLowerCase();
+      var shown = 0;
+      $$('.gloss-item', list).forEach(function (item) {
+        var matchTag = !activeTag || item.dataset.tag === activeTag;
+        var matchQuery = !query || item.dataset.search.indexOf(query) !== -1;
+        var visible = matchTag && matchQuery;
+        item.classList.toggle('hidden', !visible);
+        if (visible) shown++;
+      });
+      var empty = document.getElementById('gloss-empty');
+      if (!empty) {
+        empty = document.createElement('p');
+        empty.id = 'gloss-empty';
+        empty.className = 'gloss-empty';
+        empty.textContent = 'Tidak ada istilah yang cocok. Coba kata kunci lain.';
+        list.appendChild(empty);
+      }
+      empty.classList.toggle('hidden', shown !== 0);
+    }
+
+    search.addEventListener('input', filter);
+    $$('button', tagWrap).forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        activeTag = btn.dataset.glossTag || '';
+        $$('button', tagWrap).forEach(function (b) {
+          var on = b === btn;
+          b.classList.toggle('is-active', on);
+          b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        Sound.click();
+        filter();
+      });
+    });
+  }
+
+  function openGlossary() {
+    state.stats.glossaryOpened = true;
+    save();
+    var fresh = awardBadges();
+    openModal(glossaryHtml());
+    bindGlossary();
+    if (fresh.length) toast('Lencana baru: ' + fresh.map(function (b) { return b.name; }).join(', '), 'good');
+  }
+
   /* ---------------- efek ---------------- */
   function confetti() {
     var colors = ['#d9b45b', '#f0d99a', '#a8322d', '#57c48c', '#f4eee2'];
@@ -1609,6 +2009,8 @@
   /* ---------------- navigasi tahap ---------------- */
   function startStage(n) {
     cleanupStage();
+    state.stats.plays = (state.stats.plays || 0) + 1;
+    save();
     showScreen('screen-stage');
     if (n === 1) startStage1();
     else if (n === 2) startStage2();
@@ -1646,6 +2048,8 @@
 
     Sound.setEnabled(state.sound);
     updateSoundBtn();
+    var freshBadges = awardBadges();
+    if (freshBadges.length) toast('Lencana baru: ' + freshBadges.map(function (b) { return b.name; }).join(', '), 'good');
 
     var bestEl = document.getElementById('best-score');
     if (bestEl) bestEl.textContent = state.best || '—';
@@ -1663,6 +2067,14 @@
     document.getElementById('btn-info').addEventListener('click', function () {
       Sound.click();
       openModal(materialHtml());
+    });
+    document.getElementById('btn-progress').addEventListener('click', function () {
+      Sound.click();
+      openProgress();
+    });
+    document.getElementById('btn-glossary').addEventListener('click', function () {
+      Sound.click();
+      openGlossary();
     });
     document.getElementById('btn-sound').addEventListener('click', toggleSound);
     document.getElementById('brand-home').addEventListener('click', function (ev) {
