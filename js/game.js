@@ -201,7 +201,7 @@
       black: { choices: {} },
       red: { choices: {} },
       yellow: { choices: {}, route: '' },
-      colorArcs: { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} }, redtua: { choices: {} }, putih: { choices: {} } }
+      colorArcs: { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} }, redtua: { choices: {} }, putih: { choices: {} }, buronan: { choices: {} } }
     };
     try {
       var raw = localStorage.getItem(STORE_KEY);
@@ -403,6 +403,10 @@
       case 'putih_warisan': return !!arcEnding('putih') && arcEnding('putih').id === 'warisan';
       case 'putih_seremonial': return !!arcEnding('putih') && arcEnding('putih').id === 'seremonial';
       case 'putih_rapuh': return !!arcEnding('putih') && arcEnding('putih').id === 'rapuh';
+      case 'buronan_done': return arcDone('buronan') === 6;
+      case 'buronan_pulang': return !!arcEnding('buronan') && arcEnding('buronan').id === 'pulang';
+      case 'buronan_lambat': return !!arcEnding('buronan') && arcEnding('buronan').id === 'lambat';
+      case 'buronan_lepas': return !!arcEnding('buronan') && arcEnding('buronan').id === 'lepas';
       case 'glossary_reader': return !!state.stats.glossaryOpened;
       default: return false;
     }
@@ -4246,7 +4250,7 @@
       state.black = { choices: {} };
       state.red = { choices: {} };
       state.yellow = { choices: {}, route: '' };
-      state.colorArcs = { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} }, redtua: { choices: {} }, putih: { choices: {} } };
+      state.colorArcs = { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} }, redtua: { choices: {} }, putih: { choices: {} }, buronan: { choices: {} } };
       state.special = [null, null, null];
       state.special2 = [null, null, null];
       state.special2Unlocked = false;
@@ -4299,7 +4303,7 @@
       state.black = { choices: {} };
       state.red = { choices: {} };
       state.yellow = { choices: {}, route: '' };
-      state.colorArcs = { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} }, redtua: { choices: {} }, putih: { choices: {} } };
+      state.colorArcs = { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} }, redtua: { choices: {} }, putih: { choices: {} }, buronan: { choices: {} } };
       save();
       closeModal();
       renderMap();

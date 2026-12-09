@@ -291,6 +291,82 @@
         { id: 'rapuh', title: 'Institusi yang Rapuh', text: 'Publik percaya pada janji, tetapi institusi belum siap menepatinya. Kepercayaan tumbuh lebih cepat daripada kemampuan menjaga.' }
       ],
       disclaimer: 'Berkas Putih adalah cerita fiktif tentang kebijakan pimpinan. Tidak merujuk orang atau instansi nyata.'
+    },
+    {
+      id: 'buronan', title: 'Berkas Merah Muda: Buronan', color: 'Merah Muda', bidang: 'Pidana Khusus · Ekstradisi',
+      kicker: 'Berkas Lanjutan X · Lintas Batas',
+      intro: 'Salah satu bankir yang membiayai Nusa Karya melarikan diri ke negara tetangga. Ia memegang kunci aliran dana dan nama-nama penerima. Tanpa dia, jaringan hanya kehilangan satu simpul. Kamu harus membawanya pulang tanpa melanggar kedaulatan negara lain.',
+      locked: 'Berkas Buronan terbuka setelah Berkas Putih selesai.',
+      axes: ['diplomasi', 'keadilan'],
+      axisLabels: ['Diplomasi', 'Keadilan'],
+      scenes: [
+        {
+          id: 'lintas', label: 'Adegan 01', title: 'Lintas Batas', place: 'Bandara Internasional · Terminal Timur', time: 'Hari 420 · 06.20',
+          text: 'Kamera bandara menangkap bankir itu naik pesawat dengan paspor baru. Negara tujuan tidak punya perjanjian ekstradisi yang lengkap. Kamu bisa menerbitkan red notice, membuka jalur diplomatik, atau menekan lewat publik.',
+          question: 'Apa langkah pertama yang kamu ambil?',
+          options: [
+            { id: 'rednotice', label: 'Terbitkan red notice dan koordinasikan interpol.', result: 'Red notice aktif. Negara tujuan menerima permintaan, tetapi prosesnya panjang.', diplomasi: 2, keadilan: 1 },
+            { id: 'bantuan', label: 'Buka jalur diplomatik dan tawarkan bantuan hukum timbal balik.', result: 'Kedutaan membuka komunikasi. Hubungan baik, tetapi belum ada penangkapan.', diplomasi: 1, keadilan: 2 },
+            { id: 'publik', label: 'Umumkan buronan ke publik dan minta bantuan warga.', result: 'Warga mengirim petunjuk. Namun negara tujuan merasa prosesnya dipolitisasi.', diplomasi: 1, keadilan: 1 }
+          ]
+        },
+        {
+          id: 'kedutaan', label: 'Adegan 02', title: 'Kedutaan', place: 'Kedutaan Besar · Ruang Diplomatik', time: 'Hari 424 · 11.00',
+          text: 'Perwakilan negara tujuan menyatakan tidak bisa menangkap tanpa dasar hukum yang kuat. Mereka menawarkan tiga jalan: perjanjian ekstradisi baru, bantuan hukum timbal balik, atau tekanan publik dari parlemen.',
+          question: 'Jalur mana yang kamu tempuh?',
+          options: [
+            { id: 'traktat', label: 'Dorong perjanjian ekstradisi dan kirim bukti lengkap.', result: 'Perjanjian dibahas. Prosesnya lambat, tetapi dasar hukumnya kuat.', diplomasi: 2, keadilan: 1 },
+            { id: 'bantuan', label: 'Gunakan jalur bantuan hukum timbal balik untuk data dan aset.', result: 'Data rekening terbuka. Buronan belum tertangkap, tetapi jaringan mulai terlihat.', diplomasi: 1, keadilan: 2 },
+            { id: 'tekanan', label: 'Minta parlemen dan media menekan negara tujuan.', result: 'Tekanan naik. Negara tujuan membuka ruang, tetapi negosiasi menjadi kaku.', diplomasi: 1, keadilan: 1 }
+          ]
+        },
+        {
+          id: 'ekstradisi', label: 'Adegan 03', title: 'Berkas Ekstradisi', place: 'Ruang Kerja · Tim Lintas Negara', time: 'Hari 430 · 15.30',
+          text: 'Syarat ekstradisi harus dipenuhi: identitas, dakwaan, bukti, dan jaminan bahwa buronan tidak akan dihukum mati atau disiksa. Berkas lama tidak lengkap. Saksi kunci masih takut.',
+          question: 'Bagaimana kamu melengkapi berkas?',
+          options: [
+            { id: 'dokumen', label: 'Lengkapi dokumen hukum dan jaminan peradilan.', result: 'Berkas memenuhi syarat. Waktu habis untuk mencari saksi tambahan.', diplomasi: 2, keadilan: 1 },
+            { id: 'saksi', label: 'Lindungi saksi dan minta kesaksiannya direkam.', result: 'Kesaksian menguat. Namun negara tujuan meminta verifikasi tambahan.', diplomasi: 1, keadilan: 2 },
+            { id: 'ringkas', label: 'Ajukan berkas ringkas dan lengkapi sambil berjalan.', result: 'Permintaan cepat masuk. Namun risiko ditolak karena dokumen kurang.', diplomasi: 1, keadilan: 1 }
+          ]
+        },
+        {
+          id: 'pengadilan', label: 'Adegan 04', title: 'Pengadilan di Negeri Orang', place: 'Pengadilan Negara Tujuan · Ruang Ekstradisi', time: 'Hari 438 · 09.00',
+          text: 'Hakim negara tujuan mendengar argumen. Pengacara buronan menyebut perkara ini “motif politik” dan menyerang kredibilitas saksi. Kamu punya ahli hukum, kesaksian karakter, dan tekanan publik.',
+          question: 'Apa yang kamu andalkan di ruang sidang?',
+          options: [
+            { id: 'ahli', label: 'Ajukan ahli hukum pidana dan bukti aliran dana.', result: 'Ahli menjelaskan motif ekonomi. Hakim meminta dokumen tambahan.', diplomasi: 2, keadilan: 1 },
+            { id: 'karakter', label: 'Hadirkan saksi korban dan keluarga untuk menjelaskan dampak.', result: 'Kesaksian menyentuh hakim. Namun pengacara buronan menilai itu sentimen.', diplomasi: 1, keadilan: 2 },
+            { id: 'publik', label: 'Buka proses ke publik agar transparan.', result: 'Publik mengawasi. Negara tujuan merasa kedaulatannya dipamerkan.', diplomasi: 1, keadilan: 1 }
+          ]
+        },
+        {
+          id: 'keluarga', label: 'Adegan 05', title: 'Keluarga Buronan', place: 'Hotel Transit · Lobi', time: 'Hari 442 · 19.40',
+          text: 'Istri buronan menemui timmu. Ia menawarkan informasi rekening jika suaminya tidak diekstradisi. Anak mereka sedang sakit dan tidak punya tempat tinggal. Kamu bisa melindungi keluarga, menawar informasi, atau menolak bicara.',
+          question: 'Bagaimana kamu merespons keluarga buronan?',
+          options: [
+            { id: 'lindungi', label: 'Lindungi keluarga dan pisahkan dari proses hukum.', result: 'Keluarga aman dan bersedia bicara. Namun informasi rekening belum lengkap.', diplomasi: 1, keadilan: 2 },
+            { id: 'tawar', label: 'Tawar perlindungan dengan informasi dan kesaksian.', result: 'Informasi rekening terbuka. Pengacara buronan menuduh penyidik memeras keluarga.', diplomasi: 2, keadilan: 1 },
+            { id: 'abaikan', label: 'Tolak tawaran dan fokus pada proses ekstradisi.', result: 'Proses tetap bersih. Namun keluarga buronan menghilang dan satu sumber informasi hilang.', diplomasi: 1, keadilan: 1 }
+          ]
+        },
+        {
+          id: 'merahmuda', label: 'Adegan 06', title: 'Berkas Merah Muda', place: 'Bandara · Ruang Serah Terima', time: 'Hari 450 · 07.00',
+          text: 'Hakim negara tujuan mengabulkan ekstradisi dengan syarat. Buronan akan diterbangkan malam ini. Di ruang serah terima, pengacara menyerahkan map terakhir: tawaran damai, permintaan perlindungan, dan berkas banding.',
+          question: 'Apa yang kamu bawa pulang?',
+          options: [
+            { id: 'pulang', label: 'Bawa buronan pulang dan buka semua dakwaan.', result: 'Buronan tiba di tanah air. Jaringan kehilangan bankirnya, tetapi proses panjang baru dimulai.', diplomasi: 2, keadilan: 1 },
+            { id: 'damai', label: 'Terima kesepakatan pengakuan dan pengembalian aset.', result: 'Aset kembali lebih cepat. Sebagian dakwaan tidak diajukan, dan korban menilai terlalu lunak.', diplomasi: 1, keadilan: 2 },
+            { id: 'lepas', label: 'Tunda penyerahan karena berkas banding belum selesai.', result: 'Buronan tetap di negara tujuan. Waktu berjalan, dan jaringan mulai membangun kembali.', diplomasi: 1, keadilan: 1 }
+          ]
+        }
+      ],
+      endings: [
+        { id: 'pulang', title: 'Buronan Pulang', text: 'Diplomasi dan keadilan berjalan bersama. Buronan tiba, aset ditelusuri, dan negara menunjukkan bahwa batas wilayah bukan tempat aman bagi korupsi.' },
+        { id: 'lambat', title: 'Keadilan Terlambat', text: 'Buronan akhirnya pulang setelah bertahun-tahun. Kemenangan itu nyata, tetapi saksi sudah menua dan aset sudah berpindah.' },
+        { id: 'lepas', title: 'Jejak yang Lepas', text: 'Berkas ekstradisi tersangkut. Buronan tetap di luar negeri, dan jaringan belajar bahwa hukum bisa dihentikan oleh jarak.' }
+      ],
+      disclaimer: 'Berkas Merah Muda: Buronan adalah cerita fiktif tentang ekstradisi. Tidak merujuk orang atau instansi nyata.'
     }
   ];
 
