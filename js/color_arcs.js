@@ -767,6 +767,112 @@
         { id: 'kosong', title: 'Kekosongan Hukum', text: 'Dakwaan dibangun di atas pasal lama yang sudah dicabut. Pengadilan menolak sebagian dakwaan, dan berkas Nusa Karya kembali menjadi pelajaran tentang pentingnya membaca perubahan hukum.' }
       ],
       disclaimer: 'Berkas Merah Muda: Dakwaan 2026 adalah cerita fiktif untuk edukasi hukum. Tidak merujuk orang atau instansi nyata, dan bukan nasihat hukum.'
+    },
+    {
+      id: 'dpa', title: 'Berkas Merah Muda: Labirin Korporasi', color: 'Merah Muda', bidang: 'Pidana Khusus · Korporasi',
+      kicker: 'Berkas Lanjutan XVI · Labirin Korporasi',
+      intro: 'PT Nusa Karya Energi mengajukan Perjanjian Penundaan Penuntutan. Di ruang yang sama, seorang mantan direktur menawarkan diri sebagai saksi mahkota. DPA bukan keadilan restoratif: ia hanya untuk korporasi, wajib disahkan pengadilan, dan harus memulihkan korban. Sembilan adegan menentukan apakah hukum baru menjadi jalan keluar atau labirin baru.',
+      locked: 'Berkas Labirin Korporasi terbuka setelah Berkas Dakwaan 2026 selesai.',
+      axes: ['kepatuhan', 'keadilan'],
+      axisLabels: ['Kepatuhan Hukum', 'Keadilan'],
+      scenes: [
+        {
+          id: 'tawaran', label: 'Adegan 01', title: 'Tawaran di Ruang Dingin', place: 'Ruang Rapat Pidsus · Lantai Dua', time: 'Hari 590 · 08.15',
+          text: 'Pengacara PT Nusa Karya Energi meletakkan draft DPA di meja. Perusahaan mengaku salah, tetapi ingin menghindari sidang panjang. Jaksa muda di sebelahmu berbisik, “Korupsi kan tidak boleh restorative justice.” Kamu harus memisahkan dua mekanisme yang berbeda.',
+          question: 'Bagaimana kamu merespons permohonan DPA?',
+          options: [
+            { id: 'dpa', label: 'Buka DPA terbatas untuk korporasi dengan syarat ketat Pasal 328 KUHAP.', result: 'DPA dibuka dengan syarat restitusi, kepatuhan, dan kerja sama. Pasal 82 memang melarang restorative justice untuk korupsi, tetapi DPA adalah mekanisme yang berbeda.', kepatuhan: 2, keadilan: 1 },
+            { id: 'rj', label: 'Tolak karena korupsi tidak boleh diselesaikan dengan restorative justice.', result: 'Alasan penolakanmu keliru. Pasal 82 melarang restorative justice, bukan DPA. Permohonan DPA tidak terjawab secara hukum.', kepatuhan: 0, keadilan: 2 },
+            { id: 'dakwa', label: 'Tolak DPA dan langsung dakwa korporasi.', result: 'Dakwaan adalah jalan yang sah. Namun peluang pemulihan korban dan perbaikan kepatuhan korporasi hilang.', kepatuhan: 2, keadilan: 0 }
+          ]
+        },
+        {
+          id: 'syarat', label: 'Adegan 02', title: 'Syarat yang Mahal', place: 'Ruang Negosiasi · Meja Panjang', time: 'Hari 592 · 13.20',
+          text: 'Korporasi menawarkan denda kecil dan janji lisan. Korban menuntut restitusi. Penyidik ingin perusahaan membuka catatan keuangan. Pasal 328 ayat (12) memberi ruang untuk ganti rugi, program kepatuhan, pelaporan, dan tindakan korektif lain.',
+          question: 'Syarat DPA mana yang kamu ajukan?',
+          options: [
+            { id: 'lengkap', label: 'Restitusi, program kepatuhan anti-korupsi, kerja sama, dan audit independen.', result: 'Syarat lengkap memberi korban pemulihan dan negara jaminan perubahan. Perusahaan keberatan, tetapi menandatangani.', kepatuhan: 2, keadilan: 1 },
+            { id: 'murah', label: 'Denda kecil dan pernyataan maaf, tanpa monitor.', result: 'Kesepakatan cepat. Namun tidak ada jaminan korporasi berubah atau korban dipulihkan.', kepatuhan: 2, keadilan: 0 },
+            { id: 'korban', label: 'Seluruh dana ke korban, tanpa kewajiban kepatuhan korporasi.', result: 'Korban mendapat perhatian. Namun korupsi sistemik tidak disentuh dan risiko pengulangan tetap.', kepatuhan: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'mahkota', label: 'Adegan 03', title: 'Saksi Mahkota', place: 'Ruang Pemeriksaan · Cermin Dua Arah', time: 'Hari 595 · 10.40',
+          text: 'Mantan direktur keuangan bersedia membuka siapa yang memerintahkan suap. Ia ingin jaminan keringanan. Pasal 73–74 KUHAP mengatur saksi mahkota melalui kesepakatan tertulis dan penetapan pengadilan.',
+          question: 'Bagaimana kamu mengikat kesaksiannya?',
+          options: [
+            { id: 'formal', label: 'Buat kesepakatan tertulis Pasal 74 dan ajukan penetapan pengadilan.', result: 'Kesaksian punya dasar dan batas. Keringanan tidak diberikan sebagai janji kosong.', kepatuhan: 2, keadilan: 1 },
+            { id: 'janji', label: 'Berikan janji lisan agar ia segera bicara.', result: 'Ia berbicara. Namun janji tanpa dasar membuat kesaksian mudah diserang dan kredibilitas jaksa rusak.', kepatuhan: 2, keadilan: 0 },
+            { id: 'tolak', label: 'Tolak kerja sama; fokus pada dakwaan korporasi saja.', result: 'Sikap tegas. Namun aktor intelektual bisa tetap di luar jangkauan.', kepatuhan: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'tercemar', label: 'Adegan 04', title: 'Keterangan yang Tercemar', place: 'Ruang Berkas · Rak Terkunci', time: 'Hari 597 · 16.10',
+          text: 'Kesepakatan saksi mahkota gagal. Namun dalam catatan negosiasi ada pengakuan berharga. Pasal 74 ayat (5) melarang keterangan itu dipakai sebagai alat bukti bila kesepakatan tidak tercapai.',
+          question: 'Apa yang kamu lakukan dengan catatan itu?',
+          options: [
+            { id: 'singkirkan', label: 'Singkirkan dari berkas dan cari bukti independen.', result: 'Berkas bersih. Pembuktian menjadi lebih lambat, tetapi tidak mudah dibatalkan.', kepatuhan: 2, keadilan: 1 },
+            { id: 'pakai', label: 'Pakai saja karena isinya mengungkap kejahatan besar.', result: 'Pengakuan masuk ke berkas. Pengacara langsung memohon agar bukti itu dikesampingkan.', kepatuhan: 2, keadilan: 0 },
+            { id: 'bocor', label: 'Bocorkan ke media agar publik menekan korporasi.', result: 'Publik marah. Namun kebocoran merusak proses dan membuka celah pelanggaran kode etik.', kepatuhan: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'sidang', label: 'Adegan 05', title: 'Sidang Persetujuan', place: 'Pengadilan Negeri · Ruang Sidang 2', time: 'Hari 601 · 09.00',
+          text: 'Hakim memeriksa kelayakan DPA. Ia bertanya tentang dampak korban, proporsionalitas sanksi, kemampuan korporasi, dan risiko pengulangan. Korporasi ingin sidang selesai dalam sepuluh menit.',
+          question: 'Apa yang kamu sampaikan kepada hakim?',
+          options: [
+            { id: 'dampak', label: 'Sajikan dampak korban, proporsionalitas, dan rencana kepatuhan secara terbuka.', result: 'Hakim mendapat gambaran utuh. Sidang lebih lama, tetapi penetapan lebih kuat.', kepatuhan: 2, keadilan: 1 },
+            { id: 'cepat', label: 'Minta hakim mengesahkan tanpa banyak pertanyaan.', result: 'Sidang singkat. Namun hakim mencatat bahwa dampak korban tidak diuji.', kepatuhan: 2, keadilan: 0 },
+            { id: 'batal', label: 'Minta hakim menolak semua DPA dan memilih pidana penjara.', result: 'Hakim mendengar sikap tegasmu. Namun DPA yang sah justru kehilangan kesempatan memperbaiki korporasi.', kepatuhan: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'gagal', label: 'Adegan 06', title: 'Kegagalan Kepatuhan', place: 'Ruang Pemantauan · Layar Merah', time: 'Hari 640 · 14.30',
+          text: 'Perusahaan tidak membayar restitusi kedua. Laporan kepatuhan juga kosong. Pasal 328 ayat (15) memberi penuntut umum kewenangan melanjutkan penuntutan tanpa persetujuan tambahan.',
+          question: 'Apa langkahmu?',
+          options: [
+            { id: 'lanjut', label: 'Hentikan DPA dan lanjutkan penuntutan korporasi.', result: 'Konsekuensi hukum ditegakkan. Korporasi kehilangan perlindungan DPA, dan korban mendapat jalur baru.', kepatuhan: 2, keadilan: 1 },
+            { id: 'perpanjang', label: 'Perpanjang tenggat diam-diam agar perusahaan sempat membayar.', result: 'Perusahaan mendapat waktu. Namun perpanjangan tanpa dasar dan pengadilan melemahkan DPA.', kepatuhan: 2, keadilan: 0 },
+            { id: 'tutupi', label: 'Tutupi kegagalan agar korban tidak kecewa.', result: 'Korban sementara tenang. Namun kebohongan itu akan meledak di persidangan.', kepatuhan: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'korban', label: 'Adegan 07', title: 'Suara Korban', place: 'Balai Desa Suka Maju · Sore', time: 'Hari 645 · 16.00',
+          text: 'Warga membawa daftar kerugian: biaya pengobatan, sekolah yang tidak jadi dibangun, dan utang koperasi. Negara juga menuntut kerugian keuangan. Keduanya tidak boleh saling menghapus.',
+          question: 'Bagaimana kamu membagi pemulihan?',
+          options: [
+            { id: 'seimbang', label: 'Prioritaskan restitusi korban dan koordinasikan pemulihan aset negara.', result: 'Korban mendapat kepastian; negara tetap mengejar aset. Kedua kepentingan berjalan bersama.', kepatuhan: 2, keadilan: 1 },
+            { id: 'negara', label: 'Negara dahulu; korban menunggu proses aset selesai.', result: 'Kas negara dipulihkan. Namun warga merasa keadilan hanya untuk negara.', kepatuhan: 2, keadilan: 0 },
+            { id: 'korban', label: 'Serahkan semua ke korban; abaikan kerugian negara.', result: 'Warga lega. Namun negara kehilangan dasar pemulihan aset dan preseden menjadi lemah.', kepatuhan: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'aset', label: 'Adegan 08', title: 'Peta Aset', place: 'Ruang Pemulihan Aset · Dinding Peta', time: 'Hari 650 · 11.00',
+          text: 'Tiga rekening, satu gedung, dan satu kapal kargo. Pihak ketiga mengajukan praperadilan. Ada dugaan pencucian uang. Pasal 30A UU Kejaksaan memberi kewenangan pemulihan aset; Pasal 607 KUHP menjadi dasar TPPU.',
+          question: 'Apa strategi pemulihan asetmu?',
+          options: [
+            { id: 'lacak', label: 'Lacak, blokir, dan sita dengan dasar hukum, sambil menghormati praperadilan.', result: 'Aset diamankan dan hak pihak ketiga diuji. Prosesnya rumit, tetapi pertahanan hukumnya kuat.', kepatuhan: 2, keadilan: 1 },
+            { id: 'sita', label: 'Sita semua aset agar tidak ada yang hilang.', result: 'Aset cepat diamankan. Namun penyitaan tanpa pilah berisiko dibatalkan dan merugikan pihak ketiga.', kepatuhan: 2, keadilan: 0 },
+            { id: 'lepas', label: 'Lepas aset ke korban tanpa verifikasi kepemilikan.', result: 'Korban cepat menerima. Namun aset negara dan pihak ketiga menjadi sengketa baru.', kepatuhan: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'labirin', label: 'Adegan 09', title: 'Labirin Korporasi', place: 'Ruang Sidang · Meja Akhir', time: 'Hari 660 · 09.00',
+          text: 'Semua jalur bertemu: DPA, saksi mahkota, restitusi, kepatuhan, dan pemulihan aset. Di meja ada tiga berkas akhir. Satu menyeimbangkan hukum dan korban; satu menang secara prosedur; satu benar secara moral tetapi rapuh secara hukum.',
+          question: 'Berkas mana yang kamu tanda tangani?',
+          options: [
+            { id: 'integratif', label: 'DPA yang disahkan, saksi mahkota yang sah, aset dipulihkan, korban didengar.', result: 'Hukum baru bekerja sebagai sistem: korporasi berubah, korban dipulihkan, dan negara tidak kehilangan aset.', kepatuhan: 2, keadilan: 1 },
+            { id: 'hukum', label: 'Menang di pengadilan; korban cukup menjadi catatan.', result: 'Kemenangan formal tercapai. Namun keadilan korban tertinggal di ruang sidang.', kepatuhan: 2, keadilan: 0 },
+            { id: 'moral', label: 'Kejar keadilan moral dengan prosedur yang lemah.', result: 'Publik bersorak. Namun pengadilan dapat membatalkan langkahmu karena dasar hukumnya rapuh.', kepatuhan: 0, keadilan: 2 }
+          ]
+        }
+      ],
+      endings: [
+        { id: 'integratif', title: 'Keadilan Integratif', text: 'DPA dipakai untuk korporasi, bukan untuk melarikan diri. Saksi mahkota diikat dengan kesepakatan dan penetapan pengadilan. Restitusi korban berjalan, program kepatuhan diaudit, dan aset negara dipulihkan. Hukum baru tidak hanya menghukum; ia memperbaiki.' },
+        { id: 'formal', title: 'Kemenangan Prosedural', text: 'Semua dokumen rapi dan semua tenggat dipenuhi. Korporasi dihukum, aset dipulihkan, tetapi korban hanya menjadi lampiran. Kamu menang di atas kertas, bukan di ruang tunggu rumah sakit.' },
+        { id: 'moral', title: 'Keadilan tanpa Pijakan', text: 'Niatmu berpihak pada korban. Namun DPA dilanggar, keterangan tercemar dipakai, atau aset diserahkan tanpa dasar. Pengadilan membatalkan sebagian langkah, dan keadilan yang dibangun di atas prosedur rapuh akhirnya runtuh.' }
+      ],
+      disclaimer: 'Berkas Merah Muda: Labirin Korporasi adalah cerita fiktif untuk edukasi hukum. Tidak merujuk orang atau instansi nyata, dan bukan nasihat hukum.'
     }
   ];
 

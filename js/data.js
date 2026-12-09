@@ -25,7 +25,7 @@ window.GAME_DATA = {
   story: {
     title: 'Jejak Keadilan',
     subtitle: 'Berkas Nusa Karya',
-    tagline: 'Satu laporan dari desa, delapan posisi playable, sembilan jenjang fungsional, tiga jalur investigasi, tiga strategi akhir, Berkas Bayangan, Berkas Hitam, Berkas Merah, Berkas Kuning, Berkas Biru, Berkas Hijau, Berkas Kuning Tua, Berkas Merah Tua, Berkas Putih, Berkas Buronan, Berkas Tikus Kantor, Berkas Audit Total, Berkas Sidang Jaringan, Berkas Banding, Berkas Dakwaan 2026, dan pilihan-pilihan yang menentukan akhir cerita.',
+    tagline: 'Satu laporan dari desa, delapan posisi playable, sembilan jenjang fungsional, tiga jalur investigasi, tiga strategi akhir, Berkas Bayangan, Berkas Hitam, Berkas Merah, Berkas Kuning, Berkas Biru, Berkas Hijau, Berkas Kuning Tua, Berkas Merah Tua, Berkas Putih, Berkas Buronan, Berkas Tikus Kantor, Berkas Audit Total, Berkas Sidang Jaringan, Berkas Banding, Berkas Dakwaan 2026, Berkas Labirin Korporasi, dan pilihan-pilihan yang menentukan akhir cerita.',
     disclaimer: 'Cerita fiktif untuk edukasi. Nama, tempat, dan peristiwa tidak merujuk orang atau instansi nyata.',
     prologue: {
       label: 'Prolog · Senin, 05.40',
@@ -1492,6 +1492,10 @@ window.GAME_DATA = {
     { id: 'hukum_preseden', name: 'Preseden Baru', icon: 'scale', desc: 'Seimbangkan kepatuhan hukum dan keadilan di Berkas Dakwaan 2026.' },
     { id: 'hukum_formal', name: 'Formalitas Baru', icon: 'doc', desc: 'Akhiri Berkas Dakwaan 2026 dengan kemenangan formal.' },
     { id: 'hukum_kosong', name: 'Kekosongan Hukum', icon: 'alert', desc: 'Akhiri Berkas Dakwaan 2026 dengan dakwaan yang rapuh.' },
+    { id: 'dpa_done', name: 'Berkas Labirin Korporasi', icon: 'folder', desc: 'Selesaikan sembilan adegan Berkas Merah Muda: Labirin Korporasi.' },
+    { id: 'dpa_integratif', name: 'Keadilan Integratif', icon: 'scale', desc: 'Seimbangkan kepatuhan hukum dan keadilan di Berkas Labirin Korporasi.' },
+    { id: 'dpa_formal', name: 'Kemenangan Prosedural', icon: 'doc', desc: 'Akhiri Berkas Labirin Korporasi dengan kemenangan formal.' },
+    { id: 'dpa_moral', name: 'Keadilan tanpa Pijakan', icon: 'alert', desc: 'Akhiri Berkas Labirin Korporasi dengan keadilan yang rapuh secara hukum.' },
     { id: 'glossary_reader', name: 'Pembelajar', icon: 'book', desc: 'Buka Glosarium Adhyaksa.' }
   ],
 
@@ -1676,6 +1680,9 @@ window.GAME_DATA = {
     { term: 'Pengakuan Bersalah', tag: 'Hukum 2026', def: 'Jalur khusus KUHAP 2025 Pasal 78 untuk tindak pidana pertama dengan ancaman paling lama 5 tahun atau denda kategori V, dan/atau bersedia membayar ganti rugi/restitusi. Tidak berlaku untuk korupsi yang ancamannya 20 tahun.' },
     { term: 'Pemaafan Hakim', tag: 'Hukum 2026', def: 'Putusan yang menyatakan terdakwa terbukti bersalah tetapi tidak menjatuhkan pidana atau tindakan, berdasarkan KUHAP 2025 Pasal 246. Penggunaannya harus mempertimbangkan ringannya perbuatan, keadaan pelaku, dan keadilan korban.' },
     { term: 'Bukti Elektronik', tag: 'Hukum 2026', def: 'Informasi atau dokumen elektronik yang dapat menjadi alat bukti sah menurut KUHAP 2025 Pasal 235 dan Pasal 242, sepanjang autentisitas dan cara perolehannya dapat dibuktikan.' },
+    { term: 'Perjanjian Penundaan Penuntutan', tag: 'Hukum 2026', def: 'Deferred Prosecution Agreement (DPA) menurut KUHAP 2025 Pasal 328. Hanya dapat diterapkan pada tindak pidana oleh korporasi, dengan syarat restitusi, program kepatuhan, kerja sama, dan pengesahan pengadilan.' },
+    { term: 'Saksi Mahkota', tag: 'Hukum 2026', def: 'Tersangka yang bekerja sama mengungkap tersangka lain dan mendapat keringanan tuntutan melalui kesepakatan tertulis serta penetapan pengadilan (KUHAP 2025 Pasal 73–74).' },
+    { term: 'Kepatuhan Korporasi', tag: 'Hukum 2026', def: 'Program dan tata kelola yang mencegah korupsi, memastikan pelaporan, serta memperbaiki perilaku korporasi. Menjadi syarat penting DPA dalam Pasal 328 KUHAP.' },
     { term: 'UU Penyesuaian Pidana', tag: 'Hukum 2026', def: 'UU No. 1 Tahun 2026 yang menyesuaikan ancaman pidana dengan KUHP 2023. Pidana minimum khusus dihapus, kecuali untuk HAM berat, terorisme, korupsi, dan pencucian uang.' }
   ],
 
@@ -1745,7 +1752,8 @@ window.GAME_DATA = {
       { h: '27. Berkas Sidang Jaringan', p: 'Berkas Merah Muda: Sidang Jaringan adalah arc penuntutan tujuh adegan. Nilai Pembuktian dan Keadilan menentukan apakah jaringan terbongkar, hanya menyentuh pelaku kecil, atau berakhir sebagai vonis simbolik.' },
       { h: '28. Berkas Banding', p: 'Berkas Merah Muda: Banding adalah arc banding enam adegan. Nilai Ketahanan dan Keadilan menentukan apakah putusan tetap kuat, menang secara teknis, atau dibatalkan.' },
       { h: '29. Berkas Dakwaan 2026', p: 'Berkas Merah Muda: Dakwaan 2026 adalah arc hukum baru tujuh adegan. Nilai Kepatuhan Hukum dan Keadilan menentukan apakah dakwaan menjadi preseden baru, formalitas baru, atau kekosongan hukum.' },
-      { h: '30. Pembaruan Hukum 2026', p: 'Sejak 2 Januari 2026 berlaku UU No. 1 Tahun 2023 (KUHP) dan UU No. 20 Tahun 2025 (KUHAP). Pelajari Pasal 603–607 KUHP, Pasal 45–49 KUHP, Pasal 78–88 KUHAP, Pasal 235/242 KUHAP, dan Pasal 30A UU No. 11 Tahun 2021 di panel Materi.' }
+      { h: '30. Pembaruan Hukum 2026', p: 'Sejak 2 Januari 2026 berlaku UU No. 1 Tahun 2023 (KUHP) dan UU No. 20 Tahun 2025 (KUHAP). Pelajari Pasal 603–607 KUHP, Pasal 45–49 KUHP, Pasal 78–88 KUHAP, Pasal 235/242 KUHAP, dan Pasal 30A UU No. 11 Tahun 2021 di panel Materi.' },
+      { h: '31. Berkas Labirin Korporasi', p: 'Berkas Merah Muda: Labirin Korporasi adalah arc sembilan adegan tentang Perjanjian Penundaan Penuntutan (Pasal 328 KUHAP), saksi mahkota (Pasal 73–74 KUHAP), kepatuhan korporasi, dan pemulihan korban. Nilai Kepatuhan Hukum dan Keadilan menentukan tiga akhir.' }
     ],
     legalUpdates: {
       intro: 'Per 2 Januari 2026, Indonesia memakai KUHP baru dan KUHAP baru. Game ini memakai rujukan berikut agar cerita dan kuis tidak tertinggal dari hukum positif.',
@@ -1772,6 +1780,8 @@ window.GAME_DATA = {
             'Pasal 78: pengakuan bersalah hanya untuk tindak pidana pertama dengan ancaman paling lama 5 tahun atau denda kategori V, dan/atau bersedia membayar ganti rugi/restitusi.',
             'Pasal 79–88: mekanisme keadilan restoratif pada penyelidikan, penyidikan, penuntutan, dan persidangan.',
             'Pasal 82 huruf c: keadilan restoratif dikecualikan untuk tindak pidana korupsi.',
+            'Pasal 328: Perjanjian Penundaan Penuntutan hanya untuk korporasi, dengan syarat restitusi, kepatuhan, dan kerja sama; wajib disahkan pengadilan.',
+            'Pasal 73–74: saksi mahkota melalui kesepakatan tertulis dan penetapan pengadilan; keterangan negosiasi yang gagal tidak boleh dipakai sebagai alat bukti.',
             'Pasal 235 dan 242: bukti elektronik menjadi alat bukti sah yang wajib diautentikasi.',
             'Pasal 246: putusan pemaafan hakim, dengan pertimbangan ringannya perbuatan dan keadaan pelaku.',
             'Pasal 158: praperadilan menguji sahnya upaya paksa dan penghentian penyidikan/penuntutan.',
