@@ -352,14 +352,14 @@ svg { display: block; }
 }
 .map-sub { color: var(--muted); max-width: 56ch; font-size: 0.94rem; line-height: 1.65; }
 .map-status { display: flex; gap: 10px; flex-wrap: wrap; margin-left: auto; }
-.rank-chip, .total-chip {
+.rank-chip, .total-chip, .integrity-chip {
   border: 1px solid var(--line);
   background: rgba(255, 255, 255, 0.025);
   border-radius: 14px;
   padding: 12px 18px;
   min-width: 150px;
 }
-.rank-chip span, .total-chip span {
+.rank-chip span, .total-chip span, .integrity-chip span {
   display: block;
   font-size: 0.58rem;
   letter-spacing: 0.18em;
@@ -369,6 +369,9 @@ svg { display: block; }
 }
 .rank-chip strong { font-family: var(--serif); font-size: 1.05rem; color: var(--gold-2); font-weight: 500; }
 .total-chip strong { font-family: var(--serif); font-size: 1.05rem; color: var(--ink); font-weight: 500; }
+.integrity-chip strong { font-family: var(--serif); font-size: 1.05rem; color: var(--gold-2); font-weight: 500; }
+.integrity-chip.is-good strong { color: var(--green); }
+.integrity-chip.is-warn strong { color: var(--red-2); }
 
 .stage-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
 .stage-card {
@@ -1666,7 +1669,8 @@ svg { display: block; }
 .story-chapter.locked { opacity: 0.58; }
 .story-chapter-head { display: flex; align-items: flex-start; gap: 12px; }
 .story-num { min-width: 30px; font-family: var(--serif); font-size: 1.25rem; color: var(--gold); }
-.story-chapter-title { flex: 1; min-width: 0; }
+.story-chapter-title { flex: 1; min-width: 0; text-align: left; }
+.story-chapter-title h4 { text-align: left !important; }
 .story-chapter-meta { display: block; margin-bottom: 3px; font-size: 0.55rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted-2); }
 .story-chapter-title h4 { font-family: var(--serif); font-size: 1.05rem; font-weight: 500; color: var(--ink); }
 .story-status {
@@ -1720,6 +1724,93 @@ svg { display: block; }
 .story-beat .story-beat-note { margin-top: 5px; font-size: 0.66rem; color: var(--red-2); }
 .final-story { max-width: 640px; margin: 14px auto 0; padding: 12px 16px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); text-align: left; }
 .final-story p:last-child { font-size: 0.77rem; line-height: 1.65; color: var(--muted); }
+
+.story-integrity {
+  margin: -8px 0 20px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.025);
+}
+.story-integrity-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin-bottom: 7px; }
+.story-integrity-head span { font-size: 0.55rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted-2); }
+.story-integrity-head strong { font-family: var(--serif); font-size: 1.1rem; font-weight: 500; color: var(--gold-2); }
+.story-integrity p { margin-top: 7px; font-size: 0.66rem; line-height: 1.5; color: var(--muted-2); }
+.story-integrity p strong { color: var(--gold); font-weight: 500; }
+.story-dilemma {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--line);
+}
+.story-dilemma-label { font-size: 0.53rem; letter-spacing: 0.13em; text-transform: uppercase; color: var(--red-2); }
+.story-dilemma-question { margin: 4px 0 8px; font-size: 0.72rem; line-height: 1.55; color: var(--muted); }
+.story-dilemma-choice { margin: 4px 0 5px; font-size: 0.72rem; line-height: 1.55; color: var(--muted); }
+.story-dilemma-choice strong { color: var(--ink); font-weight: 500; }
+.story-dilemma-choice em { font-style: normal; color: var(--gold-2); }
+.story-dilemma-why { font-size: 0.66rem; line-height: 1.5; color: var(--muted-2); }
+.story-dilemma.is-done { border-top-color: rgba(87, 196, 140, 0.25); }
+.story-dilemma.is-done .story-dilemma-label { color: var(--green); }
+.dilemma-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 0 0 22px;
+  padding: 16px 20px;
+  border: 1px solid rgba(168, 50, 45, 0.35);
+  border-radius: 16px;
+  background: linear-gradient(115deg, rgba(168, 50, 45, 0.1), rgba(217, 180, 91, 0.03)), var(--panel);
+}
+.dilemma-seal {
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  flex: none;
+  border: 1px solid rgba(168, 50, 45, 0.45);
+  border-radius: 50%;
+  color: var(--red-2);
+  background: rgba(168, 50, 45, 0.1);
+}
+.dilemma-seal svg { width: 21px; height: 21px; }
+.dilemma-copy { flex: 1; min-width: 0; }
+.dilemma-copy .eyebrow { margin-bottom: 3px; color: var(--red-2); }
+.dilemma-copy h2 { font-family: var(--serif); font-size: 1.25rem; font-weight: 500; color: var(--ink); margin-bottom: 3px; }
+.dilemma-copy p:last-child { font-size: 0.75rem; line-height: 1.55; color: var(--muted); max-width: 80ch; }
+.dilemma-side { display: flex; flex-direction: column; align-items: flex-end; gap: 8px; flex: none; }
+.integrity-pill { font-size: 0.54rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted-2); }
+.integrity-pill strong { color: var(--gold-2); font-family: var(--serif); font-size: 1rem; font-weight: 500; }
+.story-modal .story-subtitle, .dilemma-modal .story-subtitle { font-family: var(--serif); font-style: italic; font-size: 1.15rem; color: var(--gold-2); margin: 3px 0 10px; }
+.dilemma-modal .story-title { font-family: var(--serif); font-style: normal; font-size: clamp(1.7rem, 3.5vw, 2.4rem); line-height: 1.1; color: var(--ink); margin: 0 0 2px; }
+.dilemma-question { margin: 16px 0; font-size: 0.86rem; line-height: 1.7; color: var(--ink); }
+.dilemma-options { display: flex; flex-direction: column; gap: 8px; }
+.dilemma-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  width: 100%;
+  padding: 11px 13px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  color: var(--muted);
+  background: rgba(255, 255, 255, 0.02);
+  text-align: left;
+  font-size: 0.76rem;
+  line-height: 1.55;
+  transition: border-color 0.18s ease, background 0.18s ease;
+}
+.dilemma-option:hover, .dilemma-option:focus-visible { border-color: var(--line-strong); background: rgba(217, 180, 91, 0.06); }
+.dilemma-option.is-picked { border-color: rgba(217, 180, 91, 0.45); color: var(--ink); background: rgba(217, 180, 91, 0.07); }
+.dilemma-letter { width: 20px; height: 20px; display: grid; place-items: center; flex: none; border: 1px solid var(--line-strong); border-radius: 50%; font-size: 0.55rem; color: var(--gold); }
+.dilemma-result { margin-top: 14px; padding: 13px 14px; border: 1px solid var(--line); border-radius: 10px; background: rgba(255, 255, 255, 0.025); }
+.dilemma-result.good { border-color: rgba(87, 196, 140, 0.3); }
+.dilemma-result.bad { border-color: rgba(168, 50, 45, 0.4); }
+.dilemma-impact { font-size: 0.57rem; letter-spacing: 0.13em; text-transform: uppercase; color: var(--gold); margin-bottom: 4px; }
+.dilemma-result.good .dilemma-impact { color: var(--green); }
+.dilemma-result.bad .dilemma-impact { color: var(--red-2); }
+.dilemma-result > p { font-size: 0.74rem; line-height: 1.6; color: var(--muted); }
+.dilemma-integrity { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin: 12px 0 6px; font-size: 0.55rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted-2); }
+.dilemma-integrity strong { font-family: var(--serif); font-size: 1rem; font-weight: 500; color: var(--gold-2); }
+.dilemma-modal .story-meter { margin-bottom: 4px; }
 .count-chip {
   display: inline-block;
   margin-left: 6px;
@@ -1880,7 +1971,7 @@ svg { display: block; }
   .slot-num { width: 24px; height: 24px; }
   .crisis-card { padding: 18px 18px 22px; }
   .map-status { width: 100%; }
-  .rank-chip, .total-chip, .predikat-chip { flex: 1 1 100%; }
+  .rank-chip, .total-chip, .predikat-chip, .integrity-chip { flex: 1 1 100%; }
   .topbar-actions { gap: 6px; }
   .icon-btn { width: 36px; height: 36px; }
   .icon-btn svg { width: 18px; height: 18px; }
@@ -1906,6 +1997,10 @@ svg { display: block; }
   .story-chapter-head { flex-wrap: wrap; }
   .story-status { margin-left: 42px; }
   .story-beat { padding: 11px 12px; }
+  .dilemma-card { align-items: flex-start; flex-wrap: wrap; padding: 16px; }
+  .dilemma-side { width: 100%; align-items: stretch; }
+  .dilemma-side .btn { width: 100%; }
+  .story-integrity { margin-top: -2px; }
   .badge-grid, .gloss-list { grid-template-columns: 1fr; }
   .badge-card { grid-template-columns: 34px 1fr; }
   .badge-status { grid-column: 2; padding-top: 0; }

@@ -23,7 +23,7 @@ window.GAME_DATA = {
   story: {
     title: 'Jejak Keadilan',
     subtitle: 'Berkas Nusa Karya',
-    tagline: 'Satu laporan dari desa, delapan jenjang karier, dan satu jaringan yang bersembunyi di balik dokumen.',
+    tagline: 'Satu laporan dari desa, delapan jenjang karier, dan pilihan-pilihan yang menentukan akhir cerita.',
     disclaimer: 'Cerita fiktif untuk edukasi. Nama, tempat, dan peristiwa tidak merujuk orang atau instansi nyata.',
     prologue: {
       label: 'Prolog · Senin, 05.40',
@@ -95,6 +95,97 @@ window.GAME_DATA = {
         text: 'Berkas Nusa Karya kini setebal tiga lemari. Di ruang paripurna, para pemangku kepentingan mendengar rangkaian temuan: proyek fiktif, bantuan sosial yang dibelokkan, yayasan tanpa siswa, dan aliran dana lintas daerah. Kamu berdiri di podium, bukan sebagai satu jaksa, tetapi sebagai penjaga keadilan yang mewakili banyak orang yang pernah diam.',
         clue: 'Gunakan seluruh pengetahuan tugas, fungsi, struktur, dan etika Kejaksaan.',
         after: 'Baskara dan Baron dinyatakan bersalah. Uang negara dikembalikan, sekolah Suka Maju dibangun ulang, dan nama Rina kembali disebut—bukan sebagai korban, tetapi sebagai orang yang berani.'
+      }
+    ],
+    endings: [
+      {
+        min: 80, title: 'Adhyaksa Utama',
+        short: 'Dengan integritas terjaga, kamu menutup berkas Nusa Karya tanpa kompromi. Baron dan Baskara dijatuhi hukuman, aset negara kembali, dan sekolah Suka Maju berdiri lagi. Rina mengirim foto kelas baru: bukti bahwa keberanian kecil bisa mengubah banyak hal.',
+        text: 'Dengan integritas terjaga, kamu menutup berkas Nusa Karya tanpa kompromi. Baron dan Baskara dijatuhi hukuman, aset negara kembali, dan sekolah Suka Maju berdiri lagi. Rina mengirim foto kelas baru: jendela bening, dinding utuh, dan anak-anak yang tidak lagi belajar di bawah atap bocor. Di meja Jaksa Agung, kamu menulis catatan penutup: keadilan bukan satu putusan, tetapi rangkaian keberanian kecil yang dijaga sampai akhir.'
+      },
+      {
+        min: 50, title: 'Adhyaksa Teguh',
+        short: 'Perjalanan tidak selalu lurus. Kamu berhasil menutup berkas utama, tetapi beberapa kompromi membuat jejak jaringan belum sepenuhnya hilang. Sekolah Suka Maju berdiri lagi; di meja Jaksa Agung, kamu menyimpan catatan untuk perkara berikutnya.',
+        text: 'Perjalanan tidak selalu lurus. Kamu berhasil menutup berkas utama dan mengembalikan sebagian besar uang negara, tetapi beberapa kompromi membuat jejak jaringan belum sepenuhnya hilang. Sekolah Suka Maju berdiri lagi, meski perbaikan lain harus menunggu. Di meja Jaksa Agung, kamu menyimpan catatan untuk perkara berikutnya: integritas bukan hadiah sekali jadi, melainkan latihan setiap hari.'
+      },
+      {
+        min: 0, title: 'Berkas yang Terbuka',
+        short: 'Berkas utama selesai, tetapi pilihan-pilihan sulit meninggalkan celah yang menutup jalan keadilan. Sekolah Suka Maju tetap dibangun; namun di meja Jaksa Agung, kamu tahu perjalanan ini belum benar-benar tuntas.',
+        text: 'Berkas utama selesai, tetapi pilihan-pilihan sulit meninggalkan celah yang menutup jalan keadilan. Beberapa pihak lolos, aset tidak sepenuhnya kembali, dan kepercayaan publik harus dibangun ulang. Sekolah Suka Maju tetap dibangun, tetapi di meja Jaksa Agung kamu tahu perjalanan ini belum benar-benar tuntas. Berkas Nusa Karya disimpan bukan sebagai kemenangan, melainkan sebagai pengingat bahwa kompromi kecil dapat mengubah arah keadilan.'
+      }
+    ],
+    dilemmas: [
+      {
+        stage: 1, title: 'Amplop di Meja Verifikasi', place: 'Ruang Verifikasi · Kejari Nusa Karya',
+        question: 'Seno, perantara PT Nusa Karya, meninggalkan amplop tebal di meja kerjamu. Ia tersenyum: "Hanya untuk memperlancar pemeriksaan, Pak Jaksa." Apa yang kamu lakukan?',
+        options: [
+          { id: 'terima', label: 'Terima amplop agar proses administrasi lebih cepat.', impact: -6, why: 'Menerima pemberian dari pihak berkepentingan merusak independensi dan dapat memenuhi unsur suap. Berkas menjadi cacat sejak awal.' },
+          { id: 'laporkan', label: 'Catat kejadian, kembalikan amplop, dan laporkan ke pengawasan.', impact: 6, why: 'Mencatat dan melaporkan menjaga integritas, membuat jejak audit, serta melindungi penuntut dari tekanan pihak luar.' },
+          { id: 'diam', label: 'Kembalikan amplop tanpa mencatat kejadian.', impact: 0, why: 'Mengembalikan amplop lebih baik daripada menerimanya, tetapi tanpa catatan kamu kehilangan bukti upaya penyuapan dan celah pengawasan.' }
+        ]
+      },
+      {
+        stage: 2, title: 'Saksi yang Takut', place: 'Ruang Pemeriksaan · Kejari Nusa Karya',
+        question: 'Harun meminta identitasnya tidak dibuka karena keluarganya diancam. Ia saksi kunci yang menghubungkan proyek desa dengan PT Nusa Karya. Bagaimana kamu menanganinya?',
+        options: [
+          { id: 'lindungi', label: 'Ajukan perlindungan saksi dan periksa sesuai prosedur.', impact: 6, why: 'Perlindungan saksi memberi ruang aman untuk memberi keterangan tanpa mengorbankan prosedur dan hak pihak lain.' },
+          { id: 'paksa', label: 'Paksa Harun bersaksi terbuka agar perkara cepat terang.', impact: -6, why: 'Memaksa saksi di tengah ancaman dapat membahayakan nyawanya dan membuat keterangannya rapuh di persidangan.' },
+          { id: 'tunda', label: 'Tunda pemeriksaan dan cari alat bukti lain lebih dulu.', impact: 0, why: 'Menunda dapat melindungi saksi, tetapi jika tanpa rencana perlindungan, risiko kehilangan kesaksian justru membesar.' }
+        ]
+      },
+      {
+        stage: 3, title: 'Tawaran Damai', place: 'Ruang Sidang · Pengadilan Negeri Nusa Karya',
+        question: 'Kuasa hukum Baron menawarkan pengembalian uang proyek secara penuh asalkan perkara dicabut dan nama kliennya dibersihkan. Apa sikapmu?',
+        options: [
+          { id: 'tolak', label: 'Tolak pencabutan; lanjutkan pembuktian dan pertanggungjawaban pidana.', impact: 6, why: 'Pengembalian uang tidak menghapus dugaan tindak pidana. Perkara harus tetap diuji berdasarkan alat bukti dan ketentuan hukum.' },
+          { id: 'terima', label: 'Terima uang dan hentikan perkara demi pemulihan cepat.', impact: -6, why: 'Menutup perkara karena kesepakatan pihak dapat mengabaikan pertanggungjawaban pidana dan kepentingan publik yang lebih luas.' },
+          { id: 'tunda', label: 'Minta waktu untuk mempertimbangkan tawaran itu.', impact: 0, why: 'Menunda bukan keputusan akhir, tetapi tanpa dasar hukum yang jelas tawaran itu tetap tidak boleh menghentikan proses.' }
+        ]
+      },
+      {
+        stage: 4, title: 'Rumah di Atas Nama Anak', place: 'Ruang Eksekusi · Kejaksaan Negeri',
+        question: 'Istri Baron memohon rumah keluarga tidak disita karena anak-anak masih sekolah. Dokumen menunjukkan rumah dibeli dari dana proyek. Bagaimana kamu melaksanakan putusan?',
+        options: [
+          { id: 'sesuai', label: 'Sita sesuai putusan, koordinasikan perlindungan sosial bagi anak.', impact: 6, why: 'Eksekusi harus mengikuti putusan, tetapi pelaksanaannya dapat memperhatikan hak kelompok rentan melalui koordinasi yang sah.' },
+          { id: 'lepas', label: 'Lepaskan aset agar keluarga tidak kehilangan tempat tinggal.', impact: -6, why: 'Menghindari eksekusi tanpa dasar melemahkan putusan dan dapat merugikan pemulihan aset negara.' },
+          { id: 'tunda', label: 'Tunda eksekusi tanpa dasar dan tanpa koordinasi.', impact: 0, why: 'Penundaan tanpa dasar hukum menciptakan ketidakpastian dan membuka ruang bagi pihak lain untuk mengalihkan aset.' }
+        ]
+      },
+      {
+        stage: 5, title: 'Memo dari Dalam', place: 'Ruang Tim Khusus · Kejaksaan Tinggi',
+        question: 'Seorang wartawan menawarkan memo internal yang diduga bocor dari timmu. Isinya bisa mempercepat pengungkapan jaringan, tetapi belum diverifikasi. Apa yang kamu lakukan?',
+        options: [
+          { id: 'verifikasi', label: 'Verifikasi isi memo dan gunakan jalur resmi sambil melindungi sumber.', impact: 6, why: 'Informasi tetap harus diuji. Verifikasi dan jalur resmi menjaga keabsahan bukti serta keselamatan sumber.' },
+          { id: 'sebar', label: 'Sebarkan memo ke publik agar tekanan politik berbalik.', impact: -6, why: 'Menyebarkan dokumen belum terverifikasi dapat merusak penyelidikan, melanggar kerahasiaan, dan mencederai praduga tak bersalah.' },
+          { id: 'abaikan', label: 'Abaikan memo karena bukan kewenangan tim.', impact: 0, why: 'Mengabaikan informasi berpotensi penting membuat peluang verifikasi hilang, meski tidak semua informasi harus langsung dipakai.' }
+        ]
+      },
+      {
+        stage: 6, title: 'Ancaman di Suka Maju', place: 'Desa Suka Maju · Nusa Karya',
+        question: 'Rina menerima ancaman fisik setelah kesaksiannya tersebar. Ia tetap ingin membantu, tetapi keluarganya ketakutan. Apa langkahmu?',
+        options: [
+          { id: 'lindungi', label: 'Koordinasikan perlindungan saksi dan evakuasi sementara.', impact: 6, why: 'Keselamatan saksi adalah bagian dari proses hukum. Perlindungan yang sah menjaga nyawa dan keberanian untuk bersaksi.' },
+          { id: 'diam', label: 'Minta Rina tetap di rumah dan tidak menarik perhatian.', impact: -6, why: 'Membiarkan saksi menghadapi ancaman sendiri dapat membahayakan nyawa dan membuat proses hukum kehilangan saksi penting.' },
+          { id: 'pindah', label: 'Pindahkan perkara ke wilayah lain tanpa menjelaskan alasannya.', impact: 0, why: 'Pemindahan dapat menjadi pilihan teknis, tetapi tanpa alasan dan koordinasi yang jelas justru menambah ketidakpastian.' }
+        ]
+      },
+      {
+        stage: 7, title: 'Telepon dari Atas', place: 'Ruang Kerja · Kejaksaan Tinggi',
+        question: 'Seorang pejabat senior meminta perkara "dipelankan" demi menjaga iklim investasi. Ia menyinggung masa depan kariermu. Bagaimana kamu merespons?',
+        options: [
+          { id: 'tolak', label: 'Tolak permintaan, catat percakapan, dan laporkan ke pengawasan.', impact: 6, why: 'Menolak intervensi dan mendokumentasikannya melindungi independensi penuntutan serta mencegah penyalahgunaan wewenang.' },
+          { id: 'turut', label: 'Turuti permintaan agar karier dan hubungan kerja tetap aman.', impact: -6, why: 'Mengorbankan perkara demi karier merusak independensi dan melanggar sumpah serta etika profesi.' },
+          { id: 'tunda', label: 'Minta waktu, tetapi tidak mencatat permintaan itu.', impact: 0, why: 'Menunda tanpa dokumentasi tidak menyelesaikan intervensi; kamu tetap rentan ditekan kembali.' }
+        ]
+      },
+      {
+        stage: 8, title: 'Titik Akhir', place: 'Ruang Paripurna · Kejaksaan Agung',
+        question: 'Baskara menawarkan kesepakatan terakhir: proses hukum berhenti di Baron, sementara nama Baskara dan jaringan lain tidak dibuka. Ia menjanjikan dukungan politik. Apa keputusanmu?',
+        options: [
+          { id: 'tuntas', label: 'Tolak; tuntaskan semua pihak sesuai bukti dan putusan.', impact: 6, why: 'Keadilan tidak boleh berhenti pada satu nama. Seluruh pihak yang terbukti terlibat harus diuji melalui proses hukum yang sama.' },
+          { id: 'henti', label: 'Terima agar perkara cepat selesai dan stabilitas terjaga.', impact: -6, why: 'Menghentikan perkara karena kesepakatan politik mengkhianati korban, merusak kepercayaan publik, dan membiarkan jaringan berlanjut.' },
+          { id: 'media', label: 'Bocorkan tawaran itu ke media tanpa melalui jalur hukum.', impact: 0, why: 'Membuka tawaran ke publik bisa menekan pihak lain, tetapi tanpa jalur hukum dan perlindungan bukti, langkah ini berisiko dan tidak menyelesaikan pertanggungjawaban.' }
+        ]
       }
     ],
     after: [
@@ -792,6 +883,9 @@ window.GAME_DATA = {
     { id: 'banding_clear', name: 'Berkas Bersih', icon: 'check', desc: 'Tuntaskan semua soal yang pernah salah di Berkas Evaluasi.' },
     { id: 'practice_first', name: 'Ruang Latihan', icon: 'medal', desc: 'Selesaikan satu sesi Latihan Terarah.' },
     { id: 'practice_perfect', name: 'Latihan Sempurna', icon: 'star', desc: 'Raih nilai 100 pada Latihan Terarah.' },
+    { id: 'dilemma_first', name: 'Meja Dilema', icon: 'gavel', desc: 'Hadapi satu Dilema Adhyaksa.' },
+    { id: 'dilemma_all', name: 'Delapan Keputusan', icon: 'check', desc: 'Hadapi seluruh delapan dilema cerita.' },
+    { id: 'integrity_80', name: 'Integritas Terjaga', icon: 'shield', desc: 'Pertahankan integritas minimal 80 setelah dilema.' },
     { id: 'glossary_reader', name: 'Pembelajar', icon: 'book', desc: 'Buka Glosarium Adhyaksa.' }
   ],
 
@@ -996,7 +1090,7 @@ window.GAME_DATA = {
       { h: '10. Sidang Agung', p: 'Setelah kedua operasi selesai, hadapi dua puluh soal acak dengan tiga nyawa. Jawaban cepat dan beruntun menambah poin; kejar rekor 4000.' },
       { h: '11. Berkas Evaluasi & Sidang Banding', p: 'Soal yang jawaban terakhirmu belum tepat masuk ke Berkas Evaluasi. Tinjau rekap dan pembahasan, lalu tuntaskan lewat Sidang Banding.' },
       { h: '12. Peta Kompetensi & Latihan Terarah', p: 'Buka Lencana & Statistik untuk melihat penguasaan per area. Pilih area terlemah dan asah soalnya lewat Latihan Terarah.' },
-      { h: '13. Jejak Keadilan', p: 'Berkas Nusa Karya adalah cerita penghubung delapan jenjang. Baca prolog, bab yang sedang dibuka, dan epilog lewat tombol Berkas Cerita di kanan atas atau kartu cerita di Peta Karier.' }
+      { h: '13. Jejak Keadilan & Dilema Adhyaksa', p: 'Berkas Nusa Karya menghubungkan delapan jenjang. Setiap bab punya dilema etika dan hukum; pilihanmu membentuk Jejak Integritas dan salah satu dari tiga akhir cerita.' }
     ],
     duties: [
       { h: 'Penuntutan', p: 'Melakukan penuntutan perkara pidana di pengadilan sebagai Jaksa Penuntut Umum.' },

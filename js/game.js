@@ -99,6 +99,16 @@
     return out;
   }
 
+  function normalizeDilemmas(raw) {
+    var out = {};
+    if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return out;
+    D.story.dilemmas.forEach(function (d, i) {
+      var id = raw[i];
+      if (typeof id === 'string' && d.options.some(function (o) { return o.id === id; })) out[i] = id;
+    });
+    return out;
+  }
+
   var state = (function () {
     var fallback = {
       scores: D.stages.map(function () { return null; }),
@@ -121,7 +131,9 @@
       bandingClears: 0,
       practiceRuns: 0,
       practiceDone: 0,
-      practiceBest: 0
+      practiceBest: 0,
+      integrity: 60,
+      dilemmas: {}
     };
     try {
       var raw = localStorage.getItem(STORE_KEY);
@@ -156,6 +168,8 @@
         var practiceRuns = typeof s.practiceRuns === 'number' && isFinite(s.practiceRuns) && s.practiceRuns >= 0 ? Math.floor(s.practiceRuns) : 0;
         var practiceDone = typeof s.practiceDone === 'number' && isFinite(s.practiceDone) && s.practiceDone >= 0 ? Math.floor(s.practiceDone) : 0;
         var practiceBest = typeof s.practiceBest === 'number' && isFinite(s.practiceBest) ? clamp(Math.floor(s.practiceBest), 0, 100) : 0;
+        var integrity = typeof s.integrity === 'number' && isFinite(s.integrity) ? clamp(Math.round(s.integrity), 0, 100) : 60;
+        var dilemmas = normalizeDilemmas(s.dilemmas);
         return {
           scores: scores,
           sound: s.sound !== false,
@@ -177,7 +191,9 @@
           bandingClears: bandingClears,
           practiceRuns: practiceRuns,
           practiceDone: practiceDone,
-          practiceBest: practiceBest
+          practiceBest: practiceBest,
+          integrity: integrity,
+          dilemmas: dilemmas
         };
       }
     } catch (e) { /* penyimpanan tidak tersedia */ }
@@ -252,6 +268,9 @@
       case 'banding_clear': return state.bandingClears >= 1 || reviewCleared();
       case 'practice_first': return state.practiceDone >= 1;
       case 'practice_perfect': return state.practiceBest >= 100;
+      case 'dilemma_first': return Object.keys(state.dilemmas).length >= 1;
+      case 'dilemma_all': return Object.keys(state.dilemmas).length >= D.story.dilemmas.length;
+      case 'integrity_80': return state.integrity >= 80;
       case 'glossary_reader': return !!state.stats.glossaryOpened;
       default: return false;
     }
@@ -504,7 +523,7 @@
   function storyStripHtml() {
     var done = storyDoneCount();
     var complete = done >= D.story.chapters.length;
-    var ch = complete ? D.story.epilogue : D.story.chapters[done];
+    var ch = complete ? storyEnding() : D.story.chapters[done];
     var label = complete ? 'Epilog' : 'Bab ' + pad2(done + 1) + '/08';
     var text = complete ? ch.short : ch.brief;
     return '<div class="story-strip">' +
@@ -532,6 +551,7 @@
         '<span class="story-status">' + labels[status] + '</span>' +
       '</div>' +
       body +
+      dilemmaInlineHtml(ch, index, status) +
     '</article>';
   }
 
@@ -539,6 +559,7 @@
     var done = storyDoneCount();
     var complete = done >= D.story.chapters.length;
     var pct = Math.round(done / D.story.chapters.length * 100);
+    var ending = storyEnding();
     var chapters = D.story.chapters.map(function (ch, i) {
       return storyChapterHtml(ch, i, done);
     }).join('');
@@ -552,8 +573,8 @@
       return '<article class="story-after-card"><span>' + a.label + '</span><strong>' + a.title + '</strong><p>' + a.text + '</p></article>';
     }).join('');
     var epilogue = complete
-      ? '<div class="story-epilogue"><p class="story-beat-label">Epilog · ' + D.story.epilogue.title + '</p><p>' + D.story.epilogue.text + '</p></div>'
-      : '<p class="story-epilogue-locked">Epilog terbuka setelah Bab 08 selesai. Selesaikan berkas utama untuk melihat akhir perjalanan.</p>';
+      ? '<div class="story-epilogue"><p class="story-beat-label">Epilog · ' + ending.title + '</p><p>' + ending.text + '</p></div>'
+      : '<p class="story-epilogue-locked">Epilog terbuka setelah Bab 08 selesai. Pilihan pada setiap dilema akan menentukan akhir perjalanan.</p>';
 
     return '<div class="story-modal">' +
       '<p class="story-kicker">Berkas Cerita · Fiksi Edukasi</p>' +
@@ -562,6 +583,11 @@
       '<p class="story-tagline">' + D.story.tagline + '</p>' +
       '<div class="story-meter"><span style="width:' + pct + '%"></span></div>' +
       '<div class="story-meter-meta"><span>' + (complete ? 'Epilog' : 'Bab ' + pad2(done + 1) + ' · ' + D.story.chapters[done].tier) + '</span><span>' + done + ' bab tuntas</span></div>' +
+      '<div class="story-integrity">' +
+        '<div class="story-integrity-head"><span>Jejak Integritas</span><strong>' + state.integrity + '/100</strong></div>' +
+        '<div class="story-meter"><span style="width:' + state.integrity + '%"></span></div>' +
+        '<p>' + dilemmaDoneCount() + '/' + D.story.dilemmas.length + ' dilema diputuskan · akhir saat ini: <strong>' + ending.title + '</strong></p>' +
+      '</div>' +
       '<div class="story-prologue">' +
         '<p class="story-chapter-meta">' + D.story.prologue.label + '</p>' +
         '<h3>' + D.story.prologue.title + '</h3>' +
@@ -584,7 +610,152 @@
     openModal(storyHtml());
     var close = document.getElementById('story-close');
     if (close) close.onclick = closeModal;
+    $$('[data-dilemma]').forEach(function (btn) {
+      btn.onclick = function () {
+        Sound.click();
+        openDilemma(+btn.dataset.dilemma);
+      };
+    });
   }
+
+  function storyEnding() {
+    var list = D.story.endings || [];
+    for (var i = 0; i < list.length; i++) {
+      if (state.integrity >= list[i].min) return list[i];
+    }
+    return list[list.length - 1] || D.story.epilogue;
+  }
+
+  function dilemmaDoneCount() {
+    return Object.keys(state.dilemmas).length;
+  }
+
+  function dilemmaAvailable(index) {
+    return index >= 0 && index < D.story.dilemmas.length && index <= storyDoneCount();
+  }
+
+  function nextDilemmaIndex() {
+    var max = Math.min(storyDoneCount(), D.story.dilemmas.length - 1);
+    for (var i = 0; i <= max; i++) {
+      if (!state.dilemmas[i]) return i;
+    }
+    return -1;
+  }
+
+  function impactText(n) {
+    return (n > 0 ? '+' : '') + n + ' integritas';
+  }
+
+  function dilemmaInlineHtml(ch, index, status) {
+    if (status === 'locked' || !dilemmaAvailable(index)) return '';
+    var d = D.story.dilemmas[index];
+    if (!d) return '';
+    var chosen = state.dilemmas[index];
+    if (chosen) {
+      var opt = d.options.filter(function (o) { return o.id === chosen; })[0];
+      if (!opt) return '';
+      return '<div class="story-dilemma is-done">' +
+        '<p class="story-dilemma-label">Dilema · ' + d.title + '</p>' +
+        '<p class="story-dilemma-choice">Keputusanmu: <strong>' + opt.label + '</strong> <em>' + impactText(opt.impact) + '</em></p>' +
+        '<p class="story-dilemma-why">' + opt.why + '</p>' +
+      '</div>';
+    }
+    return '<div class="story-dilemma">' +
+      '<p class="story-dilemma-label">Dilema · ' + d.title + '</p>' +
+      '<p class="story-dilemma-question">' + d.question + '</p>' +
+      '<button class="btn btn-ghost btn-small" data-dilemma="' + index + '" type="button">Hadapi Dilema</button>' +
+    '</div>';
+  }
+
+  function dilemmaCardHtml() {
+    var index = nextDilemmaIndex();
+    if (index < 0) return '';
+    var d = D.story.dilemmas[index];
+    return '<div class="dilemma-card">' +
+      '<div class="dilemma-seal">' + icon('gavel') + '</div>' +
+      '<div class="dilemma-copy">' +
+        '<p class="eyebrow">Dilema Adhyaksa · Bab ' + pad2(d.stage) + '</p>' +
+        '<h2>' + d.title + '</h2>' +
+        '<p>' + storyExcerpt(d.question, 175) + '</p>' +
+      '</div>' +
+      '<div class="dilemma-side">' +
+        '<span class="integrity-pill">Integritas <strong>' + state.integrity + '</strong></span>' +
+        '<button class="btn btn-gold btn-small" id="map-dilemma" type="button">Hadapi Dilema</button>' +
+      '</div>' +
+    '</div>';
+  }
+
+  function dilemmaHtml(index) {
+    var d = D.story.dilemmas[index];
+    var chosen = state.dilemmas[index];
+    var picked = chosen ? d.options.filter(function (o) { return o.id === chosen; })[0] : null;
+    var options = d.options.map(function (o, i) {
+      return '<button class="dilemma-option ' + (picked && picked.id === o.id ? 'is-picked' : '') + '" type="button" data-dilemma-opt="' + o.id + '"' + (picked ? ' disabled' : '') + '>' +
+        '<span class="dilemma-letter">' + 'ABC'.charAt(i) + '</span>' +
+        '<span>' + o.label + '</span>' +
+      '</button>';
+    }).join('');
+    var result = picked
+      ? '<div class="dilemma-result ' + (picked.impact > 0 ? 'good' : picked.impact < 0 ? 'bad' : 'neutral') + '">' +
+          '<p class="dilemma-impact">' + impactText(picked.impact) + '</p>' +
+          '<p>' + picked.why + '</p>' +
+          '<div class="dilemma-integrity"><span>Jejak Integritas</span><strong>' + state.integrity + '/100</strong></div>' +
+          '<div class="story-meter"><span style="width:' + state.integrity + '%"></span></div>' +
+        '</div>'
+      : '<div class="dilemma-integrity"><span>Jejak Integritas</span><strong>' + state.integrity + '/100</strong></div>' +
+        '<div class="story-meter"><span style="width:' + state.integrity + '%"></span></div>';
+
+    return '<div class="dilemma-modal">' +
+      '<p class="story-kicker">Dilema Adhyaksa · Bab ' + pad2(d.stage) + '</p>' +
+      '<h2 class="story-title">' + d.title + '</h2>' +
+      '<p class="story-subtitle">' + d.place + '</p>' +
+      '<p class="dilemma-question">' + d.question + '</p>' +
+      '<div class="dilemma-options">' + options + '</div>' +
+      result +
+      '<div class="progress-actions">' +
+        (picked ? '<button class="btn btn-ghost btn-small" id="dilemma-story" type="button">Buka Berkas Cerita</button>' : '') +
+        '<button class="btn btn-ghost btn-small" id="dilemma-close" type="button">' + (picked ? 'Tutup' : 'Batal') + '</button>' +
+      '</div>' +
+    '</div>';
+  }
+
+  function closeDilemma() {
+    closeModal();
+    var map = document.getElementById('screen-map');
+    if (map && map.classList.contains('is-active')) renderMap();
+  }
+
+  function bindDilemma(index) {
+    $$('[data-dilemma-opt]').forEach(function (btn) {
+      btn.onclick = function () {
+        if (state.dilemmas[index]) return;
+        var opt = D.story.dilemmas[index].options.filter(function (o) { return o.id === btn.dataset.dilemmaOpt; })[0];
+        if (!opt) return;
+        state.dilemmas[index] = opt.id;
+        state.integrity = clamp((state.integrity || 60) + opt.impact, 0, 100);
+        save();
+        var fresh = awardBadges();
+        if (fresh.length) toast('Lencana baru: ' + fresh.map(function (b) { return b.name; }).join(', '), 'good');
+        Sound.click();
+        openModal(dilemmaHtml(index));
+        bindDilemma(index);
+      };
+    });
+    var close = document.getElementById('dilemma-close');
+    if (close) close.onclick = closeDilemma;
+    var story = document.getElementById('dilemma-story');
+    if (story) story.onclick = function () { Sound.click(); openStory(); };
+  }
+
+  function openDilemma(index) {
+    if (!dilemmaAvailable(index)) {
+      toast('Dilema ini belum terbuka. Selesaikan bab sebelumnya terlebih dahulu.', 'bad');
+      return;
+    }
+    openModal(dilemmaHtml(index));
+    bindDilemma(index);
+  }
+
   function resultBadgesHtml(list) {
     if (!list || !list.length) return '';
     return '<div class="new-badges"><p class="eyebrow">Lencana Baru</p><div class="badge-mini-row">' +
@@ -2905,9 +3076,11 @@
           '<div class="rank-chip"><span>Jabatan saat ini</span><strong>' + rank.name + '</strong></div>' +
           '<div class="total-chip"><span>Total skor</span><strong>' + total + ' / ' + (D.stages.length * 100) + '</strong></div>' +
           '<div class="predikat-chip"><span>Predikat kinerja</span><strong>' + pred.name + '</strong></div>' +
+          '<div class="integrity-chip ' + (state.integrity >= 80 ? 'is-good' : state.integrity < 50 ? 'is-warn' : '') + '"><span>Integritas</span><strong>' + state.integrity + ' / 100</strong></div>' +
         '</div>' +
       '</div>' +
       storyStripHtml() +
+      dilemmaCardHtml() +
       '<div class="daily-card ' + (daily ? 'is-done' : '') + '">' +
         '<div class="daily-copy">' +
           '<p class="eyebrow">Tantangan Harian</p>' +
@@ -2944,6 +3117,8 @@
     });
     document.getElementById('map-material').onclick = function () { Sound.click(); openModal(materialHtml()); };
     document.getElementById('map-story').onclick = function () { Sound.click(); openStory(); };
+    var dilemmaBtn = document.getElementById('map-dilemma');
+    if (dilemmaBtn) dilemmaBtn.onclick = function () { Sound.click(); openDilemma(nextDilemmaIndex()); };
     document.getElementById('map-daily').onclick = function () { Sound.click(); startDaily(); };
     document.getElementById('map-progress').onclick = function () { Sound.click(); openProgress(); };
     document.getElementById('map-glossary').onclick = function () { Sound.click(); openGlossary(); };
@@ -2967,6 +3142,7 @@
     var specialMeta = specialDone(0) ? specialTotal(0) + '/300' : state.specialBest ? 'Rekor ' + state.specialBest + '/300' : '—';
     var specialMeta2 = specialDone(1) ? specialTotal(1) + '/300' : state.special2Best ? 'Rekor ' + state.special2Best + '/300' : '—';
     var agungMeta = state.gauntletBest ? state.gauntletBest + '/4000' : '—';
+    var ending = storyEnding();
     var title = done === D.stages.length
       ? 'Karier puncak: <em>' + rank.name + '</em>'
       : 'Kamu menjabat sebagai <em>' + rank.name + '</em>';
@@ -2981,8 +3157,8 @@
           '<p class="final-cert-line">Program Edukasi JAKSA: Penjaga Keadilan · ' + new Date().toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' }) + '</p>' +
           '<div class="final-predikat">Predikat <strong>' + pred.name + '</strong> · ' + pred.desc + '</div>' +
           '<div class="final-score"><strong>' + total + '</strong><span>/ ' + max + ' poin</span></div>' +
-          '<p class="final-meta">Lencana <strong>' + state.badges.length + '/' + D.badges.length + '</strong> · Operasi I <strong>' + specialMeta + '</strong> · Operasi II <strong>' + specialMeta2 + '</strong> · Sidang Agung <strong>' + agungMeta + '</strong> · Tantangan harian <strong>' + state.stats.dailyCount + '</strong> · Streak <strong>' + currentStreak() + ' hari</strong></p>' +
-          '<div class="final-story"><p class="story-beat-label">Epilog · ' + D.story.epilogue.title + '</p><p>' + D.story.epilogue.short + '</p></div>' +
+          '<p class="final-meta">Lencana <strong>' + state.badges.length + '/' + D.badges.length + '</strong> · Operasi I <strong>' + specialMeta + '</strong> · Operasi II <strong>' + specialMeta2 + '</strong> · Sidang Agung <strong>' + agungMeta + '</strong> · Tantangan harian <strong>' + state.stats.dailyCount + '</strong> · Streak <strong>' + currentStreak() + ' hari</strong> · Integritas <strong>' + state.integrity + '/100</strong></p>' +
+          '<div class="final-story"><p class="story-beat-label">Epilog · ' + ending.title + '</p><p>' + ending.short + '</p></div>' +
         '</div>' +
         '<div class="stage-bars">' + D.stages.map(function (s, i) {
           var v = state.scores[i] || 0;
@@ -3023,7 +3199,7 @@
   function confirmReset() {
     openModal(
       '<h2>Mulai dari awal?</h2>' +
-      '<p class="modal-lede">Seluruh skor delapan tahap, lencana, statistik, progres kedua Operasi Khusus, catatan Sidang Agung, Berkas Evaluasi, dan riwayat Latihan Terarah akan dihapus. Kamu memulai karier sebagai Jaksa Fungsional dari tahap pertama. Rekor terbaik tetap tersimpan.</p>' +
+      '<p class="modal-lede">Seluruh skor delapan tahap, lencana, statistik, progres kedua Operasi Khusus, catatan Sidang Agung, Berkas Evaluasi, riwayat Latihan Terarah, serta Jejak Integritas dan Dilema Adhyaksa akan dihapus. Kamu memulai karier sebagai Jaksa Fungsional dari tahap pertama. Rekor terbaik tetap tersimpan.</p>' +
       '<div class="result-actions" style="justify-content:flex-start">' +
         '<button class="btn btn-ghost btn-small" id="reset-cancel" type="button">Batal</button>' +
         '<button class="btn btn-gold btn-small" id="reset-ok" type="button">Ya, mulai ulang</button>' +
@@ -3047,6 +3223,8 @@
       state.practiceRuns = 0;
       state.practiceDone = 0;
       state.practiceBest = 0;
+      state.integrity = 60;
+      state.dilemmas = {};
       save();
       closeModal();
       renderMap();
@@ -3106,7 +3284,10 @@
       ['Akurasi kuis', review.attempted ? review.accuracy + '%' : '—'],
       ['Sesi Banding', state.bandingDone],
       ['Latihan terarah', state.practiceDone],
-      ['Rekor latihan', state.practiceBest ? state.practiceBest + '%' : '—']
+      ['Rekor latihan', state.practiceBest ? state.practiceBest + '%' : '—'],
+      ['Dilema diputuskan', dilemmaDoneCount() + '/' + D.story.dilemmas.length],
+      ['Jejak integritas', state.integrity + '/100'],
+      ['Akhir cerita', storyEnding().title]
     ].map(function (row) {
       return '<div class="progress-stat"><span>' + row[0] + '</span><strong>' + row[1] + '</strong></div>';
     }).join('');
@@ -3121,7 +3302,7 @@
     }).join('');
 
     return '<h2>Lencana &amp; Statistik</h2>' +
-      '<p class="modal-lede">Rekam jejak karier, peta penguasaan per area, dan lencana yang kamu kumpulkan. Semua tersimpan otomatis di perangkat ini.</p>' +
+      '<p class="modal-lede">Rekam jejak karier, peta penguasaan per area, jejak integritas, dan lencana yang kamu kumpulkan. Semua tersimpan otomatis di perangkat ini.</p>' +
       competencyHtml() +
       '<h3>Statistik Karier</h3>' +
       '<div class="progress-grid">' + stats + '</div>' +
