@@ -133,7 +133,8 @@
       practiceDone: 0,
       practiceBest: 0,
       integrity: 60,
-      dilemmas: {}
+      dilemmas: {},
+      prestige: 0
     };
     try {
       var raw = localStorage.getItem(STORE_KEY);
@@ -170,6 +171,7 @@
         var practiceBest = typeof s.practiceBest === 'number' && isFinite(s.practiceBest) ? clamp(Math.floor(s.practiceBest), 0, 100) : 0;
         var integrity = typeof s.integrity === 'number' && isFinite(s.integrity) ? clamp(Math.round(s.integrity), 0, 100) : 60;
         var dilemmas = normalizeDilemmas(s.dilemmas);
+        var prestige = typeof s.prestige === 'number' && isFinite(s.prestige) && s.prestige >= 0 ? Math.floor(s.prestige) : 0;
         return {
           scores: scores,
           sound: s.sound !== false,
@@ -193,7 +195,8 @@
           practiceDone: practiceDone,
           practiceBest: practiceBest,
           integrity: integrity,
-          dilemmas: dilemmas
+          dilemmas: dilemmas,
+          prestige: prestige
         };
       }
     } catch (e) { /* penyimpanan tidak tersedia */ }
@@ -271,6 +274,9 @@
       case 'dilemma_first': return Object.keys(state.dilemmas).length >= 1;
       case 'dilemma_all': return Object.keys(state.dilemmas).length >= D.story.dilemmas.length;
       case 'integrity_80': return state.integrity >= 80;
+      case 'prestige_1': return state.prestige >= 1;
+      case 'prestige_3': return state.prestige >= 3;
+      case 'prestige_5': return state.prestige >= 5;
       case 'glossary_reader': return !!state.stats.glossaryOpened;
       default: return false;
     }
@@ -586,7 +592,7 @@
       '<div class="story-integrity">' +
         '<div class="story-integrity-head"><span>Jejak Integritas</span><strong>' + state.integrity + '/100</strong></div>' +
         '<div class="story-meter"><span style="width:' + state.integrity + '%"></span></div>' +
-        '<p>' + dilemmaDoneCount() + '/' + D.story.dilemmas.length + ' dilema diputuskan · akhir saat ini: <strong>' + ending.title + '</strong></p>' +
+        '<p>' + (state.prestige ? 'Prestise ' + state.prestige + ' · ' : '') + dilemmaDoneCount() + '/' + D.story.dilemmas.length + ' dilema diputuskan · akhir saat ini: <strong>' + ending.title + '</strong></p>' +
       '</div>' +
       '<div class="story-prologue">' +
         '<p class="story-chapter-meta">' + D.story.prologue.label + '</p>' +
@@ -616,6 +622,10 @@
         openDilemma(+btn.dataset.dilemma);
       };
     });
+  }
+
+  function prestigeStartIntegrity(prestige) {
+    return Math.min(90, 60 + Math.max(0, prestige || 0) * 5);
   }
 
   function storyEnding() {
@@ -3077,6 +3087,7 @@
           '<div class="total-chip"><span>Total skor</span><strong>' + total + ' / ' + (D.stages.length * 100) + '</strong></div>' +
           '<div class="predikat-chip"><span>Predikat kinerja</span><strong>' + pred.name + '</strong></div>' +
           '<div class="integrity-chip ' + (state.integrity >= 80 ? 'is-good' : state.integrity < 50 ? 'is-warn' : '') + '"><span>Integritas</span><strong>' + state.integrity + ' / 100</strong></div>' +
+          (state.prestige ? '<div class="integrity-chip prestige-chip"><span>Prestise</span><strong>' + state.prestige + '</strong></div>' : '') +
         '</div>' +
       '</div>' +
       storyStripHtml() +
@@ -3157,7 +3168,7 @@
           '<p class="final-cert-line">Program Edukasi JAKSA: Penjaga Keadilan · ' + new Date().toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' }) + '</p>' +
           '<div class="final-predikat">Predikat <strong>' + pred.name + '</strong> · ' + pred.desc + '</div>' +
           '<div class="final-score"><strong>' + total + '</strong><span>/ ' + max + ' poin</span></div>' +
-          '<p class="final-meta">Lencana <strong>' + state.badges.length + '/' + D.badges.length + '</strong> · Operasi I <strong>' + specialMeta + '</strong> · Operasi II <strong>' + specialMeta2 + '</strong> · Sidang Agung <strong>' + agungMeta + '</strong> · Tantangan harian <strong>' + state.stats.dailyCount + '</strong> · Streak <strong>' + currentStreak() + ' hari</strong> · Integritas <strong>' + state.integrity + '/100</strong></p>' +
+          '<p class="final-meta">Lencana <strong>' + state.badges.length + '/' + D.badges.length + '</strong> · Operasi I <strong>' + specialMeta + '</strong> · Operasi II <strong>' + specialMeta2 + '</strong> · Sidang Agung <strong>' + agungMeta + '</strong> · Tantangan harian <strong>' + state.stats.dailyCount + '</strong> · Streak <strong>' + currentStreak() + ' hari</strong> · Integritas <strong>' + state.integrity + '/100</strong>' + (state.prestige ? ' · Prestise <strong>' + state.prestige + '</strong>' : '') + '</p>' +
           '<div class="final-story"><p class="story-beat-label">Epilog · ' + ending.title + '</p><p>' + ending.short + '</p></div>' +
         '</div>' +
         '<div class="stage-bars">' + D.stages.map(function (s, i) {
@@ -3174,7 +3185,8 @@
           '<button class="btn btn-ghost btn-small" id="final-progress" type="button">Lencana &amp; Statistik</button>' +
           '<button class="btn btn-ghost btn-small" id="final-glossary" type="button">Glosarium</button>' +
           '<button class="btn btn-ghost btn-small" id="final-print" type="button">Cetak / Simpan PDF</button>' +
-          '<button class="btn btn-gold btn-small" id="final-replay" type="button">Main Lagi</button>' +
+          (done === D.stages.length ? '<button class="btn btn-gold btn-small" id="final-prestige" type="button">Karier Baru+</button>' : '') +
+          '<button class="btn btn-ghost btn-small" id="final-replay" type="button">Main Lagi</button>' +
         '</div>' +
         '<div class="print-only print-foot">' +
           '<div><span>Jakarta, ' + new Date().toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' }) + '</span><small>Tanggal rapor</small></div>' +
@@ -3194,12 +3206,50 @@
     document.getElementById('final-glossary').onclick = function () { Sound.click(); openGlossary(); };
     document.getElementById('final-print').onclick = function () { Sound.click(); window.print(); };
     document.getElementById('final-replay').onclick = function () { Sound.click(); confirmReset(); };
+    var prestigeBtn = document.getElementById('final-prestige');
+    if (prestigeBtn) prestigeBtn.onclick = function () { Sound.click(); confirmPrestige(); };
+  }
+
+  function confirmPrestige() {
+    if (completedCount() !== D.stages.length) {
+      toast('Karier Baru+ terbuka setelah delapan tahap selesai.', 'bad');
+      return;
+    }
+    var next = (state.prestige || 0) + 1;
+    openModal(
+      '<h2>Mulai Karier Baru+?</h2>' +
+      '<p class="modal-lede">Kamu mempertahankan lencana, rekor, statistik, dan catatan operasi. Skor delapan tahap, progres Operasi Khusus, Berkas Evaluasi, dilema, serta cerita dimulai ulang. Prestise naik menjadi <strong>' + next + '</strong>; integritas awal menjadi <strong>' + prestigeStartIntegrity(next) + '/100</strong>.</p>' +
+      '<div class="result-actions" style="justify-content:flex-start">' +
+        '<button class="btn btn-ghost btn-small" id="prestige-cancel" type="button">Batal</button>' +
+        '<button class="btn btn-gold btn-small" id="prestige-ok" type="button">Mulai Karier Baru+</button>' +
+      '</div>'
+    );
+    document.getElementById('prestige-cancel').onclick = closeModal;
+    document.getElementById('prestige-ok').onclick = function () {
+      state.prestige = next;
+      state.scores = D.stages.map(function () { return null; });
+      state.integrity = prestigeStartIntegrity(next);
+      state.dilemmas = {};
+      state.special = [null, null, null];
+      state.special2 = [null, null, null];
+      state.special2Unlocked = false;
+      state.review = {};
+      state.bandingRuns = 0;
+      state.bandingDone = 0;
+      state.bandingClears = 0;
+      save();
+      var fresh = awardBadges();
+      if (fresh.length) toast('Lencana baru: ' + fresh.map(function (b) { return b.name; }).join(', '), 'good');
+      closeModal();
+      renderMap();
+      startStage(1);
+    };
   }
 
   function confirmReset() {
     openModal(
       '<h2>Mulai dari awal?</h2>' +
-      '<p class="modal-lede">Seluruh skor delapan tahap, lencana, statistik, progres kedua Operasi Khusus, catatan Sidang Agung, Berkas Evaluasi, riwayat Latihan Terarah, serta Jejak Integritas dan Dilema Adhyaksa akan dihapus. Kamu memulai karier sebagai Jaksa Fungsional dari tahap pertama. Rekor terbaik tetap tersimpan.</p>' +
+      '<p class="modal-lede">Seluruh skor delapan tahap, lencana, statistik, progres kedua Operasi Khusus, catatan Sidang Agung, Berkas Evaluasi, riwayat Latihan Terarah, serta Jejak Integritas, Dilema Adhyaksa, dan Prestise akan dihapus. Kamu memulai karier sebagai Jaksa Fungsional dari tahap pertama. Rekor terbaik tetap tersimpan.</p>' +
       '<div class="result-actions" style="justify-content:flex-start">' +
         '<button class="btn btn-ghost btn-small" id="reset-cancel" type="button">Batal</button>' +
         '<button class="btn btn-gold btn-small" id="reset-ok" type="button">Ya, mulai ulang</button>' +
@@ -3225,6 +3275,7 @@
       state.practiceBest = 0;
       state.integrity = 60;
       state.dilemmas = {};
+      state.prestige = 0;
       save();
       closeModal();
       renderMap();
@@ -3287,7 +3338,8 @@
       ['Rekor latihan', state.practiceBest ? state.practiceBest + '%' : '—'],
       ['Dilema diputuskan', dilemmaDoneCount() + '/' + D.story.dilemmas.length],
       ['Jejak integritas', state.integrity + '/100'],
-      ['Akhir cerita', storyEnding().title]
+      ['Akhir cerita', storyEnding().title],
+      ['Prestise', state.prestige ? state.prestige : '—']
     ].map(function (row) {
       return '<div class="progress-stat"><span>' + row[0] + '</span><strong>' + row[1] + '</strong></div>';
     }).join('');

@@ -886,6 +886,9 @@ window.GAME_DATA = {
     { id: 'dilemma_first', name: 'Meja Dilema', icon: 'gavel', desc: 'Hadapi satu Dilema Adhyaksa.' },
     { id: 'dilemma_all', name: 'Delapan Keputusan', icon: 'check', desc: 'Hadapi seluruh delapan dilema cerita.' },
     { id: 'integrity_80', name: 'Integritas Terjaga', icon: 'shield', desc: 'Pertahankan integritas minimal 80 setelah dilema.' },
+    { id: 'prestige_1', name: 'Karier Baru+', icon: 'crown', desc: 'Mulai karier baru setelah menuntaskan delapan tahap.' },
+    { id: 'prestige_3', name: 'Veteran Adhyaksa', icon: 'medal', desc: 'Mulai karier baru untuk ketiga kalinya.' },
+    { id: 'prestige_5', name: 'Legenda Keadilan', icon: 'star', desc: 'Mulai karier baru untuk kelima kalinya.' },
     { id: 'glossary_reader', name: 'Pembelajar', icon: 'book', desc: 'Buka Glosarium Adhyaksa.' }
   ],
 
@@ -1090,7 +1093,8 @@ window.GAME_DATA = {
       { h: '10. Sidang Agung', p: 'Setelah kedua operasi selesai, hadapi dua puluh soal acak dengan tiga nyawa. Jawaban cepat dan beruntun menambah poin; kejar rekor 4000.' },
       { h: '11. Berkas Evaluasi & Sidang Banding', p: 'Soal yang jawaban terakhirmu belum tepat masuk ke Berkas Evaluasi. Tinjau rekap dan pembahasan, lalu tuntaskan lewat Sidang Banding.' },
       { h: '12. Peta Kompetensi & Latihan Terarah', p: 'Buka Lencana & Statistik untuk melihat penguasaan per area. Pilih area terlemah dan asah soalnya lewat Latihan Terarah.' },
-      { h: '13. Jejak Keadilan & Dilema Adhyaksa', p: 'Berkas Nusa Karya menghubungkan delapan jenjang. Setiap bab punya dilema etika dan hukum; pilihanmu membentuk Jejak Integritas dan salah satu dari tiga akhir cerita.' }
+      { h: '13. Jejak Keadilan & Dilema Adhyaksa', p: 'Berkas Nusa Karya menghubungkan delapan jenjang. Setiap bab punya dilema etika dan hukum; pilihanmu membentuk Jejak Integritas dan salah satu dari tiga akhir cerita.' },
+      { h: '14. Karier Baru+', p: 'Setelah delapan tahap selesai, mulai karier baru dengan Prestise. Lencana, rekor, dan statistik utama tetap; skor tahap, cerita, dan dilema dimulai ulang dengan integritas awal yang lebih tinggi.' }
     ],
     duties: [
       { h: 'Penuntutan', p: 'Melakukan penuntutan perkara pidana di pengadilan sebagai Jaksa Penuntut Umum.' },
