@@ -673,8 +673,78 @@ window.GAME_DATA = {
     { id: 'record_700', name: 'Rekor 700', icon: 'chart', desc: 'Capai total skor minimal 700 dari 800.' },
     { id: 'daily_first', name: 'Disiplin Harian', icon: 'calendar', desc: 'Selesaikan Tantangan Harian pertamamu.' },
     { id: 'daily_streak3', name: 'Tiga Hari Berturut', icon: 'flame', desc: 'Selesaikan Tantangan Harian tiga hari berturut-turut.' },
+    { id: 'ops_first', name: 'Operasi Bersih', icon: 'shield', desc: 'Selesaikan Operasi Khusus tiga fase.' },
+    { id: 'ops_perfect', name: 'Tanpa Noda', icon: 'crown', desc: 'Raih 300/300 pada Operasi Khusus.' },
     { id: 'glossary_reader', name: 'Pembelajar', icon: 'book', desc: 'Buka Glosarium Adhyaksa.' }
   ],
+
+  special: {
+    title: 'Operasi Bersih',
+    caseNo: 'OPS-01/NK/2026',
+    brief: 'Dana Bantuan Sosial Kabupaten Nusa Karya',
+    facts: 'Audit menemukan mark-up pengadaan sembako bantuan sosial senilai Rp 4,8 miliar. Kasus ini melibatkan Kepala Dinas Sosial, bendahara, dan rekanan. Kamu memimpin tim khusus dari Kejaksaan Agung.',
+    tag: 'Kasus Khusus · Korupsi',
+    actions: [
+      { t: 'Menelaah laporan audit dan dokumen pengadaan', valid: true, why: 'Dokumen audit adalah pintu masuk yang sah untuk memetakan modus dan pihak yang terlibat.' },
+      { t: 'Mengumpulkan keterangan awal pelapor dan saksi kunci', valid: true, why: 'Keterangan awal membantu memastikan peristiwa dan menghindari kesimpulan sepihak.' },
+      { t: 'Mengintai rumah tersangka tanpa surat tugas', valid: false, why: 'Pengintaian tanpa dasar tugas dan rencana yang jelas berpotensi melanggar prosedur serta hak privasi.' },
+      { t: 'Meminta klarifikasi terbuka kepada Kepala Dinas', valid: false, why: 'Klarifikasi terbuka pada tahap awal berisiko membocorkan penyelidikan; gunakan mekanisme koordinasi resmi.' },
+      { t: 'Berkoordinasi dengan BPK, BPKP, dan penyidik', valid: true, why: 'Koordinasi antarinstansi memperkuat data dan menghindari tumpang tindih kewenangan.' },
+      { t: 'Menyita ponsel tersangka tanpa surat izin', valid: false, why: 'Penyitaan harus didasarkan pada surat izin dan prosedur yang sah; jika tidak, barang bukti dapat dipersoalkan.' },
+      { t: 'Menyusun rencana penyelidikan dan surat tugas tim', valid: true, why: 'Rencana dan surat tugas menjadi dasar akuntabilitas setiap tindakan penyelidikan.' },
+      { t: 'Mengunggah identitas tersangka ke media sosial', valid: false, why: 'Menyebarkan identitas tersangka melanggar praduga tak bersalah dan dapat merusak proses hukum.' }
+    ],
+    evidence: [
+      { t: 'Laporan audit BPK tentang mark-up pengadaan', valid: true, why: 'Laporan audit merupakan dokumen resmi yang relevan untuk membuktikan kerugian negara.' },
+      { t: 'Kontrak, kuitansi, dan dokumen pengadaan sembako', valid: true, why: 'Dokumen transaksi menunjukkan hubungan antara anggaran, rekanan, dan pengeluaran.' },
+      { t: 'Rekaman sadapan tanpa izin pengadilan', valid: false, why: 'Penyadapan memerlukan izin pengadilan; tanpa izin, bukti dapat ditolak dan berpotensi melanggar hak.' },
+      { t: 'Keterangan saksi pelapor dan staf dinas', valid: true, why: 'Keterangan saksi yang diperoleh sesuai prosedur memperkuat konstruksi perkara.' },
+      { t: 'Rekening koran dan mutasi bank rekanan', valid: true, why: 'Mutasi bank membantu melacak aliran dana dan kaitan dengan tersangka.' },
+      { t: 'Ponsel tersangka yang disita tanpa surat izin', valid: false, why: 'Penyitaan tanpa surat izin membuat rantai bukti bermasalah dan dapat mengurangi kekuatan pembuktian.' },
+      { t: 'Berita acara pemeriksaan dan penyitaan yang lengkap', valid: true, why: 'Berita acara menjaga autentisitas dan kesinambungan rantai bukti.' },
+      { t: 'Kabar burung di media sosial', valid: false, why: 'Informasi media sosial bukan alat bukti yang sah dan belum terverifikasi.' },
+      { t: 'Keterangan ahli audit forensik', valid: true, why: 'Keterangan ahli membantu menjelaskan perhitungan kerugian negara dan modusnya.' },
+      { t: 'Dokumen rahasia yang diambil dari rumah tanpa izin', valid: false, why: 'Penggeledahan dan pengambilan dokumen harus melalui prosedur dan izin yang sah.' }
+    ],
+    quiz: [
+      { q: 'Setelah berkas perkara dinyatakan lengkap, langkah penuntut umum adalah...', opts: [
+        { t: 'Melimpahkan perkara ke pengadilan dengan dakwaan', correct: true },
+        { t: 'Mengembalikan perkara ke penyidik tanpa alasan', correct: false },
+        { t: 'Menghentikan perkara karena ada tekanan', correct: false },
+        { t: 'Menunggu putusan sebelum menyusun dakwaan', correct: false }
+      ], why: 'Berkas lengkap menjadi dasar penuntut umum menyusun dakwaan dan melimpahkan perkara ke pengadilan.' },
+      { q: 'Pasal yang paling tepat untuk penyalahgunaan wewenang yang merugikan keuangan negara adalah...', opts: [
+        { t: 'Pasal 2 atau Pasal 3 UU Tipikor', correct: true },
+        { t: 'Pasal 351 KUHP', correct: false },
+        { t: 'Pasal 378 KUHP', correct: false },
+        { t: 'Pasal 263 KUHP', correct: false }
+      ], why: 'Pasal 2 dan Pasal 3 UU Tipikor mengatur penyalahgunaan wewenang dan kerugian keuangan negara.' },
+      { q: 'Untuk memulihkan kerugian negara, penuntut umum dapat menuntut...', opts: [
+        { t: 'Pidana tambahan berupa uang pengganti', correct: true },
+        { t: 'Penghapusan seluruh kerugian', correct: false },
+        { t: 'Pengalihan perkara ke media', correct: false },
+        { t: 'Pembebasan tanpa pertimbangan', correct: false }
+      ], why: 'Uang pengganti adalah salah satu pidana tambahan dalam UU Tipikor untuk memulihkan kerugian negara.' },
+      { q: 'Asas praduga tak bersalah berarti...', opts: [
+        { t: 'Tersangka dianggap tidak bersalah sampai putusan berkekuatan hukum tetap', correct: true },
+        { t: 'Tersangka wajib membuktikan dirinya tidak bersalah', correct: false },
+        { t: 'Media dapat menentukan kesalahan tersangka', correct: false },
+        { t: 'Penyidik berhak menjatuhkan pidana', correct: false }
+      ], why: 'Praduga tak bersalah menempatkan pembuktian pada proses peradilan yang sah, bukan pada opini publik.' },
+      { q: 'Pengembalian sebagian kerugian negara oleh tersangka...', opts: [
+        { t: 'Dapat menjadi pertimbangan keringanan, tetapi tidak otomatis menghapus pidana', correct: true },
+        { t: 'Otomatis menghapus semua tuduhan', correct: false },
+        { t: 'Menghentikan penyidikan', correct: false },
+        { t: 'Membebaskan tersangka', correct: false }
+      ], why: 'Pengembalian kerugian dapat meringankan, namun pertanggungjawaban pidana tetap diputus melalui proses hukum.' },
+      { q: 'Pemulihan aset dalam perkara korupsi biasanya melibatkan...', opts: [
+        { t: 'Kejaksaan, PPATK, dan instansi pengelola aset', correct: true },
+        { t: 'Hanya media massa', correct: false },
+        { t: 'Hanya tersangka', correct: false },
+        { t: 'Hanya pengadilan', correct: false }
+      ], why: 'Pemulihan aset membutuhkan koordinasi lintas instansi untuk pelacakan, pemblokiran, dan pengembalian aset.' }
+    ]
+  },
 
   glossary: [
     { term: 'Adhyaksa', tag: 'Umum', def: 'Sebutan bagi jaksa; dalam tradisi Kejaksaan bermakna penegak kebenaran dan keadilan.' },
@@ -700,7 +770,10 @@ window.GAME_DATA = {
     { term: 'Kasasi', tag: 'Upaya Hukum', def: 'Upaya hukum ke Mahkamah Agung terhadap putusan tingkat banding.' },
     { term: 'Peninjauan Kembali', tag: 'Upaya Hukum', def: 'Upaya hukum luar biasa terhadap putusan yang telah berkekuatan hukum tetap.' },
     { term: 'Keadilan Restoratif', tag: 'Umum', def: 'Pendekatan penyelesaian perkara dengan memulihkan korban, pelaku, dan masyarakat, bukan sekadar pembalasan.' },
+    { term: 'Praduga Tak Bersalah', tag: 'Persidangan', def: 'Asas yang menyatakan seseorang dianggap tidak bersalah sampai ada putusan pengadilan yang berkekuatan hukum tetap.' },
+    { term: 'Uang Pengganti', tag: 'Eksekusi', def: 'Pidana tambahan dalam perkara tindak pidana korupsi untuk mengganti kerugian keuangan negara.' },
     { term: 'Gratifikasi', tag: 'Pidsus', def: 'Pemberian dalam arti luas kepada pejabat yang berhubungan dengan jabatan dan bertentangan dengan kewajibannya.' },
+    { term: 'Tipikor', tag: 'Pidsus', def: 'Tindak Pidana Korupsi, yaitu perbuatan melawan hukum yang merugikan keuangan negara atau perekonomian negara.' },
     { term: 'TPPU', tag: 'Pidsus', def: 'Tindak Pidana Pencucian Uang, yaitu menyamarkan asal harta hasil tindak pidana.' },
     { term: 'Pidsus', tag: 'Bidang', def: 'Bidang Tindak Pidana Khusus, menangani antara lain korupsi, suap, gratifikasi, dan TPPU.' },
     { term: 'Pidum', tag: 'Bidang', def: 'Bidang Tindak Pidana Umum, menangani perkara pidana umum dan narkotika.' },
@@ -730,7 +803,8 @@ window.GAME_DATA = {
       { h: '5. Rekonstruksi Alur Perkara', p: 'Susun delapan tahap penanganan perkara dari laporan hingga eksekusi.' },
       { h: '6. Audit Berkas', p: 'Tandai pelanggaran prosedur dalam dua berkas perkara.' },
       { h: '7. Manajemen Krisis', p: 'Ambil keputusan tepat dalam empat situasi krisis.' },
-      { h: '8. Sidang Paripurna', p: 'Hadapi lima belas soal campuran dengan waktu terbatas.' }
+      { h: '8. Sidang Paripurna', p: 'Hadapi lima belas soal campuran dengan waktu terbatas.' },
+      { h: '9. Operasi Khusus', p: 'Setelah delapan tahap selesai, tangani kasus korupsi tiga fase: penyelidikan, penyidikan, dan penuntutan.' }
     ],
     duties: [
       { h: 'Penuntutan', p: 'Melakukan penuntutan perkara pidana di pengadilan sebagai Jaksa Penuntut Umum.' },
