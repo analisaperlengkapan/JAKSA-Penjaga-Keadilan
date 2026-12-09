@@ -23,7 +23,7 @@ window.GAME_DATA = {
   story: {
     title: 'Jejak Keadilan',
     subtitle: 'Berkas Nusa Karya',
-    tagline: 'Satu laporan dari desa, delapan posisi playable, sembilan jenjang fungsional, tiga jalur investigasi, tiga strategi akhir, Berkas Bayangan, Berkas Hitam, Berkas Merah, Berkas Kuning, Berkas Biru, Berkas Hijau, Berkas Kuning Tua, dan pilihan-pilihan yang menentukan akhir cerita.',
+    tagline: 'Satu laporan dari desa, delapan posisi playable, sembilan jenjang fungsional, tiga jalur investigasi, tiga strategi akhir, Berkas Bayangan, Berkas Hitam, Berkas Merah, Berkas Kuning, Berkas Biru, Berkas Hijau, Berkas Kuning Tua, Berkas Merah Tua, Berkas Putih, dan pilihan-pilihan yang menentukan akhir cerita.',
     disclaimer: 'Cerita fiktif untuk edukasi. Nama, tempat, dan peristiwa tidak merujuk orang atau instansi nyata.',
     prologue: {
       label: 'Prolog · Senin, 05.40',
@@ -1398,6 +1398,14 @@ window.GAME_DATA = {
     { id: 'asset_pulih', name: 'Aset Pulih', icon: 'scale', desc: 'Seimbangkan aset dan pemulihan di Berkas Kuning Tua.' },
     { id: 'asset_negara', name: 'Aset Negara', icon: 'doc', desc: 'Akhiri Berkas Kuning Tua dengan aset kembali ke negara.' },
     { id: 'asset_hilang', name: 'Jejak yang Hilang', icon: 'clock', desc: 'Akhiri Berkas Kuning Tua dengan aset yang tidak terlacak.' },
+    { id: 'redtua_done', name: 'Berkas Merah Tua', icon: 'folder', desc: 'Selesaikan empat adegan Berkas Merah Tua.' },
+    { id: 'redtua_adil', name: 'Keadilan di Jalan', icon: 'scale', desc: 'Seimbangkan keadilan dan ketertiban di Berkas Merah Tua.' },
+    { id: 'redtua_cepat', name: 'Keadilan Kilat', icon: 'gavel', desc: 'Akhiri Berkas Merah Tua dengan jalan cepat.' },
+    { id: 'redtua_luka', name: 'Luka yang Ditinggalkan', icon: 'alert', desc: 'Akhiri Berkas Merah Tua dengan keadilan yang tertinggal.' },
+    { id: 'putih_done', name: 'Berkas Putih', icon: 'folder', desc: 'Selesaikan lima adegan Berkas Putih.' },
+    { id: 'putih_warisan', name: 'Warisan yang Hidup', icon: 'scale', desc: 'Seimbangkan institusi dan publik di Berkas Putih.' },
+    { id: 'putih_seremonial', name: 'Kebijakan di Atas Kertas', icon: 'doc', desc: 'Akhiri Berkas Putih dengan kebijakan tanpa perubahan.' },
+    { id: 'putih_rapuh', name: 'Institusi yang Rapuh', icon: 'alert', desc: 'Akhiri Berkas Putih dengan janji yang belum siap.' },
     { id: 'glossary_reader', name: 'Pembelajar', icon: 'book', desc: 'Buka Glosarium Adhyaksa.' }
   ],
 
@@ -1637,7 +1645,8 @@ window.GAME_DATA = {
       { h: '19. Berkas Hitam', p: 'Setelah Berkas Bayangan selesai, buka Berkas Hitam. Lima adegan, pilihan bukti dan kepercayaan, serta empat akhir menanti.' },
       { h: '20. Berkas Merah', p: 'Setelah Berkas Hitam selesai, buka Berkas Merah. Enam adegan peninjauan kembali dengan tiga jalur—hukum, kemanusiaan, institusi—dan lima akhir.' },
       { h: '21. Berkas Kuning', p: 'Setelah Berkas Merah selesai, buka Berkas Kuning. Tiga adegan awal, pilihan Litigasi/Negosiasi/Mediasi, dua adegan jalur, dan satu adegan akhir dengan empat ending.' },
-      { h: '22. Kode Warna Berkas', p: 'Putih untuk pimpinan; Kuning Tua untuk Pembinaan/Pemulihan Aset; Hijau Muda untuk Intelijen; Merah Tua untuk Pidum; Merah Muda untuk Pidsus; Kuning Muda untuk Datun; Biru Muda untuk Pengawasan.' }
+      { h: '22. Kode Warna Berkas', p: 'Putih untuk pimpinan; Kuning Tua untuk Pembinaan/Pemulihan Aset; Hijau Muda untuk Intelijen; Merah Tua untuk Pidum; Merah Muda untuk Pidsus; Kuning Muda untuk Datun; Biru Muda untuk Pengawasan.' },
+      { h: '23. Berkas Merah Tua dan Putih', p: 'Berkas Merah Tua menutup pidana umum; Berkas Putih adalah berkas kebijakan pimpinan setelah semua berkas bidang selesai.' }
     ],
     duties: [
       { h: 'Penuntutan', p: 'Melakukan penuntutan perkara pidana di pengadilan sebagai Jaksa Penuntut Umum.' },

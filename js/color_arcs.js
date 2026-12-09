@@ -169,6 +169,128 @@
         { id: 'hilang', title: 'Jejak yang Hilang', text: 'Sebagian aset tidak terlacak. Berkas Kuning Tua menjadi catatan tentang uang yang berpindah lebih cepat daripada hukum.' }
       ],
       disclaimer: 'Berkas Kuning Tua adalah cerita fiktif tentang pemulihan aset. Tidak merujuk orang atau instansi nyata.'
+    },
+    {
+      id: 'redtua', title: 'Berkas Merah Tua', color: 'Merah Tua', bidang: 'Pidana Umum',
+      kicker: 'Berkas Lanjutan VIII · Pidana Umum',
+      intro: 'Sebuah perkelahian di kios desa membuat seorang pemuda kritis. Pelakunya anak sekretaris desa, dan videonya sudah menyebar sebelum polisi sampai. Kali ini kamu menangani pidana umum: bukan korupsi, bukan intelijen, tetapi luka yang terjadi di jalan dan tekanan yang datang dari tetangga sendiri.',
+      locked: 'Berkas Merah Tua terbuka setelah Berkas Kuning Tua selesai.',
+      axes: ['keadilan', 'ketertiban'],
+      axisLabels: ['Keadilan', 'Ketertiban'],
+      scenes: [
+        {
+          id: 'laporan', label: 'Adegan 01', title: 'Laporan Malam', place: 'Kios Desa · Suka Maju', time: 'Hari 370 · 23.10',
+          text: 'Polisi menemukan korban dengan luka di kepala. Saksi melihat pelaku, tetapi tidak mau mencatat nama karena pelaku adalah anak sekretaris desa. Keluarga korban menuntut penahanan malam itu juga; keluarga pelaku menawarkan damai.',
+          question: 'Apa langkah pertamamu?',
+          options: [
+            { id: 'verifikasi', label: 'Verifikasi luka, saksi, dan rekaman sebelum menentukan status tersangka.', result: 'Bukti awal menguat. Keluarga pelaku menuduh proses terlalu cepat, keluarga korban menilai terlalu lambat.', keadilan: 2, ketertiban: 1 },
+            { id: 'lindungi', label: 'Lindungi saksi dan korban lebih dulu, lalu periksa pelaku.', result: 'Saksi merasa aman. Namun penahanan pelaku tertunda dan warga mulai gelisah.', keadilan: 1, ketertiban: 2 },
+            { id: 'mediasi', label: 'Tawarkan mediasi awal sambil proses hukum berjalan.', result: 'Ketegangan mereda. Namun kesepakatan damai bisa membuat korban kehilangan hak proses.', keadilan: 1, ketertiban: 1 }
+          ]
+        },
+        {
+          id: 'viral', label: 'Adegan 02', title: 'Video yang Viral', place: 'Ruang Kerja · Kejaksaan Negeri', time: 'Hari 372 · 10.15',
+          text: 'Video perkelahian dilihat puluhan ribu orang. Ada yang menyebut korban memprovokasi; ada yang menyebut pelaku menyerang lebih dulu. Video itu diedit, dan potongan awal tidak terlihat.',
+          question: 'Bagaimana kamu menangani video viral itu?',
+          options: [
+            { id: 'forensik', label: 'Uji forensik video dan cari rekaman asli.', result: 'Rekaman asli menunjukkan urutan peristiwa. Fakta menguat, tetapi publik harus menunggu.', keadilan: 2, ketertiban: 1 },
+            { id: 'seimbang', label: 'Buka ruang klarifikasi bagi kedua keluarga.', result: 'Kedua pihak merasa didengar. Namun sebagian warganet menilai negara tidak tegas.', keadilan: 1, ketertiban: 2 },
+            { id: 'publik', label: 'Umumkan temuan awal untuk meredam hoaks.', result: 'Hoaks mereda. Namun temuan awal belum lengkap dan bisa berubah.', keadilan: 1, ketertiban: 1 }
+          ]
+        },
+        {
+          id: 'keluarga', label: 'Adegan 03', title: 'Keluarga Korban', place: 'Rumah Sakit Daerah · Ruang Tunggu', time: 'Hari 375 · 16.45',
+          text: 'Korban mulai sadar, tetapi belum bisa bicara panjang. Keluarga korban menolak damai jika pelaku tidak ditahan. Keluarga pelaku menawarkan biaya pengobatan dan pendidikan anak korban. Di luar, warga menunggu keputusan.',
+          question: 'Apa yang kamu utamakan?',
+          options: [
+            { id: 'proses', label: 'Lanjutkan proses pidana dan tolak damai di luar pengadilan.', result: 'Keadilan formal berjalan. Keluarga pelaku menarik tawaran, dan ketegangan desa naik.', keadilan: 2, ketertiban: 1 },
+            { id: 'damai', label: 'Fasilitasi keadilan restoratif dengan pengawasan ketat.', result: 'Korban mendapat pemulihan dan pelaku mengakui perbuatan. Sebagian warga menilai hukum terlalu lunak.', keadilan: 1, ketertiban: 2 },
+            { id: 'tunda', label: 'Tunda keputusan sampai kondisi korban stabil.', result: 'Tidak ada keputusan tergesa-gesa. Namun kedua keluarga merasa tidak pasti.', keadilan: 1, ketertiban: 1 }
+          ]
+        },
+        {
+          id: 'merahtua', label: 'Adegan 04', title: 'Berkas Merah Tua', place: 'Ruang Sidang · Pengadilan Negeri', time: 'Hari 382 · 09.00',
+          text: 'Berkas Merah Tua sampai di meja penuntutan. Kamu bisa menuntut pidana penjara, mendorong keadilan restoratif dengan pemulihan, atau menyerahkan berkas ke pengadilan tanpa rekomendasi. Warga desa duduk di dua sisi ruang.',
+          question: 'Apa yang kamu bawa ke persidangan?',
+          options: [
+            { id: 'adil', label: 'Tuntutan pidana yang proporsional dan pemulihan korban.', result: 'Pelaku dihukum dan korban mendapat pemulihan. Kedua keluarga tidak sepenuhnya puas, tetapi proses berjalan.', keadilan: 2, ketertiban: 1 },
+            { id: 'cepat', label: 'Dorong restorative justice dengan pengawasan ketat.', result: 'Perkara selesai cepat. Korban menerima ganti rugi, tetapi sebagian warga menilai pelaku terlalu mudah lolos.', keadilan: 1, ketertiban: 2 },
+            { id: 'serah', label: 'Serahkan seluruhnya ke majelis tanpa rekomendasi.', result: 'Hakim memutus sendiri. Institusi terlihat netral, tetapi korban merasa tidak didampingi.', keadilan: 1, ketertiban: 1 }
+          ]
+        }
+      ],
+      endings: [
+        { id: 'adil', title: 'Keadilan di Jalan', text: 'Keadilan dan ketertiban berjalan bersama. Pelaku dihukum, korban dipulihkan, dan desa belajar bahwa kedekatan dengan kekuasaan bukan alasan untuk diam.' },
+        { id: 'cepat', title: 'Keadilan Kilat', text: 'Perkara selesai cepat dan desa kembali tenang. Namun sebagian luka korban tidak selesai hanya karena kesepakatan ditandatangani.' },
+        { id: 'luka', title: 'Luka yang Ditinggalkan', text: 'Ketertiban dipulihkan, tetapi keadilan tertinggal. Keluarga korban pulang dengan pertanyaan yang tidak pernah dijawab di ruang sidang.' }
+      ],
+      disclaimer: 'Berkas Merah Tua adalah cerita fiktif tentang pidana umum. Tidak merujuk orang atau instansi nyata.'
+    },
+    {
+      id: 'putih', title: 'Berkas Putih', color: 'Putih', bidang: 'Ruang Pimpinan',
+      kicker: 'Berkas Lanjutan IX · Kebijakan Pimpinan',
+      intro: 'Semua berkas sudah lewat. Sekarang kamu duduk di ruang pimpinan dengan satu pertanyaan: bagaimana membuat kejaksaan tidak hanya menang di pengadilan, tetapi juga dipercaya? Tiga map berisi reformasi digital, perlindungan saksi, dan pendidikan kader. Tidak ada satu anggaran untuk semuanya.',
+      locked: 'Berkas Putih terbuka setelah Berkas Merah Tua selesai.',
+      axes: ['institusi', 'publik'],
+      axisLabels: ['Institusi', 'Publik'],
+      scenes: [
+        {
+          id: 'rapat', label: 'Adegan 01', title: 'Rapat Pimpinan', place: 'Ruang Rapat Utama · Lantai Atas', time: 'Hari 390 · 08.00',
+          text: 'Rapat membahas digitalisasi berkas. Sebagian ingin sistem baru segera; sebagian khawatir data lama tidak siap. Di sudut meja, perwakilan pengawasan mengingatkan bahwa kecepatan tanpa pengamanan bisa menjadi bencana.',
+          question: 'Apa prioritas rapat hari ini?',
+          options: [
+            { id: 'digital', label: 'Digitalisasi menyeluruh dengan audit keamanan.', result: 'Sistem baru disiapkan. Prosesnya lambat, tetapi fondasinya lebih kuat.', institusi: 2, publik: 1 },
+            { id: 'saksi', label: 'Perlindungan saksi lebih dulu, digitalisasi bertahap.', result: 'Saksi mendapat jaminan. Publik melihat keberanian, tetapi sistem masih tertinggal.', institusi: 1, publik: 2 },
+            { id: 'tunda', label: 'Tunda keputusan sampai semua bidang siap.', result: 'Tidak ada perubahan besar. Rapat berakhir aman tanpa keputusan.', institusi: 1, publik: 1 }
+          ]
+        },
+        {
+          id: 'anggaran', label: 'Adegan 02', title: 'Anggaran', place: 'Ruang Anggaran · Lantai Tiga', time: 'Hari 394 · 13.30',
+          text: 'Anggaran hanya cukup untuk satu program besar. Tim teknologi meminta server dan pelatihan; tim perlindungan saksi meminta rumah aman dan pendamping. Keduanya punya data kebutuhan yang meyakinkan.',
+          question: 'Ke mana anggaran itu dialokasikan?',
+          options: [
+            { id: 'teknologi', label: 'Teknologi dan pelatihan digital.', result: 'Sistem diperkuat. Namun rumah aman yang sudah lama rusak belum diperbaiki.', institusi: 2, publik: 1 },
+            { id: 'perlindungan', label: 'Rumah aman dan pendamping saksi.', result: 'Saksi mendapat tempat yang layak. Digitalisasi harus menunggu tahun berikutnya.', institusi: 1, publik: 2 },
+            { id: 'bagi', label: 'Bagi anggaran secara proporsional.', result: 'Semua program berjalan kecil-kecilan. Tidak ada yang tertinggal, tetapi tidak ada yang selesai.', institusi: 1, publik: 1 }
+          ]
+        },
+        {
+          id: 'pers', label: 'Adegan 03', title: 'Kabar Pers', place: 'Ruang Konferensi Pers', time: 'Hari 398 · 10.00',
+          text: 'Pers menanyakan mengapa banyak perkara besar berjalan lambat. Tim komunikasi menyiapkan tiga jawaban: transparan dengan data, empatik kepada korban, atau singkat tanpa detail. Kamu yang akan berdiri di podium.',
+          question: 'Bagaimana kamu menjawab publik?',
+          options: [
+            { id: 'transparan', label: 'Buka data perkara dan capaian secara terbuka.', result: 'Publik mendapat angka. Sebagian media memuji, sebagian mempertanyakan detail.', institusi: 2, publik: 1 },
+            { id: 'hati', label: 'Fokus pada korban dan langkah pemulihan.', result: 'Publik merasa didengar. Namun data kinerja tidak menjadi jelas.', institusi: 1, publik: 2 },
+            { id: 'diam', label: 'Beri pernyataan singkat dan minta waktu.', result: 'Tidak ada kesalahan bicara. Namun ruang kosong itu diisi spekulasi.', institusi: 1, publik: 1 }
+          ]
+        },
+        {
+          id: 'kader', label: 'Adegan 04', title: 'Kader', place: 'Pusat Pendidikan · Kelas Malam', time: 'Hari 404 · 19.00',
+          text: 'Program pendidikan kader dibuka. Ada tiga usulan: kurikulum baru tentang integritas dan teknologi, program mentor untuk jaksa muda, atau upacara seremonial tanpa perubahan kurikulum. Anggaran dan waktu terbatas.',
+          question: 'Program mana yang kamu dukung?',
+          options: [
+            { id: 'kurikulum', label: 'Kurikulum integritas dan teknologi.', result: 'Kader mendapat bekal baru. Namun kurikulum butuh waktu untuk terasa di lapangan.', institusi: 2, publik: 1 },
+            { id: 'mentor', label: 'Mentor untuk jaksa muda di daerah.', result: 'Jaksa muda merasa didampingi. Program ini sulit diukur dalam angka.', institusi: 1, publik: 2 },
+            { id: 'seremonial', label: 'Upacara dan sertifikat tanpa perubahan besar.', result: 'Semua hadir dan foto bersama. Tidak ada yang berubah setelah acara selesai.', institusi: 1, publik: 1 }
+          ]
+        },
+        {
+          id: 'putih', label: 'Adegan 05', title: 'Berkas Putih', place: 'Ruang Pimpinan · Meja Tanda Tangan', time: 'Hari 410 · 09.00',
+          text: 'Berkas Putih tinggal satu tanda tangan. Di dalamnya ada reformasi, anggaran, dan janji publik. Kamu bisa menandatangani warisan yang hidup, kebijakan yang rapi di atas kertas, atau menyerahkan berkas ke pimpinan berikutnya.',
+          question: 'Apa yang kamu tanda tangani?',
+          options: [
+            { id: 'warisan', label: 'Reformasi bertahap dengan evaluasi publik.', result: 'Perubahan berjalan dan dapat diukur. Tidak semua cepat, tetapi arahnya jelas.', institusi: 2, publik: 1 },
+            { id: 'publik', label: 'Janji publik besar dengan perlindungan saksi.', result: 'Publik bersemangat. Namun janji besar menuntut anggaran yang belum tentu ada.', institusi: 1, publik: 2 },
+            { id: 'serah', label: 'Serahkan ke pimpinan berikutnya tanpa komitmen.', result: 'Berkas berpindah tangan. Tidak ada risiko politik, tetapi juga tidak ada warisan.', institusi: 1, publik: 1 }
+          ]
+        }
+      ],
+      endings: [
+        { id: 'warisan', title: 'Warisan yang Hidup', text: 'Institusi dan publik berjalan bersama. Reformasi tidak bergantung pada satu orang, dan janji publik memiliki anggaran serta evaluasi.' },
+        { id: 'seremonial', title: 'Kebijakan di Atas Kertas', text: 'Berkas Putih ditandatangani dengan rapi. Foto dan siaran pers tersimpan, tetapi perubahan berhenti di ruang rapat.' },
+        { id: 'rapuh', title: 'Institusi yang Rapuh', text: 'Publik percaya pada janji, tetapi institusi belum siap menepatinya. Kepercayaan tumbuh lebih cepat daripada kemampuan menjaga.' }
+      ],
+      disclaimer: 'Berkas Putih adalah cerita fiktif tentang kebijakan pimpinan. Tidak merujuk orang atau instansi nyata.'
     }
   ];
 

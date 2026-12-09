@@ -201,7 +201,7 @@
       black: { choices: {} },
       red: { choices: {} },
       yellow: { choices: {}, route: '' },
-      colorArcs: { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} } }
+      colorArcs: { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} }, redtua: { choices: {} }, putih: { choices: {} } }
     };
     try {
       var raw = localStorage.getItem(STORE_KEY);
@@ -395,6 +395,14 @@
       case 'asset_pulih': return !!arcEnding('asset') && arcEnding('asset').id === 'pulih';
       case 'asset_negara': return !!arcEnding('asset') && arcEnding('asset').id === 'negara';
       case 'asset_hilang': return !!arcEnding('asset') && arcEnding('asset').id === 'hilang';
+      case 'redtua_done': return arcDone('redtua') === 4;
+      case 'redtua_adil': return !!arcEnding('redtua') && arcEnding('redtua').id === 'adil';
+      case 'redtua_cepat': return !!arcEnding('redtua') && arcEnding('redtua').id === 'cepat';
+      case 'redtua_luka': return !!arcEnding('redtua') && arcEnding('redtua').id === 'luka';
+      case 'putih_done': return arcDone('putih') === 5;
+      case 'putih_warisan': return !!arcEnding('putih') && arcEnding('putih').id === 'warisan';
+      case 'putih_seremonial': return !!arcEnding('putih') && arcEnding('putih').id === 'seremonial';
+      case 'putih_rapuh': return !!arcEnding('putih') && arcEnding('putih').id === 'rapuh';
       case 'glossary_reader': return !!state.stats.glossaryOpened;
       default: return false;
     }
@@ -4238,7 +4246,7 @@
       state.black = { choices: {} };
       state.red = { choices: {} };
       state.yellow = { choices: {}, route: '' };
-      state.colorArcs = { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} } };
+      state.colorArcs = { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} }, redtua: { choices: {} }, putih: { choices: {} } };
       state.special = [null, null, null];
       state.special2 = [null, null, null];
       state.special2Unlocked = false;
@@ -4291,7 +4299,7 @@
       state.black = { choices: {} };
       state.red = { choices: {} };
       state.yellow = { choices: {}, route: '' };
-      state.colorArcs = { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} } };
+      state.colorArcs = { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} }, redtua: { choices: {} }, putih: { choices: {} } };
       save();
       closeModal();
       renderMap();
