@@ -23,7 +23,7 @@ window.GAME_DATA = {
   story: {
     title: 'Jejak Keadilan',
     subtitle: 'Berkas Nusa Karya',
-    tagline: 'Satu laporan dari desa, delapan posisi playable, sembilan jenjang fungsional, tiga jalur investigasi, tiga strategi akhir, Berkas Bayangan, dan pilihan-pilihan yang menentukan akhir cerita.',
+    tagline: 'Satu laporan dari desa, delapan posisi playable, sembilan jenjang fungsional, tiga jalur investigasi, tiga strategi akhir, Berkas Bayangan, Berkas Hitam, dan pilihan-pilihan yang menentukan akhir cerita.',
     disclaimer: 'Cerita fiktif untuk edukasi. Nama, tempat, dan peristiwa tidak merujuk orang atau instansi nyata.',
     prologue: {
       label: 'Prolog · Senin, 05.40',
@@ -239,6 +239,77 @@ window.GAME_DATA = {
         { id: 'taat', title: 'Rantai yang Rapi', text: 'Kamu memilih menyerahkan berkas melalui jalur resmi. Prosesnya lebih lambat, tetapi setiap dokumen memiliki tanda tangan, setiap langkah memiliki pengawas, dan tidak ada kebenaran yang bergantung pada satu orang saja.' }
       ],
       disclaimer: 'Berkas Bayangan adalah epilog fiktif untuk pendidikan. Nama, tempat, dan peristiwa tidak merujuk orang atau instansi nyata.'
+    },
+    black: {
+      title: 'Berkas Hitam',
+      subtitle: 'Lima ruangan, satu jaringan yang tidak pernah benar-benar pergi.',
+      kicker: 'Berkas Lanjutan II · Jaringan Terakhir',
+      intro: 'Berkas Bayangan sudah ditutup, tetapi sebuah kotak besi ditemukan di balik dinding gudang arsip. Di dalamnya ada buku hitam berisi nama penerima, nomor rekening, dan satu halaman yang disobek. Halaman itu tidak berisi uang; ia berisi nama orang-orang yang selama ini menjaga agar berkas tidak pernah sampai ke pengadilan.',
+      introByEnding: {
+        terang: 'Berkas Bayangan sudah dibuka ke publik. Tekanan itu membuat seseorang panik dan meninggalkan kotak besi di gudang arsip. Di dalamnya ada buku hitam berisi nama penerima, nomor rekening, dan satu halaman yang disobek.',
+        hati: 'Berkas Bayangan ditutup dengan nama-nama saksi tetap terlindung. Seorang informan mengirim pesan singkat: “Kotaknya masih di gudang.” Di dalamnya ada buku hitam yang tidak pernah masuk daftar barang bukti.',
+        taat: 'Berkas Bayangan sudah diserahkan ke pengawas. Salinan buku hitam ditemukan di ruang arsip pengawasan, bersama catatan bahwa halaman terakhirnya “hilang saat pemindahan.”'
+      },
+      locked: 'Berkas Hitam terbuka setelah lima adegan Berkas Bayangan selesai.',
+      scenes: [
+        {
+          id: 'kotak', label: 'Adegan 01', title: 'Kotak di Balik Dinding', place: 'Gudang Arsip · Kejaksaan Agung', time: 'Hari 190 · 06.20',
+          text: 'Kotak besi itu terkunci, tetapi kuncinya tergantung di dalam lemari arsip yang seharusnya sudah dikosongkan. Di dalamnya ada buku hitam, peta rekening, dan sebuah flash drive bertuliskan “Nama Terlindung”. Kamu hanya punya waktu sebelum gedung mulai ramai.',
+          question: 'Apa yang kamu lakukan dengan kotak itu?',
+          options: [
+            { id: 'tim', label: 'Buka bersama tim dan catat semuanya sebagai barang bukti.', result: 'Tim melihat isi kotak bersama-sama. Tidak ada satu nama pun yang bisa dihapus tanpa jejak.', bukti: 2, trust: 1 },
+            { id: 'pengawas', label: 'Segel kotak dan serahkan ke pengawas internal.', result: 'Kotak berpindah ke ruang pengawasan. Jalurnya resmi, tetapi waktu berjalan lebih lambat.', bukti: 1, trust: 2 },
+            { id: 'foto', label: 'Foto semua dokumen dulu, baru laporkan.', result: 'Kamu menyimpan salinan di dua tempat. Bukti aman, tetapi tim merasa tidak dilibatkan.', bukti: 2, trust: 0 }
+          ]
+        },
+        {
+          id: 'nama', label: 'Adegan 02', title: 'Nama yang Tidak Boleh Disebut', place: 'Ruang Kerja · Lantai Lima', time: 'Hari 191 · 11.05',
+          text: 'Di halaman terakhir buku hitam, ada nama seorang pejabat pengawasan yang selama ini menandatangani surat penutupan penyelidikan. Ia bukan Baskara, bukan Baron, dan tidak pernah muncul di berita. Sekretarisnya menelepon: ia ingin bertemu empat mata sebelum berkas ini naik.',
+          question: 'Bagaimana kamu menghadapi nama itu?',
+          options: [
+            { id: 'audit', label: 'Minta audit independen dan jangan bertemu sendirian.', result: 'Audit dibuka. Pejabat itu kehilangan ruang gerak, tetapi jaringan mulai menutup celah lain.', bukti: 2, trust: 1 },
+            { id: 'temui', label: 'Temui langsung dengan perekam dan saksi.', result: 'Pertemuan berlangsung tegang. Kamu mendapatkan pengakuan, tetapi risikonya menjadi pribadi.', bukti: 1, trust: 2 },
+            { id: 'publik', label: 'Buka nama itu ke publik melalui konferensi pers.', result: 'Publik menekan, tetapi proses etik menjadi sorotan dan sebagian saksi takut berbicara.', bukti: 2, trust: 0 }
+          ]
+        },
+        {
+          id: 'saksi', label: 'Adegan 03', title: 'Saksi yang Menyanyi Dua Kali', place: 'Ruang Saksi · Lantai Tiga', time: 'Hari 193 · 15.30',
+          text: 'Harun datang lagi, kali ini dengan pengacara. Ia mengatakan rekaman lama itu “tidak lengkap” dan ingin mencabut keterangan tentang transfer ke yayasan. Di mejamu ada rekaman asli, surat ancaman, dan seorang Rina yang menunggu di luar.',
+          question: 'Langkah mana yang kamu ambil?',
+          options: [
+            { id: 'lindung', label: 'Tempatkan Harun di rumah aman dan rekam ulang keterangannya.', result: 'Harun tenang dan mengakui tekanan. Keterangannya menguat, tetapi prosesnya lebih lama.', bukti: 1, trust: 2 },
+            { id: 'rekaman', label: 'Gunakan rekaman asli dan minta ahli forensik digital menguji.', result: 'Rekaman asli terbukti utuh. Harun terpojok, tetapi keluarganya merasa tidak dilindungi.', bukti: 2, trust: 0 },
+            { id: 'tunda', label: 'Tunda pemeriksaan dan beri Harun waktu bersama keluarganya.', result: 'Harun kembali beberapa hari kemudian dengan cerita yang lebih utuh, meski waktu terus menipis.', bukti: 0, trust: 2 }
+          ]
+        },
+        {
+          id: 'abadi', label: 'Adegan 04', title: 'Rekening Abadi', place: 'Ruang Data · Bank Daerah', time: 'Hari 195 · 21.40',
+          text: 'Ratna menemukan rekening yayasan yang tidak pernah tidur: setiap kali disita, dana baru masuk dari proyek lain. Pemilik rekening adalah koperasi yang anggotanya memakai nama warga Desa Suka Maju. Ada tiga cara menutupnya, dan tidak ada yang tanpa biaya.',
+          question: 'Apa yang kamu pilih?',
+          options: [
+            { id: 'bekukan', label: 'Bekukan rekening dan ajukan mutual legal assistance.', result: 'Dana berhenti mengalir. Jalur internasional terbuka, tetapi butuh kesabaran panjang.', bukti: 2, trust: 1 },
+            { id: 'bocor', label: 'Bocorkan pola rekening ke publik dan minta pengawasan.', result: 'Publik memahami polanya. Bank menutup rekening, tetapi sumber data menjadi rentan.', bukti: 2, trust: 0 },
+            { id: 'koperasi', label: 'Temui koperasi dan tawarkan pengembalian dana secara terukur.', result: 'Sebagian dana kembali. Warga merasa didengar, tetapi tidak semua nama bisa dijangkau.', bukti: 0, trust: 2 }
+          ]
+        },
+        {
+          id: 'palu', label: 'Adegan 05', title: 'Palu Terakhir', place: 'Ruang Sidang Tertutup · Kejaksaan Agung', time: 'Hari 198 · 08.00',
+          text: 'Sidang tertutup dimulai. Di kursi saksi duduk seorang pejabat pengawasan; di kursi penonton, Rina dan warga Suka Maju. Hakim meminta kamu memilih cara menutup Berkas Hitam: membuka seluruh catatan, melindungi nama-nama yang bekerja sama, atau menyerahkan semuanya ke mekanisme internal.',
+          question: 'Bagaimana kamu menutup Berkas Hitam?',
+          options: [
+            { id: 'buka', label: 'Buka seluruh catatan dan biarkan publik menilai.', result: 'Kebenaran menjadi milik publik. Tidak semua saksi merasa aman, tetapi tidak ada nama yang bisa disembunyikan lagi.', bukti: 2, trust: 1 },
+            { id: 'lindung', label: 'Tutup sidang untuk melindungi saksi dan keluarganya.', result: 'Nama-nama tetap terlindung. Putusan diumumkan tanpa detail, dan warga percaya prosesnya berjalan.', bukti: 1, trust: 2 },
+            { id: 'serah', label: 'Serahkan seluruh berkas ke pengawas dan minta reformasi internal.', result: 'Berkas berpindah ke tangan institusi. Kamu kehilangan kendali, tetapi membangun pengawasan yang lebih panjang.', bukti: 2, trust: 1 }
+          ]
+        }
+      ],
+      endings: [
+        { id: 'utuh', title: 'Berkas yang Utuh', text: 'Bukti dan kepercayaan berjalan bersama. Berkas Hitam tidak hanya menutup satu jaringan; ia membuka cara baru bagi warga untuk mengawal proses hukum.' },
+        { id: 'suara', title: 'Kebenaran Tanpa Suara', text: 'Kamu berhasil membongkar jaringan, tetapi sebagian saksi memilih diam. Kemenangan ini tercatat di berkas, bukan di hati orang-orang yang harus membayarnya.' },
+        { id: 'lindung', title: 'Perlindungan Tanpa Nama', text: 'Nama-nama saksi selamat, tetapi beberapa pelaku besar lolos dari sorotan. Keadilan berjalan pelan, dan kamu belajar bahwa melindungi orang juga berarti menerima bahwa tidak semua kebenaran bisa diumumkan.' },
+        { id: 'sisa', title: 'Jaringan yang Tersisa', text: 'Berkas Hitam ditutup, tetapi beberapa halaman tetap kosong. Jaringan itu tidak hilang; ia hanya berpindah ke tempat yang belum kamu jangkau.' }
+      ],
+      disclaimer: 'Berkas Hitam adalah epilog fiktif untuk pendidikan. Nama, tempat, dan peristiwa tidak merujuk orang atau instansi nyata.'
     },
     routeEnd: {
       dana: 'Jalur aliran dana yang kamu pilih membuat pemulihan aset menjadi lebih terukur: setiap rekening yang dibuka menutup satu celah bagi jaringan.',
@@ -1077,6 +1148,10 @@ window.GAME_DATA = {
     { id: 'shadow_terang', name: 'Berkas Menyala', icon: 'eye', desc: 'Akhiri Berkas Bayangan dengan keterbukaan.' },
     { id: 'shadow_hati', name: 'Jejak Terlindung', icon: 'shield', desc: 'Akhiri Berkas Bayangan dengan perlindungan.' },
     { id: 'shadow_taat', name: 'Rantai Rapi', icon: 'scale', desc: 'Akhiri Berkas Bayangan melalui jalur resmi.' },
+    { id: 'black_done', name: 'Berkas Hitam', icon: 'folder', desc: 'Selesaikan lima adegan Berkas Hitam.' },
+    { id: 'black_utuh', name: 'Berkas Utuh', icon: 'scale', desc: 'Akhiri Berkas Hitam dengan bukti dan kepercayaan.' },
+    { id: 'black_suara', name: 'Kebenaran Tanpa Suara', icon: 'eye', desc: 'Akhiri Berkas Hitam dengan bukti kuat tetapi saksi diam.' },
+    { id: 'black_lindung', name: 'Perlindungan Tanpa Nama', icon: 'shield', desc: 'Akhiri Berkas Hitam dengan melindungi saksi.' },
     { id: 'glossary_reader', name: 'Pembelajar', icon: 'book', desc: 'Buka Glosarium Adhyaksa.' }
   ],
 
@@ -1312,7 +1387,8 @@ window.GAME_DATA = {
       { h: '15. Cabang Investigasi', p: 'Setelah Bab 04, pilih Aliran Dana, Perlindungan Saksi, atau Jejak Politik. Pilihan ini mengubah teks Bab 05–08, menambah lencana jalur, dan memberi paragraf epilog khusus.' },
       { h: '16. Strategi Akhir', p: 'Setelah Bab 06, pilih sikap Terbuka, Terukur, atau Terlindung. Strategi ini mengubah Bab 07–08, menambah lencana strategi, dan melengkapi epilog bersama jalur investigasimu.' },
       { h: '17. Berkas Bayangan', p: 'Setelah Bab 08, buka Berkas Bayangan di Berkas Cerita. Empat adegan, tiga pilihan sikap, dan tiga akhir tambahan menanti.' },
-      { h: '18. Jenjang & Eselon', p: 'Buka Materi untuk melihat sembilan jenjang fungsional jaksa, jabatan struktural, dan eselon I–V. Delapan tahap permainan adalah versi terkompresi dari lintasan itu.' }
+      { h: '18. Jenjang & Eselon', p: 'Buka Materi untuk melihat sembilan jenjang fungsional jaksa, jabatan struktural, dan eselon I–V. Delapan tahap permainan adalah versi terkompresi dari lintasan itu.' },
+      { h: '19. Berkas Hitam', p: 'Setelah Berkas Bayangan selesai, buka Berkas Hitam. Lima adegan, pilihan bukti dan kepercayaan, serta empat akhir menanti.' }
     ],
     duties: [
       { h: 'Penuntutan', p: 'Melakukan penuntutan perkara pidana di pengadilan sebagai Jaksa Penuntut Umum.' },
