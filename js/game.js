@@ -135,7 +135,8 @@
       integrity: 60,
       dilemmas: {},
       prestige: 0,
-      route: ''
+      route: '',
+      strategy: ''
     };
     try {
       var raw = localStorage.getItem(STORE_KEY);
@@ -174,6 +175,7 @@
         var dilemmas = normalizeDilemmas(s.dilemmas);
         var prestige = typeof s.prestige === 'number' && isFinite(s.prestige) && s.prestige >= 0 ? Math.floor(s.prestige) : 0;
         var route = typeof s.route === 'string' && D.story.routes.some(function (r) { return r.id === s.route; }) ? s.route : '';
+        var strategy = typeof s.strategy === 'string' && D.story.strategies.some(function (r) { return r.id === s.strategy; }) ? s.strategy : '';
         return {
           scores: scores,
           sound: s.sound !== false,
@@ -199,7 +201,8 @@
           integrity: integrity,
           dilemmas: dilemmas,
           prestige: prestige,
-          route: route
+          route: route,
+          strategy: strategy
         };
       }
     } catch (e) { /* penyimpanan tidak tersedia */ }
@@ -283,6 +286,9 @@
       case 'route_dana': return state.route === 'dana';
       case 'route_saksi': return state.route === 'saksi';
       case 'route_politik': return state.route === 'politik';
+      case 'strategy_terbuka': return state.strategy === 'terbuka';
+      case 'strategy_terukur': return state.strategy === 'terukur';
+      case 'strategy_terlindung': return state.strategy === 'terlindung';
       case 'glossary_reader': return !!state.stats.glossaryOpened;
       default: return false;
     }
@@ -509,13 +515,16 @@
     if (!isFinite(n) || !D.story || !D.story.chapters[n - 1]) return '';
     var ch = D.story.chapters[n - 1];
     var echo = storyReactionFor(n - 1);
-    var routeEcho = storyRouteFor(n - 1);
-    var route = routeInfo(state.route);
+    var routeEcho = branchTextFor('route', n - 1);
+    var strategyEcho = branchTextFor('strategy', n - 1);
+    var route = branchInfo('route', state.route);
+    var strategy = branchInfo('strategy', state.strategy);
     return '<div class="stage-story">' +
       '<div class="stage-story-head"><span class="story-chapter-label">Bab ' + pad2(n) + ' · ' + ch.tier + ' · ' + ch.place + '</span><span class="story-time">' + ch.time + '</span></div>' +
       '<p class="stage-story-text"><strong>' + ch.title + '</strong> — ' + ch.brief + '</p>' +
       (echo ? '<p class="stage-story-echo"><span>Gema keputusan</span>' + echo + '</p>' : '') +
       (routeEcho && route ? '<p class="stage-story-route"><span>Jalur ' + route.title + '</span>' + routeEcho + '</p>' : '') +
+      (strategyEcho && strategy ? '<p class="stage-story-route"><span>Strategi ' + strategy.title + '</span>' + strategyEcho + '</p>' : '') +
       '<p class="stage-story-clue"><span>Petunjuk</span>' + ch.clue + '</p>' +
     '</div>';
   }
@@ -541,13 +550,14 @@
     var done = storyDoneCount();
     var complete = done >= D.story.chapters.length;
     var ch = complete ? storyEnding() : D.story.chapters[done];
-    var route = routeInfo(state.route);
+    var route = branchInfo('route', state.route);
+    var strategy = branchInfo('strategy', state.strategy);
     var label = complete ? 'Epilog' : 'Bab ' + pad2(done + 1) + '/08';
     var text = complete ? ch.short : ch.brief;
     return '<div class="story-strip">' +
       '<div class="story-strip-seal">' + icon('book') + '</div>' +
       '<div class="story-strip-copy">' +
-        '<p class="eyebrow">Jejak Keadilan · ' + label + (route ? ' · Jalur ' + route.title : '') + '</p>' +
+        '<p class="eyebrow">Jejak Keadilan · ' + label + (route ? ' · Jalur ' + route.title : '') + (strategy ? ' · Strategi ' + strategy.title : '') + '</p>' +
         '<h2>' + ch.title + (complete ? '' : '<span class="story-tier-chip">' + ch.tier + '</span>') + '</h2>' +
         '<p>' + storyExcerpt(text, 190) + '</p>' +
       '</div>' +
@@ -569,9 +579,19 @@
         '<span class="story-status">' + labels[status] + '</span>' +
       '</div>' +
       body +
-      routeInlineHtml(ch, index, status) +
+      branchInlineHtml('route', ch, index, status) +
+      branchInlineHtml('strategy', ch, index, status) +
       dilemmaInlineHtml(ch, index, status) +
     '</article>';
+  }
+
+  function endingLabel(ending) {
+    var bits = [ending.title];
+    var route = branchInfo('route', state.route);
+    var strategy = branchInfo('strategy', state.strategy);
+    if (route) bits.push('Jalur ' + route.title);
+    if (strategy) bits.push('Strategi ' + strategy.title);
+    return bits.join(' · ');
   }
 
   function storyHtml() {
@@ -592,7 +612,7 @@
       return '<article class="story-after-card"><span>' + a.label + '</span><strong>' + a.title + '</strong><p>' + a.text + '</p></article>';
     }).join('');
     var epilogue = complete
-      ? '<div class="story-epilogue"><p class="story-beat-label">Epilog · ' + ending.title + '</p><p>' + ending.text + (routeEndText() ? ' ' + routeEndText() : '') + '</p></div>'
+      ? '<div class="story-epilogue"><p class="story-beat-label">Epilog · ' + endingLabel(ending) + '</p><p>' + ending.text + (branchEndText('route') ? ' ' + branchEndText('route') : '') + (branchEndText('strategy') ? ' ' + branchEndText('strategy') : '') + '</p></div>'
       : '<p class="story-epilogue-locked">Epilog terbuka setelah Bab 08 selesai. Pilihan pada setiap dilema akan menentukan akhir perjalanan.</p>';
 
     return '<div class="story-modal">' +
@@ -605,8 +625,8 @@
       '<div class="story-integrity">' +
         '<div class="story-integrity-head"><span>Jejak Integritas</span><strong>' + state.integrity + '/100</strong></div>' +
         '<div class="story-meter"><span style="width:' + state.integrity + '%"></span></div>' +
-        '<p>' + (state.prestige ? 'Prestise ' + state.prestige + ' · ' : '') + dilemmaDoneCount() + '/' + D.story.dilemmas.length + ' dilema diputuskan · akhir saat ini: <strong>' + ending.title + '</strong></p>' +
-        '<p class="story-route-status">Jalur investigasi: <strong>' + (routeInfo(state.route) ? routeInfo(state.route).title : 'Belum dipilih') + '</strong></p>' +
+        '<p>' + (state.prestige ? 'Prestise ' + state.prestige + ' · ' : '') + dilemmaDoneCount() + '/' + D.story.dilemmas.length + ' dilema diputuskan · akhir saat ini: <strong>' + endingLabel(ending) + '</strong></p>' +
+        '<p class="story-route-status">Cabang: <strong>' + (branchInfo('route', state.route) ? branchInfo('route', state.route).title : 'Belum dipilih') + '</strong> · Strategi: <strong>' + (branchInfo('strategy', state.strategy) ? branchInfo('strategy', state.strategy).title : 'Belum dipilih') + '</strong></p>' +
       '</div>' +
       '<div class="story-prologue">' +
         '<p class="story-chapter-meta">' + D.story.prologue.label + '</p>' +
@@ -637,10 +657,11 @@
         openDilemma(+btn.dataset.dilemma);
       };
     });
-    $$('[data-route-choice]').forEach(function (btn) {
+    $$('[data-branch-choice]').forEach(function (btn) {
+      var kind = btn.dataset.branchChoice.split(':')[0];
       btn.onclick = function () {
         Sound.click();
-        openRoute();
+        openBranch(kind);
       };
     });
   }
@@ -677,12 +698,52 @@
     return (n > 0 ? '+' : '') + n + ' integritas';
   }
 
-  function routeInfo(id) {
-    return (D.story.routes || []).filter(function (r) { return r.id === id; })[0] || null;
+  function branchMeta(kind) {
+    if (kind === 'strategy') {
+      return {
+        key: 'strategy', label: 'Strategi Akhir', kicker: 'Strategi Akhir · Bab 06', chapter: 6,
+        options: D.story.strategies || [], end: D.story.strategyEnd || {},
+        modalTitle: 'Pilih Strategi Akhir', subtitle: 'Tiga sikap · satu putusan',
+        prompt: 'Berkas sudah cukup kuat, tetapi cara membawanya ke ruang sidang akan menentukan harga yang dibayar publik dan saksi.',
+        cardKicker: 'Strategi Akhir · Bab 07', cardTitle: 'Tiga sikap, satu putusan',
+        cardText: 'Setelah audit, pilih cara menutup berkas: buka ke publik, pulihkan aset secara terukur, atau lindungi saksi sampai putusan. Pilihan ini mengubah Bab 07–08 dan epilog.',
+        chooseLabel: 'Pilih Strategi', inlineTitle: 'Tiga sikap, satu putusan.',
+        inlineDesc: 'Cara kamu membawa perkara ke ruang sidang akan menentukan siapa yang terlindungi dan apa yang dianggap berhasil.',
+        resultNote: 'Bab 07–08 akan mengikuti strategi ini. Epilogmu juga akan menyebutnya.'
+      };
+    }
+    return {
+      key: 'route', label: 'Cabang Investigasi', kicker: 'Cabang Investigasi · Bab 04', chapter: 4,
+      options: D.story.routes || [], end: D.story.routeEnd || {},
+      modalTitle: 'Pilih Jalur Investigasi', subtitle: 'Tiga arah · satu berkas',
+      prompt: 'Tidak semua petunjuk bisa dikejar sekaligus. Pilih satu jalur; jalur lain akan tetap ada, tetapi tidak semua pintunya terbuka untukmu.',
+      cardKicker: 'Cabang Investigasi · Bab 05', cardTitle: 'Tiga jalur, satu kebenaran',
+      cardText: 'Aset Baron menghilang. Pilih arah yang paling kamu percaya: ikuti uang, lindungi saksi, atau bongkar jalur politik. Pilihan ini mengubah Bab 05–08 dan epilog.',
+      chooseLabel: 'Pilih Jalur', inlineTitle: 'Satu berkas, tiga arah.',
+      inlineDesc: 'Setelah aset Baron menghilang, kamu harus memilih jalur yang paling kamu percaya. Pilihan ini mengubah cara Bab 05–08 dibaca dan menambah jejak pada epilog.',
+      resultNote: 'Bab 05–08 akan mengikuti jalur ini. Epilogmu juga akan menyebutnya.'
+    };
   }
 
-  function routeAvailable() {
-    return storyDoneCount() >= 4;
+  function branchInfo(kind, id) {
+    return branchMeta(kind).options.filter(function (r) { return r.id === id; })[0] || null;
+  }
+
+  function branchAvailable(kind) {
+    return storyDoneCount() >= branchMeta(kind).chapter;
+  }
+
+  function branchTextFor(kind, index) {
+    var meta = branchMeta(kind);
+    var ch = D.story.chapters[index];
+    var id = state[kind];
+    return ch && index >= meta.chapter && id && ch[kind] && ch[kind][id] ? ch[kind][id] : '';
+  }
+
+  function branchEndText(kind) {
+    var meta = branchMeta(kind);
+    var id = state[kind];
+    return id && meta.end[id] ? meta.end[id] : '';
   }
 
   function storyReactionFor(index) {
@@ -692,57 +753,53 @@
     return ch && ch.reactions && answer && ch.reactions[answer] ? ch.reactions[answer] : '';
   }
 
-  function storyRouteFor(index) {
-    var ch = D.story.chapters[index];
-    return ch && index >= 4 && state.route && ch.route && ch.route[state.route] ? ch.route[state.route] : '';
-  }
-
   function storyText(ch, index) {
-    return ch.text + (storyReactionFor(index) ? ' ' + storyReactionFor(index) : '') + (storyRouteFor(index) ? ' ' + storyRouteFor(index) : '');
+    return ch.text +
+      (storyReactionFor(index) ? ' ' + storyReactionFor(index) : '') +
+      (branchTextFor('route', index) ? ' ' + branchTextFor('route', index) : '') +
+      (branchTextFor('strategy', index) ? ' ' + branchTextFor('strategy', index) : '');
   }
 
-  function routeEndText() {
-    return state.route && D.story.routeEnd && D.story.routeEnd[state.route] ? D.story.routeEnd[state.route] : '';
-  }
-
-  function routeInlineHtml(ch, index, status) {
-    if (index !== 3) return '';
-    var chosen = routeInfo(state.route);
+  function branchInlineHtml(kind, ch, index, status) {
+    var meta = branchMeta(kind);
+    if (index !== meta.chapter - 1) return '';
+    var chosen = branchInfo(kind, state[kind]);
     if (chosen) {
       return '<div class="story-route is-done">' +
-        '<p class="story-route-label">Cabang Investigasi · Bab 04</p>' +
-        '<p class="story-route-title">Jalur yang kamu pilih: <strong>' + chosen.title + '</strong></p>' +
+        '<p class="story-route-label">' + meta.kicker + '</p>' +
+        '<p class="story-route-title">' + (kind === 'route' ? 'Jalur' : 'Strategi') + ' yang kamu pilih: <strong>' + chosen.title + '</strong></p>' +
         '<p class="story-route-desc">' + chosen.desc + '</p>' +
       '</div>';
     }
-    if (!routeAvailable() || status === 'locked') return '';
+    if (!branchAvailable(kind) || status === 'locked') return '';
     return '<div class="story-route">' +
-      '<p class="story-route-label">Cabang Investigasi · Bab 04</p>' +
-      '<p class="story-route-title">Satu berkas, tiga arah.</p>' +
-      '<p class="story-route-desc">Setelah aset Baron menghilang, kamu harus memilih jalur yang paling kamu percaya. Pilihan ini mengubah cara bab 05–08 dibaca dan menambah jejak pada epilog.</p>' +
-      '<button class="btn btn-ghost btn-small" data-route-choice="open" type="button">Pilih Jalur Investigasi</button>' +
+      '<p class="story-route-label">' + meta.kicker + '</p>' +
+      '<p class="story-route-title">' + meta.inlineTitle + '</p>' +
+      '<p class="story-route-desc">' + meta.inlineDesc + '</p>' +
+      '<button class="btn btn-ghost btn-small" data-branch-choice="' + kind + ':open" type="button">' + meta.chooseLabel + '</button>' +
     '</div>';
   }
 
-  function routeCardHtml() {
-    if (state.route || !routeAvailable()) return '';
+  function branchCardHtml(kind) {
+    var meta = branchMeta(kind);
+    if (state[kind] || !branchAvailable(kind)) return '';
     return '<div class="route-card">' +
-      '<div class="route-seal">' + icon('search') + '</div>' +
+      '<div class="route-seal">' + icon(kind === 'route' ? 'search' : 'scale') + '</div>' +
       '<div class="route-copy">' +
-        '<p class="eyebrow">Cabang Investigasi · Bab 05</p>' +
-        '<h2>Tiga jalur, satu kebenaran</h2>' +
-        '<p>Aset Baron menghilang. Pilih arah yang paling kamu percaya: ikuti uang, lindungi saksi, atau bongkar jalur politik. Pilihan ini mengubah bab 05–08 dan epilog.</p>' +
+        '<p class="eyebrow">' + meta.cardKicker + '</p>' +
+        '<h2>' + meta.cardTitle + '</h2>' +
+        '<p>' + meta.cardText + '</p>' +
       '</div>' +
       '<div class="route-side">' +
         '<span class="integrity-pill">Pilih satu</span>' +
-        '<button class="btn btn-gold btn-small" id="map-route" type="button">Pilih Jalur</button>' +
+        '<button class="btn btn-gold btn-small" id="map-' + kind + '" type="button">' + meta.chooseLabel + '</button>' +
       '</div>' +
     '</div>';
   }
 
-  function routeOptionsHtml() {
-    return D.story.routes.map(function (r) {
-      return '<button class="route-option" data-route-choice="' + r.id + '" type="button">' +
+  function branchOptionsHtml(kind) {
+    return branchMeta(kind).options.map(function (r) {
+      return '<button class="route-option" data-branch-choice="' + kind + ':' + r.id + '" type="button">' +
         '<strong>' + r.title + '</strong>' +
         '<span>' + r.short + '</span>' +
         '<em>' + r.desc + '</em>' +
@@ -750,78 +807,82 @@
     }).join('');
   }
 
-  function routeHtml() {
+  function branchHtml(kind) {
+    var meta = branchMeta(kind);
     return '<div class="route-modal">' +
-      '<p class="story-kicker">Cabang Investigasi · Bab 04</p>' +
-      '<h2 class="story-title">Pilih Jalur Investigasi</h2>' +
-      '<p class="story-subtitle">Tiga arah · satu berkas</p>' +
-      '<p class="dilemma-question">Tidak semua petunjuk bisa dikejar sekaligus. Pilih satu jalur; jalur lain akan tetap ada, tetapi tidak semua pintunya terbuka untukmu.</p>' +
-      '<div class="route-options">' + routeOptionsHtml() + '</div>' +
-      '<div class="progress-actions"><button class="btn btn-ghost btn-small" id="route-close" type="button">Batal</button></div>' +
+      '<p class="story-kicker">' + meta.kicker + '</p>' +
+      '<h2 class="story-title">' + meta.modalTitle + '</h2>' +
+      '<p class="story-subtitle">' + meta.subtitle + '</p>' +
+      '<p class="dilemma-question">' + meta.prompt + '</p>' +
+      '<div class="route-options">' + branchOptionsHtml(kind) + '</div>' +
+      '<div class="progress-actions"><button class="btn btn-ghost btn-small" id="branch-close" type="button">Batal</button></div>' +
     '</div>';
   }
 
-  function routeChosenHtml() {
-    var r = routeInfo(state.route);
-    if (!r) return routeHtml();
+  function branchChosenHtml(kind) {
+    var meta = branchMeta(kind);
+    var r = branchInfo(kind, state[kind]);
+    if (!r) return branchHtml(kind);
     return '<div class="route-modal">' +
-      '<p class="story-kicker">Cabang Investigasi · Bab 04</p>' +
+      '<p class="story-kicker">' + meta.kicker + '</p>' +
       '<h2 class="story-title">' + r.title + '</h2>' +
-      '<p class="story-subtitle">Jalur investigasi dipilih</p>' +
+      '<p class="story-subtitle">' + meta.label + ' dipilih</p>' +
       '<div class="route-result">' +
         '<p class="story-beat-label">Arah yang kamu ambil</p>' +
         '<p>' + r.desc + '</p>' +
-        '<p class="route-result-note">Bab 05–08 akan mengikuti jalur ini. Epilogmu juga akan menyebutnya.</p>' +
+        '<p class="route-result-note">' + meta.resultNote + '</p>' +
       '</div>' +
       '<div class="progress-actions">' +
-        '<button class="btn btn-ghost btn-small" id="route-story" type="button">Buka Berkas Cerita</button>' +
-        '<button class="btn btn-ghost btn-small" id="route-close" type="button">Tutup</button>' +
+        '<button class="btn btn-ghost btn-small" id="branch-story" type="button">Buka Berkas Cerita</button>' +
+        '<button class="btn btn-ghost btn-small" id="branch-close" type="button">Tutup</button>' +
       '</div>' +
     '</div>';
   }
 
-  function closeRoute() {
+  function closeBranch() {
     closeModal();
     var map = document.getElementById('screen-map');
     if (map && map.classList.contains('is-active')) renderMap();
   }
 
-  function bindRoute() {
-    $$('[data-route-choice]').forEach(function (btn) {
+  function bindBranch(kind) {
+    $$('[data-branch-choice]').forEach(function (btn) {
+      var parts = btn.dataset.branchChoice.split(':');
+      if (parts[0] !== kind) return;
       btn.onclick = function () {
-        var id = btn.dataset.routeChoice;
+        var id = parts[1];
         if (id === 'open') {
           Sound.click();
-          openRoute();
+          openBranch(kind);
           return;
         }
-        if (!routeInfo(id) || state.route) return;
-        state.route = id;
+        if (!branchInfo(kind, id) || state[kind]) return;
+        state[kind] = id;
         save();
         var fresh = awardBadges();
         if (fresh.length) toast('Lencana baru: ' + fresh.map(function (b) { return b.name; }).join(', '), 'good');
         Sound.click();
-        openModal(routeChosenHtml());
-        bindRoute();
+        openModal(branchChosenHtml(kind));
+        bindBranch(kind);
       };
     });
-    var close = document.getElementById('route-close');
-    if (close) close.onclick = closeRoute;
-    var story = document.getElementById('route-story');
+    var close = document.getElementById('branch-close');
+    if (close) close.onclick = closeBranch;
+    var story = document.getElementById('branch-story');
     if (story) story.onclick = function () { Sound.click(); openStory(); };
   }
 
-  function openRoute() {
-    if (state.route) {
-      toast('Jalur investigasi sudah dipilih.', 'bad');
+  function openBranch(kind) {
+    if (state[kind]) {
+      toast(branchMeta(kind).label + ' sudah dipilih.', 'bad');
       return;
     }
-    if (!routeAvailable()) {
-      toast('Jalur investigasi terbuka setelah Bab 04 selesai.', 'bad');
+    if (!branchAvailable(kind)) {
+      toast(branchMeta(kind).label + ' terbuka setelah Bab ' + pad2(branchMeta(kind).chapter) + ' selesai.', 'bad');
       return;
     }
-    openModal(routeHtml());
-    bindRoute();
+    openModal(branchHtml(kind));
+    bindBranch(kind);
   }
 
   function decisionLogHtml() {
@@ -836,9 +897,10 @@
           : '<p class="story-log-open">Belum diputuskan</p>') +
       '</div>';
     }).join('');
-    var r = routeInfo(state.route);
+    var route = branchInfo('route', state.route);
+    var strategy = branchInfo('strategy', state.strategy);
     return '<div class="story-log">' + rows +
-      '<div class="story-log-route">Jalur investigasi: <strong>' + (r ? r.title : 'Belum dipilih') + '</strong></div>' +
+      '<div class="story-log-route">Cabang: <strong>' + (route ? route.title : 'Belum dipilih') + '</strong> · Strategi: <strong>' + (strategy ? strategy.title : 'Belum dipilih') + '</strong></div>' +
     '</div>';
   }
 
@@ -3277,7 +3339,8 @@
         '</div>' +
       '</div>' +
       storyStripHtml() +
-      routeCardHtml() +
+      branchCardHtml('route') +
+      branchCardHtml('strategy') +
       dilemmaCardHtml() +
       '<div class="daily-card ' + (daily ? 'is-done' : '') + '">' +
         '<div class="daily-copy">' +
@@ -3318,7 +3381,9 @@
     var dilemmaBtn = document.getElementById('map-dilemma');
     if (dilemmaBtn) dilemmaBtn.onclick = function () { Sound.click(); openDilemma(nextDilemmaIndex()); };
     var routeBtn = document.getElementById('map-route');
-    if (routeBtn) routeBtn.onclick = function () { Sound.click(); openRoute(); };
+    if (routeBtn) routeBtn.onclick = function () { Sound.click(); openBranch('route'); };
+    var strategyBtn = document.getElementById('map-strategy');
+    if (strategyBtn) strategyBtn.onclick = function () { Sound.click(); openBranch('strategy'); };
     document.getElementById('map-daily').onclick = function () { Sound.click(); startDaily(); };
     document.getElementById('map-progress').onclick = function () { Sound.click(); openProgress(); };
     document.getElementById('map-glossary').onclick = function () { Sound.click(); openGlossary(); };
@@ -3357,8 +3422,8 @@
           '<p class="final-cert-line">Program Edukasi JAKSA: Penjaga Keadilan · ' + new Date().toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' }) + '</p>' +
           '<div class="final-predikat">Predikat <strong>' + pred.name + '</strong> · ' + pred.desc + '</div>' +
           '<div class="final-score"><strong>' + total + '</strong><span>/ ' + max + ' poin</span></div>' +
-          '<p class="final-meta">Lencana <strong>' + state.badges.length + '/' + D.badges.length + '</strong> · Operasi I <strong>' + specialMeta + '</strong> · Operasi II <strong>' + specialMeta2 + '</strong> · Sidang Agung <strong>' + agungMeta + '</strong> · Tantangan harian <strong>' + state.stats.dailyCount + '</strong> · Streak <strong>' + currentStreak() + ' hari</strong> · Integritas <strong>' + state.integrity + '/100</strong>' + (state.prestige ? ' · Prestise <strong>' + state.prestige + '</strong>' : '') + (state.route ? ' · Jalur <strong>' + routeInfo(state.route).title + '</strong>' : '') + '</p>' +
-          '<div class="final-story"><p class="story-beat-label">Epilog · ' + ending.title + '</p><p>' + ending.short + (routeEndText() ? ' ' + routeEndText() : '') + '</p></div>' +
+          '<p class="final-meta">Lencana <strong>' + state.badges.length + '/' + D.badges.length + '</strong> · Operasi I <strong>' + specialMeta + '</strong> · Operasi II <strong>' + specialMeta2 + '</strong> · Sidang Agung <strong>' + agungMeta + '</strong> · Tantangan harian <strong>' + state.stats.dailyCount + '</strong> · Streak <strong>' + currentStreak() + ' hari</strong> · Integritas <strong>' + state.integrity + '/100</strong>' + (state.prestige ? ' · Prestise <strong>' + state.prestige + '</strong>' : '') + (state.route ? ' · Jalur <strong>' + branchInfo('route', state.route).title + '</strong>' : '') + (state.strategy ? ' · Strategi <strong>' + branchInfo('strategy', state.strategy).title + '</strong>' : '') + '</p>' +
+          '<div class="final-story"><p class="story-beat-label">Epilog · ' + endingLabel(ending) + '</p><p>' + ending.short + (branchEndText('route') ? ' ' + branchEndText('route') : '') + (branchEndText('strategy') ? ' ' + branchEndText('strategy') : '') + '</p></div>' +
         '</div>' +
         '<div class="stage-bars">' + D.stages.map(function (s, i) {
           var v = state.scores[i] || 0;
@@ -3407,7 +3472,7 @@
     var next = (state.prestige || 0) + 1;
     openModal(
       '<h2>Mulai Karier Baru+?</h2>' +
-      '<p class="modal-lede">Kamu mempertahankan lencana, rekor, statistik, dan catatan operasi. Skor delapan tahap, progres Operasi Khusus, Berkas Evaluasi, dilema, serta cerita dimulai ulang. Prestise naik menjadi <strong>' + next + '</strong>; integritas awal menjadi <strong>' + prestigeStartIntegrity(next) + '/100</strong>.</p>' +
+      '<p class="modal-lede">Kamu mempertahankan lencana, rekor, statistik, dan catatan operasi. Skor delapan tahap, progres Operasi Khusus, Berkas Evaluasi, dilema, cabang investigasi, strategi akhir, serta cerita dimulai ulang. Prestise naik menjadi <strong>' + next + '</strong>; integritas awal menjadi <strong>' + prestigeStartIntegrity(next) + '/100</strong>.</p>' +
       '<div class="result-actions" style="justify-content:flex-start">' +
         '<button class="btn btn-ghost btn-small" id="prestige-cancel" type="button">Batal</button>' +
         '<button class="btn btn-gold btn-small" id="prestige-ok" type="button">Mulai Karier Baru+</button>' +
@@ -3420,6 +3485,7 @@
       state.integrity = prestigeStartIntegrity(next);
       state.dilemmas = {};
       state.route = '';
+      state.strategy = '';
       state.special = [null, null, null];
       state.special2 = [null, null, null];
       state.special2Unlocked = false;
@@ -3439,7 +3505,7 @@
   function confirmReset() {
     openModal(
       '<h2>Mulai dari awal?</h2>' +
-      '<p class="modal-lede">Seluruh skor delapan tahap, lencana, statistik, progres kedua Operasi Khusus, catatan Sidang Agung, Berkas Evaluasi, riwayat Latihan Terarah, serta Jejak Integritas, Dilema Adhyaksa, dan Prestise akan dihapus. Kamu memulai karier sebagai Jaksa Fungsional dari tahap pertama. Rekor terbaik tetap tersimpan.</p>' +
+      '<p class="modal-lede">Seluruh skor delapan tahap, lencana, statistik, progres kedua Operasi Khusus, catatan Sidang Agung, Berkas Evaluasi, riwayat Latihan Terarah, serta Jejak Integritas, Dilema Adhyaksa, Cabang Investigasi, Strategi Akhir, dan Prestise akan dihapus. Kamu memulai karier sebagai Jaksa Fungsional dari tahap pertama. Rekor terbaik tetap tersimpan.</p>' +
       '<div class="result-actions" style="justify-content:flex-start">' +
         '<button class="btn btn-ghost btn-small" id="reset-cancel" type="button">Batal</button>' +
         '<button class="btn btn-gold btn-small" id="reset-ok" type="button">Ya, mulai ulang</button>' +
@@ -3467,6 +3533,7 @@
       state.dilemmas = {};
       state.prestige = 0;
       state.route = '';
+      state.strategy = '';
       save();
       closeModal();
       renderMap();
@@ -3530,7 +3597,8 @@
       ['Dilema diputuskan', dilemmaDoneCount() + '/' + D.story.dilemmas.length],
       ['Jejak integritas', state.integrity + '/100'],
       ['Akhir cerita', storyEnding().title],
-      ['Jalur investigasi', routeInfo(state.route) ? routeInfo(state.route).title : '—'],
+      ['Jalur investigasi', branchInfo('route', state.route) ? branchInfo('route', state.route).title : '—'],
+      ['Strategi akhir', branchInfo('strategy', state.strategy) ? branchInfo('strategy', state.strategy).title : '—'],
       ['Prestise', state.prestige ? state.prestige : '—']
     ].map(function (row) {
       return '<div class="progress-stat"><span>' + row[0] + '</span><strong>' + row[1] + '</strong></div>';

@@ -23,7 +23,7 @@ window.GAME_DATA = {
   story: {
     title: 'Jejak Keadilan',
     subtitle: 'Berkas Nusa Karya',
-    tagline: 'Satu laporan dari desa, delapan jenjang karier, tiga jalur investigasi, dan pilihan-pilihan yang menentukan akhir cerita.',
+    tagline: 'Satu laporan dari desa, delapan jenjang karier, tiga jalur investigasi, tiga strategi akhir, dan pilihan-pilihan yang menentukan akhir cerita.',
     disclaimer: 'Cerita fiktif untuk edukasi. Nama, tempat, dan peristiwa tidak merujuk orang atau instansi nyata.',
     prologue: {
       label: 'Prolog · Senin, 05.40',
@@ -132,6 +132,11 @@ window.GAME_DATA = {
           diam: 'Rina menarik diri. Kesaksian melemah, dan ruang sidang kehilangan suara yang paling gigih.',
           pindah: 'Perkara berpindah. Koordinasi terhambat, meski berkas tetap berjalan.'
         },
+        strategy: {
+          terbuka: 'Kamu membuka sebagian berkas ke publik. Wartawan mulai membandingkan dokumen, dan tekanan justru berpindah ke pihak yang selama ini menutup pintu.',
+          terukur: 'Kamu menyusun skenario pemulihan aset. Tim keuangan menawarkan jalur damai yang ketat, sementara penyidik terus mengunci rekening yang tersisa.',
+          terlindung: 'Kamu memilih jalur senyap. Rina dan Harun dipindahkan lagi, sementara timmu bekerja dari keterangan yang tidak pernah muncul di berita.'
+        },
         after: 'Dengan perlindungan saksi dan keterbukaan, jaringan mulai retak. Baskara dan Baron bersiap menghadapi babak akhir.'
       },
       {
@@ -149,6 +154,11 @@ window.GAME_DATA = {
           turut: 'Permintaan itu membuka celah. Tim kehilangan arah, dan sebagian berkas harus disusun ulang.',
           tunda: 'Waktu habis. Keputusan menunda menjadi beban yang harus kamu bawa ke ruang paripurna.'
         },
+        strategy: {
+          terbuka: 'Di ruang sidang, kamu membuka dokumen yang selama ini disembunyikan. Publik mengikuti setiap angka, dan Baskara kehilangan ruang untuk bermanuver.',
+          terukur: 'Di ruang sidang, kamu menempatkan pemulihan aset sebagai ukuran keberhasilan. Sebagian tersangka bekerja sama, tetapi keadilan bagi korban tetap harus dibuktikan.',
+          terlindung: 'Di ruang sidang, kamu menjaga nama saksi tetap terlindung. Keterangan mereka dibacakan dengan hati-hati, dan Baskara tidak sempat menekan mereka lagi.'
+        },
         after: 'Baskara dan Baron dinyatakan bersalah. Uang negara dikembalikan, sekolah Suka Maju dibangun ulang, dan nama Rina kembali disebut—bukan sebagai korban, tetapi sebagai orang yang berani.'
       }
     ],
@@ -157,6 +167,16 @@ window.GAME_DATA = {
       { id: 'saksi', title: 'Perlindungan Saksi', short: 'Amankan Rina, Harun, dan suara warga.', desc: 'Keselamatan saksi menjadi prioritas; keterangan mereka membuka nama-nama baru.' },
       { id: 'politik', title: 'Jejak Politik', short: 'Bongkar hubungan Baskara dan para penyandang dana.', desc: 'Seno, dokumen perjalanan, dan jadwal pertemuan membuka jalur kekuasaan di balik proyek.' }
     ],
+    strategies: [
+      { id: 'terbuka', title: 'Terbuka', short: 'Bawa perkara ke ruang publik.', desc: 'Buka sebagian berkas dan hadapi tekanan dengan transparansi; publik menjadi pengawas.' },
+      { id: 'terukur', title: 'Terukur', short: 'Utamakan pemulihan aset negara.', desc: 'Susun skenario pemulihan aset dan batasi ruang negosiasi hanya pada tersangka yang bekerja sama.' },
+      { id: 'terlindung', title: 'Terlindung', short: 'Lindungi saksi sampai putusan.', desc: 'Jalankan perkara secara senyap, amankan saksi, dan serang jaringan lewat keterangan yang tercatat.' }
+    ],
+    strategyEnd: {
+      terbuka: 'Strategi terbuka yang kamu pilih membuat ruang sidang menjadi panggung publik: setiap dokumen yang dibuka mempersempit ruang bagi kompromi.',
+      terukur: 'Strategi terukur yang kamu pilih memulihkan aset lebih cepat, tetapi meninggalkan catatan bahwa tidak semua pertanyaan berakhir di ruang sidang.',
+      terlindung: 'Strategi terlindung yang kamu pilih menjaga nyawa saksi di atas sorotan; kemenangan ini tidak selalu terlihat, tetapi jejaknya terasa di setiap keterangan yang selamat.'
+    },
     routeEnd: {
       dana: 'Jalur aliran dana yang kamu pilih membuat pemulihan aset menjadi lebih terukur: setiap rekening yang dibuka menutup satu celah bagi jaringan.',
       saksi: 'Jalur perlindungan saksi yang kamu pilih membuat keberanian warga menjadi bagian dari putusan; tanpa mereka, berkas ini tidak akan pernah sampai ke meja hakim.',
@@ -957,6 +977,9 @@ window.GAME_DATA = {
     { id: 'route_dana', name: 'Peta Uang', icon: 'coins', desc: 'Pilih jalur investigasi aliran dana.' },
     { id: 'route_saksi', name: 'Perisai Saksi', icon: 'shield', desc: 'Pilih jalur perlindungan saksi.' },
     { id: 'route_politik', name: 'Jejak Kekuasaan', icon: 'eye', desc: 'Pilih jalur investigasi politik.' },
+    { id: 'strategy_terbuka', name: 'Ruang Terbuka', icon: 'eye', desc: 'Pilih strategi akhir terbuka.' },
+    { id: 'strategy_terukur', name: 'Pulihkan Aset', icon: 'coins', desc: 'Pilih strategi akhir terukur.' },
+    { id: 'strategy_terlindung', name: 'Perisai Terakhir', icon: 'shield', desc: 'Pilih strategi akhir terlindung.' },
     { id: 'glossary_reader', name: 'Pembelajar', icon: 'book', desc: 'Buka Glosarium Adhyaksa.' }
   ],
 
@@ -1163,7 +1186,8 @@ window.GAME_DATA = {
       { h: '12. Peta Kompetensi & Latihan Terarah', p: 'Buka Lencana & Statistik untuk melihat penguasaan per area. Pilih area terlemah dan asah soalnya lewat Latihan Terarah.' },
       { h: '13. Jejak Keadilan & Dilema Adhyaksa', p: 'Berkas Nusa Karya menghubungkan delapan jenjang. Setiap bab punya dilema etika dan hukum; pilihanmu membentuk Jejak Integritas dan salah satu dari tiga akhir cerita.' },
       { h: '14. Karier Baru+', p: 'Setelah delapan tahap selesai, mulai karier baru dengan Prestise. Lencana, rekor, dan statistik utama tetap; skor tahap, cerita, dan dilema dimulai ulang dengan integritas awal yang lebih tinggi.' },
-      { h: '15. Cabang Investigasi', p: 'Setelah Bab 04, pilih Aliran Dana, Perlindungan Saksi, atau Jejak Politik. Pilihan ini mengubah teks Bab 05–08, menambah lencana jalur, dan memberi paragraf epilog khusus.' }
+      { h: '15. Cabang Investigasi', p: 'Setelah Bab 04, pilih Aliran Dana, Perlindungan Saksi, atau Jejak Politik. Pilihan ini mengubah teks Bab 05–08, menambah lencana jalur, dan memberi paragraf epilog khusus.' },
+      { h: '16. Strategi Akhir', p: 'Setelah Bab 06, pilih sikap Terbuka, Terukur, atau Terlindung. Strategi ini mengubah Bab 07–08, menambah lencana strategi, dan melengkapi epilog bersama jalur investigasimu.' }
     ],
     duties: [
       { h: 'Penuntutan', p: 'Melakukan penuntutan perkara pidana di pengadilan sebagai Jaksa Penuntut Umum.' },
