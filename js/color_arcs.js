@@ -443,6 +443,82 @@
         { id: 'bocor', title: 'Operasi Bocor', text: 'Berkas disimpan rapat, tetapi tikus masih di dalam. Operasi berikutnya sudah diketahui sebelum dimulai.' }
       ],
       disclaimer: 'Berkas Hijau: Tikus Kantor adalah cerita fiktif tentang kontra-intelijen. Tidak merujuk orang atau instansi nyata.'
+    },
+    {
+      id: 'audit', title: 'Berkas Biru: Audit Total', color: 'Biru Muda', bidang: 'Pengawasan',
+      kicker: 'Berkas Lanjutan XII · Pengawasan Pasca-Bocor',
+      intro: 'Tikus kantor sudah tertangkap, tetapi lukanya belum sembuh. Seluruh arsip harus diaudit, pegawai merasa diawasi, dan keluarga yang terdampak bocoran menuntut perlindungan. Kamu memimpin audit yang harus membuktikan bahwa pengawasan bukan balas dendam.',
+      locked: 'Berkas Audit Total terbuka setelah Berkas Tikus Kantor selesai.',
+      axes: ['akuntabilitas', 'pemulihan'],
+      axisLabels: ['Akuntabilitas', 'Pemulihan'],
+      scenes: [
+        {
+          id: 'total', label: 'Adegan 01', title: 'Audit Total', place: 'Arsip Pusat · Ruang Audit', time: 'Hari 475 · 08.00',
+          text: 'Audit mencakup semua berkas yang pernah disentuh tim buronan. Ada ribuan dokumen, ratusan akses, dan tiga sistem berbeda. Waktu terbatas; anggaran pengawasan juga terbatas.',
+          question: 'Apa fokus audit pertamamu?',
+          options: [
+            { id: 'audit', label: 'Audit menyeluruh dengan sampel acak dan log akses.', result: 'Banyak temuan kecil muncul. Prosesnya lambat, tetapi akuntabilitas terbangun.', akuntabilitas: 2, pemulihan: 1 },
+            { id: 'manusia', label: 'Wawancara pegawai dan petakan tekanan kerja.', result: 'Pegawai mulai bicara. Namun bukti dokumen belum lengkap.', akuntabilitas: 1, pemulihan: 2 },
+            { id: 'simbol', label: 'Audit simbolis pada beberapa berkas utama.', result: 'Hasil cepat dipublikasikan. Namun banyak berkas tidak diperiksa.', akuntabilitas: 1, pemulihan: 1 }
+          ]
+        },
+        {
+          id: 'tunggu', label: 'Adegan 02', title: 'Ruang Tunggu', place: 'Koridor Pengawasan · Kursi Panjang', time: 'Hari 478 · 13.20',
+          text: 'Pegawai menunggu giliran diperiksa. Ada yang membawa berkas, ada yang hanya membawa cemas. Satu staf muda bertanya apakah bekerja di kantor ini masih aman.',
+          question: 'Bagaimana kamu menenangkan ruang tunggu?',
+          options: [
+            { id: 'dengar', label: 'Dengarkan keluhan dan jelaskan prosesnya.', result: 'Pegawai merasa dilihat. Namun pemeriksaan menjadi lebih panjang.', akuntabilitas: 1, pemulihan: 2 },
+            { id: 'prosedur', label: 'Jalankan prosedur pemeriksaan secara konsisten.', result: 'Semua diperlakukan sama. Namun suasana tetap dingin dan formal.', akuntabilitas: 2, pemulihan: 1 },
+            { id: 'diam', label: 'Minta mereka menunggu tanpa penjelasan.', result: 'Antrean berjalan. Namun rumor tumbuh lebih cepat daripada pemeriksaan.', akuntabilitas: 1, pemulihan: 1 }
+          ]
+        },
+        {
+          id: 'etik', label: 'Adegan 03', title: 'Sidang Etik', place: 'Ruang Sidang Etik · Lantai Dua', time: 'Hari 482 · 09.30',
+          text: 'Tikus kantor menghadapi sidang etik. Ia mengaku membocorkan rute karena diancam dan butuh uang. Keluarganya hadir. Sebagian pegawai menuntut pemecatan; sebagian meminta pembinaan.',
+          question: 'Sanksi apa yang kamu rekomendasikan?',
+          options: [
+            { id: 'proporsional', label: 'Sanksi proporsional dan kewajiban memperbaiki kerugian.', result: 'Sanksi dijatuhkan dan kerugian ditagih. Keputusan terasa adil, tetapi tidak menyenangkan semua pihak.', akuntabilitas: 2, pemulihan: 1 },
+            { id: 'pulihkan', label: 'Pembinaan intensif dengan pengawasan ketat.', result: 'Pegawai mendapat kesempatan kedua. Sebagian korban bocoran menilai terlalu lunak.', akuntabilitas: 1, pemulihan: 2 },
+            { id: 'seremonial', label: 'Sanksi ringan agar kasus cepat selesai.', result: 'Kasus ditutup cepat. Namun pesan yang dikirim ke kantor adalah: bocoran bisa dimaafkan.', akuntabilitas: 1, pemulihan: 1 }
+          ]
+        },
+        {
+          id: 'korban', label: 'Adegan 04', title: 'Korban Bocoran', place: 'Rumah Aman · Ruang Keluarga', time: 'Hari 486 · 17.00',
+          text: 'Keluarga yang nyaris menjadi korban penyergapan masih tinggal di rumah aman. Anak mereka tidak bisa sekolah. Mereka bertanya apakah negara akan menjaga mereka setelah berita selesai.',
+          question: 'Apa yang kamu janjikan?',
+          options: [
+            { id: 'lindungi', label: 'Perpanjang perlindungan dan pendidikan anak.', result: 'Keluarga merasa aman. Namun biaya perlindungan membebani anggaran pengawasan.', akuntabilitas: 1, pemulihan: 2 },
+            { id: 'kompensasi', label: 'Ajukan kompensasi dan pemulihan hak secara formal.', result: 'Hak mereka tercatat. Namun proses birokrasi tetap panjang.', akuntabilitas: 2, pemulihan: 1 },
+            { id: 'abaikan', label: 'Minta mereka menunggu keputusan pusat.', result: 'Tidak ada janji berlebihan. Namun keluarga merasa ditinggalkan setelah membantu negara.', akuntabilitas: 1, pemulihan: 1 }
+          ]
+        },
+        {
+          id: 'rapat', label: 'Adegan 05', title: 'Rapat Tertutup', place: 'Ruang Pimpinan · Pintu Tertutup', time: 'Hari 490 · 20.15',
+          text: 'Pimpinan menekan agar hasil audit tidak dibuka terlalu luas. Mereka khawatir kepercayaan publik jatuh. Di sisi lain, korban dan pegawai menuntut transparansi.',
+          question: 'Apa yang kamu lakukan dengan hasil audit?',
+          options: [
+            { id: 'buka', label: 'Buka temuan utama dan rencana perbaikan ke publik.', result: 'Publik melihat proses. Namun sebagian pimpinan merasa institusi telanjang.', akuntabilitas: 2, pemulihan: 1 },
+            { id: 'tahan', label: 'Tahan detail sensitif, tetapi umumkan ringkasan.', result: 'Keseimbangan tercapai. Namun sebagian pihak menilai terlalu banyak yang disembunyikan.', akuntabilitas: 1, pemulihan: 2 },
+            { id: 'tunda', label: 'Tunda publikasi sampai semua proses selesai.', result: 'Tidak ada kegaduhan. Namun ruang kosong diisi spekulasi.', akuntabilitas: 1, pemulihan: 1 }
+          ]
+        },
+        {
+          id: 'biru', label: 'Adegan 06', title: 'Berkas Biru', place: 'Ruang Pengawasan · Meja Akhir', time: 'Hari 495 · 08.00',
+          text: 'Berkas Audit Total siap ditutup. Kamu bisa menandatanganinya sebagai pengawasan yang menyembuhkan, pengawasan yang membekukan kantor, atau sanksi tanpa perubahan.',
+          question: 'Apa kesimpulan akhirmu?',
+          options: [
+            { id: 'sehat', label: 'Sanksi jelas, pemulihan pegawai, dan prosedur baru.', result: 'Kantor belajar dari luka. Pengawasan menjadi penjaga, bukan algojo.', akuntabilitas: 2, pemulihan: 1 },
+            { id: 'dingin', label: 'Perketat semua prosedur dan kurangi ruang gerak.', result: 'Bocoran dicegah. Namun kantor menjadi tempat kerja yang dingin dan penuh rasa takut.', akuntabilitas: 1, pemulihan: 2 },
+            { id: 'lunak', label: 'Tutup audit dengan sanksi ringan dan imbauan.', result: 'Semua kembali seperti biasa. Tidak ada yang berubah, termasuk risiko bocoran berikutnya.', akuntabilitas: 1, pemulihan: 1 }
+          ]
+        }
+      ],
+      endings: [
+        { id: 'sehat', title: 'Pengawasan yang Menyembuhkan', text: 'Akuntabilitas dan pemulihan berjalan bersama. Sanksi dijatuhkan, pegawai dipulihkan, dan prosedur baru menjaga kantor tanpa membunuh kepercayaan.' },
+        { id: 'dingin', title: 'Kantor yang Membeku', text: 'Semua prosedur diperketat. Bocoran berhenti, tetapi pegawai bekerja seperti tersangka di ruangannya sendiri.' },
+        { id: 'lunak', title: 'Sanksi Tanpa Perubahan', text: 'Audit selesai dengan rapi. Namun akar masalah tetap ada, dan kantor menunggu bocoran berikutnya.' }
+      ],
+      disclaimer: 'Berkas Biru: Audit Total adalah cerita fiktif tentang pengawasan internal. Tidak merujuk orang atau instansi nyata.'
     }
   ];
 

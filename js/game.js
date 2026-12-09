@@ -201,7 +201,7 @@
       black: { choices: {} },
       red: { choices: {} },
       yellow: { choices: {}, route: '' },
-      colorArcs: { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} }, redtua: { choices: {} }, putih: { choices: {} }, buronan: { choices: {} }, tikus: { choices: {} } }
+      colorArcs: { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} }, redtua: { choices: {} }, putih: { choices: {} }, buronan: { choices: {} }, tikus: { choices: {} }, audit: { choices: {} } }
     };
     try {
       var raw = localStorage.getItem(STORE_KEY);
@@ -411,6 +411,10 @@
       case 'tikus_bersih': return !!arcEnding('tikus') && arcEnding('tikus').id === 'bersih';
       case 'tikus_paranoia': return !!arcEnding('tikus') && arcEnding('tikus').id === 'paranoia';
       case 'tikus_bocor': return !!arcEnding('tikus') && arcEnding('tikus').id === 'bocor';
+      case 'audit_done': return arcDone('audit') === 6;
+      case 'audit_sehat': return !!arcEnding('audit') && arcEnding('audit').id === 'sehat';
+      case 'audit_dingin': return !!arcEnding('audit') && arcEnding('audit').id === 'dingin';
+      case 'audit_lunak': return !!arcEnding('audit') && arcEnding('audit').id === 'lunak';
       case 'glossary_reader': return !!state.stats.glossaryOpened;
       default: return false;
     }
@@ -4254,7 +4258,7 @@
       state.black = { choices: {} };
       state.red = { choices: {} };
       state.yellow = { choices: {}, route: '' };
-      state.colorArcs = { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} }, redtua: { choices: {} }, putih: { choices: {} }, buronan: { choices: {} }, tikus: { choices: {} } };
+      state.colorArcs = { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} }, redtua: { choices: {} }, putih: { choices: {} }, buronan: { choices: {} }, tikus: { choices: {} }, audit: { choices: {} } };
       state.special = [null, null, null];
       state.special2 = [null, null, null];
       state.special2Unlocked = false;
@@ -4307,7 +4311,7 @@
       state.black = { choices: {} };
       state.red = { choices: {} };
       state.yellow = { choices: {}, route: '' };
-      state.colorArcs = { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} }, redtua: { choices: {} }, putih: { choices: {} }, buronan: { choices: {} }, tikus: { choices: {} } };
+      state.colorArcs = { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} }, redtua: { choices: {} }, putih: { choices: {} }, buronan: { choices: {} }, tikus: { choices: {} }, audit: { choices: {} } };
       save();
       closeModal();
       renderMap();
