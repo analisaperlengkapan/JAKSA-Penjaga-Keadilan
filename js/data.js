@@ -23,12 +23,12 @@ window.GAME_DATA = {
   story: {
     title: 'Jejak Keadilan',
     subtitle: 'Berkas Nusa Karya',
-    tagline: 'Satu laporan dari desa, delapan jenjang karier, tiga jalur investigasi, tiga strategi akhir, dan pilihan-pilihan yang menentukan akhir cerita.',
+    tagline: 'Satu laporan dari desa, delapan posisi playable, sembilan jenjang fungsional, tiga jalur investigasi, tiga strategi akhir, Berkas Bayangan, dan pilihan-pilihan yang menentukan akhir cerita.',
     disclaimer: 'Cerita fiktif untuk edukasi. Nama, tempat, dan peristiwa tidak merujuk orang atau instansi nyata.',
     prologue: {
       label: 'Prolog · Senin, 05.40',
       title: 'Laporan dari Suka Maju',
-      text: 'Hujan belum reda ketika Rina Prameswari, guru SD Suka Maju, meletakkan map kusam di meja jaga. Di dalamnya ada foto ruang kelas yang retak, kuitansi proyek senilai Rp1,8 miliar, dan satu nama yang muncul di setiap dokumen: PT Nusa Karya. "Kami hanya ingin anak-anak punya ruang kelas yang tidak bocor," katanya. Kamu, Jaksa Fungsional baru di Kejari Nusa Karya, membuka berkas pertama hari itu.',
+      text: 'Hujan belum reda ketika Rina Prameswari, guru SD Suka Maju, meletakkan map kusam di meja jaga. Di dalamnya ada foto ruang kelas yang retak, kuitansi proyek senilai Rp1,8 miliar, dan satu nama yang muncul di setiap dokumen: PT Nusa Karya. "Kami hanya ingin anak-anak punya ruang kelas yang tidak bocor," katanya. Kamu, Ajun Jaksa baru di Kejari Nusa Karya, membuka berkas pertama hari itu.',
       quote: 'Berkas ini terlalu rapi untuk sebuah kebetulan.'
     },
     cast: [
@@ -45,6 +45,7 @@ window.GAME_DATA = {
         brief: 'Laporan Rina tenggelam di antara aduan rutin. Pola nama PT Nusa Karya membuatmu berhenti membaca.',
         text: 'Pagi pertama dimulai dengan tumpukan laporan: pencurian, narkotika, sengketa tanah, dan satu map dari Suka Maju. Saat memilah, kamu menyadari tiga proyek desa berbeda memakai nomor kuitansi yang berurutan dan satu rekanan yang sama. Tidak ada yang mencurigakan secara sendiri-sendiri. Justru itu yang membuatnya mencurigakan.',
         clue: 'Cocokkan nomor proyek, tanggal, dan nama rekanan sebelum menentukan bidang.',
+        interlude: { label: 'Jeda · Gudang Arsip', text: 'Di gudang arsip, kamu menemukan map lama yang tidak pernah dimasukkan ke berkas. Di dalamnya ada daftar nama warga yang menerima bantuan, dan satu nama yang sama muncul di tiga proyek berbeda.' },
         after: 'Tiga proyek mengarah ke PT Nusa Karya. Berkas naik ke meja penyidikan; pintu pertama menuju jaringan yang lebih besar terbuka.'
       },
       {
@@ -57,6 +58,7 @@ window.GAME_DATA = {
           laporkan: 'Laporanmu membuat pengawasan mencurigai kebocoran. Seno menarik diri, tetapi jejak teleponnya tertinggal.',
           diam: 'Tidak ada catatan, tetapi Seno membaca keheninganmu sebagai celah. Ia kembali menawarkan bantuan pada pertemuan berikutnya.'
         },
+        interlude: { label: 'Jeda · Ruang Tunggu', text: 'Rina menunggu di koridor dengan tangan gemetar. Ia membawa foto ruang kelas yang retak, bukan untuk bukti, tetapi untuk mengingatkanmu mengapa berkas ini harus tetap hidup.' },
         after: 'Berkas dilimpahkan ke pengadilan. Di lembar memo yang terselip, nama Bupati Baskara Wardana muncul untuk pertama kali.'
       },
       {
@@ -69,6 +71,7 @@ window.GAME_DATA = {
           paksa: 'Harun bersaksi, tetapi matanya terus ke pintu. Sebagian keterangannya goyah saat pembela menekan.',
           tunda: 'Kesaksian Harun tertunda. Jaksa pembela memanfaatkan waktu untuk menyusun bantahan baru.'
         },
+        interlude: { label: 'Jeda · Koridor Pengadilan', text: 'Di koridor, Seno menawarkan jabat tangan dan janji bahwa semuanya bisa diselesaikan tanpa sorotan. Kamu melihat jam dinding: sidang pertama baru dimulai, tetapi tekanan sudah lebih dulu masuk.' },
         after: 'Baron divonis di tingkat pertama. Namun uang negara belum kembali, dan jejak asetnya mulai menghilang.'
       },
       {
@@ -81,6 +84,7 @@ window.GAME_DATA = {
           terima: 'Uang kembali, tetapi Baron tersenyum. Ia tahu ada celah yang bisa dipakai untuk menekan proses hukum.',
           tunda: 'Penundaan memberi Baron waktu memindahkan aset. Ratna mencatat perpindahan itu sebagai temuan baru.'
         },
+        interlude: { label: 'Jeda · Malam di Kantor', text: 'Lampu kantor menyala sampai larut. Ratna menempel peta aliran dana di dinding, sementara kamu membaca ulang laporan Baron dan menyadari ada satu rekening yang tidak pernah muncul di berkas.' },
         after: 'Jejak aset mengarah ke yayasan dan rekening di luar daerah. Perkara bergerak dari korupsi menuju pencucian uang.'
       },
       {
@@ -98,6 +102,7 @@ window.GAME_DATA = {
           lepas: 'Aset dilepas. Ratna mencatat kejanggalan, tetapi jalan untuk memulihkannya menjadi lebih panjang.',
           tunda: 'Aset bergerak. Bukti baru muncul, tetapi sebagian uang sudah berpindah tangan.'
         },
+        interlude: { label: 'Jeda · Peta di Dinding', text: 'Peta aliran dana mulai membentuk wajah: desa, yayasan, konsultan, dan perusahaan cangkang. Setiap garis yang kamu tarik menambah nama, tetapi juga menambah risiko bagi orang yang membantumu.' },
         after: 'Kamu menemukan bukti bahwa dana bansos dipakai menutup kerugian proyek. Baskara mulai menyiapkan pembelaan.'
       },
       {
@@ -115,6 +120,7 @@ window.GAME_DATA = {
           sebar: 'Memo tersebar. Penyelidikan menjadi sorotan, tetapi sejumlah saksi menarik diri karena takut.',
           abaikan: 'Memo hilang dari peredaran. Peluang menghubungkan dokumen itu dengan tersangka lain tertutup.'
         },
+        interlude: { label: 'Jeda · Suara dari Balik Pintu', text: 'Di balik pintu ruang audit, dua pegawai berbicara pelan tentang dokumen yang diminta atasan. Kamu tidak membuka pintu; kamu mencatat waktu, nama, dan alasan mereka takut.' },
         after: 'Satu oknum diamankan. Baskara kehilangan kendali, tetapi serangan balik justru baru dimulai.'
       },
       {
@@ -137,6 +143,7 @@ window.GAME_DATA = {
           terukur: 'Kamu menyusun skenario pemulihan aset. Tim keuangan menawarkan jalur damai yang ketat, sementara penyidik terus mengunci rekening yang tersisa.',
           terlindung: 'Kamu memilih jalur senyap. Rina dan Harun dipindahkan lagi, sementara timmu bekerja dari keterangan yang tidak pernah muncul di berita.'
         },
+        interlude: { label: 'Jeda · Telepon Tengah Malam', text: 'Telepon berdering pukul dua pagi. Suara di seberang tidak mau menyebut nama, hanya berkata bahwa daftar saksi sudah bocor. Kamu mencatat nomor itu, lalu memeriksa siapa yang memiliki akses.' },
         after: 'Dengan perlindungan saksi dan keterbukaan, jaringan mulai retak. Baskara dan Baron bersiap menghadapi babak akhir.'
       },
       {
@@ -159,6 +166,7 @@ window.GAME_DATA = {
           terukur: 'Di ruang sidang, kamu menempatkan pemulihan aset sebagai ukuran keberhasilan. Sebagian tersangka bekerja sama, tetapi keadilan bagi korban tetap harus dibuktikan.',
           terlindung: 'Di ruang sidang, kamu menjaga nama saksi tetap terlindung. Keterangan mereka dibacakan dengan hati-hati, dan Baskara tidak sempat menekan mereka lagi.'
         },
+        interlude: { label: 'Jeda · Sebelum Palu', text: 'Lima menit sebelum sidang, kamu berdiri di balik pintu ruang paripurna. Di luar, warga Desa Suka Maju menunggu di bawah payung. Kamu membetulkan dasi, menarik napas, dan melangkah masuk.' },
         after: 'Baskara dan Baron dinyatakan bersalah. Uang negara dikembalikan, sekolah Suka Maju dibangun ulang, dan nama Rina kembali disebut—bukan sebagai korban, tetapi sebagai orang yang berani.'
       }
     ],
@@ -176,6 +184,61 @@ window.GAME_DATA = {
       terbuka: 'Strategi terbuka yang kamu pilih membuat ruang sidang menjadi panggung publik: setiap dokumen yang dibuka mempersempit ruang bagi kompromi.',
       terukur: 'Strategi terukur yang kamu pilih memulihkan aset lebih cepat, tetapi meninggalkan catatan bahwa tidak semua pertanyaan berakhir di ruang sidang.',
       terlindung: 'Strategi terlindung yang kamu pilih menjaga nyawa saksi di atas sorotan; kemenangan ini tidak selalu terlihat, tetapi jejaknya terasa di setiap keterangan yang selamat.'
+    },
+    shadow: {
+      title: 'Berkas Bayangan',
+      subtitle: 'Empat ruangan setelah putusan.',
+      kicker: 'Berkas Lanjutan · Pasca-Putusan',
+      intro: 'Putusan sudah dibacakan, tetapi tidak semua pintu tertutup. Sebuah map tanpa nomor sampai ke mejamu, dan di dalamnya ada nama-nama yang tidak pernah muncul di ruang sidang. Berkas Bayangan adalah cerita tentang apa yang terjadi setelah keadilan terlihat selesai.',
+      locked: 'Berkas Bayangan terbuka setelah Bab 08 selesai. Di sanalah sisa pertanyaan dari Berkas Nusa Karya menunggu.',
+      scenes: [
+        {
+          id: 'surat', label: 'Adegan 01', title: 'Surat dari Masa Lalu', place: 'Meja Kerja · Kejaksaan Agung', time: 'Hari 181 · 07.10',
+          text: 'Kurir menyerahkan map cokelat tanpa pengirim. Di dalamnya ada surat dari akuntan Baron yang menghilang sebelum sidang, salinan rekening yayasan, dan satu kalimat: “Masih ada Rp4,2 miliar yang tidak masuk dakwaan.” Di sudut surat, sebuah nama baru: Garda Nusa—konsultan yang tidak pernah muncul di berkas.',
+          question: 'Apa yang kamu lakukan dengan surat itu?',
+          options: [
+            { id: 'buka', label: 'Buka di depan tim dan catat sebagai bukti baru.', result: 'Tim melihat sumbernya bersama-sama. Tidak ada yang bisa mengubah cerita di belakang meja.', trait: 'terang' },
+            { id: 'simpan', label: 'Baca sendiri dulu, lalu hubungi akuntan itu.', result: 'Kamu mendapatkan petunjuk pertama, tetapi tim menunggu dan waktu terus berjalan.', trait: 'hati' },
+            { id: 'pengawas', label: 'Serahkan map ke pengawas internal sebelum dibuka.', result: 'Jalur resmi terbuka. Berkas bergerak lebih lambat, tetapi setiap langkah tercatat.', trait: 'taat' }
+          ]
+        },
+        {
+          id: 'saksi', label: 'Adegan 02', title: 'Ruang Tunggu', place: 'Ruang Saksi · Lantai Tiga', time: 'Hari 182 · 13.40',
+          text: 'Harun datang tanpa dijadwalkan. Ia mengatakan akuntan Baron bersedia bicara, tetapi hanya jika tidak ada polisi di ruangan. Di luar, Rina menunggu dengan map berisi nama-nama penerima bantuan. Kamu hanya punya satu ruang, satu jam, dan dua orang yang sama-sama takut.',
+          question: 'Siapa yang kamu temui lebih dulu?',
+          options: [
+            { id: 'harun', label: 'Temui Harun dan minta perlindungan resmi untuk akuntan.', result: 'Harun mau membuka nama Garda Nusa, tetapi ia meminta jaminan tertulis sebelum bicara.', trait: 'hati' },
+            { id: 'rina', label: 'Dengarkan Rina bersama tim dan buka catatannya.', result: 'Rina memberikan daftar warga yang menerima tekanan. Nama-nama itu menguatkan pola, bukan hanya cerita.', trait: 'terang' },
+            { id: 'prosedur', label: 'Minta keduanya mengikuti prosedur dan membuat laporan tertulis.', result: 'Semua tercatat rapi. Tidak ada yang merasa didahulukan, tetapi kepercayaan mereka belum sepenuhnya pulih.', trait: 'taat' }
+          ]
+        },
+        {
+          id: 'rekening', label: 'Adegan 03', title: 'Rekening di Luar Peta', place: 'Ruang Data · Kejaksaan Tinggi', time: 'Hari 184 · 22.15',
+          text: 'Ratna menemukan rekening Garda Nusa di sebuah bank daerah. Dana masuk melalui proyek konsultasi fiktif, lalu berpindah ke yayasan yang tidak memiliki kegiatan. Ada dua cara menutupnya: membekukan rekening sekarang atau membiarkannya terbuka untuk melihat siapa yang datang mengambil uang.',
+          question: 'Apa yang kamu pilih?',
+          options: [
+            { id: 'bekukan', label: 'Bekukan rekening dan amankan seluruh dokumen.', result: 'Uang berhenti bergerak. Bukti terselamatkan, tetapi satu nama besar tidak pernah datang ke bank.', trait: 'taat' },
+            { id: 'pantau', label: 'Pantau rekening dan siapkan jebakan transaksi.', result: 'Seorang kurir muncul dua hari kemudian. Kamu mendapatkan nama baru, tetapi risikonya ikut membesar.', trait: 'terang' },
+            { id: 'lindungi', label: 'Lindungi sumber data dan jangan sentuh rekening dulu.', result: 'Sumbermu tetap aman. Rekening bergerak, tetapi keterangan yang kamu pegang jauh lebih berharga.', trait: 'hati' }
+          ]
+        },
+        {
+          id: 'meja', label: 'Adegan 04', title: 'Meja Bundar', place: 'Ruang Rapat · Kejaksaan Agung', time: 'Hari 186 · 09.00',
+          text: 'Semua pihak duduk di meja yang sama: pengawas, tim penyidik, perwakilan warga, dan seorang kuasa hukum Garda Nusa. Di depanmu ada tiga map. Satu berisi bukti lengkap, satu berisi nama saksi, dan satu berisi surat perintah yang belum ditandatangani. Putusan terakhir tidak akan dibacakan oleh hakim.',
+          question: 'Bagaimana kamu menutup Berkas Bayangan?',
+          options: [
+            { id: 'buka', label: 'Buka semua temuan ke publik dan minta pengawasan bersama.', result: 'Tekanan publik menjadi pengawal baru. Berkas ini tidak lagi milik satu institusi saja.', trait: 'terang' },
+            { id: 'tutup', label: 'Tutup rapat berkas dan prioritaskan keselamatan saksi.', result: 'Nama-nama saksi tetap terlindung. Kebenaran tidak hilang, hanya disimpan sampai waktunya aman.', trait: 'hati' },
+            { id: 'serah', label: 'Serahkan seluruh berkas ke pengawas dan minta audit independen.', result: 'Berkas berpindah tangan. Kamu melepaskan kendali, tetapi membangun rantai pertanggungjawaban yang lebih panjang.', trait: 'taat' }
+          ]
+        }
+      ],
+      endings: [
+        { id: 'terang', title: 'Berkas yang Menyala', text: 'Kamu memilih membuka Berkas Bayangan ke publik. Garda Nusa menjadi nama yang tidak bisa lagi disembunyikan, dan warga Desa Suka Maju belajar bahwa putusan bukan akhir dari pengawasan.' },
+        { id: 'hati', title: 'Jejak yang Terlindung', text: 'Kamu memilih melindungi orang-orang yang membuat berkas ini hidup. Tidak semua nama masuk berita, tetapi setiap saksi yang selamat adalah kemenangan yang tidak bisa dihitung dengan angka.' },
+        { id: 'taat', title: 'Rantai yang Rapi', text: 'Kamu memilih menyerahkan berkas melalui jalur resmi. Prosesnya lebih lambat, tetapi setiap dokumen memiliki tanda tangan, setiap langkah memiliki pengawas, dan tidak ada kebenaran yang bergantung pada satu orang saja.' }
+      ],
+      disclaimer: 'Berkas Bayangan adalah epilog fiktif untuk pendidikan. Nama, tempat, dan peristiwa tidak merujuk orang atau instansi nyata.'
     },
     routeEnd: {
       dana: 'Jalur aliran dana yang kamu pilih membuat pemulihan aset menjadi lebih terukur: setiap rekening yang dibuka menutup satu celah bagi jaringan.',
@@ -587,6 +650,36 @@ window.GAME_DATA = {
         { t: 'Panitera Pengadilan', correct: false }
       ],
       why: 'Pra-penuntutan dilakukan oleh JPU untuk meneliti kelengkapan berkas sebelum pelimpahan ke pengadilan.'
+    },
+    {
+      q: 'Jenjang fungsional jaksa tertinggi dalam sembilan jenjang adalah...',
+      opts: [
+        { t: 'Jaksa Utama (IV/e)', correct: true },
+        { t: 'Jaksa Utama Madya (IV/d)', correct: false },
+        { t: 'Jaksa Agung Muda', correct: false },
+        { t: 'Ajun Jaksa Madya', correct: false }
+      ],
+      why: 'Jaksa Utama (IV/e) adalah jenjang tertinggi Jabatan Fungsional Jaksa; Jaksa Agung Muda adalah jabatan struktural, bukan jenjang fungsional.'
+    },
+    {
+      q: 'Wakil Jaksa Agung, Jaksa Agung Muda, dan Kepala Badan berada pada eselon...',
+      opts: [
+        { t: 'Eselon I.a', correct: true },
+        { t: 'Eselon I.b', correct: false },
+        { t: 'Eselon II.a', correct: false },
+        { t: 'Eselon III.a', correct: false }
+      ],
+      why: 'Menurut acuan eselonisasi Kejaksaan, Wakil Jaksa Agung, Jaksa Agung Muda, dan Kepala Badan adalah jabatan struktural Eselon I.a.'
+    },
+    {
+      q: 'Kepala Kejaksaan Negeri tipe A berada pada eselon...',
+      opts: [
+        { t: 'Eselon III.a', correct: true },
+        { t: 'Eselon II.a', correct: false },
+        { t: 'Eselon IV.a', correct: false },
+        { t: 'Eselon I.b', correct: false }
+      ],
+      why: 'Kepala Kejaksaan Negeri tipe A termasuk jabatan administrator Eselon III.a; tipe B berada pada Eselon III.b.'
     }
   ],
 
@@ -879,56 +972,56 @@ window.GAME_DATA = {
 
   stages: [
     {
-      id: 1, role: 'Jaksa Fungsional', icon: 'folder', title: 'Verifikasi Laporan', kicker: 'Intelijen & Klasifikasi',
+      id: 1, role: 'Ajun Jaksa', rank: 'Jaksa Ahli Pertama · Ajun Jaksa (III/b)', echelon: 'Fungsional', icon: 'folder', title: 'Verifikasi Laporan', kicker: 'Intelijen & Klasifikasi',
       desc: 'Laporan masyarakat menumpuk. Klasifikasikan setiap laporan ke bidang yang berwenang sebelum terlambat.',
       skill: 'Mengenal bidang Pidsus, Pidum, Datun, Intelijen, dan Pengawasan.'
     },
     {
-      id: 2, role: 'Kacabjari', icon: 'doc', title: 'Berkas Penuntutan', kicker: 'Penyusunan Berkas',
+      id: 2, role: 'Kacabjari', rank: 'Jaksa Pratama · Jaksa Ahli Muda (III/c)', echelon: 'Eselon IV.a', icon: 'doc', title: 'Berkas Penuntutan', kicker: 'Penyusunan Berkas',
       desc: 'Susun alat bukti yang sah dan tentukan pasal yang tepat untuk tiga berkas perkara.',
       skill: 'Memahami alat bukti dan kualifikasi pasal.'
     },
     {
-      id: 3, role: 'Kajari', icon: 'scale', title: 'Ruang Sidang', kicker: 'Uji Kompetensi',
-      desc: 'Penasihat hukum mengajukan bantahan. Jawab dua belas pertanyaan sebelum waktu habis.',
+      id: 3, role: 'Kajari', rank: 'Jaksa Muda · Jaksa Ahli Muda (III/d)', echelon: 'Eselon III.a', icon: 'scale', title: 'Ruang Sidang', kicker: 'Uji Kompetensi',
+      desc: 'Penasihat hukum mengajukan bantahan. Jawab lima belas pertanyaan sebelum waktu habis.',
       skill: 'Menguasai tugas, fungsi, dan asas Kejaksaan.'
     },
     {
-      id: 4, role: 'Wakajati', icon: 'gavel', title: 'Eksekusi & Pemulihan Aset', kicker: 'Pelaksanaan Putusan',
+      id: 4, role: 'Wakajati', rank: 'Jaksa Madya · Jaksa Ahli Madya (IV/a)', echelon: 'Eselon II.b', icon: 'gavel', title: 'Eksekusi & Pemulihan Aset', kicker: 'Pelaksanaan Putusan',
       desc: 'Cocokkan delapan pasangan putusan atau upaya hukum dengan tindakan eksekusi yang benar.',
       skill: 'Memahami upaya hukum dan pelaksanaan putusan.'
     },
     {
-      id: 5, role: 'Kajati', icon: 'search', title: 'Rekonstruksi Alur Perkara', kicker: 'Koordinasi Penuntutan',
+      id: 5, role: 'Kajati', rank: 'Jaksa Utama Pratama · Jaksa Ahli Madya (IV/b)', echelon: 'Eselon II.a', icon: 'search', title: 'Rekonstruksi Alur Perkara', kicker: 'Koordinasi Penuntutan',
       desc: 'Susun alur penanganan perkara pidana dari laporan masyarakat hingga eksekusi putusan.',
       skill: 'Memahami tahapan penyelidikan, penyidikan, penuntutan, dan eksekusi.'
     },
     {
-      id: 6, role: 'Jaksa Agung Muda', icon: 'check', title: 'Audit Berkas', kicker: 'Pengawasan Mutu',
+      id: 6, role: 'Jaksa Agung Muda', rank: 'Jaksa Utama Muda · Jaksa Ahli Madya (IV/c)', echelon: 'Eselon I.a', icon: 'check', title: 'Audit Berkas', kicker: 'Pengawasan Mutu',
       desc: 'Temukan pelanggaran prosedur dalam dua berkas perkara sebelum berkas itu merusak penuntutan.',
       skill: 'Menguasai kepatuhan prosedur, hak tersangka, dan rantai bukti.'
     },
     {
-      id: 7, role: 'Wakil Jaksa Agung', icon: 'shield', title: 'Manajemen Krisis', kicker: 'Kepemimpinan Operasional',
+      id: 7, role: 'Wakil Jaksa Agung', rank: 'Jaksa Utama Madya · Jaksa Ahli Utama (IV/d)', echelon: 'Eselon I.a', icon: 'shield', title: 'Manajemen Krisis', kicker: 'Kepemimpinan Operasional',
       desc: 'Ambil keputusan tepat dalam empat situasi krisis yang menguji integritas dan koordinasi.',
       skill: 'Mengelola risiko, integritas, komunikasi publik, dan keamanan data.'
     },
     {
-      id: 8, role: 'Jaksa Agung RI', icon: 'star', title: 'Sidang Paripurna', kicker: 'Ujian Akhir Karier',
+      id: 8, role: 'Jaksa Agung RI', rank: 'Pejabat Negara · Pimpinan Kejaksaan', echelon: 'Pimpinan', icon: 'star', title: 'Sidang Paripurna', kicker: 'Ujian Akhir Karier',
       desc: 'Hadapi ujian campuran dari seluruh jenjang. Buktikan penguasaan hukum dan kepemimpinanmu.',
       skill: 'Menguasai tugas, fungsi, struktur, dan etika Kejaksaan.'
     }
   ],
 
   ranks: [
-    { name: 'Jaksa Fungsional', short: 'Fungsional', desc: 'Jaksa yang melaksanakan tugas penuntutan dan tugas lain sesuai penugasan.' },
-    { name: 'Kepala Cabang Kejaksaan Negeri', short: 'Kacabjari', desc: 'Memimpin cabang kejaksaan negeri di wilayah kerja yang ditetapkan.' },
-    { name: 'Kepala Kejaksaan Negeri', short: 'Kajari', desc: 'Memimpin Kejaksaan Negeri di wilayah kabupaten/kota.' },
-    { name: 'Wakil Kepala Kejaksaan Tinggi', short: 'Wakajati', desc: 'Membantu Kepala Kejaksaan Tinggi mengoordinasikan penuntutan dan pengawasan.' },
-    { name: 'Kepala Kejaksaan Tinggi', short: 'Kajati', desc: 'Memimpin Kejaksaan Tinggi di wilayah provinsi.' },
-    { name: 'Jaksa Agung Muda', short: 'JAM', desc: 'Memimpin bidang tertentu di Kejaksaan Agung.' },
-    { name: 'Wakil Jaksa Agung', short: 'WJA', desc: 'Membantu Jaksa Agung dalam menjalankan tugas dan kewenangannya.' },
-    { name: 'Jaksa Agung Republik Indonesia', short: 'Jaksa Agung RI', desc: 'Pimpinan tertinggi Kejaksaan Republik Indonesia.' }
+    { name: 'Ajun Jaksa', short: 'Ajun Jaksa', rank: 'Jaksa Ahli Pertama · III/b', echelon: 'Fungsional', desc: 'Jaksa tahap awal yang melaksanakan tugas penuntutan dan tugas lain sesuai penugasan.' },
+    { name: 'Kepala Cabang Kejaksaan Negeri', short: 'Kacabjari', rank: 'Jaksa Pratama · III/c', echelon: 'Eselon IV.a', desc: 'Memimpin cabang kejaksaan negeri di wilayah kerja yang ditetapkan.' },
+    { name: 'Kepala Kejaksaan Negeri', short: 'Kajari', rank: 'Jaksa Muda · III/d', echelon: 'Eselon III.a', desc: 'Memimpin Kejaksaan Negeri tipe A di wilayah kabupaten/kota.' },
+    { name: 'Wakil Kepala Kejaksaan Tinggi', short: 'Wakajati', rank: 'Jaksa Madya · IV/a', echelon: 'Eselon II.b', desc: 'Membantu Kepala Kejaksaan Tinggi mengoordinasikan penuntutan dan pengawasan.' },
+    { name: 'Kepala Kejaksaan Tinggi', short: 'Kajati', rank: 'Jaksa Utama Pratama · IV/b', echelon: 'Eselon II.a', desc: 'Memimpin Kejaksaan Tinggi di wilayah provinsi.' },
+    { name: 'Jaksa Agung Muda', short: 'JAM', rank: 'Jaksa Utama Muda · IV/c', echelon: 'Eselon I.a', desc: 'Memimpin bidang tertentu di Kejaksaan Agung, seperti Pidum, Pidsus, Datun, Intelijen, atau Pengawasan.' },
+    { name: 'Wakil Jaksa Agung', short: 'WJA', rank: 'Jaksa Utama Madya · IV/d', echelon: 'Eselon I.a', desc: 'Membantu Jaksa Agung dalam menjalankan tugas dan kewenangannya.' },
+    { name: 'Jaksa Agung Republik Indonesia', short: 'Jaksa Agung RI', rank: 'Pejabat Negara', echelon: 'Pimpinan', desc: 'Pimpinan tertinggi Kejaksaan Republik Indonesia; diangkat dan diberhentikan Presiden.' }
   ],
 
   predikat: [
@@ -980,6 +1073,10 @@ window.GAME_DATA = {
     { id: 'strategy_terbuka', name: 'Ruang Terbuka', icon: 'eye', desc: 'Pilih strategi akhir terbuka.' },
     { id: 'strategy_terukur', name: 'Pulihkan Aset', icon: 'coins', desc: 'Pilih strategi akhir terukur.' },
     { id: 'strategy_terlindung', name: 'Perisai Terakhir', icon: 'shield', desc: 'Pilih strategi akhir terlindung.' },
+    { id: 'shadow_done', name: 'Berkas Bayangan', icon: 'folder', desc: 'Selesaikan empat adegan Berkas Bayangan.' },
+    { id: 'shadow_terang', name: 'Berkas Menyala', icon: 'eye', desc: 'Akhiri Berkas Bayangan dengan keterbukaan.' },
+    { id: 'shadow_hati', name: 'Jejak Terlindung', icon: 'shield', desc: 'Akhiri Berkas Bayangan dengan perlindungan.' },
+    { id: 'shadow_taat', name: 'Rantai Rapi', icon: 'scale', desc: 'Akhiri Berkas Bayangan melalui jalur resmi.' },
     { id: 'glossary_reader', name: 'Pembelajar', icon: 'book', desc: 'Buka Glosarium Adhyaksa.' }
   ],
 
@@ -1156,25 +1253,51 @@ window.GAME_DATA = {
     { term: 'Datun', tag: 'Bidang', def: 'Bidang Perdata dan Tata Usaha Negara yang mewakili negara di luar perkara pidana.' },
     { term: 'Intelijen', tag: 'Bidang', def: 'Bidang yang melakukan deteksi dini, pemetaan kerawanan, dan penyelidikan intelijen penegakan hukum.' },
     { term: 'Pengawasan', tag: 'Bidang', def: 'Bidang yang mengawasi pelaksanaan tugas, kode etik, dan disiplin jaksa serta pegawai kejaksaan.' },
-    { term: 'Tri Krama Adhyaksa', tag: 'Integritas', def: 'Tiga nilai dasar: Satya (kesetiaan pada kebenaran), Adhi (keutamaan), dan Wicaksana (bijaksana).' }
+    { term: 'Tri Krama Adhyaksa', tag: 'Integritas', def: 'Tiga nilai dasar: Satya (kesetiaan pada kebenaran), Adhi (keutamaan), dan Wicaksana (bijaksana).' },
+    { term: 'Jenjang Fungsional Jaksa', tag: 'Karier', def: 'Sembilan tingkat keahlian jaksa: Ajun Jaksa Madya, Ajun Jaksa, Jaksa Pratama, Jaksa Muda, Jaksa Madya, Jaksa Utama Pratama, Jaksa Utama Muda, Jaksa Utama Madya, dan Jaksa Utama.' },
+    { term: 'Eselon', tag: 'Karier', def: 'Tingkat jabatan struktural dalam birokrasi, dari Eselon I.a sampai Eselon V.a. Jaksa Agung adalah pejabat negara, bukan jabatan eselon.' }
   ],
 
   material: {
     intro: 'Kejaksaan Republik Indonesia adalah lembaga pemerintah yang melaksanakan kekuasaan negara di bidang penuntutan serta kewenangan lain berdasarkan undang-undang (Pasal 2 UU No. 16 Tahun 2004 jo. UU No. 11 Tahun 2021).',
     career: [
-      { h: 'Jaksa Fungsional', p: 'Melaksanakan tugas penuntutan dan tugas lain sesuai penugasan di satuan kerja.' },
-      { h: 'Kacabjari', p: 'Memimpin cabang kejaksaan negeri dan bertanggung jawab kepada Kepala Kejaksaan Negeri.' },
-      { h: 'Kajari', p: 'Memimpin Kejaksaan Negeri di wilayah kabupaten/kota.' },
-      { h: 'Wakajati', p: 'Membantu Kepala Kejaksaan Tinggi dalam mengoordinasikan penuntutan dan pengawasan.' },
-      { h: 'Kajati', p: 'Memimpin Kejaksaan Tinggi di wilayah provinsi.' },
-      { h: 'Jaksa Agung Muda', p: 'Memimpin bidang tertentu di Kejaksaan Agung, seperti Pidsus, Pidum, Datun, Intelijen, atau Pengawasan.' },
-      { h: 'Wakil Jaksa Agung', p: 'Membantu Jaksa Agung dalam menjalankan tugas dan kewenangannya.' },
-      { h: 'Jaksa Agung RI', p: 'Pimpinan tertinggi Kejaksaan Republik Indonesia.' }
+      { h: 'Ajun Jaksa', p: 'Jaksa Ahli Pertama, pangkat Ajun Jaksa (III/b). Titik awal karier fungsional jaksa di satuan kerja.' },
+      { h: 'Kacabjari', p: 'Kepala Cabang Kejaksaan Negeri, jabatan struktural Eselon IV.a; umumnya diisi Jaksa Pratama (III/c).' },
+      { h: 'Kajari', p: 'Kepala Kejaksaan Negeri tipe A, jabatan struktural Eselon III.a; diisi Jaksa Muda (III/d).' },
+      { h: 'Wakajati', p: 'Wakil Kepala Kejaksaan Tinggi, jabatan struktural Eselon II.b; diisi Jaksa Madya (IV/a).' },
+      { h: 'Kajati', p: 'Kepala Kejaksaan Tinggi, jabatan struktural Eselon II.a; diisi Jaksa Utama Pratama (IV/b).' },
+      { h: 'Jaksa Agung Muda', p: 'Jabatan struktural Eselon I.a; diisi Jaksa Utama Muda (IV/c) dan memimpin bidang di Kejaksaan Agung.' },
+      { h: 'Wakil Jaksa Agung', p: 'Jabatan struktural Eselon I.a; diisi Jaksa Utama Madya (IV/d) dan membantu Jaksa Agung.' },
+      { h: 'Jaksa Agung RI', p: 'Pejabat Negara dan pimpinan tertinggi Kejaksaan; diangkat dan diberhentikan oleh Presiden.' }
     ],
+    careerLadder: {
+      functional: [
+        { rank: 'Ajun Jaksa Madya', gol: 'III/a', group: 'Jaksa Ahli Pertama' },
+        { rank: 'Ajun Jaksa', gol: 'III/b', group: 'Jaksa Ahli Pertama' },
+        { rank: 'Jaksa Pratama', gol: 'III/c', group: 'Jaksa Ahli Muda' },
+        { rank: 'Jaksa Muda', gol: 'III/d', group: 'Jaksa Ahli Muda' },
+        { rank: 'Jaksa Madya', gol: 'IV/a', group: 'Jaksa Ahli Madya' },
+        { rank: 'Jaksa Utama Pratama', gol: 'IV/b', group: 'Jaksa Ahli Madya' },
+        { rank: 'Jaksa Utama Muda', gol: 'IV/c', group: 'Jaksa Ahli Madya' },
+        { rank: 'Jaksa Utama Madya', gol: 'IV/d', group: 'Jaksa Ahli Utama' },
+        { rank: 'Jaksa Utama', gol: 'IV/e', group: 'Jaksa Ahli Utama' }
+      ],
+      structural: [
+        { position: 'Wakil Jaksa Agung · Jaksa Agung Muda · Kepala Badan', echelon: 'Eselon I.a' },
+        { position: 'Staf Ahli Jaksa Agung', echelon: 'Eselon I.b' },
+        { position: 'Sekretaris JAM · Sekretaris Badan · Kepala Biro · Direktur · Inspektur · Kepala Pusat · Kepala Kejaksaan Tinggi', echelon: 'Eselon II.a' },
+        { position: 'Asisten Jaksa Agung · Koordinator pada JAM · Wakil Kepala Kejaksaan Tinggi', echelon: 'Eselon II.b' },
+        { position: 'Asisten pada Kejaksaan Tinggi · Kepala Bagian · Kepala Subdirektorat · Kepala Bidang · Inspektur Muda · Kepala Kejaksaan Negeri tipe A', echelon: 'Eselon III.a' },
+        { position: 'Kepala Kejaksaan Negeri tipe B · Kepala Bagian Tata Usaha pada Kejaksaan Tinggi · Koordinator pada Kejaksaan Tinggi', echelon: 'Eselon III.b' },
+        { position: 'Kepala Subbagian · Kepala Seksi · Kepala Subbidang · Pemeriksa · Kepala Cabang Kejaksaan Negeri', echelon: 'Eselon IV.a' },
+        { position: 'Kepala Urusan', echelon: 'Eselon V.a' }
+      ],
+      note: 'Acuan jenjang fungsional: Peraturan Kejaksaan No. 11 Tahun 2019 tentang Manajemen Karier Pegawai Kejaksaan. Acuan eselonisasi: Perpres No. 38 Tahun 2010; struktur dan nomenklatur dapat diperbarui sesuai regulasi terbaru. Jaksa Agung adalah pejabat negara, bukan jabatan eselon.'
+    },
     howto: [
       { h: '1. Verifikasi Laporan', p: 'Klasifikasikan laporan ke bidang Pidsus, Pidum, Datun, Intelijen, atau Pengawasan.' },
       { h: '2. Berkas Penuntutan', p: 'Pilih alat bukti sah dan tentukan pasal untuk tiga berkas perkara.' },
-      { h: '3. Ruang Sidang', p: 'Jawab dua belas pertanyaan tentang tugas dan fungsi Kejaksaan.' },
+      { h: '3. Ruang Sidang', p: 'Jawab lima belas pertanyaan tentang tugas, fungsi, jenjang, dan eselon Kejaksaan.' },
       { h: '4. Eksekusi & Pemulihan Aset', p: 'Cocokkan delapan pasangan putusan dengan tindakan eksekusi.' },
       { h: '5. Rekonstruksi Alur Perkara', p: 'Susun delapan tahap penanganan perkara dari laporan hingga eksekusi.' },
       { h: '6. Audit Berkas', p: 'Tandai pelanggaran prosedur dalam dua berkas perkara.' },
@@ -1187,7 +1310,9 @@ window.GAME_DATA = {
       { h: '13. Jejak Keadilan & Dilema Adhyaksa', p: 'Berkas Nusa Karya menghubungkan delapan jenjang. Setiap bab punya dilema etika dan hukum; pilihanmu membentuk Jejak Integritas dan salah satu dari tiga akhir cerita.' },
       { h: '14. Karier Baru+', p: 'Setelah delapan tahap selesai, mulai karier baru dengan Prestise. Lencana, rekor, dan statistik utama tetap; skor tahap, cerita, dan dilema dimulai ulang dengan integritas awal yang lebih tinggi.' },
       { h: '15. Cabang Investigasi', p: 'Setelah Bab 04, pilih Aliran Dana, Perlindungan Saksi, atau Jejak Politik. Pilihan ini mengubah teks Bab 05–08, menambah lencana jalur, dan memberi paragraf epilog khusus.' },
-      { h: '16. Strategi Akhir', p: 'Setelah Bab 06, pilih sikap Terbuka, Terukur, atau Terlindung. Strategi ini mengubah Bab 07–08, menambah lencana strategi, dan melengkapi epilog bersama jalur investigasimu.' }
+      { h: '16. Strategi Akhir', p: 'Setelah Bab 06, pilih sikap Terbuka, Terukur, atau Terlindung. Strategi ini mengubah Bab 07–08, menambah lencana strategi, dan melengkapi epilog bersama jalur investigasimu.' },
+      { h: '17. Berkas Bayangan', p: 'Setelah Bab 08, buka Berkas Bayangan di Berkas Cerita. Empat adegan, tiga pilihan sikap, dan tiga akhir tambahan menanti.' },
+      { h: '18. Jenjang & Eselon', p: 'Buka Materi untuk melihat sembilan jenjang fungsional jaksa, jabatan struktural, dan eselon I–V. Delapan tahap permainan adalah versi terkompresi dari lintasan itu.' }
     ],
     duties: [
       { h: 'Penuntutan', p: 'Melakukan penuntutan perkara pidana di pengadilan sebagai Jaksa Penuntut Umum.' },
