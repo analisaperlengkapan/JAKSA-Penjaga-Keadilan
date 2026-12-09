@@ -681,6 +681,92 @@
         { id: 'batal', title: 'Putusan yang Batal', text: 'Banding membatalkan sebagian putusan. Jaringan kembali bergerak, dan korban harus menunggu babak hukum berikutnya.' }
       ],
       disclaimer: 'Berkas Merah Muda: Banding adalah cerita fiktif tentang proses banding. Tidak merujuk orang atau instansi nyata.'
+    },
+    {
+      id: 'hukum', title: 'Berkas Merah Muda: Dakwaan 2026', color: 'Merah Muda', bidang: 'Pidana Khusus · Hukum Baru',
+      kicker: 'Berkas Lanjutan XV · Hukum Baru',
+      intro: 'Tahun berganti. Sejak 2 Januari 2026, KUHP baru dan KUHAP baru berlaku. Berkas Nusa Karya harus dibuka kembali dengan kacamata hukum baru: korporasi sebagai subjek pidana, keadilan restoratif yang tidak berlaku untuk korupsi, pengakuan bersalah yang terbatas, bukti elektronik, dan pemulihan aset.',
+      locked: 'Berkas Dakwaan 2026 terbuka setelah Berkas Banding selesai.',
+      axes: ['kepatuhan', 'keadilan'],
+      axisLabels: ['Kepatuhan Hukum', 'Keadilan'],
+      scenes: [
+        {
+          id: 'pasal', label: 'Adegan 01', title: 'Pasal Baru', place: 'Ruang Kerja Jaksa · Meja Dakwaan', time: 'Hari 560 · 08.00',
+          text: 'Berkas lama menyebut Pasal 2 ayat (1) dan Pasal 3 UU Tipikor. Namun perbuatan itu terjadi setelah 2 Januari 2026. KUHP baru sudah berlaku, dan Pasal 622 KUHP mencabut inti pasal-pasal lama itu. Di meja ada tiga rumusan dakwaan.',
+          question: 'Rumusan mana yang paling tepat?',
+          options: [
+            { id: 'pasal603', label: 'Pasal 603 KUHP jo. Pasal 45–49 KUHP untuk korporasi.', result: 'Dakwaan menyasar korporasi dan pengurus. Unsur memperkaya korporasi serta kerugian negara dapat dibuktikan.', kepatuhan: 2, keadilan: 1 },
+            { id: 'pasal604', label: 'Pasal 604 KUHP untuk penyalahgunaan kewenangan pejabat.', result: 'Pasal 604 tepat untuk pejabat, tetapi belum menyentuh korporasi yang menikmati dana.', kepatuhan: 1, keadilan: 2 },
+            { id: 'tipikor', label: 'Pasal 2 ayat (1) dan Pasal 3 UU Tipikor seperti berkas lama.', result: 'Dakwaan memakai pasal yang sudah dicabut. Pengacara terdakwa langsung menyerang dasar hukumnya.', kepatuhan: 1, keadilan: 1 }
+          ]
+        },
+        {
+          id: 'korporasi', label: 'Adegan 02', title: 'Korporasi', place: 'Ruang Audit · Peta Aliran Dana', time: 'Hari 563 · 13.00',
+          text: 'PT Nusa Karya Energi menerima dana proyek, membayar bonus pengurus, dan tidak pernah menjalankan program yang dijanjikan. Direktur mengatakan itu “keputusan pribadi”, bukan kebijakan perusahaan.',
+          question: 'Unsur Pasal 48 KUHP mana yang kamu buktikan?',
+          options: [
+            { id: 'kebijakan', label: 'Dana diterima sebagai kebijakan korporasi dan dinikmati perusahaan.', result: 'Rapat direksi, anggaran, dan rekening perusahaan menunjukkan kebijakan. Pertanggungjawaban korporasi menguat.', kepatuhan: 2, keadilan: 1 },
+            { id: 'manfaat', label: 'Korporasi memperoleh keuntungan melawan hukum dan membiarkan tindak pidana.', result: 'Keuntungan korporasi terbukti. Namun peran pengurus dalam kebijakan belum sejelas dokumen pertama.', kepatuhan: 1, keadilan: 2 },
+            { id: 'direktur', label: 'Cukup jerat direktur; korporasi tidak perlu dijadikan terdakwa.', result: 'Direktur bisa dijerat. Namun korporasi tetap hidup dan menikmati hasilnya.', kepatuhan: 1, keadilan: 1 }
+          ]
+        },
+        {
+          id: 'restoratif', label: 'Adegan 03', title: 'Restorative Justice', place: 'Ruang Mediasi · Meja Bundar', time: 'Hari 567 · 10.00',
+          text: 'Seorang jaksa muda mengusulkan keadilan restoratif. Perusahaan bersedia mengembalikan dana dan meminta maaf. Korban menunggu. Di layar, Pasal 82 KUHAP 2025 terbuka.',
+          question: 'Apa jawabanmu?',
+          options: [
+            { id: 'tolak', label: 'Tolak: Pasal 82 huruf c KUHAP mengecualikan tindak pidana korupsi.', result: 'Usulan ditolak dengan dasar hukum jelas. Korban tetap mendapat jalur restitusi, tetapi perkara tidak dihentikan.', kepatuhan: 2, keadilan: 1 },
+            { id: 'korban', label: 'Dengar korban lebih dulu sebelum memutuskan.', result: 'Korban merasa didengar. Namun keadilan restoratif tetap tidak dapat dipakai untuk korupsi.', kepatuhan: 1, keadilan: 2 },
+            { id: 'terima', label: 'Terima agar uang negara cepat kembali.', result: 'Uang kembali, tetapi perkara korupsi ditutup tanpa dasar. Preseden buruk bagi negara.', kepatuhan: 1, keadilan: 1 }
+          ]
+        },
+        {
+          id: 'pengakuan', label: 'Adegan 04', title: 'Pengakuan Bersalah', place: 'Ruang Tunggu Sidang · Pintu Samping', time: 'Hari 571 · 09.30',
+          text: 'Pengacara terdakwa menawarkan jalur pengakuan bersalah. Ia menyebut Pasal 78 KUHAP 2025 dan menjanjikan sidang singkat. Ancaman pidana korupsi dalam dakwaan adalah 20 tahun.',
+          question: 'Apakah kamu menerima?',
+          options: [
+            { id: 'tolak', label: 'Tolak: Pasal 78 membatasi pada ancaman paling lama 5 tahun.', result: 'Permohonan ditolak. Jalur biasa dipakai, dan hak terdakwa tetap dilindungi.', kepatuhan: 2, keadilan: 1 },
+            { id: 'pisah', label: 'Periksa apakah ada perkara ringan lain yang memenuhi syarat.', result: 'Tidak ada perkara ringan yang bisa dipisah. Waktu terpakai, tetapi analisis hukumnya teliti.', kepatuhan: 1, keadilan: 2 },
+            { id: 'terima', label: 'Terima agar sidang cepat selesai.', result: 'Sidang dipercepat dengan dasar yang salah. Putusan berisiko dibatalkan.', kepatuhan: 1, keadilan: 1 }
+          ]
+        },
+        {
+          id: 'elektronik', label: 'Adegan 05', title: 'Bukti Elektronik', place: 'Laboratorium Forensik Digital', time: 'Hari 575 · 14.00',
+          text: 'Ada percakapan WhatsApp, surel, dan rekaman rapat digital. Sebagian hanya berupa tangkapan layar. KUHAP 2025 mengakui bukti elektronik, tetapi menuntut autentisitas dan perolehan yang sah.',
+          question: 'Bagaimana kamu menguatkan bukti digital?',
+          options: [
+            { id: 'autentikasi', label: 'Forensik hash, metadata, dan berita acara pengambilan barang bukti.', result: 'Autentisitas terbukti. Namun prosesnya memakan waktu dan biaya.', kepatuhan: 2, keadilan: 1 },
+            { id: 'saksi', label: 'Lengkapi dengan saksi yang mengelola sistem dan ahli digital.', result: 'Kesaksian menguatkan konteks. Namun sebagian metadata belum diperiksa.', kepatuhan: 1, keadilan: 2 },
+            { id: 'screenshot', label: 'Gunakan tangkapan layar yang beredar di grup.', result: 'Tangkapan layar mudah diserang sebagai tidak autentik. Hakim dapat menolaknya.', kepatuhan: 1, keadilan: 1 }
+          ]
+        },
+        {
+          id: 'aset', label: 'Adegan 06', title: 'Pemulihan Aset', place: 'Ruang Pemulihan Aset · Peta Rekening', time: 'Hari 579 · 11.00',
+          text: 'Aset perusahaan tersebar di tiga rekening dan satu properti. Pihak ketiga mengajukan praperadilan atas pemblokiran. Korban menuntut restitusi. Negara menuntut kerugian kembali.',
+          question: 'Apa langkah pemulihan asetmu?',
+          options: [
+            { id: 'lacak', label: 'Lacak, blokir, dan sita dengan dasar Pasal 30A UU Kejaksaan serta Pasal 607 KUHP.', result: 'Aset diamankan dan praperadilan dijawab dengan bukti. Namun proses restitusi korban belum selesai.', kepatuhan: 2, keadilan: 1 },
+            { id: 'korban', label: 'Prioritaskan restitusi korban dan pemulihan negara.', result: 'Korban mendapat kepastian. Namun sebagian aset belum tersita dan masih bisa berpindah.', kepatuhan: 1, keadilan: 2 },
+            { id: 'tunda', label: 'Tunda pemulihan aset sampai putusan berkekuatan hukum tetap.', result: 'Tidak ada risiko prosedur. Namun aset bisa hilang dan korban menunggu lebih lama.', kepatuhan: 1, keadilan: 1 }
+          ]
+        },
+        {
+          id: 'hukum', label: 'Adegan 07', title: 'Dakwaan 2026', place: 'Ruang Sidang · Meja Dakwaan Baru', time: 'Hari 585 · 09.00',
+          text: 'Dakwaan baru harus berdiri di atas KUHP 2023 dan KUHAP 2025, tanpa mengorbankan korban. Tiga versi terakhir ada di meja: preseden, formalitas, atau kekosongan hukum.',
+          question: 'Versi mana yang kamu tanda tangani?',
+          options: [
+            { id: 'preseden', label: 'Dakwaan korporasi, bukti elektronik yang autentik, dan pemulihan korban.', result: 'Dakwaan kuat dan manusiawi. Hakim, korban, dan publik melihat hukum baru bekerja.', kepatuhan: 2, keadilan: 1 },
+            { id: 'formal', label: 'Dakwaan yang paling aman secara formal, tanpa banyak menyentuh korban.', result: 'Dakwaan lolos uji formal. Namun korban merasa hanya menjadi lampiran berkas.', kepatuhan: 1, keadilan: 2 },
+            { id: 'kosong', label: 'Dakwaan lama yang sudah dicabut, demi mengejar hukuman berat.', result: 'Semangatnya kuat, tetapi dasar hukumnya rapuh. Pengadilan dapat menyatakan dakwaan tidak sah.', kepatuhan: 1, keadilan: 1 }
+          ]
+        }
+      ],
+      endings: [
+        { id: 'preseden', title: 'Preseden Baru', text: 'Kepatuhan hukum dan keadilan berjalan bersama. Dakwaan memakai Pasal 603 KUHP dan pertanggungjawaban korporasi, bukti elektronik diautentikasi, korupsi tidak dipaksa masuk keadilan restoratif, dan aset dikembalikan kepada negara serta korban.' },
+        { id: 'formal', title: 'Formalitas Baru', text: 'Dakwaan lolos uji formal, tetapi korban hanya menjadi catatan di belakang berkas. Hukum baru dipakai dengan benar, tetapi keadilan baru sampai setengah jalan.' },
+        { id: 'kosong', title: 'Kekosongan Hukum', text: 'Dakwaan dibangun di atas pasal lama yang sudah dicabut. Pengadilan menolak sebagian dakwaan, dan berkas Nusa Karya kembali menjadi pelajaran tentang pentingnya membaca perubahan hukum.' }
+      ],
+      disclaimer: 'Berkas Merah Muda: Dakwaan 2026 adalah cerita fiktif untuk edukasi hukum. Tidak merujuk orang atau instansi nyata, dan bukan nasihat hukum.'
     }
   ];
 

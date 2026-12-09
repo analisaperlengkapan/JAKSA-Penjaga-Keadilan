@@ -201,7 +201,7 @@
       black: { choices: {} },
       red: { choices: {} },
       yellow: { choices: {}, route: '' },
-      colorArcs: { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} }, redtua: { choices: {} }, putih: { choices: {} }, buronan: { choices: {} }, tikus: { choices: {} }, audit: { choices: {} }, jaringan: { choices: {} }, banding: { choices: {} } }
+      colorArcs: { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} }, redtua: { choices: {} }, putih: { choices: {} }, buronan: { choices: {} }, tikus: { choices: {} }, audit: { choices: {} }, jaringan: { choices: {} }, banding: { choices: {} }, hukum: { choices: {} } }
     };
     try {
       var raw = localStorage.getItem(STORE_KEY);
@@ -423,6 +423,10 @@
       case 'banding_kuat': return !!arcEnding('banding') && arcEnding('banding').id === 'kuat';
       case 'banding_teknis': return !!arcEnding('banding') && arcEnding('banding').id === 'teknis';
       case 'banding_batal': return !!arcEnding('banding') && arcEnding('banding').id === 'batal';
+      case 'hukum_done': return arcDone('hukum') === 7;
+      case 'hukum_preseden': return !!arcEnding('hukum') && arcEnding('hukum').id === 'preseden';
+      case 'hukum_formal': return !!arcEnding('hukum') && arcEnding('hukum').id === 'formal';
+      case 'hukum_kosong': return !!arcEnding('hukum') && arcEnding('hukum').id === 'kosong';
       case 'glossary_reader': return !!state.stats.glossaryOpened;
       default: return false;
     }
@@ -4266,7 +4270,7 @@
       state.black = { choices: {} };
       state.red = { choices: {} };
       state.yellow = { choices: {}, route: '' };
-      state.colorArcs = { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} }, redtua: { choices: {} }, putih: { choices: {} }, buronan: { choices: {} }, tikus: { choices: {} }, audit: { choices: {} }, jaringan: { choices: {} }, banding: { choices: {} } };
+      state.colorArcs = { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} }, redtua: { choices: {} }, putih: { choices: {} }, buronan: { choices: {} }, tikus: { choices: {} }, audit: { choices: {} }, jaringan: { choices: {} }, banding: { choices: {} }, hukum: { choices: {} } };
       state.special = [null, null, null];
       state.special2 = [null, null, null];
       state.special2Unlocked = false;
@@ -4319,7 +4323,7 @@
       state.black = { choices: {} };
       state.red = { choices: {} };
       state.yellow = { choices: {}, route: '' };
-      state.colorArcs = { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} }, redtua: { choices: {} }, putih: { choices: {} }, buronan: { choices: {} }, tikus: { choices: {} }, audit: { choices: {} }, jaringan: { choices: {} }, banding: { choices: {} } };
+      state.colorArcs = { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} }, redtua: { choices: {} }, putih: { choices: {} }, buronan: { choices: {} }, tikus: { choices: {} }, audit: { choices: {} }, jaringan: { choices: {} }, banding: { choices: {} }, hukum: { choices: {} } };
       save();
       closeModal();
       renderMap();
@@ -4356,11 +4360,21 @@
       '<div class="mat-grid">' + m.units.map(function (d) {
         return '<div class="mat-item"><h4>' + d.h + '</h4><p>' + d.p + '</p></div>';
       }).join('') + '</div>' +
+      '<h3>Pembaruan Hukum 2026</h3>' +
+      '<p class="modal-lede">' + m.legalUpdates.intro + '</p>' +
+      '<div class="mat-grid legal-grid">' + m.legalUpdates.items.map(function (item) {
+        return '<article class="mat-item legal-item">' +
+          '<div class="legal-head"><h4>' + item.law + '</h4><span class="count-chip">' + item.effective + '</span></div>' +
+          '<ul class="help-list">' + item.points.map(function (point) { return '<li>' + point + '</li>'; }).join('') + '</ul>' +
+          '<a class="legal-source" href="' + item.source + '" target="_blank" rel="noopener noreferrer">' + item.sourceLabel + ' ↗</a>' +
+        '</article>';
+      }).join('') + '</div>' +
+      '<p class="mat-note">' + m.legalUpdates.note + '</p>' +
       '<h3>Cara bermain</h3>' +
       '<ul class="help-list">' + m.howto.map(function (h) {
         return '<li><strong>' + h.h + '</strong> — ' + h.p + '</li>';
       }).join('') + '</ul>' +
-      '<p class="mat-note">Acuan: UU No. 16 Tahun 2004 tentang Kejaksaan Republik Indonesia jo. UU No. 11 Tahun 2021. Game ini dibuat untuk edukasi dan bukan simulasi hukum resmi.</p>';
+      '<p class="mat-note">Acuan: UU No. 16 Tahun 2004 jo. UU No. 11 Tahun 2021 tentang Kejaksaan RI; UU No. 1 Tahun 2023 (KUHP); UU No. 20 Tahun 2025 (KUHAP); UU No. 1 Tahun 2026 (Penyesuaian Pidana); Perja No. 15 Tahun 2020. Game ini edukasi, bukan nasihat hukum.</p>';
   }
 
   function progressHtml() {
@@ -4450,7 +4464,7 @@
         '</div>' +
       '</div>' +
       '<div class="gloss-list" id="gloss-list">' + items + '</div>' +
-      '<p class="mat-note">Acuan: UU No. 16 Tahun 2004 jo. UU No. 11 Tahun 2021 tentang Kejaksaan RI, KUHAP, dan bahan edukasi Kejaksaan. Bukan nasihat hukum.</p>';
+      '<p class="mat-note">Acuan: UU No. 16 Tahun 2004 jo. UU No. 11 Tahun 2021; UU No. 1 Tahun 2023 (KUHP); UU No. 20 Tahun 2025 (KUHAP); UU No. 1 Tahun 2026; Perja No. 15 Tahun 2020. Bukan nasihat hukum.</p>';
   }
 
   function bindGlossary() {

@@ -1,5 +1,7 @@
 /* Data edukatif bertema tugas & fungsi Kejaksaan Republik Indonesia.
-   Acuan: UU No. 16 Tahun 2004 jo. UU No. 11 Tahun 2021 tentang Kejaksaan RI. */
+   Acuan: UU No. 16 Tahun 2004 jo. UU No. 11 Tahun 2021 tentang Kejaksaan RI;
+   UU No. 1 Tahun 2023 (KUHP); UU No. 20 Tahun 2025 (KUHAP);
+   UU No. 1 Tahun 2026 (Penyesuaian Pidana); Perja No. 15 Tahun 2020. */
 window.GAME_DATA = {
   areas: [
     {
@@ -23,7 +25,7 @@ window.GAME_DATA = {
   story: {
     title: 'Jejak Keadilan',
     subtitle: 'Berkas Nusa Karya',
-    tagline: 'Satu laporan dari desa, delapan posisi playable, sembilan jenjang fungsional, tiga jalur investigasi, tiga strategi akhir, Berkas Bayangan, Berkas Hitam, Berkas Merah, Berkas Kuning, Berkas Biru, Berkas Hijau, Berkas Kuning Tua, Berkas Merah Tua, Berkas Putih, Berkas Buronan, Berkas Tikus Kantor, Berkas Audit Total, Berkas Sidang Jaringan, Berkas Banding, dan pilihan-pilihan yang menentukan akhir cerita.',
+    tagline: 'Satu laporan dari desa, delapan posisi playable, sembilan jenjang fungsional, tiga jalur investigasi, tiga strategi akhir, Berkas Bayangan, Berkas Hitam, Berkas Merah, Berkas Kuning, Berkas Biru, Berkas Hijau, Berkas Kuning Tua, Berkas Merah Tua, Berkas Putih, Berkas Buronan, Berkas Tikus Kantor, Berkas Audit Total, Berkas Sidang Jaringan, Berkas Banding, Berkas Dakwaan 2026, dan pilihan-pilihan yang menentukan akhir cerita.',
     disclaimer: 'Cerita fiktif untuk edukasi. Nama, tempat, dan peristiwa tidak merujuk orang atau instansi nyata.',
     prologue: {
       label: 'Prolog · Senin, 05.40',
@@ -775,9 +777,9 @@ window.GAME_DATA = {
         { t: 'Kabar WhatsApp yang beredar di grup warga', valid: false, why: 'Informasi tanpa verifikasi, bukan alat bukti.' }
       ],
       articles: [
-        { t: 'Pasal 2 ayat (1) jo. Pasal 18 UU Tipikor', correct: true, why: 'Unsur memperkaya diri secara melawan hukum dengan menyalahgunakan kewenangan terpenuhi.' },
-        { t: 'Pasal 362 KUHP tentang pencurian', correct: false, why: 'Bukan pencurian: pelaku memiliki kewenangan formal atas anggaran, tetapi menyalahgunakannya.' },
-        { t: 'Pasal 372 KUHP tentang penggelapan', correct: false, why: 'Perbuatan lebih tepat dikualifikasi sebagai korupsi karena ada penyalahgunaan kewenangan dan kerugian negara.' }
+        { t: 'Pasal 603 KUHP tentang korupsi', correct: true, why: 'Unsur memperkaya diri secara melawan hukum dan merugikan keuangan negara terpenuhi. Pasal 2 ayat (1) UU Tipikor dicabut oleh Pasal 622 KUHP.' },
+        { t: 'Pasal 604 KUHP tentang penyalahgunaan kewenangan', correct: false, why: 'Pasal 604 juga relevan, tetapi fakta menekankan pengambilan uang ke rekening pribadi; dakwaan utama lebih tepat memakai Pasal 603.' },
+        { t: 'Pasal 362 KUHP tentang pencurian', correct: false, why: 'Bukan pencurian: pelaku memiliki kewenangan formal atas anggaran, tetapi menyalahgunakannya.' }
       ]
     },
     {
@@ -798,7 +800,7 @@ window.GAME_DATA = {
       articles: [
         { t: 'Pasal 112 ayat (2) UU No. 35 Tahun 2009 tentang Narkotika', correct: true, why: 'Menguasai atau menyimpan narkotika golongan I memenuhi unsur Pasal 112.' },
         { t: 'Pasal 362 KUHP tentang pencurian', correct: false, why: 'Tidak ada unsur pengambilan barang milik orang lain.' },
-        { t: 'Pasal 2 UU Tipikor', correct: false, why: 'Tidak ada penyalahgunaan kewenangan atau kerugian keuangan negara.' }
+        { t: 'Pasal 603 KUHP', correct: false, why: 'Tidak ada penyalahgunaan kewenangan atau kerugian keuangan negara.' }
       ]
     },
     {
@@ -817,7 +819,7 @@ window.GAME_DATA = {
         { t: 'Dokumen keuangan tanpa tanda tangan dan tidak dapat diverifikasi', valid: false, why: 'Dokumen yang tidak dapat diverifikasi tidak layak dijadikan alat bukti.' }
       ],
       articles: [
-        { t: 'Pasal 3 UU No. 8 Tahun 2010 tentang TPPU', correct: true, why: 'Unsur menyembunyikan atau menyamarkan asal-usul harta kekayaan hasil tindak pidana terpenuhi.' },
+        { t: 'Pasal 607 KUHP tentang pencucian uang', correct: true, why: 'Unsur menyembunyikan atau menyamarkan asal-usul harta kekayaan hasil tindak pidana terpenuhi.' },
         { t: 'Pasal 378 KUHP tentang penipuan', correct: false, why: 'Penipuan dapat menjadi tindak pidana asal, tetapi fokus berkas ini adalah pencucian uangnya.' },
         { t: 'Pasal 372 KUHP tentang penggelapan', correct: false, why: 'Dana tidak dititipkan kepada tersangka, melainkan dihimpun melalui investasi fiktif.' }
       ]
@@ -1261,6 +1263,66 @@ window.GAME_DATA = {
         { t: 'Melaksanakan eksekusi putusan', correct: false }
       ],
       why: 'Intelijen Kejaksaan melakukan deteksi dini, pemetaan kerawanan, dan penyelidikan intelijen.'
+    },
+    {
+      q: 'KUHAP yang berlaku sejak 2 Januari 2026 adalah...',
+      opts: [
+        { t: 'UU No. 20 Tahun 2025', correct: true },
+        { t: 'UU No. 8 Tahun 1981', correct: false },
+        { t: 'UU No. 1 Tahun 2023', correct: false },
+        { t: 'UU No. 11 Tahun 2021', correct: false }
+      ],
+      why: 'UU No. 20 Tahun 2025 tentang KUHAP berlaku 2 Januari 2026 dan mencabut UU No. 8 Tahun 1981.'
+    },
+    {
+      q: 'Mengapa tindak pidana korupsi tidak dapat diselesaikan dengan keadilan restoratif?',
+      opts: [
+        { t: 'Karena Pasal 82 huruf c KUHAP 2025 mengecualikan korupsi', correct: true },
+        { t: 'Karena korupsi bukan tindak pidana', correct: false },
+        { t: 'Karena korupsi hanya boleh diselesaikan secara perdata', correct: false },
+        { t: 'Karena keadilan restoratif hanya untuk perkara perdata', correct: false }
+      ],
+      why: 'KUHAP 2025 Pasal 82 huruf c secara tegas mengecualikan tindak pidana korupsi dari mekanisme keadilan restoratif.'
+    },
+    {
+      q: 'Jalur pengakuan bersalah dalam KUHAP 2025 Pasal 78 dibatasi untuk...',
+      opts: [
+        { t: 'Tindak pidana pertama dengan ancaman paling lama 5 tahun atau denda kategori V', correct: true },
+        { t: 'Semua tindak pidana tanpa batas ancaman', correct: false },
+        { t: 'Hanya tindak pidana korupsi', correct: false },
+        { t: 'Hanya perkara yang sudah berkekuatan hukum tetap', correct: false }
+      ],
+      why: 'Pasal 78 membatasi pengakuan bersalah pada tindak pidana pertama dengan ancaman paling lama 5 tahun atau denda kategori V, dan/atau kesediaan membayar ganti rugi/restitusi.'
+    },
+    {
+      q: 'Agar rekaman percakapan digital dapat menjadi alat bukti, KUHAP 2025 menekankan...',
+      opts: [
+        { t: 'Autentisitas dan cara perolehan yang tidak melawan hukum', correct: true },
+        { t: 'Cukup diunggah ke media sosial', correct: false },
+        { t: 'Cukup satu tangkapan layar tanpa metadata', correct: false },
+        { t: 'Tidak perlu diperiksa hakim', correct: false }
+      ],
+      why: 'Pasal 235 dan Pasal 242 KUHAP 2025 mengakui bukti elektronik, tetapi autentisitas dan cara perolehannya harus dapat dibuktikan.'
+    },
+    {
+      q: 'Pertanggungjawaban pidana korporasi dalam KUHP 2023 diatur antara lain dalam...',
+      opts: [
+        { t: 'Pasal 45–49 KUHP', correct: true },
+        { t: 'Pasal 184 KUHAP lama', correct: false },
+        { t: 'Pasal 362 KUHP', correct: false },
+        { t: 'Pasal 30A UU Kejaksaan', correct: false }
+      ],
+      why: 'Pasal 45–49 KUHP 2023 mengatur korporasi sebagai subjek tindak pidana, perbuatan oleh pengurus/pemilik manfaat, dan syarat pertanggungjawabannya.'
+    },
+    {
+      q: 'UU No. 1 Tahun 2026 tentang Penyesuaian Pidana tetap mempertahankan pidana minimum khusus untuk...',
+      opts: [
+        { t: 'Korupsi, terorisme, TPPU, dan HAM berat', correct: true },
+        { t: 'Semua tindak pidana', correct: false },
+        { t: 'Hanya pelanggaran lalu lintas', correct: false },
+        { t: 'Hanya tindak pidana ringan', correct: false }
+      ],
+      why: 'Pasal I UU 1/2026 menghapus minimum khusus, tetapi mengecualikan HAM berat, terorisme, korupsi, dan pencucian uang.'
     }
   ],
 
@@ -1426,6 +1488,10 @@ window.GAME_DATA = {
     { id: 'banding_kuat', name: 'Putusan yang Kuat', icon: 'scale', desc: 'Seimbangkan ketahanan dan keadilan di Berkas Banding.' },
     { id: 'banding_teknis', name: 'Kemenangan Teknis', icon: 'doc', desc: 'Akhiri Berkas Banding dengan putusan yang bertahan secara teknis.' },
     { id: 'banding_batal', name: 'Putusan yang Batal', icon: 'alert', desc: 'Akhiri Berkas Banding dengan putusan yang dibatalkan.' },
+    { id: 'hukum_done', name: 'Berkas Dakwaan 2026', icon: 'folder', desc: 'Selesaikan tujuh adegan Berkas Merah Muda: Dakwaan 2026.' },
+    { id: 'hukum_preseden', name: 'Preseden Baru', icon: 'scale', desc: 'Seimbangkan kepatuhan hukum dan keadilan di Berkas Dakwaan 2026.' },
+    { id: 'hukum_formal', name: 'Formalitas Baru', icon: 'doc', desc: 'Akhiri Berkas Dakwaan 2026 dengan kemenangan formal.' },
+    { id: 'hukum_kosong', name: 'Kekosongan Hukum', icon: 'alert', desc: 'Akhiri Berkas Dakwaan 2026 dengan dakwaan yang rapuh.' },
     { id: 'glossary_reader', name: 'Pembelajar', icon: 'book', desc: 'Buka Glosarium Adhyaksa.' }
   ],
 
@@ -1464,18 +1530,18 @@ window.GAME_DATA = {
         { t: 'Menghentikan perkara karena ada tekanan', correct: false },
         { t: 'Menunggu putusan sebelum menyusun dakwaan', correct: false }
       ], why: 'Berkas lengkap menjadi dasar penuntut umum menyusun dakwaan dan melimpahkan perkara ke pengadilan.' },
-      { q: 'Pasal yang paling tepat untuk penyalahgunaan wewenang yang merugikan keuangan negara adalah...', opts: [
-        { t: 'Pasal 2 atau Pasal 3 UU Tipikor', correct: true },
+      { q: 'Pasal yang paling tepat untuk penyalahgunaan wewenang yang merugikan keuangan negara setelah 2 Januari 2026 adalah...', opts: [
+        { t: 'Pasal 604 KUHP', correct: true },
+        { t: 'Pasal 2 atau Pasal 3 UU Tipikor', correct: false },
         { t: 'Pasal 351 KUHP', correct: false },
-        { t: 'Pasal 378 KUHP', correct: false },
-        { t: 'Pasal 263 KUHP', correct: false }
-      ], why: 'Pasal 2 dan Pasal 3 UU Tipikor mengatur penyalahgunaan wewenang dan kerugian keuangan negara.' },
+        { t: 'Pasal 378 KUHP', correct: false }
+      ], why: 'Pasal 604 KUHP mengatur penyalahgunaan kewenangan yang menguntungkan diri sendiri atau korporasi dan merugikan keuangan negara. Pasal 2 ayat (1) dan Pasal 3 UU Tipikor dicabut oleh Pasal 622 KUHP.' },
       { q: 'Untuk memulihkan kerugian negara, penuntut umum dapat menuntut...', opts: [
-        { t: 'Pidana tambahan berupa uang pengganti', correct: true },
+        { t: 'Pidana tambahan berupa pembayaran ganti rugi dan/atau perampasan keuntungan', correct: true },
         { t: 'Penghapusan seluruh kerugian', correct: false },
         { t: 'Pengalihan perkara ke media', correct: false },
         { t: 'Pembebasan tanpa pertimbangan', correct: false }
-      ], why: 'Uang pengganti adalah salah satu pidana tambahan dalam UU Tipikor untuk memulihkan kerugian negara.' },
+      ], why: 'KUHP 2023 Pasal 66 mengenal pidana tambahan berupa pembayaran ganti rugi dan perampasan barang atau keuntungan hasil tindak pidana.' },
       { q: 'Asas praduga tak bersalah berarti...', opts: [
         { t: 'Tersangka dianggap tidak bersalah sampai putusan berkekuatan hukum tetap', correct: true },
         { t: 'Tersangka wajib membuktikan dirinya tidak bersalah', correct: false },
@@ -1575,7 +1641,7 @@ window.GAME_DATA = {
     { term: 'Penyidikan', tag: 'Penyidikan', def: 'Serangkaian tindakan untuk mencari serta mengumpulkan alat bukti dan menentukan tersangka.' },
     { term: 'Tersangka', tag: 'Penyidikan', def: 'Orang yang diduga melakukan tindak pidana berdasarkan bukti permulaan.' },
     { term: 'Terdakwa', tag: 'Persidangan', def: 'Tersangka yang dituntut, diperiksa, dan diadili di sidang pengadilan.' },
-    { term: 'Alat Bukti', tag: 'Pembuktian', def: 'Sarana sah untuk membuktikan dakwaan. KUHAP Pasal 184 menyebut keterangan saksi, keterangan ahli, surat, petunjuk, dan keterangan terdakwa.' },
+    { term: 'Alat Bukti', tag: 'Pembuktian', def: 'Sarana sah untuk membuktikan dakwaan. KUHAP 2025 Pasal 235 menyebut keterangan saksi, keterangan ahli, surat, keterangan terdakwa, barang bukti, bukti elektronik, pengamatan hakim, dan alat bukti lain yang diperoleh tidak melawan hukum.' },
     { term: 'Keterangan Saksi', tag: 'Pembuktian', def: 'Keterangan di sidang tentang peristiwa yang dialami, didengar, atau dilihat sendiri; di tahap penyidikan dapat diminta tanpa sumpah.' },
     { term: 'Keterangan Ahli', tag: 'Pembuktian', def: 'Keterangan yang diberikan orang dengan keahlian khusus tentang hal yang diperlukan untuk penyelesaian perkara.' },
     { term: 'Surat', tag: 'Pembuktian', def: 'Dokumen resmi, akta, surat keterangan, atau catatan yang dibuat pejabat berwenang dan berkaitan dengan perkara.' },
@@ -1588,12 +1654,12 @@ window.GAME_DATA = {
     { term: 'Banding', tag: 'Upaya Hukum', def: 'Upaya hukum terhadap putusan pengadilan tingkat pertama yang diajukan ke pengadilan tinggi.' },
     { term: 'Kasasi', tag: 'Upaya Hukum', def: 'Upaya hukum ke Mahkamah Agung terhadap putusan tingkat banding.' },
     { term: 'Peninjauan Kembali', tag: 'Upaya Hukum', def: 'Upaya hukum luar biasa terhadap putusan yang telah berkekuatan hukum tetap.' },
-    { term: 'Keadilan Restoratif', tag: 'Umum', def: 'Pendekatan penyelesaian perkara dengan memulihkan korban, pelaku, dan masyarakat, bukan sekadar pembalasan.' },
+    { term: 'Keadilan Restoratif', tag: 'Umum', def: 'Pendekatan pemulihan korban, pelaku, dan masyarakat. KUHAP 2025 Pasal 79–88 mengaturnya, tetapi Pasal 82 huruf c mengecualikan tindak pidana korupsi.' },
     { term: 'Praduga Tak Bersalah', tag: 'Persidangan', def: 'Asas yang menyatakan seseorang dianggap tidak bersalah sampai ada putusan pengadilan yang berkekuatan hukum tetap.' },
-    { term: 'Uang Pengganti', tag: 'Eksekusi', def: 'Pidana tambahan dalam perkara tindak pidana korupsi untuk mengganti kerugian keuangan negara.' },
+    { term: 'Uang Pengganti', tag: 'Eksekusi', def: 'Pidana tambahan untuk mengganti kerugian keuangan negara. KUHP 2023 Pasal 66 mengenal pembayaran ganti rugi dan perampasan keuntungan; pelaksanaannya tetap memperhatikan kerugian korban dan negara.' },
     { term: 'Gratifikasi', tag: 'Pidsus', def: 'Pemberian dalam arti luas kepada pejabat yang berhubungan dengan jabatan dan bertentangan dengan kewajibannya.' },
-    { term: 'Tipikor', tag: 'Pidsus', def: 'Tindak Pidana Korupsi, yaitu perbuatan melawan hukum yang merugikan keuangan negara atau perekonomian negara.' },
-    { term: 'TPPU', tag: 'Pidsus', def: 'Tindak Pidana Pencucian Uang, yaitu menyamarkan asal harta hasil tindak pidana.' },
+    { term: 'Tipikor', tag: 'Pidsus', def: 'Tindak Pidana Korupsi. Setelah 2 Januari 2026, inti perbuatannya dirumuskan dalam Pasal 603–604 KUHP; Pasal 2 ayat (1) dan Pasal 3 UU Tipikor dicabut oleh Pasal 622 KUHP.' },
+    { term: 'TPPU', tag: 'Pidsus', def: 'Tindak Pidana Pencucian Uang, yaitu menyamarkan asal harta hasil tindak pidana. KUHP 2023 Pasal 607 memuat rumusan barunya.' },
     { term: 'LTKM', tag: 'Pidsus', def: 'Laporan Transaksi Keuangan Mencurigakan yang disampaikan kepada PPATK untuk dianalisis.' },
     { term: 'Perusahaan Cangkang', tag: 'Pidsus', def: 'Perusahaan yang didirikan tanpa kegiatan usaha nyata dan digunakan untuk menyamarkan aliran dana atau kepemilikan aset.' },
     { term: 'Pemulihan Aset', tag: 'Eksekusi', def: 'Rangkaian tindakan untuk melacak, mengamankan, dan mengembalikan aset hasil tindak pidana kepada negara atau korban.' },
@@ -1604,7 +1670,13 @@ window.GAME_DATA = {
     { term: 'Pengawasan', tag: 'Bidang', def: 'Bidang yang mengawasi pelaksanaan tugas, kode etik, dan disiplin jaksa serta pegawai kejaksaan.' },
     { term: 'Tri Krama Adhyaksa', tag: 'Integritas', def: 'Tiga nilai dasar: Satya (kesetiaan pada kebenaran), Adhi (keutamaan), dan Wicaksana (bijaksana).' },
     { term: 'Jenjang Fungsional Jaksa', tag: 'Karier', def: 'Sembilan tingkat keahlian jaksa: Ajun Jaksa Madya, Ajun Jaksa, Jaksa Pratama, Jaksa Muda, Jaksa Madya, Jaksa Utama Pratama, Jaksa Utama Muda, Jaksa Utama Madya, dan Jaksa Utama.' },
-    { term: 'Eselon', tag: 'Karier', def: 'Tingkat jabatan struktural dalam birokrasi, dari Eselon I.a sampai Eselon V.a. Jaksa Agung adalah pejabat negara, bukan jabatan eselon.' }
+    { term: 'Eselon', tag: 'Karier', def: 'Tingkat jabatan struktural dalam birokrasi, dari Eselon I.a sampai Eselon V.a. Jaksa Agung adalah pejabat negara, bukan jabatan eselon.' },
+    { term: 'KUHP 2023', tag: 'Hukum 2026', def: 'UU No. 1 Tahun 2023 tentang KUHP, berlaku 2 Januari 2026. Memuat Pasal 603–607 tentang korupsi dan pencucian uang, serta Pasal 45–49 tentang pertanggungjawaban korporasi.' },
+    { term: 'KUHAP 2025', tag: 'Hukum 2026', def: 'UU No. 20 Tahun 2025 tentang KUHAP, berlaku 2 Januari 2026 dan mencabut UU No. 8 Tahun 1981. Mengatur pengakuan bersalah, keadilan restoratif, bukti elektronik, praperadilan, dan pemaafan hakim.' },
+    { term: 'Pengakuan Bersalah', tag: 'Hukum 2026', def: 'Jalur khusus KUHAP 2025 Pasal 78 untuk tindak pidana pertama dengan ancaman paling lama 5 tahun atau denda kategori V, dan/atau bersedia membayar ganti rugi/restitusi. Tidak berlaku untuk korupsi yang ancamannya 20 tahun.' },
+    { term: 'Pemaafan Hakim', tag: 'Hukum 2026', def: 'Putusan yang menyatakan terdakwa terbukti bersalah tetapi tidak menjatuhkan pidana atau tindakan, berdasarkan KUHAP 2025 Pasal 246. Penggunaannya harus mempertimbangkan ringannya perbuatan, keadaan pelaku, dan keadilan korban.' },
+    { term: 'Bukti Elektronik', tag: 'Hukum 2026', def: 'Informasi atau dokumen elektronik yang dapat menjadi alat bukti sah menurut KUHAP 2025 Pasal 235 dan Pasal 242, sepanjang autentisitas dan cara perolehannya dapat dibuktikan.' },
+    { term: 'UU Penyesuaian Pidana', tag: 'Hukum 2026', def: 'UU No. 1 Tahun 2026 yang menyesuaikan ancaman pidana dengan KUHP 2023. Pidana minimum khusus dihapus, kecuali untuk HAM berat, terorisme, korupsi, dan pencucian uang.' }
   ],
 
   material: {
@@ -1671,8 +1743,80 @@ window.GAME_DATA = {
       { h: '25. Berkas Tikus Kantor', p: 'Berkas Hijau: Tikus Kantor adalah arc kontra-intelijen enam adegan. Nilai Informasi dan Kepercayaan menentukan apakah tikus tertangkap, kantor jadi paranoid, atau operasi bocor.' },
       { h: '26. Berkas Audit Total', p: 'Berkas Biru: Audit Total adalah arc pengawasan enam adegan. Nilai Akuntabilitas dan Pemulihan menentukan apakah pengawasan menyembuhkan, membekukan, atau hanya menjadi sanksi tanpa perubahan.' },
       { h: '27. Berkas Sidang Jaringan', p: 'Berkas Merah Muda: Sidang Jaringan adalah arc penuntutan tujuh adegan. Nilai Pembuktian dan Keadilan menentukan apakah jaringan terbongkar, hanya menyentuh pelaku kecil, atau berakhir sebagai vonis simbolik.' },
-      { h: '28. Berkas Banding', p: 'Berkas Merah Muda: Banding adalah arc banding enam adegan. Nilai Ketahanan dan Keadilan menentukan apakah putusan tetap kuat, menang secara teknis, atau dibatalkan.' }
+      { h: '28. Berkas Banding', p: 'Berkas Merah Muda: Banding adalah arc banding enam adegan. Nilai Ketahanan dan Keadilan menentukan apakah putusan tetap kuat, menang secara teknis, atau dibatalkan.' },
+      { h: '29. Berkas Dakwaan 2026', p: 'Berkas Merah Muda: Dakwaan 2026 adalah arc hukum baru tujuh adegan. Nilai Kepatuhan Hukum dan Keadilan menentukan apakah dakwaan menjadi preseden baru, formalitas baru, atau kekosongan hukum.' },
+      { h: '30. Pembaruan Hukum 2026', p: 'Sejak 2 Januari 2026 berlaku UU No. 1 Tahun 2023 (KUHP) dan UU No. 20 Tahun 2025 (KUHAP). Pelajari Pasal 603–607 KUHP, Pasal 45–49 KUHP, Pasal 78–88 KUHAP, Pasal 235/242 KUHAP, dan Pasal 30A UU No. 11 Tahun 2021 di panel Materi.' }
     ],
+    legalUpdates: {
+      intro: 'Per 2 Januari 2026, Indonesia memakai KUHP baru dan KUHAP baru. Game ini memakai rujukan berikut agar cerita dan kuis tidak tertinggal dari hukum positif.',
+      items: [
+        {
+          law: 'UU No. 1 Tahun 2023 tentang KUHP',
+          effective: 'Berlaku 2 Januari 2026',
+          points: [
+            'Pasal 603: memperkaya diri, orang lain, atau korporasi secara melawan hukum dan merugikan keuangan negara.',
+            'Pasal 604: menyalahgunakan kewenangan, kesempatan, atau sarana jabatan untuk menguntungkan diri sendiri atau korporasi.',
+            'Pasal 605–606: suap dan pemberian hadiah kepada pejabat.',
+            'Pasal 607: tindak pidana pencucian uang.',
+            'Pasal 45–49: korporasi sebagai subjek tindak pidana dan syarat pertanggungjawabannya.',
+            'Pasal 66: pidana tambahan, termasuk perampasan barang/keuntungan dan pembayaran ganti rugi.',
+            'Pasal 622: mencabut Pasal 2 ayat (1), 3, 5, 11, dan 13 UU Tipikor.'
+          ],
+          source: 'https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023',
+          sourceLabel: 'JDIH BPK · UU 1/2023'
+        },
+        {
+          law: 'UU No. 20 Tahun 2025 tentang KUHAP',
+          effective: 'Berlaku 2 Januari 2026',
+          points: [
+            'Pasal 78: pengakuan bersalah hanya untuk tindak pidana pertama dengan ancaman paling lama 5 tahun atau denda kategori V, dan/atau bersedia membayar ganti rugi/restitusi.',
+            'Pasal 79–88: mekanisme keadilan restoratif pada penyelidikan, penyidikan, penuntutan, dan persidangan.',
+            'Pasal 82 huruf c: keadilan restoratif dikecualikan untuk tindak pidana korupsi.',
+            'Pasal 235 dan 242: bukti elektronik menjadi alat bukti sah yang wajib diautentikasi.',
+            'Pasal 246: putusan pemaafan hakim, dengan pertimbangan ringannya perbuatan dan keadaan pelaku.',
+            'Pasal 158: praperadilan menguji sahnya upaya paksa dan penghentian penyidikan/penuntutan.',
+            'Pasal 362: mencabut UU No. 8 Tahun 1981; Pasal 369: mulai berlaku 2 Januari 2026.'
+          ],
+          source: 'https://peraturan.bpk.go.id/Details/337302/uu-no-20-tahun-2025',
+          sourceLabel: 'JDIH BPK · UU 20/2025'
+        },
+        {
+          law: 'UU No. 11 Tahun 2021 tentang Kejaksaan',
+          effective: 'Berlaku sejak 31 Desember 2021',
+          points: [
+            'Pasal 30A: Kejaksaan berwenang menelusuri, merampas, dan mengembalikan aset perolehan tindak pidana kepada negara, korban, atau pihak yang berhak.',
+            'Pasal 30B: intelijen penegakan hukum, termasuk pencegahan korupsi, kolusi, dan nepotisme.',
+            'Pasal 30C: mediasi penal, sita eksekusi, restitusi, dan kerja sama penanganan saksi/korban.'
+          ],
+          source: 'https://peraturan.bpk.go.id/Details/195550/uu-no-11-tahun-2021',
+          sourceLabel: 'JDIH BPK · UU 11/2021'
+        },
+        {
+          law: 'UU No. 1 Tahun 2026 tentang Penyesuaian Pidana',
+          effective: 'Berlaku 2 Januari 2026',
+          points: [
+            'Pasal I menghapus ancaman pidana minimum khusus dalam undang-undang di luar KUHP.',
+            'Pengecualian: tindak pidana berat terhadap HAM, terorisme, korupsi, dan pencucian uang.',
+            'Sistem denda memakai kategori I–VIII; pidana kurungan dialihkan ke denda.',
+            'Lampiran mengubah ancaman pidana dalam banyak undang-undang sektor.'
+          ],
+          source: 'https://peraturan.bpk.go.id/Read/400929/UU%20Nomor%201%20Tahun%202026.pdf',
+          sourceLabel: 'JDIH BPK · UU 1/2026'
+        },
+        {
+          law: 'Peraturan Kejaksaan No. 15 Tahun 2020',
+          effective: 'Pedoman pelaksanaan keadilan restoratif',
+          points: [
+            'Mengatur syarat formil dan materiil penghentian penuntutan berdasarkan keadilan restoratif.',
+            'Korupsi, narkotika, lingkungan hidup, dan tindak pidana korporasi dikecualikan.',
+            'Setelah KUHAP 2025 berlaku, dasar hukum acara utama adalah Pasal 79–88 KUHAP; Perja tetap menjadi rujukan pelaksanaan sepanjang tidak bertentangan.'
+          ],
+          source: 'https://peraturan.bpk.go.id/Details/169939/peraturan-kejaksaan-no-15-tahun-2020',
+          sourceLabel: 'JDIH BPK · Perja 15/2020'
+        }
+      ],
+      note: 'Peraturan dapat berubah. Panel ini untuk edukasi, bukan nasihat hukum. Selalu periksa teks resmi dan peraturan pelaksanaan terbaru.'
+    },
     duties: [
       { h: 'Penuntutan', p: 'Melakukan penuntutan perkara pidana di pengadilan sebagai Jaksa Penuntut Umum.' },
       { h: 'Eksekusi', p: 'Melaksanakan penetapan hakim dan putusan pengadilan yang telah berkekuatan hukum tetap.' },

@@ -1197,6 +1197,15 @@ svg { display: block; }
   color: var(--muted-2);
   line-height: 1.6;
 }
+.legal-grid { grid-template-columns: 1fr; }
+.legal-item { padding: 16px 18px; }
+.legal-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+.legal-head h4 { margin: 0; }
+.legal-head .count-chip { white-space: nowrap; font-size: 0.62rem; }
+.legal-item .help-list { margin-top: 8px; font-size: 0.76rem; line-height: 1.65; }
+.legal-source { display: inline-block; margin-top: 10px; font-size: 0.72rem; color: var(--gold); text-decoration: none; }
+.legal-source:hover { text-decoration: underline; }
+
 .help-list { margin: 0; padding-left: 18px; color: var(--muted); font-size: 0.85rem; line-height: 1.8; }
 .help-list strong { color: var(--ink); }
 
