@@ -23,7 +23,7 @@ window.GAME_DATA = {
   story: {
     title: 'Jejak Keadilan',
     subtitle: 'Berkas Nusa Karya',
-    tagline: 'Satu laporan dari desa, delapan posisi playable, sembilan jenjang fungsional, tiga jalur investigasi, tiga strategi akhir, Berkas Bayangan, Berkas Hitam, dan pilihan-pilihan yang menentukan akhir cerita.',
+    tagline: 'Satu laporan dari desa, delapan posisi playable, sembilan jenjang fungsional, tiga jalur investigasi, tiga strategi akhir, Berkas Bayangan, Berkas Hitam, Berkas Merah, dan pilihan-pilihan yang menentukan akhir cerita.',
     disclaimer: 'Cerita fiktif untuk edukasi. Nama, tempat, dan peristiwa tidak merujuk orang atau instansi nyata.',
     prologue: {
       label: 'Prolog · Senin, 05.40',
@@ -310,6 +310,89 @@ window.GAME_DATA = {
         { id: 'sisa', title: 'Jaringan yang Tersisa', text: 'Berkas Hitam ditutup, tetapi beberapa halaman tetap kosong. Jaringan itu tidak hilang; ia hanya berpindah ke tempat yang belum kamu jangkau.' }
       ],
       disclaimer: 'Berkas Hitam adalah epilog fiktif untuk pendidikan. Nama, tempat, dan peristiwa tidak merujuk orang atau instansi nyata.'
+    },
+    red: {
+      title: 'Berkas Merah',
+      subtitle: 'Enam ruangan, satu peninjauan kembali.',
+      kicker: 'Berkas Lanjutan III · Palu Kedua',
+      intro: 'Baron mengirim surat dari penjara: ia mengaku memiliki bukti baru bahwa saksi kunci memberikan keterangan palsu. Di luar, Rina menerima ancaman. Di dalam, sebuah fraksi di kejaksaan ingin menutup berkas sebelum publik tahu. Berkas Merah bukan tentang mencari siapa yang paling salah, tetapi tentang memilih apa yang harus diselamatkan lebih dulu.',
+      introByEnding: {
+        utuh: 'Berkas Hitam ditutup dengan bukti dan kepercayaan yang seimbang. Baron membaca putusan itu dari sel, lalu mengirim surat yang tidak biasa: ia menantang pengadilan untuk membuka kembali perkara—bukan untuk membebaskannya, tetapi untuk menyeret nama lain.',
+        suara: 'Berkas Hitam menghasilkan bukti kuat, tetapi banyak saksi memilih diam. Dari sel, Baron mengirim surat yang menyebut satu nama yang tidak pernah hadir di persidangan. Ia tahu keheningan itu masih bisa dipakai.',
+        lindung: 'Berkas Hitam melindungi nama-nama saksi, tetapi beberapa pelaku besar lolos dari sorotan. Baron memakai celah itu untuk mengirim surat dari penjara, seolah ingin membuktikan bahwa perlindungan tanpa putusan hanya menunda masalah.',
+        sisa: 'Berkas Hitam ditutup dengan beberapa halaman kosong. Baron menemukan halaman yang hilang itu dan mengirimkannya dari penjara, disertai satu kalimat: “Kalian menutup berkas, bukan jaringannya.”'
+      },
+      locked: 'Berkas Merah terbuka setelah lima adegan Berkas Hitam selesai.',
+      scenes: [
+        {
+          id: 'surat', label: 'Adegan 01', title: 'Surat dari Sel', place: 'Ruang Kerja · Kejaksaan Agung', time: 'Hari 205 · 07.45',
+          text: 'Surat Baron ditulis dengan tangan, empat halaman, dan satu lampiran rekaman kunjungan. Ia mengaku pernah memerintahkan seseorang menekan Harun, tetapi menyebut nama pejabat pengawasan yang “meminta” ia melakukan itu. Di sudut surat, ada tanda tangan yang tidak pernah muncul di berkas mana pun.',
+          question: 'Apa yang kamu lakukan dengan surat itu?',
+          options: [
+            { id: 'verifikasi', label: 'Verifikasi tanda tangan dan rekaman sebelum membuka apa pun.', result: 'Tim forensik bekerja diam-diam. Bukti mulai mengeras, tetapi Rina belum tahu bahwa namanya disebut lagi.', hukum: 2, manusia: 1, institusi: 1 },
+            { id: 'rina', label: 'Temui Rina lebih dulu dan jelaskan risikonya.', result: 'Rina menerima kenyataan itu dengan tenang. Ia meminta satu hal: jangan biarkan namanya dipakai tanpa izin.', hukum: 1, manusia: 2, institusi: 1 },
+            { id: 'publik', label: 'Umumkan surat itu dan minta pengawasan publik.', result: 'Publik menekan, tetapi surat yang belum diverifikasi membuat sebagian pihak menyebut ini drama.', hukum: 1, manusia: 1, institusi: 2 }
+          ]
+        },
+        {
+          id: 'rekaman', label: 'Adegan 02', title: 'Rekaman dari Blok C', place: 'Lembaga Pemasyarakatan · Blok C', time: 'Hari 207 · 14.10',
+          text: 'Seorang sipir menyerahkan rekaman kamera pengawas: Baron terlihat berbicara dengan seorang pengacara yang tidak terdaftar. Di menit kesebelas, Baron menyebut nama pejabat pengawasan dan kata “tutup”. Sipir itu meminta perlindungan sebelum rekaman dipakai.',
+          question: 'Bagaimana kamu mengamankan rekaman dan sipir itu?',
+          options: [
+            { id: 'forensik', label: 'Uji forensik rekaman dan jaga rantai kustodi.', result: 'Rekaman terbukti utuh. Sipir tetap bekerja, tetapi ia mulai merasa diawasi.', hukum: 2, manusia: 0, institusi: 1 },
+            { id: 'sipir', label: 'Pindahkan sipir ke rumah aman sebelum memakai rekaman.', result: 'Sipir selamat dan bersedia bersaksi. Waktu untuk memeriksa rekaman menjadi lebih sempit.', hukum: 1, manusia: 2, institusi: 1 },
+            { id: 'pengawas', label: 'Serahkan rekaman ke pengawas dan minta audit internal.', result: 'Jalur resmi terbuka. Rekaman aman, tetapi sipir merasa tidak dilindungi.', hukum: 1, manusia: 0, institusi: 2 }
+          ]
+        },
+        {
+          id: 'saksi', label: 'Adegan 03', title: 'Saksi yang Kembali', place: 'Ruang Saksi · Lantai Tiga', time: 'Hari 210 · 10.20',
+          text: 'Harun kembali, kali ini tanpa pengacara. Ia mengatakan seseorang memberinya naskah sebelum sidang pertama dan memintanya menyebut nama yang salah. Di mejamu ada rekaman lama, surat perintah peninjauan kembali, dan Rina yang menunggu di luar.',
+          question: 'Bagaimana kamu menangani keterangan baru Harun?',
+          options: [
+            { id: 'sidang', label: 'Buka sidang peninjauan kembali dan uji keterangannya di depan hakim.', result: 'Harun bersaksi di ruang terbuka. Kebenaran menjadi catatan resmi, tetapi keluarganya terekspos.', hukum: 2, manusia: 1, institusi: 1 },
+            { id: 'lindung', label: 'Rekam keterangan di rumah aman dan ajukan sebagai bukti tertulis.', result: 'Harun merasa aman. Keterangannya kuat, tetapi tidak semua pihak percaya pada proses tertutup.', hukum: 1, manusia: 2, institusi: 1 },
+            { id: 'mediasi', label: 'Tawarkan kesepakatan keterangan dengan jaminan pemulihan.', result: 'Harun bekerja sama dan sebagian dana kembali. Namun kesepakatan itu membuat beberapa pertanyaan tidak diajukan.', hukum: 0, manusia: 2, institusi: 2 }
+          ]
+        },
+        {
+          id: 'rumah', label: 'Adegan 04', title: 'Rumah di Ujung Jalan', place: 'Desa Suka Maju · 22.30', time: 'Hari 212 · 22.30',
+          text: 'Jendela rumah Rina pecah. Di dinding teras ada tulisan: “Berhenti sebelum anakmu ikut.” Rina tidak ingin pindah, tetapi anaknya mulai takut ke sekolah. Kamu hanya punya satu malam untuk memilih cara melindungi mereka.',
+          question: 'Apa yang kamu lakukan untuk Rina dan keluarganya?',
+          options: [
+            { id: 'relokasi', label: 'Pindahkan mereka ke rumah aman dan jaga identitasnya.', result: 'Rina dan anaknya selamat. Ia kehilangan rutinitas, tetapi mendapat ruang untuk bernapas.', hukum: 1, manusia: 2, institusi: 0 },
+            { id: 'jaga', label: 'Tempatkan penjagaan terbuka dan libatkan aparat desa.', result: 'Warga melihat negara hadir. Rina merasa dilindungi, tetapi pelaku bisa membaca pola penjagaan.', hukum: 1, manusia: 1, institusi: 2 },
+            { id: 'dokumen', label: 'Dokumentasikan ancaman dan ajukan perlindungan resmi.', result: 'Setiap ancaman menjadi bukti. Prosesnya lambat, tetapi tidak ada langkah yang dilakukan di luar hukum.', hukum: 2, manusia: 1, institusi: 1 }
+          ]
+        },
+        {
+          id: 'etik', label: 'Adegan 05', title: 'Meja Etik', place: 'Ruang Rapat · Lantai Delapan', time: 'Hari 214 · 16.00',
+          text: 'Seorang senior memanggilmu ke ruang rapat. Ia menawarkan jalan tengah: peninjauan kembali ditunda, nama pejabat pengawasan tidak disebut, dan jabatanmu dipertahankan. Di luar pintu, Rina menunggu dengan berkas ancaman. Kamu bisa merekam percakapan itu, menolak langsung, atau keluar dari ruangan.',
+          question: 'Bagaimana kamu merespons tawaran itu?',
+          options: [
+            { id: 'tolak', label: 'Tolak tawaran dan laporkan ke pengawasan.', result: 'Tawaran itu menjadi catatan resmi. Kariermu terancam, tetapi berkas tetap hidup.', hukum: 2, manusia: 1, institusi: 1 },
+            { id: 'rekam', label: 'Rekam percakapan dan buka ruang negosiasi yang transparan.', result: 'Kamu mendapatkan bukti tekanan. Negosiasi berjalan, tetapi kepercayaan di dalam kantor retak.', hukum: 1, manusia: 1, institusi: 2 },
+            { id: 'mundur', label: 'Mundur dari berkas dan serahkan ke tim lain yang lebih aman.', result: 'Rina kehilangan pendamping yang ia kenal. Berkas berjalan, tetapi tanpa suara yang paling memahami desa.', hukum: 0, manusia: 2, institusi: 1 }
+          ]
+        },
+        {
+          id: 'palu', label: 'Adegan 06', title: 'Palu Kedua', place: 'Ruang Sidang Peninjauan Kembali', time: 'Hari 220 · 09.00',
+          text: 'Hakim membuka sidang peninjauan kembali. Baron duduk di kursi terdakwa, Rina di barisan penonton, dan pejabat pengawasan di kursi saksi. Di depanmu ada tiga map: satu berisi bukti hukum, satu berisi nama saksi, dan satu berisi rancangan reformasi pengawasan.',
+          question: 'Apa yang kamu letakkan di atas meja terakhir?',
+          options: [
+            { id: 'buka', label: 'Buka seluruh bukti dan minta putusan diumumkan.', result: 'Kebenaran menjadi milik publik. Rina mendengar nama suaminya disebut dengan hormat, tetapi keluarganya harus menghadapi sorotan.', hukum: 2, manusia: 1, institusi: 1 },
+            { id: 'lindung', label: 'Utamakan perlindungan saksi dan bacakan putusan tanpa nama.', result: 'Nama-nama selamat. Publik tidak mendapatkan semua detail, tetapi Rina pulang tanpa ancaman baru.', hukum: 1, manusia: 2, institusi: 1 },
+            { id: 'reformasi', label: 'Serahkan berkas dan rancangan reformasi ke pengawas.', result: 'Berkas berpindah ke jalur institusi. Perubahan berjalan lambat, tetapi tidak bergantung pada satu orang.', hukum: 1, manusia: 1, institusi: 2 }
+          ]
+        }
+      ],
+      endings: [
+        { id: 'utuh', title: 'Keadilan yang Utuh', text: 'Hukum, kemanusiaan, dan institusi berjalan bersama. Putusan peninjauan kembali tidak hanya menghukum satu orang; ia mengubah cara kejaksaan menjaga saksi dan mengawasi dirinya sendiri.' },
+        { id: 'hukum', title: 'Hukum yang Terlambat', text: 'Kamu memenangkan perkara, tetapi Rina dan saksi lain membayar harganya. Putusan tercatat rapi, sementara bekas luka di desa tidak ikut diputuskan.' },
+        { id: 'manusia', title: 'Perlindungan yang Menang', text: 'Rina dan saksi lain selamat. Beberapa pelaku besar tidak terjangkau, tetapi tidak ada nama yang dikorbankan untuk sebuah berita.' },
+        { id: 'institusi', title: 'Institusi yang Bertahan', text: 'Kamu memilih memperkuat mekanisme, bukan mengejar satu kemenangan. Perubahan terasa lambat, tetapi jaringan tidak lagi hanya bergantung pada keberanian satu jaksa.' },
+        { id: 'tertutup', title: 'Berkas yang Tertutup', text: 'Tidak ada pihak yang cukup kuat untuk menang. Berkas Merah disimpan kembali ke lemari, dan pertanyaan-pertanyaannya menunggu jaksa lain yang belum lahir.' }
+      ],
+      disclaimer: 'Berkas Merah adalah epilog fiktif untuk pendidikan. Nama, tempat, dan peristiwa tidak merujuk orang atau instansi nyata.'
     },
     routeEnd: {
       dana: 'Jalur aliran dana yang kamu pilih membuat pemulihan aset menjadi lebih terukur: setiap rekening yang dibuka menutup satu celah bagi jaringan.',
@@ -1152,6 +1235,12 @@ window.GAME_DATA = {
     { id: 'black_utuh', name: 'Berkas Utuh', icon: 'scale', desc: 'Akhiri Berkas Hitam dengan bukti dan kepercayaan.' },
     { id: 'black_suara', name: 'Kebenaran Tanpa Suara', icon: 'eye', desc: 'Akhiri Berkas Hitam dengan bukti kuat tetapi saksi diam.' },
     { id: 'black_lindung', name: 'Perlindungan Tanpa Nama', icon: 'shield', desc: 'Akhiri Berkas Hitam dengan melindungi saksi.' },
+    { id: 'red_done', name: 'Berkas Merah', icon: 'folder', desc: 'Selesaikan enam adegan Berkas Merah.' },
+    { id: 'red_utuh', name: 'Keadilan Utuh', icon: 'scale', desc: 'Seimbangkan hukum, kemanusiaan, dan institusi di Berkas Merah.' },
+    { id: 'red_hukum', name: 'Hukum yang Terlambat', icon: 'gavel', desc: 'Akhiri Berkas Merah dengan jalur hukum.' },
+    { id: 'red_manusia', name: 'Perlindungan yang Menang', icon: 'shield', desc: 'Akhiri Berkas Merah dengan jalur perlindungan.' },
+    { id: 'red_institusi', name: 'Institusi yang Bertahan', icon: 'check', desc: 'Akhiri Berkas Merah dengan jalur institusi.' },
+    { id: 'red_tertutup', name: 'Berkas yang Tertutup', icon: 'folder', desc: 'Akhiri Berkas Merah dengan berkas yang kembali tertutup.' },
     { id: 'glossary_reader', name: 'Pembelajar', icon: 'book', desc: 'Buka Glosarium Adhyaksa.' }
   ],
 
@@ -1388,7 +1477,8 @@ window.GAME_DATA = {
       { h: '16. Strategi Akhir', p: 'Setelah Bab 06, pilih sikap Terbuka, Terukur, atau Terlindung. Strategi ini mengubah Bab 07–08, menambah lencana strategi, dan melengkapi epilog bersama jalur investigasimu.' },
       { h: '17. Berkas Bayangan', p: 'Setelah Bab 08, buka Berkas Bayangan di Berkas Cerita. Empat adegan, tiga pilihan sikap, dan tiga akhir tambahan menanti.' },
       { h: '18. Jenjang & Eselon', p: 'Buka Materi untuk melihat sembilan jenjang fungsional jaksa, jabatan struktural, dan eselon I–V. Delapan tahap permainan adalah versi terkompresi dari lintasan itu.' },
-      { h: '19. Berkas Hitam', p: 'Setelah Berkas Bayangan selesai, buka Berkas Hitam. Lima adegan, pilihan bukti dan kepercayaan, serta empat akhir menanti.' }
+      { h: '19. Berkas Hitam', p: 'Setelah Berkas Bayangan selesai, buka Berkas Hitam. Lima adegan, pilihan bukti dan kepercayaan, serta empat akhir menanti.' },
+      { h: '20. Berkas Merah', p: 'Setelah Berkas Hitam selesai, buka Berkas Merah. Enam adegan peninjauan kembali dengan tiga jalur—hukum, kemanusiaan, institusi—dan lima akhir.' }
     ],
     duties: [
       { h: 'Penuntutan', p: 'Melakukan penuntutan perkara pidana di pengadilan sebagai Jaksa Penuntut Umum.' },

@@ -129,6 +129,16 @@
     return out;
   }
 
+  function normalizeRed(raw) {
+    var out = { choices: {} };
+    if (!raw || typeof raw !== 'object' || !raw.choices || typeof raw.choices !== 'object' || Array.isArray(raw.choices)) return out;
+    D.story.red.scenes.forEach(function (scene) {
+      var id = raw.choices[scene.id];
+      if (typeof id === 'string' && scene.options.some(function (o) { return o.id === id; })) out.choices[scene.id] = id;
+    });
+    return out;
+  }
+
   var state = (function () {
     var fallback = {
       scores: D.stages.map(function () { return null; }),
@@ -158,7 +168,8 @@
       route: '',
       strategy: '',
       shadow: { choices: {} },
-      black: { choices: {} }
+      black: { choices: {} },
+      red: { choices: {} }
     };
     try {
       var raw = localStorage.getItem(STORE_KEY);
@@ -200,6 +211,7 @@
         var strategy = typeof s.strategy === 'string' && D.story.strategies.some(function (r) { return r.id === s.strategy; }) ? s.strategy : '';
         var shadow = normalizeShadow(s.shadow);
         var black = normalizeBlack(s.black);
+        var red = normalizeRed(s.red);
         return {
           scores: scores,
           sound: s.sound !== false,
@@ -228,7 +240,8 @@
           route: route,
           strategy: strategy,
           shadow: shadow,
-          black: black
+          black: black,
+          red: red
         };
       }
     } catch (e) { /* penyimpanan tidak tersedia */ }
@@ -323,6 +336,12 @@
       case 'black_utuh': return !!blackEnding() && blackEnding().id === 'utuh';
       case 'black_suara': return !!blackEnding() && blackEnding().id === 'suara';
       case 'black_lindung': return !!blackEnding() && blackEnding().id === 'lindung';
+      case 'red_done': return redDoneCount() === D.story.red.scenes.length;
+      case 'red_utuh': return !!redEnding() && redEnding().id === 'utuh';
+      case 'red_hukum': return !!redEnding() && redEnding().id === 'hukum';
+      case 'red_manusia': return !!redEnding() && redEnding().id === 'manusia';
+      case 'red_institusi': return !!redEnding() && redEnding().id === 'institusi';
+      case 'red_tertutup': return !!redEnding() && redEnding().id === 'tertutup';
       case 'glossary_reader': return !!state.stats.glossaryOpened;
       default: return false;
     }
@@ -818,6 +837,112 @@
     openStory('black');
   }
 
+  function redDoneCount() {
+    var choices = state.red && state.red.choices ? state.red.choices : {};
+    return D.story.red.scenes.filter(function (scene) { return !!choices[scene.id]; }).length;
+  }
+
+  function redScores() {
+    var scores = { hukum: 0, manusia: 0, institusi: 0 };
+    D.story.red.scenes.forEach(function (scene) {
+      var id = state.red.choices[scene.id];
+      var opt = id ? scene.options.filter(function (o) { return o.id === id; })[0] : null;
+      if (opt) {
+        scores.hukum += Number(opt.hukum) || 0;
+        scores.manusia += Number(opt.manusia) || 0;
+        scores.institusi += Number(opt.institusi) || 0;
+      }
+    });
+    return scores;
+  }
+
+  function redEnding() {
+    if (redDoneCount() < D.story.red.scenes.length) return null;
+    var s = redScores();
+    var choices = state.red.choices || {};
+    var id;
+    if (choices.etik === 'mundur' && choices.palu === 'reformasi') id = 'tertutup';
+    else if (s.hukum >= 5 && s.manusia >= 5 && s.institusi >= 5) id = 'utuh';
+    else if (s.hukum < 3 && s.manusia < 3 && s.institusi < 3) id = 'tertutup';
+    else if (s.hukum >= s.manusia && s.hukum >= s.institusi) id = 'hukum';
+    else if (s.manusia >= s.institusi) id = 'manusia';
+    else id = 'institusi';
+    return D.story.red.endings.filter(function (e) { return e.id === id; })[0] || null;
+  }
+
+  function redHtml() {
+    var data = D.story.red;
+    if (blackDoneCount() < D.story.black.scenes.length) {
+      return '<p class="shadow-locked">' + data.locked + '</p>';
+    }
+    var done = redDoneCount();
+    var cards = data.scenes.map(function (scene, i) {
+      var chosenId = state.red.choices[scene.id];
+      var chosen = chosenId ? scene.options.filter(function (o) { return o.id === chosenId; })[0] : null;
+      var status = i < done ? 'done' : i === done ? 'current' : 'locked';
+      var body;
+      if (status === 'locked') {
+        body = '<p class="shadow-locked-line">Selesaikan adegan sebelumnya untuk membuka ruangan ini.</p>';
+      } else {
+        body = '<p class="shadow-text">' + scene.text + '</p>';
+        if (status === 'done' && chosen) {
+          body += '<div class="shadow-result"><span>Pilihanmu</span><strong>' + chosen.label + '</strong><p>' + chosen.result + '</p></div>';
+        }
+        if (status === 'current') {
+          body += '<p class="shadow-question">' + scene.question + '</p>' +
+            '<div class="shadow-options">' + scene.options.map(function (opt) {
+              return '<button class="shadow-option" data-red-choice="' + scene.id + ':' + opt.id + '" type="button">' +
+                '<strong>' + opt.label + '</strong>' +
+                '<span class="shadow-trait">H +' + opt.hukum + ' · M +' + opt.manusia + ' · I +' + opt.institusi + '</span>' +
+              '</button>';
+            }).join('') + '</div>';
+        }
+      }
+      return '<article class="shadow-scene ' + status + '">' +
+        '<div class="shadow-scene-head">' +
+          '<span class="shadow-num">' + scene.label + '</span>' +
+          '<div><span class="story-chapter-meta">' + scene.place + ' · ' + scene.time + '</span><h4>' + scene.title + '</h4></div>' +
+          '<span class="story-status">' + (status === 'done' ? 'Selesai' : status === 'current' ? 'Sedang Dibuka' : 'Terkunci') + '</span>' +
+        '</div>' +
+        body +
+      '</article>';
+    }).join('');
+    var ending = redEnding();
+    var scores = redScores();
+    var endingHtml = ending
+      ? '<div class="shadow-ending"><p class="story-beat-label">Akhir Berkas Merah · ' + ending.title + '</p><p>' + ending.text + '</p><p class="shadow-traits">Hukum ' + scores.hukum + ' · Kemanusiaan ' + scores.manusia + ' · Institusi ' + scores.institusi + '</p></div>'
+      : '<p class="shadow-progress">' + done + '/6 adegan selesai. Hukum, kemanusiaan, dan institusi akan menentukan akhir Berkas Merah.</p>';
+    var blackRoute = blackEnding();
+    var intro = data.introByEnding && blackRoute && data.introByEnding[blackRoute.id] ? data.introByEnding[blackRoute.id] : data.intro;
+    return '<div class="shadow-intro"><p>' + intro + '</p><p class="shadow-legend">H = Hukum · M = Kemanusiaan · I = Institusi</p></div>' +
+      '<div class="shadow-scenes">' + cards + '</div>' +
+      endingHtml +
+      '<p class="shadow-disclaimer">' + data.disclaimer + '</p>';
+  }
+
+  function chooseRed(sceneId, optionId) {
+    var scenes = D.story.red.scenes;
+    var index = -1;
+    scenes.forEach(function (scene, i) { if (scene.id === sceneId) index = i; });
+    if (index < 0) return;
+    if (blackDoneCount() < D.story.black.scenes.length) {
+      toast('Selesaikan Berkas Hitam dulu.', 'bad');
+      return;
+    }
+    if (index !== redDoneCount()) {
+      toast('Selesaikan adegan sebelumnya dulu.', 'bad');
+      return;
+    }
+    var opt = scenes[index].options.filter(function (o) { return o.id === optionId; })[0];
+    if (!opt) return;
+    state.red.choices[sceneId] = opt.id;
+    save();
+    var fresh = awardBadges();
+    if (fresh.length) toast('Lencana baru: ' + fresh.map(function (b) { return b.name; }).join(', '), 'good');
+    Sound.click();
+    openStory('red');
+  }
+
   function storyHtml() {
     var done = storyDoneCount();
     var complete = done >= D.story.chapters.length;
@@ -849,7 +974,7 @@
       '<div class="story-integrity">' +
         '<div class="story-integrity-head"><span>Jejak Integritas</span><strong>' + state.integrity + '/100</strong></div>' +
         '<div class="story-meter"><span style="width:' + state.integrity + '%"></span></div>' +
-        '<p>' + (state.prestige ? 'Prestise ' + state.prestige + ' · ' : '') + dilemmaDoneCount() + '/' + D.story.dilemmas.length + ' dilema diputuskan · Berkas Bayangan <strong>' + shadowDoneCount() + '/4</strong> · Berkas Hitam <strong>' + blackDoneCount() + '/5</strong> · akhir saat ini: <strong>' + endingLabel(ending) + '</strong></p>' +
+        '<p>' + (state.prestige ? 'Prestise ' + state.prestige + ' · ' : '') + dilemmaDoneCount() + '/' + D.story.dilemmas.length + ' dilema diputuskan · Berkas Bayangan <strong>' + shadowDoneCount() + '/4</strong> · Berkas Hitam <strong>' + blackDoneCount() + '/5</strong> · Berkas Merah <strong>' + redDoneCount() + '/6</strong> · akhir saat ini: <strong>' + endingLabel(ending) + '</strong></p>' +
         '<p class="story-route-status">Cabang: <strong>' + (branchInfo('route', state.route) ? branchInfo('route', state.route).title : 'Belum dipilih') + '</strong> · Strategi: <strong>' + (branchInfo('strategy', state.strategy) ? branchInfo('strategy', state.strategy).title : 'Belum dipilih') + '</strong></p>' +
       '</div>' +
       '<div class="story-prologue">' +
@@ -870,6 +995,8 @@
       '<div>' + shadowHtml() + '</div>' +
       '<h3 id="story-black">Berkas Hitam <span class="count-chip">' + blackDoneCount() + '/05</span></h3>' +
       '<div>' + blackHtml() + '</div>' +
+      '<h3 id="story-red">Berkas Merah <span class="count-chip">' + redDoneCount() + '/06</span></h3>' +
+      '<div>' + redHtml() + '</div>' +
       '<p class="story-disclaimer">' + D.story.disclaimer + '</p>' +
       '<div class="progress-actions"><button class="btn btn-ghost btn-small" id="story-close" type="button">Tutup Berkas</button></div>' +
     '</div>';
@@ -904,7 +1031,13 @@
         chooseBlack(parts[0], parts[1]);
       };
     });
-    if (anchor === 'shadow' || anchor === 'black') {
+    $$('[data-red-choice]').forEach(function (btn) {
+      var parts = btn.dataset.redChoice.split(':');
+      btn.onclick = function () {
+        chooseRed(parts[0], parts[1]);
+      };
+    });
+    if (anchor === 'shadow' || anchor === 'black' || anchor === 'red') {
       var target = document.getElementById('story-' + anchor);
       if (target) target.scrollIntoView({ block: 'start' });
     }
@@ -3613,6 +3746,7 @@
         '<button class="btn btn-ghost btn-small" id="map-glossary" type="button">Glosarium</button>' +
         '<button class="btn btn-ghost btn-small" id="map-shadow" type="button"' + (done < D.stages.length ? ' disabled' : '') + '>Berkas Bayangan</button>' +
         '<button class="btn btn-ghost btn-small" id="map-black" type="button"' + (shadowDoneCount() < D.story.shadow.scenes.length ? ' disabled' : '') + '>Berkas Hitam</button>' +
+        '<button class="btn btn-ghost btn-small" id="map-red" type="button"' + (blackDoneCount() < D.story.black.scenes.length ? ' disabled' : '') + '>Berkas Merah</button>' +
         '<button class="btn btn-gold btn-small" id="map-final" type="button"' + (done < D.stages.length ? ' disabled' : '') + '>Lihat Rapor Karier</button>' +
       '</div>';
 
@@ -3646,6 +3780,8 @@
     if (shadowBtn) shadowBtn.onclick = function () { Sound.click(); openStory('shadow'); };
     var blackBtn = document.getElementById('map-black');
     if (blackBtn) blackBtn.onclick = function () { Sound.click(); openStory('black'); };
+    var redBtn = document.getElementById('map-red');
+    if (redBtn) redBtn.onclick = function () { Sound.click(); openStory('red'); };
     document.getElementById('map-final').onclick = function () { Sound.click(); renderFinal(); };
   }
 
@@ -3674,7 +3810,7 @@
           '<p class="final-cert-line">Program Edukasi JAKSA: Penjaga Keadilan · ' + new Date().toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' }) + '</p>' +
           '<div class="final-predikat">Predikat <strong>' + pred.name + '</strong> · ' + pred.desc + '</div>' +
           '<div class="final-score"><strong>' + total + '</strong><span>/ ' + max + ' poin</span></div>' +
-          '<p class="final-meta">Lencana <strong>' + state.badges.length + '/' + D.badges.length + '</strong> · Operasi I <strong>' + specialMeta + '</strong> · Operasi II <strong>' + specialMeta2 + '</strong> · Sidang Agung <strong>' + agungMeta + '</strong> · Tantangan harian <strong>' + state.stats.dailyCount + '</strong> · Streak <strong>' + currentStreak() + ' hari</strong> · Integritas <strong>' + state.integrity + '/100</strong>' + (state.prestige ? ' · Prestise <strong>' + state.prestige + '</strong>' : '') + (state.route ? ' · Jalur <strong>' + branchInfo('route', state.route).title + '</strong>' : '') + (state.strategy ? ' · Strategi <strong>' + branchInfo('strategy', state.strategy).title + '</strong>' : '') + ' · Berkas Bayangan <strong>' + shadowDoneCount() + '/4' + (shadowEnding() ? ' · ' + shadowEnding().title : '') + '</strong>' + ' · Berkas Hitam <strong>' + blackDoneCount() + '/5' + (blackEnding() ? ' · ' + blackEnding().title : '') + '</strong>' + '</p>' +
+          '<p class="final-meta">Lencana <strong>' + state.badges.length + '/' + D.badges.length + '</strong> · Operasi I <strong>' + specialMeta + '</strong> · Operasi II <strong>' + specialMeta2 + '</strong> · Sidang Agung <strong>' + agungMeta + '</strong> · Tantangan harian <strong>' + state.stats.dailyCount + '</strong> · Streak <strong>' + currentStreak() + ' hari</strong> · Integritas <strong>' + state.integrity + '/100</strong>' + (state.prestige ? ' · Prestise <strong>' + state.prestige + '</strong>' : '') + (state.route ? ' · Jalur <strong>' + branchInfo('route', state.route).title + '</strong>' : '') + (state.strategy ? ' · Strategi <strong>' + branchInfo('strategy', state.strategy).title + '</strong>' : '') + ' · Berkas Bayangan <strong>' + shadowDoneCount() + '/4' + (shadowEnding() ? ' · ' + shadowEnding().title : '') + '</strong>' + ' · Berkas Hitam <strong>' + blackDoneCount() + '/5' + (blackEnding() ? ' · ' + blackEnding().title : '') + '</strong>' + ' · Berkas Merah <strong>' + redDoneCount() + '/6' + (redEnding() ? ' · ' + redEnding().title : '') + '</strong>' + '</p>' +
           '<div class="final-story"><p class="story-beat-label">Epilog · ' + endingLabel(ending) + '</p><p>' + ending.short + (branchEndText('route') ? ' ' + branchEndText('route') : '') + (branchEndText('strategy') ? ' ' + branchEndText('strategy') : '') + '</p></div>' +
         '</div>' +
         '<div class="stage-bars">' + D.stages.map(function (s, i) {
@@ -3690,6 +3826,7 @@
           '<button class="btn btn-ghost btn-small" id="final-material" type="button">Materi &amp; Jenjang</button>' +
           (done === D.stages.length ? '<button class="btn btn-ghost btn-small" id="final-shadow" type="button">Berkas Bayangan</button>' : '') +
           (shadowDoneCount() === D.story.shadow.scenes.length ? '<button class="btn btn-ghost btn-small" id="final-black" type="button">Berkas Hitam</button>' : '') +
+          (blackDoneCount() === D.story.black.scenes.length ? '<button class="btn btn-ghost btn-small" id="final-red" type="button">Berkas Merah</button>' : '') +
           '<button class="btn btn-ghost btn-small" id="final-progress" type="button">Lencana &amp; Statistik</button>' +
           '<button class="btn btn-ghost btn-small" id="final-glossary" type="button">Glosarium</button>' +
           '<button class="btn btn-ghost btn-small" id="final-print" type="button">Cetak / Simpan PDF</button>' +
@@ -3716,6 +3853,8 @@
     if (finalShadow) finalShadow.onclick = function () { Sound.click(); openStory('shadow'); };
     var finalBlack = document.getElementById('final-black');
     if (finalBlack) finalBlack.onclick = function () { Sound.click(); openStory('black'); };
+    var finalRed = document.getElementById('final-red');
+    if (finalRed) finalRed.onclick = function () { Sound.click(); openStory('red'); };
     document.getElementById('final-print').onclick = function () { Sound.click(); window.print(); };
     document.getElementById('final-replay').onclick = function () { Sound.click(); confirmReset(); };
     var prestigeBtn = document.getElementById('final-prestige');
@@ -3730,7 +3869,7 @@
     var next = (state.prestige || 0) + 1;
     openModal(
       '<h2>Mulai Karier Baru+?</h2>' +
-      '<p class="modal-lede">Kamu mempertahankan lencana, rekor, statistik, dan catatan operasi. Skor delapan tahap, progres Operasi Khusus, Berkas Evaluasi, dilema, cabang investigasi, strategi akhir, serta cerita, Berkas Bayangan, dan Berkas Hitam dimulai ulang. Prestise naik menjadi <strong>' + next + '</strong>; integritas awal menjadi <strong>' + prestigeStartIntegrity(next) + '/100</strong>.</p>' +
+      '<p class="modal-lede">Kamu mempertahankan lencana, rekor, statistik, dan catatan operasi. Skor delapan tahap, progres Operasi Khusus, Berkas Evaluasi, dilema, cabang investigasi, strategi akhir, serta cerita, Berkas Bayangan, Berkas Hitam, dan Berkas Merah dimulai ulang. Prestise naik menjadi <strong>' + next + '</strong>; integritas awal menjadi <strong>' + prestigeStartIntegrity(next) + '/100</strong>.</p>' +
       '<div class="result-actions" style="justify-content:flex-start">' +
         '<button class="btn btn-ghost btn-small" id="prestige-cancel" type="button">Batal</button>' +
         '<button class="btn btn-gold btn-small" id="prestige-ok" type="button">Mulai Karier Baru+</button>' +
@@ -3746,6 +3885,7 @@
       state.strategy = '';
       state.shadow = { choices: {} };
       state.black = { choices: {} };
+      state.red = { choices: {} };
       state.special = [null, null, null];
       state.special2 = [null, null, null];
       state.special2Unlocked = false;
@@ -3765,7 +3905,7 @@
   function confirmReset() {
     openModal(
       '<h2>Mulai dari awal?</h2>' +
-      '<p class="modal-lede">Seluruh skor delapan tahap, lencana, statistik, progres kedua Operasi Khusus, catatan Sidang Agung, Berkas Evaluasi, riwayat Latihan Terarah, serta Jejak Integritas, Dilema Adhyaksa, Cabang Investigasi, Strategi Akhir, Berkas Bayangan, Berkas Hitam, dan Prestise akan dihapus. Kamu memulai karier sebagai Ajun Jaksa dari tahap pertama. Rekor terbaik tetap tersimpan.</p>' +
+      '<p class="modal-lede">Seluruh skor delapan tahap, lencana, statistik, progres kedua Operasi Khusus, catatan Sidang Agung, Berkas Evaluasi, riwayat Latihan Terarah, serta Jejak Integritas, Dilema Adhyaksa, Cabang Investigasi, Strategi Akhir, Berkas Bayangan, Berkas Hitam, Berkas Merah, dan Prestise akan dihapus. Kamu memulai karier sebagai Ajun Jaksa dari tahap pertama. Rekor terbaik tetap tersimpan.</p>' +
       '<div class="result-actions" style="justify-content:flex-start">' +
         '<button class="btn btn-ghost btn-small" id="reset-cancel" type="button">Batal</button>' +
         '<button class="btn btn-gold btn-small" id="reset-ok" type="button">Ya, mulai ulang</button>' +
@@ -3796,6 +3936,7 @@
       state.strategy = '';
       state.shadow = { choices: {} };
       state.black = { choices: {} };
+      state.red = { choices: {} };
       save();
       closeModal();
       renderMap();
