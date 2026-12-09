@@ -519,6 +519,92 @@
         { id: 'lunak', title: 'Sanksi Tanpa Perubahan', text: 'Audit selesai dengan rapi. Namun akar masalah tetap ada, dan kantor menunggu bocoran berikutnya.' }
       ],
       disclaimer: 'Berkas Biru: Audit Total adalah cerita fiktif tentang pengawasan internal. Tidak merujuk orang atau instansi nyata.'
+    },
+    {
+      id: 'jaringan', title: 'Berkas Merah Muda: Sidang Jaringan', color: 'Merah Muda', bidang: 'Pidana Khusus · Sidang Jaringan',
+      kicker: 'Berkas Lanjutan XIII · Sidang Jaringan',
+      intro: 'Audit total menghasilkan satu nama besar: seorang pengusaha yang selama ini menjadi sponsor kampanye. Ia tidak pernah hadir di ruang sidang. Kini ia duduk sebagai terdakwa, dan seluruh jaringan Nusa Karya bergantung pada satu putusan.',
+      locked: 'Berkas Sidang Jaringan terbuka setelah Berkas Audit Total selesai.',
+      axes: ['pembuktian', 'keadilan'],
+      axisLabels: ['Pembuktian', 'Keadilan'],
+      scenes: [
+        {
+          id: 'dakwaan', label: 'Adegan 01', title: 'Dakwaan', place: 'Ruang Kerja Jaksa · Berkas Tebal', time: 'Hari 500 · 08.00',
+          text: 'Dakwaan harus memuat semua nama, tetapi terlalu banyak nama bisa membuat sidang berlarut-larut. Pengacara terdakwa menunggu celah. Korban menunggu kejelasan.',
+          question: 'Bagaimana kamu menyusun dakwaan?',
+          options: [
+            { id: 'ringkas', label: 'Dakwaan terfokus pada inti jaringan dan aliran dana.', result: 'Dakwaan tajam dan mudah dibuktikan. Namun beberapa peran kecil belum tersentuh.', pembuktian: 2, keadilan: 1 },
+            { id: 'korban', label: 'Dakwaan yang memuat semua korban dan dampaknya.', result: 'Korban merasa terwakili. Namun dakwaan menjadi sangat luas dan rawan dipatahkan.', pembuktian: 1, keadilan: 2 },
+            { id: 'tunda', label: 'Tunda dakwaan sampai semua nama lengkap.', result: 'Berkas makin lengkap. Namun waktu berjalan dan terdakwa tetap bebas.', pembuktian: 1, keadilan: 1 }
+          ]
+        },
+        {
+          id: 'saksi', label: 'Adegan 02', title: 'Saksi Kunci', place: 'Ruang Saksi · Pintu Berpengaman', time: 'Hari 504 · 10.30',
+          text: 'Saksi kunci adalah mantan bendahara perusahaan. Ia tahu semua aliran dana, tetapi keluarganya masih tinggal di dekat rumah terdakwa. Ia hanya mau bicara jika dilindungi.',
+          question: 'Apa yang kamu lakukan?',
+          options: [
+            { id: 'lindungi', label: 'Berikan perlindungan penuh dan rumah aman.', result: 'Saksi bersedia bicara. Namun biaya dan risiko pengamanan meningkat.', pembuktian: 1, keadilan: 2 },
+            { id: 'periksa', label: 'Periksa kesaksian lebih dulu dengan pengamanan terbatas.', result: 'Kesaksian awal kuat. Namun saksi masih merasa terancam.', pembuktian: 2, keadilan: 1 },
+            { id: 'tekan', label: 'Tekan saksi agar segera bersaksi di sidang.', result: 'Saksi hadir. Namun kesaksiannya dianggap tidak bebas dan mudah diserang.', pembuktian: 1, keadilan: 1 }
+          ]
+        },
+        {
+          id: 'ahli', label: 'Adegan 03', title: 'Ahli', place: 'Ruang Sidang · Kursi Ahli', time: 'Hari 508 · 09.00',
+          text: 'Ahli akuntansi forensik menjelaskan aliran dana. Ia punya data rumit dan grafik yang sulit dipahami hakim. Pengacara terdakwa menyebut analisisnya spekulatif.',
+          question: 'Bagaimana kamu menghadirkan ahli?',
+          options: [
+            { id: 'data', label: 'Tampilkan data mentah dan jejak transaksi lengkap.', result: 'Bukti kuat dan terperinci. Namun sidang menjadi teknis dan melelahkan.', pembuktian: 2, keadilan: 1 },
+            { id: 'jelas', label: 'Minta ahli menjelaskan dampak bagi korban dan negara.', result: 'Hakim memahami kerugian. Namun sebagian detail teknis tidak masuk.', pembuktian: 1, keadilan: 2 },
+            { id: 'formal', label: 'Cukup bacakan laporan ahli tanpa penjelasan.', result: 'Cepat dan formal. Namun hakim tidak mendapat gambaran utuh.', pembuktian: 1, keadilan: 1 }
+          ]
+        },
+        {
+          id: 'terdakwa', label: 'Adegan 04', title: 'Terdakwa', place: 'Ruang Sidang · Kursi Terdakwa', time: 'Hari 512 · 13.00',
+          text: 'Terdakwa akhirnya bicara. Ia menyebut dirinya hanya “donatur” dan tidak tahu dana berasal dari korupsi. Ia menatap korban di kursi penonton dan tersenyum tipis.',
+          question: 'Bagaimana kamu menghadapinya?',
+          options: [
+            { id: 'konfrontasi', label: 'Konfrontasi dengan dokumen dan saksi.', result: 'Terdakwa terpojok. Namun suasana sidang memanas dan pengacara meminta jeda.', pembuktian: 2, keadilan: 1 },
+            { id: 'dengar', label: 'Dengarkan penjelasannya, lalu bongkar satu per satu.', result: 'Terdakwa merasa didengar. Namun waktu sidang bertambah dan sebagian hakim bosan.', pembuktian: 1, keadilan: 2 },
+            { id: 'diam', label: 'Biarkan pengacara bekerja dan fokus pada bukti.', result: 'Sidang tetap tenang. Namun terdakwa terlihat seperti korban di mata sebagian publik.', pembuktian: 1, keadilan: 1 }
+          ]
+        },
+        {
+          id: 'korban', label: 'Adegan 05', title: 'Korban', place: 'Ruang Sidang · Kursi Saksi Korban', time: 'Hari 516 · 10.00',
+          text: 'Rina dan warga Suka Maju diizinkan bicara. Mereka menceritakan sekolah yang nyaris hilang, tanah yang berpindah, dan tahun-tahun yang tidak kembali. Pengacara terdakwa menyebut kesaksian mereka “terlalu emosional”.',
+          question: 'Bagaimana kamu menanggapi?',
+          options: [
+            { id: 'suara', label: 'Beri ruang bagi korban untuk bicara tanpa dipotong.', result: 'Korban merasa didengar. Namun sidang menjadi emosional dan lebih panjang.', pembuktian: 1, keadilan: 2 },
+            { id: 'dokumen', label: 'Hubungkan kesaksian korban dengan dokumen kerugian.', result: 'Kesaksian menjadi bukti. Namun sebagian rasa sakit tidak bisa dijelaskan dengan angka.', pembuktian: 2, keadilan: 1 },
+            { id: 'abaikan', label: 'Batasi kesaksian agar sidang tetap fokus.', result: 'Sidang efisien. Namun korban merasa suaranya kembali dibungkam.', pembuktian: 1, keadilan: 1 }
+          ]
+        },
+        {
+          id: 'putusan', label: 'Adegan 06', title: 'Putusan', place: 'Ruang Sidang · Meja Hakim', time: 'Hari 520 · 15.00',
+          text: 'Majelis hakim meminta pertimbangan akhir. Kamu bisa menuntut hukuman maksimal untuk seluruh jaringan, mendorong pemulihan korban sebagai bagian putusan, atau menerima vonis simbolik agar kasus cepat selesai.',
+          question: 'Apa tuntutan akhirmu?',
+          options: [
+            { id: 'jaringan', label: 'Tuntut seluruh jaringan dengan bukti berlapis.', result: 'Tuntutan maksimal diajukan. Namun proses banding akan panjang.', pembuktian: 2, keadilan: 1 },
+            { id: 'restoratif', label: 'Tuntut hukuman disertai pemulihan korban.', result: 'Korban mendapat tempat dalam putusan. Namun sebagian pihak menilai hukuman terlalu ringan.', pembuktian: 1, keadilan: 2 },
+            { id: 'simbolik', label: 'Terima vonis simbolik agar kasus selesai.', result: 'Sidang berakhir cepat. Namun jaringan besar merasa hukum bisa ditawar.', pembuktian: 1, keadilan: 1 }
+          ]
+        },
+        {
+          id: 'merahmuda', label: 'Adegan 07', title: 'Berkas Merah Muda', place: 'Ruang Kerja · Berkas Ditutup', time: 'Hari 525 · 16.00',
+          text: 'Putusan sudah dibacakan. Berkas Merah Muda harus ditutup dengan catatan akhir: apakah jaringan benar-benar terbongkar, apakah akar korupsi tersentuh, atau apakah ini hanya vonis simbolik.',
+          question: 'Apa catatan penutupmu?',
+          options: [
+            { id: 'tuntas', label: 'Tutup berkas dengan peta jaringan dan pemulihan korban.', result: 'Jaringan terpetakan dan korban dipulihkan. Pekerjaan panjang masih menanti.', pembuktian: 2, keadilan: 1 },
+            { id: 'banding', label: 'Siapkan banding untuk memperkuat putusan.', result: 'Putusan belum final. Keadilan bisa lebih kuat, tetapi waktu terus berjalan.', pembuktian: 1, keadilan: 2 },
+            { id: 'lepas', label: 'Tutup berkas dan serahkan sisanya ke penyidik.', result: 'Berkas selesai. Namun beberapa nama besar tidak pernah masuk ruang sidang.', pembuktian: 1, keadilan: 1 }
+          ]
+        }
+      ],
+      endings: [
+        { id: 'terbongkar', title: 'Jaringan Terbongkar', text: 'Pembuktian dan keadilan berjalan bersama. Nama-nama besar masuk putusan, aset ditelusuri, dan korban mendapat tempat dalam pemulihan.' },
+        { id: 'akar', title: 'Sidang Tanpa Akar', text: 'Bukti kuat, tetapi akar jaringan tidak tersentuh. Beberapa pelaku dihukum, sementara sponsor utama tetap bergerak di balik layar.' },
+        { id: 'simbolik', title: 'Vonis Simbolik', text: 'Sidang selesai dengan putusan yang rapi. Namun korban pulang dengan tangan kosong dan jaringan belajar bahwa hukum bisa ditawar.' }
+      ],
+      disclaimer: 'Berkas Merah Muda: Sidang Jaringan adalah cerita fiktif tentang penuntutan korupsi. Tidak merujuk orang atau instansi nyata.'
     }
   ];
 
