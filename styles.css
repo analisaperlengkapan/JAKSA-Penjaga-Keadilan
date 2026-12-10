@@ -24,6 +24,8 @@
   --shadow: 0 24px 60px -20px rgba(0, 0, 0, 0.85);
   --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
   --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  --parchment: #f3e9d2;
 }
 
 * { box-sizing: border-box; }
@@ -473,6 +475,19 @@ svg { display: block; }
   margin-top: 26px;
   padding-top: 22px;
   border-top: 1px solid var(--line);
+}
+
+.arc-stage-label {
+  flex-basis: 100%;
+  width: 100%;
+  margin: 14px 0 2px;
+  color: var(--gold);
+  font-family: var(--sans);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  opacity: 0.85;
 }
 
 /* ---------- tahap: kerangka ---------- */

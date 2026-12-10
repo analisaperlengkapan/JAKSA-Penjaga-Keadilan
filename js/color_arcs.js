@@ -228,7 +228,7 @@
     },
     {
       id: 'putih', title: 'Berkas Putih', color: 'Putih', bidang: 'Ruang Pimpinan',
-      kicker: 'Berkas Lanjutan IX · Kebijakan Pimpinan',
+      kicker: 'Berkas Penutup · Kebijakan Pimpinan',
       intro: 'Semua berkas sudah lewat. Sekarang kamu duduk di ruang pimpinan dengan satu pertanyaan: bagaimana membuat kejaksaan tidak hanya menang di pengadilan, tetapi juga dipercaya? Tiga map berisi reformasi digital, perlindungan saksi, dan pendidikan kader. Tidak ada satu anggaran untuk semuanya.',
       locked: 'Selesaikan berkas sebelumnya untuk membuka berkas ini.',
       axes: ['institusi', 'publik'],
@@ -2798,7 +2798,7 @@
         { id: 'efisien', title: 'Rantai yang Efisien', text: 'Perkara bergerak cepat dan hasil terlihat. Namun efisiensi dibeli dengan kelelahan tim, saksi yang merasa dipakai, dan kepercayaan publik yang tidak pulih. Rantai berjalan, tetapi tidak semua mata memikul tanggung jawab.' },
         { id: 'rapuh', title: 'Rantai yang Rapuh', text: 'Setiap eselon berniat baik, tetapi strategi, kapasitas, dan pengendalian tidak cukup. Tekanan mematahkan rantai di titik terlemah. Integritas tanpa manajemen tidak cukup untuk menjaga keadilan.' }
       ],
-      disclaimer: 'Berkas Emas: Rantai Keputusan adalah cerita fiktif untuk edukasi hukum dan manajemen. Tidak merujuk orang, perusahaan, atau instansi nyata, dan bukan nasihat hukum.'
+      disclaimer: 'Berkas Simulasi: Rantai Keputusan adalah cerita fiktif untuk edukasi hukum dan manajemen. Tidak merujuk orang, perusahaan, atau instansi nyata, dan bukan nasihat hukum.'
     },
     {
       id: 'puncak_krisis', title: 'Berkas Emas: Puncak Krisis', color: 'Emas', bidang: 'Kepemimpinan · Manajemen Krisis',
@@ -3469,21 +3469,21 @@
   ];
 
   var jenjangMap = {
-    blue: 'Jaksa Fungsional', green: 'Jaksa Fungsional', asset: 'Jaksa Fungsional', redtua: 'Jaksa Fungsional', putih: 'Jaksa Fungsional',
+    blue: 'Jaksa Fungsional', green: 'Jaksa Fungsional', asset: 'Jaksa Fungsional', redtua: 'Jaksa Fungsional',
     eselon4: 'Eselon IV', buronan: 'Eselon IV', tikus: 'Eselon IV', audit: 'Eselon IV',
     eselon3: 'Eselon III', jaringan: 'Eselon III', banding: 'Eselon III', hukum: 'Eselon III', dpa: 'Eselon III',
     eselon2: 'Eselon II', saksi: 'Eselon II', tertunda: 'Eselon II', lingkungan: 'Eselon II',
     eselon1: 'Eselon I', protokol: 'Eselon I', rantai: 'Eselon I', gelap: 'Eselon I', laut: 'Eselon I', kristal: 'Eselon I', jendela: 'Eselon I',
-    eselon_agung: 'Jaksa Agung', keputusan: 'Jaksa Agung', rantai_keputusan: 'Jaksa Agung', puncak_krisis: 'Jaksa Agung'
+    eselon_agung: 'Jaksa Agung', keputusan: 'Jaksa Agung', rantai_keputusan: 'Jaksa Agung', puncak_krisis: 'Jaksa Agung', putih: 'Jaksa Agung'
   };
   D.story.colorArcs.forEach(function (arc) { arc.jenjang = jenjangMap[arc.id] || 'Jaksa Fungsional'; });
   var careerOrder = [
-    'blue', 'green', 'asset', 'redtua', 'putih',
+    'blue', 'green', 'asset', 'redtua',
     'eselon4', 'buronan', 'tikus', 'audit',
     'eselon3', 'jaringan', 'banding', 'hukum', 'dpa',
     'eselon2', 'saksi', 'tertunda', 'lingkungan',
     'eselon1', 'protokol', 'rantai', 'gelap', 'laut', 'kristal', 'jendela',
-    'eselon_agung', 'keputusan', 'rantai_keputusan', 'puncak_krisis'
+    'eselon_agung', 'keputusan', 'rantai_keputusan', 'puncak_krisis', 'putih'
   ];
   D.story.colorArcs.sort(function (a, b) { return careerOrder.indexOf(a.id) - careerOrder.indexOf(b.id); });
 
@@ -3496,5 +3496,5 @@
     { color: 'Kuning Muda', hex: '#d5b85c', bidang: 'Perdata dan Tata Usaha Negara (Datun)', note: 'Gugatan perdata, TUN, dan bantuan hukum negara.' },
     { color: 'Biru Muda', hex: '#6f91a8', bidang: 'Pengawasan', note: 'Audit internal, pengaduan, dan pengawasan perilaku.' }
   ];
-  D.material.fileColorSource = 'Peraturan Kejaksaan Republik Indonesia Nomor 2 Tahun 2019 tentang Administrasi Kejaksaan.';
+  D.material.fileColorSource = 'Peraturan Kejaksaan Republik Indonesia Nomor 2 Tahun 2019 tentang Administrasi Kejaksaan. Warna Perunggu, Tembaga, Perak, dan Emas adalah penanda jenjang fiktif, bukan warna bidang resmi.';
 })(window.GAME_DATA);
