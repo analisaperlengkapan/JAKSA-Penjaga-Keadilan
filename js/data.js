@@ -25,7 +25,7 @@ window.GAME_DATA = {
   story: {
     title: 'Jejak Keadilan',
     subtitle: 'Berkas Nusa Karya',
-    tagline: 'Satu laporan dari desa, delapan posisi playable, sembilan jenjang fungsional, tiga jalur investigasi, tiga strategi akhir, Berkas Bayangan, Berkas Hitam, Berkas Merah, Berkas Kuning, Berkas Biru, Berkas Hijau, Berkas Kuning Tua, Berkas Merah Tua, Berkas Putih, Berkas Buronan, Berkas Tikus Kantor, Berkas Audit Total, Berkas Sidang Jaringan, Berkas Banding, Berkas Dakwaan 2026, Berkas Labirin Korporasi, Berkas Saksi 07, Berkas Kebenaran yang Tertunda, Berkas Sungai yang Mati, Berkas Protokol Nol, Berkas Rantai Emas, Berkas Ruang Gelap, Berkas Laut yang Dibeli, Berkas Labirin Kristal, Berkas Kota Tanpa Jendela, Berkas Ruang Keputusan, Berkas Rantai Keputusan, dan pilihan-pilihan yang menentukan akhir cerita.',
+    tagline: 'Satu laporan dari desa, delapan posisi playable, sembilan jenjang fungsional, tiga jalur investigasi, tiga strategi akhir, Berkas Bayangan, Berkas Hitam, Berkas Merah, Berkas Kuning, Berkas Biru, Berkas Hijau, Berkas Kuning Tua, Berkas Merah Tua, Berkas Putih, Berkas Buronan, Berkas Tikus Kantor, Berkas Audit Total, Berkas Sidang Jaringan, Berkas Banding, Berkas Dakwaan 2026, Berkas Labirin Korporasi, Berkas Saksi 07, Berkas Kebenaran yang Tertunda, Berkas Sungai yang Mati, Berkas Protokol Nol, Berkas Rantai Emas, Berkas Ruang Gelap, Berkas Laut yang Dibeli, Berkas Labirin Kristal, Berkas Kota Tanpa Jendela, Berkas Ruang Keputusan, Berkas Rantai Keputusan, Berkas Puncak Krisis, dan pilihan-pilihan yang menentukan akhir cerita.',
     disclaimer: 'Cerita fiktif untuk edukasi. Nama, tempat, dan peristiwa tidak merujuk orang atau instansi nyata.',
     prologue: {
       label: 'Prolog · Senin, 05.40',
@@ -1540,6 +1540,10 @@ window.GAME_DATA = {
     { id: 'rantai_utuh', name: 'Rantai yang Utuh', icon: 'shield', desc: 'Seimbangkan strategi dan integritas di Berkas Rantai Keputusan.' },
     { id: 'rantai_efisien', name: 'Rantai yang Efisien', icon: 'doc', desc: 'Akhiri Berkas Rantai Keputusan dengan strategi kuat tanpa integritas penuh.' },
     { id: 'rantai_rapuh', name: 'Rantai yang Rapuh', icon: 'alert', desc: 'Akhiri Berkas Rantai Keputusan dengan integritas tinggi tanpa strategi yang cukup.' },
+    { id: 'puncak_done', name: 'Berkas Puncak Krisis', icon: 'folder', desc: 'Selesaikan dua puluh dua adegan Berkas Emas: Puncak Krisis.' },
+    { id: 'puncak_pulih', name: 'Kepercayaan yang Pulih', icon: 'shield', desc: 'Seimbangkan strategi dan integritas di Berkas Puncak Krisis.' },
+    { id: 'puncak_kendali', name: 'Kendali yang Mahal', icon: 'doc', desc: 'Akhiri Berkas Puncak Krisis dengan kendali kuat tanpa integritas penuh.' },
+    { id: 'puncak_lumpuh', name: 'Krisis yang Lumpuh', icon: 'alert', desc: 'Akhiri Berkas Puncak Krisis dengan integritas tinggi tanpa strategi yang cukup.' },
     { id: 'glossary_reader', name: 'Pembelajar', icon: 'book', desc: 'Buka Glosarium Adhyaksa.' }
   ],
 
@@ -1762,6 +1766,10 @@ window.GAME_DATA = {
     { term: 'Eselon', tag: 'Manajemen', def: 'Tingkatan jabatan dalam struktur organisasi. Di Kejaksaan: Eselon IV (Kasi), III (Kajari), II (Kajati), I (Jaksa Agung Muda), dan puncak Jaksa Agung.' },
     { term: 'Delegasi Berjenjang', tag: 'Manajemen', def: 'Pelimpahan wewenang dari atasan ke bawahan dengan batas, tanggung jawab, dan jalur pelaporan yang jelas. Bukan pelepasan tanggung jawab.' },
     { term: 'Span of Control', tag: 'Manajemen', def: 'Jumlah bawahan yang dapat dikendalikan secara efektif oleh seorang pemimpin. Terlalu lebar membuat kontrol lemah; terlalu sempit membuat organisasi lambat.' },
+    { term: 'Manajemen Krisis', tag: 'Manajemen', def: 'Proses mengenali, membatasi, dan memulihkan organisasi dari peristiwa yang mengancam kepercayaan, keselamatan, atau kelangsungan lembaga.' },
+    { term: 'Pemangku Kepentingan', tag: 'Manajemen', def: 'Pihak yang berkepentingan atau terdampak keputusan: publik, saksi, pemerintah, mitra internasional, dan internal organisasi.' },
+    { term: 'RACI', tag: 'Manajemen', def: 'Matriks Responsible, Accountable, Consulted, Informed untuk memperjelas siapa mengerjakan, siapa bertanggung jawab, siapa dimintai pendapat, dan siapa diberi informasi.' },
+    { term: 'Suksesi', tag: 'Manajemen', def: 'Rencana pergantian pemimpin dan pejabat kunci agar organisasi tetap berjalan tanpa kekosongan kewenangan.' },
     { term: 'UU Penyesuaian Pidana', tag: 'Hukum 2026', def: 'UU No. 1 Tahun 2026 yang menyesuaikan ancaman pidana dengan KUHP 2023. Pidana minimum khusus dihapus, kecuali untuk HAM berat, terorisme, korupsi, dan pencucian uang.' }
   ],
 
@@ -1843,7 +1851,8 @@ window.GAME_DATA = {
       { h: '39. Berkas Labirin Kristal', p: 'Berkas Merah Muda: Labirin Kristal adalah arc delapan belas adegan tentang pabrik narkotika sintetis, prekursor, controlled delivery, chat terenkripsi, korban ledakan, rehabilitasi, dan TPPU narkotika. Nilai Ketelitian dan Keadilan menentukan tiga akhir.' },
       { h: '40. Berkas Kota Tanpa Jendela', p: 'Berkas Merah Muda: Kota Tanpa Jendela adalah arc sembilan belas adegan tentang perdagangan orang, rekrutmen palsu, penjeratan utang, pusat penipuan daring, perlindungan korban, restitusi, dan pertanggungjawaban korporasi. Nilai Ketelitian dan Kemanusiaan menentukan tiga akhir.' },
       { h: '41. Berkas Ruang Keputusan', p: 'Berkas Emas: Ruang Keputusan adalah arc dua puluh adegan tentang kepemimpinan eselon I, proyek strategis nasional, tekanan politik, diskresi penuntutan, manajemen krisis, dan POAC: Planning, Organizing, Actuating, Controlling. Nilai Strategi dan Integritas menentukan tiga akhir.' },
-      { h: '42. Berkas Rantai Keputusan', p: 'Berkas Emas: Rantai Keputusan adalah arc dua puluh satu adegan yang naik dari Eselon IV, III, II, I, sampai Jaksa Agung. Setiap eselon memiliki Planning, Organizing, Actuating, dan Controlling sendiri, dengan diskresi dan tekanan yang berbeda. Nilai Strategi dan Integritas menentukan tiga akhir.' }
+      { h: '42. Berkas Rantai Keputusan', p: 'Berkas Emas: Rantai Keputusan adalah arc dua puluh satu adegan yang naik dari Eselon IV, III, II, I, sampai Jaksa Agung. Setiap eselon memiliki Planning, Organizing, Actuating, dan Controlling sendiri, dengan diskresi dan tekanan yang berbeda. Nilai Strategi dan Integritas menentukan tiga akhir.' },
+      { h: '43. Berkas Puncak Krisis', p: 'Berkas Emas: Puncak Krisis adalah arc dua puluh dua adegan tentang kebocoran data saksi, krisis kepercayaan publik, tekanan politik, audit forensik, perlindungan whistleblower, suksesi, dan reformasi tata kelola data di tingkat Jaksa Agung. Nilai Strategi dan Integritas menentukan tiga akhir.' }
     ],
     legalUpdates: {
       intro: 'Per 2 Januari 2026, Indonesia memakai KUHP baru dan KUHAP baru. Game ini memakai rujukan berikut, termasuk hukum lingkungan, agar cerita dan kuis tidak tertinggal dari hukum positif.',
@@ -1892,6 +1901,7 @@ window.GAME_DATA = {
           law: 'UU No. 11 Tahun 2021 tentang Kejaksaan',
           effective: 'Berlaku sejak 31 Desember 2021',
           points: [
+            'Pasal 8A: Jaksa dan anggota keluarganya berhak mendapat perlindungan negara dari ancaman yang membahayakan diri, jiwa, dan/atau harta benda.',
             'Pasal 8 ayat (2): Jaksa bertindak untuk dan atas nama negara serta bertanggung jawab menurut saluran hierarki.',
             'Pasal 9B ayat (1): karier, promosi, mutasi, dan penilaian kinerja Jaksa dilakukan terbuka, profesional, dan akuntabel berdasarkan kualifikasi, kompetensi, dan kinerja.',
             'Pasal 18 ayat (4): Jaksa Agung adalah pimpinan dan penanggung jawab tertinggi Kejaksaan.',
