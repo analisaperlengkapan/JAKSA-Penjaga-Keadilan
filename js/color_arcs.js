@@ -1271,6 +1271,162 @@
         { id: 'diam', title: 'Sungai yang Diam', text: 'Air perlahan membaik karena usaha warga dan pemerintah. Namun pelaku tidak menanggung akibatnya, dan tak ada preseden yang mencegah pencemaran berikutnya.' }
       ],
       disclaimer: 'Berkas Hijau: Sungai yang Mati adalah cerita fiktif untuk edukasi hukum. Tidak merujuk orang atau instansi nyata, dan bukan nasihat hukum.'
+    },
+    {
+      id: 'protokol', title: 'Berkas Merah Muda: Protokol Nol', color: 'Merah Muda', bidang: 'Pidana Khusus · Bukti Elektronik',
+      kicker: 'Berkas Lanjutan XX · Forensik Digital',
+      intro: 'Pukul 02.17, sistem manajemen barang bukti Kejaksaan Negeri Nusa Karya terkunci ransomware. Pagi harinya, audio 47 detik yang tampak suara Kajari menyebar. Di dalamnya ia seolah menerima suap. Dua berkas bertabrakan: perkara korupsi pusat data dan serangan digital yang mungkin dirancang untuk menghentikannya. Empat belas adegan menguji apakah kebenaran digital bisa dibuktikan tanpa merusaknya.',
+      locked: 'Berkas Protokol Nol terbuka setelah Berkas Sungai yang Mati selesai.',
+      axes: ['ketelitian', 'keadilan'],
+      axisLabels: ['Ketelitian Forensik', 'Keadilan'],
+      scenes: [
+        {
+          id: 'insiden', label: 'Adegan 01', title: 'Pukul 02.17', place: 'Ruang Server Kejaksaan · Malam', time: 'Hari 1101 · 02.17',
+          text: 'Layar server menampilkan hitungan mundur. Seluruh arsip barang bukti terenkripsi. Belum jelas apakah ini serangan luar, malware internal, atau sabotasasi dari orang dalam. Kamu hanya punya satu kesempatan sebelum sistem menimpa log.',
+          question: 'Apa tindakan pertama?',
+          options: [
+            { id: 'isolasi', label: 'Isolasi jaringan, matikan akses, dan buat image forensik sebelum pemulihan.', result: 'Log dan memori terselamatkan. Tim bisa merekonstruksi serangan tanpa merusak bukti.', ketelitian: 2, keadilan: 1 },
+            { id: 'restore', label: 'Pulihkan backup secepat mungkin agar layanan berjalan.', result: 'Layanan kembali. Namun bukti di disk asli dan log aktif terhapus oleh proses pemulihan.', ketelitian: 2, keadilan: 0 },
+            { id: 'bayar', label: 'Hubungi penyerang dan bayar tebusan agar data kembali.', result: 'Data mungkin kembali. Namun pembayaran membiayai kejahatan dan tidak menjamin integritas bukti.', ketelitian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'audio', label: 'Adegan 02', title: 'Audio 47 Detik', place: 'Ruang Monitoring Media · Pagi', time: 'Hari 1101 · 08.40',
+          text: 'Audio itu terdengar persis seperti Kajari. Media menyebutnya “bukti suap”. Namun tidak ada metadata asal, tidak ada perangkat sumber, dan suaranya terlalu bersih untuk rekaman ruangan. Pasal 235 ayat (3) KUHAP mewajibkan autentikasi sebelum alat bukti dipakai.',
+          question: 'Bagaimana kamu merespons audio itu?',
+          options: [
+            { id: 'karantina', label: 'Karantina berkas, minta analisis forensik independen, dan jangan sebarkan.', result: 'Audio tidak menyebar lebih jauh. Tim mulai menguji artefak, metadata, dan sumber pertama.', ketelitian: 2, keadilan: 1 },
+            { id: 'bantah', label: 'Bantah publik dengan pernyataan resmi tanpa analisis.', result: 'Publik tenang sementara. Namun tanpa uji forensik, keraguan justru tumbuh.', ketelitian: 2, keadilan: 0 },
+            { id: 'percaya', label: 'Anggap audio itu asli dan buka penyelidikan terhadap Kajari.', result: 'Publik melihat ketegasan. Namun alat bukti yang belum terautentikasi bisa menghancurkan karier orang.', ketelitian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'ruang', label: 'Adegan 03', title: 'Ruang Bukti', place: 'Laboratorium Forensik Digital · Siang', time: 'Hari 1102 · 13.10',
+          text: 'Tim menemukan laptop, ponsel, dan dua hard disk. Ada juga image server yang harus dibuat ulang. Setiap perangkat punya kondisi berbeda: ada yang menyala, ada yang terenkripsi, ada yang sudah tersambung ke internet.',
+          question: 'Bagaimana kamu mengamankan perangkat?',
+          options: [
+            { id: 'writeblock', label: 'Gunakan write blocker, catat hash, buat dua salinan, dan simpan barang bukti asli.', result: 'Image terverifikasi. Setiap perubahan bisa dilacak, dan barang bukti asli tetap utuh.', ketelitian: 2, keadilan: 1 },
+            { id: 'copy', label: 'Salin file lewat sistem operasi agar cepat diperiksa.', result: 'File cepat didapat. Namun proses copy mengubah timestamp dan mencemari metadata.', ketelitian: 2, keadilan: 0 },
+            { id: 'langsung', label: 'Buka hard disk asli di komputer pemeriksa agar hemat waktu.', result: 'Data terlihat. Namun disk asli berubah, dan autentikasi di sidang hampir pasti dipersoalkan.', ketelitian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'jam', label: 'Adegan 04', title: 'Jam yang Berbeda', place: 'Laboratorium Forensik · Sore', time: 'Hari 1102 · 16.50',
+          text: 'Log server menunjukkan akses pukul 02.17, tetapi rekaman CCTV menunjukkan 01.40. Selisih 37 menit. Ada indikasi jam server bergeser karena sinkronisasi waktu gagal. Tanpa koreksi, kronologi bisa menyesatkan.',
+          question: 'Bagaimana kamu menangani selisih waktu?',
+          options: [
+            { id: 'normalisasi', label: 'Gunakan sumber waktu independen, dokumentasikan drift, dan minta ahli menjelaskan.', result: 'Kronologi kembali konsisten. Selisih waktu justru menjadi bukti adanya manipulasi.', ketelitian: 2, keadilan: 1 },
+            { id: 'abaikan', label: 'Abaikan selisih; anggap log server paling akurat.', result: 'Pemeriksaan cepat. Namun kronologi yang salah bisa membebaskan pelaku atau menjerat orang lain.', ketelitian: 2, keadilan: 0 },
+            { id: 'ubah', label: 'Sesuaikan timestamp secara manual agar cocok dengan CCTV.', result: 'Dua sumber tampak cocok. Namun perubahan manual merusak integritas bukti.', ketelitian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'awan', label: 'Adegan 05', title: 'Awan', place: 'Ruang Kerja Pidsus · Malam', time: 'Hari 1104 · 20.30',
+          text: 'Sebagian log disimpan di penyedia layanan awan di luar negeri. Data itu bisa hilang dalam hitungan hari. Ada jalur resmi permintaan bantuan hukum timbal balik, tetapi prosesnya lambat. Ada juga tawaran “jalan pintas” dari seorang konsultan.',
+          question: 'Bagaimana kamu mengambil data awan?',
+          options: [
+            { id: 'mla', label: 'Kirim permintaan resmi, minta preservasi data, dan dokumentasikan seluruh komunikasi.', result: 'Data diawetkan secara sah. Jalur lambat, tetapi hasilnya bisa dipakai di pengadilan.', ketelitian: 2, keadilan: 1 },
+            { id: 'vendor', label: 'Minta vendor mengirim data lewat jalur informal agar cepat.', result: 'Data cepat diterima. Namun asal-usul dan keasliannya sulit dibuktikan.', ketelitian: 2, keadilan: 0 },
+            { id: 'pintas', label: 'Gunakan akses konsultan untuk masuk ke akun tanpa izin.', result: 'Data didapat. Namun perolehan melawan hukum membuat bukti tidak dapat dipakai (Pasal 235 ayat (5)).', ketelitian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'insider', label: 'Adegan 06', title: 'Akun Hantu', place: 'Ruang Log Akses · Malam', time: 'Hari 1106 · 21.10',
+          text: 'Ada akun `admin.backup` yang aktif pukul 02.03 dari alamat IP luar. Akun itu milik seorang teknisi yang sedang cuti. Ia mengaku password-nya dipakai bersama. Teknisi lain mulai saling curiga.',
+          question: 'Bagaimana kamu menangani orang dalam?',
+          options: [
+            { id: 'audit', label: 'Audit akses, lindungi saksi, dan pisahkan pemeriksaan dari tim yang terlibat.', result: 'Jejak akses terpetakan. Teknisi yang kooperatif mendapat perlindungan dan kesaksiannya terjaga.', ketelitian: 2, keadilan: 1 },
+            { id: 'pecat', label: 'Nonaktifkan semua admin dan pecat yang paling dicurigai.', result: 'Akses ditutup. Namun pelaku sebenarnya bisa menghilang, dan karyawan lain takut bersaksi.', ketelitian: 2, keadilan: 0 },
+            { id: 'nama', label: 'Umumkan nama teknisi ke media agar publik menekan.', result: 'Publik mendapat nama. Namun orang yang belum terbukti bersalah sudah dihukum oleh rumor.', ketelitian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'deepfake', label: 'Adegan 07', title: 'Artefak', place: 'Laboratorium Audio · Siang', time: 'Hari 1108 · 14.20',
+          text: 'Analisis awal menemukan artefak frekuensi yang khas hasil sintesis. Namun satu alat tidak cukup. Model deepfake terus berkembang, dan kesimpulan “palsu” harus bisa diuji ulang oleh pihak lain.',
+          question: 'Bagaimana kamu menguji keaslian audio?',
+          options: [
+            { id: 'multi', label: 'Gunakan beberapa metode, ahli independen, dan dokumentasikan keterbatasan.', result: 'Kesimpulan lebih kuat karena bisa direproduksi. Keterbatasan juga diakui secara terbuka.', ketelitian: 2, keadilan: 1 },
+            { id: 'satu', label: 'Cukup satu alat deteksi yang hasilnya paling meyakinkan.', result: 'Kesimpulan cepat. Namun tanpa pembanding, ahli lawan mudah meragukannya.', ketelitian: 2, keadilan: 0 },
+            { id: 'viral', label: 'Sebarkan hasil deteksi ke media agar publik percaya.', result: 'Publik percaya. Namun proses autentikasi menjadi tontonan, bukan pembuktian.', ketelitian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'enkripsi', label: 'Adegan 08', title: 'Kunci', place: 'Ruang Pemeriksaan · Sore', time: 'Hari 1109 · 16.00',
+          text: 'Laptop tersangka terenkripsi. Ia menolak memberikan kunci. Penyidik mengusulkan menekan atau memaksa. Kamu tahu bukti yang diperoleh dengan cara melawan hukum tidak dapat dipakai, dan tekanan bisa merusak perkara.',
+          question: 'Bagaimana kamu membuka enkripsi?',
+          options: [
+            { id: 'sah', label: 'Gunakan dasar penyitaan yang sah, ahli forensik, dan hormati hak tersangka.', result: 'Proses berjalan lambat tetapi bersih. Bukti yang didapat tidak mudah dibatalkan.', ketelitian: 2, keadilan: 1 },
+            { id: 'tekan', label: 'Tekan tersangka sampai memberikan kata sandi.', result: 'Laptop terbuka. Namun perolehan bukti bisa dinilai melawan hukum dan tidak memiliki kekuatan pembuktian.', ketelitian: 2, keadilan: 0 },
+            { id: 'backdoor', label: 'Minta konsultan memasang backdoor tanpa izin.', result: 'Data didapat. Namun tindakan itu melanggar hukum dan membuat seluruh berkas rapuh.', ketelitian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'rantai', label: 'Adegan 09', title: 'Mata Rantai', place: 'Ruang Barang Bukti · Malam', time: 'Hari 1110 · 20.40',
+          text: 'Formulir rantai kustodi tidak lengkap. Seorang teknisi membuka image tanpa write blocker untuk “melihat sebentar”. Hash berubah. Tidak ada bukti data sengaja diubah, tetapi integritasnya tidak lagi sempurna.',
+          question: 'Apa yang kamu lakukan dengan temuan itu?',
+          options: [
+            { id: 'ungkap', label: 'Ungkap celah, buat image baru, dan minta ahli menilai dampaknya.', result: 'Celah diakui dan diperbaiki. Pengadilan bisa menilai bobot bukti secara jujur.', ketelitian: 2, keadilan: 1 },
+            { id: 'tutup', label: 'Tutup celah itu; hash lama masih bisa dipakai.', result: 'Berkas tampak rapi. Namun jika ditemukan di sidang, seluruh autentikasi bisa runtuh.', ketelitian: 2, keadilan: 0 },
+            { id: 'buang', label: 'Buang seluruh bukti digital dan andalkan kesaksian saja.', result: 'Berkas bersih dari bukti bermasalah. Namun pelaku utama bisa lolos karena bukti kunci hilang.', ketelitian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'autentikasi', label: 'Adegan 10', title: 'Sidang Autentikasi', place: 'Pengadilan Negeri · Ruang Sidang 2', time: 'Hari 1120 · 09.30',
+          text: 'Hakim menggelar pemeriksaan autentikasi. Pasal 235 ayat (3)–(5) KUHAP memberi hakim menilai keaslian dan cara perolehan alat bukti. Jika tidak autentik atau diperoleh melawan hukum, bukti tidak memiliki kekuatan pembuktian.',
+          question: 'Bagaimana kamu menyajikan autentikasi?',
+          options: [
+            { id: 'jujur', label: 'Sajikan rantai kustodi lengkap, hash, dan akui setiap keterbatasan.', result: 'Hakim melihat proses yang transparan. Bukti yang lemah tidak dipaksakan, yang kuat tetap diuji.', ketelitian: 2, keadilan: 1 },
+            { id: 'yakin', label: 'Nyatakan semua bukti sempurna dan tidak perlu dipertanyakan.', result: 'Keyakinan kuat di ruang sidang. Namun satu celah kecil bisa menghancurkan kredibilitas seluruh tim.', ketelitian: 2, keadilan: 0 },
+            { id: 'tarik', label: 'Tarik semua bukti digital agar tidak ada yang bisa diserang.', result: 'Tidak ada bukti yang diserang. Namun perkara kehilangan tulang punggungnya.', ketelitian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'ahli', label: 'Adegan 11', title: 'Ahli', place: 'Ruang Sidang 2 · Kursi Ahli', time: 'Hari 1128 · 10.15',
+          text: 'Ahli forensik digital memberi keterangan di bawah sumpah. Ia menjelaskan metode, tingkat kesalahan, dan batas kesimpulan. Pengacara terdakwa bertanya apakah alat yang dipakai bisa salah.',
+          question: 'Bagaimana kamu menguji keterangan ahli?',
+          options: [
+            { id: 'reproduksi', label: 'Minta metode yang bisa direproduksi, dokumentasi versi alat, dan uji silang.', result: 'Keterangan ahli teruji. Kesimpulan yang lemah tidak dipaksakan, yang kuat tetap berdiri.', ketelitian: 2, keadilan: 1 },
+            { id: 'kredensial', label: 'Andalkan gelar dan pengalaman ahli tanpa menguji metode.', result: 'Ahli tampak meyakinkan. Namun metode yang tidak diuji mudah dibantah.', ketelitian: 2, keadilan: 0 },
+            { id: 'emosi', label: 'Tekankan dampak korupsi agar hakim percaya pada ahli.', result: 'Ruang sidang tersentuh. Namun keyakinan bukan pengganti autentikasi.', ketelitian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'pembelaan', label: 'Adegan 12', title: 'Pembelaan', place: 'Ruang Sidang 2 · Meja Pembela', time: 'Hari 1130 · 13.40',
+          text: 'Pembela mengajukan keberatan: audio tidak autentik, cloud diperoleh tanpa jalur resmi, dan image sempat dibuka tanpa write blocker. Mereka meminta seluruh bukti digital dikecualikan.',
+          question: 'Bagaimana kamu menghadapi keberatan itu?',
+          options: [
+            { id: 'jawab', label: 'Jawab satu per satu, pisahkan bukti yang lemah, dan ajukan bukti korektif.', result: 'Keberatan diuji secara terbuka. Bukti yang kuat tetap berdiri, yang lemah tidak dipaksakan.', ketelitian: 2, keadilan: 1 },
+            { id: 'serang', label: 'Serang kredibilitas pembela agar keberatan mereka diabaikan.', result: 'Pembela tertekan. Namun hakim melihat kelemahan argumen, bukan kekuatan bukti.', ketelitian: 2, keadilan: 0 },
+            { id: 'menyerah', label: 'Terima seluruh keberatan dan hentikan perkara.', result: 'Tidak ada bukti yang dipersoalkan. Namun pelaku korupsi dan serangan digital bisa lolos.', ketelitian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'putusan', label: 'Adegan 13', title: 'Putusan', place: 'Ruang Sidang 2 · Palu Hakim', time: 'Hari 1140 · 09.00',
+          text: 'Hakim menilai mana bukti yang autentik dan diperoleh secara sah. Pasal 237 KUHAP menegaskan keterangan satu orang saksi tidak cukup; bukti elektronik harus saling menguatkan. Kamu harus memilih dasar keyakinan.',
+          question: 'Dasar apa yang kamu ajukan?',
+          options: [
+            { id: 'kuat', label: 'Gunakan bukti yang terautentikasi, saling menguatkan, dan akui yang tidak terbukti.', result: 'Putusan berdiri di atas bukti yang bisa diuji, bukan di atas keyakinan belaka.', ketelitian: 2, keadilan: 1 },
+            { id: 'audio', label: 'Andalkan audio deepfake sebagai bukti utama.', result: 'Keyakinan kuat. Namun bukti yang tidak autentik tidak memiliki kekuatan pembuktian.', ketelitian: 2, keadilan: 0 },
+            { id: 'bebas', label: 'Bebaskan semua terdakwa karena bukti digital terlalu rumit.', result: 'Tidak ada risiko salah pidanakan. Namun kejahatan nyata dibiarkan tanpa jawaban.', ketelitian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'protokol', label: 'Adegan 14', title: 'Protokol Nol', place: 'Ruang Kerja · Dini Hari', time: 'Hari 1150 · 02.17',
+          text: 'Setahun kemudian, sistem baru berjalan dengan protokol autentikasi. Di meja ada tiga berkas: satu menyeimbangkan ketelitian dan keadilan; satu memilih keraguan total; satu memilih keyakinan tanpa autentikasi. Serangan berikutnya mungkin hanya menunggu kesalahan kecil.',
+          question: 'Berkas mana yang kamu tanda tangani?',
+          options: [
+            { id: 'autentik', label: 'Protokol autentikasi ketat, bukti yang teruji, dan penuntutan yang jujur pada batasnya.', result: 'Kebenaran tidak selalu lengkap, tetapi setiap kesimpulan punya dasar. Keadilan dibangun di atas bukti yang bisa diperiksa.', ketelitian: 2, keadilan: 1 },
+            { id: 'ragu', label: 'Tolak semua bukti digital yang tidak sempurna; lebih baik tidak menuntut.', result: 'Tidak ada risiko salah pidanakan. Namun kejahatan yang nyata berjalan tanpa pertanggungjawaban.', ketelitian: 2, keadilan: 0 },
+            { id: 'bayangan', label: 'Percayai keyakinan dan tuntut meski autentikasi belum sempurna.', result: 'Publik melihat keberanian. Namun satu deepfake bisa menghancurkan hidup orang dan institusi.', ketelitian: 0, keadilan: 2 }
+          ]
+        }
+      ],
+      endings: [
+        { id: 'autentik', title: 'Kebenaran yang Terautentikasi', text: 'Tidak semua bukti selamat, tetapi yang dipakai bisa diuji. Deepfake ditolak, pelaku nyata dijerat dengan bukti yang saling menguatkan, dan protokol baru mencegah kesalahan yang sama. Keadilan tidak sempurna, tetapi bisa dipertanggungjawabkan.' },
+        { id: 'ragu', title: 'Keraguan yang Sehat', text: 'Semua bukti yang cacat dikecualikan. Tidak ada salah pidanakan, tetapi perkara melemah dan pelaku utama lolos. Ketelitian tinggi tanpa keberanian menyusun bukti korektif berubah menjadi pintu bagi impunitas.' },
+        { id: 'bayangan', title: 'Bayangan yang Dipercaya', text: 'Keyakinan menang atas autentikasi. Audio deepfake dipakai, dan seseorang dihukum berdasarkan bayangan. Ketika kebenaran teknisi datang terlambat, kepercayaan publik pada kejaksaan ikut runtuh.' }
+      ],
+      disclaimer: 'Berkas Merah Muda: Protokol Nol adalah cerita fiktif untuk edukasi hukum. Tidak merujuk orang atau instansi nyata, dan bukan nasihat hukum.'
     }
   ];
 

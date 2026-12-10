@@ -25,7 +25,7 @@ window.GAME_DATA = {
   story: {
     title: 'Jejak Keadilan',
     subtitle: 'Berkas Nusa Karya',
-    tagline: 'Satu laporan dari desa, delapan posisi playable, sembilan jenjang fungsional, tiga jalur investigasi, tiga strategi akhir, Berkas Bayangan, Berkas Hitam, Berkas Merah, Berkas Kuning, Berkas Biru, Berkas Hijau, Berkas Kuning Tua, Berkas Merah Tua, Berkas Putih, Berkas Buronan, Berkas Tikus Kantor, Berkas Audit Total, Berkas Sidang Jaringan, Berkas Banding, Berkas Dakwaan 2026, Berkas Labirin Korporasi, Berkas Saksi 07, Berkas Kebenaran yang Tertunda, Berkas Sungai yang Mati, dan pilihan-pilihan yang menentukan akhir cerita.',
+    tagline: 'Satu laporan dari desa, delapan posisi playable, sembilan jenjang fungsional, tiga jalur investigasi, tiga strategi akhir, Berkas Bayangan, Berkas Hitam, Berkas Merah, Berkas Kuning, Berkas Biru, Berkas Hijau, Berkas Kuning Tua, Berkas Merah Tua, Berkas Putih, Berkas Buronan, Berkas Tikus Kantor, Berkas Audit Total, Berkas Sidang Jaringan, Berkas Banding, Berkas Dakwaan 2026, Berkas Labirin Korporasi, Berkas Saksi 07, Berkas Kebenaran yang Tertunda, Berkas Sungai yang Mati, Berkas Protokol Nol, dan pilihan-pilihan yang menentukan akhir cerita.',
     disclaimer: 'Cerita fiktif untuk edukasi. Nama, tempat, dan peristiwa tidak merujuk orang atau instansi nyata.',
     prologue: {
       label: 'Prolog · Senin, 05.40',
@@ -1508,6 +1508,10 @@ window.GAME_DATA = {
     { id: 'lingkungan_pulih', name: 'Sungai yang Pulih', icon: 'scale', desc: 'Seimbangkan penegakan hukum dan pemulihan lingkungan.' },
     { id: 'lingkungan_hukum', name: 'Kemenangan di Pengadilan', icon: 'doc', desc: 'Akhiri Berkas Sungai yang Mati dengan kemenangan tanpa pemulihan penuh.' },
     { id: 'lingkungan_diam', name: 'Sungai yang Diam', icon: 'alert', desc: 'Akhiri Berkas Sungai yang Mati dengan pemulihan yang rapuh.' },
+    { id: 'protokol_done', name: 'Berkas Protokol Nol', icon: 'folder', desc: 'Selesaikan empat belas adegan Berkas Merah Muda: Protokol Nol.' },
+    { id: 'protokol_autentik', name: 'Kebenaran yang Terautentikasi', icon: 'shield', desc: 'Seimbangkan ketelitian forensik dan keadilan di Berkas Protokol Nol.' },
+    { id: 'protokol_ragu', name: 'Keraguan yang Sehat', icon: 'lock', desc: 'Akhiri Berkas Protokol Nol dengan bukti yang bersih tetapi perkara melemah.' },
+    { id: 'protokol_bayangan', name: 'Bayangan yang Dipercaya', icon: 'alert', desc: 'Akhiri Berkas Protokol Nol dengan keyakinan tanpa autentikasi.' },
     { id: 'glossary_reader', name: 'Pembelajar', icon: 'book', desc: 'Buka Glosarium Adhyaksa.' }
   ],
 
@@ -1705,6 +1709,10 @@ window.GAME_DATA = {
     { term: 'Pencemaran Lingkungan', tag: 'Lingkungan', def: 'Masuknya zat, energi, atau komponen lain ke lingkungan yang melampaui baku mutu. UU PPLH Pasal 98–99 mengatur pidana bagi perbuatan sengaja maupun kelalaian.' },
     { term: 'Tanggung Jawab Mutlak', tag: 'Lingkungan', def: 'Pertanggungjawaban tanpa perlu membuktikan unsur kesalahan bagi kegiatan yang menggunakan B3, menghasilkan limbah B3, atau menimbulkan ancaman serius terhadap lingkungan (UU PPLH Pasal 88).' },
     { term: 'Pidana Tambahan Korporasi', tag: 'Lingkungan', def: 'Sanksi tambahan bagi badan usaha menurut UU PPLH Pasal 119, antara lain perampasan keuntungan, penutupan tempat usaha, perbaikan akibat tindak pidana, dan pengampuan.' },
+    { term: 'Bukti Elektronik', tag: 'Hukum 2026', def: 'Segala informasi elektronik, dokumen elektronik, dan/atau sistem elektronik yang berkaitan dengan tindak pidana (KUHAP 2025 Pasal 242).' },
+    { term: 'Autentikasi', tag: 'Hukum 2026', def: 'Pembuktian bahwa alat bukti benar berasal dari sumber yang diklaim dan tidak diubah. KUHAP 2025 Pasal 235 ayat (3)–(5) mewajibkan autentikasi dan perolehan yang sah.' },
+    { term: 'Rantai Kustodi', tag: 'Forensik', def: 'Catatan lengkap siapa memegang, memindahkan, dan memeriksa barang bukti sejak disita hingga di sidang, untuk mencegah perubahan atau pemalsuan.' },
+    { term: 'Deepfake', tag: 'Forensik', def: 'Audio, video, atau gambar yang dibuat atau dimanipulasi dengan kecerdasan artifisial sehingga tampak asli. Autentikasinya harus diuji dengan metadata, artefak, dan keterangan ahli.' },
     { term: 'UU Penyesuaian Pidana', tag: 'Hukum 2026', def: 'UU No. 1 Tahun 2026 yang menyesuaikan ancaman pidana dengan KUHP 2023. Pidana minimum khusus dihapus, kecuali untuk HAM berat, terorisme, korupsi, dan pencucian uang.' }
   ],
 
@@ -1778,7 +1786,8 @@ window.GAME_DATA = {
       { h: '31. Berkas Labirin Korporasi', p: 'Berkas Merah Muda: Labirin Korporasi adalah arc sembilan adegan tentang Perjanjian Penundaan Penuntutan (Pasal 328 KUHAP), saksi mahkota (Pasal 73–74 KUHAP), kepatuhan korporasi, dan pemulihan korban. Nilai Kepatuhan Hukum dan Keadilan menentukan tiga akhir.' },
       { h: '32. Berkas Saksi 07', p: 'Berkas Merah Muda: Saksi 07 adalah arc sepuluh adegan tentang perlindungan pelapor dan saksi (Pasal 53 KUHAP), kesaksian jarak jauh (Pasal 236), restitusi (Pasal 179–181), saksi mahkota, dan pemulihan aset. Nilai Perlindungan Saksi dan Kebenaran menentukan tiga akhir.' },
       { h: '33. Berkas Kebenaran yang Tertunda', p: 'Berkas Merah Tua: Kebenaran yang Tertunda adalah arc dua belas adegan tentang peninjauan kembali (Pasal 318–322 KUHAP), novum, etika jaksa, ganti rugi, dan rehabilitasi (Pasal 173–176). Nilai Keberanian Koreksi dan Keadilan menentukan tiga akhir.' },
-      { h: '34. Berkas Sungai yang Mati', p: 'Berkas Hijau: Sungai yang Mati adalah arc tiga belas adegan tentang pencemaran lingkungan oleh korporasi, pertanggungjawaban badan usaha (Pasal 116–119 UU PPLH), gugatan ganti rugi (Pasal 87–88), dan pemulihan lingkungan. Nilai Penegakan Hukum dan Pemulihan Lingkungan menentukan tiga akhir.' }
+      { h: '34. Berkas Sungai yang Mati', p: 'Berkas Hijau: Sungai yang Mati adalah arc tiga belas adegan tentang pencemaran lingkungan oleh korporasi, pertanggungjawaban badan usaha (Pasal 116–119 UU PPLH), gugatan ganti rugi (Pasal 87–88), dan pemulihan lingkungan. Nilai Penegakan Hukum dan Pemulihan Lingkungan menentukan tiga akhir.' },
+      { h: '35. Berkas Protokol Nol', p: 'Berkas Merah Muda: Protokol Nol adalah arc empat belas adegan tentang bukti elektronik, deepfake, ransomware, rantai kustodi, autentikasi (Pasal 235 dan 242 KUHAP), dan batas antara keyakinan dan pembuktian. Nilai Ketelitian Forensik dan Keadilan menentukan tiga akhir.' }
     ],
     legalUpdates: {
       intro: 'Per 2 Januari 2026, Indonesia memakai KUHP baru dan KUHAP baru. Game ini memakai rujukan berikut, termasuk hukum lingkungan, agar cerita dan kuis tidak tertinggal dari hukum positif.',
@@ -1812,7 +1821,10 @@ window.GAME_DATA = {
             'Pasal 236: keterangan saksi dapat disampaikan melalui alat komunikasi audio visual jika tidak dapat hadir langsung.',
             'Pasal 318–322: permintaan PK dibatasi kepada terpidana atau ahli warisnya; perwakilan Jaksa Agung dapat hadir dan berpendapat. Pasal 30C huruf h UU Kejaksaan juga menyebut kewenangan mengajukan PK, sehingga kedua norma perlu diselaraskan.',
             'Pasal 173–176: ganti rugi atas penangkapan/penuntutan tanpa dasar dan rehabilitasi setelah putusan bebas/lepas yang berkekuatan hukum tetap.',
-            'Pasal 235 dan 242: bukti elektronik menjadi alat bukti sah yang wajib diautentikasi.',
+            'Pasal 235 ayat (3)–(5): setiap alat bukti, termasuk bukti elektronik, wajib dibuktikan autentikasinya dan diperoleh secara tidak melawan hukum; hakim menilai, dan bukti yang tidak autentik tidak memiliki kekuatan pembuktian.',
+            'Pasal 242: bukti elektronik mencakup informasi elektronik, dokumen elektronik, dan/atau sistem elektronik yang berkaitan dengan tindak pidana.',
+            'Pasal 237: keterangan satu orang saksi tidak cukup; perlu alat bukti lain yang saling menguatkan.',
+            'Pasal 238: keterangan ahli disampaikan di sidang pengadilan di bawah sumpah atau janji.',
             'Pasal 246: putusan pemaafan hakim, dengan pertimbangan ringannya perbuatan dan keadaan pelaku.',
             'Pasal 158: praperadilan menguji sahnya upaya paksa dan penghentian penyidikan/penuntutan.',
             'Pasal 362: mencabut UU No. 8 Tahun 1981; Pasal 369: mulai berlaku 2 Januari 2026.'
