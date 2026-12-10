@@ -25,7 +25,7 @@ window.GAME_DATA = {
   story: {
     title: 'Jejak Keadilan',
     subtitle: 'Berkas Nusa Karya',
-    tagline: 'Satu laporan dari desa, delapan posisi playable, sembilan jenjang fungsional, tiga jalur investigasi, tiga strategi akhir, Berkas Bayangan, Berkas Hitam, Berkas Merah, Berkas Kuning, Berkas Biru, Berkas Hijau, Berkas Kuning Tua, Berkas Merah Tua, Berkas Putih, Berkas Buronan, Berkas Tikus Kantor, Berkas Audit Total, Berkas Sidang Jaringan, Berkas Banding, Berkas Dakwaan 2026, Berkas Labirin Korporasi, Berkas Saksi 07, Berkas Kebenaran yang Tertunda, Berkas Sungai yang Mati, Berkas Protokol Nol, dan pilihan-pilihan yang menentukan akhir cerita.',
+    tagline: 'Satu laporan dari desa, delapan posisi playable, sembilan jenjang fungsional, tiga jalur investigasi, tiga strategi akhir, Berkas Bayangan, Berkas Hitam, Berkas Merah, Berkas Kuning, Berkas Biru, Berkas Hijau, Berkas Kuning Tua, Berkas Merah Tua, Berkas Putih, Berkas Buronan, Berkas Tikus Kantor, Berkas Audit Total, Berkas Sidang Jaringan, Berkas Banding, Berkas Dakwaan 2026, Berkas Labirin Korporasi, Berkas Saksi 07, Berkas Kebenaran yang Tertunda, Berkas Sungai yang Mati, Berkas Protokol Nol, Berkas Rantai Emas, dan pilihan-pilihan yang menentukan akhir cerita.',
     disclaimer: 'Cerita fiktif untuk edukasi. Nama, tempat, dan peristiwa tidak merujuk orang atau instansi nyata.',
     prologue: {
       label: 'Prolog · Senin, 05.40',
@@ -1512,6 +1512,10 @@ window.GAME_DATA = {
     { id: 'protokol_autentik', name: 'Kebenaran yang Terautentikasi', icon: 'shield', desc: 'Seimbangkan ketelitian forensik dan keadilan di Berkas Protokol Nol.' },
     { id: 'protokol_ragu', name: 'Keraguan yang Sehat', icon: 'lock', desc: 'Akhiri Berkas Protokol Nol dengan bukti yang bersih tetapi perkara melemah.' },
     { id: 'protokol_bayangan', name: 'Bayangan yang Dipercaya', icon: 'alert', desc: 'Akhiri Berkas Protokol Nol dengan keyakinan tanpa autentikasi.' },
+    { id: 'korupsi_done', name: 'Berkas Rantai Emas', icon: 'folder', desc: 'Selesaikan lima belas adegan Berkas Merah Muda: Rantai Emas.' },
+    { id: 'korupsi_terbukti', name: 'Terbukti Tanpa Keraguan', icon: 'shield', desc: 'Seimbangkan ketelitian pembuktian dan keadilan di Berkas Rantai Emas.' },
+    { id: 'korupsi_kertas', name: 'Kemenangan di Atas Kertas', icon: 'doc', desc: 'Akhiri Berkas Rantai Emas dengan pembuktian kuat tetapi pemulihan tidak utuh.' },
+    { id: 'korupsi_yakin', name: 'Keyakinan Tanpa Rantai', icon: 'alert', desc: 'Akhiri Berkas Rantai Emas dengan keyakinan tanpa rantai bukti yang cukup.' },
     { id: 'glossary_reader', name: 'Pembelajar', icon: 'book', desc: 'Buka Glosarium Adhyaksa.' }
   ],
 
@@ -1713,6 +1717,9 @@ window.GAME_DATA = {
     { term: 'Autentikasi', tag: 'Hukum 2026', def: 'Pembuktian bahwa alat bukti benar berasal dari sumber yang diklaim dan tidak diubah. KUHAP 2025 Pasal 235 ayat (3)–(5) mewajibkan autentikasi dan perolehan yang sah.' },
     { term: 'Rantai Kustodi', tag: 'Forensik', def: 'Catatan lengkap siapa memegang, memindahkan, dan memeriksa barang bukti sejak disita hingga di sidang, untuk mencegah perubahan atau pemalsuan.' },
     { term: 'Deepfake', tag: 'Forensik', def: 'Audio, video, atau gambar yang dibuat atau dimanipulasi dengan kecerdasan artifisial sehingga tampak asli. Autentikasinya harus diuji dengan metadata, artefak, dan keterangan ahli.' },
+    { term: 'Uang Pengganti', tag: 'Tipikor', def: 'Pidana tambahan berupa kewajiban membayar sejumlah uang setara kerugian negara atau harta hasil korupsi yang tidak dapat dikembalikan (UU Tipikor Pasal 18).' },
+    { term: 'Penyamaran Aset', tag: 'TPPU', def: 'Upaya menyembunyikan atau mengaburkan asal-usul harta hasil tindak pidana melalui transfer berlapis, perusahaan cangkang, aset kripto, atau nama pihak lain.' },
+    { term: 'Pemilik Manfaat', tag: 'TPPU', def: 'Orang yang sebenarnya mengendalikan atau menerima manfaat dari suatu korporasi atau rekening, meskipun namanya tidak tercantum sebagai pemilik formal.' },
     { term: 'UU Penyesuaian Pidana', tag: 'Hukum 2026', def: 'UU No. 1 Tahun 2026 yang menyesuaikan ancaman pidana dengan KUHP 2023. Pidana minimum khusus dihapus, kecuali untuk HAM berat, terorisme, korupsi, dan pencucian uang.' }
   ],
 
@@ -1787,7 +1794,8 @@ window.GAME_DATA = {
       { h: '32. Berkas Saksi 07', p: 'Berkas Merah Muda: Saksi 07 adalah arc sepuluh adegan tentang perlindungan pelapor dan saksi (Pasal 53 KUHAP), kesaksian jarak jauh (Pasal 236), restitusi (Pasal 179–181), saksi mahkota, dan pemulihan aset. Nilai Perlindungan Saksi dan Kebenaran menentukan tiga akhir.' },
       { h: '33. Berkas Kebenaran yang Tertunda', p: 'Berkas Merah Tua: Kebenaran yang Tertunda adalah arc dua belas adegan tentang peninjauan kembali (Pasal 318–322 KUHAP), novum, etika jaksa, ganti rugi, dan rehabilitasi (Pasal 173–176). Nilai Keberanian Koreksi dan Keadilan menentukan tiga akhir.' },
       { h: '34. Berkas Sungai yang Mati', p: 'Berkas Hijau: Sungai yang Mati adalah arc tiga belas adegan tentang pencemaran lingkungan oleh korporasi, pertanggungjawaban badan usaha (Pasal 116–119 UU PPLH), gugatan ganti rugi (Pasal 87–88), dan pemulihan lingkungan. Nilai Penegakan Hukum dan Pemulihan Lingkungan menentukan tiga akhir.' },
-      { h: '35. Berkas Protokol Nol', p: 'Berkas Merah Muda: Protokol Nol adalah arc empat belas adegan tentang bukti elektronik, deepfake, ransomware, rantai kustodi, autentikasi (Pasal 235 dan 242 KUHAP), dan batas antara keyakinan dan pembuktian. Nilai Ketelitian Forensik dan Keadilan menentukan tiga akhir.' }
+      { h: '35. Berkas Protokol Nol', p: 'Berkas Merah Muda: Protokol Nol adalah arc empat belas adegan tentang bukti elektronik, deepfake, ransomware, rantai kustodi, autentikasi (Pasal 235 dan 242 KUHAP), dan batas antara keyakinan dan pembuktian. Nilai Ketelitian Forensik dan Keadilan menentukan tiga akhir.' },
+      { h: '36. Berkas Rantai Emas', p: 'Berkas Merah Muda: Rantai Emas adalah arc lima belas adegan tentang korupsi pengadaan, penyamaran aset, TPPU, chat terenkripsi, perusahaan cangkang, dan pembuktian berlapis. Nilai Ketelitian Pembuktian dan Keadilan menentukan tiga akhir.' }
     ],
     legalUpdates: {
       intro: 'Per 2 Januari 2026, Indonesia memakai KUHP baru dan KUHAP baru. Game ini memakai rujukan berikut, termasuk hukum lingkungan, agar cerita dan kuis tidak tertinggal dari hukum positif.',
@@ -1877,6 +1885,28 @@ window.GAME_DATA = {
           ],
           source: 'https://jdih.esdm.go.id/common/dokumen-external/UU%2032%20Tahun%202009%20(PPLH).pdf',
           sourceLabel: 'JDIH ESDM — UU 32/2009'
+        },
+        {
+          law: 'UU No. 31 Tahun 1999 jo. UU No. 20 Tahun 2001 tentang Tipikor',
+          effective: 'Berlaku',
+          points: [
+            'Pasal 2–3: memperkaya diri secara melawan hukum dan menyalahgunakan kewenangan yang merugikan keuangan negara.',
+            'Pasal 5–6 dan 12B: suap, pemberian hadiah, dan gratifikasi yang tidak dilaporkan.',
+            'Pasal 18: pidana tambahan, termasuk uang pengganti dan perampasan aset.'
+          ],
+          source: 'https://peraturan.bpk.go.id/Details/45350/uu-no-31-tahun-1999',
+          sourceLabel: 'JDIH BPK — UU 31/1999'
+        },
+        {
+          law: 'UU No. 8 Tahun 2010 tentang TPPU',
+          effective: 'Berlaku',
+          points: [
+            'Pasal 3–5: menempatkan, mentransfer, menyembunyikan, atau menggunakan harta hasil tindak pidana.',
+            'Pasal 69: penyidikan dan penuntutan TPPU tidak wajib menunggu pembuktian tindak pidana asal lebih dahulu.',
+            'Pembuktian TPPU menuntut rangkaian transaksi, pemilik manfaat, dan alat bukti yang saling menguatkan.'
+          ],
+          source: 'https://peraturan.bpk.go.id/Details/38547/uu-no-8-tahun-2010',
+          sourceLabel: 'JDIH BPK — UU 8/2010'
         }
       ],
       note: 'Peraturan dapat berubah. Panel ini untuk edukasi, bukan nasihat hukum. Selalu periksa teks resmi dan peraturan pelaksanaan terbaru.'

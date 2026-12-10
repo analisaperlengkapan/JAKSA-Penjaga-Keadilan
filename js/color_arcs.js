@@ -1427,6 +1427,172 @@
         { id: 'bayangan', title: 'Bayangan yang Dipercaya', text: 'Keyakinan menang atas autentikasi. Audio deepfake dipakai, dan seseorang dihukum berdasarkan bayangan. Ketika kebenaran teknisi datang terlambat, kepercayaan publik pada kejaksaan ikut runtuh.' }
       ],
       disclaimer: 'Berkas Merah Muda: Protokol Nol adalah cerita fiktif untuk edukasi hukum. Tidak merujuk orang atau instansi nyata, dan bukan nasihat hukum.'
+    },
+    {
+      id: 'rantai', title: 'Berkas Merah Muda: Rantai Emas', color: 'Merah Muda', bidang: 'Pidana Khusus · Korupsi & TPPU',
+      kicker: 'Berkas Lanjutan XXI · Korupsi & TPPU',
+      intro: 'Proyek Pusat Data Nusa Karya bernilai Rp2,4 triliun. Pemenangnya PT Arka Digital, perusahaan yang baru berdiri dua tahun. Dokumennya rapi, panitianya bersih di atas kertas, tetapi uang mengalir ke rekening, emas, dan dompet kripto. Lima belas adegan menguji apakah korupsi bisa dibuktikan ketika setiap alat bukti hanya menunjukkan sepotong kebenaran.',
+      locked: 'Berkas Rantai Emas terbuka setelah Berkas Protokol Nol selesai.',
+      axes: ['pembuktian', 'keadilan'],
+      axisLabels: ['Ketelitian Pembuktian', 'Keadilan'],
+      scenes: [
+        {
+          id: 'anggaran', label: 'Adegan 01', title: 'Anggaran 2,4 Triliun', place: 'Ruang Rapat Pidsus · Pagi', time: 'Hari 1201 · 08.10',
+          text: 'Proyek pusat data pemerintah daerah bernilai Rp2,4 triliun. Pemenangnya PT Arka Digital, perusahaan berusia dua tahun dengan modal kecil. Ada laporan bahwa spesifikasi tender ditulis untuk satu merek. Pasal 2 dan 3 UU Tipikor membuka jalan, tetapi laporan saja tidak cukup.',
+          question: 'Apa langkah pertama?',
+          options: [
+            { id: 'audit', label: 'Audit dokumen tender, harga satuan, dan hubungan peserta lelang.', result: 'Pola persaingan semu mulai terlihat. Harga beberapa item jauh di atas pasar.', pembuktian: 2, keadilan: 1 },
+            { id: 'tunggu', label: 'Tunggu laporan resmi dari inspektorat sebelum bergerak.', result: 'Prosedur aman. Namun dokumen dan server lelang bisa berubah sebelum diaudit.', pembuktian: 2, keadilan: 0 },
+            { id: 'umumkan', label: 'Umumkan dugaan korupsi agar publik menekan panitia.', result: 'Publik mendesak. Namun dokumen menjadi sulit diamankan dan saksi mulai menghilang.', pembuktian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'dokumen', label: 'Adegan 02', title: 'Dokumen Terlalu Rapi', place: 'Ruang Arsip Pengadaan · Siang', time: 'Hari 1203 · 13.30',
+          text: 'Semua dokumen bertanda tangan lengkap. Namun ada invoice dengan nomor urut yang melompat, tanda tangan yang terlalu identik, dan metadata file yang menunjukkan pembuatan ulang setelah tender ditutup.',
+          question: 'Bagaimana kamu menguji dokumen?',
+          options: [
+            { id: 'forensik', label: 'Uji metadata, bandingkan arsip asli, dan minta keterangan pembuat dokumen.', result: 'Dokumen palsu terpisah dari dokumen asli. Waktu pembuatan ulang menjadi petunjuk penting.', pembuktian: 2, keadilan: 1 },
+            { id: 'fotokopi', label: 'Gunakan fotokopi yang ada; dokumen asli dianggap sama.', result: 'Berkas cepat lengkap. Namun tanpa arsip asli, keaslian dokumen mudah dibantah.', pembuktian: 2, keadilan: 0 },
+            { id: 'sita', label: 'Sita semua dokumen tanpa mencatat asal-usulnya.', result: 'Dokumen berpindah tangan. Namun rantai kustodi dan autentikasinya menjadi kabur.', pembuktian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'saksi', label: 'Adegan 03', title: 'Saksi Pertama', place: 'Ruang Aman · Sore', time: 'Hari 1205 · 16.20',
+          text: 'Sari, staf pengadaan, membawa salinan dokumen dan rekaman percakapan. Ia takut dipecat dan diancam. Pasal 53 KUHAP memberi hak perlindungan kepada saksi pada setiap tahap.',
+          question: 'Bagaimana kamu mengamankan Sari?',
+          options: [
+            { id: 'lindungi', label: 'Koordinasikan perlindungan, catat keterangan resmi, dan jaga identitasnya.', result: 'Sari berani bicara. Keterangannya menjadi pintu masuk ke dokumen dan aliran uang.', pembuktian: 2, keadilan: 1 },
+            { id: 'tekan', label: 'Minta ia menyerahkan semua bukti malam itu juga.', result: 'Bukti cepat terkumpul. Namun tekanan membuat keterangannya mudah diserang di sidang.', pembuktian: 2, keadilan: 0 },
+            { id: 'nama', label: 'Umumkan namanya agar publik melindunginya.', result: 'Publik simpati. Namun identitas Sari terbuka dan ancaman terhadap keluarganya meningkat.', pembuktian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'tunai', label: 'Adegan 04', title: 'Uang Tunai', place: 'Gudang PT Arka Digital · Malam', time: 'Hari 1207 · 21.40',
+          text: 'Penyitaan menemukan uang tunai, emas batangan, dan buku catatan penerimaan. Tidak ada nama di buku itu, hanya kode dan tanggal. Uang tunai tidak bisa berbicara sendiri; ia harus dihubungkan dengan proyek, penerima, dan keputusan.',
+          question: 'Bagaimana kamu menghubungkan uang tunai?',
+          options: [
+            { id: 'hubung', label: 'Cocokkan serial uang, tanggal penarikan, dan kode dalam buku catatan.', result: 'Sebagian uang terhubung ke penarikan rekening perusahaan dan tanggal pembayaran proyek.', pembuktian: 2, keadilan: 1 },
+            { id: 'foto', label: 'Dokumentasikan uang dan emas, lalu simpan sebagai barang bukti.', result: 'Barang bukti aman. Namun tanpa hubungan ke proyek, nilainya hanya potret kekayaan.', pembuktian: 2, keadilan: 0 },
+            { id: 'konferensi', label: 'Umumkan temuan uang tunai ke media.', result: 'Publik heboh. Namun tersangka bisa menyiapkan alasan dan memindahkan aset lain.', pembuktian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'rekening', label: 'Adegan 05', title: 'Jejak Rekening', place: 'Ruang Analisis Keuangan · Siang', time: 'Hari 1210 · 11.00',
+          text: 'Rekening PT Arka Digital menerima dana proyek, lalu mentransfer ke tiga perusahaan lain dalam waktu singkat. Sebagian kembali ke rekening pribadi. Pola itu menyerupai penyamaran aset, bukan transaksi bisnis biasa.',
+          question: 'Bagaimana kamu menelusuri aliran uang?',
+          options: [
+            { id: 'alir', label: 'Buat peta aliran dana, cocokkan invoice, dan identifikasi penerima manfaat.', result: 'Rantai transaksi mulai terbentuk. Setiap transfer punya pasangan dokumen atau tidak.', pembuktian: 2, keadilan: 1 },
+            { id: 'saldo', label: 'Cukup lihat saldo besar di rekening tersangka.', result: 'Angka mengejutkan. Namun saldo besar bukan bukti bahwa uang berasal dari korupsi.', pembuktian: 2, keadilan: 0 },
+            { id: 'beku', label: 'Bekukan semua rekening tanpa analisis aliran dana.', result: 'Uang berhenti bergerak. Namun tanpa peta transaksi, kaitan ke proyek sulit dibuktikan.', pembuktian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'cangkang', label: 'Adegan 06', title: 'Perusahaan Cangkang', place: 'Ruang Analisis Korporasi · Sore', time: 'Hari 1212 · 15.40',
+          text: 'Tiga perusahaan penerima transfer tidak punya kantor, karyawan, atau kegiatan nyata. Direkturnya adalah kerabat dan mantan sopir. Pemilik manfaat sebenarnya mengarah ke satu orang yang juga mengendalikan PT Arka Digital.',
+          question: 'Bagaimana kamu membuktikan pemilik manfaat?',
+          options: [
+            { id: 'manfaat', label: 'Telusuri akta, rekening, kendali, dan hubungan keluarga secara berlapis.', result: 'Pemilik manfaat teridentifikasi. Perusahaan cangkang tidak lagi menjadi tabir.', pembuktian: 2, keadilan: 1 },
+            { id: 'formal', label: 'Cukup pakai nama direktur yang tercantum di akta.', result: 'Nama didapat. Namun direktur formal bisa menjadi tameng bagi pengendali sebenarnya.', pembuktian: 2, keadilan: 0 },
+            { id: 'tuding', label: 'Tuding pengendali berdasarkan kedekatan tanpa dokumen.', result: 'Publik percaya. Namun tanpa bukti kendali, tuduhan itu rapuh di pengadilan.', pembuktian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'chat', label: 'Adegan 07', title: 'Grup Rantai Emas', place: 'Laboratorium Forensik Digital · Malam', time: 'Hari 1214 · 20.10',
+          text: 'Dari ponsel yang disita, penyidik menemukan grup chat “Rantai Emas”. Isinya instruksi transfer, kode proyek, dan janji pembayaran. Chat terenkripsi, akun tanpa nama, dan sebagian pesan sudah dihapus.',
+          question: 'Bagaimana kamu mengautentikasi chat itu?',
+          options: [
+            { id: 'autentikasi', label: 'Ambil image perangkat, cocokkan akun, metadata, dan saksi percakapan.', result: 'Pesan terhubung ke perangkat dan akun nyata. Isi chat bisa dipakai sebagai bukti elektronik.', pembuktian: 2, keadilan: 1 },
+            { id: 'tangkapan', label: 'Gunakan tangkapan layar yang beredar di grup internal.', result: 'Pesan terlihat jelas. Namun tangkapan layar tanpa perangkat asal mudah dipalsukan.', pembuktian: 2, keadilan: 0 },
+            { id: 'bocor', label: 'Bocorkan isi chat ke media agar publik tahu.', result: 'Publik tahu. Namun autentikasi dan perlindungan saksi menjadi rusak.', pembuktian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'awan', label: 'Adegan 08', title: 'Cadangan Awan', place: 'Ruang Server · Pagi', time: 'Hari 1216 · 09.20',
+          text: 'Cadangan chat dan surel tersimpan di layanan awan. Ada dua salinan dengan hash berbeda. Satu berasal dari backup otomatis, satu dari ekspor manual yang dilakukan setelah penyitaan.',
+          question: 'Salinan mana yang kamu pakai?',
+          options: [
+            { id: 'hash', label: 'Bandingkan hash, waktu ekspor, dan rantai kustodi kedua salinan.', result: 'Sumber perbedaan terjelaskan. Salinan yang sah bisa dipisahkan dari yang tercemar.', pembuktian: 2, keadilan: 1 },
+            { id: 'baru', label: 'Pakai salinan ekspor manual karena isinya paling lengkap.', result: 'Data lengkap. Namun ekspor setelah penyitaan menimbulkan keraguan integritas.', pembuktian: 2, keadilan: 0 },
+            { id: 'abaikan', label: 'Abaikan cloud; cukup pakai chat di ponsel.', result: 'Berkas lebih sederhana. Namun sebagian percakapan dan konteks hilang.', pembuktian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'kripto', label: 'Adegan 09', title: 'Dompet Kripto', place: 'Ruang Analisis Aset · Siang', time: 'Hari 1218 · 13.50',
+          text: 'Sebagian uang berpindah ke dompet kripto, lalu dipecah ke banyak alamat. Ada indikasi pembelian emas digital dan penukaran ke mata uang lain. Dompet tidak punya nama, hanya jejak transaksi.',
+          question: 'Bagaimana kamu menelusuri aset kripto?',
+          options: [
+            { id: 'blockchain', label: 'Analisis blockchain, cocokkan waktu transaksi, dan minta data bursa lewat jalur resmi.', result: 'Aliran aset terpetakan. Beberapa alamat terhubung ke identitas pemilik akun bursa.', pembuktian: 2, keadilan: 1 },
+            { id: 'alamat', label: 'Cukup tunjukkan satu alamat dompet yang menerima dana.', result: 'Jejak terlihat. Namun tanpa identitas pemilik, alamat itu tidak membuktikan siapa pelakunya.', pembuktian: 2, keadilan: 0 },
+            { id: 'sita', label: 'Sita semua aset kripto tanpa menunggu analisis.', result: 'Aset dibekukan. Namun kepemilikan dan kaitan dengan korupsi belum terbukti.', pembuktian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'ahli', label: 'Adegan 10', title: 'Dua Ahli', place: 'Ruang Sidang · Kursi Ahli', time: 'Hari 1230 · 10.00',
+          text: 'Ahli akuntansi forensik menyimpulkan kerugian negara Rp680 miliar. Ahli IT menyatakan sebagian chat tidak dapat dipastikan aslinya. Kedua keterangan tidak saling membatalkan, tetapi harus dijelaskan dengan hati-hati.',
+          question: 'Bagaimana kamu mendamaikan dua ahli?',
+          options: [
+            { id: 'sinergi', label: 'Pisahkan ranah kerugian dan autentikasi, lalu minta ahli menjelaskan batasnya.', result: 'Pengadilan memahami mana angka yang kuat dan mana bukti yang perlu dikoreksi.', pembuktian: 2, keadilan: 1 },
+            { id: 'pilih', label: 'Pilih ahli yang paling menguntungkan dan abaikan yang lain.', result: 'Cerita terlihat mulus. Namun ahli lawan akan membongkar pilihan yang tidak jujur.', pembuktian: 2, keadilan: 0 },
+            { id: 'abaikan', label: 'Abaikan kedua ahli dan andalkan keyakinan tim.', result: 'Tim merasa yakin. Namun angka kerugian dan autentikasi tidak punya dasar di sidang.', pembuktian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'berbalik', label: 'Adegan 11', title: 'Saksi Berbalik', place: 'Ruang Sidang · Siang', time: 'Hari 1240 · 13.20',
+          text: 'Sari menarik keterangannya. Ia mengaku diancam dan disuruh diam. Di sidang, ia hanya menjawab “tidak ingat”. Keterangan lama tidak otomatis hilang, tetapi harus diuji dengan alat bukti lain.',
+          question: 'Bagaimana kamu menghadapi saksi yang berbalik?',
+          options: [
+            { id: 'korroborasi', label: 'Bandingkan keterangan lama dengan chat, dokumen, dan aliran dana.', result: 'Keterangan yang berubah tidak menjadi satu-satunya dasar. Bukti lain tetap berbicara.', pembuktian: 2, keadilan: 1 },
+            { id: 'tekan', label: 'Tekan Sari di sidang agar mengakui tekanan.', result: 'Ia menangis. Namun tekanan di ruang sidang bisa membuat keterangannya makin tidak dipercaya.', pembuktian: 2, keadilan: 0 },
+            { id: 'buang', label: 'Buang seluruh keterangan Sari dan hentikan perkara.', result: 'Tidak ada saksi yang rapuh. Namun bukti dokumen dan elektronik yang kuat ikut diabaikan.', pembuktian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'pembelaan', label: 'Adegan 12', title: 'Pembelaan', place: 'Ruang Sidang · Meja Pembela', time: 'Hari 1242 · 09.40',
+          text: 'Pembela menyerang tiga hal: chat dianggap tidak autentik, rekening dianggap rahasia bank, dan ahli dianggap tidak independen. Mereka meminta bukti elektronik dan keuangan dikecualikan.',
+          question: 'Bagaimana kamu menjawab?',
+          options: [
+            { id: 'jawab', label: 'Jawab dengan rantai kustodi, izin resmi, dan kredibilitas ahli.', result: 'Keberatan diuji satu per satu. Bukti yang sah tetap berdiri, yang lemah tidak dipaksakan.', pembuktian: 2, keadilan: 1 },
+            { id: 'serang', label: 'Serang pembela sebagai penghalang pemberantasan korupsi.', result: 'Ruang sidang memanas. Namun hakim menilai argumen, bukan retorika.', pembuktian: 2, keadilan: 0 },
+            { id: 'mundur', label: 'Tarik semua bukti yang dipersoalkan agar perkara cepat selesai.', result: 'Konflik mereda. Namun perkara kehilangan bukti utama dan pelaku bisa lolos.', pembuktian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'rekonstruksi', label: 'Adegan 13', title: 'Rekonstruksi', place: 'Ruang Kerja Pidsus · Malam', time: 'Hari 1245 · 22.10',
+          text: 'Kamu menyusun ulang seluruh rantai pembuktian. Tidak ada satu alat bukti yang cukup sendirian. Dokumen menjelaskan keputusan, chat menjelaskan niat, rekening menjelaskan aliran, ahli menjelaskan kerugian, dan saksi menjelaskan siapa yang memberi perintah.',
+          question: 'Bagaimana kamu menyusun rantai akhir?',
+          options: [
+            { id: 'rantai', label: 'Susun matriks: setiap unsur pasal dihubungkan ke minimal dua alat bukti.', result: 'Rantai pembuktian tertutup. Setiap unsur punya dukungan yang saling menguatkan.', pembuktian: 2, keadilan: 1 },
+            { id: 'satu', label: 'Andalkan chat sebagai bukti utama karena paling dramatis.', result: 'Cerita kuat. Namun satu alat bukti tidak cukup, dan chat bisa diserang autentikasinya.', pembuktian: 2, keadilan: 0 },
+            { id: 'keyakinan', label: 'Andalkan keyakinan bahwa tersangka pasti bersalah.', result: 'Tim yakin. Namun keyakinan tanpa rantai bukti bukan pembuktian.', pembuktian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'putusan', label: 'Adegan 14', title: 'Putusan', place: 'Pengadilan Tipikor · Ruang Sidang', time: 'Hari 1280 · 09.00',
+          text: 'Majelis hakim membacakan putusan. Beberapa terdakwa terbukti, beberapa tidak. Aset perlu dirampas dan uang pengganti perlu dihitung. Pasal 18 UU Tipikor membuka pidana tambahan, tetapi eksekusinya harus terukur.',
+          question: 'Apa yang kamu minta dalam putusan?',
+          options: [
+            { id: 'lengkap', label: 'Pidana pokok, uang pengganti, perampasan aset, dan pemulihan kerugian negara.', result: 'Putusan menyentuh hukuman dan pemulihan. Aset negara punya jalur kembali.', pembuktian: 2, keadilan: 1 },
+            { id: 'berat', label: 'Pidana maksimal saja; aset biar diurus belakangan.', result: 'Hukuman terlihat tegas. Namun kerugian negara belum tentu pulih.', pembuktian: 2, keadilan: 0 },
+            { id: 'bebas', label: 'Terima putusan ringan agar perkara cepat selesai.', result: 'Proses berakhir. Namun keadilan bagi keuangan negara tidak tercapai.', pembuktian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'jejak', label: 'Adegan 15', title: 'Jejak yang Tertinggal', place: 'Ruang Kerja · Senja', time: 'Hari 1300 · 17.30',
+          text: 'Di meja ada tiga berkas akhir. Satu membuktikan korupsi dengan rantai bukti yang utuh dan memulihkan aset; satu menang di pengadilan tetapi pemulihan pincang; satu menuntut dengan keyakinan tanpa rantai yang cukup. Kau harus memilih.',
+          question: 'Berkas mana yang kamu tanda tangani?',
+          options: [
+            { id: 'terbukti', label: 'Rantai bukti utuh, pertanggungjawaban berlapis, dan pemulihan aset.', result: 'Tidak semua pelaku tertangkap, tetapi setiap dakwaan punya dasar. Keadilan tidak sempurna, namun bisa diuji.', pembuktian: 2, keadilan: 1 },
+            { id: 'kertas', label: 'Pembuktian kuat, tetapi pemulihan aset dan korban diabaikan.', result: 'Putusan terdengar tegas. Namun uang negara dan masyarakat belum pulih.', pembuktian: 2, keadilan: 0 },
+            { id: 'yakin', label: 'Tuntut semua tersangka dengan keyakinan, meski rantai bukti belum lengkap.', result: 'Publik melihat keberanian. Namun satu celah bisa meruntuhkan seluruh berkas.', pembuktian: 0, keadilan: 2 }
+          ]
+        }
+      ],
+      endings: [
+        { id: 'terbukti', title: 'Terbukti Tanpa Keraguan', text: 'Dokumen, chat, rekening, ahli, dan saksi saling menguatkan. Beberapa aktor besar lolos, tetapi setiap dakwaan yang dibawa ke pengadilan punya dasar. Aset negara dipulihkan, dan cara menuntut berubah.' },
+        { id: 'kertas', title: 'Kemenangan di Atas Kertas', text: 'Putusan menyatakan korupsi terbukti. Namun aset berpindah, kerugian negara belum pulih, dan korban pembangunan menunggu. Kemenangan di ruang sidang belum menjadi keadilan di luar ruang sidang.' },
+        { id: 'yakin', title: 'Keyakinan Tanpa Rantai', text: 'Tim menuntut dengan keyakinan besar. Namun rantai bukti tidak cukup, dan pengadilan menemukan keraguan. Keyakinan tanpa pembuktian tidak hanya melemahkan perkara, tetapi juga kepercayaan publik.' }
+      ],
+      disclaimer: 'Berkas Merah Muda: Rantai Emas adalah cerita fiktif untuk edukasi hukum. Tidak merujuk orang atau instansi nyata, dan bukan nasihat hukum.'
     }
   ];
 
