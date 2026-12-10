@@ -55,6 +55,7 @@
   }
   function clamp(n, lo, hi) { return Math.max(lo, Math.min(hi, n)); }
   function pad2(n) { return n < 10 ? '0' + n : '' + n; }
+  function modalOpen() { return !!(modalEl && modalEl.open); }
 
   /* ---------------- state ---------------- */
   function defaultStats() {
@@ -574,6 +575,13 @@
   }
   function specialTotal(caseIdx) {
     return specialRun(caseIdx || 0).reduce(function (a, b) { return a + (b || 0); }, 0);
+  }
+
+  function specialPhaseText(caseIdx) {
+    var run = specialRun(caseIdx || 0);
+    var count = run.filter(function (v) { return typeof v === 'number'; }).length;
+    var record = specialDone(caseIdx || 0);
+    return (record && (count === 0 || count === run.length)) ? run.length + '/' + run.length : count + '/' + run.length;
   }
   function nextSpecialPhase(caseIdx) {
     var run = specialRun(caseIdx || 0);
@@ -1146,8 +1154,8 @@
     var scores = yellowScores();
     var id;
     if (final === 'tunda') id = 'menunggu';
+    else if (final === 'damai') id = 'damai';
     else if (scores.mandat >= 5 && scores.komunitas >= 5) id = 'kembali';
-    else if (scores.komunitas > scores.mandat) id = 'damai';
     else id = 'kertas';
     return D.story.yellow.endings.filter(function (e) { return e.id === id; })[0] || null;
   }
@@ -1496,10 +1504,6 @@
         chooseArc(parts[0], parts[1], parts[2]);
       };
     });
-    if (anchor === 'shadow' || anchor === 'black' || anchor === 'red' || anchor === 'yellow' || arcById(anchor)) {
-      var target = document.getElementById('story-' + anchor);
-      if (target) target.scrollIntoView({ block: 'start' });
-    }
   }
 
   function prestigeStartIntegrity(prestige) {
@@ -2068,12 +2072,12 @@
         '<div class="report-foot"><span>Status: Baru</span><span>Sumber: Masyarakat</span></div>' +
         '<div class="stamp" id="s1-stamp"></div>';
       card.setAttribute('draggable', 'true');
-      card.addEventListener('dragstart', function (ev) {
+      card.ondragstart = function (ev) {
         ev.dataTransfer.setData('text/plain', 'report');
         ev.dataTransfer.effectAllowed = 'move';
         card.classList.add('dragging');
-      });
-      card.addEventListener('dragend', function () { card.classList.remove('dragging'); });
+      };
+      card.ondragend = function () { card.classList.remove('dragging'); };
       document.getElementById('s1-count').textContent = (idx + 1) + '/' + total;
     }
 
@@ -2107,6 +2111,8 @@
     }
 
     function nextReport() {
+      if (finished) return;
+      if (modalOpen()) { advanceTimer = setTimeout(nextReport, 300); return; }
       idx++;
       locked = false;
       if (idx >= total) { finish(); return; }
@@ -2114,7 +2120,7 @@
     }
 
     function tick() {
-      if (finished) return;
+      if (finished || modalOpen()) return;
       remaining -= 0.1;
       if (remaining <= 0) {
         remaining = 0;
@@ -2304,7 +2310,7 @@
         locked = false;
         render();
       };
-      if (pts >= 20) Sound.correct(); else Sound.wrong();
+      if (pts >= evMax * 0.8) Sound.correct(); else Sound.wrong();
     }
 
     function bindArticle() {
@@ -2459,7 +2465,7 @@
     function startTimer() {
       clearInterval(timer);
       timer = setInterval(function () {
-        if (locked || finished) return;
+        if (locked || finished || modalOpen()) return;
         remaining -= 0.1;
         if (remaining <= 0) {
           remaining = 0;
@@ -2554,6 +2560,7 @@
       finished = true;
       clearInterval(timer);
       var finalScore = gauntlet ? points : correctCount / questions.length * 100;
+      var answered = qIndex + (locked ? 1 : 0);
       var elapsed = Math.min(seconds * questions.length, Math.round((Date.now() - startedAt) / 1000));
       if (cfg.onComplete) {
         cfg.onComplete({
@@ -2564,7 +2571,7 @@
           lives: lives,
           maxLives: maxLives,
           maxStreak: maxStreak,
-          completed: qIndex >= questions.length
+          completed: answered >= questions.length
         });
         return;
       }
@@ -2645,7 +2652,7 @@
     var locked = false, finished = false;
     var matched = 0, mismatches = 0;
     var duration = 110, remaining = duration;
-    var timer = null, finishTimer = null;
+    var timer = null, finishTimer = null, unlockTimer = null;
     var startedAt = Date.now();
 
     var head =
@@ -2684,6 +2691,7 @@
       if (locked || finished) return;
       if (el.classList.contains('flipped') || el.classList.contains('matched')) return;
       el.classList.add('flipped');
+      el.setAttribute('aria-label', 'Kartu ' + (+el.dataset.i + 1) + ' terbuka: ' + cards[+el.dataset.i].label);
       Sound.flip();
 
       if (first === null) {
@@ -2698,6 +2706,8 @@
         matched++;
         first.el.classList.add('matched');
         el.classList.add('matched');
+        first.el.setAttribute('aria-label', 'Kartu ' + (first.i + 1) + ' cocok: ' + a.label);
+        el.setAttribute('aria-label', 'Kartu ' + (+el.dataset.i + 1) + ' cocok: ' + b.label);
         first = null;
         Sound.match();
         document.getElementById('s4-pairs').textContent = matched;
@@ -2713,16 +2723,19 @@
         el.classList.add('wrong');
         f.el.classList.add('wrong');
         Sound.wrong();
-        setTimeout(function () {
+        unlockTimer = setTimeout(function () {
+          if (finished) return;
           el.classList.remove('flipped', 'wrong');
           f.el.classList.remove('flipped', 'wrong');
+          el.setAttribute('aria-label', 'Kartu ' + (+el.dataset.i + 1) + ' tertutup');
+          f.el.setAttribute('aria-label', 'Kartu ' + (f.i + 1) + ' tertutup');
           locked = false;
         }, 850);
       }
     }
 
     function tick() {
-      if (finished) return;
+      if (finished || modalOpen()) return;
       remaining -= 0.1;
       if (remaining <= 0) {
         remaining = 0;
@@ -2749,6 +2762,7 @@
       if (finished) return;
       finished = true;
       clearInterval(timer);
+      clearTimeout(unlockTimer);
       var elapsed = Math.min(duration, Math.round((Date.now() - startedAt) / 1000));
       var score = clamp(Math.round(matched / D.pairs.length * 100 - mismatches * 5), 0, 100);
       var pairsHtml = '<div class="mat-note" style="text-align:left">' +
@@ -2766,7 +2780,7 @@
     timer = setInterval(tick, 100);
     updateTimer();
 
-    currentCleanup = function () { clearInterval(timer); clearTimeout(finishTimer); };
+    currentCleanup = function () { clearInterval(timer); clearTimeout(finishTimer); clearTimeout(unlockTimer); };
   }
 
   /* ================================================================
@@ -2779,7 +2793,7 @@
     var pool = shuffle(steps.map(function (s, i) { return { i: i, t: s.t }; }));
     var placed = 0, mistakes = 0;
     var duration = 90, remaining = duration;
-    var timer = null, finishTimer = null;
+    var timer = null, finishTimer = null, wrongTimer = null;
     var locked = false, finished = false;
     var startedAt = Date.now();
 
@@ -2845,7 +2859,7 @@
         document.getElementById('s5-feedback').innerHTML =
           '<div class="feedback ok"><strong>Langkah ' + placed + ' tepat.</strong> ' + steps[i].why + '</div>';
         Sound.correct();
-        if (placed === total) finishTimer = setTimeout(finish, 700);
+        if (placed === total) { locked = true; finishTimer = setTimeout(finish, 700); }
       } else {
         mistakes++;
         document.getElementById('s5-miss').textContent = mistakes;
@@ -2855,12 +2869,16 @@
         document.getElementById('s5-feedback').innerHTML =
           '<div class="feedback bad"><strong>Belum tepat.</strong> Langkah itu belum menjadi urutan berikutnya. Perhatikan tahapan penanganan perkara.</div>';
         locked = true;
-        setTimeout(function () { locked = false; }, 350);
+        clearTimeout(wrongTimer);
+        wrongTimer = setTimeout(function () {
+          if (finished) return;
+          locked = false;
+        }, 350);
       }
     }
 
     function tick() {
-      if (finished) return;
+      if (finished || modalOpen()) return;
       remaining -= 0.1;
       if (remaining <= 0) {
         remaining = 0;
@@ -2885,6 +2903,7 @@
       finished = true;
       clearInterval(timer);
       clearTimeout(finishTimer);
+      clearTimeout(wrongTimer);
       var elapsed = Math.min(duration, Math.round((Date.now() - startedAt) / 1000));
       var score = clamp(Math.round(100 * placed / total - mistakes * 6), 0, 100);
       var list = '<div class="mat-note" style="text-align:left">' +
@@ -2902,7 +2921,7 @@
     timer = setInterval(tick, 100);
     updateTimer();
 
-    currentCleanup = function () { clearInterval(timer); clearTimeout(finishTimer); };
+    currentCleanup = function () { clearInterval(timer); clearTimeout(finishTimer); clearTimeout(wrongTimer); };
   }
 
   /* ================================================================
@@ -3047,7 +3066,7 @@
     }
 
     function tick() {
-      if (finished) return;
+      if (finished || modalOpen()) return;
       remaining -= 0.1;
       if (remaining <= 0) {
         remaining = 0;
@@ -3154,7 +3173,7 @@
     function startTimer() {
       clearInterval(timer);
       timer = setInterval(function () {
-        if (locked || finished) return;
+        if (locked || finished || modalOpen()) return;
         remaining -= 0.1;
         if (remaining <= 0) {
           remaining = 0;
@@ -3538,7 +3557,7 @@
     }
 
     function tick() {
-      if (finished) return;
+      if (finished || modalOpen()) return;
       remaining -= 0.1;
       if (remaining <= 0) {
         remaining = 0;
@@ -4035,10 +4054,13 @@
     var data = specialCaseData(caseIdx);
     var run = specialRun(caseIdx);
     var unlocked = specialUnlocked(caseIdx);
-    var done = specialDone(caseIdx);
+    var record = specialDone(caseIdx);
     var next = nextSpecialPhase(caseIdx);
     var total = specialTotal(caseIdx);
     var any = run.some(function (v) { return typeof v === 'number'; });
+    var complete = record && run.every(function (v) { return typeof v === 'number'; });
+    var replaying = record && any && next > 0;
+    var done = record && (!any || complete);
     var best = specialBestFor(caseIdx);
     var shownTotal = done ? Math.max(total, best) : total;
     var phaseNames = ['Penyelidikan', 'Penyidikan', 'Penuntutan'];
@@ -4055,17 +4077,19 @@
       ? (caseIdx === 1
         ? 'Selesaikan Operasi Khusus I untuk membuka kasus TPPU.'
         : 'Selesaikan delapan tahap karier untuk membuka kasus khusus.')
-      : done
-        ? 'Kasus tuntas. Rekor ' + shownTotal + '/300.'
-        : next === 0
-          ? (caseIdx === 1
-            ? 'Tiga fase, 300 poin. Lacak aliran dana dan aset.'
-            : 'Tiga fase, 300 poin. Mulai dari penyelidikan intelijen.')
-          : 'Lanjutkan dari fase ' + (next + 1) + ' tanpa mengulang fase sebelumnya.';
+      : replaying
+        ? 'Replay Operasi ' + (caseIdx === 1 ? 'II' : 'I') + ' · lanjut fase ' + (next + 1) + '. Rekor ' + best + '/300.'
+        : done
+          ? 'Kasus tuntas. Rekor ' + shownTotal + '/300.'
+          : next === 0
+            ? (caseIdx === 1
+              ? 'Tiga fase, 300 poin. Lacak aliran dana dan aset.'
+              : 'Tiga fase, 300 poin. Mulai dari penyelidikan intelijen.')
+            : 'Lanjutkan dari fase ' + (next + 1) + ' tanpa mengulang fase sebelumnya.';
     var btn = !unlocked
       ? '<button class="btn btn-ghost btn-small" type="button" disabled>Terkunci</button>'
       : '<button class="btn ' + (done ? 'btn-ghost' : 'btn-gold') + ' btn-small" id="map-special-' + caseIdx + '" type="button">' +
-        (done ? 'Ulangi Operasi' : next === 0 ? 'Mulai Operasi' : 'Lanjutkan Fase ' + (next + 1)) + '</button>';
+        (replaying ? 'Lanjutkan Fase ' + (next + 1) : done ? 'Ulangi Operasi' : next === 0 ? 'Mulai Operasi' : 'Lanjutkan Fase ' + (next + 1)) + '</button>';
 
     return '<div class="special-card ' + (caseIdx === 1 ? 'case-two ' : '') + (!unlocked ? 'is-locked' : '') + ' ' + (done ? 'is-done' : '') + '">' +
       '<div class="special-main">' +
@@ -4394,7 +4418,7 @@
   function confirmReset() {
     openModal(
       '<h2>Mulai dari awal?</h2>' +
-      '<p class="modal-lede">Seluruh skor delapan tahap, lencana, statistik, progres kedua Operasi Khusus, catatan Sidang Agung, Berkas Evaluasi, riwayat Latihan Terarah, serta Jejak Integritas, Dilema Adhyaksa, Cabang Investigasi, Strategi Akhir, Berkas Bayangan, Berkas Hitam, Berkas Merah, Berkas Kuning, seluruh Berkas Warna, dan Prestise akan dihapus. Kamu memulai karier sebagai Ajun Jaksa dari tahap pertama. Rekor terbaik tetap tersimpan.</p>' +
+      '<p class="modal-lede">Seluruh skor delapan tahap, lencana, statistik, progres kedua Operasi Khusus, catatan Sidang Agung, Berkas Evaluasi, riwayat Latihan Terarah, serta Jejak Integritas, Dilema Adhyaksa, Cabang Investigasi, Strategi Akhir, Berkas Bayangan, Berkas Hitam, Berkas Merah, Berkas Kuning, seluruh Berkas Warna, dan Prestise akan dihapus. Kamu memulai karier sebagai Ajun Jaksa dari tahap pertama. Rekor terbaik tahap inti tetap tersimpan; rekor operasi dan Sidang Agung ikut dihapus.</p>' +
       '<div class="result-actions" style="justify-content:flex-start">' +
         '<button class="btn btn-ghost btn-small" id="reset-cancel" type="button">Batal</button>' +
         '<button class="btn btn-gold btn-small" id="reset-ok" type="button">Ya, mulai ulang</button>' +
@@ -4410,6 +4434,9 @@
       state.special2 = [null, null, null];
       state.special2Done = false;
       state.special2Unlocked = false;
+      state.specialBest = 0;
+      state.special2Best = 0;
+      state.gauntletBest = 0;
       state.gauntletRuns = 0;
       state.gauntletWins = 0;
       state.gauntletStreak = 0;
@@ -4497,8 +4524,8 @@
       ['Streak harian', currentStreak() + ' hari'],
       ['Skor harian terbaik', state.stats.bestDaily || '—'],
       ['Operasi dimainkan', state.stats.opsPlays],
-      ['Fase operasi I', specialDone(0) ? '3/3' : state.special.filter(function (s) { return typeof s === 'number'; }).length + '/3'],
-      ['Fase operasi II', specialDone(1) ? '3/3' : state.special2.filter(function (s) { return typeof s === 'number'; }).length + '/3'],
+      ['Fase operasi I', specialPhaseText(0)],
+      ['Fase operasi II', specialPhaseText(1)],
       ['Rekor operasi I', state.specialBest ? state.specialBest + '/300' : '—'],
       ['Rekor operasi II', state.special2Best ? state.special2Best + '/300' : '—'],
       ['Sidang Agung dimainkan', state.gauntletRuns],
