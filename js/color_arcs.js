@@ -873,6 +873,122 @@
         { id: 'moral', title: 'Keadilan tanpa Pijakan', text: 'Niatmu berpihak pada korban. Namun DPA dilanggar, keterangan tercemar dipakai, atau aset diserahkan tanpa dasar. Pengadilan membatalkan sebagian langkah, dan keadilan yang dibangun di atas prosedur rapuh akhirnya runtuh.' }
       ],
       disclaimer: 'Berkas Merah Muda: Labirin Korporasi adalah cerita fiktif untuk edukasi hukum. Tidak merujuk orang atau instansi nyata, dan bukan nasihat hukum.'
+    },
+    {
+      id: 'saksi', title: 'Berkas Merah Muda: Saksi 07', color: 'Merah Muda', bidang: 'Pidana Khusus · Perlindungan Saksi',
+      kicker: 'Berkas Lanjutan XVII · Perlindungan Saksi',
+      intro: 'Seorang auditor internal mengirim berkas terenkripsi tengah malam. Ia menandatangani pesannya sebagai Saksi 07. Perusahaan yang sedang menjalani DPA punya jaringan pengawasan, dan keluarga Saksi 07 mulai diteror. Sepuluh adegan menguji apakah kebenaran bisa ditegakkan tanpa mengorbankan orang yang membawanya.',
+      locked: 'Berkas Saksi 07 terbuka setelah Berkas Labirin Korporasi selesai.',
+      axes: ['perlindungan', 'kebenaran'],
+      axisLabels: ['Perlindungan Saksi', 'Kebenaran'],
+      scenes: [
+        {
+          id: 'pesan', label: 'Adegan 01', title: 'Pesan 03.12', place: 'Ruang Kerja Pidsus · Lampu Meja', time: 'Hari 701 · 03.12',
+          text: 'Ponsel dinas bergetar. Sebuah tautan terenkripsi masuk dari nomor tak dikenal. Di dalamnya: catatan transfer, foto rapat, dan satu pesan, “Saya auditor yang menandatangani laporan palsu. Saya ingin bicara. Jangan kirim apa pun ke kantor.”',
+          question: 'Apa yang kamu lakukan dengan berkas itu?',
+          options: [
+            { id: 'aman', label: 'Amankan di perangkat terpisah, catat hash, dan jangan sebarkan.', result: 'Berkas terjaga dan jejak digitalnya tercatat. Saksi 07 menerima balasan aman untuk bertemu.', perlindungan: 2, kebenaran: 1 },
+            { id: 'grup', label: 'Teruskan ke grup internal agar tim cepat bergerak.', result: 'Tim bergerak cepat. Namun tautan itu kini tersebar ke orang yang belum tentu berhak tahu.', perlindungan: 2, kebenaran: 0 },
+            { id: 'publik', label: 'Unggah ke media agar tidak bisa dibungkam.', result: 'Publik tahu. Namun Saksi 07 kehilangan kendali atas identitas dan keselamatannya.', perlindungan: 0, kebenaran: 2 }
+          ]
+        },
+        {
+          id: 'rumah', label: 'Adegan 02', title: 'Rumah Aman', place: 'Kantor LPSK · Ruang Rapat Kecil', time: 'Hari 703 · 10.00',
+          text: 'Saksi 07 membawa anak dan ibunya. Ia takut pulang. Pasal 53 KUHAP memberi hak perlindungan pada setiap tahap, dan memungkinkan perlindungan khusus tanpa batas waktu. LPSK, penyidik, dan penuntut umum harus berkoordinasi.',
+          question: 'Bagaimana kamu menyusun perlindungan?',
+          options: [
+            { id: 'lpsk', label: 'Koordinasi LPSK, kepolisian, dan kejaksaan dengan rencana perlindungan menyeluruh.', result: 'Rumah aman, pengawalan, dan dukungan psikologis berjalan. Saksi 07 merasa dilindungi, bukan diasingkan.', perlindungan: 2, kebenaran: 1 },
+            { id: 'polisi', label: 'Minta polisi menjaga rumah saja.', result: 'Ada penjagaan fisik. Namun ancaman lewat pekerjaan, sekolah, dan media sosial belum terjawab.', perlindungan: 2, kebenaran: 0 },
+            { id: 'sendiri', label: 'Minta saksi menyembunyikan diri sendiri agar tidak ada yang tahu.', result: 'Tidak ada catatan resmi. Saksi 07 hilang dari jangkauan, dan kesaksiannya ikut menghilang.', perlindungan: 0, kebenaran: 2 }
+          ]
+        },
+        {
+          id: 'bocor', label: 'Adegan 03', title: 'Dinding Tipis', place: 'Rumah Aman · Koridor Belakang', time: 'Hari 706 · 21.40',
+          text: 'Seseorang mengirim foto rumah aman ke ponsel Saksi 07. Pesannya singkat: “Kami tahu kamu di mana.” Ada kebocoran di rantai informasi. Kamu harus bergerak tanpa menghancurkan bukti.',
+          question: 'Apa langkahmu?',
+          options: [
+            { id: 'audit', label: 'Batasi akses, audit log, pindahkan saksi, dan buka penyelidikan internal.', result: 'Kebocoran terisolasi. Saksi 07 dipindahkan dengan aman dan jejak pelakunya mulai terlihat.', perlindungan: 2, kebenaran: 1 },
+            { id: 'pecat', label: 'Pecat pegawai yang paling dicurigai tanpa pembuktian.', result: 'Publik melihat tindakan cepat. Namun pegawai lain takut, dan pelaku sebenarnya bisa lolos.', perlindungan: 2, kebenaran: 0 },
+            { id: 'media', label: 'Umumkan kebocoran ke media agar ada tekanan publik.', result: 'Isu menjadi besar. Namun lokasi dan identitas saksi ikut tersorot.', perlindungan: 0, kebenaran: 2 }
+          ]
+        },
+        {
+          id: 'jarak', label: 'Adegan 04', title: 'Kesaksian Jarak Jauh', place: 'Ruang Sidang 3 · Layar Besar', time: 'Hari 718 · 09.30',
+          text: 'Saksi 07 tidak dapat hadir langsung. Ancaman terhadap keluarganya masih berlangsung. Pasal 236 KUHAP memungkinkan keterangan saksi melalui alat komunikasi audio visual bila tidak dapat disampaikan langsung.',
+          question: 'Bagaimana saksi memberi keterangan?',
+          options: [
+            { id: 'remote', label: 'Gunakan kesaksian jarak jauh dengan verifikasi teknis dan ruang terpisah.', result: 'Saksi bersaksi tanpa bertatap langsung dengan terdakwa. Suaranya terdengar, wajahnya tidak diekspos.', perlindungan: 2, kebenaran: 1 },
+            { id: 'datang', label: 'Paksa saksi datang agar kredibilitasnya tidak diragukan.', result: 'Saksi hadir. Namun ketakutannya terlihat, dan ancaman justru meningkat setelah sidang.', perlindungan: 2, kebenaran: 0 },
+            { id: 'rekaman', label: 'Putar rekaman wawancara lama tanpa menghadirkan saksi.', result: 'Rekaman diputar. Namun terdakwa tidak dapat menguji keterangan, dan hak pembelaan dipersoalkan.', perlindungan: 0, kebenaran: 2 }
+          ]
+        },
+        {
+          id: 'identitas', label: 'Adegan 05', title: 'Nama di Balik Layar', place: 'Ruang Sidang 3 · Meja Hakim', time: 'Hari 719 · 13.15',
+          text: 'Penasihat hukum menuntut identitas lengkap Saksi 07. Ia berargumen terdakwa berhak mengetahui siapa yang menuduhnya. Di sisi lain, nyawa saksi dan keluarganya taruhannya.',
+          question: 'Sejauh mana identitas saksi dibuka?',
+          options: [
+            { id: 'terbatas', label: 'Buka identitas kepada hakim dan penasihat hukum, tutup untuk publik, dan redaksi berkas.', result: 'Hak pembelaan tetap teruji, sementara identitas saksi tidak menjadi konsumsi publik.', perlindungan: 2, kebenaran: 1 },
+            { id: 'buka', label: 'Buka identitas lengkap di sidang terbuka demi transparansi.', result: 'Publik puas. Namun Saksi 07 dan keluarganya langsung menjadi sasaran.', perlindungan: 2, kebenaran: 0 },
+            { id: 'rahasia', label: 'Tolak semua akses terhadap identitas saksi.', result: 'Identitas aman. Namun hak terdakwa untuk menguji kesaksian dianggap dilanggar.', perlindungan: 0, kebenaran: 2 }
+          ]
+        },
+        {
+          id: 'mahkota', label: 'Adegan 06', title: 'Saksi atau Tersangka', place: 'Ruang Negosiasi · Kursi Kayu', time: 'Hari 722 · 11.00',
+          text: 'Saksi 07 mengaku ikut menandatangani laporan keuangan palsu. Ia ingin kesaksiannya dipakai, tetapi juga takut dituntut. Pasal 73–74 KUHAP membuka jalur saksi mahkota melalui kesepakatan tertulis dan penetapan pengadilan.',
+          question: 'Bagaimana kamu menentukan statusnya?',
+          options: [
+            { id: 'formal', label: 'Tawarkan kesepakatan saksi mahkota tertulis dan ajukan penetapan pengadilan.', result: 'Statusnya jelas: saksi yang bekerja sama, dengan keringanan yang terukur dan dapat diuji.', perlindungan: 2, kebenaran: 1 },
+            { id: 'janji', label: 'Janjikan kekebalan secara lisan agar ia tenang.', result: 'Ia tenang. Namun janji tanpa dasar membuat kesaksian dan masa depannya rapuh.', perlindungan: 2, kebenaran: 0 },
+            { id: 'tolak', label: 'Tolak semua keringanan; ia harus menghadapi semua tuntutan.', result: 'Sikap tegas. Namun saksi kunci bisa menarik keterangan dan aktor besar lolos.', perlindungan: 0, kebenaran: 2 }
+          ]
+        },
+        {
+          id: 'digital', label: 'Adegan 07', title: 'Berkas Terenkripsi', place: 'Laboratorium Forensik Digital', time: 'Hari 724 · 15.20',
+          text: 'Berkas dari Saksi 07 berisi catatan transfer dan surel yang dihapus. Pengacara terdakwa menyebutnya “tangkapan layar tanpa asal-usul”. Pasal 235 dan 242 KUHAP mengakui bukti elektronik, tetapi autentisitasnya harus dibuktikan.',
+          question: 'Bagaimana kamu menguatkan bukti digital?',
+          options: [
+            { id: 'forensik', label: 'Uji hash, metadata, rantai kustodi, dan hadirkan ahli forensik.', result: 'Berkas terhubung ke perangkat asli. Pengadilan menerima bukti sebagai dokumen elektronik yang sah.', perlindungan: 2, kebenaran: 1 },
+            { id: 'cetak', label: 'Cetak isi berkas dan serahkan sebagai dokumen biasa.', result: 'Berkas terlihat rapi. Namun tanpa metadata, asal-usulnya mudah dibantah.', perlindungan: 2, kebenaran: 0 },
+            { id: 'unggah', label: 'Unggah berkas mentah ke publik agar bisa diperiksa siapa saja.', result: 'Transparan. Namun data pribadi dan identitas saksi ikut terekspos.', perlindungan: 0, kebenaran: 2 }
+          ]
+        },
+        {
+          id: 'restitusi', label: 'Adegan 08', title: 'Angka yang Terlupakan', place: 'Ruang Rapat Korban · Papan Tulis', time: 'Hari 728 · 10.10',
+          text: 'Korban membawa kwitansi pengobatan dan surat utang. Pasal 179–181 KUHAP mewajibkan penuntut umum memberi tahu hak restitusi, memfasilitasi penghitungan, dan memastikan pembayaran paling lama 30 hari setelah putusan.',
+          question: 'Bagaimana kamu menangani restitusi?',
+          options: [
+            { id: 'hitung', label: 'Fasilitasi penghitungan, ajukan penyitaan jaminan, dan dampingi korban.', result: 'Angka kerugian menjadi terukur. Aset jaminan disiapkan, dan korban punya jalur pembayaran yang jelas.', perlindungan: 2, kebenaran: 1 },
+            { id: 'tunda', label: 'Tunggu putusan dulu; restitusi bisa diurus belakangan.', result: 'Fokus sidang terjaga. Namun korban kehilangan waktu dan aset bisa berpindah tangan.', perlindungan: 2, kebenaran: 0 },
+            { id: 'janji', label: 'Janjikan penggantian penuh tanpa penghitungan resmi.', result: 'Korban berharap. Namun janji tanpa dasar membuat kekecewaan baru di kemudian hari.', perlindungan: 0, kebenaran: 2 }
+          ]
+        },
+        {
+          id: 'aset', label: 'Adegan 09', title: 'Jejak di Tiga Rekening', place: 'Pusat Pemulihan Aset · Layar Peta', time: 'Hari 732 · 14.00',
+          text: 'Uang mengalir ke tiga rekening, sebuah apartemen, dan perusahaan cangkang. Saksi 07 takut namanya muncul di berkas aset. Pasal 30A UU Kejaksaan memberi kewenangan pemulihan aset; Pasal 607 KUHP menjadi dasar TPPU.',
+          question: 'Apa strategi pemulihan aset?',
+          options: [
+            { id: 'lacak', label: 'Lacak dan sita dengan dasar hukum, sambil menyamarkan identitas saksi.', result: 'Aset diamankan tanpa membuka sumber informasi. Pemulihan berjalan, perlindungan tetap terjaga.', perlindungan: 2, kebenaran: 1 },
+            { id: 'sita', label: 'Sita semua rekening dan aset tanpa menyamarkan sumber.', result: 'Aset cepat dibekukan. Namun pola penyitaan membuka petunjuk tentang siapa yang membocorkan.', perlindungan: 2, kebenaran: 0 },
+            { id: 'lepas', label: 'Biarkan aset bergerak agar saksi tidak dicurigai.', result: 'Saksi merasa aman. Namun uang hasil korupsi berpindah dan sulit dikejar lagi.', perlindungan: 0, kebenaran: 2 }
+          ]
+        },
+        {
+          id: 'saksi07', label: 'Adegan 10', title: 'Saksi 07', place: 'Ruang Sidang 3 · Putusan', time: 'Hari 740 · 09.00',
+          text: 'Hakim membacakan putusan. Di luar, wartawan menunggu. Saksi 07 duduk di ruang terpisah, ditemani seorang pendamping. Tiga berkas akhir ada di tanganmu: satu melindungi kebenaran, satu menyelamatkan saksi dengan kebenaran yang tidak utuh, satu membuka semuanya dan membiarkan saksi menanggung risikonya.',
+          question: 'Berkas mana yang kamu ajukan?',
+          options: [
+            { id: 'terlindungi', label: 'Kesaksian terlindungi, bukti digital kuat, restitusi berjalan, dan aset dipulihkan.', result: 'Kebenaran tegak tanpa mengorbankan saksi. Putusan mengikat, korban dipulihkan, dan Saksi 07 mendapat perlindungan lanjutan.', perlindungan: 2, kebenaran: 1 },
+            { id: 'sunyi', label: 'Utamakan keselamatan saksi; cukupkan bukti yang ada.', result: 'Saksi 07 aman. Namun sebagian aktor besar tidak tersentuh karena keterangan penting tidak dipakai.', perlindungan: 2, kebenaran: 0 },
+            { id: 'terbuka', label: 'Buka semua identitas dan bukti agar publik tahu seluruh kebenaran.', result: 'Kebenaran menjadi milik publik. Namun Saksi 07 kehilangan perlindungan dan keluarganya menanggung akibatnya.', perlindungan: 0, kebenaran: 2 }
+          ]
+        }
+      ],
+      endings: [
+        { id: 'terlindungi', title: 'Kebenaran yang Terlindungi', text: 'Saksi 07 bersaksi dari ruang aman. Bukti digital terautentikasi, restitusi dihitung, dan aset korupsi dipulihkan. Perlindungan bukan penghalang kebenaran; ia justru membuat kebenaran bertahan di pengadilan.' },
+        { id: 'sunyi', title: 'Kebenaran yang Sunyi', text: 'Saksi 07 dan keluarganya selamat. Namun banyak keterangan tidak masuk berkas, dan aktor besar lolos. Kamu menyelamatkan manusia, tetapi kebenaran berhenti di tengah jalan.' },
+        { id: 'terbuka', title: 'Proses yang Terbuka', text: 'Publik mendapatkan seluruh cerita. Namun Saksi 07 kehilangan rumah aman, pekerjaan, dan ketenangan. Kebenaran yang terbuka tanpa perlindungan meninggalkan luka baru.' }
+      ],
+      disclaimer: 'Berkas Merah Muda: Saksi 07 adalah cerita fiktif untuk edukasi hukum. Tidak merujuk orang atau instansi nyata, dan bukan nasihat hukum.'
     }
   ];
 

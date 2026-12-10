@@ -201,7 +201,7 @@
       black: { choices: {} },
       red: { choices: {} },
       yellow: { choices: {}, route: '' },
-      colorArcs: { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} }, redtua: { choices: {} }, putih: { choices: {} }, buronan: { choices: {} }, tikus: { choices: {} }, audit: { choices: {} }, jaringan: { choices: {} }, banding: { choices: {} }, hukum: { choices: {} }, dpa: { choices: {} } }
+      colorArcs: { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} }, redtua: { choices: {} }, putih: { choices: {} }, buronan: { choices: {} }, tikus: { choices: {} }, audit: { choices: {} }, jaringan: { choices: {} }, banding: { choices: {} }, hukum: { choices: {} }, dpa: { choices: {} }, saksi: { choices: {} } }
     };
     try {
       var raw = localStorage.getItem(STORE_KEY);
@@ -431,6 +431,10 @@
       case 'dpa_integratif': return !!arcEnding('dpa') && arcEnding('dpa').id === 'integratif';
       case 'dpa_formal': return !!arcEnding('dpa') && arcEnding('dpa').id === 'formal';
       case 'dpa_moral': return !!arcEnding('dpa') && arcEnding('dpa').id === 'moral';
+      case 'saksi_done': return arcDone('saksi') === 10;
+      case 'saksi_terlindungi': return !!arcEnding('saksi') && arcEnding('saksi').id === 'terlindungi';
+      case 'saksi_sunyi': return !!arcEnding('saksi') && arcEnding('saksi').id === 'sunyi';
+      case 'saksi_terbuka': return !!arcEnding('saksi') && arcEnding('saksi').id === 'terbuka';
       case 'glossary_reader': return !!state.stats.glossaryOpened;
       default: return false;
     }
@@ -4274,7 +4278,7 @@
       state.black = { choices: {} };
       state.red = { choices: {} };
       state.yellow = { choices: {}, route: '' };
-      state.colorArcs = { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} }, redtua: { choices: {} }, putih: { choices: {} }, buronan: { choices: {} }, tikus: { choices: {} }, audit: { choices: {} }, jaringan: { choices: {} }, banding: { choices: {} }, hukum: { choices: {} }, dpa: { choices: {} } };
+      state.colorArcs = { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} }, redtua: { choices: {} }, putih: { choices: {} }, buronan: { choices: {} }, tikus: { choices: {} }, audit: { choices: {} }, jaringan: { choices: {} }, banding: { choices: {} }, hukum: { choices: {} }, dpa: { choices: {} }, saksi: { choices: {} } };
       state.special = [null, null, null];
       state.special2 = [null, null, null];
       state.special2Unlocked = false;
@@ -4327,7 +4331,7 @@
       state.black = { choices: {} };
       state.red = { choices: {} };
       state.yellow = { choices: {}, route: '' };
-      state.colorArcs = { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} }, redtua: { choices: {} }, putih: { choices: {} }, buronan: { choices: {} }, tikus: { choices: {} }, audit: { choices: {} }, jaringan: { choices: {} }, banding: { choices: {} }, hukum: { choices: {} }, dpa: { choices: {} } };
+      state.colorArcs = { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} }, redtua: { choices: {} }, putih: { choices: {} }, buronan: { choices: {} }, tikus: { choices: {} }, audit: { choices: {} }, jaringan: { choices: {} }, banding: { choices: {} }, hukum: { choices: {} }, dpa: { choices: {} }, saksi: { choices: {} } };
       save();
       closeModal();
       renderMap();

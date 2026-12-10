@@ -25,7 +25,7 @@ window.GAME_DATA = {
   story: {
     title: 'Jejak Keadilan',
     subtitle: 'Berkas Nusa Karya',
-    tagline: 'Satu laporan dari desa, delapan posisi playable, sembilan jenjang fungsional, tiga jalur investigasi, tiga strategi akhir, Berkas Bayangan, Berkas Hitam, Berkas Merah, Berkas Kuning, Berkas Biru, Berkas Hijau, Berkas Kuning Tua, Berkas Merah Tua, Berkas Putih, Berkas Buronan, Berkas Tikus Kantor, Berkas Audit Total, Berkas Sidang Jaringan, Berkas Banding, Berkas Dakwaan 2026, Berkas Labirin Korporasi, dan pilihan-pilihan yang menentukan akhir cerita.',
+    tagline: 'Satu laporan dari desa, delapan posisi playable, sembilan jenjang fungsional, tiga jalur investigasi, tiga strategi akhir, Berkas Bayangan, Berkas Hitam, Berkas Merah, Berkas Kuning, Berkas Biru, Berkas Hijau, Berkas Kuning Tua, Berkas Merah Tua, Berkas Putih, Berkas Buronan, Berkas Tikus Kantor, Berkas Audit Total, Berkas Sidang Jaringan, Berkas Banding, Berkas Dakwaan 2026, Berkas Labirin Korporasi, Berkas Saksi 07, dan pilihan-pilihan yang menentukan akhir cerita.',
     disclaimer: 'Cerita fiktif untuk edukasi. Nama, tempat, dan peristiwa tidak merujuk orang atau instansi nyata.',
     prologue: {
       label: 'Prolog · Senin, 05.40',
@@ -1496,6 +1496,10 @@ window.GAME_DATA = {
     { id: 'dpa_integratif', name: 'Keadilan Integratif', icon: 'scale', desc: 'Seimbangkan kepatuhan hukum dan keadilan di Berkas Labirin Korporasi.' },
     { id: 'dpa_formal', name: 'Kemenangan Prosedural', icon: 'doc', desc: 'Akhiri Berkas Labirin Korporasi dengan kemenangan formal.' },
     { id: 'dpa_moral', name: 'Keadilan tanpa Pijakan', icon: 'alert', desc: 'Akhiri Berkas Labirin Korporasi dengan keadilan yang rapuh secara hukum.' },
+    { id: 'saksi_done', name: 'Berkas Saksi 07', icon: 'folder', desc: 'Selesaikan sepuluh adegan Berkas Merah Muda: Saksi 07.' },
+    { id: 'saksi_terlindungi', name: 'Kebenaran yang Terlindungi', icon: 'shield', desc: 'Seimbangkan perlindungan saksi dan kebenaran di Berkas Saksi 07.' },
+    { id: 'saksi_sunyi', name: 'Kebenaran yang Sunyi', icon: 'lock', desc: 'Akhiri Berkas Saksi 07 dengan saksi aman tetapi kebenaran tidak utuh.' },
+    { id: 'saksi_terbuka', name: 'Proses yang Terbuka', icon: 'alert', desc: 'Akhiri Berkas Saksi 07 dengan kebenaran terbuka tetapi saksi terekspos.' },
     { id: 'glossary_reader', name: 'Pembelajar', icon: 'book', desc: 'Buka Glosarium Adhyaksa.' }
   ],
 
@@ -1683,6 +1687,9 @@ window.GAME_DATA = {
     { term: 'Perjanjian Penundaan Penuntutan', tag: 'Hukum 2026', def: 'Deferred Prosecution Agreement (DPA) menurut KUHAP 2025 Pasal 328. Hanya dapat diterapkan pada tindak pidana oleh korporasi, dengan syarat restitusi, program kepatuhan, kerja sama, dan pengesahan pengadilan.' },
     { term: 'Saksi Mahkota', tag: 'Hukum 2026', def: 'Tersangka yang bekerja sama mengungkap tersangka lain dan mendapat keringanan tuntutan melalui kesepakatan tertulis serta penetapan pengadilan (KUHAP 2025 Pasal 73–74).' },
     { term: 'Kepatuhan Korporasi', tag: 'Hukum 2026', def: 'Program dan tata kelola yang mencegah korupsi, memastikan pelaporan, serta memperbaiki perilaku korporasi. Menjadi syarat penting DPA dalam Pasal 328 KUHAP.' },
+    { term: 'Perlindungan Saksi', tag: 'Hukum 2026', def: 'Hak pelapor, pengadu, saksi, dan korban atas perlindungan pada setiap tahap pemeriksaan menurut KUHAP 2025 Pasal 53, termasuk perlindungan khusus tanpa batas waktu melalui lembaga perlindungan saksi dan korban.' },
+    { term: 'Restitusi', tag: 'Hukum 2026', def: 'Ganti rugi kepada korban atas kehilangan kekayaan, penderitaan, atau biaya medis/psikologis. KUHAP 2025 Pasal 179–181 mengatur hak, penghitungan, jaminan, dan pembayaran paling lama 30 hari.' },
+    { term: 'Kesaksian Jarak Jauh', tag: 'Hukum 2026', def: 'Penyampaian keterangan saksi melalui alat komunikasi audio visual menurut KUHAP 2025 Pasal 236 ketika saksi tidak dapat hadir langsung di sidang.' },
     { term: 'UU Penyesuaian Pidana', tag: 'Hukum 2026', def: 'UU No. 1 Tahun 2026 yang menyesuaikan ancaman pidana dengan KUHP 2023. Pidana minimum khusus dihapus, kecuali untuk HAM berat, terorisme, korupsi, dan pencucian uang.' }
   ],
 
@@ -1753,7 +1760,8 @@ window.GAME_DATA = {
       { h: '28. Berkas Banding', p: 'Berkas Merah Muda: Banding adalah arc banding enam adegan. Nilai Ketahanan dan Keadilan menentukan apakah putusan tetap kuat, menang secara teknis, atau dibatalkan.' },
       { h: '29. Berkas Dakwaan 2026', p: 'Berkas Merah Muda: Dakwaan 2026 adalah arc hukum baru tujuh adegan. Nilai Kepatuhan Hukum dan Keadilan menentukan apakah dakwaan menjadi preseden baru, formalitas baru, atau kekosongan hukum.' },
       { h: '30. Pembaruan Hukum 2026', p: 'Sejak 2 Januari 2026 berlaku UU No. 1 Tahun 2023 (KUHP) dan UU No. 20 Tahun 2025 (KUHAP). Pelajari Pasal 603–607 KUHP, Pasal 45–49 KUHP, Pasal 78–88 KUHAP, Pasal 235/242 KUHAP, dan Pasal 30A UU No. 11 Tahun 2021 di panel Materi.' },
-      { h: '31. Berkas Labirin Korporasi', p: 'Berkas Merah Muda: Labirin Korporasi adalah arc sembilan adegan tentang Perjanjian Penundaan Penuntutan (Pasal 328 KUHAP), saksi mahkota (Pasal 73–74 KUHAP), kepatuhan korporasi, dan pemulihan korban. Nilai Kepatuhan Hukum dan Keadilan menentukan tiga akhir.' }
+      { h: '31. Berkas Labirin Korporasi', p: 'Berkas Merah Muda: Labirin Korporasi adalah arc sembilan adegan tentang Perjanjian Penundaan Penuntutan (Pasal 328 KUHAP), saksi mahkota (Pasal 73–74 KUHAP), kepatuhan korporasi, dan pemulihan korban. Nilai Kepatuhan Hukum dan Keadilan menentukan tiga akhir.' },
+      { h: '32. Berkas Saksi 07', p: 'Berkas Merah Muda: Saksi 07 adalah arc sepuluh adegan tentang perlindungan pelapor dan saksi (Pasal 53 KUHAP), kesaksian jarak jauh (Pasal 236), restitusi (Pasal 179–181), saksi mahkota, dan pemulihan aset. Nilai Perlindungan Saksi dan Kebenaran menentukan tiga akhir.' }
     ],
     legalUpdates: {
       intro: 'Per 2 Januari 2026, Indonesia memakai KUHP baru dan KUHAP baru. Game ini memakai rujukan berikut agar cerita dan kuis tidak tertinggal dari hukum positif.',
@@ -1782,6 +1790,9 @@ window.GAME_DATA = {
             'Pasal 82 huruf c: keadilan restoratif dikecualikan untuk tindak pidana korupsi.',
             'Pasal 328: Perjanjian Penundaan Penuntutan hanya untuk korporasi, dengan syarat restitusi, kepatuhan, dan kerja sama; wajib disahkan pengadilan.',
             'Pasal 73–74: saksi mahkota melalui kesepakatan tertulis dan penetapan pengadilan; keterangan negosiasi yang gagal tidak boleh dipakai sebagai alat bukti.',
+            'Pasal 53: pelapor, pengadu, saksi, dan korban berhak atas perlindungan pada setiap tahap, termasuk perlindungan khusus tanpa batas waktu.',
+            'Pasal 179–181: hak restitusi, kewajiban fasilitasi penghitungan, penyitaan jaminan dengan izin pengadilan, dan pembayaran paling lama 30 hari.',
+            'Pasal 236: keterangan saksi dapat disampaikan melalui alat komunikasi audio visual jika tidak dapat hadir langsung.',
             'Pasal 235 dan 242: bukti elektronik menjadi alat bukti sah yang wajib diautentikasi.',
             'Pasal 246: putusan pemaafan hakim, dengan pertimbangan ringannya perbuatan dan keadaan pelaku.',
             'Pasal 158: praperadilan menguji sahnya upaya paksa dan penghentian penyidikan/penuntutan.',
