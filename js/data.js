@@ -1115,7 +1115,7 @@ window.GAME_DATA = {
 
   exam: [
     {
-      q: 'Kejaksaan sebagai dominus litis dalam sistem peradilan pidana berarti...',
+      q: 'Dalam sistem peradilan pidana, Kejaksaan sebagai dominus litis berarti...',
       opts: [
         { t: 'Mengendalikan perkara dan menentukan apakah perkara diajukan ke pengadilan', correct: true },
         { t: 'Menjatuhkan putusan akhir atas perkara pidana', correct: false },
@@ -1135,7 +1135,7 @@ window.GAME_DATA = {
       why: 'Penyelidikan mencari dan menemukan peristiwa yang diduga pidana; penyidikan mengumpulkan alat bukti dan mencari tersangka.'
     },
     {
-      q: 'Tahap pra-penuntutan dalam perkara pidana dilakukan oleh...',
+      q: 'Dalam proses perkara pidana, tahap pra-penuntutan dilakukan oleh...',
       opts: [
         { t: 'Jaksa Penuntut Umum', correct: true },
         { t: 'Penyidik Kepolisian', correct: false },
@@ -1145,7 +1145,7 @@ window.GAME_DATA = {
       why: 'Pra-penuntutan dilakukan JPU untuk meneliti kelengkapan berkas sebelum pelimpahan ke pengadilan.'
     },
     {
-      q: 'Kepala Cabang Kejaksaan Negeri (Kacabjari) bertanggung jawab kepada...',
+      q: 'Dalam struktur Kejaksaan, Kepala Cabang Kejaksaan Negeri (Kacabjari) bertanggung jawab kepada...',
       opts: [
         { t: 'Kepala Kejaksaan Negeri', correct: true },
         { t: 'Jaksa Agung', correct: false },
@@ -1614,7 +1614,7 @@ window.GAME_DATA = {
         { t: 'Pengalihan perkara ke media', correct: false },
         { t: 'Pembebasan tanpa pertimbangan', correct: false }
       ], why: 'KUHP 2023 Pasal 66 mengenal pidana tambahan berupa pembayaran ganti rugi dan perampasan barang atau keuntungan hasil tindak pidana.' },
-      { q: 'Asas praduga tak bersalah berarti...', opts: [
+      { q: 'Dalam proses penuntutan, asas praduga tak bersalah berarti...', opts: [
         { t: 'Tersangka dianggap tidak bersalah sampai putusan berkekuatan hukum tetap', correct: true },
         { t: 'Tersangka wajib membuktikan dirinya tidak bersalah', correct: false },
         { t: 'Media dapat menentukan kesalahan tersangka', correct: false },
