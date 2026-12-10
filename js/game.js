@@ -2265,7 +2265,7 @@
             '<div class="step-dots">' + dotsHtml() + '</div>' +
             '<p class="section-label">' + (phase === 'evidence' ? 'Langkah 1 — Pilih alat bukti yang sah' : 'Langkah 2 — Tentukan pasal penuntutan') + '</p>' +
             '<div id="s2-body">' + (phase === 'evidence' ? evidenceHtml(c) : articleHtml(c)) + '</div>' +
-            '<div id="s2-feedback"></div>' +
+            '<div id="s2-feedback" role="status" aria-live="polite"></div>' +
             '<div class="stage-actions" id="s2-actions"></div>' +
           '</section>' +
         '</div>';
@@ -2285,7 +2285,7 @@
 
     function articleHtml(c) {
       return '<div class="article-list">' + c.articles.map(function (a, i) {
-        return '<button class="article-opt" type="button" data-i="' + i + '">' +
+        return '<button class="article-opt" type="button" data-i="' + i + '" aria-pressed="false">' +
           '<span class="mark">' + 'ABC'.charAt(i) + '</span>' +
           '<span>' + a.t + '</span>' +
         '</button>';
@@ -2381,6 +2381,8 @@
       $$('#s2-body .article-opt').forEach(function (el) {
         var i = +el.dataset.i;
         el.classList.add('locked');
+        el.setAttribute('aria-pressed', i === pick ? 'true' : 'false');
+        el.setAttribute('aria-disabled', 'true');
         if (c.articles[i].correct) el.classList.add('correct');
         if (i === pick && !c.articles[i].correct) el.classList.add('incorrect');
       });
@@ -2494,11 +2496,11 @@
           '<div class="court-side ' + (cfg.rightClass || 'ph') + '"><div class="avatar">' + cfg.rightAvatar + '</div><span>' + cfg.rightLabel + '</span></div>' +
         '</div>' +
         '<div class="quiz-options" id="' + p + '-opts">' + q.opts.map(function (o, i) {
-          return '<button class="q-opt" type="button" data-i="' + i + '">' +
+          return '<button class="q-opt" type="button" data-i="' + i + '" aria-pressed="false">' +
             '<span class="key">' + (i + 1) + '</span><span>' + o.t + '</span>' +
           '</button>';
         }).join('') + '</div>' +
-        '<div id="' + p + '-feedback"></div>' +
+        '<div id="' + p + '-feedback" role="status" aria-live="polite"></div>' +
         '<div class="stage-actions" id="' + p + '-actions"></div>';
 
       stageShell(meta, headHtml(), body);
@@ -2561,6 +2563,8 @@
       $$('#' + p + '-opts .q-opt').forEach(function (el) {
         var i = +el.dataset.i;
         el.classList.add('locked');
+        el.setAttribute('aria-pressed', i === pick ? 'true' : 'false');
+        el.setAttribute('aria-disabled', 'true');
         if (q.opts[i].correct) el.classList.add('correct');
         else if (i === pick) el.classList.add('incorrect');
         else el.classList.add('dim');
@@ -2878,7 +2882,7 @@
               '<span class="order-dot"></span><span>' + s.t + '</span>' +
             '</button>';
           }).join('') + '</div>' +
-          '<div id="s5-feedback"></div>' +
+          '<div id="s5-feedback" role="status" aria-live="polite"></div>' +
         '</section>' +
       '</div>';
 
@@ -3029,7 +3033,7 @@
                 '<span class="ev-main">' + item.t + '</span>' +
               '</button>';
             }).join('') + '</div></div>' +
-            '<div id="s6-feedback"></div>' +
+            '<div id="s6-feedback" role="status" aria-live="polite"></div>' +
             '<div class="stage-actions" id="s6-actions"></div>' +
           '</section>' +
         '</div>';
@@ -3201,11 +3205,11 @@
           '<div class="crisis-meter-label"><span>Stabilitas lembaga</span><strong id="s7-meter-text">' + clamp(100 - wrong * 25, 0, 100) + '%</strong></div>' +
           '<div class="crisis-meter"><span id="s7-meter" style="width:' + clamp(100 - wrong * 25, 0, 100) + '%"></span></div>' +
           '<div class="quiz-options" id="s7-opts">' + c.opts.map(function (o, i) {
-            return '<button class="q-opt" type="button" data-i="' + i + '">' +
+            return '<button class="q-opt" type="button" data-i="' + i + '" aria-pressed="false">' +
               '<span class="key">' + (i + 1) + '</span><span>' + o.t + '</span>' +
             '</button>';
           }).join('') + '</div>' +
-          '<div id="s7-feedback"></div>' +
+          '<div id="s7-feedback" role="status" aria-live="polite"></div>' +
           '<div class="stage-actions" id="s7-actions"></div>' +
         '</div>';
 
@@ -3252,6 +3256,8 @@
       $$('#s7-opts .q-opt').forEach(function (el) {
         var i = +el.dataset.i;
         el.classList.add('locked');
+        el.setAttribute('aria-pressed', i === pick ? 'true' : 'false');
+        el.setAttribute('aria-disabled', 'true');
         if (c.opts[i].correct) el.classList.add('correct');
         else if (i === pick) el.classList.add('incorrect');
         else el.classList.add('dim');
