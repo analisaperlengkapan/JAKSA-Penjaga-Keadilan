@@ -1048,7 +1048,7 @@
     var choices = state.red.choices || {};
     var id;
     if (choices.etik === 'mundur' && choices.palu === 'reformasi') id = 'tertutup';
-    else if (s.hukum >= 5 && s.manusia >= 5 && s.institusi >= 5) id = 'utuh';
+    else if (s.hukum >= 7 && s.manusia >= 7 && s.institusi >= 7) id = 'utuh';
     else if (s.hukum < 3 && s.manusia < 3 && s.institusi < 3) id = 'tertutup';
     else if (s.hukum >= s.manusia && s.hukum >= s.institusi) id = 'hukum';
     else if (s.manusia >= s.institusi) id = 'manusia';
