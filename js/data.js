@@ -25,7 +25,7 @@ window.GAME_DATA = {
   story: {
     title: 'Jejak Keadilan',
     subtitle: 'Berkas Nusa Karya',
-    tagline: 'Satu laporan dari desa, delapan posisi playable, sembilan jenjang fungsional, tiga jalur investigasi, tiga strategi akhir, Berkas Bayangan, Berkas Hitam, Berkas Merah, Berkas Kuning, Berkas Biru, Berkas Hijau, Berkas Kuning Tua, Berkas Merah Tua, Berkas Putih, Berkas Buronan, Berkas Tikus Kantor, Berkas Audit Total, Berkas Sidang Jaringan, Berkas Banding, Berkas Dakwaan 2026, Berkas Labirin Korporasi, Berkas Saksi 07, Berkas Kebenaran yang Tertunda, Berkas Sungai yang Mati, Berkas Protokol Nol, Berkas Rantai Emas, Berkas Ruang Gelap, Berkas Laut yang Dibeli, Berkas Labirin Kristal, dan pilihan-pilihan yang menentukan akhir cerita.',
+    tagline: 'Satu laporan dari desa, delapan posisi playable, sembilan jenjang fungsional, tiga jalur investigasi, tiga strategi akhir, Berkas Bayangan, Berkas Hitam, Berkas Merah, Berkas Kuning, Berkas Biru, Berkas Hijau, Berkas Kuning Tua, Berkas Merah Tua, Berkas Putih, Berkas Buronan, Berkas Tikus Kantor, Berkas Audit Total, Berkas Sidang Jaringan, Berkas Banding, Berkas Dakwaan 2026, Berkas Labirin Korporasi, Berkas Saksi 07, Berkas Kebenaran yang Tertunda, Berkas Sungai yang Mati, Berkas Protokol Nol, Berkas Rantai Emas, Berkas Ruang Gelap, Berkas Laut yang Dibeli, Berkas Labirin Kristal, Berkas Kota Tanpa Jendela, dan pilihan-pilihan yang menentukan akhir cerita.',
     disclaimer: 'Cerita fiktif untuk edukasi. Nama, tempat, dan peristiwa tidak merujuk orang atau instansi nyata.',
     prologue: {
       label: 'Prolog · Senin, 05.40',
@@ -1528,6 +1528,10 @@ window.GAME_DATA = {
     { id: 'kristal_terang', name: 'Labirin yang Terbongkar', icon: 'shield', desc: 'Seimbangkan ketelitian dan keadilan di Berkas Labirin Kristal.' },
     { id: 'kristal_kertas', name: 'Kemenangan di Laboratorium', icon: 'doc', desc: 'Akhiri Berkas Labirin Kristal dengan pembuktian kuat tanpa pemulihan utuh.' },
     { id: 'kristal_pecah', name: 'Labirin yang Pecah', icon: 'alert', desc: 'Akhiri Berkas Labirin Kristal dengan keyakinan tanpa rantai bukti yang cukup.' },
+    { id: 'jendela_done', name: 'Berkas Kota Tanpa Jendela', icon: 'folder', desc: 'Selesaikan sembilan belas adegan Berkas Merah Muda: Kota Tanpa Jendela.' },
+    { id: 'jendela_bebas', name: 'Kota yang Terbuka', icon: 'shield', desc: 'Seimbangkan ketelitian dan kemanusiaan di Berkas Kota Tanpa Jendela.' },
+    { id: 'jendela_kertas', name: 'Kemenangan di Pengadilan', icon: 'doc', desc: 'Akhiri Berkas Kota Tanpa Jendela dengan pembuktian kuat tanpa pemulihan korban.' },
+    { id: 'jendela_hilang', name: 'Kota Tanpa Suara', icon: 'alert', desc: 'Akhiri Berkas Kota Tanpa Jendela dengan empati tanpa pembuktian yang cukup.' },
     { id: 'glossary_reader', name: 'Pembelajar', icon: 'book', desc: 'Buka Glosarium Adhyaksa.' }
   ],
 
@@ -1741,6 +1745,9 @@ window.GAME_DATA = {
     { term: 'Prekursor Narkotika', tag: 'Narkotika', def: 'Bahan atau zat yang dapat digunakan untuk membuat narkotika. Penguasaan, produksi, atau pengedarannya tanpa hak diatur dalam UU Narkotika Pasal 129.' },
     { term: 'Controlled Delivery', tag: 'Narkotika', def: 'Pengiriman barang yang diawasi aparat, dibiarkan berjalan agar jaringan penerima terungkap, dengan pencatatan dan pengamanan ketat.' },
     { term: 'Rehabilitasi', tag: 'Narkotika', def: 'Pemulihan kesehatan bagi penyalah guna narkotika. UU Narkotika Pasal 54, 55, dan 103 mengatur rehabilitasi medis dan sosial.' },
+    { term: 'TPPO', tag: 'TPPO', def: 'Tindak Pidana Perdagangan Orang: perekrutan, pengangkutan, penampungan, pengiriman, pemindahan, atau penerimaan orang untuk dieksploitasi, termasuk dengan penipuan dan penjeratan utang.' },
+    { term: 'Penjeratan Utang', tag: 'TPPO', def: 'Cara menjerat korban dengan utang biaya rekrutmen, transportasi, atau tempat tinggal sehingga korban terus bekerja tanpa upah yang layak.' },
+    { term: 'Restitusi', tag: 'TPPO', def: 'Ganti kerugian bagi korban perdagangan orang atas kehilangan penghasilan, penderitaan, biaya medis, dan kerugian lain. Diatur dalam Pasal 48 UU TPPO.' },
     { term: 'UU Penyesuaian Pidana', tag: 'Hukum 2026', def: 'UU No. 1 Tahun 2026 yang menyesuaikan ancaman pidana dengan KUHP 2023. Pidana minimum khusus dihapus, kecuali untuk HAM berat, terorisme, korupsi, dan pencucian uang.' }
   ],
 
@@ -1819,7 +1826,8 @@ window.GAME_DATA = {
       { h: '36. Berkas Rantai Emas', p: 'Berkas Merah Muda: Rantai Emas adalah arc lima belas adegan tentang korupsi pengadaan, penyamaran aset, TPPU, chat terenkripsi, perusahaan cangkang, dan pembuktian berlapis. Nilai Ketelitian Pembuktian dan Keadilan menentukan tiga akhir.' },
       { h: '37. Berkas Ruang Gelap', p: 'Berkas Merah Muda: Ruang Gelap adalah arc enam belas adegan tentang mafia peradilan, suap panitera, penyadapan, saksi berbalik, konflik kepentingan, dan integritas penuntutan. Nilai Integritas dan Keadilan menentukan tiga akhir.' },
       { h: '38. Berkas Laut yang Dibeli', p: 'Berkas Biru: Laut yang Dibeli adalah arc tujuh belas adegan tentang illegal fishing, SIPI palsu, transshipment, VMS, citra satelit, awak kapal, dan pertanggungjawaban korporasi. Nilai Ketelitian dan Keberanian menentukan tiga akhir.' },
-      { h: '39. Berkas Labirin Kristal', p: 'Berkas Merah Muda: Labirin Kristal adalah arc delapan belas adegan tentang pabrik narkotika sintetis, prekursor, controlled delivery, chat terenkripsi, korban ledakan, rehabilitasi, dan TPPU narkotika. Nilai Ketelitian dan Keadilan menentukan tiga akhir.' }
+      { h: '39. Berkas Labirin Kristal', p: 'Berkas Merah Muda: Labirin Kristal adalah arc delapan belas adegan tentang pabrik narkotika sintetis, prekursor, controlled delivery, chat terenkripsi, korban ledakan, rehabilitasi, dan TPPU narkotika. Nilai Ketelitian dan Keadilan menentukan tiga akhir.' },
+      { h: '40. Berkas Kota Tanpa Jendela', p: 'Berkas Merah Muda: Kota Tanpa Jendela adalah arc sembilan belas adegan tentang perdagangan orang, rekrutmen palsu, penjeratan utang, pusat penipuan daring, perlindungan korban, restitusi, dan pertanggungjawaban korporasi. Nilai Ketelitian dan Kemanusiaan menentukan tiga akhir.' }
     ],
     legalUpdates: {
       intro: 'Per 2 Januari 2026, Indonesia memakai KUHP baru dan KUHAP baru. Game ini memakai rujukan berikut, termasuk hukum lingkungan, agar cerita dan kuis tidak tertinggal dari hukum positif.',
@@ -1920,6 +1928,17 @@ window.GAME_DATA = {
           ],
           source: 'https://peraturan.bpk.go.id/Details/45350/uu-no-31-tahun-1999',
           sourceLabel: 'JDIH BPK — UU 31/1999'
+        },
+        {
+          law: 'UU No. 21 Tahun 2007 tentang Pemberantasan TPPO',
+          effective: 'Berlaku',
+          points: [
+            'Pasal 2–4: perekrutan, pengangkutan, penampungan, pengiriman, pemindahan, atau penerimaan orang untuk dieksploitasi, termasuk lintas negara.',
+            'Pasal 15: korporasi yang melakukan TPPO dapat dikenai denda tiga kali lipat dan pencabutan izin usaha.',
+            'Pasal 48: korban berhak atas restitusi untuk kehilangan penghasilan, penderitaan, biaya medis, dan kerugian lain.'
+          ],
+          source: 'https://jdih.kemenkeu.go.id/dok/uu-21-tahun-2007',
+          sourceLabel: 'JDIH Kemenkeu — UU 21/2007'
         },
         {
           law: 'UU No. 35 Tahun 2009 tentang Narkotika',

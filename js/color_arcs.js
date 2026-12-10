@@ -2151,6 +2151,212 @@
         { id: 'pecah', title: 'Labirin yang Pecah', text: 'Tim menuntut dengan keyakinan besar, tetapi rantai bukti tidak cukup. Pengadilan menemukan keraguan, korban tidak pulih, dan jaringan memanfaatkan celah. Keyakinan tanpa pembuktian memecah perkara.' }
       ],
       disclaimer: 'Berkas Merah Muda: Labirin Kristal adalah cerita fiktif untuk edukasi hukum. Tidak merujuk orang atau instansi nyata, dan bukan nasihat hukum.'
+    },
+    {
+      id: 'jendela', title: 'Berkas Merah Muda: Kota Tanpa Jendela', color: 'Merah Muda', bidang: 'Pidana Khusus · TPPO',
+      kicker: 'Berkas Lanjutan XXV · Perdagangan Orang',
+      intro: 'Seorang ibu datang ke kejaksaan dengan ponsel di tangan. Anaknya, Nadia, mengirim pesan terakhir dari sebuah kota di negara seberang: “Aku tidak boleh keluar. Ada penjaga.” Di belakang pesan itu ada agen tenaga kerja, tiket pesawat, utang, dan gedung tanpa jendela. Sembilan belas adegan menguji apakah keadilan bisa menembus batas negara tanpa kehilangan korban di dalamnya.',
+      locked: 'Berkas Kota Tanpa Jendela terbuka setelah Berkas Labirin Kristal selesai.',
+      axes: ['ketelitian', 'kemanusiaan'],
+      axisLabels: ['Ketelitian', 'Kemanusiaan'],
+      scenes: [
+        {
+          id: 'laporan', label: 'Adegan 01', title: 'Laporan dari Balik Pagar', place: 'Kejaksaan Negeri · Pagi', time: 'Hari 1901 · 08.10',
+          text: 'Ibu Nadia membawa tangkapan layar chat, tiket pesawat, dan kontrak kerja. Nadia direkrut sebagai “customer service” dengan gaji besar. Sejak tiba di Kota Harapan, ia hanya boleh menghubungi keluarga lewat pesan singkat. Pasal 2–4 UU TPPO menjangkau perekrutan untuk eksploitasi, termasuk lintas negara.',
+          question: 'Apa langkah pertama?',
+          options: [
+            { id: 'dengar', label: 'Dengarkan ibu, catat kronologi, dan buka laporan resmi.', result: 'Kronologi tersusun. Tangkapan layar dan kontrak menjadi petunjuk awal.', ketelitian: 2, kemanusiaan: 1 },
+            { id: 'berkas', label: 'Minta semua dokumen dan tutup laporan sampai berkas lengkap.', result: 'Berkas rapi. Namun keluarga menunggu tanpa perlindungan dan arah.', ketelitian: 2, kemanusiaan: 0 },
+            { id: 'umbar', label: 'Umumkan kasus ke media agar cepat ditangani.', result: 'Perhatian publik besar. Namun identitas korban dan keluarga menjadi rentan.', ketelitian: 0, kemanusiaan: 2 }
+          ]
+        },
+        {
+          id: 'iklan', label: 'Adegan 02', title: 'Iklan Kerja', place: 'Ruang Siber · Siang', time: 'Hari 1901 · 13.20',
+          text: 'Iklan PT Cahaya Karier menawarkan gaji Rp18 juta, tiket gratis, dan akomodasi. Syaratnya hanya “mau bekerja keras”. Iklan yang sama muncul di banyak grup media sosial dengan nomor agen berbeda.',
+          question: 'Bagaimana kamu menelusuri iklan itu?',
+          options: [
+            { id: 'arsip', label: 'Arsipkan iklan, nomor, akun, dan waktu unggah.', result: 'Pola rekrutmen terlihat. Beberapa korban lain mulai teridentifikasi.', ketelitian: 2, kemanusiaan: 1 },
+            { id: 'hapus', label: 'Minta platform menghapus iklan sebelum disimpan.', result: 'Iklan hilang. Namun bukti dan jejak perekrutan ikut hilang.', ketelitian: 2, kemanusiaan: 0 },
+            { id: 'balas', label: 'Hubungi agen dan berpura-pura menjadi pencari kerja.', result: 'Agen merespons. Namun tanpa pengawasan, identitas tim bisa terbuka.', ketelitian: 0, kemanusiaan: 2 }
+          ]
+        },
+        {
+          id: 'agen', label: 'Adegan 03', title: 'Agen', place: 'Kantor PT Cahaya Karier · Sore', time: 'Hari 1902 · 15.40',
+          text: 'PT Cahaya Karier punya izin agen, tetapi kontrak Nadia tidak mencantumkan majikan, negara tujuan, atau upah bersih. Agen memungut biaya Rp25 juta yang dipotong dari gaji. Pasal 15 UU TPPO mengatur pertanggungjawaban korporasi.',
+          question: 'Bagaimana kamu memeriksa agen?',
+          options: [
+            { id: 'kontrak', label: 'Bandingkan kontrak, izin, biaya, dan arus pembayaran agen.', result: 'Biaya dan tujuan tersembunyi terlihat. Korporasi mulai masuk ke perkara.', ketelitian: 2, kemanusiaan: 1 },
+            { id: 'izin', label: 'Cukup periksa izin agen dan anggap administrasinya sah.', result: 'Izin ada. Namun isi kontrak dan biaya tersembunyi tidak terbongkar.', ketelitian: 2, kemanusiaan: 0 },
+            { id: 'tutup', label: 'Tutup kantor agen agar tidak ada korban baru.', result: 'Korban baru terhenti. Namun dokumen dan pelaku utama bisa hilang.', ketelitian: 0, kemanusiaan: 2 }
+          ]
+        },
+        {
+          id: 'terbang', label: 'Adegan 04', title: 'Keberangkatan', place: 'Bandara · Malam', time: 'Hari 1903 · 22.10',
+          text: 'Data manifes menunjukkan Nadia terbang bersama tiga perempuan lain. Paspor mereka dipegang seorang pendamping. Tidak ada tiket pulang. Tujuan akhir bukan alamat perusahaan yang tercantum.',
+          question: 'Bagaimana kamu melacak keberangkatan?',
+          options: [
+            { id: 'manifes', label: 'Cocokkan manifes, paspor, tiket, dan pendamping.', result: 'Rute dan pola keberangkatan terpetakan. Korban lain bisa diidentifikasi.', ketelitian: 2, kemanusiaan: 1 },
+            { id: 'tiket', label: 'Fokus pada tiket Nadia saja.', result: 'Rute Nadia diketahui. Namun jaringan keberangkatan korban lain tidak terlihat.', ketelitian: 2, kemanusiaan: 0 },
+            { id: 'cegat', label: 'Cegat pendamping di bandara tanpa koordinasi.', result: 'Pendamping tertahan. Namun korban yang sudah berangkat kehilangan jejak.', ketelitian: 0, kemanusiaan: 2 }
+          ]
+        },
+        {
+          id: 'kamp', label: 'Adegan 05', title: 'Kota Tanpa Jendela', place: 'Menara Cahaya · Siang', time: 'Hari 1910 · 12.30',
+          text: 'Nadia dan korban lain dikurung di lantai atas sebuah gedung. Jendela ditutup, pintu dijaga, dan ponsel dibatasi. Mereka dipaksa menjalankan skrip penipuan daring kepada orang-orang di Indonesia. Pasal 2–4 UU TPPO melarang perekrutan dan penampungan untuk eksploitasi.',
+          question: 'Bagaimana kamu membuktikan kondisi itu?',
+          options: [
+            { id: 'bukti', label: 'Kumpulkan foto, chat, jadwal shift, dan kesaksian korban.', result: 'Kondisi kerja paksa terlihat. Skrip dan jadwal menghubungkan korban dengan operasi penipuan.', ketelitian: 2, kemanusiaan: 1 },
+            { id: 'satu', label: 'Andalkan satu foto yang dikirim Nadia.', result: 'Gambar ada. Namun tanpa konteks, kondisi dan pelaku sulit dibuktikan.', ketelitian: 2, kemanusiaan: 0 },
+            { id: 'serbu', label: 'Serbu gedung tanpa koordinasi dengan otoritas setempat.', result: 'Gedung disorot. Namun korban dan bukti bisa hilang dalam kekacauan.', ketelitian: 0, kemanusiaan: 2 }
+          ]
+        },
+        {
+          id: 'nadia', label: 'Adegan 06', title: 'Nadia', place: 'Ruang Aman · Sore', time: 'Hari 1912 · 16.50',
+          text: 'Nadia akhirnya bisa berbicara. Ia menangis, menyebut nama agen, dan takut keluarganya diancam. Ia juga malu karena pernah mengirim pesan penipuan. Pasal 53 KUHAP memberi perlindungan; Pasal 48 UU TPPO memberi hak restitusi.',
+          question: 'Bagaimana kamu mendampingi Nadia?',
+          options: [
+            { id: 'dampingi', label: 'Jaga identitas, dampingi psikolog, dan jelaskan hak restitusi.', result: 'Nadia merasa aman. Keterangannya menjadi dasar yang kuat dan manusiawi.', ketelitian: 2, kemanusiaan: 1 },
+            { id: 'periksa', label: 'Periksa semua detail di depan tim besar agar cepat.', result: 'Data lengkap. Namun trauma dan rasa aman korban terabaikan.', ketelitian: 2, kemanusiaan: 0 },
+            { id: 'maaf', label: 'Minta Nadia memaafkan pelaku agar kasus cepat selesai.', result: 'Korban merasa didengar. Namun keadilan dan restitusi tidak berjalan.', ketelitian: 0, kemanusiaan: 2 }
+          ]
+        },
+        {
+          id: 'utang', label: 'Adegan 07', title: 'Utang', place: 'Ruang Analisis · Malam', time: 'Hari 1914 · 20.20',
+          text: 'Gaji Nadia dipotong untuk “biaya agen”, “tiket”, “kamar”, dan “makan”. Ia tidak pernah menerima upah bersih. Setiap kali ingin pulang, utangnya bertambah. Inilah penjeratan utang yang membuat korban terus bekerja.',
+          question: 'Bagaimana kamu membuktikan penjeratan utang?',
+          options: [
+            { id: 'hitung', label: 'Susun rincian potongan, upah yang dijanjikan, dan utang yang dibebankan.', result: 'Penjeratan utang terlihat. Korban tidak pernah punya jalan keluar yang nyata.', ketelitian: 2, kemanusiaan: 1 },
+            { id: 'akui', label: 'Cukup minta pengakuan agen bahwa ada utang.', result: 'Pengakuan didapat. Namun tanpa rincian, besaran dan pola sulit dibuktikan.', ketelitian: 2, kemanusiaan: 0 },
+            { id: 'bayar', label: 'Bayar utang korban agar mereka bisa pulang.', result: 'Korban terbantu. Namun jaringan tetap berjalan dan pelaku tidak dipertanggungjawabkan.', ketelitian: 0, kemanusiaan: 2 }
+          ]
+        },
+        {
+          id: 'uang', label: 'Adegan 08', title: 'Uang', place: 'Ruang Analisis Aset · Sore', time: 'Hari 1916 · 15.30',
+          text: 'Biaya agen dibayar lewat transfer kecil ke beberapa rekening. Keuntungan penipuan daring dikonversi ke aset kripto, lalu dibelanjakan untuk properti dan kendaraan. UU TPPU Pasal 3–4 menjangkau harta hasil perdagangan orang.',
+          question: 'Bagaimana kamu menelusuri uang?',
+          options: [
+            { id: 'alir', label: 'Petakan transfer, dompet kripto, dan pembelian aset.', result: 'Aliran uang terhubung ke agen dan operasi penipuan.', ketelitian: 2, kemanusiaan: 1 },
+            { id: 'saldo', label: 'Cukup tunjukkan saldo besar di rekening agen.', result: 'Angka mengejutkan. Namun asal dan tujuan uang belum terbukti.', ketelitian: 2, kemanusiaan: 0 },
+            { id: 'beku', label: 'Bekukan semua rekening tanpa analisis.', result: 'Uang berhenti. Namun kaitan dengan korban dan jaringan belum jelas.', ketelitian: 0, kemanusiaan: 2 }
+          ]
+        },
+        {
+          id: 'dokumen', label: 'Adegan 09', title: 'Dokumen', place: 'Ruang Dokumen · Malam', time: 'Hari 1918 · 20.10',
+          text: 'Kontrak Nadia memakai kop perusahaan yang tidak terdaftar. Visa kunjungan dipakai untuk bekerja. Paspor ditahan pendamping. Ada juga tanda tangan yang tidak cocok dengan dokumen lain.',
+          question: 'Bagaimana kamu menguji dokumen?',
+          options: [
+            { id: 'forensik', label: 'Uji kop, tanda tangan, metadata, dan cocokkan dengan arsip resmi.', result: 'Dokumen palsu dan penyalahgunaan visa terlihat. Kaitan dengan agen menguat.', ketelitian: 2, kemanusiaan: 1 },
+            { id: 'foto', label: 'Simpan fotokopi dokumen tanpa uji keaslian.', result: 'Dokumen tersedia. Namun keaslian dan manipulasi belum terbukti.', ketelitian: 2, kemanusiaan: 0 },
+            { id: 'kembali', label: 'Kembalikan paspor ke pendamping agar korban bisa pulang.', result: 'Korban mungkin pulang. Namun dokumen bukti dan pelaku lepas.', ketelitian: 0, kemanusiaan: 2 }
+          ]
+        },
+        {
+          id: 'digital', label: 'Adegan 10', title: 'Jejak Digital', place: 'Laboratorium Forensik Digital · Pagi', time: 'Hari 1920 · 09.20',
+          text: 'Dari ponsel Nadia, tim menemukan skrip penipuan, jadwal shift, dan chat dengan mandor. Sebagian pesan dihapus. Ada juga foto gedung dan lokasi yang disembunyikan.',
+          question: 'Bagaimana kamu mengautentikasi bukti digital?',
+          options: [
+            { id: 'image', label: 'Buat image, cocokkan akun, metadata, dan kesaksian Nadia.', result: 'Chat dan skrip terhubung ke perangkat serta lokasi nyata.', ketelitian: 2, kemanusiaan: 1 },
+            { id: 'layar', label: 'Gunakan tangkapan layar yang dikirim keluarga.', result: 'Pesan terlihat. Namun tanpa image, keasliannya mudah diserang.', ketelitian: 2, kemanusiaan: 0 },
+            { id: 'sebar', label: 'Sebarkan chat ke media agar publik menekan agen.', result: 'Publik menekan. Namun autentikasi dan perlindungan korban rusak.', ketelitian: 0, kemanusiaan: 2 }
+          ]
+        },
+        {
+          id: 'saksi', label: 'Adegan 11', title: 'Saksi', place: 'Ruang Perlindungan · Sore', time: 'Hari 1922 · 16.30',
+          text: 'Nadia dan dua korban lain bersedia bersaksi. Namun mereka takut keluarga di Indonesia diancam. Saksi lintas negara membutuhkan perlindungan, pendampingan, dan kepastian tempat tinggal.',
+          question: 'Bagaimana kamu mengamankan saksi?',
+          options: [
+            { id: 'lindungi', label: 'Koordinasikan perlindungan, pendampingan, dan komunikasi dengan keluarga.', result: 'Saksi merasa aman. Keterangan mereka menjadi konsisten dan terpercaya.', ketelitian: 2, kemanusiaan: 1 },
+            { id: 'tekan', label: 'Minta kesaksian lengkap sebelum perlindungan diberikan.', result: 'Keterangan cepat. Namun rasa takut membuat kesaksian rapuh.', ketelitian: 2, kemanusiaan: 0 },
+            { id: 'pulang', label: 'Pulangkan saksi tanpa perlindungan agar mereka tenang.', result: 'Saksi pulang. Namun mereka rentan diancam dan perkara kehilangan suara.', ketelitian: 0, kemanusiaan: 2 }
+          ]
+        },
+        {
+          id: 'bantuan', label: 'Adegan 12', title: 'Bantuan', place: 'Ruang Kerja Pidsus · Malam', time: 'Hari 1924 · 21.00',
+          text: 'Gedung berada di negara seberang. Kamu butuh bantuan hukum lintas negara, koordinasi kedutaan, dan pemulangan korban. Bukti harus cukup untuk permintaan bantuan, tetapi nyawa korban tidak bisa menunggu selamanya.',
+          question: 'Bagaimana kamu menyusun bantuan lintas negara?',
+          options: [
+            { id: 'mla', label: 'Susun permintaan bantuan hukum, koordinasi diplomatik, dan rencana pemulangan.', result: 'Jalur resmi terbuka. Korban dan bukti bisa diamankan bersama.', ketelitian: 2, kemanusiaan: 1 },
+            { id: 'tunggu', label: 'Tunggu semua bukti lengkap sebelum meminta bantuan.', result: 'Berkas kuat. Namun korban terus ditahan dan diancam.', ketelitian: 2, kemanusiaan: 0 },
+            { id: 'mandiri', label: 'Kirim tim sendiri tanpa koordinasi negara setempat.', result: 'Tim bergerak cepat. Namun keselamatan korban dan legalitas tindakan terancam.', ketelitian: 0, kemanusiaan: 2 }
+          ]
+        },
+        {
+          id: 'pembelaan', label: 'Adegan 13', title: 'Pembelaan', place: 'Ruang Sidang · Pagi', time: 'Hari 1930 · 09.10',
+          text: 'Pembela menyebut korban “bekerja sukarela”, utang adalah “kesepakatan”, dan Indonesia tidak berwenang atas gedung di negara lain. Pasal 235 ayat (5) KUHAP memberi hakim menilai autentikasi dan perolehan bukti.',
+          question: 'Bagaimana kamu menjawab?',
+          options: [
+            { id: 'jawab', label: 'Jawab dengan unsur TPPO, penjeratan utang, dan yurisdiksi berdasarkan korban Indonesia.', result: 'Keberatan diuji satu per satu. Unsur perekrutan, penipuan, dan eksploitasi terlihat.', ketelitian: 2, kemanusiaan: 1 },
+            { id: 'serang', label: 'Sebut pembela sebagai kaki tangan jaringan.', result: 'Ruang sidang memanas. Namun tuduhan tanpa bukti melemahkan posisi jaksa.', ketelitian: 2, kemanusiaan: 0 },
+            { id: 'mundur', label: 'Tarik dakwaan lintas negara agar perkara cepat selesai.', result: 'Konflik mereda. Namun jaringan dan korban kehilangan keadilan.', ketelitian: 0, kemanusiaan: 2 }
+          ]
+        },
+        {
+          id: 'korporasi', label: 'Adegan 14', title: 'Korporasi', place: 'Ruang Analisis Korporasi · Siang', time: 'Hari 1932 · 11.30',
+          text: 'PT Cahaya Karier memiliki izin, rekening, dan kantor. Pemilik manfaatnya menerima biaya rekrutmen. Karyawan yang menandatangani kontrak hanya pelaksana. Pasal 15 UU TPPO mengatur denda tiga kali lipat dan pencabutan izin usaha.',
+          question: 'Bagaimana kamu membuktikan peran korporasi?',
+          options: [
+            { id: 'korporasi', label: 'Hubungkan izin, rekening, kontrak, dan keputusan pemilik manfaat.', result: 'Korporasi tidak bisa bersembunyi di balik agen lapangan.', ketelitian: 2, kemanusiaan: 1 },
+            { id: 'agen', label: 'Cukup jerat agen yang bertemu korban.', result: 'Perkara cepat. Namun perusahaan dan pemilik manfaat tetap aman.', ketelitian: 2, kemanusiaan: 0 },
+            { id: 'cabut', label: 'Cabut izin perusahaan tanpa proses pidana.', result: 'Perusahaan berhenti. Namun pelaku dan keuntungannya tidak dipertanggungjawabkan.', ketelitian: 0, kemanusiaan: 2 }
+          ]
+        },
+        {
+          id: 'restitusi', label: 'Adegan 15', title: 'Restitusi', place: 'Ruang Pendampingan · Sore', time: 'Hari 1934 · 16.20',
+          text: 'Nadia kehilangan upah, biaya pengobatan, dan waktu. Keluarganya berutang untuk mengirim uang. Pasal 48 UU TPPO memberi hak restitusi atas kehilangan penghasilan, penderitaan, biaya medis, dan kerugian lain.',
+          question: 'Bagaimana kamu menyusun restitusi?',
+          options: [
+            { id: 'hitung', label: 'Hitung kerugian bersama korban, psikolog, dan ahli akuntansi.', result: 'Restitusi punya dasar. Korban merasa kerugiannya diakui.', ketelitian: 2, kemanusiaan: 1 },
+            { id: 'taksir', label: 'Taksir restitusi dengan angka bulat agar cepat.', result: 'Angka cepat. Namun tanpa dasar, restitusi mudah dipotong atau ditolak.', ketelitian: 2, kemanusiaan: 0 },
+            { id: 'maaf', label: 'Ganti restitusi dengan permintaan maaf pelaku.', result: 'Korban didengar. Namun kerugian nyata tidak dipulihkan.', ketelitian: 0, kemanusiaan: 2 }
+          ]
+        },
+        {
+          id: 'putusan', label: 'Adegan 16', title: 'Putusan', place: 'Pengadilan Negeri · Ruang Sidang', time: 'Hari 1960 · 09.00',
+          text: 'Majelis hakim membacakan putusan. Agen, pendamping, dan korporasi dinyatakan terbukti. Aset dan keuntungan dirampas. Restitusi bagi korban dicantumkan dalam putusan.',
+          question: 'Apa yang kamu minta?',
+          options: [
+            { id: 'lengkap', label: 'Pidana pokok, denda korporasi, perampasan aset, dan restitusi.', result: 'Putusan menyentuh hukuman, keuntungan, dan pemulihan korban.', ketelitian: 2, kemanusiaan: 1 },
+            { id: 'berat', label: 'Pidana maksimal saja; restitusi diurus belakangan.', result: 'Hukuman tegas. Namun korban tidak mendapat pemulihan yang dijanjikan hukum.', ketelitian: 2, kemanusiaan: 0 },
+            { id: 'ringan', label: 'Terima hukuman ringan agar korban cepat pulang.', result: 'Proses cepat. Namun jaringan dan keuntungannya tetap hidup.', ketelitian: 0, kemanusiaan: 2 }
+          ]
+        },
+        {
+          id: 'pemulihan', label: 'Adegan 17', title: 'Pemulihan', place: 'Rumah Aman · Pagi', time: 'Hari 1970 · 08.40',
+          text: 'Nadia menjalani pemulihan. Ia masih mimpi buruk, tetapi mulai membantu korban lain. Keluarganya menerima pendampingan. Pemulihan tidak selesai dengan putusan.',
+          question: 'Apa yang kamu dorong?',
+          options: [
+            { id: 'pulih', label: 'Pendampingan psikologis, pelatihan kerja, dan komunikasi dengan keluarga.', result: 'Korban punya jalan kembali. Pemulihan menjadi bagian dari keadilan.', ketelitian: 2, kemanusiaan: 1 },
+            { id: 'selesai', label: 'Anggap perkara selesai setelah putusan dan restitusi.', result: 'Berkas ditutup. Namun trauma dan kebutuhan korban berlanjut.', ketelitian: 2, kemanusiaan: 0 },
+            { id: 'pulang', label: 'Pulangkan korban tanpa pendampingan agar cepat mandiri.', result: 'Korban pulang. Namun tanpa dukungan, mereka rentan kembali ke jaringan.', ketelitian: 0, kemanusiaan: 2 }
+          ]
+        },
+        {
+          id: 'jaringan', label: 'Adegan 18', title: 'Jaringan', place: 'Ruang Kerja Pidsus · Malam', time: 'Hari 1980 · 21.10',
+          text: 'Dari chat dan uang, terlihat agen lain di beberapa kota dan pemasok tenaga kerja di luar negeri. Iklan baru sudah muncul dengan nama perusahaan berbeda.',
+          question: 'Bagaimana kamu menindaklanjuti jaringan?',
+          options: [
+            { id: 'lanjut', label: 'Petakan agen lain, awasi iklan baru, dan bangun perkara berikutnya.', result: 'Jaringan terpetakan. Rekrutmen berikutnya bisa dicegah.', ketelitian: 2, kemanusiaan: 1 },
+            { id: 'tutup', label: 'Tutup perkara setelah putusan lokal.', result: 'Sumber daya hemat. Namun agen lain dan korban baru tetap berjalan.', ketelitian: 2, kemanusiaan: 0 },
+            { id: 'serang', label: 'Umumkan semua nama agen tanpa bukti yang cukup.', result: 'Publik melihat keberanian. Namun tuduhan tanpa bukti merusak perkara.', ketelitian: 0, kemanusiaan: 2 }
+          ]
+        },
+        {
+          id: 'berkas', label: 'Adegan 19', title: 'Berkas', place: 'Kejaksaan · Senja', time: 'Hari 2000 · 17.30',
+          text: 'Di meja ada tiga berkas akhir. Satu membuka kota dan memulihkan korban; satu menang di pengadilan tetapi meninggalkan trauma; satu mengutamakan empati tanpa pembuktian yang cukup. Di luar, iklan kerja baru masih bertebaran.',
+          question: 'Berkas mana yang kamu tanda tangani?',
+          options: [
+            { id: 'bebas', label: 'Hukum jaringan, pulihkan korban, dan cegah rekrutmen baru.', result: 'Kota tidak sepenuhnya terbuka, tetapi korban punya suara dan jalan pulang.', ketelitian: 2, kemanusiaan: 1 },
+            { id: 'kertas', label: 'Menangkan perkara sekuat mungkin, tanpa pendampingan korban.', result: 'Putusan terdengar tegas. Namun korban tetap menanggung luka sendirian.', ketelitian: 2, kemanusiaan: 0 },
+            { id: 'hilang', label: 'Utamakan pemulangan korban meski bukti belum lengkap.', result: 'Korban pulang. Namun pelaku utama dan jaringan tetap beroperasi.', ketelitian: 0, kemanusiaan: 2 }
+          ]
+        }
+      ],
+      endings: [
+        { id: 'bebas', title: 'Kota yang Terbuka', text: 'Agen, pendamping, dan korporasi dihukum. Aset dirampas, restitusi dibayar, dan korban mendapat pendampingan. Iklan baru masih muncul, tetapi kota tidak lagi tanpa suara.' },
+        { id: 'kertas', title: 'Kemenangan di Pengadilan', text: 'Putusan menyatakan jaringan bersalah dan keuntungannya dirampas. Namun tanpa pendampingan, restitusi yang utuh, dan pencegahan, korban tetap menanggung luka di balik kemenangan di atas kertas.' },
+        { id: 'hilang', title: 'Kota Tanpa Suara', text: 'Korban dipulangkan dengan empati, tetapi bukti tidak cukup untuk menjerat otak jaringan. Agen lain membuka kota baru. Keadilan yang terburu-buru meninggalkan pelaku tetap berjalan.' }
+      ],
+      disclaimer: 'Berkas Merah Muda: Kota Tanpa Jendela adalah cerita fiktif untuk edukasi hukum. Tidak merujuk orang, perusahaan, atau instansi nyata, dan bukan nasihat hukum.'
     }
   ];
 
