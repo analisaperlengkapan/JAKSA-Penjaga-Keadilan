@@ -55,7 +55,7 @@
   }
   function clamp(n, lo, hi) { return Math.max(lo, Math.min(hi, n)); }
   function pad2(n) { return n < 10 ? '0' + n : '' + n; }
-  function modalOpen() { return !!(modalEl && modalEl.open); }
+  function modalOpen() { return !!(modalEl && (modalEl.open || modalEl.hasAttribute('open'))); }
 
   /* ---------------- state ---------------- */
   function defaultStats() {
@@ -75,10 +75,27 @@
   }
 
   function normalizeSpecial(raw) {
-    return [0, 1, 2].map(function (i) {
+    var out = [null, null, null];
+    var stopped = false;
+    for (var i = 0; i < out.length; i++) {
       var v = Array.isArray(raw) ? raw[i] : null;
-      return typeof v === 'number' && isFinite(v) ? clamp(Math.round(v), 0, 100) : null;
+      if (!stopped && typeof v === 'number' && isFinite(v)) out[i] = clamp(Math.round(v), 0, 100);
+      else stopped = true;
+    }
+    return out;
+  }
+
+  function normalizeSceneChoices(scenes, raw) {
+    var out = {};
+    var stopped = false;
+    if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return out;
+    scenes.forEach(function (scene) {
+      if (stopped) return;
+      var id = raw[scene.id];
+      if (typeof id === 'string' && scene.options.some(function (o) { return o.id === id; })) out[scene.id] = id;
+      else stopped = true;
     });
+    return out;
   }
 
   function normalizeReview(raw) {
@@ -104,57 +121,51 @@
 
   function normalizeDilemmas(raw) {
     var out = {};
+    var stopped = false;
     if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return out;
     D.story.dilemmas.forEach(function (d, i) {
+      if (stopped) return;
       var id = raw[i];
       if (typeof id === 'string' && d.options.some(function (o) { return o.id === id; })) out[i] = id;
+      else stopped = true;
     });
     return out;
   }
 
   function normalizeShadow(raw) {
-    var out = { choices: {} };
-    if (!raw || typeof raw !== 'object' || !raw.choices || typeof raw.choices !== 'object' || Array.isArray(raw.choices)) return out;
-    D.story.shadow.scenes.forEach(function (scene) {
-      var id = raw.choices[scene.id];
-      if (typeof id === 'string' && scene.options.some(function (o) { return o.id === id; })) out.choices[scene.id] = id;
-    });
-    return out;
+    return { choices: normalizeSceneChoices(D.story.shadow.scenes, raw && raw.choices) };
   }
 
   function normalizeBlack(raw) {
-    var out = { choices: {} };
-    if (!raw || typeof raw !== 'object' || !raw.choices || typeof raw.choices !== 'object' || Array.isArray(raw.choices)) return out;
-    D.story.black.scenes.forEach(function (scene) {
-      var id = raw.choices[scene.id];
-      if (typeof id === 'string' && scene.options.some(function (o) { return o.id === id; })) out.choices[scene.id] = id;
-    });
-    return out;
+    return { choices: normalizeSceneChoices(D.story.black.scenes, raw && raw.choices) };
   }
 
   function normalizeRed(raw) {
-    var out = { choices: {} };
-    if (!raw || typeof raw !== 'object' || !raw.choices || typeof raw.choices !== 'object' || Array.isArray(raw.choices)) return out;
-    D.story.red.scenes.forEach(function (scene) {
-      var id = raw.choices[scene.id];
-      if (typeof id === 'string' && scene.options.some(function (o) { return o.id === id; })) out.choices[scene.id] = id;
-    });
-    return out;
+    return { choices: normalizeSceneChoices(D.story.red.scenes, raw && raw.choices) };
   }
 
   function normalizeYellow(raw) {
     var out = { choices: {}, route: '' };
     if (!raw || typeof raw !== 'object') return out;
-    var route = typeof raw.route === 'string' && D.story.yellow.routes[raw.route] ? raw.route : '';
+    var data = D.story.yellow;
+    var rawChoices = raw.choices && typeof raw.choices === 'object' && !Array.isArray(raw.choices) ? raw.choices : {};
+    var branch = data.start.filter(function (s) { return s.id === 'jalur'; })[0];
+    var branchChoice = branch && typeof rawChoices.jalur === 'string'
+      ? branch.options.filter(function (o) { return o.id === rawChoices.jalur; })[0]
+      : null;
+    var route = typeof raw.route === 'string' && data.routes[raw.route]
+      ? raw.route
+      : branchChoice && branchChoice.route && data.routes[branchChoice.route] ? branchChoice.route : '';
     out.route = route;
-    var scenes = D.story.yellow.start.slice();
-    if (route) scenes = scenes.concat(D.story.yellow.routes[route].scenes, [D.story.yellow.final]);
-    if (raw.choices && typeof raw.choices === 'object' && !Array.isArray(raw.choices)) {
-      scenes.forEach(function (scene) {
-        var id = raw.choices[scene.id];
-        if (typeof id === 'string' && scene.options.some(function (o) { return o.id === id; })) out.choices[scene.id] = id;
-      });
+    var scenes = data.start.slice();
+    if (route) scenes = scenes.concat(data.routes[route].scenes, [data.final]);
+    var source = {};
+    Object.keys(rawChoices).forEach(function (key) { source[key] = rawChoices[key]; });
+    if (route && branch) {
+      var routeOpt = branch.options.filter(function (o) { return o.route === route; })[0];
+      if (routeOpt) source.jalur = routeOpt.id;
     }
+    out.choices = normalizeSceneChoices(scenes, source);
     return out;
   }
 
@@ -162,12 +173,7 @@
     var out = {};
     D.story.colorArcs.forEach(function (arc) {
       var source = raw && raw[arc.id] && raw[arc.id].choices;
-      out[arc.id] = { choices: {} };
-      if (!source || typeof source !== 'object' || Array.isArray(source)) return;
-      arc.scenes.forEach(function (scene) {
-        var id = source[scene.id];
-        if (typeof id === 'string' && scene.options.some(function (o) { return o.id === id; })) out[arc.id].choices[scene.id] = id;
-      });
+      out[arc.id] = { choices: normalizeSceneChoices(arc.scenes, source) };
     });
     return out;
   }
@@ -389,7 +395,7 @@
       case 'red_manusia': return !!redEnding() && redEnding().id === 'manusia';
       case 'red_institusi': return !!redEnding() && redEnding().id === 'institusi';
       case 'red_tertutup': return !!redEnding() && redEnding().id === 'tertutup';
-      case 'yellow_done': return yellowDoneCount() === yellowSequence().length;
+      case 'yellow_done': return yellowComplete();
       case 'yellow_kembali': return !!yellowEnding() && yellowEnding().id === 'kembali';
       case 'yellow_damai': return !!yellowEnding() && yellowEnding().id === 'damai';
       case 'yellow_kertas': return !!yellowEnding() && yellowEnding().id === 'kertas';
@@ -901,6 +907,10 @@
     var index = -1;
     scenes.forEach(function (scene, i) { if (scene.id === sceneId) index = i; });
     if (index < 0) return;
+    if (storyDoneCount() < D.story.chapters.length) {
+      toast('Selesaikan delapan tahap karier dulu.', 'bad');
+      return;
+    }
     if (index !== shadowDoneCount()) {
       toast('Selesaikan adegan sebelumnya dulu.', 'bad');
       return;
@@ -1133,6 +1143,20 @@
     return yellowSequence().filter(function (scene) { return !!choices[scene.id]; }).length;
   }
 
+  function yellowTotalCount() {
+    var data = D.story.yellow;
+    if (state.yellow && state.yellow.route && data.routes[state.yellow.route]) return yellowSequence().length;
+    var maxRoute = 0;
+    Object.keys(data.routes).forEach(function (key) {
+      maxRoute = Math.max(maxRoute, data.routes[key].scenes.length);
+    });
+    return data.start.length + maxRoute + 1;
+  }
+
+  function yellowComplete() {
+    return !!yellowEnding();
+  }
+
   function yellowScores() {
     var scores = { mandat: 0, komunitas: 0 };
     yellowSequence().forEach(function (scene) {
@@ -1205,7 +1229,8 @@
     var scores = yellowScores();
     var endingHtml = ending
       ? '<div class="shadow-ending"><p class="story-beat-label">Akhir Berkas Kuning · ' + ending.title + '</p><p>' + ending.text + '</p><p class="shadow-traits">Mandat ' + scores.mandat + ' · Warga ' + scores.komunitas + '</p></div>'
-      : '<p class="shadow-progress">' + done + '/' + seq.length + ' adegan aktif selesai. Pilih jalur untuk membuka dua adegan berikutnya.</p>';
+      : '<p class="shadow-progress">' + done + '/' + yellowTotalCount() + ' adegan aktif selesai. ' +
+        (state.yellow.route ? 'Lanjutkan adegan berikutnya untuk membuka akhir berkas.' : 'Pilih jalur untuk membuka dua adegan berikutnya.') + '</p>';
     var redRoute = redEnding();
     var intro = data.introByEnding && redRoute && data.introByEnding[redRoute.id] ? data.introByEnding[redRoute.id] : data.intro;
     return '<div class="shadow-intro"><p>' + intro + '</p><p class="shadow-legend">Jalur: Litigasi · Negosiasi · Mediasi</p></div>' +
@@ -1216,12 +1241,26 @@
 
   function chooseYellow(sceneId, optionId) {
     var data = D.story.yellow;
+    if (redDoneCount() < D.story.red.scenes.length) {
+      toast('Selesaikan Berkas Merah dulu.', 'bad');
+      return;
+    }
     if (sceneId === 'jalur') {
-      if (state.yellow.route) return;
       var branch = data.start.filter(function (s) { return s.id === 'jalur'; })[0];
+      var branchIndex = -1;
+      data.start.forEach(function (s, i) { if (s.id === 'jalur') branchIndex = i; });
       var routeOpt = branch ? branch.options.filter(function (o) { return o.id === optionId; })[0] : null;
       if (!routeOpt || !routeOpt.route || !data.routes[routeOpt.route]) return;
-      state.yellow.route = routeOpt.route;
+      if (yellowDoneCount() < branchIndex) {
+        toast('Selesaikan adegan sebelumnya dulu.', 'bad');
+        return;
+      }
+      if (state.yellow.route && state.yellow.route !== routeOpt.route) {
+        toast('Jalur sudah dipilih.', 'bad');
+        return;
+      }
+      if (state.yellow.route && state.yellow.choices.jalur) return;
+      if (!state.yellow.route) state.yellow.route = routeOpt.route;
       state.yellow.choices.jalur = routeOpt.id;
       save();
       var fresh = awardBadges();
@@ -1263,7 +1302,7 @@
     var index = -1;
     arcs.forEach(function (arc, i) { if (arc.id === id) index = i; });
     if (index < 0) return false;
-    if (index === 0) return yellowDoneCount() === yellowSequence().length;
+    if (index === 0) return yellowComplete();
     var prev = arcs[index - 1];
     return arcDone(prev.id) === prev.scenes.length;
   }
@@ -1411,7 +1450,7 @@
       '<div class="story-integrity">' +
         '<div class="story-integrity-head"><span>Jejak Integritas</span><strong>' + state.integrity + '/100</strong></div>' +
         '<div class="story-meter"><span style="width:' + state.integrity + '%"></span></div>' +
-        '<p>' + (state.prestige ? 'Prestise ' + state.prestige + ' · ' : '') + dilemmaDoneCount() + '/' + D.story.dilemmas.length + ' dilema diputuskan · Berkas Bayangan <strong>' + shadowDoneCount() + '/4</strong> · Berkas Hitam <strong>' + blackDoneCount() + '/5</strong> · Berkas Merah <strong>' + redDoneCount() + '/6</strong> · Berkas Kuning <strong>' + yellowDoneCount() + '/' + yellowSequence().length + '</strong> · Berkas Warna <strong>' + colorComplete + '/' + D.story.colorArcs.length + '</strong> · akhir saat ini: <strong>' + endingLabel(ending) + '</strong></p>' +
+        '<p>' + (state.prestige ? 'Prestise ' + state.prestige + ' · ' : '') + dilemmaDoneCount() + '/' + D.story.dilemmas.length + ' dilema diputuskan · Berkas Bayangan <strong>' + shadowDoneCount() + '/4</strong> · Berkas Hitam <strong>' + blackDoneCount() + '/5</strong> · Berkas Merah <strong>' + redDoneCount() + '/6</strong> · Berkas Kuning <strong>' + yellowDoneCount() + '/' + yellowTotalCount() + '</strong> · Berkas Warna <strong>' + colorComplete + '/' + D.story.colorArcs.length + '</strong> · akhir saat ini: <strong>' + endingLabel(ending) + '</strong></p>' +
         '<p class="story-route-status">Cabang: <strong>' + (branchInfo('route', state.route) ? branchInfo('route', state.route).title : 'Belum dipilih') + '</strong> · Strategi: <strong>' + (branchInfo('strategy', state.strategy) ? branchInfo('strategy', state.strategy).title : 'Belum dipilih') + '</strong></p>' +
       '</div>' +
       '<div class="story-prologue">' +
@@ -1434,7 +1473,7 @@
       '<div>' + blackHtml() + '</div>' +
       '<h3 id="story-red">Berkas Merah <span class="count-chip">' + redDoneCount() + '/06</span><span class="file-color-note">Merah Muda · Pidsus</span></h3>' +
       '<div>' + redHtml() + '</div>' +
-      '<h3 id="story-yellow">Berkas Kuning <span class="count-chip">' + yellowDoneCount() + '/' + yellowSequence().length + '</span><span class="file-color-note">Kuning Muda · Datun</span></h3>' +
+      '<h3 id="story-yellow">Berkas Kuning <span class="count-chip">' + yellowDoneCount() + '/' + yellowTotalCount() + '</span><span class="file-color-note">Kuning Muda · Datun</span></h3>' +
       '<div>' + yellowHtml() + '</div>' +
       D.story.colorArcs.map(function (arc) {
         return '<h3 id="story-' + arc.id + '">' + arc.title + ' <span class="count-chip">' + arcDone(arc.id) + '/' + arc.scenes.length + '</span><span class="file-color-note">' + arc.jenjang + ' · ' + arc.color + ' · ' + arc.bidang + '</span></h3>' +
@@ -1900,9 +1939,18 @@
     if (typeof modalEl.showModal === 'function') modalEl.showModal();
     else modalEl.setAttribute('open', '');
   }
+  function refreshActiveScreen() {
+    var mapScreen = document.getElementById('screen-map');
+    if (mapScreen && mapScreen.classList.contains('is-active')) { renderMap(); return; }
+    var finalScreen = document.getElementById('screen-final');
+    if (finalScreen && finalScreen.classList.contains('is-active')) renderFinal();
+  }
+
   function closeModal() {
+    var wasOpen = !!(modalEl && (modalEl.open || modalEl.hasAttribute('open')));
     if (typeof modalEl.close === 'function') modalEl.close();
     else modalEl.removeAttribute('open');
+    if (wasOpen) refreshActiveScreen();
   }
 
   /* ---------------- kerangka tahap ---------------- */
@@ -2120,7 +2168,7 @@
     }
 
     function tick() {
-      if (finished || modalOpen()) return;
+      if (finished || locked || modalOpen()) return;
       remaining -= 0.1;
       if (remaining <= 0) {
         remaining = 0;
@@ -2712,7 +2760,7 @@
         Sound.match();
         document.getElementById('s4-pairs').textContent = matched;
         document.getElementById('mem-pairs').textContent = matched;
-        if (matched === D.pairs.length) finishTimer = setTimeout(finish, 700);
+        if (matched === D.pairs.length) { locked = true; finishTimer = setTimeout(finish, 700); }
       } else {
         mismatches++;
         document.getElementById('s4-miss').textContent = mismatches;
@@ -2735,7 +2783,7 @@
     }
 
     function tick() {
-      if (finished || modalOpen()) return;
+      if (finished || locked || modalOpen()) return;
       remaining -= 0.1;
       if (remaining <= 0) {
         remaining = 0;
@@ -2878,7 +2926,7 @@
     }
 
     function tick() {
-      if (finished || modalOpen()) return;
+      if (finished || locked || modalOpen()) return;
       remaining -= 0.1;
       if (remaining <= 0) {
         remaining = 0;
@@ -3066,7 +3114,7 @@
     }
 
     function tick() {
-      if (finished || modalOpen()) return;
+      if (finished || locked || modalOpen()) return;
       remaining -= 0.1;
       if (remaining <= 0) {
         remaining = 0;
@@ -4311,7 +4359,7 @@
           '<p class="final-cert-line">Program Edukasi JAKSA: Penjaga Keadilan · ' + new Date().toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' }) + '</p>' +
           '<div class="final-predikat">Predikat <strong>' + pred.name + '</strong> · ' + pred.desc + '</div>' +
           '<div class="final-score"><strong>' + total + '</strong><span>/ ' + max + ' poin</span></div>' +
-          '<p class="final-meta">Lencana <strong>' + state.badges.length + '/' + D.badges.length + '</strong> · Operasi I <strong>' + specialMeta + '</strong> · Operasi II <strong>' + specialMeta2 + '</strong> · Sidang Agung <strong>' + agungMeta + '</strong> · Tantangan harian <strong>' + state.stats.dailyCount + '</strong> · Streak <strong>' + currentStreak() + ' hari</strong> · Integritas <strong>' + state.integrity + '/100</strong>' + (state.prestige ? ' · Prestise <strong>' + state.prestige + '</strong>' : '') + (state.route ? ' · Jalur <strong>' + branchInfo('route', state.route).title + '</strong>' : '') + (state.strategy ? ' · Strategi <strong>' + branchInfo('strategy', state.strategy).title + '</strong>' : '') + ' · Berkas Bayangan <strong>' + shadowDoneCount() + '/4' + (shadowEnding() ? ' · ' + shadowEnding().title : '') + '</strong>' + ' · Berkas Hitam <strong>' + blackDoneCount() + '/5' + (blackEnding() ? ' · ' + blackEnding().title : '') + '</strong>' + ' · Berkas Merah <strong>' + redDoneCount() + '/6' + (redEnding() ? ' · ' + redEnding().title : '') + '</strong>' + ' · Berkas Kuning <strong>' + yellowDoneCount() + '/' + yellowSequence().length + (yellowEnding() ? ' · ' + yellowEnding().title : '') + '</strong>' + ' · Berkas Warna <strong>' + colorComplete + '/' + D.story.colorArcs.length + '</strong>' + '</p>' +
+          '<p class="final-meta">Lencana <strong>' + state.badges.length + '/' + D.badges.length + '</strong> · Operasi I <strong>' + specialMeta + '</strong> · Operasi II <strong>' + specialMeta2 + '</strong> · Sidang Agung <strong>' + agungMeta + '</strong> · Tantangan harian <strong>' + state.stats.dailyCount + '</strong> · Streak <strong>' + currentStreak() + ' hari</strong> · Integritas <strong>' + state.integrity + '/100</strong>' + (state.prestige ? ' · Prestise <strong>' + state.prestige + '</strong>' : '') + (state.route ? ' · Jalur <strong>' + branchInfo('route', state.route).title + '</strong>' : '') + (state.strategy ? ' · Strategi <strong>' + branchInfo('strategy', state.strategy).title + '</strong>' : '') + ' · Berkas Bayangan <strong>' + shadowDoneCount() + '/4' + (shadowEnding() ? ' · ' + shadowEnding().title : '') + '</strong>' + ' · Berkas Hitam <strong>' + blackDoneCount() + '/5' + (blackEnding() ? ' · ' + blackEnding().title : '') + '</strong>' + ' · Berkas Merah <strong>' + redDoneCount() + '/6' + (redEnding() ? ' · ' + redEnding().title : '') + '</strong>' + ' · Berkas Kuning <strong>' + yellowDoneCount() + '/' + yellowTotalCount() + (yellowEnding() ? ' · ' + yellowEnding().title : '') + '</strong>' + ' · Berkas Warna <strong>' + colorComplete + '/' + D.story.colorArcs.length + '</strong>' + '</p>' +
           '<div class="final-story"><p class="story-beat-label">Epilog · ' + endingLabel(ending) + '</p><p>' + ending.short + (branchEndText('route') ? ' ' + branchEndText('route') : '') + (branchEndText('strategy') ? ' ' + branchEndText('strategy') : '') + '</p></div>' +
         '</div>' +
         '<div class="stage-bars">' + D.stages.map(function (s, i) {
@@ -4760,9 +4808,10 @@
     modalEl.addEventListener('click', function (ev) {
       if (ev.target === modalEl) closeModal();
     });
+    modalEl.addEventListener('close', refreshActiveScreen);
 
     document.addEventListener('keydown', function (ev) {
-      if (modalEl.open) return;
+      if (modalOpen()) return;
       if (currentKeyHandler) currentKeyHandler(ev);
     });
 
