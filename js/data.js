@@ -25,7 +25,7 @@ window.GAME_DATA = {
   story: {
     title: 'Jejak Keadilan',
     subtitle: 'Berkas Nusa Karya',
-    tagline: 'Satu laporan dari desa, delapan posisi playable, sembilan jenjang fungsional, tiga jalur investigasi, tiga strategi akhir, Berkas Bayangan, Berkas Hitam, Berkas Merah, Berkas Kuning, Berkas Biru, Berkas Hijau, Berkas Kuning Tua, Berkas Merah Tua, Berkas Putih, Berkas Buronan, Berkas Tikus Kantor, Berkas Audit Total, Berkas Sidang Jaringan, Berkas Banding, Berkas Dakwaan 2026, Berkas Labirin Korporasi, Berkas Saksi 07, Berkas Kebenaran yang Tertunda, Berkas Sungai yang Mati, Berkas Protokol Nol, Berkas Rantai Emas, Berkas Ruang Gelap, Berkas Laut yang Dibeli, dan pilihan-pilihan yang menentukan akhir cerita.',
+    tagline: 'Satu laporan dari desa, delapan posisi playable, sembilan jenjang fungsional, tiga jalur investigasi, tiga strategi akhir, Berkas Bayangan, Berkas Hitam, Berkas Merah, Berkas Kuning, Berkas Biru, Berkas Hijau, Berkas Kuning Tua, Berkas Merah Tua, Berkas Putih, Berkas Buronan, Berkas Tikus Kantor, Berkas Audit Total, Berkas Sidang Jaringan, Berkas Banding, Berkas Dakwaan 2026, Berkas Labirin Korporasi, Berkas Saksi 07, Berkas Kebenaran yang Tertunda, Berkas Sungai yang Mati, Berkas Protokol Nol, Berkas Rantai Emas, Berkas Ruang Gelap, Berkas Laut yang Dibeli, Berkas Labirin Kristal, dan pilihan-pilihan yang menentukan akhir cerita.',
     disclaimer: 'Cerita fiktif untuk edukasi. Nama, tempat, dan peristiwa tidak merujuk orang atau instansi nyata.',
     prologue: {
       label: 'Prolog · Senin, 05.40',
@@ -1524,6 +1524,10 @@ window.GAME_DATA = {
     { id: 'laut_kembali', name: 'Laut yang Kembali', icon: 'shield', desc: 'Seimbangkan ketelitian dan keberanian di Berkas Laut yang Dibeli.' },
     { id: 'laut_pelabuhan', name: 'Kemenangan di Pelabuhan', icon: 'doc', desc: 'Akhiri Berkas Laut yang Dibeli dengan kemenangan hukum tanpa pemulihan laut.' },
     { id: 'laut_hilang', name: 'Laut yang Hilang', icon: 'alert', desc: 'Akhiri Berkas Laut yang Dibeli dengan keberanian tanpa pembuktian yang cukup.' },
+    { id: 'kristal_done', name: 'Berkas Labirin Kristal', icon: 'folder', desc: 'Selesaikan delapan belas adegan Berkas Merah Muda: Labirin Kristal.' },
+    { id: 'kristal_terang', name: 'Labirin yang Terbongkar', icon: 'shield', desc: 'Seimbangkan ketelitian dan keadilan di Berkas Labirin Kristal.' },
+    { id: 'kristal_kertas', name: 'Kemenangan di Laboratorium', icon: 'doc', desc: 'Akhiri Berkas Labirin Kristal dengan pembuktian kuat tanpa pemulihan utuh.' },
+    { id: 'kristal_pecah', name: 'Labirin yang Pecah', icon: 'alert', desc: 'Akhiri Berkas Labirin Kristal dengan keyakinan tanpa rantai bukti yang cukup.' },
     { id: 'glossary_reader', name: 'Pembelajar', icon: 'book', desc: 'Buka Glosarium Adhyaksa.' }
   ],
 
@@ -1734,6 +1738,9 @@ window.GAME_DATA = {
     { term: 'IUU Fishing', tag: 'Perikanan', def: 'Illegal, unreported, and unregulated fishing: penangkapan ikan yang melanggar hukum, tidak dilaporkan, atau tidak diatur. Sering melibatkan kapal asing, transshipment, dan dokumen palsu.' },
     { term: 'Transshipment', tag: 'Perikanan', def: 'Pemindahan hasil tangkapan dari kapal penangkap ke kapal pengangkut di laut. Tanpa izin dan laporan, praktik ini menyembunyikan asal tangkapan.' },
     { term: 'VMS', tag: 'Perikanan', def: 'Vessel Monitoring System: sistem pemantauan kapal yang mengirim posisi secara berkala. Kesenjangan data dapat menunjukkan AIS dimatikan atau kapal keluar jalur.' },
+    { term: 'Prekursor Narkotika', tag: 'Narkotika', def: 'Bahan atau zat yang dapat digunakan untuk membuat narkotika. Penguasaan, produksi, atau pengedarannya tanpa hak diatur dalam UU Narkotika Pasal 129.' },
+    { term: 'Controlled Delivery', tag: 'Narkotika', def: 'Pengiriman barang yang diawasi aparat, dibiarkan berjalan agar jaringan penerima terungkap, dengan pencatatan dan pengamanan ketat.' },
+    { term: 'Rehabilitasi', tag: 'Narkotika', def: 'Pemulihan kesehatan bagi penyalah guna narkotika. UU Narkotika Pasal 54, 55, dan 103 mengatur rehabilitasi medis dan sosial.' },
     { term: 'UU Penyesuaian Pidana', tag: 'Hukum 2026', def: 'UU No. 1 Tahun 2026 yang menyesuaikan ancaman pidana dengan KUHP 2023. Pidana minimum khusus dihapus, kecuali untuk HAM berat, terorisme, korupsi, dan pencucian uang.' }
   ],
 
@@ -1811,7 +1818,8 @@ window.GAME_DATA = {
       { h: '35. Berkas Protokol Nol', p: 'Berkas Merah Muda: Protokol Nol adalah arc empat belas adegan tentang bukti elektronik, deepfake, ransomware, rantai kustodi, autentikasi (Pasal 235 dan 242 KUHAP), dan batas antara keyakinan dan pembuktian. Nilai Ketelitian Forensik dan Keadilan menentukan tiga akhir.' },
       { h: '36. Berkas Rantai Emas', p: 'Berkas Merah Muda: Rantai Emas adalah arc lima belas adegan tentang korupsi pengadaan, penyamaran aset, TPPU, chat terenkripsi, perusahaan cangkang, dan pembuktian berlapis. Nilai Ketelitian Pembuktian dan Keadilan menentukan tiga akhir.' },
       { h: '37. Berkas Ruang Gelap', p: 'Berkas Merah Muda: Ruang Gelap adalah arc enam belas adegan tentang mafia peradilan, suap panitera, penyadapan, saksi berbalik, konflik kepentingan, dan integritas penuntutan. Nilai Integritas dan Keadilan menentukan tiga akhir.' },
-      { h: '38. Berkas Laut yang Dibeli', p: 'Berkas Biru: Laut yang Dibeli adalah arc tujuh belas adegan tentang illegal fishing, SIPI palsu, transshipment, VMS, citra satelit, awak kapal, dan pertanggungjawaban korporasi. Nilai Ketelitian dan Keberanian menentukan tiga akhir.' }
+      { h: '38. Berkas Laut yang Dibeli', p: 'Berkas Biru: Laut yang Dibeli adalah arc tujuh belas adegan tentang illegal fishing, SIPI palsu, transshipment, VMS, citra satelit, awak kapal, dan pertanggungjawaban korporasi. Nilai Ketelitian dan Keberanian menentukan tiga akhir.' },
+      { h: '39. Berkas Labirin Kristal', p: 'Berkas Merah Muda: Labirin Kristal adalah arc delapan belas adegan tentang pabrik narkotika sintetis, prekursor, controlled delivery, chat terenkripsi, korban ledakan, rehabilitasi, dan TPPU narkotika. Nilai Ketelitian dan Keadilan menentukan tiga akhir.' }
     ],
     legalUpdates: {
       intro: 'Per 2 Januari 2026, Indonesia memakai KUHP baru dan KUHAP baru. Game ini memakai rujukan berikut, termasuk hukum lingkungan, agar cerita dan kuis tidak tertinggal dari hukum positif.',
@@ -1912,6 +1920,21 @@ window.GAME_DATA = {
           ],
           source: 'https://peraturan.bpk.go.id/Details/45350/uu-no-31-tahun-1999',
           sourceLabel: 'JDIH BPK — UU 31/1999'
+        },
+        {
+          law: 'UU No. 35 Tahun 2009 tentang Narkotika',
+          effective: 'Berlaku',
+          points: [
+            'Pasal 114: menawarkan, menjual, membeli, atau menjadi perantara Narkotika Golongan I.',
+            'Pasal 129: memiliki, memproduksi, mengedarkan, atau mengangkut Prekursor Narkotika untuk pembuatan narkotika.',
+            'Pasal 132: percobaan atau permufakatan jahat dipidana sama dengan tindak pidana pokoknya.',
+            'Pasal 130: korporasi yang melakukan tindak pidana narkotika dapat dikenai denda tiga kali lipat dan pencabutan izin usaha.',
+            'Pasal 138: menghalang-halangi penyidikan, penuntutan, atau pemeriksaan narkotika dapat dipidana.',
+            'Pasal 137: menempatkan, menyembunyikan, atau mentransfer harta hasil tindak pidana Narkotika.',
+            'Pasal 54, 55, dan 103: rehabilitasi medis dan sosial bagi penyalah guna.'
+          ],
+          source: 'https://peraturan.bpk.go.id/Details/38776/uu-no-35-tahun-2009',
+          sourceLabel: 'JDIH BPK — UU 35/2009'
         },
         {
           law: 'UU No. 45 Tahun 2009 tentang Perikanan',

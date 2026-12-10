@@ -1955,6 +1955,202 @@
         { id: 'hilang', title: 'Laut yang Hilang', text: 'Investasi dan lapangan kerja dipertahankan, tetapi kapal ilegal kembali berlayar. Laut yang dibeli tidak pernah benar-benar menjadi milik publik. Kerugian negara dan ekosistem berlanjut tanpa penjaga.' }
       ],
       disclaimer: 'Berkas Biru: Laut yang Dibeli adalah cerita fiktif untuk edukasi hukum. Tidak merujuk orang atau instansi nyata, dan bukan nasihat hukum.'
+    },
+    {
+      id: 'kristal', title: 'Berkas Merah Muda: Labirin Kristal', color: 'Merah Muda', bidang: 'Pidana Khusus · Narkotika',
+      kicker: 'Berkas Lanjutan XXIV · Narkotika & Prekursor',
+      intro: 'Pukul 03.10, sebuah gudang di Kawasan Industri Nusa Karya terbakar. Di dalamnya ada drum pelarut, alat pemanas, dan kristal putih yang belum sempat dikemas. Satu pekerja terluka. Di luar pagar, truk prekursor menunggu. Delapan belas adegan menguji apakah jaringan narkotika bisa dibongkar tanpa merusak bukti, korban, dan keadilan itu sendiri.',
+      locked: 'Berkas Labirin Kristal terbuka setelah Berkas Laut yang Dibeli selesai.',
+      axes: ['ketelitian', 'keadilan'],
+      axisLabels: ['Ketelitian', 'Keadilan'],
+      scenes: [
+        {
+          id: 'pabrik', label: 'Adegan 01', title: 'Pabrik di Balik Pagar', place: 'Kawasan Industri · Dini Hari', time: 'Hari 1701 · 03.40',
+          text: 'Gudang berlabel “PT Nusa Aroma” terbakar. Di dalamnya ada reaktor sederhana, jeriken pelarut, dan nampan kristal. Bau kimia menyengat. Satu pekerja terjebak di belakang. Pemadam dan penyidik harus masuk tanpa merusak barang bukti.',
+          question: 'Apa tindakan pertama?',
+          options: [
+            { id: 'selamatkan', label: 'Selamatkan korban, isolasi area, dan dokumentasikan sebelum membersihkan.', result: 'Korban tertolong. Lokasi dan barang bukti terjaga untuk pemeriksaan.', ketelitian: 2, keadilan: 1 },
+            { id: 'padam', label: 'Padamkan api dan bersihkan gudang secepat mungkin.', result: 'Api padam. Namun banyak barang bukti dan jejak bahan kimia hilang bersama air.', ketelitian: 2, keadilan: 0 },
+            { id: 'kejar', label: 'Kejar truk yang melintas di luar pagar sebelum masuk gudang.', result: 'Truk dikejar. Namun korban di dalam gudang dan bukti lab terbengkalai.', ketelitian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'prekursor', label: 'Adegan 02', title: 'Prekursor', place: 'Gudang Belakang · Pagi', time: 'Hari 1701 · 08.20',
+          text: 'Di gudang belakang ada puluhan drum berlabel “bahan pewarna”. Segelnya baru, tetapi dokumen pengiriman menyebut nama bahan yang berbeda. Pasal 129 UU Narkotika mengatur penguasaan dan pengangkutan prekursor untuk pembuatan narkotika.',
+          question: 'Bagaimana kamu mengamankan drum itu?',
+          options: [
+            { id: 'sampel', label: 'Ambil sampel tiap drum, catat segel, dan minta uji laboratorium.', result: 'Isi drum teridentifikasi. Perbedaan label dan dokumen menjadi bukti awal.', ketelitian: 2, keadilan: 1 },
+            { id: 'segel', label: 'Segel ulang drum dan simpan tanpa mengambil sampel.', result: 'Drum aman. Namun tanpa uji, isinya belum bisa dipastikan.', ketelitian: 2, keadilan: 0 },
+            { id: 'bakar', label: 'Musnahkan drum agar tidak membahayakan warga.', result: 'Bahaya berkurang. Namun barang bukti dan asal-usul prekursor hilang.', ketelitian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'kimia', label: 'Adegan 03', title: 'Bau Kimia', place: 'Laboratorium Forensik · Siang', time: 'Hari 1702 · 13.10',
+          text: 'Ahli kimia menemukan residu pelarut dan kristal dengan pola yang konsisten dengan pembuatan narkotika sintetis. Ada juga alat yang biasa dipakai untuk kristalisasi. Namun satu sampel terkontaminasi tanah.',
+          question: 'Bagaimana kamu menilai temuan lab?',
+          options: [
+            { id: 'uji', label: 'Uji ulang sampel, pisahkan yang terkontaminasi, dan catat metode.', result: 'Hasil lebih kuat. Sampel yang bersih memberi gambaran sintesis yang jelas.', ketelitian: 2, keadilan: 1 },
+            { id: 'satu', label: 'Pakai satu hasil uji yang paling meyakinkan.', result: 'Kesimpulan cepat. Namun tanpa pembanding, hasil mudah diserang.', ketelitian: 2, keadilan: 0 },
+            { id: 'umum', label: 'Umumkan bahwa gudang itu pabrik narkotika sebelum uji lengkap.', result: 'Publik percaya. Namun klaim tanpa hasil lab final melemahkan perkara.', ketelitian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'korban', label: 'Adegan 04', title: 'Korban di Lantai', place: 'Rumah Sakit · Sore', time: 'Hari 1702 · 16.40',
+          text: 'Rudi, pekerja gudang, mengalami luka bakar dan gangguan pernapasan. Ia takut berbicara karena keluarganya diancam. Pasal 53 KUHAP memberi hak perlindungan saksi dan korban.',
+          question: 'Bagaimana kamu menangani Rudi?',
+          options: [
+            { id: 'lindungi', label: 'Koordinasikan perlindungan, jaga identitas, dan ambil keterangan resmi.', result: 'Rudi berani bicara. Ia menyebut nama mandor dan jadwal pengiriman drum.', ketelitian: 2, keadilan: 1 },
+            { id: 'tekan', label: 'Minta keterangan lengkap malam itu juga.', result: 'Keterangan didapat. Namun kondisi korban dan tekanan membuat kesaksian rapuh.', ketelitian: 2, keadilan: 0 },
+            { id: 'nama', label: 'Umumkan identitas Rudi agar publik melindunginya.', result: 'Publik simpati. Namun Rudi dan keluarganya menjadi sasaran.', ketelitian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'jaringan', label: 'Adegan 05', title: 'Jaringan Pasokan', place: 'Ruang Analisis · Malam', time: 'Hari 1704 · 20.30',
+          text: 'Drum prekursor berasal dari CV Sumber Kimia, distributor yang punya izin terbatas. Sebagian pengiriman dialihkan ke PT Nusa Aroma. Pemilik manfaat kedua perusahaan saling terkait.',
+          question: 'Bagaimana kamu memetakan pasokan?',
+          options: [
+            { id: 'petakan', label: 'Petakan izin, pembelian, pengiriman, dan pemilik manfaat.', result: 'Jalur prekursor terlihat. Perusahaan legal menjadi pintu masuk bahan terlarang.', ketelitian: 2, keadilan: 1 },
+            { id: 'formal', label: 'Cukup lihat nama perusahaan di dokumen pengiriman.', result: 'Nama didapat. Namun tanpa pemilik manfaat, jaringan bisa lolos.', ketelitian: 2, keadilan: 0 },
+            { id: 'tuding', label: 'Tuding CV Sumber Kimia tanpa menelusuri alurnya.', result: 'Publik puas. Namun tuduhan tanpa alur pasokan mudah dibantah.', ketelitian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'kurir', label: 'Adegan 06', title: 'Kurir', place: 'Pelabuhan · Siang', time: 'Hari 1706 · 12.20',
+          text: 'Truk pengangkut prekursor akan meninggalkan pelabuhan. Kamu bisa menyita sekarang, atau membiarkannya berjalan untuk melihat siapa penerimanya. Controlled delivery harus diawasi ketat dan dicatat.',
+          question: 'Bagaimana kamu mengikuti truk?',
+          options: [
+            { id: 'kendali', label: 'Lakukan controlled delivery, catat rute, dan siapkan penyitaan di tujuan.', result: 'Jaringan penerima terlihat. Truk dan muatan tetap dalam pengawasan.', ketelitian: 2, keadilan: 1 },
+            { id: 'sita', label: 'Sita truk sekarang juga sebelum meninggalkan pelabuhan.', result: 'Muatan aman. Namun penerima dan otak jaringan tidak terungkap.', ketelitian: 2, keadilan: 0 },
+            { id: 'lepas', label: 'Biarkan truk pergi tanpa pengawasan agar tidak menimbulkan kecurigaan.', result: 'Truk tidak curiga. Namun muatan bisa hilang dan tidak ada bukti yang tercatat.', ketelitian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'uang', label: 'Adegan 07', title: 'Uang Panas', place: 'Ruang Analisis Aset · Sore', time: 'Hari 1708 · 15.30',
+          text: 'Pembayaran prekursor dilakukan lewat transfer kecil ke beberapa rekening, lalu dibelanjakan untuk rumah dan kendaraan. Sebagian dibayar dengan aset kripto. Pasal 137 UU Narkotika mengatur harta hasil tindak pidana narkotika.',
+          question: 'Bagaimana kamu menelusuri uang?',
+          options: [
+            { id: 'alir', label: 'Petakan transfer, cocokkan waktu pembelian, dan identifikasi penerima manfaat.', result: 'Aliran uang terhubung ke pembelian prekursor dan gaya hidup pelaku.', ketelitian: 2, keadilan: 1 },
+            { id: 'saldo', label: 'Cukup tunjukkan saldo besar di rekening tersangka.', result: 'Angka mengejutkan. Namun saldo besar bukan bukti berasal dari narkotika.', ketelitian: 2, keadilan: 0 },
+            { id: 'beku', label: 'Bekukan semua rekening tanpa analisis transaksi.', result: 'Uang berhenti. Namun kaitan dengan jaringan belum terbukti.', ketelitian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'chat', label: 'Adegan 08', title: 'Chat Laboratorium', place: 'Laboratorium Forensik Digital · Malam', time: 'Hari 1710 · 21.10',
+          text: 'Dari ponsel mandor, tim menemukan grup “Labirin”. Isinya resep, jadwal produksi, dan pesanan kristal. Sebagian pesan dihapus. Autentikasi harus dilakukan sebelum chat dipakai.',
+          question: 'Bagaimana kamu mengautentikasi chat?',
+          options: [
+            { id: 'autentikasi', label: 'Buat image, cocokkan akun, metadata, dan kesaksian pemilik ponsel.', result: 'Chat terhubung ke perangkat dan akun nyata. Resep dan pesanan bisa dibaca utuh.', ketelitian: 2, keadilan: 1 },
+            { id: 'tangkapan', label: 'Gunakan tangkapan layar yang dikirim Rudi.', result: 'Pesan terlihat. Namun tanpa image, keasliannya mudah diserang.', ketelitian: 2, keadilan: 0 },
+            { id: 'bocor', label: 'Bocorkan chat ke media agar publik menekan jaringan.', result: 'Publik menekan. Namun autentikasi dan perlindungan saksi rusak.', ketelitian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'sampel', label: 'Adegan 09', title: 'Sampel', place: 'Laboratorium Narkotika · Pagi', time: 'Hari 1712 · 09.40',
+          text: 'Sampel kristal harus ditimbang, disegel, dan diuji. Ada risiko kontaminasi silang. Petugas laboratorium juga punya akses yang bisa menyalahgunakan hasil. Pasal 142 UU Narkotika mengatur pemalsuan hasil pengujian.',
+          question: 'Bagaimana kamu menjaga sampel?',
+          options: [
+            { id: 'rantai', label: 'Catat berat, segel, hash, dan serahkan ke lab independen dengan rantai kustodi.', result: 'Sampel terlacak. Hasil uji bisa dipertanggungjawabkan di sidang.', ketelitian: 2, keadilan: 1 },
+            { id: 'cepat', label: 'Kirim sampel ke lab tanpa menimbang atau menyegel.', result: 'Uji cepat. Namun berat dan keaslian sampel sulit dibuktikan.', ketelitian: 2, keadilan: 0 },
+            { id: 'buang', label: 'Buang sampel yang terkontaminasi dan gunakan sisanya.', result: 'Sampel bersih. Namun penghilangan sampel justru menimbulkan keraguan.', ketelitian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'ahli', label: 'Adegan 10', title: 'Ahli Sintesis', place: 'Ruang Sidang · Kursi Ahli', time: 'Hari 1720 · 10.00',
+          text: 'Ahli kimia menjelaskan jalur sintesis dan tingkat kemurnian. Ia menegaskan bahwa hasil lab tidak bisa menentukan siapa pemilik pabrik. Keterangan ahli harus dibatasi pada keahliannya.',
+          question: 'Bagaimana kamu menguji keterangan ahli?',
+          options: [
+            { id: 'batas', label: 'Minta ahli menjelaskan metode, tingkat kesalahan, dan batas kesimpulan.', result: 'Keterangan teruji. Pengadilan tahu mana yang ilmiah dan mana yang di luar keahlian.', ketelitian: 2, keadilan: 1 },
+            { id: 'gelar', label: 'Andalkan gelar ahli tanpa menguji metode.', result: 'Ahli tampak meyakinkan. Namun metode yang tidak diuji mudah dibantah.', ketelitian: 2, keadilan: 0 },
+            { id: 'emosi', label: 'Tekankan bahaya narkotika agar hakim percaya pada ahli.', result: 'Ruang sidang tersentuh. Namun keyakinan bukan pengganti pembuktian.', ketelitian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'pengguna', label: 'Adegan 11', title: 'Pengguna', place: 'Ruang Konseling · Sore', time: 'Hari 1722 · 16.20',
+          text: 'Maya, seorang penyalah guna, bersedia menjadi saksi. Ia mengenal kurir dan tempat transaksi. Namun ia juga berhak atas rehabilitasi. Pasal 127, 54, 55, dan 103 UU Narkotika membedakan penyalah guna dari pengedar.',
+          question: 'Bagaimana kamu menangani Maya?',
+          options: [
+            { id: 'rehab', label: 'Bedakan perannya, tawarkan rehabilitasi, dan lindungi sebagai saksi.', result: 'Maya mendapat pemulihan dan berani bersaksi. Keterangannya menguatkan jaringan.', ketelitian: 2, keadilan: 1 },
+            { id: 'tahan', label: 'Tahan Maya sebagai tersangka agar ia cepat bicara.', result: 'Keterangan didapat. Namun hak rehabilitasi dan kredibilitas kesaksian rusak.', ketelitian: 2, keadilan: 0 },
+            { id: 'lepas', label: 'Lepaskan Maya tanpa perlindungan atau rehabilitasi.', result: 'Maya bebas. Namun ia bisa diancam dan kembali ke jaringan.', ketelitian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'pembelaan', label: 'Adegan 12', title: 'Pembelaan', place: 'Ruang Sidang · Meja Pembela', time: 'Hari 1725 · 09.30',
+          text: 'Pembela menyerang sampel, chat, dan keterangan ahli. Mereka menyebut sampel terkontaminasi, chat tidak autentik, dan ahli tidak netral. Pasal 235 ayat (5) KUHAP memberi hakim menilai autentikasi dan perolehan bukti.',
+          question: 'Bagaimana kamu menjawab?',
+          options: [
+            { id: 'jawab', label: 'Jawab dengan rantai kustodi, hash, dan uji ulang independen.', result: 'Keberatan diuji satu per satu. Bukti yang sah tetap berdiri.', ketelitian: 2, keadilan: 1 },
+            { id: 'serang', label: 'Serang pembela sebagai bagian dari jaringan narkotika.', result: 'Ruang sidang memanas. Namun tuduhan tanpa bukti melemahkan posisi jaksa.', ketelitian: 2, keadilan: 0 },
+            { id: 'mundur', label: 'Tarik semua bukti lab agar perkara cepat selesai.', result: 'Konflik mereda. Namun perkara kehilangan bukti utama.', ketelitian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'korporasi', label: 'Adegan 13', title: 'Korporasi', place: 'Ruang Analisis Korporasi · Siang', time: 'Hari 1728 · 11.40',
+          text: 'PT Nusa Aroma memiliki izin usaha dan NPWP. Gudangnya disewa atas nama perusahaan. Pemilik manfaatnya menerima keuntungan dari penjualan kristal. Pasal 130 UU Narkotika mengatur pidana korporasi dengan denda tiga kali lipat.',
+          question: 'Bagaimana kamu membuktikan peran korporasi?',
+          options: [
+            { id: 'korporasi', label: 'Hubungkan izin, sewa, rekening, dan keputusan pemilik manfaat.', result: 'Korporasi tidak bisa berlindung di balik mandor. Pertanggungjawaban menjadi berlapis.', ketelitian: 2, keadilan: 1 },
+            { id: 'mandor', label: 'Cukup jerat mandor dan pekerja lapangan.', result: 'Perkara cepat. Namun pemilik dan perusahaan tetap aman.', ketelitian: 2, keadilan: 0 },
+            { id: 'cabut', label: 'Cabut izin perusahaan tanpa proses pidana.', result: 'Perusahaan berhenti. Namun pelaku dan keuntungannya tidak dipertanggungjawabkan.', ketelitian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'ledakan', label: 'Adegan 14', title: 'Ledakan', place: 'Rekonstruksi Gudang · Sore', time: 'Hari 1730 · 15.10',
+          text: 'Rekonstruksi menunjukkan ledakan berasal dari pelarut yang disimpan dekat pemanas. Ada juga bukti bahwa mandor menyuruh pekerja memindahkan drum sebelum petugas datang. Pasal 138 UU Narkotika melarang menghalang-halangi penyidikan.',
+          question: 'Bagaimana kamu menangani perusakan bukti?',
+          options: [
+            { id: 'rekonstruksi', label: 'Dokumentasikan rekonstruksi, cocokkan saksi, dan jerat perintangan secara terpisah.', result: 'Ledakan dan perintangan terbukti. Masing-masing perbuatan punya dasar.', ketelitian: 2, keadilan: 1 },
+            { id: 'abaikan', label: 'Fokus pada narkotika dan abaikan perintangan.', result: 'Perkara utama jalan. Namun perusakan bukti dan keselamatan pekerja luput.', ketelitian: 2, keadilan: 0 },
+            { id: 'tuding', label: 'Tuding mandor sebagai satu-satunya penyebab tanpa rekonstruksi.', result: 'Publik puas. Namun tanpa rekonstruksi, penyebab dan peran aktor lain kabur.', ketelitian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'putusan', label: 'Adegan 15', title: 'Putusan', place: 'Pengadilan Negeri · Ruang Sidang', time: 'Hari 1760 · 09.00',
+          text: 'Majelis hakim membacakan putusan. Mandor, pemilik, dan korporasi dinyatakan terbukti. Kristal, prekursor, dan harta hasil kejahatan menjadi objek perampasan. Pasal 137 dan Pasal 130 UU Narkotika memperberat pertanggungjawaban.',
+          question: 'Apa yang kamu minta?',
+          options: [
+            { id: 'lengkap', label: 'Pidana pokok, denda korporasi, perampasan aset, dan rehabilitasi korban.', result: 'Putusan menyentuh hukuman, pemulihan aset, dan pemulihan manusia.', ketelitian: 2, keadilan: 1 },
+            { id: 'berat', label: 'Pidana maksimal saja; aset dan rehabilitasi diurus belakangan.', result: 'Hukuman terlihat tegas. Namun keuntungan jaringan dan korban terlantar.', ketelitian: 2, keadilan: 0 },
+            { id: 'ringan', label: 'Terima hukuman ringan agar kasus cepat selesai.', result: 'Proses cepat. Namun jaringan dan keuntungannya tetap hidup.', ketelitian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'rehabilitasi', label: 'Adegan 16', title: 'Rehabilitasi', place: 'Balai Rehabilitasi · Pagi', time: 'Hari 1770 · 08.30',
+          text: 'Maya menjalani rehabilitasi. Ia bukan pengedar, tetapi tetap penyalah guna. Di sisi lain, korban ledakan masih berjuang dengan biaya pengobatan. Keadilan harus membedakan keduanya tanpa melupakan korban.',
+          question: 'Apa yang kamu dorong?',
+          options: [
+            { id: 'pulih', label: 'Rehabilitasi untuk penyalah guna, perlindungan korban, dan pemulihan biaya.', result: 'Keadilan tidak hanya menghukum, tetapi juga memulihkan orang.', ketelitian: 2, keadilan: 1 },
+            { id: 'hukum', label: 'Fokus pada hukuman pelaku; rehabilitasi dianggap urusan sosial.', result: 'Hukuman jelas. Namun penyalah guna dan korban tidak mendapat pemulihan.', ketelitian: 2, keadilan: 0 },
+            { id: 'bebas', label: 'Bebaskan semua penyalah guna tanpa program rehabilitasi.', result: 'Tidak ada penahanan. Namun tanpa pemulihan, mereka rentan kembali.', ketelitian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'jaringan_lanjut', label: 'Adegan 17', title: 'Jaringan', place: 'Ruang Kerja Pidsus · Malam', time: 'Hari 1780 · 21.20',
+          text: 'Dari chat dan aliran uang, terlihat pemasok prekursor di luar negeri. Ada percobaan pengiriman berikutnya. Pasal 132 UU Narkotika menjangkau permufakatan jahat, dan Pasal 145 menjangkau tindak pidana di luar wilayah Indonesia.',
+          question: 'Bagaimana kamu menindaklanjuti jaringan?',
+          options: [
+            { id: 'lanjut', label: 'Kirim permintaan bantuan hukum, awasi pengiriman, dan bangun perkara baru.', result: 'Jaringan lintas negara terpetakan. Perkara tidak berhenti pada satu gudang.', ketelitian: 2, keadilan: 1 },
+            { id: 'tutup', label: 'Tutup perkara setelah putusan lokal.', result: 'Sumber daya hemat. Namun pemasok dan jaringan berikutnya tetap beroperasi.', ketelitian: 2, keadilan: 0 },
+            { id: 'serang', label: 'Umumkan nama pemasok asing tanpa bukti yang cukup.', result: 'Publik melihat keberanian. Namun klaim tanpa bukti merusak kerja sama internasional.', ketelitian: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'berkas', label: 'Adegan 18', title: 'Berkas Kristal', place: 'Ruang Kerja · Dini Hari', time: 'Hari 1800 · 02.10',
+          text: 'Di meja ada tiga berkas akhir. Satu membongkar labirin dan memulihkan korban; satu menang di laboratorium tetapi meninggalkan jaringan; satu menuntut dengan keyakinan tanpa rantai bukti. Bau kimia masih tertinggal di ingatan.',
+          question: 'Berkas mana yang kamu tanda tangani?',
+          options: [
+            { id: 'terang', label: 'Hukum jaringan, pulihkan aset, dan lindungi korban serta penyalah guna.', result: 'Labirin tidak sepenuhnya hilang, tetapi setiap langkah punya dasar dan arah pemulihan.', ketelitian: 2, keadilan: 1 },
+            { id: 'kertas', label: 'Menangkan perkara sekuat mungkin, tanpa rehabilitasi dan pencegahan.', result: 'Putusan terdengar tegas. Namun korban dan penyalah guna tetap rapuh.', ketelitian: 2, keadilan: 0 },
+            { id: 'pecah', label: 'Tuntut semua orang dengan keyakinan, meski bukti belum lengkap.', result: 'Publik melihat keberanian. Namun satu celah bisa meruntuhkan seluruh berkas.', ketelitian: 0, keadilan: 2 }
+          ]
+        }
+      ],
+      endings: [
+        { id: 'terang', title: 'Labirin yang Terbongkar', text: 'Mandor, pemilik, dan korporasi dihukum. Prekursor dan kristal disita, aset dirampas, korban dirawat, dan penyalah guna direhabilitasi. Jaringan berikutnya masih ada, tetapi labirin kehilangan satu dinding.' },
+        { id: 'kertas', title: 'Kemenangan di Laboratorium', text: 'Hasil uji dan putusan terdengar meyakinkan. Namun tanpa rehabilitasi, perlindungan korban, dan pengejaran jaringan, keadilan berhenti di ruang sidang. Labirin kembali dibangun di tempat lain.' },
+        { id: 'pecah', title: 'Labirin yang Pecah', text: 'Tim menuntut dengan keyakinan besar, tetapi rantai bukti tidak cukup. Pengadilan menemukan keraguan, korban tidak pulih, dan jaringan memanfaatkan celah. Keyakinan tanpa pembuktian memecah perkara.' }
+      ],
+      disclaimer: 'Berkas Merah Muda: Labirin Kristal adalah cerita fiktif untuk edukasi hukum. Tidak merujuk orang atau instansi nyata, dan bukan nasihat hukum.'
     }
   ];
 
