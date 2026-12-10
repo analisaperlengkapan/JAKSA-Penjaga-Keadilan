@@ -1538,7 +1538,7 @@
         },
         {
           id: 'berbalik', label: 'Adegan 11', title: 'Saksi Berbalik', place: 'Ruang Sidang · Siang', time: 'Hari 1240 · 13.20',
-          text: 'Sari menarik keterangannya. Ia mengaku diancam dan disuruh diam. Di sidang, ia hanya menjawab “tidak ingat”. Keterangan lama tidak otomatis hilang, tetapi harus diuji dengan alat bukti lain.',
+          text: 'Sari menarik keterangannya. Ia mengaku diancam dan disuruh diam. Di sidang, ia hanya menjawab “tidak ingat”. Pasal 237 KUHAP menegaskan satu saksi tidak cukup; keterangan lama harus diuji dengan alat bukti lain.',
           question: 'Bagaimana kamu menghadapi saksi yang berbalik?',
           options: [
             { id: 'korroborasi', label: 'Bandingkan keterangan lama dengan chat, dokumen, dan aliran dana.', result: 'Keterangan yang berubah tidak menjadi satu-satunya dasar. Bukti lain tetap berbicara.', pembuktian: 2, keadilan: 1 },
@@ -1593,6 +1593,182 @@
         { id: 'yakin', title: 'Keyakinan Tanpa Rantai', text: 'Tim menuntut dengan keyakinan besar. Namun rantai bukti tidak cukup, dan pengadilan menemukan keraguan. Keyakinan tanpa pembuktian tidak hanya melemahkan perkara, tetapi juga kepercayaan publik.' }
       ],
       disclaimer: 'Berkas Merah Muda: Rantai Emas adalah cerita fiktif untuk edukasi hukum. Tidak merujuk orang atau instansi nyata, dan bukan nasihat hukum.'
+    },
+    {
+      id: 'gelap', title: 'Berkas Merah Muda: Ruang Gelap', color: 'Merah Muda', bidang: 'Pidana Khusus · Integritas Peradilan',
+      kicker: 'Berkas Lanjutan XXII · Mafia Peradilan',
+      intro: 'Sebuah flash drive tanpa nama diletakkan di meja seorang jaksa. Isinya daftar pembayaran untuk “paket putusan” di Pengadilan Negeri Nusa Karya. Nama-nama di dalamnya bukan hanya pihak berperkara, tetapi juga orang di dalam ruang sidang. Enam belas adegan menguji apakah integritas bisa ditegakkan ketika pengawas, saksi, dan kawan sendiri ikut diuji.',
+      locked: 'Berkas Ruang Gelap terbuka setelah Berkas Rantai Emas selesai.',
+      axes: ['integritas', 'keadilan'],
+      axisLabels: ['Integritas', 'Keadilan'],
+      scenes: [
+        {
+          id: 'amplop', label: 'Adegan 01', title: 'Amplop di Meja', place: 'Ruang Kerja Pidsus · Pagi', time: 'Hari 1401 · 07.50',
+          text: 'Tidak ada pengirim. Hanya flash drive, satu lembar kertas, dan tulisan: “Kalau Anda ingin sidang ini bersih, buka sebelum Jumat.” Di dalamnya ada spreadsheet pembayaran dan beberapa nama. Kamu belum tahu siapa yang mengirim atau apakah isinya asli.',
+          question: 'Apa yang kamu lakukan dengan flash drive itu?',
+          options: [
+            { id: 'verifikasi', label: 'Amankan, buat image, catat hash, dan verifikasi isi sebelum bertindak.', result: 'Berkas terjaga. Tim bisa menguji keaslian tanpa merusak barang bukti.', integritas: 2, keadilan: 1 },
+            { id: 'buka', label: 'Buka langsung di komputer kerja agar cepat tahu isinya.', result: 'Isi terbaca. Namun perangkat kerja dan metadata flash drive bisa berubah.', integritas: 2, keadilan: 0 },
+            { id: 'sebar', label: 'Sebarkan ke grup internal agar tim segera bergerak.', result: 'Tim bergerak. Namun kebocoran membuat saksi dan penyelidikan internal terancam.', integritas: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'ledger', label: 'Adegan 02', title: 'Ledger', place: 'Laboratorium Forensik Digital · Siang', time: 'Hari 1401 · 13.20',
+          text: 'Spreadsheet berisi tanggal, kode perkara, nominal, dan inisial. Ada formula tersembunyi dan metadata yang menunjukkan file dibuat di komputer kantor pengadilan. Sebagian baris sudah dihapus, tetapi jejak pemulihan masih ada.',
+          question: 'Bagaimana kamu menguji ledger?',
+          options: [
+            { id: 'forensik', label: 'Uji metadata, pulihkan baris terhapus, dan cocokkan dengan arsip perkara.', result: 'Ledger terhubung ke perkara nyata. Baris yang dihapus justru memperkuat pola.', integritas: 2, keadilan: 1 },
+            { id: 'cetak', label: 'Cetak spreadsheet dan pakai sebagai daftar biasa.', result: 'Daftar terlihat rapi. Namun tanpa metadata, asal-usulnya mudah dibantah.', integritas: 2, keadilan: 0 },
+            { id: 'nama', label: 'Umumkan nama-nama di ledger ke media.', result: 'Publik heboh. Namun orang yang belum terbukti bersalah sudah dihukum rumor.', integritas: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'nama', label: 'Adegan 03', title: 'Nama di Dalam', place: 'Ruang Analisis · Sore', time: 'Hari 1402 · 16.30',
+          text: 'Nama pertama adalah Hendra, panitera pengganti. Nama kedua Vina, advokat yang sering menang di perkara korupsi. Nama ketiga PT Sinar Abadi, pihak berperkara yang ingin putusan ringan. Tidak ada nama hakim. Pasal 5, 6, dan 12B UU Tipikor memberi dasar, tetapi nama di ledger belum membuktikan peran.',
+          question: 'Bagaimana kamu memetakan peran mereka?',
+          options: [
+            { id: 'peran', label: 'Petakan peran, pertemuan, dan aliran uang tanpa langsung menuduh.', result: 'Hubungan mulai terlihat. Hendra menghubungkan pihak berperkara dengan Vina.', integritas: 2, keadilan: 1 },
+            { id: 'tuding', label: 'Tuding Hendra sebagai otak berdasarkan inisial di ledger.', result: 'Publik puas. Namun inisial bukan bukti, dan penyelidikan bisa buntu.', integritas: 2, keadilan: 0 },
+            { id: 'hentikan', label: 'Hentikan penyelidikan karena menyangkut internal pengadilan.', result: 'Institusi tenang. Namun praktik itu berlanjut dan perkara lain tetap bisa diperdagangkan.', integritas: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'sidang', label: 'Adegan 04', title: 'Ruang Sidang 4', place: 'Pengadilan Negeri · Koridor', time: 'Hari 1404 · 11.10',
+          text: 'Hendra dan Vina bertemu di koridor. Ada amplop yang berpindah tangan. Kamu bisa melakukan pengamatan, tetapi tidak boleh menciptakan kejahatan yang belum ada. Uang harus tetap mengalir secara wajar agar peran masing-masing terlihat.',
+          question: 'Bagaimana kamu mengamati pertemuan?',
+          options: [
+            { id: 'amati', label: 'Amati, dokumentasikan, dan biarkan transaksi berjalan tanpa memancing.', result: 'Pertemuan tercatat. Peran Hendra dan Vina terlihat tanpa rekayasa.', integritas: 2, keadilan: 1 },
+            { id: 'pancing', label: 'Minta agen menawarkan uang agar Hendra segera tertangkap.', result: 'Hendra menerima. Namun peran agen bisa dianggap memancing kejahatan.', integritas: 2, keadilan: 0 },
+            { id: 'hentikan', label: 'Hentikan pertemuan dan geledah keduanya saat itu juga.', result: 'Amplop disita. Namun kaitan dengan perkara dan aktor lain belum terbukti.', integritas: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'saksi', label: 'Adegan 05', title: 'Saksi 11', place: 'Ruang Aman · Malam', time: 'Hari 1406 · 20.15',
+          text: 'Seorang staf administrasi pengadilan bersedia bicara. Ia melihat Hendra menerima amplop dan mencatat kode perkara. Ia takut kehilangan pekerjaan dan diancam. Pasal 53 KUHAP memberi hak perlindungan pada setiap tahap.',
+          question: 'Bagaimana kamu melindungi Saksi 11?',
+          options: [
+            { id: 'lindungi', label: 'Koordinasikan perlindungan, jaga identitas, dan ambil keterangan resmi.', result: 'Saksi 11 berani bicara. Keterangannya menghubungkan amplop dengan kode perkara.', integritas: 2, keadilan: 1 },
+            { id: 'tekan', label: 'Minta ia menandatangani pernyataan malam itu juga.', result: 'Pernyataan didapat. Namun tekanan membuat kesaksian mudah diserang.', integritas: 2, keadilan: 0 },
+            { id: 'nama', label: 'Buka identitasnya agar publik melindunginya.', result: 'Publik simpati. Namun Saksi 11 dan keluarganya menjadi sasaran.', integritas: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'sadap', label: 'Adegan 06', title: 'Penyadapan', place: 'Ruang Pengawasan · Siang', time: 'Hari 1408 · 13.00',
+          text: 'Percakapan Hendra dan Vina perlu didengar, tetapi penyadapan tidak boleh dilakukan sembarangan. Pasal 30C huruf i UU Kejaksaan memberi kewenangan penyadapan berdasarkan undang-undang khusus. Harus ada izin, tujuan yang jelas, dan pembatasan waktu.',
+          question: 'Bagaimana kamu mengajukan penyadapan?',
+          options: [
+            { id: 'izin', label: 'Ajukan izin resmi, batasi target dan waktu, serta catat semua penggunaan.', result: 'Penyadapan berjalan sah. Informasi yang didapat bisa diuji di pengadilan.', integritas: 2, keadilan: 1 },
+            { id: 'langsung', label: 'Lakukan penyadapan tanpa menunggu izin agar cepat.', result: 'Percakapan tertangkap. Namun perolehan melawan hukum membuat bukti rapuh.', integritas: 2, keadilan: 0 },
+            { id: 'abaikan', label: 'Batalkan penyadapan dan andalkan pengamatan saja.', result: 'Tidak ada risiko prosedural. Namun peran dan niat pelaku sulit dibuktikan.', integritas: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'tunai', label: 'Adegan 07', title: 'Uang Tunai', place: 'Parkir Pengadilan · Sore', time: 'Hari 1410 · 16.45',
+          text: 'Amplop berpindah dari Vina ke Hendra. Di dalamnya uang tunai dengan pecahan baru. Kamu bisa menyita setelah transaksi, tetapi harus menjaga rantai kustodi dan menghubungkan uang ke perkara.',
+          question: 'Bagaimana kamu mengamankan transaksi?',
+          options: [
+            { id: 'sita', label: 'Sita setelah transaksi, catat serial uang, dan hubungkan ke kode perkara.', result: 'Uang dan kode perkara terhubung. Transaksi menjadi bagian dari rantai bukti.', integritas: 2, keadilan: 1 },
+            { id: 'foto', label: 'Foto amplop dan uang, lalu biarkan Hendra pergi.', result: 'Gambar didapat. Namun uang bisa berpindah dan kaitan ke perkara melemah.', integritas: 2, keadilan: 0 },
+            { id: 'tunggu', label: 'Tunggu sampai semua aktor berkumpul sebelum bergerak.', result: 'Harapan mendapat aktor besar. Namun transaksi dan uang bisa hilang lebih dulu.', integritas: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'chat', label: 'Adegan 08', title: 'Chat', place: 'Laboratorium Forensik Digital · Malam', time: 'Hari 1412 · 20.30',
+          text: 'Dari ponsel Vina, tim menemukan chat dengan kode perkara dan janji “pengaturan”. Ada pesan yang dihapus dan akun tanpa nama. Autentikasi harus dilakukan sebelum chat dipakai.',
+          question: 'Bagaimana kamu mengautentikasi chat?',
+          options: [
+            { id: 'autentikasi', label: 'Buat image, cocokkan akun, metadata, dan kesaksian pemilik ponsel.', result: 'Chat terhubung ke perangkat dan akun nyata. Isinya bisa dipakai sebagai bukti.', integritas: 2, keadilan: 1 },
+            { id: 'tangkapan', label: 'Gunakan tangkapan layar yang dikirim Saksi 11.', result: 'Pesan terlihat. Namun tanpa perangkat asal, tangkapan layar mudah dipalsukan.', integritas: 2, keadilan: 0 },
+            { id: 'bocor', label: 'Bocorkan chat ke media agar publik menekan pengadilan.', result: 'Publik menekan. Namun autentikasi dan perlindungan saksi rusak.', integritas: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'rekening', label: 'Adegan 09', title: 'Rekening', place: 'Ruang Analisis Keuangan · Pagi', time: 'Hari 1414 · 09.40',
+          text: 'Uang mengalir dari PT Sinar Abadi ke rekening advokat, lalu ke rekening keluarga Hendra. Sebagian dibelanjakan untuk properti. Pola itu menyerupai penyamaran aset dan dapat dijerat Pasal 3 dan 4 UU TPPU.',
+          question: 'Bagaimana kamu menelusuri aliran uang?',
+          options: [
+            { id: 'alir', label: 'Petakan aliran, cocokkan waktu pembayaran, dan identifikasi penerima manfaat.', result: 'Aliran uang terhubung ke putusan yang dijanjikan. Peran masing-masing menguat.', integritas: 2, keadilan: 1 },
+            { id: 'saldo', label: 'Cukup tunjukkan saldo besar di rekening keluarga Hendra.', result: 'Angka mengejutkan. Namun saldo besar bukan bukti suap.', integritas: 2, keadilan: 0 },
+            { id: 'beku', label: 'Bekukan semua rekening tanpa analisis transaksi.', result: 'Uang berhenti. Namun tanpa peta aliran, kaitan ke perkara sulit dibuktikan.', integritas: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'konflik', label: 'Adegan 10', title: 'Konflik Kepentingan', place: 'Ruang Kerja · Siang', time: 'Hari 1415 · 11.20',
+          text: 'Salah satu anggota timmu ternyata sepupu Vina. Ia belum melakukan kesalahan, tetapi keberadaannya dapat merusak kredibilitas penyelidikan. Kamu harus memutuskan sebelum informasi bocor.',
+          question: 'Bagaimana kamu menangani konflik kepentingan?',
+          options: [
+            { id: 'mutasi', label: 'Ungkap hubungan, keluarkan anggota itu dari tim, dan catat alasannya.', result: 'Tim kehilangan satu orang, tetapi kredibilitas penyelidikan terjaga.', integritas: 2, keadilan: 1 },
+            { id: 'diam', label: 'Biarkan ia tetap di tim; hubungan keluarga bukan masalah.', result: 'Tim utuh. Namun keputusan apa pun bisa dicurigai dan dijadikan serangan pembela.', integritas: 2, keadilan: 0 },
+            { id: 'manfaat', label: 'Gunakan hubungan itu untuk mendapatkan informasi dari Vina.', result: 'Informasi mengalir. Namun penyelidikan menjadi kotor dan tidak bisa dipertanggungjawabkan.', integritas: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'bocor', label: 'Adegan 11', title: 'Kebocoran', place: 'Ruang Pengawasan Internal · Malam', time: 'Hari 1418 · 21.00',
+          text: 'Informasi penyelidikan bocor. Hendra tahu ia sedang diawasi. Saksi 11 menerima pesan ancaman. Ada pegawai yang membocorkan jadwal pemeriksaan, tetapi belum jelas siapa.',
+          question: 'Bagaimana kamu menangani kebocoran?',
+          options: [
+            { id: 'audit', label: 'Batasi akses, audit log, pindahkan saksi, dan buka pemeriksaan internal.', result: 'Kebocoran terisolasi. Saksi 11 aman, dan jejak pembocor mulai terlihat.', integritas: 2, keadilan: 1 },
+            { id: 'pecat', label: 'Pecat pegawai yang paling dicurigai tanpa pembuktian.', result: 'Publik melihat tindakan cepat. Namun pembocor sebenarnya bisa lolos.', integritas: 2, keadilan: 0 },
+            { id: 'media', label: 'Umumkan kebocoran ke media agar ada tekanan publik.', result: 'Isu menjadi besar. Namun saksi dan penyelidikan ikut tersorot.', integritas: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'berbalik', label: 'Adegan 12', title: 'Saksi Berbalik', place: 'Ruang Sidang · Siang', time: 'Hari 1430 · 13.10',
+          text: 'Saksi 11 menarik keterangannya. Ia mengaku diancam dan disuruh diam. Di sidang, ia hanya menjawab “tidak ingat”. Keterangan lama tidak otomatis hilang, tetapi harus diuji dengan alat bukti lain.',
+          question: 'Bagaimana kamu menghadapi saksi yang berbalik?',
+          options: [
+            { id: 'korroborasi', label: 'Bandingkan keterangan lama dengan ledger, chat, dan aliran uang.', result: 'Keterangan yang berubah tidak menjadi satu-satunya dasar. Bukti lain tetap berbicara.', integritas: 2, keadilan: 1 },
+            { id: 'tekan', label: 'Tekan saksi di sidang agar mengakui tekanan.', result: 'Ia menangis. Namun tekanan membuat keterangannya makin tidak dipercaya.', integritas: 2, keadilan: 0 },
+            { id: 'buang', label: 'Buang seluruh keterangan saksi dan hentikan perkara.', result: 'Tidak ada saksi yang rapuh. Namun bukti dokumen dan elektronik yang kuat ikut diabaikan.', integritas: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'pembelaan', label: 'Adegan 13', title: 'Pembelaan', place: 'Ruang Sidang · Meja Pembela', time: 'Hari 1432 · 09.30',
+          text: 'Pembela menyerang ledger, chat, dan penyadapan. Mereka menyebut flash drive tidak jelas asalnya, chat tidak autentik, dan penyadapan melewati batas. Pasal 235 ayat (5) KUHAP dapat membuat bukti yang tidak autentik atau diperoleh melawan hukum tidak memiliki kekuatan pembuktian.',
+          question: 'Bagaimana kamu menjawab keberatan?',
+          options: [
+            { id: 'jawab', label: 'Jawab dengan hash, rantai kustodi, izin penyadapan, dan saksi pendukung.', result: 'Keberatan diuji satu per satu. Bukti yang sah tetap berdiri.', integritas: 2, keadilan: 1 },
+            { id: 'serang', label: 'Serang pembela sebagai bagian dari mafia peradilan.', result: 'Ruang sidang memanas. Namun tuduhan tanpa bukti melemahkan posisi jaksa.', integritas: 2, keadilan: 0 },
+            { id: 'mundur', label: 'Tarik semua bukti yang dipersoalkan agar perkara cepat selesai.', result: 'Konflik mereda. Namun perkara kehilangan bukti utama.', integritas: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'putusan', label: 'Adegan 14', title: 'Putusan', place: 'Pengadilan Tipikor · Ruang Sidang', time: 'Hari 1460 · 09.00',
+          text: 'Majelis hakim membacakan putusan. Hendra dan Vina terbukti, tetapi aktor lain masih buron. Aset perlu dirampas dan uang pengganti perlu dihitung. Pasal 18 UU Tipikor dan Pasal 30A UU Kejaksaan membuka jalur pemulihan.',
+          question: 'Apa yang kamu minta?',
+          options: [
+            { id: 'lengkap', label: 'Pidana pokok, uang pengganti, perampasan aset, dan penguatan pengawasan.', result: 'Putusan menyentuh hukuman dan pemulihan. Praktik mafia peradilan kehilangan ruang.', integritas: 2, keadilan: 1 },
+            { id: 'berat', label: 'Pidana maksimal saja; aset dan pengawasan diurus belakangan.', result: 'Hukuman terlihat tegas. Namun uang hasil suap dan celah pengawasan tetap ada.', integritas: 2, keadilan: 0 },
+            { id: 'ringan', label: 'Terima putusan ringan agar institusi tidak malu.', result: 'Citra jangka pendek terjaga. Namun keadilan dan kepercayaan publik dikorbankan.', integritas: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'etika', label: 'Adegan 15', title: 'Etika', place: 'Ruang Dewan Etika · Sore', time: 'Hari 1470 · 15.30',
+          text: 'Dewan etika memeriksa peran setiap jaksa dalam penyelidikan. Ada yang melanggar prosedur, ada yang berani melapor. Kamu harus memilih apakah keadilan cukup bagi pelaku, atau institusi juga harus berubah.',
+          question: 'Apa yang kamu dorong?',
+          options: [
+            { id: 'reformasi', label: 'Transparansi pengawasan, rotasi perkara, dan perlindungan pelapor internal.', result: 'Institusi belajar. Pelanggaran tidak hanya dihukum, tetapi dicegah.', integritas: 2, keadilan: 1 },
+            { id: 'hukum', label: 'Hukum pelaku, tetapi tidak perlu mengubah sistem.', result: 'Pelaku dihukum. Namun celah yang sama bisa dipakai lagi.', integritas: 2, keadilan: 0 },
+            { id: 'tutup', label: 'Tutup pemeriksaan etika agar citra kejaksaan pulih.', result: 'Citra pulih sementara. Namun publik kehilangan kepercayaan pada proses.', integritas: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'gelap', label: 'Adegan 16', title: 'Ruang Gelap', place: 'Ruang Kerja · Malam', time: 'Hari 1480 · 23.10',
+          text: 'Di meja ada tiga berkas akhir. Satu membersihkan ruang sidang dan mengubah sistem; satu menghukum pelaku tetapi membiarkan celah; satu berkompromi agar institusi selamat. Lampu ruang sidang masih menyala di kejauhan.',
+          question: 'Berkas mana yang kamu tanda tangani?',
+          options: [
+            { id: 'bersih', label: 'Hukum pelaku, pulihkan aset, dan tutup celah pengawasan.', result: 'Ruang sidang tidak langsung sempurna, tetapi kebenaran dan integritas berjalan bersama.', integritas: 2, keadilan: 1 },
+            { id: 'kertas', label: 'Hukum pelaku sekuat mungkin, tanpa reformasi pengawasan.', result: 'Putusan terdengar tegas. Namun praktik lama bisa tumbuh kembali.', integritas: 2, keadilan: 0 },
+            { id: 'kompromi', label: 'Batasi perkara pada pelaku kecil agar institusi tidak terguncang.', result: 'Institusi selamat. Namun aktor besar dan jaringan tetap aman.', integritas: 0, keadilan: 2 }
+          ]
+        }
+      ],
+      endings: [
+        { id: 'bersih', title: 'Ruang Sidang yang Bersih', text: 'Hendra dan Vina dihukum, aset dirampas, dan pengawasan diubah. Tidak semua aktor tertangkap, tetapi ruang sidang tidak lagi menjadi pasar. Integritas bukan hanya slogan; ia menjadi prosedur yang bisa diperiksa.' },
+        { id: 'kertas', title: 'Bersih di Atas Kertas', text: 'Pelaku dihukum, tetapi sistem tidak berubah. Laporan bertambah, pengawasan tetap rapuh, dan celah yang sama menunggu orang berikutnya. Keadilan menang di satu perkara, bukan di ruang sidang.' },
+        { id: 'kompromi', title: 'Kompromi yang Rapi', text: 'Institusi tampak selamat, tetapi aktor besar dan jaringan tetap aman. Publik melihat penyelesaian, bukan keadilan. Ruang gelap tidak hilang; ia hanya berpindah ke belakang layar.' }
+      ],
+      disclaimer: 'Berkas Merah Muda: Ruang Gelap adalah cerita fiktif untuk edukasi hukum. Tidak merujuk orang atau instansi nyata, dan bukan nasihat hukum.'
     }
   ];
 

@@ -25,7 +25,7 @@ window.GAME_DATA = {
   story: {
     title: 'Jejak Keadilan',
     subtitle: 'Berkas Nusa Karya',
-    tagline: 'Satu laporan dari desa, delapan posisi playable, sembilan jenjang fungsional, tiga jalur investigasi, tiga strategi akhir, Berkas Bayangan, Berkas Hitam, Berkas Merah, Berkas Kuning, Berkas Biru, Berkas Hijau, Berkas Kuning Tua, Berkas Merah Tua, Berkas Putih, Berkas Buronan, Berkas Tikus Kantor, Berkas Audit Total, Berkas Sidang Jaringan, Berkas Banding, Berkas Dakwaan 2026, Berkas Labirin Korporasi, Berkas Saksi 07, Berkas Kebenaran yang Tertunda, Berkas Sungai yang Mati, Berkas Protokol Nol, Berkas Rantai Emas, dan pilihan-pilihan yang menentukan akhir cerita.',
+    tagline: 'Satu laporan dari desa, delapan posisi playable, sembilan jenjang fungsional, tiga jalur investigasi, tiga strategi akhir, Berkas Bayangan, Berkas Hitam, Berkas Merah, Berkas Kuning, Berkas Biru, Berkas Hijau, Berkas Kuning Tua, Berkas Merah Tua, Berkas Putih, Berkas Buronan, Berkas Tikus Kantor, Berkas Audit Total, Berkas Sidang Jaringan, Berkas Banding, Berkas Dakwaan 2026, Berkas Labirin Korporasi, Berkas Saksi 07, Berkas Kebenaran yang Tertunda, Berkas Sungai yang Mati, Berkas Protokol Nol, Berkas Rantai Emas, Berkas Ruang Gelap, dan pilihan-pilihan yang menentukan akhir cerita.',
     disclaimer: 'Cerita fiktif untuk edukasi. Nama, tempat, dan peristiwa tidak merujuk orang atau instansi nyata.',
     prologue: {
       label: 'Prolog · Senin, 05.40',
@@ -1516,6 +1516,10 @@ window.GAME_DATA = {
     { id: 'korupsi_terbukti', name: 'Terbukti Tanpa Keraguan', icon: 'shield', desc: 'Seimbangkan ketelitian pembuktian dan keadilan di Berkas Rantai Emas.' },
     { id: 'korupsi_kertas', name: 'Kemenangan di Atas Kertas', icon: 'doc', desc: 'Akhiri Berkas Rantai Emas dengan pembuktian kuat tetapi pemulihan tidak utuh.' },
     { id: 'korupsi_yakin', name: 'Keyakinan Tanpa Rantai', icon: 'alert', desc: 'Akhiri Berkas Rantai Emas dengan keyakinan tanpa rantai bukti yang cukup.' },
+    { id: 'gelap_done', name: 'Berkas Ruang Gelap', icon: 'folder', desc: 'Selesaikan enam belas adegan Berkas Merah Muda: Ruang Gelap.' },
+    { id: 'gelap_bersih', name: 'Ruang Sidang yang Bersih', icon: 'shield', desc: 'Seimbangkan integritas dan keadilan di Berkas Ruang Gelap.' },
+    { id: 'gelap_kertas', name: 'Bersih di Atas Kertas', icon: 'doc', desc: 'Akhiri Berkas Ruang Gelap dengan integritas formal tanpa pemulihan utuh.' },
+    { id: 'gelap_kompromi', name: 'Kompromi yang Rapi', icon: 'alert', desc: 'Akhiri Berkas Ruang Gelap dengan kompromi yang mengorbankan integritas.' },
     { id: 'glossary_reader', name: 'Pembelajar', icon: 'book', desc: 'Buka Glosarium Adhyaksa.' }
   ],
 
@@ -1720,6 +1724,9 @@ window.GAME_DATA = {
     { term: 'Uang Pengganti', tag: 'Tipikor', def: 'Pidana tambahan berupa kewajiban membayar sejumlah uang setara kerugian negara atau harta hasil korupsi yang tidak dapat dikembalikan (UU Tipikor Pasal 18).' },
     { term: 'Penyamaran Aset', tag: 'TPPU', def: 'Upaya menyembunyikan atau mengaburkan asal-usul harta hasil tindak pidana melalui transfer berlapis, perusahaan cangkang, aset kripto, atau nama pihak lain.' },
     { term: 'Pemilik Manfaat', tag: 'TPPU', def: 'Orang yang sebenarnya mengendalikan atau menerima manfaat dari suatu korporasi atau rekening, meskipun namanya tidak tercantum sebagai pemilik formal.' },
+    { term: 'Gratifikasi', tag: 'Tipikor', def: 'Pemberian kepada pegawai negeri atau penyelenggara negara yang berhubungan dengan jabatannya dan tidak dilaporkan. Menurut UU Tipikor Pasal 12B, gratifikasi dapat dianggap suap.' },
+    { term: 'Mafia Peradilan', tag: 'Integritas', def: 'Jaringan orang di dalam dan di luar pengadilan yang memperdagangkan pengaruh, putusan, atau proses perkara untuk keuntungan pribadi.' },
+    { term: 'Konflik Kepentingan', tag: 'Integritas', def: 'Keadaan ketika kepentingan pribadi, keluarga, atau bisnis seseorang dapat memengaruhi keputusan tugasnya. Wajib diungkap dan dihindari.' },
     { term: 'UU Penyesuaian Pidana', tag: 'Hukum 2026', def: 'UU No. 1 Tahun 2026 yang menyesuaikan ancaman pidana dengan KUHP 2023. Pidana minimum khusus dihapus, kecuali untuk HAM berat, terorisme, korupsi, dan pencucian uang.' }
   ],
 
@@ -1795,7 +1802,8 @@ window.GAME_DATA = {
       { h: '33. Berkas Kebenaran yang Tertunda', p: 'Berkas Merah Tua: Kebenaran yang Tertunda adalah arc dua belas adegan tentang peninjauan kembali (Pasal 318–322 KUHAP), novum, etika jaksa, ganti rugi, dan rehabilitasi (Pasal 173–176). Nilai Keberanian Koreksi dan Keadilan menentukan tiga akhir.' },
       { h: '34. Berkas Sungai yang Mati', p: 'Berkas Hijau: Sungai yang Mati adalah arc tiga belas adegan tentang pencemaran lingkungan oleh korporasi, pertanggungjawaban badan usaha (Pasal 116–119 UU PPLH), gugatan ganti rugi (Pasal 87–88), dan pemulihan lingkungan. Nilai Penegakan Hukum dan Pemulihan Lingkungan menentukan tiga akhir.' },
       { h: '35. Berkas Protokol Nol', p: 'Berkas Merah Muda: Protokol Nol adalah arc empat belas adegan tentang bukti elektronik, deepfake, ransomware, rantai kustodi, autentikasi (Pasal 235 dan 242 KUHAP), dan batas antara keyakinan dan pembuktian. Nilai Ketelitian Forensik dan Keadilan menentukan tiga akhir.' },
-      { h: '36. Berkas Rantai Emas', p: 'Berkas Merah Muda: Rantai Emas adalah arc lima belas adegan tentang korupsi pengadaan, penyamaran aset, TPPU, chat terenkripsi, perusahaan cangkang, dan pembuktian berlapis. Nilai Ketelitian Pembuktian dan Keadilan menentukan tiga akhir.' }
+      { h: '36. Berkas Rantai Emas', p: 'Berkas Merah Muda: Rantai Emas adalah arc lima belas adegan tentang korupsi pengadaan, penyamaran aset, TPPU, chat terenkripsi, perusahaan cangkang, dan pembuktian berlapis. Nilai Ketelitian Pembuktian dan Keadilan menentukan tiga akhir.' },
+      { h: '37. Berkas Ruang Gelap', p: 'Berkas Merah Muda: Ruang Gelap adalah arc enam belas adegan tentang mafia peradilan, suap panitera, penyadapan, saksi berbalik, konflik kepentingan, dan integritas penuntutan. Nilai Integritas dan Keadilan menentukan tiga akhir.' }
     ],
     legalUpdates: {
       intro: 'Per 2 Januari 2026, Indonesia memakai KUHP baru dan KUHAP baru. Game ini memakai rujukan berikut, termasuk hukum lingkungan, agar cerita dan kuis tidak tertinggal dari hukum positif.',
