@@ -25,7 +25,7 @@ window.GAME_DATA = {
   story: {
     title: 'Jejak Keadilan',
     subtitle: 'Berkas Nusa Karya',
-    tagline: 'Satu laporan dari desa, delapan posisi playable, sembilan jenjang fungsional, tiga jalur investigasi, tiga strategi akhir, Berkas Bayangan, Berkas Hitam, Berkas Merah, Berkas Kuning, Berkas Biru, Berkas Hijau, Berkas Kuning Tua, Berkas Merah Tua, Berkas Putih, Berkas Buronan, Berkas Tikus Kantor, Berkas Audit Total, Berkas Sidang Jaringan, Berkas Banding, Berkas Dakwaan 2026, Berkas Labirin Korporasi, Berkas Saksi 07, Berkas Kebenaran yang Tertunda, Berkas Sungai yang Mati, Berkas Protokol Nol, Berkas Rantai Emas, Berkas Ruang Gelap, Berkas Laut yang Dibeli, Berkas Labirin Kristal, Berkas Kota Tanpa Jendela, Berkas Ruang Keputusan, Berkas Rantai Keputusan, Berkas Puncak Krisis, dan pilihan-pilihan yang menentukan akhir cerita.',
+    tagline: 'Satu laporan dari desa, enam jenjang eselon dari Jaksa Fungsional sampai Jaksa Agung, tiga jalur investigasi, tiga strategi akhir, Berkas Bayangan, Berkas Hitam, Berkas Merah, Berkas Kuning, Berkas Biru, Berkas Hijau, Berkas Kuning Tua, Berkas Merah Tua, Berkas Putih, Berkas Buronan, Berkas Tikus Kantor, Berkas Audit Total, Berkas Sidang Jaringan, Berkas Banding, Berkas Dakwaan 2026, Berkas Labirin Korporasi, Berkas Saksi 07, Berkas Kebenaran yang Tertunda, Berkas Sungai yang Mati, Berkas Protokol Nol, Berkas Rantai Emas, Berkas Ruang Gelap, Berkas Laut yang Dibeli, Berkas Labirin Kristal, Berkas Kota Tanpa Jendela, Berkas Ruang Keputusan, Berkas Rantai Keputusan, Berkas Puncak Krisis, dan pilihan-pilihan yang menentukan akhir cerita.',
     disclaimer: 'Cerita fiktif untuk edukasi. Nama, tempat, dan peristiwa tidak merujuk orang atau instansi nyata.',
     prologue: {
       label: 'Prolog · Senin, 05.40',
@@ -1544,6 +1544,26 @@ window.GAME_DATA = {
     { id: 'puncak_pulih', name: 'Kepercayaan yang Pulih', icon: 'shield', desc: 'Seimbangkan strategi dan integritas di Berkas Puncak Krisis.' },
     { id: 'puncak_kendali', name: 'Kendali yang Mahal', icon: 'doc', desc: 'Akhiri Berkas Puncak Krisis dengan kendali kuat tanpa integritas penuh.' },
     { id: 'puncak_lumpuh', name: 'Krisis yang Lumpuh', icon: 'alert', desc: 'Akhiri Berkas Puncak Krisis dengan integritas tinggi tanpa strategi yang cukup.' },
+    { id: 'eselon4_done', name: 'Berkas Meja Kasi', icon: 'folder', desc: 'Selesaikan lima adegan Berkas Perunggu: Meja Kasi.' },
+    { id: 'eselon4_tuntas', name: 'Meja yang Tuntas', icon: 'shield', desc: 'Seimbangkan ketelitian dan kepemimpinan di Meja Kasi.' },
+    { id: 'eselon4_kaku', name: 'Meja yang Kaku', icon: 'doc', desc: 'Akhiri Meja Kasi dengan ketelitian tanpa kepemimpinan.' },
+    { id: 'eselon4_longgar', name: 'Meja yang Longgar', icon: 'alert', desc: 'Akhiri Meja Kasi dengan kepemimpinan tanpa ketelitian.' },
+    { id: 'eselon3_done', name: 'Berkas Ruang Kajari', icon: 'folder', desc: 'Selesaikan enam adegan Berkas Tembaga: Ruang Kajari.' },
+    { id: 'eselon3_sinergi', name: 'Ruang yang Sinergis', icon: 'shield', desc: 'Seimbangkan koordinasi dan integritas di Ruang Kajari.' },
+    { id: 'eselon3_komando', name: 'Ruang yang Komando', icon: 'doc', desc: 'Akhiri Ruang Kajari dengan koordinasi tanpa integritas.' },
+    { id: 'eselon3_pecah', name: 'Ruang yang Pecah', icon: 'alert', desc: 'Akhiri Ruang Kajari dengan integritas tanpa koordinasi.' },
+    { id: 'eselon2_done', name: 'Berkas Ruang Kajati', icon: 'folder', desc: 'Selesaikan tujuh adegan Berkas Perak: Ruang Kajati.' },
+    { id: 'eselon2_utuh', name: 'Wilayah yang Utuh', icon: 'shield', desc: 'Seimbangkan strategi dan akuntabilitas di Ruang Kajati.' },
+    { id: 'eselon2_kendali', name: 'Wilayah yang Dikendalikan', icon: 'doc', desc: 'Akhiri Ruang Kajati dengan strategi tanpa akuntabilitas.' },
+    { id: 'eselon2_lepas', name: 'Wilayah yang Lepas', icon: 'alert', desc: 'Akhiri Ruang Kajati dengan akuntabilitas tanpa strategi.' },
+    { id: 'eselon1_done', name: 'Berkas Ruang JAM', icon: 'folder', desc: 'Selesaikan delapan adegan Berkas Emas: Ruang JAM.' },
+    { id: 'eselon1_nasional', name: 'Ruang yang Nasional', icon: 'shield', desc: 'Seimbangkan strategi dan integritas di Ruang JAM.' },
+    { id: 'eselon1_teknokrat', name: 'Ruang yang Teknokratik', icon: 'doc', desc: 'Akhiri Ruang JAM dengan strategi tanpa integritas.' },
+    { id: 'eselon1_populis', name: 'Ruang yang Populis', icon: 'alert', desc: 'Akhiri Ruang JAM dengan integritas tanpa strategi.' },
+    { id: 'eselon_agung_done', name: 'Berkas Ruang Jaksa Agung', icon: 'folder', desc: 'Selesaikan sembilan adegan Berkas Emas: Ruang Jaksa Agung.' },
+    { id: 'eselon_agung_negarawan', name: 'Ruang Negarawan', icon: 'shield', desc: 'Seimbangkan strategi dan integritas di Ruang Jaksa Agung.' },
+    { id: 'eselon_agung_kendali', name: 'Ruang Kendali', icon: 'doc', desc: 'Akhiri Ruang Jaksa Agung dengan strategi tanpa integritas.' },
+    { id: 'eselon_agung_lumpuh', name: 'Ruang Lumpuh', icon: 'alert', desc: 'Akhiri Ruang Jaksa Agung dengan integritas tanpa strategi.' },
     { id: 'glossary_reader', name: 'Pembelajar', icon: 'book', desc: 'Buka Glosarium Adhyaksa.' }
   ],
 
@@ -1852,7 +1872,8 @@ window.GAME_DATA = {
       { h: '40. Berkas Kota Tanpa Jendela', p: 'Berkas Merah Muda: Kota Tanpa Jendela adalah arc sembilan belas adegan tentang perdagangan orang, rekrutmen palsu, penjeratan utang, pusat penipuan daring, perlindungan korban, restitusi, dan pertanggungjawaban korporasi. Nilai Ketelitian dan Kemanusiaan menentukan tiga akhir.' },
       { h: '41. Berkas Ruang Keputusan', p: 'Berkas Emas: Ruang Keputusan adalah arc dua puluh adegan tentang kepemimpinan eselon I, proyek strategis nasional, tekanan politik, diskresi penuntutan, manajemen krisis, dan POAC: Planning, Organizing, Actuating, Controlling. Nilai Strategi dan Integritas menentukan tiga akhir.' },
       { h: '42. Berkas Rantai Keputusan', p: 'Berkas Emas: Rantai Keputusan adalah arc dua puluh satu adegan yang naik dari Eselon IV, III, II, I, sampai Jaksa Agung. Setiap eselon memiliki Planning, Organizing, Actuating, dan Controlling sendiri, dengan diskresi dan tekanan yang berbeda. Nilai Strategi dan Integritas menentukan tiga akhir.' },
-      { h: '43. Berkas Puncak Krisis', p: 'Berkas Emas: Puncak Krisis adalah arc dua puluh dua adegan tentang kebocoran data saksi, krisis kepercayaan publik, tekanan politik, audit forensik, perlindungan whistleblower, suksesi, dan reformasi tata kelola data di tingkat Jaksa Agung. Nilai Strategi dan Integritas menentukan tiga akhir.' }
+      { h: '43. Berkas Puncak Krisis', p: 'Berkas Emas: Puncak Krisis adalah arc dua puluh dua adegan tentang kebocoran data saksi, krisis kepercayaan publik, tekanan politik, audit forensik, perlindungan whistleblower, suksesi, dan reformasi tata kelola data di tingkat Jaksa Agung. Nilai Strategi dan Integritas menentukan tiga akhir.' },
+      { h: '44. Tangga Eselon', p: 'Alur berkas kini disusun sebagai tangga karier: Jaksa Fungsional, Eselon IV (Kasi), Eselon III (Kajari), Eselon II (Kajati), Eselon I (JAM), lalu Jaksa Agung. Setiap jenjang punya arc sendiri, dari perkara kecil sampai krisis institusi.' }
     ],
     legalUpdates: {
       intro: 'Per 2 Januari 2026, Indonesia memakai KUHP baru dan KUHAP baru. Game ini memakai rujukan berikut, termasuk hukum lingkungan, agar cerita dan kuis tidak tertinggal dari hukum positif.',

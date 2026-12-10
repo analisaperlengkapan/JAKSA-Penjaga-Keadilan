@@ -6,7 +6,7 @@
       id: 'blue', title: 'Berkas Biru', color: 'Biru Muda', bidang: 'Pengawasan',
       kicker: 'Berkas Lanjutan V · Pengawasan Internal',
       intro: 'Sebuah laporan tanpa nama masuk ke meja pengawasan: seorang jaksa diduga membocorkan berkas perkara ke pihak yang sedang diperiksa. Tidak ada saksi yang mau tampil, dan berkas yang disebut hilang dari arsip. Kamu harus mengawasi pengawas—tanpa menjadi alat siapa pun.',
-      locked: 'Berkas Biru terbuka setelah Berkas Kuning selesai.',
+      locked: 'Selesaikan berkas sebelumnya untuk membuka berkas ini.',
       axes: ['integritas', 'kepercayaan'],
       axisLabels: ['Integritas', 'Kepercayaan'],
       scenes: [
@@ -62,7 +62,7 @@
       id: 'green', title: 'Berkas Hijau', color: 'Hijau Muda', bidang: 'Intelijen',
       kicker: 'Berkas Lanjutan VI · Intelijen Penegakan Hukum',
       intro: 'Laporan lapangan dari sebuah pelabuhan kecil menyebut pungutan liar yang melibatkan oknum bea cukai, preman, dan seorang pejabat daerah. Informasinya belum matang, tetapi polanya berulang. Kamu harus memilih antara mengumpulkan informasi, melindungi sumber, atau bergerak sebelum bukti hilang.',
-      locked: 'Berkas Hijau terbuka setelah Berkas Biru selesai.',
+      locked: 'Selesaikan berkas sebelumnya untuk membuka berkas ini.',
       axes: ['informasi', 'pencegahan'],
       axisLabels: ['Informasi', 'Pencegahan'],
       scenes: [
@@ -118,7 +118,7 @@
       id: 'asset', title: 'Berkas Kuning Tua', color: 'Kuning Tua', bidang: 'Pembinaan · Pemulihan Aset',
       kicker: 'Berkas Lanjutan VII · Pemulihan Aset',
       intro: 'Uang hasil korupsi tidak hanya berpindah rekening; ia berubah menjadi rumah, saham, dan tanah. Kamu mendapat mandat menelusuri aset yang disembunyikan di dalam dan luar negeri. Pertanyaannya bukan hanya berapa yang bisa dirampas, tetapi siapa yang berhak menerima pemulihannya.',
-      locked: 'Berkas Kuning Tua terbuka setelah Berkas Hijau selesai.',
+      locked: 'Selesaikan berkas sebelumnya untuk membuka berkas ini.',
       axes: ['aset', 'pemulihan'],
       axisLabels: ['Aset', 'Pemulihan'],
       scenes: [
@@ -174,7 +174,7 @@
       id: 'redtua', title: 'Berkas Merah Tua', color: 'Merah Tua', bidang: 'Pidana Umum',
       kicker: 'Berkas Lanjutan VIII · Pidana Umum',
       intro: 'Sebuah perkelahian di kios desa membuat seorang pemuda kritis. Pelakunya anak sekretaris desa, dan videonya sudah menyebar sebelum polisi sampai. Kali ini kamu menangani pidana umum: bukan korupsi, bukan intelijen, tetapi luka yang terjadi di jalan dan tekanan yang datang dari tetangga sendiri.',
-      locked: 'Berkas Merah Tua terbuka setelah Berkas Kuning Tua selesai.',
+      locked: 'Selesaikan berkas sebelumnya untuk membuka berkas ini.',
       axes: ['keadilan', 'ketertiban'],
       axisLabels: ['Keadilan', 'Ketertiban'],
       scenes: [
@@ -230,7 +230,7 @@
       id: 'putih', title: 'Berkas Putih', color: 'Putih', bidang: 'Ruang Pimpinan',
       kicker: 'Berkas Lanjutan IX · Kebijakan Pimpinan',
       intro: 'Semua berkas sudah lewat. Sekarang kamu duduk di ruang pimpinan dengan satu pertanyaan: bagaimana membuat kejaksaan tidak hanya menang di pengadilan, tetapi juga dipercaya? Tiga map berisi reformasi digital, perlindungan saksi, dan pendidikan kader. Tidak ada satu anggaran untuk semuanya.',
-      locked: 'Berkas Putih terbuka setelah Berkas Merah Tua selesai.',
+      locked: 'Selesaikan berkas sebelumnya untuk membuka berkas ini.',
       axes: ['institusi', 'publik'],
       axisLabels: ['Institusi', 'Publik'],
       scenes: [
@@ -296,7 +296,7 @@
       id: 'buronan', title: 'Berkas Merah Muda: Buronan', color: 'Merah Muda', bidang: 'Pidana Khusus · Ekstradisi',
       kicker: 'Berkas Lanjutan X · Lintas Batas',
       intro: 'Salah satu bankir yang membiayai Nusa Karya melarikan diri ke negara tetangga. Ia memegang kunci aliran dana dan nama-nama penerima. Tanpa dia, jaringan hanya kehilangan satu simpul. Kamu harus membawanya pulang tanpa melanggar kedaulatan negara lain.',
-      locked: 'Berkas Buronan terbuka setelah Berkas Putih selesai.',
+      locked: 'Selesaikan berkas sebelumnya untuk membuka berkas ini.',
       axes: ['diplomasi', 'keadilan'],
       axisLabels: ['Diplomasi', 'Keadilan'],
       scenes: [
@@ -372,7 +372,7 @@
       id: 'tikus', title: 'Berkas Hijau: Tikus Kantor', color: 'Hijau Muda', bidang: 'Intelijen · Kontra-Intelijen',
       kicker: 'Berkas Lanjutan XI · Kontra-Intelijen',
       intro: 'Rencana penyerahan buronan bocor ke jaringan Nusa Karya. Hanya lima orang di ruangan yang tahu jam dan rute. Salah satunya membocorkan. Kamu harus mencari tikus di kantor sendiri tanpa membuat seluruh institusi saling curiga.',
-      locked: 'Berkas Tikus Kantor terbuka setelah Berkas Buronan selesai.',
+      locked: 'Selesaikan berkas sebelumnya untuk membuka berkas ini.',
       axes: ['informasi', 'kepercayaan'],
       axisLabels: ['Informasi', 'Kepercayaan'],
       scenes: [
@@ -448,7 +448,7 @@
       id: 'audit', title: 'Berkas Biru: Audit Total', color: 'Biru Muda', bidang: 'Pengawasan',
       kicker: 'Berkas Lanjutan XII · Pengawasan Pasca-Bocor',
       intro: 'Tikus kantor sudah tertangkap, tetapi lukanya belum sembuh. Seluruh arsip harus diaudit, pegawai merasa diawasi, dan keluarga yang terdampak bocoran menuntut perlindungan. Kamu memimpin audit yang harus membuktikan bahwa pengawasan bukan balas dendam.',
-      locked: 'Berkas Audit Total terbuka setelah Berkas Tikus Kantor selesai.',
+      locked: 'Selesaikan berkas sebelumnya untuk membuka berkas ini.',
       axes: ['akuntabilitas', 'pemulihan'],
       axisLabels: ['Akuntabilitas', 'Pemulihan'],
       scenes: [
@@ -524,7 +524,7 @@
       id: 'jaringan', title: 'Berkas Merah Muda: Sidang Jaringan', color: 'Merah Muda', bidang: 'Pidana Khusus · Sidang Jaringan',
       kicker: 'Berkas Lanjutan XIII · Sidang Jaringan',
       intro: 'Audit total menghasilkan satu nama besar: seorang pengusaha yang selama ini menjadi sponsor kampanye. Ia tidak pernah hadir di ruang sidang. Kini ia duduk sebagai terdakwa, dan seluruh jaringan Nusa Karya bergantung pada satu putusan.',
-      locked: 'Berkas Sidang Jaringan terbuka setelah Berkas Audit Total selesai.',
+      locked: 'Selesaikan berkas sebelumnya untuk membuka berkas ini.',
       axes: ['pembuktian', 'keadilan'],
       axisLabels: ['Pembuktian', 'Keadilan'],
       scenes: [
@@ -610,7 +610,7 @@
       id: 'banding', title: 'Berkas Merah Muda: Banding', color: 'Merah Muda', bidang: 'Pidana Khusus · Banding',
       kicker: 'Berkas Lanjutan XIV · Banding',
       intro: 'Putusan tingkat pertama tidak final. Pengacara terdakwa mengajukan banding, dan sebagian saksi mulai menarik kesaksian. Kamu harus menjaga putusan tetap berdiri tanpa mengorbankan keadilan bagi korban.',
-      locked: 'Berkas Banding terbuka setelah Berkas Sidang Jaringan selesai.',
+      locked: 'Selesaikan berkas sebelumnya untuk membuka berkas ini.',
       axes: ['ketahanan', 'keadilan'],
       axisLabels: ['Ketahanan', 'Keadilan'],
       scenes: [
@@ -686,7 +686,7 @@
       id: 'hukum', title: 'Berkas Merah Muda: Dakwaan 2026', color: 'Merah Muda', bidang: 'Pidana Khusus · Hukum Baru',
       kicker: 'Berkas Lanjutan XV · Hukum Baru',
       intro: 'Tahun berganti. Sejak 2 Januari 2026, KUHP baru dan KUHAP baru berlaku. Berkas Nusa Karya harus dibuka kembali dengan kacamata hukum baru: korporasi sebagai subjek pidana, keadilan restoratif yang tidak berlaku untuk korupsi, pengakuan bersalah yang terbatas, bukti elektronik, dan pemulihan aset.',
-      locked: 'Berkas Dakwaan 2026 terbuka setelah Berkas Banding selesai.',
+      locked: 'Selesaikan berkas sebelumnya untuk membuka berkas ini.',
       axes: ['kepatuhan', 'keadilan'],
       axisLabels: ['Kepatuhan Hukum', 'Keadilan'],
       scenes: [
@@ -772,7 +772,7 @@
       id: 'dpa', title: 'Berkas Merah Muda: Labirin Korporasi', color: 'Merah Muda', bidang: 'Pidana Khusus · Korporasi',
       kicker: 'Berkas Lanjutan XVI · Labirin Korporasi',
       intro: 'PT Nusa Karya Energi mengajukan Perjanjian Penundaan Penuntutan. Di ruang yang sama, seorang mantan direktur menawarkan diri sebagai saksi mahkota. DPA bukan keadilan restoratif: ia hanya untuk korporasi, wajib disahkan pengadilan, dan harus memulihkan korban. Sembilan adegan menentukan apakah hukum baru menjadi jalan keluar atau labirin baru.',
-      locked: 'Berkas Labirin Korporasi terbuka setelah Berkas Dakwaan 2026 selesai.',
+      locked: 'Selesaikan berkas sebelumnya untuk membuka berkas ini.',
       axes: ['kepatuhan', 'keadilan'],
       axisLabels: ['Kepatuhan Hukum', 'Keadilan'],
       scenes: [
@@ -878,7 +878,7 @@
       id: 'saksi', title: 'Berkas Merah Muda: Saksi 07', color: 'Merah Muda', bidang: 'Pidana Khusus · Perlindungan Saksi',
       kicker: 'Berkas Lanjutan XVII · Perlindungan Saksi',
       intro: 'Seorang auditor internal mengirim berkas terenkripsi tengah malam. Ia menandatangani pesannya sebagai Saksi 07. Perusahaan yang sedang menjalani DPA punya jaringan pengawasan, dan keluarga Saksi 07 mulai diteror. Sepuluh adegan menguji apakah kebenaran bisa ditegakkan tanpa mengorbankan orang yang membawanya.',
-      locked: 'Berkas Saksi 07 terbuka setelah Berkas Labirin Korporasi selesai.',
+      locked: 'Selesaikan berkas sebelumnya untuk membuka berkas ini.',
       axes: ['perlindungan', 'kebenaran'],
       axisLabels: ['Perlindungan Saksi', 'Kebenaran'],
       scenes: [
@@ -994,7 +994,7 @@
       id: 'tertunda', title: 'Berkas Merah Tua: Kebenaran yang Tertunda', color: 'Merah Tua', bidang: 'Pidana Umum · Peninjauan Kembali',
       kicker: 'Berkas Lanjutan XVIII · Peninjauan Kembali',
       intro: 'Raka Mahendra telah sebelas tahun dipenjara atas pembunuhan yang mungkin tidak dilakukannya. Sebuah surat dari balik jeruji membuka kembali berkas 2014, laporan laboratorium yang hilang, dan saksi yang dulu diam. Dua belas adegan menguji apakah kejaksaan berani mengoreksi dirinya sendiri tanpa mengkhianati korban.',
-      locked: 'Berkas Kebenaran yang Tertunda terbuka setelah Berkas Saksi 07 selesai.',
+      locked: 'Selesaikan berkas sebelumnya untuk membuka berkas ini.',
       axes: ['koreksi', 'keadilan'],
       axisLabels: ['Keberanian Koreksi', 'Keadilan'],
       scenes: [
@@ -1130,7 +1130,7 @@
       id: 'lingkungan', title: 'Berkas Hijau: Sungai yang Mati', color: 'Hijau', bidang: 'Pidana Khusus · Lingkungan Hidup',
       kicker: 'Berkas Lanjutan XIX · Ekosida',
       intro: 'Ribuan ikan mati di Sungai Cikarang. Di hulu berdiri pabrik pengolahan limbah milik anak perusahaan PT Nusa Karya Energi. Izinnya lengkap, laporannya rapi, tetapi sungai berbicara lain. Tiga belas adegan menguji apakah kejaksaan mampu menghukum korporasi dan memulihkan lingkungan pada saat yang sama.',
-      locked: 'Berkas Sungai yang Mati terbuka setelah Berkas Kebenaran yang Tertunda selesai.',
+      locked: 'Selesaikan berkas sebelumnya untuk membuka berkas ini.',
       axes: ['penegakan', 'pemulihan'],
       axisLabels: ['Penegakan Hukum', 'Pemulihan Lingkungan'],
       scenes: [
@@ -1276,7 +1276,7 @@
       id: 'protokol', title: 'Berkas Merah Muda: Protokol Nol', color: 'Merah Muda', bidang: 'Pidana Khusus · Bukti Elektronik',
       kicker: 'Berkas Lanjutan XX · Forensik Digital',
       intro: 'Pukul 02.17, sistem manajemen barang bukti Kejaksaan Negeri Nusa Karya terkunci ransomware. Pagi harinya, audio 47 detik yang tampak suara Kajari menyebar. Di dalamnya ia seolah menerima suap. Dua berkas bertabrakan: perkara korupsi pusat data dan serangan digital yang mungkin dirancang untuk menghentikannya. Empat belas adegan menguji apakah kebenaran digital bisa dibuktikan tanpa merusaknya.',
-      locked: 'Berkas Protokol Nol terbuka setelah Berkas Sungai yang Mati selesai.',
+      locked: 'Selesaikan berkas sebelumnya untuk membuka berkas ini.',
       axes: ['ketelitian', 'keadilan'],
       axisLabels: ['Ketelitian Forensik', 'Keadilan'],
       scenes: [
@@ -1432,7 +1432,7 @@
       id: 'rantai', title: 'Berkas Merah Muda: Rantai Emas', color: 'Merah Muda', bidang: 'Pidana Khusus · Korupsi & TPPU',
       kicker: 'Berkas Lanjutan XXI · Korupsi & TPPU',
       intro: 'Proyek Pusat Data Nusa Karya bernilai Rp2,4 triliun. Pemenangnya PT Arka Digital, perusahaan yang baru berdiri dua tahun. Dokumennya rapi, panitianya bersih di atas kertas, tetapi uang mengalir ke rekening, emas, dan dompet kripto. Lima belas adegan menguji apakah korupsi bisa dibuktikan ketika setiap alat bukti hanya menunjukkan sepotong kebenaran.',
-      locked: 'Berkas Rantai Emas terbuka setelah Berkas Protokol Nol selesai.',
+      locked: 'Selesaikan berkas sebelumnya untuk membuka berkas ini.',
       axes: ['pembuktian', 'keadilan'],
       axisLabels: ['Ketelitian Pembuktian', 'Keadilan'],
       scenes: [
@@ -1598,7 +1598,7 @@
       id: 'gelap', title: 'Berkas Merah Muda: Ruang Gelap', color: 'Merah Muda', bidang: 'Pidana Khusus · Integritas Peradilan',
       kicker: 'Berkas Lanjutan XXII · Mafia Peradilan',
       intro: 'Sebuah flash drive tanpa nama diletakkan di meja seorang jaksa. Isinya daftar pembayaran untuk “paket putusan” di Pengadilan Negeri Nusa Karya. Nama-nama di dalamnya bukan hanya pihak berperkara, tetapi juga orang di dalam ruang sidang. Enam belas adegan menguji apakah integritas bisa ditegakkan ketika pengawas, saksi, dan kawan sendiri ikut diuji.',
-      locked: 'Berkas Ruang Gelap terbuka setelah Berkas Rantai Emas selesai.',
+      locked: 'Selesaikan berkas sebelumnya untuk membuka berkas ini.',
       axes: ['integritas', 'keadilan'],
       axisLabels: ['Integritas', 'Keadilan'],
       scenes: [
@@ -1774,7 +1774,7 @@
       id: 'laut', title: 'Berkas Biru: Laut yang Dibeli', color: 'Biru', bidang: 'Pidana Khusus · Perikanan',
       kicker: 'Berkas Lanjutan XXIII · IUU Fishing',
       intro: 'Di perairan Natuna, sebuah kapal berbendera asing mematikan AIS dan memindahkan hasil tangkapan ke kapal pengangkut. Di palka ada ikan bernilai miliaran, di dokumen ada SIPI yang tampak sah, dan di bawah dek ada awak yang takut pulang. Tujuh belas adegan menguji apakah laut bisa dibela dengan bukti yang bergerak, menghilang, dan saling bertentangan.',
-      locked: 'Berkas Laut yang Dibeli terbuka setelah Berkas Ruang Gelap selesai.',
+      locked: 'Selesaikan berkas sebelumnya untuk membuka berkas ini.',
       axes: ['ketelitian', 'keberanian'],
       axisLabels: ['Ketelitian', 'Keberanian'],
       scenes: [
@@ -1960,7 +1960,7 @@
       id: 'kristal', title: 'Berkas Merah Muda: Labirin Kristal', color: 'Merah Muda', bidang: 'Pidana Khusus · Narkotika',
       kicker: 'Berkas Lanjutan XXIV · Narkotika & Prekursor',
       intro: 'Pukul 03.10, sebuah gudang di Kawasan Industri Nusa Karya terbakar. Di dalamnya ada drum pelarut, alat pemanas, dan kristal putih yang belum sempat dikemas. Satu pekerja terluka. Di luar pagar, truk prekursor menunggu. Delapan belas adegan menguji apakah jaringan narkotika bisa dibongkar tanpa merusak bukti, korban, dan keadilan itu sendiri.',
-      locked: 'Berkas Labirin Kristal terbuka setelah Berkas Laut yang Dibeli selesai.',
+      locked: 'Selesaikan berkas sebelumnya untuk membuka berkas ini.',
       axes: ['ketelitian', 'keadilan'],
       axisLabels: ['Ketelitian', 'Keadilan'],
       scenes: [
@@ -2156,7 +2156,7 @@
       id: 'jendela', title: 'Berkas Merah Muda: Kota Tanpa Jendela', color: 'Merah Muda', bidang: 'Pidana Khusus · TPPO',
       kicker: 'Berkas Lanjutan XXV · Perdagangan Orang',
       intro: 'Seorang ibu datang ke kejaksaan dengan ponsel di tangan. Anaknya, Nadia, mengirim pesan terakhir dari sebuah kota di negara seberang: “Aku tidak boleh keluar. Ada penjaga.” Di belakang pesan itu ada agen tenaga kerja, tiket pesawat, utang, dan gedung tanpa jendela. Sembilan belas adegan menguji apakah keadilan bisa menembus batas negara tanpa kehilangan korban di dalamnya.',
-      locked: 'Berkas Kota Tanpa Jendela terbuka setelah Berkas Labirin Kristal selesai.',
+      locked: 'Selesaikan berkas sebelumnya untuk membuka berkas ini.',
       axes: ['ketelitian', 'kemanusiaan'],
       axisLabels: ['Ketelitian', 'Kemanusiaan'],
       scenes: [
@@ -2362,7 +2362,7 @@
       id: 'keputusan', title: 'Berkas Emas: Ruang Keputusan', color: 'Emas', bidang: 'Kepemimpinan · Manajemen Strategis',
       kicker: 'Berkas Lanjutan XXVI · Eselon I & POAC',
       intro: 'Kamu kini memimpin Kejaksaan. Di meja ada Proyek Strategis Nusantara: pelabuhan senilai Rp4,2 triliun, mark-up dredging, konsultan fiktif, dan tekanan politik yang datang lewat banyak pintu. Tidak ada keputusan yang bersih dari risiko. Dua puluh adegan mengikuti POAC — Planning, Organizing, Actuating, Controlling — untuk menguji apakah pemimpin bisa tegas tanpa kehilangan integritas.',
-      locked: 'Berkas Ruang Keputusan terbuka setelah Berkas Kota Tanpa Jendela selesai.',
+      locked: 'Selesaikan berkas sebelumnya untuk membuka berkas ini.',
       axes: ['strategi', 'integritas'],
       axisLabels: ['Strategi', 'Integritas'],
       scenes: [
@@ -2575,10 +2575,10 @@
       disclaimer: 'Berkas Emas: Ruang Keputusan adalah cerita fiktif untuk edukasi hukum dan manajemen. Tidak merujuk orang, perusahaan, atau instansi nyata, dan bukan nasihat hukum.'
     },
     {
-      id: 'rantai_keputusan', title: 'Berkas Emas: Rantai Keputusan', color: 'Emas', bidang: 'Kepemimpinan · Manajemen Berjenjang',
+      id: 'rantai_keputusan', title: 'Berkas Simulasi: Rantai Keputusan', color: 'Emas', bidang: 'Kepemimpinan · Manajemen Berjenjang',
       kicker: 'Berkas Lanjutan XXVII · Eselon IV–I & POAC',
       intro: 'Satu laporan kecil tentang pengadaan alat kesehatan Rp7,8 miliar naik dari meja Kasi Pidsus ke Kajari, Kajati, Jaksa Agung Muda, sampai Jaksa Agung. Di setiap eselon, POAC berubah bentuk: rencana menjadi kebijakan, delegasi menjadi mandat, kendali menjadi akuntabilitas publik. Dua puluh satu adegan menguji apakah rantai keputusan bisa utuh dari bawah sampai puncak.',
-      locked: 'Berkas Rantai Keputusan terbuka setelah Berkas Ruang Keputusan selesai.',
+      locked: 'Selesaikan berkas sebelumnya untuk membuka berkas ini.',
       axes: ['strategi', 'integritas'],
       axisLabels: ['Strategi', 'Integritas'],
       scenes: [
@@ -2804,7 +2804,7 @@
       id: 'puncak_krisis', title: 'Berkas Emas: Puncak Krisis', color: 'Emas', bidang: 'Kepemimpinan · Manajemen Krisis',
       kicker: 'Berkas Lanjutan XXVIII · Jaksa Agung & POAC',
       intro: 'Pukul 03.00, data lima belas saksi bocor. Dua diancam, satu dirawat di rumah sakit. Seorang deputi dituding menjual data. Media menuntut pengunduran diri, mitra internasional mengancam menarik kerja sama, dan faksi internal saling menyalahkan. Sebagai Jaksa Agung, kamu harus memimpin krisis yang menyerang kepercayaan, bukan hanya satu perkara. Dua puluh dua adegan menguji POAC di titik paling dingin: ketika semua orang menunggu keputusanmu.',
-      locked: 'Berkas Puncak Krisis terbuka setelah Berkas Rantai Keputusan selesai.',
+      locked: 'Selesaikan berkas sebelumnya untuk membuka berkas ini.',
       axes: ['strategi', 'integritas'],
       axisLabels: ['Strategi', 'Integritas'],
       scenes: [
@@ -3035,8 +3035,457 @@
         { id: 'lumpuh', title: 'Krisis yang Lumpuh', text: 'Integritas dijaga, tetapi strategi, koordinasi, dan kapasitas tidak cukup. Krisis berlarut, kepercayaan runtuh, dan celah lama kembali terbuka. Niat baik tanpa manajemen tidak menyelamatkan institusi.' }
       ],
       disclaimer: 'Berkas Emas: Puncak Krisis adalah cerita fiktif untuk edukasi hukum dan manajemen. Tidak merujuk orang, perusahaan, atau instansi nyata, dan bukan nasihat hukum.'
+    },
+    {
+      id: 'eselon4', title: 'Berkas Perunggu: Meja Kasi', color: 'Perunggu', bidang: 'Eselon IV · Kepemimpinan Operasional',
+      kicker: 'Jenjang Karier II · Kasi Pidsus',
+      intro: 'Kamu Kasi Pidsus di Kejaksaan Negeri. Sebuah laporan kecil tentang pungutan liar di pasar masuk ke mejamu. Nilainya tidak besar, tetapi menyentuh pedagang, oknum, dan kepercayaan warga. Lima adegan menguji kepemimpinan operasional: rencana, tim, tindakan, tekanan, dan berkas.',
+      locked: 'Selesaikan berkas sebelumnya untuk membuka berkas ini.',
+      axes: ['ketelitian', 'kepemimpinan'],
+      axisLabels: ['Ketelitian', 'Kepemimpinan'],
+      scenes: [
+        {
+          id: 'laporan', label: 'Adegan 01', title: 'Laporan Pasar', place: 'Kejaksaan Negeri · Planning', time: 'Hari 101 · 08.10',
+          text: 'Pedagang melaporkan pungutan Rp50 ribu per kios setiap minggu. Tidak ada kuitansi resmi. Laporan hanya berisi nama panggilan, foto lapak, dan satu rekaman suara. Kamu harus menentukan apakah ini layak dinaikkan.',
+          question: 'Apa rencana pertamamu?',
+          options: [
+            { id: 'verifikasi', label: 'Verifikasi laporan, catat kronologi, dan tetapkan ruang lingkup.', result: 'Laporan punya arah. Tim tahu bukti apa yang harus dicari.', ketelitian: 2, kepemimpinan: 1 },
+            { id: 'tutup', label: 'Tutup laporan karena nilainya kecil.', result: 'Beban berkurang. Namun pola pungutan tetap berjalan.', ketelitian: 2, kepemimpinan: 0 },
+            { id: 'umbar', label: 'Umumkan ke media agar cepat ditangani.', result: 'Perhatian naik. Namun saksi dan bukti menjadi terbuka.', ketelitian: 0, kepemimpinan: 2 }
+          ]
+        },
+        {
+          id: 'tim', label: 'Adegan 02', title: 'Dua Staf', place: 'Ruang Kasi · Organizing', time: 'Hari 101 · 13.00',
+          text: 'Timmu hanya dua staf. Salah satunya punya keluarga yang berjualan di pasar. Kamu harus membagi tugas, memeriksa konflik kepentingan, dan memastikan tidak ada pekerjaan yang menumpuk.',
+          question: 'Bagaimana kamu membagi tim?',
+          options: [
+            { id: 'peran', label: 'Tetapkan peran, periksa konflik kepentingan, dan buat jalur laporan.', result: 'Tim kecil bekerja jelas tanpa celah konflik.', ketelitian: 2, kepemimpinan: 1 },
+            { id: 'sendiri', label: 'Kerjakan sendiri agar tidak ada kebocoran.', result: 'Kontrol penuh. Namun kamu menjadi bottleneck.', ketelitian: 2, kepemimpinan: 0 },
+            { id: 'lepas', label: 'Bagi tugas tanpa memeriksa konflik kepentingan.', result: 'Pekerjaan cepat. Namun risiko kebocoran meningkat.', ketelitian: 0, kepemimpinan: 2 }
+          ]
+        },
+        {
+          id: 'langkah', label: 'Adegan 03', title: 'Langkah Pertama', place: 'Pasar Nusa Karya · Actuating', time: 'Hari 102 · 09.30',
+          text: 'Di pasar, pedagang takut bicara terbuka. Seorang juru parkir menawarkan “jalan aman” jika kamu mau berdamai. Kamu harus mengamankan bukti dan melindungi saksi tanpa membuat keributan.',
+          question: 'Apa tindakan pertamamu?',
+          options: [
+            { id: 'amankan', label: 'Amankan rekaman, catat saksi, dan koordinasikan dengan inspektorat.', result: 'Bukti dan saksi terjaga. Koordinasi memperkuat laporan.', ketelitian: 2, kepemimpinan: 1 },
+            { id: 'sita', label: 'Sita semua barang tanpa catatan.', result: 'Barang berpindah. Namun asal-usulnya sulit dibuktikan.', ketelitian: 2, kepemimpinan: 0 },
+            { id: 'damai', label: 'Terima jalan damai agar pasar tenang.', result: 'Pasar tenang. Namun pungutan dan pelaku tetap berjalan.', ketelitian: 0, kepemimpinan: 2 }
+          ]
+        },
+        {
+          id: 'tekanan', label: 'Adegan 04', title: 'Tekanan Kecil', place: 'Ruang Kasi · Actuating', time: 'Hari 103 · 16.20',
+          text: 'Seorang oknum dinas meminta kasus tidak dilanjutkan. Ia menyebut pungutan itu “kebiasaan lama”. Ia juga menawarkan bantuan untuk kariermu.',
+          question: 'Bagaimana kamu merespons?',
+          options: [
+            { id: 'batas', label: 'Catat permintaan, tolak intervensi, dan lanjutkan sesuai prosedur.', result: 'Batas jelas. Kasus berjalan tanpa kompromi.', ketelitian: 2, kepemimpinan: 1 },
+            { id: 'tawar', label: 'Bernegosiasi agar kasus tidak melebar.', result: 'Konflik mereda. Namun keadilan dan keberanian melemah.', ketelitian: 2, kepemimpinan: 0 },
+            { id: 'lawan', label: 'Tantang oknum di depan publik.', result: 'Publik mendukung. Namun proses dan saksi menjadi rentan.', ketelitian: 0, kepemimpinan: 2 }
+          ]
+        },
+        {
+          id: 'berkas', label: 'Adegan 05', title: 'Berkas Kasi', place: 'Meja Kasi · Controlling', time: 'Hari 110 · 15.00',
+          text: 'Berkas akan dinaikkan ke Kajari. Ada bukti, saksi, dan tekanan yang tercatat. Kamu harus memutuskan apakah berkas ini cukup kuat atau perlu pendalaman.',
+          question: 'Apa keputusanmu?',
+          options: [
+            { id: 'tuntas', label: 'Lengkapi berkas, uji bukti, dan naikkan dengan catatan risiko.', result: 'Berkas siap. Kepemimpinan dan ketelitian berjalan bersama.', ketelitian: 2, kepemimpinan: 1 },
+            { id: 'kaku', label: 'Naikkan hanya karena prosedur, tanpa menimbang dampak.', result: 'Prosedur terpenuhi. Namun kepemimpinan dan konteks hilang.', ketelitian: 2, kepemimpinan: 0 },
+            { id: 'longgar', label: 'Tahan berkas agar pasar tetap tenang.', result: 'Pasar tenang. Namun keadilan dan akuntabilitas tertunda.', ketelitian: 0, kepemimpinan: 2 }
+          ]
+        }
+      ],
+      endings: [
+        { id: 'tuntas', title: 'Meja yang Tuntas', text: 'Berkas naik dengan bukti yang teruji dan kepemimpinan yang menjaga saksi. Perkara kecil menjadi awal perubahan budaya di pasar.' },
+        { id: 'kaku', title: 'Meja yang Kaku', text: 'Prosedur berjalan, tetapi kepemimpinan tidak hadir. Saksi merasa dipakai dan masalah di pasar tidak selesai.' },
+        { id: 'longgar', title: 'Meja yang Longgar', text: 'Pasar tenang karena kasus ditahan. Namun pungutan berlanjut dan warga belajar bahwa laporan tidak selalu membawa keadilan.' }
+      ],
+      disclaimer: 'Berkas Perunggu: Meja Kasi adalah cerita fiktif untuk edukasi hukum dan manajemen.'
+    },
+    {
+      id: 'eselon3', title: 'Berkas Tembaga: Ruang Kajari', color: 'Tembaga', bidang: 'Eselon III · Manajemen Menengah',
+      kicker: 'Jenjang Karier III · Kepala Kejaksaan Negeri',
+      intro: 'Kamu kini Kajari. Berkas pungutan pasar berkembang ke dinas dan vendor. Nilainya naik, saksi mulai hilang, dan kepala daerah ikut menekan. Enam adegan menguji manajemen menengah: eskalasi, struktur, koordinasi, tekanan, krisis, dan mutu berkas.',
+      locked: 'Selesaikan berkas sebelumnya untuk membuka berkas ini.',
+      axes: ['koordinasi', 'integritas'],
+      axisLabels: ['Koordinasi', 'Integritas'],
+      scenes: [
+        {
+          id: 'eskalasi', label: 'Adegan 01', title: 'Naik Berkas', place: 'Ruang Kajari · Planning', time: 'Hari 201 · 08.00',
+          text: 'Berkas dari Kasi menunjukkan vendor yang sama dipakai di tiga instansi. Nilainya naik menjadi Rp2 miliar. Kamu harus memutuskan apakah kasus tetap di satu instansi atau melebar.',
+          question: 'Bagaimana kamu merencanakan eskalasi?',
+          options: [
+            { id: 'eskalasi', label: 'Verifikasi lintas instansi, susun rencana, dan siapkan sumber daya.', result: 'Pola terlihat. Eskalasi punya dasar dan kapasitas.', koordinasi: 2, integritas: 1 },
+            { id: 'lokal', label: 'Tahan di satu instansi agar tidak menarik perhatian.', result: 'Kontrol lokal kuat. Namun jaringan lebih besar aman.', koordinasi: 2, integritas: 0 },
+            { id: 'besar', label: 'Naikkan ke provinsi tanpa verifikasi.', result: 'Kasus terlihat besar. Namun berkas bisa dikembalikan.', koordinasi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'struktur', label: 'Adegan 02', title: 'Tiga Kasi', place: 'Ruang Rapat · Organizing', time: 'Hari 201 · 13.10',
+          text: 'Kamu membentuk satuan tugas dengan Kasi Pidsus, Kasi Intel, dan staf audit. Ada yang ingin menahan tersangka sekarang; ada yang ingin menunggu. Kamu harus membagi kewenangan.',
+          question: 'Bagaimana kamu menyusun satuan tugas?',
+          options: [
+            { id: 'struktur', label: 'Tetapkan peran, deputi, jalur laporan, dan batas kewenangan.', result: 'Tim bergerak dengan arah jelas dan kontrol terjaga.', koordinasi: 2, integritas: 1 },
+            { id: 'sentral', label: 'Pusatkan semua keputusan di kamu.', result: 'Kontrol ketat. Namun tim menunggu dan kehilangan inisiatif.', koordinasi: 2, integritas: 0 },
+            { id: 'lepas', label: 'Biarkan setiap kasi bekerja sendiri.', result: 'Tidak ada gesekan. Namun tugas tumpang tindih.', koordinasi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'koordinasi', label: 'Adegan 03', title: 'Rapat Kasi', place: 'Ruang Koordinasi · Actuating', time: 'Hari 202 · 10.00',
+          text: 'Kasi Intel punya informasi, Kasi Pidsus punya bukti, dan audit punya data. Mereka berdebat tentang siapa yang berwenang. Kamu harus memimpin rapat tanpa memihak secara buta.',
+          question: 'Bagaimana kamu memimpin rapat?',
+          options: [
+            { id: 'dengar', label: 'Dengar semua, uji data, dan tetapkan pembagian tugas.', result: 'Keputusan diterima karena prosesnya terbuka.', koordinasi: 2, integritas: 1 },
+            { id: 'paksa', label: 'Potong perdebatan dan pilih yang paling cepat.', result: 'Rapat selesai. Namun tim merasa tidak didengar.', koordinasi: 2, integritas: 0 },
+            { id: 'biarkan', label: 'Biarkan mereka menyelesaikan sendiri.', result: 'Tidak ada konfrontasi. Namun koordinasi kacau.', koordinasi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'tekanan', label: 'Adegan 04', title: 'Bupati', place: 'Ruang Kajari · Actuating', time: 'Hari 204 · 18.20',
+          text: 'Bupati meminta kasus diselesaikan “secara kekeluargaan”. Ia menyebut proyek daerah bisa terganggu. Media lokal mulai memberitakan.',
+          question: 'Bagaimana kamu merespons?',
+          options: [
+            { id: 'batas', label: 'Catat permintaan, tolak intervensi, dan lindungi saksi.', result: 'Batas jelas. Tekanan tidak mengubah arah.', koordinasi: 2, integritas: 1 },
+            { id: 'tawar', label: 'Bernegosiasi agar kasus tidak melebar.', result: 'Konflik mereda. Namun keadilan dikorbankan.', koordinasi: 2, integritas: 0 },
+            { id: 'lawan', label: 'Tantang bupati di media.', result: 'Publik mendukung. Namun proses dan saksi rentan.', koordinasi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'krisis', label: 'Adegan 05', title: 'Saksi Hilang', place: 'Ruang Krisis · Actuating', time: 'Hari 206 · 21.00',
+          text: 'Saksi kunci tidak kembali ke rumah. Keluarganya panik. Media menyebut kasus runtuh. Kamu harus memimpin krisis tanpa kehilangan bukti dan kepercayaan.',
+          question: 'Apa keputusan krisismu?',
+          options: [
+            { id: 'lindungi', label: 'Cari saksi, amankan keluarga, dan uji ulang keterangan.', result: 'Saksi ditemukan dan keterangan diperkuat bukti lain.', koordinasi: 2, integritas: 1 },
+            { id: 'tahan', label: 'Tahan keluarga saksi agar mereka memberi informasi.', result: 'Informasi cepat. Namun hak dan kepercayaan dilanggar.', koordinasi: 2, integritas: 0 },
+            { id: 'bocor', label: 'Bocorkan identitas pelaku agar publik menekan.', result: 'Publik marah. Namun proses dan keselamatan saksi rusak.', koordinasi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'berkas', label: 'Adegan 06', title: 'Berkas Kajari', place: 'Meja Kajari · Controlling', time: 'Hari 215 · 10.00',
+          text: 'Berkas akan dikirim ke Kajati. Ada tekanan agar cepat, tetapi satu dokumen kunci belum lengkap. Kamu harus memutuskan mutu berkas.',
+          question: 'Apa keputusanmu?',
+          options: [
+            { id: 'sinergi', label: 'Lengkapi dokumen, legal review, dan kirim dengan catatan koordinasi.', result: 'Berkas matang dan koordinasi terjaga.', koordinasi: 2, integritas: 1 },
+            { id: 'komando', label: 'Kirim sekarang agar cepat, lengkapi belakangan.', result: 'Cepat. Namun berkas bisa dikembalikan.', koordinasi: 2, integritas: 0 },
+            { id: 'pecah', label: 'Tahan berkas agar konflik lokal mereda.', result: 'Konflik mereda. Namun jaringan lebih besar aman.', koordinasi: 0, integritas: 2 }
+          ]
+        }
+      ],
+      endings: [
+        { id: 'sinergi', title: 'Ruang yang Sinergis', text: 'Berkas naik dengan koordinasi yang jelas dan integritas yang terjaga. Setiap kasi merasa punya peran, bukan hanya perintah.' },
+        { id: 'komando', title: 'Ruang yang Komando', text: 'Berkas bergerak cepat karena semua diputuskan dari atas. Namun koordinasi menjadi formalitas dan mutu bukti terabaikan.' },
+        { id: 'pecah', title: 'Ruang yang Pecah', text: 'Konflik lokal mereda karena berkas ditahan. Namun faksi internal dan jaringan luar tetap berjalan.' }
+      ],
+      disclaimer: 'Berkas Tembaga: Ruang Kajari adalah cerita fiktif untuk edukasi hukum dan manajemen.'
+    },
+    {
+      id: 'eselon2', title: 'Berkas Perak: Ruang Kajati', color: 'Perak', bidang: 'Eselon II · Manajemen Wilayah',
+      kicker: 'Jenjang Karier IV · Kepala Kejaksaan Tinggi',
+      intro: 'Kamu kini Kajati. Kasus pungutan kecil telah menjadi jaringan lintas kabupaten dengan nilai Rp120 miliar. Tujuh adegan menguji manajemen wilayah: strategi, struktur, anggaran, media, tekanan gubernur, krisis saksi, dan mutu berkas.',
+      locked: 'Selesaikan berkas sebelumnya untuk membuka berkas ini.',
+      axes: ['strategi', 'akuntabilitas'],
+      axisLabels: ['Strategi', 'Akuntabilitas'],
+      scenes: [
+        {
+          id: 'provinsi', label: 'Adegan 01', title: 'Peta Provinsi', place: 'Kejaksaan Tinggi · Planning', time: 'Hari 301 · 08.30',
+          text: 'Berkas menunjukkan vendor yang sama, konsultan yang sama, dan rekening yang bertemu di satu perusahaan. Nilainya Rp120 miliar. Kamu harus menyusun strategi provinsi tanpa kehilangan detail lokal.',
+          question: 'Bagaimana kamu menyusun strategi?',
+          options: [
+            { id: 'peta', label: 'Petakan korporasi, aset, yurisdiksi, dan pola lintas kabupaten.', result: 'Gambaran provinsi terlihat. Strategi punya dasar dan prioritas.', strategi: 2, akuntabilitas: 1 },
+            { id: 'satu', label: 'Fokus pada satu kabupaten agar cepat ada hasil.', result: 'Hasil cepat. Namun jaringan provinsi dan aset tetap aman.', strategi: 2, akuntabilitas: 0 },
+            { id: 'publik', label: 'Bangun tekanan publik lebih dulu, baru susun strategi.', result: 'Dukungan publik naik. Namun arah dan bukti belum siap.', strategi: 0, akuntabilitas: 2 }
+          ]
+        },
+        {
+          id: 'struktur', label: 'Adegan 02', title: 'Satgas Provinsi', place: 'Ruang Rapat · Organizing', time: 'Hari 301 · 13.00',
+          text: 'Kamu membentuk satuan tugas provinsi. Ada Kajari yang ingin otonomi, ada bidang yang ingin kontrol penuh. Kamu harus membagi kewenangan tanpa membuat mereka merasa dikuasai.',
+          question: 'Bagaimana kamu menyusun satgas?',
+          options: [
+            { id: 'struktur', label: 'Tetapkan peran, jalur laporan, dan ruang otonomi Kajari.', result: 'Satgas bergerak dengan kontrol dan kepemilikan bersama.', strategi: 2, akuntabilitas: 1 },
+            { id: 'ambil', label: 'Ambil alih semua perkara agar seragam.', result: 'Kontrol kuat. Namun Kajari kehilangan inisiatif.', strategi: 2, akuntabilitas: 0 },
+            { id: 'lepas', label: 'Biarkan setiap Kajari bekerja sendiri.', result: 'Tidak ada gesekan. Namun data dan strategi terpecah.', strategi: 0, akuntabilitas: 2 }
+          ]
+        },
+        {
+          id: 'anggaran', label: 'Adegan 03', title: 'Anggaran Terbatas', place: 'Ruang Anggaran · Organizing', time: 'Hari 302 · 10.20',
+          text: 'Anggaran provinsi terbatas. Kamu bisa membiayai audit forensik, perlindungan saksi, tim hukum, atau perjalanan lintas kabupaten. Tidak semua bisa penuh.',
+          question: 'Bagaimana kamu mengalokasikan anggaran?',
+          options: [
+            { id: 'alokasi', label: 'Alokasikan berdasarkan risiko dan siapkan cadangan.', result: 'Sumber daya tepat sasaran dan ada ruang untuk kejutan.', strategi: 2, akuntabilitas: 1 },
+            { id: 'besar', label: 'Fokuskan semua anggaran untuk satu target besar.', result: 'Satu target terlihat. Namun saksi dan audit kehilangan dukungan.', strategi: 2, akuntabilitas: 0 },
+            { id: 'minim', label: 'Gunakan anggaran seminimal mungkin.', result: 'Anggaran aman. Namun respons lambat dan krisis bisa membesar.', strategi: 0, akuntabilitas: 2 }
+          ]
+        },
+        {
+          id: 'media', label: 'Adegan 04', title: 'Media Provinsi', place: 'Ruang Pers · Actuating', time: 'Hari 303 · 11.00',
+          text: 'Media provinsi menuntut nama dan kronologi. Sebagian informasi sudah bocor. Kamu harus berbicara tanpa merusak proses dan keselamatan saksi.',
+          question: 'Bagaimana kamu mengelola media?',
+          options: [
+            { id: 'fakta', label: 'Sampaikan fakta terverifikasi, batas penyelidikan, dan praduga tak bersalah.', result: 'Publik mendapat kejelasan. Proses dan saksi terjaga.', strategi: 2, akuntabilitas: 1 },
+            { id: 'dramatis', label: 'Umumkan nama besar dan janji hukuman maksimal.', result: 'Media senang. Namun janji dan nama yang belum terbukti merusak perkara.', strategi: 2, akuntabilitas: 0 },
+            { id: 'diam', label: 'Tolak semua pertanyaan sampai selesai.', result: 'Tidak ada salah bicara. Namun rumor mengisi kekosongan.', strategi: 0, akuntabilitas: 2 }
+          ]
+        },
+        {
+          id: 'tekanan', label: 'Adegan 05', title: 'Gubernur', place: 'Ruang Kajati · Actuating', time: 'Hari 305 · 19.00',
+          text: 'Gubernur meminta kasus tidak mengganggu investasi provinsi. Ia menawarkan dukungan anggaran jika kasus “dibingkai ulang”. Tidak ada tawaran tertulis.',
+          question: 'Bagaimana kamu merespons?',
+          options: [
+            { id: 'batas', label: 'Catat permintaan, tolak intervensi, dan buka jalur resmi.', result: 'Batas jelas. Tekanan tidak mengubah arah.', strategi: 2, akuntabilitas: 1 },
+            { id: 'tawar', label: 'Bernegosiasi agar anggaran dan investasi aman.', result: 'Anggaran aman. Namun independensi melemah.', strategi: 2, akuntabilitas: 0 },
+            { id: 'lawan', label: 'Tantang gubernur di media.', result: 'Publik mendukung. Namun konflik terbuka mengorbankan perkara.', strategi: 0, akuntabilitas: 2 }
+          ]
+        },
+        {
+          id: 'krisis', label: 'Adegan 06', title: 'Saksi Berbalik', place: 'Ruang Krisis · Actuating', time: 'Hari 307 · 21.30',
+          text: 'Saksi kunci menarik keterangan. Ia mengaku diancam. Media menyebut kasus politik. Kamu harus memimpin krisis tanpa kehilangan saksi dan kepercayaan.',
+          question: 'Apa keputusan krisismu?',
+          options: [
+            { id: 'krisis', label: 'Lindungi saksi, audit kebocoran, dan cari corroborasi.', result: 'Saksi aman dan keterangan diperkuat bukti lain.', strategi: 2, akuntabilitas: 1 },
+            { id: 'tahan', label: 'Tahan saksi karena keterangannya berubah.', result: 'Ada tindakan tegas. Namun saksi lain makin takut.', strategi: 2, akuntabilitas: 0 },
+            { id: 'bocor', label: 'Sebarkan rekaman tekanan agar publik marah.', result: 'Dukungan naik. Namun prosedur dan keselamatan saksi rusak.', strategi: 0, akuntabilitas: 2 }
+          ]
+        },
+        {
+          id: 'berkas', label: 'Adegan 07', title: 'Berkas Kajati', place: 'Meja Kajati · Controlling', time: 'Hari 320 · 14.00',
+          text: 'Berkas akan naik ke Jaksa Agung Muda. Kamu harus memastikan strategi, bukti, dan akuntabilitas berjalan bersama.',
+          question: 'Apa keputusanmu?',
+          options: [
+            { id: 'utuh', label: 'Lengkapi berkas, audit internal, dan kirim dengan peta risiko.', result: 'Berkas matang dan akuntabilitas terjaga.', strategi: 2, akuntabilitas: 1 },
+            { id: 'kendali', label: 'Kirim cepat agar kendali provinsi terlihat kuat.', result: 'Cepat. Namun mutu dan akuntabilitas bisa dikorbankan.', strategi: 2, akuntabilitas: 0 },
+            { id: 'lepas', label: 'Tahan berkas agar konflik provinsi mereda.', result: 'Konflik mereda. Namun jaringan nasional aman.', strategi: 0, akuntabilitas: 2 }
+          ]
+        }
+      ],
+      endings: [
+        { id: 'utuh', title: 'Wilayah yang Utuh', text: 'Strategi provinsi berjalan dengan akuntabilitas. Kajari punya peran, bukti teruji, dan aset mulai dilacak.' },
+        { id: 'kendali', title: 'Wilayah yang Dikendalikan', text: 'Kendali provinsi terlihat kuat, tetapi akuntabilitas dan mutu berkas melemah. Kajari bekerja karena takut, bukan karena percaya.' },
+        { id: 'lepas', title: 'Wilayah yang Lepas', text: 'Konflik provinsi mereda karena berkas ditahan. Namun jaringan nasional dan aset tetap aman.' }
+      ],
+      disclaimer: 'Berkas Perak: Ruang Kajati adalah cerita fiktif untuk edukasi hukum dan manajemen.'
+    },
+    {
+      id: 'eselon1', title: 'Berkas Emas: Ruang JAM', color: 'Emas', bidang: 'Eselon I · Manajemen Strategis',
+      kicker: 'Jenjang Karier V · Jaksa Agung Muda',
+      intro: 'Kamu kini Jaksa Agung Muda Pidana Khusus. Kasus provinsi menyentuh perusahaan pelat merah, mitra asing, dan aset di tiga negara. Nilainya Rp1,2 triliun. Delapan adegan menguji manajemen strategis: peta nasional, mandat, koordinasi, anggaran, media, tekanan, diskresi, dan berkas.',
+      locked: 'Selesaikan berkas sebelumnya untuk membuka berkas ini.',
+      axes: ['strategi', 'integritas'],
+      axisLabels: ['Strategi', 'Integritas'],
+      scenes: [
+        {
+          id: 'nasional', label: 'Adegan 01', title: 'Peta Nasional', place: 'Kejaksaan Agung · Planning', time: 'Hari 401 · 08.20',
+          text: 'Kasus ini menyentuh perusahaan pelat merah, mitra asing, dan aset di tiga negara. Kamu harus menyusun strategi nasional tanpa kehilangan detail lokal.',
+          question: 'Bagaimana kamu menyusun strategi?',
+          options: [
+            { id: 'strategi', label: 'Susun teori kasus, peta aset, yurisdiksi, dan prioritas penuntutan.', result: 'Strategi nasional punya arah dan prioritas.', strategi: 2, integritas: 1 },
+            { id: 'besar', label: 'Kejar aktor politik paling besar lebih dulu.', result: 'Publik melihat keberanian. Namun bukti dan waktu bisa habis.', strategi: 2, integritas: 0 },
+            { id: 'narasi', label: 'Bangun narasi publik lebih dulu, lalu cari bukti.', result: 'Cerita kuat. Namun bukti yang dipaksakan patah.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'mandat', label: 'Adegan 02', title: 'Mandat Lintas Bidang', place: 'Ruang Rapat · Organizing', time: 'Hari 401 · 13.10',
+          text: 'Kamu membentuk tim lintas bidang: pidsus, intelijen, pengawasan, dan pemulihan aset. Ada ego sektoral dan permintaan kewenangan penuh.',
+          question: 'Bagaimana kamu menyusun tim?',
+          options: [
+            { id: 'mandat', label: 'Tetapkan mandat, peran, pemisahan fungsi, dan jalur laporan.', result: 'Tim bekerja dengan batas jelas dan fokus.', strategi: 2, integritas: 1 },
+            { id: 'sentral', label: 'Pusatkan semua keputusan di kamu.', result: 'Kontrol ketat. Namun tim pasif dan kamu menjadi hambatan.', strategi: 2, integritas: 0 },
+            { id: 'lepas', label: 'Biarkan setiap bidang bekerja tanpa mandat.', result: 'Tim bergerak. Namun konflik dan kebocoran muncul.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'koordinasi', label: 'Adegan 03', title: 'Meja JAM', place: 'Ruang Koordinasi · Organizing', time: 'Hari 402 · 10.00',
+          text: 'Kepolisian, audit, mitra internasional, dan pengawasan internal punya data sendiri. Kamu harus menyatukan mereka tanpa kehilangan kendali.',
+          question: 'Bagaimana kamu mengoordinasikan?',
+          options: [
+            { id: 'protokol', label: 'Buat protokol bersama, pembagian tugas, dan satu pintu informasi.', result: 'Koordinasi jelas dan data tidak tumpang tindih.', strategi: 2, integritas: 1 },
+            { id: 'ambil', label: 'Ambil alih semua urusan agar cepat.', result: 'Gerak cepat. Namun mitra merasa dilewati.', strategi: 2, integritas: 0 },
+            { id: 'pasif', label: 'Biarkan setiap lembaga bekerja sendiri.', result: 'Tidak ada gesekan. Namun data dan strategi terpecah.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'anggaran', label: 'Adegan 04', title: 'Anggaran Nasional', place: 'Ruang Anggaran · Organizing', time: 'Hari 403 · 09.00',
+          text: 'Anggaran nasional terbatas. Kamu bisa membiayai audit forensik, perlindungan saksi, tim hukum, atau pelacakan aset lintas negara.',
+          question: 'Bagaimana kamu mengalokasikan anggaran?',
+          options: [
+            { id: 'alokasi', label: 'Alokasikan berdasarkan risiko dan siapkan cadangan.', result: 'Sumber daya tepat sasaran dan ada ruang untuk kejutan.', strategi: 2, integritas: 1 },
+            { id: 'besar', label: 'Fokuskan semua anggaran untuk satu target.', result: 'Satu target terlihat. Namun saksi dan aset kehilangan dukungan.', strategi: 2, integritas: 0 },
+            { id: 'minim', label: 'Gunakan anggaran seminimal mungkin.', result: 'Anggaran aman. Namun respons lambat.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'media', label: 'Adegan 05', title: 'Media Nasional', place: 'Ruang Pers · Actuating', time: 'Hari 404 · 11.00',
+          text: 'Media nasional menuntut nama, angka, dan janji. Tersangka belum diadili dan saksi belum aman.',
+          question: 'Bagaimana kamu mengelola media?',
+          options: [
+            { id: 'fakta', label: 'Sampaikan fakta terverifikasi, batas penyelidikan, dan praduga tak bersalah.', result: 'Publik mendapat kejelasan dan proses terjaga.', strategi: 2, integritas: 1 },
+            { id: 'dramatis', label: 'Umumkan nama besar dan janji hukuman maksimal.', result: 'Media senang. Namun janji dan nama merusak perkara.', strategi: 2, integritas: 0 },
+            { id: 'diam', label: 'Tolak semua pertanyaan sampai selesai.', result: 'Tidak ada salah bicara. Namun rumor mengisi kekosongan.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'tekanan', label: 'Adegan 06', title: 'Menteri', place: 'Ruang JAM · Actuating', time: 'Hari 405 · 19.30',
+          text: 'Seorang menteri meminta proyek tidak terganggu. Seorang pengurus partai menawarkan “kesepahaman”. Tidak ada tawaran tertulis.',
+          question: 'Bagaimana kamu merespons?',
+          options: [
+            { id: 'batas', label: 'Catat kontak, tolak intervensi, dan buka jalur resmi.', result: 'Batas jelas dan tekanan tidak mengubah arah.', strategi: 2, integritas: 1 },
+            { id: 'tawar', label: 'Bernegosiasi diam-diam agar anggaran aman.', result: 'Anggaran aman. Namun independensi melemah.', strategi: 2, integritas: 0 },
+            { id: 'lawan', label: 'Tantang menteri di media.', result: 'Publik mendukung. Namun konflik terbuka mengorbankan perkara.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'diskresi', label: 'Adegan 07', title: 'Diskresi JAM', place: 'Ruang Keputusan · Actuating', time: 'Hari 406 · 09.40',
+          text: 'Ada permintaan agar kasus diselesaikan dengan “denda damai” dan tuntutan agar semua pelaku dituntut maksimal. Kamu harus memutuskan dalam batas hukum.',
+          question: 'Bagaimana kamu menggunakan diskresi?',
+          options: [
+            { id: 'batas', label: 'Gunakan diskresi terbatas, tertulis, dan diawasi; fokus pada korupsi besar.', result: 'Keputusan punya dasar dan tidak menjadi jalan bebas.', strategi: 2, integritas: 1 },
+            { id: 'damai', label: 'Terima denda damai untuk korupsi agar aset cepat kembali.', result: 'Aset cepat. Namun dasar hukumnya rapuh.', strategi: 2, integritas: 0 },
+            { id: 'semua', label: 'Tolak semua diskresi dan tuntut semua pelaku maksimal.', result: 'Terlihat tegas. Namun sumber daya habis.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'berkas', label: 'Adegan 08', title: 'Berkas JAM', place: 'Meja JAM · Controlling', time: 'Hari 420 · 14.00',
+          text: 'Berkas akan naik ke Jaksa Agung. Kamu harus memastikan strategi, bukti, dan akuntabilitas berjalan bersama.',
+          question: 'Apa keputusanmu?',
+          options: [
+            { id: 'nasional', label: 'Kirim berkas dengan peta risiko, audit, dan rencana pemulihan aset.', result: 'Berkas matang dan strategi nasional terjaga.', strategi: 2, integritas: 1 },
+            { id: 'teknokrat', label: 'Kirim cepat agar hasil terlihat, meski biaya tinggi.', result: 'Hasil cepat. Namun kepercayaan dan keadilan bisa terkikis.', strategi: 2, integritas: 0 },
+            { id: 'populis', label: 'Ikuti tuntutan publik agar terlihat tegas.', result: 'Dukungan naik. Namun keputusan rapuh.', strategi: 0, integritas: 2 }
+          ]
+        }
+      ],
+      endings: [
+        { id: 'nasional', title: 'Ruang yang Nasional', text: 'Strategi, koordinasi, dan integritas berjalan bersama. Berkas naik dengan peta risiko dan rencana pemulihan aset yang jelas.' },
+        { id: 'teknokrat', title: 'Ruang yang Teknokratik', text: 'Hasil terlihat dan berkas bergerak cepat. Namun biaya manusia, saksi, dan kepercayaan publik tidak sepenuhnya dihitung.' },
+        { id: 'populis', title: 'Ruang yang Populis', text: 'Dukungan publik naik karena kamu terlihat tegas. Namun bukti dan sistem belum cukup menopang keputusan.' }
+      ],
+      disclaimer: 'Berkas Emas: Ruang JAM adalah cerita fiktif untuk edukasi hukum dan manajemen.'
+    },
+    {
+      id: 'eselon_agung', title: 'Berkas Emas: Ruang Jaksa Agung', color: 'Emas', bidang: 'Jaksa Agung · Kepemimpinan Institusi',
+      kicker: 'Jenjang Karier VI · Puncak',
+      intro: 'Kamu kini Jaksa Agung. Kasus ini bukan lagi satu perkara, tetapi ujian kebijakan, struktur, suksesi, dan kepercayaan publik. Sembilan adegan menguji kepemimpinan institusi di titik paling tinggi.',
+      locked: 'Selesaikan berkas sebelumnya untuk membuka berkas ini.',
+      axes: ['strategi', 'integritas'],
+      axisLabels: ['Strategi', 'Integritas'],
+      scenes: [
+        {
+          id: 'kebijakan', label: 'Adegan 01', title: 'Kebijakan Puncak', place: 'Ruang Jaksa Agung · Planning', time: 'Hari 501 · 08.00',
+          text: 'Kasus ini menuntut kebijakan: seberapa jauh penuntutan, seberapa cepat pemulihan aset, dan seberapa besar ruang diskresi. Pasal 35 ayat (1) huruf a menempatkan kebijakan di tanganmu.',
+          question: 'Apa kebijakan yang kamu tetapkan?',
+          options: [
+            { id: 'kebijakan', label: 'Tetapkan prioritas, batas diskresi, indikator, dan akuntabilitas.', result: 'Kebijakan jelas dan bisa diuji.', strategi: 2, integritas: 1 },
+            { id: 'politis', label: 'Sesuaikan kebijakan dengan kepentingan politik terkuat.', result: 'Tekanan mereda. Namun independensi rusak.', strategi: 2, integritas: 0 },
+            { id: 'populis', label: 'Ikuti tuntutan publik agar terlihat tegas.', result: 'Dukungan naik. Namun kebijakan rapuh.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'struktur', label: 'Adegan 02', title: 'Struktur Kejaksaan', place: 'Ruang Reformasi · Organizing', time: 'Hari 502 · 10.20',
+          text: 'Kasus ini membuka celah karier, pengawasan, dan perlindungan whistleblower. Pasal 9B ayat (1) menuntut karier dan kinerja yang terbuka serta akuntabel.',
+          question: 'Apa yang kamu ubah?',
+          options: [
+            { id: 'reformasi', label: 'Perbaiki karier, pengawasan, whistleblower, dan pipeline kepemimpinan.', result: 'Perubahan menyentuh sistem dan menyiapkan pemimpin berikutnya.', strategi: 2, integritas: 1 },
+            { id: 'citra', label: 'Fokus pada kampanye citra dan slogan reformasi.', result: 'Publik melihat gerakan. Namun praktik lama berjalan.', strategi: 2, integritas: 0 },
+            { id: 'seremonial', label: 'Buat acara besar tanpa mengubah prosedur.', result: 'Sorotan tinggi. Namun celah yang sama terulang.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'suksesi', label: 'Adegan 03', title: 'Suksesi', place: 'Ruang Pimpinan · Organizing', time: 'Hari 503 · 09.30',
+          text: 'Institusi terlalu bergantung pada satu orang. Kamu harus menyiapkan pelaksana tugas, jalur karier, dan rencana suksesi.',
+          question: 'Bagaimana kamu menyiapkan suksesi?',
+          options: [
+            { id: 'suksesi', label: 'Tetapkan pelaksana tugas, jalur karier, dan handover terdokumentasi.', result: 'Organisasi berjalan tanpa kekosongan kewenangan.', strategi: 2, integritas: 1 },
+            { id: 'tunggu', label: 'Tunggu krisis selesai baru memikirkan suksesi.', result: 'Fokus pada krisis. Namun kekosongan bisa memperparah.', strategi: 2, integritas: 0 },
+            { id: 'kultus', label: 'Buat dirimu seolah tidak tergantikan.', result: 'Kontrol kuat. Namun regenerasi berhenti.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'anggaran', label: 'Adegan 04', title: 'Anggaran Institusi', place: 'Ruang Anggaran · Organizing', time: 'Hari 504 · 11.00',
+          text: 'Anggaran institusi terbatas. Kamu bisa membiayai reformasi digital, perlindungan saksi, pelatihan, atau pemulihan aset.',
+          question: 'Bagaimana kamu mengalokasikan anggaran?',
+          options: [
+            { id: 'alokasi', label: 'Alokasikan berdasarkan risiko dan prioritas institusi.', result: 'Sumber daya tepat sasaran dan reformasi berjalan.', strategi: 2, integritas: 1 },
+            { id: 'besar', label: 'Fokuskan semua anggaran untuk satu program besar.', result: 'Program terlihat. Namun kebutuhan lain terabaikan.', strategi: 2, integritas: 0 },
+            { id: 'minim', label: 'Gunakan anggaran seminimal mungkin.', result: 'Anggaran aman. Namun reformasi berjalan lambat.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'media', label: 'Adegan 05', title: 'Media Nasional', place: 'Ruang Pers · Actuating', time: 'Hari 505 · 11.00',
+          text: 'Media menuntut nama, angka, dan pengunduran diri. Sebagian informasi sudah bocor. Kamu harus berbicara tanpa merusak proses.',
+          question: 'Bagaimana kamu mengelola media?',
+          options: [
+            { id: 'fakta', label: 'Sampaikan fakta terverifikasi, batas penyelidikan, dan praduga tak bersalah.', result: 'Publik mendapat kejelasan dan proses terjaga.', strategi: 2, integritas: 1 },
+            { id: 'dramatis', label: 'Umumkan nama dan janji hukuman maksimal.', result: 'Media senang. Namun janji merusak perkara.', strategi: 2, integritas: 0 },
+            { id: 'diam', label: 'Tolak semua pertanyaan sampai selesai.', result: 'Tidak ada salah bicara. Namun rumor mengisi kekosongan.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'tekanan', label: 'Adegan 06', title: 'Tekanan Politik', place: 'Ruang Jaksa Agung · Actuating', time: 'Hari 506 · 19.30',
+          text: 'Seorang menteri meminta krisis selesai sebelum kunjungan kenegaraan. Seorang pengurus partai menawarkan dukungan jika kasus tertentu dihentikan.',
+          question: 'Bagaimana kamu merespons?',
+          options: [
+            { id: 'batas', label: 'Catat kontak, tolak intervensi, dan buka jalur resmi.', result: 'Batas jelas dan tekanan tidak mengubah arah.', strategi: 2, integritas: 1 },
+            { id: 'tawar', label: 'Bernegosiasi diam-diam agar dukungan aman.', result: 'Dukungan aman. Namun independensi rusak.', strategi: 2, integritas: 0 },
+            { id: 'lawan', label: 'Tantang menteri di media.', result: 'Publik mendukung. Namun konflik terbuka mengorbankan institusi.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'diskresi', label: 'Adegan 07', title: 'Diskresi Agung', place: 'Ruang Keputusan · Actuating', time: 'Hari 507 · 09.10',
+          text: 'Ada permintaan denda damai dan tuntutan agar semua pelaku dituntut maksimal. Pasal 35 ayat (1) huruf c dan k memberi batas, bukan kebebasan tanpa hukum.',
+          question: 'Bagaimana kamu memutuskan?',
+          options: [
+            { id: 'batas', label: 'Gunakan diskresi terbatas, tertulis, dan diawasi; fokus pada korupsi besar.', result: 'Keputusan punya dasar dan tidak menjadi jalan bebas.', strategi: 2, integritas: 1 },
+            { id: 'damai', label: 'Terima denda damai untuk korupsi agar aset cepat kembali.', result: 'Aset cepat. Namun dasar hukumnya rapuh.', strategi: 2, integritas: 0 },
+            { id: 'semua', label: 'Tolak semua diskresi dan tuntut semua pelaku maksimal.', result: 'Terlihat tegas. Namun sumber daya habis.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'krisis', label: 'Adegan 08', title: 'Krisis Kepercayaan', place: 'Ruang Krisis · Actuating', time: 'Hari 508 · 21.00',
+          text: 'Kepercayaan publik turun. Saksi merasa tidak aman. Pegawai kehilangan arah. Kamu harus memimpin pemulihan, bukan hanya penutupan kasus.',
+          question: 'Apa keputusan krisismu?',
+          options: [
+            { id: 'pulih', label: 'Lindungi saksi, akui kekurangan, dan lanjutkan reformasi.', result: 'Kepercayaan mulai pulih karena ada akuntabilitas.', strategi: 2, integritas: 1 },
+            { id: 'kampanye', label: 'Buat kampanye citra agar publik cepat melupakan.', result: 'Citra naik sementara. Namun akar masalah tetap.', strategi: 2, integritas: 0 },
+            { id: 'diam', label: 'Tutup krisis tanpa laporan publik.', result: 'Tidak ada kontroversi baru. Namun publik kehilangan hak tahu.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'berkas', label: 'Adegan 09', title: 'Berkas Agung', place: 'Ruang Jaksa Agung · Puncak', time: 'Hari 520 · 17.00',
+          text: 'Di meja ada tiga berkas akhir. Satu memulihkan kepercayaan; satu memulihkan kendali tetapi mahal; satu menjaga integritas tetapi lumpuh.',
+          question: 'Berkas mana yang kamu tanda tangani?',
+          options: [
+            { id: 'negarawan', label: 'Pulihkan kepercayaan, lindungi saksi, dan reformasi institusi.', result: 'Krisis tidak hilang tanpa bekas, tetapi institusi keluar lebih kuat.', strategi: 2, integritas: 1 },
+            { id: 'kendali', label: 'Pulihkan kendali secepat mungkin, meski biaya tinggi.', result: 'Krisis mereda. Namun kepercayaan dan keadilan terkikis.', strategi: 2, integritas: 0 },
+            { id: 'lumpuh', label: 'Pertahankan integritas tanpa strategi dan kapasitas.', result: 'Niat baik terjaga. Namun krisis melumpuhkan institusi.', strategi: 0, integritas: 2 }
+          ]
+        }
+      ],
+      endings: [
+        { id: 'negarawan', title: 'Ruang Negarawan', text: 'Kebijakan, struktur, dan kepercayaan bergerak bersama. Institusi keluar dari krisis dengan luka, tetapi dengan arah yang lebih jelas.' },
+        { id: 'kendali', title: 'Ruang Kendali', text: 'Krisis mereda karena kendali dipulihkan cepat. Namun kepercayaan, saksi, dan reformasi menjadi korban.' },
+        { id: 'lumpuh', title: 'Ruang Lumpuh', text: 'Integritas dijaga, tetapi strategi dan kapasitas tidak cukup. Krisis berlarut dan institusi kehilangan arah.' }
+      ],
+      disclaimer: 'Berkas Emas: Ruang Jaksa Agung adalah cerita fiktif untuk edukasi hukum dan manajemen.'
     }
   ];
+
+  var jenjangMap = {
+    blue: 'Jaksa Fungsional', green: 'Jaksa Fungsional', asset: 'Jaksa Fungsional', redtua: 'Jaksa Fungsional', putih: 'Jaksa Fungsional',
+    eselon4: 'Eselon IV', buronan: 'Eselon IV', tikus: 'Eselon IV', audit: 'Eselon IV',
+    eselon3: 'Eselon III', jaringan: 'Eselon III', banding: 'Eselon III', hukum: 'Eselon III', dpa: 'Eselon III',
+    eselon2: 'Eselon II', saksi: 'Eselon II', tertunda: 'Eselon II', lingkungan: 'Eselon II',
+    eselon1: 'Eselon I', protokol: 'Eselon I', rantai: 'Eselon I', gelap: 'Eselon I', laut: 'Eselon I', kristal: 'Eselon I', jendela: 'Eselon I',
+    eselon_agung: 'Jaksa Agung', keputusan: 'Jaksa Agung', rantai_keputusan: 'Jaksa Agung', puncak_krisis: 'Jaksa Agung'
+  };
+  D.story.colorArcs.forEach(function (arc) { arc.jenjang = jenjangMap[arc.id] || 'Jaksa Fungsional'; });
+  var careerOrder = [
+    'blue', 'green', 'asset', 'redtua', 'putih',
+    'eselon4', 'buronan', 'tikus', 'audit',
+    'eselon3', 'jaringan', 'banding', 'hukum', 'dpa',
+    'eselon2', 'saksi', 'tertunda', 'lingkungan',
+    'eselon1', 'protokol', 'rantai', 'gelap', 'laut', 'kristal', 'jendela',
+    'eselon_agung', 'keputusan', 'rantai_keputusan', 'puncak_krisis'
+  ];
+  D.story.colorArcs.sort(function (a, b) { return careerOrder.indexOf(a.id) - careerOrder.indexOf(b.id); });
 
   D.material.fileColors = [
     { color: 'Putih', hex: '#f1ead8', bidang: 'Jaksa Agung dan Wakil Jaksa Agung', note: 'Naskah dinas pimpinan.' },

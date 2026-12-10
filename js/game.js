@@ -201,7 +201,7 @@
       black: { choices: {} },
       red: { choices: {} },
       yellow: { choices: {}, route: '' },
-      colorArcs: { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} }, redtua: { choices: {} }, putih: { choices: {} }, buronan: { choices: {} }, tikus: { choices: {} }, audit: { choices: {} }, jaringan: { choices: {} }, banding: { choices: {} }, hukum: { choices: {} }, dpa: { choices: {} }, saksi: { choices: {} }, tertunda: { choices: {} }, lingkungan: { choices: {} }, protokol: { choices: {} }, rantai: { choices: {} }, gelap: { choices: {} }, laut: { choices: {} }, kristal: { choices: {} }, jendela: { choices: {} }, keputusan: { choices: {} }, rantai_keputusan: { choices: {} }, puncak_krisis: { choices: {} } }
+      colorArcs: { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} }, redtua: { choices: {} }, putih: { choices: {} }, buronan: { choices: {} }, tikus: { choices: {} }, audit: { choices: {} }, jaringan: { choices: {} }, banding: { choices: {} }, hukum: { choices: {} }, dpa: { choices: {} }, saksi: { choices: {} }, tertunda: { choices: {} }, lingkungan: { choices: {} }, protokol: { choices: {} }, rantai: { choices: {} }, gelap: { choices: {} }, laut: { choices: {} }, kristal: { choices: {} }, jendela: { choices: {} }, keputusan: { choices: {} }, rantai_keputusan: { choices: {} }, puncak_krisis: { choices: {} }, eselon4: { choices: {} }, eselon3: { choices: {} }, eselon2: { choices: {} }, eselon1: { choices: {} }, eselon_agung: { choices: {} } }
     };
     try {
       var raw = localStorage.getItem(STORE_KEY);
@@ -479,6 +479,26 @@
       case 'puncak_pulih': return !!arcEnding('puncak_krisis') && arcEnding('puncak_krisis').id === 'pulih';
       case 'puncak_kendali': return !!arcEnding('puncak_krisis') && arcEnding('puncak_krisis').id === 'kendali';
       case 'puncak_lumpuh': return !!arcEnding('puncak_krisis') && arcEnding('puncak_krisis').id === 'lumpuh';
+      case 'eselon4_done': return arcDone('eselon4') === 5;
+      case 'eselon4_tuntas': return !!arcEnding('eselon4') && arcEnding('eselon4').id === 'tuntas';
+      case 'eselon4_kaku': return !!arcEnding('eselon4') && arcEnding('eselon4').id === 'kaku';
+      case 'eselon4_longgar': return !!arcEnding('eselon4') && arcEnding('eselon4').id === 'longgar';
+      case 'eselon3_done': return arcDone('eselon3') === 6;
+      case 'eselon3_sinergi': return !!arcEnding('eselon3') && arcEnding('eselon3').id === 'sinergi';
+      case 'eselon3_komando': return !!arcEnding('eselon3') && arcEnding('eselon3').id === 'komando';
+      case 'eselon3_pecah': return !!arcEnding('eselon3') && arcEnding('eselon3').id === 'pecah';
+      case 'eselon2_done': return arcDone('eselon2') === 7;
+      case 'eselon2_utuh': return !!arcEnding('eselon2') && arcEnding('eselon2').id === 'utuh';
+      case 'eselon2_kendali': return !!arcEnding('eselon2') && arcEnding('eselon2').id === 'kendali';
+      case 'eselon2_lepas': return !!arcEnding('eselon2') && arcEnding('eselon2').id === 'lepas';
+      case 'eselon1_done': return arcDone('eselon1') === 8;
+      case 'eselon1_nasional': return !!arcEnding('eselon1') && arcEnding('eselon1').id === 'nasional';
+      case 'eselon1_teknokrat': return !!arcEnding('eselon1') && arcEnding('eselon1').id === 'teknokrat';
+      case 'eselon1_populis': return !!arcEnding('eselon1') && arcEnding('eselon1').id === 'populis';
+      case 'eselon_agung_done': return arcDone('eselon_agung') === 9;
+      case 'eselon_agung_negarawan': return !!arcEnding('eselon_agung') && arcEnding('eselon_agung').id === 'negarawan';
+      case 'eselon_agung_kendali': return !!arcEnding('eselon_agung') && arcEnding('eselon_agung').id === 'kendali';
+      case 'eselon_agung_lumpuh': return !!arcEnding('eselon_agung') && arcEnding('eselon_agung').id === 'lumpuh';
       case 'glossary_reader': return !!state.stats.glossaryOpened;
       default: return false;
     }
@@ -1298,7 +1318,7 @@
     var endingHtml = ending
       ? '<div class="shadow-ending"><p class="story-beat-label">Akhir ' + arc.title + ' · ' + ending.title + '</p><p>' + ending.text + '</p><p class="shadow-traits">' + arc.axisLabels[0] + ' ' + scores[arc.axes[0]] + ' · ' + arc.axisLabels[1] + ' ' + scores[arc.axes[1]] + '</p></div>'
       : '<p class="shadow-progress">' + done + '/' + arc.scenes.length + ' adegan selesai. ' + arc.axisLabels[0] + ' dan ' + arc.axisLabels[1] + ' akan menentukan akhir berkas.</p>';
-    return '<div class="shadow-intro"><p>' + arc.intro + '</p><p class="shadow-legend">' + arc.color + ' · ' + arc.bidang + '</p></div>' +
+    return '<div class="shadow-intro"><p>' + arc.intro + '</p><p class="shadow-legend">' + arc.jenjang + ' · ' + arc.color + ' · ' + arc.bidang + '</p></div>' +
       '<div class="shadow-scenes">' + cards + '</div>' +
       endingHtml +
       '<p class="shadow-disclaimer">' + arc.disclaimer + '</p>';
@@ -4125,7 +4145,7 @@
         '<div>' +
           '<p class="eyebrow">Peta Karier</p>' +
           '<h1 class="map-title">Jalur Karier Adhyaksa</h1>' +
-          '<p class="map-sub">Satu berkas dari Desa Suka Maju menuntunmu melewati delapan posisi playable dan sembilan jenjang fungsional, dari verifikasi laporan sampai meja Jaksa Agung. Setiap tahap bernilai maksimal 100 poin, lalu dua operasi khusus dan Berkas Bayangan menanti.</p>' +
+          '<p class="map-sub">Enam jenjang karier: Jaksa Fungsional, Eselon IV, Eselon III, Eselon II, Eselon I, dan Jaksa Agung. Setiap jenjang punya arc sendiri; tingkat kesulitan naik dari perkara kecil sampai krisis institusi. Setiap tahap bernilai maksimal 100 poin, lalu dua operasi khusus dan Berkas Bayangan menanti.</p>' +
         '</div>' +
         '<div class="map-status">' +
           '<div class="rank-chip"><span>Jabatan saat ini</span><strong>' + rank.name + '</strong><em>' + rank.rank + ' · ' + rank.echelon + '</em></div>' +
@@ -4167,7 +4187,7 @@
         '<button class="btn btn-ghost btn-small" id="map-black" type="button"' + (shadowDoneCount() < D.story.shadow.scenes.length ? ' disabled' : '') + '>Berkas Hitam</button>' +
         '<button class="btn btn-ghost btn-small" id="map-red" type="button"' + (blackDoneCount() < D.story.black.scenes.length ? ' disabled' : '') + '>Berkas Merah</button>' +
         '<button class="btn btn-ghost btn-small" id="map-yellow" type="button"' + (redDoneCount() < D.story.red.scenes.length ? ' disabled' : '') + '>Berkas Kuning</button>' +
-        D.story.colorArcs.map(function (arc) { return '<button class="btn btn-ghost btn-small" id="map-' + arc.id + '" type="button"' + (!arcUnlocked(arc.id) ? ' disabled' : '') + '>' + arc.title + '</button>'; }).join('') +
+        D.story.colorArcs.map(function (arc) { return '<button class="btn btn-ghost btn-small" id="map-' + arc.id + '" type="button"' + (!arcUnlocked(arc.id) ? ' disabled' : '') + '>' + arc.jenjang + ' · ' + arc.title + '</button>'; }).join('') +
         '<button class="btn btn-gold btn-small" id="map-final" type="button"' + (done < D.stages.length ? ' disabled' : '') + '>Lihat Rapor Karier</button>' +
       '</div>';
 
@@ -4322,7 +4342,7 @@
       state.black = { choices: {} };
       state.red = { choices: {} };
       state.yellow = { choices: {}, route: '' };
-      state.colorArcs = { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} }, redtua: { choices: {} }, putih: { choices: {} }, buronan: { choices: {} }, tikus: { choices: {} }, audit: { choices: {} }, jaringan: { choices: {} }, banding: { choices: {} }, hukum: { choices: {} }, dpa: { choices: {} }, saksi: { choices: {} }, tertunda: { choices: {} }, lingkungan: { choices: {} }, protokol: { choices: {} }, rantai: { choices: {} }, gelap: { choices: {} }, laut: { choices: {} }, kristal: { choices: {} }, jendela: { choices: {} }, keputusan: { choices: {} }, rantai_keputusan: { choices: {} }, puncak_krisis: { choices: {} } };
+      state.colorArcs = { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} }, redtua: { choices: {} }, putih: { choices: {} }, buronan: { choices: {} }, tikus: { choices: {} }, audit: { choices: {} }, jaringan: { choices: {} }, banding: { choices: {} }, hukum: { choices: {} }, dpa: { choices: {} }, saksi: { choices: {} }, tertunda: { choices: {} }, lingkungan: { choices: {} }, protokol: { choices: {} }, rantai: { choices: {} }, gelap: { choices: {} }, laut: { choices: {} }, kristal: { choices: {} }, jendela: { choices: {} }, keputusan: { choices: {} }, rantai_keputusan: { choices: {} }, puncak_krisis: { choices: {} }, eselon4: { choices: {} }, eselon3: { choices: {} }, eselon2: { choices: {} }, eselon1: { choices: {} }, eselon_agung: { choices: {} } };
       state.special = [null, null, null];
       state.special2 = [null, null, null];
       state.special2Unlocked = false;
@@ -4375,7 +4395,7 @@
       state.black = { choices: {} };
       state.red = { choices: {} };
       state.yellow = { choices: {}, route: '' };
-      state.colorArcs = { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} }, redtua: { choices: {} }, putih: { choices: {} }, buronan: { choices: {} }, tikus: { choices: {} }, audit: { choices: {} }, jaringan: { choices: {} }, banding: { choices: {} }, hukum: { choices: {} }, dpa: { choices: {} }, saksi: { choices: {} }, tertunda: { choices: {} }, lingkungan: { choices: {} }, protokol: { choices: {} }, rantai: { choices: {} }, gelap: { choices: {} }, laut: { choices: {} }, kristal: { choices: {} }, jendela: { choices: {} }, keputusan: { choices: {} }, rantai_keputusan: { choices: {} }, puncak_krisis: { choices: {} } };
+      state.colorArcs = { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} }, redtua: { choices: {} }, putih: { choices: {} }, buronan: { choices: {} }, tikus: { choices: {} }, audit: { choices: {} }, jaringan: { choices: {} }, banding: { choices: {} }, hukum: { choices: {} }, dpa: { choices: {} }, saksi: { choices: {} }, tertunda: { choices: {} }, lingkungan: { choices: {} }, protokol: { choices: {} }, rantai: { choices: {} }, gelap: { choices: {} }, laut: { choices: {} }, kristal: { choices: {} }, jendela: { choices: {} }, keputusan: { choices: {} }, rantai_keputusan: { choices: {} }, puncak_krisis: { choices: {} }, eselon4: { choices: {} }, eselon3: { choices: {} }, eselon2: { choices: {} }, eselon1: { choices: {} }, eselon_agung: { choices: {} } };
       save();
       closeModal();
       renderMap();
