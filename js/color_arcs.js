@@ -989,6 +989,142 @@
         { id: 'terbuka', title: 'Proses yang Terbuka', text: 'Publik mendapatkan seluruh cerita. Namun Saksi 07 kehilangan rumah aman, pekerjaan, dan ketenangan. Kebenaran yang terbuka tanpa perlindungan meninggalkan luka baru.' }
       ],
       disclaimer: 'Berkas Merah Muda: Saksi 07 adalah cerita fiktif untuk edukasi hukum. Tidak merujuk orang atau instansi nyata, dan bukan nasihat hukum.'
+    },
+    {
+      id: 'tertunda', title: 'Berkas Merah Tua: Kebenaran yang Tertunda', color: 'Merah Tua', bidang: 'Pidana Umum · Peninjauan Kembali',
+      kicker: 'Berkas Lanjutan XVIII · Peninjauan Kembali',
+      intro: 'Raka Mahendra telah sebelas tahun dipenjara atas pembunuhan yang mungkin tidak dilakukannya. Sebuah surat dari balik jeruji membuka kembali berkas 2014, laporan laboratorium yang hilang, dan saksi yang dulu diam. Dua belas adegan menguji apakah kejaksaan berani mengoreksi dirinya sendiri tanpa mengkhianati korban.',
+      locked: 'Berkas Kebenaran yang Tertunda terbuka setelah Berkas Saksi 07 selesai.',
+      axes: ['koreksi', 'keadilan'],
+      axisLabels: ['Keberanian Koreksi', 'Keadilan'],
+      scenes: [
+        {
+          id: 'surat', label: 'Adegan 01', title: 'Surat 11 Tahun', place: 'Ruang Kerja Pidsus · Pagi', time: 'Hari 802 · 07.45',
+          text: 'Surat itu ditulis dengan tangan dan dikirim dari lapas. “Saya Raka Mahendra. Saya sudah sebelas tahun di sini. Ada laporan laboratorium yang tidak pernah dipakai. Tolong baca berkas 2014.” Di sudut surat ada nama korban: Nadia Puspita.',
+          question: 'Apa yang kamu lakukan dengan surat itu?',
+          options: [
+            { id: 'baca', label: 'Baca berkas lama dan buka kajian peninjauan kembali secara internal.', result: 'Berkas 2014 dibuka. Ada beberapa dokumen yang tidak lengkap, dan satu nama saksi laboratorium muncul berulang.', koreksi: 2, keadilan: 1 },
+            { id: 'arsip', label: 'Arsipkan surat itu; putusan sudah berkekuatan hukum tetap.', result: 'Surat masuk ke arsip. Namun keraguan tidak hilang dan keluarga Raka terus menulis.', koreksi: 2, keadilan: 0 },
+            { id: 'tolak', label: 'Tolak secara terbuka agar kepastian hukum terjaga.', result: 'Publik melihat ketegasan. Namun satu kemungkinan salahnya orang belum benar-benar diuji.', koreksi: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'berkas', label: 'Adegan 02', title: 'Berkas 2014', place: 'Ruang Arsip · Rak Besi', time: 'Hari 803 · 14.10',
+          text: 'Berkas lama mencatat Raka ditangkap karena jaket dan kesaksian seorang penjaga malam. Namun laporan DNA yang disebut dalam berita acara tidak ada di berkas. Hanya fotokopi sebagian dan catatan “menyusul”.',
+          question: 'Bagaimana kamu merekonstruksi berkas?',
+          options: [
+            { id: 'lengkap', label: 'Rekonstruksi seluruh berkas, telusuri rantai kustodi, dan cari salinan asli.', result: 'Berkas menjadi utuh. Hilangnya laporan DNA terlihat bukan kebetulan.', koreksi: 2, keadilan: 1 },
+            { id: 'ringkas', label: 'Pakai ringkasan berkas yang ada; jangan buka terlalu banyak.', result: 'Kajian cepat. Namun ringkasan justru mengulang kesimpulan lama tanpa menguji dasarnya.', koreksi: 2, keadilan: 0 },
+            { id: 'bocor', label: 'Bocorkan ke media bahwa berkas lama tidak lengkap.', result: 'Publik heboh. Namun berkas menjadi sulit direkonstruksi secara tenang.', koreksi: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'saksi', label: 'Adegan 03', title: 'Saksi dari Laboratorium', place: 'Rumah Kontrakan · Sore', time: 'Hari 806 · 16.30',
+          text: 'Pak Giyanto, mantan analis laboratorium, mengaku diminta mengganti kesimpulan DNA pada 2014. Ia takut berbicara. Pasal 53 KUHAP memberi hak perlindungan kepada saksi pada setiap tahap.',
+          question: 'Bagaimana kamu mengamankan kesaksiannya?',
+          options: [
+            { id: 'lindungi', label: 'Koordinasikan perlindungan saksi dan ambil keterangan resmi.', result: 'Giyanto mendapat perlindungan dan memberikan keterangan tertulis. Kesaksiannya punya dasar.', koreksi: 2, keadilan: 1 },
+            { id: 'tekan', label: 'Tekan ia menandatangani pernyataan malam itu juga.', result: 'Pernyataan didapat. Namun tekanan membuat kesaksian mudah diserang sebagai tidak bebas.', koreksi: 2, keadilan: 0 },
+            { id: 'publik', label: 'Umumkan namanya ke media agar publik mendesak penyelidikan.', result: 'Publik mendesak. Namun Giyanto dan keluarganya menjadi sasaran ancaman.', koreksi: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'novum', label: 'Adegan 04', title: 'Novum', place: 'Laboratorium Independen · Meja Uji', time: 'Hari 810 · 11.00',
+          text: 'Jaket lama masih disimpan sebagai barang bukti. Tes ulang menemukan DNA yang tidak cocok dengan Raka. Pasal 318 ayat (5) huruf a KUHAP menyebut bukti baru yang dapat menghasilkan putusan bebas atau pidana lebih ringan.',
+          question: 'Bagaimana kamu menguji novum itu?',
+          options: [
+            { id: 'uji', label: 'Uji independen, cocokkan rantai kustodi, dan siapkan ahli untuk sidang.', result: 'Hasil DNA terverifikasi. Novum punya dasar ilmiah dan prosedural.', koreksi: 2, keadilan: 1 },
+            { id: 'pakai', label: 'Pakai hasil laboratorium baru tanpa uji pembanding.', result: 'Hasil cepat didapat. Namun tanpa pembanding, pengadilan bisa meragukan validitasnya.', koreksi: 2, keadilan: 0 },
+            { id: 'tunda', label: 'Tunggu tekanan publik lebih besar sebelum bergerak.', result: 'Waktu berjalan. Bukti tetap ada, tetapi Raka terus menunggu di balik jeruji.', koreksi: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'korban', label: 'Adegan 05', title: 'Ibu Korban', place: 'Rumah Bu Sartika · Teras', time: 'Hari 812 · 15.20',
+          text: 'Bu Sartika, ibu Nadia, menolak membuka pintu. “Jangan main-main dengan kematian anak saya.” Ia takut kebenaran baru berarti putusan lama salah, dan nama anaknya dipakai politik.',
+          question: 'Bagaimana kamu menemui keluarga korban?',
+          options: [
+            { id: 'dengar', label: 'Dengarkan, jelaskan prosesnya, dan tawarkan pendampingan korban.', result: 'Bu Sartika tidak langsung setuju. Namun ia merasa suaranya didengar dan prosesnya tidak disembunyikan.', koreksi: 2, keadilan: 1 },
+            { id: 'abaikan', label: 'Lanjutkan kajian tanpa menemui keluarga korban.', result: 'Kajian berjalan. Namun keluarga korban merasa kejaksaan hanya peduli pada terpidana.', koreksi: 2, keadilan: 0 },
+            { id: 'janji', label: 'Janjikan bahwa Raka pasti bebas agar ia tenang.', result: 'Bu Sartika sedikit tenang. Namun janji itu bukan kewenanganmu dan bisa menjadi luka baru.', koreksi: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'etika', label: 'Adegan 06', title: 'Etika di Meja Kerja', place: 'Ruang Kerja · Malam', time: 'Hari 814 · 20.10',
+          text: 'Catatan internal menunjukkan laporan DNA pernah diterima, lalu tidak dimasukkan ke berkas. Seorang senior berpesan, “Jangan buka luka lama. Ini bisa menghancurkan institusi.”',
+          question: 'Apa yang kamu lakukan dengan temuan itu?',
+          options: [
+            { id: 'ungkap', label: 'Serahkan ke pengadilan dan mekanisme etika secara terbuka.', result: 'Temuan masuk ke proses. Institusi terluka, tetapi kebenaran tidak lagi disembunyikan.', koreksi: 2, keadilan: 1 },
+            { id: 'tutup', label: 'Selesaikan secara internal tanpa membuka catatan itu.', result: 'Institusi tampak tenang. Namun Raka kehilangan bukti penting dan keadilan tertahan.', koreksi: 2, keadilan: 0 },
+            { id: 'bocor', label: 'Bocorkan catatan itu agar publik memaksa perubahan.', result: 'Tekanan publik naik. Namun proses etika dan perlindungan saksi menjadi kacau.', koreksi: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'kewenangan', label: 'Adegan 07', title: 'Batas Kewenangan', place: 'Ruang Rapat Hukum · Papan Tulis', time: 'Hari 816 · 09.00',
+          text: 'Jaksa muda di timmu berkata, “Kita ajukan PK saja.” Kamu harus menjelaskan bahwa Pasal 318 ayat (2) KUHAP hanya memberi hak kepada terpidana atau ahli warisnya. Penuntut umum tidak dapat mengajukan PK, tetapi perwakilan Jaksa Agung dapat hadir dan berpendapat dalam pemeriksaan.',
+          question: 'Bagaimana kamu merespons?',
+          options: [
+            { id: 'benar', label: 'Dukung advokat terpidana mengajukan PK dan siapkan kehadiran Jaksa Agung.', result: 'Proses berjalan sesuai kewenangan. Kejaksaan tetap berperan tanpa melanggar batas.', koreksi: 2, keadilan: 1 },
+            { id: 'ajukan', label: 'Ajukan PK atas nama kejaksaan karena yakin Raka tidak bersalah.', result: 'Niatnya baik. Namun permohonan itu cacat kewenangan dan bisa ditolak tanpa memeriksa pokok perkara.', koreksi: 2, keadilan: 0 },
+            { id: 'diam', label: 'Tidak ikut campur; biarkan terpidana mengurus sendiri.', result: 'Kejaksaan aman. Namun bukti yang dimiliki tidak pernah sampai ke pengadilan.', koreksi: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'sidang', label: 'Adegan 08', title: 'Dengar Pendapat', place: 'Pengadilan Negeri · Ruang Sidang 1', time: 'Hari 830 · 10.00',
+          text: 'Sidang pemeriksaan PK digelar. Advokat Raka menyampaikan novum. Jaksa Agung diwakili timmu. Hakim bertanya apakah kejaksaan mendukung atau menolak permohonan.',
+          question: 'Apa pendapat yang kamu sampaikan?',
+          options: [
+            { id: 'sajikan', label: 'Sampaikan bukti baru dan akui kekeliruan proses lama secara terbuka.', result: 'Hakim mendapat gambaran utuh. Kejaksaan tidak membela kesalahan, tetapi membela proses yang benar.', koreksi: 2, keadilan: 1 },
+            { id: 'bantah', label: 'Pertahankan putusan lama agar wibawa pengadilan tidak jatuh.', result: 'Wibawa jangka pendek terjaga. Namun bukti baru yang sah tidak diuji sepenuhnya.', koreksi: 2, keadilan: 0 },
+            { id: 'lepas', label: 'Tidak memberikan pendapat; biarkan hakim memutus sendiri.', result: 'Netral secara formal. Namun kejaksaan kehilangan kesempatan menjelaskan kebenaran.', koreksi: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'putusan', label: 'Adegan 09', title: 'Putusan', place: 'Pengadilan Negeri · Ruang Sidang 1', time: 'Hari 846 · 09.00',
+          text: 'Mahkamah Agung mengabulkan peninjauan kembali. Raka diputus bebas. Di luar ruang sidang, kamera menunggu. Sebagian publik menyebut kejaksaan telah gagal; sebagian lain menyebut kejaksaan akhirnya jujur.',
+          question: 'Bagaimana kamu merespons putusan itu?',
+          options: [
+            { id: 'terima', label: 'Terima putusan, jelaskan alasan koreksi, dan minta maaf kepada Raka.', result: 'Kejaksaan mengambil tanggung jawab. Publik melihat koreksi bukan sebagai kekalahan, melainkan integritas.', koreksi: 2, keadilan: 1 },
+            { id: 'banding', label: 'Ajukan upaya hukum untuk menjaga citra institusi.', result: 'Citra dijaga sementara. Namun perjuangan hukum yang panjang menambah beban Raka dan keluarganya.', koreksi: 2, keadilan: 0 },
+            { id: 'diam', label: 'Tidak berkomentar dan biarkan putusan berbicara.', result: 'Tidak ada salah kata. Namun ketidakjelasan membuat keluarga korban dan Raka sama-sama bingung.', koreksi: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'rehab', label: 'Adegan 10', title: 'Rehabilitasi', place: 'Ruang Layanan Korban · Pagi', time: 'Hari 850 · 08.30',
+          text: 'Raka berhak atas rehabilitasi dan ganti rugi. Pasal 173–175 KUHAP mengatur ganti rugi, sedangkan Pasal 176 mengatur rehabilitasi sosial, medis, pemberdayaan, dan reintegrasi. Pembayaran ganti rugi paling lama 14 hari kerja.',
+          question: 'Bagaimana kamu memproses pemulihannya?',
+          options: [
+            { id: 'hitung', label: 'Fasilitasi permohonan, hitung kerugian, dan koordinasikan rehabilitasi.', result: 'Raka mendapat jalur pemulihan yang jelas. Prosesnya tidak menghapus 11 tahun, tetapi tidak membiarkannya sendirian.', koreksi: 2, keadilan: 1 },
+            { id: 'tunda', label: 'Minta Raka menunggu proses administrasi selesai.', result: 'Prosedur berjalan. Namun Raka sudah menunggu terlalu lama untuk sebuah kepastian.', koreksi: 2, keadilan: 0 },
+            { id: 'janji', label: 'Janjikan ganti rugi besar tanpa menghitung dasar hukumnya.', result: 'Raka berharap. Namun janji tanpa perhitungan menciptakan kekecewaan baru.', koreksi: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'kembali', label: 'Adegan 11', title: 'Kembali ke Masyarakat', place: 'Balai Desa · Sore', time: 'Hari 860 · 16.00',
+          text: 'Raka kembali ke kampung. Tetangga membisik, ada yang menolak, ada yang menangis. Ia tidak punya pekerjaan, dan namanya masih tercatat di banyak sistem.',
+          question: 'Apa yang kamu lakukan setelah pembebasan?',
+          options: [
+            { id: 'pulihkan', label: 'Koordinasikan reintegrasi, pelatihan kerja, dan pendampingan psikologis.', result: 'Raka mulai membangun hidup. Masyarakat tidak langsung menerima, tetapi ada jalan untuk pulih.', koreksi: 2, keadilan: 1 },
+            { id: 'uang', label: 'Cukup berikan ganti rugi dan selesaikan perkara.', result: 'Kewajiban hukum selesai. Namun bekas pidana tetap membayangi pekerjaan dan hubungan sosialnya.', koreksi: 2, keadilan: 0 },
+            { id: 'jauh', label: 'Minta Raka pindah agar tidak mengganggu ketenangan kampung.', result: 'Kampung tenang. Namun korban salah pidana kembali kehilangan tempatnya.', koreksi: 0, keadilan: 2 }
+          ]
+        },
+        {
+          id: 'akhir', label: 'Adegan 12', title: 'Kebenaran yang Tertunda', place: 'Ruang Kerja · Senja', time: 'Hari 870 · 17.45',
+          text: 'Di meja ada tiga berkas akhir. Satu mengoreksi kesalahan dan memulihkan Raka; satu mengoreksi secara hukum tetapi membiarkan luka; satu membuka kebenaran tetapi tidak mengubah institusi. Kau harus memilih.',
+          question: 'Berkas mana yang kamu tanda tangani?',
+          options: [
+            { id: 'pulih', label: 'Koreksi putusan, rehabilitasi Raka, dan pendampingan keluarga korban.', result: 'Kebenaran tidak menghapus duka, tetapi kejaksaan berhenti menjadi mesin yang tidak bisa salah.', koreksi: 2, keadilan: 1 },
+            { id: 'setengah', label: 'Koreksi putusan secukupnya; jangan buka terlalu banyak kesalahan lama.', result: 'Raka bebas. Namun institusi tidak belajar, dan keluarga korban tidak mendapat penjelasan.', koreksi: 2, keadilan: 0 },
+            { id: 'terlambat', label: 'Buka semua kesalahan ke publik, tetapi biarkan proses pemulihan berjalan sendiri.', result: 'Publik tahu. Namun Raka dan keluarga korban kembali menjadi bahan cerita tanpa pendampingan.', koreksi: 0, keadilan: 2 }
+          ]
+        }
+      ],
+      endings: [
+        { id: 'pulih', title: 'Keadilan yang Dipulihkan', text: 'Putusan dikoreksi, Raka direhabilitasi, dan keluarga Nadia didampingi. Kejaksaan tidak menang di atas kertas, tetapi berhenti menjadi bagian dari kesalahan. Kebenaran datang terlambat, namun tidak sia-sia.' },
+        { id: 'setengah', title: 'Koreksi Setengah Hati', text: 'Raka keluar dari penjara, tetapi institusi menutup pintu pada kesalahannya sendiri. Tak ada penjelasan bagi keluarga korban, dan tak ada jaminan kasus serupa tidak terulang.' },
+        { id: 'terlambat', title: 'Kebenaran yang Terlambat', text: 'Publik mengetahui semuanya. Namun Raka dan keluarga Nadia ditinggalkan tanpa pemulihan. Kebenaran yang dibuka tanpa tanggung jawab hanya memindahkan luka dari ruang sidang ke kehidupan sehari-hari.' }
+      ],
+      disclaimer: 'Berkas Merah Tua: Kebenaran yang Tertunda adalah cerita fiktif untuk edukasi hukum. Tidak merujuk orang atau instansi nyata, dan bukan nasihat hukum.'
     }
   ];
 
