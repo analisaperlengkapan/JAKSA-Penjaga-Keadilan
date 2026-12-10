@@ -2573,6 +2573,232 @@
         { id: 'populis', title: 'Keputusan Populis', text: 'Publik mendukung karena kamu berdiri di depan. Namun bukti, sistem, dan institusi tidak cukup kuat menopang keputusan itu. Ombak dukungan surut, dan celah lama kembali terbuka.' }
       ],
       disclaimer: 'Berkas Emas: Ruang Keputusan adalah cerita fiktif untuk edukasi hukum dan manajemen. Tidak merujuk orang, perusahaan, atau instansi nyata, dan bukan nasihat hukum.'
+    },
+    {
+      id: 'rantai_keputusan', title: 'Berkas Emas: Rantai Keputusan', color: 'Emas', bidang: 'Kepemimpinan · Manajemen Berjenjang',
+      kicker: 'Berkas Lanjutan XXVII · Eselon IV–I & POAC',
+      intro: 'Satu laporan kecil tentang pengadaan alat kesehatan Rp7,8 miliar naik dari meja Kasi Pidsus ke Kajari, Kajati, Jaksa Agung Muda, sampai Jaksa Agung. Di setiap eselon, POAC berubah bentuk: rencana menjadi kebijakan, delegasi menjadi mandat, kendali menjadi akuntabilitas publik. Dua puluh satu adegan menguji apakah rantai keputusan bisa utuh dari bawah sampai puncak.',
+      locked: 'Berkas Rantai Keputusan terbuka setelah Berkas Ruang Keputusan selesai.',
+      axes: ['strategi', 'integritas'],
+      axisLabels: ['Strategi', 'Integritas'],
+      scenes: [
+        {
+          id: 'kasi_plan', label: 'Adegan 01', title: 'Laporan Kecil', place: 'Kejaksaan Negeri · Eselon IV · Planning', time: 'Hari 2301 · 08.10',
+          text: 'Kamu Kasi Pidsus di Kejaksaan Negeri Nusa Karya. Laporan masyarakat menyebut mark-up alat kesehatan Rp7,8 miliar di RSUD. Bukti masih tipis: salinan kontrak, faktur, dan satu nama vendor. Pasal 8 ayat (2) UU Kejaksaan menempatkan tugasmu dalam saluran hierarki.',
+          question: 'Apa rencana pertamamu?',
+          options: [
+            { id: 'rencana', label: 'Verifikasi dokumen, tetapkan ruang lingkup, dan susun rencana penyelidikan.', result: 'Ruang lingkup jelas. Tim tahu bukti apa yang harus dicari dan kapan harus naik.', strategi: 2, integritas: 1 },
+            { id: 'tutup', label: 'Tutup laporan karena nilainya kecil dan buktinya belum lengkap.', result: 'Beban berkurang. Namun pola mark-up yang lebih besar tidak pernah terlihat.', strategi: 2, integritas: 0 },
+            { id: 'besar', label: 'Umumkan kasus besar ke media sebelum ada verifikasi.', result: 'Perhatian publik naik. Namun klaim awal tanpa bukti merusak kredibilitas.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'kasi_org', label: 'Adegan 02', title: 'Tiga Orang', place: 'Ruang Kasi · Eselon IV · Organizing', time: 'Hari 2301 · 13.20',
+          text: 'Timmu hanya tiga orang. Salah satunya punya kerabat di RSUD. Kamu harus membagi peran, memeriksa konflik kepentingan, dan memastikan tidak ada tugas yang menumpuk pada satu orang.',
+          question: 'Bagaimana kamu menyusun tim kecil?',
+          options: [
+            { id: 'peran', label: 'Tetapkan peran, periksa konflik kepentingan, dan buat jalur laporan.', result: 'Tiga orang bekerja jelas. Konflik kepentingan tidak menjadi celah.', strategi: 2, integritas: 1 },
+            { id: 'sendiri', label: 'Kerjakan semua sendiri agar tidak ada kebocoran.', result: 'Kontrol penuh. Namun kamu menjadi bottleneck dan kelelahan menurunkan kualitas.', strategi: 2, integritas: 0 },
+            { id: 'lepas', label: 'Bagi tugas tanpa memeriksa konflik kepentingan.', result: 'Pekerjaan cepat. Namun risiko kebocoran dan konflik kepentingan meningkat.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'kasi_act', label: 'Adegan 03', title: 'Langkah Pertama', place: 'RSUD Nusa Karya · Eselon IV · Actuating', time: 'Hari 2302 · 09.40',
+          text: 'Di RSUD, dokumen pengadaan disimpan di tiga ruangan. Seorang staf bersedia bicara jika identitasnya dilindungi. Inspektorat daerah menawarkan data, tetapi meminta kasus tidak “dibesar-besarkan”.',
+          question: 'Apa tindakan pertamamu?',
+          options: [
+            { id: 'amankan', label: 'Amankan dokumen, lindungi saksi, dan koordinasikan data dengan inspektorat.', result: 'Bukti dan saksi terjaga. Data inspektorat memperkuat awal penyelidikan.', strategi: 2, integritas: 1 },
+            { id: 'sita', label: 'Sita semua dokumen tanpa mencatat asal dan rantai kustodi.', result: 'Dokumen berpindah. Namun keaslian dan urutannya sulit dibuktikan.', strategi: 2, integritas: 0 },
+            { id: 'bocor', label: 'Bocorkan temuan ke media agar inspektorat bergerak.', result: 'Publik menekan. Namun saksi dan bukti menjadi terbuka.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'kasi_ctrl', label: 'Adegan 04', title: 'Catatan Harian', place: 'Ruang Berkas · Eselon IV · Controlling', time: 'Hari 2303 · 16.30',
+          text: 'Berkas mulai menebal. Ada tenggat, barang bukti, dan temuan yang mengarah ke vendor lain. Kamu harus mengendalikan mutu berkas sebelum menaikkannya ke Kajari.',
+          question: 'Bagaimana kamu mengendalikan berkas?',
+          options: [
+            { id: 'catat', label: 'Buat catatan kasus, tinjau kelengkapan, dan naikkan saat ambang bukti terpenuhi.', result: 'Berkas terkendali. Eskalasi punya dasar dan tidak terburu-buru.', strategi: 2, integritas: 1 },
+            { id: 'tumpuk', label: 'Tumpuk berkas sampai menumpuk, baru disusun saat diminta.', result: 'Pekerjaan terasa ringan. Namun tenggat dan mutu bukti kacau.', strategi: 2, integritas: 0 },
+            { id: 'abaikan', label: 'Abaikan catatan karena yang penting sudah ada satu saksi.', result: 'Ada saksi. Namun tanpa kendali berkas, celah bukti tidak terlihat.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'kajari_plan', label: 'Adegan 05', title: 'Naik Level', place: 'Kejaksaan Negeri · Eselon III · Planning', time: 'Hari 2310 · 08.00',
+          text: 'Kamu kini Kajari. Berkas dari Kasi menunjukkan vendor yang sama dipakai di tiga puskesmas dan satu dinas. Nilainya naik menjadi Rp120 miliar. Kamu harus memutuskan apakah kasus tetap lokal atau naik ke tingkat provinsi.',
+          question: 'Bagaimana kamu merencanakan eskalasi?',
+          options: [
+            { id: 'eskalasi', label: 'Verifikasi lintas lokasi, susun rencana, dan siapkan eskalasi ke Kajati.', result: 'Pola lintas lokasi terlihat. Eskalasi punya dasar dan sumber daya.', strategi: 2, integritas: 1 },
+            { id: 'lokal', label: 'Tahan kasus di tingkat lokal agar tidak menarik perhatian.', result: 'Kontrol lokal kuat. Namun jaringan yang lebih besar tetap aman.', strategi: 2, integritas: 0 },
+            { id: 'besar', label: 'Naikkan ke provinsi tanpa verifikasi agar cepat ditangani.', result: 'Kasus terlihat besar. Namun berkas yang belum matang bisa dikembalikan.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'kajari_org', label: 'Adegan 06', title: 'Satuan Tugas', place: 'Ruang Kajari · Eselon III · Organizing', time: 'Hari 2310 · 13.10',
+          text: 'Kamu membentuk satuan tugas dengan Kasi Pidsus, Kasi Intel, dan staf audit. Ada yang ingin langsung menahan tersangka; ada yang ingin menunggu. Kamu harus membagi kewenangan dan menjaga rentang kendali.',
+          question: 'Bagaimana kamu menyusun satuan tugas?',
+          options: [
+            { id: 'struktur', label: 'Tetapkan struktur, deputi, jalur laporan, dan batas kewenangan.', result: 'Tim bergerak dengan arah jelas. Kamu tetap memegang kendali strategis.', strategi: 2, integritas: 1 },
+            { id: 'sentral', label: 'Pusatkan semua keputusan di kamu agar seragam.', result: 'Kontrol ketat. Namun tim menunggu dan kehilangan inisiatif.', strategi: 2, integritas: 0 },
+            { id: 'lepas', label: 'Biarkan setiap kasi bekerja sendiri tanpa koordinasi.', result: 'Tidak ada gesekan. Namun tugas tumpang tindih dan bukti terpecah.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'kajari_act', label: 'Adegan 07', title: 'Tekanan Lokal', place: 'Ruang Kajari · Eselon III · Actuating', time: 'Hari 2312 · 18.20',
+          text: 'Seorang pejabat daerah meminta kasus diselesaikan “secara kekeluargaan”. Media lokal mulai memberitakan. Dua saksi mempertanyakan keselamatan mereka. Kamu harus memimpin di tengah tekanan.',
+          question: 'Bagaimana kamu merespons?',
+          options: [
+            { id: 'batas', label: 'Catat permintaan, tolak intervensi, dan pastikan perlindungan saksi.', result: 'Batas jelas. Tekanan tidak mengubah arah dan saksi merasa aman.', strategi: 2, integritas: 1 },
+            { id: 'tawar', label: 'Bernegosiasi agar kasus tidak melebar ke pejabat lain.', result: 'Konflik lokal mereda. Namun jaringan dan keadilan korban dikorbankan.', strategi: 2, integritas: 0 },
+            { id: 'lawan', label: 'Tantang pejabat itu di media agar publik mendukung.', result: 'Dukungan publik naik. Namun proses hukum dan saksi menjadi rentan.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'kajari_ctrl', label: 'Adegan 08', title: 'Berkas Naik', place: 'Ruang Berkas · Eselon III · Controlling', time: 'Hari 2315 · 10.00',
+          text: 'Berkas akan dikirim ke Kajati. Kamu harus memastikan bukti, surat, dan analisis hukum lengkap. Ada tekanan agar berkas cepat dikirim, tetapi satu dokumen kunci belum dilegalisasi.',
+          question: 'Bagaimana kamu mengendalikan mutu berkas?',
+          options: [
+            { id: 'uji', label: 'Uji kelengkapan, legal review, dan kirim setelah dokumen kunci lengkap.', result: 'Berkas matang. Kajati menerima dasar yang bisa diuji.', strategi: 2, integritas: 1 },
+            { id: 'kirim', label: 'Kirim sekarang agar cepat, lengkapi dokumen belakangan.', result: 'Cepat. Namun berkas bisa dikembalikan dan waktu terbuang.', strategi: 2, integritas: 0 },
+            { id: 'tahan', label: 'Tahan berkas agar kasus tidak naik ke provinsi.', result: 'Kasus tetap lokal. Namun jaringan lebih besar tidak tersentuh.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'kajati_plan', label: 'Adegan 09', title: 'Provinsi', place: 'Kejaksaan Tinggi · Eselon II · Planning', time: 'Hari 2320 · 08.30',
+          text: 'Kamu kini Kajati. Berkas menunjukkan pola lintas kabupaten: vendor yang sama, konsultan yang sama, dan rekening yang bertemu di satu perusahaan. Nilainya Rp1,2 triliun. Kamu harus menyusun strategi provinsi tanpa kehilangan detail lokal.',
+          question: 'Bagaimana kamu menyusun strategi?',
+          options: [
+            { id: 'peta', label: 'Petakan korporasi, aset, yurisdiksi, dan pola lintas kabupaten.', result: 'Gambaran provinsi terlihat. Strategi punya dasar dan prioritas.', strategi: 2, integritas: 1 },
+            { id: 'satu', label: 'Fokus pada satu kabupaten agar cepat ada hasil.', result: 'Hasil cepat. Namun jaringan provinsi dan aset tetap aman.', strategi: 2, integritas: 0 },
+            { id: 'publik', label: 'Bangun tekanan publik lebih dulu, baru susun strategi.', result: 'Dukungan publik naik. Namun arah dan bukti belum siap.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'kajati_org', label: 'Adegan 10', title: 'Koordinasi Vertikal', place: 'Ruang Koordinasi · Eselon II · Organizing', time: 'Hari 2321 · 10.00',
+          text: 'Kamu harus mengoordinasikan Kajari, kepolisian, audit, dan mitra internasional. Setiap institusi punya kepentingan. Kamu juga harus menjaga agar Kajari tidak merasa dikendalikan dari jauh.',
+          question: 'Bagaimana kamu mengoordinasikan?',
+          options: [
+            { id: 'protokol', label: 'Buat protokol bersama, pembagian tugas, dan satu pintu komunikasi.', result: 'Koordinasi jelas. Kajari tetap punya ruang, kendali provinsi terjaga.', strategi: 2, integritas: 1 },
+            { id: 'ambil', label: 'Ambil alih semua perkara Kajari agar seragam.', result: 'Kontrol kuat. Namun Kajari kehilangan kepemilikan dan inisiatif.', strategi: 2, integritas: 0 },
+            { id: 'pasif', label: 'Biarkan Kajari bekerja sendiri agar tidak ada konflik.', result: 'Tidak ada gesekan. Namun data dan strategi terpecah.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'kajati_act', label: 'Adegan 11', title: 'Krisis Provinsi', place: 'Ruang Krisis · Eselon II · Actuating', time: 'Hari 2324 · 21.10',
+          text: 'Draf strategi bocor. Seorang saksi menarik keterangan setelah diancam. Media provinsi menyebut kasus “politik”. Kamu harus memimpin krisis tanpa kehilangan saksi dan kepercayaan publik.',
+          question: 'Apa keputusan krisismu?',
+          options: [
+            { id: 'krisis', label: 'Lindungi saksi, audit kebocoran, dan komunikasikan fakta terverifikasi.', result: 'Saksi aman dan kebocoran tertelusur. Publik mendapat kejelasan.', strategi: 2, integritas: 1 },
+            { id: 'tahan', label: 'Tahan saksi karena keterangannya berubah.', result: 'Ada tindakan tegas. Namun saksi lain makin takut.', strategi: 2, integritas: 0 },
+            { id: 'bocor', label: 'Sebarkan rekaman tekanan agar publik marah dan mendukung.', result: 'Dukungan publik naik. Namun prosedur dan keselamatan saksi dikorbankan.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'kajati_ctrl', label: 'Adegan 12', title: 'Kinerja', place: 'Ruang Monitoring · Eselon II · Controlling', time: 'Hari 2327 · 14.40',
+          text: 'Perkara berjalan di banyak kabupaten. Kamu perlu indikator yang mengukur bukti, aset, dan waktu, bukan hanya jumlah tersangka. Anggaran terbatas dan tim mulai lelah.',
+          question: 'Bagaimana kamu mengendalikan kinerja?',
+          options: [
+            { id: 'dashboard', label: 'Pasang dashboard kasus, aset, tenggat, dan risiko; tinjau mingguan.', result: 'Masalah terlihat lebih awal. Keputusan korektif bisa diambil.', strategi: 2, integritas: 1 },
+            { id: 'angka', label: 'Ukur keberhasilan dari jumlah tersangka yang ditahan.', result: 'Angka cepat naik. Namun kualitas bukti dan aset terabaikan.', strategi: 2, integritas: 0 },
+            { id: 'bebas', label: 'Biarkan tim bekerja tanpa indikator agar tidak tertekan.', result: 'Tim merasa bebas. Namun kamu tidak tahu apakah perkara maju.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'jam_plan', label: 'Adegan 13', title: 'Nasional', place: 'Kejaksaan Agung · Eselon I · Planning', time: 'Hari 2340 · 08.20',
+          text: 'Kamu kini Jaksa Agung Muda Pidana Khusus. Kasus ini menyentuh perusahaan pelat merah, mitra asing, dan aset di tiga negara. Nilainya Rp1,2 triliun. Strategi tidak bisa lagi hanya soal satu provinsi.',
+          question: 'Bagaimana kamu menyusun strategi nasional?',
+          options: [
+            { id: 'strategi', label: 'Susun teori kasus, peta aset, yurisdiksi, dan prioritas penuntutan.', result: 'Strategi nasional punya arah. Setiap bidang tahu kontribusinya.', strategi: 2, integritas: 1 },
+            { id: 'besar', label: 'Kejar aktor politik paling besar lebih dulu, apa pun biayanya.', result: 'Publik melihat keberanian. Namun bukti dan waktu bisa habis.', strategi: 2, integritas: 0 },
+            { id: 'narasi', label: 'Bangun narasi publik lebih dulu, lalu cari bukti yang cocok.', result: 'Cerita kuat. Namun bukti yang dipaksakan patah di persidangan.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'jam_org', label: 'Adegan 14', title: 'Tim Lintas Bidang', place: 'Ruang Rapat Pimpinan · Eselon I · Organizing', time: 'Hari 2341 · 10.10',
+          text: 'Kamu membentuk tim lintas bidang: pidsus, intelijen, pengawasan, dan pemulihan aset. Ada ego sektoral, konflik kepentingan, dan permintaan kewenangan penuh. Kamu harus menyusun mandat yang jelas.',
+          question: 'Bagaimana kamu menyusun tim?',
+          options: [
+            { id: 'mandat', label: 'Tetapkan mandat, peran, pemisahan fungsi, dan jalur laporan.', result: 'Tim bekerja dengan batas jelas. Ego sektoral tidak menjadi penghalang.', strategi: 2, integritas: 1 },
+            { id: 'sentral', label: 'Pusatkan semua keputusan di kamu agar tidak ada penyimpangan.', result: 'Kontrol ketat. Namun kamu menjadi hambatan dan tim pasif.', strategi: 2, integritas: 0 },
+            { id: 'lepas', label: 'Biarkan setiap bidang bekerja tanpa mandat tertulis.', result: 'Tim bergerak. Namun tanpa batas, konflik dan kebocoran muncul.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'jam_act', label: 'Adegan 15', title: 'Tekanan Nasional', place: 'Ruang JAM Pidsus · Eselon I · Actuating', time: 'Hari 2343 · 19.30',
+          text: 'Seorang menteri meminta proyek tidak terganggu. Seorang pengurus partai menawarkan “kesepahaman”. Media nasional menunggu. Kamu harus menjaga independensi tanpa kehilangan dukungan institusi.',
+          question: 'Bagaimana kamu merespons tekanan?',
+          options: [
+            { id: 'batas', label: 'Catat kontak, tolak intervensi, dan buka jalur resmi untuk keberatan.', result: 'Batas jelas. Tekanan tidak mengubah arah dan jejaknya tercatat.', strategi: 2, integritas: 1 },
+            { id: 'tawar', label: 'Bernegosiasi diam-diam agar anggaran dan proyek tetap aman.', result: 'Anggaran aman. Namun kompromi bawah meja melemahkan independensi.', strategi: 2, integritas: 0 },
+            { id: 'lawan', label: 'Tantang menteri di media agar publik melihat keberanian.', result: 'Publik mendukung. Namun konflik terbuka bisa mengorbankan perkara.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'jam_ctrl', label: 'Adegan 16', title: 'Dashboard Nasional', place: 'Ruang Monitoring · Eselon I · Controlling', time: 'Hari 2346 · 09.00',
+          text: 'Perkara berjalan di banyak wilayah. Kamu perlu indikator yang mengukur bukti, aset, waktu, dan dampak. Kamu juga harus mengaudit tim sendiri tanpa membuat mereka defensif.',
+          question: 'Bagaimana kamu mengendalikan?',
+          options: [
+            { id: 'monitor', label: 'Gunakan dashboard, audit internal, dan evaluasi berkala.', result: 'Masalah terlihat lebih awal. Keputusan korektif bisa diambil.', strategi: 2, integritas: 1 },
+            { id: 'tutup', label: 'Tutup temuan internal agar perkara tidak terganggu.', result: 'Perkara aman sementara. Namun impunitas dan kebocoran berlanjut.', strategi: 2, integritas: 0 },
+            { id: 'buka', label: 'Umumkan nama pelanggar sebelum proses internal selesai.', result: 'Publik puas. Namun prosedur dan hak individu dilanggar.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'ja_plan', label: 'Adegan 17', title: 'Kebijakan', place: 'Ruang Jaksa Agung · Jaksa Agung · Planning', time: 'Hari 2360 · 08.00',
+          text: 'Kamu kini Jaksa Agung. Kasus ini bukan lagi satu perkara, tetapi ujian kebijakan: seberapa jauh penuntutan, seberapa cepat pemulihan aset, dan seberapa besar ruang diskresi yang boleh diberikan. Pasal 35 ayat (1) huruf a menempatkan kebijakan penegakan hukum di tanganmu.',
+          question: 'Apa kebijakan yang kamu tetapkan?',
+          options: [
+            { id: 'kebijakan', label: 'Tetapkan prioritas, batas diskresi, indikator, dan mekanisme akuntabilitas.', result: 'Kebijakan jelas. Perkara dan institusi bergerak dalam arah yang sama.', strategi: 2, integritas: 1 },
+            { id: 'politis', label: 'Sesuaikan kebijakan dengan kepentingan politik yang paling kuat.', result: 'Tekanan mereda. Namun independensi dan kepercayaan publik rusak.', strategi: 2, integritas: 0 },
+            { id: 'populis', label: 'Ikuti tuntutan publik agar terlihat tegas, meski sistem belum siap.', result: 'Dukungan naik. Namun kebijakan rapuh dan sulit dipertanggungjawabkan.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'ja_org', label: 'Adegan 18', title: 'Struktur Kejaksaan', place: 'Ruang Reformasi · Jaksa Agung · Organizing', time: 'Hari 2362 · 10.20',
+          text: 'Kasus ini membuka celah lama: karier tidak berbasis kinerja, pengawasan lemah, dan whistleblower tidak terlindungi. Pasal 9B ayat (1) menuntut karier, promosi, dan penilaian kinerja yang terbuka, profesional, dan akuntabel.',
+          question: 'Apa yang kamu ubah?',
+          options: [
+            { id: 'reformasi', label: 'Perbaiki karier, pengawasan, whistleblower, dan pipeline kepemimpinan.', result: 'Perubahan menyentuh sistem dan menyiapkan pemimpin berikutnya.', strategi: 2, integritas: 1 },
+            { id: 'citra', label: 'Fokus pada kampanye citra dan slogan reformasi.', result: 'Publik melihat gerakan. Namun praktik lama tetap berjalan.', strategi: 2, integritas: 0 },
+            { id: 'seremonial', label: 'Buat acara besar tanpa mengubah prosedur.', result: 'Sorotan media tinggi. Namun celah yang sama akan terulang.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'ja_act', label: 'Adegan 19', title: 'Keputusan Akhir', place: 'Ruang Jaksa Agung · Jaksa Agung · Actuating', time: 'Hari 2365 · 09.10',
+          text: 'Ada permintaan agar kasus diselesaikan dengan “denda damai” dan ada tuntutan agar semua pelaku dituntut maksimal. Pasal 35 ayat (1) huruf c memberi ruang mengesampingkan perkara demi kepentingan umum; huruf k memberi denda damai hanya untuk tindak pidana ekonomi tertentu.',
+          question: 'Bagaimana kamu memutuskan?',
+          options: [
+            { id: 'batas', label: 'Gunakan diskresi secara terbatas, tertulis, dan diawasi; fokus pada korupsi besar dan aset.', result: 'Keputusan punya dasar. Diskresi tidak menjadi jalan bebas.', strategi: 2, integritas: 1 },
+            { id: 'damai', label: 'Terima denda damai untuk korupsi agar aset cepat kembali.', result: 'Aset cepat. Namun korupsi bukan objek denda damai sembarangan; dasar hukumnya rapuh.', strategi: 2, integritas: 0 },
+            { id: 'semua', label: 'Tolak semua diskresi dan tuntut setiap pelaku seberat mungkin.', result: 'Terlihat tegas. Namun sumber daya habis dan keadilan bisa menjadi seragam.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'ja_ctrl', label: 'Adegan 20', title: 'Warisan', place: 'Ruang Laporan Publik · Jaksa Agung · Controlling', time: 'Hari 2380 · 14.00',
+          text: 'Perkara selesai, tetapi warisannya belum. Kamu harus melaporkan hasil, mengakui kekurangan, dan memastikan perubahan bertahan setelah kamu tidak lagi menjabat.',
+          question: 'Apa yang kamu tinggalkan?',
+          options: [
+            { id: 'warisan', label: 'Laporkan hasil, audit independen, dan dokumentasikan pelajaran institusi.', result: 'Akuntabilitas publik nyata. Perubahan punya dasar untuk bertahan.', strategi: 2, integritas: 1 },
+            { id: 'citra', label: 'Bangun narasi keberhasilan tanpa mengakui kekurangan.', result: 'Citra bagus. Namun pembelajaran dan perbaikan berhenti.', strategi: 2, integritas: 0 },
+            { id: 'diam', label: 'Tutup perkara tanpa laporan publik.', result: 'Tidak ada kontroversi. Namun publik kehilangan hak tahu.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'berkas', label: 'Adegan 21', title: 'Berkas Rantai', place: 'Ruang Jaksa Agung · Puncak', time: 'Hari 2400 · 17.00',
+          text: 'Di meja ada tiga berkas akhir. Satu menunjukkan rantai keputusan yang utuh dari Kasi sampai Jaksa Agung; satu efisien tetapi meninggalkan luka; satu penuh integritas tetapi rapuh karena strategi tidak cukup. Di luar, publik menunggu apakah setiap eselon benar-benar belajar.',
+          question: 'Berkas mana yang kamu tanda tangani?',
+          options: [
+            { id: 'utuh', label: 'Jaga rantai keputusan, akuntabilitas, dan pembelajaran di setiap eselon.', result: 'Tidak semua sempurna, tetapi setiap tingkat memikul tanggung jawabnya.', strategi: 2, integritas: 1 },
+            { id: 'efisien', label: 'Utamakan hasil cepat dan efisiensi, meski biaya manusia tinggi.', result: 'Rantai bergerak cepat. Namun kepercayaan dan keadilan terkikis.', strategi: 2, integritas: 0 },
+            { id: 'rapuh', label: 'Pertahankan integritas tanpa membangun strategi dan kapasitas.', result: 'Niat baik terjaga. Namun rantai keputusan tidak mampu menahan tekanan.', strategi: 0, integritas: 2 }
+          ]
+        }
+      ],
+      endings: [
+        { id: 'utuh', title: 'Rantai yang Utuh', text: 'Dari Kasi sampai Jaksa Agung, setiap eselon membuat keputusan yang bisa dijelaskan, didelegasikan, dan diaudit. Aset kembali, pelaku dihukum, saksi dilindungi, dan sistem diperbaiki. Rantai tidak sempurna, tetapi tidak ada mata yang hilang.' },
+        { id: 'efisien', title: 'Rantai yang Efisien', text: 'Perkara bergerak cepat dan hasil terlihat. Namun efisiensi dibeli dengan kelelahan tim, saksi yang merasa dipakai, dan kepercayaan publik yang tidak pulih. Rantai berjalan, tetapi tidak semua mata memikul tanggung jawab.' },
+        { id: 'rapuh', title: 'Rantai yang Rapuh', text: 'Setiap eselon berniat baik, tetapi strategi, kapasitas, dan pengendalian tidak cukup. Tekanan mematahkan rantai di titik terlemah. Integritas tanpa manajemen tidak cukup untuk menjaga keadilan.' }
+      ],
+      disclaimer: 'Berkas Emas: Rantai Keputusan adalah cerita fiktif untuk edukasi hukum dan manajemen. Tidak merujuk orang, perusahaan, atau instansi nyata, dan bukan nasihat hukum.'
     }
   ];
 
