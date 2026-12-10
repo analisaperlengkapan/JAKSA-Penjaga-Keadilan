@@ -693,7 +693,7 @@
     var coverage = total ? Math.round(attempted / total * 100) : 0;
     var level = 'Belum Teruji', levelClass = 'is-empty';
     if (attempted) {
-      if (weak === 0 && coverage >= 80) { level = 'Mahir'; levelClass = 'is-strong'; }
+      if (weak === 0 && coverage >= 80 && accuracy >= 85) { level = 'Mahir'; levelClass = 'is-strong'; }
       else if (weak === 0 && accuracy >= 70 && coverage >= 40) { level = 'Baik'; levelClass = 'is-good'; }
       else if (weak === 0 || accuracy >= 70) { level = 'Cukup'; levelClass = 'is-good'; }
       else { level = 'Perlu Latihan'; levelClass = 'is-warn'; }
