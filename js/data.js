@@ -25,7 +25,7 @@ window.GAME_DATA = {
   story: {
     title: 'Jejak Keadilan',
     subtitle: 'Berkas Nusa Karya',
-    tagline: 'Satu laporan dari desa, delapan posisi playable, sembilan jenjang fungsional, tiga jalur investigasi, tiga strategi akhir, Berkas Bayangan, Berkas Hitam, Berkas Merah, Berkas Kuning, Berkas Biru, Berkas Hijau, Berkas Kuning Tua, Berkas Merah Tua, Berkas Putih, Berkas Buronan, Berkas Tikus Kantor, Berkas Audit Total, Berkas Sidang Jaringan, Berkas Banding, Berkas Dakwaan 2026, Berkas Labirin Korporasi, Berkas Saksi 07, Berkas Kebenaran yang Tertunda, dan pilihan-pilihan yang menentukan akhir cerita.',
+    tagline: 'Satu laporan dari desa, delapan posisi playable, sembilan jenjang fungsional, tiga jalur investigasi, tiga strategi akhir, Berkas Bayangan, Berkas Hitam, Berkas Merah, Berkas Kuning, Berkas Biru, Berkas Hijau, Berkas Kuning Tua, Berkas Merah Tua, Berkas Putih, Berkas Buronan, Berkas Tikus Kantor, Berkas Audit Total, Berkas Sidang Jaringan, Berkas Banding, Berkas Dakwaan 2026, Berkas Labirin Korporasi, Berkas Saksi 07, Berkas Kebenaran yang Tertunda, Berkas Sungai yang Mati, dan pilihan-pilihan yang menentukan akhir cerita.',
     disclaimer: 'Cerita fiktif untuk edukasi. Nama, tempat, dan peristiwa tidak merujuk orang atau instansi nyata.',
     prologue: {
       label: 'Prolog · Senin, 05.40',
@@ -1504,6 +1504,10 @@ window.GAME_DATA = {
     { id: 'tertunda_pulih', name: 'Keadilan yang Dipulihkan', icon: 'scale', desc: 'Seimbangkan koreksi dan keadilan di Berkas Kebenaran yang Tertunda.' },
     { id: 'tertunda_setengah', name: 'Koreksi Setengah Hati', icon: 'doc', desc: 'Akhiri Berkas Kebenaran yang Tertunda dengan koreksi tanpa pemulihan utuh.' },
     { id: 'tertunda_terlambat', name: 'Kebenaran yang Terlambat', icon: 'alert', desc: 'Akhiri Berkas Kebenaran yang Tertunda dengan kebenaran yang datang terlambat.' },
+    { id: 'lingkungan_done', name: 'Berkas Sungai yang Mati', icon: 'folder', desc: 'Selesaikan tiga belas adegan Berkas Hijau: Sungai yang Mati.' },
+    { id: 'lingkungan_pulih', name: 'Sungai yang Pulih', icon: 'scale', desc: 'Seimbangkan penegakan hukum dan pemulihan lingkungan.' },
+    { id: 'lingkungan_hukum', name: 'Kemenangan di Pengadilan', icon: 'doc', desc: 'Akhiri Berkas Sungai yang Mati dengan kemenangan tanpa pemulihan penuh.' },
+    { id: 'lingkungan_diam', name: 'Sungai yang Diam', icon: 'alert', desc: 'Akhiri Berkas Sungai yang Mati dengan pemulihan yang rapuh.' },
     { id: 'glossary_reader', name: 'Pembelajar', icon: 'book', desc: 'Buka Glosarium Adhyaksa.' }
   ],
 
@@ -1694,10 +1698,13 @@ window.GAME_DATA = {
     { term: 'Perlindungan Saksi', tag: 'Hukum 2026', def: 'Hak pelapor, pengadu, saksi, dan korban atas perlindungan pada setiap tahap pemeriksaan menurut KUHAP 2025 Pasal 53, termasuk perlindungan khusus tanpa batas waktu melalui lembaga perlindungan saksi dan korban.' },
     { term: 'Restitusi', tag: 'Hukum 2026', def: 'Ganti rugi kepada korban atas kehilangan kekayaan, penderitaan, atau biaya medis/psikologis. KUHAP 2025 Pasal 179–181 mengatur hak, penghitungan, jaminan, dan pembayaran paling lama 30 hari.' },
     { term: 'Kesaksian Jarak Jauh', tag: 'Hukum 2026', def: 'Penyampaian keterangan saksi melalui alat komunikasi audio visual menurut KUHAP 2025 Pasal 236 ketika saksi tidak dapat hadir langsung di sidang.' },
-    { term: 'Peninjauan Kembali', tag: 'Hukum 2026', def: 'Upaya hukum luar biasa terhadap putusan berkekuatan hukum tetap. Menurut KUHAP 2025 Pasal 318, permintaan hanya dapat diajukan terpidana atau ahli warisnya, bukan oleh penuntut umum.' },
+    { term: 'Peninjauan Kembali', tag: 'Hukum 2026', def: 'Upaya hukum luar biasa terhadap putusan berkekuatan hukum tetap. KUHAP 2025 Pasal 318 membatasi permintaan kepada terpidana atau ahli warisnya, sedangkan UU Kejaksaan Pasal 30C huruf h juga menyebut kewenangan Kejaksaan mengajukan PK; jalur dan dasar hukumnya harus diselaraskan.' },
     { term: 'Novum', tag: 'Hukum 2026', def: 'Keadaan atau bukti baru yang jika diketahui saat sidang dapat menghasilkan putusan bebas, lepas, tidak dapat diterima, atau pidana lebih ringan (KUHAP 2025 Pasal 318 ayat (5) huruf a).' },
     { term: 'Rehabilitasi', tag: 'Hukum 2026', def: 'Pemulihan hak, kondisi sosial, medis, dan reintegrasi bagi orang yang diputus bebas atau lepas dari segala tuntutan hukum (KUHAP 2025 Pasal 176).' },
     { term: 'Ganti Rugi', tag: 'Hukum 2026', def: 'Hak tersangka, terdakwa, atau terpidana yang ditangkap, ditahan, dituntut, atau diadili tanpa dasar hukum atau karena kekeliruan (KUHAP 2025 Pasal 173–175).' },
+    { term: 'Pencemaran Lingkungan', tag: 'Lingkungan', def: 'Masuknya zat, energi, atau komponen lain ke lingkungan yang melampaui baku mutu. UU PPLH Pasal 98–99 mengatur pidana bagi perbuatan sengaja maupun kelalaian.' },
+    { term: 'Tanggung Jawab Mutlak', tag: 'Lingkungan', def: 'Pertanggungjawaban tanpa perlu membuktikan unsur kesalahan bagi kegiatan yang menggunakan B3, menghasilkan limbah B3, atau menimbulkan ancaman serius terhadap lingkungan (UU PPLH Pasal 88).' },
+    { term: 'Pidana Tambahan Korporasi', tag: 'Lingkungan', def: 'Sanksi tambahan bagi badan usaha menurut UU PPLH Pasal 119, antara lain perampasan keuntungan, penutupan tempat usaha, perbaikan akibat tindak pidana, dan pengampuan.' },
     { term: 'UU Penyesuaian Pidana', tag: 'Hukum 2026', def: 'UU No. 1 Tahun 2026 yang menyesuaikan ancaman pidana dengan KUHP 2023. Pidana minimum khusus dihapus, kecuali untuk HAM berat, terorisme, korupsi, dan pencucian uang.' }
   ],
 
@@ -1770,10 +1777,11 @@ window.GAME_DATA = {
       { h: '30. Pembaruan Hukum 2026', p: 'Sejak 2 Januari 2026 berlaku UU No. 1 Tahun 2023 (KUHP) dan UU No. 20 Tahun 2025 (KUHAP). Pelajari Pasal 603–607 KUHP, Pasal 45–49 KUHP, Pasal 78–88 KUHAP, Pasal 235/242 KUHAP, dan Pasal 30A UU No. 11 Tahun 2021 di panel Materi.' },
       { h: '31. Berkas Labirin Korporasi', p: 'Berkas Merah Muda: Labirin Korporasi adalah arc sembilan adegan tentang Perjanjian Penundaan Penuntutan (Pasal 328 KUHAP), saksi mahkota (Pasal 73–74 KUHAP), kepatuhan korporasi, dan pemulihan korban. Nilai Kepatuhan Hukum dan Keadilan menentukan tiga akhir.' },
       { h: '32. Berkas Saksi 07', p: 'Berkas Merah Muda: Saksi 07 adalah arc sepuluh adegan tentang perlindungan pelapor dan saksi (Pasal 53 KUHAP), kesaksian jarak jauh (Pasal 236), restitusi (Pasal 179–181), saksi mahkota, dan pemulihan aset. Nilai Perlindungan Saksi dan Kebenaran menentukan tiga akhir.' },
-      { h: '33. Berkas Kebenaran yang Tertunda', p: 'Berkas Merah Tua: Kebenaran yang Tertunda adalah arc dua belas adegan tentang peninjauan kembali (Pasal 318–322 KUHAP), novum, etika jaksa, ganti rugi, dan rehabilitasi (Pasal 173–176). Nilai Keberanian Koreksi dan Keadilan menentukan tiga akhir.' }
+      { h: '33. Berkas Kebenaran yang Tertunda', p: 'Berkas Merah Tua: Kebenaran yang Tertunda adalah arc dua belas adegan tentang peninjauan kembali (Pasal 318–322 KUHAP), novum, etika jaksa, ganti rugi, dan rehabilitasi (Pasal 173–176). Nilai Keberanian Koreksi dan Keadilan menentukan tiga akhir.' },
+      { h: '34. Berkas Sungai yang Mati', p: 'Berkas Hijau: Sungai yang Mati adalah arc tiga belas adegan tentang pencemaran lingkungan oleh korporasi, pertanggungjawaban badan usaha (Pasal 116–119 UU PPLH), gugatan ganti rugi (Pasal 87–88), dan pemulihan lingkungan. Nilai Penegakan Hukum dan Pemulihan Lingkungan menentukan tiga akhir.' }
     ],
     legalUpdates: {
-      intro: 'Per 2 Januari 2026, Indonesia memakai KUHP baru dan KUHAP baru. Game ini memakai rujukan berikut agar cerita dan kuis tidak tertinggal dari hukum positif.',
+      intro: 'Per 2 Januari 2026, Indonesia memakai KUHP baru dan KUHAP baru. Game ini memakai rujukan berikut, termasuk hukum lingkungan, agar cerita dan kuis tidak tertinggal dari hukum positif.',
       items: [
         {
           law: 'UU No. 1 Tahun 2023 tentang KUHP',
@@ -1802,7 +1810,7 @@ window.GAME_DATA = {
             'Pasal 53: pelapor, pengadu, saksi, dan korban berhak atas perlindungan pada setiap tahap, termasuk perlindungan khusus tanpa batas waktu.',
             'Pasal 179–181: hak restitusi, kewajiban fasilitasi penghitungan, penyitaan jaminan dengan izin pengadilan, dan pembayaran paling lama 30 hari.',
             'Pasal 236: keterangan saksi dapat disampaikan melalui alat komunikasi audio visual jika tidak dapat hadir langsung.',
-            'Pasal 318–322: peninjauan kembali hanya dapat diminta terpidana atau ahli warisnya; perwakilan Jaksa Agung dapat hadir dan menyampaikan pendapat dalam pemeriksaan.',
+            'Pasal 318–322: permintaan PK dibatasi kepada terpidana atau ahli warisnya; perwakilan Jaksa Agung dapat hadir dan berpendapat. Pasal 30C huruf h UU Kejaksaan juga menyebut kewenangan mengajukan PK, sehingga kedua norma perlu diselaraskan.',
             'Pasal 173–176: ganti rugi atas penangkapan/penuntutan tanpa dasar dan rehabilitasi setelah putusan bebas/lepas yang berkekuatan hukum tetap.',
             'Pasal 235 dan 242: bukti elektronik menjadi alat bukti sah yang wajib diautentikasi.',
             'Pasal 246: putusan pemaafan hakim, dengan pertimbangan ringannya perbuatan dan keadaan pelaku.',
@@ -1845,6 +1853,18 @@ window.GAME_DATA = {
           ],
           source: 'https://peraturan.bpk.go.id/Details/169939/peraturan-kejaksaan-no-15-tahun-2020',
           sourceLabel: 'JDIH BPK · Perja 15/2020'
+        },
+        {
+          law: 'UU No. 32 Tahun 2009 tentang PPLH',
+          effective: 'Berlaku',
+          points: [
+            'Pasal 98–99: pidana pencemaran/perusakan lingkungan karena sengaja atau kelalaian.',
+            'Pasal 116–119: pertanggungjawaban badan usaha, pemberi perintah, dan pidana tambahan korporasi.',
+            'Pasal 87: kewajiban membayar ganti rugi dan/atau melakukan tindakan tertentu.',
+            'Pasal 88: tanggung jawab mutlak untuk kegiatan B3 atau yang menimbulkan ancaman serius terhadap lingkungan.'
+          ],
+          source: 'https://jdih.esdm.go.id/common/dokumen-external/UU%2032%20Tahun%202009%20(PPLH).pdf',
+          sourceLabel: 'JDIH ESDM — UU 32/2009'
         }
       ],
       note: 'Peraturan dapat berubah. Panel ini untuk edukasi, bukan nasihat hukum. Selalu periksa teks resmi dan peraturan pelaksanaan terbaru.'

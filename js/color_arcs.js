@@ -1060,11 +1060,11 @@
         },
         {
           id: 'kewenangan', label: 'Adegan 07', title: 'Batas Kewenangan', place: 'Ruang Rapat Hukum · Papan Tulis', time: 'Hari 816 · 09.00',
-          text: 'Jaksa muda di timmu berkata, “Kita ajukan PK saja.” Kamu harus menjelaskan bahwa Pasal 318 ayat (2) KUHAP hanya memberi hak kepada terpidana atau ahli warisnya. Penuntut umum tidak dapat mengajukan PK, tetapi perwakilan Jaksa Agung dapat hadir dan berpendapat dalam pemeriksaan.',
+          text: 'Jaksa muda di timmu berkata, “Kita ajukan PK saja.” Kamu harus menjelaskan bahwa Pasal 318 ayat (2) KUHAP membatasi permintaan PK kepada terpidana atau ahli warisnya, sementara Pasal 30C huruf h UU Kejaksaan juga menyebut kewenangan Kejaksaan mengajukan PK. Jalur paling aman adalah mendukung permohonan terpidana dan hadir sebagai perwakilan Jaksa Agung.',
           question: 'Bagaimana kamu merespons?',
           options: [
             { id: 'benar', label: 'Dukung advokat terpidana mengajukan PK dan siapkan kehadiran Jaksa Agung.', result: 'Proses berjalan sesuai kewenangan. Kejaksaan tetap berperan tanpa melanggar batas.', koreksi: 2, keadilan: 1 },
-            { id: 'ajukan', label: 'Ajukan PK atas nama kejaksaan karena yakin Raka tidak bersalah.', result: 'Niatnya baik. Namun permohonan itu cacat kewenangan dan bisa ditolak tanpa memeriksa pokok perkara.', koreksi: 2, keadilan: 0 },
+            { id: 'ajukan', label: 'Ajukan PK atas nama kejaksaan karena yakin Raka tidak bersalah.', result: 'Niatnya baik. Namun jalur ini berisiko dipersoalkan karena KUHAP 2025 membatasi permintaan kepada terpidana atau ahli warisnya.', koreksi: 2, keadilan: 0 },
             { id: 'diam', label: 'Tidak ikut campur; biarkan terpidana mengurus sendiri.', result: 'Kejaksaan aman. Namun bukti yang dimiliki tidak pernah sampai ke pengadilan.', koreksi: 0, keadilan: 2 }
           ]
         },
@@ -1125,6 +1125,152 @@
         { id: 'terlambat', title: 'Kebenaran yang Terlambat', text: 'Publik mengetahui semuanya. Namun Raka dan keluarga Nadia ditinggalkan tanpa pemulihan. Kebenaran yang dibuka tanpa tanggung jawab hanya memindahkan luka dari ruang sidang ke kehidupan sehari-hari.' }
       ],
       disclaimer: 'Berkas Merah Tua: Kebenaran yang Tertunda adalah cerita fiktif untuk edukasi hukum. Tidak merujuk orang atau instansi nyata, dan bukan nasihat hukum.'
+    },
+    {
+      id: 'lingkungan', title: 'Berkas Hijau: Sungai yang Mati', color: 'Hijau', bidang: 'Pidana Khusus · Lingkungan Hidup',
+      kicker: 'Berkas Lanjutan XIX · Ekosida',
+      intro: 'Ribuan ikan mati di Sungai Cikarang. Di hulu berdiri pabrik pengolahan limbah milik anak perusahaan PT Nusa Karya Energi. Izinnya lengkap, laporannya rapi, tetapi sungai berbicara lain. Tiga belas adegan menguji apakah kejaksaan mampu menghukum korporasi dan memulihkan lingkungan pada saat yang sama.',
+      locked: 'Berkas Sungai yang Mati terbuka setelah Berkas Kebenaran yang Tertunda selesai.',
+      axes: ['penegakan', 'pemulihan'],
+      axisLabels: ['Penegakan Hukum', 'Pemulihan Lingkungan'],
+      scenes: [
+        {
+          id: 'laporan', label: 'Adegan 01', title: 'Ikan di Sungai Cikarang', place: 'Bantaran Sungai · Pagi', time: 'Hari 901 · 06.20',
+          text: 'Warga menemukan ribuan ikan mati. Air berbau, dan anak-anak mulai gatal setelah mandi. Laporan pertama menyebut “limbah pabrik”, tetapi belum ada bukti. Kamu harus memutuskan apakah ini perkara pidana, administrasi, atau keduanya.',
+          question: 'Apa langkah pertama?',
+          options: [
+            { id: 'selidik', label: 'Turun ke lapangan, kumpulkan sampel, dan buka penyelidikan lingkungan.', result: 'Tim menemukan pipa pembuangan tersembunyi. Perkara mulai punya arah.', penegakan: 2, pemulihan: 1 },
+            { id: 'administrasi', label: 'Serahkan ke dinas lingkungan untuk sanksi administrasi.', result: 'Dinas bergerak. Namun bukti pidana bisa hilang sebelum penyelidikan dimulai.', penegakan: 2, pemulihan: 0 },
+            { id: 'tunggu', label: 'Tunggu hasil laboratorium resmi sebelum bergerak.', result: 'Prosedur aman. Namun warga terus terpapar dan saluran pembuangan bisa dibersihkan.', penegakan: 0, pemulihan: 2 }
+          ]
+        },
+        {
+          id: 'izin', label: 'Adegan 02', title: 'Izin di Atas Kertas', place: 'Ruang Arsip Lingkungan · Siang', time: 'Hari 903 · 13.00',
+          text: 'Pabrik memiliki izin pembuangan, laporan pemantauan, dan sertifikat laboratorium. Semuanya tampak sah. Namun nama anak perusahaan berubah tiga kali dalam lima tahun, dan laporan selalu keluar tepat sebelum inspeksi.',
+          question: 'Bagaimana kamu menguji izin dan laporan itu?',
+          options: [
+            { id: 'audit', label: 'Audit izin, telusuri perubahan badan usaha, dan bandingkan laporan dengan data satelit.', result: 'Pola manipulasi mulai terlihat. Laporan bersih ternyata disusun dari data yang dipilih.', penegakan: 2, pemulihan: 1 },
+            { id: 'percaya', label: 'Percaya pada dokumen resmi; fokus pada pipa pembuangan.', result: 'Pipa menjadi bukti. Namun jaringan korporasi di baliknya tidak terungkap.', penegakan: 2, pemulihan: 0 },
+            { id: 'cabut', label: 'Minta izin dicabut segera tanpa menunggu audit.', result: 'Pabrik dihentikan sementara. Namun keputusan itu bisa dibatalkan jika dasarnya lemah.', penegakan: 0, pemulihan: 2 }
+          ]
+        },
+        {
+          id: 'sampel', label: 'Adegan 03', title: 'Sampel', place: 'Laboratorium Lingkungan · Sore', time: 'Hari 905 · 16.40',
+          text: 'Sampel air dan sedimen harus menjaga rantai kustodi. Ada juga foto, video warga, dan catatan sensor otomatis. Pengacara perusahaan akan menyerang setiap celah.',
+          question: 'Bagaimana kamu mengamankan bukti?',
+          options: [
+            { id: 'kustodi', label: 'Catat rantai kustodi, uji laboratorium independen, dan autentikasi bukti digital.', result: 'Bukti kuat dan dapat diuji. Perusahaan tidak bisa membantah asal sampel.', penegakan: 2, pemulihan: 1 },
+            { id: 'cepat', label: 'Kirim sampel ke lab terdekat dan pakai hasilnya secepat mungkin.', result: 'Hasil cepat. Namun tanpa rantai kustodi, nilai pembuktiannya rapuh.', penegakan: 2, pemulihan: 0 },
+            { id: 'video', label: 'Andalkan video warga; sampel laboratorium dianggap cukup.', result: 'Video menyentuh publik. Namun tanpa data ilmiah, kausalitas sulit dibuktikan.', penegakan: 0, pemulihan: 2 }
+          ]
+        },
+        {
+          id: 'warga', label: 'Adegan 04', title: 'Warga', place: 'Balai Desa · Malam', time: 'Hari 907 · 19.30',
+          text: 'Ibu-ibu membawa catatan penyakit kulit, sumur yang berbau, dan hasil panen yang gagal. Beberapa warga takut bersaksi karena bekerja di pabrik. Pasal 53 KUHAP memberi hak perlindungan kepada saksi dan korban.',
+          question: 'Bagaimana kamu melindungi warga?',
+          options: [
+            { id: 'lindungi', label: 'Koordinasikan perlindungan saksi, data korban, dan pendampingan kesehatan.', result: 'Warga berani bicara. Kesaksian mereka menjadi bagian dari bukti dampak.', penegakan: 2, pemulihan: 1 },
+            { id: 'data', label: 'Kumpulkan data korban tanpa program perlindungan.', result: 'Data terkumpul. Namun warga yang bekerja di pabrik takut kehilangan penghasilan.', penegakan: 2, pemulihan: 0 },
+            { id: 'pindah', label: 'Minta warga pindah sementara agar aman.', result: 'Warga menjauh dari paparan. Namun mereka kehilangan rumah, pekerjaan, dan sekolah.', penegakan: 0, pemulihan: 2 }
+          ]
+        },
+        {
+          id: 'korporasi', label: 'Adegan 05', title: 'Korporasi', place: 'Ruang Rapat Pidsus · Papan Jaringan', time: 'Hari 910 · 10.00',
+          text: 'Pabrik adalah anak perusahaan, tetapi keputusan investasi dan instruksi produksi datang dari induk. Pasal 116 UU PPLH memungkinkan tuntutan kepada badan usaha dan/atau pemberi perintah atau pemimpin kegiatan.',
+          question: 'Siapa yang kamu jadikan tersangka?',
+          options: [
+            { id: 'jaringan', label: 'Korporasi, pemberi perintah, dan pemimpin kegiatan sesuai peran masing-masing.', result: 'Jaringan pertanggungjawaban terpetakan. Tidak hanya operator kecil yang menanggung akibat.', penegakan: 2, pemulihan: 1 },
+            { id: 'operator', label: 'Cukup jerat operator lapangan yang membuka pipa.', result: 'Kasus cepat. Namun pemberi perintah dan korporasi induk tetap aman.', penegakan: 2, pemulihan: 0 },
+            { id: 'induk', label: 'Jerat induk saja; anak perusahaan dianggap alat.', result: 'Induk masuk radar. Namun pembuktian peran anak perusahaan dan pengurus menjadi kabur.', penegakan: 0, pemulihan: 2 }
+          ]
+        },
+        {
+          id: 'administratif', label: 'Adegan 06', title: 'Sanksi Administratif', place: 'Dinas Lingkungan Hidup · Siang', time: 'Hari 912 · 13.30',
+          text: 'Dinas menawarkan sanksi administrasi: denda, paksaan pemerintah, dan pencabutan izin. Jalur pidana bisa berjalan bersamaan. Pasal 119 UU PPLH memberi pidana tambahan bagi badan usaha, termasuk penutupan dan perbaikan akibat tindak pidana.',
+          question: 'Bagaimana kamu mengoordinasikan sanksi?',
+          options: [
+            { id: 'paralel', label: 'Jalankan sanksi administrasi dan pidana secara paralel dengan pembagian peran.', result: 'Pabrik dihentikan sementara, sementara penyidikan pidana tetap berjalan.', penegakan: 2, pemulihan: 1 },
+            { id: 'pidana', label: 'Fokus pidana; sanksi administrasi ditunda sampai putusan.', result: 'Berkas pidana kuat. Namun pencemaran berlanjut selama proses.', penegakan: 2, pemulihan: 0 },
+            { id: 'administratif', label: 'Cukup sanksi administrasi; pidana tidak perlu.', result: 'Pabrik memperbaiki dokumen. Namun pertanggungjawaban korporasi tidak diuji.', penegakan: 0, pemulihan: 2 }
+          ]
+        },
+        {
+          id: 'perdata', label: 'Adegan 07', title: 'Gugatan Perdata', place: 'Ruang Datun · Meja Hijau', time: 'Hari 914 · 09.30',
+          text: 'Warga dan negara sama-sama menuntut ganti rugi. Pasal 87 UU PPLH mewajibkan penanggung jawab usaha membayar ganti rugi dan/atau melakukan tindakan tertentu. Pasal 88 mengenal tanggung jawab mutlak untuk kegiatan B3 atau ancaman serius.',
+          question: 'Jalur pemulihan mana yang kamu tempuh?',
+          options: [
+            { id: 'gabung', label: 'Gabungkan gugatan ganti rugi, tindakan tertentu, dan pemulihan ekosistem.', result: 'Warga mendapat kompensasi, dan sungai mendapat rencana pemulihan yang terukur.', penegakan: 2, pemulihan: 1 },
+            { id: 'uang', label: 'Fokus ganti rugi uang kepada warga.', result: 'Warga menerima uang. Namun ekosistem tetap rusak dan pencemaran bisa berulang.', penegakan: 2, pemulihan: 0 },
+            { id: 'bersih', label: 'Fokus pembersihan sungai tanpa gugatan ganti rugi.', result: 'Sungai dibersihkan. Namun korban tidak mendapat pemulihan dan pelaku tidak menanggung biaya.', penegakan: 0, pemulihan: 2 }
+          ]
+        },
+        {
+          id: 'ahli', label: 'Adegan 08', title: 'Ahli', place: 'Ruang Sidang · Kursi Ahli', time: 'Hari 930 · 10.00',
+          text: 'Ahli lingkungan menjelaskan bahwa kadar logam berat melewati baku mutu. Pengacara korporasi menyebut pencemaran berasal dari sumber lain. Kausalitas harus dibuktikan dengan data, bukan asumsi.',
+          question: 'Bagaimana kamu menguatkan kausalitas?',
+          options: [
+            { id: 'model', label: 'Gunakan model dispersi, data sensor, dan uji laboratorium independen.', result: 'Hubungan pabrik dan pencemaran terlihat jelas. Ahli lawan kesulitan membantah.', penegakan: 2, pemulihan: 1 },
+            { id: 'saksi', label: 'Cukupkan kesaksian warga dan foto ikan mati.', result: 'Cerita warga kuat. Namun tanpa data ilmiah, pengadilan bisa meragukan penyebabnya.', penegakan: 2, pemulihan: 0 },
+            { id: 'media', label: 'Gunakan tekanan media agar perusahaan mengakui.', result: 'Perusahaan terpojok. Namun pengakuan di media bukan alat bukti yang sah.', penegakan: 0, pemulihan: 2 }
+          ]
+        },
+        {
+          id: 'pemulihan', label: 'Adegan 09', title: 'Pemulihan', place: 'Bantaran Sungai · Sore', time: 'Hari 934 · 16.20',
+          text: 'Rencana pemulihan harus konkret: siapa membersihkan sedimen, siapa memantau kualitas air, dan bagaimana warga dilibatkan. Perusahaan ingin membayar denda lalu pergi.',
+          question: 'Apa isi rencana pemulihan yang kamu tuntut?',
+          options: [
+            { id: 'rencana', label: 'Pembersihan bertahap, pemantauan independen, dan libatkan warga.', result: 'Pemulihan punya jadwal dan pengawas. Warga menjadi bagian dari solusi.', penegakan: 2, pemulihan: 1 },
+            { id: 'denda', label: 'Terima denda besar dan biarkan perusahaan menyusun rencananya sendiri.', result: 'Negara mendapat uang. Namun tanpa pengawasan, pemulihan berhenti di dokumen.', penegakan: 2, pemulihan: 0 },
+            { id: 'tutup', label: 'Tutup pabrik permanen tanpa rencana pemulihan.', result: 'Sumber pencemaran berhenti. Namun sungai tetap tercemar dan warga kehilangan pekerjaan.', penegakan: 0, pemulihan: 2 }
+          ]
+        },
+        {
+          id: 'dakwaan', label: 'Adegan 10', title: 'Dakwaan', place: 'Ruang Kerja Pidsus · Malam', time: 'Hari 940 · 20.15',
+          text: 'Dakwaan harus memilih pasal yang tepat. Pasal 98 UU PPLH menuntut unsur kesengajaan; Pasal 99 mengatur kelalaian. Pasal 116 memungkinkan tuntutan kepada badan usaha dan pemberi perintah. Salah memilih pasal bisa membuat seluruh berkas runtuh.',
+          question: 'Bagaimana kamu menyusun dakwaan?',
+          options: [
+            { id: 'kombinasi', label: 'Dakwaan utama Pasal 98 jo. Pasal 116, subsidiair Pasal 99 jo. Pasal 116.', result: 'Dakwaan mencakup kesengajaan dan kelalaian. Pengadilan punya ruang menilai fakta.', penegakan: 2, pemulihan: 1 },
+            { id: 'sengaja', label: 'Hanya Pasal 98 agar hukuman lebih berat.', result: 'Dakwaan tegas. Namun jika unsur kesengajaan tidak terbukti, korporasi bisa lolos.', penegakan: 2, pemulihan: 0 },
+            { id: 'lalai', label: 'Hanya Pasal 99 agar lebih mudah dibuktikan.', result: 'Pembuktian lebih ringan. Namun perbuatan sengaja dan pemberi perintah tidak tersentuh.', penegakan: 0, pemulihan: 2 }
+          ]
+        },
+        {
+          id: 'putusan', label: 'Adegan 11', title: 'Putusan', place: 'Pengadilan Negeri · Ruang Sidang 1', time: 'Hari 980 · 09.00',
+          text: 'Majelis hakim membacakan putusan. Korporasi terbukti mencemari sungai. Hukuman tidak berhenti pada denda; Pasal 119 membuka perampasan keuntungan, penutupan, perbaikan akibat, dan pengampuan.',
+          question: 'Sanksi apa yang kamu minta?',
+          options: [
+            { id: 'lengkap', label: 'Denda, perampasan keuntungan, perbaikan ekosistem, dan pemantauan.', result: 'Putusan menyentuh uang, perilaku, dan lingkungan. Perusahaan tidak bisa membayar lalu melupakan.', penegakan: 2, pemulihan: 1 },
+            { id: 'denda', label: 'Denda maksimal saja agar cepat dieksekusi.', result: 'Negara mendapat uang. Namun kerusakan lingkungan tidak dipulihkan dan keuntungan korporasi tetap.', penegakan: 2, pemulihan: 0 },
+            { id: 'tutup', label: 'Tutup pabrik tanpa kewajiban perbaikan.', result: 'Pabrik berhenti. Namun ekosistem tetap rusak dan pemulihan bergantung pada anggaran negara.', penegakan: 0, pemulihan: 2 }
+          ]
+        },
+        {
+          id: 'eksekusi', label: 'Adegan 12', title: 'Eksekusi', place: 'Pusat Pemulihan Aset · Pagi', time: 'Hari 1000 · 08.00',
+          text: 'Putusan harus dieksekusi. Ada keuntungan korporasi yang disembunyikan, biaya pemulihan yang membengkak, dan warga yang menunggu. Pasal 30A UU Kejaksaan memberi kewenangan penelusuran, perampasan, dan pengembalian aset.',
+          question: 'Bagaimana kamu mengeksekusi putusan?',
+          options: [
+            { id: 'terpadu', label: 'Telusuri aset, sita keuntungan, dan kawal anggaran pemulihan bersama warga.', result: 'Uang dan pemulihan berjalan bersama. Warga bisa mengawasi pekerjaan di sungai.', penegakan: 2, pemulihan: 1 },
+            { id: 'sita', label: 'Sita semua aset korporasi secepat mungkin.', result: 'Aset diamankan. Namun pemulihan lingkungan belum tentu berjalan dan pekerja bisa terdampak.', penegakan: 2, pemulihan: 0 },
+            { id: 'serah', label: 'Serahkan eksekusi ke pemerintah daerah.', result: 'Tugas berpindah. Namun koordinasi dan anggaran pemulihan menjadi tidak pasti.', penegakan: 0, pemulihan: 2 }
+          ]
+        },
+        {
+          id: 'sungai', label: 'Adegan 13', title: 'Sungai', place: 'Bantaran Sungai Cikarang · Senja', time: 'Hari 1060 · 17.30',
+          text: 'Setahun kemudian, sungai belum sepenuhnya pulih. Namun ada ikan kecil, air yang lebih jernih, dan warga yang kembali memantau. Di meja ada tiga berkas akhir: satu menyeimbangkan hukum dan pemulihan; satu menang di pengadilan; satu memilih sungai tanpa menuntut pelaku.',
+          question: 'Berkas mana yang kamu tanda tangani?',
+          options: [
+            { id: 'pulih', label: 'Hukum ditegakkan, korporasi dihukum, dan pemulihan berjalan bersama warga.', result: 'Sungai tidak kembali seperti semula dalam setahun. Tetapi ada hukum yang bekerja dan masa depan yang bisa diperbaiki.', penegakan: 2, pemulihan: 1 },
+            { id: 'hukum', label: 'Kemenangan hukum sudah cukup; pemulihan biar berjalan sendiri.', result: 'Putusan menjadi preseden. Namun sungai dan warga menunggu tanpa jaminan.', penegakan: 2, pemulihan: 0 },
+            { id: 'diam', label: 'Fokus memulihkan sungai; tuntutan hukum dilunakkan.', result: 'Warga melihat air membaik. Namun korporasi tidak menanggung akibat dan bisa mengulanginya.', penegakan: 0, pemulihan: 2 }
+          ]
+        }
+      ],
+      endings: [
+        { id: 'pulih', title: 'Sungai yang Pulih', text: 'Korporasi dihukum, keuntungannya dirampas, dan biaya pemulihan dikawal bersama warga. Sungai belum pulih sepenuhnya, tetapi hukum dan ekologi berjalan ke arah yang sama.' },
+        { id: 'hukum', title: 'Kemenangan di Pengadilan', text: 'Putusan menyatakan korporasi bersalah. Namun sungai tetap tercemar dan warga menunggu. Kemenangan di ruang sidang belum menjadi keadilan di bantaran sungai.' },
+        { id: 'diam', title: 'Sungai yang Diam', text: 'Air perlahan membaik karena usaha warga dan pemerintah. Namun pelaku tidak menanggung akibatnya, dan tak ada preseden yang mencegah pencemaran berikutnya.' }
+      ],
+      disclaimer: 'Berkas Hijau: Sungai yang Mati adalah cerita fiktif untuk edukasi hukum. Tidak merujuk orang atau instansi nyata, dan bukan nasihat hukum.'
     }
   ];
 
