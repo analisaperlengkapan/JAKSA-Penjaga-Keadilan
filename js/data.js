@@ -25,7 +25,7 @@ window.GAME_DATA = {
   story: {
     title: 'Jejak Keadilan',
     subtitle: 'Berkas Nusa Karya',
-    tagline: 'Satu laporan dari desa, delapan posisi playable, sembilan jenjang fungsional, tiga jalur investigasi, tiga strategi akhir, Berkas Bayangan, Berkas Hitam, Berkas Merah, Berkas Kuning, Berkas Biru, Berkas Hijau, Berkas Kuning Tua, Berkas Merah Tua, Berkas Putih, Berkas Buronan, Berkas Tikus Kantor, Berkas Audit Total, Berkas Sidang Jaringan, Berkas Banding, Berkas Dakwaan 2026, Berkas Labirin Korporasi, Berkas Saksi 07, Berkas Kebenaran yang Tertunda, Berkas Sungai yang Mati, Berkas Protokol Nol, Berkas Rantai Emas, Berkas Ruang Gelap, Berkas Laut yang Dibeli, Berkas Labirin Kristal, Berkas Kota Tanpa Jendela, dan pilihan-pilihan yang menentukan akhir cerita.',
+    tagline: 'Satu laporan dari desa, delapan posisi playable, sembilan jenjang fungsional, tiga jalur investigasi, tiga strategi akhir, Berkas Bayangan, Berkas Hitam, Berkas Merah, Berkas Kuning, Berkas Biru, Berkas Hijau, Berkas Kuning Tua, Berkas Merah Tua, Berkas Putih, Berkas Buronan, Berkas Tikus Kantor, Berkas Audit Total, Berkas Sidang Jaringan, Berkas Banding, Berkas Dakwaan 2026, Berkas Labirin Korporasi, Berkas Saksi 07, Berkas Kebenaran yang Tertunda, Berkas Sungai yang Mati, Berkas Protokol Nol, Berkas Rantai Emas, Berkas Ruang Gelap, Berkas Laut yang Dibeli, Berkas Labirin Kristal, Berkas Kota Tanpa Jendela, Berkas Ruang Keputusan, dan pilihan-pilihan yang menentukan akhir cerita.',
     disclaimer: 'Cerita fiktif untuk edukasi. Nama, tempat, dan peristiwa tidak merujuk orang atau instansi nyata.',
     prologue: {
       label: 'Prolog · Senin, 05.40',
@@ -1532,6 +1532,10 @@ window.GAME_DATA = {
     { id: 'jendela_bebas', name: 'Kota yang Terbuka', icon: 'shield', desc: 'Seimbangkan ketelitian dan kemanusiaan di Berkas Kota Tanpa Jendela.' },
     { id: 'jendela_kertas', name: 'Kemenangan di Pengadilan', icon: 'doc', desc: 'Akhiri Berkas Kota Tanpa Jendela dengan pembuktian kuat tanpa pemulihan korban.' },
     { id: 'jendela_hilang', name: 'Kota Tanpa Suara', icon: 'alert', desc: 'Akhiri Berkas Kota Tanpa Jendela dengan empati tanpa pembuktian yang cukup.' },
+    { id: 'keputusan_done', name: 'Berkas Ruang Keputusan', icon: 'folder', desc: 'Selesaikan dua puluh adegan Berkas Emas: Ruang Keputusan.' },
+    { id: 'keputusan_negarawan', name: 'Keputusan Negarawan', icon: 'shield', desc: 'Seimbangkan strategi dan integritas di Berkas Ruang Keputusan.' },
+    { id: 'keputusan_teknokrat', name: 'Kemenangan Teknokratik', icon: 'doc', desc: 'Akhiri Berkas Ruang Keputusan dengan strategi kuat tanpa integritas penuh.' },
+    { id: 'keputusan_populis', name: 'Keputusan Populis', icon: 'alert', desc: 'Akhiri Berkas Ruang Keputusan dengan integritas tinggi tanpa strategi yang cukup.' },
     { id: 'glossary_reader', name: 'Pembelajar', icon: 'book', desc: 'Buka Glosarium Adhyaksa.' }
   ],
 
@@ -1748,6 +1752,9 @@ window.GAME_DATA = {
     { term: 'TPPO', tag: 'TPPO', def: 'Tindak Pidana Perdagangan Orang: perekrutan, pengangkutan, penampungan, pengiriman, pemindahan, atau penerimaan orang untuk dieksploitasi, termasuk dengan penipuan dan penjeratan utang.' },
     { term: 'Penjeratan Utang', tag: 'TPPO', def: 'Cara menjerat korban dengan utang biaya rekrutmen, transportasi, atau tempat tinggal sehingga korban terus bekerja tanpa upah yang layak.' },
     { term: 'Restitusi', tag: 'TPPO', def: 'Ganti kerugian bagi korban perdagangan orang atas kehilangan penghasilan, penderitaan, biaya medis, dan kerugian lain. Diatur dalam Pasal 48 UU TPPO.' },
+    { term: 'POAC', tag: 'Manajemen', def: 'Planning, Organizing, Actuating, Controlling: empat fungsi manajemen untuk merencanakan, menyusun sumber daya, menggerakkan tim, dan mengendalikan hasil.' },
+    { term: 'Diskresi Penuntutan', tag: 'Manajemen', def: 'Kewenangan memilih tindakan dalam ruang yang tidak diatur secara kaku, dibatasi hukum, akuntabilitas, dan kepentingan umum. Bukan kebebasan tanpa batas.' },
+    { term: 'Denda Damai', tag: 'Manajemen', def: 'Kewenangan Jaksa Agung dalam tindak pidana ekonomi tertentu berdasarkan undang-undang, dengan tetap memperhatikan pemulihan kerugian negara.' },
     { term: 'UU Penyesuaian Pidana', tag: 'Hukum 2026', def: 'UU No. 1 Tahun 2026 yang menyesuaikan ancaman pidana dengan KUHP 2023. Pidana minimum khusus dihapus, kecuali untuk HAM berat, terorisme, korupsi, dan pencucian uang.' }
   ],
 
@@ -1827,7 +1834,8 @@ window.GAME_DATA = {
       { h: '37. Berkas Ruang Gelap', p: 'Berkas Merah Muda: Ruang Gelap adalah arc enam belas adegan tentang mafia peradilan, suap panitera, penyadapan, saksi berbalik, konflik kepentingan, dan integritas penuntutan. Nilai Integritas dan Keadilan menentukan tiga akhir.' },
       { h: '38. Berkas Laut yang Dibeli', p: 'Berkas Biru: Laut yang Dibeli adalah arc tujuh belas adegan tentang illegal fishing, SIPI palsu, transshipment, VMS, citra satelit, awak kapal, dan pertanggungjawaban korporasi. Nilai Ketelitian dan Keberanian menentukan tiga akhir.' },
       { h: '39. Berkas Labirin Kristal', p: 'Berkas Merah Muda: Labirin Kristal adalah arc delapan belas adegan tentang pabrik narkotika sintetis, prekursor, controlled delivery, chat terenkripsi, korban ledakan, rehabilitasi, dan TPPU narkotika. Nilai Ketelitian dan Keadilan menentukan tiga akhir.' },
-      { h: '40. Berkas Kota Tanpa Jendela', p: 'Berkas Merah Muda: Kota Tanpa Jendela adalah arc sembilan belas adegan tentang perdagangan orang, rekrutmen palsu, penjeratan utang, pusat penipuan daring, perlindungan korban, restitusi, dan pertanggungjawaban korporasi. Nilai Ketelitian dan Kemanusiaan menentukan tiga akhir.' }
+      { h: '40. Berkas Kota Tanpa Jendela', p: 'Berkas Merah Muda: Kota Tanpa Jendela adalah arc sembilan belas adegan tentang perdagangan orang, rekrutmen palsu, penjeratan utang, pusat penipuan daring, perlindungan korban, restitusi, dan pertanggungjawaban korporasi. Nilai Ketelitian dan Kemanusiaan menentukan tiga akhir.' },
+      { h: '41. Berkas Ruang Keputusan', p: 'Berkas Emas: Ruang Keputusan adalah arc dua puluh adegan tentang kepemimpinan eselon I, proyek strategis nasional, tekanan politik, diskresi penuntutan, manajemen krisis, dan POAC: Planning, Organizing, Actuating, Controlling. Nilai Strategi dan Integritas menentukan tiga akhir.' }
     ],
     legalUpdates: {
       intro: 'Per 2 Januari 2026, Indonesia memakai KUHP baru dan KUHAP baru. Game ini memakai rujukan berikut, termasuk hukum lingkungan, agar cerita dan kuis tidak tertinggal dari hukum positif.',
@@ -1876,6 +1884,11 @@ window.GAME_DATA = {
           law: 'UU No. 11 Tahun 2021 tentang Kejaksaan',
           effective: 'Berlaku sejak 31 Desember 2021',
           points: [
+            'Pasal 8 ayat (2): Jaksa bertindak untuk dan atas nama negara serta bertanggung jawab menurut saluran hierarki.',
+            'Pasal 18 ayat (4): Jaksa Agung adalah pimpinan dan penanggung jawab tertinggi Kejaksaan.',
+            'Pasal 35 ayat (1) huruf a: Jaksa Agung menetapkan dan mengendalikan kebijakan penegakan hukum.',
+            'Pasal 35 ayat (1) huruf c: Jaksa Agung dapat mengesampingkan perkara demi kepentingan umum.',
+            'Pasal 35 ayat (1) huruf k: Jaksa Agung dapat menggunakan denda damai dalam tindak pidana ekonomi tertentu.',
             'Pasal 30A: Kejaksaan berwenang menelusuri, merampas, dan mengembalikan aset perolehan tindak pidana kepada negara, korban, atau pihak yang berhak.',
             'Pasal 30B: intelijen penegakan hukum, termasuk pencegahan korupsi, kolusi, dan nepotisme.',
             'Pasal 30C: mediasi penal, sita eksekusi, restitusi, dan kerja sama penanganan saksi/korban.'

@@ -2357,6 +2357,222 @@
         { id: 'hilang', title: 'Kota Tanpa Suara', text: 'Korban dipulangkan dengan empati, tetapi bukti tidak cukup untuk menjerat otak jaringan. Agen lain membuka kota baru. Keadilan yang terburu-buru meninggalkan pelaku tetap berjalan.' }
       ],
       disclaimer: 'Berkas Merah Muda: Kota Tanpa Jendela adalah cerita fiktif untuk edukasi hukum. Tidak merujuk orang, perusahaan, atau instansi nyata, dan bukan nasihat hukum.'
+    },
+    {
+      id: 'keputusan', title: 'Berkas Emas: Ruang Keputusan', color: 'Emas', bidang: 'Kepemimpinan · Manajemen Strategis',
+      kicker: 'Berkas Lanjutan XXVI · Eselon I & POAC',
+      intro: 'Kamu kini memimpin Kejaksaan. Di meja ada Proyek Strategis Nusantara: pelabuhan senilai Rp4,2 triliun, mark-up dredging, konsultan fiktif, dan tekanan politik yang datang lewat banyak pintu. Tidak ada keputusan yang bersih dari risiko. Dua puluh adegan mengikuti POAC — Planning, Organizing, Actuating, Controlling — untuk menguji apakah pemimpin bisa tegas tanpa kehilangan integritas.',
+      locked: 'Berkas Ruang Keputusan terbuka setelah Berkas Kota Tanpa Jendela selesai.',
+      axes: ['strategi', 'integritas'],
+      axisLabels: ['Strategi', 'Integritas'],
+      scenes: [
+        {
+          id: 'mandat', label: 'Adegan 01', title: 'Mandat', place: 'Ruang Jaksa Agung · Planning', time: 'Hari 2101 · 07.30',
+          text: 'Laporan audit menyebut kerugian negara Rp4,2 triliun pada Proyek Strategis Nusantara. Tiga menteri menelepon. Dua pengusaha menawarkan “jalan damai”. Media sudah menunggu di lobi. Kamu harus menentukan apakah ini perkara pidana, administrasi, atau krisis kepercayaan publik.',
+          question: 'Apa yang kamu tetapkan lebih dulu?',
+          options: [
+            { id: 'mandat', label: 'Tetapkan mandat, tujuan, dan batas kewenangan sebelum memutuskan apa pun.', result: 'Arah jelas. Tim tahu apa yang harus dibuktikan dan apa yang bukan urusan mereka.', strategi: 2, integritas: 1 },
+            { id: 'tutup', label: 'Tutup rapat kasus ini dan bentuk tim kecil tanpa mandat tertulis.', result: 'Gerak cepat. Namun tanpa mandat, keputusan mudah dipersoalkan dan bocor.', strategi: 2, integritas: 0 },
+            { id: 'janji', label: 'Janjikan penuntutan besar di depan media sebelum membaca berkas.', result: 'Publik bersemangat. Namun janji mendahului bukti dan mengunci diskresi.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'peta', label: 'Adegan 02', title: 'Peta Risiko', place: 'Ruang Krisis · Planning', time: 'Hari 2101 · 10.10',
+          text: 'Ada risiko hukum, risiko politik, risiko kebocoran, risiko keselamatan saksi, dan risiko ekonomi jika proyek berhenti. Kamu tidak bisa menghapus semua risiko. Kamu hanya bisa memilih risiko mana yang layak diambil.',
+          question: 'Bagaimana kamu memetakan risiko?',
+          options: [
+            { id: 'matriks', label: 'Susun matriks dampak, kemungkinan, pemilik risiko, dan mitigasi.', result: 'Risiko terlihat. Tim bisa memprioritaskan yang paling berbahaya tanpa panik.', strategi: 2, integritas: 1 },
+            { id: 'daftar', label: 'Buat daftar risiko panjang tanpa menilai dampaknya.', result: 'Daftar lengkap. Namun tanpa prioritas, semua terlihat sama penting.', strategi: 2, integritas: 0 },
+            { id: 'abaikan', label: 'Abaikan risiko politik dan fokus pada bukti pidana saja.', result: 'Fokus bersih. Namun tekanan politik bisa meruntuhkan perkara dari luar.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'prioritas', label: 'Adegan 03', title: 'Prioritas', place: 'Ruang Rapat Pimpinan · Planning', time: 'Hari 2102 · 09.00',
+          text: 'Sumber daya terbatas. Kamu bisa mengejar kerugian negara, aktor politik, aset di luar negeri, atau reformasi pengadaan. Tidak semua bisa dikejar sekaligus tanpa membuat tim pecah.',
+          question: 'Apa prioritas pertama?',
+          options: [
+            { id: 'seimbang', label: 'Prioritaskan kerugian negara dan aset, sambil menyiapkan aktor utama.', result: 'Ada hasil cepat dan arah jangka panjang. Tim punya fokus yang bisa diukur.', strategi: 2, integritas: 1 },
+            { id: 'besar', label: 'Kejar aktor politik paling besar lebih dulu, apa pun biayanya.', result: 'Publik melihat keberanian. Namun bukti dan waktu bisa habis sebelum aktor utama tersentuh.', strategi: 2, integritas: 0 },
+            { id: 'rakyat', label: 'Fokus pada simpati publik dan kecepatan, bukan pada pembuktian.', result: 'Dukungan publik naik. Namun perkara bisa rapuh di pengadilan.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'teori', label: 'Adegan 04', title: 'Teori Kasus', place: 'Ruang Analisis · Planning', time: 'Hari 2102 · 14.20',
+          text: 'Audit menemukan mark-up, pekerjaan fiktif, dan aliran uang ke perusahaan konsultan. Namun rantai keputusan korporasi belum jelas. Apakah ini korupsi pengadaan, penipuan, atau pelanggaran administrasi?',
+          question: 'Bagaimana kamu menyusun teori kasus?',
+          options: [
+            { id: 'teori', label: 'Susun teori kasus, unsur pidana, bukti kunci, dan celah yang harus ditutup.', result: 'Teori kasus teruji. Tim tahu bukti mana yang menentukan dan mana yang hanya pelengkap.', strategi: 2, integritas: 1 },
+            { id: 'audit', label: 'Gunakan laporan audit sebagai dakwaan tanpa menguji unsur pidana.', result: 'Berkas cepat. Namun audit bukan otomatis bukti pidana.', strategi: 2, integritas: 0 },
+            { id: 'narasi', label: 'Bangun narasi publik lebih dulu, lalu cari bukti yang cocok.', result: 'Cerita kuat. Namun bukti yang dipaksakan akan patah di persidangan.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'rencana', label: 'Adegan 05', title: 'Rencana', place: 'Ruang Operasi · Planning', time: 'Hari 2103 · 08.40',
+          text: 'Rencana harus mencakup anggaran, tenggat, indikator keberhasilan, dan rencana darurat. Kamu juga harus menentukan kapan perkara ini naik ke penyidikan, kapan ke penuntutan, dan kapan publik diberi informasi.',
+          question: 'Bagaimana kamu menyusun rencana?',
+          options: [
+            { id: 'rencana', label: 'Tetapkan milestone, anggaran, KPI, dan titik keputusan yang jelas.', result: 'Rencana bisa dieksekusi dan dievaluasi. Tim tahu kapan harus melapor.', strategi: 2, integritas: 1 },
+            { id: 'lentur', label: 'Buat rencana longgar agar bisa berubah mengikuti tekanan.', result: 'Fleksibel. Namun tanpa milestone, akuntabilitas dan pengendalian hilang.', strategi: 2, integritas: 0 },
+            { id: 'cepat', label: 'Mulai bergerak tanpa rencana agar tidak kehilangan momen.', result: 'Gerak cepat. Namun koordinasi dan bukti mudah kacau.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'struktur', label: 'Adegan 06', title: 'Struktur', place: 'Ruang Organisasi · Organizing', time: 'Hari 2104 · 08.00',
+          text: 'Kamu membentuk satuan tugas lintas bidang. Ada yang ingin semua keputusan lewat kamu; ada yang ingin otonomi penuh. Rentang kendali terlalu lebar bisa membuat kontrol hilang, terlalu sempit bisa membuat tim menunggu.',
+          question: 'Bagaimana kamu menyusun struktur?',
+          options: [
+            { id: 'struktur', label: 'Tetapkan peran, wewenang, jalur laporan, dan pemisahan fungsi.', result: 'Tim tahu batas. Keputusan bisa cepat tanpa kehilangan kontrol.', strategi: 2, integritas: 1 },
+            { id: 'sentral', label: 'Pusatkan semua keputusan di meja kamu agar tidak ada penyimpangan.', result: 'Kontrol ketat. Namun kamu menjadi hambatan dan tim kehilangan inisiatif.', strategi: 2, integritas: 0 },
+            { id: 'lepas', label: 'Serahkan semuanya ke tim tanpa struktur dan pengawasan.', result: 'Tim bergerak. Namun tanpa pemisahan fungsi, konflik dan kebocoran muncul.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'delegasi', label: 'Adegan 07', title: 'Delegasi', place: 'Ruang Kerja · Organizing', time: 'Hari 2104 · 13.30',
+          text: 'Seorang deputi meminta kewenangan penuh untuk bernegosiasi dengan pengacara korporasi. Kamu tahu ia kompeten, tetapi juga dekat dengan salah satu pihak. Delegasi harus jelas, terukur, dan dapat ditarik kembali.',
+          question: 'Bagaimana kamu mendelegasikan?',
+          options: [
+            { id: 'delegasi', label: 'Beri mandat tertulis, batas negosiasi, dan kewajiban laporan harian.', result: 'Deputi bergerak dengan jelas. Akuntabilitas tetap terjaga.', strategi: 2, integritas: 1 },
+            { id: 'mikro', label: 'Awasi setiap langkahnya dan batalkan keputusan yang tidak kamu setujui.', result: 'Kontrol penuh. Namun deputi kehilangan kepercayaan dan waktu terbuang.', strategi: 2, integritas: 0 },
+            { id: 'lepas', label: 'Beri kewenangan tanpa batas agar ia leluasa.', result: 'Deputi cepat. Namun risiko konflik kepentingan dan penyalahgunaan meningkat.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'koordinasi', label: 'Adegan 08', title: 'Koordinasi', place: 'Ruang Koordinasi · Organizing', time: 'Hari 2105 · 10.20',
+          text: 'Audit punya data, kepolisian punya penyidik, pemerintah daerah punya dokumen proyek, dan mitra internasional punya rekening. Semua punya kepentingan dan versi sendiri. Kamu harus menyatukan mereka tanpa kehilangan kendali.',
+          question: 'Bagaimana kamu mengoordinasikan?',
+          options: [
+            { id: 'protokol', label: 'Buat protokol bersama, pembagian tugas, dan satu pintu komunikasi.', result: 'Koordinasi jelas. Data dan kewenangan tidak tumpang tindih.', strategi: 2, integritas: 1 },
+            { id: 'dominan', label: 'Ambil alih semua urusan agar cepat dan seragam.', result: 'Gerak cepat. Namun institusi lain merasa dilewati dan kerja sama melemah.', strategi: 2, integritas: 0 },
+            { id: 'pasif', label: 'Biarkan setiap institusi bekerja sendiri agar tidak ada konflik.', result: 'Tidak ada gesekan. Namun data terpecah dan celah hukum terbuka.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'kebocoran', label: 'Adegan 09', title: 'Kebocoran', place: 'Ruang Aman · Organizing', time: 'Hari 2106 · 16.40',
+          text: 'Draf strategi muncul di media. Hanya lima orang yang tahu isinya. Salah satunya mungkin membocorkan, atau ada sistem yang tidak aman. Kamu harus melindungi perkara tanpa menuduh tanpa bukti.',
+          question: 'Bagaimana kamu menangani kebocoran?',
+          options: [
+            { id: 'audit', label: 'Batasi akses, audit jejak dokumen, dan lakukan pemeriksaan internal.', result: 'Sumber kebocoran terlihat. Tim tetap bekerja tanpa saling curiga.', strategi: 2, integritas: 1 },
+            { id: 'bersih', label: 'Ganti seluruh tim agar kebocoran berhenti.', result: 'Kebocoran mungkin berhenti. Namun perkara kehilangan pengetahuan dan waktu.', strategi: 2, integritas: 0 },
+            { id: 'tuding', label: 'Tuding anggota yang paling kritis sebagai pembocor.', result: 'Publik puas. Namun tanpa bukti, tim hancur dan kebocoran tetap berjalan.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'whistle', label: 'Adegan 10', title: 'Whistleblower', place: 'Ruang Perlindungan · Organizing', time: 'Hari 2107 · 09.50',
+          text: 'Arif, mantan pejabat keuangan proyek, membawa salinan transfer dan jadwal pertemuan. Ia takut kehilangan pekerjaan dan nyawa keluarganya. Tanpa dia, rantai mark-up sulit dibuktikan.',
+          question: 'Bagaimana kamu mengelola whistleblower?',
+          options: [
+            { id: 'lindungi', label: 'Berikan perlindungan, jaga identitas, dan uji informasinya.', result: 'Arif merasa aman. Informasinya bisa diuji tanpa membahayakan dirinya.', strategi: 2, integritas: 1 },
+            { id: 'manfaat', label: 'Gunakan informasinya, tetapi tunda perlindungan sampai perkara naik.', result: 'Informasi didapat. Namun Arif dan keluarganya rentan diancam.', strategi: 2, integritas: 0 },
+            { id: 'buka', label: 'Umumkan peran Arif agar publik melindunginya.', result: 'Publik simpati. Namun identitasnya terbuka dan nyawanya terancam.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'tekanan', label: 'Adegan 11', title: 'Tekanan', place: 'Ruang Jaksa Agung · Actuating', time: 'Hari 2110 · 19.20',
+          text: 'Seorang menteri menelepon: proyek strategis tidak boleh terganggu. Seorang pengurus partai menawarkan “kesepahaman” agar anggaran kejaksaan aman. Tidak ada tawaran yang tertulis. Kamu harus memutuskan bagaimana menghadapi tekanan.',
+          question: 'Bagaimana kamu merespons tekanan?',
+          options: [
+            { id: 'batas', label: 'Catat kontak, tolak intervensi, dan buka jalur resmi untuk keberatan.', result: 'Batas jelas. Tekanan tidak mengubah arah perkara dan jejaknya tercatat.', strategi: 2, integritas: 1 },
+            { id: 'tawar', label: 'Bernegosiasi diam-diam agar anggaran dan proyek tetap aman.', result: 'Anggaran aman. Namun kompromi bawah meja melemahkan independensi.', strategi: 2, integritas: 0 },
+            { id: 'lawan', label: 'Tantang menteri di media agar publik melihat keberanian.', result: 'Publik mendukung. Namun konflik terbuka bisa mengorbankan perkara dan institusi.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'media', label: 'Adegan 12', title: 'Media', place: 'Ruang Pers · Actuating', time: 'Hari 2111 · 11.00',
+          text: 'Puluhan wartawan menunggu. Publik ingin nama, angka, dan janji. Tersangka belum diadili, saksi belum aman, dan berkas belum lengkap. Kamu harus berbicara tanpa merusak proses.',
+          question: 'Bagaimana kamu mengelola komunikasi publik?',
+          options: [
+            { id: 'fakta', label: 'Sampaikan fakta yang terverifikasi, batas penyelidikan, dan asas praduga tak bersalah.', result: 'Publik mendapat kejelasan. Proses hukum dan saksi tetap terlindungi.', strategi: 2, integritas: 1 },
+            { id: 'dramatis', label: 'Umumkan nama besar dan janji hukuman maksimal.', result: 'Media senang. Namun janji dan nama yang belum terbukti merusak perkara.', strategi: 2, integritas: 0 },
+            { id: 'diam', label: 'Tolak semua pertanyaan sampai perkara selesai.', result: 'Tidak ada salah bicara. Namun publik mengisi kekosongan dengan rumor.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'konflik', label: 'Adegan 13', title: 'Konflik', place: 'Ruang Rapat · Actuating', time: 'Hari 2113 · 15.30',
+          text: 'Dua deputi berdebat keras. Satu ingin menahan pengusaha sekarang; satu ingin menunggu agar rantai korporasi terbuka. Keduanya punya alasan. Tim menunggu keputusanmu.',
+          question: 'Bagaimana kamu memimpin keputusan?',
+          options: [
+            { id: 'dengar', label: 'Dengar kedua argumen, uji risiko, lalu putuskan dengan alasan tertulis.', result: 'Keputusan diterima karena prosesnya terbuka dan alasannya jelas.', strategi: 2, integritas: 1 },
+            { id: 'paksa', label: 'Potong perdebatan dan pilih opsi yang paling cepat.', result: 'Rapat selesai. Namun tim merasa tidak didengar dan resistensi muncul.', strategi: 2, integritas: 0 },
+            { id: 'biarkan', label: 'Biarkan keduanya berjalan sendiri agar tidak memihak.', result: 'Tidak ada konfrontasi. Namun perkara berjalan tanpa arah dan saling bertabrakan.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'diskresi', label: 'Adegan 14', title: 'Diskresi', place: 'Ruang Keputusan · Actuating', time: 'Hari 2115 · 09.10',
+          text: 'Ada pelanggaran administrasi kecil yang bisa diselesaikan tanpa pidana, dan ada korupsi besar yang harus dituntut. Pasal 35 ayat (1) huruf c memberi ruang mengesampingkan perkara demi kepentingan umum, tetapi bukan kebebasan tanpa batas.',
+          question: 'Bagaimana kamu menggunakan diskresi?',
+          options: [
+            { id: 'batas', label: 'Gunakan diskresi hanya untuk perkara kecil, dengan alasan tertulis dan pengawasan.', result: 'Sumber daya fokus ke korupsi besar. Keputusan bisa dipertanggungjawabkan.', strategi: 2, integritas: 1 },
+            { id: 'damai', label: 'Tawarkan penyelesaian damai kepada korporasi agar aset cepat kembali.', result: 'Aset cepat. Namun korupsi bukan objek denda damai sembarangan; risiko hukum besar.', strategi: 2, integritas: 0 },
+            { id: 'semua', label: 'Tolak semua diskresi dan tuntut setiap pelanggaran sekecil apa pun.', result: 'Terlihat tegas. Namun sumber daya habis dan perkara besar kehilangan fokus.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'krisis', label: 'Adegan 15', title: 'Krisis', place: 'Ruang Krisis · Actuating', time: 'Hari 2117 · 22.40',
+          text: 'Arif menarik keterangannya. Ia mengaku diancam. Media menyebut perkara runtuh. Dua saksi lain mulai ragu. Kamu harus memimpin dalam ketidakpastian, bukan menunggu kepastian yang tidak datang.',
+          question: 'Apa keputusan krisismu?',
+          options: [
+            { id: 'lindungi', label: 'Amankan Arif, uji ulang keterangan, dan cari corroborasi lain.', result: 'Keterangan diperbaiki dengan bukti pendukung. Krisis tidak menghapus perkara.', strategi: 2, integritas: 1 },
+            { id: 'tahan', label: 'Tahan Arif karena keterangannya berubah.', result: 'Ada tindakan tegas. Namun saksi lain makin takut dan perkara kehilangan kepercayaan.', strategi: 2, integritas: 0 },
+            { id: 'bocor', label: 'Sebarkan rekaman tekanan agar publik marah dan mendukungmu.', result: 'Dukungan publik naik. Namun prosedur dan keselamatan saksi dikorbankan.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'monitor', label: 'Adegan 16', title: 'Monitoring', place: 'Ruang Monitoring · Controlling', time: 'Hari 2125 · 08.20',
+          text: 'Perkara berjalan, tetapi indikatornya belum jelas. Apakah keberhasilan diukur dari tersangka, aset yang kembali, atau kepercayaan publik? Kamu harus memilih ukuran yang tidak mendorong tim mengejar angka semata.',
+          question: 'Bagaimana kamu mengendalikan kinerja?',
+          options: [
+            { id: 'dashboard', label: 'Pasang dashboard kasus, aset, tenggat, dan risiko; tinjau mingguan.', result: 'Masalah terlihat lebih awal. Keputusan korektif bisa diambil sebelum krisis.', strategi: 2, integritas: 1 },
+            { id: 'tangkap', label: 'Ukur keberhasilan hanya dari jumlah tersangka yang ditahan.', result: 'Angka cepat naik. Namun kualitas bukti dan pemulihan aset terabaikan.', strategi: 2, integritas: 0 },
+            { id: 'bebas', label: 'Biarkan tim bekerja tanpa indikator agar tidak tertekan.', result: 'Tim merasa bebas. Namun kamu tidak tahu apakah perkara maju atau mandek.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'audit', label: 'Adegan 17', title: 'Audit Internal', place: 'Ruang Audit Internal · Controlling', time: 'Hari 2127 · 14.10',
+          text: 'Audit internal menemukan kebocoran dokumen dan penggunaan anggaran yang tidak efisien. Salah satu anggota tim adalah anak buah lama deputi. Kamu harus menindak tanpa membuat audit menjadi alat balas dendam.',
+          question: 'Bagaimana kamu menindak hasil audit?',
+          options: [
+            { id: 'audit', label: 'Tindak lanjuti temuan secara independen, transparan, dan sesuai prosedur.', result: 'Akuntabilitas berjalan. Tim melihat aturan berlaku untuk semua.', strategi: 2, integritas: 1 },
+            { id: 'tutup', label: 'Tutup temuan agar perkara tidak terganggu.', result: 'Perkara aman sementara. Namun kebocoran dan budaya impunitas berlanjut.', strategi: 2, integritas: 0 },
+            { id: 'buka', label: 'Umumkan nama pelanggar ke publik sebelum proses internal selesai.', result: 'Publik puas. Namun prosedur dan hak individu dilanggar.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'evaluasi', label: 'Adegan 18', title: 'Evaluasi', place: 'Ruang Evaluasi · Controlling', time: 'Hari 2140 · 10.00',
+          text: 'Perkara memasuki tahap akhir. Ada kemenangan, tetapi juga biaya: tim kelelahan, satu saksi trauma, dan proyek sempat berhenti. Evaluasi harus melihat hasil, proses, dan dampak yang tidak direncanakan.',
+          question: 'Bagaimana kamu mengevaluasi?',
+          options: [
+            { id: 'evaluasi', label: 'Ukur hasil, proses, dampak, dan kesejahteraan tim; catat pelajaran.', result: 'Keberhasilan dan biaya terlihat. Keputusan berikutnya lebih baik.', strategi: 2, integritas: 1 },
+            { id: 'menang', label: 'Fokus pada putusan menang dan abaikan biaya proses.', result: 'Laporan bagus. Namun kelelahan dan dampak buruk menumpuk.', strategi: 2, integritas: 0 },
+            { id: 'salahkan', label: 'Cari satu orang untuk disalahkan atas semua kekurangan.', result: 'Ada kambing hitam. Namun pembelajaran institusi hilang.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'reformasi', label: 'Adegan 19', title: 'Reformasi', place: 'Ruang Reformasi · Controlling', time: 'Hari 2150 · 09.30',
+          text: 'Kasus ini membuka celah lama: pengadaan tanpa uji publik, whistleblower tanpa perlindungan, dan karier yang tidak berbasis kinerja. Kamu bisa membuat perubahan nyata atau sekadar konferensi pers.',
+          question: 'Apa yang kamu reformasi?',
+          options: [
+            { id: 'reformasi', label: 'Perbaiki SOP, perlindungan whistleblower, audit, dan pipeline kepemimpinan.', result: 'Perubahan menyentuh sistem, bukan hanya satu perkara.', strategi: 2, integritas: 1 },
+            { id: 'citra', label: 'Fokus pada kampanye citra dan slogan baru.', result: 'Publik melihat gerakan. Namun praktik lama tetap berjalan.', strategi: 2, integritas: 0 },
+            { id: 'seremonial', label: 'Buat acara besar tanpa mengubah prosedur.', result: 'Sorotan media tinggi. Namun celah yang sama akan terulang.', strategi: 0, integritas: 2 }
+          ]
+        },
+        {
+          id: 'berkas', label: 'Adegan 20', title: 'Berkas Emas', place: 'Ruang Jaksa Agung · Controlling', time: 'Hari 2200 · 17.00',
+          text: 'Di meja ada tiga berkas akhir. Satu memulihkan negara dan kepercayaan; satu menang secara teknis tetapi meninggalkan luka; satu menjaga integritas tanpa strategi yang cukup. Di luar, publik menunggu apakah kepemimpinan berarti sesuatu.',
+          question: 'Berkas mana yang kamu tanda tangani?',
+          options: [
+            { id: 'negarawan', label: 'Pulihkan aset, tegakkan hukum, lindungi tim, dan reformasi sistem.', result: 'Keputusan tidak sempurna, tetapi negara, korban, dan institusi bergerak bersama.', strategi: 2, integritas: 1 },
+            { id: 'teknokrat', label: 'Menangkan perkara sekuat mungkin, meski biaya manusia dan kepercayaan tinggi.', result: 'Hasil terlihat. Namun kepemimpinan kehilangan dimensi manusia.', strategi: 2, integritas: 0 },
+            { id: 'populis', label: 'Utamakan dukungan publik, meski bukti dan sistem belum siap.', result: 'Publik bersorak. Namun keputusan rapuh dan institusi menanggung akibatnya.', strategi: 0, integritas: 2 }
+          ]
+        }
+      ],
+      endings: [
+        { id: 'negarawan', title: 'Keputusan Negarawan', text: 'Aset kembali, pelaku dihukum, saksi dilindungi, dan sistem diperbaiki. Tidak semua tekanan hilang, tetapi keputusanmu bisa dipertanggungjawabkan kepada hukum dan publik. Kepemimpinan bukan soal selalu benar, tetapi berani memikul akibat.' },
+        { id: 'teknokrat', title: 'Kemenangan Teknokratik', text: 'Perkara selesai dengan angka dan putusan yang mengesankan. Namun tim kelelahan, saksi merasa dipakai, dan kepercayaan publik tidak pulih. Kamu menang di atas kertas, tetapi kehilangan makna kepemimpinan.' },
+        { id: 'populis', title: 'Keputusan Populis', text: 'Publik mendukung karena kamu berdiri di depan. Namun bukti, sistem, dan institusi tidak cukup kuat menopang keputusan itu. Ombak dukungan surut, dan celah lama kembali terbuka.' }
+      ],
+      disclaimer: 'Berkas Emas: Ruang Keputusan adalah cerita fiktif untuk edukasi hukum dan manajemen. Tidak merujuk orang, perusahaan, atau instansi nyata, dan bukan nasihat hukum.'
     }
   ];
 
