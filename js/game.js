@@ -201,7 +201,7 @@
       black: { choices: {} },
       red: { choices: {} },
       yellow: { choices: {}, route: '' },
-      colorArcs: { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} }, redtua: { choices: {} }, putih: { choices: {} }, buronan: { choices: {} }, tikus: { choices: {} }, audit: { choices: {} }, jaringan: { choices: {} }, banding: { choices: {} }, hukum: { choices: {} }, dpa: { choices: {} }, saksi: { choices: {} }, tertunda: { choices: {} }, lingkungan: { choices: {} }, protokol: { choices: {} }, rantai: { choices: {} }, gelap: { choices: {} } }
+      colorArcs: { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} }, redtua: { choices: {} }, putih: { choices: {} }, buronan: { choices: {} }, tikus: { choices: {} }, audit: { choices: {} }, jaringan: { choices: {} }, banding: { choices: {} }, hukum: { choices: {} }, dpa: { choices: {} }, saksi: { choices: {} }, tertunda: { choices: {} }, lingkungan: { choices: {} }, protokol: { choices: {} }, rantai: { choices: {} }, gelap: { choices: {} }, laut: { choices: {} } }
     };
     try {
       var raw = localStorage.getItem(STORE_KEY);
@@ -455,6 +455,10 @@
       case 'gelap_bersih': return !!arcEnding('gelap') && arcEnding('gelap').id === 'bersih';
       case 'gelap_kertas': return !!arcEnding('gelap') && arcEnding('gelap').id === 'kertas';
       case 'gelap_kompromi': return !!arcEnding('gelap') && arcEnding('gelap').id === 'kompromi';
+      case 'laut_done': return arcDone('laut') === 17;
+      case 'laut_kembali': return !!arcEnding('laut') && arcEnding('laut').id === 'kembali';
+      case 'laut_pelabuhan': return !!arcEnding('laut') && arcEnding('laut').id === 'pelabuhan';
+      case 'laut_hilang': return !!arcEnding('laut') && arcEnding('laut').id === 'hilang';
       case 'glossary_reader': return !!state.stats.glossaryOpened;
       default: return false;
     }
@@ -4298,7 +4302,7 @@
       state.black = { choices: {} };
       state.red = { choices: {} };
       state.yellow = { choices: {}, route: '' };
-      state.colorArcs = { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} }, redtua: { choices: {} }, putih: { choices: {} }, buronan: { choices: {} }, tikus: { choices: {} }, audit: { choices: {} }, jaringan: { choices: {} }, banding: { choices: {} }, hukum: { choices: {} }, dpa: { choices: {} }, saksi: { choices: {} }, tertunda: { choices: {} }, lingkungan: { choices: {} }, protokol: { choices: {} }, rantai: { choices: {} }, gelap: { choices: {} } };
+      state.colorArcs = { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} }, redtua: { choices: {} }, putih: { choices: {} }, buronan: { choices: {} }, tikus: { choices: {} }, audit: { choices: {} }, jaringan: { choices: {} }, banding: { choices: {} }, hukum: { choices: {} }, dpa: { choices: {} }, saksi: { choices: {} }, tertunda: { choices: {} }, lingkungan: { choices: {} }, protokol: { choices: {} }, rantai: { choices: {} }, gelap: { choices: {} }, laut: { choices: {} } };
       state.special = [null, null, null];
       state.special2 = [null, null, null];
       state.special2Unlocked = false;
@@ -4351,7 +4355,7 @@
       state.black = { choices: {} };
       state.red = { choices: {} };
       state.yellow = { choices: {}, route: '' };
-      state.colorArcs = { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} }, redtua: { choices: {} }, putih: { choices: {} }, buronan: { choices: {} }, tikus: { choices: {} }, audit: { choices: {} }, jaringan: { choices: {} }, banding: { choices: {} }, hukum: { choices: {} }, dpa: { choices: {} }, saksi: { choices: {} }, tertunda: { choices: {} }, lingkungan: { choices: {} }, protokol: { choices: {} }, rantai: { choices: {} }, gelap: { choices: {} } };
+      state.colorArcs = { blue: { choices: {} }, green: { choices: {} }, asset: { choices: {} }, redtua: { choices: {} }, putih: { choices: {} }, buronan: { choices: {} }, tikus: { choices: {} }, audit: { choices: {} }, jaringan: { choices: {} }, banding: { choices: {} }, hukum: { choices: {} }, dpa: { choices: {} }, saksi: { choices: {} }, tertunda: { choices: {} }, lingkungan: { choices: {} }, protokol: { choices: {} }, rantai: { choices: {} }, gelap: { choices: {} }, laut: { choices: {} } };
       save();
       closeModal();
       renderMap();

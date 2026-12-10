@@ -1769,6 +1769,192 @@
         { id: 'kompromi', title: 'Kompromi yang Rapi', text: 'Institusi tampak selamat, tetapi aktor besar dan jaringan tetap aman. Publik melihat penyelesaian, bukan keadilan. Ruang gelap tidak hilang; ia hanya berpindah ke belakang layar.' }
       ],
       disclaimer: 'Berkas Merah Muda: Ruang Gelap adalah cerita fiktif untuk edukasi hukum. Tidak merujuk orang atau instansi nyata, dan bukan nasihat hukum.'
+    },
+    {
+      id: 'laut', title: 'Berkas Biru: Laut yang Dibeli', color: 'Biru', bidang: 'Pidana Khusus · Perikanan',
+      kicker: 'Berkas Lanjutan XXIII · IUU Fishing',
+      intro: 'Di perairan Natuna, sebuah kapal berbendera asing mematikan AIS dan memindahkan hasil tangkapan ke kapal pengangkut. Di palka ada ikan bernilai miliaran, di dokumen ada SIPI yang tampak sah, dan di bawah dek ada awak yang takut pulang. Tujuh belas adegan menguji apakah laut bisa dibela dengan bukti yang bergerak, menghilang, dan saling bertentangan.',
+      locked: 'Berkas Laut yang Dibeli terbuka setelah Berkas Ruang Gelap selesai.',
+      axes: ['ketelitian', 'keberanian'],
+      axisLabels: ['Ketelitian', 'Keberanian'],
+      scenes: [
+        {
+          id: 'tangkap', label: 'Adegan 01', title: 'Kapal di Cakrawala', place: 'Kapal Pengawas Perikanan · Pagi', time: 'Hari 1501 · 05.40',
+          text: 'KM Samudra Jaya 88 terdeteksi di ZEEI dengan AIS mati. Kapal pengawas mendekat. Ada asap dari palka, jaring basah, dan dokumen yang tampak baru dicetak. Kapten mengaku sedang “menunggu cuaca”.',
+          question: 'Apa tindakan pertama saat kapal dihentikan?',
+          options: [
+            { id: 'amankan', label: 'Amankan kapal, catat posisi, foto kondisi, dan pisahkan awak dari dokumen.', result: 'Kapal dan dokumen terjaga. Posisi serta kondisi awal tercatat sebelum ada yang berubah.', ketelitian: 2, keberanian: 1 },
+            { id: 'kejar', label: 'Kejar kapal pengangkut yang terlihat di horizon sebelum memeriksa kapal ini.', result: 'Kapal pengangkut dikejar. Namun bukti di kapal penangkap bisa hilang atau dirusak.', ketelitian: 2, keberanian: 0 },
+            { id: 'lepas', label: 'Lepaskan kapal karena dokumennya tampak lengkap.', result: 'Konflik dihindari. Namun kapal dan bukti hilang ke laut lepas.', ketelitian: 0, keberanian: 2 }
+          ]
+        },
+        {
+          id: 'izin', label: 'Adegan 02', title: 'SIPI Palsu', place: 'Kantor PSDKP · Siang', time: 'Hari 1502 · 11.20',
+          text: 'SIPI kapal terlihat resmi, tetapi nomor izin tidak cocok dengan registrasi kapal. Ada perbedaan tonase, nama pemilik, dan daerah penangkapan. Pasal 94A UU Perikanan mengatur pemalsuan dan penggunaan SIPI palsu.',
+          question: 'Bagaimana kamu menguji izin itu?',
+          options: [
+            { id: 'dokumen', label: 'Bandingkan dengan arsip resmi, uji tanda tangan, dan minta keterangan penerbit.', result: 'SIPI terbukti tidak cocok. Perbedaan tonase dan pemilik menjadi pintu masuk berikutnya.', ketelitian: 2, keberanian: 1 },
+            { id: 'fotokopi', label: 'Gunakan fotokopi SIPI yang dibawa kapten sebagai bukti.', result: 'Dokumen cepat dilihat. Namun fotokopi tanpa arsip resmi mudah dibantah.', ketelitian: 2, keberanian: 0 },
+            { id: 'tahan', label: 'Tahan kapal tanpa memeriksa keaslian dokumen.', result: 'Kapal berhenti. Namun penahanan tanpa dasar dokumen yang jelas bisa dipersoalkan.', ketelitian: 0, keberanian: 2 }
+          ]
+        },
+        {
+          id: 'awak', label: 'Adegan 03', title: 'Awak di Bawah Dek', place: 'Dek Bawah Kapal · Sore', time: 'Hari 1502 · 16.10',
+          text: 'Di bawah dek, sepuluh awak asing bekerja tanpa dokumen lengkap. Mereka takut dipulangkan tanpa upah. Pasal 83A UU Perikanan mengatur pemulangan awak yang bukan tersangka; Pasal 53 KUHAP memberi perlindungan saksi.',
+          question: 'Bagaimana kamu menangani awak?',
+          options: [
+            { id: 'lindungi', label: 'Pisahkan saksi, koordinasikan perlindungan, dan hormati hak awak.', result: 'Awak berani bicara. Mereka menjelaskan transshipment dan siapa yang memberi perintah.', ketelitian: 2, keberanian: 1 },
+            { id: 'tahan', label: 'Tahan semua awak sebagai tersangka agar cepat selesai.', result: 'Penyelidikan tampak tegas. Namun korban dan saksi kunci berubah menjadi tersangka.', ketelitian: 2, keberanian: 0 },
+            { id: 'pulang', label: 'Pulangkan semua awak tanpa mengambil keterangan.', result: 'Mereka aman. Namun bukti tentang transshipment dan upah hilang bersama mereka.', ketelitian: 0, keberanian: 2 }
+          ]
+        },
+        {
+          id: 'jaring', label: 'Adegan 04', title: 'Jaring Terlarang', place: 'Palka Kapal · Malam', time: 'Hari 1503 · 19.30',
+          text: 'Jaring yang ditemukan memiliki ukuran mata yang sangat kecil. Ada juga alat bantu yang merusak dasar laut. Pasal 85 UU Perikanan melarang alat tangkap yang mengganggu keberlanjutan sumber daya ikan.',
+          question: 'Bagaimana kamu mengamankan alat tangkap?',
+          options: [
+            { id: 'ukur', label: 'Ukur mata jaring, foto dengan skala, dan minta ahli perikanan menilai.', result: 'Ukuran dan jenis alat terverifikasi. Kaitan dengan kerusakan ekosistem menjadi jelas.', ketelitian: 2, keberanian: 1 },
+            { id: 'foto', label: 'Foto jaring dan simpan sebagai barang bukti.', result: 'Gambar didapat. Namun tanpa pengukuran dan ahli, fungsinya sulit dibuktikan.', ketelitian: 2, keberanian: 0 },
+            { id: 'buang', label: 'Buang jaring agar kapal bisa bergerak lebih cepat.', result: 'Kapal bergerak. Namun alat bukti utama hilang ke laut.', ketelitian: 0, keberanian: 2 }
+          ]
+        },
+        {
+          id: 'muatan', label: 'Adegan 05', title: 'Muatan di Palka', place: 'Palka Pendingin · Pagi', time: 'Hari 1504 · 08.20',
+          text: 'Palka berisi ikan tuna dan beberapa spesies lain. Berat muatan jauh melebihi catatan tangkapan. Ada ikan yang belum tercatat di logbook, dan sebagian sudah dipindahkan ke kotak tanpa label.',
+          question: 'Bagaimana kamu mengamankan muatan?',
+          options: [
+            { id: 'timbang', label: 'Timbang, identifikasi spesies, foto, dan cocokkan dengan logbook.', result: 'Selisih muatan terlihat. Spesies yang tidak tercatat memperkuat dugaan penangkapan ilegal.', ketelitian: 2, keberanian: 1 },
+            { id: 'sita', label: 'Sita semua ikan tanpa menimbang atau mengidentifikasi.', result: 'Muatan aman. Namun tanpa data, kaitan dengan transshipment sulit dibuktikan.', ketelitian: 2, keberanian: 0 },
+            { id: 'jual', label: 'Jual ikan cepat agar tidak busuk.', result: 'Kerugian berkurang. Namun barang bukti berubah dan nilai kerugian negara sulit dihitung.', ketelitian: 0, keberanian: 2 }
+          ]
+        },
+        {
+          id: 'transship', label: 'Adegan 06', title: 'Titik Tengah Laut', place: 'ZEEI · Siang', time: 'Hari 1505 · 12.00',
+          text: 'Citra radar menunjukkan KM Samudra Jaya 88 berhenti di samping MV Blue Star, kapal pengangkut tanpa SIKPI. Ada tali dan keran yang terhubung. Namun kapal pengangkut sudah meninggalkan lokasi.',
+          question: 'Bagaimana kamu membuktikan transshipment?',
+          options: [
+            { id: 'koordinasi', label: 'Kirim data posisi, minta kapal pengangkut dicegat, dan dokumentasikan pertemuan.', result: 'MV Blue Star dicegat. Muatan dan dokumennya bisa dibandingkan dengan kapal penangkap.', ketelitian: 2, keberanian: 1 },
+            { id: 'catat', label: 'Catat pertemuan dari jauh dan biarkan kapal pengangkut pergi.', result: 'Pertemuan tercatat. Namun muatan dan dokumen kapal pengangkut hilang.', ketelitian: 2, keberanian: 0 },
+            { id: 'tembak', label: 'Kejar dan hentikan kapal pengangkut dengan cara paksa.', result: 'Kapal berhenti. Namun tindakan tanpa prosedur bisa merusak perkara dan keselamatan awak.', ketelitian: 0, keberanian: 2 }
+          ]
+        },
+        {
+          id: 'vms', label: 'Adegan 07', title: 'Jejak VMS', place: 'Pusat Data Pengawasan · Malam', time: 'Hari 1507 · 20.10',
+          text: 'Data VMS menunjukkan kapal berhenti mengirim posisi selama enam jam. Saat sinyal kembali, kapal berada 80 mil laut dari posisi terakhir. Ada juga perubahan kecepatan yang tidak wajar. Data ini harus diautentikasi sebelum dipakai.',
+          question: 'Bagaimana kamu menguji data VMS?',
+          options: [
+            { id: 'hash', label: 'Amankan data mentah, catat hash, dan minta ahli menjelaskan kesenjangan.', result: 'Kesenjangan VMS terverifikasi. Waktu dan posisi cocok dengan pertemuan kapal pengangkut.', ketelitian: 2, keberanian: 1 },
+            { id: 'tangkap', label: 'Gunakan tangkapan layar VMS dari ruang kontrol.', result: 'Data terlihat. Namun tanpa data mentah, kesenjangan mudah dibantah.', ketelitian: 2, keberanian: 0 },
+            { id: 'anggap', label: 'Anggap sinyal hilang karena cuaca dan abaikan data.', result: 'Penyelidikan sederhana. Namun peluang membuktikan AIS dimatikan hilang.', ketelitian: 0, keberanian: 2 }
+          ]
+        },
+        {
+          id: 'satelit', label: 'Adegan 08', title: 'Mata di Langit', place: 'Ruang Analisis Citra · Siang', time: 'Hari 1509 · 13.30',
+          text: 'Citra satelit menunjukkan dua kapal berdampingan di titik yang sama dengan kesenjangan VMS. Satu kapal panjang dan satu lebih kecil. Bayangan menunjukkan tali dan aktivitas pemindahan muatan.',
+          question: 'Bagaimana kamu memakai citra satelit?',
+          options: [
+            { id: 'ahli', label: 'Minta ahli membaca citra, mencocokkan waktu, dan menjelaskan keterbatasan.', result: 'Citra terhubung ke waktu dan posisi. Pembacaan ahli memperkuat dugaan transshipment.', ketelitian: 2, keberanian: 1 },
+            { id: 'cetak', label: 'Cetak citra dan tunjukkan ke media sebagai bukti.', result: 'Publik melihat gambar. Namun tanpa analisis, citra bisa disalahartikan.', ketelitian: 2, keberanian: 0 },
+            { id: 'abaikan', label: 'Abaikan citra karena awannya tebal.', result: 'Tidak ada spekulasi. Namun bukti independen yang kuat ikut dibuang.', ketelitian: 0, keberanian: 2 }
+          ]
+        },
+        {
+          id: 'log', label: 'Adegan 09', title: 'Logbook', place: 'Ruang Dokumen · Sore', time: 'Hari 1511 · 16.00',
+          text: 'Logbook kapal mencatat tangkapan jauh lebih kecil dari muatan. Ada halaman yang ditulis ulang dengan tinta berbeda. File digital logbook juga menunjukkan waktu edit setelah kapal ditangkap.',
+          question: 'Bagaimana kamu menguji logbook?',
+          options: [
+            { id: 'metadata', label: 'Uji tinta, metadata file, dan bandingkan dengan catatan pelabuhan.', result: 'Logbook palsu terlihat. Waktu edit dan perbedaan tinta menjadi bukti kuat.', ketelitian: 2, keberanian: 1 },
+            { id: 'salin', label: 'Salin logbook dan gunakan sebagai catatan resmi.', result: 'Data cepat didapat. Namun tanpa uji asli, manipulasi tidak terbukti.', ketelitian: 2, keberanian: 0 },
+            { id: 'percaya', label: 'Percaya pada logbook karena ditandatangani kapten.', result: 'Dokumen tampak sah. Namun tanda tangan tidak menjamin isinya benar.', ketelitian: 0, keberanian: 2 }
+          ]
+        },
+        {
+          id: 'chat', label: 'Adegan 10', title: 'Chat Kapten', place: 'Laboratorium Forensik Digital · Malam', time: 'Hari 1513 · 21.20',
+          text: 'Dari ponsel kapten, tim menemukan chat dengan pemilik kapal. Isinya instruksi mematikan AIS, menjadwalkan transshipment, dan mengatur pembayaran. Sebagian pesan dihapus, sebagian memakai kode.',
+          question: 'Bagaimana kamu mengautentikasi chat?',
+          options: [
+            { id: 'autentikasi', label: 'Buat image, cocokkan akun, metadata, dan kesaksian pemilik ponsel.', result: 'Chat terhubung ke perangkat dan akun nyata. Instruksi transshipment bisa dibaca utuh.', ketelitian: 2, keberanian: 1 },
+            { id: 'tangkapan', label: 'Gunakan tangkapan layar dari ponsel kapten.', result: 'Pesan terlihat. Namun tanpa image, keaslian dan konteksnya mudah diserang.', ketelitian: 2, keberanian: 0 },
+            { id: 'bocor', label: 'Bocorkan chat ke media agar publik menekan pemilik kapal.', result: 'Publik menekan. Namun autentikasi dan perlindungan saksi rusak.', ketelitian: 0, keberanian: 2 }
+          ]
+        },
+        {
+          id: 'uang', label: 'Adegan 11', title: 'Uang di Pelabuhan', place: 'Pelabuhan Nusa Karya · Siang', time: 'Hari 1515 · 11.40',
+          text: 'Seorang pejabat pelabuhan menerima amplop dari agen kapal. Isinya uang tunai dan catatan jumlah tangkapan yang harus “dilaporkan lebih kecil”. Pasal 5, 6, dan 12B UU Tipikor memberi dasar untuk menyelidiki pemberian itu.',
+          question: 'Bagaimana kamu menangani suap pelabuhan?',
+          options: [
+            { id: 'sita', label: 'Sita setelah transaksi, catat serial uang, dan hubungkan ke dokumen tangkapan.', result: 'Uang dan dokumen terhubung. Pejabat pelabuhan menjadi pintu masuk ke jaringan.', ketelitian: 2, keberanian: 1 },
+            { id: 'foto', label: 'Foto amplop dan biarkan pejabat itu pergi.', result: 'Gambar didapat. Namun uang dan kaitan dengan dokumen bisa hilang.', ketelitian: 2, keberanian: 0 },
+            { id: 'tunggu', label: 'Tunggu semua pejabat berkumpul sebelum bergerak.', result: 'Harapan mendapat aktor besar. Namun transaksi dan bukti bisa hilang lebih dulu.', ketelitian: 0, keberanian: 2 }
+          ]
+        },
+        {
+          id: 'perusahaan', label: 'Adegan 12', title: 'Perusahaan di Balik Layar', place: 'Ruang Analisis Korporasi · Sore', time: 'Hari 1517 · 15.10',
+          text: 'Kapal dimiliki oleh perusahaan cangkang di Singapura, tetapi pemilik manfaatnya adalah pengusaha Indonesia. Keuntungan mengalir ke rekening pribadi dan properti. Pasal 101 UU Perikanan mengatur pertanggungjawaban korporasi.',
+          question: 'Bagaimana kamu membuktikan peran korporasi?',
+          options: [
+            { id: 'manfaat', label: 'Telusuri akta, rekening, kendali, dan keputusan pemilik manfaat.', result: 'Rantai komando terlihat. Perusahaan tidak bisa berlindung di balik kapten.', ketelitian: 2, keberanian: 1 },
+            { id: 'kapten', label: 'Cukup jerat kapten dan awak kapal.', result: 'Perkara cepat. Namun pemilik dan korporasi yang menikmati keuntungan tetap aman.', ketelitian: 2, keberanian: 0 },
+            { id: 'asing', label: 'Sita kapal dan serahkan seluruh perkara ke negara bendera.', result: 'Hubungan diplomatik aman. Namun keadilan bagi laut dan awak tidak tercapai.', ketelitian: 0, keberanian: 2 }
+          ]
+        },
+        {
+          id: 'ahli', label: 'Adegan 13', title: 'Tiga Ahli', place: 'Ruang Sidang · Kursi Ahli', time: 'Hari 1530 · 10.00',
+          text: 'Ahli perikanan menilai alat tangkap merusak. Ahli satelit memastikan dua kapal bertemu. Ahli akuntansi menghitung kerugian negara dan keuntungan korporasi. Ketiganya kuat, tetapi harus dijelaskan tanpa saling menutupi.',
+          question: 'Bagaimana kamu menyusun keterangan ahli?',
+          options: [
+            { id: 'sinergi', label: 'Pisahkan ranah tiap ahli, tunjukkan titik temu, dan akui batas kesimpulan.', result: 'Pengadilan melihat rantai yang utuh: alat, pertemuan, muatan, dan keuntungan.', ketelitian: 2, keberanian: 1 },
+            { id: 'pilih', label: 'Pilih ahli yang paling menguntungkan dan abaikan yang lain.', result: 'Cerita mulus. Namun ahli lawan akan membongkar pilihan yang tidak jujur.', ketelitian: 2, keberanian: 0 },
+            { id: 'abaikan', label: 'Abaikan para ahli dan andalkan keyakinan tim.', result: 'Tim yakin. Namun kerusakan, transshipment, dan kerugian tidak punya dasar.', ketelitian: 0, keberanian: 2 }
+          ]
+        },
+        {
+          id: 'pembelaan', label: 'Adegan 14', title: 'Pembelaan', place: 'Ruang Sidang · Meja Pembela', time: 'Hari 1532 · 09.20',
+          text: 'Pembela menyerang yurisdiksi, keaslian data VMS, dan rantai kustodi muatan. Mereka menyebut kapal berbendera asing dan bukti elektronik tidak dapat dipakai. Pasal 235 ayat (5) KUHAP memberi hakim menilai autentikasi dan perolehan bukti.',
+          question: 'Bagaimana kamu menjawab?',
+          options: [
+            { id: 'jawab', label: 'Jawab dengan yurisdiksi ZEEI, hash, rantai kustodi, dan saksi ahli.', result: 'Keberatan diuji satu per satu. Bukti yang sah tetap berdiri.', ketelitian: 2, keberanian: 1 },
+            { id: 'serang', label: 'Serang pembela sebagai pembela pencuri ikan.', result: 'Ruang sidang memanas. Namun retorika tidak menggantikan pembuktian.', ketelitian: 2, keberanian: 0 },
+            { id: 'mundur', label: 'Tarik semua bukti elektronik agar perkara cepat selesai.', result: 'Konflik mereda. Namun perkara kehilangan bukti utama.', ketelitian: 0, keberanian: 2 }
+          ]
+        },
+        {
+          id: 'putusan', label: 'Adegan 15', title: 'Putusan', place: 'Pengadilan Perikanan · Ruang Sidang', time: 'Hari 1560 · 09.00',
+          text: 'Majelis hakim membacakan putusan. Kapten dan korporasi dinyatakan terbukti. Kapal, muatan, dan keuntungan menjadi objek perampasan. Pasal 101 UU Perikanan dan Pasal 30A UU Kejaksaan membuka jalur pemulihan aset.',
+          question: 'Apa yang kamu minta?',
+          options: [
+            { id: 'lengkap', label: 'Pidana pokok, denda korporasi, perampasan kapal, dan pemulihan laut.', result: 'Putusan menyentuh hukuman dan pemulihan. Keuntungan ilegal tidak lagi aman.', ketelitian: 2, keberanian: 1 },
+            { id: 'berat', label: 'Pidana maksimal untuk kapten; korporasi diurus belakangan.', result: 'Kapten dihukum. Namun pemilik dan perusahaan tetap menikmati keuntungan.', ketelitian: 2, keberanian: 0 },
+            { id: 'ringan', label: 'Terima denda ringan agar kapal cepat dilepas.', result: 'Proses cepat. Namun laut dan negara kembali dirugikan.', ketelitian: 0, keberanian: 2 }
+          ]
+        },
+        {
+          id: 'kembali', label: 'Adegan 16', title: 'Laut yang Kembali', place: 'Perairan Natuna · Pagi', time: 'Hari 1600 · 06.10',
+          text: 'Setahun kemudian, kapal pengawas kembali berpatroli. Ada pemantauan VMS yang lebih ketat, awak yang dipulangkan dengan upah, dan nelayan lokal yang bisa melaut lagi. Namun kapal lain masih mencoba peruntungan.',
+          question: 'Apa yang kamu dorong?',
+          options: [
+            { id: 'pulih', label: 'Pengawasan berbasis data, perlindungan awak, dan transparansi izin.', result: 'Laut tidak langsung pulih, tetapi praktik ilegal kehilangan ruang.', ketelitian: 2, keberanian: 1 },
+            { id: 'serem', label: 'Tambahkan sanksi tanpa memperbaiki pengawasan dan data.', result: 'Sanksi terlihat tegas. Namun celah izin dan pemantauan tetap ada.', ketelitian: 2, keberanian: 0 },
+            { id: 'biarkan', label: 'Biarkan pasar menentukan agar nelayan tetap bekerja.', result: 'Ekonomi bergerak. Namun kapal ilegal kembali mengambil hasil laut.', ketelitian: 0, keberanian: 2 }
+          ]
+        },
+        {
+          id: 'berkas', label: 'Adegan 17', title: 'Berkas Biru', place: 'Dermaga · Senja', time: 'Hari 1601 · 17.40',
+          text: 'Di dermaga, tiga berkas menunggu tanda tangan. Satu memulihkan laut dan keadilan; satu menang di pengadilan tetapi meninggalkan kerusakan; satu membiarkan laut dibeli lagi. Ombak terus bergerak, seperti bukti yang tidak pernah diam.',
+          question: 'Berkas mana yang kamu tanda tangani?',
+          options: [
+            { id: 'kembali', label: 'Hukum pelaku, pulihkan laut, dan lindungi awak serta nelayan.', result: 'Laut tidak kembali utuh, tetapi keadilan punya arah dan pengawasan punya gigi.', ketelitian: 2, keberanian: 1 },
+            { id: 'pelabuhan', label: 'Menangkan perkara sekuat mungkin, tanpa program pemulihan.', result: 'Putusan terdengar tegas. Namun laut dan awak belum pulih.', ketelitian: 2, keberanian: 0 },
+            { id: 'hilang', label: 'Beri ruang bagi investasi agar kapal dan lapangan kerja tetap jalan.', result: 'Ekonomi jangka pendek terjaga. Namun laut dibeli kembali dengan cara lain.', ketelitian: 0, keberanian: 2 }
+          ]
+        }
+      ],
+      endings: [
+        { id: 'kembali', title: 'Laut yang Kembali', text: 'Kapten dan korporasi dihukum, kapal dirampas, awak dipulangkan, dan pengawasan berbasis data diperkuat. Tidak semua kapal ilegal hilang, tetapi laut tidak lagi tanpa penjaga. Keadilan bergerak pelan, seperti pasang.' },
+        { id: 'pelabuhan', title: 'Kemenangan di Pelabuhan', text: 'Pengadilan menyatakan pelaku bersalah dan kapal dirampas. Namun tanpa pemulihan, izin transparan, dan perlindungan awak, praktik lama menemukan jalan baru. Kemenangan di pelabuhan belum menjadi laut yang kembali.' },
+        { id: 'hilang', title: 'Laut yang Hilang', text: 'Investasi dan lapangan kerja dipertahankan, tetapi kapal ilegal kembali berlayar. Laut yang dibeli tidak pernah benar-benar menjadi milik publik. Kerugian negara dan ekosistem berlanjut tanpa penjaga.' }
+      ],
+      disclaimer: 'Berkas Biru: Laut yang Dibeli adalah cerita fiktif untuk edukasi hukum. Tidak merujuk orang atau instansi nyata, dan bukan nasihat hukum.'
     }
   ];
 

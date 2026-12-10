@@ -25,7 +25,7 @@ window.GAME_DATA = {
   story: {
     title: 'Jejak Keadilan',
     subtitle: 'Berkas Nusa Karya',
-    tagline: 'Satu laporan dari desa, delapan posisi playable, sembilan jenjang fungsional, tiga jalur investigasi, tiga strategi akhir, Berkas Bayangan, Berkas Hitam, Berkas Merah, Berkas Kuning, Berkas Biru, Berkas Hijau, Berkas Kuning Tua, Berkas Merah Tua, Berkas Putih, Berkas Buronan, Berkas Tikus Kantor, Berkas Audit Total, Berkas Sidang Jaringan, Berkas Banding, Berkas Dakwaan 2026, Berkas Labirin Korporasi, Berkas Saksi 07, Berkas Kebenaran yang Tertunda, Berkas Sungai yang Mati, Berkas Protokol Nol, Berkas Rantai Emas, Berkas Ruang Gelap, dan pilihan-pilihan yang menentukan akhir cerita.',
+    tagline: 'Satu laporan dari desa, delapan posisi playable, sembilan jenjang fungsional, tiga jalur investigasi, tiga strategi akhir, Berkas Bayangan, Berkas Hitam, Berkas Merah, Berkas Kuning, Berkas Biru, Berkas Hijau, Berkas Kuning Tua, Berkas Merah Tua, Berkas Putih, Berkas Buronan, Berkas Tikus Kantor, Berkas Audit Total, Berkas Sidang Jaringan, Berkas Banding, Berkas Dakwaan 2026, Berkas Labirin Korporasi, Berkas Saksi 07, Berkas Kebenaran yang Tertunda, Berkas Sungai yang Mati, Berkas Protokol Nol, Berkas Rantai Emas, Berkas Ruang Gelap, Berkas Laut yang Dibeli, dan pilihan-pilihan yang menentukan akhir cerita.',
     disclaimer: 'Cerita fiktif untuk edukasi. Nama, tempat, dan peristiwa tidak merujuk orang atau instansi nyata.',
     prologue: {
       label: 'Prolog · Senin, 05.40',
@@ -1520,6 +1520,10 @@ window.GAME_DATA = {
     { id: 'gelap_bersih', name: 'Ruang Sidang yang Bersih', icon: 'shield', desc: 'Seimbangkan integritas dan keadilan di Berkas Ruang Gelap.' },
     { id: 'gelap_kertas', name: 'Bersih di Atas Kertas', icon: 'doc', desc: 'Akhiri Berkas Ruang Gelap dengan integritas formal tanpa pemulihan utuh.' },
     { id: 'gelap_kompromi', name: 'Kompromi yang Rapi', icon: 'alert', desc: 'Akhiri Berkas Ruang Gelap dengan kompromi yang mengorbankan integritas.' },
+    { id: 'laut_done', name: 'Berkas Laut yang Dibeli', icon: 'folder', desc: 'Selesaikan tujuh belas adegan Berkas Biru: Laut yang Dibeli.' },
+    { id: 'laut_kembali', name: 'Laut yang Kembali', icon: 'shield', desc: 'Seimbangkan ketelitian dan keberanian di Berkas Laut yang Dibeli.' },
+    { id: 'laut_pelabuhan', name: 'Kemenangan di Pelabuhan', icon: 'doc', desc: 'Akhiri Berkas Laut yang Dibeli dengan kemenangan hukum tanpa pemulihan laut.' },
+    { id: 'laut_hilang', name: 'Laut yang Hilang', icon: 'alert', desc: 'Akhiri Berkas Laut yang Dibeli dengan keberanian tanpa pembuktian yang cukup.' },
     { id: 'glossary_reader', name: 'Pembelajar', icon: 'book', desc: 'Buka Glosarium Adhyaksa.' }
   ],
 
@@ -1727,6 +1731,9 @@ window.GAME_DATA = {
     { term: 'Gratifikasi', tag: 'Tipikor', def: 'Pemberian kepada pegawai negeri atau penyelenggara negara yang berhubungan dengan jabatannya dan tidak dilaporkan. Menurut UU Tipikor Pasal 12B, gratifikasi dapat dianggap suap.' },
     { term: 'Mafia Peradilan', tag: 'Integritas', def: 'Jaringan orang di dalam dan di luar pengadilan yang memperdagangkan pengaruh, putusan, atau proses perkara untuk keuntungan pribadi.' },
     { term: 'Konflik Kepentingan', tag: 'Integritas', def: 'Keadaan ketika kepentingan pribadi, keluarga, atau bisnis seseorang dapat memengaruhi keputusan tugasnya. Wajib diungkap dan dihindari.' },
+    { term: 'IUU Fishing', tag: 'Perikanan', def: 'Illegal, unreported, and unregulated fishing: penangkapan ikan yang melanggar hukum, tidak dilaporkan, atau tidak diatur. Sering melibatkan kapal asing, transshipment, dan dokumen palsu.' },
+    { term: 'Transshipment', tag: 'Perikanan', def: 'Pemindahan hasil tangkapan dari kapal penangkap ke kapal pengangkut di laut. Tanpa izin dan laporan, praktik ini menyembunyikan asal tangkapan.' },
+    { term: 'VMS', tag: 'Perikanan', def: 'Vessel Monitoring System: sistem pemantauan kapal yang mengirim posisi secara berkala. Kesenjangan data dapat menunjukkan AIS dimatikan atau kapal keluar jalur.' },
     { term: 'UU Penyesuaian Pidana', tag: 'Hukum 2026', def: 'UU No. 1 Tahun 2026 yang menyesuaikan ancaman pidana dengan KUHP 2023. Pidana minimum khusus dihapus, kecuali untuk HAM berat, terorisme, korupsi, dan pencucian uang.' }
   ],
 
@@ -1803,7 +1810,8 @@ window.GAME_DATA = {
       { h: '34. Berkas Sungai yang Mati', p: 'Berkas Hijau: Sungai yang Mati adalah arc tiga belas adegan tentang pencemaran lingkungan oleh korporasi, pertanggungjawaban badan usaha (Pasal 116–119 UU PPLH), gugatan ganti rugi (Pasal 87–88), dan pemulihan lingkungan. Nilai Penegakan Hukum dan Pemulihan Lingkungan menentukan tiga akhir.' },
       { h: '35. Berkas Protokol Nol', p: 'Berkas Merah Muda: Protokol Nol adalah arc empat belas adegan tentang bukti elektronik, deepfake, ransomware, rantai kustodi, autentikasi (Pasal 235 dan 242 KUHAP), dan batas antara keyakinan dan pembuktian. Nilai Ketelitian Forensik dan Keadilan menentukan tiga akhir.' },
       { h: '36. Berkas Rantai Emas', p: 'Berkas Merah Muda: Rantai Emas adalah arc lima belas adegan tentang korupsi pengadaan, penyamaran aset, TPPU, chat terenkripsi, perusahaan cangkang, dan pembuktian berlapis. Nilai Ketelitian Pembuktian dan Keadilan menentukan tiga akhir.' },
-      { h: '37. Berkas Ruang Gelap', p: 'Berkas Merah Muda: Ruang Gelap adalah arc enam belas adegan tentang mafia peradilan, suap panitera, penyadapan, saksi berbalik, konflik kepentingan, dan integritas penuntutan. Nilai Integritas dan Keadilan menentukan tiga akhir.' }
+      { h: '37. Berkas Ruang Gelap', p: 'Berkas Merah Muda: Ruang Gelap adalah arc enam belas adegan tentang mafia peradilan, suap panitera, penyadapan, saksi berbalik, konflik kepentingan, dan integritas penuntutan. Nilai Integritas dan Keadilan menentukan tiga akhir.' },
+      { h: '38. Berkas Laut yang Dibeli', p: 'Berkas Biru: Laut yang Dibeli adalah arc tujuh belas adegan tentang illegal fishing, SIPI palsu, transshipment, VMS, citra satelit, awak kapal, dan pertanggungjawaban korporasi. Nilai Ketelitian dan Keberanian menentukan tiga akhir.' }
     ],
     legalUpdates: {
       intro: 'Per 2 Januari 2026, Indonesia memakai KUHP baru dan KUHAP baru. Game ini memakai rujukan berikut, termasuk hukum lingkungan, agar cerita dan kuis tidak tertinggal dari hukum positif.',
@@ -1904,6 +1912,20 @@ window.GAME_DATA = {
           ],
           source: 'https://peraturan.bpk.go.id/Details/45350/uu-no-31-tahun-1999',
           sourceLabel: 'JDIH BPK — UU 31/1999'
+        },
+        {
+          law: 'UU No. 45 Tahun 2009 tentang Perikanan',
+          effective: 'Berlaku',
+          points: [
+            'Pasal 93 ayat (2): kapal berbendera asing yang menangkap ikan di ZEEI tanpa SIPI dapat dipidana.',
+            'Pasal 94A: memalsukan atau menggunakan SIPI palsu dapat dipidana.',
+            'Pasal 94 ayat (1): kapal pengangkut ikan yang beroperasi tanpa SIKPI dapat dipidana.',
+            'Pasal 83A: awak kapal yang bukan tersangka dapat dipulangkan, termasuk awak berkewarganegaraan asing.',
+            'Pasal 85: menggunakan alat tangkap yang merusak keberlanjutan sumber daya ikan dapat dipidana.',
+            'Pasal 101: tindak pidana perikanan oleh korporasi dituntut terhadap pengurus, dengan denda ditambah sepertiga.'
+          ],
+          source: 'https://peraturan.bpk.go.id/Details/38790/uu-no-45-tahun-2009',
+          sourceLabel: 'JDIH BPK — UU 45/2009'
         },
         {
           law: 'UU No. 8 Tahun 2010 tentang TPPU',
