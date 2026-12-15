@@ -42,6 +42,21 @@ Cabang memakai properti `branch` dan `after`. Epilog berada di
 `VN_DATA.epilogue`, sedangkan daftar akhir dan peringkat berada di
 `VN_DATA.end`.
 
+## Saga II dan percabangan
+
+Akta 16–20 (`id` bab 1000–1039) adalah lanjutan setelah bab 119. Bab 119 memiliki
+pilihan ketiga untuk masuk ke `1000`, berhenti lebih cepat, atau menyerahkan
+berkas. Bab baru tetap memakai skema yang sama, sehingga penyimpanan, skor, dan
+epilog tidak memerlukan mesin terpisah.
+
+Cabang baru berada pada `id` 1100–1121. Sebagian besar muncul otomatis dari
+`branchEntries` berdasarkan properti `after`; dua cabang bersarang (`1120` dan
+`1121`) dibuka lewat pilihan `next` eksplisit. Setiap cabang memiliki target
+gabung maju ke bab utama, dan beberapa pilihan cabang berakhir lebih cepat
+dengan `end` yang menunjuk ke `VN_DATA.end.endings`. Akhir saga baru berada di
+awal array `endings` agar dicek sebelum akhir lama ketika flag `saga2_final`
+aktif.
+
 ## Profil pemain dan skema save
 
 Profil disimpan di `localStorage` dengan kunci `jaksa.profiles.v1`:

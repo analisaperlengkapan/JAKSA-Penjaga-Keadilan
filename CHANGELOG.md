@@ -2,6 +2,35 @@
 
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/).
 
+## [4.9.0] - 2026-12-09
+
+### Ditambahkan
+
+- **Saga II: Berkas Dunia** — lima akta baru (Akta 16–20) setelah meja Jaksa Agung:
+  **Bibit Lama**, **Jaringan Akar**, **Konsorsium Lumen**, **Cermin Dunia**, dan
+  **Meja Terakhir**.
+- **40 bab utama baru** dan **22 cabang baru**, termasuk cabang bersarang yang
+  bisa bercabang lagi sebelum bergabung kembali ke alur utama.
+- Jaringan pelaku kecil dari akta awal kini terhubung ke perusahaan multinasional,
+  utusan negara asing, arbitrase investasi, dan dewan bayangan lintas negara.
+- **13 akhir baru**, termasuk **Dunia yang Terjaga**, **Kedaulatan di Meja Dunia**,
+  **Konspirasi yang Terbongkar**, **Damai yang Dibeli**, **Kursi di Dewan Dunia**,
+  dan **Harga Sebuah Negara**.
+- Epilog diperluas menjadi **42 beat** dan layar akhir menampilkan hasil saga dunia.
+- Pilihan baru di akhir Akta 15: lanjut ke Berkas Dunia, tutup berkas lebih cepat,
+  atau serahkan kepada penerus.
+- Empat tokoh baru: Alden Voss, Noor Aisyah, Chen Wei, dan Tomas Reiner.
+
+### Diperbaiki
+
+- Alur promosi dan eskalasi kasus dirapikan: pelaku kecil, pelaku daerah, pelaku
+  nasional, lalu jaringan internasional memiliki benang merah yang dapat dilacak.
+- Cabang baru memakai target gabung maju; tidak ada cabang yang kembali ke bab
+  utama yang sudah lewat.
+- Statistik di layar judul, halaman unduhan, README, dan dokumentasi diperbarui
+  menjadi **285 bab utama**, **120 cabang**, **588 keputusan**, **20 akta**, dan
+  **191 akhir berbeda**.
+
 ## [4.8.1] - 2026-12-09
 
 ### Diperbaiki

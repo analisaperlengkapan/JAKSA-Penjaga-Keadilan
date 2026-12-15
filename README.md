@@ -1,17 +1,32 @@
 # JAKSA: Penjaga Keadilan
 
-Visual novel edukasi interaktif tentang tugas dan fungsi **Kejaksaan Republik Indonesia**. Kamu berperan sebagai jaksa baru di Kejari Nusa Karya dan menelusuri perkara dari karcis pasar sampai konspirasi internasional.
+Visual novel edukasi interaktif tentang tugas dan fungsi **Kejaksaan Republik Indonesia**. Kamu berperan sebagai jaksa baru di Kejari Nusa Karya dan menelusuri perkara dari karcis pasar sampai dewan bayangan yang mengatur lima benua.
 
 ![Layar judul JAKSA](docs/screenshots/title.png)
 
 ## Ringkasan
 
-- **245 bab utama** dalam **15 akta**
-- **98 cabang** cerita dan **516 keputusan**
-- **178 akhir berbeda** dan **37 beat epilog**
+- **285 bab utama** dalam **20 akta**
+- **120 cabang** cerita dan **588 keputusan**
+- **191 akhir berbeda** dan **42 beat epilog**
 - **191 istilah** dalam glosarium dan **21 referensi** hukum
 - Mode **visual novel** dan **mode klasik** berbasis kuis
 - Tersedia versi web, **APK Android offline**, dan **aplikasi desktop Windows portable**
+
+## Saga II: Berkas Dunia
+
+Setelah mencapai meja Jaksa Agung, protagonis menemukan bahwa tujuh perkara kecil
+dari akta awal bukan peristiwa terpisah. Karcis pasar, koperasi, akta tanah,
+lelang, tambang, kapal, dan sekolah memiliki segel, kurir, serta yayasan yang
+sama. Benang itu membawa ke **Lumen Consortium**, perusahaan multinasional yang
+memakai arbitrase, pulau, kabel bawah laut, dan deepfake untuk membeli pengaruh
+lintas negara.
+
+Lima akta baru (**Bibit Lama**, **Jaringan Akar**, **Konsorsium Lumen**,
+**Cermin Dunia**, dan **Meja Terakhir**) menaikkan taruhan dari pelaku lokal ke
+dewan bayangan yang menghubungkan korporasi, utusan asing, dan pejabat paling
+berpengaruh. Cabang baru bisa bergabung kembali ke alur utama, bercabang lagi
+sebelum bergabung, atau berakhir lebih cepat dengan konsekuensi berbeda.
 
 > Cerita, nama, tempat, dan peristiwa dalam game ini adalah fiksi untuk edukasi. Game ini bukan produk resmi dan tidak berafiliasi dengan Kejaksaan RI.
 
@@ -60,10 +75,10 @@ Halaman unduhan: **`download.html`**
 
 APK terbaru:
 
-- Berkas: [`download/JAKSA-Penjaga-Keadilan-v4.8.1.apk`](download/JAKSA-Penjaga-Keadilan-v4.8.1.apk)
-- Versi: **4.8.1** (`versionCode 42`)
+- Berkas: [`download/JAKSA-Penjaga-Keadilan-v4.9.0.apk`](download/JAKSA-Penjaga-Keadilan-v4.9.0.apk)
+- Versi: **4.9.0** (`versionCode 43`)
 - Minimum Android: **6.0 (API 23)**
-- SHA-256: lihat [`download/JAKSA-Penjaga-Keadilan-v4.8.1.apk.sha256`](download/JAKSA-Penjaga-Keadilan-v4.8.1.apk.sha256)
+- SHA-256: lihat [`download/JAKSA-Penjaga-Keadilan-v4.9.0.apk.sha256`](download/JAKSA-Penjaga-Keadilan-v4.9.0.apk.sha256)
 
 APK saat ini ditandatangani dengan sertifikat debug untuk pengujian. Untuk distribusi publik, gunakan keystore rilis sendiri (lihat bagian **Build APK**).
 
@@ -79,7 +94,7 @@ npm run build:windows
 Hasil build:
 
 ```text
-download/JAKSA-Penjaga-Keadilan-v4.8.1-windows-x64.zip
+download/JAKSA-Penjaga-Keadilan-v4.9.0-windows-x64.zip
 ```
 
 Ekstrak ZIP, lalu jalankan `JAKSA-Penjaga-Keadilan.exe`. Progres permainan disimpan di `localStorage` Electron, dipisahkan per profil pemain. Tautan peraturan eksternal dibuka di browser default.
