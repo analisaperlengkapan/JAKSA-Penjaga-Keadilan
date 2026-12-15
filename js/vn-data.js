@@ -27449,7 +27449,8 @@ window.VN_DATA = {
               ],
               "outcome": "Penerus menerima berkas, tetapi ia belum memiliki jaringan dan perlindungan yang kamu punya.",
               "why": "Suksesi tanpa transfer pengetahuan memindahkan risiko, bukan menyelesaikannya.",
-              "end": "jalan_pulang"
+              "finish": true,
+              "endingScale": 39032
             }
           ]
         }
@@ -112363,12 +112364,16 @@ window.VN_DATA = {
       {
         "who": "vela",
         "text": "Buku besar ditutup, tetapi salinannya disimpan di tiga arsip publik. Tidak ada lagi rekening yang hanya bisa dibaca oleh satu keluarga.",
-        "requires": "saga4_final"
+        "requires": "saga4_final",
+        "unless": "ninth_seat",
+        "unlessAny": ["eternal_guardian11", "legacy_seat11", "legacy_war11"]
       },
       {
         "who": "sena",
         "text": "Aku dulu percaya dunia butuh penjaga yang tidak dipilih siapa pun. Sekarang aku tahu dunia butuh penjaga yang bisa dipecat.",
-        "requires": "saga4_final"
+        "requires": "saga4_final",
+        "unless": "ninth_seat",
+        "unlessAny": ["eternal_guardian11", "legacy_seat11", "legacy_war11"]
       },
       {
         "who": "rina",
@@ -112383,12 +112388,16 @@ window.VN_DATA = {
       {
         "who": "amara",
         "text": "Dunia belum adil. Tetapi untuk pertama kali, tidak ada meja yang tidak bisa dipanggil.",
-        "requires": "saga4_final"
+        "requires": "saga4_final",
+        "unless": "ninth_seat",
+        "unlessAny": ["eternal_guardian11", "legacy_seat11", "legacy_war11"]
       },
       {
         "who": "you",
         "text": "Sembilan kursi kosong. Bukan karena tidak ada yang mampu duduk, tetapi karena tidak ada yang berhak duduk tanpa dipilih.",
-        "requires": "saga4_final"
+        "requires": "saga4_final",
+        "unless": "ninth_seat",
+        "unlessAny": ["eternal_guardian11", "legacy_seat11", "legacy_war11"]
       },
       {
         "who": "narrator",
@@ -112423,7 +112432,8 @@ window.VN_DATA = {
       {
         "who": "amara",
         "text": "Dunia masih penuh penguasa yang ingin menjadi hakim terakhir. Bedanya, sekarang ada lebih banyak orang yang tahu cara memeriksa.",
-        "requires": "saga5_final"
+        "requires": "saga5_final",
+        "unlessAny": ["eternal_guardian11", "legacy_seat11", "legacy_war11"]
       },
       {
         "who": "rina",
@@ -112443,7 +112453,8 @@ window.VN_DATA = {
       {
         "who": "narrator",
         "text": "Di meja Jaksa Agung, tidak ada kursi terakhir. Hanya jendela yang terbuka, dan pekerjaan yang harus dijaga esok hari.",
-        "requires": "saga5_final"
+        "requires": "saga5_final",
+        "unlessAny": ["eternal_guardian11", "legacy_seat11", "legacy_war11"]
       },
       {
         "who": "narrator",
@@ -112463,7 +112474,8 @@ window.VN_DATA = {
       {
         "who": "amara",
         "text": "Dunia masih penuh orang yang ingin menjadi penjaga terakhir. Bedanya, sekarang ada lebih banyak orang yang tahu cara memeriksa.",
-        "requires": "saga6_final"
+        "requires": "saga6_final",
+        "unlessAny": ["eternal_guardian11", "legacy_seat11", "legacy_war11"]
       },
       {
         "who": "sena",
@@ -112498,7 +112510,8 @@ window.VN_DATA = {
       {
         "who": "narrator",
         "text": "Di meja Jaksa Agung, tidak ada kursi terakhir. Hanya jendela yang terbuka, dan pekerjaan yang harus dijaga esok hari.",
-        "requires": "saga6_final"
+        "requires": "saga6_final",
+        "unlessAny": ["eternal_guardian11", "legacy_seat11", "legacy_war11"]
       },
       {
         "who": "narrator",
@@ -112533,12 +112546,14 @@ window.VN_DATA = {
       {
         "who": "nara",
         "text": "Diplomasi tidak lagi menjadi tempat menyembunyikan dokumen. Setiap perjanjian punya nomor dan bisa diminta.",
-        "requires": "saga7_final"
+        "requires": "saga7_final",
+        "unlessAny": ["eternal_guardian11", "legacy_seat11", "legacy_war11"]
       },
       {
         "who": "sena",
         "text": "Aku dulu menyembunyikan arsip karena takut kau mengulang sejarah. Kau membukanya dan memilih tidak mengulanginya. Itu cukup.",
-        "requires": "saga7_final"
+        "requires": "saga7_final",
+        "unlessAny": ["eternal_guardian11", "legacy_seat11", "legacy_war11"]
       },
       {
         "who": "raka",
@@ -112548,12 +112563,14 @@ window.VN_DATA = {
       {
         "who": "elena",
         "text": "Kursi dunia masih punya veto. Namun suara negara kecil kini tercatat, dan catatan itu tidak bisa dihapus.",
-        "requires": "saga7_final"
+        "requires": "saga7_final",
+        "unlessAny": ["eternal_guardian11", "legacy_seat11", "legacy_war11"]
       },
       {
         "who": "wali_mahkota",
         "text": "Aku percaya manusia butuh penjaga. Kau menunjukkan penjaga juga butuh pengadilan. Aku tidak lagi ingin menjadi penjaga terakhir.",
-        "requires": "saga7_final"
+        "requires": "saga7_final",
+        "unlessAny": ["eternal_guardian11", "legacy_seat11", "legacy_war11"]
       },
       {
         "who": "murid_terakhir",
@@ -112573,7 +112590,8 @@ window.VN_DATA = {
       {
         "who": "narrator",
         "text": "Di teras kejaksaan, tidak ada kursi terakhir. Hanya jendela yang terbuka, dan pekerjaan yang harus dijaga esok hari.",
-        "requires": "saga7_final"
+        "requires": "saga7_final",
+        "unlessAny": ["eternal_guardian11", "legacy_seat11", "legacy_war11"]
       },
       {
         "who": "narrator",
@@ -112613,7 +112631,8 @@ window.VN_DATA = {
       {
         "who": "raka",
         "text": "Perang informasi tidak hilang. Tetapi warga punya alat untuk memeriksa, dan itu membuat kebohongan lebih mahal.",
-        "requires": "saga8_final"
+        "requires": "saga8_final",
+        "unlessAny": ["eternal_guardian11", "legacy_seat11", "legacy_war11"]
       },
       {
         "who": "elena",
@@ -112623,7 +112642,8 @@ window.VN_DATA = {
       {
         "who": "wali_mahkota",
         "text": "Aku percaya manusia butuh penjaga. Kau menunjukkan penjaga juga butuh pengadilan. Aku tidak lagi ingin menjadi penjaga terakhir.",
-        "requires": "saga8_final"
+        "requires": "saga8_final",
+        "unlessAny": ["eternal_guardian11", "legacy_seat11", "legacy_war11"]
       },
       {
         "who": "murid_dunia",
@@ -112643,11 +112663,12 @@ window.VN_DATA = {
       {
         "who": "narrator",
         "text": "Di teras kejaksaan, tidak ada kursi terakhir. Hanya jendela yang terbuka, dan pekerjaan yang harus dijaga esok hari.",
-        "requires": "saga8_final"
+        "requires": "saga8_final",
+        "unlessAny": ["eternal_guardian11", "legacy_seat11", "legacy_war11"]
       },
       {
         "who": "narrator",
-        "text": "Dewan Warisan bubar. Museum protagonis berubah menjadi ruang belajar yang memuat kesalahan, bukan hanya kemenangan.",
+        "text": "Kisah protagonis beredar dalam banyak versi. Tidak ada satu versi yang boleh berhenti diperiksa.",
         "requires": "saga9_final"
       },
       {
@@ -112657,42 +112678,42 @@ window.VN_DATA = {
       },
       {
         "who": "minah",
-        "text": "Koperasi kami tidak lagi memakai kartu rahasia. Rapat dibuka, dan anggota boleh berbeda pendapat.",
+        "text": "Koperasi kami belajar bahwa rapat tertutup tidak membuat masalah hilang. Ia hanya membuat masalah lebih sulit dinamai.",
         "requires": "saga9_final"
       },
       {
         "who": "sari_pasar",
-        "text": "Dana desa datang lagi. Kali ini warga membaca lampirannya, dan menolak yang tidak masuk akal.",
+        "text": "Dana desa datang lagi. Warga membaca lampirannya, meski tidak semua pertanyaan dijawab.",
         "requires": "saga9_final"
       },
       {
         "who": "amara",
-        "text": "Bank warisan masih ada. Bedanya, sekarang ada meja tempat angkanya bisa dipertanyakan.",
+        "text": "Kekuasaan tetap mencari bentuknya. Bedanya, angkanya kini punya catatan yang bisa diminta.",
         "requires": "saga9_final"
       },
       {
         "who": "nara",
-        "text": "Diplomasi tidak lagi menjadi tempat menyembunyikan dokumen. Setiap perjanjian punya nomor dan bisa diminta.",
+        "text": "Diplomasi tetap punya ruang rahasia. Namun setiap perjanjian meninggalkan nomor yang bisa dilacak.",
         "requires": "saga9_final"
       },
       {
         "who": "sena",
-        "text": "Aku dulu menyembunyikan arsip karena takut kau mengulang sejarah. Kau membukanya dan memilih tidak mengulanginya. Itu cukup.",
+        "text": "Aku dulu menyembunyikan arsip karena takut kau mengulang sejarah. Kau membukanya, dan itu cukup untuk membuat sejarah tidak lagi hanya milik kami.",
         "requires": "saga9_final"
       },
       {
         "who": "raka",
-        "text": "Perang informasi tidak hilang. Tetapi warga punya alat untuk memeriksa, dan itu membuat kebohongan lebih mahal.",
+        "text": "Perang informasi tidak hilang. Kebohongan tetap mahal, tetapi kebenaran juga tidak lagi gratis.",
         "requires": "saga9_final"
       },
       {
         "who": "elena",
-        "text": "Kursi dunia masih punya veto. Namun suara negara kecil kini tercatat, dan catatan itu tidak bisa dihapus.",
+        "text": "Kursi dunia masih punya veto. Suara negara kecil tetap tercatat, meski tidak selalu didengar.",
         "requires": "saga9_final"
       },
       {
         "who": "wali_mahkota",
-        "text": "Aku percaya manusia butuh penjaga. Kau menunjukkan penjaga juga butuh pengadilan. Aku tidak lagi ingin menjadi penjaga terakhir.",
+        "text": "Aku percaya manusia butuh penjaga. Kau menunjukkan bahwa penjaga juga harus bisa dipertanyakan.",
         "requires": "saga9_final"
       },
       {
@@ -112707,12 +112728,12 @@ window.VN_DATA = {
       },
       {
         "who": "you",
-        "text": "Tidak ada warisan yang boleh tumbuh tanpa cahaya. Tidak ada penjaga yang boleh berdiri tanpa pengadilan.",
+        "text": "Setiap akhir meninggalkan sesuatu yang tidak selesai. Pertanyaannya adalah siapa yang masih boleh mengubahnya.",
         "requires": "saga9_final"
       },
       {
         "who": "narrator",
-        "text": "Di teras kejaksaan, tidak ada kursi terakhir. Hanya jendela yang terbuka, dan pekerjaan yang harus dijaga esok hari.",
+        "text": "Di teras kejaksaan, jendela tetap terbuka. Pekerjaan tidak selesai, bahkan ketika seseorang mengaku sudah menyelesaikannya.",
         "requires": "saga9_final"
       },
       {

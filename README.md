@@ -217,10 +217,10 @@ Halaman unduhan: **`download.html`**
 
 APK terbaru:
 
-- Berkas: [`download/JAKSA-Penjaga-Keadilan-v11.0.0.apk`](download/JAKSA-Penjaga-Keadilan-v11.0.0.apk)
-- Versi: **11.0.0** (`versionCode 50`)
+- Berkas: [`download/JAKSA-Penjaga-Keadilan-v11.0.1.apk`](download/JAKSA-Penjaga-Keadilan-v11.0.1.apk)
+- Versi: **11.0.1** (`versionCode 51`)
 - Minimum Android: **6.0 (API 23)**
-- SHA-256: lihat [`download/JAKSA-Penjaga-Keadilan-v11.0.0.apk.sha256`](download/JAKSA-Penjaga-Keadilan-v11.0.0.apk.sha256)
+- SHA-256: lihat [`download/JAKSA-Penjaga-Keadilan-v11.0.1.apk.sha256`](download/JAKSA-Penjaga-Keadilan-v11.0.1.apk.sha256)
 
 APK saat ini ditandatangani dengan sertifikat debug untuk pengujian. Untuk distribusi publik, gunakan keystore rilis sendiri (lihat bagian **Build APK**).
 
@@ -236,7 +236,7 @@ npm run build:windows
 Hasil build:
 
 ```text
-download/JAKSA-Penjaga-Keadilan-v11.0.0-windows-x64.zip
+download/JAKSA-Penjaga-Keadilan-v11.0.1-windows-x64.zip
 ```
 
 Ekstrak ZIP, lalu jalankan `JAKSA-Penjaga-Keadilan.exe`. Progres permainan disimpan di `localStorage` Electron, dipisahkan per profil pemain. Tautan peraturan eksternal dibuka di browser default.
@@ -309,6 +309,16 @@ Untuk menyalin hasil build ke folder unduhan dan membuat checksum:
 ```bash
 ./scripts/build-apk.sh
 ```
+
+## Pemeriksaan cerita
+
+```bash
+npm run check:story
+```
+
+Skrip ini memeriksa batas skor yang benar-benar dapat dimainkan, rute selesai
+Meja Agung, ending **Penjaga Keadilan**, dan gerbang epilog untuk ending yang
+mempertahankan kursi atau penjaga.
 
 ### Tanda tangan rilis
 

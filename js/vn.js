@@ -39,7 +39,8 @@
     seenCast: [],
     optionOrders: {},
     outcomeOption: null,
-    pendingEnding: null
+    pendingEnding: null,
+    endingScale: null
   };
   var epiIndex = 0;
   var typing = false;
@@ -123,7 +124,77 @@
   }
   function beatsOf(ch) { return ch.beats.filter(allowed); }
   function epilogueBeats() { return D.epilogue.beats.filter(allowed); }
+  var scoreCeilingCache = null;
+  function playableScoreCeiling() {
+    var byId = {};
+    D.chapters.forEach(function (ch, i) { byId[ch.id] = i; });
+    var main = mainChapters();
+    var mainIndex = {};
+    main.forEach(function (ch, i) { mainIndex[ch.id] = i; });
+    var memo = {};
+    var visiting = {};
+
+    function continuation(chapterIndex) {
+      var ch = D.chapters[chapterIndex];
+      var best = -Infinity;
+      if (ch.end) return 0;
+      if (ch.next != null && byId[ch.next] != null) {
+        best = Math.max(best, walk(byId[ch.next], 0));
+      } else if (!ch.branch) {
+        var nextMain = main[mainIndex[ch.id] + 1];
+        if (nextMain) best = Math.max(best, walk(byId[nextMain.id], 0));
+      } else if (mainIndex[ch.after] != null) {
+        var afterMain = main[mainIndex[ch.after] + 1];
+        if (afterMain) best = Math.max(best, walk(byId[afterMain.id], 0));
+      }
+      if (!ch.branch) {
+        (branchEntries[ch.id] || []).forEach(function (branch) {
+          best = Math.max(best, walk(byId[branch.id], 0));
+        });
+      }
+      return best === -Infinity ? 0 : best;
+    }
+
+    function walk(chapterIndex, decision) {
+      var key = chapterIndex + ':' + decision;
+      if (memo[key] != null) return memo[key];
+      if (visiting[key]) return 0;
+      visiting[key] = true;
+      var ch = D.chapters[chapterIndex];
+      var choices = choicesOf(ch);
+      var best = 0;
+      if (decision >= choices.length) {
+        best = continuation(chapterIndex);
+      } else {
+        choices[decision].options.forEach(function (opt) {
+          var value = opt.points || 0;
+          if (opt.end) {
+            // terminal
+          } else if (opt.next != null && byId[opt.next] != null) {
+            value += walk(byId[opt.next], 0);
+          } else if (decision < choices.length - 1) {
+            value += walk(chapterIndex, decision + 1);
+          } else {
+            value += continuation(chapterIndex);
+          }
+          if (value > best) best = value;
+        });
+      }
+      visiting[key] = false;
+      memo[key] = best;
+      return best;
+    }
+
+    return walk(0, 0);
+  }
+
   function maxScore() {
+    if (scoreCeilingCache != null) return scoreCeilingCache;
+    var reachable = playableScoreCeiling();
+    if (reachable > 0) {
+      scoreCeilingCache = reachable;
+      return scoreCeilingCache;
+    }
     if (D.end && D.end.maxScore) return D.end.maxScore;
     return D.chapters.reduce(function (total, ch) {
       return total + choicesOf(ch).reduce(function (sum, choice) {
@@ -639,6 +710,7 @@
       else window.Sound.wrong();
     }
     state.score += opt.points;
+    state.endingScale = opt.endingScale != null ? opt.endingScale : null;
     state.integrity = Math.max(0, Math.min(100, state.integrity + (opt.integrity || 0)));
     state.leadership = Math.max(0, Math.min(100, state.leadership + (opt.leadership || 0)));
     addFlags(opt.flags);
@@ -669,19 +741,20 @@
     els.outcome.hidden = false;
     var choices = choicesOf(ch);
     var remaining = state.decision < choices.length - 1;
-    var branchNow = opt.next != null || !!opt.end;
+    var finish = !!opt.finish;
+    var branchNow = opt.next != null || !!opt.end || finish;
     var more = remaining && !branchNow;
     var target = opt.next != null ? opt.next : (!more ? ch.next : null);
     var endId = opt.end || (!more && ch.end) || null;
-    var lastMain = !more && !target && !endId && currentMainId() === mainChapters()[mainChapters().length - 1].id;
+    var lastMain = finish || (!more && !target && !endId && currentMainId() === mainChapters()[mainChapters().length - 1].id);
     var targetChapter = target != null ? D.chapters[indexOfChapter(target)] : null;
     var nextMain = mainChapters()[mainIndexById(currentMainId()) + 1];
-    var nextLabel = more ? 'Lanjut ke Keputusan ' + (state.decision + 2) :
+    var nextLabel = finish ? 'Baca Epilog' : more ? 'Lanjut ke Keputusan ' + (state.decision + 2) :
       endId ? (opt.epilogue ? 'Baca Epilog' : 'Tamat Lebih Cepat') :
       targetChapter ? (targetChapter.branch ? 'Masuk Cabang' : 'Gabung ke Bab ' + pad(mainNumber(target))) :
       lastMain || !nextMain ? 'Baca Epilog' : 'Lanjut ke Bab ' + pad(mainNumber(nextMain.id));
     var explicitBranch = !!(targetChapter && targetChapter.branch);
-    var branches = !ch.branch && !more && !endId && !explicitBranch ? (branchEntries[ch.id] || []) : [];
+    var branches = !ch.branch && !more && !endId && !finish && !explicitBranch ? (branchEntries[ch.id] || []) : [];
     els.outcome.innerHTML =
       '<p class="vn-outcome-label">Catatan Hukum</p>' +
       '<p class="vn-outcome-why">' + opt.why + '</p>' +
@@ -693,7 +766,8 @@
       '</div>';
     $('vn-next').onclick = function () {
       soundClick();
-      if (more) nextDecision();
+      if (finish) { state.pendingEnding = null; startEpilogue(); }
+      else if (more) nextDecision();
       else if (endId) { if (opt.epilogue) { state.pendingEnding = endId; startEpilogue(); } else endGame(endId); }
       else if (target != null) nextChapter(target);
       else if (lastMain) startEpilogue();
@@ -820,7 +894,7 @@
     clearAuto();
     lastSpeaker = null;
     lastDotKey = '';
-    state = { chapter: 0, beat: 0, decision: 0, score: 0, integrity: 60, leadership: 50, phase: 'chapter', notes: [], log: [], flags: [], visitedMain: [], seenCast: [], optionOrders: {}, outcomeOption: null, pendingEnding: null };
+    state = { chapter: 0, beat: 0, decision: 0, score: 0, integrity: 60, leadership: 50, phase: 'chapter', notes: [], log: [], flags: [], visitedMain: [], seenCast: [], optionOrders: {}, outcomeOption: null, pendingEnding: null, endingScale: null };
     showScreen('vn-game');
     showChapterCard();
   }
@@ -846,7 +920,8 @@
       seenCast: saved.seenCast || [],
       optionOrders: saved.optionOrders || {},
       outcomeOption: saved.outcomeOption,
-      pendingEnding: saved.pendingEnding || null
+      pendingEnding: saved.pendingEnding || null,
+      endingScale: saved.endingScale != null ? saved.endingScale : null
     };
     var ch = D.chapters[state.chapter];
     showScreen('vn-game');
@@ -931,8 +1006,8 @@
     setBg('archive');
   }
 
-  function rankFor(score) {
-    var max = maxScore();
+  function rankFor(score, scale) {
+    var max = scale != null ? scale : maxScore();
     var pct = max ? score / max : 0;
     for (var i = 0; i < D.end.ranks.length; i += 1) {
       if (pct >= D.end.ranks[i].minPct) return D.end.ranks[i];
@@ -940,8 +1015,8 @@
     return D.end.ranks[D.end.ranks.length - 1];
   }
 
-  function endingFor(score, integrity) {
-    var max = maxScore();
+  function endingFor(score, integrity, scale) {
+    var max = scale != null ? scale : maxScore();
     var pct = max ? score / max : 0;
     for (var i = 0; i < D.end.endings.length; i += 1) {
       var ending = D.end.endings[i];
@@ -967,10 +1042,11 @@
     clearAuto();
     clearSave();
     setBg('agung');
-    var rank = rankFor(state.score);
+    var scale = state.endingScale != null ? state.endingScale : maxScore();
+    var rank = rankFor(state.score, scale);
     var ending = forcedId ? D.end.endings.filter(function (e) { return e.id === forcedId; })[0] : null;
-    if (!ending) ending = endingFor(state.score, state.integrity);
-    var max = maxScore();
+    if (!ending) ending = endingFor(state.score, state.integrity, scale);
+    var max = scale;
     var main = mainChapters();
     els.end.innerHTML =
       '<div class="vn-end-card">' +

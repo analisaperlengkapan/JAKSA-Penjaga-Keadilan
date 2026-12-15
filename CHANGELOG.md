@@ -2,6 +2,36 @@
 
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/).
 
+## [11.0.1] - 2026-12-21
+
+### Diperbaiki
+
+- **Meja Agung kembali punya rute selesai.** Pilihan “Serahkan Berkas Dunia
+  kepada penerus” tidak lagi memaksa `jalan_pulang`; ia menutup kampanye,
+  membaca epilog, lalu mengevaluasi ending dengan skala kampanye asli
+  **39.032**. Rute lama yang sebelumnya mendapat **Penjaga Keadilan** kembali
+  mendapat ending dan epilog itu.
+- **Peringkat tertinggi kini dapat dicapai.** Mesin menghitung
+  `playableScoreCeiling()` dari transisi yang benar-benar dapat dimainkan,
+  bukan menjumlahkan pilihan dari cabang yang saling eksklusif. Batas main
+  adalah **104.907**, sehingga ambang 90% untuk
+  **Jaksa Agung: Karier Teladan** tidak lagi mustahil.
+- **Epilog tidak lagi bertentangan dengan ending.** Beat bersama Saga XI dibuat
+  netral, sedangkan scene reformasi, kursi kosong, dan “tidak ada kursi
+  terakhir” tidak tampil untuk **Penjaga Abadi**, **Kursi Warisan**, atau
+  **Perang Warisan**. **Kursi Kesembilan** juga tidak lagi menampilkan
+  “Sembilan kursi kosong”.
+- **Lockfile desktop dapat diinstal bersih.** `filenamify` dikunci ke
+  **6.0.0**, sesuai tarball dan rentang `^6.0.0` dari Electron Packager;
+  `npm ci` kini berhasil.
+- Ditambahkan `npm run check:story` untuk memeriksa batas skor main, rute
+  Meja Agung, ending **Penjaga Keadilan**, dan gerbang epilog.
+
+### Diubah
+
+- Versi menjadi **11.0.1** (`versionCode 51`).
+- Artefak Android dan Windows dibangun ulang dari sumber yang sudah diperbaiki.
+
 ## [11.0.0] - 2026-12-20
 
 ### Ditambahkan

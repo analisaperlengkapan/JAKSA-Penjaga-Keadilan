@@ -123,8 +123,13 @@ Cabang pertama muncul otomatis lewat `after`; cabang berikutnya dituju lewat
 `next` eksplisit. Setiap cabang bisa membuka cabang lain, bergabung ke bab
 utama, atau berakhir lebih cepat. Delapan akhir utama Saga VII berada di awal
 array `endings` dan memakai flag `saga5_final`; beat epilog Saga VII memakai
-`requires: "saga5_final"`. `VN_DATA.end.maxScore` kini **135.042** agar
-persentase peringkat akhir sesuai dengan seluruh pilihan, termasuk Saga XI.
+`requires: "saga5_final"`. `VN_DATA.end.maxScore` menyimpan total teoretis
+**135.042**, tetapi mesin tidak memakai angka itu untuk peringkat. Fungsi
+`playableScoreCeiling()` menelusuri transisi yang benar-benar dapat dimainkan
+dan menghasilkan batas **104.907**; `rankFor()` dan `endingFor()` memakai batas
+itu agar peringkat tertinggi tetap dapat dicapai. Rute yang menyelesaikan
+Meja Agung memakai skala kampanye asli **39.032** lewat `endingScale`, sehingga
+epilog dan ending lama tetap dievaluasi dengan aturan aslinya.
 
 ## Saga VIII dan Mahkota Tanpa Negara
 
