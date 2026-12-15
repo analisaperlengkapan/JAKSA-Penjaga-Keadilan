@@ -1,14 +1,14 @@
 # JAKSA: Penjaga Keadilan
 
-Visual novel edukasi interaktif tentang tugas dan fungsi **Kejaksaan Republik Indonesia**. Kamu berperan sebagai jaksa baru di Kejari Nusa Karya dan menelusuri perkara dari karcis pasar sampai sembilan kursi yang ingin mengunci masa depan dunia, lalu Perjanjian Nol yang mempertanyakan siapa yang berhak menjadi hakim terakhir.
+Visual novel edukasi interaktif tentang tugas dan fungsi **Kejaksaan Republik Indonesia**. Kamu berperan sebagai jaksa baru di Kejari Nusa Karya dan menelusuri perkara dari karcis pasar sampai sembilan kursi yang ingin mengunci masa depan dunia, Perjanjian Nol yang mempertanyakan siapa yang berhak menjadi hakim terakhir, dan Mahkota Tanpa Negara yang menguji apakah peradaban hukum bisa bertahan tanpa penjaga istimewa.
 
 ![Layar judul JAKSA](docs/screenshots/title.png)
 
 ## Ringkasan
 
-- **445 bab utama** dalam **40 akta** dan **7 saga**
-- **200 cabang** cerita dan **828 keputusan**
-- **291 akhir berbeda** dan **70 beat epilog yang tampil**
+- **525 bab utama** dalam **50 akta** dan **8 saga**
+- **240 cabang** cerita dan **948 keputusan**
+- **341 akhir berbeda** dan **82 beat epilog yang tampil**
 - **191 istilah** dalam glosarium dan **21 referensi** hukum
 - Mode **visual novel** dan **mode klasik** berbasis kuis
 - Tersedia versi web, **APK Android offline**, dan **aplikasi desktop Windows portable**
@@ -78,6 +78,39 @@ dan kursi Nol. Setiap akta punya rantai empat cabang yang bisa bercabang lagi,
 bergabung kembali, atau berakhir lebih cepat. Pilihan akhir membuka delapan
 akhir berbeda, dari **Hukum Manusia** sampai **Dunia Tanpa Hukum**.
 
+## Saga VIII: Mahkota Tanpa Negara
+
+Di balik Perjanjian Nol ada **Mahkota Tanpa Negara**: institusi yang lebih tua
+dari republik dan tidak pernah muncul di konstitusi. Ia tidak diperintah oleh
+satu orang, tetapi oleh **Kolegium Mahkota** yang memilih pemimpin, mengangkat
+wali, dan menguji calon melalui perkara-perkara yang tampak tidak berhubungan.
+Kantor tanpa anggaran, kota kembar, mahkamah bayangan, bank mahkota, legiun
+tanpa bendera, pemilu yang dibatalkan, dan dua konstitusi yang saling
+mengklaim sah membuka satu kenyataan: seluruh karier protagonis adalah ujian
+seleksi untuk kursi Wali.
+
+Sepuluh akta baru (**Kantor yang Tidak Ada**, **Kota Kembar**,
+**Mahkamah Bayangan**, **Bank Mahkota**, **Legiun Tanpa Bendera**,
+**Pemilu Terakhir**, **Raja di Balik Raja**, **Perang Konstitusi**,
+**Meja Bulat**, dan **Mahkota Tanpa Negara**) menutup perjalanan dari Ajun
+Jaksa sampai **Penjaga Peradaban Hukum**. Setiap akta memiliki empat rantai
+cabang yang bisa membuka cabang lain, bergabung kembali ke alur utama, atau
+berakhir lebih cepat. Pilihan akhir membuka sepuluh akhir berbeda, dari
+**Peradaban Hukum** sampai **Dunia Tanpa Mahkota**.
+
+## Peta Agung Delapan Saga
+
+| Saga | Akta | Fokus | Jabatan |
+| --- | --- | --- | --- |
+| I · Akar Lokal | 1–5 | Karcis pasar, koperasi, sekolah | Ajun Jaksa → Jaksa Utama Pratama |
+| II · Jaringan Nasional | 6–10 | Lelang, tambang, bencana, provinsi | Koordinator Tim Pidsus → Koordinator Reformasi Penuntutan |
+| III · Mahkota dan Kekuasaan | 11–15 | Kabinet, laut, nama, menara kaca | Direktur Penuntutan → Jaksa Agung |
+| IV · Berkas Dunia | 16–20 | Lumen Consortium, arbitrase, pulau | Jaksa Agung Republik Indonesia → Arsitek Keadilan Dunia |
+| V · Perang Bayangan | 21–26 | Kabel, kota AI, bank, deepfake | Arsitek Keadilan Dunia → Ketua Satgas Berkas Nol |
+| VI · Lingkar Sembilan | 27–32 | Kliring, pangan, legiun, cermin | Penjaga Sistem Pembayaran → Penjaga Terakhir |
+| VII · Perjanjian Nol | 33–40 | ARBITER, konvensi, orbit, pendiri | Penjaga Terakhir → Penjaga Nol |
+| VIII · Mahkota Tanpa Negara | 41–50 | Kolegium, bank, legiun, pemilu, konstitusi | Penjaga Nol → Penjaga Peradaban Hukum |
+
 ## Fitur
 
 - Alur cerita bercabang dengan konsekuensi pada **poin, integritas, dan kepemimpinan**.
@@ -123,10 +156,10 @@ Halaman unduhan: **`download.html`**
 
 APK terbaru:
 
-- Berkas: [`download/JAKSA-Penjaga-Keadilan-v7.0.0.apk`](download/JAKSA-Penjaga-Keadilan-v7.0.0.apk)
-- Versi: **7.0.0** (`versionCode 46`)
+- Berkas: [`download/JAKSA-Penjaga-Keadilan-v8.0.0.apk`](download/JAKSA-Penjaga-Keadilan-v8.0.0.apk)
+- Versi: **8.0.0** (`versionCode 47`)
 - Minimum Android: **6.0 (API 23)**
-- SHA-256: lihat [`download/JAKSA-Penjaga-Keadilan-v7.0.0.apk.sha256`](download/JAKSA-Penjaga-Keadilan-v7.0.0.apk.sha256)
+- SHA-256: lihat [`download/JAKSA-Penjaga-Keadilan-v8.0.0.apk.sha256`](download/JAKSA-Penjaga-Keadilan-v8.0.0.apk.sha256)
 
 APK saat ini ditandatangani dengan sertifikat debug untuk pengujian. Untuk distribusi publik, gunakan keystore rilis sendiri (lihat bagian **Build APK**).
 
@@ -142,7 +175,7 @@ npm run build:windows
 Hasil build:
 
 ```text
-download/JAKSA-Penjaga-Keadilan-v7.0.0-windows-x64.zip
+download/JAKSA-Penjaga-Keadilan-v8.0.0-windows-x64.zip
 ```
 
 Ekstrak ZIP, lalu jalankan `JAKSA-Penjaga-Keadilan.exe`. Progres permainan disimpan di `localStorage` Electron, dipisahkan per profil pemain. Tautan peraturan eksternal dibuka di browser default.

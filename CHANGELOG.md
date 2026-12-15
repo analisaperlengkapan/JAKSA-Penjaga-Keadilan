@@ -2,6 +2,58 @@
 
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/).
 
+## [8.0.0] - 2026-12-17
+
+### Ditambahkan
+
+- **Saga VIII: Mahkota Tanpa Negara** — sepuluh akta baru (Akta 41–50):
+  **Kantor yang Tidak Ada**, **Kota Kembar**, **Mahkamah Bayangan**,
+  **Bank Mahkota**, **Legiun Tanpa Bendera**, **Pemilu Terakhir**,
+  **Raja di Balik Raja**, **Perang Konstitusi**, **Meja Bulat**, dan
+  **Mahkota Tanpa Negara**.
+- **80 bab utama baru** dan **40 cabang baru** dalam sepuluh rantai empat
+  cabang. Setiap rantai bisa membuka cabang lain, bergabung kembali ke alur
+  utama, atau berakhir lebih cepat.
+- **50 akhir baru** (10 akhir saga dan 40 akhir cabang) serta **12 beat epilog**
+  khusus Saga VIII.
+- Sebelas tokoh baru: **Kepala Kantor Nol**, **Gubernur Kota Kembar**,
+  **Ketua Mahkamah Bayangan**, **Direktur Bank Mahkota**,
+  **Jenderal Legiun Bayangan**, **Ketua Penyelenggara Pemilu**,
+  **Wali Mahkota**, **Pendiri Kedua**, **Ratu Kecil**,
+  **Arsiparis Konstitusi**, dan **Menteri Nol**.
+- Pilihan baru di akhir Akta 40 untuk masuk ke Berkas Mahkota Tanpa Negara.
+- Plot twist utama: Kolegium Mahkota lebih tua dari republik; seluruh karier
+  protagonis adalah ujian seleksi; dua konstitusi mengklaim sah; bank dan
+  legiun adalah alat negara kedua; dan mahkota bukan orang, melainkan
+  institusi yang hidup dari ketakutan manusia.
+
+### Diubah
+
+- Statistik total menjadi **525 bab utama**, **240 cabang**, **948 keputusan**,
+  **50 akta**, **8 saga**, **341 akhir berbeda**, dan **82 beat epilog**.
+- Rantai jabatan protagonis ditata ulang agar setiap akta menyambung dari
+  jabatan sebelumnya, dari **Ajun Jaksa** sampai
+  **Jaksa Agung · Penjaga Peradaban Hukum**.
+- Tingkat kesulitan akta 41–43 menjadi **Mahkota**, akta 44–46
+  **Mahkota Agung**, akta 47–48 **Perang Mahkota**, dan akta 49–50
+  **Peradaban**.
+- Delapan akhir Saga VII tetap eksplisit dan memakai epilog sebelum layar
+  ending, sehingga tidak terpotong oleh Saga VIII.
+- `maxScore` diperbarui dari **68.192** menjadi **79.392**.
+- Kartu bab menampilkan **Jenjang berikutnya** agar kenaikan jabatan terlihat
+  alami dari tingkat bawah sampai puncak.
+
+### Diperbaiki
+
+- Semua target `next`, `after`, dan `end` divalidasi; tidak ada target
+  menggantung.
+- Seluruh 40 akhir cabang Saga VIII dapat dicapai.
+- Sepuluh akhir utama Saga VIII terverifikasi lewat pemetaan flag.
+- ID akhir duplikat dibersihkan: `legiun_menang` → `legiun_bayangan_menang`,
+  `paspor_palsu` → `paspor_kembar_palsu`, dan `mahkota_abadi` →
+  `mahkota_tetap_hidup`.
+- Posisi epilog dan akhir paksa tetap aman saat save/resume.
+
 ## [7.0.0] - 2026-12-16
 
 ### Ditambahkan

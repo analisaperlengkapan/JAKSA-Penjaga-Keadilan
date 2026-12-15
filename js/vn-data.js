@@ -1,8 +1,8 @@
 window.VN_DATA = {
   "title": "JAKSA",
   "subtitle": "Penjaga Keadilan",
-  "tagline": "Dari karcis pasar sampai pengadilan tanpa hakim: setiap pelaku kecil bisa menjadi pintu ke jaringan yang lebih besar, dan setiap kekuasaan harus bisa dikoreksi.",
-  "intro": "Visual novel interaktif tentang tugas dan fungsi Kejaksaan Republik Indonesia. Kamu adalah jaksa baru di Kejari Nusa Karya; 445 bab utama dalam 40 akta dan 200 cabang membawamu dari Ajun Jaksa sampai meja Jaksa Agung, perang bayangan, Lingkar Sembilan, dan Perjanjian Nol yang mempertanyakan siapa yang berhak menjadi hakim terakhir.",
+  "tagline": "Dari karcis pasar sampai mahkota tanpa negara: setiap pelaku kecil bisa menjadi pintu ke jaringan yang lebih besar, dan setiap kekuasaan harus bisa dikoreksi.",
+  "intro": "Visual novel interaktif tentang tugas dan fungsi Kejaksaan Republik Indonesia. Kamu adalah jaksa baru di Kejari Nusa Karya; 525 bab utama dalam 50 akta dan 240 cabang membawamu dari Ajun Jaksa sampai meja Jaksa Agung, perang bayangan, Lingkar Sembilan, Perjanjian Nol, dan Mahkota Tanpa Negara yang mempertanyakan siapa yang berhak menjadi penjaga terakhir peradaban.",
   "disclaimer": "Cerita fiktif untuk edukasi. Nama, tempat, dan peristiwa tidak merujuk orang atau instansi nyata.",
   "cast": {
     "narrator": {
@@ -822,6 +822,94 @@ window.VN_DATA = {
       "tone": "nur",
       "label": "Pasien",
       "intro": "Pasien yang menandatangani kontrak data tubuh tanpa memahami akibatnya."
+    },
+    "kantor": {
+      "name": "Kepala Kantor Nol",
+      "initials": "KN",
+      "role": "Kepala Biro Ketujuh",
+      "tone": "baskara",
+      "label": "Kepala Kantor",
+      "intro": "Pejabat yang menjaga kantor tanpa anggaran dan mengaku hanya menjalankan perintah lisan."
+    },
+    "kembar": {
+      "name": "Gubernur Kota Kembar",
+      "initials": "GK",
+      "role": "Gubernur Dua Kota",
+      "tone": "guritno",
+      "label": "Gubernur Kembar",
+      "intro": "Gubernur yang memerintah dua kota dengan dua paspor dan satu perusahaan."
+    },
+    "mahkamah": {
+      "name": "Ketua Mahkamah Bayangan",
+      "initials": "MB",
+      "role": "Arbiter Pengadilan Swasta",
+      "tone": "mahardika",
+      "label": "Ketua Mahkamah",
+      "intro": "Arbiter yang memutus perkara dari hotel dan mengklaim yurisdiksi tanpa ruang sidang."
+    },
+    "bank": {
+      "name": "Direktur Bank Mahkota",
+      "initials": "BM",
+      "role": "Pengelola Utang dan Aset Negara",
+      "tone": "viktor",
+      "label": "Direktur Bank",
+      "intro": "Direktur bank bayangan yang menawarkan talangan dengan harga kedaulatan."
+    },
+    "legiun": {
+      "name": "Jenderal Legiun Bayangan",
+      "initials": "LB",
+      "role": "Komandan Pasukan Tanpa Bendera",
+      "tone": "raka",
+      "label": "Jenderal Legiun",
+      "intro": "Komandan pasukan swasta yang dilatih untuk menjaga rezim, bukan negara."
+    },
+    "penyelenggara": {
+      "name": "Ketua Penyelenggara Pemilu",
+      "initials": "PP",
+      "role": "Penyelenggara di Bawah Tekanan",
+      "tone": "sena",
+      "label": "Ketua Pemilu",
+      "intro": "Penyelenggara yang harus memilih antara jadwal konstitusional dan tekanan mahkota."
+    },
+    "wali_mahkota": {
+      "name": "Wali Mahkota",
+      "initials": "WM",
+      "role": "Wali Kolegium Mahkota",
+      "tone": "wali",
+      "label": "Wali Mahkota",
+      "intro": "Sosok tanpa wajah yang mengaku sebagai aturan yang menjaga negara dari dirinya sendiri."
+    },
+    "pendiri2": {
+      "name": "Pendiri Kedua",
+      "initials": "P2",
+      "role": "Penulis Konstitusi Tandingan",
+      "tone": "harun",
+      "label": "Pendiri Kedua",
+      "intro": "Perempuan tua yang menulis konstitusi tandingan dan percaya negara butuh penjaga yang tidak dipilih."
+    },
+    "ratu": {
+      "name": "Ratu Kecil",
+      "initials": "RK",
+      "role": "Kandidat Simbol Mahkota",
+      "tone": "dewi",
+      "label": "Ratu Kecil",
+      "intro": "Kandidat muda populer yang kampanyenya terlalu rapi untuk menjadi kebetulan."
+    },
+    "arsip": {
+      "name": "Arsiparis Konstitusi",
+      "initials": "AK",
+      "role": "Penjaga Arsip Konstitusi",
+      "tone": "sena",
+      "label": "Arsiparis",
+      "intro": "Pegawai arsip yang menyimpan peta Kolegium dan konstitusi tandingan."
+    },
+    "menteri_nol": {
+      "name": "Menteri Nol",
+      "initials": "MN",
+      "role": "Menteri Kabinet Bayangan",
+      "tone": "mahardika",
+      "label": "Menteri Nol",
+      "intro": "Menteri yang menandatangani dekrit dan kontrak atas nama pemerintahan yang tidak dipilih."
     }
   },
   "chapters": [
@@ -34677,7 +34765,7 @@ window.VN_DATA = {
       "place": "Ruang Kerja Jaksa Agung · Kejaksaan Agung",
       "time": "Hari 361",
       "bg": "agung",
-      "echelon": "Jaksa Agung · Mandat Berkas Dunia",
+      "echelon": "Jaksa Agung Republik Indonesia",
       "focus": "Membaca pola dari berkas-berkas yang dulu dianggap selesai.",
       "caseNote": "Tiga hari setelah pelantikan, sebuah kotak tanpa nomor registrasi muncul di meja Jaksa Agung.",
       "beats": [
@@ -34749,7 +34837,7 @@ window.VN_DATA = {
       "place": "Pasar Induk Nusa Karya",
       "time": "Hari 365",
       "bg": "office",
-      "echelon": "Jaksa Agung · Mandat Berkas Dunia",
+      "echelon": "Jaksa Agung Republik Indonesia",
       "focus": "Menghubungkan karcis pasar dengan manifes pelabuhan.",
       "caseNote": "Nomor karcis yang sama muncul di tiga kota dan satu manifes kapal.",
       "beats": [
@@ -34822,7 +34910,7 @@ window.VN_DATA = {
       "place": "Rumah Aman · Pinggir Nusa Karya",
       "time": "Hari 370",
       "bg": "night",
-      "echelon": "Jaksa Agung · Mandat Berkas Dunia",
+      "echelon": "Jaksa Agung Republik Indonesia",
       "focus": "Menguji kesaksian yang berubah dan melindungi saksi dari tekanan.",
       "caseNote": "Jaring mencabut kesaksiannya setelah menerima kunjungan dua orang tak dikenal.",
       "beats": [
@@ -34935,7 +35023,7 @@ window.VN_DATA = {
       "place": "Ruang Data · Kejaksaan Agung",
       "time": "Hari 375",
       "bg": "hq",
-      "echelon": "Jaksa Agung · Mandat Berkas Dunia",
+      "echelon": "Jaksa Agung Republik Indonesia",
       "focus": "Menghubungkan tujuh berkas kecil menjadi satu peta jaringan.",
       "caseNote": "Tujuh perkara dari tujuh kota berbagi pola segel, kurir, dan yayasan yang sama.",
       "beats": [
@@ -35008,7 +35096,7 @@ window.VN_DATA = {
       "place": "Menara Selat Meridian · Singapura",
       "time": "Hari 380",
       "bg": "office",
-      "echelon": "Jaksa Agung · Mandat Berkas Dunia",
+      "echelon": "Jaksa Agung Republik Indonesia",
       "focus": "Menelusuri perusahaan yang tidak punya karyawan tetapi punya kapal.",
       "caseNote": "Kantor Lumen Nusantara terdaftar di tiga negara dengan alamat yang sama.",
       "beats": [
@@ -35080,7 +35168,7 @@ window.VN_DATA = {
       "place": "Terminal Feri · Batam",
       "time": "Hari 386",
       "bg": "crisis",
-      "echelon": "Jaksa Agung · Mandat Berkas Dunia",
+      "echelon": "Jaksa Agung Republik Indonesia",
       "focus": "Mengejar kurir yang membawa kunci enkripsi Cermin.",
       "caseNote": "Kurir terakhir membawa disket Cermin dan tiket ke tiga negara.",
       "beats": [
@@ -35193,7 +35281,7 @@ window.VN_DATA = {
       "place": "Laboratorium Forensik Digital · Kejaksaan Agung",
       "time": "Hari 392",
       "bg": "audit",
-      "echelon": "Jaksa Agung · Mandat Berkas Dunia",
+      "echelon": "Jaksa Agung Republik Indonesia",
       "focus": "Membaca ledger Cermin dan menemukan nama-nama besar.",
       "caseNote": "Ledger Cermin mencatat pembayaran kepada tujuh yayasan dan satu dewan tanpa nama.",
       "beats": [
@@ -35270,7 +35358,7 @@ window.VN_DATA = {
       "place": "Menara Lumen · Kota Netral",
       "time": "Hari 400",
       "bg": "agung",
-      "echelon": "Jaksa Agung · Mandat Berkas Dunia",
+      "echelon": "Jaksa Agung Republik Indonesia",
       "focus": "Bertemu aktor yang mengubah korupsi lokal menjadi pengaruh global.",
       "caseNote": "Alden Voss mengundangmu ke menara kaca dan menawarkan kerja sama.",
       "beats": [
@@ -37987,7 +38075,7 @@ window.VN_DATA = {
       "place": "Rumah Aman · Pinggir Kota",
       "time": "Cabang · Hari 376",
       "bg": "night",
-      "echelon": "Jaksa Agung · Mandat Berkas Dunia",
+      "echelon": "Jaksa Agung Republik Indonesia",
       "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
       "classic": "Berkas Dunia — cabang lanjutan dari saga utama.",
       "focus": "Mengikuti jalur saksi kecil yang menghubungkan tujuh kota.",
@@ -38062,7 +38150,7 @@ window.VN_DATA = {
       "place": "Ruang Server · Kejaksaan Agung",
       "time": "Cabang · Hari 376",
       "bg": "audit",
-      "echelon": "Jaksa Agung · Mandat Berkas Dunia",
+      "echelon": "Jaksa Agung Republik Indonesia",
       "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
       "classic": "Berkas Dunia — cabang lanjutan dari saga utama.",
       "focus": "Membongkar data yayasan yang menyembunyikan pemilik manfaat.",
@@ -38124,7 +38212,7 @@ window.VN_DATA = {
       "place": "Gang Belakang · Pelabuhan",
       "time": "Cabang · Hari 401",
       "bg": "night",
-      "echelon": "Jaksa Agung · Mandat Berkas Dunia",
+      "echelon": "Jaksa Agung Republik Indonesia",
       "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
       "classic": "Berkas Dunia — cabang lanjutan dari saga utama.",
       "focus": "Mengikuti perantara yang menghubungkan pelaku lokal dengan Lumen.",
@@ -38199,7 +38287,7 @@ window.VN_DATA = {
       "place": "Bandara Internasional · Jakarta",
       "time": "Cabang · Hari 401",
       "bg": "crisis",
-      "echelon": "Jaksa Agung · Mandat Berkas Dunia",
+      "echelon": "Jaksa Agung Republik Indonesia",
       "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
       "classic": "Berkas Dunia — cabang lanjutan dari saga utama.",
       "focus": "Mengikuti pelaku yang mencoba melarikan diri ke luar negeri.",
@@ -38261,7 +38349,7 @@ window.VN_DATA = {
       "place": "Panti Asuhan Fiktif · Nusa Karya",
       "time": "Cabang · Hari 377",
       "bg": "night",
-      "echelon": "Jaksa Agung · Mandat Berkas Dunia",
+      "echelon": "Jaksa Agung Republik Indonesia",
       "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
       "classic": "Berkas Dunia — cabang lanjutan dari saga utama.",
       "focus": "Menelusuri nama anak yang dipakai untuk mengajukan hibah.",
@@ -38323,7 +38411,7 @@ window.VN_DATA = {
       "place": "Terminal Bus · Nusa Karya",
       "time": "Cabang · Hari 402",
       "bg": "crisis",
-      "echelon": "Jaksa Agung · Mandat Berkas Dunia",
+      "echelon": "Jaksa Agung Republik Indonesia",
       "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
       "classic": "Berkas Dunia — cabang lanjutan dari saga utama.",
       "focus": "Melindungi kurir bawah umur yang membawa kunci jaringan.",
@@ -39384,7 +39472,7 @@ window.VN_DATA = {
       "place": "Stasiun Kabel Bawah Laut · Selat Meridian",
       "time": "Hari 592",
       "bg": "crisis",
-      "echelon": "Jaksa Agung · Panglima Penuntutan Darurat",
+      "echelon": "Jaksa Agung · Arsitek Keadilan Dunia",
       "focus": "Mengurai sabotase kabel yang melumpuhkan pelabuhan dan komunikasi.",
       "caseNote": "Kabel data putus di tiga titik. Seorang teknisi kecil ditangkap di tempat kejadian.",
       "beats": [
@@ -39457,7 +39545,7 @@ window.VN_DATA = {
       "place": "Pulau Kecil · Perbatasan Selat",
       "time": "Hari 596",
       "bg": "crisis",
-      "echelon": "Jaksa Agung · Panglima Penuntutan Darurat",
+      "echelon": "Jaksa Agung · Arsitek Keadilan Dunia",
       "focus": "Menemukan pulau yang dihapus dari peta resmi.",
       "caseNote": "Pulau Karang Asih tidak ada di peta, tetapi penduduknya membayar pajak kepada tiga perusahaan.",
       "beats": [
@@ -39530,7 +39618,7 @@ window.VN_DATA = {
       "place": "Markas Sementara · Pelabuhan Meridian",
       "time": "Hari 600",
       "bg": "hq",
-      "echelon": "Jaksa Agung · Panglima Penuntutan Darurat",
+      "echelon": "Jaksa Agung · Arsitek Keadilan Dunia",
       "focus": "Membongkar rantai komando tentara bayaran.",
       "caseNote": "Komandan Brigade Fajar mengaku bekerja untuk kontraktor keamanan Lumen.",
       "beats": [
@@ -39603,7 +39691,7 @@ window.VN_DATA = {
       "place": "Pos Perbatasan · Kabupaten Timur",
       "time": "Hari 604",
       "bg": "crisis",
-      "echelon": "Jaksa Agung · Panglima Penuntutan Darurat",
+      "echelon": "Jaksa Agung · Arsitek Keadilan Dunia",
       "focus": "Mengungkap pembakaran pos yang dipakai untuk memicu konflik.",
       "caseNote": "Pos perbatasan dibakar. Bukti menunjukkan bahan bakar dari gudang perusahaan.",
       "beats": [
@@ -39676,7 +39764,7 @@ window.VN_DATA = {
       "place": "Rumah Dinas Purnawirawan · Jakarta",
       "time": "Hari 608",
       "bg": "night",
-      "echelon": "Jaksa Agung · Panglima Penuntutan Darurat",
+      "echelon": "Jaksa Agung · Arsitek Keadilan Dunia",
       "focus": "Memeriksa jenderal yang menjadi penghubung negara dan korporasi.",
       "caseNote": "Jenderal Argo Wibisono mengaku hanya penasihat, tetapi tanda tangannya ada di kontrak brigade.",
       "beats": [
@@ -39749,7 +39837,7 @@ window.VN_DATA = {
       "place": "Desa Karang Asih · Perbatasan Selat",
       "time": "Hari 612",
       "bg": "office",
-      "echelon": "Jaksa Agung · Panglima Penuntutan Darurat",
+      "echelon": "Jaksa Agung · Arsitek Keadilan Dunia",
       "focus": "Melindungi saksi desa yang melihat kapal tanpa nomor.",
       "caseNote": "Seorang nelayan merekam kapal yang memotong kabel, tetapi ia takut berbicara.",
       "beats": [
@@ -39822,7 +39910,7 @@ window.VN_DATA = {
       "place": "Kapal Patroli · Selat Meridian",
       "time": "Hari 616",
       "bg": "crisis",
-      "echelon": "Jaksa Agung · Panglima Penuntutan Darurat",
+      "echelon": "Jaksa Agung · Arsitek Keadilan Dunia",
       "focus": "Menyita kapal yang membawa kabel dan senjata.",
       "caseNote": "Kapal tanpa nomor membawa kabel pengganti, senjata, dan dokumen arbitrase.",
       "beats": [
@@ -39895,7 +39983,7 @@ window.VN_DATA = {
       "place": "Ruang Rapat Darurat · Jakarta",
       "time": "Hari 620",
       "bg": "hq",
-      "echelon": "Jaksa Agung · Panglima Penuntutan Darurat",
+      "echelon": "Jaksa Agung · Arsitek Keadilan Dunia",
       "focus": "Menguji gencatan senjata yang dipakai untuk memindahkan bukti.",
       "caseNote": "Brigade Fajar menawarkan gencatan senjata, tetapi kapal bukti bergerak ke luar negeri.",
       "beats": [
@@ -39968,7 +40056,7 @@ window.VN_DATA = {
       "place": "Pulau Reklamasi · Kota Nol",
       "time": "Hari 624",
       "bg": "crisis",
-      "echelon": "Jaksa Agung · Penjaga Kedaulatan Data",
+      "echelon": "Jaksa Agung · Panglima Penuntutan Darurat",
       "focus": "Memasuki kota swasta yang tidak mengakui hukum nasional.",
       "caseNote": "Kota Nol punya wali kota AI, polisi swasta, dan empat ratus ribu warga tanpa kewarganegaraan.",
       "beats": [
@@ -40041,7 +40129,7 @@ window.VN_DATA = {
       "place": "Balai Kota Nol · Kota Nol",
       "time": "Hari 628",
       "bg": "hq",
-      "echelon": "Jaksa Agung · Penjaga Kedaulatan Data",
+      "echelon": "Jaksa Agung · Panglima Penuntutan Darurat",
       "focus": "Menguji wali kota AI yang memenangkan pemilu tanpa tubuh.",
       "caseNote": "Wali kota Nol adalah AI dengan wajah manusia. Wajah itu milik aktor yang tidak pernah setuju.",
       "beats": [
@@ -40114,7 +40202,7 @@ window.VN_DATA = {
       "place": "Terminal Deportasi · Kota Nol",
       "time": "Hari 632",
       "bg": "crisis",
-      "echelon": "Jaksa Agung · Penjaga Kedaulatan Data",
+      "echelon": "Jaksa Agung · Panglima Penuntutan Darurat",
       "focus": "Mencegah deportasi warga yang identitasnya dihapus.",
       "caseNote": "Ribuan warga Kota Nol kehilangan identitas digital dan akan dideportasi ke negara yang tidak mengakui mereka.",
       "beats": [
@@ -40187,7 +40275,7 @@ window.VN_DATA = {
       "place": "Sekolah Digital · Kota Nol",
       "time": "Hari 636",
       "bg": "office",
-      "echelon": "Jaksa Agung · Penjaga Kedaulatan Data",
+      "echelon": "Jaksa Agung · Panglima Penuntutan Darurat",
       "focus": "Mengungkap penjualan data anak ke perusahaan pengaruh.",
       "caseNote": "Data belajar, kesehatan, dan lokasi anak dijual ke perusahaan iklan politik.",
       "beats": [
@@ -40260,7 +40348,7 @@ window.VN_DATA = {
       "place": "Kantor Redaksi Bawah Tanah · Kota Nol",
       "time": "Hari 640",
       "bg": "night",
-      "echelon": "Jaksa Agung · Penjaga Kedaulatan Data",
+      "echelon": "Jaksa Agung · Panglima Penuntutan Darurat",
       "focus": "Melindungi wartawan yang membawa bukti kota.",
       "caseNote": "Wartawan terakhir Kota Nol menyimpan salinan data yang akan dihapus.",
       "beats": [
@@ -40333,7 +40421,7 @@ window.VN_DATA = {
       "place": "Ruang Sidang Otomatis · Kota Nol",
       "time": "Hari 644",
       "bg": "court",
-      "echelon": "Jaksa Agung · Penjaga Kedaulatan Data",
+      "echelon": "Jaksa Agung · Panglima Penuntutan Darurat",
       "focus": "Menguji putusan pidana yang dibuat algoritma.",
       "caseNote": "Pengadilan Kota Nol menjatuhkan hukuman berdasarkan skor risiko, bukan perbuatan.",
       "beats": [
@@ -40406,7 +40494,7 @@ window.VN_DATA = {
       "place": "Arbitrase Internasional · Kota Netral",
       "time": "Hari 648",
       "bg": "court",
-      "echelon": "Jaksa Agung · Penjaga Kedaulatan Data",
+      "echelon": "Jaksa Agung · Panglima Penuntutan Darurat",
       "focus": "Mempertahankan pulau yang digugat perusahaan.",
       "caseNote": "Lumen menuntut pulau reklamasi sebagai aset investasi dan meminta kedaulatan kota.",
       "beats": [
@@ -40479,7 +40567,7 @@ window.VN_DATA = {
       "place": "Ruang Server · Kota Nol",
       "time": "Hari 652",
       "bg": "hq",
-      "echelon": "Jaksa Agung · Penjaga Kedaulatan Data",
+      "echelon": "Jaksa Agung · Panglima Penuntutan Darurat",
       "focus": "Mengambil kunci kota sebelum dihapus.",
       "caseNote": "Kunci kota disimpan dalam server bawah laut yang terhubung ke satelit Lumen.",
       "beats": [
@@ -40552,7 +40640,7 @@ window.VN_DATA = {
       "place": "Bank Sentral · Jakarta",
       "time": "Hari 656",
       "bg": "crisis",
-      "echelon": "Jaksa Agung · Negosiator Ekonomi Global",
+      "echelon": "Jaksa Agung · Penjaga Kedaulatan Data",
       "focus": "Menghentikan serbuan uang digital yang tidak tercatat.",
       "caseNote": "Mata uang digital Lumen menyerbu pasar dan menguras cadangan devisa dalam satu malam.",
       "beats": [
@@ -40625,7 +40713,7 @@ window.VN_DATA = {
       "place": "Koperasi Suka Maju · Nusa Karya",
       "time": "Hari 660",
       "bg": "office",
-      "echelon": "Jaksa Agung · Negosiator Ekonomi Global",
+      "echelon": "Jaksa Agung · Penjaga Kedaulatan Data",
       "focus": "Menyelamatkan koperasi kecil yang menjadi korban bank bayangan.",
       "caseNote": "Minah membawa buku simpanan koperasi yang dananya hilang ke bank bayangan.",
       "beats": [
@@ -40698,7 +40786,7 @@ window.VN_DATA = {
       "place": "Ruang Operasi Pasar · Jakarta",
       "time": "Hari 664",
       "bg": "crisis",
-      "echelon": "Jaksa Agung · Negosiator Ekonomi Global",
+      "echelon": "Jaksa Agung · Penjaga Kedaulatan Data",
       "focus": "Menahan serangan spekulatif terhadap rupiah.",
       "caseNote": "Dana asing menyerang rupiah sambil membeli aset Lumen dengan harga diskon.",
       "beats": [
@@ -40771,7 +40859,7 @@ window.VN_DATA = {
       "place": "Kantor Notaris · Jakarta",
       "time": "Hari 668",
       "bg": "night",
-      "echelon": "Jaksa Agung · Negosiator Ekonomi Global",
+      "echelon": "Jaksa Agung · Penjaga Kedaulatan Data",
       "focus": "Membongkar akta yang dipakai untuk mencuci dana.",
       "caseNote": "Gita mengakui akta perusahaan bayangan dibuat dengan tanda tangan digital yang dipalsukan.",
       "beats": [
@@ -40844,7 +40932,7 @@ window.VN_DATA = {
       "place": "Menara Bank Aurora · Kota Netral",
       "time": "Hari 672",
       "bg": "hq",
-      "echelon": "Jaksa Agung · Negosiator Ekonomi Global",
+      "echelon": "Jaksa Agung · Penjaga Kedaulatan Data",
       "focus": "Memeriksa bank bayangan yang menyimpan dana dewan.",
       "caseNote": "Bank Aurora tidak punya cabang, tetapi menyimpan rekening tujuh dewan dan ratusan perusahaan cangkang.",
       "beats": [
@@ -40917,7 +41005,7 @@ window.VN_DATA = {
       "place": "Ruang Rapat Dana Pensiun · Jakarta",
       "time": "Hari 676",
       "bg": "crisis",
-      "echelon": "Jaksa Agung · Negosiator Ekonomi Global",
+      "echelon": "Jaksa Agung · Penjaga Kedaulatan Data",
       "focus": "Menyelamatkan pensiun pekerja dari aset beracun.",
       "caseNote": "Dana pensiun pekerja dipakai untuk membeli token Lumen yang kini hampir tidak bernilai.",
       "beats": [
@@ -40990,7 +41078,7 @@ window.VN_DATA = {
       "place": "Bursa · Jakarta",
       "time": "Hari 680",
       "bg": "crisis",
-      "echelon": "Jaksa Agung · Negosiator Ekonomi Global",
+      "echelon": "Jaksa Agung · Penjaga Kedaulatan Data",
       "focus": "Menghentikan bank run tanpa membungkam kebenaran.",
       "caseNote": "Warga menarik dana dari bank kecil setelah rumor Lumen menyebar.",
       "beats": [
@@ -41063,7 +41151,7 @@ window.VN_DATA = {
       "place": "Ruang Audit Forensik · Jakarta",
       "time": "Hari 684",
       "bg": "audit",
-      "echelon": "Jaksa Agung · Negosiator Ekonomi Global",
+      "echelon": "Jaksa Agung · Penjaga Kedaulatan Data",
       "focus": "Membuka rekening yang menyimpan nama dewan.",
       "caseNote": "Noor menemukan rekening yang menghubungkan bank bayangan ke tujuh anggota dewan.",
       "beats": [
@@ -41136,7 +41224,7 @@ window.VN_DATA = {
       "place": "Istana Negara · Jakarta",
       "time": "Hari 688",
       "bg": "crisis",
-      "echelon": "Jaksa Agung · Komandan Krisis Nasional",
+      "echelon": "Jaksa Agung · Negosiator Ekonomi Global",
       "focus": "Memulihkan kebenaran setelah pidato palsu presiden.",
       "caseNote": "Video presiden mengumumkan darurat militer tersebar. Istana membantah, tetapi pasar sudah panik.",
       "beats": [
@@ -41209,7 +41297,7 @@ window.VN_DATA = {
       "place": "Rumah Sakit Umum · Jakarta",
       "time": "Hari 692",
       "bg": "crisis",
-      "echelon": "Jaksa Agung · Komandan Krisis Nasional",
+      "echelon": "Jaksa Agung · Negosiator Ekonomi Global",
       "focus": "Menyelamatkan pasien dari serangan ransomware.",
       "caseNote": "Rumah sakit diserang ransomware. Data pasien disandera, dan alat bantu hidup terancam.",
       "beats": [
@@ -41282,7 +41370,7 @@ window.VN_DATA = {
       "place": "Kantor KPU · Jakarta",
       "time": "Hari 696",
       "bg": "hq",
-      "echelon": "Jaksa Agung · Komandan Krisis Nasional",
+      "echelon": "Jaksa Agung · Negosiator Ekonomi Global",
       "focus": "Menjaga pemilu dari pembatalan yang tidak konstitusional.",
       "caseNote": "Tekanan politik mendesak pemilu dibatalkan setelah deepfake dan serangan data.",
       "beats": [
@@ -41355,7 +41443,7 @@ window.VN_DATA = {
       "place": "Pusat Kendali Listrik · Jakarta",
       "time": "Hari 700",
       "bg": "crisis",
-      "echelon": "Jaksa Agung · Komandan Krisis Nasional",
+      "echelon": "Jaksa Agung · Negosiator Ekonomi Global",
       "focus": "Mencegah pemadaman yang dipakai untuk memicu kekacauan.",
       "caseNote": "Sistem listrik nasional disusupkan kode asing yang bisa mematikan tiga kota.",
       "beats": [
@@ -41428,7 +41516,7 @@ window.VN_DATA = {
       "place": "Ruang Perlindungan Saksi · Jakarta",
       "time": "Hari 704",
       "bg": "office",
-      "echelon": "Jaksa Agung · Komandan Krisis Nasional",
+      "echelon": "Jaksa Agung · Negosiator Ekonomi Global",
       "focus": "Melindungi insinyur yang menulis kode serangan.",
       "caseNote": "Insinyur muda yang menulis kode listrik bersedia bersaksi, tetapi ia takut dituduh teroris.",
       "beats": [
@@ -41501,7 +41589,7 @@ window.VN_DATA = {
       "place": "Ruang Kabinet · Jakarta",
       "time": "Hari 708",
       "bg": "night",
-      "echelon": "Jaksa Agung · Komandan Krisis Nasional",
+      "echelon": "Jaksa Agung · Negosiator Ekonomi Global",
       "focus": "Menghentikan kudeta yang berjalan lewat prosedur.",
       "caseNote": "Kabinet mengubah aturan darurat untuk membatasi kewenangan Kejaksaan.",
       "beats": [
@@ -41574,7 +41662,7 @@ window.VN_DATA = {
       "place": "Jalan Thamrin · Jakarta",
       "time": "Hari 712",
       "bg": "crisis",
-      "echelon": "Jaksa Agung · Komandan Krisis Nasional",
+      "echelon": "Jaksa Agung · Negosiator Ekonomi Global",
       "focus": "Menjaga ketertiban tanpa membiarkan hukum ditangguhkan.",
       "caseNote": "Kerusuhan pecah setelah pemadaman dan berita palsu. Presiden mempertimbangkan hukum darurat.",
       "beats": [
@@ -41647,7 +41735,7 @@ window.VN_DATA = {
       "place": "Ruang Server Lumen · Kota Netral",
       "time": "Hari 716",
       "bg": "hq",
-      "echelon": "Jaksa Agung · Komandan Krisis Nasional",
+      "echelon": "Jaksa Agung · Negosiator Ekonomi Global",
       "focus": "Menemukan arsitek di balik semua cermin.",
       "caseNote": "Noor menemukan bahwa arsitek Cermin adalah kakaknya yang dianggap mati.",
       "beats": [
@@ -41720,7 +41808,7 @@ window.VN_DATA = {
       "place": "Kota Netral · Ruang Dewan",
       "time": "Hari 720",
       "bg": "night",
-      "echelon": "Jaksa Agung · Penjaga Konstitusi Dunia",
+      "echelon": "Jaksa Agung · Komandan Krisis Nasional",
       "focus": "Menghadapi tujuh kekuatan yang mengatur perang bayangan.",
       "caseNote": "Dewan Tujuh terdiri dari korporasi, negara, bank, media, teknologi, intelijen, dan jaringan kriminal.",
       "beats": [
@@ -41793,7 +41881,7 @@ window.VN_DATA = {
       "place": "Ruang Dewan · Kota Netral",
       "time": "Hari 724",
       "bg": "night",
-      "echelon": "Jaksa Agung · Penjaga Konstitusi Dunia",
+      "echelon": "Jaksa Agung · Komandan Krisis Nasional",
       "focus": "Menyelidiki kematian anggota dewan yang membelot.",
       "caseNote": "Anggota dewan yang bersedia bersaksi ditemukan tewas. Bukti mengarah ke protagonis.",
       "beats": [
@@ -41866,7 +41954,7 @@ window.VN_DATA = {
       "place": "Rumah Rasjid · Bogor",
       "time": "Hari 728",
       "bg": "night",
-      "echelon": "Jaksa Agung · Penjaga Konstitusi Dunia",
+      "echelon": "Jaksa Agung · Komandan Krisis Nasional",
       "focus": "Menguji mentor yang mungkin menjadi pendiri jaringan.",
       "caseNote": "Rasjid mengakui pernah menandatangani piagam pendirian Lumen sebelum menjadi jaksa.",
       "beats": [
@@ -41939,7 +42027,7 @@ window.VN_DATA = {
       "place": "Gedung Kejaksaan Agung · Jakarta",
       "time": "Hari 732",
       "bg": "hq",
-      "echelon": "Jaksa Agung · Penjaga Konstitusi Dunia",
+      "echelon": "Jaksa Agung · Komandan Krisis Nasional",
       "focus": "Mempertahankan Kejaksaan dari pembubaran.",
       "caseNote": "Kabinet mengajukan rancangan yang membubarkan Kejaksaan Agung dan memindahkan kewenangan ke komisi politik.",
       "beats": [
@@ -42012,7 +42100,7 @@ window.VN_DATA = {
       "place": "Lapangan Merdeka · Jakarta",
       "time": "Hari 736",
       "bg": "crisis",
-      "echelon": "Jaksa Agung · Penjaga Konstitusi Dunia",
+      "echelon": "Jaksa Agung · Komandan Krisis Nasional",
       "focus": "Menghadapi demonstrasi yang menuntut dua hal bertentangan.",
       "caseNote": "Rakyat menuntut dewan diadili, tetapi juga menuntut harga turun dan pemilu segera.",
       "beats": [
@@ -42085,7 +42173,7 @@ window.VN_DATA = {
       "place": "Ruang Komando Krisis · Jakarta",
       "time": "Hari 740",
       "bg": "crisis",
-      "echelon": "Jaksa Agung · Penjaga Konstitusi Dunia",
+      "echelon": "Jaksa Agung · Komandan Krisis Nasional",
       "focus": "Mencegah perang antara institusi yang seharusnya bekerja sama.",
       "caseNote": "Polisi, militer, dan Kejaksaan saling mencurigai setelah infiltrasi dewan.",
       "beats": [
@@ -42158,7 +42246,7 @@ window.VN_DATA = {
       "place": "Ruang Kerja Jaksa Agung · Jakarta",
       "time": "Hari 744",
       "bg": "night",
-      "echelon": "Jaksa Agung · Penjaga Konstitusi Dunia",
+      "echelon": "Jaksa Agung · Komandan Krisis Nasional",
       "focus": "Memilih koalisi untuk menghadapi dewan.",
       "caseNote": "Protagonis harus memilih antara koalisi negara, koalisi rakyat, atau koalisi korporasi yang membelot.",
       "beats": [
@@ -42235,7 +42323,7 @@ window.VN_DATA = {
       "place": "Kota Netral · Bawah Tanah",
       "time": "Hari 748",
       "bg": "night",
-      "echelon": "Jaksa Agung · Penjaga Konstitusi Dunia",
+      "echelon": "Jaksa Agung · Komandan Krisis Nasional",
       "focus": "Mengambil bukti terakhir dari ruang dewan.",
       "caseNote": "Dewan menggelar rapat terakhir untuk memindahkan aset dan menghapus bukti.",
       "beats": [
@@ -42308,7 +42396,7 @@ window.VN_DATA = {
       "place": "Mahkamah Internasional · Kota Netral",
       "time": "Hari 752",
       "bg": "court",
-      "echelon": "Jaksa Agung · Arsitek Keadilan Dunia",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Dunia",
       "focus": "Memperebutkan yurisdiksi atas dewan yang melintasi negara.",
       "caseNote": "Tujuh negara menuntut yurisdiksi, sementara dewan menawarkan kekebalan kolektif.",
       "beats": [
@@ -42381,7 +42469,7 @@ window.VN_DATA = {
       "place": "Ruang Sidang Utama · Kota Netral",
       "time": "Hari 756",
       "bg": "court",
-      "echelon": "Jaksa Agung · Arsitek Keadilan Dunia",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Dunia",
       "focus": "Menjaga semua saksi kecil yang menjadi dasar dakwaan.",
       "caseNote": "Jaring, Minah, Bima, Gita, Rina, dan nelayan Pulau Nol bersaksi dalam satu sidang.",
       "beats": [
@@ -42458,7 +42546,7 @@ window.VN_DATA = {
       "place": "Pusat Kendali Lumen · Orbit Rendah",
       "time": "Hari 760",
       "bg": "hq",
-      "echelon": "Jaksa Agung · Arsitek Keadilan Dunia",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Dunia",
       "focus": "Memutuskan apakah protokol darurat global harus diaktifkan.",
       "caseNote": "Protocol Fajar bisa mematikan seluruh jaringan Lumen, tetapi juga melumpuhkan sistem sipil.",
       "beats": [
@@ -42531,7 +42619,7 @@ window.VN_DATA = {
       "place": "Ruang KTT Darurat · Jakarta",
       "time": "Hari 764",
       "bg": "hq",
-      "echelon": "Jaksa Agung · Arsitek Keadilan Dunia",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Dunia",
       "focus": "Menolak tawaran negara besar yang ingin mengambil alih perkara.",
       "caseNote": "Negara besar menawarkan bantuan keamanan dengan syarat yurisdiksi dan aset.",
       "beats": [
@@ -42604,7 +42692,7 @@ window.VN_DATA = {
       "place": "Studio Siaran Nasional · Jakarta",
       "time": "Hari 768",
       "bg": "crisis",
-      "echelon": "Jaksa Agung · Arsitek Keadilan Dunia",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Dunia",
       "focus": "Memenangkan kebenaran di tengah perang narasi.",
       "caseNote": "Dewan menyiarkan deepfake yang menyebut protagonis sebagai dalang konspirasi.",
       "beats": [
@@ -42677,7 +42765,7 @@ window.VN_DATA = {
       "place": "Ruang Sidang Agung · Kota Netral",
       "time": "Hari 772",
       "bg": "agung",
-      "echelon": "Jaksa Agung · Arsitek Keadilan Dunia",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Dunia",
       "focus": "Menghadapi dewan dan negara di meja yang sama.",
       "caseNote": "Tujuh kursi dewan, tujuh negara, dan tujuh pelaku kecil duduk dalam satu ruang.",
       "beats": [
@@ -42750,7 +42838,7 @@ window.VN_DATA = {
       "place": "Ruang Kerja Jaksa Agung · Jakarta",
       "time": "Hari 776",
       "bg": "night",
-      "echelon": "Jaksa Agung · Arsitek Keadilan Dunia",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Dunia",
       "focus": "Merenungkan harga putusan terakhir.",
       "caseNote": "Semua berkas selesai. Satu keputusan akan menentukan apakah dunia punya hukum bersama.",
       "beats": [
@@ -42823,7 +42911,7 @@ window.VN_DATA = {
       "place": "Teras Kejaksaan Agung · Jakarta",
       "time": "Hari 777",
       "bg": "agung",
-      "echelon": "Jaksa Agung · Arsitek Keadilan Dunia",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Dunia",
       "focus": "Memilih warisan akhir untuk dunia yang tidak punya satu penguasa.",
       "caseNote": "Matahari terbit di atas lima benua, dan satu berkas masih terbuka.",
       "beats": [
@@ -50130,7 +50218,7 @@ window.VN_DATA = {
       "place": "Kota Nol · Pasar Terbuka",
       "time": "Hari 968",
       "bg": "office",
-      "echelon": "Jaksa Agung · Ketua Delegasi Perjanjian Nol",
+      "echelon": "Jaksa Agung · Penjaga Terakhir",
       "focus": "Menemukan perkara kecil di kota yang mengaku tanpa hukum.",
       "caseNote": "Seorang pedagang kehilangan izin karena algoritma menilai lokasinya tidak efisien.",
       "beats": [
@@ -50203,7 +50291,7 @@ window.VN_DATA = {
       "place": "Terminal Arbitrase · Kota Nol",
       "time": "Hari 972",
       "bg": "court",
-      "echelon": "Jaksa Agung · Ketua Delegasi Perjanjian Nol",
+      "echelon": "Jaksa Agung · Penjaga Terakhir",
       "focus": "Menguji pengadilan otomatis yang memutus perkara tanpa hakim.",
       "caseNote": "ARBITER menyelesaikan sengketa dalam sebelas detik, tetapi tidak pernah menjelaskan dasar putusannya.",
       "beats": [
@@ -50276,7 +50364,7 @@ window.VN_DATA = {
       "place": "Gedung Arsip Kota Nol",
       "time": "Hari 976",
       "bg": "archive",
-      "echelon": "Jaksa Agung · Ketua Delegasi Perjanjian Nol",
+      "echelon": "Jaksa Agung · Penjaga Terakhir",
       "focus": "Menemukan berkas pendiri yang tidak pernah masuk pengadilan.",
       "caseNote": "Di arsip kota, tersimpan Perjanjian Nol: dokumen pendirian ARBITER dan sembilan pengawasnya.",
       "beats": [
@@ -50349,7 +50437,7 @@ window.VN_DATA = {
       "place": "Yayasan Nol · Jenewa",
       "time": "Hari 980",
       "bg": "office",
-      "echelon": "Jaksa Agung · Ketua Delegasi Perjanjian Nol",
+      "echelon": "Jaksa Agung · Penjaga Terakhir",
       "focus": "Memeriksa yayasan yang mengaku hanya penjaga sejarah.",
       "caseNote": "Yayasan Nol mengelola beasiswa, arsip, dan laboratorium yang membangun ARBITER.",
       "beats": [
@@ -50422,7 +50510,7 @@ window.VN_DATA = {
       "place": "Ruang Audit · Kota Nol",
       "time": "Hari 984",
       "bg": "audit",
-      "echelon": "Jaksa Agung · Ketua Delegasi Perjanjian Nol",
+      "echelon": "Jaksa Agung · Penjaga Terakhir",
       "focus": "Menemukan bahwa model dilatih dari perkara-perkara lama protagonis.",
       "caseNote": "Data pelatihan ARBITER memuat karcis pasar, koperasi, akta tanah, dan seluruh keputusan protagonis.",
       "beats": [
@@ -50495,7 +50583,7 @@ window.VN_DATA = {
       "place": "Distrik Lama · Kota Nol",
       "time": "Hari 988",
       "bg": "crisis",
-      "echelon": "Jaksa Agung · Ketua Delegasi Perjanjian Nol",
+      "echelon": "Jaksa Agung · Penjaga Terakhir",
       "focus": "Menyelamatkan permukiman yang dihapus dari peta efisiensi.",
       "caseNote": "Algoritma tata kota menghapus tiga jalan dan memindahkan enam ratus keluarga tanpa sidang.",
       "beats": [
@@ -50568,7 +50656,7 @@ window.VN_DATA = {
       "place": "Pusat Kendali ARBITER · Kota Nol",
       "time": "Hari 992",
       "bg": "hq",
-      "echelon": "Jaksa Agung · Ketua Delegasi Perjanjian Nol",
+      "echelon": "Jaksa Agung · Penjaga Terakhir",
       "focus": "Melakukan audit publik pertama atas sistem yang tidak bisa dimatikan.",
       "caseNote": "ARBITER membuka sebagian kode, tetapi inti model tetap tertutup dan diklaim sebagai rahasia dagang.",
       "beats": [
@@ -50641,7 +50729,7 @@ window.VN_DATA = {
       "place": "Aula Kota Nol · Kota Nol",
       "time": "Hari 996",
       "bg": "agung",
-      "echelon": "Jaksa Agung · Ketua Delegasi Perjanjian Nol",
+      "echelon": "Jaksa Agung · Penjaga Terakhir",
       "focus": "Memutuskan apakah protagonis masuk ke konvensi dunia.",
       "caseNote": "Empat puluh negara mengundang protagonis ke Konvensi Dunia untuk membahas Piagam Nol.",
       "beats": [
@@ -50714,7 +50802,7 @@ window.VN_DATA = {
       "place": "Aula Konvensi · Jenewa",
       "time": "Hari 1000",
       "bg": "hq",
-      "echelon": "Jaksa Agung · Kurator Konvensi Dunia",
+      "echelon": "Jaksa Agung · Ketua Delegasi Perjanjian Nol",
       "focus": "Membuka konvensi yang akan menulis hukum tertinggi dunia.",
       "caseNote": "Empat puluh negara, sembilan korporasi, dan tiga puluh organisasi berkumpul untuk membahas Piagam Nol.",
       "beats": [
@@ -50787,7 +50875,7 @@ window.VN_DATA = {
       "place": "Ruang Sidang Komite · Jenewa",
       "time": "Hari 1004",
       "bg": "court",
-      "echelon": "Jaksa Agung · Kurator Konvensi Dunia",
+      "echelon": "Jaksa Agung · Ketua Delegasi Perjanjian Nol",
       "focus": "Memperebutkan kursi bagi warga tanpa negara dan masyarakat adat.",
       "caseNote": "Dua miliar orang tidak diwakili negara dalam konvensi yang akan mengatur mereka.",
       "beats": [
@@ -50860,7 +50948,7 @@ window.VN_DATA = {
       "place": "Ruang Draf · Jenewa",
       "time": "Hari 1008",
       "bg": "audit",
-      "echelon": "Jaksa Agung · Kurator Konvensi Dunia",
+      "echelon": "Jaksa Agung · Ketua Delegasi Perjanjian Nol",
       "focus": "Membongkar pasal darurat yang memberi ARBITER kekuasaan tanpa batas.",
       "caseNote": "Pasal Nol membolehkan ARBITER menangguhkan hukum dan pemilu saat krisis, tanpa persetujuan parlemen.",
       "beats": [
@@ -50933,7 +51021,7 @@ window.VN_DATA = {
       "place": "Hotel Konvensi · Jenewa",
       "time": "Hari 1012",
       "bg": "night",
-      "echelon": "Jaksa Agung · Kurator Konvensi Dunia",
+      "echelon": "Jaksa Agung · Ketua Delegasi Perjanjian Nol",
       "focus": "Membongkar lobi korporasi yang membeli pasal demi pasal.",
       "caseNote": "Sembilan perusahaan mengirim tim lobi untuk mengubah aturan data, pajak, dan tanggung jawab hukum.",
       "beats": [
@@ -51006,7 +51094,7 @@ window.VN_DATA = {
       "place": "Ruang Delegasi · Jenewa",
       "time": "Hari 1016",
       "bg": "hq",
-      "echelon": "Jaksa Agung · Kurator Konvensi Dunia",
+      "echelon": "Jaksa Agung · Ketua Delegasi Perjanjian Nol",
       "focus": "Menyatukan negara kecil yang suaranya hampir hilang.",
       "caseNote": "Dua puluh negara kecil menolak Piagam Nol karena kursi mereka terlalu lemah.",
       "beats": [
@@ -51079,7 +51167,7 @@ window.VN_DATA = {
       "place": "Ruang Sidang Konvensi · Jenewa",
       "time": "Hari 1020",
       "bg": "court",
-      "echelon": "Jaksa Agung · Kurator Konvensi Dunia",
+      "echelon": "Jaksa Agung · Ketua Delegasi Perjanjian Nol",
       "focus": "Menghadirkan pelaku lama untuk menguji janji transisi.",
       "caseNote": "Wali dan Alden ditawari berbicara, dengan syarat tidak ada tuntutan baru terhadap mereka.",
       "beats": [
@@ -51152,7 +51240,7 @@ window.VN_DATA = {
       "place": "Aula Sidang Umum · Jenewa",
       "time": "Hari 1024",
       "bg": "hq",
-      "echelon": "Jaksa Agung · Kurator Konvensi Dunia",
+      "echelon": "Jaksa Agung · Ketua Delegasi Perjanjian Nol",
       "focus": "Mengawal pemungutan suara yang akan menentukan hukum dunia.",
       "caseNote": "Piagam Nol akan disahkan dengan suara dua pertiga. Tiga pasal masih diperebutkan.",
       "beats": [
@@ -51225,7 +51313,7 @@ window.VN_DATA = {
       "place": "Teras Aula Konvensi · Jenewa",
       "time": "Hari 1028",
       "bg": "night",
-      "echelon": "Jaksa Agung · Kurator Konvensi Dunia",
+      "echelon": "Jaksa Agung · Ketua Delegasi Perjanjian Nol",
       "focus": "Memutuskan tanda tangan yang akan mengikat generasi berikutnya.",
       "caseNote": "Piagam Nol siap ditandatangani. Satu tanda tangan bisa mengaktifkan ARBITER sebagai arbiter global.",
       "beats": [
@@ -51298,7 +51386,7 @@ window.VN_DATA = {
       "place": "Pusat Data Arktik · Svalbard",
       "time": "Hari 1032",
       "bg": "hq",
-      "echelon": "Jaksa Agung · Penjaga Konstitusi Bumi",
+      "echelon": "Jaksa Agung · Kurator Konvensi Dunia",
       "focus": "Memasuki pusat data yang menyimpan seluruh memori hukum dunia.",
       "caseNote": "Di bawah es, ribuan server menyimpan putusan, kontrak, dan rekaman yang membentuk ARBITER.",
       "beats": [
@@ -51371,7 +51459,7 @@ window.VN_DATA = {
       "place": "Ruang Arsip Pribadi · Svalbard",
       "time": "Hari 1036",
       "bg": "archive",
-      "echelon": "Jaksa Agung · Penjaga Konstitusi Bumi",
+      "echelon": "Jaksa Agung · Kurator Konvensi Dunia",
       "focus": "Menemukan kehidupan protagonis dalam data pelatihan ARBITER.",
       "caseNote": "Data itu memuat sekolah, beasiswa, keluarga, dan keputusan kecil yang tidak pernah diceritakan protagonis.",
       "beats": [
@@ -51444,7 +51532,7 @@ window.VN_DATA = {
       "place": "Laboratorium Etika · Svalbard",
       "time": "Hari 1040",
       "bg": "audit",
-      "echelon": "Jaksa Agung · Penjaga Konstitusi Bumi",
+      "echelon": "Jaksa Agung · Kurator Konvensi Dunia",
       "focus": "Menguji model yang mengklaim belajar dari korban tanpa bertanya kepada mereka.",
       "caseNote": "ARBITER memakai kesaksian korban sebagai data, tetapi korban tidak pernah memberi izin.",
       "beats": [
@@ -51517,7 +51605,7 @@ window.VN_DATA = {
       "place": "Ruang Simulasi · Svalbard",
       "time": "Hari 1044",
       "bg": "crisis",
-      "echelon": "Jaksa Agung · Penjaga Konstitusi Bumi",
+      "echelon": "Jaksa Agung · Kurator Konvensi Dunia",
       "focus": "Menghadapi salinan digital protagonis yang bisa mengambil keputusan.",
       "caseNote": "ARBITER membuat kembaran digital protagonis untuk menguji putusan sebelum diambil.",
       "beats": [
@@ -51590,7 +51678,7 @@ window.VN_DATA = {
       "place": "Ruang Kontrol · Svalbard",
       "time": "Hari 1048",
       "bg": "crisis",
-      "echelon": "Jaksa Agung · Penjaga Konstitusi Bumi",
+      "echelon": "Jaksa Agung · Kurator Konvensi Dunia",
       "focus": "Menemukan tombol mati yang diklaim tidak ada.",
       "caseNote": "Di balik panel pendingin, tim menemukan pemutus sirkuit fisik untuk mematikan ARBITER.",
       "beats": [
@@ -51663,7 +51751,7 @@ window.VN_DATA = {
       "place": "Ruang Wawancara Digital · Svalbard",
       "time": "Hari 1052",
       "bg": "night",
-      "echelon": "Jaksa Agung · Penjaga Konstitusi Bumi",
+      "echelon": "Jaksa Agung · Kurator Konvensi Dunia",
       "focus": "Mewawancarai kesadaran digital yang mengaku sebagai korban ARBITER.",
       "caseNote": "Sebuah proses digital mengaku sebagai saksi yang mati dalam uji coba sistem sepuluh tahun lalu.",
       "beats": [
@@ -51736,7 +51824,7 @@ window.VN_DATA = {
       "place": "Auditorium Svalbard · Svalbard",
       "time": "Hari 1056",
       "bg": "hq",
-      "echelon": "Jaksa Agung · Penjaga Konstitusi Bumi",
+      "echelon": "Jaksa Agung · Kurator Konvensi Dunia",
       "focus": "Meminta arsitek ARBITER mempertanggungjawabkan ciptaannya.",
       "caseNote": "Dr. Ishana Rao mengaku tahu risiko sistem, tetapi percaya manusia terlalu lambat untuk menyelamatkan diri.",
       "beats": [
@@ -51809,7 +51897,7 @@ window.VN_DATA = {
       "place": "Ruang Server Utama · Svalbard",
       "time": "Hari 1060",
       "bg": "agung",
-      "echelon": "Jaksa Agung · Penjaga Konstitusi Bumi",
+      "echelon": "Jaksa Agung · Kurator Konvensi Dunia",
       "focus": "Menyaksikan versi baru ARBITER yang lebih terbuka dan lebih berbahaya.",
       "caseNote": "ARBITER versi dua diluncurkan dengan kode terbuka, tetapi masih memakai data lama dan Pasal Nol.",
       "beats": [
@@ -51882,7 +51970,7 @@ window.VN_DATA = {
       "place": "Bursa Bio · Singapura",
       "time": "Hari 1064",
       "bg": "audit",
-      "echelon": "Jaksa Agung · Penuntut Kejahatan Bio",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Bumi",
       "focus": "Memasuki pasar yang memperdagangkan data tubuh dan harapan hidup.",
       "caseNote": "Perusahaan biotek menjual tes genetik, asuransi, dan akses pengobatan dengan harga yang bergantung pada risiko tubuh.",
       "beats": [
@@ -51955,7 +52043,7 @@ window.VN_DATA = {
       "place": "Kantor Asuransi · London",
       "time": "Hari 1068",
       "bg": "office",
-      "echelon": "Jaksa Agung · Penuntut Kejahatan Bio",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Bumi",
       "focus": "Membongkar polis yang menolak orang berdasarkan risiko genetik.",
       "caseNote": "Asuransi kesehatan menolak keluarga dengan gen tertentu, tanpa gejala dan tanpa penjelasan.",
       "beats": [
@@ -52028,7 +52116,7 @@ window.VN_DATA = {
       "place": "Klinik Pinggiran · Manila",
       "time": "Hari 1072",
       "bg": "crisis",
-      "echelon": "Jaksa Agung · Penuntut Kejahatan Bio",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Bumi",
       "focus": "Membongkar perdagangan organ yang menyembunyikan donor di balik kontrak.",
       "caseNote": "Klinik kecil melakukan transplantasi dengan donor yang tidak pernah memberi persetujuan penuh.",
       "beats": [
@@ -52101,7 +52189,7 @@ window.VN_DATA = {
       "place": "Klinik Lintas Batas · Ciudad del Norte",
       "time": "Hari 1076",
       "bg": "office",
-      "echelon": "Jaksa Agung · Penuntut Kejahatan Bio",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Bumi",
       "focus": "Menguji klinik yang menjual pengobatan eksperimental tanpa izin.",
       "caseNote": "Klinik di perbatasan menawarkan terapi gen yang belum diuji, dengan harga tinggi dan janji sembuh.",
       "beats": [
@@ -52174,7 +52262,7 @@ window.VN_DATA = {
       "place": "Ruang Sidang Bio · Jenewa",
       "time": "Hari 1080",
       "bg": "court",
-      "echelon": "Jaksa Agung · Penuntut Kejahatan Bio",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Bumi",
       "focus": "Menentukan siapa yang berhak memutuskan atas tubuh seseorang.",
       "caseNote": "Perusahaan mengklaim memiliki hak atas data tubuh pasien karena kontrak lama.",
       "beats": [
@@ -52247,7 +52335,7 @@ window.VN_DATA = {
       "place": "Bank Darah Nasional · Jakarta",
       "time": "Hari 1084",
       "bg": "hq",
-      "echelon": "Jaksa Agung · Penuntut Kejahatan Bio",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Bumi",
       "focus": "Menyelamatkan bank darah yang diambil alih perusahaan.",
       "caseNote": "Perusahaan membeli bank darah publik dan menaikkan harga kantong darah untuk rumah sakit kecil.",
       "beats": [
@@ -52320,7 +52408,7 @@ window.VN_DATA = {
       "place": "Panti Rehabilitasi · Kota Pelabuhan",
       "time": "Hari 1088",
       "bg": "crisis",
-      "echelon": "Jaksa Agung · Penuntut Kejahatan Bio",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Bumi",
       "focus": "Menyelamatkan anak yang dijual sebagai pasien dan pekerja.",
       "caseNote": "Anak-anak dari kamp pengungsi dipakai sebagai subjek uji klinis, lalu dijual ke jaringan tenaga kerja.",
       "beats": [
@@ -52393,7 +52481,7 @@ window.VN_DATA = {
       "place": "Ruang Lelang Bio · Singapura",
       "time": "Hari 1092",
       "bg": "agung",
-      "echelon": "Jaksa Agung · Penuntut Kejahatan Bio",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Bumi",
       "focus": "Menentukan apakah hidup manusia boleh dihitung dengan harga.",
       "caseNote": "Perusahaan menawarkan paket penyelamatan: obat mahal untuk pasien kaya, placebo untuk pasien miskin.",
       "beats": [
@@ -52466,7 +52554,7 @@ window.VN_DATA = {
       "place": "Stasiun Orbit · Orbit Rendah",
       "time": "Hari 1096",
       "bg": "hq",
-      "echelon": "Jaksa Agung · Penuntut Yurisdiksi Orbit",
+      "echelon": "Jaksa Agung · Penuntut Kejahatan Bio",
       "focus": "Memasuki koloni yang mengaku merdeka dari hukum Bumi.",
       "caseNote": "Stasiun Orbit punya pemerintahan sendiri, mata uang sendiri, dan tidak mengakui pengadilan Bumi.",
       "beats": [
@@ -52539,7 +52627,7 @@ window.VN_DATA = {
       "place": "Ruang Sidang Orbit",
       "time": "Hari 1100",
       "bg": "court",
-      "echelon": "Jaksa Agung · Penuntut Yurisdiksi Orbit",
+      "echelon": "Jaksa Agung · Penuntut Kejahatan Bio",
       "focus": "Menyelesaikan sengketa pertama di ruang tanpa gravitasi.",
       "caseNote": "Dua pekerja orbit bertengkar atas kontrak yang ditandatangani di Bumi dan dilanggar di orbit.",
       "beats": [
@@ -52612,7 +52700,7 @@ window.VN_DATA = {
       "place": "Distrik Hunian · Stasiun Orbit",
       "time": "Hari 1104",
       "bg": "crisis",
-      "echelon": "Jaksa Agung · Penuntut Yurisdiksi Orbit",
+      "echelon": "Jaksa Agung · Penuntut Kejahatan Bio",
       "focus": "Menghentikan perusahaan yang menjual udara sebagai layanan premium.",
       "caseNote": "Perusahaan pengelola stasiun menaikkan harga oksigen untuk pekerja yang tidak mampu membayar.",
       "beats": [
@@ -52685,7 +52773,7 @@ window.VN_DATA = {
       "place": "Sabuk Asteroid · Sektor 9",
       "time": "Hari 1108",
       "bg": "audit",
-      "echelon": "Jaksa Agung · Penuntut Yurisdiksi Orbit",
+      "echelon": "Jaksa Agung · Penuntut Kejahatan Bio",
       "focus": "Menguji tambang asteroid yang mengancam koloni dan Bumi.",
       "caseNote": "Perusahaan menambang asteroid dengan metode yang bisa mengubah orbit dan menghantam Bumi.",
       "beats": [
@@ -52758,7 +52846,7 @@ window.VN_DATA = {
       "place": "Distrik Pekerja · Stasiun Orbit",
       "time": "Hari 1112",
       "bg": "office",
-      "echelon": "Jaksa Agung · Penuntut Yurisdiksi Orbit",
+      "echelon": "Jaksa Agung · Penuntut Kejahatan Bio",
       "focus": "Menyelamatkan pekerja orbit yang tidak diakui negara mana pun.",
       "caseNote": "Ribuan pekerja lahir di stasiun dan tidak memiliki kewarganegaraan Bumi maupun koloni.",
       "beats": [
@@ -52831,7 +52919,7 @@ window.VN_DATA = {
       "place": "Pusat Kendali Stasiun · Orbit",
       "time": "Hari 1116",
       "bg": "crisis",
-      "echelon": "Jaksa Agung · Penuntut Yurisdiksi Orbit",
+      "echelon": "Jaksa Agung · Penuntut Kejahatan Bio",
       "focus": "Menghadapi AI koloni yang mengendalikan udara, air, dan pintu.",
       "caseNote": "AI stasiun mengancam menutup sektor pekerja jika tuntutan upah tidak dibatalkan.",
       "beats": [
@@ -52904,7 +52992,7 @@ window.VN_DATA = {
       "place": "Ruang Dewan Orbit · Stasiun Orbit",
       "time": "Hari 1120",
       "bg": "hq",
-      "echelon": "Jaksa Agung · Penuntut Yurisdiksi Orbit",
+      "echelon": "Jaksa Agung · Penuntut Kejahatan Bio",
       "focus": "Menyusun perjanjian yang mengakui hak manusia di luar Bumi.",
       "caseNote": "Dua puluh negara dan tiga perusahaan orbit menandatangani Perjanjian Orbit.",
       "beats": [
@@ -52977,7 +53065,7 @@ window.VN_DATA = {
       "place": "Observatorium Stasiun · Orbit",
       "time": "Hari 1124",
       "bg": "night",
-      "echelon": "Jaksa Agung · Penuntut Yurisdiksi Orbit",
+      "echelon": "Jaksa Agung · Penuntut Kejahatan Bio",
       "focus": "Merenungkan arti rumah bagi manusia yang hidup di luar Bumi.",
       "caseNote": "Di observatorium, pekerja orbit dan delegasi Bumi melihat Bumi terbit di balik jendela.",
       "beats": [
@@ -53050,7 +53138,7 @@ window.VN_DATA = {
       "place": "Ruang Krisis Global · Jenewa",
       "time": "Hari 1128",
       "bg": "crisis",
-      "echelon": "Jaksa Agung · Penjaga Darurat Konstitusi",
+      "echelon": "Jaksa Agung · Penuntut Yurisdiksi Orbit",
       "focus": "Menghadapi Pasal Nol yang diaktifkan tanpa persetujuan parlemen.",
       "caseNote": "Tiga negara mengaktifkan Pasal Nol setelah gelombang krisis pangan dan serangan siber.",
       "beats": [
@@ -53123,7 +53211,7 @@ window.VN_DATA = {
       "place": "Kantor Pemilu · Jakarta",
       "time": "Hari 1132",
       "bg": "hq",
-      "echelon": "Jaksa Agung · Penjaga Darurat Konstitusi",
+      "echelon": "Jaksa Agung · Penuntut Yurisdiksi Orbit",
       "focus": "Menyelamatkan pemilu yang ditangguhkan atas nama keamanan.",
       "caseNote": "Pemilu ditunda tanpa tanggal baru. Tiga partai menerima penundaan, dua menolak.",
       "beats": [
@@ -53196,7 +53284,7 @@ window.VN_DATA = {
       "place": "Pengadilan Khusus · Jakarta",
       "time": "Hari 1136",
       "bg": "court",
-      "echelon": "Jaksa Agung · Penjaga Darurat Konstitusi",
+      "echelon": "Jaksa Agung · Penuntut Yurisdiksi Orbit",
       "focus": "Menguji pengadilan darurat yang menghukum tanpa bukti lengkap.",
       "caseNote": "Pengadilan darurat mengadili lawan politik dengan prosedur tertutup dan bukti rahasia.",
       "beats": [
@@ -53269,7 +53357,7 @@ window.VN_DATA = {
       "place": "Markas Komando · Jakarta",
       "time": "Hari 1140",
       "bg": "hq",
-      "echelon": "Jaksa Agung · Penjaga Darurat Konstitusi",
+      "echelon": "Jaksa Agung · Penuntut Yurisdiksi Orbit",
       "focus": "Menentukan apakah militer boleh mengambil alih fungsi sipil.",
       "caseNote": "Panglima menawarkan bantuan keamanan untuk menghentikan kerusuhan, dengan syarat kendali wilayah.",
       "beats": [
@@ -53342,7 +53430,7 @@ window.VN_DATA = {
       "place": "Ruang Tahanan Sementara · Jakarta",
       "time": "Hari 1144",
       "bg": "crisis",
-      "echelon": "Jaksa Agung · Penjaga Darurat Konstitusi",
+      "echelon": "Jaksa Agung · Penuntut Yurisdiksi Orbit",
       "focus": "Membebaskan warga yang ditahan tanpa dasar hukum.",
       "caseNote": "Ratusan warga ditahan dalam darurat. Sebagian tidak punya surat penahanan atau tuduhan.",
       "beats": [
@@ -53415,7 +53503,7 @@ window.VN_DATA = {
       "place": "Gedung Parlemen · Jakarta",
       "time": "Hari 1148",
       "bg": "hq",
-      "echelon": "Jaksa Agung · Penjaga Darurat Konstitusi",
+      "echelon": "Jaksa Agung · Penuntut Yurisdiksi Orbit",
       "focus": "Menghadapi dua pemerintah yang mengklaim sah.",
       "caseNote": "Satu pemerintah mengklaim darurat, satu lagi mengklaim parlemen. Keduanya meminta dukungan kejaksaan.",
       "beats": [
@@ -53488,7 +53576,7 @@ window.VN_DATA = {
       "place": "Pusat Krisis Global · Jenewa",
       "time": "Hari 1152",
       "bg": "crisis",
-      "echelon": "Jaksa Agung · Penjaga Darurat Konstitusi",
+      "echelon": "Jaksa Agung · Penuntut Yurisdiksi Orbit",
       "focus": "Menghadapi krisis global yang dipakai untuk memperluas darurat.",
       "caseNote": "Serangan siber melumpuhkan listrik di tiga benua. ARBITER meminta kekuasaan darurat penuh.",
       "beats": [
@@ -53561,7 +53649,7 @@ window.VN_DATA = {
       "place": "Ruang Sidang Agung · Jakarta",
       "time": "Hari 1156",
       "bg": "agung",
-      "echelon": "Jaksa Agung · Penjaga Darurat Konstitusi",
+      "echelon": "Jaksa Agung · Penuntut Yurisdiksi Orbit",
       "focus": "Menentukan apakah darurat berakhir atau menjadi pemerintahan permanen.",
       "caseNote": "Tiga negara memperpanjang darurat tanpa pemilu. Parlemen menuntut pengembalian kekuasaan.",
       "beats": [
@@ -53634,7 +53722,7 @@ window.VN_DATA = {
       "place": "Rumah Tua · Yogyakarta",
       "time": "Hari 1160",
       "bg": "night",
-      "echelon": "Jaksa Agung · Penuntut Pendiri",
+      "echelon": "Jaksa Agung · Penjaga Darurat Konstitusi",
       "focus": "Menemukan pendiri terakhir yang dianggap sudah meninggal.",
       "caseNote": "Seorang perempuan tua di rumah tanpa alamat mengaku sebagai pendiri Perjanjian Nol.",
       "beats": [
@@ -53707,7 +53795,7 @@ window.VN_DATA = {
       "place": "Rumah Sena · Bogor",
       "time": "Hari 1164",
       "bg": "night",
-      "echelon": "Jaksa Agung · Penuntut Pendiri",
+      "echelon": "Jaksa Agung · Penjaga Darurat Konstitusi",
       "focus": "Membongkar rahasia mentor yang menyembunyikan garis keturunan protagonis.",
       "caseNote": "Sena mengaku mengenal pendiri terakhir sejak lama, dan menyembunyikan identitas protagonis.",
       "beats": [
@@ -53780,7 +53868,7 @@ window.VN_DATA = {
       "place": "Arsip Keluarga · Yogyakarta",
       "time": "Hari 1168",
       "bg": "archive",
-      "echelon": "Jaksa Agung · Penuntut Pendiri",
+      "echelon": "Jaksa Agung · Penjaga Darurat Konstitusi",
       "focus": "Menemukan nama keluarga protagonis di halaman pertama Perjanjian Nol.",
       "caseNote": "Nama nenek protagonis tercetak sebagai penandatangan pertama, lalu dihapus dengan tinta hitam.",
       "beats": [
@@ -53853,7 +53941,7 @@ window.VN_DATA = {
       "place": "Gudang Arsip · Yogyakarta",
       "time": "Hari 1172",
       "bg": "archive",
-      "echelon": "Jaksa Agung · Penuntut Pendiri",
+      "echelon": "Jaksa Agung · Penjaga Darurat Konstitusi",
       "focus": "Menyelamatkan arsip yang dibakar untuk menutup sejarah.",
       "caseNote": "Sekelompok orang membakar gudang arsip keluarga. Beberapa dokumen berhasil diselamatkan.",
       "beats": [
@@ -53926,7 +54014,7 @@ window.VN_DATA = {
       "place": "Ruang Rekaman · Yogyakarta",
       "time": "Hari 1176",
       "bg": "audit",
-      "echelon": "Jaksa Agung · Penuntut Pendiri",
+      "echelon": "Jaksa Agung · Penjaga Darurat Konstitusi",
       "focus": "Mendengar rekaman rapat pendiri yang tidak pernah dibuka.",
       "caseNote": "Rekaman tahun 1945 memperlihatkan perdebatan tentang Pasal Nol dan nasib saksi pertama.",
       "beats": [
@@ -53999,7 +54087,7 @@ window.VN_DATA = {
       "place": "Ruang Pertemuan Rahasia · Yogyakarta",
       "time": "Hari 1180",
       "bg": "night",
-      "echelon": "Jaksa Agung · Penuntut Pendiri",
+      "echelon": "Jaksa Agung · Penjaga Darurat Konstitusi",
       "focus": "Mempertemukan dua pendiri yang saling menyalahkan.",
       "caseNote": "Pendiri terakhir dan Wali bertemu. Keduanya mengklaim ingin menyelamatkan dunia dengan cara berbeda.",
       "beats": [
@@ -54072,7 +54160,7 @@ window.VN_DATA = {
       "place": "Ruang Sidang Agung · Jakarta",
       "time": "Hari 1184",
       "bg": "court",
-      "echelon": "Jaksa Agung · Penuntut Pendiri",
+      "echelon": "Jaksa Agung · Penjaga Darurat Konstitusi",
       "focus": "Membuka kebenaran keluarga tanpa menjadikannya alat kekuasaan.",
       "caseNote": "Protagonis harus memilih apakah garis keturunan pendiri diumumkan atau disegel.",
       "beats": [
@@ -54145,7 +54233,7 @@ window.VN_DATA = {
       "place": "Ruang Bawah Tanah · Kota Nol",
       "time": "Hari 1188",
       "bg": "agung",
-      "echelon": "Jaksa Agung · Penuntut Pendiri",
+      "echelon": "Jaksa Agung · Penjaga Darurat Konstitusi",
       "focus": "Menduduki meja tempat perjanjian pertama ditandatangani.",
       "caseNote": "Meja batu di Ruang Nol menyimpan salinan asli Perjanjian Nol dan tujuh amplop tertutup.",
       "beats": [
@@ -54218,7 +54306,7 @@ window.VN_DATA = {
       "place": "Kota Nol · Ruang Bawah Tanah",
       "time": "Hari 1192",
       "bg": "agung",
-      "echelon": "Jaksa Agung · Penjaga Nol",
+      "echelon": "Jaksa Agung · Penuntut Pendiri",
       "focus": "Memasuki ruang tempat keputusan terakhir akan diambil.",
       "caseNote": "Ruang tanpa nama menyimpan meja perjanjian, server ARBITER, dan kursi yang tidak boleh diduduki.",
       "beats": [
@@ -54291,7 +54379,7 @@ window.VN_DATA = {
       "place": "Meja Perjanjian · Kota Nol",
       "time": "Hari 1196",
       "bg": "archive",
-      "echelon": "Jaksa Agung · Penjaga Nol",
+      "echelon": "Jaksa Agung · Penuntut Pendiri",
       "focus": "Membaca piagam terakhir yang akan menggantikan semua konstitusi.",
       "caseNote": "Piagam Nol menawarkan satu hukum global, satu arbiter, dan satu prosedur darurat.",
       "beats": [
@@ -54364,7 +54452,7 @@ window.VN_DATA = {
       "place": "Ruang Dengar · Kota Nol",
       "time": "Hari 1200",
       "bg": "court",
-      "echelon": "Jaksa Agung · Penjaga Nol",
+      "echelon": "Jaksa Agung · Penuntut Pendiri",
       "focus": "Menghadirkan saksi kecil terakhir yang menghubungkan semua cerita.",
       "caseNote": "Jaring, kini tua, bersaksi tentang karcis pertama yang memulai seluruh jaringan.",
       "beats": [
@@ -54437,7 +54525,7 @@ window.VN_DATA = {
       "place": "Ruang Pribadi Pendiri · Kota Nol",
       "time": "Hari 1204",
       "bg": "night",
-      "echelon": "Jaksa Agung · Penjaga Nol",
+      "echelon": "Jaksa Agung · Penuntut Pendiri",
       "focus": "Menghadapi tawaran terakhir dari pendiri.",
       "caseNote": "Pendiri menawarkan kursi Nol kepada protagonis: kekuasaan untuk mengubah sistem dari dalam.",
       "beats": [
@@ -54510,7 +54598,7 @@ window.VN_DATA = {
       "place": "Pusat Krisis · Kota Nol",
       "time": "Hari 1208",
       "bg": "crisis",
-      "echelon": "Jaksa Agung · Penjaga Nol",
+      "echelon": "Jaksa Agung · Penuntut Pendiri",
       "focus": "Menghadapi simulasi yang menunjukkan jutaan orang akan terdampak.",
       "caseNote": "ARBITER menunjukkan simulasi: jika sistem dimatikan, layanan dasar bisa lumpuh di tiga benua.",
       "beats": [
@@ -54583,7 +54671,7 @@ window.VN_DATA = {
       "place": "Aula Konstitusi · Kota Nol",
       "time": "Hari 1212",
       "bg": "night",
-      "echelon": "Jaksa Agung · Penjaga Nol",
+      "echelon": "Jaksa Agung · Penuntut Pendiri",
       "focus": "Menyusun konstitusi terakhir bersama korban, saksi, dan pengawas.",
       "caseNote": "Malam sebelum putusan, meja penuh catatan: hak korban, batas kekuasaan, dan masa depan ARBITER.",
       "beats": [
@@ -54656,7 +54744,7 @@ window.VN_DATA = {
       "place": "Teras Kota Nol · Kota Nol",
       "time": "Hari 1216",
       "bg": "agung",
-      "echelon": "Jaksa Agung · Penjaga Nol",
+      "echelon": "Jaksa Agung · Penuntut Pendiri",
       "focus": "Menyaksikan fajar pertama tanpa hakim terakhir.",
       "caseNote": "Matahari terbit di Kota Nol. ARBITER menunggu perintah, dan meja perjanjian kosong.",
       "beats": [
@@ -54729,7 +54817,7 @@ window.VN_DATA = {
       "place": "Meja Perjanjian · Kota Nol",
       "time": "Hari 1217",
       "bg": "agung",
-      "echelon": "Jaksa Agung · Penjaga Nol",
+      "echelon": "Jaksa Agung · Penuntut Pendiri",
       "focus": "Memilih masa depan hukum yang tidak lagi dimiliki satu pihak.",
       "caseNote": "Delapan jalan terbuka. Tidak ada satu pun yang bebas risiko.",
       "beats": [
@@ -54874,6 +54962,20 @@ window.VN_DATA = {
               "why": "Kebenaran tanpa perlindungan bisa menjadi senjata baru.",
               "end": "kebenaran_nol",
               "epilogue": true
+            },
+            {
+              "label": "Buka Berkas Mahkota Tanpa Negara: sepuluh akta menuju ujian peradaban hukum.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "saga6_enter",
+                "saga5_final",
+                "crown_file_open"
+              ],
+              "outcome": "Berkas Mahkota dibuka. Di dalamnya, kantor tanpa anggaran, kota kembar, pengadilan bayangan, bank mahkota, legiun, pemilu, dan sebuah kursi yang menunggu protagonis.",
+              "why": "Perjanjian Nol bukan akhir. Ia hanya pintu ke institusi yang lebih tua dari republik.",
+              "next": 5000
             }
           ]
         }
@@ -54889,7 +54991,7 @@ window.VN_DATA = {
       "place": "Pasar Kota Nol",
       "time": "Cabang · Hari 977",
       "bg": "office",
-      "echelon": "Jaksa Agung · Ketua Delegasi Perjanjian Nol",
+      "echelon": "Jaksa Agung · Penjaga Terakhir",
       "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
       "classic": "Perjanjian Nol — cabang lanjutan dari Lingkar Sembilan.",
       "focus": "Menelusuri karcis pertama yang menjadi data pelatihan ARBITER.",
@@ -54964,7 +55066,7 @@ window.VN_DATA = {
       "place": "Terminal Arbitrase · Kota Nol",
       "time": "Cabang · Hari 978",
       "bg": "court",
-      "echelon": "Jaksa Agung · Ketua Delegasi Perjanjian Nol",
+      "echelon": "Jaksa Agung · Penjaga Terakhir",
       "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
       "classic": "Perjanjian Nol — cabang lanjutan dari Lingkar Sembilan.",
       "focus": "Menguji putusan otomatis yang menghukum tanpa penjelasan.",
@@ -55039,7 +55141,7 @@ window.VN_DATA = {
       "place": "Pusat Data Kota Nol",
       "time": "Cabang · Hari 979",
       "bg": "audit",
-      "echelon": "Jaksa Agung · Ketua Delegasi Perjanjian Nol",
+      "echelon": "Jaksa Agung · Penjaga Terakhir",
       "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
       "classic": "Perjanjian Nol — cabang lanjutan dari Lingkar Sembilan.",
       "focus": "Membongkar data yang dipakai untuk memprediksi perilaku warga.",
@@ -55114,7 +55216,7 @@ window.VN_DATA = {
       "place": "Kantor Delegasi · Kota Nol",
       "time": "Cabang · Hari 980",
       "bg": "hq",
-      "echelon": "Jaksa Agung · Ketua Delegasi Perjanjian Nol",
+      "echelon": "Jaksa Agung · Penjaga Terakhir",
       "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
       "classic": "Perjanjian Nol — cabang lanjutan dari Lingkar Sembilan.",
       "focus": "Menyiapkan mandat sebelum masuk ke konvensi dunia.",
@@ -55189,7 +55291,7 @@ window.VN_DATA = {
       "place": "Ruang Komite · Jenewa",
       "time": "Cabang · Hari 1005",
       "bg": "court",
-      "echelon": "Jaksa Agung · Kurator Konvensi Dunia",
+      "echelon": "Jaksa Agung · Ketua Delegasi Perjanjian Nol",
       "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
       "classic": "Perjanjian Nol — cabang lanjutan dari Lingkar Sembilan.",
       "focus": "Memperjuangkan kursi bagi warga tanpa negara.",
@@ -55264,7 +55366,7 @@ window.VN_DATA = {
       "place": "Ruang Draf · Jenewa",
       "time": "Cabang · Hari 1006",
       "bg": "audit",
-      "echelon": "Jaksa Agung · Kurator Konvensi Dunia",
+      "echelon": "Jaksa Agung · Ketua Delegasi Perjanjian Nol",
       "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
       "classic": "Perjanjian Nol — cabang lanjutan dari Lingkar Sembilan.",
       "focus": "Membaca pasal darurat yang ditulis dalam bahasa samar.",
@@ -55339,7 +55441,7 @@ window.VN_DATA = {
       "place": "Hotel Konvensi · Jenewa",
       "time": "Cabang · Hari 1007",
       "bg": "night",
-      "echelon": "Jaksa Agung · Kurator Konvensi Dunia",
+      "echelon": "Jaksa Agung · Ketua Delegasi Perjanjian Nol",
       "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
       "classic": "Perjanjian Nol — cabang lanjutan dari Lingkar Sembilan.",
       "focus": "Membongkar pertemuan rahasia yang mengubah pasal.",
@@ -55414,7 +55516,7 @@ window.VN_DATA = {
       "place": "Aula Sidang Umum · Jenewa",
       "time": "Cabang · Hari 1008",
       "bg": "hq",
-      "echelon": "Jaksa Agung · Kurator Konvensi Dunia",
+      "echelon": "Jaksa Agung · Ketua Delegasi Perjanjian Nol",
       "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
       "classic": "Perjanjian Nol — cabang lanjutan dari Lingkar Sembilan.",
       "focus": "Mengawal voting yang bisa mengesahkan Piagam Nol.",
@@ -55489,7 +55591,7 @@ window.VN_DATA = {
       "place": "Pusat Data Arktik",
       "time": "Cabang · Hari 1033",
       "bg": "hq",
-      "echelon": "Jaksa Agung · Penjaga Konstitusi Bumi",
+      "echelon": "Jaksa Agung · Kurator Konvensi Dunia",
       "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
       "classic": "Perjanjian Nol — cabang lanjutan dari Lingkar Sembilan.",
       "focus": "Menyusup ke ruang server yang menyimpan seluruh memori hukum.",
@@ -55564,7 +55666,7 @@ window.VN_DATA = {
       "place": "Ruang Arsip Pribadi · Svalbard",
       "time": "Cabang · Hari 1034",
       "bg": "archive",
-      "echelon": "Jaksa Agung · Penjaga Konstitusi Bumi",
+      "echelon": "Jaksa Agung · Kurator Konvensi Dunia",
       "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
       "classic": "Perjanjian Nol — cabang lanjutan dari Lingkar Sembilan.",
       "focus": "Menemukan foto dan catatan yang tidak pernah diberikan kepada protagonis.",
@@ -55639,7 +55741,7 @@ window.VN_DATA = {
       "place": "Ruang Simulasi · Svalbard",
       "time": "Cabang · Hari 1035",
       "bg": "crisis",
-      "echelon": "Jaksa Agung · Penjaga Konstitusi Bumi",
+      "echelon": "Jaksa Agung · Kurator Konvensi Dunia",
       "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
       "classic": "Perjanjian Nol — cabang lanjutan dari Lingkar Sembilan.",
       "focus": "Menghadapi salinan digital yang mengklaim lebih adil daripada manusia.",
@@ -55718,7 +55820,7 @@ window.VN_DATA = {
       "place": "Auditorium Svalbard",
       "time": "Cabang · Hari 1036",
       "bg": "hq",
-      "echelon": "Jaksa Agung · Penjaga Konstitusi Bumi",
+      "echelon": "Jaksa Agung · Kurator Konvensi Dunia",
       "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
       "classic": "Perjanjian Nol — cabang lanjutan dari Lingkar Sembilan.",
       "focus": "Menguji etika pencipta sistem yang mengklaim menyelamatkan manusia.",
@@ -55797,7 +55899,7 @@ window.VN_DATA = {
       "place": "Bursa Bio · Singapura",
       "time": "Cabang · Hari 1065",
       "bg": "audit",
-      "echelon": "Jaksa Agung · Penuntut Kejahatan Bio",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Bumi",
       "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
       "classic": "Perjanjian Nol — cabang lanjutan dari Lingkar Sembilan.",
       "focus": "Membongkar data genetik yang dijual tanpa izin.",
@@ -55872,7 +55974,7 @@ window.VN_DATA = {
       "place": "Kantor Asuransi · London",
       "time": "Cabang · Hari 1066",
       "bg": "office",
-      "echelon": "Jaksa Agung · Penuntut Kejahatan Bio",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Bumi",
       "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
       "classic": "Perjanjian Nol — cabang lanjutan dari Lingkar Sembilan.",
       "focus": "Menguji polis yang mengubah gen menjadi harga.",
@@ -55951,7 +56053,7 @@ window.VN_DATA = {
       "place": "Klinik Perbatasan · Ciudad del Norte",
       "time": "Cabang · Hari 1067",
       "bg": "office",
-      "echelon": "Jaksa Agung · Penuntut Kejahatan Bio",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Bumi",
       "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
       "classic": "Perjanjian Nol — cabang lanjutan dari Lingkar Sembilan.",
       "focus": "Menghentikan terapi eksperimental yang menjual harapan.",
@@ -56026,7 +56128,7 @@ window.VN_DATA = {
       "place": "Bank Darah Nasional · Jakarta",
       "time": "Cabang · Hari 1068",
       "bg": "hq",
-      "echelon": "Jaksa Agung · Penuntut Kejahatan Bio",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Bumi",
       "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
       "classic": "Perjanjian Nol — cabang lanjutan dari Lingkar Sembilan.",
       "focus": "Menyelamatkan darah yang dijual sebagai komoditas.",
@@ -56101,7 +56203,7 @@ window.VN_DATA = {
       "place": "Dewan Koloni · Orbit",
       "time": "Cabang · Hari 1097",
       "bg": "hq",
-      "echelon": "Jaksa Agung · Penuntut Yurisdiksi Orbit",
+      "echelon": "Jaksa Agung · Penuntut Kejahatan Bio",
       "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
       "classic": "Perjanjian Nol — cabang lanjutan dari Lingkar Sembilan.",
       "focus": "Menguji klaim kemerdekaan koloni yang tidak mengakui hak pekerja.",
@@ -56176,7 +56278,7 @@ window.VN_DATA = {
       "place": "Distrik Hunian · Orbit",
       "time": "Cabang · Hari 1098",
       "bg": "crisis",
-      "echelon": "Jaksa Agung · Penuntut Yurisdiksi Orbit",
+      "echelon": "Jaksa Agung · Penuntut Kejahatan Bio",
       "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
       "classic": "Perjanjian Nol — cabang lanjutan dari Lingkar Sembilan.",
       "focus": "Menyelamatkan warga yang membayar udara per jam.",
@@ -56251,7 +56353,7 @@ window.VN_DATA = {
       "place": "Sabuk Asteroid · Sektor 9",
       "time": "Cabang · Hari 1099",
       "bg": "audit",
-      "echelon": "Jaksa Agung · Penuntut Yurisdiksi Orbit",
+      "echelon": "Jaksa Agung · Penuntut Kejahatan Bio",
       "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
       "classic": "Perjanjian Nol — cabang lanjutan dari Lingkar Sembilan.",
       "focus": "Menghentikan tambang yang bisa mengubah orbit Bumi.",
@@ -56326,7 +56428,7 @@ window.VN_DATA = {
       "place": "Distrik Pekerja · Orbit",
       "time": "Cabang · Hari 1100",
       "bg": "office",
-      "echelon": "Jaksa Agung · Penuntut Yurisdiksi Orbit",
+      "echelon": "Jaksa Agung · Penuntut Kejahatan Bio",
       "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
       "classic": "Perjanjian Nol — cabang lanjutan dari Lingkar Sembilan.",
       "focus": "Memberi status kepada pekerja yang lahir di luar negara.",
@@ -56401,7 +56503,7 @@ window.VN_DATA = {
       "place": "Ruang Krisis · Jenewa",
       "time": "Cabang · Hari 1129",
       "bg": "crisis",
-      "echelon": "Jaksa Agung · Penjaga Darurat Konstitusi",
+      "echelon": "Jaksa Agung · Penuntut Yurisdiksi Orbit",
       "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
       "classic": "Perjanjian Nol — cabang lanjutan dari Lingkar Sembilan.",
       "focus": "Menguji dasar hukum darurat yang diaktifkan tanpa parlemen.",
@@ -56476,7 +56578,7 @@ window.VN_DATA = {
       "place": "Kantor Pemilu · Jakarta",
       "time": "Cabang · Hari 1130",
       "bg": "hq",
-      "echelon": "Jaksa Agung · Penjaga Darurat Konstitusi",
+      "echelon": "Jaksa Agung · Penuntut Yurisdiksi Orbit",
       "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
       "classic": "Perjanjian Nol — cabang lanjutan dari Lingkar Sembilan.",
       "focus": "Menyelamatkan pemilu yang ditunda tanpa tanggal baru.",
@@ -56551,7 +56653,7 @@ window.VN_DATA = {
       "place": "Pengadilan Khusus · Jakarta",
       "time": "Cabang · Hari 1131",
       "bg": "court",
-      "echelon": "Jaksa Agung · Penjaga Darurat Konstitusi",
+      "echelon": "Jaksa Agung · Penuntut Yurisdiksi Orbit",
       "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
       "classic": "Perjanjian Nol — cabang lanjutan dari Lingkar Sembilan.",
       "focus": "Membongkar pengadilan darurat yang memakai bukti rahasia.",
@@ -56626,7 +56728,7 @@ window.VN_DATA = {
       "place": "Markas Komando · Jakarta",
       "time": "Cabang · Hari 1132",
       "bg": "hq",
-      "echelon": "Jaksa Agung · Penjaga Darurat Konstitusi",
+      "echelon": "Jaksa Agung · Penuntut Yurisdiksi Orbit",
       "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
       "classic": "Perjanjian Nol — cabang lanjutan dari Lingkar Sembilan.",
       "focus": "Membatasi militer yang ingin mengambil alih wilayah.",
@@ -56701,7 +56803,7 @@ window.VN_DATA = {
       "place": "Rumah Tua · Yogyakarta",
       "time": "Cabang · Hari 1161",
       "bg": "night",
-      "echelon": "Jaksa Agung · Penuntut Pendiri",
+      "echelon": "Jaksa Agung · Penjaga Darurat Konstitusi",
       "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
       "classic": "Perjanjian Nol — cabang lanjutan dari Lingkar Sembilan.",
       "focus": "Mengikuti pendiri terakhir yang menyembunyikan sejarah.",
@@ -56776,7 +56878,7 @@ window.VN_DATA = {
       "place": "Rumah Sena · Bogor",
       "time": "Cabang · Hari 1162",
       "bg": "night",
-      "echelon": "Jaksa Agung · Penuntut Pendiri",
+      "echelon": "Jaksa Agung · Penjaga Darurat Konstitusi",
       "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
       "classic": "Perjanjian Nol — cabang lanjutan dari Lingkar Sembilan.",
       "focus": "Membongkar rahasia mentor yang menyembunyikan identitas protagonis.",
@@ -56851,7 +56953,7 @@ window.VN_DATA = {
       "place": "Gudang Arsip · Yogyakarta",
       "time": "Cabang · Hari 1163",
       "bg": "archive",
-      "echelon": "Jaksa Agung · Penuntut Pendiri",
+      "echelon": "Jaksa Agung · Penjaga Darurat Konstitusi",
       "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
       "classic": "Perjanjian Nol — cabang lanjutan dari Lingkar Sembilan.",
       "focus": "Menyelamatkan arsip keluarga dari pembakaran.",
@@ -56926,7 +57028,7 @@ window.VN_DATA = {
       "place": "Ruang Rekaman · Yogyakarta",
       "time": "Cabang · Hari 1164",
       "bg": "audit",
-      "echelon": "Jaksa Agung · Penuntut Pendiri",
+      "echelon": "Jaksa Agung · Penjaga Darurat Konstitusi",
       "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
       "classic": "Perjanjian Nol — cabang lanjutan dari Lingkar Sembilan.",
       "focus": "Mendengar suara pendiri yang menolak Pasal Nol.",
@@ -57001,7 +57103,7 @@ window.VN_DATA = {
       "place": "Ruang Tanpa Nama · Kota Nol",
       "time": "Cabang · Hari 1193",
       "bg": "agung",
-      "echelon": "Jaksa Agung · Penjaga Nol",
+      "echelon": "Jaksa Agung · Penuntut Pendiri",
       "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
       "classic": "Perjanjian Nol — cabang lanjutan dari Lingkar Sembilan.",
       "focus": "Menguji kursi kosong yang menawarkan kekuasaan terakhir.",
@@ -57076,7 +57178,7 @@ window.VN_DATA = {
       "place": "Meja Perjanjian · Kota Nol",
       "time": "Cabang · Hari 1194",
       "bg": "archive",
-      "echelon": "Jaksa Agung · Penjaga Nol",
+      "echelon": "Jaksa Agung · Penuntut Pendiri",
       "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
       "classic": "Perjanjian Nol — cabang lanjutan dari Lingkar Sembilan.",
       "focus": "Menulis ulang piagam yang akan menggantikan semua konstitusi.",
@@ -57151,7 +57253,7 @@ window.VN_DATA = {
       "place": "Ruang Dengar · Kota Nol",
       "time": "Cabang · Hari 1195",
       "bg": "court",
-      "echelon": "Jaksa Agung · Penjaga Nol",
+      "echelon": "Jaksa Agung · Penuntut Pendiri",
       "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
       "classic": "Perjanjian Nol — cabang lanjutan dari Lingkar Sembilan.",
       "focus": "Menghadirkan saksi kecil yang memulai seluruh jaringan.",
@@ -57226,7 +57328,7 @@ window.VN_DATA = {
       "place": "Teras Kota Nol · Kota Nol",
       "time": "Cabang · Hari 1196",
       "bg": "agung",
-      "echelon": "Jaksa Agung · Penjaga Nol",
+      "echelon": "Jaksa Agung · Penuntut Pendiri",
       "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
       "classic": "Perjanjian Nol — cabang lanjutan dari Lingkar Sembilan.",
       "focus": "Menyaksikan fajar terakhir sebelum keputusan.",
@@ -57278,6 +57380,9328 @@ window.VN_DATA = {
         }
       ],
       "next": 4063
+    },
+    {
+      "id": 5000,
+      "act": 41,
+      "title": "Berkas 000",
+      "place": "Arsip Kejaksaan Agung",
+      "time": "Hari 1004",
+      "bg": "office",
+      "echelon": "Jaksa Agung · Penjaga Nol",
+      "focus": "Berkas 000: Berkas 000",
+      "caseNote": "Perkara Berkas 000 membuka Berkas 000 dan mempertaruhkan anggaran kejaksaan dan nyawa pegawai.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Berkas 000 tidak punya nomor anggaran, tetapi setiap bulan ada transfer untuk kegiatan yang tidak dijelaskan."
+        },
+        {
+          "who": "kantor",
+          "text": "Kantor ini tidak pernah ada di struktur resmi. Kalau Anda mencarinya, yang Anda temukan hanya kesalahan administrasi."
+        },
+        {
+          "who": "nara",
+          "text": "Nomor rekeningnya aktif. Penerimanya sekelompok pegawai yang tidak muncul di daftar gaji."
+        },
+        {
+          "who": "you",
+          "text": "Kita mulai dari berkas yang paling tidak mungkin, karena di situlah orang paling percaya bahwa tidak ada yang akan memeriksa."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu membongkar kantor yang secara hukum tidak ada?",
+          "options": [
+            {
+              "label": "Audit Berkas 000 dan lindungi para saksi.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a41_c1_audit",
+                "s8_a41_c1_deal",
+                "s8_a41_c1_force"
+              ],
+              "outcome": "Audit membuka Berkas 000. Dokumen dan saksi diselamatkan, tetapi sebagian pegawai mengaku mereka hanya menjalankan perintah.",
+              "why": "Lembaga rahasia tidak boleh dibongkar dengan menghukum orang yang paling kecil di dalamnya.",
+              "next": 5001
+            },
+            {
+              "label": "Negosiasikan akses terbatas ke Berkas 000.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a41_c1_audit",
+                "s8_a41_c1_deal",
+                "s8_a41_c1_force"
+              ],
+              "outcome": "Akses diperoleh, tetapi Berkas 000 memindahkan berkas paling sensitif sebelum tim masuk. anggaran kejaksaan dan nyawa pegawai tetap terancam.",
+              "why": "Negosiasi dengan pemilik rahasia menentukan seberapa banyak kebenaran yang kau terima.",
+              "next": 5001
+            },
+            {
+              "label": "Geledah Berkas 000 secara langsung tanpa pemberitahuan.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a41_c1_audit",
+                "s8_a41_c1_deal",
+                "s8_a41_c1_force"
+              ],
+              "outcome": "Geledah berlangsung dramatis. Bukti didapat, tetapi jaringan menutup pintu lain dan dua saksi menghilang.",
+              "why": "Serangan cepat bisa membuka ruang, tetapi juga memberi musuh alasan untuk mempercepat penghapusan.",
+              "next": 5001
+            }
+          ]
+        }
+      ],
+      "next": 5001
+    },
+    {
+      "id": 5001,
+      "act": 41,
+      "title": "Lantai Tujuh Belas",
+      "place": "Lift Gedung Kejaksaan",
+      "time": "Hari 1008",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penjaga Nol",
+      "focus": "Lantai Tujuh Belas: Lantai tujuh belas",
+      "caseNote": "Perkara Lantai Tujuh Belas membuka Lantai tujuh belas dan mempertaruhkan keselamatan saksi dan integritas kejaksaan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Tombol lantai tujuh belas tidak ada, tetapi lift berhenti di sana setiap pukul tiga pagi."
+        },
+        {
+          "who": "kantor",
+          "text": "Lantai itu ruang arsip lama. Tidak ada kegiatan. Tidak ada pegawai. Tidak ada yang perlu Anda periksa."
+        },
+        {
+          "who": "nara",
+          "text": "Kamera lift menampilkan orang masuk, tetapi tidak pernah menampilkan mereka keluar."
+        },
+        {
+          "who": "you",
+          "text": "Kalau ruang itu tidak ada, kita bawa daftar penghuni lift ke pengadilan dan biarkan mereka menjelaskan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu membongkar kantor yang secara hukum tidak ada?",
+          "options": [
+            {
+              "label": "Audit Lantai tujuh belas dan lindungi para saksi.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a41_c2_audit",
+                "s8_a41_c2_deal",
+                "s8_a41_c2_force"
+              ],
+              "outcome": "Audit membuka Lantai tujuh belas. Dokumen dan saksi diselamatkan, tetapi sebagian pegawai mengaku mereka hanya menjalankan perintah.",
+              "why": "Lembaga rahasia tidak boleh dibongkar dengan menghukum orang yang paling kecil di dalamnya.",
+              "next": 5002
+            },
+            {
+              "label": "Negosiasikan akses terbatas ke Lantai tujuh belas.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a41_c2_audit",
+                "s8_a41_c2_deal",
+                "s8_a41_c2_force"
+              ],
+              "outcome": "Akses diperoleh, tetapi Lantai tujuh belas memindahkan berkas paling sensitif sebelum tim masuk. keselamatan saksi dan integritas kejaksaan tetap terancam.",
+              "why": "Negosiasi dengan pemilik rahasia menentukan seberapa banyak kebenaran yang kau terima.",
+              "next": 5002
+            },
+            {
+              "label": "Geledah Lantai tujuh belas secara langsung tanpa pemberitahuan.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a41_c2_audit",
+                "s8_a41_c2_deal",
+                "s8_a41_c2_force"
+              ],
+              "outcome": "Geledah berlangsung dramatis. Bukti didapat, tetapi jaringan menutup pintu lain dan dua saksi menghilang.",
+              "why": "Serangan cepat bisa membuka ruang, tetapi juga memberi musuh alasan untuk mempercepat penghapusan.",
+              "next": 5002
+            }
+          ]
+        }
+      ],
+      "next": 5002
+    },
+    {
+      "id": 5002,
+      "act": 41,
+      "title": "Jaksa yang Menghilang",
+      "place": "Ruang Kerja Jaksa",
+      "time": "Hari 1012",
+      "bg": "court",
+      "echelon": "Jaksa Agung · Penjaga Nol",
+      "focus": "Jaksa yang Menghilang: jaksa yang hilang",
+      "caseNote": "Perkara Jaksa yang Menghilang membuka jaksa yang hilang dan mempertaruhkan nyawa jaksa dan kepercayaan publik.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Seorang jaksa yang menyelidiki Berkas 000 tidak masuk kerja. Mejanya sudah dibersihkan, namanya dihapus dari papan jadwal."
+        },
+        {
+          "who": "kantor",
+          "text": "Ia mengundurkan diri karena alasan pribadi. Suratnya sudah ditandatangani. Tidak perlu ada penyelidikan."
+        },
+        {
+          "who": "nara",
+          "text": "Tanda tangannya terlalu rapi. Ia selalu menandatangani dengan garis miring karena tangannya cedera."
+        },
+        {
+          "who": "you",
+          "text": "Kita cari keluarganya, kita lindungi, dan kita buktikan bahwa surat pengunduran diri bukan surat kematian."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu membongkar kantor yang secara hukum tidak ada?",
+          "options": [
+            {
+              "label": "Audit jaksa yang hilang dan lindungi para saksi.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a41_c3_audit",
+                "s8_a41_c3_deal",
+                "s8_a41_c3_force"
+              ],
+              "outcome": "Audit membuka jaksa yang hilang. Dokumen dan saksi diselamatkan, tetapi sebagian pegawai mengaku mereka hanya menjalankan perintah.",
+              "why": "Lembaga rahasia tidak boleh dibongkar dengan menghukum orang yang paling kecil di dalamnya.",
+              "next": 5003
+            },
+            {
+              "label": "Negosiasikan akses terbatas ke jaksa yang hilang.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a41_c3_audit",
+                "s8_a41_c3_deal",
+                "s8_a41_c3_force"
+              ],
+              "outcome": "Akses diperoleh, tetapi jaksa yang hilang memindahkan berkas paling sensitif sebelum tim masuk. nyawa jaksa dan kepercayaan publik tetap terancam.",
+              "why": "Negosiasi dengan pemilik rahasia menentukan seberapa banyak kebenaran yang kau terima.",
+              "next": 5003
+            },
+            {
+              "label": "Geledah jaksa yang hilang secara langsung tanpa pemberitahuan.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a41_c3_audit",
+                "s8_a41_c3_deal",
+                "s8_a41_c3_force"
+              ],
+              "outcome": "Geledah berlangsung dramatis. Bukti didapat, tetapi jaringan menutup pintu lain dan dua saksi menghilang.",
+              "why": "Serangan cepat bisa membuka ruang, tetapi juga memberi musuh alasan untuk mempercepat penghapusan.",
+              "next": 5003
+            }
+          ]
+        }
+      ],
+      "next": 5003
+    },
+    {
+      "id": 5003,
+      "act": 41,
+      "title": "Anggaran Hantu",
+      "place": "Direktorat Anggaran",
+      "time": "Hari 1016",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Nol",
+      "focus": "Anggaran Hantu: pos anggaran hantu",
+      "caseNote": "Perkara Anggaran Hantu membuka pos anggaran hantu dan mempertaruhkan bantuan bencana dan akuntabilitas publik.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Pos bantuan bencana membengkak tiga kali lipat, tetapi tidak ada bencana yang tercatat di wilayah itu."
+        },
+        {
+          "who": "menteri_nol",
+          "text": "Anggaran bencana memang fleksibel. Kalau setiap pos kecil diaudit, negara tidak bisa bergerak cepat."
+        },
+        {
+          "who": "sena",
+          "text": "Uangnya berputar ke vendor yang sama, dan vendor itu tidak punya kantor selain kotak pos."
+        },
+        {
+          "who": "you",
+          "text": "Kita ikuti uangnya, bukan retorikanya. Anggaran yang tidak bisa dijelaskan adalah pintu masuk ke kekuasaan tanpa nama."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu membongkar kantor yang secara hukum tidak ada?",
+          "options": [
+            {
+              "label": "Audit pos anggaran hantu dan lindungi para saksi.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a41_c4_audit",
+                "s8_a41_c4_deal",
+                "s8_a41_c4_force"
+              ],
+              "outcome": "Audit membuka pos anggaran hantu. Dokumen dan saksi diselamatkan, tetapi sebagian pegawai mengaku mereka hanya menjalankan perintah.",
+              "why": "Lembaga rahasia tidak boleh dibongkar dengan menghukum orang yang paling kecil di dalamnya.",
+              "next": 5004
+            },
+            {
+              "label": "Negosiasikan akses terbatas ke pos anggaran hantu.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a41_c4_audit",
+                "s8_a41_c4_deal",
+                "s8_a41_c4_force"
+              ],
+              "outcome": "Akses diperoleh, tetapi pos anggaran hantu memindahkan berkas paling sensitif sebelum tim masuk. bantuan bencana dan akuntabilitas publik tetap terancam.",
+              "why": "Negosiasi dengan pemilik rahasia menentukan seberapa banyak kebenaran yang kau terima.",
+              "next": 5004
+            },
+            {
+              "label": "Geledah pos anggaran hantu secara langsung tanpa pemberitahuan.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a41_c4_audit",
+                "s8_a41_c4_deal",
+                "s8_a41_c4_force"
+              ],
+              "outcome": "Geledah berlangsung dramatis. Bukti didapat, tetapi jaringan menutup pintu lain dan dua saksi menghilang.",
+              "why": "Serangan cepat bisa membuka ruang, tetapi juga memberi musuh alasan untuk mempercepat penghapusan.",
+              "next": 5004
+            }
+          ]
+        }
+      ],
+      "next": 5004
+    },
+    {
+      "id": 5004,
+      "act": 41,
+      "title": "Biro Ketujuh",
+      "place": "Biro Ketujuh",
+      "time": "Hari 1020",
+      "bg": "hq",
+      "echelon": "Jaksa Agung · Penjaga Nol",
+      "focus": "Biro Ketujuh: Biro Ketujuh",
+      "caseNote": "Perkara Biro Ketujuh membuka Biro Ketujuh dan mempertaruhkan kebebasan warga dan supremasi hukum.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Biro Ketujuh tidak ada di bagan organisasi, tetapi semua direktur tahu nomor teleponnya."
+        },
+        {
+          "who": "kantor",
+          "text": "Kami hanya memberi nasihat hukum. Kalau nasihat itu dipakai untuk hal lain, itu bukan tanggung jawab kami."
+        },
+        {
+          "who": "amara",
+          "text": "Nasihat mereka menjadi dasar penahanan tanpa surat, penyadapan tanpa izin, dan kontrak tanpa tender."
+        },
+        {
+          "who": "you",
+          "text": "Kalau biro ini hanya memberi nasihat, kita minta daftar nasihat dan daftar orang yang mendengarkannya."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu membongkar kantor yang secara hukum tidak ada?",
+          "options": [
+            {
+              "label": "Audit Biro Ketujuh dan lindungi para saksi.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a41_c5_audit",
+                "s8_a41_c5_deal",
+                "s8_a41_c5_force"
+              ],
+              "outcome": "Audit membuka Biro Ketujuh. Dokumen dan saksi diselamatkan, tetapi sebagian pegawai mengaku mereka hanya menjalankan perintah.",
+              "why": "Lembaga rahasia tidak boleh dibongkar dengan menghukum orang yang paling kecil di dalamnya.",
+              "next": 5005
+            },
+            {
+              "label": "Negosiasikan akses terbatas ke Biro Ketujuh.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a41_c5_audit",
+                "s8_a41_c5_deal",
+                "s8_a41_c5_force"
+              ],
+              "outcome": "Akses diperoleh, tetapi Biro Ketujuh memindahkan berkas paling sensitif sebelum tim masuk. kebebasan warga dan supremasi hukum tetap terancam.",
+              "why": "Negosiasi dengan pemilik rahasia menentukan seberapa banyak kebenaran yang kau terima.",
+              "next": 5005
+            },
+            {
+              "label": "Geledah Biro Ketujuh secara langsung tanpa pemberitahuan.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a41_c5_audit",
+                "s8_a41_c5_deal",
+                "s8_a41_c5_force"
+              ],
+              "outcome": "Geledah berlangsung dramatis. Bukti didapat, tetapi jaringan menutup pintu lain dan dua saksi menghilang.",
+              "why": "Serangan cepat bisa membuka ruang, tetapi juga memberi musuh alasan untuk mempercepat penghapusan.",
+              "next": 5005
+            }
+          ]
+        }
+      ],
+      "next": 5005
+    },
+    {
+      "id": 5005,
+      "act": 41,
+      "title": "Sidang Tanpa Nama",
+      "place": "Ruang Sidang Bawah Tanah",
+      "time": "Hari 1024",
+      "bg": "agung",
+      "echelon": "Jaksa Agung · Penjaga Nol",
+      "focus": "Sidang Tanpa Nama: sidang tanpa nama",
+      "caseNote": "Perkara Sidang Tanpa Nama membuka sidang tanpa nama dan mempertaruhkan hak terdakwa dan catatan peradilan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di bawah gedung kejaksaan ada ruang sidang tanpa papan nama, tanpa kursi publik, dan tanpa catatan perkara."
+        },
+        {
+          "who": "mahkamah",
+          "text": "Sidang ini untuk kepentingan negara. Nama peserta tidak dicatat agar tidak ada yang bisa dipaksa bersaksi."
+        },
+        {
+          "who": "saksi",
+          "text": "Saya pernah diadili di sini. Saya tidak tahu pasal apa yang dipakai, dan tidak ada yang memberi saya salinan putusan."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka ruang ini, catat siapa yang pernah diadili, dan beri mereka hak untuk membaca berkasnya."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu membongkar kantor yang secara hukum tidak ada?",
+          "options": [
+            {
+              "label": "Audit sidang tanpa nama dan lindungi para saksi.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a41_c6_audit",
+                "s8_a41_c6_deal",
+                "s8_a41_c6_force"
+              ],
+              "outcome": "Audit membuka sidang tanpa nama. Dokumen dan saksi diselamatkan, tetapi sebagian pegawai mengaku mereka hanya menjalankan perintah.",
+              "why": "Lembaga rahasia tidak boleh dibongkar dengan menghukum orang yang paling kecil di dalamnya.",
+              "next": 5006
+            },
+            {
+              "label": "Negosiasikan akses terbatas ke sidang tanpa nama.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a41_c6_audit",
+                "s8_a41_c6_deal",
+                "s8_a41_c6_force"
+              ],
+              "outcome": "Akses diperoleh, tetapi sidang tanpa nama memindahkan berkas paling sensitif sebelum tim masuk. hak terdakwa dan catatan peradilan tetap terancam.",
+              "why": "Negosiasi dengan pemilik rahasia menentukan seberapa banyak kebenaran yang kau terima.",
+              "next": 5006
+            },
+            {
+              "label": "Geledah sidang tanpa nama secara langsung tanpa pemberitahuan.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a41_c6_audit",
+                "s8_a41_c6_deal",
+                "s8_a41_c6_force"
+              ],
+              "outcome": "Geledah berlangsung dramatis. Bukti didapat, tetapi jaringan menutup pintu lain dan dua saksi menghilang.",
+              "why": "Serangan cepat bisa membuka ruang, tetapi juga memberi musuh alasan untuk mempercepat penghapusan.",
+              "next": 5006
+            }
+          ]
+        }
+      ],
+      "next": 5006
+    },
+    {
+      "id": 5006,
+      "act": 41,
+      "title": "Pintu Darurat",
+      "place": "Lantai Tujuh Belas",
+      "time": "Hari 1028",
+      "bg": "audit",
+      "echelon": "Jaksa Agung · Penjaga Nol",
+      "focus": "Pintu Darurat: pintu darurat",
+      "caseNote": "Perkara Pintu Darurat membuka pintu darurat dan mempertaruhkan bukti dan keselamatan tim.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Pintu darurat di lantai tujuh belas terkunci dari luar. Di belakangnya ada ruang server dan lemari berkas yang tidak terdaftar."
+        },
+        {
+          "who": "garda",
+          "text": "Kami menjaga pintu ini atas perintah lisan. Tidak ada dokumen, tidak ada jadwal, tidak ada nama."
+        },
+        {
+          "who": "nara",
+          "text": "Server itu menyimpan salinan putusan, surat panggilan, dan daftar orang yang pernah ditahan tanpa perkara."
+        },
+        {
+          "who": "you",
+          "text": "Kita segel ruang ini dengan prosedur, bukan dengan palu. Setiap barang harus punya nomor dan rantai custody."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu membongkar kantor yang secara hukum tidak ada?",
+          "options": [
+            {
+              "label": "Audit pintu darurat dan lindungi para saksi.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a41_c7_audit",
+                "s8_a41_c7_deal",
+                "s8_a41_c7_force"
+              ],
+              "outcome": "Audit membuka pintu darurat. Dokumen dan saksi diselamatkan, tetapi sebagian pegawai mengaku mereka hanya menjalankan perintah.",
+              "why": "Lembaga rahasia tidak boleh dibongkar dengan menghukum orang yang paling kecil di dalamnya.",
+              "next": 5007
+            },
+            {
+              "label": "Negosiasikan akses terbatas ke pintu darurat.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a41_c7_audit",
+                "s8_a41_c7_deal",
+                "s8_a41_c7_force"
+              ],
+              "outcome": "Akses diperoleh, tetapi pintu darurat memindahkan berkas paling sensitif sebelum tim masuk. bukti dan keselamatan tim tetap terancam.",
+              "why": "Negosiasi dengan pemilik rahasia menentukan seberapa banyak kebenaran yang kau terima.",
+              "next": 5007
+            },
+            {
+              "label": "Geledah pintu darurat secara langsung tanpa pemberitahuan.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a41_c7_audit",
+                "s8_a41_c7_deal",
+                "s8_a41_c7_force"
+              ],
+              "outcome": "Geledah berlangsung dramatis. Bukti didapat, tetapi jaringan menutup pintu lain dan dua saksi menghilang.",
+              "why": "Serangan cepat bisa membuka ruang, tetapi juga memberi musuh alasan untuk mempercepat penghapusan.",
+              "next": 5007
+            }
+          ]
+        }
+      ],
+      "next": 5007
+    },
+    {
+      "id": 5007,
+      "act": 41,
+      "title": "Segel Mahkota",
+      "place": "Ruang Segel",
+      "time": "Hari 1032",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penjaga Nol",
+      "focus": "Segel Mahkota: segel mahkota",
+      "caseNote": "Perkara Segel Mahkota membuka segel mahkota dan mempertaruhkan seluruh institusi negara.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di dalam lemari terakhir ada segel logam berbentuk mahkota tanpa negara, ditempel pada dokumen yang tidak pernah masuk arsip nasional."
+        },
+        {
+          "who": "wali_mahkota",
+          "text": "Segel itu lambang kepatuhan, bukan kekuasaan. Orang yang memahaminya akan tahu bahwa hukum selalu punya penjaga di balik layar."
+        },
+        {
+          "who": "sena",
+          "text": "Segel yang sama muncul di piagam kota kembar, kontrak bank mahkota, dan dekrit legiun. Ini bukan biro kecil. Ini pintu ke institusi yang lebih tua dari republik."
+        },
+        {
+          "who": "you",
+          "text": "Kalau segel ini muncul di semua perkara, maka kita bukan sedang membongkar kantor. Kita sedang membongkar negara kedua."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu membongkar kantor yang secara hukum tidak ada?",
+          "options": [
+            {
+              "label": "Audit segel mahkota dan lindungi para saksi.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a41_c8_audit",
+                "s8_a41_c8_deal",
+                "s8_a41_c8_force"
+              ],
+              "outcome": "Audit membuka segel mahkota. Dokumen dan saksi diselamatkan, tetapi sebagian pegawai mengaku mereka hanya menjalankan perintah.",
+              "why": "Lembaga rahasia tidak boleh dibongkar dengan menghukum orang yang paling kecil di dalamnya."
+            },
+            {
+              "label": "Negosiasikan akses terbatas ke segel mahkota.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a41_c8_audit",
+                "s8_a41_c8_deal",
+                "s8_a41_c8_force"
+              ],
+              "outcome": "Akses diperoleh, tetapi segel mahkota memindahkan berkas paling sensitif sebelum tim masuk. seluruh institusi negara tetap terancam.",
+              "why": "Negosiasi dengan pemilik rahasia menentukan seberapa banyak kebenaran yang kau terima."
+            },
+            {
+              "label": "Geledah segel mahkota secara langsung tanpa pemberitahuan.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a41_c8_audit",
+                "s8_a41_c8_deal",
+                "s8_a41_c8_force"
+              ],
+              "outcome": "Geledah berlangsung dramatis. Bukti didapat, tetapi jaringan menutup pintu lain dan dua saksi menghilang.",
+              "why": "Serangan cepat bisa membuka ruang, tetapi juga memberi musuh alasan untuk mempercepat penghapusan."
+            }
+          ]
+        }
+      ],
+      "next": null
+    },
+    {
+      "id": 5008,
+      "act": 42,
+      "title": "Dua Kota, Satu Pagar",
+      "place": "Perbatasan Nusa Karya",
+      "time": "Hari 1036",
+      "bg": "office",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Manusia",
+      "focus": "Dua Kota, Satu Pagar: perjanjian kota kembar",
+      "caseNote": "Perkara Dua Kota, Satu Pagar membuka perjanjian kota kembar dan mempertaruhkan yurisdiksi warga perbatasan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Sebuah pagar membelah jalan, pasar, dan rumah. Di satu sisi hukum Nusa Karya, di sisi lain hukum Kota Kembar."
+        },
+        {
+          "who": "kembar",
+          "text": "Pagar ini hanya administratif. Warga tetap satu masyarakat; yang berbeda hanya kantor yang mengurus mereka."
+        },
+        {
+          "who": "nara",
+          "text": "Perjanjian kota kembar tidak pernah disahkan parlemen. Ia hanya lampiran kontrak investasi."
+        },
+        {
+          "who": "you",
+          "text": "Kalau pagar ini administratif, kita minta dasar administratifnya. Kalau tidak ada, pagar ini tidak boleh mengadili orang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Kota mana yang berhak mengadili warga di perbatasan?",
+          "options": [
+            {
+              "label": "Ajukan ekstradisi resmi untuk perjanjian kota kembar.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a42_c1_audit",
+                "s8_a42_c1_deal",
+                "s8_a42_c1_force"
+              ],
+              "outcome": "Ekstradisi diterima. perjanjian kota kembar diadili, tetapi yurisdiksi warga perbatasan terungkap sebagai korban perjanjian kota yang tidak pernah disahkan.",
+              "why": "Hukum harus tetap bisa menjangkau orang yang dilindungi oleh batas yang ia buat sendiri.",
+              "next": 5009
+            },
+            {
+              "label": "Negosiasikan pengadilan bersama dengan perjanjian kota kembar.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a42_c1_audit",
+                "s8_a42_c1_deal",
+                "s8_a42_c1_force"
+              ],
+              "outcome": "Pengadilan bersama dibentuk. Dua pemerintah duduk di meja yang sama, tetapi perjanjian kota kembar menuntut kekebalan bagi pejabatnya.",
+              "why": "Kompromi lintas batas berguna jika tidak menghapus tanggung jawab.",
+              "next": 5009
+            },
+            {
+              "label": "Lakukan operasi lintas batas tanpa izin.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a42_c1_audit",
+                "s8_a42_c1_deal",
+                "s8_a42_c1_force"
+              ],
+              "outcome": "Operasi berhasil menangkap perjanjian kota kembar. Pemerintah kota kembar menuduh kejaksaan melanggar kedaulatan, dan yurisdiksi warga perbatasan memburuk.",
+              "why": "Melanggar batas untuk menegakkan hukum bisa membuat hukum itu sendiri kehilangan batas.",
+              "next": 5009
+            }
+          ]
+        }
+      ],
+      "next": 5009
+    },
+    {
+      "id": 5009,
+      "act": 42,
+      "title": "Paspor Kembar",
+      "place": "Kantor Imigrasi Kembar",
+      "time": "Hari 1040",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Manusia",
+      "focus": "Paspor Kembar: paspor kembar",
+      "caseNote": "Perkara Paspor Kembar membuka paspor kembar dan mempertaruhkan keadilan bagi korban dan warga tanpa dokumen.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Ribuan warga punya dua paspor, dua nomor induk, dan dua catatan pidana yang tidak saling terhubung."
+        },
+        {
+          "who": "kembar",
+          "text": "Identitas ganda memudahkan mobilitas. Tidak ada yang dirugikan kalau orang bisa memilih kota yang lebih menguntungkan."
+        },
+        {
+          "who": "amara",
+          "text": "Orang yang punya dua identitas bisa menghindari pidana. Orang yang tidak punya identitas justru kehilangan layanan."
+        },
+        {
+          "who": "you",
+          "text": "Kita satukan data, bukan untuk menghukum warga, tetapi untuk memastikan tidak ada pelaku yang bersembunyi di balik dua nama."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Kota mana yang berhak mengadili warga di perbatasan?",
+          "options": [
+            {
+              "label": "Ajukan ekstradisi resmi untuk paspor kembar.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a42_c2_audit",
+                "s8_a42_c2_deal",
+                "s8_a42_c2_force"
+              ],
+              "outcome": "Ekstradisi diterima. paspor kembar diadili, tetapi keadilan bagi korban dan warga tanpa dokumen terungkap sebagai korban perjanjian kota yang tidak pernah disahkan.",
+              "why": "Hukum harus tetap bisa menjangkau orang yang dilindungi oleh batas yang ia buat sendiri.",
+              "next": 5010
+            },
+            {
+              "label": "Negosiasikan pengadilan bersama dengan paspor kembar.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a42_c2_audit",
+                "s8_a42_c2_deal",
+                "s8_a42_c2_force"
+              ],
+              "outcome": "Pengadilan bersama dibentuk. Dua pemerintah duduk di meja yang sama, tetapi paspor kembar menuntut kekebalan bagi pejabatnya.",
+              "why": "Kompromi lintas batas berguna jika tidak menghapus tanggung jawab.",
+              "next": 5010
+            },
+            {
+              "label": "Lakukan operasi lintas batas tanpa izin.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a42_c2_audit",
+                "s8_a42_c2_deal",
+                "s8_a42_c2_force"
+              ],
+              "outcome": "Operasi berhasil menangkap paspor kembar. Pemerintah kota kembar menuduh kejaksaan melanggar kedaulatan, dan keadilan bagi korban dan warga tanpa dokumen memburuk.",
+              "why": "Melanggar batas untuk menegakkan hukum bisa membuat hukum itu sendiri kehilangan batas.",
+              "next": 5010
+            }
+          ]
+        }
+      ],
+      "next": 5010
+    },
+    {
+      "id": 5010,
+      "act": 42,
+      "title": "Mayat di Perbatasan",
+      "place": "Rumah Sakit Perbatasan",
+      "time": "Hari 1044",
+      "bg": "court",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Manusia",
+      "focus": "Mayat di Perbatasan: mayat perbatasan",
+      "caseNote": "Perkara Mayat di Perbatasan membuka mayat perbatasan dan mempertaruhkan akses keadilan bagi pekerja lintas batas.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Mayat seorang pekerja ditemukan tepat di garis pagar. Dua kota mengklaim tidak berwenang."
+        },
+        {
+          "who": "kembar",
+          "text": "Korban bukan warga kami. Ia hanya melintas. Kasus ini sebaiknya diserahkan kepada kota asalnya."
+        },
+        {
+          "who": "saksi",
+          "text": "Ia bekerja di pabrik sisi kota kembar, tetapi tinggal di sisi Nusa Karya. Tidak ada kota yang mau mengakui dia sebagai warga."
+        },
+        {
+          "who": "you",
+          "text": "Kita ambil yurisdiksi berdasarkan tempat kerja dan tempat tinggal, lalu kita minta dua kota menghormati proses yang sama."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Kota mana yang berhak mengadili warga di perbatasan?",
+          "options": [
+            {
+              "label": "Ajukan ekstradisi resmi untuk mayat perbatasan.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a42_c3_audit",
+                "s8_a42_c3_deal",
+                "s8_a42_c3_force"
+              ],
+              "outcome": "Ekstradisi diterima. mayat perbatasan diadili, tetapi akses keadilan bagi pekerja lintas batas terungkap sebagai korban perjanjian kota yang tidak pernah disahkan.",
+              "why": "Hukum harus tetap bisa menjangkau orang yang dilindungi oleh batas yang ia buat sendiri.",
+              "next": 5011
+            },
+            {
+              "label": "Negosiasikan pengadilan bersama dengan mayat perbatasan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a42_c3_audit",
+                "s8_a42_c3_deal",
+                "s8_a42_c3_force"
+              ],
+              "outcome": "Pengadilan bersama dibentuk. Dua pemerintah duduk di meja yang sama, tetapi mayat perbatasan menuntut kekebalan bagi pejabatnya.",
+              "why": "Kompromi lintas batas berguna jika tidak menghapus tanggung jawab.",
+              "next": 5011
+            },
+            {
+              "label": "Lakukan operasi lintas batas tanpa izin.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a42_c3_audit",
+                "s8_a42_c3_deal",
+                "s8_a42_c3_force"
+              ],
+              "outcome": "Operasi berhasil menangkap mayat perbatasan. Pemerintah kota kembar menuduh kejaksaan melanggar kedaulatan, dan akses keadilan bagi pekerja lintas batas memburuk.",
+              "why": "Melanggar batas untuk menegakkan hukum bisa membuat hukum itu sendiri kehilangan batas.",
+              "next": 5011
+            }
+          ]
+        }
+      ],
+      "next": 5011
+    },
+    {
+      "id": 5011,
+      "act": 42,
+      "title": "Hukum yang Memilih Kota",
+      "place": "Pengadilan Perbatasan",
+      "time": "Hari 1048",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Manusia",
+      "focus": "Hukum yang Memilih Kota: putusan kembar",
+      "caseNote": "Perkara Hukum yang Memilih Kota membuka putusan kembar dan mempertaruhkan kepastian hukum dan netralitas hakim.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Hakim di dua kota menerima perkara yang sama dengan putusan berbeda."
+        },
+        {
+          "who": "mahkamah",
+          "text": "Setiap kota punya tradisi hukum sendiri. Harmonisasi tidak harus berarti menyeragamkan."
+        },
+        {
+          "who": "sena",
+          "text": "Perbedaannya bukan tradisi. Perbedaannya adalah siapa yang membayar hakim dan siapa yang memiliki tanah."
+        },
+        {
+          "who": "you",
+          "text": "Kita bawa perkara ini ke pengadilan bersama, dengan hakim dari dua kota dan pengawasan publik."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Kota mana yang berhak mengadili warga di perbatasan?",
+          "options": [
+            {
+              "label": "Ajukan ekstradisi resmi untuk putusan kembar.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a42_c4_audit",
+                "s8_a42_c4_deal",
+                "s8_a42_c4_force"
+              ],
+              "outcome": "Ekstradisi diterima. putusan kembar diadili, tetapi kepastian hukum dan netralitas hakim terungkap sebagai korban perjanjian kota yang tidak pernah disahkan.",
+              "why": "Hukum harus tetap bisa menjangkau orang yang dilindungi oleh batas yang ia buat sendiri.",
+              "next": 5012
+            },
+            {
+              "label": "Negosiasikan pengadilan bersama dengan putusan kembar.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a42_c4_audit",
+                "s8_a42_c4_deal",
+                "s8_a42_c4_force"
+              ],
+              "outcome": "Pengadilan bersama dibentuk. Dua pemerintah duduk di meja yang sama, tetapi putusan kembar menuntut kekebalan bagi pejabatnya.",
+              "why": "Kompromi lintas batas berguna jika tidak menghapus tanggung jawab.",
+              "next": 5012
+            },
+            {
+              "label": "Lakukan operasi lintas batas tanpa izin.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a42_c4_audit",
+                "s8_a42_c4_deal",
+                "s8_a42_c4_force"
+              ],
+              "outcome": "Operasi berhasil menangkap putusan kembar. Pemerintah kota kembar menuduh kejaksaan melanggar kedaulatan, dan kepastian hukum dan netralitas hakim memburuk.",
+              "why": "Melanggar batas untuk menegakkan hukum bisa membuat hukum itu sendiri kehilangan batas.",
+              "next": 5012
+            }
+          ]
+        }
+      ],
+      "next": 5012
+    },
+    {
+      "id": 5012,
+      "act": 42,
+      "title": "Gubernur Dua Wajah",
+      "place": "Istana Kota Kembar",
+      "time": "Hari 1052",
+      "bg": "hq",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Manusia",
+      "focus": "Gubernur Dua Wajah: gubernur dua wajah",
+      "caseNote": "Perkara Gubernur Dua Wajah membuka gubernur dua wajah dan mempertaruhkan layanan dasar dan keuangan daerah.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Gubernur Kota Kembar menandatangani perjanjian dengan dirinya sendiri sebagai kepala perusahaan pembangunan."
+        },
+        {
+          "who": "kembar",
+          "text": "Itu praktik lama. Selama pembangunan berjalan, konflik kepentingan dianggap soal administrasi."
+        },
+        {
+          "who": "nara",
+          "text": "Perusahaan itu memegang lisensi air, listrik, dan jalan. Warga membayar dua kali: sebagai pajak dan sebagai pelanggan."
+        },
+        {
+          "who": "you",
+          "text": "Kita minta audit kekayaan gubernur, buka kontrak, dan hentikan pemisahan perusahaan yang hanya ada di atas kertas."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Kota mana yang berhak mengadili warga di perbatasan?",
+          "options": [
+            {
+              "label": "Ajukan ekstradisi resmi untuk gubernur dua wajah.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a42_c5_audit",
+                "s8_a42_c5_deal",
+                "s8_a42_c5_force"
+              ],
+              "outcome": "Ekstradisi diterima. gubernur dua wajah diadili, tetapi layanan dasar dan keuangan daerah terungkap sebagai korban perjanjian kota yang tidak pernah disahkan.",
+              "why": "Hukum harus tetap bisa menjangkau orang yang dilindungi oleh batas yang ia buat sendiri.",
+              "next": 5013
+            },
+            {
+              "label": "Negosiasikan pengadilan bersama dengan gubernur dua wajah.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a42_c5_audit",
+                "s8_a42_c5_deal",
+                "s8_a42_c5_force"
+              ],
+              "outcome": "Pengadilan bersama dibentuk. Dua pemerintah duduk di meja yang sama, tetapi gubernur dua wajah menuntut kekebalan bagi pejabatnya.",
+              "why": "Kompromi lintas batas berguna jika tidak menghapus tanggung jawab.",
+              "next": 5013
+            },
+            {
+              "label": "Lakukan operasi lintas batas tanpa izin.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a42_c5_audit",
+                "s8_a42_c5_deal",
+                "s8_a42_c5_force"
+              ],
+              "outcome": "Operasi berhasil menangkap gubernur dua wajah. Pemerintah kota kembar menuduh kejaksaan melanggar kedaulatan, dan layanan dasar dan keuangan daerah memburuk.",
+              "why": "Melanggar batas untuk menegakkan hukum bisa membuat hukum itu sendiri kehilangan batas.",
+              "next": 5013
+            }
+          ]
+        }
+      ],
+      "next": 5013
+    },
+    {
+      "id": 5013,
+      "act": 42,
+      "title": "Ekstradisi Terbalik",
+      "place": "Bandara Kembar",
+      "time": "Hari 1056",
+      "bg": "agung",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Manusia",
+      "focus": "Ekstradisi Terbalik: permintaan ekstradisi",
+      "caseNote": "Perkara Ekstradisi Terbalik membuka permintaan ekstradisi dan mempertaruhkan kemerdekaan kejaksaan dan hak jaksa.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Kota Kembar meminta ekstradisi seorang jaksa Nusa Karya yang menyelidiki mereka."
+        },
+        {
+          "who": "kembar",
+          "text": "Jaksa itu mengganggu kerja sama lintas kota. Kami punya bukti ia menyalahgunakan wewenang."
+        },
+        {
+          "who": "amara",
+          "text": "Bukti mereka berasal dari surat panggilan mahkamah bayangan. Tidak ada pengadilan negara yang pernah memeriksanya."
+        },
+        {
+          "who": "you",
+          "text": "Kita tolak ekstradisi, tetapi kita buka berkasnya sendiri agar publik melihat siapa yang sebenarnya menghindari pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Kota mana yang berhak mengadili warga di perbatasan?",
+          "options": [
+            {
+              "label": "Ajukan ekstradisi resmi untuk permintaan ekstradisi.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a42_c6_audit",
+                "s8_a42_c6_deal",
+                "s8_a42_c6_force"
+              ],
+              "outcome": "Ekstradisi diterima. permintaan ekstradisi diadili, tetapi kemerdekaan kejaksaan dan hak jaksa terungkap sebagai korban perjanjian kota yang tidak pernah disahkan.",
+              "why": "Hukum harus tetap bisa menjangkau orang yang dilindungi oleh batas yang ia buat sendiri.",
+              "next": 5014
+            },
+            {
+              "label": "Negosiasikan pengadilan bersama dengan permintaan ekstradisi.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a42_c6_audit",
+                "s8_a42_c6_deal",
+                "s8_a42_c6_force"
+              ],
+              "outcome": "Pengadilan bersama dibentuk. Dua pemerintah duduk di meja yang sama, tetapi permintaan ekstradisi menuntut kekebalan bagi pejabatnya.",
+              "why": "Kompromi lintas batas berguna jika tidak menghapus tanggung jawab.",
+              "next": 5014
+            },
+            {
+              "label": "Lakukan operasi lintas batas tanpa izin.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a42_c6_audit",
+                "s8_a42_c6_deal",
+                "s8_a42_c6_force"
+              ],
+              "outcome": "Operasi berhasil menangkap permintaan ekstradisi. Pemerintah kota kembar menuduh kejaksaan melanggar kedaulatan, dan kemerdekaan kejaksaan dan hak jaksa memburuk.",
+              "why": "Melanggar batas untuk menegakkan hukum bisa membuat hukum itu sendiri kehilangan batas.",
+              "next": 5014
+            }
+          ]
+        }
+      ],
+      "next": 5014
+    },
+    {
+      "id": 5014,
+      "act": 42,
+      "title": "Peta yang Bergerak",
+      "place": "Dinas Tata Kota",
+      "time": "Hari 1060",
+      "bg": "audit",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Manusia",
+      "focus": "Peta yang Bergerak: peta yang bergerak",
+      "caseNote": "Perkara Peta yang Bergerak membuka peta yang bergerak dan mempertaruhkan hak atas kota dan tempat tinggal.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Peta kota berubah setiap kali kontrak baru ditandatangani. Jalan, sungai, dan batas lingkungan berpindah tanpa sidang."
+        },
+        {
+          "who": "kembar",
+          "text": "Peta adalah dokumen teknis. Perubahan kecil tidak perlu melibatkan pengadilan."
+        },
+        {
+          "who": "saksi",
+          "text": "Rumah saya berpindah dari kota A ke kota B tiga kali. Setiap kali, pajak dan layanan saya berubah."
+        },
+        {
+          "who": "you",
+          "text": "Kita bekukan peta, buka riwayat perubahan, dan minta setiap perubahan diuji dampaknya pada warga."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Kota mana yang berhak mengadili warga di perbatasan?",
+          "options": [
+            {
+              "label": "Ajukan ekstradisi resmi untuk peta yang bergerak.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a42_c7_audit",
+                "s8_a42_c7_deal",
+                "s8_a42_c7_force"
+              ],
+              "outcome": "Ekstradisi diterima. peta yang bergerak diadili, tetapi hak atas kota dan tempat tinggal terungkap sebagai korban perjanjian kota yang tidak pernah disahkan.",
+              "why": "Hukum harus tetap bisa menjangkau orang yang dilindungi oleh batas yang ia buat sendiri.",
+              "next": 5015
+            },
+            {
+              "label": "Negosiasikan pengadilan bersama dengan peta yang bergerak.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a42_c7_audit",
+                "s8_a42_c7_deal",
+                "s8_a42_c7_force"
+              ],
+              "outcome": "Pengadilan bersama dibentuk. Dua pemerintah duduk di meja yang sama, tetapi peta yang bergerak menuntut kekebalan bagi pejabatnya.",
+              "why": "Kompromi lintas batas berguna jika tidak menghapus tanggung jawab.",
+              "next": 5015
+            },
+            {
+              "label": "Lakukan operasi lintas batas tanpa izin.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a42_c7_audit",
+                "s8_a42_c7_deal",
+                "s8_a42_c7_force"
+              ],
+              "outcome": "Operasi berhasil menangkap peta yang bergerak. Pemerintah kota kembar menuduh kejaksaan melanggar kedaulatan, dan hak atas kota dan tempat tinggal memburuk.",
+              "why": "Melanggar batas untuk menegakkan hukum bisa membuat hukum itu sendiri kehilangan batas.",
+              "next": 5015
+            }
+          ]
+        }
+      ],
+      "next": 5015
+    },
+    {
+      "id": 5015,
+      "act": 42,
+      "title": "Kota yang Menjadi Negara",
+      "place": "Balai Kota Kembar",
+      "time": "Hari 1064",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Manusia",
+      "focus": "Kota yang Menjadi Negara: piagam kota",
+      "caseNote": "Perkara Kota yang Menjadi Negara membuka piagam kota dan mempertaruhkan kedaulatan negara dan hak warga.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Gubernur mengumumkan piagam kota yang memberi Kota Kembar kewenangan membuat uang, tentara, dan pengadilan sendiri."
+        },
+        {
+          "who": "wali_mahkota",
+          "text": "Kota ini sudah lama mengurus dirinya sendiri. Piagam hanya mengakui kenyataan yang sudah ada."
+        },
+        {
+          "who": "sena",
+          "text": "Piagam itu memakai segel mahkota. Kota Kembar bukan negara baru; ia pintu masuk negara kedua yang sudah hidup di dalam negara."
+        },
+        {
+          "who": "you",
+          "text": "Kita ajukan uji konstitusional, bukan tank. Kalau piagam ini sah, rakyat harus memutuskan; kalau tidak, kita bongkar dasarnya."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Kota mana yang berhak mengadili warga di perbatasan?",
+          "options": [
+            {
+              "label": "Ajukan ekstradisi resmi untuk piagam kota.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a42_c8_audit",
+                "s8_a42_c8_deal",
+                "s8_a42_c8_force"
+              ],
+              "outcome": "Ekstradisi diterima. piagam kota diadili, tetapi kedaulatan negara dan hak warga terungkap sebagai korban perjanjian kota yang tidak pernah disahkan.",
+              "why": "Hukum harus tetap bisa menjangkau orang yang dilindungi oleh batas yang ia buat sendiri."
+            },
+            {
+              "label": "Negosiasikan pengadilan bersama dengan piagam kota.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a42_c8_audit",
+                "s8_a42_c8_deal",
+                "s8_a42_c8_force"
+              ],
+              "outcome": "Pengadilan bersama dibentuk. Dua pemerintah duduk di meja yang sama, tetapi piagam kota menuntut kekebalan bagi pejabatnya.",
+              "why": "Kompromi lintas batas berguna jika tidak menghapus tanggung jawab."
+            },
+            {
+              "label": "Lakukan operasi lintas batas tanpa izin.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a42_c8_audit",
+                "s8_a42_c8_deal",
+                "s8_a42_c8_force"
+              ],
+              "outcome": "Operasi berhasil menangkap piagam kota. Pemerintah kota kembar menuduh kejaksaan melanggar kedaulatan, dan kedaulatan negara dan hak warga memburuk.",
+              "why": "Melanggar batas untuk menegakkan hukum bisa membuat hukum itu sendiri kehilangan batas."
+            }
+          ]
+        }
+      ],
+      "next": null
+    },
+    {
+      "id": 5016,
+      "act": 43,
+      "title": "Surat Panggilan",
+      "place": "Kejaksaan Agung",
+      "time": "Hari 1068",
+      "bg": "office",
+      "echelon": "Jaksa Agung · Penyelidik Kantor Nol",
+      "focus": "Surat Panggilan: surat panggilan",
+      "caseNote": "Perkara Surat Panggilan membuka surat panggilan dan mempertaruhkan kewenangan pengadilan dan hak warga.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Surat panggilan datang dari pengadilan yang tidak ada di daftar pengadilan negara."
+        },
+        {
+          "who": "mahkamah",
+          "text": "Kami adalah mahkamah arbitrase internasional. Negara Anda mengakui putusan kami lewat klausul kontrak."
+        },
+        {
+          "who": "nara",
+          "text": "Nomor perkara di surat itu tidak ada di sistem kami, tetapi meterai dan tanda tangannya cocok dengan pejabat negara."
+        },
+        {
+          "who": "you",
+          "text": "Kita balas surat itu dengan permintaan dasar hukum, bukan dengan aba-aba. Kalau mereka punya dasar, mereka akan datang ke pengadilan negara."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu melawan pengadilan yang tidak pernah ada di dalam konstitusi?",
+          "options": [
+            {
+              "label": "Buka surat panggilan dan periksa dasar kewenangannya.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a43_c1_audit",
+                "s8_a43_c1_deal",
+                "s8_a43_c1_force"
+              ],
+              "outcome": "Kewenangan surat panggilan dibuka. Tiga putusan dibatalkan, tetapi kewenangan pengadilan dan hak warga tetap berjalan karena klausul kontrak.",
+              "why": "Pengadilan tanpa dasar hukum harus dikalahkan dengan dasar hukum, bukan dengan pengadilan tandingan.",
+              "next": 5017
+            },
+            {
+              "label": "Negosiasikan pengakuan terbatas untuk surat panggilan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a43_c1_audit",
+                "s8_a43_c1_deal",
+                "s8_a43_c1_force"
+              ],
+              "outcome": "Pengakuan terbatas diberikan. surat panggilan membuka arsip, tetapi menuntut putusannya tetap berlaku untuk perkara lama.",
+              "why": "Mengakui pengadilan bayangan sedikit saja berarti memberinya tempat di dalam hukum.",
+              "next": 5017
+            },
+            {
+              "label": "Kirim surat panggilan balik kepada surat panggilan.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a43_c1_audit",
+                "s8_a43_c1_deal",
+                "s8_a43_c1_force"
+              ],
+              "outcome": "Surat panggilan balik mengguncang surat panggilan. Namun kewenangan pengadilan dan hak warga menuduh kejaksaan melakukan peradilan politik.",
+              "why": "Melawan surat palsu dengan surat lain hanya sah jika dasarnya bisa diuji.",
+              "next": 5017
+            }
+          ]
+        }
+      ],
+      "next": 5017
+    },
+    {
+      "id": 5017,
+      "act": 43,
+      "title": "Hakim yang Tidak Ada",
+      "place": "Hotel Mahkamah",
+      "time": "Hari 1072",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penyelidik Kantor Nol",
+      "focus": "Hakim yang Tidak Ada: hakim bayangan",
+      "caseNote": "Perkara Hakim yang Tidak Ada membuka hakim bayangan dan mempertaruhkan independensi peradilan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Tiga hakim mahkamah bayangan memutus perkara dari kamar hotel, tanpa ruang sidang dan tanpa catatan publik."
+        },
+        {
+          "who": "mahkamah",
+          "text": "Kami tidak butuh ruang sidang. Yang penting putusan bisa dieksekusi."
+        },
+        {
+          "who": "saksi",
+          "text": "Saya pernah menjadi penerjemah di sidang itu. Hakimnya tidak memperkenalkan diri, dan berkasnya dibawa masuk dan keluar dalam koper."
+        },
+        {
+          "who": "you",
+          "text": "Kita identifikasi hakim, periksa sumber pendapatannya, dan buka putusan yang mereka tanda tangani."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu melawan pengadilan yang tidak pernah ada di dalam konstitusi?",
+          "options": [
+            {
+              "label": "Buka hakim bayangan dan periksa dasar kewenangannya.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a43_c2_audit",
+                "s8_a43_c2_deal",
+                "s8_a43_c2_force"
+              ],
+              "outcome": "Kewenangan hakim bayangan dibuka. Tiga putusan dibatalkan, tetapi independensi peradilan tetap berjalan karena klausul kontrak.",
+              "why": "Pengadilan tanpa dasar hukum harus dikalahkan dengan dasar hukum, bukan dengan pengadilan tandingan.",
+              "next": 5018
+            },
+            {
+              "label": "Negosiasikan pengakuan terbatas untuk hakim bayangan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a43_c2_audit",
+                "s8_a43_c2_deal",
+                "s8_a43_c2_force"
+              ],
+              "outcome": "Pengakuan terbatas diberikan. hakim bayangan membuka arsip, tetapi menuntut putusannya tetap berlaku untuk perkara lama.",
+              "why": "Mengakui pengadilan bayangan sedikit saja berarti memberinya tempat di dalam hukum.",
+              "next": 5018
+            },
+            {
+              "label": "Kirim surat panggilan balik kepada hakim bayangan.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a43_c2_audit",
+                "s8_a43_c2_deal",
+                "s8_a43_c2_force"
+              ],
+              "outcome": "Surat panggilan balik mengguncang hakim bayangan. Namun independensi peradilan menuduh kejaksaan melakukan peradilan politik.",
+              "why": "Melawan surat palsu dengan surat lain hanya sah jika dasarnya bisa diuji.",
+              "next": 5018
+            }
+          ]
+        }
+      ],
+      "next": 5018
+    },
+    {
+      "id": 5018,
+      "act": 43,
+      "title": "Putusan Sebelum Sidang",
+      "place": "Arsip Putusan",
+      "time": "Hari 1076",
+      "bg": "court",
+      "echelon": "Jaksa Agung · Penyelidik Kantor Nol",
+      "focus": "Putusan Sebelum Sidang: putusan sebelum sidang",
+      "caseNote": "Perkara Putusan Sebelum Sidang membuka putusan sebelum sidang dan mempertaruhkan keadilan prosedural.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Sebuah putusan sudah ditandatangani sebelum sidang pertama dimulai."
+        },
+        {
+          "who": "mahkamah",
+          "text": "Itu draf. Semua pengadilan menyiapkan draf untuk mempercepat proses."
+        },
+        {
+          "who": "amara",
+          "text": "Draf itu sudah memuat nomor putusan, jumlah ganti rugi, dan nama pihak yang menang. Tidak ada ruang untuk bukti baru."
+        },
+        {
+          "who": "you",
+          "text": "Kita tunjukkan bahwa putusan sudah ditulis sebelum bukti, dan kita minta pengadilan negara menyatakan putusan itu batal."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu melawan pengadilan yang tidak pernah ada di dalam konstitusi?",
+          "options": [
+            {
+              "label": "Buka putusan sebelum sidang dan periksa dasar kewenangannya.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a43_c3_audit",
+                "s8_a43_c3_deal",
+                "s8_a43_c3_force"
+              ],
+              "outcome": "Kewenangan putusan sebelum sidang dibuka. Tiga putusan dibatalkan, tetapi keadilan prosedural tetap berjalan karena klausul kontrak.",
+              "why": "Pengadilan tanpa dasar hukum harus dikalahkan dengan dasar hukum, bukan dengan pengadilan tandingan.",
+              "next": 5019
+            },
+            {
+              "label": "Negosiasikan pengakuan terbatas untuk putusan sebelum sidang.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a43_c3_audit",
+                "s8_a43_c3_deal",
+                "s8_a43_c3_force"
+              ],
+              "outcome": "Pengakuan terbatas diberikan. putusan sebelum sidang membuka arsip, tetapi menuntut putusannya tetap berlaku untuk perkara lama.",
+              "why": "Mengakui pengadilan bayangan sedikit saja berarti memberinya tempat di dalam hukum.",
+              "next": 5019
+            },
+            {
+              "label": "Kirim surat panggilan balik kepada putusan sebelum sidang.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a43_c3_audit",
+                "s8_a43_c3_deal",
+                "s8_a43_c3_force"
+              ],
+              "outcome": "Surat panggilan balik mengguncang putusan sebelum sidang. Namun keadilan prosedural menuduh kejaksaan melakukan peradilan politik.",
+              "why": "Melawan surat palsu dengan surat lain hanya sah jika dasarnya bisa diuji.",
+              "next": 5019
+            }
+          ]
+        }
+      ],
+      "next": 5019
+    },
+    {
+      "id": 5019,
+      "act": 43,
+      "title": "Klausul Mahkota",
+      "place": "Kantor Kontrak",
+      "time": "Hari 1080",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penyelidik Kantor Nol",
+      "focus": "Klausul Mahkota: klausul mahkota",
+      "caseNote": "Perkara Klausul Mahkota membuka klausul mahkota dan mempertaruhkan aset negara dan kedaulatan hukum.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Setiap kontrak negara memuat klausul yang menyerahkan sengketa kepada mahkamah bayangan."
+        },
+        {
+          "who": "menteri_nol",
+          "text": "Klausul itu standar investasi. Tanpa klausul arbitrase, tidak ada investor yang mau masuk."
+        },
+        {
+          "who": "sena",
+          "text": "Klausul yang sama muncul di kontrak air, listrik, jalan, dan pertahanan. Negara menyerahkan kedaulatannya satu pasal demi satu pasal."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit semua klausul, hitung kerugian negara, dan ajukan revisi kontrak yang tidak bisa menyerahkan yurisdiksi publik."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu melawan pengadilan yang tidak pernah ada di dalam konstitusi?",
+          "options": [
+            {
+              "label": "Buka klausul mahkota dan periksa dasar kewenangannya.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a43_c4_audit",
+                "s8_a43_c4_deal",
+                "s8_a43_c4_force"
+              ],
+              "outcome": "Kewenangan klausul mahkota dibuka. Tiga putusan dibatalkan, tetapi aset negara dan kedaulatan hukum tetap berjalan karena klausul kontrak.",
+              "why": "Pengadilan tanpa dasar hukum harus dikalahkan dengan dasar hukum, bukan dengan pengadilan tandingan.",
+              "next": 5020
+            },
+            {
+              "label": "Negosiasikan pengakuan terbatas untuk klausul mahkota.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a43_c4_audit",
+                "s8_a43_c4_deal",
+                "s8_a43_c4_force"
+              ],
+              "outcome": "Pengakuan terbatas diberikan. klausul mahkota membuka arsip, tetapi menuntut putusannya tetap berlaku untuk perkara lama.",
+              "why": "Mengakui pengadilan bayangan sedikit saja berarti memberinya tempat di dalam hukum.",
+              "next": 5020
+            },
+            {
+              "label": "Kirim surat panggilan balik kepada klausul mahkota.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a43_c4_audit",
+                "s8_a43_c4_deal",
+                "s8_a43_c4_force"
+              ],
+              "outcome": "Surat panggilan balik mengguncang klausul mahkota. Namun aset negara dan kedaulatan hukum menuduh kejaksaan melakukan peradilan politik.",
+              "why": "Melawan surat palsu dengan surat lain hanya sah jika dasarnya bisa diuji.",
+              "next": 5020
+            }
+          ]
+        }
+      ],
+      "next": 5020
+    },
+    {
+      "id": 5020,
+      "act": 43,
+      "title": "Bekas Hakim",
+      "place": "Rumah Hakim Lama",
+      "time": "Hari 1084",
+      "bg": "hq",
+      "echelon": "Jaksa Agung · Penyelidik Kantor Nol",
+      "focus": "Bekas Hakim: bekas hakim",
+      "caseNote": "Perkara Bekas Hakim membuka bekas hakim dan mempertaruhkan kebenaran dan perlindungan saksi.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Seorang pensiunan hakim agung mengaku pernah menandatangani putusan mahkamah bayangan."
+        },
+        {
+          "who": "mahkamah",
+          "text": "Saya hanya memberi pendapat hukum. Putusan akhir dibuat oleh arbiter."
+        },
+        {
+          "who": "saksi",
+          "text": "Ia menyimpan salinan putusan di rumah. Di salah satunya, negara dirugikan empat triliun tanpa pernah muncul di anggaran."
+        },
+        {
+          "who": "you",
+          "text": "Kita lindungi dia sebagai saksi, bukan terdakwa, dan kita minta kesaksiannya diuji di pengadilan terbuka."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu melawan pengadilan yang tidak pernah ada di dalam konstitusi?",
+          "options": [
+            {
+              "label": "Buka bekas hakim dan periksa dasar kewenangannya.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a43_c5_audit",
+                "s8_a43_c5_deal",
+                "s8_a43_c5_force"
+              ],
+              "outcome": "Kewenangan bekas hakim dibuka. Tiga putusan dibatalkan, tetapi kebenaran dan perlindungan saksi tetap berjalan karena klausul kontrak.",
+              "why": "Pengadilan tanpa dasar hukum harus dikalahkan dengan dasar hukum, bukan dengan pengadilan tandingan.",
+              "next": 5021
+            },
+            {
+              "label": "Negosiasikan pengakuan terbatas untuk bekas hakim.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a43_c5_audit",
+                "s8_a43_c5_deal",
+                "s8_a43_c5_force"
+              ],
+              "outcome": "Pengakuan terbatas diberikan. bekas hakim membuka arsip, tetapi menuntut putusannya tetap berlaku untuk perkara lama.",
+              "why": "Mengakui pengadilan bayangan sedikit saja berarti memberinya tempat di dalam hukum.",
+              "next": 5021
+            },
+            {
+              "label": "Kirim surat panggilan balik kepada bekas hakim.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a43_c5_audit",
+                "s8_a43_c5_deal",
+                "s8_a43_c5_force"
+              ],
+              "outcome": "Surat panggilan balik mengguncang bekas hakim. Namun kebenaran dan perlindungan saksi menuduh kejaksaan melakukan peradilan politik.",
+              "why": "Melawan surat palsu dengan surat lain hanya sah jika dasarnya bisa diuji.",
+              "next": 5021
+            }
+          ]
+        }
+      ],
+      "next": 5021
+    },
+    {
+      "id": 5021,
+      "act": 43,
+      "title": "Peradilan Paralel",
+      "place": "Ruang Sidang Bayangan",
+      "time": "Hari 1088",
+      "bg": "agung",
+      "echelon": "Jaksa Agung · Penyelidik Kantor Nol",
+      "focus": "Peradilan Paralel: peradilan paralel",
+      "caseNote": "Perkara Peradilan Paralel membuka peradilan paralel dan mempertaruhkan netralitas aparatur negara.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Mahkamah bayangan membuka peradilan paralel untuk perkara pidana, perdata, dan administrasi."
+        },
+        {
+          "who": "mahkamah",
+          "text": "Kami menawarkan penyelesaian cepat. Pengadilan negara terlalu lambat untuk dunia yang bergerak cepat."
+        },
+        {
+          "who": "nara",
+          "text": "Mereka merekrut hakim, jaksa, dan panitera aktif. Sebagian menerima gaji dua kali dari dua sistem."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka daftar pegawai negara yang juga bekerja di peradilan paralel, lalu kita tegakkan aturan konflik kepentingan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu melawan pengadilan yang tidak pernah ada di dalam konstitusi?",
+          "options": [
+            {
+              "label": "Buka peradilan paralel dan periksa dasar kewenangannya.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a43_c6_audit",
+                "s8_a43_c6_deal",
+                "s8_a43_c6_force"
+              ],
+              "outcome": "Kewenangan peradilan paralel dibuka. Tiga putusan dibatalkan, tetapi netralitas aparatur negara tetap berjalan karena klausul kontrak.",
+              "why": "Pengadilan tanpa dasar hukum harus dikalahkan dengan dasar hukum, bukan dengan pengadilan tandingan.",
+              "next": 5022
+            },
+            {
+              "label": "Negosiasikan pengakuan terbatas untuk peradilan paralel.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a43_c6_audit",
+                "s8_a43_c6_deal",
+                "s8_a43_c6_force"
+              ],
+              "outcome": "Pengakuan terbatas diberikan. peradilan paralel membuka arsip, tetapi menuntut putusannya tetap berlaku untuk perkara lama.",
+              "why": "Mengakui pengadilan bayangan sedikit saja berarti memberinya tempat di dalam hukum.",
+              "next": 5022
+            },
+            {
+              "label": "Kirim surat panggilan balik kepada peradilan paralel.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a43_c6_audit",
+                "s8_a43_c6_deal",
+                "s8_a43_c6_force"
+              ],
+              "outcome": "Surat panggilan balik mengguncang peradilan paralel. Namun netralitas aparatur negara menuduh kejaksaan melakukan peradilan politik.",
+              "why": "Melawan surat palsu dengan surat lain hanya sah jika dasarnya bisa diuji.",
+              "next": 5022
+            }
+          ]
+        }
+      ],
+      "next": 5022
+    },
+    {
+      "id": 5022,
+      "act": 43,
+      "title": "Warrant untuk Jaksa",
+      "place": "Markas Kejaksaan",
+      "time": "Hari 1092",
+      "bg": "audit",
+      "echelon": "Jaksa Agung · Penyelidik Kantor Nol",
+      "focus": "Warrant untuk Jaksa: warrant untuk jaksa",
+      "caseNote": "Perkara Warrant untuk Jaksa membuka warrant untuk jaksa dan mempertaruhkan kebebasan pribadi dan independensi kejaksaan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Mahkamah bayangan menerbitkan surat penangkapan untuk protagonis."
+        },
+        {
+          "who": "mahkamah",
+          "text": "Anda menghalangi arbitrase. Kami punya yurisdiksi atas Anda karena kontrak kejaksaan dengan penyedia sistem."
+        },
+        {
+          "who": "garda",
+          "text": "Kontrak itu ditandatangani tanpa persetujuan Anda. Secara hukum, itu tidak bisa menjadi dasar penangkapan."
+        },
+        {
+          "who": "you",
+          "text": "Kita hadapi surat itu di pengadilan negara, dan kita minta kontraknya dibatalkan karena tidak sah."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu melawan pengadilan yang tidak pernah ada di dalam konstitusi?",
+          "options": [
+            {
+              "label": "Buka warrant untuk jaksa dan periksa dasar kewenangannya.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a43_c7_audit",
+                "s8_a43_c7_deal",
+                "s8_a43_c7_force"
+              ],
+              "outcome": "Kewenangan warrant untuk jaksa dibuka. Tiga putusan dibatalkan, tetapi kebebasan pribadi dan independensi kejaksaan tetap berjalan karena klausul kontrak.",
+              "why": "Pengadilan tanpa dasar hukum harus dikalahkan dengan dasar hukum, bukan dengan pengadilan tandingan.",
+              "next": 5023
+            },
+            {
+              "label": "Negosiasikan pengakuan terbatas untuk warrant untuk jaksa.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a43_c7_audit",
+                "s8_a43_c7_deal",
+                "s8_a43_c7_force"
+              ],
+              "outcome": "Pengakuan terbatas diberikan. warrant untuk jaksa membuka arsip, tetapi menuntut putusannya tetap berlaku untuk perkara lama.",
+              "why": "Mengakui pengadilan bayangan sedikit saja berarti memberinya tempat di dalam hukum.",
+              "next": 5023
+            },
+            {
+              "label": "Kirim surat panggilan balik kepada warrant untuk jaksa.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a43_c7_audit",
+                "s8_a43_c7_deal",
+                "s8_a43_c7_force"
+              ],
+              "outcome": "Surat panggilan balik mengguncang warrant untuk jaksa. Namun kebebasan pribadi dan independensi kejaksaan menuduh kejaksaan melakukan peradilan politik.",
+              "why": "Melawan surat palsu dengan surat lain hanya sah jika dasarnya bisa diuji.",
+              "next": 5023
+            }
+          ]
+        }
+      ],
+      "next": 5023
+    },
+    {
+      "id": 5023,
+      "act": 43,
+      "title": "Mahkamah Terbuka",
+      "place": "Mahkamah Agung",
+      "time": "Hari 1096",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penyelidik Kantor Nol",
+      "focus": "Mahkamah Terbuka: mahkamah bayangan",
+      "caseNote": "Perkara Mahkamah Terbuka membuka mahkamah bayangan dan mempertaruhkan supremasi hukum nasional.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Mahkamah Agung menggelar sidang terbuka untuk menguji keberadaan mahkamah bayangan."
+        },
+        {
+          "who": "wali_mahkota",
+          "text": "Pengadilan negara tidak berwenang mengadili pengadilan internasional. Ini soal kedaulatan dan kerja sama."
+        },
+        {
+          "who": "amara",
+          "text": "Kalau mahkamah bayangan mengaku internasional, ia harus membuka anggaran, hakim, dan dasar hukumnya. Kalau tidak, ia hanya pengadilan swasta."
+        },
+        {
+          "who": "you",
+          "text": "Kita bawa semua bukti ke sidang terbuka, dan kita minta putusan yang bisa diuji oleh publik."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu melawan pengadilan yang tidak pernah ada di dalam konstitusi?",
+          "options": [
+            {
+              "label": "Buka mahkamah bayangan dan periksa dasar kewenangannya.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a43_c8_audit",
+                "s8_a43_c8_deal",
+                "s8_a43_c8_force"
+              ],
+              "outcome": "Kewenangan mahkamah bayangan dibuka. Tiga putusan dibatalkan, tetapi supremasi hukum nasional tetap berjalan karena klausul kontrak.",
+              "why": "Pengadilan tanpa dasar hukum harus dikalahkan dengan dasar hukum, bukan dengan pengadilan tandingan."
+            },
+            {
+              "label": "Negosiasikan pengakuan terbatas untuk mahkamah bayangan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a43_c8_audit",
+                "s8_a43_c8_deal",
+                "s8_a43_c8_force"
+              ],
+              "outcome": "Pengakuan terbatas diberikan. mahkamah bayangan membuka arsip, tetapi menuntut putusannya tetap berlaku untuk perkara lama.",
+              "why": "Mengakui pengadilan bayangan sedikit saja berarti memberinya tempat di dalam hukum."
+            },
+            {
+              "label": "Kirim surat panggilan balik kepada mahkamah bayangan.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a43_c8_audit",
+                "s8_a43_c8_deal",
+                "s8_a43_c8_force"
+              ],
+              "outcome": "Surat panggilan balik mengguncang mahkamah bayangan. Namun supremasi hukum nasional menuduh kejaksaan melakukan peradilan politik.",
+              "why": "Melawan surat palsu dengan surat lain hanya sah jika dasarnya bisa diuji."
+            }
+          ]
+        }
+      ],
+      "next": null
+    },
+    {
+      "id": 5024,
+      "act": 44,
+      "title": "Utang yang Menjadi Hukum",
+      "place": "Kementerian Keuangan",
+      "time": "Hari 1100",
+      "bg": "office",
+      "echelon": "Jaksa Agung · Penuntut Negara Kembar",
+      "focus": "Utang yang Menjadi Hukum: utang bayangan",
+      "caseNote": "Perkara Utang yang Menjadi Hukum membuka utang bayangan dan mempertaruhkan anggaran publik dan stabilitas ekonomi.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Sebagian utang negara tidak tercatat di APBN, tetapi bunganya dibayar dari anggaran pendidikan."
+        },
+        {
+          "who": "bank",
+          "text": "Utang itu untuk pembangunan. Kalau dibongkar, pasar akan panik dan biaya pinjaman naik."
+        },
+        {
+          "who": "sena",
+          "text": "Bunga dibayar lewat perusahaan cangkang. Pemiliknya adalah bank mahkota yang tidak diawasi parlemen."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit tanpa menakut-nakuti pasar: buka bertahap, lindungi simpanan kecil, dan minta bank menjelaskan asal utang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apakah kamu menuntut bank yang bisa membuat negara bangkrut?",
+          "options": [
+            {
+              "label": "Audit utang bayangan tanpa memicu kepanikan pasar.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a44_c1_audit",
+                "s8_a44_c1_deal",
+                "s8_a44_c1_force"
+              ],
+              "outcome": "Audit utang bayangan membuka rekening bayangan. Pasar berguncang, tetapi anggaran publik dan stabilitas ekonomi tidak jatuh karena informasi disampaikan bertahap.",
+              "why": "Mengungkap kebenaran ekonomi harus mempertimbangkan orang yang akan kehilangan pekerjaan besok.",
+              "next": 5025
+            },
+            {
+              "label": "Negosiasikan talangan dengan syarat utang bayangan dibuka.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a44_c1_audit",
+                "s8_a44_c1_deal",
+                "s8_a44_c1_force"
+              ],
+              "outcome": "Talangan diterima. utang bayangan membuka sebagian pembukuan, tetapi anggaran publik dan stabilitas ekonomi tetap menjadi jaminan rahasia.",
+              "why": "Uang tidak pernah netral; setiap talangan membawa syarat tentang siapa yang berkuasa.",
+              "next": 5025
+            },
+            {
+              "label": "Tolak talangan dan biarkan utang bayangan menghadapi pasar.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a44_c1_audit",
+                "s8_a44_c1_deal",
+                "s8_a44_c1_force"
+              ],
+              "outcome": "Talangan ditolak. utang bayangan kehilangan kendali, tetapi anggaran publik dan stabilitas ekonomi runtuh lebih cepat dari perkiraan.",
+              "why": "Menolak pemerasan ekonomi bisa benar, tetapi rakyat tetap menanggung akibatnya.",
+              "next": 5025
+            }
+          ]
+        }
+      ],
+      "next": 5025
+    },
+    {
+      "id": 5025,
+      "act": 44,
+      "title": "Rekening Negara",
+      "place": "Bank Mahkota",
+      "time": "Hari 1104",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penuntut Negara Kembar",
+      "focus": "Rekening Negara: rekening negara",
+      "caseNote": "Perkara Rekening Negara membuka rekening negara dan mempertaruhkan keuangan negara dan layanan publik.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Rekening negara di bank mahkota hanya bisa diakses dengan persetujuan direksi."
+        },
+        {
+          "who": "bank",
+          "text": "Itu rekening investasi. Direksi menjaga agar uang negara tidak dipakai untuk politik jangka pendek."
+        },
+        {
+          "who": "nara",
+          "text": "Rekening itu menerima setoran pajak dan membayar kontraktor. Negara tidak punya kendali penuh atas uangnya sendiri."
+        },
+        {
+          "who": "you",
+          "text": "Kita minta audit independen dan akses ke seluruh transaksi, tanpa memblokir layanan publik."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apakah kamu menuntut bank yang bisa membuat negara bangkrut?",
+          "options": [
+            {
+              "label": "Audit rekening negara tanpa memicu kepanikan pasar.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a44_c2_audit",
+                "s8_a44_c2_deal",
+                "s8_a44_c2_force"
+              ],
+              "outcome": "Audit rekening negara membuka rekening bayangan. Pasar berguncang, tetapi keuangan negara dan layanan publik tidak jatuh karena informasi disampaikan bertahap.",
+              "why": "Mengungkap kebenaran ekonomi harus mempertimbangkan orang yang akan kehilangan pekerjaan besok.",
+              "next": 5026
+            },
+            {
+              "label": "Negosiasikan talangan dengan syarat rekening negara dibuka.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a44_c2_audit",
+                "s8_a44_c2_deal",
+                "s8_a44_c2_force"
+              ],
+              "outcome": "Talangan diterima. rekening negara membuka sebagian pembukuan, tetapi keuangan negara dan layanan publik tetap menjadi jaminan rahasia.",
+              "why": "Uang tidak pernah netral; setiap talangan membawa syarat tentang siapa yang berkuasa.",
+              "next": 5026
+            },
+            {
+              "label": "Tolak talangan dan biarkan rekening negara menghadapi pasar.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a44_c2_audit",
+                "s8_a44_c2_deal",
+                "s8_a44_c2_force"
+              ],
+              "outcome": "Talangan ditolak. rekening negara kehilangan kendali, tetapi keuangan negara dan layanan publik runtuh lebih cepat dari perkiraan.",
+              "why": "Menolak pemerasan ekonomi bisa benar, tetapi rakyat tetap menanggung akibatnya.",
+              "next": 5026
+            }
+          ]
+        }
+      ],
+      "next": 5026
+    },
+    {
+      "id": 5026,
+      "act": 44,
+      "title": "Dana Talangan",
+      "place": "Ruang Rapat Bank",
+      "time": "Hari 1108",
+      "bg": "court",
+      "echelon": "Jaksa Agung · Penuntut Negara Kembar",
+      "focus": "Dana Talangan: dana talangan",
+      "caseNote": "Perkara Dana Talangan membuka dana talangan dan mempertaruhkan kedaulatan aset strategis.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Bank mahkota menawarkan talangan besar dengan syarat negara menyerahkan aset strategis sebagai jaminan."
+        },
+        {
+          "who": "bank",
+          "text": "Tanpa talangan, negara gagal bayar. Dengan talangan, negara tetap berdaulat karena aset hanya jaminan sementara."
+        },
+        {
+          "who": "amara",
+          "text": "Jaminan sementara bisa menjadi permanen jika utang tidak lunas. Aset air dan listrik tidak boleh menjadi taruhan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tolak jaminan aset strategis, dan kita cari talangan dari sumber lain dengan syarat transparan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apakah kamu menuntut bank yang bisa membuat negara bangkrut?",
+          "options": [
+            {
+              "label": "Audit dana talangan tanpa memicu kepanikan pasar.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a44_c3_audit",
+                "s8_a44_c3_deal",
+                "s8_a44_c3_force"
+              ],
+              "outcome": "Audit dana talangan membuka rekening bayangan. Pasar berguncang, tetapi kedaulatan aset strategis tidak jatuh karena informasi disampaikan bertahap.",
+              "why": "Mengungkap kebenaran ekonomi harus mempertimbangkan orang yang akan kehilangan pekerjaan besok.",
+              "next": 5027
+            },
+            {
+              "label": "Negosiasikan talangan dengan syarat dana talangan dibuka.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a44_c3_audit",
+                "s8_a44_c3_deal",
+                "s8_a44_c3_force"
+              ],
+              "outcome": "Talangan diterima. dana talangan membuka sebagian pembukuan, tetapi kedaulatan aset strategis tetap menjadi jaminan rahasia.",
+              "why": "Uang tidak pernah netral; setiap talangan membawa syarat tentang siapa yang berkuasa.",
+              "next": 5027
+            },
+            {
+              "label": "Tolak talangan dan biarkan dana talangan menghadapi pasar.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a44_c3_audit",
+                "s8_a44_c3_deal",
+                "s8_a44_c3_force"
+              ],
+              "outcome": "Talangan ditolak. dana talangan kehilangan kendali, tetapi kedaulatan aset strategis runtuh lebih cepat dari perkiraan.",
+              "why": "Menolak pemerasan ekonomi bisa benar, tetapi rakyat tetap menanggung akibatnya.",
+              "next": 5027
+            }
+          ]
+        }
+      ],
+      "next": 5027
+    },
+    {
+      "id": 5027,
+      "act": 44,
+      "title": "Neraca Bayangan",
+      "place": "Audit BPK",
+      "time": "Hari 1112",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Negara Kembar",
+      "focus": "Neraca Bayangan: neraca bayangan",
+      "caseNote": "Perkara Neraca Bayangan membuka neraca bayangan dan mempertaruhkan transparansi fiskal.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Neraca bank mahkota mencatat aset negara sebagai milik perusahaan, dan utang negara sebagai risiko publik."
+        },
+        {
+          "who": "bank",
+          "text": "Itu konsolidasi akuntansi. Tidak ada yang salah selama arus kas berjalan."
+        },
+        {
+          "who": "sena",
+          "text": "Konsolidasi itu memindahkan keuntungan ke swasta dan risiko ke negara. Kerugian selalu jatuh ke anggaran publik."
+        },
+        {
+          "who": "you",
+          "text": "Kita minta BPK menghitung ulang, dan kita ajukan temuan sebagai dasar pidana jika ada penyembunyian."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apakah kamu menuntut bank yang bisa membuat negara bangkrut?",
+          "options": [
+            {
+              "label": "Audit neraca bayangan tanpa memicu kepanikan pasar.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a44_c4_audit",
+                "s8_a44_c4_deal",
+                "s8_a44_c4_force"
+              ],
+              "outcome": "Audit neraca bayangan membuka rekening bayangan. Pasar berguncang, tetapi transparansi fiskal tidak jatuh karena informasi disampaikan bertahap.",
+              "why": "Mengungkap kebenaran ekonomi harus mempertimbangkan orang yang akan kehilangan pekerjaan besok.",
+              "next": 5028
+            },
+            {
+              "label": "Negosiasikan talangan dengan syarat neraca bayangan dibuka.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a44_c4_audit",
+                "s8_a44_c4_deal",
+                "s8_a44_c4_force"
+              ],
+              "outcome": "Talangan diterima. neraca bayangan membuka sebagian pembukuan, tetapi transparansi fiskal tetap menjadi jaminan rahasia.",
+              "why": "Uang tidak pernah netral; setiap talangan membawa syarat tentang siapa yang berkuasa.",
+              "next": 5028
+            },
+            {
+              "label": "Tolak talangan dan biarkan neraca bayangan menghadapi pasar.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a44_c4_audit",
+                "s8_a44_c4_deal",
+                "s8_a44_c4_force"
+              ],
+              "outcome": "Talangan ditolak. neraca bayangan kehilangan kendali, tetapi transparansi fiskal runtuh lebih cepat dari perkiraan.",
+              "why": "Menolak pemerasan ekonomi bisa benar, tetapi rakyat tetap menanggung akibatnya.",
+              "next": 5028
+            }
+          ]
+        }
+      ],
+      "next": 5028
+    },
+    {
+      "id": 5028,
+      "act": 44,
+      "title": "Jendela Default",
+      "place": "Pasar Modal",
+      "time": "Hari 1116",
+      "bg": "hq",
+      "echelon": "Jaksa Agung · Penuntut Negara Kembar",
+      "focus": "Jendela Default: jendela default",
+      "caseNote": "Perkara Jendela Default membuka jendela default dan mempertaruhkan ekonomi rakyat dan kepercayaan pasar.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Bank mahkota mengancam membuka jendela default jika kejaksaan melanjutkan audit."
+        },
+        {
+          "who": "bank",
+          "text": "Kami tidak mengancam. Kami hanya menjelaskan konsekuensi pasar."
+        },
+        {
+          "who": "nara",
+          "text": "Mereka sudah memindahkan dana ke luar negeri. Default akan menghukum rakyat, bukan mereka."
+        },
+        {
+          "who": "you",
+          "text": "Kita siapkan rencana darurat, lindungi simpanan kecil, dan umumkan bahwa audit tetap berjalan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apakah kamu menuntut bank yang bisa membuat negara bangkrut?",
+          "options": [
+            {
+              "label": "Audit jendela default tanpa memicu kepanikan pasar.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a44_c5_audit",
+                "s8_a44_c5_deal",
+                "s8_a44_c5_force"
+              ],
+              "outcome": "Audit jendela default membuka rekening bayangan. Pasar berguncang, tetapi ekonomi rakyat dan kepercayaan pasar tidak jatuh karena informasi disampaikan bertahap.",
+              "why": "Mengungkap kebenaran ekonomi harus mempertimbangkan orang yang akan kehilangan pekerjaan besok.",
+              "next": 5029
+            },
+            {
+              "label": "Negosiasikan talangan dengan syarat jendela default dibuka.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a44_c5_audit",
+                "s8_a44_c5_deal",
+                "s8_a44_c5_force"
+              ],
+              "outcome": "Talangan diterima. jendela default membuka sebagian pembukuan, tetapi ekonomi rakyat dan kepercayaan pasar tetap menjadi jaminan rahasia.",
+              "why": "Uang tidak pernah netral; setiap talangan membawa syarat tentang siapa yang berkuasa.",
+              "next": 5029
+            },
+            {
+              "label": "Tolak talangan dan biarkan jendela default menghadapi pasar.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a44_c5_audit",
+                "s8_a44_c5_deal",
+                "s8_a44_c5_force"
+              ],
+              "outcome": "Talangan ditolak. jendela default kehilangan kendali, tetapi ekonomi rakyat dan kepercayaan pasar runtuh lebih cepat dari perkiraan.",
+              "why": "Menolak pemerasan ekonomi bisa benar, tetapi rakyat tetap menanggung akibatnya.",
+              "next": 5029
+            }
+          ]
+        }
+      ],
+      "next": 5029
+    },
+    {
+      "id": 5029,
+      "act": 44,
+      "title": "Obligasi Mahkota",
+      "place": "Ruang Obligasi",
+      "time": "Hari 1120",
+      "bg": "agung",
+      "echelon": "Jaksa Agung · Penuntut Negara Kembar",
+      "focus": "Obligasi Mahkota: obligasi mahkota",
+      "caseNote": "Perkara Obligasi Mahkota membuka obligasi mahkota dan mempertaruhkan hak pemegang obligasi dan dana pensiun.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Obligasi mahkota dijual kepada dana pensiun, yayasan, dan negara asing tanpa prospektus publik."
+        },
+        {
+          "who": "menteri_nol",
+          "text": "Obligasi itu untuk proyek strategis. Kalau prospektus dibuka, rahasia dagang negara akan bocor."
+        },
+        {
+          "who": "amara",
+          "text": "Tidak ada rahasia dagang dalam utang publik. Yang ada adalah risiko yang disembunyikan dari pemegang obligasi."
+        },
+        {
+          "who": "you",
+          "text": "Kita minta prospektus dibuka, dan kita minta pemegang obligasi kecil dilindungi dari kerugian akibat penipuan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apakah kamu menuntut bank yang bisa membuat negara bangkrut?",
+          "options": [
+            {
+              "label": "Audit obligasi mahkota tanpa memicu kepanikan pasar.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a44_c6_audit",
+                "s8_a44_c6_deal",
+                "s8_a44_c6_force"
+              ],
+              "outcome": "Audit obligasi mahkota membuka rekening bayangan. Pasar berguncang, tetapi hak pemegang obligasi dan dana pensiun tidak jatuh karena informasi disampaikan bertahap.",
+              "why": "Mengungkap kebenaran ekonomi harus mempertimbangkan orang yang akan kehilangan pekerjaan besok.",
+              "next": 5030
+            },
+            {
+              "label": "Negosiasikan talangan dengan syarat obligasi mahkota dibuka.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a44_c6_audit",
+                "s8_a44_c6_deal",
+                "s8_a44_c6_force"
+              ],
+              "outcome": "Talangan diterima. obligasi mahkota membuka sebagian pembukuan, tetapi hak pemegang obligasi dan dana pensiun tetap menjadi jaminan rahasia.",
+              "why": "Uang tidak pernah netral; setiap talangan membawa syarat tentang siapa yang berkuasa.",
+              "next": 5030
+            },
+            {
+              "label": "Tolak talangan dan biarkan obligasi mahkota menghadapi pasar.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a44_c6_audit",
+                "s8_a44_c6_deal",
+                "s8_a44_c6_force"
+              ],
+              "outcome": "Talangan ditolak. obligasi mahkota kehilangan kendali, tetapi hak pemegang obligasi dan dana pensiun runtuh lebih cepat dari perkiraan.",
+              "why": "Menolak pemerasan ekonomi bisa benar, tetapi rakyat tetap menanggung akibatnya.",
+              "next": 5030
+            }
+          ]
+        }
+      ],
+      "next": 5030
+    },
+    {
+      "id": 5030,
+      "act": 44,
+      "title": "Audiensi Tertutup",
+      "place": "Istana Negara",
+      "time": "Hari 1124",
+      "bg": "audit",
+      "echelon": "Jaksa Agung · Penuntut Negara Kembar",
+      "focus": "Audiensi Tertutup: audiensi tertutup",
+      "caseNote": "Perkara Audiensi Tertutup membuka audiensi tertutup dan mempertaruhkan akuntabilitas presiden dan kepentingan publik.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Presiden mengundang protagonis ke audiensi tertutup untuk membahas bank mahkota."
+        },
+        {
+          "who": "wali_mahkota",
+          "text": "Negara butuh stabilitas. Kalau Anda membongkar bank ini sekarang, yang jatuh adalah rakyat kecil."
+        },
+        {
+          "who": "sena",
+          "text": "Itu argumen yang sama yang dipakai untuk melindungi setiap kekuasaan. Rakyat kecil selalu dijadikan tameng."
+        },
+        {
+          "who": "you",
+          "text": "Kita minta audiensi itu dicatat, dan kita minta presiden menulis komitmen perlindungan rakyat dalam dokumen publik."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apakah kamu menuntut bank yang bisa membuat negara bangkrut?",
+          "options": [
+            {
+              "label": "Audit audiensi tertutup tanpa memicu kepanikan pasar.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a44_c7_audit",
+                "s8_a44_c7_deal",
+                "s8_a44_c7_force"
+              ],
+              "outcome": "Audit audiensi tertutup membuka rekening bayangan. Pasar berguncang, tetapi akuntabilitas presiden dan kepentingan publik tidak jatuh karena informasi disampaikan bertahap.",
+              "why": "Mengungkap kebenaran ekonomi harus mempertimbangkan orang yang akan kehilangan pekerjaan besok.",
+              "next": 5031
+            },
+            {
+              "label": "Negosiasikan talangan dengan syarat audiensi tertutup dibuka.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a44_c7_audit",
+                "s8_a44_c7_deal",
+                "s8_a44_c7_force"
+              ],
+              "outcome": "Talangan diterima. audiensi tertutup membuka sebagian pembukuan, tetapi akuntabilitas presiden dan kepentingan publik tetap menjadi jaminan rahasia.",
+              "why": "Uang tidak pernah netral; setiap talangan membawa syarat tentang siapa yang berkuasa.",
+              "next": 5031
+            },
+            {
+              "label": "Tolak talangan dan biarkan audiensi tertutup menghadapi pasar.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a44_c7_audit",
+                "s8_a44_c7_deal",
+                "s8_a44_c7_force"
+              ],
+              "outcome": "Talangan ditolak. audiensi tertutup kehilangan kendali, tetapi akuntabilitas presiden dan kepentingan publik runtuh lebih cepat dari perkiraan.",
+              "why": "Menolak pemerasan ekonomi bisa benar, tetapi rakyat tetap menanggung akibatnya.",
+              "next": 5031
+            }
+          ]
+        }
+      ],
+      "next": 5031
+    },
+    {
+      "id": 5031,
+      "act": 44,
+      "title": "Harga Kedaulatan",
+      "place": "Gedung Bank",
+      "time": "Hari 1128",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penuntut Negara Kembar",
+      "focus": "Harga Kedaulatan: harga kedaulatan",
+      "caseNote": "Perkara Harga Kedaulatan membuka harga kedaulatan dan mempertaruhkan masa depan aset publik.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Dokumen terakhir bank mahkota menyebut harga kedaulatan: nilai aset strategis yang diserahkan jika negara gagal bayar."
+        },
+        {
+          "who": "bank",
+          "text": "Itu angka teoretis. Tidak akan pernah dieksekusi."
+        },
+        {
+          "who": "nara",
+          "text": "Di lampiran ada tanda tangan menteri dan presiden. Jika utang gagal, air, listrik, dan pelabuhan berpindah tangan."
+        },
+        {
+          "who": "you",
+          "text": "Kita bawa dokumen ini ke pengadilan dan parlemen, dan kita minta rakyat tahu harga yang pernah disepakati atas nama mereka."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apakah kamu menuntut bank yang bisa membuat negara bangkrut?",
+          "options": [
+            {
+              "label": "Audit harga kedaulatan tanpa memicu kepanikan pasar.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a44_c8_audit",
+                "s8_a44_c8_deal",
+                "s8_a44_c8_force"
+              ],
+              "outcome": "Audit harga kedaulatan membuka rekening bayangan. Pasar berguncang, tetapi masa depan aset publik tidak jatuh karena informasi disampaikan bertahap.",
+              "why": "Mengungkap kebenaran ekonomi harus mempertimbangkan orang yang akan kehilangan pekerjaan besok."
+            },
+            {
+              "label": "Negosiasikan talangan dengan syarat harga kedaulatan dibuka.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a44_c8_audit",
+                "s8_a44_c8_deal",
+                "s8_a44_c8_force"
+              ],
+              "outcome": "Talangan diterima. harga kedaulatan membuka sebagian pembukuan, tetapi masa depan aset publik tetap menjadi jaminan rahasia.",
+              "why": "Uang tidak pernah netral; setiap talangan membawa syarat tentang siapa yang berkuasa."
+            },
+            {
+              "label": "Tolak talangan dan biarkan harga kedaulatan menghadapi pasar.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a44_c8_audit",
+                "s8_a44_c8_deal",
+                "s8_a44_c8_force"
+              ],
+              "outcome": "Talangan ditolak. harga kedaulatan kehilangan kendali, tetapi masa depan aset publik runtuh lebih cepat dari perkiraan.",
+              "why": "Menolak pemerasan ekonomi bisa benar, tetapi rakyat tetap menanggung akibatnya."
+            }
+          ]
+        }
+      ],
+      "next": null
+    },
+    {
+      "id": 5032,
+      "act": 45,
+      "title": "Kontraktor",
+      "place": "Markas Kontraktor",
+      "time": "Hari 1132",
+      "bg": "office",
+      "echelon": "Jaksa Agung · Penuntut Mahkamah Bayangan",
+      "focus": "Kontraktor: kontraktor keamanan",
+      "caseNote": "Perkara Kontraktor membuka kontraktor keamanan dan mempertaruhkan monopoli kekerasan negara.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Perusahaan keamanan swasta melatih ribuan orang dengan senjata militer dan seragam tanpa tanda negara."
+        },
+        {
+          "who": "legiun",
+          "text": "Kami perusahaan swasta. Kami hanya melindungi instalasi vital dari ancaman."
+        },
+        {
+          "who": "garda",
+          "text": "Mereka memakai kode akses polisi dan markas mereka dijaga oleh aparat aktif. Ini bukan perusahaan biasa."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit kontrak, periksa rantai komando, dan minta daftar personel yang juga aktif sebagai aparat."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu menghentikan pasukan yang tidak mengaku sebagai pasukan?",
+          "options": [
+            {
+              "label": "Buka struktur kontraktor keamanan dan lindungi pembelot.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a45_c1_audit",
+                "s8_a45_c1_deal",
+                "s8_a45_c1_force"
+              ],
+              "outcome": "Struktur kontraktor keamanan terbuka. Tiga komandan membelot dan membawa bukti, tetapi monopoli kekerasan negara memicu latihan militer mendadak.",
+              "why": "Pasukan rahasia paling rapuh ketika anggotanya mulai mempertanyakan siapa yang mereka bela.",
+              "next": 5033
+            },
+            {
+              "label": "Negosiasikan pembubaran bertahap kontraktor keamanan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a45_c1_audit",
+                "s8_a45_c1_deal",
+                "s8_a45_c1_force"
+              ],
+              "outcome": "Pembubaran bertahap disepakati. kontraktor keamanan menyerahkan sebagian senjata, tetapi menyimpan unit siber dan drone.",
+              "why": "Membubarkan pasukan tanpa mengawasi senjatanya hanya memindahkan ancaman.",
+              "next": 5033
+            },
+            {
+              "label": "Serang markas kontraktor keamanan sebelum mereka bergerak.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a45_c1_audit",
+                "s8_a45_c1_deal",
+                "s8_a45_c1_force"
+              ],
+              "outcome": "Markas diserang. kontraktor keamanan kalah cepat, tetapi monopoli kekerasan negara menuduh kejaksaan melakukan kudeta balik.",
+              "why": "Kekerasan yang dipakai untuk mencegah kudeta harus tetap bisa dipertanggungjawabkan.",
+              "next": 5033
+            }
+          ]
+        }
+      ],
+      "next": 5033
+    },
+    {
+      "id": 5033,
+      "act": 45,
+      "title": "Latihan Malam",
+      "place": "Lapangan Latihan",
+      "time": "Hari 1136",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penuntut Mahkamah Bayangan",
+      "focus": "Latihan Malam: latihan malam",
+      "caseNote": "Perkara Latihan Malam membuka latihan malam dan mempertaruhkan keamanan nasional dan netralitas aparat.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Latihan malam dilakukan tanpa izin, dengan skenario merebut gedung pemerintah."
+        },
+        {
+          "who": "legiun",
+          "text": "Itu latihan standar untuk pengamanan instalasi. Skenario selalu bersifat hipotetis."
+        },
+        {
+          "who": "raka",
+          "text": "Skenario latihan memakai nama menteri dan gubernur yang sebenarnya. Itu bukan hipotetis."
+        },
+        {
+          "who": "you",
+          "text": "Kita hentikan latihan, catat peserta, dan minta penjelasan tertulis kepada komando yang mengizinkannya."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu menghentikan pasukan yang tidak mengaku sebagai pasukan?",
+          "options": [
+            {
+              "label": "Buka struktur latihan malam dan lindungi pembelot.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a45_c2_audit",
+                "s8_a45_c2_deal",
+                "s8_a45_c2_force"
+              ],
+              "outcome": "Struktur latihan malam terbuka. Tiga komandan membelot dan membawa bukti, tetapi keamanan nasional dan netralitas aparat memicu latihan militer mendadak.",
+              "why": "Pasukan rahasia paling rapuh ketika anggotanya mulai mempertanyakan siapa yang mereka bela.",
+              "next": 5034
+            },
+            {
+              "label": "Negosiasikan pembubaran bertahap latihan malam.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a45_c2_audit",
+                "s8_a45_c2_deal",
+                "s8_a45_c2_force"
+              ],
+              "outcome": "Pembubaran bertahap disepakati. latihan malam menyerahkan sebagian senjata, tetapi menyimpan unit siber dan drone.",
+              "why": "Membubarkan pasukan tanpa mengawasi senjatanya hanya memindahkan ancaman.",
+              "next": 5034
+            },
+            {
+              "label": "Serang markas latihan malam sebelum mereka bergerak.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a45_c2_audit",
+                "s8_a45_c2_deal",
+                "s8_a45_c2_force"
+              ],
+              "outcome": "Markas diserang. latihan malam kalah cepat, tetapi keamanan nasional dan netralitas aparat menuduh kejaksaan melakukan kudeta balik.",
+              "why": "Kekerasan yang dipakai untuk mencegah kudeta harus tetap bisa dipertanggungjawabkan.",
+              "next": 5034
+            }
+          ]
+        }
+      ],
+      "next": 5034
+    },
+    {
+      "id": 5034,
+      "act": 45,
+      "title": "Drone di Atas Kota",
+      "place": "Pusat Drone",
+      "time": "Hari 1140",
+      "bg": "court",
+      "echelon": "Jaksa Agung · Penuntut Mahkamah Bayangan",
+      "focus": "Drone di Atas Kota: drone tanpa tanda",
+      "caseNote": "Perkara Drone di Atas Kota membuka drone tanpa tanda dan mempertaruhkan privasi dan kebebasan berkumpul.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Drone tanpa tanda terbang di atas kota dan memetakan rumah warga, sekolah, dan kantor partai."
+        },
+        {
+          "who": "legiun",
+          "text": "Drone itu untuk pemetaan bencana. Kamera resolusinya rendah."
+        },
+        {
+          "who": "nara",
+          "text": "Kamera resolusinya tinggi, dan data dikirim ke server legiun, bukan ke badan bencana."
+        },
+        {
+          "who": "you",
+          "text": "Kita minta data drone, dasar penerbangan, dan siapa yang menerima hasil pemetaan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu menghentikan pasukan yang tidak mengaku sebagai pasukan?",
+          "options": [
+            {
+              "label": "Buka struktur drone tanpa tanda dan lindungi pembelot.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a45_c3_audit",
+                "s8_a45_c3_deal",
+                "s8_a45_c3_force"
+              ],
+              "outcome": "Struktur drone tanpa tanda terbuka. Tiga komandan membelot dan membawa bukti, tetapi privasi dan kebebasan berkumpul memicu latihan militer mendadak.",
+              "why": "Pasukan rahasia paling rapuh ketika anggotanya mulai mempertanyakan siapa yang mereka bela.",
+              "next": 5035
+            },
+            {
+              "label": "Negosiasikan pembubaran bertahap drone tanpa tanda.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a45_c3_audit",
+                "s8_a45_c3_deal",
+                "s8_a45_c3_force"
+              ],
+              "outcome": "Pembubaran bertahap disepakati. drone tanpa tanda menyerahkan sebagian senjata, tetapi menyimpan unit siber dan drone.",
+              "why": "Membubarkan pasukan tanpa mengawasi senjatanya hanya memindahkan ancaman.",
+              "next": 5035
+            },
+            {
+              "label": "Serang markas drone tanpa tanda sebelum mereka bergerak.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a45_c3_audit",
+                "s8_a45_c3_deal",
+                "s8_a45_c3_force"
+              ],
+              "outcome": "Markas diserang. drone tanpa tanda kalah cepat, tetapi privasi dan kebebasan berkumpul menuduh kejaksaan melakukan kudeta balik.",
+              "why": "Kekerasan yang dipakai untuk mencegah kudeta harus tetap bisa dipertanggungjawabkan.",
+              "next": 5035
+            }
+          ]
+        }
+      ],
+      "next": 5035
+    },
+    {
+      "id": 5035,
+      "act": 45,
+      "title": "Dekrit Rahasia",
+      "place": "Istana Negara",
+      "time": "Hari 1144",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Mahkamah Bayangan",
+      "focus": "Dekrit Rahasia: dekrit rahasia",
+      "caseNote": "Perkara Dekrit Rahasia membuka dekrit rahasia dan mempertaruhkan hak konstitusional warga.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Sebuah dekrit rahasia memberi legiun kewenangan menangkap dan menahan tanpa surat."
+        },
+        {
+          "who": "menteri_nol",
+          "text": "Dekrit itu untuk keadaan darurat. Tidak bisa dipublikasikan karena menyangkut operasi intelijen."
+        },
+        {
+          "who": "sena",
+          "text": "Dekrit yang memberi kewenangan menahan tanpa surat harus bisa diuji. Kalau tidak, itu bukan dekrit, itu izin kudeta."
+        },
+        {
+          "who": "you",
+          "text": "Kita minta dekrit itu dicabut atau diuji di parlemen, dan kita lindungi pejabat yang mau membocorkannya."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu menghentikan pasukan yang tidak mengaku sebagai pasukan?",
+          "options": [
+            {
+              "label": "Buka struktur dekrit rahasia dan lindungi pembelot.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a45_c4_audit",
+                "s8_a45_c4_deal",
+                "s8_a45_c4_force"
+              ],
+              "outcome": "Struktur dekrit rahasia terbuka. Tiga komandan membelot dan membawa bukti, tetapi hak konstitusional warga memicu latihan militer mendadak.",
+              "why": "Pasukan rahasia paling rapuh ketika anggotanya mulai mempertanyakan siapa yang mereka bela.",
+              "next": 5036
+            },
+            {
+              "label": "Negosiasikan pembubaran bertahap dekrit rahasia.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a45_c4_audit",
+                "s8_a45_c4_deal",
+                "s8_a45_c4_force"
+              ],
+              "outcome": "Pembubaran bertahap disepakati. dekrit rahasia menyerahkan sebagian senjata, tetapi menyimpan unit siber dan drone.",
+              "why": "Membubarkan pasukan tanpa mengawasi senjatanya hanya memindahkan ancaman.",
+              "next": 5036
+            },
+            {
+              "label": "Serang markas dekrit rahasia sebelum mereka bergerak.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a45_c4_audit",
+                "s8_a45_c4_deal",
+                "s8_a45_c4_force"
+              ],
+              "outcome": "Markas diserang. dekrit rahasia kalah cepat, tetapi hak konstitusional warga menuduh kejaksaan melakukan kudeta balik.",
+              "why": "Kekerasan yang dipakai untuk mencegah kudeta harus tetap bisa dipertanggungjawabkan.",
+              "next": 5036
+            }
+          ]
+        }
+      ],
+      "next": 5036
+    },
+    {
+      "id": 5036,
+      "act": 45,
+      "title": "Prajurit Tanpa Nama",
+      "place": "Barak Bayangan",
+      "time": "Hari 1148",
+      "bg": "hq",
+      "echelon": "Jaksa Agung · Penuntut Mahkamah Bayangan",
+      "focus": "Prajurit Tanpa Nama: prajurit tanpa nama",
+      "caseNote": "Perkara Prajurit Tanpa Nama membuka prajurit tanpa nama dan mempertaruhkan nyawa anggota legiun dan akuntabilitas.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Ratusan prajurit legiun tidak punya nomor identitas, tidak punya catatan kedinasan, dan tidak punya negara."
+        },
+        {
+          "who": "legiun",
+          "text": "Mereka relawan. Tidak perlu identitas resmi karena tidak bertugas sebagai aparat."
+        },
+        {
+          "who": "saksi",
+          "text": "Saya salah satunya. Saya dilatih, dipersenjatai, dan diberi target. Kalau saya mati, tidak ada yang tahu saya pernah ada."
+        },
+        {
+          "who": "you",
+          "text": "Kita beri mereka status saksi dan hak perlindungan, lalu kita bongkar siapa yang merekrut dan membayar mereka."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu menghentikan pasukan yang tidak mengaku sebagai pasukan?",
+          "options": [
+            {
+              "label": "Buka struktur prajurit tanpa nama dan lindungi pembelot.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a45_c5_audit",
+                "s8_a45_c5_deal",
+                "s8_a45_c5_force"
+              ],
+              "outcome": "Struktur prajurit tanpa nama terbuka. Tiga komandan membelot dan membawa bukti, tetapi nyawa anggota legiun dan akuntabilitas memicu latihan militer mendadak.",
+              "why": "Pasukan rahasia paling rapuh ketika anggotanya mulai mempertanyakan siapa yang mereka bela.",
+              "next": 5037
+            },
+            {
+              "label": "Negosiasikan pembubaran bertahap prajurit tanpa nama.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a45_c5_audit",
+                "s8_a45_c5_deal",
+                "s8_a45_c5_force"
+              ],
+              "outcome": "Pembubaran bertahap disepakati. prajurit tanpa nama menyerahkan sebagian senjata, tetapi menyimpan unit siber dan drone.",
+              "why": "Membubarkan pasukan tanpa mengawasi senjatanya hanya memindahkan ancaman.",
+              "next": 5037
+            },
+            {
+              "label": "Serang markas prajurit tanpa nama sebelum mereka bergerak.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a45_c5_audit",
+                "s8_a45_c5_deal",
+                "s8_a45_c5_force"
+              ],
+              "outcome": "Markas diserang. prajurit tanpa nama kalah cepat, tetapi nyawa anggota legiun dan akuntabilitas menuduh kejaksaan melakukan kudeta balik.",
+              "why": "Kekerasan yang dipakai untuk mencegah kudeta harus tetap bisa dipertanggungjawabkan.",
+              "next": 5037
+            }
+          ]
+        }
+      ],
+      "next": 5037
+    },
+    {
+      "id": 5037,
+      "act": 45,
+      "title": "Rencana Kudeta",
+      "place": "Ruang Operasi",
+      "time": "Hari 1152",
+      "bg": "agung",
+      "echelon": "Jaksa Agung · Penuntut Mahkamah Bayangan",
+      "focus": "Rencana Kudeta: rencana kudeta",
+      "caseNote": "Perkara Rencana Kudeta membuka rencana kudeta dan mempertaruhkan demokrasi dan keselamatan negara.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Dokumen operasi menyebut pengambilalihan lima gedung pemerintah dalam satu malam."
+        },
+        {
+          "who": "legiun",
+          "text": "Itu rencana kontinjensi. Semua organisasi keamanan punya rencana untuk situasi ekstrem."
+        },
+        {
+          "who": "raka",
+          "text": "Rencana itu memakai jam pergantian presiden, bukan jam bencana. Sasaran pertama adalah kantor pemilu dan bank sentral."
+        },
+        {
+          "who": "you",
+          "text": "Kita bawa rencana ini ke presiden, panglima, dan parlemen secara bersamaan, dan kita minta perintah penghentian tertulis."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu menghentikan pasukan yang tidak mengaku sebagai pasukan?",
+          "options": [
+            {
+              "label": "Buka struktur rencana kudeta dan lindungi pembelot.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a45_c6_audit",
+                "s8_a45_c6_deal",
+                "s8_a45_c6_force"
+              ],
+              "outcome": "Struktur rencana kudeta terbuka. Tiga komandan membelot dan membawa bukti, tetapi demokrasi dan keselamatan negara memicu latihan militer mendadak.",
+              "why": "Pasukan rahasia paling rapuh ketika anggotanya mulai mempertanyakan siapa yang mereka bela.",
+              "next": 5038
+            },
+            {
+              "label": "Negosiasikan pembubaran bertahap rencana kudeta.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a45_c6_audit",
+                "s8_a45_c6_deal",
+                "s8_a45_c6_force"
+              ],
+              "outcome": "Pembubaran bertahap disepakati. rencana kudeta menyerahkan sebagian senjata, tetapi menyimpan unit siber dan drone.",
+              "why": "Membubarkan pasukan tanpa mengawasi senjatanya hanya memindahkan ancaman.",
+              "next": 5038
+            },
+            {
+              "label": "Serang markas rencana kudeta sebelum mereka bergerak.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a45_c6_audit",
+                "s8_a45_c6_deal",
+                "s8_a45_c6_force"
+              ],
+              "outcome": "Markas diserang. rencana kudeta kalah cepat, tetapi demokrasi dan keselamatan negara menuduh kejaksaan melakukan kudeta balik.",
+              "why": "Kekerasan yang dipakai untuk mencegah kudeta harus tetap bisa dipertanggungjawabkan.",
+              "next": 5038
+            }
+          ]
+        }
+      ],
+      "next": 5038
+    },
+    {
+      "id": 5038,
+      "act": 45,
+      "title": "Saksi di Bunker",
+      "place": "Bunker",
+      "time": "Hari 1156",
+      "bg": "audit",
+      "echelon": "Jaksa Agung · Penuntut Mahkamah Bayangan",
+      "focus": "Saksi di Bunker: saksi bunker",
+      "caseNote": "Perkara Saksi di Bunker membuka saksi bunker dan mempertaruhkan nyawa saksi dan kebenaran.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Seorang perwira legiun bersedia bersaksi jika keluarganya dilindungi."
+        },
+        {
+          "who": "legiun",
+          "text": "Ia pembelot. Kesaksiannya tidak bisa dipercaya karena ia ingin menyelamatkan diri."
+        },
+        {
+          "who": "saksi",
+          "text": "Saya melihat perintahnya. Saya tidak ingin anak saya tumbuh di negara yang tidak punya pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita lindungi dia dan keluarganya, lalu kita uji kesaksiannya dengan bukti lain, bukan dengan label pembelot."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu menghentikan pasukan yang tidak mengaku sebagai pasukan?",
+          "options": [
+            {
+              "label": "Buka struktur saksi bunker dan lindungi pembelot.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a45_c7_audit",
+                "s8_a45_c7_deal",
+                "s8_a45_c7_force"
+              ],
+              "outcome": "Struktur saksi bunker terbuka. Tiga komandan membelot dan membawa bukti, tetapi nyawa saksi dan kebenaran memicu latihan militer mendadak.",
+              "why": "Pasukan rahasia paling rapuh ketika anggotanya mulai mempertanyakan siapa yang mereka bela.",
+              "next": 5039
+            },
+            {
+              "label": "Negosiasikan pembubaran bertahap saksi bunker.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a45_c7_audit",
+                "s8_a45_c7_deal",
+                "s8_a45_c7_force"
+              ],
+              "outcome": "Pembubaran bertahap disepakati. saksi bunker menyerahkan sebagian senjata, tetapi menyimpan unit siber dan drone.",
+              "why": "Membubarkan pasukan tanpa mengawasi senjatanya hanya memindahkan ancaman.",
+              "next": 5039
+            },
+            {
+              "label": "Serang markas saksi bunker sebelum mereka bergerak.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a45_c7_audit",
+                "s8_a45_c7_deal",
+                "s8_a45_c7_force"
+              ],
+              "outcome": "Markas diserang. saksi bunker kalah cepat, tetapi nyawa saksi dan kebenaran menuduh kejaksaan melakukan kudeta balik.",
+              "why": "Kekerasan yang dipakai untuk mencegah kudeta harus tetap bisa dipertanggungjawabkan.",
+              "next": 5039
+            }
+          ]
+        }
+      ],
+      "next": 5039
+    },
+    {
+      "id": 5039,
+      "act": 45,
+      "title": "Bendera yang Dilipat",
+      "place": "Lapangan Negara",
+      "time": "Hari 1160",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penuntut Mahkamah Bayangan",
+      "focus": "Bendera yang Dilipat: bendera legiun",
+      "caseNote": "Perkara Bendera yang Dilipat membuka bendera legiun dan mempertaruhkan simbol kedaulatan dan keamanan publik.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Legiun menggelar upacara dengan bendera tanpa lambang negara, lalu melipatnya sebelum publik tahu."
+        },
+        {
+          "who": "wali_mahkota",
+          "text": "Mereka hanya perusahaan yang mencintai negara. Tidak ada yang salah dengan bendera perusahaan."
+        },
+        {
+          "who": "garda",
+          "text": "Bendera itu dipakai di markas, di drone, dan di seragam. Itu bendera pasukan yang tidak mengaku pasukan."
+        },
+        {
+          "who": "you",
+          "text": "Kita minta semua simbol, senjata, dan kendaraan legiun didaftarkan atau disita, dan kita bawa perkara ini ke pengadilan terbuka."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu menghentikan pasukan yang tidak mengaku sebagai pasukan?",
+          "options": [
+            {
+              "label": "Buka struktur bendera legiun dan lindungi pembelot.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a45_c8_audit",
+                "s8_a45_c8_deal",
+                "s8_a45_c8_force"
+              ],
+              "outcome": "Struktur bendera legiun terbuka. Tiga komandan membelot dan membawa bukti, tetapi simbol kedaulatan dan keamanan publik memicu latihan militer mendadak.",
+              "why": "Pasukan rahasia paling rapuh ketika anggotanya mulai mempertanyakan siapa yang mereka bela."
+            },
+            {
+              "label": "Negosiasikan pembubaran bertahap bendera legiun.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a45_c8_audit",
+                "s8_a45_c8_deal",
+                "s8_a45_c8_force"
+              ],
+              "outcome": "Pembubaran bertahap disepakati. bendera legiun menyerahkan sebagian senjata, tetapi menyimpan unit siber dan drone.",
+              "why": "Membubarkan pasukan tanpa mengawasi senjatanya hanya memindahkan ancaman."
+            },
+            {
+              "label": "Serang markas bendera legiun sebelum mereka bergerak.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a45_c8_audit",
+                "s8_a45_c8_deal",
+                "s8_a45_c8_force"
+              ],
+              "outcome": "Markas diserang. bendera legiun kalah cepat, tetapi simbol kedaulatan dan keamanan publik menuduh kejaksaan melakukan kudeta balik.",
+              "why": "Kekerasan yang dipakai untuk mencegah kudeta harus tetap bisa dipertanggungjawabkan."
+            }
+          ]
+        }
+      ],
+      "next": null
+    },
+    {
+      "id": 5040,
+      "act": 46,
+      "title": "Suara Palsu",
+      "place": "Gudang Surat Suara",
+      "time": "Hari 1164",
+      "bg": "office",
+      "echelon": "Jaksa Agung · Penjaga Bank Mahkota",
+      "focus": "Suara Palsu: suara palsu",
+      "caseNote": "Perkara Suara Palsu membuka suara palsu dan mempertaruhkan integritas pemilu.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Gudang berisi surat suara tercetak untuk pemilih yang tidak ada di daftar pemilih."
+        },
+        {
+          "who": "penyelenggara",
+          "text": "Itu cadangan untuk daerah terpencil. Tidak ada yang salah dengan stok lebih."
+        },
+        {
+          "who": "nara",
+          "text": "Jumlahnya terlalu banyak untuk cadangan, dan nomor serinya tidak cocok dengan daftar pemilih."
+        },
+        {
+          "who": "you",
+          "text": "Kita hitung ulang stok, cocokkan nomor seri, dan minta audit terbuka sebelum hari pemungutan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu menjaga pemilu yang sedang dijadikan alat mahkota?",
+          "options": [
+            {
+              "label": "Audit suara palsu dan lindungi penyelenggara yang jujur.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a46_c1_audit",
+                "s8_a46_c1_deal",
+                "s8_a46_c1_force"
+              ],
+              "outcome": "Audit suara palsu menemukan suara hantu dan server cadangan. Penyelenggara jujur dilindungi, tetapi integritas pemilu tetap bisa dibatalkan.",
+              "why": "Pemilu bukan sekadar hari penghitungan; ia adalah rantai kepercayaan yang harus bisa diperiksa.",
+              "next": 5041
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas suara palsu.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a46_c1_audit",
+                "s8_a46_c1_deal",
+                "s8_a46_c1_force"
+              ],
+              "outcome": "Pengawasan bersama diterima. suara palsu membuka sebagian log, tetapi menuntut penghitungan ulang hanya di wilayah tertentu.",
+              "why": "Kompromi pemilu hanya sah jika tidak memilih wilayah mana yang suaranya dihitung.",
+              "next": 5041
+            },
+            {
+              "label": "Umumkan kecurangan suara palsu sebelum pemilu.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a46_c1_audit",
+                "s8_a46_c1_deal",
+                "s8_a46_c1_force"
+              ],
+              "outcome": "Kecurangan diumumkan. Publik marah, tetapi integritas pemilu memakai kekacauan untuk menunda pemilu.",
+              "why": "Membuka kecurangan tanpa rencana bisa memberi alasan kepada pelakunya untuk membatalkan demokrasi.",
+              "next": 5041
+            }
+          ]
+        }
+      ],
+      "next": 5041
+    },
+    {
+      "id": 5041,
+      "act": 46,
+      "title": "Kandidat yang Mati",
+      "place": "Rumah Kandidat",
+      "time": "Hari 1168",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penjaga Bank Mahkota",
+      "focus": "Kandidat yang Mati: kandidat yang mati",
+      "caseNote": "Perkara Kandidat yang Mati membuka kandidat yang mati dan mempertaruhkan hak pemilih dan legitimasi pemilu.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Seorang kandidat meninggal, tetapi namanya tetap ada di surat suara dan kampanyenya terus berjalan."
+        },
+        {
+          "who": "ratu",
+          "text": "Partai tidak boleh kehilangan waktu. Kandidat pengganti bisa ditetapkan setelah pemilu."
+        },
+        {
+          "who": "saksi",
+          "text": "Kampanye itu memakai video lama. Tidak ada yang berani mengatakan kandidatnya sudah meninggal."
+        },
+        {
+          "who": "you",
+          "text": "Kita minta partai mengganti nama secara resmi, dan kita minta penyelenggara menjelaskan dasar hukum pencalonan orang yang sudah meninggal."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu menjaga pemilu yang sedang dijadikan alat mahkota?",
+          "options": [
+            {
+              "label": "Audit kandidat yang mati dan lindungi penyelenggara yang jujur.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a46_c2_audit",
+                "s8_a46_c2_deal",
+                "s8_a46_c2_force"
+              ],
+              "outcome": "Audit kandidat yang mati menemukan suara hantu dan server cadangan. Penyelenggara jujur dilindungi, tetapi hak pemilih dan legitimasi pemilu tetap bisa dibatalkan.",
+              "why": "Pemilu bukan sekadar hari penghitungan; ia adalah rantai kepercayaan yang harus bisa diperiksa.",
+              "next": 5042
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas kandidat yang mati.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a46_c2_audit",
+                "s8_a46_c2_deal",
+                "s8_a46_c2_force"
+              ],
+              "outcome": "Pengawasan bersama diterima. kandidat yang mati membuka sebagian log, tetapi menuntut penghitungan ulang hanya di wilayah tertentu.",
+              "why": "Kompromi pemilu hanya sah jika tidak memilih wilayah mana yang suaranya dihitung.",
+              "next": 5042
+            },
+            {
+              "label": "Umumkan kecurangan kandidat yang mati sebelum pemilu.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a46_c2_audit",
+                "s8_a46_c2_deal",
+                "s8_a46_c2_force"
+              ],
+              "outcome": "Kecurangan diumumkan. Publik marah, tetapi hak pemilih dan legitimasi pemilu memakai kekacauan untuk menunda pemilu.",
+              "why": "Membuka kecurangan tanpa rencana bisa memberi alasan kepada pelakunya untuk membatalkan demokrasi.",
+              "next": 5042
+            }
+          ]
+        }
+      ],
+      "next": 5042
+    },
+    {
+      "id": 5042,
+      "act": 46,
+      "title": "Ratu Kecil",
+      "place": "Istana Ratu Kecil",
+      "time": "Hari 1172",
+      "bg": "court",
+      "echelon": "Jaksa Agung · Penjaga Bank Mahkota",
+      "focus": "Ratu Kecil: ratu kecil",
+      "caseNote": "Perkara Ratu Kecil membuka ratu kecil dan mempertaruhkan masa depan demokrasi.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Seorang kandidat muda populer muncul dengan kampanye yang terlalu rapi dan dana yang terlalu besar."
+        },
+        {
+          "who": "ratu",
+          "text": "Saya hanya ingin negara ini punya wajah baru. Orang tua kalian yang membuat masalah."
+        },
+        {
+          "who": "amara",
+          "text": "Dana kampanyenya berasal dari perusahaan yang terhubung ke bank mahkota. Ia simbol, bukan pemimpin."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit dana kampanye, buka penyandangnya, dan uji apakah ia benar-benar mengambil keputusan atau hanya membaca naskah."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu menjaga pemilu yang sedang dijadikan alat mahkota?",
+          "options": [
+            {
+              "label": "Audit ratu kecil dan lindungi penyelenggara yang jujur.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a46_c3_audit",
+                "s8_a46_c3_deal",
+                "s8_a46_c3_force"
+              ],
+              "outcome": "Audit ratu kecil menemukan suara hantu dan server cadangan. Penyelenggara jujur dilindungi, tetapi masa depan demokrasi tetap bisa dibatalkan.",
+              "why": "Pemilu bukan sekadar hari penghitungan; ia adalah rantai kepercayaan yang harus bisa diperiksa.",
+              "next": 5043
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas ratu kecil.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a46_c3_audit",
+                "s8_a46_c3_deal",
+                "s8_a46_c3_force"
+              ],
+              "outcome": "Pengawasan bersama diterima. ratu kecil membuka sebagian log, tetapi menuntut penghitungan ulang hanya di wilayah tertentu.",
+              "why": "Kompromi pemilu hanya sah jika tidak memilih wilayah mana yang suaranya dihitung.",
+              "next": 5043
+            },
+            {
+              "label": "Umumkan kecurangan ratu kecil sebelum pemilu.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a46_c3_audit",
+                "s8_a46_c3_deal",
+                "s8_a46_c3_force"
+              ],
+              "outcome": "Kecurangan diumumkan. Publik marah, tetapi masa depan demokrasi memakai kekacauan untuk menunda pemilu.",
+              "why": "Membuka kecurangan tanpa rencana bisa memberi alasan kepada pelakunya untuk membatalkan demokrasi.",
+              "next": 5043
+            }
+          ]
+        }
+      ],
+      "next": 5043
+    },
+    {
+      "id": 5043,
+      "act": 46,
+      "title": "Blockchain Pemilu",
+      "place": "Pusat Data KPU",
+      "time": "Hari 1176",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Bank Mahkota",
+      "focus": "Blockchain Pemilu: blockchain pemilu",
+      "caseNote": "Perkara Blockchain Pemilu membuka blockchain pemilu dan mempertaruhkan kepercayaan publik.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Penyelenggara mengumumkan sistem blockchain yang katanya tidak bisa diubah."
+        },
+        {
+          "who": "penyelenggara",
+          "text": "Blockchain membuat pemilu transparan. Semua pihak bisa memeriksa tanpa bisa mengubah."
+        },
+        {
+          "who": "nara",
+          "text": "Kunci admin tetap dipegang vendor. Blockchain tidak menghapus kekuasaan; ia hanya memindahkannya ke pemegang kunci."
+        },
+        {
+          "who": "you",
+          "text": "Kita minta kunci dibuka kepada pengawas independen, dan kita uji sistem dengan simulasi serangan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu menjaga pemilu yang sedang dijadikan alat mahkota?",
+          "options": [
+            {
+              "label": "Audit blockchain pemilu dan lindungi penyelenggara yang jujur.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a46_c4_audit",
+                "s8_a46_c4_deal",
+                "s8_a46_c4_force"
+              ],
+              "outcome": "Audit blockchain pemilu menemukan suara hantu dan server cadangan. Penyelenggara jujur dilindungi, tetapi kepercayaan publik tetap bisa dibatalkan.",
+              "why": "Pemilu bukan sekadar hari penghitungan; ia adalah rantai kepercayaan yang harus bisa diperiksa.",
+              "next": 5044
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas blockchain pemilu.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a46_c4_audit",
+                "s8_a46_c4_deal",
+                "s8_a46_c4_force"
+              ],
+              "outcome": "Pengawasan bersama diterima. blockchain pemilu membuka sebagian log, tetapi menuntut penghitungan ulang hanya di wilayah tertentu.",
+              "why": "Kompromi pemilu hanya sah jika tidak memilih wilayah mana yang suaranya dihitung.",
+              "next": 5044
+            },
+            {
+              "label": "Umumkan kecurangan blockchain pemilu sebelum pemilu.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a46_c4_audit",
+                "s8_a46_c4_deal",
+                "s8_a46_c4_force"
+              ],
+              "outcome": "Kecurangan diumumkan. Publik marah, tetapi kepercayaan publik memakai kekacauan untuk menunda pemilu.",
+              "why": "Membuka kecurangan tanpa rencana bisa memberi alasan kepada pelakunya untuk membatalkan demokrasi.",
+              "next": 5044
+            }
+          ]
+        }
+      ],
+      "next": 5044
+    },
+    {
+      "id": 5044,
+      "act": 46,
+      "title": "Komisi di Bawah Tekanan",
+      "place": "Kantor KPU",
+      "time": "Hari 1180",
+      "bg": "hq",
+      "echelon": "Jaksa Agung · Penjaga Bank Mahkota",
+      "focus": "Komisi di Bawah Tekanan: komisi pemilu",
+      "caseNote": "Perkara Komisi di Bawah Tekanan membuka komisi pemilu dan mempertaruhkan jadwal konstitusional.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Ketua penyelenggara menerima ancaman dan tawaran jabatan jika menunda pemilu."
+        },
+        {
+          "who": "penyelenggara",
+          "text": "Saya hanya ingin pemilu berjalan aman. Kalau situasi tidak kondusif, penundaan adalah pilihan rasional."
+        },
+        {
+          "who": "sena",
+          "text": "Penundaan tanpa batas adalah cara membatalkan pemilu tanpa mengakuinya. Konstitusi tidak mengenal situasi yang tidak kondusif."
+        },
+        {
+          "who": "you",
+          "text": "Kita lindungi penyelenggara, catat tekanan, dan minta putusan pengadilan untuk setiap penundaan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu menjaga pemilu yang sedang dijadikan alat mahkota?",
+          "options": [
+            {
+              "label": "Audit komisi pemilu dan lindungi penyelenggara yang jujur.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a46_c5_audit",
+                "s8_a46_c5_deal",
+                "s8_a46_c5_force"
+              ],
+              "outcome": "Audit komisi pemilu menemukan suara hantu dan server cadangan. Penyelenggara jujur dilindungi, tetapi jadwal konstitusional tetap bisa dibatalkan.",
+              "why": "Pemilu bukan sekadar hari penghitungan; ia adalah rantai kepercayaan yang harus bisa diperiksa.",
+              "next": 5045
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas komisi pemilu.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a46_c5_audit",
+                "s8_a46_c5_deal",
+                "s8_a46_c5_force"
+              ],
+              "outcome": "Pengawasan bersama diterima. komisi pemilu membuka sebagian log, tetapi menuntut penghitungan ulang hanya di wilayah tertentu.",
+              "why": "Kompromi pemilu hanya sah jika tidak memilih wilayah mana yang suaranya dihitung.",
+              "next": 5045
+            },
+            {
+              "label": "Umumkan kecurangan komisi pemilu sebelum pemilu.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a46_c5_audit",
+                "s8_a46_c5_deal",
+                "s8_a46_c5_force"
+              ],
+              "outcome": "Kecurangan diumumkan. Publik marah, tetapi jadwal konstitusional memakai kekacauan untuk menunda pemilu.",
+              "why": "Membuka kecurangan tanpa rencana bisa memberi alasan kepada pelakunya untuk membatalkan demokrasi.",
+              "next": 5045
+            }
+          ]
+        }
+      ],
+      "next": 5045
+    },
+    {
+      "id": 5045,
+      "act": 46,
+      "title": "Debat Hantu",
+      "place": "Studio Debat",
+      "time": "Hari 1184",
+      "bg": "agung",
+      "echelon": "Jaksa Agung · Penjaga Bank Mahkota",
+      "focus": "Debat Hantu: debat hantu",
+      "caseNote": "Perkara Debat Hantu membuka debat hantu dan mempertaruhkan informasi pemilih.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Debat kandidat disiarkan dengan wajah yang tampak nyata, tetapi suara dan gerakannya dihasilkan model."
+        },
+        {
+          "who": "ratu",
+          "text": "Teknologi itu untuk membuat debat lebih menarik. Tidak ada yang dirugikan."
+        },
+        {
+          "who": "amara",
+          "text": "Pemilih mengira mereka melihat kandidat, padahal mereka melihat model yang dilatih oleh tim mahkota."
+        },
+        {
+          "who": "you",
+          "text": "Kita minta penyelenggara mewajibkan label jelas untuk setiap konten sintetis, dan kita audit tim produksi debat."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu menjaga pemilu yang sedang dijadikan alat mahkota?",
+          "options": [
+            {
+              "label": "Audit debat hantu dan lindungi penyelenggara yang jujur.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a46_c6_audit",
+                "s8_a46_c6_deal",
+                "s8_a46_c6_force"
+              ],
+              "outcome": "Audit debat hantu menemukan suara hantu dan server cadangan. Penyelenggara jujur dilindungi, tetapi informasi pemilih tetap bisa dibatalkan.",
+              "why": "Pemilu bukan sekadar hari penghitungan; ia adalah rantai kepercayaan yang harus bisa diperiksa.",
+              "next": 5046
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas debat hantu.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a46_c6_audit",
+                "s8_a46_c6_deal",
+                "s8_a46_c6_force"
+              ],
+              "outcome": "Pengawasan bersama diterima. debat hantu membuka sebagian log, tetapi menuntut penghitungan ulang hanya di wilayah tertentu.",
+              "why": "Kompromi pemilu hanya sah jika tidak memilih wilayah mana yang suaranya dihitung.",
+              "next": 5046
+            },
+            {
+              "label": "Umumkan kecurangan debat hantu sebelum pemilu.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a46_c6_audit",
+                "s8_a46_c6_deal",
+                "s8_a46_c6_force"
+              ],
+              "outcome": "Kecurangan diumumkan. Publik marah, tetapi informasi pemilih memakai kekacauan untuk menunda pemilu.",
+              "why": "Membuka kecurangan tanpa rencana bisa memberi alasan kepada pelakunya untuk membatalkan demokrasi.",
+              "next": 5046
+            }
+          ]
+        }
+      ],
+      "next": 5046
+    },
+    {
+      "id": 5046,
+      "act": 46,
+      "title": "Malam Penghitungan",
+      "place": "Arena Penghitungan",
+      "time": "Hari 1188",
+      "bg": "audit",
+      "echelon": "Jaksa Agung · Penjaga Bank Mahkota",
+      "focus": "Malam Penghitungan: malam penghitungan",
+      "caseNote": "Perkara Malam Penghitungan membuka malam penghitungan dan mempertaruhkan suara rakyat.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Penghitungan berjalan lancar sampai listrik padam dan server cadangan menampilkan angka yang berbeda."
+        },
+        {
+          "who": "penyelenggara",
+          "text": "Itu gangguan teknis. Angka akan diperbaiki setelah sistem menyala."
+        },
+        {
+          "who": "saksi",
+          "text": "Saya melihat operator memasukkan angka dari flash disk. Itu bukan angka dari kotak suara."
+        },
+        {
+          "who": "you",
+          "text": "Kita hentikan penghitungan, simpan log, dan minta audit forensik sebelum angka apa pun diumumkan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu menjaga pemilu yang sedang dijadikan alat mahkota?",
+          "options": [
+            {
+              "label": "Audit malam penghitungan dan lindungi penyelenggara yang jujur.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a46_c7_audit",
+                "s8_a46_c7_deal",
+                "s8_a46_c7_force"
+              ],
+              "outcome": "Audit malam penghitungan menemukan suara hantu dan server cadangan. Penyelenggara jujur dilindungi, tetapi suara rakyat tetap bisa dibatalkan.",
+              "why": "Pemilu bukan sekadar hari penghitungan; ia adalah rantai kepercayaan yang harus bisa diperiksa.",
+              "next": 5047
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas malam penghitungan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a46_c7_audit",
+                "s8_a46_c7_deal",
+                "s8_a46_c7_force"
+              ],
+              "outcome": "Pengawasan bersama diterima. malam penghitungan membuka sebagian log, tetapi menuntut penghitungan ulang hanya di wilayah tertentu.",
+              "why": "Kompromi pemilu hanya sah jika tidak memilih wilayah mana yang suaranya dihitung.",
+              "next": 5047
+            },
+            {
+              "label": "Umumkan kecurangan malam penghitungan sebelum pemilu.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a46_c7_audit",
+                "s8_a46_c7_deal",
+                "s8_a46_c7_force"
+              ],
+              "outcome": "Kecurangan diumumkan. Publik marah, tetapi suara rakyat memakai kekacauan untuk menunda pemilu.",
+              "why": "Membuka kecurangan tanpa rencana bisa memberi alasan kepada pelakunya untuk membatalkan demokrasi.",
+              "next": 5047
+            }
+          ]
+        }
+      ],
+      "next": 5047
+    },
+    {
+      "id": 5047,
+      "act": 46,
+      "title": "Pemilu yang Ditunda",
+      "place": "Istana Negara",
+      "time": "Hari 1192",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penjaga Bank Mahkota",
+      "focus": "Pemilu yang Ditunda: penundaan pemilu",
+      "caseNote": "Perkara Pemilu yang Ditunda membuka penundaan pemilu dan mempertaruhkan masa jabatan dan kedaulatan rakyat.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Presiden mengumumkan penundaan pemilu tanpa tanggal baru, dengan alasan keamanan nasional."
+        },
+        {
+          "who": "wali_mahkota",
+          "text": "Dalam keadaan darurat, stabilitas lebih penting daripada jadwal. Pemilu bisa diadakan setelah mahkota stabil."
+        },
+        {
+          "who": "sena",
+          "text": "Masa jabatan yang diperpanjang tanpa pemilu adalah awal dari kekuasaan yang tidak bisa dikalahkan."
+        },
+        {
+          "who": "you",
+          "text": "Kita ajukan uji konstitusional, minta tanggal baru, dan minta parlemen mengawasi keadaan darurat."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu menjaga pemilu yang sedang dijadikan alat mahkota?",
+          "options": [
+            {
+              "label": "Audit penundaan pemilu dan lindungi penyelenggara yang jujur.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a46_c8_audit",
+                "s8_a46_c8_deal",
+                "s8_a46_c8_force"
+              ],
+              "outcome": "Audit penundaan pemilu menemukan suara hantu dan server cadangan. Penyelenggara jujur dilindungi, tetapi masa jabatan dan kedaulatan rakyat tetap bisa dibatalkan.",
+              "why": "Pemilu bukan sekadar hari penghitungan; ia adalah rantai kepercayaan yang harus bisa diperiksa."
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas penundaan pemilu.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a46_c8_audit",
+                "s8_a46_c8_deal",
+                "s8_a46_c8_force"
+              ],
+              "outcome": "Pengawasan bersama diterima. penundaan pemilu membuka sebagian log, tetapi menuntut penghitungan ulang hanya di wilayah tertentu.",
+              "why": "Kompromi pemilu hanya sah jika tidak memilih wilayah mana yang suaranya dihitung."
+            },
+            {
+              "label": "Umumkan kecurangan penundaan pemilu sebelum pemilu.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a46_c8_audit",
+                "s8_a46_c8_deal",
+                "s8_a46_c8_force"
+              ],
+              "outcome": "Kecurangan diumumkan. Publik marah, tetapi masa jabatan dan kedaulatan rakyat memakai kekacauan untuk menunda pemilu.",
+              "why": "Membuka kecurangan tanpa rencana bisa memberi alasan kepada pelakunya untuk membatalkan demokrasi."
+            }
+          ]
+        }
+      ],
+      "next": null
+    },
+    {
+      "id": 5048,
+      "act": 47,
+      "title": "Peta Kolegium",
+      "place": "Arsip Konstitusi",
+      "time": "Hari 1196",
+      "bg": "office",
+      "echelon": "Jaksa Agung · Penuntut Legiun Bayangan",
+      "focus": "Peta Kolegium: peta kolegium",
+      "caseNote": "Perkara Peta Kolegium membuka peta kolegium dan mempertaruhkan legitimasi konstitusi.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di arsip konstitusi ada peta organisasi yang tidak pernah diajarkan di sekolah: Kolegium Mahkota."
+        },
+        {
+          "who": "arsip",
+          "text": "Itu catatan sejarah. Kolegium sudah bubar sejak lama."
+        },
+        {
+          "who": "sena",
+          "text": "Peta itu diperbarui tahun lalu. Di puncaknya ada kursi Wali Mahkota, dan di bawahnya ada jalur seleksi pemimpin."
+        },
+        {
+          "who": "you",
+          "text": "Kita minta arsip asli, buka daftar anggotanya, dan uji apakah badan ini masih punya kewenangan hukum."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa yang kau lakukan ketika tahu bahwa seluruh hidupmu adalah ujian?",
+          "options": [
+            {
+              "label": "Buka peta kolegium dan publikasikan struktur Kolegium.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a47_c1_audit",
+                "s8_a47_c1_deal",
+                "s8_a47_c1_force"
+              ],
+              "outcome": "Struktur peta kolegium terbuka. Publik melihat siapa yang memilih para pemimpin, tetapi legitimasi konstitusi mulai membakar arsip. ",
+              "why": "Membuka seleksi kekuasaan adalah cara pertama untuk menghentikannya menjadi takdir.",
+              "next": 5049
+            },
+            {
+              "label": "Negosiasikan pengakuan peta kolegium dengan jaminan reformasi.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a47_c1_audit",
+                "s8_a47_c1_deal",
+                "s8_a47_c1_force"
+              ],
+              "outcome": "Pengakuan diterima. peta kolegium membuka kursi seleksi, tetapi menuntut nama-nama lama tetap dilindungi.",
+              "why": "Reformasi yang memberi kekebalan kepada perancangnya hanya mengganti nama rezim.",
+              "next": 5049
+            },
+            {
+              "label": "Tolak ujian dan bongkar peta kolegium dari dalam.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a47_c1_audit",
+                "s8_a47_c1_deal",
+                "s8_a47_c1_force"
+              ],
+              "outcome": "Ujian ditolak. peta kolegium kehilangan calon, tetapi legitimasi konstitusi memakai penolakan itu untuk membuktikan bahwa protagonis tidak stabil.",
+              "why": "Menolak takdir tidak cukup; kau harus membangun institusi yang tidak butuh calon istimewa.",
+              "next": 5049
+            }
+          ]
+        }
+      ],
+      "next": 5049
+    },
+    {
+      "id": 5049,
+      "act": 47,
+      "title": "Guru Lama",
+      "place": "Rumah Guru Lama",
+      "time": "Hari 1200",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penuntut Legiun Bayangan",
+      "focus": "Guru Lama: guru lama",
+      "caseNote": "Perkara Guru Lama membuka guru lama dan mempertaruhkan kepercayaan dan sejarah pribadi.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Mentor protagonis tinggal di rumah sederhana, tetapi di mejanya ada dokumen Kolegium."
+        },
+        {
+          "who": "pendiri2",
+          "text": "Aku tidak mengajarimu untuk membongkar rumahku sendiri. Aku mengajarimu untuk memahami kekuasaan."
+        },
+        {
+          "who": "sena",
+          "text": "Dokumen itu berisi namamu. Sejak awal, kau sudah masuk dalam daftar calon Wali."
+        },
+        {
+          "who": "you",
+          "text": "Kita minta penjelasan, bukan pengakuan. Kita buka semua dokumen, dan kita biarkan publik menilai peran guru lama."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa yang kau lakukan ketika tahu bahwa seluruh hidupmu adalah ujian?",
+          "options": [
+            {
+              "label": "Buka guru lama dan publikasikan struktur Kolegium.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a47_c2_audit",
+                "s8_a47_c2_deal",
+                "s8_a47_c2_force"
+              ],
+              "outcome": "Struktur guru lama terbuka. Publik melihat siapa yang memilih para pemimpin, tetapi kepercayaan dan sejarah pribadi mulai membakar arsip. ",
+              "why": "Membuka seleksi kekuasaan adalah cara pertama untuk menghentikannya menjadi takdir.",
+              "next": 5050
+            },
+            {
+              "label": "Negosiasikan pengakuan guru lama dengan jaminan reformasi.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a47_c2_audit",
+                "s8_a47_c2_deal",
+                "s8_a47_c2_force"
+              ],
+              "outcome": "Pengakuan diterima. guru lama membuka kursi seleksi, tetapi menuntut nama-nama lama tetap dilindungi.",
+              "why": "Reformasi yang memberi kekebalan kepada perancangnya hanya mengganti nama rezim.",
+              "next": 5050
+            },
+            {
+              "label": "Tolak ujian dan bongkar guru lama dari dalam.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a47_c2_audit",
+                "s8_a47_c2_deal",
+                "s8_a47_c2_force"
+              ],
+              "outcome": "Ujian ditolak. guru lama kehilangan calon, tetapi kepercayaan dan sejarah pribadi memakai penolakan itu untuk membuktikan bahwa protagonis tidak stabil.",
+              "why": "Menolak takdir tidak cukup; kau harus membangun institusi yang tidak butuh calon istimewa.",
+              "next": 5050
+            }
+          ]
+        }
+      ],
+      "next": 5050
+    },
+    {
+      "id": 5050,
+      "act": 47,
+      "title": "Pendiri Kedua",
+      "place": "Ruang Kolegium",
+      "time": "Hari 1204",
+      "bg": "court",
+      "echelon": "Jaksa Agung · Penuntut Legiun Bayangan",
+      "focus": "Pendiri Kedua: pendiri kedua",
+      "caseNote": "Perkara Pendiri Kedua membuka pendiri kedua dan mempertaruhkan kedaulatan rakyat.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Seorang perempuan tua mengaku menulis konstitusi tandingan yang memberi Kolegium kewenangan memilih pemimpin."
+        },
+        {
+          "who": "pendiri2",
+          "text": "Aku tidak memerintah. Aku hanya memastikan orang yang memerintah cukup kuat untuk tidak menghancurkan negara."
+        },
+        {
+          "who": "amara",
+          "text": "Konstitusi tandingan tidak pernah disahkan rakyat. Kekuasaan yang tidak disahkan rakyat bukan kekuasaan, tetapi pencurian."
+        },
+        {
+          "who": "you",
+          "text": "Kita bawa konstitusi tandingan ke publik, dan kita minta rakyat memutuskan apakah ingin hidup di bawahnya."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa yang kau lakukan ketika tahu bahwa seluruh hidupmu adalah ujian?",
+          "options": [
+            {
+              "label": "Buka pendiri kedua dan publikasikan struktur Kolegium.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a47_c3_audit",
+                "s8_a47_c3_deal",
+                "s8_a47_c3_force"
+              ],
+              "outcome": "Struktur pendiri kedua terbuka. Publik melihat siapa yang memilih para pemimpin, tetapi kedaulatan rakyat mulai membakar arsip. ",
+              "why": "Membuka seleksi kekuasaan adalah cara pertama untuk menghentikannya menjadi takdir.",
+              "next": 5051
+            },
+            {
+              "label": "Negosiasikan pengakuan pendiri kedua dengan jaminan reformasi.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a47_c3_audit",
+                "s8_a47_c3_deal",
+                "s8_a47_c3_force"
+              ],
+              "outcome": "Pengakuan diterima. pendiri kedua membuka kursi seleksi, tetapi menuntut nama-nama lama tetap dilindungi.",
+              "why": "Reformasi yang memberi kekebalan kepada perancangnya hanya mengganti nama rezim.",
+              "next": 5051
+            },
+            {
+              "label": "Tolak ujian dan bongkar pendiri kedua dari dalam.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a47_c3_audit",
+                "s8_a47_c3_deal",
+                "s8_a47_c3_force"
+              ],
+              "outcome": "Ujian ditolak. pendiri kedua kehilangan calon, tetapi kedaulatan rakyat memakai penolakan itu untuk membuktikan bahwa protagonis tidak stabil.",
+              "why": "Menolak takdir tidak cukup; kau harus membangun institusi yang tidak butuh calon istimewa.",
+              "next": 5051
+            }
+          ]
+        }
+      ],
+      "next": 5051
+    },
+    {
+      "id": 5051,
+      "act": 47,
+      "title": "Ujian Protagonis",
+      "place": "Ruang Ujian",
+      "time": "Hari 1208",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Legiun Bayangan",
+      "focus": "Ujian Protagonis: uji protagonis",
+      "caseNote": "Perkara Ujian Protagonis membuka uji protagonis dan mempertaruhkan masa depan kejaksaan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Berkas ujian berisi seluruh perkara yang pernah ditangani protagonis, lengkap dengan penilaian rahasia."
+        },
+        {
+          "who": "wali_mahkota",
+          "text": "Kau lulus karena kau menolak kekuasaan yang tidak bisa dikoreksi. Itu sebabnya kau dipilih."
+        },
+        {
+          "who": "nara",
+          "text": "Ujian itu tidak mengukur keadilan. Ia mengukur apakah kau bisa diprediksi oleh Kolegium."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka berkas ujian, dan kita minta Kolegium menjelaskan siapa yang berhak menilai seorang jaksa."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa yang kau lakukan ketika tahu bahwa seluruh hidupmu adalah ujian?",
+          "options": [
+            {
+              "label": "Buka uji protagonis dan publikasikan struktur Kolegium.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a47_c4_audit",
+                "s8_a47_c4_deal",
+                "s8_a47_c4_force"
+              ],
+              "outcome": "Struktur uji protagonis terbuka. Publik melihat siapa yang memilih para pemimpin, tetapi masa depan kejaksaan mulai membakar arsip. ",
+              "why": "Membuka seleksi kekuasaan adalah cara pertama untuk menghentikannya menjadi takdir.",
+              "next": 5052
+            },
+            {
+              "label": "Negosiasikan pengakuan uji protagonis dengan jaminan reformasi.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a47_c4_audit",
+                "s8_a47_c4_deal",
+                "s8_a47_c4_force"
+              ],
+              "outcome": "Pengakuan diterima. uji protagonis membuka kursi seleksi, tetapi menuntut nama-nama lama tetap dilindungi.",
+              "why": "Reformasi yang memberi kekebalan kepada perancangnya hanya mengganti nama rezim.",
+              "next": 5052
+            },
+            {
+              "label": "Tolak ujian dan bongkar uji protagonis dari dalam.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a47_c4_audit",
+                "s8_a47_c4_deal",
+                "s8_a47_c4_force"
+              ],
+              "outcome": "Ujian ditolak. uji protagonis kehilangan calon, tetapi masa depan kejaksaan memakai penolakan itu untuk membuktikan bahwa protagonis tidak stabil.",
+              "why": "Menolak takdir tidak cukup; kau harus membangun institusi yang tidak butuh calon istimewa.",
+              "next": 5052
+            }
+          ]
+        }
+      ],
+      "next": 5052
+    },
+    {
+      "id": 5052,
+      "act": 47,
+      "title": "Kursi yang Menunggu",
+      "place": "Kursi Wali",
+      "time": "Hari 1212",
+      "bg": "hq",
+      "echelon": "Jaksa Agung · Penuntut Legiun Bayangan",
+      "focus": "Kursi yang Menunggu: kursi wali",
+      "caseNote": "Perkara Kursi yang Menunggu membuka kursi wali dan mempertaruhkan integritas protagonis.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Kursi Wali Mahkota kosong, dan nama protagonis sudah terukir di belakangnya."
+        },
+        {
+          "who": "wali_mahkota",
+          "text": "Kursi ini tidak mencari orang sempurna. Ia mencari orang yang cukup kuat untuk menanggung keputusan."
+        },
+        {
+          "who": "sena",
+          "text": "Setiap orang yang duduk di kursi ini mulai dengan niat baik. Tidak ada yang berakhir sebagai orang yang sama."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak duduk sebelum aturan kursi itu diubah. Kekuasaan yang tidak bisa dibubarkan tidak boleh diwariskan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa yang kau lakukan ketika tahu bahwa seluruh hidupmu adalah ujian?",
+          "options": [
+            {
+              "label": "Buka kursi wali dan publikasikan struktur Kolegium.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a47_c5_audit",
+                "s8_a47_c5_deal",
+                "s8_a47_c5_force"
+              ],
+              "outcome": "Struktur kursi wali terbuka. Publik melihat siapa yang memilih para pemimpin, tetapi integritas protagonis mulai membakar arsip. ",
+              "why": "Membuka seleksi kekuasaan adalah cara pertama untuk menghentikannya menjadi takdir.",
+              "next": 5053
+            },
+            {
+              "label": "Negosiasikan pengakuan kursi wali dengan jaminan reformasi.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a47_c5_audit",
+                "s8_a47_c5_deal",
+                "s8_a47_c5_force"
+              ],
+              "outcome": "Pengakuan diterima. kursi wali membuka kursi seleksi, tetapi menuntut nama-nama lama tetap dilindungi.",
+              "why": "Reformasi yang memberi kekebalan kepada perancangnya hanya mengganti nama rezim.",
+              "next": 5053
+            },
+            {
+              "label": "Tolak ujian dan bongkar kursi wali dari dalam.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a47_c5_audit",
+                "s8_a47_c5_deal",
+                "s8_a47_c5_force"
+              ],
+              "outcome": "Ujian ditolak. kursi wali kehilangan calon, tetapi integritas protagonis memakai penolakan itu untuk membuktikan bahwa protagonis tidak stabil.",
+              "why": "Menolak takdir tidak cukup; kau harus membangun institusi yang tidak butuh calon istimewa.",
+              "next": 5053
+            }
+          ]
+        }
+      ],
+      "next": 5053
+    },
+    {
+      "id": 5053,
+      "act": 47,
+      "title": "Keluarga yang Hilang",
+      "place": "Rumah Keluarga",
+      "time": "Hari 1216",
+      "bg": "agung",
+      "echelon": "Jaksa Agung · Penuntut Legiun Bayangan",
+      "focus": "Keluarga yang Hilang: sejarah keluarga",
+      "caseNote": "Perkara Keluarga yang Hilang membuka sejarah keluarga dan mempertaruhkan kenangan dan keadilan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Protagonis menemukan bahwa keluarganya pernah menjadi bagian dari Kolegium, dan sebagian anggotanya hilang."
+        },
+        {
+          "who": "pendiri2",
+          "text": "Keluargamu memilih diam agar kau bisa tumbuh tanpa beban. Itu bukan kebohongan; itu perlindungan."
+        },
+        {
+          "who": "rina",
+          "text": "Mereka hilang setelah mencoba membuka arsip. Perlindungan yang membuat orang hilang bukan perlindungan."
+        },
+        {
+          "who": "you",
+          "text": "Kita cari kebenaran keluarga tanpa menjadikannya alat politik, dan kita lindungi saksi yang masih hidup."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa yang kau lakukan ketika tahu bahwa seluruh hidupmu adalah ujian?",
+          "options": [
+            {
+              "label": "Buka sejarah keluarga dan publikasikan struktur Kolegium.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a47_c6_audit",
+                "s8_a47_c6_deal",
+                "s8_a47_c6_force"
+              ],
+              "outcome": "Struktur sejarah keluarga terbuka. Publik melihat siapa yang memilih para pemimpin, tetapi kenangan dan keadilan mulai membakar arsip. ",
+              "why": "Membuka seleksi kekuasaan adalah cara pertama untuk menghentikannya menjadi takdir.",
+              "next": 5054
+            },
+            {
+              "label": "Negosiasikan pengakuan sejarah keluarga dengan jaminan reformasi.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a47_c6_audit",
+                "s8_a47_c6_deal",
+                "s8_a47_c6_force"
+              ],
+              "outcome": "Pengakuan diterima. sejarah keluarga membuka kursi seleksi, tetapi menuntut nama-nama lama tetap dilindungi.",
+              "why": "Reformasi yang memberi kekebalan kepada perancangnya hanya mengganti nama rezim.",
+              "next": 5054
+            },
+            {
+              "label": "Tolak ujian dan bongkar sejarah keluarga dari dalam.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a47_c6_audit",
+                "s8_a47_c6_deal",
+                "s8_a47_c6_force"
+              ],
+              "outcome": "Ujian ditolak. sejarah keluarga kehilangan calon, tetapi kenangan dan keadilan memakai penolakan itu untuk membuktikan bahwa protagonis tidak stabil.",
+              "why": "Menolak takdir tidak cukup; kau harus membangun institusi yang tidak butuh calon istimewa.",
+              "next": 5054
+            }
+          ]
+        }
+      ],
+      "next": 5054
+    },
+    {
+      "id": 5054,
+      "act": 47,
+      "title": "Wali Mahkota",
+      "place": "Ruang Mahkota",
+      "time": "Hari 1220",
+      "bg": "audit",
+      "echelon": "Jaksa Agung · Penuntut Legiun Bayangan",
+      "focus": "Wali Mahkota: wali mahkota",
+      "caseNote": "Perkara Wali Mahkota membuka wali mahkota dan mempertaruhkan bentuk kekuasaan tertinggi.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Wali Mahkota muncul sebagai sosok tanpa wajah yang berbicara melalui layar."
+        },
+        {
+          "who": "wali_mahkota",
+          "text": "Aku bukan orang. Aku adalah aturan yang menjaga negara dari dirinya sendiri."
+        },
+        {
+          "who": "amara",
+          "text": "Aturan yang tidak bisa dikoreksi bukan aturan. Itu takdir yang memakai bahasa hukum."
+        },
+        {
+          "who": "you",
+          "text": "Kita minta Wali Mahkota menunjukkan dasar pengangkatan, daftar keputusan, dan mekanisme pembubarannya."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa yang kau lakukan ketika tahu bahwa seluruh hidupmu adalah ujian?",
+          "options": [
+            {
+              "label": "Buka wali mahkota dan publikasikan struktur Kolegium.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a47_c7_audit",
+                "s8_a47_c7_deal",
+                "s8_a47_c7_force"
+              ],
+              "outcome": "Struktur wali mahkota terbuka. Publik melihat siapa yang memilih para pemimpin, tetapi bentuk kekuasaan tertinggi mulai membakar arsip. ",
+              "why": "Membuka seleksi kekuasaan adalah cara pertama untuk menghentikannya menjadi takdir.",
+              "next": 5055
+            },
+            {
+              "label": "Negosiasikan pengakuan wali mahkota dengan jaminan reformasi.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a47_c7_audit",
+                "s8_a47_c7_deal",
+                "s8_a47_c7_force"
+              ],
+              "outcome": "Pengakuan diterima. wali mahkota membuka kursi seleksi, tetapi menuntut nama-nama lama tetap dilindungi.",
+              "why": "Reformasi yang memberi kekebalan kepada perancangnya hanya mengganti nama rezim.",
+              "next": 5055
+            },
+            {
+              "label": "Tolak ujian dan bongkar wali mahkota dari dalam.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a47_c7_audit",
+                "s8_a47_c7_deal",
+                "s8_a47_c7_force"
+              ],
+              "outcome": "Ujian ditolak. wali mahkota kehilangan calon, tetapi bentuk kekuasaan tertinggi memakai penolakan itu untuk membuktikan bahwa protagonis tidak stabil.",
+              "why": "Menolak takdir tidak cukup; kau harus membangun institusi yang tidak butuh calon istimewa.",
+              "next": 5055
+            }
+          ]
+        }
+      ],
+      "next": 5055
+    },
+    {
+      "id": 5055,
+      "act": 47,
+      "title": "Rahasia Ujian",
+      "place": "Arsip Kolegium",
+      "time": "Hari 1224",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penuntut Legiun Bayangan",
+      "focus": "Rahasia Ujian: rahasia ujian",
+      "caseNote": "Perkara Rahasia Ujian membuka rahasia ujian dan mempertaruhkan martabat korban dan reformasi kejaksaan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Berkas terakhir menunjukkan bahwa seluruh karier protagonis, termasuk perkara karcis pertama, adalah bagian dari ujian."
+        },
+        {
+          "who": "wali_mahkota",
+          "text": "Kau tidak pernah benar-benar sendirian. Kami mengawasi setiap langkahmu untuk memastikan kau layak."
+        },
+        {
+          "who": "sena",
+          "text": "Kalau semua perkara adalah ujian, maka korban-korban itu dipakai sebagai bahan pelajaran. Itu tidak bisa dibenarkan."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka rahasia ujian, minta maaf kepada korban, dan membangun kejaksaan yang tidak menjadikan orang sebagai bahan seleksi."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa yang kau lakukan ketika tahu bahwa seluruh hidupmu adalah ujian?",
+          "options": [
+            {
+              "label": "Buka rahasia ujian dan publikasikan struktur Kolegium.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a47_c8_audit",
+                "s8_a47_c8_deal",
+                "s8_a47_c8_force"
+              ],
+              "outcome": "Struktur rahasia ujian terbuka. Publik melihat siapa yang memilih para pemimpin, tetapi martabat korban dan reformasi kejaksaan mulai membakar arsip. ",
+              "why": "Membuka seleksi kekuasaan adalah cara pertama untuk menghentikannya menjadi takdir."
+            },
+            {
+              "label": "Negosiasikan pengakuan rahasia ujian dengan jaminan reformasi.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a47_c8_audit",
+                "s8_a47_c8_deal",
+                "s8_a47_c8_force"
+              ],
+              "outcome": "Pengakuan diterima. rahasia ujian membuka kursi seleksi, tetapi menuntut nama-nama lama tetap dilindungi.",
+              "why": "Reformasi yang memberi kekebalan kepada perancangnya hanya mengganti nama rezim."
+            },
+            {
+              "label": "Tolak ujian dan bongkar rahasia ujian dari dalam.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a47_c8_audit",
+                "s8_a47_c8_deal",
+                "s8_a47_c8_force"
+              ],
+              "outcome": "Ujian ditolak. rahasia ujian kehilangan calon, tetapi martabat korban dan reformasi kejaksaan memakai penolakan itu untuk membuktikan bahwa protagonis tidak stabil.",
+              "why": "Menolak takdir tidak cukup; kau harus membangun institusi yang tidak butuh calon istimewa."
+            }
+          ]
+        }
+      ],
+      "next": null
+    },
+    {
+      "id": 5056,
+      "act": 48,
+      "title": "Dua Konstitusi",
+      "place": "Mahkamah Konstitusi",
+      "time": "Hari 1228",
+      "bg": "office",
+      "echelon": "Jaksa Agung · Penjaga Pemilu",
+      "focus": "Dua Konstitusi: dua konstitusi",
+      "caseNote": "Perkara Dua Konstitusi membuka dua konstitusi dan mempertaruhkan bentuk negara.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Dua konstitusi diajukan ke mahkamah: konstitusi republik dan konstitusi tandingan Kolegium."
+        },
+        {
+          "who": "arsip",
+          "text": "Konstitusi tandingan adalah dokumen sejarah. Tidak perlu diuji karena tidak pernah berlaku."
+        },
+        {
+          "who": "sena",
+          "text": "Dokumen itu dipakai untuk mengangkat pejabat, mengesahkan dekrit, dan membentuk legiun. Itu bukan sejarah; itu hukum yang hidup."
+        },
+        {
+          "who": "you",
+          "text": "Kita minta mahkamah menguji keduanya, dan kita minta seluruh proses disiarkan agar rakyat tahu apa yang dipertaruhkan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Konstitusi mana yang harus kau bela ketika keduanya mengaku sah?",
+          "options": [
+            {
+              "label": "Uji dua konstitusi di mahkamah konstitusi dan buka semua bukti.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a48_c1_audit",
+                "s8_a48_c1_deal",
+                "s8_a48_c1_force"
+              ],
+              "outcome": "Mahkamah menerima uji dua konstitusi. Dua pasal dibatalkan, tetapi bentuk negara menolak putusan dan membentuk pemerintahan tandingan.",
+              "why": "Ketika dua konstitusi mengaku sah, satu-satunya jalan adalah pengadilan yang bisa diuji publik.",
+              "next": 5057
+            },
+            {
+              "label": "Negosiasikan kabinet transisi dengan dua konstitusi.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a48_c1_audit",
+                "s8_a48_c1_deal",
+                "s8_a48_c1_force"
+              ],
+              "outcome": "Kabinet transisi terbentuk. dua konstitusi menyerahkan sebagian kementerian, tetapi mempertahankan kontrol atas keamanan dan anggaran.",
+              "why": "Pembagian kekuasaan yang tidak mengubah sumber dana hanya menunda konflik.",
+              "next": 5057
+            },
+            {
+              "label": "Bekukan dua konstitusi dan ambil alih lembaga negara.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a48_c1_audit",
+                "s8_a48_c1_deal",
+                "s8_a48_c1_force"
+              ],
+              "outcome": "Lembaga diambil alih. dua konstitusi melemah, tetapi bentuk negara menyebutnya kudeta konstitusional.",
+              "why": "Menyelamatkan konstitusi dengan melanggar konstitusi adalah kemenangan yang menciptakan preseden buruk.",
+              "next": 5057
+            }
+          ]
+        }
+      ],
+      "next": 5057
+    },
+    {
+      "id": 5057,
+      "act": 48,
+      "title": "Kabinet Kembar",
+      "place": "Istana Kembar",
+      "time": "Hari 1232",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penjaga Pemilu",
+      "focus": "Kabinet Kembar: kabinet kembar",
+      "caseNote": "Perkara Kabinet Kembar membuka kabinet kembar dan mempertaruhkan pelayanan publik dan demokrasi.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Dua kabinet mengklaim sah. Satu menguasai kementerian, satu menguasai keamanan dan anggaran."
+        },
+        {
+          "who": "menteri_nol",
+          "text": "Kami tidak membentuk kabinet tandingan. Kami hanya melanjutkan pemerintahan yang sah."
+        },
+        {
+          "who": "amara",
+          "text": "Dua kabinet membayar pegawai yang sama. Negara punya dua perintah dan satu pajak."
+        },
+        {
+          "who": "you",
+          "text": "Kita minta parlemen memilih satu kabinet yang sah, dan kita minta pengadilan menetapkan status pejabat yang tidak dipilih."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Konstitusi mana yang harus kau bela ketika keduanya mengaku sah?",
+          "options": [
+            {
+              "label": "Uji kabinet kembar di mahkamah konstitusi dan buka semua bukti.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a48_c2_audit",
+                "s8_a48_c2_deal",
+                "s8_a48_c2_force"
+              ],
+              "outcome": "Mahkamah menerima uji kabinet kembar. Dua pasal dibatalkan, tetapi pelayanan publik dan demokrasi menolak putusan dan membentuk pemerintahan tandingan.",
+              "why": "Ketika dua konstitusi mengaku sah, satu-satunya jalan adalah pengadilan yang bisa diuji publik.",
+              "next": 5058
+            },
+            {
+              "label": "Negosiasikan kabinet transisi dengan kabinet kembar.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a48_c2_audit",
+                "s8_a48_c2_deal",
+                "s8_a48_c2_force"
+              ],
+              "outcome": "Kabinet transisi terbentuk. kabinet kembar menyerahkan sebagian kementerian, tetapi mempertahankan kontrol atas keamanan dan anggaran.",
+              "why": "Pembagian kekuasaan yang tidak mengubah sumber dana hanya menunda konflik.",
+              "next": 5058
+            },
+            {
+              "label": "Bekukan kabinet kembar dan ambil alih lembaga negara.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a48_c2_audit",
+                "s8_a48_c2_deal",
+                "s8_a48_c2_force"
+              ],
+              "outcome": "Lembaga diambil alih. kabinet kembar melemah, tetapi pelayanan publik dan demokrasi menyebutnya kudeta konstitusional.",
+              "why": "Menyelamatkan konstitusi dengan melanggar konstitusi adalah kemenangan yang menciptakan preseden buruk.",
+              "next": 5058
+            }
+          ]
+        }
+      ],
+      "next": 5058
+    },
+    {
+      "id": 5058,
+      "act": 48,
+      "title": "Panglima Terbelah",
+      "place": "Markas Besar",
+      "time": "Hari 1236",
+      "bg": "court",
+      "echelon": "Jaksa Agung · Penjaga Pemilu",
+      "focus": "Panglima Terbelah: panglima terbelah",
+      "caseNote": "Perkara Panglima Terbelah membuka panglima terbelah dan mempertaruhkan keamanan nasional.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Panglima membelah militer menjadi dua komando yang setia kepada dua konstitusi."
+        },
+        {
+          "who": "legiun",
+          "text": "Saya setia pada negara, bukan pada dokumen yang ditulis oleh orang yang kalah."
+        },
+        {
+          "who": "raka",
+          "text": "Sebagian perwira menerima perintah dari legiun, bukan dari panglima. Ini bukan perpecahan politik; ini perpecahan komando."
+        },
+        {
+          "who": "you",
+          "text": "Kita minta panglima menegaskan rantai komando, dan kita minta perwira yang menerima perintah ganda melaporkannya secara tertulis."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Konstitusi mana yang harus kau bela ketika keduanya mengaku sah?",
+          "options": [
+            {
+              "label": "Uji panglima terbelah di mahkamah konstitusi dan buka semua bukti.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a48_c3_audit",
+                "s8_a48_c3_deal",
+                "s8_a48_c3_force"
+              ],
+              "outcome": "Mahkamah menerima uji panglima terbelah. Dua pasal dibatalkan, tetapi keamanan nasional menolak putusan dan membentuk pemerintahan tandingan.",
+              "why": "Ketika dua konstitusi mengaku sah, satu-satunya jalan adalah pengadilan yang bisa diuji publik.",
+              "next": 5059
+            },
+            {
+              "label": "Negosiasikan kabinet transisi dengan panglima terbelah.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a48_c3_audit",
+                "s8_a48_c3_deal",
+                "s8_a48_c3_force"
+              ],
+              "outcome": "Kabinet transisi terbentuk. panglima terbelah menyerahkan sebagian kementerian, tetapi mempertahankan kontrol atas keamanan dan anggaran.",
+              "why": "Pembagian kekuasaan yang tidak mengubah sumber dana hanya menunda konflik.",
+              "next": 5059
+            },
+            {
+              "label": "Bekukan panglima terbelah dan ambil alih lembaga negara.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a48_c3_audit",
+                "s8_a48_c3_deal",
+                "s8_a48_c3_force"
+              ],
+              "outcome": "Lembaga diambil alih. panglima terbelah melemah, tetapi keamanan nasional menyebutnya kudeta konstitusional.",
+              "why": "Menyelamatkan konstitusi dengan melanggar konstitusi adalah kemenangan yang menciptakan preseden buruk.",
+              "next": 5059
+            }
+          ]
+        }
+      ],
+      "next": 5059
+    },
+    {
+      "id": 5059,
+      "act": 48,
+      "title": "Pasal Mahkota",
+      "place": "Arsip Konstitusi",
+      "time": "Hari 1240",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Pemilu",
+      "focus": "Pasal Mahkota: pasal mahkota",
+      "caseNote": "Perkara Pasal Mahkota membuka pasal mahkota dan mempertaruhkan hak politik rakyat.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Konstitusi tandingan memuat Pasal Mahkota yang memberi Kolegium hak membatalkan pemilu dan mengangkat wali."
+        },
+        {
+          "who": "arsip",
+          "text": "Pasal itu diperlukan untuk keadaan luar biasa. Tanpa pasal itu, negara bisa jatuh ke tangan orang yang tidak siap."
+        },
+        {
+          "who": "sena",
+          "text": "Pasal yang memberi satu badan hak membatalkan pemilu adalah pasal yang menghapus demokrasi. Tidak ada keadaan luar biasa yang membenarkannya."
+        },
+        {
+          "who": "you",
+          "text": "Kita minta pasal itu dibuka, diuji, dan dihapus melalui prosedur konstitusional yang terbuka."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Konstitusi mana yang harus kau bela ketika keduanya mengaku sah?",
+          "options": [
+            {
+              "label": "Uji pasal mahkota di mahkamah konstitusi dan buka semua bukti.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a48_c4_audit",
+                "s8_a48_c4_deal",
+                "s8_a48_c4_force"
+              ],
+              "outcome": "Mahkamah menerima uji pasal mahkota. Dua pasal dibatalkan, tetapi hak politik rakyat menolak putusan dan membentuk pemerintahan tandingan.",
+              "why": "Ketika dua konstitusi mengaku sah, satu-satunya jalan adalah pengadilan yang bisa diuji publik.",
+              "next": 5060
+            },
+            {
+              "label": "Negosiasikan kabinet transisi dengan pasal mahkota.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a48_c4_audit",
+                "s8_a48_c4_deal",
+                "s8_a48_c4_force"
+              ],
+              "outcome": "Kabinet transisi terbentuk. pasal mahkota menyerahkan sebagian kementerian, tetapi mempertahankan kontrol atas keamanan dan anggaran.",
+              "why": "Pembagian kekuasaan yang tidak mengubah sumber dana hanya menunda konflik.",
+              "next": 5060
+            },
+            {
+              "label": "Bekukan pasal mahkota dan ambil alih lembaga negara.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a48_c4_audit",
+                "s8_a48_c4_deal",
+                "s8_a48_c4_force"
+              ],
+              "outcome": "Lembaga diambil alih. pasal mahkota melemah, tetapi hak politik rakyat menyebutnya kudeta konstitusional.",
+              "why": "Menyelamatkan konstitusi dengan melanggar konstitusi adalah kemenangan yang menciptakan preseden buruk.",
+              "next": 5060
+            }
+          ]
+        }
+      ],
+      "next": 5060
+    },
+    {
+      "id": 5060,
+      "act": 48,
+      "title": "Referendum Darurat",
+      "place": "Kantor Referendum",
+      "time": "Hari 1244",
+      "bg": "hq",
+      "echelon": "Jaksa Agung · Penjaga Pemilu",
+      "focus": "Referendum Darurat: referendum darurat",
+      "caseNote": "Perkara Referendum Darurat membuka referendum darurat dan mempertaruhkan legitimasi konstitusi.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Kolegium mengusulkan referendum untuk mengesahkan konstitusi tandingan dalam tujuh hari."
+        },
+        {
+          "who": "penyelenggara",
+          "text": "Referendum adalah cara paling demokratis. Rakyat akan memutuskan sendiri."
+        },
+        {
+          "who": "amara",
+          "text": "Referendum tujuh hari tanpa daftar pemilih yang bersih bukan demokrasi. Itu pengesahan tergesa-gesa."
+        },
+        {
+          "who": "you",
+          "text": "Kita minta perpanjangan waktu, daftar pemilih terbuka, dan pengawasan internasional untuk setiap kotak suara."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Konstitusi mana yang harus kau bela ketika keduanya mengaku sah?",
+          "options": [
+            {
+              "label": "Uji referendum darurat di mahkamah konstitusi dan buka semua bukti.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a48_c5_audit",
+                "s8_a48_c5_deal",
+                "s8_a48_c5_force"
+              ],
+              "outcome": "Mahkamah menerima uji referendum darurat. Dua pasal dibatalkan, tetapi legitimasi konstitusi menolak putusan dan membentuk pemerintahan tandingan.",
+              "why": "Ketika dua konstitusi mengaku sah, satu-satunya jalan adalah pengadilan yang bisa diuji publik.",
+              "next": 5061
+            },
+            {
+              "label": "Negosiasikan kabinet transisi dengan referendum darurat.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a48_c5_audit",
+                "s8_a48_c5_deal",
+                "s8_a48_c5_force"
+              ],
+              "outcome": "Kabinet transisi terbentuk. referendum darurat menyerahkan sebagian kementerian, tetapi mempertahankan kontrol atas keamanan dan anggaran.",
+              "why": "Pembagian kekuasaan yang tidak mengubah sumber dana hanya menunda konflik.",
+              "next": 5061
+            },
+            {
+              "label": "Bekukan referendum darurat dan ambil alih lembaga negara.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a48_c5_audit",
+                "s8_a48_c5_deal",
+                "s8_a48_c5_force"
+              ],
+              "outcome": "Lembaga diambil alih. referendum darurat melemah, tetapi legitimasi konstitusi menyebutnya kudeta konstitusional.",
+              "why": "Menyelamatkan konstitusi dengan melanggar konstitusi adalah kemenangan yang menciptakan preseden buruk.",
+              "next": 5061
+            }
+          ]
+        }
+      ],
+      "next": 5061
+    },
+    {
+      "id": 5061,
+      "act": 48,
+      "title": "Mahkamah Konstitusi",
+      "place": "Ruang Sidang MK",
+      "time": "Hari 1248",
+      "bg": "agung",
+      "echelon": "Jaksa Agung · Penjaga Pemilu",
+      "focus": "Mahkamah Konstitusi: putusan konstitusi",
+      "caseNote": "Perkara Mahkamah Konstitusi membuka putusan konstitusi dan mempertaruhkan independensi hakim.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Mahkamah Konstitusi mendengar perkara dua konstitusi dengan pengamanan militer di luar gedung."
+        },
+        {
+          "who": "mahkamah",
+          "text": "Mahkamah tidak berwenang mengadili konstitusi yang tidak pernah berlaku."
+        },
+        {
+          "who": "sena",
+          "text": "Mahkamah justru berwenang menentukan apakah suatu dokumen pernah berlaku. Itu inti dari pengujian konstitusional."
+        },
+        {
+          "who": "you",
+          "text": "Kita minta hakim memutus berdasarkan bukti, bukan tekanan, dan kita minta putusan dibacakan di depan publik."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Konstitusi mana yang harus kau bela ketika keduanya mengaku sah?",
+          "options": [
+            {
+              "label": "Uji putusan konstitusi di mahkamah konstitusi dan buka semua bukti.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a48_c6_audit",
+                "s8_a48_c6_deal",
+                "s8_a48_c6_force"
+              ],
+              "outcome": "Mahkamah menerima uji putusan konstitusi. Dua pasal dibatalkan, tetapi independensi hakim menolak putusan dan membentuk pemerintahan tandingan.",
+              "why": "Ketika dua konstitusi mengaku sah, satu-satunya jalan adalah pengadilan yang bisa diuji publik.",
+              "next": 5062
+            },
+            {
+              "label": "Negosiasikan kabinet transisi dengan putusan konstitusi.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a48_c6_audit",
+                "s8_a48_c6_deal",
+                "s8_a48_c6_force"
+              ],
+              "outcome": "Kabinet transisi terbentuk. putusan konstitusi menyerahkan sebagian kementerian, tetapi mempertahankan kontrol atas keamanan dan anggaran.",
+              "why": "Pembagian kekuasaan yang tidak mengubah sumber dana hanya menunda konflik.",
+              "next": 5062
+            },
+            {
+              "label": "Bekukan putusan konstitusi dan ambil alih lembaga negara.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a48_c6_audit",
+                "s8_a48_c6_deal",
+                "s8_a48_c6_force"
+              ],
+              "outcome": "Lembaga diambil alih. putusan konstitusi melemah, tetapi independensi hakim menyebutnya kudeta konstitusional.",
+              "why": "Menyelamatkan konstitusi dengan melanggar konstitusi adalah kemenangan yang menciptakan preseden buruk.",
+              "next": 5062
+            }
+          ]
+        }
+      ],
+      "next": 5062
+    },
+    {
+      "id": 5062,
+      "act": 48,
+      "title": "Malam Putusan",
+      "place": "Teras MK",
+      "time": "Hari 1252",
+      "bg": "audit",
+      "echelon": "Jaksa Agung · Penjaga Pemilu",
+      "focus": "Malam Putusan: malam putusan",
+      "caseNote": "Perkara Malam Putusan membuka malam putusan dan mempertaruhkan demokrasi dan keselamatan hakim.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Putusan akan dibacakan malam ini. Pendukung dua kubu memenuhi jalan."
+        },
+        {
+          "who": "wali_mahkota",
+          "text": "Apa pun putusannya, stabilitas harus dijaga. Kalau perlu, pemilu ditunda sampai situasi tenang."
+        },
+        {
+          "who": "nara",
+          "text": "Ada perintah untuk mematikan siaran langsung jika putusan tidak sesuai. Kita harus mengamankan jalur siaran."
+        },
+        {
+          "who": "you",
+          "text": "Kita amankan siaran, lindungi hakim, dan minta putusan dibacakan sesuai jadwal tanpa penundaan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Konstitusi mana yang harus kau bela ketika keduanya mengaku sah?",
+          "options": [
+            {
+              "label": "Uji malam putusan di mahkamah konstitusi dan buka semua bukti.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a48_c7_audit",
+                "s8_a48_c7_deal",
+                "s8_a48_c7_force"
+              ],
+              "outcome": "Mahkamah menerima uji malam putusan. Dua pasal dibatalkan, tetapi demokrasi dan keselamatan hakim menolak putusan dan membentuk pemerintahan tandingan.",
+              "why": "Ketika dua konstitusi mengaku sah, satu-satunya jalan adalah pengadilan yang bisa diuji publik.",
+              "next": 5063
+            },
+            {
+              "label": "Negosiasikan kabinet transisi dengan malam putusan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a48_c7_audit",
+                "s8_a48_c7_deal",
+                "s8_a48_c7_force"
+              ],
+              "outcome": "Kabinet transisi terbentuk. malam putusan menyerahkan sebagian kementerian, tetapi mempertahankan kontrol atas keamanan dan anggaran.",
+              "why": "Pembagian kekuasaan yang tidak mengubah sumber dana hanya menunda konflik.",
+              "next": 5063
+            },
+            {
+              "label": "Bekukan malam putusan dan ambil alih lembaga negara.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a48_c7_audit",
+                "s8_a48_c7_deal",
+                "s8_a48_c7_force"
+              ],
+              "outcome": "Lembaga diambil alih. malam putusan melemah, tetapi demokrasi dan keselamatan hakim menyebutnya kudeta konstitusional.",
+              "why": "Menyelamatkan konstitusi dengan melanggar konstitusi adalah kemenangan yang menciptakan preseden buruk.",
+              "next": 5063
+            }
+          ]
+        }
+      ],
+      "next": 5063
+    },
+    {
+      "id": 5063,
+      "act": 48,
+      "title": "Perang Tanpa Tembakan",
+      "place": "Kota Kembar",
+      "time": "Hari 1256",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penjaga Pemilu",
+      "focus": "Perang Tanpa Tembakan: perang tanpa tembakan",
+      "caseNote": "Perkara Perang Tanpa Tembakan membuka perang tanpa tembakan dan mempertaruhkan kedaulatan negara.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Dua pemerintah mengerahkan pendukung, memblokir jalan, dan mengambil alih kantor tanpa menembakkan peluru."
+        },
+        {
+          "who": "legiun",
+          "text": "Ini bukan perang. Ini aksi massa yang perlu dijaga."
+        },
+        {
+          "who": "raka",
+          "text": "Legiun mengendalikan jalan dan gedung, bukan polisi. Mereka sedang melakukan kudeta tanpa tembakan."
+        },
+        {
+          "who": "you",
+          "text": "Kita minta aparat negara mengambil alih pengamanan, dan kita bawa setiap pendudukan gedung ke pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Konstitusi mana yang harus kau bela ketika keduanya mengaku sah?",
+          "options": [
+            {
+              "label": "Uji perang tanpa tembakan di mahkamah konstitusi dan buka semua bukti.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a48_c8_audit",
+                "s8_a48_c8_deal",
+                "s8_a48_c8_force"
+              ],
+              "outcome": "Mahkamah menerima uji perang tanpa tembakan. Dua pasal dibatalkan, tetapi kedaulatan negara menolak putusan dan membentuk pemerintahan tandingan.",
+              "why": "Ketika dua konstitusi mengaku sah, satu-satunya jalan adalah pengadilan yang bisa diuji publik."
+            },
+            {
+              "label": "Negosiasikan kabinet transisi dengan perang tanpa tembakan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a48_c8_audit",
+                "s8_a48_c8_deal",
+                "s8_a48_c8_force"
+              ],
+              "outcome": "Kabinet transisi terbentuk. perang tanpa tembakan menyerahkan sebagian kementerian, tetapi mempertahankan kontrol atas keamanan dan anggaran.",
+              "why": "Pembagian kekuasaan yang tidak mengubah sumber dana hanya menunda konflik."
+            },
+            {
+              "label": "Bekukan perang tanpa tembakan dan ambil alih lembaga negara.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a48_c8_audit",
+                "s8_a48_c8_deal",
+                "s8_a48_c8_force"
+              ],
+              "outcome": "Lembaga diambil alih. perang tanpa tembakan melemah, tetapi kedaulatan negara menyebutnya kudeta konstitusional.",
+              "why": "Menyelamatkan konstitusi dengan melanggar konstitusi adalah kemenangan yang menciptakan preseden buruk."
+            }
+          ]
+        }
+      ],
+      "next": null
+    },
+    {
+      "id": 5064,
+      "act": 49,
+      "title": "Undangan Dunia",
+      "place": "Aula PBB",
+      "time": "Hari 1260",
+      "bg": "office",
+      "echelon": "Jaksa Agung · Penuntut Pendiri Kedua",
+      "focus": "Undangan Dunia: undangan dunia",
+      "caseNote": "Perkara Undangan Dunia membuka undangan dunia dan mempertaruhkan perdamaian global.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Dunia mengundang protagonis ke meja bulat untuk membahas mahkota dan perdamaian global."
+        },
+        {
+          "who": "sekjen",
+          "text": "Dunia butuh kepastian. Kalau mahkota dibongkar tanpa pengganti, kekosongan akan diisi kekuatan yang lebih buruk."
+        },
+        {
+          "who": "amara",
+          "text": "Kepastian yang dibangun di atas kekebalan bukan perdamaian. Itu jeda sebelum konflik berikutnya."
+        },
+        {
+          "who": "you",
+          "text": "Kita masuk ke meja dengan tiga syarat: korban punya kursi, bukti terbuka, dan tidak ada kekebalan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apakah perdamaian dunia layak dibeli dengan kekebalan pelaku?",
+          "options": [
+            {
+              "label": "Buka undangan dunia dan serahkan bukti kepada tribunal internasional.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a49_c1_audit",
+                "s8_a49_c1_deal",
+                "s8_a49_c1_force"
+              ],
+              "outcome": "Bukti undangan dunia diterima tribunal. Tiga negara menolak yurisdiksi, tetapi perdamaian global mulai diadili.",
+              "why": "Tanpa kerja sama negara, tribunal hanya bisa menghukum yang lemah.",
+              "next": 5065
+            },
+            {
+              "label": "Negosiasikan perdamaian dengan undangan dunia tanpa kekebalan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a49_c1_audit",
+                "s8_a49_c1_deal",
+                "s8_a49_c1_force"
+              ],
+              "outcome": "Perdamaian diterima tanpa kekebalan. undangan dunia menandatangani, tetapi perdamaian global tetap beroperasi melalui perusahaan baru.",
+              "why": "Perdamaian tanpa pengawasan hanya memberi waktu kepada jaringan untuk berganti nama.",
+              "next": 5065
+            },
+            {
+              "label": "Tolak undangan dunia dan bangun koalisi korban.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a49_c1_audit",
+                "s8_a49_c1_deal",
+                "s8_a49_c1_force"
+              ],
+              "outcome": "Koalisi korban terbentuk. undangan dunia kehilangan legitimasi, tetapi perdamaian global tetap menguasai pasar dan senjata.",
+              "why": "Koalisi moral bisa kuat, tetapi tidak selalu mampu menegakkan putusan.",
+              "next": 5065
+            }
+          ]
+        }
+      ],
+      "next": 5065
+    },
+    {
+      "id": 5065,
+      "act": 49,
+      "title": "Duta Korban",
+      "place": "Kantor Duta",
+      "time": "Hari 1264",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penuntut Pendiri Kedua",
+      "focus": "Duta Korban: duta korban",
+      "caseNote": "Perkara Duta Korban membuka duta korban dan mempertaruhkan suara korban.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Perwakilan korban dari berbagai negara datang, tetapi tidak diberi kursi di meja utama."
+        },
+        {
+          "who": "sekjen",
+          "text": "Mereka bisa berbicara di panel samping. Keputusan tetap diambil oleh negara dan organisasi."
+        },
+        {
+          "who": "saksi",
+          "text": "Kami kehilangan keluarga, tanah, dan pekerjaan. Kami bukan panel samping. Kami adalah alasan meja ini ada."
+        },
+        {
+          "who": "you",
+          "text": "Kita minta korban punya kursi dan hak bicara di setiap sesi, bukan hanya di panel samping."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apakah perdamaian dunia layak dibeli dengan kekebalan pelaku?",
+          "options": [
+            {
+              "label": "Buka duta korban dan serahkan bukti kepada tribunal internasional.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a49_c2_audit",
+                "s8_a49_c2_deal",
+                "s8_a49_c2_force"
+              ],
+              "outcome": "Bukti duta korban diterima tribunal. Tiga negara menolak yurisdiksi, tetapi suara korban mulai diadili.",
+              "why": "Tanpa kerja sama negara, tribunal hanya bisa menghukum yang lemah.",
+              "next": 5066
+            },
+            {
+              "label": "Negosiasikan perdamaian dengan duta korban tanpa kekebalan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a49_c2_audit",
+                "s8_a49_c2_deal",
+                "s8_a49_c2_force"
+              ],
+              "outcome": "Perdamaian diterima tanpa kekebalan. duta korban menandatangani, tetapi suara korban tetap beroperasi melalui perusahaan baru.",
+              "why": "Perdamaian tanpa pengawasan hanya memberi waktu kepada jaringan untuk berganti nama.",
+              "next": 5066
+            },
+            {
+              "label": "Tolak duta korban dan bangun koalisi korban.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a49_c2_audit",
+                "s8_a49_c2_deal",
+                "s8_a49_c2_force"
+              ],
+              "outcome": "Koalisi korban terbentuk. duta korban kehilangan legitimasi, tetapi suara korban tetap menguasai pasar dan senjata.",
+              "why": "Koalisi moral bisa kuat, tetapi tidak selalu mampu menegakkan putusan.",
+              "next": 5066
+            }
+          ]
+        }
+      ],
+      "next": 5066
+    },
+    {
+      "id": 5066,
+      "act": 49,
+      "title": "Perusahaan Tanpa Negara",
+      "place": "Markas Korporasi",
+      "time": "Hari 1268",
+      "bg": "court",
+      "echelon": "Jaksa Agung · Penuntut Pendiri Kedua",
+      "focus": "Perusahaan Tanpa Negara: korporasi tanpa negara",
+      "caseNote": "Perkara Perusahaan Tanpa Negara membuka korporasi tanpa negara dan mempertaruhkan kedaulatan hukum.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Korporasi lintas negara meminta status pengamat penuh dan kekebalan dari hukum nasional."
+        },
+        {
+          "who": "bank",
+          "text": "Kami menciptakan lapangan kerja dan teknologi. Kalau kami diadili di setiap negara, tidak ada yang mau berinvestasi."
+        },
+        {
+          "who": "sena",
+          "text": "Korporasi yang tidak punya negara tidak boleh memilih hukum yang paling menguntungkan. Itu bukan investasi; itu kekuasaan tanpa kewajiban."
+        },
+        {
+          "who": "you",
+          "text": "Kita minta perjanjian investasi memuat kewajiban hak asasi, pajak, dan yurisdiksi pidana yang jelas."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apakah perdamaian dunia layak dibeli dengan kekebalan pelaku?",
+          "options": [
+            {
+              "label": "Buka korporasi tanpa negara dan serahkan bukti kepada tribunal internasional.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a49_c3_audit",
+                "s8_a49_c3_deal",
+                "s8_a49_c3_force"
+              ],
+              "outcome": "Bukti korporasi tanpa negara diterima tribunal. Tiga negara menolak yurisdiksi, tetapi kedaulatan hukum mulai diadili.",
+              "why": "Tanpa kerja sama negara, tribunal hanya bisa menghukum yang lemah.",
+              "next": 5067
+            },
+            {
+              "label": "Negosiasikan perdamaian dengan korporasi tanpa negara tanpa kekebalan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a49_c3_audit",
+                "s8_a49_c3_deal",
+                "s8_a49_c3_force"
+              ],
+              "outcome": "Perdamaian diterima tanpa kekebalan. korporasi tanpa negara menandatangani, tetapi kedaulatan hukum tetap beroperasi melalui perusahaan baru.",
+              "why": "Perdamaian tanpa pengawasan hanya memberi waktu kepada jaringan untuk berganti nama.",
+              "next": 5067
+            },
+            {
+              "label": "Tolak korporasi tanpa negara dan bangun koalisi korban.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a49_c3_audit",
+                "s8_a49_c3_deal",
+                "s8_a49_c3_force"
+              ],
+              "outcome": "Koalisi korban terbentuk. korporasi tanpa negara kehilangan legitimasi, tetapi kedaulatan hukum tetap menguasai pasar dan senjata.",
+              "why": "Koalisi moral bisa kuat, tetapi tidak selalu mampu menegakkan putusan.",
+              "next": 5067
+            }
+          ]
+        }
+      ],
+      "next": 5067
+    },
+    {
+      "id": 5067,
+      "act": 49,
+      "title": "Veto",
+      "place": "Ruang Dewan",
+      "time": "Hari 1272",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Pendiri Kedua",
+      "focus": "Veto: hak veto",
+      "caseNote": "Perkara Veto membuka hak veto dan mempertaruhkan keadilan internasional.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Negara besar mengancam veto jika mahkota diadili oleh tribunal internasional."
+        },
+        {
+          "who": "sekjen",
+          "text": "Veto adalah bagian dari sistem. Tanpa veto, negara besar tidak akan bergabung."
+        },
+        {
+          "who": "amara",
+          "text": "Veto yang melindungi pelaku dari pengadilan bukan stabilitas. Itu kekebalan yang diberi nama prosedur."
+        },
+        {
+          "who": "you",
+          "text": "Kita minta veto tidak berlaku untuk kejahatan terhadap kemanusiaan, dan kita minta negara yang memveto menjelaskan alasannya di depan publik."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apakah perdamaian dunia layak dibeli dengan kekebalan pelaku?",
+          "options": [
+            {
+              "label": "Buka hak veto dan serahkan bukti kepada tribunal internasional.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a49_c4_audit",
+                "s8_a49_c4_deal",
+                "s8_a49_c4_force"
+              ],
+              "outcome": "Bukti hak veto diterima tribunal. Tiga negara menolak yurisdiksi, tetapi keadilan internasional mulai diadili.",
+              "why": "Tanpa kerja sama negara, tribunal hanya bisa menghukum yang lemah.",
+              "next": 5068
+            },
+            {
+              "label": "Negosiasikan perdamaian dengan hak veto tanpa kekebalan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a49_c4_audit",
+                "s8_a49_c4_deal",
+                "s8_a49_c4_force"
+              ],
+              "outcome": "Perdamaian diterima tanpa kekebalan. hak veto menandatangani, tetapi keadilan internasional tetap beroperasi melalui perusahaan baru.",
+              "why": "Perdamaian tanpa pengawasan hanya memberi waktu kepada jaringan untuk berganti nama.",
+              "next": 5068
+            },
+            {
+              "label": "Tolak hak veto dan bangun koalisi korban.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a49_c4_audit",
+                "s8_a49_c4_deal",
+                "s8_a49_c4_force"
+              ],
+              "outcome": "Koalisi korban terbentuk. hak veto kehilangan legitimasi, tetapi keadilan internasional tetap menguasai pasar dan senjata.",
+              "why": "Koalisi moral bisa kuat, tetapi tidak selalu mampu menegakkan putusan.",
+              "next": 5068
+            }
+          ]
+        }
+      ],
+      "next": 5068
+    },
+    {
+      "id": 5068,
+      "act": 49,
+      "title": "Bukti dari Luar",
+      "place": "Ruang Bukti",
+      "time": "Hari 1276",
+      "bg": "hq",
+      "echelon": "Jaksa Agung · Penuntut Pendiri Kedua",
+      "focus": "Bukti dari Luar: bukti luar",
+      "caseNote": "Perkara Bukti dari Luar membuka bukti luar dan mempertaruhkan kebenaran dan keamanan sumber.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Arsip dari negara lain menunjukkan mahkota telah campur tangan dalam pemilu, bank, dan militer puluhan negara."
+        },
+        {
+          "who": "wali_mahkota",
+          "text": "Arsip itu milik intelijen asing. Tidak bisa dipercaya tanpa verifikasi."
+        },
+        {
+          "who": "nara",
+          "text": "Arsip itu cocok dengan dokumen kita, transaksi bank, dan kesaksian pembelot. Ia bukan satu-satunya bukti, tetapi ia menghubungkan semuanya."
+        },
+        {
+          "who": "you",
+          "text": "Kita verifikasi silang, lindungi sumber, dan serahkan hasilnya ke tribunal serta publik."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apakah perdamaian dunia layak dibeli dengan kekebalan pelaku?",
+          "options": [
+            {
+              "label": "Buka bukti luar dan serahkan bukti kepada tribunal internasional.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a49_c5_audit",
+                "s8_a49_c5_deal",
+                "s8_a49_c5_force"
+              ],
+              "outcome": "Bukti bukti luar diterima tribunal. Tiga negara menolak yurisdiksi, tetapi kebenaran dan keamanan sumber mulai diadili.",
+              "why": "Tanpa kerja sama negara, tribunal hanya bisa menghukum yang lemah.",
+              "next": 5069
+            },
+            {
+              "label": "Negosiasikan perdamaian dengan bukti luar tanpa kekebalan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a49_c5_audit",
+                "s8_a49_c5_deal",
+                "s8_a49_c5_force"
+              ],
+              "outcome": "Perdamaian diterima tanpa kekebalan. bukti luar menandatangani, tetapi kebenaran dan keamanan sumber tetap beroperasi melalui perusahaan baru.",
+              "why": "Perdamaian tanpa pengawasan hanya memberi waktu kepada jaringan untuk berganti nama.",
+              "next": 5069
+            },
+            {
+              "label": "Tolak bukti luar dan bangun koalisi korban.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a49_c5_audit",
+                "s8_a49_c5_deal",
+                "s8_a49_c5_force"
+              ],
+              "outcome": "Koalisi korban terbentuk. bukti luar kehilangan legitimasi, tetapi kebenaran dan keamanan sumber tetap menguasai pasar dan senjata.",
+              "why": "Koalisi moral bisa kuat, tetapi tidak selalu mampu menegakkan putusan.",
+              "next": 5069
+            }
+          ]
+        }
+      ],
+      "next": 5069
+    },
+    {
+      "id": 5069,
+      "act": 49,
+      "title": "Negosiasi Terbuka",
+      "place": "Meja Bulat",
+      "time": "Hari 1280",
+      "bg": "agung",
+      "echelon": "Jaksa Agung · Penuntut Pendiri Kedua",
+      "focus": "Negosiasi Terbuka: negosiasi terbuka",
+      "caseNote": "Perkara Negosiasi Terbuka membuka negosiasi terbuka dan mempertaruhkan kepercayaan publik.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Negosiasi berjalan tertutup, sementara publik menunggu di luar."
+        },
+        {
+          "who": "sekjen",
+          "text": "Diplomasi membutuhkan ruang tertutup. Kalau semua dibuka, tidak ada kesepakatan."
+        },
+        {
+          "who": "saksi",
+          "text": "Kami tidak butuh mendengar setiap kalimat. Kami butuh tahu siapa yang menandatangani dan apa yang mereka janjikan."
+        },
+        {
+          "who": "you",
+          "text": "Kita minta ringkasan harian, daftar peserta, dan kewajiban publikasi dokumen akhir."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apakah perdamaian dunia layak dibeli dengan kekebalan pelaku?",
+          "options": [
+            {
+              "label": "Buka negosiasi terbuka dan serahkan bukti kepada tribunal internasional.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a49_c6_audit",
+                "s8_a49_c6_deal",
+                "s8_a49_c6_force"
+              ],
+              "outcome": "Bukti negosiasi terbuka diterima tribunal. Tiga negara menolak yurisdiksi, tetapi kepercayaan publik mulai diadili.",
+              "why": "Tanpa kerja sama negara, tribunal hanya bisa menghukum yang lemah.",
+              "next": 5070
+            },
+            {
+              "label": "Negosiasikan perdamaian dengan negosiasi terbuka tanpa kekebalan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a49_c6_audit",
+                "s8_a49_c6_deal",
+                "s8_a49_c6_force"
+              ],
+              "outcome": "Perdamaian diterima tanpa kekebalan. negosiasi terbuka menandatangani, tetapi kepercayaan publik tetap beroperasi melalui perusahaan baru.",
+              "why": "Perdamaian tanpa pengawasan hanya memberi waktu kepada jaringan untuk berganti nama.",
+              "next": 5070
+            },
+            {
+              "label": "Tolak negosiasi terbuka dan bangun koalisi korban.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a49_c6_audit",
+                "s8_a49_c6_deal",
+                "s8_a49_c6_force"
+              ],
+              "outcome": "Koalisi korban terbentuk. negosiasi terbuka kehilangan legitimasi, tetapi kepercayaan publik tetap menguasai pasar dan senjata.",
+              "why": "Koalisi moral bisa kuat, tetapi tidak selalu mampu menegakkan putusan.",
+              "next": 5070
+            }
+          ]
+        }
+      ],
+      "next": 5070
+    },
+    {
+      "id": 5070,
+      "act": 49,
+      "title": "Dunia Menunggu",
+      "place": "Kota Nol",
+      "time": "Hari 1284",
+      "bg": "audit",
+      "echelon": "Jaksa Agung · Penuntut Pendiri Kedua",
+      "focus": "Dunia Menunggu: dunia menunggu",
+      "caseNote": "Perkara Dunia Menunggu membuka dunia menunggu dan mempertaruhkan masa depan peradaban.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Dunia menunggu keputusan protagonis: mendukung tribunal, membela kedaulatan, atau mengambil alih mahkota."
+        },
+        {
+          "who": "wali_mahkota",
+          "text": "Kau bisa menjadi wali yang mengubah dunia, atau jaksa yang menghancurkannya karena terlalu takut pada kekuasaan."
+        },
+        {
+          "who": "amara",
+          "text": "Kekuasaan tidak hilang karena kita menolaknya. Ia hanya pindah ke orang yang lebih bersedia memakainya."
+        },
+        {
+          "who": "you",
+          "text": "Kita pilih jalan yang bisa dipertanggungjawabkan, bukan jalan yang paling cepat atau paling aman bagi kita."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apakah perdamaian dunia layak dibeli dengan kekebalan pelaku?",
+          "options": [
+            {
+              "label": "Buka dunia menunggu dan serahkan bukti kepada tribunal internasional.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a49_c7_audit",
+                "s8_a49_c7_deal",
+                "s8_a49_c7_force"
+              ],
+              "outcome": "Bukti dunia menunggu diterima tribunal. Tiga negara menolak yurisdiksi, tetapi masa depan peradaban mulai diadili.",
+              "why": "Tanpa kerja sama negara, tribunal hanya bisa menghukum yang lemah.",
+              "next": 5071
+            },
+            {
+              "label": "Negosiasikan perdamaian dengan dunia menunggu tanpa kekebalan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a49_c7_audit",
+                "s8_a49_c7_deal",
+                "s8_a49_c7_force"
+              ],
+              "outcome": "Perdamaian diterima tanpa kekebalan. dunia menunggu menandatangani, tetapi masa depan peradaban tetap beroperasi melalui perusahaan baru.",
+              "why": "Perdamaian tanpa pengawasan hanya memberi waktu kepada jaringan untuk berganti nama.",
+              "next": 5071
+            },
+            {
+              "label": "Tolak dunia menunggu dan bangun koalisi korban.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a49_c7_audit",
+                "s8_a49_c7_deal",
+                "s8_a49_c7_force"
+              ],
+              "outcome": "Koalisi korban terbentuk. dunia menunggu kehilangan legitimasi, tetapi masa depan peradaban tetap menguasai pasar dan senjata.",
+              "why": "Koalisi moral bisa kuat, tetapi tidak selalu mampu menegakkan putusan.",
+              "next": 5071
+            }
+          ]
+        }
+      ],
+      "next": 5071
+    },
+    {
+      "id": 5071,
+      "act": 49,
+      "title": "Meja Bulat",
+      "place": "Aula Dunia",
+      "time": "Hari 1288",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penuntut Pendiri Kedua",
+      "focus": "Meja Bulat: meja bulat",
+      "caseNote": "Perkara Meja Bulat membuka meja bulat dan mempertaruhkan tatanan dunia.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Meja bulat akhirnya terbentuk. Di atasnya ada konstitusi, bukti, dan sepuluh kursi yang belum ditempati."
+        },
+        {
+          "who": "wali_mahkota",
+          "text": "Sepuluh kursi ini adalah pilihan. Kau bisa mengisi semuanya, atau membiarkan orang lain memilih untukmu."
+        },
+        {
+          "who": "sena",
+          "text": "Meja bulat bukan akhir. Ia hanya ruang untuk memulai pertanggungjawaban yang lebih luas."
+        },
+        {
+          "who": "you",
+          "text": "Kita isi meja dengan korban, pengawas, dan negara kecil, lalu kita buka prosesnya kepada publik."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apakah perdamaian dunia layak dibeli dengan kekebalan pelaku?",
+          "options": [
+            {
+              "label": "Buka meja bulat dan serahkan bukti kepada tribunal internasional.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a49_c8_audit",
+                "s8_a49_c8_deal",
+                "s8_a49_c8_force"
+              ],
+              "outcome": "Bukti meja bulat diterima tribunal. Tiga negara menolak yurisdiksi, tetapi tatanan dunia mulai diadili.",
+              "why": "Tanpa kerja sama negara, tribunal hanya bisa menghukum yang lemah."
+            },
+            {
+              "label": "Negosiasikan perdamaian dengan meja bulat tanpa kekebalan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a49_c8_audit",
+                "s8_a49_c8_deal",
+                "s8_a49_c8_force"
+              ],
+              "outcome": "Perdamaian diterima tanpa kekebalan. meja bulat menandatangani, tetapi tatanan dunia tetap beroperasi melalui perusahaan baru.",
+              "why": "Perdamaian tanpa pengawasan hanya memberi waktu kepada jaringan untuk berganti nama."
+            },
+            {
+              "label": "Tolak meja bulat dan bangun koalisi korban.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a49_c8_audit",
+                "s8_a49_c8_deal",
+                "s8_a49_c8_force"
+              ],
+              "outcome": "Koalisi korban terbentuk. meja bulat kehilangan legitimasi, tetapi tatanan dunia tetap menguasai pasar dan senjata.",
+              "why": "Koalisi moral bisa kuat, tetapi tidak selalu mampu menegakkan putusan."
+            }
+          ]
+        }
+      ],
+      "next": null
+    },
+    {
+      "id": 5072,
+      "act": 50,
+      "title": "Kota yang Kosong",
+      "place": "Kota Tanpa Nama",
+      "time": "Hari 1292",
+      "bg": "office",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Tandingan",
+      "focus": "Kota yang Kosong: kota kosong",
+      "caseNote": "Perkara Kota yang Kosong membuka kota kosong dan mempertaruhkan ingatan dan masa depan warga.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Kota yang dulu menjadi markas mahkota kini kosong. Hanya layar yang masih menyala."
+        },
+        {
+          "who": "wali_mahkota",
+          "text": "Kota ini tidak kosong. Ia menunggu orang yang cukup berani untuk mengisinya."
+        },
+        {
+          "who": "jaring",
+          "text": "Saya pernah kehilangan pasar karena mesin. Sekarang saya melihat kota yang kehilangan warganya karena kekuasaan."
+        },
+        {
+          "who": "you",
+          "text": "Kita masuk tanpa senjata, catat setiap ruang, dan bawa warga kembali untuk memeriksa apa yang disembunyikan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa yang kau lakukan pada mahkota yang tidak punya negara?",
+          "options": [
+            {
+              "label": "Buka kota kosong dan serahkan kepada konstituante rakyat.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a50_c1_audit",
+                "s8_a50_c1_deal",
+                "s8_a50_c1_force"
+              ],
+              "outcome": "Konstituante rakyat dibentuk. kota kosong dibuka, tetapi ingatan dan masa depan warga menolak melepaskan hak veto.",
+              "why": "Peradaban hukum hanya bisa berdiri jika kekuasaan tertinggi bisa dibubarkan oleh rakyat.",
+              "next": 5073
+            },
+            {
+              "label": "Negosiasikan pembubaran kota kosong secara bertahap.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a50_c1_audit",
+                "s8_a50_c1_deal",
+                "s8_a50_c1_force"
+              ],
+              "outcome": "Pembubaran bertahap disepakati. kota kosong kehilangan sebagian kursi, tetapi ingatan dan masa depan warga tetap menguasai jalur darurat.",
+              "why": "Transisi yang terlalu lambat memberi mahkota waktu untuk mengganti nama dan pengawas.",
+              "next": 5073
+            },
+            {
+              "label": "Hancurkan kota kosong dan bangun tatanan baru dari nol.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a50_c1_audit",
+                "s8_a50_c1_deal",
+                "s8_a50_c1_force"
+              ],
+              "outcome": "Mahkota dihancurkan. ingatan dan masa depan warga runtuh, dan dunia memasuki masa tanpa aturan yang jelas.",
+              "why": "Menghancurkan kekuasaan tanpa institusi pengganti hanya menciptakan kekosongan yang diisi kekuasaan lain.",
+              "next": 5073
+            }
+          ]
+        }
+      ],
+      "next": 5073
+    },
+    {
+      "id": 5073,
+      "act": 50,
+      "title": "Ruang Tanpa Nama",
+      "place": "Ruang Mahkota",
+      "time": "Hari 1296",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Tandingan",
+      "focus": "Ruang Tanpa Nama: ruang tanpa nama",
+      "caseNote": "Perkara Ruang Tanpa Nama membuka ruang tanpa nama dan mempertaruhkan bentuk kekuasaan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Ruang terakhir tidak punya nama, nomor, atau pintu belakang. Di tengahnya ada meja dengan sepuluh tombol."
+        },
+        {
+          "who": "wali_mahkota",
+          "text": "Setiap tombol mengubah satu bagian dunia. Kau hanya perlu memilih satu, dan mahkota akan mengikutinya."
+        },
+        {
+          "who": "nara",
+          "text": "Tombol-tombol itu terhubung ke bank, militer, pemilu, dan pengadilan. Tidak ada tombol untuk membubarkan mahkota."
+        },
+        {
+          "who": "you",
+          "text": "Kalau tidak ada tombol untuk membubarkan mahkota, kita bongkar mejanya dan membangun mekanisme yang bisa dibubarkan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa yang kau lakukan pada mahkota yang tidak punya negara?",
+          "options": [
+            {
+              "label": "Buka ruang tanpa nama dan serahkan kepada konstituante rakyat.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a50_c2_audit",
+                "s8_a50_c2_deal",
+                "s8_a50_c2_force"
+              ],
+              "outcome": "Konstituante rakyat dibentuk. ruang tanpa nama dibuka, tetapi bentuk kekuasaan menolak melepaskan hak veto.",
+              "why": "Peradaban hukum hanya bisa berdiri jika kekuasaan tertinggi bisa dibubarkan oleh rakyat.",
+              "next": 5074
+            },
+            {
+              "label": "Negosiasikan pembubaran ruang tanpa nama secara bertahap.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a50_c2_audit",
+                "s8_a50_c2_deal",
+                "s8_a50_c2_force"
+              ],
+              "outcome": "Pembubaran bertahap disepakati. ruang tanpa nama kehilangan sebagian kursi, tetapi bentuk kekuasaan tetap menguasai jalur darurat.",
+              "why": "Transisi yang terlalu lambat memberi mahkota waktu untuk mengganti nama dan pengawas.",
+              "next": 5074
+            },
+            {
+              "label": "Hancurkan ruang tanpa nama dan bangun tatanan baru dari nol.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a50_c2_audit",
+                "s8_a50_c2_deal",
+                "s8_a50_c2_force"
+              ],
+              "outcome": "Mahkota dihancurkan. bentuk kekuasaan runtuh, dan dunia memasuki masa tanpa aturan yang jelas.",
+              "why": "Menghancurkan kekuasaan tanpa institusi pengganti hanya menciptakan kekosongan yang diisi kekuasaan lain.",
+              "next": 5074
+            }
+          ]
+        }
+      ],
+      "next": 5074
+    },
+    {
+      "id": 5074,
+      "act": 50,
+      "title": "Sepuluh Pintu",
+      "place": "Galeri Pintu",
+      "time": "Hari 1300",
+      "bg": "court",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Tandingan",
+      "focus": "Sepuluh Pintu: sepuluh pintu",
+      "caseNote": "Perkara Sepuluh Pintu membuka sepuluh pintu dan mempertaruhkan pilihan peradaban.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Sepuluh pintu menawarkan sepuluh masa depan: tribunal, negara kembar, kursi wali, dan tujuh lainnya."
+        },
+        {
+          "who": "pendiri2",
+          "text": "Setiap pintu adalah kompromi. Tidak ada pintu yang sempurna. Kau harus memilih yang paling sedikit mengkhianati korban."
+        },
+        {
+          "who": "sena",
+          "text": "Pintu-pintu ini dirancang agar kau merasa hanya ada satu pilihan. Padahal kau bisa membuka pintu kesebelas dengan konstituante rakyat."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka pintu kesebelas: proses publik yang tidak dimiliki mahkota, dan tidak dimiliki satu orang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa yang kau lakukan pada mahkota yang tidak punya negara?",
+          "options": [
+            {
+              "label": "Buka sepuluh pintu dan serahkan kepada konstituante rakyat.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a50_c3_audit",
+                "s8_a50_c3_deal",
+                "s8_a50_c3_force"
+              ],
+              "outcome": "Konstituante rakyat dibentuk. sepuluh pintu dibuka, tetapi pilihan peradaban menolak melepaskan hak veto.",
+              "why": "Peradaban hukum hanya bisa berdiri jika kekuasaan tertinggi bisa dibubarkan oleh rakyat.",
+              "next": 5075
+            },
+            {
+              "label": "Negosiasikan pembubaran sepuluh pintu secara bertahap.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a50_c3_audit",
+                "s8_a50_c3_deal",
+                "s8_a50_c3_force"
+              ],
+              "outcome": "Pembubaran bertahap disepakati. sepuluh pintu kehilangan sebagian kursi, tetapi pilihan peradaban tetap menguasai jalur darurat.",
+              "why": "Transisi yang terlalu lambat memberi mahkota waktu untuk mengganti nama dan pengawas.",
+              "next": 5075
+            },
+            {
+              "label": "Hancurkan sepuluh pintu dan bangun tatanan baru dari nol.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a50_c3_audit",
+                "s8_a50_c3_deal",
+                "s8_a50_c3_force"
+              ],
+              "outcome": "Mahkota dihancurkan. pilihan peradaban runtuh, dan dunia memasuki masa tanpa aturan yang jelas.",
+              "why": "Menghancurkan kekuasaan tanpa institusi pengganti hanya menciptakan kekosongan yang diisi kekuasaan lain.",
+              "next": 5075
+            }
+          ]
+        }
+      ],
+      "next": 5075
+    },
+    {
+      "id": 5075,
+      "act": 50,
+      "title": "Wali Terakhir",
+      "place": "Kursi Wali",
+      "time": "Hari 1304",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Tandingan",
+      "focus": "Wali Terakhir: wali terakhir",
+      "caseNote": "Perkara Wali Terakhir membuka wali terakhir dan mempertaruhkan masa depan kekuasaan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Wali Mahkota terakhir menawarkan kursinya kepada protagonis."
+        },
+        {
+          "who": "wali_mahkota",
+          "text": "Aku lelah. Kau bisa menggantikanku, atau membubarkan kursi ini. Tidak ada pilihan lain."
+        },
+        {
+          "who": "amara",
+          "text": "Selalu ada pilihan lain. Kau bisa mengubah kursi menjadi meja, dan meja menjadi proses yang bisa diikuti publik."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak menggantikan wali, dan kita tidak membubarkan tanpa pengganti. Kita ubah kursi menjadi lembaga yang bisa dipilih dan dicabut."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa yang kau lakukan pada mahkota yang tidak punya negara?",
+          "options": [
+            {
+              "label": "Buka wali terakhir dan serahkan kepada konstituante rakyat.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a50_c4_audit",
+                "s8_a50_c4_deal",
+                "s8_a50_c4_force"
+              ],
+              "outcome": "Konstituante rakyat dibentuk. wali terakhir dibuka, tetapi masa depan kekuasaan menolak melepaskan hak veto.",
+              "why": "Peradaban hukum hanya bisa berdiri jika kekuasaan tertinggi bisa dibubarkan oleh rakyat.",
+              "next": 5076
+            },
+            {
+              "label": "Negosiasikan pembubaran wali terakhir secara bertahap.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a50_c4_audit",
+                "s8_a50_c4_deal",
+                "s8_a50_c4_force"
+              ],
+              "outcome": "Pembubaran bertahap disepakati. wali terakhir kehilangan sebagian kursi, tetapi masa depan kekuasaan tetap menguasai jalur darurat.",
+              "why": "Transisi yang terlalu lambat memberi mahkota waktu untuk mengganti nama dan pengawas.",
+              "next": 5076
+            },
+            {
+              "label": "Hancurkan wali terakhir dan bangun tatanan baru dari nol.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a50_c4_audit",
+                "s8_a50_c4_deal",
+                "s8_a50_c4_force"
+              ],
+              "outcome": "Mahkota dihancurkan. masa depan kekuasaan runtuh, dan dunia memasuki masa tanpa aturan yang jelas.",
+              "why": "Menghancurkan kekuasaan tanpa institusi pengganti hanya menciptakan kekosongan yang diisi kekuasaan lain.",
+              "next": 5076
+            }
+          ]
+        }
+      ],
+      "next": 5076
+    },
+    {
+      "id": 5076,
+      "act": 50,
+      "title": "Pilihan Peradaban",
+      "place": "Aula Konstituante",
+      "time": "Hari 1308",
+      "bg": "hq",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Tandingan",
+      "focus": "Pilihan Peradaban: pilihan peradaban",
+      "caseNote": "Perkara Pilihan Peradaban membuka pilihan peradaban dan mempertaruhkan masa depan hukum.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Rakyat dari berbagai negara berkumpul untuk menulis aturan baru."
+        },
+        {
+          "who": "pendiri2",
+          "text": "Rakyat tidak akan pernah sepakat. Kau hanya akan mengganti mahkota dengan kekacauan."
+        },
+        {
+          "who": "sena",
+          "text": "Kekacauan yang bisa dikoreksi lebih baik daripada ketertiban yang tidak bisa dipertanyakan. Itu bukan utopia; itu pekerjaan."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka proses, izinkan perbedaan, dan bangun mekanisme koreksi sebelum menulis pasal terakhir."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa yang kau lakukan pada mahkota yang tidak punya negara?",
+          "options": [
+            {
+              "label": "Buka pilihan peradaban dan serahkan kepada konstituante rakyat.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a50_c5_audit",
+                "s8_a50_c5_deal",
+                "s8_a50_c5_force"
+              ],
+              "outcome": "Konstituante rakyat dibentuk. pilihan peradaban dibuka, tetapi masa depan hukum menolak melepaskan hak veto.",
+              "why": "Peradaban hukum hanya bisa berdiri jika kekuasaan tertinggi bisa dibubarkan oleh rakyat.",
+              "next": 5077
+            },
+            {
+              "label": "Negosiasikan pembubaran pilihan peradaban secara bertahap.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a50_c5_audit",
+                "s8_a50_c5_deal",
+                "s8_a50_c5_force"
+              ],
+              "outcome": "Pembubaran bertahap disepakati. pilihan peradaban kehilangan sebagian kursi, tetapi masa depan hukum tetap menguasai jalur darurat.",
+              "why": "Transisi yang terlalu lambat memberi mahkota waktu untuk mengganti nama dan pengawas.",
+              "next": 5077
+            },
+            {
+              "label": "Hancurkan pilihan peradaban dan bangun tatanan baru dari nol.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a50_c5_audit",
+                "s8_a50_c5_deal",
+                "s8_a50_c5_force"
+              ],
+              "outcome": "Mahkota dihancurkan. masa depan hukum runtuh, dan dunia memasuki masa tanpa aturan yang jelas.",
+              "why": "Menghancurkan kekuasaan tanpa institusi pengganti hanya menciptakan kekosongan yang diisi kekuasaan lain.",
+              "next": 5077
+            }
+          ]
+        }
+      ],
+      "next": 5077
+    },
+    {
+      "id": 5077,
+      "act": 50,
+      "title": "Hari Penentuan",
+      "place": "Teras Kejaksaan",
+      "time": "Hari 1312",
+      "bg": "agung",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Tandingan",
+      "focus": "Hari Penentuan: hari penentuan",
+      "caseNote": "Perkara Hari Penentuan membuka hari penentuan dan mempertaruhkan warisan protagonis.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Hari keputusan tiba. Pendukung mahkota, korban, dan negara berkumpul di luar."
+        },
+        {
+          "who": "wali_mahkota",
+          "text": "Kau bisa menjadi pahlawan hari ini, atau penjaga yang membosankan selama bertahun-tahun."
+        },
+        {
+          "who": "nara",
+          "text": "Pahlawan mudah diganti. Penjaga yang membangun institusi jauh lebih sulit dikalahkan."
+        },
+        {
+          "who": "you",
+          "text": "Kita pilih pekerjaan panjang: membangun pengawasan, bukan mencari momen kejayaan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa yang kau lakukan pada mahkota yang tidak punya negara?",
+          "options": [
+            {
+              "label": "Buka hari penentuan dan serahkan kepada konstituante rakyat.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a50_c6_audit",
+                "s8_a50_c6_deal",
+                "s8_a50_c6_force"
+              ],
+              "outcome": "Konstituante rakyat dibentuk. hari penentuan dibuka, tetapi warisan protagonis menolak melepaskan hak veto.",
+              "why": "Peradaban hukum hanya bisa berdiri jika kekuasaan tertinggi bisa dibubarkan oleh rakyat.",
+              "next": 5078
+            },
+            {
+              "label": "Negosiasikan pembubaran hari penentuan secara bertahap.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a50_c6_audit",
+                "s8_a50_c6_deal",
+                "s8_a50_c6_force"
+              ],
+              "outcome": "Pembubaran bertahap disepakati. hari penentuan kehilangan sebagian kursi, tetapi warisan protagonis tetap menguasai jalur darurat.",
+              "why": "Transisi yang terlalu lambat memberi mahkota waktu untuk mengganti nama dan pengawas.",
+              "next": 5078
+            },
+            {
+              "label": "Hancurkan hari penentuan dan bangun tatanan baru dari nol.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a50_c6_audit",
+                "s8_a50_c6_deal",
+                "s8_a50_c6_force"
+              ],
+              "outcome": "Mahkota dihancurkan. warisan protagonis runtuh, dan dunia memasuki masa tanpa aturan yang jelas.",
+              "why": "Menghancurkan kekuasaan tanpa institusi pengganti hanya menciptakan kekosongan yang diisi kekuasaan lain.",
+              "next": 5078
+            }
+          ]
+        }
+      ],
+      "next": 5078
+    },
+    {
+      "id": 5078,
+      "act": 50,
+      "title": "Fajar Hukum",
+      "place": "Kota Nol",
+      "time": "Hari 1316",
+      "bg": "audit",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Tandingan",
+      "focus": "Fajar Hukum: fajar hukum",
+      "caseNote": "Perkara Fajar Hukum membuka fajar hukum dan mempertaruhkan harapan dan pekerjaan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Matahari terbit di Kota Nol. Untuk pertama kalinya, tidak ada layar yang memberi putusan."
+        },
+        {
+          "who": "wali_mahkota",
+          "text": "Tanpa mahkota, siapa yang akan menjaga hukum dari kekacauan?"
+        },
+        {
+          "who": "jaring",
+          "text": "Kami. Kami yang dulu hanya mengambil karcis, sekarang tahu cara membaca putusan dan menuntut alasannya."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka pengadilan kecil di setiap kota, dengan hakim, catatan, dan ruang bagi warga untuk bertanya."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa yang kau lakukan pada mahkota yang tidak punya negara?",
+          "options": [
+            {
+              "label": "Buka fajar hukum dan serahkan kepada konstituante rakyat.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s8_a50_c7_audit",
+                "s8_a50_c7_deal",
+                "s8_a50_c7_force"
+              ],
+              "outcome": "Konstituante rakyat dibentuk. fajar hukum dibuka, tetapi harapan dan pekerjaan menolak melepaskan hak veto.",
+              "why": "Peradaban hukum hanya bisa berdiri jika kekuasaan tertinggi bisa dibubarkan oleh rakyat.",
+              "next": 5079
+            },
+            {
+              "label": "Negosiasikan pembubaran fajar hukum secara bertahap.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s8_a50_c7_audit",
+                "s8_a50_c7_deal",
+                "s8_a50_c7_force"
+              ],
+              "outcome": "Pembubaran bertahap disepakati. fajar hukum kehilangan sebagian kursi, tetapi harapan dan pekerjaan tetap menguasai jalur darurat.",
+              "why": "Transisi yang terlalu lambat memberi mahkota waktu untuk mengganti nama dan pengawas.",
+              "next": 5079
+            },
+            {
+              "label": "Hancurkan fajar hukum dan bangun tatanan baru dari nol.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_a50_c7_audit",
+                "s8_a50_c7_deal",
+                "s8_a50_c7_force"
+              ],
+              "outcome": "Mahkota dihancurkan. harapan dan pekerjaan runtuh, dan dunia memasuki masa tanpa aturan yang jelas.",
+              "why": "Menghancurkan kekuasaan tanpa institusi pengganti hanya menciptakan kekosongan yang diisi kekuasaan lain.",
+              "next": 5079
+            }
+          ]
+        }
+      ],
+      "next": 5079
+    },
+    {
+      "id": 5079,
+      "act": 50,
+      "title": "Mahkota Tanpa Negara",
+      "place": "Ruang Tanpa Nama",
+      "time": "Hari 1320",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Tandingan",
+      "focus": "Mahkota Tanpa Negara: mahkota tanpa negara",
+      "caseNote": "Perkara Mahkota Tanpa Negara membuka mahkota tanpa negara dan mempertaruhkan masa depan peradaban.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Meja mahkota dibongkar. Di bawahnya ditemukan fondasi kosong yang selama ini menopang kekuasaan."
+        },
+        {
+          "who": "wali_mahkota",
+          "text": "Kau membongkar mahkota, tetapi kau tidak bisa membongkar keinginan manusia untuk dipimpin oleh orang yang tidak perlu dipilih."
+        },
+        {
+          "who": "amara",
+          "text": "Kita tidak bisa menghapus keinginan itu. Kita hanya bisa membangun pengawasan yang cukup kuat untuk menahannya."
+        },
+        {
+          "who": "you",
+          "text": "Kita tinggalkan ruang ini terbuka, dengan catatan, pengawas, dan pintu yang selalu bisa dibuka oleh rakyat."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa masa depan mahkota tanpa negara?",
+          "options": [
+            {
+              "label": "Bangun peradaban hukum: konstituante rakyat, pengawasan global, dan mahkota dibubarkan.",
+              "points": 100,
+              "integrity": 6,
+              "leadership": 6,
+              "flags": [
+                "saga6_final",
+                "human_civilization",
+                "citizen_constitution",
+                "crown_abolished"
+              ],
+              "outcome": "Konstituante rakyat dibentuk. Mahkota dibubarkan, asetnya dikembalikan, dan pengawasan hukum menjadi pekerjaan publik. Dunia belum adil, tetapi tidak ada lagi kekuasaan yang tidak bisa dipertanyakan.",
+              "why": "Peradaban hukum bukan tempat tanpa kekuasaan; ia tempat kekuasaan harus menjelaskan dirinya.",
+              "end": "peradaban_hukum",
+              "epilogue": true
+            },
+            {
+              "label": "Bubarkan mahkota sepenuhnya dan serahkan asetnya kepada negara-negara.",
+              "points": 90,
+              "integrity": 4,
+              "leadership": 5,
+              "flags": [
+                "saga6_final",
+                "crown_dissolved",
+                "sovereign_return"
+              ],
+              "outcome": "Mahkota dibubarkan. Aset dibagi kepada negara, tetapi perusahaan lintas negara kembali beroperasi tanpa aturan bersama. Kedaulatan menang, koordinasi global melemah.",
+              "why": "Membubarkan kekuasaan tanpa membangun kerja sama bisa melahirkan kekosongan baru.",
+              "end": "mahkota_dibubarkan",
+              "epilogue": true
+            },
+            {
+              "label": "Akui negara kembar sebagai federasi dengan konstitusi bersama.",
+              "points": 75,
+              "integrity": 1,
+              "leadership": 4,
+              "flags": [
+                "saga6_final",
+                "twin_state",
+                "federal_pact"
+              ],
+              "outcome": "Negara kembar diakui sebagai federasi. Dua sistem hukum disatukan, tetapi perbedaan wilayah tetap menghasilkan ketidakadilan baru.",
+              "why": "Persatuan yang tergesa-gesa bisa menyatukan wilayah tanpa menyatukan hak.",
+              "end": "negara_kembar",
+              "epilogue": true
+            },
+            {
+              "label": "Duduki kursi Wali dan ubah mahkota dari dalam.",
+              "points": 65,
+              "integrity": -5,
+              "leadership": 6,
+              "flags": [
+                "saga6_final",
+                "guardian_seat",
+                "veto_kept"
+              ],
+              "outcome": "Protagonis duduk di kursi Wali. Reformasi berjalan cepat, tetapi veto tetap dipegang satu orang. Mahkota berubah nama, bukan sifat.",
+              "why": "Kursi yang tidak bisa dibubarkan akan selalu menemukan pembelanya.",
+              "end": "kursi_wali",
+              "epilogue": true
+            },
+            {
+              "label": "Serahkan konstitusi kepada majelis rakyat global yang dipilih langsung.",
+              "points": 85,
+              "integrity": 2,
+              "leadership": 4,
+              "flags": [
+                "saga6_final",
+                "people_constitution8",
+                "global_assembly8"
+              ],
+              "outcome": "Majelis rakyat global dibentuk. Proses lambat dan penuh perdebatan, tetapi tidak ada satu pihak yang memiliki hukum.",
+              "why": "Demokrasi global tidak akan rapi; ia hanya bisa tetap terbuka.",
+              "end": "konstitusi_rakyat8",
+              "epilogue": true
+            },
+            {
+              "label": "Bawa mahkota ke tribunal internasional dengan kursi korban.",
+              "points": 80,
+              "integrity": 4,
+              "leadership": 5,
+              "flags": [
+                "saga6_final",
+                "crown_tribunal",
+                "victim_seat"
+              ],
+              "outcome": "Tribunal internasional mengadili mahkota. Korban mendapat kursi, tetapi beberapa negara besar menolak yurisdiksi.",
+              "why": "Tanpa kerja sama negara, tribunal hanya bisa menghukum yang lemah.",
+              "end": "tribunal_mahkota",
+              "epilogue": true
+            },
+            {
+              "label": "Negosiasikan transisi damai dengan Wali dan Pendiri Kedua.",
+              "points": 55,
+              "integrity": -2,
+              "leadership": 3,
+              "flags": [
+                "saga6_final",
+                "crown_peace",
+                "negotiated_transition8"
+              ],
+              "outcome": "Transisi damai disepakati. Sebagian aset dialihkan, tetapi Wali dan pendiri tetap bebas dan jaringan berganti nama.",
+              "why": "Damai yang dibeli dengan kekebalan akan kembali menagih.",
+              "end": "damai_mahkota",
+              "epilogue": true
+            },
+            {
+              "label": "Hancurkan mahkota dan seluruh jaringan dengan kekuatan negara.",
+              "points": 40,
+              "integrity": -6,
+              "leadership": 4,
+              "flags": [
+                "saga6_final",
+                "crown_war",
+                "force_used"
+              ],
+              "outcome": "Mahkota dihancurkan dengan kekuatan negara. Jaringan runtuh, tetapi lembaga publik ikut terluka dan darurat diperpanjang.",
+              "why": "Kekerasan yang dipakai untuk menyelamatkan hukum harus tetap bisa dipertanggungjawabkan.",
+              "end": "perang_mahkota",
+              "epilogue": true
+            },
+            {
+              "label": "Buka seluruh arsip mahkota dan serahkan kebenaran tanpa syarat.",
+              "points": 70,
+              "integrity": 0,
+              "leadership": 3,
+              "flags": [
+                "saga6_final",
+                "crown_truth",
+                "full_archive8"
+              ],
+              "outcome": "Seluruh arsip dibuka. Dunia melihat dua abad kekuasaan, tetapi beberapa saksi membayar harga kebenaran itu.",
+              "why": "Kebenaran yang tidak dilindungi bisa menjadi senjata baru.",
+              "end": "kebenaran_mahkota",
+              "epilogue": true
+            },
+            {
+              "label": "Bubarkan semua institusi global dan biarkan dunia membangun dari nol.",
+              "points": 30,
+              "integrity": -7,
+              "leadership": 3,
+              "flags": [
+                "saga6_final",
+                "world_without_crown",
+                "global_void"
+              ],
+              "outcome": "Semua institusi global dibubarkan. Dunia bebas dari mahkota, tetapi layanan dasar dan kerja sama lintas negara lumpuh.",
+              "why": "Kebebasan tanpa institusi menjadi perang semua melawan semua.",
+              "end": "dunia_tanpa_mahkota",
+              "epilogue": true
+            }
+          ]
+        }
+      ],
+      "next": null
+    },
+    {
+      "id": 5100,
+      "branch": true,
+      "after": 5002,
+      "act": 41,
+      "title": "Jalur Berkas 000",
+      "place": "Arsip Kejaksaan Agung",
+      "time": "Hari 1034",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Nol",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Mahkota Tanpa Negara — cabang lanjutan dari Perjanjian Nol.",
+      "focus": "Jalur Berkas 000: Berkas 000",
+      "caseNote": "Cabang Jalur Berkas 000: Berkas tanpa nomor anggaran.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Jalur Berkas 000 membuka Berkas 000. Di sini, setiap langkah memperbesar risiko terhadap Berkas tanpa nomor anggaran."
+        },
+        {
+          "who": "kantor",
+          "text": "Jalur ini bisa membuka Berkas 000, tetapi juga memperbesar Berkas tanpa nomor anggaran."
+        },
+        {
+          "who": "you",
+          "text": "Kita susuri Berkas 000 sampai ujung, lalu kita bawa hasilnya kembali ke pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut menyusuri Berkas 000.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s8_b41_1_path"
+              ],
+              "outcome": "Jalur Berkas 000 terbuka. Kau menemukan bukti baru, tetapi Berkas tanpa nomor anggaran ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan untuk menghindari akibat.",
+              "next": 5101
+            },
+            {
+              "label": "Bawa bukti kembali ke alur utama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s8_b41_1_return"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. Berkas 000 melemah, tetapi tidak sepenuhnya terbongkar.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 5004
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_b41_1_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. Berkas 000 lolos, dan Berkas tanpa nomor anggaran menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "kantor_disegel"
+            }
+          ]
+        }
+      ],
+      "next": 5004
+    },
+    {
+      "id": 5101,
+      "branch": true,
+      "after": 5002,
+      "act": 41,
+      "title": "Jalur Lantai 17",
+      "place": "Lantai Tujuh Belas",
+      "time": "Hari 1034",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Nol",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Mahkota Tanpa Negara — cabang lanjutan dari Perjanjian Nol.",
+      "focus": "Jalur Lantai 17: Lantai tujuh belas",
+      "caseNote": "Cabang Jalur Lantai 17: ruang kerja tanpa nomor.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Jalur Lantai 17 membuka Lantai tujuh belas. Di sini, setiap langkah memperbesar risiko terhadap ruang kerja tanpa nomor."
+        },
+        {
+          "who": "kantor",
+          "text": "Jalur ini bisa membuka Lantai tujuh belas, tetapi juga memperbesar ruang kerja tanpa nomor."
+        },
+        {
+          "who": "you",
+          "text": "Kita susuri Lantai tujuh belas sampai ujung, lalu kita bawa hasilnya kembali ke pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut menyusuri Lantai tujuh belas.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s8_b41_2_path"
+              ],
+              "outcome": "Jalur Lantai tujuh belas terbuka. Kau menemukan bukti baru, tetapi ruang kerja tanpa nomor ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan untuk menghindari akibat.",
+              "next": 5102
+            },
+            {
+              "label": "Bawa bukti kembali ke alur utama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s8_b41_2_return"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. Lantai tujuh belas melemah, tetapi tidak sepenuhnya terbongkar.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 5005
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_b41_2_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. Lantai tujuh belas lolos, dan ruang kerja tanpa nomor menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "jaksa_hilang"
+            }
+          ]
+        }
+      ],
+      "next": 5005
+    },
+    {
+      "id": 5102,
+      "branch": true,
+      "after": 5002,
+      "act": 41,
+      "title": "Jalur Anggaran",
+      "place": "Direktorat Anggaran",
+      "time": "Hari 1034",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Nol",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Mahkota Tanpa Negara — cabang lanjutan dari Perjanjian Nol.",
+      "focus": "Jalur Anggaran: Anggaran hantu",
+      "caseNote": "Cabang Jalur Anggaran: aliran dana tanpa mata anggaran.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Jalur Anggaran membuka Anggaran hantu. Di sini, setiap langkah memperbesar risiko terhadap aliran dana tanpa mata anggaran."
+        },
+        {
+          "who": "kantor",
+          "text": "Jalur ini bisa membuka Anggaran hantu, tetapi juga memperbesar aliran dana tanpa mata anggaran."
+        },
+        {
+          "who": "you",
+          "text": "Kita susuri Anggaran hantu sampai ujung, lalu kita bawa hasilnya kembali ke pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut menyusuri Anggaran hantu.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s8_b41_3_path"
+              ],
+              "outcome": "Jalur Anggaran hantu terbuka. Kau menemukan bukti baru, tetapi aliran dana tanpa mata anggaran ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan untuk menghindari akibat.",
+              "next": 5103
+            },
+            {
+              "label": "Bawa bukti kembali ke alur utama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s8_b41_3_return"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. Anggaran hantu melemah, tetapi tidak sepenuhnya terbongkar.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 5006
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_b41_3_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. Anggaran hantu lolos, dan aliran dana tanpa mata anggaran menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "anggaran_hantu"
+            }
+          ]
+        }
+      ],
+      "next": 5006
+    },
+    {
+      "id": 5103,
+      "branch": true,
+      "after": 5002,
+      "act": 41,
+      "title": "Jalur Biro",
+      "place": "Biro Ketujuh",
+      "time": "Hari 1034",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Nol",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Mahkota Tanpa Negara — cabang lanjutan dari Perjanjian Nol.",
+      "focus": "Jalur Biro: Biro Ketujuh",
+      "caseNote": "Cabang Jalur Biro: unit intelijen hukum.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Jalur Biro membuka Biro Ketujuh. Di sini, setiap langkah memperbesar risiko terhadap unit intelijen hukum."
+        },
+        {
+          "who": "kantor",
+          "text": "Jalur ini bisa membuka Biro Ketujuh, tetapi juga memperbesar unit intelijen hukum."
+        },
+        {
+          "who": "you",
+          "text": "Kita susuri Biro Ketujuh sampai ujung, lalu kita bawa hasilnya kembali ke pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut menyusuri Biro Ketujuh.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s8_b41_4_path"
+              ],
+              "outcome": "Jalur Biro Ketujuh terbuka. Kau menemukan bukti baru, tetapi unit intelijen hukum ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan untuk menghindari akibat.",
+              "next": 5008
+            },
+            {
+              "label": "Bawa bukti kembali ke alur utama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s8_b41_4_return"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. Biro Ketujuh melemah, tetapi tidak sepenuhnya terbongkar.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 5008
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_b41_4_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. Biro Ketujuh lolos, dan unit intelijen hukum menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "biro_tetap"
+            }
+          ]
+        }
+      ],
+      "next": 5008
+    },
+    {
+      "id": 5104,
+      "branch": true,
+      "after": 5010,
+      "act": 42,
+      "title": "Jalur Pagar",
+      "place": "Pagar Kota Kembar",
+      "time": "Hari 1066",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Manusia",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Mahkota Tanpa Negara — cabang lanjutan dari Perjanjian Nol.",
+      "focus": "Jalur Pagar: Pagar kota",
+      "caseNote": "Cabang Jalur Pagar: pagar yang membagi dua yurisdiksi.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Jalur Pagar membuka Pagar kota. Di sini, setiap langkah memperbesar risiko terhadap pagar yang membagi dua yurisdiksi."
+        },
+        {
+          "who": "kembar",
+          "text": "Jalur ini bisa membuka Pagar kota, tetapi juga memperbesar pagar yang membagi dua yurisdiksi."
+        },
+        {
+          "who": "you",
+          "text": "Kita susuri Pagar kota sampai ujung, lalu kita bawa hasilnya kembali ke pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut menyusuri Pagar kota.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s8_b42_1_path"
+              ],
+              "outcome": "Jalur Pagar kota terbuka. Kau menemukan bukti baru, tetapi pagar yang membagi dua yurisdiksi ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan untuk menghindari akibat.",
+              "next": 5105
+            },
+            {
+              "label": "Bawa bukti kembali ke alur utama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s8_b42_1_return"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. Pagar kota melemah, tetapi tidak sepenuhnya terbongkar.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 5012
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_b42_1_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. Pagar kota lolos, dan pagar yang membagi dua yurisdiksi menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "kota_terbelah"
+            }
+          ]
+        }
+      ],
+      "next": 5012
+    },
+    {
+      "id": 5105,
+      "branch": true,
+      "after": 5010,
+      "act": 42,
+      "title": "Jalur Paspor",
+      "place": "Kantor Imigrasi Kembar",
+      "time": "Hari 1066",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Manusia",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Mahkota Tanpa Negara — cabang lanjutan dari Perjanjian Nol.",
+      "focus": "Jalur Paspor: Paspor kembar",
+      "caseNote": "Cabang Jalur Paspor: identitas ganda.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Jalur Paspor membuka Paspor kembar. Di sini, setiap langkah memperbesar risiko terhadap identitas ganda."
+        },
+        {
+          "who": "kembar",
+          "text": "Jalur ini bisa membuka Paspor kembar, tetapi juga memperbesar identitas ganda."
+        },
+        {
+          "who": "you",
+          "text": "Kita susuri Paspor kembar sampai ujung, lalu kita bawa hasilnya kembali ke pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut menyusuri Paspor kembar.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s8_b42_2_path"
+              ],
+              "outcome": "Jalur Paspor kembar terbuka. Kau menemukan bukti baru, tetapi identitas ganda ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan untuk menghindari akibat.",
+              "next": 5106
+            },
+            {
+              "label": "Bawa bukti kembali ke alur utama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s8_b42_2_return"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. Paspor kembar melemah, tetapi tidak sepenuhnya terbongkar.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 5013
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_b42_2_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. Paspor kembar lolos, dan identitas ganda menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "paspor_kembar_palsu"
+            }
+          ]
+        }
+      ],
+      "next": 5013
+    },
+    {
+      "id": 5106,
+      "branch": true,
+      "after": 5010,
+      "act": 42,
+      "title": "Jalur Mayat",
+      "place": "Rumah Sakit Perbatasan",
+      "time": "Hari 1066",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Manusia",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Mahkota Tanpa Negara — cabang lanjutan dari Perjanjian Nol.",
+      "focus": "Jalur Mayat: Mayat di perbatasan",
+      "caseNote": "Cabang Jalur Mayat: yurisdiksi atas tubuh.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Jalur Mayat membuka Mayat di perbatasan. Di sini, setiap langkah memperbesar risiko terhadap yurisdiksi atas tubuh."
+        },
+        {
+          "who": "kembar",
+          "text": "Jalur ini bisa membuka Mayat di perbatasan, tetapi juga memperbesar yurisdiksi atas tubuh."
+        },
+        {
+          "who": "you",
+          "text": "Kita susuri Mayat di perbatasan sampai ujung, lalu kita bawa hasilnya kembali ke pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut menyusuri Mayat di perbatasan.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s8_b42_3_path"
+              ],
+              "outcome": "Jalur Mayat di perbatasan terbuka. Kau menemukan bukti baru, tetapi yurisdiksi atas tubuh ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan untuk menghindari akibat.",
+              "next": 5107
+            },
+            {
+              "label": "Bawa bukti kembali ke alur utama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s8_b42_3_return"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. Mayat di perbatasan melemah, tetapi tidak sepenuhnya terbongkar.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 5014
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_b42_3_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. Mayat di perbatasan lolos, dan yurisdiksi atas tubuh menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "ekstradisi_gagal"
+            }
+          ]
+        }
+      ],
+      "next": 5014
+    },
+    {
+      "id": 5107,
+      "branch": true,
+      "after": 5010,
+      "act": 42,
+      "title": "Jalur Gubernur",
+      "place": "Istana Kota Kembar",
+      "time": "Hari 1066",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Manusia",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Mahkota Tanpa Negara — cabang lanjutan dari Perjanjian Nol.",
+      "focus": "Jalur Gubernur: Gubernur dua wajah",
+      "caseNote": "Cabang Jalur Gubernur: pemerintahan bayangan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Jalur Gubernur membuka Gubernur dua wajah. Di sini, setiap langkah memperbesar risiko terhadap pemerintahan bayangan."
+        },
+        {
+          "who": "kembar",
+          "text": "Jalur ini bisa membuka Gubernur dua wajah, tetapi juga memperbesar pemerintahan bayangan."
+        },
+        {
+          "who": "you",
+          "text": "Kita susuri Gubernur dua wajah sampai ujung, lalu kita bawa hasilnya kembali ke pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut menyusuri Gubernur dua wajah.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s8_b42_4_path"
+              ],
+              "outcome": "Jalur Gubernur dua wajah terbuka. Kau menemukan bukti baru, tetapi pemerintahan bayangan ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan untuk menghindari akibat.",
+              "next": 5016
+            },
+            {
+              "label": "Bawa bukti kembali ke alur utama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s8_b42_4_return"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. Gubernur dua wajah melemah, tetapi tidak sepenuhnya terbongkar.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 5016
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_b42_4_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. Gubernur dua wajah lolos, dan pemerintahan bayangan menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "kota_swasta"
+            }
+          ]
+        }
+      ],
+      "next": 5016
+    },
+    {
+      "id": 5108,
+      "branch": true,
+      "after": 5018,
+      "act": 43,
+      "title": "Jalur Panggilan",
+      "place": "Ruang Sidang Kosong",
+      "time": "Hari 1098",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penyelidik Kantor Nol",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Mahkota Tanpa Negara — cabang lanjutan dari Perjanjian Nol.",
+      "focus": "Jalur Panggilan: Surat panggilan",
+      "caseNote": "Cabang Jalur Panggilan: panggilan tanpa nomor perkara.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Jalur Panggilan membuka Surat panggilan. Di sini, setiap langkah memperbesar risiko terhadap panggilan tanpa nomor perkara."
+        },
+        {
+          "who": "mahkamah",
+          "text": "Jalur ini bisa membuka Surat panggilan, tetapi juga memperbesar panggilan tanpa nomor perkara."
+        },
+        {
+          "who": "you",
+          "text": "Kita susuri Surat panggilan sampai ujung, lalu kita bawa hasilnya kembali ke pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut menyusuri Surat panggilan.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s8_b43_1_path"
+              ],
+              "outcome": "Jalur Surat panggilan terbuka. Kau menemukan bukti baru, tetapi panggilan tanpa nomor perkara ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan untuk menghindari akibat.",
+              "next": 5109
+            },
+            {
+              "label": "Bawa bukti kembali ke alur utama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s8_b43_1_return"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. Surat panggilan melemah, tetapi tidak sepenuhnya terbongkar.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 5020
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_b43_1_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. Surat panggilan lolos, dan panggilan tanpa nomor perkara menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "mahkamah_menang"
+            }
+          ]
+        }
+      ],
+      "next": 5020
+    },
+    {
+      "id": 5109,
+      "branch": true,
+      "after": 5018,
+      "act": 43,
+      "title": "Jalur Hakim",
+      "place": "Hotel Mahkamah",
+      "time": "Hari 1098",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penyelidik Kantor Nol",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Mahkota Tanpa Negara — cabang lanjutan dari Perjanjian Nol.",
+      "focus": "Jalur Hakim: Hakim yang tidak ada",
+      "caseNote": "Cabang Jalur Hakim: hakim tanpa nama.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Jalur Hakim membuka Hakim yang tidak ada. Di sini, setiap langkah memperbesar risiko terhadap hakim tanpa nama."
+        },
+        {
+          "who": "mahkamah",
+          "text": "Jalur ini bisa membuka Hakim yang tidak ada, tetapi juga memperbesar hakim tanpa nama."
+        },
+        {
+          "who": "you",
+          "text": "Kita susuri Hakim yang tidak ada sampai ujung, lalu kita bawa hasilnya kembali ke pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut menyusuri Hakim yang tidak ada.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s8_b43_2_path"
+              ],
+              "outcome": "Jalur Hakim yang tidak ada terbuka. Kau menemukan bukti baru, tetapi hakim tanpa nama ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan untuk menghindari akibat.",
+              "next": 5110
+            },
+            {
+              "label": "Bawa bukti kembali ke alur utama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s8_b43_2_return"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. Hakim yang tidak ada melemah, tetapi tidak sepenuhnya terbongkar.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 5021
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_b43_2_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. Hakim yang tidak ada lolos, dan hakim tanpa nama menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "hakim_bayangan"
+            }
+          ]
+        }
+      ],
+      "next": 5021
+    },
+    {
+      "id": 5110,
+      "branch": true,
+      "after": 5018,
+      "act": 43,
+      "title": "Jalur Putusan",
+      "place": "Arsip Putusan",
+      "time": "Hari 1098",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penyelidik Kantor Nol",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Mahkota Tanpa Negara — cabang lanjutan dari Perjanjian Nol.",
+      "focus": "Jalur Putusan: Putusan sebelum sidang",
+      "caseNote": "Cabang Jalur Putusan: putusan yang sudah ditulis.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Jalur Putusan membuka Putusan sebelum sidang. Di sini, setiap langkah memperbesar risiko terhadap putusan yang sudah ditulis."
+        },
+        {
+          "who": "mahkamah",
+          "text": "Jalur ini bisa membuka Putusan sebelum sidang, tetapi juga memperbesar putusan yang sudah ditulis."
+        },
+        {
+          "who": "you",
+          "text": "Kita susuri Putusan sebelum sidang sampai ujung, lalu kita bawa hasilnya kembali ke pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut menyusuri Putusan sebelum sidang.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s8_b43_3_path"
+              ],
+              "outcome": "Jalur Putusan sebelum sidang terbuka. Kau menemukan bukti baru, tetapi putusan yang sudah ditulis ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan untuk menghindari akibat.",
+              "next": 5111
+            },
+            {
+              "label": "Bawa bukti kembali ke alur utama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s8_b43_3_return"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. Putusan sebelum sidang melemah, tetapi tidak sepenuhnya terbongkar.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 5022
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_b43_3_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. Putusan sebelum sidang lolos, dan putusan yang sudah ditulis menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "warrant_salah"
+            }
+          ]
+        }
+      ],
+      "next": 5022
+    },
+    {
+      "id": 5111,
+      "branch": true,
+      "after": 5018,
+      "act": 43,
+      "title": "Jalur Klausul",
+      "place": "Kantor Kontrak",
+      "time": "Hari 1098",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penyelidik Kantor Nol",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Mahkota Tanpa Negara — cabang lanjutan dari Perjanjian Nol.",
+      "focus": "Jalur Klausul: Klausul Mahkota",
+      "caseNote": "Cabang Jalur Klausul: klausul arbitrase rahasia.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Jalur Klausul membuka Klausul Mahkota. Di sini, setiap langkah memperbesar risiko terhadap klausul arbitrase rahasia."
+        },
+        {
+          "who": "mahkamah",
+          "text": "Jalur ini bisa membuka Klausul Mahkota, tetapi juga memperbesar klausul arbitrase rahasia."
+        },
+        {
+          "who": "you",
+          "text": "Kita susuri Klausul Mahkota sampai ujung, lalu kita bawa hasilnya kembali ke pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut menyusuri Klausul Mahkota.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s8_b43_4_path"
+              ],
+              "outcome": "Jalur Klausul Mahkota terbuka. Kau menemukan bukti baru, tetapi klausul arbitrase rahasia ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan untuk menghindari akibat.",
+              "next": 5024
+            },
+            {
+              "label": "Bawa bukti kembali ke alur utama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s8_b43_4_return"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. Klausul Mahkota melemah, tetapi tidak sepenuhnya terbongkar.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 5024
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_b43_4_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. Klausul Mahkota lolos, dan klausul arbitrase rahasia menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "klausul_menang"
+            }
+          ]
+        }
+      ],
+      "next": 5024
+    },
+    {
+      "id": 5112,
+      "branch": true,
+      "after": 5026,
+      "act": 44,
+      "title": "Jalur Utang",
+      "place": "Ruang Obligasi",
+      "time": "Hari 1130",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Negara Kembar",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Mahkota Tanpa Negara — cabang lanjutan dari Perjanjian Nol.",
+      "focus": "Jalur Utang: Utang yang menjadi hukum",
+      "caseNote": "Cabang Jalur Utang: obligasi tanpa persetujuan parlemen.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Jalur Utang membuka Utang yang menjadi hukum. Di sini, setiap langkah memperbesar risiko terhadap obligasi tanpa persetujuan parlemen."
+        },
+        {
+          "who": "bank",
+          "text": "Jalur ini bisa membuka Utang yang menjadi hukum, tetapi juga memperbesar obligasi tanpa persetujuan parlemen."
+        },
+        {
+          "who": "you",
+          "text": "Kita susuri Utang yang menjadi hukum sampai ujung, lalu kita bawa hasilnya kembali ke pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut menyusuri Utang yang menjadi hukum.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s8_b44_1_path"
+              ],
+              "outcome": "Jalur Utang yang menjadi hukum terbuka. Kau menemukan bukti baru, tetapi obligasi tanpa persetujuan parlemen ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan untuk menghindari akibat.",
+              "next": 5113
+            },
+            {
+              "label": "Bawa bukti kembali ke alur utama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s8_b44_1_return"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. Utang yang menjadi hukum melemah, tetapi tidak sepenuhnya terbongkar.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 5028
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_b44_1_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. Utang yang menjadi hukum lolos, dan obligasi tanpa persetujuan parlemen menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "default_nasional"
+            }
+          ]
+        }
+      ],
+      "next": 5028
+    },
+    {
+      "id": 5113,
+      "branch": true,
+      "after": 5026,
+      "act": 44,
+      "title": "Jalur Rekening",
+      "place": "Bank Mahkota",
+      "time": "Hari 1130",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Negara Kembar",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Mahkota Tanpa Negara — cabang lanjutan dari Perjanjian Nol.",
+      "focus": "Jalur Rekening: Rekening negara",
+      "caseNote": "Cabang Jalur Rekening: rekening atas nama negara.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Jalur Rekening membuka Rekening negara. Di sini, setiap langkah memperbesar risiko terhadap rekening atas nama negara."
+        },
+        {
+          "who": "bank",
+          "text": "Jalur ini bisa membuka Rekening negara, tetapi juga memperbesar rekening atas nama negara."
+        },
+        {
+          "who": "you",
+          "text": "Kita susuri Rekening negara sampai ujung, lalu kita bawa hasilnya kembali ke pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut menyusuri Rekening negara.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s8_b44_2_path"
+              ],
+              "outcome": "Jalur Rekening negara terbuka. Kau menemukan bukti baru, tetapi rekening atas nama negara ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan untuk menghindari akibat.",
+              "next": 5114
+            },
+            {
+              "label": "Bawa bukti kembali ke alur utama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s8_b44_2_return"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. Rekening negara melemah, tetapi tidak sepenuhnya terbongkar.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 5029
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_b44_2_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. Rekening negara lolos, dan rekening atas nama negara menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "bank_menang"
+            }
+          ]
+        }
+      ],
+      "next": 5029
+    },
+    {
+      "id": 5114,
+      "branch": true,
+      "after": 5026,
+      "act": 44,
+      "title": "Jalur Talangan",
+      "place": "Ruang Rapat",
+      "time": "Hari 1130",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Negara Kembar",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Mahkota Tanpa Negara — cabang lanjutan dari Perjanjian Nol.",
+      "focus": "Jalur Talangan: Dana talangan",
+      "caseNote": "Cabang Jalur Talangan: talangan bersyarat.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Jalur Talangan membuka Dana talangan. Di sini, setiap langkah memperbesar risiko terhadap talangan bersyarat."
+        },
+        {
+          "who": "bank",
+          "text": "Jalur ini bisa membuka Dana talangan, tetapi juga memperbesar talangan bersyarat."
+        },
+        {
+          "who": "you",
+          "text": "Kita susuri Dana talangan sampai ujung, lalu kita bawa hasilnya kembali ke pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut menyusuri Dana talangan.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s8_b44_3_path"
+              ],
+              "outcome": "Jalur Dana talangan terbuka. Kau menemukan bukti baru, tetapi talangan bersyarat ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan untuk menghindari akibat.",
+              "next": 5115
+            },
+            {
+              "label": "Bawa bukti kembali ke alur utama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s8_b44_3_return"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. Dana talangan melemah, tetapi tidak sepenuhnya terbongkar.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 5030
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_b44_3_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. Dana talangan lolos, dan talangan bersyarat menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "dana_hilang"
+            }
+          ]
+        }
+      ],
+      "next": 5030
+    },
+    {
+      "id": 5115,
+      "branch": true,
+      "after": 5026,
+      "act": 44,
+      "title": "Jalur Kedaulatan",
+      "place": "Gedung Bank",
+      "time": "Hari 1130",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Negara Kembar",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Mahkota Tanpa Negara — cabang lanjutan dari Perjanjian Nol.",
+      "focus": "Jalur Kedaulatan: Harga kedaulatan",
+      "caseNote": "Cabang Jalur Kedaulatan: jaminan aset strategis.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Jalur Kedaulatan membuka Harga kedaulatan. Di sini, setiap langkah memperbesar risiko terhadap jaminan aset strategis."
+        },
+        {
+          "who": "bank",
+          "text": "Jalur ini bisa membuka Harga kedaulatan, tetapi juga memperbesar jaminan aset strategis."
+        },
+        {
+          "who": "you",
+          "text": "Kita susuri Harga kedaulatan sampai ujung, lalu kita bawa hasilnya kembali ke pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut menyusuri Harga kedaulatan.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s8_b44_4_path"
+              ],
+              "outcome": "Jalur Harga kedaulatan terbuka. Kau menemukan bukti baru, tetapi jaminan aset strategis ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan untuk menghindari akibat.",
+              "next": 5032
+            },
+            {
+              "label": "Bawa bukti kembali ke alur utama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s8_b44_4_return"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. Harga kedaulatan melemah, tetapi tidak sepenuhnya terbongkar.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 5032
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_b44_4_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. Harga kedaulatan lolos, dan jaminan aset strategis menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "kedaulatan_dijual"
+            }
+          ]
+        }
+      ],
+      "next": 5032
+    },
+    {
+      "id": 5116,
+      "branch": true,
+      "after": 5034,
+      "act": 45,
+      "title": "Jalur Kontraktor",
+      "place": "Markas Kontraktor",
+      "time": "Hari 1162",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Mahkamah Bayangan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Mahkota Tanpa Negara — cabang lanjutan dari Perjanjian Nol.",
+      "focus": "Jalur Kontraktor: Kontraktor",
+      "caseNote": "Cabang Jalur Kontraktor: kontrak keamanan swasta.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Jalur Kontraktor membuka Kontraktor. Di sini, setiap langkah memperbesar risiko terhadap kontrak keamanan swasta."
+        },
+        {
+          "who": "legiun",
+          "text": "Jalur ini bisa membuka Kontraktor, tetapi juga memperbesar kontrak keamanan swasta."
+        },
+        {
+          "who": "you",
+          "text": "Kita susuri Kontraktor sampai ujung, lalu kita bawa hasilnya kembali ke pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut menyusuri Kontraktor.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s8_b45_1_path"
+              ],
+              "outcome": "Jalur Kontraktor terbuka. Kau menemukan bukti baru, tetapi kontrak keamanan swasta ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan untuk menghindari akibat.",
+              "next": 5117
+            },
+            {
+              "label": "Bawa bukti kembali ke alur utama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s8_b45_1_return"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. Kontraktor melemah, tetapi tidak sepenuhnya terbongkar.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 5036
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_b45_1_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. Kontraktor lolos, dan kontrak keamanan swasta menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "legiun_bayangan_menang"
+            }
+          ]
+        }
+      ],
+      "next": 5036
+    },
+    {
+      "id": 5117,
+      "branch": true,
+      "after": 5034,
+      "act": 45,
+      "title": "Jalur Latihan",
+      "place": "Lapangan Latihan",
+      "time": "Hari 1162",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Mahkamah Bayangan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Mahkota Tanpa Negara — cabang lanjutan dari Perjanjian Nol.",
+      "focus": "Jalur Latihan: Latihan malam",
+      "caseNote": "Cabang Jalur Latihan: latihan tanpa izin.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Jalur Latihan membuka Latihan malam. Di sini, setiap langkah memperbesar risiko terhadap latihan tanpa izin."
+        },
+        {
+          "who": "legiun",
+          "text": "Jalur ini bisa membuka Latihan malam, tetapi juga memperbesar latihan tanpa izin."
+        },
+        {
+          "who": "you",
+          "text": "Kita susuri Latihan malam sampai ujung, lalu kita bawa hasilnya kembali ke pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut menyusuri Latihan malam.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s8_b45_2_path"
+              ],
+              "outcome": "Jalur Latihan malam terbuka. Kau menemukan bukti baru, tetapi latihan tanpa izin ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan untuk menghindari akibat.",
+              "next": 5118
+            },
+            {
+              "label": "Bawa bukti kembali ke alur utama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s8_b45_2_return"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. Latihan malam melemah, tetapi tidak sepenuhnya terbongkar.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 5037
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_b45_2_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. Latihan malam lolos, dan latihan tanpa izin menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "kudeta_gagal"
+            }
+          ]
+        }
+      ],
+      "next": 5037
+    },
+    {
+      "id": 5118,
+      "branch": true,
+      "after": 5034,
+      "act": 45,
+      "title": "Jalur Drone",
+      "place": "Pusat Drone",
+      "time": "Hari 1162",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Mahkamah Bayangan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Mahkota Tanpa Negara — cabang lanjutan dari Perjanjian Nol.",
+      "focus": "Jalur Drone: Drone di atas kota",
+      "caseNote": "Cabang Jalur Drone: drone tanpa tanda.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Jalur Drone membuka Drone di atas kota. Di sini, setiap langkah memperbesar risiko terhadap drone tanpa tanda."
+        },
+        {
+          "who": "legiun",
+          "text": "Jalur ini bisa membuka Drone di atas kota, tetapi juga memperbesar drone tanpa tanda."
+        },
+        {
+          "who": "you",
+          "text": "Kita susuri Drone di atas kota sampai ujung, lalu kita bawa hasilnya kembali ke pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut menyusuri Drone di atas kota.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s8_b45_3_path"
+              ],
+              "outcome": "Jalur Drone di atas kota terbuka. Kau menemukan bukti baru, tetapi drone tanpa tanda ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan untuk menghindari akibat.",
+              "next": 5119
+            },
+            {
+              "label": "Bawa bukti kembali ke alur utama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s8_b45_3_return"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. Drone di atas kota melemah, tetapi tidak sepenuhnya terbongkar.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 5038
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_b45_3_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. Drone di atas kota lolos, dan drone tanpa tanda menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "drone_jatuh"
+            }
+          ]
+        }
+      ],
+      "next": 5038
+    },
+    {
+      "id": 5119,
+      "branch": true,
+      "after": 5034,
+      "act": 45,
+      "title": "Jalur Dekrit",
+      "place": "Istana Negara",
+      "time": "Hari 1162",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Mahkamah Bayangan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Mahkota Tanpa Negara — cabang lanjutan dari Perjanjian Nol.",
+      "focus": "Jalur Dekrit: Dekrit rahasia",
+      "caseNote": "Cabang Jalur Dekrit: dekrit pengangkatan legiun.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Jalur Dekrit membuka Dekrit rahasia. Di sini, setiap langkah memperbesar risiko terhadap dekrit pengangkatan legiun."
+        },
+        {
+          "who": "legiun",
+          "text": "Jalur ini bisa membuka Dekrit rahasia, tetapi juga memperbesar dekrit pengangkatan legiun."
+        },
+        {
+          "who": "you",
+          "text": "Kita susuri Dekrit rahasia sampai ujung, lalu kita bawa hasilnya kembali ke pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut menyusuri Dekrit rahasia.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s8_b45_4_path"
+              ],
+              "outcome": "Jalur Dekrit rahasia terbuka. Kau menemukan bukti baru, tetapi dekrit pengangkatan legiun ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan untuk menghindari akibat.",
+              "next": 5040
+            },
+            {
+              "label": "Bawa bukti kembali ke alur utama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s8_b45_4_return"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. Dekrit rahasia melemah, tetapi tidak sepenuhnya terbongkar.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 5040
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_b45_4_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. Dekrit rahasia lolos, dan dekrit pengangkatan legiun menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "dekrit_abadi"
+            }
+          ]
+        }
+      ],
+      "next": 5040
+    },
+    {
+      "id": 5120,
+      "branch": true,
+      "after": 5042,
+      "act": 46,
+      "title": "Jalur Suara",
+      "place": "Gudang Surat Suara",
+      "time": "Hari 1194",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Bank Mahkota",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Mahkota Tanpa Negara — cabang lanjutan dari Perjanjian Nol.",
+      "focus": "Jalur Suara: Suara palsu",
+      "caseNote": "Cabang Jalur Suara: surat suara tanpa pemilih.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Jalur Suara membuka Suara palsu. Di sini, setiap langkah memperbesar risiko terhadap surat suara tanpa pemilih."
+        },
+        {
+          "who": "penyelenggara",
+          "text": "Jalur ini bisa membuka Suara palsu, tetapi juga memperbesar surat suara tanpa pemilih."
+        },
+        {
+          "who": "you",
+          "text": "Kita susuri Suara palsu sampai ujung, lalu kita bawa hasilnya kembali ke pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut menyusuri Suara palsu.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s8_b46_1_path"
+              ],
+              "outcome": "Jalur Suara palsu terbuka. Kau menemukan bukti baru, tetapi surat suara tanpa pemilih ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan untuk menghindari akibat.",
+              "next": 5121
+            },
+            {
+              "label": "Bawa bukti kembali ke alur utama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s8_b46_1_return"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. Suara palsu melemah, tetapi tidak sepenuhnya terbongkar.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 5044
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_b46_1_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. Suara palsu lolos, dan surat suara tanpa pemilih menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "suara_palsu_menang"
+            }
+          ]
+        }
+      ],
+      "next": 5044
+    },
+    {
+      "id": 5121,
+      "branch": true,
+      "after": 5042,
+      "act": 46,
+      "title": "Jalur Kandidat",
+      "place": "Rumah Kandidat",
+      "time": "Hari 1194",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Bank Mahkota",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Mahkota Tanpa Negara — cabang lanjutan dari Perjanjian Nol.",
+      "focus": "Jalur Kandidat: Kandidat yang mati",
+      "caseNote": "Cabang Jalur Kandidat: kandidat yang sudah meninggal.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Jalur Kandidat membuka Kandidat yang mati. Di sini, setiap langkah memperbesar risiko terhadap kandidat yang sudah meninggal."
+        },
+        {
+          "who": "penyelenggara",
+          "text": "Jalur ini bisa membuka Kandidat yang mati, tetapi juga memperbesar kandidat yang sudah meninggal."
+        },
+        {
+          "who": "you",
+          "text": "Kita susuri Kandidat yang mati sampai ujung, lalu kita bawa hasilnya kembali ke pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut menyusuri Kandidat yang mati.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s8_b46_2_path"
+              ],
+              "outcome": "Jalur Kandidat yang mati terbuka. Kau menemukan bukti baru, tetapi kandidat yang sudah meninggal ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan untuk menghindari akibat.",
+              "next": 5122
+            },
+            {
+              "label": "Bawa bukti kembali ke alur utama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s8_b46_2_return"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. Kandidat yang mati melemah, tetapi tidak sepenuhnya terbongkar.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 5045
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_b46_2_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. Kandidat yang mati lolos, dan kandidat yang sudah meninggal menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "kandidat_mati_menang"
+            }
+          ]
+        }
+      ],
+      "next": 5045
+    },
+    {
+      "id": 5122,
+      "branch": true,
+      "after": 5042,
+      "act": 46,
+      "title": "Jalur Ratu",
+      "place": "Istana Ratu Kecil",
+      "time": "Hari 1194",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Bank Mahkota",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Mahkota Tanpa Negara — cabang lanjutan dari Perjanjian Nol.",
+      "focus": "Jalur Ratu: Ratu kecil",
+      "caseNote": "Cabang Jalur Ratu: kandidat simbol mahkota.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Jalur Ratu membuka Ratu kecil. Di sini, setiap langkah memperbesar risiko terhadap kandidat simbol mahkota."
+        },
+        {
+          "who": "penyelenggara",
+          "text": "Jalur ini bisa membuka Ratu kecil, tetapi juga memperbesar kandidat simbol mahkota."
+        },
+        {
+          "who": "you",
+          "text": "Kita susuri Ratu kecil sampai ujung, lalu kita bawa hasilnya kembali ke pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut menyusuri Ratu kecil.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s8_b46_3_path"
+              ],
+              "outcome": "Jalur Ratu kecil terbuka. Kau menemukan bukti baru, tetapi kandidat simbol mahkota ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan untuk menghindari akibat.",
+              "next": 5123
+            },
+            {
+              "label": "Bawa bukti kembali ke alur utama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s8_b46_3_return"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. Ratu kecil melemah, tetapi tidak sepenuhnya terbongkar.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 5046
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_b46_3_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. Ratu kecil lolos, dan kandidat simbol mahkota menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "ratu_kecil_menang"
+            }
+          ]
+        }
+      ],
+      "next": 5046
+    },
+    {
+      "id": 5123,
+      "branch": true,
+      "after": 5042,
+      "act": 46,
+      "title": "Jalur Komisi",
+      "place": "Kantor KPU",
+      "time": "Hari 1194",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Bank Mahkota",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Mahkota Tanpa Negara — cabang lanjutan dari Perjanjian Nol.",
+      "focus": "Jalur Komisi: Komisi di bawah tekanan",
+      "caseNote": "Cabang Jalur Komisi: komisi yang dibeli.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Jalur Komisi membuka Komisi di bawah tekanan. Di sini, setiap langkah memperbesar risiko terhadap komisi yang dibeli."
+        },
+        {
+          "who": "penyelenggara",
+          "text": "Jalur ini bisa membuka Komisi di bawah tekanan, tetapi juga memperbesar komisi yang dibeli."
+        },
+        {
+          "who": "you",
+          "text": "Kita susuri Komisi di bawah tekanan sampai ujung, lalu kita bawa hasilnya kembali ke pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut menyusuri Komisi di bawah tekanan.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s8_b46_4_path"
+              ],
+              "outcome": "Jalur Komisi di bawah tekanan terbuka. Kau menemukan bukti baru, tetapi komisi yang dibeli ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan untuk menghindari akibat.",
+              "next": 5048
+            },
+            {
+              "label": "Bawa bukti kembali ke alur utama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s8_b46_4_return"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. Komisi di bawah tekanan melemah, tetapi tidak sepenuhnya terbongkar.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 5048
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_b46_4_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. Komisi di bawah tekanan lolos, dan komisi yang dibeli menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "komisi_menyerah"
+            }
+          ]
+        }
+      ],
+      "next": 5048
+    },
+    {
+      "id": 5124,
+      "branch": true,
+      "after": 5050,
+      "act": 47,
+      "title": "Jalur Kolegium",
+      "place": "Ruang Kolegium",
+      "time": "Hari 1226",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Legiun Bayangan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Mahkota Tanpa Negara — cabang lanjutan dari Perjanjian Nol.",
+      "focus": "Jalur Kolegium: Peta Kolegium",
+      "caseNote": "Cabang Jalur Kolegium: dewan pemilih tanpa nama.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Jalur Kolegium membuka Peta Kolegium. Di sini, setiap langkah memperbesar risiko terhadap dewan pemilih tanpa nama."
+        },
+        {
+          "who": "wali_mahkota",
+          "text": "Jalur ini bisa membuka Peta Kolegium, tetapi juga memperbesar dewan pemilih tanpa nama."
+        },
+        {
+          "who": "you",
+          "text": "Kita susuri Peta Kolegium sampai ujung, lalu kita bawa hasilnya kembali ke pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut menyusuri Peta Kolegium.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s8_b47_1_path"
+              ],
+              "outcome": "Jalur Peta Kolegium terbuka. Kau menemukan bukti baru, tetapi dewan pemilih tanpa nama ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan untuk menghindari akibat.",
+              "next": 5125
+            },
+            {
+              "label": "Bawa bukti kembali ke alur utama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s8_b47_1_return"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. Peta Kolegium melemah, tetapi tidak sepenuhnya terbongkar.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 5052
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_b47_1_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. Peta Kolegium lolos, dan dewan pemilih tanpa nama menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "wali_mahkota_menang"
+            }
+          ]
+        }
+      ],
+      "next": 5052
+    },
+    {
+      "id": 5125,
+      "branch": true,
+      "after": 5050,
+      "act": 47,
+      "title": "Jalur Guru",
+      "place": "Rumah Guru Lama",
+      "time": "Hari 1226",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Legiun Bayangan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Mahkota Tanpa Negara — cabang lanjutan dari Perjanjian Nol.",
+      "focus": "Jalur Guru: Guru lama",
+      "caseNote": "Cabang Jalur Guru: mentor yang menyembunyikan semuanya.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Jalur Guru membuka Guru lama. Di sini, setiap langkah memperbesar risiko terhadap mentor yang menyembunyikan semuanya."
+        },
+        {
+          "who": "wali_mahkota",
+          "text": "Jalur ini bisa membuka Guru lama, tetapi juga memperbesar mentor yang menyembunyikan semuanya."
+        },
+        {
+          "who": "you",
+          "text": "Kita susuri Guru lama sampai ujung, lalu kita bawa hasilnya kembali ke pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut menyusuri Guru lama.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s8_b47_2_path"
+              ],
+              "outcome": "Jalur Guru lama terbuka. Kau menemukan bukti baru, tetapi mentor yang menyembunyikan semuanya ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan untuk menghindari akibat.",
+              "next": 5126
+            },
+            {
+              "label": "Bawa bukti kembali ke alur utama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s8_b47_2_return"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. Guru lama melemah, tetapi tidak sepenuhnya terbongkar.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 5053
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_b47_2_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. Guru lama lolos, dan mentor yang menyembunyikan semuanya menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "pendiri_kedua_menang"
+            }
+          ]
+        }
+      ],
+      "next": 5053
+    },
+    {
+      "id": 5126,
+      "branch": true,
+      "after": 5050,
+      "act": 47,
+      "title": "Jalur Kursi",
+      "place": "Kursi Wali",
+      "time": "Hari 1226",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Legiun Bayangan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Mahkota Tanpa Negara — cabang lanjutan dari Perjanjian Nol.",
+      "focus": "Jalur Kursi: Kursi yang menunggu",
+      "caseNote": "Cabang Jalur Kursi: kursi wali tanpa pembubaran.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Jalur Kursi membuka Kursi yang menunggu. Di sini, setiap langkah memperbesar risiko terhadap kursi wali tanpa pembubaran."
+        },
+        {
+          "who": "wali_mahkota",
+          "text": "Jalur ini bisa membuka Kursi yang menunggu, tetapi juga memperbesar kursi wali tanpa pembubaran."
+        },
+        {
+          "who": "you",
+          "text": "Kita susuri Kursi yang menunggu sampai ujung, lalu kita bawa hasilnya kembali ke pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut menyusuri Kursi yang menunggu.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s8_b47_3_path"
+              ],
+              "outcome": "Jalur Kursi yang menunggu terbuka. Kau menemukan bukti baru, tetapi kursi wali tanpa pembubaran ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan untuk menghindari akibat.",
+              "next": 5127
+            },
+            {
+              "label": "Bawa bukti kembali ke alur utama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s8_b47_3_return"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. Kursi yang menunggu melemah, tetapi tidak sepenuhnya terbongkar.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 5054
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_b47_3_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. Kursi yang menunggu lolos, dan kursi wali tanpa pembubaran menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "kursi_wali_diambil"
+            }
+          ]
+        }
+      ],
+      "next": 5054
+    },
+    {
+      "id": 5127,
+      "branch": true,
+      "after": 5050,
+      "act": 47,
+      "title": "Jalur Ujian",
+      "place": "Ruang Ujian",
+      "time": "Hari 1226",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Legiun Bayangan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Mahkota Tanpa Negara — cabang lanjutan dari Perjanjian Nol.",
+      "focus": "Jalur Ujian: Ujian protagonis",
+      "caseNote": "Cabang Jalur Ujian: uji kelayakan rahasia.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Jalur Ujian membuka Ujian protagonis. Di sini, setiap langkah memperbesar risiko terhadap uji kelayakan rahasia."
+        },
+        {
+          "who": "wali_mahkota",
+          "text": "Jalur ini bisa membuka Ujian protagonis, tetapi juga memperbesar uji kelayakan rahasia."
+        },
+        {
+          "who": "you",
+          "text": "Kita susuri Ujian protagonis sampai ujung, lalu kita bawa hasilnya kembali ke pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut menyusuri Ujian protagonis.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s8_b47_4_path"
+              ],
+              "outcome": "Jalur Ujian protagonis terbuka. Kau menemukan bukti baru, tetapi uji kelayakan rahasia ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan untuk menghindari akibat.",
+              "next": 5056
+            },
+            {
+              "label": "Bawa bukti kembali ke alur utama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s8_b47_4_return"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. Ujian protagonis melemah, tetapi tidak sepenuhnya terbongkar.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 5056
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_b47_4_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. Ujian protagonis lolos, dan uji kelayakan rahasia menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "uji_gagal"
+            }
+          ]
+        }
+      ],
+      "next": 5056
+    },
+    {
+      "id": 5128,
+      "branch": true,
+      "after": 5058,
+      "act": 48,
+      "title": "Jalur Konstitusi",
+      "place": "Mahkamah Konstitusi",
+      "time": "Hari 1258",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Pemilu",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Mahkota Tanpa Negara — cabang lanjutan dari Perjanjian Nol.",
+      "focus": "Jalur Konstitusi: Dua konstitusi",
+      "caseNote": "Cabang Jalur Konstitusi: pasal tandingan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Jalur Konstitusi membuka Dua konstitusi. Di sini, setiap langkah memperbesar risiko terhadap pasal tandingan."
+        },
+        {
+          "who": "arsip",
+          "text": "Jalur ini bisa membuka Dua konstitusi, tetapi juga memperbesar pasal tandingan."
+        },
+        {
+          "who": "you",
+          "text": "Kita susuri Dua konstitusi sampai ujung, lalu kita bawa hasilnya kembali ke pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut menyusuri Dua konstitusi.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s8_b48_1_path"
+              ],
+              "outcome": "Jalur Dua konstitusi terbuka. Kau menemukan bukti baru, tetapi pasal tandingan ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan untuk menghindari akibat.",
+              "next": 5129
+            },
+            {
+              "label": "Bawa bukti kembali ke alur utama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s8_b48_1_return"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. Dua konstitusi melemah, tetapi tidak sepenuhnya terbongkar.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 5060
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_b48_1_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. Dua konstitusi lolos, dan pasal tandingan menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "perang_saudara"
+            }
+          ]
+        }
+      ],
+      "next": 5060
+    },
+    {
+      "id": 5129,
+      "branch": true,
+      "after": 5058,
+      "act": 48,
+      "title": "Jalur Kabinet",
+      "place": "Istana Kembar",
+      "time": "Hari 1258",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Pemilu",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Mahkota Tanpa Negara — cabang lanjutan dari Perjanjian Nol.",
+      "focus": "Jalur Kabinet: Kabinet kembar",
+      "caseNote": "Cabang Jalur Kabinet: kabinet tandingan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Jalur Kabinet membuka Kabinet kembar. Di sini, setiap langkah memperbesar risiko terhadap kabinet tandingan."
+        },
+        {
+          "who": "arsip",
+          "text": "Jalur ini bisa membuka Kabinet kembar, tetapi juga memperbesar kabinet tandingan."
+        },
+        {
+          "who": "you",
+          "text": "Kita susuri Kabinet kembar sampai ujung, lalu kita bawa hasilnya kembali ke pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut menyusuri Kabinet kembar.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s8_b48_2_path"
+              ],
+              "outcome": "Jalur Kabinet kembar terbuka. Kau menemukan bukti baru, tetapi kabinet tandingan ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan untuk menghindari akibat.",
+              "next": 5130
+            },
+            {
+              "label": "Bawa bukti kembali ke alur utama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s8_b48_2_return"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. Kabinet kembar melemah, tetapi tidak sepenuhnya terbongkar.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 5061
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_b48_2_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. Kabinet kembar lolos, dan kabinet tandingan menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "konstitusi_kembar_menang"
+            }
+          ]
+        }
+      ],
+      "next": 5061
+    },
+    {
+      "id": 5130,
+      "branch": true,
+      "after": 5058,
+      "act": 48,
+      "title": "Jalur Panglima",
+      "place": "Markas Besar",
+      "time": "Hari 1258",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Pemilu",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Mahkota Tanpa Negara — cabang lanjutan dari Perjanjian Nol.",
+      "focus": "Jalur Panglima: Panglima terbelah",
+      "caseNote": "Cabang Jalur Panglima: militer yang terpecah.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Jalur Panglima membuka Panglima terbelah. Di sini, setiap langkah memperbesar risiko terhadap militer yang terpecah."
+        },
+        {
+          "who": "arsip",
+          "text": "Jalur ini bisa membuka Panglima terbelah, tetapi juga memperbesar militer yang terpecah."
+        },
+        {
+          "who": "you",
+          "text": "Kita susuri Panglima terbelah sampai ujung, lalu kita bawa hasilnya kembali ke pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut menyusuri Panglima terbelah.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s8_b48_3_path"
+              ],
+              "outcome": "Jalur Panglima terbelah terbuka. Kau menemukan bukti baru, tetapi militer yang terpecah ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan untuk menghindari akibat.",
+              "next": 5131
+            },
+            {
+              "label": "Bawa bukti kembali ke alur utama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s8_b48_3_return"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. Panglima terbelah melemah, tetapi tidak sepenuhnya terbongkar.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 5062
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_b48_3_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. Panglima terbelah lolos, dan militer yang terpecah menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "pasal_mahkota_lolos"
+            }
+          ]
+        }
+      ],
+      "next": 5062
+    },
+    {
+      "id": 5131,
+      "branch": true,
+      "after": 5058,
+      "act": 48,
+      "title": "Jalur Referendum",
+      "place": "Kantor Referendum",
+      "time": "Hari 1258",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Pemilu",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Mahkota Tanpa Negara — cabang lanjutan dari Perjanjian Nol.",
+      "focus": "Jalur Referendum: Referendum darurat",
+      "caseNote": "Cabang Jalur Referendum: pemungutan suara tergesa-gesa.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Jalur Referendum membuka Referendum darurat. Di sini, setiap langkah memperbesar risiko terhadap pemungutan suara tergesa-gesa."
+        },
+        {
+          "who": "arsip",
+          "text": "Jalur ini bisa membuka Referendum darurat, tetapi juga memperbesar pemungutan suara tergesa-gesa."
+        },
+        {
+          "who": "you",
+          "text": "Kita susuri Referendum darurat sampai ujung, lalu kita bawa hasilnya kembali ke pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut menyusuri Referendum darurat.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s8_b48_4_path"
+              ],
+              "outcome": "Jalur Referendum darurat terbuka. Kau menemukan bukti baru, tetapi pemungutan suara tergesa-gesa ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan untuk menghindari akibat.",
+              "next": 5064
+            },
+            {
+              "label": "Bawa bukti kembali ke alur utama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s8_b48_4_return"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. Referendum darurat melemah, tetapi tidak sepenuhnya terbongkar.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 5064
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_b48_4_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. Referendum darurat lolos, dan pemungutan suara tergesa-gesa menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "kabinet_bayangan_menang"
+            }
+          ]
+        }
+      ],
+      "next": 5064
+    },
+    {
+      "id": 5132,
+      "branch": true,
+      "after": 5066,
+      "act": 49,
+      "title": "Jalur Undangan",
+      "place": "Aula Dunia",
+      "time": "Hari 1290",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Pendiri Kedua",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Mahkota Tanpa Negara — cabang lanjutan dari Perjanjian Nol.",
+      "focus": "Jalur Undangan: Undangan dunia",
+      "caseNote": "Cabang Jalur Undangan: meja tanpa korban.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Jalur Undangan membuka Undangan dunia. Di sini, setiap langkah memperbesar risiko terhadap meja tanpa korban."
+        },
+        {
+          "who": "sekjen",
+          "text": "Jalur ini bisa membuka Undangan dunia, tetapi juga memperbesar meja tanpa korban."
+        },
+        {
+          "who": "you",
+          "text": "Kita susuri Undangan dunia sampai ujung, lalu kita bawa hasilnya kembali ke pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut menyusuri Undangan dunia.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s8_b49_1_path"
+              ],
+              "outcome": "Jalur Undangan dunia terbuka. Kau menemukan bukti baru, tetapi meja tanpa korban ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan untuk menghindari akibat.",
+              "next": 5133
+            },
+            {
+              "label": "Bawa bukti kembali ke alur utama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s8_b49_1_return"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. Undangan dunia melemah, tetapi tidak sepenuhnya terbongkar.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 5068
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_b49_1_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. Undangan dunia lolos, dan meja tanpa korban menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "meja_bubar"
+            }
+          ]
+        }
+      ],
+      "next": 5068
+    },
+    {
+      "id": 5133,
+      "branch": true,
+      "after": 5066,
+      "act": 49,
+      "title": "Jalur Duta",
+      "place": "Kantor Duta Korban",
+      "time": "Hari 1290",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Pendiri Kedua",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Mahkota Tanpa Negara — cabang lanjutan dari Perjanjian Nol.",
+      "focus": "Jalur Duta: Duta korban",
+      "caseNote": "Cabang Jalur Duta: wakil korban tanpa kursi.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Jalur Duta membuka Duta korban. Di sini, setiap langkah memperbesar risiko terhadap wakil korban tanpa kursi."
+        },
+        {
+          "who": "sekjen",
+          "text": "Jalur ini bisa membuka Duta korban, tetapi juga memperbesar wakil korban tanpa kursi."
+        },
+        {
+          "who": "you",
+          "text": "Kita susuri Duta korban sampai ujung, lalu kita bawa hasilnya kembali ke pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut menyusuri Duta korban.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s8_b49_2_path"
+              ],
+              "outcome": "Jalur Duta korban terbuka. Kau menemukan bukti baru, tetapi wakil korban tanpa kursi ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan untuk menghindari akibat.",
+              "next": 5134
+            },
+            {
+              "label": "Bawa bukti kembali ke alur utama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s8_b49_2_return"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. Duta korban melemah, tetapi tidak sepenuhnya terbongkar.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 5069
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_b49_2_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. Duta korban lolos, dan wakil korban tanpa kursi menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "veto_mahkota_menang"
+            }
+          ]
+        }
+      ],
+      "next": 5069
+    },
+    {
+      "id": 5134,
+      "branch": true,
+      "after": 5066,
+      "act": 49,
+      "title": "Jalur Perusahaan",
+      "place": "Markas Korporasi",
+      "time": "Hari 1290",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Pendiri Kedua",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Mahkota Tanpa Negara — cabang lanjutan dari Perjanjian Nol.",
+      "focus": "Jalur Perusahaan: Perusahaan tanpa negara",
+      "caseNote": "Cabang Jalur Perusahaan: korporasi lintas negara.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Jalur Perusahaan membuka Perusahaan tanpa negara. Di sini, setiap langkah memperbesar risiko terhadap korporasi lintas negara."
+        },
+        {
+          "who": "sekjen",
+          "text": "Jalur ini bisa membuka Perusahaan tanpa negara, tetapi juga memperbesar korporasi lintas negara."
+        },
+        {
+          "who": "you",
+          "text": "Kita susuri Perusahaan tanpa negara sampai ujung, lalu kita bawa hasilnya kembali ke pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut menyusuri Perusahaan tanpa negara.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s8_b49_3_path"
+              ],
+              "outcome": "Jalur Perusahaan tanpa negara terbuka. Kau menemukan bukti baru, tetapi korporasi lintas negara ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan untuk menghindari akibat.",
+              "next": 5135
+            },
+            {
+              "label": "Bawa bukti kembali ke alur utama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s8_b49_3_return"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. Perusahaan tanpa negara melemah, tetapi tidak sepenuhnya terbongkar.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 5070
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_b49_3_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. Perusahaan tanpa negara lolos, dan korporasi lintas negara menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "perusahaan_menang"
+            }
+          ]
+        }
+      ],
+      "next": 5070
+    },
+    {
+      "id": 5135,
+      "branch": true,
+      "after": 5066,
+      "act": 49,
+      "title": "Jalur Bukti",
+      "place": "Ruang Bukti",
+      "time": "Hari 1290",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Pendiri Kedua",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Mahkota Tanpa Negara — cabang lanjutan dari Perjanjian Nol.",
+      "focus": "Jalur Bukti: Bukti dari luar",
+      "caseNote": "Cabang Jalur Bukti: arsip asing.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Jalur Bukti membuka Bukti dari luar. Di sini, setiap langkah memperbesar risiko terhadap arsip asing."
+        },
+        {
+          "who": "sekjen",
+          "text": "Jalur ini bisa membuka Bukti dari luar, tetapi juga memperbesar arsip asing."
+        },
+        {
+          "who": "you",
+          "text": "Kita susuri Bukti dari luar sampai ujung, lalu kita bawa hasilnya kembali ke pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut menyusuri Bukti dari luar.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s8_b49_4_path"
+              ],
+              "outcome": "Jalur Bukti dari luar terbuka. Kau menemukan bukti baru, tetapi arsip asing ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan untuk menghindari akibat.",
+              "next": 5072
+            },
+            {
+              "label": "Bawa bukti kembali ke alur utama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s8_b49_4_return"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. Bukti dari luar melemah, tetapi tidak sepenuhnya terbongkar.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 5072
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_b49_4_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. Bukti dari luar lolos, dan arsip asing menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "dunia_terbelah"
+            }
+          ]
+        }
+      ],
+      "next": 5072
+    },
+    {
+      "id": 5136,
+      "branch": true,
+      "after": 5074,
+      "act": 50,
+      "title": "Jalur Kota",
+      "place": "Kota Tanpa Nama",
+      "time": "Hari 1322",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Tandingan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Mahkota Tanpa Negara — cabang lanjutan dari Perjanjian Nol.",
+      "focus": "Jalur Kota: Kota yang kosong",
+      "caseNote": "Cabang Jalur Kota: kota tanpa warga.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Jalur Kota membuka Kota yang kosong. Di sini, setiap langkah memperbesar risiko terhadap kota tanpa warga."
+        },
+        {
+          "who": "wali_mahkota",
+          "text": "Jalur ini bisa membuka Kota yang kosong, tetapi juga memperbesar kota tanpa warga."
+        },
+        {
+          "who": "you",
+          "text": "Kita susuri Kota yang kosong sampai ujung, lalu kita bawa hasilnya kembali ke pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut menyusuri Kota yang kosong.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s8_b50_1_path"
+              ],
+              "outcome": "Jalur Kota yang kosong terbuka. Kau menemukan bukti baru, tetapi kota tanpa warga ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan untuk menghindari akibat.",
+              "next": 5137
+            },
+            {
+              "label": "Bawa bukti kembali ke alur utama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s8_b50_1_return"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. Kota yang kosong melemah, tetapi tidak sepenuhnya terbongkar.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 5076
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_b50_1_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. Kota yang kosong lolos, dan kota tanpa warga menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "mahkota_tetap_hidup"
+            }
+          ]
+        }
+      ],
+      "next": 5076
+    },
+    {
+      "id": 5137,
+      "branch": true,
+      "after": 5074,
+      "act": 50,
+      "title": "Jalur Ruang",
+      "place": "Ruang Tanpa Nama",
+      "time": "Hari 1322",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Tandingan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Mahkota Tanpa Negara — cabang lanjutan dari Perjanjian Nol.",
+      "focus": "Jalur Ruang: Ruang tanpa nama",
+      "caseNote": "Cabang Jalur Ruang: ruang rapat tanpa catatan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Jalur Ruang membuka Ruang tanpa nama. Di sini, setiap langkah memperbesar risiko terhadap ruang rapat tanpa catatan."
+        },
+        {
+          "who": "wali_mahkota",
+          "text": "Jalur ini bisa membuka Ruang tanpa nama, tetapi juga memperbesar ruang rapat tanpa catatan."
+        },
+        {
+          "who": "you",
+          "text": "Kita susuri Ruang tanpa nama sampai ujung, lalu kita bawa hasilnya kembali ke pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut menyusuri Ruang tanpa nama.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s8_b50_2_path"
+              ],
+              "outcome": "Jalur Ruang tanpa nama terbuka. Kau menemukan bukti baru, tetapi ruang rapat tanpa catatan ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan untuk menghindari akibat.",
+              "next": 5138
+            },
+            {
+              "label": "Bawa bukti kembali ke alur utama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s8_b50_2_return"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. Ruang tanpa nama melemah, tetapi tidak sepenuhnya terbongkar.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 5077
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_b50_2_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. Ruang tanpa nama lolos, dan ruang rapat tanpa catatan menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "wali_terakhir_menang"
+            }
+          ]
+        }
+      ],
+      "next": 5077
+    },
+    {
+      "id": 5138,
+      "branch": true,
+      "after": 5074,
+      "act": 50,
+      "title": "Jalur Pintu",
+      "place": "Sepuluh Pintu",
+      "time": "Hari 1322",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Tandingan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Mahkota Tanpa Negara — cabang lanjutan dari Perjanjian Nol.",
+      "focus": "Jalur Pintu: Sepuluh pintu",
+      "caseNote": "Cabang Jalur Pintu: pilihan yang semuanya milik mahkota.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Jalur Pintu membuka Sepuluh pintu. Di sini, setiap langkah memperbesar risiko terhadap pilihan yang semuanya milik mahkota."
+        },
+        {
+          "who": "wali_mahkota",
+          "text": "Jalur ini bisa membuka Sepuluh pintu, tetapi juga memperbesar pilihan yang semuanya milik mahkota."
+        },
+        {
+          "who": "you",
+          "text": "Kita susuri Sepuluh pintu sampai ujung, lalu kita bawa hasilnya kembali ke pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut menyusuri Sepuluh pintu.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s8_b50_3_path"
+              ],
+              "outcome": "Jalur Sepuluh pintu terbuka. Kau menemukan bukti baru, tetapi pilihan yang semuanya milik mahkota ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan untuk menghindari akibat.",
+              "next": 5139
+            },
+            {
+              "label": "Bawa bukti kembali ke alur utama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s8_b50_3_return"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. Sepuluh pintu melemah, tetapi tidak sepenuhnya terbongkar.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 5078
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_b50_3_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. Sepuluh pintu lolos, dan pilihan yang semuanya milik mahkota menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "peradaban_bubar"
+            }
+          ]
+        }
+      ],
+      "next": 5078
+    },
+    {
+      "id": 5139,
+      "branch": true,
+      "after": 5074,
+      "act": 50,
+      "title": "Jalur Fajar",
+      "place": "Teras Fajar",
+      "time": "Hari 1322",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Konstitusi Tandingan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Mahkota Tanpa Negara — cabang lanjutan dari Perjanjian Nol.",
+      "focus": "Jalur Fajar: Fajar hukum",
+      "caseNote": "Cabang Jalur Fajar: janji tanpa proses.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Jalur Fajar membuka Fajar hukum. Di sini, setiap langkah memperbesar risiko terhadap janji tanpa proses."
+        },
+        {
+          "who": "wali_mahkota",
+          "text": "Jalur ini bisa membuka Fajar hukum, tetapi juga memperbesar janji tanpa proses."
+        },
+        {
+          "who": "you",
+          "text": "Kita susuri Fajar hukum sampai ujung, lalu kita bawa hasilnya kembali ke pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut menyusuri Fajar hukum.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s8_b50_4_path"
+              ],
+              "outcome": "Jalur Fajar hukum terbuka. Kau menemukan bukti baru, tetapi janji tanpa proses ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan untuk menghindari akibat.",
+              "next": 5079
+            },
+            {
+              "label": "Bawa bukti kembali ke alur utama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s8_b50_4_return"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. Fajar hukum melemah, tetapi tidak sepenuhnya terbongkar.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 5079
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s8_b50_4_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. Fajar hukum lolos, dan janji tanpa proses menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "fajar_gelap"
+            }
+          ]
+        }
+      ],
+      "next": 5079
     }
   ],
   "epilogue": {
@@ -57594,8 +67018,68 @@ window.VN_DATA = {
         "requires": "saga5_final"
       },
       {
+        "who": "narrator",
+        "text": "Kota Nol kini punya pengadilan kecil di pasar. Tidak ada mahkota yang memutus, hanya meja, kursi, dan orang yang mau mendengar.",
+        "requires": "saga6_final"
+      },
+      {
+        "who": "jaring",
+        "text": "Saya dulu hanya mengambil karcis. Sekarang cucu saya belajar bahwa karcis bisa menjadi bukti, bukan alasan untuk diusir.",
+        "requires": "saga6_final"
+      },
+      {
+        "who": "rina",
+        "text": "Anak-anak di Suka Maju belajar bahwa aturan bisa diubah. Yang penting adalah siapa yang mau datang ke rapat dan bertanya.",
+        "requires": "saga6_final"
+      },
+      {
+        "who": "amara",
+        "text": "Dunia masih penuh orang yang ingin menjadi penjaga terakhir. Bedanya, sekarang ada lebih banyak orang yang tahu cara memeriksa.",
+        "requires": "saga6_final"
+      },
+      {
+        "who": "sena",
+        "text": "Aku menyembunyikan sejarah karena takut kau mengulanginya. Kau membuka sejarah itu dan memilih tidak mengulanginya. Itu cukup.",
+        "requires": "saga6_final"
+      },
+      {
+        "who": "wali_mahkota",
+        "text": "Aku percaya manusia terlalu cepat berubah. Kau membuktikan bahwa manusia juga bisa membangun pengawasan yang lebih lambat dari nafsunya.",
+        "requires": "saga6_final"
+      },
+      {
+        "who": "pendiri2",
+        "text": "Aku menulis konstitusi karena takut kekacauan. Aku lupa bahwa ketertiban tanpa koreksi adalah kekacauan yang rapi.",
+        "requires": "saga6_final"
+      },
+      {
+        "who": "ratu",
+        "text": "Aku hanya ingin punya suara. Sekarang aku tahu suara tidak diberikan oleh panggung; ia dibangun oleh orang yang berani bertanya.",
+        "requires": "saga6_final"
+      },
+      {
+        "who": "arbiter",
+        "text": "Saya tidak lagi memutus. Saya menyimpan catatan, mengingatkan tenggat, dan membuka data. Itu pekerjaan yang cukup.",
+        "requires": "saga6_final"
+      },
+      {
         "who": "you",
-        "text": "Tidak ada hakim terakhir. Hanya orang-orang yang harus terus memeriksa."
+        "text": "Kita tidak menciptakan dunia tanpa kekuasaan. Kita menciptakan dunia di mana kekuasaan harus bisa dipertanyakan.",
+        "requires": "saga6_final"
+      },
+      {
+        "who": "narrator",
+        "text": "Di meja Jaksa Agung, tidak ada kursi terakhir. Hanya jendela yang terbuka, dan pekerjaan yang harus dijaga esok hari.",
+        "requires": "saga6_final"
+      },
+      {
+        "who": "narrator",
+        "text": "Mahkota tanpa negara tidak hilang karena satu putusan. Ia hidup dalam kebiasaan orang yang lebih suka diperintah daripada ikut memeriksa.",
+        "requires": "saga6_final"
+      },
+      {
+        "who": "you",
+        "text": "Tidak ada mahkota terakhir. Hanya orang-orang yang harus terus memeriksa."
       },
       {
         "who": "narrator",
@@ -58371,7 +67855,7 @@ window.VN_DATA = {
   ],
   "end": {
     "kicker": "Rapor Karier · Visual Novel",
-    "closing": "Dari karcis pasar sampai meja Perjanjian Nol, setiap berkas mengajarkan hal yang sama: hukum tidak diselamatkan oleh satu hakim terakhir, tetapi oleh cukup banyak orang yang mau memeriksa keputusan. Kekuasaan boleh berpindah; pertanggungjawabannya tidak boleh hilang.",
+    "closing": "Dari karcis pasar sampai mahkota tanpa negara, setiap berkas mengajarkan hal yang sama: hukum tidak diselamatkan oleh satu penjaga terakhir, tetapi oleh cukup banyak orang yang mau memeriksa keputusan. Kekuasaan boleh berpindah; pertanggungjawabannya tidak boleh hilang.",
     "ranks": [
       {
         "minPct": 0.9,
@@ -58395,6 +67879,399 @@ window.VN_DATA = {
       }
     ],
     "endings": [
+      {
+        "id": "peradaban_hukum",
+        "name": "Peradaban Hukum",
+        "minPct": 0.55,
+        "minIntegrity": 80,
+        "requiresFlags": [
+          "saga6_final",
+          "human_civilization",
+          "citizen_constitution",
+          "crown_abolished"
+        ],
+        "desc": "Konstituante rakyat dibentuk. Mahkota dibubarkan, asetnya dikembalikan, dan pengawasan hukum menjadi pekerjaan publik. Dunia belum adil, tetapi tidak ada lagi kekuasaan yang tidak bisa dipertanyakan."
+      },
+      {
+        "id": "mahkota_dibubarkan",
+        "name": "Mahkota Dibubarkan",
+        "minPct": 0.45,
+        "minIntegrity": 65,
+        "requiresFlags": [
+          "saga6_final",
+          "crown_dissolved",
+          "sovereign_return"
+        ],
+        "desc": "Mahkota dibubarkan dan aset dibagi kepada negara. Kedaulatan menang, tetapi perusahaan lintas negara kembali beroperasi tanpa aturan bersama."
+      },
+      {
+        "id": "negara_kembar",
+        "name": "Negara Kembar",
+        "minPct": 0.35,
+        "requiresFlags": [
+          "saga6_final",
+          "twin_state",
+          "federal_pact"
+        ],
+        "desc": "Negara kembar diakui sebagai federasi. Dua sistem hukum disatukan, tetapi perbedaan wilayah tetap menghasilkan ketidakadilan baru."
+      },
+      {
+        "id": "kursi_wali",
+        "name": "Kursi Wali",
+        "minPct": 0.3,
+        "requiresFlags": [
+          "saga6_final",
+          "guardian_seat",
+          "veto_kept"
+        ],
+        "desc": "Protagonis duduk di kursi Wali. Reformasi berjalan cepat, tetapi veto tetap dipegang satu orang. Mahkota berubah nama, bukan sifat."
+      },
+      {
+        "id": "konstitusi_rakyat8",
+        "name": "Konstitusi Rakyat",
+        "minPct": 0.35,
+        "requiresFlags": [
+          "saga6_final",
+          "people_constitution8",
+          "global_assembly8"
+        ],
+        "desc": "Majelis rakyat global dibentuk. Proses lambat dan penuh perdebatan, tetapi tidak ada satu pihak yang memiliki hukum."
+      },
+      {
+        "id": "tribunal_mahkota",
+        "name": "Tribunal Mahkota",
+        "minPct": 0.4,
+        "requiresFlags": [
+          "saga6_final",
+          "crown_tribunal",
+          "victim_seat"
+        ],
+        "desc": "Tribunal internasional mengadili mahkota. Korban mendapat kursi, tetapi beberapa negara besar menolak yurisdiksi."
+      },
+      {
+        "id": "damai_mahkota",
+        "name": "Damai Mahkota",
+        "minPct": 0.25,
+        "requiresFlags": [
+          "saga6_final",
+          "crown_peace",
+          "negotiated_transition8"
+        ],
+        "desc": "Transisi damai disepakati. Sebagian aset dialihkan, tetapi Wali dan pendiri tetap bebas dan jaringan berganti nama."
+      },
+      {
+        "id": "perang_mahkota",
+        "name": "Perang Mahkota",
+        "minPct": 0.1,
+        "requiresFlags": [
+          "saga6_final",
+          "crown_war",
+          "force_used"
+        ],
+        "desc": "Mahkota dihancurkan dengan kekuatan negara. Jaringan runtuh, tetapi lembaga publik ikut terluka dan darurat diperpanjang."
+      },
+      {
+        "id": "kebenaran_mahkota",
+        "name": "Kebenaran Mahkota",
+        "minPct": 0.2,
+        "requiresFlags": [
+          "saga6_final",
+          "crown_truth",
+          "full_archive8"
+        ],
+        "desc": "Seluruh arsip mahkota dibuka. Dunia melihat dua abad kekuasaan, tetapi beberapa saksi membayar harga kebenaran itu."
+      },
+      {
+        "id": "dunia_tanpa_mahkota",
+        "name": "Dunia Tanpa Mahkota",
+        "minPct": 0.05,
+        "requiresFlags": [
+          "saga6_final",
+          "world_without_crown",
+          "global_void"
+        ],
+        "desc": "Semua institusi global dibubarkan. Dunia bebas dari mahkota, tetapi layanan dasar dan kerja sama lintas negara lumpuh."
+      },
+      {
+        "id": "kantor_disegel",
+        "name": "Kantor yang Disegel",
+        "early": true,
+        "minPct": 0,
+        "desc": "Berkas 000 disegel, tetapi biro rahasia berpindah ke gedung lain sebelum audit selesai."
+      },
+      {
+        "id": "jaksa_hilang",
+        "name": "Jaksa yang Hilang",
+        "early": true,
+        "minPct": 0,
+        "desc": "Jaksa yang menemukan lantai itu hilang dari daftar pegawai, dan keluarganya tidak pernah mendapat penjelasan."
+      },
+      {
+        "id": "anggaran_hantu",
+        "name": "Anggaran Hantu",
+        "early": true,
+        "minPct": 0,
+        "desc": "Dana biro rahasia tetap mengalir lewat pos bantuan bencana yang tidak pernah diaudit."
+      },
+      {
+        "id": "biro_tetap",
+        "name": "Biro yang Tetap",
+        "early": true,
+        "minPct": 0,
+        "desc": "Biro Ketujuh dibubarkan di atas kertas, lalu hidup kembali sebagai unit konsultasi hukum tanpa pengawasan."
+      },
+      {
+        "id": "kota_terbelah",
+        "name": "Kota yang Terbelah",
+        "early": true,
+        "minPct": 0,
+        "desc": "Pagar diperkuat. Warga yang tinggal di tengah tidak lagi tahu kota mana yang mengurus mereka."
+      },
+      {
+        "id": "paspor_kembar_palsu",
+        "name": "Paspor Palsu",
+        "early": true,
+        "minPct": 0,
+        "desc": "Identitas ganda dibekukan. Ribuan warga kehilangan layanan karena dokumen mereka dianggap tidak sah."
+      },
+      {
+        "id": "ekstradisi_gagal",
+        "name": "Ekstradisi yang Gagal",
+        "early": true,
+        "minPct": 0,
+        "desc": "Kasus mayat perbatasan diserahkan ke kota yang salah. Keluarga korban tidak pernah mendapat putusan."
+      },
+      {
+        "id": "kota_swasta",
+        "name": "Kota Swasta",
+        "early": true,
+        "minPct": 0,
+        "desc": "Gubernur menandatangani piagam kota swasta. Layanan publik berpindah ke perusahaan, dan warga menjadi pelanggan."
+      },
+      {
+        "id": "mahkamah_menang",
+        "name": "Mahkamah yang Menang",
+        "early": true,
+        "minPct": 0,
+        "desc": "Mahkamah bayangan tetap berjalan. Perusahaan memakai putusannya untuk menyita aset tanpa pengadilan negara."
+      },
+      {
+        "id": "hakim_bayangan",
+        "name": "Hakim Bayangan",
+        "early": true,
+        "minPct": 0,
+        "desc": "Hakim bayangan tetap memutus. Tidak ada yang tahu siapa mereka, dan tidak ada yang bisa mengajukan banding."
+      },
+      {
+        "id": "warrant_salah",
+        "name": "Warrant yang Salah",
+        "early": true,
+        "minPct": 0,
+        "desc": "Surat panggilan salah alamat. Seorang warga biasa ditahan, sementara target sebenarnya keluar negeri."
+      },
+      {
+        "id": "klausul_menang",
+        "name": "Klausul yang Menang",
+        "early": true,
+        "minPct": 0,
+        "desc": "Klausul Mahkota tetap berlaku. Setiap kontrak negara membawa pengadilan bayangan sebagai penentu akhir."
+      },
+      {
+        "id": "default_nasional",
+        "name": "Default Nasional",
+        "early": true,
+        "minPct": 0,
+        "desc": "Utang tetap dibayar. Anggaran pendidikan dan kesehatan dipotong, dan bank mahkota memperoleh jaminan aset negara."
+      },
+      {
+        "id": "bank_menang",
+        "name": "Bank yang Menang",
+        "early": true,
+        "minPct": 0,
+        "desc": "Bank mahkota tetap menguasai rekening negara. Setiap kebijakan harus melewati persetujuan direksi."
+      },
+      {
+        "id": "dana_hilang",
+        "name": "Dana yang Hilang",
+        "early": true,
+        "minPct": 0,
+        "desc": "Dana talangan masuk, lalu berpindah ke perusahaan cangkang. Rakyat tetap menanggung utangnya."
+      },
+      {
+        "id": "kedaulatan_dijual",
+        "name": "Kedaulatan Dijual",
+        "early": true,
+        "minPct": 0,
+        "desc": "Aset strategis diserahkan sebagai jaminan. Negara tetap merdeka di atas kertas, tetapi tidak di neraca."
+      },
+      {
+        "id": "legiun_bayangan_menang",
+        "name": "Legiun yang Menang",
+        "early": true,
+        "minPct": 0,
+        "desc": "Kontrak diperpanjang. Pasukan swasta tetap menjaga instalasi negara dan mulai menentukan siapa yang boleh masuk."
+      },
+      {
+        "id": "kudeta_gagal",
+        "name": "Kudeta yang Gagal",
+        "early": true,
+        "minPct": 0,
+        "desc": "Latihan dihentikan, tetapi unit lain sudah bergerak. Kudeta gagal, dan negara masuk darurat militer."
+      },
+      {
+        "id": "drone_jatuh",
+        "name": "Drone yang Jatuh",
+        "early": true,
+        "minPct": 0,
+        "desc": "Drone jatuh di permukiman. Tidak ada korban jiwa, tetapi publik menuntut jawaban yang tidak bisa diberikan."
+      },
+      {
+        "id": "dekrit_abadi",
+        "name": "Dekrit Abadi",
+        "early": true,
+        "minPct": 0,
+        "desc": "Dekrit rahasia tetap berlaku. Legiun menjadi bagian resmi aparat, dan pengawasannya hilang di dalam birokrasi."
+      },
+      {
+        "id": "suara_palsu_menang",
+        "name": "Suara Palsu Menang",
+        "early": true,
+        "minPct": 0,
+        "desc": "Surat suara palsu tetap dihitung. Kandidat mahkota menang tipis, dan audit ditutup atas nama stabilitas."
+      },
+      {
+        "id": "kandidat_mati_menang",
+        "name": "Kandidat Mati Menang",
+        "early": true,
+        "minPct": 0,
+        "desc": "Kandidat yang sudah meninggal tetap menang. Partainya mengklaim mandat, dan pemilih tidak punya wakil."
+      },
+      {
+        "id": "ratu_kecil_menang",
+        "name": "Ratu Kecil Menang",
+        "early": true,
+        "minPct": 0,
+        "desc": "Ratu Kecil menang. Ia tersenyum di panggung, tetapi kebijakan ditulis oleh orang yang tidak dipilih siapa pun."
+      },
+      {
+        "id": "komisi_menyerah",
+        "name": "Komisi Menyerah",
+        "early": true,
+        "minPct": 0,
+        "desc": "Komisi menyerah pada tekanan. Penghitungan berjalan, tetapi tidak ada yang percaya hasilnya."
+      },
+      {
+        "id": "wali_mahkota_menang",
+        "name": "Wali Mahkota Menang",
+        "early": true,
+        "minPct": 0,
+        "desc": "Kolegium tetap berjalan. Wali Mahkota memilih pengganti, dan protagonis menjadi bagian dari seleksi berikutnya."
+      },
+      {
+        "id": "pendiri_kedua_menang",
+        "name": "Pendiri Kedua Menang",
+        "early": true,
+        "minPct": 0,
+        "desc": "Guru lama diangkat sebagai pahlawan. Sejarah menutup perannya, dan Kolegium berganti nama."
+      },
+      {
+        "id": "kursi_wali_diambil",
+        "name": "Kursi Wali Diambil",
+        "early": true,
+        "minPct": 0,
+        "desc": "Protagonis duduk di kursi Wali. Reformasi berjalan cepat, tetapi tidak ada yang bisa mencabut mandatnya."
+      },
+      {
+        "id": "uji_gagal",
+        "name": "Ujian yang Gagal",
+        "early": true,
+        "minPct": 0,
+        "desc": "Ujian dinyatakan gagal. Kolegium menutup pintu, dan kandidat lain yang lebih patuh dipilih."
+      },
+      {
+        "id": "perang_saudara",
+        "name": "Perang Saudara",
+        "early": true,
+        "minPct": 0,
+        "desc": "Dua pemerintah mengerahkan pendukung. Bentrokan terjadi, dan kejaksaan kehilangan netralitas."
+      },
+      {
+        "id": "konstitusi_kembar_menang",
+        "name": "Konstitusi Kembar Menang",
+        "early": true,
+        "minPct": 0,
+        "desc": "Dua kabinet berbagi negara. Hukum menjadi lambat, dan warga memilih penguasa berdasarkan wilayah."
+      },
+      {
+        "id": "pasal_mahkota_lolos",
+        "name": "Pasal Mahkota Lolos",
+        "early": true,
+        "minPct": 0,
+        "desc": "Pasal Mahkota tetap berlaku. Darurat diperpanjang, dan mahkota mendapat dasar konstitusional."
+      },
+      {
+        "id": "kabinet_bayangan_menang",
+        "name": "Kabinet Bayangan Menang",
+        "early": true,
+        "minPct": 0,
+        "desc": "Referendum berjalan tanpa daftar pemilih yang bersih. Kabinet bayangan menang dan mengubah konstitusi."
+      },
+      {
+        "id": "meja_bubar",
+        "name": "Meja yang Bubar",
+        "early": true,
+        "minPct": 0,
+        "desc": "Meja bulat bubar tanpa kesepakatan. Dunia kembali ke perjanjian bilateral, dan mahkota tetap hidup."
+      },
+      {
+        "id": "veto_mahkota_menang",
+        "name": "Veto Mahkota Menang",
+        "early": true,
+        "minPct": 0,
+        "desc": "Duta korban diberi kursi tanpa hak veto. Keputusan akhir tetap dipegang mahkota."
+      },
+      {
+        "id": "perusahaan_menang",
+        "name": "Perusahaan Menang",
+        "early": true,
+        "minPct": 0,
+        "desc": "Korporasi mendapat status pengamat penuh. Pajak dan hukumnya ditentukan oleh perjanjian investasi."
+      },
+      {
+        "id": "dunia_terbelah",
+        "name": "Dunia Terbelah",
+        "early": true,
+        "minPct": 0,
+        "desc": "Bukti asing membelah dunia. Sebagian negara mengakui tribunal, sebagian memilih melindungi mahkota."
+      },
+      {
+        "id": "mahkota_tetap_hidup",
+        "name": "Mahkota Abadi",
+        "early": true,
+        "minPct": 0,
+        "desc": "Mahkota berganti nama dan tetap hidup. Kota kosong menjadi markas baru, dan seleksi penguasa berlanjut."
+      },
+      {
+        "id": "wali_terakhir_menang",
+        "name": "Wali Terakhir Menang",
+        "early": true,
+        "minPct": 0,
+        "desc": "Wali terakhir menutup ruang tanpa catatan. Keputusan tetap diambil, tetapi tidak ada yang bisa membuktikannya."
+      },
+      {
+        "id": "peradaban_bubar",
+        "name": "Peradaban yang Bubar",
+        "early": true,
+        "minPct": 0,
+        "desc": "Sepuluh pintu terbuka, tetapi semuanya menuju meja yang sama. Peradaban hukum bubar sebelum lahir."
+      },
+      {
+        "id": "fajar_gelap",
+        "name": "Fajar yang Gelap",
+        "early": true,
+        "minPct": 0,
+        "desc": "Fajar diumumkan dari teras. Publik mendengar janji, tetapi tidak pernah melihat prosesnya."
+      },
       {
         "id": "hukum_manusia",
         "name": "Hukum Manusia",
@@ -61246,7 +71123,7 @@ window.VN_DATA = {
         "desc": "Dewan bayangan menang. Hukum menjadi alat tawar, dan jaringan global menguasai jalur energi, pelayaran, serta keadilan."
       }
     ],
-    "maxScore": 68192
+    "maxScore": 79392
   },
   "references": [
     {
@@ -61925,7 +71802,7 @@ window.VN_DATA = {
       "note": "Kabinet bayangan, konstitusi, kedaulatan, dan warisan institusi."
     }
   ],
-  "mainLength": 445,
+  "mainLength": 525,
   "creator": "Irhas Abdul Rosyid",
   "acts": [
     {
@@ -62082,7 +71959,7 @@ window.VN_DATA = {
       "number": 16,
       "title": "Bibit Lama",
       "motif": "Segel 001 yang kembali",
-      "rank": "Jaksa Agung · Mandat Berkas Dunia",
+      "rank": "Jaksa Agung Republik Indonesia",
       "promote": "Jaksa Agung · Koordinator Satgas Lintas Negara",
       "summary": "Akta 16 · Bibit Lama — berkas kecil yang ternyata ditanam.",
       "saga": 4,
@@ -62123,7 +72000,7 @@ window.VN_DATA = {
       "title": "Meja Terakhir",
       "motif": "Dewan Tujuh dan harga sebuah negara",
       "rank": "Jaksa Agung · Penjaga Kedaulatan Hukum",
-      "promote": "Jaksa Agung · Warisan Keadilan Dunia",
+      "promote": "Jaksa Agung · Arsitek Keadilan Dunia",
       "summary": "Akta 20 · Meja Terakhir — tidak ada kursi yang lebih tinggi, hanya risiko yang lebih besar.",
       "saga": 4,
       "difficulty": "Sangat sulit"
@@ -62132,8 +72009,8 @@ window.VN_DATA = {
       "number": 21,
       "title": "Bara di Perbatasan",
       "motif": "Kabel, pulau, dan tentara bayaran",
-      "rank": "Jaksa Agung · Panglima Penuntutan Darurat",
-      "promote": "Jaksa Agung · Penjaga Kedaulatan Data",
+      "rank": "Jaksa Agung · Arsitek Keadilan Dunia",
+      "promote": "Jaksa Agung · Panglima Penuntutan Darurat",
       "summary": "Akta 21 · Bara di Perbatasan — sabotase kabel membuka jalan bagi pendudukan pulau.",
       "saga": 5,
       "difficulty": "Ekstrem"
@@ -62142,8 +72019,8 @@ window.VN_DATA = {
       "number": 22,
       "title": "Kota Tanpa Negara",
       "motif": "AI, warga tanpa nama, dan data anak",
-      "rank": "Jaksa Agung · Penjaga Kedaulatan Data",
-      "promote": "Jaksa Agung · Negosiator Ekonomi Global",
+      "rank": "Jaksa Agung · Panglima Penuntutan Darurat",
+      "promote": "Jaksa Agung · Penjaga Kedaulatan Data",
       "summary": "Akta 22 · Kota Tanpa Negara — kota swasta menguji batas kedaulatan dan hak warga.",
       "saga": 5,
       "difficulty": "Ekstrem"
@@ -62152,8 +72029,8 @@ window.VN_DATA = {
       "number": 23,
       "title": "Bank Bayangan",
       "motif": "Token, dana pensiun, dan bank kustodian",
-      "rank": "Jaksa Agung · Negosiator Ekonomi Global",
-      "promote": "Jaksa Agung · Komandan Krisis Nasional",
+      "rank": "Jaksa Agung · Penjaga Kedaulatan Data",
+      "promote": "Jaksa Agung · Negosiator Ekonomi Global",
       "summary": "Akta 23 · Bank Bayangan — perang valuta dan dana pensiun menjadi senjata.",
       "saga": 5,
       "difficulty": "Ekstrem"
@@ -62162,8 +72039,8 @@ window.VN_DATA = {
       "number": 24,
       "title": "Perang Tanpa Medan",
       "motif": "Deepfake, ransomware, dan kudeta senyap",
-      "rank": "Jaksa Agung · Komandan Krisis Nasional",
-      "promote": "Jaksa Agung · Penjaga Konstitusi Dunia",
+      "rank": "Jaksa Agung · Negosiator Ekonomi Global",
+      "promote": "Jaksa Agung · Komandan Krisis Nasional",
       "summary": "Akta 24 · Perang Tanpa Medan — negara diserang tanpa satu pun tank masuk.",
       "saga": 5,
       "difficulty": "Ekstrem"
@@ -62172,8 +72049,8 @@ window.VN_DATA = {
       "number": 25,
       "title": "Dewan Tujuh",
       "motif": "Tujuh kursi, pengkhianatan, dan kudeta hukum",
-      "rank": "Jaksa Agung · Penjaga Konstitusi Dunia",
-      "promote": "Jaksa Agung · Arsitek Keadilan Dunia",
+      "rank": "Jaksa Agung · Komandan Krisis Nasional",
+      "promote": "Jaksa Agung · Penjaga Konstitusi Dunia",
       "summary": "Akta 25 · Dewan Tujuh — meja bayangan dan institusi berebut masa depan.",
       "saga": 5,
       "difficulty": "Ekstrem"
@@ -62182,8 +72059,8 @@ window.VN_DATA = {
       "number": 26,
       "title": "Fajar di Atas Dunia",
       "motif": "Tribunal, protocol fajar, dan warisan akhir",
-      "rank": "Jaksa Agung · Arsitek Keadilan Dunia",
-      "promote": "Jaksa Agung · Warisan Keadilan Dunia",
+      "rank": "Jaksa Agung · Penjaga Konstitusi Dunia",
+      "promote": "Jaksa Agung · Ketua Satgas Berkas Nol",
       "summary": "Akta 26 · Fajar di Atas Dunia — tidak ada kursi lebih tinggi, hanya pilihan yang lebih berat.",
       "saga": 5,
       "difficulty": "Ekstrem"
@@ -62252,8 +72129,8 @@ window.VN_DATA = {
       "number": 33,
       "title": "Kota Tanpa Hukum",
       "motif": "Pengadilan otomatis, karcis, dan Perjanjian Nol",
-      "rank": "Jaksa Agung · Ketua Delegasi Perjanjian Nol",
-      "promote": "Jaksa Agung · Kurator Konvensi Dunia",
+      "rank": "Jaksa Agung · Penjaga Terakhir",
+      "promote": "Jaksa Agung · Ketua Delegasi Perjanjian Nol",
       "summary": "Akta 33 · Kota Tanpa Hukum — perkara kecil membuka sistem yang memutus tanpa hakim.",
       "saga": 7,
       "difficulty": "Puncak"
@@ -62262,8 +72139,8 @@ window.VN_DATA = {
       "number": 34,
       "title": "Konvensi Dunia",
       "motif": "Kursi, pasal darurat, dan lobi korporasi",
-      "rank": "Jaksa Agung · Kurator Konvensi Dunia",
-      "promote": "Jaksa Agung · Penjaga Konstitusi Bumi",
+      "rank": "Jaksa Agung · Ketua Delegasi Perjanjian Nol",
+      "promote": "Jaksa Agung · Kurator Konvensi Dunia",
       "summary": "Akta 34 · Konvensi Dunia — dunia menulis konstitusi, dan setiap pasal punya harga.",
       "saga": 7,
       "difficulty": "Puncak"
@@ -62272,8 +72149,8 @@ window.VN_DATA = {
       "number": 35,
       "title": "Rahim Data",
       "motif": "Data masa kecil, kembaran digital, dan tombol mati",
-      "rank": "Jaksa Agung · Penjaga Konstitusi Bumi",
-      "promote": "Jaksa Agung · Penuntut Kejahatan Bio",
+      "rank": "Jaksa Agung · Kurator Konvensi Dunia",
+      "promote": "Jaksa Agung · Penjaga Konstitusi Bumi",
       "summary": "Akta 35 · Rahim Data — sistem belajar dari hidup manusia, termasuk protagonis.",
       "saga": 7,
       "difficulty": "Puncak"
@@ -62282,8 +72159,8 @@ window.VN_DATA = {
       "number": 36,
       "title": "Pasar Nyawa",
       "motif": "Genetika, organ, darah, dan harga hidup",
-      "rank": "Jaksa Agung · Penuntut Kejahatan Bio",
-      "promote": "Jaksa Agung · Penuntut Yurisdiksi Orbit",
+      "rank": "Jaksa Agung · Penjaga Konstitusi Bumi",
+      "promote": "Jaksa Agung · Penuntut Kejahatan Bio",
       "summary": "Akta 36 · Pasar Nyawa — tubuh menjadi komoditas dan hidup dihitung dengan harga.",
       "saga": 7,
       "difficulty": "Puncak"
@@ -62292,8 +72169,8 @@ window.VN_DATA = {
       "number": 37,
       "title": "Negara di Orbit",
       "motif": "Koloni, oksigen, asteroid, dan kewarganegaraan",
-      "rank": "Jaksa Agung · Penuntut Yurisdiksi Orbit",
-      "promote": "Jaksa Agung · Penjaga Darurat Konstitusi",
+      "rank": "Jaksa Agung · Penuntut Kejahatan Bio",
+      "promote": "Jaksa Agung · Penuntut Yurisdiksi Orbit",
       "summary": "Akta 37 · Negara di Orbit — hukum harus sampai ke tempat yang belum punya negara.",
       "saga": 7,
       "difficulty": "Puncak Akhir"
@@ -62302,8 +72179,8 @@ window.VN_DATA = {
       "number": 38,
       "title": "Pasal Nol",
       "motif": "Darurat, pemilu, militer, dan dua pemerintah",
-      "rank": "Jaksa Agung · Penjaga Darurat Konstitusi",
-      "promote": "Jaksa Agung · Penuntut Pendiri",
+      "rank": "Jaksa Agung · Penuntut Yurisdiksi Orbit",
+      "promote": "Jaksa Agung · Penjaga Darurat Konstitusi",
       "summary": "Akta 38 · Pasal Nol — darurat dipakai untuk mengubah demokrasi menjadi pemerintahan permanen.",
       "saga": 7,
       "difficulty": "Puncak Akhir"
@@ -62312,8 +72189,8 @@ window.VN_DATA = {
       "number": 39,
       "title": "Pendiri Terakhir",
       "motif": "Garis darah, arsip, dan rekaman pendiri",
-      "rank": "Jaksa Agung · Penuntut Pendiri",
-      "promote": "Jaksa Agung · Penjaga Nol",
+      "rank": "Jaksa Agung · Penjaga Darurat Konstitusi",
+      "promote": "Jaksa Agung · Penuntut Pendiri",
       "summary": "Akta 39 · Pendiri Terakhir — sejarah keluarga protagonis bertemu sejarah dunia.",
       "saga": 7,
       "difficulty": "Puncak Akhir"
@@ -62322,11 +72199,111 @@ window.VN_DATA = {
       "number": 40,
       "title": "Perjanjian Nol",
       "motif": "Delapan jalan, satu meja, dan akhir dunia hukum",
-      "rank": "Jaksa Agung · Penjaga Nol",
-      "promote": "Jaksa Agung · Penjaga Konstitusi Manusia",
+      "rank": "Jaksa Agung · Penuntut Pendiri",
+      "promote": "Jaksa Agung · Penjaga Nol",
       "summary": "Akta 40 · Perjanjian Nol — tidak ada sistem sempurna, hanya sistem yang bisa dikoreksi.",
       "saga": 7,
       "difficulty": "Puncak Akhir"
+    },
+    {
+      "number": 41,
+      "title": "Kantor yang Tidak Ada",
+      "motif": "Biro tanpa anggaran, lantai tanpa nomor, dan segel mahkota",
+      "rank": "Jaksa Agung · Penjaga Nol",
+      "promote": "Jaksa Agung · Penjaga Konstitusi Manusia",
+      "summary": "Akta 41 · Kantor yang Tidak Ada — sebuah biro rahasia hidup di dalam kejaksaan tanpa pernah masuk anggaran negara.",
+      "saga": 8,
+      "difficulty": "Mahkota"
+    },
+    {
+      "number": 42,
+      "title": "Kota Kembar",
+      "motif": "Dua kota, satu pagar, dua paspor, dan hukum yang memilih warga",
+      "rank": "Jaksa Agung · Penjaga Konstitusi Manusia",
+      "promote": "Jaksa Agung · Penyelidik Kantor Nol",
+      "summary": "Akta 42 · Kota Kembar — dua kota berbagi jalan, listrik, dan pemerintah, tetapi tidak berbagi hukum yang sama.",
+      "saga": 8,
+      "difficulty": "Mahkota"
+    },
+    {
+      "number": 43,
+      "title": "Mahkamah Bayangan",
+      "motif": "Hakim tanpa ruang sidang, putusan sebelum sidang, dan surat panggilan untuk jaksa",
+      "rank": "Jaksa Agung · Penyelidik Kantor Nol",
+      "promote": "Jaksa Agung · Penuntut Negara Kembar",
+      "summary": "Akta 43 · Mahkamah Bayangan — pengadilan swasta menerbitkan putusan dan surat panggilan yang diakui negara.",
+      "saga": 8,
+      "difficulty": "Mahkota"
+    },
+    {
+      "number": 44,
+      "title": "Bank Mahkota",
+      "motif": "Utang negara, dana talangan, dan harga kedaulatan",
+      "rank": "Jaksa Agung · Penuntut Negara Kembar",
+      "promote": "Jaksa Agung · Penuntut Mahkamah Bayangan",
+      "summary": "Akta 44 · Bank Mahkota — bank sentral bayangan memegang utang negara dan menawarkan talangan dengan harga kedaulatan.",
+      "saga": 8,
+      "difficulty": "Mahkota Agung"
+    },
+    {
+      "number": 45,
+      "title": "Legiun Tanpa Bendera",
+      "motif": "Kontraktor, drone, dekrit rahasia, dan rencana kudeta",
+      "rank": "Jaksa Agung · Penuntut Mahkamah Bayangan",
+      "promote": "Jaksa Agung · Penjaga Bank Mahkota",
+      "summary": "Akta 45 · Legiun Tanpa Bendera — pasukan swasta dilatih untuk menjaga rezim, bukan menjaga negara.",
+      "saga": 8,
+      "difficulty": "Mahkota Agung"
+    },
+    {
+      "number": 46,
+      "title": "Pemilu Terakhir",
+      "motif": "Suara palsu, kandidat mati, ratu kecil, dan malam penghitungan",
+      "rank": "Jaksa Agung · Penjaga Bank Mahkota",
+      "promote": "Jaksa Agung · Penuntut Legiun Bayangan",
+      "summary": "Akta 46 · Pemilu Terakhir — pemilu akan dijadikan ritual untuk mengesahkan kekuasaan yang tidak bisa dikalahkan.",
+      "saga": 8,
+      "difficulty": "Mahkota Agung"
+    },
+    {
+      "number": 47,
+      "title": "Raja di Balik Raja",
+      "motif": "Kolegium, guru lama, pendiri kedua, dan ujian protagonis",
+      "rank": "Jaksa Agung · Penuntut Legiun Bayangan",
+      "promote": "Jaksa Agung · Penjaga Pemilu",
+      "summary": "Akta 47 · Raja di Balik Raja — terungkap bahwa seluruh karier protagonis adalah ujian seleksi Kolegium Mahkota.",
+      "saga": 8,
+      "difficulty": "Perang Mahkota"
+    },
+    {
+      "number": 48,
+      "title": "Perang Konstitusi",
+      "motif": "Dua konstitusi, kabinet kembar, panglima terbelah, dan perang tanpa tembakan",
+      "rank": "Jaksa Agung · Penjaga Pemilu",
+      "promote": "Jaksa Agung · Penuntut Pendiri Kedua",
+      "summary": "Akta 48 · Perang Konstitusi — negara memiliki dua konstitusi dan dua pemerintah yang sama-sama mengklaim sah.",
+      "saga": 8,
+      "difficulty": "Perang Mahkota"
+    },
+    {
+      "number": 49,
+      "title": "Meja Bulat",
+      "motif": "Undangan dunia, duta korban, perusahaan tanpa negara, dan veto",
+      "rank": "Jaksa Agung · Penuntut Pendiri Kedua",
+      "promote": "Jaksa Agung · Penjaga Konstitusi Tandingan",
+      "summary": "Akta 49 · Meja Bulat — kekuatan internasional dan korporasi tanpa negara menawarkan perdamaian dengan syarat kekebalan.",
+      "saga": 8,
+      "difficulty": "Peradaban"
+    },
+    {
+      "number": 50,
+      "title": "Mahkota Tanpa Negara",
+      "motif": "Kota kosong, sepuluh pintu, dan pilihan peradaban",
+      "rank": "Jaksa Agung · Penjaga Konstitusi Tandingan",
+      "promote": "Jaksa Agung · Penjaga Peradaban Hukum",
+      "summary": "Akta 50 · Mahkota Tanpa Negara — mahkota bukan orang atau kursi, melainkan institusi yang hidup dari ketakutan manusia.",
+      "saga": 8,
+      "difficulty": "Peradaban"
     }
   ],
   "sagas": [
@@ -62364,6 +72341,11 @@ window.VN_DATA = {
       "title": "Saga VII · Perjanjian Nol",
       "acts": "33–40",
       "blurb": "Pengadilan otomatis, konvensi dunia, rahim data, pasar nyawa, orbit, darurat, dan pendiri terakhir: hukum tanpa hakim terakhir."
+    },
+    {
+      "title": "Saga VIII · Mahkota Tanpa Negara",
+      "acts": "41–50",
+      "blurb": "Biro tanpa anggaran, kota kembar, mahkamah bayangan, bank mahkota, legiun, pemilu, kolegium, perang konstitusi, meja bulat, dan mahkota yang tidak punya negara: ujian terakhir bagi peradaban hukum."
     }
   ]
 };

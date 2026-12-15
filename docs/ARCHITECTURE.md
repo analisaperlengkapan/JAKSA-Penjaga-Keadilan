@@ -83,7 +83,7 @@ memiliki pilihan tambahan untuk masuk ke `3000` dengan flag `saga4_enter` dan
 `epilogue: true`, sehingga epilog tetap tampil sebelum layar ending dan tidak
 terpotong oleh Saga VI.
 
-`VN_DATA.sagas` menyimpan tujuh kelompok besar. Setiap entri `VN_DATA.acts`
+`VN_DATA.sagas` menyimpan delapan kelompok besar. Setiap entri `VN_DATA.acts`
 memiliki properti `saga` dan `difficulty`; akta 27–32 memakai tingkat
 **Absolut**. Kartu bab menampilkan nama saga dan tingkat kesulitan.
 
@@ -102,7 +102,7 @@ memiliki pilihan tambahan untuk masuk ke `4000` dengan flag `saga5_enter` dan
 `epilogue: true`, sehingga epilog tetap tampil sebelum layar ending dan tidak
 terpotong oleh Saga VII.
 
-`VN_DATA.sagas` menyimpan tujuh kelompok besar. Akta 33–36 memakai tingkat
+`VN_DATA.sagas` menyimpan delapan kelompok besar. Akta 33–36 memakai tingkat
 **Puncak**, sedangkan akta 37–40 memakai **Puncak Akhir**; kartu bab tetap
 menampilkan saga, tingkat, dan **Jenjang berikutnya** dari properti `promote`
 pada `VN_DATA.acts`.
@@ -123,8 +123,43 @@ Cabang pertama muncul otomatis lewat `after`; cabang berikutnya dituju lewat
 `next` eksplisit. Setiap cabang bisa membuka cabang lain, bergabung ke bab
 utama, atau berakhir lebih cepat. Delapan akhir utama Saga VII berada di awal
 array `endings` dan memakai flag `saga5_final`; beat epilog Saga VII memakai
-`requires: "saga5_final"`. `VN_DATA.end.maxScore` disetel ke **68.192** agar
-persentase peringkat akhir sesuai dengan seluruh pilihan.
+`requires: "saga5_final"`. `VN_DATA.end.maxScore` kini **79.392** agar
+persentase peringkat akhir sesuai dengan seluruh pilihan, termasuk Saga VIII.
+
+## Saga VIII dan Mahkota Tanpa Negara
+
+Akta 41–50 (`id` bab 5000–5079) adalah lanjutan setelah bab 4063. Bab 4063
+memiliki pilihan tambahan untuk masuk ke `5000` dengan flag `saga6_enter` dan
+`saga5_final`. Delapan akhir Saga VII kini memakai `end` eksplisit dan
+`epilogue: true`, sehingga epilog tetap tampil sebelum layar ending dan tidak
+terpotong oleh Saga VIII.
+
+Akta 41–43 memakai tingkat **Mahkota**, akta 44–46 **Mahkota Agung**, akta
+47–48 **Perang Mahkota**, dan akta 49–50 **Peradaban**. Rantai jabatan
+protagonis disusun ulang agar setiap akta menyambung dari jabatan sebelumnya:
+dari **Ajun Jaksa** di Akta 1 sampai **Jaksa Agung · Penjaga Peradaban Hukum**
+di Akta 50. Properti `promote` pada setiap akta menunjuk langsung ke `rank`
+akta berikutnya.
+
+Cabang Saga VIII berada pada `id` 5100–5139 dan disusun sebagai sepuluh rantai
+empat cabang:
+
+- `5100 → 5101 → 5102 → 5103 → 5008`
+- `5104 → 5105 → 5106 → 5107 → 5016`
+- `5108 → 5109 → 5110 → 5111 → 5024`
+- `5112 → 5113 → 5114 → 5115 → 5032`
+- `5116 → 5117 → 5118 → 5119 → 5040`
+- `5120 → 5121 → 5122 → 5123 → 5048`
+- `5124 → 5125 → 5126 → 5127 → 5056`
+- `5128 → 5129 → 5130 → 5131 → 5064`
+- `5132 → 5133 → 5134 → 5135 → 5072`
+- `5136 → 5137 → 5138 → 5139 → 5079`
+
+Cabang pertama muncul otomatis lewat `after`; cabang berikutnya dituju lewat
+`next` eksplisit. Setiap cabang bisa membuka cabang lain, bergabung ke bab
+utama, atau berakhir lebih cepat. Sepuluh akhir utama Saga VIII berada di awal
+array `endings` dan memakai flag `saga6_final`; beat epilog Saga VIII memakai
+`requires: "saga6_final"`.
 
 ## Profil pemain dan skema save
 
