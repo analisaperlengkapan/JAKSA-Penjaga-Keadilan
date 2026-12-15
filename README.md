@@ -1,14 +1,14 @@
 # JAKSA: Penjaga Keadilan
 
-Visual novel edukasi interaktif tentang tugas dan fungsi **Kejaksaan Republik Indonesia**. Kamu berperan sebagai jaksa baru di Kejari Nusa Karya dan menelusuri perkara dari karcis pasar sampai sembilan kursi yang ingin mengunci masa depan dunia, Perjanjian Nol yang mempertanyakan siapa yang berhak menjadi hakim terakhir, dan Mahkota Tanpa Negara yang menguji apakah peradaban hukum bisa bertahan tanpa penjaga istimewa.
+Visual novel edukasi interaktif tentang tugas dan fungsi **Kejaksaan Republik Indonesia**. Kamu berperan sebagai jaksa baru di Kejari Nusa Karya dan menelusuri perkara dari karcis pasar sampai sembilan kursi yang ingin mengunci masa depan dunia, Perjanjian Nol yang mempertanyakan siapa yang berhak menjadi hakim terakhir, Mahkota Tanpa Negara yang menguji peradaban hukum, dan Akar Dunia yang menyatukan pelaku kecil dengan konspirasi internasional.
 
 ![Layar judul JAKSA](docs/screenshots/title.png)
 
 ## Ringkasan
 
-- **525 bab utama** dalam **50 akta** dan **8 saga**
-- **240 cabang** cerita dan **948 keputusan**
-- **341 akhir berbeda** dan **82 beat epilog yang tampil**
+- **645 bab utama** dalam **60 akta** dan **9 saga**
+- **300 cabang** cerita dan **1128 keputusan**
+- **411 akhir berbeda** dan **96 beat epilog yang tampil**
 - **191 istilah** dalam glosarium dan **21 referensi** hukum
 - Mode **visual novel** dan **mode klasik** berbasis kuis
 - Tersedia versi web, **APK Android offline**, dan **aplikasi desktop Windows portable**
@@ -98,7 +98,27 @@ cabang yang bisa membuka cabang lain, bergabung kembali ke alur utama, atau
 berakhir lebih cepat. Pilihan akhir membuka sepuluh akhir berbeda, dari
 **Peradaban Hukum** sampai **Dunia Tanpa Mahkota**.
 
-## Peta Agung Delapan Saga
+## Saga IX: Akar Dunia
+
+Di balik Mahkota Tanpa Negara ada **Akar Dunia**: jaringan internasional yang
+menanam sekolah kader, kartu anggota, yayasan, konsorsium, dan perang proksi di
+tengah masyarakat. Pelaku kecil dari karcis pasar, koperasi, sekolah, lelang,
+tambang, dan kapal ternyata belajar di ruang yang sama. Kartu anggota mereka
+membuka dana kematian, beasiswa, dan kontrak pertahanan. Yayasan Cakrawala
+membiayai riset dan media; Konsorsium Cakrawala menguasai pelabuhan, kabel,
+satelit, dan energi; Duta Tanpa Negara memberi imunitas; dan Arsip Ariadne
+menyimpan seluruh karier protagonis sebagai simulasi seleksi.
+
+Sepuluh akta baru (**Sekolah Para Pelaku**, **Kartu Anggota**,
+**Yayasan Cakrawala**, **Konsorsium Cakrawala**, **Duta Tanpa Negara**,
+**Arsip Ariadne**, **Perang Proksi**, **Kursi Dunia**, **Akar Terakhir**, dan
+**Dunia yang Memilih**) menutup perjalanan dari **Ajun Jaksa** sampai
+**Penjaga Dunia yang Terbuka**. Setiap akta memiliki enam cabang yang bisa
+bercabang lagi, bergabung ke cabang lain, kembali ke alur utama, atau berakhir
+lebih cepat. Pilihan akhir membuka sepuluh akhir berbeda, dari
+**Akar Dibongkar** sampai **Akar Baru**.
+
+## Peta Agung Sembilan Saga
 
 | Saga | Akta | Fokus | Jabatan |
 | --- | --- | --- | --- |
@@ -110,6 +130,7 @@ berakhir lebih cepat. Pilihan akhir membuka sepuluh akhir berbeda, dari
 | VI · Lingkar Sembilan | 27–32 | Kliring, pangan, legiun, cermin | Penjaga Sistem Pembayaran → Penjaga Terakhir |
 | VII · Perjanjian Nol | 33–40 | ARBITER, konvensi, orbit, pendiri | Penjaga Terakhir → Penjaga Nol |
 | VIII · Mahkota Tanpa Negara | 41–50 | Kolegium, bank, legiun, pemilu, konstitusi | Penjaga Nol → Penjaga Peradaban Hukum |
+| IX · Akar Dunia | 51–60 | Sekolah kader, konsorsium, duta, perang proksi, akar | Penjaga Peradaban Hukum → Penjaga Dunia yang Terbuka |
 
 ## Fitur
 
@@ -156,10 +177,10 @@ Halaman unduhan: **`download.html`**
 
 APK terbaru:
 
-- Berkas: [`download/JAKSA-Penjaga-Keadilan-v8.0.0.apk`](download/JAKSA-Penjaga-Keadilan-v8.0.0.apk)
-- Versi: **8.0.0** (`versionCode 47`)
+- Berkas: [`download/JAKSA-Penjaga-Keadilan-v9.0.0.apk`](download/JAKSA-Penjaga-Keadilan-v9.0.0.apk)
+- Versi: **9.0.0** (`versionCode 48`)
 - Minimum Android: **6.0 (API 23)**
-- SHA-256: lihat [`download/JAKSA-Penjaga-Keadilan-v8.0.0.apk.sha256`](download/JAKSA-Penjaga-Keadilan-v8.0.0.apk.sha256)
+- SHA-256: lihat [`download/JAKSA-Penjaga-Keadilan-v9.0.0.apk.sha256`](download/JAKSA-Penjaga-Keadilan-v9.0.0.apk.sha256)
 
 APK saat ini ditandatangani dengan sertifikat debug untuk pengujian. Untuk distribusi publik, gunakan keystore rilis sendiri (lihat bagian **Build APK**).
 
@@ -175,7 +196,7 @@ npm run build:windows
 Hasil build:
 
 ```text
-download/JAKSA-Penjaga-Keadilan-v8.0.0-windows-x64.zip
+download/JAKSA-Penjaga-Keadilan-v9.0.0-windows-x64.zip
 ```
 
 Ekstrak ZIP, lalu jalankan `JAKSA-Penjaga-Keadilan.exe`. Progres permainan disimpan di `localStorage` Electron, dipisahkan per profil pemain. Tautan peraturan eksternal dibuka di browser default.

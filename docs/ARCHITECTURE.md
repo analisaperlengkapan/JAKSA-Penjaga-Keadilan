@@ -83,7 +83,7 @@ memiliki pilihan tambahan untuk masuk ke `3000` dengan flag `saga4_enter` dan
 `epilogue: true`, sehingga epilog tetap tampil sebelum layar ending dan tidak
 terpotong oleh Saga VI.
 
-`VN_DATA.sagas` menyimpan delapan kelompok besar. Setiap entri `VN_DATA.acts`
+`VN_DATA.sagas` menyimpan sembilan kelompok besar. Setiap entri `VN_DATA.acts`
 memiliki properti `saga` dan `difficulty`; akta 27–32 memakai tingkat
 **Absolut**. Kartu bab menampilkan nama saga dan tingkat kesulitan.
 
@@ -102,7 +102,7 @@ memiliki pilihan tambahan untuk masuk ke `4000` dengan flag `saga5_enter` dan
 `epilogue: true`, sehingga epilog tetap tampil sebelum layar ending dan tidak
 terpotong oleh Saga VII.
 
-`VN_DATA.sagas` menyimpan delapan kelompok besar. Akta 33–36 memakai tingkat
+`VN_DATA.sagas` menyimpan sembilan kelompok besar. Akta 33–36 memakai tingkat
 **Puncak**, sedangkan akta 37–40 memakai **Puncak Akhir**; kartu bab tetap
 menampilkan saga, tingkat, dan **Jenjang berikutnya** dari properti `promote`
 pada `VN_DATA.acts`.
@@ -123,8 +123,8 @@ Cabang pertama muncul otomatis lewat `after`; cabang berikutnya dituju lewat
 `next` eksplisit. Setiap cabang bisa membuka cabang lain, bergabung ke bab
 utama, atau berakhir lebih cepat. Delapan akhir utama Saga VII berada di awal
 array `endings` dan memakai flag `saga5_final`; beat epilog Saga VII memakai
-`requires: "saga5_final"`. `VN_DATA.end.maxScore` kini **79.392** agar
-persentase peringkat akhir sesuai dengan seluruh pilihan, termasuk Saga VIII.
+`requires: "saga5_final"`. `VN_DATA.end.maxScore` kini **96.642** agar
+persentase peringkat akhir sesuai dengan seluruh pilihan, termasuk Saga IX.
 
 ## Saga VIII dan Mahkota Tanpa Negara
 
@@ -160,6 +160,43 @@ Cabang pertama muncul otomatis lewat `after`; cabang berikutnya dituju lewat
 utama, atau berakhir lebih cepat. Sepuluh akhir utama Saga VIII berada di awal
 array `endings` dan memakai flag `saga6_final`; beat epilog Saga VIII memakai
 `requires: "saga6_final"`.
+
+## Saga IX dan Akar Dunia
+
+Akta 51–60 (`id` bab 6000–6119) adalah lanjutan setelah bab 5079. Bab 5079
+memiliki pilihan tambahan untuk masuk ke `6000` dengan flag `saga7_enter` dan
+`saga6_final`. Sepuluh akhir Saga VIII tetap memakai `end` eksplisit dan
+`epilogue: true`, sehingga epilog tetap tampil sebelum layar ending dan tidak
+terpotong oleh Saga IX.
+
+Akta 51–52 memakai tingkat **Benang Merah**, akta 53–54 **Jaringan Global**,
+akta 55–56 **Konspirasi**, akta 57–58 **Perang Proksi**, dan akta 59–60
+**Akar Dunia**. Rantai jabatan protagonis kini menyambung penuh: setiap
+`promote` pada satu akta sama dengan `rank` akta berikutnya, dari **Ajun Jaksa**
+di Akta 1 sampai **Jaksa Agung · Penjaga Dunia yang Terbuka** di Akta 60.
+
+Setiap akta Saga IX memiliki enam cabang berlapis pada `id` 6200–6259.
+Cabang pertama muncul otomatis lewat `after`; cabang berikutnya dituju lewat
+`next` eksplisit. Jalur pertama dan kedua bisa saling bergabung, jalur ketiga
+dan keempat bisa bertemu, lalu semuanya kembali ke alur utama atau berakhir
+lebih cepat. Sepuluh pohon cabangnya:
+
+- `6200 → 6201 → 6203 → 6205 → 6011`
+- `6206 → 6207 → 6209 → 6211 → 6023`
+- `6212 → 6213 → 6215 → 6217 → 6035`
+- `6218 → 6219 → 6221 → 6223 → 6047`
+- `6224 → 6225 → 6227 → 6229 → 6059`
+- `6230 → 6231 → 6233 → 6235 → 6071`
+- `6236 → 6237 → 6239 → 6241 → 6083`
+- `6242 → 6243 → 6245 → 6247 → 6095`
+- `6248 → 6249 → 6251 → 6253 → 6107`
+- `6254 → 6255 → 6257 → 6259 → 6119`
+
+Penggabungan silang yang tersedia antara lain `6200 → 6202 → 6203` dan
+`6201 → 6202`, sehingga cabang tidak hanya bercabang ke bawah, tetapi juga
+bertemu kembali dengan cabang lain. Sepuluh akhir utama Saga IX berada di awal
+array `endings` dan memakai flag `saga7_final`; beat epilog Saga IX memakai
+`requires: "saga7_final"`.
 
 ## Profil pemain dan skema save
 

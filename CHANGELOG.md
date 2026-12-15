@@ -2,6 +2,60 @@
 
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/).
 
+## [9.0.0] - 2026-12-18
+
+### Ditambahkan
+
+- **Saga IX: Akar Dunia** — sepuluh akta baru (Akta 51–60):
+  **Sekolah Para Pelaku**, **Kartu Anggota**, **Yayasan Cakrawala**,
+  **Konsorsium Cakrawala**, **Duta Tanpa Negara**, **Arsip Ariadne**,
+  **Perang Proksi**, **Kursi Dunia**, **Akar Terakhir**, dan
+  **Dunia yang Memilih**.
+- **120 bab utama baru** dan **60 cabang baru** dalam sepuluh pohon cabang
+  berlapis. Setiap akta punya enam cabang: cabang pertama bisa membuka dua
+  jalur, jalur pertama dan kedua bisa saling bergabung, lalu bertemu kembali
+  di jalur ketiga, jalur keempat, dan meja terakhir.
+- **70 akhir baru** (10 akhir saga dan 60 akhir cabang) serta **14 beat epilog**
+  khusus Saga IX.
+- Sebelas tokoh baru: **Kepala Sekolah Kader**, **Sekretaris Kartu Akar**,
+  **Direktur Yayasan Cakrawala**, **CEO Konsorsium Cakrawala**,
+  **Duta Tanpa Negara**, **Arsiparis Ariadne**, **Panglima Perang Proksi**,
+  **Ketua Kursi Dunia**, **Pendiri Akar**, **Murid Terakhir**, dan
+  **Presiden Nusa**.
+- Pilihan baru di akhir Akta 50 untuk masuk ke Berkas Akar Dunia.
+- Plot twist utama: pelaku karcis, koperasi, sekolah, lelang, tambang, dan
+  kapal belajar di sekolah kader yang sama; kartu anggota mereka membuka
+  yayasan dan konsorsium; seluruh karier protagonis adalah simulasi seleksi
+  Ariadne; dan Akar Dunia adalah jaringan internasional yang lebih tua dari
+  negara-negara.
+
+### Diubah
+
+- Statistik total menjadi **645 bab utama**, **300 cabang**, **1128 keputusan**,
+  **60 akta**, **9 saga**, **411 akhir berbeda**, dan **96 beat epilog**.
+- Rantai jabatan protagonis disambung ulang dari **Ajun Jaksa** sampai
+  **Jaksa Agung · Penjaga Dunia yang Terbuka**; setiap `promote` pada satu akta
+  kini sama dengan `rank` akta berikutnya.
+- Tingkat kesulitan akta 51–52 menjadi **Benang Merah**, akta 53–54
+  **Jaringan Global**, akta 55–56 **Konspirasi**, akta 57–58
+  **Perang Proksi**, dan akta 59–60 **Akar Dunia**.
+- Sepuluh akhir Saga VIII tetap eksplisit dan memakai epilog sebelum layar
+  ending, sehingga tidak terpotong oleh Saga IX.
+- `maxScore` diperbarui dari **79.392** menjadi **96.642**.
+- Kartu bab tetap menampilkan **Jenjang berikutnya** agar kenaikan jabatan
+  terlihat alami dari bawah sampai puncak.
+
+### Diperbaiki
+
+- Semua target `next`, `after`, dan `end` divalidasi; tidak ada target
+  menggantung.
+- Seluruh 60 akhir cabang Saga IX dapat dicapai.
+- Sepuluh akhir utama Saga IX terverifikasi lewat pemetaan flag.
+- Cabang berlapis diuji: `6200 → 6201 → 6203 → 6205 → 6011` dan
+  penggabungan silang `6200 → 6202 → 6203`.
+- ID akhir duplikat tetap bersih; tidak ada ID akhir yang dipakai dua kali.
+- Posisi epilog dan akhir paksa tetap aman saat save/resume.
+
 ## [8.0.0] - 2026-12-17
 
 ### Ditambahkan
