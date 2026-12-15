@@ -11,7 +11,7 @@ Visual novel edukasi interaktif tentang tugas dan fungsi **Kejaksaan Republik In
 - **178 akhir berbeda** dan **37 beat epilog**
 - **191 istilah** dalam glosarium dan **21 referensi** hukum
 - Mode **visual novel** dan **mode klasik** berbasis kuis
-- Tersedia versi web dan **APK Android offline**
+- Tersedia versi web, **APK Android offline**, dan **aplikasi desktop Windows portable**
 
 > Cerita, nama, tempat, dan peristiwa dalam game ini adalah fiksi untuk edukasi. Game ini bukan produk resmi dan tidak berafiliasi dengan Kejaksaan RI.
 
@@ -20,6 +20,7 @@ Visual novel edukasi interaktif tentang tugas dan fungsi **Kejaksaan Republik In
 - Alur cerita bercabang dengan konsekuensi pada **poin, integritas, dan kepemimpinan**.
 - Peringkat karier dan rapor akhir berdasarkan pilihan pemain.
 - **Autosave** setiap dialog, pilihan, dan epilog.
+- **Profil pemain lokal**: beberapa orang dapat memakai browser/perangkat yang sama dengan progres masing-masing. Profil aktif menyimpan progres visual novel dan mode klasik secara terpisah.
 - Tombol **Simpan & Keluar** yang selalu terlihat saat membaca, plus dialog jeda dengan posisi terakhir.
 - Layar judul menampilkan tombol **Lanjutkan Bab** sesuai progres terakhir.
 - Mode klasik berisi bank soal, glosarium, dan referensi peraturan.
@@ -62,6 +63,25 @@ APK terbaru:
 
 APK saat ini ditandatangani dengan sertifikat debug untuk pengujian. Untuk distribusi publik, gunakan keystore rilis sendiri (lihat bagian **Build APK**).
 
+### Versi Windows
+
+Aplikasi desktop Windows dibuat dengan Electron dan dibungkus sebagai **portable ZIP** (tanpa installer). Build dari source:
+
+```bash
+npm install
+npm run build:windows
+```
+
+Hasil build:
+
+```text
+download/JAKSA-Penjaga-Keadilan-v4.8.0-windows-x64.zip
+```
+
+Ekstrak ZIP, lalu jalankan `JAKSA-Penjaga-Keadilan.exe`. Progres permainan disimpan di `localStorage` Electron, dipisahkan per profil pemain. Tautan peraturan eksternal dibuka di browser default.
+
+Arsip Windows berukuran besar sehingga tidak di-commit ke Git. Build memerlukan Node.js 20+ dan Python 3.
+
 ## Struktur repositori
 
 ```text
@@ -73,8 +93,10 @@ APK saat ini ditandatangani dengan sertifikat debug untuk pengujian. Untuk distr
 ├── vn.css                     # Gaya visual novel
 ├── styles.css                 # Gaya mode klasik
 ├── unslop.css                 # Lapisan gaya tambahan
+├── profile.css                # Gaya tombol dan dialog profil pemain
 ├── js/
 │   ├── vn.js                  # Mesin visual novel, save/load, audio
+│   ├── profile.js             # Profil pemain dan namespace progres lokal
 │   ├── vn-data.js             # Naskah cerita dan data percabangan
 │   ├── game.js                # Mesin mode klasik
 │   ├── data.js                # Bank soal dan referensi hukum
@@ -85,9 +107,12 @@ APK saat ini ditandatangani dengan sertifikat debug untuk pengujian. Untuk distr
 │   └── ARCHITECTURE.md        # Catatan teknis dan skema save
 ├── download/                  # APK rilis terbaru + checksum
 ├── android/                   # Proyek Android WebView (Gradle)
+├── desktop/                   # Wrapper Electron + ikon aplikasi Windows
+├── package.json               # Metadata dan skrip build desktop
 ├── scripts/
 │   ├── serve.sh               # Server statis lokal
-│   └── build-apk.sh           # Build + salin APK + checksum
+│   ├── build-apk.sh           # Build + salin APK + checksum
+│   └── build-windows.sh       # Build ZIP portable Windows
 ├── .github/workflows/         # CI build APK
 ├── README.md
 ├── LICENSE                    # Lisensi kode (Apache-2.0)

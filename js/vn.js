@@ -17,6 +17,9 @@
   })();
 
   var SAVE_KEY = 'jaksa.vn.v2';
+  function saveKey() {
+    return window.JaksaProfiles ? window.JaksaProfiles.storageKey(SAVE_KEY) : SAVE_KEY;
+  }
   var state = {
     chapter: 0,
     beat: 0,
@@ -176,7 +179,7 @@
 
   function save() {
     try {
-      localStorage.setItem(SAVE_KEY, JSON.stringify({
+      localStorage.setItem(saveKey(), JSON.stringify({
         chapter: state.chapter,
         score: state.score,
         integrity: state.integrity,
@@ -196,7 +199,7 @@
 
   function loadSave() {
     try {
-      var raw = localStorage.getItem(SAVE_KEY);
+      var raw = localStorage.getItem(saveKey());
       if (!raw) return null;
       var saved = JSON.parse(raw);
       if (!saved || typeof saved.chapter !== 'number') return null;
@@ -212,7 +215,7 @@
   }
 
   function clearSave() {
-    try { localStorage.removeItem(SAVE_KEY); } catch (e) { /* abaikan */ }
+    try { localStorage.removeItem(saveKey()); } catch (e) { /* abaikan */ }
   }
 
   function clearAuto() {
@@ -1088,6 +1091,7 @@
   });
 
   function persistProgress() {
+    if (window.JaksaProfiles && JaksaProfiles.isSwitching()) return;
     if (els.game.classList.contains('is-active')) save();
   }
   document.addEventListener('visibilitychange', function () {

@@ -34,6 +34,11 @@ android/captures/
 # Web assets are copied into the APK by Gradle at build time
 android/app/src/main/assets/www/
 
+# Desktop packaging output and large Windows archive
+desktop/build/
+download/*-windows-*.zip
+download/*-windows-*.zip.sha256
+
 # Large third-party legal source files (official links are in js/data.js)
 legal/
 

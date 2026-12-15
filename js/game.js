@@ -3,7 +3,8 @@
 
   var D = window.GAME_DATA;
   var Sound = window.Sound;
-  var STORE_KEY = 'jaksa.v1';
+  var BASE_STORE_KEY = 'jaksa.v1';
+  var STORE_KEY = window.JaksaProfiles ? window.JaksaProfiles.storageKey(BASE_STORE_KEY) : BASE_STORE_KEY;
 
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };

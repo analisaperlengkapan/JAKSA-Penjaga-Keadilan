@@ -13,6 +13,12 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/).
 - Autosave pada epilog, pilihan, dan saat tab/aplikasi ditutup.
 - Pause otomatis saat dialog simpan terbuka; auto-play lanjut setelah ditutup.
 - Dokumentasi repositori, lisensi kode Apache-2.0, CI build APK, dan skrip build.
+- Aplikasi desktop Windows portable berbasis Electron, lengkap dengan ikon
+  aplikasi, metadata versi executable, dan skrip `scripts/build-windows.sh`.
+- **Profil pemain lokal** untuk versi web dan desktop: progres visual novel dan
+  mode klasik disimpan terpisah per profil di `localStorage`, sehingga beberapa
+  orang dapat bergantian memakai browser/perangkat yang sama.
+- Migrasi otomatis save lama `jaksa.vn.v2` dan `jaksa.v1` ke profil awal.
 
 ### Diperbaiki
 

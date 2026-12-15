@@ -4,9 +4,10 @@
 
 Aplikasi web adalah situs statis tanpa proses build:
 
-- `index.html` memuat `vn.css`, `js/audio.js`, `js/vn-data.js`, dan `js/vn.js`.
-- `classic.html` memuat `styles.css`, `unslop.css`, `js/color_arcs.js`,
-  `js/data.js`, dan `js/game.js`.
+- `index.html` memuat `vn.css`, `profile.css`, `js/audio.js`, `js/profile.js`,
+  `js/vn-data.js`, dan `js/vn.js`.
+- `classic.html` memuat `styles.css`, `unslop.css`, `profile.css`,
+  `js/profile.js`, `js/color_arcs.js`, `js/data.js`, dan `js/game.js`.
 - `vn.html` hanya mengalihkan ke `index.html`.
 - `download.html` adalah halaman unduhan mandiri dengan CSS inline.
 
@@ -41,9 +42,32 @@ Cabang memakai properti `branch` dan `after`. Epilog berada di
 `VN_DATA.epilogue`, sedangkan daftar akhir dan peringkat berada di
 `VN_DATA.end`.
 
-## Skema save
+## Profil pemain dan skema save
 
-Kunci penyimpanan: `jaksa.vn.v2` di `localStorage`.
+Profil disimpan di `localStorage` dengan kunci `jaksa.profiles.v1`:
+
+```json
+{
+  "activeId": "uuid-profil",
+  "profiles": [
+    { "id": "uuid-profil", "name": "Tamu", "createdAt": 1760000000000 }
+  ]
+}
+```
+
+Setiap profil memiliki kunci save sendiri:
+
+- Visual novel: `jaksa.vn.v2.profile.<id>`
+- Mode klasik: `jaksa.v1.profile.<id>`
+
+Saat pertama kali dijalankan, save lama `jaksa.vn.v2` dan `jaksa.v1` dimigrasikan
+ke profil awal lalu kunci lamanya dihapus. Profil dapat dibuat, dipilih, dan
+dihapus dari layar judul visual novel atau bilah atas mode klasik. Data tidak
+dikirim ke server dan tidak memakai cookie; `localStorage` dipilih karena
+kapasitasnya lebih besar dan tidak ikut terkirim pada setiap request HTTP.
+
+Saat berpindah profil, halaman dimuat ulang. Flag `isSwitching()` mencegah
+handler `pagehide` menyimpan state game lama ke profil yang baru dipilih.
 
 ```json
 {
@@ -85,6 +109,25 @@ Save lama tetap kompatibel karena field yang hilang diisi nilai default saat
 4. **Lanjut Baca** menutup dialog dan melanjutkan auto-play bila sebelumnya
    aktif.
 
+## Desktop Windows
+
+`desktop/main.js` membungkus game web dengan Electron:
+
+- Halaman dimuat lewat protokol kustom `jaksa://app/`, bukan `file://`, agar
+  origin penyimpanan stabil dan `localStorage` tetap bekerja.
+- `nodeIntegration` dimatikan, `contextIsolation` dan `sandbox` diaktifkan.
+- Tautan `http`, `https`, dan `mailto` dibuka di browser default; navigasi di
+  dalam aplikasi tetap berada di jendela Electron.
+- `scripts/build-windows.sh` menyalin aset web ke folder staging, memaketkan
+  aplikasi dengan `@electron/packager` untuk `win32-x64`, menanamkan ikon dan
+  metadata versi ke `JAKSA-Penjaga-Keadilan.exe` lewat `desktop/patch-exe.mjs`,
+  lalu membuat ZIP dan checksum SHA-256 di `download/`.
+- `desktop/icon.png` dipakai sebagai ikon jendela; `desktop/icon.ico` ditanamkan
+  ke executable Windows.
+
+Arsip Windows tidak di-commit karena berukuran besar. Build memerlukan
+Node.js 20+ dan Python 3.
+
 ## Android
 
 `android/` adalah proyek WebView sederhana:
@@ -119,3 +162,5 @@ ada. Untuk keystore sendiri, salin `android/keystore.properties.example`.
 - Uji epilog dan layar akhir.
 - Uji mode klasik di `classic.html`.
 - Uji ukuran layar 390×844 dan desktop.
+- Build Windows, ekstrak ZIP, lalu uji mulai bab, lanjut dialog, simpan, dan
+  buka tautan referensi eksternal.

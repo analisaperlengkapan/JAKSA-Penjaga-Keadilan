@@ -1,0 +1,23 @@
+{
+  "name": "jaksa-penjaga-keadilan",
+  "productName": "JAKSA Penjaga Keadilan",
+  "version": "4.8.0",
+  "private": true,
+  "description": "Visual novel edukasi tentang tugas dan fungsi Kejaksaan Republik Indonesia.",
+  "main": "desktop/main.js",
+  "author": "Irhas Abdul Rosyid",
+  "license": "Apache-2.0",
+  "scripts": {
+    "start": "electron .",
+    "build:windows": "bash scripts/build-windows.sh"
+  },
+  "devDependencies": {
+    "@electron/packager": "20.3.1",
+    "electron": "45.7.0",
+    "pe-library": "^2.0.3",
+    "resedit": "^3.1.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
