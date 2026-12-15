@@ -2,6 +2,40 @@
 
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/).
 
+## [6.0.0] - 2026-12-15
+
+### Ditambahkan
+
+- **Saga VI: Lingkar Sembilan** — enam akta baru (Akta 27–32):
+  **Jejak Sembilan**, **Bank Penyelesaian**, **Laut yang Dijual**,
+  **Legiun Tanpa Negara**, **Cermin Sembilan**, dan **Lingkar Sembilan**.
+- **48 bab utama baru** dan **24 cabang baru** dengan rantai cabang yang bisa
+  membuka cabang lain, bergabung kembali ke alur utama, atau berakhir lebih
+  cepat.
+- **30 akhir baru** (6 akhir saga dan 24 akhir cabang) serta **8 beat epilog**
+  khusus Saga VI.
+- Enam tokoh baru: Vela Arunika, Prof. Sena Wibawa, Kanselir Wali,
+  Duta Besar Mahesa, Komandan Raka, dan Saksi Tanpa Wajah.
+- Pilihan baru di akhir Akta 26 untuk masuk ke Berkas Lingkar Sembilan.
+
+### Diubah
+
+- Statistik total menjadi **381 bab utama**, **168 cabang**, **732 keputusan**,
+  **32 akta**, **6 saga**, dan **251 akhir berbeda**.
+- Tingkat kesulitan akta 27–32 menjadi **Absolut**.
+- Enam akhir Saga V kini memakai akhir eksplisit dan epilog sebelum layar
+  ending, sehingga tidak terpotong oleh Saga VI.
+- Epilog total menjadi **60 beat**, dan seluruh **60 beat** tampil saat semua
+  saga selesai.
+
+### Diperbaiki
+
+- Semua target `next`, `after`, dan `end` baru divalidasi; tidak ada target
+  menggantung.
+- Semua 24 akhir cabang baru dapat dicapai.
+- Enam akhir utama Saga VI terverifikasi lewat pemetaan flag.
+- Posisi epilog dan akhir paksa tetap aman saat save/resume.
+
 ## [5.0.0] - 2026-12-15
 
 ### Ditambahkan

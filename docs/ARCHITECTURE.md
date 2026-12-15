@@ -75,6 +75,25 @@ cabang otomatis. Semua target gabung bergerak maju ke bab utama setelah titik
 cabang. Akhir Saga V berada di awal array `endings` dan memakai flag
 `saga3_final`; beat epilog Saga V memakai `requires: "saga3_final"`.
 
+## Saga VI dan akar sembilan
+
+Akta 27–32 (`id` bab 3000–3047) adalah lanjutan setelah bab 2047. Bab 2047
+memiliki pilihan tambahan untuk masuk ke `3000` dengan flag `saga4_enter` dan
+`saga3_final`. Enam akhir lama Saga V kini memakai `end` eksplisit dan
+`epilogue: true`, sehingga epilog tetap tampil sebelum layar ending dan tidak
+terpotong oleh Saga VI.
+
+`VN_DATA.sagas` menyimpan enam kelompok besar. Setiap entri `VN_DATA.acts`
+memiliki properti `saga` dan `difficulty`; akta 27–32 memakai tingkat
+**Absolut**. Kartu bab menampilkan nama saga dan tingkat kesulitan.
+
+Cabang Saga VI berada pada `id` 3100–3123 dan disusun sebagai enam rantai
+empat cabang. Cabang pertama muncul otomatis lewat `after`; cabang berikutnya
+dituju lewat `next` eksplisit. Setiap cabang bisa membuka cabang lain,
+bergabung ke bab utama, atau berakhir lebih cepat. Akhir Saga VI berada di awal
+array `endings` dan memakai flag `saga4_final`; beat epilog Saga VI memakai
+`requires: "saga4_final"`.
+
 ## Profil pemain dan skema save
 
 Profil disimpan di `localStorage` dengan kunci `jaksa.profiles.v1`:

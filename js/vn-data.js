@@ -1,8 +1,8 @@
 window.VN_DATA = {
   "title": "JAKSA",
   "subtitle": "Penjaga Keadilan",
-  "tagline": "Dari segel hitam di sekolah sampai perang tanpa medan: setiap pelaku kecil bisa menjadi pintu ke jaringan yang lebih besar.",
-  "intro": "Visual novel interaktif tentang tugas dan fungsi Kejaksaan Republik Indonesia. Kamu adalah jaksa baru di Kejari Nusa Karya; 333 bab utama dalam 26 akta dan 144 cabang membawamu dari Ajun Jaksa sampai meja Jaksa Agung, lalu ke perang bayangan yang menghubungkan pelaku kecil, perusahaan multinasional, negara, dan dewan yang ingin mengatur dunia.",
+  "tagline": "Dari segel hitam di sekolah sampai sembilan kursi di balik tujuh meja: setiap pelaku kecil bisa menjadi pintu ke jaringan yang lebih besar.",
+  "intro": "Visual novel interaktif tentang tugas dan fungsi Kejaksaan Republik Indonesia. Kamu adalah jaksa baru di Kejari Nusa Karya; 381 bab utama dalam 32 akta dan 168 cabang membawamu dari Ajun Jaksa sampai meja Jaksa Agung, lalu ke perang bayangan dan Lingkar Sembilan yang ingin mengunci masa depan dunia.",
   "disclaimer": "Cerita fiktif untuk edukasi. Nama, tempat, dan peristiwa tidak merujuk orang atau instansi nyata.",
   "cast": {
     "narrator": {
@@ -702,6 +702,54 @@ window.VN_DATA = {
       "tone": "viktor",
       "label": "Arsitek Cermin",
       "intro": "Arman Aisyah, kakak Noor yang dianggap mati dan menjadi arsitek sistem identitas Lumen."
+    },
+    "vela": {
+      "name": "Vela Arunika",
+      "initials": "VA",
+      "role": "Mantan Kepala Kepatuhan Bank Settlements · Pelapor",
+      "tone": "dewi",
+      "label": "Kurator Pembelot",
+      "intro": "Vela Arunika, pejabat kepatuhan yang membawa buku besar sembilan rekening dan memilih membocorkannya."
+    },
+    "sena": {
+      "name": "Prof. Sena Wibawa",
+      "initials": "SW",
+      "role": "Sejarawan Perjanjian Kota Fajar · Mantan Kurator",
+      "tone": "hadi",
+      "label": "Penjaga Arsip",
+      "intro": "Sena Wibawa, akademisi yang pernah duduk di kursi kesembilan lalu keluar setelah melihat harga dari stabilitas."
+    },
+    "wali": {
+      "name": "Kanselir Wali",
+      "initials": "KW",
+      "role": "Ketua Lingkar Sembilan · Kurator Kesembilan",
+      "tone": "viktor",
+      "label": "Kurator Kesembilan",
+      "intro": "Wali, penjaga tertinggi Lingkar Sembilan, yang percaya dunia hanya bisa diselamatkan oleh tangan yang tidak dipilih siapa pun."
+    },
+    "mahesa": {
+      "name": "Duta Besar Mahesa",
+      "initials": "MB",
+      "role": "Menteri Luar Negeri Koalisi Negara",
+      "tone": "baron",
+      "label": "Diplomat Koalisi",
+      "intro": "Mahesa, diplomat yang mencoba menjaga kedaulatan negara di tengah jaringan yang tidak mengakui batas."
+    },
+    "raka": {
+      "name": "Komandan Raka",
+      "initials": "RK",
+      "role": "Panglima Legion Meridian",
+      "tone": "baskara",
+      "label": "Jenderal Tanpa Bendera",
+      "intro": "Raka, komandan pasukan swasta yang menganggap perang sebagai kontrak dan kesetiaan sebagai harga."
+    },
+    "saksi": {
+      "name": "Saksi Tanpa Wajah",
+      "initials": "SW",
+      "role": "Mantan Analis Cermin Global",
+      "tone": "nara",
+      "label": "Saksi Anonim",
+      "intro": "Analis yang membangun model narasi untuk Lingkar Sembilan dan kini bersaksi tanpa memperlihatkan wajah."
     }
   },
   "chapters": [
@@ -42741,7 +42789,9 @@ window.VN_DATA = {
               ],
               "outcome": "Tribunal bersama berdiri. Korban mendapat ruang, saksi dilindungi, dan kedaulatan tidak diserahkan kepada yang paling kuat.",
               "why": "Hukum bersama harus kuat tanpa menelan negara.",
-              "next": null
+              "next": null,
+              "end": "dunia_baru",
+              "epilogue": true
             },
             {
               "label": "Utamakan kedaulatan nasional dan tolak semua campur tangan asing.",
@@ -42755,7 +42805,9 @@ window.VN_DATA = {
               ],
               "outcome": "Perkara selesai di pengadilan nasional. Sebagian pelaku asing lolos, tetapi negara tidak menyerahkan kedaulatannya.",
               "why": "Kedaulatan adalah tanggung jawab, bukan alasan menutup pintu.",
-              "next": null
+              "next": null,
+              "end": "kedaulatan_akhir",
+              "epilogue": true
             },
             {
               "label": "Buka seluruh arsip kepada publik dan biarkan dunia menilai.",
@@ -42769,7 +42821,9 @@ window.VN_DATA = {
               ],
               "outcome": "Arsip dibuka. Dunia melihat jaringan, tetapi beberapa saksi kehilangan perlindungan dan proses hukum menjadi kacau.",
               "why": "Kebenaran tanpa perlindungan bisa menjadi senjata baru.",
-              "next": null
+              "next": null,
+              "end": "kebenaran_total",
+              "epilogue": true
             },
             {
               "label": "Negosiasikan perdamaian: aset kembali, dakwaan utama dihentikan.",
@@ -42783,7 +42837,9 @@ window.VN_DATA = {
               ],
               "outcome": "Perdamaian tercapai. Aset kembali, tetapi pelaku utama membeli waktu dan mengganti nama perusahaan.",
               "why": "Damai yang dibeli dengan kekebalan akan kembali menagih.",
-              "next": null
+              "next": null,
+              "end": "perdamaian_bayangan",
+              "epilogue": true
             },
             {
               "label": "Ambil kursi di dewan untuk mengubah aturan dari dalam.",
@@ -42797,7 +42853,9 @@ window.VN_DATA = {
               ],
               "outcome": "Kamu masuk ke dewan. Kekuasaan besar ada di tanganmu, tetapi pengawasan publik melemah.",
               "why": "Kekuasaan bisa mengubah aturan; ia juga bisa mengubah penjaganya.",
-              "next": null
+              "next": null,
+              "end": "tahta_dunia",
+              "epilogue": true
             },
             {
               "label": "Korbankan sebagian pertanggungjawaban untuk menyelamatkan ekonomi dunia.",
@@ -42811,7 +42869,23 @@ window.VN_DATA = {
               ],
               "outcome": "Ekonomi diselamatkan. Sebagian pelaku tidak diadili, dan korban menerima kompensasi tanpa kebenaran.",
               "why": "Stabilitas yang dibeli dengan keadilan adalah utang generasi berikutnya.",
-              "next": null
+              "next": null,
+              "end": "pengorbanan_akhir",
+              "epilogue": true
+            },
+            {
+              "label": "Buka Berkas Lingkar Sembilan: sembilan kursi di balik tujuh meja.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "saga4_enter",
+                "saga3_final",
+                "nine_circle_open"
+              ],
+              "outcome": "Berkas Lingkar Sembilan dibuka. Di dalamnya, sembilan rekening, sembilan domain, dan satu kursi yang sudah disiapkan untuk protagonis.",
+              "why": "Berkas yang paling berbahaya bukan yang berisi pelaku, tetapi yang berisi masa depan kita sendiri.",
+              "next": 3000
             }
           ]
         }
@@ -44605,6 +44679,5363 @@ window.VN_DATA = {
         }
       ],
       "next": 2044
+    },
+    {
+      "id": 3000,
+      "act": 27,
+      "title": "Berkas yang Tidak Pernah Ditutup",
+      "place": "Arsip Nasional · Jakarta",
+      "time": "Hari 780",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Ketua Satgas Berkas Nol",
+      "focus": "Menghubungkan kembali tujuh perkara kecil yang tampak selesai.",
+      "caseNote": "Tujuh berkas lama dibuka. Semuanya memakai klausul arbitrase, polis asuransi, dan yayasan yang sama.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di rak paling belakang, tujuh map lama diletakkan berdampingan. Debu di atasnya sama tebal, tetapi nomor berkasnya berurutan tanpa pernah dicatat sebagai satu jaringan."
+        },
+        {
+          "who": "vela",
+          "text": "Saya membawa salinan buku besar Bank Settlements. Di sana ada sembilan rekening yang tidak pernah tidur, dan tujuh di antaranya cocok dengan berkas yang Anda pegang."
+        },
+        {
+          "who": "sena",
+          "text": "Karcis pasar, koperasi, akta tanah, lelang, tambang, kapal, sekolah. Tujuh perkara kecil, tujuh ujian. Mereka tidak mencari uang; mereka mencari tahu institusi mana yang bisa dibeli."
+        },
+        {
+          "who": "you",
+          "text": "Kalau begitu, kita bukan membuka berkas lama. Kita sedang membaca kurikulum sebuah organisasi."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Dari mana kamu memulai Berkas Nol?",
+          "options": [
+            {
+              "label": "Audit forensik ketujuh berkas, cocokkan klausul, polis, dan yayasan sebelum bicara ke publik.",
+              "points": 100,
+              "integrity": 4,
+              "leadership": 5,
+              "flags": [
+                "seed_audit",
+                "berkas_nol"
+              ],
+              "outcome": "Tujuh klausul arbitrase identik. Polis asuransi diterbitkan oleh perusahaan yang sama, dan yayasan penerima dana memakai alamat perpustakaan lama.",
+              "why": "Pola kecil yang konsisten lebih kuat daripada tuduhan besar.",
+              "next": 3001
+            },
+            {
+              "label": "Umumkan bahwa tujuh perkara lama adalah satu konspirasi global.",
+              "points": 35,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "premature_expose"
+              ],
+              "outcome": "Publik terkejut. Tiga saksi menarik kesaksian, dan kantor yayasan mengosongkan arsip dalam semalam.",
+              "why": "Membuka kesimpulan sebelum bukti memberi pelaku waktu menghapus jejak.",
+              "next": 3001
+            },
+            {
+              "label": "Bentuk satgas rahasia agar tidak ada kebocoran.",
+              "points": 60,
+              "integrity": -2,
+              "leadership": 3,
+              "flags": [
+                "secret_taskforce"
+              ],
+              "outcome": "Satgas bekerja tanpa pemberitahuan. Dua pejabat menolak diperiksa karena tidak ada surat tugas publik.",
+              "why": "Kerahasiaan mempercepat langkah, tetapi melemahkan legitimasi."
+            }
+          ]
+        }
+      ],
+      "next": 3001
+    },
+    {
+      "id": 3001,
+      "act": 27,
+      "title": "Kartu Perpustakaan",
+      "place": "Perpustakaan Fajar · Jakarta",
+      "time": "Hari 784",
+      "bg": "office",
+      "echelon": "Jaksa Agung · Ketua Satgas Berkas Nol",
+      "focus": "Menelusuri beasiswa yang mencetak penegak hukum untuk jaringan.",
+      "caseNote": "Di dalam map lama ada kartu perpustakaan dengan nama protagonis dan nomor beasiswa Yayasan Sembilan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Kartu itu tipis dan sudah menguning. Nama protagonis tercetak rapi, bersama dua puluh nama lain yang kini duduk di kursi jaksa, hakim, dan regulator."
+        },
+        {
+          "who": "sena",
+          "text": "Yayasan Sembilan memberi beasiswa kepada anak-anak yang punya rasa keadilan tinggi dan masa lalu yang mudah dibentuk. Saya mengusulkan namamu dulu."
+        },
+        {
+          "who": "vela",
+          "text": "Sembilan penerima beasiswa sekarang mengawasi sistem hukum. Delapan lainnya sudah pensiun, meninggal, atau menghilang."
+        },
+        {
+          "who": "you",
+          "text": "Jadi karier saya bukan kecelakaan. Itu bagian dari uji coba yang lebih panjang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa yang kamu lakukan dengan temuan beasiswa?",
+          "options": [
+            {
+              "label": "Telusuri semua penerima beasiswa, penguji, dan donatur tanpa mengumumkan nama korban.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 4,
+              "flags": [
+                "scholarship_audit",
+                "sena_testimony"
+              ],
+              "outcome": "Dua puluh nama teridentifikasi. Tiga di antaranya bersedia menjadi saksi; dua lainnya ternyata sudah mencoba keluar dari jaringan.",
+              "why": "Membongkar sistem tidak berarti menghukum semua orang yang pernah masuk ke dalamnya.",
+              "next": 3002
+            },
+            {
+              "label": "Umumkan nama semua penerima beasiswa sebagai bagian dari jaringan.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "scholarship_expose"
+              ],
+              "outcome": "Publik menghakimi semua penerima. Dua saksi potensial kehilangan pekerjaan, dan satu bunuh diri.",
+              "why": "Keterbukaan tanpa kehati-hatian menghukum orang yang juga korban.",
+              "next": 3002
+            },
+            {
+              "label": "Simpan temuan dan selidiki Sena secara rahasia.",
+              "points": 50,
+              "integrity": -2,
+              "leadership": 3,
+              "flags": [
+                "sena_secret"
+              ],
+              "outcome": "Sena diperiksa tanpa sepengetahuan tim. Ia menyadari pengawasan itu dan berhenti memberi informasi.",
+              "why": "Kecurigaan yang disembunyikan menutup sumber yang paling berharga."
+            }
+          ]
+        }
+      ],
+      "next": 3002
+    },
+    {
+      "id": 3002,
+      "act": 27,
+      "title": "Sembilan Nama",
+      "place": "Ruang Sidang Satgas · Jakarta",
+      "time": "Hari 788",
+      "bg": "hq",
+      "echelon": "Jaksa Agung · Ketua Satgas Berkas Nol",
+      "focus": "Memutuskan siapa yang dilindungi saat sembilan nama terbuka.",
+      "caseNote": "Buku besar Vela memuat sembilan nama. Dua di antaranya sudah dihapus, tetapi bayangannya masih terlihat.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di layar, sembilan kotak tersusun seperti meja. Tujuh kotak berisi nama dewan. Dua kotak kosong, dengan kode yang sama: NINE."
+        },
+        {
+          "who": "vela",
+          "text": "Dua kursi kosong itu bukan kekosongan. Itu kursi yang menunggu orang hidup. Salah satunya mungkin sudah diisi oleh orang yang sedang duduk di ruangan ini."
+        },
+        {
+          "who": "amara",
+          "text": "Kalau kita mempublikasikan sembilan nama, sembilan negara akan menutup perbatasan. Kalau kita diam, mereka punya waktu memindahkan aset."
+        },
+        {
+          "who": "you",
+          "text": "Kita lindungi saksi dulu. Nama tanpa saksi hanya daftar orang yang akan saling meniadakan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa prioritas pertama satgas?",
+          "options": [
+            {
+              "label": "Lindungi Vela dan semua saksi kecil, lalu buka jalur investigasi ke bank.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "vela_protected",
+                "nine_names"
+              ],
+              "outcome": "Vela dan keluarganya dipindahkan. Tujuh saksi lama mendapat pengamanan, dan jalur bank dibuka tanpa kebocoran.",
+              "why": "Saksi adalah bukti yang bisa berbicara; lindungi mereka sebelum mengejar nama.",
+              "next": 3003
+            },
+            {
+              "label": "Geledah Bank Settlements malam ini sebelum aset dipindahkan.",
+              "points": 50,
+              "integrity": -3,
+              "leadership": 3,
+              "flags": [
+                "bank_raid_early"
+              ],
+              "outcome": "Geledah berjalan. Dokumen penting sudah dibakar, tetapi server cadangan berhasil disita.",
+              "why": "Kecepatan tanpa persiapan hanya menyisakan abu.",
+              "next": 3003
+            },
+            {
+              "label": "Umumkan sembilan nama dan biarkan publik menekan pemerintah.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "nine_public"
+              ],
+              "outcome": "Nama tersebar. Dua saksi menghilang, dan tiga negara menyebut Indonesia melanggar kedaulatan.",
+              "why": "Tekanan publik tidak menggantikan perlindungan saksi."
+            }
+          ]
+        }
+      ],
+      "next": 3003
+    },
+    {
+      "id": 3003,
+      "act": 27,
+      "title": "Ruang Tanpa Jendela",
+      "place": "Perpustakaan Lama · Kota Tua",
+      "time": "Hari 792",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Ketua Satgas Berkas Nol",
+      "focus": "Membaca perjanjian pendiri yang berubah menjadi mesin kekuasaan.",
+      "caseNote": "Sena membuka Perjanjian Kota Fajar 1946: sembilan kurator untuk mencegah perang dunia ketiga.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Perjanjian itu ditulis tangan di atas kertas tebal. Sembilan tanda tangan, sembilan negara, satu tujuan: mengelola sumber daya yang tidak boleh dikuasai satu negara."
+        },
+        {
+          "who": "sena",
+          "text": "Mereka tidak mulai sebagai penjahat. Mereka mulai sebagai penjaga gudang pangan, bank pembangunan, dan pengadilan arbitrase setelah perang. Lalu tidak ada yang menghentikan mereka."
+        },
+        {
+          "who": "wali",
+          "text": "Perjanjian itu masih sah. Kami menjaga dunia dari kekacauan yang Anda sebut demokrasi. Setiap krisis yang Anda lihat adalah harga dari stabilitas yang tidak Anda pahami."
+        },
+        {
+          "who": "you",
+          "text": "Stabilitas yang dibeli dengan menghapus pilihan orang lain bukan perdamaian. Itu penjara yang rapi."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu memakai sejarah Lingkar Sembilan?",
+          "options": [
+            {
+              "label": "Gunakan perjanjian asli sebagai bukti, tetapi tuntut amendemen yang membuka sembilan kursi pada pengawasan publik.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "fajar_accord",
+                "amendment_push"
+              ],
+              "outcome": "Perjanjian diajukan sebagai bukti sejarah. Tiga negara mendukung amendemen, dan dua kurator mulai membuka dokumen internal.",
+              "why": "Sejarah bisa menjadi dasar tuntutan, bukan alasan untuk menyerah.",
+              "next": 3004
+            },
+            {
+              "label": "Tolak perjanjian itu sepenuhnya dan sebut semua kurator penjahat.",
+              "points": 45,
+              "integrity": -2,
+              "leadership": 3,
+              "flags": [
+                "accord_rejected"
+              ],
+              "outcome": "Perjanjian ditolak di ruang publik. Dua negara yang masih menghormatinya menolak bekerja sama.",
+              "why": "Menolak masa lalu tanpa memahami asalnya memutus jalan damai.",
+              "next": 3004
+            },
+            {
+              "label": "Gunakan perjanjian untuk bernegosiasi dengan kurator secara rahasia.",
+              "points": 35,
+              "integrity": -4,
+              "leadership": 2,
+              "flags": [
+                "accord_secret"
+              ],
+              "outcome": "Negosiasi rahasia dimulai. Kurator menawarkan pengakuan terbatas dengan syarat tidak ada pengadilan.",
+              "why": "Negosiasi tanpa korban di ruangan akan mengulang pola lama."
+            }
+          ]
+        }
+      ],
+      "next": 3004
+    },
+    {
+      "id": 3004,
+      "act": 27,
+      "title": "Bekas Mentor",
+      "place": "Rumah Sena · Bogor",
+      "time": "Hari 796",
+      "bg": "night",
+      "echelon": "Jaksa Agung · Ketua Satgas Berkas Nol",
+      "focus": "Menghadapi mentor yang membuka jalan sekaligus menutup kebenaran.",
+      "caseNote": "Sena mengaku pernah menjadi kurator kesembilan, lalu keluar setelah sebuah uji coba menewaskan saksi.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di rumah itu tidak ada trofi. Hanya rak buku, foto kelas, dan satu kursi kosong di depan meja. Sena menuangkan teh, lalu meletakkan cincin kecil di atas meja."
+        },
+        {
+          "who": "sena",
+          "text": "Aku dulu duduk di kursi kesembilan. Aku percaya kami menjaga dunia. Setelah seorang saksi dibunuh di kota ini, aku tahu kami hanya menjaga diri sendiri."
+        },
+        {
+          "who": "vela",
+          "text": "Kalau dia kurator, dia punya kunci. Tapi kunci yang diberikan oleh penjaga bisa juga menjadi jebakan."
+        },
+        {
+          "who": "you",
+          "text": "Saya tidak akan menghapus jasa Anda. Saya juga tidak akan membiarkan jasa itu menjadi kekebalan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu menangani Sena?",
+          "options": [
+            {
+              "label": "Tetapkan Sena sebagai saksi kunci dengan perlindungan penuh dan audit independen atas semua keterangannya.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "sena_witness",
+                "mentor_accountability"
+              ],
+              "outcome": "Sena menyerahkan cincin, kode arsip, dan catatan rapat. Setiap keterangannya diuji oleh dua auditor independen.",
+              "why": "Menghormati mentor berarti berani menguji kebenarannya.",
+              "next": 3005
+            },
+            {
+              "label": "Tahan Sena agar publik melihat tidak ada yang kebal.",
+              "points": 50,
+              "integrity": 1,
+              "leadership": 3,
+              "flags": [
+                "sena_arrest"
+              ],
+              "outcome": "Sena ditahan. Pendukungnya kecewa, dan kode arsip yang hanya ia ketahui tidak bisa dibuka.",
+              "why": "Penahanan simbolik bisa mengunci bukti yang hidup.",
+              "next": 3005
+            },
+            {
+              "label": "Biarkan Sena tetap menjadi penasihat tanpa catatan resmi.",
+              "points": 30,
+              "integrity": -4,
+              "leadership": 2,
+              "flags": [
+                "sena_informal"
+              ],
+              "outcome": "Sena membantu tanpa status. Keputusan penting tidak tercatat, dan tim kehilangan jejak siapa yang tahu apa.",
+              "why": "Nasihat tanpa catatan mudah berubah menjadi kekebalan."
+            }
+          ]
+        }
+      ],
+      "next": 3005
+    },
+    {
+      "id": 3005,
+      "act": 27,
+      "title": "Saksi yang Terlupakan",
+      "place": "Ruang Saksi · Kejaksaan Agung",
+      "time": "Hari 800",
+      "bg": "office",
+      "echelon": "Jaksa Agung · Ketua Satgas Berkas Nol",
+      "focus": "Menyatukan pelaku kecil yang dulu tidak saling mengenal.",
+      "caseNote": "Jaring, Minah, Gita, dan Bima bertemu untuk pertama kali dan menyadari pola yang sama.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Empat orang duduk di ruang yang sama. Tidak ada yang pernah bertemu, tetapi mereka saling mengenali nama dari map yang pernah mereka antar, tanda tangan yang pernah mereka lihat, dan rasa takut yang sama."
+        },
+        {
+          "who": "jaring",
+          "text": "Saya kira saya hanya mengambil karcis. Ternyata setiap karcis mengajari mereka siapa yang bisa dibeli di pasar."
+        },
+        {
+          "who": "minah",
+          "text": "Tanah saya dipakai untuk menguji notaris. Kalau notaris bisa dibeli, semua tanah bisa dipindahkan."
+        },
+        {
+          "who": "gita",
+          "text": "Saya menandatangani akta karena takut. Sekarang saya tahu setiap tanda tangan saya menjadi contoh untuk kota lain."
+        },
+        {
+          "who": "you",
+          "text": "Kalian bukan pelaku kecil dalam cerita besar. Kalian adalah saksi pertama yang membuat cerita itu bisa dibuktikan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu menyusun kesaksian para saksi lama?",
+          "options": [
+            {
+              "label": "Dengar semua saksi, catat peran masing-masing, dan hubungkan ke berkas baru tanpa menyamakan korban dengan pelaku.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "seed_witnesses",
+                "restorative_path"
+              ],
+              "outcome": "Empat kesaksian direkam. Jaring, Minah, Gita, dan Bima mendapat pendamping hukum dan perlindungan.",
+              "why": "Keadilan besar harus tetap bisa membedakan pelaku, korban, dan orang yang dipaksa.",
+              "next": 3006
+            },
+            {
+              "label": "Pilih dua saksi terkuat agar proses cepat.",
+              "points": 45,
+              "integrity": -2,
+              "leadership": 2,
+              "flags": [
+                "selected_seed_witnesses"
+              ],
+              "outcome": "Dua saksi tampil. Dua lainnya merasa dipakai lagi, dan satu menarik diri.",
+              "why": "Memilih saksi favorit mengulang logika jaringan.",
+              "next": 3006
+            },
+            {
+              "label": "Simpan kesaksian mereka sampai semua pelaku besar ditahan.",
+              "points": 40,
+              "integrity": -3,
+              "leadership": 1,
+              "flags": [
+                "delayed_witnesses"
+              ],
+              "outcome": "Kesaksian disimpan. Dua saksi merasa kebenarannya ditunda lagi, dan salah satunya menerima tawaran dari yayasan.",
+              "why": "Menunda kebenaran memberi pelaku waktu membeli kesabaran."
+            }
+          ]
+        }
+      ],
+      "next": 3006
+    },
+    {
+      "id": 3006,
+      "act": 27,
+      "title": "Menara Kembar",
+      "place": "Yayasan Fajar · Jakarta",
+      "time": "Hari 804",
+      "bg": "audit",
+      "echelon": "Jaksa Agung · Ketua Satgas Berkas Nol",
+      "focus": "Menyita protokol suksesi yang menyebut nama protagonis.",
+      "caseNote": "Di kantor yayasan, ditemukan Protokol Suksesi: rencana mengisi kursi kesembilan dengan jaksa yang mereka bentuk.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Lantai dua puluh sembilan bersih seperti ruang pamer. Di balik lemari arsip, satu brankas menyimpan map bertanda NINE. Di dalamnya, nama protagonis tercetak di halaman pertama."
+        },
+        {
+          "who": "vela",
+          "text": "Protokol ini memperkirakan setiap langkah Anda: kenaikan jabatan, kasus yang Anda ambil, bahkan pidato yang Anda sampaikan. Mereka tidak hanya mengawasi; mereka menulis."
+        },
+        {
+          "who": "wali",
+          "text": "Kami tidak menulis hidup Anda. Kami menyiapkan panggung agar orang yang tepat sampai ke kursi yang tepat. Anda bebas memilih peran."
+        },
+        {
+          "who": "you",
+          "text": "Kalau panggungnya milik Anda, kebebasan saya hanya bagian dari naskah."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa yang kamu lakukan dengan Protokol Suksesi?",
+          "options": [
+            {
+              "label": "Segel dokumen, audit semua nama di dalamnya, dan buka hanya bagian yang sudah terverifikasi.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "succession_protocol",
+                "protocol_sealed"
+              ],
+              "outcome": "Protokol disegel. Audit menemukan empat pejabat aktif yang namanya masuk dalam rencana suksesi.",
+              "why": "Dokumen yang mengatur masa depan harus dibaca dengan hati-hati, bukan dipamerkan.",
+              "next": 3007
+            },
+            {
+              "label": "Umumkan seluruh protokol agar publik tahu siapa yang telah dibentuk.",
+              "points": 35,
+              "integrity": -4,
+              "leadership": 2,
+              "flags": [
+                "protocol_public"
+              ],
+              "outcome": "Protokol tersebar. Publik marah, tetapi nama-nama yang belum terbukti ikut dihukum opini.",
+              "why": "Kebenaran tanpa proses menjadi senjata baru.",
+              "next": 3007
+            },
+            {
+              "label": "Salin protokol secara rahasia untuk negosiasi dengan kurator.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "protocol_secret"
+              ],
+              "outcome": "Salinan rahasia dibuat. Kurator mengetahui dan menawarkan kursi kesembilan sebagai imbalan diam.",
+              "why": "Rahasia yang dipakai untuk bernegosiasi mudah berubah menjadi kompromi."
+            }
+          ]
+        }
+      ],
+      "next": 3007
+    },
+    {
+      "id": 3007,
+      "act": 27,
+      "title": "Peta Sembilan",
+      "place": "Ruang Kerja Jaksa Agung · Jakarta",
+      "time": "Hari 808",
+      "bg": "agung",
+      "echelon": "Jaksa Agung · Ketua Satgas Berkas Nol",
+      "focus": "Memilih domain pertama dari sembilan jaringan global.",
+      "caseNote": "Peta sembilan domain tergantung di dinding: uang, energi, pangan, data, media, senjata, logistik, hukum, dan dinasti.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Sembilan garis menghubungkan Jakarta ke kota-kota yang tidak pernah muncul dalam laporan resmi. Di tengah peta, satu titik kosong bertuliskan NINE."
+        },
+        {
+          "who": "amara",
+          "text": "Kita tidak bisa menyerang sembilan domain sekaligus. Satu kesalahan akan membuat delapan lainnya menutup pintu."
+        },
+        {
+          "who": "noor",
+          "text": "Uang adalah pintu paling terbuka. Bank Settlements mencatat semuanya, termasuk pembayaran untuk operasi yang belum terjadi."
+        },
+        {
+          "who": "you",
+          "text": "Kita mulai dari uang. Bukan karena uang paling penting, tetapi karena uang meninggalkan jejak paling sulit dihapus."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Domain mana yang kamu kejar lebih dulu?",
+          "options": [
+            {
+              "label": "Bank Settlements dan sistem kliring, dengan tim forensik serta pengawasan lintas negara.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "target_bank",
+                "clearing_first"
+              ],
+              "outcome": "Satgas kliring dibentuk. Vela menyerahkan kunci audit, dan tiga negara setuju membuka catatan bersama.",
+              "why": "Uang adalah bahasa yang dipakai semua domain lain.",
+              "next": 3008
+            },
+            {
+              "label": "Legion Meridian dan pasukan swasta, agar tidak ada kekerasan saat penyelidikan berjalan.",
+              "points": 60,
+              "integrity": 0,
+              "leadership": 4,
+              "flags": [
+                "target_legion"
+              ],
+              "outcome": "Fokus diarahkan ke Legion. Dua kontrak senjata dibongkar, tetapi bank memindahkan dana ke yurisdiksi baru.",
+              "why": "Menghentikan kekerasan dulu melindungi tim, tetapi memberi uang waktu kabur.",
+              "next": 3008
+            },
+            {
+              "label": "Cermin Global dan media, agar publik tidak dibentuk oleh narasi kurator.",
+              "points": 50,
+              "integrity": -2,
+              "leadership": 3,
+              "flags": [
+                "target_media"
+              ],
+              "outcome": "Fokus diarahkan ke media. Satu jaringan berita membuka arsip, tetapi bank tetap menjadi kotak hitam.",
+              "why": "Narasi penting, tetapi tanpa jejak uang ia mudah dibantah."
+            }
+          ]
+        }
+      ],
+      "next": 3008
+    },
+    {
+      "id": 3008,
+      "act": 28,
+      "title": "Kota yang Tidak Punya Pajak",
+      "place": "Kota Penyelesaian · Distrik Kliring",
+      "time": "Hari 812",
+      "bg": "night",
+      "echelon": "Jaksa Agung · Penjaga Sistem Pembayaran",
+      "focus": "Memasuki kota netral yang menjual kerahasiaan sebagai layanan publik.",
+      "caseNote": "Kota Penyelesaian tidak punya pajak, tetapi setiap transaksi dunia melewati mejanya.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di Kota Penyelesaian, tidak ada bendera di gedung pemerintah. Yang ada hanya papan digital: kurs, suhu, dan jumlah transaksi per detik."
+        },
+        {
+          "who": "vela",
+          "text": "Bank Settlements tidak menyimpan uang. Ia menyimpan izin. Setiap bank di dunia butuh kliringnya untuk menyelesaikan pembayaran lintas negara."
+        },
+        {
+          "who": "mahesa",
+          "text": "Kalau kita masuk dengan rombongan resmi, mereka akan menuntut imunitas diplomatik. Kalau kita masuk diam-diam, kita melanggar kedaulatan kota."
+        },
+        {
+          "who": "you",
+          "text": "Kita masuk dengan surat perjanjian bantuan hukum. Bukan untuk menyerang kota, tetapi untuk memeriksa transaksi yang merugikan warga negara kami."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu masuk ke Kota Penyelesaian?",
+          "options": [
+            {
+              "label": "Ajukan perjanjian bantuan hukum, bawa auditor, dan minta pengawasan dua negara netral.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "settlement_entry",
+                "legal_mission"
+              ],
+              "outcome": "Perjanjian bantuan hukum diterima. Auditor masuk dengan izin resmi, dan dua pengawas netral mencatat setiap langkah.",
+              "why": "Kerahasiaan tidak boleh menjadi tembok yang melindungi kejahatan.",
+              "next": 3009
+            },
+            {
+              "label": "Masuk dengan tim rahasia dan salin server kliring sebelum izin dicabut.",
+              "points": 45,
+              "integrity": -4,
+              "leadership": 2,
+              "flags": [
+                "covert_entry"
+              ],
+              "outcome": "Tim menyalin sebagian server. Data didapat, tetapi dua anggota tertangkap dan kota menutup akses resmi.",
+              "why": "Operasi rahasia membeli kecepatan dengan legitimasi.",
+              "next": 3009
+            },
+            {
+              "label": "Minta koalisi negara menekan kota agar membuka buku besar.",
+              "points": 60,
+              "integrity": 0,
+              "leadership": 3,
+              "flags": [
+                "coalition_pressure"
+              ],
+              "outcome": "Koalisi menekan. Kota membuka satu lantai arsip, tetapi menyembunyikan ruang kliring utama.",
+              "why": "Tekanan kolektif berguna, tetapi kota menjual waktu kepada penawar tertinggi."
+            }
+          ]
+        }
+      ],
+      "next": 3009
+    },
+    {
+      "id": 3009,
+      "act": 28,
+      "title": "Rekening Nol",
+      "place": "Bank Settlements · Ruang Audit",
+      "time": "Hari 816",
+      "bg": "audit",
+      "echelon": "Jaksa Agung · Penjaga Sistem Pembayaran",
+      "focus": "Menemukan rekening yang menerima pembayaran untuk masa depan.",
+      "caseNote": "Rekening 000-NINE mencatat setoran dari tujuh perkara lama dan satu transfer bertanggal besok.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Layar audit menampilkan satu rekening tanpa nama pemilik. Saldo awalnya nol, lalu berdenyut setiap kali sebuah perkara kecil di Indonesia ditutup."
+        },
+        {
+          "who": "vela",
+          "text": "Setoran terakhir bertanggal besok. Keterangannya: upacara suksesi. Penerima manfaat: Kantor Jaksa Agung."
+        },
+        {
+          "who": "noor",
+          "text": "Ini bukan rekening gelap. Ini rekening yang disiapkan untuk Anda, agar Anda masuk ke sistem sebagai pemilik, bukan sebagai penuntut."
+        },
+        {
+          "who": "you",
+          "text": "Kalau saya menerima rekening ini, seluruh penyelidikan bisa dibalik menjadi bukti bahwa saya bagian dari mereka."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa yang kamu lakukan dengan Rekening Nol?",
+          "options": [
+            {
+              "label": "Bekukan melalui perintah multi-yurisdiksi, catat rantai custody, dan umumkan hanya setelah pengadilan menguji.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "zero_account",
+                "account_frozen"
+              ],
+              "outcome": "Rekening dibekukan di tiga yurisdiksi. Pengadilan menetapkan statusnya sebagai barang bukti, dan transfer besok gagal.",
+              "why": "Membekukan rekening adalah tindakan hukum, bukan perang pribadi.",
+              "next": 3010
+            },
+            {
+              "label": "Umumkan rekening itu ke publik sebagai bukti konspirasi.",
+              "points": 35,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "zero_account_public"
+              ],
+              "outcome": "Publik melihat nama kantor Anda di rekening. Kebencian meluas sebelum klarifikasi selesai.",
+              "why": "Kebenaran setengah matang bisa membakar rumah sendiri.",
+              "next": 3010
+            },
+            {
+              "label": "Biarkan transfer masuk, lalu lacak pengirimnya.",
+              "points": 60,
+              "integrity": -2,
+              "leadership": 3,
+              "flags": [
+                "zero_account_bait"
+              ],
+              "outcome": "Transfer masuk. Pengirimnya memakai jaringan satelit, tetapi rekening menerima satu pesan: selamat datang di kursi kesembilan.",
+              "why": "Umpan memberi arah, tetapi juga memberi mereka kendali atas narasi."
+            }
+          ]
+        }
+      ],
+      "next": 3010
+    },
+    {
+      "id": 3010,
+      "act": 28,
+      "title": "Kurator Keuangan",
+      "place": "Ruang Video Bank Settlements",
+      "time": "Hari 820",
+      "bg": "hq",
+      "echelon": "Jaksa Agung · Penjaga Sistem Pembayaran",
+      "focus": "Berhadapan dengan kurator yang menganggap dunia sebagai neraca.",
+      "caseNote": "Kanselir Wali muncul di layar dan menawarkan stabilitas dengan syarat satu tanda tangan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Layar menyala tanpa kamera. Hanya suara, dan satu grafik yang bergerak pelan: pertumbuhan dunia, kemiskinan, dan jumlah negara gagal."
+        },
+        {
+          "who": "wali",
+          "text": "Saya tidak meminta Anda berhenti. Saya meminta Anda memilih angka yang lebih baik. Setiap penuntutan menciptakan ketidakpastian, dan ketidakpastian membunuh lebih banyak orang daripada korupsi."
+        },
+        {
+          "who": "amara",
+          "text": "Itu argumen yang sama yang dipakai setiap rezim. Mereka menghitung kematian sebagai biaya, lalu menyebutnya efisiensi."
+        },
+        {
+          "who": "you",
+          "text": "Saya tidak menukar korban dengan grafik. Kalau stabilitas hanya bisa bertahan dengan menyembunyikan kejahatan, stabilitas itu sudah gagal."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu merespons tawaran Wali?",
+          "options": [
+            {
+              "label": "Tolak kesepakatan, ajukan panggilan pengadilan, dan buka catatan kliring kepada pengawas.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "wali_refused",
+                "clearing_subpoena"
+              ],
+              "outcome": "Panggilan dikirim. Wali menolak hadir, tetapi catatan kliring dibuka dan tiga bank nasional menarik dukungan.",
+              "why": "Menolak tawaran kekuasaan harus disertai bukti, bukan hanya pidato.",
+              "next": 3011
+            },
+            {
+              "label": "Terima negosiasi terbatas untuk membuka catatan tanpa pengadilan.",
+              "points": 50,
+              "integrity": -2,
+              "leadership": 3,
+              "flags": [
+                "wali_negotiation"
+              ],
+              "outcome": "Wali membuka sebagian catatan. Data menunjukkan aliran dana, tetapi empat nama dihapus sebelum diserahkan.",
+              "why": "Negosiasi dengan pemilik data menentukan kebenaran yang kita terima.",
+              "next": 3011
+            },
+            {
+              "label": "Tawarkan imunitas kepada Wali jika ia membuka sembilan nama.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 2,
+              "flags": [
+                "wali_immunity"
+              ],
+              "outcome": "Wali menerima tawaran. Sembilan nama terbuka, tetapi publik melihat pemimpin jaringan berjalan bebas.",
+              "why": "Imunitas untuk raja jaringan adalah kekalahan yang dibungkus kemenangan."
+            }
+          ]
+        }
+      ],
+      "next": 3011
+    },
+    {
+      "id": 3011,
+      "act": 28,
+      "title": "Lelang Utang",
+      "place": "Bursa Kliring · Kota Penyelesaian",
+      "time": "Hari 824",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Sistem Pembayaran",
+      "focus": "Menghentikan lelang utang negara yang dipakai untuk membeli kebijakan.",
+      "caseNote": "Sembilan negara miskin melelang utang mereka. Pembeli terbesar adalah yayasan milik kurator.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di layar bursa, utang sembilan negara bergerak seperti harga ikan. Setiap kenaikan satu persen berarti sekolah, rumah sakit, atau jalan yang tidak dibangun."
+        },
+        {
+          "who": "mahesa",
+          "text": "Kalau kita melarang lelang, negara-negara itu kehilangan pembiayaan. Kalau kita membiarkannya, kebijakan mereka dibeli oleh pemegang utang."
+        },
+        {
+          "who": "noor",
+          "text": "Kita bisa membeli utang melalui bank pembangunan bersama, dengan syarat audit dan restrukturisasi yang melindungi warga."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak boleh menandingi mereka dalam permainan yang sama. Kita ubah aturannya: utang tidak boleh menjadi hak veto atas kedaulatan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa strategi menghadapi lelang utang?",
+          "options": [
+            {
+              "label": "Bentuk konsorsium negara untuk membeli utang secara transparan dan mengubahnya menjadi pembiayaan pembangunan.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "debt_consortium",
+                "debt_transparency"
+              ],
+              "outcome": "Konsorsium terbentuk. Tiga negara membatalkan lelang, dan utang mereka dialihkan ke program pembangunan yang diaudit publik.",
+              "why": "Utang bisa menjadi alat penjajahan baru; kerja sama bisa mengubahnya menjadi jembatan.",
+              "next": 3012
+            },
+            {
+              "label": "Biarkan lelang berjalan dan siapkan dana darurat untuk negara yang jatuh.",
+              "points": 45,
+              "integrity": -2,
+              "leadership": 3,
+              "flags": [
+                "debt_rescue"
+              ],
+              "outcome": "Lelang selesai. Dua negara kehilangan kendali anggaran, dan dana darurat hanya menutup sebagian kerugian.",
+              "why": "Menunggu keruntuhan lalu menolong bukan strategi, hanya reaksi.",
+              "next": 3012
+            },
+            {
+              "label": "Terima tawaran kurator untuk menstabilkan utang dengan syarat kebijakan.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "debt_deal"
+              ],
+              "outcome": "Utang stabil. Kurator mendapat hak meninjau anggaran, dan parlemen kehilangan ruang kebijakan.",
+              "why": "Stabilitas yang dibeli dengan kebijakan orang lain adalah penjajahan halus."
+            }
+          ]
+        }
+      ],
+      "next": 3012
+    },
+    {
+      "id": 3012,
+      "act": 28,
+      "title": "Pencucian di Laut",
+      "place": "Pelabuhan Kliring · Kota Penyelesaian",
+      "time": "Hari 828",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Sistem Pembayaran",
+      "focus": "Menelusuri asuransi maritim yang mencuci uang lewat kapal dan kargo.",
+      "caseNote": "Polis asuransi dari kasus kapal lama muncul lagi, kini menutupi pengiriman senjata dan dana kampanye.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di dermaga, kontainer-kontainer berbaris seperti kota kecil. Setiap kontainer punya tiga pemilik, dua tujuan, dan satu polis asuransi yang sama."
+        },
+        {
+          "who": "vela",
+          "text": "Polis ini membayar klaim fiktif untuk mencuci uang. Setiap kapal yang tenggelam secara administratif menghasilkan uang tunai yang tidak pernah hilang."
+        },
+        {
+          "who": "mahesa",
+          "text": "Kalau kita menyita semua kapal, perdagangan negara-negara kecil ikut lumpuh. Kita perlu membedakan kargo sah dan kargo palsu."
+        },
+        {
+          "who": "you",
+          "text": "Kita ikuti polisnya, bukan benderanya. Pemilik manfaat di balik polis itu yang harus kita tangkap."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu membongkar pencucian maritim?",
+          "options": [
+            {
+              "label": "Lacak pemilik manfaat polis, audit klaim fiktif, dan sita hanya kargo yang terbukti terkait.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "insurance_trail",
+                "cargo_targeted"
+              ],
+              "outcome": "Jejak polis mengarah ke yayasan yang sama dengan Beasiswa Sembilan. Enam klaim fiktif dibekukan tanpa menghentikan perdagangan sah.",
+              "why": "Menyerang sistem harus tepat sasaran agar korban tidak ikut tenggelam.",
+              "next": 3013
+            },
+            {
+              "label": "Sita seluruh armada yang memakai polis tersebut.",
+              "points": 45,
+              "integrity": -3,
+              "leadership": 2,
+              "flags": [
+                "fleet_seized"
+              ],
+              "outcome": "Armada disita. Pencucian berhenti, tetapi ribuan pekerja pelabuhan kehilangan penghasilan dan dua negara protes.",
+              "why": "Tindakan luas tanpa pembeda menghukum orang yang tidak bersalah.",
+              "next": 3013
+            },
+            {
+              "label": "Berikan amnesti kepada pemilik kapal yang mau bersaksi.",
+              "points": 50,
+              "integrity": -2,
+              "leadership": 3,
+              "flags": [
+                "shipping_amnesty"
+              ],
+              "outcome": "Tiga pemilik bersaksi. Satu di antaranya tetap menjalankan kapal untuk kurator, dan bukti baru terkontaminasi.",
+              "why": "Amnesti bisa membuka pintu, tetapi juga memberi pelaku kaki kedua."
+            }
+          ]
+        }
+      ],
+      "next": 3013
+    },
+    {
+      "id": 3013,
+      "act": 28,
+      "title": "Sanksi Palsu",
+      "place": "Kantor Yayasan Bantuan · Jenewa",
+      "time": "Hari 832",
+      "bg": "office",
+      "echelon": "Jaksa Agung · Penjaga Sistem Pembayaran",
+      "focus": "Membongkar yayasan yang memakai bantuan kemanusiaan untuk menghindari sanksi.",
+      "caseNote": "Dana bantuan bencana dipakai untuk membayar perusahaan cangkang dan membeli pengaruh diplomatik.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di kantor yayasan, dinding penuh foto anak-anak yang menerima bantuan. Di ruang server, daftar penerima berbeda dengan daftar transfer."
+        },
+        {
+          "who": "vela",
+          "text": "Uang bantuan masuk melalui tiga bank, lalu keluar sebagai biaya logistik ke perusahaan yang tidak punya truk."
+        },
+        {
+          "who": "mahesa",
+          "text": "Kalau kita membekukan semua yayasan, bantuan bencana berhenti. Jangan sampai kita menghukum orang lapar karena pengurusnya korup."
+        },
+        {
+          "who": "you",
+          "text": "Kita bekukan rekening yang terbukti, lindungi program yang sah, dan minta pengawas independen membuka daftar penerima."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu menangani penyalahgunaan bantuan?",
+          "options": [
+            {
+              "label": "Bekukan rekening yang terbukti, lindungi program sah, dan buka audit penerima bantuan.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "charity_audit",
+                "aid_protected"
+              ],
+              "outcome": "Enam rekening dibekukan. Program bantuan tetap berjalan dengan pengawas baru, dan daftar penerima dipublikasikan.",
+              "why": "Korupsi harus dihentikan tanpa menghentikan bantuan.",
+              "next": 3014
+            },
+            {
+              "label": "Bekukan semua yayasan yang menerima dana dari bank tersebut.",
+              "points": 35,
+              "integrity": -4,
+              "leadership": 1,
+              "flags": [
+                "charity_freeze"
+              ],
+              "outcome": "Semua rekening dibekukan. Bantuan bencana berhenti selama dua minggu, dan tiga yayasan sah kehilangan dana.",
+              "why": "Tindakan kasar menciptakan korban baru.",
+              "next": 3014
+            },
+            {
+              "label": "Biarkan yayasan beroperasi dan selidiki hanya pengurusnya.",
+              "points": 50,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "charity_targeted"
+              ],
+              "outcome": "Pengurus diperiksa. Sebagian dana tetap mengalir, tetapi program bantuan tidak terganggu.",
+              "why": "Menyelidiki orang tanpa membekukan aliran memberi waktu pemindahan."
+            }
+          ]
+        }
+      ],
+      "next": 3014
+    },
+    {
+      "id": 3014,
+      "act": 28,
+      "title": "Kunci Cadangan",
+      "place": "Bank Sentral · Jakarta",
+      "time": "Hari 836",
+      "bg": "hq",
+      "echelon": "Jaksa Agung · Penjaga Sistem Pembayaran",
+      "focus": "Menahan serangan valuta yang memakai data kliring curian.",
+      "caseNote": "Kurator menyerang rupiah dengan data cadangan devisa yang bocor dari sistem kliring.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Pagi itu, layar pasar bergerak terlalu cepat. Rupiah melemah dua persen sebelum berita dibuka, seolah ada yang tahu angka cadangan sebelum negara mengumumkannya."
+        },
+        {
+          "who": "bram",
+          "text": "Data cadangan kita bocor lewat kliring. Mereka tahu kapan kita harus menjual dolar, dan mereka menyerang di titik paling lemah."
+        },
+        {
+          "who": "noor",
+          "text": "Kita bisa membalas dengan membuka cadangan secara real-time, tetapi itu juga memberi mereka informasi."
+        },
+        {
+          "who": "you",
+          "text": "Kita lawan dengan transparansi terukur: umumkan cadangan, minta bank sentral mitra menolak transaksi spekulatif, dan lindungi dana pensiun."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu mempertahankan rupiah?",
+          "options": [
+            {
+              "label": "Umumkan cadangan secara terukur, koordinasi bank sentral mitra, dan lindungi dana pensiun serta simpanan kecil.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "reserve_defense",
+                "pension_shield"
+              ],
+              "outcome": "Rupiah stabil dalam tiga hari. Spekulan kehilangan ruang, dan dana pensiun dilindungi dari kerugian.",
+              "why": "Pertahanan ekonomi harus melindungi warga, bukan hanya angka.",
+              "next": 3015
+            },
+            {
+              "label": "Terapkan kontrol modal dan hentikan semua transaksi asing.",
+              "points": 55,
+              "integrity": -3,
+              "leadership": 3,
+              "flags": [
+                "capital_controls"
+              ],
+              "outcome": "Kontrol modal menghentikan serangan, tetapi investasi asing menarik diri dan biaya impor naik.",
+              "why": "Pagar bisa menyelamatkan, tetapi juga mengurung.",
+              "next": 3015
+            },
+            {
+              "label": "Biarkan rupiah menyesuaikan diri agar pasar menemukan keseimbangannya.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "currency_float"
+              ],
+              "outcome": "Rupiah jatuh. Pasar pulih sebagian, tetapi harga pangan dan obat naik tajam.",
+              "why": "Pasar tidak selalu menemukan keseimbangan yang adil."
+            }
+          ]
+        }
+      ],
+      "next": 3015
+    },
+    {
+      "id": 3015,
+      "act": 28,
+      "title": "Runtuhnya Kliring",
+      "place": "Ruang Kendali Bank Settlements",
+      "time": "Hari 840",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Sistem Pembayaran",
+      "focus": "Memutus kliring global tanpa melumpuhkan pembayaran warga.",
+      "caseNote": "Bank Settlements mengancam mematikan kliring jika asetnya disita. Dunia menunggu.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di ruang kendali, satu tombol berlabel SETTLEMENT OFF menyala merah. Jika ditekan, sembilan bursa berhenti dan pembayaran lintas negara membeku."
+        },
+        {
+          "who": "wali",
+          "text": "Kalau Anda mematikan kliring, dunia kehilangan sistem pembayaran. Kalau Anda membiarkannya, Anda kehilangan kendali. Pilih mana yang lebih Anda benci."
+        },
+        {
+          "who": "amara",
+          "text": "Kita bisa membangun kliring publik bersama. Tidak secepat ini, tetapi tidak bisa dimatikan oleh satu keluarga."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak mematikan sistem. Kita ambil alih fungsi yang harusnya publik, lalu biarkan bank swasta bersaing di atasnya."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa masa depan sistem kliring?",
+          "options": [
+            {
+              "label": "Bangun kliring publik bersama, sambungkan bank nasional, dan jadikan Bank Settlements penyedia jasa, bukan pemilik jalur.",
+              "points": 100,
+              "integrity": 6,
+              "leadership": 6,
+              "flags": [
+                "public_clearing",
+                "settlement_reform"
+              ],
+              "outcome": "Kliring publik berdiri. Sembilan bank sentral bergabung, dan Bank Settlements kehilangan monopoli jalur pembayaran.",
+              "why": "Infrastruktur yang menguasai semua orang harus dimiliki semua orang.",
+              "next": 3016
+            },
+            {
+              "label": "Nasionalkan Bank Settlements dan tempatkan di bawah satu negara.",
+              "points": 60,
+              "integrity": -1,
+              "leadership": 4,
+              "flags": [
+                "settlement_nationalized"
+              ],
+              "outcome": "Bank dinasionalisasi. Kliring tetap berjalan, tetapi negara lain menolak bergantung pada satu yurisdiksi.",
+              "why": "Mengambil alih monopoli tidak otomatis menghapus monopoli.",
+              "next": 3016
+            },
+            {
+              "label": "Biarkan bank beroperasi di bawah pengawasan internasional yang lemah.",
+              "points": 45,
+              "integrity": -3,
+              "leadership": 2,
+              "flags": [
+                "settlement_supervised"
+              ],
+              "outcome": "Pengawasan dibentuk. Bank tetap beroperasi, dan dua direktur lama tetap duduk di komite.",
+              "why": "Pengawasan tanpa kewenangan hanya menjadi hiasan."
+            }
+          ]
+        }
+      ],
+      "next": 3016
+    },
+    {
+      "id": 3016,
+      "act": 29,
+      "title": "Pulau yang Tenggelam",
+      "place": "Atol Nusa Laut · Samudra Pasifik",
+      "time": "Hari 844",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Negosiator Ketahanan Global",
+      "focus": "Menjaga negara pulau yang dijual sebelum tenggelam.",
+      "caseNote": "Atol Nusa Laut kehilangan dua pertiga daratannya, dan sebuah dana iklim menawarkan membeli seluruh zona ekonominya.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Air pasang masuk ke sekolah pada pukul sembilan pagi. Anak-anak belajar dengan sepatu basah, sementara kapal pesiar milik dana iklim berlabuh di luar terumbu."
+        },
+        {
+          "who": "mahesa",
+          "text": "Dana itu menawarkan relokasi, rumah, dan kewarganegaraan. Syaratnya, mereka menyerahkan hak atas laut, tambang, dan ruang udara selama seratus tahun."
+        },
+        {
+          "who": "vela",
+          "text": "Uang relokasi berasal dari rekening yang sama dengan Bank Settlements. Mereka membeli negara yang tenggelam sebelum dunia sempat menghitung kerugiannya."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak boleh membiarkan orang kehilangan rumah dua kali: sekali karena air, sekali karena kontrak."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa sikapmu terhadap tawaran dana iklim?",
+          "options": [
+            {
+              "label": "Tolak penjualan permanen, ajukan relokasi bermartabat, dan minta audit dana iklim internasional.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "atoll_sovereignty",
+                "climate_audit"
+              ],
+              "outcome": "Penjualan ditolak. Relokasi dimulai dengan konsultasi warga, dan dana iklim diaudit oleh empat negara.",
+              "why": "Tanah yang hilang karena alam tidak boleh menjadi tanah yang dijual karena tekanan.",
+              "next": 3017
+            },
+            {
+              "label": "Terima relokasi cepat tanpa membahas status laut.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "atoll_relocation"
+              ],
+              "outcome": "Warga direlokasi. Mereka mendapat rumah, tetapi kehilangan hak laut dan tidak pernah mendapat penjelasan.",
+              "why": "Menyelamatkan tubuh tanpa menyelamatkan hak hanya memindahkan kehilangan.",
+              "next": 3017
+            },
+            {
+              "label": "Terima seluruh kesepakatan agar warga segera mendapat kewarganegaraan.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "atoll_sold"
+              ],
+              "outcome": "Kesepakatan ditandatangani. Warga menjadi warga negara baru, dan laut mereka menjadi milik dana asing.",
+              "why": "Kewarganegaraan yang dibeli dengan kedaulatan adalah rumah tanpa pintu."
+            }
+          ]
+        }
+      ],
+      "next": 3017
+    },
+    {
+      "id": 3017,
+      "act": 29,
+      "title": "Tambang di Bawah Laut",
+      "place": "Kapal Riset · Palung Nusa Laut",
+      "time": "Hari 848",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Negosiator Ketahanan Global",
+      "focus": "Menguji izin tambang laut dalam yang merusak sumber hidup pulau.",
+      "caseNote": "Perusahaan tambang mendapat izin eksplorasi di palung yang menjadi sumber ikan warga.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di bawah kapal, robot penambang menyala. Ia akan menghisap logam dari dasar laut yang belum pernah dipetakan, di kedalaman yang tidak bisa dilihat mata manusia."
+        },
+        {
+          "who": "sena",
+          "text": "Izin itu diterbitkan setelah Perjanjian Kota Fajar diamendemen. Sembilan kurator menambahkan klausul sumber daya laut dalam tanpa persetujuan negara pulau."
+        },
+        {
+          "who": "vela",
+          "text": "Perusahaan tambang memakai nama berbeda, tetapi rekeningnya kembali ke yayasan yang sama. Mereka memakai bencana untuk membeli hak."
+        },
+        {
+          "who": "you",
+          "text": "Kita minta moratorium, audit lingkungan, dan partisipasi warga pulau. Izin yang mengabaikan sumber hidup bukan izin, tetapi pencurian."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu menangani tambang laut dalam?",
+          "options": [
+            {
+              "label": "Moratorium sementara, audit lingkungan independen, dan izin ulang dengan persetujuan warga pulau.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "deepsea_moratorium",
+                "ocean_consent"
+              ],
+              "outcome": "Moratorium berlaku. Audit menemukan kebocoran bahan kimia, dan izin dicabut sementara.",
+              "why": "Sumber daya yang tidak bisa dipulihkan tidak boleh dikelola dengan izin sekali pakai.",
+              "next": 3018
+            },
+            {
+              "label": "Izinkan tambang berjalan dengan pengawasan ketat dan bagi hasil untuk warga.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "deepsea_supervised"
+              ],
+              "outcome": "Tambang berjalan. Pengawasan menemukan pelanggaran, tetapi bagi hasil mulai membiayai sekolah.",
+              "why": "Kompromi bisa mengurangi kerusakan, tetapi tidak menghapusnya.",
+              "next": 3018
+            },
+            {
+              "label": "Cabut izin dan tutup tambang tanpa kajian pengganti.",
+              "points": 45,
+              "integrity": -2,
+              "leadership": 2,
+              "flags": [
+                "deepsea_closed"
+              ],
+              "outcome": "Tambang ditutup. Kerusakan berhenti, tetapi ratusan pekerja kehilangan penghasilan tanpa program transisi.",
+              "why": "Menutup pintu tanpa menyiapkan jalan keluar menciptakan korban baru."
+            }
+          ]
+        }
+      ],
+      "next": 3018
+    },
+    {
+      "id": 3018,
+      "act": 29,
+      "title": "Gudang Pangan",
+      "place": "Bursa Komoditas · Singapura",
+      "time": "Hari 852",
+      "bg": "audit",
+      "echelon": "Jaksa Agung · Negosiator Ketahanan Global",
+      "focus": "Membongkar kartel pangan yang menjual kelaparan sebagai peluang.",
+      "caseNote": "Kurator menguasai gudang gandum dan pupuk. Harga naik saat panen gagal di tiga benua.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di layar bursa, gandum tidak lagi terlihat sebagai makanan. Ia adalah kontrak berjangka, opsi, dan jaminan utang yang berpindah tangan sebelum bijinya ditanam."
+        },
+        {
+          "who": "noor",
+          "text": "Mereka menahan stok di gudang selama panen gagal, lalu menjualnya dengan harga tiga kali lipat. Tidak ada yang melanggar hukum, karena hukumnya mereka yang menulis."
+        },
+        {
+          "who": "mahesa",
+          "text": "Negara-negara miskin tidak punya cadangan. Kalau kita melawan kartel, harga bisa naik lebih tinggi sebelum turun."
+        },
+        {
+          "who": "you",
+          "text": "Kita bangun cadangan pangan publik, transparansi stok, dan aturan yang melarang penimbunan lintas negara."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa strategi melawan kartel pangan?",
+          "options": [
+            {
+              "label": "Bangun cadangan pangan publik, wajibkan transparansi stok, dan larang penimbunan lintas negara.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "food_reserve",
+                "stock_transparency"
+              ],
+              "outcome": "Cadangan pangan bersama dibentuk. Tiga gudang rahasia dibuka, dan harga gandum turun dalam dua minggu.",
+              "why": "Pangan bukan komoditas spekulasi ketika perut orang bergantung padanya.",
+              "next": 3019
+            },
+            {
+              "label": "Tetapkan harga maksimum dan subsidi langsung untuk negara miskin.",
+              "points": 60,
+              "integrity": 0,
+              "leadership": 3,
+              "flags": [
+                "food_price_cap"
+              ],
+              "outcome": "Harga maksimum berlaku. Konsumen terlindungi, tetapi stok menghilang ke pasar gelap.",
+              "why": "Mengendalikan harga tanpa mengendalikan stok menciptakan kelangkaan baru.",
+              "next": 3019
+            },
+            {
+              "label": "Biarkan pasar bekerja dan beri bantuan tunai kepada yang paling miskin.",
+              "points": 40,
+              "integrity": -2,
+              "leadership": 2,
+              "flags": [
+                "food_market"
+              ],
+              "outcome": "Bantuan tunai tersalur. Harga tetap tinggi, dan sebagian keluarga tetap kekurangan gizi.",
+              "why": "Pasar tidak menunggu orang miskin selesai beradaptasi."
+            }
+          ]
+        }
+      ],
+      "next": 3019
+    },
+    {
+      "id": 3019,
+      "act": 29,
+      "title": "Energi Terakhir",
+      "place": "Pusat Listrik Meridian · Laut Utara",
+      "time": "Hari 856",
+      "bg": "hq",
+      "echelon": "Jaksa Agung · Negosiator Ketahanan Global",
+      "focus": "Memutus kontrol energi yang membuat negara takut memilih.",
+      "caseNote": "Meridian Energy menguasai jaringan listrik tiga benua dan mengancam memadamkannya jika asetnya dibekukan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di pusat kendali, peta tiga benua menyala. Setiap kota adalah titik kecil yang bergantung pada satu perusahaan yang tidak punya negara."
+        },
+        {
+          "who": "vela",
+          "text": "Mereka bisa memadamkan rumah sakit tanpa memutus satu kabel. Cukup mengubah harga energi hingga negara tidak mampu membayar."
+        },
+        {
+          "who": "wali",
+          "text": "Kami menjaga lampu tetap menyala. Anda ingin mengganti kami dengan komite yang tidak bisa memutuskan apa pun."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak butuh satu perusahaan yang mengatur lampu dunia. Kita butuh jaringan yang bisa dimiliki bersama dan diperbaiki tanpa izin mereka."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa yang kamu lakukan dengan jaringan energi Meridian?",
+          "options": [
+            {
+              "label": "Pisahkan jaringan menjadi utilitas publik regional, sambungkan energi terbarukan, dan jamin layanan dasar.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "energy_public",
+                "grid_split"
+              ],
+              "outcome": "Jaringan dipecah menjadi lima utilitas publik. Energi terbarukan masuk, dan rumah sakit mendapat prioritas.",
+              "why": "Energi adalah layanan hidup, bukan hanya aset investasi.",
+              "next": 3020
+            },
+            {
+              "label": "Beli saham mayoritas dan tempatkan di bawah kementerian.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "energy_state"
+              ],
+              "outcome": "Negara membeli mayoritas. Harga stabil, tetapi birokrasi memperlambat peralihan energi.",
+              "why": "Kepemilikan negara bukan jaminan pengelolaan yang baik.",
+              "next": 3020
+            },
+            {
+              "label": "Biarkan Meridian beroperasi dengan komitmen harga tetap.",
+              "points": 35,
+              "integrity": -4,
+              "leadership": 1,
+              "flags": [
+                "energy_deal"
+              ],
+              "outcome": "Kesepakatan harga berlaku. Lampu tetap menyala, tetapi perusahaan tetap bisa memutus pasokan kapan saja.",
+              "why": "Janji perusahaan bukan pengganti kendali publik."
+            }
+          ]
+        }
+      ],
+      "next": 3020
+    },
+    {
+      "id": 3020,
+      "act": 29,
+      "title": "Peta Baru",
+      "place": "Kapal Diplomatik · Laut Nusa Laut",
+      "time": "Hari 860",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Negosiator Ketahanan Global",
+      "focus": "Menentukan batas laut tanpa memicu perang.",
+      "caseNote": "Tiga negara mengirim kapal perang ke perairan yang muncul setelah es mencair.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Peta lama tidak lagi cocok dengan pantai baru. Pulau-pulau kecil muncul, jalur pelayaran berubah, dan tiga negara mengklaim wilayah yang kemarin masih di bawah es."
+        },
+        {
+          "who": "mahesa",
+          "text": "Kalau kita membawa kasus ke arbitrase, keputusannya bisa memakan waktu sepuluh tahun. Kalau kita mengirim kapal, kita bisa memulai perang dalam sepuluh menit."
+        },
+        {
+          "who": "sena",
+          "text": "Perjanjian Kota Fajar punya klausul batas laut yang belum pernah dipakai. Klausul itu memberi kurator hak menengahi, dan mereka pasti memakai kesempatan ini."
+        },
+        {
+          "who": "you",
+          "text": "Kita ajukan arbitrase terbuka, libatkan negara pulau, dan tolak mediator yang punya kepentingan di tambang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu menyelesaikan sengketa laut?",
+          "options": [
+            {
+              "label": "Ajukan arbitrase terbuka, libatkan negara pulau, dan tolak mediator yang memiliki kepentingan tambang.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "maritime_arbitration",
+                "island_seat"
+              ],
+              "outcome": "Arbitrase dibuka. Negara pulau mendapat kursi penuh, dan mediator dari Lingkar Sembilan ditolak.",
+              "why": "Batas laut harus ditentukan oleh hukum, bukan oleh kapal terbesar.",
+              "next": 3021
+            },
+            {
+              "label": "Bentuk patroli bersama dan tunda keputusan hukum.",
+              "points": 60,
+              "integrity": 0,
+              "leadership": 3,
+              "flags": [
+                "joint_patrol"
+              ],
+              "outcome": "Patroli bersama mencegah bentrokan. Klaim tetap menggantung, dan perusahaan tambang terus bekerja di wilayah sengketa.",
+              "why": "Menunda keputusan bisa mencegah perang, tetapi juga memperpanjang pencurian.",
+              "next": 3021
+            },
+            {
+              "label": "Kirim kapal perang untuk menegaskan kedaulatan.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "naval_show"
+              ],
+              "outcome": "Kapal dikirim. Tiga negara membalas, dan insiden kecil terjadi di perairan.",
+              "why": "Kekuatan tanpa hukum mudah berubah menjadi perang."
+            }
+          ]
+        }
+      ],
+      "next": 3021
+    },
+    {
+      "id": 3021,
+      "act": 29,
+      "title": "Kontrak Generasi",
+      "place": "Kantor Pemerintah Nusa Laut",
+      "time": "Hari 864",
+      "bg": "office",
+      "echelon": "Jaksa Agung · Negosiator Ketahanan Global",
+      "focus": "Membatalkan kontrak seratus tahun yang mengunci masa depan pulau.",
+      "caseNote": "Kontrak tambang dan pelabuhan berlaku hingga tahun 2126, ditandatangani oleh pemerintah yang sudah tidak berkuasa.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di ruang kabinet, kontrak itu setebal tiga ratus halaman. Setiap halaman ditandatangani oleh pejabat yang sudah meninggal, dan setiap pasal mengikat anak yang belum lahir."
+        },
+        {
+          "who": "mahesa",
+          "text": "Jika kita membatalkan kontrak, investor akan menuntut miliaran dolar. Jika kita membiarkannya, pulau ini tidak akan pernah punya pilihan."
+        },
+        {
+          "who": "vela",
+          "text": "Kontrak itu dibuat setelah pemilu yang dibiayai perusahaan yang sama. Ada dasar untuk membatalkannya, tetapi butuh keberanian politik."
+        },
+        {
+          "who": "you",
+          "text": "Kita batalkan klausul yang melanggar kedaulatan, tawarkan kompensasi yang wajar, dan buka kontrak baru dengan durasi terbatas."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa yang kamu lakukan dengan kontrak generasi?",
+          "options": [
+            {
+              "label": "Batalkan klausul yang melanggar kedaulatan, tawarkan kompensasi wajar, dan buka kontrak baru berdurasi terbatas.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "generational_contract",
+                "limited_lease"
+              ],
+              "outcome": "Klausul abadi dibatalkan. Perusahaan mendapat kompensasi, dan kontrak baru dibatasi sepuluh tahun dengan audit.",
+              "why": "Masa depan tidak boleh ditandatangani oleh orang yang tidak akan hidup di dalamnya.",
+              "next": 3022
+            },
+            {
+              "label": "Batalkan seluruh kontrak tanpa kompensasi.",
+              "points": 50,
+              "integrity": -2,
+              "leadership": 3,
+              "flags": [
+                "contract_cancelled"
+              ],
+              "outcome": "Kontrak dibatalkan. Perusahaan menuntut arbitrase, dan pelabuhan berhenti beroperasi selama berbulan-bulan.",
+              "why": "Keadilan tanpa perhitungan bisa melumpuhkan negara yang ingin dilindungi.",
+              "next": 3022
+            },
+            {
+              "label": "Hormati kontrak dan negosiasi ulang bagi hasil.",
+              "points": 35,
+              "integrity": -4,
+              "leadership": 1,
+              "flags": [
+                "contract_honored"
+              ],
+              "outcome": "Bagi hasil naik. Durasi tetap seratus tahun, dan generasi berikutnya mewarisi janji yang sama.",
+              "why": "Perbaikan kecil tidak mengubah penjara yang panjang."
+            }
+          ]
+        }
+      ],
+      "next": 3022
+    },
+    {
+      "id": 3022,
+      "act": 29,
+      "title": "Rakyat Tanpa Pantai",
+      "place": "Kamp Relokasi · Nusa Laut",
+      "time": "Hari 868",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Negosiator Ketahanan Global",
+      "focus": "Memindahkan warga tanpa menghapus budaya dan hak mereka.",
+      "caseNote": "Relokasi dimulai. Warga menolak meninggalkan makam dan sekolah yang menjadi pusat hidup mereka.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di kamp relokasi, tenda-tenda berdiri di atas tanah yang kering. Di seberang laut, atap sekolah masih terlihat saat air surut."
+        },
+        {
+          "who": "sena",
+          "text": "Pemerintah menawarkan rumah, tetapi bukan pekerjaan, bukan akses laut, dan bukan tempat untuk makam. Mereka memindahkan orang tanpa memindahkan hidupnya."
+        },
+        {
+          "who": "vela",
+          "text": "Dana relokasi dipakai membangun apartemen yang dimiliki perusahaan. Warga menjadi penyewa di tanah yang dulu milik mereka."
+        },
+        {
+          "who": "you",
+          "text": "Relokasi harus dengan persetujuan, pekerjaan, dan hak atas laut. Kalau tidak, itu bukan relokasi; itu penggusuran dengan nama baru."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu merancang relokasi?",
+          "options": [
+            {
+              "label": "Relokasi dengan persetujuan warga, pekerjaan, akses laut, dan perlindungan makam serta sekolah.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "consent_relocation",
+                "culture_protected"
+              ],
+              "outcome": "Warga menyetujui rencana baru. Pekerjaan dan akses laut dijamin, dan makam dipindahkan dengan upacara.",
+              "why": "Memindahkan rumah harus berarti memindahkan martabat.",
+              "next": 3023
+            },
+            {
+              "label": "Percepat relokasi dengan kompensasi uang dan rumah baru.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "compensated_relocation"
+              ],
+              "outcome": "Warga pindah. Uang kompensasi habis dalam setahun, dan banyak keluarga kehilangan pekerjaan.",
+              "why": "Kompensasi tanpa masa depan hanya mempercepat kehilangan.",
+              "next": 3023
+            },
+            {
+              "label": "Pindahkan warga secara paksa agar proyek laut segera berjalan.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 0,
+              "flags": [
+                "forced_relocation"
+              ],
+              "outcome": "Warga dipindahkan paksa. Proyek berjalan, tetapi gambar penggusuran menjadi simbol perlawanan.",
+              "why": "Pembangunan yang dibangun di atas tangisan tidak akan bertahan."
+            }
+          ]
+        }
+      ],
+      "next": 3023
+    },
+    {
+      "id": 3023,
+      "act": 29,
+      "title": "Musim Kemarau",
+      "place": "Ruang Konferensi Iklim · Nairobi",
+      "time": "Hari 872",
+      "bg": "hq",
+      "echelon": "Jaksa Agung · Negosiator Ketahanan Global",
+      "focus": "Menentukan siapa yang memiliki sumber daya yang tersisa.",
+      "caseNote": "Sembilan negara menghadapi kemarau panjang. Kurator menawarkan air dan pangan dengan syarat kebijakan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di ruang konferensi, setiap negara membawa peta kekeringan. Di luar, petani menunggu hujan yang tidak datang."
+        },
+        {
+          "who": "wali",
+          "text": "Kami bisa mengirim air dalam tiga hari. Cukup tanda tangan pada perjanjian sumber daya bersama."
+        },
+        {
+          "who": "mahesa",
+          "text": "Perjanjian itu memberi mereka kendali atas tarif air dan pangan selama lima puluh tahun. Kita menukar krisis hari ini dengan penjajahan besok."
+        },
+        {
+          "who": "you",
+          "text": "Kita bentuk kedaulatan sumber daya bersama: air, pangan, dan energi dikelola publik, dengan solidaritas lintas negara."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa prinsip pengelolaan sumber daya global?",
+          "options": [
+            {
+              "label": "Bentuk kedaulatan sumber daya bersama: air, pangan, dan energi sebagai hak publik dengan solidaritas lintas negara.",
+              "points": 100,
+              "integrity": 6,
+              "leadership": 6,
+              "flags": [
+                "resource_commons",
+                "climate_solidarity"
+              ],
+              "outcome": "Deklarasi sumber daya bersama ditandatangani dua belas negara. Bantuan air dikirim tanpa syarat kebijakan.",
+              "why": "Sumber daya yang dibutuhkan semua orang tidak boleh dimiliki satu pihak.",
+              "next": 3024
+            },
+            {
+              "label": "Utamakan kedaulatan nasional dan bangun cadangan masing-masing negara.",
+              "points": 60,
+              "integrity": 0,
+              "leadership": 4,
+              "flags": [
+                "resource_national"
+              ],
+              "outcome": "Setiap negara membangun cadangan sendiri. Negara kaya bertahan, negara miskin kekurangan air.",
+              "why": "Kedaulatan tanpa solidaritas meninggalkan yang lemah di belakang.",
+              "next": 3024
+            },
+            {
+              "label": "Terima tawaran kurator agar krisis segera berakhir.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "resource_deal"
+              ],
+              "outcome": "Air dikirim. Tarif dan kebijakan pangan diatur dari luar, dan parlemen kehilangan kendali.",
+              "why": "Bantuan yang datang dengan syarat adalah kekuasaan yang menyamar."
+            }
+          ]
+        }
+      ],
+      "next": 3024
+    },
+    {
+      "id": 3024,
+      "act": 30,
+      "title": "Kontrak Berdarah",
+      "place": "Markas Legion Meridian · Gurun Timur",
+      "time": "Hari 876",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Panglima Penuntutan Lintas Negara",
+      "focus": "Membongkar kontrak pasukan swasta yang menjual perang sebagai jasa.",
+      "caseNote": "Legion Meridian menandatangani kontrak pertahanan dengan tiga negara, lalu mengirim pasukan ke konflik yang tidak disetujui parlemen.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di markas, tidak ada bendera. Hanya peta, drone, dan baris kontrak. Setiap prajurit punya nomor, bukan kewarganegaraan."
+        },
+        {
+          "who": "raka",
+          "text": "Kami tidak berperang untuk negara. Kami berperang untuk kontrak. Negara yang menandatangani ingin hasil tanpa risiko politik."
+        },
+        {
+          "who": "mahesa",
+          "text": "Kontrak itu disetujui oleh menteri yang tidak berwenang. Jika kita membatalkannya, tiga negara kehilangan penjaga perbatasan dalam semalam."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit kontrak, lindungi prajurit yang tidak tahu isi perjanjian, dan tuntut pejabat yang menandatangani tanpa mandat."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkah pertama terhadap Legion Meridian?",
+          "options": [
+            {
+              "label": "Audit semua kontrak, hentikan operasi tanpa mandat, dan tawarkan perlindungan kepada prajurit yang bersedia bersaksi.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "legion_audit",
+                "soldier_witness"
+              ],
+              "outcome": "Kontrak dibuka. Dua operasi tanpa mandat dihentikan, dan enam prajurit bersedia bersaksi dengan perlindungan.",
+              "why": "Pasukan tanpa negara tetap terdiri dari manusia yang bisa memilih.",
+              "next": 3025
+            },
+            {
+              "label": "Batalkan semua kontrak dan tarik seluruh pasukan segera.",
+              "points": 50,
+              "integrity": -2,
+              "leadership": 3,
+              "flags": [
+                "legion_cancelled"
+              ],
+              "outcome": "Semua kontrak dibatalkan. Pasukan ditarik, tetapi perbatasan kosong dan kelompok bersenjata lain masuk.",
+              "why": "Membongkar pasukan tanpa rencana keamanan menciptakan kekosongan.",
+              "next": 3025
+            },
+            {
+              "label": "Gunakan Legion untuk menjaga perbatasan sampai pengganti siap.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "legion_used"
+              ],
+              "outcome": "Legion tetap bekerja. Perbatasan aman, tetapi perusahaan mendapat legitimasi baru.",
+              "why": "Memakai alat yang ingin kau bongkar memperpanjang umurnya."
+            }
+          ]
+        }
+      ],
+      "next": 3025
+    },
+    {
+      "id": 3025,
+      "act": 30,
+      "title": "Kudeta di Tiga Negara",
+      "place": "Ruang Krisis · Jenewa",
+      "time": "Hari 880",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Panglima Penuntutan Lintas Negara",
+      "focus": "Menghadapi tiga kudeta yang terjadi dalam satu malam.",
+      "caseNote": "Tiga negara mengalami pengambilalihan kekuasaan. Semua junta memakai penasihat dari perusahaan yang sama.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Pukul dua pagi, tiga layar menyala. Di tiga negara, stasiun televisi yang sama menyiarkan pengumuman darurat dengan kalimat yang hampir identik."
+        },
+        {
+          "who": "mahesa",
+          "text": "Ini bukan tiga kudeta. Ini satu operasi dengan tiga wajah. Kalau kita mengakui salah satu junta, kita memberi legitimasi kepada semuanya."
+        },
+        {
+          "who": "raka",
+          "text": "Legion hanya mengamankan instalasi. Yang mengambil alih adalah politisi lokal yang membayar kami."
+        },
+        {
+          "who": "you",
+          "text": "Kita ajukan mediasi, lindungi parlemen yang sah, dan tuntut penasihat asing yang merancang pengambilalihan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu merespons tiga kudeta?",
+          "options": [
+            {
+              "label": "Mediasi bersama negara tetangga, lindungi parlemen sah, dan tuntut perancang asing tanpa mengirim pasukan.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "coup_mediation",
+                "parliament_protected"
+              ],
+              "outcome": "Mediasi dimulai. Dua junta membuka ruang dialog, dan parlemen yang sah mendapat perlindungan.",
+              "why": "Kudeta dikalahkan dengan legitimasi, bukan hanya dengan senjata.",
+              "next": 3026
+            },
+            {
+              "label": "Kirim pasukan penjaga perdamaian untuk memulihkan pemerintahan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "peacekeeping_force"
+              ],
+              "outcome": "Pasukan dikirim. Dua kudeta berakhir, tetapi satu negara menjadi medan pertempuran internasional.",
+              "why": "Intervensi bisa menyelamatkan, tetapi juga menciptakan pendudukan baru.",
+              "next": 3026
+            },
+            {
+              "label": "Akui junta yang paling stabil agar konflik tidak meluas.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 0,
+              "flags": [
+                "junta_recognized"
+              ],
+              "outcome": "Junta diakui. Kekerasan mereda, tetapi parlemen dan aktivis ditahan.",
+              "why": "Stabilitas yang dibangun di atas kudeta adalah kekerasan yang menunggu."
+            }
+          ]
+        }
+      ],
+      "next": 3026
+    },
+    {
+      "id": 3026,
+      "act": 30,
+      "title": "Pabrik Senjata",
+      "place": "Kawasan Industri · Perbatasan Utara",
+      "time": "Hari 884",
+      "bg": "audit",
+      "echelon": "Jaksa Agung · Panglima Penuntutan Lintas Negara",
+      "focus": "Menelusuri senjata yang berpindah dari pabrik ke tangan anak-anak.",
+      "caseNote": "Pabrik memproduksi komponen sipil dan militer. Sebagian senjata berakhir di sekolah dan pasar.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di lini produksi, mesin membuat komponen yang sama untuk traktor dan peluncur roket. Hanya nomor pesanan yang membedakan."
+        },
+        {
+          "who": "vela",
+          "text": "Pesanan militer dikirim ke gudang swasta, lalu dijual kembali tanpa catatan. Pemilik manfaatnya adalah yayasan yang sama."
+        },
+        {
+          "who": "raka",
+          "text": "Senjata tidak pernah netral. Kalau Anda melarang pabrik, negara lain akan menjual ke pasar yang sama."
+        },
+        {
+          "who": "you",
+          "text": "Kita lacak nomor pesanan, wajibkan penandaan senjata, dan hentikan ekspor ke pengguna yang melanggar hukum."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu mengendalikan pabrik senjata?",
+          "options": [
+            {
+              "label": "Lacak nomor pesanan, wajibkan penandaan senjata, dan hentikan ekspor ke pengguna yang melanggar hukum.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "arms_trace",
+                "export_control"
+              ],
+              "outcome": "Nomor pesanan mengungkap tiga jalur gelap. Ekspor ke dua pengguna dihentikan, dan pabrik setuju menandai semua produk.",
+              "why": "Senjata yang tidak bisa dilacak adalah senjata yang tidak bisa dipertanggungjawabkan.",
+              "next": 3027
+            },
+            {
+              "label": "Sita pabrik dan hentikan seluruh produksi.",
+              "points": 50,
+              "integrity": -2,
+              "leadership": 3,
+              "flags": [
+                "factory_seized"
+              ],
+              "outcome": "Pabrik disita. Produksi berhenti, tetapi ribuan pekerja kehilangan upah dan pesanan berpindah ke negara lain.",
+              "why": "Menutup satu pabrik tidak menutup pasar.",
+              "next": 3027
+            },
+            {
+              "label": "Larang semua ekspor senjata selama penyelidikan.",
+              "points": 60,
+              "integrity": 0,
+              "leadership": 3,
+              "flags": [
+                "arms_embargo"
+              ],
+              "outcome": "Embargo berlaku. Ekspor berhenti, tetapi negara sekutu mencari pemasok lain dan pengaruh kita melemah.",
+              "why": "Embargo bisa benar, tetapi harus disertai strategi pengganti."
+            }
+          ]
+        }
+      ],
+      "next": 3027
+    },
+    {
+      "id": 3027,
+      "act": 30,
+      "title": "Anak-Anak Perang",
+      "place": "Sekolah Sementara · Perbatasan Utara",
+      "time": "Hari 888",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Panglima Penuntutan Lintas Negara",
+      "focus": "Menyelamatkan anak yang dijadikan tentara tanpa menghukum mereka.",
+      "caseNote": "Legion merekrut anak-anak dari kamp pengungsi. Sebagian sudah memegang senjata sebelum berusia lima belas tahun.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di sekolah sementara, anak-anak menggambar helikopter dan senjata. Guru mengatakan mereka meniru, tetapi beberapa anak menyebut nomor unit dengan lancar."
+        },
+        {
+          "who": "sena",
+          "text": "Mereka bukan pelaku. Mereka korban yang dipaksa. Kalau kita memasukkan mereka ke penjara, kita menyelesaikan pekerjaan rekruter."
+        },
+        {
+          "who": "raka",
+          "text": "Kami tidak merekrut anak-anak. Rekruter lokal yang melakukannya, dan kami tidak memeriksa usia karena tidak ada akta."
+        },
+        {
+          "who": "you",
+          "text": "Kita hentikan rekrutmen, beri anak-anak status korban, dan tuntut perwira yang menutup mata."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu menangani anak-anak tentara?",
+          "options": [
+            {
+              "label": "Hentikan rekrutmen, beri status korban, reunifikasi keluarga, dan tuntut perwira yang bertanggung jawab.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "child_soldiers",
+                "reintegration"
+              ],
+              "outcome": "Rekrutmen dihentikan. Empat puluh anak mendapat pendampingan, dan tiga perwira ditetapkan sebagai tersangka.",
+              "why": "Anak yang dipaksa berperang bukan pelaku; mereka saksi kejahatan orang dewasa.",
+              "next": 3028
+            },
+            {
+              "label": "Tahan semua anak yang membawa senjata untuk proses hukum.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "child_detained"
+              ],
+              "outcome": "Anak-anak ditahan. Dua melarikan diri, dan satu kembali ke kelompok bersenjata.",
+              "why": "Menghukum korban memastikan mereka tidak pernah keluar dari perang.",
+              "next": 3028
+            },
+            {
+              "label": "Serahkan anak-anak ke kamp pengungsi tanpa proses hukum.",
+              "points": 50,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "child_camp"
+              ],
+              "outcome": "Anak-anak dikembalikan ke kamp. Mereka aman dari penjara, tetapi perekrut masih bisa mendekati mereka.",
+              "why": "Perlindungan tanpa akuntabilitas meninggalkan pintu terbuka."
+            }
+          ]
+        }
+      ],
+      "next": 3028
+    },
+    {
+      "id": 3028,
+      "act": 30,
+      "title": "Jenderal Tanpa Bendera",
+      "place": "Rumah Makan Tepi Gurun",
+      "time": "Hari 892",
+      "bg": "night",
+      "echelon": "Jaksa Agung · Panglima Penuntutan Lintas Negara",
+      "focus": "Berhadapan dengan komandan yang percaya perang adalah pasar.",
+      "caseNote": "Komandan Raka mengaku tidak punya negara, hanya kontrak. Ia menawarkan daftar operasi rahasia.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Raka datang tanpa pengawal. Ia meletakkan pistol di meja, lalu memesan teh. Di luar, dua drone mengawasi dari langit."
+        },
+        {
+          "who": "raka",
+          "text": "Saya tidak membela siapa pun. Saya membela kontrak. Tapi saya punya daftar operasi yang bahkan presiden Anda tidak tahu."
+        },
+        {
+          "who": "mahesa",
+          "text": "Kalau kita memberinya imunitas, kita mengakui bahwa tentara bayaran bisa membeli masa depan. Kalau kita menolak, daftar itu hilang."
+        },
+        {
+          "who": "you",
+          "text": "Kita tawarkan perlindungan hukum untuk kesaksian, bukan imunitas untuk kejahatan. Setiap operasi harus diuji."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu menghadapi Komandan Raka?",
+          "options": [
+            {
+              "label": "Tawarkan perlindungan saksi untuk kesaksian, bukan imunitas; uji setiap operasi dengan bukti.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "raka_testimony",
+                "no_impunity"
+              ],
+              "outcome": "Raka menyerahkan daftar operasi. Tiga perwira dan dua menteri menjadi tersangka, dan Raka menghadapi pengadilan.",
+              "why": "Kesaksian bisa membeli kerja sama, tetapi tidak boleh membeli kekebalan.",
+              "next": 3029
+            },
+            {
+              "label": "Beri Raka imunitas penuh agar membuka semua operasi.",
+              "points": 40,
+              "integrity": -5,
+              "leadership": 2,
+              "flags": [
+                "raka_immunity"
+              ],
+              "outcome": "Raka membuka semua operasi. Publik melihat komandan perang berjalan bebas, dan korban menolak bekerja sama.",
+              "why": "Imunitas untuk komandan adalah pesan bahwa perang bisa dibeli.",
+              "next": 3029
+            },
+            {
+              "label": "Rekrut Raka sebagai penasihat untuk membongkar Legion dari dalam.",
+              "points": 30,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "raka_hired"
+              ],
+              "outcome": "Raka menjadi penasihat. Ia membongkar dua jaringan, tetapi tetap memegang kendali atas pasukan.",
+              "why": "Menggunakan serigala untuk menjaga kandang bukan reformasi."
+            }
+          ]
+        }
+      ],
+      "next": 3029
+    },
+    {
+      "id": 3029,
+      "act": 30,
+      "title": "Sandera di Kedutaan",
+      "place": "Kedutaan Besar · Kota Timur",
+      "time": "Hari 896",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Panglima Penuntutan Lintas Negara",
+      "focus": "Menyelamatkan sandera tanpa memberi legitimasi kepada penculik.",
+      "caseNote": "Kelompok bersenjata menyandera diplomat dan warga sipil, menuntut pembebasan komandan Legion.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di luar kedutaan, kamera berita menunggu. Di dalam, empat puluh orang bersembunyi di ruang bawah tanah. Penculik menembakkan video ke internet setiap jam."
+        },
+        {
+          "who": "raka",
+          "text": "Mereka meminta saya. Kalau saya datang, mereka akan membebaskan sandera. Kalau tidak, satu sandera dieksekusi setiap jam."
+        },
+        {
+          "who": "mahesa",
+          "text": "Kalau kita menukar sandera dengan komandan, kita memberi harga pada teror. Kalau kita menyerbu, nyawa sandera menjadi taruhan."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka jalur komunikasi, libatkan mediator sipil, dan siapkan operasi penyelamatan hanya jika negosiasi gagal."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa strategi penyelamatan sandera?",
+          "options": [
+            {
+              "label": "Negosiasi melalui mediator sipil, jaminan kemanusiaan, dan operasi penyelamatan terbatas jika gagal.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "hostage_negotiation",
+                "civilian_mediator"
+              ],
+              "outcome": "Mediator membuka jalur. Dua sandera dibebaskan, dan operasi terbatas membebaskan sisanya tanpa korban jiwa.",
+              "why": "Nyawa tidak boleh menjadi alat tawar, tetapi juga tidak boleh menjadi taruhan operasi.",
+              "next": 3030
+            },
+            {
+              "label": "Serbu kedutaan segera sebelum eksekusi berikutnya.",
+              "points": 50,
+              "integrity": -2,
+              "leadership": 3,
+              "flags": [
+                "hostage_raid"
+              ],
+              "outcome": "Operasi berjalan. Semua penculik tewas, tetapi tiga sandera ikut meninggal.",
+              "why": "Kecepatan menyelamatkan sebagian, tetapi tidak semua.",
+              "next": 3030
+            },
+            {
+              "label": "Tukar komandan Legion dengan semua sandera.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "hostage_swap"
+              ],
+              "outcome": "Sandera dibebaskan. Komandan Legion kembali ke lapangan, dan pemerintah dituduh menyerah pada teror.",
+              "why": "Menyelamatkan nyawa dengan memberi hadiah pada penculik menciptakan sandera berikutnya."
+            }
+          ]
+        }
+      ],
+      "next": 3030
+    },
+    {
+      "id": 3030,
+      "act": 30,
+      "title": "Perang di Udara",
+      "place": "Pusat Drone · Perbatasan Utara",
+      "time": "Hari 900",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Panglima Penuntutan Lintas Negara",
+      "focus": "Meminta pertanggungjawaban atas serangan drone yang membunuh warga sipil.",
+      "caseNote": "Drone Legion menyerang pasar. Rekaman menunjukkan target salah, tetapi perusahaan menyebutnya kesalahan teknis.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Rekaman dari tiga kamera menunjukkan pasar penuh orang. Drone menembak dua kali. Setelah itu, hanya debu dan sepatu yang tersisa."
+        },
+        {
+          "who": "raka",
+          "text": "Operator mengikuti data. Data salah karena sumbernya dibeli dari jaringan kriminal. Kami tidak berniat membunuh warga."
+        },
+        {
+          "who": "vela",
+          "text": "Niat tidak mengembalikan nyawa. Yang penting adalah siapa yang memilih target, siapa yang memverifikasi, dan siapa yang membayar."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka log target, tuntut operator dan pemberi perintah, dan beri korban hak atas reparasi."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu menuntut serangan drone?",
+          "options": [
+            {
+              "label": "Buka log target, tuntut operator dan pemberi perintah, dan beri korban reparasi serta ruang dengar.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "drone_accountability",
+                "victim_reparations"
+              ],
+              "outcome": "Log target dibuka. Tiga operator dan satu pemberi perintah dituntut, dan korban mendapat reparasi.",
+              "why": "Senjata otomatis tetap digerakkan oleh keputusan manusia.",
+              "next": 3031
+            },
+            {
+              "label": "Nonaktifkan seluruh jaringan drone Legion.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "drone_disabled"
+              ],
+              "outcome": "Jaringan drone dimatikan. Serangan berhenti, tetapi perbatasan kehilangan pengawasan dan penyelundup bergerak bebas.",
+              "why": "Mematikan senjata tanpa mengganti pengawasan menciptakan celah baru.",
+              "next": 3031
+            },
+            {
+              "label": "Balas serangan dengan serangan drone ke markas Legion.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 0,
+              "flags": [
+                "drone_retaliation"
+              ],
+              "outcome": "Serangan balasan menghancurkan markas. Warga sipil di sekitar markas juga menjadi korban.",
+              "why": "Membalas kekerasan dengan kekerasan memperluas lingkaran korban."
+            }
+          ]
+        }
+      ],
+      "next": 3031
+    },
+    {
+      "id": 3031,
+      "act": 30,
+      "title": "Gencatan Senjata",
+      "place": "Ruang Perundingan · Kota Timur",
+      "time": "Hari 904",
+      "bg": "hq",
+      "echelon": "Jaksa Agung · Panglima Penuntutan Lintas Negara",
+      "focus": "Menyusun perdamaian yang melindungi warga, bukan hanya menghentikan tembakan.",
+      "caseNote": "Tiga negara dan Legion menyetujui gencatan senjata. Pembagian wilayah dan senjata masih diperdebatkan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di meja perundingan, peta dipotong menjadi tiga warna. Setiap warna punya kota, sungai, dan orang yang tidak diminta pendapat."
+        },
+        {
+          "who": "mahesa",
+          "text": "Gencatan senjata ini rapuh. Kalau kita terlalu keras, salah satu pihak akan keluar. Kalau terlalu lunak, korban tidak mendapat keadilan."
+        },
+        {
+          "who": "raka",
+          "text": "Saya bisa menyerahkan senjata, tetapi pasukan saya butuh pekerjaan. Tanpa pekerjaan, mereka akan menjual senjata ke pihak lain."
+        },
+        {
+          "who": "you",
+          "text": "Perdamaian harus mencakup perlindungan warga, reintegrasi prajurit, dan pertanggungjawaban. Tanpa ketiganya, gencatan senjata hanya jeda."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa isi perjanjian gencatan senjata?",
+          "options": [
+            {
+              "label": "Perlindungan warga, reintegrasi prajurit, pertanggungjawaban terbatas, dan pengawasan sipil.",
+              "points": 100,
+              "integrity": 6,
+              "leadership": 6,
+              "flags": [
+                "ceasefire_civilians",
+                "reintegration_program"
+              ],
+              "outcome": "Perjanjian ditandatangani. Warga mendapat koridor aman, prajurit mendapat pelatihan kerja, dan pelanggar diadili.",
+              "why": "Perdamaian yang tidak memberi masa depan kepada prajurit akan kembali menjadi perang.",
+              "next": 3032
+            },
+            {
+              "label": "Bagi wilayah dan serahkan keamanan kepada pemerintah lokal.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "partition"
+              ],
+              "outcome": "Wilayah dibagi. Tembakan berhenti, tetapi dua kota terpisah dari keluarga mereka.",
+              "why": "Peta yang dibuat di meja tidak menyembuhkan luka di jalan.",
+              "next": 3032
+            },
+            {
+              "label": "Dukung salah satu pihak agar menang cepat dan perang berakhir.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 0,
+              "flags": [
+                "military_victory"
+              ],
+              "outcome": "Salah satu pihak menang. Perang berakhir, tetapi ribuan orang mengungsi dan jaringan Legion berpindah negara.",
+              "why": "Kemenangan militer tanpa keadilan hanya memindahkan perang."
+            }
+          ]
+        }
+      ],
+      "next": 3032
+    },
+    {
+      "id": 3032,
+      "act": 31,
+      "title": "Wajah yang Bukan Wajahmu",
+      "place": "Studio Cermin Global · Jakarta",
+      "time": "Hari 908",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Kebenaran Publik",
+      "focus": "Melawan deepfake yang memakai wajah protagonis untuk membeli kepercayaan.",
+      "caseNote": "Sebuah video menunjukkan protagonis menerima suap dari Lingkar Sembilan. Video itu disiarkan di sembilan negara.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di layar, wajah protagonis tersenyum dan menerima koper. Gerak bibirnya cocok, suaranya cocok, bahkan bekas luka kecil di tangan kiri ikut muncul."
+        },
+        {
+          "who": "arman",
+          "text": "Itu bukan rekaman. Itu model. Mereka memakai data wajah dari sidang, suara dari pidato, dan gerakan dari kamera keamanan."
+        },
+        {
+          "who": "dara",
+          "text": "Sembilan jaringan berita menyiarkannya sebagai fakta. Koreksi akan datang setelah publik selesai marah."
+        },
+        {
+          "who": "you",
+          "text": "Kita lawan dengan forensik terbuka, rekam jejak keuangan, dan saksi yang bisa menguji setiap frame. Jangan sembunyikan wajah saya."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu melawan deepfake protagonis?",
+          "options": [
+            {
+              "label": "Buka forensik, rekening, dan rekaman asli; hadapi publik dengan bukti yang bisa diuji.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "deepfake_response",
+                "open_forensics"
+              ],
+              "outcome": "Forensik menunjukkan manipulasi pada 47 frame. Rekening pribadi dibuka, dan tiga saksi mengonfirmasi keberadaan protagonis di tempat lain.",
+              "why": "Wajah bisa dipalsukan; catatan dan saksi tidak.",
+              "next": 3033
+            },
+            {
+              "label": "Blokir semua akun yang menyebarkan video.",
+              "points": 35,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "deepfake_blocked"
+              ],
+              "outcome": "Akun diblokir. Video hilang dari platform utama, tetapi muncul di jaringan lain dengan narasi baru: pemerintah menyensor.",
+              "why": "Membungkam penyebaran tidak membungkam kecurigaan.",
+              "next": 3033
+            },
+            {
+              "label": "Abaikan video dan fokus pada putusan pengadilan.",
+              "points": 45,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "deepfake_ignored"
+              ],
+              "outcome": "Video diabaikan. Pengadilan berjalan, tetapi kepercayaan publik sudah turun sebelum putusan dibacakan.",
+              "why": "Kebenaran yang datang terlambat sering kalah oleh kebohongan yang cepat."
+            }
+          ]
+        }
+      ],
+      "next": 3033
+    },
+    {
+      "id": 3033,
+      "act": 31,
+      "title": "Ruang Berita Kosong",
+      "place": "Kantor Berita Independen · Jakarta",
+      "time": "Hari 912",
+      "bg": "office",
+      "echelon": "Jaksa Agung · Penjaga Kebenaran Publik",
+      "focus": "Menjaga ruang redaksi yang dikosongkan oleh tekanan dan uang.",
+      "caseNote": "Dua puluh jurnalis mengundurkan diri setelah pemilik media menerima dana dari yayasan kurator.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di ruang redaksi, meja masih penuh cangkir kopi. Layar menampilkan judul berita yang belum selesai, dan kursi-kursi kosong seperti kelas yang ditinggalkan."
+        },
+        {
+          "who": "dara",
+          "text": "Pemilik meminta kami menghapus tiga laporan. Yang menolak diberi pesangon dan diminta pergi. Sekarang tidak ada yang tersisa untuk memeriksa dokumen."
+        },
+        {
+          "who": "nadia",
+          "text": "Kami bisa menerbitkan lewat jaringan kecil, tetapi jangkauannya tidak cukup untuk melawan sembilan platform."
+        },
+        {
+          "who": "you",
+          "text": "Kita lindungi jurnalis, buka kepemilikan media, dan bangun kanal publik yang tidak bergantung pada satu pemilik."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu menjaga kebebasan redaksi?",
+          "options": [
+            {
+              "label": "Lindungi jurnalis, buka struktur kepemilikan media, dan dukung kanal publik independen.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "press_freedom",
+                "media_ownership"
+              ],
+              "outcome": "Tiga jurnalis kembali bekerja dengan perlindungan hukum. Kepemilikan media dibuka, dan kanal publik mendapat dana transparan.",
+              "why": "Kebebasan pers bukan hak pemilik media; ia hak publik untuk tahu.",
+              "next": 3034
+            },
+            {
+              "label": "Ambil alih kantor berita dan jadikan media negara.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "media_state"
+              ],
+              "outcome": "Kantor diambil alih. Berita berjalan, tetapi publik melihat pemerintah melakukan apa yang dituduhkan pada kurator.",
+              "why": "Menguasai berita tidak sama dengan menjaga kebenaran.",
+              "next": 3034
+            },
+            {
+              "label": "Biarkan media swasta menyelesaikan masalahnya sendiri.",
+              "points": 45,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "media_market"
+              ],
+              "outcome": "Media bertahan dengan dana baru dari pemilik yang tidak dikenal. Tiga laporan penting tidak pernah terbit.",
+              "why": "Pasar tidak selalu melindungi suara yang tidak menguntungkan."
+            }
+          ]
+        }
+      ],
+      "next": 3034
+    },
+    {
+      "id": 3034,
+      "act": 31,
+      "title": "Algoritma Kebenaran",
+      "place": "Pusat Data Awan Sembilan · Singapura",
+      "time": "Hari 916",
+      "bg": "audit",
+      "echelon": "Jaksa Agung · Penjaga Kebenaran Publik",
+      "focus": "Menguji AI yang menentukan berita benar sebelum manusia membacanya.",
+      "caseNote": "Sistem moderasi Awan Sembilan menghapus berita korupsi sebagai disinformasi dan menaikkan konten kurator.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di pusat data, ribuan server berdenyut. Algoritma itu tidak membaca kebenaran; ia membaca pola yang membuat orang tinggal lebih lama di layar."
+        },
+        {
+          "who": "arman",
+          "text": "Modelnya dilatih dengan data dari yayasan. Ia belajar bahwa berita yang mengganggu stabilitas adalah gangguan, bukan kebenaran."
+        },
+        {
+          "who": "dara",
+          "text": "Setiap kali kami menerbitkan bukti, unggahan kami turun. Setiap kali kurator menuduh kami berbohong, jangkauannya naik."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit model, buka aturan moderasi, dan beri banding manusia untuk setiap keputusan yang membatasi kebebasan berbicara."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu mengendalikan algoritma?",
+          "options": [
+            {
+              "label": "Audit model, buka aturan moderasi, dan wajibkan banding manusia untuk keputusan yang membatasi suara.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "algorithm_audit",
+                "human_appeal"
+              ],
+              "outcome": "Audit menemukan bias sistematis. Aturan moderasi dipublikasikan, dan banding manusia mulai berjalan.",
+              "why": "Algoritma boleh membantu manusia memilih, bukan menggantikan hak untuk didengar.",
+              "next": 3035
+            },
+            {
+              "label": "Matikan seluruh sistem moderasi agar semua suara bebas.",
+              "points": 40,
+              "integrity": -3,
+              "leadership": 2,
+              "flags": [
+                "moderation_off"
+              ],
+              "outcome": "Moderasi dimatikan. Berita korupsi muncul, tetapi ujaran kebencian dan deepfake juga membanjir.",
+              "why": "Kebebasan tanpa aturan menjadi alat bagi yang paling lantang.",
+              "next": 3035
+            },
+            {
+              "label": "Minta perusahaan mengganti model dengan versi yang mereka klaim netral.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "model_replaced"
+              ],
+              "outcome": "Model diganti. Bias lama berkurang, tetapi aturan dasarnya tetap tidak bisa diperiksa publik.",
+              "why": "Mengganti kotak hitam dengan kotak hitam lain bukan transparansi."
+            }
+          ]
+        }
+      ],
+      "next": 3035
+    },
+    {
+      "id": 3035,
+      "act": 31,
+      "title": "Pemilu Dunia",
+      "place": "Pusat Pemantauan Pemilu · Jenewa",
+      "time": "Hari 920",
+      "bg": "hq",
+      "echelon": "Jaksa Agung · Penjaga Kebenaran Publik",
+      "focus": "Mengawal pemilu lintas negara yang dipengaruhi jaringan kurator.",
+      "caseNote": "Sembilan negara menggelar pemilu serentak. Data pemilih dan iklan politik dikuasai satu perusahaan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di pusat pemantauan, peta sembilan negara menyala. Setiap titik adalah kotak suara yang datanya mengalir ke server yang sama."
+        },
+        {
+          "who": "mahesa",
+          "text": "Perusahaan itu bukan penyelenggara pemilu, tetapi ia menyimpan daftar pemilih, menghitung iklan, dan memprediksi hasil. Ia tahu siapa yang akan menang sebelum suara dihitung."
+        },
+        {
+          "who": "noor",
+          "text": "Model mereka bisa menargetkan keraguan pemilih dengan pesan yang berbeda untuk setiap orang. Tidak ada satu pun kebohongan yang sama, tetapi hasilnya sama."
+        },
+        {
+          "who": "you",
+          "text": "Kita kirim pengawas independen, audit data pemilih, dan larang iklan politik yang memakai data sensitif tanpa persetujuan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu mengawal pemilu?",
+          "options": [
+            {
+              "label": "Kirim pengawas independen, audit data pemilih, dan larang iklan berbasis data sensitif tanpa persetujuan.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "election_watch",
+                "data_consent"
+              ],
+              "outcome": "Pengawas independen masuk. Tiga kampanye ilegal dihentikan, dan data pemilih diaudit ulang.",
+              "why": "Pemilu bukan hanya hari pencoblosan; ia dimulai saat data dikumpulkan.",
+              "next": 3036
+            },
+            {
+              "label": "Tunda pemilu sampai data pemilih dibersihkan.",
+              "points": 45,
+              "integrity": -2,
+              "leadership": 3,
+              "flags": [
+                "election_delayed"
+              ],
+              "outcome": "Pemilu ditunda. Data dibersihkan, tetapi masa jabatan diperpanjang dan publik menuduh demokrasi dihentikan.",
+              "why": "Menunda demokrasi untuk menyelamatkannya bisa menjadi preseden buruk.",
+              "next": 3036
+            },
+            {
+              "label": "Biarkan pemilu berjalan dan selesaikan sengketa setelahnya.",
+              "points": 40,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "election_after"
+              ],
+              "outcome": "Pemilu berjalan. Hasilnya disengketakan di tiga negara, dan koalisi yang menang bergantung pada partai yang dibiayai kurator.",
+              "why": "Keputusan setelah kerusakan sering datang terlambat."
+            }
+          ]
+        }
+      ],
+      "next": 3036
+    },
+    {
+      "id": 3036,
+      "act": 31,
+      "title": "Saksi Tanpa Wajah",
+      "place": "Ruang Aman · Kota Netral",
+      "time": "Hari 924",
+      "bg": "night",
+      "echelon": "Jaksa Agung · Penjaga Kebenaran Publik",
+      "focus": "Melindungi saksi yang hanya mau bicara lewat suara yang diubah.",
+      "caseNote": "Seorang mantan analis Cermin Global bersedia membuka operasi, tetapi menolak menunjukkan wajah.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Suara itu keluar dari pengeras suara, datar dan tanpa nada. Di layar, hanya siluet. Saksi itu meminta tidak ada kamera, tidak ada nama, dan tidak ada lokasi."
+        },
+        {
+          "who": "saksi",
+          "text": "Saya yang membuat model untuk memprediksi siapa yang akan membenci siapa. Saya tidak bisa menunjukkan wajah karena keluarga saya masih di negara itu."
+        },
+        {
+          "who": "amara",
+          "text": "Kesaksian tanpa identitas lebih sulit diuji. Tetapi tanpa dia, kita tidak bisa membuktikan niat di balik algoritma."
+        },
+        {
+          "who": "you",
+          "text": "Kita lindungi identitasnya, uji setiap klaim dengan dokumen, dan siapkan jalur relokasi keluarganya."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu menangani saksi tanpa wajah?",
+          "options": [
+            {
+              "label": "Lindungi identitas, uji klaim dengan dokumen, dan relokasi keluarga sebelum kesaksian dibuka.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "faceless_witness",
+                "family_relocation"
+              ],
+              "outcome": "Saksi memberi kode akses. Dokumen mengonfirmasi tiga operasi, dan keluarganya dipindahkan sebelum sidang.",
+              "why": "Perlindungan saksi harus menjangkau orang yang tidak bisa terlihat.",
+              "next": 3037
+            },
+            {
+              "label": "Paksa saksi menunjukkan wajah agar kesaksiannya kredibel.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "witness_forced"
+              ],
+              "outcome": "Saksi menolak. Ia menghilang, dan satu-satunya salinan dokumen ikut hilang.",
+              "why": "Memaksa korban membuka diri bisa menghancurkan bukti yang paling berharga.",
+              "next": 3037
+            },
+            {
+              "label": "Gunakan kesaksian anonim tanpa verifikasi tambahan.",
+              "points": 45,
+              "integrity": -2,
+              "leadership": 3,
+              "flags": [
+                "witness_anonymous"
+              ],
+              "outcome": "Kesaksian disiarkan. Publik percaya, tetapi pengadilan menolak karena tidak bisa diuji.",
+              "why": "Kebenaran yang tidak bisa diuji mudah dibantah."
+            }
+          ]
+        }
+      ],
+      "next": 3037
+    },
+    {
+      "id": 3037,
+      "act": 31,
+      "title": "Cermin Retak",
+      "place": "Ruang Arsip Pribadi · Jakarta",
+      "time": "Hari 928",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penjaga Kebenaran Publik",
+      "focus": "Menghadapi bukti bahwa karier protagonis pernah dibentuk jaringan.",
+      "caseNote": "Arsip pribadi menunjukkan protagonist menerima beasiswa, promosi, dan kasus yang semuanya disiapkan Yayasan Sembilan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di dalam map pribadi, ada surat rekomendasi, daftar promosi, dan catatan kasus. Semuanya ditandatangani oleh orang yang pernah dipercaya protagonis."
+        },
+        {
+          "who": "sena",
+          "text": "Kami tidak menciptakan keberanianmu. Kami hanya memilih kapan kamu naik. Itu tetap salah, tetapi tidak menghapus semua yang kamu lakukan."
+        },
+        {
+          "who": "dara",
+          "text": "Publik akan bertanya apakah seluruh karier Anda palsu. Jawaban yang terlalu rapi akan terdengar seperti pembelaan."
+        },
+        {
+          "who": "you",
+          "text": "Saya akan membuka arsip ini, menjelaskan setiap tahap, dan membiarkan pengawas independen menilai mana yang jasa saya dan mana yang rekayasa mereka."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu menghadapi arsip karier?",
+          "options": [
+            {
+              "label": "Buka arsip, jelaskan setiap tahap, dan serahkan penilaian kepada pengawas independen.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "career_archive",
+                "independent_review"
+              ],
+              "outcome": "Arsip dibuka. Pengawas menilai empat promosi sah dan dua promosi dipengaruhi jaringan, lalu merekomendasikan reformasi.",
+              "why": "Membuka masa lalu sendiri lebih sulit, tetapi lebih kuat daripada menunggu dibongkar.",
+              "next": 3038
+            },
+            {
+              "label": "Simpan arsip dan fokus pada penyelesaian kasus.",
+              "points": 40,
+              "integrity": -3,
+              "leadership": 2,
+              "flags": [
+                "archive_sealed"
+              ],
+              "outcome": "Arsip disimpan. Kasus berjalan, tetapi kebocoran sebagian membuat publik merasa dibohongi.",
+              "why": "Rahasia tentang diri sendiri menjadi senjata di tangan lawan.",
+              "next": 3038
+            },
+            {
+              "label": "Mundur dari jabatan sampai seluruh arsip selesai diperiksa.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 3,
+              "flags": [
+                "resignation_review"
+              ],
+              "outcome": "Protagonis mundur sementara. Pengawasan berjalan, tetapi satgas kehilangan kendali atas kasus yang sedang berjalan.",
+              "why": "Mundur bisa menjadi tanda integritas, tetapi juga memberi ruang bagi pelaku."
+            }
+          ]
+        }
+      ],
+      "next": 3038
+    },
+    {
+      "id": 3038,
+      "act": 31,
+      "title": "Kebenaran yang Menang",
+      "place": "Ruang Sidang Utama · Kota Netral",
+      "time": "Hari 932",
+      "bg": "court",
+      "echelon": "Jaksa Agung · Penjaga Kebenaran Publik",
+      "focus": "Memilih cara membuka kebenaran tanpa menghancurkan saksi.",
+      "caseNote": "Semua bukti siap. Publik menuntut nama, tetapi saksi masih membutuhkan perlindungan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di ruang sidang, kursi saksi kosong. Di luar, ribuan orang menunggu nama. Di layar, sembilan wajah kurator muncul dengan latar belakang yang berbeda."
+        },
+        {
+          "who": "wali",
+          "text": "Buka semuanya. Lihat apakah publik masih percaya pada institusi setelah tahu bahwa setiap lembaga pernah dibeli."
+        },
+        {
+          "who": "amara",
+          "text": "Dia ingin kita membuka tanpa persiapan agar kebenaran berubah menjadi kekacauan. Kita bisa membuka dengan urutan yang melindungi saksi."
+        },
+        {
+          "who": "you",
+          "text": "Kebenaran tidak boleh ditunda, tetapi juga tidak boleh dipakai sebagai bom. Kita buka bertahap, dengan perlindungan dan konteks."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu membuka kebenaran?",
+          "options": [
+            {
+              "label": "Buka bertahap, lindungi saksi, dan sertakan konteks agar publik memahami tanpa kehilangan kepercayaan.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "truth_sequence",
+                "contextual_disclosure"
+              ],
+              "outcome": "Tiga tahap pengungkapan dimulai. Saksi dilindungi, dan survei menunjukkan kepercayaan publik naik meski perlahan.",
+              "why": "Kebenaran yang disampaikan dengan tanggung jawab lebih tahan lama.",
+              "next": 3039
+            },
+            {
+              "label": "Buka semua nama dan dokumen sekaligus.",
+              "points": 50,
+              "integrity": -3,
+              "leadership": 2,
+              "flags": [
+                "truth_dump"
+              ],
+              "outcome": "Semua dokumen dibuka. Publik marah, tiga saksi diteror, dan proses hukum kehilangan urutan.",
+              "why": "Keterbukaan total tanpa perlindungan menciptakan korban baru.",
+              "next": 3039
+            },
+            {
+              "label": "Tunda pengungkapan sampai semua pelaku ditahan.",
+              "points": 40,
+              "integrity": -4,
+              "leadership": 1,
+              "flags": [
+                "truth_delayed"
+              ],
+              "outcome": "Pengungkapan ditunda. Dua pelaku melarikan diri, dan publik menuduh pemerintah menyembunyikan kebenaran.",
+              "why": "Menunda kebenaran sampai aman sering berarti tidak pernah membukanya."
+            }
+          ]
+        }
+      ],
+      "next": 3039
+    },
+    {
+      "id": 3039,
+      "act": 31,
+      "title": "Malam Narasi",
+      "place": "Studio Siaran Publik · Jakarta",
+      "time": "Hari 936",
+      "bg": "night",
+      "echelon": "Jaksa Agung · Penjaga Kebenaran Publik",
+      "focus": "Menentukan narasi yang akan diwariskan setelah kebenaran terbuka.",
+      "caseNote": "Sembilan jaringan menawarkan wawancara eksklusif. Setiap tawaran punya syarat berbeda.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di studio, lampu menyala. Di luar, pendukung dan penentang berkumpul. Di layar, sembilan logo media menunggu jawaban."
+        },
+        {
+          "who": "dara",
+          "text": "Kalau kita memilih satu media, delapan lainnya akan menyebut kita berat sebelah. Kalau kita menolak semua, ruang kosong itu diisi kurator."
+        },
+        {
+          "who": "sena",
+          "text": "Narasi bukan sekadar cerita. Ia menentukan siapa yang diingat sebagai korban, dan siapa yang diingat sebagai pelaku."
+        },
+        {
+          "who": "you",
+          "text": "Kita gelar forum terbuka, tanpa satu pewawancara, dengan waktu yang sama untuk korban dan pengawas."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa format penyampaian terakhirmu?",
+          "options": [
+            {
+              "label": "Gelar forum terbuka lintas media, beri waktu setara untuk korban, saksi, dan pengawas.",
+              "points": 100,
+              "integrity": 6,
+              "leadership": 6,
+              "flags": [
+                "open_forum",
+                "narrative_balance"
+              ],
+              "outcome": "Forum berlangsung selama enam jam. Korban, saksi, dan pengawas mendapat panggung yang sama, dan rekamannya dibuka untuk umum.",
+              "why": "Narasi yang adil dimulai dari ruang yang tidak dimiliki satu pihak.",
+              "next": 3040
+            },
+            {
+              "label": "Pilih satu media internasional agar pesan tidak terpecah.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "single_media"
+              ],
+              "outcome": "Wawancara eksklusif disiarkan. Pesan sampai, tetapi delapan media lain membalas dengan narasi sendiri.",
+              "why": "Satu panggung tidak cukup untuk menyembuhkan perpecahan.",
+              "next": 3040
+            },
+            {
+              "label": "Tolak semua wawancara dan biarkan pengadilan bicara.",
+              "points": 45,
+              "integrity": -2,
+              "leadership": 2,
+              "flags": [
+                "no_interview"
+              ],
+              "outcome": "Wawancara ditolak. Pengadilan bicara, tetapi ruang publik dipenuhi spekulasi.",
+              "why": "Kebenaran hukum tidak selalu menjadi kebenaran yang didengar."
+            }
+          ]
+        }
+      ],
+      "next": 3040
+    },
+    {
+      "id": 3040,
+      "act": 32,
+      "title": "Ruang Sembilan",
+      "place": "Kota Fajar · Ruang Dewan",
+      "time": "Hari 940",
+      "bg": "agung",
+      "echelon": "Jaksa Agung · Ketua Tribunal Dunia",
+      "focus": "Memasuki ruang tempat sembilan kursi mengatur dunia.",
+      "caseNote": "Di bawah kota netral, sebuah ruang tanpa jendela menyimpan sembilan kursi dan satu meja yang lebih tua dari negara-negara.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Lift turun selama tiga menit. Pintu terbuka ke ruang melingkar dengan sembilan kursi. Di tengahnya, meja batu bertuliskan satu kalimat dalam bahasa yang sudah mati."
+        },
+        {
+          "who": "wali",
+          "text": "Selamat datang di ruang yang sebenarnya. Tujuh kursi yang Anda bongkar adalah cabang. Sembilan kursi ini adalah akar."
+        },
+        {
+          "who": "vela",
+          "text": "Buku besar berhenti di sini. Setiap rekening, setiap perang, setiap pemilu bermuara pada sembilan tanda tangan."
+        },
+        {
+          "who": "you",
+          "text": "Kalau begitu, kita tidak perlu mengejar bayangan lagi. Kita duduk, mendengar, dan memutuskan siapa yang berhak mengatur masa depan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu memasuki Ruang Sembilan?",
+          "options": [
+            {
+              "label": "Masuk dengan surat perintah, pengawas independen, dan rekaman yang disiarkan ke publik.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "nine_room",
+                "public_mandate"
+              ],
+              "outcome": "Ruang dimasuki dengan surat perintah. Pengawas dan kamera publik mencatat setiap kursi, setiap nama, dan setiap dokumen.",
+              "why": "Kekuasaan paling tersembunyi harus dibuka dengan prosedur paling terang.",
+              "next": 3041
+            },
+            {
+              "label": "Masuk diam-diam dengan tim kecil agar tidak ada yang melarikan diri.",
+              "points": 55,
+              "integrity": -2,
+              "leadership": 3,
+              "flags": [
+                "nine_room_covert"
+              ],
+              "outcome": "Tim masuk tanpa pengumuman. Dua kursi kosong, dan tiga dokumen hilang sebelum rekaman dimulai.",
+              "why": "Kerahasiaan melindungi operasi, tetapi juga memberi waktu bagi pelaku.",
+              "next": 3041
+            },
+            {
+              "label": "Kirim pasukan dan kepung seluruh kota Fajar.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "nine_room_siege"
+              ],
+              "outcome": "Kota dikepung. Ruang sembilan disegel, tetapi penduduk kota menganggap tribunal sebagai pendudukan.",
+              "why": "Kekuatan bisa menutup ruang, tetapi tidak membuka kebenaran."
+            }
+          ]
+        }
+      ],
+      "next": 3041
+    },
+    {
+      "id": 3041,
+      "act": 32,
+      "title": "Perjanjian Kota Fajar",
+      "place": "Arsip Bawah Tanah · Kota Fajar",
+      "time": "Hari 944",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Ketua Tribunal Dunia",
+      "focus": "Membaca perjanjian asli yang memberi sembilan kurator mandat abadi.",
+      "caseNote": "Perjanjian 1946 memberi sembilan kurator mandat menjaga perdamaian, tanpa batas waktu dan tanpa pengawasan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Dokumen itu disimpan dalam kotak baja. Sembilan tanda tangan asli, sembilan cap negara yang sebagian sudah tidak ada, dan satu klausul yang tidak pernah dibaca publik."
+        },
+        {
+          "who": "sena",
+          "text": "Mereka diberi mandat untuk mencegah perang dunia ketiga. Mereka melakukannya dengan mengendalikan harga, pangan, dan senjata. Tidak ada yang menghentikan mereka karena tidak ada yang tahu mereka ada."
+        },
+        {
+          "who": "mahesa",
+          "text": "Kalau perjanjian ini dibatalkan, semua kontrak yang dibuat di bawahnya kehilangan dasar. Dunia bisa jatuh dalam semalam."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak membatalkan perdamaian. Kita batalkan kekuasaan tanpa batas. Perjanjian baru harus punya matahari terbenam."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa yang kamu lakukan dengan Perjanjian Kota Fajar?",
+          "options": [
+            {
+              "label": "Pertahankan prinsip perdamaian, batalkan mandat abadi, dan susun perjanjian baru dengan pengawasan serta batas waktu.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "accord_reformed",
+                "sunset_clause"
+              ],
+              "outcome": "Perjanjian baru disusun. Sembilan kursi menjadi sembilan lembaga yang dipilih, dibatasi, dan dapat dibubarkan.",
+              "why": "Lembaga yang tidak bisa dibubarkan akan selalu berakhir menjaga dirinya sendiri.",
+              "next": 3042
+            },
+            {
+              "label": "Batalkan seluruh perjanjian dan serahkan semua aset kepada negara-negara.",
+              "points": 55,
+              "integrity": -2,
+              "leadership": 3,
+              "flags": [
+                "accord_void"
+              ],
+              "outcome": "Perjanjian dibatalkan. Aset dibagi, tetapi koordinasi global runtuh dan negara kecil kehilangan perlindungan.",
+              "why": "Menghapus aturan lama tanpa aturan baru menciptakan kekosongan.",
+              "next": 3042
+            },
+            {
+              "label": "Pertahankan perjanjian dan negosiasikan kursi untuk pengawas publik.",
+              "points": 45,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "accord_amended"
+              ],
+              "outcome": "Dua kursi pengawas ditambahkan. Mandat abadi tetap ada, dan komposisi kursi masih dikuasai jaringan lama.",
+              "why": "Perbaikan di pinggir meja tidak mengubah pemilik meja."
+            }
+          ]
+        }
+      ],
+      "next": 3042
+    },
+    {
+      "id": 3042,
+      "act": 32,
+      "title": "Kursi Kosong",
+      "place": "Ruang Sembilan · Kursi Kesembilan",
+      "time": "Hari 948",
+      "bg": "night",
+      "echelon": "Jaksa Agung · Ketua Tribunal Dunia",
+      "focus": "Menghadapi tawaran menjadi kurator kesembilan.",
+      "caseNote": "Kursi kesembilan kosong. Wali menawarkan protagonis duduk di sana untuk mengubah dunia dari dalam.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Kursi itu tidak berdebu. Di sandarannya terukir nama protagonis, tanggal lahir, dan kalimat: penjaga yang dipilih oleh sistemnya sendiri."
+        },
+        {
+          "who": "wali",
+          "text": "Anda sudah membuktikan bahwa Anda bisa mengalahkan kami. Sekarang buktikan bahwa Anda bisa menggantikan kami tanpa menghancurkan dunia."
+        },
+        {
+          "who": "sena",
+          "text": "Aku pernah duduk di kursi itu. Aku percaya bisa mengubahnya dari dalam. Yang berubah hanya diriku."
+        },
+        {
+          "who": "you",
+          "text": "Kursi ini tidak kekurangan orang baik. Ia kekurangan orang yang berani membubarkannya."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa jawabanmu atas kursi kesembilan?",
+          "options": [
+            {
+              "label": "Tolak kursi, bubarkan struktur, dan serahkan mandat kepada lembaga publik yang bisa dipilih dan dibubarkan.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "seat_refused",
+                "structure_dismantled"
+              ],
+              "outcome": "Kursi kesembilan disegel. Sembilan domain dialihkan ke lembaga publik dengan pemilihan terbuka dan batas waktu.",
+              "why": "Kekuasaan tidak diperbaiki dengan mendudukinya; ia diperbaiki dengan membatasinya.",
+              "next": 3043
+            },
+            {
+              "label": "Terima kursi sementara untuk membongkar sistem dari dalam.",
+              "points": 55,
+              "integrity": -2,
+              "leadership": 4,
+              "flags": [
+                "seat_temporary"
+              ],
+              "outcome": "Kursi diterima untuk satu tahun. Tiga domain dibuka, tetapi dua kursi lain mulai memanggil protagonis sebagai salah satu dari mereka.",
+              "why": "Kursi yang kau duduki tidak tahu bahwa kau berencana pergi.",
+              "next": 3043
+            },
+            {
+              "label": "Tolak kursi dan serahkan keputusan kepada tribunal internasional.",
+              "points": 60,
+              "integrity": 1,
+              "leadership": 3,
+              "flags": [
+                "seat_tribunal"
+              ],
+              "outcome": "Tribunal menerima mandat. Proses berjalan lambat, dan dua kurator melarikan diri selama perdebatan.",
+              "why": "Menyerahkan keputusan kepada lembaga lambat bisa menyelamatkan proses, tetapi tidak selalu nyawa."
+            }
+          ]
+        }
+      ],
+      "next": 3043
+    },
+    {
+      "id": 3043,
+      "act": 32,
+      "title": "Saksi Pertama",
+      "place": "Ruang Dengar · Kota Fajar",
+      "time": "Hari 952",
+      "bg": "court",
+      "echelon": "Jaksa Agung · Ketua Tribunal Dunia",
+      "focus": "Membawa pelaku kecil pertama ke meja sembilan.",
+      "caseNote": "Jaring, Minah, Gita, dan Bima diundang ke Ruang Sembilan untuk bersaksi tentang uji coba pertama.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Empat kursi kecil ditempatkan di depan sembilan kursi besar. Jaring membawa karcis pasar yang sudah lapuk. Minah membawa salinan akta tanah."
+        },
+        {
+          "who": "jaring",
+          "text": "Saya dulu berpikir saya hanya pencuri kecil. Ternyata saya bagian dari pelajaran pertama mereka."
+        },
+        {
+          "who": "minah",
+          "text": "Tanah saya dipakai untuk menguji apakah orang bisa kehilangan rumah tanpa suara. Sekarang saya ingin suara saya didengar di ruangan ini."
+        },
+        {
+          "who": "wali",
+          "text": "Mereka adalah biaya dari sistem yang mencegah perang besar. Anda ingin menghukum kami karena menghitung biaya itu?"
+        },
+        {
+          "who": "you",
+          "text": "Mereka bukan biaya. Mereka adalah alasan sistem itu tidak berhak disebut perdamaian."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu menghadirkan saksi kecil di meja besar?",
+          "options": [
+            {
+              "label": "Beri setiap saksi waktu penuh, dampingi secara hukum, dan hubungkan kesaksian mereka ke sembilan domain.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "seed_testimony4",
+                "victim_center"
+              ],
+              "outcome": "Empat kesaksian dicatat. Setiap domain dihubungkan ke sedikitnya satu korban, dan kursi besar kehilangan bahasa angka.",
+              "why": "Sistem yang menghitung manusia sebagai biaya akan kalah ketika manusia berbicara.",
+              "next": 3044
+            },
+            {
+              "label": "Pilih dua saksi yang paling kuat agar sidang cepat.",
+              "points": 45,
+              "integrity": -2,
+              "leadership": 2,
+              "flags": [
+                "selected_testimony4"
+              ],
+              "outcome": "Dua saksi tampil. Dua lainnya merasa kembali dilupakan, dan satu menolak bekerja sama.",
+              "why": "Memilih saksi favorit mengulang logika yang sedang diadili.",
+              "next": 3044
+            },
+            {
+              "label": "Gunakan rekaman saksi lama agar sidang tidak terlalu emosional.",
+              "points": 50,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "recorded_testimony4"
+              ],
+              "outcome": "Rekaman diputar. Fakta tersampaikan, tetapi ruangan kehilangan kehadiran manusia yang menjadi korban.",
+              "why": "Rekaman bisa menyimpan fakta, tetapi tidak menggantikan kehadiran."
+            }
+          ]
+        }
+      ],
+      "next": 3044
+    },
+    {
+      "id": 3044,
+      "act": 32,
+      "title": "Harga Dunia",
+      "place": "Ruang Kendali Global · Kota Fajar",
+      "time": "Hari 956",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Ketua Tribunal Dunia",
+      "focus": "Menghadapi ancaman keruntuhan global jika sembilan kursi dibubarkan.",
+      "caseNote": "Wali menunjukkan simulasi: jika sembilan domain dilepas sekaligus, pangan, listrik, dan pembayaran bisa lumpuh.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di layar, dunia berubah merah dalam hitungan detik. Pangan naik, listrik padam, bank berhenti. Simulasi itu bukan ancaman kosong; ia dibuat dari data nyata."
+        },
+        {
+          "who": "wali",
+          "text": "Anda bisa membubarkan kami, tetapi tidak bisa membubarkan konsekuensinya. Rakyat akan meminta kami kembali dalam seminggu."
+        },
+        {
+          "who": "amara",
+          "text": "Dia mungkin benar tentang keruntuhan, tetapi salah tentang solusinya. Kita bisa membongkar bertahap dengan cadangan publik."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak memilih antara kekuasaan mereka dan kekacauan. Kita bangun urutan peralihan yang melindungi layanan dasar."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu mengelola risiko keruntuhan?",
+          "options": [
+            {
+              "label": "Bongkar bertahap dengan cadangan publik, perjanjian transisi, dan pengawasan layanan dasar.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "phased_transition",
+                "public_backup4"
+              ],
+              "outcome": "Transisi berjalan dalam sembilan tahap. Pangan, listrik, dan pembayaran dialihkan ke cadangan publik tanpa krisis besar.",
+              "why": "Membongkar kekuasaan harus dilakukan dengan tangan yang menjaga orang di bawahnya.",
+              "next": 3045
+            },
+            {
+              "label": "Bubarkan semuanya sekarang dan hadapi konsekuensinya.",
+              "points": 40,
+              "integrity": -4,
+              "leadership": 2,
+              "flags": [
+                "shock_dismantle"
+              ],
+              "outcome": "Sembilan domain dilepas sekaligus. Pasar panik, dua negara menutup perbatasan, dan bantuan darurat dibutuhkan.",
+              "why": "Keberanian tanpa urutan menciptakan krisis yang bisa dipakai pelaku.",
+              "next": 3045
+            },
+            {
+              "label": "Pertahankan struktur sementara dan negosiasikan reformasi jangka panjang.",
+              "points": 50,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "slow_reform"
+              ],
+              "outcome": "Reformasi dijadwalkan sepuluh tahun. Struktur tetap berjalan, dan kursi lama terus mengisi kekosongan.",
+              "why": "Reformasi tanpa tenggat adalah cara lain untuk mempertahankan status quo."
+            }
+          ]
+        }
+      ],
+      "next": 3045
+    },
+    {
+      "id": 3045,
+      "act": 32,
+      "title": "Sembilan Bayangan",
+      "place": "Kota Fajar · Terowongan Bawah",
+      "time": "Hari 960",
+      "bg": "night",
+      "echelon": "Jaksa Agung · Ketua Tribunal Dunia",
+      "focus": "Menangkap sembilan kurator yang mencoba melarikan diri.",
+      "caseNote": "Sembilan kurator mencoba keluar melalui terowongan bawah tanah. Dua di antaranya membawa kunci cadangan global.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Terowongan itu berbau tanah dan oli. Di ujungnya, dua helikopter menunggu. Sembilan bayangan bergerak cepat, masing-masing membawa koper kecil."
+        },
+        {
+          "who": "raka",
+          "text": "Saya bisa menutup terowongan, tetapi beberapa kurator punya pengawal bersenjata. Baku tembak akan memakan waktu."
+        },
+        {
+          "who": "vela",
+          "text": "Kunci cadangan ada di dua koper. Kalau mereka lolos, mereka bisa memindahkan aset dan memulai lagi di negara lain."
+        },
+        {
+          "who": "you",
+          "text": "Kita tutup jalur udara, tawarkan jalur hukum, dan gunakan kekuatan hanya untuk melindungi nyawa. Jangan biarkan mereka mati sebagai martir."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kamu menghentikan pelarian sembilan kurator?",
+          "options": [
+            {
+              "label": "Tutup jalur udara, tawarkan jalur hukum, dan gunakan kekuatan terbatas untuk melindungi nyawa serta bukti.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "curators_arrested",
+                "evidence_saved"
+              ],
+              "outcome": "Delapan kurator ditahan. Satu melarikan diri, tetapi kunci cadangan dan buku besar berhasil disita.",
+              "why": "Menangkap pelaku tanpa menghancurkan bukti adalah kemenangan yang bisa diadili.",
+              "next": 3046
+            },
+            {
+              "label": "Serbu terowongan dan tangkap semua tanpa negosiasi.",
+              "points": 50,
+              "integrity": -3,
+              "leadership": 2,
+              "flags": [
+                "curators_raid"
+              ],
+              "outcome": "Terowongan diserbu. Enam kurator ditahan, dua tewas, dan satu koper cadangan hancur.",
+              "why": "Kekerasan menutup pelarian, tetapi juga menutup sebagian kebenaran.",
+              "next": 3046
+            },
+            {
+              "label": "Biarkan mereka pergi agar tidak ada pertumpahan darah.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "curators_escape"
+              ],
+              "outcome": "Kurator melarikan diri. Tidak ada yang tewas, tetapi jaringan berpindah ke yurisdiksi baru.",
+              "why": "Membiarkan pelaku pergi memindahkan perang ke generasi berikutnya."
+            }
+          ]
+        }
+      ],
+      "next": 3046
+    },
+    {
+      "id": 3046,
+      "act": 32,
+      "title": "Malam Terakhir",
+      "place": "Teras Kota Fajar · Kota Fajar",
+      "time": "Hari 964",
+      "bg": "night",
+      "echelon": "Jaksa Agung · Ketua Tribunal Dunia",
+      "focus": "Merenungkan warisan sebelum putusan terakhir.",
+      "caseNote": "Malam sebelum putusan, protagonis berjalan di kota yang dibangun oleh sembilan kurator.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Kota Fajar tidak punya jalan bernama. Semua jalur melingkar menuju satu taman di tengah, tempat sembilan patung berdiri menghadap keluar."
+        },
+        {
+          "who": "sena",
+          "text": "Mereka membangun kota ini sebagai bukti bahwa dunia bisa diatur. Sekarang kota ini menjadi bukti bahwa dunia bisa dibuka."
+        },
+        {
+          "who": "amara",
+          "text": "Apa pun putusanmu, dunia akan menilai dari siapa yang kau lindungi, bukan siapa yang kau kalahkan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak bisa memperbaiki dua abad dalam satu malam. Tetapi kita bisa memastikan tidak ada lagi kursi yang tidak bisa dibubarkan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa yang kamu lakukan malam terakhir?",
+          "options": [
+            {
+              "label": "Dengar korban, saksi, dan pengawas; susun putusan yang bisa dipahami dan dijalankan.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "final_deliberation",
+                "victim_center4"
+              ],
+              "outcome": "Putusan disusun dengan bahasa sederhana. Korban dan saksi mendapat salinan, dan setiap konsekuensi dijelaskan.",
+              "why": "Putusan besar harus bisa dibaca oleh orang yang menanggungnya.",
+              "next": 3047
+            },
+            {
+              "label": "Terus bekerja sampai pagi untuk menyempurnakan semua pasal.",
+              "points": 55,
+              "integrity": 0,
+              "leadership": 3,
+              "flags": [
+                "overwork4"
+              ],
+              "outcome": "Putusan selesai, tetapi protagonis kelelahan dan beberapa pasal tidak diperiksa ulang.",
+              "why": "Kerja tanpa jeda bisa menghasilkan putusan yang kurang manusiawi.",
+              "next": 3047
+            },
+            {
+              "label": "Temui Wali sekali lagi untuk mencari kompromi terakhir.",
+              "points": 35,
+              "integrity": -4,
+              "leadership": 2,
+              "flags": [
+                "last_meeting"
+              ],
+              "outcome": "Wali menawarkan dukungan jika satu kursi dipertahankan. Kompromi itu membuka jalan, tetapi juga meninggalkan pintu."
+            }
+          ]
+        }
+      ],
+      "next": 3047
+    },
+    {
+      "id": 3047,
+      "act": 32,
+      "title": "Fajar Kesembilan",
+      "place": "Teras Kota Fajar · Kota Fajar",
+      "time": "Hari 965",
+      "bg": "agung",
+      "echelon": "Jaksa Agung · Ketua Tribunal Dunia",
+      "focus": "Memilih warisan terakhir untuk dunia yang tidak boleh dimiliki satu pihak.",
+      "caseNote": "Sembilan kursi kosong. Sembilan domain menunggu. Dunia menunggu keputusan yang tidak bisa diambil oleh satu orang.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Matahari terbit di atas Kota Fajar. Untuk pertama kali, sembilan kursi di ruang bawah tanah kosong, dan sembilan meja di taman terbuka dipenuhi warga."
+        },
+        {
+          "who": "wali",
+          "text": "Kamu bisa membubarkan kami, tetapi dunia tetap membutuhkan seseorang yang memutuskan ketika semua orang tidak setuju."
+        },
+        {
+          "who": "you",
+          "text": "Dunia tidak membutuhkan satu orang yang memutuskan. Dunia membutuhkan banyak orang yang bisa saling mengoreksi."
+        },
+        {
+          "who": "rina",
+          "text": "Anak-anak di Suka Maju belajar bahwa atap sekolah bisa bocor. Yang penting adalah siapa yang datang memperbaikinya."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak mengakhiri dunia. Kita memilih siapa yang berhak memperbaikinya."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa warisan terakhirmu?",
+          "options": [
+            {
+              "label": "Buka sembilan domain menjadi lembaga publik yang dipilih, dibatasi, dan dapat dibubarkan; tolak kursi kesembilan.",
+              "points": 100,
+              "integrity": 6,
+              "leadership": 6,
+              "flags": [
+                "saga4_final",
+                "circle_open",
+                "public_trustees",
+                "reform_world"
+              ],
+              "outcome": "Sembilan domain menjadi lembaga publik dengan pemilihan terbuka dan batas waktu. Kursi kesembilan disegel, dan protagonis kembali menjadi jaksa, bukan penguasa.",
+              "why": "Kekuasaan yang paling kuat adalah kekuasaan yang tahu kapan harus berhenti.",
+              "end": "lingkar_terbuka",
+              "epilogue": true
+            },
+            {
+              "label": "Kembalikan semua mandat kepada negara-negara dan bangun koalisi kedaulatan baru.",
+              "points": 80,
+              "integrity": 4,
+              "leadership": 5,
+              "flags": [
+                "saga4_final",
+                "nation_sovereignty4",
+                "coalition_states"
+              ],
+              "outcome": "Mandat kembali kepada negara. Koalisi kedaulatan baru dibentuk, tetapi negara kecil kembali bergantung pada negara besar.",
+              "why": "Kedaulatan tanpa solidaritas bisa menjadi kemerdekaan yang sunyi.",
+              "end": "kedaulatan_baru",
+              "epilogue": true
+            },
+            {
+              "label": "Buka seluruh arsip sembilan kurator dan serahkan kebenaran kepada publik.",
+              "points": 70,
+              "integrity": 0,
+              "leadership": 3,
+              "flags": [
+                "saga4_final",
+                "truth_nine",
+                "archive_public"
+              ],
+              "outcome": "Arsip dibuka seluruhnya. Dunia melihat dua abad kekuasaan, tetapi beberapa saksi membayar harga kebenaran itu.",
+              "why": "Kebenaran yang tidak dilindungi bisa menjadi senjata baru.",
+              "end": "kebenaran_sembilan",
+              "epilogue": true
+            },
+            {
+              "label": "Negosiasikan transisi damai dengan para kurator yang tersisa.",
+              "points": 50,
+              "integrity": -2,
+              "leadership": 3,
+              "flags": [
+                "saga4_final",
+                "curator_peace",
+                "negotiated_transition"
+              ],
+              "outcome": "Transisi damai disepakati. Aset dialihkan, tetapi sebagian kurator tetap bebas dan jaringan mengganti nama.",
+              "why": "Damai yang dibeli dengan kekebalan akan kembali menagih.",
+              "end": "damai_kurator",
+              "epilogue": true
+            },
+            {
+              "label": "Duduki kursi kesembilan dan ubah sistem dari dalam.",
+              "points": 60,
+              "integrity": -5,
+              "leadership": 6,
+              "flags": [
+                "saga4_final",
+                "ninth_seat",
+                "power_taken"
+              ],
+              "outcome": "Protagonis duduk di kursi kesembilan. Tiga domain dibuka, tetapi pengawasan publik melemah dan kursi lain mulai memanggilnya sebagai pemilik.",
+              "why": "Kursi yang tidak bisa dibubarkan akan selalu menemukan penjaganya.",
+              "end": "kursi_kesembilan",
+              "epilogue": true
+            },
+            {
+              "label": "Hancurkan seluruh sistem sembilan domain dan biarkan dunia membangun ulang.",
+              "points": 40,
+              "integrity": -6,
+              "leadership": 4,
+              "flags": [
+                "saga4_final",
+                "world_broken",
+                "system_destroyed"
+              ],
+              "outcome": "Sistem dihancurkan. Pangan, listrik, dan pembayaran lumpuh selama berbulan-bulan. Dunia bebas dari kurator, tetapi membayar dengan krisis.",
+              "why": "Kebebasan tanpa persiapan bisa menjadi bencana yang lain.",
+              "end": "dunia_retak",
+              "epilogue": true
+            }
+          ]
+        }
+      ],
+      "next": null
+    },
+    {
+      "id": 3100,
+      "branch": true,
+      "after": 3002,
+      "act": 27,
+      "title": "Jalur Kurator",
+      "place": "Bank Settlements · Lobi Utama",
+      "time": "Cabang · Hari 789",
+      "bg": "office",
+      "echelon": "Jaksa Agung · Ketua Satgas Berkas Nol",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Lingkar Sembilan — cabang lanjutan dari perang bayangan.",
+      "focus": "Mengikuti pembelot yang membawa buku besar sembilan rekening.",
+      "caseNote": "Vela menawarkan akses ke rekening yang tidak pernah muncul di laporan publik.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di lobi bank, semua orang berpakaian rapi. Vela duduk di sofa kulit dengan map tipis di pangkuan, seperti tamu yang menunggu wawancara."
+        },
+        {
+          "who": "vela",
+          "text": "Rekening ini tidak punya nama, tetapi punya jadwal. Setiap kali sebuah institusi dibeli, saldonya naik. Saya bisa membawa Anda ke brankasnya."
+        },
+        {
+          "who": "you",
+          "text": "Kita ikuti rekeningnya, tetapi kita catat setiap langkah. Kalau kita masuk tanpa prosedur, pemilik bank akan menyebut kita perampok."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut menyelami rekening ke brankas kaca di lantai bawah.",
+              "points": 80,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "route_kurator",
+                "vault_trail"
+              ],
+              "outcome": "Rekening mengarah ke brankas kaca. Di dalamnya, dokumen suksesi dan kunci audit.",
+              "why": "Satu pembelot bisa membuka pintu yang tidak bisa dibuka surat perintah.",
+              "next": 3101
+            },
+            {
+              "label": "Kembali ke arsip utama dan bawa temuan Vela ke pengadilan.",
+              "points": 70,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "route_kurator",
+                "vela_court"
+              ],
+              "outcome": "Vela bersaksi di hadapan hakim. Brankas disegel, tetapi dua dokumen sudah dipindahkan.",
+              "why": "Kesaksian yang tercatat lebih tahan daripada operasi yang tergesa.",
+              "next": 3004
+            },
+            {
+              "label": "Serahkan Vela kepada kurator sebagai imbalan akses penuh.",
+              "points": 20,
+              "integrity": -5,
+              "leadership": 0,
+              "flags": [
+                "vela_traded"
+              ],
+              "outcome": "Vela diserahkan. Kurator memberi akses ke satu lantai, lalu menutup bank untuk publik.",
+              "why": "Menukar manusia dengan akses adalah awal dari kekalahan.",
+              "end": "vela_hilang"
+            }
+          ]
+        }
+      ],
+      "next": 3004
+    },
+    {
+      "id": 3101,
+      "branch": true,
+      "after": 3002,
+      "act": 27,
+      "title": "Brankas Kaca",
+      "place": "Bank Settlements · Lantai Bawah",
+      "time": "Cabang · Hari 790",
+      "bg": "audit",
+      "echelon": "Jaksa Agung · Ketua Satgas Berkas Nol",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Lingkar Sembilan — cabang lanjutan dari perang bayangan.",
+      "focus": "Membuka brankas yang menyimpan kunci suksesi sembilan kursi.",
+      "caseNote": "Brankas kaca menyimpan kunci digital, mikrofilm, dan daftar nama yang belum pernah dibuka.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Brankas itu transparan, tetapi tidak bisa disentuh. Di dalamnya, kunci-kunci kecil tergantung seperti lonceng."
+        },
+        {
+          "who": "vela",
+          "text": "Kunci ini membuka rekening di sembilan yurisdiksi. Kalau satu hilang, pemilik bisa memindahkan dana sebelum kita menyita."
+        },
+        {
+          "who": "you",
+          "text": "Kita foto, catat nomor seri, dan minta pengadilan menetapkan status kunci sebelum menyentuhnya."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjutkan ke kantor pemilik manfaat di balik kunci.",
+              "points": 80,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "route_vault",
+                "beneficiary_trail"
+              ],
+              "outcome": "Nomor seri mengarah ke kantor pemilik manfaat. Nama di dokumen adalah pejabat yang sudah meninggal.",
+              "why": "Kunci mengarah ke nama, dan nama mengarah ke jaringan.",
+              "next": 3102
+            },
+            {
+              "label": "Bawa kunci ke pengadilan dan minta penyitaan resmi.",
+              "points": 70,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "route_vault",
+                "keys_court"
+              ],
+              "outcome": "Pengadilan menyita kunci. Dua rekening dibekukan, tetapi pemilik lain memindahkan dana melalui jalur lain.",
+              "why": "Prosedur menyelamatkan bukti, tetapi tidak selalu mengejar uang.",
+              "next": 3005
+            },
+            {
+              "label": "Gunakan kunci untuk membuka rekening tanpa izin.",
+              "points": 25,
+              "integrity": -5,
+              "leadership": 0,
+              "flags": [
+                "vault_opened"
+              ],
+              "outcome": "Rekening dibuka. Data didapat, tetapi bank menuntut kejaksaan melanggar kerahasiaan.",
+              "why": "Membuka pintu tanpa izin membuat bukti mudah dibatalkan.",
+              "end": "ledger_hangus"
+            }
+          ]
+        }
+      ],
+      "next": 3005
+    },
+    {
+      "id": 3102,
+      "branch": true,
+      "after": 3002,
+      "act": 27,
+      "title": "Nama di Balik Nama",
+      "place": "Kantor Trust Sembilan · Singapura",
+      "time": "Cabang · Hari 791",
+      "bg": "office",
+      "echelon": "Jaksa Agung · Ketua Satgas Berkas Nol",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Lingkar Sembilan — cabang lanjutan dari perang bayangan.",
+      "focus": "Membongkar pemilik manfaat yang bersembunyi di balik yayasan.",
+      "caseNote": "Setiap perusahaan cangkang berujung pada sembilan yayasan yang saling memiliki.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di ruang rapat, bagan kepemilikan menutupi seluruh dinding. Panah-panahnya membentuk lingkaran, bukan pohon."
+        },
+        {
+          "who": "vela",
+          "text": "Mereka tidak menyembunyikan nama. Mereka membuat nama yang saling memiliki sampai tidak ada ujung."
+        },
+        {
+          "who": "you",
+          "text": "Kita cari kendali, bukan kepemilikan. Siapa yang menandatangani keputusan, bukan siapa yang tercatat sebagai pemegang saham."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lacak kendali sampai ke pemegang suara di rapat yayasan.",
+              "points": 80,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "route_beneficiary",
+                "control_trail"
+              ],
+              "outcome": "Kendali mengarah ke tiga orang yang sama di sembilan yayasan. Salah satunya adalah Wali.",
+              "why": "Pemilik manfaat sejati adalah orang yang bisa memutuskan.",
+              "next": 3103
+            },
+            {
+              "label": "Serahkan bagan kepemilikan ke pengadilan dan minta pembongkaran.",
+              "points": 70,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "route_beneficiary",
+                "ownership_court"
+              ],
+              "outcome": "Pengadilan membongkar dua yayasan. Tiga lainnya mengganti nama sebelum putusan.",
+              "why": "Membongkar nama tanpa mengunci kendali memberi waktu mengganti papan.",
+              "next": 3006
+            },
+            {
+              "label": "Bocorkan bagan ke media agar publik menekan yayasan.",
+              "points": 30,
+              "integrity": -4,
+              "leadership": 1,
+              "flags": [
+                "beneficiary_leak"
+              ],
+              "outcome": "Bagan tersebar. Publik marah, tetapi yayasan menutup kantor dan memindahkan dokumen.",
+              "why": "Kebocoran mempercepat reaksi, tetapi juga mempercepat pelarian.",
+              "end": "sembilan_bisu"
+            }
+          ]
+        }
+      ],
+      "next": 3006
+    },
+    {
+      "id": 3103,
+      "branch": true,
+      "after": 3002,
+      "act": 27,
+      "title": "Saksi Bernama Kode",
+      "place": "Rumah Aman · Bogor",
+      "time": "Cabang · Hari 792",
+      "bg": "night",
+      "echelon": "Jaksa Agung · Ketua Satgas Berkas Nol",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Lingkar Sembilan — cabang lanjutan dari perang bayangan.",
+      "focus": "Melindungi saksi yang hanya dikenal lewat kode angka.",
+      "caseNote": "Seorang analis yayasan bersedia bersaksi, tetapi hanya lewat kode dan suara yang diubah.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di rumah aman, layar menampilkan kode angka. Suara saksi keluar dari pengeras suara, datar dan hati-hati."
+        },
+        {
+          "who": "saksi",
+          "text": "Saya mengelola daftar penerima beasiswa. Setiap nama punya kode. Kode NINE kosong, menunggu orang yang lulus semua ujian."
+        },
+        {
+          "who": "you",
+          "text": "Kita lindungi kode itu, uji dengan dokumen, dan jangan pernah menyebut nama saksi di ruang terbuka."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Bawa kode ke arsip utama dan cocokkan dengan Protokol Suksesi.",
+              "points": 80,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "route_code",
+                "code_match"
+              ],
+              "outcome": "Kode cocok dengan Protokol Suksesi. Nama protagonis tercetak di halaman pertama.",
+              "why": "Kode kecil bisa membuka rancangan besar.",
+              "next": 3007
+            },
+            {
+              "label": "Umumkan kode tanpa nama saksi agar publik waspada.",
+              "points": 35,
+              "integrity": -4,
+              "leadership": 1,
+              "flags": [
+                "code_public"
+              ],
+              "outcome": "Kode disiarkan. Publik waspada, tetapi saksi dikenali dari pola suara dan terpaksa dipindahkan lagi.",
+              "why": "Anonimitas yang bocor menjadi ancaman.",
+              "end": "saksi_kode_hilang"
+            }
+          ]
+        }
+      ],
+      "next": 3007
+    },
+    {
+      "id": 3104,
+      "branch": true,
+      "after": 3009,
+      "act": 28,
+      "title": "Jalur Rekening",
+      "place": "Bank Settlements · Ruang Rekening",
+      "time": "Cabang · Hari 817",
+      "bg": "audit",
+      "echelon": "Jaksa Agung · Penjaga Sistem Pembayaran",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Lingkar Sembilan — cabang lanjutan dari perang bayangan.",
+      "focus": "Membuka rekening yang menerima setoran dari tujuh perkara lama.",
+      "caseNote": "Rekening 000-NINE menyimpan catatan setiap ujian institusi, termasuk yang belum selesai.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Rekening itu tidak menampilkan saldo. Ia menampilkan daftar peristiwa: karcis, akta, lelang, tambang, kapal, sekolah, dan satu baris kosong."
+        },
+        {
+          "who": "vela",
+          "text": "Baris kosong itu untuk berkas berikutnya. Mereka selalu menyisakan satu ujian untuk memastikan sistem masih bisa dibeli."
+        },
+        {
+          "who": "you",
+          "text": "Kita isi baris kosong itu dengan penyelidikan kita sendiri. Mereka ingin ujian; kita beri mereka pengadilan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke kustodian yang memegang kunci rekening.",
+              "points": 80,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "route_account",
+                "custodian_trail"
+              ],
+              "outcome": "Kustodian berada di kota netral. Ia menyimpan kunci untuk sembilan rekening, bukan satu.",
+              "why": "Satu rekening hanyalah pintu; kustodian memegang seluruh koridor.",
+              "next": 3105
+            },
+            {
+              "label": "Bekukan rekening dan bawa catatannya ke pengadilan.",
+              "points": 70,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "route_account",
+                "account_court"
+              ],
+              "outcome": "Rekening dibekukan. Pengadilan menerima catatan, tetapi kustodian memindahkan kunci lain.",
+              "why": "Membekukan satu pintu tidak menutup koridor.",
+              "next": 3012
+            },
+            {
+              "label": "Diamkan rekening agar pengirim merasa aman.",
+              "points": 30,
+              "integrity": -3,
+              "leadership": 1,
+              "flags": [
+                "account_silent"
+              ],
+              "outcome": "Rekening dibiarkan. Pengirim mengirim transfer baru, tetapi mendeteksi pemantauan dan menghapus jejak.",
+              "why": "Mengawasi tanpa mengunci memberi pelaku ruang.",
+              "end": "rekening_dibekukan"
+            }
+          ]
+        }
+      ],
+      "next": 3012
+    },
+    {
+      "id": 3105,
+      "branch": true,
+      "after": 3009,
+      "act": 28,
+      "title": "Jalur Kustodian",
+      "place": "Gedung Kustodian · Zurich",
+      "time": "Cabang · Hari 818",
+      "bg": "audit",
+      "echelon": "Jaksa Agung · Penjaga Sistem Pembayaran",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Lingkar Sembilan — cabang lanjutan dari perang bayangan.",
+      "focus": "Membongkar kustodian yang menyimpan kunci sembilan rekening.",
+      "caseNote": "Kustodian tidak menyimpan uang, hanya kunci. Tanpa kunci, rekening tidak bisa dibuka.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di ruang bawah tanah, sembilan kotak besi berjajar. Setiap kotak punya dua kunci: satu di bank, satu di tangan pemilik."
+        },
+        {
+          "who": "vela",
+          "text": "Kustodian ini bekerja untuk siapa pun yang membayar. Ia tidak tahu isi kotak, tetapi ia tahu siapa yang mengambilnya."
+        },
+        {
+          "who": "you",
+          "text": "Kita minta daftar pengambil, uji dengan kamera, dan lindungi pegawai yang mau bicara."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke lelang utang yang memakai kunci sebagai jaminan.",
+              "points": 80,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "route_custodian",
+                "debt_auction"
+              ],
+              "outcome": "Daftar pengambil mengarah ke lelang utang. Kunci dipakai sebagai jaminan untuk membeli kebijakan negara.",
+              "why": "Kunci yang tidak terlihat bisa membeli kebijakan yang terlihat.",
+              "next": 3106
+            },
+            {
+              "label": "Sita daftar pengambil dan bawa ke pengadilan.",
+              "points": 70,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "route_custodian",
+                "custodian_court"
+              ],
+              "outcome": "Daftar disita. Tiga nama terbuka, tetapi kustodian menolak menyerahkan kunci tanpa perjanjian baru.",
+              "why": "Daftar nama bukan kunci itu sendiri.",
+              "next": 3013
+            },
+            {
+              "label": "Tawarkan kustodian perlindungan agar membuka semua kotak.",
+              "points": 40,
+              "integrity": -3,
+              "leadership": 2,
+              "flags": [
+                "custodian_deal"
+              ],
+              "outcome": "Kustodian membuka empat kotak. Ia meminta imunisasi untuk transaksi lamanya.",
+              "why": "Membeli akses dengan imunitas meninggalkan pintu terbuka.",
+              "end": "kustodian_lari"
+            }
+          ]
+        }
+      ],
+      "next": 3013
+    },
+    {
+      "id": 3106,
+      "branch": true,
+      "after": 3009,
+      "act": 28,
+      "title": "Jalur Utang",
+      "place": "Bursa Utang · Kota Penyelesaian",
+      "time": "Cabang · Hari 819",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Sistem Pembayaran",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Lingkar Sembilan — cabang lanjutan dari perang bayangan.",
+      "focus": "Menghentikan lelang utang yang membuat negara kehilangan kebijakan.",
+      "caseNote": "Sembilan negara melelang utang. Pembeli utama adalah yayasan yang sama dengan pemilik rekening.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di bursa, utang bergerak lebih cepat daripada berita. Setiap transaksi mengubah anggaran sekolah dan rumah sakit."
+        },
+        {
+          "who": "noor",
+          "text": "Mereka tidak membeli utang untuk mendapatkan bunga. Mereka membelinya untuk mendapatkan veto atas kebijakan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tawarkan pembiayaan alternatif, audit penerima utang, dan aturan yang melarang hak veto atas kedaulatan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke cadangan devisa yang dipakai untuk menyerang rupiah.",
+              "points": 80,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "route_debt",
+                "reserve_attack"
+              ],
+              "outcome": "Lelang mengarah ke serangan valuta. Data cadangan dipakai untuk menekan rupiah.",
+              "why": "Utang dan valuta adalah dua tangan dari tubuh yang sama.",
+              "next": 3107
+            },
+            {
+              "label": "Bentuk konsorsium pembiayaan alternatif dan hentikan lelang.",
+              "points": 70,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "route_debt",
+                "debt_consortium_branch"
+              ],
+              "outcome": "Konsorsium terbentuk. Tiga negara membatalkan lelang, tetapi enam lainnya tetap menjual utang.",
+              "why": "Satu konsorsium tidak langsung mengubah seluruh pasar.",
+              "next": 3014
+            },
+            {
+              "label": "Biarkan lelang dan fokus pada negara yang paling rentan.",
+              "points": 30,
+              "integrity": -4,
+              "leadership": 1,
+              "flags": [
+                "debt_selected"
+              ],
+              "outcome": "Dua negara diselamatkan. Tujuh lainnya kehilangan kendali anggaran.",
+              "why": "Memilih korban yang diselamatkan adalah keputusan politik, bukan keadilan.",
+              "end": "utang_menang"
+            }
+          ]
+        }
+      ],
+      "next": 3014
+    },
+    {
+      "id": 3107,
+      "branch": true,
+      "after": 3009,
+      "act": 28,
+      "title": "Jalur Saksi",
+      "place": "Ruang Aman · Jenewa",
+      "time": "Cabang · Hari 820",
+      "bg": "night",
+      "echelon": "Jaksa Agung · Penjaga Sistem Pembayaran",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Lingkar Sembilan — cabang lanjutan dari perang bayangan.",
+      "focus": "Melindungi pegawai bank yang mencatat perintah pemindahan dana.",
+      "caseNote": "Seorang pegawai bank menyimpan log perintah yang tidak pernah muncul di sistem resmi.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di ruang aman, pegawai itu membawa hard disk kecil. Di dalamnya, log perintah dari sembilan rekening, termasuk perintah yang tidak pernah dieksekusi."
+        },
+        {
+          "who": "vela",
+          "text": "Log ini menunjukkan siapa yang memberi perintah, bukan hanya siapa yang menerima uang. Ini bukti yang bisa mengubah seluruh kasus."
+        },
+        {
+          "who": "you",
+          "text": "Kita salin log, lindungi saksi, dan uji keasliannya sebelum dipakai."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Bawa log ke tribunal dan jadikan dasar penyitaan kliring.",
+              "points": 80,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "route_witness",
+                "log_tribunal"
+              ],
+              "outcome": "Log diautentikasi. Tribunal memerintahkan penyitaan kliring, dan tiga perintah palsu terbongkar.",
+              "why": "Log perintah lebih kuat daripada rekening penerima.",
+              "next": 3015
+            },
+            {
+              "label": "Gunakan log untuk negosiasi dengan bank tanpa membuka saksi.",
+              "points": 45,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "route_witness",
+                "log_negotiation"
+              ],
+              "outcome": "Bank membuka sebagian data. Saksi tidak perlu tampil, tetapi empat perintah penting dihapus.",
+              "why": "Negosiasi tanpa saksi memberi bank kendali atas kebenaran.",
+              "next": 3015
+            },
+            {
+              "label": "Sebarkan log ke publik agar tekanan meningkat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "log_leak"
+              ],
+              "outcome": "Log tersebar. Publik menekan bank, tetapi saksi dikenali dan keluarganya diancam.",
+              "why": "Kebocoran bisa mempercepat perubahan dan menghancurkan saksi.",
+              "end": "saksi_bank_hilang"
+            }
+          ]
+        }
+      ],
+      "next": 3015
+    },
+    {
+      "id": 3108,
+      "branch": true,
+      "after": 3016,
+      "act": 29,
+      "title": "Jalur Pengungsi",
+      "place": "Kamp Pengungsi · Nusa Laut",
+      "time": "Cabang · Hari 845",
+      "bg": "office",
+      "echelon": "Jaksa Agung · Negosiator Ketahanan Global",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Lingkar Sembilan — cabang lanjutan dari perang bayangan.",
+      "focus": "Menyelamatkan warga yang kehilangan negara sebelum kehilangan rumah.",
+      "caseNote": "Pengungsi iklim tidak diakui sebagai warga negara mana pun. Mereka hidup tanpa dokumen.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di kamp, anak-anak bermain di atas puing dermaga. Tidak ada bendera, tidak ada sekolah, dan tidak ada negara yang mengakui mereka."
+        },
+        {
+          "who": "mahesa",
+          "text": "Kalau kita membuka jalur relokasi, negara lain akan menolak. Kalau kita tidak, mereka tetap tanpa status."
+        },
+        {
+          "who": "you",
+          "text": "Kita buat status perlindungan iklim sementara, catat keluarga, dan minta pengakuan lintas negara."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke tambang laut dalam yang menjadi sumber penghidupan mereka.",
+              "points": 80,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "route_refugee",
+                "deepsea_link"
+              ],
+              "outcome": "Dokumen pengungsi menunjukkan tambang laut dalam di wilayah mereka. Izin tambang menjadi bukti perpindahan paksa.",
+              "why": "Tanah yang hilang karena air bisa dijual karena izin.",
+              "next": 3109
+            },
+            {
+              "label": "Buka jalur relokasi dan minta pengakuan status lintas negara.",
+              "points": 70,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "route_refugee",
+                "climate_status"
+              ],
+              "outcome": "Dua negara menerima status perlindungan iklim. Relokasi berjalan, tetapi empat negara menolak.",
+              "why": "Pengakuan sebagian lebih baik daripada tidak ada, tetapi belum cukup.",
+              "next": 3020
+            },
+            {
+              "label": "Evakuasi warga tanpa mencatat status mereka.",
+              "points": 30,
+              "integrity": -4,
+              "leadership": 1,
+              "flags": [
+                "refugee_unrecorded"
+              ],
+              "outcome": "Warga dievakuasi. Mereka aman, tetapi tanpa dokumen mereka tidak bisa bekerja atau menyekolahkan anak.",
+              "why": "Menyelamatkan tubuh tanpa status menciptakan warga bayangan.",
+              "end": "pengungsi_hilang"
+            }
+          ]
+        }
+      ],
+      "next": 3020
+    },
+    {
+      "id": 3109,
+      "branch": true,
+      "after": 3016,
+      "act": 29,
+      "title": "Jalur Tambang",
+      "place": "Palung Nusa Laut · Kapal Riset",
+      "time": "Cabang · Hari 846",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Negosiator Ketahanan Global",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Lingkar Sembilan — cabang lanjutan dari perang bayangan.",
+      "focus": "Menyelami tambang yang menghancurkan sumber hidup pulau.",
+      "caseNote": "Robot tambang menghisap logam dari dasar laut yang menjadi rumah ikan dan tempat suci warga.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Kamera bawah air menampilkan dasar laut yang retak. Di sebelah robot, terumbu mati dan ikan kecil berenang tanpa arah."
+        },
+        {
+          "who": "vela",
+          "text": "Izin tambang ditandatangani oleh pejabat yang tidak pernah ke pulau ini. Perusahaan memberi beasiswa kepada anak pejabat itu."
+        },
+        {
+          "who": "you",
+          "text": "Kita ambil sampel, hentikan robot, dan minta audit lingkungan sebelum izin diperpanjang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke gudang pangan yang dibeli dengan hasil tambang.",
+              "points": 80,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "route_mine",
+                "food_link"
+              ],
+              "outcome": "Hasil tambang dijual ke kartel pangan. Keuntungannya dipakai membeli gudang gandum di tiga negara.",
+              "why": "Tambang dan pangan terhubung oleh pemilik yang sama.",
+              "next": 3110
+            },
+            {
+              "label": "Hentikan robot dan bawa sampel ke pengadilan.",
+              "points": 70,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "route_mine",
+                "mine_court"
+              ],
+              "outcome": "Robot dihentikan. Sampel menunjukkan logam berat, dan pengadilan mencabut izin sementara.",
+              "why": "Menghentikan satu robot tidak menghentikan pasar, tetapi menyelamatkan satu terumbu.",
+              "next": 3021
+            },
+            {
+              "label": "Biarkan tambang berjalan dengan janji rehabilitasi.",
+              "points": 35,
+              "integrity": -4,
+              "leadership": 1,
+              "flags": [
+                "mine_promise"
+              ],
+              "outcome": "Tambang berjalan. Perusahaan berjanji merehabilitasi, tetapi tidak ada dana jaminan.",
+              "why": "Janji tanpa jaminan adalah kerusakan yang ditunda.",
+              "end": "laut_habis"
+            }
+          ]
+        }
+      ],
+      "next": 3021
+    },
+    {
+      "id": 3110,
+      "branch": true,
+      "after": 3016,
+      "act": 29,
+      "title": "Jalur Pangan",
+      "place": "Gudang Gandum · Pelabuhan Laut",
+      "time": "Cabang · Hari 847",
+      "bg": "audit",
+      "echelon": "Jaksa Agung · Negosiator Ketahanan Global",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Lingkar Sembilan — cabang lanjutan dari perang bayangan.",
+      "focus": "Membongkar gudang yang menahan pangan saat harga naik.",
+      "caseNote": "Gudang milik yayasan menyimpan gandum dan pupuk saat tiga negara mengalami gagal panen.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Gudang itu penuh sampai atap. Di luar, truk bantuan menunggu izin yang tidak pernah datang."
+        },
+        {
+          "who": "noor",
+          "text": "Mereka menahan stok sampai harga naik, lalu menjualnya sebagai bantuan. Keuntungannya kembali ke yayasan yang sama."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka stok, catat pemilik, dan bagikan pangan darurat tanpa menunggu harga pasar."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke kontrak lahan yang mengunci produksi pangan.",
+              "points": 80,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "route_food",
+                "land_contract"
+              ],
+              "outcome": "Kontrak lahan menunjukkan 99 tahun sewa untuk perusahaan yang sama. Pangan menjadi kendali jangka panjang.",
+              "why": "Pangan yang dikuasai kontrak panjang adalah kekuasaan yang tidak terlihat.",
+              "next": 3111
+            },
+            {
+              "label": "Buka gudang dan bagikan pangan darurat.",
+              "points": 70,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "route_food",
+                "food_opened"
+              ],
+              "outcome": "Gudang dibuka. Bantuan sampai ke tiga negara, tetapi pemilik menuntut ganti rugi.",
+              "why": "Membuka gudang menyelamatkan nyawa, tetapi tidak mengubah pemiliknya.",
+              "next": 3022
+            },
+            {
+              "label": "Beli stok dengan harga pasar agar tidak melanggar hak milik.",
+              "points": 40,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "food_bought"
+              ],
+              "outcome": "Stok dibeli. Bantuan berjalan, tetapi yayasan mendapat keuntungan besar dari krisis.",
+              "why": "Membeli kembali makanan yang dicuri dari publik bisa memperkuat pencurinya.",
+              "end": "pangan_dikuasai"
+            }
+          ]
+        }
+      ],
+      "next": 3022
+    },
+    {
+      "id": 3111,
+      "branch": true,
+      "after": 3016,
+      "act": 29,
+      "title": "Jalur Adat",
+      "place": "Rumah Adat · Nusa Laut",
+      "time": "Cabang · Hari 848",
+      "bg": "office",
+      "echelon": "Jaksa Agung · Negosiator Ketahanan Global",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Lingkar Sembilan — cabang lanjutan dari perang bayangan.",
+      "focus": "Menjaga hak adat yang tidak tercatat dalam hukum modern.",
+      "caseNote": "Warga adat memiliki peta laut yang tidak diakui pemerintah, tetapi menjadi bukti sejarah kepemilikan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di rumah adat, peta laut digambar di kain. Setiap pulau kecil punya nama, dan setiap jalur punya cerita."
+        },
+        {
+          "who": "sena",
+          "text": "Hukum modern hanya mengakui dokumen negara. Padahal peta ini sudah ada sebelum negara itu lahir."
+        },
+        {
+          "who": "you",
+          "text": "Kita catat peta sebagai bukti ahli, libatkan warga adat, dan minta pengadilan mengakui hak mereka."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Bawa peta adat ke konferensi sumber daya dan jadikan dasar hak laut.",
+              "points": 80,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "route_adat",
+                "adat_map"
+              ],
+              "outcome": "Peta adat diterima sebagai bukti ahli. Tiga wilayah laut mendapat status hak kelola masyarakat.",
+              "why": "Sejarah lisan bisa mengalahkan dokumen yang dibuat belakangan.",
+              "next": 3023
+            },
+            {
+              "label": "Digitalkan peta dan simpan di arsip nasional.",
+              "points": 70,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "route_adat",
+                "adat_digital"
+              ],
+              "outcome": "Peta didigitalkan. Arsip aman, tetapi warga adat belum mendapat pengakuan hukum.",
+              "why": "Menyimpan bukti tidak sama dengan mengakui pemiliknya.",
+              "next": 3023
+            },
+            {
+              "label": "Jual hak kelola kepada investor dengan bagi hasil untuk warga.",
+              "points": 30,
+              "integrity": -4,
+              "leadership": 1,
+              "flags": [
+                "adat_sold"
+              ],
+              "outcome": "Hak kelola dijual. Warga mendapat bagi hasil, tetapi kehilangan kendali atas laut.",
+              "why": "Bagi hasil tidak menggantikan kedaulatan.",
+              "end": "adat_dijual"
+            }
+          ]
+        }
+      ],
+      "next": 3023
+    },
+    {
+      "id": 3112,
+      "branch": true,
+      "after": 3024,
+      "act": 30,
+      "title": "Jalur Kontrak",
+      "place": "Arsip Kontrak Legion · Gurun Timur",
+      "time": "Cabang · Hari 877",
+      "bg": "audit",
+      "echelon": "Jaksa Agung · Panglima Penuntutan Lintas Negara",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Lingkar Sembilan — cabang lanjutan dari perang bayangan.",
+      "focus": "Membaca kontrak yang mengubah perang menjadi layanan.",
+      "caseNote": "Kontrak Legion memuat klausul rahasia: perusahaan boleh memilih target jika negara tidak membayar.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di arsip kontrak, setiap halaman ditandatangani oleh pejabat yang berbeda. Di halaman terakhir, satu klausul memberi Legion hak memilih target."
+        },
+        {
+          "who": "raka",
+          "text": "Klausul itu tidak pernah dipakai. Tetapi kalau negara menunda pembayaran, kami memang memilih target yang lebih menguntungkan."
+        },
+        {
+          "who": "you",
+          "text": "Kita bawa kontrak ke pengadilan, tuntut pejabat yang menandatangani, dan hentikan klausul target."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke pabrik senjata yang memasok kontrak Legion.",
+              "points": 80,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "route_contract",
+                "arms_factory"
+              ],
+              "outcome": "Nomor kontrak mengarah ke pabrik senjata. Sebagian senjata dikirim ke kelompok yang tidak tercantum dalam kontrak.",
+              "why": "Kontrak adalah peta menuju senjata.",
+              "next": 3113
+            },
+            {
+              "label": "Bawa kontrak ke pengadilan dan tuntut pejabat penandatangan.",
+              "points": 70,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "route_contract",
+                "contract_court"
+              ],
+              "outcome": "Pengadilan menerima kontrak. Dua pejabat ditetapkan tersangka, tetapi Legion tetap beroperasi.",
+              "why": "Membongkar kertas tidak selalu menghentikan prajurit.",
+              "next": 3028
+            },
+            {
+              "label": "Gunakan kontrak untuk menekan Legion agar membuka operasi.",
+              "points": 30,
+              "integrity": -4,
+              "leadership": 1,
+              "flags": [
+                "contract_leverage"
+              ],
+              "outcome": "Legion membuka dua operasi. Mereka menuntut kontrak baru yang lebih besar.",
+              "why": "Menekan dengan kontrak bisa memperkuat pihak yang ingin kau lemahkan.",
+              "end": "legiun_menang"
+            }
+          ]
+        }
+      ],
+      "next": 3028
+    },
+    {
+      "id": 3113,
+      "branch": true,
+      "after": 3024,
+      "act": 30,
+      "title": "Jalur Senjata",
+      "place": "Pabrik Senjata · Perbatasan Utara",
+      "time": "Cabang · Hari 878",
+      "bg": "audit",
+      "echelon": "Jaksa Agung · Panglima Penuntutan Lintas Negara",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Lingkar Sembilan — cabang lanjutan dari perang bayangan.",
+      "focus": "Menelusuri senjata yang dijual ke dua pihak dalam perang yang sama.",
+      "caseNote": "Pabrik mengirim senjata ke pemerintah dan pemberontak melalui distributor yang sama.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di gudang, peti-peti bertanda bantuan kemanusiaan. Di dalamnya, senapan dengan nomor seri yang berurutan."
+        },
+        {
+          "who": "vela",
+          "text": "Mereka menjual ke dua pihak agar perang tidak pernah selesai. Setiap gencatan senjata hanya menjadi waktu untuk membeli amunisi baru."
+        },
+        {
+          "who": "you",
+          "text": "Kita lacak nomor seri, hentikan distributor, dan buka daftar pembeli."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke sandera yang ditahan untuk menekan pembeli senjata.",
+              "points": 80,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "route_arms",
+                "hostage_link"
+              ],
+              "outcome": "Nomor seri mengarah ke kelompok yang menyandera warga. Senjata dan sandera adalah bagian dari transaksi yang sama.",
+              "why": "Senjata yang dijual ke dua pihak selalu berakhir di tangan yang menyandera.",
+              "next": 3114
+            },
+            {
+              "label": "Sita senjata dan tuntut distributor.",
+              "points": 70,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "route_arms",
+                "arms_court"
+              ],
+              "outcome": "Senjata disita. Distributor ditahan, tetapi pabrik memproduksi lebih banyak untuk pasar gelap.",
+              "why": "Menyita satu kiriman tidak menutup pabrik.",
+              "next": 3029
+            },
+            {
+              "label": "Biarkan pengiriman berjalan dan lacak pembeli terakhir.",
+              "points": 35,
+              "integrity": -4,
+              "leadership": 1,
+              "flags": [
+                "arms_bait"
+              ],
+              "outcome": "Pengiriman dilacak. Pembeli terakhir ditemukan, tetapi senjata sudah dipakai dalam serangan.",
+              "why": "Melacak tanpa menghentikan berarti membiarkan senjata bekerja.",
+              "end": "senjata_bocor"
+            }
+          ]
+        }
+      ],
+      "next": 3029
+    },
+    {
+      "id": 3114,
+      "branch": true,
+      "after": 3024,
+      "act": 30,
+      "title": "Jalur Sandera",
+      "place": "Kedutaan · Kota Timur",
+      "time": "Cabang · Hari 879",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Panglima Penuntutan Lintas Negara",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Lingkar Sembilan — cabang lanjutan dari perang bayangan.",
+      "focus": "Menyelamatkan sandera yang ditahan untuk membebaskan komandan Legion.",
+      "caseNote": "Penculik meminta komandan Legion ditukar dengan sandera. Di dalam kedutaan, empat puluh orang menunggu.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di luar kedutaan, lampu kamera menyala. Di dalam, sandera duduk di lantai, dan penculik menembakkan video setiap jam."
+        },
+        {
+          "who": "mahesa",
+          "text": "Mereka tidak ingin komandan. Mereka ingin dunia melihat bahwa negara bisa ditukar dengan nyawa."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka komunikasi, libatkan mediator, dan siapkan operasi hanya jika nyawa tidak bisa diselamatkan dengan cara lain."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke serangan drone yang mengancam sandera dan warga.",
+              "points": 80,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "route_hostage",
+                "drone_link"
+              ],
+              "outcome": "Penculik memakai drone untuk mengawasi. Jaringan drone yang sama dipakai menyerang pasar.",
+              "why": "Sandera dan warga sipil berada di bawah ancaman yang sama.",
+              "next": 3115
+            },
+            {
+              "label": "Tukar komandan dengan sandera untuk menyelamatkan nyawa.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "route_hostage",
+                "hostage_exchange"
+              ],
+              "outcome": "Sandera dibebaskan. Komandan kembali, dan pemerintah dituduh memberi hadiah pada teror.",
+              "why": "Nyawa selamat, tetapi preseden buruk lahir.",
+              "next": 3030
+            },
+            {
+              "label": "Serbu kedutaan tanpa negosiasi.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "hostage_assault"
+              ],
+              "outcome": "Operasi berjalan. Penculik tewas, tetapi sandera ikut menjadi korban.",
+              "why": "Kecepatan tanpa negosiasi bisa menyelamatkan sebagian dan kehilangan sisanya.",
+              "end": "sandera_tewas"
+            }
+          ]
+        }
+      ],
+      "next": 3030
+    },
+    {
+      "id": 3115,
+      "branch": true,
+      "after": 3024,
+      "act": 30,
+      "title": "Jalur Anak",
+      "place": "Kamp Pengungsi · Perbatasan Utara",
+      "time": "Cabang · Hari 880",
+      "bg": "office",
+      "echelon": "Jaksa Agung · Panglima Penuntutan Lintas Negara",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Lingkar Sembilan — cabang lanjutan dari perang bayangan.",
+      "focus": "Menyelamatkan anak yang direkrut menjadi tentara.",
+      "caseNote": "Legion merekrut anak dari kamp pengungsi karena mereka tidak punya akta dan tidak dihitung negara.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di kamp, anak-anak bermain dengan kayu yang dibentuk seperti senapan. Beberapa menyebut nomor unit seperti menyebut nama sekolah."
+        },
+        {
+          "who": "sena",
+          "text": "Mereka tidak direkrut karena kuat. Mereka direkrut karena tidak terlihat dalam data."
+        },
+        {
+          "who": "you",
+          "text": "Kita catat anak-anak, lindungi keluarga, dan tuntut perwira yang memerintahkan rekrutmen."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Bawa anak-anak ke program reintegrasi dan tuntut perwira.",
+              "points": 80,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "route_child",
+                "child_program"
+              ],
+              "outcome": "Empat puluh anak masuk program reintegrasi. Tiga perwira ditetapkan tersangka.",
+              "why": "Anak yang dipaksa bukan pelaku; mereka saksi kejahatan orang dewasa.",
+              "next": 3031
+            },
+            {
+              "label": "Serahkan anak-anak ke kamp dan fokus pada perwira.",
+              "points": 50,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "route_child",
+                "child_camp"
+              ],
+              "outcome": "Anak-anak kembali ke kamp. Perwira diperiksa, tetapi perekrut masih bisa mendekati anak-anak.",
+              "why": "Melindungi tanpa memutus rekrutmen meninggalkan pintu terbuka.",
+              "next": 3031
+            },
+            {
+              "label": "Tahan anak-anak yang membawa senjata.",
+              "points": 25,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "child_arrested"
+              ],
+              "outcome": "Anak-anak ditahan. Dua melarikan diri dan kembali ke kelompok bersenjata.",
+              "why": "Menghukum korban menyelesaikan pekerjaan perekrut.",
+              "end": "anak_hilang"
+            }
+          ]
+        }
+      ],
+      "next": 3031
+    },
+    {
+      "id": 3116,
+      "branch": true,
+      "after": 3032,
+      "act": 31,
+      "title": "Jalur Redaksi",
+      "place": "Kantor Berita · Jakarta",
+      "time": "Cabang · Hari 909",
+      "bg": "office",
+      "echelon": "Jaksa Agung · Penjaga Kebenaran Publik",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Lingkar Sembilan — cabang lanjutan dari perang bayangan.",
+      "focus": "Menjaga ruang redaksi yang ditinggalkan jurnalis karena tekanan.",
+      "caseNote": "Pemilik media memerintahkan penghapusan tiga laporan yang menghubungkan kurator dengan pemilu.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di ruang redaksi, kursi kosong dan kopi dingin. Di layar, tiga judul berita menunggu izin yang tidak akan datang."
+        },
+        {
+          "who": "dara",
+          "text": "Dua puluh jurnalis pergi. Yang tersisa hanya editor yang takut kehilangan pekerjaan."
+        },
+        {
+          "who": "you",
+          "text": "Kita lindungi jurnalis, buka kepemilikan media, dan terbitkan laporan lewat kanal publik."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke algoritma yang menghapus berita korupsi.",
+              "points": 80,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "route_newsroom",
+                "algorithm_link"
+              ],
+              "outcome": "Laporan yang dihapus mengarah ke algoritma moderasi. Sistem menandai berita korupsi sebagai disinformasi.",
+              "why": "Redaksi kosong dan algoritma adalah dua tangan dari sensor yang sama.",
+              "next": 3117
+            },
+            {
+              "label": "Terbitkan laporan lewat kanal publik dan lindungi jurnalis.",
+              "points": 70,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "route_newsroom",
+                "public_channel"
+              ],
+              "outcome": "Laporan terbit. Publik membaca, tetapi pemilik media menuntut jurnalis secara perdata.",
+              "why": "Kanal publik membuka ruang, tetapi tidak menghapus tekanan.",
+              "next": 3036
+            },
+            {
+              "label": "Biarkan pemilik media menyelesaikan urusannya sendiri.",
+              "points": 35,
+              "integrity": -4,
+              "leadership": 1,
+              "flags": [
+                "newsroom_market"
+              ],
+              "outcome": "Media bertahan dengan dana baru. Tiga laporan tidak pernah terbit.",
+              "why": "Pasar tidak melindungi suara yang tidak menguntungkan.",
+              "end": "redaksi_bungkam"
+            }
+          ]
+        }
+      ],
+      "next": 3036
+    },
+    {
+      "id": 3117,
+      "branch": true,
+      "after": 3032,
+      "act": 31,
+      "title": "Jalur Algoritma",
+      "place": "Pusat Data Awan Sembilan",
+      "time": "Cabang · Hari 910",
+      "bg": "audit",
+      "echelon": "Jaksa Agung · Penjaga Kebenaran Publik",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Lingkar Sembilan — cabang lanjutan dari perang bayangan.",
+      "focus": "Membongkar model yang menentukan berita benar dan berita palsu.",
+      "caseNote": "Model moderasi dilatih dengan data yayasan dan menurunkan jangkauan berita korupsi.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di layar, model menampilkan skor kepercayaan untuk setiap berita. Berita tentang kurator selalu mendapat skor tinggi."
+        },
+        {
+          "who": "arman",
+          "text": "Model ini tidak berbohong. Ia hanya belajar bahwa kebenaran yang mengganggu dianggap gangguan."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit model, buka aturan, dan wajibkan banding manusia."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke pemilu yang memakai data pemilih dari model yang sama.",
+              "points": 80,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "route_algorithm",
+                "election_link"
+              ],
+              "outcome": "Model yang sama dipakai untuk memprediksi pemilih. Data pemilih dan data berita disimpan di server yang sama.",
+              "why": "Algoritma yang mengatur berita juga mengatur suara.",
+              "next": 3118
+            },
+            {
+              "label": "Audit model dan buka aturan moderasi.",
+              "points": 70,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "route_algorithm",
+                "model_audit"
+              ],
+              "outcome": "Audit menemukan bias. Aturan dibuka, tetapi model tetap berjalan dengan data lama.",
+              "why": "Membuka aturan tidak langsung mengubah model.",
+              "next": 3037
+            },
+            {
+              "label": "Matikan model dan biarkan semua konten bebas.",
+              "points": 35,
+              "integrity": -4,
+              "leadership": 1,
+              "flags": [
+                "model_off"
+              ],
+              "outcome": "Model dimatikan. Berita korupsi muncul, tetapi deepfake dan ujaran kebencian membanjir.",
+              "why": "Kebebasan tanpa aturan menjadi alat bagi yang paling lantang.",
+              "end": "algoritma_menang"
+            }
+          ]
+        }
+      ],
+      "next": 3037
+    },
+    {
+      "id": 3118,
+      "branch": true,
+      "after": 3032,
+      "act": 31,
+      "title": "Jalur Pemilu",
+      "place": "Pusat Data Pemilih · Jenewa",
+      "time": "Cabang · Hari 911",
+      "bg": "hq",
+      "echelon": "Jaksa Agung · Penjaga Kebenaran Publik",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Lingkar Sembilan — cabang lanjutan dari perang bayangan.",
+      "focus": "Mengawal pemilu yang datanya dikuasai satu perusahaan.",
+      "caseNote": "Sembilan negara menggelar pemilu. Data pemilih, iklan, dan prediksi hasil berada di satu server.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di pusat data, peta sembilan negara menyala. Setiap titik adalah pemilih yang bisa dipengaruhi dengan pesan berbeda."
+        },
+        {
+          "who": "mahesa",
+          "text": "Perusahaan itu tahu siapa yang ragu, siapa yang marah, dan siapa yang bisa dibeli dengan janji kecil."
+        },
+        {
+          "who": "you",
+          "text": "Kita kirim pengawas, audit data, dan larang iklan berbasis data sensitif."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke saksi yang membangun model pemilih.",
+              "points": 80,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "route_election",
+                "witness_link"
+              ],
+              "outcome": "Saksi memberikan kode akses model. Ia menunjukkan bagaimana keraguan pemilih diubah menjadi ketakutan.",
+              "why": "Model pemilih punya arsitek, dan arsitek punya suara.",
+              "next": 3119
+            },
+            {
+              "label": "Audit data pemilih dan ulangi pemilu di tiga negara.",
+              "points": 70,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "route_election",
+                "election_audit"
+              ],
+              "outcome": "Tiga negara mengulang pemilu. Hasil berubah di satu negara, tetapi biaya politik tinggi.",
+              "why": "Mengulang pemilu bisa memperbaiki hasil, tetapi tidak selalu memulihkan kepercayaan.",
+              "next": 3038
+            },
+            {
+              "label": "Biarkan pemilu dan selesaikan sengketa setelahnya.",
+              "points": 35,
+              "integrity": -4,
+              "leadership": 1,
+              "flags": [
+                "election_after_branch"
+              ],
+              "outcome": "Pemilu berjalan. Tiga hasil disengketakan, dan koalisi bergantung pada partai yang dibiayai kurator.",
+              "why": "Keputusan setelah kerusakan datang terlambat.",
+              "end": "pemilu_palsu"
+            }
+          ]
+        }
+      ],
+      "next": 3038
+    },
+    {
+      "id": 3119,
+      "branch": true,
+      "after": 3032,
+      "act": 31,
+      "title": "Jalur Saksi",
+      "place": "Ruang Aman · Kota Netral",
+      "time": "Cabang · Hari 912",
+      "bg": "night",
+      "echelon": "Jaksa Agung · Penjaga Kebenaran Publik",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Lingkar Sembilan — cabang lanjutan dari perang bayangan.",
+      "focus": "Melindungi analis yang membangun model narasi sembilan kurator.",
+      "caseNote": "Mantan analis Cermin Global bersedia bersaksi, tetapi keluarganya masih berada di negara yang dikuasai jaringan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Suara saksi keluar dari pengeras suara. Di layar, hanya siluet. Ia meminta tidak ada kamera dan tidak ada nama."
+        },
+        {
+          "who": "saksi",
+          "text": "Saya membangun model untuk memprediksi siapa yang akan membenci siapa. Saya tidak bisa menunjukkan wajah."
+        },
+        {
+          "who": "you",
+          "text": "Kita lindungi identitas, relokasi keluarga, dan uji setiap klaim dengan dokumen."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Bawa kesaksian ke forum publik dengan identitas dilindungi.",
+              "points": 80,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "route_witness_media",
+                "protected_testimony"
+              ],
+              "outcome": "Kesaksian disiarkan dengan suara diubah. Dokumen mengonfirmasi tiga operasi, dan keluarga saksi dipindahkan.",
+              "why": "Perlindungan saksi adalah bagian dari kebenaran.",
+              "next": 3039
+            },
+            {
+              "label": "Gunakan kesaksian untuk negosiasi dengan Cermin Global.",
+              "points": 50,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "route_witness_media",
+                "media_negotiation"
+              ],
+              "outcome": "Perusahaan membuka sebagian data. Saksi tidak tampil, tetapi empat operasi dihapus dari laporan.",
+              "why": "Negosiasi tanpa saksi memberi perusahaan kendali atas kebenaran.",
+              "next": 3039
+            },
+            {
+              "label": "Paksa saksi menunjukkan wajah agar kredibel.",
+              "points": 25,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "witness_forced_media"
+              ],
+              "outcome": "Saksi menolak dan menghilang. Dokumen satu-satunya ikut hilang.",
+              "why": "Memaksa korban membuka diri bisa menghancurkan bukti.",
+              "end": "saksi_wajah_hilang"
+            }
+          ]
+        }
+      ],
+      "next": 3039
+    },
+    {
+      "id": 3120,
+      "branch": true,
+      "after": 3040,
+      "act": 32,
+      "title": "Jalur Kurator",
+      "place": "Ruang Sembilan · Koridor",
+      "time": "Cabang · Hari 941",
+      "bg": "agung",
+      "echelon": "Jaksa Agung · Ketua Tribunal Dunia",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Lingkar Sembilan — cabang lanjutan dari perang bayangan.",
+      "focus": "Mengikuti kurator yang mencoba memindahkan kunci suksesi.",
+      "caseNote": "Seorang kurator membawa kunci cadangan melalui koridor bawah tanah menuju helikopter.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Koridor itu panjang dan tanpa jendela. Di ujungnya, suara helikopter berdenyut. Kurator berjalan cepat dengan koper kecil."
+        },
+        {
+          "who": "wali",
+          "text": "Kunci ini tidak membuka uang. Ia membuka kewenangan. Tanpa kunci, tribunal hanya bisa mengadili, tidak bisa menggantikan layanan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tutup jalur udara, tawarkan jalur hukum, dan jangan biarkan kunci hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke perjanjian yang memberi mandat kepada sembilan kursi.",
+              "points": 80,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "route_curator4",
+                "accord_link"
+              ],
+              "outcome": "Kunci mengarah ke arsip perjanjian. Mandat sembilan kursi disimpan bersama kunci cadangan.",
+              "why": "Kunci dan perjanjian adalah dua bagian dari kekuasaan yang sama.",
+              "next": 3121
+            },
+            {
+              "label": "Tahan kurator dan bawa kunci ke tribunal.",
+              "points": 70,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "route_curator4",
+                "curator_arrest"
+              ],
+              "outcome": "Kurator ditahan. Kunci disita, tetapi dua kursi lain melarikan diri.",
+              "why": "Menahan satu kurator membuka jalan, tetapi tidak menutup semua pintu.",
+              "next": 3043
+            },
+            {
+              "label": "Tukar kunci dengan jaminan transisi damai.",
+              "points": 35,
+              "integrity": -4,
+              "leadership": 1,
+              "flags": [
+                "key_exchange"
+              ],
+              "outcome": "Kunci ditukar dengan janji transisi. Dua domain dibuka, tetapi kursi lain tetap berkuasa.",
+              "why": "Menukar kunci bisa menyelamatkan transisi, tetapi juga mempertahankan pemilik lama.",
+              "end": "kursi_diambil"
+            }
+          ]
+        }
+      ],
+      "next": 3043
+    },
+    {
+      "id": 3121,
+      "branch": true,
+      "after": 3040,
+      "act": 32,
+      "title": "Jalur Perjanjian",
+      "place": "Arsip Bawah Tanah · Kota Fajar",
+      "time": "Cabang · Hari 942",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Ketua Tribunal Dunia",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Lingkar Sembilan — cabang lanjutan dari perang bayangan.",
+      "focus": "Membaca klausul perjanjian yang membuat sembilan kursi abadi.",
+      "caseNote": "Perjanjian Kota Fajar memberi mandat tanpa batas waktu dan tanpa mekanisme pembubaran.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Di kotak baja, perjanjian itu masih utuh. Sembilan tanda tangan, sembilan cap, satu klausul abadi."
+        },
+        {
+          "who": "sena",
+          "text": "Mereka diberi mandat mencegah perang. Tidak ada yang menghentikan mereka karena tidak ada yang tahu mereka ada."
+        },
+        {
+          "who": "you",
+          "text": "Kita pertahankan perdamaian, batalkan mandat abadi, dan susun perjanjian baru dengan batas waktu."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke harga dunia jika sembilan domain dibubarkan.",
+              "points": 80,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "route_accord4",
+                "world_price"
+              ],
+              "outcome": "Perjanjian menunjukkan sembilan domain yang saling bergantung. Membubarkan semuanya sekaligus bisa melumpuhkan layanan dasar.",
+              "why": "Perjanjian yang salah tidak bisa dibatalkan tanpa menjaga orang di bawahnya.",
+              "next": 3122
+            },
+            {
+              "label": "Susun perjanjian baru dengan sunset clause dan pengawasan publik.",
+              "points": 70,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "route_accord4",
+                "new_accord"
+              ],
+              "outcome": "Perjanjian baru disusun. Sembilan kursi menjadi lembaga yang dipilih dan dibatasi.",
+              "why": "Mandat yang bisa berakhir lebih kuat daripada mandat abadi.",
+              "next": 3044
+            },
+            {
+              "label": "Pertahankan perjanjian dan tambahkan dua kursi pengawas.",
+              "points": 40,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "accord_patch"
+              ],
+              "outcome": "Dua kursi pengawas ditambahkan. Mandat abadi tetap ada, dan komposisi kursi masih dikuasai jaringan lama.",
+              "why": "Perbaikan di pinggir meja tidak mengubah pemilik meja.",
+              "end": "perjanjian_baru"
+            }
+          ]
+        }
+      ],
+      "next": 3044
+    },
+    {
+      "id": 3122,
+      "branch": true,
+      "after": 3040,
+      "act": 32,
+      "title": "Jalur Saksi",
+      "place": "Ruang Dengar · Kota Fajar",
+      "time": "Cabang · Hari 943",
+      "bg": "court",
+      "echelon": "Jaksa Agung · Ketua Tribunal Dunia",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Lingkar Sembilan — cabang lanjutan dari perang bayangan.",
+      "focus": "Membawa saksi kecil ke meja sembilan kursi.",
+      "caseNote": "Jaring, Minah, Gita, dan Bima bersaksi tentang uji coba pertama yang membuat jaringan tumbuh.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Empat kursi kecil ditempatkan di depan sembilan kursi besar. Jaring membawa karcis pasar yang sudah lapuk."
+        },
+        {
+          "who": "jaring",
+          "text": "Saya dulu berpikir saya hanya pencuri kecil. Ternyata saya bagian dari pelajaran pertama mereka."
+        },
+        {
+          "who": "you",
+          "text": "Beri setiap saksi waktu penuh, dampingi secara hukum, dan hubungkan kesaksian ke sembilan domain."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke penangkapan sembilan kurator yang mencoba melarikan diri.",
+              "points": 80,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "route_witness4",
+                "curator_flight"
+              ],
+              "outcome": "Kesaksian saksi membuat dua kurator panik dan mencoba melarikan diri melalui terowongan.",
+              "why": "Kesaksian kecil bisa membuat kekuasaan besar kehilangan ketenangan.",
+              "next": 3123
+            },
+            {
+              "label": "Bawa kesaksian ke putusan dan tuntut semua kurator.",
+              "points": 70,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "route_witness4",
+                "witness_judgment"
+              ],
+              "outcome": "Kesaksian tercatat. Pengadilan menerima sebagai bukti, tetapi dua kurator melarikan diri.",
+              "why": "Kesaksian membuka jalan, tetapi penangkapan tetap dibutuhkan.",
+              "next": 3045
+            },
+            {
+              "label": "Pilih dua saksi terkuat agar sidang cepat.",
+              "points": 35,
+              "integrity": -4,
+              "leadership": 1,
+              "flags": [
+                "witness_selected4"
+              ],
+              "outcome": "Dua saksi tampil. Dua lainnya merasa dilupakan, dan satu menolak bekerja sama.",
+              "why": "Memilih saksi favorit mengulang logika yang sedang diadili.",
+              "end": "saksi_terakhir_hilang"
+            }
+          ]
+        }
+      ],
+      "next": 3045
+    },
+    {
+      "id": 3123,
+      "branch": true,
+      "after": 3040,
+      "act": 32,
+      "title": "Jalur Fajar",
+      "place": "Taman Sembilan Patung · Kota Fajar",
+      "time": "Cabang · Hari 944",
+      "bg": "agung",
+      "echelon": "Jaksa Agung · Ketua Tribunal Dunia",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Lingkar Sembilan — cabang lanjutan dari perang bayangan.",
+      "focus": "Memilih arti fajar bagi kota yang dibangun oleh sembilan kurator.",
+      "caseNote": "Di taman, sembilan patung menghadap keluar. Warga berkumpul untuk menentukan masa depan kota.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Matahari terbit di atas sembilan patung. Warga duduk di kursi lipat, membawa kopi dan pertanyaan yang tidak pernah diajukan."
+        },
+        {
+          "who": "amara",
+          "text": "Kota ini dibangun sebagai bukti bahwa dunia bisa diatur. Sekarang ia harus membuktikan bahwa dunia bisa dibuka."
+        },
+        {
+          "who": "you",
+          "text": "Kita dengarkan warga, catat usulan, dan jangan biarkan satu orang memutuskan masa depan kota."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Bawa usulan warga ke malam terakhir dan putusan tribunal.",
+              "points": 80,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "route_fajar4",
+                "citizen_assembly"
+              ],
+              "outcome": "Enam ratus usulan warga dicatat. Tiga menjadi dasar putusan tribunal.",
+              "why": "Kota yang dibuka harus dimulai dari suara yang paling kecil.",
+              "next": 3046
+            },
+            {
+              "label": "Serahkan kota kepada pemerintah nasional.",
+              "points": 50,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "route_fajar4",
+                "city_state"
+              ],
+              "outcome": "Kota diserahkan. Administrasi berjalan, tetapi warga merasa keputusan kembali diambil dari jauh.",
+              "why": "Menyerahkan kota tidak sama dengan membukanya.",
+              "next": 3046
+            },
+            {
+              "label": "Biarkan kota mengatur diri sendiri tanpa pengawasan.",
+              "points": 30,
+              "integrity": -4,
+              "leadership": 1,
+              "flags": [
+                "city_self"
+              ],
+              "outcome": "Kota mengatur diri. Warga bebas, tetapi jaringan lama kembali mengisi ruang yang kosong.",
+              "why": "Kebebasan tanpa pengawasan bisa menjadi pintu bagi kekuasaan lama.",
+              "end": "fajar_padam"
+            }
+          ]
+        }
+      ],
+      "next": 3046
     }
   ],
   "epilogue": {
@@ -44831,8 +50262,48 @@ window.VN_DATA = {
         "requires": "saga3_final"
       },
       {
+        "who": "narrator",
+        "text": "Kota Fajar sekarang punya jalan bernama. Anak-anak bermain di taman yang dulu hanya boleh dilihat dari balik kaca.",
+        "requires": "saga4_final"
+      },
+      {
+        "who": "vela",
+        "text": "Buku besar ditutup, tetapi salinannya disimpan di tiga arsip publik. Tidak ada lagi rekening yang hanya bisa dibaca oleh satu keluarga.",
+        "requires": "saga4_final"
+      },
+      {
+        "who": "sena",
+        "text": "Aku dulu percaya dunia butuh penjaga yang tidak dipilih siapa pun. Sekarang aku tahu dunia butuh penjaga yang bisa dipecat.",
+        "requires": "saga4_final"
+      },
+      {
+        "who": "rina",
+        "text": "Anak-anak di Suka Maju belajar bahwa atap sekolah bisa bocor. Yang penting adalah siapa yang datang memperbaikinya.",
+        "requires": "saga4_final"
+      },
+      {
+        "who": "jaring",
+        "text": "Saya dulu mengambil karcis dua kali. Sekarang saya tahu bahwa karcis kecil bisa menjadi bukti di meja paling besar.",
+        "requires": "saga4_final"
+      },
+      {
+        "who": "amara",
+        "text": "Dunia belum adil. Tetapi untuk pertama kali, tidak ada meja yang tidak bisa dipanggil.",
+        "requires": "saga4_final"
+      },
+      {
         "who": "you",
-        "text": "Berkas berikutnya."
+        "text": "Sembilan kursi kosong. Bukan karena tidak ada yang mampu duduk, tetapi karena tidak ada yang berhak duduk tanpa dipilih.",
+        "requires": "saga4_final"
+      },
+      {
+        "who": "narrator",
+        "text": "Di meja Jaksa Agung, tidak ada map baru yang menunggu. Hanya jendela yang terbuka, dan kota yang harus dijaga esok hari.",
+        "requires": "saga4_final"
+      },
+      {
+        "who": "you",
+        "text": "Tidak ada berkas berikutnya yang lebih tinggi. Hanya pekerjaan yang harus dijaga."
       },
       {
         "who": "narrator",
@@ -45608,7 +51079,7 @@ window.VN_DATA = {
   ],
   "end": {
     "kicker": "Rapor Karier · Visual Novel",
-    "closing": "Dari karcis pasar sampai meja tujuh kursi, setiap berkas mengajarkan hal yang sama: keadilan tidak dirawat oleh satu pahlawan, tetapi oleh institusi yang mau diperiksa. Perang bayangan tidak berakhir dengan satu putusan; ia berakhir ketika orang biasa tetap berani membuka berkas berikutnya.",
+    "closing": "Dari karcis pasar sampai sembilan kursi, setiap berkas mengajarkan hal yang sama: keadilan tidak dirawat oleh satu pahlawan, tetapi oleh institusi yang mau diperiksa. Lingkar Sembilan tidak berakhir dengan satu putusan; ia berakhir ketika orang biasa tetap berani membuka berkas berikutnya, dan memastikan tidak ada kursi yang tidak bisa dibubarkan.",
     "ranks": [
       {
         "minPct": 0.9,
@@ -45632,6 +51103,243 @@ window.VN_DATA = {
       }
     ],
     "endings": [
+      {
+        "id": "lingkar_terbuka",
+        "name": "Lingkar Terbuka",
+        "minPct": 0.55,
+        "minIntegrity": 75,
+        "requiresFlags": [
+          "saga4_final",
+          "circle_open",
+          "public_trustees",
+          "reform_world"
+        ],
+        "desc": "Sembilan domain menjadi lembaga publik yang dipilih, dibatasi, dan dapat dibubarkan. Kursi kesembilan disegel, dan protagonis kembali menjadi jaksa. Dunia belum adil, tetapi tidak ada lagi meja yang tidak bisa dipanggil."
+      },
+      {
+        "id": "kedaulatan_baru",
+        "name": "Kedaulatan Baru",
+        "minPct": 0.4,
+        "minIntegrity": 65,
+        "requiresFlags": [
+          "saga4_final",
+          "nation_sovereignty4",
+          "coalition_states"
+        ],
+        "desc": "Mandat kembali kepada negara dan koalisi kedaulatan baru dibentuk. Negara kecil kembali bergantung pada negara besar, tetapi tidak ada kurator yang mengatur dari balik meja."
+      },
+      {
+        "id": "kebenaran_sembilan",
+        "name": "Kebenaran Sembilan",
+        "minPct": 0.35,
+        "requiresFlags": [
+          "saga4_final",
+          "truth_nine",
+          "archive_public"
+        ],
+        "desc": "Seluruh arsip sembilan kurator dibuka. Dunia melihat dua abad kekuasaan yang tersembunyi. Kebenaran menang, tetapi beberapa saksi membayar harganya."
+      },
+      {
+        "id": "damai_kurator",
+        "name": "Damai Kurator",
+        "minPct": 0.25,
+        "requiresFlags": [
+          "saga4_final",
+          "curator_peace",
+          "negotiated_transition"
+        ],
+        "desc": "Transisi damai disepakati. Aset dialihkan dan perang berhenti, tetapi sebagian kurator tetap bebas dan jaringan mengganti nama. Damai yang dibeli dengan kekebalan akan kembali menagih."
+      },
+      {
+        "id": "kursi_kesembilan",
+        "name": "Kursi Kesembilan",
+        "minPct": 0.3,
+        "requiresFlags": [
+          "saga4_final",
+          "ninth_seat",
+          "power_taken"
+        ],
+        "desc": "Protagonis duduk di kursi kesembilan. Tiga domain dibuka, tetapi pengawasan publik melemah. Kekuasaan berhasil diambil alih; pertanyaannya adalah siapa yang akan mengawasinya."
+      },
+      {
+        "id": "dunia_retak",
+        "name": "Dunia yang Retak",
+        "minPct": 0.15,
+        "requiresFlags": [
+          "saga4_final",
+          "world_broken",
+          "system_destroyed"
+        ],
+        "desc": "Sistem sembilan domain dihancurkan. Pangan, listrik, dan pembayaran lumpuh selama berbulan-bulan. Dunia bebas dari kurator, tetapi membayar dengan krisis yang tidak pernah diminta rakyat."
+      },
+      {
+        "id": "vela_hilang",
+        "name": "Vela yang Hilang",
+        "early": true,
+        "minPct": 0,
+        "desc": "Vela diserahkan kepada kurator. Buku besar berpindah tangan, dan satu-satunya saksi yang bisa membaca sembilan rekening menghilang."
+      },
+      {
+        "id": "ledger_hangus",
+        "name": "Buku Besar yang Hangus",
+        "early": true,
+        "minPct": 0,
+        "desc": "Brankas kaca dibuka tanpa pengadilan. Dokumen suksesi dibakar, dan sembilan rekening berpindah ke yurisdiksi baru."
+      },
+      {
+        "id": "sembilan_bisu",
+        "name": "Sembilan yang Bisu",
+        "early": true,
+        "minPct": 0,
+        "desc": "Bagan pemilik manfaat dibocorkan sebelum dikunci. Sembilan yayasan mengganti nama, dan kendali tetap di tangan yang sama."
+      },
+      {
+        "id": "saksi_kode_hilang",
+        "name": "Saksi Bernama Kode",
+        "early": true,
+        "minPct": 0,
+        "desc": "Saksi yang hanya dikenal lewat kode menghilang. Kode NINE tetap kosong, dan Protokol Suksesi tidak pernah terbaca."
+      },
+      {
+        "id": "rekening_dibekukan",
+        "name": "Rekening yang Dibekukan",
+        "early": true,
+        "minPct": 0,
+        "desc": "Rekening 000-NINE dibekukan, tetapi kustodian memindahkan kunci lain. Uang berhenti sesaat, lalu mengalir melalui pintu baru."
+      },
+      {
+        "id": "kustodian_lari",
+        "name": "Kustodian yang Lari",
+        "early": true,
+        "minPct": 0,
+        "desc": "Kustodian membuka empat kotak lalu melarikan diri. Kunci sembilan rekening hilang, dan bank menolak bekerja sama."
+      },
+      {
+        "id": "utang_menang",
+        "name": "Utang yang Menang",
+        "early": true,
+        "minPct": 0,
+        "desc": "Lelang utang selesai. Tujuh negara kehilangan kendali anggaran, dan pemegang utang mendapat veto atas kebijakan."
+      },
+      {
+        "id": "saksi_bank_hilang",
+        "name": "Saksi Bank yang Hilang",
+        "early": true,
+        "minPct": 0,
+        "desc": "Pegawai bank yang menyimpan log perintah menghilang. Log dihapus, dan perintah pemindahan dana tidak pernah terbukti."
+      },
+      {
+        "id": "pengungsi_hilang",
+        "name": "Pengungsi yang Hilang",
+        "early": true,
+        "minPct": 0,
+        "desc": "Warga atol dievakuasi tanpa status. Mereka selamat dari air, tetapi menjadi warga bayangan tanpa dokumen dan pekerjaan."
+      },
+      {
+        "id": "laut_habis",
+        "name": "Laut yang Habis",
+        "early": true,
+        "minPct": 0,
+        "desc": "Tambang laut dalam berjalan. Terumbu mati, ikan menghilang, dan pulau kehilangan sumber hidup yang tidak bisa dipulihkan."
+      },
+      {
+        "id": "pangan_dikuasai",
+        "name": "Pangan yang Dikuasai",
+        "early": true,
+        "minPct": 0,
+        "desc": "Kartel pangan menahan stok sampai harga naik. Bantuan datang terlambat, dan gudang tetap milik yayasan yang sama."
+      },
+      {
+        "id": "adat_dijual",
+        "name": "Adat yang Dijual",
+        "early": true,
+        "minPct": 0,
+        "desc": "Hak kelola laut dijual kepada investor. Warga menerima bagi hasil, tetapi kehilangan kendali atas laut dan sejarahnya."
+      },
+      {
+        "id": "legiun_menang",
+        "name": "Legiun yang Menang",
+        "early": true,
+        "minPct": 0,
+        "desc": "Legion Meridian mendapat kontrak baru. Perang menjadi layanan resmi, dan kudeta menjadi paket yang bisa dibeli."
+      },
+      {
+        "id": "senjata_bocor",
+        "name": "Senjata yang Bocor",
+        "early": true,
+        "minPct": 0,
+        "desc": "Senjata dari pabrik yang sama dikirim ke dua pihak. Perang berlanjut, dan tidak ada satu pun nomor seri yang bisa dilacak."
+      },
+      {
+        "id": "sandera_tewas",
+        "name": "Sandera yang Tewas",
+        "early": true,
+        "minPct": 0,
+        "desc": "Operasi penyelamatan gagal. Penculik tewas, tetapi sandera ikut menjadi korban, dan pemerintah kehilangan kepercayaan."
+      },
+      {
+        "id": "anak_hilang",
+        "name": "Anak yang Hilang",
+        "early": true,
+        "minPct": 0,
+        "desc": "Anak-anak yang direkrut tidak mendapat reintegrasi. Sebagian kembali ke kelompok bersenjata, dan rekruter tetap bebas."
+      },
+      {
+        "id": "redaksi_bungkam",
+        "name": "Redaksi yang Bungkam",
+        "early": true,
+        "minPct": 0,
+        "desc": "Jurnalis yang menolak menghapus laporan kehilangan pekerjaan. Tiga berita penting tidak pernah terbit, dan pemilik media menguasai narasi."
+      },
+      {
+        "id": "algoritma_menang",
+        "name": "Algoritma yang Menang",
+        "early": true,
+        "minPct": 0,
+        "desc": "Model moderasi tetap berjalan tanpa audit. Berita korupsi turun, deepfake naik, dan publik tidak tahu apa yang disembunyikan."
+      },
+      {
+        "id": "pemilu_palsu",
+        "name": "Pemilu yang Palsu",
+        "early": true,
+        "minPct": 0,
+        "desc": "Data pemilih tidak diaudit. Tiga negara memilih pemerintah yang dibiayai jaringan, dan hasilnya disengketakan tanpa bukti."
+      },
+      {
+        "id": "saksi_wajah_hilang",
+        "name": "Saksi Tanpa Wajah yang Hilang",
+        "early": true,
+        "minPct": 0,
+        "desc": "Saksi anonim dipaksa membuka identitas. Ia menghilang bersama dokumen terakhir, dan model narasi tetap berjalan."
+      },
+      {
+        "id": "kursi_diambil",
+        "name": "Kursi yang Diambil",
+        "early": true,
+        "minPct": 0,
+        "desc": "Kurator melarikan diri dengan kunci suksesi. Kursi kesembilan diisi orang lain, dan struktur tetap berdiri dengan nama baru."
+      },
+      {
+        "id": "perjanjian_baru",
+        "name": "Perjanjian Baru, Kekuasaan Lama",
+        "early": true,
+        "minPct": 0,
+        "desc": "Perjanjian baru ditandatangani tanpa sunset clause. Sembilan kursi berganti nama, tetapi mandat abadi tetap hidup."
+      },
+      {
+        "id": "saksi_terakhir_hilang",
+        "name": "Saksi Terakhir yang Hilang",
+        "early": true,
+        "minPct": 0,
+        "desc": "Saksi kecil yang menghubungkan tujuh perkara tidak dilindungi. Mereka menghilang satu per satu, dan jaringan menutup berkas."
+      },
+      {
+        "id": "fajar_padam",
+        "name": "Fajar yang Padam",
+        "early": true,
+        "minPct": 0,
+        "desc": "Kota Fajar diserahkan tanpa pengawasan. Jaringan lama mengisi ruang kosong, dan sembilan patung kembali menghadap ke dalam."
+      },
       {
         "id": "dunia_baru",
         "name": "Dunia Baru yang Rapuh",
@@ -48609,7 +54317,7 @@ window.VN_DATA = {
       "note": "Kabinet bayangan, konstitusi, kedaulatan, dan warisan institusi."
     }
   ],
-  "mainLength": 333,
+  "mainLength": 381,
   "creator": "Irhas Abdul Rosyid",
   "acts": [
     {
@@ -48871,6 +54579,66 @@ window.VN_DATA = {
       "summary": "Akta 26 · Fajar di Atas Dunia — tidak ada kursi lebih tinggi, hanya pilihan yang lebih berat.",
       "saga": 5,
       "difficulty": "Ekstrem"
+    },
+    {
+      "number": 27,
+      "title": "Jejak Sembilan",
+      "motif": "Berkas lama, beasiswa, dan protokol suksesi",
+      "rank": "Jaksa Agung · Ketua Satgas Berkas Nol",
+      "promote": "Jaksa Agung · Penjaga Sistem Pembayaran",
+      "summary": "Akta 27 · Jejak Sembilan — tujuh perkara kecil ternyata kurikulum sebuah jaringan yang lebih tua.",
+      "saga": 6,
+      "difficulty": "Absolut"
+    },
+    {
+      "number": 28,
+      "title": "Bank Penyelesaian",
+      "motif": "Kliring, utang, dan serangan valuta",
+      "rank": "Jaksa Agung · Penjaga Sistem Pembayaran",
+      "promote": "Jaksa Agung · Negosiator Ketahanan Global",
+      "summary": "Akta 28 · Bank Penyelesaian — uang dunia melewati satu meja yang tidak dimiliki negara.",
+      "saga": 6,
+      "difficulty": "Absolut"
+    },
+    {
+      "number": 29,
+      "title": "Laut yang Dijual",
+      "motif": "Pulau tenggelam, tambang, pangan, dan energi",
+      "rank": "Jaksa Agung · Negosiator Ketahanan Global",
+      "promote": "Jaksa Agung · Panglima Penuntutan Lintas Negara",
+      "summary": "Akta 29 · Laut yang Dijual — sumber daya yang tersisa dijadikan alat tawar atas masa depan.",
+      "saga": 6,
+      "difficulty": "Absolut"
+    },
+    {
+      "number": 30,
+      "title": "Legiun Tanpa Negara",
+      "motif": "Tentara bayaran, kudeta, dan senjata",
+      "rank": "Jaksa Agung · Panglima Penuntutan Lintas Negara",
+      "promote": "Jaksa Agung · Penjaga Kebenaran Publik",
+      "summary": "Akta 30 · Legiun Tanpa Negara — perang dijual sebagai jasa dan kudeta menjadi paket kontrak.",
+      "saga": 6,
+      "difficulty": "Absolut"
+    },
+    {
+      "number": 31,
+      "title": "Cermin Sembilan",
+      "motif": "Deepfake, algoritma, pemilu, dan narasi",
+      "rank": "Jaksa Agung · Penjaga Kebenaran Publik",
+      "promote": "Jaksa Agung · Ketua Tribunal Dunia",
+      "summary": "Akta 31 · Cermin Sembilan — kebenaran diperebutkan oleh model yang belajar membeli ketakutan.",
+      "saga": 6,
+      "difficulty": "Absolut"
+    },
+    {
+      "number": 32,
+      "title": "Lingkar Sembilan",
+      "motif": "Sembilan kursi, perjanjian lama, dan warisan akhir",
+      "rank": "Jaksa Agung · Ketua Tribunal Dunia",
+      "promote": "Jaksa Agung · Penjaga Terakhir",
+      "summary": "Akta 32 · Lingkar Sembilan — tidak ada kursi yang lebih tinggi, hanya pilihan untuk membubarkan atau mendudukinya.",
+      "saga": 6,
+      "difficulty": "Absolut"
     }
   ],
   "sagas": [
@@ -48898,6 +54666,11 @@ window.VN_DATA = {
       "title": "Saga V · Perang Bayangan",
       "acts": "21–26",
       "blurb": "Kabel, kota AI, bank bayangan, deepfake, dan Dewan Tujuh: perang tanpa medan menuju tribunal dunia."
+    },
+    {
+      "title": "Saga VI · Lingkar Sembilan",
+      "acts": "27–32",
+      "blurb": "Sembilan kursi di balik tujuh meja: kliring, tambang, pangan, legiun, cermin, dan perjanjian lama yang ingin mengunci masa depan."
     }
   ]
 };

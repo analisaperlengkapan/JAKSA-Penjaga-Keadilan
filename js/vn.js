@@ -758,6 +758,7 @@
         '<p class="vn-chapter-place">' + ch.place + '</p>' +
         '<p class="vn-chapter-time">' + ch.time + ' · ' + choicesOf(ch).length + ' keputusan</p>' +
         (ch.echelon ? '<p class="vn-chapter-role"><span>Jabatan</span><i class="vn-chapter-rank-badge" title="Simbol pangkat: ' + badgeLabelFor(ch.echelon) + ' — ' + ch.echelon + '">' + rankBadgeSvg(ch.echelon) + '</i>' + ch.echelon + '</p>' : '') +
+        (!ch.branch && D.acts && D.acts[ch.act - 1] && D.acts[ch.act - 1].promote ? '<p class="vn-chapter-focus"><span>Jenjang berikutnya</span>' + D.acts[ch.act - 1].promote + '</p>' : '') +
         (ch.puzzle ? '<p class="vn-chapter-focus"><span>Teka-teki</span>' + ch.puzzle + '</p>' : '') +
         (ch.poac ? '<p class="vn-chapter-focus"><span>POAC</span>' + ch.poac + '</p>' : '') +
         (ch.classic ? '<p class="vn-chapter-focus"><span>Lensa Klasik</span>' + ch.classic + '</p>' : '') +
