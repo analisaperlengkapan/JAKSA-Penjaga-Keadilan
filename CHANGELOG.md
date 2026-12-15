@@ -2,6 +2,35 @@
 
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/).
 
+## [11.0.3] - 2026-12-22
+
+### Diperbaiki
+
+- **Peringkat tertinggi memakai plafon yang dapat dimainkan.** `maxScore`
+  sekarang bernilai **104.907**, sama dengan hasil `playableScoreCeiling()`,
+  bukan jumlah teoretis semua opsi (**135.042**). `rankFor()` dan
+  `endingFor()` memakai plafon ini sehingga **Jaksa Agung: Karier Teladan**
+  benar-benar dapat dicapai.
+- **Kedua opsi berhenti Meja Agung kembali ke epilog.** “Tutup semua berkas”
+  dan “Serahkan Berkas Dunia” sama-sama memakai `finish: true` dan
+  `endingScale: 39032`, sehingga evaluasi akhir memakai aturan asli. Hanya
+  opsi Berkas Dunia yang membuka bab `1000`.
+- **Epilog mengikuti akhir yang dipilih.** Sepuluh opsi finale Saga XI kini
+  memberi flag kategori (`saga9_final_reform`, `saga9_final_seat`,
+  `saga9_final_war`, `saga9_final_peace`, `saga9_final_local`,
+  `saga9_final_abadi`). Beat epilog memakai `requiresAnyFlag` kategori yang
+  sesuai, sehingga **Penjaga Abadi** tidak lagi menampilkan adegan reformasi.
+- **Simpanan lama tetap aman.** Pemulihan `endingScale` menerima beberapa opsi
+  berhenti yang berbagi satu skala, termasuk simpanan lama di tengah epilog.
+- **Pemeriksaan cerita diperluas.** `npm run check:story` kini memeriksa
+  plafon skor, dua rute berhenti Meja Agung, flag finale, gerbang epilog, ID
+  duplikat, serta target `next`/`after`/`end` yang menggantung.
+
+### Diubah
+
+- Versi menjadi **11.0.3** (`versionCode 53`).
+- Artefak Android dan Windows dibangun ulang.
+
 ## [11.0.2] - 2026-12-22
 
 ### Diperbaiki

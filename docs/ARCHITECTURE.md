@@ -123,12 +123,13 @@ Cabang pertama muncul otomatis lewat `after`; cabang berikutnya dituju lewat
 `next` eksplisit. Setiap cabang bisa membuka cabang lain, bergabung ke bab
 utama, atau berakhir lebih cepat. Delapan akhir utama Saga VII berada di awal
 array `endings` dan memakai flag `saga5_final`; beat epilog Saga VII memakai
-`requires: "saga5_final"`. `VN_DATA.end.maxScore` menyimpan total teoretis
-**135.042**, tetapi mesin tidak memakai angka itu untuk peringkat. Fungsi
-`playableScoreCeiling()` menelusuri transisi yang benar-benar dapat dimainkan
-dan menghasilkan batas **104.907**; `rankFor()` dan `endingFor()` memakai batas
-itu agar peringkat tertinggi tetap dapat dicapai. Rute yang menyelesaikan
-Meja Agung memakai skala kampanye asli **39.032** lewat `endingScale`, sehingga
+`requires: "saga5_final"`. `VN_DATA.end.maxScore` menyimpan plafon yang benar-
+benar dapat dimainkan, **104.907**, bukan jumlah teoretis semua opsi
+(**135.042**). Fungsi `playableScoreCeiling()` menelusuri transisi yang dapat
+dimainkan; `scripts/check-story.mjs` memastikan nilai `maxScore` sama dengan
+hasil penelusuran itu. `rankFor()` dan `endingFor()` memakai plafon tersebut
+agar peringkat tertinggi tetap dapat dicapai. Rute yang menyelesaikan Meja
+Agung memakai skala kampanye asli **39.032** lewat `endingScale`, sehingga
 epilog dan ending lama tetap dievaluasi dengan aturan aslinya.
 
 ## Saga VIII dan Mahkota Tanpa Negara
@@ -274,7 +275,13 @@ Penggabungan silang yang tersedia antara lain `8200 → 8202 → 8203`,
 `8201 → 8202`, `8203 → 8204`, `8204 → 8205`, dan `8205 → 8206`.
 
 Sepuluh akhir utama Saga XI berada di awal array `endings` dan memakai flag
-`saga9_final`; beat epilog Saga XI memakai `requires: "saga9_final"`.
+`saga9_final` ditambah flag kategori: `saga9_final_reform`, `saga9_final_seat`,
+`saga9_final_war`, `saga9_final_peace`, `saga9_final_local`, atau
+`saga9_final_abadi`. Beat epilog Saga XI memakai `requiresAnyFlag` kategori
+yang sama, sehingga epilog Penjaga Abadi tidak menampilkan adegan reformasi.
+Pada Meja Agung, kedua opsi berhenti memakai `finish: true` dan
+`endingScale: 39032` agar masuk epilog serta evaluasi akhir asli; hanya opsi
+Berkas Dunia yang menuju bab `1000`.
 
 ## Profil pemain dan skema save
 

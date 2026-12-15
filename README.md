@@ -8,7 +8,7 @@ Visual novel edukasi interaktif tentang tugas dan fungsi **Kejaksaan Republik In
 
 - **885 bab utama** dalam **80 akta** dan **11 saga**
 - **460 cabang** cerita dan **1528 keputusan**
-- **591 akhir berbeda** dan **124 beat epilog yang tampil**
+- **591 akhir berbeda** dan **147 beat epilog yang tampil**
 - **191 istilah** dalam glosarium dan **21 referensi** hukum
 - Mode **visual novel** dan **mode klasik** berbasis kuis
 - Tersedia versi web, **APK Android offline**, dan **aplikasi desktop Windows portable**
@@ -217,10 +217,10 @@ Halaman unduhan: **`download.html`**
 
 APK terbaru:
 
-- Berkas: [`download/JAKSA-Penjaga-Keadilan-v11.0.2.apk`](download/JAKSA-Penjaga-Keadilan-v11.0.2.apk)
-- Versi: **11.0.2** (`versionCode 52`)
+- Berkas: [`download/JAKSA-Penjaga-Keadilan-v11.0.3.apk`](download/JAKSA-Penjaga-Keadilan-v11.0.3.apk)
+- Versi: **11.0.3** (`versionCode 53`)
 - Minimum Android: **6.0 (API 23)**
-- SHA-256: lihat [`download/JAKSA-Penjaga-Keadilan-v11.0.2.apk.sha256`](download/JAKSA-Penjaga-Keadilan-v11.0.2.apk.sha256)
+- SHA-256: lihat [`download/JAKSA-Penjaga-Keadilan-v11.0.3.apk.sha256`](download/JAKSA-Penjaga-Keadilan-v11.0.3.apk.sha256)
 
 APK saat ini ditandatangani dengan sertifikat debug untuk pengujian. Untuk distribusi publik, gunakan keystore rilis sendiri (lihat bagian **Build APK**).
 
@@ -236,7 +236,7 @@ npm run build:windows
 Hasil build:
 
 ```text
-download/JAKSA-Penjaga-Keadilan-v11.0.2-windows-x64.zip
+download/JAKSA-Penjaga-Keadilan-v11.0.3-windows-x64.zip
 ```
 
 Ekstrak ZIP, lalu jalankan `JAKSA-Penjaga-Keadilan.exe`. Progres permainan disimpan di `localStorage` Electron, dipisahkan per profil pemain. Tautan peraturan eksternal dibuka di browser default.

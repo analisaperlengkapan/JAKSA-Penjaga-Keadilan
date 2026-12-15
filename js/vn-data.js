@@ -27437,7 +27437,8 @@ window.VN_DATA = {
               ],
               "outcome": "Berkas terakhir ditutup. Di luar, dunia terus berputar, dan jaringan belajar bahwa kelelahan juga bisa menjadi alat.",
               "why": "Mundur setelah mencapai puncak meninggalkan pekerjaan yang belum selesai.",
-              "end": "jalan_pulang"
+              "finish": true,
+              "endingScale": 39032
             },
             {
               "label": "Serahkan Berkas Dunia kepada penerus dan fokus pada warisan institusi.",
@@ -105224,6 +105225,7 @@ window.VN_DATA = {
               "leadership": 6,
               "flags": [
                 "saga9_final",
+                "saga9_final_reform",
                 "legacy_exposed",
                 "no_canon11"
               ],
@@ -105239,6 +105241,7 @@ window.VN_DATA = {
               "leadership": 6,
               "flags": [
                 "saga9_final",
+                "saga9_final_reform",
                 "unfinished_constitution",
                 "future_rewrite11"
               ],
@@ -105254,6 +105257,7 @@ window.VN_DATA = {
               "leadership": 5,
               "flags": [
                 "saga9_final",
+                "saga9_final_reform",
                 "council_dissolved11",
                 "messy_politics11"
               ],
@@ -105269,6 +105273,7 @@ window.VN_DATA = {
               "leadership": 6,
               "flags": [
                 "saga9_final",
+                "saga9_final_seat",
                 "legacy_seat11",
                 "inside_reform11"
               ],
@@ -105284,6 +105289,7 @@ window.VN_DATA = {
               "leadership": 5,
               "flags": [
                 "saga9_final",
+                "saga9_final_war",
                 "legacy_war11",
                 "security_state11"
               ],
@@ -105299,6 +105305,7 @@ window.VN_DATA = {
               "leadership": 3,
               "flags": [
                 "saga9_final",
+                "saga9_final_peace",
                 "legacy_peace11",
                 "transition_deal11"
               ],
@@ -105314,6 +105321,7 @@ window.VN_DATA = {
               "leadership": 4,
               "flags": [
                 "saga9_final",
+                "saga9_final_reform",
                 "legacy_archive11",
                 "truth_without_guard11"
               ],
@@ -105329,6 +105337,7 @@ window.VN_DATA = {
               "leadership": 3,
               "flags": [
                 "saga9_final",
+                "saga9_final_local",
                 "no_legacy11",
                 "local_resilience11"
               ],
@@ -105344,6 +105353,7 @@ window.VN_DATA = {
               "leadership": 6,
               "flags": [
                 "saga9_final",
+                "saga9_final_reform",
                 "civic_legacy11",
                 "intergenerational_watch11"
               ],
@@ -105359,6 +105369,7 @@ window.VN_DATA = {
               "leadership": 7,
               "flags": [
                 "saga9_final",
+                "saga9_final_abadi",
                 "eternal_guardian11",
                 "unchecked_copy11"
               ],
@@ -112669,80 +112680,197 @@ window.VN_DATA = {
       {
         "who": "narrator",
         "text": "Kisah protagonis beredar dalam banyak versi. Tidak ada satu versi yang boleh berhenti diperiksa.",
-        "requires": "saga9_final"
+        "requiresAnyFlag": ["saga9_final_reform", "saga9_final_seat", "saga9_final_war", "saga9_final_peace", "saga9_final_local", "saga9_final_abadi", "legacy_exposed", "unfinished_constitution", "council_dissolved11", "legacy_seat11", "legacy_war11", "legacy_peace11", "legacy_archive11", "no_legacy11", "civic_legacy11", "eternal_guardian11"]
       },
       {
         "who": "jaring",
         "text": "Aku dulu takut kehilangan karcis. Sekarang aku tahu yang lebih menakutkan adalah kehilangan hak untuk bertanya.",
-        "requires": "saga9_final"
+        "requiresAnyFlag": ["saga9_final_reform", "saga9_final_seat", "saga9_final_war", "saga9_final_peace", "saga9_final_local", "saga9_final_abadi", "legacy_exposed", "unfinished_constitution", "council_dissolved11", "legacy_seat11", "legacy_war11", "legacy_peace11", "legacy_archive11", "no_legacy11", "civic_legacy11", "eternal_guardian11"]
       },
       {
         "who": "minah",
         "text": "Koperasi kami belajar bahwa rapat tertutup tidak membuat masalah hilang. Ia hanya membuat masalah lebih sulit dinamai.",
-        "requires": "saga9_final"
+        "requiresAnyFlag": ["saga9_final_reform", "legacy_exposed", "unfinished_constitution", "council_dissolved11", "legacy_archive11", "civic_legacy11"]
       },
       {
         "who": "sari_pasar",
         "text": "Dana desa datang lagi. Warga membaca lampirannya, meski tidak semua pertanyaan dijawab.",
-        "requires": "saga9_final"
+        "requiresAnyFlag": ["saga9_final_reform", "legacy_exposed", "unfinished_constitution", "council_dissolved11", "legacy_archive11", "civic_legacy11"]
       },
       {
         "who": "amara",
         "text": "Kekuasaan tetap mencari bentuknya. Bedanya, angkanya kini punya catatan yang bisa diminta.",
-        "requires": "saga9_final"
+        "requiresAnyFlag": ["saga9_final_reform", "legacy_exposed", "unfinished_constitution", "council_dissolved11", "legacy_archive11", "civic_legacy11"]
       },
       {
         "who": "nara",
         "text": "Diplomasi tetap punya ruang rahasia. Namun setiap perjanjian meninggalkan nomor yang bisa dilacak.",
-        "requires": "saga9_final"
+        "requiresAnyFlag": ["saga9_final_reform", "legacy_exposed", "unfinished_constitution", "council_dissolved11", "legacy_archive11", "civic_legacy11"]
       },
       {
         "who": "sena",
         "text": "Aku dulu menyembunyikan arsip karena takut kau mengulang sejarah. Kau membukanya, dan itu cukup untuk membuat sejarah tidak lagi hanya milik kami.",
-        "requires": "saga9_final"
+        "requiresAnyFlag": ["saga9_final_reform", "legacy_exposed", "unfinished_constitution", "council_dissolved11", "legacy_archive11", "civic_legacy11"]
       },
       {
         "who": "raka",
         "text": "Perang informasi tidak hilang. Kebohongan tetap mahal, tetapi kebenaran juga tidak lagi gratis.",
-        "requires": "saga9_final"
+        "requiresAnyFlag": ["saga9_final_reform", "legacy_exposed", "unfinished_constitution", "council_dissolved11", "legacy_archive11", "civic_legacy11"]
       },
       {
         "who": "elena",
         "text": "Kursi dunia masih punya veto. Suara negara kecil tetap tercatat, meski tidak selalu didengar.",
-        "requires": "saga9_final"
+        "requiresAnyFlag": ["saga9_final_reform", "legacy_exposed", "unfinished_constitution", "council_dissolved11", "legacy_archive11", "civic_legacy11"]
       },
       {
         "who": "wali_mahkota",
         "text": "Aku percaya manusia butuh penjaga. Kau menunjukkan bahwa penjaga juga harus bisa dipertanyakan.",
-        "requires": "saga9_final"
+        "requiresAnyFlag": ["saga9_final_reform", "legacy_exposed", "unfinished_constitution", "council_dissolved11", "legacy_archive11", "civic_legacy11"]
       },
       {
         "who": "murid_akhir",
         "text": "Kami tidak akan menjadi kader yang tidak bisa bertanya. Kami akan menjadi murid yang tahu cara memeriksa gurunya.",
-        "requires": "saga9_final"
+        "requiresAnyFlag": ["saga9_final_reform", "legacy_exposed", "unfinished_constitution", "council_dissolved11", "legacy_archive11", "civic_legacy11"]
       },
       {
         "who": "pendiri_konsensus",
         "text": "Aku membangun sistem karena takut kekacauan. Aku lupa bahwa ketertiban tanpa koreksi adalah kekacauan yang rapi.",
-        "requires": "saga9_final"
+        "requiresAnyFlag": ["saga9_final_reform", "legacy_exposed", "unfinished_constitution", "council_dissolved11", "legacy_archive11", "civic_legacy11"]
       },
       {
         "who": "you",
         "text": "Setiap akhir meninggalkan sesuatu yang tidak selesai. Pertanyaannya adalah siapa yang masih boleh mengubahnya.",
-        "requires": "saga9_final"
+        "requiresAnyFlag": ["saga9_final_reform", "legacy_exposed", "unfinished_constitution", "council_dissolved11", "legacy_archive11", "civic_legacy11"]
       },
       {
         "who": "narrator",
         "text": "Di teras kejaksaan, jendela tetap terbuka. Pekerjaan tidak selesai, bahkan ketika seseorang mengaku sudah menyelesaikannya.",
-        "requires": "saga9_final"
+        "requiresAnyFlag": ["saga9_final_reform", "legacy_exposed", "unfinished_constitution", "council_dissolved11", "legacy_archive11", "civic_legacy11"]
       },
       {
-        "who": "you",
-        "text": "Tidak ada akhir yang selesai. Hanya orang-orang yang harus terus menulis."
+        "who": "amara",
+        "text": "Kursi warisan memberi kita kecepatan. Tetapi setiap keputusan masih melewati meja yang tidak dipilih siapa pun.",
+        "requiresAnyFlag": ["saga9_final_seat", "legacy_seat11"]
+      },
+      {
+        "who": "sena",
+        "text": "Aku bisa membuka arsip hari ini, lalu menemukan besok bahwa pintunya dikunci lagi dari dalam.",
+        "requiresAnyFlag": ["saga9_final_seat", "legacy_seat11"]
+      },
+      {
+        "who": "wali_mahkota",
+        "text": "Reformasi yang bergantung pada satu kursi akan berhenti ketika kursi itu berganti orang.",
+        "requiresAnyFlag": ["saga9_final_seat", "legacy_seat11"]
       },
       {
         "who": "narrator",
-        "text": "Layar meredup. Di luar, hujan turun lagi. Namun atap sekolah itu tidak bocor."
+        "text": "Di ruang dewan, reformasi berjalan cepat. Di koridor, orang belajar bahwa kecepatan bukan sama dengan kebebasan.",
+        "requiresAnyFlag": ["saga9_final_seat", "legacy_seat11"]
+      },
+      {
+        "who": "raka",
+        "text": "Dewan runtuh, tetapi darurat tidak ikut runtuh. Ia hanya pindah ke ruangan yang lebih kecil.",
+        "requiresAnyFlag": ["saga9_final_war", "legacy_war11"]
+      },
+      {
+        "who": "elena",
+        "text": "Kami menang dengan kekuatan. Sekarang warga takut pada kekuatan yang sama.",
+        "requiresAnyFlag": ["saga9_final_war", "legacy_war11"]
+      },
+      {
+        "who": "sena",
+        "text": "Arsip dibuka dengan paksa. Sebagian dokumen selamat; sebagian saksi tidak.",
+        "requiresAnyFlag": ["saga9_final_war", "legacy_war11"]
+      },
+      {
+        "who": "narrator",
+        "text": "Monumen dibongkar, tetapi pos pemeriksaan berdiri di tempatnya.",
+        "requiresAnyFlag": ["saga9_final_war", "legacy_war11"]
+      },
+      {
+        "who": "nara",
+        "text": "Perjanjian ditandatangani. Nama dewan berubah, tetapi orang-orangnya masih duduk di meja yang sama.",
+        "requiresAnyFlag": ["saga9_final_peace", "legacy_peace11"]
+      },
+      {
+        "who": "amara",
+        "text": "Damai menghemat waktu. Ia juga memberi waktu kepada mereka yang seharusnya diadili.",
+        "requiresAnyFlag": ["saga9_final_peace", "legacy_peace11"]
+      },
+      {
+        "who": "minah",
+        "text": "Koperasi kami mendapat ganti rugi. Kami tidak pernah tahu siapa yang memutuskan angkanya.",
+        "requiresAnyFlag": ["saga9_final_peace", "legacy_peace11"]
+      },
+      {
+        "who": "narrator",
+        "text": "Sebagian monumen turun. Sebagian hanya berganti plakat.",
+        "requiresAnyFlag": ["saga9_final_peace", "legacy_peace11"]
+      },
+      {
+        "who": "sari_pasar",
+        "text": "Dana desa datang tanpa pusat. Warga belajar membaca anggarannya sendiri, kadang dengan salah.",
+        "requiresAnyFlag": ["saga9_final_local", "no_legacy11"]
+      },
+      {
+        "who": "minah",
+        "text": "Kami membangun balai sendiri. Di beberapa tempat, balai itu menjadi pengadilan yang tidak bisa dipanggil.",
+        "requiresAnyFlag": ["saga9_final_local", "no_legacy11"]
+      },
+      {
+        "who": "raka",
+        "text": "Tanpa lembaga besar, kebohongan lebih kecil. Tetapi kebohongan kecil bisa tumbuh tanpa pengawas.",
+        "requiresAnyFlag": ["saga9_final_local", "no_legacy11"]
+      },
+      {
+        "who": "narrator",
+        "text": "Kota dan desa menulis ingatan sendiri. Tidak semua tulisan itu terbuka.",
+        "requiresAnyFlag": ["saga9_final_local", "no_legacy11"]
+      },
+      {
+        "who": "amara",
+        "text": "Tidak ada pemilu lagi. Tidak ada yang perlu dihitung, karena hasilnya sudah diketahui.",
+        "requiresAnyFlag": ["saga9_final_abadi", "eternal_guardian11"]
+      },
+      {
+        "who": "sena",
+        "text": "Arsip tetap ada. Hanya saja tidak ada lagi orang yang berhak memintanya.",
+        "requiresAnyFlag": ["saga9_final_abadi", "eternal_guardian11"]
+      },
+      {
+        "who": "murid_akhir",
+        "text": "Kami diajari bahwa pertanyaan terbaik adalah yang sudah dijawab. Aku tidak percaya itu.",
+        "requiresAnyFlag": ["saga9_final_abadi", "eternal_guardian11"]
+      },
+      {
+        "who": "wali_mahkota",
+        "text": "Dunia stabil. Aku menunggu seseorang bertanya apakah stabilitas ini masih bisa diubah.",
+        "requiresAnyFlag": ["saga9_final_abadi", "eternal_guardian11"]
+      },
+      {
+        "who": "narrator",
+        "text": "Di teras kejaksaan, jendela ditutup rapi. Pekerjaan dinyatakan selesai untuk selamanya.",
+        "requiresAnyFlag": ["saga9_final_abadi", "eternal_guardian11"]
+      },
+      {
+        "who": "you",
+        "text": "Aku menjadi penjaga terakhir. Tidak ada yang tersisa untuk menjaga siapa pun dari aku.",
+        "requiresAnyFlag": ["saga9_final_abadi", "eternal_guardian11"]
+      },
+      {
+        "who": "you",
+        "text": "Tidak ada akhir yang selesai. Hanya orang-orang yang harus terus menulis.",
+        "unlessAny": ["saga9_final_abadi", "eternal_guardian11"]
+      },
+      {
+        "who": "narrator",
+        "text": "Layar meredup. Di luar, hujan turun lagi. Namun atap sekolah itu tidak bocor.",
+        "unlessAny": ["saga9_final_abadi", "eternal_guardian11"]
+      },
+      {
+        "who": "narrator",
+        "text": "Layar meredup. Di luar, hujan turun lagi. Tidak ada yang membuka jendela.",
+        "requiresAnyFlag": ["saga9_final_abadi", "eternal_guardian11"]
       }
     ]
   },
@@ -113545,6 +113673,7 @@ window.VN_DATA = {
         "minIntegrity": 80,
         "requiresFlags": [
           "saga9_final",
+          "saga9_final_reform",
           "legacy_exposed",
           "no_canon11"
         ],
@@ -113557,6 +113686,7 @@ window.VN_DATA = {
         "minIntegrity": 80,
         "requiresFlags": [
           "saga9_final",
+          "saga9_final_reform",
           "unfinished_constitution",
           "future_rewrite11"
         ],
@@ -113569,6 +113699,7 @@ window.VN_DATA = {
         "minIntegrity": 65,
         "requiresFlags": [
           "saga9_final",
+          "saga9_final_reform",
           "council_dissolved11",
           "messy_politics11"
         ],
@@ -113580,6 +113711,7 @@ window.VN_DATA = {
         "minPct": 0.3,
         "requiresFlags": [
           "saga9_final",
+          "saga9_final_seat",
           "legacy_seat11",
           "inside_reform11"
         ],
@@ -113591,6 +113723,7 @@ window.VN_DATA = {
         "minPct": 0.1,
         "requiresFlags": [
           "saga9_final",
+          "saga9_final_war",
           "legacy_war11",
           "security_state11"
         ],
@@ -113602,6 +113735,7 @@ window.VN_DATA = {
         "minPct": 0.25,
         "requiresFlags": [
           "saga9_final",
+          "saga9_final_peace",
           "legacy_peace11",
           "transition_deal11"
         ],
@@ -113613,6 +113747,7 @@ window.VN_DATA = {
         "minPct": 0.2,
         "requiresFlags": [
           "saga9_final",
+          "saga9_final_reform",
           "legacy_archive11",
           "truth_without_guard11"
         ],
@@ -113624,6 +113759,7 @@ window.VN_DATA = {
         "minPct": 0.05,
         "requiresFlags": [
           "saga9_final",
+          "saga9_final_local",
           "no_legacy11",
           "local_resilience11"
         ],
@@ -113636,6 +113772,7 @@ window.VN_DATA = {
         "minIntegrity": 70,
         "requiresFlags": [
           "saga9_final",
+          "saga9_final_reform",
           "civic_legacy11",
           "intergenerational_watch11"
         ],
@@ -113647,6 +113784,7 @@ window.VN_DATA = {
         "minPct": 0.3,
         "requiresFlags": [
           "saga9_final",
+          "saga9_final_abadi",
           "eternal_guardian11",
           "unchecked_copy11"
         ],
@@ -118664,7 +118802,7 @@ window.VN_DATA = {
         "desc": "Dewan bayangan menang. Hukum menjadi alat tawar, dan jaringan global menguasai jalur energi, pelayaran, serta keadilan."
       }
     ],
-    "maxScore": 135042
+    "maxScore": 104907
   },
   "references": [
     {

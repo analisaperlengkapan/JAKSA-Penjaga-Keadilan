@@ -908,8 +908,11 @@
     var choice = choices[saved.decision || 0];
     var opt = choice && choice.options ? choice.options[saved.outcomeOption] : null;
     if (!opt && choice && choice.options) {
-      var scaled = choice.options.filter(function (option) { return option.endingScale != null; });
-      if (scaled.length === 1) opt = scaled[0];
+      var scales = [];
+      choice.options.forEach(function (option) {
+        if (option.endingScale != null && scales.indexOf(option.endingScale) === -1) scales.push(option.endingScale);
+      });
+      if (scales.length === 1) return scales[0];
     }
     return opt && opt.endingScale != null ? opt.endingScale : null;
   }
