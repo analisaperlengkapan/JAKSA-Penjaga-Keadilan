@@ -12,6 +12,13 @@ const D = context.window.VN_DATA;
 assert.match(engineSource, /endingScale: state\.endingScale/, 'save() must persist the ending scale');
 assert.match(engineSource, /function savedEndingScale/, 'resume must recover legacy ending scales');
 assert.match(engineSource, /endingScale: savedEndingScale\(saved\)/, 'resume must use the recovered ending scale');
+assert.match(engineSource, /scoreCeilingCache = playableScoreCeiling\(\)/, 'maxScore must use the playable ceiling');
+assert.doesNotMatch(engineSource, /D\.end\.maxScore/, 'maxScore must not fall back to a hardcoded total');
+assert.match(engineSource, /opt\.end \|\| opt\.finish/, 'finish options must be terminal in the score walk');
+assert.match(engineSource, /epiId: epiBeatId/, 'save() must persist the epilogue beat id');
+assert.match(engineSource, /function savedEpiIndex/, 'resume must map legacy epilogue indexes');
+assert.match(engineSource, /epiIndex = savedEpiIndex\(saved\)/, 'resume must use the mapped epilogue index');
+assert.doesNotMatch(engineSource, /epiIndex = saved\.epi \|\| 0/, 'resume must not trust the old epilogue index');
 
 const byId = new Map(D.chapters.map((chapter, index) => [chapter.id, index]));
 assert.equal(byId.size, D.chapters.length, 'duplicate chapter id');
@@ -93,9 +100,9 @@ function walk(chapterIndex, decision) {
 
 const ceiling = walk(0, 0);
 assert.equal(ceiling, 104907, 'playable score ceiling changed; update rank regression');
-assert.equal(D.end.maxScore, ceiling, 'configured maxScore must match the playable ceiling');
+assert.equal(D.end.maxScore, undefined, 'hardcoded maxScore must be removed');
 const rankAt = (score, scale) => D.end.ranks.find((rank) => score / scale >= rank.minPct);
-assert.equal(rankAt(ceiling, D.end.maxScore).name, 'Jaksa Agung: Karier Teladan', 'top rank must be reachable at the playable ceiling');
+assert.equal(rankAt(ceiling, ceiling).name, 'Jaksa Agung: Karier Teladan', 'top rank must be reachable at the playable ceiling');
 assert.notEqual(rankAt(ceiling, 135042).name, 'Jaksa Agung: Karier Teladan', 'raw option total must not be used as the rank scale');
 
 const meja = D.chapters.find((chapter) => chapter.id === 119);
@@ -152,6 +159,28 @@ function allowed(beat, flags) {
   return true;
 }
 
+const epiIds = D.epilogue.beats.map((beat) => beat.id);
+assert(epiIds.every((id) => typeof id === 'string' && id.length > 0), 'every epilogue beat needs an id');
+assert.equal(new Set(epiIds).size, epiIds.length, 'duplicate epilogue beat id');
+
+function epilogueIndexById(id, flags) {
+  return D.epilogue.beats.filter((beat) => allowed(beat, flags)).findIndex((beat) => beat.id === id);
+}
+function legacyEpilogueIndex(savedEpi, flags) {
+  const visible = D.epilogue.beats.filter((beat) => allowed(beat, flags));
+  if (!visible.length) return 0;
+  const target = D.epilogue.beats[savedEpi];
+  if (target) {
+    const targetIndex = epilogueIndexById(target.id, flags);
+    if (targetIndex >= 0) return targetIndex;
+    for (let i = savedEpi + 1; i < D.epilogue.beats.length; i += 1) {
+      const nextIndex = epilogueIndexById(D.epilogue.beats[i].id, flags);
+      if (nextIndex >= 0) return nextIndex;
+    }
+  }
+  return Math.min(savedEpi, visible.length - 1);
+}
+
 const baseFlags = ['saga2_final', 'saga3_final', 'saga4_final', 'saga5_final', 'saga6_final', 'saga7_final', 'saga8_final', 'saga9_final'];
 const reformOnly = /jendela tetap terbuka|rapat tertutup|Dana desa datang lagi|Kursi dunia masih punya veto|Perang informasi tidak hilang|Koperasi kami belajar/i;
 for (const option of finaleOptions) {
@@ -170,10 +199,21 @@ for (const option of finaleOptions) {
     for (const beat of visibleFinale) assert.doesNotMatch(beat.text, reformOnly, `reform beat leaks into Penjaga Abadi: ${beat.text}`);
   }
 }
+const abadiFlags = new Set([...baseFlags, 'saga9_final_abadi', 'eternal_guardian11']);
+const lastReformBeat = D.epilogue.beats.find((beat) => beat.text.includes('jendela tetap terbuka'));
+assert(lastReformBeat, 'reform closing beat missing');
+const legacyIndex = D.epilogue.beats.indexOf(lastReformBeat);
+const mappedIndex = legacyEpilogueIndex(legacyIndex, abadiFlags);
+const mappedBeat = D.epilogue.beats.filter((beat) => allowed(beat, abadiFlags))[mappedIndex];
+assert(mappedBeat, 'legacy epilogue mapping returned no beat');
+assert(mappedBeat.requiresAnyFlag?.includes('saga9_final_abadi'), `legacy index skipped the ending-specific epilogue: ${mappedBeat.text}`);
+const visibleAbadi = D.epilogue.beats.filter((beat) => allowed(beat, abadiFlags));
+assert.equal(legacyEpilogueIndex(9999, abadiFlags), visibleAbadi.length - 1, 'out-of-range epilogue index must clamp to the last visible beat');
+
 for (const beat of D.epilogue.beats) {
   assert.notEqual(beat.requires, 'saga9_final', `generic saga9_final epilogue gate: ${beat.text}`);
   if (!/tidak ada kursi terakhir|tidak lagi ingin menjadi penjaga terakhir/.test(beat.text)) continue;
   assert(beat.unlessAny?.includes('eternal_guardian11'), `unguarded legacy beat: ${beat.text}`);
 }
 
-console.log(`Story checks passed: ceiling ${ceiling}, original finish ${ending.name}, finale gates clean.`);
+console.log(`Story checks passed: ceiling ${ceiling}, original finish ${ending.name}, finale and epilogue ids clean.`);

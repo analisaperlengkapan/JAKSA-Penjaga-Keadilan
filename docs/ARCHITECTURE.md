@@ -123,14 +123,15 @@ Cabang pertama muncul otomatis lewat `after`; cabang berikutnya dituju lewat
 `next` eksplisit. Setiap cabang bisa membuka cabang lain, bergabung ke bab
 utama, atau berakhir lebih cepat. Delapan akhir utama Saga VII berada di awal
 array `endings` dan memakai flag `saga5_final`; beat epilog Saga VII memakai
-`requires: "saga5_final"`. `VN_DATA.end.maxScore` menyimpan plafon yang benar-
-benar dapat dimainkan, **104.907**, bukan jumlah teoretis semua opsi
-(**135.042**). Fungsi `playableScoreCeiling()` menelusuri transisi yang dapat
-dimainkan; `scripts/check-story.mjs` memastikan nilai `maxScore` sama dengan
-hasil penelusuran itu. `rankFor()` dan `endingFor()` memakai plafon tersebut
-agar peringkat tertinggi tetap dapat dicapai. Rute yang menyelesaikan Meja
-Agung memakai skala kampanye asli **39.032** lewat `endingScale`, sehingga
-epilog dan ending lama tetap dievaluasi dengan aturan aslinya.
+`requires: "saga5_final"`. Tidak ada lagi angka `maxScore` yang disimpan di
+data. Fungsi `playableScoreCeiling()` menelusuri `next`/`after`/`end` dan
+memperlakukan opsi `finish` sebagai terminal, lalu menghasilkan plafon yang
+benar-benar dapat dimainkan, **104.907**. `maxScore()` hanya memakai hasil
+penelusuran itu; jumlah teoretis semua opsi (**135.042**) tidak dipakai.
+`rankFor()` dan `endingFor()` memakai plafon tersebut agar peringkat tertinggi
+tetap dapat dicapai. Rute yang menyelesaikan Meja Agung memakai skala kampanye
+asli **39.032** lewat `endingScale`, sehingga epilog dan ending lama tetap
+dievaluasi dengan aturan aslinya.
 
 ## Saga VIII dan Mahkota Tanpa Negara
 
@@ -319,6 +320,13 @@ Meja Agung yang dipilih; bila save berada di tengah epilog dan
 keputusan itu dipakai. Dengan begitu, **Penjaga Keadilan** tetap stabil setelah
 Simpan & Keluar.
 
+Beat epilog memiliki ID stabil (`epi-001` sampai `epi-147`). Save baru menulis
+`epiId`, sehingga melanjutkan epilog tidak bergantung pada posisi array yang
+bisa berubah ketika beat ditambah atau disaring. Simpanan lama hanya memiliki
+`epi` yang menunjuk daftar sebelum disaring; `savedEpiIndex()` memetakan beat
+lama ke ID yang setara di daftar yang sudah disaring, atau ke beat terlihat
+berikutnya, lalu membatasi indeks bila beat itu tidak ditemukan.
+
 ```json
 {
   "chapter": 5,
@@ -334,6 +342,7 @@ Simpan & Keluar.
   "beat": 2,
   "decision": 0,
   "epi": 0,
+  "epiId": "epi-001",
   "pendingEnding": null,
   "endingScale": null
 }
@@ -349,7 +358,8 @@ Penyimpanan dipanggil saat:
 - dokumen menjadi `hidden` atau memicu `pagehide`.
 
 Save lama tetap kompatibel karena field yang hilang diisi nilai default saat
-`loadSave()`; `endingScale` dipulihkan dari pilihan suksesi bila tidak ada.
+`loadSave()`; `endingScale` dipulihkan dari pilihan suksesi bila tidak ada, dan
+`epiId` yang belum ada dipetakan dari indeks `epi` lama.
 
 ## Alur jeda dan keluar
 

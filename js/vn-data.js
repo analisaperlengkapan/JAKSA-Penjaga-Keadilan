@@ -112151,228 +112151,280 @@ window.VN_DATA = {
     "bg": "agung",
     "beats": [
       {
+        "id": "epi-001",
         "who": "narrator",
         "text": "Lima belas tahun kemudian, halaman Sekolah Suka Maju dipenuhi suara anak-anak. Atap yang dulu bocor sudah diganti, dan perpustakaan kecil berdiri di sudut kelas."
       },
       {
+        "id": "epi-002",
         "who": "rina",
         "text": "Anak saya sekarang guru di sekolah ini. Dia tidak tahu siapa yang dulu membuka berkas pertama, tetapi dia tahu atapnya tidak bocor lagi."
       },
       {
+        "id": "epi-003",
         "who": "narrator",
         "text": "Di balik jendela, peta Nusa Karya tergantung. Sembilan kota ditandai, tetapi tidak ada nama pejabat. Hanya nomor berkas."
       },
       {
+        "id": "epi-004",
         "who": "rasjid",
         "text": "Kamu tidak menghapus semua jaringan. Kamu membuat jaringan itu lebih mahal untuk kembali. Itu warisan yang bisa dihitung."
       },
       {
+        "id": "epi-005",
         "who": "you",
         "text": "Aku hanya ingin memastikan tidak ada anak yang harus kehilangan sekolah karena kuitansi."
       },
       {
+        "id": "epi-006",
         "who": "narrator",
         "text": "Di meja guru, sebuah buku tamu baru terbuka. Di halaman pertama, nama-nama saksi yang dulu takut menulis namanya."
       },
       {
+        "id": "epi-007",
         "who": "garda",
         "text": "Warga sekarang tahu nomor perkara. Mereka tidak selalu tahu hasilnya, tetapi mereka tahu ke mana harus bertanya."
       },
       {
+        "id": "epi-008",
         "who": "narrator",
         "text": "Di kota lain, koperasi yang dulu menelan simpanan kini diaudit setiap tahun. Papan informasi di depan kantornya memuat nama pengurus dan saldo."
       },
       {
+        "id": "epi-009",
         "who": "ratna",
         "text": "Kami tidak kaya. Tetapi kami tidak lagi takut kehilangan semuanya dalam satu malam."
       },
       {
+        "id": "epi-010",
         "who": "narrator",
         "text": "Di pengadilan, ruang arsip berwarna sudah menjadi ruang terbuka. Setiap penghapusan berkas meninggalkan catatan yang bisa dibaca publik."
       },
       {
+        "id": "epi-011",
         "who": "sari",
         "text": "Saya masih menyimpan salinan. Bukan karena tidak percaya, tetapi karena memori perlu cadangan."
       },
       {
+        "id": "epi-012",
         "who": "narrator",
         "text": "Di pelabuhan, kontainer bernomor tidak lagi hilang dari manifes. Setiap segel diperiksa dua kali, dan nama awak kapal tercatat di sistem."
       },
       {
+        "id": "epi-013",
         "who": "iskandar",
         "text": "Anak saya sekarang bekerja di kapal dengan kontrak. Dia tidak perlu membayar untuk menjadi manusia."
       },
       {
+        "id": "epi-014",
         "who": "narrator",
         "text": "Di bukit kapur, lubang tambang sudah direklamasi. Warga menanam pohon di tanah yang dulu bergetar setiap malam."
       },
       {
+        "id": "epi-015",
         "who": "jufri",
         "text": "Kami tidak melupakan. Kami hanya tidak lagi tidur di bawah getaran."
       },
       {
+        "id": "epi-016",
         "who": "narrator",
         "text": "Di Jakarta, undang-undang baru tentang kekebalan korporasi sedang dibahas. Namanya panjang, isinya membosankan, tetapi pintunya lebih sempit bagi jaringan."
       },
       {
+        "id": "epi-017",
         "who": "dewi",
         "text": "Reformasi bukan pidato. Reformasi adalah formulir yang tidak bisa dibeli."
       },
       {
+        "id": "epi-018",
         "who": "narrator",
         "text": "Di ruang audit, Reza bekerja sebagai saksi pelindung. Setiap pagi dia mencatat akses berkas, termasuk aksesnya sendiri."
       },
       {
+        "id": "epi-019",
         "who": "reza",
         "text": "Saya tidak bisa mengembalikan waktu. Saya hanya bisa memastikan tidak ada orang lain yang dipaksa memilih seperti saya."
       },
       {
+        "id": "epi-020",
         "who": "narrator",
         "text": "Di Singapura, rekening yayasan Alpenia sudah dibekukan. Sebagian dana kembali ke korban, sebagian menjadi beasiswa hukum."
       },
       {
+        "id": "epi-021",
         "who": "mira",
         "text": "Nama saya kembali. Bukan karena satu putusan, tetapi karena banyak orang menolak berhenti bertanya."
       },
       {
+        "id": "epi-022",
         "who": "narrator",
         "text": "Di Den Haag, perjanjian kekebalan dibatalkan. Tiga negara menolak menandatangani ulang. Dua perusahaan masih beroperasi, tetapi tidak lagi kebal."
       },
       {
+        "id": "epi-023",
         "who": "oskar",
         "text": "Kami akan mencari jalan lain. Selalu ada jalan lain."
       },
       {
+        "id": "epi-024",
         "who": "you",
         "text": "Itu sebabnya jalan lama harus ditutup."
       },
       {
+        "id": "epi-025",
         "who": "narrator",
         "text": "Di Nusa Karya, Baskara menjalani hukuman. Dari sel, dia menulis surat yang tidak pernah dibalas."
       },
       {
+        "id": "epi-026",
         "who": "baskara",
         "text": "Kamu menang karena kamu punya institusi. Aku kalah karena aku mengira institusi bisa dibeli."
       },
       {
+        "id": "epi-027",
         "who": "narrator",
         "text": "Di luar, Helena Voss tidak lagi diizinkan masuk. Viktor Soren menghadapi penyelidikan di tiga negara. Prabu mengundurkan diri, bukan karena kesadaran, tetapi karena tidak ada lagi yang mau menandatangani bersamanya."
       },
       {
+        "id": "epi-028",
         "who": "narrator",
         "text": "Namun tidak semua luka sembuh. Umar masih kehilangan anaknya. Ratih masih takut pada malam tertentu. Dua saksi memilih pindah kota dan tidak pernah kembali."
       },
       {
+        "id": "epi-029",
         "who": "umar",
         "text": "Keadilan datang terlambat. Tetapi setidaknya ia datang dengan nama saya."
       },
       {
+        "id": "epi-030",
         "who": "narrator",
         "text": "Kamu menutup masa jabatan dengan laporan yang bisa dibaca siapa saja. Tidak semua keputusan benar. Beberapa datang terlalu lambat. Beberapa menyakiti orang yang seharusnya dilindungi."
       },
       {
+        "id": "epi-031",
         "who": "you",
         "text": "Aku tidak ingin dikenang sebagai orang yang tidak pernah salah. Aku ingin dikenang sebagai orang yang tidak menutupi kesalahannya."
       },
       {
+        "id": "epi-032",
         "who": "narrator",
         "text": "Di halaman sekolah, seorang anak bertanya apakah jaksa itu polisi. Rina menjawab: jaksa adalah orang yang memastikan cerita tidak berhenti di orang yang paling lemah."
       },
       {
+        "id": "epi-033",
         "who": "rina",
         "text": "Kalau kamu besar nanti, jangan hanya bertanya siapa yang bersalah. Tanyakan juga siapa yang membuat kesalahan itu mungkin."
       },
       {
+        "id": "epi-034",
         "who": "narrator",
         "text": "Matahari terbenam. Di meja Jaksa Agung, dua map terakhir sudah menjadi arsip. Di bawahnya, satu map baru menunggu: laporan dari sekolah lain, di kota lain, dengan segel yang belum pernah dilihat.",
         "unless": "saga2_final"
       },
       {
+        "id": "epi-035",
         "who": "narrator",
         "text": "Ariadne tidak pernah benar-benar mati. Tetapi kali ini, ada lebih banyak orang yang tahu cara membuka labirinnya.",
         "unless": "saga2_final"
       },
       {
+        "id": "epi-036",
         "who": "narrator",
         "text": "Dua puluh tahun kemudian, peta di ruang Jaksa Agung tidak lagi menandai kota, tetapi jalur uang yang melintasi lima benua.",
         "requires": "saga2_final"
       },
       {
+        "id": "epi-037",
         "who": "amara",
         "text": "Dunia tidak kekurangan hukum. Yang kurang adalah keberanian menjalankannya pada orang yang memiliki segalanya.",
         "requires": "saga2_final"
       },
       {
+        "id": "epi-038",
         "who": "noor",
         "text": "Lumen tidak mati. Ia mengganti nama, kapal, dan yayasan. Tetapi setiap nama baru meninggalkan nomor rekening.",
         "requires": "saga2_final"
       },
       {
+        "id": "epi-039",
         "who": "rina",
         "text": "Anak-anak di Suka Maju sekarang belajar bahwa segel bisa dipalsukan, tetapi suara saksi tidak.",
         "requires": "saga2_final"
       },
       {
+        "id": "epi-040",
         "who": "bima",
         "text": "Saya dulu hanya kurir. Sekarang saya tahu bahwa mengantar kebenaran adalah pekerjaan seumur hidup.",
         "requires": "saga2_final"
       },
       {
+        "id": "epi-041",
         "who": "you",
         "text": "Kita tidak menutup dunia. Kita membuatnya sedikit lebih sulit untuk dibeli.",
         "requires": "saga2_final"
       },
       {
+        "id": "epi-042",
         "who": "narrator",
         "text": "Di meja Jaksa Agung, satu map baru menunggu. Di sampulnya tidak ada nama negara, hanya tujuh lingkaran.",
         "requires": "saga2_final"
       },
       {
+        "id": "epi-043",
         "who": "narrator",
         "text": "Dua puluh tahun kemudian, peta di ruang Jaksa Agung tidak lagi menandai kota, tetapi jalur kabel, aliran token, dan tujuh kursi yang tidak punya alamat.",
         "requires": "saga3_final"
       },
       {
+        "id": "epi-044",
         "who": "amara",
         "text": "Dunia tidak kekurangan hukum. Yang kurang adalah keberanian menjalankannya pada orang yang memiliki segalanya.",
         "requires": "saga3_final"
       },
       {
+        "id": "epi-045",
         "who": "noor",
         "text": "Lumen tidak mati. Ia mengganti nama, kapal, dan yayasan. Tetapi setiap nama baru meninggalkan nomor rekening.",
         "requires": "saga3_final"
       },
       {
+        "id": "epi-046",
         "who": "arman",
         "text": "Aku membangun cermin karena aku takut wajah korban. Sekarang aku tahu cermin tidak bisa menggantikan saksi.",
         "requires": "saga3_final"
       },
       {
+        "id": "epi-047",
         "who": "rina",
         "text": "Anak-anak di Suka Maju sekarang belajar bahwa segel bisa dipalsukan, tetapi suara saksi tidak.",
         "requires": "saga3_final"
       },
       {
+        "id": "epi-048",
         "who": "bima",
         "text": "Saya dulu hanya kurir. Sekarang saya tahu bahwa mengantar kebenaran adalah pekerjaan seumur hidup.",
         "requires": "saga3_final"
       },
       {
+        "id": "epi-049",
         "who": "you",
         "text": "Kita tidak menutup dunia. Kita membuatnya sedikit lebih sulit untuk dibeli.",
         "requires": "saga3_final"
       },
       {
+        "id": "epi-050",
         "who": "narrator",
         "text": "Di meja Jaksa Agung, satu map baru menunggu. Di sampulnya tidak ada nama negara, hanya tujuh lingkaran dan satu pertanyaan: siapa yang mengawasi penjaga?",
         "requires": "saga3_final"
       },
       {
+        "id": "epi-051",
         "who": "narrator",
         "text": "Kota Fajar sekarang punya jalan bernama. Anak-anak bermain di taman yang dulu hanya boleh dilihat dari balik kaca.",
         "requires": "saga4_final"
       },
       {
+        "id": "epi-052",
         "who": "vela",
         "text": "Buku besar ditutup, tetapi salinannya disimpan di tiga arsip publik. Tidak ada lagi rekening yang hanya bisa dibaca oleh satu keluarga.",
         "requires": "saga4_final",
@@ -112380,6 +112432,7 @@ window.VN_DATA = {
         "unlessAny": ["eternal_guardian11", "legacy_seat11", "legacy_war11"]
       },
       {
+        "id": "epi-053",
         "who": "sena",
         "text": "Aku dulu percaya dunia butuh penjaga yang tidak dipilih siapa pun. Sekarang aku tahu dunia butuh penjaga yang bisa dipecat.",
         "requires": "saga4_final",
@@ -112387,16 +112440,19 @@ window.VN_DATA = {
         "unlessAny": ["eternal_guardian11", "legacy_seat11", "legacy_war11"]
       },
       {
+        "id": "epi-054",
         "who": "rina",
         "text": "Anak-anak di Suka Maju belajar bahwa atap sekolah bisa bocor. Yang penting adalah siapa yang datang memperbaikinya.",
         "requires": "saga4_final"
       },
       {
+        "id": "epi-055",
         "who": "jaring",
         "text": "Saya dulu mengambil karcis dua kali. Sekarang saya tahu bahwa karcis kecil bisa menjadi bukti di meja paling besar.",
         "requires": "saga4_final"
       },
       {
+        "id": "epi-056",
         "who": "amara",
         "text": "Dunia belum adil. Tetapi untuk pertama kali, tidak ada meja yang tidak bisa dipanggil.",
         "requires": "saga4_final",
@@ -112404,6 +112460,7 @@ window.VN_DATA = {
         "unlessAny": ["eternal_guardian11", "legacy_seat11", "legacy_war11"]
       },
       {
+        "id": "epi-057",
         "who": "you",
         "text": "Sembilan kursi kosong. Bukan karena tidak ada yang mampu duduk, tetapi karena tidak ada yang berhak duduk tanpa dipilih.",
         "requires": "saga4_final",
@@ -112411,463 +112468,553 @@ window.VN_DATA = {
         "unlessAny": ["eternal_guardian11", "legacy_seat11", "legacy_war11"]
       },
       {
+        "id": "epi-058",
         "who": "narrator",
         "text": "Di meja Jaksa Agung, tidak ada map baru yang menunggu. Hanya jendela yang terbuka, dan kota yang harus dijaga esok hari.",
         "requires": "saga4_final"
       },
       {
+        "id": "epi-059",
         "who": "narrator",
         "text": "Kota Nol kini punya pengadilan kecil di pasar. Tidak ada algoritma yang memutus, hanya meja, kursi, dan orang yang mau mendengar.",
         "requires": "saga5_final"
       },
       {
+        "id": "epi-060",
         "who": "jaring",
         "text": "Saya dulu hanya mengambil karcis. Sekarang cucu saya belajar bahwa karcis bisa menjadi bukti, bukan alasan untuk diusir.",
         "requires": "saga5_final"
       },
       {
+        "id": "epi-061",
         "who": "ishana",
         "text": "Aku membangun sistem agar hukum lebih cepat. Sekarang aku tahu kecepatan tanpa koreksi hanya mempercepat kesalahan.",
         "requires": "saga5_final"
       },
       {
+        "id": "epi-062",
         "who": "pendiri",
         "text": "Aku menandatangani perjanjian karena takut perang. Aku menyesal, tetapi aku tidak bisa menghapus tanda tanganku. Aku hanya bisa membuka jalan untuk mengubahnya.",
         "requires": "saga5_final"
       },
       {
+        "id": "epi-063",
         "who": "sena",
         "text": "Aku menyembunyikan dunia darimu karena takut kau menjadi seperti kami. Kau memilih menjadi dirimu sendiri. Itu cukup.",
         "requires": "saga5_final"
       },
       {
+        "id": "epi-064",
         "who": "amara",
         "text": "Dunia masih penuh penguasa yang ingin menjadi hakim terakhir. Bedanya, sekarang ada lebih banyak orang yang tahu cara memeriksa.",
         "requires": "saga5_final",
         "unlessAny": ["eternal_guardian11", "legacy_seat11", "legacy_war11"]
       },
       {
+        "id": "epi-065",
         "who": "rina",
         "text": "Anak-anak di Suka Maju belajar bahwa atap sekolah bisa bocor. Yang penting adalah siapa yang datang memperbaikinya.",
         "requires": "saga5_final"
       },
       {
+        "id": "epi-066",
         "who": "arbiter",
         "text": "Saya tidak lagi memutus. Saya menyimpan catatan, mengingatkan tenggat, dan membuka data. Itu pekerjaan yang cukup.",
         "requires": "saga5_final"
       },
       {
+        "id": "epi-067",
         "who": "you",
         "text": "Kita tidak menciptakan dunia tanpa kekuasaan. Kita menciptakan dunia di mana kekuasaan harus bisa dipertanyakan.",
         "requires": "saga5_final"
       },
       {
+        "id": "epi-068",
         "who": "narrator",
         "text": "Di meja Jaksa Agung, tidak ada kursi terakhir. Hanya jendela yang terbuka, dan pekerjaan yang harus dijaga esok hari.",
         "requires": "saga5_final",
         "unlessAny": ["eternal_guardian11", "legacy_seat11", "legacy_war11"]
       },
       {
+        "id": "epi-069",
         "who": "narrator",
         "text": "Kota Nol kini punya pengadilan kecil di pasar. Tidak ada mahkota yang memutus, hanya meja, kursi, dan orang yang mau mendengar.",
         "requires": "saga6_final"
       },
       {
+        "id": "epi-070",
         "who": "jaring",
         "text": "Saya dulu hanya mengambil karcis. Sekarang cucu saya belajar bahwa karcis bisa menjadi bukti, bukan alasan untuk diusir.",
         "requires": "saga6_final"
       },
       {
+        "id": "epi-071",
         "who": "rina",
         "text": "Anak-anak di Suka Maju belajar bahwa aturan bisa diubah. Yang penting adalah siapa yang mau datang ke rapat dan bertanya.",
         "requires": "saga6_final"
       },
       {
+        "id": "epi-072",
         "who": "amara",
         "text": "Dunia masih penuh orang yang ingin menjadi penjaga terakhir. Bedanya, sekarang ada lebih banyak orang yang tahu cara memeriksa.",
         "requires": "saga6_final",
         "unlessAny": ["eternal_guardian11", "legacy_seat11", "legacy_war11"]
       },
       {
+        "id": "epi-073",
         "who": "sena",
         "text": "Aku menyembunyikan sejarah karena takut kau mengulanginya. Kau membuka sejarah itu dan memilih tidak mengulanginya. Itu cukup.",
         "requires": "saga6_final"
       },
       {
+        "id": "epi-074",
         "who": "wali_mahkota",
         "text": "Aku percaya manusia terlalu cepat berubah. Kau membuktikan bahwa manusia juga bisa membangun pengawasan yang lebih lambat dari nafsunya.",
         "requires": "saga6_final"
       },
       {
+        "id": "epi-075",
         "who": "pendiri2",
         "text": "Aku menulis konstitusi karena takut kekacauan. Aku lupa bahwa ketertiban tanpa koreksi adalah kekacauan yang rapi.",
         "requires": "saga6_final"
       },
       {
+        "id": "epi-076",
         "who": "ratu",
         "text": "Aku hanya ingin punya suara. Sekarang aku tahu suara tidak diberikan oleh panggung; ia dibangun oleh orang yang berani bertanya.",
         "requires": "saga6_final"
       },
       {
+        "id": "epi-077",
         "who": "arbiter",
         "text": "Saya tidak lagi memutus. Saya menyimpan catatan, mengingatkan tenggat, dan membuka data. Itu pekerjaan yang cukup.",
         "requires": "saga6_final"
       },
       {
+        "id": "epi-078",
         "who": "you",
         "text": "Kita tidak menciptakan dunia tanpa kekuasaan. Kita menciptakan dunia di mana kekuasaan harus bisa dipertanyakan.",
         "requires": "saga6_final"
       },
       {
+        "id": "epi-079",
         "who": "narrator",
         "text": "Di meja Jaksa Agung, tidak ada kursi terakhir. Hanya jendela yang terbuka, dan pekerjaan yang harus dijaga esok hari.",
         "requires": "saga6_final",
         "unlessAny": ["eternal_guardian11", "legacy_seat11", "legacy_war11"]
       },
       {
+        "id": "epi-080",
         "who": "narrator",
         "text": "Mahkota tanpa negara tidak hilang karena satu putusan. Ia hidup dalam kebiasaan orang yang lebih suka diperintah daripada ikut memeriksa.",
         "requires": "saga6_final"
       },
       {
+        "id": "epi-081",
         "who": "narrator",
         "text": "Sekolah kader di Nusa Karya kini menjadi sekolah biasa. Di kelasnya, murid belajar membaca kontrak, bukan hanya menghafal janji.",
         "requires": "saga7_final"
       },
       {
+        "id": "epi-082",
         "who": "jaring",
         "text": "Aku dulu mengambil karcis karena tidak punya pilihan. Sekarang anakku belajar bahwa pilihan bisa dibuka dengan pengetahuan.",
         "requires": "saga7_final"
       },
       {
+        "id": "epi-083",
         "who": "minah",
         "text": "Kartu anggota itu dulu membuatku merasa aman. Sekarang aku tahu keamanan yang benar tidak datang dari kartu rahasia.",
         "requires": "saga7_final"
       },
       {
+        "id": "epi-084",
         "who": "sari_pasar",
         "text": "Dana desa datang lagi, tetapi kali ini lampirannya dibaca di balai desa. Warga bertanya sebelum menandatangani.",
         "requires": "saga7_final"
       },
       {
+        "id": "epi-085",
         "who": "amara",
         "text": "Konsorsium itu masih ada. Bedanya, sekarang kontraknya harus dibuka, dan warga tahu di mana harus mencari.",
         "requires": "saga7_final"
       },
       {
+        "id": "epi-086",
         "who": "nara",
         "text": "Diplomasi tidak lagi menjadi tempat menyembunyikan dokumen. Setiap perjanjian punya nomor dan bisa diminta.",
         "requires": "saga7_final",
         "unlessAny": ["eternal_guardian11", "legacy_seat11", "legacy_war11"]
       },
       {
+        "id": "epi-087",
         "who": "sena",
         "text": "Aku dulu menyembunyikan arsip karena takut kau mengulang sejarah. Kau membukanya dan memilih tidak mengulanginya. Itu cukup.",
         "requires": "saga7_final",
         "unlessAny": ["eternal_guardian11", "legacy_seat11", "legacy_war11"]
       },
       {
+        "id": "epi-088",
         "who": "raka",
         "text": "Perang proksi tidak hilang. Tetapi perusahaan keamanan sekarang harus mencatat setiap kontrak dan setiap korban.",
         "requires": "saga7_final"
       },
       {
+        "id": "epi-089",
         "who": "elena",
         "text": "Kursi dunia masih punya veto. Namun suara negara kecil kini tercatat, dan catatan itu tidak bisa dihapus.",
         "requires": "saga7_final",
         "unlessAny": ["eternal_guardian11", "legacy_seat11", "legacy_war11"]
       },
       {
+        "id": "epi-090",
         "who": "wali_mahkota",
         "text": "Aku percaya manusia butuh penjaga. Kau menunjukkan penjaga juga butuh pengadilan. Aku tidak lagi ingin menjadi penjaga terakhir.",
         "requires": "saga7_final",
         "unlessAny": ["eternal_guardian11", "legacy_seat11", "legacy_war11"]
       },
       {
+        "id": "epi-091",
         "who": "murid_terakhir",
         "text": "Aku tidak akan menjadi kader yang tidak bisa bertanya. Aku akan menjadi murid yang tahu cara memeriksa gurunya.",
         "requires": "saga7_final"
       },
       {
+        "id": "epi-092",
         "who": "pendiri_akar",
         "text": "Aku menulis perjanjian karena takut kekacauan. Aku lupa bahwa ketertiban tanpa koreksi adalah kekacauan yang rapi.",
         "requires": "saga7_final"
       },
       {
+        "id": "epi-093",
         "who": "you",
         "text": "Tidak ada akar yang boleh tumbuh tanpa cahaya. Tidak ada penjaga yang boleh berdiri tanpa pengadilan.",
         "requires": "saga7_final"
       },
       {
+        "id": "epi-094",
         "who": "narrator",
         "text": "Di teras kejaksaan, tidak ada kursi terakhir. Hanya jendela yang terbuka, dan pekerjaan yang harus dijaga esok hari.",
         "requires": "saga7_final",
         "unlessAny": ["eternal_guardian11", "legacy_seat11", "legacy_war11"]
       },
       {
+        "id": "epi-095",
         "who": "narrator",
         "text": "Kota-kota belajar hidup tanpa algoritma yang mengatur setiap langkah. Tidak semua berjalan rapi, tetapi keputusan kembali terasa milik warga.",
         "requires": "saga8_final"
       },
       {
+        "id": "epi-096",
         "who": "jaring",
         "text": "Aku dulu takut kehilangan karcis. Sekarang aku tahu yang lebih menakutkan adalah kehilangan suara tanpa sadar.",
         "requires": "saga8_final"
       },
       {
+        "id": "epi-097",
         "who": "minah",
         "text": "Koperasi kami tidak lagi memakai kartu rahasia. Rapat dibuka, dan anggota boleh bertanya sampai selesai.",
         "requires": "saga8_final"
       },
       {
+        "id": "epi-098",
         "who": "sari_pasar",
         "text": "Dana desa datang lagi. Kali ini warga membaca lampirannya, dan menolak yang tidak masuk akal.",
         "requires": "saga8_final"
       },
       {
+        "id": "epi-099",
         "who": "amara",
         "text": "Bank tanpa negara masih ada. Bedanya, sekarang ada meja tempat angkanya bisa dipertanyakan.",
         "requires": "saga8_final"
       },
       {
+        "id": "epi-100",
         "who": "nara",
         "text": "Diplomasi tidak lagi menjadi tempat menyembunyikan dokumen. Setiap perjanjian punya nomor dan bisa diminta.",
         "requires": "saga8_final"
       },
       {
+        "id": "epi-101",
         "who": "sena",
         "text": "Aku dulu menyembunyikan arsip karena takut kau mengulang sejarah. Kau membukanya dan memilih tidak mengulanginya. Itu cukup.",
         "requires": "saga8_final"
       },
       {
+        "id": "epi-102",
         "who": "raka",
         "text": "Perang informasi tidak hilang. Tetapi warga punya alat untuk memeriksa, dan itu membuat kebohongan lebih mahal.",
         "requires": "saga8_final",
         "unlessAny": ["eternal_guardian11", "legacy_seat11", "legacy_war11"]
       },
       {
+        "id": "epi-103",
         "who": "elena",
         "text": "Kursi dunia masih punya veto. Namun suara negara kecil kini tercatat, dan catatan itu tidak bisa dihapus.",
         "requires": "saga8_final"
       },
       {
+        "id": "epi-104",
         "who": "wali_mahkota",
         "text": "Aku percaya manusia butuh penjaga. Kau menunjukkan penjaga juga butuh pengadilan. Aku tidak lagi ingin menjadi penjaga terakhir.",
         "requires": "saga8_final",
         "unlessAny": ["eternal_guardian11", "legacy_seat11", "legacy_war11"]
       },
       {
+        "id": "epi-105",
         "who": "murid_dunia",
         "text": "Kami tidak akan menjadi kader yang tidak bisa bertanya. Kami akan menjadi murid yang tahu cara memeriksa gurunya.",
         "requires": "saga8_final"
       },
       {
+        "id": "epi-106",
         "who": "pendiri_konsensus",
         "text": "Aku membangun sistem karena takut kekacauan. Aku lupa bahwa ketertiban tanpa koreksi adalah kekacauan yang rapi.",
         "requires": "saga8_final"
       },
       {
+        "id": "epi-107",
         "who": "you",
         "text": "Tidak ada konsensus yang boleh tumbuh tanpa cahaya. Tidak ada penjaga yang boleh berdiri tanpa pengadilan.",
         "requires": "saga8_final"
       },
       {
+        "id": "epi-108",
         "who": "narrator",
         "text": "Di teras kejaksaan, tidak ada kursi terakhir. Hanya jendela yang terbuka, dan pekerjaan yang harus dijaga esok hari.",
         "requires": "saga8_final",
         "unlessAny": ["eternal_guardian11", "legacy_seat11", "legacy_war11"]
       },
       {
+        "id": "epi-109",
         "who": "narrator",
         "text": "Kisah protagonis beredar dalam banyak versi. Tidak ada satu versi yang boleh berhenti diperiksa.",
         "requiresAnyFlag": ["saga9_final_reform", "saga9_final_seat", "saga9_final_war", "saga9_final_peace", "saga9_final_local", "saga9_final_abadi", "legacy_exposed", "unfinished_constitution", "council_dissolved11", "legacy_seat11", "legacy_war11", "legacy_peace11", "legacy_archive11", "no_legacy11", "civic_legacy11", "eternal_guardian11"]
       },
       {
+        "id": "epi-110",
         "who": "jaring",
         "text": "Aku dulu takut kehilangan karcis. Sekarang aku tahu yang lebih menakutkan adalah kehilangan hak untuk bertanya.",
         "requiresAnyFlag": ["saga9_final_reform", "saga9_final_seat", "saga9_final_war", "saga9_final_peace", "saga9_final_local", "saga9_final_abadi", "legacy_exposed", "unfinished_constitution", "council_dissolved11", "legacy_seat11", "legacy_war11", "legacy_peace11", "legacy_archive11", "no_legacy11", "civic_legacy11", "eternal_guardian11"]
       },
       {
+        "id": "epi-111",
         "who": "minah",
         "text": "Koperasi kami belajar bahwa rapat tertutup tidak membuat masalah hilang. Ia hanya membuat masalah lebih sulit dinamai.",
         "requiresAnyFlag": ["saga9_final_reform", "legacy_exposed", "unfinished_constitution", "council_dissolved11", "legacy_archive11", "civic_legacy11"]
       },
       {
+        "id": "epi-112",
         "who": "sari_pasar",
         "text": "Dana desa datang lagi. Warga membaca lampirannya, meski tidak semua pertanyaan dijawab.",
         "requiresAnyFlag": ["saga9_final_reform", "legacy_exposed", "unfinished_constitution", "council_dissolved11", "legacy_archive11", "civic_legacy11"]
       },
       {
+        "id": "epi-113",
         "who": "amara",
         "text": "Kekuasaan tetap mencari bentuknya. Bedanya, angkanya kini punya catatan yang bisa diminta.",
         "requiresAnyFlag": ["saga9_final_reform", "legacy_exposed", "unfinished_constitution", "council_dissolved11", "legacy_archive11", "civic_legacy11"]
       },
       {
+        "id": "epi-114",
         "who": "nara",
         "text": "Diplomasi tetap punya ruang rahasia. Namun setiap perjanjian meninggalkan nomor yang bisa dilacak.",
         "requiresAnyFlag": ["saga9_final_reform", "legacy_exposed", "unfinished_constitution", "council_dissolved11", "legacy_archive11", "civic_legacy11"]
       },
       {
+        "id": "epi-115",
         "who": "sena",
         "text": "Aku dulu menyembunyikan arsip karena takut kau mengulang sejarah. Kau membukanya, dan itu cukup untuk membuat sejarah tidak lagi hanya milik kami.",
         "requiresAnyFlag": ["saga9_final_reform", "legacy_exposed", "unfinished_constitution", "council_dissolved11", "legacy_archive11", "civic_legacy11"]
       },
       {
+        "id": "epi-116",
         "who": "raka",
         "text": "Perang informasi tidak hilang. Kebohongan tetap mahal, tetapi kebenaran juga tidak lagi gratis.",
         "requiresAnyFlag": ["saga9_final_reform", "legacy_exposed", "unfinished_constitution", "council_dissolved11", "legacy_archive11", "civic_legacy11"]
       },
       {
+        "id": "epi-117",
         "who": "elena",
         "text": "Kursi dunia masih punya veto. Suara negara kecil tetap tercatat, meski tidak selalu didengar.",
         "requiresAnyFlag": ["saga9_final_reform", "legacy_exposed", "unfinished_constitution", "council_dissolved11", "legacy_archive11", "civic_legacy11"]
       },
       {
+        "id": "epi-118",
         "who": "wali_mahkota",
         "text": "Aku percaya manusia butuh penjaga. Kau menunjukkan bahwa penjaga juga harus bisa dipertanyakan.",
         "requiresAnyFlag": ["saga9_final_reform", "legacy_exposed", "unfinished_constitution", "council_dissolved11", "legacy_archive11", "civic_legacy11"]
       },
       {
+        "id": "epi-119",
         "who": "murid_akhir",
         "text": "Kami tidak akan menjadi kader yang tidak bisa bertanya. Kami akan menjadi murid yang tahu cara memeriksa gurunya.",
         "requiresAnyFlag": ["saga9_final_reform", "legacy_exposed", "unfinished_constitution", "council_dissolved11", "legacy_archive11", "civic_legacy11"]
       },
       {
+        "id": "epi-120",
         "who": "pendiri_konsensus",
         "text": "Aku membangun sistem karena takut kekacauan. Aku lupa bahwa ketertiban tanpa koreksi adalah kekacauan yang rapi.",
         "requiresAnyFlag": ["saga9_final_reform", "legacy_exposed", "unfinished_constitution", "council_dissolved11", "legacy_archive11", "civic_legacy11"]
       },
       {
+        "id": "epi-121",
         "who": "you",
         "text": "Setiap akhir meninggalkan sesuatu yang tidak selesai. Pertanyaannya adalah siapa yang masih boleh mengubahnya.",
         "requiresAnyFlag": ["saga9_final_reform", "legacy_exposed", "unfinished_constitution", "council_dissolved11", "legacy_archive11", "civic_legacy11"]
       },
       {
+        "id": "epi-122",
         "who": "narrator",
         "text": "Di teras kejaksaan, jendela tetap terbuka. Pekerjaan tidak selesai, bahkan ketika seseorang mengaku sudah menyelesaikannya.",
         "requiresAnyFlag": ["saga9_final_reform", "legacy_exposed", "unfinished_constitution", "council_dissolved11", "legacy_archive11", "civic_legacy11"]
       },
       {
+        "id": "epi-123",
         "who": "amara",
         "text": "Kursi warisan memberi kita kecepatan. Tetapi setiap keputusan masih melewati meja yang tidak dipilih siapa pun.",
         "requiresAnyFlag": ["saga9_final_seat", "legacy_seat11"]
       },
       {
+        "id": "epi-124",
         "who": "sena",
         "text": "Aku bisa membuka arsip hari ini, lalu menemukan besok bahwa pintunya dikunci lagi dari dalam.",
         "requiresAnyFlag": ["saga9_final_seat", "legacy_seat11"]
       },
       {
+        "id": "epi-125",
         "who": "wali_mahkota",
         "text": "Reformasi yang bergantung pada satu kursi akan berhenti ketika kursi itu berganti orang.",
         "requiresAnyFlag": ["saga9_final_seat", "legacy_seat11"]
       },
       {
+        "id": "epi-126",
         "who": "narrator",
         "text": "Di ruang dewan, reformasi berjalan cepat. Di koridor, orang belajar bahwa kecepatan bukan sama dengan kebebasan.",
         "requiresAnyFlag": ["saga9_final_seat", "legacy_seat11"]
       },
       {
+        "id": "epi-127",
         "who": "raka",
         "text": "Dewan runtuh, tetapi darurat tidak ikut runtuh. Ia hanya pindah ke ruangan yang lebih kecil.",
         "requiresAnyFlag": ["saga9_final_war", "legacy_war11"]
       },
       {
+        "id": "epi-128",
         "who": "elena",
         "text": "Kami menang dengan kekuatan. Sekarang warga takut pada kekuatan yang sama.",
         "requiresAnyFlag": ["saga9_final_war", "legacy_war11"]
       },
       {
+        "id": "epi-129",
         "who": "sena",
         "text": "Arsip dibuka dengan paksa. Sebagian dokumen selamat; sebagian saksi tidak.",
         "requiresAnyFlag": ["saga9_final_war", "legacy_war11"]
       },
       {
+        "id": "epi-130",
         "who": "narrator",
         "text": "Monumen dibongkar, tetapi pos pemeriksaan berdiri di tempatnya.",
         "requiresAnyFlag": ["saga9_final_war", "legacy_war11"]
       },
       {
+        "id": "epi-131",
         "who": "nara",
         "text": "Perjanjian ditandatangani. Nama dewan berubah, tetapi orang-orangnya masih duduk di meja yang sama.",
         "requiresAnyFlag": ["saga9_final_peace", "legacy_peace11"]
       },
       {
+        "id": "epi-132",
         "who": "amara",
         "text": "Damai menghemat waktu. Ia juga memberi waktu kepada mereka yang seharusnya diadili.",
         "requiresAnyFlag": ["saga9_final_peace", "legacy_peace11"]
       },
       {
+        "id": "epi-133",
         "who": "minah",
         "text": "Koperasi kami mendapat ganti rugi. Kami tidak pernah tahu siapa yang memutuskan angkanya.",
         "requiresAnyFlag": ["saga9_final_peace", "legacy_peace11"]
       },
       {
+        "id": "epi-134",
         "who": "narrator",
         "text": "Sebagian monumen turun. Sebagian hanya berganti plakat.",
         "requiresAnyFlag": ["saga9_final_peace", "legacy_peace11"]
       },
       {
+        "id": "epi-135",
         "who": "sari_pasar",
         "text": "Dana desa datang tanpa pusat. Warga belajar membaca anggarannya sendiri, kadang dengan salah.",
         "requiresAnyFlag": ["saga9_final_local", "no_legacy11"]
       },
       {
+        "id": "epi-136",
         "who": "minah",
         "text": "Kami membangun balai sendiri. Di beberapa tempat, balai itu menjadi pengadilan yang tidak bisa dipanggil.",
         "requiresAnyFlag": ["saga9_final_local", "no_legacy11"]
       },
       {
+        "id": "epi-137",
         "who": "raka",
         "text": "Tanpa lembaga besar, kebohongan lebih kecil. Tetapi kebohongan kecil bisa tumbuh tanpa pengawas.",
         "requiresAnyFlag": ["saga9_final_local", "no_legacy11"]
       },
       {
+        "id": "epi-138",
         "who": "narrator",
         "text": "Kota dan desa menulis ingatan sendiri. Tidak semua tulisan itu terbuka.",
         "requiresAnyFlag": ["saga9_final_local", "no_legacy11"]
       },
       {
+        "id": "epi-139",
         "who": "amara",
         "text": "Tidak ada pemilu lagi. Tidak ada yang perlu dihitung, karena hasilnya sudah diketahui.",
         "requiresAnyFlag": ["saga9_final_abadi", "eternal_guardian11"]
       },
       {
+        "id": "epi-140",
         "who": "sena",
         "text": "Arsip tetap ada. Hanya saja tidak ada lagi orang yang berhak memintanya.",
         "requiresAnyFlag": ["saga9_final_abadi", "eternal_guardian11"]
       },
       {
+        "id": "epi-141",
         "who": "murid_akhir",
         "text": "Kami diajari bahwa pertanyaan terbaik adalah yang sudah dijawab. Aku tidak percaya itu.",
         "requiresAnyFlag": ["saga9_final_abadi", "eternal_guardian11"]
       },
       {
+        "id": "epi-142",
         "who": "wali_mahkota",
         "text": "Dunia stabil. Aku menunggu seseorang bertanya apakah stabilitas ini masih bisa diubah.",
         "requiresAnyFlag": ["saga9_final_abadi", "eternal_guardian11"]
       },
       {
+        "id": "epi-143",
         "who": "narrator",
         "text": "Di teras kejaksaan, jendela ditutup rapi. Pekerjaan dinyatakan selesai untuk selamanya.",
         "requiresAnyFlag": ["saga9_final_abadi", "eternal_guardian11"]
       },
       {
+        "id": "epi-144",
         "who": "you",
         "text": "Aku menjadi penjaga terakhir. Tidak ada yang tersisa untuk menjaga siapa pun dari aku.",
         "requiresAnyFlag": ["saga9_final_abadi", "eternal_guardian11"]
       },
       {
+        "id": "epi-145",
         "who": "you",
         "text": "Tidak ada akhir yang selesai. Hanya orang-orang yang harus terus menulis.",
         "unlessAny": ["saga9_final_abadi", "eternal_guardian11"]
       },
       {
+        "id": "epi-146",
         "who": "narrator",
         "text": "Layar meredup. Di luar, hujan turun lagi. Namun atap sekolah itu tidak bocor.",
         "unlessAny": ["saga9_final_abadi", "eternal_guardian11"]
       },
       {
+        "id": "epi-147",
         "who": "narrator",
         "text": "Layar meredup. Di luar, hujan turun lagi. Tidak ada yang membuka jendela.",
         "requiresAnyFlag": ["saga9_final_abadi", "eternal_guardian11"]
@@ -118801,8 +118948,7 @@ window.VN_DATA = {
         "minPct": 0,
         "desc": "Dewan bayangan menang. Hukum menjadi alat tawar, dan jaringan global menguasai jalur energi, pelayaran, serta keadilan."
       }
-    ],
-    "maxScore": 104907
+    ]
   },
   "references": [
     {

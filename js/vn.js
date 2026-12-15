@@ -43,6 +43,7 @@
     endingScale: null
   };
   var epiIndex = 0;
+  var epiBeatId = null;
   var typing = false;
   var typeTimer = null;
   var fullText = '';
@@ -168,7 +169,7 @@
       } else {
         choices[decision].options.forEach(function (opt) {
           var value = opt.points || 0;
-          if (opt.end) {
+          if (opt.end || opt.finish) {
             // terminal
           } else if (opt.next != null && byId[opt.next] != null) {
             value += walk(byId[opt.next], 0);
@@ -189,20 +190,8 @@
   }
 
   function maxScore() {
-    if (scoreCeilingCache != null) return scoreCeilingCache;
-    var reachable = playableScoreCeiling();
-    if (reachable > 0) {
-      scoreCeilingCache = reachable;
-      return scoreCeilingCache;
-    }
-    if (D.end && D.end.maxScore) return D.end.maxScore;
-    return D.chapters.reduce(function (total, ch) {
-      return total + choicesOf(ch).reduce(function (sum, choice) {
-        return sum + choice.options.reduce(function (best, opt) {
-          return Math.max(best, opt.points || 0);
-        }, 0);
-      }, 0);
-    }, 0);
+    if (scoreCeilingCache == null) scoreCeilingCache = playableScoreCeiling();
+    return scoreCeilingCache;
   }
 
   var els = {
@@ -282,6 +271,7 @@
         beat: state.beat,
         decision: state.decision,
         epi: epiIndex,
+        epiId: epiBeatId,
         pendingEnding: state.pendingEnding,
         endingScale: state.endingScale
       }));
@@ -863,6 +853,7 @@
     typing = false;
     clearAuto();
     epiIndex = 0;
+    epiBeatId = null;
     state.phase = 'epilogue';
     state.outcomeOption = null;
     setBg(D.epilogue.bg);
@@ -877,6 +868,7 @@
   function renderEpiBeat() {
     var beats = epilogueBeats();
     var beat = beats[epiIndex] || beats[beats.length - 1];
+    epiBeatId = beat && beat.id ? beat.id : null;
     state.outcomeOption = null;
     els.continueHint.hidden = false;
     renderPortrait(beat.who);
@@ -895,6 +887,8 @@
     clearAuto();
     lastSpeaker = null;
     lastDotKey = '';
+    epiIndex = 0;
+    epiBeatId = null;
     state = { chapter: 0, beat: 0, decision: 0, score: 0, integrity: 60, leadership: 50, phase: 'chapter', notes: [], log: [], flags: [], visitedMain: [], seenCast: [], optionOrders: {}, outcomeOption: null, pendingEnding: null, endingScale: null };
     showScreen('vn-game');
     showChapterCard();
@@ -915,6 +909,39 @@
       if (scales.length === 1) return scales[0];
     }
     return opt && opt.endingScale != null ? opt.endingScale : null;
+  }
+
+  function epilogueIndexById(id) {
+    if (!id) return -1;
+    var beats = epilogueBeats();
+    for (var i = 0; i < beats.length; i += 1) {
+      if (beats[i].id === id) return i;
+    }
+    return -1;
+  }
+
+  function savedEpiIndex(saved) {
+    var beats = epilogueBeats();
+    if (!beats.length) return 0;
+    if (saved.epiId) {
+      var byId = epilogueIndexById(saved.epiId);
+      if (byId >= 0) return byId;
+    }
+    var legacy = saved.epi;
+    if (typeof legacy !== 'number' || legacy < 0) return 0;
+    // Old saves stored an index into the unfiltered beat list. Resolve that
+    // beat first, then use the next visible beat so ending-specific scenes
+    // are not skipped.
+    var target = D.epilogue.beats[legacy];
+    if (target) {
+      var targetIndex = epilogueIndexById(target.id);
+      if (targetIndex >= 0) return targetIndex;
+      for (var i = legacy + 1; i < D.epilogue.beats.length; i += 1) {
+        var nextIndex = epilogueIndexById(D.epilogue.beats[i].id);
+        if (nextIndex >= 0) return nextIndex;
+      }
+    }
+    return Math.min(legacy, beats.length - 1);
   }
 
   function resumeGame() {
@@ -945,7 +972,7 @@
     showScreen('vn-game');
     if (saved.phase === 'epilogue' && D.epilogue) {
       state.phase = 'epilogue';
-      epiIndex = saved.epi || 0;
+      epiIndex = savedEpiIndex(saved);
       els.chapter.hidden = true;
       setBg(D.epilogue.bg);
       renderEpiBeat();

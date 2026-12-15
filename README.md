@@ -217,10 +217,10 @@ Halaman unduhan: **`download.html`**
 
 APK terbaru:
 
-- Berkas: [`download/JAKSA-Penjaga-Keadilan-v11.0.3.apk`](download/JAKSA-Penjaga-Keadilan-v11.0.3.apk)
-- Versi: **11.0.3** (`versionCode 53`)
+- Berkas: [`download/JAKSA-Penjaga-Keadilan-v11.0.4.apk`](download/JAKSA-Penjaga-Keadilan-v11.0.4.apk)
+- Versi: **11.0.4** (`versionCode 54`)
 - Minimum Android: **6.0 (API 23)**
-- SHA-256: lihat [`download/JAKSA-Penjaga-Keadilan-v11.0.3.apk.sha256`](download/JAKSA-Penjaga-Keadilan-v11.0.3.apk.sha256)
+- SHA-256: lihat [`download/JAKSA-Penjaga-Keadilan-v11.0.4.apk.sha256`](download/JAKSA-Penjaga-Keadilan-v11.0.4.apk.sha256)
 
 APK saat ini ditandatangani dengan sertifikat debug untuk pengujian. Untuk distribusi publik, gunakan keystore rilis sendiri (lihat bagian **Build APK**).
 
@@ -236,7 +236,7 @@ npm run build:windows
 Hasil build:
 
 ```text
-download/JAKSA-Penjaga-Keadilan-v11.0.3-windows-x64.zip
+download/JAKSA-Penjaga-Keadilan-v11.0.4-windows-x64.zip
 ```
 
 Ekstrak ZIP, lalu jalankan `JAKSA-Penjaga-Keadilan.exe`. Progres permainan disimpan di `localStorage` Electron, dipisahkan per profil pemain. Tautan peraturan eksternal dibuka di browser default.
