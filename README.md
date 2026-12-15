@@ -1,14 +1,14 @@
 # JAKSA: Penjaga Keadilan
 
-Visual novel edukasi interaktif tentang tugas dan fungsi **Kejaksaan Republik Indonesia**. Kamu berperan sebagai jaksa baru di Kejari Nusa Karya dan menelusuri perkara dari karcis pasar sampai dewan bayangan yang mengatur lima benua.
+Visual novel edukasi interaktif tentang tugas dan fungsi **Kejaksaan Republik Indonesia**. Kamu berperan sebagai jaksa baru di Kejari Nusa Karya dan menelusuri perkara dari karcis pasar sampai perang bayangan yang mengatur lima benua.
 
 ![Layar judul JAKSA](docs/screenshots/title.png)
 
 ## Ringkasan
 
-- **285 bab utama** dalam **20 akta**
-- **120 cabang** cerita dan **588 keputusan**
-- **191 akhir berbeda** dan **42 beat epilog**
+- **333 bab utama** dalam **26 akta** dan **5 saga**
+- **144 cabang** cerita dan **660 keputusan**
+- **221 akhir berbeda** dan **50 beat epilog yang tampil**
 - **191 istilah** dalam glosarium dan **21 referensi** hukum
 - Mode **visual novel** dan **mode klasik** berbasis kuis
 - Tersedia versi web, **APK Android offline**, dan **aplikasi desktop Windows portable**
@@ -27,6 +27,22 @@ Lima akta baru (**Bibit Lama**, **Jaringan Akar**, **Konsorsium Lumen**,
 dewan bayangan yang menghubungkan korporasi, utusan asing, dan pejabat paling
 berpengaruh. Cabang baru bisa bergabung kembali ke alur utama, bercabang lagi
 sebelum bergabung, atau berakhir lebih cepat dengan konsekuensi berbeda.
+
+## Saga V: Perang Bayangan
+
+Setelah dewan Lumen terbongkar, protagonis menemukan bahwa jaringan itu hanya
+satu lapisan. Kabel bawah laut dipotong untuk mengganti jalur, kota swasta
+menghapus kewarganegaraan warga, bank bayangan menyerang rupiah, dan deepfake
+mematikan kepercayaan publik. Di balik semuanya berdiri **Dewan Tujuh**: tujuh
+kursi yang menghubungkan korporasi, negara, bank, media, teknologi, intelijen,
+dan jaringan kriminal.
+
+Enam akta baru (**Bara di Perbatasan**, **Kota Tanpa Negara**, **Bank Bayangan**,
+**Perang Tanpa Medan**, **Dewan Tujuh**, dan **Fajar di Atas Dunia**) menaikkan
+taruhan dari pelaku lokal ke perang tanpa medan. Setiap akta memiliki cabang
+berantai: satu cabang bisa membuka cabang lain, bergabung kembali ke alur utama,
+atau berakhir lebih cepat. Pilihan akhir membuka enam akhir berbeda, dari
+tribunal bersama sampai tahta dunia.
 
 > Cerita, nama, tempat, dan peristiwa dalam game ini adalah fiksi untuk edukasi. Game ini bukan produk resmi dan tidak berafiliasi dengan Kejaksaan RI.
 
@@ -75,10 +91,10 @@ Halaman unduhan: **`download.html`**
 
 APK terbaru:
 
-- Berkas: [`download/JAKSA-Penjaga-Keadilan-v4.9.0.apk`](download/JAKSA-Penjaga-Keadilan-v4.9.0.apk)
-- Versi: **4.9.0** (`versionCode 43`)
+- Berkas: [`download/JAKSA-Penjaga-Keadilan-v5.0.0.apk`](download/JAKSA-Penjaga-Keadilan-v5.0.0.apk)
+- Versi: **5.0.0** (`versionCode 44`)
 - Minimum Android: **6.0 (API 23)**
-- SHA-256: lihat [`download/JAKSA-Penjaga-Keadilan-v4.9.0.apk.sha256`](download/JAKSA-Penjaga-Keadilan-v4.9.0.apk.sha256)
+- SHA-256: lihat [`download/JAKSA-Penjaga-Keadilan-v5.0.0.apk.sha256`](download/JAKSA-Penjaga-Keadilan-v5.0.0.apk.sha256)
 
 APK saat ini ditandatangani dengan sertifikat debug untuk pengujian. Untuk distribusi publik, gunakan keystore rilis sendiri (lihat bagian **Build APK**).
 
@@ -94,7 +110,7 @@ npm run build:windows
 Hasil build:
 
 ```text
-download/JAKSA-Penjaga-Keadilan-v4.9.0-windows-x64.zip
+download/JAKSA-Penjaga-Keadilan-v5.0.0-windows-x64.zip
 ```
 
 Ekstrak ZIP, lalu jalankan `JAKSA-Penjaga-Keadilan.exe`. Progres permainan disimpan di `localStorage` Electron, dipisahkan per profil pemain. Tautan peraturan eksternal dibuka di browser default.

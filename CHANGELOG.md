@@ -2,6 +2,43 @@
 
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/).
 
+## [5.0.0] - 2026-12-15
+
+### Ditambahkan
+
+- **Saga V: Perang Bayangan** — enam akta baru (Akta 21–26):
+  **Bara di Perbatasan**, **Kota Tanpa Negara**, **Bank Bayangan**,
+  **Perang Tanpa Medan**, **Dewan Tujuh**, dan **Fajar di Atas Dunia**.
+- **48 bab utama baru** dan **24 cabang baru** dengan struktur bercabang
+  berantai: cabang bisa membuka cabang lain, bergabung kembali ke alur utama,
+  atau berakhir lebih cepat.
+- **30 akhir baru** (6 akhir saga dan 24 akhir cabang) serta **8 beat epilog**
+  khusus Saga V.
+- Lima **saga** eksplisit untuk menata ulang perjalanan karier:
+  Akar Lokal, Jaringan Nasional, Mahkota dan Kekuasaan, Berkas Dunia, dan
+  Perang Bayangan.
+- Lima tokoh baru: Argo Wibisono, Dara Mahendra, Kiara Sen, Bramantyo Adi,
+  dan Arman Aisyah.
+- Pilihan baru di akhir Akta 20 untuk masuk ke Berkas 000: Perang Bayangan.
+
+### Diubah
+
+- Statistik total menjadi **333 bab utama**, **144 cabang**, **660 keputusan**,
+  **26 akta**, **5 saga**, dan **221 akhir berbeda**.
+- Judul bab kini menampilkan nama saga di samping akta.
+- Kenaikan peran protagonis dirapikan dari Ajun Jaksa sampai Jaksa Agung,
+  lalu diperluas ke mandat darurat, kedaulatan data, ekonomi global, krisis
+  nasional, konstitusi dunia, dan arsitek keadilan dunia.
+
+### Diperbaiki
+
+- Semua target `next`, `after`, dan `end` baru divalidasi; tidak ada target
+  yang menggantung.
+- Cabang berantai memakai target eksplisit agar tidak muncul ganda di daftar
+  cabang otomatis.
+- Epilog lama tetap utuh; beat Saga V hanya muncul saat flag `saga3_final`
+  aktif.
+
 ## [4.9.0] - 2026-12-09
 
 ### Ditambahkan

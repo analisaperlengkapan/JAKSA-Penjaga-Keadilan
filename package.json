@@ -1,7 +1,7 @@
 {
   "name": "jaksa-penjaga-keadilan",
   "productName": "JAKSA Penjaga Keadilan",
-  "version": "4.9.0",
+  "version": "5.0.0",
   "private": true,
   "description": "Visual novel edukasi tentang tugas dan fungsi Kejaksaan Republik Indonesia.",
   "main": "desktop/main.js",

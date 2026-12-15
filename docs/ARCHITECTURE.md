@@ -57,6 +57,24 @@ dengan `end` yang menunjuk ke `VN_DATA.end.endings`. Akhir saga baru berada di
 awal array `endings` agar dicek sebelum akhir lama ketika flag `saga2_final`
 aktif.
 
+## Saga V dan cabang berantai
+
+Akta 21–26 (`id` bab 2000–2047) adalah lanjutan setelah bab 1039. Bab 1039
+memiliki pilihan tambahan untuk masuk ke `2000` dengan flag `saga3_enter` dan
+`saga2_final`, sehingga epilog Saga II tetap tampil bersama epilog Saga V.
+
+`VN_DATA.sagas` menyimpan lima kelompok besar dan setiap entri `VN_DATA.acts`
+memiliki properti `saga`. Kartu bab menampilkan nama saga di samping akta.
+Cabang Saga V berada pada `id` 2100–2123 dan disusun sebagai enam rantai:
+setiap rantai punya empat cabang, dan tiap cabang bisa membuka cabang
+berikutnya, bergabung ke bab utama, atau berakhir lebih cepat.
+
+Cabang pertama dalam setiap rantai muncul otomatis lewat `after`. Cabang
+berikutnya dituju lewat `next` eksplisit sehingga tidak muncul ganda di daftar
+cabang otomatis. Semua target gabung bergerak maju ke bab utama setelah titik
+cabang. Akhir Saga V berada di awal array `endings` dan memakai flag
+`saga3_final`; beat epilog Saga V memakai `requires: "saga3_final"`.
+
 ## Profil pemain dan skema save
 
 Profil disimpan di `localStorage` dengan kunci `jaksa.profiles.v1`:

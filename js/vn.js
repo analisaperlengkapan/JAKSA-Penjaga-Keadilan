@@ -38,7 +38,8 @@
     visitedMain: [],
     seenCast: [],
     optionOrders: {},
-    outcomeOption: null
+    outcomeOption: null,
+    pendingEnding: null
   };
   var epiIndex = 0;
   var typing = false;
@@ -57,6 +58,14 @@
   function castOf(key) { return D.cast[key] || D.cast.narrator; }
   function choicesOf(ch) { return ch.choices || (ch.choice ? [ch.choice] : []); }
   function mainChapters() { return D.chapters.filter(function (ch) { return !ch.branch; }); }
+  function sagaOf(ch) {
+    var act = D.acts && D.acts[(ch.act || 1) - 1];
+    return act && D.sagas ? D.sagas[(act.saga || 1) - 1] : null;
+  }
+  function difficultyOf(ch) {
+    var act = D.acts && D.acts[(ch.act || 1) - 1];
+    return act && act.difficulty;
+  }
   function indexOfChapter(id) {
     for (var i = 0; i < D.chapters.length; i += 1) if (D.chapters[i].id === id) return i;
     return -1;
@@ -201,7 +210,8 @@
         phase: state.phase,
         beat: state.beat,
         decision: state.decision,
-        epi: epiIndex
+        epi: epiIndex,
+        pendingEnding: state.pendingEnding
       }));
       return true;
     } catch (e) {
@@ -552,7 +562,8 @@
         renderEpiBeat();
         return;
       }
-      endGame();
+      endGame(state.pendingEnding);
+      state.pendingEnding = null;
       return;
     }
     if (state.phase !== 'dialogue') return;
@@ -666,7 +677,7 @@
     var targetChapter = target != null ? D.chapters[indexOfChapter(target)] : null;
     var nextMain = mainChapters()[mainIndexById(currentMainId()) + 1];
     var nextLabel = more ? 'Lanjut ke Keputusan ' + (state.decision + 2) :
-      endId ? 'Tamat Lebih Cepat' :
+      endId ? (opt.epilogue ? 'Baca Epilog' : 'Tamat Lebih Cepat') :
       targetChapter ? (targetChapter.branch ? 'Masuk Cabang' : 'Gabung ke Bab ' + pad(mainNumber(target))) :
       lastMain || !nextMain ? 'Baca Epilog' : 'Lanjut ke Bab ' + pad(mainNumber(nextMain.id));
     var explicitBranch = !!(targetChapter && targetChapter.branch);
@@ -683,7 +694,7 @@
     $('vn-next').onclick = function () {
       soundClick();
       if (more) nextDecision();
-      else if (endId) endGame(endId);
+      else if (endId) { if (opt.epilogue) { state.pendingEnding = endId; startEpilogue(); } else endGame(endId); }
       else if (target != null) nextChapter(target);
       else if (lastMain) startEpilogue();
       else nextChapter();
@@ -741,7 +752,7 @@
     els.chapter.hidden = false;
     els.chapter.innerHTML =
       '<article class="vn-chapter-card' + (ch.branch ? ' vn-chapter-branch' : '') + '">' +
-        '<p class="vn-kicker">' + (ch.branch ? 'Cabang Cerita · Akta ' + pad(ch.act || 1) + ' · Setelah Bab ' + pad(mainNumber(ch.after || 1)) : 'Akta ' + pad(ch.act || 1) + ' · ' + ((D.acts && D.acts[ch.act - 1]) ? D.acts[ch.act - 1].title : 'Perjalanan') + ' — Bab ' + pad(mainNumber(ch.id)) + ' dari ' + pad(mainChapters().length)) + '</p>' +
+        '<p class="vn-kicker">' + (ch.branch ? (sagaOf(ch) ? sagaOf(ch).title + ' · ' : '') + 'Cabang Cerita · Akta ' + pad(ch.act || 1) + ' · Setelah Bab ' + pad(mainNumber(ch.after || 1)) : (sagaOf(ch) ? sagaOf(ch).title + ' · ' : '') + 'Akta ' + pad(ch.act || 1) + ' · ' + ((D.acts && D.acts[ch.act - 1]) ? D.acts[ch.act - 1].title : 'Perjalanan') + ' — Bab ' + pad(mainNumber(ch.id)) + ' dari ' + pad(mainChapters().length)) + '</p>' +
         (ch.branch ? '<p class="vn-branch-tag">Cabang</p>' : '') +
         '<h2>' + ch.title + '</h2>' +
         '<p class="vn-chapter-place">' + ch.place + '</p>' +
@@ -751,6 +762,7 @@
         (ch.poac ? '<p class="vn-chapter-focus"><span>POAC</span>' + ch.poac + '</p>' : '') +
         (ch.classic ? '<p class="vn-chapter-focus"><span>Lensa Klasik</span>' + ch.classic + '</p>' : '') +
         '<p class="vn-chapter-focus"><span>Fokus</span>' + ch.focus + '</p>' +
+        (difficultyOf(ch) ? '<p class="vn-chapter-focus"><span>Tingkat</span>' + difficultyOf(ch) + '</p>' : '') +
         (ch.branch ? '<p class="vn-branch-note">Cabang ini bisa bergabung kembali ke alur utama, bercabang lagi, atau berakhir lebih cepat.</p>' : '') +
         '<button class="vn-btn vn-btn-gold" id="vn-begin" type="button">Buka ' + (ch.branch ? 'Cabang' : 'Bab') + '</button>' +
       '</article>';
@@ -807,7 +819,7 @@
     clearAuto();
     lastSpeaker = null;
     lastDotKey = '';
-    state = { chapter: 0, beat: 0, decision: 0, score: 0, integrity: 60, leadership: 50, phase: 'chapter', notes: [], log: [], flags: [], visitedMain: [], seenCast: [], optionOrders: {}, outcomeOption: null };
+    state = { chapter: 0, beat: 0, decision: 0, score: 0, integrity: 60, leadership: 50, phase: 'chapter', notes: [], log: [], flags: [], visitedMain: [], seenCast: [], optionOrders: {}, outcomeOption: null, pendingEnding: null };
     showScreen('vn-game');
     showChapterCard();
   }
@@ -832,7 +844,8 @@
       visitedMain: saved.visitedMain || [],
       seenCast: saved.seenCast || [],
       optionOrders: saved.optionOrders || {},
-      outcomeOption: saved.outcomeOption
+      outcomeOption: saved.outcomeOption,
+      pendingEnding: saved.pendingEnding || null
     };
     var ch = D.chapters[state.chapter];
     showScreen('vn-game');
