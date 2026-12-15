@@ -5447,7 +5447,11 @@
       var btn = document.getElementById('final-' + arc.id);
       if (btn) btn.onclick = function () { Sound.click(); openStory(arc.id); };
     });
-    document.getElementById('final-print').onclick = function () { Sound.click(); window.print(); };
+    document.getElementById('final-print').onclick = function () {
+      Sound.click();
+      if (window.JaksaAndroid && typeof window.JaksaAndroid.printPage === 'function') window.JaksaAndroid.printPage();
+      else window.print();
+    };
     document.getElementById('final-replay').onclick = function () { Sound.click(); confirmReset(); };
     var prestigeBtn = document.getElementById('final-prestige');
     if (prestigeBtn) prestigeBtn.onclick = function () { Sound.click(); confirmPrestige(); };

@@ -40,8 +40,8 @@ Visual novel edukasi interaktif tentang tugas dan fungsi **Kejaksaan Republik In
 Buka `index.html` melalui server statis. Jangan membuka file langsung dengan `file://`, karena penyimpanan lokal dan beberapa fitur browser memerlukan origin HTTP.
 
 ```bash
-python3 -m http.server 8000
-# lalu buka http://localhost:8000
+python3 -m http.server 8000 --bind 127.0.0.1
+# lalu buka http://127.0.0.1:8000
 ```
 
 Atau gunakan skrip yang disediakan:
@@ -50,16 +50,20 @@ Atau gunakan skrip yang disediakan:
 ./scripts/serve.sh 8000
 ```
 
+Skrip hanya mendengarkan localhost. Untuk menguji dari perangkat lain di jaringan
+tepercaya, set `JAKSA_HOST=0.0.0.0` secara sadar; jangan buka server ke jaringan
+publik karena folder repositori dapat memuat konfigurasi lokal.
+
 ### Versi Android
 
 Halaman unduhan: **`download.html`**
 
 APK terbaru:
 
-- Berkas: [`download/JAKSA-Penjaga-Keadilan-v4.8.0.apk`](download/JAKSA-Penjaga-Keadilan-v4.8.0.apk)
-- Versi: **4.8.0** (`versionCode 41`)
+- Berkas: [`download/JAKSA-Penjaga-Keadilan-v4.8.1.apk`](download/JAKSA-Penjaga-Keadilan-v4.8.1.apk)
+- Versi: **4.8.1** (`versionCode 42`)
 - Minimum Android: **6.0 (API 23)**
-- SHA-256: lihat [`download/JAKSA-Penjaga-Keadilan-v4.8.0.apk.sha256`](download/JAKSA-Penjaga-Keadilan-v4.8.0.apk.sha256)
+- SHA-256: lihat [`download/JAKSA-Penjaga-Keadilan-v4.8.1.apk.sha256`](download/JAKSA-Penjaga-Keadilan-v4.8.1.apk.sha256)
 
 APK saat ini ditandatangani dengan sertifikat debug untuk pengujian. Untuk distribusi publik, gunakan keystore rilis sendiri (lihat bagian **Build APK**).
 
@@ -75,7 +79,7 @@ npm run build:windows
 Hasil build:
 
 ```text
-download/JAKSA-Penjaga-Keadilan-v4.8.0-windows-x64.zip
+download/JAKSA-Penjaga-Keadilan-v4.8.1-windows-x64.zip
 ```
 
 Ekstrak ZIP, lalu jalankan `JAKSA-Penjaga-Keadilan.exe`. Progres permainan disimpan di `localStorage` Electron, dipisahkan per profil pemain. Tautan peraturan eksternal dibuka di browser default.

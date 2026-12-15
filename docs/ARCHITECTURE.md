@@ -134,6 +134,10 @@ Node.js 20+ dan Python 3.
 
 - `MainActivity` memuat `https://appassets.androidplatform.net/assets/www/index.html`.
 - `shouldInterceptRequest()` membaca berkas dari folder `assets/www`.
+- `JaksaAndroid.printPage()` menjembatani tombol **Cetak / Simpan PDF** ke
+  `PrintManager` Android.
+- Navigasi ke luar `appassets.androidplatform.net` dibuka di aplikasi lain,
+  sehingga bridge JavaScript tetap hanya tersedia untuk aset lokal.
 - `android/app/build.gradle` memiliki task `syncWebAssets` yang menyalin
   `index.html`, `classic.html`, `vn.html`, `*.css`, dan `js/**` dari root
   repositori ke `app/build/generated/webAssets/www` sebelum packaging.

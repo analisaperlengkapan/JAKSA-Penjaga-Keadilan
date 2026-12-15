@@ -1,14 +1,19 @@
 package id.edukasi.jaksa;
 
 import android.app.Activity;
+import android.content.Intent;
 import android.graphics.Color;
 import android.graphics.PorterDuff;
 import android.net.Uri;
 import android.os.Bundle;
+import android.print.PrintAttributes;
+import android.print.PrintDocumentAdapter;
+import android.print.PrintManager;
 import android.view.Gravity;
 import android.view.View;
 import android.view.ViewGroup;
 import android.view.WindowManager;
+import android.webkit.JavascriptInterface;
 import android.webkit.WebChromeClient;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebResourceResponse;
@@ -81,9 +86,20 @@ public class MainActivity extends Activity {
         settings.setMixedContentMode(WebSettings.MIXED_CONTENT_NEVER_ALLOW);
         settings.setCacheMode(WebSettings.LOAD_NO_CACHE);
         WebView.setWebContentsDebuggingEnabled(false);
+        webView.addJavascriptInterface(new PrintBridge(), "JaksaAndroid");
 
         webView.setWebChromeClient(new WebChromeClient());
         webView.setWebViewClient(new WebViewClient() {
+            @Override
+            public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
+                return handleNavigation(request.getUrl());
+            }
+
+            @Override
+            public boolean shouldOverrideUrlLoading(WebView view, String url) {
+                return handleNavigation(Uri.parse(url));
+            }
+
             @Override
             public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest request) {
                 Uri uri = request.getUrl();
@@ -113,6 +129,38 @@ public class MainActivity extends Activity {
                 progress.setVisibility(View.GONE);
             }
         });
+    }
+
+    private boolean handleNavigation(Uri uri) {
+        if (uri == null) return true;
+        if (ASSET_HOST.equals(uri.getHost()) || "about".equals(uri.getScheme())) return false;
+        try {
+            startActivity(new Intent(Intent.ACTION_VIEW, uri));
+        } catch (Exception ignored) {
+            // Tidak ada aplikasi yang bisa membuka tautan ini.
+        }
+        return true;
+    }
+
+    private void printCurrentPage() {
+        if (webView == null) return;
+        PrintManager printManager = (PrintManager) getSystemService(PRINT_SERVICE);
+        if (printManager == null) return;
+        String jobName = getString(R.string.app_name) + " - Rapor Karier";
+        PrintDocumentAdapter adapter = webView.createPrintDocumentAdapter(jobName);
+        printManager.print(jobName, adapter, new PrintAttributes.Builder().build());
+    }
+
+    private class PrintBridge {
+        @JavascriptInterface
+        public void printPage() {
+            runOnUiThread(new Runnable() {
+                @Override
+                public void run() {
+                    printCurrentPage();
+                }
+            });
+        }
     }
 
     private static String mimeType(String path) {

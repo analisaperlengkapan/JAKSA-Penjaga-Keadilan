@@ -33035,7 +33035,7 @@ window.VN_DATA = {
               ],
               "outcome": "Temuan digabungkan ke berkas utama. Jalur kembali terbuka.",
               "why": "Cabang yang baik tidak harus berakhir; ia bisa memperkuat jalur utama.",
-              "next": 455
+              "next": 457
             },
             {
               "label": "Masuk lebih dalam ke jalur ini.",
@@ -33112,7 +33112,7 @@ window.VN_DATA = {
               ],
               "outcome": "Temuan digabungkan. Berkas utama menjadi lebih kuat.",
               "why": "Cabang yang bergabung kembali membawa bukti baru tanpa kehilangan prosedur.",
-              "next": 455
+              "next": 457
             },
             {
               "label": "Hadapi risiko dengan prosedur dan dokumentasi lengkap.",
@@ -33124,7 +33124,7 @@ window.VN_DATA = {
               ],
               "outcome": "Risiko dihadapi dengan prosedur. Berkas tetap hidup.",
               "why": "Keberanian tanpa prosedur hanya menambah korban.",
-              "next": 455
+              "next": 457
             },
             {
               "label": "Serahkan pada jalan pintas dan tutup cabang.",
@@ -33190,7 +33190,7 @@ window.VN_DATA = {
               ],
               "outcome": "Temuan digabungkan ke berkas utama. Jalur kembali terbuka.",
               "why": "Cabang yang baik tidak harus berakhir; ia bisa memperkuat jalur utama.",
-              "next": 459
+              "next": 461
             },
             {
               "label": "Masuk lebih dalam ke jalur ini.",
@@ -33267,7 +33267,7 @@ window.VN_DATA = {
               ],
               "outcome": "Temuan digabungkan. Berkas utama menjadi lebih kuat.",
               "why": "Cabang yang bergabung kembali membawa bukti baru tanpa kehilangan prosedur.",
-              "next": 459
+              "next": 461
             },
             {
               "label": "Hadapi risiko dengan prosedur dan dokumentasi lengkap.",
@@ -33279,7 +33279,7 @@ window.VN_DATA = {
               ],
               "outcome": "Risiko dihadapi dengan prosedur. Berkas tetap hidup.",
               "why": "Keberanian tanpa prosedur hanya menambah korban.",
-              "next": 459
+              "next": 461
             },
             {
               "label": "Serahkan pada jalan pintas dan tutup cabang.",

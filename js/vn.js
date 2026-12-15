@@ -13,7 +13,11 @@
         (choice.options || []).forEach(function (opt) { if (opt.next != null) targeted[opt.next] = true; });
       });
     });
-    D.chapters.forEach(function (c) { if (c.branch && !targeted[c.id]) branchEntries[c.after] = c; });
+    D.chapters.forEach(function (c) {
+      if (!c.branch || targeted[c.id]) return;
+      if (!branchEntries[c.after]) branchEntries[c.after] = [];
+      branchEntries[c.after].push(c);
+    });
   })();
 
   var SAVE_KEY = 'jaksa.vn.v2';
@@ -33,7 +37,8 @@
     flags: [],
     visitedMain: [],
     seenCast: [],
-    optionOrders: {}
+    optionOrders: {},
+    outcomeOption: null
   };
   var epiIndex = 0;
   var typing = false;
@@ -42,6 +47,7 @@
   var autoEnabled = false;
   var autoTimer = null;
   var resumeAutoAfterPause = false;
+  var pauseSaveFailed = false;
   var lastSpeaker = null;
   var lastDotKey = '';
   var modalTab = 'notes';
@@ -151,7 +157,9 @@
     quickSave: $('vn-quick-save'),
     pause: $('vn-pause'),
     pauseCard: $('vn-pause-card'),
+    pauseTitle: $('vn-pause-title'),
     pauseCopy: $('vn-pause-copy'),
+    pauseHint: $('vn-pause-hint'),
     pauseExit: $('vn-pause-exit'),
     pauseResume: $('vn-pause-resume'),
     modal: $('vn-modal'),
@@ -189,12 +197,16 @@
         visitedMain: state.visitedMain,
         seenCast: state.seenCast,
         optionOrders: state.optionOrders,
+        outcomeOption: state.outcomeOption,
         phase: state.phase,
         beat: state.beat,
         decision: state.decision,
         epi: epiIndex
       }));
-    } catch (e) { /* penyimpanan lokal bisa diblokir */ }
+      return true;
+    } catch (e) {
+      return false;
+    }
   }
 
   function loadSave() {
@@ -210,6 +222,7 @@
       if (!Array.isArray(saved.visitedMain)) saved.visitedMain = [];
       if (!Array.isArray(saved.seenCast)) saved.seenCast = [];
       if (!saved.optionOrders || typeof saved.optionOrders !== 'object') saved.optionOrders = {};
+      if (typeof saved.outcomeOption !== 'number') saved.outcomeOption = null;
       return saved;
     } catch (e) { return null; }
   }
@@ -223,11 +236,15 @@
     autoTimer = null;
   }
 
+  function overlayOpen() {
+    return !els.pause.hidden || !els.modal.hidden;
+  }
+
   function scheduleAuto() {
     clearAuto();
-    if (!autoEnabled || (state.phase !== 'dialogue' && state.phase !== 'epilogue') || typing) return;
+    if (!autoEnabled || overlayOpen() || (state.phase !== 'dialogue' && state.phase !== 'epilogue') || typing) return;
     autoTimer = setTimeout(function () {
-      if (autoEnabled && (state.phase === 'dialogue' || state.phase === 'epilogue')) advance();
+      if (autoEnabled && !overlayOpen() && (state.phase === 'dialogue' || state.phase === 'epilogue')) advance();
     }, 1500);
   }
 
@@ -511,6 +528,7 @@
     var beats = beatsOf(ch);
     var beat = beats[state.beat] || beats[beats.length - 1];
     state.phase = 'dialogue';
+    state.outcomeOption = null;
     clearAuto();
     els.chapter.hidden = true;
     els.stage.hidden = false;
@@ -525,6 +543,7 @@
   }
 
   function advance() {
+    if (overlayOpen()) return;
     clearAuto();
     if (state.phase === 'epilogue') {
       if (typing) { finishTyping(); return; }
@@ -552,6 +571,7 @@
     var choices = choicesOf(ch);
     var choice = currentChoice();
     state.phase = 'choice';
+    state.outcomeOption = null;
     setAuto(false);
     els.stage.hidden = false;
     els.chapter.hidden = true;
@@ -613,8 +633,23 @@
     addFlags(opt.flags);
     if (state.notes.indexOf(ch.id) === -1) state.notes.push(ch.id);
     pushLog('outcome', opt.label + ' — ' + opt.outcome);
+    state.outcomeOption = index;
     state.phase = 'outcome';
+    save();
+    renderOutcome(index);
+  }
+
+  function renderOutcome(index) {
+    var ch = D.chapters[state.chapter];
+    var choice = choicesOf(ch)[state.decision];
+    var opt = choice && choice.options ? choice.options[index] : null;
+    if (!opt) return false;
+    state.phase = 'outcome';
+    state.outcomeOption = index;
+    els.stage.hidden = false;
+    els.chapter.hidden = true;
     els.choice.hidden = true;
+    els.continueHint.hidden = true;
     renderPortrait('narrator');
     els.nameplate.textContent = 'Catatan Berkas';
     els.nameplate.classList.remove('is-narration');
@@ -634,13 +669,16 @@
       endId ? 'Tamat Lebih Cepat' :
       targetChapter ? (targetChapter.branch ? 'Masuk Cabang' : 'Gabung ke Bab ' + pad(mainNumber(target))) :
       lastMain || !nextMain ? 'Baca Epilog' : 'Lanjut ke Bab ' + pad(mainNumber(nextMain.id));
-    var branchEntry = !ch.branch && !more && !target && !endId ? branchEntries[ch.id] : null;
+    var explicitBranch = !!(targetChapter && targetChapter.branch);
+    var branches = !ch.branch && !more && !endId && !explicitBranch ? (branchEntries[ch.id] || []) : [];
     els.outcome.innerHTML =
       '<p class="vn-outcome-label">Catatan Hukum</p>' +
       '<p class="vn-outcome-why">' + opt.why + '</p>' +
       '<div class="vn-outcome-actions">' +
       '<button class="vn-btn vn-btn-gold" id="vn-next" type="button">' + nextLabel + '</button>' +
-      (branchEntry ? '<button class="vn-btn" id="vn-branch" type="button">Buka Cabang · ' + branchEntry.title + '</button>' : '') +
+      branches.map(function (branch) {
+        return '<button class="vn-btn" type="button" data-branch="' + branch.id + '">Buka Cabang · ' + branch.title + '</button>';
+      }).join('') +
       '</div>';
     $('vn-next').onclick = function () {
       soundClick();
@@ -650,13 +688,18 @@
       else if (lastMain) startEpilogue();
       else nextChapter();
     };
-    if (branchEntry) {
-      $('vn-branch').onclick = function () { soundClick(); nextChapter(branchEntry.id); };
-    }
+    Array.prototype.forEach.call(els.outcome.querySelectorAll('[data-branch]'), function (btn) {
+      btn.onclick = function () {
+        soundClick();
+        nextChapter(parseInt(btn.dataset.branch, 10));
+      };
+    });
     updateHud();
+    return true;
   }
 
   function nextDecision() {
+    state.outcomeOption = null;
     state.decision += 1;
     state.phase = 'choice';
     showChoice();
@@ -678,6 +721,7 @@
     state.chapter = idx;
     state.beat = 0;
     state.decision = 0;
+    state.outcomeOption = null;
     state.phase = 'chapter';
     showChapterCard();
   }
@@ -687,6 +731,7 @@
     state.phase = 'chapter';
     state.beat = 0;
     state.decision = 0;
+    state.outcomeOption = null;
     setBg(ch.bg);
     save();
     updateHud();
@@ -721,6 +766,7 @@
     els.chapter.hidden = true;
     state.phase = 'dialogue';
     state.beat = 0;
+    state.outcomeOption = null;
     renderBeat();
   }
 
@@ -730,6 +776,7 @@
     clearAuto();
     epiIndex = 0;
     state.phase = 'epilogue';
+    state.outcomeOption = null;
     setBg(D.epilogue.bg);
     els.chapter.hidden = true;
     els.choice.hidden = true;
@@ -742,6 +789,7 @@
   function renderEpiBeat() {
     var beats = epilogueBeats();
     var beat = beats[epiIndex] || beats[beats.length - 1];
+    state.outcomeOption = null;
     els.continueHint.hidden = false;
     renderPortrait(beat.who);
     typeText(beat.text);
@@ -751,13 +799,15 @@
   }
 
   function startNew() {
+    var saved = loadSave();
+    if (saved && !window.confirm('Mulai Bab 1 akan menghapus progres tersimpan. Lanjutkan?')) return;
     soundClick();
     clearInterval(typeTimer);
     typing = false;
     clearAuto();
     lastSpeaker = null;
     lastDotKey = '';
-    state = { chapter: 0, beat: 0, decision: 0, score: 0, integrity: 60, leadership: 50, phase: 'chapter', notes: [], log: [], flags: [], visitedMain: [], seenCast: [], optionOrders: {} };
+    state = { chapter: 0, beat: 0, decision: 0, score: 0, integrity: 60, leadership: 50, phase: 'chapter', notes: [], log: [], flags: [], visitedMain: [], seenCast: [], optionOrders: {}, outcomeOption: null };
     showScreen('vn-game');
     showChapterCard();
   }
@@ -781,7 +831,8 @@
       flags: saved.flags || [],
       visitedMain: saved.visitedMain || [],
       seenCast: saved.seenCast || [],
-      optionOrders: saved.optionOrders || {}
+      optionOrders: saved.optionOrders || {},
+      outcomeOption: saved.outcomeOption
     };
     var ch = D.chapters[state.chapter];
     showScreen('vn-game');
@@ -794,8 +845,17 @@
       updateHud();
       return;
     }
+    if (ch && saved.phase === 'outcome' && typeof saved.outcomeOption === 'number') {
+      els.chapter.hidden = true;
+      setBg(ch.bg);
+      if (renderOutcome(saved.outcomeOption)) {
+        updateHud();
+        return;
+      }
+    }
     if (ch && saved.phase === 'choice' && state.decision < choicesOf(ch).length) {
       state.phase = 'choice';
+      state.outcomeOption = null;
       els.chapter.hidden = true;
       setBg(ch.bg);
       showChoice();
@@ -804,6 +864,7 @@
     }
     if (ch && saved.phase === 'dialogue' && state.beat > 0 && state.beat < beatsOf(ch).length) {
       state.phase = 'dialogue';
+      state.outcomeOption = null;
       els.chapter.hidden = true;
       setBg(ch.bg);
       renderBeat();
@@ -816,27 +877,37 @@
   }
 
   function openPause() {
-    save();
+    var stored = save();
+    pauseSaveFailed = !stored;
     resumeAutoAfterPause = autoEnabled;
     clearAuto();
     var ch = D.chapters[state.chapter];
     var where = '';
     if (state.phase === 'epilogue') where = 'Epilog';
     else if (ch) where = (ch.branch ? 'Cabang setelah Bab ' + pad(mainNumber(ch.after || 1)) : 'Bab ' + pad(mainNumber(ch.id))) + ' · ' + ch.title;
-    els.pauseCopy.textContent = 'Progres tersimpan otomatis di perangkat ini.' + (where ? ' Posisi terakhir: ' + where + '.' : '');
+    els.pauseTitle.textContent = stored ? 'Progresmu aman' : 'Penyimpanan diblokir';
+    els.pauseCopy.textContent = stored
+      ? 'Progres tersimpan otomatis di perangkat ini.' + (where ? ' Posisi terakhir: ' + where + '.' : '')
+      : 'Browser memblokir penyimpanan lokal. Progres ini belum tersimpan; jangan tutup tab sebelum menyelesaikan bab.';
+    els.pauseHint.innerHTML = stored
+      ? 'Saat kembali, pilih <strong>Lanjutkan Bab</strong> di layar judul. Menutup tab juga tidak menghapus progres.'
+      : 'Jika kamu keluar sekarang, progres terakhir akan hilang.';
+    els.pauseExit.textContent = stored ? 'Simpan & Keluar ke Judul' : 'Keluar tanpa simpan';
     els.pause.hidden = false;
     els.pauseCard.focus();
   }
 
   function closePause(restoreFocus, resumeAuto) {
     els.pause.hidden = true;
+    pauseSaveFailed = false;
     if (resumeAuto !== false && resumeAutoAfterPause) scheduleAuto();
     resumeAutoAfterPause = false;
     if (restoreFocus !== false && els.quickSave) els.quickSave.focus();
   }
 
-  function exitToTitle() {
-    save();
+  function exitToTitle(force) {
+    var stored = save();
+    if (!stored && !force && !window.confirm('Progres tidak dapat disimpan. Keluar tanpa menyimpan?')) return;
     closePause(false, false);
     setAuto(false);
     clearInterval(typeTimer);
@@ -991,7 +1062,7 @@
 
   function closeCodex() {
     els.modal.hidden = true;
-    if (autoEnabled && state.phase === 'dialogue') scheduleAuto();
+    if (autoEnabled && (state.phase === 'dialogue' || state.phase === 'epilogue')) scheduleAuto();
   }
 
   function setupTitle() {
@@ -1020,11 +1091,11 @@
   });
   els.saveBtn.addEventListener('click', function () {
     soundClick();
-    save();
+    var stored = save();
     var old = els.saveBtn.textContent;
-    els.saveBtn.textContent = 'Tersimpan';
-    els.saveBtn.classList.add('is-on');
-    setTimeout(function () { els.saveBtn.textContent = old; els.saveBtn.classList.remove('is-on'); }, 1400);
+    els.saveBtn.textContent = stored ? 'Tersimpan' : 'Gagal simpan';
+    els.saveBtn.classList.toggle('is-on', stored);
+    setTimeout(function () { els.saveBtn.textContent = old; els.saveBtn.classList.remove('is-on'); }, 1800);
   });
   els.exitBtn.addEventListener('click', function () {
     soundClick();
@@ -1036,7 +1107,7 @@
   });
   els.pauseExit.addEventListener('click', function () {
     soundClick();
-    exitToTitle();
+    exitToTitle(pauseSaveFailed);
   });
   els.pauseResume.addEventListener('click', function () {
     soundClick();
@@ -1084,6 +1155,7 @@
       return;
     }
     if (e.key !== 'Enter' && e.key !== ' ') return;
+    if (e.target && e.target.closest && e.target.closest('button, a[href], input, textarea, select')) return;
     if (state.phase !== 'dialogue' && state.phase !== 'epilogue') return;
     e.preventDefault();
     soundClick();
