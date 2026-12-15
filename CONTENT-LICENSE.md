@@ -18,7 +18,7 @@ Teks lengkap lisensi: <https://creativecommons.org/licenses/by-nc-sa/4.0/legalco
 ## Pengecualian
 
 - **Kode sumber** (HTML, CSS, JavaScript, Gradle, dan Java) memakai lisensi
-  **MIT**; lihat [`LICENSE`](LICENSE).
+  **Apache License 2.0**; lihat [`LICENSE`](LICENSE) dan [`NOTICE`](NOTICE).
 - **Teks peraturan, putusan, dan dokumen hukum** yang dirujuk tetap milik
   penerbit resmi masing-masing dan tidak dilisensikan ulang oleh proyek ini.
 - Nama dan lambang institusi negara tidak diklaim sebagai milik proyek.

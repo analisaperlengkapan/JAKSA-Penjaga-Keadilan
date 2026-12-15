@@ -12,7 +12,7 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/).
 - Keterangan autosave di layar judul dan tombol **Lanjutkan Bab**.
 - Autosave pada epilog, pilihan, dan saat tab/aplikasi ditutup.
 - Pause otomatis saat dialog simpan terbuka; auto-play lanjut setelah ditutup.
-- Dokumentasi repositori, lisensi, CI build APK, dan skrip build.
+- Dokumentasi repositori, lisensi kode Apache-2.0, CI build APK, dan skrip build.
 
 ### Diperbaiki
 

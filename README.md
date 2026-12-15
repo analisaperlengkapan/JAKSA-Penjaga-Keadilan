@@ -90,7 +90,8 @@ APK saat ini ditandatangani dengan sertifikat debug untuk pengujian. Untuk distr
 │   └── build-apk.sh           # Build + salin APK + checksum
 ├── .github/workflows/         # CI build APK
 ├── README.md
-├── LICENSE                    # Lisensi kode (MIT)
+├── LICENSE                    # Lisensi kode (Apache-2.0)
+├── NOTICE                     # Atribusi kode
 └── CONTENT-LICENSE.md         # Lisensi naskah dan aset cerita
 ```
 
@@ -168,7 +169,7 @@ Tautan resmi tersedia di menu **Berkas → Referensi** pada game. Teks peraturan
 
 ## Lisensi
 
-- **Kode sumber:** MIT — lihat [`LICENSE`](LICENSE).
+- **Kode sumber:** Apache License 2.0 — lihat [`LICENSE`](LICENSE) dan [`NOTICE`](NOTICE).
 - **Naskah cerita, karakter, dunia fiksi, dan aset visual:** CC BY-NC-SA 4.0 — lihat [`CONTENT-LICENSE.md`](CONTENT-LICENSE.md).
 - **Teks peraturan dan dokumen hukum:** hak dan kewenangan tetap pada penerbit resmi masing-masing.
 
