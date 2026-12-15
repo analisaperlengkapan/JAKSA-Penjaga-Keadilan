@@ -2,10 +2,16 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
 
+const dataSource = fs.readFileSync(new URL('../js/vn-data.js', import.meta.url), 'utf8');
+const engineSource = fs.readFileSync(new URL('../js/vn.js', import.meta.url), 'utf8');
 const context = { window: {} };
 vm.createContext(context);
-vm.runInContext(fs.readFileSync(new URL('../js/vn-data.js', import.meta.url), 'utf8'), context);
+vm.runInContext(dataSource, context);
 const D = context.window.VN_DATA;
+
+assert.match(engineSource, /endingScale: state\.endingScale/, 'save() must persist the ending scale');
+assert.match(engineSource, /function savedEndingScale/, 'resume must recover legacy ending scales');
+assert.match(engineSource, /endingScale: savedEndingScale\(saved\)/, 'resume must use the recovered ending scale');
 
 const byId = new Map(D.chapters.map((chapter, index) => [chapter.id, index]));
 const main = D.chapters.filter((chapter) => !chapter.branch);

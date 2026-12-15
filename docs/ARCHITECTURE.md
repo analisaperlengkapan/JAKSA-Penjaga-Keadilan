@@ -303,6 +303,15 @@ kapasitasnya lebih besar dan tidak ikut terkirim pada setiap request HTTP.
 Saat berpindah profil, halaman dimuat ulang. Flag `isSwitching()` mencegah
 handler `pagehide` menyimpan state game lama ke profil yang baru dipilih.
 
+Objek save visual novel menyimpan `endingScale` bersama posisi bab, skor,
+integritas, kepemimpinan, catatan, flag, dan pilihan hasil. Saat melanjutkan,
+`savedEndingScale()` memakai nilai tersimpan itu. Untuk simpanan lama yang belum
+memiliki properti tersebut, fungsi itu memulihkan skala dari pilihan suksesi
+Meja Agung yang dipilih; bila save berada di tengah epilog dan
+`outcomeOption` sudah dikosongkan, satu-satunya opsi ber-`endingScale` pada
+keputusan itu dipakai. Dengan begitu, **Penjaga Keadilan** tetap stabil setelah
+Simpan & Keluar.
+
 ```json
 {
   "chapter": 5,
@@ -317,7 +326,9 @@ handler `pagehide` menyimpan state game lama ke profil yang baru dipilih.
   "phase": "dialogue",
   "beat": 2,
   "decision": 0,
-  "epi": 0
+  "epi": 0,
+  "pendingEnding": null,
+  "endingScale": null
 }
 ```
 
@@ -331,7 +342,7 @@ Penyimpanan dipanggil saat:
 - dokumen menjadi `hidden` atau memicu `pagehide`.
 
 Save lama tetap kompatibel karena field yang hilang diisi nilai default saat
-`loadSave()`.
+`loadSave()`; `endingScale` dipulihkan dari pilihan suksesi bila tidak ada.
 
 ## Alur jeda dan keluar
 

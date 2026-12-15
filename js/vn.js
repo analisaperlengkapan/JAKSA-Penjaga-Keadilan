@@ -282,7 +282,8 @@
         beat: state.beat,
         decision: state.decision,
         epi: epiIndex,
-        pendingEnding: state.pendingEnding
+        pendingEnding: state.pendingEnding,
+        endingScale: state.endingScale
       }));
       return true;
     } catch (e) {
@@ -899,6 +900,20 @@
     showChapterCard();
   }
 
+  function savedEndingScale(saved) {
+    if (saved.endingScale != null) return saved.endingScale;
+    var ch = D.chapters[saved.chapter];
+    if (!ch) return null;
+    var choices = choicesOf(ch);
+    var choice = choices[saved.decision || 0];
+    var opt = choice && choice.options ? choice.options[saved.outcomeOption] : null;
+    if (!opt && choice && choice.options) {
+      var scaled = choice.options.filter(function (option) { return option.endingScale != null; });
+      if (scaled.length === 1) opt = scaled[0];
+    }
+    return opt && opt.endingScale != null ? opt.endingScale : null;
+  }
+
   function resumeGame() {
     var saved = loadSave();
     if (!saved) { startNew(); return; }
@@ -921,7 +936,7 @@
       optionOrders: saved.optionOrders || {},
       outcomeOption: saved.outcomeOption,
       pendingEnding: saved.pendingEnding || null,
-      endingScale: saved.endingScale != null ? saved.endingScale : null
+      endingScale: savedEndingScale(saved)
     };
     var ch = D.chapters[state.chapter];
     showScreen('vn-game');

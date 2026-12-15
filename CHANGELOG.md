@@ -2,6 +2,27 @@
 
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/).
 
+## [11.0.2] - 2026-12-22
+
+### Diperbaiki
+
+- **Skala ending Meja Agung ikut tersimpan.** `save()` sekarang menulis
+  `endingScale`, sehingga melanjutkan dari layar Catatan Berkas atau dari
+  tengah epilog tidak lagi mengganti skala **39.032** dengan skala kampanye
+  penuh. Rute 39.007 poin tetap menghasilkan **Penjaga Keadilan** dan peringkat
+  **Jaksa Agung: Karier Teladan**.
+- **Simpanan lama tetap kompatibel.** Jika properti `endingScale` belum ada,
+  `savedEndingScale()` memulihkannya dari pilihan suksesi Meja Agung yang
+  dipilih, termasuk simpanan yang dibuat di tengah epilog ketika
+  `outcomeOption` sudah dikosongkan.
+- Ditambahkan pemeriksaan regresi untuk simpan dan lanjutkan di layar Catatan
+  Berkas, di tengah epilog, dan untuk simpanan lama tanpa `endingScale`.
+
+### Diubah
+
+- Versi menjadi **11.0.2** (`versionCode 52`).
+- Artefak Android dan Windows dibangun ulang.
+
 ## [11.0.1] - 2026-12-21
 
 ### Diperbaiki
