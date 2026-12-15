@@ -2,6 +2,50 @@
 
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/).
 
+## [7.0.0] - 2026-12-16
+
+### Ditambahkan
+
+- **Saga VII: Perjanjian Nol** — delapan akta baru (Akta 33–40):
+  **Kota Tanpa Hukum**, **Konvensi Dunia**, **Rahim Data**, **Pasar Nyawa**,
+  **Negara di Orbit**, **Pasal Nol**, **Pendiri Terakhir**, dan
+  **Perjanjian Nol**.
+- **64 bab utama baru** dan **32 cabang baru** dalam delapan rantai empat
+  cabang. Setiap rantai bisa membuka cabang lain, bergabung kembali ke alur
+  utama, atau berakhir lebih cepat.
+- **40 akhir baru** (8 akhir saga dan 32 akhir cabang) serta **10 beat epilog**
+  khusus Saga VII.
+- Sembilan tokoh baru: **ARBITER**, **Dr. Ishana Rao**, **Pendiri Nol**,
+  **Sekretaris Jenderal Konvensi**, **Gubernur Orbit**, **Baron Bio**,
+  **Kembaran Digital**, **Saksi Digital**, dan **Pasien**.
+- Pilihan baru di akhir Akta 32 untuk masuk ke Berkas Perjanjian Nol.
+- Plot twist utama: ARBITER dilatih dari seluruh keputusan protagonis;
+  protagonis adalah keturunan pendiri pertama; Pasal Nol tidak pernah sah;
+  dan kursi Nol menawarkan kekuasaan tanpa pembubaran.
+
+### Diubah
+
+- Statistik total menjadi **445 bab utama**, **200 cabang**, **828 keputusan**,
+  **40 akta**, **7 saga**, **291 akhir berbeda**, dan **70 beat epilog**.
+- Tingkat kesulitan akta 33–36 menjadi **Puncak** dan akta 37–40 menjadi **Puncak Akhir**.
+- Delapan akhir Saga VI kini memakai akhir eksplisit dan epilog sebelum layar
+  ending, sehingga tidak terpotong oleh Saga VII.
+- `maxScore` diperbarui dari 39.032 menjadi **68.192** agar peringkat akhir
+  sesuai dengan seluruh pilihan baru.
+- Kartu bab menampilkan **Jenjang berikutnya** agar kenaikan jabatan
+  protagonis terlihat alami dari Ajun Jaksa sampai Penjaga Konstitusi Manusia.
+
+### Diperbaiki
+
+- Semua target `next`, `after`, dan `end` divalidasi; tidak ada target
+  menggantung.
+- Seluruh 32 akhir cabang baru dapat dicapai.
+- Delapan akhir utama Saga VII terverifikasi lewat pemetaan flag.
+- ID akhir duplikat lama dibersihkan (`dunia_baru_reformasi`,
+  `koperasi_nasabah_runtuh`, `tribunal_global_gagal`, `pasar_karcis_ganda`,
+  `topeng_palsu_menang`) dan referensinya diperbarui.
+- Posisi epilog dan akhir paksa tetap aman saat save/resume.
+
 ## [6.0.0] - 2026-12-15
 
 ### Ditambahkan

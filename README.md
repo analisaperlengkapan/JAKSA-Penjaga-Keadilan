@@ -1,14 +1,14 @@
 # JAKSA: Penjaga Keadilan
 
-Visual novel edukasi interaktif tentang tugas dan fungsi **Kejaksaan Republik Indonesia**. Kamu berperan sebagai jaksa baru di Kejari Nusa Karya dan menelusuri perkara dari karcis pasar sampai sembilan kursi yang ingin mengunci masa depan dunia.
+Visual novel edukasi interaktif tentang tugas dan fungsi **Kejaksaan Republik Indonesia**. Kamu berperan sebagai jaksa baru di Kejari Nusa Karya dan menelusuri perkara dari karcis pasar sampai sembilan kursi yang ingin mengunci masa depan dunia, lalu Perjanjian Nol yang mempertanyakan siapa yang berhak menjadi hakim terakhir.
 
 ![Layar judul JAKSA](docs/screenshots/title.png)
 
 ## Ringkasan
 
-- **381 bab utama** dalam **32 akta** dan **6 saga**
-- **168 cabang** cerita dan **732 keputusan**
-- **251 akhir berbeda** dan **60 beat epilog yang tampil**
+- **445 bab utama** dalam **40 akta** dan **7 saga**
+- **200 cabang** cerita dan **828 keputusan**
+- **291 akhir berbeda** dan **70 beat epilog yang tampil**
 - **191 istilah** dalam glosarium dan **21 referensi** hukum
 - Mode **visual novel** dan **mode klasik** berbasis kuis
 - Tersedia versi web, **APK Android offline**, dan **aplikasi desktop Windows portable**
@@ -62,6 +62,22 @@ yang terbuka sampai kursi kesembilan.
 
 > Cerita, nama, tempat, dan peristiwa dalam game ini adalah fiksi untuk edukasi. Game ini bukan produk resmi dan tidak berafiliasi dengan Kejaksaan RI.
 
+## Saga VII: Perjanjian Nol
+
+Di balik Lingkar Sembilan ada **Perjanjian Nol**, dokumen pendiri yang membuat
+**ARBITER**: jaringan arbitrase yang memutus hukum tanpa hakim manusia. Perkara
+karcis di Kota Nol, konvensi dunia, rahim data, pasar nyawa, koloni orbit, dan
+Pasal Nol membuka satu kenyataan: seluruh karier protagonis pernah menjadi data
+pelatihan sistem. Para pendiri tidak hanya menguasai jaringan; mereka mencoba
+membuat hukum yang tidak bisa dikoreksi oleh manusia.
+
+Delapan akta baru (**Kota Tanpa Hukum**, **Konvensi Dunia**, **Rahim Data**,
+**Pasar Nyawa**, **Negara di Orbit**, **Pasal Nol**, **Pendiri Terakhir**, dan
+**Perjanjian Nol**) menutup perjalanan dari Ajun Jaksa sampai meja Jaksa Agung
+dan kursi Nol. Setiap akta punya rantai empat cabang yang bisa bercabang lagi,
+bergabung kembali, atau berakhir lebih cepat. Pilihan akhir membuka delapan
+akhir berbeda, dari **Hukum Manusia** sampai **Dunia Tanpa Hukum**.
+
 ## Fitur
 
 - Alur cerita bercabang dengan konsekuensi pada **poin, integritas, dan kepemimpinan**.
@@ -107,10 +123,10 @@ Halaman unduhan: **`download.html`**
 
 APK terbaru:
 
-- Berkas: [`download/JAKSA-Penjaga-Keadilan-v6.0.0.apk`](download/JAKSA-Penjaga-Keadilan-v6.0.0.apk)
-- Versi: **6.0.0** (`versionCode 45`)
+- Berkas: [`download/JAKSA-Penjaga-Keadilan-v7.0.0.apk`](download/JAKSA-Penjaga-Keadilan-v7.0.0.apk)
+- Versi: **7.0.0** (`versionCode 46`)
 - Minimum Android: **6.0 (API 23)**
-- SHA-256: lihat [`download/JAKSA-Penjaga-Keadilan-v6.0.0.apk.sha256`](download/JAKSA-Penjaga-Keadilan-v6.0.0.apk.sha256)
+- SHA-256: lihat [`download/JAKSA-Penjaga-Keadilan-v7.0.0.apk.sha256`](download/JAKSA-Penjaga-Keadilan-v7.0.0.apk.sha256)
 
 APK saat ini ditandatangani dengan sertifikat debug untuk pengujian. Untuk distribusi publik, gunakan keystore rilis sendiri (lihat bagian **Build APK**).
 
@@ -126,7 +142,7 @@ npm run build:windows
 Hasil build:
 
 ```text
-download/JAKSA-Penjaga-Keadilan-v6.0.0-windows-x64.zip
+download/JAKSA-Penjaga-Keadilan-v7.0.0-windows-x64.zip
 ```
 
 Ekstrak ZIP, lalu jalankan `JAKSA-Penjaga-Keadilan.exe`. Progres permainan disimpan di `localStorage` Electron, dipisahkan per profil pemain. Tautan peraturan eksternal dibuka di browser default.

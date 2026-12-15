@@ -83,7 +83,7 @@ memiliki pilihan tambahan untuk masuk ke `3000` dengan flag `saga4_enter` dan
 `epilogue: true`, sehingga epilog tetap tampil sebelum layar ending dan tidak
 terpotong oleh Saga VI.
 
-`VN_DATA.sagas` menyimpan enam kelompok besar. Setiap entri `VN_DATA.acts`
+`VN_DATA.sagas` menyimpan tujuh kelompok besar. Setiap entri `VN_DATA.acts`
 memiliki properti `saga` dan `difficulty`; akta 27–32 memakai tingkat
 **Absolut**. Kartu bab menampilkan nama saga dan tingkat kesulitan.
 
@@ -93,6 +93,38 @@ dituju lewat `next` eksplisit. Setiap cabang bisa membuka cabang lain,
 bergabung ke bab utama, atau berakhir lebih cepat. Akhir Saga VI berada di awal
 array `endings` dan memakai flag `saga4_final`; beat epilog Saga VI memakai
 `requires: "saga4_final"`.
+
+## Saga VII dan Perjanjian Nol
+
+Akta 33–40 (`id` bab 4000–4063) adalah lanjutan setelah bab 3047. Bab 3047
+memiliki pilihan tambahan untuk masuk ke `4000` dengan flag `saga5_enter` dan
+`saga4_final`. Delapan akhir lama Saga VI kini memakai `end` eksplisit dan
+`epilogue: true`, sehingga epilog tetap tampil sebelum layar ending dan tidak
+terpotong oleh Saga VII.
+
+`VN_DATA.sagas` menyimpan tujuh kelompok besar. Akta 33–36 memakai tingkat
+**Puncak**, sedangkan akta 37–40 memakai **Puncak Akhir**; kartu bab tetap
+menampilkan saga, tingkat, dan **Jenjang berikutnya** dari properti `promote`
+pada `VN_DATA.acts`.
+
+Cabang Saga VII berada pada `id` 4100–4131 dan disusun sebagai delapan rantai
+empat cabang:
+
+- `4100 → 4101 → 4102 → 4103 → 4008`
+- `4104 → 4105 → 4106 → 4107 → 4015`
+- `4108 → 4109 → 4110 → 4111 → 4023`
+- `4112 → 4113 → 4114 → 4115 → 4031`
+- `4116 → 4117 → 4118 → 4119 → 4039`
+- `4120 → 4121 → 4122 → 4123 → 4047`
+- `4124 → 4125 → 4126 → 4127 → 4055`
+- `4128 → 4129 → 4130 → 4131 → 4063`
+
+Cabang pertama muncul otomatis lewat `after`; cabang berikutnya dituju lewat
+`next` eksplisit. Setiap cabang bisa membuka cabang lain, bergabung ke bab
+utama, atau berakhir lebih cepat. Delapan akhir utama Saga VII berada di awal
+array `endings` dan memakai flag `saga5_final`; beat epilog Saga VII memakai
+`requires: "saga5_final"`. `VN_DATA.end.maxScore` disetel ke **68.192** agar
+persentase peringkat akhir sesuai dengan seluruh pilihan.
 
 ## Profil pemain dan skema save
 

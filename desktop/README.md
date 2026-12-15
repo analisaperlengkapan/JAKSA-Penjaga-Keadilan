@@ -22,8 +22,8 @@ npm run build:windows
 Hasil:
 
 ```text
-download/JAKSA-Penjaga-Keadilan-v6.0.0-windows-x64.zip
-download/JAKSA-Penjaga-Keadilan-v6.0.0-windows-x64.zip.sha256
+download/JAKSA-Penjaga-Keadilan-v7.0.0-windows-x64.zip
+download/JAKSA-Penjaga-Keadilan-v7.0.0-windows-x64.zip.sha256
 ```
 
 ## Menjalankan dari source
