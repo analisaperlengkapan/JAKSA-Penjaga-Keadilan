@@ -1,14 +1,14 @@
 # JAKSA: Penjaga Keadilan
 
-Visual novel edukasi interaktif tentang tugas dan fungsi **Kejaksaan Republik Indonesia**. Kamu berperan sebagai jaksa baru di Kejari Nusa Karya dan menelusuri perkara dari karcis pasar sampai sembilan kursi yang ingin mengunci masa depan dunia, Perjanjian Nol yang mempertanyakan siapa yang berhak menjadi hakim terakhir, Mahkota Tanpa Negara yang menguji peradaban hukum, Akar Dunia yang menyatukan pelaku kecil dengan konspirasi internasional, dan Konsensus yang menguji apakah peradaban bisa tetap terbuka.
+Visual novel edukasi interaktif tentang tugas dan fungsi **Kejaksaan Republik Indonesia**. Kamu berperan sebagai jaksa baru di Kejari Nusa Karya dan menelusuri perkara dari karcis pasar sampai sembilan kursi yang ingin mengunci masa depan dunia, Perjanjian Nol yang mempertanyakan siapa yang berhak menjadi hakim terakhir, Mahkota Tanpa Negara yang menguji peradaban hukum, Akar Dunia yang menyatukan pelaku kecil dengan konspirasi internasional, Konsensus yang menguji apakah peradaban bisa tetap terbuka, dan Warisan Terakhir yang menanyakan siapa yang boleh menulis akhir.
 
 ![Layar judul JAKSA](docs/screenshots/title.png)
 
 ## Ringkasan
 
-- **765 bab utama** dalam **70 akta** dan **10 saga**
-- **380 cabang** cerita dan **1328 keputusan**
-- **501 akhir berbeda** dan **110 beat epilog yang tampil**
+- **885 bab utama** dalam **80 akta** dan **11 saga**
+- **460 cabang** cerita dan **1528 keputusan**
+- **591 akhir berbeda** dan **124 beat epilog yang tampil**
 - **191 istilah** dalam glosarium dan **21 referensi** hukum
 - Mode **visual novel** dan **mode klasik** berbasis kuis
 - Tersedia versi web, **APK Android offline**, dan **aplikasi desktop Windows portable**
@@ -135,7 +135,28 @@ yang bisa bercabang lagi, bergabung ke cabang lain, kembali ke alur utama,
 atau berakhir lebih cepat. Pilihan akhir membuka sepuluh akhir berbeda, dari
 **Konsensus Dibuka** sampai **Konsensus Baru**.
 
-## Peta Agung Sepuluh Saga
+## Saga XI: Warisan Terakhir
+
+Saga XI adalah penutup paling akhir. Setelah Konsensus diputuskan, sekutu
+lama membentuk **Dewan Warisan** untuk mengabadikan kemenangan protagonis
+menjadi doktrin. Mereka membangun **Kota Percontohan**, menyiapkan
+**Pemilu Penutup**, mendirikan **Mahkamah Warisan** dan **Bank Warisan**,
+mengubah sekolah menjadi **Sekolah Warisan**, mengendalikan **Media Warisan**,
+lalu memperpanjang **Darurat Warisan**. Di puncaknya, dewan menciptakan
+**Salinan Protagonis** dan **Penjaga Terakhir** yang mengaku paling tahu
+masa depan.
+
+Sepuluh akta baru (**Dewan Warisan**, **Kota Percontohan**,
+**Pemilu Penutup**, **Mahkamah Warisan**, **Bank Warisan**,
+**Sekolah Warisan**, **Media Warisan**, **Darurat Warisan**,
+**Penjaga Terakhir**, dan **Akhir yang Terbuka**) membawa protagonis dari
+**Ajun Jaksa** sampai **Jaksa Agung · Penjaga Akhir yang Terbuka**. Setiap
+akta memiliki delapan cabang berlapis yang bisa bercabang lagi, bergabung ke
+cabang lain, kembali ke alur utama, atau berakhir lebih cepat. Pilihan akhir
+membuka sepuluh akhir berbeda, dari **Warisan Dibongkar** sampai
+**Penjaga Abadi**.
+
+## Peta Agung Sebelas Saga
 
 | Saga | Akta | Fokus | Jabatan |
 | --- | --- | --- | --- |
@@ -149,6 +170,7 @@ atau berakhir lebih cepat. Pilihan akhir membuka sepuluh akhir berbeda, dari
 | VIII · Mahkota Tanpa Negara | 41–50 | Kolegium, bank, legiun, pemilu, konstitusi | Penjaga Nol → Penjaga Peradaban Hukum |
 | IX · Akar Dunia | 51–60 | Sekolah kader, konsorsium, duta, perang proksi, akar | Penjaga Peradaban Hukum → Penjaga Dunia yang Terbuka |
 | X · Peradaban Terbuka | 61–70 | Konsensus, algoritma, mahkamah bumi, iklim, ingatan | Penjaga Dunia yang Terbuka → Penjaga Peradaban Terbuka |
+| XI · Warisan Terakhir | 71–80 | Dewan warisan, kota model, salinan, akhir terbuka | Penjaga Peradaban Terbuka → Penjaga Akhir yang Terbuka |
 
 ## Fitur
 
@@ -195,10 +217,10 @@ Halaman unduhan: **`download.html`**
 
 APK terbaru:
 
-- Berkas: [`download/JAKSA-Penjaga-Keadilan-v10.0.0.apk`](download/JAKSA-Penjaga-Keadilan-v10.0.0.apk)
-- Versi: **10.0.0** (`versionCode 49`)
+- Berkas: [`download/JAKSA-Penjaga-Keadilan-v11.0.0.apk`](download/JAKSA-Penjaga-Keadilan-v11.0.0.apk)
+- Versi: **11.0.0** (`versionCode 50`)
 - Minimum Android: **6.0 (API 23)**
-- SHA-256: lihat [`download/JAKSA-Penjaga-Keadilan-v10.0.0.apk.sha256`](download/JAKSA-Penjaga-Keadilan-v10.0.0.apk.sha256)
+- SHA-256: lihat [`download/JAKSA-Penjaga-Keadilan-v11.0.0.apk.sha256`](download/JAKSA-Penjaga-Keadilan-v11.0.0.apk.sha256)
 
 APK saat ini ditandatangani dengan sertifikat debug untuk pengujian. Untuk distribusi publik, gunakan keystore rilis sendiri (lihat bagian **Build APK**).
 
@@ -214,7 +236,7 @@ npm run build:windows
 Hasil build:
 
 ```text
-download/JAKSA-Penjaga-Keadilan-v10.0.0-windows-x64.zip
+download/JAKSA-Penjaga-Keadilan-v11.0.0-windows-x64.zip
 ```
 
 Ekstrak ZIP, lalu jalankan `JAKSA-Penjaga-Keadilan.exe`. Progres permainan disimpan di `localStorage` Electron, dipisahkan per profil pemain. Tautan peraturan eksternal dibuka di browser default.

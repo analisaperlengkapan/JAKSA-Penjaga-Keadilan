@@ -5,8 +5,8 @@ digunakan langsung di GitHub Pages.
 
 ## Berkas saat ini
 
-- `JAKSA-Penjaga-Keadilan-v10.0.0.apk`
-- `JAKSA-Penjaga-Keadilan-v10.0.0.apk.sha256`
+- `JAKSA-Penjaga-Keadilan-v11.0.0.apk`
+- `JAKSA-Penjaga-Keadilan-v11.0.0.apk.sha256`
 
 ## Membuat ulang
 

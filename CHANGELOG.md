@@ -2,6 +2,57 @@
 
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/).
 
+## [11.0.0] - 2026-12-20
+
+### Ditambahkan
+
+- **Saga XI: Warisan Terakhir** — sepuluh akta penutup paling akhir
+  (Akta 71–80): **Dewan Warisan**, **Kota Percontohan**,
+  **Pemilu Penutup**, **Mahkamah Warisan**, **Bank Warisan**,
+  **Sekolah Warisan**, **Media Warisan**, **Darurat Warisan**,
+  **Penjaga Terakhir**, dan **Akhir yang Terbuka**.
+- **120 bab utama baru** dan **80 cabang baru** dalam sepuluh pohon cabang
+  berlapis. Setiap akta memiliki delapan cabang: dua jalur awal bisa saling
+  bergabung, lalu bertemu di lapis ketiga, keempat, kelima, dan meja akhir.
+- **90 akhir baru** (10 akhir saga dan 80 akhir cabang) serta **14 beat epilog**
+  khusus Saga XI.
+- Sebelas tokoh baru: **Ketua Dewan Warisan**, **Arsitek Kota Percontohan**,
+  **Ketua Pemilu Penutup**, **Hakim Warisan**, **Direktur Bank Warisan**,
+  **Kepala Sekolah Warisan**, **Direktur Media Warisan**,
+  **Menteri Darurat Warisan**, **Penjaga Terakhir**, **Salinan Protagonis**,
+  dan **Murid Akhir**.
+- Pilihan baru di akhir Akta 70 untuk masuk ke Berkas Warisan.
+- Plot twist penutup: kemenangan protagonis diubah menjadi doktrin oleh
+  sekutu sendiri; salinan digital protagonis mengaku paling tahu masa depan;
+  akhir terbaik adalah konstitusi yang sengaja tidak selesai.
+
+### Diubah
+
+- Statistik total menjadi **885 bab utama**, **460 cabang**, **1528 keputusan**,
+  **80 akta**, **11 saga**, **591 akhir berbeda**, dan **124 beat epilog**.
+- Rantai jabatan protagonis disambung ulang dari **Ajun Jaksa** sampai
+  **Jaksa Agung · Penjaga Akhir yang Terbuka**; setiap `promote` pada satu akta
+  kini sama dengan `rank` akta berikutnya.
+- Tingkat kesulitan akta 71–72 menjadi **Warisan**, akta 73–74
+  **Kanon**, akta 75–76 **Monumen**, akta 77–78 **Darurat**, dan
+  akta 79–80 **Akhir**.
+- Sepuluh akhir Saga X tetap eksplisit dan memakai epilog sebelum layar
+  ending, sehingga tidak terpotong oleh Saga XI.
+- `maxScore` diperbarui dari **115.842** menjadi **135.042**.
+
+### Diperbaiki
+
+- Semua target `next`, `after`, dan `end` divalidasi; tidak ada target
+  menggantung.
+- Seluruh 80 akhir cabang Saga XI dapat dicapai.
+- Sepuluh akhir utama Saga XI terverifikasi lewat pemetaan flag.
+- Cabang berlapis diuji: `8200 → 8201 → 8203 → 8205 → 8207 → 8011` dan
+  penggabungan silang `8200 → 8202 → 8203`.
+- Cabang otomatis setelah bab 8003 hanya menawarkan satu cabang, tanpa
+  duplikasi.
+- ID akhir duplikat tetap bersih; tidak ada ID akhir yang dipakai dua kali.
+- Posisi epilog dan akhir paksa tetap aman saat save/resume.
+
 ## [10.0.0] - 2026-12-19
 
 ### Ditambahkan

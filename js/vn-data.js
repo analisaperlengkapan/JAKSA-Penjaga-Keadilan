@@ -1,8 +1,8 @@
 window.VN_DATA = {
   "title": "JAKSA",
   "subtitle": "Penjaga Keadilan",
-  "tagline": "Dari karcis pasar sampai konsensus dunia: setiap pelaku kecil bisa menjadi pintu ke jaringan besar, dan setiap kekuasaan harus bisa dikoreksi.",
-  "intro": "Visual novel interaktif tentang tugas dan fungsi Kejaksaan Republik Indonesia. Kamu adalah jaksa baru di Kejari Nusa Karya; 765 bab utama dalam 70 akta dan 380 cabang membawamu dari Ajun Jaksa sampai meja Jaksa Agung, perang bayangan, Lingkar Sembilan, Perjanjian Nol, Mahkota Tanpa Negara, Akar Dunia, dan Konsensus yang menguji apakah peradaban bisa tetap terbuka.",
+  "tagline": "Dari karcis pasar sampai warisan terakhir: setiap pelaku kecil bisa menjadi pintu ke jaringan besar, dan setiap kemenangan harus tetap bisa dikoreksi.",
+  "intro": "Visual novel interaktif tentang tugas dan fungsi Kejaksaan Republik Indonesia. Kamu adalah jaksa baru di Kejari Nusa Karya; 885 bab utama dalam 80 akta dan 460 cabang membawamu dari Ajun Jaksa sampai meja Jaksa Agung, perang bayangan, Lingkar Sembilan, Perjanjian Nol, Mahkota Tanpa Negara, Akar Dunia, Konsensus, dan Warisan Terakhir yang menanyakan siapa yang boleh menulis akhir.",
   "disclaimer": "Cerita fiktif untuk edukasi. Nama, tempat, dan peristiwa tidak merujuk orang atau instansi nyata.",
   "cast": {
     "narrator": {
@@ -1086,6 +1086,94 @@ window.VN_DATA = {
       "tone": "dewi",
       "label": "Murid Dunia",
       "intro": "Murid yang belajar dari arsip, sekolah, dan kegagalan orang dewasa."
+    },
+    "dewan_warisan": {
+      "name": "Ketua Dewan Warisan",
+      "initials": "DW",
+      "role": "Penjaga Doktrin Protagonis",
+      "tone": "baskara",
+      "label": "Ketua Dewan",
+      "intro": "Ketua yang ingin mengubah kemenangan protagonis menjadi doktrin abadi."
+    },
+    "kota_percontohan": {
+      "name": "Arsitek Kota Percontohan",
+      "initials": "KP",
+      "role": "Perancang Kota Model",
+      "tone": "guritno",
+      "label": "Arsitek Kota",
+      "intro": "Perancang kota sempurna yang lupa bahwa warga bukan bagian dari desain."
+    },
+    "pemilu_penutup": {
+      "name": "Ketua Pemilu Penutup",
+      "initials": "PP",
+      "role": "Penyelenggara Ratifikasi",
+      "tone": "sena",
+      "label": "Ketua Pemilu",
+      "intro": "Penyelenggara yang mengubah pemilu menjadi upacara pengesahan warisan."
+    },
+    "mahkamah_warisan": {
+      "name": "Hakim Warisan",
+      "initials": "HW",
+      "role": "Penafsir Doktrin",
+      "tone": "mahardika",
+      "label": "Hakim Warisan",
+      "intro": "Hakim yang mengadili berdasarkan kisah pahlawan, bukan bukti."
+    },
+    "bank_warisan": {
+      "name": "Direktur Bank Warisan",
+      "initials": "BW",
+      "role": "Pengelola Dana Abadi",
+      "tone": "viktor",
+      "label": "Direktur Bank",
+      "intro": "Direktur yang membiayai monumen dengan utang generasi berikutnya."
+    },
+    "sekolah_warisan": {
+      "name": "Kepala Sekolah Warisan",
+      "initials": "SW",
+      "role": "Penjaga Kurikulum Pahlawan",
+      "tone": "sena",
+      "label": "Kepala Sekolah",
+      "intro": "Pendidik yang mengajarkan murid mengagumi, bukan memeriksa."
+    },
+    "media_warisan": {
+      "name": "Direktur Media Warisan",
+      "initials": "MW",
+      "role": "Perancang Narasi Resmi",
+      "tone": "sena",
+      "label": "Direktur Media",
+      "intro": "Direktur yang mengganti pertanyaan dengan narasi dan kritik dengan pengkhianatan."
+    },
+    "darurat_warisan": {
+      "name": "Menteri Darurat Warisan",
+      "initials": "DW2",
+      "role": "Penjaga Darurat Permanen",
+      "tone": "raka",
+      "label": "Menteri Darurat",
+      "intro": "Menteri yang memperpanjang darurat karena darurat membuatnya berkuasa."
+    },
+    "penjaga_terakhir": {
+      "name": "Penjaga Terakhir",
+      "initials": "PT",
+      "role": "Penerus Protagonis",
+      "tone": "wali",
+      "label": "Penjaga Terakhir",
+      "intro": "Sosok yang mengaku suara protagonis dan menawarkan stabilitas tanpa pemilu."
+    },
+    "salinan": {
+      "name": "Salinan Protagonis",
+      "initials": "SP",
+      "role": "Salinan Digital",
+      "tone": "wali",
+      "label": "Salinan",
+      "intro": "Salinan digital yang mengingat semua pilihan protagonis dan mengklaim paling tahu masa depan."
+    },
+    "murid_akhir": {
+      "name": "Murid Akhir",
+      "initials": "MA",
+      "role": "Saksi Generasi Terakhir",
+      "tone": "dewi",
+      "label": "Murid Akhir",
+      "intro": "Murid yang menolak pahlawan abadi dan memilih belajar memeriksa."
     }
   },
   "chapters": [
@@ -89629,6 +89717,20 @@ window.VN_DATA = {
               "why": "Penjaga yang tidak bisa diadili adalah konsensus yang baru.",
               "end": "s10_konsensus_baru",
               "epilogue": true
+            },
+            {
+              "label": "Buka Berkas Warisan: sepuluh akta menuju akhir yang terbuka.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "saga9_enter",
+                "saga8_final",
+                "legacy_file_open"
+              ],
+              "outcome": "Berkas Warisan dibuka. Di dalamnya, dewan yang ingin mengabadikan protagonis, kota percontohan, pemilu penutup, mahkamah warisan, dan salinan yang mengaku paling tahu masa depan.",
+              "why": "Peradaban Terbuka bukan akhir. Ia hanya pintu ke pertanyaan terakhir: siapa yang boleh menulis akhir?",
+              "next": 8000
             }
           ]
         }
@@ -96394,6 +96496,15640 @@ window.VN_DATA = {
         }
       ],
       "next": 7119
+    },
+    {
+      "id": 8000,
+      "act": 71,
+      "title": "Surat Undangan",
+      "place": "Ruang Dewan",
+      "time": "Hari 2300",
+      "bg": "office",
+      "echelon": "Jaksa Agung · Penjaga Peradaban Terbuka",
+      "focus": "Surat Undangan: surat undangan dewan",
+      "caseNote": "Perkara Surat Undangan membuka surat undangan dewan dan mempertaruhkan legitimasi protagonis.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Ruang Dewan menjadi ruang dewan. Di surat undangan dewan, masa lalu dipakai untuk membenarkan masa depan yang tidak boleh diubah."
+        },
+        {
+          "who": "dewan_warisan",
+          "text": "surat undangan dewan menjanjikan stabilitas abadi. legitimasi protagonis menjadi taruhan ketika kemenangan diubah menjadi doktrin."
+        },
+        {
+          "who": "jaring",
+          "text": "Kami dulu hanya ingin karcis kami dihargai. Sekarang kami tahu bahwa pahlawan yang tidak bisa dikritik adalah masalah baru."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka surat undangan dewan, catat setiap anggota, dan tolak segala bentuk kekebalan warisan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menolak warisan yang mengabadikan dirimu sendiri?",
+          "options": [
+            {
+              "label": "Audit surat undangan dewan dan lindungi legitimasi protagonis.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a71_c1_audit"
+              ],
+              "outcome": "Audit surat undangan dewan membuka dokumen dan saksi. legitimasi protagonis dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8001
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas surat undangan dewan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a71_c1_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. surat undangan dewan membuka sebagian data, tetapi menuntut legitimasi protagonis tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8001
+            },
+            {
+              "label": "Sita surat undangan dewan dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a71_c1_force"
+              ],
+              "outcome": "surat undangan dewan disita. Publik mendukung, tetapi legitimasi protagonis menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8001
+            }
+          ]
+        }
+      ],
+      "next": 8001
+    },
+    {
+      "id": 8001,
+      "act": 71,
+      "title": "Piagam Warisan",
+      "place": "Arsip Piagam",
+      "time": "Hari 2303",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penjaga Peradaban Terbuka",
+      "focus": "Piagam Warisan: piagam warisan",
+      "caseNote": "Perkara Piagam Warisan membuka piagam warisan dan mempertaruhkan masa depan hukum.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Arsip Piagam menjadi ruang dewan. Di piagam warisan, masa lalu dipakai untuk membenarkan masa depan yang tidak boleh diubah."
+        },
+        {
+          "who": "dewan_warisan",
+          "text": "piagam warisan menjanjikan stabilitas abadi. masa depan hukum menjadi taruhan ketika kemenangan diubah menjadi doktrin."
+        },
+        {
+          "who": "jaring",
+          "text": "Kami dulu hanya ingin karcis kami dihargai. Sekarang kami tahu bahwa pahlawan yang tidak bisa dikritik adalah masalah baru."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka piagam warisan, catat setiap anggota, dan tolak segala bentuk kekebalan warisan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menolak warisan yang mengabadikan dirimu sendiri?",
+          "options": [
+            {
+              "label": "Audit piagam warisan dan lindungi masa depan hukum.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a71_c2_audit"
+              ],
+              "outcome": "Audit piagam warisan membuka dokumen dan saksi. masa depan hukum dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8002
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas piagam warisan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a71_c2_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. piagam warisan membuka sebagian data, tetapi menuntut masa depan hukum tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8002
+            },
+            {
+              "label": "Sita piagam warisan dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a71_c2_force"
+              ],
+              "outcome": "piagam warisan disita. Publik mendukung, tetapi masa depan hukum menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8002
+            }
+          ]
+        }
+      ],
+      "next": 8002
+    },
+    {
+      "id": 8002,
+      "act": 71,
+      "title": "Anggota Lama",
+      "place": "Rumah Anggota",
+      "time": "Hari 2306",
+      "bg": "court",
+      "echelon": "Jaksa Agung · Penjaga Peradaban Terbuka",
+      "focus": "Anggota Lama: anggota lama",
+      "caseNote": "Perkara Anggota Lama membuka anggota lama dan mempertaruhkan rahasia dewan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Rumah Anggota menjadi ruang dewan. Di anggota lama, masa lalu dipakai untuk membenarkan masa depan yang tidak boleh diubah."
+        },
+        {
+          "who": "dewan_warisan",
+          "text": "anggota lama menjanjikan stabilitas abadi. rahasia dewan menjadi taruhan ketika kemenangan diubah menjadi doktrin."
+        },
+        {
+          "who": "jaring",
+          "text": "Kami dulu hanya ingin karcis kami dihargai. Sekarang kami tahu bahwa pahlawan yang tidak bisa dikritik adalah masalah baru."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka anggota lama, catat setiap anggota, dan tolak segala bentuk kekebalan warisan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menolak warisan yang mengabadikan dirimu sendiri?",
+          "options": [
+            {
+              "label": "Audit anggota lama dan lindungi rahasia dewan.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a71_c3_audit"
+              ],
+              "outcome": "Audit anggota lama membuka dokumen dan saksi. rahasia dewan dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8003
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas anggota lama.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a71_c3_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. anggota lama membuka sebagian data, tetapi menuntut rahasia dewan tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8003
+            },
+            {
+              "label": "Sita anggota lama dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a71_c3_force"
+              ],
+              "outcome": "anggota lama disita. Publik mendukung, tetapi rahasia dewan menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8003
+            }
+          ]
+        }
+      ],
+      "next": 8003
+    },
+    {
+      "id": 8003,
+      "act": 71,
+      "title": "Kursi Kehormatan",
+      "place": "Aula Kehormatan",
+      "time": "Hari 2309",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Peradaban Terbuka",
+      "focus": "Kursi Kehormatan: kursi kehormatan",
+      "caseNote": "Perkara Kursi Kehormatan membuka kursi kehormatan dan mempertaruhkan kebebasan memilih.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Aula Kehormatan menjadi ruang dewan. Di kursi kehormatan, masa lalu dipakai untuk membenarkan masa depan yang tidak boleh diubah."
+        },
+        {
+          "who": "dewan_warisan",
+          "text": "kursi kehormatan menjanjikan stabilitas abadi. kebebasan memilih menjadi taruhan ketika kemenangan diubah menjadi doktrin."
+        },
+        {
+          "who": "jaring",
+          "text": "Kami dulu hanya ingin karcis kami dihargai. Sekarang kami tahu bahwa pahlawan yang tidak bisa dikritik adalah masalah baru."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka kursi kehormatan, catat setiap anggota, dan tolak segala bentuk kekebalan warisan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menolak warisan yang mengabadikan dirimu sendiri?",
+          "options": [
+            {
+              "label": "Audit kursi kehormatan dan lindungi kebebasan memilih.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a71_c4_audit"
+              ],
+              "outcome": "Audit kursi kehormatan membuka dokumen dan saksi. kebebasan memilih dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8004
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas kursi kehormatan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a71_c4_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. kursi kehormatan membuka sebagian data, tetapi menuntut kebebasan memilih tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8004
+            },
+            {
+              "label": "Sita kursi kehormatan dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a71_c4_force"
+              ],
+              "outcome": "kursi kehormatan disita. Publik mendukung, tetapi kebebasan memilih menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8004
+            }
+          ]
+        }
+      ],
+      "next": 8004
+    },
+    {
+      "id": 8004,
+      "act": 71,
+      "title": "Yayasan Warisan",
+      "place": "Kantor Yayasan",
+      "time": "Hari 2312",
+      "bg": "hq",
+      "echelon": "Jaksa Agung · Penjaga Peradaban Terbuka",
+      "focus": "Yayasan Warisan: yayasan warisan",
+      "caseNote": "Perkara Yayasan Warisan membuka yayasan warisan dan mempertaruhkan dana abadi.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Kantor Yayasan menjadi ruang dewan. Di yayasan warisan, masa lalu dipakai untuk membenarkan masa depan yang tidak boleh diubah."
+        },
+        {
+          "who": "dewan_warisan",
+          "text": "yayasan warisan menjanjikan stabilitas abadi. dana abadi menjadi taruhan ketika kemenangan diubah menjadi doktrin."
+        },
+        {
+          "who": "jaring",
+          "text": "Kami dulu hanya ingin karcis kami dihargai. Sekarang kami tahu bahwa pahlawan yang tidak bisa dikritik adalah masalah baru."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka yayasan warisan, catat setiap anggota, dan tolak segala bentuk kekebalan warisan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menolak warisan yang mengabadikan dirimu sendiri?",
+          "options": [
+            {
+              "label": "Audit yayasan warisan dan lindungi dana abadi.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a71_c5_audit"
+              ],
+              "outcome": "Audit yayasan warisan membuka dokumen dan saksi. dana abadi dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8005
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas yayasan warisan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a71_c5_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. yayasan warisan membuka sebagian data, tetapi menuntut dana abadi tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8005
+            },
+            {
+              "label": "Sita yayasan warisan dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a71_c5_force"
+              ],
+              "outcome": "yayasan warisan disita. Publik mendukung, tetapi dana abadi menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8005
+            }
+          ]
+        }
+      ],
+      "next": 8005
+    },
+    {
+      "id": 8005,
+      "act": 71,
+      "title": "Museum Protagonis",
+      "place": "Museum",
+      "time": "Hari 2315",
+      "bg": "agung",
+      "echelon": "Jaksa Agung · Penjaga Peradaban Terbuka",
+      "focus": "Museum Protagonis: museum protagonis",
+      "caseNote": "Perkara Museum Protagonis membuka museum protagonis dan mempertaruhkan ingatan publik.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Museum menjadi ruang dewan. Di museum protagonis, masa lalu dipakai untuk membenarkan masa depan yang tidak boleh diubah."
+        },
+        {
+          "who": "dewan_warisan",
+          "text": "museum protagonis menjanjikan stabilitas abadi. ingatan publik menjadi taruhan ketika kemenangan diubah menjadi doktrin."
+        },
+        {
+          "who": "jaring",
+          "text": "Kami dulu hanya ingin karcis kami dihargai. Sekarang kami tahu bahwa pahlawan yang tidak bisa dikritik adalah masalah baru."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka museum protagonis, catat setiap anggota, dan tolak segala bentuk kekebalan warisan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menolak warisan yang mengabadikan dirimu sendiri?",
+          "options": [
+            {
+              "label": "Audit museum protagonis dan lindungi ingatan publik.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a71_c6_audit"
+              ],
+              "outcome": "Audit museum protagonis membuka dokumen dan saksi. ingatan publik dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8006
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas museum protagonis.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a71_c6_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. museum protagonis membuka sebagian data, tetapi menuntut ingatan publik tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8006
+            },
+            {
+              "label": "Sita museum protagonis dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a71_c6_force"
+              ],
+              "outcome": "museum protagonis disita. Publik mendukung, tetapi ingatan publik menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8006
+            }
+          ]
+        }
+      ],
+      "next": 8006
+    },
+    {
+      "id": 8006,
+      "act": 71,
+      "title": "Buku Putih",
+      "place": "Ruang Buku Putih",
+      "time": "Hari 2318",
+      "bg": "audit",
+      "echelon": "Jaksa Agung · Penjaga Peradaban Terbuka",
+      "focus": "Buku Putih: buku putih",
+      "caseNote": "Perkara Buku Putih membuka buku putih dan mempertaruhkan sejarah resmi.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Ruang Buku Putih menjadi ruang dewan. Di buku putih, masa lalu dipakai untuk membenarkan masa depan yang tidak boleh diubah."
+        },
+        {
+          "who": "dewan_warisan",
+          "text": "buku putih menjanjikan stabilitas abadi. sejarah resmi menjadi taruhan ketika kemenangan diubah menjadi doktrin."
+        },
+        {
+          "who": "jaring",
+          "text": "Kami dulu hanya ingin karcis kami dihargai. Sekarang kami tahu bahwa pahlawan yang tidak bisa dikritik adalah masalah baru."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka buku putih, catat setiap anggota, dan tolak segala bentuk kekebalan warisan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menolak warisan yang mengabadikan dirimu sendiri?",
+          "options": [
+            {
+              "label": "Audit buku putih dan lindungi sejarah resmi.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a71_c7_audit"
+              ],
+              "outcome": "Audit buku putih membuka dokumen dan saksi. sejarah resmi dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8007
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas buku putih.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a71_c7_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. buku putih membuka sebagian data, tetapi menuntut sejarah resmi tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8007
+            },
+            {
+              "label": "Sita buku putih dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a71_c7_force"
+              ],
+              "outcome": "buku putih disita. Publik mendukung, tetapi sejarah resmi menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8007
+            }
+          ]
+        }
+      ],
+      "next": 8007
+    },
+    {
+      "id": 8007,
+      "act": 71,
+      "title": "Sumpah Penjaga",
+      "place": "Ruang Sumpah",
+      "time": "Hari 2321",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penjaga Peradaban Terbuka",
+      "focus": "Sumpah Penjaga: sumpah penjaga",
+      "caseNote": "Perkara Sumpah Penjaga membuka sumpah penjaga dan mempertaruhkan loyalitas.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Ruang Sumpah menjadi ruang dewan. Di sumpah penjaga, masa lalu dipakai untuk membenarkan masa depan yang tidak boleh diubah."
+        },
+        {
+          "who": "dewan_warisan",
+          "text": "sumpah penjaga menjanjikan stabilitas abadi. loyalitas menjadi taruhan ketika kemenangan diubah menjadi doktrin."
+        },
+        {
+          "who": "jaring",
+          "text": "Kami dulu hanya ingin karcis kami dihargai. Sekarang kami tahu bahwa pahlawan yang tidak bisa dikritik adalah masalah baru."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka sumpah penjaga, catat setiap anggota, dan tolak segala bentuk kekebalan warisan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menolak warisan yang mengabadikan dirimu sendiri?",
+          "options": [
+            {
+              "label": "Audit sumpah penjaga dan lindungi loyalitas.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a71_c8_audit"
+              ],
+              "outcome": "Audit sumpah penjaga membuka dokumen dan saksi. loyalitas dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8008
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas sumpah penjaga.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a71_c8_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. sumpah penjaga membuka sebagian data, tetapi menuntut loyalitas tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8008
+            },
+            {
+              "label": "Sita sumpah penjaga dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a71_c8_force"
+              ],
+              "outcome": "sumpah penjaga disita. Publik mendukung, tetapi loyalitas menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8008
+            }
+          ]
+        }
+      ],
+      "next": 8008
+    },
+    {
+      "id": 8008,
+      "act": 71,
+      "title": "Dewan Penasihat",
+      "place": "Ruang Penasihat",
+      "time": "Hari 2324",
+      "bg": "office",
+      "echelon": "Jaksa Agung · Penjaga Peradaban Terbuka",
+      "focus": "Dewan Penasihat: dewan penasihat",
+      "caseNote": "Perkara Dewan Penasihat membuka dewan penasihat dan mempertaruhkan kebijakan negara.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Ruang Penasihat menjadi ruang dewan. Di dewan penasihat, masa lalu dipakai untuk membenarkan masa depan yang tidak boleh diubah."
+        },
+        {
+          "who": "dewan_warisan",
+          "text": "dewan penasihat menjanjikan stabilitas abadi. kebijakan negara menjadi taruhan ketika kemenangan diubah menjadi doktrin."
+        },
+        {
+          "who": "jaring",
+          "text": "Kami dulu hanya ingin karcis kami dihargai. Sekarang kami tahu bahwa pahlawan yang tidak bisa dikritik adalah masalah baru."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka dewan penasihat, catat setiap anggota, dan tolak segala bentuk kekebalan warisan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menolak warisan yang mengabadikan dirimu sendiri?",
+          "options": [
+            {
+              "label": "Audit dewan penasihat dan lindungi kebijakan negara.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a71_c9_audit"
+              ],
+              "outcome": "Audit dewan penasihat membuka dokumen dan saksi. kebijakan negara dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8009
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas dewan penasihat.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a71_c9_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. dewan penasihat membuka sebagian data, tetapi menuntut kebijakan negara tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8009
+            },
+            {
+              "label": "Sita dewan penasihat dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a71_c9_force"
+              ],
+              "outcome": "dewan penasihat disita. Publik mendukung, tetapi kebijakan negara menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8009
+            }
+          ]
+        }
+      ],
+      "next": 8009
+    },
+    {
+      "id": 8009,
+      "act": 71,
+      "title": "Kantor Warisan",
+      "place": "Kantor Warisan",
+      "time": "Hari 2327",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penjaga Peradaban Terbuka",
+      "focus": "Kantor Warisan: kantor warisan",
+      "caseNote": "Perkara Kantor Warisan membuka kantor warisan dan mempertaruhkan anggaran.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Kantor Warisan menjadi ruang dewan. Di kantor warisan, masa lalu dipakai untuk membenarkan masa depan yang tidak boleh diubah."
+        },
+        {
+          "who": "dewan_warisan",
+          "text": "kantor warisan menjanjikan stabilitas abadi. anggaran menjadi taruhan ketika kemenangan diubah menjadi doktrin."
+        },
+        {
+          "who": "jaring",
+          "text": "Kami dulu hanya ingin karcis kami dihargai. Sekarang kami tahu bahwa pahlawan yang tidak bisa dikritik adalah masalah baru."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka kantor warisan, catat setiap anggota, dan tolak segala bentuk kekebalan warisan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menolak warisan yang mengabadikan dirimu sendiri?",
+          "options": [
+            {
+              "label": "Audit kantor warisan dan lindungi anggaran.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a71_c10_audit"
+              ],
+              "outcome": "Audit kantor warisan membuka dokumen dan saksi. anggaran dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8010
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas kantor warisan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a71_c10_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. kantor warisan membuka sebagian data, tetapi menuntut anggaran tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8010
+            },
+            {
+              "label": "Sita kantor warisan dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a71_c10_force"
+              ],
+              "outcome": "kantor warisan disita. Publik mendukung, tetapi anggaran menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8010
+            }
+          ]
+        }
+      ],
+      "next": 8010
+    },
+    {
+      "id": 8010,
+      "act": 71,
+      "title": "Pidato Kenegaraan",
+      "place": "Istana",
+      "time": "Hari 2330",
+      "bg": "court",
+      "echelon": "Jaksa Agung · Penjaga Peradaban Terbuka",
+      "focus": "Pidato Kenegaraan: pidato kenegaraan",
+      "caseNote": "Perkara Pidato Kenegaraan membuka pidato kenegaraan dan mempertaruhkan opini publik.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Istana menjadi ruang dewan. Di pidato kenegaraan, masa lalu dipakai untuk membenarkan masa depan yang tidak boleh diubah."
+        },
+        {
+          "who": "dewan_warisan",
+          "text": "pidato kenegaraan menjanjikan stabilitas abadi. opini publik menjadi taruhan ketika kemenangan diubah menjadi doktrin."
+        },
+        {
+          "who": "jaring",
+          "text": "Kami dulu hanya ingin karcis kami dihargai. Sekarang kami tahu bahwa pahlawan yang tidak bisa dikritik adalah masalah baru."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka pidato kenegaraan, catat setiap anggota, dan tolak segala bentuk kekebalan warisan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menolak warisan yang mengabadikan dirimu sendiri?",
+          "options": [
+            {
+              "label": "Audit pidato kenegaraan dan lindungi opini publik.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a71_c11_audit"
+              ],
+              "outcome": "Audit pidato kenegaraan membuka dokumen dan saksi. opini publik dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8011
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas pidato kenegaraan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a71_c11_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. pidato kenegaraan membuka sebagian data, tetapi menuntut opini publik tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8011
+            },
+            {
+              "label": "Sita pidato kenegaraan dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a71_c11_force"
+              ],
+              "outcome": "pidato kenegaraan disita. Publik mendukung, tetapi opini publik menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8011
+            }
+          ]
+        }
+      ],
+      "next": 8011
+    },
+    {
+      "id": 8011,
+      "act": 71,
+      "title": "Warisan Pertama",
+      "place": "Teras Warisan",
+      "time": "Hari 2333",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Peradaban Terbuka",
+      "focus": "Warisan Pertama: warisan pertama",
+      "caseNote": "Perkara Warisan Pertama membuka warisan pertama dan mempertaruhkan arah negara.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Teras Warisan menjadi ruang dewan. Di warisan pertama, masa lalu dipakai untuk membenarkan masa depan yang tidak boleh diubah."
+        },
+        {
+          "who": "dewan_warisan",
+          "text": "warisan pertama menjanjikan stabilitas abadi. arah negara menjadi taruhan ketika kemenangan diubah menjadi doktrin."
+        },
+        {
+          "who": "jaring",
+          "text": "Kami dulu hanya ingin karcis kami dihargai. Sekarang kami tahu bahwa pahlawan yang tidak bisa dikritik adalah masalah baru."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka warisan pertama, catat setiap anggota, dan tolak segala bentuk kekebalan warisan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menolak warisan yang mengabadikan dirimu sendiri?",
+          "options": [
+            {
+              "label": "Audit warisan pertama dan lindungi arah negara.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a71_c12_audit"
+              ],
+              "outcome": "Audit warisan pertama membuka dokumen dan saksi. arah negara dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8012
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas warisan pertama.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a71_c12_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. warisan pertama membuka sebagian data, tetapi menuntut arah negara tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8012
+            },
+            {
+              "label": "Sita warisan pertama dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a71_c12_force"
+              ],
+              "outcome": "warisan pertama disita. Publik mendukung, tetapi arah negara menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8012
+            }
+          ]
+        }
+      ],
+      "next": 8012
+    },
+    {
+      "id": 8012,
+      "act": 72,
+      "title": "Kota Model",
+      "place": "Kota Model",
+      "time": "Hari 2344",
+      "bg": "office",
+      "echelon": "Jaksa Agung · Penyelidik Dewan Warisan",
+      "focus": "Kota Model: kota model",
+      "caseNote": "Perkara Kota Model membuka kota model dan mempertaruhkan warga percontohan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Kota Model menjadi etalase warisan. Di kota model, setiap sudut diatur agar terlihat sempurna."
+        },
+        {
+          "who": "kota_percontohan",
+          "text": "kota model menampilkan kota yang rapi dan aman. warga percontohan menjadi harga dari ketertiban yang dipamerkan."
+        },
+        {
+          "who": "minah",
+          "text": "Kami dulu berjuang agar pasar tidak digusur. Sekarang kami harus berjuang agar kota contoh tidak menghapus kami."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit kota model, buka data kota, dan beri warga hak menolak pemantauan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga kota yang dijadikan bukti bahwa warisan sudah berhasil?",
+          "options": [
+            {
+              "label": "Audit kota model dan lindungi warga percontohan.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a72_c1_audit"
+              ],
+              "outcome": "Audit kota model membuka dokumen dan saksi. warga percontohan dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8013
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas kota model.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a72_c1_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. kota model membuka sebagian data, tetapi menuntut warga percontohan tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8013
+            },
+            {
+              "label": "Sita kota model dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a72_c1_force"
+              ],
+              "outcome": "kota model disita. Publik mendukung, tetapi warga percontohan menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8013
+            }
+          ]
+        }
+      ],
+      "next": 8013
+    },
+    {
+      "id": 8013,
+      "act": 72,
+      "title": "Rumah Pintar",
+      "place": "Rumah Pintar",
+      "time": "Hari 2347",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penyelidik Dewan Warisan",
+      "focus": "Rumah Pintar: rumah pintar",
+      "caseNote": "Perkara Rumah Pintar membuka rumah pintar dan mempertaruhkan privasi keluarga.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Rumah Pintar menjadi etalase warisan. Di rumah pintar, setiap sudut diatur agar terlihat sempurna."
+        },
+        {
+          "who": "kota_percontohan",
+          "text": "rumah pintar menampilkan kota yang rapi dan aman. privasi keluarga menjadi harga dari ketertiban yang dipamerkan."
+        },
+        {
+          "who": "minah",
+          "text": "Kami dulu berjuang agar pasar tidak digusur. Sekarang kami harus berjuang agar kota contoh tidak menghapus kami."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit rumah pintar, buka data kota, dan beri warga hak menolak pemantauan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga kota yang dijadikan bukti bahwa warisan sudah berhasil?",
+          "options": [
+            {
+              "label": "Audit rumah pintar dan lindungi privasi keluarga.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a72_c2_audit"
+              ],
+              "outcome": "Audit rumah pintar membuka dokumen dan saksi. privasi keluarga dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8014
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas rumah pintar.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a72_c2_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. rumah pintar membuka sebagian data, tetapi menuntut privasi keluarga tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8014
+            },
+            {
+              "label": "Sita rumah pintar dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a72_c2_force"
+              ],
+              "outcome": "rumah pintar disita. Publik mendukung, tetapi privasi keluarga menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8014
+            }
+          ]
+        }
+      ],
+      "next": 8014
+    },
+    {
+      "id": 8014,
+      "act": 72,
+      "title": "Sekolah Model",
+      "place": "Sekolah Model",
+      "time": "Hari 2350",
+      "bg": "court",
+      "echelon": "Jaksa Agung · Penyelidik Dewan Warisan",
+      "focus": "Sekolah Model: sekolah model",
+      "caseNote": "Perkara Sekolah Model membuka sekolah model dan mempertaruhkan anak-anak.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Sekolah Model menjadi etalase warisan. Di sekolah model, setiap sudut diatur agar terlihat sempurna."
+        },
+        {
+          "who": "kota_percontohan",
+          "text": "sekolah model menampilkan kota yang rapi dan aman. anak-anak menjadi harga dari ketertiban yang dipamerkan."
+        },
+        {
+          "who": "minah",
+          "text": "Kami dulu berjuang agar pasar tidak digusur. Sekarang kami harus berjuang agar kota contoh tidak menghapus kami."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit sekolah model, buka data kota, dan beri warga hak menolak pemantauan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga kota yang dijadikan bukti bahwa warisan sudah berhasil?",
+          "options": [
+            {
+              "label": "Audit sekolah model dan lindungi anak-anak.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a72_c3_audit"
+              ],
+              "outcome": "Audit sekolah model membuka dokumen dan saksi. anak-anak dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8015
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas sekolah model.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a72_c3_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. sekolah model membuka sebagian data, tetapi menuntut anak-anak tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8015
+            },
+            {
+              "label": "Sita sekolah model dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a72_c3_force"
+              ],
+              "outcome": "sekolah model disita. Publik mendukung, tetapi anak-anak menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8015
+            }
+          ]
+        }
+      ],
+      "next": 8015
+    },
+    {
+      "id": 8015,
+      "act": 72,
+      "title": "Pasar Teratur",
+      "place": "Pasar Model",
+      "time": "Hari 2353",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penyelidik Dewan Warisan",
+      "focus": "Pasar Teratur: pasar teratur",
+      "caseNote": "Perkara Pasar Teratur membuka pasar teratur dan mempertaruhkan pedagang kecil.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Pasar Model menjadi etalase warisan. Di pasar teratur, setiap sudut diatur agar terlihat sempurna."
+        },
+        {
+          "who": "kota_percontohan",
+          "text": "pasar teratur menampilkan kota yang rapi dan aman. pedagang kecil menjadi harga dari ketertiban yang dipamerkan."
+        },
+        {
+          "who": "minah",
+          "text": "Kami dulu berjuang agar pasar tidak digusur. Sekarang kami harus berjuang agar kota contoh tidak menghapus kami."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit pasar teratur, buka data kota, dan beri warga hak menolak pemantauan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga kota yang dijadikan bukti bahwa warisan sudah berhasil?",
+          "options": [
+            {
+              "label": "Audit pasar teratur dan lindungi pedagang kecil.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a72_c4_audit"
+              ],
+              "outcome": "Audit pasar teratur membuka dokumen dan saksi. pedagang kecil dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8016
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas pasar teratur.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a72_c4_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. pasar teratur membuka sebagian data, tetapi menuntut pedagang kecil tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8016
+            },
+            {
+              "label": "Sita pasar teratur dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a72_c4_force"
+              ],
+              "outcome": "pasar teratur disita. Publik mendukung, tetapi pedagang kecil menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8016
+            }
+          ]
+        }
+      ],
+      "next": 8016
+    },
+    {
+      "id": 8016,
+      "act": 72,
+      "title": "Klinik Pintar",
+      "place": "Klinik Model",
+      "time": "Hari 2356",
+      "bg": "hq",
+      "echelon": "Jaksa Agung · Penyelidik Dewan Warisan",
+      "focus": "Klinik Pintar: klinik pintar",
+      "caseNote": "Perkara Klinik Pintar membuka klinik pintar dan mempertaruhkan data pasien.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Klinik Model menjadi etalase warisan. Di klinik pintar, setiap sudut diatur agar terlihat sempurna."
+        },
+        {
+          "who": "kota_percontohan",
+          "text": "klinik pintar menampilkan kota yang rapi dan aman. data pasien menjadi harga dari ketertiban yang dipamerkan."
+        },
+        {
+          "who": "minah",
+          "text": "Kami dulu berjuang agar pasar tidak digusur. Sekarang kami harus berjuang agar kota contoh tidak menghapus kami."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit klinik pintar, buka data kota, dan beri warga hak menolak pemantauan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga kota yang dijadikan bukti bahwa warisan sudah berhasil?",
+          "options": [
+            {
+              "label": "Audit klinik pintar dan lindungi data pasien.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a72_c5_audit"
+              ],
+              "outcome": "Audit klinik pintar membuka dokumen dan saksi. data pasien dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8017
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas klinik pintar.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a72_c5_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. klinik pintar membuka sebagian data, tetapi menuntut data pasien tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8017
+            },
+            {
+              "label": "Sita klinik pintar dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a72_c5_force"
+              ],
+              "outcome": "klinik pintar disita. Publik mendukung, tetapi data pasien menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8017
+            }
+          ]
+        }
+      ],
+      "next": 8017
+    },
+    {
+      "id": 8017,
+      "act": 72,
+      "title": "Transportasi Otomatis",
+      "place": "Jalan Model",
+      "time": "Hari 2359",
+      "bg": "agung",
+      "echelon": "Jaksa Agung · Penyelidik Dewan Warisan",
+      "focus": "Transportasi Otomatis: transportasi otomatis",
+      "caseNote": "Perkara Transportasi Otomatis membuka transportasi otomatis dan mempertaruhkan pekerja transportasi.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Jalan Model menjadi etalase warisan. Di transportasi otomatis, setiap sudut diatur agar terlihat sempurna."
+        },
+        {
+          "who": "kota_percontohan",
+          "text": "transportasi otomatis menampilkan kota yang rapi dan aman. pekerja transportasi menjadi harga dari ketertiban yang dipamerkan."
+        },
+        {
+          "who": "minah",
+          "text": "Kami dulu berjuang agar pasar tidak digusur. Sekarang kami harus berjuang agar kota contoh tidak menghapus kami."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit transportasi otomatis, buka data kota, dan beri warga hak menolak pemantauan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga kota yang dijadikan bukti bahwa warisan sudah berhasil?",
+          "options": [
+            {
+              "label": "Audit transportasi otomatis dan lindungi pekerja transportasi.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a72_c6_audit"
+              ],
+              "outcome": "Audit transportasi otomatis membuka dokumen dan saksi. pekerja transportasi dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8018
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas transportasi otomatis.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a72_c6_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. transportasi otomatis membuka sebagian data, tetapi menuntut pekerja transportasi tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8018
+            },
+            {
+              "label": "Sita transportasi otomatis dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a72_c6_force"
+              ],
+              "outcome": "transportasi otomatis disita. Publik mendukung, tetapi pekerja transportasi menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8018
+            }
+          ]
+        }
+      ],
+      "next": 8018
+    },
+    {
+      "id": 8018,
+      "act": 72,
+      "title": "Taman Terkontrol",
+      "place": "Taman Model",
+      "time": "Hari 2362",
+      "bg": "audit",
+      "echelon": "Jaksa Agung · Penyelidik Dewan Warisan",
+      "focus": "Taman Terkontrol: taman terkontrol",
+      "caseNote": "Perkara Taman Terkontrol membuka taman terkontrol dan mempertaruhkan ruang publik.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Taman Model menjadi etalase warisan. Di taman terkontrol, setiap sudut diatur agar terlihat sempurna."
+        },
+        {
+          "who": "kota_percontohan",
+          "text": "taman terkontrol menampilkan kota yang rapi dan aman. ruang publik menjadi harga dari ketertiban yang dipamerkan."
+        },
+        {
+          "who": "minah",
+          "text": "Kami dulu berjuang agar pasar tidak digusur. Sekarang kami harus berjuang agar kota contoh tidak menghapus kami."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit taman terkontrol, buka data kota, dan beri warga hak menolak pemantauan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga kota yang dijadikan bukti bahwa warisan sudah berhasil?",
+          "options": [
+            {
+              "label": "Audit taman terkontrol dan lindungi ruang publik.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a72_c7_audit"
+              ],
+              "outcome": "Audit taman terkontrol membuka dokumen dan saksi. ruang publik dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8019
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas taman terkontrol.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a72_c7_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. taman terkontrol membuka sebagian data, tetapi menuntut ruang publik tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8019
+            },
+            {
+              "label": "Sita taman terkontrol dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a72_c7_force"
+              ],
+              "outcome": "taman terkontrol disita. Publik mendukung, tetapi ruang publik menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8019
+            }
+          ]
+        }
+      ],
+      "next": 8019
+    },
+    {
+      "id": 8019,
+      "act": 72,
+      "title": "Kantor Warga",
+      "place": "Kantor Warga",
+      "time": "Hari 2365",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penyelidik Dewan Warisan",
+      "focus": "Kantor Warga: kantor warga",
+      "caseNote": "Perkara Kantor Warga membuka kantor warga dan mempertaruhkan layanan publik.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Kantor Warga menjadi etalase warisan. Di kantor warga, setiap sudut diatur agar terlihat sempurna."
+        },
+        {
+          "who": "kota_percontohan",
+          "text": "kantor warga menampilkan kota yang rapi dan aman. layanan publik menjadi harga dari ketertiban yang dipamerkan."
+        },
+        {
+          "who": "minah",
+          "text": "Kami dulu berjuang agar pasar tidak digusur. Sekarang kami harus berjuang agar kota contoh tidak menghapus kami."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit kantor warga, buka data kota, dan beri warga hak menolak pemantauan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga kota yang dijadikan bukti bahwa warisan sudah berhasil?",
+          "options": [
+            {
+              "label": "Audit kantor warga dan lindungi layanan publik.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a72_c8_audit"
+              ],
+              "outcome": "Audit kantor warga membuka dokumen dan saksi. layanan publik dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8020
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas kantor warga.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a72_c8_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. kantor warga membuka sebagian data, tetapi menuntut layanan publik tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8020
+            },
+            {
+              "label": "Sita kantor warga dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a72_c8_force"
+              ],
+              "outcome": "kantor warga disita. Publik mendukung, tetapi layanan publik menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8020
+            }
+          ]
+        }
+      ],
+      "next": 8020
+    },
+    {
+      "id": 8020,
+      "act": 72,
+      "title": "Kamera Kota",
+      "place": "Pusat Kamera",
+      "time": "Hari 2368",
+      "bg": "office",
+      "echelon": "Jaksa Agung · Penyelidik Dewan Warisan",
+      "focus": "Kamera Kota: kamera kota",
+      "caseNote": "Perkara Kamera Kota membuka kamera kota dan mempertaruhkan kebebasan bergerak.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Pusat Kamera menjadi etalase warisan. Di kamera kota, setiap sudut diatur agar terlihat sempurna."
+        },
+        {
+          "who": "kota_percontohan",
+          "text": "kamera kota menampilkan kota yang rapi dan aman. kebebasan bergerak menjadi harga dari ketertiban yang dipamerkan."
+        },
+        {
+          "who": "minah",
+          "text": "Kami dulu berjuang agar pasar tidak digusur. Sekarang kami harus berjuang agar kota contoh tidak menghapus kami."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit kamera kota, buka data kota, dan beri warga hak menolak pemantauan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga kota yang dijadikan bukti bahwa warisan sudah berhasil?",
+          "options": [
+            {
+              "label": "Audit kamera kota dan lindungi kebebasan bergerak.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a72_c9_audit"
+              ],
+              "outcome": "Audit kamera kota membuka dokumen dan saksi. kebebasan bergerak dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8021
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas kamera kota.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a72_c9_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. kamera kota membuka sebagian data, tetapi menuntut kebebasan bergerak tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8021
+            },
+            {
+              "label": "Sita kamera kota dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a72_c9_force"
+              ],
+              "outcome": "kamera kota disita. Publik mendukung, tetapi kebebasan bergerak menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8021
+            }
+          ]
+        }
+      ],
+      "next": 8021
+    },
+    {
+      "id": 8021,
+      "act": 72,
+      "title": "Kota Tanpa Oposisi",
+      "place": "Balai Kota",
+      "time": "Hari 2371",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penyelidik Dewan Warisan",
+      "focus": "Kota Tanpa Oposisi: kota tanpa oposisi",
+      "caseNote": "Perkara Kota Tanpa Oposisi membuka kota tanpa oposisi dan mempertaruhkan demokrasi lokal.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Balai Kota menjadi etalase warisan. Di kota tanpa oposisi, setiap sudut diatur agar terlihat sempurna."
+        },
+        {
+          "who": "kota_percontohan",
+          "text": "kota tanpa oposisi menampilkan kota yang rapi dan aman. demokrasi lokal menjadi harga dari ketertiban yang dipamerkan."
+        },
+        {
+          "who": "minah",
+          "text": "Kami dulu berjuang agar pasar tidak digusur. Sekarang kami harus berjuang agar kota contoh tidak menghapus kami."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit kota tanpa oposisi, buka data kota, dan beri warga hak menolak pemantauan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga kota yang dijadikan bukti bahwa warisan sudah berhasil?",
+          "options": [
+            {
+              "label": "Audit kota tanpa oposisi dan lindungi demokrasi lokal.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a72_c10_audit"
+              ],
+              "outcome": "Audit kota tanpa oposisi membuka dokumen dan saksi. demokrasi lokal dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8022
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas kota tanpa oposisi.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a72_c10_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. kota tanpa oposisi membuka sebagian data, tetapi menuntut demokrasi lokal tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8022
+            },
+            {
+              "label": "Sita kota tanpa oposisi dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a72_c10_force"
+              ],
+              "outcome": "kota tanpa oposisi disita. Publik mendukung, tetapi demokrasi lokal menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8022
+            }
+          ]
+        }
+      ],
+      "next": 8022
+    },
+    {
+      "id": 8022,
+      "act": 72,
+      "title": "Warga Percontohan",
+      "place": "Perumahan Model",
+      "time": "Hari 2374",
+      "bg": "court",
+      "echelon": "Jaksa Agung · Penyelidik Dewan Warisan",
+      "focus": "Warga Percontohan: warga percontohan",
+      "caseNote": "Perkara Warga Percontohan membuka warga percontohan dan mempertaruhkan hak warga.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Perumahan Model menjadi etalase warisan. Di warga percontohan, setiap sudut diatur agar terlihat sempurna."
+        },
+        {
+          "who": "kota_percontohan",
+          "text": "warga percontohan menampilkan kota yang rapi dan aman. hak warga menjadi harga dari ketertiban yang dipamerkan."
+        },
+        {
+          "who": "minah",
+          "text": "Kami dulu berjuang agar pasar tidak digusur. Sekarang kami harus berjuang agar kota contoh tidak menghapus kami."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit warga percontohan, buka data kota, dan beri warga hak menolak pemantauan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga kota yang dijadikan bukti bahwa warisan sudah berhasil?",
+          "options": [
+            {
+              "label": "Audit warga percontohan dan lindungi hak warga.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a72_c11_audit"
+              ],
+              "outcome": "Audit warga percontohan membuka dokumen dan saksi. hak warga dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8023
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas warga percontohan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a72_c11_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. warga percontohan membuka sebagian data, tetapi menuntut hak warga tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8023
+            },
+            {
+              "label": "Sita warga percontohan dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a72_c11_force"
+              ],
+              "outcome": "warga percontohan disita. Publik mendukung, tetapi hak warga menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8023
+            }
+          ]
+        }
+      ],
+      "next": 8023
+    },
+    {
+      "id": 8023,
+      "act": 72,
+      "title": "Kota yang Bertanya",
+      "place": "Alun-Alun Model",
+      "time": "Hari 2377",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penyelidik Dewan Warisan",
+      "focus": "Kota yang Bertanya: kota yang bertanya",
+      "caseNote": "Perkara Kota yang Bertanya membuka kota yang bertanya dan mempertaruhkan masa depan kota.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Alun-Alun Model menjadi etalase warisan. Di kota yang bertanya, setiap sudut diatur agar terlihat sempurna."
+        },
+        {
+          "who": "kota_percontohan",
+          "text": "kota yang bertanya menampilkan kota yang rapi dan aman. masa depan kota menjadi harga dari ketertiban yang dipamerkan."
+        },
+        {
+          "who": "minah",
+          "text": "Kami dulu berjuang agar pasar tidak digusur. Sekarang kami harus berjuang agar kota contoh tidak menghapus kami."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit kota yang bertanya, buka data kota, dan beri warga hak menolak pemantauan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga kota yang dijadikan bukti bahwa warisan sudah berhasil?",
+          "options": [
+            {
+              "label": "Audit kota yang bertanya dan lindungi masa depan kota.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a72_c12_audit"
+              ],
+              "outcome": "Audit kota yang bertanya membuka dokumen dan saksi. masa depan kota dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8024
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas kota yang bertanya.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a72_c12_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. kota yang bertanya membuka sebagian data, tetapi menuntut masa depan kota tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8024
+            },
+            {
+              "label": "Sita kota yang bertanya dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a72_c12_force"
+              ],
+              "outcome": "kota yang bertanya disita. Publik mendukung, tetapi masa depan kota menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8024
+            }
+          ]
+        }
+      ],
+      "next": 8024
+    },
+    {
+      "id": 8024,
+      "act": 73,
+      "title": "Pemilu Ratifikasi",
+      "place": "Kantor Pemilu",
+      "time": "Hari 2388",
+      "bg": "office",
+      "echelon": "Jaksa Agung · Penjaga Kota Percontohan",
+      "focus": "Pemilu Ratifikasi: pemilu ratifikasi",
+      "caseNote": "Perkara Pemilu Ratifikasi membuka pemilu ratifikasi dan mempertaruhkan legitimasi warisan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Kantor Pemilu menjadi panggung ratifikasi. Di pemilu ratifikasi, semua tanda menunjukkan dukungan, tetapi tidak ada yang berani berbeda."
+        },
+        {
+          "who": "pemilu_penutup",
+          "text": "pemilu ratifikasi menawarkan stabilitas lewat satu pilihan. legitimasi warisan menjadi taruhan ketika demokrasi diubah menjadi ratifikasi."
+        },
+        {
+          "who": "sari_pasar",
+          "text": "Kami sudah pernah memilih. Kami tidak mau memilih hanya untuk mengesahkan keputusan yang sudah dibuat."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit pemilu ratifikasi, buka daftar pemilih, dan lindungi hak oposisi."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga pemilu yang dirancang untuk menghasilkan satu jawaban?",
+          "options": [
+            {
+              "label": "Audit pemilu ratifikasi dan lindungi legitimasi warisan.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a73_c1_audit"
+              ],
+              "outcome": "Audit pemilu ratifikasi membuka dokumen dan saksi. legitimasi warisan dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8025
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas pemilu ratifikasi.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a73_c1_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. pemilu ratifikasi membuka sebagian data, tetapi menuntut legitimasi warisan tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8025
+            },
+            {
+              "label": "Sita pemilu ratifikasi dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a73_c1_force"
+              ],
+              "outcome": "pemilu ratifikasi disita. Publik mendukung, tetapi legitimasi warisan menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8025
+            }
+          ]
+        }
+      ],
+      "next": 8025
+    },
+    {
+      "id": 8025,
+      "act": 73,
+      "title": "Kandidat Tunggal",
+      "place": "Panggung Politik",
+      "time": "Hari 2391",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penjaga Kota Percontohan",
+      "focus": "Kandidat Tunggal: kandidat tunggal",
+      "caseNote": "Perkara Kandidat Tunggal membuka kandidat tunggal dan mempertaruhkan pilihan rakyat.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Panggung Politik menjadi panggung ratifikasi. Di kandidat tunggal, semua tanda menunjukkan dukungan, tetapi tidak ada yang berani berbeda."
+        },
+        {
+          "who": "pemilu_penutup",
+          "text": "kandidat tunggal menawarkan stabilitas lewat satu pilihan. pilihan rakyat menjadi taruhan ketika demokrasi diubah menjadi ratifikasi."
+        },
+        {
+          "who": "sari_pasar",
+          "text": "Kami sudah pernah memilih. Kami tidak mau memilih hanya untuk mengesahkan keputusan yang sudah dibuat."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit kandidat tunggal, buka daftar pemilih, dan lindungi hak oposisi."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga pemilu yang dirancang untuk menghasilkan satu jawaban?",
+          "options": [
+            {
+              "label": "Audit kandidat tunggal dan lindungi pilihan rakyat.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a73_c2_audit"
+              ],
+              "outcome": "Audit kandidat tunggal membuka dokumen dan saksi. pilihan rakyat dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8026
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas kandidat tunggal.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a73_c2_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. kandidat tunggal membuka sebagian data, tetapi menuntut pilihan rakyat tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8026
+            },
+            {
+              "label": "Sita kandidat tunggal dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a73_c2_force"
+              ],
+              "outcome": "kandidat tunggal disita. Publik mendukung, tetapi pilihan rakyat menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8026
+            }
+          ]
+        }
+      ],
+      "next": 8026
+    },
+    {
+      "id": 8026,
+      "act": 73,
+      "title": "Suara Wajib",
+      "place": "TPS Wajib",
+      "time": "Hari 2394",
+      "bg": "court",
+      "echelon": "Jaksa Agung · Penjaga Kota Percontohan",
+      "focus": "Suara Wajib: suara wajib",
+      "caseNote": "Perkara Suara Wajib membuka suara wajib dan mempertaruhkan kebebasan memilih.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "TPS Wajib menjadi panggung ratifikasi. Di suara wajib, semua tanda menunjukkan dukungan, tetapi tidak ada yang berani berbeda."
+        },
+        {
+          "who": "pemilu_penutup",
+          "text": "suara wajib menawarkan stabilitas lewat satu pilihan. kebebasan memilih menjadi taruhan ketika demokrasi diubah menjadi ratifikasi."
+        },
+        {
+          "who": "sari_pasar",
+          "text": "Kami sudah pernah memilih. Kami tidak mau memilih hanya untuk mengesahkan keputusan yang sudah dibuat."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit suara wajib, buka daftar pemilih, dan lindungi hak oposisi."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga pemilu yang dirancang untuk menghasilkan satu jawaban?",
+          "options": [
+            {
+              "label": "Audit suara wajib dan lindungi kebebasan memilih.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a73_c3_audit"
+              ],
+              "outcome": "Audit suara wajib membuka dokumen dan saksi. kebebasan memilih dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8027
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas suara wajib.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a73_c3_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. suara wajib membuka sebagian data, tetapi menuntut kebebasan memilih tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8027
+            },
+            {
+              "label": "Sita suara wajib dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a73_c3_force"
+              ],
+              "outcome": "suara wajib disita. Publik mendukung, tetapi kebebasan memilih menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8027
+            }
+          ]
+        }
+      ],
+      "next": 8027
+    },
+    {
+      "id": 8027,
+      "act": 73,
+      "title": "Kampanye Warisan",
+      "place": "Studio Kampanye",
+      "time": "Hari 2397",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Kota Percontohan",
+      "focus": "Kampanye Warisan: kampanye warisan",
+      "caseNote": "Perkara Kampanye Warisan membuka kampanye warisan dan mempertaruhkan opini publik.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Studio Kampanye menjadi panggung ratifikasi. Di kampanye warisan, semua tanda menunjukkan dukungan, tetapi tidak ada yang berani berbeda."
+        },
+        {
+          "who": "pemilu_penutup",
+          "text": "kampanye warisan menawarkan stabilitas lewat satu pilihan. opini publik menjadi taruhan ketika demokrasi diubah menjadi ratifikasi."
+        },
+        {
+          "who": "sari_pasar",
+          "text": "Kami sudah pernah memilih. Kami tidak mau memilih hanya untuk mengesahkan keputusan yang sudah dibuat."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit kampanye warisan, buka daftar pemilih, dan lindungi hak oposisi."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga pemilu yang dirancang untuk menghasilkan satu jawaban?",
+          "options": [
+            {
+              "label": "Audit kampanye warisan dan lindungi opini publik.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a73_c4_audit"
+              ],
+              "outcome": "Audit kampanye warisan membuka dokumen dan saksi. opini publik dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8028
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas kampanye warisan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a73_c4_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. kampanye warisan membuka sebagian data, tetapi menuntut opini publik tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8028
+            },
+            {
+              "label": "Sita kampanye warisan dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a73_c4_force"
+              ],
+              "outcome": "kampanye warisan disita. Publik mendukung, tetapi opini publik menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8028
+            }
+          ]
+        }
+      ],
+      "next": 8028
+    },
+    {
+      "id": 8028,
+      "act": 73,
+      "title": "Dana Abadi Kampanye",
+      "place": "Bank Kampanye",
+      "time": "Hari 2400",
+      "bg": "hq",
+      "echelon": "Jaksa Agung · Penjaga Kota Percontohan",
+      "focus": "Dana Abadi Kampanye: dana abadi kampanye",
+      "caseNote": "Perkara Dana Abadi Kampanye membuka dana abadi kampanye dan mempertaruhkan demokrasi.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Bank Kampanye menjadi panggung ratifikasi. Di dana abadi kampanye, semua tanda menunjukkan dukungan, tetapi tidak ada yang berani berbeda."
+        },
+        {
+          "who": "pemilu_penutup",
+          "text": "dana abadi kampanye menawarkan stabilitas lewat satu pilihan. demokrasi menjadi taruhan ketika demokrasi diubah menjadi ratifikasi."
+        },
+        {
+          "who": "sari_pasar",
+          "text": "Kami sudah pernah memilih. Kami tidak mau memilih hanya untuk mengesahkan keputusan yang sudah dibuat."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit dana abadi kampanye, buka daftar pemilih, dan lindungi hak oposisi."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga pemilu yang dirancang untuk menghasilkan satu jawaban?",
+          "options": [
+            {
+              "label": "Audit dana abadi kampanye dan lindungi demokrasi.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a73_c5_audit"
+              ],
+              "outcome": "Audit dana abadi kampanye membuka dokumen dan saksi. demokrasi dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8029
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas dana abadi kampanye.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a73_c5_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. dana abadi kampanye membuka sebagian data, tetapi menuntut demokrasi tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8029
+            },
+            {
+              "label": "Sita dana abadi kampanye dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a73_c5_force"
+              ],
+              "outcome": "dana abadi kampanye disita. Publik mendukung, tetapi demokrasi menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8029
+            }
+          ]
+        }
+      ],
+      "next": 8029
+    },
+    {
+      "id": 8029,
+      "act": 73,
+      "title": "Pengawas Pilihan",
+      "place": "Kantor Pengawas",
+      "time": "Hari 2403",
+      "bg": "agung",
+      "echelon": "Jaksa Agung · Penjaga Kota Percontohan",
+      "focus": "Pengawas Pilihan: pengawas pilihan",
+      "caseNote": "Perkara Pengawas Pilihan membuka pengawas pilihan dan mempertaruhkan netralitas.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Kantor Pengawas menjadi panggung ratifikasi. Di pengawas pilihan, semua tanda menunjukkan dukungan, tetapi tidak ada yang berani berbeda."
+        },
+        {
+          "who": "pemilu_penutup",
+          "text": "pengawas pilihan menawarkan stabilitas lewat satu pilihan. netralitas menjadi taruhan ketika demokrasi diubah menjadi ratifikasi."
+        },
+        {
+          "who": "sari_pasar",
+          "text": "Kami sudah pernah memilih. Kami tidak mau memilih hanya untuk mengesahkan keputusan yang sudah dibuat."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit pengawas pilihan, buka daftar pemilih, dan lindungi hak oposisi."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga pemilu yang dirancang untuk menghasilkan satu jawaban?",
+          "options": [
+            {
+              "label": "Audit pengawas pilihan dan lindungi netralitas.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a73_c6_audit"
+              ],
+              "outcome": "Audit pengawas pilihan membuka dokumen dan saksi. netralitas dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8030
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas pengawas pilihan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a73_c6_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. pengawas pilihan membuka sebagian data, tetapi menuntut netralitas tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8030
+            },
+            {
+              "label": "Sita pengawas pilihan dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a73_c6_force"
+              ],
+              "outcome": "pengawas pilihan disita. Publik mendukung, tetapi netralitas menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8030
+            }
+          ]
+        }
+      ],
+      "next": 8030
+    },
+    {
+      "id": 8030,
+      "act": 73,
+      "title": "Hitung Suara",
+      "place": "Gudang Suara",
+      "time": "Hari 2406",
+      "bg": "audit",
+      "echelon": "Jaksa Agung · Penjaga Kota Percontohan",
+      "focus": "Hitung Suara: hitung suara",
+      "caseNote": "Perkara Hitung Suara membuka hitung suara dan mempertaruhkan hasil pemilu.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Gudang Suara menjadi panggung ratifikasi. Di hitung suara, semua tanda menunjukkan dukungan, tetapi tidak ada yang berani berbeda."
+        },
+        {
+          "who": "pemilu_penutup",
+          "text": "hitung suara menawarkan stabilitas lewat satu pilihan. hasil pemilu menjadi taruhan ketika demokrasi diubah menjadi ratifikasi."
+        },
+        {
+          "who": "sari_pasar",
+          "text": "Kami sudah pernah memilih. Kami tidak mau memilih hanya untuk mengesahkan keputusan yang sudah dibuat."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit hitung suara, buka daftar pemilih, dan lindungi hak oposisi."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga pemilu yang dirancang untuk menghasilkan satu jawaban?",
+          "options": [
+            {
+              "label": "Audit hitung suara dan lindungi hasil pemilu.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a73_c7_audit"
+              ],
+              "outcome": "Audit hitung suara membuka dokumen dan saksi. hasil pemilu dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8031
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas hitung suara.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a73_c7_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. hitung suara membuka sebagian data, tetapi menuntut hasil pemilu tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8031
+            },
+            {
+              "label": "Sita hitung suara dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a73_c7_force"
+              ],
+              "outcome": "hitung suara disita. Publik mendukung, tetapi hasil pemilu menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8031
+            }
+          ]
+        }
+      ],
+      "next": 8031
+    },
+    {
+      "id": 8031,
+      "act": 73,
+      "title": "Oposisi Terlarang",
+      "place": "Ruang Oposisi",
+      "time": "Hari 2409",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penjaga Kota Percontohan",
+      "focus": "Oposisi Terlarang: oposisi terlarang",
+      "caseNote": "Perkara Oposisi Terlarang membuka oposisi terlarang dan mempertaruhkan kebebasan politik.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Ruang Oposisi menjadi panggung ratifikasi. Di oposisi terlarang, semua tanda menunjukkan dukungan, tetapi tidak ada yang berani berbeda."
+        },
+        {
+          "who": "pemilu_penutup",
+          "text": "oposisi terlarang menawarkan stabilitas lewat satu pilihan. kebebasan politik menjadi taruhan ketika demokrasi diubah menjadi ratifikasi."
+        },
+        {
+          "who": "sari_pasar",
+          "text": "Kami sudah pernah memilih. Kami tidak mau memilih hanya untuk mengesahkan keputusan yang sudah dibuat."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit oposisi terlarang, buka daftar pemilih, dan lindungi hak oposisi."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga pemilu yang dirancang untuk menghasilkan satu jawaban?",
+          "options": [
+            {
+              "label": "Audit oposisi terlarang dan lindungi kebebasan politik.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a73_c8_audit"
+              ],
+              "outcome": "Audit oposisi terlarang membuka dokumen dan saksi. kebebasan politik dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8032
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas oposisi terlarang.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a73_c8_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. oposisi terlarang membuka sebagian data, tetapi menuntut kebebasan politik tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8032
+            },
+            {
+              "label": "Sita oposisi terlarang dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a73_c8_force"
+              ],
+              "outcome": "oposisi terlarang disita. Publik mendukung, tetapi kebebasan politik menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8032
+            }
+          ]
+        }
+      ],
+      "next": 8032
+    },
+    {
+      "id": 8032,
+      "act": 73,
+      "title": "Pemilih Muda",
+      "place": "Kampus",
+      "time": "Hari 2412",
+      "bg": "office",
+      "echelon": "Jaksa Agung · Penjaga Kota Percontohan",
+      "focus": "Pemilih Muda: pemilih muda",
+      "caseNote": "Perkara Pemilih Muda membuka pemilih muda dan mempertaruhkan masa depan generasi.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Kampus menjadi panggung ratifikasi. Di pemilih muda, semua tanda menunjukkan dukungan, tetapi tidak ada yang berani berbeda."
+        },
+        {
+          "who": "pemilu_penutup",
+          "text": "pemilih muda menawarkan stabilitas lewat satu pilihan. masa depan generasi menjadi taruhan ketika demokrasi diubah menjadi ratifikasi."
+        },
+        {
+          "who": "sari_pasar",
+          "text": "Kami sudah pernah memilih. Kami tidak mau memilih hanya untuk mengesahkan keputusan yang sudah dibuat."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit pemilih muda, buka daftar pemilih, dan lindungi hak oposisi."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga pemilu yang dirancang untuk menghasilkan satu jawaban?",
+          "options": [
+            {
+              "label": "Audit pemilih muda dan lindungi masa depan generasi.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a73_c9_audit"
+              ],
+              "outcome": "Audit pemilih muda membuka dokumen dan saksi. masa depan generasi dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8033
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas pemilih muda.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a73_c9_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. pemilih muda membuka sebagian data, tetapi menuntut masa depan generasi tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8033
+            },
+            {
+              "label": "Sita pemilih muda dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a73_c9_force"
+              ],
+              "outcome": "pemilih muda disita. Publik mendukung, tetapi masa depan generasi menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8033
+            }
+          ]
+        }
+      ],
+      "next": 8033
+    },
+    {
+      "id": 8033,
+      "act": 73,
+      "title": "Debat Penutup",
+      "place": "Studio Debat",
+      "time": "Hari 2415",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penjaga Kota Percontohan",
+      "focus": "Debat Penutup: debat penutup",
+      "caseNote": "Perkara Debat Penutup membuka debat penutup dan mempertaruhkan pilihan publik.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Studio Debat menjadi panggung ratifikasi. Di debat penutup, semua tanda menunjukkan dukungan, tetapi tidak ada yang berani berbeda."
+        },
+        {
+          "who": "pemilu_penutup",
+          "text": "debat penutup menawarkan stabilitas lewat satu pilihan. pilihan publik menjadi taruhan ketika demokrasi diubah menjadi ratifikasi."
+        },
+        {
+          "who": "sari_pasar",
+          "text": "Kami sudah pernah memilih. Kami tidak mau memilih hanya untuk mengesahkan keputusan yang sudah dibuat."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit debat penutup, buka daftar pemilih, dan lindungi hak oposisi."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga pemilu yang dirancang untuk menghasilkan satu jawaban?",
+          "options": [
+            {
+              "label": "Audit debat penutup dan lindungi pilihan publik.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a73_c10_audit"
+              ],
+              "outcome": "Audit debat penutup membuka dokumen dan saksi. pilihan publik dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8034
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas debat penutup.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a73_c10_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. debat penutup membuka sebagian data, tetapi menuntut pilihan publik tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8034
+            },
+            {
+              "label": "Sita debat penutup dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a73_c10_force"
+              ],
+              "outcome": "debat penutup disita. Publik mendukung, tetapi pilihan publik menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8034
+            }
+          ]
+        }
+      ],
+      "next": 8034
+    },
+    {
+      "id": 8034,
+      "act": 73,
+      "title": "Ratifikasi Gagal",
+      "place": "Aula Ratifikasi",
+      "time": "Hari 2418",
+      "bg": "court",
+      "echelon": "Jaksa Agung · Penjaga Kota Percontohan",
+      "focus": "Ratifikasi Gagal: ratifikasi gagal",
+      "caseNote": "Perkara Ratifikasi Gagal membuka ratifikasi gagal dan mempertaruhkan stabilitas.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Aula Ratifikasi menjadi panggung ratifikasi. Di ratifikasi gagal, semua tanda menunjukkan dukungan, tetapi tidak ada yang berani berbeda."
+        },
+        {
+          "who": "pemilu_penutup",
+          "text": "ratifikasi gagal menawarkan stabilitas lewat satu pilihan. stabilitas menjadi taruhan ketika demokrasi diubah menjadi ratifikasi."
+        },
+        {
+          "who": "sari_pasar",
+          "text": "Kami sudah pernah memilih. Kami tidak mau memilih hanya untuk mengesahkan keputusan yang sudah dibuat."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit ratifikasi gagal, buka daftar pemilih, dan lindungi hak oposisi."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga pemilu yang dirancang untuk menghasilkan satu jawaban?",
+          "options": [
+            {
+              "label": "Audit ratifikasi gagal dan lindungi stabilitas.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a73_c11_audit"
+              ],
+              "outcome": "Audit ratifikasi gagal membuka dokumen dan saksi. stabilitas dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8035
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas ratifikasi gagal.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a73_c11_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. ratifikasi gagal membuka sebagian data, tetapi menuntut stabilitas tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8035
+            },
+            {
+              "label": "Sita ratifikasi gagal dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a73_c11_force"
+              ],
+              "outcome": "ratifikasi gagal disita. Publik mendukung, tetapi stabilitas menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8035
+            }
+          ]
+        }
+      ],
+      "next": 8035
+    },
+    {
+      "id": 8035,
+      "act": 73,
+      "title": "Pemilu yang Terbuka",
+      "place": "TPS Terbuka",
+      "time": "Hari 2421",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Kota Percontohan",
+      "focus": "Pemilu yang Terbuka: pemilu yang terbuka",
+      "caseNote": "Perkara Pemilu yang Terbuka membuka pemilu yang terbuka dan mempertaruhkan legitimasi.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "TPS Terbuka menjadi panggung ratifikasi. Di pemilu yang terbuka, semua tanda menunjukkan dukungan, tetapi tidak ada yang berani berbeda."
+        },
+        {
+          "who": "pemilu_penutup",
+          "text": "pemilu yang terbuka menawarkan stabilitas lewat satu pilihan. legitimasi menjadi taruhan ketika demokrasi diubah menjadi ratifikasi."
+        },
+        {
+          "who": "sari_pasar",
+          "text": "Kami sudah pernah memilih. Kami tidak mau memilih hanya untuk mengesahkan keputusan yang sudah dibuat."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit pemilu yang terbuka, buka daftar pemilih, dan lindungi hak oposisi."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga pemilu yang dirancang untuk menghasilkan satu jawaban?",
+          "options": [
+            {
+              "label": "Audit pemilu yang terbuka dan lindungi legitimasi.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a73_c12_audit"
+              ],
+              "outcome": "Audit pemilu yang terbuka membuka dokumen dan saksi. legitimasi dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8036
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas pemilu yang terbuka.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a73_c12_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. pemilu yang terbuka membuka sebagian data, tetapi menuntut legitimasi tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8036
+            },
+            {
+              "label": "Sita pemilu yang terbuka dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a73_c12_force"
+              ],
+              "outcome": "pemilu yang terbuka disita. Publik mendukung, tetapi legitimasi menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8036
+            }
+          ]
+        }
+      ],
+      "next": 8036
+    },
+    {
+      "id": 8036,
+      "act": 74,
+      "title": "Hakim Warisan",
+      "place": "Mahkamah Warisan",
+      "time": "Hari 2432",
+      "bg": "office",
+      "echelon": "Jaksa Agung · Penyelidik Pemilu Penutup",
+      "focus": "Hakim Warisan: hakim warisan",
+      "caseNote": "Perkara Hakim Warisan membuka hakim warisan dan mempertaruhkan netralitas hukum.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Mahkamah Warisan menjadi mahkamah resmi. Di hakim warisan, masa lalu protagonis dipakai sebagai pasal."
+        },
+        {
+          "who": "mahkamah_warisan",
+          "text": "hakim warisan mengubah satu kemenangan menjadi tafsir resmi. netralitas hukum menjadi taruhan ketika banding dianggap pengkhianatan."
+        },
+        {
+          "who": "nara",
+          "text": "Hukum bukan monumen. Ia harus bisa dikoreksi oleh orang yang tidak hadir saat keputusan dibuat."
+        },
+        {
+          "who": "you",
+          "text": "Kita uji hakim warisan, buka komposisi hakim, dan pastikan banding tetap terbuka."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga pengadilan yang mengadili berdasarkan kisah pahlawan?",
+          "options": [
+            {
+              "label": "Audit hakim warisan dan lindungi netralitas hukum.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a74_c1_audit"
+              ],
+              "outcome": "Audit hakim warisan membuka dokumen dan saksi. netralitas hukum dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8037
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas hakim warisan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a74_c1_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. hakim warisan membuka sebagian data, tetapi menuntut netralitas hukum tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8037
+            },
+            {
+              "label": "Sita hakim warisan dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a74_c1_force"
+              ],
+              "outcome": "hakim warisan disita. Publik mendukung, tetapi netralitas hukum menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8037
+            }
+          ]
+        }
+      ],
+      "next": 8037
+    },
+    {
+      "id": 8037,
+      "act": 74,
+      "title": "Tafsir Tunggal",
+      "place": "Ruang Tafsir",
+      "time": "Hari 2435",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penyelidik Pemilu Penutup",
+      "focus": "Tafsir Tunggal: tafsir tunggal",
+      "caseNote": "Perkara Tafsir Tunggal membuka tafsir tunggal dan mempertaruhkan kebebasan berpendapat.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Ruang Tafsir menjadi mahkamah resmi. Di tafsir tunggal, masa lalu protagonis dipakai sebagai pasal."
+        },
+        {
+          "who": "mahkamah_warisan",
+          "text": "tafsir tunggal mengubah satu kemenangan menjadi tafsir resmi. kebebasan berpendapat menjadi taruhan ketika banding dianggap pengkhianatan."
+        },
+        {
+          "who": "nara",
+          "text": "Hukum bukan monumen. Ia harus bisa dikoreksi oleh orang yang tidak hadir saat keputusan dibuat."
+        },
+        {
+          "who": "you",
+          "text": "Kita uji tafsir tunggal, buka komposisi hakim, dan pastikan banding tetap terbuka."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga pengadilan yang mengadili berdasarkan kisah pahlawan?",
+          "options": [
+            {
+              "label": "Audit tafsir tunggal dan lindungi kebebasan berpendapat.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a74_c2_audit"
+              ],
+              "outcome": "Audit tafsir tunggal membuka dokumen dan saksi. kebebasan berpendapat dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8038
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas tafsir tunggal.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a74_c2_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. tafsir tunggal membuka sebagian data, tetapi menuntut kebebasan berpendapat tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8038
+            },
+            {
+              "label": "Sita tafsir tunggal dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a74_c2_force"
+              ],
+              "outcome": "tafsir tunggal disita. Publik mendukung, tetapi kebebasan berpendapat menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8038
+            }
+          ]
+        }
+      ],
+      "next": 8038
+    },
+    {
+      "id": 8038,
+      "act": 74,
+      "title": "Putusan Teladan",
+      "place": "Ruang Putusan",
+      "time": "Hari 2438",
+      "bg": "court",
+      "echelon": "Jaksa Agung · Penyelidik Pemilu Penutup",
+      "focus": "Putusan Teladan: putusan teladan",
+      "caseNote": "Perkara Putusan Teladan membuka putusan teladan dan mempertaruhkan preseden.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Ruang Putusan menjadi mahkamah resmi. Di putusan teladan, masa lalu protagonis dipakai sebagai pasal."
+        },
+        {
+          "who": "mahkamah_warisan",
+          "text": "putusan teladan mengubah satu kemenangan menjadi tafsir resmi. preseden menjadi taruhan ketika banding dianggap pengkhianatan."
+        },
+        {
+          "who": "nara",
+          "text": "Hukum bukan monumen. Ia harus bisa dikoreksi oleh orang yang tidak hadir saat keputusan dibuat."
+        },
+        {
+          "who": "you",
+          "text": "Kita uji putusan teladan, buka komposisi hakim, dan pastikan banding tetap terbuka."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga pengadilan yang mengadili berdasarkan kisah pahlawan?",
+          "options": [
+            {
+              "label": "Audit putusan teladan dan lindungi preseden.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a74_c3_audit"
+              ],
+              "outcome": "Audit putusan teladan membuka dokumen dan saksi. preseden dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8039
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas putusan teladan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a74_c3_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. putusan teladan membuka sebagian data, tetapi menuntut preseden tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8039
+            },
+            {
+              "label": "Sita putusan teladan dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a74_c3_force"
+              ],
+              "outcome": "putusan teladan disita. Publik mendukung, tetapi preseden menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8039
+            }
+          ]
+        }
+      ],
+      "next": 8039
+    },
+    {
+      "id": 8039,
+      "act": 74,
+      "title": "Banding Terlarang",
+      "place": "Ruang Banding",
+      "time": "Hari 2441",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penyelidik Pemilu Penutup",
+      "focus": "Banding Terlarang: banding terlarang",
+      "caseNote": "Perkara Banding Terlarang membuka banding terlarang dan mempertaruhkan keadilan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Ruang Banding menjadi mahkamah resmi. Di banding terlarang, masa lalu protagonis dipakai sebagai pasal."
+        },
+        {
+          "who": "mahkamah_warisan",
+          "text": "banding terlarang mengubah satu kemenangan menjadi tafsir resmi. keadilan menjadi taruhan ketika banding dianggap pengkhianatan."
+        },
+        {
+          "who": "nara",
+          "text": "Hukum bukan monumen. Ia harus bisa dikoreksi oleh orang yang tidak hadir saat keputusan dibuat."
+        },
+        {
+          "who": "you",
+          "text": "Kita uji banding terlarang, buka komposisi hakim, dan pastikan banding tetap terbuka."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga pengadilan yang mengadili berdasarkan kisah pahlawan?",
+          "options": [
+            {
+              "label": "Audit banding terlarang dan lindungi keadilan.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a74_c4_audit"
+              ],
+              "outcome": "Audit banding terlarang membuka dokumen dan saksi. keadilan dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8040
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas banding terlarang.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a74_c4_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. banding terlarang membuka sebagian data, tetapi menuntut keadilan tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8040
+            },
+            {
+              "label": "Sita banding terlarang dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a74_c4_force"
+              ],
+              "outcome": "banding terlarang disita. Publik mendukung, tetapi keadilan menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8040
+            }
+          ]
+        }
+      ],
+      "next": 8040
+    },
+    {
+      "id": 8040,
+      "act": 74,
+      "title": "Saksi Protagonis",
+      "place": "Ruang Saksi",
+      "time": "Hari 2444",
+      "bg": "hq",
+      "echelon": "Jaksa Agung · Penyelidik Pemilu Penutup",
+      "focus": "Saksi Protagonis: saksi protagonis",
+      "caseNote": "Perkara Saksi Protagonis membuka saksi protagonis dan mempertaruhkan kebenaran.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Ruang Saksi menjadi mahkamah resmi. Di saksi protagonis, masa lalu protagonis dipakai sebagai pasal."
+        },
+        {
+          "who": "mahkamah_warisan",
+          "text": "saksi protagonis mengubah satu kemenangan menjadi tafsir resmi. kebenaran menjadi taruhan ketika banding dianggap pengkhianatan."
+        },
+        {
+          "who": "nara",
+          "text": "Hukum bukan monumen. Ia harus bisa dikoreksi oleh orang yang tidak hadir saat keputusan dibuat."
+        },
+        {
+          "who": "you",
+          "text": "Kita uji saksi protagonis, buka komposisi hakim, dan pastikan banding tetap terbuka."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga pengadilan yang mengadili berdasarkan kisah pahlawan?",
+          "options": [
+            {
+              "label": "Audit saksi protagonis dan lindungi kebenaran.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a74_c5_audit"
+              ],
+              "outcome": "Audit saksi protagonis membuka dokumen dan saksi. kebenaran dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8041
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas saksi protagonis.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a74_c5_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. saksi protagonis membuka sebagian data, tetapi menuntut kebenaran tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8041
+            },
+            {
+              "label": "Sita saksi protagonis dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a74_c5_force"
+              ],
+              "outcome": "saksi protagonis disita. Publik mendukung, tetapi kebenaran menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8041
+            }
+          ]
+        }
+      ],
+      "next": 8041
+    },
+    {
+      "id": 8041,
+      "act": 74,
+      "title": "Pengacara Oposisi",
+      "place": "Kantor Pengacara",
+      "time": "Hari 2447",
+      "bg": "agung",
+      "echelon": "Jaksa Agung · Penyelidik Pemilu Penutup",
+      "focus": "Pengacara Oposisi: pengacara oposisi",
+      "caseNote": "Perkara Pengacara Oposisi membuka pengacara oposisi dan mempertaruhkan akses keadilan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Kantor Pengacara menjadi mahkamah resmi. Di pengacara oposisi, masa lalu protagonis dipakai sebagai pasal."
+        },
+        {
+          "who": "mahkamah_warisan",
+          "text": "pengacara oposisi mengubah satu kemenangan menjadi tafsir resmi. akses keadilan menjadi taruhan ketika banding dianggap pengkhianatan."
+        },
+        {
+          "who": "nara",
+          "text": "Hukum bukan monumen. Ia harus bisa dikoreksi oleh orang yang tidak hadir saat keputusan dibuat."
+        },
+        {
+          "who": "you",
+          "text": "Kita uji pengacara oposisi, buka komposisi hakim, dan pastikan banding tetap terbuka."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga pengadilan yang mengadili berdasarkan kisah pahlawan?",
+          "options": [
+            {
+              "label": "Audit pengacara oposisi dan lindungi akses keadilan.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a74_c6_audit"
+              ],
+              "outcome": "Audit pengacara oposisi membuka dokumen dan saksi. akses keadilan dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8042
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas pengacara oposisi.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a74_c6_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. pengacara oposisi membuka sebagian data, tetapi menuntut akses keadilan tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8042
+            },
+            {
+              "label": "Sita pengacara oposisi dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a74_c6_force"
+              ],
+              "outcome": "pengacara oposisi disita. Publik mendukung, tetapi akses keadilan menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8042
+            }
+          ]
+        }
+      ],
+      "next": 8042
+    },
+    {
+      "id": 8042,
+      "act": 74,
+      "title": "Arsip Putusan",
+      "place": "Arsip Mahkamah",
+      "time": "Hari 2450",
+      "bg": "audit",
+      "echelon": "Jaksa Agung · Penyelidik Pemilu Penutup",
+      "focus": "Arsip Putusan: arsip putusan",
+      "caseNote": "Perkara Arsip Putusan membuka arsip putusan dan mempertaruhkan sejarah hukum.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Arsip Mahkamah menjadi mahkamah resmi. Di arsip putusan, masa lalu protagonis dipakai sebagai pasal."
+        },
+        {
+          "who": "mahkamah_warisan",
+          "text": "arsip putusan mengubah satu kemenangan menjadi tafsir resmi. sejarah hukum menjadi taruhan ketika banding dianggap pengkhianatan."
+        },
+        {
+          "who": "nara",
+          "text": "Hukum bukan monumen. Ia harus bisa dikoreksi oleh orang yang tidak hadir saat keputusan dibuat."
+        },
+        {
+          "who": "you",
+          "text": "Kita uji arsip putusan, buka komposisi hakim, dan pastikan banding tetap terbuka."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga pengadilan yang mengadili berdasarkan kisah pahlawan?",
+          "options": [
+            {
+              "label": "Audit arsip putusan dan lindungi sejarah hukum.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a74_c7_audit"
+              ],
+              "outcome": "Audit arsip putusan membuka dokumen dan saksi. sejarah hukum dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8043
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas arsip putusan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a74_c7_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. arsip putusan membuka sebagian data, tetapi menuntut sejarah hukum tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8043
+            },
+            {
+              "label": "Sita arsip putusan dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a74_c7_force"
+              ],
+              "outcome": "arsip putusan disita. Publik mendukung, tetapi sejarah hukum menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8043
+            }
+          ]
+        }
+      ],
+      "next": 8043
+    },
+    {
+      "id": 8043,
+      "act": 74,
+      "title": "Hakim Rakyat",
+      "place": "Kursi Rakyat",
+      "time": "Hari 2453",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penyelidik Pemilu Penutup",
+      "focus": "Hakim Rakyat: hakim rakyat",
+      "caseNote": "Perkara Hakim Rakyat membuka hakim rakyat dan mempertaruhkan partisipasi.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Kursi Rakyat menjadi mahkamah resmi. Di hakim rakyat, masa lalu protagonis dipakai sebagai pasal."
+        },
+        {
+          "who": "mahkamah_warisan",
+          "text": "hakim rakyat mengubah satu kemenangan menjadi tafsir resmi. partisipasi menjadi taruhan ketika banding dianggap pengkhianatan."
+        },
+        {
+          "who": "nara",
+          "text": "Hukum bukan monumen. Ia harus bisa dikoreksi oleh orang yang tidak hadir saat keputusan dibuat."
+        },
+        {
+          "who": "you",
+          "text": "Kita uji hakim rakyat, buka komposisi hakim, dan pastikan banding tetap terbuka."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga pengadilan yang mengadili berdasarkan kisah pahlawan?",
+          "options": [
+            {
+              "label": "Audit hakim rakyat dan lindungi partisipasi.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a74_c8_audit"
+              ],
+              "outcome": "Audit hakim rakyat membuka dokumen dan saksi. partisipasi dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8044
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas hakim rakyat.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a74_c8_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. hakim rakyat membuka sebagian data, tetapi menuntut partisipasi tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8044
+            },
+            {
+              "label": "Sita hakim rakyat dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a74_c8_force"
+              ],
+              "outcome": "hakim rakyat disita. Publik mendukung, tetapi partisipasi menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8044
+            }
+          ]
+        }
+      ],
+      "next": 8044
+    },
+    {
+      "id": 8044,
+      "act": 74,
+      "title": "Yurisdiksi Warisan",
+      "place": "Ruang Yurisdiksi",
+      "time": "Hari 2456",
+      "bg": "office",
+      "echelon": "Jaksa Agung · Penyelidik Pemilu Penutup",
+      "focus": "Yurisdiksi Warisan: yurisdiksi warisan",
+      "caseNote": "Perkara Yurisdiksi Warisan membuka yurisdiksi warisan dan mempertaruhkan kedaulatan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Ruang Yurisdiksi menjadi mahkamah resmi. Di yurisdiksi warisan, masa lalu protagonis dipakai sebagai pasal."
+        },
+        {
+          "who": "mahkamah_warisan",
+          "text": "yurisdiksi warisan mengubah satu kemenangan menjadi tafsir resmi. kedaulatan menjadi taruhan ketika banding dianggap pengkhianatan."
+        },
+        {
+          "who": "nara",
+          "text": "Hukum bukan monumen. Ia harus bisa dikoreksi oleh orang yang tidak hadir saat keputusan dibuat."
+        },
+        {
+          "who": "you",
+          "text": "Kita uji yurisdiksi warisan, buka komposisi hakim, dan pastikan banding tetap terbuka."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga pengadilan yang mengadili berdasarkan kisah pahlawan?",
+          "options": [
+            {
+              "label": "Audit yurisdiksi warisan dan lindungi kedaulatan.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a74_c9_audit"
+              ],
+              "outcome": "Audit yurisdiksi warisan membuka dokumen dan saksi. kedaulatan dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8045
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas yurisdiksi warisan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a74_c9_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. yurisdiksi warisan membuka sebagian data, tetapi menuntut kedaulatan tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8045
+            },
+            {
+              "label": "Sita yurisdiksi warisan dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a74_c9_force"
+              ],
+              "outcome": "yurisdiksi warisan disita. Publik mendukung, tetapi kedaulatan menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8045
+            }
+          ]
+        }
+      ],
+      "next": 8045
+    },
+    {
+      "id": 8045,
+      "act": 74,
+      "title": "Korban yang Menolak",
+      "place": "Ruang Korban",
+      "time": "Hari 2459",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penyelidik Pemilu Penutup",
+      "focus": "Korban yang Menolak: korban yang menolak",
+      "caseNote": "Perkara Korban yang Menolak membuka korban yang menolak dan mempertaruhkan hak korban.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Ruang Korban menjadi mahkamah resmi. Di korban yang menolak, masa lalu protagonis dipakai sebagai pasal."
+        },
+        {
+          "who": "mahkamah_warisan",
+          "text": "korban yang menolak mengubah satu kemenangan menjadi tafsir resmi. hak korban menjadi taruhan ketika banding dianggap pengkhianatan."
+        },
+        {
+          "who": "nara",
+          "text": "Hukum bukan monumen. Ia harus bisa dikoreksi oleh orang yang tidak hadir saat keputusan dibuat."
+        },
+        {
+          "who": "you",
+          "text": "Kita uji korban yang menolak, buka komposisi hakim, dan pastikan banding tetap terbuka."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga pengadilan yang mengadili berdasarkan kisah pahlawan?",
+          "options": [
+            {
+              "label": "Audit korban yang menolak dan lindungi hak korban.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a74_c10_audit"
+              ],
+              "outcome": "Audit korban yang menolak membuka dokumen dan saksi. hak korban dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8046
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas korban yang menolak.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a74_c10_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. korban yang menolak membuka sebagian data, tetapi menuntut hak korban tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8046
+            },
+            {
+              "label": "Sita korban yang menolak dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a74_c10_force"
+              ],
+              "outcome": "korban yang menolak disita. Publik mendukung, tetapi hak korban menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8046
+            }
+          ]
+        }
+      ],
+      "next": 8046
+    },
+    {
+      "id": 8046,
+      "act": 74,
+      "title": "Putusan Akhir",
+      "place": "Aula Putusan",
+      "time": "Hari 2462",
+      "bg": "court",
+      "echelon": "Jaksa Agung · Penyelidik Pemilu Penutup",
+      "focus": "Putusan Akhir: putusan akhir",
+      "caseNote": "Perkara Putusan Akhir membuka putusan akhir dan mempertaruhkan kepastian.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Aula Putusan menjadi mahkamah resmi. Di putusan akhir, masa lalu protagonis dipakai sebagai pasal."
+        },
+        {
+          "who": "mahkamah_warisan",
+          "text": "putusan akhir mengubah satu kemenangan menjadi tafsir resmi. kepastian menjadi taruhan ketika banding dianggap pengkhianatan."
+        },
+        {
+          "who": "nara",
+          "text": "Hukum bukan monumen. Ia harus bisa dikoreksi oleh orang yang tidak hadir saat keputusan dibuat."
+        },
+        {
+          "who": "you",
+          "text": "Kita uji putusan akhir, buka komposisi hakim, dan pastikan banding tetap terbuka."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga pengadilan yang mengadili berdasarkan kisah pahlawan?",
+          "options": [
+            {
+              "label": "Audit putusan akhir dan lindungi kepastian.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a74_c11_audit"
+              ],
+              "outcome": "Audit putusan akhir membuka dokumen dan saksi. kepastian dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8047
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas putusan akhir.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a74_c11_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. putusan akhir membuka sebagian data, tetapi menuntut kepastian tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8047
+            },
+            {
+              "label": "Sita putusan akhir dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a74_c11_force"
+              ],
+              "outcome": "putusan akhir disita. Publik mendukung, tetapi kepastian menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8047
+            }
+          ]
+        }
+      ],
+      "next": 8047
+    },
+    {
+      "id": 8047,
+      "act": 74,
+      "title": "Mahkamah yang Terbuka",
+      "place": "Teras Mahkamah",
+      "time": "Hari 2465",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penyelidik Pemilu Penutup",
+      "focus": "Mahkamah yang Terbuka: mahkamah yang terbuka",
+      "caseNote": "Perkara Mahkamah yang Terbuka membuka mahkamah yang terbuka dan mempertaruhkan kepercayaan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Teras Mahkamah menjadi mahkamah resmi. Di mahkamah yang terbuka, masa lalu protagonis dipakai sebagai pasal."
+        },
+        {
+          "who": "mahkamah_warisan",
+          "text": "mahkamah yang terbuka mengubah satu kemenangan menjadi tafsir resmi. kepercayaan menjadi taruhan ketika banding dianggap pengkhianatan."
+        },
+        {
+          "who": "nara",
+          "text": "Hukum bukan monumen. Ia harus bisa dikoreksi oleh orang yang tidak hadir saat keputusan dibuat."
+        },
+        {
+          "who": "you",
+          "text": "Kita uji mahkamah yang terbuka, buka komposisi hakim, dan pastikan banding tetap terbuka."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga pengadilan yang mengadili berdasarkan kisah pahlawan?",
+          "options": [
+            {
+              "label": "Audit mahkamah yang terbuka dan lindungi kepercayaan.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a74_c12_audit"
+              ],
+              "outcome": "Audit mahkamah yang terbuka membuka dokumen dan saksi. kepercayaan dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8048
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas mahkamah yang terbuka.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a74_c12_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. mahkamah yang terbuka membuka sebagian data, tetapi menuntut kepercayaan tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8048
+            },
+            {
+              "label": "Sita mahkamah yang terbuka dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a74_c12_force"
+              ],
+              "outcome": "mahkamah yang terbuka disita. Publik mendukung, tetapi kepercayaan menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8048
+            }
+          ]
+        }
+      ],
+      "next": 8048
+    },
+    {
+      "id": 8048,
+      "act": 75,
+      "title": "Dana Abadi",
+      "place": "Bank Warisan",
+      "time": "Hari 2476",
+      "bg": "office",
+      "echelon": "Jaksa Agung · Penuntut Mahkamah Warisan",
+      "focus": "Dana Abadi: dana abadi",
+      "caseNote": "Perkara Dana Abadi membuka dana abadi dan mempertaruhkan anggaran publik.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Bank Warisan menjadi pusat dana warisan. Di dana abadi, angka besar dipakai untuk membenarkan bangunan besar."
+        },
+        {
+          "who": "bank_warisan",
+          "text": "dana abadi mengubah warisan menjadi aset. anggaran publik menjadi jaminan dalam pembangunan yang tidak pernah selesai."
+        },
+        {
+          "who": "amara",
+          "text": "Monumen tidak membayar guru. Bank yang membiayainya tetap menagih setiap tahun."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit dana abadi, buka aliran dana, dan hentikan utang yang tidak disetujui publik."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau mengadili bank yang membiayai monumen atas nama masa depan?",
+          "options": [
+            {
+              "label": "Audit dana abadi dan lindungi anggaran publik.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a75_c1_audit"
+              ],
+              "outcome": "Audit dana abadi membuka dokumen dan saksi. anggaran publik dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8049
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas dana abadi.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a75_c1_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. dana abadi membuka sebagian data, tetapi menuntut anggaran publik tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8049
+            },
+            {
+              "label": "Sita dana abadi dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a75_c1_force"
+              ],
+              "outcome": "dana abadi disita. Publik mendukung, tetapi anggaran publik menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8049
+            }
+          ]
+        }
+      ],
+      "next": 8049
+    },
+    {
+      "id": 8049,
+      "act": 75,
+      "title": "Saham Warisan",
+      "place": "Bursa",
+      "time": "Hari 2479",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penuntut Mahkamah Warisan",
+      "focus": "Saham Warisan: saham warisan",
+      "caseNote": "Perkara Saham Warisan membuka saham warisan dan mempertaruhkan kepemilikan negara.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Bursa menjadi pusat dana warisan. Di saham warisan, angka besar dipakai untuk membenarkan bangunan besar."
+        },
+        {
+          "who": "bank_warisan",
+          "text": "saham warisan mengubah warisan menjadi aset. kepemilikan negara menjadi jaminan dalam pembangunan yang tidak pernah selesai."
+        },
+        {
+          "who": "amara",
+          "text": "Monumen tidak membayar guru. Bank yang membiayainya tetap menagih setiap tahun."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit saham warisan, buka aliran dana, dan hentikan utang yang tidak disetujui publik."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau mengadili bank yang membiayai monumen atas nama masa depan?",
+          "options": [
+            {
+              "label": "Audit saham warisan dan lindungi kepemilikan negara.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a75_c2_audit"
+              ],
+              "outcome": "Audit saham warisan membuka dokumen dan saksi. kepemilikan negara dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8050
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas saham warisan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a75_c2_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. saham warisan membuka sebagian data, tetapi menuntut kepemilikan negara tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8050
+            },
+            {
+              "label": "Sita saham warisan dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a75_c2_force"
+              ],
+              "outcome": "saham warisan disita. Publik mendukung, tetapi kepemilikan negara menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8050
+            }
+          ]
+        }
+      ],
+      "next": 8050
+    },
+    {
+      "id": 8050,
+      "act": 75,
+      "title": "Utang Monumen",
+      "place": "Kantor Utang",
+      "time": "Hari 2482",
+      "bg": "court",
+      "echelon": "Jaksa Agung · Penuntut Mahkamah Warisan",
+      "focus": "Utang Monumen: utang monumen",
+      "caseNote": "Perkara Utang Monumen membuka utang monumen dan mempertaruhkan masa depan anak.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Kantor Utang menjadi pusat dana warisan. Di utang monumen, angka besar dipakai untuk membenarkan bangunan besar."
+        },
+        {
+          "who": "bank_warisan",
+          "text": "utang monumen mengubah warisan menjadi aset. masa depan anak menjadi jaminan dalam pembangunan yang tidak pernah selesai."
+        },
+        {
+          "who": "amara",
+          "text": "Monumen tidak membayar guru. Bank yang membiayainya tetap menagih setiap tahun."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit utang monumen, buka aliran dana, dan hentikan utang yang tidak disetujui publik."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau mengadili bank yang membiayai monumen atas nama masa depan?",
+          "options": [
+            {
+              "label": "Audit utang monumen dan lindungi masa depan anak.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a75_c3_audit"
+              ],
+              "outcome": "Audit utang monumen membuka dokumen dan saksi. masa depan anak dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8051
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas utang monumen.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a75_c3_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. utang monumen membuka sebagian data, tetapi menuntut masa depan anak tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8051
+            },
+            {
+              "label": "Sita utang monumen dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a75_c3_force"
+              ],
+              "outcome": "utang monumen disita. Publik mendukung, tetapi masa depan anak menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8051
+            }
+          ]
+        }
+      ],
+      "next": 8051
+    },
+    {
+      "id": 8051,
+      "act": 75,
+      "title": "Pajak Warisan",
+      "place": "Kantor Pajak",
+      "time": "Hari 2485",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Mahkamah Warisan",
+      "focus": "Pajak Warisan: pajak warisan",
+      "caseNote": "Perkara Pajak Warisan membuka pajak warisan dan mempertaruhkan layanan publik.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Kantor Pajak menjadi pusat dana warisan. Di pajak warisan, angka besar dipakai untuk membenarkan bangunan besar."
+        },
+        {
+          "who": "bank_warisan",
+          "text": "pajak warisan mengubah warisan menjadi aset. layanan publik menjadi jaminan dalam pembangunan yang tidak pernah selesai."
+        },
+        {
+          "who": "amara",
+          "text": "Monumen tidak membayar guru. Bank yang membiayainya tetap menagih setiap tahun."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit pajak warisan, buka aliran dana, dan hentikan utang yang tidak disetujui publik."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau mengadili bank yang membiayai monumen atas nama masa depan?",
+          "options": [
+            {
+              "label": "Audit pajak warisan dan lindungi layanan publik.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a75_c4_audit"
+              ],
+              "outcome": "Audit pajak warisan membuka dokumen dan saksi. layanan publik dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8052
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas pajak warisan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a75_c4_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. pajak warisan membuka sebagian data, tetapi menuntut layanan publik tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8052
+            },
+            {
+              "label": "Sita pajak warisan dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a75_c4_force"
+              ],
+              "outcome": "pajak warisan disita. Publik mendukung, tetapi layanan publik menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8052
+            }
+          ]
+        }
+      ],
+      "next": 8052
+    },
+    {
+      "id": 8052,
+      "act": 75,
+      "title": "Asuransi Warisan",
+      "place": "Kantor Asuransi",
+      "time": "Hari 2488",
+      "bg": "hq",
+      "echelon": "Jaksa Agung · Penuntut Mahkamah Warisan",
+      "focus": "Asuransi Warisan: asuransi warisan",
+      "caseNote": "Perkara Asuransi Warisan membuka asuransi warisan dan mempertaruhkan korban.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Kantor Asuransi menjadi pusat dana warisan. Di asuransi warisan, angka besar dipakai untuk membenarkan bangunan besar."
+        },
+        {
+          "who": "bank_warisan",
+          "text": "asuransi warisan mengubah warisan menjadi aset. korban menjadi jaminan dalam pembangunan yang tidak pernah selesai."
+        },
+        {
+          "who": "amara",
+          "text": "Monumen tidak membayar guru. Bank yang membiayainya tetap menagih setiap tahun."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit asuransi warisan, buka aliran dana, dan hentikan utang yang tidak disetujui publik."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau mengadili bank yang membiayai monumen atas nama masa depan?",
+          "options": [
+            {
+              "label": "Audit asuransi warisan dan lindungi korban.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a75_c5_audit"
+              ],
+              "outcome": "Audit asuransi warisan membuka dokumen dan saksi. korban dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8053
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas asuransi warisan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a75_c5_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. asuransi warisan membuka sebagian data, tetapi menuntut korban tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8053
+            },
+            {
+              "label": "Sita asuransi warisan dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a75_c5_force"
+              ],
+              "outcome": "asuransi warisan disita. Publik mendukung, tetapi korban menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8053
+            }
+          ]
+        }
+      ],
+      "next": 8053
+    },
+    {
+      "id": 8053,
+      "act": 75,
+      "title": "Kartu Warga",
+      "place": "Pusat Kartu",
+      "time": "Hari 2491",
+      "bg": "agung",
+      "echelon": "Jaksa Agung · Penuntut Mahkamah Warisan",
+      "focus": "Kartu Warga: kartu warga",
+      "caseNote": "Perkara Kartu Warga membuka kartu warga dan mempertaruhkan data pribadi.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Pusat Kartu menjadi pusat dana warisan. Di kartu warga, angka besar dipakai untuk membenarkan bangunan besar."
+        },
+        {
+          "who": "bank_warisan",
+          "text": "kartu warga mengubah warisan menjadi aset. data pribadi menjadi jaminan dalam pembangunan yang tidak pernah selesai."
+        },
+        {
+          "who": "amara",
+          "text": "Monumen tidak membayar guru. Bank yang membiayainya tetap menagih setiap tahun."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit kartu warga, buka aliran dana, dan hentikan utang yang tidak disetujui publik."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau mengadili bank yang membiayai monumen atas nama masa depan?",
+          "options": [
+            {
+              "label": "Audit kartu warga dan lindungi data pribadi.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a75_c6_audit"
+              ],
+              "outcome": "Audit kartu warga membuka dokumen dan saksi. data pribadi dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8054
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas kartu warga.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a75_c6_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. kartu warga membuka sebagian data, tetapi menuntut data pribadi tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8054
+            },
+            {
+              "label": "Sita kartu warga dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a75_c6_force"
+              ],
+              "outcome": "kartu warga disita. Publik mendukung, tetapi data pribadi menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8054
+            }
+          ]
+        }
+      ],
+      "next": 8054
+    },
+    {
+      "id": 8054,
+      "act": 75,
+      "title": "Bank Tanah",
+      "place": "Bank Tanah",
+      "time": "Hari 2494",
+      "bg": "audit",
+      "echelon": "Jaksa Agung · Penuntut Mahkamah Warisan",
+      "focus": "Bank Tanah: bank tanah",
+      "caseNote": "Perkara Bank Tanah membuka bank tanah dan mempertaruhkan tanah adat.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Bank Tanah menjadi pusat dana warisan. Di bank tanah, angka besar dipakai untuk membenarkan bangunan besar."
+        },
+        {
+          "who": "bank_warisan",
+          "text": "bank tanah mengubah warisan menjadi aset. tanah adat menjadi jaminan dalam pembangunan yang tidak pernah selesai."
+        },
+        {
+          "who": "amara",
+          "text": "Monumen tidak membayar guru. Bank yang membiayainya tetap menagih setiap tahun."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit bank tanah, buka aliran dana, dan hentikan utang yang tidak disetujui publik."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau mengadili bank yang membiayai monumen atas nama masa depan?",
+          "options": [
+            {
+              "label": "Audit bank tanah dan lindungi tanah adat.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a75_c7_audit"
+              ],
+              "outcome": "Audit bank tanah membuka dokumen dan saksi. tanah adat dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8055
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas bank tanah.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a75_c7_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. bank tanah membuka sebagian data, tetapi menuntut tanah adat tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8055
+            },
+            {
+              "label": "Sita bank tanah dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a75_c7_force"
+              ],
+              "outcome": "bank tanah disita. Publik mendukung, tetapi tanah adat menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8055
+            }
+          ]
+        }
+      ],
+      "next": 8055
+    },
+    {
+      "id": 8055,
+      "act": 75,
+      "title": "Dana Sekolah",
+      "place": "Dana Pendidikan",
+      "time": "Hari 2497",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penuntut Mahkamah Warisan",
+      "focus": "Dana Sekolah: dana sekolah",
+      "caseNote": "Perkara Dana Sekolah membuka dana sekolah dan mempertaruhkan masa depan murid.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Dana Pendidikan menjadi pusat dana warisan. Di dana sekolah, angka besar dipakai untuk membenarkan bangunan besar."
+        },
+        {
+          "who": "bank_warisan",
+          "text": "dana sekolah mengubah warisan menjadi aset. masa depan murid menjadi jaminan dalam pembangunan yang tidak pernah selesai."
+        },
+        {
+          "who": "amara",
+          "text": "Monumen tidak membayar guru. Bank yang membiayainya tetap menagih setiap tahun."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit dana sekolah, buka aliran dana, dan hentikan utang yang tidak disetujui publik."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau mengadili bank yang membiayai monumen atas nama masa depan?",
+          "options": [
+            {
+              "label": "Audit dana sekolah dan lindungi masa depan murid.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a75_c8_audit"
+              ],
+              "outcome": "Audit dana sekolah membuka dokumen dan saksi. masa depan murid dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8056
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas dana sekolah.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a75_c8_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. dana sekolah membuka sebagian data, tetapi menuntut masa depan murid tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8056
+            },
+            {
+              "label": "Sita dana sekolah dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a75_c8_force"
+              ],
+              "outcome": "dana sekolah disita. Publik mendukung, tetapi masa depan murid menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8056
+            }
+          ]
+        }
+      ],
+      "next": 8056
+    },
+    {
+      "id": 8056,
+      "act": 75,
+      "title": "Investasi Gelap",
+      "place": "Ruang Investasi",
+      "time": "Hari 2500",
+      "bg": "office",
+      "echelon": "Jaksa Agung · Penuntut Mahkamah Warisan",
+      "focus": "Investasi Gelap: investasi gelap",
+      "caseNote": "Perkara Investasi Gelap membuka investasi gelap dan mempertaruhkan ekonomi.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Ruang Investasi menjadi pusat dana warisan. Di investasi gelap, angka besar dipakai untuk membenarkan bangunan besar."
+        },
+        {
+          "who": "bank_warisan",
+          "text": "investasi gelap mengubah warisan menjadi aset. ekonomi menjadi jaminan dalam pembangunan yang tidak pernah selesai."
+        },
+        {
+          "who": "amara",
+          "text": "Monumen tidak membayar guru. Bank yang membiayainya tetap menagih setiap tahun."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit investasi gelap, buka aliran dana, dan hentikan utang yang tidak disetujui publik."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau mengadili bank yang membiayai monumen atas nama masa depan?",
+          "options": [
+            {
+              "label": "Audit investasi gelap dan lindungi ekonomi.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a75_c9_audit"
+              ],
+              "outcome": "Audit investasi gelap membuka dokumen dan saksi. ekonomi dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8057
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas investasi gelap.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a75_c9_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. investasi gelap membuka sebagian data, tetapi menuntut ekonomi tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8057
+            },
+            {
+              "label": "Sita investasi gelap dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a75_c9_force"
+              ],
+              "outcome": "investasi gelap disita. Publik mendukung, tetapi ekonomi menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8057
+            }
+          ]
+        }
+      ],
+      "next": 8057
+    },
+    {
+      "id": 8057,
+      "act": 75,
+      "title": "Audit Warisan",
+      "place": "Ruang Audit",
+      "time": "Hari 2503",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penuntut Mahkamah Warisan",
+      "focus": "Audit Warisan: audit warisan",
+      "caseNote": "Perkara Audit Warisan membuka audit warisan dan mempertaruhkan transparansi.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Ruang Audit menjadi pusat dana warisan. Di audit warisan, angka besar dipakai untuk membenarkan bangunan besar."
+        },
+        {
+          "who": "bank_warisan",
+          "text": "audit warisan mengubah warisan menjadi aset. transparansi menjadi jaminan dalam pembangunan yang tidak pernah selesai."
+        },
+        {
+          "who": "amara",
+          "text": "Monumen tidak membayar guru. Bank yang membiayainya tetap menagih setiap tahun."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit audit warisan, buka aliran dana, dan hentikan utang yang tidak disetujui publik."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau mengadili bank yang membiayai monumen atas nama masa depan?",
+          "options": [
+            {
+              "label": "Audit audit warisan dan lindungi transparansi.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a75_c10_audit"
+              ],
+              "outcome": "Audit audit warisan membuka dokumen dan saksi. transparansi dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8058
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas audit warisan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a75_c10_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. audit warisan membuka sebagian data, tetapi menuntut transparansi tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8058
+            },
+            {
+              "label": "Sita audit warisan dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a75_c10_force"
+              ],
+              "outcome": "audit warisan disita. Publik mendukung, tetapi transparansi menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8058
+            }
+          ]
+        }
+      ],
+      "next": 8058
+    },
+    {
+      "id": 8058,
+      "act": 75,
+      "title": "Krisis Monumen",
+      "place": "Ruang Krisis",
+      "time": "Hari 2506",
+      "bg": "court",
+      "echelon": "Jaksa Agung · Penuntut Mahkamah Warisan",
+      "focus": "Krisis Monumen: krisis monumen",
+      "caseNote": "Perkara Krisis Monumen membuka krisis monumen dan mempertaruhkan stabilitas.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Ruang Krisis menjadi pusat dana warisan. Di krisis monumen, angka besar dipakai untuk membenarkan bangunan besar."
+        },
+        {
+          "who": "bank_warisan",
+          "text": "krisis monumen mengubah warisan menjadi aset. stabilitas menjadi jaminan dalam pembangunan yang tidak pernah selesai."
+        },
+        {
+          "who": "amara",
+          "text": "Monumen tidak membayar guru. Bank yang membiayainya tetap menagih setiap tahun."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit krisis monumen, buka aliran dana, dan hentikan utang yang tidak disetujui publik."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau mengadili bank yang membiayai monumen atas nama masa depan?",
+          "options": [
+            {
+              "label": "Audit krisis monumen dan lindungi stabilitas.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a75_c11_audit"
+              ],
+              "outcome": "Audit krisis monumen membuka dokumen dan saksi. stabilitas dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8059
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas krisis monumen.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a75_c11_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. krisis monumen membuka sebagian data, tetapi menuntut stabilitas tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8059
+            },
+            {
+              "label": "Sita krisis monumen dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a75_c11_force"
+              ],
+              "outcome": "krisis monumen disita. Publik mendukung, tetapi stabilitas menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8059
+            }
+          ]
+        }
+      ],
+      "next": 8059
+    },
+    {
+      "id": 8059,
+      "act": 75,
+      "title": "Bank yang Terbuka",
+      "place": "Bank Rakyat",
+      "time": "Hari 2509",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Mahkamah Warisan",
+      "focus": "Bank yang Terbuka: bank yang terbuka",
+      "caseNote": "Perkara Bank yang Terbuka membuka bank yang terbuka dan mempertaruhkan kepercayaan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Bank Rakyat menjadi pusat dana warisan. Di bank yang terbuka, angka besar dipakai untuk membenarkan bangunan besar."
+        },
+        {
+          "who": "bank_warisan",
+          "text": "bank yang terbuka mengubah warisan menjadi aset. kepercayaan menjadi jaminan dalam pembangunan yang tidak pernah selesai."
+        },
+        {
+          "who": "amara",
+          "text": "Monumen tidak membayar guru. Bank yang membiayainya tetap menagih setiap tahun."
+        },
+        {
+          "who": "you",
+          "text": "Kita audit bank yang terbuka, buka aliran dana, dan hentikan utang yang tidak disetujui publik."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau mengadili bank yang membiayai monumen atas nama masa depan?",
+          "options": [
+            {
+              "label": "Audit bank yang terbuka dan lindungi kepercayaan.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a75_c12_audit"
+              ],
+              "outcome": "Audit bank yang terbuka membuka dokumen dan saksi. kepercayaan dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8060
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas bank yang terbuka.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a75_c12_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. bank yang terbuka membuka sebagian data, tetapi menuntut kepercayaan tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8060
+            },
+            {
+              "label": "Sita bank yang terbuka dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a75_c12_force"
+              ],
+              "outcome": "bank yang terbuka disita. Publik mendukung, tetapi kepercayaan menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8060
+            }
+          ]
+        }
+      ],
+      "next": 8060
+    },
+    {
+      "id": 8060,
+      "act": 76,
+      "title": "Buku Warisan",
+      "place": "Perpustakaan",
+      "time": "Hari 2520",
+      "bg": "office",
+      "echelon": "Jaksa Agung · Penuntut Bank Warisan",
+      "focus": "Buku Warisan: buku warisan",
+      "caseNote": "Perkara Buku Warisan membuka buku warisan dan mempertaruhkan kebebasan belajar.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Perpustakaan menjadi ruang kelas warisan. Di buku warisan, pahlawan diajarkan tanpa keraguan."
+        },
+        {
+          "who": "sekolah_warisan",
+          "text": "buku warisan mengubah sejarah menjadi pelajaran kesetiaan. kebebasan belajar menjadi taruhan ketika murid belajar berhenti bertanya."
+        },
+        {
+          "who": "sena",
+          "text": "Aku dulu menyembunyikan arsip karena takut kau mengulang sejarah. Sekarang aku takut sejarahmu sendiri menjadi penjara."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka buku warisan, lindungi guru, dan beri murid akses ke versi yang berbeda."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga sekolah yang mengajarkan satu pahlawan tanpa pertanyaan?",
+          "options": [
+            {
+              "label": "Audit buku warisan dan lindungi kebebasan belajar.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a76_c1_audit"
+              ],
+              "outcome": "Audit buku warisan membuka dokumen dan saksi. kebebasan belajar dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8061
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas buku warisan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a76_c1_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. buku warisan membuka sebagian data, tetapi menuntut kebebasan belajar tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8061
+            },
+            {
+              "label": "Sita buku warisan dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a76_c1_force"
+              ],
+              "outcome": "buku warisan disita. Publik mendukung, tetapi kebebasan belajar menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8061
+            }
+          ]
+        }
+      ],
+      "next": 8061
+    },
+    {
+      "id": 8061,
+      "act": 76,
+      "title": "Kurikulum Protagonis",
+      "place": "Ruang Kurikulum",
+      "time": "Hari 2523",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penuntut Bank Warisan",
+      "focus": "Kurikulum Protagonis: kurikulum protagonis",
+      "caseNote": "Perkara Kurikulum Protagonis membuka kurikulum protagonis dan mempertaruhkan masa depan murid.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Ruang Kurikulum menjadi ruang kelas warisan. Di kurikulum protagonis, pahlawan diajarkan tanpa keraguan."
+        },
+        {
+          "who": "sekolah_warisan",
+          "text": "kurikulum protagonis mengubah sejarah menjadi pelajaran kesetiaan. masa depan murid menjadi taruhan ketika murid belajar berhenti bertanya."
+        },
+        {
+          "who": "sena",
+          "text": "Aku dulu menyembunyikan arsip karena takut kau mengulang sejarah. Sekarang aku takut sejarahmu sendiri menjadi penjara."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka kurikulum protagonis, lindungi guru, dan beri murid akses ke versi yang berbeda."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga sekolah yang mengajarkan satu pahlawan tanpa pertanyaan?",
+          "options": [
+            {
+              "label": "Audit kurikulum protagonis dan lindungi masa depan murid.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a76_c2_audit"
+              ],
+              "outcome": "Audit kurikulum protagonis membuka dokumen dan saksi. masa depan murid dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8062
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas kurikulum protagonis.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a76_c2_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. kurikulum protagonis membuka sebagian data, tetapi menuntut masa depan murid tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8062
+            },
+            {
+              "label": "Sita kurikulum protagonis dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a76_c2_force"
+              ],
+              "outcome": "kurikulum protagonis disita. Publik mendukung, tetapi masa depan murid menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8062
+            }
+          ]
+        }
+      ],
+      "next": 8062
+    },
+    {
+      "id": 8062,
+      "act": 76,
+      "title": "Guru Warisan",
+      "place": "Ruang Guru",
+      "time": "Hari 2526",
+      "bg": "court",
+      "echelon": "Jaksa Agung · Penuntut Bank Warisan",
+      "focus": "Guru Warisan: guru warisan",
+      "caseNote": "Perkara Guru Warisan membuka guru warisan dan mempertaruhkan keselamatan guru.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Ruang Guru menjadi ruang kelas warisan. Di guru warisan, pahlawan diajarkan tanpa keraguan."
+        },
+        {
+          "who": "sekolah_warisan",
+          "text": "guru warisan mengubah sejarah menjadi pelajaran kesetiaan. keselamatan guru menjadi taruhan ketika murid belajar berhenti bertanya."
+        },
+        {
+          "who": "sena",
+          "text": "Aku dulu menyembunyikan arsip karena takut kau mengulang sejarah. Sekarang aku takut sejarahmu sendiri menjadi penjara."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka guru warisan, lindungi guru, dan beri murid akses ke versi yang berbeda."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga sekolah yang mengajarkan satu pahlawan tanpa pertanyaan?",
+          "options": [
+            {
+              "label": "Audit guru warisan dan lindungi keselamatan guru.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a76_c3_audit"
+              ],
+              "outcome": "Audit guru warisan membuka dokumen dan saksi. keselamatan guru dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8063
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas guru warisan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a76_c3_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. guru warisan membuka sebagian data, tetapi menuntut keselamatan guru tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8063
+            },
+            {
+              "label": "Sita guru warisan dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a76_c3_force"
+              ],
+              "outcome": "guru warisan disita. Publik mendukung, tetapi keselamatan guru menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8063
+            }
+          ]
+        }
+      ],
+      "next": 8063
+    },
+    {
+      "id": 8063,
+      "act": 76,
+      "title": "Museum Pahlawan",
+      "place": "Museum",
+      "time": "Hari 2529",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Bank Warisan",
+      "focus": "Museum Pahlawan: museum pahlawan",
+      "caseNote": "Perkara Museum Pahlawan membuka museum pahlawan dan mempertaruhkan ingatan publik.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Museum menjadi ruang kelas warisan. Di museum pahlawan, pahlawan diajarkan tanpa keraguan."
+        },
+        {
+          "who": "sekolah_warisan",
+          "text": "museum pahlawan mengubah sejarah menjadi pelajaran kesetiaan. ingatan publik menjadi taruhan ketika murid belajar berhenti bertanya."
+        },
+        {
+          "who": "sena",
+          "text": "Aku dulu menyembunyikan arsip karena takut kau mengulang sejarah. Sekarang aku takut sejarahmu sendiri menjadi penjara."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka museum pahlawan, lindungi guru, dan beri murid akses ke versi yang berbeda."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga sekolah yang mengajarkan satu pahlawan tanpa pertanyaan?",
+          "options": [
+            {
+              "label": "Audit museum pahlawan dan lindungi ingatan publik.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a76_c4_audit"
+              ],
+              "outcome": "Audit museum pahlawan membuka dokumen dan saksi. ingatan publik dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8064
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas museum pahlawan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a76_c4_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. museum pahlawan membuka sebagian data, tetapi menuntut ingatan publik tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8064
+            },
+            {
+              "label": "Sita museum pahlawan dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a76_c4_force"
+              ],
+              "outcome": "museum pahlawan disita. Publik mendukung, tetapi ingatan publik menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8064
+            }
+          ]
+        }
+      ],
+      "next": 8064
+    },
+    {
+      "id": 8064,
+      "act": 76,
+      "title": "Ujian Kesetiaan",
+      "place": "Ruang Ujian",
+      "time": "Hari 2532",
+      "bg": "hq",
+      "echelon": "Jaksa Agung · Penuntut Bank Warisan",
+      "focus": "Ujian Kesetiaan: ujian kesetiaan",
+      "caseNote": "Perkara Ujian Kesetiaan membuka ujian kesetiaan dan mempertaruhkan kebebasan berpikir.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Ruang Ujian menjadi ruang kelas warisan. Di ujian kesetiaan, pahlawan diajarkan tanpa keraguan."
+        },
+        {
+          "who": "sekolah_warisan",
+          "text": "ujian kesetiaan mengubah sejarah menjadi pelajaran kesetiaan. kebebasan berpikir menjadi taruhan ketika murid belajar berhenti bertanya."
+        },
+        {
+          "who": "sena",
+          "text": "Aku dulu menyembunyikan arsip karena takut kau mengulang sejarah. Sekarang aku takut sejarahmu sendiri menjadi penjara."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka ujian kesetiaan, lindungi guru, dan beri murid akses ke versi yang berbeda."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga sekolah yang mengajarkan satu pahlawan tanpa pertanyaan?",
+          "options": [
+            {
+              "label": "Audit ujian kesetiaan dan lindungi kebebasan berpikir.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a76_c5_audit"
+              ],
+              "outcome": "Audit ujian kesetiaan membuka dokumen dan saksi. kebebasan berpikir dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8065
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas ujian kesetiaan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a76_c5_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. ujian kesetiaan membuka sebagian data, tetapi menuntut kebebasan berpikir tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8065
+            },
+            {
+              "label": "Sita ujian kesetiaan dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a76_c5_force"
+              ],
+              "outcome": "ujian kesetiaan disita. Publik mendukung, tetapi kebebasan berpikir menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8065
+            }
+          ]
+        }
+      ],
+      "next": 8065
+    },
+    {
+      "id": 8065,
+      "act": 76,
+      "title": "Film Kenangan",
+      "place": "Studio Film",
+      "time": "Hari 2535",
+      "bg": "agung",
+      "echelon": "Jaksa Agung · Penuntut Bank Warisan",
+      "focus": "Film Kenangan: film kenangan",
+      "caseNote": "Perkara Film Kenangan membuka film kenangan dan mempertaruhkan opini publik.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Studio Film menjadi ruang kelas warisan. Di film kenangan, pahlawan diajarkan tanpa keraguan."
+        },
+        {
+          "who": "sekolah_warisan",
+          "text": "film kenangan mengubah sejarah menjadi pelajaran kesetiaan. opini publik menjadi taruhan ketika murid belajar berhenti bertanya."
+        },
+        {
+          "who": "sena",
+          "text": "Aku dulu menyembunyikan arsip karena takut kau mengulang sejarah. Sekarang aku takut sejarahmu sendiri menjadi penjara."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka film kenangan, lindungi guru, dan beri murid akses ke versi yang berbeda."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga sekolah yang mengajarkan satu pahlawan tanpa pertanyaan?",
+          "options": [
+            {
+              "label": "Audit film kenangan dan lindungi opini publik.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a76_c6_audit"
+              ],
+              "outcome": "Audit film kenangan membuka dokumen dan saksi. opini publik dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8066
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas film kenangan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a76_c6_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. film kenangan membuka sebagian data, tetapi menuntut opini publik tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8066
+            },
+            {
+              "label": "Sita film kenangan dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a76_c6_force"
+              ],
+              "outcome": "film kenangan disita. Publik mendukung, tetapi opini publik menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8066
+            }
+          ]
+        }
+      ],
+      "next": 8066
+    },
+    {
+      "id": 8066,
+      "act": 76,
+      "title": "Perpustakaan Tertutup",
+      "place": "Arsip Sekolah",
+      "time": "Hari 2538",
+      "bg": "audit",
+      "echelon": "Jaksa Agung · Penuntut Bank Warisan",
+      "focus": "Perpustakaan Tertutup: perpustakaan tertutup",
+      "caseNote": "Perkara Perpustakaan Tertutup membuka perpustakaan tertutup dan mempertaruhkan akses pengetahuan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Arsip Sekolah menjadi ruang kelas warisan. Di perpustakaan tertutup, pahlawan diajarkan tanpa keraguan."
+        },
+        {
+          "who": "sekolah_warisan",
+          "text": "perpustakaan tertutup mengubah sejarah menjadi pelajaran kesetiaan. akses pengetahuan menjadi taruhan ketika murid belajar berhenti bertanya."
+        },
+        {
+          "who": "sena",
+          "text": "Aku dulu menyembunyikan arsip karena takut kau mengulang sejarah. Sekarang aku takut sejarahmu sendiri menjadi penjara."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka perpustakaan tertutup, lindungi guru, dan beri murid akses ke versi yang berbeda."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga sekolah yang mengajarkan satu pahlawan tanpa pertanyaan?",
+          "options": [
+            {
+              "label": "Audit perpustakaan tertutup dan lindungi akses pengetahuan.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a76_c7_audit"
+              ],
+              "outcome": "Audit perpustakaan tertutup membuka dokumen dan saksi. akses pengetahuan dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8067
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas perpustakaan tertutup.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a76_c7_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. perpustakaan tertutup membuka sebagian data, tetapi menuntut akses pengetahuan tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8067
+            },
+            {
+              "label": "Sita perpustakaan tertutup dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a76_c7_force"
+              ],
+              "outcome": "perpustakaan tertutup disita. Publik mendukung, tetapi akses pengetahuan menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8067
+            }
+          ]
+        }
+      ],
+      "next": 8067
+    },
+    {
+      "id": 8067,
+      "act": 76,
+      "title": "Beasiswa Warisan",
+      "place": "Kantor Beasiswa",
+      "time": "Hari 2541",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penuntut Bank Warisan",
+      "focus": "Beasiswa Warisan: beasiswa warisan",
+      "caseNote": "Perkara Beasiswa Warisan membuka beasiswa warisan dan mempertaruhkan anak korban.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Kantor Beasiswa menjadi ruang kelas warisan. Di beasiswa warisan, pahlawan diajarkan tanpa keraguan."
+        },
+        {
+          "who": "sekolah_warisan",
+          "text": "beasiswa warisan mengubah sejarah menjadi pelajaran kesetiaan. anak korban menjadi taruhan ketika murid belajar berhenti bertanya."
+        },
+        {
+          "who": "sena",
+          "text": "Aku dulu menyembunyikan arsip karena takut kau mengulang sejarah. Sekarang aku takut sejarahmu sendiri menjadi penjara."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka beasiswa warisan, lindungi guru, dan beri murid akses ke versi yang berbeda."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga sekolah yang mengajarkan satu pahlawan tanpa pertanyaan?",
+          "options": [
+            {
+              "label": "Audit beasiswa warisan dan lindungi anak korban.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a76_c8_audit"
+              ],
+              "outcome": "Audit beasiswa warisan membuka dokumen dan saksi. anak korban dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8068
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas beasiswa warisan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a76_c8_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. beasiswa warisan membuka sebagian data, tetapi menuntut anak korban tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8068
+            },
+            {
+              "label": "Sita beasiswa warisan dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a76_c8_force"
+              ],
+              "outcome": "beasiswa warisan disita. Publik mendukung, tetapi anak korban menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8068
+            }
+          ]
+        }
+      ],
+      "next": 8068
+    },
+    {
+      "id": 8068,
+      "act": 76,
+      "title": "Sekolah Kader Baru",
+      "place": "Sekolah Baru",
+      "time": "Hari 2544",
+      "bg": "office",
+      "echelon": "Jaksa Agung · Penuntut Bank Warisan",
+      "focus": "Sekolah Kader Baru: sekolah kader baru",
+      "caseNote": "Perkara Sekolah Kader Baru membuka sekolah kader baru dan mempertaruhkan rekrutmen.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Sekolah Baru menjadi ruang kelas warisan. Di sekolah kader baru, pahlawan diajarkan tanpa keraguan."
+        },
+        {
+          "who": "sekolah_warisan",
+          "text": "sekolah kader baru mengubah sejarah menjadi pelajaran kesetiaan. rekrutmen menjadi taruhan ketika murid belajar berhenti bertanya."
+        },
+        {
+          "who": "sena",
+          "text": "Aku dulu menyembunyikan arsip karena takut kau mengulang sejarah. Sekarang aku takut sejarahmu sendiri menjadi penjara."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka sekolah kader baru, lindungi guru, dan beri murid akses ke versi yang berbeda."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga sekolah yang mengajarkan satu pahlawan tanpa pertanyaan?",
+          "options": [
+            {
+              "label": "Audit sekolah kader baru dan lindungi rekrutmen.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a76_c9_audit"
+              ],
+              "outcome": "Audit sekolah kader baru membuka dokumen dan saksi. rekrutmen dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8069
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas sekolah kader baru.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a76_c9_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. sekolah kader baru membuka sebagian data, tetapi menuntut rekrutmen tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8069
+            },
+            {
+              "label": "Sita sekolah kader baru dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a76_c9_force"
+              ],
+              "outcome": "sekolah kader baru disita. Publik mendukung, tetapi rekrutmen menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8069
+            }
+          ]
+        }
+      ],
+      "next": 8069
+    },
+    {
+      "id": 8069,
+      "act": 76,
+      "title": "Wisuda Seragam",
+      "place": "Aula Wisuda",
+      "time": "Hari 2547",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penuntut Bank Warisan",
+      "focus": "Wisuda Seragam: wisuda seragam",
+      "caseNote": "Perkara Wisuda Seragam membuka wisuda seragam dan mempertaruhkan identitas lulusan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Aula Wisuda menjadi ruang kelas warisan. Di wisuda seragam, pahlawan diajarkan tanpa keraguan."
+        },
+        {
+          "who": "sekolah_warisan",
+          "text": "wisuda seragam mengubah sejarah menjadi pelajaran kesetiaan. identitas lulusan menjadi taruhan ketika murid belajar berhenti bertanya."
+        },
+        {
+          "who": "sena",
+          "text": "Aku dulu menyembunyikan arsip karena takut kau mengulang sejarah. Sekarang aku takut sejarahmu sendiri menjadi penjara."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka wisuda seragam, lindungi guru, dan beri murid akses ke versi yang berbeda."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga sekolah yang mengajarkan satu pahlawan tanpa pertanyaan?",
+          "options": [
+            {
+              "label": "Audit wisuda seragam dan lindungi identitas lulusan.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a76_c10_audit"
+              ],
+              "outcome": "Audit wisuda seragam membuka dokumen dan saksi. identitas lulusan dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8070
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas wisuda seragam.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a76_c10_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. wisuda seragam membuka sebagian data, tetapi menuntut identitas lulusan tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8070
+            },
+            {
+              "label": "Sita wisuda seragam dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a76_c10_force"
+              ],
+              "outcome": "wisuda seragam disita. Publik mendukung, tetapi identitas lulusan menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8070
+            }
+          ]
+        }
+      ],
+      "next": 8070
+    },
+    {
+      "id": 8070,
+      "act": 76,
+      "title": "Murid yang Bertanya",
+      "place": "Ruang Kelas",
+      "time": "Hari 2550",
+      "bg": "court",
+      "echelon": "Jaksa Agung · Penuntut Bank Warisan",
+      "focus": "Murid yang Bertanya: murid yang bertanya",
+      "caseNote": "Perkara Murid yang Bertanya membuka murid yang bertanya dan mempertaruhkan masa depan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Ruang Kelas menjadi ruang kelas warisan. Di murid yang bertanya, pahlawan diajarkan tanpa keraguan."
+        },
+        {
+          "who": "sekolah_warisan",
+          "text": "murid yang bertanya mengubah sejarah menjadi pelajaran kesetiaan. masa depan menjadi taruhan ketika murid belajar berhenti bertanya."
+        },
+        {
+          "who": "sena",
+          "text": "Aku dulu menyembunyikan arsip karena takut kau mengulang sejarah. Sekarang aku takut sejarahmu sendiri menjadi penjara."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka murid yang bertanya, lindungi guru, dan beri murid akses ke versi yang berbeda."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga sekolah yang mengajarkan satu pahlawan tanpa pertanyaan?",
+          "options": [
+            {
+              "label": "Audit murid yang bertanya dan lindungi masa depan.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a76_c11_audit"
+              ],
+              "outcome": "Audit murid yang bertanya membuka dokumen dan saksi. masa depan dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8071
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas murid yang bertanya.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a76_c11_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. murid yang bertanya membuka sebagian data, tetapi menuntut masa depan tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8071
+            },
+            {
+              "label": "Sita murid yang bertanya dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a76_c11_force"
+              ],
+              "outcome": "murid yang bertanya disita. Publik mendukung, tetapi masa depan menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8071
+            }
+          ]
+        }
+      ],
+      "next": 8071
+    },
+    {
+      "id": 8071,
+      "act": 76,
+      "title": "Sekolah yang Terbuka",
+      "place": "Sekolah Terbuka",
+      "time": "Hari 2553",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Bank Warisan",
+      "focus": "Sekolah yang Terbuka: sekolah yang terbuka",
+      "caseNote": "Perkara Sekolah yang Terbuka membuka sekolah yang terbuka dan mempertaruhkan generasi baru.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Sekolah Terbuka menjadi ruang kelas warisan. Di sekolah yang terbuka, pahlawan diajarkan tanpa keraguan."
+        },
+        {
+          "who": "sekolah_warisan",
+          "text": "sekolah yang terbuka mengubah sejarah menjadi pelajaran kesetiaan. generasi baru menjadi taruhan ketika murid belajar berhenti bertanya."
+        },
+        {
+          "who": "sena",
+          "text": "Aku dulu menyembunyikan arsip karena takut kau mengulang sejarah. Sekarang aku takut sejarahmu sendiri menjadi penjara."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka sekolah yang terbuka, lindungi guru, dan beri murid akses ke versi yang berbeda."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga sekolah yang mengajarkan satu pahlawan tanpa pertanyaan?",
+          "options": [
+            {
+              "label": "Audit sekolah yang terbuka dan lindungi generasi baru.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a76_c12_audit"
+              ],
+              "outcome": "Audit sekolah yang terbuka membuka dokumen dan saksi. generasi baru dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8072
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas sekolah yang terbuka.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a76_c12_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. sekolah yang terbuka membuka sebagian data, tetapi menuntut generasi baru tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8072
+            },
+            {
+              "label": "Sita sekolah yang terbuka dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a76_c12_force"
+              ],
+              "outcome": "sekolah yang terbuka disita. Publik mendukung, tetapi generasi baru menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8072
+            }
+          ]
+        }
+      ],
+      "next": 8072
+    },
+    {
+      "id": 8072,
+      "act": 77,
+      "title": "Berita Warisan",
+      "place": "Ruang Berita",
+      "time": "Hari 2564",
+      "bg": "office",
+      "echelon": "Jaksa Agung · Penjaga Sekolah Warisan",
+      "focus": "Berita Warisan: berita warisan",
+      "caseNote": "Perkara Berita Warisan membuka berita warisan dan mempertaruhkan kebenaran publik.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Ruang Berita menjadi ruang narasi. Di berita warisan, setiap berita mengarah pada kesimpulan yang sama."
+        },
+        {
+          "who": "media_warisan",
+          "text": "berita warisan mengubah berita menjadi upacara. kebenaran publik menjadi taruhan ketika kritik dianggap serangan terhadap warisan."
+        },
+        {
+          "who": "nara",
+          "text": "Media tidak harus setuju. Ia hanya harus bisa ditanya."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka berita warisan, lindungi jurnalis, dan pastikan koreksi sama mudahnya dengan berita."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga kebenaran ketika media menjadi monumen?",
+          "options": [
+            {
+              "label": "Audit berita warisan dan lindungi kebenaran publik.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a77_c1_audit"
+              ],
+              "outcome": "Audit berita warisan membuka dokumen dan saksi. kebenaran publik dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8073
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas berita warisan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a77_c1_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. berita warisan membuka sebagian data, tetapi menuntut kebenaran publik tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8073
+            },
+            {
+              "label": "Sita berita warisan dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a77_c1_force"
+              ],
+              "outcome": "berita warisan disita. Publik mendukung, tetapi kebenaran publik menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8073
+            }
+          ]
+        }
+      ],
+      "next": 8073
+    },
+    {
+      "id": 8073,
+      "act": 77,
+      "title": "Narasi Pahlawan",
+      "place": "Studio Narasi",
+      "time": "Hari 2567",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penjaga Sekolah Warisan",
+      "focus": "Narasi Pahlawan: narasi pahlawan",
+      "caseNote": "Perkara Narasi Pahlawan membuka narasi pahlawan dan mempertaruhkan opini publik.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Studio Narasi menjadi ruang narasi. Di narasi pahlawan, setiap berita mengarah pada kesimpulan yang sama."
+        },
+        {
+          "who": "media_warisan",
+          "text": "narasi pahlawan mengubah berita menjadi upacara. opini publik menjadi taruhan ketika kritik dianggap serangan terhadap warisan."
+        },
+        {
+          "who": "nara",
+          "text": "Media tidak harus setuju. Ia hanya harus bisa ditanya."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka narasi pahlawan, lindungi jurnalis, dan pastikan koreksi sama mudahnya dengan berita."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga kebenaran ketika media menjadi monumen?",
+          "options": [
+            {
+              "label": "Audit narasi pahlawan dan lindungi opini publik.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a77_c2_audit"
+              ],
+              "outcome": "Audit narasi pahlawan membuka dokumen dan saksi. opini publik dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8074
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas narasi pahlawan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a77_c2_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. narasi pahlawan membuka sebagian data, tetapi menuntut opini publik tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8074
+            },
+            {
+              "label": "Sita narasi pahlawan dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a77_c2_force"
+              ],
+              "outcome": "narasi pahlawan disita. Publik mendukung, tetapi opini publik menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8074
+            }
+          ]
+        }
+      ],
+      "next": 8074
+    },
+    {
+      "id": 8074,
+      "act": 77,
+      "title": "Kritik Terlarang",
+      "place": "Ruang Redaksi",
+      "time": "Hari 2570",
+      "bg": "court",
+      "echelon": "Jaksa Agung · Penjaga Sekolah Warisan",
+      "focus": "Kritik Terlarang: kritik terlarang",
+      "caseNote": "Perkara Kritik Terlarang membuka kritik terlarang dan mempertaruhkan kebebasan pers.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Ruang Redaksi menjadi ruang narasi. Di kritik terlarang, setiap berita mengarah pada kesimpulan yang sama."
+        },
+        {
+          "who": "media_warisan",
+          "text": "kritik terlarang mengubah berita menjadi upacara. kebebasan pers menjadi taruhan ketika kritik dianggap serangan terhadap warisan."
+        },
+        {
+          "who": "nara",
+          "text": "Media tidak harus setuju. Ia hanya harus bisa ditanya."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka kritik terlarang, lindungi jurnalis, dan pastikan koreksi sama mudahnya dengan berita."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga kebenaran ketika media menjadi monumen?",
+          "options": [
+            {
+              "label": "Audit kritik terlarang dan lindungi kebebasan pers.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a77_c3_audit"
+              ],
+              "outcome": "Audit kritik terlarang membuka dokumen dan saksi. kebebasan pers dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8075
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas kritik terlarang.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a77_c3_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. kritik terlarang membuka sebagian data, tetapi menuntut kebebasan pers tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8075
+            },
+            {
+              "label": "Sita kritik terlarang dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a77_c3_force"
+              ],
+              "outcome": "kritik terlarang disita. Publik mendukung, tetapi kebebasan pers menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8075
+            }
+          ]
+        }
+      ],
+      "next": 8075
+    },
+    {
+      "id": 8075,
+      "act": 77,
+      "title": "Bot Warisan",
+      "place": "Ruang Server",
+      "time": "Hari 2573",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Sekolah Warisan",
+      "focus": "Bot Warisan: bot warisan",
+      "caseNote": "Perkara Bot Warisan membuka bot warisan dan mempertaruhkan percakapan warga.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Ruang Server menjadi ruang narasi. Di bot warisan, setiap berita mengarah pada kesimpulan yang sama."
+        },
+        {
+          "who": "media_warisan",
+          "text": "bot warisan mengubah berita menjadi upacara. percakapan warga menjadi taruhan ketika kritik dianggap serangan terhadap warisan."
+        },
+        {
+          "who": "nara",
+          "text": "Media tidak harus setuju. Ia hanya harus bisa ditanya."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka bot warisan, lindungi jurnalis, dan pastikan koreksi sama mudahnya dengan berita."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga kebenaran ketika media menjadi monumen?",
+          "options": [
+            {
+              "label": "Audit bot warisan dan lindungi percakapan warga.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a77_c4_audit"
+              ],
+              "outcome": "Audit bot warisan membuka dokumen dan saksi. percakapan warga dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8076
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas bot warisan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a77_c4_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. bot warisan membuka sebagian data, tetapi menuntut percakapan warga tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8076
+            },
+            {
+              "label": "Sita bot warisan dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a77_c4_force"
+              ],
+              "outcome": "bot warisan disita. Publik mendukung, tetapi percakapan warga menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8076
+            }
+          ]
+        }
+      ],
+      "next": 8076
+    },
+    {
+      "id": 8076,
+      "act": 77,
+      "title": "Video Kenangan",
+      "place": "Studio Video",
+      "time": "Hari 2576",
+      "bg": "hq",
+      "echelon": "Jaksa Agung · Penjaga Sekolah Warisan",
+      "focus": "Video Kenangan: video kenangan",
+      "caseNote": "Perkara Video Kenangan membuka video kenangan dan mempertaruhkan sejarah.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Studio Video menjadi ruang narasi. Di video kenangan, setiap berita mengarah pada kesimpulan yang sama."
+        },
+        {
+          "who": "media_warisan",
+          "text": "video kenangan mengubah berita menjadi upacara. sejarah menjadi taruhan ketika kritik dianggap serangan terhadap warisan."
+        },
+        {
+          "who": "nara",
+          "text": "Media tidak harus setuju. Ia hanya harus bisa ditanya."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka video kenangan, lindungi jurnalis, dan pastikan koreksi sama mudahnya dengan berita."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga kebenaran ketika media menjadi monumen?",
+          "options": [
+            {
+              "label": "Audit video kenangan dan lindungi sejarah.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a77_c5_audit"
+              ],
+              "outcome": "Audit video kenangan membuka dokumen dan saksi. sejarah dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8077
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas video kenangan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a77_c5_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. video kenangan membuka sebagian data, tetapi menuntut sejarah tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8077
+            },
+            {
+              "label": "Sita video kenangan dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a77_c5_force"
+              ],
+              "outcome": "video kenangan disita. Publik mendukung, tetapi sejarah menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8077
+            }
+          ]
+        }
+      ],
+      "next": 8077
+    },
+    {
+      "id": 8077,
+      "act": 77,
+      "title": "Sensor Lembut",
+      "place": "Platform Digital",
+      "time": "Hari 2579",
+      "bg": "agung",
+      "echelon": "Jaksa Agung · Penjaga Sekolah Warisan",
+      "focus": "Sensor Lembut: sensor lembut",
+      "caseNote": "Perkara Sensor Lembut membuka sensor lembut dan mempertaruhkan kebebasan bicara.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Platform Digital menjadi ruang narasi. Di sensor lembut, setiap berita mengarah pada kesimpulan yang sama."
+        },
+        {
+          "who": "media_warisan",
+          "text": "sensor lembut mengubah berita menjadi upacara. kebebasan bicara menjadi taruhan ketika kritik dianggap serangan terhadap warisan."
+        },
+        {
+          "who": "nara",
+          "text": "Media tidak harus setuju. Ia hanya harus bisa ditanya."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka sensor lembut, lindungi jurnalis, dan pastikan koreksi sama mudahnya dengan berita."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga kebenaran ketika media menjadi monumen?",
+          "options": [
+            {
+              "label": "Audit sensor lembut dan lindungi kebebasan bicara.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a77_c6_audit"
+              ],
+              "outcome": "Audit sensor lembut membuka dokumen dan saksi. kebebasan bicara dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8078
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas sensor lembut.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a77_c6_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. sensor lembut membuka sebagian data, tetapi menuntut kebebasan bicara tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8078
+            },
+            {
+              "label": "Sita sensor lembut dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a77_c6_force"
+              ],
+              "outcome": "sensor lembut disita. Publik mendukung, tetapi kebebasan bicara menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8078
+            }
+          ]
+        }
+      ],
+      "next": 8078
+    },
+    {
+      "id": 8078,
+      "act": 77,
+      "title": "Data Warga",
+      "place": "Pusat Data",
+      "time": "Hari 2582",
+      "bg": "audit",
+      "echelon": "Jaksa Agung · Penjaga Sekolah Warisan",
+      "focus": "Data Warga: data warga",
+      "caseNote": "Perkara Data Warga membuka data warga dan mempertaruhkan privasi.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Pusat Data menjadi ruang narasi. Di data warga, setiap berita mengarah pada kesimpulan yang sama."
+        },
+        {
+          "who": "media_warisan",
+          "text": "data warga mengubah berita menjadi upacara. privasi menjadi taruhan ketika kritik dianggap serangan terhadap warisan."
+        },
+        {
+          "who": "nara",
+          "text": "Media tidak harus setuju. Ia hanya harus bisa ditanya."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka data warga, lindungi jurnalis, dan pastikan koreksi sama mudahnya dengan berita."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga kebenaran ketika media menjadi monumen?",
+          "options": [
+            {
+              "label": "Audit data warga dan lindungi privasi.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a77_c7_audit"
+              ],
+              "outcome": "Audit data warga membuka dokumen dan saksi. privasi dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8079
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas data warga.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a77_c7_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. data warga membuka sebagian data, tetapi menuntut privasi tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8079
+            },
+            {
+              "label": "Sita data warga dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a77_c7_force"
+              ],
+              "outcome": "data warga disita. Publik mendukung, tetapi privasi menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8079
+            }
+          ]
+        }
+      ],
+      "next": 8079
+    },
+    {
+      "id": 8079,
+      "act": 77,
+      "title": "Jurnalis Oposisi",
+      "place": "Ruang Jurnalis",
+      "time": "Hari 2585",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penjaga Sekolah Warisan",
+      "focus": "Jurnalis Oposisi: jurnalis oposisi",
+      "caseNote": "Perkara Jurnalis Oposisi membuka jurnalis oposisi dan mempertaruhkan kebebasan pers.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Ruang Jurnalis menjadi ruang narasi. Di jurnalis oposisi, setiap berita mengarah pada kesimpulan yang sama."
+        },
+        {
+          "who": "media_warisan",
+          "text": "jurnalis oposisi mengubah berita menjadi upacara. kebebasan pers menjadi taruhan ketika kritik dianggap serangan terhadap warisan."
+        },
+        {
+          "who": "nara",
+          "text": "Media tidak harus setuju. Ia hanya harus bisa ditanya."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka jurnalis oposisi, lindungi jurnalis, dan pastikan koreksi sama mudahnya dengan berita."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga kebenaran ketika media menjadi monumen?",
+          "options": [
+            {
+              "label": "Audit jurnalis oposisi dan lindungi kebebasan pers.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a77_c8_audit"
+              ],
+              "outcome": "Audit jurnalis oposisi membuka dokumen dan saksi. kebebasan pers dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8080
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas jurnalis oposisi.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a77_c8_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. jurnalis oposisi membuka sebagian data, tetapi menuntut kebebasan pers tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8080
+            },
+            {
+              "label": "Sita jurnalis oposisi dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a77_c8_force"
+              ],
+              "outcome": "jurnalis oposisi disita. Publik mendukung, tetapi kebebasan pers menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8080
+            }
+          ]
+        }
+      ],
+      "next": 8080
+    },
+    {
+      "id": 8080,
+      "act": 77,
+      "title": "Media Rakyat",
+      "place": "Balai Media",
+      "time": "Hari 2588",
+      "bg": "office",
+      "echelon": "Jaksa Agung · Penjaga Sekolah Warisan",
+      "focus": "Media Rakyat: media rakyat",
+      "caseNote": "Perkara Media Rakyat membuka media rakyat dan mempertaruhkan suara lokal.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Balai Media menjadi ruang narasi. Di media rakyat, setiap berita mengarah pada kesimpulan yang sama."
+        },
+        {
+          "who": "media_warisan",
+          "text": "media rakyat mengubah berita menjadi upacara. suara lokal menjadi taruhan ketika kritik dianggap serangan terhadap warisan."
+        },
+        {
+          "who": "nara",
+          "text": "Media tidak harus setuju. Ia hanya harus bisa ditanya."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka media rakyat, lindungi jurnalis, dan pastikan koreksi sama mudahnya dengan berita."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga kebenaran ketika media menjadi monumen?",
+          "options": [
+            {
+              "label": "Audit media rakyat dan lindungi suara lokal.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a77_c9_audit"
+              ],
+              "outcome": "Audit media rakyat membuka dokumen dan saksi. suara lokal dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8081
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas media rakyat.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a77_c9_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. media rakyat membuka sebagian data, tetapi menuntut suara lokal tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8081
+            },
+            {
+              "label": "Sita media rakyat dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a77_c9_force"
+              ],
+              "outcome": "media rakyat disita. Publik mendukung, tetapi suara lokal menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8081
+            }
+          ]
+        }
+      ],
+      "next": 8081
+    },
+    {
+      "id": 8081,
+      "act": 77,
+      "title": "Debat Warisan",
+      "place": "Studio Debat",
+      "time": "Hari 2591",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penjaga Sekolah Warisan",
+      "focus": "Debat Warisan: debat warisan",
+      "caseNote": "Perkara Debat Warisan membuka debat warisan dan mempertaruhkan pilihan publik.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Studio Debat menjadi ruang narasi. Di debat warisan, setiap berita mengarah pada kesimpulan yang sama."
+        },
+        {
+          "who": "media_warisan",
+          "text": "debat warisan mengubah berita menjadi upacara. pilihan publik menjadi taruhan ketika kritik dianggap serangan terhadap warisan."
+        },
+        {
+          "who": "nara",
+          "text": "Media tidak harus setuju. Ia hanya harus bisa ditanya."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka debat warisan, lindungi jurnalis, dan pastikan koreksi sama mudahnya dengan berita."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga kebenaran ketika media menjadi monumen?",
+          "options": [
+            {
+              "label": "Audit debat warisan dan lindungi pilihan publik.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a77_c10_audit"
+              ],
+              "outcome": "Audit debat warisan membuka dokumen dan saksi. pilihan publik dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8082
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas debat warisan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a77_c10_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. debat warisan membuka sebagian data, tetapi menuntut pilihan publik tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8082
+            },
+            {
+              "label": "Sita debat warisan dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a77_c10_force"
+              ],
+              "outcome": "debat warisan disita. Publik mendukung, tetapi pilihan publik menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8082
+            }
+          ]
+        }
+      ],
+      "next": 8082
+    },
+    {
+      "id": 8082,
+      "act": 77,
+      "title": "Kebenaran yang Lambat",
+      "place": "Ruang Verifikasi",
+      "time": "Hari 2594",
+      "bg": "court",
+      "echelon": "Jaksa Agung · Penjaga Sekolah Warisan",
+      "focus": "Kebenaran yang Lambat: kebenaran yang lambat",
+      "caseNote": "Perkara Kebenaran yang Lambat membuka kebenaran yang lambat dan mempertaruhkan korban.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Ruang Verifikasi menjadi ruang narasi. Di kebenaran yang lambat, setiap berita mengarah pada kesimpulan yang sama."
+        },
+        {
+          "who": "media_warisan",
+          "text": "kebenaran yang lambat mengubah berita menjadi upacara. korban menjadi taruhan ketika kritik dianggap serangan terhadap warisan."
+        },
+        {
+          "who": "nara",
+          "text": "Media tidak harus setuju. Ia hanya harus bisa ditanya."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka kebenaran yang lambat, lindungi jurnalis, dan pastikan koreksi sama mudahnya dengan berita."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga kebenaran ketika media menjadi monumen?",
+          "options": [
+            {
+              "label": "Audit kebenaran yang lambat dan lindungi korban.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a77_c11_audit"
+              ],
+              "outcome": "Audit kebenaran yang lambat membuka dokumen dan saksi. korban dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8083
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas kebenaran yang lambat.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a77_c11_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. kebenaran yang lambat membuka sebagian data, tetapi menuntut korban tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8083
+            },
+            {
+              "label": "Sita kebenaran yang lambat dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a77_c11_force"
+              ],
+              "outcome": "kebenaran yang lambat disita. Publik mendukung, tetapi korban menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8083
+            }
+          ]
+        }
+      ],
+      "next": 8083
+    },
+    {
+      "id": 8083,
+      "act": 77,
+      "title": "Informasi Terbuka",
+      "place": "Ruang Terbuka",
+      "time": "Hari 2597",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Sekolah Warisan",
+      "focus": "Informasi Terbuka: informasi terbuka",
+      "caseNote": "Perkara Informasi Terbuka membuka informasi terbuka dan mempertaruhkan demokrasi.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Ruang Terbuka menjadi ruang narasi. Di informasi terbuka, setiap berita mengarah pada kesimpulan yang sama."
+        },
+        {
+          "who": "media_warisan",
+          "text": "informasi terbuka mengubah berita menjadi upacara. demokrasi menjadi taruhan ketika kritik dianggap serangan terhadap warisan."
+        },
+        {
+          "who": "nara",
+          "text": "Media tidak harus setuju. Ia hanya harus bisa ditanya."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka informasi terbuka, lindungi jurnalis, dan pastikan koreksi sama mudahnya dengan berita."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga kebenaran ketika media menjadi monumen?",
+          "options": [
+            {
+              "label": "Audit informasi terbuka dan lindungi demokrasi.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a77_c12_audit"
+              ],
+              "outcome": "Audit informasi terbuka membuka dokumen dan saksi. demokrasi dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8084
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas informasi terbuka.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a77_c12_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. informasi terbuka membuka sebagian data, tetapi menuntut demokrasi tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8084
+            },
+            {
+              "label": "Sita informasi terbuka dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a77_c12_force"
+              ],
+              "outcome": "informasi terbuka disita. Publik mendukung, tetapi demokrasi menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8084
+            }
+          ]
+        }
+      ],
+      "next": 8084
+    },
+    {
+      "id": 8084,
+      "act": 78,
+      "title": "Darurat Permanen",
+      "place": "Kantor Darurat",
+      "time": "Hari 2608",
+      "bg": "office",
+      "echelon": "Jaksa Agung · Penuntut Media Warisan",
+      "focus": "Darurat Permanen: darurat permanen",
+      "caseNote": "Perkara Darurat Permanen membuka darurat permanen dan mempertaruhkan kebebasan sipil.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Kantor Darurat menjadi pos darurat. Di darurat permanen, setiap bencana dipakai untuk memperluas kewenangan."
+        },
+        {
+          "who": "darurat_warisan",
+          "text": "darurat permanen memperpanjang darurat atas nama warisan. kebebasan sipil menjadi taruhan ketika keselamatan dipakai untuk membungkam kritik."
+        },
+        {
+          "who": "sari_pasar",
+          "text": "Kami sudah kehilangan rumah. Kami tidak mau kehilangan suara karena darurat tidak pernah selesai."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka darurat permanen, tetapkan batas darurat, dan lindungi warga paling rentan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga hukum ketika darurat tidak pernah berakhir?",
+          "options": [
+            {
+              "label": "Audit darurat permanen dan lindungi kebebasan sipil.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a78_c1_audit"
+              ],
+              "outcome": "Audit darurat permanen membuka dokumen dan saksi. kebebasan sipil dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8085
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas darurat permanen.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a78_c1_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. darurat permanen membuka sebagian data, tetapi menuntut kebebasan sipil tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8085
+            },
+            {
+              "label": "Sita darurat permanen dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a78_c1_force"
+              ],
+              "outcome": "darurat permanen disita. Publik mendukung, tetapi kebebasan sipil menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8085
+            }
+          ]
+        }
+      ],
+      "next": 8085
+    },
+    {
+      "id": 8085,
+      "act": 78,
+      "title": "Banjir Warisan",
+      "place": "Kota Bawah",
+      "time": "Hari 2611",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penuntut Media Warisan",
+      "focus": "Banjir Warisan: banjir warisan",
+      "caseNote": "Perkara Banjir Warisan membuka banjir warisan dan mempertaruhkan warga kota.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Kota Bawah menjadi pos darurat. Di banjir warisan, setiap bencana dipakai untuk memperluas kewenangan."
+        },
+        {
+          "who": "darurat_warisan",
+          "text": "banjir warisan memperpanjang darurat atas nama warisan. warga kota menjadi taruhan ketika keselamatan dipakai untuk membungkam kritik."
+        },
+        {
+          "who": "sari_pasar",
+          "text": "Kami sudah kehilangan rumah. Kami tidak mau kehilangan suara karena darurat tidak pernah selesai."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka banjir warisan, tetapkan batas darurat, dan lindungi warga paling rentan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga hukum ketika darurat tidak pernah berakhir?",
+          "options": [
+            {
+              "label": "Audit banjir warisan dan lindungi warga kota.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a78_c2_audit"
+              ],
+              "outcome": "Audit banjir warisan membuka dokumen dan saksi. warga kota dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8086
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas banjir warisan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a78_c2_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. banjir warisan membuka sebagian data, tetapi menuntut warga kota tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8086
+            },
+            {
+              "label": "Sita banjir warisan dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a78_c2_force"
+              ],
+              "outcome": "banjir warisan disita. Publik mendukung, tetapi warga kota menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8086
+            }
+          ]
+        }
+      ],
+      "next": 8086
+    },
+    {
+      "id": 8086,
+      "act": 78,
+      "title": "Kekeringan Warisan",
+      "place": "Desa Kering",
+      "time": "Hari 2614",
+      "bg": "court",
+      "echelon": "Jaksa Agung · Penuntut Media Warisan",
+      "focus": "Kekeringan Warisan: kekeringan warisan",
+      "caseNote": "Perkara Kekeringan Warisan membuka kekeringan warisan dan mempertaruhkan petani.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Desa Kering menjadi pos darurat. Di kekeringan warisan, setiap bencana dipakai untuk memperluas kewenangan."
+        },
+        {
+          "who": "darurat_warisan",
+          "text": "kekeringan warisan memperpanjang darurat atas nama warisan. petani menjadi taruhan ketika keselamatan dipakai untuk membungkam kritik."
+        },
+        {
+          "who": "sari_pasar",
+          "text": "Kami sudah kehilangan rumah. Kami tidak mau kehilangan suara karena darurat tidak pernah selesai."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka kekeringan warisan, tetapkan batas darurat, dan lindungi warga paling rentan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga hukum ketika darurat tidak pernah berakhir?",
+          "options": [
+            {
+              "label": "Audit kekeringan warisan dan lindungi petani.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a78_c3_audit"
+              ],
+              "outcome": "Audit kekeringan warisan membuka dokumen dan saksi. petani dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8087
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas kekeringan warisan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a78_c3_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. kekeringan warisan membuka sebagian data, tetapi menuntut petani tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8087
+            },
+            {
+              "label": "Sita kekeringan warisan dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a78_c3_force"
+              ],
+              "outcome": "kekeringan warisan disita. Publik mendukung, tetapi petani menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8087
+            }
+          ]
+        }
+      ],
+      "next": 8087
+    },
+    {
+      "id": 8087,
+      "act": 78,
+      "title": "Kebakaran Warisan",
+      "place": "Hutan",
+      "time": "Hari 2617",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Media Warisan",
+      "focus": "Kebakaran Warisan: kebakaran warisan",
+      "caseNote": "Perkara Kebakaran Warisan membuka kebakaran warisan dan mempertaruhkan udara bersih.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Hutan menjadi pos darurat. Di kebakaran warisan, setiap bencana dipakai untuk memperluas kewenangan."
+        },
+        {
+          "who": "darurat_warisan",
+          "text": "kebakaran warisan memperpanjang darurat atas nama warisan. udara bersih menjadi taruhan ketika keselamatan dipakai untuk membungkam kritik."
+        },
+        {
+          "who": "sari_pasar",
+          "text": "Kami sudah kehilangan rumah. Kami tidak mau kehilangan suara karena darurat tidak pernah selesai."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka kebakaran warisan, tetapkan batas darurat, dan lindungi warga paling rentan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga hukum ketika darurat tidak pernah berakhir?",
+          "options": [
+            {
+              "label": "Audit kebakaran warisan dan lindungi udara bersih.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a78_c4_audit"
+              ],
+              "outcome": "Audit kebakaran warisan membuka dokumen dan saksi. udara bersih dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8088
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas kebakaran warisan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a78_c4_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. kebakaran warisan membuka sebagian data, tetapi menuntut udara bersih tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8088
+            },
+            {
+              "label": "Sita kebakaran warisan dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a78_c4_force"
+              ],
+              "outcome": "kebakaran warisan disita. Publik mendukung, tetapi udara bersih menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8088
+            }
+          ]
+        }
+      ],
+      "next": 8088
+    },
+    {
+      "id": 8088,
+      "act": 78,
+      "title": "Pangan Warisan",
+      "place": "Gudang Pangan",
+      "time": "Hari 2620",
+      "bg": "hq",
+      "echelon": "Jaksa Agung · Penuntut Media Warisan",
+      "focus": "Pangan Warisan: pangan warisan",
+      "caseNote": "Perkara Pangan Warisan membuka pangan warisan dan mempertaruhkan anak dan lansia.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Gudang Pangan menjadi pos darurat. Di pangan warisan, setiap bencana dipakai untuk memperluas kewenangan."
+        },
+        {
+          "who": "darurat_warisan",
+          "text": "pangan warisan memperpanjang darurat atas nama warisan. anak dan lansia menjadi taruhan ketika keselamatan dipakai untuk membungkam kritik."
+        },
+        {
+          "who": "sari_pasar",
+          "text": "Kami sudah kehilangan rumah. Kami tidak mau kehilangan suara karena darurat tidak pernah selesai."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka pangan warisan, tetapkan batas darurat, dan lindungi warga paling rentan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga hukum ketika darurat tidak pernah berakhir?",
+          "options": [
+            {
+              "label": "Audit pangan warisan dan lindungi anak dan lansia.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a78_c5_audit"
+              ],
+              "outcome": "Audit pangan warisan membuka dokumen dan saksi. anak dan lansia dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8089
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas pangan warisan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a78_c5_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. pangan warisan membuka sebagian data, tetapi menuntut anak dan lansia tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8089
+            },
+            {
+              "label": "Sita pangan warisan dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a78_c5_force"
+              ],
+              "outcome": "pangan warisan disita. Publik mendukung, tetapi anak dan lansia menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8089
+            }
+          ]
+        }
+      ],
+      "next": 8089
+    },
+    {
+      "id": 8089,
+      "act": 78,
+      "title": "Energi Warisan",
+      "place": "Pembangkit",
+      "time": "Hari 2623",
+      "bg": "agung",
+      "echelon": "Jaksa Agung · Penuntut Media Warisan",
+      "focus": "Energi Warisan: energi warisan",
+      "caseNote": "Perkara Energi Warisan membuka energi warisan dan mempertaruhkan rumah sakit.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Pembangkit menjadi pos darurat. Di energi warisan, setiap bencana dipakai untuk memperluas kewenangan."
+        },
+        {
+          "who": "darurat_warisan",
+          "text": "energi warisan memperpanjang darurat atas nama warisan. rumah sakit menjadi taruhan ketika keselamatan dipakai untuk membungkam kritik."
+        },
+        {
+          "who": "sari_pasar",
+          "text": "Kami sudah kehilangan rumah. Kami tidak mau kehilangan suara karena darurat tidak pernah selesai."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka energi warisan, tetapkan batas darurat, dan lindungi warga paling rentan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga hukum ketika darurat tidak pernah berakhir?",
+          "options": [
+            {
+              "label": "Audit energi warisan dan lindungi rumah sakit.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a78_c6_audit"
+              ],
+              "outcome": "Audit energi warisan membuka dokumen dan saksi. rumah sakit dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8090
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas energi warisan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a78_c6_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. energi warisan membuka sebagian data, tetapi menuntut rumah sakit tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8090
+            },
+            {
+              "label": "Sita energi warisan dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a78_c6_force"
+              ],
+              "outcome": "energi warisan disita. Publik mendukung, tetapi rumah sakit menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8090
+            }
+          ]
+        }
+      ],
+      "next": 8090
+    },
+    {
+      "id": 8090,
+      "act": 78,
+      "title": "Relokasi Warisan",
+      "place": "Kamp Relokasi",
+      "time": "Hari 2626",
+      "bg": "audit",
+      "echelon": "Jaksa Agung · Penuntut Media Warisan",
+      "focus": "Relokasi Warisan: relokasi warisan",
+      "caseNote": "Perkara Relokasi Warisan membuka relokasi warisan dan mempertaruhkan tanah adat.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Kamp Relokasi menjadi pos darurat. Di relokasi warisan, setiap bencana dipakai untuk memperluas kewenangan."
+        },
+        {
+          "who": "darurat_warisan",
+          "text": "relokasi warisan memperpanjang darurat atas nama warisan. tanah adat menjadi taruhan ketika keselamatan dipakai untuk membungkam kritik."
+        },
+        {
+          "who": "sari_pasar",
+          "text": "Kami sudah kehilangan rumah. Kami tidak mau kehilangan suara karena darurat tidak pernah selesai."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka relokasi warisan, tetapkan batas darurat, dan lindungi warga paling rentan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga hukum ketika darurat tidak pernah berakhir?",
+          "options": [
+            {
+              "label": "Audit relokasi warisan dan lindungi tanah adat.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a78_c7_audit"
+              ],
+              "outcome": "Audit relokasi warisan membuka dokumen dan saksi. tanah adat dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8091
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas relokasi warisan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a78_c7_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. relokasi warisan membuka sebagian data, tetapi menuntut tanah adat tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8091
+            },
+            {
+              "label": "Sita relokasi warisan dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a78_c7_force"
+              ],
+              "outcome": "relokasi warisan disita. Publik mendukung, tetapi tanah adat menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8091
+            }
+          ]
+        }
+      ],
+      "next": 8091
+    },
+    {
+      "id": 8091,
+      "act": 78,
+      "title": "Dana Darurat",
+      "place": "Kantor Dana",
+      "time": "Hari 2629",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penuntut Media Warisan",
+      "focus": "Dana Darurat: dana darurat",
+      "caseNote": "Perkara Dana Darurat membuka dana darurat dan mempertaruhkan negara miskin.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Kantor Dana menjadi pos darurat. Di dana darurat, setiap bencana dipakai untuk memperluas kewenangan."
+        },
+        {
+          "who": "darurat_warisan",
+          "text": "dana darurat memperpanjang darurat atas nama warisan. negara miskin menjadi taruhan ketika keselamatan dipakai untuk membungkam kritik."
+        },
+        {
+          "who": "sari_pasar",
+          "text": "Kami sudah kehilangan rumah. Kami tidak mau kehilangan suara karena darurat tidak pernah selesai."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka dana darurat, tetapkan batas darurat, dan lindungi warga paling rentan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga hukum ketika darurat tidak pernah berakhir?",
+          "options": [
+            {
+              "label": "Audit dana darurat dan lindungi negara miskin.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a78_c8_audit"
+              ],
+              "outcome": "Audit dana darurat membuka dokumen dan saksi. negara miskin dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8092
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas dana darurat.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a78_c8_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. dana darurat membuka sebagian data, tetapi menuntut negara miskin tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8092
+            },
+            {
+              "label": "Sita dana darurat dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a78_c8_force"
+              ],
+              "outcome": "dana darurat disita. Publik mendukung, tetapi negara miskin menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8092
+            }
+          ]
+        }
+      ],
+      "next": 8092
+    },
+    {
+      "id": 8092,
+      "act": 78,
+      "title": "Kontrak Darurat",
+      "place": "Pasar Kontrak",
+      "time": "Hari 2632",
+      "bg": "office",
+      "echelon": "Jaksa Agung · Penuntut Media Warisan",
+      "focus": "Kontrak Darurat: kontrak darurat",
+      "caseNote": "Perkara Kontrak Darurat membuka kontrak darurat dan mempertaruhkan hutan adat.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Pasar Kontrak menjadi pos darurat. Di kontrak darurat, setiap bencana dipakai untuk memperluas kewenangan."
+        },
+        {
+          "who": "darurat_warisan",
+          "text": "kontrak darurat memperpanjang darurat atas nama warisan. hutan adat menjadi taruhan ketika keselamatan dipakai untuk membungkam kritik."
+        },
+        {
+          "who": "sari_pasar",
+          "text": "Kami sudah kehilangan rumah. Kami tidak mau kehilangan suara karena darurat tidak pernah selesai."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka kontrak darurat, tetapkan batas darurat, dan lindungi warga paling rentan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga hukum ketika darurat tidak pernah berakhir?",
+          "options": [
+            {
+              "label": "Audit kontrak darurat dan lindungi hutan adat.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a78_c9_audit"
+              ],
+              "outcome": "Audit kontrak darurat membuka dokumen dan saksi. hutan adat dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8093
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas kontrak darurat.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a78_c9_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. kontrak darurat membuka sebagian data, tetapi menuntut hutan adat tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8093
+            },
+            {
+              "label": "Sita kontrak darurat dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a78_c9_force"
+              ],
+              "outcome": "kontrak darurat disita. Publik mendukung, tetapi hutan adat menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8093
+            }
+          ]
+        }
+      ],
+      "next": 8093
+    },
+    {
+      "id": 8093,
+      "act": 78,
+      "title": "Darurat untuk Kekuasaan",
+      "place": "Istana Darurat",
+      "time": "Hari 2635",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penuntut Media Warisan",
+      "focus": "Darurat untuk Kekuasaan: darurat untuk kekuasaan",
+      "caseNote": "Perkara Darurat untuk Kekuasaan membuka darurat untuk kekuasaan dan mempertaruhkan demokrasi.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Istana Darurat menjadi pos darurat. Di darurat untuk kekuasaan, setiap bencana dipakai untuk memperluas kewenangan."
+        },
+        {
+          "who": "darurat_warisan",
+          "text": "darurat untuk kekuasaan memperpanjang darurat atas nama warisan. demokrasi menjadi taruhan ketika keselamatan dipakai untuk membungkam kritik."
+        },
+        {
+          "who": "sari_pasar",
+          "text": "Kami sudah kehilangan rumah. Kami tidak mau kehilangan suara karena darurat tidak pernah selesai."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka darurat untuk kekuasaan, tetapkan batas darurat, dan lindungi warga paling rentan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga hukum ketika darurat tidak pernah berakhir?",
+          "options": [
+            {
+              "label": "Audit darurat untuk kekuasaan dan lindungi demokrasi.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a78_c10_audit"
+              ],
+              "outcome": "Audit darurat untuk kekuasaan membuka dokumen dan saksi. demokrasi dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8094
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas darurat untuk kekuasaan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a78_c10_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. darurat untuk kekuasaan membuka sebagian data, tetapi menuntut demokrasi tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8094
+            },
+            {
+              "label": "Sita darurat untuk kekuasaan dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a78_c10_force"
+              ],
+              "outcome": "darurat untuk kekuasaan disita. Publik mendukung, tetapi demokrasi menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8094
+            }
+          ]
+        }
+      ],
+      "next": 8094
+    },
+    {
+      "id": 8094,
+      "act": 78,
+      "title": "Perjanjian Darurat",
+      "place": "Meja Darurat",
+      "time": "Hari 2638",
+      "bg": "court",
+      "echelon": "Jaksa Agung · Penuntut Media Warisan",
+      "focus": "Perjanjian Darurat: perjanjian darurat",
+      "caseNote": "Perkara Perjanjian Darurat membuka perjanjian darurat dan mempertaruhkan masa depan bumi.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Meja Darurat menjadi pos darurat. Di perjanjian darurat, setiap bencana dipakai untuk memperluas kewenangan."
+        },
+        {
+          "who": "darurat_warisan",
+          "text": "perjanjian darurat memperpanjang darurat atas nama warisan. masa depan bumi menjadi taruhan ketika keselamatan dipakai untuk membungkam kritik."
+        },
+        {
+          "who": "sari_pasar",
+          "text": "Kami sudah kehilangan rumah. Kami tidak mau kehilangan suara karena darurat tidak pernah selesai."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka perjanjian darurat, tetapkan batas darurat, dan lindungi warga paling rentan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga hukum ketika darurat tidak pernah berakhir?",
+          "options": [
+            {
+              "label": "Audit perjanjian darurat dan lindungi masa depan bumi.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a78_c11_audit"
+              ],
+              "outcome": "Audit perjanjian darurat membuka dokumen dan saksi. masa depan bumi dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8095
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas perjanjian darurat.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a78_c11_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. perjanjian darurat membuka sebagian data, tetapi menuntut masa depan bumi tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8095
+            },
+            {
+              "label": "Sita perjanjian darurat dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a78_c11_force"
+              ],
+              "outcome": "perjanjian darurat disita. Publik mendukung, tetapi masa depan bumi menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8095
+            }
+          ]
+        }
+      ],
+      "next": 8095
+    },
+    {
+      "id": 8095,
+      "act": 78,
+      "title": "Dunia yang Bertahan",
+      "place": "Teras Bumi",
+      "time": "Hari 2641",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Media Warisan",
+      "focus": "Dunia yang Bertahan: dunia yang bertahan",
+      "caseNote": "Perkara Dunia yang Bertahan membuka dunia yang bertahan dan mempertaruhkan generasi berikutnya.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Teras Bumi menjadi pos darurat. Di dunia yang bertahan, setiap bencana dipakai untuk memperluas kewenangan."
+        },
+        {
+          "who": "darurat_warisan",
+          "text": "dunia yang bertahan memperpanjang darurat atas nama warisan. generasi berikutnya menjadi taruhan ketika keselamatan dipakai untuk membungkam kritik."
+        },
+        {
+          "who": "sari_pasar",
+          "text": "Kami sudah kehilangan rumah. Kami tidak mau kehilangan suara karena darurat tidak pernah selesai."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka dunia yang bertahan, tetapkan batas darurat, dan lindungi warga paling rentan."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau menjaga hukum ketika darurat tidak pernah berakhir?",
+          "options": [
+            {
+              "label": "Audit dunia yang bertahan dan lindungi generasi berikutnya.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a78_c12_audit"
+              ],
+              "outcome": "Audit dunia yang bertahan membuka dokumen dan saksi. generasi berikutnya dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8096
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas dunia yang bertahan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a78_c12_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. dunia yang bertahan membuka sebagian data, tetapi menuntut generasi berikutnya tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8096
+            },
+            {
+              "label": "Sita dunia yang bertahan dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a78_c12_force"
+              ],
+              "outcome": "dunia yang bertahan disita. Publik mendukung, tetapi generasi berikutnya menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8096
+            }
+          ]
+        }
+      ],
+      "next": 8096
+    },
+    {
+      "id": 8096,
+      "act": 79,
+      "title": "Penjaga Terakhir",
+      "place": "Ruang Penjaga",
+      "time": "Hari 2652",
+      "bg": "office",
+      "echelon": "Jaksa Agung · Negosiator Darurat Warisan",
+      "focus": "Penjaga Terakhir: penjaga terakhir",
+      "caseNote": "Perkara Penjaga Terakhir membuka penjaga terakhir dan mempertaruhkan masa depan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Ruang Penjaga menjadi ruang penjaga. Di penjaga terakhir, salinan protagonis berbicara dengan suara yang hampir sama."
+        },
+        {
+          "who": "penjaga_terakhir",
+          "text": "penjaga terakhir mengaku sebagai penerus protagonis. masa depan menjadi taruhan ketika salinan dipakai untuk membenarkan kekuasaan tanpa pemilu."
+        },
+        {
+          "who": "murid_akhir",
+          "text": "Kami tidak butuh pahlawan abadi. Kami butuh orang yang bisa salah dan diganti."
+        },
+        {
+          "who": "you",
+          "text": "Kita uji penjaga terakhir, matikan salinan, dan kembalikan keputusan kepada manusia yang hidup."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau mengadili salinan dirimu yang mengaku paling tahu masa depan?",
+          "options": [
+            {
+              "label": "Audit penjaga terakhir dan lindungi masa depan.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a79_c1_audit"
+              ],
+              "outcome": "Audit penjaga terakhir membuka dokumen dan saksi. masa depan dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8097
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas penjaga terakhir.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a79_c1_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. penjaga terakhir membuka sebagian data, tetapi menuntut masa depan tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8097
+            },
+            {
+              "label": "Sita penjaga terakhir dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a79_c1_force"
+              ],
+              "outcome": "penjaga terakhir disita. Publik mendukung, tetapi masa depan menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8097
+            }
+          ]
+        }
+      ],
+      "next": 8097
+    },
+    {
+      "id": 8097,
+      "act": 79,
+      "title": "Salinan Protagonis",
+      "place": "Ruang Salinan",
+      "time": "Hari 2655",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Negosiator Darurat Warisan",
+      "focus": "Salinan Protagonis: salinan protagonis",
+      "caseNote": "Perkara Salinan Protagonis membuka salinan protagonis dan mempertaruhkan jati diri.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Ruang Salinan menjadi ruang penjaga. Di salinan protagonis, salinan protagonis berbicara dengan suara yang hampir sama."
+        },
+        {
+          "who": "penjaga_terakhir",
+          "text": "salinan protagonis mengaku sebagai penerus protagonis. jati diri menjadi taruhan ketika salinan dipakai untuk membenarkan kekuasaan tanpa pemilu."
+        },
+        {
+          "who": "murid_akhir",
+          "text": "Kami tidak butuh pahlawan abadi. Kami butuh orang yang bisa salah dan diganti."
+        },
+        {
+          "who": "you",
+          "text": "Kita uji salinan protagonis, matikan salinan, dan kembalikan keputusan kepada manusia yang hidup."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau mengadili salinan dirimu yang mengaku paling tahu masa depan?",
+          "options": [
+            {
+              "label": "Audit salinan protagonis dan lindungi jati diri.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a79_c2_audit"
+              ],
+              "outcome": "Audit salinan protagonis membuka dokumen dan saksi. jati diri dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8098
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas salinan protagonis.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a79_c2_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. salinan protagonis membuka sebagian data, tetapi menuntut jati diri tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8098
+            },
+            {
+              "label": "Sita salinan protagonis dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a79_c2_force"
+              ],
+              "outcome": "salinan protagonis disita. Publik mendukung, tetapi jati diri menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8098
+            }
+          ]
+        }
+      ],
+      "next": 8098
+    },
+    {
+      "id": 8098,
+      "act": 79,
+      "title": "Wasiat Penjaga",
+      "place": "Ruang Wasiat",
+      "time": "Hari 2658",
+      "bg": "court",
+      "echelon": "Jaksa Agung · Negosiator Darurat Warisan",
+      "focus": "Wasiat Penjaga: wasiat penjaga",
+      "caseNote": "Perkara Wasiat Penjaga membuka wasiat penjaga dan mempertaruhkan warisan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Ruang Wasiat menjadi ruang penjaga. Di wasiat penjaga, salinan protagonis berbicara dengan suara yang hampir sama."
+        },
+        {
+          "who": "penjaga_terakhir",
+          "text": "wasiat penjaga mengaku sebagai penerus protagonis. warisan menjadi taruhan ketika salinan dipakai untuk membenarkan kekuasaan tanpa pemilu."
+        },
+        {
+          "who": "murid_akhir",
+          "text": "Kami tidak butuh pahlawan abadi. Kami butuh orang yang bisa salah dan diganti."
+        },
+        {
+          "who": "you",
+          "text": "Kita uji wasiat penjaga, matikan salinan, dan kembalikan keputusan kepada manusia yang hidup."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau mengadili salinan dirimu yang mengaku paling tahu masa depan?",
+          "options": [
+            {
+              "label": "Audit wasiat penjaga dan lindungi warisan.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a79_c3_audit"
+              ],
+              "outcome": "Audit wasiat penjaga membuka dokumen dan saksi. warisan dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8099
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas wasiat penjaga.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a79_c3_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. wasiat penjaga membuka sebagian data, tetapi menuntut warisan tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8099
+            },
+            {
+              "label": "Sita wasiat penjaga dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a79_c3_force"
+              ],
+              "outcome": "wasiat penjaga disita. Publik mendukung, tetapi warisan menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8099
+            }
+          ]
+        }
+      ],
+      "next": 8099
+    },
+    {
+      "id": 8099,
+      "act": 79,
+      "title": "Dewan Penjaga",
+      "place": "Ruang Dewan",
+      "time": "Hari 2661",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Negosiator Darurat Warisan",
+      "focus": "Dewan Penjaga: dewan penjaga",
+      "caseNote": "Perkara Dewan Penjaga membuka dewan penjaga dan mempertaruhkan kolektif.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Ruang Dewan menjadi ruang penjaga. Di dewan penjaga, salinan protagonis berbicara dengan suara yang hampir sama."
+        },
+        {
+          "who": "penjaga_terakhir",
+          "text": "dewan penjaga mengaku sebagai penerus protagonis. kolektif menjadi taruhan ketika salinan dipakai untuk membenarkan kekuasaan tanpa pemilu."
+        },
+        {
+          "who": "murid_akhir",
+          "text": "Kami tidak butuh pahlawan abadi. Kami butuh orang yang bisa salah dan diganti."
+        },
+        {
+          "who": "you",
+          "text": "Kita uji dewan penjaga, matikan salinan, dan kembalikan keputusan kepada manusia yang hidup."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau mengadili salinan dirimu yang mengaku paling tahu masa depan?",
+          "options": [
+            {
+              "label": "Audit dewan penjaga dan lindungi kolektif.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a79_c4_audit"
+              ],
+              "outcome": "Audit dewan penjaga membuka dokumen dan saksi. kolektif dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8100
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas dewan penjaga.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a79_c4_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. dewan penjaga membuka sebagian data, tetapi menuntut kolektif tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8100
+            },
+            {
+              "label": "Sita dewan penjaga dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a79_c4_force"
+              ],
+              "outcome": "dewan penjaga disita. Publik mendukung, tetapi kolektif menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8100
+            }
+          ]
+        }
+      ],
+      "next": 8100
+    },
+    {
+      "id": 8100,
+      "act": 79,
+      "title": "Kursi Abadi",
+      "place": "Aula Abadi",
+      "time": "Hari 2664",
+      "bg": "hq",
+      "echelon": "Jaksa Agung · Negosiator Darurat Warisan",
+      "focus": "Kursi Abadi: kursi abadi",
+      "caseNote": "Perkara Kursi Abadi membuka kursi abadi dan mempertaruhkan kekuasaan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Aula Abadi menjadi ruang penjaga. Di kursi abadi, salinan protagonis berbicara dengan suara yang hampir sama."
+        },
+        {
+          "who": "penjaga_terakhir",
+          "text": "kursi abadi mengaku sebagai penerus protagonis. kekuasaan menjadi taruhan ketika salinan dipakai untuk membenarkan kekuasaan tanpa pemilu."
+        },
+        {
+          "who": "murid_akhir",
+          "text": "Kami tidak butuh pahlawan abadi. Kami butuh orang yang bisa salah dan diganti."
+        },
+        {
+          "who": "you",
+          "text": "Kita uji kursi abadi, matikan salinan, dan kembalikan keputusan kepada manusia yang hidup."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau mengadili salinan dirimu yang mengaku paling tahu masa depan?",
+          "options": [
+            {
+              "label": "Audit kursi abadi dan lindungi kekuasaan.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a79_c5_audit"
+              ],
+              "outcome": "Audit kursi abadi membuka dokumen dan saksi. kekuasaan dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8101
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas kursi abadi.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a79_c5_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. kursi abadi membuka sebagian data, tetapi menuntut kekuasaan tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8101
+            },
+            {
+              "label": "Sita kursi abadi dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a79_c5_force"
+              ],
+              "outcome": "kursi abadi disita. Publik mendukung, tetapi kekuasaan menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8101
+            }
+          ]
+        }
+      ],
+      "next": 8101
+    },
+    {
+      "id": 8101,
+      "act": 79,
+      "title": "Simulasi Akhir",
+      "place": "Ruang Simulasi",
+      "time": "Hari 2667",
+      "bg": "agung",
+      "echelon": "Jaksa Agung · Negosiator Darurat Warisan",
+      "focus": "Simulasi Akhir: simulasi akhir",
+      "caseNote": "Perkara Simulasi Akhir membuka simulasi akhir dan mempertaruhkan kebebasan memilih.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Ruang Simulasi menjadi ruang penjaga. Di simulasi akhir, salinan protagonis berbicara dengan suara yang hampir sama."
+        },
+        {
+          "who": "penjaga_terakhir",
+          "text": "simulasi akhir mengaku sebagai penerus protagonis. kebebasan memilih menjadi taruhan ketika salinan dipakai untuk membenarkan kekuasaan tanpa pemilu."
+        },
+        {
+          "who": "murid_akhir",
+          "text": "Kami tidak butuh pahlawan abadi. Kami butuh orang yang bisa salah dan diganti."
+        },
+        {
+          "who": "you",
+          "text": "Kita uji simulasi akhir, matikan salinan, dan kembalikan keputusan kepada manusia yang hidup."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau mengadili salinan dirimu yang mengaku paling tahu masa depan?",
+          "options": [
+            {
+              "label": "Audit simulasi akhir dan lindungi kebebasan memilih.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a79_c6_audit"
+              ],
+              "outcome": "Audit simulasi akhir membuka dokumen dan saksi. kebebasan memilih dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8102
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas simulasi akhir.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a79_c6_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. simulasi akhir membuka sebagian data, tetapi menuntut kebebasan memilih tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8102
+            },
+            {
+              "label": "Sita simulasi akhir dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a79_c6_force"
+              ],
+              "outcome": "simulasi akhir disita. Publik mendukung, tetapi kebebasan memilih menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8102
+            }
+          ]
+        }
+      ],
+      "next": 8102
+    },
+    {
+      "id": 8102,
+      "act": 79,
+      "title": "Arsip Warisan",
+      "place": "Arsip Warisan",
+      "time": "Hari 2670",
+      "bg": "audit",
+      "echelon": "Jaksa Agung · Negosiator Darurat Warisan",
+      "focus": "Arsip Warisan: arsip warisan",
+      "caseNote": "Perkara Arsip Warisan membuka arsip warisan dan mempertaruhkan kebenaran.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Arsip Warisan menjadi ruang penjaga. Di arsip warisan, salinan protagonis berbicara dengan suara yang hampir sama."
+        },
+        {
+          "who": "penjaga_terakhir",
+          "text": "arsip warisan mengaku sebagai penerus protagonis. kebenaran menjadi taruhan ketika salinan dipakai untuk membenarkan kekuasaan tanpa pemilu."
+        },
+        {
+          "who": "murid_akhir",
+          "text": "Kami tidak butuh pahlawan abadi. Kami butuh orang yang bisa salah dan diganti."
+        },
+        {
+          "who": "you",
+          "text": "Kita uji arsip warisan, matikan salinan, dan kembalikan keputusan kepada manusia yang hidup."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau mengadili salinan dirimu yang mengaku paling tahu masa depan?",
+          "options": [
+            {
+              "label": "Audit arsip warisan dan lindungi kebenaran.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a79_c7_audit"
+              ],
+              "outcome": "Audit arsip warisan membuka dokumen dan saksi. kebenaran dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8103
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas arsip warisan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a79_c7_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. arsip warisan membuka sebagian data, tetapi menuntut kebenaran tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8103
+            },
+            {
+              "label": "Sita arsip warisan dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a79_c7_force"
+              ],
+              "outcome": "arsip warisan disita. Publik mendukung, tetapi kebenaran menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8103
+            }
+          ]
+        }
+      ],
+      "next": 8103
+    },
+    {
+      "id": 8103,
+      "act": 79,
+      "title": "Pidato Terakhir",
+      "place": "Panggung",
+      "time": "Hari 2673",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Negosiator Darurat Warisan",
+      "focus": "Pidato Terakhir: pidato terakhir",
+      "caseNote": "Perkara Pidato Terakhir membuka pidato terakhir dan mempertaruhkan opini publik.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Panggung menjadi ruang penjaga. Di pidato terakhir, salinan protagonis berbicara dengan suara yang hampir sama."
+        },
+        {
+          "who": "penjaga_terakhir",
+          "text": "pidato terakhir mengaku sebagai penerus protagonis. opini publik menjadi taruhan ketika salinan dipakai untuk membenarkan kekuasaan tanpa pemilu."
+        },
+        {
+          "who": "murid_akhir",
+          "text": "Kami tidak butuh pahlawan abadi. Kami butuh orang yang bisa salah dan diganti."
+        },
+        {
+          "who": "you",
+          "text": "Kita uji pidato terakhir, matikan salinan, dan kembalikan keputusan kepada manusia yang hidup."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau mengadili salinan dirimu yang mengaku paling tahu masa depan?",
+          "options": [
+            {
+              "label": "Audit pidato terakhir dan lindungi opini publik.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a79_c8_audit"
+              ],
+              "outcome": "Audit pidato terakhir membuka dokumen dan saksi. opini publik dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8104
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas pidato terakhir.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a79_c8_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. pidato terakhir membuka sebagian data, tetapi menuntut opini publik tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8104
+            },
+            {
+              "label": "Sita pidato terakhir dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a79_c8_force"
+              ],
+              "outcome": "pidato terakhir disita. Publik mendukung, tetapi opini publik menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8104
+            }
+          ]
+        }
+      ],
+      "next": 8104
+    },
+    {
+      "id": 8104,
+      "act": 79,
+      "title": "Kudeta Warisan",
+      "place": "Istana",
+      "time": "Hari 2676",
+      "bg": "office",
+      "echelon": "Jaksa Agung · Negosiator Darurat Warisan",
+      "focus": "Kudeta Warisan: kudeta warisan",
+      "caseNote": "Perkara Kudeta Warisan membuka kudeta warisan dan mempertaruhkan stabilitas.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Istana menjadi ruang penjaga. Di kudeta warisan, salinan protagonis berbicara dengan suara yang hampir sama."
+        },
+        {
+          "who": "penjaga_terakhir",
+          "text": "kudeta warisan mengaku sebagai penerus protagonis. stabilitas menjadi taruhan ketika salinan dipakai untuk membenarkan kekuasaan tanpa pemilu."
+        },
+        {
+          "who": "murid_akhir",
+          "text": "Kami tidak butuh pahlawan abadi. Kami butuh orang yang bisa salah dan diganti."
+        },
+        {
+          "who": "you",
+          "text": "Kita uji kudeta warisan, matikan salinan, dan kembalikan keputusan kepada manusia yang hidup."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau mengadili salinan dirimu yang mengaku paling tahu masa depan?",
+          "options": [
+            {
+              "label": "Audit kudeta warisan dan lindungi stabilitas.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a79_c9_audit"
+              ],
+              "outcome": "Audit kudeta warisan membuka dokumen dan saksi. stabilitas dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8105
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas kudeta warisan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a79_c9_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. kudeta warisan membuka sebagian data, tetapi menuntut stabilitas tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8105
+            },
+            {
+              "label": "Sita kudeta warisan dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a79_c9_force"
+              ],
+              "outcome": "kudeta warisan disita. Publik mendukung, tetapi stabilitas menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8105
+            }
+          ]
+        }
+      ],
+      "next": 8105
+    },
+    {
+      "id": 8105,
+      "act": 79,
+      "title": "Perang Warisan",
+      "place": "Markas",
+      "time": "Hari 2679",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Negosiator Darurat Warisan",
+      "focus": "Perang Warisan: perang warisan",
+      "caseNote": "Perkara Perang Warisan membuka perang warisan dan mempertaruhkan nyawa warga.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Markas menjadi ruang penjaga. Di perang warisan, salinan protagonis berbicara dengan suara yang hampir sama."
+        },
+        {
+          "who": "penjaga_terakhir",
+          "text": "perang warisan mengaku sebagai penerus protagonis. nyawa warga menjadi taruhan ketika salinan dipakai untuk membenarkan kekuasaan tanpa pemilu."
+        },
+        {
+          "who": "murid_akhir",
+          "text": "Kami tidak butuh pahlawan abadi. Kami butuh orang yang bisa salah dan diganti."
+        },
+        {
+          "who": "you",
+          "text": "Kita uji perang warisan, matikan salinan, dan kembalikan keputusan kepada manusia yang hidup."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau mengadili salinan dirimu yang mengaku paling tahu masa depan?",
+          "options": [
+            {
+              "label": "Audit perang warisan dan lindungi nyawa warga.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a79_c10_audit"
+              ],
+              "outcome": "Audit perang warisan membuka dokumen dan saksi. nyawa warga dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8106
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas perang warisan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a79_c10_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. perang warisan membuka sebagian data, tetapi menuntut nyawa warga tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8106
+            },
+            {
+              "label": "Sita perang warisan dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a79_c10_force"
+              ],
+              "outcome": "perang warisan disita. Publik mendukung, tetapi nyawa warga menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8106
+            }
+          ]
+        }
+      ],
+      "next": 8106
+    },
+    {
+      "id": 8106,
+      "act": 79,
+      "title": "Damai Warisan",
+      "place": "Ruang Damai",
+      "time": "Hari 2682",
+      "bg": "court",
+      "echelon": "Jaksa Agung · Negosiator Darurat Warisan",
+      "focus": "Damai Warisan: damai warisan",
+      "caseNote": "Perkara Damai Warisan membuka damai warisan dan mempertaruhkan keadilan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Ruang Damai menjadi ruang penjaga. Di damai warisan, salinan protagonis berbicara dengan suara yang hampir sama."
+        },
+        {
+          "who": "penjaga_terakhir",
+          "text": "damai warisan mengaku sebagai penerus protagonis. keadilan menjadi taruhan ketika salinan dipakai untuk membenarkan kekuasaan tanpa pemilu."
+        },
+        {
+          "who": "murid_akhir",
+          "text": "Kami tidak butuh pahlawan abadi. Kami butuh orang yang bisa salah dan diganti."
+        },
+        {
+          "who": "you",
+          "text": "Kita uji damai warisan, matikan salinan, dan kembalikan keputusan kepada manusia yang hidup."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau mengadili salinan dirimu yang mengaku paling tahu masa depan?",
+          "options": [
+            {
+              "label": "Audit damai warisan dan lindungi keadilan.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a79_c11_audit"
+              ],
+              "outcome": "Audit damai warisan membuka dokumen dan saksi. keadilan dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8107
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas damai warisan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a79_c11_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. damai warisan membuka sebagian data, tetapi menuntut keadilan tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8107
+            },
+            {
+              "label": "Sita damai warisan dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a79_c11_force"
+              ],
+              "outcome": "damai warisan disita. Publik mendukung, tetapi keadilan menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8107
+            }
+          ]
+        }
+      ],
+      "next": 8107
+    },
+    {
+      "id": 8107,
+      "act": 79,
+      "title": "Meja Akhir",
+      "place": "Meja Akhir",
+      "time": "Hari 2685",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Negosiator Darurat Warisan",
+      "focus": "Meja Akhir: meja akhir",
+      "caseNote": "Perkara Meja Akhir membuka meja akhir dan mempertaruhkan masa depan peradaban.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Meja Akhir menjadi ruang penjaga. Di meja akhir, salinan protagonis berbicara dengan suara yang hampir sama."
+        },
+        {
+          "who": "penjaga_terakhir",
+          "text": "meja akhir mengaku sebagai penerus protagonis. masa depan peradaban menjadi taruhan ketika salinan dipakai untuk membenarkan kekuasaan tanpa pemilu."
+        },
+        {
+          "who": "murid_akhir",
+          "text": "Kami tidak butuh pahlawan abadi. Kami butuh orang yang bisa salah dan diganti."
+        },
+        {
+          "who": "you",
+          "text": "Kita uji meja akhir, matikan salinan, dan kembalikan keputusan kepada manusia yang hidup."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Bagaimana kau mengadili salinan dirimu yang mengaku paling tahu masa depan?",
+          "options": [
+            {
+              "label": "Audit meja akhir dan lindungi masa depan peradaban.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a79_c12_audit"
+              ],
+              "outcome": "Audit meja akhir membuka dokumen dan saksi. masa depan peradaban dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8108
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas meja akhir.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a79_c12_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. meja akhir membuka sebagian data, tetapi menuntut masa depan peradaban tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8108
+            },
+            {
+              "label": "Sita meja akhir dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a79_c12_force"
+              ],
+              "outcome": "meja akhir disita. Publik mendukung, tetapi masa depan peradaban menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8108
+            }
+          ]
+        }
+      ],
+      "next": 8108
+    },
+    {
+      "id": 8108,
+      "act": 80,
+      "title": "Pagi Terakhir",
+      "place": "Kota Pagi",
+      "time": "Hari 2696",
+      "bg": "office",
+      "echelon": "Jaksa Agung · Penuntut Penjaga Terakhir",
+      "focus": "Pagi Terakhir: pagi terakhir",
+      "caseNote": "Perkara Pagi Terakhir membuka pagi terakhir dan mempertaruhkan kebiasaan warga.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Kota Pagi menjadi meja terakhir. Di pagi terakhir, masa depan tidak ditentukan oleh satu pahlawan atau satu sistem."
+        },
+        {
+          "who": "penjaga_terakhir",
+          "text": "pagi terakhir menawarkan akhir yang sempurna. kebiasaan warga menjadi harga dari dunia yang berhenti berubah."
+        },
+        {
+          "who": "murid_akhir",
+          "text": "Kami tidak butuh akhir yang sempurna. Kami butuh awal yang bisa kami ubah."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka pagi terakhir, catat setiap kompromi, dan biarkan generasi berikutnya menulis ulang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apakah akhir terbaik adalah akhir yang tidak mengunci masa depan?",
+          "options": [
+            {
+              "label": "Audit pagi terakhir dan lindungi kebiasaan warga.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a80_c1_audit"
+              ],
+              "outcome": "Audit pagi terakhir membuka dokumen dan saksi. kebiasaan warga dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8109
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas pagi terakhir.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a80_c1_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. pagi terakhir membuka sebagian data, tetapi menuntut kebiasaan warga tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8109
+            },
+            {
+              "label": "Sita pagi terakhir dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a80_c1_force"
+              ],
+              "outcome": "pagi terakhir disita. Publik mendukung, tetapi kebiasaan warga menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8109
+            }
+          ]
+        }
+      ],
+      "next": 8109
+    },
+    {
+      "id": 8109,
+      "act": 80,
+      "title": "Kursi Kosong",
+      "place": "Aula Kursi",
+      "time": "Hari 2699",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penuntut Penjaga Terakhir",
+      "focus": "Kursi Kosong: kursi kosong",
+      "caseNote": "Perkara Kursi Kosong membuka kursi kosong dan mempertaruhkan kekuasaan tanpa pemilik.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Aula Kursi menjadi meja terakhir. Di kursi kosong, masa depan tidak ditentukan oleh satu pahlawan atau satu sistem."
+        },
+        {
+          "who": "penjaga_terakhir",
+          "text": "kursi kosong menawarkan akhir yang sempurna. kekuasaan tanpa pemilik menjadi harga dari dunia yang berhenti berubah."
+        },
+        {
+          "who": "murid_akhir",
+          "text": "Kami tidak butuh akhir yang sempurna. Kami butuh awal yang bisa kami ubah."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka kursi kosong, catat setiap kompromi, dan biarkan generasi berikutnya menulis ulang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apakah akhir terbaik adalah akhir yang tidak mengunci masa depan?",
+          "options": [
+            {
+              "label": "Audit kursi kosong dan lindungi kekuasaan tanpa pemilik.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a80_c2_audit"
+              ],
+              "outcome": "Audit kursi kosong membuka dokumen dan saksi. kekuasaan tanpa pemilik dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8110
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas kursi kosong.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a80_c2_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. kursi kosong membuka sebagian data, tetapi menuntut kekuasaan tanpa pemilik tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8110
+            },
+            {
+              "label": "Sita kursi kosong dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a80_c2_force"
+              ],
+              "outcome": "kursi kosong disita. Publik mendukung, tetapi kekuasaan tanpa pemilik menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8110
+            }
+          ]
+        }
+      ],
+      "next": 8110
+    },
+    {
+      "id": 8110,
+      "act": 80,
+      "title": "Suara yang Tak Terprediksi",
+      "place": "Ruang Suara",
+      "time": "Hari 2702",
+      "bg": "court",
+      "echelon": "Jaksa Agung · Penuntut Penjaga Terakhir",
+      "focus": "Suara yang Tak Terprediksi: suara yang tak terprediksi",
+      "caseNote": "Perkara Suara yang Tak Terprediksi membuka suara yang tak terprediksi dan mempertaruhkan kebebasan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Ruang Suara menjadi meja terakhir. Di suara yang tak terprediksi, masa depan tidak ditentukan oleh satu pahlawan atau satu sistem."
+        },
+        {
+          "who": "penjaga_terakhir",
+          "text": "suara yang tak terprediksi menawarkan akhir yang sempurna. kebebasan menjadi harga dari dunia yang berhenti berubah."
+        },
+        {
+          "who": "murid_akhir",
+          "text": "Kami tidak butuh akhir yang sempurna. Kami butuh awal yang bisa kami ubah."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka suara yang tak terprediksi, catat setiap kompromi, dan biarkan generasi berikutnya menulis ulang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apakah akhir terbaik adalah akhir yang tidak mengunci masa depan?",
+          "options": [
+            {
+              "label": "Audit suara yang tak terprediksi dan lindungi kebebasan.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a80_c3_audit"
+              ],
+              "outcome": "Audit suara yang tak terprediksi membuka dokumen dan saksi. kebebasan dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8111
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas suara yang tak terprediksi.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a80_c3_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. suara yang tak terprediksi membuka sebagian data, tetapi menuntut kebebasan tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8111
+            },
+            {
+              "label": "Sita suara yang tak terprediksi dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a80_c3_force"
+              ],
+              "outcome": "suara yang tak terprediksi disita. Publik mendukung, tetapi kebebasan menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8111
+            }
+          ]
+        }
+      ],
+      "next": 8111
+    },
+    {
+      "id": 8111,
+      "act": 80,
+      "title": "Konstitusi Tak Selesai",
+      "place": "Ruang Konstitusi",
+      "time": "Hari 2705",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Penjaga Terakhir",
+      "focus": "Konstitusi Tak Selesai: konstitusi tak selesai",
+      "caseNote": "Perkara Konstitusi Tak Selesai membuka konstitusi tak selesai dan mempertaruhkan hak warga.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Ruang Konstitusi menjadi meja terakhir. Di konstitusi tak selesai, masa depan tidak ditentukan oleh satu pahlawan atau satu sistem."
+        },
+        {
+          "who": "penjaga_terakhir",
+          "text": "konstitusi tak selesai menawarkan akhir yang sempurna. hak warga menjadi harga dari dunia yang berhenti berubah."
+        },
+        {
+          "who": "murid_akhir",
+          "text": "Kami tidak butuh akhir yang sempurna. Kami butuh awal yang bisa kami ubah."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka konstitusi tak selesai, catat setiap kompromi, dan biarkan generasi berikutnya menulis ulang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apakah akhir terbaik adalah akhir yang tidak mengunci masa depan?",
+          "options": [
+            {
+              "label": "Audit konstitusi tak selesai dan lindungi hak warga.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a80_c4_audit"
+              ],
+              "outcome": "Audit konstitusi tak selesai membuka dokumen dan saksi. hak warga dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8112
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas konstitusi tak selesai.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a80_c4_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. konstitusi tak selesai membuka sebagian data, tetapi menuntut hak warga tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8112
+            },
+            {
+              "label": "Sita konstitusi tak selesai dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a80_c4_force"
+              ],
+              "outcome": "konstitusi tak selesai disita. Publik mendukung, tetapi hak warga menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8112
+            }
+          ]
+        }
+      ],
+      "next": 8112
+    },
+    {
+      "id": 8112,
+      "act": 80,
+      "title": "Mahkamah Rakyat",
+      "place": "Mahkamah Rakyat",
+      "time": "Hari 2708",
+      "bg": "hq",
+      "echelon": "Jaksa Agung · Penuntut Penjaga Terakhir",
+      "focus": "Mahkamah Rakyat: mahkamah rakyat",
+      "caseNote": "Perkara Mahkamah Rakyat membuka mahkamah rakyat dan mempertaruhkan keadilan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Mahkamah Rakyat menjadi meja terakhir. Di mahkamah rakyat, masa depan tidak ditentukan oleh satu pahlawan atau satu sistem."
+        },
+        {
+          "who": "penjaga_terakhir",
+          "text": "mahkamah rakyat menawarkan akhir yang sempurna. keadilan menjadi harga dari dunia yang berhenti berubah."
+        },
+        {
+          "who": "murid_akhir",
+          "text": "Kami tidak butuh akhir yang sempurna. Kami butuh awal yang bisa kami ubah."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka mahkamah rakyat, catat setiap kompromi, dan biarkan generasi berikutnya menulis ulang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apakah akhir terbaik adalah akhir yang tidak mengunci masa depan?",
+          "options": [
+            {
+              "label": "Audit mahkamah rakyat dan lindungi keadilan.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a80_c5_audit"
+              ],
+              "outcome": "Audit mahkamah rakyat membuka dokumen dan saksi. keadilan dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8113
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas mahkamah rakyat.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a80_c5_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. mahkamah rakyat membuka sebagian data, tetapi menuntut keadilan tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8113
+            },
+            {
+              "label": "Sita mahkamah rakyat dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a80_c5_force"
+              ],
+              "outcome": "mahkamah rakyat disita. Publik mendukung, tetapi keadilan menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8113
+            }
+          ]
+        }
+      ],
+      "next": 8113
+    },
+    {
+      "id": 8113,
+      "act": 80,
+      "title": "Bank yang Diawasi",
+      "place": "Bank Rakyat",
+      "time": "Hari 2711",
+      "bg": "agung",
+      "echelon": "Jaksa Agung · Penuntut Penjaga Terakhir",
+      "focus": "Bank yang Diawasi: bank yang diawasi",
+      "caseNote": "Perkara Bank yang Diawasi membuka bank yang diawasi dan mempertaruhkan ekonomi.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Bank Rakyat menjadi meja terakhir. Di bank yang diawasi, masa depan tidak ditentukan oleh satu pahlawan atau satu sistem."
+        },
+        {
+          "who": "penjaga_terakhir",
+          "text": "bank yang diawasi menawarkan akhir yang sempurna. ekonomi menjadi harga dari dunia yang berhenti berubah."
+        },
+        {
+          "who": "murid_akhir",
+          "text": "Kami tidak butuh akhir yang sempurna. Kami butuh awal yang bisa kami ubah."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka bank yang diawasi, catat setiap kompromi, dan biarkan generasi berikutnya menulis ulang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apakah akhir terbaik adalah akhir yang tidak mengunci masa depan?",
+          "options": [
+            {
+              "label": "Audit bank yang diawasi dan lindungi ekonomi.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a80_c6_audit"
+              ],
+              "outcome": "Audit bank yang diawasi membuka dokumen dan saksi. ekonomi dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8114
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas bank yang diawasi.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a80_c6_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. bank yang diawasi membuka sebagian data, tetapi menuntut ekonomi tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8114
+            },
+            {
+              "label": "Sita bank yang diawasi dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a80_c6_force"
+              ],
+              "outcome": "bank yang diawasi disita. Publik mendukung, tetapi ekonomi menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8114
+            }
+          ]
+        }
+      ],
+      "next": 8114
+    },
+    {
+      "id": 8114,
+      "act": 80,
+      "title": "Sekolah Ingatan",
+      "place": "Sekolah Ingatan",
+      "time": "Hari 2714",
+      "bg": "audit",
+      "echelon": "Jaksa Agung · Penuntut Penjaga Terakhir",
+      "focus": "Sekolah Ingatan: sekolah ingatan",
+      "caseNote": "Perkara Sekolah Ingatan membuka sekolah ingatan dan mempertaruhkan generasi.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Sekolah Ingatan menjadi meja terakhir. Di sekolah ingatan, masa depan tidak ditentukan oleh satu pahlawan atau satu sistem."
+        },
+        {
+          "who": "penjaga_terakhir",
+          "text": "sekolah ingatan menawarkan akhir yang sempurna. generasi menjadi harga dari dunia yang berhenti berubah."
+        },
+        {
+          "who": "murid_akhir",
+          "text": "Kami tidak butuh akhir yang sempurna. Kami butuh awal yang bisa kami ubah."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka sekolah ingatan, catat setiap kompromi, dan biarkan generasi berikutnya menulis ulang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apakah akhir terbaik adalah akhir yang tidak mengunci masa depan?",
+          "options": [
+            {
+              "label": "Audit sekolah ingatan dan lindungi generasi.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a80_c7_audit"
+              ],
+              "outcome": "Audit sekolah ingatan membuka dokumen dan saksi. generasi dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8115
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas sekolah ingatan.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a80_c7_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. sekolah ingatan membuka sebagian data, tetapi menuntut generasi tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8115
+            },
+            {
+              "label": "Sita sekolah ingatan dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a80_c7_force"
+              ],
+              "outcome": "sekolah ingatan disita. Publik mendukung, tetapi generasi menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8115
+            }
+          ]
+        }
+      ],
+      "next": 8115
+    },
+    {
+      "id": 8115,
+      "act": 80,
+      "title": "Media Warga",
+      "place": "Balai Media",
+      "time": "Hari 2717",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penuntut Penjaga Terakhir",
+      "focus": "Media Warga: media warga",
+      "caseNote": "Perkara Media Warga membuka media warga dan mempertaruhkan kebenaran.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Balai Media menjadi meja terakhir. Di media warga, masa depan tidak ditentukan oleh satu pahlawan atau satu sistem."
+        },
+        {
+          "who": "penjaga_terakhir",
+          "text": "media warga menawarkan akhir yang sempurna. kebenaran menjadi harga dari dunia yang berhenti berubah."
+        },
+        {
+          "who": "murid_akhir",
+          "text": "Kami tidak butuh akhir yang sempurna. Kami butuh awal yang bisa kami ubah."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka media warga, catat setiap kompromi, dan biarkan generasi berikutnya menulis ulang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apakah akhir terbaik adalah akhir yang tidak mengunci masa depan?",
+          "options": [
+            {
+              "label": "Audit media warga dan lindungi kebenaran.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a80_c8_audit"
+              ],
+              "outcome": "Audit media warga membuka dokumen dan saksi. kebenaran dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8116
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas media warga.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a80_c8_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. media warga membuka sebagian data, tetapi menuntut kebenaran tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8116
+            },
+            {
+              "label": "Sita media warga dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a80_c8_force"
+              ],
+              "outcome": "media warga disita. Publik mendukung, tetapi kebenaran menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8116
+            }
+          ]
+        }
+      ],
+      "next": 8116
+    },
+    {
+      "id": 8116,
+      "act": 80,
+      "title": "Dunia yang Panas",
+      "place": "Teras Iklim",
+      "time": "Hari 2720",
+      "bg": "office",
+      "echelon": "Jaksa Agung · Penuntut Penjaga Terakhir",
+      "focus": "Dunia yang Panas: dunia yang panas",
+      "caseNote": "Perkara Dunia yang Panas membuka dunia yang panas dan mempertaruhkan bumi.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Teras Iklim menjadi meja terakhir. Di dunia yang panas, masa depan tidak ditentukan oleh satu pahlawan atau satu sistem."
+        },
+        {
+          "who": "penjaga_terakhir",
+          "text": "dunia yang panas menawarkan akhir yang sempurna. bumi menjadi harga dari dunia yang berhenti berubah."
+        },
+        {
+          "who": "murid_akhir",
+          "text": "Kami tidak butuh akhir yang sempurna. Kami butuh awal yang bisa kami ubah."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka dunia yang panas, catat setiap kompromi, dan biarkan generasi berikutnya menulis ulang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apakah akhir terbaik adalah akhir yang tidak mengunci masa depan?",
+          "options": [
+            {
+              "label": "Audit dunia yang panas dan lindungi bumi.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a80_c9_audit"
+              ],
+              "outcome": "Audit dunia yang panas membuka dokumen dan saksi. bumi dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8117
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas dunia yang panas.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a80_c9_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. dunia yang panas membuka sebagian data, tetapi menuntut bumi tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8117
+            },
+            {
+              "label": "Sita dunia yang panas dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a80_c9_force"
+              ],
+              "outcome": "dunia yang panas disita. Publik mendukung, tetapi bumi menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8117
+            }
+          ]
+        }
+      ],
+      "next": 8117
+    },
+    {
+      "id": 8117,
+      "act": 80,
+      "title": "Warisan Kecil",
+      "place": "Ruang Warisan",
+      "time": "Hari 2723",
+      "bg": "archive",
+      "echelon": "Jaksa Agung · Penuntut Penjaga Terakhir",
+      "focus": "Warisan Kecil: warisan kecil",
+      "caseNote": "Perkara Warisan Kecil membuka warisan kecil dan mempertaruhkan teknologi.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Ruang Warisan menjadi meja terakhir. Di warisan kecil, masa depan tidak ditentukan oleh satu pahlawan atau satu sistem."
+        },
+        {
+          "who": "penjaga_terakhir",
+          "text": "warisan kecil menawarkan akhir yang sempurna. teknologi menjadi harga dari dunia yang berhenti berubah."
+        },
+        {
+          "who": "murid_akhir",
+          "text": "Kami tidak butuh akhir yang sempurna. Kami butuh awal yang bisa kami ubah."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka warisan kecil, catat setiap kompromi, dan biarkan generasi berikutnya menulis ulang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apakah akhir terbaik adalah akhir yang tidak mengunci masa depan?",
+          "options": [
+            {
+              "label": "Audit warisan kecil dan lindungi teknologi.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a80_c10_audit"
+              ],
+              "outcome": "Audit warisan kecil membuka dokumen dan saksi. teknologi dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8118
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas warisan kecil.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a80_c10_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. warisan kecil membuka sebagian data, tetapi menuntut teknologi tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8118
+            },
+            {
+              "label": "Sita warisan kecil dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a80_c10_force"
+              ],
+              "outcome": "warisan kecil disita. Publik mendukung, tetapi teknologi menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8118
+            }
+          ]
+        }
+      ],
+      "next": 8118
+    },
+    {
+      "id": 8118,
+      "act": 80,
+      "title": "Peradaban Terbuka",
+      "place": "Teras Peradaban",
+      "time": "Hari 2726",
+      "bg": "court",
+      "echelon": "Jaksa Agung · Penuntut Penjaga Terakhir",
+      "focus": "Peradaban Terbuka: peradaban terbuka",
+      "caseNote": "Perkara Peradaban Terbuka membuka peradaban terbuka dan mempertaruhkan masa depan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Teras Peradaban menjadi meja terakhir. Di peradaban terbuka, masa depan tidak ditentukan oleh satu pahlawan atau satu sistem."
+        },
+        {
+          "who": "penjaga_terakhir",
+          "text": "peradaban terbuka menawarkan akhir yang sempurna. masa depan menjadi harga dari dunia yang berhenti berubah."
+        },
+        {
+          "who": "murid_akhir",
+          "text": "Kami tidak butuh akhir yang sempurna. Kami butuh awal yang bisa kami ubah."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka peradaban terbuka, catat setiap kompromi, dan biarkan generasi berikutnya menulis ulang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apakah akhir terbaik adalah akhir yang tidak mengunci masa depan?",
+          "options": [
+            {
+              "label": "Audit peradaban terbuka dan lindungi masa depan.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_a80_c11_audit"
+              ],
+              "outcome": "Audit peradaban terbuka membuka dokumen dan saksi. masa depan dilindungi, tetapi dewan memindahkan sebagian arsip.",
+              "why": "Audit yang jujur tidak hanya mencari kesalahan; ia melindungi orang yang berani berbicara.",
+              "next": 8119
+            },
+            {
+              "label": "Negosiasikan pengawasan bersama atas peradaban terbuka.",
+              "points": 55,
+              "integrity": -1,
+              "leadership": 3,
+              "flags": [
+                "s11_a80_c11_deal"
+              ],
+              "outcome": "Pengawasan bersama diterima. peradaban terbuka membuka sebagian data, tetapi menuntut masa depan tetap di bawah kendali mereka.",
+              "why": "Kompromi hanya sah jika risiko dan kewajiban dibagi, bukan hanya keuntungannya.",
+              "next": 8119
+            },
+            {
+              "label": "Sita peradaban terbuka dan umumkan temuan kepada publik.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_a80_c11_force"
+              ],
+              "outcome": "peradaban terbuka disita. Publik mendukung, tetapi masa depan menjadi sasaran tekanan dan proses hukum berikutnya.",
+              "why": "Tindakan cepat tanpa perlindungan saksi bisa mengubah kemenangan menjadi bencana.",
+              "next": 8119
+            }
+          ]
+        }
+      ],
+      "next": 8119
+    },
+    {
+      "id": 8119,
+      "act": 80,
+      "title": "Penjaga yang Pulang",
+      "place": "Teras Kejaksaan",
+      "time": "Hari 2729",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Penjaga Terakhir",
+      "focus": "Penjaga yang Pulang: penjaga yang pulang",
+      "caseNote": "Perkara Penjaga yang Pulang membuka penjaga yang pulang dan mempertaruhkan warisan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Teras Kejaksaan menjadi meja terakhir. Di penjaga yang pulang, masa depan tidak ditentukan oleh satu pahlawan atau satu sistem."
+        },
+        {
+          "who": "penjaga_terakhir",
+          "text": "penjaga yang pulang menawarkan akhir yang sempurna. warisan menjadi harga dari dunia yang berhenti berubah."
+        },
+        {
+          "who": "murid_akhir",
+          "text": "Kami tidak butuh akhir yang sempurna. Kami butuh awal yang bisa kami ubah."
+        },
+        {
+          "who": "you",
+          "text": "Kita buka penjaga yang pulang, catat setiap kompromi, dan biarkan generasi berikutnya menulis ulang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Akhir seperti apa yang berani kau tinggalkan tanpa mengunci masa depan?",
+          "options": [
+            {
+              "label": "Bongkar Dewan Warisan dan tolak segala bentuk kanonisasi protagonis.",
+              "points": 100,
+              "integrity": 6,
+              "leadership": 6,
+              "flags": [
+                "saga9_final",
+                "legacy_exposed",
+                "no_canon11"
+              ],
+              "outcome": "Dewan Warisan dibongkar. Tidak ada doktrin resmi, tidak ada museum pahlawan, dan sejarah dibiarkan terbuka untuk dikoreksi.",
+              "why": "Membongkar warisan adalah cara menjaga kemenangan agar tidak menjadi penjara.",
+              "end": "s11_warisan_dibongkar",
+              "epilogue": true
+            },
+            {
+              "label": "Tinggalkan konstitusi yang sengaja tidak selesai, agar generasi berikutnya bisa menulis ulang.",
+              "points": 95,
+              "integrity": 6,
+              "leadership": 6,
+              "flags": [
+                "saga9_final",
+                "unfinished_constitution",
+                "future_rewrite11"
+              ],
+              "outcome": "Konstitusi dibiarkan terbuka. Setiap generasi bisa mengubahnya, dan tidak ada yang bisa mengklaim akhir sejarah. Prosesnya melelahkan, tetapi hidup.",
+              "why": "Akhir terbaik bukan akhir yang sempurna; ia akhir yang masih bisa dikoreksi.",
+              "end": "s11_konstitusi_tak_selesai",
+              "epilogue": true
+            },
+            {
+              "label": "Bubarkan Dewan Warisan dan kembalikan politik kepada warga.",
+              "points": 85,
+              "integrity": 4,
+              "leadership": 5,
+              "flags": [
+                "saga9_final",
+                "council_dissolved11",
+                "messy_politics11"
+              ],
+              "outcome": "Dewan dibubarkan. Politik kembali berisik, lambat, dan penuh kompromi. Tidak ada monumen, tetapi ada ruang untuk berbeda.",
+              "why": "Politik yang berisik lebih aman daripada ketertiban yang tidak bisa ditanya.",
+              "end": "s11_dewan_dibubarkan",
+              "epilogue": true
+            },
+            {
+              "label": "Duduki kursi warisan dan reformasi dari dalam.",
+              "points": 70,
+              "integrity": -4,
+              "leadership": 6,
+              "flags": [
+                "saga9_final",
+                "legacy_seat11",
+                "inside_reform11"
+              ],
+              "outcome": "Protagonis duduk di kursi warisan. Reformasi berjalan cepat, tetapi dewan tetap punya veto dan pengawasan melemah.",
+              "why": "Kursi yang tidak bisa dibubarkan akan selalu menemukan pembelanya.",
+              "end": "s11_kursi_warisan",
+              "epilogue": true
+            },
+            {
+              "label": "Hancurkan warisan dengan kekuatan negara dan darurat keamanan.",
+              "points": 45,
+              "integrity": -7,
+              "leadership": 5,
+              "flags": [
+                "saga9_final",
+                "legacy_war11",
+                "security_state11"
+              ],
+              "outcome": "Warisan dihancurkan dengan kekuatan negara. Dewan runtuh, tetapi darurat diperpanjang dan kebebasan sipil menyempit.",
+              "why": "Kekerasan bisa menghentikan monumen; ia tidak otomatis membangun kepercayaan.",
+              "end": "s11_perang_warisan",
+              "epilogue": true
+            },
+            {
+              "label": "Negosiasikan damai warisan dengan jaminan transisi.",
+              "points": 55,
+              "integrity": -3,
+              "leadership": 3,
+              "flags": [
+                "saga9_final",
+                "legacy_peace11",
+                "transition_deal11"
+              ],
+              "outcome": "Damai warisan disepakati. Sebagian monumen dibongkar, tetapi anggota dewan tetap bebas dan jaringan berganti nama.",
+              "why": "Damai yang dibeli dengan kekebalan akan kembali menagih.",
+              "end": "s11_damai_warisan",
+              "epilogue": true
+            },
+            {
+              "label": "Buka seluruh arsip warisan dan serahkan kebenaran tanpa syarat.",
+              "points": 75,
+              "integrity": 1,
+              "leadership": 4,
+              "flags": [
+                "saga9_final",
+                "legacy_archive11",
+                "truth_without_guard11"
+              ],
+              "outcome": "Seluruh arsip dibuka. Dunia melihat bagaimana kemenangan diubah menjadi doktrin, tetapi korban tidak selalu mendapat perlindungan.",
+              "why": "Kebenaran tanpa perlindungan bisa menjadi tontonan baru.",
+              "end": "s11_arsip_terbuka",
+              "epilogue": true
+            },
+            {
+              "label": "Bubarkan semua lembaga warisan dan biarkan dunia membangun dari nol.",
+              "points": 35,
+              "integrity": -8,
+              "leadership": 3,
+              "flags": [
+                "saga9_final",
+                "no_legacy11",
+                "local_resilience11"
+              ],
+              "outcome": "Lembaga warisan dibubarkan. Kota dan desa membangun ingatan sendiri. Sebagian berhasil, sebagian kembali ke kekuasaan lokal yang tidak terkontrol.",
+              "why": "Kebebasan tanpa institusi menjadi perang semua melawan semua.",
+              "end": "s11_dunia_tanpa_warisan",
+              "epilogue": true
+            },
+            {
+              "label": "Bangun sekolah warisan baru yang mengajarkan murid memeriksa pahlawannya.",
+              "points": 90,
+              "integrity": 5,
+              "leadership": 6,
+              "flags": [
+                "saga9_final",
+                "civic_legacy11",
+                "intergenerational_watch11"
+              ],
+              "outcome": "Sekolah warisan baru dibangun. Murid belajar membaca arsip, memeriksa pahlawan, dan menolak jawaban tunggal. Perubahan berjalan lambat, tetapi tidak berhenti.",
+              "why": "Peradaban yang terbuka tidak diwariskan; ia dilatih setiap hari.",
+              "end": "s11_sekolah_warisan_baru",
+              "epilogue": true
+            },
+            {
+              "label": "Jadilah penjaga abadi: salinan protagonis memimpin tanpa pemilu.",
+              "points": 25,
+              "integrity": -10,
+              "leadership": 7,
+              "flags": [
+                "saga9_final",
+                "eternal_guardian11",
+                "unchecked_copy11"
+              ],
+              "outcome": "Salinan protagonis memimpin selamanya. Dunia stabil, tetapi tidak ada lagi pemilu, pengganti, atau cara untuk mengatakan bahwa penjaga sudah salah.",
+              "why": "Penjaga yang tidak bisa diganti adalah monumen yang mengunci masa depan.",
+              "end": "s11_penjaga_abadi",
+              "epilogue": true
+            }
+          ]
+        }
+      ],
+      "next": null
+    },
+    {
+      "id": 8200,
+      "branch": true,
+      "after": 8003,
+      "act": 71,
+      "title": "Surat Undangan",
+      "place": "Ruang Dewan Warisan",
+      "time": "Hari 2334",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Peradaban Terbuka",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Surat Undangan: surat undangan dewan",
+      "caseNote": "Cabang Surat Undangan: legitimasi protagonis.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Surat Undangan membuka surat undangan dewan. Di sini, setiap langkah memperbesar risiko terhadap legitimasi protagonis."
+        },
+        {
+          "who": "dewan_warisan",
+          "text": "Jalur ini bisa membuka surat undangan dewan, tetapi juga memperbesar legitimasi protagonis."
+        },
+        {
+          "who": "jaring",
+          "text": "Kita susuri surat undangan dewan sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Turun ke akar surat undangan dewan.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s11_b71_1_path"
+              ],
+              "outcome": "Jalur surat undangan dewan terbuka. Kau menemukan bukti baru, tetapi legitimasi protagonis ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan menghindari akibat.",
+              "next": 8201
+            },
+            {
+              "label": "Ikuti jalur surat undangan dewan.",
+              "points": 75,
+              "integrity": 2,
+              "leadership": 3,
+              "flags": [
+                "s11_b71_1_path_b"
+              ],
+              "outcome": "Jalur kedua surat undangan dewan terbuka. Bukti berbeda muncul, dan legitimasi protagonis mulai menutup akses.",
+              "why": "Dua jalur bisa menuju tempat yang sama dengan risiko yang berbeda.",
+              "next": 8202
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_b71_1_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. surat undangan dewan lolos, dan legitimasi protagonis menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "s11_a71_b1"
+            }
+          ]
+        }
+      ],
+      "next": 8201
+    },
+    {
+      "id": 8201,
+      "branch": true,
+      "after": 8003,
+      "act": 71,
+      "title": "Piagam Warisan",
+      "place": "Ruang Dewan Warisan",
+      "time": "Hari 2335",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Peradaban Terbuka",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Piagam Warisan: piagam warisan",
+      "caseNote": "Cabang Piagam Warisan: masa depan hukum.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Piagam Warisan membuka piagam warisan. Di sini, setiap langkah memperbesar risiko terhadap masa depan hukum."
+        },
+        {
+          "who": "dewan_warisan",
+          "text": "Jalur ini bisa membuka piagam warisan, tetapi juga memperbesar masa depan hukum."
+        },
+        {
+          "who": "jaring",
+          "text": "Kita susuri piagam warisan sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Masuk lebih dalam ke piagam warisan.",
+              "points": 85,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "s11_b71_2_path_deep"
+              ],
+              "outcome": "Kau masuk lebih dalam ke piagam warisan. Bukti bertambah, tetapi masa depan hukum kini tahu kau berada di dalam.",
+              "why": "Kedalaman tanpa rencana keluar hanya menambah sandera.",
+              "next": 8203
+            },
+            {
+              "label": "Gabung ke jalur kedua.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b71_2_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur kedua. Dua tim menyatukan bukti tentang piagam warisan.",
+              "why": "Cabang yang bertemu kembali bukan kegagalan; ia cara membagi risiko.",
+              "next": 8202
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b71_2_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. piagam warisan melemah, tetapi belum terbongkar sepenuhnya.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 8006
+            },
+            {
+              "label": "Tutup jalur dan selamatkan saksi.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b71_2_close"
+              ],
+              "outcome": "Jalur ditutup untuk menyelamatkan saksi. piagam warisan tetap hidup, dan masa depan hukum membayar harganya.",
+              "why": "Menyelamatkan satu nyawa kadang berarti membiarkan satu jaringan berjalan.",
+              "end": "s11_a71_b2"
+            }
+          ]
+        }
+      ],
+      "next": 8202
+    },
+    {
+      "id": 8202,
+      "branch": true,
+      "after": 8003,
+      "act": 71,
+      "title": "Anggota Lama",
+      "place": "Ruang Dewan Warisan",
+      "time": "Hari 2336",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Peradaban Terbuka",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Anggota Lama: anggota lama",
+      "caseNote": "Cabang Anggota Lama: rahasia dewan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Anggota Lama membuka anggota lama. Di sini, setiap langkah memperbesar risiko terhadap rahasia dewan."
+        },
+        {
+          "who": "dewan_warisan",
+          "text": "Jalur ini bisa membuka anggota lama, tetapi juga memperbesar rahasia dewan."
+        },
+        {
+          "who": "jaring",
+          "text": "Kita susuri anggota lama sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Ikuti jalur dalam ke anggota lama.",
+              "points": 85,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "s11_b71_3_path_deep"
+              ],
+              "outcome": "Jalur dalam anggota lama terbuka. Kau menemukan hubungan dengan perkara lama, tetapi rahasia dewan menjadi sasaran.",
+              "why": "Setiap jaringan besar dimulai dari satu nama yang tampak kecil.",
+              "next": 8204
+            },
+            {
+              "label": "Gabung ke jalur pertama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b71_3_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur pertama. Tim pertama sudah menandai anggota lama, dan rahasia dewan kini diawasi bersama.",
+              "why": "Dua jalur yang bertemu bisa saling mengoreksi.",
+              "next": 8203
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b71_3_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. anggota lama kehilangan sebagian perlindungan.",
+              "why": "Bukti yang tidak sampai ke pengadilan hanya menjadi cerita.",
+              "next": 8007
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b71_3_close"
+              ],
+              "outcome": "Jalur ditutup. anggota lama berpindah tangan, dan rahasia dewan menjadi korban berikutnya.",
+              "why": "Keputusan cepat tanpa proses meninggalkan luka yang lebih lama.",
+              "end": "s11_a71_b3"
+            }
+          ]
+        }
+      ],
+      "next": 8203
+    },
+    {
+      "id": 8203,
+      "branch": true,
+      "after": 8003,
+      "act": 71,
+      "title": "Kursi Kehormatan",
+      "place": "Ruang Dewan Warisan",
+      "time": "Hari 2337",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Peradaban Terbuka",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Kursi Kehormatan: kursi kehormatan",
+      "caseNote": "Cabang Kursi Kehormatan: kebebasan memilih.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Kursi Kehormatan membuka kursi kehormatan. Di sini, setiap langkah memperbesar risiko terhadap kebebasan memilih."
+        },
+        {
+          "who": "dewan_warisan",
+          "text": "Jalur ini bisa membuka kursi kehormatan, tetapi juga memperbesar kebebasan memilih."
+        },
+        {
+          "who": "jaring",
+          "text": "Kita susuri kursi kehormatan sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke lapis ketiga kursi kehormatan.",
+              "points": 90,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b71_4_path_deep"
+              ],
+              "outcome": "Kau mencapai lapis ketiga kursi kehormatan. Dokumen menunjukkan hubungan dengan dewan warisan.",
+              "why": "Semakin dalam kau masuk, semakin jelas bahwa banyak pelaku hanya menjalankan peran.",
+              "next": 8205
+            },
+            {
+              "label": "Gabung ke jalur pendamping.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b71_4_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur pendamping. Dua tim mengunci kursi kehormatan dari dua sisi.",
+              "why": "Cabang yang saling terhubung mempersulit lawan menutup semua pintu.",
+              "next": 8204
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b71_4_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. kursi kehormatan cukup lemah untuk diperiksa, tetapi belum diadili.",
+              "why": "Membawa bukti ke alur utama adalah cara menjaga cerita tetap bisa dipertanggungjawabkan.",
+              "next": 8008
+            },
+            {
+              "label": "Tutup jalur dan lindungi informan.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b71_4_close"
+              ],
+              "outcome": "Jalur ditutup untuk melindungi informan. kursi kehormatan tetap berjalan, dan kebebasan memilih menanggung akibatnya.",
+              "why": "Perlindungan tanpa keadilan hanya memindahkan bahaya.",
+              "end": "s11_a71_b4"
+            }
+          ]
+        }
+      ],
+      "next": 8204
+    },
+    {
+      "id": 8204,
+      "branch": true,
+      "after": 8003,
+      "act": 71,
+      "title": "Yayasan Warisan",
+      "place": "Ruang Dewan Warisan",
+      "time": "Hari 2338",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Peradaban Terbuka",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Yayasan Warisan: yayasan warisan",
+      "caseNote": "Cabang Yayasan Warisan: dana abadi.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Yayasan Warisan membuka yayasan warisan. Di sini, setiap langkah memperbesar risiko terhadap dana abadi."
+        },
+        {
+          "who": "dewan_warisan",
+          "text": "Jalur ini bisa membuka yayasan warisan, tetapi juga memperbesar dana abadi."
+        },
+        {
+          "who": "jaring",
+          "text": "Kita susuri yayasan warisan sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke lapis keempat yayasan warisan.",
+              "points": 90,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b71_5_path_deep"
+              ],
+              "outcome": "Kau mencapai lapis keempat yayasan warisan. Bukti terakhir menunjukkan pusat yang mengatur semua cabang.",
+              "why": "Pusat tidak selalu berbentuk ruangan; kadang ia hanya pola yang mengulang.",
+              "next": 8206
+            },
+            {
+              "label": "Gabung ke jalur ketiga.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b71_5_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur ketiga. Tim ketiga sudah memetakan yayasan warisan.",
+              "why": "Jalur yang bertemu kembali membuat kesaksian saling menguatkan.",
+              "next": 8205
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b71_5_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. yayasan warisan terbuka sebagian, dan dana abadi mulai pulih.",
+              "why": "Keadilan yang lambat masih lebih baik daripada pembalasan yang cepat.",
+              "next": 8009
+            },
+            {
+              "label": "Tutup jalur dan selamatkan saksi.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b71_5_close"
+              ],
+              "outcome": "Jalur ditutup untuk menyelamatkan saksi. yayasan warisan lolos, dan dana abadi tetap terancam.",
+              "why": "Menyelamatkan saksi adalah kewajiban; membiarkan pelaku bebas adalah harga yang harus dicatat.",
+              "end": "s11_a71_b5"
+            }
+          ]
+        }
+      ],
+      "next": 8205
+    },
+    {
+      "id": 8205,
+      "branch": true,
+      "after": 8003,
+      "act": 71,
+      "title": "Museum Protagonis",
+      "place": "Ruang Dewan Warisan",
+      "time": "Hari 2339",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Peradaban Terbuka",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Museum Protagonis: museum protagonis",
+      "caseNote": "Cabang Museum Protagonis: ingatan publik.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Museum Protagonis membuka museum protagonis. Di sini, setiap langkah memperbesar risiko terhadap ingatan publik."
+        },
+        {
+          "who": "dewan_warisan",
+          "text": "Jalur ini bisa membuka museum protagonis, tetapi juga memperbesar ingatan publik."
+        },
+        {
+          "who": "jaring",
+          "text": "Kita susuri museum protagonis sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke lapis kelima museum protagonis.",
+              "points": 95,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b71_6_path_deep"
+              ],
+              "outcome": "Kau mencapai lapis kelima museum protagonis. Di baliknya ada meja yang tidak pernah muncul di berita.",
+              "why": "Meja terakhir biasanya bukan tempat keputusan; ia tempat keputusan disembunyikan.",
+              "next": 8207
+            },
+            {
+              "label": "Gabung ke jalur keempat.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b71_6_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur keempat. Dua tim menutup museum protagonis dari dua arah.",
+              "why": "Cabang yang saling terhubung mempersulit lawan menutup semua pintu.",
+              "next": 8206
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b71_6_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. museum protagonis kehilangan perlindungan, tetapi belum menyerah.",
+              "why": "Membawa bukti ke alur utama adalah cara menjaga cerita tetap bisa dipertanggungjawabkan.",
+              "next": 8010
+            },
+            {
+              "label": "Tutup jalur dan lindungi informan.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b71_6_close"
+              ],
+              "outcome": "Jalur ditutup untuk melindungi informan. museum protagonis tetap berjalan, dan ingatan publik menanggung akibatnya.",
+              "why": "Perlindungan tanpa keadilan hanya memindahkan bahaya.",
+              "end": "s11_a71_b6"
+            }
+          ]
+        }
+      ],
+      "next": 8206
+    },
+    {
+      "id": 8206,
+      "branch": true,
+      "after": 8003,
+      "act": 71,
+      "title": "Sumpah Penjaga",
+      "place": "Ruang Dewan Warisan",
+      "time": "Hari 2340",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Peradaban Terbuka",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Sumpah Penjaga: sumpah penjaga",
+      "caseNote": "Cabang Sumpah Penjaga: loyalitas.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Sumpah Penjaga membuka sumpah penjaga. Di sini, setiap langkah memperbesar risiko terhadap loyalitas."
+        },
+        {
+          "who": "dewan_warisan",
+          "text": "Jalur ini bisa membuka sumpah penjaga, tetapi juga memperbesar loyalitas."
+        },
+        {
+          "who": "jaring",
+          "text": "Kita susuri sumpah penjaga sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke meja akhir sumpah penjaga.",
+              "points": 95,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b71_7_path_deep"
+              ],
+              "outcome": "Kau mencapai meja akhir sumpah penjaga. Semua jalur bertemu di satu keputusan yang tidak bisa diwakilkan.",
+              "why": "Meja akhir tidak menjawab; ia hanya memperlihatkan siapa yang berani memilih.",
+              "next": 8207
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b71_7_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. sumpah penjaga cukup terbuka untuk diperiksa.",
+              "why": "Kebenaran yang sampai ke pengadilan lebih kuat daripada kebenaran yang hanya diketahui.",
+              "next": 8011
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 20,
+              "integrity": -7,
+              "leadership": 0,
+              "flags": [
+                "s11_b71_7_close"
+              ],
+              "outcome": "Jalur ditutup. sumpah penjaga menghilang, dan loyalitas menjadi catatan yang tidak pernah selesai.",
+              "why": "Keputusan cepat tanpa proses adalah cara lain membiarkan kekuasaan menang.",
+              "end": "s11_a71_b7"
+            }
+          ]
+        }
+      ],
+      "next": 8207
+    },
+    {
+      "id": 8207,
+      "branch": true,
+      "after": 8003,
+      "act": 71,
+      "title": "Warisan Pertama",
+      "place": "Ruang Dewan Warisan",
+      "time": "Hari 2341",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Peradaban Terbuka",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Warisan Pertama: warisan pertama",
+      "caseNote": "Cabang Warisan Pertama: arah negara.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Warisan Pertama membuka warisan pertama. Di sini, setiap langkah memperbesar risiko terhadap arah negara."
+        },
+        {
+          "who": "dewan_warisan",
+          "text": "Jalur ini bisa membuka warisan pertama, tetapi juga memperbesar arah negara."
+        },
+        {
+          "who": "jaring",
+          "text": "Kita susuri warisan pertama sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Bawa seluruh bukti ke alur utama.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b71_8_merge"
+              ],
+              "outcome": "Seluruh bukti warisan pertama dibawa ke alur utama. Jaringan warisan mulai terlihat, dan arah negara mendapat perlindungan.",
+              "why": "Bukti yang lengkap memaksa kekuasaan menjelaskan dirinya.",
+              "next": 8011
+            },
+            {
+              "label": "Serahkan ke meja akhir dengan syarat perlindungan saksi.",
+              "points": 70,
+              "integrity": 1,
+              "leadership": 3,
+              "flags": [
+                "s11_b71_8_merge_deal"
+              ],
+              "outcome": "Berkas warisan pertama diserahkan ke meja akhir. Sebagian pelaku bekerja sama, tetapi arah negara menuntut jaminan yang mahal.",
+              "why": "Perlindungan saksi adalah bagian dari keadilan, bukan hadiah bagi pelaku.",
+              "next": 8011
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 20,
+              "integrity": -7,
+              "leadership": 0,
+              "flags": [
+                "s11_b71_8_close"
+              ],
+              "outcome": "Jalur ditutup. warisan pertama menghilang, dan arah negara menjadi catatan yang tidak pernah selesai.",
+              "why": "Keputusan cepat tanpa proses adalah cara lain membiarkan kekuasaan menang.",
+              "end": "s11_a71_b8"
+            }
+          ]
+        }
+      ],
+      "next": 8011
+    },
+    {
+      "id": 8208,
+      "branch": true,
+      "after": 8015,
+      "act": 72,
+      "title": "Kota Model",
+      "place": "Kota Model",
+      "time": "Hari 2378",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penyelidik Dewan Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Kota Model: kota model",
+      "caseNote": "Cabang Kota Model: warga percontohan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Kota Model membuka kota model. Di sini, setiap langkah memperbesar risiko terhadap warga percontohan."
+        },
+        {
+          "who": "kota_percontohan",
+          "text": "Jalur ini bisa membuka kota model, tetapi juga memperbesar warga percontohan."
+        },
+        {
+          "who": "minah",
+          "text": "Kita susuri kota model sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Turun ke akar kota model.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s11_b72_1_path"
+              ],
+              "outcome": "Jalur kota model terbuka. Kau menemukan bukti baru, tetapi warga percontohan ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan menghindari akibat.",
+              "next": 8209
+            },
+            {
+              "label": "Ikuti jalur kota model.",
+              "points": 75,
+              "integrity": 2,
+              "leadership": 3,
+              "flags": [
+                "s11_b72_1_path_b"
+              ],
+              "outcome": "Jalur kedua kota model terbuka. Bukti berbeda muncul, dan warga percontohan mulai menutup akses.",
+              "why": "Dua jalur bisa menuju tempat yang sama dengan risiko yang berbeda.",
+              "next": 8210
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_b72_1_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. kota model lolos, dan warga percontohan menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "s11_a72_b1"
+            }
+          ]
+        }
+      ],
+      "next": 8209
+    },
+    {
+      "id": 8209,
+      "branch": true,
+      "after": 8015,
+      "act": 72,
+      "title": "Rumah Pintar",
+      "place": "Kota Model",
+      "time": "Hari 2379",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penyelidik Dewan Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Rumah Pintar: rumah pintar",
+      "caseNote": "Cabang Rumah Pintar: privasi keluarga.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Rumah Pintar membuka rumah pintar. Di sini, setiap langkah memperbesar risiko terhadap privasi keluarga."
+        },
+        {
+          "who": "kota_percontohan",
+          "text": "Jalur ini bisa membuka rumah pintar, tetapi juga memperbesar privasi keluarga."
+        },
+        {
+          "who": "minah",
+          "text": "Kita susuri rumah pintar sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Masuk lebih dalam ke rumah pintar.",
+              "points": 85,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "s11_b72_2_path_deep"
+              ],
+              "outcome": "Kau masuk lebih dalam ke rumah pintar. Bukti bertambah, tetapi privasi keluarga kini tahu kau berada di dalam.",
+              "why": "Kedalaman tanpa rencana keluar hanya menambah sandera.",
+              "next": 8211
+            },
+            {
+              "label": "Gabung ke jalur kedua.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b72_2_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur kedua. Dua tim menyatukan bukti tentang rumah pintar.",
+              "why": "Cabang yang bertemu kembali bukan kegagalan; ia cara membagi risiko.",
+              "next": 8210
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b72_2_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. rumah pintar melemah, tetapi belum terbongkar sepenuhnya.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 8018
+            },
+            {
+              "label": "Tutup jalur dan selamatkan saksi.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b72_2_close"
+              ],
+              "outcome": "Jalur ditutup untuk menyelamatkan saksi. rumah pintar tetap hidup, dan privasi keluarga membayar harganya.",
+              "why": "Menyelamatkan satu nyawa kadang berarti membiarkan satu jaringan berjalan.",
+              "end": "s11_a72_b2"
+            }
+          ]
+        }
+      ],
+      "next": 8210
+    },
+    {
+      "id": 8210,
+      "branch": true,
+      "after": 8015,
+      "act": 72,
+      "title": "Sekolah Model",
+      "place": "Kota Model",
+      "time": "Hari 2380",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penyelidik Dewan Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Sekolah Model: sekolah model",
+      "caseNote": "Cabang Sekolah Model: anak-anak.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Sekolah Model membuka sekolah model. Di sini, setiap langkah memperbesar risiko terhadap anak-anak."
+        },
+        {
+          "who": "kota_percontohan",
+          "text": "Jalur ini bisa membuka sekolah model, tetapi juga memperbesar anak-anak."
+        },
+        {
+          "who": "minah",
+          "text": "Kita susuri sekolah model sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Ikuti jalur dalam ke sekolah model.",
+              "points": 85,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "s11_b72_3_path_deep"
+              ],
+              "outcome": "Jalur dalam sekolah model terbuka. Kau menemukan hubungan dengan perkara lama, tetapi anak-anak menjadi sasaran.",
+              "why": "Setiap jaringan besar dimulai dari satu nama yang tampak kecil.",
+              "next": 8212
+            },
+            {
+              "label": "Gabung ke jalur pertama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b72_3_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur pertama. Tim pertama sudah menandai sekolah model, dan anak-anak kini diawasi bersama.",
+              "why": "Dua jalur yang bertemu bisa saling mengoreksi.",
+              "next": 8211
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b72_3_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. sekolah model kehilangan sebagian perlindungan.",
+              "why": "Bukti yang tidak sampai ke pengadilan hanya menjadi cerita.",
+              "next": 8019
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b72_3_close"
+              ],
+              "outcome": "Jalur ditutup. sekolah model berpindah tangan, dan anak-anak menjadi korban berikutnya.",
+              "why": "Keputusan cepat tanpa proses meninggalkan luka yang lebih lama.",
+              "end": "s11_a72_b3"
+            }
+          ]
+        }
+      ],
+      "next": 8211
+    },
+    {
+      "id": 8211,
+      "branch": true,
+      "after": 8015,
+      "act": 72,
+      "title": "Pasar Teratur",
+      "place": "Kota Model",
+      "time": "Hari 2381",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penyelidik Dewan Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Pasar Teratur: pasar teratur",
+      "caseNote": "Cabang Pasar Teratur: pedagang kecil.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Pasar Teratur membuka pasar teratur. Di sini, setiap langkah memperbesar risiko terhadap pedagang kecil."
+        },
+        {
+          "who": "kota_percontohan",
+          "text": "Jalur ini bisa membuka pasar teratur, tetapi juga memperbesar pedagang kecil."
+        },
+        {
+          "who": "minah",
+          "text": "Kita susuri pasar teratur sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke lapis ketiga pasar teratur.",
+              "points": 90,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b72_4_path_deep"
+              ],
+              "outcome": "Kau mencapai lapis ketiga pasar teratur. Dokumen menunjukkan hubungan dengan dewan warisan.",
+              "why": "Semakin dalam kau masuk, semakin jelas bahwa banyak pelaku hanya menjalankan peran.",
+              "next": 8213
+            },
+            {
+              "label": "Gabung ke jalur pendamping.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b72_4_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur pendamping. Dua tim mengunci pasar teratur dari dua sisi.",
+              "why": "Cabang yang saling terhubung mempersulit lawan menutup semua pintu.",
+              "next": 8212
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b72_4_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. pasar teratur cukup lemah untuk diperiksa, tetapi belum diadili.",
+              "why": "Membawa bukti ke alur utama adalah cara menjaga cerita tetap bisa dipertanggungjawabkan.",
+              "next": 8020
+            },
+            {
+              "label": "Tutup jalur dan lindungi informan.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b72_4_close"
+              ],
+              "outcome": "Jalur ditutup untuk melindungi informan. pasar teratur tetap berjalan, dan pedagang kecil menanggung akibatnya.",
+              "why": "Perlindungan tanpa keadilan hanya memindahkan bahaya.",
+              "end": "s11_a72_b4"
+            }
+          ]
+        }
+      ],
+      "next": 8212
+    },
+    {
+      "id": 8212,
+      "branch": true,
+      "after": 8015,
+      "act": 72,
+      "title": "Klinik Pintar",
+      "place": "Kota Model",
+      "time": "Hari 2382",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penyelidik Dewan Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Klinik Pintar: klinik pintar",
+      "caseNote": "Cabang Klinik Pintar: data pasien.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Klinik Pintar membuka klinik pintar. Di sini, setiap langkah memperbesar risiko terhadap data pasien."
+        },
+        {
+          "who": "kota_percontohan",
+          "text": "Jalur ini bisa membuka klinik pintar, tetapi juga memperbesar data pasien."
+        },
+        {
+          "who": "minah",
+          "text": "Kita susuri klinik pintar sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke lapis keempat klinik pintar.",
+              "points": 90,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b72_5_path_deep"
+              ],
+              "outcome": "Kau mencapai lapis keempat klinik pintar. Bukti terakhir menunjukkan pusat yang mengatur semua cabang.",
+              "why": "Pusat tidak selalu berbentuk ruangan; kadang ia hanya pola yang mengulang.",
+              "next": 8214
+            },
+            {
+              "label": "Gabung ke jalur ketiga.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b72_5_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur ketiga. Tim ketiga sudah memetakan klinik pintar.",
+              "why": "Jalur yang bertemu kembali membuat kesaksian saling menguatkan.",
+              "next": 8213
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b72_5_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. klinik pintar terbuka sebagian, dan data pasien mulai pulih.",
+              "why": "Keadilan yang lambat masih lebih baik daripada pembalasan yang cepat.",
+              "next": 8021
+            },
+            {
+              "label": "Tutup jalur dan selamatkan saksi.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b72_5_close"
+              ],
+              "outcome": "Jalur ditutup untuk menyelamatkan saksi. klinik pintar lolos, dan data pasien tetap terancam.",
+              "why": "Menyelamatkan saksi adalah kewajiban; membiarkan pelaku bebas adalah harga yang harus dicatat.",
+              "end": "s11_a72_b5"
+            }
+          ]
+        }
+      ],
+      "next": 8213
+    },
+    {
+      "id": 8213,
+      "branch": true,
+      "after": 8015,
+      "act": 72,
+      "title": "Kamera Kota",
+      "place": "Kota Model",
+      "time": "Hari 2383",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penyelidik Dewan Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Kamera Kota: kamera kota",
+      "caseNote": "Cabang Kamera Kota: kebebasan bergerak.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Kamera Kota membuka kamera kota. Di sini, setiap langkah memperbesar risiko terhadap kebebasan bergerak."
+        },
+        {
+          "who": "kota_percontohan",
+          "text": "Jalur ini bisa membuka kamera kota, tetapi juga memperbesar kebebasan bergerak."
+        },
+        {
+          "who": "minah",
+          "text": "Kita susuri kamera kota sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke lapis kelima kamera kota.",
+              "points": 95,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b72_6_path_deep"
+              ],
+              "outcome": "Kau mencapai lapis kelima kamera kota. Di baliknya ada meja yang tidak pernah muncul di berita.",
+              "why": "Meja terakhir biasanya bukan tempat keputusan; ia tempat keputusan disembunyikan.",
+              "next": 8215
+            },
+            {
+              "label": "Gabung ke jalur keempat.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b72_6_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur keempat. Dua tim menutup kamera kota dari dua arah.",
+              "why": "Cabang yang saling terhubung mempersulit lawan menutup semua pintu.",
+              "next": 8214
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b72_6_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. kamera kota kehilangan perlindungan, tetapi belum menyerah.",
+              "why": "Membawa bukti ke alur utama adalah cara menjaga cerita tetap bisa dipertanggungjawabkan.",
+              "next": 8022
+            },
+            {
+              "label": "Tutup jalur dan lindungi informan.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b72_6_close"
+              ],
+              "outcome": "Jalur ditutup untuk melindungi informan. kamera kota tetap berjalan, dan kebebasan bergerak menanggung akibatnya.",
+              "why": "Perlindungan tanpa keadilan hanya memindahkan bahaya.",
+              "end": "s11_a72_b6"
+            }
+          ]
+        }
+      ],
+      "next": 8214
+    },
+    {
+      "id": 8214,
+      "branch": true,
+      "after": 8015,
+      "act": 72,
+      "title": "Kota Tanpa Oposisi",
+      "place": "Kota Model",
+      "time": "Hari 2384",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penyelidik Dewan Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Kota Tanpa Oposisi: kota tanpa oposisi",
+      "caseNote": "Cabang Kota Tanpa Oposisi: demokrasi lokal.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Kota Tanpa Oposisi membuka kota tanpa oposisi. Di sini, setiap langkah memperbesar risiko terhadap demokrasi lokal."
+        },
+        {
+          "who": "kota_percontohan",
+          "text": "Jalur ini bisa membuka kota tanpa oposisi, tetapi juga memperbesar demokrasi lokal."
+        },
+        {
+          "who": "minah",
+          "text": "Kita susuri kota tanpa oposisi sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke meja akhir kota tanpa oposisi.",
+              "points": 95,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b72_7_path_deep"
+              ],
+              "outcome": "Kau mencapai meja akhir kota tanpa oposisi. Semua jalur bertemu di satu keputusan yang tidak bisa diwakilkan.",
+              "why": "Meja akhir tidak menjawab; ia hanya memperlihatkan siapa yang berani memilih.",
+              "next": 8215
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b72_7_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. kota tanpa oposisi cukup terbuka untuk diperiksa.",
+              "why": "Kebenaran yang sampai ke pengadilan lebih kuat daripada kebenaran yang hanya diketahui.",
+              "next": 8023
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 20,
+              "integrity": -7,
+              "leadership": 0,
+              "flags": [
+                "s11_b72_7_close"
+              ],
+              "outcome": "Jalur ditutup. kota tanpa oposisi menghilang, dan demokrasi lokal menjadi catatan yang tidak pernah selesai.",
+              "why": "Keputusan cepat tanpa proses adalah cara lain membiarkan kekuasaan menang.",
+              "end": "s11_a72_b7"
+            }
+          ]
+        }
+      ],
+      "next": 8215
+    },
+    {
+      "id": 8215,
+      "branch": true,
+      "after": 8015,
+      "act": 72,
+      "title": "Kota yang Bertanya",
+      "place": "Kota Model",
+      "time": "Hari 2385",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penyelidik Dewan Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Kota yang Bertanya: kota yang bertanya",
+      "caseNote": "Cabang Kota yang Bertanya: masa depan kota.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Kota yang Bertanya membuka kota yang bertanya. Di sini, setiap langkah memperbesar risiko terhadap masa depan kota."
+        },
+        {
+          "who": "kota_percontohan",
+          "text": "Jalur ini bisa membuka kota yang bertanya, tetapi juga memperbesar masa depan kota."
+        },
+        {
+          "who": "minah",
+          "text": "Kita susuri kota yang bertanya sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Bawa seluruh bukti ke alur utama.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b72_8_merge"
+              ],
+              "outcome": "Seluruh bukti kota yang bertanya dibawa ke alur utama. Jaringan warisan mulai terlihat, dan masa depan kota mendapat perlindungan.",
+              "why": "Bukti yang lengkap memaksa kekuasaan menjelaskan dirinya.",
+              "next": 8023
+            },
+            {
+              "label": "Serahkan ke meja akhir dengan syarat perlindungan saksi.",
+              "points": 70,
+              "integrity": 1,
+              "leadership": 3,
+              "flags": [
+                "s11_b72_8_merge_deal"
+              ],
+              "outcome": "Berkas kota yang bertanya diserahkan ke meja akhir. Sebagian pelaku bekerja sama, tetapi masa depan kota menuntut jaminan yang mahal.",
+              "why": "Perlindungan saksi adalah bagian dari keadilan, bukan hadiah bagi pelaku.",
+              "next": 8023
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 20,
+              "integrity": -7,
+              "leadership": 0,
+              "flags": [
+                "s11_b72_8_close"
+              ],
+              "outcome": "Jalur ditutup. kota yang bertanya menghilang, dan masa depan kota menjadi catatan yang tidak pernah selesai.",
+              "why": "Keputusan cepat tanpa proses adalah cara lain membiarkan kekuasaan menang.",
+              "end": "s11_a72_b8"
+            }
+          ]
+        }
+      ],
+      "next": 8023
+    },
+    {
+      "id": 8216,
+      "branch": true,
+      "after": 8027,
+      "act": 73,
+      "title": "Pemilu Ratifikasi",
+      "place": "Kantor Pemilu",
+      "time": "Hari 2422",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Kota Percontohan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Pemilu Ratifikasi: pemilu ratifikasi",
+      "caseNote": "Cabang Pemilu Ratifikasi: legitimasi warisan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Pemilu Ratifikasi membuka pemilu ratifikasi. Di sini, setiap langkah memperbesar risiko terhadap legitimasi warisan."
+        },
+        {
+          "who": "pemilu_penutup",
+          "text": "Jalur ini bisa membuka pemilu ratifikasi, tetapi juga memperbesar legitimasi warisan."
+        },
+        {
+          "who": "sari_pasar",
+          "text": "Kita susuri pemilu ratifikasi sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Turun ke akar pemilu ratifikasi.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s11_b73_1_path"
+              ],
+              "outcome": "Jalur pemilu ratifikasi terbuka. Kau menemukan bukti baru, tetapi legitimasi warisan ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan menghindari akibat.",
+              "next": 8217
+            },
+            {
+              "label": "Ikuti jalur pemilu ratifikasi.",
+              "points": 75,
+              "integrity": 2,
+              "leadership": 3,
+              "flags": [
+                "s11_b73_1_path_b"
+              ],
+              "outcome": "Jalur kedua pemilu ratifikasi terbuka. Bukti berbeda muncul, dan legitimasi warisan mulai menutup akses.",
+              "why": "Dua jalur bisa menuju tempat yang sama dengan risiko yang berbeda.",
+              "next": 8218
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_b73_1_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. pemilu ratifikasi lolos, dan legitimasi warisan menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "s11_a73_b1"
+            }
+          ]
+        }
+      ],
+      "next": 8217
+    },
+    {
+      "id": 8217,
+      "branch": true,
+      "after": 8027,
+      "act": 73,
+      "title": "Kandidat Tunggal",
+      "place": "Kantor Pemilu",
+      "time": "Hari 2423",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Kota Percontohan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Kandidat Tunggal: kandidat tunggal",
+      "caseNote": "Cabang Kandidat Tunggal: pilihan rakyat.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Kandidat Tunggal membuka kandidat tunggal. Di sini, setiap langkah memperbesar risiko terhadap pilihan rakyat."
+        },
+        {
+          "who": "pemilu_penutup",
+          "text": "Jalur ini bisa membuka kandidat tunggal, tetapi juga memperbesar pilihan rakyat."
+        },
+        {
+          "who": "sari_pasar",
+          "text": "Kita susuri kandidat tunggal sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Masuk lebih dalam ke kandidat tunggal.",
+              "points": 85,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "s11_b73_2_path_deep"
+              ],
+              "outcome": "Kau masuk lebih dalam ke kandidat tunggal. Bukti bertambah, tetapi pilihan rakyat kini tahu kau berada di dalam.",
+              "why": "Kedalaman tanpa rencana keluar hanya menambah sandera.",
+              "next": 8219
+            },
+            {
+              "label": "Gabung ke jalur kedua.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b73_2_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur kedua. Dua tim menyatukan bukti tentang kandidat tunggal.",
+              "why": "Cabang yang bertemu kembali bukan kegagalan; ia cara membagi risiko.",
+              "next": 8218
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b73_2_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. kandidat tunggal melemah, tetapi belum terbongkar sepenuhnya.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 8030
+            },
+            {
+              "label": "Tutup jalur dan selamatkan saksi.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b73_2_close"
+              ],
+              "outcome": "Jalur ditutup untuk menyelamatkan saksi. kandidat tunggal tetap hidup, dan pilihan rakyat membayar harganya.",
+              "why": "Menyelamatkan satu nyawa kadang berarti membiarkan satu jaringan berjalan.",
+              "end": "s11_a73_b2"
+            }
+          ]
+        }
+      ],
+      "next": 8218
+    },
+    {
+      "id": 8218,
+      "branch": true,
+      "after": 8027,
+      "act": 73,
+      "title": "Suara Wajib",
+      "place": "Kantor Pemilu",
+      "time": "Hari 2424",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Kota Percontohan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Suara Wajib: suara wajib",
+      "caseNote": "Cabang Suara Wajib: kebebasan memilih.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Suara Wajib membuka suara wajib. Di sini, setiap langkah memperbesar risiko terhadap kebebasan memilih."
+        },
+        {
+          "who": "pemilu_penutup",
+          "text": "Jalur ini bisa membuka suara wajib, tetapi juga memperbesar kebebasan memilih."
+        },
+        {
+          "who": "sari_pasar",
+          "text": "Kita susuri suara wajib sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Ikuti jalur dalam ke suara wajib.",
+              "points": 85,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "s11_b73_3_path_deep"
+              ],
+              "outcome": "Jalur dalam suara wajib terbuka. Kau menemukan hubungan dengan perkara lama, tetapi kebebasan memilih menjadi sasaran.",
+              "why": "Setiap jaringan besar dimulai dari satu nama yang tampak kecil.",
+              "next": 8220
+            },
+            {
+              "label": "Gabung ke jalur pertama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b73_3_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur pertama. Tim pertama sudah menandai suara wajib, dan kebebasan memilih kini diawasi bersama.",
+              "why": "Dua jalur yang bertemu bisa saling mengoreksi.",
+              "next": 8219
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b73_3_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. suara wajib kehilangan sebagian perlindungan.",
+              "why": "Bukti yang tidak sampai ke pengadilan hanya menjadi cerita.",
+              "next": 8031
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b73_3_close"
+              ],
+              "outcome": "Jalur ditutup. suara wajib berpindah tangan, dan kebebasan memilih menjadi korban berikutnya.",
+              "why": "Keputusan cepat tanpa proses meninggalkan luka yang lebih lama.",
+              "end": "s11_a73_b3"
+            }
+          ]
+        }
+      ],
+      "next": 8219
+    },
+    {
+      "id": 8219,
+      "branch": true,
+      "after": 8027,
+      "act": 73,
+      "title": "Kampanye Warisan",
+      "place": "Kantor Pemilu",
+      "time": "Hari 2425",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Kota Percontohan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Kampanye Warisan: kampanye warisan",
+      "caseNote": "Cabang Kampanye Warisan: opini publik.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Kampanye Warisan membuka kampanye warisan. Di sini, setiap langkah memperbesar risiko terhadap opini publik."
+        },
+        {
+          "who": "pemilu_penutup",
+          "text": "Jalur ini bisa membuka kampanye warisan, tetapi juga memperbesar opini publik."
+        },
+        {
+          "who": "sari_pasar",
+          "text": "Kita susuri kampanye warisan sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke lapis ketiga kampanye warisan.",
+              "points": 90,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b73_4_path_deep"
+              ],
+              "outcome": "Kau mencapai lapis ketiga kampanye warisan. Dokumen menunjukkan hubungan dengan dewan warisan.",
+              "why": "Semakin dalam kau masuk, semakin jelas bahwa banyak pelaku hanya menjalankan peran.",
+              "next": 8221
+            },
+            {
+              "label": "Gabung ke jalur pendamping.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b73_4_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur pendamping. Dua tim mengunci kampanye warisan dari dua sisi.",
+              "why": "Cabang yang saling terhubung mempersulit lawan menutup semua pintu.",
+              "next": 8220
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b73_4_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. kampanye warisan cukup lemah untuk diperiksa, tetapi belum diadili.",
+              "why": "Membawa bukti ke alur utama adalah cara menjaga cerita tetap bisa dipertanggungjawabkan.",
+              "next": 8032
+            },
+            {
+              "label": "Tutup jalur dan lindungi informan.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b73_4_close"
+              ],
+              "outcome": "Jalur ditutup untuk melindungi informan. kampanye warisan tetap berjalan, dan opini publik menanggung akibatnya.",
+              "why": "Perlindungan tanpa keadilan hanya memindahkan bahaya.",
+              "end": "s11_a73_b4"
+            }
+          ]
+        }
+      ],
+      "next": 8220
+    },
+    {
+      "id": 8220,
+      "branch": true,
+      "after": 8027,
+      "act": 73,
+      "title": "Dana Abadi",
+      "place": "Kantor Pemilu",
+      "time": "Hari 2426",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Kota Percontohan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Dana Abadi: dana abadi kampanye",
+      "caseNote": "Cabang Dana Abadi: demokrasi.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Dana Abadi membuka dana abadi kampanye. Di sini, setiap langkah memperbesar risiko terhadap demokrasi."
+        },
+        {
+          "who": "pemilu_penutup",
+          "text": "Jalur ini bisa membuka dana abadi kampanye, tetapi juga memperbesar demokrasi."
+        },
+        {
+          "who": "sari_pasar",
+          "text": "Kita susuri dana abadi kampanye sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke lapis keempat dana abadi kampanye.",
+              "points": 90,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b73_5_path_deep"
+              ],
+              "outcome": "Kau mencapai lapis keempat dana abadi kampanye. Bukti terakhir menunjukkan pusat yang mengatur semua cabang.",
+              "why": "Pusat tidak selalu berbentuk ruangan; kadang ia hanya pola yang mengulang.",
+              "next": 8222
+            },
+            {
+              "label": "Gabung ke jalur ketiga.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b73_5_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur ketiga. Tim ketiga sudah memetakan dana abadi kampanye.",
+              "why": "Jalur yang bertemu kembali membuat kesaksian saling menguatkan.",
+              "next": 8221
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b73_5_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. dana abadi kampanye terbuka sebagian, dan demokrasi mulai pulih.",
+              "why": "Keadilan yang lambat masih lebih baik daripada pembalasan yang cepat.",
+              "next": 8033
+            },
+            {
+              "label": "Tutup jalur dan selamatkan saksi.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b73_5_close"
+              ],
+              "outcome": "Jalur ditutup untuk menyelamatkan saksi. dana abadi kampanye lolos, dan demokrasi tetap terancam.",
+              "why": "Menyelamatkan saksi adalah kewajiban; membiarkan pelaku bebas adalah harga yang harus dicatat.",
+              "end": "s11_a73_b5"
+            }
+          ]
+        }
+      ],
+      "next": 8221
+    },
+    {
+      "id": 8221,
+      "branch": true,
+      "after": 8027,
+      "act": 73,
+      "title": "Oposisi Terlarang",
+      "place": "Kantor Pemilu",
+      "time": "Hari 2427",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Kota Percontohan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Oposisi Terlarang: oposisi terlarang",
+      "caseNote": "Cabang Oposisi Terlarang: kebebasan politik.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Oposisi Terlarang membuka oposisi terlarang. Di sini, setiap langkah memperbesar risiko terhadap kebebasan politik."
+        },
+        {
+          "who": "pemilu_penutup",
+          "text": "Jalur ini bisa membuka oposisi terlarang, tetapi juga memperbesar kebebasan politik."
+        },
+        {
+          "who": "sari_pasar",
+          "text": "Kita susuri oposisi terlarang sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke lapis kelima oposisi terlarang.",
+              "points": 95,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b73_6_path_deep"
+              ],
+              "outcome": "Kau mencapai lapis kelima oposisi terlarang. Di baliknya ada meja yang tidak pernah muncul di berita.",
+              "why": "Meja terakhir biasanya bukan tempat keputusan; ia tempat keputusan disembunyikan.",
+              "next": 8223
+            },
+            {
+              "label": "Gabung ke jalur keempat.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b73_6_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur keempat. Dua tim menutup oposisi terlarang dari dua arah.",
+              "why": "Cabang yang saling terhubung mempersulit lawan menutup semua pintu.",
+              "next": 8222
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b73_6_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. oposisi terlarang kehilangan perlindungan, tetapi belum menyerah.",
+              "why": "Membawa bukti ke alur utama adalah cara menjaga cerita tetap bisa dipertanggungjawabkan.",
+              "next": 8034
+            },
+            {
+              "label": "Tutup jalur dan lindungi informan.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b73_6_close"
+              ],
+              "outcome": "Jalur ditutup untuk melindungi informan. oposisi terlarang tetap berjalan, dan kebebasan politik menanggung akibatnya.",
+              "why": "Perlindungan tanpa keadilan hanya memindahkan bahaya.",
+              "end": "s11_a73_b6"
+            }
+          ]
+        }
+      ],
+      "next": 8222
+    },
+    {
+      "id": 8222,
+      "branch": true,
+      "after": 8027,
+      "act": 73,
+      "title": "Ratifikasi Gagal",
+      "place": "Kantor Pemilu",
+      "time": "Hari 2428",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Kota Percontohan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Ratifikasi Gagal: ratifikasi gagal",
+      "caseNote": "Cabang Ratifikasi Gagal: stabilitas.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Ratifikasi Gagal membuka ratifikasi gagal. Di sini, setiap langkah memperbesar risiko terhadap stabilitas."
+        },
+        {
+          "who": "pemilu_penutup",
+          "text": "Jalur ini bisa membuka ratifikasi gagal, tetapi juga memperbesar stabilitas."
+        },
+        {
+          "who": "sari_pasar",
+          "text": "Kita susuri ratifikasi gagal sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke meja akhir ratifikasi gagal.",
+              "points": 95,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b73_7_path_deep"
+              ],
+              "outcome": "Kau mencapai meja akhir ratifikasi gagal. Semua jalur bertemu di satu keputusan yang tidak bisa diwakilkan.",
+              "why": "Meja akhir tidak menjawab; ia hanya memperlihatkan siapa yang berani memilih.",
+              "next": 8223
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b73_7_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. ratifikasi gagal cukup terbuka untuk diperiksa.",
+              "why": "Kebenaran yang sampai ke pengadilan lebih kuat daripada kebenaran yang hanya diketahui.",
+              "next": 8035
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 20,
+              "integrity": -7,
+              "leadership": 0,
+              "flags": [
+                "s11_b73_7_close"
+              ],
+              "outcome": "Jalur ditutup. ratifikasi gagal menghilang, dan stabilitas menjadi catatan yang tidak pernah selesai.",
+              "why": "Keputusan cepat tanpa proses adalah cara lain membiarkan kekuasaan menang.",
+              "end": "s11_a73_b7"
+            }
+          ]
+        }
+      ],
+      "next": 8223
+    },
+    {
+      "id": 8223,
+      "branch": true,
+      "after": 8027,
+      "act": 73,
+      "title": "Pemilu Terbuka",
+      "place": "Kantor Pemilu",
+      "time": "Hari 2429",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Kota Percontohan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Pemilu Terbuka: pemilu yang terbuka",
+      "caseNote": "Cabang Pemilu Terbuka: legitimasi.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Pemilu Terbuka membuka pemilu yang terbuka. Di sini, setiap langkah memperbesar risiko terhadap legitimasi."
+        },
+        {
+          "who": "pemilu_penutup",
+          "text": "Jalur ini bisa membuka pemilu yang terbuka, tetapi juga memperbesar legitimasi."
+        },
+        {
+          "who": "sari_pasar",
+          "text": "Kita susuri pemilu yang terbuka sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Bawa seluruh bukti ke alur utama.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b73_8_merge"
+              ],
+              "outcome": "Seluruh bukti pemilu yang terbuka dibawa ke alur utama. Jaringan warisan mulai terlihat, dan legitimasi mendapat perlindungan.",
+              "why": "Bukti yang lengkap memaksa kekuasaan menjelaskan dirinya.",
+              "next": 8035
+            },
+            {
+              "label": "Serahkan ke meja akhir dengan syarat perlindungan saksi.",
+              "points": 70,
+              "integrity": 1,
+              "leadership": 3,
+              "flags": [
+                "s11_b73_8_merge_deal"
+              ],
+              "outcome": "Berkas pemilu yang terbuka diserahkan ke meja akhir. Sebagian pelaku bekerja sama, tetapi legitimasi menuntut jaminan yang mahal.",
+              "why": "Perlindungan saksi adalah bagian dari keadilan, bukan hadiah bagi pelaku.",
+              "next": 8035
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 20,
+              "integrity": -7,
+              "leadership": 0,
+              "flags": [
+                "s11_b73_8_close"
+              ],
+              "outcome": "Jalur ditutup. pemilu yang terbuka menghilang, dan legitimasi menjadi catatan yang tidak pernah selesai.",
+              "why": "Keputusan cepat tanpa proses adalah cara lain membiarkan kekuasaan menang.",
+              "end": "s11_a73_b8"
+            }
+          ]
+        }
+      ],
+      "next": 8035
+    },
+    {
+      "id": 8224,
+      "branch": true,
+      "after": 8039,
+      "act": 74,
+      "title": "Hakim Warisan",
+      "place": "Mahkamah Warisan",
+      "time": "Hari 2466",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penyelidik Pemilu Penutup",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Hakim Warisan: hakim warisan",
+      "caseNote": "Cabang Hakim Warisan: netralitas hukum.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Hakim Warisan membuka hakim warisan. Di sini, setiap langkah memperbesar risiko terhadap netralitas hukum."
+        },
+        {
+          "who": "mahkamah_warisan",
+          "text": "Jalur ini bisa membuka hakim warisan, tetapi juga memperbesar netralitas hukum."
+        },
+        {
+          "who": "nara",
+          "text": "Kita susuri hakim warisan sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Turun ke akar hakim warisan.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s11_b74_1_path"
+              ],
+              "outcome": "Jalur hakim warisan terbuka. Kau menemukan bukti baru, tetapi netralitas hukum ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan menghindari akibat.",
+              "next": 8225
+            },
+            {
+              "label": "Ikuti jalur hakim warisan.",
+              "points": 75,
+              "integrity": 2,
+              "leadership": 3,
+              "flags": [
+                "s11_b74_1_path_b"
+              ],
+              "outcome": "Jalur kedua hakim warisan terbuka. Bukti berbeda muncul, dan netralitas hukum mulai menutup akses.",
+              "why": "Dua jalur bisa menuju tempat yang sama dengan risiko yang berbeda.",
+              "next": 8226
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_b74_1_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. hakim warisan lolos, dan netralitas hukum menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "s11_a74_b1"
+            }
+          ]
+        }
+      ],
+      "next": 8225
+    },
+    {
+      "id": 8225,
+      "branch": true,
+      "after": 8039,
+      "act": 74,
+      "title": "Tafsir Tunggal",
+      "place": "Mahkamah Warisan",
+      "time": "Hari 2467",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penyelidik Pemilu Penutup",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Tafsir Tunggal: tafsir tunggal",
+      "caseNote": "Cabang Tafsir Tunggal: kebebasan berpendapat.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Tafsir Tunggal membuka tafsir tunggal. Di sini, setiap langkah memperbesar risiko terhadap kebebasan berpendapat."
+        },
+        {
+          "who": "mahkamah_warisan",
+          "text": "Jalur ini bisa membuka tafsir tunggal, tetapi juga memperbesar kebebasan berpendapat."
+        },
+        {
+          "who": "nara",
+          "text": "Kita susuri tafsir tunggal sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Masuk lebih dalam ke tafsir tunggal.",
+              "points": 85,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "s11_b74_2_path_deep"
+              ],
+              "outcome": "Kau masuk lebih dalam ke tafsir tunggal. Bukti bertambah, tetapi kebebasan berpendapat kini tahu kau berada di dalam.",
+              "why": "Kedalaman tanpa rencana keluar hanya menambah sandera.",
+              "next": 8227
+            },
+            {
+              "label": "Gabung ke jalur kedua.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b74_2_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur kedua. Dua tim menyatukan bukti tentang tafsir tunggal.",
+              "why": "Cabang yang bertemu kembali bukan kegagalan; ia cara membagi risiko.",
+              "next": 8226
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b74_2_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. tafsir tunggal melemah, tetapi belum terbongkar sepenuhnya.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 8042
+            },
+            {
+              "label": "Tutup jalur dan selamatkan saksi.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b74_2_close"
+              ],
+              "outcome": "Jalur ditutup untuk menyelamatkan saksi. tafsir tunggal tetap hidup, dan kebebasan berpendapat membayar harganya.",
+              "why": "Menyelamatkan satu nyawa kadang berarti membiarkan satu jaringan berjalan.",
+              "end": "s11_a74_b2"
+            }
+          ]
+        }
+      ],
+      "next": 8226
+    },
+    {
+      "id": 8226,
+      "branch": true,
+      "after": 8039,
+      "act": 74,
+      "title": "Putusan Teladan",
+      "place": "Mahkamah Warisan",
+      "time": "Hari 2468",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penyelidik Pemilu Penutup",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Putusan Teladan: putusan teladan",
+      "caseNote": "Cabang Putusan Teladan: preseden.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Putusan Teladan membuka putusan teladan. Di sini, setiap langkah memperbesar risiko terhadap preseden."
+        },
+        {
+          "who": "mahkamah_warisan",
+          "text": "Jalur ini bisa membuka putusan teladan, tetapi juga memperbesar preseden."
+        },
+        {
+          "who": "nara",
+          "text": "Kita susuri putusan teladan sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Ikuti jalur dalam ke putusan teladan.",
+              "points": 85,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "s11_b74_3_path_deep"
+              ],
+              "outcome": "Jalur dalam putusan teladan terbuka. Kau menemukan hubungan dengan perkara lama, tetapi preseden menjadi sasaran.",
+              "why": "Setiap jaringan besar dimulai dari satu nama yang tampak kecil.",
+              "next": 8228
+            },
+            {
+              "label": "Gabung ke jalur pertama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b74_3_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur pertama. Tim pertama sudah menandai putusan teladan, dan preseden kini diawasi bersama.",
+              "why": "Dua jalur yang bertemu bisa saling mengoreksi.",
+              "next": 8227
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b74_3_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. putusan teladan kehilangan sebagian perlindungan.",
+              "why": "Bukti yang tidak sampai ke pengadilan hanya menjadi cerita.",
+              "next": 8043
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b74_3_close"
+              ],
+              "outcome": "Jalur ditutup. putusan teladan berpindah tangan, dan preseden menjadi korban berikutnya.",
+              "why": "Keputusan cepat tanpa proses meninggalkan luka yang lebih lama.",
+              "end": "s11_a74_b3"
+            }
+          ]
+        }
+      ],
+      "next": 8227
+    },
+    {
+      "id": 8227,
+      "branch": true,
+      "after": 8039,
+      "act": 74,
+      "title": "Banding Terlarang",
+      "place": "Mahkamah Warisan",
+      "time": "Hari 2469",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penyelidik Pemilu Penutup",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Banding Terlarang: banding terlarang",
+      "caseNote": "Cabang Banding Terlarang: keadilan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Banding Terlarang membuka banding terlarang. Di sini, setiap langkah memperbesar risiko terhadap keadilan."
+        },
+        {
+          "who": "mahkamah_warisan",
+          "text": "Jalur ini bisa membuka banding terlarang, tetapi juga memperbesar keadilan."
+        },
+        {
+          "who": "nara",
+          "text": "Kita susuri banding terlarang sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke lapis ketiga banding terlarang.",
+              "points": 90,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b74_4_path_deep"
+              ],
+              "outcome": "Kau mencapai lapis ketiga banding terlarang. Dokumen menunjukkan hubungan dengan dewan warisan.",
+              "why": "Semakin dalam kau masuk, semakin jelas bahwa banyak pelaku hanya menjalankan peran.",
+              "next": 8229
+            },
+            {
+              "label": "Gabung ke jalur pendamping.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b74_4_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur pendamping. Dua tim mengunci banding terlarang dari dua sisi.",
+              "why": "Cabang yang saling terhubung mempersulit lawan menutup semua pintu.",
+              "next": 8228
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b74_4_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. banding terlarang cukup lemah untuk diperiksa, tetapi belum diadili.",
+              "why": "Membawa bukti ke alur utama adalah cara menjaga cerita tetap bisa dipertanggungjawabkan.",
+              "next": 8044
+            },
+            {
+              "label": "Tutup jalur dan lindungi informan.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b74_4_close"
+              ],
+              "outcome": "Jalur ditutup untuk melindungi informan. banding terlarang tetap berjalan, dan keadilan menanggung akibatnya.",
+              "why": "Perlindungan tanpa keadilan hanya memindahkan bahaya.",
+              "end": "s11_a74_b4"
+            }
+          ]
+        }
+      ],
+      "next": 8228
+    },
+    {
+      "id": 8228,
+      "branch": true,
+      "after": 8039,
+      "act": 74,
+      "title": "Saksi Protagonis",
+      "place": "Mahkamah Warisan",
+      "time": "Hari 2470",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penyelidik Pemilu Penutup",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Saksi Protagonis: saksi protagonis",
+      "caseNote": "Cabang Saksi Protagonis: kebenaran.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Saksi Protagonis membuka saksi protagonis. Di sini, setiap langkah memperbesar risiko terhadap kebenaran."
+        },
+        {
+          "who": "mahkamah_warisan",
+          "text": "Jalur ini bisa membuka saksi protagonis, tetapi juga memperbesar kebenaran."
+        },
+        {
+          "who": "nara",
+          "text": "Kita susuri saksi protagonis sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke lapis keempat saksi protagonis.",
+              "points": 90,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b74_5_path_deep"
+              ],
+              "outcome": "Kau mencapai lapis keempat saksi protagonis. Bukti terakhir menunjukkan pusat yang mengatur semua cabang.",
+              "why": "Pusat tidak selalu berbentuk ruangan; kadang ia hanya pola yang mengulang.",
+              "next": 8230
+            },
+            {
+              "label": "Gabung ke jalur ketiga.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b74_5_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur ketiga. Tim ketiga sudah memetakan saksi protagonis.",
+              "why": "Jalur yang bertemu kembali membuat kesaksian saling menguatkan.",
+              "next": 8229
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b74_5_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. saksi protagonis terbuka sebagian, dan kebenaran mulai pulih.",
+              "why": "Keadilan yang lambat masih lebih baik daripada pembalasan yang cepat.",
+              "next": 8045
+            },
+            {
+              "label": "Tutup jalur dan selamatkan saksi.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b74_5_close"
+              ],
+              "outcome": "Jalur ditutup untuk menyelamatkan saksi. saksi protagonis lolos, dan kebenaran tetap terancam.",
+              "why": "Menyelamatkan saksi adalah kewajiban; membiarkan pelaku bebas adalah harga yang harus dicatat.",
+              "end": "s11_a74_b5"
+            }
+          ]
+        }
+      ],
+      "next": 8229
+    },
+    {
+      "id": 8229,
+      "branch": true,
+      "after": 8039,
+      "act": 74,
+      "title": "Arsip Putusan",
+      "place": "Mahkamah Warisan",
+      "time": "Hari 2471",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penyelidik Pemilu Penutup",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Arsip Putusan: arsip putusan",
+      "caseNote": "Cabang Arsip Putusan: sejarah hukum.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Arsip Putusan membuka arsip putusan. Di sini, setiap langkah memperbesar risiko terhadap sejarah hukum."
+        },
+        {
+          "who": "mahkamah_warisan",
+          "text": "Jalur ini bisa membuka arsip putusan, tetapi juga memperbesar sejarah hukum."
+        },
+        {
+          "who": "nara",
+          "text": "Kita susuri arsip putusan sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke lapis kelima arsip putusan.",
+              "points": 95,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b74_6_path_deep"
+              ],
+              "outcome": "Kau mencapai lapis kelima arsip putusan. Di baliknya ada meja yang tidak pernah muncul di berita.",
+              "why": "Meja terakhir biasanya bukan tempat keputusan; ia tempat keputusan disembunyikan.",
+              "next": 8231
+            },
+            {
+              "label": "Gabung ke jalur keempat.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b74_6_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur keempat. Dua tim menutup arsip putusan dari dua arah.",
+              "why": "Cabang yang saling terhubung mempersulit lawan menutup semua pintu.",
+              "next": 8230
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b74_6_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. arsip putusan kehilangan perlindungan, tetapi belum menyerah.",
+              "why": "Membawa bukti ke alur utama adalah cara menjaga cerita tetap bisa dipertanggungjawabkan.",
+              "next": 8046
+            },
+            {
+              "label": "Tutup jalur dan lindungi informan.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b74_6_close"
+              ],
+              "outcome": "Jalur ditutup untuk melindungi informan. arsip putusan tetap berjalan, dan sejarah hukum menanggung akibatnya.",
+              "why": "Perlindungan tanpa keadilan hanya memindahkan bahaya.",
+              "end": "s11_a74_b6"
+            }
+          ]
+        }
+      ],
+      "next": 8230
+    },
+    {
+      "id": 8230,
+      "branch": true,
+      "after": 8039,
+      "act": 74,
+      "title": "Putusan Akhir",
+      "place": "Mahkamah Warisan",
+      "time": "Hari 2472",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penyelidik Pemilu Penutup",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Putusan Akhir: putusan akhir",
+      "caseNote": "Cabang Putusan Akhir: kepastian.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Putusan Akhir membuka putusan akhir. Di sini, setiap langkah memperbesar risiko terhadap kepastian."
+        },
+        {
+          "who": "mahkamah_warisan",
+          "text": "Jalur ini bisa membuka putusan akhir, tetapi juga memperbesar kepastian."
+        },
+        {
+          "who": "nara",
+          "text": "Kita susuri putusan akhir sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke meja akhir putusan akhir.",
+              "points": 95,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b74_7_path_deep"
+              ],
+              "outcome": "Kau mencapai meja akhir putusan akhir. Semua jalur bertemu di satu keputusan yang tidak bisa diwakilkan.",
+              "why": "Meja akhir tidak menjawab; ia hanya memperlihatkan siapa yang berani memilih.",
+              "next": 8231
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b74_7_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. putusan akhir cukup terbuka untuk diperiksa.",
+              "why": "Kebenaran yang sampai ke pengadilan lebih kuat daripada kebenaran yang hanya diketahui.",
+              "next": 8047
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 20,
+              "integrity": -7,
+              "leadership": 0,
+              "flags": [
+                "s11_b74_7_close"
+              ],
+              "outcome": "Jalur ditutup. putusan akhir menghilang, dan kepastian menjadi catatan yang tidak pernah selesai.",
+              "why": "Keputusan cepat tanpa proses adalah cara lain membiarkan kekuasaan menang.",
+              "end": "s11_a74_b7"
+            }
+          ]
+        }
+      ],
+      "next": 8231
+    },
+    {
+      "id": 8231,
+      "branch": true,
+      "after": 8039,
+      "act": 74,
+      "title": "Mahkamah Terbuka",
+      "place": "Mahkamah Warisan",
+      "time": "Hari 2473",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penyelidik Pemilu Penutup",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Mahkamah Terbuka: mahkamah yang terbuka",
+      "caseNote": "Cabang Mahkamah Terbuka: kepercayaan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Mahkamah Terbuka membuka mahkamah yang terbuka. Di sini, setiap langkah memperbesar risiko terhadap kepercayaan."
+        },
+        {
+          "who": "mahkamah_warisan",
+          "text": "Jalur ini bisa membuka mahkamah yang terbuka, tetapi juga memperbesar kepercayaan."
+        },
+        {
+          "who": "nara",
+          "text": "Kita susuri mahkamah yang terbuka sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Bawa seluruh bukti ke alur utama.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b74_8_merge"
+              ],
+              "outcome": "Seluruh bukti mahkamah yang terbuka dibawa ke alur utama. Jaringan warisan mulai terlihat, dan kepercayaan mendapat perlindungan.",
+              "why": "Bukti yang lengkap memaksa kekuasaan menjelaskan dirinya.",
+              "next": 8047
+            },
+            {
+              "label": "Serahkan ke meja akhir dengan syarat perlindungan saksi.",
+              "points": 70,
+              "integrity": 1,
+              "leadership": 3,
+              "flags": [
+                "s11_b74_8_merge_deal"
+              ],
+              "outcome": "Berkas mahkamah yang terbuka diserahkan ke meja akhir. Sebagian pelaku bekerja sama, tetapi kepercayaan menuntut jaminan yang mahal.",
+              "why": "Perlindungan saksi adalah bagian dari keadilan, bukan hadiah bagi pelaku.",
+              "next": 8047
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 20,
+              "integrity": -7,
+              "leadership": 0,
+              "flags": [
+                "s11_b74_8_close"
+              ],
+              "outcome": "Jalur ditutup. mahkamah yang terbuka menghilang, dan kepercayaan menjadi catatan yang tidak pernah selesai.",
+              "why": "Keputusan cepat tanpa proses adalah cara lain membiarkan kekuasaan menang.",
+              "end": "s11_a74_b8"
+            }
+          ]
+        }
+      ],
+      "next": 8047
+    },
+    {
+      "id": 8232,
+      "branch": true,
+      "after": 8051,
+      "act": 75,
+      "title": "Dana Abadi",
+      "place": "Bank Warisan",
+      "time": "Hari 2510",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Mahkamah Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Dana Abadi: dana abadi",
+      "caseNote": "Cabang Dana Abadi: anggaran publik.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Dana Abadi membuka dana abadi. Di sini, setiap langkah memperbesar risiko terhadap anggaran publik."
+        },
+        {
+          "who": "bank_warisan",
+          "text": "Jalur ini bisa membuka dana abadi, tetapi juga memperbesar anggaran publik."
+        },
+        {
+          "who": "amara",
+          "text": "Kita susuri dana abadi sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Turun ke akar dana abadi.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s11_b75_1_path"
+              ],
+              "outcome": "Jalur dana abadi terbuka. Kau menemukan bukti baru, tetapi anggaran publik ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan menghindari akibat.",
+              "next": 8233
+            },
+            {
+              "label": "Ikuti jalur dana abadi.",
+              "points": 75,
+              "integrity": 2,
+              "leadership": 3,
+              "flags": [
+                "s11_b75_1_path_b"
+              ],
+              "outcome": "Jalur kedua dana abadi terbuka. Bukti berbeda muncul, dan anggaran publik mulai menutup akses.",
+              "why": "Dua jalur bisa menuju tempat yang sama dengan risiko yang berbeda.",
+              "next": 8234
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_b75_1_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. dana abadi lolos, dan anggaran publik menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "s11_a75_b1"
+            }
+          ]
+        }
+      ],
+      "next": 8233
+    },
+    {
+      "id": 8233,
+      "branch": true,
+      "after": 8051,
+      "act": 75,
+      "title": "Saham Warisan",
+      "place": "Bank Warisan",
+      "time": "Hari 2511",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Mahkamah Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Saham Warisan: saham warisan",
+      "caseNote": "Cabang Saham Warisan: kepemilikan negara.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Saham Warisan membuka saham warisan. Di sini, setiap langkah memperbesar risiko terhadap kepemilikan negara."
+        },
+        {
+          "who": "bank_warisan",
+          "text": "Jalur ini bisa membuka saham warisan, tetapi juga memperbesar kepemilikan negara."
+        },
+        {
+          "who": "amara",
+          "text": "Kita susuri saham warisan sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Masuk lebih dalam ke saham warisan.",
+              "points": 85,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "s11_b75_2_path_deep"
+              ],
+              "outcome": "Kau masuk lebih dalam ke saham warisan. Bukti bertambah, tetapi kepemilikan negara kini tahu kau berada di dalam.",
+              "why": "Kedalaman tanpa rencana keluar hanya menambah sandera.",
+              "next": 8235
+            },
+            {
+              "label": "Gabung ke jalur kedua.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b75_2_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur kedua. Dua tim menyatukan bukti tentang saham warisan.",
+              "why": "Cabang yang bertemu kembali bukan kegagalan; ia cara membagi risiko.",
+              "next": 8234
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b75_2_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. saham warisan melemah, tetapi belum terbongkar sepenuhnya.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 8054
+            },
+            {
+              "label": "Tutup jalur dan selamatkan saksi.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b75_2_close"
+              ],
+              "outcome": "Jalur ditutup untuk menyelamatkan saksi. saham warisan tetap hidup, dan kepemilikan negara membayar harganya.",
+              "why": "Menyelamatkan satu nyawa kadang berarti membiarkan satu jaringan berjalan.",
+              "end": "s11_a75_b2"
+            }
+          ]
+        }
+      ],
+      "next": 8234
+    },
+    {
+      "id": 8234,
+      "branch": true,
+      "after": 8051,
+      "act": 75,
+      "title": "Utang Monumen",
+      "place": "Bank Warisan",
+      "time": "Hari 2512",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Mahkamah Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Utang Monumen: utang monumen",
+      "caseNote": "Cabang Utang Monumen: masa depan anak.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Utang Monumen membuka utang monumen. Di sini, setiap langkah memperbesar risiko terhadap masa depan anak."
+        },
+        {
+          "who": "bank_warisan",
+          "text": "Jalur ini bisa membuka utang monumen, tetapi juga memperbesar masa depan anak."
+        },
+        {
+          "who": "amara",
+          "text": "Kita susuri utang monumen sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Ikuti jalur dalam ke utang monumen.",
+              "points": 85,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "s11_b75_3_path_deep"
+              ],
+              "outcome": "Jalur dalam utang monumen terbuka. Kau menemukan hubungan dengan perkara lama, tetapi masa depan anak menjadi sasaran.",
+              "why": "Setiap jaringan besar dimulai dari satu nama yang tampak kecil.",
+              "next": 8236
+            },
+            {
+              "label": "Gabung ke jalur pertama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b75_3_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur pertama. Tim pertama sudah menandai utang monumen, dan masa depan anak kini diawasi bersama.",
+              "why": "Dua jalur yang bertemu bisa saling mengoreksi.",
+              "next": 8235
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b75_3_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. utang monumen kehilangan sebagian perlindungan.",
+              "why": "Bukti yang tidak sampai ke pengadilan hanya menjadi cerita.",
+              "next": 8055
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b75_3_close"
+              ],
+              "outcome": "Jalur ditutup. utang monumen berpindah tangan, dan masa depan anak menjadi korban berikutnya.",
+              "why": "Keputusan cepat tanpa proses meninggalkan luka yang lebih lama.",
+              "end": "s11_a75_b3"
+            }
+          ]
+        }
+      ],
+      "next": 8235
+    },
+    {
+      "id": 8235,
+      "branch": true,
+      "after": 8051,
+      "act": 75,
+      "title": "Pajak Warisan",
+      "place": "Bank Warisan",
+      "time": "Hari 2513",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Mahkamah Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Pajak Warisan: pajak warisan",
+      "caseNote": "Cabang Pajak Warisan: layanan publik.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Pajak Warisan membuka pajak warisan. Di sini, setiap langkah memperbesar risiko terhadap layanan publik."
+        },
+        {
+          "who": "bank_warisan",
+          "text": "Jalur ini bisa membuka pajak warisan, tetapi juga memperbesar layanan publik."
+        },
+        {
+          "who": "amara",
+          "text": "Kita susuri pajak warisan sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke lapis ketiga pajak warisan.",
+              "points": 90,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b75_4_path_deep"
+              ],
+              "outcome": "Kau mencapai lapis ketiga pajak warisan. Dokumen menunjukkan hubungan dengan dewan warisan.",
+              "why": "Semakin dalam kau masuk, semakin jelas bahwa banyak pelaku hanya menjalankan peran.",
+              "next": 8237
+            },
+            {
+              "label": "Gabung ke jalur pendamping.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b75_4_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur pendamping. Dua tim mengunci pajak warisan dari dua sisi.",
+              "why": "Cabang yang saling terhubung mempersulit lawan menutup semua pintu.",
+              "next": 8236
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b75_4_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. pajak warisan cukup lemah untuk diperiksa, tetapi belum diadili.",
+              "why": "Membawa bukti ke alur utama adalah cara menjaga cerita tetap bisa dipertanggungjawabkan.",
+              "next": 8056
+            },
+            {
+              "label": "Tutup jalur dan lindungi informan.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b75_4_close"
+              ],
+              "outcome": "Jalur ditutup untuk melindungi informan. pajak warisan tetap berjalan, dan layanan publik menanggung akibatnya.",
+              "why": "Perlindungan tanpa keadilan hanya memindahkan bahaya.",
+              "end": "s11_a75_b4"
+            }
+          ]
+        }
+      ],
+      "next": 8236
+    },
+    {
+      "id": 8236,
+      "branch": true,
+      "after": 8051,
+      "act": 75,
+      "title": "Kartu Warga",
+      "place": "Bank Warisan",
+      "time": "Hari 2514",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Mahkamah Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Kartu Warga: kartu warga",
+      "caseNote": "Cabang Kartu Warga: data pribadi.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Kartu Warga membuka kartu warga. Di sini, setiap langkah memperbesar risiko terhadap data pribadi."
+        },
+        {
+          "who": "bank_warisan",
+          "text": "Jalur ini bisa membuka kartu warga, tetapi juga memperbesar data pribadi."
+        },
+        {
+          "who": "amara",
+          "text": "Kita susuri kartu warga sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke lapis keempat kartu warga.",
+              "points": 90,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b75_5_path_deep"
+              ],
+              "outcome": "Kau mencapai lapis keempat kartu warga. Bukti terakhir menunjukkan pusat yang mengatur semua cabang.",
+              "why": "Pusat tidak selalu berbentuk ruangan; kadang ia hanya pola yang mengulang.",
+              "next": 8238
+            },
+            {
+              "label": "Gabung ke jalur ketiga.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b75_5_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur ketiga. Tim ketiga sudah memetakan kartu warga.",
+              "why": "Jalur yang bertemu kembali membuat kesaksian saling menguatkan.",
+              "next": 8237
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b75_5_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. kartu warga terbuka sebagian, dan data pribadi mulai pulih.",
+              "why": "Keadilan yang lambat masih lebih baik daripada pembalasan yang cepat.",
+              "next": 8057
+            },
+            {
+              "label": "Tutup jalur dan selamatkan saksi.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b75_5_close"
+              ],
+              "outcome": "Jalur ditutup untuk menyelamatkan saksi. kartu warga lolos, dan data pribadi tetap terancam.",
+              "why": "Menyelamatkan saksi adalah kewajiban; membiarkan pelaku bebas adalah harga yang harus dicatat.",
+              "end": "s11_a75_b5"
+            }
+          ]
+        }
+      ],
+      "next": 8237
+    },
+    {
+      "id": 8237,
+      "branch": true,
+      "after": 8051,
+      "act": 75,
+      "title": "Bank Tanah",
+      "place": "Bank Warisan",
+      "time": "Hari 2515",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Mahkamah Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Bank Tanah: bank tanah",
+      "caseNote": "Cabang Bank Tanah: tanah adat.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Bank Tanah membuka bank tanah. Di sini, setiap langkah memperbesar risiko terhadap tanah adat."
+        },
+        {
+          "who": "bank_warisan",
+          "text": "Jalur ini bisa membuka bank tanah, tetapi juga memperbesar tanah adat."
+        },
+        {
+          "who": "amara",
+          "text": "Kita susuri bank tanah sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke lapis kelima bank tanah.",
+              "points": 95,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b75_6_path_deep"
+              ],
+              "outcome": "Kau mencapai lapis kelima bank tanah. Di baliknya ada meja yang tidak pernah muncul di berita.",
+              "why": "Meja terakhir biasanya bukan tempat keputusan; ia tempat keputusan disembunyikan.",
+              "next": 8239
+            },
+            {
+              "label": "Gabung ke jalur keempat.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b75_6_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur keempat. Dua tim menutup bank tanah dari dua arah.",
+              "why": "Cabang yang saling terhubung mempersulit lawan menutup semua pintu.",
+              "next": 8238
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b75_6_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. bank tanah kehilangan perlindungan, tetapi belum menyerah.",
+              "why": "Membawa bukti ke alur utama adalah cara menjaga cerita tetap bisa dipertanggungjawabkan.",
+              "next": 8058
+            },
+            {
+              "label": "Tutup jalur dan lindungi informan.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b75_6_close"
+              ],
+              "outcome": "Jalur ditutup untuk melindungi informan. bank tanah tetap berjalan, dan tanah adat menanggung akibatnya.",
+              "why": "Perlindungan tanpa keadilan hanya memindahkan bahaya.",
+              "end": "s11_a75_b6"
+            }
+          ]
+        }
+      ],
+      "next": 8238
+    },
+    {
+      "id": 8238,
+      "branch": true,
+      "after": 8051,
+      "act": 75,
+      "title": "Audit Warisan",
+      "place": "Bank Warisan",
+      "time": "Hari 2516",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Mahkamah Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Audit Warisan: audit warisan",
+      "caseNote": "Cabang Audit Warisan: transparansi.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Audit Warisan membuka audit warisan. Di sini, setiap langkah memperbesar risiko terhadap transparansi."
+        },
+        {
+          "who": "bank_warisan",
+          "text": "Jalur ini bisa membuka audit warisan, tetapi juga memperbesar transparansi."
+        },
+        {
+          "who": "amara",
+          "text": "Kita susuri audit warisan sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke meja akhir audit warisan.",
+              "points": 95,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b75_7_path_deep"
+              ],
+              "outcome": "Kau mencapai meja akhir audit warisan. Semua jalur bertemu di satu keputusan yang tidak bisa diwakilkan.",
+              "why": "Meja akhir tidak menjawab; ia hanya memperlihatkan siapa yang berani memilih.",
+              "next": 8239
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b75_7_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. audit warisan cukup terbuka untuk diperiksa.",
+              "why": "Kebenaran yang sampai ke pengadilan lebih kuat daripada kebenaran yang hanya diketahui.",
+              "next": 8059
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 20,
+              "integrity": -7,
+              "leadership": 0,
+              "flags": [
+                "s11_b75_7_close"
+              ],
+              "outcome": "Jalur ditutup. audit warisan menghilang, dan transparansi menjadi catatan yang tidak pernah selesai.",
+              "why": "Keputusan cepat tanpa proses adalah cara lain membiarkan kekuasaan menang.",
+              "end": "s11_a75_b7"
+            }
+          ]
+        }
+      ],
+      "next": 8239
+    },
+    {
+      "id": 8239,
+      "branch": true,
+      "after": 8051,
+      "act": 75,
+      "title": "Bank Terbuka",
+      "place": "Bank Warisan",
+      "time": "Hari 2517",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Mahkamah Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Bank Terbuka: bank yang terbuka",
+      "caseNote": "Cabang Bank Terbuka: kepercayaan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Bank Terbuka membuka bank yang terbuka. Di sini, setiap langkah memperbesar risiko terhadap kepercayaan."
+        },
+        {
+          "who": "bank_warisan",
+          "text": "Jalur ini bisa membuka bank yang terbuka, tetapi juga memperbesar kepercayaan."
+        },
+        {
+          "who": "amara",
+          "text": "Kita susuri bank yang terbuka sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Bawa seluruh bukti ke alur utama.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b75_8_merge"
+              ],
+              "outcome": "Seluruh bukti bank yang terbuka dibawa ke alur utama. Jaringan warisan mulai terlihat, dan kepercayaan mendapat perlindungan.",
+              "why": "Bukti yang lengkap memaksa kekuasaan menjelaskan dirinya.",
+              "next": 8059
+            },
+            {
+              "label": "Serahkan ke meja akhir dengan syarat perlindungan saksi.",
+              "points": 70,
+              "integrity": 1,
+              "leadership": 3,
+              "flags": [
+                "s11_b75_8_merge_deal"
+              ],
+              "outcome": "Berkas bank yang terbuka diserahkan ke meja akhir. Sebagian pelaku bekerja sama, tetapi kepercayaan menuntut jaminan yang mahal.",
+              "why": "Perlindungan saksi adalah bagian dari keadilan, bukan hadiah bagi pelaku.",
+              "next": 8059
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 20,
+              "integrity": -7,
+              "leadership": 0,
+              "flags": [
+                "s11_b75_8_close"
+              ],
+              "outcome": "Jalur ditutup. bank yang terbuka menghilang, dan kepercayaan menjadi catatan yang tidak pernah selesai.",
+              "why": "Keputusan cepat tanpa proses adalah cara lain membiarkan kekuasaan menang.",
+              "end": "s11_a75_b8"
+            }
+          ]
+        }
+      ],
+      "next": 8059
+    },
+    {
+      "id": 8240,
+      "branch": true,
+      "after": 8063,
+      "act": 76,
+      "title": "Buku Warisan",
+      "place": "Sekolah Warisan",
+      "time": "Hari 2554",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Bank Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Buku Warisan: buku warisan",
+      "caseNote": "Cabang Buku Warisan: kebebasan belajar.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Buku Warisan membuka buku warisan. Di sini, setiap langkah memperbesar risiko terhadap kebebasan belajar."
+        },
+        {
+          "who": "sekolah_warisan",
+          "text": "Jalur ini bisa membuka buku warisan, tetapi juga memperbesar kebebasan belajar."
+        },
+        {
+          "who": "sena",
+          "text": "Kita susuri buku warisan sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Turun ke akar buku warisan.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s11_b76_1_path"
+              ],
+              "outcome": "Jalur buku warisan terbuka. Kau menemukan bukti baru, tetapi kebebasan belajar ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan menghindari akibat.",
+              "next": 8241
+            },
+            {
+              "label": "Ikuti jalur buku warisan.",
+              "points": 75,
+              "integrity": 2,
+              "leadership": 3,
+              "flags": [
+                "s11_b76_1_path_b"
+              ],
+              "outcome": "Jalur kedua buku warisan terbuka. Bukti berbeda muncul, dan kebebasan belajar mulai menutup akses.",
+              "why": "Dua jalur bisa menuju tempat yang sama dengan risiko yang berbeda.",
+              "next": 8242
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_b76_1_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. buku warisan lolos, dan kebebasan belajar menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "s11_a76_b1"
+            }
+          ]
+        }
+      ],
+      "next": 8241
+    },
+    {
+      "id": 8241,
+      "branch": true,
+      "after": 8063,
+      "act": 76,
+      "title": "Kurikulum Protagonis",
+      "place": "Sekolah Warisan",
+      "time": "Hari 2555",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Bank Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Kurikulum Protagonis: kurikulum protagonis",
+      "caseNote": "Cabang Kurikulum Protagonis: masa depan murid.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Kurikulum Protagonis membuka kurikulum protagonis. Di sini, setiap langkah memperbesar risiko terhadap masa depan murid."
+        },
+        {
+          "who": "sekolah_warisan",
+          "text": "Jalur ini bisa membuka kurikulum protagonis, tetapi juga memperbesar masa depan murid."
+        },
+        {
+          "who": "sena",
+          "text": "Kita susuri kurikulum protagonis sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Masuk lebih dalam ke kurikulum protagonis.",
+              "points": 85,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "s11_b76_2_path_deep"
+              ],
+              "outcome": "Kau masuk lebih dalam ke kurikulum protagonis. Bukti bertambah, tetapi masa depan murid kini tahu kau berada di dalam.",
+              "why": "Kedalaman tanpa rencana keluar hanya menambah sandera.",
+              "next": 8243
+            },
+            {
+              "label": "Gabung ke jalur kedua.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b76_2_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur kedua. Dua tim menyatukan bukti tentang kurikulum protagonis.",
+              "why": "Cabang yang bertemu kembali bukan kegagalan; ia cara membagi risiko.",
+              "next": 8242
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b76_2_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. kurikulum protagonis melemah, tetapi belum terbongkar sepenuhnya.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 8066
+            },
+            {
+              "label": "Tutup jalur dan selamatkan saksi.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b76_2_close"
+              ],
+              "outcome": "Jalur ditutup untuk menyelamatkan saksi. kurikulum protagonis tetap hidup, dan masa depan murid membayar harganya.",
+              "why": "Menyelamatkan satu nyawa kadang berarti membiarkan satu jaringan berjalan.",
+              "end": "s11_a76_b2"
+            }
+          ]
+        }
+      ],
+      "next": 8242
+    },
+    {
+      "id": 8242,
+      "branch": true,
+      "after": 8063,
+      "act": 76,
+      "title": "Guru Warisan",
+      "place": "Sekolah Warisan",
+      "time": "Hari 2556",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Bank Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Guru Warisan: guru warisan",
+      "caseNote": "Cabang Guru Warisan: keselamatan guru.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Guru Warisan membuka guru warisan. Di sini, setiap langkah memperbesar risiko terhadap keselamatan guru."
+        },
+        {
+          "who": "sekolah_warisan",
+          "text": "Jalur ini bisa membuka guru warisan, tetapi juga memperbesar keselamatan guru."
+        },
+        {
+          "who": "sena",
+          "text": "Kita susuri guru warisan sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Ikuti jalur dalam ke guru warisan.",
+              "points": 85,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "s11_b76_3_path_deep"
+              ],
+              "outcome": "Jalur dalam guru warisan terbuka. Kau menemukan hubungan dengan perkara lama, tetapi keselamatan guru menjadi sasaran.",
+              "why": "Setiap jaringan besar dimulai dari satu nama yang tampak kecil.",
+              "next": 8244
+            },
+            {
+              "label": "Gabung ke jalur pertama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b76_3_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur pertama. Tim pertama sudah menandai guru warisan, dan keselamatan guru kini diawasi bersama.",
+              "why": "Dua jalur yang bertemu bisa saling mengoreksi.",
+              "next": 8243
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b76_3_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. guru warisan kehilangan sebagian perlindungan.",
+              "why": "Bukti yang tidak sampai ke pengadilan hanya menjadi cerita.",
+              "next": 8067
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b76_3_close"
+              ],
+              "outcome": "Jalur ditutup. guru warisan berpindah tangan, dan keselamatan guru menjadi korban berikutnya.",
+              "why": "Keputusan cepat tanpa proses meninggalkan luka yang lebih lama.",
+              "end": "s11_a76_b3"
+            }
+          ]
+        }
+      ],
+      "next": 8243
+    },
+    {
+      "id": 8243,
+      "branch": true,
+      "after": 8063,
+      "act": 76,
+      "title": "Museum Pahlawan",
+      "place": "Sekolah Warisan",
+      "time": "Hari 2557",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Bank Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Museum Pahlawan: museum pahlawan",
+      "caseNote": "Cabang Museum Pahlawan: ingatan publik.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Museum Pahlawan membuka museum pahlawan. Di sini, setiap langkah memperbesar risiko terhadap ingatan publik."
+        },
+        {
+          "who": "sekolah_warisan",
+          "text": "Jalur ini bisa membuka museum pahlawan, tetapi juga memperbesar ingatan publik."
+        },
+        {
+          "who": "sena",
+          "text": "Kita susuri museum pahlawan sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke lapis ketiga museum pahlawan.",
+              "points": 90,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b76_4_path_deep"
+              ],
+              "outcome": "Kau mencapai lapis ketiga museum pahlawan. Dokumen menunjukkan hubungan dengan dewan warisan.",
+              "why": "Semakin dalam kau masuk, semakin jelas bahwa banyak pelaku hanya menjalankan peran.",
+              "next": 8245
+            },
+            {
+              "label": "Gabung ke jalur pendamping.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b76_4_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur pendamping. Dua tim mengunci museum pahlawan dari dua sisi.",
+              "why": "Cabang yang saling terhubung mempersulit lawan menutup semua pintu.",
+              "next": 8244
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b76_4_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. museum pahlawan cukup lemah untuk diperiksa, tetapi belum diadili.",
+              "why": "Membawa bukti ke alur utama adalah cara menjaga cerita tetap bisa dipertanggungjawabkan.",
+              "next": 8068
+            },
+            {
+              "label": "Tutup jalur dan lindungi informan.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b76_4_close"
+              ],
+              "outcome": "Jalur ditutup untuk melindungi informan. museum pahlawan tetap berjalan, dan ingatan publik menanggung akibatnya.",
+              "why": "Perlindungan tanpa keadilan hanya memindahkan bahaya.",
+              "end": "s11_a76_b4"
+            }
+          ]
+        }
+      ],
+      "next": 8244
+    },
+    {
+      "id": 8244,
+      "branch": true,
+      "after": 8063,
+      "act": 76,
+      "title": "Ujian Kesetiaan",
+      "place": "Sekolah Warisan",
+      "time": "Hari 2558",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Bank Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Ujian Kesetiaan: ujian kesetiaan",
+      "caseNote": "Cabang Ujian Kesetiaan: kebebasan berpikir.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Ujian Kesetiaan membuka ujian kesetiaan. Di sini, setiap langkah memperbesar risiko terhadap kebebasan berpikir."
+        },
+        {
+          "who": "sekolah_warisan",
+          "text": "Jalur ini bisa membuka ujian kesetiaan, tetapi juga memperbesar kebebasan berpikir."
+        },
+        {
+          "who": "sena",
+          "text": "Kita susuri ujian kesetiaan sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke lapis keempat ujian kesetiaan.",
+              "points": 90,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b76_5_path_deep"
+              ],
+              "outcome": "Kau mencapai lapis keempat ujian kesetiaan. Bukti terakhir menunjukkan pusat yang mengatur semua cabang.",
+              "why": "Pusat tidak selalu berbentuk ruangan; kadang ia hanya pola yang mengulang.",
+              "next": 8246
+            },
+            {
+              "label": "Gabung ke jalur ketiga.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b76_5_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur ketiga. Tim ketiga sudah memetakan ujian kesetiaan.",
+              "why": "Jalur yang bertemu kembali membuat kesaksian saling menguatkan.",
+              "next": 8245
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b76_5_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. ujian kesetiaan terbuka sebagian, dan kebebasan berpikir mulai pulih.",
+              "why": "Keadilan yang lambat masih lebih baik daripada pembalasan yang cepat.",
+              "next": 8069
+            },
+            {
+              "label": "Tutup jalur dan selamatkan saksi.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b76_5_close"
+              ],
+              "outcome": "Jalur ditutup untuk menyelamatkan saksi. ujian kesetiaan lolos, dan kebebasan berpikir tetap terancam.",
+              "why": "Menyelamatkan saksi adalah kewajiban; membiarkan pelaku bebas adalah harga yang harus dicatat.",
+              "end": "s11_a76_b5"
+            }
+          ]
+        }
+      ],
+      "next": 8245
+    },
+    {
+      "id": 8245,
+      "branch": true,
+      "after": 8063,
+      "act": 76,
+      "title": "Perpustakaan Tertutup",
+      "place": "Sekolah Warisan",
+      "time": "Hari 2559",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Bank Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Perpustakaan Tertutup: perpustakaan tertutup",
+      "caseNote": "Cabang Perpustakaan Tertutup: akses pengetahuan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Perpustakaan Tertutup membuka perpustakaan tertutup. Di sini, setiap langkah memperbesar risiko terhadap akses pengetahuan."
+        },
+        {
+          "who": "sekolah_warisan",
+          "text": "Jalur ini bisa membuka perpustakaan tertutup, tetapi juga memperbesar akses pengetahuan."
+        },
+        {
+          "who": "sena",
+          "text": "Kita susuri perpustakaan tertutup sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke lapis kelima perpustakaan tertutup.",
+              "points": 95,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b76_6_path_deep"
+              ],
+              "outcome": "Kau mencapai lapis kelima perpustakaan tertutup. Di baliknya ada meja yang tidak pernah muncul di berita.",
+              "why": "Meja terakhir biasanya bukan tempat keputusan; ia tempat keputusan disembunyikan.",
+              "next": 8247
+            },
+            {
+              "label": "Gabung ke jalur keempat.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b76_6_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur keempat. Dua tim menutup perpustakaan tertutup dari dua arah.",
+              "why": "Cabang yang saling terhubung mempersulit lawan menutup semua pintu.",
+              "next": 8246
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b76_6_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. perpustakaan tertutup kehilangan perlindungan, tetapi belum menyerah.",
+              "why": "Membawa bukti ke alur utama adalah cara menjaga cerita tetap bisa dipertanggungjawabkan.",
+              "next": 8070
+            },
+            {
+              "label": "Tutup jalur dan lindungi informan.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b76_6_close"
+              ],
+              "outcome": "Jalur ditutup untuk melindungi informan. perpustakaan tertutup tetap berjalan, dan akses pengetahuan menanggung akibatnya.",
+              "why": "Perlindungan tanpa keadilan hanya memindahkan bahaya.",
+              "end": "s11_a76_b6"
+            }
+          ]
+        }
+      ],
+      "next": 8246
+    },
+    {
+      "id": 8246,
+      "branch": true,
+      "after": 8063,
+      "act": 76,
+      "title": "Murid yang Bertanya",
+      "place": "Sekolah Warisan",
+      "time": "Hari 2560",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Bank Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Murid yang Bertanya: murid yang bertanya",
+      "caseNote": "Cabang Murid yang Bertanya: masa depan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Murid yang Bertanya membuka murid yang bertanya. Di sini, setiap langkah memperbesar risiko terhadap masa depan."
+        },
+        {
+          "who": "sekolah_warisan",
+          "text": "Jalur ini bisa membuka murid yang bertanya, tetapi juga memperbesar masa depan."
+        },
+        {
+          "who": "sena",
+          "text": "Kita susuri murid yang bertanya sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke meja akhir murid yang bertanya.",
+              "points": 95,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b76_7_path_deep"
+              ],
+              "outcome": "Kau mencapai meja akhir murid yang bertanya. Semua jalur bertemu di satu keputusan yang tidak bisa diwakilkan.",
+              "why": "Meja akhir tidak menjawab; ia hanya memperlihatkan siapa yang berani memilih.",
+              "next": 8247
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b76_7_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. murid yang bertanya cukup terbuka untuk diperiksa.",
+              "why": "Kebenaran yang sampai ke pengadilan lebih kuat daripada kebenaran yang hanya diketahui.",
+              "next": 8071
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 20,
+              "integrity": -7,
+              "leadership": 0,
+              "flags": [
+                "s11_b76_7_close"
+              ],
+              "outcome": "Jalur ditutup. murid yang bertanya menghilang, dan masa depan menjadi catatan yang tidak pernah selesai.",
+              "why": "Keputusan cepat tanpa proses adalah cara lain membiarkan kekuasaan menang.",
+              "end": "s11_a76_b7"
+            }
+          ]
+        }
+      ],
+      "next": 8247
+    },
+    {
+      "id": 8247,
+      "branch": true,
+      "after": 8063,
+      "act": 76,
+      "title": "Sekolah Terbuka",
+      "place": "Sekolah Warisan",
+      "time": "Hari 2561",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Bank Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Sekolah Terbuka: sekolah yang terbuka",
+      "caseNote": "Cabang Sekolah Terbuka: generasi baru.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Sekolah Terbuka membuka sekolah yang terbuka. Di sini, setiap langkah memperbesar risiko terhadap generasi baru."
+        },
+        {
+          "who": "sekolah_warisan",
+          "text": "Jalur ini bisa membuka sekolah yang terbuka, tetapi juga memperbesar generasi baru."
+        },
+        {
+          "who": "sena",
+          "text": "Kita susuri sekolah yang terbuka sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Bawa seluruh bukti ke alur utama.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b76_8_merge"
+              ],
+              "outcome": "Seluruh bukti sekolah yang terbuka dibawa ke alur utama. Jaringan warisan mulai terlihat, dan generasi baru mendapat perlindungan.",
+              "why": "Bukti yang lengkap memaksa kekuasaan menjelaskan dirinya.",
+              "next": 8071
+            },
+            {
+              "label": "Serahkan ke meja akhir dengan syarat perlindungan saksi.",
+              "points": 70,
+              "integrity": 1,
+              "leadership": 3,
+              "flags": [
+                "s11_b76_8_merge_deal"
+              ],
+              "outcome": "Berkas sekolah yang terbuka diserahkan ke meja akhir. Sebagian pelaku bekerja sama, tetapi generasi baru menuntut jaminan yang mahal.",
+              "why": "Perlindungan saksi adalah bagian dari keadilan, bukan hadiah bagi pelaku.",
+              "next": 8071
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 20,
+              "integrity": -7,
+              "leadership": 0,
+              "flags": [
+                "s11_b76_8_close"
+              ],
+              "outcome": "Jalur ditutup. sekolah yang terbuka menghilang, dan generasi baru menjadi catatan yang tidak pernah selesai.",
+              "why": "Keputusan cepat tanpa proses adalah cara lain membiarkan kekuasaan menang.",
+              "end": "s11_a76_b8"
+            }
+          ]
+        }
+      ],
+      "next": 8071
+    },
+    {
+      "id": 8248,
+      "branch": true,
+      "after": 8075,
+      "act": 77,
+      "title": "Berita Warisan",
+      "place": "Ruang Berita",
+      "time": "Hari 2598",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Sekolah Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Berita Warisan: berita warisan",
+      "caseNote": "Cabang Berita Warisan: kebenaran publik.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Berita Warisan membuka berita warisan. Di sini, setiap langkah memperbesar risiko terhadap kebenaran publik."
+        },
+        {
+          "who": "media_warisan",
+          "text": "Jalur ini bisa membuka berita warisan, tetapi juga memperbesar kebenaran publik."
+        },
+        {
+          "who": "nara",
+          "text": "Kita susuri berita warisan sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Turun ke akar berita warisan.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s11_b77_1_path"
+              ],
+              "outcome": "Jalur berita warisan terbuka. Kau menemukan bukti baru, tetapi kebenaran publik ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan menghindari akibat.",
+              "next": 8249
+            },
+            {
+              "label": "Ikuti jalur berita warisan.",
+              "points": 75,
+              "integrity": 2,
+              "leadership": 3,
+              "flags": [
+                "s11_b77_1_path_b"
+              ],
+              "outcome": "Jalur kedua berita warisan terbuka. Bukti berbeda muncul, dan kebenaran publik mulai menutup akses.",
+              "why": "Dua jalur bisa menuju tempat yang sama dengan risiko yang berbeda.",
+              "next": 8250
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_b77_1_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. berita warisan lolos, dan kebenaran publik menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "s11_a77_b1"
+            }
+          ]
+        }
+      ],
+      "next": 8249
+    },
+    {
+      "id": 8249,
+      "branch": true,
+      "after": 8075,
+      "act": 77,
+      "title": "Narasi Pahlawan",
+      "place": "Ruang Berita",
+      "time": "Hari 2599",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Sekolah Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Narasi Pahlawan: narasi pahlawan",
+      "caseNote": "Cabang Narasi Pahlawan: opini publik.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Narasi Pahlawan membuka narasi pahlawan. Di sini, setiap langkah memperbesar risiko terhadap opini publik."
+        },
+        {
+          "who": "media_warisan",
+          "text": "Jalur ini bisa membuka narasi pahlawan, tetapi juga memperbesar opini publik."
+        },
+        {
+          "who": "nara",
+          "text": "Kita susuri narasi pahlawan sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Masuk lebih dalam ke narasi pahlawan.",
+              "points": 85,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "s11_b77_2_path_deep"
+              ],
+              "outcome": "Kau masuk lebih dalam ke narasi pahlawan. Bukti bertambah, tetapi opini publik kini tahu kau berada di dalam.",
+              "why": "Kedalaman tanpa rencana keluar hanya menambah sandera.",
+              "next": 8251
+            },
+            {
+              "label": "Gabung ke jalur kedua.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b77_2_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur kedua. Dua tim menyatukan bukti tentang narasi pahlawan.",
+              "why": "Cabang yang bertemu kembali bukan kegagalan; ia cara membagi risiko.",
+              "next": 8250
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b77_2_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. narasi pahlawan melemah, tetapi belum terbongkar sepenuhnya.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 8078
+            },
+            {
+              "label": "Tutup jalur dan selamatkan saksi.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b77_2_close"
+              ],
+              "outcome": "Jalur ditutup untuk menyelamatkan saksi. narasi pahlawan tetap hidup, dan opini publik membayar harganya.",
+              "why": "Menyelamatkan satu nyawa kadang berarti membiarkan satu jaringan berjalan.",
+              "end": "s11_a77_b2"
+            }
+          ]
+        }
+      ],
+      "next": 8250
+    },
+    {
+      "id": 8250,
+      "branch": true,
+      "after": 8075,
+      "act": 77,
+      "title": "Kritik Terlarang",
+      "place": "Ruang Berita",
+      "time": "Hari 2600",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Sekolah Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Kritik Terlarang: kritik terlarang",
+      "caseNote": "Cabang Kritik Terlarang: kebebasan pers.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Kritik Terlarang membuka kritik terlarang. Di sini, setiap langkah memperbesar risiko terhadap kebebasan pers."
+        },
+        {
+          "who": "media_warisan",
+          "text": "Jalur ini bisa membuka kritik terlarang, tetapi juga memperbesar kebebasan pers."
+        },
+        {
+          "who": "nara",
+          "text": "Kita susuri kritik terlarang sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Ikuti jalur dalam ke kritik terlarang.",
+              "points": 85,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "s11_b77_3_path_deep"
+              ],
+              "outcome": "Jalur dalam kritik terlarang terbuka. Kau menemukan hubungan dengan perkara lama, tetapi kebebasan pers menjadi sasaran.",
+              "why": "Setiap jaringan besar dimulai dari satu nama yang tampak kecil.",
+              "next": 8252
+            },
+            {
+              "label": "Gabung ke jalur pertama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b77_3_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur pertama. Tim pertama sudah menandai kritik terlarang, dan kebebasan pers kini diawasi bersama.",
+              "why": "Dua jalur yang bertemu bisa saling mengoreksi.",
+              "next": 8251
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b77_3_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. kritik terlarang kehilangan sebagian perlindungan.",
+              "why": "Bukti yang tidak sampai ke pengadilan hanya menjadi cerita.",
+              "next": 8079
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b77_3_close"
+              ],
+              "outcome": "Jalur ditutup. kritik terlarang berpindah tangan, dan kebebasan pers menjadi korban berikutnya.",
+              "why": "Keputusan cepat tanpa proses meninggalkan luka yang lebih lama.",
+              "end": "s11_a77_b3"
+            }
+          ]
+        }
+      ],
+      "next": 8251
+    },
+    {
+      "id": 8251,
+      "branch": true,
+      "after": 8075,
+      "act": 77,
+      "title": "Bot Warisan",
+      "place": "Ruang Berita",
+      "time": "Hari 2601",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Sekolah Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Bot Warisan: bot warisan",
+      "caseNote": "Cabang Bot Warisan: percakapan warga.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Bot Warisan membuka bot warisan. Di sini, setiap langkah memperbesar risiko terhadap percakapan warga."
+        },
+        {
+          "who": "media_warisan",
+          "text": "Jalur ini bisa membuka bot warisan, tetapi juga memperbesar percakapan warga."
+        },
+        {
+          "who": "nara",
+          "text": "Kita susuri bot warisan sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke lapis ketiga bot warisan.",
+              "points": 90,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b77_4_path_deep"
+              ],
+              "outcome": "Kau mencapai lapis ketiga bot warisan. Dokumen menunjukkan hubungan dengan dewan warisan.",
+              "why": "Semakin dalam kau masuk, semakin jelas bahwa banyak pelaku hanya menjalankan peran.",
+              "next": 8253
+            },
+            {
+              "label": "Gabung ke jalur pendamping.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b77_4_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur pendamping. Dua tim mengunci bot warisan dari dua sisi.",
+              "why": "Cabang yang saling terhubung mempersulit lawan menutup semua pintu.",
+              "next": 8252
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b77_4_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. bot warisan cukup lemah untuk diperiksa, tetapi belum diadili.",
+              "why": "Membawa bukti ke alur utama adalah cara menjaga cerita tetap bisa dipertanggungjawabkan.",
+              "next": 8080
+            },
+            {
+              "label": "Tutup jalur dan lindungi informan.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b77_4_close"
+              ],
+              "outcome": "Jalur ditutup untuk melindungi informan. bot warisan tetap berjalan, dan percakapan warga menanggung akibatnya.",
+              "why": "Perlindungan tanpa keadilan hanya memindahkan bahaya.",
+              "end": "s11_a77_b4"
+            }
+          ]
+        }
+      ],
+      "next": 8252
+    },
+    {
+      "id": 8252,
+      "branch": true,
+      "after": 8075,
+      "act": 77,
+      "title": "Sensor Lembut",
+      "place": "Ruang Berita",
+      "time": "Hari 2602",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Sekolah Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Sensor Lembut: sensor lembut",
+      "caseNote": "Cabang Sensor Lembut: kebebasan bicara.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Sensor Lembut membuka sensor lembut. Di sini, setiap langkah memperbesar risiko terhadap kebebasan bicara."
+        },
+        {
+          "who": "media_warisan",
+          "text": "Jalur ini bisa membuka sensor lembut, tetapi juga memperbesar kebebasan bicara."
+        },
+        {
+          "who": "nara",
+          "text": "Kita susuri sensor lembut sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke lapis keempat sensor lembut.",
+              "points": 90,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b77_5_path_deep"
+              ],
+              "outcome": "Kau mencapai lapis keempat sensor lembut. Bukti terakhir menunjukkan pusat yang mengatur semua cabang.",
+              "why": "Pusat tidak selalu berbentuk ruangan; kadang ia hanya pola yang mengulang.",
+              "next": 8254
+            },
+            {
+              "label": "Gabung ke jalur ketiga.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b77_5_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur ketiga. Tim ketiga sudah memetakan sensor lembut.",
+              "why": "Jalur yang bertemu kembali membuat kesaksian saling menguatkan.",
+              "next": 8253
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b77_5_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. sensor lembut terbuka sebagian, dan kebebasan bicara mulai pulih.",
+              "why": "Keadilan yang lambat masih lebih baik daripada pembalasan yang cepat.",
+              "next": 8081
+            },
+            {
+              "label": "Tutup jalur dan selamatkan saksi.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b77_5_close"
+              ],
+              "outcome": "Jalur ditutup untuk menyelamatkan saksi. sensor lembut lolos, dan kebebasan bicara tetap terancam.",
+              "why": "Menyelamatkan saksi adalah kewajiban; membiarkan pelaku bebas adalah harga yang harus dicatat.",
+              "end": "s11_a77_b5"
+            }
+          ]
+        }
+      ],
+      "next": 8253
+    },
+    {
+      "id": 8253,
+      "branch": true,
+      "after": 8075,
+      "act": 77,
+      "title": "Jurnalis Oposisi",
+      "place": "Ruang Berita",
+      "time": "Hari 2603",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Sekolah Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Jurnalis Oposisi: jurnalis oposisi",
+      "caseNote": "Cabang Jurnalis Oposisi: kebebasan pers.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Jurnalis Oposisi membuka jurnalis oposisi. Di sini, setiap langkah memperbesar risiko terhadap kebebasan pers."
+        },
+        {
+          "who": "media_warisan",
+          "text": "Jalur ini bisa membuka jurnalis oposisi, tetapi juga memperbesar kebebasan pers."
+        },
+        {
+          "who": "nara",
+          "text": "Kita susuri jurnalis oposisi sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke lapis kelima jurnalis oposisi.",
+              "points": 95,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b77_6_path_deep"
+              ],
+              "outcome": "Kau mencapai lapis kelima jurnalis oposisi. Di baliknya ada meja yang tidak pernah muncul di berita.",
+              "why": "Meja terakhir biasanya bukan tempat keputusan; ia tempat keputusan disembunyikan.",
+              "next": 8255
+            },
+            {
+              "label": "Gabung ke jalur keempat.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b77_6_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur keempat. Dua tim menutup jurnalis oposisi dari dua arah.",
+              "why": "Cabang yang saling terhubung mempersulit lawan menutup semua pintu.",
+              "next": 8254
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b77_6_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. jurnalis oposisi kehilangan perlindungan, tetapi belum menyerah.",
+              "why": "Membawa bukti ke alur utama adalah cara menjaga cerita tetap bisa dipertanggungjawabkan.",
+              "next": 8082
+            },
+            {
+              "label": "Tutup jalur dan lindungi informan.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b77_6_close"
+              ],
+              "outcome": "Jalur ditutup untuk melindungi informan. jurnalis oposisi tetap berjalan, dan kebebasan pers menanggung akibatnya.",
+              "why": "Perlindungan tanpa keadilan hanya memindahkan bahaya.",
+              "end": "s11_a77_b6"
+            }
+          ]
+        }
+      ],
+      "next": 8254
+    },
+    {
+      "id": 8254,
+      "branch": true,
+      "after": 8075,
+      "act": 77,
+      "title": "Media Rakyat",
+      "place": "Ruang Berita",
+      "time": "Hari 2604",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Sekolah Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Media Rakyat: media rakyat",
+      "caseNote": "Cabang Media Rakyat: suara lokal.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Media Rakyat membuka media rakyat. Di sini, setiap langkah memperbesar risiko terhadap suara lokal."
+        },
+        {
+          "who": "media_warisan",
+          "text": "Jalur ini bisa membuka media rakyat, tetapi juga memperbesar suara lokal."
+        },
+        {
+          "who": "nara",
+          "text": "Kita susuri media rakyat sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke meja akhir media rakyat.",
+              "points": 95,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b77_7_path_deep"
+              ],
+              "outcome": "Kau mencapai meja akhir media rakyat. Semua jalur bertemu di satu keputusan yang tidak bisa diwakilkan.",
+              "why": "Meja akhir tidak menjawab; ia hanya memperlihatkan siapa yang berani memilih.",
+              "next": 8255
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b77_7_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. media rakyat cukup terbuka untuk diperiksa.",
+              "why": "Kebenaran yang sampai ke pengadilan lebih kuat daripada kebenaran yang hanya diketahui.",
+              "next": 8083
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 20,
+              "integrity": -7,
+              "leadership": 0,
+              "flags": [
+                "s11_b77_7_close"
+              ],
+              "outcome": "Jalur ditutup. media rakyat menghilang, dan suara lokal menjadi catatan yang tidak pernah selesai.",
+              "why": "Keputusan cepat tanpa proses adalah cara lain membiarkan kekuasaan menang.",
+              "end": "s11_a77_b7"
+            }
+          ]
+        }
+      ],
+      "next": 8255
+    },
+    {
+      "id": 8255,
+      "branch": true,
+      "after": 8075,
+      "act": 77,
+      "title": "Informasi Terbuka",
+      "place": "Ruang Berita",
+      "time": "Hari 2605",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penjaga Sekolah Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Informasi Terbuka: informasi terbuka",
+      "caseNote": "Cabang Informasi Terbuka: demokrasi.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Informasi Terbuka membuka informasi terbuka. Di sini, setiap langkah memperbesar risiko terhadap demokrasi."
+        },
+        {
+          "who": "media_warisan",
+          "text": "Jalur ini bisa membuka informasi terbuka, tetapi juga memperbesar demokrasi."
+        },
+        {
+          "who": "nara",
+          "text": "Kita susuri informasi terbuka sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Bawa seluruh bukti ke alur utama.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b77_8_merge"
+              ],
+              "outcome": "Seluruh bukti informasi terbuka dibawa ke alur utama. Jaringan warisan mulai terlihat, dan demokrasi mendapat perlindungan.",
+              "why": "Bukti yang lengkap memaksa kekuasaan menjelaskan dirinya.",
+              "next": 8083
+            },
+            {
+              "label": "Serahkan ke meja akhir dengan syarat perlindungan saksi.",
+              "points": 70,
+              "integrity": 1,
+              "leadership": 3,
+              "flags": [
+                "s11_b77_8_merge_deal"
+              ],
+              "outcome": "Berkas informasi terbuka diserahkan ke meja akhir. Sebagian pelaku bekerja sama, tetapi demokrasi menuntut jaminan yang mahal.",
+              "why": "Perlindungan saksi adalah bagian dari keadilan, bukan hadiah bagi pelaku.",
+              "next": 8083
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 20,
+              "integrity": -7,
+              "leadership": 0,
+              "flags": [
+                "s11_b77_8_close"
+              ],
+              "outcome": "Jalur ditutup. informasi terbuka menghilang, dan demokrasi menjadi catatan yang tidak pernah selesai.",
+              "why": "Keputusan cepat tanpa proses adalah cara lain membiarkan kekuasaan menang.",
+              "end": "s11_a77_b8"
+            }
+          ]
+        }
+      ],
+      "next": 8083
+    },
+    {
+      "id": 8256,
+      "branch": true,
+      "after": 8087,
+      "act": 78,
+      "title": "Darurat Permanen",
+      "place": "Pos Darurat",
+      "time": "Hari 2642",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Media Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Darurat Permanen: darurat permanen",
+      "caseNote": "Cabang Darurat Permanen: kebebasan sipil.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Darurat Permanen membuka darurat permanen. Di sini, setiap langkah memperbesar risiko terhadap kebebasan sipil."
+        },
+        {
+          "who": "darurat_warisan",
+          "text": "Jalur ini bisa membuka darurat permanen, tetapi juga memperbesar kebebasan sipil."
+        },
+        {
+          "who": "sari_pasar",
+          "text": "Kita susuri darurat permanen sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Turun ke akar darurat permanen.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s11_b78_1_path"
+              ],
+              "outcome": "Jalur darurat permanen terbuka. Kau menemukan bukti baru, tetapi kebebasan sipil ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan menghindari akibat.",
+              "next": 8257
+            },
+            {
+              "label": "Ikuti jalur darurat permanen.",
+              "points": 75,
+              "integrity": 2,
+              "leadership": 3,
+              "flags": [
+                "s11_b78_1_path_b"
+              ],
+              "outcome": "Jalur kedua darurat permanen terbuka. Bukti berbeda muncul, dan kebebasan sipil mulai menutup akses.",
+              "why": "Dua jalur bisa menuju tempat yang sama dengan risiko yang berbeda.",
+              "next": 8258
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_b78_1_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. darurat permanen lolos, dan kebebasan sipil menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "s11_a78_b1"
+            }
+          ]
+        }
+      ],
+      "next": 8257
+    },
+    {
+      "id": 8257,
+      "branch": true,
+      "after": 8087,
+      "act": 78,
+      "title": "Banjir Warisan",
+      "place": "Pos Darurat",
+      "time": "Hari 2643",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Media Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Banjir Warisan: banjir warisan",
+      "caseNote": "Cabang Banjir Warisan: warga kota.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Banjir Warisan membuka banjir warisan. Di sini, setiap langkah memperbesar risiko terhadap warga kota."
+        },
+        {
+          "who": "darurat_warisan",
+          "text": "Jalur ini bisa membuka banjir warisan, tetapi juga memperbesar warga kota."
+        },
+        {
+          "who": "sari_pasar",
+          "text": "Kita susuri banjir warisan sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Masuk lebih dalam ke banjir warisan.",
+              "points": 85,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "s11_b78_2_path_deep"
+              ],
+              "outcome": "Kau masuk lebih dalam ke banjir warisan. Bukti bertambah, tetapi warga kota kini tahu kau berada di dalam.",
+              "why": "Kedalaman tanpa rencana keluar hanya menambah sandera.",
+              "next": 8259
+            },
+            {
+              "label": "Gabung ke jalur kedua.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b78_2_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur kedua. Dua tim menyatukan bukti tentang banjir warisan.",
+              "why": "Cabang yang bertemu kembali bukan kegagalan; ia cara membagi risiko.",
+              "next": 8258
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b78_2_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. banjir warisan melemah, tetapi belum terbongkar sepenuhnya.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 8090
+            },
+            {
+              "label": "Tutup jalur dan selamatkan saksi.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b78_2_close"
+              ],
+              "outcome": "Jalur ditutup untuk menyelamatkan saksi. banjir warisan tetap hidup, dan warga kota membayar harganya.",
+              "why": "Menyelamatkan satu nyawa kadang berarti membiarkan satu jaringan berjalan.",
+              "end": "s11_a78_b2"
+            }
+          ]
+        }
+      ],
+      "next": 8258
+    },
+    {
+      "id": 8258,
+      "branch": true,
+      "after": 8087,
+      "act": 78,
+      "title": "Kekeringan Warisan",
+      "place": "Pos Darurat",
+      "time": "Hari 2644",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Media Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Kekeringan Warisan: kekeringan warisan",
+      "caseNote": "Cabang Kekeringan Warisan: petani.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Kekeringan Warisan membuka kekeringan warisan. Di sini, setiap langkah memperbesar risiko terhadap petani."
+        },
+        {
+          "who": "darurat_warisan",
+          "text": "Jalur ini bisa membuka kekeringan warisan, tetapi juga memperbesar petani."
+        },
+        {
+          "who": "sari_pasar",
+          "text": "Kita susuri kekeringan warisan sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Ikuti jalur dalam ke kekeringan warisan.",
+              "points": 85,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "s11_b78_3_path_deep"
+              ],
+              "outcome": "Jalur dalam kekeringan warisan terbuka. Kau menemukan hubungan dengan perkara lama, tetapi petani menjadi sasaran.",
+              "why": "Setiap jaringan besar dimulai dari satu nama yang tampak kecil.",
+              "next": 8260
+            },
+            {
+              "label": "Gabung ke jalur pertama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b78_3_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur pertama. Tim pertama sudah menandai kekeringan warisan, dan petani kini diawasi bersama.",
+              "why": "Dua jalur yang bertemu bisa saling mengoreksi.",
+              "next": 8259
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b78_3_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. kekeringan warisan kehilangan sebagian perlindungan.",
+              "why": "Bukti yang tidak sampai ke pengadilan hanya menjadi cerita.",
+              "next": 8091
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b78_3_close"
+              ],
+              "outcome": "Jalur ditutup. kekeringan warisan berpindah tangan, dan petani menjadi korban berikutnya.",
+              "why": "Keputusan cepat tanpa proses meninggalkan luka yang lebih lama.",
+              "end": "s11_a78_b3"
+            }
+          ]
+        }
+      ],
+      "next": 8259
+    },
+    {
+      "id": 8259,
+      "branch": true,
+      "after": 8087,
+      "act": 78,
+      "title": "Pangan Warisan",
+      "place": "Pos Darurat",
+      "time": "Hari 2645",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Media Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Pangan Warisan: pangan warisan",
+      "caseNote": "Cabang Pangan Warisan: anak dan lansia.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Pangan Warisan membuka pangan warisan. Di sini, setiap langkah memperbesar risiko terhadap anak dan lansia."
+        },
+        {
+          "who": "darurat_warisan",
+          "text": "Jalur ini bisa membuka pangan warisan, tetapi juga memperbesar anak dan lansia."
+        },
+        {
+          "who": "sari_pasar",
+          "text": "Kita susuri pangan warisan sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke lapis ketiga pangan warisan.",
+              "points": 90,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b78_4_path_deep"
+              ],
+              "outcome": "Kau mencapai lapis ketiga pangan warisan. Dokumen menunjukkan hubungan dengan dewan warisan.",
+              "why": "Semakin dalam kau masuk, semakin jelas bahwa banyak pelaku hanya menjalankan peran.",
+              "next": 8261
+            },
+            {
+              "label": "Gabung ke jalur pendamping.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b78_4_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur pendamping. Dua tim mengunci pangan warisan dari dua sisi.",
+              "why": "Cabang yang saling terhubung mempersulit lawan menutup semua pintu.",
+              "next": 8260
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b78_4_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. pangan warisan cukup lemah untuk diperiksa, tetapi belum diadili.",
+              "why": "Membawa bukti ke alur utama adalah cara menjaga cerita tetap bisa dipertanggungjawabkan.",
+              "next": 8092
+            },
+            {
+              "label": "Tutup jalur dan lindungi informan.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b78_4_close"
+              ],
+              "outcome": "Jalur ditutup untuk melindungi informan. pangan warisan tetap berjalan, dan anak dan lansia menanggung akibatnya.",
+              "why": "Perlindungan tanpa keadilan hanya memindahkan bahaya.",
+              "end": "s11_a78_b4"
+            }
+          ]
+        }
+      ],
+      "next": 8260
+    },
+    {
+      "id": 8260,
+      "branch": true,
+      "after": 8087,
+      "act": 78,
+      "title": "Relokasi Warisan",
+      "place": "Pos Darurat",
+      "time": "Hari 2646",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Media Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Relokasi Warisan: relokasi warisan",
+      "caseNote": "Cabang Relokasi Warisan: tanah adat.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Relokasi Warisan membuka relokasi warisan. Di sini, setiap langkah memperbesar risiko terhadap tanah adat."
+        },
+        {
+          "who": "darurat_warisan",
+          "text": "Jalur ini bisa membuka relokasi warisan, tetapi juga memperbesar tanah adat."
+        },
+        {
+          "who": "sari_pasar",
+          "text": "Kita susuri relokasi warisan sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke lapis keempat relokasi warisan.",
+              "points": 90,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b78_5_path_deep"
+              ],
+              "outcome": "Kau mencapai lapis keempat relokasi warisan. Bukti terakhir menunjukkan pusat yang mengatur semua cabang.",
+              "why": "Pusat tidak selalu berbentuk ruangan; kadang ia hanya pola yang mengulang.",
+              "next": 8262
+            },
+            {
+              "label": "Gabung ke jalur ketiga.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b78_5_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur ketiga. Tim ketiga sudah memetakan relokasi warisan.",
+              "why": "Jalur yang bertemu kembali membuat kesaksian saling menguatkan.",
+              "next": 8261
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b78_5_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. relokasi warisan terbuka sebagian, dan tanah adat mulai pulih.",
+              "why": "Keadilan yang lambat masih lebih baik daripada pembalasan yang cepat.",
+              "next": 8093
+            },
+            {
+              "label": "Tutup jalur dan selamatkan saksi.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b78_5_close"
+              ],
+              "outcome": "Jalur ditutup untuk menyelamatkan saksi. relokasi warisan lolos, dan tanah adat tetap terancam.",
+              "why": "Menyelamatkan saksi adalah kewajiban; membiarkan pelaku bebas adalah harga yang harus dicatat.",
+              "end": "s11_a78_b5"
+            }
+          ]
+        }
+      ],
+      "next": 8261
+    },
+    {
+      "id": 8261,
+      "branch": true,
+      "after": 8087,
+      "act": 78,
+      "title": "Kontrak Darurat",
+      "place": "Pos Darurat",
+      "time": "Hari 2647",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Media Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Kontrak Darurat: kontrak darurat",
+      "caseNote": "Cabang Kontrak Darurat: hutan adat.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Kontrak Darurat membuka kontrak darurat. Di sini, setiap langkah memperbesar risiko terhadap hutan adat."
+        },
+        {
+          "who": "darurat_warisan",
+          "text": "Jalur ini bisa membuka kontrak darurat, tetapi juga memperbesar hutan adat."
+        },
+        {
+          "who": "sari_pasar",
+          "text": "Kita susuri kontrak darurat sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke lapis kelima kontrak darurat.",
+              "points": 95,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b78_6_path_deep"
+              ],
+              "outcome": "Kau mencapai lapis kelima kontrak darurat. Di baliknya ada meja yang tidak pernah muncul di berita.",
+              "why": "Meja terakhir biasanya bukan tempat keputusan; ia tempat keputusan disembunyikan.",
+              "next": 8263
+            },
+            {
+              "label": "Gabung ke jalur keempat.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b78_6_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur keempat. Dua tim menutup kontrak darurat dari dua arah.",
+              "why": "Cabang yang saling terhubung mempersulit lawan menutup semua pintu.",
+              "next": 8262
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b78_6_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. kontrak darurat kehilangan perlindungan, tetapi belum menyerah.",
+              "why": "Membawa bukti ke alur utama adalah cara menjaga cerita tetap bisa dipertanggungjawabkan.",
+              "next": 8094
+            },
+            {
+              "label": "Tutup jalur dan lindungi informan.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b78_6_close"
+              ],
+              "outcome": "Jalur ditutup untuk melindungi informan. kontrak darurat tetap berjalan, dan hutan adat menanggung akibatnya.",
+              "why": "Perlindungan tanpa keadilan hanya memindahkan bahaya.",
+              "end": "s11_a78_b6"
+            }
+          ]
+        }
+      ],
+      "next": 8262
+    },
+    {
+      "id": 8262,
+      "branch": true,
+      "after": 8087,
+      "act": 78,
+      "title": "Perjanjian Darurat",
+      "place": "Pos Darurat",
+      "time": "Hari 2648",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Media Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Perjanjian Darurat: perjanjian darurat",
+      "caseNote": "Cabang Perjanjian Darurat: masa depan bumi.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Perjanjian Darurat membuka perjanjian darurat. Di sini, setiap langkah memperbesar risiko terhadap masa depan bumi."
+        },
+        {
+          "who": "darurat_warisan",
+          "text": "Jalur ini bisa membuka perjanjian darurat, tetapi juga memperbesar masa depan bumi."
+        },
+        {
+          "who": "sari_pasar",
+          "text": "Kita susuri perjanjian darurat sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke meja akhir perjanjian darurat.",
+              "points": 95,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b78_7_path_deep"
+              ],
+              "outcome": "Kau mencapai meja akhir perjanjian darurat. Semua jalur bertemu di satu keputusan yang tidak bisa diwakilkan.",
+              "why": "Meja akhir tidak menjawab; ia hanya memperlihatkan siapa yang berani memilih.",
+              "next": 8263
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b78_7_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. perjanjian darurat cukup terbuka untuk diperiksa.",
+              "why": "Kebenaran yang sampai ke pengadilan lebih kuat daripada kebenaran yang hanya diketahui.",
+              "next": 8095
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 20,
+              "integrity": -7,
+              "leadership": 0,
+              "flags": [
+                "s11_b78_7_close"
+              ],
+              "outcome": "Jalur ditutup. perjanjian darurat menghilang, dan masa depan bumi menjadi catatan yang tidak pernah selesai.",
+              "why": "Keputusan cepat tanpa proses adalah cara lain membiarkan kekuasaan menang.",
+              "end": "s11_a78_b7"
+            }
+          ]
+        }
+      ],
+      "next": 8263
+    },
+    {
+      "id": 8263,
+      "branch": true,
+      "after": 8087,
+      "act": 78,
+      "title": "Dunia yang Bertahan",
+      "place": "Pos Darurat",
+      "time": "Hari 2649",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Media Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Dunia yang Bertahan: dunia yang bertahan",
+      "caseNote": "Cabang Dunia yang Bertahan: generasi berikutnya.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Dunia yang Bertahan membuka dunia yang bertahan. Di sini, setiap langkah memperbesar risiko terhadap generasi berikutnya."
+        },
+        {
+          "who": "darurat_warisan",
+          "text": "Jalur ini bisa membuka dunia yang bertahan, tetapi juga memperbesar generasi berikutnya."
+        },
+        {
+          "who": "sari_pasar",
+          "text": "Kita susuri dunia yang bertahan sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Bawa seluruh bukti ke alur utama.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b78_8_merge"
+              ],
+              "outcome": "Seluruh bukti dunia yang bertahan dibawa ke alur utama. Jaringan warisan mulai terlihat, dan generasi berikutnya mendapat perlindungan.",
+              "why": "Bukti yang lengkap memaksa kekuasaan menjelaskan dirinya.",
+              "next": 8095
+            },
+            {
+              "label": "Serahkan ke meja akhir dengan syarat perlindungan saksi.",
+              "points": 70,
+              "integrity": 1,
+              "leadership": 3,
+              "flags": [
+                "s11_b78_8_merge_deal"
+              ],
+              "outcome": "Berkas dunia yang bertahan diserahkan ke meja akhir. Sebagian pelaku bekerja sama, tetapi generasi berikutnya menuntut jaminan yang mahal.",
+              "why": "Perlindungan saksi adalah bagian dari keadilan, bukan hadiah bagi pelaku.",
+              "next": 8095
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 20,
+              "integrity": -7,
+              "leadership": 0,
+              "flags": [
+                "s11_b78_8_close"
+              ],
+              "outcome": "Jalur ditutup. dunia yang bertahan menghilang, dan generasi berikutnya menjadi catatan yang tidak pernah selesai.",
+              "why": "Keputusan cepat tanpa proses adalah cara lain membiarkan kekuasaan menang.",
+              "end": "s11_a78_b8"
+            }
+          ]
+        }
+      ],
+      "next": 8095
+    },
+    {
+      "id": 8264,
+      "branch": true,
+      "after": 8099,
+      "act": 79,
+      "title": "Penjaga Terakhir",
+      "place": "Ruang Penjaga",
+      "time": "Hari 2686",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Negosiator Darurat Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Penjaga Terakhir: penjaga terakhir",
+      "caseNote": "Cabang Penjaga Terakhir: masa depan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Penjaga Terakhir membuka penjaga terakhir. Di sini, setiap langkah memperbesar risiko terhadap masa depan."
+        },
+        {
+          "who": "penjaga_terakhir",
+          "text": "Jalur ini bisa membuka penjaga terakhir, tetapi juga memperbesar masa depan."
+        },
+        {
+          "who": "murid_akhir",
+          "text": "Kita susuri penjaga terakhir sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Turun ke akar penjaga terakhir.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s11_b79_1_path"
+              ],
+              "outcome": "Jalur penjaga terakhir terbuka. Kau menemukan bukti baru, tetapi masa depan ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan menghindari akibat.",
+              "next": 8265
+            },
+            {
+              "label": "Ikuti jalur penjaga terakhir.",
+              "points": 75,
+              "integrity": 2,
+              "leadership": 3,
+              "flags": [
+                "s11_b79_1_path_b"
+              ],
+              "outcome": "Jalur kedua penjaga terakhir terbuka. Bukti berbeda muncul, dan masa depan mulai menutup akses.",
+              "why": "Dua jalur bisa menuju tempat yang sama dengan risiko yang berbeda.",
+              "next": 8266
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_b79_1_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. penjaga terakhir lolos, dan masa depan menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "s11_a79_b1"
+            }
+          ]
+        }
+      ],
+      "next": 8265
+    },
+    {
+      "id": 8265,
+      "branch": true,
+      "after": 8099,
+      "act": 79,
+      "title": "Salinan Protagonis",
+      "place": "Ruang Penjaga",
+      "time": "Hari 2687",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Negosiator Darurat Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Salinan Protagonis: salinan protagonis",
+      "caseNote": "Cabang Salinan Protagonis: jati diri.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Salinan Protagonis membuka salinan protagonis. Di sini, setiap langkah memperbesar risiko terhadap jati diri."
+        },
+        {
+          "who": "penjaga_terakhir",
+          "text": "Jalur ini bisa membuka salinan protagonis, tetapi juga memperbesar jati diri."
+        },
+        {
+          "who": "murid_akhir",
+          "text": "Kita susuri salinan protagonis sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Masuk lebih dalam ke salinan protagonis.",
+              "points": 85,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "s11_b79_2_path_deep"
+              ],
+              "outcome": "Kau masuk lebih dalam ke salinan protagonis. Bukti bertambah, tetapi jati diri kini tahu kau berada di dalam.",
+              "why": "Kedalaman tanpa rencana keluar hanya menambah sandera.",
+              "next": 8267
+            },
+            {
+              "label": "Gabung ke jalur kedua.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b79_2_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur kedua. Dua tim menyatukan bukti tentang salinan protagonis.",
+              "why": "Cabang yang bertemu kembali bukan kegagalan; ia cara membagi risiko.",
+              "next": 8266
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b79_2_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. salinan protagonis melemah, tetapi belum terbongkar sepenuhnya.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 8102
+            },
+            {
+              "label": "Tutup jalur dan selamatkan saksi.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b79_2_close"
+              ],
+              "outcome": "Jalur ditutup untuk menyelamatkan saksi. salinan protagonis tetap hidup, dan jati diri membayar harganya.",
+              "why": "Menyelamatkan satu nyawa kadang berarti membiarkan satu jaringan berjalan.",
+              "end": "s11_a79_b2"
+            }
+          ]
+        }
+      ],
+      "next": 8266
+    },
+    {
+      "id": 8266,
+      "branch": true,
+      "after": 8099,
+      "act": 79,
+      "title": "Wasiat Penjaga",
+      "place": "Ruang Penjaga",
+      "time": "Hari 2688",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Negosiator Darurat Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Wasiat Penjaga: wasiat penjaga",
+      "caseNote": "Cabang Wasiat Penjaga: warisan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Wasiat Penjaga membuka wasiat penjaga. Di sini, setiap langkah memperbesar risiko terhadap warisan."
+        },
+        {
+          "who": "penjaga_terakhir",
+          "text": "Jalur ini bisa membuka wasiat penjaga, tetapi juga memperbesar warisan."
+        },
+        {
+          "who": "murid_akhir",
+          "text": "Kita susuri wasiat penjaga sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Ikuti jalur dalam ke wasiat penjaga.",
+              "points": 85,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "s11_b79_3_path_deep"
+              ],
+              "outcome": "Jalur dalam wasiat penjaga terbuka. Kau menemukan hubungan dengan perkara lama, tetapi warisan menjadi sasaran.",
+              "why": "Setiap jaringan besar dimulai dari satu nama yang tampak kecil.",
+              "next": 8268
+            },
+            {
+              "label": "Gabung ke jalur pertama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b79_3_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur pertama. Tim pertama sudah menandai wasiat penjaga, dan warisan kini diawasi bersama.",
+              "why": "Dua jalur yang bertemu bisa saling mengoreksi.",
+              "next": 8267
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b79_3_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. wasiat penjaga kehilangan sebagian perlindungan.",
+              "why": "Bukti yang tidak sampai ke pengadilan hanya menjadi cerita.",
+              "next": 8103
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b79_3_close"
+              ],
+              "outcome": "Jalur ditutup. wasiat penjaga berpindah tangan, dan warisan menjadi korban berikutnya.",
+              "why": "Keputusan cepat tanpa proses meninggalkan luka yang lebih lama.",
+              "end": "s11_a79_b3"
+            }
+          ]
+        }
+      ],
+      "next": 8267
+    },
+    {
+      "id": 8267,
+      "branch": true,
+      "after": 8099,
+      "act": 79,
+      "title": "Dewan Penjaga",
+      "place": "Ruang Penjaga",
+      "time": "Hari 2689",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Negosiator Darurat Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Dewan Penjaga: dewan penjaga",
+      "caseNote": "Cabang Dewan Penjaga: kolektif.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Dewan Penjaga membuka dewan penjaga. Di sini, setiap langkah memperbesar risiko terhadap kolektif."
+        },
+        {
+          "who": "penjaga_terakhir",
+          "text": "Jalur ini bisa membuka dewan penjaga, tetapi juga memperbesar kolektif."
+        },
+        {
+          "who": "murid_akhir",
+          "text": "Kita susuri dewan penjaga sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke lapis ketiga dewan penjaga.",
+              "points": 90,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b79_4_path_deep"
+              ],
+              "outcome": "Kau mencapai lapis ketiga dewan penjaga. Dokumen menunjukkan hubungan dengan dewan warisan.",
+              "why": "Semakin dalam kau masuk, semakin jelas bahwa banyak pelaku hanya menjalankan peran.",
+              "next": 8269
+            },
+            {
+              "label": "Gabung ke jalur pendamping.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b79_4_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur pendamping. Dua tim mengunci dewan penjaga dari dua sisi.",
+              "why": "Cabang yang saling terhubung mempersulit lawan menutup semua pintu.",
+              "next": 8268
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b79_4_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. dewan penjaga cukup lemah untuk diperiksa, tetapi belum diadili.",
+              "why": "Membawa bukti ke alur utama adalah cara menjaga cerita tetap bisa dipertanggungjawabkan.",
+              "next": 8104
+            },
+            {
+              "label": "Tutup jalur dan lindungi informan.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b79_4_close"
+              ],
+              "outcome": "Jalur ditutup untuk melindungi informan. dewan penjaga tetap berjalan, dan kolektif menanggung akibatnya.",
+              "why": "Perlindungan tanpa keadilan hanya memindahkan bahaya.",
+              "end": "s11_a79_b4"
+            }
+          ]
+        }
+      ],
+      "next": 8268
+    },
+    {
+      "id": 8268,
+      "branch": true,
+      "after": 8099,
+      "act": 79,
+      "title": "Kursi Abadi",
+      "place": "Ruang Penjaga",
+      "time": "Hari 2690",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Negosiator Darurat Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Kursi Abadi: kursi abadi",
+      "caseNote": "Cabang Kursi Abadi: kekuasaan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Kursi Abadi membuka kursi abadi. Di sini, setiap langkah memperbesar risiko terhadap kekuasaan."
+        },
+        {
+          "who": "penjaga_terakhir",
+          "text": "Jalur ini bisa membuka kursi abadi, tetapi juga memperbesar kekuasaan."
+        },
+        {
+          "who": "murid_akhir",
+          "text": "Kita susuri kursi abadi sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke lapis keempat kursi abadi.",
+              "points": 90,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b79_5_path_deep"
+              ],
+              "outcome": "Kau mencapai lapis keempat kursi abadi. Bukti terakhir menunjukkan pusat yang mengatur semua cabang.",
+              "why": "Pusat tidak selalu berbentuk ruangan; kadang ia hanya pola yang mengulang.",
+              "next": 8270
+            },
+            {
+              "label": "Gabung ke jalur ketiga.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b79_5_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur ketiga. Tim ketiga sudah memetakan kursi abadi.",
+              "why": "Jalur yang bertemu kembali membuat kesaksian saling menguatkan.",
+              "next": 8269
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b79_5_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. kursi abadi terbuka sebagian, dan kekuasaan mulai pulih.",
+              "why": "Keadilan yang lambat masih lebih baik daripada pembalasan yang cepat.",
+              "next": 8105
+            },
+            {
+              "label": "Tutup jalur dan selamatkan saksi.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b79_5_close"
+              ],
+              "outcome": "Jalur ditutup untuk menyelamatkan saksi. kursi abadi lolos, dan kekuasaan tetap terancam.",
+              "why": "Menyelamatkan saksi adalah kewajiban; membiarkan pelaku bebas adalah harga yang harus dicatat.",
+              "end": "s11_a79_b5"
+            }
+          ]
+        }
+      ],
+      "next": 8269
+    },
+    {
+      "id": 8269,
+      "branch": true,
+      "after": 8099,
+      "act": 79,
+      "title": "Simulasi Akhir",
+      "place": "Ruang Penjaga",
+      "time": "Hari 2691",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Negosiator Darurat Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Simulasi Akhir: simulasi akhir",
+      "caseNote": "Cabang Simulasi Akhir: kebebasan memilih.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Simulasi Akhir membuka simulasi akhir. Di sini, setiap langkah memperbesar risiko terhadap kebebasan memilih."
+        },
+        {
+          "who": "penjaga_terakhir",
+          "text": "Jalur ini bisa membuka simulasi akhir, tetapi juga memperbesar kebebasan memilih."
+        },
+        {
+          "who": "murid_akhir",
+          "text": "Kita susuri simulasi akhir sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke lapis kelima simulasi akhir.",
+              "points": 95,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b79_6_path_deep"
+              ],
+              "outcome": "Kau mencapai lapis kelima simulasi akhir. Di baliknya ada meja yang tidak pernah muncul di berita.",
+              "why": "Meja terakhir biasanya bukan tempat keputusan; ia tempat keputusan disembunyikan.",
+              "next": 8271
+            },
+            {
+              "label": "Gabung ke jalur keempat.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b79_6_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur keempat. Dua tim menutup simulasi akhir dari dua arah.",
+              "why": "Cabang yang saling terhubung mempersulit lawan menutup semua pintu.",
+              "next": 8270
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b79_6_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. simulasi akhir kehilangan perlindungan, tetapi belum menyerah.",
+              "why": "Membawa bukti ke alur utama adalah cara menjaga cerita tetap bisa dipertanggungjawabkan.",
+              "next": 8106
+            },
+            {
+              "label": "Tutup jalur dan lindungi informan.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b79_6_close"
+              ],
+              "outcome": "Jalur ditutup untuk melindungi informan. simulasi akhir tetap berjalan, dan kebebasan memilih menanggung akibatnya.",
+              "why": "Perlindungan tanpa keadilan hanya memindahkan bahaya.",
+              "end": "s11_a79_b6"
+            }
+          ]
+        }
+      ],
+      "next": 8270
+    },
+    {
+      "id": 8270,
+      "branch": true,
+      "after": 8099,
+      "act": 79,
+      "title": "Kudeta Warisan",
+      "place": "Ruang Penjaga",
+      "time": "Hari 2692",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Negosiator Darurat Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Kudeta Warisan: kudeta warisan",
+      "caseNote": "Cabang Kudeta Warisan: stabilitas.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Kudeta Warisan membuka kudeta warisan. Di sini, setiap langkah memperbesar risiko terhadap stabilitas."
+        },
+        {
+          "who": "penjaga_terakhir",
+          "text": "Jalur ini bisa membuka kudeta warisan, tetapi juga memperbesar stabilitas."
+        },
+        {
+          "who": "murid_akhir",
+          "text": "Kita susuri kudeta warisan sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke meja akhir kudeta warisan.",
+              "points": 95,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b79_7_path_deep"
+              ],
+              "outcome": "Kau mencapai meja akhir kudeta warisan. Semua jalur bertemu di satu keputusan yang tidak bisa diwakilkan.",
+              "why": "Meja akhir tidak menjawab; ia hanya memperlihatkan siapa yang berani memilih.",
+              "next": 8271
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b79_7_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. kudeta warisan cukup terbuka untuk diperiksa.",
+              "why": "Kebenaran yang sampai ke pengadilan lebih kuat daripada kebenaran yang hanya diketahui.",
+              "next": 8107
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 20,
+              "integrity": -7,
+              "leadership": 0,
+              "flags": [
+                "s11_b79_7_close"
+              ],
+              "outcome": "Jalur ditutup. kudeta warisan menghilang, dan stabilitas menjadi catatan yang tidak pernah selesai.",
+              "why": "Keputusan cepat tanpa proses adalah cara lain membiarkan kekuasaan menang.",
+              "end": "s11_a79_b7"
+            }
+          ]
+        }
+      ],
+      "next": 8271
+    },
+    {
+      "id": 8271,
+      "branch": true,
+      "after": 8099,
+      "act": 79,
+      "title": "Meja Akhir",
+      "place": "Ruang Penjaga",
+      "time": "Hari 2693",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Negosiator Darurat Warisan",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Meja Akhir: meja akhir",
+      "caseNote": "Cabang Meja Akhir: masa depan peradaban.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Meja Akhir membuka meja akhir. Di sini, setiap langkah memperbesar risiko terhadap masa depan peradaban."
+        },
+        {
+          "who": "penjaga_terakhir",
+          "text": "Jalur ini bisa membuka meja akhir, tetapi juga memperbesar masa depan peradaban."
+        },
+        {
+          "who": "murid_akhir",
+          "text": "Kita susuri meja akhir sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Bawa seluruh bukti ke alur utama.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b79_8_merge"
+              ],
+              "outcome": "Seluruh bukti meja akhir dibawa ke alur utama. Jaringan warisan mulai terlihat, dan masa depan peradaban mendapat perlindungan.",
+              "why": "Bukti yang lengkap memaksa kekuasaan menjelaskan dirinya.",
+              "next": 8107
+            },
+            {
+              "label": "Serahkan ke meja akhir dengan syarat perlindungan saksi.",
+              "points": 70,
+              "integrity": 1,
+              "leadership": 3,
+              "flags": [
+                "s11_b79_8_merge_deal"
+              ],
+              "outcome": "Berkas meja akhir diserahkan ke meja akhir. Sebagian pelaku bekerja sama, tetapi masa depan peradaban menuntut jaminan yang mahal.",
+              "why": "Perlindungan saksi adalah bagian dari keadilan, bukan hadiah bagi pelaku.",
+              "next": 8107
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 20,
+              "integrity": -7,
+              "leadership": 0,
+              "flags": [
+                "s11_b79_8_close"
+              ],
+              "outcome": "Jalur ditutup. meja akhir menghilang, dan masa depan peradaban menjadi catatan yang tidak pernah selesai.",
+              "why": "Keputusan cepat tanpa proses adalah cara lain membiarkan kekuasaan menang.",
+              "end": "s11_a79_b8"
+            }
+          ]
+        }
+      ],
+      "next": 8107
+    },
+    {
+      "id": 8272,
+      "branch": true,
+      "after": 8111,
+      "act": 80,
+      "title": "Pagi Terakhir",
+      "place": "Teras Akhir",
+      "time": "Hari 2730",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Penjaga Terakhir",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Pagi Terakhir: pagi terakhir",
+      "caseNote": "Cabang Pagi Terakhir: kebiasaan warga.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Pagi Terakhir membuka pagi terakhir. Di sini, setiap langkah memperbesar risiko terhadap kebiasaan warga."
+        },
+        {
+          "who": "penjaga_terakhir",
+          "text": "Jalur ini bisa membuka pagi terakhir, tetapi juga memperbesar kebiasaan warga."
+        },
+        {
+          "who": "murid_akhir",
+          "text": "Kita susuri pagi terakhir sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Turun ke akar pagi terakhir.",
+              "points": 80,
+              "integrity": 3,
+              "leadership": 3,
+              "flags": [
+                "s11_b80_1_path"
+              ],
+              "outcome": "Jalur pagi terakhir terbuka. Kau menemukan bukti baru, tetapi kebiasaan warga ikut bergerak.",
+              "why": "Cabang adalah pilihan untuk melihat lebih dalam, bukan jalan menghindari akibat.",
+              "next": 8273
+            },
+            {
+              "label": "Ikuti jalur pagi terakhir.",
+              "points": 75,
+              "integrity": 2,
+              "leadership": 3,
+              "flags": [
+                "s11_b80_1_path_b"
+              ],
+              "outcome": "Jalur kedua pagi terakhir terbuka. Bukti berbeda muncul, dan kebiasaan warga mulai menutup akses.",
+              "why": "Dua jalur bisa menuju tempat yang sama dengan risiko yang berbeda.",
+              "next": 8274
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 30,
+              "integrity": -5,
+              "leadership": 1,
+              "flags": [
+                "s11_b80_1_close"
+              ],
+              "outcome": "Jalur ditutup dengan keputusan cepat. pagi terakhir lolos, dan kebiasaan warga menjadi lebih buruk.",
+              "why": "Keputusan cepat tanpa proses sering menyelamatkan hari ini dan menghancurkan esok.",
+              "end": "s11_a80_b1"
+            }
+          ]
+        }
+      ],
+      "next": 8273
+    },
+    {
+      "id": 8273,
+      "branch": true,
+      "after": 8111,
+      "act": 80,
+      "title": "Kursi Kosong",
+      "place": "Teras Akhir",
+      "time": "Hari 2731",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Penjaga Terakhir",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Kursi Kosong: kursi kosong",
+      "caseNote": "Cabang Kursi Kosong: kekuasaan tanpa pemilik.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Kursi Kosong membuka kursi kosong. Di sini, setiap langkah memperbesar risiko terhadap kekuasaan tanpa pemilik."
+        },
+        {
+          "who": "penjaga_terakhir",
+          "text": "Jalur ini bisa membuka kursi kosong, tetapi juga memperbesar kekuasaan tanpa pemilik."
+        },
+        {
+          "who": "murid_akhir",
+          "text": "Kita susuri kursi kosong sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Masuk lebih dalam ke kursi kosong.",
+              "points": 85,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "s11_b80_2_path_deep"
+              ],
+              "outcome": "Kau masuk lebih dalam ke kursi kosong. Bukti bertambah, tetapi kekuasaan tanpa pemilik kini tahu kau berada di dalam.",
+              "why": "Kedalaman tanpa rencana keluar hanya menambah sandera.",
+              "next": 8275
+            },
+            {
+              "label": "Gabung ke jalur kedua.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b80_2_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur kedua. Dua tim menyatukan bukti tentang kursi kosong.",
+              "why": "Cabang yang bertemu kembali bukan kegagalan; ia cara membagi risiko.",
+              "next": 8274
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b80_2_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. kursi kosong melemah, tetapi belum terbongkar sepenuhnya.",
+              "why": "Kembali bukan mundur; ia memilih tempat pertanggungjawaban yang lebih luas.",
+              "next": 8114
+            },
+            {
+              "label": "Tutup jalur dan selamatkan saksi.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b80_2_close"
+              ],
+              "outcome": "Jalur ditutup untuk menyelamatkan saksi. kursi kosong tetap hidup, dan kekuasaan tanpa pemilik membayar harganya.",
+              "why": "Menyelamatkan satu nyawa kadang berarti membiarkan satu jaringan berjalan.",
+              "end": "s11_a80_b2"
+            }
+          ]
+        }
+      ],
+      "next": 8274
+    },
+    {
+      "id": 8274,
+      "branch": true,
+      "after": 8111,
+      "act": 80,
+      "title": "Suara Tak Terprediksi",
+      "place": "Teras Akhir",
+      "time": "Hari 2732",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Penjaga Terakhir",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Suara Tak Terprediksi: suara yang tak terprediksi",
+      "caseNote": "Cabang Suara Tak Terprediksi: kebebasan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Suara Tak Terprediksi membuka suara yang tak terprediksi. Di sini, setiap langkah memperbesar risiko terhadap kebebasan."
+        },
+        {
+          "who": "penjaga_terakhir",
+          "text": "Jalur ini bisa membuka suara yang tak terprediksi, tetapi juga memperbesar kebebasan."
+        },
+        {
+          "who": "murid_akhir",
+          "text": "Kita susuri suara yang tak terprediksi sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Ikuti jalur dalam ke suara yang tak terprediksi.",
+              "points": 85,
+              "integrity": 4,
+              "leadership": 4,
+              "flags": [
+                "s11_b80_3_path_deep"
+              ],
+              "outcome": "Jalur dalam suara yang tak terprediksi terbuka. Kau menemukan hubungan dengan perkara lama, tetapi kebebasan menjadi sasaran.",
+              "why": "Setiap jaringan besar dimulai dari satu nama yang tampak kecil.",
+              "next": 8276
+            },
+            {
+              "label": "Gabung ke jalur pertama.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b80_3_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur pertama. Tim pertama sudah menandai suara yang tak terprediksi, dan kebebasan kini diawasi bersama.",
+              "why": "Dua jalur yang bertemu bisa saling mengoreksi.",
+              "next": 8275
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b80_3_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. suara yang tak terprediksi kehilangan sebagian perlindungan.",
+              "why": "Bukti yang tidak sampai ke pengadilan hanya menjadi cerita.",
+              "next": 8115
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b80_3_close"
+              ],
+              "outcome": "Jalur ditutup. suara yang tak terprediksi berpindah tangan, dan kebebasan menjadi korban berikutnya.",
+              "why": "Keputusan cepat tanpa proses meninggalkan luka yang lebih lama.",
+              "end": "s11_a80_b3"
+            }
+          ]
+        }
+      ],
+      "next": 8275
+    },
+    {
+      "id": 8275,
+      "branch": true,
+      "after": 8111,
+      "act": 80,
+      "title": "Konstitusi Tak Selesai",
+      "place": "Teras Akhir",
+      "time": "Hari 2733",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Penjaga Terakhir",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Konstitusi Tak Selesai: konstitusi tak selesai",
+      "caseNote": "Cabang Konstitusi Tak Selesai: hak warga.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Konstitusi Tak Selesai membuka konstitusi tak selesai. Di sini, setiap langkah memperbesar risiko terhadap hak warga."
+        },
+        {
+          "who": "penjaga_terakhir",
+          "text": "Jalur ini bisa membuka konstitusi tak selesai, tetapi juga memperbesar hak warga."
+        },
+        {
+          "who": "murid_akhir",
+          "text": "Kita susuri konstitusi tak selesai sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke lapis ketiga konstitusi tak selesai.",
+              "points": 90,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b80_4_path_deep"
+              ],
+              "outcome": "Kau mencapai lapis ketiga konstitusi tak selesai. Dokumen menunjukkan hubungan dengan dewan warisan.",
+              "why": "Semakin dalam kau masuk, semakin jelas bahwa banyak pelaku hanya menjalankan peran.",
+              "next": 8277
+            },
+            {
+              "label": "Gabung ke jalur pendamping.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b80_4_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur pendamping. Dua tim mengunci konstitusi tak selesai dari dua sisi.",
+              "why": "Cabang yang saling terhubung mempersulit lawan menutup semua pintu.",
+              "next": 8276
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b80_4_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. konstitusi tak selesai cukup lemah untuk diperiksa, tetapi belum diadili.",
+              "why": "Membawa bukti ke alur utama adalah cara menjaga cerita tetap bisa dipertanggungjawabkan.",
+              "next": 8116
+            },
+            {
+              "label": "Tutup jalur dan lindungi informan.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b80_4_close"
+              ],
+              "outcome": "Jalur ditutup untuk melindungi informan. konstitusi tak selesai tetap berjalan, dan hak warga menanggung akibatnya.",
+              "why": "Perlindungan tanpa keadilan hanya memindahkan bahaya.",
+              "end": "s11_a80_b4"
+            }
+          ]
+        }
+      ],
+      "next": 8276
+    },
+    {
+      "id": 8276,
+      "branch": true,
+      "after": 8111,
+      "act": 80,
+      "title": "Mahkamah Rakyat",
+      "place": "Teras Akhir",
+      "time": "Hari 2734",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Penjaga Terakhir",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Mahkamah Rakyat: mahkamah rakyat",
+      "caseNote": "Cabang Mahkamah Rakyat: keadilan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Mahkamah Rakyat membuka mahkamah rakyat. Di sini, setiap langkah memperbesar risiko terhadap keadilan."
+        },
+        {
+          "who": "penjaga_terakhir",
+          "text": "Jalur ini bisa membuka mahkamah rakyat, tetapi juga memperbesar keadilan."
+        },
+        {
+          "who": "murid_akhir",
+          "text": "Kita susuri mahkamah rakyat sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke lapis keempat mahkamah rakyat.",
+              "points": 90,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b80_5_path_deep"
+              ],
+              "outcome": "Kau mencapai lapis keempat mahkamah rakyat. Bukti terakhir menunjukkan pusat yang mengatur semua cabang.",
+              "why": "Pusat tidak selalu berbentuk ruangan; kadang ia hanya pola yang mengulang.",
+              "next": 8278
+            },
+            {
+              "label": "Gabung ke jalur ketiga.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b80_5_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur ketiga. Tim ketiga sudah memetakan mahkamah rakyat.",
+              "why": "Jalur yang bertemu kembali membuat kesaksian saling menguatkan.",
+              "next": 8277
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b80_5_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. mahkamah rakyat terbuka sebagian, dan keadilan mulai pulih.",
+              "why": "Keadilan yang lambat masih lebih baik daripada pembalasan yang cepat.",
+              "next": 8117
+            },
+            {
+              "label": "Tutup jalur dan selamatkan saksi.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b80_5_close"
+              ],
+              "outcome": "Jalur ditutup untuk menyelamatkan saksi. mahkamah rakyat lolos, dan keadilan tetap terancam.",
+              "why": "Menyelamatkan saksi adalah kewajiban; membiarkan pelaku bebas adalah harga yang harus dicatat.",
+              "end": "s11_a80_b5"
+            }
+          ]
+        }
+      ],
+      "next": 8277
+    },
+    {
+      "id": 8277,
+      "branch": true,
+      "after": 8111,
+      "act": 80,
+      "title": "Bank Diawasi",
+      "place": "Teras Akhir",
+      "time": "Hari 2735",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Penjaga Terakhir",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Bank Diawasi: bank yang diawasi",
+      "caseNote": "Cabang Bank Diawasi: ekonomi.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Bank Diawasi membuka bank yang diawasi. Di sini, setiap langkah memperbesar risiko terhadap ekonomi."
+        },
+        {
+          "who": "penjaga_terakhir",
+          "text": "Jalur ini bisa membuka bank yang diawasi, tetapi juga memperbesar ekonomi."
+        },
+        {
+          "who": "murid_akhir",
+          "text": "Kita susuri bank yang diawasi sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke lapis kelima bank yang diawasi.",
+              "points": 95,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b80_6_path_deep"
+              ],
+              "outcome": "Kau mencapai lapis kelima bank yang diawasi. Di baliknya ada meja yang tidak pernah muncul di berita.",
+              "why": "Meja terakhir biasanya bukan tempat keputusan; ia tempat keputusan disembunyikan.",
+              "next": 8279
+            },
+            {
+              "label": "Gabung ke jalur keempat.",
+              "points": 60,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b80_6_path_cross"
+              ],
+              "outcome": "Kau bergabung ke jalur keempat. Dua tim menutup bank yang diawasi dari dua arah.",
+              "why": "Cabang yang saling terhubung mempersulit lawan menutup semua pintu.",
+              "next": 8278
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b80_6_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. bank yang diawasi kehilangan perlindungan, tetapi belum menyerah.",
+              "why": "Membawa bukti ke alur utama adalah cara menjaga cerita tetap bisa dipertanggungjawabkan.",
+              "next": 8118
+            },
+            {
+              "label": "Tutup jalur dan lindungi informan.",
+              "points": 25,
+              "integrity": -6,
+              "leadership": 1,
+              "flags": [
+                "s11_b80_6_close"
+              ],
+              "outcome": "Jalur ditutup untuk melindungi informan. bank yang diawasi tetap berjalan, dan ekonomi menanggung akibatnya.",
+              "why": "Perlindungan tanpa keadilan hanya memindahkan bahaya.",
+              "end": "s11_a80_b6"
+            }
+          ]
+        }
+      ],
+      "next": 8278
+    },
+    {
+      "id": 8278,
+      "branch": true,
+      "after": 8111,
+      "act": 80,
+      "title": "Media Warga",
+      "place": "Teras Akhir",
+      "time": "Hari 2736",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Penjaga Terakhir",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Media Warga: media warga",
+      "caseNote": "Cabang Media Warga: kebenaran.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Media Warga membuka media warga. Di sini, setiap langkah memperbesar risiko terhadap kebenaran."
+        },
+        {
+          "who": "penjaga_terakhir",
+          "text": "Jalur ini bisa membuka media warga, tetapi juga memperbesar kebenaran."
+        },
+        {
+          "who": "murid_akhir",
+          "text": "Kita susuri media warga sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Lanjut ke meja akhir media warga.",
+              "points": 95,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b80_7_path_deep"
+              ],
+              "outcome": "Kau mencapai meja akhir media warga. Semua jalur bertemu di satu keputusan yang tidak bisa diwakilkan.",
+              "why": "Meja akhir tidak menjawab; ia hanya memperlihatkan siapa yang berani memilih.",
+              "next": 8279
+            },
+            {
+              "label": "Bawa bukti ke alur utama.",
+              "points": 55,
+              "integrity": 2,
+              "leadership": 2,
+              "flags": [
+                "s11_b80_7_merge"
+              ],
+              "outcome": "Bukti dibawa kembali ke alur utama. media warga cukup terbuka untuk diperiksa.",
+              "why": "Kebenaran yang sampai ke pengadilan lebih kuat daripada kebenaran yang hanya diketahui.",
+              "next": 8119
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 20,
+              "integrity": -7,
+              "leadership": 0,
+              "flags": [
+                "s11_b80_7_close"
+              ],
+              "outcome": "Jalur ditutup. media warga menghilang, dan kebenaran menjadi catatan yang tidak pernah selesai.",
+              "why": "Keputusan cepat tanpa proses adalah cara lain membiarkan kekuasaan menang.",
+              "end": "s11_a80_b7"
+            }
+          ]
+        }
+      ],
+      "next": 8279
+    },
+    {
+      "id": 8279,
+      "branch": true,
+      "after": 8111,
+      "act": 80,
+      "title": "Akhir yang Terbuka",
+      "place": "Teras Akhir",
+      "time": "Hari 2737",
+      "bg": "crisis",
+      "echelon": "Jaksa Agung · Penuntut Penjaga Terakhir",
+      "poac": "Planning — cabang cerita, risiko, dan jalan kembali.",
+      "classic": "Warisan Terakhir — cabang lanjutan dari Peradaban Terbuka.",
+      "focus": "Akhir yang Terbuka: akhir yang terbuka",
+      "caseNote": "Cabang Akhir yang Terbuka: masa depan.",
+      "beats": [
+        {
+          "who": "narrator",
+          "text": "Cabang Akhir yang Terbuka membuka akhir yang terbuka. Di sini, setiap langkah memperbesar risiko terhadap masa depan."
+        },
+        {
+          "who": "penjaga_terakhir",
+          "text": "Jalur ini bisa membuka akhir yang terbuka, tetapi juga memperbesar masa depan."
+        },
+        {
+          "who": "murid_akhir",
+          "text": "Kita susuri akhir yang terbuka sampai ujung, lalu bawa hasilnya ke pengadilan."
+        },
+        {
+          "who": "you",
+          "text": "Kita tidak harus menang hari ini. Kita harus memastikan kebenaran ini tidak hilang."
+        }
+      ],
+      "choices": [
+        {
+          "prompt": "Apa langkahmu di cabang ini?",
+          "options": [
+            {
+              "label": "Bawa seluruh bukti ke alur utama.",
+              "points": 100,
+              "integrity": 5,
+              "leadership": 5,
+              "flags": [
+                "s11_b80_8_merge"
+              ],
+              "outcome": "Seluruh bukti akhir yang terbuka dibawa ke alur utama. Jaringan warisan mulai terlihat, dan masa depan mendapat perlindungan.",
+              "why": "Bukti yang lengkap memaksa kekuasaan menjelaskan dirinya.",
+              "next": 8119
+            },
+            {
+              "label": "Serahkan ke meja akhir dengan syarat perlindungan saksi.",
+              "points": 70,
+              "integrity": 1,
+              "leadership": 3,
+              "flags": [
+                "s11_b80_8_merge_deal"
+              ],
+              "outcome": "Berkas akhir yang terbuka diserahkan ke meja akhir. Sebagian pelaku bekerja sama, tetapi masa depan menuntut jaminan yang mahal.",
+              "why": "Perlindungan saksi adalah bagian dari keadilan, bukan hadiah bagi pelaku.",
+              "next": 8119
+            },
+            {
+              "label": "Tutup jalur dan ambil keputusan cepat.",
+              "points": 20,
+              "integrity": -7,
+              "leadership": 0,
+              "flags": [
+                "s11_b80_8_close"
+              ],
+              "outcome": "Jalur ditutup. akhir yang terbuka menghilang, dan masa depan menjadi catatan yang tidak pernah selesai.",
+              "why": "Keputusan cepat tanpa proses adalah cara lain membiarkan kekuasaan menang.",
+              "end": "s11_a80_b8"
+            }
+          ]
+        }
+      ],
+      "next": 8119
     }
   ],
   "epilogue": {
@@ -96910,8 +112646,78 @@ window.VN_DATA = {
         "requires": "saga8_final"
       },
       {
+        "who": "narrator",
+        "text": "Dewan Warisan bubar. Museum protagonis berubah menjadi ruang belajar yang memuat kesalahan, bukan hanya kemenangan.",
+        "requires": "saga9_final"
+      },
+      {
+        "who": "jaring",
+        "text": "Aku dulu takut kehilangan karcis. Sekarang aku tahu yang lebih menakutkan adalah kehilangan hak untuk bertanya.",
+        "requires": "saga9_final"
+      },
+      {
+        "who": "minah",
+        "text": "Koperasi kami tidak lagi memakai kartu rahasia. Rapat dibuka, dan anggota boleh berbeda pendapat.",
+        "requires": "saga9_final"
+      },
+      {
+        "who": "sari_pasar",
+        "text": "Dana desa datang lagi. Kali ini warga membaca lampirannya, dan menolak yang tidak masuk akal.",
+        "requires": "saga9_final"
+      },
+      {
+        "who": "amara",
+        "text": "Bank warisan masih ada. Bedanya, sekarang ada meja tempat angkanya bisa dipertanyakan.",
+        "requires": "saga9_final"
+      },
+      {
+        "who": "nara",
+        "text": "Diplomasi tidak lagi menjadi tempat menyembunyikan dokumen. Setiap perjanjian punya nomor dan bisa diminta.",
+        "requires": "saga9_final"
+      },
+      {
+        "who": "sena",
+        "text": "Aku dulu menyembunyikan arsip karena takut kau mengulang sejarah. Kau membukanya dan memilih tidak mengulanginya. Itu cukup.",
+        "requires": "saga9_final"
+      },
+      {
+        "who": "raka",
+        "text": "Perang informasi tidak hilang. Tetapi warga punya alat untuk memeriksa, dan itu membuat kebohongan lebih mahal.",
+        "requires": "saga9_final"
+      },
+      {
+        "who": "elena",
+        "text": "Kursi dunia masih punya veto. Namun suara negara kecil kini tercatat, dan catatan itu tidak bisa dihapus.",
+        "requires": "saga9_final"
+      },
+      {
+        "who": "wali_mahkota",
+        "text": "Aku percaya manusia butuh penjaga. Kau menunjukkan penjaga juga butuh pengadilan. Aku tidak lagi ingin menjadi penjaga terakhir.",
+        "requires": "saga9_final"
+      },
+      {
+        "who": "murid_akhir",
+        "text": "Kami tidak akan menjadi kader yang tidak bisa bertanya. Kami akan menjadi murid yang tahu cara memeriksa gurunya.",
+        "requires": "saga9_final"
+      },
+      {
+        "who": "pendiri_konsensus",
+        "text": "Aku membangun sistem karena takut kekacauan. Aku lupa bahwa ketertiban tanpa koreksi adalah kekacauan yang rapi.",
+        "requires": "saga9_final"
+      },
+      {
         "who": "you",
-        "text": "Tidak ada jawaban terakhir. Hanya orang-orang yang harus terus memeriksa."
+        "text": "Tidak ada warisan yang boleh tumbuh tanpa cahaya. Tidak ada penjaga yang boleh berdiri tanpa pengadilan.",
+        "requires": "saga9_final"
+      },
+      {
+        "who": "narrator",
+        "text": "Di teras kejaksaan, tidak ada kursi terakhir. Hanya jendela yang terbuka, dan pekerjaan yang harus dijaga esok hari.",
+        "requires": "saga9_final"
+      },
+      {
+        "who": "you",
+        "text": "Tidak ada akhir yang selesai. Hanya orang-orang yang harus terus menulis."
       },
       {
         "who": "narrator",
@@ -97687,7 +113493,7 @@ window.VN_DATA = {
   ],
   "end": {
     "kicker": "Rapor Karier · Visual Novel",
-    "closing": "Dari karcis pasar sampai konsensus dunia, setiap berkas mengajarkan hal yang sama: pelaku kecil bisa menjadi pintu ke jaringan besar, jaringan besar bisa menjadi sistem yang tidak terlihat, dan sistem yang tidak bisa diperiksa akan selalu menemukan cara untuk bertahan. Hukum tidak diselamatkan oleh satu penjaga terakhir; ia diselamatkan oleh cukup banyak orang yang mau memeriksa keputusan. Kekuasaan boleh berpindah; pertanggungjawabannya tidak boleh hilang.",
+    "closing": "Dari karcis pasar sampai warisan terakhir, setiap berkas mengajarkan hal yang sama: pelaku kecil bisa menjadi pintu ke jaringan besar, jaringan besar bisa menjadi sistem yang tidak terlihat, dan kemenangan bisa menjadi monumen yang mengunci masa depan. Hukum tidak diselamatkan oleh satu penjaga terakhir; ia diselamatkan oleh cukup banyak orang yang mau memeriksa, mengoreksi, dan menulis ulang. Kekuasaan boleh berpindah; pertanggungjawabannya tidak boleh hilang.",
     "ranks": [
       {
         "minPct": 0.9,
@@ -97711,6 +113517,680 @@ window.VN_DATA = {
       }
     ],
     "endings": [
+      {
+        "id": "s11_warisan_dibongkar",
+        "name": "Warisan Dibongkar",
+        "minPct": 0.55,
+        "minIntegrity": 80,
+        "requiresFlags": [
+          "saga9_final",
+          "legacy_exposed",
+          "no_canon11"
+        ],
+        "desc": "Dewan Warisan dibongkar. Tidak ada doktrin resmi, tidak ada museum pahlawan, dan sejarah dibiarkan terbuka untuk dikoreksi."
+      },
+      {
+        "id": "s11_konstitusi_tak_selesai",
+        "name": "Konstitusi Tak Selesai",
+        "minPct": 0.5,
+        "minIntegrity": 80,
+        "requiresFlags": [
+          "saga9_final",
+          "unfinished_constitution",
+          "future_rewrite11"
+        ],
+        "desc": "Konstitusi dibiarkan terbuka. Setiap generasi bisa mengubahnya, dan tidak ada yang bisa mengklaim akhir sejarah. Prosesnya melelahkan, tetapi hidup."
+      },
+      {
+        "id": "s11_dewan_dibubarkan",
+        "name": "Dewan Dibubarkan",
+        "minPct": 0.4,
+        "minIntegrity": 65,
+        "requiresFlags": [
+          "saga9_final",
+          "council_dissolved11",
+          "messy_politics11"
+        ],
+        "desc": "Dewan dibubarkan. Politik kembali berisik, lambat, dan penuh kompromi. Tidak ada monumen, tetapi ada ruang untuk berbeda."
+      },
+      {
+        "id": "s11_kursi_warisan",
+        "name": "Kursi Warisan",
+        "minPct": 0.3,
+        "requiresFlags": [
+          "saga9_final",
+          "legacy_seat11",
+          "inside_reform11"
+        ],
+        "desc": "Protagonis duduk di kursi warisan. Reformasi berjalan cepat, tetapi dewan tetap punya veto dan pengawasan melemah."
+      },
+      {
+        "id": "s11_perang_warisan",
+        "name": "Perang Warisan",
+        "minPct": 0.1,
+        "requiresFlags": [
+          "saga9_final",
+          "legacy_war11",
+          "security_state11"
+        ],
+        "desc": "Warisan dihancurkan dengan kekuatan negara. Dewan runtuh, tetapi darurat diperpanjang dan kebebasan sipil menyempit."
+      },
+      {
+        "id": "s11_damai_warisan",
+        "name": "Damai Warisan",
+        "minPct": 0.25,
+        "requiresFlags": [
+          "saga9_final",
+          "legacy_peace11",
+          "transition_deal11"
+        ],
+        "desc": "Damai warisan disepakati. Sebagian monumen dibongkar, tetapi anggota dewan tetap bebas dan jaringan berganti nama."
+      },
+      {
+        "id": "s11_arsip_terbuka",
+        "name": "Arsip Terbuka",
+        "minPct": 0.2,
+        "requiresFlags": [
+          "saga9_final",
+          "legacy_archive11",
+          "truth_without_guard11"
+        ],
+        "desc": "Seluruh arsip dibuka. Dunia melihat bagaimana kemenangan diubah menjadi doktrin, tetapi korban tidak selalu mendapat perlindungan."
+      },
+      {
+        "id": "s11_dunia_tanpa_warisan",
+        "name": "Dunia Tanpa Warisan",
+        "minPct": 0.05,
+        "requiresFlags": [
+          "saga9_final",
+          "no_legacy11",
+          "local_resilience11"
+        ],
+        "desc": "Lembaga warisan dibubarkan. Kota dan desa membangun ingatan sendiri. Sebagian berhasil, sebagian kembali ke kekuasaan lokal yang tidak terkontrol."
+      },
+      {
+        "id": "s11_sekolah_warisan_baru",
+        "name": "Sekolah Warisan Baru",
+        "minPct": 0.35,
+        "minIntegrity": 70,
+        "requiresFlags": [
+          "saga9_final",
+          "civic_legacy11",
+          "intergenerational_watch11"
+        ],
+        "desc": "Sekolah warisan baru dibangun. Murid belajar membaca arsip, memeriksa pahlawan, dan menolak jawaban tunggal. Perubahan berjalan lambat, tetapi tidak berhenti."
+      },
+      {
+        "id": "s11_penjaga_abadi",
+        "name": "Penjaga Abadi",
+        "minPct": 0.3,
+        "requiresFlags": [
+          "saga9_final",
+          "eternal_guardian11",
+          "unchecked_copy11"
+        ],
+        "desc": "Salinan protagonis memimpin selamanya. Dunia stabil, tetapi tidak ada lagi pemilu, pengganti, atau cara untuk mengatakan bahwa penjaga sudah salah."
+      },
+      {
+        "id": "s11_a71_b1",
+        "name": "Surat Terbuka",
+        "early": true,
+        "minPct": 0,
+        "desc": "Surat undangan dibuka. Dewan mengklaim protagonis sebagai anggota kehormatan, dan kritik dianggap pengkhianatan."
+      },
+      {
+        "id": "s11_a71_b2",
+        "name": "Piagam Warisan",
+        "early": true,
+        "minPct": 0,
+        "desc": "Piagam disahkan. Tafsir tunggal menjadi hukum, dan perubahan hanya boleh lewat dewan."
+      },
+      {
+        "id": "s11_a71_b3",
+        "name": "Anggota Lama",
+        "early": true,
+        "minPct": 0,
+        "desc": "Anggota lama muncul kembali. Mereka membawa dana, jaringan, dan masa lalu yang tidak pernah diadili."
+      },
+      {
+        "id": "s11_a71_b4",
+        "name": "Kursi Kehormatan",
+        "early": true,
+        "minPct": 0,
+        "desc": "Kursi kehormatan diterima. Protagonis menjadi simbol, tetapi tidak lagi bisa menolak keputusan dewan."
+      },
+      {
+        "id": "s11_a71_b5",
+        "name": "Yayasan Warisan",
+        "early": true,
+        "minPct": 0,
+        "desc": "Yayasan warisan mengumpulkan dana abadi. Uang mengalir ke museum, sekolah, dan media yang mengagungkan protagonis."
+      },
+      {
+        "id": "s11_a71_b6",
+        "name": "Museum Protagonis",
+        "early": true,
+        "minPct": 0,
+        "desc": "Museum protagonis dibuka. Sejarah disederhanakan menjadi kisah pahlawan tanpa keraguan."
+      },
+      {
+        "id": "s11_a71_b7",
+        "name": "Sumpah Penjaga",
+        "early": true,
+        "minPct": 0,
+        "desc": "Sumpah penjaga diwajibkan bagi pejabat. Loyalitas diukur dengan kesediaan mengulang narasi resmi."
+      },
+      {
+        "id": "s11_a71_b8",
+        "name": "Warisan Pertama",
+        "early": true,
+        "minPct": 0,
+        "desc": "Warisan pertama diumumkan. Negara berjalan menuju masa depan yang sudah ditulis oleh orang yang tidak dipilih."
+      },
+      {
+        "id": "s11_a72_b1",
+        "name": "Kota Model",
+        "early": true,
+        "minPct": 0,
+        "desc": "Kota model menjadi rujukan nasional. Warga yang tidak setuju dipindahkan ke blok lain."
+      },
+      {
+        "id": "s11_a72_b2",
+        "name": "Rumah Pintar",
+        "early": true,
+        "minPct": 0,
+        "desc": "Rumah pintar merekam kebiasaan keluarga. Data dipakai untuk menilai kelayakan bantuan."
+      },
+      {
+        "id": "s11_a72_b3",
+        "name": "Sekolah Model",
+        "early": true,
+        "minPct": 0,
+        "desc": "Sekolah model mencetak murid yang patuh. Kreativitas dianggap risiko."
+      },
+      {
+        "id": "s11_a72_b4",
+        "name": "Pasar Teratur",
+        "early": true,
+        "minPct": 0,
+        "desc": "Pasar teratur menaikkan sewa. Pedagang kecil pindah ke pinggir kota."
+      },
+      {
+        "id": "s11_a72_b5",
+        "name": "Klinik Pintar",
+        "early": true,
+        "minPct": 0,
+        "desc": "Klinik pintar membagikan data pasien ke perusahaan asuransi. Warga tidak pernah diminta izin."
+      },
+      {
+        "id": "s11_a72_b6",
+        "name": "Kamera Kota",
+        "early": true,
+        "minPct": 0,
+        "desc": "Kamera kota memantau setiap gerak. Kejahatan turun, tetapi warga berhenti berkumpul."
+      },
+      {
+        "id": "s11_a72_b7",
+        "name": "Kota Tanpa Oposisi",
+        "early": true,
+        "minPct": 0,
+        "desc": "Oposisi lokal dibubarkan. Kota berjalan rapi tanpa perdebatan."
+      },
+      {
+        "id": "s11_a72_b8",
+        "name": "Kota yang Bertanya",
+        "early": true,
+        "minPct": 0,
+        "desc": "Kota yang bertanya membuka data dan membiarkan warga menolak. Pembangunan melambat, tetapi warga merasa memiliki."
+      },
+      {
+        "id": "s11_a73_b1",
+        "name": "Ratifikasi Menang",
+        "early": true,
+        "minPct": 0,
+        "desc": "Ratifikasi menang dengan suara besar. Warisan menjadi konstitusi, dan kritik menjadi pelanggaran."
+      },
+      {
+        "id": "s11_a73_b2",
+        "name": "Kandidat Tunggal",
+        "early": true,
+        "minPct": 0,
+        "desc": "Kandidat tunggal menang. Rakyat memilih, tetapi tidak punya pilihan."
+      },
+      {
+        "id": "s11_a73_b3",
+        "name": "Suara Wajib",
+        "early": true,
+        "minPct": 0,
+        "desc": "Suara wajib diberlakukan. Warga yang menolak dicatat sebagai tidak loyal."
+      },
+      {
+        "id": "s11_a73_b4",
+        "name": "Kampanye Warisan",
+        "early": true,
+        "minPct": 0,
+        "desc": "Kampanye warisan memenuhi ruang publik. Narasi lain tidak punya tempat."
+      },
+      {
+        "id": "s11_a73_b5",
+        "name": "Dana Abadi",
+        "early": true,
+        "minPct": 0,
+        "desc": "Dana abadi kampanye mengalir tanpa batas. Kandidat yang kritis kehabisan biaya."
+      },
+      {
+        "id": "s11_a73_b6",
+        "name": "Oposisi Terlarang",
+        "early": true,
+        "minPct": 0,
+        "desc": "Oposisi dilarang atas nama stabilitas. Pemilu berjalan tanpa lawan."
+      },
+      {
+        "id": "s11_a73_b7",
+        "name": "Ratifikasi Gagal",
+        "early": true,
+        "minPct": 0,
+        "desc": "Ratifikasi gagal. Dewan menyalahkan oposisi, dan darurat diperpanjang."
+      },
+      {
+        "id": "s11_a73_b8",
+        "name": "Pemilu Terbuka",
+        "early": true,
+        "minPct": 0,
+        "desc": "Pemilu terbuka berjalan tanpa jaminan hasil. Legitimasi tumbuh lambat, tetapi nyata."
+      },
+      {
+        "id": "s11_a74_b1",
+        "name": "Hakim Warisan",
+        "early": true,
+        "minPct": 0,
+        "desc": "Hakim warisan menolak menguji putusan dewan. Hukum menjadi upacara."
+      },
+      {
+        "id": "s11_a74_b2",
+        "name": "Tafsir Tunggal",
+        "early": true,
+        "minPct": 0,
+        "desc": "Tafsir tunggal menjadi wajib. Pendapat lain dianggap penghinaan."
+      },
+      {
+        "id": "s11_a74_b3",
+        "name": "Putusan Teladan",
+        "early": true,
+        "minPct": 0,
+        "desc": "Putusan teladan dipakai untuk semua perkara. Konteks baru tidak lagi penting."
+      },
+      {
+        "id": "s11_a74_b4",
+        "name": "Banding Terlarang",
+        "early": true,
+        "minPct": 0,
+        "desc": "Banding dilarang. Korban tidak punya jalan kedua."
+      },
+      {
+        "id": "s11_a74_b5",
+        "name": "Saksi Protagonis",
+        "early": true,
+        "minPct": 0,
+        "desc": "Saksi protagonis dipakai untuk membenarkan segalanya. Tidak ada yang berani bertanya."
+      },
+      {
+        "id": "s11_a74_b6",
+        "name": "Arsip Putusan",
+        "early": true,
+        "minPct": 0,
+        "desc": "Arsip putusan ditutup. Sejarah hukum hanya berisi kemenangan."
+      },
+      {
+        "id": "s11_a74_b7",
+        "name": "Putusan Akhir",
+        "early": true,
+        "minPct": 0,
+        "desc": "Putusan akhir mengikat semua. Keadilan berhenti menjadi proses."
+      },
+      {
+        "id": "s11_a74_b8",
+        "name": "Mahkamah Terbuka",
+        "early": true,
+        "minPct": 0,
+        "desc": "Mahkamah terbuka mengakui ketidaksempurnaan. Kepercayaan tumbuh perlahan."
+      },
+      {
+        "id": "s11_a75_b1",
+        "name": "Dana Abadi",
+        "early": true,
+        "minPct": 0,
+        "desc": "Dana abadi dikunci untuk monumen. Anggaran kesehatan dan sekolah menunggu."
+      },
+      {
+        "id": "s11_a75_b2",
+        "name": "Saham Warisan",
+        "early": true,
+        "minPct": 0,
+        "desc": "Saham warisan berpindah ke tangan dewan. Negara kehilangan kendali."
+      },
+      {
+        "id": "s11_a75_b3",
+        "name": "Utang Monumen",
+        "early": true,
+        "minPct": 0,
+        "desc": "Utang monumen diwariskan ke generasi berikutnya. Anak-anak membayar bangunan yang tidak mereka minta."
+      },
+      {
+        "id": "s11_a75_b4",
+        "name": "Pajak Warisan",
+        "early": true,
+        "minPct": 0,
+        "desc": "Pajak warisan menaikkan beban warga. Layanan publik tidak ikut membaik."
+      },
+      {
+        "id": "s11_a75_b5",
+        "name": "Kartu Warga",
+        "early": true,
+        "minPct": 0,
+        "desc": "Kartu warga mengumpulkan data. Bantuan hanya diberikan kepada yang setuju dipantau."
+      },
+      {
+        "id": "s11_a75_b6",
+        "name": "Bank Tanah",
+        "early": true,
+        "minPct": 0,
+        "desc": "Bank tanah mengambil tanah adat. Warga mendapat sertifikat yang tidak bisa dipakai."
+      },
+      {
+        "id": "s11_a75_b7",
+        "name": "Audit Warisan",
+        "early": true,
+        "minPct": 0,
+        "desc": "Audit warisan menemukan selisih. Laporan ditutup karena dianggap merusak citra."
+      },
+      {
+        "id": "s11_a75_b8",
+        "name": "Bank Terbuka",
+        "early": true,
+        "minPct": 0,
+        "desc": "Bank terbuka membuka buku. Warga tahu utangnya, tetapi tidak bisa membatalkannya."
+      },
+      {
+        "id": "s11_a76_b1",
+        "name": "Buku Warisan",
+        "early": true,
+        "minPct": 0,
+        "desc": "Buku warisan menjadi bacaan wajib. Buku lain ditarik dari perpustakaan."
+      },
+      {
+        "id": "s11_a76_b2",
+        "name": "Kurikulum Protagonis",
+        "early": true,
+        "minPct": 0,
+        "desc": "Kurikulum protagonis mengajarkan kemenangan tanpa konteks. Murid menghafal nama, bukan sebab."
+      },
+      {
+        "id": "s11_a76_b3",
+        "name": "Guru Warisan",
+        "early": true,
+        "minPct": 0,
+        "desc": "Guru warisan hanya boleh mengajar versi resmi. Guru kritis dipindahkan."
+      },
+      {
+        "id": "s11_a76_b4",
+        "name": "Museum Pahlawan",
+        "early": true,
+        "minPct": 0,
+        "desc": "Museum pahlawan menampilkan protagonis tanpa kesalahan. Pengunjung keluar dengan kagum, bukan pertanyaan."
+      },
+      {
+        "id": "s11_a76_b5",
+        "name": "Ujian Kesetiaan",
+        "early": true,
+        "minPct": 0,
+        "desc": "Ujian kesetiaan menilai murid dari jawaban resmi. Kreativitas dianggap penyimpangan."
+      },
+      {
+        "id": "s11_a76_b6",
+        "name": "Perpustakaan Tertutup",
+        "early": true,
+        "minPct": 0,
+        "desc": "Perpustakaan tertutup untuk umum. Hanya guru warisan yang boleh membaca arsip."
+      },
+      {
+        "id": "s11_a76_b7",
+        "name": "Murid yang Bertanya",
+        "early": true,
+        "minPct": 0,
+        "desc": "Murid yang bertanya dihukum. Kelas kembali tenang, dan masa depan kehilangan satu suara."
+      },
+      {
+        "id": "s11_a76_b8",
+        "name": "Sekolah Terbuka",
+        "early": true,
+        "minPct": 0,
+        "desc": "Sekolah terbuka mengajarkan beberapa versi. Murid bingung, tetapi belajar memeriksa."
+      },
+      {
+        "id": "s11_a77_b1",
+        "name": "Berita Warisan",
+        "early": true,
+        "minPct": 0,
+        "desc": "Berita warisan menghilangkan pertanyaan. Publik mendengar jawaban sebelum mendengar masalah."
+      },
+      {
+        "id": "s11_a77_b2",
+        "name": "Narasi Pahlawan",
+        "early": true,
+        "minPct": 0,
+        "desc": "Narasi pahlawan menjadi satu-satunya cerita. Nuansa dianggap tidak perlu."
+      },
+      {
+        "id": "s11_a77_b3",
+        "name": "Kritik Terlarang",
+        "early": true,
+        "minPct": 0,
+        "desc": "Kritik dilarang atas nama persatuan. Redaksi menutup investigasi."
+      },
+      {
+        "id": "s11_a77_b4",
+        "name": "Bot Warisan",
+        "early": true,
+        "minPct": 0,
+        "desc": "Bot warisan membuat kritik tampak minoritas. Warga berhenti berbicara."
+      },
+      {
+        "id": "s11_a77_b5",
+        "name": "Sensor Lembut",
+        "early": true,
+        "minPct": 0,
+        "desc": "Sensor lembut menurunkan jangkauan kritik. Tidak ada larangan, tetapi tidak ada pembaca."
+      },
+      {
+        "id": "s11_a77_b6",
+        "name": "Jurnalis Oposisi",
+        "early": true,
+        "minPct": 0,
+        "desc": "Jurnalis oposisi kehilangan izin. Kebenaran tetap ada, tetapi tidak bisa disiarkan."
+      },
+      {
+        "id": "s11_a77_b7",
+        "name": "Media Rakyat",
+        "early": true,
+        "minPct": 0,
+        "desc": "Media rakyat tumbuh tanpa dana. Ia benar, tetapi kalah cepat."
+      },
+      {
+        "id": "s11_a77_b8",
+        "name": "Informasi Terbuka",
+        "early": true,
+        "minPct": 0,
+        "desc": "Informasi terbuka membuat publik sibuk memeriksa. Kebenaran lambat, tetapi bisa dikoreksi."
+      },
+      {
+        "id": "s11_a78_b1",
+        "name": "Darurat Permanen",
+        "early": true,
+        "minPct": 0,
+        "desc": "Darurat permanen disahkan. Kritik dianggap menghambat penyelamatan."
+      },
+      {
+        "id": "s11_a78_b2",
+        "name": "Banjir Warisan",
+        "early": true,
+        "minPct": 0,
+        "desc": "Banjir besar melumpuhkan kota. Bantuan datang hanya untuk wilayah pendukung dewan."
+      },
+      {
+        "id": "s11_a78_b3",
+        "name": "Kekeringan Warisan",
+        "early": true,
+        "minPct": 0,
+        "desc": "Kekeringan menghancurkan panen. Petani berutang, dan tanah dijual ke yayasan warisan."
+      },
+      {
+        "id": "s11_a78_b4",
+        "name": "Pangan Warisan",
+        "early": true,
+        "minPct": 0,
+        "desc": "Pangan darurat dibagikan dengan syarat. Warga miskin menerima bantuan, tetapi kehilangan suara."
+      },
+      {
+        "id": "s11_a78_b5",
+        "name": "Relokasi Warisan",
+        "early": true,
+        "minPct": 0,
+        "desc": "Relokasi berjalan tanpa persetujuan. Tanah adat menjadi proyek monumen."
+      },
+      {
+        "id": "s11_a78_b6",
+        "name": "Kontrak Darurat",
+        "early": true,
+        "minPct": 0,
+        "desc": "Kontrak darurat menjual hutan adat. Warga mendapat upah, tetapi kehilangan hutan."
+      },
+      {
+        "id": "s11_a78_b7",
+        "name": "Perjanjian Darurat",
+        "early": true,
+        "minPct": 0,
+        "desc": "Perjanjian darurat ditandatangani tanpa sanksi. Negara kembali ke kebiasaan lama."
+      },
+      {
+        "id": "s11_a78_b8",
+        "name": "Dunia yang Bertahan",
+        "early": true,
+        "minPct": 0,
+        "desc": "Dunia bertahan dengan belajar berbagi. Tidak ada kemenangan besar, hanya kerja panjang."
+      },
+      {
+        "id": "s11_a79_b1",
+        "name": "Penjaga Terakhir",
+        "early": true,
+        "minPct": 0,
+        "desc": "Penjaga terakhir diangkat tanpa pemilu. Ia mengaku suara protagonis, tetapi tidak bisa diganti."
+      },
+      {
+        "id": "s11_a79_b2",
+        "name": "Salinan Protagonis",
+        "early": true,
+        "minPct": 0,
+        "desc": "Salinan protagonis mengambil alih. Warga merasa dipimpin oleh orang yang sudah mati."
+      },
+      {
+        "id": "s11_a79_b3",
+        "name": "Wasiat Penjaga",
+        "early": true,
+        "minPct": 0,
+        "desc": "Wasiat penjaga dibacakan. Keputusan protagonis menjadi hukum yang tidak bisa dikoreksi."
+      },
+      {
+        "id": "s11_a79_b4",
+        "name": "Dewan Penjaga",
+        "early": true,
+        "minPct": 0,
+        "desc": "Dewan penjaga mengangkat diri sendiri. Kolektif menjadi nama lain untuk kekuasaan tertutup."
+      },
+      {
+        "id": "s11_a79_b5",
+        "name": "Kursi Abadi",
+        "early": true,
+        "minPct": 0,
+        "desc": "Kursi abadi diisi salinan. Tidak ada pemilu, tidak ada pengganti, tidak ada akhir."
+      },
+      {
+        "id": "s11_a79_b6",
+        "name": "Simulasi Akhir",
+        "early": true,
+        "minPct": 0,
+        "desc": "Simulasi akhir memprediksi semua pilihan. Warga merasa bebas, tetapi hasilnya sudah ditentukan."
+      },
+      {
+        "id": "s11_a79_b7",
+        "name": "Kudeta Warisan",
+        "early": true,
+        "minPct": 0,
+        "desc": "Kudeta berhasil atas nama menyelamatkan warisan. Darurat diperpanjang tanpa batas."
+      },
+      {
+        "id": "s11_a79_b8",
+        "name": "Meja Akhir",
+        "early": true,
+        "minPct": 0,
+        "desc": "Meja akhir menawarkan satu keputusan terakhir. Tidak ada jalan kembali."
+      },
+      {
+        "id": "s11_a80_b1",
+        "name": "Pagi Terakhir",
+        "early": true,
+        "minPct": 0,
+        "desc": "Pagi terakhir datang tanpa upacara. Warga kembali bekerja, dan tidak ada monumen yang selesai."
+      },
+      {
+        "id": "s11_a80_b2",
+        "name": "Kursi Kosong",
+        "early": true,
+        "minPct": 0,
+        "desc": "Kursi kosong tetap kosong. Tidak ada yang berani duduk tanpa mandat."
+      },
+      {
+        "id": "s11_a80_b3",
+        "name": "Suara Tak Terprediksi",
+        "early": true,
+        "minPct": 0,
+        "desc": "Suara tak terprediksi membuat rencana negara kacau. Kebebasan menang, kepastian kalah."
+      },
+      {
+        "id": "s11_a80_b4",
+        "name": "Konstitusi Tak Selesai",
+        "early": true,
+        "minPct": 0,
+        "desc": "Konstitusi dibiarkan terbuka. Setiap generasi bisa mengubahnya, dan tidak ada yang bisa mengklaim akhir."
+      },
+      {
+        "id": "s11_a80_b5",
+        "name": "Mahkamah Rakyat",
+        "early": true,
+        "minPct": 0,
+        "desc": "Mahkamah rakyat menghukum cepat. Sebagian putusan adil, sebagian menjadi pembalasan."
+      },
+      {
+        "id": "s11_a80_b6",
+        "name": "Bank Diawasi",
+        "early": true,
+        "minPct": 0,
+        "desc": "Bank diawasi publik. Investasi melambat, dan janji pertumbuhan mundur."
+      },
+      {
+        "id": "s11_a80_b7",
+        "name": "Media Warga",
+        "early": true,
+        "minPct": 0,
+        "desc": "Media warga menyebarkan kebenaran dan desas-desus. Tidak ada yang bisa memisahkan keduanya dengan cepat."
+      },
+      {
+        "id": "s11_a80_b8",
+        "name": "Akhir yang Terbuka",
+        "early": true,
+        "minPct": 0,
+        "desc": "Akhir dibiarkan terbuka. Tidak ada pahlawan abadi, hanya pekerjaan yang harus dilanjutkan."
+      },
       {
         "id": "s10_konsensus_dibuka",
         "name": "Konsensus Dibuka",
@@ -102163,7 +118643,7 @@ window.VN_DATA = {
         "desc": "Dewan bayangan menang. Hukum menjadi alat tawar, dan jaringan global menguasai jalur energi, pelayaran, serta keadilan."
       }
     ],
-    "maxScore": 115842
+    "maxScore": 135042
   },
   "references": [
     {
@@ -102842,7 +119322,7 @@ window.VN_DATA = {
       "note": "Kabinet bayangan, konstitusi, kedaulatan, dan warisan institusi."
     }
   ],
-  "mainLength": 765,
+  "mainLength": 885,
   "creator": "Irhas Abdul Rosyid",
   "acts": [
     {
@@ -103544,6 +120024,106 @@ window.VN_DATA = {
       "summary": "Akta 70 · Peradaban Terbuka — tidak ada sistem sempurna; hanya peradaban yang mau terus memeriksa dirinya.",
       "saga": 10,
       "difficulty": "Konsensus"
+    },
+    {
+      "number": 71,
+      "title": "Dewan Warisan",
+      "motif": "Surat undangan, piagam warisan, dan kursi kehormatan",
+      "rank": "Jaksa Agung · Penjaga Peradaban Terbuka",
+      "promote": "Jaksa Agung · Penyelidik Dewan Warisan",
+      "summary": "Akta 71 · Dewan Warisan — sekutu lama ingin mengabadikan kemenangan protagonis menjadi doktrin.",
+      "saga": 11,
+      "difficulty": "Warisan"
+    },
+    {
+      "number": 72,
+      "title": "Kota Percontohan",
+      "motif": "Kota model, rumah pintar, kamera kota, dan warga percontohan",
+      "rank": "Jaksa Agung · Penyelidik Dewan Warisan",
+      "promote": "Jaksa Agung · Penjaga Kota Percontohan",
+      "summary": "Akta 72 · Kota Percontohan — kota sempurna dibangun sebagai monumen, tetapi warga tidak boleh bertanya.",
+      "saga": 11,
+      "difficulty": "Warisan"
+    },
+    {
+      "number": 73,
+      "title": "Pemilu Penutup",
+      "motif": "Pemilu ratifikasi, kandidat tunggal, suara wajib, dan oposisi terlarang",
+      "rank": "Jaksa Agung · Penjaga Kota Percontohan",
+      "promote": "Jaksa Agung · Penyelidik Pemilu Penutup",
+      "summary": "Akta 73 · Pemilu Penutup — pemilu dijadikan upacara untuk mengesahkan warisan.",
+      "saga": 11,
+      "difficulty": "Kanon"
+    },
+    {
+      "number": 74,
+      "title": "Mahkamah Warisan",
+      "motif": "Hakim warisan, tafsir tunggal, putusan teladan, dan banding terlarang",
+      "rank": "Jaksa Agung · Penyelidik Pemilu Penutup",
+      "promote": "Jaksa Agung · Penuntut Mahkamah Warisan",
+      "summary": "Akta 74 · Mahkamah Warisan — pengadilan mengubah pilihan protagonis menjadi doktrin yang tidak bisa dibanding.",
+      "saga": 11,
+      "difficulty": "Kanon"
+    },
+    {
+      "number": 75,
+      "title": "Bank Warisan",
+      "motif": "Dana abadi, saham warisan, utang monumen, dan kartu warga",
+      "rank": "Jaksa Agung · Penuntut Mahkamah Warisan",
+      "promote": "Jaksa Agung · Penuntut Bank Warisan",
+      "summary": "Akta 75 · Bank Warisan — monumen dibangun dengan utang, dan warga membayarnya lintas generasi.",
+      "saga": 11,
+      "difficulty": "Monumen"
+    },
+    {
+      "number": 76,
+      "title": "Sekolah Warisan",
+      "motif": "Buku warisan, kurikulum protagonis, ujian kesetiaan, dan museum pahlawan",
+      "rank": "Jaksa Agung · Penuntut Bank Warisan",
+      "promote": "Jaksa Agung · Penjaga Sekolah Warisan",
+      "summary": "Akta 76 · Sekolah Warisan — anak-anak belajar mengagumi protagonis, bukan memeriksa kekuasaan.",
+      "saga": 11,
+      "difficulty": "Monumen"
+    },
+    {
+      "number": 77,
+      "title": "Media Warisan",
+      "motif": "Berita warisan, narasi pahlawan, kritik terlarang, dan sensor lembut",
+      "rank": "Jaksa Agung · Penjaga Sekolah Warisan",
+      "promote": "Jaksa Agung · Penuntut Media Warisan",
+      "summary": "Akta 77 · Media Warisan — kebenaran diganti narasi, dan kritik dianggap pengkhianatan.",
+      "saga": 11,
+      "difficulty": "Darurat"
+    },
+    {
+      "number": 78,
+      "title": "Darurat Warisan",
+      "motif": "Darurat permanen, banjir, kekeringan, pangan, dan darurat untuk kekuasaan",
+      "rank": "Jaksa Agung · Penuntut Media Warisan",
+      "promote": "Jaksa Agung · Negosiator Darurat Warisan",
+      "summary": "Akta 78 · Darurat Warisan — bencana dipakai untuk memperpanjang kekuasaan yang mengaku menjaga warisan.",
+      "saga": 11,
+      "difficulty": "Darurat"
+    },
+    {
+      "number": 79,
+      "title": "Penjaga Terakhir",
+      "motif": "Salinan protagonis, wasiat penjaga, kursi abadi, dan kudeta warisan",
+      "rank": "Jaksa Agung · Negosiator Darurat Warisan",
+      "promote": "Jaksa Agung · Penuntut Penjaga Terakhir",
+      "summary": "Akta 79 · Penjaga Terakhir — dewan menciptakan salinan protagonis untuk menjaga warisan selamanya.",
+      "saga": 11,
+      "difficulty": "Akhir"
+    },
+    {
+      "number": 80,
+      "title": "Akhir yang Terbuka",
+      "motif": "Kursi kosong, konstitusi tak selesai, dan masa depan yang tidak boleh dibekukan",
+      "rank": "Jaksa Agung · Penuntut Penjaga Terakhir",
+      "promote": "Jaksa Agung · Penjaga Akhir yang Terbuka",
+      "summary": "Akta 80 · Akhir yang Terbuka — penutup sejati adalah meninggalkan cerita yang bisa dikoreksi.",
+      "saga": 11,
+      "difficulty": "Akhir"
     }
   ],
   "sagas": [
@@ -103596,6 +120176,11 @@ window.VN_DATA = {
       "title": "Saga X · Peradaban Terbuka",
       "acts": "61–70",
       "blurb": "Bekas akar, kota tanpa penjaga, pemilu algoritma, mahkamah bumi, bank tanpa negara, sekolah ingatan, perang informasi, darurat iklim, konsensus, dan dunia yang harus memilih: penutup dari seluruh perjalanan."
+    },
+    {
+      "title": "Saga XI · Warisan Terakhir",
+      "acts": "71–80",
+      "blurb": "Dewan warisan, kota percontohan, pemilu penutup, mahkamah warisan, bank monumen, sekolah pahlawan, media resmi, darurat permanen, salinan protagonis, dan akhir yang sengaja dibiarkan terbuka: penutup paling akhir dari seluruh perjalanan."
     }
   ]
 };

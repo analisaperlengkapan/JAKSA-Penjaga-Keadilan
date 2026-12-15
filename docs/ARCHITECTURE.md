@@ -83,7 +83,7 @@ memiliki pilihan tambahan untuk masuk ke `3000` dengan flag `saga4_enter` dan
 `epilogue: true`, sehingga epilog tetap tampil sebelum layar ending dan tidak
 terpotong oleh Saga VI.
 
-`VN_DATA.sagas` menyimpan sepuluh kelompok besar. Setiap entri `VN_DATA.acts`
+`VN_DATA.sagas` menyimpan sebelas kelompok besar. Setiap entri `VN_DATA.acts`
 memiliki properti `saga` dan `difficulty`; akta 27–32 memakai tingkat
 **Absolut**. Kartu bab menampilkan nama saga dan tingkat kesulitan.
 
@@ -102,7 +102,7 @@ memiliki pilihan tambahan untuk masuk ke `4000` dengan flag `saga5_enter` dan
 `epilogue: true`, sehingga epilog tetap tampil sebelum layar ending dan tidak
 terpotong oleh Saga VII.
 
-`VN_DATA.sagas` menyimpan sepuluh kelompok besar. Akta 33–36 memakai tingkat
+`VN_DATA.sagas` menyimpan sebelas kelompok besar. Akta 33–36 memakai tingkat
 **Puncak**, sedangkan akta 37–40 memakai **Puncak Akhir**; kartu bab tetap
 menampilkan saga, tingkat, dan **Jenjang berikutnya** dari properti `promote`
 pada `VN_DATA.acts`.
@@ -123,8 +123,8 @@ Cabang pertama muncul otomatis lewat `after`; cabang berikutnya dituju lewat
 `next` eksplisit. Setiap cabang bisa membuka cabang lain, bergabung ke bab
 utama, atau berakhir lebih cepat. Delapan akhir utama Saga VII berada di awal
 array `endings` dan memakai flag `saga5_final`; beat epilog Saga VII memakai
-`requires: "saga5_final"`. `VN_DATA.end.maxScore` kini **115.842** agar
-persentase peringkat akhir sesuai dengan seluruh pilihan, termasuk Saga X.
+`requires: "saga5_final"`. `VN_DATA.end.maxScore` kini **135.042** agar
+persentase peringkat akhir sesuai dengan seluruh pilihan, termasuk Saga XI.
 
 ## Saga VIII dan Mahkota Tanpa Negara
 
@@ -234,6 +234,42 @@ Penggabungan silang yang tersedia antara lain `7200 → 7202 → 7203`,
 
 Sepuluh akhir utama Saga X berada di awal array `endings` dan memakai flag
 `saga8_final`; beat epilog Saga X memakai `requires: "saga8_final"`.
+
+## Saga XI dan Warisan Terakhir
+
+Akta 71–80 (`id` bab 8000–8119) adalah penutup paling akhir setelah bab 7119.
+Bab 7119 memiliki pilihan tambahan untuk masuk ke `8000` dengan flag
+`saga9_enter` dan `saga8_final`. Sepuluh akhir Saga X tetap memakai `end`
+eksplisit dan `epilogue: true`, sehingga epilog tetap tampil sebelum layar
+ending dan tidak terpotong oleh Saga XI.
+
+Akta 71–72 memakai tingkat **Warisan**, akta 73–74 **Kanon**, akta 75–76
+**Monumen**, akta 77–78 **Darurat**, dan akta 79–80 **Akhir**. Rantai jabatan
+protagonis kini berakhir di **Jaksa Agung · Penjaga Akhir yang Terbuka**;
+setiap `promote` pada satu akta sama dengan `rank` akta berikutnya, dari
+**Ajun Jaksa** di Akta 1 sampai **Penjaga Akhir yang Terbuka** di Akta 80.
+
+Setiap akta Saga XI memiliki delapan cabang berlapis pada `id` 8200–8279.
+Cabang pertama muncul otomatis lewat `after`; cabang berikutnya dituju lewat
+`next` eksplisit. Dua jalur awal bisa saling bergabung, lalu bertemu di lapis
+ketiga, keempat, kelima, dan meja akhir. Sepuluh pohon cabangnya:
+
+- `8200 → 8201 → 8203 → 8205 → 8207 → 8011`
+- `8208 → 8209 → 8211 → 8213 → 8215 → 8023`
+- `8216 → 8217 → 8219 → 8221 → 8223 → 8035`
+- `8224 → 8225 → 8227 → 8229 → 8231 → 8047`
+- `8232 → 8233 → 8235 → 8237 → 8239 → 8059`
+- `8240 → 8241 → 8243 → 8245 → 8247 → 8071`
+- `8248 → 8249 → 8251 → 8253 → 8255 → 8083`
+- `8256 → 8257 → 8259 → 8261 → 8263 → 8095`
+- `8264 → 8265 → 8267 → 8269 → 8271 → 8107`
+- `8272 → 8273 → 8275 → 8277 → 8279 → 8119`
+
+Penggabungan silang yang tersedia antara lain `8200 → 8202 → 8203`,
+`8201 → 8202`, `8203 → 8204`, `8204 → 8205`, dan `8205 → 8206`.
+
+Sepuluh akhir utama Saga XI berada di awal array `endings` dan memakai flag
+`saga9_final`; beat epilog Saga XI memakai `requires: "saga9_final"`.
 
 ## Profil pemain dan skema save
 
