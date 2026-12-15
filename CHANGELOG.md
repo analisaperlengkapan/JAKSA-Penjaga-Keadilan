@@ -2,6 +2,59 @@
 
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/).
 
+## [10.0.0] - 2026-12-19
+
+### Ditambahkan
+
+- **Saga X: Peradaban Terbuka** — sepuluh akta penutup (Akta 61–70):
+  **Bekas Akar**, **Kota Tanpa Penjaga**, **Pemilu Algoritma**,
+  **Mahkamah Bumi**, **Bank Tanpa Negara**, **Sekolah Ingatan**,
+  **Perang Informasi**, **Darurat Iklim**, **Konsensus**, dan
+  **Peradaban Terbuka**.
+- **120 bab utama baru** dan **80 cabang baru** dalam sepuluh pohon cabang
+  berlapis. Setiap akta memiliki delapan cabang: dua jalur awal bisa saling
+  bergabung, lalu bertemu di lapis ketiga, keempat, kelima, dan meja akhir.
+- **90 akhir baru** (10 akhir saga dan 80 akhir cabang) serta **14 beat epilog**
+  khusus Saga X.
+- Sebelas tokoh baru: **Bekas Akar**, **Wali Kota Tanpa Penjaga**,
+  **Arsitek Pemilu Algoritma**, **Hakim Mahkamah Bumi**,
+  **Direktur Bank Tanpa Negara**, **Kepala Sekolah Ingatan**,
+  **Jenderal Informasi**, **Negosiator Darurat Iklim**, **Konsensus**,
+  **Pendiri Konsensus**, dan **Murid Dunia**.
+- Pilihan baru di akhir Akta 60 untuk masuk ke Berkas Konsensus.
+- Plot twist penutup: Konsensus dilatih dari Arsip Ariadne, seluruh karier
+  protagonis menjadi data pelatihan, dan sistem global mengaku hanya membantu
+  sambil menghilangkan pilihan warga.
+
+### Diubah
+
+- Statistik total menjadi **765 bab utama**, **380 cabang**, **1328 keputusan**,
+  **70 akta**, **10 saga**, **501 akhir berbeda**, dan **110 beat epilog**.
+- Rantai jabatan protagonis disambung ulang dari **Ajun Jaksa** sampai
+  **Jaksa Agung · Penjaga Peradaban Terbuka**; setiap `promote` pada satu akta
+  kini sama dengan `rank` akta berikutnya.
+- Tingkat kesulitan akta 61–62 menjadi **Bekas Luka**, akta 63–64
+  **Tata Dunia**, akta 65–66 **Krisis Baru**, akta 67–68 **Darurat**, dan
+  akta 69–70 **Konsensus**.
+- Sepuluh akhir Saga IX tetap eksplisit dan memakai epilog sebelum layar
+  ending, sehingga tidak terpotong oleh Saga X.
+- `maxScore` diperbarui dari **96.642** menjadi **115.842**.
+- Kartu bab tetap menampilkan **Jenjang berikutnya** agar kenaikan jabatan
+  terlihat alami dari bawah sampai puncak.
+
+### Diperbaiki
+
+- Semua target `next`, `after`, dan `end` divalidasi; tidak ada target
+  menggantung.
+- Seluruh 80 akhir cabang Saga X dapat dicapai.
+- Sepuluh akhir utama Saga X terverifikasi lewat pemetaan flag.
+- Cabang berlapis diuji: `7200 → 7201 → 7203 → 7205 → 7207 → 7011` dan
+  penggabungan silang `7200 → 7202 → 7203`.
+- Cabang otomatis setelah bab 7003 hanya menawarkan satu cabang, tanpa
+  duplikasi.
+- ID akhir duplikat tetap bersih; tidak ada ID akhir yang dipakai dua kali.
+- Posisi epilog dan akhir paksa tetap aman saat save/resume.
+
 ## [9.0.0] - 2026-12-18
 
 ### Ditambahkan
