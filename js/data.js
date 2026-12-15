@@ -667,6 +667,270 @@ window.GAME_DATA = {
     }
   ],
 
+  communityZones: [
+    {
+      id: 'penyuluhan', name: 'Penerangan Hukum', full: 'Penerangan & Penyuluhan Hukum', icon: 'book',
+      desc: 'Jaksa Masuk Sekolah dan desa; literasi hukum preventif.'
+    },
+    {
+      id: 'restoratif', name: 'Keadilan Restoratif', full: 'Restorative Justice', icon: 'user',
+      desc: 'Mediasi, perdamaian, dan pemulihan korban untuk perkara tertentu.'
+    },
+    {
+      id: 'datun', name: 'Datun', full: 'Perdata & Tata Usaha Negara', icon: 'bank',
+      desc: 'Pendampingan hukum perdata/TUN dan aset negara.'
+    },
+    {
+      id: 'intelijen', name: 'Intelijen', full: 'Intelijen Kejaksaan', icon: 'eye',
+      desc: 'Deteksi dini, pemetaan kerawanan, dan pencegahan.'
+    },
+    {
+      id: 'pengawasan', name: 'Pengawasan', full: 'Pengawasan Internal', icon: 'shield',
+      desc: 'Audit kepatuhan, disiplin, dan integritas jaksa.'
+    }
+  ],
+
+  community: [
+    {
+      id: 'PB-01', cat: 'penyuluhan', title: 'Judi online di sekolah',
+      text: 'Siswa SMA melaporkan banyak teman terjerat judi online. Mereka meminta penjelasan tentang risiko hukum dan cara melapor.',
+      why: 'Penerangan hukum memberi literasi preventif sebelum perilaku berisiko berkembang menjadi perkara pidana.'
+    },
+    {
+      id: 'PB-02', cat: 'restoratif', title: 'Perkelahian remaja',
+      text: 'Dua remaja terlibat perkelahian ringan. Korban dan pelaku sepakat berdamai dengan syarat biaya pengobatan dan pembinaan.',
+      why: 'Keadilan restoratif menekankan pemulihan korban dan pertanggungjawaban pelaku untuk perkara yang memenuhi syarat.'
+    },
+    {
+      id: 'PB-03', cat: 'datun', title: 'Gugatan batas tanah desa',
+      text: 'Pemerintah desa digugat warga soal batas tanah. Kepala desa meminta pendampingan hukum untuk menghadapi gugatan.',
+      why: 'Sengketa perdata yang menyangkut kepentingan pemerintah desa ditangani melalui fungsi Datun.'
+    },
+    {
+      id: 'PB-04', cat: 'intelijen', title: 'Selebaran provokatif',
+      text: 'Menjelang pilkada, selebaran provokatif menyebar dan berpotensi memecah warga. Belum ada tindak pidana yang jelas.',
+      why: 'Intelijen melakukan deteksi dini dan pemetaan kerawanan sebelum konflik sosial meluas.'
+    },
+    {
+      id: 'PB-05', cat: 'pengawasan', title: 'Dugaan pungli oknum jaksa',
+      text: 'Warga melaporkan oknum jaksa meminta uang untuk mempercepat penyerahan berkas. Mereka meminta pemeriksaan internal.',
+      why: 'Pengawasan internal menangani dugaan pelanggaran kode etik dan disiplin pegawai kejaksaan.'
+    },
+    {
+      id: 'PB-06', cat: 'penyuluhan', title: 'Investasi bodong di pasar',
+      text: 'Kelompok warga hampir menyetor uang ke investasi yang menjanjikan keuntungan tetap. Mereka meminta sosialisasi hukum.',
+      why: 'Penerangan hukum membantu warga mengenali modus penipuan dan menyalurkan laporan melalui jalur yang tepat.'
+    },
+    {
+      id: 'PB-07', cat: 'restoratif', title: 'Pencurian sepeda oleh remaja',
+      text: 'Seorang remaja mencuri sepeda untuk membeli makan. Korban bersedia memaafkan jika ada pemulihan dan pembinaan.',
+      why: 'Keadilan restoratif dapat dipertimbangkan untuk perkara tertentu dengan syarat, persetujuan korban, dan pemulihan.'
+    },
+    {
+      id: 'PB-08', cat: 'datun', title: 'Sengketa kontrak BUMD',
+      text: 'Badan usaha milik daerah berselisih dengan vendor soal kontrak. Manajemen meminta pendapat hukum sebelum arbitrase.',
+      why: 'Datun memberikan bantuan hukum perdata kepada instansi pemerintah dan badan usaha milik daerah.'
+    },
+    {
+      id: 'PB-09', cat: 'intelijen', title: 'Pola kunjungan ke gudang bukti',
+      text: 'Petugas melihat pola kunjungan mencurigakan ke gudang barang bukti. Belum ada insiden, tetapi perlu pemetaan risiko.',
+      why: 'Intelijen mengumpulkan dan menganalisis informasi untuk mencegah gangguan keamanan dan barang bukti.'
+    },
+    {
+      id: 'PB-10', cat: 'pengawasan', title: 'Barang bukti tak tercatat',
+      text: 'Tim menemukan barang bukti tidak tercatat di register selama tiga hari. Perlu pemeriksaan kepatuhan prosedur.',
+      why: 'Pengawasan memeriksa kepatuhan administrasi dan prosedur agar rantai bukti tetap terjaga.'
+    },
+    {
+      id: 'PB-11', cat: 'penyuluhan', title: 'Perlindungan data pribadi',
+      text: 'Komunitas warga meminta penjelasan tentang penipuan online dan perlindungan data pribadi.',
+      why: 'Penerangan hukum dapat menyasar literasi digital dan hak warga atas perlindungan data pribadi.'
+    },
+    {
+      id: 'PB-12', cat: 'restoratif', title: 'Perkelahian pelajar',
+      text: 'Dua pelajar terlibat perkelahian ringan. Sekolah dan orang tua sepakat menyelesaikan melalui mediasi dan pemulihan.',
+      why: 'Mediasi dan pemulihan hubungan dapat menjadi jalan keadilan restoratif bila memenuhi syarat dan disetujui pihak-pihak.'
+    }
+  ],
+
+  communityAdvanced: [
+    {
+      id: 'PL-01', cat: 'restoratif', title: 'Bentrok antarkampung',
+      text: 'Dua kelompok warga bentrok setelah pesta desa. Korban luka sudah dirawat, pelaku utama menyesal, dan tokoh masyarakat menawarkan mediasi.',
+      why: 'Keadilan restoratif dapat menjadi jalan bila korban setuju, pelaku bertanggung jawab, dan ada pemulihan yang terukur.',
+      prompt: 'Apa langkah penanganan yang paling tepat?',
+      options: [
+        { text: 'Pastikan korban setuju, pelaku bertanggung jawab, dan ada pemulihan; koordinasikan dengan penyidik.', ok: true, why: 'Restoratif bukan sekadar damai di atas kertas. Syarat, persetujuan korban, dan pemulihan harus diperiksa bersama penyidik.' },
+        { text: 'Hentikan perkara karena tokoh masyarakat sudah menandatangani perdamaian.', ok: false, why: 'Perdamaian warga tidak otomatis menghentikan perkara. Penyidik dan syarat hukum tetap harus diperiksa.' },
+        { text: 'Umumkan perdamaian tanpa melibatkan korban.', ok: false, why: 'Korban harus menjadi pihak utama. Perdamaian tanpa korban justru mengabaikan hak dan pemulihannya.' }
+      ]
+    },
+    {
+      id: 'PL-02', cat: 'penyuluhan', title: 'Hoaks bantuan sosial',
+      text: 'Pesan berantai menyebut warga tertentu akan menerima bantuan sosial jika menyerahkan data rekening. Warga mulai panik dan saling menuduh.',
+      why: 'Penerangan hukum membantu warga memverifikasi informasi dan melindungi data pribadi sebelum menjadi korban penipuan.',
+      prompt: 'Apa langkah pencegahan yang paling tepat?',
+      options: [
+        { text: 'Susun sosialisasi terbuka bersama pemerintah desa dan sediakan kanal klarifikasi resmi.', ok: true, why: 'Informasi resmi dan kanal klarifikasi memutus rantai hoaks tanpa mempermalukan warga.' },
+        { text: 'Sebarkan daftar penerima bantuan di grup tanpa verifikasi.', ok: false, why: 'Daftar yang belum terverifikasi memperbesar kebocoran data dan konflik antarwarga.' },
+        { text: 'Ancam warga yang menyebarkan pesan.', ok: false, why: 'Ancaman tidak menyelesaikan akar masalah dan dapat menutup ruang partisipasi warga.' }
+      ]
+    },
+    {
+      id: 'PL-03', cat: 'datun', title: 'Kontrak lahan kas desa',
+      text: 'BUMDes menandatangani kontrak sewa lahan kas desa dengan harga jauh di bawah pasar. Sebagian warga mempertanyakan keabsahan kontrak.',
+      why: 'Sengketa kontrak yang menyangkut aset desa memerlukan pendampingan hukum perdata dan tata usaha negara.',
+      prompt: 'Apa langkah berikutnya?',
+      options: [
+        { text: 'Kumpulkan dokumen kontrak, inventarisasi kerugian, dan berikan pendapat hukum tertulis.', ok: true, why: 'Datun bekerja berbasis dokumen dan analisis risiko, bukan tuduhan tanpa bukti.' },
+        { text: 'Tanda tangani addendum baru tanpa audit.', ok: false, why: 'Addendum tanpa audit justru dapat memperbesar kerugian dan melemahkan posisi desa.' },
+        { text: 'Serahkan seluruh sengketa kontrak ke kepolisian.', ok: false, why: 'Tidak semua sengketa kontrak adalah pidana. Jalur perdata dan TUN harus dipertimbangkan lebih dulu.' }
+      ]
+    },
+    {
+      id: 'PL-04', cat: 'intelijen', title: 'Ancaman terhadap saksi',
+      text: 'Menjelang sidang, saksi kunci menerima pesan ancaman. Belum terjadi kekerasan, tetapi polanya meningkat dan saksi mulai ketakutan.',
+      why: 'Intelijen memetakan risiko dan pola ancaman agar perlindungan saksi disiapkan sebelum insiden terjadi.',
+      prompt: 'Apa langkah penanganan yang paling tepat?',
+      options: [
+        { text: 'Petakan risiko, koordinasikan perlindungan saksi, dan dokumentasikan setiap ancaman.', ok: true, why: 'Deteksi dini dan dokumentasi menjadi dasar perlindungan yang proporsional.' },
+        { text: 'Publikasikan identitas saksi agar publik ikut mengawasi.', ok: false, why: 'Publikasi identitas justru memperbesar risiko dan melanggar prinsip perlindungan saksi.' },
+        { text: 'Abaikan karena belum ada korban.', ok: false, why: 'Ancaman adalah peringatan awal. Menunggu korban jatuh berarti melewatkan pencegahan.' }
+      ]
+    },
+    {
+      id: 'PL-05', cat: 'pengawasan', title: 'Jam kerja fiktif',
+      text: 'Audit internal menemukan beberapa pegawai mencatat jam kerja fiktif. Sebagian tugas tetap selesai, tetapi data presensi tidak konsisten.',
+      why: 'Pengawasan memeriksa kepatuhan, disiplin, dan sistem kerja tanpa mengabaikan due process.',
+      prompt: 'Apa langkah pengawasan yang paling tepat?',
+      options: [
+        { text: 'Audit presensi dan beban kerja, lakukan klarifikasi, lalu susun rekomendasi perbaikan.', ok: true, why: 'Pengawasan yang baik menyeimbangkan pembuktian, klarifikasi, dan perbaikan sistem.' },
+        { text: 'Umumkan nama pegawai di media sosial agar ada efek jera.', ok: false, why: 'Publikasi sebelum proses internal selesai melanggar due process dan merusak kepercayaan.' },
+        { text: 'Tutup laporan karena tidak ada kerugian negara.', ok: false, why: 'Pelanggaran disiplin tetap perlu diperiksa meskipun tidak ada kerugian keuangan langsung.' }
+      ]
+    },
+    {
+      id: 'PL-06', cat: 'restoratif', title: 'Pencurian kayu di hutan desa',
+      text: 'Seorang warga menebang kayu di hutan desa untuk membiayai pengobatan anaknya. Kerugian lingkungan dan nilai kayu masih dihitung.',
+      why: 'Restoratif dapat dipertimbangkan untuk perkara tertentu, tetapi tetap harus menimbang kerugian, pemulihan, dan kepentingan hukum.',
+      prompt: 'Apa langkah berikutnya?',
+      options: [
+        { text: 'Hitung kerugian, periksa syarat restoratif, dan koordinasikan dengan penyidik serta pengelola hutan.', ok: true, why: 'Kemanusiaan dan pemulihan lingkungan harus berjalan bersama, bukan saling meniadakan.' },
+        { text: 'Lepaskan pelaku tanpa proses karena ia miskin.', ok: false, why: 'Kemiskinan tidak menghapus perbuatan, tetapi menjadi pertimbangan dalam proses yang sah.' },
+        { text: 'Tuntut maksimal tanpa mempertimbangkan pemulihan.', ok: false, why: 'Penuntutan perlu proporsional dan mempertimbangkan kerugian serta upaya pemulihan.' }
+      ]
+    },
+    {
+      id: 'PL-07', cat: 'penyuluhan', title: 'Kekerasan dalam rumah tangga',
+      text: 'Seorang warga meminta bantuan karena mengalami kekerasan dalam rumah tangga. Ia takut melapor dan belum tahu hak serta layanan yang tersedia.',
+      why: 'Penerangan hukum dan rujukan layanan membantu korban memahami hak dan jalur perlindungan.',
+      prompt: 'Apa langkah pertama yang paling tepat?',
+      options: [
+        { text: 'Rujuk ke layanan perlindungan, jelaskan hak korban, dan koordinasikan penegakan hukum.', ok: true, why: 'Korban membutuhkan informasi, rasa aman, dan akses layanan sebelum mengambil keputusan.' },
+        { text: 'Sarankan korban berdamai di keluarga saja.', ok: false, why: 'Kekerasan bukan urusan privat semata. Korban berhak atas perlindungan dan proses hukum.' },
+        { text: 'Umumkan identitas korban agar kasus cepat ditangani.', ok: false, why: 'Identitas korban harus dilindungi. Publikasi dapat memperbesar risiko dan stigma.' }
+      ]
+    },
+    {
+      id: 'PL-08', cat: 'intelijen', title: 'Aliran dana ke oknum',
+      text: 'Informasi anonim menyebut ada aliran dana ke oknum pejabat dari perusahaan pemenang tender. Belum ada dokumen yang diverifikasi.',
+      why: 'Intelijen memverifikasi informasi secara tertutup dan menjaga kerahasiaan sebelum tindakan lanjutan.',
+      prompt: 'Apa langkah penanganan yang paling tepat?',
+      options: [
+        { text: 'Verifikasi informasi, jaga kerahasiaan, dan koordinasikan analisis dengan bidang terkait.', ok: true, why: 'Informasi mentah harus diuji. Kerahasiaan melindungi sumber dan proses penanganan.' },
+        { text: 'Konfrontasi langsung oknum tanpa bukti.', ok: false, why: 'Konfrontasi dini membocorkan penyelidikan dan dapat merusak pembuktian.' },
+        { text: 'Sebarkan informasi ke grup WhatsApp agar cepat viral.', ok: false, why: 'Informasi yang belum terverifikasi dapat menjadi fitnah dan membahayakan sumber.' }
+      ]
+    }
+  ],
+
+  trials: [
+    {
+      id: 'TD-01', no: 'BP/041/Pidsus/2026', unit: 'Tindak Pidana Khusus',
+      title: 'Bantuan Sosial yang Tidak Sampai',
+      facts: 'Audit menemukan mark-up pengadaan sembako bantuan sosial senilai Rp4,8 miliar. Kepala Dinas Sosial menandatangani laporan fiktif, dan dana mengalir ke rekening pribadi serta perusahaan rekanan.',
+      chargePrompt: 'Pilih pasal dakwaan utama yang paling tepat.',
+      charges: [
+        { t: 'Pasal 603 KUHP tentang tindak pidana korupsi', ok: true, why: 'Unsur memperkaya diri secara melawan hukum dan merugikan keuangan negara terpenuhi melalui laporan fiktif dan aliran dana pribadi.' },
+        { t: 'Pasal 604 KUHP tentang penyalahgunaan kewenangan', ok: false, why: 'Pasal 604 relevan, tetapi fakta pengambilan uang ke rekening pribadi lebih tepat didakwakan dengan Pasal 603.' },
+        { t: 'Pasal 362 KUHP tentang pencurian', ok: false, why: 'Pelaku memiliki kewenangan formal atas anggaran; perbuatannya adalah penyalahgunaan kewenangan, bukan pencurian biasa.' }
+      ],
+      evidencePrompt: 'Pilih empat alat bukti yang sah dan paling relevan.',
+      evidenceNeed: 4,
+      evidence: [
+        { t: 'Laporan audit BPK/BPKP tentang mark-up', valid: true, why: 'Dokumen resmi yang menghitung kerugian negara.' },
+        { t: 'Kontrak, kuitansi, dan dokumen pengadaan', valid: true, why: 'Menunjukkan transaksi dan penyimpangan dari harga pasar.' },
+        { t: 'Rekening koran dan mutasi ke rekening pribadi', valid: true, why: 'Melacak aliran dana kepada tersangka.' },
+        { t: 'Keterangan saksi staf dinas', valid: true, why: 'Menjelaskan peran dan proses pencairan dana.' },
+        { t: 'Rekaman sadapan tanpa izin pengadilan', valid: false, why: 'Sadapan tanpa izin dapat ditolak dan melanggar prosedur.' },
+        { t: 'Kabar WhatsApp warga yang belum diverifikasi', valid: false, why: 'Informasi mentah bukan alat bukti yang sah.' },
+        { t: 'Dokumen yang diambil tanpa surat izin', valid: false, why: 'Pengambilan dokumen harus melalui prosedur yang sah.' }
+      ],
+      objection: 'Penasihat hukum menyatakan dakwaan kabur karena tidak merinci kerugian negara dan peran kliennya.',
+      rebuttals: [
+        { t: 'Dakwaan memuat waktu, tempat, uraian perbuatan, dan nilai kerugian; rincian alat bukti dibuka dalam pembuktian.', ok: true, why: 'Dakwaan yang memuat unsur pokok dan uraian perbuatan tidak otomatis kabur; pembuktian melengkapi rinciannya.' },
+        { t: 'Kerugian negara tidak perlu dibuktikan karena sudah ada audit.', ok: false, why: 'Audit membantu, tetapi unsur kerugian tetap harus diuraikan dan dikaitkan dengan perbuatan tersangka.' },
+        { t: 'Minta majelis menghentikan perkara agar cepat selesai.', ok: false, why: 'Eksepsi diselesaikan berdasarkan hukum acara, bukan dengan menghentikan perkara karena alasan efisiensi.' }
+      ]
+    },
+    {
+      id: 'TD-02', no: 'BP/052/Pidum/2026', unit: 'Tindak Pidana Umum',
+      title: 'Sabu di Tas Bandara',
+      facts: 'Petugas bandara menemukan 500 gram sabu di dalam tas tersangka. Uji laboratorium memastikan barang itu metamfetamin, dan tersangka mengaku menyimpannya untuk orang lain.',
+      chargePrompt: 'Pilih pasal dakwaan utama yang paling tepat.',
+      charges: [
+        { t: 'Pasal 112 ayat (2) UU No. 35 Tahun 2009 tentang Narkotika', ok: true, why: 'Menguasai atau menyimpan narkotika golongan I dalam jumlah besar memenuhi unsur Pasal 112 ayat (2).' },
+        { t: 'Pasal 127 UU No. 35 Tahun 2009 tentang penyalahguna', ok: false, why: 'Pasal 127 menyasar penyalahguna untuk diri sendiri; fakta menunjukkan penguasaan 500 gram untuk orang lain.' },
+        { t: 'Pasal 362 KUHP tentang pencurian', ok: false, why: 'Tidak ada unsur pengambilan barang milik orang lain dalam perkara ini.' }
+      ],
+      evidencePrompt: 'Pilih empat alat bukti yang sah dan paling relevan.',
+      evidenceNeed: 4,
+      evidence: [
+        { t: 'Berita acara penangkapan dan penggeledahan', valid: true, why: 'Mencatat proses penangkapan dan penemuan barang secara resmi.' },
+        { t: 'Hasil uji laboratorium forensik', valid: true, why: 'Membuktikan jenis dan berat narkotika.' },
+        { t: 'Barang bukti 500 gram sabu yang tersegel', valid: true, why: 'Barang bukti utama dengan identitas dan segel yang terjaga.' },
+        { t: 'Rekaman CCTV bandara', valid: true, why: 'Bukti elektronik yang dapat diautentikasi dan mendukung penemuan.' },
+        { t: 'Tangkapan layar media sosial tanpa autentikasi', valid: false, why: 'Belum terverifikasi dan tidak dapat berdiri sendiri sebagai alat bukti.' },
+        { t: 'Keterangan saksi yang hanya mendengar kabar', valid: false, why: 'Keterangan tidak langsung tanpa dukungan bukti lain bersifat lemah.' },
+        { t: 'Surat dokter yang diduga dipalsukan', valid: false, why: 'Dokumen bermasalah tidak boleh dipakai sebagai alat bukti.' }
+      ],
+      objection: 'Penasihat hukum menyatakan barang bukti tidak tersegel sejak penyitaan sehingga rantai bukti putus.',
+      rebuttals: [
+        { t: 'BAP penyitaan, keterangan petugas, label barang bukti, dan uji lab menjelaskan rangkaian; segel dapat diperiksa di persidangan.', ok: true, why: 'Rantai bukti dinilai dari kesinambungan dokumen, keterangan, dan identitas barang, bukan dari satu klaim saja.' },
+        { t: 'Pengakuan tersangka sudah cukup, segel tidak perlu dibahas.', ok: false, why: 'Pengakuan bukan satu-satunya alat bukti; keabsahan barang bukti tetap harus diuji.' },
+        { t: 'Minta penyidik menyegel ulang tanpa berita acara.', ok: false, why: 'Penyegelan ulang tanpa catatan resmi justru merusak autentisitas dan rantai bukti.' }
+      ]
+    },
+    {
+      id: 'TD-03', no: 'BP/063/Pidsus/2026', unit: 'Tindak Pidana Khusus',
+      title: 'Perusahaan Cangkang',
+      facts: 'Tersangka menghimpun dana masyarakat melalui investasi fiktif, lalu memindahkannya ke beberapa perusahaan cangkang dan membeli properti mewah. Penyidik menemukan aliran dana dari rekening korban.',
+      chargePrompt: 'Pilih pasal dakwaan utama yang paling tepat.',
+      charges: [
+        { t: 'Pasal 607 KUHP tentang pencucian uang', ok: true, why: 'Unsur menyembunyikan atau menyamarkan asal-usul harta hasil tindak pidana terpenuhi melalui perusahaan cangkang dan properti.' },
+        { t: 'Pasal 378 KUHP tentang penipuan', ok: false, why: 'Penipuan dapat menjadi tindak pidana asal, tetapi fokus berkas ini adalah pencucian uangnya.' },
+        { t: 'Pasal 372 KUHP tentang penggelapan', ok: false, why: 'Dana dihimpun melalui investasi fiktif, bukan dititipkan lalu digelapkan.' }
+      ],
+      evidencePrompt: 'Pilih empat alat bukti yang sah dan paling relevan.',
+      evidenceNeed: 4,
+      evidence: [
+        { t: 'Keterangan para korban investasi', valid: true, why: 'Menjelaskan modus, janji keuntungan, dan kerugian korban.' },
+        { t: 'Mutasi rekening dan aliran dana antarrekening', valid: true, why: 'Menunjukkan pergerakan dana dari korban ke perusahaan cangkang.' },
+        { t: 'Akta pendirian perusahaan cangkang', valid: true, why: 'Menghubungkan kendaraan usaha dengan pihak yang mengendalikannya.' },
+        { t: 'Laporan analisis transaksi dari PPATK', valid: true, why: 'Membantu memetakan pola transaksi keuangan mencurigakan.' },
+        { t: 'Selebaran promosi tanpa izin OJK', valid: false, why: 'Selebaran saja tidak membuktikan aliran dana; perlu dikaitkan dengan bukti lain.' },
+        { t: 'Keterangan saksi yang hanya mendengar kabar', valid: false, why: 'Keterangan tidak langsung tanpa dukungan bukti lain bersifat lemah.' },
+        { t: 'Dokumen keuangan tanpa tanda tangan dan tidak terverifikasi', valid: false, why: 'Dokumen yang tidak dapat diverifikasi tidak layak dijadikan alat bukti.' }
+      ],
+      objection: 'Penasihat hukum menyatakan TPPU tidak dapat dituntut karena belum ada putusan untuk tindak pidana asalnya.',
+      rebuttals: [
+        { t: 'Pasal 69 UU No. 8 Tahun 2010 menegaskan TPPU dapat dituntut tanpa membuktikan tindak pidana asal lebih dahulu; aliran harta tetap harus dibuktikan.', ok: true, why: 'Pembuktian tindak pidana asal tidak menjadi syarat mutlak untuk memeriksa TPPU, tetapi hubungan harta dengan kejahatan tetap harus dibuktikan.' },
+        { t: 'TPPU tidak perlu tindak pidana asal sama sekali.', ok: false, why: 'TPPU tetap harus terkait harta hasil tindak pidana; yang tidak wajib adalah pembuktian asal lebih dahulu.' },
+        { t: 'Cukup tunjukkan harta banyak tanpa menelusuri aliran dana.', ok: false, why: 'Harta tanpa kaitan dengan aliran dana dan tindak pidana asal tidak cukup membuktikan pencucian uang.' }
+      ]
+    }
+  ],
+
   reports: [
     {
       id: 'R-01', cat: 'pidsus', title: 'Dugaan korupsi Dana Desa',
@@ -1417,6 +1681,9 @@ window.GAME_DATA = {
     { id: 'banding_clear', name: 'Berkas Bersih', icon: 'check', desc: 'Tuntaskan semua soal yang pernah salah di Berkas Evaluasi.' },
     { id: 'practice_first', name: 'Ruang Latihan', icon: 'medal', desc: 'Selesaikan satu sesi Latihan Terarah.' },
     { id: 'practice_perfect', name: 'Latihan Sempurna', icon: 'star', desc: 'Raih nilai 100 pada Latihan Terarah.' },
+    { id: 'community_expert', name: 'Jaksa Pembina', icon: 'book', desc: 'Raih minimal 85 pada Berkas Pengabdian.' },
+    { id: 'community_utama', name: 'Jaksa Pembina Utama', icon: 'medal', desc: 'Raih minimal 90 pada Berkas Pengabdian II.' },
+    { id: 'trial_handal', name: 'Jaksa Penuntut Handal', icon: 'gavel', desc: 'Raih minimal 270 dari 300 pada Berkas Dakwaan.' },
     { id: 'dilemma_first', name: 'Meja Dilema', icon: 'gavel', desc: 'Hadapi satu Dilema Adhyaksa.' },
     { id: 'dilemma_all', name: 'Delapan Keputusan', icon: 'check', desc: 'Hadapi seluruh delapan dilema cerita.' },
     { id: 'integrity_80', name: 'Integritas Terjaga', icon: 'shield', desc: 'Pertahankan integritas minimal 80 setelah dilema.' },
@@ -1878,7 +2145,11 @@ window.GAME_DATA = {
       { h: '46. Berkas Tembaga: Ruang Kajari', p: 'Arc enam adegan untuk Eselon III. Sebagai Kepala Kejaksaan Negeri, kamu mengelola anggaran, prioritas perkara, dan koordinasi lintas sektor. Nilai Koordinasi dan Integritas menentukan tiga akhir.' },
       { h: '47. Berkas Perak: Ruang Kajati', p: 'Arc tujuh adegan untuk Eselon II. Sebagai Kepala Kejaksaan Tinggi, kamu menghadapi perkara lintas kabupaten, tekanan politik, dan keputusan sumber daya. Nilai Strategi dan Akuntabilitas menentukan tiga akhir.' },
       { h: '48. Berkas Emas: Ruang JAM', p: 'Arc delapan adegan untuk Eselon I. Di ruang Jaksa Agung Muda, kamu menyelaraskan kebijakan nasional, pengawasan, dan koordinasi antar-bidang. Nilai Strategi dan Integritas menentukan tiga akhir.' },
-      { h: '49. Berkas Emas: Ruang Jaksa Agung', p: 'Arc sembilan adegan untuk Jaksa Agung. Kamu memimpin institusi, menjaga independensi, dan memutuskan arah reformasi di tengah krisis kepercayaan. Nilai Strategi dan Integritas menentukan tiga akhir.' }
+      { h: '49. Berkas Emas: Ruang Jaksa Agung', p: 'Arc sembilan adegan untuk Jaksa Agung. Kamu memimpin institusi, menjaga independensi, dan memutuskan arah reformasi di tengah krisis kepercayaan. Nilai Strategi dan Integritas menentukan tiga akhir.' },
+      { h: '50. Berkas Pengabdian', p: 'Mode pembinaan masyarakat di Peta Karier. Dua belas situasi warga menuntutmu memilih program yang tepat: penerangan hukum, keadilan restoratif, Datun, Intelijen, atau Pengawasan. Rekor tersimpan terpisah dari skor delapan tahap.' },
+      { h: '51. Berkas Pengabdian II', p: 'Tingkat lanjutan setelah skor 85+ pada Berkas Pengabdian. Delapan situasi berlapis: pilih program yang tepat, lalu pilih langkah penanganan yang menjaga korban, prosedur, dan integritas. Lencana Jaksa Pembina Utama menanti pada skor 90+.' }
+,
+      { h: '52. Berkas Dakwaan', p: 'Mode penuntutan setelah Tahap 2 selesai. Tiga berkas, tiga fase: pilih pasal dakwaan, ajukan empat alat bukti yang sah, lalu jawab eksepsi penasihat hukum. Skor maksimal 300; lencana Jaksa Penuntut Handal pada 270+.' }
     ],
     legalUpdates: {
       intro: 'Per 2 Januari 2026, Indonesia memakai KUHP baru dan KUHAP baru. Game ini memakai rujukan berikut, termasuk hukum lingkungan, agar cerita dan kuis tidak tertinggal dari hukum positif.',

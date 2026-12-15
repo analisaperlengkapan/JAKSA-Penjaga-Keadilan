@@ -1,0 +1,67 @@
+plugins {
+    id 'com.android.application'
+}
+
+def keystoreProperties = new Properties()
+def keystorePropertiesFile = rootProject.file('keystore.properties')
+if (keystorePropertiesFile.exists()) {
+    keystoreProperties.load(new FileInputStream(keystorePropertiesFile))
+}
+
+android {
+    namespace 'id.edukasi.jaksa'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'id.edukasi.jaksa'
+        minSdk 23
+        targetSdk 34
+        versionCode 41
+        versionName '4.8.0'
+    }
+
+    signingConfigs {
+        release {
+            if (keystorePropertiesFile.exists()) {
+                storeFile rootProject.file(keystoreProperties['storeFile'])
+                storePassword keystoreProperties['storePassword']
+                keyAlias keystoreProperties['keyAlias']
+                keyPassword keystoreProperties['keyPassword']
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig keystorePropertiesFile.exists() ? signingConfigs.release : signingConfigs.debug
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+def webRoot = rootProject.file('..')
+def generatedWebAssets = layout.buildDirectory.dir('generated/webAssets').get().asFile
+
+android.sourceSets.main.assets.srcDir generatedWebAssets
+
+tasks.register('syncWebAssets', Sync) {
+    from(webRoot) {
+        include 'index.html'
+        include 'classic.html'
+        include 'vn.html'
+        include '*.css'
+        include 'js/**'
+        exclude 'js/**/*.map'
+    }
+    into new File(generatedWebAssets, 'www')
+}
+
+tasks.named('preBuild').configure {
+    dependsOn 'syncWebAssets'
+}

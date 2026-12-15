@@ -1,0 +1,29 @@
+# Lisensi Konten Cerita
+
+Naskah cerita, karakter, dunia fiksi, dialog, dan aset visual orisinal dalam
+**JAKSA: Penjaga Keadilan** adalah karya **Irhas Abdul Rosyid** dan
+dilisensikan di bawah:
+
+**Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+(CC BY-NC-SA 4.0)**
+
+Ringkasan hak:
+
+- **Atribusi (BY):** cantumkan nama pencipta dan tautan ke proyek ini.
+- **NonKomersial (NC):** tidak untuk penggunaan komersial tanpa izin.
+- **BerbagiSerupa (SA):** karya turunan harus memakai lisensi yang sama.
+
+Teks lengkap lisensi: <https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.id>
+
+## Pengecualian
+
+- **Kode sumber** (HTML, CSS, JavaScript, Gradle, dan Java) memakai lisensi
+  **MIT**; lihat [`LICENSE`](LICENSE).
+- **Teks peraturan, putusan, dan dokumen hukum** yang dirujuk tetap milik
+  penerbit resmi masing-masing dan tidak dilisensikan ulang oleh proyek ini.
+- Nama dan lambang institusi negara tidak diklaim sebagai milik proyek.
+
+## Atribusi yang disarankan
+
+> “JAKSA: Penjaga Keadilan” oleh Irhas Abdul Rosyid, dilisensikan di bawah
+> CC BY-NC-SA 4.0.

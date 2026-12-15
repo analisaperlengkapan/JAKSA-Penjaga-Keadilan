@@ -203,6 +203,15 @@
       practiceRuns: 0,
       practiceDone: 0,
       practiceBest: 0,
+      communityBest: 0,
+      communityRuns: 0,
+      communityClears: 0,
+      communityAdvancedBest: 0,
+      communityAdvancedRuns: 0,
+      communityAdvancedClears: 0,
+      trialBest: 0,
+      trialRuns: 0,
+      trialClears: 0,
       integrity: 60,
       dilemmas: {},
       prestige: 0,
@@ -251,6 +260,15 @@
         var practiceRuns = typeof s.practiceRuns === 'number' && isFinite(s.practiceRuns) && s.practiceRuns >= 0 ? Math.floor(s.practiceRuns) : 0;
         var practiceDone = typeof s.practiceDone === 'number' && isFinite(s.practiceDone) && s.practiceDone >= 0 ? Math.floor(s.practiceDone) : 0;
         var practiceBest = typeof s.practiceBest === 'number' && isFinite(s.practiceBest) ? clamp(Math.floor(s.practiceBest), 0, 100) : 0;
+        var communityBest = typeof s.communityBest === 'number' && isFinite(s.communityBest) ? clamp(Math.floor(s.communityBest), 0, 100) : 0;
+        var communityRuns = typeof s.communityRuns === 'number' && isFinite(s.communityRuns) && s.communityRuns >= 0 ? Math.floor(s.communityRuns) : 0;
+        var communityClears = typeof s.communityClears === 'number' && isFinite(s.communityClears) && s.communityClears >= 0 ? Math.floor(s.communityClears) : 0;
+        var communityAdvancedBest = typeof s.communityAdvancedBest === 'number' && isFinite(s.communityAdvancedBest) ? clamp(Math.floor(s.communityAdvancedBest), 0, 100) : 0;
+        var communityAdvancedRuns = typeof s.communityAdvancedRuns === 'number' && isFinite(s.communityAdvancedRuns) && s.communityAdvancedRuns >= 0 ? Math.floor(s.communityAdvancedRuns) : 0;
+        var communityAdvancedClears = typeof s.communityAdvancedClears === 'number' && isFinite(s.communityAdvancedClears) && s.communityAdvancedClears >= 0 ? Math.floor(s.communityAdvancedClears) : 0;
+        var trialBest = typeof s.trialBest === 'number' && isFinite(s.trialBest) ? clamp(Math.floor(s.trialBest), 0, 300) : 0;
+        var trialRuns = typeof s.trialRuns === 'number' && isFinite(s.trialRuns) && s.trialRuns >= 0 ? Math.floor(s.trialRuns) : 0;
+        var trialClears = typeof s.trialClears === 'number' && isFinite(s.trialClears) && s.trialClears >= 0 ? Math.floor(s.trialClears) : 0;
         var integrity = typeof s.integrity === 'number' && isFinite(s.integrity) ? clamp(Math.round(s.integrity), 0, 100) : 60;
         var dilemmas = normalizeDilemmas(s.dilemmas);
         var prestige = typeof s.prestige === 'number' && isFinite(s.prestige) && s.prestige >= 0 ? Math.floor(s.prestige) : 0;
@@ -285,6 +303,15 @@
           practiceRuns: practiceRuns,
           practiceDone: practiceDone,
           practiceBest: practiceBest,
+          communityBest: communityBest,
+          communityRuns: communityRuns,
+          communityClears: communityClears,
+          communityAdvancedBest: communityAdvancedBest,
+          communityAdvancedRuns: communityAdvancedRuns,
+          communityAdvancedClears: communityAdvancedClears,
+          trialBest: trialBest,
+          trialRuns: trialRuns,
+          trialClears: trialClears,
           integrity: integrity,
           dilemmas: dilemmas,
           prestige: prestige,
@@ -310,6 +337,12 @@
   }
   function completedCount() {
     return state.scores.filter(function (s) { return s !== null; }).length;
+  }
+  function nextStageToPlay() {
+    for (var i = 0; i < state.scores.length; i++) {
+      if (state.scores[i] === null) return i + 1;
+    }
+    return 0;
   }
   function careerRank() {
     return D.ranks[Math.min(completedCount(), D.ranks.length - 1)];
@@ -369,6 +402,9 @@
       case 'banding_clear': return state.bandingClears >= 1 || reviewCleared();
       case 'practice_first': return state.practiceDone >= 1;
       case 'practice_perfect': return state.practiceBest >= 100;
+      case 'community_expert': return state.communityBest >= 85;
+      case 'community_utama': return state.communityAdvancedBest >= 90;
+      case 'trial_handal': return state.trialBest >= 270;
       case 'dilemma_first': return Object.keys(state.dilemmas).length >= 1;
       case 'dilemma_all': return Object.keys(state.dilemmas).length >= D.story.dilemmas.length;
       case 'integrity_80': return state.integrity >= 80;
@@ -1911,6 +1947,14 @@
     $$('.confetti').forEach(function (c) { c.remove(); });
     $$('.screen').forEach(function (s) { s.classList.toggle('is-active', s.id === id); });
     window.scrollTo(0, 0);
+    if (id === 'screen-intro') updateIntroStart();
+  }
+
+  function updateIntroStart() {
+    var label = document.getElementById('btn-start-label');
+    if (!label) return;
+    var n = nextStageToPlay();
+    label.textContent = n ? 'Mulai Tahap ' + n : 'Buka Peta Karier';
   }
 
   function toast(msg, cls) {
@@ -2211,6 +2255,910 @@
       clearInterval(timer);
       clearTimeout(advanceTimer);
     };
+  }
+
+  /* ================================================================
+     BERKAS PENGABDIAN — JAKSA DI TENGAH MASYARAKAT
+     ================================================================ */
+  function startCommunity() {
+    var zones = D.communityZones;
+    var items = shuffle(D.community);
+    var total = items.length;
+    var duration = 100;
+    var idx = 0, correct = 0, wrong = 0, remaining = duration;
+    var locked = false, finished = false;
+    var timer = null, advanceTimer = null;
+
+    var head =
+      '<div class="stage-head">' +
+        '<div>' +
+          '<p class="eyebrow">Berkas Pengabdian · Pembinaan Masyarakat</p>' +
+          '<h1>Jaksa di Tengah Masyarakat</h1>' +
+          '<p class="lede">Tidak semua persoalan warga berakhir di pengadilan. Pilih program atau bidang yang paling tepat: penerangan hukum, keadilan restoratif, Datun, Intelijen, atau Pengawasan.</p>' +
+        '</div>' +
+        '<div class="hud">' +
+          hudItem('Waktu', duration + 's', 'pc-time') +
+          hudItem('Benar', '0', 'pc-correct') +
+          hudItem('Situasi', '1/' + total, 'pc-count') +
+        '</div>' +
+      '</div>' +
+      '<div class="timebar" id="pc-timebar"><span id="pc-bar"></span></div>';
+
+    var body =
+      '<div class="report-zone">' +
+        '<article class="report-card" id="pc-card" draggable="true"></article>' +
+        '<p class="hint">Seret kartu ke program tujuan, atau ketuk program di bawah. Bisa juga tekan angka 1–5.</p>' +
+      '</div>' +
+      '<div class="bins" id="pc-bins">' + zones.map(function (z) {
+        return '<button class="bin" type="button" data-cat="' + z.id + '" aria-label="Klasifikasikan ke ' + z.full + '">' +
+          icon(z.icon, 'ic') +
+          '<span class="bin-name">' + z.name + '</span>' +
+          '<span class="bin-full">' + z.full + '</span>' +
+          '<span class="bin-desc">' + z.desc + '</span>' +
+        '</button>';
+      }).join('') + '</div>';
+
+    stageShell({ id: 'P', role: 'Jaksa Pembina', progress: 'Berkas Pengabdian' }, head, body);
+    showScreen('screen-stage');
+
+    var bins = $$('#pc-bins .bin');
+    bins.forEach(function (bin) {
+      bin.addEventListener('click', function () { classify(bin.dataset.cat, bin); });
+      bin.addEventListener('dragover', function (ev) { ev.preventDefault(); bin.classList.add('is-hot'); });
+      bin.addEventListener('dragleave', function () { bin.classList.remove('is-hot'); });
+      bin.addEventListener('drop', function (ev) {
+        ev.preventDefault();
+        bin.classList.remove('is-hot');
+        classify(bin.dataset.cat, bin);
+      });
+    });
+
+    currentKeyHandler = function (ev) {
+      var n = parseInt(ev.key, 10);
+      if (n >= 1 && n <= bins.length) {
+        ev.preventDefault();
+        classify(zones[n - 1].id, bins[n - 1]);
+      }
+    };
+
+    function renderSituation() {
+      var r = items[idx];
+      var card = document.getElementById('pc-card');
+      card.className = 'report-card';
+      card.innerHTML =
+        '<div class="report-head"><span>Situasi Masyarakat</span><span>' + r.id + '</span></div>' +
+        '<h2 class="report-title">' + r.title + '</h2>' +
+        '<p class="report-text">' + r.text + '</p>' +
+        '<div class="report-foot"><span>Konteks: pembinaan</span><span>Sumber: Warga</span></div>' +
+        '<div class="stamp" id="pc-stamp"></div>';
+      card.setAttribute('draggable', 'true');
+      card.ondragstart = function (ev) {
+        ev.dataTransfer.setData('text/plain', 'community');
+        ev.dataTransfer.effectAllowed = 'move';
+        card.classList.add('dragging');
+      };
+      card.ondragend = function () { card.classList.remove('dragging'); };
+      document.getElementById('pc-count').textContent = (idx + 1) + '/' + total;
+    }
+
+    function classify(cat, bin) {
+      if (locked || finished) return;
+      locked = true;
+      var r = items[idx];
+      var ok = cat === r.cat;
+      var card = document.getElementById('pc-card');
+      var stamp = document.getElementById('pc-stamp');
+
+      if (ok) {
+        correct++;
+        card.classList.add('ok');
+        stamp.className = 'stamp good show';
+        stamp.textContent = 'Tepat Program';
+        Sound.correct();
+        toast('Tepat. ' + r.why, 'good');
+      } else {
+        wrong++;
+        card.classList.add('bad');
+        stamp.className = 'stamp show';
+        stamp.textContent = 'Kurang Tepat';
+        Sound.wrong();
+        var z = zones.filter(function (x) { return x.id === r.cat; })[0];
+        toast('Kurang tepat — seharusnya ' + z.name + '. ' + r.why, 'bad');
+      }
+      if (bin) bin.classList.add(ok ? 'flash-ok' : 'flash-bad');
+      document.getElementById('pc-correct').textContent = correct;
+      advanceTimer = setTimeout(nextSituation, 1100);
+    }
+
+    function nextSituation() {
+      if (finished) return;
+      if (modalOpen()) { advanceTimer = setTimeout(nextSituation, 300); return; }
+      idx++;
+      locked = false;
+      if (idx >= total) { finish(); return; }
+      renderSituation();
+    }
+
+    function tick() {
+      if (finished || locked || modalOpen()) return;
+      remaining -= 0.1;
+      if (remaining <= 0) {
+        remaining = 0;
+        updateTimer();
+        finish();
+        return;
+      }
+      updateTimer();
+    }
+
+    function updateTimer() {
+      var timeEl = document.getElementById('pc-time');
+      var bar = document.getElementById('pc-bar');
+      var wrap = document.getElementById('pc-timebar');
+      if (timeEl) timeEl.textContent = Math.ceil(remaining) + 's';
+      if (bar) bar.style.width = (remaining / duration * 100) + '%';
+      if (wrap) wrap.classList.toggle('low', remaining <= 15);
+    }
+
+    function finish() {
+      if (finished) return;
+      finished = true;
+      clearInterval(timer);
+      clearTimeout(advanceTimer);
+      var missed = Math.max(0, total - (idx + (locked ? 1 : 0)));
+      var score = 100 * (correct - 0.5 * wrong) / total;
+      finishCommunity(score, {
+        correct: correct,
+        wrong: wrong,
+        missed: missed,
+        remaining: remaining
+      });
+    }
+
+    timer = setInterval(tick, 100);
+    updateTimer();
+    renderSituation();
+
+    currentCleanup = function () {
+      clearInterval(timer);
+      clearTimeout(advanceTimer);
+    };
+  }
+
+  function finishCommunity(rawScore, stats) {
+    cleanupStage();
+    var score = clamp(Math.round(rawScore), 0, 100);
+    state.communityRuns++;
+    state.communityBest = Math.max(state.communityBest || 0, score);
+    if (score >= 65) state.communityClears++;
+    save();
+    var fresh = awardBadges();
+    if (fresh.length) toast('Lencana baru: ' + fresh.map(function (b) { return b.name; }).join(', '), 'good');
+
+    var verdict = score >= 85 ? 'Jaksa Pembina' : score >= 65 ? 'Program Tepat' : score >= 40 ? 'Cukup' : 'Perlu belajar lagi';
+    stageRoot.innerHTML =
+      '<div class="result-panel">' +
+        '<p class="result-kicker">Berkas Pengabdian · Pembinaan Masyarakat</p>' +
+        '<div class="score-ring" id="score-ring" style="--p:0">' +
+          '<div class="ring-inner"><strong id="ring-num">0</strong><span>dari 100</span></div>' +
+        '</div>' +
+        '<h2 class="result-title">' + verdict + '</h2>' +
+        '<p class="result-sub">Kamu menempatkan ' + stats.correct + ' dari ' + D.community.length + ' situasi pada program yang tepat. ' +
+          (score >= 85
+            ? 'Pembinaan hukum yang baik mencegah perkara sebelum masuk ke meja penuntutan.'
+            : 'Pelajari kembali fungsi penerangan hukum, keadilan restoratif, Datun, Intelijen, dan Pengawasan.') + '</p>' +
+        '<div class="result-stats">' +
+          '<span class="stat-pill good">Benar <strong>' + stats.correct + '</strong></span>' +
+          '<span class="stat-pill ' + (stats.wrong ? 'bad' : '') + '">Salah <strong>' + stats.wrong + '</strong></span>' +
+          '<span class="stat-pill">Terlewat <strong>' + stats.missed + '</strong></span>' +
+          '<span class="stat-pill">Rekor <strong>' + state.communityBest + '/100</strong></span>' +
+        '</div>' +
+        resultBadgesHtml(fresh) +
+        '<div class="result-actions">' +
+          '<button class="btn btn-ghost btn-small" id="pc-res-map" type="button">Peta Karier</button>' +
+          '<button class="btn btn-ghost btn-small" id="pc-res-retry" type="button">Ulangi</button>' +
+          '<button class="btn btn-gold btn-small" id="pc-res-progress" type="button">Lencana &amp; Statistik</button>' +
+        '</div>' +
+      '</div>';
+
+    animateScoreRing(score);
+    if (score >= 65) Sound.correct(); else Sound.stamp();
+    if (score >= 85) confetti();
+
+    document.getElementById('pc-res-map').onclick = function () { Sound.click(); renderMap(); showScreen('screen-map'); };
+    document.getElementById('pc-res-retry').onclick = function () { Sound.click(); startCommunity(); };
+    document.getElementById('pc-res-progress').onclick = function () { Sound.click(); openProgress(); };
+  }
+
+  /* ================================================================
+     BERKAS PENGABDIAN II — JAKSA PEMBINA UTAMA
+     ================================================================ */
+  function startCommunityAdvanced() {
+    if ((state.communityBest || 0) < 85) {
+      toast('Selesaikan Berkas Pengabdian dengan skor 85+ untuk membuka tingkat lanjutan.', 'bad');
+      return;
+    }
+
+    var zones = D.communityZones;
+    var items = shuffle(D.communityAdvanced);
+    var total = items.length;
+    var duration = 140;
+    var idx = 0, programCorrect = 0, programWrong = 0, followCorrect = 0, followWrong = 0;
+    var remaining = duration;
+    var phase = 'program';
+    var finished = false;
+    var timer = null, advanceTimer = null;
+
+    var head =
+      '<div class="stage-head">' +
+        '<div>' +
+          '<p class="eyebrow">Berkas Pengabdian II · Pembinaan Lanjutan</p>' +
+          '<h1>Jaksa Pembina Utama</h1>' +
+          '<p class="lede">Kasus warga makin berlapis. Tentukan program yang tepat, lalu pilih langkah penanganan yang menjaga korban, prosedur, dan integritas.</p>' +
+        '</div>' +
+        '<div class="hud">' +
+          hudItem('Waktu', duration + 's', 'pa-time') +
+          hudItem('Program', '0/' + total, 'pa-program') +
+          hudItem('Langkah', '0/' + total, 'pa-follow-count') +
+        '</div>' +
+      '</div>' +
+      '<div class="timebar" id="pa-timebar"><span id="pa-bar"></span></div>';
+
+    var body =
+      '<div class="report-zone">' +
+        '<article class="report-card" id="pa-card" draggable="true"></article>' +
+        '<p class="hint">Pilih program tujuan terlebih dahulu. Setelah itu tentukan langkah penanganannya.</p>' +
+      '</div>' +
+      '<div class="follow-zone" id="pa-follow" hidden></div>' +
+      '<div class="bins" id="pa-bins">' + zones.map(function (z) {
+        return '<button class="bin" type="button" data-cat="' + z.id + '" aria-label="Klasifikasikan ke ' + z.full + '">' +
+          icon(z.icon, 'ic') +
+          '<span class="bin-name">' + z.name + '</span>' +
+          '<span class="bin-full">' + z.full + '</span>' +
+          '<span class="bin-desc">' + z.desc + '</span>' +
+        '</button>';
+      }).join('') + '</div>';
+
+    stageShell({ id: 'PA', role: 'Jaksa Pembina Utama', progress: 'Berkas Pengabdian II' }, head, body);
+    showScreen('screen-stage');
+
+    var bins = $$('#pa-bins .bin');
+    bins.forEach(function (bin) {
+      bin.addEventListener('click', function () { classify(bin.dataset.cat, bin); });
+      bin.addEventListener('dragover', function (ev) { ev.preventDefault(); bin.classList.add('is-hot'); });
+      bin.addEventListener('dragleave', function () { bin.classList.remove('is-hot'); });
+      bin.addEventListener('drop', function (ev) {
+        ev.preventDefault();
+        bin.classList.remove('is-hot');
+        classify(bin.dataset.cat, bin);
+      });
+    });
+
+    currentKeyHandler = function (ev) {
+      var n = parseInt(ev.key, 10);
+      if (phase === 'program' && n >= 1 && n <= bins.length) {
+        ev.preventDefault();
+        classify(zones[n - 1].id, bins[n - 1]);
+      } else if (phase === 'follow' && n >= 1 && n <= 3) {
+        ev.preventDefault();
+        var opt = $$('#pa-follow .follow-option')[n - 1];
+        if (opt) chooseFollow(parseInt(opt.dataset.opt, 10), opt);
+      }
+    };
+
+    function resetBins() {
+      bins.forEach(function (bin) {
+        bin.disabled = false;
+        bin.classList.remove('is-picked', 'flash-ok', 'flash-bad', 'is-hot');
+      });
+    }
+
+    function renderSituation() {
+      var r = items[idx];
+      phase = 'program';
+      var card = document.getElementById('pa-card');
+      var follow = document.getElementById('pa-follow');
+      follow.hidden = true;
+      follow.innerHTML = '';
+      card.className = 'report-card';
+      card.innerHTML =
+        '<div class="report-head"><span>Situasi Masyarakat</span><span>' + r.id + '</span></div>' +
+        '<h2 class="report-title">' + r.title + '</h2>' +
+        '<p class="report-text">' + r.text + '</p>' +
+        '<div class="report-foot"><span>Konteks: pembinaan lanjutan</span><span>Sumber: Warga</span></div>' +
+        '<div class="stamp" id="pa-stamp"></div>';
+      card.setAttribute('draggable', 'true');
+      card.ondragstart = function (ev) {
+        ev.dataTransfer.setData('text/plain', 'community-advanced');
+        ev.dataTransfer.effectAllowed = 'move';
+        card.classList.add('dragging');
+      };
+      card.ondragend = function () { card.classList.remove('dragging'); };
+      resetBins();
+      document.getElementById('pa-program').textContent = programCorrect + '/' + total;
+      document.getElementById('pa-follow-count').textContent = followCorrect + '/' + total;
+    }
+
+    function classify(cat, bin) {
+      if (phase !== 'program' || finished) return;
+      var r = items[idx];
+      var ok = cat === r.cat;
+      var card = document.getElementById('pa-card');
+      var stamp = document.getElementById('pa-stamp');
+      phase = 'follow';
+
+      if (ok) {
+        programCorrect++;
+        card.classList.add('ok');
+        stamp.className = 'stamp good show';
+        stamp.textContent = 'Program Tepat';
+        Sound.correct();
+        toast('Program tepat. ' + r.why, 'good');
+      } else {
+        programWrong++;
+        card.classList.add('bad');
+        stamp.className = 'stamp show';
+        stamp.textContent = 'Program Kurang Tepat';
+        Sound.wrong();
+        var z = zones.filter(function (x) { return x.id === r.cat; })[0];
+        toast('Kurang tepat — seharusnya ' + z.name + '. ' + r.why, 'bad');
+      }
+      bins.forEach(function (b) { b.disabled = true; });
+      if (bin) bin.classList.add('is-picked', ok ? 'flash-ok' : 'flash-bad');
+      if (!ok) {
+        var correctBin = bins.filter(function (b) { return b.dataset.cat === r.cat; })[0];
+        if (correctBin) correctBin.classList.add('flash-ok');
+      }
+      document.getElementById('pa-program').textContent = programCorrect + '/' + total;
+      renderFollow(r);
+    }
+
+    function renderFollow(r) {
+      var follow = document.getElementById('pa-follow');
+      follow.hidden = false;
+      var ordered = shuffle(r.options.map(function (o, i) { return { o: o, i: i }; }));
+      follow.innerHTML =
+        '<div class="follow-panel">' +
+          '<p class="follow-kicker">Langkah Penanganan</p>' +
+          '<p class="follow-prompt">' + r.prompt + '</p>' +
+          '<div class="follow-options">' + ordered.map(function (entry, pos) {
+            return '<button class="follow-option" type="button" data-opt="' + entry.i + '" data-ok="' + (entry.o.ok ? '1' : '0') + '">' +
+              '<span class="follow-num">' + (pos + 1) + '</span>' +
+              '<span>' + entry.o.text + '</span>' +
+            '</button>';
+          }).join('') + '</div>' +
+          '<p class="follow-hint">Pilih satu langkah. Tekan angka 1–3 bila memakai keyboard.</p>' +
+        '</div>';
+      $$('#pa-follow .follow-option').forEach(function (btn) {
+        btn.addEventListener('click', function () { chooseFollow(parseInt(btn.dataset.opt, 10), btn); });
+      });
+    }
+
+    function chooseFollow(index, btn) {
+      if (phase !== 'follow' || finished) return;
+      var r = items[idx];
+      var opt = r.options[index];
+      if (!opt) return;
+      phase = 'feedback';
+      var card = document.getElementById('pa-card');
+      var stamp = document.getElementById('pa-stamp');
+      var opts = $$('#pa-follow .follow-option');
+      opts.forEach(function (o) { o.disabled = true; });
+
+      if (opt.ok) {
+        followCorrect++;
+        btn.classList.add('is-ok');
+        card.className = 'report-card ok';
+        stamp.className = 'stamp good show';
+        stamp.textContent = 'Langkah Tepat';
+        Sound.correct();
+        toast('Langkah tepat. ' + opt.why, 'good');
+      } else {
+        followWrong++;
+        btn.classList.add('is-bad');
+        opts.forEach(function (o) {
+          if (o.dataset.ok === '1') o.classList.add('is-ok');
+        });
+        card.className = 'report-card bad';
+        stamp.className = 'stamp show';
+        stamp.textContent = 'Langkah Kurang Tepat';
+        Sound.wrong();
+        var good = r.options.filter(function (o) { return o.ok; })[0];
+        toast('Kurang tepat — ' + good.why, 'bad');
+      }
+      document.getElementById('pa-follow-count').textContent = followCorrect + '/' + total;
+      advanceTimer = setTimeout(nextSituation, 1500);
+    }
+
+    function nextSituation() {
+      if (finished) return;
+      if (modalOpen()) { advanceTimer = setTimeout(nextSituation, 300); return; }
+      idx++;
+      if (idx >= total) { finish(); return; }
+      renderSituation();
+    }
+
+    function tick() {
+      if (finished || phase === 'feedback' || modalOpen()) return;
+      remaining -= 0.1;
+      if (remaining <= 0) {
+        remaining = 0;
+        updateTimer();
+        finish();
+        return;
+      }
+      updateTimer();
+    }
+
+    function updateTimer() {
+      var timeEl = document.getElementById('pa-time');
+      var bar = document.getElementById('pa-bar');
+      var wrap = document.getElementById('pa-timebar');
+      if (timeEl) timeEl.textContent = Math.ceil(remaining) + 's';
+      if (bar) bar.style.width = (remaining / duration * 100) + '%';
+      if (wrap) wrap.classList.toggle('low', remaining <= 20);
+    }
+
+    function finish() {
+      if (finished) return;
+      finished = true;
+      clearInterval(timer);
+      clearTimeout(advanceTimer);
+      var missed = Math.max(0, total - idx - (phase === 'program' ? 0 : 1));
+      var score = 100 * (programCorrect + followCorrect) / (total * 2);
+      finishCommunityAdvanced(score, {
+        programCorrect: programCorrect,
+        followCorrect: followCorrect,
+        programWrong: programWrong,
+        followWrong: followWrong,
+        missed: missed,
+        remaining: remaining
+      });
+    }
+
+    timer = setInterval(tick, 100);
+    updateTimer();
+    renderSituation();
+
+    currentCleanup = function () {
+      clearInterval(timer);
+      clearTimeout(advanceTimer);
+    };
+  }
+
+  function finishCommunityAdvanced(rawScore, stats) {
+    cleanupStage();
+    var score = clamp(Math.round(rawScore), 0, 100);
+    state.communityAdvancedRuns++;
+    state.communityAdvancedBest = Math.max(state.communityAdvancedBest || 0, score);
+    if (score >= 65) state.communityAdvancedClears++;
+    save();
+    var fresh = awardBadges();
+    if (fresh.length) toast('Lencana baru: ' + fresh.map(function (b) { return b.name; }).join(', '), 'good');
+
+    var verdict = score >= 90 ? 'Jaksa Pembina Utama' : score >= 75 ? 'Pembina Handal' : score >= 55 ? 'Cukup' : 'Perlu Pendampingan';
+    stageRoot.innerHTML =
+      '<div class="result-panel">' +
+        '<p class="result-kicker">Berkas Pengabdian II · Pembinaan Lanjutan</p>' +
+        '<div class="score-ring" id="score-ring" style="--p:0">' +
+          '<div class="ring-inner"><strong id="ring-num">0</strong><span>dari 100</span></div>' +
+        '</div>' +
+        '<h2 class="result-title">' + verdict + '</h2>' +
+        '<p class="result-sub">Kamu memilih program tepat pada ' + stats.programCorrect + ' dari ' + D.communityAdvanced.length + ' situasi dan langkah penanganan tepat pada ' + stats.followCorrect + ' dari ' + D.communityAdvanced.length + '. ' +
+          (score >= 90
+            ? 'Program yang tepat harus diikuti langkah yang menjaga korban dan prosedur.'
+            : 'Tinjau kembali hubungan antara program bidang dan langkah penanganannya.') + '</p>' +
+        '<div class="result-stats">' +
+          '<span class="stat-pill good">Program <strong>' + stats.programCorrect + '</strong></span>' +
+          '<span class="stat-pill good">Langkah <strong>' + stats.followCorrect + '</strong></span>' +
+          '<span class="stat-pill ' + ((stats.programWrong + stats.followWrong) ? 'bad' : '') + '">Kurang tepat <strong>' + (stats.programWrong + stats.followWrong) + '</strong></span>' +
+          '<span class="stat-pill">Rekor <strong>' + state.communityAdvancedBest + '/100</strong></span>' +
+        '</div>' +
+        resultBadgesHtml(fresh) +
+        '<div class="result-actions">' +
+          '<button class="btn btn-ghost btn-small" id="pa-res-map" type="button">Peta Karier</button>' +
+          '<button class="btn btn-ghost btn-small" id="pa-res-retry" type="button">Ulangi</button>' +
+          '<button class="btn btn-gold btn-small" id="pa-res-progress" type="button">Lencana &amp; Statistik</button>' +
+        '</div>' +
+      '</div>';
+
+    animateScoreRing(score);
+    if (score >= 65) Sound.correct(); else Sound.stamp();
+    if (score >= 90) confetti();
+
+    document.getElementById('pa-res-map').onclick = function () { Sound.click(); renderMap(); showScreen('screen-map'); };
+    document.getElementById('pa-res-retry').onclick = function () { Sound.click(); startCommunityAdvanced(); };
+    document.getElementById('pa-res-progress').onclick = function () { Sound.click(); openProgress(); };
+  }
+
+  /* ================================================================
+     BERKAS DAKWAAN — RUANG SIDANG PENUNTUTAN
+     ================================================================ */
+  function trialUnlocked() {
+    return state.scores[1] !== null;
+  }
+
+  function startTrial() {
+    if (!trialUnlocked()) {
+      toast('Selesaikan Tahap 2 — Berkas Penuntutan untuk membuka Berkas Dakwaan.', 'bad');
+      return;
+    }
+
+    var items = shuffle(D.trials);
+    var total = items.length;
+    var duration = 210;
+    var idx = 0, phase = 'charge';
+    var totalPoints = 0, chargePoints = 0, evidencePoints = 0, rebuttalPoints = 0;
+    var chargeCorrect = 0, evidenceCorrect = 0, evidenceWrong = 0, rebuttalCorrect = 0;
+    var picked = {};
+    var finished = false;
+    var remaining = duration;
+    var timer = null, advanceTimer = null;
+
+    var head =
+      '<div class="stage-head">' +
+        '<div>' +
+          '<p class="eyebrow">Berkas Dakwaan · Ruang Sidang Penuntutan</p>' +
+          '<h1>Meja Penuntut</h1>' +
+          '<p class="lede">Tiga berkas menanti. Pilih dakwaan yang tepat, ajukan empat alat bukti yang sah, lalu jawab eksepsi penasihat hukum.</p>' +
+        '</div>' +
+        '<div class="hud">' +
+          hudItem('Waktu', duration + 's', 'trial-time') +
+          hudItem('Berkas', '1/' + total, 'trial-count') +
+          hudItem('Skor', '0/300', 'trial-score') +
+        '</div>' +
+      '</div>' +
+      '<div class="timebar" id="trial-timebar"><span id="trial-bar"></span></div>';
+
+    var body =
+      '<div class="trial-progress" id="trial-progress"></div>' +
+      '<div class="report-zone">' +
+        '<article class="report-card trial-case" id="trial-card"></article>' +
+      '</div>' +
+      '<div class="trial-zone" id="trial-zone"></div>';
+
+    stageShell({ id: 'TD', role: 'Jaksa Penuntut', progress: 'Berkas Dakwaan' }, head, body);
+    showScreen('screen-stage');
+
+    currentKeyHandler = function (ev) {
+      var n = parseInt(ev.key, 10);
+      if (!(n >= 1 && n <= 3)) return;
+      if (phase === 'charge' || phase === 'rebuttal') {
+        ev.preventDefault();
+        var btn = $$('#trial-zone .trial-option')[n - 1];
+        if (btn) btn.click();
+      }
+    };
+
+    function setStamp(text, good) {
+      var stamp = document.getElementById('trial-stamp');
+      if (!stamp) return;
+      stamp.className = 'stamp ' + (good ? 'good ' : '') + 'show';
+      stamp.textContent = text;
+    }
+
+    function updateScore() {
+      var el = document.getElementById('trial-score');
+      if (el) el.textContent = totalPoints + '/300';
+    }
+
+    function renderProgress() {
+      var el = document.getElementById('trial-progress');
+      if (!el) return;
+      el.innerHTML = items.map(function (r, i) {
+        var cls = i < idx ? 'is-done' : i === idx ? 'is-current' : '';
+        return '<span class="trial-dot ' + cls + '" title="' + r.id + '">' + (i + 1) + '</span>';
+      }).join('');
+    }
+
+    function renderCase() {
+      var r = items[idx];
+      phase = 'charge';
+      picked = {};
+      renderProgress();
+      var card = document.getElementById('trial-card');
+      card.className = 'report-card trial-case';
+      card.innerHTML =
+        '<div class="report-head"><span>Berkas Dakwaan</span><span>' + r.no + '</span></div>' +
+        '<h2 class="report-title">' + r.title + '</h2>' +
+        '<p class="report-text">' + r.facts + '</p>' +
+        '<div class="report-foot"><span>' + r.unit + '</span><span>Berkas ' + (idx + 1) + ' dari ' + total + '</span></div>' +
+        '<div class="stamp" id="trial-stamp"></div>';
+      var countEl = document.getElementById('trial-count');
+      if (countEl) countEl.textContent = (idx + 1) + '/' + total;
+      updateScore();
+      renderCharge(r);
+    }
+
+    function renderCharge(r) {
+      var zone = document.getElementById('trial-zone');
+      var ordered = shuffle(r.charges.map(function (o, i) { return { o: o, i: i }; }));
+      zone.innerHTML =
+        '<div class="trial-panel">' +
+          '<p class="trial-kicker">Fase 1 · Dakwaan</p>' +
+          '<p class="trial-prompt">' + r.chargePrompt + '</p>' +
+          '<div class="trial-options">' + ordered.map(function (entry, pos) {
+            return '<button class="trial-option" type="button" data-charge="' + entry.i + '">' +
+              '<span class="trial-num">' + (pos + 1) + '</span>' +
+              '<span>' + entry.o.t + '</span>' +
+            '</button>';
+          }).join('') + '</div>' +
+          '<div class="trial-feedback" id="trial-feedback"></div>' +
+          '<p class="trial-hint">Pilih satu dakwaan utama. Bisa juga tekan angka 1–3.</p>' +
+        '</div>';
+      $$('#trial-zone .trial-option').forEach(function (btn) {
+        btn.addEventListener('click', function () { chooseCharge(r, parseInt(btn.dataset.charge, 10), btn); });
+      });
+    }
+
+    function chooseCharge(r, index, btn) {
+      if (phase !== 'charge' || finished) return;
+      var opt = r.charges[index];
+      if (!opt) return;
+      phase = 'feedback';
+      $$('#trial-zone .trial-option').forEach(function (o) { o.disabled = true; });
+      if (opt.ok) {
+        chargeCorrect++;
+        chargePoints += 30;
+        totalPoints += 30;
+        btn.classList.add('is-ok');
+        setStamp('Dakwaan Tepat', true);
+        Sound.correct();
+      } else {
+        btn.classList.add('is-bad');
+        $$('#trial-zone .trial-option').forEach(function (o) {
+          if (r.charges[parseInt(o.dataset.charge, 10)].ok) o.classList.add('is-ok');
+        });
+        setStamp('Dakwaan Kurang Tepat', false);
+        Sound.wrong();
+      }
+      document.getElementById('trial-feedback').innerHTML =
+        '<p class="' + (opt.ok ? 'feedback-good' : 'feedback-bad') + '">' +
+          (opt.ok ? 'Tepat. ' : 'Kurang tepat. ') + opt.why +
+        '</p>';
+      updateScore();
+      advanceTimer = setTimeout(function () {
+        phase = 'evidence';
+        renderEvidence(r);
+      }, 1600);
+    }
+
+    function renderEvidence(r) {
+      phase = 'evidence';
+      picked = {};
+      var zone = document.getElementById('trial-zone');
+      zone.innerHTML =
+        '<div class="trial-panel">' +
+          '<p class="trial-kicker">Fase 2 · Pembuktian</p>' +
+          '<p class="trial-prompt">' + r.evidencePrompt + '</p>' +
+          '<div class="evidence-grid">' + r.evidence.map(function (e, i) {
+            return '<button class="evidence-option" type="button" data-ev="' + i + '">' +
+              '<span class="evidence-box" aria-hidden="true"></span>' +
+              '<span>' + e.t + '</span>' +
+            '</button>';
+          }).join('') + '</div>' +
+          '<div class="evidence-foot">' +
+            '<span id="evidence-count">0/' + r.evidenceNeed + ' dipilih</span>' +
+            '<button class="btn btn-gold btn-small" id="trial-submit" type="button" disabled>Ajukan Bukti</button>' +
+          '</div>' +
+          '<div class="trial-feedback" id="trial-feedback"></div>' +
+          '<p class="trial-hint">Pilih tepat ' + r.evidenceNeed + ' alat bukti. Bukti yang tidak sah akan mengurangi poin.</p>' +
+        '</div>';
+      $$('#trial-zone .evidence-option').forEach(function (btn) {
+        btn.addEventListener('click', function () { toggleEvidence(r, parseInt(btn.dataset.ev, 10), btn); });
+      });
+      document.getElementById('trial-submit').onclick = function () { submitEvidence(r); };
+    }
+
+    function updateEvidenceUI(r) {
+      var count = Object.keys(picked).length;
+      var countEl = document.getElementById('evidence-count');
+      var submit = document.getElementById('trial-submit');
+      if (countEl) countEl.textContent = count + '/' + r.evidenceNeed + ' dipilih';
+      if (submit) submit.disabled = count !== r.evidenceNeed;
+    }
+
+    function toggleEvidence(r, index, btn) {
+      if (phase !== 'evidence' || finished) return;
+      if (picked[index]) {
+        delete picked[index];
+        btn.classList.remove('is-picked');
+      } else {
+        if (Object.keys(picked).length >= r.evidenceNeed) {
+          toast('Pilih tepat ' + r.evidenceNeed + ' alat bukti. Lepas satu pilihan terlebih dahulu.', 'bad');
+          return;
+        }
+        picked[index] = true;
+        btn.classList.add('is-picked');
+      }
+      updateEvidenceUI(r);
+    }
+
+    function submitEvidence(r) {
+      if (phase !== 'evidence' || finished) return;
+      if (Object.keys(picked).length !== r.evidenceNeed) {
+        toast('Pilih tepat ' + r.evidenceNeed + ' alat bukti terlebih dahulu.', 'bad');
+        return;
+      }
+      phase = 'feedback';
+      var valid = 0, invalid = 0;
+      $$('#trial-zone .evidence-option').forEach(function (btn, i) {
+        btn.disabled = true;
+        var e = r.evidence[i];
+        if (picked[i]) {
+          if (e.valid) { valid++; btn.classList.add('is-valid'); }
+          else { invalid++; btn.classList.add('is-invalid'); }
+        } else if (e.valid) {
+          btn.classList.add('is-missing');
+        }
+      });
+      evidenceCorrect += valid;
+      evidenceWrong += invalid;
+      var points = Math.max(0, valid * 10 - invalid * 5);
+      evidencePoints += points;
+      totalPoints += points;
+      var good = valid >= r.evidenceNeed;
+      setStamp(good ? 'Bukti Kuat' : 'Bukti Perlu Diuji', good);
+      if (good) Sound.correct(); else Sound.wrong();
+      document.getElementById('trial-feedback').innerHTML =
+        '<p class="' + (good ? 'feedback-good' : 'feedback-bad') + '">' +
+          valid + ' dari ' + r.evidenceNeed + ' bukti sah terpilih. ' +
+          (invalid ? invalid + ' bukti tidak sah mengurangi poin. ' : '') +
+          'Poin pembuktian: ' + points + '/40.' +
+        '</p>';
+      updateScore();
+      advanceTimer = setTimeout(function () {
+        phase = 'rebuttal';
+        renderRebuttal(r);
+      }, 1800);
+    }
+
+    function renderRebuttal(r) {
+      phase = 'rebuttal';
+      var zone = document.getElementById('trial-zone');
+      var ordered = shuffle(r.rebuttals.map(function (o, i) { return { o: o, i: i }; }));
+      zone.innerHTML =
+        '<div class="trial-panel">' +
+          '<p class="trial-kicker">Fase 3 · Replik</p>' +
+          '<p class="trial-prompt">Eksepsi penasihat hukum: <em>' + r.objection + '</em></p>' +
+          '<div class="trial-options">' + ordered.map(function (entry, pos) {
+            return '<button class="trial-option" type="button" data-rebuttal="' + entry.i + '">' +
+              '<span class="trial-num">' + (pos + 1) + '</span>' +
+              '<span>' + entry.o.t + '</span>' +
+            '</button>';
+          }).join('') + '</div>' +
+          '<div class="trial-feedback" id="trial-feedback"></div>' +
+          '<p class="trial-hint">Pilih jawaban yang paling tepat secara hukum dan prosedur.</p>' +
+        '</div>';
+      $$('#trial-zone .trial-option').forEach(function (btn) {
+        btn.addEventListener('click', function () { chooseRebuttal(r, parseInt(btn.dataset.rebuttal, 10), btn); });
+      });
+    }
+
+    function chooseRebuttal(r, index, btn) {
+      if (phase !== 'rebuttal' || finished) return;
+      var opt = r.rebuttals[index];
+      if (!opt) return;
+      phase = 'feedback';
+      $$('#trial-zone .trial-option').forEach(function (o) { o.disabled = true; });
+      if (opt.ok) {
+        rebuttalCorrect++;
+        rebuttalPoints += 30;
+        totalPoints += 30;
+        btn.classList.add('is-ok');
+        setStamp('Replik Tepat', true);
+        Sound.correct();
+      } else {
+        btn.classList.add('is-bad');
+        $$('#trial-zone .trial-option').forEach(function (o) {
+          if (r.rebuttals[parseInt(o.dataset.rebuttal, 10)].ok) o.classList.add('is-ok');
+        });
+        setStamp('Replik Kurang Tepat', false);
+        Sound.wrong();
+      }
+      document.getElementById('trial-feedback').innerHTML =
+        '<p class="' + (opt.ok ? 'feedback-good' : 'feedback-bad') + '">' +
+          (opt.ok ? 'Tepat. ' : 'Kurang tepat. ') + opt.why +
+        '</p>';
+      updateScore();
+      advanceTimer = setTimeout(function () {
+        if (idx + 1 >= total) { finish(); return; }
+        idx++;
+        renderCase();
+      }, 1600);
+    }
+
+    function tick() {
+      if (finished || phase === 'feedback' || modalOpen()) return;
+      remaining -= 0.1;
+      if (remaining <= 0) {
+        remaining = 0;
+        updateTimer();
+        finish();
+        return;
+      }
+      updateTimer();
+    }
+
+    function updateTimer() {
+      var timeEl = document.getElementById('trial-time');
+      var bar = document.getElementById('trial-bar');
+      var wrap = document.getElementById('trial-timebar');
+      if (timeEl) timeEl.textContent = Math.ceil(remaining) + 's';
+      if (bar) bar.style.width = (remaining / duration * 100) + '%';
+      if (wrap) wrap.classList.toggle('low', remaining <= 20);
+    }
+
+    function finish() {
+      if (finished) return;
+      finished = true;
+      clearInterval(timer);
+      clearTimeout(advanceTimer);
+      finishTrial(totalPoints, {
+        chargeCorrect: chargeCorrect,
+        evidenceCorrect: evidenceCorrect,
+        evidenceWrong: evidenceWrong,
+        rebuttalCorrect: rebuttalCorrect,
+        chargePoints: chargePoints,
+        evidencePoints: evidencePoints,
+        rebuttalPoints: rebuttalPoints,
+        remaining: remaining
+      });
+    }
+
+    timer = setInterval(tick, 100);
+    updateTimer();
+    renderCase();
+
+    currentCleanup = function () {
+      clearInterval(timer);
+      clearTimeout(advanceTimer);
+    };
+  }
+
+  function finishTrial(points, stats) {
+    cleanupStage();
+    var score = clamp(Math.round(points), 0, 300);
+    state.trialRuns++;
+    state.trialBest = Math.max(state.trialBest || 0, score);
+    if (score >= 210) state.trialClears++;
+    save();
+    var fresh = awardBadges();
+    if (fresh.length) toast('Lencana baru: ' + fresh.map(function (b) { return b.name; }).join(', '), 'good');
+
+    var verdict = score >= 270 ? 'Jaksa Penuntut Handal' : score >= 210 ? 'Penuntut Siap' : score >= 150 ? 'Cukup' : 'Perlu Latihan';
+    stageRoot.innerHTML =
+      '<div class="result-panel">' +
+        '<p class="result-kicker">Berkas Dakwaan · Ruang Sidang Penuntutan</p>' +
+        '<div class="score-ring" id="score-ring" style="--p:0">' +
+          '<div class="ring-inner"><strong id="ring-num">0</strong><span>dari 300</span></div>' +
+        '</div>' +
+        '<h2 class="result-title">' + verdict + '</h2>' +
+        '<p class="result-sub">Kamu memenangkan dakwaan pada ' + stats.chargeCorrect + ' dari ' + D.trials.length + ' berkas, memilih ' + stats.evidenceCorrect + ' alat bukti sah, dan menjawab ' + stats.rebuttalCorrect + ' eksepsi dengan tepat. ' +
+          (score >= 270
+            ? 'Dakwaan yang rapi, bukti yang sah, dan replik yang terukur membuat penuntutan berdiri di atas prosedur.'
+            : 'Periksa kembali hubungan antara pasal, alat bukti, dan jawaban atas eksepsi.') + '</p>' +
+        '<div class="result-stats">' +
+          '<span class="stat-pill good">Dakwaan <strong>' + stats.chargeCorrect + '/' + D.trials.length + '</strong></span>' +
+          '<span class="stat-pill ' + (stats.evidenceWrong ? 'bad' : 'good') + '">Bukti <strong>' + stats.evidenceCorrect + '</strong></span>' +
+          '<span class="stat-pill good">Replik <strong>' + stats.rebuttalCorrect + '/' + D.trials.length + '</strong></span>' +
+          '<span class="stat-pill">Rekor <strong>' + state.trialBest + '/300</strong></span>' +
+        '</div>' +
+        resultBadgesHtml(fresh) +
+        '<div class="result-actions">' +
+          '<button class="btn btn-ghost btn-small" id="td-res-map" type="button">Peta Karier</button>' +
+          '<button class="btn btn-ghost btn-small" id="td-res-retry" type="button">Ulangi</button>' +
+          '<button class="btn btn-gold btn-small" id="td-res-progress" type="button">Lencana &amp; Statistik</button>' +
+        '</div>' +
+      '</div>';
+
+    animateScoreRing(score, 300);
+    if (score >= 210) Sound.correct(); else Sound.stamp();
+    if (score >= 270) confetti();
+
+    document.getElementById('td-res-map').onclick = function () { Sound.click(); renderMap(); showScreen('screen-map'); };
+    document.getElementById('td-res-retry').onclick = function () { Sound.click(); startTrial(); };
+    document.getElementById('td-res-progress').onclick = function () { Sound.click(); openProgress(); };
   }
 
   /* ================================================================
@@ -3405,7 +4353,6 @@
     if (fresh.length) toast('Lencana baru: ' + fresh.map(function (b) { return b.name; }).join(', '), 'good');
 
     var verdict = result.score >= 85 ? 'Luar biasa' : result.score >= 65 ? 'Baik' : result.score >= 40 ? 'Cukup' : 'Perlu latihan lagi';
-    var streak = currentStreak();
     stageRoot.innerHTML =
       '<div class="result-panel daily-result">' +
         '<p class="result-kicker">Tantangan Harian · ' + new Date().toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' }) + '</p>' +
@@ -4202,14 +5149,105 @@
     '</div>';
   }
 
+  function nextStepHtml() {
+    var n = nextStageToPlay();
+    if (!n) {
+      return '<div class="next-step-card is-done">' +
+        '<div><p class="eyebrow">Jalur karier</p><h2>Semua tahap inti selesai</h2><p>Buka rapor karier, atau eksplor mode tambahan saat sudah siap.</p></div>' +
+        '<button class="btn btn-gold btn-small" id="map-next" type="button">Lihat Rapor</button>' +
+      '</div>';
+    }
+    var s = D.stages[n - 1];
+    return '<div class="next-step-card">' +
+      '<div><p class="eyebrow">Langkah berikutnya</p><h2>Tahap ' + s.id + ' · ' + s.title + '</h2><p>' + s.desc + '</p></div>' +
+      '<button class="btn btn-gold btn-small" id="map-next" type="button" data-next="' + n + '">Mulai Tahap ' + n + '</button>' +
+    '</div>';
+  }
+
+  function mapExtrasHtml() {
+    var daily = dailyDone();
+    var streak = currentStreak();
+    var dailyBest = state.stats.bestDaily || 0;
+    var advancedUnlocked = (state.communityBest || 0) >= 85;
+    var trialOpen = trialUnlocked();
+    return '<div class="map-more-body">' +
+      storyStripHtml() +
+      branchCardHtml('route') +
+      branchCardHtml('strategy') +
+      dilemmaCardHtml() +
+      '<div class="daily-card ' + (daily ? 'is-done' : '') + '">' +
+        '<div class="daily-copy">' +
+          '<p class="eyebrow">Tantangan Harian</p>' +
+          '<h2>' + (daily ? 'Selesai untuk hari ini' : 'Enam soal, satu streak') + '</h2>' +
+          '<p>' + (daily
+            ? 'Skor terbaik harianmu <strong>' + dailyBest + '</strong>. Kembali besok untuk menjaga momentum.'
+            : 'Latihan campuran dari seluruh jenjang. Jawab enam soal, masing-masing lima belas detik.') + '</p>' +
+        '</div>' +
+        '<div class="daily-side">' +
+          (streak ? '<span class="daily-streak">' + streak + ' hari berturut</span>' : '') +
+          '<button class="btn ' + (daily ? 'btn-ghost' : 'btn-gold') + ' btn-small" id="map-daily" type="button"' + (daily ? ' disabled' : '') + '>' +
+            (daily ? 'Selesai Hari Ini' : 'Mulai Tantangan') +
+          '</button>' +
+        '</div>' +
+      '</div>' +
+      '<div class="daily-card community-card ' + (state.communityBest >= 85 ? 'is-done' : '') + '">' +
+        '<div class="daily-copy">' +
+          '<p class="eyebrow">Berkas Pengabdian</p>' +
+          '<h2>Jaksa di Tengah Masyarakat</h2>' +
+          '<p>Dua belas situasi pembinaan. Pilih program yang tepat: penerangan hukum, keadilan restoratif, Datun, Intelijen, atau Pengawasan.</p>' +
+        '</div>' +
+        '<div class="daily-side">' +
+          (state.communityBest ? '<span class="daily-streak">Rekor <strong>' + state.communityBest + '/100</strong></span>' : '') +
+          '<button class="btn ' + (state.communityBest ? 'btn-ghost' : 'btn-gold') + ' btn-small" id="map-community" type="button">' + (state.communityBest ? 'Latih Lagi' : 'Mulai Pengabdian') + '</button>' +
+        '</div>' +
+      '</div>' +
+      '<div class="daily-card community-card community-advanced-card ' + (state.communityAdvancedBest >= 90 ? 'is-done' : '') + '">' +
+        '<div class="daily-copy">' +
+          '<p class="eyebrow">Berkas Pengabdian II</p>' +
+          '<h2>Jaksa Pembina Utama</h2>' +
+          '<p>Delapan situasi lanjutan. Tentukan program, lalu pilih langkah penanganan yang tepat.</p>' +
+          (!advancedUnlocked ? '<p class="daily-lock">Terkunci: raih 85+ pada Berkas Pengabdian.</p>' : '') +
+        '</div>' +
+        '<div class="daily-side">' +
+          (state.communityAdvancedBest ? '<span class="daily-streak">Rekor <strong>' + state.communityAdvancedBest + '/100</strong></span>' : '') +
+          '<button class="btn ' + (advancedUnlocked ? (state.communityAdvancedBest ? 'btn-ghost' : 'btn-gold') : 'btn-ghost') + ' btn-small" id="map-community-advanced" type="button"' + (!advancedUnlocked ? ' disabled' : '') + '>' + (advancedUnlocked ? (state.communityAdvancedBest ? 'Latih Lanjutan' : 'Mulai Lanjutan') : 'Terkunci') + '</button>' +
+        '</div>' +
+      '</div>' +
+      '<div class="daily-card community-card trial-card ' + (state.trialBest >= 270 ? 'is-done' : '') + '">' +
+        '<div class="daily-copy">' +
+          '<p class="eyebrow">Berkas Dakwaan</p>' +
+          '<h2>Meja Penuntut</h2>' +
+          '<p>Tiga berkas, tiga fase: pilih pasal dakwaan, ajukan empat alat bukti, lalu jawab eksepsi penasihat hukum.</p>' +
+          (!trialOpen ? '<p class="daily-lock">Terkunci: selesaikan Tahap 2 — Berkas Penuntutan.</p>' : '') +
+        '</div>' +
+        '<div class="daily-side">' +
+          (state.trialBest ? '<span class="daily-streak">Rekor <strong>' + state.trialBest + '/300</strong></span>' : '') +
+          '<button class="btn ' + (trialOpen ? (state.trialBest ? 'btn-ghost' : 'btn-gold') : 'btn-ghost') + ' btn-small" id="map-trial" type="button"' + (!trialOpen ? ' disabled' : '') + '>' + (trialOpen ? (state.trialBest ? 'Latih Sidang' : 'Mulai Sidang') : 'Terkunci') + '</button>' +
+        '</div>' +
+      '</div>' +
+      specialCardHtml(0) +
+      specialCardHtml(1) +
+      agungCardHtml() +
+      reviewCardHtml() +
+      '<div class="map-foot map-foot-extra">' +
+        '<button class="btn btn-ghost btn-small" id="map-shadow" type="button"' + (completedCount() < D.stages.length ? ' disabled' : '') + '>Berkas Bayangan</button>' +
+        '<button class="btn btn-ghost btn-small" id="map-black" type="button"' + (shadowDoneCount() < D.story.shadow.scenes.length ? ' disabled' : '') + '>Berkas Hitam</button>' +
+        '<button class="btn btn-ghost btn-small" id="map-red" type="button"' + (blackDoneCount() < D.story.black.scenes.length ? ' disabled' : '') + '>Berkas Merah</button>' +
+        '<button class="btn btn-ghost btn-small" id="map-yellow" type="button"' + (redDoneCount() < D.story.red.scenes.length ? ' disabled' : '') + '>Berkas Kuning</button>' +
+        D.story.colorArcs.map(function (arc, i) {
+          var prev = i ? D.story.colorArcs[i - 1].jenjang : '';
+          var label = prev === arc.jenjang ? '' : '<span class="arc-stage-label">' + arc.jenjang + '</span>';
+          return label + '<button class="btn btn-ghost btn-small" id="map-' + arc.id + '" type="button"' + (!arcUnlocked(arc.id) ? ' disabled' : '') + '>' + arc.title + '</button>';
+        }).join('') +
+      '</div>' +
+    '</div>';
+  }
+
   function renderMap() {
     var total = totalScore();
     var done = completedCount();
     var rank = careerRank();
     var pred = predikatFor();
-    var daily = dailyDone();
-    var streak = currentStreak();
-    var dailyBest = state.stats.bestDaily || 0;
 
     var cards = D.stages.map(function (s, i) {
       var sc = state.scores[i];
@@ -4248,7 +5286,7 @@
         '<div>' +
           '<p class="eyebrow">Peta Karier</p>' +
           '<h1 class="map-title">Jalur Karier Adhyaksa</h1>' +
-          '<p class="map-sub">Enam jenjang karier: Jaksa Fungsional, Eselon IV, Eselon III, Eselon II, Eselon I, dan Jaksa Agung. Setiap jenjang punya arc sendiri; tingkat kesulitan naik dari perkara kecil sampai krisis institusi. Setiap tahap bernilai maksimal 100 poin, lalu dua operasi khusus dan Berkas Bayangan menanti.</p>' +
+          '<p class="map-sub">Delapan tahap berurutan. Mulai dari satu berkas; mode latihan dan cerita bisa dibuka kapan saja.</p>' +
         '</div>' +
         '<div class="map-status">' +
           '<div class="rank-chip"><span>Jabatan saat ini</span><strong>' + rank.name + '</strong><em>' + rank.rank + ' · ' + rank.echelon + '</em></div>' +
@@ -4258,45 +5296,19 @@
           (state.prestige ? '<div class="integrity-chip prestige-chip"><span>Prestise</span><strong>' + state.prestige + '</strong></div>' : '') +
         '</div>' +
       '</div>' +
-      storyStripHtml() +
-      branchCardHtml('route') +
-      branchCardHtml('strategy') +
-      dilemmaCardHtml() +
-      '<div class="daily-card ' + (daily ? 'is-done' : '') + '">' +
-        '<div class="daily-copy">' +
-          '<p class="eyebrow">Tantangan Harian</p>' +
-          '<h2>' + (daily ? 'Selesai untuk hari ini' : 'Enam soal, satu streak') + '</h2>' +
-          '<p>' + (daily
-            ? 'Skor terbaik harianmu <strong>' + dailyBest + '</strong>. Kembali besok untuk menjaga momentum.'
-            : 'Latihan campuran dari seluruh jenjang. Jawab enam soal, masing-masing lima belas detik.') + '</p>' +
-        '</div>' +
-        '<div class="daily-side">' +
-          (streak ? '<span class="daily-streak">' + streak + ' hari berturut</span>' : '') +
-          '<button class="btn ' + (daily ? 'btn-ghost' : 'btn-gold') + ' btn-small" id="map-daily" type="button"' + (daily ? ' disabled' : '') + '>' +
-            (daily ? 'Selesai Hari Ini' : 'Mulai Tantangan') +
-          '</button>' +
-        '</div>' +
-      '</div>' +
-      specialCardHtml(0) +
-      specialCardHtml(1) +
+      nextStepHtml() +
       '<div class="stage-grid">' + cards + '</div>' +
-      agungCardHtml() +
-      reviewCardHtml() +
+      '<details class="map-more">' +
+        '<summary><span>Mode tambahan</span><small>Latihan, cerita, dan operasi · opsional</small></summary>' +
+        mapExtrasHtml() +
+      '</details>' +
       '<div class="map-foot">' +
         '<button class="btn btn-ghost btn-small" id="map-material" type="button">Materi &amp; Jenjang</button>' +
         '<button class="btn btn-ghost btn-small" id="map-progress" type="button">Lencana &amp; Statistik</button>' +
         '<button class="btn btn-ghost btn-small" id="map-glossary" type="button">Glosarium</button>' +
-        '<button class="btn btn-ghost btn-small" id="map-shadow" type="button"' + (done < D.stages.length ? ' disabled' : '') + '>Berkas Bayangan</button>' +
-        '<button class="btn btn-ghost btn-small" id="map-black" type="button"' + (shadowDoneCount() < D.story.shadow.scenes.length ? ' disabled' : '') + '>Berkas Hitam</button>' +
-        '<button class="btn btn-ghost btn-small" id="map-red" type="button"' + (blackDoneCount() < D.story.black.scenes.length ? ' disabled' : '') + '>Berkas Merah</button>' +
-        '<button class="btn btn-ghost btn-small" id="map-yellow" type="button"' + (redDoneCount() < D.story.red.scenes.length ? ' disabled' : '') + '>Berkas Kuning</button>' +
-        D.story.colorArcs.map(function (arc, i) {
-          var prev = i ? D.story.colorArcs[i - 1].jenjang : '';
-          var label = prev === arc.jenjang ? '' : '<span class="arc-stage-label">' + arc.jenjang + '</span>';
-          return label + '<button class="btn btn-ghost btn-small" id="map-' + arc.id + '" type="button"' + (!arcUnlocked(arc.id) ? ' disabled' : '') + '>' + arc.title + '</button>';
-        }).join('') +
         '<button class="btn btn-gold btn-small" id="map-final" type="button"' + (done < D.stages.length ? ' disabled' : '') + '>Lihat Rapor Karier</button>' +
       '</div>';
+
 
     $$('[data-stage]', mapRoot).forEach(function (btn) {
       btn.addEventListener('click', function () {
@@ -4305,6 +5317,12 @@
         startStage(+btn.dataset.stage);
       });
     });
+    var nextBtn = document.getElementById('map-next');
+    if (nextBtn) nextBtn.onclick = function () {
+      Sound.click();
+      var n = +nextBtn.dataset.next;
+      if (n) startStage(n); else renderFinal();
+    };
     document.getElementById('map-material').onclick = function () { Sound.click(); openModal(materialHtml()); };
     document.getElementById('map-story').onclick = function () { Sound.click(); openStory(); };
     var dilemmaBtn = document.getElementById('map-dilemma');
@@ -4314,6 +5332,16 @@
     var strategyBtn = document.getElementById('map-strategy');
     if (strategyBtn) strategyBtn.onclick = function () { Sound.click(); openBranch('strategy'); };
     document.getElementById('map-daily').onclick = function () { Sound.click(); startDaily(); };
+    document.getElementById('map-community').onclick = function () { Sound.click(); startCommunity(); };
+    document.getElementById('map-trial').onclick = function () {
+      if (!trialUnlocked()) { toast('Selesaikan Tahap 2 — Berkas Penuntutan untuk membuka Berkas Dakwaan.', 'bad'); return; }
+      Sound.click(); startTrial();
+    };
+    var advancedBtn = document.getElementById('map-community-advanced');
+    if (advancedBtn) advancedBtn.onclick = function () {
+      if ((state.communityBest || 0) < 85) { toast('Selesaikan Berkas Pengabdian dengan skor 85+ untuk membuka tingkat lanjutan.', 'bad'); return; }
+      Sound.click(); startCommunityAdvanced();
+    };
     document.getElementById('map-progress').onclick = function () { Sound.click(); openProgress(); };
     document.getElementById('map-glossary').onclick = function () { Sound.click(); openGlossary(); };
     var specialBtnEl = document.getElementById('map-special-0');
@@ -4365,7 +5393,7 @@
           '<p class="final-cert-line">Program Edukasi JAKSA: Penjaga Keadilan · ' + new Date().toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' }) + '</p>' +
           '<div class="final-predikat">Predikat <strong>' + pred.name + '</strong> · ' + pred.desc + '</div>' +
           '<div class="final-score"><strong>' + total + '</strong><span>/ ' + max + ' poin</span></div>' +
-          '<p class="final-meta">Lencana <strong>' + state.badges.length + '/' + D.badges.length + '</strong> · Operasi I <strong>' + specialMeta + '</strong> · Operasi II <strong>' + specialMeta2 + '</strong> · Sidang Agung <strong>' + agungMeta + '</strong> · Tantangan harian <strong>' + state.stats.dailyCount + '</strong> · Streak <strong>' + currentStreak() + ' hari</strong> · Integritas <strong>' + state.integrity + '/100</strong>' + (state.prestige ? ' · Prestise <strong>' + state.prestige + '</strong>' : '') + (state.route ? ' · Jalur <strong>' + branchInfo('route', state.route).title + '</strong>' : '') + (state.strategy ? ' · Strategi <strong>' + branchInfo('strategy', state.strategy).title + '</strong>' : '') + ' · Berkas Bayangan <strong>' + shadowDoneCount() + '/4' + (shadowEnding() ? ' · ' + shadowEnding().title : '') + '</strong>' + ' · Berkas Hitam <strong>' + blackDoneCount() + '/5' + (blackEnding() ? ' · ' + blackEnding().title : '') + '</strong>' + ' · Berkas Merah <strong>' + redDoneCount() + '/6' + (redEnding() ? ' · ' + redEnding().title : '') + '</strong>' + ' · Berkas Kuning <strong>' + yellowDoneCount() + '/' + yellowTotalCount() + (yellowEnding() ? ' · ' + yellowEnding().title : '') + '</strong>' + ' · Berkas Warna <strong>' + colorComplete + '/' + D.story.colorArcs.length + '</strong>' + '</p>' +
+          '<p class="final-meta">Lencana <strong>' + state.badges.length + '/' + D.badges.length + '</strong> · Operasi I <strong>' + specialMeta + '</strong> · Operasi II <strong>' + specialMeta2 + '</strong> · Sidang Agung <strong>' + agungMeta + '</strong> · Tantangan harian <strong>' + state.stats.dailyCount + '</strong> · Berkas Pengabdian <strong>' + (state.communityBest ? state.communityBest + '/100' : '—') + '</strong> · Pengabdian II <strong>' + (state.communityAdvancedBest ? state.communityAdvancedBest + '/100' : '—') + '</strong> · Berkas Dakwaan <strong>' + (state.trialBest ? state.trialBest + '/300' : '—') + '</strong> · Streak <strong>' + currentStreak() + ' hari</strong> · Integritas <strong>' + state.integrity + '/100</strong>' + (state.prestige ? ' · Prestise <strong>' + state.prestige + '</strong>' : '') + (state.route ? ' · Jalur <strong>' + branchInfo('route', state.route).title + '</strong>' : '') + (state.strategy ? ' · Strategi <strong>' + branchInfo('strategy', state.strategy).title + '</strong>' : '') + ' · Berkas Bayangan <strong>' + shadowDoneCount() + '/4' + (shadowEnding() ? ' · ' + shadowEnding().title : '') + '</strong>' + ' · Berkas Hitam <strong>' + blackDoneCount() + '/5' + (blackEnding() ? ' · ' + blackEnding().title : '') + '</strong>' + ' · Berkas Merah <strong>' + redDoneCount() + '/6' + (redEnding() ? ' · ' + redEnding().title : '') + '</strong>' + ' · Berkas Kuning <strong>' + yellowDoneCount() + '/' + yellowTotalCount() + (yellowEnding() ? ' · ' + yellowEnding().title : '') + '</strong>' + ' · Berkas Warna <strong>' + colorComplete + '/' + D.story.colorArcs.length + '</strong>' + '</p>' +
           '<div class="final-story"><p class="story-beat-label">Epilog · ' + endingLabel(ending) + '</p><p>' + ending.short + (branchEndText('route') ? ' ' + branchEndText('route') : '') + (branchEndText('strategy') ? ' ' + branchEndText('strategy') : '') + '</p></div>' +
         '</div>' +
         '<div class="stage-bars">' + D.stages.map(function (s, i) {
@@ -4501,6 +5529,15 @@
       state.practiceRuns = 0;
       state.practiceDone = 0;
       state.practiceBest = 0;
+      state.communityBest = 0;
+      state.communityRuns = 0;
+      state.communityClears = 0;
+      state.communityAdvancedBest = 0;
+      state.communityAdvancedRuns = 0;
+      state.communityAdvancedClears = 0;
+      state.trialBest = 0;
+      state.trialRuns = 0;
+      state.trialClears = 0;
       state.integrity = 60;
       state.dilemmas = {};
       state.prestige = 0;
@@ -4516,6 +5553,19 @@
       renderMap();
       startStage(1);
     };
+  }
+
+  function quickGuideHtml() {
+    var n = nextStageToPlay();
+    return '<h2>Panduan 3 Langkah</h2>' +
+      '<p class="modal-lede">Tidak perlu membuka semua mode. Mulai dari satu tahap, lalu lanjut saat sudah nyaman.</p>' +
+      '<ol class="quick-steps">' +
+        '<li><strong>Baca berkas.</strong><span>Setiap tahap punya satu situasi dan satu keputusan utama.</span></li>' +
+        '<li><strong>Pilih jawaban.</strong><span>Klik kartu atau opsi yang paling tepat. Kamu langsung melihat alasannya.</span></li>' +
+        '<li><strong>Lihat hasil.</strong><span>Skor dan bintang tersimpan. Lanjut ke tahap berikutnya dari peta.</span></li>' +
+      '</ol>' +
+      '<p class="mat-note">Mode tambahan — latihan masyarakat, berkas dakwaan, operasi khusus, dan cerita — ada di bagian <strong>Mode tambahan</strong> pada peta. Buka hanya saat ingin mengeksplor.</p>' +
+      (n ? '<p class="quick-next">Langkah berikutnya: <strong>Tahap ' + n + ' · ' + D.stages[n - 1].title + '</strong></p>' : '<p class="quick-next">Semua tahap inti sudah selesai. Buka rapor karier di peta.</p>');
   }
 
   function materialHtml() {
@@ -4590,6 +5640,12 @@
       ['Sesi Banding', state.bandingDone],
       ['Latihan terarah', state.practiceDone],
       ['Rekor latihan', state.practiceBest ? state.practiceBest + '%' : '—'],
+      ['Berkas pengabdian', state.communityRuns],
+      ['Rekor pengabdian', state.communityBest ? state.communityBest + '/100' : '—'],
+      ['Berkas pengabdian II', state.communityAdvancedRuns],
+      ['Rekor pengabdian II', state.communityAdvancedBest ? state.communityAdvancedBest + '/100' : '—'],
+      ['Berkas dakwaan', state.trialRuns],
+      ['Rekor berkas dakwaan', state.trialBest ? state.trialBest + '/300' : '—'],
       ['Dilema diputuskan', dilemmaDoneCount() + '/' + D.story.dilemmas.length],
       ['Jejak integritas', state.integrity + '/100'],
       ['Akhir cerita', storyEnding().title],
@@ -4777,16 +5833,19 @@
     document.getElementById('btn-start').addEventListener('click', function () {
       Sound.unlock();
       Sound.click();
+      var n = nextStageToPlay();
+      if (n) { startStage(n); return; }
       renderMap();
       showScreen('screen-map');
     });
     document.getElementById('btn-learn').addEventListener('click', function () {
       Sound.click();
-      openModal(materialHtml());
+      openModal(quickGuideHtml());
     });
-    document.getElementById('btn-story-intro').addEventListener('click', function () {
+    document.getElementById('btn-map-intro').addEventListener('click', function () {
       Sound.click();
-      openStory();
+      renderMap();
+      showScreen('screen-map');
     });
     document.getElementById('btn-story').addEventListener('click', function () {
       Sound.click();
@@ -4821,6 +5880,7 @@
       if (currentKeyHandler) currentKeyHandler(ev);
     });
 
+    updateIntroStart();
     renderMap();
   }
 

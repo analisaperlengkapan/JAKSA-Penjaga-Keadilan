@@ -1,0 +1,179 @@
+# JAKSA: Penjaga Keadilan
+
+Visual novel edukasi interaktif tentang tugas dan fungsi **Kejaksaan Republik Indonesia**. Kamu berperan sebagai jaksa baru di Kejari Nusa Karya dan menelusuri perkara dari karcis pasar sampai konspirasi internasional.
+
+![Layar judul JAKSA](docs/screenshots/title.png)
+
+## Ringkasan
+
+- **245 bab utama** dalam **15 akta**
+- **98 cabang** cerita dan **516 keputusan**
+- **178 akhir berbeda** dan **37 beat epilog**
+- **191 istilah** dalam glosarium dan **21 referensi** hukum
+- Mode **visual novel** dan **mode klasik** berbasis kuis
+- Tersedia versi web dan **APK Android offline**
+
+> Cerita, nama, tempat, dan peristiwa dalam game ini adalah fiksi untuk edukasi. Game ini bukan produk resmi dan tidak berafiliasi dengan Kejaksaan RI.
+
+## Fitur
+
+- Alur cerita bercabang dengan konsekuensi pada **poin, integritas, dan kepemimpinan**.
+- Peringkat karier dan rapor akhir berdasarkan pilihan pemain.
+- **Autosave** setiap dialog, pilihan, dan epilog.
+- Tombol **Simpan & Keluar** yang selalu terlihat saat membaca, plus dialog jeda dengan posisi terakhir.
+- Layar judul menampilkan tombol **Lanjutkan Bab** sesuai progres terakhir.
+- Mode klasik berisi bank soal, glosarium, dan referensi peraturan.
+- Efek suara ringan, animasi, dan tata letak responsif untuk ponsel maupun desktop.
+- Seluruh aset game dimuat lokal; tidak membutuhkan CDN atau koneksi internet saat dimainkan.
+
+## Tangkapan layar
+
+| Visual novel | Dialog simpan (mobile) |
+| --- | --- |
+| ![Gameplay](docs/screenshots/gameplay.png) | ![Simpan dan keluar](docs/screenshots/pause-mobile.png) |
+
+## Cara memainkan
+
+### Versi web
+
+Buka `index.html` melalui server statis. Jangan membuka file langsung dengan `file://`, karena penyimpanan lokal dan beberapa fitur browser memerlukan origin HTTP.
+
+```bash
+python3 -m http.server 8000
+# lalu buka http://localhost:8000
+```
+
+Atau gunakan skrip yang disediakan:
+
+```bash
+./scripts/serve.sh 8000
+```
+
+### Versi Android
+
+Halaman unduhan: **`download.html`**
+
+APK terbaru:
+
+- Berkas: [`download/JAKSA-Penjaga-Keadilan-v4.8.0.apk`](download/JAKSA-Penjaga-Keadilan-v4.8.0.apk)
+- Versi: **4.8.0** (`versionCode 41`)
+- Minimum Android: **6.0 (API 23)**
+- SHA-256: lihat [`download/JAKSA-Penjaga-Keadilan-v4.8.0.apk.sha256`](download/JAKSA-Penjaga-Keadilan-v4.8.0.apk.sha256)
+
+APK saat ini ditandatangani dengan sertifikat debug untuk pengujian. Untuk distribusi publik, gunakan keystore rilis sendiri (lihat bagian **Build APK**).
+
+## Struktur repositori
+
+```text
+.
+├── index.html                 # Entry point visual novel
+├── classic.html               # Mode klasik / kuis
+├── vn.html                    # Redirect ke index.html
+├── download.html              # Halaman unduhan APK
+├── vn.css                     # Gaya visual novel
+├── styles.css                 # Gaya mode klasik
+├── unslop.css                 # Lapisan gaya tambahan
+├── js/
+│   ├── vn.js                  # Mesin visual novel, save/load, audio
+│   ├── vn-data.js             # Naskah cerita dan data percabangan
+│   ├── game.js                # Mesin mode klasik
+│   ├── data.js                # Bank soal dan referensi hukum
+│   ├── audio.js               # Efek suara
+│   └── color_arcs.js          # Visual mode klasik
+├── docs/
+│   ├── screenshots/           # Gambar untuk dokumentasi
+│   └── ARCHITECTURE.md        # Catatan teknis dan skema save
+├── download/                  # APK rilis terbaru + checksum
+├── android/                   # Proyek Android WebView (Gradle)
+├── scripts/
+│   ├── serve.sh               # Server statis lokal
+│   └── build-apk.sh           # Build + salin APK + checksum
+├── .github/workflows/         # CI build APK
+├── README.md
+├── LICENSE                    # Lisensi kode (MIT)
+└── CONTENT-LICENSE.md         # Lisensi naskah dan aset cerita
+```
+
+Folder `legal/` berisi PDF peraturan berukuran besar dan **tidak di-commit**. Tautan resmi tetap tersedia di dalam game dan di `js/data.js`.
+
+## Build APK
+
+Prasyarat:
+
+- JDK 21
+- Android SDK dengan **platform 35** dan **build-tools 35.0.0**
+- Gradle wrapper sudah disertakan; tidak perlu memasang Gradle global
+
+```bash
+cd android
+./gradlew assembleRelease
+```
+
+Hasil build:
+
+```text
+android/app/build/outputs/apk/release/app-release.apk
+```
+
+Gradle otomatis menyalin aset web dari root repositori ke `app/build/generated/webAssets/www` sebelum packaging. Tidak ada duplikasi aset web yang perlu di-commit.
+
+Untuk menyalin hasil build ke folder unduhan dan membuat checksum:
+
+```bash
+./scripts/build-apk.sh
+```
+
+### Tanda tangan rilis
+
+Tanpa konfigurasi tambahan, build rilis memakai **debug keystore** agar APK tetap bisa dipasang untuk pengujian. Untuk memakai keystore sendiri:
+
+1. Salin `android/keystore.properties.example` menjadi `android/keystore.properties`.
+2. Isi path keystore dan kata sandi.
+3. Jalankan `./gradlew assembleRelease` lagi.
+
+File `keystore.properties`, `*.jks`, dan `*.keystore` sudah dikecualikan dari Git.
+
+## CI
+
+Workflow `.github/workflows/ci.yml` akan:
+
+1. Menyiapkan JDK 21 dan Android SDK.
+2. Menjalankan `./gradlew assembleRelease`.
+3. Mengunggah APK sebagai artifact workflow.
+
+Workflow berjalan pada push ke `main`, pull request, dan manual dispatch.
+
+## Publikasi ke GitHub Pages
+
+1. Upload repositori ke GitHub.
+2. Buka **Settings → Pages**.
+3. Pilih **Deploy from a branch**.
+4. Pilih branch `main` dan folder `/ (root)`.
+5. Simpan. Halaman utama akan tersedia di `https://<user>.github.io/<repo>/`, halaman unduhan di `.../download.html`.
+
+Jika tidak ingin menyimpan APK di Git, upload APK ke **GitHub Releases** lalu ubah tautan di `download.html`.
+
+## Sumber hukum
+
+Materi edukasi disusun dengan acuan antara lain:
+
+- UU No. 16 Tahun 2004 jo. UU No. 11 Tahun 2021 tentang Kejaksaan RI
+- UU No. 1 Tahun 2023 tentang KUHP
+- UU No. 20 Tahun 2025 tentang KUHAP
+- UU No. 1 Tahun 2026 tentang Penyesuaian Pidana
+- Peraturan Kejaksaan No. 15 Tahun 2020
+- UU tindak pidana korupsi, narkotika, lingkungan, perikanan, dan pencucian uang yang tercantum di dalam game
+
+Tautan resmi tersedia di menu **Berkas → Referensi** pada game. Teks peraturan tetap milik negara dan tidak dilisensikan ulang oleh proyek ini.
+
+## Lisensi
+
+- **Kode sumber:** MIT — lihat [`LICENSE`](LICENSE).
+- **Naskah cerita, karakter, dunia fiksi, dan aset visual:** CC BY-NC-SA 4.0 — lihat [`CONTENT-LICENSE.md`](CONTENT-LICENSE.md).
+- **Teks peraturan dan dokumen hukum:** hak dan kewenangan tetap pada penerbit resmi masing-masing.
+
+## Kredit
+
+Dibuat oleh **Irhas Abdul Rosyid**.
+
+Kontribusi, laporan bug, dan saran cerita dipersilakan. Lihat [`CONTRIBUTING.md`](CONTRIBUTING.md).

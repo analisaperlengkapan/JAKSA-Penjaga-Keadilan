@@ -1,1 +1,41 @@
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+*.iml
+
+# Local environment and secrets
+.env
+.env.*
+local.properties
+keystore.properties
+*.jks
+*.keystore
+*.p12
+
+# Web tooling
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Android / Gradle build output
+.gradle/
+build/
+android/.gradle/
+android/build/
+android/app/build/
+android/captures/
+*.apk.idsig
+*.hprof
+
+# Web assets are copied into the APK by Gradle at build time
+android/app/src/main/assets/www/
+
+# Large third-party legal source files (official links are in js/data.js)
 legal/
+
+# Logs and temporary files
+*.log
