@@ -16,8 +16,8 @@ android {
         applicationId 'id.edukasi.jaksa'
         minSdk 23
         targetSdk 34
-        versionCode 42
-        versionName '4.8.1'
+        versionCode 54
+        versionName '11.0.4'
     }
 
     signingConfigs {

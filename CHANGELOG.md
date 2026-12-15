@@ -2,6 +2,470 @@
 
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/).
 
+## [11.0.4] - 2026-12-22
+
+### Diperbaiki
+
+- **Plafon skor hanya dari jalur yang dapat dimainkan.** `VN_DATA.end.maxScore`
+  dihapus. `maxScore()` sekarang selalu memakai `playableScoreCeiling()` yang
+  menelusuri `next`/`after`/`end` dan memperlakukan `finish` sebagai terminal.
+  Jumlah teoretis **135.042** tidak lagi dipakai; plafon **104.907** membuat
+  **Jaksa Agung: Karier Teladan** dapat dicapai.
+- **Kedua opsi berhenti Meja Agung masuk epilog.** “Tutup semua berkas” dan
+  “Serahkan Berkas Dunia” memakai `finish: true` dengan `endingScale: 39032`.
+  Hanya opsi Berkas Dunia yang membuka bab `1000`.
+- **Epilog Saga XI mengikuti akhir pilihan.** Setiap opsi finale memiliki flag
+  kategori (`saga9_final_reform`, `saga9_final_seat`, `saga9_final_war`,
+  `saga9_final_peace`, `saga9_final_local`, `saga9_final_abadi`). Beat epilog
+  memakai `requiresAnyFlag` kategori yang sesuai, sehingga **Penjaga Abadi**
+  tidak menampilkan adegan reformasi.
+- **Simpanan lama tidak melewati adegan epilog.** Setiap beat epilog memiliki
+  ID stabil `epi-001` sampai `epi-147`. Save baru menulis `epiId`; simpanan
+  lama yang hanya punya indeks `epi` dipetakan ke beat setara di daftar yang
+  sudah disaring, atau ke beat terlihat berikutnya, lalu dibatasi bila perlu.
+- **Pemeriksaan cerita diperluas.** `npm run check:story` kini menguji plafon
+  skor tanpa angka hardcoded, dua rute berhenti Meja Agung, flag finale,
+  gerbang epilog, ID beat unik, dan pemetaan indeks epilog lama.
+
+### Diubah
+
+- Versi menjadi **11.0.4** (`versionCode 54`).
+- Artefak Android dan Windows dibangun ulang.
+
+## [11.0.3] - 2026-12-22
+
+### Diperbaiki
+
+- **Peringkat tertinggi memakai plafon yang dapat dimainkan.** `maxScore`
+  sekarang bernilai **104.907**, sama dengan hasil `playableScoreCeiling()`,
+  bukan jumlah teoretis semua opsi (**135.042**). `rankFor()` dan
+  `endingFor()` memakai plafon ini sehingga **Jaksa Agung: Karier Teladan**
+  benar-benar dapat dicapai.
+- **Kedua opsi berhenti Meja Agung kembali ke epilog.** “Tutup semua berkas”
+  dan “Serahkan Berkas Dunia” sama-sama memakai `finish: true` dan
+  `endingScale: 39032`, sehingga evaluasi akhir memakai aturan asli. Hanya
+  opsi Berkas Dunia yang membuka bab `1000`.
+- **Epilog mengikuti akhir yang dipilih.** Sepuluh opsi finale Saga XI kini
+  memberi flag kategori (`saga9_final_reform`, `saga9_final_seat`,
+  `saga9_final_war`, `saga9_final_peace`, `saga9_final_local`,
+  `saga9_final_abadi`). Beat epilog memakai `requiresAnyFlag` kategori yang
+  sesuai, sehingga **Penjaga Abadi** tidak lagi menampilkan adegan reformasi.
+- **Simpanan lama tetap aman.** Pemulihan `endingScale` menerima beberapa opsi
+  berhenti yang berbagi satu skala, termasuk simpanan lama di tengah epilog.
+- **Pemeriksaan cerita diperluas.** `npm run check:story` kini memeriksa
+  plafon skor, dua rute berhenti Meja Agung, flag finale, gerbang epilog, ID
+  duplikat, serta target `next`/`after`/`end` yang menggantung.
+
+### Diubah
+
+- Versi menjadi **11.0.3** (`versionCode 53`).
+- Artefak Android dan Windows dibangun ulang.
+
+## [11.0.2] - 2026-12-22
+
+### Diperbaiki
+
+- **Skala ending Meja Agung ikut tersimpan.** `save()` sekarang menulis
+  `endingScale`, sehingga melanjutkan dari layar Catatan Berkas atau dari
+  tengah epilog tidak lagi mengganti skala **39.032** dengan skala kampanye
+  penuh. Rute 39.007 poin tetap menghasilkan **Penjaga Keadilan** dan peringkat
+  **Jaksa Agung: Karier Teladan**.
+- **Simpanan lama tetap kompatibel.** Jika properti `endingScale` belum ada,
+  `savedEndingScale()` memulihkannya dari pilihan suksesi Meja Agung yang
+  dipilih, termasuk simpanan yang dibuat di tengah epilog ketika
+  `outcomeOption` sudah dikosongkan.
+- Ditambahkan pemeriksaan regresi untuk simpan dan lanjutkan di layar Catatan
+  Berkas, di tengah epilog, dan untuk simpanan lama tanpa `endingScale`.
+
+### Diubah
+
+- Versi menjadi **11.0.2** (`versionCode 52`).
+- Artefak Android dan Windows dibangun ulang.
+
+## [11.0.1] - 2026-12-21
+
+### Diperbaiki
+
+- **Meja Agung kembali punya rute selesai.** Pilihan “Serahkan Berkas Dunia
+  kepada penerus” tidak lagi memaksa `jalan_pulang`; ia menutup kampanye,
+  membaca epilog, lalu mengevaluasi ending dengan skala kampanye asli
+  **39.032**. Rute lama yang sebelumnya mendapat **Penjaga Keadilan** kembali
+  mendapat ending dan epilog itu.
+- **Peringkat tertinggi kini dapat dicapai.** Mesin menghitung
+  `playableScoreCeiling()` dari transisi yang benar-benar dapat dimainkan,
+  bukan menjumlahkan pilihan dari cabang yang saling eksklusif. Batas main
+  adalah **104.907**, sehingga ambang 90% untuk
+  **Jaksa Agung: Karier Teladan** tidak lagi mustahil.
+- **Epilog tidak lagi bertentangan dengan ending.** Beat bersama Saga XI dibuat
+  netral, sedangkan scene reformasi, kursi kosong, dan “tidak ada kursi
+  terakhir” tidak tampil untuk **Penjaga Abadi**, **Kursi Warisan**, atau
+  **Perang Warisan**. **Kursi Kesembilan** juga tidak lagi menampilkan
+  “Sembilan kursi kosong”.
+- **Lockfile desktop dapat diinstal bersih.** `filenamify` dikunci ke
+  **6.0.0**, sesuai tarball dan rentang `^6.0.0` dari Electron Packager;
+  `npm ci` kini berhasil.
+- Ditambahkan `npm run check:story` untuk memeriksa batas skor main, rute
+  Meja Agung, ending **Penjaga Keadilan**, dan gerbang epilog.
+
+### Diubah
+
+- Versi menjadi **11.0.1** (`versionCode 51`).
+- Artefak Android dan Windows dibangun ulang dari sumber yang sudah diperbaiki.
+
+## [11.0.0] - 2026-12-20
+
+### Ditambahkan
+
+- **Saga XI: Warisan Terakhir** — sepuluh akta penutup paling akhir
+  (Akta 71–80): **Dewan Warisan**, **Kota Percontohan**,
+  **Pemilu Penutup**, **Mahkamah Warisan**, **Bank Warisan**,
+  **Sekolah Warisan**, **Media Warisan**, **Darurat Warisan**,
+  **Penjaga Terakhir**, dan **Akhir yang Terbuka**.
+- **120 bab utama baru** dan **80 cabang baru** dalam sepuluh pohon cabang
+  berlapis. Setiap akta memiliki delapan cabang: dua jalur awal bisa saling
+  bergabung, lalu bertemu di lapis ketiga, keempat, kelima, dan meja akhir.
+- **90 akhir baru** (10 akhir saga dan 80 akhir cabang) serta **14 beat epilog**
+  khusus Saga XI.
+- Sebelas tokoh baru: **Ketua Dewan Warisan**, **Arsitek Kota Percontohan**,
+  **Ketua Pemilu Penutup**, **Hakim Warisan**, **Direktur Bank Warisan**,
+  **Kepala Sekolah Warisan**, **Direktur Media Warisan**,
+  **Menteri Darurat Warisan**, **Penjaga Terakhir**, **Salinan Protagonis**,
+  dan **Murid Akhir**.
+- Pilihan baru di akhir Akta 70 untuk masuk ke Berkas Warisan.
+- Plot twist penutup: kemenangan protagonis diubah menjadi doktrin oleh
+  sekutu sendiri; salinan digital protagonis mengaku paling tahu masa depan;
+  akhir terbaik adalah konstitusi yang sengaja tidak selesai.
+
+### Diubah
+
+- Statistik total menjadi **885 bab utama**, **460 cabang**, **1528 keputusan**,
+  **80 akta**, **11 saga**, **591 akhir berbeda**, dan **124 beat epilog**.
+- Rantai jabatan protagonis disambung ulang dari **Ajun Jaksa** sampai
+  **Jaksa Agung · Penjaga Akhir yang Terbuka**; setiap `promote` pada satu akta
+  kini sama dengan `rank` akta berikutnya.
+- Tingkat kesulitan akta 71–72 menjadi **Warisan**, akta 73–74
+  **Kanon**, akta 75–76 **Monumen**, akta 77–78 **Darurat**, dan
+  akta 79–80 **Akhir**.
+- Sepuluh akhir Saga X tetap eksplisit dan memakai epilog sebelum layar
+  ending, sehingga tidak terpotong oleh Saga XI.
+- `maxScore` diperbarui dari **115.842** menjadi **135.042**.
+
+### Diperbaiki
+
+- Semua target `next`, `after`, dan `end` divalidasi; tidak ada target
+  menggantung.
+- Seluruh 80 akhir cabang Saga XI dapat dicapai.
+- Sepuluh akhir utama Saga XI terverifikasi lewat pemetaan flag.
+- Cabang berlapis diuji: `8200 → 8201 → 8203 → 8205 → 8207 → 8011` dan
+  penggabungan silang `8200 → 8202 → 8203`.
+- Cabang otomatis setelah bab 8003 hanya menawarkan satu cabang, tanpa
+  duplikasi.
+- ID akhir duplikat tetap bersih; tidak ada ID akhir yang dipakai dua kali.
+- Posisi epilog dan akhir paksa tetap aman saat save/resume.
+
+## [10.0.0] - 2026-12-19
+
+### Ditambahkan
+
+- **Saga X: Peradaban Terbuka** — sepuluh akta penutup (Akta 61–70):
+  **Bekas Akar**, **Kota Tanpa Penjaga**, **Pemilu Algoritma**,
+  **Mahkamah Bumi**, **Bank Tanpa Negara**, **Sekolah Ingatan**,
+  **Perang Informasi**, **Darurat Iklim**, **Konsensus**, dan
+  **Peradaban Terbuka**.
+- **120 bab utama baru** dan **80 cabang baru** dalam sepuluh pohon cabang
+  berlapis. Setiap akta memiliki delapan cabang: dua jalur awal bisa saling
+  bergabung, lalu bertemu di lapis ketiga, keempat, kelima, dan meja akhir.
+- **90 akhir baru** (10 akhir saga dan 80 akhir cabang) serta **14 beat epilog**
+  khusus Saga X.
+- Sebelas tokoh baru: **Bekas Akar**, **Wali Kota Tanpa Penjaga**,
+  **Arsitek Pemilu Algoritma**, **Hakim Mahkamah Bumi**,
+  **Direktur Bank Tanpa Negara**, **Kepala Sekolah Ingatan**,
+  **Jenderal Informasi**, **Negosiator Darurat Iklim**, **Konsensus**,
+  **Pendiri Konsensus**, dan **Murid Dunia**.
+- Pilihan baru di akhir Akta 60 untuk masuk ke Berkas Konsensus.
+- Plot twist penutup: Konsensus dilatih dari Arsip Ariadne, seluruh karier
+  protagonis menjadi data pelatihan, dan sistem global mengaku hanya membantu
+  sambil menghilangkan pilihan warga.
+
+### Diubah
+
+- Statistik total menjadi **765 bab utama**, **380 cabang**, **1328 keputusan**,
+  **70 akta**, **10 saga**, **501 akhir berbeda**, dan **110 beat epilog**.
+- Rantai jabatan protagonis disambung ulang dari **Ajun Jaksa** sampai
+  **Jaksa Agung · Penjaga Peradaban Terbuka**; setiap `promote` pada satu akta
+  kini sama dengan `rank` akta berikutnya.
+- Tingkat kesulitan akta 61–62 menjadi **Bekas Luka**, akta 63–64
+  **Tata Dunia**, akta 65–66 **Krisis Baru**, akta 67–68 **Darurat**, dan
+  akta 69–70 **Konsensus**.
+- Sepuluh akhir Saga IX tetap eksplisit dan memakai epilog sebelum layar
+  ending, sehingga tidak terpotong oleh Saga X.
+- `maxScore` diperbarui dari **96.642** menjadi **115.842**.
+- Kartu bab tetap menampilkan **Jenjang berikutnya** agar kenaikan jabatan
+  terlihat alami dari bawah sampai puncak.
+
+### Diperbaiki
+
+- Semua target `next`, `after`, dan `end` divalidasi; tidak ada target
+  menggantung.
+- Seluruh 80 akhir cabang Saga X dapat dicapai.
+- Sepuluh akhir utama Saga X terverifikasi lewat pemetaan flag.
+- Cabang berlapis diuji: `7200 → 7201 → 7203 → 7205 → 7207 → 7011` dan
+  penggabungan silang `7200 → 7202 → 7203`.
+- Cabang otomatis setelah bab 7003 hanya menawarkan satu cabang, tanpa
+  duplikasi.
+- ID akhir duplikat tetap bersih; tidak ada ID akhir yang dipakai dua kali.
+- Posisi epilog dan akhir paksa tetap aman saat save/resume.
+
+## [9.0.0] - 2026-12-18
+
+### Ditambahkan
+
+- **Saga IX: Akar Dunia** — sepuluh akta baru (Akta 51–60):
+  **Sekolah Para Pelaku**, **Kartu Anggota**, **Yayasan Cakrawala**,
+  **Konsorsium Cakrawala**, **Duta Tanpa Negara**, **Arsip Ariadne**,
+  **Perang Proksi**, **Kursi Dunia**, **Akar Terakhir**, dan
+  **Dunia yang Memilih**.
+- **120 bab utama baru** dan **60 cabang baru** dalam sepuluh pohon cabang
+  berlapis. Setiap akta punya enam cabang: cabang pertama bisa membuka dua
+  jalur, jalur pertama dan kedua bisa saling bergabung, lalu bertemu kembali
+  di jalur ketiga, jalur keempat, dan meja terakhir.
+- **70 akhir baru** (10 akhir saga dan 60 akhir cabang) serta **14 beat epilog**
+  khusus Saga IX.
+- Sebelas tokoh baru: **Kepala Sekolah Kader**, **Sekretaris Kartu Akar**,
+  **Direktur Yayasan Cakrawala**, **CEO Konsorsium Cakrawala**,
+  **Duta Tanpa Negara**, **Arsiparis Ariadne**, **Panglima Perang Proksi**,
+  **Ketua Kursi Dunia**, **Pendiri Akar**, **Murid Terakhir**, dan
+  **Presiden Nusa**.
+- Pilihan baru di akhir Akta 50 untuk masuk ke Berkas Akar Dunia.
+- Plot twist utama: pelaku karcis, koperasi, sekolah, lelang, tambang, dan
+  kapal belajar di sekolah kader yang sama; kartu anggota mereka membuka
+  yayasan dan konsorsium; seluruh karier protagonis adalah simulasi seleksi
+  Ariadne; dan Akar Dunia adalah jaringan internasional yang lebih tua dari
+  negara-negara.
+
+### Diubah
+
+- Statistik total menjadi **645 bab utama**, **300 cabang**, **1128 keputusan**,
+  **60 akta**, **9 saga**, **411 akhir berbeda**, dan **96 beat epilog**.
+- Rantai jabatan protagonis disambung ulang dari **Ajun Jaksa** sampai
+  **Jaksa Agung · Penjaga Dunia yang Terbuka**; setiap `promote` pada satu akta
+  kini sama dengan `rank` akta berikutnya.
+- Tingkat kesulitan akta 51–52 menjadi **Benang Merah**, akta 53–54
+  **Jaringan Global**, akta 55–56 **Konspirasi**, akta 57–58
+  **Perang Proksi**, dan akta 59–60 **Akar Dunia**.
+- Sepuluh akhir Saga VIII tetap eksplisit dan memakai epilog sebelum layar
+  ending, sehingga tidak terpotong oleh Saga IX.
+- `maxScore` diperbarui dari **79.392** menjadi **96.642**.
+- Kartu bab tetap menampilkan **Jenjang berikutnya** agar kenaikan jabatan
+  terlihat alami dari bawah sampai puncak.
+
+### Diperbaiki
+
+- Semua target `next`, `after`, dan `end` divalidasi; tidak ada target
+  menggantung.
+- Seluruh 60 akhir cabang Saga IX dapat dicapai.
+- Sepuluh akhir utama Saga IX terverifikasi lewat pemetaan flag.
+- Cabang berlapis diuji: `6200 → 6201 → 6203 → 6205 → 6011` dan
+  penggabungan silang `6200 → 6202 → 6203`.
+- ID akhir duplikat tetap bersih; tidak ada ID akhir yang dipakai dua kali.
+- Posisi epilog dan akhir paksa tetap aman saat save/resume.
+
+## [8.0.0] - 2026-12-17
+
+### Ditambahkan
+
+- **Saga VIII: Mahkota Tanpa Negara** — sepuluh akta baru (Akta 41–50):
+  **Kantor yang Tidak Ada**, **Kota Kembar**, **Mahkamah Bayangan**,
+  **Bank Mahkota**, **Legiun Tanpa Bendera**, **Pemilu Terakhir**,
+  **Raja di Balik Raja**, **Perang Konstitusi**, **Meja Bulat**, dan
+  **Mahkota Tanpa Negara**.
+- **80 bab utama baru** dan **40 cabang baru** dalam sepuluh rantai empat
+  cabang. Setiap rantai bisa membuka cabang lain, bergabung kembali ke alur
+  utama, atau berakhir lebih cepat.
+- **50 akhir baru** (10 akhir saga dan 40 akhir cabang) serta **12 beat epilog**
+  khusus Saga VIII.
+- Sebelas tokoh baru: **Kepala Kantor Nol**, **Gubernur Kota Kembar**,
+  **Ketua Mahkamah Bayangan**, **Direktur Bank Mahkota**,
+  **Jenderal Legiun Bayangan**, **Ketua Penyelenggara Pemilu**,
+  **Wali Mahkota**, **Pendiri Kedua**, **Ratu Kecil**,
+  **Arsiparis Konstitusi**, dan **Menteri Nol**.
+- Pilihan baru di akhir Akta 40 untuk masuk ke Berkas Mahkota Tanpa Negara.
+- Plot twist utama: Kolegium Mahkota lebih tua dari republik; seluruh karier
+  protagonis adalah ujian seleksi; dua konstitusi mengklaim sah; bank dan
+  legiun adalah alat negara kedua; dan mahkota bukan orang, melainkan
+  institusi yang hidup dari ketakutan manusia.
+
+### Diubah
+
+- Statistik total menjadi **525 bab utama**, **240 cabang**, **948 keputusan**,
+  **50 akta**, **8 saga**, **341 akhir berbeda**, dan **82 beat epilog**.
+- Rantai jabatan protagonis ditata ulang agar setiap akta menyambung dari
+  jabatan sebelumnya, dari **Ajun Jaksa** sampai
+  **Jaksa Agung · Penjaga Peradaban Hukum**.
+- Tingkat kesulitan akta 41–43 menjadi **Mahkota**, akta 44–46
+  **Mahkota Agung**, akta 47–48 **Perang Mahkota**, dan akta 49–50
+  **Peradaban**.
+- Delapan akhir Saga VII tetap eksplisit dan memakai epilog sebelum layar
+  ending, sehingga tidak terpotong oleh Saga VIII.
+- `maxScore` diperbarui dari **68.192** menjadi **79.392**.
+- Kartu bab menampilkan **Jenjang berikutnya** agar kenaikan jabatan terlihat
+  alami dari tingkat bawah sampai puncak.
+
+### Diperbaiki
+
+- Semua target `next`, `after`, dan `end` divalidasi; tidak ada target
+  menggantung.
+- Seluruh 40 akhir cabang Saga VIII dapat dicapai.
+- Sepuluh akhir utama Saga VIII terverifikasi lewat pemetaan flag.
+- ID akhir duplikat dibersihkan: `legiun_menang` → `legiun_bayangan_menang`,
+  `paspor_palsu` → `paspor_kembar_palsu`, dan `mahkota_abadi` →
+  `mahkota_tetap_hidup`.
+- Posisi epilog dan akhir paksa tetap aman saat save/resume.
+
+## [7.0.0] - 2026-12-16
+
+### Ditambahkan
+
+- **Saga VII: Perjanjian Nol** — delapan akta baru (Akta 33–40):
+  **Kota Tanpa Hukum**, **Konvensi Dunia**, **Rahim Data**, **Pasar Nyawa**,
+  **Negara di Orbit**, **Pasal Nol**, **Pendiri Terakhir**, dan
+  **Perjanjian Nol**.
+- **64 bab utama baru** dan **32 cabang baru** dalam delapan rantai empat
+  cabang. Setiap rantai bisa membuka cabang lain, bergabung kembali ke alur
+  utama, atau berakhir lebih cepat.
+- **40 akhir baru** (8 akhir saga dan 32 akhir cabang) serta **10 beat epilog**
+  khusus Saga VII.
+- Sembilan tokoh baru: **ARBITER**, **Dr. Ishana Rao**, **Pendiri Nol**,
+  **Sekretaris Jenderal Konvensi**, **Gubernur Orbit**, **Baron Bio**,
+  **Kembaran Digital**, **Saksi Digital**, dan **Pasien**.
+- Pilihan baru di akhir Akta 32 untuk masuk ke Berkas Perjanjian Nol.
+- Plot twist utama: ARBITER dilatih dari seluruh keputusan protagonis;
+  protagonis adalah keturunan pendiri pertama; Pasal Nol tidak pernah sah;
+  dan kursi Nol menawarkan kekuasaan tanpa pembubaran.
+
+### Diubah
+
+- Statistik total menjadi **445 bab utama**, **200 cabang**, **828 keputusan**,
+  **40 akta**, **7 saga**, **291 akhir berbeda**, dan **70 beat epilog**.
+- Tingkat kesulitan akta 33–36 menjadi **Puncak** dan akta 37–40 menjadi **Puncak Akhir**.
+- Delapan akhir Saga VI kini memakai akhir eksplisit dan epilog sebelum layar
+  ending, sehingga tidak terpotong oleh Saga VII.
+- `maxScore` diperbarui dari 39.032 menjadi **68.192** agar peringkat akhir
+  sesuai dengan seluruh pilihan baru.
+- Kartu bab menampilkan **Jenjang berikutnya** agar kenaikan jabatan
+  protagonis terlihat alami dari Ajun Jaksa sampai Penjaga Konstitusi Manusia.
+
+### Diperbaiki
+
+- Semua target `next`, `after`, dan `end` divalidasi; tidak ada target
+  menggantung.
+- Seluruh 32 akhir cabang baru dapat dicapai.
+- Delapan akhir utama Saga VII terverifikasi lewat pemetaan flag.
+- ID akhir duplikat lama dibersihkan (`dunia_baru_reformasi`,
+  `koperasi_nasabah_runtuh`, `tribunal_global_gagal`, `pasar_karcis_ganda`,
+  `topeng_palsu_menang`) dan referensinya diperbarui.
+- Posisi epilog dan akhir paksa tetap aman saat save/resume.
+
+## [6.0.0] - 2026-12-15
+
+### Ditambahkan
+
+- **Saga VI: Lingkar Sembilan** — enam akta baru (Akta 27–32):
+  **Jejak Sembilan**, **Bank Penyelesaian**, **Laut yang Dijual**,
+  **Legiun Tanpa Negara**, **Cermin Sembilan**, dan **Lingkar Sembilan**.
+- **48 bab utama baru** dan **24 cabang baru** dengan rantai cabang yang bisa
+  membuka cabang lain, bergabung kembali ke alur utama, atau berakhir lebih
+  cepat.
+- **30 akhir baru** (6 akhir saga dan 24 akhir cabang) serta **8 beat epilog**
+  khusus Saga VI.
+- Enam tokoh baru: Vela Arunika, Prof. Sena Wibawa, Kanselir Wali,
+  Duta Besar Mahesa, Komandan Raka, dan Saksi Tanpa Wajah.
+- Pilihan baru di akhir Akta 26 untuk masuk ke Berkas Lingkar Sembilan.
+
+### Diubah
+
+- Statistik total menjadi **381 bab utama**, **168 cabang**, **732 keputusan**,
+  **32 akta**, **6 saga**, dan **251 akhir berbeda**.
+- Tingkat kesulitan akta 27–32 menjadi **Absolut**.
+- Enam akhir Saga V kini memakai akhir eksplisit dan epilog sebelum layar
+  ending, sehingga tidak terpotong oleh Saga VI.
+- Epilog total menjadi **60 beat**, dan seluruh **60 beat** tampil saat semua
+  saga selesai.
+
+### Diperbaiki
+
+- Semua target `next`, `after`, dan `end` baru divalidasi; tidak ada target
+  menggantung.
+- Semua 24 akhir cabang baru dapat dicapai.
+- Enam akhir utama Saga VI terverifikasi lewat pemetaan flag.
+- Posisi epilog dan akhir paksa tetap aman saat save/resume.
+
+## [5.0.0] - 2026-12-15
+
+### Ditambahkan
+
+- **Saga V: Perang Bayangan** — enam akta baru (Akta 21–26):
+  **Bara di Perbatasan**, **Kota Tanpa Negara**, **Bank Bayangan**,
+  **Perang Tanpa Medan**, **Dewan Tujuh**, dan **Fajar di Atas Dunia**.
+- **48 bab utama baru** dan **24 cabang baru** dengan struktur bercabang
+  berantai: cabang bisa membuka cabang lain, bergabung kembali ke alur utama,
+  atau berakhir lebih cepat.
+- **30 akhir baru** (6 akhir saga dan 24 akhir cabang) serta **8 beat epilog**
+  khusus Saga V.
+- Lima **saga** eksplisit untuk menata ulang perjalanan karier:
+  Akar Lokal, Jaringan Nasional, Mahkota dan Kekuasaan, Berkas Dunia, dan
+  Perang Bayangan.
+- Lima tokoh baru: Argo Wibisono, Dara Mahendra, Kiara Sen, Bramantyo Adi,
+  dan Arman Aisyah.
+- Pilihan baru di akhir Akta 20 untuk masuk ke Berkas 000: Perang Bayangan.
+
+### Diubah
+
+- Statistik total menjadi **333 bab utama**, **144 cabang**, **660 keputusan**,
+  **26 akta**, **5 saga**, dan **221 akhir berbeda**.
+- Judul bab kini menampilkan nama saga di samping akta.
+- Kenaikan peran protagonis dirapikan dari Ajun Jaksa sampai Jaksa Agung,
+  lalu diperluas ke mandat darurat, kedaulatan data, ekonomi global, krisis
+  nasional, konstitusi dunia, dan arsitek keadilan dunia.
+
+### Diperbaiki
+
+- Semua target `next`, `after`, dan `end` baru divalidasi; tidak ada target
+  yang menggantung.
+- Cabang berantai memakai target eksplisit agar tidak muncul ganda di daftar
+  cabang otomatis.
+- Epilog lama tetap utuh; beat Saga V hanya muncul saat flag `saga3_final`
+  aktif.
+
+## [4.9.0] - 2026-12-09
+
+### Ditambahkan
+
+- **Saga II: Berkas Dunia** — lima akta baru (Akta 16–20) setelah meja Jaksa Agung:
+  **Bibit Lama**, **Jaringan Akar**, **Konsorsium Lumen**, **Cermin Dunia**, dan
+  **Meja Terakhir**.
+- **40 bab utama baru** dan **22 cabang baru**, termasuk cabang bersarang yang
+  bisa bercabang lagi sebelum bergabung kembali ke alur utama.
+- Jaringan pelaku kecil dari akta awal kini terhubung ke perusahaan multinasional,
+  utusan negara asing, arbitrase investasi, dan dewan bayangan lintas negara.
+- **13 akhir baru**, termasuk **Dunia yang Terjaga**, **Kedaulatan di Meja Dunia**,
+  **Konspirasi yang Terbongkar**, **Damai yang Dibeli**, **Kursi di Dewan Dunia**,
+  dan **Harga Sebuah Negara**.
+- Epilog diperluas menjadi **42 beat** dan layar akhir menampilkan hasil saga dunia.
+- Pilihan baru di akhir Akta 15: lanjut ke Berkas Dunia, tutup berkas lebih cepat,
+  atau serahkan kepada penerus.
+- Empat tokoh baru: Alden Voss, Noor Aisyah, Chen Wei, dan Tomas Reiner.
+
+### Diperbaiki
+
+- Alur promosi dan eskalasi kasus dirapikan: pelaku kecil, pelaku daerah, pelaku
+  nasional, lalu jaringan internasional memiliki benang merah yang dapat dilacak.
+- Cabang baru memakai target gabung maju; tidak ada cabang yang kembali ke bab
+  utama yang sudah lewat.
+- Statistik di layar judul, halaman unduhan, README, dan dokumentasi diperbarui
+  menjadi **285 bab utama**, **120 cabang**, **588 keputusan**, **20 akta**, dan
+  **191 akhir berbeda**.
+
 ## [4.8.1] - 2026-12-09
 
 ### Diperbaiki
