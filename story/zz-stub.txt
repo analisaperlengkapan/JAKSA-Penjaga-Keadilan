@@ -1,15 +1,15 @@
-@@SAGA 6 | Kanopi | Global | stub
-@@ACT 22 | Stub | stub | Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung
-=== 6101 | Stub
+@@SAGA 7 | Benih | Puncak | stub
+@@ACT 26 | Stub | stub | Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung
+=== 7101 | Stub
 @place X
 @time X
 @focus X
 @note X
 narrator: stub
 ? stub
-* [10 FIN:s5] a
+* [10 FIN:s6] a
 > a
 ! a
-* [5 FIN:s5] b
+* [5 FIN:s6] b
 > b
 ! b

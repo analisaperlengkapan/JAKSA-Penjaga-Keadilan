@@ -9,21 +9,21 @@ window.VN_DATA = {
  "closing": "Hukum tidak diselamatkan oleh satu jaksa yang sempurna. Ia diselamatkan oleh prosedur yang dijaga, saksi yang dilindungi, bukti yang dicatat, dan kesediaan untuk dikoreksi. Kekuasaan boleh berpindah; pertanggungjawabannya tidak boleh hilang.",
  "defaultName": "Arka",
  "stats": {
-  "sagas": 6,
-  "acts": 22,
-  "main": 106,
-  "branches": 27,
-  "chapters": 133,
-  "decisions": 162,
-  "options": 420,
-  "beats": 727,
-  "endings": 35,
-  "early": 20,
-  "sagaEndings": 15,
+  "sagas": 7,
+  "acts": 26,
+  "main": 126,
+  "branches": 31,
+  "chapters": 157,
+  "decisions": 187,
+  "options": 484,
+  "beats": 822,
+  "endings": 42,
+  "early": 24,
+  "sagaEndings": 18,
   "finalEndings": 0,
-  "clues": 90,
-  "cast": 72,
-  "words": 40227
+  "clues": 106,
+  "cast": 81,
+  "words": 47003
  },
  "cast": {
   "endah": {
@@ -673,6 +673,87 @@ window.VN_DATA = {
    "tone": "#d6cfc2",
    "look": "suit blond short pale",
    "intro": "Lukas Brenner, direktur Kanopi Advisory di Jakarta. Bahasa Indonesianya sempurna, termasuk logatnya."
+  },
+  "ratri": {
+   "name": "Ratri Handayani",
+   "initials": "RH",
+   "role": "Menteri Keuangan",
+   "label": "Menteri Keuangan",
+   "tone": "#c3b7a3",
+   "look": "hijab glasses",
+   "intro": "Ratri Handayani, Menteri Keuangan. Ia membaca neraca negara seperti dokter membaca hasil rontgen."
+  },
+  "boni": {
+   "name": "Bonifasius Siregar",
+   "initials": "BS",
+   "role": "Menteri Luar Negeri",
+   "label": "Menteri Luar Negeri",
+   "tone": "#a9b9c6",
+   "look": "suit grey glasses",
+   "intro": "Bonifasius Siregar, Menteri Luar Negeri. Diplomat karier yang berkata \"menarik\" ketika maksudnya \"berbahaya\"."
+  },
+  "wexley": {
+   "name": "Adrian Wexley",
+   "initials": "AW",
+   "role": "Guru besar hukum investasi · arbiter yang ditunjuk Halcyon",
+   "label": "Arbiter",
+   "tone": "#d2c8bb",
+   "look": "suit grey pale",
+   "intro": "Profesor Adrian Wexley, arbiter yang ditunjuk Halcyon Meridian. Bukunya tentang etika arbitrase dipakai di banyak kampus."
+  },
+  "ashdown": {
+   "name": "Victoria Ashdown",
+   "initials": "VA",
+   "role": "Kuasa hukum Halcyon Meridian Group",
+   "label": "Kuasa Hukum Halcyon",
+   "tone": "#cdbfd6",
+   "look": "long pale suit",
+   "intro": "Victoria Ashdown, kuasa hukum Halcyon Meridian. Ia tidak pernah meninggikan suara; ia meninggikan angka."
+  },
+  "rendra": {
+   "name": "Rendra Wiguna",
+   "initials": "RW",
+   "role": "Kolonel Laut · Komandan Satuan Patroli Keamanan Laut",
+   "label": "Komandan Patroli",
+   "tone": "#9fb3a6",
+   "look": "short police mustache",
+   "intro": "Kolonel Laut Rendra Wiguna, komandan satuan patroli. Dua puluh tahun di laut membuatnya curiga pada kapal yang terlalu bersih."
+  },
+  "marsh": {
+   "name": "Helena Marsh",
+   "initials": "HM",
+   "role": "Duta Besar Federasi Arvena",
+   "label": "Dubes Arvena",
+   "tone": "#c9c2d6",
+   "look": "long pale suit",
+   "intro": "Helena Marsh, duta besar Arvena. Ia menyebut ancaman sebagai \"kekhawatiran yang bersahabat\"."
+  },
+  "vasq": {
+   "name": "Teodor Vasq",
+   "initials": "TV",
+   "role": "Duta Besar Republik Sorin",
+   "label": "Dubes Sorin",
+   "tone": "#b9c7b0",
+   "look": "suit short grey",
+   "intro": "Teodor Vasq, duta besar Sorin. Ia selalu membawa hadiah, dan hadiahnya selalu punya nomor seri."
+  },
+  "delaine": {
+   "name": "Marcus Delaine",
+   "initials": "MD",
+   "role": "Jaksa Agung Saint Corvin",
+   "label": "Jaksa Agung Saint Corvin",
+   "tone": "#d3c4a6",
+   "look": "suit grey",
+   "intro": "Marcus Delaine, Jaksa Agung Saint Corvin. Negaranya kecil, kantornya kecil, dan rahasianya besar."
+  },
+  "varga": {
+   "name": "Ilse Varga",
+   "initials": "IV",
+   "role": "Ketua Komisi Persiapan Otoritas Integritas Global",
+   "label": "Ketua Komisi Persiapan",
+   "tone": "#e0d6c8",
+   "look": "bun grey glasses pale",
+   "intro": "Dr. Ilse Varga, ketua komisi persiapan Otoritas Integritas Global. Ia berbicara tentang korupsi seperti dokter berbicara tentang wabah."
   }
  },
  "sagas": [
@@ -845,15 +926,83 @@ window.VN_DATA = {
    "number": 6,
    "title": "Kanopi",
    "difficulty": "Global",
-   "blurb": "stub",
+   "blurb": "Lintas negara. Arbitrase miliaran dolar, kabel di dasar laut, dua negara yang tampak bermusuhan, dan sebuah dewan bayangan dengan tujuh kursi. Di kanopi, lawanmu tidak punya alamat, dan hukummu berhenti di garis pantai.",
    "start": 6101,
+   "stats": {
+    "integrity": 78,
+    "leadership": 82,
+    "threat": 70
+   },
+   "flags": [
+    "b_akta_berkah",
+    "b_merpati_jejak",
+    "wibisono_disidik",
+    "bagas_pulih",
+    "b_email_kael",
+    "b_saham_snp",
+    "b_bw_baskara",
+    "b_tunas_jaringan",
+    "kael_dpo",
+    "baskara_dicatat",
+    "b_server_kilat",
+    "b_usb_endah",
+    "usb_sah",
+    "b_jalan_merdeka",
+    "b_peta_tunas",
+    "galang_bersaksi",
+    "pemuda_bebas",
+    "endah_dipercaya",
+    "b_pola_baskara",
+    "dimas_jc",
+    "alya_aman",
+    "b_meridian_trust",
+    "b_pasir_kuarsa",
+    "wiratama_disidik",
+    "menteri_tersangka",
+    "b_johan_pesan",
+    "johan_kpk",
+    "taat_pemeriksaan",
+    "b_kirana_merpati",
+    "pertemuan_dicatat",
+    "b_merpati_sebelas",
+    "b_jm_aliran",
+    "jm_diblokir",
+    "b_proyek_cermin",
+    "citra_dilindungi",
+    "b_server_cadangan",
+    "b_arsip_merah",
+    "data_disegel",
+    "b_draf_medis",
+    "sinta_dilindungi",
+    "b_infus_diganti",
+    "b_perintah_lukas",
+    "b_kanopi_nota",
+    "kirana_saksi",
+    "opini_jujur",
+    "presiden_tahu",
+    "b_pilot_tiga",
+    "b_brenner_paspor",
+    "brenner_png",
+    "mk_bukti_kuat",
+    "hartono_adil",
+    "bupati_tersangka",
+    "snp_dituntut"
+   ],
+   "acts": "22–25"
+  },
+  {
+   "number": 7,
+   "title": "Benih",
+   "difficulty": "Puncak",
+   "blurb": "stub",
+   "start": 7101,
    "stats": {
     "integrity": 60,
     "leadership": 50,
     "threat": 10
    },
    "flags": [],
-   "acts": "22"
+   "acts": "26"
   }
  ],
  "acts": [
@@ -1049,11 +1198,47 @@ window.VN_DATA = {
   },
   {
    "number": 22,
+   "title": "Arbitrase Senyap",
+   "motif": "Delapan koma empat miliar dolar untuk menghentikan sebuah penuntutan",
+   "rank": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
+   "saga": 6,
+   "summary": "Halcyon Meridian Group, induk semua perusahaan bernama Meridian, menggugat Indonesia di arbitrase internasional. Salah satu arbiter menyimpan rahasia.",
+   "difficulty": "Global"
+  },
+  {
+   "number": 23,
+   "title": "Kabel di Dasar Laut",
+   "motif": "Perwira intelijen dengan dua zona waktu di pergelangan tangannya",
+   "rank": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
+   "saga": 6,
+   "summary": "Sebuah kapal riset berbendera Arvena menyadap kabel bawah laut di perairan Indonesia. Di anjungannya, buron yang kamu kejar sejak Tanjung Sela.",
+   "difficulty": "Global"
+  },
+  {
+   "number": 24,
+   "title": "Dua Bendera",
+   "motif": "Dua negara yang saling mengancam, digerakkan tangan yang sama",
+   "rank": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
+   "saga": 6,
+   "summary": "Arvena dan Sorin bersaing merebut Indonesia. Di belakang keduanya, firma yang sama, yayasan yang sama, dan tujuh dana perwalian di sebuah negara pulau kecil.",
+   "difficulty": "Global"
+  },
+  {
+   "number": 25,
+   "title": "Dewan Bayangan",
+   "motif": "Tujuh kursi, dan satu suara yang kamu kenal",
+   "rank": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
+   "saga": 6,
+   "summary": "Kanopi menampilkan wajah terhormatnya di forum dunia: Otoritas Integritas Global dan mesin penilai LUMEN. Di balik panggung, satu kursi ditawarkan kepadamu.",
+   "difficulty": "Global"
+  },
+  {
+   "number": 26,
    "title": "Stub",
    "motif": "stub",
    "rank": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
-   "saga": 6,
-   "difficulty": "Global"
+   "saga": 7,
+   "difficulty": "Puncak"
   }
  ],
  "chapters": [
@@ -11793,9 +11978,1673 @@ window.VN_DATA = {
   },
   {
    "id": 6101,
-   "title": "Stub",
+   "title": "Delapan Koma Empat Miliar",
    "act": 22,
    "saga": 6,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Ruang rapat terbatas berbau kopi dan kecemasan. Presiden Arifin duduk di ujung meja dengan pensilnya. Di layar, satu angka: USD 8.400.000.000."
+    },
+    {
+     "who": "ratri",
+     "text": "Itu hampir sepersepuluh anggaran belanja negara, Pak Presiden. Kalau kalah, kita membayar dengan sekolah, puskesmas, dan jalan desa."
+    },
+    {
+     "who": "boni",
+     "text": "Halcyon berkedudukan di Saint Corvin, negara kepulauan kecil dengan tiga ratus ribu penduduk dan dua juta perusahaan. Kita punya perjanjian investasi dengan mereka sejak dua puluh tahun lalu. Menarik."
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu membaca daftar anak usaha Halcyon. Meridian Resources, pemilik 49% Sela Nikel. Meridian Capital Asia, induk DanaKilat. Meridian Analytics, penerima data folder KNP-SEA. Meridian Trust, pembayar Dimas, Galang, dan seorang perawat. Satu akar, puluhan batang."
+    },
+    {
+     "who": "arifin",
+     "text": "Jaksa Agung. Mereka meminta kita menghentikan perkara pidana. Bisakah arbitrase memaksa itu?"
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana kamu menyusun strategi negara?",
+     "options": [
+      {
+       "label": "Bentuk tim Jaksa Pengacara Negara bersama kementerian terkait untuk menghadapi arbitrase; tegaskan bahwa perkara pidana tidak tunduk pada majelis arbitrase; dan siapkan pembelaan bahwa investasi yang diperoleh lewat suap tidak layak dilindungi.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 3,
+       "flags": [
+        "b_halcyon_induk",
+        "jpn_dibentuk"
+       ],
+       "outcome": "Presiden mengangguk pelan. \"Jadi kita tidak membela diri dengan uang. Kita membela diri dengan berkas.\" Tim dibentuk malam itu: jaksa pengacara negara, ahli hukum internasional, dan dua puluh peti berkas perkara dari Tanjung Sela sampai Gedung Bundar.",
+       "why": "Kejaksaan melalui Jaksa Pengacara Negara dapat mewakili negara dalam sengketa perdata. Sejumlah majelis arbitrase internasional menolak melindungi investasi yang diperoleh melalui korupsi."
+      },
+      {
+       "label": "Serahkan sepenuhnya kepada firma hukum internasional terbaik yang bisa dibayar negara.",
+       "points": 5,
+       "flags": [
+        "b_halcyon_induk"
+       ],
+       "outcome": "Firma itu mahal, cakap, dan tidak tahu apa-apa tentang Tanjung Sela. Mereka meminta salinan berkas perkara pidana, dan baru membacanya tiga bulan kemudian.",
+       "why": "Kuasa hukum asing dapat membantu, tetapi negara perlu tim yang menguasai fakta perkara pidana yang menjadi inti pembelaan."
+      },
+      {
+       "label": "Usulkan penyelesaian cepat: hentikan sebagian perkara pidana supaya gugatan dicabut.",
+       "points": 1,
+       "integrity": -4,
+       "outcome": "Presiden meletakkan pensilnya. \"Anda Jaksa Agung yang saya angkat karena Anda tidak menjual perkara. Jangan mulai sekarang.\" Usulanmu dicatat dalam notulen, dan bocor dua hari kemudian.",
+       "why": "Perkara pidana tidak boleh dijadikan alat tawar dalam sengketa perdata. Penghentian penuntutan hanya berdasarkan alasan yang diatur undang-undang."
+      }
+     ]
+    }
+   ],
+   "place": "Istana Negara · Ruang Rapat Terbatas",
+   "time": "Tahun 13 · Bulan ke-7",
+   "bg": "palace",
+   "focus": "Arbitrase investasi internasional, peran Jaksa Pengacara Negara, dan pemisahan perkara pidana dari sengketa perdata.",
+   "caseNote": "Halcyon Meridian Group menggugat Indonesia di arbitrase internasional berdasarkan perjanjian investasi bilateral dengan Saint Corvin. Tuntutannya: 8,4 miliar dolar dan penghentian \"kampanye pidana\" terhadap anak usahanya.",
+   "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
+   "next": 6102
+  },
+  {
+   "id": 6102,
+   "title": "Arbiter Ketiga",
+   "act": 22,
+   "saga": 6,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Profesor Adrian Wexley menulis buku tentang etika arbitrase. Halaman pertama bukunya berbunyi: \"Arbiter yang tidak mengungkapkan konfliknya telah memutus perkaranya sendiri.\""
+    },
+    {
+     "who": "maya",
+     "text": "Kami menemukan ini di kardus Kanopi Advisory, Pak. Daftar dewan penasihat sebuah yayasan Saint Corvin bernama Corvin Futures Foundation. Yayasan itu pendana utama Kanopi Advisory. Nama ketiga: A. Wexley."
+    },
+    {
+     "who": "narrator",
+     "text": "Di presentasi pohon besar yang kamu sita di lantai 41, ada catatan kaki kecil: \"Penasihat hukum: CFF Advisory Council.\" Corvin Futures Foundation.",
+     "if": {
+      "all": [
+       "b_pilot_tiga"
+      ]
+     }
+    },
+    {
+     "who": "maya",
+     "text": "Pernyataan pengungkapannya kepada majelis kosong. Ia tidak menyebut yayasan itu sama sekali."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa langkahmu?",
+     "options": [
+      {
+       "label": "Ajukan keberatan resmi terhadap Wexley sesuai aturan arbitrase, dengan bukti yang dapat diverifikasi tentang hubungan yang tidak diungkapkan, dalam batas waktu yang ditentukan.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 2,
+       "flags": [
+        "b_wexley_kanopi",
+        "arbiter_digugat"
+       ],
+       "outcome": "Keberatan diajukan dua puluh tiga hari setelah temuan, di dalam batas waktu. Dua minggu kemudian, undangan datang dari Den Haag: Wexley ingin \"bertemu secara informal\" sebelum sidang keberatan.",
+       "why": "Aturan arbitrase memungkinkan pihak mengajukan keberatan terhadap arbiter bila ada keraguan yang beralasan atas ketidakberpihakan atau independensinya, dalam batas waktu tertentu."
+      },
+      {
+       "label": "Simpan temuan itu. Lebih berguna sebagai kartu terakhir bila putusan merugikan.",
+       "points": 5,
+       "flags": [
+        "b_wexley_kanopi"
+       ],
+       "outcome": "Kamu menyimpan kartu itu. Delapan bulan kemudian, saat kamu mengeluarkannya, majelis menyatakan keberatanmu terlambat dan dianggap telah dilepaskan.",
+       "why": "Keberatan terhadap arbiter harus diajukan segera setelah alasan diketahui. Menunda dengan sengaja dapat membuat hak itu hilang."
+      },
+      {
+       "label": "Bocorkan temuan itu ke media internasional untuk mempermalukan Wexley.",
+       "points": 1,
+       "integrity": -3,
+       "threat": 5,
+       "outcome": "Artikel itu viral. Wexley mengajukan gugatan pencemaran nama baik di London dan menjadi korban di mata komunitas arbitrase. Keberatan resmimu kini tampak seperti balas dendam.",
+       "why": "Persoalan independensi arbiter diselesaikan melalui mekanisme keberatan yang tersedia, bukan kampanye media."
+      }
+     ]
+    },
+    {
+     "prompt": "Wexley mengundangmu bertemu empat mata di Den Haag, \"tanpa catatan\". Apa jawabanmu?",
+     "options": [
+      {
+       "label": "Datang, tetapi bersama kuasa hukum negara, dan beri tahu majelis serta pihak lawan secara tertulis bahwa pertemuan itu akan terjadi.",
+       "points": 10,
+       "integrity": 2,
+       "next": 6151,
+       "outcome": "Surat pemberitahuanmu membuat Victoria Ashdown, kuasa hukum Halcyon, menelepon timmu tiga kali. Wexley tetap ingin bertemu. Itu sendiri sudah menarik, kata Menteri Luar Negeri.",
+       "why": "Komunikasi sepihak dengan arbiter tentang perkara yang sedang berjalan dilarang. Transparansi kepada majelis dan pihak lawan menjaga keadilan proses."
+      },
+      {
+       "label": "Tolak. Tidak ada pertemuan dengan arbiter di luar sidang.",
+       "points": 5,
+       "outcome": "Wexley tidak mengundang lagi. Kamu tidak pernah tahu apa yang ingin ia katakan.",
+       "why": "Menolak komunikasi sepihak dengan arbiter adalah sikap yang aman dan benar."
+      }
+     ]
+    }
+   ],
+   "place": "Gedung Bundar · Ruang Tim Arbitrase",
+   "time": "Tahun 13 · Bulan ke-9",
+   "bg": "agung",
+   "focus": "Independensi arbiter dan hak mengajukan keberatan terhadap arbiter.",
+   "caseNote": "Majelis arbitrase terdiri atas tiga arbiter: satu ditunjuk Indonesia, satu ditunjuk Halcyon, dan ketua yang disepakati. Tim menelusuri latar belakang Profesor Adrian Wexley, arbiter pilihan Halcyon.",
+   "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
+   "next": 6103
+  },
+  {
+   "id": 6151,
+   "title": "Den Haag",
+   "act": 22,
+   "saga": 6,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Hujan Den Haag mengetuk jendela tinggi. Wexley memesan teh dan tidak meminumnya. Ia memandangi catatan kuasa hukummu, lalu tersenyum lelah."
+    },
+    {
+     "who": "wexley",
+     "text": "Anda membawa saksi. Bagus. Saya juga ingin ada saksi. Saya akan mengundurkan diri dari majelis besok pagi. Tapi saya ingin Anda tahu mengapa saya tidak mengungkapkannya."
+    },
+    {
+     "who": "wexley",
+     "text": "Corvin Futures Foundation bukan sekadar yayasan. Ia mengelola tujuh dana perwalian. Saya diminta duduk di dewan penasihat, dan bayarannya membiayai rumah perawatan istri saya. Saya menulis buku tentang etika. Saya tidak pernah menyangka etika saya punya harga."
+    },
+    {
+     "who": "wexley",
+     "text": "Satu hal lagi, sebagai permintaan maaf. Halcyon tidak menggugat Anda karena uang. Mereka menggugat karena mereka butuh izin pendaratan kabel Arus Selatan tetap berlaku. Lihat siapa pemegang saham Arus Selatan."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana kamu memperlakukan pengakuan Wexley?",
+     "options": [
+      {
+       "label": "Biarkan kuasa hukum negara mencatat pertemuan itu sepenuhnya; sampaikan notulennya kepada majelis dan pihak lawan; dan telusuri informasi Arus Selatan melalui jalur resmi sebelum memakainya.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 1,
+       "flags": [
+        "b_arus_selatan",
+        "arbiter_ditolak"
+       ],
+       "outcome": "Wexley mengundurkan diri keesokan harinya, dengan surat yang mengutip halaman pertama bukunya sendiri. Notulen pertemuanmu dibagikan kepada semua pihak. Ashdown tidak punya bantahan.",
+       "why": "Pertemuan yang diketahui semua pihak dan didokumentasikan tidak melanggar larangan komunikasi sepihak. Informasi yang diperoleh tetap perlu diverifikasi."
+      },
+      {
+       "label": "Catat informasi Arus Selatan, tetapi jangan bagikan notulen pertemuan kepada pihak lawan.",
+       "points": 5,
+       "flags": [
+        "b_arus_selatan"
+       ],
+       "outcome": "Wexley tetap mengundurkan diri. Tetapi Ashdown kemudian menuduh Indonesia \"mengadakan pertemuan rahasia dengan arbiter\", dan notulenmu yang tidak dibagikan menjadi masalah.",
+       "why": "Transparansi penuh atas pertemuan dengan arbiter melindungi integritas proses dan pihak yang melakukannya."
+      }
+     ]
+    }
+   ],
+   "branch": true,
+   "after": 6102,
+   "next": 6103,
+   "place": "Hotel Tua · Den Haag",
+   "time": "Tahun 13 · Bulan ke-10 · 21.00",
+   "bg": "foreign",
+   "focus": "Etika komunikasi dengan arbiter dan pengakuan yang tidak terduga.",
+   "caseNote": "Wexley datang ke ruang pertemuan hotel tanpa pengacara. Ia tampak lebih tua dari foto di bukunya. Kuasa hukum negara duduk di sampingmu, mencatat.",
+   "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung"
+  },
+  {
+   "id": 6103,
+   "title": "Suap sebagai Perisai",
+   "act": 22,
+   "saga": 6,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Ruang sidang berpanel kayu gelap dan berlangit-langit tinggi. Majelis arbiter baru duduk di bawah lukisan-lukisan tua. Victoria Ashdown berdiri tanpa catatan."
+    },
+    {
+     "who": "ashdown",
+     "text": "Para arbiter yang terhormat. Investor kami menanamkan modal di Indonesia dengan iktikad baik. Lalu datang seorang jaksa muda dari kota kecil, yang kini Jaksa Agung, dan menyita segalanya. Ini bukan penegakan hukum. Ini perampasan."
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu berdiri. Di belakangmu, dua puluh peti berkas. Dari Tanjung Sela: putusan perkara Bupati Hartawan dan suap izin Sela Nikel. Dari Gedung Bundar: putusan perkara Wiratama dan Meridian Trust. Dari Waringin: akta-akta Notaris Wibisono yang menjadi pintu jaringan Tunas."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana kamu menyajikan pembelaan negara?",
+     "options": [
+      {
+       "label": "Sajikan putusan pidana yang berkekuatan hukum tetap dengan salinan resmi, rantai bukti, dan keterangan ahli, untuk membuktikan bahwa izin dan aset diperoleh lewat suap, sehingga tidak layak dilindungi perjanjian investasi.",
+       "points": 10,
+       "integrity": 3,
+       "leadership": 2,
+       "flags": [
+        "b_suap_perisai",
+        "klaim_ditolak"
+       ],
+       "if": {
+        "all": [
+         "b_halcyon_induk",
+         "bupati_tersangka"
+        ]
+       },
+       "outcome": "Ashdown mencoba menyerang satu berita acara dari Tanjung Sela, dua belas tahun lalu. Berita acara itu ditandatangani lengkap, dengan saksi dan jam. Ia beralih ke yang lain. Yang itu juga lengkap.",
+       "why": "Putusan pidana yang dibuat melalui proses yang sah dan terdokumentasi menjadi bukti kuat di forum internasional. Investasi yang diperoleh lewat korupsi dapat kehilangan perlindungan."
+      },
+      {
+       "label": "Fokus pada argumen kedaulatan: negara berhak menegakkan hukum pidananya sendiri.",
+       "points": 5,
+       "flags": [
+        "b_suap_perisai"
+       ],
+       "outcome": "Majelis mendengarkan dengan sopan. Argumen kedaulatan benar, tetapi tidak menjawab pertanyaan mereka: apakah investasinya sah sejak awal?",
+       "why": "Argumen kedaulatan perlu didukung bukti konkret. Dalam arbitrase investasi, legalitas investasi sejak awal sering menjadi kunci."
+      }
+     ]
+    }
+   ],
+   "place": "Istana Perdamaian · Ruang Sidang Arbitrase",
+   "time": "Tahun 14 · Bulan ke-2",
+   "bg": "court",
+   "focus": "Pembelaan berdasarkan korupsi dalam arbitrase investasi dan kekuatan putusan pidana yang dibuat dengan benar.",
+   "caseNote": "Sidang pokok perkara di Den Haag. Kuasa hukum Halcyon menyebut perkara-perkara pidana Indonesia sebagai \"persekusi politik terhadap investor asing\".",
+   "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
+   "next": 6104
+  },
+  {
+   "id": 6104,
+   "title": "Tawaran Damai",
+   "act": 22,
+   "saga": 6,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Ratri Handayani datang tanpa ajudan, membawa map tipis. Ia duduk dan langsung bicara, seperti biasa."
+    },
+    {
+     "who": "ratri",
+     "text": "Halcyon mencabut gugatan. Seluruhnya. Syaratnya tiga: aset Wiratama dilepas, Wiratama mendapat perjanjian penundaan penuntutan, dan status buron Edmund Kael dicabut. Pak Presiden menyerahkan keputusannya kepada Anda."
+    },
+    {
+     "who": "ratri",
+     "text": "Saya tidak akan berpura-pura. Delapan koma empat miliar dolar. Kalau kita kalah, saya yang harus menjelaskan kepada rakyat mengapa puskesmas mereka tidak dibangun."
+    },
+    {
+     "who": "narrator",
+     "text": "Edmund Kael. Nama itu sudah dua belas tahun di daftar pencarian. Sejak seorang insinyur bernama Fajar jatuh dari menara pendingin di Tanjung Sela."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa keputusanmu?",
+     "options": [
+      {
+       "label": "Tolak syarat yang menyentuh perkara pidana; nyatakan bahwa negara terbuka berunding hanya tentang aspek perdata, secara terbuka dan diawasi; dan jelaskan kepada Presiden dan Menteri Keuangan risikonya secara jujur.",
+       "points": 10,
+       "integrity": 3,
+       "leadership": 2,
+       "flags": [
+        "damai_ditolak"
+       ],
+       "outcome": "Ratri menutup mapnya. \"Saya berharap Anda bilang begitu. Kalau Anda setuju, saya akan mundur.\" Ia tersenyum untuk pertama kalinya. \"Sekarang, menangkan perkara ini.\"",
+       "why": "Perdamaian dalam sengketa perdata dimungkinkan, tetapi status tersangka, perjanjian penundaan penuntutan, dan daftar pencarian orang tidak dapat diperdagangkan di luar ketentuan hukum acara."
+      },
+      {
+       "label": "Bawa tawaran itu kembali kepada Presiden. Keputusan sebesar ini bukan milik Jaksa Agung.",
+       "points": 5,
+       "leadership": 1,
+       "outcome": "Presiden memanggilmu dan bertanya pendapatmu. Kamu menyampaikannya. Ia menolak tawaran itu, tetapi menulis di buku catatannya: \"JA ragu memutuskan.\"",
+       "why": "Jaksa Agung bertanggung jawab atas aspek penegakan hukum. Menyerahkan keputusan tentang perkara pidana kepada pertimbangan politik membuka celah intervensi."
+      },
+      {
+       "label": "Terima. Satu buron dan satu konglomerat tidak sebanding dengan sepersepuluh anggaran negara.",
+       "points": 0,
+       "integrity": -15,
+       "end": "damai_dibeli",
+       "outcome": "Gugatan dicabut. Wiratama mendapat penundaan penuntutan. Nama Edmund Kael dihapus dari daftar pencarian. Seminggu kemudian, kapal riset berbendera Arvena masuk perairan Indonesia, dengan Kael di anjungannya.",
+       "why": "Memperdagangkan perkara pidana untuk keuntungan perdata, betapapun besar nilainya, adalah penyalahgunaan kewenangan penuntutan."
+      }
+     ]
+    }
+   ],
+   "place": "Gedung Bundar · Ruang Jaksa Agung",
+   "time": "Tahun 14 · Bulan ke-4",
+   "bg": "agung",
+   "focus": "Perdamaian dalam sengketa perdata tanpa mengorbankan perkara pidana.",
+   "caseNote": "Sebelum majelis memutus, Halcyon menawarkan perdamaian. Menteri Keuangan membawa tawaran itu sendiri ke mejamu.",
+   "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
+   "next": 6105
+  },
+  {
+   "id": 6105,
+   "title": "Putusan Sela",
+   "act": 22,
+   "saga": 6,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Putusan majelis: gugatan Halcyon ditolak seluruhnya. Investasi yang diperoleh lewat suap tidak dilindungi perjanjian. Ruang tim meledak dalam tepuk tangan. Kamu tidak ikut bertepuk tangan. Kamu memikirkan Arus Selatan.",
+     "if": {
+      "all": [
+       "klaim_ditolak"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Putusan majelis: Indonesia harus membayar sebagian ganti rugi, jauh lebih kecil dari tuntutan, karena sebagian suap tidak terbukti di forum arbitrase. Menteri Keuangan menghela napas panjang.",
+     "if": {
+      "none": [
+       "klaim_ditolak"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Telepon dari Badan Siber dan Sandi Negara datang pukul empat sore. \"Pak Jaksa Agung, lalu lintas data beberapa kementerian disalin di suatu titik di dasar laut. Kami pikir kabel Arus Selatan.\""
+    },
+    {
+     "who": "narrator",
+     "text": "Bagas sudah di ruang tunggu sebelum telepon itu selesai. \"Saya yang menemukannya, Pak. Saya pinjam ke Badan Siber untuk proyek ini. Ada yang memasang penyadap di unit percabangan kabel, delapan belas kilometer dari pantai.\"",
+     "if": {
+      "all": [
+       "bagas_pulih"
+      ]
+     }
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana kamu menanggapinya?",
+     "options": [
+      {
+       "label": "Bentuk tim gabungan dengan Badan Siber, kepolisian, dan otoritas keamanan laut; Kejaksaan mendampingi sejak awal agar setiap langkah penyidikan dan penyitaan sah.",
+       "points": 10,
+       "integrity": 1,
+       "leadership": 2,
+       "flags": [
+        "b_arus_selatan",
+        "siber_terkoordinasi"
+       ],
+       "outcome": "Rapat gabungan malam itu dihadiri dua belas lembaga. Kolonel Laut Rendra Wiguna membuka peta perairan. \"Delapan belas kilometer. Masih laut teritorial kita. Kalau ada kapal di atas titik itu, kita berhak memeriksanya.\"",
+       "why": "Penyidikan tindak pidana siber dan keamanan laut melibatkan banyak lembaga. Pendampingan jaksa sejak awal membantu memastikan bukti diperoleh secara sah."
+      },
+      {
+       "label": "Serahkan seluruhnya kepada Badan Siber. Ini urusan teknis.",
+       "points": 5,
+       "flags": [
+        "b_arus_selatan"
+       ],
+       "outcome": "Badan Siber bekerja cepat. Tetapi ketika kapal tersangka ditemukan, tidak ada yang tahu siapa yang berwenang memeriksanya, dan kapal itu berlayar keluar dari laut teritorial dalam enam jam.",
+       "why": "Ancaman siber yang melibatkan tindak pidana membutuhkan koordinasi penegak hukum sejak awal, bukan hanya penanganan teknis."
+      }
+     ]
+    }
+   ],
+   "place": "Gedung Bundar · Ruang Tim Arbitrase",
+   "time": "Tahun 14 · Bulan ke-6",
+   "bg": "agung",
+   "focus": "Hasil arbitrase dan petunjuk menuju ancaman yang lebih nyata.",
+   "caseNote": "Majelis arbitrase menjatuhkan putusan. Di hari yang sama, Badan Siber melaporkan anomali di jaringan komunikasi pemerintah.",
+   "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
+   "next": 6201
+  },
+  {
+   "id": 6201,
+   "title": "Kapal yang Terlalu Bersih",
+   "act": 23,
+   "saga": 6,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Fajar belum pecah. Lampu kapal riset Aster Grey memantul di permukaan air yang hitam dan tenang. Kapal itu putih bersih, tanpa karat, tanpa jaring, terlalu bersih untuk kapal riset."
+    },
+    {
+     "who": "rendra",
+     "text": "Mereka bilang kapal pemerintah Arvena, kebal dari pemeriksaan. Tapi kapal pemerintah biasanya tidak menurunkan robot bawah air di atas kabel orang lain jam empat pagi."
+    },
+    {
+     "who": "narrator",
+     "text": "Petugas di kapal patroli menyerahkan hasil pemeriksaan daftar kapal internasional: Aster Grey terdaftar atas nama perusahaan pelayaran swasta di Saint Corvin, disewa \"Lembaga Riset Kelautan Arvena\" untuk enam bulan."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa saranmu kepada komandan patroli?",
+     "options": [
+      {
+       "label": "Berdasarkan pendaftarannya, kapal itu kapal komersial sewaan, bukan kapal pemerintah yang kebal; di laut teritorial, aparat berwenang dapat menghentikan dan memeriksanya bila ada dugaan tindak pidana. Dokumentasikan setiap langkah dan beri tahu Kementerian Luar Negeri.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 2,
+       "threat": 5,
+       "flags": [
+        "b_kapal_sewa",
+        "kapal_diperiksa"
+       ],
+       "outcome": "Rendra mengangguk dan meraih radio. \"Aster Grey, ini kapal patroli Republik Indonesia. Anda berada di laut teritorial Indonesia. Hentikan mesin dan bersiap untuk diperiksa.\" Lampu anjungan kapal riset itu padam.",
+       "why": "Di laut teritorial, negara pantai berdaulat. Kapal perang dan kapal pemerintah untuk tujuan non-komersial memiliki kekebalan, tetapi kapal komersial sewaan pada umumnya tidak."
+      },
+      {
+       "label": "Minta kapal patroli membayangi kapal itu sampai ada kejelasan diplomatik.",
+       "points": 5,
+       "outcome": "Kapal patroli membayangi Aster Grey selama sembilan jam. Pada jam kesepuluh, kapal itu keluar dari laut teritorial dan robot bawah airnya tidak pernah ditemukan.",
+       "why": "Kehati-hatian diplomatik penting, tetapi negara pantai memiliki kewenangan penegakan hukum di laut teritorialnya."
+      },
+      {
+       "label": "Perintahkan tembakan peringatan. Mereka harus tahu ini wilayah siapa.",
+       "points": 1,
+       "integrity": -2,
+       "threat": 10,
+       "outcome": "Tembakan peringatan itu menjadi berita utama di Arvena: \"Kapal Riset Ditembaki di Perairan Internasional.\" Sebutan itu salah, tetapi berita yang salah lebih cepat dari koreksinya.",
+       "why": "Penggunaan kekuatan dalam penegakan hukum di laut harus proporsional dan menjadi upaya terakhir."
+      }
+     ]
+    }
+   ],
+   "place": "Laut Teritorial · Selat Damar · Kapal Patroli",
+   "time": "Tahun 14 · Bulan ke-6 · 04.30",
+   "bg": "sea",
+   "focus": "Kedaulatan di laut teritorial, kekebalan kapal pemerintah asing, dan dasar pemeriksaan kapal.",
+   "caseNote": "Kapal patroli menemukan kapal riset Aster Grey berbendera Arvena tepat di atas unit percabangan kabel. Kapten kapal menolak diperiksa dan mengklaim kekebalan.",
+   "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
+   "next": 6202
+  },
+  {
+   "id": 6202,
+   "title": "Anjungan",
+   "act": 23,
+   "saga": 6,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Edmund Kael berdiri di anjungan dengan kemeja linen dan jam tangan yang sama. Dua belas tahun lebih tua, tetapi senyumnya tidak menua sedikit pun."
+    },
+    {
+     "who": "kael",
+     "text": "Jaksa dari Tanjung Sela. Kini Jaksa Agung. Saya sudah membaca semua berkas Anda. Anda tahu, yang paling saya sukai adalah berita acara di menara pendingin. Rapi sekali."
+    },
+    {
+     "who": "narrator",
+     "text": "Di layar anjungan, peta dasar laut. Sebuah titik merah berkedip di atas kabel Arus Selatan. Seorang awak buru-buru menekan tombol di konsol."
+    },
+    {
+     "who": "narrator",
+     "text": "Nama Edmund Kael masih ada di daftar pencarian orang, sejak dua belas tahun lalu. Tersangka penganjuran pembunuhan Fajar Nugroho.",
+     "if": {
+      "all": [
+       "kael_dpo"
+      ]
+     }
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa yang dilakukan tim pemeriksa?",
+     "options": [
+      {
+       "label": "Amankan konsol sebelum data dihapus, lalu turun ke palka bersama tim forensik untuk mencari perangkat penyadap sebelum dibuang ke laut.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 2,
+       "next": 6251,
+       "outcome": "Petugas menahan tangan awak itu di atas tombol. Kamu sudah menuruni tangga besi ke palka, mengikuti kabel-kabel serat optik yang menjalar seperti akar.",
+       "why": "Bukti elektronik harus diamankan sebelum dapat dihapus. Pemeriksaan kapal dilakukan oleh aparat berwenang dengan pendampingan ahli."
+      },
+      {
+       "label": "Fokus pada Kael. Tangkap dia sekarang.",
+       "points": 5,
+       "flags": [
+        "b_penyadap_kabel"
+       ],
+       "outcome": "Kael ditangkap. Konsol anjungan menghapus dirinya sendiri dalam empat menit, dan robot bawah air dilepaskan ke dasar laut. Yang tersisa hanya perangkat penyadap yang masih menempel di kabel.",
+       "why": "Penangkapan tersangka penting, tetapi bukti elektronik yang mudah dihapus perlu diamankan bersamaan."
+      }
+     ]
+    }
+   ],
+   "place": "Kapal Riset Aster Grey · Anjungan",
+   "time": "Tahun 14 · Bulan ke-6 · 06.10",
+   "bg": "sea",
+   "focus": "Pemeriksaan kapal, penyitaan perangkat, dan buron yang muncul kembali.",
+   "caseNote": "Tim pemeriksa naik ke kapal riset. Di anjungan, seorang lelaki berambut pirang memutar jam tangan dua zona waktunya, seolah menunggumu.",
+   "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
+   "next": 6203
+  },
+  {
+   "id": 6251,
+   "title": "Palka Kering",
+   "act": 23,
+   "saga": 6,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Palka itu dingin dan kering, berbau oli dan ozon. Seorang teknisi berbadan kecil sedang mencabut diska keras satu per satu dan memasukkannya ke kantong pemberat."
+    },
+    {
+     "who": "narrator",
+     "text": "Bagas melompat dari tangga dan menahan kantong itu. \"Jangan! Ini bukti!\" Teknisi itu mengangkat tangan. Bagas langsung membaca label diska. \"Pak, ini bukan cuma rekaman lalu lintas. Ada folder rapat. Terenkripsi.\"",
+     "if": {
+      "all": [
+       "bagas_pulih"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Ahli forensikmu menahan kantong itu tepat sebelum dilempar ke lubang pembuangan. Di label diska tertulis tanggal-tanggal dan satu kata berulang: \"DEWAN\".",
+     "if": {
+      "none": [
+       "bagas_pulih"
+      ]
+     }
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana perangkat dan data diamankan?",
+     "options": [
+      {
+       "label": "Sita diska, rak server, dan perangkat penyadap dengan berita acara di tempat, buat salinan forensik dengan nilai hash, dan catat rantai penguasaan sejak di kapal.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 1,
+       "flags": [
+        "b_penyadap_kabel",
+        "b_folder_dewan",
+        "sita_kapal_sah"
+       ],
+       "outcome": "Berita acara ditandatangani di palka, di atas meja laboratorium yang masih basah. Di antara diska yang disita, satu folder terenkripsi bernama \"DEWAN\". Membukanya akan butuh waktu, dan seseorang yang sangat pandai.",
+       "why": "Penyitaan di tempat dengan dokumentasi lengkap menjaga keaslian bukti, terutama bila bukti diperoleh di wilayah yang dapat dipersoalkan secara diplomatik."
+      },
+      {
+       "label": "Bawa semua barang ke darat dulu; berita acara bisa dibuat di kantor.",
+       "points": 5,
+       "flags": [
+        "b_penyadap_kabel"
+       ],
+       "outcome": "Semua barang sampai di darat. Di pengadilan nanti, pengacara Kael bertanya bagaimana diska dari kapal bisa berpindah tangan empat kali tanpa catatan.",
+       "why": "Rantai penguasaan bukti dimulai sejak barang ditemukan. Celah dokumentasi dapat dipakai untuk meragukan keaslian bukti."
+      }
+     ]
+    }
+   ],
+   "branch": true,
+   "after": 6202,
+   "next": 6203,
+   "place": "Kapal Riset Aster Grey · Palka",
+   "time": "Tahun 14 · Bulan ke-6 · 06.20",
+   "bg": "server",
+   "focus": "Penyitaan perangkat dan data di kapal asing.",
+   "caseNote": "Palka kapal riset berisi laboratorium kedap air. Di tengahnya, rak server kecil yang tersambung ke robot bawah air, dan seorang teknisi yang sedang menarik diska keras.",
+   "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung"
+  },
+  {
+   "id": 6203,
+   "title": "Dua Zona Waktu",
+   "act": 23,
+   "saga": 6,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Jam tangan Kael disita dan disimpan di kantong barang bukti. Zona waktu kedua ternyata bukan zona waktu Arvena. Itu waktu Saint Corvin."
+    },
+    {
+     "who": "kael",
+     "text": "Saya perwira intelijen Arvena. Itu benar. Tapi Arvena hanya meminjamkan saya. Seperti perpustakaan meminjamkan buku. Pemilik saya adalah meja dengan tujuh kursi."
+    },
+    {
+     "who": "kael",
+     "text": "Saya bisa memberi Anda nama-nama di meja itu. Sebagai gantinya, kembalikan saya ke Arvena. Di sana saya hanya akan dipensiunkan dini. Di sini saya akan diadili untuk insinyur yang jatuh dari menara."
+    },
+    {
+     "who": "narrator",
+     "text": "Fajar Nugroho. Istrinya, Wulan, masih mengirimimu foto setiap tahun pada hari peringatannya. Sungai Sela kini cokelat biasa."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana kamu menanggapi Kael?",
+     "options": [
+      {
+       "label": "Pastikan konsulat Arvena diberi tahu dan hak akses konsuler dipenuhi; proses Kael atas penganjuran pembunuhan Fajar dan penyadapan; terima keterangannya tentang jaringan, tetapi tanpa janji pemulangan di luar hukum.",
+       "points": 10,
+       "integrity": 3,
+       "leadership": 2,
+       "threat": 5,
+       "flags": [
+        "konsuler_dipenuhi",
+        "b_kael_intel",
+        "kael_diadili"
+       ],
+       "outcome": "Konsul Arvena datang keesokan harinya dan mengeluh panjang. Kael mendengarkan dengan tenang, lalu, ketika konsul pergi, berkata kepadamu: \"Anda tahu? Saya akan bicara juga. Bukan untuk Anda. Untuk Fajar. Saya tidak pernah suka menara itu.\"",
+       "why": "Warga asing yang ditahan berhak atas akses konsuler menurut Konvensi Wina 1963. Keterangan tersangka dapat diterima tanpa janji yang melanggar hukum."
+      },
+      {
+       "label": "Proses Kael tanpa memberi kesempatan bicara tentang jaringan. Ia akan berbohong.",
+       "points": 5,
+       "flags": [
+        "b_kael_intel",
+        "kael_diadili"
+       ],
+       "outcome": "Kael diadili dan tidak mengatakan apa pun lagi. Nama-nama di meja tujuh kursi tetap di kepalanya, dan kepalanya kini di sel.",
+       "why": "Keterangan tersangka tetap dapat diuji dan dikuatkan bukti lain. Menolak mendengarnya sama sekali dapat menutup jalan menuju pelaku lain."
+      },
+      {
+       "label": "Setujui. Nama-nama di meja itu lebih berharga daripada satu insinyur.",
+       "points": 1,
+       "integrity": -4,
+       "flags": [
+        "kael_dilepas"
+       ],
+       "outcome": "Kael memberikan tujuh nama, enam di antaranya ternyata palsu. Ia terbang ke Arvena dengan pesawat terjadwal, kelas bisnis. Wulan berhenti mengirim foto.",
+       "why": "Membebaskan tersangka pembunuhan dengan imbalan informasi, di luar mekanisme hukum, mengkhianati korban dan proses peradilan."
+      }
+     ]
+    }
+   ],
+   "place": "Gedung Bundar · Ruang Pemeriksaan Khusus",
+   "time": "Tahun 14 · Bulan ke-7",
+   "bg": "detention",
+   "focus": "Hak warga asing yang ditahan, akses konsuler, dan tawaran kerja sama tersangka.",
+   "caseNote": "Edmund Kael diperiksa. Ia menolak bicara sampai konsulat negaranya diberi tahu. Lalu ia meminta bertemu Jaksa Agung.",
+   "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
+   "next": 6204
+  },
+  {
+   "id": 6204,
+   "title": "Nota Diplomatik",
+   "act": 23,
+   "saga": 6,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Di layar ruang krisis, dua dokumen berdampingan. Kiri: nota diplomatik Arvena, menuntut pembebasan \"warga negara kami yang ditahan secara sewenang-wenang\". Kanan: proposal kemitraan keamanan Sorin, tiga puluh halaman, dengan foto-foto kapal patroli baru."
+    },
+    {
+     "who": "boni",
+     "text": "Arvena mengancam membekukan impor minyak sawit kita. Sorin menawarkan kapal patroli gratis dan pertukaran intelijen untuk \"melindungi kedaulatan Indonesia dari Arvena\". Keduanya sangat menarik."
+    },
+    {
+     "who": "narrator",
+     "text": "Kapal patroli gratis dari Sorin, negara yang membeli bijih nikel selundupan dengan manifes palsu. Kamu teringat MV Lintang Timur dan \"tanah urug\" dua koma empat juta ton."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa sikapmu sebagai Jaksa Agung?",
+     "options": [
+      {
+       "label": "Sampaikan kepada Kementerian Luar Negeri bahwa perkara Kael berjalan menurut hukum dan tidak dapat dipertukarkan; dukung jalur diplomatik; dan ingatkan bahwa tawaran Sorin perlu dikaji karena Sorin juga penerima salinan data kabel.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 3,
+       "flags": [
+        "diplomasi_tegas"
+       ],
+       "outcome": "Menteri Luar Negeri mengangkat alis. \"Sorin juga?\" Kamu menunjukkan analisis Badan Siber: salinan lalu lintas data mengalir ke dua tujuan. Ruang krisis hening. Dua negara yang saling bermusuhan menyadap kabel yang sama.",
+       "why": "Penuntutan tidak boleh diperdagangkan dalam hubungan diplomatik. Kemandirian Kejaksaan tetap dijaga, sementara diplomasi dijalankan lembaga yang berwenang."
+      },
+      {
+       "label": "Serahkan seluruh urusan diplomatik kepada Kementerian Luar Negeri dan fokus pada perkara.",
+       "points": 5,
+       "outcome": "Kementerian Luar Negeri menangani nota Arvena dengan baik. Tetapi proposal Sorin hampir ditandatangani sebelum ada yang menyadari isi analisis Badan Siber.",
+       "why": "Fokus pada perkara itu tepat, tetapi informasi hukum yang relevan bagi keputusan negara perlu disampaikan kepada lembaga terkait."
+      },
+      {
+       "label": "Usulkan pertukaran: Kael dipulangkan, Arvena mencabut ancaman sanksi dan menyerahkan data penyadapan.",
+       "points": 0,
+       "integrity": -12,
+       "end": "tawanan_ditukar",
+       "outcome": "Kael pulang. Arvena menyerahkan \"data penyadapan\" yang ternyata sudah disunting. Dunia belajar satu hal tentang Indonesia: tahanannya bisa ditawar.",
+       "why": "Tersangka bukan alat tukar diplomatik. Pemulangan di luar mekanisme hukum seperti ekstradisi atau pemindahan narapidana merusak kedaulatan hukum."
+      }
+     ]
+    }
+   ],
+   "place": "Kementerian Luar Negeri · Ruang Krisis",
+   "time": "Tahun 14 · Bulan ke-8",
+   "bg": "crisis",
+   "focus": "Tekanan negara asing, hubungan diplomatik, dan kemandirian penuntutan.",
+   "caseNote": "Arvena mengirim nota diplomatik keras, mengancam sanksi dagang. Pada hari yang sama, Sorin menawarkan \"kemitraan keamanan\" untuk melawan Arvena.",
+   "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
+   "next": 6205
+  },
+  {
+   "id": 6205,
+   "title": "Dua Tujuan",
+   "act": 23,
+   "saga": 6,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Peta dunia di layar besar. Dua garis keluar dari titik kecil di Selat Damar. Satu ke stasiun bumi di Arvena. Satu ke satelit milik perusahaan negara Sorin."
+    },
+    {
+     "who": "narrator",
+     "text": "Bagas menunjuk sesuatu di layar. \"Ini lucunya, Pak. Biaya sewa satelit Sorin dan biaya sewa stasiun bumi Arvena dibayar dari rekening yang sama. Corvin Futures Foundation. Saint Corvin.\"",
+     "if": {
+      "all": [
+       "bagas_pulih"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Analis Badan Siber menunjuk sesuatu di layar. \"Biaya sewa satelit Sorin dan stasiun bumi Arvena dibayar dari rekening yang sama, Pak. Corvin Futures Foundation.\"",
+     "if": {
+      "none": [
+       "bagas_pulih"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Corvin Futures Foundation. Yayasan tempat Wexley duduk di dewan penasihat. Pendana Kanopi Advisory. Pengelola tujuh dana perwalian."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa langkahmu berikutnya?",
+     "options": [
+      {
+       "label": "Susun analisis lengkap untuk Presiden dan Menteri Luar Negeri, dan siapkan permintaan bantuan hukum timbal balik kepada Saint Corvin tentang pemilik manfaat Corvin Futures Foundation.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 2,
+       "flags": [
+        "b_dua_tujuan"
+       ],
+       "outcome": "Presiden membaca analisismu dua kali. \"Dua negara yang saling mengancam, dibayar dari dompet yang sama. Seperti dua boneka di tangan yang sama.\" Lalu ia menulis satu kata di buku catatannya: \"Siapa?\"",
+       "why": "Analisis yang menghubungkan pola keuangan lintas negara menjadi dasar permintaan kerja sama hukum internasional."
+      },
+      {
+       "label": "Simpan temuan itu di tim. Terlalu sensitif untuk dibagikan.",
+       "points": 5,
+       "flags": [
+        "b_dua_tujuan"
+       ],
+       "outcome": "Temuanmu aman. Terlalu aman: dua bulan kemudian, Kementerian Luar Negeri menandatangani nota kesepahaman awal dengan Sorin tanpa mengetahuinya.",
+       "why": "Temuan yang memengaruhi kebijakan negara perlu disampaikan kepada pengambil keputusan melalui jalur yang aman."
+      }
+     ]
+    }
+   ],
+   "place": "Badan Siber · Laboratorium Analisis",
+   "time": "Tahun 14 · Bulan ke-9",
+   "bg": "server",
+   "focus": "Analisis bukti siber dan pola yang menghubungkan pihak-pihak yang tampak berseberangan.",
+   "caseNote": "Analisis perangkat penyadap selesai. Lalu lintas data yang disalin dikirim ke dua tujuan, dan keduanya dibayar oleh pihak yang sama.",
+   "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
+   "next": 6301
+  },
+  {
+   "id": 6301,
+   "title": "KTT Samudra",
+   "act": 24,
+   "saga": 6,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Bendera dua puluh negara berkibar di sepanjang pantai Nusa Dua. Kamu dijadwalkan bicara di panel \"Penegakan Hukum Lintas Batas\". Sebelum panel, dua undangan \"minum teh\" datang dalam satu jam."
+    },
+    {
+     "who": "marsh",
+     "text": "Kami tahu Sorin menerima salinan data kabel Anda. Kami punya buktinya. Kami bisa membagikannya. Kami hanya meminta Anda mempertimbangkan kembali \"situasi\" warga negara kami."
+    },
+    {
+     "who": "vasq",
+     "text": "Arvena menyadap kabel Anda, menculik nikel Anda lewat perusahaan cangkang, dan sekarang menuntut Anda membebaskan mata-matanya. Sorin adalah sahabat. Kami punya bukti keterlibatan Arvena. Tanda tangani kemitraan keamanan, dan semuanya milik Anda."
+    },
+    {
+     "who": "narrator",
+     "text": "Dua tawaran. Dua bukti tentang satu sama lain. Dan keduanya, kamu ingat, dibayar dari rekening yang sama."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana kamu menanggapi kedua duta besar?",
+     "options": [
+      {
+       "label": "Sampaikan bahwa Indonesia menerima bukti hanya melalui permintaan bantuan hukum timbal balik yang resmi, tanpa imbalan apa pun dalam perkara; catat kedua pertemuan dan laporkan kepada Presiden dan Menteri Luar Negeri.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 2,
+       "flags": [
+        "tawaran_dicatat"
+       ],
+       "outcome": "Marsh tersenyum kaku. Vasq tertawa dan menepuk lenganmu. Malam itu, laporan dua halamanmu tiba di meja Presiden. Di pinggirnya, ia menulis dengan pensil: \"Mereka bersaing menawarkan hal yang sama. Menarik.\"",
+       "why": "Bukti dari negara lain diperoleh melalui mekanisme bantuan hukum timbal balik yang sah. Penuntutan tidak boleh ditukar dengan bukti atau keuntungan diplomatik."
+      },
+      {
+       "label": "Terima dokumen dari keduanya secara informal, tanpa menjanjikan apa pun.",
+       "points": 5,
+       "outcome": "Dua map tebal masuk tasmu. Isinya saling menuduh, saling melengkapi, dan sebagian besar tidak dapat dipakai di pengadilan karena asal-usulnya tidak jelas.",
+       "why": "Dokumen yang diterima secara informal dari negara asing sulit diverifikasi dan dipakai sebagai alat bukti."
+      },
+      {
+       "label": "Pilih Sorin. Musuh dari musuhmu adalah kawanmu.",
+       "points": 1,
+       "integrity": -3,
+       "threat": 5,
+       "outcome": "Kemitraan keamanan dengan Sorin ditandatangani tiga bulan kemudian, dengan klausul arbitrase yang menunjuk daftar arbiter dari Saint Corvin.",
+       "why": "Keputusan kemitraan antarnegara adalah kewenangan pemerintah. Jaksa Agung tidak semestinya memihak dalam persaingan negara asing atas dasar perkara."
+      }
+     ]
+    }
+   ],
+   "place": "Konferensi Tingkat Tinggi Samudra · Nusa Dua",
+   "time": "Tahun 15 · Bulan ke-2",
+   "bg": "summit",
+   "focus": "Tawaran intelijen dari negara asing dan jalur resmi kerja sama hukum.",
+   "caseNote": "Di sela konferensi tingkat tinggi kawasan, duta besar Arvena dan Sorin masing-masing meminta bertemu Jaksa Agung secara pribadi.",
+   "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
+   "next": 6302
+  },
+  {
+   "id": 6302,
+   "title": "Firma yang Sama",
+   "act": 24,
+   "saga": 6,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Dua tumpukan kontrak di meja panjang. Kiri berlogo Arvena, kanan berlogo Sorin. Maya meletakkan dua halaman berdampingan, lalu menyalakan lampu meja."
+    },
+    {
+     "who": "maya",
+     "text": "Lihat. Klausul arbitrase, kalimat demi kalimat. Sama persis, termasuk salah ketiknya. \"Dispute\" ditulis \"dipsute\" di pasal empat belas, di kedua kontrak."
+    },
+    {
+     "who": "ratna",
+     "text": "Dan firma yang menyusun keduanya: Hale and Corvin, Saint Corvin. Firma yang sama yang mendaftarkan Halcyon dan Corvin Futures Foundation."
+    },
+    {
+     "who": "narrator",
+     "text": "Dua negara yang di televisi saling mengancam, ternyata memakai pengacara yang sama, templat yang sama, dan salah ketik yang sama."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana kamu menggunakan temuan ini?",
+     "options": [
+      {
+       "label": "Susun analisis pola sebagai dasar permintaan bantuan hukum kepada Saint Corvin dan sebagai bahan kajian pemerintah atas semua kontrak dengan klausul serupa, tanpa mengumumkannya dulu.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 2,
+       "flags": [
+        "b_dua_bendera",
+        "pola_tersusun"
+       ],
+       "if": {
+        "all": [
+         "b_dua_tujuan"
+        ]
+       },
+       "outcome": "Laporan pola itu setebal dua ratus halaman, dan setiap halamannya menunjuk dokumen resmi. Menteri Luar Negeri membacanya dan menunda dua penandatanganan kontrak, dengan alasan \"kajian teknis\".",
+       "why": "Pola yang konsisten di banyak dokumen dapat menunjukkan pengendalian yang sama. Analisis harus berbasis dokumen yang dapat diverifikasi."
+      },
+      {
+       "label": "Laporkan temuan itu ke Menteri Luar Negeri dan serahkan tindak lanjutnya kepada kementerian.",
+       "points": 5,
+       "flags": [
+        "b_dua_bendera"
+       ],
+       "outcome": "Kementerian menerima laporanmu dengan terima kasih. Tanpa analisis hukum yang mendalam, temuan itu masuk arsip sebagai \"kemiripan administratif\".",
+       "why": "Temuan yang berpotensi tindak pidana perlu dikembangkan secara hukum, tidak hanya dilaporkan sebagai informasi."
+      }
+     ]
+    }
+   ],
+   "place": "Gedung Bundar · Ruang Tim Kanopi",
+   "time": "Tahun 15 · Bulan ke-3",
+   "bg": "agung",
+   "focus": "Analisis pola lintas dokumen dan membangun perkara dari keterhubungan.",
+   "caseNote": "Tim membandingkan semua kontrak Arvena dan Sorin dengan Indonesia selama sepuluh tahun terakhir, termasuk kontrak yang ditandatangani di masa Hartono Sasmita.",
+   "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
+   "next": 6303
+  },
+  {
+   "id": 6303,
+   "title": "Saint Corvin",
+   "act": 24,
+   "saga": 6,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Saint Corvin berwarna pastel, bersih, dan sunyi. Di jalan utama ibu kotanya, ada lebih banyak kantor bank daripada toko roti."
+    },
+    {
+     "who": "delaine",
+     "text": "Kerahasiaan perwalian adalah dasar ekonomi kami, Bapak. Tanpa itu, kami hanya pulau dengan pantai bagus. Permintaan Anda sedang... dipertimbangkan."
+    },
+    {
+     "who": "delaine",
+     "text": "Namun, jika Indonesia bersedia mendukung pencabutan negara kami dari daftar pengawasan lembaga antipencucian uang internasional, mungkin ada... jalan informal."
+    },
+    {
+     "who": "narrator",
+     "text": "Di lobi hotel malam itu, seorang lelaki muda dengan topi menghampirimu. \"Pak Jaksa Agung? Saya bisa ambilkan data registri mereka malam ini. Tidak ada yang akan tahu.\""
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa yang kamu lakukan?",
+     "options": [
+      {
+       "label": "Tolak jalan informal dan tawaran peretasan; tegaskan permintaan resmi berdasarkan Konvensi PBB Antikorupsi yang diikuti kedua negara; dan galang negara-negara lain yang juga dirugikan untuk mengajukan permintaan serupa.",
+       "points": 10,
+       "integrity": 3,
+       "leadership": 2,
+       "flags": [
+        "corvin_mla"
+       ],
+       "outcome": "Delaine mengantar kepulanganmu dengan wajah masam. Dalam tiga bulan, empat negara lain mengajukan permintaan serupa, dan lembaga antipencucian uang internasional mengirim tim evaluasi ke Saint Corvin. Kerahasiaan mulai retak.",
+       "why": "Konvensi PBB Antikorupsi mewajibkan negara pihak bekerja sama, termasuk dalam pemulihan aset. Bukti yang diperoleh dengan cara melawan hukum berisiko dikesampingkan dan merusak perkara."
+      },
+      {
+       "label": "Ajukan permintaan resmi dan tunggu, berapa pun lamanya.",
+       "points": 5,
+       "flags": [
+        "corvin_mla"
+       ],
+       "outcome": "Permintaanmu masuk antrean. Antreannya sangat panjang, dan Saint Corvin sangat sabar.",
+       "why": "Jalur resmi itu benar, tetapi tekanan multilateral sering diperlukan untuk menghadapi yurisdiksi yang tertutup."
+      },
+      {
+       "label": "Tolak jalan informal dan tegaskan permintaan resmi berdasarkan Konvensi PBB Antikorupsi. Lalu, karena lelaki di lobi menyebut dirinya \"bgs16\", ikuti dia, bukan untuk membeli datanya, tetapi untuk bicara.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 1,
+       "next": 6351,
+       "flags": [
+        "corvin_mla"
+       ],
+       "if": {
+        "all": [
+         "bagas_lpka"
+        ],
+        "none": [
+         "bagas_kembali"
+        ]
+       },
+       "outcome": "Lelaki itu menurunkan topinya. Wajahnya lebih tua dari usianya, tetapi matanya masih mata anak enam belas tahun di ruang tunggu anak.",
+       "why": "Kesempatan menarik kembali seseorang dari jaringan kejahatan kadang datang di tempat yang paling tidak terduga, tetapi bukti tetap harus diperoleh secara sah."
+      },
+      {
+       "label": "Terima tawaran lelaki itu. Saint Corvin tidak bermain adil; mengapa Indonesia harus?",
+       "points": 0,
+       "integrity": -12,
+       "end": "bukti_curian",
+       "outcome": "Data registri sampai di surelmu pukul tiga pagi. Seminggu kemudian, Saint Corvin mengumumkan bahwa Jaksa Agung Indonesia membeli data curian, lengkap dengan rekaman lobi hotel.",
+       "why": "Memperoleh bukti dengan peretasan adalah tindak pidana dan membuat bukti itu tidak sah. Lawan yang tidak adil tidak membenarkan cara yang melawan hukum."
+      }
+     ]
+    }
+   ],
+   "place": "Saint Corvin · Kantor Jaksa Agung",
+   "time": "Tahun 15 · Bulan ke-5",
+   "bg": "foreign",
+   "focus": "Bantuan hukum timbal balik dengan yurisdiksi kerahasiaan, UNCAC, dan godaan bukti yang tidak sah.",
+   "caseNote": "Kamu terbang ke Saint Corvin untuk meminta data pemilik manfaat Corvin Futures Foundation. Jaksa Agung Saint Corvin menyambutmu dengan teh dan penolakan yang sangat sopan.",
+   "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
+   "next": 6304
+  },
+  {
+   "id": 6351,
+   "title": "bgs16 di Saint Corvin",
+   "act": 24,
+   "saga": 6,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Kedai kopi di pelabuhan buka sampai tengah malam untuk para pelaut. Bagas memesan dua kopi tanpa bertanya, lalu duduk di depanmu dengan tangan di saku jaket."
+    },
+    {
+     "who": "bagas",
+     "text": "Saya tidak tahu itu Bapak. Sumpah. Mereka bilang ada pejabat Indonesia yang perlu data. Saya pikir... ya sudah, sama saja."
+    },
+    {
+     "who": "bagas",
+     "text": "Saya kerja di tim LUMEN. Mesin yang menilai siapa koruptor dan siapa bukan. Bapak tahu mesin itu belajar dari mana? Dari berkas-berkas Bapak. Berita acara Waringin. Perkara saya juga ada di dalamnya, Pak. Saya data latih."
+    },
+    {
+     "who": "narrator",
+     "text": "Ia tertawa kecil, tanpa suara. Di luar, kapal-kapal pesiar berlabuh dengan lampu warna-warni."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa yang kamu katakan kepada Bagas?",
+     "options": [
+      {
+       "label": "Akui kesalahanmu dulu; tolak data curian, tetapi minta ia menyerahkan berkas kerjanya sendiri secara sukarela dan menjadi saksi melalui jalur resmi, dengan perlindungan yang dijamin hukum.",
+       "points": 10,
+       "integrity": 3,
+       "leadership": 2,
+       "flags": [
+        "bagas_kembali",
+        "b_lumen_kode"
+       ],
+       "outcome": "Bagas menatap kopinya lama. \"Bapak satu-satunya orang dewasa yang pernah minta maaf duluan ke saya.\" Ia pulang ke Indonesia dua minggu kemudian, dengan satu diska berisi berkas kerjanya sendiri dan surat pengunduran diri dari LUMEN.",
+       "why": "Saksi dapat menyerahkan dokumen yang ia kuasai secara sah dengan sukarela. Perlindungan saksi dan pelapor tersedia menurut UU 31/2014."
+      },
+      {
+       "label": "Katakan bahwa ia selalu punya jalan pulang, lalu tinggalkan kartu namamu.",
+       "points": 5,
+       "flags": [
+        "bagas_kembali"
+       ],
+       "outcome": "Bagas menyimpan kartu itu di dompetnya. Setahun kemudian ia menelepon. Bukan dengan data, hanya dengan suara yang bergetar: \"Pak, saya mau pulang.\"",
+       "why": "Membuka jalan pulang itu baik, tetapi dukungan konkret dan jalur hukum yang jelas membuat kesempatan kedua lebih mungkin diambil."
+      }
+     ]
+    }
+   ],
+   "branch": true,
+   "after": 6303,
+   "next": 6304,
+   "place": "Saint Corvin · Kedai Kopi di Pelabuhan",
+   "time": "Tahun 15 · Bulan ke-5 · 23.00",
+   "bg": "harbor",
+   "focus": "Kesempatan kedua, kesaksian sukarela, dan perbedaan antara pelapor dan peretas bayaran.",
+   "caseNote": "Bagas, kini tiga puluh satu tahun, bekerja untuk tim teknis LUMEN di Saint Corvin. Ia tidak menyangka orang yang ia tawari data adalah kamu.",
+   "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung"
+  },
+  {
+   "id": 6304,
+   "title": "Corvin Papers",
+   "act": 24,
+   "saga": 6,
+   "beats": [
+    {
+     "who": "nadia",
+     "text": "(telepon) Ini Nadia. Nadia Suryana, dari Lentera Waringin. Saya sekarang di konsorsium jurnalis internasional. Saya harus bertanya sebelum kami terbit, Pak: nama Bapak tercantum sebagai penerima manfaat sebuah dana perwalian di Saint Corvin."
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu tidak pernah punya rekening di luar negeri. Gajimu masuk ke bank daerah yang sama sejak Waringin."
+    },
+    {
+     "who": "nadia",
+     "text": "Saya juga tidak percaya. Tanggal pembuatannya tiga minggu lalu, tapi dibuat seolah-olah sudah ada sejak sepuluh tahun. Ada yang menanam nama Bapak di dalam bocoran ini. Dan nama-nama reformis lain di negara lain."
+    },
+    {
+     "who": "narrator",
+     "text": "Kanopi tidak hanya bocor. Kanopi membocorkan dirinya sendiri, dengan racun di dalamnya."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana kamu menanggapi Corvin Papers?",
+     "options": [
+      {
+       "label": "Umumkan laporan harta kekayaanmu yang lengkap, minta lembaga yang berwenang memeriksanya, dan perlakukan Corvin Papers sebagai petunjuk yang harus diverifikasi melalui jalur resmi sebelum dipakai dalam perkara apa pun.",
+       "points": 10,
+       "integrity": 3,
+       "leadership": 2,
+       "flags": [
+        "lhkpn_terbuka",
+        "bocoran_diuji"
+       ],
+       "outcome": "Laporan hartamu diperiksa dan tidak ditemukan apa pun. Konsorsium jurnalis menerbitkan analisis lanjutan: entri palsu ditanam untuk enam reformis di lima negara. Kanopi baru saja meninggalkan sidik jarinya sendiri.",
+       "why": "Penyelenggara negara wajib melaporkan harta kekayaannya. Data bocoran dapat menjadi petunjuk, tetapi harus diverifikasi dan diperoleh secara sah sebelum menjadi alat bukti."
+      },
+      {
+       "label": "Bantah keras di konferensi pers dan minta konsorsium tidak menerbitkan namamu.",
+       "points": 5,
+       "flags": [
+        "bocoran_diuji"
+       ],
+       "outcome": "Bantahanmu ramai dikutip. Tetapi tanpa pemeriksaan harta yang terbuka, separuh publik tetap bertanya: kalau bersih, kenapa marah?",
+       "why": "Bantahan tanpa transparansi kurang meyakinkan. Pemeriksaan harta oleh lembaga yang berwenang adalah jawaban terkuat."
+      },
+      {
+       "label": "Minta penyidik memeriksa konsorsium jurnalis atas penyebaran data curian.",
+       "points": 1,
+       "integrity": -3,
+       "threat": 5,
+       "outcome": "Langkah itu dikecam organisasi pers sedunia. Nadia menulis kolom berjudul \"Jaksa yang Dulu Saya Kagumi\". Kanopi tidak perlu melakukan apa-apa lagi.",
+       "why": "Kerja jurnalistik dilindungi undang-undang pers. Menekan jurnalis atas pemberitaan merusak kebebasan pers dan kepercayaan publik."
+      }
+     ]
+    }
+   ],
+   "place": "Gedung Bundar · Ruang Jaksa Agung",
+   "time": "Tahun 15 · Bulan ke-7",
+   "bg": "agung",
+   "focus": "Data bocoran sebagai petunjuk, verifikasi, dan transparansi harta pejabat.",
+   "caseNote": "Konsorsium jurnalis internasional menerbitkan \"Corvin Papers\": jutaan dokumen registri Saint Corvin. Salah satu jurnalisnya meneleponmu sebelum terbit.",
+   "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
+   "next": 6305
+  },
+  {
+   "id": 6305,
+   "title": "Tujuh Wali Amanat",
+   "act": 24,
+   "saga": 6,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Kotak bersegel itu dibuka di depan saksi dari Kementerian Luar Negeri. Isinya bagan pemilik manfaat Corvin Futures Foundation. Tujuh dana perwalian. Tujuh pelindung. Tujuh kursi."
+    },
+    {
+     "who": "narrator",
+     "text": "Halcyon Trust: keuangan. Meridian Data Trust: data. Hale Trust: hukum. Arvena Trust dan Sorin Trust: dua kursi negara, dua bendera di satu meja. Chair Trust: ketua, tanpa nama. Dan satu lagi."
+    },
+    {
+     "who": "narrator",
+     "text": "Weaver Trust. Wilayah: Asia Tenggara. Pelindung: hanya inisial, ditulis tangan. \"E.L.\" Tulisannya kecil, rapi, sedikit condong ke kiri. Seperti catatan di agenda kecil yang sudah lusuh di laci mejamu."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa langkahmu dengan data tujuh dana perwalian?",
+     "options": [
+      {
+       "label": "Usulkan tim penyidikan bersama dengan negara-negara yang juga menjadi \"pilot\" Kanopi, berbagi bukti melalui perjanjian resmi, dan jaga agar setiap bukti tetap dapat diterima di pengadilan masing-masing.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 3,
+       "threat": 5,
+       "flags": [
+        "b_tujuh_perwalian",
+        "b_weaver_trust",
+        "jit_dibentuk"
+       ],
+       "if": {
+        "all": [
+         "corvin_mla"
+        ]
+       },
+       "outcome": "Dua negara pilot lainnya menerima usulanmu dalam sebulan. Tim penyidikan bersama dibentuk dengan perjanjian tertulis. Untuk pertama kalinya, Kanopi menghadapi lawan yang juga punya meja.",
+       "why": "Tim penyidikan bersama lintas negara dimungkinkan melalui perjanjian dan kerja sama yang didorong Konvensi PBB Antikorupsi. Bukti yang dibagikan harus memenuhi syarat keabsahan di setiap negara."
+      },
+      {
+       "label": "Simpan data itu untuk perkara Indonesia saja. Negara lain bisa mengurus dirinya sendiri.",
+       "points": 5,
+       "flags": [
+        "b_tujuh_perwalian",
+        "b_weaver_trust"
+       ],
+       "outcome": "Perkara Indonesia maju. Di dua negara pilot lain, Kanopi memindahkan asetnya tanpa hambatan, dan sebagian kembali ke Indonesia lewat pintu belakang.",
+       "why": "Jaringan lintas negara hanya dapat dihadapi dengan kerja sama lintas negara. Penegakan hukum yang terkotak memberi ruang bagi jaringan untuk berpindah."
+      },
+      {
+       "label": "Umumkan seluruh bagan itu ke publik dunia. Biar Kanopi telanjang.",
+       "points": 1,
+       "integrity": -3,
+       "flags": [
+        "b_tujuh_perwalian"
+       ],
+       "outcome": "Bagan itu menjadi berita dunia selama tiga hari. Saint Corvin menghentikan semua kerja sama dengan Indonesia karena pelanggaran kerahasiaan perjanjian. Tujuh pelindung memindahkan perwaliannya dalam seminggu.",
+       "why": "Bukti yang diperoleh melalui bantuan hukum timbal balik terikat syarat penggunaan. Melanggarnya merusak kerja sama dan dapat membuat bukti tidak dapat dipakai."
+      }
+     ]
+    }
+   ],
+   "place": "Gedung Bundar · Ruang Tim Kanopi",
+   "time": "Tahun 15 · Bulan ke-10",
+   "bg": "archive",
+   "focus": "Kerja sama penyidikan lintas negara dan bukti yang diperoleh secara sah.",
+   "caseNote": "Di bawah tekanan multilateral, Saint Corvin akhirnya menjawab permintaan bantuan hukum. Data resmi tiba dalam kotak bersegel diplomatik.",
+   "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
+   "next": 6401
+  },
+  {
+   "id": 6401,
+   "title": "Jenewa",
+   "act": 25,
+   "saga": 6,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Aula kaca di tepi danau Jenewa penuh delegasi dari seratus dua puluh negara. Di panggung, seorang perempuan berambut perak dengan kacamata tipis berbicara tanpa catatan."
+    },
+    {
+     "who": "varga",
+     "text": "Korupsi adalah penyakit kedaulatan. Ia tumbuh di ruang gelap antara undang-undang nasional dan pengawasan internasional. Otoritas Integritas Global akan menerangi ruang itu."
+    },
+    {
+     "who": "varga",
+     "text": "Dan izinkan saya memberi penghormatan kepada seorang tamu. Jaksa yang memulai kariernya dengan dua belas kilo cabai, dan kini menjatuhkan seorang wakil presiden. Kami menyebut metodenya \"Standar Waringin\". Indonesia, kami harap, akan menjadi mitra percontohan kami."
+    },
+    {
+     "who": "narrator",
+     "text": "Seratus dua puluh negara bertepuk tangan. Kamera berbalik ke arahmu. Kamu teringat presentasi pohon besar di lantai 41: \"Pilot 3 · tertunda\"."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana kamu menanggapi di depan forum?",
+     "options": [
+      {
+       "label": "Hargai upaya antikorupsi global, tetapi tegaskan bahwa kerja sama harus menghormati kedaulatan hukum dan perlindungan data; keputusan menjadi negara mitra adalah kewenangan pemerintah dan DPR, bukan Jaksa Agung; dan minta transparansi asal-usul data Otoritas itu.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 3,
+       "flags": [
+        "forum_tegas"
+       ],
+       "outcome": "Tepuk tangan kali ini lebih tipis. Beberapa delegasi dari negara kecil mendekatimu setelah sesi. \"Kami juga diminta menjadi mitra. Kami juga ingin bertanya soal data.\" Varga tersenyum dari jauh, seperti guru catur yang menghargai langkah lawan.",
+       "why": "Komitmen internasional yang mengikat negara memerlukan proses pemerintahan dan persetujuan sesuai konstitusi. Jaksa Agung tidak berwenang mengikatkan negara secara sepihak."
+      },
+      {
+       "label": "Ucapkan terima kasih dan jangan berkomitmen apa pun.",
+       "points": 5,
+       "outcome": "Ucapan terima kasihmu dikutip media dunia sebagai \"dukungan hangat Indonesia\". Klarifikasimu seminggu kemudian dimuat di halaman tujuh.",
+       "why": "Diam di forum internasional dapat ditafsirkan sebagai persetujuan. Sikap yang jelas dan sesuai kewenangan lebih aman."
+      },
+      {
+       "label": "Nyatakan Indonesia siap menjadi mitra percontohan.",
+       "points": 1,
+       "integrity": -3,
+       "leadership": -1,
+       "outcome": "Pernyataanmu menjadi berita utama. Di Jakarta, Presiden menelepon pukul tiga pagi waktu Jenewa. \"Sejak kapan Jaksa Agung menandatangani perjanjian internasional?\"",
+       "why": "Jaksa Agung tidak berwenang menyatakan komitmen negara dalam perjanjian internasional."
+      }
+     ]
+    }
+   ],
+   "place": "Forum Integritas Global · Jenewa",
+   "time": "Tahun 16 · Bulan ke-1",
+   "bg": "summit",
+   "focus": "Kerja sama antikorupsi internasional dan batas kewenangan Jaksa Agung dalam komitmen antarnegara.",
+   "caseNote": "Forum Integritas Global mempertemukan para pemimpin penegak hukum dunia. Ketua komisi persiapan Otoritas Integritas Global membuka forum dengan pidato tentang korupsi sebagai \"penyakit kedaulatan\".",
+   "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
+   "next": 6402
+  },
+  {
+   "id": 6402,
+   "title": "LUMEN",
+   "act": 25,
+   "saga": 6,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Ruang demonstrasi gelap, hanya diterangi layar melengkung. Di layar, wajah-wajah pejabat dari banyak negara, masing-masing dengan angka di bawahnya. Hijau, kuning, merah."
+    },
+    {
+     "who": "varga",
+     "text": "LUMEN memprediksi korupsi dengan akurasi delapan puluh tujuh persen. Ia membaca transaksi, komunikasi, pola perjalanan, bahkan perubahan nada suara. Ia tidak lelah, tidak bisa disuap, dan tidak punya keluarga untuk diancam."
+    },
+    {
+     "who": "varga",
+     "text": "Ia belajar dari jaksa terbaik dunia. Dari berkas-berkas Anda, Bapak Jaksa Agung. Setiap berita acara yang rapi sejak Waringin. Kami berutang banyak kepada Anda."
+    },
+    {
+     "who": "narrator",
+     "text": "Di layar, satu wajah yang kamu kenal: Presiden Arifin Dirgantara. Angkanya merah. Di bawahnya: \"Risiko tinggi. Rekomendasi: intervensi.\" Kamu bertanya dari mana LUMEN mendapat datanya. Varga hanya tersenyum."
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu tidak perlu jawabannya. Berkas kerja Bagas sudah memberitahumu: Proyek Cermin, delapan puluh juta orang Indonesia, dan Arsip Merah.",
+     "if": {
+      "all": [
+       "b_lumen_kode"
+      ]
+     }
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana sikapmu terhadap LUMEN?",
+     "options": [
+      {
+       "label": "Nyatakan keberatan resmi: data warga Indonesia dipindahkan dan diolah tanpa dasar hukum; tidak ada algoritma yang boleh menggantikan pembuktian dan praduga tak bersalah; dan minta data dikembalikan serta dihapus melalui jalur hukum.",
+       "points": 10,
+       "integrity": 3,
+       "leadership": 2,
+       "threat": 5,
+       "flags": [
+        "b_lumen_data",
+        "lumen_ditolak"
+       ],
+       "outcome": "Varga mendengarkan keberatanmu sampai selesai. \"Anda menolak mesin yang dibangun dari tangan Anda sendiri.\" \"Saya menolak mesin yang tidak bisa diadili,\" jawabmu. Ia mencatat sesuatu di buku kecil. Untuk pertama kalinya, ia tidak tersenyum.",
+       "why": "Transfer data pribadi ke luar negeri diatur UU Pelindungan Data Pribadi. Penilaian otomatis tidak dapat menggantikan pembuktian di pengadilan dan asas praduga tak bersalah."
+      },
+      {
+       "label": "Ajukan pertanyaan kritis, tetapi jangan nyatakan sikap sebelum berkonsultasi dengan pemerintah.",
+       "points": 5,
+       "flags": [
+        "b_lumen_data"
+       ],
+       "outcome": "Pertanyaanmu dijawab dengan presentasi panjang. Ketika kamu pulang dan menyusun sikap resmi, tiga negara lain sudah menandatangani nota minat.",
+       "why": "Konsultasi itu penting, tetapi pelanggaran hukum yang jelas terhadap data warga dapat segera dinyatakan keberatannya."
+      },
+      {
+       "label": "Minta akses LUMEN untuk Kejaksaan. Alat seperti ini bisa mempercepat penyidikan.",
+       "points": 1,
+       "integrity": -4,
+       "outcome": "Akses diberikan dalam sehari. Di layar komputermu, LUMEN menilai jaksa-jaksamu sendiri. Maya mendapat angka kuning karena ibunya punya utang di DanaKilat.",
+       "why": "Memakai sistem yang dibangun dari data yang diperoleh secara melawan hukum turut melanggar hukum dan merusak asas praduga tak bersalah."
+      }
+     ]
+    }
+   ],
+   "place": "Forum Integritas Global · Ruang Demonstrasi",
+   "time": "Tahun 16 · Bulan ke-1",
+   "bg": "server",
+   "focus": "Kecerdasan buatan dalam penegakan hukum: asas praduga tak bersalah, perlindungan data, dan kedaulatan.",
+   "caseNote": "Varga mengundangmu ke demonstrasi tertutup sistem penilai integritas bernama LUMEN.",
+   "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
+   "next": 6403
+  },
+  {
+   "id": 6403,
+   "title": "Folder DEWAN",
+   "act": 25,
+   "saga": 6,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Folder DEWAN terbuka di layar seperti pintu baja: dua ratus berkas audio, semuanya terkunci enkripsi berlapis. Para ahli sudah mencoba selama berbulan-bulan.",
+     "if": {
+      "all": [
+       "b_folder_dewan"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Diska dari kapal riset itu tidak pernah disita dengan baik. Yang tersisa hanya potongan metadata: tanggal-tanggal rapat, tujuh peserta, dan satu kata yang berulang, \"Penenun\".",
+     "if": {
+      "none": [
+       "b_folder_dewan"
+      ]
+     }
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana kamu membuka jalan ke isi rapat Dewan?",
+     "options": [
+      {
+       "label": "Minta izin pengadilan untuk membuka isi bukti elektronik yang disita, lalu cari kuncinya melalui ahli dan, bila mungkin, melalui keterangan tersangka.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 1,
+       "next": 6451,
+       "if": {
+        "all": [
+         "b_folder_dewan"
+        ]
+       },
+       "outcome": "Penetapan pengadilan keluar dalam seminggu. Kamu tahu siapa yang mungkin punya kuncinya. Ia sedang menunggu sidang di rumah tahanan.",
+       "why": "Pembukaan isi bukti elektronik yang disita dilakukan dengan dasar hukum yang jelas, agar hasilnya sah sebagai alat bukti."
+      },
+      {
+       "label": "Hentikan upaya dekripsi. Waktu tim lebih baik dipakai untuk bukti yang sudah terbuka.",
+       "points": 5,
+       "outcome": "Folder itu disimpan di gudang barang bukti. Apa yang dibicarakan tujuh kursi tentang negerimu tetap menjadi rahasia mereka.",
+       "why": "Memprioritaskan bukti yang tersedia itu wajar, tetapi bukti kunci yang terkunci layak diupayakan melalui jalur yang sah."
+      }
+     ]
+    }
+   ],
+   "place": "Gedung Bundar · Laboratorium Forensik Digital",
+   "time": "Tahun 16 · Bulan ke-2",
+   "bg": "server",
+   "focus": "Membuka bukti terenkripsi secara sah.",
+   "caseNote": "Folder \"DEWAN\" dari kapal riset Aster Grey masih terkunci. Tanpa kuncinya, isinya hanya derau.",
+   "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
+   "next": 6404
+  },
+  {
+   "id": 6451,
+   "title": "Kalimat Kunci",
+   "act": 25,
+   "saga": 6,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Kael duduk di ruang kunjungan dengan kaus tahanan. Tanpa jam tangan dua zona waktu, pergelangan tangannya tampak telanjang.",
+     "if": {
+      "all": [
+       "kael_diadili"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Kael tidak di rumah tahanan. Ia sudah lama di Arvena. Yang kamu temui adalah teknisi kapal riset yang dulu hendak membuang diska ke laut. Ia gemetar, dan ia tahu satu hal.",
+     "if": {
+      "none": [
+       "kael_diadili"
+      ]
+     }
+    },
+    {
+     "who": "kael",
+     "text": "Kuncinya bukan angka, Jaksa Agung. Penenun memilih kalimat. Ia bilang kalimat itu hanya akan dipahami oleh satu orang di dunia. Saya kira ia sedang sentimental.",
+     "if": {
+      "all": [
+       "kael_diadili"
+      ]
+     }
+    },
+    {
+     "who": "kael",
+     "text": "\"Pohon yang ditebang dari daunnya tidak akan mati.\" Tanpa spasi, huruf kecil semua. Anda kenal kalimat itu, bukan? Wajah Anda bilang begitu.",
+     "if": {
+      "all": [
+       "kael_diadili"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Teknisi itu menuliskan kuncinya di kertas dengan tangan gemetar: sebuah kalimat panjang dalam bahasa Indonesia, tanpa spasi. \"pohonyangditebangdaridaunnyatidakakanmati\".",
+     "if": {
+      "none": [
+       "kael_diadili"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Kalimat Endah. Di ruang kecil Kejari Waringin, dua puluh tahun lalu. \"Jangan terburu-buru. Pohon yang ditebang dari daunnya tidak akan mati.\""
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana keterangan itu ditindaklanjuti?",
+     "options": [
+      {
+       "label": "Catat keterangan itu dalam berita acara, gunakan kuncinya di laboratorium dengan disaksikan ahli dan dicatat dalam laporan pemeriksaan forensik, dan simpan salinan rekaman dengan nilai hash.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 1,
+       "flags": [
+        "b_rekaman_dewan",
+        "b_suara_penenun",
+        "kunci_sah"
+       ],
+       "outcome": "Folder DEWAN terbuka pukul 01.12. Dua ratus rekaman rapat. Tujuh suara. Kamu memasang pengeras suara di ruang tanpa jendela dan menekan tombol putar pada rekaman terakhir.",
+       "why": "Keterangan tersangka yang membuka akses bukti harus dicatat resmi, dan proses pembukaan bukti didokumentasikan agar dapat diuji di persidangan."
+      },
+      {
+       "label": "Coba kunci itu sendiri di laptopmu malam ini juga.",
+       "points": 5,
+       "flags": [
+        "b_rekaman_dewan",
+        "b_suara_penenun"
+       ],
+       "outcome": "Folder terbuka di laptopmu. Rekaman-rekamannya asli. Tetapi pengacara siapa pun kelak akan bertanya mengapa bukti terpenting dibuka sendirian di rumah dinas Jaksa Agung.",
+       "why": "Pembukaan bukti elektronik oleh satu orang tanpa saksi dan dokumentasi melemahkan keasliannya di persidangan."
+      }
+     ]
+    }
+   ],
+   "branch": true,
+   "after": 6403,
+   "next": 6404,
+   "place": "Rumah Tahanan · Ruang Kunjungan Khusus",
+   "time": "Tahun 16 · Bulan ke-2",
+   "bg": "detention",
+   "focus": "Keterangan tersangka yang sah dan kunci yang tidak terduga.",
+   "caseNote": "Kamu menemui Edmund Kael, didampingi penasihat hukumnya dan penyidik. Ia sudah menunggu, seolah tahu kamu akan datang.",
+   "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung"
+  },
+  {
+   "id": 6404,
+   "title": "Kursi Asia Tenggara",
+   "act": 25,
+   "saga": 6,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Vila itu berdinding batu tua dan berjendela ke danau yang abu-abu. Varga menuang anggur untuk dirinya dan teh untukmu. Ia tahu kamu tidak minum."
+    },
+    {
+     "who": "varga",
+     "text": "Tujuh kursi. Anda sudah tahu sebagian. Penenun, kursi Asia Tenggara, ingin beristirahat. Ia sendiri yang mengusulkan Anda sebagai penggantinya. Katanya, ia sudah mendidik Anda sejak lama."
+    },
+    {
+     "who": "varga",
+     "text": "Bayangkan. Dengan LUMEN dan sumber daya kami, korupsi di negeri Anda bisa berakhir dalam lima tahun. Tidak ada lagi Darto, Jarot, Wibisono, Baskara. Tidak ada lagi infus yang diganti. Anda bisa menyelamatkan jutaan orang yang tidak akan pernah tahu nama Anda."
+    },
+    {
+     "who": "varga",
+     "text": "Harganya hanya satu: berhenti percaya bahwa rakyat Anda mampu mengoreksi pemimpinnya sendiri. Mereka tidak mampu, Bapak. Anda sudah melihatnya. Delapan puluh juta orang menjual datanya demi pinjaman tiga ratus ribu."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa jawabanmu kepada Varga?",
+     "options": [
+      {
+       "label": "Tolak. Katakan bahwa hukum yang tidak bisa dikoreksi rakyat bukan hukum, melainkan kekuasaan; laporkan pertemuan ini kepada Presiden secara tertulis.",
+       "points": 10,
+       "integrity": 4,
+       "leadership": 2,
+       "threat": 10,
+       "flags": [
+        "kursi_ditolak"
+       ],
+       "outcome": "Varga meletakkan gelasnya. \"Penenun bilang Anda akan menjawab begitu. Ia kalah taruhan dengan saya.\" Ia berdiri, membuka pintu, dan berkata pelan: \"Sampai jumpa di Jakarta. Kami akan datang dengan seluruh dunia.\"",
+       "why": "Kekuasaan yang tidak dapat dikoreksi melalui mekanisme demokratis dan hukum bertentangan dengan negara hukum, betapapun baik tujuannya."
+      },
+      {
+       "label": "Katakan bahwa kamu perlu waktu untuk berpikir.",
+       "points": 5,
+       "outcome": "Varga mengangguk. \"Tentu. Pikirkan. Penenun juga butuh waktu lama dulu.\" Tawaran itu menggantung di atas kepalamu seperti kanopi, berbulan-bulan.",
+       "why": "Menunda jawaban atas tawaran yang jelas bertentangan dengan sumpah jabatan memberi ruang bagi tekanan berikutnya."
+      },
+      {
+       "label": "Terima. Kalau lima tahun cukup untuk mengakhiri korupsi, demokrasi bisa menunggu.",
+       "points": 0,
+       "integrity": -25,
+       "end": "kursi_ketujuh",
+       "outcome": "Varga mengangkat gelasnya. \"Selamat datang di Dewan, Penenun yang baru.\" Di luar jendela, danau Jenewa tetap abu-abu, dan tidak ada satu pun warga negaramu yang memilihmu untuk kursi itu.",
+       "why": "Menerima kursi dalam dewan rahasia yang mengendalikan negara-negara adalah pengkhianatan terhadap sumpah jabatan dan kedaulatan rakyat."
+      }
+     ]
+    }
+   ],
+   "place": "Jenewa · Vila di Tepi Danau",
+   "time": "Tahun 16 · Bulan ke-3",
+   "bg": "foreign",
+   "focus": "Tawaran kekuasaan global dan kesetiaan pada hukum yang bisa dikoreksi.",
+   "caseNote": "Dr. Ilse Varga mengundangmu ke sebuah vila di tepi danau. Tanpa delegasi. Kamu datang dengan sepengetahuan Presiden dan pengamanan kedutaan.",
+   "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
+   "next": 6405
+  },
+  {
+   "id": 6405,
+   "title": "Suara Penenun",
+   "act": 25,
+   "saga": 6,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Rekaman terakhir. Tujuh suara. Suara Varga memimpin rapat. Suara-suara lain menyebut angka dan nama negara. Lalu satu suara perempuan, tenang, hemat kata, yang membuat bulu kudukmu berdiri.",
+     "if": {
+      "all": [
+       "b_rekaman_dewan"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "\"Jaksa Agung itu tidak bisa dibeli. Saya yang mendidiknya, sejak dua belas kilo cabai. Tetapi ia bisa diyakinkan. Beri saya waktu sampai Konvensi.\"",
+     "if": {
+      "all": [
+       "b_rekaman_dewan"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Analisis suara selesai pukul empat pagi. Cocok sembilan puluh tujuh persen dengan rekaman pidato Endah Larasati, Kepala Kejaksaan Tinggi Nusa Karya, yang dimakamkan di Bandar Karya delapan tahun lalu.",
+     "if": {
+      "all": [
+       "b_rekaman_dewan"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Amplop bercap tenun di meja kerjamu. Kali ini bukan ketikan. Tulisan tangan kecil, rapi, sedikit condong ke kiri. \"Paling-paling. Kalimat yang sudah memenjarakan banyak orang yang salah. Sampai jumpa di Konvensi.\"",
+     "if": {
+      "none": [
+       "b_rekaman_dewan"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu membuka agenda kecil Endah di laci. Tulisan tangannya. Kalimatnya. Suaranya, atau hantunya."
+    },
+    {
+     "who": "narrator",
+     "text": "Kementerian Luar Negeri mengirim kabar pagi itu: Konvensi Integritas Global akan diselenggarakan di Jakarta tahun depan. Seratus delapan puluh negara. Ketua komisi persiapannya Dr. Ilse Varga."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa yang kamu lakukan?",
+     "options": [
+      {
+       "label": "Siapkan diri untuk Konvensi. Kalau Endah masih hidup, kamu akan menemuinya, dengan berkas lengkap dan berita acara yang rapi.",
+       "points": 10,
+       "integrity": 1,
+       "leadership": 1,
+       "next": 7101,
+       "outcome": "Kamu menutup agenda kecil itu. Di halaman belakangnya, tujuh lingkaran seperti kursi di meja bundar. Kamu mengambil pena dan, untuk pertama kalinya, mengisi lingkaran yang bertanda tanya: \"E.L.\"",
+       "why": "Perkara yang paling pribadi justru menuntut prosedur yang paling ketat, agar keputusan tidak dikendalikan perasaan."
+      },
+      {
+       "label": "Berhenti di sini. Kanopi sudah tersingkap; biarlah dunia yang menebangnya.",
+       "points": 10,
+       "fin": "s6",
+       "outcome": "Kamu menyerahkan seluruh berkas Kanopi kepada tim penyidikan bersama dan mengajukan pensiun. Di hari terakhirmu, kamu meletakkan agenda kecil Endah di makamnya di Bandar Karya. Makam itu, kamu tahu sekarang, kosong.",
+       "why": "Mengetahui batas diri dan menyerahkan perkara kepada mekanisme yang lebih luas juga merupakan keputusan yang bertanggung jawab."
+      }
+     ]
+    }
+   ],
+   "place": "Gedung Bundar · Ruang Tanpa Jendela",
+   "time": "Tahun 16 · Bulan ke-4 · 02.00",
+   "bg": "archive",
+   "focus": "Akhir Saga Kanopi dan kebenaran yang paling pribadi.",
+   "caseNote": "Rekaman terakhir Dewan Kanopi diputar di ruang tanpa jendela. Atau, bila rekaman itu tak pernah terbuka, sebuah amplop bercap tenun menunggumu.",
+   "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung"
+  },
+  {
+   "id": 7101,
+   "title": "Stub",
+   "act": 26,
+   "saga": 7,
    "beats": [
     {
      "who": "narrator",
@@ -11809,14 +13658,14 @@ window.VN_DATA = {
       {
        "label": "a",
        "points": 10,
-       "fin": "s5",
+       "fin": "s6",
        "outcome": "a",
        "why": "a"
       },
       {
        "label": "b",
        "points": 5,
-       "fin": "s5",
+       "fin": "s6",
        "outcome": "b",
        "why": "b"
       }
@@ -12811,6 +14660,201 @@ window.VN_DATA = {
     }
    ],
    "saga": 5
+  },
+  {
+   "id": "damai_dibeli",
+   "name": "Damai yang Dibeli",
+   "kind": "early",
+   "pool": null,
+   "desc": "Kamu menukar perkara pidana dengan pencabutan gugatan arbitrase. Anggaran negara selamat, hukum tidak.",
+   "epilogue": [
+    {
+     "who": "narrator",
+     "text": "Gugatan Halcyon dicabut. Wiratama mendapat penundaan penuntutan dan tidak pernah memenuhi syaratnya. Edmund Kael kembali, kali ini membawa kapal riset."
+    },
+    {
+     "who": "wulan",
+     "text": "Nama suami saya dihapus dari daftar perkara bersamaan dengan nama orang yang menyuruh membunuhnya."
+    },
+    {
+     "who": "ratri",
+     "text": "Saya menyelamatkan delapan koma empat miliar dolar. Saya tidak tahu harganya ternyata lebih mahal."
+    }
+   ],
+   "saga": 6
+  },
+  {
+   "id": "tawanan_ditukar",
+   "name": "Tawanan yang Ditukar",
+   "kind": "early",
+   "pool": null,
+   "desc": "Kamu memulangkan Edmund Kael dalam pertukaran diplomatik. Indonesia belajar bahwa tahanannya bisa ditawar, dan dunia juga.",
+   "epilogue": [
+    {
+     "who": "narrator",
+     "text": "Dalam lima tahun berikutnya, tiga warga asing yang ditahan di Indonesia dipulangkan dengan cara yang sama. Setiap pertukaran membuat yang berikutnya lebih mudah."
+    },
+    {
+     "who": "kael",
+     "text": "Terima kasih, Jaksa Agung. Saya akan mengenang menara pendingin itu dengan lebih tenang sekarang."
+    },
+    {
+     "who": "wulan",
+     "text": "Saya berhenti mengirim foto Fajar. Tidak ada lagi yang perlu diingatkan."
+    }
+   ],
+   "saga": 6
+  },
+  {
+   "id": "bukti_curian",
+   "name": "Bukti Curian",
+   "kind": "early",
+   "pool": null,
+   "desc": "Kamu membeli data registri Saint Corvin dari seorang peretas. Kanopi tidak perlu membela diri; kamu membuktikan tuduhan mereka sendiri.",
+   "epilogue": [
+    {
+     "who": "narrator",
+     "text": "Bukti-bukti itu dikesampingkan di tiga negara. Saint Corvin menang di forum internasional. Kamu mengundurkan diri sebelum diberhentikan."
+    },
+    {
+     "who": "delaine",
+     "text": "Kami pulau kecil dengan rahasia besar, Bapak. Anda negara besar dengan satu jaksa yang tidak sabar."
+    },
+    {
+     "who": "bagas",
+     "text": "Saya bisa mendapatkan data itu secara sah dalam setahun, Pak. Bapak tidak mau menunggu setahun.",
+     "if": {
+      "all": [
+       "bagas_pulih"
+      ]
+     }
+    }
+   ],
+   "saga": 6
+  },
+  {
+   "id": "kursi_ketujuh",
+   "name": "Kursi Ketujuh",
+   "kind": "early",
+   "pool": null,
+   "desc": "Kamu menerima kursi Asia Tenggara di Dewan Kanopi. Korupsi di negerimu memang turun, diukur oleh mesin yang tidak bisa diadili.",
+   "epilogue": [
+    {
+     "who": "narrator",
+     "text": "Lima tahun kemudian, LUMEN menilai sembilan puluh persen pejabat Indonesia \"hijau\". Mereka yang merah menghilang dari jabatan tanpa sidang. Tidak ada yang bertanya ke mana."
+    },
+    {
+     "who": "varga",
+     "text": "Anda Penenun terbaik yang pernah kami miliki. Anda bahkan menyusun berita acara untuk keputusan yang tidak pernah diperiksa siapa pun."
+    },
+    {
+     "who": "arifin",
+     "text": "Saya mengangkat Anda karena Anda tidak membiarkan siapa pun memilihkan musuh. Sekarang Anda memilihkan musuh untuk seluruh negeri."
+    }
+   ],
+   "saga": 6
+  },
+  {
+   "id": "s6_kanopi_tersingkap",
+   "name": "Kanopi Tersingkap",
+   "kind": "saga",
+   "pool": "s6",
+   "desc": "Kamu menyingkap kanopi tanpa memanjat ke atasnya. Arbitrase, kabel, dua bendera, tujuh dana perwalian, dan dewan bayangan: semuanya kamu buka dengan berita acara, permintaan resmi, dan kesabaran.",
+   "epilogue": [
+    {
+     "who": "narrator",
+     "text": "Tim penyidikan bersama tiga negara menetapkan tersangka pertama dari Dewan Kanopi: pelindung Hale Trust, ditangkap di negaranya sendiri berdasarkan bukti yang dibagikan Indonesia."
+    },
+    {
+     "who": "nadia",
+     "text": "Dua puluh tahun lalu saya menulis tentang arisan di Waringin. Hari ini saya menulis tentang dewan yang menguasai negara-negara. Jaksanya sama. Caranya juga sama."
+    },
+    {
+     "who": "narrator",
+     "text": "Di laci, agenda kecil Endah dengan satu lingkaran yang kini terisi. Kamu memutuskan untuk tidak pensiun dulu."
+    }
+   ],
+   "saga": 6,
+   "if": {
+    "all": [
+     "b_rekaman_dewan",
+     "b_dua_bendera"
+    ],
+    "min": {
+     "I": 82
+    },
+    "count": [
+     {
+      "n": 3,
+      "flags": [
+       "klaim_ditolak",
+       "arbiter_ditolak",
+       "kael_diadili",
+       "konsuler_dipenuhi",
+       "diplomasi_tegas",
+       "lhkpn_terbuka",
+       "lumen_ditolak",
+       "jit_dibentuk",
+       "kursi_ditolak",
+       "corvin_mla"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "s6_jaksa_dunia",
+   "name": "Jaksa di Panggung Dunia",
+   "kind": "saga",
+   "pool": "s6",
+   "desc": "Kamu membawa Kejaksaan ke panggung internasional dan pulang dengan kemenangan yang nyata, walau tidak lengkap.",
+   "epilogue": [
+    {
+     "who": "narrator",
+     "text": "Gugatan Halcyon ditolak, dan putusan itu dikutip di kampus-kampus hukum sebagai contoh pembelaan berbasis korupsi.",
+     "if": {
+      "all": [
+       "klaim_ditolak"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Dewan Kanopi tetap bersidang, tetapi kini di tempat lain dan dengan nama lain. Di setiap pertemuan, kata mereka, ada yang menyebut namamu dengan nada waspada."
+    },
+    {
+     "who": "boni",
+     "text": "Menarik. Itu kata yang saya pakai ketika maksud saya berbahaya. Untuk Anda, saya memakainya ketika maksud saya: terima kasih."
+    }
+   ],
+   "saga": 6,
+   "if": {
+    "min": {
+     "I": 64
+    }
+   }
+  },
+  {
+   "id": "s6_kanopi_rapat",
+   "name": "Kanopi yang Rapat",
+   "kind": "saga",
+   "pool": "s6",
+   "desc": "Kamu melihat kanopi itu, tetapi tidak cukup cahaya menembusnya. Dewan bayangan tetap bersidang di atas negara-negara.",
+   "epilogue": [
+    {
+     "who": "narrator",
+     "text": "Otoritas Integritas Global terbentuk dengan dua puluh negara anggota. Indonesia tidak ikut, tetapi data delapan puluh juta warganya sudah ikut lebih dulu."
+    },
+    {
+     "who": "varga",
+     "text": "Anda lawan yang terhormat, Bapak. Lawan yang terhormat jarang menang. Itu bukan penghinaan; itu statistik."
+    },
+    {
+     "who": "narrator",
+     "text": "Setiap tahun, sebuah amplop bercap tenun datang di hari ulang tahun Kejaksaan. Isinya selalu satu kalimat: \"Pohon yang ditebang dari daunnya tidak akan mati.\""
+    }
+   ],
+   "saga": 6
   }
  ],
  "callbacks": [],
@@ -13286,6 +15330,86 @@ window.VN_DATA = {
    "name": "Negara Percontohan Ketiga",
    "desc": "Dokumen Kanopi: Indonesia adalah \"pilot ketiga\" setelah dua negara lain. Tujuan akhir: Otoritas Integritas Global dan sistem penilai bernama LUMEN.",
    "saga": 5
+  },
+  "b_halcyon_induk": {
+   "name": "Induk segala Meridian",
+   "desc": "Halcyon Meridian Group, berkedudukan di Saint Corvin, adalah induk Meridian Resources, Meridian Capital Asia, Meridian Analytics, dan pengendali Meridian Trust.",
+   "saga": 6
+  },
+  "b_wexley_kanopi": {
+   "name": "Arbiter dan Kanopi",
+   "desc": "Arbiter Adrian Wexley duduk di dewan penasihat sebuah yayasan Saint Corvin yang mendanai Kanopi Advisory, dan tidak pernah mengungkapkannya.",
+   "saga": 6
+  },
+  "b_suap_perisai": {
+   "name": "Suap sebagai perisai",
+   "desc": "Putusan pidana perkara Bupati Hartawan dan Wiratama membuktikan izin Sela Nikel dan aset Wiratama diperoleh lewat suap.",
+   "saga": 6
+  },
+  "b_arus_selatan": {
+   "name": "Konsorsium Arus Selatan",
+   "desc": "Halcyon memegang saham pengendali konsorsium kabel bawah laut Arus Selatan, yang izin pendaratannya tercantum dalam Nota Kesepahaman Kanopi.",
+   "saga": 6
+  },
+  "b_penyadap_kabel": {
+   "name": "Penyadap kabel",
+   "desc": "Perangkat penyadap di unit percabangan kabel Arus Selatan menyalin lalu lintas data pemerintah ke dua tujuan: stasiun bumi Arvena dan satelit milik Sorin.",
+   "saga": 6
+  },
+  "b_kael_intel": {
+   "name": "Kael, perwira intelijen",
+   "desc": "Edmund Kael adalah perwira intelijen Arvena yang dipinjamkan kepada Kanopi; ia tidak memiliki status diplomatik.",
+   "saga": 6
+  },
+  "b_folder_dewan": {
+   "name": "Folder DEWAN",
+   "desc": "Diska dari palka Aster Grey memuat folder terenkripsi berlabel \"DEWAN\": rekaman rapat yang disadap dari jalur komunikasi Kanopi sendiri.",
+   "saga": 6
+  },
+  "b_dua_tujuan": {
+   "name": "Satu dompet, dua bendera",
+   "desc": "Sewa stasiun bumi Arvena dan satelit Sorin untuk data sadapan dibayar dari rekening yang sama: Corvin Futures Foundation.",
+   "saga": 6
+  },
+  "b_kapal_sewa": {
+   "name": "Kapal sewaan",
+   "desc": "Kapal riset Aster Grey terdaftar sebagai kapal komersial sewaan, bukan kapal pemerintah, sehingga tidak memiliki kekebalan.",
+   "saga": 6
+  },
+  "b_dua_bendera": {
+   "name": "Dua bendera, satu meja",
+   "desc": "Kontrak Arvena dan Sorin dengan Indonesia disusun firma hukum Saint Corvin yang sama, dengan klausul arbitrase yang menunjuk daftar arbiter yang sama.",
+   "saga": 6
+  },
+  "b_tujuh_perwalian": {
+   "name": "Tujuh dana perwalian",
+   "desc": "Data resmi Saint Corvin: Corvin Futures Foundation dikendalikan tujuh dana perwalian, masing-masing mewakili satu kursi Dewan Kanopi.",
+   "saga": 6
+  },
+  "b_weaver_trust": {
+   "name": "Weaver Trust",
+   "desc": "Salah satu dana perwalian bernama Weaver Trust, wilayah Asia Tenggara. Pelindungnya hanya menandatangani dengan inisial \"E.L.\".",
+   "saga": 6
+  },
+  "b_lumen_kode": {
+   "name": "Kode LUMEN",
+   "desc": "Berkas kerja tim teknis LUMEN yang diserahkan secara sukarela: model dilatih dengan data Proyek Cermin dan berkas-berkas perkaramu.",
+   "saga": 6
+  },
+  "b_lumen_data": {
+   "name": "LUMEN dan data curian",
+   "desc": "LUMEN dilatih dengan data Proyek Cermin dan Arsip Merah, serta merekomendasikan \"intervensi\" terhadap pejabat yang dinilai berisiko, termasuk Presiden.",
+   "saga": 6
+  },
+  "b_rekaman_dewan": {
+   "name": "Rekaman Dewan",
+   "desc": "Rekaman rapat Dewan Kanopi dari folder DEWAN: tujuh suara membahas Indonesia sebagai \"pilot ketiga\".",
+   "saga": 6
+  },
+  "b_suara_penenun": {
+   "name": "Suara Penenun",
+   "desc": "Analisis suara: suara Penenun dalam rekaman Dewan cocok 97% dengan rekaman pidato Endah Larasati.",
+   "saga": 6
   }
  },
  "nodes": [
@@ -13848,6 +15972,105 @@ window.VN_DATA = {
    "if": {
     "all": [
      "b_brenner_paspor"
+    ]
+   }
+  },
+  {
+   "id": "halcyon",
+   "name": "Halcyon Meridian Group",
+   "tier": 7,
+   "role": "Induk semua Meridian · Saint Corvin",
+   "if": {
+    "all": [
+     "b_halcyon_induk"
+    ]
+   }
+  },
+  {
+   "id": "wexley",
+   "name": "Arbiter Wexley",
+   "tier": 6,
+   "role": "Arbiter yang tidak mengungkap hubungannya",
+   "if": {
+    "all": [
+     "b_wexley_kanopi"
+    ]
+   }
+  },
+  {
+   "id": "arus_selatan",
+   "name": "Konsorsium Arus Selatan",
+   "tier": 6,
+   "role": "Kabel bawah laut",
+   "if": {
+    "all": [
+     "b_arus_selatan"
+    ]
+   }
+  },
+  {
+   "id": "kael_intel",
+   "name": "Kael · intelijen Arvena",
+   "tier": 6,
+   "role": "Perwira intelijen yang dipinjamkan",
+   "if": {
+    "all": [
+     "b_kael_intel"
+    ]
+   }
+  },
+  {
+   "id": "corvin",
+   "name": "Corvin Futures Foundation",
+   "tier": 7,
+   "role": "Yayasan dengan tujuh dana perwalian",
+   "if": {
+    "all": [
+     "b_dua_tujuan"
+    ]
+   }
+  },
+  {
+   "id": "weaver",
+   "name": "Weaver Trust · \"Penenun\"",
+   "tier": 7,
+   "role": "Kursi Asia Tenggara",
+   "if": {
+    "all": [
+     "b_weaver_trust"
+    ]
+   }
+  },
+  {
+   "id": "lumen",
+   "name": "LUMEN",
+   "tier": 7,
+   "role": "Mesin penilai integritas Kanopi",
+   "if": {
+    "all": [
+     "b_lumen_data"
+    ]
+   }
+  },
+  {
+   "id": "endah_hidup",
+   "name": "Endah Larasati?",
+   "tier": 7,
+   "role": "Suara yang seharusnya sudah diam",
+   "if": {
+    "all": [
+     "b_suara_penenun"
+    ]
+   }
+  },
+  {
+   "id": "varga",
+   "name": "Dr. Ilse Varga",
+   "tier": 7,
+   "role": "Ketua Komisi Persiapan Otoritas Integritas Global",
+   "if": {
+    "all": [
+     "b_lumen_data"
     ]
    }
   }
@@ -14553,6 +16776,177 @@ window.VN_DATA = {
    "if": {
     "all": [
      "b_pilot_tiga"
+    ]
+   }
+  },
+  {
+   "from": "halcyon",
+   "to": "meridian",
+   "label": "Induk Meridian Resources",
+   "if": {
+    "all": [
+     "b_halcyon_induk"
+    ]
+   }
+  },
+  {
+   "from": "halcyon",
+   "to": "meridian_analytics",
+   "label": "Induk Meridian Analytics",
+   "if": {
+    "all": [
+     "b_halcyon_induk"
+    ]
+   }
+  },
+  {
+   "from": "halcyon",
+   "to": "meridian_trust",
+   "label": "Pengendali",
+   "if": {
+    "all": [
+     "b_halcyon_induk"
+    ]
+   }
+  },
+  {
+   "from": "halcyon",
+   "to": "kanopi",
+   "label": "Kursi keuangan",
+   "if": {
+    "all": [
+     "b_halcyon_induk",
+     "b_kanopi_nota"
+    ]
+   }
+  },
+  {
+   "from": "wexley",
+   "to": "kanopi_adv",
+   "label": "Dewan penasihat yayasan pendana",
+   "if": {
+    "all": [
+     "b_wexley_kanopi"
+    ]
+   }
+  },
+  {
+   "from": "halcyon",
+   "to": "arus_selatan",
+   "label": "Pemegang saham pengendali",
+   "if": {
+    "all": [
+     "b_arus_selatan"
+    ]
+   }
+  },
+  {
+   "from": "kael",
+   "to": "kael_intel",
+   "label": "Identitas sebenarnya",
+   "if": {
+    "all": [
+     "b_kael_intel"
+    ]
+   }
+  },
+  {
+   "from": "arvena",
+   "to": "kael_intel",
+   "label": "Meminjamkan perwira",
+   "if": {
+    "all": [
+     "b_kael_intel"
+    ]
+   }
+  },
+  {
+   "from": "kael_intel",
+   "to": "arus_selatan",
+   "label": "Memasang penyadap",
+   "if": {
+    "all": [
+     "b_penyadap_kabel"
+    ]
+   }
+  },
+  {
+   "from": "arus_selatan",
+   "to": "sorin",
+   "label": "Salinan data ke satelit Sorin",
+   "if": {
+    "all": [
+     "b_penyadap_kabel"
+    ]
+   }
+  },
+  {
+   "from": "corvin",
+   "to": "arvena",
+   "label": "Membayar stasiun bumi",
+   "if": {
+    "all": [
+     "b_dua_tujuan"
+    ]
+   }
+  },
+  {
+   "from": "corvin",
+   "to": "sorin",
+   "label": "Membayar satelit",
+   "if": {
+    "all": [
+     "b_dua_tujuan"
+    ]
+   }
+  },
+  {
+   "from": "corvin",
+   "to": "kanopi",
+   "label": "Badan hukum Dewan Kanopi",
+   "if": {
+    "all": [
+     "b_tujuh_perwalian"
+    ]
+   }
+  },
+  {
+   "from": "weaver",
+   "to": "kanopi",
+   "label": "Satu dari tujuh kursi",
+   "if": {
+    "all": [
+     "b_weaver_trust"
+    ]
+   }
+  },
+  {
+   "from": "varga",
+   "to": "lumen",
+   "label": "Memperkenalkan LUMEN ke dunia",
+   "if": {
+    "all": [
+     "b_lumen_data"
+    ]
+   }
+  },
+  {
+   "from": "lumen",
+   "to": "kilatdata_cermin",
+   "label": "Dilatih dengan Proyek Cermin",
+   "if": {
+    "all": [
+     "b_lumen_data"
+    ]
+   }
+  },
+  {
+   "from": "weaver",
+   "to": "endah_hidup",
+   "label": "Suara yang sama",
+   "if": {
+    "all": [
+     "b_suara_penenun"
     ]
    }
   }
