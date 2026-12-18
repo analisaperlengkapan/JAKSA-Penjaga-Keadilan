@@ -1,0 +1,68 @@
+// =====================================================================
+// JAKSA: Penjaga Keadilan — metadata, glosarium, rujukan, peringkat.
+// Format naskah: lihat story/README.md. Kompilasi: npm run build:story
+// =====================================================================
+
+META title: JAKSA
+META subtitle: Penjaga Keadilan
+META tagline: Dari karcis pasar sampai kanopi dunia: setiap perkara kecil bisa berdiri sendiri, atau menjadi akar dari sesuatu yang jauh lebih besar.
+META intro: Kamu adalah jaksa muda di Kejaksaan Negeri Waringin, kota kecil tempat semua orang saling kenal. Perkara pertamamu hanya dua belas kilo cabai. Dua puluh tahun kemudian, kamu duduk di meja Jaksa Agung dan berhadapan dengan jaringan yang ingin menguasai dunia. Tujuh saga, cabang yang bercabang lagi, bukti yang membuka jalan, ancaman yang terus naik, dan akhir yang ditentukan pilihanmu.
+META disclaimer: Cerita fiktif untuk edukasi. Tokoh, tempat, perusahaan, negara asing, dan organisasi tidak merujuk orang atau pihak nyata.
+META creator: Irhas Abdul Rosyid
+META defaultname: Arka
+META closing: Hukum tidak diselamatkan oleh satu jaksa yang sempurna. Ia diselamatkan oleh prosedur yang dijaga, saksi yang dilindungi, bukti yang dicatat, dan kesediaan untuk dikoreksi. Kekuasaan boleh berpindah; pertanggungjawabannya tidak boleh hilang.
+
+@@RANK 0.9 | Adhyaksa Teladan | Hampir setiap keputusanmu menjaga hukum acara, korban, dan integritas sekaligus.
+@@RANK 0.75 | Jaksa Berintegritas | Pembuktianmu kuat dan etikamu terjaga; sesekali kamu mengambil jalan pintas.
+@@RANK 0.55 | Jaksa yang Sedang Belajar | Dasarmu ada, tetapi beberapa keputusan membuka celah bagi lawan.
+@@RANK 0 | Perlu Pembinaan | Pelajari lagi hukum acara, pembuktian, dan perlindungan saksi sebelum berkas berikutnya.
+
+@@GLOSS
+SPDP | Surat Pemberitahuan Dimulainya Penyidikan. Dikirim penyidik kepada penuntut umum sebagai tanda penyidikan dimulai; sejak itu jaksa yang ditunjuk mengikuti perkembangan penyidikan.
+Prapenuntutan | Tahap ketika penuntut umum meneliti berkas dari penyidik. Bila belum lengkap, berkas dikembalikan dengan petunjuk; bila lengkap, perkara siap dilimpahkan.
+P-16, P-18, P-19, P-21 | Kode administrasi perkara di Kejaksaan: penunjukan jaksa peneliti (P-16), hasil penelitian belum lengkap (P-18), pengembalian berkas dengan petunjuk (P-19), dan pemberitahuan berkas lengkap (P-21).
+Penghentian penuntutan | Keputusan penuntut umum untuk tidak melimpahkan perkara karena tidak cukup bukti, peristiwanya bukan tindak pidana, atau perkara ditutup demi hukum.
+Keadilan restoratif | Penyelesaian perkara yang menekankan pemulihan korban dan hubungan sosial. Diatur dalam KUHAP 2025 (Pasal 79–88) dan Peraturan Kejaksaan 15/2020, dengan syarat antara lain ancaman pidana tertentu dan pelaku bukan residivis; kesepakatan perlu penetapan pengadilan.
+Pengakuan bersalah | Mekanisme dalam KUHAP 2025 ketika terdakwa mengakui perbuatannya dan pemeriksaan disederhanakan di bawah pengawasan hakim. Bukan barter kebebasan.
+Perjanjian penundaan penuntutan | Mekanisme KUHAP 2025 khusus terdakwa korporasi: penuntutan ditunda dengan syarat pemulihan kerugian dan perbaikan kepatuhan, diawasi hakim; bila syarat dilanggar, penuntutan dilanjutkan.
+Diversi | Pengalihan penyelesaian perkara anak dari proses peradilan ke luar peradilan. Wajib diupayakan untuk tindak pidana yang diancam pidana penjara di bawah tujuh tahun dan bukan pengulangan (UU 11/2012).
+Pembimbing Kemasyarakatan | Petugas Bapas yang mendampingi anak, menyusun penelitian kemasyarakatan (litmas), dan memberi rekomendasi kepada aparat penegak hukum.
+Anak yang dieksploitasi | Anak yang dilibatkan atau dipaksa dalam peredaran narkotika berhak atas perlindungan khusus menurut UU Perlindungan Anak; orang dewasa yang menyuruhnya dapat dipidana berat.
+Daya paksa | Alasan yang dapat menghapus pidana bila seseorang berbuat karena paksaan atau ancaman yang tidak dapat dihindari. Harus dibuktikan dengan fakta.
+Metrologi legal | Pengaturan alat ukur, takar, timbang, dan perlengkapannya oleh negara (UU 2/1981). Menggunakan timbangan yang tidak ditera ulang atau dimodifikasi dapat dipidana.
+Alat bukti | Sarana pembuktian yang sah di persidangan, seperti keterangan saksi, keterangan ahli, surat, keterangan terdakwa, dan bukti elektronik sesuai hukum acara.
+Rantai penguasaan bukti | Catatan siapa memegang barang bukti, kapan, dan di mana, sejak disita sampai diperiksa di sidang. Rantai yang putus membuat bukti mudah diserang.
+Hash | Sidik jari digital sebuah berkas. Bila isi berkas berubah satu karakter pun, nilai hash berubah. Dipakai untuk membuktikan keaslian bukti elektronik.
+Penyitaan | Tindakan penyidik mengambil alih benda untuk pembuktian, dengan izin atau persetujuan pengadilan sesuai hukum acara.
+Penahanan | Penempatan tersangka atau terdakwa di tempat tertentu dengan syarat yang ketat dan alasan yang sah. Bukan hukuman, dan harus proporsional.
+Praperadilan | Mekanisme pengadilan untuk menguji sah tidaknya tindakan upaya paksa seperti penangkapan, penahanan, penyitaan, atau penetapan tersangka.
+Tuntutan bebas | Penuntut umum dapat menyatakan di persidangan bahwa dakwaannya tidak terbukti. Jaksa mewakili kepentingan hukum, bukan sekadar mencari kemenangan.
+Tipikor | Tindak pidana korupsi, antara lain perbuatan melawan hukum yang merugikan keuangan negara, penyalahgunaan wewenang, suap, gratifikasi, dan pemerasan oleh pejabat.
+Uang pengganti | Pidana tambahan dalam perkara korupsi untuk mengembalikan kerugian keuangan negara.
+TPPU | Tindak pidana pencucian uang: menyamarkan asal-usul harta hasil kejahatan agar tampak sah (UU 8/2010).
+PPATK | Pusat Pelaporan dan Analisis Transaksi Keuangan. Menganalisis transaksi mencurigakan dan menyerahkan hasil analisis kepada penegak hukum.
+LPSK | Lembaga Perlindungan Saksi dan Korban. Memberi perlindungan fisik, hukum, dan pemenuhan hak saksi serta korban (UU 31/2014).
+Justice collaborator | Saksi pelaku yang bekerja sama mengungkap perkara. Bukan pelaku utama, mengakui perbuatannya, dan dapat memperoleh keringanan sesuai ketentuan.
+Restitusi | Ganti kerugian yang dibayar pelaku kepada korban atau keluarganya, dapat dituntut bersama perkara pidana.
+Perintangan penyidikan | Perbuatan sengaja mencegah, merintangi, atau menggagalkan penyidikan, penuntutan, atau pemeriksaan di sidang, termasuk mengancam saksi atau menghilangkan bukti.
+Gratifikasi | Pemberian kepada pejabat yang berhubungan dengan jabatannya. Wajib dilaporkan; bila tidak, dapat dianggap suap.
+Bidang Intelijen Kejaksaan | Bidang yang melakukan penyelidikan, pengamanan, dan penggalangan untuk penegakan hukum, termasuk penerangan hukum dan pengamanan pembangunan strategis.
+Datun | Bidang Perdata dan Tata Usaha Negara. Jaksa bertindak sebagai Jaksa Pengacara Negara mewakili negara atau pemerintah dalam perkara perdata dan TUN.
+Lambang pangkat jaksa | Di game ini lambang digambar sederhana: balok untuk Ajun Jaksa Madya sampai Jaksa Pratama, melati untuk Jaksa Muda sampai Jaksa Utama Pratama, bintang untuk Jaksa Utama Muda sampai Jaksa Utama. Pita warna menandai satuan kerja.
+Jenjang jaksa | Ajun Jaksa Madya (III/a), Ajun Jaksa (III/b), Jaksa Pratama (III/c), Jaksa Muda (III/d), Jaksa Madya (IV/a), Jaksa Utama Pratama (IV/b), Jaksa Utama Muda (IV/c), Jaksa Utama Madya (IV/d), Jaksa Utama (IV/e).
+Jaksa Agung | Pimpinan dan penanggung jawab tertinggi Kejaksaan, diangkat dan diberhentikan oleh Presiden (UU 11/2021).
+@@END
+
+@@REF
+UU 16/2004 jo. UU 11/2021 | Kejaksaan Republik Indonesia | Kedudukan, tugas, dan wewenang Kejaksaan: penuntutan, pelaksanaan putusan, penyidikan tindak pidana tertentu, perdata dan TUN, intelijen, serta pemulihan aset.
+UU 1/2023 | Kitab Undang-Undang Hukum Pidana (KUHP Nasional) | Berlaku 2 Januari 2026. Mengatur pertanggungjawaban korporasi, alasan penghapus pidana, pidana pengawasan, kerja sosial, dan pidana mati dengan masa percobaan.
+UU 20/2025 | Kitab Undang-Undang Hukum Acara Pidana | Berlaku 2 Januari 2026, menggantikan UU 8/1981. Antara lain mengatur keadilan restoratif (Pasal 79–88), pengakuan bersalah (Pasal 78), dan perjanjian penundaan penuntutan bagi korporasi (Pasal 328).
+UU 1/2026 | Penyesuaian Pidana | Menyelaraskan ketentuan pidana di luar KUHP dan peraturan daerah dengan Buku I KUHP Nasional.
+UU 31/1999 jo. UU 20/2001 | Pemberantasan Tindak Pidana Korupsi | Kerugian keuangan negara, suap, gratifikasi, pemerasan, perintangan, dan uang pengganti.
+UU 8/2010 | Pencegahan dan Pemberantasan TPPU | Pencucian uang, peran PPATK, penundaan transaksi, dan perampasan harta.
+UU 11/2012 | Sistem Peradilan Pidana Anak | Diversi, pendampingan, kerahasiaan identitas anak, dan keterangan anak melalui perangkat audiovisual.
+UU 35/2009 | Narkotika | Penggolongan, rehabilitasi, teknik penyidikan khusus, dan pidana bagi yang melibatkan anak.
+UU 31/2014 | Perlindungan Saksi dan Korban | Hak saksi dan korban, LPSK, restitusi, dan saksi pelaku yang bekerja sama.
+UU 2/1981 | Metrologi Legal | Tera dan tera ulang alat ukur, takar, timbang; larangan memakai alat ukur yang tidak sah.
+UNCAC | Konvensi PBB Antikorupsi | Kerja sama internasional, bantuan hukum timbal balik, dan pemulihan aset lintas negara.
+@@END

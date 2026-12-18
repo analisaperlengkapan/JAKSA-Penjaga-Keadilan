@@ -1,592 +1,594 @@
-/* Mesin visual novel JAKSA. Tanpa framework dan tanpa aset eksternal. */
+/* Mesin visual novel JAKSA v12. Tanpa framework, tanpa aset eksternal.
+ * Data cerita: window.VN_DATA (dihasilkan scripts/build-story.mjs dari story/*.txt).
+ * Ditulis dalam ES5 agar tetap berjalan di WebView Android lama. */
 (function () {
   'use strict';
 
   var D = window.VN_DATA;
   if (!D) return;
 
-  var branchEntries = {};
-  (function () {
-    var targeted = {};
-    D.chapters.forEach(function (c) {
-      (c.choices || []).forEach(function (choice) {
-        (choice.options || []).forEach(function (opt) { if (opt.next != null) targeted[opt.next] = true; });
-      });
-    });
-    D.chapters.forEach(function (c) {
-      if (!c.branch || targeted[c.id]) return;
-      if (!branchEntries[c.after]) branchEntries[c.after] = [];
-      branchEntries[c.after].push(c);
-    });
-  })();
+  /* ------------------------------------------------------------------ *
+   * Indeks data
+   * ------------------------------------------------------------------ */
+  var byId = {};
+  D.chapters.forEach(function (c) { byId[c.id] = c; });
+  var main = D.chapters.filter(function (c) { return !c.branch; });
+  var mainIdx = {};
+  main.forEach(function (c, i) { mainIdx[c.id] = i; });
+  var actByNum = {};
+  D.acts.forEach(function (a) { actByNum[a.number] = a; });
+  var sagaByNum = {};
+  D.sagas.forEach(function (s) { sagaByNum[s.number] = s; });
+  var endingById = {};
+  D.endings.forEach(function (e) { endingById[e.id] = e; });
+  var actMain = {};
+  main.forEach(function (c) { (actMain[c.act] = actMain[c.act] || []).push(c.id); });
+  var sagaStartIds = {};
+  D.sagas.forEach(function (s) { if (s.start) sagaStartIds[s.start] = s.number; });
 
-  var SAVE_KEY = 'jaksa.vn.v2';
-  function saveKey() {
-    return window.JaksaProfiles ? window.JaksaProfiles.storageKey(SAVE_KEY) : SAVE_KEY;
+  var SAVE_BASE = 'jaksa.vn.v3';
+  var META_BASE = 'jaksa.vn.v3.meta';
+  var SETTINGS_KEY = 'jaksa.vn.settings';
+  function storeKey(base) {
+    return window.JaksaProfiles ? window.JaksaProfiles.storageKey(base) : base;
   }
-  var state = {
-    chapter: 0,
-    beat: 0,
-    decision: 0,
-    score: 0,
-    integrity: 60,
-    leadership: 50,
-    phase: 'title',
-    notes: [],
-    log: [],
-    flags: [],
-    visitedMain: [],
-    seenCast: [],
-    optionOrders: {},
-    outcomeOption: null,
-    pendingEnding: null,
-    endingScale: null
-  };
-  var epiIndex = 0;
-  var epiBeatId = null;
+
+  /* ------------------------------------------------------------------ *
+   * Status permainan
+   * ------------------------------------------------------------------ */
+  function freshState(sagaNum, name) {
+    var saga = sagaByNum[sagaNum || 1] || D.sagas[0];
+    var stats = saga.stats || { integrity: 60, leadership: 50, threat: 10 };
+    return {
+      v: 3,
+      chapter: saga.start || D.chapters[0].id,
+      beat: 0,
+      decision: 0,
+      score: 0,
+      maxScore: 0,
+      integrity: stats.integrity,
+      leadership: stats.leadership,
+      threat: stats.threat,
+      flags: (saga.flags || []).slice(),
+      notes: [],
+      visited: [],
+      seenCast: [],
+      log: [],
+      phase: 'chapter',
+      optionOrders: {},
+      outcome: null,
+      lastDelta: null,
+      pendingEnding: null,
+      epi: 0,
+      name: name || D.defaultName || 'Arka',
+      startSaga: saga.number
+    };
+  }
+
+  var state = freshState(1);
+  var settings = loadSettings();
   var typing = false;
   var typeTimer = null;
   var fullText = '';
   var autoEnabled = false;
   var autoTimer = null;
   var resumeAutoAfterPause = false;
-  var pauseSaveFailed = false;
   var lastSpeaker = null;
-  var lastDotKey = '';
   var modalTab = 'notes';
+  var toastTimer = null;
+  var pendingNewSaga = 1;
 
   function $(id) { return document.getElementById(id); }
-  function pad(n) { return n < 10 ? '0' + n : '' + n; }
-  function castOf(key) { return D.cast[key] || D.cast.narrator; }
-  function choicesOf(ch) { return ch.choices || (ch.choice ? [ch.choice] : []); }
-  function mainChapters() { return D.chapters.filter(function (ch) { return !ch.branch; }); }
-  function sagaOf(ch) {
-    var act = D.acts && D.acts[(ch.act || 1) - 1];
-    return act && D.sagas ? D.sagas[(act.saga || 1) - 1] : null;
+  function pad(n, w) { var s = String(n); while (s.length < (w || 2)) s = '0' + s; return s; }
+  function esc(s) {
+    return String(s == null ? '' : s)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
   }
-  function difficultyOf(ch) {
-    var act = D.acts && D.acts[(ch.act || 1) - 1];
-    return act && act.difficulty;
+  function fmt(s) { return esc(s).replace(/\{nama\}/g, esc(state.name)); }
+  function plain(s) { return String(s == null ? '' : s).replace(/\{nama\}/g, state.name); }
+  function castOf(key) {
+    if (key === 'you') return { name: state.name, initials: initialsOf(state.name), role: rankParts(currentRank()).jabatan, label: 'Jaksa', tone: '#d9b45a', look: 'uniform short', intro: '' };
+    return D.cast[key] || { name: 'Narasi', initials: '§', role: 'Berkas Perkara', label: 'Narasi', tone: '#8e8578', look: 'narrator', intro: '' };
   }
-  function indexOfChapter(id) {
-    for (var i = 0; i < D.chapters.length; i += 1) if (D.chapters[i].id === id) return i;
-    return -1;
+  function initialsOf(name) {
+    var parts = String(name || 'A').trim().split(/\s+/);
+    return ((parts[0] || 'A').charAt(0) + (parts[1] ? parts[1].charAt(0) : (parts[0] || 'A').charAt(1) || '')).toUpperCase();
   }
-  function mainIndexById(id) {
-    var main = mainChapters();
-    for (var i = 0; i < main.length; i += 1) if (main[i].id === id) return i;
+  function chapter() { return byId[state.chapter] || D.chapters[0]; }
+  function actOf(ch) { return actByNum[ch.act] || D.acts[0]; }
+  function sagaOf(ch) { return sagaByNum[ch.saga] || D.sagas[0]; }
+  function mainNumber(id) { return (mainIdx[id] != null ? mainIdx[id] : 0) + 1; }
+  function currentRank() { var ch = chapter(); return ch.echelon || actOf(ch).rank; }
+  function hasFlag(f) { return state.flags.indexOf(f) !== -1; }
+  function addFlags(list) {
+    (list || []).forEach(function (f) { if (f && state.flags.indexOf(f) === -1) state.flags.push(f); });
+  }
+  function pct() { return state.maxScore > 0 ? state.score / state.maxScore : 0; }
+  function statValue(key) {
+    if (key === 'I') return state.integrity;
+    if (key === 'L') return state.leadership;
+    if (key === 'T') return state.threat;
+    if (key === 'P') return pct();
     return 0;
   }
-  function mainNumber(id) { return mainIndexById(id) + 1; }
-  function currentMainId() {
-    var ch = D.chapters[state.chapter];
-    return ch && ch.branch ? (ch.after || 1) : ch ? ch.id : 1;
-  }
-  function shuffled(list) {
-    var out = list.slice();
-    for (var i = out.length - 1; i > 0; i -= 1) {
-      var j = Math.floor(Math.random() * (i + 1));
-      var swap = out[i];
-      out[i] = out[j];
-      out[j] = swap;
+  function check(cond) {
+    if (!cond) return true;
+    var i;
+    if (cond.all) for (i = 0; i < cond.all.length; i += 1) if (!hasFlag(cond.all[i])) return false;
+    if (cond.none) for (i = 0; i < cond.none.length; i += 1) if (hasFlag(cond.none[i])) return false;
+    if (cond.any) for (i = 0; i < cond.any.length; i += 1) if (!cond.any[i].some(hasFlag)) return false;
+    if (cond.min) for (var k in cond.min) if (Object.prototype.hasOwnProperty.call(cond.min, k) && statValue(k) < cond.min[k]) return false;
+    if (cond.max) for (var m in cond.max) if (Object.prototype.hasOwnProperty.call(cond.max, m) && statValue(m) > cond.max[m]) return false;
+    if (cond.count) for (i = 0; i < cond.count.length; i += 1) {
+      var g = cond.count[i];
+      if (g.flags.filter(hasFlag).length < g.n) return false;
     }
-    return out;
-  }
-  function optionOrderFor(ch, choice, options) {
-    var key = ch.id + ':' + state.decision;
-    var order = state.optionOrders[key];
-    var valid = order && order.length === options.length && order.every(function (index) {
-      return options.some(function (item) { return item.index === index; });
-    });
-    if (!valid) {
-      order = shuffled(options.map(function (item) { return item.index; }));
-      state.optionOrders[key] = order;
-    }
-    return order;
-  }
-  function currentChoice() {
-    var choices = choicesOf(D.chapters[state.chapter]);
-    return choices[state.decision] || choices[0];
-  }
-  function hasFlag(flag) { return !!flag && state.flags.indexOf(flag) !== -1; }
-  function addFlags(flags) {
-    (flags || []).forEach(function (flag) {
-      if (flag && state.flags.indexOf(flag) === -1) state.flags.push(flag);
-    });
-  }
-  function allowed(item) {
-    if (!item) return false;
-    if (item.requires && !hasFlag(item.requires)) return false;
-    if (item.requiresAll && !item.requiresAll.every(hasFlag)) return false;
-    if (item.requiresAnyFlag && !item.requiresAnyFlag.some(hasFlag)) return false;
-    if (item.unless && hasFlag(item.unless)) return false;
-    if (item.unlessAny && item.unlessAny.some(hasFlag)) return false;
     return true;
   }
-  function beatsOf(ch) { return ch.beats.filter(allowed); }
-  function epilogueBeats() { return D.epilogue.beats.filter(allowed); }
-  var scoreCeilingCache = null;
-  function playableScoreCeiling() {
-    var byId = {};
-    D.chapters.forEach(function (ch, i) { byId[ch.id] = i; });
-    var main = mainChapters();
-    var mainIndex = {};
-    main.forEach(function (ch, i) { mainIndex[ch.id] = i; });
-    var memo = {};
-    var visiting = {};
+  function isClue(f) { return !!(D.clues && D.clues[f]); }
+  // Opsi terkunci yang hanya kurang bukti ditampilkan sebagai petunjuk.
+  function lockedByClueOnly(cond) {
+    if (!cond || !cond.all) return false;
+    var missing = cond.all.filter(function (f) { return !hasFlag(f); });
+    if (!missing.length || !missing.every(isClue)) return false;
+    var rest = { none: cond.none, any: cond.any, min: cond.min, max: cond.max, count: cond.count };
+    return check(rest);
+  }
+  function beatsOf(ch) { return ch.beats.filter(function (b) { return check(b.if); }); }
+  function choicesOf(ch) { return ch.choices || []; }
 
-    function continuation(chapterIndex) {
-      var ch = D.chapters[chapterIndex];
-      var best = -Infinity;
-      if (ch.end) return 0;
-      if (ch.next != null && byId[ch.next] != null) {
-        best = Math.max(best, walk(byId[ch.next], 0));
-      } else if (!ch.branch) {
-        var nextMain = main[mainIndex[ch.id] + 1];
-        if (nextMain) best = Math.max(best, walk(byId[nextMain.id], 0));
-      } else if (mainIndex[ch.after] != null) {
-        var afterMain = main[mainIndex[ch.after] + 1];
-        if (afterMain) best = Math.max(best, walk(byId[afterMain.id], 0));
+  /* ------------------------------------------------------------------ *
+   * Jabatan & lencana
+   * ------------------------------------------------------------------ */
+  function rankParts(rank) {
+    var parts = String(rank || '').split(' · ');
+    return { jabatan: parts[0] || 'Jaksa', pangkat: parts[1] || '', satker: parts[2] || parts[1] || '' };
+  }
+  var SHORT_RANKS = [
+    ['Pelaksana Tugas Jaksa Agung Muda Pidana Khusus', 'Plt. JAM Pidsus'],
+    ['Jaksa Agung Muda Pidana Khusus', 'JAM Pidsus'],
+    ['Pelaksana Tugas Jaksa Agung', 'Plt. Jaksa Agung'],
+    ['Wakil Jaksa Agung', 'Wakil Jaksa Agung'],
+    ['Jaksa Agung', 'Jaksa Agung'],
+    ['Direktur Penyidikan', 'Dirdik Pidsus'],
+    ['Pelaksana Tugas Kepala Kejaksaan Tinggi', 'Plt. Kajati'],
+    ['Wakil Kepala Kejaksaan Tinggi', 'Wakajati'],
+    ['Kepala Kejaksaan Tinggi', 'Kajati'],
+    ['Asisten Pidana Khusus', 'Aspidsus'],
+    ['Pelaksana Tugas Kepala Kejaksaan Negeri', 'Plt. Kajari'],
+    ['Kepala Kejaksaan Negeri', 'Kajari'],
+    ['Kepala Seksi Pidana Khusus', 'Kasi Pidsus'],
+    ['Jaksa Fungsional', 'Jaksa']
+  ];
+  function shortRank(rank) {
+    var j = rankParts(rank).jabatan;
+    for (var i = 0; i < SHORT_RANKS.length; i += 1) if (j.indexOf(SHORT_RANKS[i][0]) === 0) return SHORT_RANKS[i][1];
+    return j;
+  }
+  var PANGKAT = [
+    ['Pejabat Negara', { stars: 4 }],
+    ['Jaksa Utama Pratama', { flowers: 3 }],
+    ['Jaksa Utama Madya', { stars: 2 }],
+    ['Jaksa Utama Muda', { stars: 1 }],
+    ['Jaksa Utama', { stars: 3 }],
+    ['Jaksa Madya', { flowers: 2 }],
+    ['Jaksa Muda', { flowers: 1 }],
+    ['Jaksa Pratama', { bars: 3 }],
+    ['Ajun Jaksa Madya', { bars: 1 }],
+    ['Ajun Jaksa', { bars: 2 }]
+  ];
+  function badgeSpec(rank) {
+    var p = rankParts(rank);
+    var spec = { bars: 1 };
+    for (var i = 0; i < PANGKAT.length; i += 1) if (p.pangkat.indexOf(PANGKAT[i][0]) === 0) { spec = PANGKAT[i][1]; break; }
+    var lvl = /Kejaksaan Agung/.test(p.satker) ? 'agung' : /Kejati/.test(p.satker) ? 'tinggi' : 'negeri';
+    return { spec: spec, level: lvl, leader: /^(Kepala|Pelaksana Tugas Kepala|Wakil|Jaksa Agung|Pelaksana Tugas Jaksa Agung)/.test(p.jabatan) };
+  }
+  function badgeLabel(rank) {
+    var b = badgeSpec(rank).spec;
+    if (b.bars) return b.bars + ' balok emas';
+    if (b.flowers) return b.flowers + ' melati emas';
+    return b.stars + ' bintang emas';
+  }
+  function badgeSvg(rank) {
+    var info = badgeSpec(rank);
+    var s = info.spec;
+    var ribbon = { negeri: '#4f7a5a', tinggi: '#41658f', agung: '#a8863c' }[info.level];
+    var body = '';
+    var n, i, y;
+    if (s.bars) {
+      n = s.bars;
+      for (i = 0; i < n; i += 1) {
+        y = 30 - (n - 1) * 4 + i * 8;
+        body += '<rect x="11" y="' + y + '" width="18" height="4" rx="1.2" fill="#e2c271" stroke="#f6e3a8" stroke-width=".5"/>';
       }
-      if (!ch.branch) {
-        (branchEntries[ch.id] || []).forEach(function (branch) {
-          best = Math.max(best, walk(byId[branch.id], 0));
-        });
-      }
-      return best === -Infinity ? 0 : best;
+    } else if (s.flowers) {
+      n = s.flowers;
+      for (i = 0; i < n; i += 1) body += flower(20, 32 - (n - 1) * 6 + i * 12, n > 2 ? 4.4 : 5.4);
+    } else {
+      n = s.stars;
+      if (n === 4) body += star(14, 25, 4.6) + star(26, 25, 4.6) + star(14, 37, 4.6) + star(26, 37, 4.6);
+      else for (i = 0; i < n; i += 1) body += star(20, 32 - (n - 1) * 6 + i * 12, n > 2 ? 4.8 : 6);
     }
-
-    function walk(chapterIndex, decision) {
-      var key = chapterIndex + ':' + decision;
-      if (memo[key] != null) return memo[key];
-      if (visiting[key]) return 0;
-      visiting[key] = true;
-      var ch = D.chapters[chapterIndex];
-      var choices = choicesOf(ch);
-      var best = 0;
-      if (decision >= choices.length) {
-        best = continuation(chapterIndex);
-      } else {
-        choices[decision].options.forEach(function (opt) {
-          var value = opt.points || 0;
-          if (opt.end || opt.finish) {
-            // terminal
-          } else if (opt.next != null && byId[opt.next] != null) {
-            value += walk(byId[opt.next], 0);
-          } else if (decision < choices.length - 1) {
-            value += walk(chapterIndex, decision + 1);
-          } else {
-            value += continuation(chapterIndex);
-          }
-          if (value > best) best = value;
-        });
-      }
-      visiting[key] = false;
-      memo[key] = best;
-      return best;
+    return '<svg viewBox="0 0 40 56" aria-hidden="true" focusable="false">' +
+      '<path d="M4 3h32l3 6v38l-3 6H4l-3-6V9z" fill="#14161c" stroke="#c9a24a" stroke-width="1.4"/>' +
+      '<rect x="4" y="6" width="32" height="7" fill="' + ribbon + '"/>' +
+      (info.leader ? '<path d="M7 48c-3-5-3-12 1-18M33 48c3-5 3-12-1-18" fill="none" stroke="#b8923f" stroke-width="1.3"/>' : '') +
+      body + '</svg>';
+  }
+  function flower(cx, cy, r) {
+    var p = r * 0.58;
+    return '<g fill="#e2c271" stroke="#f6e3a8" stroke-width=".5">' +
+      '<circle cx="' + cx + '" cy="' + (cy - r * 0.62) + '" r="' + p + '"/>' +
+      '<circle cx="' + (cx - r * 0.56) + '" cy="' + (cy + r * 0.36) + '" r="' + p + '"/>' +
+      '<circle cx="' + (cx + r * 0.56) + '" cy="' + (cy + r * 0.36) + '" r="' + p + '"/>' +
+      '<circle cx="' + cx + '" cy="' + cy + '" r="' + (r * 0.3) + '" fill="#fff1c4"/></g>';
+  }
+  function star(cx, cy, r) {
+    var pts = [];
+    for (var i = 0; i < 10; i += 1) {
+      var a = -Math.PI / 2 + i * Math.PI / 5;
+      var rr = i % 2 ? r * 0.45 : r;
+      pts.push((cx + Math.cos(a) * rr).toFixed(1) + ',' + (cy + Math.sin(a) * rr).toFixed(1));
     }
-
-    return walk(0, 0);
+    return '<polygon points="' + pts.join(' ') + '" fill="#e2c271" stroke="#f6e3a8" stroke-width=".55"/>';
   }
 
-  function maxScore() {
-    if (scoreCeilingCache == null) scoreCeilingCache = playableScoreCeiling();
-    return scoreCeilingCache;
-  }
-
-  var els = {
-    title: $('vn-title'),
-    game: $('vn-game'),
-    end: $('vn-end'),
-    titleLede: $('vn-title-lede'),
-    start: $('vn-start'),
-    resume: $('vn-continue'),
-    sound: $('vn-sound'),
-    chapterLabel: $('vn-chapter-label'),
-    chapterTitle: $('vn-chapter-title'),
-    rank: $('vn-rank'),
-    rankBadge: $('vn-rank-badge'),
-    dots: $('vn-dots'),
-    score: $('vn-score'),
-    integrity: $('vn-integrity'),
-    leadership: $('vn-leadership'),
-    stage: $('vn-stage'),
-    portrait: $('vn-portrait'),
-    nameplate: $('vn-nameplate'),
-    dialogue: $('vn-dialogue'),
-    continueHint: $('vn-continue-hint'),
-    choice: $('vn-choice'),
-    outcome: $('vn-outcome'),
-    chapter: $('vn-chapter'),
-    codexBtn: $('vn-codex-btn'),
-    logBtn: $('vn-log-btn'),
-    autoBtn: $('vn-auto-btn'),
-    saveBtn: $('vn-save-btn'),
-    exitBtn: $('vn-exit-btn'),
-    quickSave: $('vn-quick-save'),
-    pause: $('vn-pause'),
-    pauseCard: $('vn-pause-card'),
-    pauseTitle: $('vn-pause-title'),
-    pauseCopy: $('vn-pause-copy'),
-    pauseHint: $('vn-pause-hint'),
-    pauseExit: $('vn-pause-exit'),
-    pauseResume: $('vn-pause-resume'),
-    modal: $('vn-modal'),
-    modalTitle: $('vn-modal-title'),
-    modalTabs: $('vn-modal-tabs'),
-    modalBody: $('vn-modal-body'),
-    speakerIntro: $('vn-speaker-intro'),
-    modalClose: $('vn-modal-close')
+  /* ------------------------------------------------------------------ *
+   * Ilustrasi adegan (SVG prosedural)
+   * ------------------------------------------------------------------ */
+  var SCENES = {
+    office: { sky: ['#2b3340', '#161a22'], art: function () {
+      return blinds(60, 40, 200, 150) + '<rect x="0" y="250" width="800" height="110" fill="#11141a"/>' +
+        '<rect x="480" y="150" width="70" height="110" fill="#1a1f28"/><rect x="560" y="120" width="70" height="140" fill="#1d232d"/>' +
+        '<rect x="300" y="215" width="260" height="14" fill="#2a2f39"/><rect x="320" y="229" width="10" height="40" fill="#20242c"/><rect x="530" y="229" width="10" height="40" fill="#20242c"/>' +
+        '<path d="M360 215l20-40h6l-10 40z" fill="#3a3f49"/><circle cx="386" cy="172" r="10" fill="#f1d08a" opacity=".55"/>' +
+        '<rect x="420" y="196" width="60" height="19" fill="#d9c9a3" opacity=".7"/><rect x="426" y="190" width="54" height="6" fill="#bfae86" opacity=".7"/>';
+    } },
+    archive: { sky: ['#2c2a24', '#15140f'], art: function () {
+      var s = '';
+      for (var x = 20; x < 800; x += 130) {
+        s += '<rect x="' + x + '" y="40" width="110" height="260" fill="#1c1a15" stroke="#3b362a"/>';
+        for (var y = 60; y < 290; y += 46) for (var k = 0; k < 9; k += 1) {
+          s += '<rect x="' + (x + 8 + k * 11) + '" y="' + y + '" width="9" height="36" fill="' + (k % 3 ? '#8a7650' : '#a8895a') + '" opacity=".55"/>';
+        }
+      }
+      return s + '<rect x="0" y="300" width="800" height="60" fill="#100f0b"/>';
+    } },
+    market: { sky: ['#3d3226', '#1a140e'], art: function () {
+      var s = '';
+      var cols = ['#9c4a3a', '#3f6e5a', '#a8833d', '#4b5f8a'];
+      for (var i = 0; i < 6; i += 1) {
+        var x = i * 140 - 20;
+        s += '<path d="M' + x + ' 150h130l-14 40H' + (x + 14) + 'z" fill="' + cols[i % 4] + '" opacity=".75"/>' +
+          '<rect x="' + (x + 14) + '" y="190" width="4" height="90" fill="#2a2119"/><rect x="' + (x + 112) + '" y="190" width="4" height="90" fill="#2a2119"/>' +
+          '<rect x="' + (x + 10) + '" y="240" width="110" height="40" fill="#2d241a"/>' +
+          '<circle cx="' + (x + 40) + '" cy="236" r="9" fill="#b5462e" opacity=".8"/><circle cx="' + (x + 60) + '" cy="236" r="9" fill="#6c8a3a" opacity=".8"/><circle cx="' + (x + 80) + '" cy="236" r="9" fill="#c9952e" opacity=".8"/>';
+      }
+      return s + '<rect x="0" y="280" width="800" height="80" fill="#15110c"/>' +
+        '<circle cx="180" cy="120" r="5" fill="#f3cf7a"/><circle cx="420" cy="118" r="5" fill="#f3cf7a"/><circle cx="660" cy="122" r="5" fill="#f3cf7a"/>';
+    } },
+    court: { sky: ['#232838', '#10131b'], art: function () {
+      return '<circle cx="400" cy="90" r="44" fill="none" stroke="#c9a24a" stroke-width="3" opacity=".6"/>' +
+        '<path d="M400 60v50M376 78h48M380 78l-10 18h20zM420 78l-10 18h20z" stroke="#c9a24a" stroke-width="2" fill="none" opacity=".7"/>' +
+        '<rect x="180" y="170" width="440" height="80" fill="#2b2219"/><rect x="170" y="160" width="460" height="14" fill="#3a2d20"/>' +
+        '<rect x="230" y="130" width="40" height="40" fill="#2a2a33"/><rect x="380" y="122" width="40" height="48" fill="#2a2a33"/><rect x="530" y="130" width="40" height="40" fill="#2a2a33"/>' +
+        '<rect x="0" y="250" width="800" height="110" fill="#14110d"/><rect x="60" y="280" width="200" height="30" fill="#241c14"/><rect x="540" y="280" width="200" height="30" fill="#241c14"/>';
+    } },
+    night: { sky: ['#14203a', '#070a12'], art: function () {
+      return '<circle cx="640" cy="70" r="26" fill="#e8e2c6" opacity=".8"/>' + skyline('#0d121d', 200) + skyline('#0a0e16', 240, 1) +
+        '<rect x="0" y="300" width="800" height="60" fill="#06080c"/><rect x="120" y="190" width="4" height="110" fill="#1b2130"/><circle cx="122" cy="186" r="8" fill="#f3d58a" opacity=".7"/>';
+    } },
+    village: { sky: ['#3f5a5a', '#1b2524'], art: function () {
+      return '<path d="M0 210q200-80 400-10t400-20v180H0z" fill="#22362c"/><path d="M0 250q200-40 400 0t400-10v120H0z" fill="#2c4636"/>' +
+        '<path d="M0 290h800M0 310h800M0 330h800" stroke="#3d5a44" stroke-width="2"/>' +
+        '<path d="M520 230l40-34 40 34z" fill="#3b2b1d"/><rect x="528" y="230" width="64" height="34" fill="#4a3725"/>' +
+        '<path d="M160 260c0-60 6-110 10-130M170 130c-30 4-46 18-54 30M170 130c26 0 42 14 50 26M170 130c-8-20-24-26-40-26M170 130c12-16 30-20 44-14" stroke="#1f3024" stroke-width="5" fill="none"/>';
+    } },
+    school: { sky: ['#4a5a6a', '#1e252c'], art: function () {
+      return '<rect x="160" y="150" width="480" height="120" fill="#cfc7b2" opacity=".18"/><path d="M140 150l260-60 260 60z" fill="#7a3b2e" opacity=".6"/>' +
+        '<rect x="200" y="180" width="60" height="50" fill="#1b2128"/><rect x="300" y="180" width="60" height="50" fill="#1b2128"/><rect x="440" y="180" width="60" height="50" fill="#1b2128"/><rect x="540" y="180" width="60" height="50" fill="#1b2128"/>' +
+        '<rect x="380" y="200" width="40" height="70" fill="#2b2016"/><rect x="700" y="70" width="4" height="200" fill="#c9c2b0" opacity=".5"/><rect x="704" y="72" width="40" height="13" fill="#b33a2e"/><rect x="704" y="85" width="40" height="13" fill="#e9e4d6"/>' +
+        '<rect x="0" y="270" width="800" height="90" fill="#1d2420"/>';
+    } },
+    harbor: { sky: ['#2c4258', '#101a24'], art: function () {
+      return '<rect x="0" y="220" width="800" height="140" fill="#0f2233"/>' + waves(240) + waves(280) +
+        '<path d="M80 230h160l-20 30H100z" fill="#1d2a33"/><rect x="150" y="170" width="4" height="60" fill="#1d2a33"/><path d="M154 172l40 40h-40z" fill="#c9b892" opacity=".45"/>' +
+        '<path d="M460 236h220l-24 34H484z" fill="#1a252e"/><rect x="520" y="200" width="80" height="36" fill="#22303a"/>' +
+        '<path d="M650 40v180M650 50h110M740 50v40" stroke="#2a3a48" stroke-width="7" fill="none"/>';
+    } },
+    smelter: { sky: ['#4a2a22', '#1a0f0c'], art: function () {
+      return '<rect x="120" y="70" width="34" height="170" fill="#211915"/><rect x="200" y="40" width="40" height="200" fill="#1d1612"/><rect x="290" y="90" width="30" height="150" fill="#241b16"/>' +
+        '<path d="M137 70c-10-30 20-40 10-70M220 40c-14-30 24-36 8-70M305 90c-12-26 18-36 6-60" stroke="#6a4c42" stroke-width="16" fill="none" opacity=".45" stroke-linecap="round"/>' +
+        '<rect x="80" y="200" width="360" height="60" fill="#1c1411"/>' +
+        '<path d="M0 300q200-30 400 0t400 0v60H0z" fill="#8a2a1e" opacity=".75"/><path d="M0 320q200-20 400 0t400 0" stroke="#b5432c" stroke-width="3" fill="none"/>' +
+        '<path d="M500 260l60-40 80 30 90-20 70 30v60H500z" fill="#2a1a14"/>';
+    } },
+    hq: { sky: ['#30261e', '#130f0b'], art: function () {
+      var cols = '';
+      for (var i = 0; i < 9; i += 1) cols += '<rect x="' + (230 + i * 40) + '" y="140" width="14" height="120" fill="#cbb991" opacity=".35"/>';
+      return '<ellipse cx="400" cy="140" rx="200" ry="26" fill="#4a3d2c"/><path d="M200 140v120h400V140" fill="#2a2219"/>' + cols +
+        '<ellipse cx="400" cy="120" rx="150" ry="40" fill="#3a3024"/><path d="M290 110q110-70 220 0" fill="#463a2a"/>' +
+        '<rect x="0" y="260" width="800" height="100" fill="#120e0a"/><rect x="380" y="200" width="40" height="60" fill="#151109"/>';
+    } },
+    palace: { sky: ['#e2d6b8', '#2b2a26'], art: function () {
+      var cols = '';
+      for (var i = 0; i < 8; i += 1) cols += '<rect x="' + (210 + i * 52) + '" y="140" width="18" height="120" fill="#efe7d4" opacity=".75"/>';
+      return '<path d="M180 140l220-60 220 60z" fill="#e8dfc9" opacity=".8"/><rect x="180" y="136" width="440" height="10" fill="#d8cdb4"/>' + cols +
+        '<rect x="170" y="260" width="460" height="14" fill="#cfc4aa"/><rect x="0" y="274" width="800" height="86" fill="#3b4a36"/>' +
+        '<rect x="398" y="20" width="4" height="64" fill="#5a5448"/><rect x="402" y="22" width="34" height="11" fill="#b33a2e"/><rect x="402" y="33" width="34" height="11" fill="#f3efe4"/>';
+    } },
+    crisis: { sky: ['#5a1e16', '#170807'], art: function () {
+      return skyline('#1a0a08', 210) + '<path d="M100 220c20-60 60-40 70-100 20 40 50 50 40 100M480 210c10-50 50-60 50-110 30 40 60 60 40 110" fill="#d0542e" opacity=".55"/>' +
+        '<path d="M80 120c80-60 160-30 240-80M420 100c90-50 180-10 300-70" stroke="#4a2a24" stroke-width="30" fill="none" opacity=".5" stroke-linecap="round"/>' +
+        '<rect x="0" y="300" width="800" height="60" fill="#0d0605"/>';
+    } },
+    summit: { sky: ['#1f2b3f', '#0b0f17'], art: function () {
+      var flags = '';
+      var c = ['#b33a2e', '#3c5f9a', '#3e7a52', '#c9a24a', '#7a4a8a', '#d0d0d0', '#2e6f7a'];
+      for (var i = 0; i < 7; i += 1) flags += '<rect x="' + (120 + i * 90) + '" y="70" width="3" height="120" fill="#5b6270"/><rect x="' + (123 + i * 90) + '" y="72" width="34" height="22" fill="' + c[i] + '" opacity=".8"/>';
+      return flags + '<ellipse cx="400" cy="270" rx="300" ry="46" fill="#1a2232" stroke="#3a4660"/><ellipse cx="400" cy="264" rx="250" ry="30" fill="#121825"/>' +
+        '<circle cx="400" cy="150" r="40" fill="none" stroke="#6f86b0" stroke-width="2" opacity=".6"/><path d="M360 150h80M400 110v80M372 125q28 25 56 0M372 175q28-25 56 0" stroke="#6f86b0" stroke-width="1.5" fill="none" opacity=".6"/>';
+    } },
+    server: { sky: ['#0f1e26', '#05090c'], art: function () {
+      var s = '';
+      for (var x = 40; x < 800; x += 120) {
+        s += '<rect x="' + x + '" y="60" width="90" height="240" fill="#0c151b" stroke="#1f3440"/>';
+        for (var y = 74; y < 290; y += 18) s += '<rect x="' + (x + 8) + '" y="' + y + '" width="74" height="10" fill="#122029"/><circle cx="' + (x + 74) + '" cy="' + (y + 5) + '" r="2" fill="' + ((x + y) % 3 ? '#39d98a' : '#e0a33a') + '"/>';
+      }
+      return s + '<rect x="0" y="300" width="800" height="60" fill="#04070a"/>';
+    } },
+    sea: { sky: ['#0d3046', '#03101a'], art: function () {
+      return '<path d="M0 60q200-20 400 0t400 0" stroke="#3f7a96" stroke-width="2" fill="none" opacity=".5"/>' +
+        '<path d="M0 300q120-30 260-10t280 0 260-20v90H0z" fill="#06141e"/>' +
+        '<path d="M-10 262q200 40 420 6t400 16" stroke="#e0a33a" stroke-width="5" fill="none"/><path d="M-10 262q200 40 420 6t400 16" stroke="#000" stroke-width="1" fill="none" opacity=".4" stroke-dasharray="6 10"/>' +
+        '<circle cx="200" cy="150" r="3" fill="#9fd3e6" opacity=".5"/><circle cx="560" cy="110" r="2" fill="#9fd3e6" opacity=".5"/><circle cx="640" cy="190" r="3" fill="#9fd3e6" opacity=".4"/>';
+    } },
+    detention: { sky: ['#2a2d31', '#111214'], art: function () {
+      var bars = '';
+      for (var x = 120; x < 700; x += 44) bars += '<rect x="' + x + '" y="40" width="8" height="260" fill="#4a4e55"/>';
+      return '<rect x="100" y="40" width="600" height="10" fill="#4a4e55"/>' + bars + '<rect x="0" y="300" width="800" height="60" fill="#0d0e10"/>' +
+        '<rect x="520" y="80" width="80" height="50" fill="#d9d6cf" opacity=".12"/>';
+    } },
+    hospital: { sky: ['#2c3b3b', '#121a1a'], art: function () {
+      return '<rect x="200" y="120" width="400" height="150" fill="#cfd8d6" opacity=".14"/><rect x="380" y="60" width="40" height="40" fill="#b33a2e" opacity=".8"/>' +
+        '<rect x="392" y="66" width="16" height="28" fill="#f2f2f2"/><rect x="386" y="72" width="28" height="16" fill="#f2f2f2"/>' +
+        '<rect x="240" y="230" width="160" height="22" fill="#e9eeee" opacity=".3"/><rect x="0" y="270" width="800" height="90" fill="#0f1515"/>';
+    } },
+    road: { sky: ['#1b2232', '#07090e'], art: function () {
+      return '<path d="M0 230h800v130H0z" fill="#0c0f15"/><path d="M400 230L120 360M400 230L680 360" stroke="#2a3140" stroke-width="3"/>' +
+        '<path d="M400 236v20M400 270v30M400 316v40" stroke="#d9c06a" stroke-width="4"/>' +
+        '<circle cx="360" cy="250" r="5" fill="#f6eec8"/><circle cx="380" cy="250" r="5" fill="#f6eec8"/><path d="M0 230q200-30 400-10t400-10" fill="#121722"/>';
+    } },
+    foreign: { sky: ['#3b4a63', '#121826'], art: function () {
+      return '<path d="M80 300V150l30-40 30 40v150zM190 300V80h50v220zM270 300V180q40-60 80 0v120zM420 300V60l20-30 20 30v240zM520 300V130h70v170zM640 300V170l40-50 40 50v130z" fill="#0f1522"/>' +
+        '<path d="M560 70l90-16 6 6-80 22 30 30-10 4-40-26-30 6z" fill="#c9cfd8" opacity=".6"/><rect x="0" y="300" width="800" height="60" fill="#080b12"/>';
+    } },
+    agung: { sky: ['#3a2c18', '#120d07'], art: function () {
+      return '<circle cx="400" cy="120" r="70" fill="none" stroke="#c9a24a" stroke-width="2" opacity=".55"/><circle cx="400" cy="120" r="54" fill="none" stroke="#c9a24a" stroke-width="1" opacity=".4"/>' +
+        '<path d="M400 76l8 22h23l-18 14 7 22-20-14-20 14 7-22-18-14h23z" fill="#c9a24a" opacity=".6"/>' +
+        '<rect x="150" y="230" width="500" height="20" fill="#2a2014"/><rect x="0" y="250" width="800" height="110" fill="#100c07"/>';
+    } }
   };
+  function blinds(x, y, w, h) {
+    var s = '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" fill="#d9c58f" opacity=".14"/>';
+    for (var i = 0; i < h; i += 12) s += '<rect x="' + x + '" y="' + (y + i) + '" width="' + w + '" height="6" fill="#0f1318" opacity=".55"/>';
+    return s;
+  }
+  function skyline(color, base, alt) {
+    var s = '';
+    var x = alt ? -20 : 0;
+    var seed = alt ? 7 : 3;
+    while (x < 800) {
+      seed = (seed * 9301 + 49297) % 233280;
+      var w = 40 + (seed % 50);
+      var h = 50 + (seed % 120);
+      s += '<rect x="' + x + '" y="' + (base - h + 100) + '" width="' + w + '" height="' + (h + 100) + '" fill="' + color + '"/>';
+      for (var wy = base - h + 112; wy < base + 80; wy += 16) {
+        if ((wy + x) % 5 === 0) s += '<rect x="' + (x + 8) + '" y="' + wy + '" width="5" height="6" fill="#f3d58a" opacity=".35"/>';
+      }
+      x += w + 6;
+    }
+    return s;
+  }
+  function waves(y) {
+    return '<path d="M0 ' + y + 'q50-8 100 0t100 0 100 0 100 0 100 0 100 0 100 0 100 0" stroke="#3f6e8c" stroke-width="2" fill="none" opacity=".4"/>';
+  }
+  function sceneSvg(bg) {
+    var sc = SCENES[bg] || SCENES.office;
+    return '<svg viewBox="0 0 800 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">' +
+      '<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="' + sc.sky[0] + '"/><stop offset="1" stop-color="' + sc.sky[1] + '"/></linearGradient>' +
+      '<radialGradient id="vig" cx=".5" cy=".45" r=".75"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".65"/></radialGradient></defs>' +
+      '<rect width="800" height="360" fill="url(#sky)"/>' + sc.art() + '<rect width="800" height="360" fill="url(#vig)"/></svg>';
+  }
+
+  /* ------------------------------------------------------------------ *
+   * Potret tokoh (SVG prosedural dari warna & ciri)
+   * ------------------------------------------------------------------ */
+  function shade(hex, amt) {
+    var h = String(hex || '#888888').replace('#', '');
+    if (h.length === 3) h = h.replace(/(.)/g, '$1$1');
+    var num = parseInt(h, 16);
+    var r = Math.max(0, Math.min(255, (num >> 16) + amt));
+    var g = Math.max(0, Math.min(255, ((num >> 8) & 255) + amt));
+    var b = Math.max(0, Math.min(255, (num & 255) + amt));
+    return '#' + ((1 << 24) + (r << 16) + (g << 8) + b).toString(16).slice(1);
+  }
+  function portraitSvg(key) {
+    var c = castOf(key);
+    var look = ' ' + (c.look || '') + ' ';
+    var tone = c.tone || '#9aa4b0';
+    if (key === 'narrator' || look.indexOf(' narrator ') !== -1) {
+      return '<svg viewBox="0 0 120 150" aria-hidden="true"><rect x="22" y="18" width="76" height="100" rx="4" fill="#e9dfc7" opacity=".9"/>' +
+        '<path d="M34 40h52M34 52h52M34 64h40M34 76h52M34 88h30" stroke="#6b5f48" stroke-width="3"/><rect x="62" y="92" width="30" height="16" fill="none" stroke="#b33a2e" stroke-width="2.5" transform="rotate(-8 77 100)"/></svg>';
+    }
+    var skin = look.indexOf(' dark ') !== -1 ? '#8a5f42' : look.indexOf(' pale ') !== -1 ? '#e3c3a2' : '#c08e68';
+    var hairCol = look.indexOf(' grey ') !== -1 ? '#9a9a96' : look.indexOf(' blond ') !== -1 ? '#c9a86a' : '#1e1a17';
+    var cloth = look.indexOf(' uniform ') !== -1 ? '#58613f' : look.indexOf(' suit ') !== -1 ? '#22262e' : tone;
+    var s = '<svg viewBox="0 0 120 150" aria-hidden="true" focusable="false">';
+    // bahu & pakaian
+    s += '<path d="M10 150c2-30 20-44 50-44s48 14 50 44z" fill="' + cloth + '"/>';
+    if (look.indexOf(' suit ') !== -1) s += '<path d="M50 108l10 26 10-26" fill="#f1efe9"/><path d="M58 112h4l2 20h-8z" fill="' + tone + '"/>';
+    if (look.indexOf(' uniform ') !== -1) s += '<path d="M44 110l16 18 16-18" fill="none" stroke="#3d4429" stroke-width="3"/><rect x="22" y="118" width="16" height="6" fill="#c9a24a"/><rect x="82" y="118" width="16" height="6" fill="#c9a24a"/>';
+    if (look.indexOf(' police ') !== -1) s += '<rect x="10" y="118" width="100" height="32" fill="#5b4632" opacity=".5"/><circle cx="84" cy="126" r="4" fill="#c9a24a"/>';
+    // leher
+    s += '<rect x="51" y="88" width="18" height="22" fill="' + shade(skin, -14) + '"/>';
+    // hijab di belakang kepala
+    if (look.indexOf(' hijab ') !== -1) s += '<path d="M28 64c0-26 14-42 32-42s32 16 32 42v26c0 14-14 26-32 30-18-4-32-16-32-30z" fill="' + shade(tone, -30) + '"/>';
+    if (look.indexOf(' long ') !== -1) s += '<path d="M33 56c-4 26-2 44 6 56h42c8-12 10-30 6-56z" fill="' + hairCol + '"/>';
+    // kepala
+    s += '<ellipse cx="60" cy="62" rx="24" ry="28" fill="' + skin + '"/>';
+    // rambut / penutup kepala
+    if (look.indexOf(' hijab ') !== -1) {
+      s += '<path d="M34 58c0-22 12-34 26-34s26 12 26 34c-6-12-16-18-26-18s-20 6-26 18z" fill="' + shade(tone, -30) + '"/>';
+    } else if (look.indexOf(' peci ') !== -1) {
+      s += '<path d="M38 44h44l-2-14H40z" fill="#1b1b1d"/><path d="M38 44c0 6 2 10 4 12M82 44c0 6-2 10-4 12" stroke="' + hairCol + '" stroke-width="5"/>';
+    } else if (look.indexOf(' cap ') !== -1) {
+      s += '<path d="M36 46c2-18 14-24 24-24s22 6 24 24z" fill="' + shade(tone, -40) + '"/><path d="M60 46h34c-2 4-6 6-12 6H60z" fill="' + shade(tone, -55) + '"/>';
+    } else if (look.indexOf(' bald ') !== -1) {
+      s += '<path d="M37 60c0-10 2-16 4-18M83 60c0-10-2-16-4-18" stroke="' + hairCol + '" stroke-width="5" fill="none"/>';
+    } else if (look.indexOf(' bun ') !== -1) {
+      s += '<circle cx="60" cy="28" r="11" fill="' + hairCol + '"/><path d="M35 60c-2-22 10-34 25-34s27 12 25 34c-4-14-14-20-25-20s-21 6-25 20z" fill="' + hairCol + '"/>';
+    } else if (look.indexOf(' long ') !== -1) {
+      s += '<path d="M35 62c-2-24 10-38 25-38s27 14 25 38c-6-16-14-24-25-24s-19 8-25 24z" fill="' + hairCol + '"/>';
+    } else if (look.indexOf(' curly ') !== -1) {
+      s += '<path d="M34 56c-4-20 8-34 26-34s30 14 26 34c-2-4-6-8-10-8 0-6-6-10-16-10s-16 4-16 10c-4 0-8 4-10 8z" fill="' + hairCol + '"/><circle cx="40" cy="40" r="7" fill="' + hairCol + '"/><circle cx="80" cy="40" r="7" fill="' + hairCol + '"/><circle cx="60" cy="30" r="8" fill="' + hairCol + '"/>';
+    } else {
+      s += '<path d="M36 56c-2-20 10-32 24-32s26 12 24 32c-4-10-12-14-24-14s-20 4-24 14z" fill="' + hairCol + '"/>';
+    }
+    // wajah
+    s += '<circle cx="51" cy="64" r="2.4" fill="#1a1410"/><circle cx="69" cy="64" r="2.4" fill="#1a1410"/>';
+    s += '<path d="M53 78q7 4 14 0" stroke="#6b3f2c" stroke-width="2" fill="none" stroke-linecap="round"/>';
+    if (look.indexOf(' glasses ') !== -1) s += '<circle cx="51" cy="64" r="7" fill="none" stroke="#24211d" stroke-width="2"/><circle cx="69" cy="64" r="7" fill="none" stroke="#24211d" stroke-width="2"/><path d="M58 64h4" stroke="#24211d" stroke-width="2"/>';
+    if (look.indexOf(' beard ') !== -1) s += '<path d="M40 70c2 18 10 26 20 26s18-8 20-26c-4 8-10 12-20 12s-16-4-20-12z" fill="' + hairCol + '" opacity=".85"/>';
+    if (look.indexOf(' mustache ') !== -1) s += '<path d="M50 74q10-5 20 0" stroke="' + hairCol + '" stroke-width="3.5" fill="none" stroke-linecap="round"/>';
+    if (look.indexOf(' child ') !== -1) s = s.replace('viewBox="0 0 120 150"', 'viewBox="-10 -14 140 170"');
+    if (look.indexOf(' shadow ') !== -1) s += '<rect width="120" height="150" fill="#05060a" opacity=".55"/><text x="60" y="70" text-anchor="middle" font-size="30" fill="#d8d0bd" opacity=".75" font-family="Georgia,serif">?</text>';
+    return s + '</svg>';
+  }
+
+  /* ------------------------------------------------------------------ *
+   * Elemen DOM
+   * ------------------------------------------------------------------ */
+  var els = {};
+  [
+    'screen-title', 'screen-game', 'screen-end', 'title-lede', 'title-meta', 'title-stats', 'btn-start', 'btn-resume', 'btn-sagas', 'btn-endings',
+    'saga-tree', 'hud-kicker', 'hud-title', 'hud-progress', 'stage', 'scene-art', 'portrait', 'portrait-name', 'nameplate', 'speaker-intro',
+    'dialogue', 'continue-hint', 'choice', 'outcome', 'chapter', 'card-name', 'card-rank', 'card-badge', 'card-unit', 'card-pangkat',
+    'm-integrity', 'm-leadership', 'm-threat', 'v-integrity', 'v-leadership', 'v-threat', 'v-score', 'v-clues', 'v-threads', 'side-tools',
+    'btn-save', 'btn-exit', 'btn-auto', 'btn-sound', 'btn-quick-exit', 'pause', 'pause-card', 'pause-title', 'pause-copy', 'pause-exit', 'pause-resume',
+    'pause-where', 'speed-group', 'modal', 'modal-title', 'modal-tabs', 'modal-body', 'modal-close', 'sheet', 'sheet-title', 'sheet-body', 'sheet-close',
+    'name-modal', 'name-form', 'name-input', 'name-cancel', 'name-saga', 'toast', 'scene-caption'
+  ].forEach(function (id) { els[id.replace(/-([a-z])/g, function (_, c) { return c.toUpperCase(); })] = $(id); });
 
   function showScreen(id) {
-    ['vn-title', 'vn-game', 'vn-end'].forEach(function (screenId) {
-      var el = $(screenId);
-      if (el) el.classList.toggle('is-active', screenId === id);
+    ['screen-title', 'screen-game', 'screen-end'].forEach(function (sid) {
+      var el = $(sid);
+      if (el) el.classList.toggle('is-active', sid === id);
     });
+    document.body.dataset.screen = id.replace('screen-', '');
+  }
+  function sound(name) {
+    if (!window.Sound) return;
+    try { window.Sound.unlock(); if (window.Sound[name]) window.Sound[name](); } catch (e) { /* abaikan */ }
   }
 
-  function setBg(name) {
-    document.body.dataset.bg = name || 'archive';
-  }
-
-  function soundClick() {
-    if (window.Sound) { window.Sound.unlock(); window.Sound.click(); }
-  }
-
+  /* ------------------------------------------------------------------ *
+   * Simpan & muat
+   * ------------------------------------------------------------------ */
   function save() {
     try {
-      localStorage.setItem(saveKey(), JSON.stringify({
-        chapter: state.chapter,
-        score: state.score,
-        integrity: state.integrity,
-        leadership: state.leadership,
-        notes: state.notes,
-        flags: state.flags,
-        visitedMain: state.visitedMain,
-        seenCast: state.seenCast,
-        optionOrders: state.optionOrders,
-        outcomeOption: state.outcomeOption,
-        phase: state.phase,
-        beat: state.beat,
-        decision: state.decision,
-        epi: epiIndex,
-        epiId: epiBeatId,
-        pendingEnding: state.pendingEnding,
-        endingScale: state.endingScale
-      }));
+      var copy = {};
+      for (var k in state) if (Object.prototype.hasOwnProperty.call(state, k)) copy[k] = state[k];
+      copy.log = state.log.slice(-80);
+      localStorage.setItem(storeKey(SAVE_BASE), JSON.stringify(copy));
       return true;
-    } catch (e) {
-      return false;
-    }
+    } catch (e) { return false; }
   }
-
   function loadSave() {
     try {
-      var raw = localStorage.getItem(saveKey());
+      var raw = localStorage.getItem(storeKey(SAVE_BASE));
       if (!raw) return null;
-      var saved = JSON.parse(raw);
-      if (!saved || typeof saved.chapter !== 'number') return null;
-      if (saved.chapter < 0 || saved.chapter >= D.chapters.length) return null;
-      if (!Array.isArray(saved.notes)) saved.notes = [];
-      if (!Array.isArray(saved.flags)) saved.flags = [];
-      if (typeof saved.leadership !== 'number') saved.leadership = 50;
-      if (!Array.isArray(saved.visitedMain)) saved.visitedMain = [];
-      if (!Array.isArray(saved.seenCast)) saved.seenCast = [];
-      if (!saved.optionOrders || typeof saved.optionOrders !== 'object') saved.optionOrders = {};
-      if (typeof saved.outcomeOption !== 'number') saved.outcomeOption = null;
-      return saved;
+      var s = JSON.parse(raw);
+      if (!s || s.v !== 3 || !byId[s.chapter]) return null;
+      var base = freshState(s.startSaga || 1, s.name);
+      for (var k in base) if (Object.prototype.hasOwnProperty.call(base, k) && s[k] == null) s[k] = base[k];
+      if (!Array.isArray(s.flags)) s.flags = [];
+      if (!Array.isArray(s.notes)) s.notes = [];
+      if (!Array.isArray(s.visited)) s.visited = [];
+      if (!Array.isArray(s.log)) s.log = [];
+      if (typeof s.optionOrders !== 'object' || !s.optionOrders) s.optionOrders = {};
+      if (s.pendingEnding && !endingById[s.pendingEnding]) s.pendingEnding = null;
+      return s;
     } catch (e) { return null; }
   }
-
-  function clearSave() {
-    try { localStorage.removeItem(saveKey()); } catch (e) { /* abaikan */ }
+  function clearSave() { try { localStorage.removeItem(storeKey(SAVE_BASE)); } catch (e) { /* abaikan */ } }
+  function loadMeta() {
+    try {
+      var m = JSON.parse(localStorage.getItem(storeKey(META_BASE)) || 'null');
+      if (m && Array.isArray(m.endings) && Array.isArray(m.sagas)) return m;
+    } catch (e) { /* abaikan */ }
+    return { endings: [], sagas: [1], best: 0, runs: 0 };
   }
-
-  function clearAuto() {
-    clearTimeout(autoTimer);
-    autoTimer = null;
+  function saveMeta(m) { try { localStorage.setItem(storeKey(META_BASE), JSON.stringify(m)); } catch (e) { /* abaikan */ } }
+  function unlockSaga(n) {
+    var m = loadMeta();
+    if (m.sagas.indexOf(n) === -1) { m.sagas.push(n); m.sagas.sort(function (a, b) { return a - b; }); saveMeta(m); }
   }
+  function loadSettings() {
+    try {
+      var s = JSON.parse(localStorage.getItem(SETTINGS_KEY) || 'null');
+      if (s && typeof s.speed === 'string') return s;
+    } catch (e) { /* abaikan */ }
+    return { speed: 'normal' };
+  }
+  function saveSettings() { try { localStorage.setItem(SETTINGS_KEY, JSON.stringify(settings)); } catch (e) { /* abaikan */ } }
 
+  /* ------------------------------------------------------------------ *
+   * Auto-play & mesin ketik
+   * ------------------------------------------------------------------ */
+  function clearAuto() { clearTimeout(autoTimer); autoTimer = null; }
   function overlayOpen() {
-    return !els.pause.hidden || !els.modal.hidden;
+    return (els.pause && !els.pause.hidden) || (els.modal && !els.modal.hidden) || (els.sheet && !els.sheet.hidden) || (els.nameModal && !els.nameModal.hidden);
   }
-
   function scheduleAuto() {
     clearAuto();
-    if (!autoEnabled || overlayOpen() || (state.phase !== 'dialogue' && state.phase !== 'epilogue') || typing) return;
+    if (!autoEnabled || overlayOpen() || typing || (state.phase !== 'dialogue' && state.phase !== 'epilogue')) return;
     autoTimer = setTimeout(function () {
       if (autoEnabled && !overlayOpen() && (state.phase === 'dialogue' || state.phase === 'epilogue')) advance();
-    }, 1500);
+    }, Math.max(1400, Math.min(4200, fullText.length * 28)));
   }
-
-  function setAuto(enabled) {
-    autoEnabled = !!enabled;
+  function setAuto(on) {
+    autoEnabled = !!on;
     clearAuto();
-    if (els.autoBtn) {
-      els.autoBtn.classList.toggle('is-on', autoEnabled);
-      els.autoBtn.setAttribute('aria-pressed', autoEnabled ? 'true' : 'false');
+    if (els.btnAuto) {
+      els.btnAuto.classList.toggle('is-on', autoEnabled);
+      els.btnAuto.setAttribute('aria-pressed', autoEnabled ? 'true' : 'false');
     }
-    if (autoEnabled && (state.phase === 'dialogue' || state.phase === 'epilogue')) {
-      if (typing) finishTyping();
-      else scheduleAuto();
-    }
+    if (autoEnabled && (state.phase === 'dialogue' || state.phase === 'epilogue')) { if (typing) finishTyping(); else scheduleAuto(); }
   }
-
-  function pushLog(who, text) {
-    if (!text) return;
-    state.log.push({ who: who, text: text });
-    if (state.log.length > 120) state.log.shift();
-  }
-
-  function badgeKindFor(echelon) {
-    var e = (echelon || '').toLowerCase();
-    if (e.indexOf('wakil jaksa agung') !== -1) return 'wakil';
-    if (e.indexOf('jaksa agung republik') !== -1) return 'agung';
-    if (e.indexOf('pelaksana tugas kepala kejaksaan tinggi') !== -1 || e.indexOf('plt. kajati') !== -1) return 'plt_kajati';
-    if (e.indexOf('kepala kejaksaan tinggi') !== -1 || e.indexOf('kajati') !== -1) return 'kajati';
-    if (e.indexOf('direktur') !== -1) return 'direktur';
-    if (e.indexOf('jaksa agung muda') !== -1) return 'jam';
-    if (e.indexOf('pelaksana tugas jam') !== -1 || e.indexOf('plt. jam') !== -1) return 'plt_jam';
-    if (e.indexOf('pelaksana tugas kepala kejaksaan negeri') !== -1 || e.indexOf('plt. kepala kejaksaan negeri') !== -1) return 'plt_kajari';
-    if (e.indexOf('kepala kejaksaan negeri') !== -1) return 'kajari';
-    if (e.indexOf('asisten pidana khusus') !== -1) return 'asisten';
-    if (e.indexOf('koordinator reformasi') !== -1) return 'koordinator_kejagung';
-    if (e.indexOf('calon jam') !== -1) return 'calon_jam';
-    if (e.indexOf('koordinator tim pidsus') !== -1) return 'koordinator_tim';
-    if (e.indexOf('kepala seksi') !== -1) return 'kasi';
-    if (e.indexOf('jaksa utama pratama') !== -1) return 'jaksa_utama_pratama';
-    if (e.indexOf('jaksa utama muda') !== -1) return 'jaksa_utama_muda';
-    if (e.indexOf('jaksa utama madya') !== -1) return 'jaksa_utama_madya';
-    if (e.indexOf('jaksa utama') !== -1) return 'jaksa_utama';
-    if (e.indexOf('jaksa madya') !== -1) return 'jaksa_madya';
-    if (e.indexOf('jaksa fungsional senior') !== -1) return 'jaksa_muda';
-    if (e.indexOf('jaksa fungsional') !== -1 || e.indexOf('jaksa pratama') !== -1) return 'jaksa_pratama';
-    if (e.indexOf('ajun jaksa') !== -1) return 'ajun';
-    return 'jaksa_pratama';
-  }
-  function badgeSpecFor(echelon) {
-    var kind = badgeKindFor(echelon);
-    if (kind === 'ajun') return { bars: 2 };
-    if (kind === 'jaksa_pratama') return { bars: 3 };
-    if (kind === 'jaksa_muda') return { flowers: 1 };
-    if (kind === 'jaksa_madya') return { flowers: 2 };
-    if (kind === 'jaksa_utama_pratama') return { flowers: 3 };
-    if (kind === 'jaksa_utama_muda') return { stars: 1 };
-    if (kind === 'jaksa_utama_madya') return { stars: 2 };
-    if (kind === 'jaksa_utama') return { stars: 3 };
-    if (kind === 'kasi') return { flowers: 1 };
-    if (kind === 'koordinator_tim') return { flowers: 2 };
-    if (kind === 'asisten') return { flowers: 3 };
-    if (kind === 'koordinator_kejagung') return { stars: 1 };
-    if (kind === 'calon_jam') return { stars: 1 };
-    if (kind === 'direktur') return { stars: 2 };
-    if (kind === 'plt_jam') return { stars: 2 };
-    if (kind === 'jam') return { stars: 3 };
-    if (kind === 'plt_kajari') return { flowers: 1, laurel: true, box: true };
-    if (kind === 'kajari') return { flowers: 3, laurel: true, box: true };
-    if (kind === 'plt_kajati') return { stars: 1, laurel: true, box: true };
-    if (kind === 'kajati') return { stars: 2, laurel: true, box: true };
-    if (kind === 'wakil') return { stars: 3, laurel: true, box: true };
-    if (kind === 'agung') return { flowers: 4, laurel: true };
-    return { bars: 3 };
-  }
-  function badgeLabelFor(echelon) {
-    var spec = badgeSpecFor(echelon);
-    var parts = [];
-    if (spec.bars) parts.push(spec.bars + ' balok emas');
-    if (spec.flowers) parts.push(spec.flowers + ' melati');
-    if (spec.stars) parts.push(spec.stars + ' bintang');
-    if (spec.laurel) parts.push('laurel');
-    if (spec.box) parts.push('kotak merah');
-    return parts.join(' + ');
-  }
-  function redBox(x, y, w, h) {
-    return '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" fill="none" stroke="#c45a4f" stroke-width="1.8" stroke-linejoin="round"/>';
-  }
-  function flowerStack(n, withLaurel, withBox) {
-    var body = '';
-    if (n === 1) body = flowerAt(20, 28, 7);
-    else if (n === 2) body = flowerAt(20, 20, 5.5) + flowerAt(20, 36, 5.5);
-    else if (n === 3) body = flowerAt(20, 15, 4.6) + flowerAt(20, 27, 4.6) + flowerAt(20, 39, 4.6);
-    else body = flowerAt(14, 21, 4.6) + flowerAt(26, 21, 4.6) + flowerAt(14, 33, 4.6) + flowerAt(26, 33, 4.6);
-    if (withLaurel) body += laurel();
-    if (withBox) body += redBox(11, n >= 3 ? 8 : n === 2 ? 10 : 18, 18, n >= 3 ? 38 : n === 2 ? 34 : 20);
-    return body;
-  }
-  function starStack(n, withLaurel, withBox) {
-    var body = '';
-    if (n === 1) body = starAt(20, 28, 7.5);
-    else if (n === 2) body = starAt(20, 19, 6) + starAt(20, 35, 6);
-    else body = starAt(20, 15, 5.2) + starAt(20, 27, 5.2) + starAt(20, 39, 5.2);
-    if (withLaurel) body += laurel();
-    if (withBox) body += redBox(11, n >= 3 ? 8 : n === 2 ? 10 : 18, 18, n >= 3 ? 38 : n === 2 ? 32 : 20);
-    return body;
-  }
-  function barStack(n) {
-    var ys = n === 1 ? [27] : n === 2 ? [23, 29] : [19, 25, 31];
-    return ys.map(function (y) {
-      return '<rect x="10" y="' + y + '" width="20" height="3.4" rx="1.2" fill="#d9b96f" stroke="#f1dda6" stroke-width="0.45"/>';
-    }).join('');
-  }
-  function flowerAt(cx, cy, r) {
-    var p = r * 0.58;
-    return '<g fill="#d9b96f" stroke="#f1dda6" stroke-width="0.55">' +
-      '<circle cx="' + cx + '" cy="' + (cy - r * 0.62) + '" r="' + p + '"/>' +
-      '<circle cx="' + (cx - r * 0.54) + '" cy="' + (cy + r * 0.38) + '" r="' + p + '"/>' +
-      '<circle cx="' + (cx + r * 0.54) + '" cy="' + (cy + r * 0.38) + '" r="' + p + '"/>' +
-      '<circle cx="' + cx + '" cy="' + cy + '" r="' + (r * 0.32) + '" fill="#f5e3b0"/>' +
-    '</g>';
-  }
-  function starAt(cx, cy, r) {
-    var points = [];
-    for (var i = 0; i < 10; i += 1) {
-      var angle = -Math.PI / 2 + i * Math.PI / 5;
-      var radius = i % 2 ? r * 0.45 : r;
-      points.push((cx + Math.cos(angle) * radius).toFixed(1) + ',' + (cy + Math.sin(angle) * radius).toFixed(1));
-    }
-    return '<polygon points="' + points.join(' ') + '" fill="#d9b96f" stroke="#f1dda6" stroke-width="0.6"/>';
-  }
-  function laurel() {
-    return '<path d="M8 41c-3-7-3-15 2-22M32 41c3-7 3-15-2-22" fill="none" stroke="#b89455" stroke-width="1.4"/>' +
-      '<path d="M9 33l-4 1M9 28l-4 1M10 23l-3 2M31 33l4 1M31 28l4 1M30 23l3 2" stroke="#b89455" stroke-width="1.1"/>';
-  }
-  function shortRankFor(echelon) {
-    var e = echelon || '';
-    if (e.indexOf('Wakil Jaksa Agung') !== -1) return 'Wakil Jaksa Agung';
-    if (e.indexOf('Jaksa Agung Republik') !== -1) return 'Jaksa Agung';
-    if (e.indexOf('Pelaksana Tugas Kepala Kejaksaan Tinggi') !== -1 || e.indexOf('Plt. Kajati') !== -1) return 'Plt. Kajati';
-    if (e.indexOf('Kepala Kejaksaan Tinggi') !== -1 || e.indexOf('Kajati') !== -1) return 'Kajati';
-    if (e.indexOf('Direktur') !== -1) return 'Direktur';
-    if (e.indexOf('Pelaksana Tugas Kepala Kejaksaan Negeri') !== -1) return 'Plt. Kajari';
-    if (e.indexOf('Kepala Kejaksaan Negeri') !== -1) return 'Kajari';
-    if (e.indexOf('Asisten Pidana Khusus') !== -1) return 'Asisten Pidsus';
-    if (e.indexOf('Koordinator Tim Pidsus') !== -1) return 'Koordinator Pidsus';
-    if (e.indexOf('Koordinator Reformasi') !== -1) return 'Koordinator Reformasi';
-    if (e.indexOf('Calon JAM') !== -1) return 'Calon JAM';
-    if (e.indexOf('Pelaksana Tugas JAM') !== -1) return 'Plt. JAM';
-    if (e.indexOf('Jaksa Agung Muda Pengawasan') !== -1) return 'JAM Pengawasan';
-    if (e.indexOf('Jaksa Agung Muda Pembinaan') !== -1) return 'JAM Pembinaan';
-    if (e.indexOf('Jaksa Agung Muda Intelijen') !== -1) return 'JAM Intelijen';
-    if (e.indexOf('Jaksa Agung Muda Pidana Khusus') !== -1) return 'JAM Pidsus';
-    if (e.indexOf('Jaksa Agung Muda Pidana Umum') !== -1) return 'JAM Pidum';
-    if (e.indexOf('Kepala Seksi') !== -1) return 'Kasi';
-    if (e.indexOf('Jaksa Utama Pratama') !== -1) return 'Jaksa Utama Pratama';
-    if (e.indexOf('Jaksa Madya') !== -1) return 'Jaksa Madya';
-    if (e.indexOf('Jaksa Pratama') !== -1) return 'Jaksa Pratama';
-    return e.split('·')[0].trim() || 'Jaksa';
-  }
-  function rankBadgeSvg(echelon) {
-    var spec = badgeSpecFor(echelon);
-    var body = '';
-    if (spec.bars) body = barStack(spec.bars);
-    else if (spec.flowers) body = flowerStack(spec.flowers, spec.laurel, spec.box);
-    else if (spec.stars) body = starStack(spec.stars, spec.laurel, spec.box);
-    else body = barStack(3);
-    return '<svg viewBox="0 0 40 52" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">' +
-      '<path d="M5 2h30l4 7v33l-4 6H5l-4-6V9z" fill="#15120e" stroke="#c9aa6a" stroke-width="1.4"/>' +
-      '<path d="M8 5h24l3 5v31l-3 5H8l-3-5V10z" fill="none" stroke="rgba(201,170,106,.35)" stroke-width="1"/>' +
-      '<circle cx="20" cy="9.5" r="2" fill="#c9aa6a"/>' + body +
-    '</svg>';
-  }
-
-  function updateHud() {
-    var epilogue = state.phase === 'epilogue';
-    var ch = D.chapters[state.chapter] || D.chapters[0];
-    var main = mainChapters();
-    var currentIndex = epilogue ? main.length - 1 : mainIndexById(currentMainId());
-    var actLabel = D.acts && ch.act && D.acts[ch.act - 1] ? 'Akta ' + pad(ch.act) + ' · ' : '';
-    els.chapterLabel.textContent = epilogue ? 'Epilog' : ch.branch ? actLabel + 'Cabang · Setelah Bab ' + pad(mainNumber(ch.after || 1)) : actLabel + 'Bab ' + pad(mainNumber(ch.id));
-    els.chapterTitle.textContent = epilogue ? D.epilogue.title : ch.title;
-    var rank = ch.echelon || '';
-    if (els.rank) {
-      els.rank.textContent = rank ? 'Jabatan: ' + rank : 'Jabatan: —';
-      els.rank.title = rank;
-    }
-    if (els.rankBadge) {
-      els.rankBadge.innerHTML = rank ? rankBadgeSvg(rank) : '';
-      els.rankBadge.title = rank ? 'Simbol pangkat: ' + badgeLabelFor(rank) + ' — ' + rank : '';
-    }
-    els.score.textContent = state.score;
-    els.integrity.textContent = state.integrity;
-    if (els.leadership) els.leadership.textContent = state.leadership;
-    var dotKey = currentIndex + ':' + (epilogue ? 'epi' : 'main');
-    if (dotKey !== lastDotKey) {
-      lastDotKey = dotKey;
-      var dotWindow = 41;
-      var dotStart = Math.max(0, Math.min(currentIndex - Math.floor(dotWindow / 2), main.length - dotWindow));
-      els.dots.innerHTML = main.slice(dotStart, dotStart + dotWindow).map(function (_, j) {
-        var i = dotStart + j;
-        var cls = epilogue || i < currentIndex ? 'is-done' : i === currentIndex ? 'is-current' : '';
-        return '<i class="' + cls + '" aria-hidden="true"></i>';
-      }).join('');
-      els.dots.title = 'Bab ' + (currentIndex + 1) + ' dari ' + main.length;
-    }
-  }
-
-  function nameplateFor(who) {
-    var cast = castOf(who);
-    var label = cast.label || cast.role;
-    var ch = D.chapters[state.chapter];
-    var rank = shortRankFor(ch && ch.echelon ? ch.echelon : '');
-    var text = who === 'narrator' ? '' : who === 'you' ? 'Kamu (' + rank + ')' : cast.name + ' (' + label + ')';
-    els.nameplate.textContent = text;
-    els.nameplate.classList.toggle('is-narration', who === 'narrator');
-    if (who === 'narrator') els.nameplate.setAttribute('aria-label', 'Narasi');
-    else els.nameplate.removeAttribute('aria-label');
-    return cast;
-  }
-
-  function renderPortrait(who) {
-    var cast = castOf(who);
-    if (who === lastSpeaker) {
-      nameplateFor(who);
-      if (els.speakerIntro) {
-        els.speakerIntro.hidden = true;
-        els.speakerIntro.textContent = '';
-      }
-      return;
-    }
-    lastSpeaker = who;
-    els.portrait.dataset.tone = cast.tone || 'narrator';
-    els.portrait.innerHTML =
-      '<span class="vn-initials">' + cast.initials + '</span>' +
-      '<span class="vn-portrait-role">' + cast.role + '</span>';
-    nameplateFor(who);
-    if (els.speakerIntro) {
-      var showIntro = who !== 'narrator' && who !== 'you' && cast.intro && state.seenCast.indexOf(who) === -1;
-      els.speakerIntro.hidden = !showIntro;
-      els.speakerIntro.textContent = showIntro ? cast.intro : '';
-      if (showIntro) state.seenCast.push(who);
-    }
-  }
-
   function typeText(text) {
     clearInterval(typeTimer);
     fullText = text || '';
-    if (!fullText) {
+    var speed = settings.speed === 'instan' ? 0 : settings.speed === 'cepat' ? 7 : 17;
+    if (!fullText || !speed) {
       typing = false;
-      els.dialogue.textContent = '';
+      els.dialogue.textContent = fullText;
       els.dialogue.classList.remove('is-typing');
       scheduleAuto();
       return;
     }
     typing = true;
     els.dialogue.classList.add('is-typing');
-    els.dialogue.textContent = fullText.slice(0, 1);
-    var i = 1;
+    var i = 0;
+    els.dialogue.textContent = '';
     typeTimer = setInterval(function () {
-      i += 1;
+      i += 2;
       els.dialogue.textContent = fullText.slice(0, i);
-      if (i >= fullText.length) {
-        clearInterval(typeTimer);
-        typing = false;
-        els.dialogue.classList.remove('is-typing');
-        scheduleAuto();
-      }
-    }, 18);
+      if (i >= fullText.length) finishTyping();
+    }, speed);
   }
-
   function finishTyping() {
     clearInterval(typeTimer);
     els.dialogue.textContent = fullText;
@@ -594,720 +596,890 @@
     typing = false;
     scheduleAuto();
   }
+  function pushLog(kind, who, text) {
+    if (!text) return;
+    state.log.push({ k: kind, w: who, t: text });
+    if (state.log.length > 160) state.log.shift();
+  }
 
-  function renderBeat() {
-    var ch = D.chapters[state.chapter];
-    var beats = beatsOf(ch);
-    var beat = beats[state.beat] || beats[beats.length - 1];
-    state.phase = 'dialogue';
-    state.outcomeOption = null;
+  /* ------------------------------------------------------------------ *
+   * HUD
+   * ------------------------------------------------------------------ */
+  function setMeter(bar, val, value) {
+    if (bar) bar.style.setProperty('--v', Math.max(0, Math.min(100, value)) + '%');
+    if (val) val.textContent = value;
+  }
+  function visibleLinks() {
+    var visibleNode = {};
+    (D.nodes || []).forEach(function (n) { if (check(n.if)) visibleNode[n.id] = true; });
+    return (D.links || []).filter(function (l) { return visibleNode[l.from] && visibleNode[l.to] && check(l.if); });
+  }
+  function cluesOwned() { return state.flags.filter(isClue); }
+  function updateHud() {
+    var ch = chapter();
+    var act = actOf(ch);
+    var saga = sagaOf(ch);
+    var epilogue = state.phase === 'epilogue';
+    document.body.dataset.phase = state.phase || '';
+    if (els.hudKicker) {
+      els.hudKicker.textContent = epilogue ? 'Epilog' :
+        'Saga ' + roman(saga.number) + ' · Akta ' + pad(act.number) + ' · ' + (ch.branch ? 'Cabang' : 'Bab ' + pad(mainNumber(ch.id), 3));
+    }
+    if (els.hudTitle) els.hudTitle.textContent = epilogue ? (endingById[state.pendingEnding] || {}).name || 'Epilog' : ch.title;
+    if (els.hudProgress) {
+      var ids = actMain[act.number] || [];
+      var curMain = ch.branch ? ch.after : ch.id;
+      var pos = ids.indexOf(curMain);
+      els.hudProgress.innerHTML = ids.map(function (id, i) {
+        var cls = epilogue || i < pos ? 'is-done' : i === pos ? 'is-current' : '';
+        return '<i class="' + cls + '"></i>';
+      }).join('');
+      els.hudProgress.title = 'Akta ' + act.number + ': ' + act.title + ' — bab ' + (pos + 1) + ' dari ' + ids.length;
+    }
+    var rank = currentRank();
+    var rp = rankParts(rank);
+    if (els.cardName) els.cardName.textContent = state.name;
+    if (els.cardRank) els.cardRank.textContent = rp.jabatan;
+    if (els.cardPangkat) els.cardPangkat.textContent = rp.pangkat;
+    if (els.cardUnit) els.cardUnit.textContent = rp.satker;
+    if (els.cardBadge) { els.cardBadge.innerHTML = badgeSvg(rank); els.cardBadge.title = 'Lambang pangkat (disederhanakan): ' + badgeLabel(rank); }
+    setMeter(els.mIntegrity, els.vIntegrity, state.integrity);
+    setMeter(els.mLeadership, els.vLeadership, state.leadership);
+    setMeter(els.mThreat, els.vThreat, state.threat);
+    document.body.classList.toggle('is-danger', state.threat >= 70);
+    if (els.vScore) els.vScore.textContent = state.score;
+    if (els.vClues) els.vClues.textContent = cluesOwned().length;
+    if (els.vThreads) els.vThreads.textContent = visibleLinks().length;
+  }
+  function roman(n) { return ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'][n] || String(n); }
+
+  function setScene(bg, caption) {
+    document.body.dataset.bg = bg || 'office';
+    if (els.sceneArt && els.sceneArt.dataset.bg !== bg) {
+      els.sceneArt.dataset.bg = bg;
+      els.sceneArt.innerHTML = sceneSvg(bg);
+    }
+    if (els.sceneCaption) els.sceneCaption.textContent = caption || '';
+  }
+  function renderSpeaker(who) {
+    var c = castOf(who);
+    if (who !== lastSpeaker) {
+      lastSpeaker = who;
+      els.portrait.dataset.who = who;
+      els.portrait.style.setProperty('--tone', c.tone || '#8e8578');
+      els.portrait.innerHTML = portraitSvg(who);
+      els.portrait.classList.remove('is-enter');
+      void els.portrait.offsetWidth;
+      els.portrait.classList.add('is-enter');
+      if (els.speakerIntro) {
+        var seen = state.seenCast || (state.seenCast = []);
+        var show = who !== 'narrator' && who !== 'you' && c.intro && seen.indexOf(who) === -1;
+        els.speakerIntro.hidden = !show;
+        els.speakerIntro.textContent = show ? plain(c.intro) : '';
+        if (show) seen.push(who);
+      }
+    } else if (els.speakerIntro) {
+      els.speakerIntro.hidden = true;
+    }
+    var narr = who === 'narrator';
+    els.nameplate.classList.toggle('is-narration', narr);
+    els.nameplate.style.setProperty('--tone', c.tone || '#8e8578');
+    els.nameplate.innerHTML = narr ? '<span>Narasi</span>' :
+      '<strong>' + esc(who === 'you' ? state.name : c.name) + '</strong><span>' + esc(who === 'you' ? shortRank(currentRank()) : (c.label || c.role)) + '</span>';
+    if (els.portraitName) els.portraitName.textContent = narr ? '' : (who === 'you' ? state.name : c.name);
+    document.body.dataset.speaker = narr ? 'narrator' : who === 'you' ? 'you' : 'other';
+  }
+
+  /* ------------------------------------------------------------------ *
+   * Alur bab
+   * ------------------------------------------------------------------ */
+  function showChapterCard() {
+    var ch = chapter();
+    var act = actOf(ch);
+    var saga = sagaOf(ch);
+    state.phase = 'chapter';
+    state.beat = 0;
+    state.decision = 0;
+    state.outcome = null;
     clearAuto();
+    setScene(ch.bg, ch.place);
+    els.stage.hidden = true;
+    els.choice.hidden = true;
+    els.outcome.hidden = true;
+    els.chapter.hidden = false;
+    var firstOfAct = !ch.branch && actMain[act.number] && actMain[act.number][0] === ch.id;
+    var firstOfSaga = sagaStartIds[ch.id] != null;
+    var rank = currentRank();
+    els.chapter.innerHTML =
+      '<article class="dossier' + (ch.branch ? ' is-branch' : '') + (firstOfSaga ? ' is-saga' : '') + '">' +
+        '<header class="dossier-head">' +
+          '<p class="dossier-kicker">Saga ' + roman(saga.number) + ' · ' + esc(saga.title) + '</p>' +
+          '<p class="dossier-no">' + (ch.branch ? 'Cabang · setelah Bab ' + pad(mainNumber(ch.after), 3) : 'Berkas No. ' + pad(ch.id, 4) + ' · Bab ' + pad(mainNumber(ch.id), 3) + ' dari ' + pad(main.length, 3)) + '</p>' +
+        '</header>' +
+        (firstOfSaga ? '<p class="dossier-saga-blurb">' + esc(saga.blurb) + '</p>' : '') +
+        (firstOfAct || firstOfSaga ? '<p class="dossier-act">Akta ' + pad(act.number) + ' — ' + esc(act.title) + (act.motif ? '<small>' + esc(act.motif) + '</small>' : '') + '</p>' : '<p class="dossier-act is-quiet">Akta ' + pad(act.number) + ' — ' + esc(act.title) + '</p>') +
+        (ch.branch ? '<p class="dossier-stamp is-branch">Cabang</p>' : '<p class="dossier-stamp">' + esc(saga.difficulty || act.difficulty || '') + '</p>') +
+        '<h2>' + fmt(ch.title) + '</h2>' +
+        '<dl class="dossier-meta">' +
+          '<div><dt>Lokasi</dt><dd>' + fmt(ch.place) + '</dd></div>' +
+          '<div><dt>Waktu</dt><dd>' + fmt(ch.time) + '</dd></div>' +
+          '<div><dt>Jabatan</dt><dd class="with-badge"><i class="mini-badge">' + badgeSvg(rank) + '</i>' + esc(rank) + '</dd></div>' +
+          '<div><dt>Fokus hukum</dt><dd>' + fmt(ch.focus) + '</dd></div>' +
+          (ch.puzzle ? '<div class="is-puzzle"><dt>Teka-teki</dt><dd>' + fmt(ch.puzzle) + '</dd></div>' : '') +
+          (!ch.branch && firstOfAct && act.promote ? '<div><dt>Jenjang berikutnya</dt><dd>' + esc(act.promote) + '</dd></div>' : '') +
+        '</dl>' +
+        (ch.branch ? '<p class="dossier-note">Cabang bisa kembali ke alur utama, bercabang lagi, atau berakhir lebih cepat.</p>' : '') +
+        '<button class="btn btn-gold" id="btn-begin" type="button">Buka ' + (ch.branch ? 'Cabang' : 'Berkas') + '</button>' +
+      '</article>';
+    $('btn-begin').onclick = function () { sound('flip'); beginChapter(); };
+    updateHud();
+    save();
+    try { $('btn-begin').focus({ preventScroll: true }); } catch (e) { /* abaikan */ }
+  }
+  function beginChapter() {
+    var ch = chapter();
+    if (state.visited.indexOf(ch.id) === -1) state.visited.push(ch.id);
+    if (sagaStartIds[ch.id] != null) unlockSaga(sagaStartIds[ch.id]);
     els.chapter.hidden = true;
     els.stage.hidden = false;
+    state.beat = 0;
+    lastSpeaker = null;
+    renderBeat();
+  }
+  function renderBeat() {
+    var ch = chapter();
+    var beats = beatsOf(ch);
+    if (!beats.length) { showChoice(); return; }
+    if (state.beat >= beats.length) state.beat = beats.length - 1;
+    var beat = beats[state.beat];
+    state.phase = 'dialogue';
+    state.outcome = null;
+    clearAuto();
+    els.stage.hidden = false;
+    els.chapter.hidden = true;
     els.choice.hidden = true;
     els.outcome.hidden = true;
     els.continueHint.hidden = false;
-    renderPortrait(beat.who);
-    typeText(beat.text);
-    pushLog(beat.who, beat.text);
+    renderSpeaker(beat.who);
+    typeText(plain(beat.text));
+    pushLog('beat', beat.who, plain(beat.text));
     updateHud();
     save();
   }
-
   function advance() {
     if (overlayOpen()) return;
     clearAuto();
     if (state.phase === 'epilogue') {
       if (typing) { finishTyping(); return; }
-      if (epiIndex < epilogueBeats().length - 1) {
-        epiIndex += 1;
-        renderEpiBeat();
-        return;
-      }
-      endGame(state.pendingEnding);
-      state.pendingEnding = null;
+      var eb = epilogueBeats();
+      if (state.epi < eb.length - 1) { state.epi += 1; renderEpiBeat(); return; }
+      showEnd();
       return;
     }
     if (state.phase !== 'dialogue') return;
     if (typing) { finishTyping(); return; }
-    var ch = D.chapters[state.chapter];
-    if (state.beat < beatsOf(ch).length - 1) {
-      state.beat += 1;
-      renderBeat();
-      return;
-    }
+    var ch = chapter();
+    if (state.beat < beatsOf(ch).length - 1) { state.beat += 1; renderBeat(); return; }
+    if (!choicesOf(ch).length) { leaveChapter(null); return; }
     showChoice();
   }
 
+  function optionCondBadges(opt) {
+    var out = [];
+    var c = opt.if;
+    if (!c) return out;
+    (c.all || []).forEach(function (f) { if (isClue(f)) out.push('Bukti: ' + D.clues[f].name); });
+    if (c.min && c.min.I != null) out.push('Integritas ≥ ' + c.min.I);
+    if (c.min && c.min.L != null) out.push('Kepemimpinan ≥ ' + c.min.L);
+    if (c.min && c.min.T != null) out.push('Ancaman ≥ ' + c.min.T);
+    return out;
+  }
   function showChoice() {
-    var ch = D.chapters[state.chapter];
+    var ch = chapter();
     var choices = choicesOf(ch);
-    var choice = currentChoice();
+    var choice = choices[state.decision];
+    if (!choice) { leaveChapter(null); return; }
     state.phase = 'choice';
-    state.outcomeOption = null;
+    state.outcome = null;
     setAuto(false);
     els.stage.hidden = false;
     els.chapter.hidden = true;
-    els.continueHint.hidden = true;
     els.outcome.hidden = true;
-    renderPortrait('you');
-    els.nameplate.textContent = 'Pilihan';
-    els.nameplate.classList.remove('is-narration');
-    els.nameplate.removeAttribute('aria-label');
+    els.continueHint.hidden = true;
+    renderSpeaker('you');
     els.dialogue.classList.remove('is-typing');
-    els.dialogue.innerHTML = '<p class="vn-prompt">' + choice.prompt + '</p>';
-    els.choice.hidden = false;
-    save();
-    var options = choice.options.map(function (opt, i) {
-      return { opt: opt, index: i };
-    }).filter(function (item) { return allowed(item.opt); });
-    if (!options.length) {
-      options = choice.options.map(function (opt, i) { return { opt: opt, index: i }; });
+    els.dialogue.innerHTML = '<span class="prompt">' + fmt(choice.prompt) + '</span>';
+    var visible = [];
+    var locked = [];
+    choice.options.forEach(function (opt, i) {
+      if (check(opt.if)) visible.push(i);
+      else if (lockedByClueOnly(opt.if)) locked.push(i);
+    });
+    var key = ch.id + ':' + state.decision;
+    var order = state.optionOrders[key];
+    var valid = order && order.length === visible.length && order.every(function (i) { return visible.indexOf(i) !== -1; });
+    if (!valid) {
+      order = visible.slice();
+      for (var j = order.length - 1; j > 0; j -= 1) { var r = Math.floor(Math.random() * (j + 1)); var t = order[j]; order[j] = order[r]; order[r] = t; }
+      state.optionOrders[key] = order;
     }
-    var order = optionOrderFor(ch, choice, options);
-    var byIndex = {};
-    options.forEach(function (item) { byIndex[item.index] = item; });
     els.choice.innerHTML =
-      '<p class="vn-choice-label">' +
-        (choices.length > 1 ? 'Keputusan ' + (state.decision + 1) + ' dari ' + choices.length : 'Pilih satu keputusan') +
-        ' · urutan diacak' +
-      '</p>' +
-      '<div class="vn-options">' +
-        order.map(function (index, position) {
-          var item = byIndex[index];
-          return '<button class="vn-option" type="button" data-choice="' + item.index + '">' +
-            '<b>' + (position + 1) + '</b><span>' + item.opt.label + '</span>' +
-          '</button>';
+      '<p class="choice-label">' + (choices.length > 1 ? 'Keputusan ' + (state.decision + 1) + ' dari ' + choices.length : 'Keputusan') + '<span>urutan diacak</span></p>' +
+      '<div class="options">' +
+        order.map(function (i, pos) {
+          var opt = choice.options[i];
+          var badges = optionCondBadges(opt);
+          return '<button class="option" type="button" data-choice="' + i + '"><b>' + (pos + 1) + '</b><span>' + fmt(opt.label) +
+            (badges.length ? '<em class="option-badges">' + badges.map(esc).join(' · ') + '</em>' : '') + '</span></button>';
+        }).join('') +
+        locked.map(function () {
+          return '<div class="option is-locked" aria-disabled="true"><b>?</b><span>Terkunci — butuh bukti yang belum kamu temukan di bab sebelumnya.</span></div>';
         }).join('') +
       '</div>';
+    els.choice.hidden = false;
     Array.prototype.forEach.call(els.choice.querySelectorAll('[data-choice]'), function (btn) {
-      btn.addEventListener('click', function () {
-        choose(parseInt(btn.dataset.choice, 10));
-      });
+      btn.addEventListener('click', function () { choose(parseInt(btn.dataset.choice, 10)); });
     });
-    pushLog('choice', choice.prompt);
+    pushLog('choice', 'you', plain(choice.prompt));
     updateHud();
+    save();
+    scrollIntoViewSoft(els.choice);
   }
-
+  function scrollIntoViewSoft(el) {
+    if (!el || window.innerWidth > 980) return;
+    try { el.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); } catch (e) { /* abaikan */ }
+  }
   function choose(index) {
     if (state.phase !== 'choice') return;
-    var ch = D.chapters[state.chapter];
-    var choice = currentChoice();
-    var opt = choice.options[index];
-    if (!opt || !allowed(opt)) return;
-    soundClick();
-    if (window.Sound) {
-      if (opt.points >= 80) window.Sound.correct();
-      else window.Sound.wrong();
-    }
-    state.score += opt.points;
-    state.endingScale = opt.endingScale != null ? opt.endingScale : null;
-    state.integrity = Math.max(0, Math.min(100, state.integrity + (opt.integrity || 0)));
-    state.leadership = Math.max(0, Math.min(100, state.leadership + (opt.leadership || 0)));
-    addFlags(opt.flags);
-    if (state.notes.indexOf(ch.id) === -1) state.notes.push(ch.id);
-    pushLog('outcome', opt.label + ' — ' + opt.outcome);
-    state.outcomeOption = index;
-    state.phase = 'outcome';
-    save();
-    renderOutcome(index);
-  }
-
-  function renderOutcome(index) {
-    var ch = D.chapters[state.chapter];
+    var ch = chapter();
     var choice = choicesOf(ch)[state.decision];
-    var opt = choice && choice.options ? choice.options[index] : null;
-    if (!opt) return false;
+    var opt = choice && choice.options[index];
+    if (!opt || !check(opt.if)) return;
+    var best = 0;
+    choice.options.forEach(function (o) { if (check(o.if) && (o.points || 0) > best) best = o.points || 0; });
+    var before = { i: state.integrity, l: state.leadership, t: state.threat, clues: cluesOwned(), links: visibleLinks().length };
+    state.score += opt.points || 0;
+    state.maxScore += best;
+    state.integrity = clamp(state.integrity + (opt.integrity || 0));
+    state.leadership = clamp(state.leadership + (opt.leadership || 0));
+    state.threat = clamp(state.threat + (opt.threat || 0));
+    addFlags(opt.flags);
+    var newClues = cluesOwned().filter(function (f) { return before.clues.indexOf(f) === -1; });
+    state.lastDelta = {
+      i: state.integrity - before.i,
+      l: state.leadership - before.l,
+      t: state.threat - before.t,
+      clues: newClues,
+      links: visibleLinks().length - before.links,
+      best: (opt.points || 0) >= best
+    };
+    if (state.notes.indexOf(ch.id) === -1) state.notes.push(ch.id);
+    pushLog('outcome', 'you', plain(opt.label) + ' — ' + plain(opt.outcome));
+    state.outcome = index;
     state.phase = 'outcome';
-    state.outcomeOption = index;
+    sound(state.lastDelta.best ? 'correct' : 'wrong');
+    save();
+    renderOutcome();
+    if (newClues.length) toast('Bukti baru: ' + newClues.map(function (f) { return D.clues[f].name; }).join(', '));
+    else if (state.lastDelta.links > 0) toast('Benang merah baru terungkap di Pohon Perkara');
+  }
+  function clamp(v) { return Math.max(0, Math.min(100, v)); }
+
+  function targetFromRoutes(routes) {
+    if (!routes) return null;
+    for (var i = 0; i < routes.length; i += 1) if (check(routes[i].if)) return routes[i];
+    return null;
+  }
+  function exitFor(ch, opt) {
+    var last = state.decision >= choicesOf(ch).length - 1;
+    if (opt) {
+      var r = targetFromRoutes(opt.routes);
+      if (r) return r;
+      if (opt.next != null) return { next: opt.next };
+      if (opt.end) return { end: opt.end };
+      if (opt.fin) return { fin: opt.fin };
+      if (!last) return { more: true };
+    }
+    var cr = targetFromRoutes(ch.routes);
+    if (cr) return cr;
+    if (ch.end) return { end: ch.end };
+    if (ch.next != null) return { next: ch.next };
+    return { fin: 'final' };
+  }
+  function renderOutcome() {
+    var ch = chapter();
+    var choice = choicesOf(ch)[state.decision];
+    var opt = choice && choice.options[state.outcome];
+    if (!opt) { showChoice(); return; }
+    state.phase = 'outcome';
     els.stage.hidden = false;
     els.chapter.hidden = true;
     els.choice.hidden = true;
     els.continueHint.hidden = true;
-    renderPortrait('narrator');
-    els.nameplate.textContent = 'Catatan Berkas';
-    els.nameplate.classList.remove('is-narration');
-    els.nameplate.removeAttribute('aria-label');
-    els.dialogue.innerHTML = '<p>' + opt.outcome + '</p>';
-    els.outcome.hidden = false;
-    var choices = choicesOf(ch);
-    var remaining = state.decision < choices.length - 1;
-    var finish = !!opt.finish;
-    var branchNow = opt.next != null || !!opt.end || finish;
-    var more = remaining && !branchNow;
-    var target = opt.next != null ? opt.next : (!more ? ch.next : null);
-    var endId = opt.end || (!more && ch.end) || null;
-    var lastMain = finish || (!more && !target && !endId && currentMainId() === mainChapters()[mainChapters().length - 1].id);
-    var targetChapter = target != null ? D.chapters[indexOfChapter(target)] : null;
-    var nextMain = mainChapters()[mainIndexById(currentMainId()) + 1];
-    var nextLabel = finish ? 'Baca Epilog' : more ? 'Lanjut ke Keputusan ' + (state.decision + 2) :
-      endId ? (opt.epilogue ? 'Baca Epilog' : 'Tamat Lebih Cepat') :
-      targetChapter ? (targetChapter.branch ? 'Masuk Cabang' : 'Gabung ke Bab ' + pad(mainNumber(target))) :
-      lastMain || !nextMain ? 'Baca Epilog' : 'Lanjut ke Bab ' + pad(mainNumber(nextMain.id));
-    var explicitBranch = !!(targetChapter && targetChapter.branch);
-    var branches = !ch.branch && !more && !endId && !finish && !explicitBranch ? (branchEntries[ch.id] || []) : [];
+    renderSpeaker('narrator');
+    els.nameplate.innerHTML = '<span>Catatan Berkas</span>';
+    els.dialogue.classList.remove('is-typing');
+    els.dialogue.textContent = plain(opt.outcome);
+    var exit = exitFor(ch, opt);
+    var label;
+    if (exit.more) label = 'Lanjut ke Keputusan ' + (state.decision + 2);
+    else if (exit.end) label = endingById[exit.end] && endingById[exit.end].kind === 'early' ? 'Akhir Cerita Ini' : 'Baca Epilog';
+    else if (exit.fin) label = 'Baca Epilog';
+    else {
+      var target = byId[exit.next];
+      if (!target) label = 'Lanjut';
+      else if (target.saga !== ch.saga) label = 'Masuk Saga ' + roman(target.saga);
+      else if (target.branch) label = 'Masuk Cabang · ' + plain(target.title);
+      else if (ch.branch) label = 'Kembali ke Alur Utama · Bab ' + pad(mainNumber(target.id), 3);
+      else label = 'Lanjut ke Bab ' + pad(mainNumber(target.id), 3);
+    }
+    var d = state.lastDelta || {};
+    var chips = [];
+    if (d.i) chips.push('<span class="chip ' + (d.i > 0 ? 'up' : 'down') + '">Integritas ' + (d.i > 0 ? '+' : '') + d.i + '</span>');
+    if (d.l) chips.push('<span class="chip ' + (d.l > 0 ? 'up' : 'down') + '">Kepemimpinan ' + (d.l > 0 ? '+' : '') + d.l + '</span>');
+    if (d.t) chips.push('<span class="chip ' + (d.t > 0 ? 'threat-up' : 'threat-down') + '">Ancaman ' + (d.t > 0 ? '+' : '') + d.t + '</span>');
+    (d.clues || []).forEach(function (f) { chips.push('<span class="chip clue">Bukti: ' + esc(D.clues[f].name) + '</span>'); });
+    if (d.links > 0) chips.push('<span class="chip thread">Benang merah +' + d.links + '</span>');
     els.outcome.innerHTML =
-      '<p class="vn-outcome-label">Catatan Hukum</p>' +
-      '<p class="vn-outcome-why">' + opt.why + '</p>' +
-      '<div class="vn-outcome-actions">' +
-      '<button class="vn-btn vn-btn-gold" id="vn-next" type="button">' + nextLabel + '</button>' +
-      branches.map(function (branch) {
-        return '<button class="vn-btn" type="button" data-branch="' + branch.id + '">Buka Cabang · ' + branch.title + '</button>';
-      }).join('') +
-      '</div>';
-    $('vn-next').onclick = function () {
-      soundClick();
-      if (finish) { state.pendingEnding = null; startEpilogue(); }
-      else if (more) nextDecision();
-      else if (endId) { if (opt.epilogue) { state.pendingEnding = endId; startEpilogue(); } else endGame(endId); }
-      else if (target != null) nextChapter(target);
-      else if (lastMain) startEpilogue();
-      else nextChapter();
-    };
-    Array.prototype.forEach.call(els.outcome.querySelectorAll('[data-branch]'), function (btn) {
-      btn.onclick = function () {
-        soundClick();
-        nextChapter(parseInt(btn.dataset.branch, 10));
-      };
-    });
+      (chips.length ? '<div class="chips">' + chips.join('') + '</div>' : '') +
+      '<p class="outcome-label">Catatan Hukum</p>' +
+      '<p class="outcome-why">' + fmt(opt.why) + '</p>' +
+      '<div class="outcome-actions"><button class="btn btn-gold" id="btn-next" type="button">' + esc(label) + '</button></div>';
+    els.outcome.hidden = false;
+    $('btn-next').onclick = function () { sound('click'); proceed(exit); };
     updateHud();
-    return true;
+    scrollIntoViewSoft(els.outcome);
+    try { $('btn-next').focus({ preventScroll: true }); } catch (e) { /* abaikan */ }
   }
-
-  function nextDecision() {
-    state.outcomeOption = null;
-    state.decision += 1;
-    state.phase = 'choice';
-    showChoice();
+  function proceed(exit) {
+    if (exit.more) { state.decision += 1; state.outcome = null; showChoice(); return; }
+    if (exit.end) { beginEnding(endingById[exit.end]); return; }
+    if (exit.fin) { beginEnding(pickEnding(exit.fin)); return; }
+    goChapter(exit.next);
   }
-
-  function nextChapter(targetId) {
-    var idx = targetId != null ? indexOfChapter(targetId) : -1;
-    if (idx < 0) {
-      var ch = D.chapters[state.chapter];
-      if (ch && ch.next != null) idx = indexOfChapter(ch.next);
-    }
-    if (idx < 0) {
-      var main = mainChapters();
-      var nextMain = main[mainIndexById(currentMainId()) + 1];
-      if (!nextMain) { startEpilogue(); return; }
-      idx = indexOfChapter(nextMain.id);
-    }
-    if (idx < 0) { startEpilogue(); return; }
-    state.chapter = idx;
+  function leaveChapter(opt) { proceed(exitFor(chapter(), opt)); }
+  function goChapter(id) {
+    if (!byId[id]) { beginEnding(pickEnding('final')); return; }
+    state.chapter = id;
     state.beat = 0;
     state.decision = 0;
-    state.outcomeOption = null;
-    state.phase = 'chapter';
+    state.outcome = null;
     showChapterCard();
   }
 
-  function showChapterCard() {
-    var ch = D.chapters[state.chapter];
-    state.phase = 'chapter';
-    state.beat = 0;
-    state.decision = 0;
-    state.outcomeOption = null;
-    setBg(ch.bg);
-    save();
-    updateHud();
-    els.stage.hidden = true;
-    els.choice.hidden = true;
-    els.outcome.hidden = true;
-    els.chapter.hidden = false;
-    els.chapter.innerHTML =
-      '<article class="vn-chapter-card' + (ch.branch ? ' vn-chapter-branch' : '') + '">' +
-        '<p class="vn-kicker">' + (ch.branch ? (sagaOf(ch) ? sagaOf(ch).title + ' · ' : '') + 'Cabang Cerita · Akta ' + pad(ch.act || 1) + ' · Setelah Bab ' + pad(mainNumber(ch.after || 1)) : (sagaOf(ch) ? sagaOf(ch).title + ' · ' : '') + 'Akta ' + pad(ch.act || 1) + ' · ' + ((D.acts && D.acts[ch.act - 1]) ? D.acts[ch.act - 1].title : 'Perjalanan') + ' — Bab ' + pad(mainNumber(ch.id)) + ' dari ' + pad(mainChapters().length)) + '</p>' +
-        (ch.branch ? '<p class="vn-branch-tag">Cabang</p>' : '') +
-        '<h2>' + ch.title + '</h2>' +
-        '<p class="vn-chapter-place">' + ch.place + '</p>' +
-        '<p class="vn-chapter-time">' + ch.time + ' · ' + choicesOf(ch).length + ' keputusan</p>' +
-        (ch.echelon ? '<p class="vn-chapter-role"><span>Jabatan</span><i class="vn-chapter-rank-badge" title="Simbol pangkat: ' + badgeLabelFor(ch.echelon) + ' — ' + ch.echelon + '">' + rankBadgeSvg(ch.echelon) + '</i>' + ch.echelon + '</p>' : '') +
-        (!ch.branch && D.acts && D.acts[ch.act - 1] && D.acts[ch.act - 1].promote ? '<p class="vn-chapter-focus"><span>Jenjang berikutnya</span>' + D.acts[ch.act - 1].promote + '</p>' : '') +
-        (ch.puzzle ? '<p class="vn-chapter-focus"><span>Teka-teki</span>' + ch.puzzle + '</p>' : '') +
-        (ch.poac ? '<p class="vn-chapter-focus"><span>POAC</span>' + ch.poac + '</p>' : '') +
-        (ch.classic ? '<p class="vn-chapter-focus"><span>Lensa Klasik</span>' + ch.classic + '</p>' : '') +
-        '<p class="vn-chapter-focus"><span>Fokus</span>' + ch.focus + '</p>' +
-        (difficultyOf(ch) ? '<p class="vn-chapter-focus"><span>Tingkat</span>' + difficultyOf(ch) + '</p>' : '') +
-        (ch.branch ? '<p class="vn-branch-note">Cabang ini bisa bergabung kembali ke alur utama, bercabang lagi, atau berakhir lebih cepat.</p>' : '') +
-        '<button class="vn-btn vn-btn-gold" id="vn-begin" type="button">Buka ' + (ch.branch ? 'Cabang' : 'Bab') + '</button>' +
-      '</article>';
-    $('vn-begin').onclick = function () {
-      soundClick();
-      beginChapter();
-    };
+  /* ------------------------------------------------------------------ *
+   * Akhir & epilog
+   * ------------------------------------------------------------------ */
+  function pickEnding(pool) {
+    var list = D.endings.filter(function (e) { return e.pool === pool; });
+    for (var i = 0; i < list.length; i += 1) if (check(list[i].if)) return list[i];
+    return list[list.length - 1] || D.endings[D.endings.length - 1];
   }
-
-  function beginChapter() {
-    var ch = D.chapters[state.chapter];
-    if (ch && !ch.branch && state.visitedMain.indexOf(ch.id) === -1) state.visitedMain.push(ch.id);
-    els.chapter.hidden = true;
-    state.phase = 'dialogue';
-    state.beat = 0;
-    state.outcomeOption = null;
-    renderBeat();
+  function epilogueBeats() {
+    var e = endingById[state.pendingEnding];
+    if (!e) return [];
+    var beats = (e.epilogue || []).filter(function (b) { return check(b.if); });
+    if (e.kind !== 'early') beats = beats.concat((D.callbacks || []).filter(function (b) { return check(b.if); }));
+    return beats;
   }
-
-  function startEpilogue() {
-    clearInterval(typeTimer);
-    typing = false;
-    clearAuto();
-    epiIndex = 0;
-    epiBeatId = null;
+  function beginEnding(e) {
+    if (!e) e = D.endings[D.endings.length - 1];
+    state.pendingEnding = e.id;
+    addFlags(['end_' + e.id]);
+    state.epi = 0;
+    if (!epilogueBeats().length) { showEnd(); return; }
     state.phase = 'epilogue';
-    state.outcomeOption = null;
-    setBg(D.epilogue.bg);
+    clearAuto();
+    setScene(e.kind === 'final' ? 'agung' : e.kind === 'early' ? 'night' : 'archive', 'Epilog');
     els.chapter.hidden = true;
     els.choice.hidden = true;
     els.outcome.hidden = true;
     els.stage.hidden = false;
-    updateHud();
+    lastSpeaker = null;
     renderEpiBeat();
   }
-
   function renderEpiBeat() {
     var beats = epilogueBeats();
-    var beat = beats[epiIndex] || beats[beats.length - 1];
-    epiBeatId = beat && beat.id ? beat.id : null;
-    state.outcomeOption = null;
+    if (!beats.length) { showEnd(); return; }
+    if (state.epi >= beats.length) state.epi = beats.length - 1;
+    var beat = beats[state.epi];
+    state.phase = 'epilogue';
     els.continueHint.hidden = false;
-    renderPortrait(beat.who);
-    typeText(beat.text);
-    pushLog('epilogue', beat.text);
+    renderSpeaker(beat.who);
+    typeText(plain(beat.text));
+    pushLog('epi', beat.who, plain(beat.text));
     updateHud();
     save();
   }
-
-  function startNew() {
-    var saved = loadSave();
-    if (saved && !window.confirm('Mulai Bab 1 akan menghapus progres tersimpan. Lanjutkan?')) return;
-    soundClick();
+  function rankFor(p) {
+    for (var i = 0; i < D.ranks.length; i += 1) if (p >= D.ranks[i].minPct) return D.ranks[i];
+    return D.ranks[D.ranks.length - 1];
+  }
+  function showEnd() {
     clearInterval(typeTimer);
     typing = false;
     clearAuto();
-    lastSpeaker = null;
-    lastDotKey = '';
-    epiIndex = 0;
-    epiBeatId = null;
-    state = { chapter: 0, beat: 0, decision: 0, score: 0, integrity: 60, leadership: 50, phase: 'chapter', notes: [], log: [], flags: [], visitedMain: [], seenCast: [], optionOrders: {}, outcomeOption: null, pendingEnding: null, endingScale: null };
-    showScreen('vn-game');
-    showChapterCard();
-  }
-
-  function savedEndingScale(saved) {
-    if (saved.endingScale != null) return saved.endingScale;
-    var ch = D.chapters[saved.chapter];
-    if (!ch) return null;
-    var choices = choicesOf(ch);
-    var choice = choices[saved.decision || 0];
-    var opt = choice && choice.options ? choice.options[saved.outcomeOption] : null;
-    if (!opt && choice && choice.options) {
-      var scales = [];
-      choice.options.forEach(function (option) {
-        if (option.endingScale != null && scales.indexOf(option.endingScale) === -1) scales.push(option.endingScale);
-      });
-      if (scales.length === 1) return scales[0];
-    }
-    return opt && opt.endingScale != null ? opt.endingScale : null;
-  }
-
-  function epilogueIndexById(id) {
-    if (!id) return -1;
-    var beats = epilogueBeats();
-    for (var i = 0; i < beats.length; i += 1) {
-      if (beats[i].id === id) return i;
-    }
-    return -1;
-  }
-
-  function savedEpiIndex(saved) {
-    var beats = epilogueBeats();
-    if (!beats.length) return 0;
-    if (saved.epiId) {
-      var byId = epilogueIndexById(saved.epiId);
-      if (byId >= 0) return byId;
-    }
-    var legacy = saved.epi;
-    if (typeof legacy !== 'number' || legacy < 0) return 0;
-    // Old saves stored an index into the unfiltered beat list. Resolve that
-    // beat first, then use the next visible beat so ending-specific scenes
-    // are not skipped.
-    var target = D.epilogue.beats[legacy];
-    if (target) {
-      var targetIndex = epilogueIndexById(target.id);
-      if (targetIndex >= 0) return targetIndex;
-      for (var i = legacy + 1; i < D.epilogue.beats.length; i += 1) {
-        var nextIndex = epilogueIndexById(D.epilogue.beats[i].id);
-        if (nextIndex >= 0) return nextIndex;
-      }
-    }
-    return Math.min(legacy, beats.length - 1);
-  }
-
-  function resumeGame() {
-    var saved = loadSave();
-    if (!saved) { startNew(); return; }
-    soundClick();
-    lastSpeaker = null;
-    lastDotKey = '';
-    state = {
-      chapter: saved.chapter,
-      beat: saved.beat || 0,
-      decision: saved.decision || 0,
-      score: saved.score || 0,
-      integrity: saved.integrity == null ? 60 : saved.integrity,
-      leadership: saved.leadership == null ? 50 : saved.leadership,
-      phase: 'chapter',
-      notes: saved.notes || [],
-      log: [],
-      flags: saved.flags || [],
-      visitedMain: saved.visitedMain || [],
-      seenCast: saved.seenCast || [],
-      optionOrders: saved.optionOrders || {},
-      outcomeOption: saved.outcomeOption,
-      pendingEnding: saved.pendingEnding || null,
-      endingScale: savedEndingScale(saved)
-    };
-    var ch = D.chapters[state.chapter];
-    showScreen('vn-game');
-    if (saved.phase === 'epilogue' && D.epilogue) {
-      state.phase = 'epilogue';
-      epiIndex = savedEpiIndex(saved);
-      els.chapter.hidden = true;
-      setBg(D.epilogue.bg);
-      renderEpiBeat();
-      updateHud();
-      return;
-    }
-    if (ch && saved.phase === 'outcome' && typeof saved.outcomeOption === 'number') {
-      els.chapter.hidden = true;
-      setBg(ch.bg);
-      if (renderOutcome(saved.outcomeOption)) {
-        updateHud();
-        return;
-      }
-    }
-    if (ch && saved.phase === 'choice' && state.decision < choicesOf(ch).length) {
-      state.phase = 'choice';
-      state.outcomeOption = null;
-      els.chapter.hidden = true;
-      setBg(ch.bg);
-      showChoice();
-      updateHud();
-      return;
-    }
-    if (ch && saved.phase === 'dialogue' && state.beat > 0 && state.beat < beatsOf(ch).length) {
-      state.phase = 'dialogue';
-      state.outcomeOption = null;
-      els.chapter.hidden = true;
-      setBg(ch.bg);
-      renderBeat();
-      updateHud();
-      return;
-    }
-    state.beat = 0;
-    state.decision = 0;
-    showChapterCard();
-  }
-
-  function openPause() {
-    var stored = save();
-    pauseSaveFailed = !stored;
-    resumeAutoAfterPause = autoEnabled;
-    clearAuto();
-    var ch = D.chapters[state.chapter];
-    var where = '';
-    if (state.phase === 'epilogue') where = 'Epilog';
-    else if (ch) where = (ch.branch ? 'Cabang setelah Bab ' + pad(mainNumber(ch.after || 1)) : 'Bab ' + pad(mainNumber(ch.id))) + ' · ' + ch.title;
-    els.pauseTitle.textContent = stored ? 'Progresmu aman' : 'Penyimpanan diblokir';
-    els.pauseCopy.textContent = stored
-      ? 'Progres tersimpan otomatis di perangkat ini.' + (where ? ' Posisi terakhir: ' + where + '.' : '')
-      : 'Browser memblokir penyimpanan lokal. Progres ini belum tersimpan; jangan tutup tab sebelum menyelesaikan bab.';
-    els.pauseHint.innerHTML = stored
-      ? 'Saat kembali, pilih <strong>Lanjutkan Bab</strong> di layar judul. Menutup tab juga tidak menghapus progres.'
-      : 'Jika kamu keluar sekarang, progres terakhir akan hilang.';
-    els.pauseExit.textContent = stored ? 'Simpan & Keluar ke Judul' : 'Keluar tanpa simpan';
-    els.pause.hidden = false;
-    els.pauseCard.focus();
-  }
-
-  function closePause(restoreFocus, resumeAuto) {
-    els.pause.hidden = true;
-    pauseSaveFailed = false;
-    if (resumeAuto !== false && resumeAutoAfterPause) scheduleAuto();
-    resumeAutoAfterPause = false;
-    if (restoreFocus !== false && els.quickSave) els.quickSave.focus();
-  }
-
-  function exitToTitle(force) {
-    var stored = save();
-    if (!stored && !force && !window.confirm('Progres tidak dapat disimpan. Keluar tanpa menyimpan?')) return;
-    closePause(false, false);
-    setAuto(false);
-    clearInterval(typeTimer);
-    typing = false;
-    showScreen('vn-title');
-    setupTitle();
-    setBg('archive');
-  }
-
-  function rankFor(score, scale) {
-    var max = scale != null ? scale : maxScore();
-    var pct = max ? score / max : 0;
-    for (var i = 0; i < D.end.ranks.length; i += 1) {
-      if (pct >= D.end.ranks[i].minPct) return D.end.ranks[i];
-    }
-    return D.end.ranks[D.end.ranks.length - 1];
-  }
-
-  function endingFor(score, integrity, scale) {
-    var max = scale != null ? scale : maxScore();
-    var pct = max ? score / max : 0;
-    for (var i = 0; i < D.end.endings.length; i += 1) {
-      var ending = D.end.endings[i];
-      if (ending.early) continue;
-      if (ending.requiresFlag && !hasFlag(ending.requiresFlag)) continue;
-      if (ending.requiresFlags && !ending.requiresFlags.every(hasFlag)) continue;
-      if (ending.requiresAnyFlag && !ending.requiresAnyFlag.some(hasFlag)) continue;
-      if (ending.excludesFlag && hasFlag(ending.excludesFlag)) continue;
-      if (ending.excludesFlags && ending.excludesFlags.some(hasFlag)) continue;
-      if (ending.minPct != null && pct < ending.minPct) continue;
-      if (ending.maxPct != null && pct > ending.maxPct) continue;
-      if (ending.minIntegrity != null && integrity < ending.minIntegrity) continue;
-      if (ending.maxIntegrity != null && integrity > ending.maxIntegrity) continue;
-      if (ending.minLeadership != null && state.leadership < ending.minLeadership) continue;
-      return ending;
-    }
-    return D.end.endings[D.end.endings.length - 1];
-  }
-
-  function endGame(forcedId) {
-    clearInterval(typeTimer);
-    typing = false;
-    clearAuto();
+    var e = endingById[state.pendingEnding] || pickEnding('final');
+    var p = pct();
+    var r = rankFor(p);
+    var meta = loadMeta();
+    var isNew = meta.endings.indexOf(e.id) === -1;
+    if (isNew) meta.endings.push(e.id);
+    meta.runs = (meta.runs || 0) + 1;
+    meta.best = Math.max(meta.best || 0, Math.round(p * 100));
+    saveMeta(meta);
+    var finished = { saga: chapter().saga, startSaga: state.startSaga, name: state.name };
     clearSave();
-    setBg('agung');
-    var scale = state.endingScale != null ? state.endingScale : maxScore();
-    var rank = rankFor(state.score, scale);
-    var ending = forcedId ? D.end.endings.filter(function (e) { return e.id === forcedId; })[0] : null;
-    if (!ending) ending = endingFor(state.score, state.integrity, scale);
-    var max = scale;
-    var main = mainChapters();
-    els.end.innerHTML =
-      '<div class="vn-end-card">' +
-        '<p class="vn-kicker">' + D.end.kicker + '</p>' +
-        '<p class="vn-ending-label">Ending · ' + ending.name + '</p>' +
-        '<h1>' + rank.name + '</h1>' +
-        '<p class="vn-end-score">' + state.score + '<span> / ' + max + ' poin</span></p>' +
-        '<div class="vn-end-stats">' +
-          '<span>Integritas <strong>' + state.integrity + '</strong></span>' +
-          '<span>Kepemimpinan <strong>' + state.leadership + '</strong></span>' +
-          '<span>Bab <strong>' + state.visitedMain.length + '/' + main.length + '</strong></span>' +
-          '<span>Berkas <strong>' + state.notes.length + '/' + D.chapters.length + '</strong></span>' +
+    state.phase = 'ending';
+    setScene(e.kind === 'final' ? 'agung' : e.kind === 'early' ? 'night' : 'archive', '');
+    var kindLabel = e.kind === 'early' ? 'Tamat Lebih Cepat' : e.kind === 'saga' ? 'Akhir Saga ' + roman(e.saga || finished.saga) : 'Akhir Final';
+    var totalVisited = state.visited.length;
+    els.screenEnd.innerHTML =
+      '<article class="end-card is-' + e.kind + '">' +
+        '<p class="end-kicker">' + esc(kindLabel) + (isNew ? ' · <b>akhir baru terbuka</b>' : '') + '</p>' +
+        '<h1>' + fmt(e.name) + '</h1>' +
+        '<p class="end-desc">' + fmt(e.desc) + '</p>' +
+        '<div class="end-rank"><span>Rapor Karier</span><strong>' + esc(r.name) + '</strong><em>' + esc(r.desc) + '</em></div>' +
+        '<div class="end-stats">' +
+          '<span>Ketepatan keputusan<strong>' + Math.round(p * 100) + '%</strong></span>' +
+          '<span>Poin<strong>' + state.score + ' / ' + state.maxScore + '</strong></span>' +
+          '<span>Integritas<strong>' + state.integrity + '</strong></span>' +
+          '<span>Kepemimpinan<strong>' + state.leadership + '</strong></span>' +
+          '<span>Ancaman<strong>' + state.threat + '</strong></span>' +
+          '<span>Bukti<strong>' + cluesOwned().length + ' / ' + Object.keys(D.clues || {}).length + '</strong></span>' +
+          '<span>Berkas dibuka<strong>' + totalVisited + ' / ' + D.chapters.length + '</strong></span>' +
+          '<span>Koleksi akhir<strong>' + meta.endings.length + ' / ' + D.endings.length + '</strong></span>' +
         '</div>' +
-        (ending.early ? '<p class="vn-end-early">Cabang ini berakhir lebih cepat. Pilihan lain masih membuka jalan yang lebih panjang.</p>' : '') +
-        '<p class="vn-end-ending">' + ending.desc + '</p>' +
-        '<p class="vn-end-desc">' + rank.desc + '</p>' +
-        '<p class="vn-end-desc">' + D.end.closing + '</p>' +
-        '<div class="vn-end-actions">' +
-          '<button class="vn-btn vn-btn-gold" id="vn-restart" type="button">Ulangi Cerita</button>' +
-          '<a class="vn-btn vn-btn-ghost" href="classic.html">Mode Klasik</a>' +
+        '<p class="end-closing">' + fmt(D.closing) + '</p>' +
+        '<div class="end-actions">' +
+          '<button class="btn btn-gold" id="end-restart" type="button">Mulai dari Awal</button>' +
+          (finished.saga > 1 ? '<button class="btn" id="end-saga" type="button">Ulangi Saga ' + roman(finished.saga) + '</button>' : '') +
+          '<button class="btn" id="end-collection" type="button">Koleksi Akhir</button>' +
+          '<button class="btn btn-ghost" id="end-title" type="button">Layar Judul</button>' +
         '</div>' +
-      '</div>';
-    showScreen('vn-end');
-    $('vn-restart').onclick = startNew;
+      '</article>';
+    showScreen('screen-end');
+    sound(e.kind === 'early' ? 'gavel' : 'fanfare');
+    $('end-restart').onclick = function () { askName(1); };
+    if ($('end-saga')) $('end-saga').onclick = function () { askName(finished.saga); };
+    $('end-collection').onclick = function () { openSheet('endings'); };
+    $('end-title').onclick = function () { goTitle(); };
   }
 
-  function renderCodex() {
-    Array.prototype.forEach.call(els.modalTabs.querySelectorAll('[data-tab]'), function (btn) {
-      btn.classList.toggle('is-active', btn.dataset.tab === modalTab);
-    });
-    if (modalTab === 'notes') {
-      els.modalTitle.textContent = 'Berkas Kasus';
-      var unlocked = D.chapters.filter(function (ch) { return state.notes.indexOf(ch.id) !== -1; });
-      if (!unlocked.length) {
-        els.modalBody.innerHTML = '<p class="vn-empty">Belum ada catatan. Selesaikan satu bab untuk membuka catatan hukumnya.</p>';
-        return;
-      }
-      els.modalBody.innerHTML = unlocked.map(function (ch) {
-        return '<article class="vn-note">' +
-          '<p class="vn-note-label">Bab ' + pad(mainNumber(ch.id)) + ' · ' + ch.title + '</p>' +
-          '<h3>' + ch.focus + '</h3>' +
-          (ch.classic ? '<p class="vn-note-classic">Lensa klasik: ' + ch.classic + '</p>' : '') +
-          '<p>' + ch.caseNote + '</p>' +
-          (ch.puzzle ? '<p class="vn-note-puzzle">Teka-teki: ' + ch.puzzle + '</p>' : '') +
-        '</article>';
-      }).join('');
-      return;
-    }
-    if (modalTab === 'cast') {
-      els.modalTitle.textContent = 'Daftar Pemeran & Peran';
-      els.modalBody.innerHTML = '<p class="vn-empty" style="margin-bottom:14px">Setiap nama disertai perannya. Peran diperkenalkan saat tokoh pertama kali muncul.</p>' +
-        Object.keys(D.cast).filter(function (key) { return key !== 'narrator' && key !== 'you'; }).map(function (key) {
-          var c = D.cast[key];
-          return '<article class="vn-cast-item">' +
-            '<strong>' + c.name + '</strong>' +
-            '<span class="vn-cast-role">' + (c.label || c.role) + '</span>' +
-            '<p>' + (c.intro || c.role) + '</p>' +
-          '</article>';
-        }).join('');
-      return;
-    }
-    if (modalTab === 'glossary') {
-      els.modalTitle.textContent = 'Glosarium Adhyaksa';
-      els.modalBody.innerHTML = D.glossary.map(function (item) {
-        return '<div class="vn-glossary-item"><strong>' + item.term + '</strong><p>' + item.def + '</p></div>';
-      }).join('');
-      return;
-    }
-    if (modalTab === 'refs') {
-      els.modalTitle.textContent = 'Rujukan & Jejak Klasik';
-      var classicRefs = (D.classicRefs || []).map(function (item) {
-        return '<div class="vn-glossary-item"><strong>' + item.title + '</strong><p>' + item.note + '</p></div>';
-      }).join('');
-      els.modalBody.innerHTML = '<p class="vn-empty" style="margin-bottom:14px">Jejak cerita mode klasik dan rujukan manajerial/hukum yang menjadi lensa visual novel. Tokoh dan peristiwa tetap fiktif.</p>' +
-        (classicRefs ? '<h3 class="vn-ref-heading">Jejak Mode Klasik</h3>' + classicRefs : '') +
-        '<h3 class="vn-ref-heading">Rujukan Manajerial & Hukum</h3>' +
-        (D.references || []).map(function (item) {
-          return '<div class="vn-glossary-item"><strong>' + item.author + ' · <em>' + item.work + '</em></strong><p>' + item.note + '</p></div>';
-        }).join('');
-      return;
-    }
-    els.modalTitle.textContent = 'Riwayat Percakapan';
-    if (!state.log.length) {
-      els.modalBody.innerHTML = '<p class="vn-empty">Riwayat akan muncul saat kamu mulai membaca bab.</p>';
-      return;
-    }
-    var names = { choice: 'Pilihan', outcome: 'Catatan', epilogue: 'Epilog' };
-    els.modalBody.innerHTML = state.log.map(function (item) {
-      var cast = castOf(item.who);
-      var name = names[item.who] || (item.who === 'narrator' ? 'Narasi' : item.who === 'you' ? 'Kamu (Jaksa)' : cast.name + ' (' + (cast.label || cast.role) + ')');
-      return '<p class="vn-log-item"><strong>' + name + '</strong>' + item.text + '</p>';
-    }).join('');
-    els.modalBody.scrollTop = els.modalBody.scrollHeight;
+  /* ------------------------------------------------------------------ *
+   * Toast
+   * ------------------------------------------------------------------ */
+  function toast(text) {
+    if (!els.toast) return;
+    els.toast.textContent = text;
+    els.toast.hidden = false;
+    els.toast.classList.remove('is-show');
+    void els.toast.offsetWidth;
+    els.toast.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { els.toast.classList.remove('is-show'); els.toast.hidden = true; }, 3600);
   }
 
+  /* ------------------------------------------------------------------ *
+   * Codex: berkas, bukti, pohon perkara, karier, tokoh, glosarium, riwayat
+   * ------------------------------------------------------------------ */
+  var TABS = [
+    ['notes', 'Berkas'], ['clues', 'Bukti'], ['tree', 'Pohon Perkara'], ['career', 'Karier'],
+    ['cast', 'Tokoh'], ['glossary', 'Glosarium'], ['log', 'Riwayat']
+  ];
   function openCodex(tab) {
     clearAuto();
     modalTab = tab || 'notes';
+    els.modalTabs.innerHTML = TABS.map(function (t) {
+      return '<button type="button" data-tab="' + t[0] + '" class="' + (t[0] === modalTab ? 'is-active' : '') + '">' + t[1] + '</button>';
+    }).join('');
     els.modal.hidden = false;
     renderCodex();
-    els.modalClose.focus();
+    try { els.modalClose.focus(); } catch (e) { /* abaikan */ }
   }
-
   function closeCodex() {
     els.modal.hidden = true;
-    if (autoEnabled && (state.phase === 'dialogue' || state.phase === 'epilogue')) scheduleAuto();
+    if (autoEnabled) scheduleAuto();
   }
-
-  function setupTitle() {
-    els.titleLede.textContent = D.intro;
-    var saved = loadSave();
-    if (saved) {
-      els.resume.hidden = false;
-      var savedChapter = D.chapters[saved.chapter];
-      els.resume.textContent = savedChapter && savedChapter.branch ? 'Lanjutkan Cabang' : 'Lanjutkan Bab ' + pad(savedChapter ? mainNumber(savedChapter.id) : saved.chapter + 1);
-    }
-  }
-
-  function updateSoundButton() {
-    var on = !window.Sound || window.Sound.isEnabled();
-    els.sound.setAttribute('aria-pressed', on ? 'true' : 'false');
-    els.sound.setAttribute('aria-label', on ? 'Matikan suara' : 'Nyalakan suara');
-    els.sound.title = on ? 'Suara aktif' : 'Suara mati';
-  }
-
-  els.start.addEventListener('click', startNew);
-  els.resume.addEventListener('click', resumeGame);
-  els.stage.addEventListener('click', function (e) {
-    if (e.target.closest('button') || !els.modal.hidden) return;
-    soundClick();
-    advance();
-  });
-  els.saveBtn.addEventListener('click', function () {
-    soundClick();
-    var stored = save();
-    var old = els.saveBtn.textContent;
-    els.saveBtn.textContent = stored ? 'Tersimpan' : 'Gagal simpan';
-    els.saveBtn.classList.toggle('is-on', stored);
-    setTimeout(function () { els.saveBtn.textContent = old; els.saveBtn.classList.remove('is-on'); }, 1800);
-  });
-  els.exitBtn.addEventListener('click', function () {
-    soundClick();
-    openPause();
-  });
-  els.quickSave.addEventListener('click', function () {
-    soundClick();
-    openPause();
-  });
-  els.pauseExit.addEventListener('click', function () {
-    soundClick();
-    exitToTitle(pauseSaveFailed);
-  });
-  els.pauseResume.addEventListener('click', function () {
-    soundClick();
-    closePause();
-  });
-  els.pause.addEventListener('click', function (e) {
-    if (e.target === els.pause) closePause();
-  });
-  els.autoBtn.addEventListener('click', function () {
-    soundClick();
-    setAuto(!autoEnabled);
-  });
-  els.codexBtn.addEventListener('click', function () { soundClick(); openCodex('notes'); });
-  els.logBtn.addEventListener('click', function () { soundClick(); openCodex('log'); });
-  els.modalClose.addEventListener('click', closeCodex);
-  els.modal.addEventListener('click', function (e) {
-    if (e.target === els.modal) closeCodex();
-  });
-  els.modalTabs.addEventListener('click', function (e) {
-    var btn = e.target.closest('[data-tab]');
-    if (!btn) return;
-    modalTab = btn.dataset.tab;
-    renderCodex();
-  });
-  if (window.Sound) {
-    els.sound.addEventListener('click', function () {
-      window.Sound.setEnabled(!window.Sound.isEnabled());
-      updateSoundButton();
-      soundClick();
+  function renderCodex() {
+    Array.prototype.forEach.call(els.modalTabs.querySelectorAll('[data-tab]'), function (b) {
+      b.classList.toggle('is-active', b.dataset.tab === modalTab);
     });
-  } else {
-    els.sound.hidden = true;
+    var body = '';
+    if (modalTab === 'notes') {
+      els.modalTitle.textContent = 'Berkas Perkara';
+      var notes = D.chapters.filter(function (c) { return state.notes.indexOf(c.id) !== -1; });
+      body = notes.length ? notes.slice().reverse().map(function (c) {
+        return '<article class="note"><p class="note-label">Saga ' + roman(c.saga) + ' · Akta ' + pad(c.act) + ' · ' + (c.branch ? 'Cabang' : 'Bab ' + pad(mainNumber(c.id), 3)) + ' · ' + fmt(c.title) + '</p>' +
+          '<h3>' + fmt(c.focus) + '</h3><p>' + fmt(c.caseNote) + '</p>' + (c.puzzle ? '<p class="note-puzzle">Teka-teki: ' + fmt(c.puzzle) + '</p>' : '') + '</article>';
+      }).join('') : '<p class="empty">Belum ada catatan. Ambil satu keputusan untuk membuka catatan hukum bab itu.</p>';
+    } else if (modalTab === 'clues') {
+      els.modalTitle.textContent = 'Papan Bukti';
+      var owned = cluesOwned();
+      var all = Object.keys(D.clues || {});
+      body = '<p class="empty">Bukti terkumpul: <strong>' + owned.length + '</strong> dari ' + all.length + '. Bukti membuka opsi khusus di bab berikutnya.</p>';
+      D.sagas.forEach(function (s) {
+        var ids = all.filter(function (id) { return D.clues[id].saga === s.number; });
+        if (!ids.length) return;
+        var has = ids.filter(function (id) { return owned.indexOf(id) !== -1; });
+        if (!has.length && s.number > chapter().saga) return;
+        body += '<h3 class="group-title">Saga ' + roman(s.number) + ' · ' + esc(s.title) + ' <small>' + has.length + '/' + ids.length + '</small></h3><div class="clue-grid">' +
+          ids.map(function (id) {
+            var got = owned.indexOf(id) !== -1;
+            return '<article class="clue' + (got ? '' : ' is-missing') + '"><strong>' + (got ? esc(D.clues[id].name) : 'Belum ditemukan') + '</strong><p>' + (got ? fmt(D.clues[id].desc) : '—') + '</p></article>';
+          }).join('') + '</div>';
+      });
+    } else if (modalTab === 'tree') {
+      els.modalTitle.textContent = 'Pohon Perkara — dari akar ke kanopi';
+      body = treeSvg();
+    } else if (modalTab === 'career') {
+      els.modalTitle.textContent = 'Jenjang Karier';
+      var curAct = chapter().act;
+      var visitedActs = {};
+      state.visited.forEach(function (id) { if (byId[id]) visitedActs[byId[id].act] = true; });
+      var lastRank = '';
+      body = '<ol class="career">' + D.acts.map(function (a) {
+        var stateCls = a.number === curAct ? 'is-current' : visitedActs[a.number] ? 'is-done' : a.number < curAct ? 'is-skipped' : 'is-future';
+        var showRank = a.rank !== lastRank;
+        lastRank = a.rank;
+        return '<li class="' + stateCls + '"><i class="mini-badge">' + badgeSvg(a.rank) + '</i><div><small>Saga ' + roman(a.saga) + ' · Akta ' + pad(a.number) + ' · ' + esc(a.title) + '</small>' +
+          '<strong>' + (showRank ? esc(a.rank) : '<span class="muted">' + esc(rankParts(a.rank).jabatan) + ' (lanjutan)</span>') + '</strong></div></li>';
+      }).join('') + '</ol>';
+    } else if (modalTab === 'cast') {
+      els.modalTitle.textContent = 'Tokoh';
+      var seen = state.seenCast || [];
+      body = '<p class="empty">Tokoh muncul di daftar setelah pertama kali bicara.</p><div class="cast-grid">' + Object.keys(D.cast).filter(function (k) { return seen.indexOf(k) !== -1; }).map(function (k) {
+        var c = D.cast[k];
+        return '<article class="cast-item" style="--tone:' + esc(c.tone) + '"><div class="cast-portrait">' + portraitSvg(k) + '</div><div><strong>' + esc(c.name) + '</strong><span>' + esc(c.label || c.role) + '</span><p>' + fmt(c.intro) + '</p></div></article>';
+      }).join('') + '</div>';
+    } else if (modalTab === 'glossary') {
+      els.modalTitle.textContent = 'Glosarium & Rujukan';
+      body = D.glossary.map(function (g) { return '<div class="gloss"><strong>' + esc(g.term) + '</strong><p>' + esc(g.def) + '</p></div>'; }).join('') +
+        '<h3 class="group-title">Rujukan hukum</h3>' +
+        (D.references || []).map(function (r) { return '<div class="gloss"><strong>' + esc(r.source) + ' · <em>' + esc(r.title) + '</em></strong><p>' + esc(r.note) + '</p></div>'; }).join('');
+    } else {
+      els.modalTitle.textContent = 'Riwayat';
+      body = state.log.length ? state.log.map(function (it) {
+        var who = it.k === 'choice' ? 'Pilihan' : it.k === 'outcome' ? 'Keputusan' : it.w === 'narrator' ? 'Narasi' : it.w === 'you' ? state.name : castOf(it.w).name;
+        return '<p class="log-item is-' + it.k + '"><strong>' + esc(who) + '</strong>' + esc(it.t) + '</p>';
+      }).join('') : '<p class="empty">Riwayat muncul setelah kamu mulai membaca.</p>';
+    }
+    els.modalBody.innerHTML = body;
+    if (modalTab === 'log') els.modalBody.scrollTop = els.modalBody.scrollHeight;
+    else els.modalBody.scrollTop = 0;
+  }
+  var TIER_NAMES = ['', 'Akar Serabut · lokal', 'Akar Tunggang · kabupaten', 'Batang · provinsi', 'Dahan · nasional', 'Mahkota · puncak negeri', 'Kanopi · lintas negara', 'Benih · dewan dunia'];
+  function treeSvg() {
+    var nodes = (D.nodes || []).filter(function (n) { return check(n.if); });
+    if (!nodes.length) return '<p class="empty">Belum ada pelaku yang tercatat. Pohon tumbuh setiap kali kamu membuktikan siapa berbuat apa.</p>';
+    var links = visibleLinks();
+    var maxTier = 1;
+    nodes.forEach(function (n) { if (n.tier > maxTier) maxTier = n.tier; });
+    var W = 760;
+    var rowH = 92;
+    var H = maxTier * rowH + 40;
+    var pos = {};
+    for (var t = 1; t <= maxTier; t += 1) {
+      var row = nodes.filter(function (n) { return n.tier === t; });
+      row.forEach(function (n, i) {
+        pos[n.id] = { x: Math.round(70 + (i + 0.5) * ((W - 120) / row.length)), y: H - 40 - (t - 1) * rowH - 20 };
+      });
+    }
+    var s = '<div class="tree-wrap"><svg class="tree" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Pohon perkara: ' + nodes.length + ' pelaku, ' + links.length + ' benang merah">';
+    for (var tt = 1; tt <= maxTier; tt += 1) {
+      var y = H - 40 - (tt - 1) * rowH - 20;
+      s += '<line x1="0" x2="' + W + '" y1="' + (y + 46) + '" y2="' + (y + 46) + '" class="tier-line"/>' +
+        '<text x="6" y="' + (y - 30) + '" class="tier-label">' + esc(TIER_NAMES[tt] || ('Tingkat ' + tt)) + '</text>';
+    }
+    s += '<path d="M' + (W / 2) + ' ' + (H - 4) + 'V18" class="trunk"/>';
+    links.forEach(function (l) {
+      var a = pos[l.from];
+      var b = pos[l.to];
+      if (!a || !b) return;
+      var mx = (a.x + b.x) / 2;
+      var my = (a.y + b.y) / 2 - 18;
+      s += '<path d="M' + a.x + ' ' + a.y + 'Q' + mx + ' ' + my + ' ' + b.x + ' ' + b.y + '" class="thread"><title>' + esc(l.label) + '</title></path>';
+    });
+    nodes.forEach(function (n) {
+      var p = pos[n.id];
+      s += '<g class="node tier-' + n.tier + '" transform="translate(' + p.x + ' ' + p.y + ')"><title>' + esc(n.name + ' — ' + n.role) + '</title>' +
+        '<circle r="13"/><text y="30" class="node-name">' + esc(n.name) + '</text><text y="42" class="node-role">' + esc(n.role) + '</text></g>';
+    });
+    s += '</svg></div>';
+    s += '<h3 class="group-title">Benang merah terungkap (' + links.length + ')</h3>' +
+      (links.length ? '<ul class="thread-list">' + links.map(function (l) {
+        var a = nodes.filter(function (n) { return n.id === l.from; })[0];
+        var b = nodes.filter(function (n) { return n.id === l.to; })[0];
+        return '<li><strong>' + esc(a.name) + '</strong> → <strong>' + esc(b.name) + '</strong><span>' + esc(l.label) + '</span></li>';
+      }).join('') + '</ul>' : '<p class="empty">Pelaku masih tampak berdiri sendiri. Belum ada hubungan yang terbukti.</p>');
+    return s;
   }
 
-  document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape') {
-      if (!els.pause.hidden) { closePause(); return; }
-      if (!els.modal.hidden) { closeCodex(); return; }
+  /* ------------------------------------------------------------------ *
+   * Lembar layar judul: pilih saga & koleksi akhir
+   * ------------------------------------------------------------------ */
+  function openSheet(kind) {
+    var meta = loadMeta();
+    if (kind === 'sagas') {
+      els.sheetTitle.textContent = 'Pilih Saga';
+      els.sheetBody.innerHTML = '<p class="empty">Saga terbuka setelah kamu mencapainya sekali. Memulai dari saga tertentu memakai keadaan awal kanonik saga itu dan menimpa simpanan yang sedang berjalan.</p>' +
+        '<ol class="saga-list">' + D.sagas.map(function (s) {
+          var open = meta.sagas.indexOf(s.number) !== -1;
+          return '<li class="' + (open ? 'is-open' : 'is-locked') + '"><div><small>Saga ' + roman(s.number) + ' · Akta ' + esc(s.acts) + ' · ' + esc(s.difficulty) + '</small><strong>' + esc(s.title) + '</strong><p>' + esc(s.blurb) + '</p></div>' +
+            (open ? '<button class="btn btn-gold" type="button" data-saga="' + s.number + '">Mulai</button>' : '<span class="lock">Terkunci</span>') + '</li>';
+        }).join('') + '</ol>';
+      Array.prototype.forEach.call(els.sheetBody.querySelectorAll('[data-saga]'), function (b) {
+        b.onclick = function () { closeSheet(); askName(parseInt(b.dataset.saga, 10)); };
+      });
+    } else {
+      els.sheetTitle.textContent = 'Koleksi Akhir';
+      var groups = [['final', 'Akhir Final'], ['saga', 'Akhir Saga'], ['early', 'Tamat Lebih Cepat']];
+      els.sheetBody.innerHTML = '<p class="empty">Terbuka <strong>' + meta.endings.length + '</strong> dari ' + D.endings.length + ' akhir. Ketepatan terbaik: ' + (meta.best || 0) + '%.</p>' +
+        groups.map(function (g) {
+          var list = D.endings.filter(function (e) { return e.kind === g[0]; });
+          return '<h3 class="group-title">' + g[1] + ' <small>' + list.filter(function (e) { return meta.endings.indexOf(e.id) !== -1; }).length + '/' + list.length + '</small></h3><div class="ending-grid">' +
+            list.map(function (e) {
+              var got = meta.endings.indexOf(e.id) !== -1;
+              return '<article class="ending-tile' + (got ? '' : ' is-locked') + '"><small>' + (e.saga ? 'Saga ' + roman(e.saga) : '') + '</small><strong>' + (got ? esc(e.name) : '???') + '</strong><p>' + (got ? esc(plain(e.desc)) : 'Belum ditemukan.') + '</p></article>';
+            }).join('') + '</div>';
+        }).join('');
     }
-    if (!els.game.classList.contains('is-active') || !els.modal.hidden || !els.pause.hidden) return;
-    if (state.phase === 'choice' && (e.key === '1' || e.key === '2' || e.key === '3' || e.key === '4')) {
-      var buttons = els.choice.querySelectorAll('[data-choice]');
-      var opt = buttons[parseInt(e.key, 10) - 1];
-      if (opt) { e.preventDefault(); opt.click(); }
+    els.sheet.hidden = false;
+    try { els.sheetClose.focus(); } catch (e) { /* abaikan */ }
+  }
+  function closeSheet() { els.sheet.hidden = true; }
+
+  /* ------------------------------------------------------------------ *
+   * Nama pemain & mulai
+   * ------------------------------------------------------------------ */
+  function defaultName() {
+    var prof = window.JaksaProfiles && window.JaksaProfiles.active ? window.JaksaProfiles.active() : null;
+    if (prof && prof.name && prof.name !== 'Tamu' && prof.name !== 'Pemain') return prof.name.split(' ')[0];
+    return D.defaultName || 'Arka';
+  }
+  function askName(sagaNum) {
+    if (loadSave() && !window.confirm('Memulai cerita baru akan menimpa progres yang tersimpan. Lanjutkan?')) return;
+    pendingNewSaga = sagaNum || 1;
+    els.nameInput.value = defaultName();
+    var s = sagaByNum[pendingNewSaga];
+    if (els.nameSaga) els.nameSaga.textContent = 'Mulai dari Saga ' + roman(pendingNewSaga) + ' · ' + (s ? s.title : '');
+    els.nameModal.hidden = false;
+    try { els.nameInput.focus(); els.nameInput.select(); } catch (e) { /* abaikan */ }
+  }
+  function startNew(sagaNum, name) {
+    clearInterval(typeTimer);
+    typing = false;
+    clearAuto();
+    lastSpeaker = null;
+    state = freshState(sagaNum, name);
+    showScreen('screen-game');
+    sound('stamp');
+    showChapterCard();
+  }
+  function resumeGame() {
+    var s = loadSave();
+    if (!s) { askName(1); return; }
+    state = s;
+    lastSpeaker = null;
+    showScreen('screen-game');
+    var ch = chapter();
+    setScene(ch.bg, ch.place);
+    if (state.phase === 'epilogue' && state.pendingEnding) {
+      els.chapter.hidden = true; els.choice.hidden = true; els.outcome.hidden = true; els.stage.hidden = false;
+      setScene('archive', 'Epilog');
+      renderEpiBeat();
       return;
     }
+    if (state.phase === 'outcome' && typeof state.outcome === 'number') {
+      els.chapter.hidden = true;
+      renderOutcome();
+      return;
+    }
+    if (state.phase === 'choice') { els.chapter.hidden = true; showChoice(); return; }
+    if (state.phase === 'dialogue') { els.chapter.hidden = true; renderBeat(); return; }
+    showChapterCard();
+  }
+
+  /* ------------------------------------------------------------------ *
+   * Jeda
+   * ------------------------------------------------------------------ */
+  function openPause() {
+    var stored = save();
+    resumeAutoAfterPause = autoEnabled;
+    clearAuto();
+    var ch = chapter();
+    els.pauseTitle.textContent = stored ? 'Progresmu aman' : 'Penyimpanan diblokir';
+    els.pauseCopy.textContent = stored ? 'Progres tersimpan otomatis di profil aktif pada perangkat ini.' : 'Browser memblokir penyimpanan lokal. Jangan tutup tab sebelum menyelesaikan bab.';
+    if (els.pauseWhere) els.pauseWhere.textContent = state.phase === 'epilogue' ? 'Epilog' : 'Saga ' + roman(ch.saga) + ' · Akta ' + pad(ch.act) + ' · ' + (ch.branch ? 'Cabang' : 'Bab ' + pad(mainNumber(ch.id), 3)) + ' — ' + plain(ch.title);
+    els.pauseExit.textContent = stored ? 'Simpan & Keluar ke Judul' : 'Keluar tanpa Simpan';
+    renderSpeed();
+    els.pause.hidden = false;
+    try { els.pauseCard.focus(); } catch (e) { /* abaikan */ }
+  }
+  function closePause() {
+    els.pause.hidden = true;
+    if (resumeAutoAfterPause) scheduleAuto();
+    resumeAutoAfterPause = false;
+  }
+  function renderSpeed() {
+    if (!els.speedGroup) return;
+    Array.prototype.forEach.call(els.speedGroup.querySelectorAll('[data-speed]'), function (b) {
+      b.classList.toggle('is-active', b.dataset.speed === settings.speed);
+      b.setAttribute('aria-pressed', b.dataset.speed === settings.speed ? 'true' : 'false');
+    });
+  }
+  function goTitle() {
+    els.pause.hidden = true;
+    setAuto(false);
+    clearInterval(typeTimer);
+    typing = false;
+    showScreen('screen-title');
+    setupTitle();
+    setScene('archive', '');
+  }
+
+  /* ------------------------------------------------------------------ *
+   * Layar judul
+   * ------------------------------------------------------------------ */
+  function setupTitle() {
+    var meta = loadMeta();
+    if (els.titleLede) els.titleLede.textContent = D.intro;
+    var st = D.stats || {};
+    if (els.titleStats) {
+      els.titleStats.innerHTML =
+        '<span><strong>' + st.sagas + '</strong> saga</span><span><strong>' + st.acts + '</strong> akta</span>' +
+        '<span><strong>' + st.main + '</strong> bab utama</span><span><strong>' + st.branches + '</strong> cabang</span>' +
+        '<span><strong>' + st.decisions + '</strong> keputusan</span><span><strong>' + st.endings + '</strong> akhir</span>';
+    }
+    var saved = loadSave();
+    if (saved) {
+      var sc = byId[saved.chapter];
+      els.btnResume.hidden = false;
+      els.btnResume.innerHTML = 'Lanjutkan<small>' + (saved.phase === 'epilogue' ? 'Epilog' : 'Saga ' + roman(sc.saga) + ' · ' + (sc.branch ? 'Cabang' : 'Bab ' + pad(mainNumber(sc.id), 3)) + ' — ' + esc(plain(sc.title))) + '</small>';
+    } else {
+      els.btnResume.hidden = true;
+    }
+    if (els.btnEndings) els.btnEndings.innerHTML = 'Koleksi Akhir<small>' + meta.endings.length + ' / ' + D.endings.length + '</small>';
+    if (els.btnSagas) els.btnSagas.innerHTML = 'Pilih Saga<small>' + meta.sagas.length + ' / ' + D.sagas.length + ' terbuka</small>';
+    if (els.sagaTree) {
+      els.sagaTree.innerHTML = D.sagas.slice().reverse().map(function (s) {
+        var open = meta.sagas.indexOf(s.number) !== -1;
+        return '<li class="' + (open ? 'is-open' : 'is-locked') + '" style="--i:' + s.number + '"><span class="saga-no">' + roman(s.number) + '</span><div><strong>' + esc(s.title) + '</strong><small>' + esc(s.difficulty) + ' · Akta ' + esc(s.acts) + '</small></div></li>';
+      }).join('');
+    }
+  }
+
+  /* ------------------------------------------------------------------ *
+   * Event
+   * ------------------------------------------------------------------ */
+  els.btnStart.addEventListener('click', function () { sound('click'); askName(1); });
+  els.btnResume.addEventListener('click', function () { sound('click'); resumeGame(); });
+  if (els.btnSagas) els.btnSagas.addEventListener('click', function () { sound('click'); openSheet('sagas'); });
+  if (els.btnEndings) els.btnEndings.addEventListener('click', function () { sound('click'); openSheet('endings'); });
+  els.sheetClose.addEventListener('click', closeSheet);
+  els.sheet.addEventListener('click', function (e) { if (e.target === els.sheet) closeSheet(); });
+  els.nameForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var name = String(els.nameInput.value || '').replace(/\s+/g, ' ').trim().slice(0, 20) || defaultName();
+    els.nameModal.hidden = true;
+    startNew(pendingNewSaga, name);
+  });
+  els.nameCancel.addEventListener('click', function () { els.nameModal.hidden = true; });
+  els.stage.addEventListener('click', function (e) {
+    if (e.target.closest('button') || overlayOpen()) return;
+    if (state.phase === 'dialogue' || state.phase === 'epilogue') { sound('tick'); advance(); }
+  });
+  els.btnSave.addEventListener('click', function () {
+    var ok = save();
+    sound('click');
+    toast(ok ? 'Progres tersimpan.' : 'Penyimpanan diblokir browser.');
+  });
+  els.btnExit.addEventListener('click', function () { sound('click'); openPause(); });
+  if (els.btnQuickExit) els.btnQuickExit.addEventListener('click', function () { sound('click'); openPause(); });
+  els.pauseExit.addEventListener('click', function () { save(); goTitle(); });
+  els.pauseResume.addEventListener('click', function () { closePause(); });
+  els.pause.addEventListener('click', function (e) { if (e.target === els.pause) closePause(); });
+  if (els.speedGroup) els.speedGroup.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-speed]');
+    if (!b) return;
+    settings.speed = b.dataset.speed;
+    saveSettings();
+    renderSpeed();
+  });
+  els.btnAuto.addEventListener('click', function () { sound('click'); setAuto(!autoEnabled); });
+  els.sideTools.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-open]');
+    if (!b) return;
+    sound('click');
+    openCodex(b.dataset.open);
+  });
+  els.modalClose.addEventListener('click', closeCodex);
+  els.modal.addEventListener('click', function (e) { if (e.target === els.modal) closeCodex(); });
+  els.modalTabs.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-tab]');
+    if (!b) return;
+    modalTab = b.dataset.tab;
+    renderCodex();
+  });
+  function updateSoundButton() {
+    if (!els.btnSound) return;
+    var on = !window.Sound || window.Sound.isEnabled();
+    els.btnSound.setAttribute('aria-pressed', on ? 'true' : 'false');
+    els.btnSound.setAttribute('aria-label', on ? 'Matikan suara' : 'Nyalakan suara');
+    els.btnSound.classList.toggle('is-off', !on);
+  }
+  if (els.btnSound) {
+    if (window.Sound) {
+      els.btnSound.addEventListener('click', function () { window.Sound.setEnabled(!window.Sound.isEnabled()); updateSoundButton(); sound('click'); });
+    } else {
+      els.btnSound.hidden = true;
+    }
+  }
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      if (!els.nameModal.hidden) { els.nameModal.hidden = true; return; }
+      if (!els.sheet.hidden) { closeSheet(); return; }
+      if (!els.modal.hidden) { closeCodex(); return; }
+      if (!els.pause.hidden) { closePause(); return; }
+      if (document.body.dataset.screen === 'game') { openPause(); return; }
+    }
+    if (document.body.dataset.screen !== 'game' || overlayOpen()) return;
+    if (e.target && e.target.closest && e.target.closest('input, textarea, select')) return;
+    if (state.phase === 'choice' && /^[1-9]$/.test(e.key)) {
+      var btn = els.choice.querySelectorAll('[data-choice]')[parseInt(e.key, 10) - 1];
+      if (btn) { e.preventDefault(); btn.click(); }
+      return;
+    }
+    if (e.key === 'b' || e.key === 'B') { openCodex('clues'); return; }
+    if (e.key === 'p' || e.key === 'P') { openCodex('tree'); return; }
     if (e.key !== 'Enter' && e.key !== ' ') return;
-    if (e.target && e.target.closest && e.target.closest('button, a[href], input, textarea, select')) return;
+    if (e.target && e.target.closest && e.target.closest('button, a[href]')) return;
     if (state.phase !== 'dialogue' && state.phase !== 'epilogue') return;
     e.preventDefault();
-    soundClick();
+    sound('tick');
     advance();
   });
-
-  function persistProgress() {
-    if (window.JaksaProfiles && JaksaProfiles.isSwitching()) return;
-    if (els.game.classList.contains('is-active')) save();
+  function persist() {
+    if (window.JaksaProfiles && window.JaksaProfiles.isSwitching()) return;
+    if (document.body.dataset.screen === 'game') save();
   }
-  document.addEventListener('visibilitychange', function () {
-    if (document.visibilityState === 'hidden') persistProgress();
-  });
-  window.addEventListener('pagehide', persistProgress);
+  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden') persist(); });
+  window.addEventListener('pagehide', persist);
 
+  // API kecil untuk uji otomatis.
+  window.JaksaVN = {
+    state: function () { return state; },
+    data: D,
+    check: check,
+    choose: choose,
+    advance: advance,
+    proceed: function () { var b = $('btn-next'); if (b) b.click(); },
+    begin: function () { var b = $('btn-begin'); if (b) b.click(); },
+    start: startNew
+  };
+
+  showScreen('screen-title');
   setupTitle();
-  updateHud();
   updateSoundButton();
-  setBg('archive');
+  setScene('archive', '');
 }());

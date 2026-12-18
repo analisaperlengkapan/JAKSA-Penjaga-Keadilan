@@ -1,0 +1,163 @@
+# Rancangan Cerita — JAKSA: Penjaga Keadilan (v12, rombak total)
+
+Dokumen ini adalah *story bible*: pegangan penulis untuk alur, tokoh, twist,
+jenjang jabatan, dan peta cabang. Naskah lengkap ada di `story/*.txt` dan
+dikompilasi ke `js/vn-data.js` dengan `npm run build:story`.
+
+> Semua tokoh, tempat, perusahaan, negara asing, dan organisasi dalam cerita
+> adalah fiksi. Lembaga negara Indonesia (Kejaksaan, Polri, KPK, PPATK, BPK,
+> LPSK, MA, MK, DPR, Presiden) disebut sebagai institusi, bukan orang nyata.
+
+## Metafora besar: dari akar ke kanopi
+
+Perkara yang tampak kecil adalah **akar serabut**. Sebagian benar-benar berdiri
+sendiri, sebagian ternyata tersambung ke **akar tunggang**. Akar tunggang
+menghidupi **batang** di provinsi, batang bercabang menjadi **dahan** di tingkat
+nasional, dahan menopang **mahkota** kekuasaan tertinggi negeri, dan mahkota itu
+dinaungi **kanopi** internasional. Di ujung cerita, kanopi menyiapkan **benih**
+untuk menanam tatanan dunia baru.
+
+| Saga | Judul | Tingkat | Wilayah | Jabatan protagonis |
+| --- | --- | --- | --- | --- |
+| I | Akar Serabut | Dasar | Kejari Waringin | Jaksa fungsional (Ajun Jaksa Madya → Ajun Jaksa) |
+| II | Akar Tunggang | Menengah | Kejari Tanjung Sela | Kasi Pidsus (Jaksa Pratama → Jaksa Muda) → Kajari |
+| III | Batang | Sulit | Kejati Nusa Karya | Aspidsus → Wakajati → Plt. Kajati → Kajati |
+| IV | Dahan | Sangat Sulit | Kejaksaan Agung (Gedung Bundar) | Direktur Penyidikan → Plt. JAM Pidsus → JAM Pidsus |
+| V | Mahkota | Ekstrem | Jakarta, pusat kekuasaan | Wakil Jaksa Agung → Plt. Jaksa Agung → Jaksa Agung |
+| VI | Kanopi | Global | Lintas negara | Jaksa Agung Republik Indonesia |
+| VII | Benih | Puncak | Konvensi dunia di Jakarta | Jaksa Agung Republik Indonesia |
+
+Urutan pangkat fungsional mengikuti jenjang jaksa: Ajun Jaksa Madya (III/a),
+Ajun Jaksa (III/b), Jaksa Pratama (III/c), Jaksa Muda (III/d), Jaksa Madya
+(IV/a), Jaksa Utama Pratama (IV/b), Jaksa Utama Muda (IV/c), Jaksa Utama Madya
+(IV/d), dan Jaksa Utama (IV/e). Jabatan struktural naik bertahap: seksi di
+Kejari, pimpinan Kejari, asisten dan pimpinan Kejati, direktur dan Jaksa Agung
+Muda di Kejaksaan Agung, Wakil Jaksa Agung, lalu Jaksa Agung yang diangkat
+Presiden. Setelah menjadi Jaksa Agung tidak ada gelar karangan: tantangan
+naik, jabatan tetap.
+
+## Benang merah lintas saga
+
+1. **Perkara yang benar-benar berdiri sendiri.** Timbangan Pasar Kembang
+   (Darto) dan Tas Sekolah Bagas (Om Jarot) tidak pernah tersambung ke jaringan
+   mana pun. Pemain belajar bahwa tidak semua kejahatan adalah konspirasi.
+2. **Perkara yang ternyata tersambung.** Arisan Berkah (Mira dan Rio) memakai
+   rekening virtual **DanaKilat**. Dana desa Sukatani (Tono dan Seno) memakai
+   **CV Tunas Mandiri** yang aktanya dibuat **Notaris Wibisono**. Pembakar gudang
+   bukti adalah penagih utang DanaKilat. Dua perkara "kecil" bertemu di satu
+   benang.
+3. **DanaKilat → Kilat Data → Meridian.** Aplikasi pinjaman kecil memanen data
+   jutaan peminjam. Data itu dipakai untuk debitur fiktif Bank Karya (Saga III),
+   wajah palsu protagonis (Saga IV), pemetaan pemilih dan pemerasan pejabat
+   (Saga V), lalu menjadi bahan latih sistem penilai integritas **LUMEN** milik
+   Kanopi (Saga VII).
+4. **Notaris Wibisono → Jaringan Tunas → Wiratama Group.** Akta kecil di desa
+   adalah pintu mesin pencucian uang konglomerat Baskara Wiratama.
+5. **Merpati.** Amplop bercap merpati membantu protagonis sejak Saga I. Saga V
+   membuka siapa pengirimnya dan mengapa setiap perkara yang dimenangkan selalu
+   menyingkirkan saingan satu faksi.
+6. **Endah Larasati.** Mentor pertama, Kajari Waringin, lalu Kajati. Gugur dalam
+   bom mobil di Saga III. Saga VII membuka bahwa kematiannya direkayasa.
+7. **Bagas.** Remaja yang diperalat pamannya di Saga I. Jika protagonis
+   memperlakukannya sebagai anak korban eksploitasi, ia kembali di Saga VI
+   sebagai analis forensik digital. Jika tidak, ia kembali sebagai peretas yang
+   bekerja untuk lawan, dan masih bisa ditarik pulang.
+
+## Ringkasan saga dan twist
+
+### Saga I · Akar Serabut (Akta 1–5)
+
+| Akta | Judul | Pelaku | Twist |
+| --- | --- | --- | --- |
+| 1 | Timbangan Pasar Kembang | Darto, mandor pasar | Pelapor pencurian adalah pelaku pengurangan takaran; Bu Mirah mengambil barang miliknya sendiri. |
+| 2 | Tas Sekolah | Om Jarot | Kakak Bagas sendiri yang melapor; Bagas bukan pemakai, ia anak yang diperalat. |
+| 3 | Arisan Berkah | Mira Kartika, Rio Pradana | Pemengaruh yang tampak menipu adalah wajah; suaminya operator, uang lewat DanaKilat. |
+| 4 | Surat Merpati | Tono, Seno Pratama | Kepala desa yang ditahan tidak bersalah; pengadu anonim adalah pelaku. Amplop merpati pertama muncul. |
+| 5 | Api di Gudang Bukti | "Kobra", penagih utang | Pembakar gudang dibayar dari dua perkara berbeda: benang pertama antarpelaku. |
+
+### Saga II · Akar Tunggang (Akta 6–9)
+
+| Akta | Judul | Pelaku | Twist |
+| --- | --- | --- | --- |
+| 6 | Solar untuk Siapa | Haji Darsa, oknum dinas | Rekomendasi solar nelayan dipakai untuk kapal hantu; ketua koperasi nelayan ikut menandatangani karena terjerat utang. |
+| 7 | Sungai Merah | PT Sela Nikel Perkasa | Hasil lab dipalsukan; insinyur yang "bunuh diri" dibunuh. Perusahaan patungan Wiratama dan Meridian. |
+| 8 | Sertifikat Ganda | Mafia tanah, Notaris Wibisono | Notaris dari Saga I kembali; Seno mengatur dari luar atau dari balik jeruji. |
+| 9 | Bupati di Ujung Dermaga | Bupati Hartawan Lubis | Kasi Intel yang paling ramah adalah pembocor. Ponsel bupati menyimpan panggilan ke "BW". |
+
+### Saga III · Batang (Akta 10–13)
+
+| Akta | Judul | Pelaku | Twist |
+| --- | --- | --- | --- |
+| 10 | Debitur Hantu | Direksi Bank Karya | Debitur fiktif memakai identitas peminjam DanaKilat, termasuk orang-orang dari Saga I. |
+| 11 | Tenda yang Tak Pernah Tiba | Yayasan istri gubernur | Dana bencana dikorupsi; pertanyaan tuntutan pidana mati dalam keadaan tertentu. |
+| 12 | Bom di Simpang Lima | Profesional bayaran | Endah gugur sebelum bersaksi. Kelompok yang dituduh hanya kambing hitam. |
+| 13 | Jaringan Tunas | Gubernur Surya Atmaja, Wibisono | Jaringan Tunas adalah mesin cuci uang Wiratama Group; perintah datang dari "Jalan Merdeka". |
+
+### Saga IV · Dahan (Akta 14–17)
+
+| Akta | Judul | Pelaku | Twist |
+| --- | --- | --- | --- |
+| 14 | Gedung Bundar | Pejabat kementerian | Kuota ekspor bijih dijual; sahabat lama Dimas punya utang budi pada Wiratama. |
+| 15 | Kuota Bijih | Menteri Iskandar Mulya, Baskara Wiratama | Baskara menyerahkan bukti terhadap menteri: korban yang ia pilih adalah saingannya. |
+| 16 | Palu yang Dibeli | Makelar perkara | Putusan kasasi hendak dibeli; uang tunai menumpuk di rumah mantan pejabat pengadilan. |
+| 17 | Wajah Palsu | Wakil Jaksa Agung Johan Saputra | Video suap protagonis adalah rekayasa dari data Kilat Data; atasan sendiri yang memesannya. |
+
+### Saga V · Mahkota (Akta 18–21)
+
+| Akta | Judul | Pelaku | Twist |
+| --- | --- | --- | --- |
+| 18 | Merpati | Kirana Adiwangsa | Pengirim amplop adalah kepala staf Wakil Presiden. Semua kemenangan protagonis menyingkirkan saingan faksinya. |
+| 19 | Data Rakyat | Kilat Data | Data 80 juta peminjam dipakai untuk pemetaan pemilih dan pemerasan. |
+| 20 | Kursi Kosong | Faksi Wakil Presiden | Presiden sakit; laporan medis hendak dipalsukan untuk menyatakan "berhalangan tetap". |
+| 21 | Mahkota | Wakil Presiden Hartono Sasmita | Wapres pun tunduk pada dokumen bernama "Proyek Kanopi". |
+
+### Saga VI · Kanopi (Akta 22–25)
+
+| Akta | Judul | Pelaku | Twist |
+| --- | --- | --- | --- |
+| 22 | Arbitrase Senyap | Halcyon Meridian Group | Gugatan arbitrase miliaran dolar untuk menghentikan penuntutan; satu arbiter punya hubungan tersembunyi. |
+| 23 | Kabel di Dasar Laut | Edmund Kael, intelijen Federasi Arvena | Direktur teknik smelter dari Saga II adalah perwira intelijen berkekebalan diplomatik. |
+| 24 | Dua Bendera | Arvena dan Sorin | Dua negara yang tampak bermusuhan diatur oleh meja yang sama. |
+| 25 | Dewan Bayangan | Dewan Kanopi | Tujuh kursi, satu bernama Penenun, dan suaranya sangat dikenal protagonis. |
+
+### Saga VII · Benih (Akta 26–28)
+
+| Akta | Judul | Pelaku | Twist |
+| --- | --- | --- | --- |
+| 26 | Penenun | Endah Larasati | Mentor yang gugur masih hidup dan memimpin cabang Kanopi Asia Tenggara. |
+| 27 | Konvensi | Dr. Ilse Varga | Ketua komisi persiapan Otoritas Integritas Global adalah Ketua Dewan Kanopi. |
+| 28 | Akar dan Kanopi | Seluruh jaringan | Kanopi ingin mengakhiri korupsi dengan mengakhiri kedaulatan dan koreksi demokratis. |
+
+## Struktur cabang
+
+- **Cabang samping** membuka bukti tambahan lalu kembali ke alur utama.
+  Bukti itu membuka opsi lebih baik di bab berikutnya (opsi bergembok bukti).
+- **Cabang garpu** memecah alur menjadi dua jalur (senyap atau terbuka) selama
+  beberapa bab, lalu bertemu kembali dengan flag berbeda.
+- **Cabang berlapis** bercabang lagi di dalam cabang dan bisa berakhir lebih
+  cepat (gugur, dimutasi, dibungkam, terbeli, mundur).
+- **Rute bersyarat** memilih bab berikutnya berdasarkan flag, integritas,
+  kepemimpinan, atau tingkat ancaman.
+- **Akhir saga**: di ujung setiap saga, pemain bisa berhenti dengan akhir saga
+  yang ditentukan pilihannya, atau lanjut ke saga berikutnya.
+
+## Statistik
+
+- **Integritas** (0–100): kejujuran dan kepatuhan prosedur.
+- **Kepemimpinan** (0–100): kemampuan menggerakkan tim dan lembaga.
+- **Ancaman** (0–100): seberapa besar lawan menganggapmu bahaya. Ancaman tinggi
+  membuka bab berbahaya dan sebagian akhir tragis.
+- **Poin**: kualitas keputusan; peringkat akhir dihitung dari poin dibanding
+  poin maksimum pada jalur yang benar-benar kamu lalui.
+
+## Dasar hukum yang dipakai
+
+UU 16/2004 jo. UU 11/2021 tentang Kejaksaan; UU 1/2023 tentang KUHP (berlaku 2
+Januari 2026); UU 20/2025 tentang KUHAP (berlaku 2 Januari 2026, antara lain
+keadilan restoratif Pasal 79–88, pengakuan bersalah Pasal 78, perjanjian
+penundaan penuntutan bagi korporasi Pasal 328); UU 1/2026 tentang Penyesuaian
+Pidana; UU 31/1999 jo. UU 20/2001 tentang Tipikor; UU 8/2010 tentang TPPU;
+UU 11/2012 tentang SPPA; UU 35/2009 tentang Narkotika; UU 31/2014 tentang
+Perlindungan Saksi dan Korban; UU 32/2009 tentang PPLH; UU 27/2022 tentang
+Pelindungan Data Pribadi; UU 1/2006 tentang Bantuan Timbal Balik; UU 1/1979
+tentang Ekstradisi; UNCAC; Konvensi Wina 1961.
