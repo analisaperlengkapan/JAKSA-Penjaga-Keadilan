@@ -10,20 +10,20 @@ window.VN_DATA = {
  "defaultName": "Arka",
  "stats": {
   "sagas": 7,
-  "acts": 28,
-  "main": 142,
-  "branches": 34,
-  "chapters": 176,
-  "decisions": 217,
-  "options": 574,
-  "beats": 907,
-  "endings": 53,
-  "early": 27,
-  "sagaEndings": 18,
-  "finalEndings": 8,
-  "clues": 114,
-  "cast": 85,
-  "words": 57248
+  "acts": 31,
+  "main": 157,
+  "branches": 49,
+  "chapters": 206,
+  "decisions": 257,
+  "options": 688,
+  "beats": 1080,
+  "endings": 69,
+  "early": 40,
+  "sagaEndings": 20,
+  "finalEndings": 9,
+  "clues": 133,
+  "cast": 103,
+  "words": 71002
  },
  "cast": {
   "endah": {
@@ -449,6 +449,87 @@ window.VN_DATA = {
    "look": "suit grey",
    "intro": "Baskara Wiratama, pemilik Wiratama Group. Jarang terlihat, jarang bersuara, dan selalu didengar."
   },
+  "ningsih": {
+   "name": "Ningsih Paramitha",
+   "initials": "NP",
+   "role": "Kepala Seksi Intelijen · Kejari Bukit Kemuning",
+   "label": "Kasi Intel",
+   "tone": "#b6a3c9",
+   "look": "hijab glasses",
+   "intro": "Ningsih Paramitha, Kasi Intel Kejari Bukit Kemuning. Mencatat semua hal di buku bersampul batik, termasuk siapa yang terlalu sering tersenyum."
+  },
+  "fadli": {
+   "name": "Fadli Ramadhan",
+   "initials": "FR",
+   "role": "Kepala Seksi Pidana Umum · Kejari Bukit Kemuning",
+   "label": "Kasi Pidum",
+   "tone": "#9db7a4",
+   "look": "short glasses",
+   "intro": "Fadli Ramadhan, Kasi Pidum. Membaca berkas dengan pensil merah dan tidak pernah membiarkan satu pasal pun lewat tanpa ditanya."
+  },
+  "teguh": {
+   "name": "Teguh Santosa",
+   "initials": "TS",
+   "role": "Ketua Bawaslu Kabupaten Bukit Kemuning",
+   "label": "Ketua Bawaslu",
+   "tone": "#a7b08f",
+   "look": "short grey",
+   "intro": "Teguh Santosa, ketua Bawaslu kabupaten. Selalu membawa kalender tahapan pilkada yang dilipat empat di saku kemeja."
+  },
+  "darmi": {
+   "name": "Darmi",
+   "initials": "DM",
+   "role": "Buruh tani · Desa Sungai Rambai",
+   "label": "Tersangka",
+   "tone": "#c7a684",
+   "look": "hijab grey",
+   "intro": "Mbah Darmi, enam puluh delapan tahun, memungut brondolan sawit di tepi kebun seperti yang dilakukan orang kampungnya sejak dulu."
+  },
+  "sutan": {
+   "name": "Sutan Harahap",
+   "initials": "SH",
+   "role": "General Manager · PT Kemuning Agro Lestari",
+   "label": "GM Perkebunan",
+   "tone": "#a59c7f",
+   "look": "suit short mustache",
+   "intro": "Sutan Harahap, manajer kebun sawit terbesar di kabupaten. Bicara dalam ton dan hektare, jarang dalam nama orang."
+  },
+  "wardah": {
+   "name": "Wardah Siregar",
+   "initials": "WS",
+   "role": "Calon Bupati Nomor Urut 1",
+   "label": "Calon Nomor 1",
+   "tone": "#c9a1a6",
+   "look": "hijab",
+   "intro": "Hj. Wardah Siregar, istri bupati dua periode yang baru selesai menjabat. Ramah, berhitung, dan selalu ditemani tiga ajudan."
+  },
+  "rangga": {
+   "name": "Rangga Kusuma",
+   "initials": "RK",
+   "role": "Calon Bupati Nomor Urut 2",
+   "label": "Calon Nomor 2",
+   "tone": "#8eaacb",
+   "look": "short",
+   "intro": "Rangga Kusuma, mantan camat berusia tiga puluh delapan. Kampanyenya kebanyakan lewat video pendek dan sepeda motor."
+  },
+  "kaswadi": {
+   "name": "Kaswadi",
+   "initials": "KW",
+   "role": "Koordinator Lapangan · Posko \"Kemuning Maju\"",
+   "label": "Korlap Relawan",
+   "tone": "#8d806d",
+   "look": "cap mustache",
+   "intro": "Kaswadi, koordinator relawan yang hafal nama setiap ketua RT dan utang setiap warganya."
+  },
+  "aldo": {
+   "name": "Aldo Wirasena",
+   "initials": "AW",
+   "role": "Analis Data · Pusat Kajian Demokrasi Digital",
+   "label": "Analis Survei",
+   "tone": "#9aa7c4",
+   "look": "short glasses",
+   "intro": "Aldo Wirasena, analis data dari sebuah lembaga kajian di ibu kota. Menyebut warga sebagai \"segmen\" dan desa sebagai \"klaster\"."
+  },
   "maya": {
    "name": "Maya Anindita",
    "initials": "MA",
@@ -530,6 +611,42 @@ window.VN_DATA = {
    "look": "short beard",
    "intro": "Galang \"Si Jam\", mantan juru ledak tambang. Selalu memakai dua jam tangan dan tidak pernah terlambat satu detik pun."
   },
+  "benny": {
+   "name": "Benny Tarigan",
+   "initials": "BT",
+   "role": "Kepala Lapas Kelas I Bandar Karya",
+   "label": "Kalapas",
+   "tone": "#a2967e",
+   "look": "short mustache",
+   "intro": "Benny Tarigan, kepala lapas yang selalu bicara soal \"kapasitas berlebih\" dan tidak pernah soal ponsel di dalam sel."
+  },
+  "dodi": {
+   "name": "Dodi Pratama",
+   "initials": "DP",
+   "role": "Mahasiswa · Tersangka Narkotika",
+   "label": "Tersangka",
+   "tone": "#a9bcd0",
+   "look": "short",
+   "intro": "Dodi Pratama, sembilan belas tahun, mahasiswa semester tiga yang ditangkap dengan 0,8 gram sabu dan ponsel penuh foto pinggir jalan."
+  },
+  "irawati": {
+   "name": "Irawati Siahaan",
+   "initials": "IS",
+   "role": "Kepala Bidang Pemberantasan · BNN Provinsi Nusa Karya",
+   "label": "Kabid Berantas BNNP",
+   "tone": "#9fb5a8",
+   "look": "short police",
+   "intro": "Irawati Siahaan, perwira BNN provinsi yang sudah dua kali kehilangan informan karena kebocoran dari dalam."
+  },
+  "vania": {
+   "name": "Vania Kristanti",
+   "initials": "VK",
+   "role": "Kepala Kepatuhan · PT Koinara Digital Aset",
+   "label": "Kepatuhan Bursa Kripto",
+   "tone": "#c3a9c9",
+   "look": "long glasses",
+   "intro": "Vania Kristanti, kepala kepatuhan pedagang aset kripto berizin. Bicara dalam alamat dompet dan nilai hash."
+  },
   "hasan": {
    "name": "Hasan Basri",
    "initials": "HB",
@@ -602,6 +719,24 @@ window.VN_DATA = {
    "look": "grey glasses suit",
    "intro": "Paulus Hendrawan, hakim agung yang menyimpan setiap amplop yang dikembalikannya, lengkap dengan foto."
   },
+  "heru": {
+   "name": "Heru Lesmana",
+   "initials": "HL",
+   "role": "Staf Sekretariat Pimpinan · Kejaksaan Agung",
+   "label": "Utusan",
+   "tone": "#a9b3a0",
+   "look": "short mustache",
+   "intro": "Heru Lesmana, lima belas tahun mengantar surat dari lantai ke lantai. Ia tahu nama anak setiap pejabat, dan tidak pernah membaca satu pun surat yang dibawanya."
+  },
+  "rinjani": {
+   "name": "Rinjani Putri",
+   "initials": "RP",
+   "role": "Ahli Forensik Suara · Pusat Laboratorium Forensik",
+   "label": "Ahli Suara",
+   "tone": "#a6c3c0",
+   "look": "short glasses",
+   "intro": "Rinjani Putri, ahli forensik suara. Headphone selalu di lehernya, seperti stetoskop dokter."
+  },
   "rizal": {
    "name": "Rizal Fahmi",
    "initials": "RF",
@@ -655,6 +790,15 @@ window.VN_DATA = {
    "tone": "#b3a3c4",
    "look": "suit short glasses",
    "intro": "Yudha Kartanegara, direktur utama Kilat Data. Ia berbicara tentang data seperti petani berbicara tentang panen."
+  },
+  "rennard": {
+   "name": "Tobias Rennard",
+   "initials": "TR",
+   "role": "Konsultan keamanan siber · Kanopi Advisory · warga Federasi Arvena",
+   "label": "Konsultan Kanopi",
+   "tone": "#c7ccd6",
+   "look": "suit blond short pale",
+   "intro": "Tobias Rennard, konsultan keamanan Kanopi Advisory. Ia membawa kunci lemari orang lain, dan tidak pernah bertanya apa isinya."
   },
   "sekar": {
    "name": "Sekar Wiranti",
@@ -780,7 +924,7 @@ window.VN_DATA = {
    "label": "Penenun",
    "tone": "#d1a85e",
    "look": "hijab glasses grey",
-   "intro": "Endah Larasati. Guru pertamamu. Dimakamkan delapan tahun lalu. Masih menulis sesuatu di agenda kecil."
+   "intro": "Endah Larasati. Guru pertamamu. Dimakamkan hampir sepuluh tahun lalu. Masih menulis sesuatu di agenda kecil."
   },
   "ayu": {
    "name": "Ayu Rahmawati",
@@ -790,6 +934,24 @@ window.VN_DATA = {
    "tone": "#b8c9b0",
    "look": "hijab",
    "intro": "Ayu Rahmawati, dua puluh satu tahun. Ibunya tewas dalam bom mobil yang tercatat menewaskan orang lain."
+  },
+  "bondan": {
+   "name": "Bondan Satria",
+   "initials": "BS",
+   "role": "Adik ipar Presiden · mantan bendahara tim kampanye",
+   "label": "Bendahara Kampanye",
+   "tone": "#b39f86",
+   "look": "short glasses",
+   "intro": "Bondan Satria, adik ipar Presiden. Mantan bendahara tim kampanye yang menyimpan setiap kuitansi dalam map plastik menurut tanggal."
+  },
+  "utami": {
+   "name": "Utami Rahayu",
+   "initials": "UR",
+   "role": "Menteri Sekretaris Negara",
+   "label": "Mensesneg",
+   "tone": "#b7a6b8",
+   "look": "hijab glasses",
+   "intro": "Utami Rahayu, Menteri Sekretaris Negara. Mengatur jadwal Presiden sampai hitungan menit, dan pintu Istana sampai hitungan engsel."
   }
  },
  "sagas": [
@@ -833,7 +995,7 @@ window.VN_DATA = {
     "darto_diproses",
     "danakilat_curiga"
    ],
-   "acts": "6–9"
+   "acts": "6–10"
   },
   {
    "number": 3,
@@ -863,9 +1025,17 @@ window.VN_DATA = {
     "kael_dpo",
     "baskara_dicatat",
     "berkas_utuh",
-    "solar_snp"
+    "solar_snp",
+    "b_hgu_kemuning",
+    "hgu_diperiksa",
+    "darmi_dimaafkan",
+    "pilkada_bersih",
+    "aldo_saksi",
+    "b_pkdd_kemuning",
+    "pkdd_dilaporkan",
+    "serah_terima_rapi"
    ],
-   "acts": "10–13"
+   "acts": "11–15"
   },
   {
    "number": 4,
@@ -900,9 +1070,25 @@ window.VN_DATA = {
     "dvi_dicatat",
     "pemuda_bebas",
     "gubernur_tersangka_sah",
-    "endah_dipercaya"
+    "endah_dipercaya",
+    "b_hgu_kemuning",
+    "hgu_diperiksa",
+    "darmi_dimaafkan",
+    "pilkada_bersih",
+    "aldo_saksi",
+    "b_pkdd_kemuning",
+    "pkdd_dilaporkan",
+    "serah_terima_rapi",
+    "rentut_objektif",
+    "b_corvin_custody",
+    "b_garda_corvin",
+    "corvin_dicatat",
+    "kalapas_disidik",
+    "kripto_dibekukan",
+    "dodi_selamat",
+    "kobra_dilindungi"
    ],
-   "acts": "14–17"
+   "acts": "16–19"
   },
   {
    "number": 5,
@@ -954,9 +1140,27 @@ window.VN_DATA = {
     "b_johan_pesan",
     "johan_kpk",
     "johan_bicara",
-    "taat_pemeriksaan"
+    "taat_pemeriksaan",
+    "b_hgu_kemuning",
+    "hgu_diperiksa",
+    "darmi_dimaafkan",
+    "pilkada_bersih",
+    "aldo_saksi",
+    "b_pkdd_kemuning",
+    "pkdd_dilaporkan",
+    "serah_terima_rapi",
+    "rentut_objektif",
+    "b_corvin_custody",
+    "b_garda_corvin",
+    "corvin_dicatat",
+    "kalapas_disidik",
+    "kripto_dibekukan",
+    "dodi_selamat",
+    "kobra_dilindungi",
+    "b_utusan_kejaksaan",
+    "utusan_dilaporkan"
    ],
-   "acts": "18–21"
+   "acts": "20–23"
   },
   {
    "number": 6,
@@ -1022,9 +1226,29 @@ window.VN_DATA = {
     "mk_bukti_kuat",
     "hartono_adil",
     "bupati_tersangka",
-    "snp_dituntut"
+    "snp_dituntut",
+    "b_hgu_kemuning",
+    "hgu_diperiksa",
+    "darmi_dimaafkan",
+    "pilkada_bersih",
+    "aldo_saksi",
+    "b_pkdd_kemuning",
+    "pkdd_dilaporkan",
+    "serah_terima_rapi",
+    "rentut_objektif",
+    "b_corvin_custody",
+    "b_garda_corvin",
+    "corvin_dicatat",
+    "kalapas_disidik",
+    "kripto_dibekukan",
+    "dodi_selamat",
+    "kobra_dilindungi",
+    "b_utusan_kejaksaan",
+    "utusan_dilaporkan",
+    "b_kunci_kanopi",
+    "rennard_diperiksa"
    ],
-   "acts": "22–25"
+   "acts": "24–27"
   },
   {
    "number": 7,
@@ -1098,9 +1322,33 @@ window.VN_DATA = {
     "b_rekaman_dewan",
     "b_suara_penenun",
     "kunci_sah",
-    "kursi_ditolak"
+    "kursi_ditolak",
+    "b_hgu_kemuning",
+    "hgu_diperiksa",
+    "darmi_dimaafkan",
+    "pilkada_bersih",
+    "aldo_saksi",
+    "b_pkdd_kemuning",
+    "pkdd_dilaporkan",
+    "serah_terima_rapi",
+    "rentut_objektif",
+    "b_corvin_custody",
+    "b_garda_corvin",
+    "corvin_dicatat",
+    "kalapas_disidik",
+    "kripto_dibekukan",
+    "dodi_selamat",
+    "kobra_dilindungi",
+    "b_utusan_kejaksaan",
+    "utusan_dilaporkan",
+    "b_kunci_kanopi",
+    "rennard_diperiksa",
+    "b_agen_t114",
+    "t114_dilacak",
+    "rio_bersaksi",
+    "b_perintah_weaver"
    ],
-   "acts": "26–28"
+   "acts": "28–31"
   }
  ],
  "acts": [
@@ -1193,6 +1441,17 @@ window.VN_DATA = {
   },
   {
    "number": 10,
+   "title": "Kemuning Memilih",
+   "motif": "Pilkada, nenek di tepi kebun, dan survei yang terlalu tepat",
+   "rank": "Kepala Kejaksaan Negeri · Jaksa Madya · Kejari Bukit Kemuning",
+   "saga": 2,
+   "summary": "Setahun pertama sebagai Kajari definitif: Forkopimda, prapenuntutan, Sentra Gakkumdu, dan uji coba yang kelak menjadi senjata nasional.",
+   "promote": "Mutasi dan promosi: SK Jaksa Agung menempatkanmu sebagai Kepala Kejaksaan Negeri Bukit Kemuning dengan kenaikan pangkat menjadi Jaksa Madya. Tanjung Sela menerima Kajari definitif baru, dan kamu menyeberang ke kabupaten di punggung bukit: kebun sawit di lereng, kopi di puncak, dan pilkada tujuh bulan lagi.",
+   "jenjang": "kajari",
+   "difficulty": "Menengah"
+  },
+  {
+   "number": 11,
    "title": "Debitur Hantu",
    "motif": "Tiga ribu empat ratus peminjam yang tidak pernah meminjam",
    "rank": "Asisten Tindak Pidana Khusus · Jaksa Madya · Kejati Nusa Karya",
@@ -1202,7 +1461,7 @@ window.VN_DATA = {
    "difficulty": "Sulit"
   },
   {
-   "number": 11,
+   "number": 12,
    "title": "Tenda yang Tak Pernah Tiba",
    "motif": "Bencana, yayasan istri gubernur, dan tuntutan yang diteriakkan massa",
    "rank": "Asisten Tindak Pidana Khusus · Jaksa Utama Pratama · Kejati Nusa Karya",
@@ -1212,7 +1471,7 @@ window.VN_DATA = {
    "difficulty": "Sulit"
   },
   {
-   "number": 12,
+   "number": 13,
    "title": "Bom di Simpang Lima",
    "motif": "Mentor yang gugur, tiga pemuda, dan juru ledak yang tepat waktu",
    "rank": "Wakil Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya",
@@ -1222,7 +1481,7 @@ window.VN_DATA = {
    "difficulty": "Sulit"
   },
   {
-   "number": 13,
+   "number": 14,
    "title": "Jaringan Tunas",
    "motif": "Dua ratus empat belas akar, satu vila di bukit, dan alamat bernama Jalan Merdeka",
    "rank": "Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Muda · Kejati Nusa Karya",
@@ -1232,7 +1491,18 @@ window.VN_DATA = {
    "difficulty": "Sulit"
   },
   {
-   "number": 14,
+   "number": 15,
+   "title": "Dinding yang Berlubang",
+   "motif": "Lapas yang dikendalikan dari dalam dan pembayar yang sama untuk tiga kekerasan",
+   "rank": "Kepala Kejaksaan Tinggi · Jaksa Utama Muda · Kejati Nusa Karya",
+   "saga": 3,
+   "summary": "Tiga bulan sebagai Kajati definitif: koordinasi lintas lembaga, rehabilitasi atau penuntutan, aset kripto, dan benang yang menghubungkan api di Waringin, menara di Tanjung Sela, dan bom di Simpang Lima.",
+   "promote": "Pengecualian kedua dalam SK: Plt. Kajati didefinitifkan di kursi yang sama selama perkara Gubernur berjalan. Kamu Kepala Kejaksaan Tinggi Nusa Karya, membawahi semua Kejari di provinsi ini.",
+   "jenjang": "kajati",
+   "difficulty": "Sulit"
+  },
+  {
+   "number": 16,
    "title": "Gedung Bundar",
    "motif": "Dua koma empat juta ton \"tanah urug\"",
    "rank": "Direktur Penyidikan · Jaksa Utama Muda · Kejaksaan Agung",
@@ -1242,7 +1512,7 @@ window.VN_DATA = {
    "difficulty": "Sangat Sulit"
   },
   {
-   "number": 15,
+   "number": 17,
    "title": "Kuota Bijih",
    "motif": "Menteri, konglomerat, dan sahabat yang dibeli dengan jantung anaknya",
    "rank": "Direktur Penyidikan · Jaksa Utama Madya · Kejaksaan Agung",
@@ -1252,7 +1522,7 @@ window.VN_DATA = {
    "difficulty": "Sangat Sulit"
   },
   {
-   "number": 16,
+   "number": 18,
    "title": "Palu yang Dibeli",
    "motif": "Makelar perkara dan rumah yang dindingnya uang",
    "rank": "Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus · Jaksa Utama Madya · Kejaksaan Agung",
@@ -1262,7 +1532,7 @@ window.VN_DATA = {
    "difficulty": "Sangat Sulit"
   },
   {
-   "number": 17,
+   "number": 19,
    "title": "Wajah Palsu",
    "motif": "Video dua puluh detik dan wajahmu sendiri yang menerima suap",
    "rank": "Jaksa Agung Muda Tindak Pidana Khusus · Jaksa Utama · Kejaksaan Agung",
@@ -1272,7 +1542,7 @@ window.VN_DATA = {
    "difficulty": "Sangat Sulit"
   },
   {
-   "number": 18,
+   "number": 20,
    "title": "Merpati",
    "motif": "Perempuan yang memilihkan musuh untukmu",
    "rank": "Wakil Jaksa Agung · Jaksa Utama · Kejaksaan Agung",
@@ -1283,7 +1553,7 @@ window.VN_DATA = {
    "jenjang": "wakilja"
   },
   {
-   "number": 19,
+   "number": 21,
    "title": "Data Rakyat",
    "motif": "Delapan puluh juta orang yang tidak tahu bahwa mereka telah dijual",
    "rank": "Wakil Jaksa Agung · Jaksa Utama · Kejaksaan Agung",
@@ -1293,7 +1563,7 @@ window.VN_DATA = {
    "difficulty": "Ekstrem"
   },
   {
-   "number": 20,
+   "number": 22,
    "title": "Kursi Kosong",
    "motif": "Selembar surat untuk mengosongkan kursi Presiden",
    "rank": "Pelaksana Tugas Jaksa Agung · Jaksa Utama · Kejaksaan Agung",
@@ -1304,7 +1574,7 @@ window.VN_DATA = {
    "difficulty": "Ekstrem"
   },
   {
-   "number": 21,
+   "number": 23,
    "title": "Mahkota",
    "motif": "Ketika mahkota ternyata hanya piring di meja yang lebih besar",
    "rank": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
@@ -1315,7 +1585,7 @@ window.VN_DATA = {
    "difficulty": "Ekstrem"
   },
   {
-   "number": 22,
+   "number": 24,
    "title": "Arbitrase Senyap",
    "motif": "Delapan koma empat miliar dolar untuk menghentikan sebuah penuntutan",
    "rank": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
@@ -1325,7 +1595,7 @@ window.VN_DATA = {
    "jenjang": "ja"
   },
   {
-   "number": 23,
+   "number": 25,
    "title": "Kabel di Dasar Laut",
    "motif": "Perwira intelijen dengan dua zona waktu di pergelangan tangannya",
    "rank": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
@@ -1335,7 +1605,7 @@ window.VN_DATA = {
    "difficulty": "Global"
   },
   {
-   "number": 24,
+   "number": 26,
    "title": "Dua Bendera",
    "motif": "Dua negara yang saling mengancam, digerakkan tangan yang sama",
    "rank": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
@@ -1345,7 +1615,7 @@ window.VN_DATA = {
    "difficulty": "Global"
   },
   {
-   "number": 25,
+   "number": 27,
    "title": "Dewan Bayangan",
    "motif": "Tujuh kursi, dan satu suara yang kamu kenal",
    "rank": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
@@ -1355,7 +1625,7 @@ window.VN_DATA = {
    "difficulty": "Global"
   },
   {
-   "number": 26,
+   "number": 28,
    "title": "Penenun",
    "motif": "Makam yang kosong dan guru yang menenun jaringan",
    "rank": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
@@ -1366,7 +1636,7 @@ window.VN_DATA = {
    "jenjang": "ja"
   },
   {
-   "number": 27,
+   "number": 29,
    "title": "Konvensi",
    "motif": "Seratus delapan puluh negara dan satu pasal yang menghapus koreksi",
    "rank": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
@@ -1376,7 +1646,17 @@ window.VN_DATA = {
    "difficulty": "Puncak"
   },
   {
-   "number": 28,
+   "number": 30,
+   "title": "Istana Kaca",
+   "motif": "Skor yang setengah benar dan saudara yang terlalu dekat",
+   "rank": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
+   "saga": 7,
+   "summary": "LUMEN menilai Presiden merah. Sebagian tuduhannya ternyata benar, dan kebenaran itu sengaja ditanam bertahun-tahun lalu, mulai dari sebuah kabupaten di punggung bukit.",
+   "jenjang": "ja",
+   "difficulty": "Puncak"
+  },
+  {
+   "number": 31,
    "title": "Akar dan Kanopi",
    "motif": "Dunia tanpa korupsi, atau dunia yang masih bisa mengoreksi dirinya",
    "rank": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
@@ -7062,7 +7342,7 @@ window.VN_DATA = {
   },
   {
    "id": 2406,
-   "title": "Dari Akar ke Batang",
+   "title": "Serah Terima",
    "act": 9,
    "saga": 2,
    "beats": [
@@ -7117,36 +7397,43 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "Di meja Kajari ada tumpukan berita acara serah terima: daftar perkara, barang bukti, tunggakan eksekusi, dan satu lemari besi berisi berkas Wiratama yang belum boleh dibuka siapa pun selain penyidiknya. Kamu menandatanganinya lembar demi lembar di depan Kajari baru."
+     "text": "Di meja Kajari ada tumpukan berita acara serah terima: daftar perkara, barang bukti, tunggakan eksekusi, dan satu lemari besi berisi berkas Wiratama yang belum boleh dibuka siapa pun selain penyidiknya. Kajari baru, Pak Sitompul, membaca daftar itu sambil mengernyit. Ia datang dari Kejari di pegunungan dan belum pernah melihat laut sedekat ini."
     },
     {
-     "who": "endah",
-     "text": "(telepon) Saya Kajati Nusa Karya sekarang, {nama}. Pimpin Bukit Kemuning baik-baik setahun ini. Setelah itu saya butuh Asisten Tindak Pidana Khusus. Bank Karya. Ada debitur yang tidak pernah ada. Ribuan. Beberapa namanya akan kamu kenali."
-    },
-    {
-     "who": "endah",
-     "text": "Saya juga menerima surat bercap merpati. Isinya sama dengan yang kamu terima, kata demi kata: \"Kamu sudah sampai batang. Batang lebih mudah ditebang daripada akar.\""
+     "who": "narrator",
+     "text": "Andi berbisik di sampingmu: \"Pak, berkas Wiratama itu... kalau Kajari baru tidak paham, bisa tidur lima tahun di lemari. Bapak bawa salinannya saja. Siapa yang tahu?\""
     }
    ],
    "choices": [
     {
-     "prompt": "Ke mana kariermu melangkah?",
+     "prompt": "Bagaimana kamu menyerahkan jabatan dan perkara?",
      "options": [
       {
-       "label": "Terima tawaran Endah. Setahun di Bukit Kemuning, lalu Kejati Nusa Karya sebagai Asisten Tindak Pidana Khusus.",
+       "label": "Serahkan seluruh perkara dengan berita acara, termasuk lemari besi yang disegel; tulis memo risiko untuk Kajari baru: kebocoran dari Kasi Intel, saksi yang perlu dilindungi, dan tenggat berkas Wiratama. Tolak usul Andi dengan halus.",
        "points": 10,
-       "integrity": 1,
-       "leadership": 1,
-       "next": 3101,
-       "outcome": "Andi menangis lebih keras darimu di halaman Kejari Tanjung Sela. Setahun kemudian, SK promosi tiba di Bukit Kemuning, dan bus ke Bandar Karya berangkat pagi-pagi. Di tas, agenda Endah, bagan kepemilikan SNP, dan satu kata yang belum kamu pahami: Kanopi.",
-       "why": "Mutasi dan promosi jaksa mengikuti kebutuhan organisasi serta pola tour of duty dan tour of area: pejabat berpindah satuan kerja agar tidak terikat jaringan lokal dan belajar menangani wilayah yang lebih luas."
+       "integrity": 2,
+       "leadership": 2,
+       "flags": [
+        "serah_terima_rapi"
+       ],
+       "outcome": "Pak Sitompul membaca memo itu dua kali, lalu menyalami Andi. \"Kalau begitu kamu yang jaga lemari ini. Kamu yang paling tahu isinya.\" Andi berdiri lebih tegak daripada biasanya.",
+       "why": "Serah terima jabatan dituangkan dalam berita acara yang memuat perkara, barang bukti, dan tanggung jawab yang beralih. Berkas perkara bersifat rahasia dan hanya boleh dikuasai pejabat yang berwenang; pejabat lama menjamin kesinambungan lewat catatan resmi, bukan lewat salinan pribadi."
       },
       {
-       "label": "Tetap di jalur kewilayahan. Bukit Kemuning baru kamu pimpin, dan pesisir Nusa Karya masih butuh penjaga.",
-       "points": 10,
-       "fin": "s2",
-       "outcome": "Kamu menolak dengan sopan. Endah terdiam lama di telepon, lalu tertawa kecil. \"Saya juga pernah menolak. Sekali. Jaga dirimu, Kajari.\"",
-       "why": "Kepala Kejari memimpin penegakan hukum di wilayahnya. Pengabdian di daerah sama pentingnya dengan jabatan di tingkat yang lebih tinggi, meski SK mutasi tetap datang setiap beberapa tahun."
+       "label": "Serahkan semuanya sesuai daftar. Kajari baru pasti tahu tugasnya.",
+       "points": 5,
+       "outcome": "Serah terima selesai dalam satu jam. Pak Sitompul meletakkan kunci lemari besi di laci, di bawah kalender meja. Andi menatap laci itu lama.",
+       "why": "Serah terima yang lengkap secara administratif sudah memenuhi kewajiban. Catatan risiko akan membantu pejabat baru memahami perkara yang sensitif."
+      },
+      {
+       "label": "Ikuti usul Andi. Bawa salinan berkas Wiratama ke Bukit Kemuning, untuk berjaga-jaga.",
+       "points": 1,
+       "integrity": -4,
+       "flags": [
+        "salinan_wiratama"
+       ],
+       "outcome": "Salinan itu kamu masukkan ke kardus bertuliskan \"Buku Pribadi\". Tiga bulan kemudian, seseorang di Bukit Kemuning tahu persis apa isi kardus itu.",
+       "why": "Membawa salinan berkas perkara yang tidak lagi menjadi wewenangmu melanggar kewajiban menjaga kerahasiaan dan dapat dijadikan alat untuk menyerangmu, bahkan bila niatnya baik."
       }
      ]
     }
@@ -7156,13 +7443,863 @@ window.VN_DATA = {
    "bg": "office",
    "echelon": "Kepala Kejaksaan Negeri · Jaksa Madya · Kejari Bukit Kemuning",
    "jenjang": "kajari",
-   "focus": "Mutasi dan promosi, serah terima perkara kepada pejabat baru, dan pilihan karier.",
-   "caseNote": "Bupati Hartawan Lubis divonis. SK datang: kamu menjadi Kepala Kejaksaan Negeri Bukit Kemuning dengan pangkat Jaksa Madya. Pelaksana tugas jarang didefinitifkan di kursi yang sama; Tanjung Sela menerima Kajari baru, dan semua perkara harus diserahterimakan dengan rapi. Lalu Endah Larasati, kini Kepala Kejaksaan Tinggi Nusa Karya, menelepon."
+   "focus": "Mutasi dan promosi, serah terima perkara kepada pejabat baru, dan kerahasiaan berkas perkara.",
+   "caseNote": "Bupati Hartawan Lubis divonis. SK datang: kamu menjadi Kepala Kejaksaan Negeri Bukit Kemuning dengan pangkat Jaksa Madya. Pelaksana tugas jarang didefinitifkan di kursi yang sama; Tanjung Sela menerima Kajari baru, dan semua perkara harus diserahterimakan dengan rapi sebelum kamu menyeberang ke kabupaten di punggung bukit.",
+   "next": 2501
+  },
+  {
+   "id": 2501,
+   "title": "Rapat Forkopimda",
+   "act": 10,
+   "saga": 2,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Bukit Kemuning adalah kabupaten di punggung bukit: kebun sawit di lereng, kopi di puncak, dan satu jalan provinsi yang macet setiap musim panen. Kejarinya kecil, gedungnya tua, dan mobil dinasnya tinggal dua yang kuat menanjak."
+    },
+    {
+     "who": "ningsih",
+     "text": "Ningsih Paramitha, Kasi Intel, Pak. Sebelum rapat, tiga hal. Pilkada tujuh bulan lagi. Dua pasangan calon. Dan semua orang di ruangan itu nanti akan memanggil Bapak \"Pak Kajari kita\"."
+    },
+    {
+     "who": "narrator",
+     "text": "Pendopo kabupaten sejuk dan wangi melati. Penjabat Bupati, birokrat provinsi yang bertugas sampai bupati baru dilantik, membuka rapat dengan pantun tentang kopi."
+    },
+    {
+     "who": "narrator",
+     "text": "Di kursi undangan duduk dua calon. Nomor 1, Hj. Wardah Siregar, istri bupati dua periode yang baru selesai menjabat. Nomor 2, Rangga Kusuma, mantan camat yang kampanyenya kebanyakan lewat video pendek."
+    },
+    {
+     "who": "wardah",
+     "text": "Pak Kajari. Suami saya dulu dekat sekali dengan Kajari sebelum Bapak. Pintu rumah kami selalu terbuka."
+    },
+    {
+     "who": "rangga",
+     "text": "Saya cuma minta satu hal, Pak. Adil. Saya tidak punya uang untuk yang lain."
+    },
+    {
+     "who": "teguh",
+     "text": "Bawaslu butuh jaksa terbaik di Sentra Gakkumdu, Pak. Undang-undang pilkada menghitung tenggat dalam hari. Telat satu tahap, perkara gugur sebelum lahir."
+    },
+    {
+     "who": "narrator",
+     "text": "Penjabat Bupati menyodorkan map: naskah perjanjian hibah tiga mobil dobel kabin \"untuk mendukung pengamanan pilkada\". Di bawah map, amplop cokelat tebal bertuliskan \"operasional pengawalan\"."
+    },
+    {
+     "who": "narrator",
+     "text": "Saat bersalaman, ajudan Bu Wardah berbisik di telingamu: \"Kardus buku pribadi Bapak sudah sampai dengan selamat, ya?\" Ia tersenyum. Kamu tidak.",
+     "if": {
+      "all": [
+       "salinan_wiratama"
+      ]
+     }
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana kamu menanggapi hibah dan amplop itu?",
+     "options": [
+      {
+       "label": "Tolak amplop di tempat dengan sopan. Untuk hibah kendaraan, tunda sampai pilkada selesai; bila masih dibutuhkan, ajukan lewat mekanisme hibah resmi kepada instansi vertikal yang tercatat dan dilaporkan.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 1,
+       "flags": [
+        "hibah_ditunda"
+       ],
+       "outcome": "Pendopo hening sebentar. Penjabat Bupati menarik amplop itu kembali seperti menarik kartu yang salah. Ningsih menulis sesuatu di buku batiknya dan tersenyum kecil.",
+       "why": "Hibah daerah kepada instansi vertikal dimungkinkan melalui perjanjian hibah dan pencatatan resmi, tetapi menerimanya di tengah tahapan pilkada dari pemerintah daerah yang dekat dengan salah satu calon menimbulkan benturan kepentingan. Uang \"operasional\" di luar anggaran adalah gratifikasi yang wajib ditolak atau dilaporkan ke KPK dalam tiga puluh hari kerja (Pasal 12B dan 12C UU Tipikor)."
+      },
+      {
+       "label": "Terima hibah mobil secara resmi sekarang; tolak amplopnya.",
+       "points": 5,
+       "flags": [
+        "hibah_diterima"
+       ],
+       "outcome": "Tiga mobil baru parkir di halaman Kejari minggu depan, lengkap dengan stiker \"Bantuan Pemkab Bukit Kemuning\". Dua minggu kemudian, fotonya beredar di grup relawan Nomor 2: \"Kejari sudah dibeli petahana.\"",
+       "why": "Hibah yang dicatat resmi tidak otomatis melanggar hukum, tetapi waktunya penting. Di masa pilkada, independensi penegak hukum harus tampak, bukan hanya ada."
+      },
+      {
+       "label": "Terima keduanya. Pengamanan pilkada butuh biaya, dan anggaran Kejari memang kurang.",
+       "points": 0,
+       "integrity": -10,
+       "end": "mobil_pendopo",
+       "outcome": "Amplop itu berisi dua ratus juta rupiah. Kamu mencatatnya sebagai \"dukungan operasional\" di buku yang tidak pernah diperiksa siapa pun. Sampai suatu hari, seseorang memeriksanya.",
+       "why": "Uang dari pemerintah daerah di luar anggaran yang diterima pejabat penegak hukum berkaitan dengan jabatannya adalah gratifikasi yang dianggap suap bila tidak dilaporkan, dan dapat menjadi suap bila terkait kewenangan yang sedang dijalankan."
+      }
+     ]
+    },
+    {
+     "prompt": "Siapa yang kamu tugaskan ke Sentra Gakkumdu?",
+     "options": [
+      {
+       "label": "Dua jaksa paling berpengalaman yang tidak punya hubungan keluarga atau usaha dengan kedua calon, setelah Seksi Intel memeriksa latar belakang mereka, ditambah satu jaksa cadangan untuk menjaga tenggat.",
+       "points": 10,
+       "leadership": 2,
+       "flags": [
+        "gakkumdu_kemuning"
+       ],
+       "outcome": "Ningsih menemukan satu nama yang harus dicoret: Jaksa Hamid, sepupu jauh ketua tim pemenangan Nomor 1. Hamid tidak tersinggung. \"Lebih baik dicoret sekarang, Pak, daripada dicoret wartawan nanti.\"",
+       "why": "Jaksa di Sentra Gakkumdu bekerja bersama pengawas pemilu dan penyidik dengan tenggat yang sangat singkat. Personel dipilih berdasarkan kompetensi dan bebas benturan kepentingan."
+      },
+      {
+       "label": "Jaksa paling senior saja. Ia hafal undang-undangnya.",
+       "points": 5,
+       "flags": [
+        "gakkumdu_kemuning"
+       ],
+       "outcome": "Jaksa Hamid memang hafal undang-undangnya. Ia juga sepupu jauh ketua tim pemenangan Nomor 1, hal yang kamu ketahui dari unggahan undangan pernikahan tiga bulan kemudian.",
+       "why": "Kompetensi saja tidak cukup; benturan kepentingan perlu diperiksa sejak awal."
+      }
+     ]
+    }
+   ],
+   "place": "Pendopo Kabupaten Bukit Kemuning",
+   "time": "Tahun 6 · Bulan ke-4",
+   "bg": "office",
+   "focus": "Kajari di Forkopimda: koordinasi tanpa kehilangan independensi; hibah daerah dan gratifikasi di masa pilkada; Sentra Gakkumdu.",
+   "caseNote": "Minggu pertamamu sebagai Kajari Bukit Kemuning. Pilkada tinggal tujuh bulan. Penjabat Bupati mengundang Forkopimda dan menawarkan hibah kendaraan \"untuk mendukung pengamanan pilkada\". Bawaslu meminta jaksa terbaik untuk Sentra Gakkumdu.",
+   "puzzle": "Mana yang boleh diterima, mana yang harus ditolak, dan kapan?",
+   "echelon": "Kepala Kejaksaan Negeri · Jaksa Madya · Kejari Bukit Kemuning",
+   "next": 2502
+  },
+  {
+   "id": 2502,
+   "title": "Sembilan Kilo Brondolan",
+   "act": 10,
+   "saga": 2,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Brondolan: buah sawit yang lepas dari tandannya dan jatuh ke tanah. Harganya di pengepul tiga ribu rupiah per kilo. Sembilan kilo. Dua puluh tujuh ribu rupiah."
+    },
+    {
+     "who": "fadli",
+     "text": "Sangkaannya Pasal 477, Pak. Pencurian pada malam hari, di pekarangan tertutup, dilakukan dua orang atau lebih. Penyidik minta perpanjangan penahanan."
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu membuka foto tempat kejadian. \"Pekarangan tertutup\" itu tepi blok kebun di pinggir jalan desa, tanpa pagar dan tanpa rumah. \"Dua orang atau lebih\" itu Mbah Darmi dan cucunya yang berumur sembilan tahun. \"Malam hari\" itu pukul 17.40."
+    },
+    {
+     "who": "darmi",
+     "text": "(lewat panggilan video dari ruang tahanan Polsek) Saya cuma mungut yang jatuh, Nak. Dari dulu orang kampung mungut. Dulu kebun itu ladang bapak saya."
+    },
+    {
+     "who": "sutan",
+     "text": "(datang tanpa janji) Pak Kajari, ini bukan soal sembilan kilo. Kami kehilangan dua ratus ton setahun dari \"mungut-mungut\" begitu. Kami perlu contoh."
+    },
+    {
+     "who": "fadli",
+     "text": "Satu hal lagi, Pak. Mbah Darmi bukan satu-satunya. Tahun ini perusahaan melaporkan empat puluh dua warga. Semuanya dari Sungai Rambai dan Lubuk Tua, dua desa yang menolak menjual ladang untuk perluasan kebun."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa petunjukmu untuk berkas Mbah Darmi?",
+     "options": [
+      {
+       "label": "Kembalikan berkas dengan petunjuk: tempatnya bukan rumah atau pekarangan tertutup yang ada rumahnya dan nilai barang di bawah Rp500.000, jadi yang tepat adalah pencurian ringan (Pasal 478 KUHP) dengan acara pemeriksaan cepat. Penahanan tidak dapat diperpanjang untuk ancaman seringan itu; minta Mbah Darmi segera dikeluarkan.",
+       "points": 10,
+       "integrity": 3,
+       "leadership": 1,
+       "flags": [
+        "darmi_pasal_tepat"
+       ],
+       "outcome": "Mbah Darmi pulang sore itu juga, dibonceng cucunya. Penyidik Polsek menelepon Fadli dengan nada tersinggung, lalu dua hari kemudian dengan nada lega: \"Sebenarnya kami juga ditekan, Pak.\"",
+       "why": "Dalam KUHP baru, pencurian ringan adalah pencurian yang tidak dilakukan di rumah atau pekarangan tertutup yang ada rumahnya, dengan nilai barang tidak lebih dari Rp500.000. Ancamannya ringan sehingga diperiksa dengan acara cepat dan tidak memenuhi syarat penahanan. Prapenuntutan adalah saat jaksa meluruskan pasal sebelum perkara masuk persidangan."
+      },
+      {
+       "label": "Setujui perpanjangan penahanan; pasalnya diperbaiki nanti di surat dakwaan.",
+       "points": 5,
+       "flags": [
+        "darmi_ditahan_lama"
+       ],
+       "outcome": "Mbah Darmi menghabiskan dua puluh hari lagi di sel Polsek. Video keduanya, menangis di balik jeruji, ditonton lima juta kali.",
+       "why": "Kesalahan pasal sebaiknya diluruskan di prapenuntutan. Menyetujui penahanan atas sangkaan yang tidak sesuai fakta merampas kebebasan tanpa dasar yang cukup."
+      },
+      {
+       "label": "Ikuti sangkaan penyidik. Perusahaan ada benarnya: kalau dibiarkan, pencurian sawit merajalela.",
+       "points": 1,
+       "integrity": -4,
+       "flags": [
+        "darmi_ditahan_lama"
+       ],
+       "outcome": "Berkas dinyatakan lengkap. Di sidang pertama, hakim menatap Mbah Darmi yang duduk membungkuk, lalu menatapmu lebih lama.",
+       "why": "Efek jera bukan alasan untuk memaksakan pasal yang tidak sesuai fakta. Penuntut umum wajib menilai berkas secara objektif, termasuk hal yang meringankan tersangka."
+      }
+     ]
+    },
+    {
+     "prompt": "Perusahaan menolak berdamai. Bagaimana perkara ini diselesaikan?",
+     "options": [
+      {
+       "label": "Ajukan perkara pencurian ringan ke sidang dengan permintaan agar hakim menjatuhkan pemaafan (Pasal 54 ayat (2) KUHP); minta Seksi Intel memetakan empat puluh dua laporan dari desa yang menolak menjual ladang.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 2,
+       "next": 2551,
+       "flags": [
+        "darmi_dimaafkan"
+       ],
+       "if": {
+        "all": [
+         "darmi_pasal_tepat"
+        ]
+       },
+       "outcome": "Putusan hakim satu halaman: Mbah Darmi terbukti memungut brondolan, dan hakim tidak menjatuhkan pidana. Mbah Darmi mencium tangan Fadli, lalu tanganmu. Sore itu Ningsih masuk ruanganmu membawa peta yang penuh titik merah.",
+       "why": "Penghentian penuntutan berdasarkan keadilan restoratif membutuhkan perdamaian dengan korban. Bila korban menolak, KUHP baru masih memberi jalan: hakim dapat tidak menjatuhkan pidana dengan mempertimbangkan ringannya perbuatan, keadaan pribadi pelaku, dan keadaan saat perbuatan terjadi. Penuntut umum dapat memintanya dalam tuntutan."
+      },
+      {
+       "label": "Minta pemaafan hakim di sidang. Empat puluh dua laporan lain biar ditangani penyidik masing-masing.",
+       "points": 7,
+       "flags": [
+        "darmi_dimaafkan"
+       ],
+       "outcome": "Mbah Darmi dimaafkan. Laporan-laporan lain terus berdatangan ke Polsek, satu per minggu, dari dua desa yang sama.",
+       "why": "Permintaan pemaafan hakim tepat. Namun pola laporan pidana yang menyasar warga yang menolak menjual tanah patut diperiksa, karena hukum pidana bisa dipakai sebagai alat tekan dalam sengketa tanah."
+      },
+      {
+       "label": "Tuntut denda ringan. Jalan tengah: perusahaan puas, Mbah Darmi tidak dipenjara.",
+       "points": 3,
+       "integrity": -1,
+       "outcome": "Denda dibayar patungan warga dengan uang receh dalam kantong plastik. Sutan Harahap mengunggah salinan putusan di papan pengumuman kebun: \"Ini akibatnya.\"",
+       "why": "Tuntutan didasarkan pada fakta, kesalahan, dan tujuan pemidanaan, bukan untuk memuaskan pelapor."
+      }
+     ]
+    }
+   ],
+   "place": "Kejari Bukit Kemuning · Ruang Kajari",
+   "time": "Tahun 6 · Bulan ke-5",
+   "bg": "office",
+   "focus": "Prapenuntutan, pencurian ringan (Pasal 478 KUHP), syarat penahanan, keadilan restoratif, dan pemaafan hakim (Pasal 54 ayat (2) KUHP).",
+   "caseNote": "Video Mbah Darmi, 68 tahun, digiring ke Polsek karena memungut sembilan kilogram brondolan sawit di tepi kebun PT Kemuning Agro Lestari, ditonton dua juta kali. Berkasnya tiba dengan sangkaan pencurian dengan pemberatan dan permintaan perpanjangan penahanan.",
+   "puzzle": "Apakah pasal yang disangkakan cocok dengan tempat kejadian dan nilai barangnya?",
+   "echelon": "Kepala Kejaksaan Negeri · Jaksa Madya · Kejari Bukit Kemuning",
+   "next": 2503
+  },
+  {
+   "id": 2551,
+   "title": "Empat Puluh Dua Titik Merah",
+   "act": 10,
+   "saga": 2,
+   "beats": [
+    {
+     "who": "ningsih",
+     "text": "Empat puluh dua laporan, Pak. Pelapornya satu orang: staf legal kebun. Saksinya tiga orang yang sama di setiap laporan. Dan lihat tanggalnya."
+    },
+    {
+     "who": "narrator",
+     "text": "Di peta, titik-titik merah bergerombol di Sungai Rambai dan Lubuk Tua. Laporan pertama dibuat dua hari setelah warga menolak harga ganti rugi dalam rapat desa."
+    },
+    {
+     "who": "ningsih",
+     "text": "Satu lagi. Saya minta data ke Kantor Pertanahan. Hak guna usaha PT Kemuning Agro Lestari habis tiga tahun lalu. Permohonan perpanjangannya mencakup ladang dua desa itu."
+    },
+    {
+     "who": "narrator",
+     "text": "Jadi kebun itu menanam di atas tanah yang izinnya sudah habis, dan melaporkan pencurian terhadap orang-orang yang tanahnya hendak dimasukkan ke izin baru."
+    },
+    {
+     "who": "sutan",
+     "text": "(di telepon) Pak Kajari, saya dengar Intel Bapak minta data HGU kami. Itu urusan perdata dan pertanahan, Pak. Bukan urusan kejaksaan, kan?"
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa langkah Kejari?",
+     "options": [
+      {
+       "label": "Sampaikan temuan kepada Kapolres dan minta gelar perkara bersama atas empat puluh dua laporan; laporkan status HGU kepada Kantor Pertanahan dan pemerintah provinsi; dan perintahkan penyelidikan pidana khusus atas pemanfaatan tanah negara tanpa hak yang merugikan keuangan negara, bila datanya mendukung.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 2,
+       "flags": [
+        "hgu_diperiksa",
+        "b_hgu_kemuning"
+       ],
+       "outcome": "Kapolres datang sendiri ke gelar perkara. Tiga puluh sembilan laporan dihentikan karena tidak cukup bukti. Kantor Pertanahan membekukan permohonan perpanjangan HGU sampai batas ladang warga diukur ulang. Sutan Harahap berhenti menelepon.",
+       "why": "Laporan pidana yang dipakai untuk menekan warga dalam sengketa tanah dapat diuji melalui gelar perkara. Pemanfaatan tanah negara tanpa hak yang sah dapat menimbulkan kerugian negara, dan kejaksaan berwenang menyelidikinya bila unsur tindak pidana korupsi terpenuhi."
+      },
+      {
+       "label": "Teruskan data HGU kepada Kantor Pertanahan. Laporan pidana urusan polisi.",
+       "points": 5,
+       "flags": [
+        "b_hgu_kemuning"
+       ],
+       "outcome": "Kantor Pertanahan mencatat suratmu. Laporan-laporan baru tetap datang, meski lebih jarang.",
+       "why": "Meneruskan data adalah langkah awal yang benar, tetapi pola kriminalisasi juga perlu diuji bersama penyidik."
+      },
+      {
+       "label": "Panggil Sutan Harahap ke kantor dan peringatkan dia secara pribadi.",
+       "points": 2,
+       "integrity": -2,
+       "threat": 5,
+       "outcome": "Sutan datang dengan dua pengacara dan perekam suara. Seminggu kemudian, keluhan \"Kajari mengintimidasi investor\" sampai ke Kejati.",
+       "why": "Peringatan pribadi di luar prosedur tidak punya kekuatan hukum dan mudah dipelintir. Gunakan jalur resmi."
+      }
+     ]
+    }
+   ],
+   "branch": true,
+   "after": 2502,
+   "next": 2503,
+   "place": "Kejari Bukit Kemuning · Ruang Seksi Intelijen",
+   "time": "Tahun 6 · Bulan ke-6",
+   "bg": "archive",
+   "focus": "Laporan pidana sebagai alat tekan sengketa tanah; hak guna usaha yang habis; koordinasi lintas instansi.",
+   "caseNote": "Seksi Intel memetakan empat puluh dua laporan pencurian sawit tahun ini. Semuanya dari dua desa yang menolak menjual ladang, dan semuanya dibuat setelah rapat sosialisasi perluasan kebun.",
+   "echelon": "Kepala Kejaksaan Negeri · Jaksa Madya · Kejari Bukit Kemuning"
+  },
+  {
+   "id": 2503,
+   "title": "Amplop Digital",
+   "act": 10,
+   "saga": 2,
+   "beats": [
+    {
+     "who": "teguh",
+     "text": "Tiga ribu seratus dua belas pemilih, Pak. Pesannya sama. Tim Nomor 1 sudah melapor, lengkap dengan tangkapan layar, dan minta Rangga dibatalkan."
+    },
+    {
+     "who": "narrator",
+     "text": "Undang-undang pilkada menghitung waktu dalam hari. Pengawas, penyidik, jaksa, dan hakim masing-masing punya tenggat sempit. Terlambat satu hari, perkara gugur."
+    },
+    {
+     "who": "rangga",
+     "text": "(datang sendiri, tanpa pengacara) Saya tidak tahu apa-apa soal KilatPay, Pak. Kalau saya punya enam ratus juta, saya pakai buat baliho."
+    },
+    {
+     "who": "ningsih",
+     "text": "Kami cek lima puluh penerima. Ada yang aneh, Pak: semuanya peminjam DanaKilat, dan semuanya sedang menunggak."
+    },
+    {
+     "who": "narrator",
+     "text": "DanaKilat. Kilat Data. Nama itu mengikutimu dari Waringin sampai ke bukit ini."
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu ingat Bram Sasongko di Waringin, dan caranya mengucapkan \"data adalah minyak baru\" seperti orang berdoa.",
+     "if": {
+      "all": [
+       "danakilat_curiga"
+      ]
+     }
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana Sentra Gakkumdu menelusuri pengirimnya?",
+     "options": [
+      {
+       "label": "Minta penyidik Gakkumdu meminta data transaksi resmi kepada penyelenggara KilatPay melalui prosedur yang sah, minta PPATK menelusuri rekening penampung, dan jangan menyimpulkan pengirim dari isi pesan.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 2,
+       "flags": [
+        "b_topup_kilatpay",
+        "b_sumber_topup",
+        "b_daftar_penunggak"
+       ],
+       "outcome": "Data resmi tiba dalam empat hari. Dananya bukan dari tim Nomor 2. Rekening penampungnya milik PT Mitra Survei Kemuning, konsultan yang dibayar tim Nomor 1. Pesan \"Ingat No. 2\" ternyata umpan: tujuannya membuat Rangga dibatalkan.",
+       "why": "Alat bukti elektronik harus diperoleh secara sah agar dapat dipakai di persidangan. Isi pesan tidak membuktikan siapa pengirimnya; aliran dana yang membuktikannya. Pasal 187A UU Pilkada mengancam pidana pemberi uang untuk memengaruhi pemilih, dan juga penerimanya."
+      },
+      {
+       "label": "Periksa Rangga dan tim kampanyenya sebagai terlapor. Pesannya jelas menyebut Nomor 2.",
+       "points": 5,
+       "flags": [
+        "b_topup_kilatpay"
+       ],
+       "outcome": "Rangga diperiksa dua hari, dan judul \"Calon Nomor 2 Diperiksa Politik Uang\" memenuhi grup percakapan. Data transaksi baru datang setelah tenggat lewat.",
+       "why": "Kesimpulan dari isi pesan tanpa penelusuran aliran dana membuka peluang penjebakan, dan tenggat pilkada tidak memberi waktu untuk memperbaiki langkah yang keliru."
+      },
+      {
+       "label": "Teruskan laporan tim Nomor 1 dan rekomendasikan agar Rangga dibatalkan. Tangkapan layar sudah cukup.",
+       "points": 0,
+       "integrity": -8,
+       "threat": 5,
+       "end": "calon_dijebak",
+       "outcome": "Rangga dibatalkan sebagai calon. Wardah menang tanpa lawan. Tiga bulan kemudian, data transaksi KilatPay akhirnya tiba di mejamu, dan kamu membacanya sendirian di ruang kerja yang sangat sunyi.",
+       "why": "Pembatalan pasangan calon karena politik uang yang terstruktur, sistematis, dan masif memerlukan pembuktian ketat oleh lembaga yang berwenang. Tangkapan layar tanpa penelusuran sumber dana mudah dipalsukan."
+      }
+     ]
+    },
+    {
+     "prompt": "Pidana politik uang juga mengancam penerima. Siapa yang dikejar lebih dulu?",
+     "options": [
+      {
+       "label": "Prioritaskan pemberi dan pengatur: konsultan dan koordinator lapangan. Penerima yang menunggak utang diperiksa sebagai saksi, karena mereka dipilih justru karena rentan. Minta penggeledahan kantor Mitra Survei Kemuning dengan izin pengadilan.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 2,
+       "next": 2552,
+       "flags": [
+        "gakkumdu_fokus_pemberi"
+       ],
+       "if": {
+        "all": [
+         "b_sumber_topup"
+        ]
+       },
+       "outcome": "Surat izin penggeledahan terbit pukul empat sore. Pukul lima, tim Gakkumdu berdiri di depan ruko nomor tiga di jalan provinsi, kantor sebuah \"lembaga survei\" yang papan namanya baru dicat.",
+       "why": "Penuntut umum menimbang prioritas berdasarkan peran dan kesalahan. Penerima yang dipilih karena kerentanannya tetap dapat dimintai keterangan, tetapi pengatur skema adalah sasaran utama."
+      },
+      {
+       "label": "Kejar pemberinya saja, tanpa penggeledahan. Waktunya tidak cukup.",
+       "points": 5,
+       "flags": [
+        "gakkumdu_fokus_pemberi"
+       ],
+       "outcome": "Konsultan Mitra Survei datang memenuhi panggilan dengan cerita tentang \"dana riset\". Laptop-laptopnya tidak pernah diperiksa.",
+       "why": "Fokus pada pemberi sudah tepat, tetapi tanpa penggeledahan yang sah, bukti elektronik di kantor konsultan bisa hilang."
+      },
+      {
+       "label": "Proses semua penerima. Hukum berlaku sama bagi semua.",
+       "points": 2,
+       "integrity": -2,
+       "outcome": "Tiga ribu nama dipanggil. Kantor Bawaslu penuh ibu-ibu yang menangis dan bapak-bapak yang membawa surat utang. Tenggat lewat sebelum satu pun konsultan diperiksa.",
+       "why": "Kesamaan di depan hukum tidak berarti semua perkara diperlakukan seragam tanpa menimbang peran dan kesalahan. Sumber daya yang terbatas harus diarahkan ke pengatur skema."
+      }
+     ]
+    }
+   ],
+   "place": "Sentra Gakkumdu · Kantor Bawaslu Bukit Kemuning",
+   "time": "Tahun 6 · Bulan ke-9",
+   "bg": "server",
+   "focus": "Politik uang dalam pilkada (Pasal 187A UU Pilkada), alat bukti elektronik, penjebakan lawan politik, dan prioritas penuntutan.",
+   "caseNote": "Tiga minggu sebelum pemungutan suara, 3.112 pemilih menerima isi saldo Rp200.000 di dompet digital KilatPay dengan pesan \"Salam Perubahan. Ingat No. 2.\" Tim Nomor 1 melapor ke Bawaslu dan menuntut Rangga didiskualifikasi.",
+   "puzzle": "Pesan menyebut Nomor 2. Apakah itu cukup untuk membuktikan siapa pengirimnya?",
+   "echelon": "Kepala Kejaksaan Negeri · Jaksa Madya · Kejari Bukit Kemuning",
+   "next": 2504
+  },
+  {
+   "id": 2552,
+   "title": "Ruko Nomor Tiga",
+   "act": 10,
+   "saga": 2,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Kantor itu lebih mirip ruang kendali daripada kantor survei. Enam layar besar, peta kabupaten yang dibagi ke dalam \"klaster\", dan setiap desa diwarnai menurut \"tingkat kerentanan persuasi\"."
+    },
+    {
+     "who": "narrator",
+     "text": "Di pojok layar ada logo kecil: PKDD. Pusat Kajian Demokrasi Digital. Di bawahnya: \"Model Persuasi v0.3 · Uji Coba Kabupaten\"."
+    },
+    {
+     "who": "ningsih",
+     "text": "Pak, menurut resepsionis, analis PKDD-nya berangkat ke bandara satu jam lalu. Namanya Aldo Wirasena. Laptopnya ikut."
+    },
+    {
+     "who": "narrator",
+     "text": "Di meja yang ditinggalkan Aldo ada invoice tercetak: \"Uji coba model persuasi tingkat kabupaten. Sumber data: mitra KDN.\" KDN. Kilat Data Nusantara."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa langkahmu?",
+     "options": [
+      {
+       "label": "Pastikan penyidik menyita server dan membuat salinan forensik dengan berita acara dan nilai hash; minta penyidik Gakkumdu segera memanggil Aldo sebagai saksi dan mengajukan pencegahan melalui jalur yang berwenang; berangkat ke bandara bersama penyidik.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 2,
+       "next": 2553,
+       "flags": [
+        "b_pkdd_kemuning"
+       ],
+       "outcome": "Penyidik forensik mulai menyalin server. Kamu dan dua penyidik Gakkumdu masuk mobil. Bandara provinsi satu jam perjalanan. Pesawat Aldo berangkat satu jam lima belas menit lagi.",
+       "why": "Penyitaan bukti elektronik harus terdokumentasi agar keasliannya dapat diuji. Pencegahan ke luar negeri dan pemanggilan saksi dilakukan oleh pejabat yang berwenang menurut hukum acara dan UU Keimigrasian."
+      },
+      {
+       "label": "Sita server dengan berita acara. Analisnya hanya pegawai; biarkan.",
+       "points": 6,
+       "next": 2504,
+       "flags": [
+        "b_pkdd_kemuning"
+       ],
+       "outcome": "Server diangkut ke kantor Gakkumdu. Malam itu, akses jarak jauh ke server dicabut dari suatu tempat di ibu kota. Untung salinannya sudah dibuat.",
+       "why": "Penyitaan yang terdokumentasi menjaga bukti. Namun saksi kunci yang membawa perangkat lain juga perlu dipanggil."
+      },
+      {
+       "label": "Salin isi server ke diska lepas milikmu sendiri. Berita acara bisa menyusul.",
+       "points": 1,
+       "integrity": -4,
+       "next": 2504,
+       "flags": [
+        "bukti_cacat"
+       ],
+       "outcome": "Diska lepas itu penuh dalam dua puluh menit. Di persidangan nanti, Hadi Prasetyo akan bertanya satu kalimat: \"Diska siapa itu, dan di mana ia bermalam?\"",
+       "why": "Bukti elektronik yang disalin tanpa prosedur dan tanpa berita acara rentan ditolak karena keaslian dan rantai penguasaannya tidak dapat dibuktikan."
+      }
+     ]
+    }
+   ],
+   "branch": true,
+   "after": 2503,
+   "next": 2504,
+   "place": "Kantor PT Mitra Survei Kemuning · Jalan Provinsi",
+   "time": "Tahun 6 · Bulan ke-9 · 17.20",
+   "bg": "server",
+   "focus": "Penggeledahan dan penyitaan bukti elektronik; rantai penguasaan bukti; pencegahan ke luar negeri.",
+   "caseNote": "Penggeledahan kantor konsultan tim Nomor 1. Di balik \"lembaga survei\" lokal itu ada subkontraktor dari ibu kota: Pusat Kajian Demokrasi Digital (PKDD).",
+   "echelon": "Kepala Kejaksaan Negeri · Jaksa Madya · Kejari Bukit Kemuning"
+  },
+  {
+   "id": 2553,
+   "title": "Gerbang Keberangkatan",
+   "act": 10,
+   "saga": 2,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Ruang tunggu gerbang 4 penuh penumpang dan ponsel yang siap merekam apa saja. Aldo melihat kalian datang dan memeluk ranselnya lebih erat."
+    },
+    {
+     "who": "aldo",
+     "text": "Saya cuma analis, Pak. Saya bikin model. Saya tidak pernah pegang uang. Saya tidak tahu siapa bayar siapa."
+    },
+    {
+     "who": "narrator",
+     "text": "Petugas imigrasi menggeleng kepada penyidik: belum ada surat pencegahan di sistem. Aldo warga negara Indonesia dengan tiket yang sah."
+    },
+    {
+     "who": "narrator",
+     "text": "Di layar ponselnya yang menyala, sekilas kamu melihat jadwal: \"Fase 2 · H-1 · 04.00 · 14 desa\"."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa yang kamu lakukan?",
+     "options": [
+      {
+       "label": "Biarkan penyidik menyerahkan surat panggilan saksi secara resmi dan menjelaskan hak serta kewajibannya; jangan menahan atau merampas apa pun tanpa dasar. Jelaskan bahwa ia bisa menjadi saksi yang membantu, bukan tersangka yang melarikan diri.",
+       "points": 10,
+       "integrity": 3,
+       "leadership": 2,
+       "next": 2554,
+       "flags": [
+        "aldo_saksi",
+        "b_jadwal_fajar"
+       ],
+       "outcome": "Aldo menatap surat panggilan itu lama. Lalu ia membuka ponselnya sendiri dan menunjukkan jadwal fase dua kepada penyidik. \"Saya bikin modelnya. Saya tidak mau jadi yang dihukum karenanya.\" Ia membatalkan penerbangannya.",
+       "why": "Saksi wajib memenuhi panggilan yang sah, tetapi tidak dapat ditahan tanpa dasar hukum. Bujukan yang jujur tentang status dan perlindungan saksi lebih efektif daripada paksaan, dan hasilnya sah dipakai."
+      },
+      {
+       "label": "Hadang dia di depan pintu gerbang dan rampas laptopnya. Kamu Kajari.",
+       "points": 0,
+       "integrity": -8,
+       "threat": 5,
+       "end": "kajari_viral",
+       "outcome": "Video berdurasi empat puluh detik itu sudah beredar sebelum kamu kembali ke mobil: \"Kajari Arogan Rampas Laptop Penumpang\". Malam itu juga, nomormu masuk daftar pemeriksaan bidang pengawasan.",
+       "why": "Pejabat penegak hukum tidak berwenang menahan orang atau merampas barang tanpa dasar hukum dan prosedur. Tindakan sewenang-wenang merusak perkara dan dapat menjadi pelanggaran disiplin maupun pidana."
+      },
+      {
+       "label": "Biarkan dia terbang. Servernya sudah cukup.",
+       "points": 5,
+       "next": 2504,
+       "outcome": "Pesawat Aldo lepas landas tepat waktu. Kamu kembali ke Bukit Kemuning dengan server di bagasi dan perasaan ada sesuatu yang tertinggal di gerbang 4.",
+       "why": "Membiarkan saksi pergi tanpa panggilan resmi bukan pelanggaran, tetapi kesempatan memperoleh keterangan kunci hilang."
+      }
+     ]
+    }
+   ],
+   "branch": true,
+   "after": 2552,
+   "next": 2504,
+   "place": "Bandara Provinsi · Gerbang 4",
+   "time": "Tahun 6 · Bulan ke-9 · 18.45",
+   "bg": "road",
+   "focus": "Batas kewenangan di lapangan: memanggil saksi, bukan menangkap tanpa dasar; perekaman publik terhadap pejabat.",
+   "caseNote": "Aldo Wirasena duduk di ruang tunggu gerbang 4 dengan ransel laptop di pangkuan. Surat pencegahan belum terbit. Ia bukan tersangka. Pesawatnya naik dua puluh menit lagi.",
+   "echelon": "Kepala Kejaksaan Negeri · Jaksa Madya · Kejari Bukit Kemuning"
+  },
+  {
+   "id": 2504,
+   "title": "Masa Tenang",
+   "act": 10,
+   "saga": 2,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Hadi Prasetyo duduk di ruang tamu rumah dinasmu seperti tamu yang sudah lama diundang. Ia memuji kopi Bukit Kemuning, menolak gula, dan tidak menyentuh cangkirnya."
+    },
+    {
+     "who": "hadi",
+     "text": "Klien saya hanya lembaga survei, Pak Kajari. Survei bukan kejahatan. Dan Bu Wardah, kebetulan, punya banyak teman di Kejaksaan Agung."
+    },
+    {
+     "who": "narrator",
+     "text": "Hadi menambahkan, ringan: \"Oh, dan soal kardus buku pribadi dari Tanjung Sela itu. Saya kira Bapak tidak ingin itu jadi pembicaraan.\"",
+     "if": {
+      "all": [
+       "salinan_wiratama"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Malam itu, ponselmu menerima video: rumah dinasmu difilmkan dari mobil, lampu kamarmu menyala. Teksnya pendek: \"Pak Kajari tinggal sendiri, ya?\""
+    },
+    {
+     "who": "ningsih",
+     "text": "Informan saya di Lubuk Tua bilang, Pak. Ada pembagian amplop tunai dini hari sebelum pencoblosan. \"Serangan fajar\". Empat belas desa. Koordinatornya Kaswadi."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana kamu menanggapi informasi serangan fajar itu?",
+     "options": [
+      {
+       "label": "Koordinasikan Sentra Gakkumdu: pengawas pemilu dan penyidik berpatroli dan melakukan tangkap tangan sesuai kewenangan, jaksa mendampingi agar bukti sah sejak awal. Laporkan video ancaman kepada Polres dan minta pengamanan.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 2,
+       "next": 2554,
+       "flags": [
+        "b_serangan_fajar"
+       ],
+       "outcome": "Rapat Gakkumdu selesai pukul satu dini hari. Teguh Santosa membagi peta empat belas desa kepada tim patroli. Polres menempatkan dua anggota di depan rumah dinasmu. Kamu tidak tidur.",
+       "why": "Tangkap tangan politik uang dilakukan pengawas pemilu dan penyidik dalam kerangka Sentra Gakkumdu; pendampingan jaksa sejak awal menjaga kecukupan dan keabsahan bukti. Ancaman terhadap penegak hukum dilaporkan, bukan dipendam."
+      },
+      {
+       "label": "Minta Bawaslu memperbanyak patroli pengawasan. Penindakan menunggu laporan masuk.",
+       "points": 5,
+       "flags": [
+        "patroli_umum"
+       ],
+       "outcome": "Patroli berjalan, tetapi tidak tahu ke mana harus melihat. Pagi harinya, tiga laporan masuk dari desa yang berbeda, dan semuanya tanpa barang bukti.",
+       "why": "Patroli umum bermanfaat sebagai pencegahan, tetapi informasi intelijen yang spesifik semestinya diteruskan kepada tim yang berwenang menindak."
+      },
+      {
+       "label": "Turun sendiri ke desa bersama staf intel yang menyamar. Kamu tidak percaya siapa pun malam ini.",
+       "points": 2,
+       "integrity": -2,
+       "threat": 10,
+       "outcome": "Kalian berkeliling tiga jam di jalan berlumpur dan tidak menemukan apa pun. Kaswadi, yang sudah diberi tahu seseorang, memindahkan pembagian ke dua jam lebih awal.",
+       "why": "Kajari memimpin dan mengoordinasikan, bukan menjalankan operasi lapangan di luar kewenangan dan tanpa tim yang berwenang. Langkah sendirian juga membahayakan keselamatan."
+      }
+     ]
+    }
+   ],
+   "place": "Rumah Dinas Kajari Bukit Kemuning",
+   "time": "Tahun 6 · Bulan ke-10",
+   "bg": "night",
+   "focus": "Ancaman terhadap aparat penegak hukum, upaya memengaruhi perkara melalui advokat, dan pencegahan politik uang di masa tenang.",
+   "caseNote": "Masa tenang tiga hari. Konsultan tim Nomor 1 diperiksa. Hadi Prasetyo tiba sebagai kuasa hukum PT Mitra Survei Kemuning, dan rumah dinasmu mulai difilmkan dari mobil yang diparkir di seberang jalan.",
+   "echelon": "Kepala Kejaksaan Negeri · Jaksa Madya · Kejari Bukit Kemuning",
+   "next": 2505
+  },
+  {
+   "id": 2554,
+   "title": "Serangan Fajar",
+   "act": 10,
+   "saga": 2,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Kabut turun di Lubuk Tua. Di balai dusun, antrean warga bubar seperti kawanan burung ketika lampu senter menyala. Kaswadi tidak lari. Ia duduk di bangku dan menyalakan rokok."
+    },
+    {
+     "who": "kaswadi",
+     "text": "Saya ini cuma kurir, Pak. Yang pegang daftar itu orang Jakarta. Yang pegang uang, ajudan Ibu. Saya bisa sebut semuanya. Asal saya pulang hari ini."
+    },
+    {
+     "who": "narrator",
+     "text": "Daftar nama di tangan penyidik dicetak rapi: nama, desa, jumlah utang di DanaKilat, dan satu kolom berjudul \"Tekanan efektif\". Di bawahnya, kop kecil PKDD."
+    },
+    {
+     "who": "narrator",
+     "text": "Aldo, yang datang bersama tim sebagai saksi, menatap daftar itu dan memalingkan wajah. \"Kolom terakhir itu saya yang bikin,\" katanya pelan.",
+     "if": {
+      "all": [
+       "aldo_saksi"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Matahari belum terbit. Pukul tujuh, tempat pemungutan suara dibuka."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana kamu menanggapi tawaran Kaswadi?",
+     "options": [
+      {
+       "label": "Tidak ada janji pembebasan. Kaswadi diproses sesuai hukum; keterangannya tentang pengatur dan sumber dana dicatat dan diuji, dan kesediaannya bekerja sama menjadi pertimbangan dalam tuntutan. Amankan barang bukti dengan berita acara di tempat.",
+       "points": 10,
+       "integrity": 3,
+       "leadership": 2,
+       "flags": [
+        "kaswadi_tertangkap",
+        "pilkada_bersih"
+       ],
+       "outcome": "Kaswadi mengisap rokoknya sampai habis. Lalu ia menyebut tiga nama: ajudan Bu Wardah, direktur Mitra Survei, dan \"orang PKDD yang tidak pernah datang\". Berkasnya dilimpahkan dalam tenggat. Dua minggu kemudian, ia divonis, dan pengatur skemanya ikut duduk di kursi terdakwa.",
+       "why": "Penuntut umum tidak berwenang menjanjikan pembebasan. Kerja sama tersangka dapat dihargai melalui tuntutan yang lebih ringan sesuai hukum, setelah keterangannya diuji dengan bukti lain."
+      },
+      {
+       "label": "Proses Kaswadi. Keterangannya soal pihak lain tidak perlu dikejar; tenggatnya terlalu sempit.",
+       "points": 5,
+       "flags": [
+        "kaswadi_tertangkap",
+        "pilkada_bersih"
+       ],
+       "outcome": "Kaswadi divonis. Ajudan Bu Wardah tidak pernah dipanggil. Di pengadilan, Kaswadi menatapmu dengan mata yang berkata: aku sudah menawarkan semuanya.",
+       "why": "Pemrosesan pelaku lapangan sudah benar, tetapi keterangan tentang pengatur skema semestinya ditindaklanjuti selama tenggat masih memungkinkan."
+      },
+      {
+       "label": "Lepaskan Kaswadi sekarang kalau ia mau menandatangani pernyataan yang menyebut Bu Wardah.",
+       "points": 1,
+       "integrity": -5,
+       "outcome": "Kaswadi menandatangani apa saja yang kamu sodorkan. Di sidang, ia mencabut semuanya: \"Saya ditekan Kajari.\" Hadi Prasetyo tersenyum di kursi penonton.",
+       "why": "Melepaskan tersangka tangkap tangan sebagai imbalan keterangan tidak ada dasarnya dalam hukum acara dan merusak nilai keterangan itu sendiri."
+      }
+     ]
+    }
+   ],
+   "branch": true,
+   "after": 2504,
+   "next": 2505,
+   "place": "Desa Lubuk Tua · Balai Dusun",
+   "time": "Tahun 6 · Bulan ke-10 · 04.10",
+   "bg": "village",
+   "focus": "Tangkap tangan politik uang, penyitaan barang bukti, dan tawaran tersangka untuk menyebut nama atasan.",
+   "caseNote": "Pukul empat pagi di hari pencoblosan, tim Gakkumdu menangkap tangan Kaswadi dan dua relawan membagikan amplop di balai dusun Lubuk Tua. Di jok motornya: Rp380 juta dalam amplop dan daftar nama yang dicetak dengan kop kecil \"PKDD\".",
+   "echelon": "Kepala Kejaksaan Negeri · Jaksa Madya · Kejari Bukit Kemuning"
+  },
+  {
+   "id": 2505,
+   "title": "Kemuning Memilih",
+   "act": 10,
+   "saga": 2,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Wardah unggul tipis. Rangga membawa sengketa hasil ke Mahkamah Konstitusi, dan putusan pidana Gakkumdu yang sudah berkekuatan hukum tetap menjadi buktinya. MK memerintahkan pemungutan suara ulang di empat belas desa. Rangga menang dengan selisih empat ratus suara dan dilantik dengan jas pinjaman.",
+     "if": {
+      "all": [
+       "pilkada_bersih"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Wardah Siregar menang tipis. Rangga mengajukan sengketa hasil ke Mahkamah Konstitusi dan kalah karena bukti tidak cukup.",
+     "if": {
+      "none": [
+       "pilkada_bersih"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Mbah Darmi mengirim sekantong kopi dari pekarangannya. \"Bukan brondolan,\" tulis cucunya di kertas pembungkus.",
+     "if": {
+      "all": [
+       "darmi_dimaafkan"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Pengukuran ulang tanah selesai. Ladang Sungai Rambai dan Lubuk Tua dikeluarkan dari permohonan HGU. Penyelidikan pidana khusus atas pemanfaatan tanah negara tanpa hak naik ke penyidikan.",
+     "if": {
+      "all": [
+       "hgu_diperiksa"
+      ]
+     }
+    },
+    {
+     "who": "rangga",
+     "text": "Saya tidak tahu harus berterima kasih atau tidak, Pak. Kata orang, Kajari tidak boleh dekat dengan bupati.",
+     "if": {
+      "all": [
+       "pilkada_bersih"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Di mejamu, invoice PKDD dalam kantong bukti: \"Uji coba model persuasi tingkat kabupaten.\" Uji coba. Artinya ada rencana yang lebih besar."
+    },
+    {
+     "who": "endah",
+     "text": "(telepon) Saya Kajati Nusa Karya sekarang, {nama}. Laporanmu soal pilkada sampai ke meja saya. Setahun di Bukit Kemuning, dan kamu sudah membuat Jakarta bertanya-tanya. Saya butuh Asisten Tindak Pidana Khusus. Bank Karya. Ada debitur yang tidak pernah ada. Ribuan. Beberapa namanya akan kamu kenali."
+    },
+    {
+     "who": "endah",
+     "text": "Saya juga menerima surat bercap merpati. Isinya sama dengan yang kamu terima, kata demi kata: \"Kamu sudah sampai batang. Batang lebih mudah ditebang daripada akar.\""
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa yang kamu lakukan dengan temuan tentang PKDD dan Kilat Data?",
+     "options": [
+      {
+       "label": "Kirim nota resmi kepada Kajati dan Kejaksaan Agung berisi temuan PKDD dan Kilat Data beserta salinan bukti yang sah; teruskan dugaan pemrosesan data pribadi tanpa hak kepada penyidik yang berwenang; simpan seluruh berkas dengan nilai hash.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 2,
+       "flags": [
+        "pkdd_dilaporkan"
+       ],
+       "if": {
+        "all": [
+         "b_pkdd_kemuning"
+        ]
+       },
+       "outcome": "Notamu dicatat dengan nomor agenda. Endah membalas satu kalimat: \"Simpan juga salinan resminya di Kejati. Ini akan dibutuhkan lagi, lebih besar dari kabupatenmu.\" Kamu belum tahu betapa benar kalimat itu.",
+       "why": "Perkara yang melampaui wilayah hukum Kejari dilaporkan secara berjenjang agar ditangani satuan kerja yang berwenang. Pemrosesan data pribadi tanpa dasar yang sah dapat dipidana menurut UU 27/2022 tentang Pelindungan Data Pribadi."
+      },
+      {
+       "label": "Tuntaskan perkara pilkada di wilayahmu. PKDD di ibu kota bukan urusan Kejari.",
+       "points": 5,
+       "outcome": "Berkas PKDD masuk lemari arsip Kejari Bukit Kemuning. Bertahun-tahun kemudian, seseorang akan mencarinya dan menemukan debu.",
+       "why": "Kewenangan Kejari memang terbatas wilayahnya, tetapi temuan yang melampaui wilayah sebaiknya dilaporkan kepada satuan kerja yang lebih tinggi."
+      },
+      {
+       "label": "Kirim semuanya ke Nadia Suryana. Biar media yang membongkar.",
+       "points": 1,
+       "integrity": -3,
+       "outcome": "Lentera Waringin menerbitkan \"Uji Coba di Bukit Kemuning\" tiga hari kemudian. PKDD mengganti nama dalam seminggu, dan server mereka sudah kosong sebelum ada yang sempat meminta.",
+       "why": "Membocorkan berkas perkara kepada media melanggar kewajiban kerahasiaan dan sering membuat pihak yang diselidiki sempat menghilangkan bukti."
+      }
+     ]
+    },
+    {
+     "prompt": "Ke mana kariermu melangkah?",
+     "options": [
+      {
+       "label": "Terima tawaran Endah: promosi ke Kejati Nusa Karya sebagai Asisten Tindak Pidana Khusus.",
+       "points": 10,
+       "integrity": 1,
+       "leadership": 1,
+       "next": 3101,
+       "outcome": "Ningsih memberimu buku bersampul batik yang masih kosong. \"Untuk mencatat siapa yang terlalu sering tersenyum di Bandar Karya, Pak.\" Bus ke ibu kota provinsi berangkat pagi-pagi. Di tas: agenda Endah, bagan kepemilikan SNP, invoice PKDD, dan satu kata yang belum kamu pahami: Kanopi.",
+       "why": "Mutasi dan promosi jaksa mengikuti kebutuhan organisasi serta pola tour of duty dan tour of area: pejabat berpindah satuan kerja agar tidak terikat jaringan lokal dan belajar menangani wilayah yang lebih luas."
+      },
+      {
+       "label": "Tetap di jalur kewilayahan. Bukit Kemuning baru setahun kamu pimpin, dan kabupaten-kabupaten lain masih butuh penjaga.",
+       "points": 10,
+       "fin": "s2",
+       "outcome": "Kamu menolak dengan sopan. Endah terdiam lama di telepon, lalu tertawa kecil. \"Saya juga pernah menolak. Sekali. Jaga dirimu, Kajari.\"",
+       "why": "Kepala Kejari memimpin penegakan hukum di wilayahnya. Pengabdian di daerah sama pentingnya dengan jabatan di tingkat yang lebih tinggi, meski SK mutasi tetap datang setiap beberapa tahun."
+      }
+     ]
+    }
+   ],
+   "place": "Kejari Bukit Kemuning · Halaman Depan",
+   "time": "Tahun 7 · Bulan ke-2",
+   "bg": "village",
+   "focus": "Kepala Kejari dan perkara yang melampaui wilayahnya: pelaporan berjenjang, perlindungan data pribadi, dan pilihan karier.",
+   "caseNote": "Pilkada usai, dan sengketanya belum. Lembaga di balik \"uji coba Kemuning\" berkantor di ibu kota, di luar wilayah hukummu. Lalu Endah Larasati menelepon.",
+   "echelon": "Kepala Kejaksaan Negeri · Jaksa Madya · Kejari Bukit Kemuning"
   },
   {
    "id": 3101,
    "title": "Kantor di Lantai Tujuh",
-   "act": 10,
+   "act": 11,
    "saga": 3,
    "beats": [
     {
@@ -7254,7 +8391,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Kejati Nusa Karya · Ruang Asisten Tindak Pidana Khusus",
-   "time": "Tahun 6 · Bulan ke-5",
+   "time": "Tahun 7 · Bulan ke-5",
    "bg": "hq",
    "focus": "Penanganan dugaan korupsi di BUMD perbankan: kerugian negara dan pembuktian berbasis data.",
    "caseNote": "Laporan hasil pemeriksaan menemukan kredit macet Rp640 miliar di Bank Karya dari program kredit usaha mikro. Ribuan debitur tidak pernah membayar satu cicilan pun.",
@@ -7264,7 +8401,7 @@ window.VN_DATA = {
   {
    "id": 3102,
    "title": "Nama-Nama yang Kukenal",
-   "act": 10,
+   "act": 11,
    "saga": 3,
    "beats": [
     {
@@ -7333,7 +8470,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Kejati Nusa Karya · Ruang Analisis Data",
-   "time": "Tahun 6 · Bulan ke-6",
+   "time": "Tahun 7 · Bulan ke-6",
    "bg": "server",
    "focus": "Korban pencurian identitas dalam kejahatan perbankan dan perlindungan data pribadi.",
    "caseNote": "Sampling menunjukkan sebagian besar \"debitur\" tidak pernah mengajukan kredit. Daftar nama itu memuat orang-orang dari perkaramu yang lama.",
@@ -7344,7 +8481,7 @@ window.VN_DATA = {
   {
    "id": 3103,
    "title": "Mesin yang Menyetujui",
-   "act": 10,
+   "act": 11,
    "saga": 3,
    "beats": [
     {
@@ -7411,7 +8548,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Bank Karya · Kantor Pusat · Divisi Kredit",
-   "time": "Tahun 6 · Bulan ke-7",
+   "time": "Tahun 7 · Bulan ke-7",
    "bg": "hq",
    "focus": "Pertanggungjawaban direksi dan korporasi mitra; pemblokiran dan penelusuran aliran dana.",
    "caseNote": "Persetujuan kredit dijalankan otomatis lewat API \"SKOR\" milik PT Kilat Data Nusantara. Dana kredit disapu ke Koperasi Tunas Sejahtera dalam hitungan jam.",
@@ -7421,7 +8558,7 @@ window.VN_DATA = {
   {
    "id": 3151,
    "title": "Ruang Server Lantai Basemen",
-   "act": 10,
+   "act": 11,
    "saga": 3,
    "beats": [
     {
@@ -7466,7 +8603,7 @@ window.VN_DATA = {
    "after": 3103,
    "next": 3104,
    "place": "Gedung Kilat Data Nusantara · Ruang Server",
-   "time": "Tahun 6 · Bulan ke-7 · 23.50",
+   "time": "Tahun 7 · Bulan ke-7 · 23.50",
    "bg": "server",
    "focus": "Penyitaan bukti elektronik di pusat data: pencitraan forensik dan izin pengadilan.",
    "caseNote": "Tim TI Kilat Data diperintahkan menghapus log dan basis data. Penyitaan pusat data harus cepat tetapi tetap sah.",
@@ -7475,7 +8612,7 @@ window.VN_DATA = {
   {
    "id": 3104,
    "title": "Direktur yang Menangis",
-   "act": 10,
+   "act": 11,
    "saga": 3,
    "beats": [
     {
@@ -7536,7 +8673,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Kejati Nusa Karya · Ruang Pemeriksaan",
-   "time": "Tahun 6 · Bulan ke-8",
+   "time": "Tahun 7 · Bulan ke-8",
    "bg": "office",
    "focus": "Saksi pelaku yang bekerja sama dan pembuktian peran pejabat yang tidak menandatangani apa pun.",
    "caseNote": "Ferdinand bersedia bicara. Ia menyebut tekanan dari Komisaris Utama Rudy Atmaja, adik Gubernur, yang menentukan mitra penyalur dan mengawasi aliran dana.",
@@ -7546,7 +8683,7 @@ window.VN_DATA = {
   {
    "id": 3105,
    "title": "Nama yang Dipulihkan",
-   "act": 10,
+   "act": 11,
    "saga": 3,
    "beats": [
     {
@@ -7621,7 +8758,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Pasar Kembang · Waringin",
-   "time": "Tahun 6 · Bulan ke-11",
+   "time": "Tahun 7 · Bulan ke-11",
    "bg": "market",
    "focus": "Pemulihan korban dan aset dalam perkara korupsi berbasis data.",
    "caseNote": "Putusan perkara Bank Karya menyatakan ribuan kredit fiktif. Korban pencurian identitas perlu nama mereka dibersihkan dari catatan kredit, dan aset yang disita dikembalikan ke kas daerah.",
@@ -7631,7 +8768,7 @@ window.VN_DATA = {
   {
    "id": 3201,
    "title": "Lembah Hijau",
-   "act": 11,
+   "act": 12,
    "saga": 3,
    "beats": [
     {
@@ -7712,7 +8849,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Kabupaten Lembah Hijau · Posko Pengungsian Lapangan Bola",
-   "time": "Tahun 7 · Bulan ke-2",
+   "time": "Tahun 8 · Bulan ke-2",
    "bg": "crisis",
    "focus": "Pengamanan bukti dalam situasi bencana tanpa mengganggu penanganan darurat.",
    "caseNote": "Banjir bandang dan longsor menewaskan 140 orang. Dana tanggap darurat Rp180 miliar disalurkan untuk tenda dan logistik, sebagian melalui Yayasan Kasih Bunda Nusantara. Tiga minggu kemudian, pengungsi masih tidur di bawah terpal.",
@@ -7722,7 +8859,7 @@ window.VN_DATA = {
   {
    "id": 3202,
    "title": "Truk yang Tak Pernah Berangkat",
-   "act": 11,
+   "act": 12,
    "saga": 3,
    "beats": [
     {
@@ -7779,7 +8916,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Bandar Karya · Kawasan Pergudangan Sungai Lima",
-   "time": "Tahun 7 · Bulan ke-3",
+   "time": "Tahun 8 · Bulan ke-3",
    "bg": "archive",
    "focus": "Menguji dokumen serah terima dengan data independen.",
    "caseNote": "Agus Salimin, Kalak BPBD Lembah Hijau, menandatangani tanda terima 1.200 tenda pada hari ke-4 bencana. Jalan ke Lembah Hijau saat itu terputus longsor selama sembilan hari.",
@@ -7790,7 +8927,7 @@ window.VN_DATA = {
   {
    "id": 3203,
    "title": "Rompi Oranye yang Tak Pernah Kotor",
-   "act": 11,
+   "act": 12,
    "saga": 3,
    "beats": [
     {
@@ -7848,7 +8985,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Rumah Dinas Gubernur · Pendopo",
-   "time": "Tahun 7 · Bulan ke-4",
+   "time": "Tahun 8 · Bulan ke-4",
    "bg": "palace",
    "focus": "Memeriksa pihak berpengaruh sebagai saksi, tekanan politik, dan independensi.",
    "caseNote": "Yayasan Kasih Bunda Nusantara ditunjuk melalui keputusan Gubernur sebagai mitra penyalur. Pengadaannya dikerjakan CV Tunas Logistik. Ketua yayasan, Ny. Melinda Atmaja, dipanggil sebagai saksi.",
@@ -7858,7 +8995,7 @@ window.VN_DATA = {
   {
    "id": 3251,
    "title": "Ancaman di Posko",
-   "act": 11,
+   "act": 12,
    "saga": 3,
    "beats": [
     {
@@ -7898,7 +9035,7 @@ window.VN_DATA = {
    "after": 3201,
    "next": 3202,
    "place": "Posko Pengungsian Lembah Hijau",
-   "time": "Tahun 7 · Bulan ke-2 · Malam",
+   "time": "Tahun 8 · Bulan ke-2 · Malam",
    "bg": "crisis",
    "focus": "Perlindungan saksi dan pelapor dalam situasi rentan.",
    "caseNote": "Setelah menyerahkan kartu memori, Tiara diancam dua lelaki yang mengaku relawan yayasan. Ponselnya dirampas, tetapi salinan foto sudah ada di penyidik.",
@@ -7907,7 +9044,7 @@ window.VN_DATA = {
   {
    "id": 3204,
    "title": "Tuntutan yang Diteriakkan",
-   "act": 11,
+   "act": 12,
    "saga": 3,
    "beats": [
     {
@@ -7969,7 +9106,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Pengadilan Tipikor Bandar Karya",
-   "time": "Tahun 7 · Bulan ke-9",
+   "time": "Tahun 8 · Bulan ke-9",
    "bg": "court",
    "focus": "Asas legalitas, perubahan undang-undang yang menguntungkan terdakwa, dan pemulihan bagi korban.",
    "caseNote": "Massa dan sebagian anggota DPRD menuntut pidana mati bagi pelaku korupsi dana bencana. Rumusan korupsi dalam KUHP baru tidak memuat pidana mati, dan status ancaman pidana mati \"keadaan tertentu\" dalam UU Tipikor diperdebatkan. Penuntut umum hanya menuntut pidana yang jelas diancamkan undang-undang.",
@@ -7980,7 +9117,7 @@ window.VN_DATA = {
   {
    "id": 3205,
    "title": "Kunci Kotak Deposit",
-   "act": 11,
+   "act": 12,
    "saga": 3,
    "beats": [
     {
@@ -8043,7 +9180,7 @@ window.VN_DATA = {
    "place": "Kejati Nusa Karya · Ruang Kepala Kejaksaan Tinggi",
    "echelon": "Wakil Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya",
    "jenjang": "wakajati",
-   "time": "Tahun 7 · Bulan ke-11 · 21.00",
+   "time": "Tahun 8 · Bulan ke-11 · 21.00",
    "bg": "hq",
    "focus": "Kesaksian pejabat dalam perkara besar dan kesinambungan kepemimpinan.",
    "caseNote": "Endah berencana memberikan keterangan di Kejaksaan Agung tentang Gubernur Surya Atmaja dan Jaringan Tunas. Kamu dilantik menjadi Wakil Kepala Kejaksaan Tinggi.",
@@ -8052,7 +9189,7 @@ window.VN_DATA = {
   {
    "id": 3300,
    "title": "Sehari sebagai Wakil",
-   "act": 12,
+   "act": 13,
    "saga": 3,
    "beats": [
     {
@@ -8132,7 +9269,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Kejati Nusa Karya · Ruang Wakil Kepala Kejaksaan Tinggi",
-   "time": "Tahun 7 · Bulan ke-11 · Sehari sebelum Simpang Lima",
+   "time": "Tahun 8 · Bulan ke-11 · Sehari sebelum Simpang Lima",
    "bg": "hq",
    "focus": "Tugas Wakil Kepala Kejaksaan Tinggi: mengoordinasikan bidang, mengawasi disiplin pegawai, dan mewakili Kajati bila berhalangan.",
    "caseNote": "Hari pertamamu sebagai Wakajati. Endah akan terbang ke ibu kota esok pagi dan menitipkan Kejati kepadamu. Di meja menunggu laporan pengawasan yang tidak bisa ditunda.",
@@ -8142,7 +9279,7 @@ window.VN_DATA = {
   {
    "id": 3301,
    "title": "Simpang Lima, Pukul 05.47",
-   "act": 12,
+   "act": 13,
    "saga": 3,
    "beats": [
     {
@@ -8208,7 +9345,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Bundaran Simpang Lima · Bandar Karya",
-   "time": "Tahun 7 · Bulan ke-11 · 05.47",
+   "time": "Tahun 8 · Bulan ke-11 · 05.47",
    "bg": "crisis",
    "focus": "Kepemimpinan dalam krisis: pengamanan lembaga, saksi, dan bukti, tanpa menyimpulkan terlalu cepat.",
    "caseNote": "Mobil dinas Kajati meledak di Simpang Lima dalam perjalanan ke bandara. Endah Larasati dinyatakan meninggal bersama sopirnya. Sebagai Wakajati, kamu menjadi Pelaksana Tugas Kepala Kejati.",
@@ -8218,7 +9355,7 @@ window.VN_DATA = {
   {
    "id": 3302,
    "title": "Surat Pengakuan",
-   "act": 12,
+   "act": 13,
    "saga": 3,
    "beats": [
     {
@@ -8290,7 +9427,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Polda Nusa Karya · Ruang Gelar Perkara",
-   "time": "Tahun 7 · Bulan ke-11",
+   "time": "Tahun 8 · Bulan ke-11",
    "bg": "office",
    "echelon": "Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya",
    "jenjang": "plt_kajati",
@@ -8302,7 +9439,7 @@ window.VN_DATA = {
   {
    "id": 3351,
    "title": "Identifikasi",
-   "act": 12,
+   "act": 13,
    "saga": 3,
    "beats": [
     {
@@ -8358,7 +9495,7 @@ window.VN_DATA = {
    "after": 3302,
    "next": 3303,
    "place": "RS Bhayangkara · Ruang Identifikasi Korban",
-   "time": "Tahun 7 · Bulan ke-11",
+   "time": "Tahun 8 · Bulan ke-11",
    "bg": "hospital",
    "echelon": "Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya",
    "jenjang": "plt_kajati",
@@ -8368,7 +9505,7 @@ window.VN_DATA = {
   {
    "id": 3303,
    "title": "Kotak Nomor 1147",
-   "act": 12,
+   "act": 13,
    "saga": 3,
    "beats": [
     {
@@ -8424,7 +9561,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Bank Pemerintah Cabang Bandar Karya · Ruang Kotak Deposit",
-   "time": "Tahun 7 · Bulan ke-12",
+   "time": "Tahun 8 · Bulan ke-12",
    "bg": "archive",
    "echelon": "Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya",
    "jenjang": "plt_kajati",
@@ -8435,7 +9572,7 @@ window.VN_DATA = {
   {
    "id": 3304,
    "title": "Tiga Pemuda",
-   "act": 12,
+   "act": 13,
    "saga": 3,
    "beats": [
     {
@@ -8499,7 +9636,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Kejati Nusa Karya · Ruang Penelitian Berkas",
-   "time": "Tahun 8 · Bulan ke-1",
+   "time": "Tahun 9 · Bulan ke-1",
    "bg": "archive",
    "echelon": "Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya",
    "jenjang": "plt_kajati",
@@ -8511,7 +9648,7 @@ window.VN_DATA = {
   {
    "id": 3305,
    "title": "Dua Jam Tangan",
-   "act": 12,
+   "act": 13,
    "saga": 3,
    "beats": [
     {
@@ -8593,7 +9730,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Rutan Polda Nusa Karya · Ruang Isolasi",
-   "time": "Tahun 8 · Bulan ke-3",
+   "time": "Tahun 9 · Bulan ke-3",
    "bg": "detention",
    "echelon": "Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya",
    "jenjang": "plt_kajati",
@@ -8604,7 +9741,7 @@ window.VN_DATA = {
   {
    "id": 3401,
    "title": "Peta Akar",
-   "act": 13,
+   "act": 14,
    "saga": 3,
    "beats": [
     {
@@ -8664,7 +9801,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Kejati Nusa Karya · Ruang Perang Lantai Tujuh",
-   "time": "Tahun 8 · Bulan ke-4",
+   "time": "Tahun 9 · Bulan ke-4",
    "bg": "hq",
    "focus": "Membangun perkara pencucian uang berjejaring dan koordinasi dengan Kejaksaan Agung.",
    "caseNote": "Data PPATK, server Kilat Data, dan USB Endah digabungkan. Jaringan Tunas terdiri atas 214 entitas di empat provinsi yang mengalirkan dana ke kampanye Gubernur, anak usaha Wiratama, dan rekening berkode JM.",
@@ -8674,7 +9811,7 @@ window.VN_DATA = {
   {
    "id": 3402,
    "title": "Vila di Bukit Pinus",
-   "act": 13,
+   "act": 14,
    "saga": 3,
    "beats": [
     {
@@ -8723,7 +9860,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Bukit Pinus · Vila Peristirahatan Keluarga Atmaja",
-   "time": "Tahun 8 · Bulan ke-5 · 04.30",
+   "time": "Tahun 9 · Bulan ke-5 · 04.30",
    "bg": "night",
    "focus": "Penangkapan buronan di properti pejabat: surat perintah, koordinasi, dan keselamatan.",
    "caseNote": "Wibisono, yang kabur saat berstatus tahanan kota, terlacak bersembunyi di vila keluarga Gubernur. Vila dijaga petugas keamanan swasta bersenjata.",
@@ -8743,7 +9880,7 @@ window.VN_DATA = {
   {
    "id": 3452,
    "title": "Tembakan di Bukit Pinus",
-   "act": 13,
+   "act": 14,
    "saga": 3,
    "beats": [
     {
@@ -8786,7 +9923,7 @@ window.VN_DATA = {
    "after": 3402,
    "next": 3403,
    "place": "Bukit Pinus · Jalan Berbatu",
-   "time": "Tahun 8 · Bulan ke-5 · 04.52",
+   "time": "Tahun 9 · Bulan ke-5 · 04.52",
    "bg": "night",
    "focus": "Keselamatan dalam operasi berisiko tinggi ketika ancaman sudah memuncak.",
    "caseNote": "Ancaman terhadapmu sudah terlalu tinggi. Ketika tim mendekat, tembakan terdengar dari arah vila. Seseorang sudah menunggu kedatanganmu.",
@@ -8795,7 +9932,7 @@ window.VN_DATA = {
   {
    "id": 3403,
    "title": "Tukang Jahit Bicara",
-   "act": 13,
+   "act": 14,
    "saga": 3,
    "beats": [
     {
@@ -8860,7 +9997,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Kejati Nusa Karya · Ruang Pemeriksaan Khusus",
-   "time": "Tahun 8 · Bulan ke-6",
+   "time": "Tahun 9 · Bulan ke-6",
    "bg": "office",
    "focus": "Saksi pelaku yang bekerja sama dalam pencucian uang dan informasi tentang pelaku di tingkat lebih tinggi.",
    "caseNote": "Wibisono bersedia menjadi saksi pelaku yang bekerja sama. Ia takut bernasib seperti Endah. Ia mengungkap siapa pemesan Jaringan Tunas.",
@@ -8870,7 +10007,7 @@ window.VN_DATA = {
   {
    "id": 3404,
    "title": "Praperadilan Gubernur",
-   "act": 13,
+   "act": 14,
    "saga": 3,
    "beats": [
     {
@@ -8952,7 +10089,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Pengadilan Negeri Bandar Karya · Ruang Sidang Praperadilan",
-   "time": "Tahun 8 · Bulan ke-8",
+   "time": "Tahun 9 · Bulan ke-8",
    "bg": "court",
    "focus": "Praperadilan atas penetapan tersangka: minimal dua alat bukti yang sah.",
    "caseNote": "Gubernur Surya Atmaja ditetapkan tersangka dan mengajukan praperadilan. Hakim tunggal menguji apakah penetapan tersangka didasarkan pada minimal dua alat bukti yang sah.",
@@ -8962,8 +10099,8 @@ window.VN_DATA = {
   },
   {
    "id": 3405,
-   "title": "Dari Batang ke Dahan",
-   "act": 13,
+   "title": "Di Bawah Foto Endah",
+   "act": 14,
    "saga": 3,
    "beats": [
     {
@@ -9002,8 +10139,576 @@ window.VN_DATA = {
      }
     },
     {
+     "who": "maya",
+     "text": "Tim penuntut perkara Gubernur menyerahkan rencana tuntutan, Pak. Lima belas tahun penjara, uang pengganti sesuai aliran yang terbukti, dan perampasan vila Bukit Pinus. Mereka butuh persetujuan Kajati minggu ini."
+    },
+    {
+     "who": "narrator",
+     "text": "Sore harinya, telepon dari nomor Jakarta yang tidak kamu kenal. Suara laki-laki, sopan sekali: \"Pak Kajati baru. Selamat. Kami hanya berharap tuntutannya manusiawi. Beliau sudah tua, dan banyak jasanya.\""
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana kamu memeriksa rencana tuntutan perkara Gubernur?",
+     "options": [
+      {
+       "label": "Teliti rencana tuntutan berdasarkan fakta persidangan, kerugian negara, peran terdakwa, dan pemulihan aset; tulis alasan setiap persetujuan atau koreksi dalam catatan resmi; catat telepon tadi dan laporkan sebagai upaya memengaruhi perkara.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 2,
+       "flags": [
+        "rentut_objektif"
+       ],
+       "outcome": "Kamu mengoreksi satu hal: uang pengganti ditambah dengan aliran Jaringan Tunas yang sudah dibuktikan di persidangan. Catatanmu tiga halaman. Tim penuntut membacanya dan berhenti bertanya-tanya apakah Kajati baru akan \"bermain\".",
+       "why": "Rencana tuntutan diajukan berjenjang kepada pimpinan untuk menjaga keseragaman dan akuntabilitas. Persetujuan pimpinan harus didasarkan pada fakta persidangan dan didokumentasikan; tekanan dari luar dicatat, bukan diikuti."
+      },
+      {
+       "label": "Setujui apa adanya. Tim penuntut paling memahami perkaranya.",
+       "points": 5,
+       "flags": [
+        "rentut_objektif"
+       ],
+       "outcome": "Rencana tuntutan disetujui dalam satu hari. Telepon dari Jakarta tidak pernah kamu ceritakan kepada siapa pun.",
+       "why": "Kepercayaan kepada tim itu baik, tetapi pimpinan tetap bertanggung jawab memeriksa tuntutan perkara besar dan melaporkan upaya intervensi."
+      },
+      {
+       "label": "Turunkan tuntutan menjadi sepuluh tahun. \"Manusiawi\", kata penelepon itu, dan kamu baru seminggu di kursi ini.",
+       "points": 1,
+       "integrity": -6,
+       "flags": [
+        "rentut_ditawar"
+       ],
+       "outcome": "Tim penuntut membacakan tuntutan sepuluh tahun dengan suara datar. Di bangku pengunjung, Fikri berdiri dan keluar ruangan tanpa menoleh.",
+       "why": "Menurunkan tuntutan karena permintaan pihak luar, tanpa dasar fakta persidangan, adalah penyalahgunaan kewenangan pimpinan dalam sistem rencana tuntutan."
+      }
+     ]
+    }
+   ],
+   "place": "Kejati Nusa Karya · Aula Utama",
+   "time": "Tahun 9 · Bulan ke-11",
+   "bg": "hq",
+   "echelon": "Kepala Kejaksaan Tinggi · Jaksa Utama Muda · Kejati Nusa Karya",
+   "jenjang": "kajati",
+   "focus": "Pelantikan Kajati; rencana tuntutan berjenjang dan tanggung jawab pimpinan atas tuntutan perkara besar.",
+   "caseNote": "Gubernur Surya Atmaja didakwa. Pelaksana tugas biasanya tidak didefinitifkan di kursi yang sama, tetapi Jaksa Agung membuat pengecualian selama perkara Gubernur berjalan: kamu dilantik sebagai Kepala Kejaksaan Tinggi Nusa Karya. Pekerjaan pertamamu sudah menunggu di meja: rencana tuntutan perkara Gubernur.",
+   "next": 3501
+  },
+  {
+   "id": 3501,
+   "title": "Surat dari Sel Sembilan",
+   "act": 15,
+   "saga": 3,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Kertasnya bergaris, tulisannya miring, dan tintanya menembus ke halaman belakang. Di pojok kanan atas, nomor registrasi narapidana dan satu kata: KOBRA."
+    },
+    {
+     "who": "kobra",
+     "text": "(surat) \"Pak Kajati. Tujuh tahun saya diam soal api di Waringin. Sekarang saya mau bicara. Yang bayar bukan cuma Seno. Pindahkan saya dari sel sembilan sebelum saya jatuh di tangga seperti Pak Jumadi.\""
+    },
+    {
+     "who": "maya",
+     "text": "Sipir itu ditemukan pukul lima pagi tadi, Pak. Kalapas melapor ke Polres: terpeleset. Tapi sipir itu yang bulan lalu menyita sebelas ponsel dari blok C."
+    },
+    {
+     "who": "narrator",
+     "text": "Maya membuka satu map lagi. Enam bulan terakhir, tiga Kejari di provinsi ini menangani perkara narkotika dengan satu nama yang sama di ponsel para kurir: \"Pak Dhe\"."
+    },
+    {
+     "who": "benny",
+     "text": "(telepon) Pak Kajati, saya dengar ada surat dari warga binaan saya. Mohon maaf, Pak. Warga binaan kami banyak yang suka mengarang supaya dipindah ke lapas yang lebih nyaman."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana kamu menanggapi surat Kobra?",
+     "options": [
+      {
+       "label": "Utus jaksa dan penyidik untuk memeriksa Kobra sebagai saksi secara resmi; sampaikan permintaan pengamanan dan pemindahan kepada Kanwil Pemasyarakatan serta permohonan perlindungan kepada LPSK; jangan janjikan remisi atau apa pun di luar kewenanganmu.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 2,
+       "flags": [
+        "kobra_dilindungi"
+       ],
+       "outcome": "Kanwil Pemasyarakatan memindahkan Kobra ke sel isolasi di blok lain malam itu juga. LPSK mengirim petugas esok paginya. Di ruang pemeriksaan, Kobra menatap jaksamu lama, lalu berkata, \"Ternyata surat saya sampai.\"",
+       "why": "Penempatan dan pemindahan narapidana adalah kewenangan pemasyarakatan; jaksa dapat meminta pengamanan dan LPSK dapat memberi perlindungan kepada saksi yang terancam. Remisi tidak dapat dijanjikan jaksa."
+      },
+      {
+       "label": "Arsipkan surat itu. Narapidana sering mengarang untuk mendapat fasilitas.",
+       "points": 5,
+       "outcome": "Dua minggu kemudian, Kobra masuk rumah sakit lapas dengan tiga tulang rusuk patah. \"Jatuh dari ranjang susun,\" kata laporan Kalapas.",
+       "why": "Keterangan narapidana memang harus diuji, tetapi informasi tentang ancaman terhadap nyawa dan tindak pidana yang sedang berlangsung patut ditindaklanjuti melalui jalur resmi."
+      },
+      {
+       "label": "Datangi lapas malam ini tanpa pemberitahuan dan janjikan Kobra remisi bila ia bicara.",
+       "points": 2,
+       "integrity": -2,
+       "threat": 8,
+       "flags": [
+        "kobra_dijanjikan"
+       ],
+       "outcome": "Kobra bicara banyak malam itu. Besok paginya, seluruh lapas tahu Kajati datang malam-malam ke sel sembilan, dan Kalapas sudah menyiapkan cerita untuk setiap kalimat Kobra.",
+       "why": "Jaksa tidak berwenang menjanjikan remisi, dan pemeriksaan di luar prosedur membuat keterangan mudah dibantah serta membahayakan saksi."
+      }
+     ]
+    }
+   ],
+   "place": "Kejati Nusa Karya · Ruang Kajati",
+   "time": "Tahun 9 · Bulan ke-12",
+   "bg": "hq",
+   "focus": "Narapidana yang menawarkan keterangan: batas kewenangan jaksa, perlindungan saksi, dan koordinasi dengan pemasyarakatan.",
+   "caseNote": "Minggu kedua sebagai Kajati definitif. Surat tulisan tangan dari Lapas Kelas I Bandar Karya tiba di mejamu, dari narapidana pembakaran gudang bukti Kejari Waringin. Pagi yang sama, seorang sipir lapas ditemukan tewas di tangga blok C.",
+   "echelon": "Kepala Kejaksaan Tinggi · Jaksa Utama Muda · Kejati Nusa Karya",
+   "next": 3502
+  },
+  {
+   "id": 3502,
+   "title": "Rehabilitasi",
+   "act": 15,
+   "saga": 3,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Berkas Dodi tipis dan rapi: surat permohonan orang tua, surat keterangan kampus, hasil asesmen tim terpadu, dan foto anak muda berkacamata yang tidak berani menatap kamera."
+    },
+    {
+     "who": "maya",
+     "text": "Asesmennya benar, Pak. Ia memang memakai. Tapi lihat lampiran sembilan: hasil forensik ponselnya. Ada tiga puluh foto pinggir jalan, masing-masing dengan koordinat. Tiang listrik, pot bunga, bawah jembatan."
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu mengenali pola itu dari berkas-berkas Kejari lain. Kurir \"tempel\": paket ditinggalkan di satu titik, difoto, koordinatnya dikirim ke pembeli. Kurir tidak pernah bertemu siapa pun."
+    },
+    {
+     "who": "dodi",
+     "text": "(dalam rekaman pemeriksaan) Saya disuruh, Pak. Satu titik dibayar lima puluh ribu. Saya pakai uangnya buat beli lagi. Yang nyuruh namanya Pak Dhe. Saya tidak pernah lihat orangnya. Dia selalu telepon dari nomor yang beda."
+    },
+    {
+     "who": "irawati",
+     "text": "(di rapat koordinasi) Kalau anak ini mau bekerja sama, BNN bisa menjalankan penyerahan di bawah pengawasan. Tapi Bapak harus tahu: dua informan kami terakhir hilang. Ada yang membocorkan dari dalam."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa keputusanmu atas permohonan rehabilitasi Dodi?",
+     "options": [
+      {
+       "label": "Tunda persetujuan: minta penyidik memeriksa ulang peran Dodi berdasarkan isi ponselnya. Bila ia kurir, ia diproses sebagai perantara, tetapi kecanduannya tetap dirawat selama proses, dan kerja samanya dipertimbangkan dalam tuntutan.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 1,
+       "flags": [
+        "b_kurir_tempel",
+        "dodi_kurir"
+       ],
+       "outcome": "Penyidik memeriksa ulang. Dodi mengaku semuanya dalam satu jam, menangis, dan meminta satu hal: \"Jangan bilang ibu saya kalau saya kurir. Bilang saja saya pemakai.\" Kamu tidak menjanjikan apa pun.",
+       "why": "Pedoman penyelesaian perkara penyalahguna narkotika melalui rehabilitasi berlaku bagi pemakai yang memenuhi syarat, bukan bagi perantara peredaran. Penuntut umum menilai seluruh alat bukti, bukan hanya hasil asesmen, sambil tetap memperhatikan hak tersangka atas perawatan."
+      },
+      {
+       "label": "Setujui rehabilitasi. Syarat dalam pedoman sudah terpenuhi di atas kertas.",
+       "points": 5,
+       "outcome": "Dodi masuk panti rehabilitasi. Dua minggu kemudian ia kabur, dan ponselnya kembali menerima koordinat baru dari Pak Dhe.",
+       "why": "Syarat administratif bukan satu-satunya ukuran. Bukti yang menunjukkan peran sebagai kurir semestinya diperiksa sebelum persetujuan diberikan."
+      },
+      {
+       "label": "Tolak rehabilitasi dan minta Dodi dituntut seberat-beratnya sebagai pengedar.",
+       "points": 2,
+       "integrity": -2,
+       "outcome": "Dodi dituntut sebagai pengedar dan tidak mau bicara lagi. Pak Dhe mengganti kurirnya dalam seminggu.",
+       "why": "Tuntutan harus sesuai peran yang terbukti. Menyamakan kurir kecil yang kecanduan dengan bandar mengabaikan fakta dan menutup jalan untuk membongkar jaringan."
+      }
+     ]
+    },
+    {
+     "prompt": "Dodi bersedia bekerja sama. Bagaimana kesempatan ini dipakai?",
+     "options": [
+      {
+       "label": "Koordinasikan dengan BNN Provinsi: penyidik BNN menjalankan penyerahan di bawah pengawasan dengan Dodi, dengan pendampingan, perlindungan, dan rencana penghentian bila keselamatannya terancam. Batasi informasi operasi pada lingkaran sekecil mungkin.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 2,
+       "next": 3551,
+       "flags": [
+        "operasi_bnn"
+       ],
+       "if": {
+        "all": [
+         "dodi_kurir"
+        ]
+       },
+       "outcome": "Irawati memilih lima penyidik dan tidak memberi tahu atasannya sendiri sampai satu jam sebelum operasi. \"Kebocoran kami selalu dari atas, Pak,\" katanya. \"Hari ini atasnya Bapak.\"",
+       "why": "Penyerahan di bawah pengawasan dan pembelian terselubung adalah teknik penyidikan yang diatur UU Narkotika dan dijalankan penyidik yang berwenang. Keselamatan pihak yang bekerja sama harus menjadi syarat operasi."
+      },
+      {
+       "label": "Cukup ambil keterangannya. Operasi lapangan terlalu berisiko untuk anak sembilan belas tahun.",
+       "points": 6,
+       "outcome": "Keterangan Dodi dicatat lengkap. Tanpa operasi, Pak Dhe tetap hanya nama di ponsel yang selalu berganti nomor.",
+       "why": "Melindungi saksi muda dari risiko adalah pertimbangan yang sah, meski teknik penyidikan yang diatur undang-undang mungkin dapat membuka jaringan lebih cepat."
+      },
+      {
+       "label": "Jalankan operasinya dengan tim Kejati sendiri. Kebocoran BNN tidak bisa dipercaya.",
+       "points": 1,
+       "integrity": -3,
+       "threat": 5,
+       "outcome": "Tim Kejati tidak terlatih untuk operasi narkotika di lapangan. Dodi dikenali di titik pertama, dan operasi dibatalkan sebelum dimulai.",
+       "why": "Penyerahan di bawah pengawasan dilakukan penyidik yang berwenang menurut UU Narkotika. Jaksa mengoordinasikan dan menjaga keabsahan bukti, bukan menjalankan operasi lapangan."
+      }
+     ]
+    }
+   ],
+   "place": "Kejati Nusa Karya · Ruang Rapat Bidang Pidum",
+   "time": "Tahun 9 · Bulan ke-12",
+   "bg": "office",
+   "focus": "Penyelesaian perkara penyalahguna narkotika melalui rehabilitasi; membedakan pemakai, kurir, dan pengedar; penyerahan di bawah pengawasan (Pasal 75 UU Narkotika).",
+   "caseNote": "Kejari Lembah Hijau mengajukan persetujuan penyelesaian perkara Dodi Pratama, 19 tahun, melalui rehabilitasi. Barang bukti 0,8 gram sabu. Hasil asesmen terpadu: pemakai tingkat ringan. Seksi Pidum Kejati meminta Kajati memutuskan.",
+   "puzzle": "Pemakai yang membutuhkan rehabilitasi, atau kurir yang perlu dibongkar jaringannya? Lihat isi ponselnya.",
+   "echelon": "Kepala Kejaksaan Tinggi · Jaksa Utama Muda · Kejati Nusa Karya",
+   "next": 3503
+  },
+  {
+   "id": 3551,
+   "title": "Titik Tempel di Pasar Subuh",
+   "act": 15,
+   "saga": 3,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Pasar Subuh belum buka. Hanya pedagang ikan yang menurunkan es dari truk, dan anjing kurus yang mengendus kardus. Radio berdesis pelan."
+    },
+    {
+     "who": "irawati",
+     "text": "(radio) Pengambil datang. Laki-laki, jaket hitam, motor bebek. Ambil paket. Saya ulangi: ambil paket."
+    },
+    {
+     "who": "narrator",
+     "text": "Kamera pengintai memperbesar wajahnya. Irawati terdiam di radio, lalu berkata pelan: \"Saya kenal orang ini. Dia sipir Lapas Kelas I. Seharusnya sedang cuti.\""
+    },
+    {
+     "who": "narrator",
+     "text": "Lalu satu motor lain menyala di ujung jalan dan mulai membuntuti Dodi, yang berjalan pulang sesuai rencana. Seseorang tahu ada operasi malam ini."
+    },
+    {
+     "who": "irawati",
+     "text": "(radio) Pak, ada pembuntut di belakang anak itu. Kita bisa ikuti terus untuk tahu siapa bosnya. Atau kita hentikan sekarang. Keputusan Bapak, Bapak yang minta operasi ini."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa perintahmu?",
+     "options": [
+      {
+       "label": "Hentikan operasi. Penyidik menangkap sipir pengambil paket yang tertangkap kamera, dan tim lain mengamankan Dodi sekarang juga.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 2,
+       "next": 3503,
+       "flags": [
+        "b_sipir_kurir",
+        "dodi_selamat"
+       ],
+       "outcome": "Sipir itu ditangkap di lampu merah dengan paket bertanda di jok motornya. Dodi dijemput mobil BNN dua puluh meter sebelum pembuntutnya sempat menyusul. Pembuntut itu berbelok dan menghilang. Malam itu kalian kehilangan sang bos, tetapi tidak kehilangan siapa pun.",
+       "why": "Rencana operasi yang baik memuat syarat penghentian. Keselamatan pihak yang bekerja sama lebih penting daripada kelanjutan operasi, dan bukti yang sudah diperoleh tetap sah."
+      },
+      {
+       "label": "Teruskan. Biarkan pembuntut membawa kita ke bosnya; tim tetap menjaga jarak dari Dodi.",
+       "points": 6,
+       "next": 3552,
+       "flags": [
+        "b_sipir_kurir"
+       ],
+       "outcome": "Pembuntut tidak menyerang. Ia menyalip Dodi dan memberi isyarat: ikut. Dodi, ketakutan, mengikuti motor itu ke arah pelabuhan. Radio Irawati berbunyi: \"Semua tim, bergerak ke pelabuhan. Jaga jarak.\"",
+       "why": "Melanjutkan operasi dapat membuka jaringan yang lebih besar, tetapi risiko terhadap pihak yang bekerja sama harus dinilai terus-menerus."
+      },
+      {
+       "label": "Tarik semua tim agar penyamaran tidak terbongkar. Dodi harus pulang sendiri.",
+       "points": 0,
+       "integrity": -6,
+       "end": "kurir_hilang",
+       "outcome": "Tim mundur. Dodi berjalan pulang sendirian. Ia tidak pernah sampai di rumah.",
+       "why": "Meninggalkan pihak yang bekerja sama tanpa perlindungan saat ancaman sudah terlihat bertentangan dengan kewajiban melindungi saksi dan dapat berujung pada hilangnya nyawa."
+      }
+     ]
+    }
+   ],
+   "branch": true,
+   "after": 3502,
+   "next": 3503,
+   "place": "Pasar Subuh Bandar Karya",
+   "time": "Tahun 9 · Bulan ke-12 · 02.40",
+   "bg": "market",
+   "focus": "Operasi penyerahan di bawah pengawasan, keselamatan pihak yang bekerja sama, dan kapan sebuah operasi harus dihentikan.",
+   "caseNote": "Dodi meninggalkan paket kosong yang sudah ditandai di bawah pot bunga di sudut Pasar Subuh, memfotonya, dan mengirim koordinatnya kepada Pak Dhe. Penyidik BNN mengintai dari tiga titik. Kamu mendengarkan dari mobil komando.",
+   "echelon": "Kepala Kejaksaan Tinggi · Jaksa Utama Muda · Kejati Nusa Karya"
+  },
+  {
+   "id": 3552,
+   "title": "Gudang Ikan Asin",
+   "act": 15,
+   "saga": 3,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Gudang Nomor 11 berbau garam dan solar. Di balik tumpukan karung ikan asin ada ruangan berpendingin: dua laptop, lemari berisi ponsel, dan papan tulis berisi daftar nama sipir dengan jadwal jaga mereka."
+    },
+    {
+     "who": "narrator",
+     "text": "Dodi berdiri di tengah ruangan, gemetar. Pembuntutnya, laki-laki berkaus singlet, memegang ponsel dan sedang menelepon seseorang."
+    },
+    {
+     "who": "irawati",
+     "text": "(berbisik) Mereka akan menghapus laptop itu, Pak. Kita tidak sempat minta izin pengadilan. Undang-undang membolehkan penggeledahan dalam keadaan sangat perlu dan mendesak, dengan persetujuan pengadilan menyusul."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa yang kamu sarankan kepada penyidik?",
+     "options": [
+      {
+       "label": "Masuk sekarang dengan dasar keadaan sangat perlu dan mendesak; amankan Dodi lebih dulu; matikan koneksi laptop tanpa mematikan perangkatnya; catat semuanya dalam berita acara dan segera mintakan persetujuan pengadilan.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 2,
+       "next": 3503,
+       "flags": [
+        "b_dompet_kripto",
+        "dodi_selamat"
+       ],
+       "outcome": "Dua menit. Pembuntut tertangkap dengan ponsel masih tersambung. Laptop diamankan dalam keadaan menyala, dan penyidik forensik BNN menyalin dompet kripto sebelum perintah hapus jarak jauh sempat berjalan. Dodi duduk di lantai, menangis, dan untuk pertama kalinya menatap mata orang dewasa.",
+       "why": "Hukum acara memungkinkan penggeledahan tanpa izin lebih dahulu dalam keadaan sangat perlu dan mendesak, dengan kewajiban segera meminta persetujuan pengadilan. Perangkat elektronik diamankan dengan cara yang menjaga keutuhan datanya."
+      },
+      {
+       "label": "Tunggu surat izin pengadilan. Jaga gudang dari luar.",
+       "points": 5,
+       "next": 3503,
+       "outcome": "Surat izin terbit pukul delapan pagi. Laptopnya sudah kosong. Dodi berhasil dikeluarkan, tetapi pembuntutnya keluar lewat pintu belakang yang menghadap laut.",
+       "why": "Menunggu izin adalah prosedur normal, tetapi keadaan mendesak yang terdokumentasi membolehkan langkah lebih cepat demi mencegah hilangnya bukti dan menyelamatkan orang."
+      }
+     ]
+    }
+   ],
+   "branch": true,
+   "after": 3551,
+   "next": 3503,
+   "place": "Pelabuhan Bandar Karya · Gudang Nomor 11",
+   "time": "Tahun 9 · Bulan ke-12 · 03.35",
+   "bg": "harbor",
+   "focus": "Penggeledahan dalam keadaan sangat perlu dan mendesak, penyitaan perangkat kripto, dan keselamatan.",
+   "caseNote": "Pembuntut membawa Dodi ke gudang ikan asin di pelabuhan. Dari luar terdengar dengung kipas pendingin dan generator. Penyidik BNN mengepung, belum ada surat izin penggeledahan.",
+   "echelon": "Kepala Kejaksaan Tinggi · Jaksa Utama Muda · Kejati Nusa Karya"
+  },
+  {
+   "id": 3503,
+   "title": "Sel Sembilan",
+   "act": 15,
+   "saga": 3,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Pukul tiga pagi, ratusan petugas masuk serentak. Blok C bangun dengan teriakan dan bunyi gembok. Di sel sembilan, petugas menemukan empat belas ponsel, satu router di dalam toren air, dan buku tulis bersampul gambar kartun."
+    },
+    {
+     "who": "narrator",
+     "text": "Isi buku itu rapi seperti pembukuan koperasi: pemasok, kurir, sipir, dan satu baris yang ditulis tiap minggu dengan nominal paling besar. Keterangannya satu kata: \"Dinding.\""
+    },
+    {
+     "who": "kobra",
+     "text": "(di ruang pemeriksaan, dengan pendamping LPSK) \"Pak Dhe\" itu bukan satu orang, Pak. Itu kursi. Yang duduk di sel sembilan ganti-ganti. Yang tidak pernah ganti cuma \"Dinding\". Kalapas."
+    },
+    {
+     "who": "kobra",
+     "text": "Dan api di Waringin, Pak. Seno memang yang suruh. Tapi uangnya bukan dari Seno. Uangnya dari rekening Garda, transfer dari luar negeri. Orang yang sama yang bayar sipir-sipir di sini. Saya tahu karena rekening yang dulu transfer ke saya, sekarang transfer ke sipir-sipir di sini. Kode beritanya sama: GH-07."
+    },
+    {
+     "who": "narrator",
+     "text": "Laptop dari gudang Nomor 11 sudah lebih dulu bicara: daftar sipir, jadwal jaga, dan dompet kripto yang menerima setoran.",
+     "if": {
+      "all": [
+       "b_dompet_kripto"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Sipir yang tertangkap di Pasar Subuh sudah mengaku: setoran untuk \"Dinding\" diambil setiap Jumat pukul dua dini hari, saat pergantian regu jaga.",
+     "if": {
+      "all": [
+       "b_sipir_kurir"
+      ]
+     }
+    },
+    {
+     "who": "benny",
+     "text": "(di lorong, menghadang jaksamu) Ini lapas saya, Pak Kajati. Saya yang bertanggung jawab atas keamanan. Penggeledahan ini merusak program pembinaan."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana Kejati menangani Kalapas Benny Tarigan?",
+     "options": [
+      {
+       "label": "Buka penyidikan tindak pidana korupsi atas dugaan suap kepada Kalapas berdasarkan buku setoran, keterangan sipir, dan aliran dana; minta Kementerian yang membawahi pemasyarakatan menonaktifkannya demi kelancaran penyidikan; peredaran narkotikanya tetap disidik BNN.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 2,
+       "flags": [
+        "b_buku_pakde",
+        "kalapas_disidik"
+       ],
+       "outcome": "Benny Tarigan dinonaktifkan pukul sepuluh pagi. Pukul sebelas, ia datang ke Kejati dengan pengacara: Hadi Prasetyo. Tentu saja. \"Klien saya korban fitnah warga binaan,\" kata Hadi. Kamu menyerahkan fotokopi buku bersampul kartun itu kepadanya.",
+       "why": "Suap kepada penyelenggara negara adalah tindak pidana korupsi yang dapat disidik kejaksaan, sementara tindak pidana narkotikanya disidik penyidik BNN atau Polri. Penonaktifan pejabat diputuskan oleh instansinya atas permintaan penegak hukum."
+      },
+      {
+       "label": "Serahkan temuan kepada instansi pemasyarakatan untuk diperiksa sebagai pelanggaran disiplin.",
+       "points": 5,
+       "flags": [
+        "b_buku_pakde"
+       ],
+       "outcome": "Benny Tarigan dimutasi ke kantor wilayah dengan jabatan staf ahli. Buku bersampul kartun itu disimpan di laci yang bukan milikmu.",
+       "why": "Pelanggaran disiplin dan tindak pidana adalah dua jalur yang berbeda. Suap kepada pejabat tidak cukup diselesaikan sebagai pelanggaran disiplin."
+      },
+      {
+       "label": "Tahan Kalapas di lorong itu juga, di depan para narapidana.",
+       "points": 1,
+       "integrity": -4,
+       "threat": 5,
+       "outcome": "Narapidana bersorak. Benny tersenyum dan meminta surat perintah. Tidak ada. Ia pulang dengan mobil dinasnya, dan sorakan berubah menjadi kerusuhan kecil di blok C.",
+       "why": "Penahanan hanya dapat dilakukan berdasarkan surat perintah dan syarat yang ditentukan undang-undang, terhadap tersangka yang sudah ditetapkan secara sah."
+      }
+     ]
+    }
+   ],
+   "place": "Lapas Kelas I Bandar Karya · Blok C",
+   "time": "Tahun 10 · Bulan ke-1",
+   "bg": "detention",
+   "focus": "Penggeledahan lapas lintas lembaga; dugaan suap kepada pejabat pemasyarakatan; keterangan narapidana sebagai saksi.",
+   "caseNote": "Penggeledahan gabungan Kanwil Pemasyarakatan, BNN Provinsi, dan Polda di Lapas Kelas I Bandar Karya, dengan jaksa Kejati mendampingi. Sasaran: sel 9 blok C, tempat \"Pak Dhe\" mengendalikan peredaran.",
+   "echelon": "Kepala Kejaksaan Tinggi · Jaksa Utama Muda · Kejati Nusa Karya",
+   "next": 3504
+  },
+  {
+   "id": 3504,
+   "title": "Dompet Dingin",
+   "act": 15,
+   "saga": 3,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Layar besar di ruang Pidsus menampilkan graf transaksi: titik-titik kecil yang masuk ke satu dompet setiap Jumat dini hari, lalu keluar sekaligus setiap akhir bulan ke alamat yang sama."
+    },
+    {
+     "who": "vania",
+     "text": "Akun penerima di platform kami lolos verifikasi identitas, Pak. KTP, swafoto, semuanya cocok. Atas nama Ratih Kusumawati, guru SD dari Waringin."
+    },
+    {
+     "who": "narrator",
+     "text": "Ratih Kusumawati. Guru yang kehilangan tabungan operasi anaknya di Arisan Berkah. Datanya ada di DanaKilat. Seseorang memakainya untuk membuka akun kripto yang mencuci uang narkotika."
+    },
+    {
+     "who": "ratna",
+     "text": "(lewat panggilan video, dari PPATK) Penarikan bulanannya ke kustodian di Saint Corvin. Corvin Digital Custody. Tidak berizin di sini. Dan akun yang sama, Pak, membayar PT Garda Holding setiap triwulan."
+    },
+    {
+     "who": "narrator",
+     "text": "Laptop dari gudang Nomor 11 memberi kunci dompet kedua: cadangan yang belum sempat ditarik, empat ratus ribu dolar dalam stablecoin.",
+     "if": {
+      "all": [
+       "b_dompet_kripto"
+      ]
+     }
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana aset kripto itu diamankan?",
+     "options": [
+      {
+       "label": "Minta PPATK menghentikan sementara transaksi; penyidik meminta Koinara membekukan akun melalui permintaan resmi; ajukan izin penyitaan ke pengadilan; catat alamat dompet dan nilai hash setiap transaksi; beri tahu OJK sebagai pengawas pedagang aset kripto; pulihkan nama Ratih yang identitasnya dicuri.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 2,
+       "flags": [
+        "kripto_dibekukan",
+        "b_corvin_custody",
+        "b_dompet_kripto"
+       ],
+       "outcome": "Koinara membekukan akun dalam dua jam. Pengadilan memberi izin penyitaan dalam tiga hari. Untuk pertama kalinya, nama \"Saint Corvin\" tercatat dalam berkas perkara Kejati Nusa Karya, dengan alamat dompet dan nomor akun.",
+       "why": "Pengawasan pedagang aset kripto beralih dari Bappebti ke OJK sejak Januari 2025 (UU 4/2023 dan POJK 27/2024). PPATK dapat menghentikan sementara transaksi yang diduga hasil tindak pidana, dan penyitaan aset tetap memerlukan izin pengadilan."
+      },
+      {
+       "label": "Minta Koinara membekukan akun. Saint Corvin di luar jangkauan.",
+       "points": 5,
+       "flags": [
+        "kripto_dibekukan"
+       ],
+       "outcome": "Akun dibekukan. Penarikan bulan depan tidak pernah terjadi, tetapi aliran ke Saint Corvin tidak tercatat lengkap dalam berkas.",
+       "why": "Pembekuan akun mencegah kerugian bertambah, tetapi penelusuran lengkap ke luar negeri dibutuhkan untuk perampasan dan kerja sama internasional di kemudian hari."
+      },
+      {
+       "label": "Minta Koinara memindahkan semua aset ke dompet yang dipegang penyidik Kejati, supaya cepat aman.",
+       "points": 0,
+       "integrity": -10,
+       "end": "kripto_raib",
+       "outcome": "Dompet itu dipegang satu orang. Tiga minggu kemudian, orang itu tidak masuk kerja, dan dompetnya kosong.",
+       "why": "Penguasaan aset sitaan harus melalui penyitaan yang sah dan disimpan dengan mekanisme yang dapat diaudit. Memindahkan aset ke dompet yang dikuasai perorangan membuka jalan bagi penggelapan."
+      }
+     ]
+    }
+   ],
+   "place": "Kejati Nusa Karya · Ruang Bidang Pidsus",
+   "time": "Tahun 10 · Bulan ke-1",
+   "bg": "server",
+   "focus": "Penelusuran dan pemblokiran aset kripto: pedagang berizin yang diawasi OJK, penghentian sementara transaksi oleh PPATK, dan penyitaan dengan izin pengadilan.",
+   "caseNote": "Dompet kripto Pak Dhe menerima setoran stablecoin setiap Jumat dini hari, lalu menariknya ke luar negeri. Akun di pedagang aset kripto berizin, PT Koinara Digital Aset, memakai identitas yang tidak asing.",
+   "puzzle": "Setoran masuk setiap Jumat pukul 02.00. Ke mana keluarnya, dan atas nama siapa akunnya dibuka?",
+   "echelon": "Kepala Kejaksaan Tinggi · Jaksa Utama Muda · Kejati Nusa Karya",
+   "next": 3505
+  },
+  {
+   "id": 3505,
+   "title": "Dari Batang ke Dahan",
+   "act": 15,
+   "saga": 3,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Benny Tarigan ditetapkan tersangka suap. Di sel sembilan sekarang tidak ada siapa pun.",
+     "if": {
+      "all": [
+       "kalapas_disidik"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Dodi divonis sebagai perantara dengan pidana yang diperingan karena kerja samanya, dan menjalani perawatan kecanduan di dalam lapas yang kini dijaga regu baru. Ibunya menjenguk setiap Jumat. Bukan pukul dua dini hari.",
+     "if": {
+      "all": [
+       "dodi_selamat"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Kobra bersaksi di sidang Kalapas dengan pendamping LPSK di sampingnya. Setelah sidang, ia meminta bertemu denganmu satu menit. \"Bu Ratih,\" katanya. \"Bilang ke dia saya minta maaf. Dulu saya yang menggedor pintunya.\"",
+     "if": {
+      "all": [
+       "kobra_dilindungi"
+      ]
+     }
+    },
+    {
+     "who": "maya",
+     "text": "Kami menyusun bagan, Pak. Api di gudang bukti Waringin dibayar lewat Garda Tagih. Menara pendingin Tanjung Sela, lewat Garda Sakti. Juru ledak Simpang Lima, lewat CV Tunas Keamanan. Ketiganya menerima uang dari akun nominee yang sama di Saint Corvin."
+    },
+    {
+     "who": "narrator",
+     "text": "Tiga kekerasan, tiga provinsi kecil dalam hidupmu, satu pembayar di negara kepulauan yang belum pernah kamu kunjungi. Kamu menatap foto Endah di dinding lobi. Simpang Lima. Akun yang sama."
+    },
+    {
      "who": "dimas",
-     "text": "(di lobi, setelah pelantikan) Gedung Bundar sudah menunggumu, Direktur. Saya Kasubdit di bawahmu nanti. Lucu, ya? Seperti diklat dulu, kamu di depan, saya di belakang."
+     "text": "(di lobi) Gedung Bundar sudah menunggumu, Direktur. Saya Kasubdit di bawahmu nanti. Lucu, ya? Seperti diklat dulu, kamu di depan, saya di belakang."
     },
     {
      "who": "narrator",
@@ -9011,10 +10716,38 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "Amplop merpati, diselipkan di antara karangan bunga ucapan selamat: \"Dari batang ke dahan. Di dahan, angin lebih kencang dan semua orang bisa melihatmu. Aku juga.\""
+     "text": "Amplop merpati, diselipkan di antara karangan bunga perpisahan: \"Dari batang ke dahan. Di dahan, angin lebih kencang dan semua orang bisa melihatmu. Aku juga.\""
     }
    ],
    "choices": [
+    {
+     "prompt": "Apa yang kamu lakukan dengan benang Saint Corvin?",
+     "options": [
+      {
+       "label": "Susun permintaan bantuan timbal balik untuk informasi rekening di Saint Corvin melalui Kejaksaan Agung dan otoritas pusat, sesuai UU Bantuan Timbal Balik; satukan berkas tiga kekerasan dalam satu memo analisis untuk pimpinan.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 2,
+       "flags": [
+        "b_garda_corvin",
+        "corvin_dicatat"
+       ],
+       "if": {
+        "all": [
+         "b_corvin_custody"
+        ]
+       },
+       "outcome": "Memo itu dua puluh dua halaman. Di halaman terakhir kamu menulis satu kalimat yang tidak pernah kamu tulis di berkas mana pun: \"Pembayar yang sama mungkin juga membayar bom yang menewaskan Kajati kita.\" Memo itu kamu bawa sendiri ke Jakarta.",
+       "why": "Permintaan bantuan timbal balik dalam masalah pidana diajukan melalui otoritas pusat sesuai UU 1/2006. Kejati menyiapkan bahan dan mengajukannya berjenjang melalui Kejaksaan Agung."
+      },
+      {
+       "label": "Catat temuan itu di berkas perkara Kalapas. Saint Corvin terlalu jauh untuk sebuah Kejati.",
+       "points": 5,
+       "outcome": "Nama Saint Corvin tercatat di satu halaman berkas perkara suap. Tidak ada yang membacanya dua kali, untuk sementara.",
+       "why": "Pencatatan sudah benar, tetapi temuan lintas negara semestinya diteruskan secara berjenjang agar dapat ditindaklanjuti melalui kerja sama internasional."
+      }
+     ]
+    },
     {
      "prompt": "Ke mana langkahmu berikutnya?",
      "options": [
@@ -9024,31 +10757,30 @@ window.VN_DATA = {
        "integrity": 1,
        "leadership": 1,
        "next": 4101,
-       "outcome": "Kamu menyerahkan jabatan Kajati kepada penggantimu setelah lima bulan. Di koper, agenda Endah, USB berlabel hash, dan daftar pendek nama-nama di ibu kota yang tahu rute ke bandara.",
+       "outcome": "Kamu menyerahkan jabatan Kajati kepada penggantimu setelah tiga bulan. Di koper: agenda Endah, USB berlabel hash, memo Saint Corvin, dan daftar pendek nama-nama di ibu kota yang tahu rute ke bandara.",
        "why": "Penugasan ke Kejaksaan Agung memberi kewenangan menangani perkara berskala nasional, termasuk supervisi perkara besar di daerah."
       },
       {
        "label": "Tetap menjadi Kajati Nusa Karya. Selesaikan warisan Endah di provinsi ini.",
        "points": 10,
        "fin": "s3",
-       "outcome": "Kamu menolak dengan surat yang sopan. Jakarta tidak membalas. Provinsi ini masih punya dua ratus empat belas akar yang perlu dicabut satu per satu.",
+       "outcome": "Kamu menolak dengan surat yang sopan. Jakarta tidak membalas. Provinsi ini masih punya dua ratus empat belas akar yang perlu dicabut satu per satu, dan satu sel sembilan yang harus tetap kosong.",
        "why": "Kepala Kejaksaan Tinggi memimpin penegakan hukum di tingkat provinsi dan menyupervisi seluruh Kejari di wilayahnya."
       }
      ]
     }
    ],
-   "place": "Kejati Nusa Karya · Aula Utama",
-   "time": "Tahun 8 · Bulan ke-11",
+   "place": "Kejati Nusa Karya · Lobi Utama",
+   "time": "Tahun 10 · Bulan ke-1",
    "bg": "hq",
-   "echelon": "Kepala Kejaksaan Tinggi · Jaksa Utama Muda · Kejati Nusa Karya",
-   "jenjang": "kajati",
-   "focus": "Kepemimpinan Kejati, warisan pimpinan sebelumnya, dan langkah ke tingkat nasional.",
-   "caseNote": "Gubernur Surya Atmaja didakwa. Pelaksana tugas biasanya tidak didefinitifkan di kursi yang sama, tetapi Jaksa Agung membuat pengecualian selama perkara Gubernur berjalan: kamu dilantik sebagai Kepala Kejaksaan Tinggi Nusa Karya. Tak lama, Kejaksaan Agung memanggilmu untuk jabatan Direktur Penyidikan pada Jaksa Agung Muda Tindak Pidana Khusus."
+   "focus": "Kerja sama internasional melalui jalur resmi, warisan seorang pimpinan, dan langkah ke tingkat nasional.",
+   "caseNote": "Tiga bulan sebagai Kajati definitif. Kalapas dan jaringan sel sembilan diproses. Benang dari api gudang Waringin, menara pendingin Tanjung Sela, dan bom Simpang Lima ternyata bertemu di satu akun di Saint Corvin. Lalu Kejaksaan Agung memanggilmu.",
+   "echelon": "Kepala Kejaksaan Tinggi · Jaksa Utama Muda · Kejati Nusa Karya"
   },
   {
    "id": 4101,
    "title": "Gedung Bundar",
-   "act": 14,
+   "act": 16,
    "saga": 4,
    "beats": [
     {
@@ -9070,6 +10802,15 @@ window.VN_DATA = {
     {
      "who": "dimas",
      "text": "Kasubdit Dimas Anggara siap, Direktur. Saya sudah susun tim. Tujuh orang. Semuanya saya kenal."
+    },
+    {
+     "who": "narrator",
+     "text": "Di antara berkas warisan di lemari Direktorat ada memo yang kamu kirim sebulan lalu sebagai Kajati Nusa Karya: permintaan bantuan hukum ke Saint Corvin tentang Corvin Digital Custody. Kini memo itu menunggu di meja penerimanya sendiri. Kamu.",
+     "if": {
+      "all": [
+       "corvin_dicatat"
+      ]
+     }
     },
     {
      "who": "narrator",
@@ -9109,7 +10850,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Kejaksaan Agung · Gedung Bundar · Ruang Direktur Penyidikan",
-   "time": "Tahun 9 · Bulan ke-2",
+   "time": "Tahun 10 · Bulan ke-2",
    "bg": "agung",
    "focus": "Penyidikan tindak pidana korupsi tingkat nasional dan menyusun tim yang dapat dipercaya.",
    "caseNote": "Gedung Bundar adalah markas Jaksa Agung Muda Tindak Pidana Khusus. Sebuah paket pengaduan dari dalam kementerian melaporkan ekspor \"tanah urug\" dalam jumlah yang mustahil.",
@@ -9119,7 +10860,7 @@ window.VN_DATA = {
   {
    "id": 4102,
    "title": "Tanah Urug",
-   "act": 14,
+   "act": 16,
    "saga": 4,
    "beats": [
     {
@@ -9198,7 +10939,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Gedung Bundar · Ruang Analisis",
-   "time": "Tahun 9 · Bulan ke-3",
+   "time": "Tahun 10 · Bulan ke-3",
    "bg": "server",
    "focus": "Analisis data perdagangan lintas negara untuk membuktikan penyelundupan dan korupsi.",
    "caseNote": "Dokumen ekspor menyebut \"tanah urug\". Ekspor bijih nikel mentah dilarang sesuai kebijakan hilirisasi. Data negara tujuan mungkin bercerita lain.",
@@ -9209,7 +10950,7 @@ window.VN_DATA = {
   {
    "id": 4151,
    "title": "Selat Damar",
-   "act": 14,
+   "act": 16,
    "saga": 4,
    "beats": [
     {
@@ -9256,7 +10997,7 @@ window.VN_DATA = {
    "after": 4102,
    "next": 4103,
    "place": "Selat Damar · Kapal Patroli Bea Cukai",
-   "time": "Tahun 9 · Bulan ke-3 · 03.20",
+   "time": "Tahun 10 · Bulan ke-3 · 03.20",
    "bg": "sea",
    "focus": "Penindakan di laut, pengambilan contoh muatan, dan keterangan awak kapal.",
    "caseNote": "Kapal patroli mencegat MV Lintang Timur. Manifes menyebut tanah urug. Nakhoda menolak membuka palka tanpa izin pemilik kapal.",
@@ -9265,7 +11006,7 @@ window.VN_DATA = {
   {
    "id": 4103,
    "title": "Berkas Biru dari Hadi",
-   "act": 14,
+   "act": 16,
    "saga": 4,
    "beats": [
     {
@@ -9320,7 +11061,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Gedung Bundar · Ruang Tamu Direktur",
-   "time": "Tahun 9 · Bulan ke-4",
+   "time": "Tahun 10 · Bulan ke-4",
    "bg": "agung",
    "focus": "Menilai bukti dari pihak berkepentingan dan mengenali pola penggunaan penegak hukum sebagai alat persaingan.",
    "caseNote": "Hadi Prasetyo datang atas nama Baskara Wiratama dengan berkas lengkap tentang PT Gunung Lintang dan aliran dana ke Menteri Iskandar Mulya, menteri yang menolak izin smelter baru Wiratama.",
@@ -9330,7 +11071,7 @@ window.VN_DATA = {
   {
    "id": 4104,
    "title": "Lemari yang Sudah Kosong",
-   "act": 14,
+   "act": 16,
    "saga": 4,
    "beats": [
     {
@@ -9404,7 +11145,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Kementerian Mineral dan Hilirisasi · Ruang Dirjen",
-   "time": "Tahun 9 · Bulan ke-5 · 07.00",
+   "time": "Tahun 10 · Bulan ke-5 · 07.00",
    "bg": "hq",
    "focus": "Kebocoran informasi di internal penegak hukum dan jalur pengawasan.",
    "caseNote": "Penggeledahan ruang Dirjen Hendarto menemukan lemari kosong dan komputer yang baru diformat. Log sistem perkara menunjukkan berkas rencana penggeledahan dibuka dari akun Dimas pukul 23.10 malam sebelumnya.",
@@ -9414,7 +11155,7 @@ window.VN_DATA = {
   {
    "id": 4105,
    "title": "Menteri di Layar Kaca",
-   "act": 14,
+   "act": 16,
    "saga": 4,
    "beats": [
     {
@@ -9522,7 +11263,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Gedung Bundar · Ruang Pemeriksaan Lantai Dua",
-   "time": "Tahun 9 · Bulan ke-6",
+   "time": "Tahun 10 · Bulan ke-6",
    "bg": "agung",
    "focus": "Memeriksa menteri sebagai saksi dan menyikapi serangan opini publik.",
    "caseNote": "Dirjen Hendarto ditahan. Keterangannya dan bukti aliran dana menyeret Menteri Iskandar Mulya. Menteri menggelar konferensi pers menyebut penyidikan sebagai \"pesanan mafia tambang\".",
@@ -9532,7 +11273,7 @@ window.VN_DATA = {
   {
    "id": 4201,
    "title": "Jantung Alya",
-   "act": 15,
+   "act": 17,
    "saga": 4,
    "beats": [
     {
@@ -9618,7 +11359,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Gedung Bundar · Atap",
-   "time": "Tahun 9 · Bulan ke-8 · 22.00",
+   "time": "Tahun 10 · Bulan ke-8 · 22.00",
    "bg": "night",
    "focus": "Ketika sahabat menjadi pelaku: kewajiban hukum, kejujuran, dan kemanusiaan.",
    "caseNote": "Dimas meminta bertemu di atap Gedung Bundar. Ia tahu pemeriksaan pengawasan sudah dekat. Ia memutuskan bicara lebih dulu.",
@@ -9628,7 +11369,7 @@ window.VN_DATA = {
   {
    "id": 4251,
    "title": "Alya",
-   "act": 15,
+   "act": 17,
    "saga": 4,
    "beats": [
     {
@@ -9673,7 +11414,7 @@ window.VN_DATA = {
    "after": 4201,
    "next": 4202,
    "place": "Rumah Sakit Jantung Nasional · Ruang Anak",
-   "time": "Tahun 9 · Bulan ke-8",
+   "time": "Tahun 10 · Bulan ke-8",
    "bg": "hospital",
    "focus": "Melindungi pihak yang tidak bersalah dari dampak perkara.",
    "caseNote": "Yayasan Wiratama Peduli menghentikan pembiayaan kontrol pascaoperasi Alya begitu Dimas bersaksi. Istri Dimas menghubungimu.",
@@ -9682,7 +11423,7 @@ window.VN_DATA = {
   {
    "id": 4202,
    "title": "Meridian Trust",
-   "act": 15,
+   "act": 17,
    "saga": 4,
    "beats": [
     {
@@ -9740,7 +11481,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Gedung Bundar · Ruang Analisis",
-   "time": "Tahun 9 · Bulan ke-10",
+   "time": "Tahun 10 · Bulan ke-10",
    "bg": "server",
    "focus": "Penelusuran aset lintas negara dan bantuan timbal balik dalam masalah pidana.",
    "caseNote": "Pembayaran untuk Dimas, rekening JM, dan pengacara Galang berasal dari rekening yang sama di Singapura: Meridian Trust. Bank di luar negeri hanya memberi data melalui jalur resmi.",
@@ -9750,7 +11491,7 @@ window.VN_DATA = {
   {
    "id": 4203,
    "title": "Pasir Kuarsa",
-   "act": 15,
+   "act": 17,
    "saga": 4,
    "beats": [
     {
@@ -9824,7 +11565,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Pelabuhan Khusus Wiratama · Teluk Bayan",
-   "time": "Tahun 10 · Bulan ke-1",
+   "time": "Tahun 11 · Bulan ke-1",
    "bg": "harbor",
    "focus": "Penegakan hukum tanpa pandang bulu terhadap pihak yang memberi bukti tentang orang lain.",
    "caseNote": "Kapal-kapal anak usaha Wiratama mengirim bijih ke Sorin dengan manifes \"pasir kuarsa\", memakai rekomendasi lama. Baskara selama ini menyerahkan bukti tentang pesaing sambil melakukan hal yang sama.",
@@ -9834,7 +11575,7 @@ window.VN_DATA = {
   {
    "id": 4204,
    "title": "Kursi yang Mendadak Kosong",
-   "act": 15,
+   "act": 17,
    "saga": 4,
    "beats": [
     {
@@ -9893,7 +11634,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Gedung Bundar · Ruang Jaksa Agung Muda Tindak Pidana Khusus",
-   "time": "Tahun 10 · Bulan ke-3",
+   "time": "Tahun 11 · Bulan ke-3",
    "bg": "agung",
    "focus": "Kesinambungan kepemimpinan dan menjaga perkara dari pergantian pejabat.",
    "caseNote": "Menteri Iskandar Mulya ditetapkan tersangka. JAM Pidsus Hasan Basri tiba-tiba mengundurkan diri \"karena alasan kesehatan\". Jaksa Agung menunjukmu sebagai Pelaksana Tugas JAM Pidsus.",
@@ -9903,7 +11644,7 @@ window.VN_DATA = {
   {
    "id": 4301,
    "title": "Tawaran untuk Dua Pihak",
-   "act": 16,
+   "act": 18,
    "saga": 4,
    "beats": [
     {
@@ -9961,7 +11702,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Gedung Bundar · Ruang JAM Pidsus",
-   "time": "Tahun 10 · Bulan ke-5",
+   "time": "Tahun 11 · Bulan ke-5",
    "bg": "agung",
    "echelon": "Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus · Jaksa Utama Madya · Kejaksaan Agung",
    "jenjang": "plt_jampidsus",
@@ -9972,7 +11713,7 @@ window.VN_DATA = {
   {
    "id": 4302,
    "title": "Rumah yang Dindingnya Uang",
-   "act": 16,
+   "act": 18,
    "saga": 4,
    "beats": [
     {
@@ -10052,7 +11793,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Kediaman Teddy Kurniawan · Jakarta Selatan",
-   "time": "Tahun 10 · Bulan ke-6 · 06.00",
+   "time": "Tahun 11 · Bulan ke-6 · 06.00",
    "bg": "night",
    "focus": "Penggeledahan, penyitaan aset dalam jumlah besar, dan menjaga kehormatan lembaga lain.",
    "caseNote": "Penggeledahan rumah Teddy menemukan uang tunai dalam berbagai mata uang dan emas batangan. Buku catatannya memuat nomor perkara, inisial, dan nominal.",
@@ -10062,7 +11803,7 @@ window.VN_DATA = {
   {
    "id": 4351,
    "title": "Amplop yang Dikembalikan",
-   "act": 16,
+   "act": 18,
    "saga": 4,
    "beats": [
     {
@@ -10107,22 +11848,196 @@ window.VN_DATA = {
        "why": "Bukti yang diserahkan tanpa berita acara rentan dipersoalkan keasliannya."
       }
      ]
+    },
+    {
+     "prompt": "Kalimat itu, \"ada orang Kejaksaan juga\", tidak mau pergi dari kepalamu. Apa yang kamu lakukan dengannya?",
+     "options": [
+      {
+       "label": "Minta pencocokan suara utusan itu secara resmi di laboratorium forensik, dengan surat perintah dan akses terbatas, dan beri tahu Jaksa Agung bahwa kamu melakukannya.",
+       "points": 10,
+       "integrity": 1,
+       "leadership": 1,
+       "next": 4352,
+       "if": {
+        "all": [
+         "b_rekaman_paulus"
+        ]
+       },
+       "outcome": "Jaksa Agung Arief membalas memo singkatmu dengan dua kata tulisan tangan: \"Lanjutkan. Rahasiakan.\"",
+       "why": "Dugaan keterlibatan aparat sendiri tetap diuji dengan bukti ilmiah yang sah. Pimpinan perlu tahu agar penanganannya tidak dapat dituduh sebagai gerakan pribadi."
+      },
+      {
+       "label": "Catat kalimat itu dalam berita acara dan fokus pada Teddy. Satu perkara pada satu waktu.",
+       "points": 5,
+       "outcome": "Kalimat itu tersimpan di halaman sembilan berita acara, di antara jam kedatangan tamu dan merek amplop. Tidak ada yang membacanya dua kali, termasuk kamu.",
+       "why": "Mencatat keterangan sudah benar. Namun petunjuk tentang pelaku lain yang tidak ditindaklanjuti berisiko hilang bersama waktu."
+      }
+     ]
     }
    ],
    "branch": true,
    "after": 4302,
    "next": 4303,
    "place": "Mahkamah Agung · Ruang Kerja Hakim Agung",
-   "time": "Tahun 10 · Bulan ke-7",
+   "time": "Tahun 11 · Bulan ke-7",
    "bg": "court",
    "focus": "Hakim sebagai saksi dan bukti dari pihak yang menolak suap.",
    "caseNote": "Hakim Agung Paulus Hendrawan menyimpan dokumentasi setiap upaya suap yang ia tolak selama dua belas tahun.",
    "echelon": "Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus · Jaksa Utama Madya · Kejaksaan Agung"
   },
   {
+   "id": 4352,
+   "title": "Utusan Kedua",
+   "act": 18,
+   "saga": 4,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Unit audio laboratorium forensik hanya punya satu jendela, dan jendela itu menghadap tembok. Ahli suaranya sudah dua hari tidak pulang."
+    },
+    {
+     "who": "rinjani",
+     "text": "Spektrogramnya cocok, Pak. Bukan hanya warna suara. Cara dia menahan napas sebelum huruf \"p\". Kebiasaan seperti itu tidak bisa dipalsukan, kecuali oleh mesin, dan rekaman ini dibuat sebelum mesin semacam itu murah."
+    },
+    {
+     "who": "narrator",
+     "text": "Nama di layar: Heru Lesmana. Staf Sekretariat Pimpinan Kejaksaan Agung. Lima belas tahun mengantar surat dari lantai ke lantai: ke meja Jaksa Agung, Wakil Jaksa Agung, dan para Jaksa Agung Muda."
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu pernah satu lift dengannya. Ia menahan pintu untukmu dan menanyakan kabar anakmu. Ia tahu nama anakmu."
+    },
+    {
+     "who": "rinjani",
+     "text": "Satu lagi, Pak. Data panggilan nomornya pada hari amplop diantar, diperoleh dengan penetapan yang sah. Tiga panggilan ke satu nomor. Nomor itu terdaftar atas nama Sekretariat Pimpinan. Saluran bersama. Siapa pun di lantai itu bisa memakainya."
+    },
+    {
+     "who": "narrator",
+     "text": "Saluran bersama. Satu kabel, enam ruangan, dan setiap ruangan dihuni orang yang pangkatnya lebih tinggi darimu."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Hasil pencocokan menunjuk Heru Lesmana. Apa langkahmu?",
+     "options": [
+      {
+       "label": "Kunci hasilnya dalam berita acara, laporkan tertulis hanya kepada Jaksa Agung dan Jaksa Agung Muda Pengawasan, dan usulkan agar dugaan suap oleh pegawai Kejaksaan dikoordinasikan dengan KPK. Jangan sentuh Heru sebelum jejak di atasnya jelas.",
+       "points": 10,
+       "integrity": 3,
+       "leadership": 2,
+       "flags": [
+        "b_utusan_kejaksaan",
+        "utusan_dilaporkan"
+       ],
+       "outcome": "Arief membaca laporanmu dua kali, lalu menyimpannya di lemari besi yang kuncinya hanya ia pegang. \"Kurir bukan tujuan. Kurir adalah jalan. Biarkan ia tetap berjalan, dan kita lihat di pintu mana ia berhenti.\" Salinan kedua kamu serahkan ke Jaksa Agung Muda Pengawasan, dengan tanda terima.",
+       "why": "Penyelidikan atas orang dalam harus dijaga kerahasiaannya agar pelaku di atasnya tidak sempat menghilangkan jejak. Pelibatan pengawasan dan KPK menjaga objektivitas ketika lembaga memeriksa dirinya sendiri."
+      },
+      {
+       "label": "Panggil Heru ke ruanganmu malam ini untuk \"klarifikasi\". Kamu ingin melihat matanya ketika ia mendengar suaranya sendiri.",
+       "points": 4,
+       "threat": 10,
+       "next": 4353,
+       "outcome": "Heru datang lima belas menit kemudian, masih membawa map surat yang belum diantar. Ia tersenyum seperti di lift. Senyum itu bertahan sampai kamu menekan tombol putar.",
+       "why": "Memanggil terduga secara informal sebelum bukti lengkap berisiko membocorkan penyelidikan dan memberi kesempatan kepada pihak lain untuk menghilangkan jejak."
+      },
+      {
+       "label": "Simpan hasilnya di laci. Menyelidiki orang dalam sekarang akan menghancurkan perkara Teddy yang sudah di depan mata.",
+       "points": 2,
+       "integrity": -4,
+       "flags": [
+        "utusan_disimpan"
+       ],
+       "outcome": "Hasil pencocokan suara masuk ke laci mejamu, di bawah map rapat yang tidak pernah kamu buka lagi. Heru tetap menahan pintu lift untukmu setiap pagi. Kamu tetap tersenyum.",
+       "why": "Menunda tindak lanjut atas bukti keterlibatan aparat sendiri demi kenyamanan perkara lain adalah penegakan hukum yang selektif."
+      }
+     ]
+    }
+   ],
+   "branch": true,
+   "after": 4351,
+   "next": 4303,
+   "place": "Pusat Laboratorium Forensik · Unit Audio",
+   "time": "Tahun 11 · Bulan ke-7 · 22.00",
+   "bg": "server",
+   "focus": "Pembuktian ilmiah atas dugaan keterlibatan aparat internal, dan kerahasiaan penyelidikan.",
+   "caseNote": "Ahli forensik suara mencocokkan suara utusan dalam rekaman Hakim Agung Paulus dengan arsip rekaman rapat internal Kejaksaan Agung. Hasilnya mengarah ke dalam gedungmu sendiri.",
+   "echelon": "Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus · Jaksa Utama Madya · Kejaksaan Agung"
+  },
+  {
+   "id": 4353,
+   "title": "Klarifikasi Pukul Sepuluh Malam",
+   "act": 18,
+   "saga": 4,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Heru mendengar suaranya sendiri berkata \"ada orang Kejaksaan juga\". Map di pangkuannya bergetar, lalu jatuh. Surat-surat bertebaran di karpet: undangan rapat, lembar disposisi, satu amplop cokelat tanpa nama."
+    },
+    {
+     "who": "heru",
+     "text": "Saya cuma mengantar, Pak. Lima belas tahun saya cuma mengantar. Kalau saya sebut siapa yang menitip, besok saya tidak punya pekerjaan. Lusa mungkin saya tidak punya apa-apa lagi."
+    },
+    {
+     "who": "narrator",
+     "text": "Ponselmu berdering. Nomor kantor Wakil Jaksa Agung. Suara Johan Saputra hangat, seperti biasa."
+    },
+    {
+     "who": "johan",
+     "text": "Malam-malam masih bekerja, Pak Plt.? Saya dengar staf sekretariat dipanggil ke ruangan Anda. Ada yang bisa saya bantu? Heru itu orang lama. Sudah seperti keluarga di lantai kami."
+    },
+    {
+     "who": "narrator",
+     "text": "Tidak ada yang melihat Heru masuk ke ruanganmu, kecuali satpam lorong dan kamera yang tiga bulan lalu dipasang Sekretariat Pimpinan."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Johan menunggu jawabanmu di telepon. Heru menunggu di kursinya. Apa yang kamu lakukan?",
+     "options": [
+      {
+       "label": "Jawab Johan dengan sopan bahwa ini urusan perkara, lalu tutup telepon. Buat berita acara pertemuan malam ini apa adanya, rujuk Heru ke LPSK sebagai calon saksi, dan laporkan semuanya kepada Jaksa Agung malam itu juga, termasuk kekeliruanmu sendiri.",
+       "points": 8,
+       "integrity": 2,
+       "leadership": 1,
+       "flags": [
+        "b_utusan_kejaksaan",
+        "utusan_dilaporkan",
+        "heru_lpsk"
+       ],
+       "outcome": "Laporanmu sampai di meja Arief pukul satu dini hari. Paginya ia memanggilmu: \"Anda salah memanggilnya sendirian. Anda benar menuliskan kesalahan itu. Yang kedua menyelamatkan yang pertama.\" Heru masuk perlindungan LPSK minggu itu.",
+       "why": "Kekeliruan prosedur harus diakui dan didokumentasikan, bukan ditutupi. Saksi yang terancam dapat dimohonkan perlindungan kepada LPSK."
+      },
+      {
+       "label": "Tutup telepon tanpa menjawab, suruh Heru pulang, dan pikirkan semuanya besok.",
+       "points": 4,
+       "outcome": "Besoknya Heru tidak masuk kerja. Lusanya ia mengajukan pensiun dini. Permohonannya disetujui dalam satu hari, rekor tercepat dalam sejarah biro kepegawaian.",
+       "why": "Terduga yang sudah tahu dirinya diperiksa harus segera ditindaklanjuti secara hukum atau dilindungi. Membiarkannya pergi tanpa tindak lanjut berisiko menghilangkan saksi."
+      },
+      {
+       "label": "Jawab Johan: \"Hanya urusan administrasi, Pak.\" Lalu minta Heru melupakan malam ini, demi kebaikan kalian berdua.",
+       "points": 0,
+       "integrity": -6,
+       "end": "kursi_staf_ahli",
+       "outcome": "Johan tertawa kecil. \"Tentu. Administrasi itu penting.\" Dua minggu kemudian, salinan rekaman Paulus di laboratorium dinyatakan \"rusak saat migrasi data\". Kamu mengerti: kamu baru saja membuat kesepakatan tanpa tanda tangan.",
+       "why": "Berbohong kepada pihak yang mungkin terlibat untuk menutupi penyelidikan, lalu meminta saksi diam, adalah perintangan penyidikan, dan membuatmu tersandera."
+      }
+     ]
+    }
+   ],
+   "branch": true,
+   "after": 4352,
+   "next": 4303,
+   "place": "Gedung Bundar · Ruang JAM Pidsus",
+   "time": "Tahun 11 · Bulan ke-7 · 22.40",
+   "bg": "agung",
+   "focus": "Kesalahan prosedur, kebocoran, dan keberanian mengakui kekeliruan sendiri.",
+   "caseNote": "Kamu memutar rekaman di depan Heru tanpa penyidik dan tanpa berita acara. Dua puluh menit kemudian, ponselmu berdering.",
+   "echelon": "Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus · Jaksa Utama Madya · Kejaksaan Agung"
+  },
+  {
    "id": 4303,
    "title": "Rapat Dengar Pendapat",
-   "act": 16,
+   "act": 18,
    "saga": 4,
    "beats": [
     {
@@ -10176,7 +12091,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Gedung DPR · Ruang Rapat Komisi Hukum",
-   "time": "Tahun 10 · Bulan ke-8",
+   "time": "Tahun 11 · Bulan ke-8",
    "bg": "palace",
    "focus": "Akuntabilitas kepada DPR dan kerahasiaan materi penyidikan.",
    "caseNote": "Komisi Hukum DPR memanggil Kejaksaan Agung dalam rapat dengar pendapat. Beberapa anggota menuntut daftar nama dalam buku Teddy dan mempertanyakan penyidikan Wiratama.",
@@ -10186,7 +12101,7 @@ window.VN_DATA = {
   {
    "id": 4304,
    "title": "Kasasi",
-   "act": 16,
+   "act": 18,
    "saga": 4,
    "beats": [
     {
@@ -10248,7 +12163,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Gedung Bundar · Ruang Pemeriksaan",
-   "time": "Tahun 10 · Bulan ke-10",
+   "time": "Tahun 11 · Bulan ke-10",
    "bg": "agung",
    "focus": "Putusan kasasi, saksi pelaku makelar, dan petunjuk tentang orang dalam.",
    "caseNote": "Mahkamah Agung memutus kasasi Menteri Iskandar dan Daniel Lintang sesuai tuntutan. Teddy, yang terancam pidana berat, meminta bicara empat mata.",
@@ -10258,7 +12173,7 @@ window.VN_DATA = {
   {
    "id": 4401,
    "title": "Dua Puluh Detik",
-   "act": 17,
+   "act": 19,
    "saga": 4,
    "beats": [
     {
@@ -10345,7 +12260,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Rumah Dinas JAM Pidsus · Ruang Keluarga",
-   "time": "Tahun 11 · Bulan ke-1 · 05.30",
+   "time": "Tahun 12 · Bulan ke-1 · 05.30",
    "bg": "night",
    "focus": "Ketika penegak hukum dituduh: menghormati pemeriksaan, bukan melawannya.",
    "caseNote": "Video dua puluh detik menyebar: kamu menerima tas berisi uang dari seorang lelaki di parkiran. Wajahmu, suaramu, jam tanganmu. Jaksa Agung menonaktifkanmu sementara sambil menunggu pemeriksaan.",
@@ -10355,7 +12270,7 @@ window.VN_DATA = {
   {
    "id": 4402,
    "title": "Wajah dari Data",
-   "act": 17,
+   "act": 19,
    "saga": 4,
    "beats": [
     {
@@ -10470,7 +12385,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Pusat Laboratorium Forensik · Unit Siber",
-   "time": "Tahun 11 · Bulan ke-2",
+   "time": "Tahun 12 · Bulan ke-2",
    "bg": "server",
    "focus": "Pembuktian video palsu: analisis forensik, sumber data latih, dan rantai bukti.",
    "caseNote": "Laboratorium forensik memeriksa video. Pertanyaannya bukan hanya apakah video itu palsu, tetapi dari mana pembuatnya mendapatkan begitu banyak rekaman wajah dan suaramu.",
@@ -10480,7 +12395,7 @@ window.VN_DATA = {
   {
    "id": 4451,
    "title": "bgs16",
-   "act": 17,
+   "act": 19,
    "saga": 4,
    "beats": [
     {
@@ -10533,7 +12448,7 @@ window.VN_DATA = {
    "after": 4402,
    "next": 4403,
    "place": "Apartemen Sewaan · Pinggir Ibu Kota",
-   "time": "Tahun 11 · Bulan ke-2 · 21.00",
+   "time": "Tahun 12 · Bulan ke-2 · 21.00",
    "bg": "night",
    "focus": "Pelaku muda yang pernah menjadi korban: tanggung jawab, kerja sama, dan kesempatan kedua.",
    "caseNote": "Penyidik menemukan Bagas, kini dua puluh tujuh tahun, di apartemen penuh perangkat komputer. Ia dibayar Kilat Data untuk membuat video itu.",
@@ -10542,7 +12457,7 @@ window.VN_DATA = {
   {
    "id": 4403,
    "title": "Siapa yang Memesan Wajahmu",
-   "act": 17,
+   "act": 19,
    "saga": 4,
    "beats": [
     {
@@ -10556,6 +12471,24 @@ window.VN_DATA = {
     {
      "who": "narrator",
      "text": "Kamu ingat tepukan dua kali di bahu. Di lobi pertama kali. Di rapat DPR. \"Pintu saya selalu terbuka.\""
+    },
+    {
+     "who": "narrator",
+     "text": "Di daftar kontak ponsel ajudan itu, satu nama muncul paling sering: Heru Lesmana. Suara di rekaman Hakim Agung Paulus. Setahun kamu menyimpan setengah jawaban. Malam ini setengahnya lagi datang.",
+     "if": {
+      "all": [
+       "b_utusan_kejaksaan"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Di daftar kontak ponsel ajudan itu, satu nama muncul paling sering: Heru Lesmana. Hasil pencocokan suaranya masih di laci mejamu, di bawah map rapat yang tidak pernah kamu buka.",
+     "if": {
+      "all": [
+       "utusan_disimpan"
+      ]
+     }
     },
     {
      "who": "arief",
@@ -10584,6 +12517,26 @@ window.VN_DATA = {
        "why": "KPK berwenang menangani korupsi yang melibatkan aparat penegak hukum. Menyerahkan perkara yang melibatkan pimpinan sendiri kepada lembaga lain menjaga objektivitas dan kepercayaan publik."
       },
       {
+       "label": "Serahkan penanganan dugaan tindak pidana Johan kepada KPK, bersama laporan pencocokan suara Heru yang setahun terkunci di lemari Jaksa Agung: dua bukti dari dua arah yang menunjuk pintu yang sama.",
+       "points": 10,
+       "integrity": 4,
+       "leadership": 3,
+       "flags": [
+        "b_johan_pesan",
+        "johan_kpk"
+       ],
+       "if": {
+        "all": [
+         "b_utusan_kejaksaan"
+        ],
+        "none": [
+         "b_bagas_jc"
+        ]
+       },
+       "outcome": "Arief membuka lemari besinya dan mengeluarkan laporanmu yang lama. \"Saya bilang, biarkan kurir itu berjalan. Ternyata ia berhenti di pintu wakil saya sendiri.\" Surat koordinasi ke KPK ditandatangani malam itu.",
+       "why": "Bukti yang diperoleh dan didokumentasikan secara sah sejak awal dapat menguatkan bukti baru dari arah lain. KPK berwenang menangani korupsi yang melibatkan aparat penegak hukum."
+      },
+      {
        "label": "Tangani di internal Kejaksaan dengan tim khusus yang tidak melibatkanmu.",
        "points": 6,
        "integrity": 1,
@@ -10606,7 +12559,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Gedung Merah Putih · Ruang Koordinasi",
-   "time": "Tahun 11 · Bulan ke-3",
+   "time": "Tahun 12 · Bulan ke-3",
    "bg": "hq",
    "focus": "Konflik kepentingan ketika atasan sendiri diduga terlibat; koordinasi dengan lembaga lain.",
    "caseNote": "Berkas proyek \"WAJAH-JP\" menunjukkan pemesan video adalah ajudan Wakil Jaksa Agung Johan Saputra, dan pembayaran dari Meridian Trust. Kamu korban, dan orang yang diduga memesan adalah atasanmu.",
@@ -10616,7 +12569,7 @@ window.VN_DATA = {
   {
    "id": 4404,
    "title": "Penjaga Pintu",
-   "act": 17,
+   "act": 19,
    "saga": 4,
    "beats": [
     {
@@ -10634,6 +12587,15 @@ window.VN_DATA = {
      "if": {
       "none": [
        "johan_kpk"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Di koridor, kamu berpapasan dengan Heru Lesmana yang didampingi petugas LPSK. Ia menahan pintu untukmu, seperti di lift dulu. Kali ini ia tidak menanyakan kabar anakmu. Ia hanya mengangguk.",
+     "if": {
+      "all": [
+       "heru_lpsk"
       ]
      }
     },
@@ -10676,7 +12638,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Gedung Merah Putih · Ruang Pemeriksaan",
-   "time": "Tahun 11 · Bulan ke-5",
+   "time": "Tahun 12 · Bulan ke-5",
    "bg": "detention",
    "focus": "Pemulihan nama baik dan keterangan pelaku tentang jaringan di atasnya.",
    "caseNote": "Johan Saputra ditahan. Sebelum diperiksa lebih lanjut, ia meminta bertemu denganmu, didampingi penyidik dan penasihat hukumnya.",
@@ -10686,7 +12648,7 @@ window.VN_DATA = {
   {
    "id": 4405,
    "title": "Dari Dahan ke Mahkota",
-   "act": 17,
+   "act": 19,
    "saga": 4,
    "beats": [
     {
@@ -10757,7 +12719,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Gedung Bundar · Aula",
-   "time": "Tahun 11 · Bulan ke-7",
+   "time": "Tahun 12 · Bulan ke-7",
    "bg": "agung",
    "focus": "Rehabilitasi nama baik dan kesiapan menghadapi perkara di puncak kekuasaan.",
    "caseNote": "Hasil pemeriksaan menyatakan video itu palsu. Kamu dipulihkan sebagai Jaksa Agung Muda Tindak Pidana Khusus. Lalu datang undangan dari pengirim surat yang selama ini tak bernama.",
@@ -10766,7 +12728,7 @@ window.VN_DATA = {
   {
    "id": 5101,
    "title": "Jalan Merdeka Selatan",
-   "act": 18,
+   "act": 20,
    "saga": 5,
    "beats": [
     {
@@ -10857,7 +12819,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Rumah Makan Kecil · Jalan Merdeka Selatan",
-   "time": "Tahun 11 · Bulan ke-7 · 19.00",
+   "time": "Tahun 12 · Bulan ke-7 · 19.00",
    "bg": "night",
    "echelon": "Jaksa Agung Muda Tindak Pidana Khusus · Jaksa Utama · Kejaksaan Agung",
    "jenjang": "jampidsus",
@@ -10868,7 +12830,7 @@ window.VN_DATA = {
   {
    "id": 5151,
    "title": "Sebelas Amplop",
-   "act": 18,
+   "act": 20,
    "saga": 5,
    "beats": [
     {
@@ -10924,7 +12886,7 @@ window.VN_DATA = {
    "after": 5101,
    "next": 5102,
    "place": "Agen Kurir Ekspres · Waringin",
-   "time": "Tahun 11 · Bulan ke-7",
+   "time": "Tahun 12 · Bulan ke-7",
    "bg": "village",
    "focus": "Pola informan dan bagaimana penegakan hukum bisa diarahkan dari luar.",
    "caseNote": "Agen kurir di Waringin yang dulu mengirim surat merpati masih menyimpan buku pengiriman berlangganan milik Yayasan Adiwangsa Cendekia.",
@@ -10933,7 +12895,7 @@ window.VN_DATA = {
   {
    "id": 5102,
    "title": "Sumpah di Istana",
-   "act": 18,
+   "act": 20,
    "saga": 5,
    "beats": [
     {
@@ -10991,7 +12953,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Istana Negara · Ruang Kredensial",
-   "time": "Tahun 11 · Bulan ke-9",
+   "time": "Tahun 12 · Bulan ke-9",
    "bg": "palace",
    "focus": "Sumpah jabatan dan tugas Wakil Jaksa Agung; merancang penyelidikan atas lingkar istana.",
    "caseNote": "Presiden mengangkatmu sebagai Wakil Jaksa Agung atas usul Jaksa Agung Arief Wicaksono. Wakil Presiden hadir di barisan depan, bertepuk tangan paling lama.",
@@ -11001,7 +12963,7 @@ window.VN_DATA = {
   {
    "id": 5103,
    "title": "Rekening JM",
-   "act": 18,
+   "act": 20,
    "saga": 5,
    "beats": [
     {
@@ -11070,7 +13032,7 @@ window.VN_DATA = {
     }
    ],
    "place": "PPATK · Ruang Analisis",
-   "time": "Tahun 11 · Bulan ke-11",
+   "time": "Tahun 12 · Bulan ke-11",
    "bg": "server",
    "focus": "Analisis aliran dana, penundaan transaksi, dan pemblokiran rekening.",
    "caseNote": "PPATK memetakan aliran rekening JM. Uangnya masuk dari banyak arah, dan keluar ke tempat yang tidak kamu duga.",
@@ -11080,7 +13042,7 @@ window.VN_DATA = {
   {
    "id": 5104,
    "title": "Undangan Wakil Presiden",
-   "act": 18,
+   "act": 20,
    "saga": 5,
    "beats": [
     {
@@ -11136,7 +13098,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Istana Wakil Presiden · Ruang Kerja",
-   "time": "Tahun 12 · Bulan ke-1",
+   "time": "Tahun 13 · Bulan ke-1",
    "bg": "palace",
    "focus": "Intervensi halus dari pejabat tertinggi; mencatat dan melaporkan setiap upaya.",
    "caseNote": "Wakil Presiden mengundangmu \"minum kopi\". Undangan resmi, tanpa agenda tertulis. Kirana tidak terlihat di mana pun.",
@@ -11146,7 +13108,7 @@ window.VN_DATA = {
   {
    "id": 5105,
    "title": "Map Bertanda AM-80",
-   "act": 18,
+   "act": 20,
    "saga": 5,
    "beats": [
     {
@@ -11209,7 +13171,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Kantor Yayasan Adiwangsa Cendekia · Menteng",
-   "time": "Tahun 12 · Bulan ke-2 · 05.00",
+   "time": "Tahun 13 · Bulan ke-2 · 05.00",
    "bg": "archive",
    "focus": "Penggeledahan atas lembaga yang terhubung dengan pejabat tinggi dan bukti yang membuka perkara baru.",
    "caseNote": "Penggeledahan Yayasan Adiwangsa Cendekia dilakukan dengan izin pengadilan. Kantornya rapi, terlalu rapi. Hanya satu lemari besi yang terkunci.",
@@ -11219,7 +13181,7 @@ window.VN_DATA = {
   {
    "id": 5201,
    "title": "Delapan Puluh Juta",
-   "act": 19,
+   "act": 21,
    "saga": 5,
    "beats": [
     {
@@ -11279,7 +13241,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Rumah Aman LPSK · Bogor",
-   "time": "Tahun 12 · Bulan ke-3",
+   "time": "Tahun 13 · Bulan ke-3",
    "bg": "village",
    "focus": "Pelapor (whistleblower), perlindungan saksi, dan pelanggaran data pribadi.",
    "caseNote": "Seorang mantan analis data Kilat Data menghubungi Kejaksaan melalui jalur pengaduan resmi. Ia membawa bukti, dan ketakutan.",
@@ -11289,7 +13251,7 @@ window.VN_DATA = {
   {
    "id": 5202,
    "title": "Menara Kilat",
-   "act": 19,
+   "act": 21,
    "saga": 5,
    "beats": [
     {
@@ -11363,7 +13325,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Menara Kilat Data · Kawasan Bisnis Selatan",
-   "time": "Tahun 12 · Bulan ke-4 · 06.00",
+   "time": "Tahun 13 · Bulan ke-4 · 06.00",
    "bg": "server",
    "focus": "Penggeledahan sistem elektronik: perintah hapus otomatis, salinan forensik, dan rantai bukti.",
    "caseNote": "Penggeledahan kantor pusat Kilat Data dimulai pukul enam pagi. Dalam dua belas menit, layar-layar di ruang server mulai menampilkan hitung mundur.",
@@ -11373,7 +13335,7 @@ window.VN_DATA = {
   {
    "id": 5251,
    "title": "Kamar Dingin",
-   "act": 19,
+   "act": 21,
    "saga": 5,
    "beats": [
     {
@@ -11423,22 +13385,195 @@ window.VN_DATA = {
        "why": "Penyitaan berlebihan atas barang yang tidak terkait perkara dapat digugat dan merugikan pihak ketiga yang tidak bersalah."
       }
      ]
+    },
+    {
+     "prompt": "Teknisi itu gemetar di sudut ruangan. \"Saya cuma disuruh datang duluan, Pak. Jam sembilan nanti ada tamu kedua. Orang asing. Dia yang bawa kuncinya.\" Apa yang kamu lakukan?",
+     "options": [
+      {
+       "label": "Kembalikan ruangan seperti semula, minta penetapan pengadilan untuk menyita apa pun yang dibawa tamu itu ke rak Kilat Data, dan tunggu bersama penyidik.",
+       "points": 10,
+       "integrity": 1,
+       "leadership": 1,
+       "next": 5252,
+       "outcome": "Pukul sembilan kurang lima, pintu Ruang Dingin 7 berdesis terbuka.",
+       "why": "Penyitaan atas benda yang belum ada di tangan penyidik tetap memerlukan dasar hukum. Menyiapkannya lebih dulu membuat tindakan di lapangan sah."
+      },
+      {
+       "label": "Cukup. Datanya sudah aman. Bawa teknisi itu dan tinggalkan Cikarang.",
+       "points": 5,
+       "outcome": "Pukul sembilan, kamera pusat data merekam lelaki jangkung berjas abu-abu berdiri di depan rak kosong Kilat Data selama sebelas detik. Lalu ia berbalik dan pergi.",
+       "why": "Petunjuk tentang pihak lain yang terlibat perlu ditindaklanjuti selama ada dasar hukumnya."
+      }
+     ]
     }
    ],
    "branch": true,
    "after": 5202,
    "next": 5203,
    "place": "Pusat Data · Cikarang",
-   "time": "Tahun 12 · Bulan ke-4 · 06.40",
+   "time": "Tahun 13 · Bulan ke-4 · 06.40",
    "bg": "server",
    "focus": "Penggeledahan pusat data, penyitaan elektronik, dan pengamanan pihak ketiga.",
    "caseNote": "Pusat data di Cikarang menyewakan ruang kepada ratusan perusahaan. Rak milik Kilat Data ada di Ruang Dingin 7, dan seseorang sudah lebih dulu di sana.",
    "echelon": "Wakil Jaksa Agung · Jaksa Utama · Kejaksaan Agung"
   },
   {
+   "id": 5252,
+   "title": "Tamu Pukul Sembilan",
+   "act": 21,
+   "saga": 5,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Lelaki itu jangkung, berjas abu-abu, dan membawa kotak logam seukuran bungkus rokok. Ia berhenti di ambang pintu, melihat rak yang kosong, lalu melihatmu. Ia tidak lari. Orang seperti dia jarang berlari."
+    },
+    {
+     "who": "rennard",
+     "text": "Tobias Rennard. Konsultan keamanan, Kanopi Advisory. Saya warga negara Federasi Arvena, dan saya bukan diplomat, kalau itu pertanyaan Anda berikutnya. Saya punya kontrak dengan Kilat Data. Kotak ini milik klien saya."
+    },
+    {
+     "who": "narrator",
+     "text": "Di dalam kotak logam itu ada kunci perangkat keras dengan layar kecil. Di layarnya, satu kata: \"MEJA\"."
+    },
+    {
+     "who": "narrator",
+     "text": "Bagas menatap kunci itu seperti melihat hantu lama. \"Itu kunci bagian Proyek Cermin yang tidak boleh dibuka analis biasa, Pak. Saya cuma pernah dengar namanya.\"",
+     "if": {
+      "any": [
+       [
+        "bagas_pulih",
+        "bagas_kembali"
+       ]
+      ]
+     }
+    },
+    {
+     "who": "rennard",
+     "text": "Saya ingin perwakilan negara saya diberi tahu. Itu hak saya, bukan?"
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa yang kamu lakukan terhadap Rennard dan kuncinya?",
+     "options": [
+      {
+       "label": "Amankan Rennard sesuai hukum acara, sita kunci itu dengan berita acara dan penetapan pengadilan, beri tahu perwakilan konsuler Arvena sesuai haknya, lalu periksa ia dengan penerjemah dan penasihat hukum. Kunci dibuka ahli forensik dengan izin pengadilan, bukan dengan memaksanya.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 2,
+       "flags": [
+        "b_kunci_kanopi",
+        "rennard_diperiksa"
+       ],
+       "outcome": "Tiga minggu kemudian, ahli forensik membuka \"MEJA\" secara sah. Isinya bukan data rakyat, melainkan daftar pesanan analisis dari tujuh klien bernomor, K1 sampai K7. Di ruang pemeriksaan, Rennard hanya berkata: \"Saya tukang kunci. Saya tidak pernah duduk di meja.\"",
+       "why": "Warga negara asing yang ditahan berhak meminta agar perwakilan konsuler negaranya diberi tahu tanpa ditunda, menurut Konvensi Wina 1963 tentang Hubungan Konsuler yang telah diratifikasi Indonesia. Bukan diplomat berarti tidak kebal, tetapi hak-haknya tetap harus dipenuhi."
+      },
+      {
+       "label": "Sita kuncinya, catat identitas Rennard, lalu lepaskan dia. Belum ada bukti ia terlibat langsung.",
+       "points": 5,
+       "flags": [
+        "kunci_tanpa_pin"
+       ],
+       "outcome": "Rennard mengangguk sopan dan pergi. Kunci itu tersimpan di ruang barang bukti, layarnya meminta PIN yang tidak pernah kamu dapatkan.",
+       "why": "Menyita barang bukti tanpa memeriksa pembawanya dapat membuat bukti itu sulit dibuka dan sulit dijelaskan asal-usulnya."
+      },
+      {
+       "label": "Tahan dia di ruang server tanpa memberi tahu siapa pun, dan paksa ia membuka kunci sekarang juga, sebelum kedutaannya tahu.",
+       "points": 1,
+       "integrity": -4,
+       "threat": 10,
+       "next": 5253,
+       "outcome": "Kamu menutup pintu Ruang Dingin 7. Suhunya delapan belas derajat. Rennard melepas jasnya dan duduk di lantai. \"Anda punya waktu, Pak Wakil Jaksa Agung. Saya juga.\"",
+       "why": "Menahan orang tanpa prosedur dan memaksanya memberi keterangan atau membuka perangkat melanggar hak tersangka, dan dapat membuat bukti tidak sah."
+      }
+     ]
+    }
+   ],
+   "branch": true,
+   "after": 5251,
+   "next": 5203,
+   "place": "Pusat Data · Cikarang · Ruang Dingin 7",
+   "time": "Tahun 13 · Bulan ke-4 · 09.00",
+   "bg": "server",
+   "focus": "Warga negara asing yang diperiksa: hak pemberitahuan konsuler, penyitaan perangkat, dan larangan pemaksaan.",
+   "caseNote": "Tamu kedua adalah konsultan keamanan Kanopi Advisory, warga negara Federasi Arvena. Ia membawa kunci perangkat keras yang dapat membuka bagian terenkripsi Proyek Cermin.",
+   "echelon": "Wakil Jaksa Agung · Jaksa Utama · Kejaksaan Agung"
+  },
+  {
+   "id": 5253,
+   "title": "Dua Jam di Ruang Dingin",
+   "act": 21,
+   "saga": 5,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Dua jam. Rennard masih duduk di lantai. Penyidik di sampingmu tidak lagi menatap matamu."
+    },
+    {
+     "who": "narrator",
+     "text": "Ponselmu bergetar. Pesan dari Kementerian Luar Negeri: Kedutaan Besar Arvena menanyakan keberadaan warga negaranya yang \"terakhir terlihat memasuki pusat data Cikarang bersama aparat Indonesia\"."
+    },
+    {
+     "who": "narrator",
+     "text": "Ponselmu bergetar lagi. Kirana. \"Orang Arvena di Cikarang? Hati-hati. Mereka menunggu kamu membuat kesalahan yang bisa mereka foto.\""
+    },
+    {
+     "who": "rennard",
+     "text": "Saya bisa membuka kunci ini, Pak. Tapi Anda tahu dan saya tahu: apa pun isinya, hakim mana pun akan membuangnya, karena Anda mendapatkannya di ruangan dingin, tanpa pengacara, tanpa kertas."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa yang kamu lakukan?",
+     "options": [
+      {
+       "label": "Hentikan sekarang. Buat berita acara apa adanya, termasuk dua jam itu; beri tahu perwakilan konsuler; serahkan kunci untuk dibuka ahli dengan izin pengadilan; dan laporkan kekeliruanmu sendiri ke bidang pengawasan.",
+       "points": 6,
+       "integrity": 2,
+       "leadership": 1,
+       "flags": [
+        "b_kunci_kanopi",
+        "rennard_diperiksa",
+        "kekeliruan_dicatat"
+       ],
+       "outcome": "Pengawasan menegurmu secara tertulis. Kedutaan Arvena mengirim nota protes. Tetapi tiga minggu kemudian ahli membuka \"MEJA\" dengan izin pengadilan, terpisah dari dua jam itu, dan hakim menerima buktinya: daftar pesanan tujuh klien bernomor, K1 sampai K7.",
+       "why": "Kekeliruan dalam penegakan hukum harus dihentikan dan diakui. Bukti yang kemudian diperoleh secara sah dan terpisah dari pelanggaran dapat dipertimbangkan, tetapi pelanggarannya tetap harus dipertanggungjawabkan."
+      },
+      {
+       "label": "Lepaskan dia diam-diam dan anggap dua jam itu tidak pernah terjadi.",
+       "points": 3,
+       "integrity": -2,
+       "flags": [
+        "rennard_insiden"
+       ],
+       "outcome": "Rennard memakai jasnya kembali, mengambil kotak logam dari tanganmu dengan sopan, lalu pergi. Malam itu Kedutaan Arvena mencatat sebuah \"insiden\" yang bisa mereka buka kapan saja mereka butuhkan.",
+       "why": "Menutupi pelanggaran prosedur menciptakan rahasia yang dapat dipakai pihak lain untuk menekanmu."
+      },
+      {
+       "label": "Teruskan. Satu jam lagi, dan kunci itu akan terbuka.",
+       "points": 0,
+       "integrity": -12,
+       "end": "kunci_paksa",
+       "outcome": "Pukul satu siang, Rennard mengetik PIN. \"MEJA\" terbuka. Pukul tiga, foto Rennard duduk di lantai ruang server tersebar di media Arvena. Pukul lima, pengacara Kilat Data mengajukan praperadilan.",
+       "why": "Keterangan dan akses yang diperoleh dengan paksaan melanggar hak asasi dan hukum acara, dan dapat menggugurkan perkara yang semestinya kuat."
+      }
+     ]
+    }
+   ],
+   "branch": true,
+   "after": 5252,
+   "next": 5203,
+   "place": "Pusat Data · Cikarang · Ruang Dingin 7",
+   "time": "Tahun 13 · Bulan ke-4 · 11.10",
+   "bg": "server",
+   "focus": "Bukti yang diperoleh dengan cara tidak sah, dan keberanian menghentikan kekeliruan sendiri.",
+   "caseNote": "Sudah dua jam Rennard ditahan tanpa berita acara. Kabarnya sudah sampai ke luar ruangan.",
+   "echelon": "Wakil Jaksa Agung · Jaksa Utama · Kejaksaan Agung"
+  },
+  {
    "id": 5203,
    "title": "Arsip Merah",
-   "act": 19,
+   "act": 21,
    "saga": 5,
    "beats": [
     {
@@ -11495,7 +13630,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Gedung Bundar · Ruang Tanpa Jendela",
-   "time": "Tahun 12 · Bulan ke-5",
+   "time": "Tahun 13 · Bulan ke-5",
    "bg": "archive",
    "focus": "Bukti yang dapat menjadi senjata: kerahasiaan, korban pemerasan, dan godaan kekuasaan.",
    "caseNote": "Folder \"MERAH\" berisi 3.200 profil pejabat, hakim, anggota DPR, dan wartawan, lengkap dengan rahasia yang dipakai untuk memeras mereka.",
@@ -11505,7 +13640,7 @@ window.VN_DATA = {
   {
    "id": 5204,
    "title": "Sentra Gakkumdu",
-   "act": 19,
+   "act": 21,
    "saga": 5,
    "beats": [
     {
@@ -11571,7 +13706,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Kantor Bawaslu · Ruang Sentra Gakkumdu",
-   "time": "Tahun 12 · Bulan ke-6",
+   "time": "Tahun 13 · Bulan ke-6",
    "bg": "hq",
    "focus": "Tindak pidana pemilu, batas waktu penanganan, dan pemisahan jalur perkara.",
    "caseNote": "Data Proyek Cermin menunjukkan dua hal: penargetan pemilih di pemilu yang lalu, dan kampanye pesan ancaman yang sedang disiapkan untuk pemilihan kepala daerah serentak enam bulan lagi.",
@@ -11581,7 +13716,7 @@ window.VN_DATA = {
   {
    "id": 5205,
    "title": "Laci yang Dikunci",
-   "act": 19,
+   "act": 21,
    "saga": 5,
    "beats": [
     {
@@ -11641,7 +13776,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Gedung Bundar · Ruang Jaksa Agung",
-   "time": "Tahun 12 · Bulan ke-7 · 21.00",
+   "time": "Tahun 13 · Bulan ke-7 · 21.00",
    "bg": "agung",
    "focus": "Ketika pimpinan sendiri menjadi korban pemerasan dan pelaku perintangan.",
    "caseNote": "Di Arsip Merah ada satu nama yang tidak kamu bacakan kepada siapa pun: Jaksa Agung Arief Wicaksono. Malam itu ia memanggilmu.",
@@ -11651,7 +13786,7 @@ window.VN_DATA = {
   {
    "id": 5301,
    "title": "Kelelahan",
-   "act": 20,
+   "act": 22,
    "saga": 5,
    "beats": [
     {
@@ -11707,7 +13842,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Rumah Sakit Pusat Nasional · Lantai Paviliun",
-   "time": "Tahun 12 · Bulan ke-8 · 23.30",
+   "time": "Tahun 13 · Bulan ke-8 · 23.30",
    "bg": "hospital",
    "focus": "Saksi yang ditekan dan dokumen yang dibuat sebelum faktanya ada.",
    "caseNote": "Presiden jatuh di tengah acara kenegaraan. Istana mengumumkan \"kelelahan\". Ketua tim dokter kepresidenan meminta bertemu Pelaksana Tugas Jaksa Agung, diam-diam.",
@@ -11717,7 +13852,7 @@ window.VN_DATA = {
   {
    "id": 5302,
    "title": "Hasil Darah",
-   "act": 20,
+   "act": 22,
    "saga": 5,
    "beats": [
     {
@@ -11770,7 +13905,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Rumah Sakit Pusat Nasional · Laboratorium",
-   "time": "Tahun 12 · Bulan ke-8",
+   "time": "Tahun 13 · Bulan ke-8",
    "bg": "hospital",
    "focus": "Dugaan percobaan pembunuhan dan penyelidikan senyap di lingkungan yang dijaga ketat.",
    "caseNote": "Kondisi Presiden memburuk tiba-tiba di hari ketiga. Seorang dokter muda di laboratorium menemukan sesuatu yang tidak sesuai resep.",
@@ -11780,7 +13915,7 @@ window.VN_DATA = {
   {
    "id": 5351,
    "title": "Shift Malam",
-   "act": 20,
+   "act": 22,
    "saga": 5,
    "beats": [
     {
@@ -11832,7 +13967,7 @@ window.VN_DATA = {
    "after": 5302,
    "next": 5303,
    "place": "Rumah Sakit Pusat Nasional · Lorong Paviliun",
-   "time": "Tahun 12 · Bulan ke-8 · 02.47",
+   "time": "Tahun 13 · Bulan ke-8 · 02.47",
    "bg": "hospital",
    "focus": "Tertangkap tangan dan penanganan barang bukti medis.",
    "caseNote": "Pukul 02.47, seorang perawat jaga masuk ke kamar Presiden membawa kantong infus dari saku jaketnya, bukan dari troli.",
@@ -11841,7 +13976,7 @@ window.VN_DATA = {
   {
    "id": 5303,
    "title": "Rapat Malam di Istana",
-   "act": 20,
+   "act": 22,
    "saga": 5,
    "beats": [
     {
@@ -11901,7 +14036,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Istana Negara · Ruang Sidang Kabinet",
-   "time": "Tahun 12 · Bulan ke-8 · 22.00",
+   "time": "Tahun 13 · Bulan ke-8 · 22.00",
    "bg": "palace",
    "focus": "Ketentuan konstitusi tentang Presiden yang tidak dapat melakukan kewajibannya, dan batas peran Kejaksaan.",
    "caseNote": "Wakil Presiden memanggil rapat darurat bersama sejumlah menteri dan pimpinan DPR. Agendanya satu: \"kesinambungan pemerintahan\".",
@@ -11911,7 +14046,7 @@ window.VN_DATA = {
   {
    "id": 5304,
    "title": "Kirana di Pintu",
-   "act": 20,
+   "act": 22,
    "saga": 5,
    "beats": [
     {
@@ -11977,7 +14112,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Gedung Bundar · Lobi",
-   "time": "Tahun 12 · Bulan ke-8 · 00.40",
+   "time": "Tahun 13 · Bulan ke-8 · 00.40",
    "bg": "agung",
    "focus": "Pelaku yang ingin bekerja sama: syarat saksi pelaku dan kejujuran tentang apa yang bisa dijanjikan.",
    "routes": [
@@ -11997,7 +14132,7 @@ window.VN_DATA = {
   {
    "id": 5352,
    "title": "Rumah Aman",
-   "act": 20,
+   "act": 22,
    "saga": 5,
    "beats": [
     {
@@ -12056,7 +14191,7 @@ window.VN_DATA = {
    "after": 5304,
    "next": 5305,
    "place": "Rumah Aman LPSK · Pinggiran Bogor",
-   "time": "Tahun 12 · Bulan ke-9 · 03.15",
+   "time": "Tahun 13 · Bulan ke-9 · 03.15",
    "bg": "night",
    "focus": "Perlindungan saksi di bawah serangan dan disiplin protokol.",
    "caseNote": "Ancaman terhadapmu dan saksi-saksimu sudah di titik tertinggi. Tiga hari setelah Kirana masuk perlindungan, listrik di rumah aman padam.",
@@ -12065,7 +14200,7 @@ window.VN_DATA = {
   {
    "id": 5305,
    "title": "Presiden Siuman",
-   "act": 20,
+   "act": 22,
    "saga": 5,
    "beats": [
     {
@@ -12127,7 +14262,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Rumah Sakit Pusat Nasional · Kamar Presiden",
-   "time": "Tahun 12 · Bulan ke-9",
+   "time": "Tahun 13 · Bulan ke-9",
    "bg": "hospital",
    "focus": "Kemandirian Kejaksaan di hadapan Presiden dan mekanisme konstitusional pemberhentian Wakil Presiden.",
    "caseNote": "Dengan pengobatan yang benar, Presiden pulih. Hal pertama yang ia minta adalah bertemu Pelaksana Tugas Jaksa Agung, tanpa ajudan.",
@@ -12137,7 +14272,7 @@ window.VN_DATA = {
   {
    "id": 5401,
    "title": "Jaksa Agung",
-   "act": 21,
+   "act": 23,
    "saga": 5,
    "beats": [
     {
@@ -12212,7 +14347,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Istana Negara · Ruang Upacara",
-   "time": "Tahun 12 · Bulan ke-10",
+   "time": "Tahun 13 · Bulan ke-10",
    "bg": "palace",
    "focus": "Kemandirian Jaksa Agung dan hubungan dengan DPR dalam proses pemberhentian Wakil Presiden.",
    "caseNote": "Kamu dilantik sebagai Jaksa Agung. Di saat yang sama, DPR memulai proses hak menyatakan pendapat terhadap Wakil Presiden, dan meminta Kejaksaan menyerahkan \"seluruh bukti\".",
@@ -12222,7 +14357,7 @@ window.VN_DATA = {
   {
    "id": 5402,
    "title": "Kantor Kosong",
-   "act": 21,
+   "act": 23,
    "saga": 5,
    "beats": [
     {
@@ -12272,7 +14407,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Kantor Kanopi Advisory · Lantai 41",
-   "time": "Tahun 12 · Bulan ke-11",
+   "time": "Tahun 13 · Bulan ke-11",
    "bg": "foreign",
    "focus": "Pencegahan ke luar negeri dan pejabat asing dengan kekebalan.",
    "caseNote": "Penggeledahan kantor Kanopi Advisory menemukan ruangan kosong, kecuali satu kardus dokumen. Lukas Brenner dikabarkan akan meninggalkan Indonesia malam ini.",
@@ -12282,7 +14417,7 @@ window.VN_DATA = {
   {
    "id": 5451,
    "title": "Terminal Tiga",
-   "act": 21,
+   "act": 23,
    "saga": 5,
    "beats": [
     {
@@ -12296,6 +14431,24 @@ window.VN_DATA = {
     {
      "who": "narrator",
      "text": "Paspor diplomatik. Akreditasi diterbitkan tiga hari setelah Wahyu ditangkap, atas permintaan langsung kantor menteri luar negeri Arvena. Negara Arvena sendiri baru saja berdiri di belakang Brenner."
+    },
+    {
+     "who": "narrator",
+     "text": "Di antrean di belakang Brenner, lelaki jangkung berjas abu-abu menunduk ke ponselnya. Tobias Rennard. Kunci \"MEJA\" miliknya masih terkunci di ruang barang buktimu, menunggu PIN yang akan terbang malam ini.",
+     "if": {
+      "all": [
+       "kunci_tanpa_pin"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Di antrean di belakang Brenner, lelaki jangkung berjas abu-abu mengangkat tangan kepadamu, ramah. Tobias Rennard. Dua jam di Ruang Dingin 7 tidak pernah kamu tulis. Ia tidak pernah lupa.",
+     "if": {
+      "all": [
+       "rennard_insiden"
+      ]
+     }
     },
     {
      "who": "brenner",
@@ -12334,7 +14487,7 @@ window.VN_DATA = {
    "after": 5402,
    "next": 5403,
    "place": "Bandara Internasional · Terminal 3",
-   "time": "Tahun 12 · Bulan ke-11 · 23.10",
+   "time": "Tahun 13 · Bulan ke-11 · 23.10",
    "bg": "road",
    "focus": "Kekebalan diplomatik, persona non grata, dan batas kewenangan negara penerima.",
    "caseNote": "Petugas imigrasi menahan Brenner di konter keberangkatan. Ia tidak marah. Ia menyerahkan paspor berwarna hitam.",
@@ -12343,7 +14496,7 @@ window.VN_DATA = {
   {
    "id": 5403,
    "title": "Mahkamah Konstitusi",
-   "act": 21,
+   "act": 23,
    "saga": 5,
    "beats": [
     {
@@ -12441,7 +14594,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Gedung Mahkamah Konstitusi · Ruang Sidang Pleno",
-   "time": "Tahun 13 · Bulan ke-2",
+   "time": "Tahun 14 · Bulan ke-2",
    "bg": "court",
    "focus": "Pembuktian di Mahkamah Konstitusi dan pentingnya rantai bukti yang terdokumentasi.",
    "caseNote": "DPR meminta Mahkamah Konstitusi memeriksa pendapatnya bahwa Wakil Presiden melakukan pelanggaran hukum. Kejaksaan diminta menghadirkan bukti dan saksi.",
@@ -12451,7 +14604,7 @@ window.VN_DATA = {
   {
    "id": 5404,
    "title": "Piring di Meja Besar",
-   "act": 21,
+   "act": 23,
    "saga": 5,
    "beats": [
     {
@@ -12478,6 +14631,15 @@ window.VN_DATA = {
      "if": {
       "all": [
        "mk_bukti_kuat"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Tujuh kursi. Kamu teringat subfolder \"MEJA\" dari kunci Rennard: tujuh klien bernomor, K1 sampai K7. Bukan tujuh nama. Tujuh pemesan, yang membeli negeri ini per bab.",
+     "if": {
+      "all": [
+       "b_kunci_kanopi"
       ]
      }
     },
@@ -12565,7 +14727,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Gedung Bundar · Ruang Pemeriksaan",
-   "time": "Tahun 13 · Bulan ke-4",
+   "time": "Tahun 14 · Bulan ke-4",
    "bg": "detention",
    "focus": "Memperlakukan mantan pejabat tertinggi secara adil, dan pengakuan tentang jaringan di atasnya.",
    "caseNote": "Mahkamah Konstitusi telah memutus. MPR telah bersidang. Hasilnya menentukan siapa yang duduk di ruang pemeriksaan Gedung Bundar hari ini.",
@@ -12575,7 +14737,7 @@ window.VN_DATA = {
   {
    "id": 5405,
    "title": "Tenun di Amplop",
-   "act": 21,
+   "act": 23,
    "saga": 5,
    "beats": [
     {
@@ -12619,7 +14781,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Rumah Dinas Jaksa Agung · Ruang Kerja",
-   "time": "Tahun 13 · Bulan ke-6",
+   "time": "Tahun 14 · Bulan ke-6",
    "bg": "night",
    "focus": "Akhir Saga Mahkota dan pintu menuju jaringan internasional.",
    "caseNote": "Malam yang tenang di rumah dinas Jaksa Agung. Terlalu tenang. Sebuah amplop tergeletak di meja kerjamu, dan penjaga bersumpah tidak ada yang masuk.",
@@ -12628,7 +14790,7 @@ window.VN_DATA = {
   {
    "id": 6101,
    "title": "Delapan Koma Empat Miliar",
-   "act": 22,
+   "act": 24,
    "saga": 6,
    "beats": [
     {
@@ -12688,7 +14850,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Istana Negara · Ruang Rapat Terbatas",
-   "time": "Tahun 13 · Bulan ke-7",
+   "time": "Tahun 14 · Bulan ke-7",
    "bg": "palace",
    "focus": "Arbitrase investasi internasional, peran Jaksa Pengacara Negara, dan pemisahan perkara pidana dari sengketa perdata.",
    "caseNote": "Halcyon Meridian Group menggugat Indonesia di arbitrase internasional berdasarkan perjanjian investasi bilateral dengan Saint Corvin. Tuntutannya: 8,4 miliar dolar dan penghentian \"kampanye pidana\" terhadap anak usahanya.",
@@ -12698,7 +14860,7 @@ window.VN_DATA = {
   {
    "id": 6102,
    "title": "Arbiter Ketiga",
-   "act": 22,
+   "act": 24,
    "saga": 6,
    "beats": [
     {
@@ -12779,7 +14941,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Gedung Bundar · Ruang Tim Arbitrase",
-   "time": "Tahun 13 · Bulan ke-9",
+   "time": "Tahun 14 · Bulan ke-9",
    "bg": "agung",
    "focus": "Independensi arbiter dan hak mengajukan keberatan terhadap arbiter.",
    "caseNote": "Majelis arbitrase terdiri atas tiga arbiter: satu ditunjuk Indonesia, satu ditunjuk Halcyon, dan ketua yang disepakati. Tim menelusuri latar belakang Profesor Adrian Wexley, arbiter pilihan Halcyon.",
@@ -12789,7 +14951,7 @@ window.VN_DATA = {
   {
    "id": 6151,
    "title": "Den Haag",
-   "act": 22,
+   "act": 24,
    "saga": 6,
    "beats": [
     {
@@ -12841,7 +15003,7 @@ window.VN_DATA = {
    "after": 6102,
    "next": 6103,
    "place": "Hotel Tua · Den Haag",
-   "time": "Tahun 13 · Bulan ke-10 · 21.00",
+   "time": "Tahun 14 · Bulan ke-10 · 21.00",
    "bg": "foreign",
    "focus": "Etika komunikasi dengan arbiter dan pengakuan yang tidak terduga.",
    "caseNote": "Wexley datang ke ruang pertemuan hotel tanpa pengacara. Ia tampak lebih tua dari foto di bukunya. Kuasa hukum negara duduk di sampingmu, mencatat.",
@@ -12850,7 +15012,7 @@ window.VN_DATA = {
   {
    "id": 6103,
    "title": "Suap sebagai Perisai",
-   "act": 22,
+   "act": 24,
    "saga": 6,
    "beats": [
     {
@@ -12928,7 +15090,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Istana Perdamaian · Ruang Sidang Arbitrase",
-   "time": "Tahun 14 · Bulan ke-2",
+   "time": "Tahun 15 · Bulan ke-2",
    "bg": "court",
    "focus": "Pembelaan berdasarkan korupsi dalam arbitrase investasi dan kekuatan putusan pidana yang dibuat dengan benar.",
    "caseNote": "Sidang pokok perkara di Den Haag. Kuasa hukum Halcyon menyebut perkara-perkara pidana Indonesia sebagai \"persekusi politik terhadap investor asing\".",
@@ -12938,7 +15100,7 @@ window.VN_DATA = {
   {
    "id": 6104,
    "title": "Tawaran Damai",
-   "act": 22,
+   "act": 24,
    "saga": 6,
    "beats": [
     {
@@ -12992,7 +15154,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Gedung Bundar · Ruang Jaksa Agung",
-   "time": "Tahun 14 · Bulan ke-4",
+   "time": "Tahun 15 · Bulan ke-4",
    "bg": "agung",
    "focus": "Perdamaian dalam sengketa perdata tanpa mengorbankan perkara pidana.",
    "caseNote": "Sebelum majelis memutus, Halcyon menawarkan perdamaian. Menteri Keuangan membawa tawaran itu sendiri ke mejamu.",
@@ -13002,7 +15164,7 @@ window.VN_DATA = {
   {
    "id": 6105,
    "title": "Putusan Sela",
-   "act": 22,
+   "act": 24,
    "saga": 6,
    "beats": [
     {
@@ -13066,7 +15228,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Gedung Bundar · Ruang Tim Arbitrase",
-   "time": "Tahun 14 · Bulan ke-6",
+   "time": "Tahun 15 · Bulan ke-6",
    "bg": "agung",
    "focus": "Hasil arbitrase dan petunjuk menuju ancaman yang lebih nyata.",
    "caseNote": "Majelis arbitrase menjatuhkan putusan. Di hari yang sama, Badan Siber melaporkan anomali di jaringan komunikasi pemerintah.",
@@ -13076,7 +15238,7 @@ window.VN_DATA = {
   {
    "id": 6201,
    "title": "Kapal yang Terlalu Bersih",
-   "act": 23,
+   "act": 25,
    "saga": 6,
    "beats": [
     {
@@ -13127,7 +15289,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Laut Teritorial · Selat Damar · Kapal Patroli",
-   "time": "Tahun 14 · Bulan ke-6 · 04.30",
+   "time": "Tahun 15 · Bulan ke-6 · 04.30",
    "bg": "sea",
    "focus": "Kedaulatan di laut teritorial, kekebalan kapal pemerintah asing, dan dasar pemeriksaan kapal.",
    "caseNote": "Kapal patroli menemukan kapal riset Aster Grey berbendera Arvena tepat di atas unit percabangan kabel. Kapten kapal menolak diperiksa dan mengklaim kekebalan.",
@@ -13137,7 +15299,7 @@ window.VN_DATA = {
   {
    "id": 6202,
    "title": "Anjungan",
-   "act": 23,
+   "act": 25,
    "saga": 6,
    "beats": [
     {
@@ -13188,7 +15350,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Kapal Riset Aster Grey · Anjungan",
-   "time": "Tahun 14 · Bulan ke-6 · 06.10",
+   "time": "Tahun 15 · Bulan ke-6 · 06.10",
    "bg": "sea",
    "focus": "Pemeriksaan kapal, penyitaan perangkat, dan buron yang muncul kembali.",
    "caseNote": "Tim pemeriksa naik ke kapal riset. Di anjungan, seorang lelaki berambut pirang memutar jam tangan dua zona waktunya, seolah menunggumu.",
@@ -13198,7 +15360,7 @@ window.VN_DATA = {
   {
    "id": 6251,
    "title": "Palka Kering",
-   "act": 23,
+   "act": 25,
    "saga": 6,
    "beats": [
     {
@@ -13257,7 +15419,7 @@ window.VN_DATA = {
    "after": 6202,
    "next": 6203,
    "place": "Kapal Riset Aster Grey · Palka",
-   "time": "Tahun 14 · Bulan ke-6 · 06.20",
+   "time": "Tahun 15 · Bulan ke-6 · 06.20",
    "bg": "server",
    "focus": "Penyitaan perangkat dan data di kapal asing.",
    "caseNote": "Palka kapal riset berisi laboratorium kedap air. Di tengahnya, rak server kecil yang tersambung ke robot bawah air, dan seorang teknisi yang sedang menarik diska keras.",
@@ -13266,7 +15428,7 @@ window.VN_DATA = {
   {
    "id": 6203,
    "title": "Dua Zona Waktu",
-   "act": 23,
+   "act": 25,
    "saga": 6,
    "beats": [
     {
@@ -13328,7 +15490,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Gedung Bundar · Ruang Pemeriksaan Khusus",
-   "time": "Tahun 14 · Bulan ke-7",
+   "time": "Tahun 15 · Bulan ke-7",
    "bg": "detention",
    "focus": "Hak warga asing yang ditahan, akses konsuler, dan tawaran kerja sama tersangka.",
    "caseNote": "Edmund Kael diperiksa. Ia menolak bicara sampai konsulat negaranya diberi tahu. Lalu ia meminta bertemu Jaksa Agung.",
@@ -13338,7 +15500,7 @@ window.VN_DATA = {
   {
    "id": 6204,
    "title": "Nota Diplomatik",
-   "act": 23,
+   "act": 25,
    "saga": 6,
    "beats": [
     {
@@ -13387,7 +15549,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Kementerian Luar Negeri · Ruang Krisis",
-   "time": "Tahun 14 · Bulan ke-8",
+   "time": "Tahun 15 · Bulan ke-8",
    "bg": "crisis",
    "focus": "Tekanan negara asing, hubungan diplomatik, dan kemandirian penuntutan.",
    "caseNote": "Arvena mengirim nota diplomatik keras, mengancam sanksi dagang. Pada hari yang sama, Sorin menawarkan \"kemitraan keamanan\" untuk melawan Arvena.",
@@ -13397,7 +15559,7 @@ window.VN_DATA = {
   {
    "id": 6205,
    "title": "Dua Tujuan",
-   "act": 23,
+   "act": 25,
    "saga": 6,
    "beats": [
     {
@@ -13455,7 +15617,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Badan Siber · Laboratorium Analisis",
-   "time": "Tahun 14 · Bulan ke-9",
+   "time": "Tahun 15 · Bulan ke-9",
    "bg": "server",
    "focus": "Analisis bukti siber dan pola yang menghubungkan pihak-pihak yang tampak berseberangan.",
    "caseNote": "Analisis perangkat penyadap selesai. Lalu lintas data yang disalin dikirim ke dua tujuan, dan keduanya dibayar oleh pihak yang sama.",
@@ -13465,7 +15627,7 @@ window.VN_DATA = {
   {
    "id": 6301,
    "title": "KTT Samudra",
-   "act": 24,
+   "act": 26,
    "saga": 6,
    "beats": [
     {
@@ -13518,7 +15680,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Konferensi Tingkat Tinggi Samudra · Nusa Dua",
-   "time": "Tahun 15 · Bulan ke-2",
+   "time": "Tahun 16 · Bulan ke-2",
    "bg": "summit",
    "focus": "Tawaran intelijen dari negara asing dan jalur resmi kerja sama hukum.",
    "caseNote": "Di sela konferensi tingkat tinggi kawasan, duta besar Arvena dan Sorin masing-masing meminta bertemu Jaksa Agung secara pribadi.",
@@ -13528,7 +15690,7 @@ window.VN_DATA = {
   {
    "id": 6302,
    "title": "Firma yang Sama",
-   "act": 24,
+   "act": 26,
    "saga": 6,
    "beats": [
     {
@@ -13582,7 +15744,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Gedung Bundar · Ruang Tim Kanopi",
-   "time": "Tahun 15 · Bulan ke-3",
+   "time": "Tahun 16 · Bulan ke-3",
    "bg": "agung",
    "focus": "Analisis pola lintas dokumen dan membangun perkara dari keterhubungan.",
    "caseNote": "Tim membandingkan semua kontrak Arvena dan Sorin dengan Indonesia selama sepuluh tahun terakhir, termasuk kontrak yang ditandatangani di masa Hartono Sasmita.",
@@ -13592,7 +15754,7 @@ window.VN_DATA = {
   {
    "id": 6303,
    "title": "Saint Corvin",
-   "act": 24,
+   "act": 26,
    "saga": 6,
    "beats": [
     {
@@ -13606,6 +15768,15 @@ window.VN_DATA = {
     {
      "who": "delaine",
      "text": "Namun, jika Indonesia bersedia mendukung pencabutan negara kami dari daftar pengawasan lembaga antipencucian uang internasional, mungkin ada... jalan informal."
+    },
+    {
+     "who": "narrator",
+     "text": "Di map di pangkuanmu ada memo yang kamu tulis sebagai Kajati Nusa Karya enam tahun lalu: Corvin Digital Custody, kustodian dompet kripto bandar Pakde. Permintaan bantuan hukum itu tidak pernah dijawab. Kali ini kamu datang sendiri untuk menanyakannya.",
+     "if": {
+      "all": [
+       "corvin_dicatat"
+      ]
+     }
     },
     {
      "who": "narrator",
@@ -13668,7 +15839,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Saint Corvin · Kantor Jaksa Agung",
-   "time": "Tahun 15 · Bulan ke-5",
+   "time": "Tahun 16 · Bulan ke-5",
    "bg": "foreign",
    "focus": "Bantuan hukum timbal balik dengan yurisdiksi kerahasiaan, UNCAC, dan godaan bukti yang tidak sah.",
    "caseNote": "Kamu terbang ke Saint Corvin untuk meminta data pemilik manfaat Corvin Futures Foundation. Jaksa Agung Saint Corvin menyambutmu dengan teh dan penolakan yang sangat sopan.",
@@ -13678,7 +15849,7 @@ window.VN_DATA = {
   {
    "id": 6351,
    "title": "bgs16 di Saint Corvin",
-   "act": 24,
+   "act": 26,
    "saga": 6,
    "beats": [
     {
@@ -13730,7 +15901,7 @@ window.VN_DATA = {
    "after": 6303,
    "next": 6304,
    "place": "Saint Corvin · Kedai Kopi di Pelabuhan",
-   "time": "Tahun 15 · Bulan ke-5 · 23.00",
+   "time": "Tahun 16 · Bulan ke-5 · 23.00",
    "bg": "harbor",
    "focus": "Kesempatan kedua, kesaksian sukarela, dan perbedaan antara pelapor dan peretas bayaran.",
    "caseNote": "Bagas, kini tiga puluh satu tahun, bekerja untuk tim teknis LUMEN di Saint Corvin. Ia tidak menyangka orang yang ia tawari data adalah kamu.",
@@ -13739,7 +15910,7 @@ window.VN_DATA = {
   {
    "id": 6304,
    "title": "Corvin Papers",
-   "act": 24,
+   "act": 26,
    "saga": 6,
    "beats": [
     {
@@ -13793,10 +15964,34 @@ window.VN_DATA = {
        "why": "Kerja jurnalistik dilindungi undang-undang pers. Menekan jurnalis atas pemberitaan merusak kebebasan pers dan kepercayaan publik."
       }
      ]
+    },
+    {
+     "prompt": "Nadia mengirimkan salinan entri palsu itu sebelum terbit. Di pojok bawahnya, kode agen pendaftar: \"CDC/T-114\". Apa yang kamu lakukan dengan kode itu?",
+     "options": [
+      {
+       "label": "Minta tim forensik digital menguji metadata entri itu secara resmi, lalu bandingkan kode agen pendaftarnya dengan semua berkas perkara yang pernah kamu tangani, dari Waringin sampai sekarang.",
+       "points": 10,
+       "integrity": 1,
+       "next": 6352,
+       "if": {
+        "all": [
+         "bocoran_diuji"
+        ]
+       },
+       "outcome": "Tim forensik bekerja dua minggu. Pada hari keempat belas, Ratna Kusuma dari PPATK datang tanpa janji, membawa tiga map yang dulu kamu tanda tangani sendiri.",
+       "why": "Data bocoran dapat diuji sebagai petunjuk. Membandingkannya dengan bukti sah dari perkara lama dapat mengungkap jaringan yang tidak terlihat dari satu perkara saja."
+      },
+      {
+       "label": "Cukup. Namamu sudah bersih. Sisanya urusan konsorsium jurnalis.",
+       "points": 5,
+       "outcome": "Kode \"CDC/T-114\" tetap di pojok bawah salinan yang kamu simpan di laci. Kecil, rapi, dan tidak pernah kamu tanyai.",
+       "why": "Membersihkan nama sendiri itu penting, tetapi entri palsu juga petunjuk tentang siapa yang membuatnya."
+      }
+     ]
     }
    ],
    "place": "Gedung Bundar · Ruang Jaksa Agung",
-   "time": "Tahun 15 · Bulan ke-7",
+   "time": "Tahun 16 · Bulan ke-7",
    "bg": "agung",
    "focus": "Data bocoran sebagai petunjuk, verifikasi, dan transparansi harta pejabat.",
    "caseNote": "Konsorsium jurnalis internasional menerbitkan \"Corvin Papers\": jutaan dokumen registri Saint Corvin. Salah satu jurnalisnya meneleponmu sebelum terbit.",
@@ -13804,9 +15999,188 @@ window.VN_DATA = {
    "next": 6305
   },
   {
+   "id": 6352,
+   "title": "Pabrik Nama",
+   "act": 26,
+   "saga": 6,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Metadata tidak pernah berbohong. Ia hanya menunggu ditanya dengan benar. Entri atas namamu dibuat tiga minggu lalu, lalu tanggalnya dimundurkan sepuluh tahun dengan perangkat lunak registri yang sama untuk keenam nama."
+    },
+    {
+     "who": "ratna",
+     "text": "\"CDC\" itu Corvin Digital Custody, Pak. Divisi perwaliannya. T-114 nomor petugas pendaftar. Satu orang, satu meja, enam nama baik yang dirusak dalam satu minggu."
+    },
+    {
+     "who": "narrator",
+     "text": "Corvin Digital Custody. Kamu pernah membaca nama itu hampir tujuh tahun lalu di Nusa Karya: kustodian dompet kripto bandar Pakde, dompet atas nama Bu Ratih Kusumawati, yang uangnya membayar Garda Holding. Kustodian yang sama. Dulu ia menyimpan uang narkoba. Kini ia menyimpan nama baik orang lain, untuk dirusak.",
+     "if": {
+      "all": [
+       "b_corvin_custody"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Corvin Digital Custody. Nama itu belum berarti apa-apa bagimu.",
+     "if": {
+      "none": [
+       "b_corvin_custody"
+      ]
+     }
+    },
+    {
+     "who": "ratna",
+     "text": "Dan T-114 mendaftarkan entitas lain juga, Pak. Salah satunya Kemuning Agro Holdings Ltd., pemegang saham PT Kemuning Agro Lestari."
+    },
+    {
+     "who": "narrator",
+     "text": "Bukit Kemuning. Kebun sawit dengan HGU yang habis. Sembilan kilogram brondolan dan seorang nenek di Polsek. Antara sembilan kilo itu dan Saint Corvin, ternyata hanya ada satu meja petugas pendaftar."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa langkahmu dengan temuan T-114?",
+     "options": [
+      {
+       "label": "Susun memo analisis yang menyatukan perkara-perkara lama dengan bukti baru ini, ajukan permintaan bantuan hukum tambahan ke Saint Corvin untuk identitas T-114, dan bagikan temuan entri palsu kepada empat negara lain melalui jalur resmi.",
+       "points": 10,
+       "integrity": 3,
+       "leadership": 2,
+       "next": 6353,
+       "flags": [
+        "b_agen_t114",
+        "t114_dilacak"
+       ],
+       "outcome": "Kali ini Saint Corvin menjawab dalam sebelas hari, bukan sebelas bulan. Tim evaluasi antipencucian uang internasional sedang duduk di lobi gedung mereka. Jawabannya satu baris: \"Petugas T-114 bersedia memberi keterangan kepada otoritas Indonesia.\"",
+       "why": "Analisis lintas perkara membuka hubungan yang tidak terlihat dari satu berkas. Permintaan bantuan timbal balik yang spesifik dan didukung bukti lebih mungkin dijawab."
+      },
+      {
+       "label": "Catat temuan itu sebagai petunjuk dan tetap fokus pada perkara utama.",
+       "points": 5,
+       "flags": [
+        "b_agen_t114"
+       ],
+       "outcome": "Memo satu halaman itu masuk berkas Kanopi, di antara ratusan petunjuk lain. Di Saint Corvin, petugas T-114 tetap duduk di mejanya, mendaftarkan nama-nama baru.",
+       "why": "Petunjuk yang tidak dikembangkan sering kehilangan nilainya karena pelaku sempat berpindah."
+      },
+      {
+       "label": "Minta Nadia menerbitkannya lebih dulu, supaya Saint Corvin tidak sempat menghapus jejak T-114.",
+       "points": 1,
+       "integrity": -3,
+       "threat": 5,
+       "flags": [
+        "t114_kabur"
+       ],
+       "outcome": "Berita itu terbit dengan judul besar. Dua hari kemudian, petugas T-114 \"mengundurkan diri karena alasan keluarga\" dan menghilang bersama arsip mejanya.",
+       "why": "Penegak hukum tidak memakai media untuk menggantikan proses hukum. Publikasi dini membuat pihak yang diselidiki sempat menghilangkan bukti dan dirinya sendiri."
+      }
+     ]
+    }
+   ],
+   "branch": true,
+   "after": 6304,
+   "next": 6305,
+   "place": "Gedung Bundar · Laboratorium Forensik Digital",
+   "time": "Tahun 16 · Bulan ke-8",
+   "bg": "server",
+   "focus": "Forensik dokumen elektronik, keterhubungan lintas perkara, dan pemanfaatan bukti lama yang sah.",
+   "caseNote": "Entri palsu atas namamu dibuat melalui agen pendaftar yang sama dengan entri palsu lima reformis di empat negara lain. Kodenya \"CDC/T-114\".",
+   "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung"
+  },
+  {
+   "id": 6353,
+   "title": "Lelaki di Luar Bingkai",
+   "act": 26,
+   "saga": 6,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Layar besar menyala. Kantor polisi Saint Corvin berwarna pastel, seperti segala hal di negeri itu. Lelaki di kursi saksi berusia lima puluhan, rambutnya menipis, kacamatanya terlalu mahal untuk kemejanya."
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu mengenali kacamata itu sebelum mengenali wajahnya."
+    },
+    {
+     "who": "rio",
+     "text": "Selamat siang, Pak Jaksa Agung. Dulu Bapak cuma jaksa muda yang berdiri di belakang penyidik di pelabuhan. Saya Rio Pradana. Di sini nama saya R. Pradipta. Bapak masih ingat nama itu, kan?"
+    },
+    {
+     "who": "narrator",
+     "text": "R. Pradipta. Nama di KTP palsu yang ia pakai membeli tiket kapal ke Batam, empat belas tahun lalu. Ia menjalani hukumannya, bebas bersyarat, lalu menghilang. Ternyata ia tidak berhenti memalsukan nama. Ia hanya pindah ke negara yang menjadikannya profesi.",
+     "if": {
+      "all": [
+       "rio_tertangkap"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "R. Pradipta. Nama di KTP palsu yang ia pakai membeli tiket kapal ke Batam, empat belas tahun lalu, dua hari sebelum surat penangkapannya terbit. Selama ini ia tidak bersembunyi. Ia bekerja di negara yang menjadikan pemalsuan nama sebagai profesi.",
+     "if": {
+      "none": [
+       "rio_tertangkap"
+      ]
+     }
+    },
+    {
+     "who": "rio",
+     "text": "Arisan Mira itu latihan, Pak. Di sini saya mendaftarkan nama untuk orang-orang yang tidak mau punya nama. Kemuning Agro, Koinara, enam reformis. Satu klien, banyak nama. Dan saya punya salinan setiap mandat yang pernah masuk ke meja saya."
+    },
+    {
+     "who": "rio",
+     "text": "Saya bisa bicara. Tapi saya mau pulang tanpa perkara. Bapak Jaksa Agung. Bapak bisa mengesampingkan perkara demi kepentingan umum, kan? Saya sudah belajar hukum Indonesia di sini. Banyak waktu luang."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Rio menunggu jawabanmu, disaksikan penyidik dua negara. Apa jawabanmu?",
+     "options": [
+      {
+       "label": "Katakan bahwa kamu tidak menjanjikan apa pun di luar hukum. Ia dapat pulang, menyerahkan diri, dan bersaksi sebagai saksi pelaku yang bekerja sama; kerja samanya dicatat dan dapat dipertimbangkan dalam tuntutan, tetapi perkaranya tetap berjalan.",
+       "points": 10,
+       "integrity": 3,
+       "leadership": 2,
+       "flags": [
+        "rio_bersaksi",
+        "b_perintah_weaver"
+       ],
+       "outcome": "Rio tertawa, panjang, lalu berhenti. \"Bapak masih sama. Membosankan.\" Ia mengangkat selembar kertas ke kamera: mandat Weaver Trust untuk entri atas namamu, bertanda tangan \"E.L.\", dengan catatan tangan di pinggirnya. \"Biar ia tahu rasanya dituduh oleh data.\" Tiga minggu kemudian, Rio mendarat di Jakarta dengan borgol dan map tebal.",
+       "why": "Saksi pelaku yang bekerja sama dapat dipertimbangkan keringanannya oleh penuntut umum dan hakim. Pengesampingan perkara demi kepentingan umum adalah kewenangan Jaksa Agung untuk kepentingan bangsa, negara, atau masyarakat luas, bukan alat tawar kesaksian."
+      },
+      {
+       "label": "Dengarkan, catat, dan jangan menawarkan apa pun. Biarkan otoritas Saint Corvin yang memutuskan nasibnya.",
+       "points": 5,
+       "outcome": "Rio bicara satu jam tentang prosedur pendaftaran, tanpa satu nama pun. Seminggu kemudian, polisi Saint Corvin memberi tahu bahwa ia \"dipindahkan ke yurisdiksi lain atas permintaannya sendiri\".",
+       "why": "Saksi pelaku membutuhkan kepastian jalur hukum. Tanpa itu, keterangannya sering berhenti di permukaan."
+      },
+      {
+       "label": "Janjikan perkaranya akan kamu kesampingkan demi kepentingan umum, asalkan ia bicara sekarang. Kanopi lebih penting daripada satu pemalsu nama.",
+       "points": 0,
+       "integrity": -12,
+       "end": "impunitas_ditawar",
+       "outcome": "Rio tersenyum dan mengangguk ke arah kamera kecil di kerah kemejanya, yang tidak dipasang oleh polisi Saint Corvin. \"Terima kasih, Pak. Sudah saya simpan. Kebiasaan lama.\"",
+       "why": "Pengesampingan perkara demi kepentingan umum hanya untuk kepentingan bangsa, negara, atau masyarakat luas, dengan memperhatikan saran lembaga negara terkait. Menjanjikannya sebagai imbalan kesaksian adalah penyalahgunaan kewenangan."
+      }
+     ]
+    }
+   ],
+   "branch": true,
+   "after": 6352,
+   "next": 6305,
+   "place": "Gedung Bundar · Ruang Konferensi Video",
+   "time": "Tahun 16 · Bulan ke-9",
+   "bg": "agung",
+   "focus": "Saksi pelaku di luar negeri, batas kewenangan pengesampingan perkara, dan godaan menukar perkara dengan kesaksian.",
+   "caseNote": "Petugas T-114 memberi keterangan melalui konferensi video dari kantor polisi Saint Corvin, di hadapan penyidik kedua negara. Ia meminta bicara langsung dengan Jaksa Agung Indonesia.",
+   "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung"
+  },
+  {
    "id": 6305,
    "title": "Tujuh Wali Amanat",
-   "act": 24,
+   "act": 26,
    "saga": 6,
    "beats": [
     {
@@ -13820,6 +16194,15 @@ window.VN_DATA = {
     {
      "who": "narrator",
      "text": "Weaver Trust. Wilayah: Asia Tenggara. Pelindung: hanya inisial, ditulis tangan. \"E.L.\" Tulisannya kecil, rapi, sedikit condong ke kiri. Seperti catatan di agenda kecil yang sudah lusuh di laci mejamu."
+    },
+    {
+     "who": "narrator",
+     "text": "Inisial yang sama dengan tanda tangan di mandat yang diangkat Rio ke kamera dari kantor polisi Saint Corvin. Seseorang di kursi Asia Tenggara memerintahkan namamu ditanam di registri. Seseorang yang ingin kamu tahu rasanya dituduh oleh data.",
+     "if": {
+      "all": [
+       "b_perintah_weaver"
+      ]
+     }
     }
    ],
    "choices": [
@@ -13869,7 +16252,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Gedung Bundar · Ruang Tim Kanopi",
-   "time": "Tahun 15 · Bulan ke-10",
+   "time": "Tahun 16 · Bulan ke-10",
    "bg": "archive",
    "focus": "Kerja sama penyidikan lintas negara dan bukti yang diperoleh secara sah.",
    "caseNote": "Di bawah tekanan multilateral, Saint Corvin akhirnya menjawab permintaan bantuan hukum. Data resmi tiba dalam kotak bersegel diplomatik.",
@@ -13879,7 +16262,7 @@ window.VN_DATA = {
   {
    "id": 6401,
    "title": "Jenewa",
-   "act": 25,
+   "act": 27,
    "saga": 6,
    "beats": [
     {
@@ -13932,7 +16315,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Forum Integritas Global · Jenewa",
-   "time": "Tahun 16 · Bulan ke-1",
+   "time": "Tahun 17 · Bulan ke-1",
    "bg": "summit",
    "focus": "Kerja sama antikorupsi internasional dan batas kewenangan Jaksa Agung dalam komitmen antarnegara.",
    "caseNote": "Forum Integritas Global mempertemukan para pemimpin penegak hukum dunia. Ketua komisi persiapan Otoritas Integritas Global membuka forum dengan pidato tentang korupsi sebagai \"penyakit kedaulatan\".",
@@ -13942,7 +16325,7 @@ window.VN_DATA = {
   {
    "id": 6402,
    "title": "LUMEN",
-   "act": 25,
+   "act": 27,
    "saga": 6,
    "beats": [
     {
@@ -14008,7 +16391,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Forum Integritas Global · Ruang Demonstrasi",
-   "time": "Tahun 16 · Bulan ke-1",
+   "time": "Tahun 17 · Bulan ke-1",
    "bg": "server",
    "focus": "Kecerdasan buatan dalam penegakan hukum: asas praduga tak bersalah, perlindungan data, dan kedaulatan.",
    "caseNote": "Varga mengundangmu ke demonstrasi tertutup sistem penilai integritas bernama LUMEN.",
@@ -14018,7 +16401,7 @@ window.VN_DATA = {
   {
    "id": 6403,
    "title": "Folder DEWAN",
-   "act": 25,
+   "act": 27,
    "saga": 6,
    "beats": [
     {
@@ -14068,7 +16451,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Gedung Bundar · Laboratorium Forensik Digital",
-   "time": "Tahun 16 · Bulan ke-2",
+   "time": "Tahun 17 · Bulan ke-2",
    "bg": "server",
    "focus": "Membuka bukti terenkripsi secara sah.",
    "caseNote": "Folder \"DEWAN\" dari kapal riset Aster Grey masih terkunci. Tanpa kuncinya, isinya hanya derau.",
@@ -14078,7 +16461,7 @@ window.VN_DATA = {
   {
    "id": 6451,
    "title": "Kalimat Kunci",
-   "act": 25,
+   "act": 27,
    "saga": 6,
    "beats": [
     {
@@ -14165,7 +16548,7 @@ window.VN_DATA = {
    "after": 6403,
    "next": 6404,
    "place": "Rumah Tahanan · Ruang Kunjungan Khusus",
-   "time": "Tahun 16 · Bulan ke-2",
+   "time": "Tahun 17 · Bulan ke-2",
    "bg": "detention",
    "focus": "Keterangan tersangka yang sah dan kunci yang tidak terduga.",
    "caseNote": "Kamu menemui Edmund Kael, didampingi penasihat hukumnya dan penyidik. Ia sudah menunggu, seolah tahu kamu akan datang.",
@@ -14174,7 +16557,7 @@ window.VN_DATA = {
   {
    "id": 6404,
    "title": "Kursi Asia Tenggara",
-   "act": 25,
+   "act": 27,
    "saga": 6,
    "beats": [
     {
@@ -14228,7 +16611,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Jenewa · Vila di Tepi Danau",
-   "time": "Tahun 16 · Bulan ke-3",
+   "time": "Tahun 17 · Bulan ke-3",
    "bg": "foreign",
    "focus": "Tawaran kekuasaan global dan kesetiaan pada hukum yang bisa dikoreksi.",
    "caseNote": "Dr. Ilse Varga mengundangmu ke sebuah vila di tepi danau. Tanpa delegasi. Kamu datang dengan sepengetahuan Presiden dan pengamanan kedutaan.",
@@ -14238,7 +16621,7 @@ window.VN_DATA = {
   {
    "id": 6405,
    "title": "Suara Penenun",
-   "act": 25,
+   "act": 27,
    "saga": 6,
    "beats": [
     {
@@ -14310,7 +16693,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Gedung Bundar · Ruang Tanpa Jendela",
-   "time": "Tahun 16 · Bulan ke-4 · 02.00",
+   "time": "Tahun 17 · Bulan ke-4 · 02.00",
    "bg": "archive",
    "focus": "Akhir Saga Kanopi dan kebenaran yang paling pribadi.",
    "caseNote": "Rekaman terakhir Dewan Kanopi diputar di ruang tanpa jendela. Atau, bila rekaman itu tak pernah terbuka, sebuah amplop bercap tenun menunggumu.",
@@ -14319,7 +16702,7 @@ window.VN_DATA = {
   {
    "id": 7101,
    "title": "Makam yang Kosong",
-   "act": 26,
+   "act": 28,
    "saga": 7,
    "beats": [
     {
@@ -14332,7 +16715,7 @@ window.VN_DATA = {
     },
     {
      "who": "forensik",
-     "text": "Delapan tahun lalu saya menulis \"identifikasi belum meyakinkan\" di laporan saya. Seseorang mengubahnya menjadi \"teridentifikasi\" sebelum dikirim. Saya sudah lama menunggu ada yang membuka ini."
+     "text": "Sembilan tahun lalu saya menulis \"identifikasi belum meyakinkan\" di laporan saya. Seseorang mengubahnya menjadi \"teridentifikasi\" sebelum dikirim. Saya sudah lama menunggu ada yang membuka ini."
     }
    ],
    "choices": [
@@ -14372,17 +16755,17 @@ window.VN_DATA = {
     }
    ],
    "place": "Pemakaman Umum · Bandar Karya",
-   "time": "Tahun 17 · Bulan ke-2 · 05.30",
+   "time": "Tahun 18 · Bulan ke-2 · 05.30",
    "bg": "village",
    "focus": "Ekshumasi sesuai hukum: izin, keluarga, dan pemeriksaan forensik.",
-   "caseNote": "Rekaman suara Penenun dan keraguan identifikasi korban delapan tahun lalu cukup untuk membuka kembali penyidikan. Kamu meminta ekshumasi makam Endah Larasati.",
+   "caseNote": "Rekaman suara Penenun dan keraguan identifikasi korban sembilan tahun lalu cukup untuk membuka kembali penyidikan. Kamu meminta ekshumasi makam Endah Larasati.",
    "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
    "next": 7102
   },
   {
    "id": 7102,
    "title": "Elena Laras",
-   "act": 26,
+   "act": 28,
    "saga": 7,
    "beats": [
     {
@@ -14436,17 +16819,17 @@ window.VN_DATA = {
     }
    ],
    "place": "Kantor Imigrasi · Ruang Data Perlintasan",
-   "time": "Tahun 17 · Bulan ke-3",
+   "time": "Tahun 18 · Bulan ke-3",
    "bg": "archive",
    "focus": "Penelusuran identitas palsu dan jejak lintas negara melalui kerja sama resmi.",
-   "caseNote": "Tim menelusuri catatan perlintasan pada hari bom meledak di Simpang Lima, delapan tahun lalu.",
+   "caseNote": "Tim menelusuri catatan perlintasan pada hari bom meledak di Simpang Lima, sembilan tahun lalu.",
    "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
    "next": 7103
   },
   {
    "id": 7103,
    "title": "Kejari Waringin, Pukul Sembilan Malam",
-   "act": 26,
+   "act": 28,
    "saga": 7,
    "beats": [
     {
@@ -14517,7 +16900,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Bekas Gedung Kejari Waringin",
-   "time": "Tahun 17 · Bulan ke-4 · 21.00",
+   "time": "Tahun 18 · Bulan ke-4 · 21.00",
    "bg": "office",
    "focus": "Berhadapan dengan guru yang menjadi pelaku: kewajiban, kekebalan, dan godaan.",
    "caseNote": "Sebuah amplop bercap tenun memintamu datang ke bekas gedung Kejari Waringin, kini kosong dan menunggu dipugar. Kamu datang dengan sepengetahuan Presiden dan pengamanan di luar.",
@@ -14527,7 +16910,7 @@ window.VN_DATA = {
   {
    "id": 7104,
    "title": "Sumarni",
-   "act": 26,
+   "act": 28,
    "saga": 7,
    "beats": [
     {
@@ -14579,7 +16962,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Gedung Bundar · Ruang Tim Simpang Lima",
-   "time": "Tahun 17 · Bulan ke-5",
+   "time": "Tahun 18 · Bulan ke-5",
    "bg": "agung",
    "focus": "Korban yang terlupakan dan hak keluarganya atas kebenaran.",
    "caseNote": "Nama yang ditinggalkan Endah cocok dengan data kepegawaian Kejati Nusa Karya: Sumarni, petugas kebersihan, dilaporkan \"pindah kerja ke luar kota\" tepat setelah bom.",
@@ -14589,7 +16972,7 @@ window.VN_DATA = {
   {
    "id": 7151,
    "title": "Ponsel dalam Kotak Sepatu",
-   "act": 26,
+   "act": 28,
    "saga": 7,
    "beats": [
     {
@@ -14645,7 +17028,7 @@ window.VN_DATA = {
    "after": 7104,
    "next": 7105,
    "place": "Kamar Kos · Bandar Karya",
-   "time": "Tahun 17 · Bulan ke-5",
+   "time": "Tahun 18 · Bulan ke-5",
    "bg": "village",
    "focus": "Barang milik korban sebagai bukti dan pembuktian melalui data operator.",
    "caseNote": "Ayu Rahmawati, putri Sumarni, menerima kabar itu di kamar kosnya. Setelah lama diam, ia mengambil kotak sepatu dari bawah ranjang.",
@@ -14654,7 +17037,7 @@ window.VN_DATA = {
   {
    "id": 7105,
    "title": "Benang yang Ditarik",
-   "act": 26,
+   "act": 28,
    "saga": 7,
    "beats": [
     {
@@ -14703,7 +17086,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Gedung Bundar · Ruang Tanpa Jendela",
-   "time": "Tahun 17 · Bulan ke-7",
+   "time": "Tahun 18 · Bulan ke-7",
    "bg": "archive",
    "focus": "Menyusun perkara besar terhadap jaringan yang dilindungi kekebalan, dengan tenggat yang ditentukan lawan.",
    "caseNote": "Konvensi Integritas Global tinggal lima bulan lagi. Tim harus memutuskan perkara apa yang akan dibangun lebih dulu, dan di forum mana.",
@@ -14713,7 +17096,7 @@ window.VN_DATA = {
   {
    "id": 7201,
    "title": "Tuan Rumah",
-   "act": 27,
+   "act": 29,
    "saga": 7,
    "beats": [
     {
@@ -14726,7 +17109,7 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "Tanpa frasa itu, Endah dan Varga kebal atas segala perbuatan, termasuk yang terjadi delapan tahun lalu di Simpang Lima."
+     "text": "Tanpa frasa itu, Endah dan Varga kebal atas segala perbuatan, termasuk yang terjadi hampir sepuluh tahun lalu di Simpang Lima."
     }
    ],
    "choices": [
@@ -14754,7 +17137,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Kementerian Luar Negeri · Ruang Perundingan",
-   "time": "Tahun 17 · Bulan ke-9",
+   "time": "Tahun 18 · Bulan ke-9",
    "bg": "palace",
    "focus": "Perjanjian tuan rumah, cakupan kekebalan, dan pertimbangan hukum Jaksa Agung kepada pemerintah.",
    "caseNote": "Kementerian Luar Negeri meminta pertimbangan hukum Jaksa Agung atas perubahan perjanjian tuan rumah Konvensi. Komisi persiapan meminta kekebalan diperluas bagi \"seluruh staf dan penasihat\".",
@@ -14764,7 +17147,7 @@ window.VN_DATA = {
   {
    "id": 7202,
    "title": "Pasal 9",
-   "act": 27,
+   "act": 29,
    "saga": 7,
    "beats": [
     {
@@ -14821,7 +17204,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Gedung Bundar · Ruang Kajian Hukum",
-   "time": "Tahun 17 · Bulan ke-10",
+   "time": "Tahun 18 · Bulan ke-10",
    "bg": "agung",
    "focus": "Perjanjian internasional, konstitusi, dan proses persetujuan DPR.",
    "caseNote": "Draf final Konvensi tiba. Pasal 9 mengatur kewajiban negara anggota menangguhkan pejabat yang dinilai \"merah\" oleh LUMEN dalam tiga puluh hari.",
@@ -14831,7 +17214,7 @@ window.VN_DATA = {
   {
    "id": 7203,
    "title": "Hibah Integritas",
-   "act": 27,
+   "act": 29,
    "saga": 7,
    "beats": [
     {
@@ -14887,7 +17270,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Hotel Delegasi · Jakarta",
-   "time": "Tahun 17 · Bulan ke-11",
+   "time": "Tahun 18 · Bulan ke-11",
    "bg": "night",
    "focus": "Suap kepada anggota parlemen dan batas kekebalan pemberi suap.",
    "caseNote": "Tim penyidikan bersama menemukan \"hibah integritas\" dari Corvin Futures kepada delegasi beberapa negara dan seorang anggota DPR yang paling gencar mendukung ratifikasi tanpa perubahan.",
@@ -14897,7 +17280,7 @@ window.VN_DATA = {
   {
    "id": 7251,
    "title": "Lantai Dua Belas",
-   "act": 27,
+   "act": 29,
    "saga": 7,
    "beats": [
     {
@@ -14947,7 +17330,7 @@ window.VN_DATA = {
    "after": 7203,
    "next": 7204,
    "place": "Hotel Delegasi · Lantai 12",
-   "time": "Tahun 17 · Bulan ke-11 · 22.40",
+   "time": "Tahun 18 · Bulan ke-11 · 22.40",
    "bg": "night",
    "focus": "Tertangkap tangan dan kekebalan fungsional dalam satu ruangan.",
    "caseNote": "Rizal Fahmi menerima koper dari Lukas Brenner di kamar 1207. Tim menunggu aba-aba.",
@@ -14956,7 +17339,7 @@ window.VN_DATA = {
   {
    "id": 7204,
    "title": "Skor Merah",
-   "act": 27,
+   "act": 29,
    "saga": 7,
    "beats": [
     {
@@ -15005,22 +17388,709 @@ window.VN_DATA = {
     }
    ],
    "place": "Istana Negara · Ruang Kerja Presiden",
-   "time": "Tahun 17 · Bulan ke-12",
+   "time": "Tahun 18 · Bulan ke-12",
    "bg": "palace",
    "focus": "Penilaian algoritma, tekanan publik, dan asas praduga tak bersalah.",
    "caseNote": "Seminggu sebelum pemungutan suara, LUMEN menerbitkan \"Indeks Integritas Pejabat Dunia\" secara terbuka. Presiden Indonesia dinilai merah.",
    "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
-   "next": 7205
+   "next": 7301
   },
   {
-   "id": 7205,
-   "title": "Malam Sebelum Pemungutan Suara",
-   "act": 27,
+   "id": 7301,
+   "title": "Setengah Benar",
+   "act": 30,
    "saga": 7,
    "beats": [
     {
      "who": "narrator",
-     "text": "Masjid kecil itu sepi, hanya seorang marbot yang menyapu teras. Endah duduk di serambi dengan mukena abu-abu, agenda kecilnya di pangkuan. Ia tampak lebih tua dari delapan tahun lalu. Ia tampak sangat lelah."
+     "text": "Di depan kamera kamu berkata yang menentukan bersalah adalah hakim, bukan angka. Di ruang analisis kamu memberi perintah lain: periksa apakah ada yang benar di balik angka itu. Hukum yang takut memeriksa dirinya sendiri tidak berhak menolak penilai mana pun."
+    },
+    {
+     "who": "citra",
+     "text": "Server cadangan Proyek Cermin yang kita sita dulu, Pak. Ada folder pembeli. Satu nama: PT Cakra Survei Nusantara. Paket \"Model Persuasi v2.1, Nasional\". Klien: Tim Pemenangan Arifin–Hartono."
+    },
+    {
+     "who": "citra",
+     "text": "Harganya aneh. Tiga persen dari harga pasar. Seperti dijual rugi. Atau seperti umpan."
+    },
+    {
+     "who": "maya",
+     "text": "Penandatangan kontraknya bendahara tim kampanye, Pak. Bondan Satria. Adik ipar Presiden."
+    },
+    {
+     "who": "narrator",
+     "text": "Model Persuasi v2.1. Kamu membuka arsip lama dari Bukit Kemuning yang dulu kamu kirim berjenjang: invoice PKDD, \"Model Persuasi v0.3, Uji Coba Kabupaten\". Dua belas tahun di antara keduanya, dan satu pemilu nasional.",
+     "if": {
+      "all": [
+       "b_pkdd_kemuning"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Ningsih Paramitha, kini Kajari di kabupaten lain, mengirim satu berkas yang hampir hilang di gudang arsip Bukit Kemuning: invoice sebuah lembaga kajian, \"Model Persuasi v0.3, Uji Coba Kabupaten\". Debunya ikut terfoto.",
+     "if": {
+      "none": [
+       "b_pkdd_kemuning"
+      ]
+     }
+    },
+    {
+     "who": "maya",
+     "text": "Masalah hukumnya, Pak: tindak pidana pemilunya sudah lama lewat tenggat. Tapi pemrosesan data pribadi tanpa hak dan pencucian uangnya belum daluwarsa."
+    },
+    {
+     "who": "narrator",
+     "text": "Di luar pagar Gedung Bundar, demonstran membawa poster Presiden yang disiram cat merah. Di Jenewa, Kanopi menunggu langkahmu."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa yang kamu lakukan dengan temuan ini?",
+     "options": [
+      {
+       "label": "Buka penyelidikan resmi atas dugaan pelanggaran pelindungan data pribadi dan pencucian uang dalam pembelian data kampanye, tanpa pengecualian bagi keluarga siapa pun. Beri tahu Presiden secara tertulis bahwa penyelidikan dimulai, tanpa membicarakan substansinya.",
+       "points": 10,
+       "integrity": 3,
+       "leadership": 2,
+       "flags": [
+        "istana_diselidiki",
+        "b_kontrak_cakra"
+       ],
+       "outcome": "Surat balasan dari Istana tiba dalam satu jam, ditulis tangan dengan pensil: \"Lanjutkan. Saya tidak akan menelepon Anda soal ini. A.D.\" Kamu menyimpannya di laci, di samping agenda Endah.",
+       "why": "Penyelidikan didasarkan pada bukti yang sah, bukan pada skor algoritma, dan justru karena itu penyelidikan harus dibuka ketika buktinya ada. Laporan pelanggaran pemilu punya tenggat yang sangat singkat, tetapi pelanggaran pelindungan data pribadi (UU 27/2022) dan pencucian uang (UU 8/2010) memiliki daluwarsa penuntutan yang lebih panjang."
+      },
+      {
+       "label": "Tunda penyelidikan sampai pemungutan suara Konvensi selesai, supaya temuan ini tidak dipakai Kanopi.",
+       "points": 4,
+       "integrity": -1,
+       "next": 7352,
+       "flags": [
+        "istana_ditunda",
+        "b_kontrak_cakra"
+       ],
+       "outcome": "Kamu mengunci berkas itu di lemari besi. Dua hari kemudian, ponsel Maya berdering pukul tiga pagi: \"Pak, Jenewa. Mereka punya berkasnya. Semuanya.\"",
+       "why": "Menunda penyelidikan karena pertimbangan politik, sekalipun untuk melindungi negara, membuat penegakan hukum tunduk pada kalender di luar hukum. Dan pihak lawan sering memegang salinan yang sama."
+      },
+      {
+       "label": "Kubur temuan itu. LUMEN tidak boleh terbukti benar, apa pun yang terjadi.",
+       "points": 0,
+       "integrity": -15,
+       "end": "skor_dikubur",
+       "outcome": "Server cadangan itu kembali ke gudang barang bukti dengan segel baru. Folder pembeli tidak pernah dibuka lagi. Sampai Jenewa membukanya untukmu.",
+       "why": "Menyembunyikan dugaan tindak pidana untuk melindungi pejabat, apa pun alasannya, adalah penyalahgunaan kewenangan dan perintangan proses hukum."
+      }
+     ]
+    }
+   ],
+   "place": "Gedung Bundar · Ruang Analisis Data",
+   "time": "Tahun 18 · Bulan ke-12",
+   "bg": "agung",
+   "focus": "Skor algoritma sebagai petunjuk, bukan bukti; tenggat pidana pemilu yang singkat dan daluwarsa pidana data pribadi serta pencucian uang yang lebih panjang.",
+   "caseNote": "Setelah menolak skor LUMEN di depan kamera, kamu memerintahkan tim memeriksa dasar tuduhannya. Bukan untuk membuktikan Presiden bersalah, melainkan untuk tahu apa yang sebenarnya dipegang Kanopi.",
+   "puzzle": "Kalau kamu memeriksa, LUMEN tampak benar. Kalau kamu diam, LUMEN juga tampak benar. Jalan mana yang tetap hukum?",
+   "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
+   "next": 7302
+  },
+  {
+   "id": 7352,
+   "title": "Bocoran dari Jenewa",
+   "act": 30,
+   "saga": 7,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Pukul tiga pagi, ruanganmu terang seperti siang. Di layar, berita dari Jenewa diputar berulang: kontrak Cakra Survei, tanda tangan Bondan, dan foto lemari besi Gedung Bundar yang entah bagaimana sudah ada di tangan mereka."
+    },
+    {
+     "who": "varga",
+     "text": "(dalam siaran pers) Kami tidak menuduh siapa pun. Kami hanya menunjukkan bahwa institusi nasional tidak mampu memeriksa pemimpinnya sendiri. Itulah sebabnya dunia membutuhkan Pasal 9."
+    },
+    {
+     "who": "maya",
+     "text": "Ada yang memotret lemari besi kita, Pak. Dari dalam. Dan dua puluh negara yang kemarin mendukung kajian kita sekarang menunggu jawaban."
+    },
+    {
+     "who": "narrator",
+     "text": "Ponselmu berdering. Presiden. Kamu belum mengangkatnya."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa yang kamu lakukan pagi ini?",
+     "options": [
+      {
+       "label": "Akui di depan publik bahwa penundaan itu keliru dan menjadi tanggung jawabmu. Buka penyelidikan hari ini, umumkan status hukum secara faktual, tetapkan Bondan tersangka bila buktinya cukup, minta Presiden hadir sebagai saksi, dan perintahkan pemeriksaan kebocoran dari dalam Gedung Bundar.",
+       "points": 8,
+       "integrity": 2,
+       "leadership": 1,
+       "next": 7304,
+       "flags": [
+        "istana_diselidiki",
+        "bondan_tersangka",
+        "presiden_saksi",
+        "penundaan_diakui"
+       ],
+       "outcome": "Konferensi persmu pukul tujuh pagi berlangsung enam menit. Kalimat pertamanya: \"Saya menunda, dan saya keliru.\" Bondan ditetapkan tersangka pukul sepuluh. Presiden diperiksa sebagai saksi dua hari kemudian. Di Jenewa, Varga kehilangan satu kalimat favoritnya.",
+       "why": "Pimpinan lembaga yang mengakui kekeliruan dan segera memperbaikinya melalui proses hukum menjaga kepercayaan pada institusi. Kebocoran dokumen dari dalam lembaga harus diperiksa sebagai pelanggaran."
+      },
+      {
+       "label": "Bantah semuanya. Katakan dokumen itu palsu dan buatan asing.",
+       "points": 2,
+       "integrity": -8,
+       "end": "kaca_pecah",
+       "outcome": "Bantahanmu disiarkan pukul tujuh. Pukul sembilan, Bondan Satria datang sendiri ke Gedung Bundar membawa map plastiknya dan berkata kepada wartawan di lobi: \"Dokumennya asli. Saya yang tanda tangan.\"",
+       "why": "Membantah dokumen yang asli untuk melindungi pejabat adalah kebohongan publik yang meruntuhkan kepercayaan, dan dapat menjadi perintangan proses hukum."
+      },
+      {
+       "label": "Mundur dari jabatan Jaksa Agung. Biar penggantimu memulai penyelidikan tanpa bayang-bayang penundaanmu.",
+       "points": 5,
+       "end": "jaksa_agung_mundur",
+       "outcome": "Surat pengunduran dirimu satu halaman. Kamu menulisnya sendiri, dengan tangan, seperti Endah menulis di agenda kecilnya.",
+       "why": "Pengunduran diri adalah bentuk pertanggungjawaban yang terhormat, tetapi menyerahkan perkara di tengah krisis juga berarti meninggalkan pertempuran yang paling kamu pahami."
+      }
+     ]
+    }
+   ],
+   "branch": true,
+   "after": 7301,
+   "next": 7304,
+   "place": "Gedung Bundar · Ruang Jaksa Agung",
+   "time": "Tahun 18 · Bulan ke-12 · 03.10",
+   "bg": "crisis",
+   "focus": "Krisis kepercayaan publik, mengakui kekeliruan, dan pertanggungjawaban pimpinan lembaga.",
+   "caseNote": "Varga membocorkan berkas Bondan kepada media dunia dengan judul yang sama di dua puluh bahasa: \"Jaksa Agung Indonesia Menyembunyikan Kejahatan Keluarga Presiden.\" Pemungutan suara tinggal tiga minggu.",
+   "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung"
+  },
+  {
+   "id": 7302,
+   "title": "Adik Ipar",
+   "act": 30,
+   "saga": 7,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Bondan Satria berumur lima puluh dua, berkemeja batik lengan pendek, dan membawa map plastik berisi kuitansi yang disusun menurut tanggal. Ia tidak tampak seperti orang yang menyimpan rahasia negara. Ia tampak seperti bendahara arisan RT."
+    },
+    {
+     "who": "bondan",
+     "text": "Mas Arifin tidak tahu, Pak. Saya yang pegang uang. Konsultannya datang sendiri, menawarkan \"model\" yang murahnya tidak masuk akal. Katanya disubsidi hibah riset dari luar negeri. Saya kira itu rezeki."
+    },
+    {
+     "who": "bondan",
+     "text": "Saya baru tahu datanya curian waktu Bapak membongkar Proyek Cermin. Enam tahun saya diam. Setiap malam saya menunggu dipanggil."
+    },
+    {
+     "who": "narrator",
+     "text": "Di map plastiknya, satu kuitansi bercap PT Cakra Survei Nusantara. Di bawah logo, tulisan kecil: \"d/h Pusat Kajian Demokrasi Digital\"."
+    },
+    {
+     "who": "maya",
+     "text": "Bondan minta status saksi pelaku yang bekerja sama, Pak. Dan Istana menanyakan apakah Presiden akan diperiksa."
+    },
+    {
+     "who": "utami",
+     "text": "(telepon) Pak Jaksa Agung, Presiden bertanya kapan beliau perlu datang. Tapi saya pribadi minta Bapak menimbang: tiga minggu lagi pemungutan suara Konvensi. Bisakah kita bicara di Istana malam ini? Lewat pintu samping saja."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana kamu menangani Bondan dan Presiden?",
+     "options": [
+      {
+       "label": "Tetapkan Bondan tersangka berdasarkan bukti. Kerja samanya dipertimbangkan sesuai syarat saksi pelaku: bukan pelaku utama dan membantu mengungkap pelaku lain. Jadwalkan pemeriksaan Presiden sebagai saksi melalui surat resmi, dan tolak pertemuan lewat pintu samping dengan sopan.",
+       "points": 10,
+       "integrity": 3,
+       "leadership": 2,
+       "flags": [
+        "bondan_tersangka",
+        "presiden_saksi"
+       ],
+       "outcome": "Bondan menandatangani berita acara dengan tangan gemetar dan berkata terima kasih, entah untuk apa. Dua jam kemudian, surat dari Istana tiba: Presiden akan datang ke Gedung Bundar, Senin pukul sembilan, \"seperti saksi lain\".",
+       "why": "Tidak ada pengecualian hukum acara bagi keluarga pejabat. Saksi pelaku yang bekerja sama dapat memperoleh perlakuan khusus bila memenuhi syarat dan bukan pelaku utama. Presiden dapat dimintai keterangan sebagai saksi; pemeriksaan yang tercatat dan terbuka secara prosedur menjaga kepercayaan publik."
+      },
+      {
+       "label": "Tetapkan Bondan tersangka. Presiden tidak perlu diperiksa; ia sudah menulis bahwa ia tidak tahu.",
+       "points": 5,
+       "flags": [
+        "bondan_tersangka"
+       ],
+       "outcome": "Bondan ditahan. Media bertanya mengapa Presiden tidak diperiksa, dan pertanyaan itu menjadi judul utama di Jenewa: \"Jaksa Agung Melindungi Atasannya.\"",
+       "why": "Keterangan Presiden sebagai saksi relevan karena ia penanggung jawab pasangan calon. Tidak memeriksanya melemahkan keyakinan bahwa hukum berlaku sama bagi semua."
+      },
+      {
+       "label": "Datang ke Istana malam ini lewat pintu samping. Ada hal yang lebih baik dibicarakan tanpa berita acara.",
+       "points": 1,
+       "integrity": -4,
+       "next": 7351,
+       "outcome": "Mobilmu masuk lewat gerbang belakang Istana pukul sebelas malam. Lampu di ruang kerja Menteri Sekretaris Negara masih menyala.",
+       "why": "Pertemuan tertutup antara penegak hukum dan pihak yang terkait perkara, di luar prosedur, menimbulkan kecurigaan intervensi dan dapat merusak perkara."
+      }
+     ]
+    }
+   ],
+   "place": "Gedung Bundar · Ruang Pemeriksaan Lantai 3",
+   "time": "Tahun 18 · Bulan ke-12",
+   "bg": "agung",
+   "focus": "Penetapan tersangka terhadap keluarga pejabat tertinggi, saksi pelaku yang bekerja sama, dan pemeriksaan Presiden sebagai saksi.",
+   "caseNote": "Bondan Satria diperiksa sebagai saksi selama sembilan jam. Ia datang tanpa pengacara terkenal dan, di akhir pemeriksaan, meminta bertemu Jaksa Agung.",
+   "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
+   "next": 7303
+  },
+  {
+   "id": 7351,
+   "title": "Pintu Samping",
+   "act": 30,
+   "saga": 7,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Ruang kerja Mensesneg berbau kertas baru dan teh melati yang sudah dingin. Presiden tidak ada. Hanya Utami Rahayu dan sebuah map biru tanpa nomor."
+    },
+    {
+     "who": "utami",
+     "text": "Presiden tidak tahu saya mengundang Bapak. Dengar dulu. Tunda pemeriksaan Bondan sampai Konvensi selesai. Tiga minggu saja. Sebagai gantinya, draf ini: Peraturan Presiden tentang kewenangan khusus Jaksa Agung untuk memberantas jaringan asing. Tanpa batas waktu."
+    },
+    {
+     "who": "utami",
+     "text": "Bapak bisa menghabisi sisa Kanopi dengan ini. Bukankah itu yang Bapak mau sejak Waringin?"
+    },
+    {
+     "who": "narrator",
+     "text": "Draf itu rapi. Pasal 4-nya memberi Jaksa Agung wewenang memblokir rekening dan menyadap \"tanpa persetujuan pengadilan dalam keadaan mendesak\". Keadaan mendesak tidak didefinisikan."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa jawabanmu?",
+     "options": [
+      {
+       "label": "Tolak penundaan dan draf itu. Buat catatan tertulis tentang pertemuan malam ini dan lampirkan ke berkas; minta Presiden hadir sebagai saksi seperti warga lain.",
+       "points": 8,
+       "integrity": 2,
+       "leadership": 1,
+       "next": 7303,
+       "flags": [
+        "presiden_saksi",
+        "pintu_samping_dicatat"
+       ],
+       "outcome": "Utami menatapmu lama, lalu memasukkan draf itu ke mesin penghancur kertas sendiri. \"Presiden bilang Bapak akan menjawab begitu. Saya kalah taruhan.\" Catatanmu tentang malam ini panjangnya satu halaman, termasuk soal teh melati yang dingin.",
+       "why": "Pertemuan yang terlanjur terjadi harus didokumentasikan agar tidak menjadi celah intervensi. Kewenangan penegakan hukum tanpa pengawasan pengadilan bertentangan dengan negara hukum, sekalipun ditawarkan untuk tujuan baik."
+      },
+      {
+       "label": "Setujui penundaan tiga minggu, tetapi tolak draf kewenangan khusus itu.",
+       "points": 3,
+       "integrity": -3,
+       "next": 7352,
+       "flags": [
+        "istana_ditunda"
+       ],
+       "outcome": "Kamu pulang pukul satu dini hari. Pukul tiga, ponsel Maya berdering: \"Pak, Jenewa.\"",
+       "why": "Menunda pemeriksaan atas permintaan pihak terkait perkara tetap merupakan intervensi, meski tawaran imbalannya ditolak."
+      },
+      {
+       "label": "Setujui penundaan dan terima draf kewenangan khusus. Kanopi harus dihabisi.",
+       "points": 0,
+       "integrity": -15,
+       "end": "istana_berutang",
+       "outcome": "Utami menyodorkan pena. Kamu tidak perlu menandatangani apa pun; Presiden yang akan menandatangani. Kamu hanya perlu mengangguk.",
+       "why": "Menukar penundaan perkara dengan kewenangan tanpa batas adalah penyalahgunaan jabatan ganda: merintangi proses hukum dan menerima kekuasaan di luar pengawasan."
+      }
+     ]
+    }
+   ],
+   "branch": true,
+   "after": 7302,
+   "next": 7303,
+   "place": "Istana Negara · Ruang Kerja Mensesneg",
+   "time": "Tahun 18 · Bulan ke-12 · 23.10",
+   "bg": "palace",
+   "focus": "Tawaran kewenangan sebagai imbalan penundaan; batas hubungan Jaksa Agung dengan Presiden.",
+   "caseNote": "Menteri Sekretaris Negara menerimamu tanpa notulis. Di mejanya, draf Peraturan Presiden yang belum bernomor.",
+   "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung"
+  },
+  {
+   "id": 7303,
+   "title": "Saksi Nomor Satu",
+   "act": 30,
+   "saga": 7,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Presiden turun dari mobil tanpa sirene, membawa pensil di saku jas, dan menolak lift khusus. Ia naik tangga ke lantai tiga seperti dosen yang terlambat masuk kelas.",
+     "if": {
+      "all": [
+       "presiden_saksi"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu tidak memanggilnya. Presiden datang sendiri, membawa surat permintaan untuk diperiksa. \"Kalau Jaksa Agung tidak memanggil saya, rakyat akan mengira saya yang melarangnya.\"",
+     "if": {
+      "none": [
+       "presiden_saksi"
+      ]
+     }
+    },
+    {
+     "who": "arifin",
+     "text": "Saya menandatangani laporan dana kampanye, termasuk baris \"jasa survei dan analisis\". Saya tidak membaca rinciannya. Itu kesalahan saya. Apakah itu kejahatan, Bapak yang menentukan, bukan saya, dan bukan mesin di Jenewa."
+    },
+    {
+     "who": "arifin",
+     "text": "Satu pertanyaan, di luar berita acara. Haruskah saya mundur? Kalau saya mundur, LUMEN kehilangan sasarannya, dan Konvensi kehilangan alasannya."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana pemeriksaan Presiden dijalankan?",
+     "options": [
+      {
+       "label": "Seperti saksi lain: pertanyaan yang sama, berita acara lengkap, penasihat hukum bila ia mau, dan pengumuman hanya tentang fakta pemeriksaannya, bukan isi keterangannya.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 1,
+       "flags": [
+        "presiden_diperiksa"
+       ],
+       "outcome": "Pemeriksaan berlangsung lima jam. Presiden membaca ulang berita acaranya dua kali, mengoreksi satu ejaan, lalu menandatanganinya dengan pensil sebelum diminta memakai pulpen.",
+       "why": "Pemeriksaan saksi, siapa pun dia, mengikuti hukum acara yang sama. Isi keterangan saksi tidak diumumkan agar tidak mengganggu penyidikan."
+      },
+      {
+       "label": "Periksa singkat, satu jam cukup, demi menghormati jabatannya.",
+       "points": 5,
+       "flags": [
+        "presiden_diperiksa"
+       ],
+       "outcome": "Pemeriksaan selesai dalam satu jam. Pengacara Bondan kelak memakai durasi itu di persidangan: \"Klien saya diperiksa sembilan jam. Presiden satu jam.\"",
+       "why": "Penghormatan kepada jabatan tidak boleh mengurangi kelengkapan pemeriksaan. Perbedaan perlakuan akan dipakai untuk meragukan objektivitas perkara."
+      },
+      {
+       "label": "Siapkan ruang khusus di lantai pimpinan dan biarkan staf Istana menyusun draf jawabannya.",
+       "points": 2,
+       "integrity": -3,
+       "outcome": "Berita acara itu rapi sekali. Terlalu rapi. Ketika dibacakan di persidangan Bondan, hakim bertanya siapa yang mengetiknya.",
+       "why": "Keterangan saksi harus diberikan sendiri dan dicatat penyidik, bukan disusun pihak lain."
+      }
+     ]
+    },
+    {
+     "prompt": "Apa jawabanmu atas pertanyaan Presiden di luar berita acara?",
+     "options": [
+      {
+       "label": "Keputusan mundur adalah urusan politik dan nuraninya, bukan nasihat jaksa. Secara hukum, bukti saat ini menempatkannya sebagai saksi; bila kelak ada bukti tindak pidana, UUD menyediakan jalurnya: DPR, Mahkamah Konstitusi, lalu MPR. Mundur karena skor mesin justru membenarkan Pasal 9.",
+       "points": 10,
+       "integrity": 3,
+       "leadership": 3,
+       "flags": [
+        "presiden_bertahan"
+       ],
+       "outcome": "Presiden memutar pensil di jarinya, lalu tersenyum. \"Hukum yang tidak bisa dikoreksi bukan hukum. Dan Presiden yang lari dari koreksi bukan Presiden.\" Ia berdiri dan menyalamimu seperti dosen menyalami mahasiswa yang lulus ujian.",
+       "why": "Pemberhentian Presiden dalam masa jabatan hanya dapat dilakukan melalui jalur Pasal 7A dan 7B UUD 1945: usul DPR, pemeriksaan Mahkamah Konstitusi, dan keputusan MPR. Jaksa tidak memberi nasihat politik, tetapi dapat menjelaskan kerangka hukumnya."
+      },
+      {
+       "label": "Tidak menjawab. Jaksa tidak memberi nasihat politik kepada saksi.",
+       "points": 4,
+       "flags": [
+        "presiden_bertahan"
+       ],
+       "outcome": "Presiden mengangguk, seolah jawaban itu sudah cukup. Ia keluar tanpa berkata apa pun lagi, dan seminggu kemudian masih menjabat.",
+       "why": "Menahan diri dari nasihat politik itu benar, tetapi menjelaskan kerangka hukum konstitusional tidak sama dengan nasihat politik."
+      },
+      {
+       "label": "Sarankan ia mundur. Demi Konvensi. Negara lebih besar dari satu orang.",
+       "points": 0,
+       "integrity": -8,
+       "end": "istana_kosong",
+       "outcome": "Presiden menatapmu lama. \"Jadi Jaksa Agung saya juga percaya pada angka itu.\" Ia mengumumkan pengunduran dirinya tiga hari kemudian.",
+       "why": "Jaksa yang menyarankan pejabat mundur atas dasar skor algoritma, bukan bukti, meninggalkan asas praduga tak bersalah dan mencampuri ranah politik di luar kewenangannya."
+      }
+     ]
+    }
+   ],
+   "place": "Gedung Bundar · Ruang Pemeriksaan Lantai 3",
+   "time": "Tahun 18 · Bulan ke-12",
+   "bg": "agung",
+   "focus": "Pemeriksaan Presiden sebagai saksi; tanggung jawab hukum dan tanggung jawab politik; jalur konstitusional pemberhentian (Pasal 7A dan 7B UUD 1945).",
+   "caseNote": "Senin pukul sembilan, Presiden Arifin Dirgantara datang ke Gedung Bundar sebagai saksi. Tanpa iring-iringan panjang. Ruang pemeriksaannya sama dengan yang dipakai Bondan.",
+   "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
+   "next": 7304
+  },
+  {
+   "id": 7304,
+   "title": "Hibah Riset",
+   "act": 30,
+   "saga": 7,
+   "beats": [
+    {
+     "who": "ratna",
+     "text": "Hibah riset untuk PKDD datang tiga kali, Pak. Tahun kelima, keenam, dan kesebelas. Pengirimnya Corvin Futures Foundation, Saint Corvin."
+    },
+    {
+     "who": "citra",
+     "text": "PKDD berganti nama menjadi Cakra Survei setahun sebelum pemilu. Data yang mereka jual ke tim kampanye berasal dari Proyek Cermin. Data yang sama kemudian dipakai melatih LUMEN."
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu menyusun garis waktu di papan tulis dengan spidol yang hampir habis. Tahun keenam: uji coba di Bukit Kemuning. Tahun kesebelas: model nasional dijual murah kepada calon presiden. Tahun kedelapan belas: mesin yang dilatih dengan data itu menilai sang Presiden merah karena memakai data itu."
+    },
+    {
+     "who": "maya",
+     "text": "Mereka menjual racun, Pak. Lalu menilai siapa yang meminumnya."
+    },
+    {
+     "who": "narrator",
+     "text": "Di ujung papan, kamu menempelkan memo lama dari Kejati Nusa Karya: akun nominee Saint Corvin yang membayar api, menara, dan bom. Rekening Corvin Futures ada di bank yang sama, dua nomor dari akun itu.",
+     "if": {
+      "all": [
+       "b_garda_corvin"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Tidak ada yang menyebut tiga minggu yang hilang. Semua orang di ruangan itu bekerja seperti ingin menebusnya.",
+     "if": {
+      "all": [
+       "penundaan_diakui"
+      ]
+     }
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana temuan ini dipakai?",
+     "options": [
+      {
+       "label": "Tetapkan PT Cakra Survei Nusantara sebagai tersangka korporasi atas pencucian uang dan pelanggaran pelindungan data pribadi; ajukan bantuan timbal balik kepada negara-negara tim penyidikan bersama atas Corvin Futures; dan siapkan ringkasan bukti yang sah untuk disampaikan pemerintah kepada Konvensi sebagai bukti konflik kepentingan LUMEN.",
+       "points": 10,
+       "integrity": 3,
+       "leadership": 3,
+       "flags": [
+        "b_racun_kanopi",
+        "korporasi_cakra"
+       ],
+       "outcome": "Ringkasan bukti itu sebelas halaman, setiap halaman bernomor berita acara. Boni membacanya di pesawat menuju pertemuan delegasi dan menelepon dari ketinggian sepuluh ribu meter: \"Menarik. Sangat menarik. Ini yang mereka takutkan.\"",
+       "why": "Korporasi dapat dimintai pertanggungjawaban pidana atas pencucian uang dan pelanggaran pelindungan data pribadi. Bukti yang diperoleh secara sah dapat disampaikan pemerintah dalam perundingan internasional tanpa membuka bagian yang masih dirahasiakan."
+      },
+      {
+       "label": "Fokus pada Bondan dan Cakra Survei. Corvin Futures urusan tim penyidikan bersama.",
+       "points": 5,
+       "flags": [
+        "b_racun_kanopi"
+       ],
+       "outcome": "Berkas Cakra rapi. Corvin Futures tetap menjadi catatan kaki, dan di Jenewa, catatan kaki tidak pernah dibaca.",
+       "why": "Penanganan pelaku dalam negeri sudah tepat, tetapi bukti keterlibatan pihak asing semestinya diteruskan melalui kerja sama internasional yang sudah tersedia."
+      },
+      {
+       "label": "Umumkan seluruh garis waktu ke media malam ini, sebelum berkasnya lengkap.",
+       "points": 1,
+       "integrity": -3,
+       "outcome": "Garis waktu itu menjadi tagar dalam satu jam dan teori konspirasi dalam dua jam. Corvin Futures menyebutnya \"fantasi negara yang panik\", dan sebagian delegasi percaya.",
+       "why": "Membuka bukti sebelum berkas lengkap merusak penyidikan dan membuat temuan yang sah tampak seperti propaganda."
+      }
+     ]
+    }
+   ],
+   "place": "Gedung Bundar · Ruang Gelar Perkara",
+   "time": "Tahun 19 · Bulan ke-1",
+   "bg": "agung",
+   "focus": "Penelusuran aliran dana lintas negara, korporasi sebagai pelaku, dan konflik kepentingan sebuah sistem penilai.",
+   "caseNote": "Aliran dana PKDD dan Cakra Survei dipetakan bersama PPATK. Benangnya membentang dari sebuah kabupaten di punggung bukit sampai Jenewa.",
+   "puzzle": "Cocokkan tanggalnya: hibah riset, uji coba Kemuning, kontrak kampanye, data latih LUMEN, dan skor merah.",
+   "routes": [
+    {
+     "next": 7353,
+     "if": {
+      "all": [
+       "b_pkdd_kemuning"
+      ]
+     }
+    }
+   ],
+   "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
+   "next": 7305
+  },
+  {
+   "id": 7353,
+   "title": "Saksi dari Bukit Kemuning",
+   "act": 30,
+   "saga": 7,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Aldo Wirasena datang sendiri. Rambutnya mulai beruban. \"Dua belas tahun lalu di gerbang empat Bapak tidak merampas laptop saya,\" katanya. \"Sejak itu saya menyimpan semuanya, menunggu ditanya lagi.\"",
+     "if": {
+      "all": [
+       "aldo_saksi"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Aldo Wirasena datang dengan surat panggilan dan pengacara. Ia baru mau bicara setelah melihat kolom \"Tekanan efektif\" yang dulu ia buat, dicetak ulang di depan matanya.",
+     "if": {
+      "none": [
+       "aldo_saksi"
+      ]
+     }
+    },
+    {
+     "who": "rangga",
+     "text": "Saya sudah dua periode jadi bupati, Pak, lalu pensiun jadi petani kopi. Saya kira perkara amplop digital itu sudah selesai. Ternyata itu baru gladi bersih.",
+     "if": {
+      "all": [
+       "pilkada_bersih"
+      ]
+     }
+    },
+    {
+     "who": "rangga",
+     "text": "Saya kalah di pilkada itu, Pak. Bertahun-tahun saya kira saya kalah karena kurang uang. Ternyata saya kalah karena jadi kelinci percobaan.",
+     "if": {
+      "none": [
+       "pilkada_bersih"
+      ]
+     }
+    },
+    {
+     "who": "aldo",
+     "text": "Laporan akhir uji coba Kemuning, Pak. Halaman terakhir ditulis direktur PKDD sendiri: \"Target tahap berikut: tim calon presiden yang paling bergantung pada data. Ketergantungan adalah pengaruh.\""
+    },
+    {
+     "who": "narrator",
+     "text": "Ketergantungan adalah pengaruh. Kanopi tidak membeli Presiden. Kanopi membuatnya berutang, lalu menunggu tujuh tahun untuk menagih."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana kesaksian Aldo diperlakukan?",
+     "options": [
+      {
+       "label": "Periksa Aldo sebagai saksi pelaku yang bekerja sama: perannya tetap dinilai, keterangannya diuji dengan dokumen, dan LPSK diminta memberi perlindungan. Laporan uji coba disita dengan berita acara dan dimasukkan ke ringkasan bukti untuk Konvensi.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 2,
+       "flags": [
+        "b_benih_kemuning",
+        "aldo_dilindungi"
+       ],
+       "outcome": "Aldo menandatangani berita acara dan menolak minum kopi yang ditawarkan. \"Saya sudah dua belas tahun tidak tidur nyenyak, Pak. Kopi tidak akan mengubah apa-apa.\" Rangga mengantarnya sampai lobi.",
+       "why": "Saksi pelaku yang bekerja sama dapat dilindungi dan memperoleh keringanan, tetapi perannya tetap dinilai. Dokumen yang menunjukkan perencanaan jangka panjang menguatkan unsur kesengajaan."
+      },
+      {
+       "label": "Ambil laporannya saja. Aldo tidak perlu status khusus.",
+       "points": 5,
+       "flags": [
+        "b_benih_kemuning"
+       ],
+       "outcome": "Laporan itu masuk berkas. Aldo pulang tanpa perlindungan, dan malam itu mengganti nomor ponselnya tiga kali.",
+       "why": "Saksi yang menyerahkan bukti melawan jaringan berbahaya membutuhkan perlindungan agar kesaksiannya dapat dihadirkan di persidangan."
+      }
+     ]
+    }
+   ],
+   "branch": true,
+   "after": 7304,
+   "next": 7305,
+   "place": "Gedung Bundar · Ruang Saksi",
+   "time": "Tahun 19 · Bulan ke-1",
+   "bg": "agung",
+   "focus": "Saksi lama untuk perkara baru; saksi pelaku dan perlindungan LPSK; membuktikan niat jangka panjang.",
+   "caseNote": "Arsip Bukit Kemuning membawa dua nama kembali ke mejamu: analis yang dulu membuat model uji coba, dan calon bupati yang hendak dijebak dengannya.",
+   "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung"
+  },
+  {
+   "id": 7305,
+   "title": "Konferensi Pers di Lantai Dasar",
+   "act": 30,
+   "saga": 7,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Lobi Gedung Bundar penuh kamera dari tiga puluh negara. Di barisan depan, wartawan dari Jenewa yang dua minggu lalu menulis bahwa Indonesia tidak mampu memeriksa Presidennya."
+    },
+    {
+     "who": "narrator",
+     "text": "Presiden masih menjabat. Di Istana, ia memimpin rapat kabinet seperti biasa, dengan pensil di saku.",
+     "if": {
+      "all": [
+       "presiden_bertahan"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "PT Cakra Survei Nusantara sudah berstatus tersangka korporasi. Direksinya dicegah ke luar negeri.",
+     "if": {
+      "all": [
+       "korporasi_cakra"
+      ]
+     }
+    },
+    {
+     "who": "nadia",
+     "text": "Pertanyaan saya sederhana, Pak Jaksa Agung. Kenapa kami harus percaya kejaksaan, bukan LUMEN?"
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa yang kamu umumkan?",
+     "options": [
+      {
+       "label": "Fakta hukum saja: Bondan dan Cakra Survei berstatus tersangka, Presiden diperiksa sebagai saksi, dan bukti sah menunjukkan data yang dipakai LUMEN dijual oleh jaringan yang membangun LUMEN. Tidak ada yang dinyatakan bersalah sebelum pengadilan. \"Bedanya kami dengan mesin itu: kami bisa digugat, diuji, dan dikoreksi.\"",
+       "points": 10,
+       "integrity": 3,
+       "leadership": 3,
+       "flags": [
+        "istana_kaca"
+       ],
+       "outcome": "Kalimat terakhir itu dikutip di dua puluh bahasa. Dua hari kemudian, enam negara yang ragu menyatakan mendukung usulan perubahan Pasal 9. Di Jenewa, LUMEN memperbarui skor Presiden Indonesia menjadi kuning, dan tidak ada yang peduli lagi.",
+       "why": "Penuntut umum dapat menyampaikan informasi perkara kepada publik sebatas tidak mengganggu penyidikan dan menghormati praduga tak bersalah. Akuntabilitas lembaga terletak pada kesediaannya diuji di pengadilan."
+      },
+      {
+       "label": "Umumkan status Bondan saja. Bukti tentang Corvin disimpan untuk persidangan.",
+       "points": 5,
+       "outcome": "Pengumuman itu jujur dan singkat. Di Jenewa, berita tentang adik ipar Presiden menjadi bukti bagi kedua pihak: Indonesia mampu memeriksa keluarga Presiden, atau Indonesia memang korup.",
+       "why": "Menyimpan bukti untuk persidangan dapat dibenarkan, tetapi fakta yang sudah sah dan relevan bagi kepentingan publik dapat disampaikan tanpa mengganggu perkara."
+      },
+      {
+       "label": "Biarkan Presiden yang mengumumkan, dengan pidato tentang pengkhianatan asing.",
+       "points": 1,
+       "integrity": -4,
+       "outcome": "Pidato Presiden berapi-api dan disambut tepuk tangan di dalam negeri. Di luar negeri, pidato itu dikutip sebagai contoh \"negara yang menyalahkan pihak asing atas korupsinya sendiri\".",
+       "why": "Informasi perkara disampaikan penegak hukum secara faktual. Menyerahkannya kepada pejabat yang perkaranya sedang diperiksa mengaburkan independensi."
+      }
+     ]
+    }
+   ],
+   "place": "Gedung Bundar · Lobi Utama",
+   "time": "Tahun 19 · Bulan ke-1",
+   "bg": "agung",
+   "focus": "Keterbukaan informasi perkara, asas praduga tak bersalah, dan menjawab penilai asing dengan bukti yang sah.",
+   "caseNote": "Sepuluh hari sebelum pemungutan suara Konvensi. Dunia menunggu Indonesia: apakah institusi nasional mampu memeriksa pemimpinnya sendiri?",
+   "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
+   "next": 7306
+  },
+  {
+   "id": 7306,
+   "title": "Malam Sebelum Pemungutan Suara",
+   "act": 30,
+   "saga": 7,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Masjid kecil itu sepi, hanya seorang marbot yang menyapu teras. Endah duduk di serambi dengan mukena abu-abu, agenda kecilnya di pangkuan. Ia tampak lebih tua dari sepuluh tahun lalu. Ia tampak sangat lelah."
+    },
+    {
+     "who": "penenun",
+     "text": "Aku melihat konferensi persmu. Kamu memeriksa Presidenmu sendiri sepuluh hari sebelum pemungutan suara. Varga bersumpah tidak ada jaksa di dunia yang berani melakukannya. Aku juga dulu percaya itu.",
+     "if": {
+      "all": [
+       "istana_kaca"
+      ]
+     }
     },
     {
      "who": "penenun",
@@ -15107,17 +18177,17 @@ window.VN_DATA = {
     }
    ],
    "place": "Masjid Kecil · Belakang Gedung Konvensi",
-   "time": "Tahun 18 · Bulan ke-1 · 23.00",
+   "time": "Tahun 19 · Bulan ke-1 · 23.00",
    "bg": "night",
    "focus": "Pelaku yang berbalik: kebenaran sebagai kunci, perlindungan, dan pertanggungjawaban yang tetap berjalan.",
    "caseNote": "Malam sebelum pemungutan suara, Endah memintamu bertemu di sebuah masjid kecil di belakang gedung Konvensi. Kamu membawa berkas Sumarni.",
    "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
-   "next": 7301
+   "next": 7401
   },
   {
-   "id": 7301,
+   "id": 7401,
    "title": "Sidang Pleno",
-   "act": 28,
+   "act": 31,
    "saga": 7,
    "beats": [
     {
@@ -15135,7 +18205,7 @@ window.VN_DATA = {
     },
     {
      "who": "penenun",
-     "text": "Nama saya Endah Larasati. Delapan tahun lalu saya dinyatakan meninggal. Saya Penenun, pemegang kursi Asia Tenggara Dewan Kanopi. Saya mengundurkan diri dari komisi persiapan tadi pagi, dan saya melepaskan segala kekebalan saya. Saya di sini untuk bersaksi.",
+     "text": "Nama saya Endah Larasati. Sepuluh tahun lalu saya dinyatakan meninggal. Saya Penenun, pemegang kursi Asia Tenggara Dewan Kanopi. Saya mengundurkan diri dari komisi persiapan tadi pagi, dan saya melepaskan segala kekebalan saya. Saya di sini untuk bersaksi.",
      "if": {
       "all": [
        "endah_berbalik"
@@ -15200,12 +18270,12 @@ window.VN_DATA = {
     }
    ],
    "place": "Gedung Konvensi · Ruang Sidang Pleno",
-   "time": "Tahun 18 · Bulan ke-1 · 09.00",
+   "time": "Tahun 19 · Bulan ke-1 · 09.00",
    "bg": "summit",
    "focus": "Kesaksian di forum internasional, bukti yang terdokumentasi, dan keselamatan saksi.",
    "routes": [
     {
-     "next": 7351,
+     "next": 7451,
      "if": {
       "min": {
        "T": 95
@@ -15215,12 +18285,12 @@ window.VN_DATA = {
    ],
    "caseNote": "Seratus delapan puluh delegasi di ruang pleno. Sebelum pemungutan suara, Indonesia sebagai tuan rumah mendapat waktu dua puluh menit.",
    "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
-   "next": 7302
+   "next": 7402
   },
   {
-   "id": 7351,
+   "id": 7451,
    "title": "Balkon Timur",
-   "act": 28,
+   "act": 31,
    "saga": 7,
    "beats": [
     {
@@ -15287,19 +18357,19 @@ window.VN_DATA = {
     }
    ],
    "branch": true,
-   "after": 7301,
-   "next": 7302,
+   "after": 7401,
+   "next": 7402,
    "place": "Gedung Konvensi · Ruang Sidang Pleno",
-   "time": "Tahun 18 · Bulan ke-1 · 10.12",
+   "time": "Tahun 19 · Bulan ke-1 · 10.12",
    "bg": "crisis",
    "focus": "Pengamanan saksi dan pejabat di bawah serangan, dan disiplin di saat paling genting.",
    "caseNote": "Ancaman terhadapmu telah mencapai puncaknya. Saat kamu turun dari podium, seorang petugas keamanan melihat kilatan di balkon timur.",
    "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung"
   },
   {
-   "id": 7302,
+   "id": 7402,
    "title": "Ketua Dewan",
-   "act": 28,
+   "act": 31,
    "saga": 7,
    "beats": [
     {
@@ -15369,17 +18439,17 @@ window.VN_DATA = {
     }
    ],
    "place": "Gedung Konvensi · Ruang Tunggu Pimpinan",
-   "time": "Tahun 18 · Bulan ke-1 · 13.00",
+   "time": "Tahun 19 · Bulan ke-1 · 13.00",
    "bg": "foreign",
    "focus": "Kekebalan pimpinan organisasi internasional, pencabutannya, dan godaan kesepakatan.",
    "caseNote": "Sidang ditunda dua jam. Varga memintamu datang ke ruang tunggu pimpinan. Ia sendirian, memandangi Jakarta dari jendela.",
    "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
-   "next": 7303
+   "next": 7403
   },
   {
-   "id": 7303,
+   "id": 7403,
    "title": "Pemungutan Suara",
-   "act": 28,
+   "act": 31,
    "saga": 7,
    "beats": [
     {
@@ -15465,17 +18535,17 @@ window.VN_DATA = {
     }
    ],
    "place": "Gedung Konvensi · Ruang Sidang Pleno",
-   "time": "Tahun 18 · Bulan ke-1 · 16.00",
+   "time": "Tahun 19 · Bulan ke-1 · 16.00",
    "bg": "summit",
    "focus": "Perubahan perjanjian internasional, kedaulatan, dan kerja sama antikorupsi yang tetap bisa dikoreksi.",
    "caseNote": "Sidang dilanjutkan. Sebelum pemungutan suara, delegasi Indonesia, dipimpin Presiden, menyampaikan posisi. Presiden meminta Jaksa Agung menyusun usulan akhirnya.",
    "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
-   "next": 7304
+   "next": 7404
   },
   {
-   "id": 7304,
+   "id": 7404,
    "title": "Berita Acara Terakhir",
-   "act": 28,
+   "act": 31,
    "saga": 7,
    "beats": [
     {
@@ -15571,17 +18641,17 @@ window.VN_DATA = {
     }
    ],
    "place": "Rumah Tahanan · Ruang Kunjungan",
-   "time": "Tahun 18 · Bulan ke-3",
+   "time": "Tahun 19 · Bulan ke-3",
    "bg": "detention",
    "focus": "Konflik kepentingan dalam perkara yang paling pribadi, dan godaan kekuasaan tanpa pengawasan.",
    "caseNote": "Konvensi telah usai. Perkara bom Simpang Lima, infus Presiden, dan jaringan Weaver Trust memasuki tahap penuntutan.",
    "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
-   "next": 7305
+   "next": 7405
   },
   {
-   "id": 7305,
+   "id": 7405,
    "title": "Benih",
-   "act": 28,
+   "act": 31,
    "saga": 7,
    "beats": [
     {
@@ -15642,7 +18712,7 @@ window.VN_DATA = {
     }
    ],
    "place": "Pasar Kembang · Waringin",
-   "time": "Tahun 20 · Bulan ke-8 · 06.00",
+   "time": "Tahun 21 · Bulan ke-8 · 06.00",
    "bg": "market",
    "focus": "Warisan seorang penegak hukum: lembaga yang lebih kuat atau kekuasaan yang lebih besar.",
    "caseNote": "Dua tahun setelah Konvensi. Masa jabatanmu akan berakhir bersama masa jabatan Presiden. Kamu kembali ke Waringin, ke pasar tempat semuanya dimulai.",
@@ -15942,6 +19012,72 @@ window.VN_DATA = {
    "saga": 2
   },
   {
+   "id": "mobil_pendopo",
+   "name": "Mobil dari Pendopo",
+   "kind": "early",
+   "pool": null,
+   "desc": "Kamu menerima hibah dan amplop \"operasional pengawalan\" di minggu pertamamu sebagai Kajari. Setahun kemudian, amplop itu punya nomor perkara.",
+   "epilogue": [
+    {
+     "who": "narrator",
+     "text": "Bupati terpilih membuka buku kas pendopo. Nama Kejari Bukit Kemuning tercatat di sana, dengan tanggal dan jumlah. Kamu dicopot dari jabatan dan diperiksa sebagai tersangka penerima gratifikasi."
+    },
+    {
+     "who": "ningsih",
+     "text": "Saya mencatatnya di buku batik saya, Pak, hari itu juga. Saya cuma tidak menyangka akan diminta membacakannya di persidangan."
+    },
+    {
+     "who": "merpati",
+     "text": "\"Kursi Kajari pertamamu kamu jual murah. Kursi berikutnya tidak akan pernah ditawarkan.\""
+    }
+   ],
+   "saga": 2
+  },
+  {
+   "id": "calon_dijebak",
+   "name": "Calon yang Dijebak",
+   "kind": "early",
+   "pool": null,
+   "desc": "Kamu merekomendasikan pembatalan calon berdasarkan tangkapan layar. Pesannya menyebut Nomor 2; uangnya dari Nomor 1.",
+   "epilogue": [
+    {
+     "who": "narrator",
+     "text": "Data transaksi yang terlambat tiba membuktikan Rangga Kusuma dijebak. Pembatalannya tidak bisa diulang, dan bupati terpilih tidak bisa dibatalkan oleh penyesalan seorang Kajari."
+    },
+    {
+     "who": "rangga",
+     "text": "Saya kembali jadi camat, Pak. Di kecamatan paling jauh. Kata orang, itu hadiah dari Ibu."
+    },
+    {
+     "who": "narrator",
+     "text": "Di ibu kota, sebuah lembaga kajian menulis laporan internal: \"Uji coba Kemuning: berhasil. Aparat lokal mengikuti narasi pesan.\""
+    }
+   ],
+   "saga": 2
+  },
+  {
+   "id": "kajari_viral",
+   "name": "Kajari Viral",
+   "kind": "early",
+   "pool": null,
+   "desc": "Kamu merampas laptop seorang saksi di gerbang bandara tanpa dasar hukum. Video empat puluh detik itu menjadi akhir kariermu.",
+   "epilogue": [
+    {
+     "who": "narrator",
+     "text": "Laptop itu dikembalikan keesokan harinya karena disita tanpa prosedur. Isinya sudah terhapus dari jarak jauh. Kamu dinonaktifkan selama pemeriksaan bidang pengawasan, dan perkara pilkada dilanjutkan Kajari pengganti tanpa bukti kunci."
+    },
+    {
+     "who": "hadi",
+     "text": "Saya tidak perlu membela klien saya, Pak. Anda sudah melakukannya untuk saya."
+    },
+    {
+     "who": "aldo",
+     "text": "Saya hampir menyerahkan semuanya waktu itu. Lalu Bapak berteriak."
+    }
+   ],
+   "saga": 2
+  },
+  {
    "id": "s2_akar_tunggang",
    "name": "Akar Tunggang",
    "kind": "saga",
@@ -15985,6 +19121,40 @@ window.VN_DATA = {
       ]
      }
     ]
+   }
+  },
+  {
+   "id": "s2_kemuning_jernih",
+   "name": "Kemuning yang Jernih",
+   "kind": "saga",
+   "pool": "s2",
+   "desc": "Kamu memimpin Bukit Kemuning melewati pilkada yang hendak dijadikan ladang uji coba, dan seorang nenek pulang tanpa dipidana karena sembilan kilo brondolan.",
+   "epilogue": [
+    {
+     "who": "narrator",
+     "text": "Kamu memilih tetap di jalur kewilayahan. Dari Bukit Kemuning, SK membawamu ke kabupaten-kabupaten lain yang menggelar pilkada, dan setiap kali kamu menyusun tim Sentra Gakkumdu dengan cara yang sama: periksa dulu siapa sepupu siapa."
+    },
+    {
+     "who": "darmi",
+     "text": "Cucu saya mau jadi jaksa, Nak. Saya bilang jangan. Dia tanya kenapa. Saya bilang, jaksa itu kerjanya berat. Tapi dia tetap mau."
+    },
+    {
+     "who": "merpati",
+     "text": "\"Kamu menutup satu uji coba. Mereka sudah menyiapkan seratus kabupaten lain. Tanyakan: siapa yang membayar lembaga kajian itu?\""
+    }
+   ],
+   "saga": 2,
+   "if": {
+    "all": [
+     "pilkada_bersih",
+     "darmi_dimaafkan"
+    ],
+    "none": [
+     "baskara_deal"
+    ],
+    "min": {
+     "I": 68
+    }
    }
   },
   {
@@ -16138,6 +19308,50 @@ window.VN_DATA = {
    "saga": 3
   },
   {
+   "id": "kurir_hilang",
+   "name": "Kurir yang Hilang",
+   "kind": "early",
+   "pool": null,
+   "desc": "Kamu menarik tim dan membiarkan saksi berusia sembilan belas tahun pulang sendirian di bawah pengawasan pembuntut.",
+   "epilogue": [
+    {
+     "who": "narrator",
+     "text": "Ponsel Dodi ditemukan di saluran air Pasar Subuh tiga hari kemudian. Dodi tidak pernah ditemukan. BNN menghentikan kerja sama dengan Kejati Nusa Karya, dan Irawati Siahaan meminta mutasi."
+    },
+    {
+     "who": "irawati",
+     "text": "Bapak bilang penyamaran harus dijaga. Penyamaran siapa, Pak? Anak itu tidak menyamar. Anak itu percaya."
+    },
+    {
+     "who": "merpati",
+     "text": "\"Batang yang mengorbankan tunasnya sendiri tidak akan pernah menjadi dahan.\""
+    }
+   ],
+   "saga": 3
+  },
+  {
+   "id": "kripto_raib",
+   "name": "Dompet yang Raib",
+   "kind": "early",
+   "pool": null,
+   "desc": "Kamu memindahkan aset kripto sitaan ke dompet yang dipegang satu orang. Empat ratus ribu dolar hilang bersama orang itu.",
+   "epilogue": [
+    {
+     "who": "narrator",
+     "text": "Penyidik yang memegang dompet itu terakhir terlihat di bandara dengan tiket sekali jalan. Aset sitaan tidak pernah kembali, dan Kalapas Benny Tarigan mengajukan praperadilan dengan dalil \"barang bukti dikuasai tanpa prosedur\". Ia menang."
+    },
+    {
+     "who": "vania",
+     "text": "Kami sudah menyarankan dompet bersama dengan tanda tangan ganda, Pak. Tertulis, di surel jam dua pagi itu."
+    },
+    {
+     "who": "hadi",
+     "text": "Aset digital itu seperti kepercayaan, Pak Kajati. Sekali berpindah tangan tanpa catatan, tidak ada yang bisa membuktikan siapa pemiliknya."
+    }
+   ],
+   "saga": 3
+  },
+  {
    "id": "s3_batang_kokoh",
    "name": "Batang yang Kokoh",
    "kind": "saga",
@@ -16188,6 +19402,45 @@ window.VN_DATA = {
       ]
      }
     ]
+   }
+  },
+  {
+   "id": "s3_dinding_runtuh",
+   "name": "Dinding yang Runtuh",
+   "kind": "saga",
+   "pool": "s3",
+   "desc": "Kamu memimpin Kejati Nusa Karya dan meruntuhkan dinding yang selama ini melindungi peredaran dari dalam lapas.",
+   "epilogue": [
+    {
+     "who": "narrator",
+     "text": "Kamu memilih tetap menjadi Kajati Nusa Karya sampai SK berikutnya. Sel sembilan blok C dijadikan gudang alat olahraga. Sipir-sipir baru dilatih untuk melaporkan, bukan menerima."
+    },
+    {
+     "who": "dodi",
+     "text": "Saya kuliah lagi, Pak, lewat program di lapas. Jurusan saya akuntansi. Kata dosen saya, saya teliti mencatat. Saya bilang saya pernah belajar dari buku yang salah.",
+     "if": {
+      "all": [
+       "dodi_selamat"
+      ]
+     }
+    },
+    {
+     "who": "merpati",
+     "text": "\"Kamu menemukan satu akun di Saint Corvin. Di sana ada dua juta perusahaan. Yang kamu temukan hanya pintu belakangnya.\""
+    }
+   ],
+   "saga": 3,
+   "if": {
+    "all": [
+     "kalapas_disidik",
+     "kripto_dibekukan"
+    ],
+    "none": [
+     "baskara_deal"
+    ],
+    "min": {
+     "I": 70
+    }
    }
   },
   {
@@ -16311,6 +19564,32 @@ window.VN_DATA = {
    "saga": 4
   },
   {
+   "id": "kursi_staf_ahli",
+   "name": "Kursi Staf Ahli",
+   "kind": "early",
+   "pool": null,
+   "desc": "Kamu menukar kebenaran tentang \"orang Kejaksaan\" dengan satu malam yang tenang. Pemilik telepon itu kini tahu kamu bisa diajak diam.",
+   "epilogue": [
+    {
+     "who": "narrator",
+     "text": "Tiga bulan kemudian kamu \"dipromosikan\" menjadi Staf Ahli Jaksa Agung. Ruangan lebih luas, tanpa satu pun berkas perkara."
+    },
+    {
+     "who": "johan",
+     "text": "Anda orang baik, Pak. Orang baik selalu kami tempatkan di ruangan yang nyaman."
+    },
+    {
+     "who": "paulus",
+     "text": "Saya menyimpan rekaman itu dua belas tahun. Anda menyimpannya dua minggu."
+    },
+    {
+     "who": "heru",
+     "text": "(surat tanpa nama, bertahun-tahun kemudian) Malam itu saya hampir bicara, Pak. Bapak yang menyuruh saya lupa."
+    }
+   ],
+   "saga": 4
+  },
+  {
    "id": "s4_dahan_teguh",
    "name": "Dahan yang Teguh",
    "kind": "saga",
@@ -16352,7 +19631,8 @@ window.VN_DATA = {
        "b_rekaman_paulus",
        "catatan_dijaga",
        "johan_kpk",
-       "taat_pemeriksaan"
+       "taat_pemeriksaan",
+       "utusan_dilaporkan"
       ]
      }
     ]
@@ -16511,6 +19791,28 @@ window.VN_DATA = {
    "saga": 5
   },
   {
+   "id": "kunci_paksa",
+   "name": "Kunci yang Dipaksa",
+   "kind": "early",
+   "pool": null,
+   "desc": "Kamu membuka rahasia terdalam Proyek Cermin dengan cara yang membuat semua isinya tidak bisa dipakai.",
+   "epilogue": [
+    {
+     "who": "narrator",
+     "text": "Praperadilan dikabulkan. Bukti dari kunci itu dinyatakan tidak sah, dan pengacara Kilat Data memajang foto Ruang Dingin 7 di setiap sidang berikutnya."
+    },
+    {
+     "who": "brenner",
+     "text": "Terima kasih, Bapak. Anda membuka kunci kami, lalu membuangnya sendiri. Kami tidak perlu melakukan apa pun."
+    },
+    {
+     "who": "citra",
+     "text": "Saya mempertaruhkan ibu saya untuk bukti itu, Pak. Bapak mempertaruhkannya untuk dua jam."
+    }
+   ],
+   "saga": 5
+  },
+  {
    "id": "s5_mahkota_hukum",
    "name": "Mahkota di Bawah Hukum",
    "kind": "saga",
@@ -16565,7 +19867,8 @@ window.VN_DATA = {
        "kirana_saksi",
        "hartono_adil",
        "brenner_png",
-       "presiden_tahu"
+       "presiden_tahu",
+       "rennard_diperiksa"
       ]
      }
     ]
@@ -16724,6 +20027,28 @@ window.VN_DATA = {
    "saga": 6
   },
   {
+   "id": "impunitas_ditawar",
+   "name": "Impunitas yang Ditawar",
+   "kind": "early",
+   "pool": null,
+   "desc": "Kamu menawarkan pengesampingan perkara kepada seorang pemalsu nama demi kesaksiannya. Ia merekam tawaranmu, dan Kanopi memutarnya di depan dunia.",
+   "epilogue": [
+    {
+     "who": "narrator",
+     "text": "Tiga hari kemudian, rekaman itu diputar di forum Otoritas Integritas Global sebagai \"contoh kasus\": Jaksa Agung yang memperdagangkan perkara. LUMEN menaikkan skormu ke merah, dan kali ini skor itu benar."
+    },
+    {
+     "who": "rio",
+     "text": "Dulu Bapak menangkap saya karena memalsukan nama. Hari ini Bapak menawarkan diri memalsukan nasib saya. Saya cuma menyimpan buktinya, Pak."
+    },
+    {
+     "who": "nadia",
+     "text": "Saya membela Bapak waktu nama Bapak ditanam di Corvin Papers. Rekaman ini tidak ditanam siapa pun."
+    }
+   ],
+   "saga": 6
+  },
+  {
    "id": "s6_kanopi_tersingkap",
    "name": "Kanopi Tersingkap",
    "kind": "saga",
@@ -16765,7 +20090,8 @@ window.VN_DATA = {
        "lumen_ditolak",
        "jit_dibentuk",
        "kursi_ditolak",
-       "corvin_mla"
+       "corvin_mla",
+       "rio_bersaksi"
       ]
      }
     ]
@@ -16892,6 +20218,116 @@ window.VN_DATA = {
     {
      "who": "narrator",
      "text": "Di laci mejamu, agenda kecil Endah. Kamu tidak pernah lagi membukanya."
+    }
+   ],
+   "saga": 7
+  },
+  {
+   "id": "skor_dikubur",
+   "name": "Skor yang Dikubur",
+   "kind": "early",
+   "pool": null,
+   "desc": "Kamu mengubur temuan tentang data kampanye Presiden agar LUMEN tidak terbukti benar. Kanopi tidak membutuhkan izinmu untuk menggalinya.",
+   "epilogue": [
+    {
+     "who": "narrator",
+     "text": "Dua minggu kemudian, Jenewa menerbitkan folder pembeli Proyek Cermin bersama foto segel baru di gudang barang bukti Gedung Bundar. Judulnya: \"Bukti Disegel oleh Jaksa Agung.\" Pasal 9 disahkan tanpa perubahan, dengan Indonesia sebagai contoh pertama di lampirannya."
+    },
+    {
+     "who": "bondan",
+     "text": "Saya menunggu dipanggil enam tahun, Pak. Ternyata yang memanggil saya wartawan dari Jenewa."
+    },
+    {
+     "who": "varga",
+     "text": "Anda membuktikan argumen kami lebih baik daripada LUMEN."
+    }
+   ],
+   "saga": 7
+  },
+  {
+   "id": "kaca_pecah",
+   "name": "Kaca yang Pecah",
+   "kind": "early",
+   "pool": null,
+   "desc": "Kamu membantah dokumen yang asli untuk melindungi keluarga Presiden. Dua jam kemudian, penandatangannya sendiri membenarkannya di depan kamera.",
+   "epilogue": [
+    {
+     "who": "narrator",
+     "text": "DPR membentuk panitia khusus. Kamu diberhentikan dari jabatan Jaksa Agung sebelum pemungutan suara Konvensi, dan penggantimu memulai penyelidikan dari halaman pertama."
+    },
+    {
+     "who": "maya",
+     "text": "Kalau Bapak bilang \"saya keliru\" pagi itu, kita masih punya tiga minggu."
+    },
+    {
+     "who": "narrator",
+     "text": "Pasal 9 disahkan. Di lampiran contoh, tertulis: \"Negara yang jaksa agungnya membantah bukti yang asli.\""
+    }
+   ],
+   "saga": 7
+  },
+  {
+   "id": "jaksa_agung_mundur",
+   "name": "Surat Pengunduran Diri",
+   "kind": "early",
+   "pool": null,
+   "desc": "Kamu mundur dari jabatan Jaksa Agung untuk menanggung kesalahan penundaan. Terhormat, dan terlalu cepat.",
+   "epilogue": [
+    {
+     "who": "narrator",
+     "text": "Penggantimu, jaksa karier yang jujur dan berhati-hati, memulai penyelidikan dari awal. Ia membutuhkan dua bulan untuk membaca berkas yang kamu kenal sejak Bukit Kemuning. Pemungutan suara Konvensi berlangsung dua minggu kemudian, tanpa usulan perubahan dari Indonesia."
+    },
+    {
+     "who": "arifin",
+     "text": "Saya menerima surat Anda dengan sedih. Saya juga menyimpan surat lain yang tidak pernah Anda tulis: yang berkata \"saya keliru, dan saya perbaiki.\""
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu kembali ke Waringin dan mengajar di diklat. Murid-muridmu tidak pernah tahu betapa dekat kamu dengan ruang pleno itu."
+    }
+   ],
+   "saga": 7
+  },
+  {
+   "id": "istana_berutang",
+   "name": "Istana yang Berutang",
+   "kind": "early",
+   "pool": null,
+   "desc": "Kamu menukar penundaan perkara keluarga Presiden dengan kewenangan tanpa batas. Kanopi tidak perlu menang; kamu sudah menjadi seperti mereka.",
+   "epilogue": [
+    {
+     "who": "narrator",
+     "text": "Peraturan Presiden itu terbit seminggu setelah Konvensi. Dalam setahun, kamu memblokir empat ratus rekening tanpa izin pengadilan. Sebagian benar milik jaringan Kanopi. Sebagian milik wartawan, aktivis, dan seorang petani kopi di Bukit Kemuning yang pernah menjadi calon bupati."
+    },
+    {
+     "who": "utami",
+     "text": "Presiden tidak pernah tahu isi pertemuan malam itu. Saya kira Bapak akan menolak. Saya kira semua orang punya harga, kecuali Bapak."
+    },
+    {
+     "who": "varga",
+     "text": "Selamat datang di Dewan, Bapak. Kursi Anda tidak punya nama, tetapi kewenangannya sama."
+    }
+   ],
+   "saga": 7
+  },
+  {
+   "id": "istana_kosong",
+   "name": "Istana yang Kosong",
+   "kind": "early",
+   "pool": null,
+   "desc": "Kamu menyarankan Presiden mundur karena skor mesin. Ia mendengarkanmu.",
+   "epilogue": [
+    {
+     "who": "narrator",
+     "text": "Presiden Arifin Dirgantara mengundurkan diri tiga hari kemudian. Pemerintahan transisi meratifikasi Konvensi tanpa perubahan dalam sebulan, dengan alasan \"memulihkan kepercayaan dunia\". LUMEN mencatatnya sebagai keberhasilan pertama Pasal 9, sebelum Pasal 9 berlaku."
+    },
+    {
+     "who": "arifin",
+     "text": "Saya kembali mengajar teknik sipil. Di kelas pertama saya bertanya: siapa yang memeriksa alat ukur? Tidak ada yang bisa menjawab. Saya juga tidak."
+    },
+    {
+     "who": "bondan",
+     "text": "Saya dihukum. Itu adil. Yang tidak adil adalah Mas Arifin dihukum oleh mesin, tanpa hakim."
     }
    ],
    "saga": 7
@@ -17050,10 +20486,63 @@ window.VN_DATA = {
        "sumarni_dipulihkan",
        "brenner_dicabut",
        "varga_dicabut",
-       "strategi_berlapis"
+       "strategi_berlapis",
+       "istana_kaca",
+       "b_benih_kemuning"
       ]
      }
     ]
+   }
+  },
+  {
+   "id": "f_istana_kaca",
+   "name": "Istana Kaca",
+   "kind": "final",
+   "pool": "final",
+   "desc": "Gurumu tidak pernah berbalik, tetapi kamu tetap mengoreksi Konvensi dengan cara yang paling sulit: memeriksa keluarga Presidenmu sendiri di depan seratus delapan puluh negara, dan membiarkan dunia melihat isi istana seperti melihat isi kaca.",
+   "epilogue": [
+    {
+     "who": "narrator",
+     "text": "Bondan Satria divonis dengan pidana yang diperingan karena kerja samanya. PT Cakra Survei Nusantara dibubarkan dan asetnya dirampas. Di Jenewa, LUMEN dinonaktifkan untuk \"audit independen\" yang tidak pernah selesai."
+    },
+    {
+     "who": "arifin",
+     "text": "Saya Presiden pertama yang diperiksa kejaksaannya sendiri sebagai saksi. Saya kira itu akan menjadi aib dalam biografi saya. Ternyata itu satu-satunya halaman yang dibaca mahasiswa saya."
+    },
+    {
+     "who": "narrator",
+     "text": "Endah tidak pernah ditemukan. Di agenda kecilnya yang tertinggal di masjid, halaman terakhir hanya berisi satu kalimat dengan tulisan miring: \"Muridku memeriksa istananya sendiri. Aku tidak pernah berani.\"",
+     "if": {
+      "none": [
+       "endah_dikejar"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Endah ditangkap dua tahun kemudian. Ia meminta satu hal kepada penyidik: salinan rekaman konferensi pers di lobi Gedung Bundar.",
+     "if": {
+      "all": [
+       "endah_dikejar"
+      ]
+     }
+    }
+   ],
+   "saga": 7,
+   "if": {
+    "all": [
+     "istana_kaca",
+     "benih_rakyat"
+    ],
+    "any": [
+     [
+      "konvensi_dikoreksi",
+      "konvensi_ditunda"
+     ]
+    ],
+    "min": {
+     "I": 82
+    }
    }
   },
   {
@@ -17386,6 +20875,86 @@ window.VN_DATA = {
     "all": [
      "final_tiba",
      "endah_berbalik"
+    ]
+   }
+  },
+  {
+   "who": "narrator",
+   "text": "Mbah Darmi, yang dulu digiring ke Polsek karena sembilan kilogram brondolan, wafat tenang di rumahnya. Cucunya kini kuliah hukum dan menulis skripsi tentang pemaafan hakim. Halaman persembahannya hanya berisi satu kalimat: \"Untuk Mbah, dan untuk jaksa yang membaca pasalnya sampai habis.\"",
+   "if": {
+    "all": [
+     "final_tiba",
+     "darmi_dimaafkan"
+    ]
+   }
+  },
+  {
+   "who": "narrator",
+   "text": "Pemungutan suara ulang di empat belas desa Bukit Kemuning kini menjadi bahan ajar di setiap pelatihan Sentra Gakkumdu. Pak Teguh masih membawa kalender tahapan yang dilipat empat, kini untuk mengajar.",
+   "if": {
+    "all": [
+     "final_tiba",
+     "pilkada_bersih"
+    ]
+   }
+  },
+  {
+   "who": "narrator",
+   "text": "Aldo Wirasena, analis yang dulu menyebut warga sebagai \"segmen\", kini mengaudit algoritma kampanye untuk lembaga pengawas pemilu. Ia menyebut mereka \"pemilih\" sekarang. Butuh waktu, katanya.",
+   "if": {
+    "all": [
+     "final_tiba",
+     "aldo_dilindungi"
+    ]
+   }
+  },
+  {
+   "who": "narrator",
+   "text": "Dodi Pratama lulus sarjana akuntansi dari program pendidikan di lapas. Ia bekerja di unit analisis transaksi, membaca dompet kripto seperti dulu membaca foto pinggir jalan, kali ini untuk menangkap bandarnya.",
+   "if": {
+    "all": [
+     "final_tiba",
+     "dodi_selamat"
+    ]
+   }
+  },
+  {
+   "who": "narrator",
+   "text": "Kobra, setelah bebas, membuka bengkel kecil di pinggir Bandar Karya. Ia menolak setiap tamu yang datang dengan amplop. Di dindingnya tertempel surat yang dulu ia tulis dari Sel Sembilan.",
+   "if": {
+    "all": [
+     "final_tiba",
+     "kobra_dilindungi"
+    ]
+   }
+  },
+  {
+   "who": "narrator",
+   "text": "Heru Lesmana pensiun dengan tenang. Di hari terakhirnya, ia mengantar satu surat lagi, tanpa titipan: undangan pernikahan anaknya, untukmu.",
+   "if": {
+    "all": [
+     "final_tiba",
+     "heru_lpsk"
+    ]
+   }
+  },
+  {
+   "who": "narrator",
+   "text": "Rio Pradana menjalani pidananya di lapas yang sama tempat Mira dulu ditahan. Ia mengajar narapidana mengenali dokumen palsu. \"Siapa yang lebih tahu,\" katanya, \"daripada orang yang membuatnya?\"",
+   "if": {
+    "all": [
+     "final_tiba",
+     "rio_bersaksi"
+    ]
+   }
+  },
+  {
+   "who": "narrator",
+   "text": "Tobias Rennard diadili di Indonesia dan dideportasi setelah menjalani pidananya. Kunci \"MEJA\" kini dipajang di museum antikorupsi, di samping tiga puluh tujuh amplop Hakim Agung Paulus.",
+   "if": {
+    "all": [
+     "final_tiba",
+     "rennard_diperiksa"
     ]
    }
   }
@@ -17756,6 +21325,36 @@ window.VN_DATA = {
    "desc": "Dokumen yang menjerat Bupati, diserahkan kubu Baskara: lengkap, rapi, dan sama sekali tidak menyebut Wiratama.",
    "saga": 2
   },
+  "b_hgu_kemuning": {
+   "name": "HGU yang habis",
+   "desc": "Hak guna usaha PT Kemuning Agro Lestari habis tiga tahun lalu. Permohonan perpanjangannya mencakup ladang dua desa yang warganya kini dilaporkan mencuri.",
+   "saga": 2
+  },
+  "b_topup_kilatpay": {
+   "name": "Amplop digital",
+   "desc": "3.112 pemilih menerima isi saldo Rp200.000 di dompet KilatPay dengan pesan \"Salam Perubahan. Ingat No. 2.\"",
+   "saga": 2
+  },
+  "b_sumber_topup": {
+   "name": "Sumber isi saldo",
+   "desc": "Dana isi saldo berasal dari rekening PT Mitra Survei Kemuning, konsultan yang dibayar tim Nomor 1. Pesan \"No. 2\" adalah umpan untuk menjebak lawan.",
+   "saga": 2
+  },
+  "b_daftar_penunggak": {
+   "name": "Daftar penunggak",
+   "desc": "Penerima isi saldo dipilih dari peminjam DanaKilat yang sedang menunggak: orang yang paling mudah ditekan dan paling takut melapor.",
+   "saga": 2
+  },
+  "b_pkdd_kemuning": {
+   "name": "Invoice \"Uji Coba Kemuning\"",
+   "desc": "Tagihan Pusat Kajian Demokrasi Digital kepada Mitra Survei: \"Uji coba model persuasi tingkat kabupaten. Sumber data: mitra KDN.\" Didanai hibah riset dari luar negeri.",
+   "saga": 2
+  },
+  "b_jadwal_fajar": {
+   "name": "Jadwal fase dua",
+   "desc": "Ponsel analis PKDD memuat jadwal \"fase dua\": pembagian tunai dini hari di empat belas desa yang hasil survei Nomor 1-nya paling tipis.",
+   "saga": 2
+  },
   "b_data_danakilat": {
    "name": "Selfie yang sama",
    "desc": "Foto KTP dan swafoto ribuan \"debitur\" Bank Karya identik dengan data verifikasi akun DanaKilat mereka.",
@@ -17841,6 +21440,36 @@ window.VN_DATA = {
    "desc": "Rekaman yang disimpan Wibisono: Gubernur memerintahkan Yayasan Kasih Bunda dipakai sebagai \"keran\" dana bencana.",
    "saga": 3
   },
+  "b_kurir_tempel": {
+   "name": "Foto titik tempel",
+   "desc": "Ponsel Dodi berisi tiga puluh foto pinggir jalan dengan koordinat: tanda kurir \"tempel\", bukan sekadar pemakai.",
+   "saga": 3
+  },
+  "b_sipir_kurir": {
+   "name": "Sipir yang mengambil paket",
+   "desc": "Pengambil paket di titik tempel Pasar Subuh adalah sipir Lapas Kelas I yang sedang cuti.",
+   "saga": 3
+  },
+  "b_buku_pakde": {
+   "name": "Buku \"Pak Dhe\"",
+   "desc": "Catatan setoran mingguan dari dalam sel 9: pemasok, kurir, sipir, dan \"dinding\" (Kalapas) dengan nominal masing-masing.",
+   "saga": 3
+  },
+  "b_dompet_kripto": {
+   "name": "Dompet setiap Jumat",
+   "desc": "Setoran stablecoin masuk ke dompet di Koinara setiap Jumat pukul 02.00, saat pergantian regu jaga lapas. Akunnya memakai identitas peminjam DanaKilat.",
+   "saga": 3
+  },
+  "b_corvin_custody": {
+   "name": "Corvin Digital Custody",
+   "desc": "Dari Koinara, aset kripto ditarik ke kustodian tak berizin di Saint Corvin, ke akun yang sama yang membayar PT Garda Holding.",
+   "saga": 3
+  },
+  "b_garda_corvin": {
+   "name": "Satu pembayar",
+   "desc": "Garda Tagih (api gudang Waringin), Garda Sakti (menara pendingin Tanjung Sela), dan CV Tunas Keamanan (bom Simpang Lima) dibayar dari satu akun nominee di Saint Corvin.",
+   "saga": 3
+  },
   "b_mirror_data": {
    "name": "Data cermin",
    "desc": "Data ekspor mencatat 2,4 juta ton \"tanah urug\" ke Sorin; data impor Sorin mencatat jumlah yang sama sebagai bijih nikel berkadar 1,8%.",
@@ -17906,6 +21535,11 @@ window.VN_DATA = {
    "desc": "Teddy menyebut seorang pejabat tinggi Kejaksaan pernah memakai jasanya: \"orang yang suka menepuk bahu\".",
    "saga": 4
   },
+  "b_utusan_kejaksaan": {
+   "name": "Suara utusan kedua",
+   "desc": "Pencocokan suara resmi: \"orang Kejaksaan\" dalam rekaman Hakim Agung Paulus adalah Heru Lesmana, staf Sekretariat Pimpinan yang melayani beberapa pimpinan sekaligus. Ia menelepon saluran bersama Sekretariat Pimpinan tiga kali pada hari amplop diantar.",
+   "saga": 4
+  },
   "b_deepfake_sumber": {
    "name": "Wajah dari absensi",
    "desc": "Video palsu dilatih dari rekaman wajah sistem absensi biometrik Kejaksaan yang dipasok PT Rupa Data, anak usaha Kilat Data.",
@@ -17969,6 +21603,11 @@ window.VN_DATA = {
   "b_pemilu_lalu": {
    "name": "Pemilu yang lalu",
    "desc": "Proyek Cermin sudah dipakai untuk penargetan pemilih pada pemilu yang memenangkan pasangan Arifin dan Hartono.",
+   "saga": 5
+  },
+  "b_kunci_kanopi": {
+   "name": "Kunci \"MEJA\"",
+   "desc": "Kunci perangkat keras milik konsultan Kanopi Advisory, dibuka ahli dengan izin pengadilan: subfolder \"MEJA\" berisi pesanan analisis dari tujuh klien bernomor, K1 sampai K7.",
    "saga": 5
   },
   "b_draf_medis": {
@@ -18061,6 +21700,16 @@ window.VN_DATA = {
    "desc": "Salah satu dana perwalian bernama Weaver Trust, wilayah Asia Tenggara. Pelindungnya hanya menandatangani dengan inisial \"E.L.\".",
    "saga": 6
   },
+  "b_agen_t114": {
+   "name": "Agen pendaftar T-114",
+   "desc": "Entri palsu Corvin Papers atas namamu dan lima reformis lain dibuat petugas pendaftar T-114 di Corvin Digital Custody. T-114 juga mendaftarkan Kemuning Agro Holdings Ltd., pemegang saham PT Kemuning Agro Lestari.",
+   "saga": 6
+  },
+  "b_perintah_weaver": {
+   "name": "Mandat Weaver",
+   "desc": "Keterangan resmi petugas T-114: perintah menanam namamu di registri datang melalui mandat Weaver Trust bertanda tangan \"E.L.\", dengan catatan: \"Biar ia tahu rasanya dituduh oleh data.\"",
+   "saga": 6
+  },
   "b_lumen_kode": {
    "name": "Kode LUMEN",
    "desc": "Berkas kerja tim teknis LUMEN yang diserahkan secara sukarela: model dilatih dengan data Proyek Cermin dan berkas-berkas perkaramu.",
@@ -18114,6 +21763,21 @@ window.VN_DATA = {
   "b_kunci_penenun": {
    "name": "Kunci Penenun",
    "desc": "Arsip Weaver Trust yang diserahkan Endah: perintah Varga atas infus Presiden, bom Simpang Lima, dan asal-usul data latih LUMEN.",
+   "saga": 7
+  },
+  "b_kontrak_cakra": {
+   "name": "Kontrak Cakra Survei",
+   "desc": "PT Cakra Survei Nusantara menjual \"Model Persuasi v2.1 · Nasional\" kepada tim pemenangan Arifin–Hartono seharga tiga persen dari harga pasar. Penandatangannya bendahara kampanye, Bondan Satria.",
+   "saga": 7
+  },
+  "b_racun_kanopi": {
+   "name": "Racun yang dijual Kanopi",
+   "desc": "Corvin Futures membiayai PKDD, PKDD menguji model di Bukit Kemuning, lalu menjualnya murah kepada calon presiden. Data yang sama melatih LUMEN, yang kemudian menilai Presiden \"merah\" karena memakainya.",
+   "saga": 7
+  },
+  "b_benih_kemuning": {
+   "name": "Laporan Uji Coba Kemuning",
+   "desc": "Laporan internal PKDD: \"Target tahap berikut: tim calon presiden yang paling bergantung pada data. Ketergantungan adalah pengaruh.\"",
    "saga": 7
   },
   "b_kesaksian_pleno": {
@@ -18406,6 +22070,39 @@ window.VN_DATA = {
    }
   },
   {
+   "id": "tim_satu",
+   "name": "Tim Nomor 1",
+   "tier": 2,
+   "role": "Pengirim \"amplop digital\" yang menyamar",
+   "if": {
+    "all": [
+     "b_sumber_topup"
+    ]
+   }
+  },
+  {
+   "id": "pkdd",
+   "name": "Pusat Kajian Demokrasi Digital",
+   "tier": 6,
+   "role": "Lembaga kajian penguji model persuasi",
+   "if": {
+    "all": [
+     "b_pkdd_kemuning"
+    ]
+   }
+  },
+  {
+   "id": "kemuning_agro",
+   "name": "PT Kemuning Agro Lestari",
+   "tier": 1,
+   "role": "Kebun sawit dengan HGU yang habis",
+   "if": {
+    "all": [
+     "b_hgu_kemuning"
+    ]
+   }
+  },
+  {
    "id": "kilatdata",
    "name": "PT Kilat Data Nusantara",
    "tier": 3,
@@ -18518,6 +22215,42 @@ window.VN_DATA = {
    }
   },
   {
+   "id": "pakde",
+   "name": "\"Pak Dhe\" · sel 9",
+   "tier": 3,
+   "role": "Pengendali narkotika dari dalam lapas",
+   "if": {
+    "any": [
+     [
+      "b_buku_pakde",
+      "b_sipir_kurir"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "benny",
+   "name": "Kalapas Benny Tarigan",
+   "tier": 3,
+   "role": "\"Dinding\" yang dibayar",
+   "if": {
+    "all": [
+     "b_buku_pakde"
+    ]
+   }
+  },
+  {
+   "id": "corvin_custody",
+   "name": "Corvin Digital Custody",
+   "tier": 7,
+   "role": "Kustodian kripto di Saint Corvin",
+   "if": {
+    "all": [
+     "b_corvin_custody"
+    ]
+   }
+  },
+  {
    "id": "hendarto",
    "name": "Dirjen Hendarto",
    "tier": 4,
@@ -18597,6 +22330,17 @@ window.VN_DATA = {
       "b_sadap_teddy",
       "b_catatan_makelar"
      ]
+    ]
+   }
+  },
+  {
+   "id": "heru",
+   "name": "Heru Lesmana",
+   "tier": 4,
+   "role": "Utusan penitip amplop dari dalam Kejaksaan",
+   "if": {
+    "all": [
+     "b_utusan_kejaksaan"
     ]
    }
   },
@@ -18688,6 +22432,17 @@ window.VN_DATA = {
    "if": {
     "all": [
      "b_arief_diperas"
+    ]
+   }
+  },
+  {
+   "id": "rennard",
+   "name": "Tobias Rennard",
+   "tier": 6,
+   "role": "Konsultan Kanopi pembawa kunci \"MEJA\"",
+   "if": {
+    "all": [
+     "b_kunci_kanopi"
     ]
    }
   },
@@ -18797,6 +22552,17 @@ window.VN_DATA = {
    }
   },
   {
+   "id": "t114",
+   "name": "Petugas T-114 · \"R. Pradipta\"",
+   "tier": 7,
+   "role": "Pendaftar entri palsu di Corvin Digital Custody",
+   "if": {
+    "all": [
+     "b_agen_t114"
+    ]
+   }
+  },
+  {
    "id": "lumen",
    "name": "LUMEN",
    "tier": 7,
@@ -18866,6 +22632,28 @@ window.VN_DATA = {
    "if": {
     "all": [
      "b_pasal_sembilan"
+    ]
+   }
+  },
+  {
+   "id": "cakra",
+   "name": "PT Cakra Survei Nusantara",
+   "tier": 5,
+   "role": "Penjual data kampanye (d/h PKDD)",
+   "if": {
+    "all": [
+     "b_kontrak_cakra"
+    ]
+   }
+  },
+  {
+   "id": "bondan",
+   "name": "Bondan Satria",
+   "tier": 5,
+   "role": "Bendahara kampanye, adik ipar Presiden",
+   "if": {
+    "all": [
+     "b_kontrak_cakra"
     ]
    }
   }
@@ -19125,6 +22913,37 @@ window.VN_DATA = {
    }
   },
   {
+   "from": "pkdd",
+   "to": "tim_satu",
+   "label": "Konsultan di balik Mitra Survei",
+   "if": {
+    "all": [
+     "b_pkdd_kemuning"
+    ]
+   }
+  },
+  {
+   "from": "pkdd",
+   "to": "kilatdata",
+   "label": "Membeli daftar peminjam menunggak",
+   "if": {
+    "all": [
+     "b_pkdd_kemuning",
+     "b_daftar_penunggak"
+    ]
+   }
+  },
+  {
+   "from": "tim_satu",
+   "to": "danakilat",
+   "label": "Isi saldo lewat KilatPay",
+   "if": {
+    "all": [
+     "b_sumber_topup"
+    ]
+   }
+  },
+  {
    "from": "danakilat",
    "to": "kilatdata",
    "label": "Merek dagang PT Kilat Data Nusantara",
@@ -19285,6 +23104,56 @@ window.VN_DATA = {
    }
   },
   {
+   "from": "benny",
+   "to": "pakde",
+   "label": "Menerima setoran mingguan",
+   "if": {
+    "all": [
+     "b_buku_pakde"
+    ]
+   }
+  },
+  {
+   "from": "pakde",
+   "to": "danakilat",
+   "label": "Akun kripto memakai identitas peminjam",
+   "if": {
+    "all": [
+     "b_dompet_kripto"
+    ]
+   }
+  },
+  {
+   "from": "pakde",
+   "to": "corvin_custody",
+   "label": "Penarikan aset kripto",
+   "if": {
+    "all": [
+     "b_corvin_custody"
+    ]
+   }
+  },
+  {
+   "from": "corvin_custody",
+   "to": "garda",
+   "label": "Membayar Garda Holding",
+   "if": {
+    "all": [
+     "b_garda_corvin"
+    ]
+   }
+  },
+  {
+   "from": "corvin_custody",
+   "to": "galang",
+   "label": "Membayar juru ledak lewat Tunas Keamanan",
+   "if": {
+    "all": [
+     "b_garda_corvin"
+    ]
+   }
+  },
+  {
    "from": "hendarto",
    "to": "lintang",
    "label": "Rekomendasi ekspor tanpa verifikasi",
@@ -19385,6 +23254,16 @@ window.VN_DATA = {
    }
   },
   {
+   "from": "heru",
+   "to": "teddy",
+   "label": "Menitip amplop bersama utusan Teddy",
+   "if": {
+    "all": [
+     "b_utusan_kejaksaan"
+    ]
+   }
+  },
+  {
    "from": "kilatdata",
    "to": "rupadata",
    "label": "Anak usaha",
@@ -19420,6 +23299,17 @@ window.VN_DATA = {
    "label": "Melindungi Wiratama dari dalam Kejaksaan",
    "if": {
     "all": [
+     "b_johan_pesan"
+    ]
+   }
+  },
+  {
+   "from": "johan",
+   "to": "heru",
+   "label": "Memakai kurir sekretariat untuk menitip amplop ke Mahkamah Agung",
+   "if": {
+    "all": [
+     "b_utusan_kejaksaan",
      "b_johan_pesan"
     ]
    }
@@ -19512,6 +23402,26 @@ window.VN_DATA = {
    "if": {
     "all": [
      "b_arief_diperas"
+    ]
+   }
+  },
+  {
+   "from": "kilatdata_cermin",
+   "to": "rennard",
+   "label": "Bagian terenkripsi \"MEJA\"",
+   "if": {
+    "all": [
+     "b_kunci_kanopi"
+    ]
+   }
+  },
+  {
+   "from": "rennard",
+   "to": "kanopi_adv",
+   "label": "Konsultan keamanan",
+   "if": {
+    "all": [
+     "b_kunci_kanopi"
     ]
    }
   },
@@ -19737,6 +23647,46 @@ window.VN_DATA = {
    }
   },
   {
+   "from": "t114",
+   "to": "corvin_custody",
+   "label": "Petugas pendaftar perwalian",
+   "if": {
+    "all": [
+     "b_agen_t114"
+    ]
+   }
+  },
+  {
+   "from": "t114",
+   "to": "kemuning_agro",
+   "label": "Mendaftarkan pemegang saham luar negeri",
+   "if": {
+    "all": [
+     "b_agen_t114"
+    ]
+   }
+  },
+  {
+   "from": "rio",
+   "to": "t114",
+   "label": "Orang yang sama, nama yang dipinjam",
+   "if": {
+    "all": [
+     "rio_bersaksi"
+    ]
+   }
+  },
+  {
+   "from": "weaver",
+   "to": "t114",
+   "label": "Memerintahkan penanaman namamu",
+   "if": {
+    "all": [
+     "b_perintah_weaver"
+    ]
+   }
+  },
+  {
    "from": "varga",
    "to": "lumen",
    "label": "Memperkenalkan LUMEN ke dunia",
@@ -19837,6 +23787,56 @@ window.VN_DATA = {
    "if": {
     "all": [
      "b_kunci_penenun"
+    ]
+   }
+  },
+  {
+   "from": "pkdd",
+   "to": "cakra",
+   "label": "Berganti nama",
+   "if": {
+    "all": [
+     "b_kontrak_cakra"
+    ]
+   }
+  },
+  {
+   "from": "cakra",
+   "to": "bondan",
+   "label": "Kontrak \"Model Persuasi v2.1\"",
+   "if": {
+    "all": [
+     "b_kontrak_cakra"
+    ]
+   }
+  },
+  {
+   "from": "kilatdata_cermin",
+   "to": "cakra",
+   "label": "Sumber data model",
+   "if": {
+    "all": [
+     "b_kontrak_cakra"
+    ]
+   }
+  },
+  {
+   "from": "corvin",
+   "to": "pkdd",
+   "label": "Hibah riset tiga kali",
+   "if": {
+    "all": [
+     "b_racun_kanopi"
+    ]
+   }
+  },
+  {
+   "from": "lumen",
+   "to": "bondan",
+   "label": "Menilai Presiden \"merah\" atas data yang dijual Kanopi sendiri",
+   "if": {
+    "all": [
+     "b_racun_kanopi"
     ]
    }
   },
@@ -20099,6 +24099,54 @@ window.VN_DATA = {
   {
    "term": "Pemalsuan dalam arbitrase investasi",
    "def": "Klaim investor yang dibangun di atas dokumen palsu atau suap dapat dinyatakan tidak dapat diterima. Negara harus membuktikan pemalsuan itu dengan bukti forensik yang kuat, misalnya tanda tangan yang dipindai atau diterakan dengan mesin."
+  },
+  {
+   "term": "Pencurian ringan",
+   "def": "Pasal 478 KUHP 2023: pencurian yang tidak dilakukan di dalam rumah atau pekarangan tertutup yang ada rumahnya, dengan nilai barang tidak lebih dari Rp500.000. Ancamannya jauh lebih ringan daripada pencurian dengan pemberatan."
+  },
+  {
+   "term": "Pemaafan hakim",
+   "def": "Pasal 54 ayat (2) KUHP 2023: karena ringannya perbuatan, keadaan pribadi pelaku, atau keadaan saat dan sesudah tindak pidana, hakim dapat tidak menjatuhkan pidana atau tindakan dengan mempertimbangkan keadilan dan kemanusiaan."
+  },
+  {
+   "term": "Rencana tuntutan",
+   "def": "Mekanisme internal Kejaksaan: untuk perkara tertentu, penuntut umum mengajukan rencana tuntutan kepada pimpinan secara berjenjang sebelum membacakan tuntutan di sidang. Rencana itu harus bertumpu pada fakta persidangan, bukan pesanan."
+  },
+  {
+   "term": "Politik uang dalam pilkada",
+   "def": "Pasal 187A UU 10/2016: setiap orang yang menjanjikan atau memberikan uang atau materi lain untuk memengaruhi pemilih dapat dipidana, begitu pula pemilih yang dengan sengaja menerimanya. Ditangani melalui Sentra Gakkumdu."
+  },
+  {
+   "term": "Pemungutan suara ulang",
+   "def": "Pemungutan suara yang diulang di tempat tertentu, antara lain atas putusan Mahkamah Konstitusi dalam perselisihan hasil, bila pelanggaran terbukti memengaruhi hasil."
+  },
+  {
+   "term": "Rehabilitasi penyalah guna narkotika",
+   "def": "Penyalah guna dan pecandu dapat ditempatkan di lembaga rehabilitasi medis dan sosial. Pedoman Jaksa Agung 18/2021 mengatur penyelesaian perkara penyalahgunaan narkotika melalui rehabilitasi dengan pendekatan keadilan restoratif, dengan syarat yang ketat."
+  },
+  {
+   "term": "Penyerahan di bawah pengawasan",
+   "def": "Teknik penyidikan khusus dalam UU Narkotika: penyidik membiarkan barang berpindah tangan di bawah pengawasan untuk mengungkap jaringan, tanpa membahayakan orang yang tidak bersalah."
+  },
+  {
+   "term": "Aset kripto dan OJK",
+   "def": "Sejak 10 Januari 2025, pengaturan dan pengawasan perdagangan aset kripto beralih dari Bappebti ke Otoritas Jasa Keuangan (UU 4/2023 dan POJK 27/2024). Pedagang berizin wajib menerapkan prinsip mengenali pengguna."
+  },
+  {
+   "term": "Pengawasan lapas",
+   "def": "Lembaga pemasyarakatan diatur UU 22/2022. Petugas yang membantu peredaran narkotika dari dalam lapas dapat dipidana, dan pengendalian dari dalam sel menjadi tanggung jawab pimpinan lapas."
+  },
+  {
+   "term": "Pemberitahuan konsuler",
+   "def": "Warga negara asing yang ditahan, bila memintanya, berhak agar perwakilan konsuler negaranya diberi tahu tanpa ditunda. Hak ini berlaku juga bagi orang asing yang tidak punya kekebalan."
+  },
+  {
+   "term": "Bukti yang diperoleh secara tidak sah",
+   "def": "Keterangan yang diperoleh dengan paksaan atau tindakan yang melanggar hukum acara dapat dikesampingkan hakim, dan pelanggarannya harus dipertanggungjawabkan."
+  },
+  {
+   "term": "Perwalian dan agen pendaftar",
+   "def": "Di yurisdiksi kerahasiaan, perwalian dan perusahaan didaftarkan melalui agen. Data agen pendaftar sering menjadi pintu untuk menelusuri pemilik manfaat."
   }
  ],
  "references": [
@@ -20231,6 +24279,26 @@ window.VN_DATA = {
    "source": "Peraturan Kejaksaan tentang Manajemen Karier Pegawai (BN 2019 No. 1573)",
    "title": "Pola karier Kejaksaan",
    "note": "Pangkat dan jabatan, pola karier, serta mutasi dan promosi pegawai Kejaksaan."
+  },
+  {
+   "source": "UU 1/2015 jo. UU 8/2015 jo. UU 10/2016",
+   "title": "Pemilihan Gubernur, Bupati, dan Wali Kota",
+   "note": "Pilkada langsung, politik uang bagi pemberi dan penerima (Pasal 187A), dan penanganan tindak pidana pemilihan melalui Sentra Gakkumdu."
+  },
+  {
+   "source": "UU 22/2022",
+   "title": "Pemasyarakatan",
+   "note": "Penyelenggaraan lembaga pemasyarakatan, hak dan kewajiban narapidana, serta pengamanan."
+  },
+  {
+   "source": "Pedoman Jaksa Agung 18/2021",
+   "title": "Penyelesaian perkara penyalahgunaan narkotika",
+   "note": "Penyelesaian perkara penyalahgunaan narkotika melalui rehabilitasi dengan pendekatan keadilan restoratif sebagai pelaksanaan asas dominus litis jaksa."
+  },
+  {
+   "source": "UU 4/2023 dan POJK 27/2024",
+   "title": "Pengembangan dan Penguatan Sektor Keuangan; Aset Keuangan Digital",
+   "note": "Peralihan pengawasan aset kripto dari Bappebti ke OJK, dan kewajiban penyelenggara perdagangan aset kripto."
   }
  ]
 };

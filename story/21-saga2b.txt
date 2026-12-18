@@ -373,30 +373,32 @@ narrator: Kamu teringat Darsa, Supomo, Rusli, Hendra, Bupati. Semua tumbang satu
 > Baskara tertawa kecil. "Kita akan bertemu lagi, Pak {nama}. Dan saya selalu ingat kawan." Sambungan terputus. Di laci kantormu, berkas penyelidikan Wiratama tidak pernah dibuka lagi.
 ! Menyepakati batas penyidikan dengan pihak yang diduga terlibat adalah penyalahgunaan kewenangan dan menjadikan jaksa alat persaingan bisnis.
 
-=== 2406 | Dari Akar ke Batang
+=== 2406 | Serah Terima
 @place Kejari Tanjung Sela · Halaman Depan
 @time Tahun 6 · Bulan ke-3
 @bg office
 @echelon Kepala Kejaksaan Negeri · Jaksa Madya · Kejari Bukit Kemuning
 @jenjang kajari
-@focus Mutasi dan promosi, serah terima perkara kepada pejabat baru, dan pilihan karier.
-@note Bupati Hartawan Lubis divonis. SK datang: kamu menjadi Kepala Kejaksaan Negeri Bukit Kemuning dengan pangkat Jaksa Madya. Pelaksana tugas jarang didefinitifkan di kursi yang sama; Tanjung Sela menerima Kajari baru, dan semua perkara harus diserahterimakan dengan rapi. Lalu Endah Larasati, kini Kepala Kejaksaan Tinggi Nusa Karya, menelepon.
+@focus Mutasi dan promosi, serah terima perkara kepada pejabat baru, dan kerahasiaan berkas perkara.
+@note Bupati Hartawan Lubis divonis. SK datang: kamu menjadi Kepala Kejaksaan Negeri Bukit Kemuning dengan pangkat Jaksa Madya. Pelaksana tugas jarang didefinitifkan di kursi yang sama; Tanjung Sela menerima Kajari baru, dan semua perkara harus diserahterimakan dengan rapi sebelum kamu menyeberang ke kabupaten di punggung bukit.
 narrator [?bupati_tersangka]: Bupati Hartawan Lubis divonis sembilan tahun. Dermaga Pelabuhan Sela Jaya dibekukan. Di layar televisi kantor, Baskara Wiratama meresmikan pabrik baterai di provinsi lain, tersenyum ke kamera.
 narrator [?pasir_putih_pulih]: Di Pasir Putih, anak-anak bermain bola di atas tanah yang dulu dipatok merah.
 narrator [?snp_dpa]: Sungai Sela berwarna cokelat biasa lagi. Kolam pengendapan baru dijaga pemantau independen. Sarmin divonis atas pembunuhan Fajar. Nama Edmund Kael masih di daftar pencarian.
 narrator [?snp_dituntut]: Persidangan korporasi PT Sela Nikel Perkasa masih berjalan. Sarmin divonis atas pembunuhan Fajar. Nama Edmund Kael masih di daftar pencarian.
 wulan [?kael_dpo]: Nama Fajar dibersihkan, Pak. Di nisannya sekarang tertulis "Insinyur. Pelapor. Suami." Bukan "bunuh diri".
 andi: Pak Kajari Bukit Kemuning. Selamat. Kami siapkan tumpeng perpisahan. Bukan dari pengusaha, Pak, patungan staf.
-narrator: Di meja Kajari ada tumpukan berita acara serah terima: daftar perkara, barang bukti, tunggakan eksekusi, dan satu lemari besi berisi berkas Wiratama yang belum boleh dibuka siapa pun selain penyidiknya. Kamu menandatanganinya lembar demi lembar di depan Kajari baru.
-endah: (telepon) Saya Kajati Nusa Karya sekarang, {nama}. Pimpin Bukit Kemuning baik-baik setahun ini. Setelah itu saya butuh Asisten Tindak Pidana Khusus. Bank Karya. Ada debitur yang tidak pernah ada. Ribuan. Beberapa namanya akan kamu kenali.
-endah: Saya juga menerima surat bercap merpati. Isinya sama dengan yang kamu terima, kata demi kata: "Kamu sudah sampai batang. Batang lebih mudah ditebang daripada akar."
-? Ke mana kariermu melangkah?
-* [10 i+1 l+1 ->3101] Terima tawaran Endah. Setahun di Bukit Kemuning, lalu Kejati Nusa Karya sebagai Asisten Tindak Pidana Khusus.
-> Andi menangis lebih keras darimu di halaman Kejari Tanjung Sela. Setahun kemudian, SK promosi tiba di Bukit Kemuning, dan bus ke Bandar Karya berangkat pagi-pagi. Di tas, agenda Endah, bagan kepemilikan SNP, dan satu kata yang belum kamu pahami: Kanopi.
-! Mutasi dan promosi jaksa mengikuti kebutuhan organisasi serta pola tour of duty dan tour of area: pejabat berpindah satuan kerja agar tidak terikat jaringan lokal dan belajar menangani wilayah yang lebih luas.
-* [10 FIN:s2] Tetap di jalur kewilayahan. Bukit Kemuning baru kamu pimpin, dan pesisir Nusa Karya masih butuh penjaga.
-> Kamu menolak dengan sopan. Endah terdiam lama di telepon, lalu tertawa kecil. "Saya juga pernah menolak. Sekali. Jaga dirimu, Kajari."
-! Kepala Kejari memimpin penegakan hukum di wilayahnya. Pengabdian di daerah sama pentingnya dengan jabatan di tingkat yang lebih tinggi, meski SK mutasi tetap datang setiap beberapa tahun.
+narrator: Di meja Kajari ada tumpukan berita acara serah terima: daftar perkara, barang bukti, tunggakan eksekusi, dan satu lemari besi berisi berkas Wiratama yang belum boleh dibuka siapa pun selain penyidiknya. Kajari baru, Pak Sitompul, membaca daftar itu sambil mengernyit. Ia datang dari Kejari di pegunungan dan belum pernah melihat laut sedekat ini.
+narrator: Andi berbisik di sampingmu: "Pak, berkas Wiratama itu... kalau Kajari baru tidak paham, bisa tidur lima tahun di lemari. Bapak bawa salinannya saja. Siapa yang tahu?"
+? Bagaimana kamu menyerahkan jabatan dan perkara?
+* [10 i+2 l+2 +serah_terima_rapi] Serahkan seluruh perkara dengan berita acara, termasuk lemari besi yang disegel; tulis memo risiko untuk Kajari baru: kebocoran dari Kasi Intel, saksi yang perlu dilindungi, dan tenggat berkas Wiratama. Tolak usul Andi dengan halus.
+> Pak Sitompul membaca memo itu dua kali, lalu menyalami Andi. "Kalau begitu kamu yang jaga lemari ini. Kamu yang paling tahu isinya." Andi berdiri lebih tegak daripada biasanya.
+! Serah terima jabatan dituangkan dalam berita acara yang memuat perkara, barang bukti, dan tanggung jawab yang beralih. Berkas perkara bersifat rahasia dan hanya boleh dikuasai pejabat yang berwenang; pejabat lama menjamin kesinambungan lewat catatan resmi, bukan lewat salinan pribadi.
+* [5] Serahkan semuanya sesuai daftar. Kajari baru pasti tahu tugasnya.
+> Serah terima selesai dalam satu jam. Pak Sitompul meletakkan kunci lemari besi di laci, di bawah kalender meja. Andi menatap laci itu lama.
+! Serah terima yang lengkap secara administratif sudah memenuhi kewajiban. Catatan risiko akan membantu pejabat baru memahami perkara yang sensitif.
+* [1 i-4 +salinan_wiratama] Ikuti usul Andi. Bawa salinan berkas Wiratama ke Bukit Kemuning, untuk berjaga-jaga.
+> Salinan itu kamu masukkan ke kardus bertuliskan "Buku Pribadi". Tiga bulan kemudian, seseorang di Bukit Kemuning tahu persis apa isi kardus itu.
+! Membawa salinan berkas perkara yang tidak lagi menjadi wewenangmu melanggar kewajiban menjaga kerahasiaan dan dapat dijadikan alat untuk menyerangmu, bahkan bila niatnya baik.
 
 // ---------------------------------------------------------------------
 // ENDING SAGA II
@@ -426,11 +428,35 @@ epi narrator: Kamu ditemukan nelayan subuh-subuh, hidup, dengan luka yang membua
 epi dimas: Alya masih menunggu om-nya datang ke ulang tahunnya. Dari kursi roda pun boleh.
 epi endah: Perkara-perkaramu saya ambil alih. Saya janji, tidak satu pun yang hilang.
 
+@@ENDING mobil_pendopo | Mobil dari Pendopo | early
+Kamu menerima hibah dan amplop "operasional pengawalan" di minggu pertamamu sebagai Kajari. Setahun kemudian, amplop itu punya nomor perkara.
+epi narrator: Bupati terpilih membuka buku kas pendopo. Nama Kejari Bukit Kemuning tercatat di sana, dengan tanggal dan jumlah. Kamu dicopot dari jabatan dan diperiksa sebagai tersangka penerima gratifikasi.
+epi ningsih: Saya mencatatnya di buku batik saya, Pak, hari itu juga. Saya cuma tidak menyangka akan diminta membacakannya di persidangan.
+epi merpati: "Kursi Kajari pertamamu kamu jual murah. Kursi berikutnya tidak akan pernah ditawarkan."
+
+@@ENDING calon_dijebak | Calon yang Dijebak | early
+Kamu merekomendasikan pembatalan calon berdasarkan tangkapan layar. Pesannya menyebut Nomor 2; uangnya dari Nomor 1.
+epi narrator: Data transaksi yang terlambat tiba membuktikan Rangga Kusuma dijebak. Pembatalannya tidak bisa diulang, dan bupati terpilih tidak bisa dibatalkan oleh penyesalan seorang Kajari.
+epi rangga: Saya kembali jadi camat, Pak. Di kecamatan paling jauh. Kata orang, itu hadiah dari Ibu.
+epi narrator: Di ibu kota, sebuah lembaga kajian menulis laporan internal: "Uji coba Kemuning: berhasil. Aparat lokal mengikuti narasi pesan."
+
+@@ENDING kajari_viral | Kajari Viral | early
+Kamu merampas laptop seorang saksi di gerbang bandara tanpa dasar hukum. Video empat puluh detik itu menjadi akhir kariermu.
+epi narrator: Laptop itu dikembalikan keesokan harinya karena disita tanpa prosedur. Isinya sudah terhapus dari jarak jauh. Kamu dinonaktifkan selama pemeriksaan bidang pengawasan, dan perkara pilkada dilanjutkan Kajari pengganti tanpa bukti kunci.
+epi hadi: Saya tidak perlu membela klien saya, Pak. Anda sudah melakukannya untuk saya.
+epi aldo: Saya hampir menyerahkan semuanya waktu itu. Lalu Bapak berteriak.
+
 @@ENDING s2_akar_tunggang | Akar Tunggang | saga:s2 | I>=74 ?b_bw_baskara !baskara_deal #3:b_email_kael,b_reza_bocor,pasir_putih_pulih,kael_dpo,sarmin_mengaku,b_garda_sarmin
 Kamu menelusuri akar sampai ke tunggangnya: solar, sungai, tanah, dan bupati, semua bermuara pada satu inisial yang ternyata bukan notaris tua dari Waringin.
 epi narrator: Kamu memilih tetap di jalur kewilayahan: Bukit Kemuning, lalu kejari-kejari pesisir lainnya. Berkas Wiratama tidak pernah ditutup; ia menunggu di lemari besi Kejari Tanjung Sela dengan daftar inventaris dan nilai hash, dan setiap Kajari baru menandatangani serah terimanya.
 epi baskara: Akar yang terlalu dalam, Pak Kajari, akan menemukan batu. Tapi saya menghormati orang yang menggali.
 epi merpati: "Kamu menemukan BW yang benar. Sekarang tanyakan: mengapa setiap bupati yang jatuh membuat satu perusahaan berdiri lebih tinggi?"
+
+@@ENDING s2_kemuning_jernih | Kemuning yang Jernih | saga:s2 | I>=68 ?pilkada_bersih ?darmi_dimaafkan !baskara_deal
+Kamu memimpin Bukit Kemuning melewati pilkada yang hendak dijadikan ladang uji coba, dan seorang nenek pulang tanpa dipidana karena sembilan kilo brondolan.
+epi narrator: Kamu memilih tetap di jalur kewilayahan. Dari Bukit Kemuning, SK membawamu ke kabupaten-kabupaten lain yang menggelar pilkada, dan setiap kali kamu menyusun tim Sentra Gakkumdu dengan cara yang sama: periksa dulu siapa sepupu siapa.
+epi darmi: Cucu saya mau jadi jaksa, Nak. Saya bilang jangan. Dia tanya kenapa. Saya bilang, jaksa itu kerjanya berat. Tapi dia tetap mau.
+epi merpati: "Kamu menutup satu uji coba. Mereka sudah menyiapkan seratus kabupaten lain. Tanyakan: siapa yang membayar lembaga kajian itu?"
 
 @@ENDING s2_kajari_pesisir | Kajari Pesisir | saga:s2 | I>=58 !baskara_deal
 Kamu menjadi Kajari yang dikenal nelayan, korban mafia tanah, dan janda seorang insinyur. Kota pesisir itu lebih jujur sejak kamu datang.

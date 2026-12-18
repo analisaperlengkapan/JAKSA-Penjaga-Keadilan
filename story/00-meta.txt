@@ -105,6 +105,18 @@ Perampasan aset tanpa pemidanaan | Perampasan aset hasil kejahatan tanpa menungg
 Kerugian lingkungan dan kerugian negara | Dalam perkara korupsi, kerugian keuangan negara harus nyata dan pasti. Mahkamah Agung pernah mengoreksi perhitungan yang memasukkan kerusakan lingkungan ke dalam kerugian negara; pemulihan lingkungan ditempuh lewat hukum lingkungan, misalnya gugatan ganti rugi dan pemulihan.
 Pemeriksaan terhadap jaksa | Dahulu pemanggilan, pemeriksaan, penangkapan, dan penahanan jaksa memerlukan izin Jaksa Agung. Putusan MK 15/PUU-XXIII/2025 menyatakan syarat itu inkonstitusional bersyarat: izin tidak diperlukan bila jaksa tertangkap tangan atau disangka melakukan tindak pidana tertentu, antara lain tindak pidana khusus dan kejahatan terhadap keamanan negara.
 Pemalsuan dalam arbitrase investasi | Klaim investor yang dibangun di atas dokumen palsu atau suap dapat dinyatakan tidak dapat diterima. Negara harus membuktikan pemalsuan itu dengan bukti forensik yang kuat, misalnya tanda tangan yang dipindai atau diterakan dengan mesin.
+Pencurian ringan | Pasal 478 KUHP 2023: pencurian yang tidak dilakukan di dalam rumah atau pekarangan tertutup yang ada rumahnya, dengan nilai barang tidak lebih dari Rp500.000. Ancamannya jauh lebih ringan daripada pencurian dengan pemberatan.
+Pemaafan hakim | Pasal 54 ayat (2) KUHP 2023: karena ringannya perbuatan, keadaan pribadi pelaku, atau keadaan saat dan sesudah tindak pidana, hakim dapat tidak menjatuhkan pidana atau tindakan dengan mempertimbangkan keadilan dan kemanusiaan.
+Rencana tuntutan | Mekanisme internal Kejaksaan: untuk perkara tertentu, penuntut umum mengajukan rencana tuntutan kepada pimpinan secara berjenjang sebelum membacakan tuntutan di sidang. Rencana itu harus bertumpu pada fakta persidangan, bukan pesanan.
+Politik uang dalam pilkada | Pasal 187A UU 10/2016: setiap orang yang menjanjikan atau memberikan uang atau materi lain untuk memengaruhi pemilih dapat dipidana, begitu pula pemilih yang dengan sengaja menerimanya. Ditangani melalui Sentra Gakkumdu.
+Pemungutan suara ulang | Pemungutan suara yang diulang di tempat tertentu, antara lain atas putusan Mahkamah Konstitusi dalam perselisihan hasil, bila pelanggaran terbukti memengaruhi hasil.
+Rehabilitasi penyalah guna narkotika | Penyalah guna dan pecandu dapat ditempatkan di lembaga rehabilitasi medis dan sosial. Pedoman Jaksa Agung 18/2021 mengatur penyelesaian perkara penyalahgunaan narkotika melalui rehabilitasi dengan pendekatan keadilan restoratif, dengan syarat yang ketat.
+Penyerahan di bawah pengawasan | Teknik penyidikan khusus dalam UU Narkotika: penyidik membiarkan barang berpindah tangan di bawah pengawasan untuk mengungkap jaringan, tanpa membahayakan orang yang tidak bersalah.
+Aset kripto dan OJK | Sejak 10 Januari 2025, pengaturan dan pengawasan perdagangan aset kripto beralih dari Bappebti ke Otoritas Jasa Keuangan (UU 4/2023 dan POJK 27/2024). Pedagang berizin wajib menerapkan prinsip mengenali pengguna.
+Pengawasan lapas | Lembaga pemasyarakatan diatur UU 22/2022. Petugas yang membantu peredaran narkotika dari dalam lapas dapat dipidana, dan pengendalian dari dalam sel menjadi tanggung jawab pimpinan lapas.
+Pemberitahuan konsuler | Warga negara asing yang ditahan, bila memintanya, berhak agar perwakilan konsuler negaranya diberi tahu tanpa ditunda. Hak ini berlaku juga bagi orang asing yang tidak punya kekebalan.
+Bukti yang diperoleh secara tidak sah | Keterangan yang diperoleh dengan paksaan atau tindakan yang melanggar hukum acara dapat dikesampingkan hakim, dan pelanggarannya harus dipertanggungjawabkan.
+Perwalian dan agen pendaftar | Di yurisdiksi kerahasiaan, perwalian dan perusahaan didaftarkan melalui agen. Data agen pendaftar sering menjadi pintu untuk menelusuri pemilik manfaat.
 @@END
 
 @@REF
@@ -134,4 +146,8 @@ PER-006/A/JA/07/2017 sebagaimana diubah | Organisasi dan Tata Kerja Kejaksaan RI
 UU 30/2014 | Administrasi Pemerintahan | Pejabat yang bertindak berdasarkan mandat, seperti pelaksana tugas, tidak berwenang mengambil keputusan strategis yang mengubah organisasi, kepegawaian, atau anggaran.
 UU 20/2023 | Aparatur Sipil Negara | Manajemen ASN berbasis sistem merit, termasuk pengembangan karier, mutasi, dan promosi.
 Peraturan Kejaksaan tentang Manajemen Karier Pegawai (BN 2019 No. 1573) | Pola karier Kejaksaan | Pangkat dan jabatan, pola karier, serta mutasi dan promosi pegawai Kejaksaan.
+UU 1/2015 jo. UU 8/2015 jo. UU 10/2016 | Pemilihan Gubernur, Bupati, dan Wali Kota | Pilkada langsung, politik uang bagi pemberi dan penerima (Pasal 187A), dan penanganan tindak pidana pemilihan melalui Sentra Gakkumdu.
+UU 22/2022 | Pemasyarakatan | Penyelenggaraan lembaga pemasyarakatan, hak dan kewajiban narapidana, serta pengamanan.
+Pedoman Jaksa Agung 18/2021 | Penyelesaian perkara penyalahgunaan narkotika | Penyelesaian perkara penyalahgunaan narkotika melalui rehabilitasi dengan pendekatan keadilan restoratif sebagai pelaksanaan asas dominus litis jaksa.
+UU 4/2023 dan POJK 27/2024 | Pengembangan dan Penguatan Sektor Keuangan; Aset Keuangan Digital | Peralihan pengawasan aset kripto dari Bappebti ke OJK, dan kewajiban penyelenggara perdagangan aset kripto.
 @@END

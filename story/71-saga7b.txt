@@ -1,250 +1,246 @@
 // =====================================================================
-// SAGA VII · BENIH — bagian B (Akta 28, ending cepat Saga VII,
-// akhir final, dan epilog gabungan)
+// SAGA VII · BENIH — bagian B (Akta 30)
+// Istana Kaca: skor merah yang setengah benar, adik ipar Presiden, dan
+// racun yang dijual Kanopi sebelum menilai siapa yang meminumnya.
 // =====================================================================
 
+@@CAST
+bondan | Bondan Satria | BS | Adik ipar Presiden · mantan bendahara tim kampanye | Bendahara Kampanye | #b39f86 | short glasses | Bondan Satria, adik ipar Presiden. Mantan bendahara tim kampanye yang menyimpan setiap kuitansi dalam map plastik menurut tanggal.
+utami | Utami Rahayu | UR | Menteri Sekretaris Negara | Mensesneg | #b7a6b8 | hijab glasses | Utami Rahayu, Menteri Sekretaris Negara. Mengatur jadwal Presiden sampai hitungan menit, dan pintu Istana sampai hitungan engsel.
+@@END
+
 // ---------------------------------------------------------------------
-@@ACT 28 | Akar dan Kanopi | Dunia tanpa korupsi, atau dunia yang masih bisa mengoreksi dirinya | Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung
-@summary Hari pemungutan suara Konvensi. Saksi kunci di podium, penembak di balkon, Ketua Dewan Kanopi di ruang tunggu, dan pilihan terakhir tentang apa yang kamu wariskan.
+@@ACT 30 | Istana Kaca | Skor yang setengah benar dan saudara yang terlalu dekat | Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung
+@summary LUMEN menilai Presiden merah. Sebagian tuduhannya ternyata benar, dan kebenaran itu sengaja ditanam bertahun-tahun lalu, mulai dari sebuah kabupaten di punggung bukit.
 @jenjang ja
 // ---------------------------------------------------------------------
 
-@@CLUE b_kesaksian_pleno | Kesaksian di pleno | Di depan seratus delapan puluh delegasi, Penenun membuka perintah-perintah Ketua Dewan Kanopi dan asal-usul data LUMEN.
+@@CLUE b_kontrak_cakra | Kontrak Cakra Survei | PT Cakra Survei Nusantara menjual "Model Persuasi v2.1 · Nasional" kepada tim pemenangan Arifin–Hartono seharga tiga persen dari harga pasar. Penandatangannya bendahara kampanye, Bondan Satria.
+@@CLUE b_racun_kanopi | Racun yang dijual Kanopi | Corvin Futures membiayai PKDD, PKDD menguji model di Bukit Kemuning, lalu menjualnya murah kepada calon presiden. Data yang sama melatih LUMEN, yang kemudian menilai Presiden "merah" karena memakainya.
+@@CLUE b_benih_kemuning | Laporan Uji Coba Kemuning | Laporan internal PKDD: "Target tahap berikut: tim calon presiden yang paling bergantung pada data. Ketergantungan adalah pengaruh."
 
-@@LINK penenun | varga | Bersaksi melawan Ketua Dewan | ?b_kesaksian_pleno
+@@NODE cakra | PT Cakra Survei Nusantara | 5 | Penjual data kampanye (d/h PKDD) | ?b_kontrak_cakra
+@@NODE bondan | Bondan Satria | 5 | Bendahara kampanye, adik ipar Presiden | ?b_kontrak_cakra
+@@LINK pkdd | cakra | Berganti nama | ?b_kontrak_cakra
+@@LINK cakra | bondan | Kontrak "Model Persuasi v2.1" | ?b_kontrak_cakra
+@@LINK kilatdata_cermin | cakra | Sumber data model | ?b_kontrak_cakra
+@@LINK corvin | pkdd | Hibah riset tiga kali | ?b_racun_kanopi
+@@LINK lumen | bondan | Menilai Presiden "merah" atas data yang dijual Kanopi sendiri | ?b_racun_kanopi
 
-=== 7301 | Sidang Pleno
-@place Gedung Konvensi · Ruang Sidang Pleno
-@time Tahun 18 · Bulan ke-1 · 09.00
-@bg summit
-@focus Kesaksian di forum internasional, bukti yang terdokumentasi, dan keselamatan saksi.
-@route T>=95 -> 7351
-@note Seratus delapan puluh delegasi di ruang pleno. Sebelum pemungutan suara, Indonesia sebagai tuan rumah mendapat waktu dua puluh menit.
-narrator: Ruang pleno berbentuk setengah lingkaran, berlapis kayu jati dan kaca. Bendera seratus delapan puluh negara. Di kursi ketua, Dr. Ilse Varga merapikan berkas dengan tenang.
-narrator [?endah_berbalik]: Kamu naik ke podium, lalu mempersilakan seorang perempuan berkerudung abu-abu naik bersamamu. Ruang pleno hening. Varga berhenti merapikan berkas.
-penenun [?endah_berbalik]: Nama saya Endah Larasati. Delapan tahun lalu saya dinyatakan meninggal. Saya Penenun, pemegang kursi Asia Tenggara Dewan Kanopi. Saya mengundurkan diri dari komisi persiapan tadi pagi, dan saya melepaskan segala kekebalan saya. Saya di sini untuk bersaksi.
-narrator [!endah_berbalik]: Kamu naik ke podium sendirian, membawa dua puluh menit dan dua puluh tahun berkas. Di kursi ketua, Varga menatapmu seperti guru yang menunggu murid menjawab soal yang mustahil.
-? Bagaimana bukti disampaikan kepada Konvensi?
-* [10 i+3 l+3 ?endah_berbalik +b_kesaksian_pleno +pleno_bukti] Pandu kesaksian Endah dengan bukti terdokumentasi: arsip Weaver Trust dengan nilai hash, data operator ponsel Sumarni, hasil laboratorium infus Presiden, dan asal-usul data LUMEN, semua dengan rujukan berita acara.
-> Dua puluh menit menjadi lima puluh. Tak satu delegasi pun keluar ruangan. Ketika Endah selesai, delegasi negara kecil di barisan belakang berdiri dan bertepuk tangan, lalu satu baris lagi, lalu seluruh ruangan, kecuali kursi ketua.
-! Kesaksian yang dikuatkan bukti terdokumentasi memiliki bobot paling besar, di pengadilan maupun di forum internasional.
-* [8 i+2 l+2 !endah_berbalik +pleno_bukti] Sampaikan bukti yang dimiliki Indonesia secara ringkas dan terdokumentasi: kajian Pasal 9, rekaman Dewan, asal-usul data LUMEN, dan suap Corvin Futures.
-> Delegasi mendengarkan dengan serius. Tanpa saksi dari dalam Dewan, Varga menjawab dengan tenang: "Rekaman bisa dipotong, data bisa ditafsirkan." Tetapi beberapa delegasi mulai mencatat.
-! Bukti dokumen yang tersusun rapi tetap berbobot, walaupun kesaksian dari dalam akan sangat menguatkannya.
-* [3 i-1] Sampaikan pidato emosional tentang perjalananmu dari Waringin, tanpa banyak bukti.
-> Pidatomu menyentuh dan diunggah jutaan kali. Varga berterima kasih atas "kisah yang inspiratif", lalu melanjutkan agenda.
-! Kisah pribadi dapat menyentuh, tetapi keputusan hukum dan kebijakan membutuhkan bukti.
+=== 7301 | Setengah Benar
+@place Gedung Bundar · Ruang Analisis Data
+@time Tahun 18 · Bulan ke-12
+@bg agung
+@focus Skor algoritma sebagai petunjuk, bukan bukti; tenggat pidana pemilu yang singkat dan daluwarsa pidana data pribadi serta pencucian uang yang lebih panjang.
+@note Setelah menolak skor LUMEN di depan kamera, kamu memerintahkan tim memeriksa dasar tuduhannya. Bukan untuk membuktikan Presiden bersalah, melainkan untuk tahu apa yang sebenarnya dipegang Kanopi.
+@puzzle Kalau kamu memeriksa, LUMEN tampak benar. Kalau kamu diam, LUMEN juga tampak benar. Jalan mana yang tetap hukum?
+narrator: Di depan kamera kamu berkata yang menentukan bersalah adalah hakim, bukan angka. Di ruang analisis kamu memberi perintah lain: periksa apakah ada yang benar di balik angka itu. Hukum yang takut memeriksa dirinya sendiri tidak berhak menolak penilai mana pun.
+citra: Server cadangan Proyek Cermin yang kita sita dulu, Pak. Ada folder pembeli. Satu nama: PT Cakra Survei Nusantara. Paket "Model Persuasi v2.1, Nasional". Klien: Tim Pemenangan Arifin–Hartono.
+citra: Harganya aneh. Tiga persen dari harga pasar. Seperti dijual rugi. Atau seperti umpan.
+maya: Penandatangan kontraknya bendahara tim kampanye, Pak. Bondan Satria. Adik ipar Presiden.
+narrator [?b_pkdd_kemuning]: Model Persuasi v2.1. Kamu membuka arsip lama dari Bukit Kemuning yang dulu kamu kirim berjenjang: invoice PKDD, "Model Persuasi v0.3, Uji Coba Kabupaten". Dua belas tahun di antara keduanya, dan satu pemilu nasional.
+narrator [!b_pkdd_kemuning]: Ningsih Paramitha, kini Kajari di kabupaten lain, mengirim satu berkas yang hampir hilang di gudang arsip Bukit Kemuning: invoice sebuah lembaga kajian, "Model Persuasi v0.3, Uji Coba Kabupaten". Debunya ikut terfoto.
+maya: Masalah hukumnya, Pak: tindak pidana pemilunya sudah lama lewat tenggat. Tapi pemrosesan data pribadi tanpa hak dan pencucian uangnya belum daluwarsa.
+narrator: Di luar pagar Gedung Bundar, demonstran membawa poster Presiden yang disiram cat merah. Di Jenewa, Kanopi menunggu langkahmu.
+? Apa yang kamu lakukan dengan temuan ini?
+* [10 i+3 l+2 +istana_diselidiki +b_kontrak_cakra] Buka penyelidikan resmi atas dugaan pelanggaran pelindungan data pribadi dan pencucian uang dalam pembelian data kampanye, tanpa pengecualian bagi keluarga siapa pun. Beri tahu Presiden secara tertulis bahwa penyelidikan dimulai, tanpa membicarakan substansinya.
+> Surat balasan dari Istana tiba dalam satu jam, ditulis tangan dengan pensil: "Lanjutkan. Saya tidak akan menelepon Anda soal ini. A.D." Kamu menyimpannya di laci, di samping agenda Endah.
+! Penyelidikan didasarkan pada bukti yang sah, bukan pada skor algoritma, dan justru karena itu penyelidikan harus dibuka ketika buktinya ada. Laporan pelanggaran pemilu punya tenggat yang sangat singkat, tetapi pelanggaran pelindungan data pribadi (UU 27/2022) dan pencucian uang (UU 8/2010) memiliki daluwarsa penuntutan yang lebih panjang.
+* [4 i-1 +istana_ditunda +b_kontrak_cakra ->7352] Tunda penyelidikan sampai pemungutan suara Konvensi selesai, supaya temuan ini tidak dipakai Kanopi.
+> Kamu mengunci berkas itu di lemari besi. Dua hari kemudian, ponsel Maya berdering pukul tiga pagi: "Pak, Jenewa. Mereka punya berkasnya. Semuanya."
+! Menunda penyelidikan karena pertimbangan politik, sekalipun untuk melindungi negara, membuat penegakan hukum tunduk pada kalender di luar hukum. Dan pihak lawan sering memegang salinan yang sama.
+* [0 i-15 END:skor_dikubur] Kubur temuan itu. LUMEN tidak boleh terbukti benar, apa pun yang terjadi.
+> Server cadangan itu kembali ke gudang barang bukti dengan segel baru. Folder pembeli tidak pernah dibuka lagi. Sampai Jenewa membukanya untukmu.
+! Menyembunyikan dugaan tindak pidana untuk melindungi pejabat, apa pun alasannya, adalah penyalahgunaan kewenangan dan perintangan proses hukum.
 
-=== 7351 | Balkon Timur
+=== 7352 | Bocoran dari Jenewa
 @branch 7301
-@next 7302
-@place Gedung Konvensi · Ruang Sidang Pleno
-@time Tahun 18 · Bulan ke-1 · 10.12
+@next 7304
+@place Gedung Bundar · Ruang Jaksa Agung
+@time Tahun 18 · Bulan ke-12 · 03.10
 @bg crisis
-@focus Pengamanan saksi dan pejabat di bawah serangan, dan disiplin di saat paling genting.
-@note Ancaman terhadapmu telah mencapai puncaknya. Saat kamu turun dari podium, seorang petugas keamanan melihat kilatan di balkon timur.
-narrator: Kilatan kecil di balkon timur. Teriakan petugas pengamanan. Lalu suara yang tidak pernah kamu dengar di ruang sidang mana pun: letusan yang memantul di dinding kayu jati.
-narrator [?endah_berbalik]: Penembak itu membidik Endah, yang masih berdiri di dekat podium dengan agenda kecil di tangan.
-narrator [!endah_berbalik]: Penembak itu membidikmu. Peluru pertama memecahkan gelas air di podium, sejengkal dari tanganmu.
+@focus Krisis kepercayaan publik, mengakui kekeliruan, dan pertanggungjawaban pimpinan lembaga.
+@note Varga membocorkan berkas Bondan kepada media dunia dengan judul yang sama di dua puluh bahasa: "Jaksa Agung Indonesia Menyembunyikan Kejahatan Keluarga Presiden." Pemungutan suara tinggal tiga minggu.
+narrator: Pukul tiga pagi, ruanganmu terang seperti siang. Di layar, berita dari Jenewa diputar berulang: kontrak Cakra Survei, tanda tangan Bondan, dan foto lemari besi Gedung Bundar yang entah bagaimana sudah ada di tangan mereka.
+varga: (dalam siaran pers) Kami tidak menuduh siapa pun. Kami hanya menunjukkan bahwa institusi nasional tidak mampu memeriksa pemimpinnya sendiri. Itulah sebabnya dunia membutuhkan Pasal 9.
+maya: Ada yang memotret lemari besi kita, Pak. Dari dalam. Dan dua puluh negara yang kemarin mendukung kajian kita sekarang menunggu jawaban.
+narrator: Ponselmu berdering. Presiden. Kamu belum mengangkatnya.
+? Apa yang kamu lakukan pagi ini?
+* [8 i+2 l+1 +istana_diselidiki +bondan_tersangka +presiden_saksi +penundaan_diakui ->7304] Akui di depan publik bahwa penundaan itu keliru dan menjadi tanggung jawabmu. Buka penyelidikan hari ini, umumkan status hukum secara faktual, tetapkan Bondan tersangka bila buktinya cukup, minta Presiden hadir sebagai saksi, dan perintahkan pemeriksaan kebocoran dari dalam Gedung Bundar.
+> Konferensi persmu pukul tujuh pagi berlangsung enam menit. Kalimat pertamanya: "Saya menunda, dan saya keliru." Bondan ditetapkan tersangka pukul sepuluh. Presiden diperiksa sebagai saksi dua hari kemudian. Di Jenewa, Varga kehilangan satu kalimat favoritnya.
+! Pimpinan lembaga yang mengakui kekeliruan dan segera memperbaikinya melalui proses hukum menjaga kepercayaan pada institusi. Kebocoran dokumen dari dalam lembaga harus diperiksa sebagai pelanggaran.
+* [2 i-8 END:kaca_pecah] Bantah semuanya. Katakan dokumen itu palsu dan buatan asing.
+> Bantahanmu disiarkan pukul tujuh. Pukul sembilan, Bondan Satria datang sendiri ke Gedung Bundar membawa map plastiknya dan berkata kepada wartawan di lobi: "Dokumennya asli. Saya yang tanda tangan."
+! Membantah dokumen yang asli untuk melindungi pejabat adalah kebohongan publik yang meruntuhkan kepercayaan, dan dapat menjadi perintangan proses hukum.
+* [5 END:jaksa_agung_mundur] Mundur dari jabatan Jaksa Agung. Biar penggantimu memulai penyelidikan tanpa bayang-bayang penundaanmu.
+> Surat pengunduran dirimu satu halaman. Kamu menulisnya sendiri, dengan tangan, seperti Endah menulis di agenda kecilnya.
+! Pengunduran diri adalah bentuk pertanggungjawaban yang terhormat, tetapi menyerahkan perkara di tengah krisis juga berarti meninggalkan pertempuran yang paling kamu pahami.
+
+=== 7302 | Adik Ipar
+@place Gedung Bundar · Ruang Pemeriksaan Lantai 3
+@time Tahun 18 · Bulan ke-12
+@bg agung
+@focus Penetapan tersangka terhadap keluarga pejabat tertinggi, saksi pelaku yang bekerja sama, dan pemeriksaan Presiden sebagai saksi.
+@note Bondan Satria diperiksa sebagai saksi selama sembilan jam. Ia datang tanpa pengacara terkenal dan, di akhir pemeriksaan, meminta bertemu Jaksa Agung.
+narrator: Bondan Satria berumur lima puluh dua, berkemeja batik lengan pendek, dan membawa map plastik berisi kuitansi yang disusun menurut tanggal. Ia tidak tampak seperti orang yang menyimpan rahasia negara. Ia tampak seperti bendahara arisan RT.
+bondan: Mas Arifin tidak tahu, Pak. Saya yang pegang uang. Konsultannya datang sendiri, menawarkan "model" yang murahnya tidak masuk akal. Katanya disubsidi hibah riset dari luar negeri. Saya kira itu rezeki.
+bondan: Saya baru tahu datanya curian waktu Bapak membongkar Proyek Cermin. Enam tahun saya diam. Setiap malam saya menunggu dipanggil.
+narrator: Di map plastiknya, satu kuitansi bercap PT Cakra Survei Nusantara. Di bawah logo, tulisan kecil: "d/h Pusat Kajian Demokrasi Digital".
+maya: Bondan minta status saksi pelaku yang bekerja sama, Pak. Dan Istana menanyakan apakah Presiden akan diperiksa.
+utami: (telepon) Pak Jaksa Agung, Presiden bertanya kapan beliau perlu datang. Tapi saya pribadi minta Bapak menimbang: tiga minggu lagi pemungutan suara Konvensi. Bisakah kita bicara di Istana malam ini? Lewat pintu samping saja.
+? Bagaimana kamu menangani Bondan dan Presiden?
+* [10 i+3 l+2 +bondan_tersangka +presiden_saksi] Tetapkan Bondan tersangka berdasarkan bukti. Kerja samanya dipertimbangkan sesuai syarat saksi pelaku: bukan pelaku utama dan membantu mengungkap pelaku lain. Jadwalkan pemeriksaan Presiden sebagai saksi melalui surat resmi, dan tolak pertemuan lewat pintu samping dengan sopan.
+> Bondan menandatangani berita acara dengan tangan gemetar dan berkata terima kasih, entah untuk apa. Dua jam kemudian, surat dari Istana tiba: Presiden akan datang ke Gedung Bundar, Senin pukul sembilan, "seperti saksi lain".
+! Tidak ada pengecualian hukum acara bagi keluarga pejabat. Saksi pelaku yang bekerja sama dapat memperoleh perlakuan khusus bila memenuhi syarat dan bukan pelaku utama. Presiden dapat dimintai keterangan sebagai saksi; pemeriksaan yang tercatat dan terbuka secara prosedur menjaga kepercayaan publik.
+* [5 +bondan_tersangka] Tetapkan Bondan tersangka. Presiden tidak perlu diperiksa; ia sudah menulis bahwa ia tidak tahu.
+> Bondan ditahan. Media bertanya mengapa Presiden tidak diperiksa, dan pertanyaan itu menjadi judul utama di Jenewa: "Jaksa Agung Melindungi Atasannya."
+! Keterangan Presiden sebagai saksi relevan karena ia penanggung jawab pasangan calon. Tidak memeriksanya melemahkan keyakinan bahwa hukum berlaku sama bagi semua.
+* [1 i-4 ->7351] Datang ke Istana malam ini lewat pintu samping. Ada hal yang lebih baik dibicarakan tanpa berita acara.
+> Mobilmu masuk lewat gerbang belakang Istana pukul sebelas malam. Lampu di ruang kerja Menteri Sekretaris Negara masih menyala.
+! Pertemuan tertutup antara penegak hukum dan pihak yang terkait perkara, di luar prosedur, menimbulkan kecurigaan intervensi dan dapat merusak perkara.
+
+=== 7351 | Pintu Samping
+@branch 7302
+@next 7303
+@place Istana Negara · Ruang Kerja Mensesneg
+@time Tahun 18 · Bulan ke-12 · 23.10
+@bg palace
+@focus Tawaran kewenangan sebagai imbalan penundaan; batas hubungan Jaksa Agung dengan Presiden.
+@note Menteri Sekretaris Negara menerimamu tanpa notulis. Di mejanya, draf Peraturan Presiden yang belum bernomor.
+narrator: Ruang kerja Mensesneg berbau kertas baru dan teh melati yang sudah dingin. Presiden tidak ada. Hanya Utami Rahayu dan sebuah map biru tanpa nomor.
+utami: Presiden tidak tahu saya mengundang Bapak. Dengar dulu. Tunda pemeriksaan Bondan sampai Konvensi selesai. Tiga minggu saja. Sebagai gantinya, draf ini: Peraturan Presiden tentang kewenangan khusus Jaksa Agung untuk memberantas jaringan asing. Tanpa batas waktu.
+utami: Bapak bisa menghabisi sisa Kanopi dengan ini. Bukankah itu yang Bapak mau sejak Waringin?
+narrator: Draf itu rapi. Pasal 4-nya memberi Jaksa Agung wewenang memblokir rekening dan menyadap "tanpa persetujuan pengadilan dalam keadaan mendesak". Keadaan mendesak tidak didefinisikan.
+? Apa jawabanmu?
+* [8 i+2 l+1 +presiden_saksi +pintu_samping_dicatat ->7303] Tolak penundaan dan draf itu. Buat catatan tertulis tentang pertemuan malam ini dan lampirkan ke berkas; minta Presiden hadir sebagai saksi seperti warga lain.
+> Utami menatapmu lama, lalu memasukkan draf itu ke mesin penghancur kertas sendiri. "Presiden bilang Bapak akan menjawab begitu. Saya kalah taruhan." Catatanmu tentang malam ini panjangnya satu halaman, termasuk soal teh melati yang dingin.
+! Pertemuan yang terlanjur terjadi harus didokumentasikan agar tidak menjadi celah intervensi. Kewenangan penegakan hukum tanpa pengawasan pengadilan bertentangan dengan negara hukum, sekalipun ditawarkan untuk tujuan baik.
+* [3 i-3 +istana_ditunda ->7352] Setujui penundaan tiga minggu, tetapi tolak draf kewenangan khusus itu.
+> Kamu pulang pukul satu dini hari. Pukul tiga, ponsel Maya berdering: "Pak, Jenewa."
+! Menunda pemeriksaan atas permintaan pihak terkait perkara tetap merupakan intervensi, meski tawaran imbalannya ditolak.
+* [0 i-15 END:istana_berutang] Setujui penundaan dan terima draf kewenangan khusus. Kanopi harus dihabisi.
+> Utami menyodorkan pena. Kamu tidak perlu menandatangani apa pun; Presiden yang akan menandatangani. Kamu hanya perlu mengangguk.
+! Menukar penundaan perkara dengan kewenangan tanpa batas adalah penyalahgunaan jabatan ganda: merintangi proses hukum dan menerima kekuasaan di luar pengawasan.
+
+=== 7303 | Saksi Nomor Satu
+@place Gedung Bundar · Ruang Pemeriksaan Lantai 3
+@time Tahun 18 · Bulan ke-12
+@bg agung
+@focus Pemeriksaan Presiden sebagai saksi; tanggung jawab hukum dan tanggung jawab politik; jalur konstitusional pemberhentian (Pasal 7A dan 7B UUD 1945).
+@note Senin pukul sembilan, Presiden Arifin Dirgantara datang ke Gedung Bundar sebagai saksi. Tanpa iring-iringan panjang. Ruang pemeriksaannya sama dengan yang dipakai Bondan.
+narrator [?presiden_saksi]: Presiden turun dari mobil tanpa sirene, membawa pensil di saku jas, dan menolak lift khusus. Ia naik tangga ke lantai tiga seperti dosen yang terlambat masuk kelas.
+narrator [!presiden_saksi]: Kamu tidak memanggilnya. Presiden datang sendiri, membawa surat permintaan untuk diperiksa. "Kalau Jaksa Agung tidak memanggil saya, rakyat akan mengira saya yang melarangnya."
+arifin: Saya menandatangani laporan dana kampanye, termasuk baris "jasa survei dan analisis". Saya tidak membaca rinciannya. Itu kesalahan saya. Apakah itu kejahatan, Bapak yang menentukan, bukan saya, dan bukan mesin di Jenewa.
+arifin: Satu pertanyaan, di luar berita acara. Haruskah saya mundur? Kalau saya mundur, LUMEN kehilangan sasarannya, dan Konvensi kehilangan alasannya.
+? Bagaimana pemeriksaan Presiden dijalankan?
+* [10 i+2 l+1 +presiden_diperiksa] Seperti saksi lain: pertanyaan yang sama, berita acara lengkap, penasihat hukum bila ia mau, dan pengumuman hanya tentang fakta pemeriksaannya, bukan isi keterangannya.
+> Pemeriksaan berlangsung lima jam. Presiden membaca ulang berita acaranya dua kali, mengoreksi satu ejaan, lalu menandatanganinya dengan pensil sebelum diminta memakai pulpen.
+! Pemeriksaan saksi, siapa pun dia, mengikuti hukum acara yang sama. Isi keterangan saksi tidak diumumkan agar tidak mengganggu penyidikan.
+* [5 +presiden_diperiksa] Periksa singkat, satu jam cukup, demi menghormati jabatannya.
+> Pemeriksaan selesai dalam satu jam. Pengacara Bondan kelak memakai durasi itu di persidangan: "Klien saya diperiksa sembilan jam. Presiden satu jam."
+! Penghormatan kepada jabatan tidak boleh mengurangi kelengkapan pemeriksaan. Perbedaan perlakuan akan dipakai untuk meragukan objektivitas perkara.
+* [2 i-3] Siapkan ruang khusus di lantai pimpinan dan biarkan staf Istana menyusun draf jawabannya.
+> Berita acara itu rapi sekali. Terlalu rapi. Ketika dibacakan di persidangan Bondan, hakim bertanya siapa yang mengetiknya.
+! Keterangan saksi harus diberikan sendiri dan dicatat penyidik, bukan disusun pihak lain.
+? Apa jawabanmu atas pertanyaan Presiden di luar berita acara?
+* [10 i+3 l+3 +presiden_bertahan] Keputusan mundur adalah urusan politik dan nuraninya, bukan nasihat jaksa. Secara hukum, bukti saat ini menempatkannya sebagai saksi; bila kelak ada bukti tindak pidana, UUD menyediakan jalurnya: DPR, Mahkamah Konstitusi, lalu MPR. Mundur karena skor mesin justru membenarkan Pasal 9.
+> Presiden memutar pensil di jarinya, lalu tersenyum. "Hukum yang tidak bisa dikoreksi bukan hukum. Dan Presiden yang lari dari koreksi bukan Presiden." Ia berdiri dan menyalamimu seperti dosen menyalami mahasiswa yang lulus ujian.
+! Pemberhentian Presiden dalam masa jabatan hanya dapat dilakukan melalui jalur Pasal 7A dan 7B UUD 1945: usul DPR, pemeriksaan Mahkamah Konstitusi, dan keputusan MPR. Jaksa tidak memberi nasihat politik, tetapi dapat menjelaskan kerangka hukumnya.
+* [4 +presiden_bertahan] Tidak menjawab. Jaksa tidak memberi nasihat politik kepada saksi.
+> Presiden mengangguk, seolah jawaban itu sudah cukup. Ia keluar tanpa berkata apa pun lagi, dan seminggu kemudian masih menjabat.
+! Menahan diri dari nasihat politik itu benar, tetapi menjelaskan kerangka hukum konstitusional tidak sama dengan nasihat politik.
+* [0 i-8 END:istana_kosong] Sarankan ia mundur. Demi Konvensi. Negara lebih besar dari satu orang.
+> Presiden menatapmu lama. "Jadi Jaksa Agung saya juga percaya pada angka itu." Ia mengumumkan pengunduran dirinya tiga hari kemudian.
+! Jaksa yang menyarankan pejabat mundur atas dasar skor algoritma, bukan bukti, meninggalkan asas praduga tak bersalah dan mencampuri ranah politik di luar kewenangannya.
+
+=== 7304 | Hibah Riset
+@place Gedung Bundar · Ruang Gelar Perkara
+@time Tahun 19 · Bulan ke-1
+@bg agung
+@focus Penelusuran aliran dana lintas negara, korporasi sebagai pelaku, dan konflik kepentingan sebuah sistem penilai.
+@note Aliran dana PKDD dan Cakra Survei dipetakan bersama PPATK. Benangnya membentang dari sebuah kabupaten di punggung bukit sampai Jenewa.
+@puzzle Cocokkan tanggalnya: hibah riset, uji coba Kemuning, kontrak kampanye, data latih LUMEN, dan skor merah.
+@route ?b_pkdd_kemuning -> 7353
+ratna: Hibah riset untuk PKDD datang tiga kali, Pak. Tahun kelima, keenam, dan kesebelas. Pengirimnya Corvin Futures Foundation, Saint Corvin.
+citra: PKDD berganti nama menjadi Cakra Survei setahun sebelum pemilu. Data yang mereka jual ke tim kampanye berasal dari Proyek Cermin. Data yang sama kemudian dipakai melatih LUMEN.
+narrator: Kamu menyusun garis waktu di papan tulis dengan spidol yang hampir habis. Tahun keenam: uji coba di Bukit Kemuning. Tahun kesebelas: model nasional dijual murah kepada calon presiden. Tahun kedelapan belas: mesin yang dilatih dengan data itu menilai sang Presiden merah karena memakai data itu.
+maya: Mereka menjual racun, Pak. Lalu menilai siapa yang meminumnya.
+narrator [?b_garda_corvin]: Di ujung papan, kamu menempelkan memo lama dari Kejati Nusa Karya: akun nominee Saint Corvin yang membayar api, menara, dan bom. Rekening Corvin Futures ada di bank yang sama, dua nomor dari akun itu.
+narrator [?penundaan_diakui]: Tidak ada yang menyebut tiga minggu yang hilang. Semua orang di ruangan itu bekerja seperti ingin menebusnya.
+? Bagaimana temuan ini dipakai?
+* [10 i+3 l+3 +b_racun_kanopi +korporasi_cakra] Tetapkan PT Cakra Survei Nusantara sebagai tersangka korporasi atas pencucian uang dan pelanggaran pelindungan data pribadi; ajukan bantuan timbal balik kepada negara-negara tim penyidikan bersama atas Corvin Futures; dan siapkan ringkasan bukti yang sah untuk disampaikan pemerintah kepada Konvensi sebagai bukti konflik kepentingan LUMEN.
+> Ringkasan bukti itu sebelas halaman, setiap halaman bernomor berita acara. Boni membacanya di pesawat menuju pertemuan delegasi dan menelepon dari ketinggian sepuluh ribu meter: "Menarik. Sangat menarik. Ini yang mereka takutkan."
+! Korporasi dapat dimintai pertanggungjawaban pidana atas pencucian uang dan pelanggaran pelindungan data pribadi. Bukti yang diperoleh secara sah dapat disampaikan pemerintah dalam perundingan internasional tanpa membuka bagian yang masih dirahasiakan.
+* [5 +b_racun_kanopi] Fokus pada Bondan dan Cakra Survei. Corvin Futures urusan tim penyidikan bersama.
+> Berkas Cakra rapi. Corvin Futures tetap menjadi catatan kaki, dan di Jenewa, catatan kaki tidak pernah dibaca.
+! Penanganan pelaku dalam negeri sudah tepat, tetapi bukti keterlibatan pihak asing semestinya diteruskan melalui kerja sama internasional yang sudah tersedia.
+* [1 i-3] Umumkan seluruh garis waktu ke media malam ini, sebelum berkasnya lengkap.
+> Garis waktu itu menjadi tagar dalam satu jam dan teori konspirasi dalam dua jam. Corvin Futures menyebutnya "fantasi negara yang panik", dan sebagian delegasi percaya.
+! Membuka bukti sebelum berkas lengkap merusak penyidikan dan membuat temuan yang sah tampak seperti propaganda.
+
+=== 7353 | Saksi dari Bukit Kemuning
+@branch 7304
+@next 7305
+@place Gedung Bundar · Ruang Saksi
+@time Tahun 19 · Bulan ke-1
+@bg agung
+@focus Saksi lama untuk perkara baru; saksi pelaku dan perlindungan LPSK; membuktikan niat jangka panjang.
+@note Arsip Bukit Kemuning membawa dua nama kembali ke mejamu: analis yang dulu membuat model uji coba, dan calon bupati yang hendak dijebak dengannya.
+narrator [?aldo_saksi]: Aldo Wirasena datang sendiri. Rambutnya mulai beruban. "Dua belas tahun lalu di gerbang empat Bapak tidak merampas laptop saya," katanya. "Sejak itu saya menyimpan semuanya, menunggu ditanya lagi."
+narrator [!aldo_saksi]: Aldo Wirasena datang dengan surat panggilan dan pengacara. Ia baru mau bicara setelah melihat kolom "Tekanan efektif" yang dulu ia buat, dicetak ulang di depan matanya.
+rangga [?pilkada_bersih]: Saya sudah dua periode jadi bupati, Pak, lalu pensiun jadi petani kopi. Saya kira perkara amplop digital itu sudah selesai. Ternyata itu baru gladi bersih.
+rangga [!pilkada_bersih]: Saya kalah di pilkada itu, Pak. Bertahun-tahun saya kira saya kalah karena kurang uang. Ternyata saya kalah karena jadi kelinci percobaan.
+aldo: Laporan akhir uji coba Kemuning, Pak. Halaman terakhir ditulis direktur PKDD sendiri: "Target tahap berikut: tim calon presiden yang paling bergantung pada data. Ketergantungan adalah pengaruh."
+narrator: Ketergantungan adalah pengaruh. Kanopi tidak membeli Presiden. Kanopi membuatnya berutang, lalu menunggu tujuh tahun untuk menagih.
+? Bagaimana kesaksian Aldo diperlakukan?
+* [10 i+2 l+2 +b_benih_kemuning +aldo_dilindungi] Periksa Aldo sebagai saksi pelaku yang bekerja sama: perannya tetap dinilai, keterangannya diuji dengan dokumen, dan LPSK diminta memberi perlindungan. Laporan uji coba disita dengan berita acara dan dimasukkan ke ringkasan bukti untuk Konvensi.
+> Aldo menandatangani berita acara dan menolak minum kopi yang ditawarkan. "Saya sudah dua belas tahun tidak tidur nyenyak, Pak. Kopi tidak akan mengubah apa-apa." Rangga mengantarnya sampai lobi.
+! Saksi pelaku yang bekerja sama dapat dilindungi dan memperoleh keringanan, tetapi perannya tetap dinilai. Dokumen yang menunjukkan perencanaan jangka panjang menguatkan unsur kesengajaan.
+* [5 +b_benih_kemuning] Ambil laporannya saja. Aldo tidak perlu status khusus.
+> Laporan itu masuk berkas. Aldo pulang tanpa perlindungan, dan malam itu mengganti nomor ponselnya tiga kali.
+! Saksi yang menyerahkan bukti melawan jaringan berbahaya membutuhkan perlindungan agar kesaksiannya dapat dihadirkan di persidangan.
+
+=== 7305 | Konferensi Pers di Lantai Dasar
+@place Gedung Bundar · Lobi Utama
+@time Tahun 19 · Bulan ke-1
+@bg agung
+@focus Keterbukaan informasi perkara, asas praduga tak bersalah, dan menjawab penilai asing dengan bukti yang sah.
+@note Sepuluh hari sebelum pemungutan suara Konvensi. Dunia menunggu Indonesia: apakah institusi nasional mampu memeriksa pemimpinnya sendiri?
+narrator: Lobi Gedung Bundar penuh kamera dari tiga puluh negara. Di barisan depan, wartawan dari Jenewa yang dua minggu lalu menulis bahwa Indonesia tidak mampu memeriksa Presidennya.
+narrator [?presiden_bertahan]: Presiden masih menjabat. Di Istana, ia memimpin rapat kabinet seperti biasa, dengan pensil di saku.
+narrator [?korporasi_cakra]: PT Cakra Survei Nusantara sudah berstatus tersangka korporasi. Direksinya dicegah ke luar negeri.
+nadia: Pertanyaan saya sederhana, Pak Jaksa Agung. Kenapa kami harus percaya kejaksaan, bukan LUMEN?
+? Apa yang kamu umumkan?
+* [10 i+3 l+3 +istana_kaca] Fakta hukum saja: Bondan dan Cakra Survei berstatus tersangka, Presiden diperiksa sebagai saksi, dan bukti sah menunjukkan data yang dipakai LUMEN dijual oleh jaringan yang membangun LUMEN. Tidak ada yang dinyatakan bersalah sebelum pengadilan. "Bedanya kami dengan mesin itu: kami bisa digugat, diuji, dan dikoreksi."
+> Kalimat terakhir itu dikutip di dua puluh bahasa. Dua hari kemudian, enam negara yang ragu menyatakan mendukung usulan perubahan Pasal 9. Di Jenewa, LUMEN memperbarui skor Presiden Indonesia menjadi kuning, dan tidak ada yang peduli lagi.
+! Penuntut umum dapat menyampaikan informasi perkara kepada publik sebatas tidak mengganggu penyidikan dan menghormati praduga tak bersalah. Akuntabilitas lembaga terletak pada kesediaannya diuji di pengadilan.
+* [5] Umumkan status Bondan saja. Bukti tentang Corvin disimpan untuk persidangan.
+> Pengumuman itu jujur dan singkat. Di Jenewa, berita tentang adik ipar Presiden menjadi bukti bagi kedua pihak: Indonesia mampu memeriksa keluarga Presiden, atau Indonesia memang korup.
+! Menyimpan bukti untuk persidangan dapat dibenarkan, tetapi fakta yang sudah sah dan relevan bagi kepentingan publik dapat disampaikan tanpa mengganggu perkara.
+* [1 i-4] Biarkan Presiden yang mengumumkan, dengan pidato tentang pengkhianatan asing.
+> Pidato Presiden berapi-api dan disambut tepuk tangan di dalam negeri. Di luar negeri, pidato itu dikutip sebagai contoh "negara yang menyalahkan pihak asing atas korupsinya sendiri".
+! Informasi perkara disampaikan penegak hukum secara faktual. Menyerahkannya kepada pejabat yang perkaranya sedang diperiksa mengaburkan independensi.
+
+=== 7306 | Malam Sebelum Pemungutan Suara
+@place Masjid Kecil · Belakang Gedung Konvensi
+@time Tahun 19 · Bulan ke-1 · 23.00
+@bg night
+@focus Pelaku yang berbalik: kebenaran sebagai kunci, perlindungan, dan pertanggungjawaban yang tetap berjalan.
+@note Malam sebelum pemungutan suara, Endah memintamu bertemu di sebuah masjid kecil di belakang gedung Konvensi. Kamu membawa berkas Sumarni.
+narrator: Masjid kecil itu sepi, hanya seorang marbot yang menyapu teras. Endah duduk di serambi dengan mukena abu-abu, agenda kecilnya di pangkuan. Ia tampak lebih tua dari sepuluh tahun lalu. Ia tampak sangat lelah.
+penenun [?istana_kaca]: Aku melihat konferensi persmu. Kamu memeriksa Presidenmu sendiri sepuluh hari sebelum pemungutan suara. Varga bersumpah tidak ada jaksa di dunia yang berani melakukannya. Aku juga dulu percaya itu.
+penenun: Besok semuanya selesai, {nama}. Atau dimulai. Aku hanya ingin melihatmu sekali lagi, sebelum dunia berubah.
+narrator [?b_ponsel_lokasi]: Kamu meletakkan berkas di antara kalian: foto Sumarni, pesan "pindahkan mobil saya", dan data operator.
+you [?b_ponsel_lokasi]: Pukul 07.12 ponsel Ibu ada di kantor Kanopi Advisory. Ibu sudah di bandara sejak 06.30. Mereka memakai nama Ibu untuk menyuruh perempuan yang membersihkan ruangan Ibu setiap pagi masuk ke mobil itu.
+narrator [?b_ponsel_lokasi]: Endah membaca berkas itu tiga kali. Tangannya mulai gemetar. "Mereka bilang mobil itu kosong. Varga bersumpah padaku, mobil itu kosong." Ia menangis tanpa suara, seperti orang yang sudah lupa caranya.
+narrator [!b_ponsel_lokasi]: Kamu menunjukkan foto Sumarni. Endah menatapnya lama. "Aku tidak tahu siapa dia. Varga bilang mobil itu kosong." Kamu tidak punya bukti yang bisa membantahnya. Ia menutup berkas itu dan berdiri.
 ? Apa yang kamu lakukan?
-* [10 i+2 l+3 +pleno_aman] Ikuti protokol pengamanan: tiarap, biarkan petugas bersenjata bertindak, arahkan evakuasi saksi dan delegasi lewat jalur yang direncanakan, dan pastikan diska bukti berada di tangan petugas.
-> Petugas pengamanan melumpuhkan penembak dalam empat puluh detik. Tidak ada delegasi yang terluka. Diska bukti tetap di tas petugas, bersegel. Di lantai, di sampingmu, Endah memegang tanganmu erat seperti dua puluh tahun lalu di gudang bukti yang terbakar.
-! Dalam serangan, keselamatan dijaga dengan mengikuti protokol dan membiarkan petugas terlatih bertindak. Pengamanan bukti tetap bagian dari prosedur.
-* [5 t+5 +protag_terluka +pleno_aman] Lindungi orang di dekatmu dengan tubuhmu.
-> Peluru kedua mengenai bahumu. Kamu tidak merasakannya sampai petugas mengangkatmu ke tandu. Orang yang kamu lindungi selamat, dan menangis di samping tandu.
-! Keberanian melindungi orang lain patut dihormati, tetapi protokol pengamanan dirancang supaya tidak ada yang harus mengorbankan diri.
-* [0 +protag_gugur +final_tiba FIN:final] Kejar penembak itu sendiri ke balkon. Ia tidak boleh lolos.
-> Kamu berlari menaiki tangga balkon. Penembak itu berbalik. Hal terakhir yang kamu dengar adalah suara seseorang memanggil namamu, seperti di hari pertamamu di Waringin.
-! Pejabat yang bukan petugas pengamanan tidak semestinya mengejar pelaku bersenjata. Keputusan itu membahayakan diri dan orang lain.
-
-=== 7302 | Ketua Dewan
-@place Gedung Konvensi · Ruang Tunggu Pimpinan
-@time Tahun 18 · Bulan ke-1 · 13.00
-@bg foreign
-@focus Kekebalan pimpinan organisasi internasional, pencabutannya, dan godaan kesepakatan.
-@note Sidang ditunda dua jam. Varga memintamu datang ke ruang tunggu pimpinan. Ia sendirian, memandangi Jakarta dari jendela.
-narrator: Ruang tunggu itu berkarpet tebal dan sunyi seperti ruang tunggu dokter mahal. Varga berdiri di jendela, memandangi Monas di kejauhan.
-varga: Kami tidak ingin menguasai dunia, Bapak. Kami ingin menyelamatkannya dari dirinya sendiri. Anda sudah melihatnya: dua puluh tahun, dari timbangan pasar sampai istana. Manusia tidak bisa dipercaya mengoreksi dirinya sendiri.
-varga: Sumarni adalah kesalahan. Infus Presiden Anda adalah kesalahan. Kesalahan kecil, untuk menyelamatkan miliaran orang dari korupsi yang membunuh lebih banyak lagi. Anda jaksa. Anda tahu soal proporsi.
-varga: Saya menawarkan ini: Kanopi menarik diri dari Asia Tenggara. Seluruhnya. Data dikembalikan, aset dilepas. Sebagai gantinya, Indonesia tidak mengejar saya, dan Penenun... kami urus sendiri.
-narrator [?kekebalan_dibatasi]: Kamu tahu isi perjanjian tuan rumah: kekebalannya hanya untuk tugas resmi. Memerintahkan bom dan penggantian infus bukan tugas resmi siapa pun.
-? Apa jawabanmu kepada Varga?
-* [10 i+3 l+2 ?b_kunci_penenun|b_rekaman_dewan +varga_dicabut] Tolak. Ajukan permintaan resmi pencabutan kekebalan Varga untuk perbuatan di luar tugas resmi, sertakan bukti; minta negara-negara tim penyidikan bersama menyiapkan surat perintah penangkapan; dan pastikan perlindungan bagi Endah dan semua saksi.
-> Varga tersenyum dan duduk. "Anda tahu berapa lama proses pencabutan kekebalan?" "Saya tahu," jawabmu. "Saya sudah menunggu dua puluh tahun untuk perkara yang lebih kecil." Malam itu, empat puluh negara menyatakan dukungan atas permintaan Indonesia.
-! Kekebalan fungsional dapat dicabut oleh organisasi atau negara yang berwenang, terutama untuk perbuatan di luar tugas resmi. Kerja sama lintas negara memastikan pelaku tidak aman di mana pun.
-* [5] Tolak tanpa langkah lanjutan. Kekebalannya akan berakhir sendiri setelah Konvensi.
-> Varga mengangguk. "Bijaksana." Konvensi berakhir tiga hari kemudian. Varga terbang ke negara yang tidak punya perjanjian apa pun dengan Indonesia.
-! Menunggu kekebalan berakhir tanpa menyiapkan kerja sama penangkapan memberi kesempatan pelaku pindah ke yurisdiksi yang aman.
-* [0 i-20 END:kanopi_berpindah] Terima. Asia Tenggara bebas dari Kanopi; itu kemenangan yang nyata.
-> Kanopi menarik diri dari Asia Tenggara. Dalam setahun, ia tumbuh di Afrika Timur dan Amerika Selatan, dengan data dan aset yang "dikembalikan" lewat pintu belakang. Endah ditemukan tewas di sel tahanannya. Laporan menyebutnya bunuh diri.
-! Melepaskan pelaku kejahatan berat demi kesepakatan wilayah adalah memperdagangkan penegakan hukum dan mengkhianati korban.
-
-=== 7303 | Pemungutan Suara
-@place Gedung Konvensi · Ruang Sidang Pleno
-@time Tahun 18 · Bulan ke-1 · 16.00
-@bg summit
-@focus Perubahan perjanjian internasional, kedaulatan, dan kerja sama antikorupsi yang tetap bisa dikoreksi.
-@note Sidang dilanjutkan. Sebelum pemungutan suara, delegasi Indonesia, dipimpin Presiden, menyampaikan posisi. Presiden meminta Jaksa Agung menyusun usulan akhirnya.
-narrator: Presiden Arifin berdiri di podium dengan pensil di saku jas dan naskah yang kamu susun di tangannya. Ia membaca naskah itu dengan suara guru yang sudah mengajar ribuan mahasiswa.
-narrator [?b_kesaksian_pleno]: Setelah kesaksian Endah, ruangan itu tidak lagi sama. Delegasi-delegasi yang tadi pagi siap menyetujui kini berbisik, mencatat, menelepon ibu kota mereka.
-arifin: Indonesia tidak menolak dunia tanpa korupsi. Indonesia menolak dunia tanpa koreksi. Jaksa Agung kami akan menjelaskan usulan kami.
-? Apa usulan akhir yang kamu susun untuk Indonesia?
-* [10 i+3 l+3 ?kajian_konstitusi ?b_kunci_penenun|b_kesaksian_pleno +konvensi_dikoreksi] Usulkan perubahan bersama koalisi negara: hapus Pasal 9; penilaian mesin hanya menjadi petunjuk yang dapat diuji; data latih harus diperoleh secara sah dan dapat diaudit; setiap keputusan dapat diuji pengadilan nasional; kerja sama pemulihan aset dan penyidikan bersama diperkuat.
-> Pemungutan suara atas perubahan: seratus dua puluh tujuh setuju, tiga puluh satu menolak, dua puluh dua abstain. Pasal 9 dihapus. LUMEN dihentikan sampai audit data selesai. Varga menutup sidang dengan suara datar, lalu meninggalkan kursi ketua sebelum lagu penutup.
-! Perjanjian internasional dapat diubah melalui perundingan dan pemungutan suara negara pihak. Kerja sama antikorupsi yang kuat tetap menghormati kekuasaan kehakiman yang merdeka dan perlindungan data.
-* [7 i+2 l+2 ?kajian_konstitusi +konvensi_ditunda] Usulkan penundaan pemungutan suara sampai kajian independen atas LUMEN dan Pasal 9 selesai.
-> Penundaan disetujui dengan selisih tipis. Konvensi akan bersidang lagi dua tahun lagi. Kanopi punya dua tahun; begitu juga kamu.
-! Penundaan untuk kajian independen adalah langkah sah dalam perundingan internasional, walau membuka ruang tarik-menarik baru.
-* [5 +konvensi_ditolak] Rekomendasikan Indonesia menolak Konvensi, tetapi tetap aktif dalam kerja sama antikorupsi yang sudah ada.
-> Indonesia menolak. Konvensi disahkan dengan dukungan negara lain. Indonesia berdiri di luar, tetap bekerja sama melalui perjanjian lama, dan tetap menjadi sasaran LUMEN dari luar.
-! Negara berhak tidak menjadi pihak dalam perjanjian internasional. Kerja sama antikorupsi tetap dapat dijalankan melalui instrumen yang sudah ada.
-* [2 i-2 +kedaulatan_sendiri] Rekomendasikan Indonesia menarik diri dari seluruh kerja sama antikorupsi internasional. Kedaulatan di atas segalanya.
-> Presiden membaca rekomendasimu lama sekali, lalu menyampaikannya dengan wajah yang tidak bisa kamu baca. Indonesia keluar dari ruang pleno sebelum pemungutan suara, dan dari banyak ruangan lain sesudahnya.
-! Kedaulatan tidak berarti menutup diri. Korupsi lintas negara hanya dapat dihadapi dengan kerja sama lintas negara.
-
-=== 7304 | Berita Acara Terakhir
-@place Rumah Tahanan · Ruang Kunjungan
-@time Tahun 18 · Bulan ke-3
-@bg detention
-@focus Konflik kepentingan dalam perkara yang paling pribadi, dan godaan kekuasaan tanpa pengawasan.
-@note Konvensi telah usai. Perkara bom Simpang Lima, infus Presiden, dan jaringan Weaver Trust memasuki tahap penuntutan.
-narrator [?endah_berbalik]: Endah duduk di ruang kunjungan dengan baju tahanan dan kerudung abu-abu. Hadi Prasetyo duduk di sampingnya. "Saya membela orang-orang yang Anda tuntut selama dua puluh tahun," katanya. "Yang ini yang terakhir. Saya memintanya sendiri."
-penenun [?endah_berbalik]: Aku ingin kamu yang menuntutku, {nama}. Tidak ada orang lain yang mengenal berkasku sebaik kamu. Dan ini... kunci jaringan Weaver Trust. Data, aset, akses ke ribuan rekening. Pakailah untuk kebaikan. Kamu satu-satunya yang kupercaya.
-narrator [!endah_berbalik]: Endah lolos dari Konvensi. Yang tersisa di mejamu adalah akses ke jaringan Weaver Trust yang diblokir tim penyidikan bersama: data, aset, dan ribuan rekening. Dan sepucuk surat dari Endah, tanpa alamat: "Kunci itu milikmu sekarang. Pakailah untuk kebaikan."
-narrator: Kunci itu bisa membuka segalanya. Siapa pun pejabat di Asia Tenggara, kamu bisa melihat rekeningnya, pesannya, rahasianya. Tanpa surat perintah. Tanpa hakim. Tanpa siapa pun tahu.
-? Apa yang kamu lakukan?
-* [10 i+3 l+2 ?endah_berbalik +mundur_dari_perkara +kunci_diserahkan] Mundur dari penanganan perkara Endah karena hubungan pribadi, serahkan kepada tim jaksa independen dengan pengawasan; serahkan kunci Weaver Trust kepada tim penyidikan bersama untuk pemulihan aset dan pengembalian data, dengan berita acara.
-> Endah mengangguk pelan, seolah lulus ujian yang ia rancang sendiri. "Tim independen. Bagus. Aku dulu tidak akan melakukannya." Maya memimpin tim penuntut. Kamu menandatangani berita acara penyerahan kunci, lalu pulang dan tidur sebelas jam.
-! Jaksa yang memiliki hubungan pribadi dengan terdakwa wajib menghindari konflik kepentingan. Akses ke data dan aset hasil kejahatan hanya dipakai melalui proses hukum yang sah.
-* [10 i+3 l+2 !endah_berbalik +kunci_diserahkan +endah_dikejar] Serahkan kunci Weaver Trust kepada tim penyidikan bersama dengan berita acara, dan ajukan permintaan penangkapan internasional serta ekstradisi Endah melalui jalur resmi.
-> Kunci itu diserahkan. Dua tahun kemudian, Endah ditangkap di sebuah kota kecil di negara anggota tim penyidikan bersama, sedang mengajar anak-anak membaca. Ia tidak melawan.
-! Pelaku yang melarikan diri dikejar melalui kerja sama internasional, termasuk permintaan penangkapan dan ekstradisi. Aset dan data hasil kejahatan dikelola melalui proses hukum.
-* [5 +kunci_diserahkan] Pimpin sendiri penuntutannya. Kamu paling mengenal perkara ini.
-> Kamu memimpin penuntutan. Hadi Prasetyo membuka pembelaannya dengan satu pertanyaan: "Apakah murid boleh menuntut gurunya sendiri?" Pertanyaan itu menghantui perkara sampai putusan.
-! Pengetahuan mendalam tentang perkara tidak menghapus konflik kepentingan. Objektivitas penuntutan harus terlihat, bukan hanya diyakini.
-* [0 i-20 +penenun_baru] Simpan kunci itu. Dengan itu kamu bisa mengawasi setiap pejabat, mencegah korupsi sebelum terjadi, tanpa birokrasi.
-> Kamu menyimpan kunci itu di laci, di samping agenda kecil Endah. Malam itu, untuk pertama kalinya, kamu membuka rekening seorang menteri tanpa surat perintah. Hanya untuk berjaga-jaga, katamu pada diri sendiri.
-! Mengakses data dan rekening orang tanpa dasar hukum adalah pelanggaran hukum dan penyalahgunaan kekuasaan, apa pun niatnya.
-
-=== 7305 | Benih
-@place Pasar Kembang · Waringin
-@time Tahun 20 · Bulan ke-8 · 06.00
-@bg market
-@focus Warisan seorang penegak hukum: lembaga yang lebih kuat atau kekuasaan yang lebih besar.
-@note Dua tahun setelah Konvensi. Masa jabatanmu akan berakhir bersama masa jabatan Presiden. Kamu kembali ke Waringin, ke pasar tempat semuanya dimulai.
-narrator: Pasar Kembang pukul enam pagi masih berbau sama: cabai, bawang, tanah basah, dan solar dari truk pengangkut. Timbangan-timbangan di los sayur kini bertanda tera ulang tahun ini, ditempel rapi.
-narrator: Seorang jaksa muda, baru lulus diklat, sedang mewawancarai pedagang tentang timbangan. Ia memegang berkas perkara kecil dengan dua tangan, seperti memegang sesuatu yang bisa pecah. Ia tidak mengenalimu tanpa seragam.
-narrator: Di ponselmu, dua pesan. Dari Ketua DPR: "Ada usulan memberi Jaksa Agung kewenangan khusus tanpa batas waktu untuk membasmi sisa Kanopi. Kami menunggu kesediaan Bapak." Dari Presiden: "Masa jabatan kita hampir selesai. Apa rencana Anda?"
-? Apa yang kamu wariskan?
-* [10 i+3 l+3 +benih_rakyat +final_tiba FIN:final] Tolak kewenangan khusus itu. Selesaikan masa jabatan, serahkan jabatan melalui proses yang wajar, perkuat pengawasan, perlindungan saksi, dan keterbukaan berkas; lalu kembali ke Waringin untuk mengajar jaksa-jaksa muda.
-> Kamu menghampiri jaksa muda itu dan bertanya, "Sudah baca berkasnya sampai habis?" Ia mengangguk ragu. "Bagus. 'Paling-paling' adalah kalimat yang sudah memenjarakan banyak orang yang salah." Ia mencatatnya di agenda kecil, dan kamu tersenyum.
-! Kekuasaan penegakan hukum harus selalu berada di bawah pengawasan dan dapat dikoreksi. Warisan terbesar seorang pejabat adalah lembaga yang tetap kuat setelah ia pergi.
-* [6 i+1 +tetap_menjabat +final_tiba FIN:final] Bersedia diangkat kembali bila Presiden berikutnya memintamu. Pekerjaan ini belum selesai.
-> Presiden berikutnya memintamu bertahan. Kamu bertahan. Pekerjaan memang belum selesai; pekerjaan seperti ini tidak pernah selesai.
-! Pengabdian yang panjang dapat bermanfaat, tetapi regenerasi kepemimpinan memperkuat lembaga dan mencegah ketergantungan pada satu orang.
-* [2 i-6 +kursi_tinggi +final_tiba FIN:final] Terima kewenangan khusus tanpa batas waktu. Sisa-sisa Kanopi tidak akan habis dengan prosedur biasa.
-> Undang-undang khusus disahkan dalam tiga bulan. Kewenanganmu tak terbatas waktu dan tak tersentuh praperadilan. Di Pasar Kembang, jaksa muda itu menatap televisi yang menyiarkan pelantikanmu, lalu menutup berkasnya pelan-pelan.
-! Kewenangan penegakan hukum tanpa batas waktu dan tanpa pengawasan pengadilan bertentangan dengan negara hukum, apa pun alasannya.
-
-// ---------------------------------------------------------------------
-// ENDING CEPAT SAGA VII
-// ---------------------------------------------------------------------
-
-@@ENDING murid_penenun | Murid Sang Penenun | early
-Kamu memilih gurumu di atas sumpahmu. Konvensi disahkan dengan suara Indonesia, dan LUMEN mulai menilai negerimu.
-epi penenun: Kita menyelesaikan apa yang kita mulai di ruangan itu, {nama}. Mengapa rasanya tidak seperti kemenangan?
-epi narrator: Lima tahun kemudian, LUMEN menilai Jaksa Agung Indonesia "merah" karena hubungan dekat dengan anggota Dewan. Kamu ditangguhkan dalam tiga puluh hari, tanpa sidang. Persis seperti Pasal 9.
-epi ayu [?b_korban_sumarni]: Ibu saya tidak pernah mendapat sidang. Ternyata Bapak juga tidak.
-
-@@ENDING algoritma_berkuasa | Algoritma yang Berkuasa | early
-Kamu membuka perkara karena perintah mesin. Presiden mundur, Konvensi disahkan, dan hukum di negerimu kini dimulai dari angka.
-epi narrator: Dalam setahun, dua belas kepala daerah ditangguhkan karena skor merah. Tujuh di antaranya kemudian terbukti tidak bersalah. Tidak ada yang mengembalikan jabatan mereka.
-epi arifin: Saya mundur karena angka. Anda membuka perkara karena angka. Apa bedanya kita dengan mesin itu?
-epi varga: Terima kasih, Bapak. Indonesia kini negara percontohan terbaik kami.
-
-@@ENDING kanopi_berpindah | Kanopi yang Berpindah | early
-Kamu membiarkan Ketua Dewan Kanopi pergi demi Asia Tenggara yang "bersih". Kanopi tidak mati; ia pindah ke langit lain.
-epi narrator: Kanopi tumbuh di Afrika Timur dan Amerika Selatan. Seorang jaksa muda di sana menerima amplop bercap tenun pertamanya.
-epi varga: Anda jaksa yang paham proporsi, Bapak. Saya selalu bilang begitu.
-epi narrator: Di laci mejamu, agenda kecil Endah. Kamu tidak pernah lagi membukanya.
-
-// ---------------------------------------------------------------------
-// AKHIR FINAL
-// ---------------------------------------------------------------------
-
-@@ENDING f_tumbang | Tumbang di Ujung | final:final | ?protag_gugur
-Kamu gugur di balkon timur ruang sidang pleno, di hari dunia memutuskan masa depannya. Perjalanan dari dua belas kilo cabai berakhir di tangga marmer.
-epi narrator: Pemakamanmu dihadiri Presiden dan seratus delegasi. Di barisan belakang, seorang pedagang cabai dari Waringin datang dengan bus malam.
-epi narrator [?pleno_bukti]: Bukti yang kamu bawa ke podium tetap tersegel di tangan petugas. Konvensi ditunda. Tim yang kamu bangun melanjutkan perkaramu, dengan berita acara yang rapi seperti yang selalu kamu minta.
-epi maya: Bapak selalu bilang, biarkan petugas yang terlatih bertindak. Kali ini Bapak lupa. Kami tidak akan lupa.
-
-@@ENDING f_penenun_baru | Penenun Baru | final:final | ?penenun_baru
-Kamu menyimpan kunci jaringan Weaver Trust dan mulai mengawasi semua orang, demi kebaikan. Kamu menjadi apa yang kamu kejar selama dua puluh tahun.
-epi narrator: Tidak ada yang tahu. Korupsi memang turun. Pejabat-pejabat yang curang tiba-tiba mundur "karena alasan keluarga". Tidak ada sidang, tidak ada berita acara.
-epi narrator: Suatu malam, sebuah amplop di mejamu. Cap merpati. Tulisan tangan yang tidak kamu kenal: "Aku tahu apa yang kamu lakukan. Aku akan memilihkan musuh untukmu."
-epi penenun: Aku dulu juga berpikir bisa memakai kunci itu untuk kebaikan. Selamat datang di kursi yang paling sepi di dunia.
-
-@@ENDING f_kursi_tinggi | Kursi yang Terlalu Tinggi | final:final | ?kursi_tinggi
-Kamu menerima kewenangan tanpa batas waktu dan tanpa pengawasan. Sisa-sisa Kanopi memang habis, dan bersama mereka, habis pula kemampuan siapa pun untuk mengoreksimu.
-epi narrator: Sepuluh tahun kemudian, kamu masih Jaksa Agung. Praperadilan terhadap tindakanmu ditolak berdasarkan undang-undang khusus. Para jaksa muda menyebut namamu dengan takut, bukan dengan hormat.
-epi arifin: Saya dulu bilang struktur yang baik tidak bergantung pada satu tiang. Anda sekarang tiangnya, satu-satunya.
-epi penenun: Aku ingin dunia tanpa korupsi, dan berakhir di sel. Kamu ingin negeri tanpa Kanopi, dan berakhir menjadi kanopinya.
-
-@@ENDING f_kedaulatan_sendiri | Kedaulatan Tanpa Kawan | final:final | ?kedaulatan_sendiri
-Indonesia menarik diri dari seluruh kerja sama antikorupsi internasional. Kanopi tidak bisa masuk; tetapi uang hasil korupsi juga bisa keluar tanpa dikejar.
-epi narrator: Dalam lima tahun, aset hasil korupsi senilai puluhan triliun rupiah mengalir ke Saint Corvin dan negara-negara serupa. Tanpa perjanjian, tidak ada yang bisa memintanya kembali.
-epi ratna: Kita menutup pintu supaya pencuri tidak masuk, Pak. Ternyata pencurinya sudah di dalam, dan sekarang mereka bisa keluar dengan tenang.
-epi varga: Negara yang menutup diri adalah negara yang paling mudah dipetakan dari luar. Terima kasih, Bapak.
-
-@@ENDING f_hukum_terkoreksi | Hukum yang Bisa Dikoreksi | final:final | I>=85 ?konvensi_dikoreksi ?endah_berbalik ?benih_rakyat #3:pleno_aman,mundur_dari_perkara,skor_ditolak,kekebalan_dibatasi,sumarni_dipulihkan,brenner_dicabut,varga_dicabut,strategi_berlapis
-Dari dua belas kilo cabai sampai seratus delapan puluh negara, kamu tidak pernah memilih jalan pintas yang menghapus koreksi. Konvensi diubah, Kanopi tersingkap, gurumu bersaksi, dan kamu pulang ke Waringin dengan berkas yang rapi.
-epi narrator: Varga ditangkap di bandara sebuah negara anggota tim penyidikan bersama, delapan bulan setelah kekebalannya dicabut. Ia membawa satu koper dan satu buku tentang etika.
-epi penenun: (surat dari lapas) Aku menenun jaringan untuk menyelamatkan dunia dari manusia. Kamu menenun berita acara untuk menyelamatkan manusia dari dirinya sendiri, dengan cara yang masih bisa digugat. Caramu yang benar. Aku bangga, dan aku malu. Keduanya boleh, katamu dulu.
-epi arifin: Saya guru teknik. Jembatan terbaik bukan yang tidak pernah retak. Jembatan terbaik adalah yang retaknya bisa diperiksa dan diperbaiki. Begitu juga hukum.
-
-@@ENDING f_benih_rakyat | Benih di Tangan Rakyat | final:final | I>=75 ?benih_rakyat ?konvensi_dikoreksi|konvensi_ditunda|konvensi_ditolak
-Kamu tidak menang di setiap ruang sidang, tetapi kamu meninggalkan sesuatu yang lebih tahan lama: lembaga yang diawasi, saksi yang dilindungi, dan jaksa-jaksa muda yang membaca berkas sampai habis.
-epi narrator [?endah_dikejar]: Endah ditangkap dua tahun kemudian, sedang mengajar anak-anak membaca di sebuah kota kecil. Ia meminta agar berkasnya diperiksa jaksa yang tidak pernah mengenalnya.
-epi narrator [!endah_berbalik !endah_dikejar]: Endah tidak pernah ditemukan. Setiap tahun, di hari pertama diklat jaksa baru, seseorang mengirim karangan melati tanpa nama ke Kejari Waringin.
-epi narrator: Kanopi masih ada di dunia, kata orang. Tetapi di Waringin, di Tanjung Sela, di Nusa Karya, benih yang kamu tanam tumbuh lebih cepat dari yang bisa mereka tebang.
-
-@@ENDING f_akar_tumbuh | Akar yang Tumbuh Kembali | final:final | I>=76
-Kanopi tidak sepenuhnya tumbang, dan tidak semua pilihanmu tepat. Tetapi akar-akar yang kamu jaga sejak Waringin tetap hidup dan tumbuh kembali.
-epi narrator: Konvensi berjalan dengan cacat-cacatnya. Indonesia terus berdebat tentang batas antara kerja sama dan kedaulatan. Perdebatan itu, kamu tahu, adalah tanda bahwa koreksi masih mungkin.
-epi maya: Bapak tidak memenangkan semuanya. Tapi Bapak tidak pernah menjual satu pun berkas. Itu yang kami ceritakan kepada jaksa-jaksa baru.
-epi narrator: Kamu pensiun dan pulang ke Waringin. Di meja kecilmu, agenda Endah dan satu halaman kosong yang belum kamu isi.
-
-@@ENDING f_kanopi_menaungi | Kanopi Menaungi Dunia | final:final
-Kamu sampai di puncak, tetapi terlalu banyak keputusan membuka celah. Konvensi disahkan, dan sisa-sisa Kanopi belajar menyusup lewat setiap celah yang kamu tinggalkan.
-epi narrator [!konvensi_dikoreksi]: Pasal 9 lolos. LUMEN menilai para pejabat di seratus negara. Mereka yang merah ditangguhkan dalam tiga puluh hari. Tidak ada yang tahu siapa yang menilai LUMEN.
-epi narrator [?konvensi_dikoreksi]: Pasal 9 memang dihapus di atas kertas. Tetapi LUMEN tetap dipakai diam-diam oleh lembaga-lembaga yang tidak pernah meratifikasi apa pun, dan tidak ada yang cukup bersih untuk menggugatnya.
-epi varga: Anda lawan yang terhormat, Bapak. Tetapi dunia tidak butuh lawan yang terhormat. Dunia butuh ketertiban.
-epi narrator: Di Waringin, seorang jaksa muda menerima amplop bercap tenun pertamanya. Ia membacanya, lalu, entah kenapa, memutuskan untuk melaporkannya. Benih kadang tumbuh di tempat yang tidak diduga.
-
-// ---------------------------------------------------------------------
-// EPILOG GABUNGAN (muncul di akhir final, sesuai jejak pilihanmu)
-// ---------------------------------------------------------------------
-
-@@CALLBACKS
-narrator [?final_tiba ?sumpah_lapor]: Di laci mejamu, sejak hari pertama sampai hari terakhir, ada selembar fotokopi register barang bukti Kejari Lembah Sari. Dua angka dilingkari pensil oleh seorang calon jaksa: 22 dan 20.
-narrator [?final_tiba ?sumpah_diam ?sumpah_teken]: Di laci paling bawah, ada salinan berita acara pemusnahan dengan tanda tanganmu di kolom Saksi II. Kamu tidak pernah membuangnya. Kamu juga tidak pernah berani membacanya lagi.
-narrator [?final_tiba ?sumpah_diam !sumpah_teken]: Kadang, saat menandatangani berita acara, kamu teringat sebuah map biru di Lembah Sari yang tidak pernah kamu tanyakan lagi. Kamu tidak pernah tahu apa yang hilang bersamanya.
-narrator [?final_tiba ?perkara_mirah_dihentikan]: Di Pasar Kembang, Bu Mirah, kini hampir delapan puluh tahun, masih berjualan cabai. Ia selalu menyisihkan segenggam untuk "jaksa yang dulu membaca berkas saya sampai habis".
-narrator [?final_tiba ?mirah_divonis]: Bu Mirah tidak pernah kembali berjualan di Pasar Kembang. Setiap kali kamu lewat los sayur, kamu masih mencari wajahnya.
-narrator [?final_tiba ?bagas_pulih]: Bagas Saputra memimpin pusat forensik digital nasional. Di mejanya ada foto dirinya di usia enam belas, di ruang tunggu anak, dengan tulisan tangan Laras: "Jangan lupa dari mana kamu datang."
-narrator [?final_tiba ?bagas_kembali]: Bagas mengajar keamanan siber kepada anak-anak di LPKA tempat ia dulu ditahan. Ia memulai setiap kelas dengan kalimat yang sama: "Ada orang dewasa yang minta maaf duluan kepada saya. Itu mengubah segalanya."
-narrator [?final_tiba ?bagas_lpka !bagas_kembali]: Kamu tidak pernah tahu di mana Bagas sekarang. Kadang, di metadata berkas tak dikenal, kamu masih mencari empat huruf dan dua angka: bgs16.
-narrator [?final_tiba ?harun_dilepas]: Pak Harun, kepala desa Sukamaju yang dulu ditahan karena stempel yang bukan miliknya, wafat dengan nama baik. Di batu nisannya, warga menulis: "Ia tidak pernah memegang stempel untuk dirinya sendiri."
-narrator [?final_tiba ?korban_dipulihkan]: Bu Ratih, guru SD yang dulu kehilangan tabungannya di arisan daring, pensiun dengan upacara kecil. Murid-muridnya menghadiahkan celengan berbentuk timbangan.
-narrator [?final_tiba ?pasir_putih_pulih]: Di Kampung Pasir Putih, cucu Pak Lamri kembali melaut. Sungai Sela cokelat biasa, dan ikan kembali ke muaranya.
-narrator [?final_tiba ?pemuda_bebas]: Fikri Ramadhan, mahasiswa yang dulu hampir dijadikan kambing hitam bom Simpang Lima, kini advokat bantuan hukum. Ia membela orang-orang yang tidak punya siapa pun.
-narrator [?final_tiba ?tiara_dilindungi]: Tiara, relawan posko pengungsi Lembah Hijau, kini memimpin badan penanggulangan bencana daerah. Tenda-tendanya selalu tiba tepat waktu.
-narrator [?final_tiba ?alya_aman]: Alya Anggara, tujuh belas tahun, menjuarai lomba debat nasional dengan mosi tentang integritas penegak hukum. Ayahnya menonton dari kursi paling belakang, bebas bersyarat, menangis.
-narrator [?final_tiba ?paulus_bersaksi]: Tiga puluh tujuh amplop Hakim Agung Paulus Hendrawan kini dipamerkan di museum antikorupsi, semuanya masih tertutup.
-narrator [?final_tiba ?citra_dilindungi]: Citra Lestiani memimpin lembaga pelindungan data pribadi. Ibunya, yang dulu masuk daftar "rentan, mudah ditekan", kini mengajar literasi digital di kampungnya.
-narrator [?final_tiba ?kirana_saksi !kirana_tewas]: Kirana Adiwangsa bebas setelah menjalani pidananya. Setiap tahun ia mengirimimu satu amplop kosong tanpa cap. Kamu mengerti maksudnya: tidak ada lagi yang perlu dipilihkan.
-narrator [?final_tiba ?kirana_tewas]: Di makam Kirana Adiwangsa, setiap tahun, seseorang meletakkan setangkai melati. Kamu tahu siapa sekarang. Kamu tidak pernah melarangnya.
-narrator [?final_tiba ?kael_diadili]: Wulan menerima salinan putusan Edmund Kael dan membacakannya di makam Fajar Nugroho. Lalu ia berhenti mengirimimu foto setiap tahun. Kali ini karena tidak perlu lagi.
-narrator [?final_tiba ?sumarni_dipulihkan]: Ayu Rahmawati lulus sebagai perawat. Ia bekerja di rumah sakit yang sama tempat Presiden hampir dibunuh, dan selalu memeriksa label kantong infus dua kali.
-narrator [?final_tiba ?endah_berbalik]: Di lapas perempuan, Endah Larasati mengajar narapidana membaca dan menulis. Ia masih menulis sesuatu di agenda kecil setiap malam. Tidak ada lagi tujuh lingkaran di halaman belakangnya.
-@@END
+* [10 i+3 l+3 ?b_ponsel_lokasi +endah_berbalik +b_kunci_penenun] Minta Endah melepaskan kekebalannya dengan mengundurkan diri dari komisi, bersaksi besok di depan Konvensi, dan menyerahkan arsip Weaver Trust; tawarkan perlindungan LPSK, dan katakan jujur bahwa ia tetap akan diadili.
+> Endah membuka agenda kecilnya dan merobek halaman terakhir: tujuh lingkaran, satu bertuliskan "E.L.", kini ia coret. Ia menyerahkan diska kecil dari balik mukenanya. "Arsip Weaver Trust. Perintah Varga untuk infus Presidenmu. Perintah untuk Simpang Lima. Asal-usul data LUMEN. Aku akan bersaksi. Lalu adili aku, muridku. Dengan berita acara yang rapi."
+! Pelaku yang bersedia bersaksi dapat dilindungi, tetapi pertanggungjawaban pidananya tetap berjalan. Pengunduran diri dari jabatan organisasi dapat mengakhiri kekebalan fungsional untuk perbuatan di luar tugas resmi.
+* [5 +endah_pergi] Katakan bahwa kamu akan menemuinya di pengadilan, dan biarkan ia pergi.
+> Endah mengangguk dan berjalan ke kegelapan. "Di pengadilan, kalau mereka membiarkan kita sampai di sana." Kamu tidak tahu apakah itu ancaman atau peringatan.
+! Menjaga jarak dari pelaku itu benar, tetapi kesempatan memperoleh kesaksian kunci melalui jalur yang sah juga patut diupayakan.
+* [1 i-4 +endah_pergi] Tawarkan untuk melindunginya diam-diam, di luar proses hukum, karena ia gurumu.
+> Endah tersenyum sedih. "Kamu menawarkan hal yang dulu aku tawarkan kepada diriku sendiri. Lihat ke mana aku sampai." Ia pergi tanpa menerima.
+! Perlindungan di luar proses hukum terhadap pelaku, atas dasar hubungan pribadi, adalah penyalahgunaan jabatan.

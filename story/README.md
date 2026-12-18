@@ -12,7 +12,10 @@ node scripts/build-story.mjs --check   # validasi saja, tanpa menulis
 
 Berkas dibaca berurutan menurut nama (`00-meta.txt`, `10-saga1a.txt`, ...).
 Satu saga boleh dipecah ke beberapa berkas: konteks saga dan akta berlanjut ke
-berkas berikutnya.
+berkas berikutnya. Contoh: Saga II ada di `20-saga2a.txt`, `21-saga2b.txt`, dan
+`22-saga2c.txt`; Saga VII di `70-saga7a.txt` sampai `72-saga7c.txt`. Nomor
+`@@ACT` harus berurutan di seluruh berkas, jadi menyisipkan akta di tengah
+berarti menomori ulang akta sesudahnya.
 
 Rancangan alur, tokoh, dan twist ada di [`docs/STORY.md`](../docs/STORY.md).
 
@@ -132,6 +135,7 @@ Saga V; `5351` adalah cabang pertama akta itu.
 @jenjang plt_kajati     // jenjang khusus untuk bab ini (menimpa jenjang akta)
 @branch 5302            // hanya untuk bab cabang: bab asal
 @route T>=90 -> 5352    // rute bersyarat, diperiksa berurutan
+@route ?b_pkdd_kemuning -> 7353   // syarat boleh berupa flag dari saga lain
 @next 5303              // bab berikutnya (bawaan: bab utama berikutnya)
 @end arsip_merah        // atau langsung ke ending
 ```

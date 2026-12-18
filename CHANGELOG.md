@@ -13,8 +13,8 @@ berbeda; progres mode klasik tetap utuh.
 - **Tujuh saga dari akar ke kanopi**: Akar Serabut (Kejari Waringin), Akar
   Tunggang (Kejari Tanjung Sela), Batang (Kejati Nusa Karya), Dahan (Kejaksaan
   Agung), Mahkota (pusat kekuasaan), Kanopi (lintas negara), dan Benih
-  (Konvensi dunia di Jakarta). Total 28 akta, 176 bab (34 cabang), 217
-  keputusan, 574 pilihan, dan 53 akhir.
+  (Konvensi dunia di Jakarta). Total 31 akta, 206 bab (49 cabang), 257
+  keputusan, 688 pilihan, 69 akhir, dan sekitar 71 ribu kata.
 - **Kesulitan naik bertahap**: dari perkara yang benar-benar berdiri sendiri
   (timbangan pasar, anak yang diperalat), ke pelaku yang ternyata saling
   terhubung (DanaKilat, Notaris Wibisono, Wiratama, Meridian), pejabat paling
@@ -32,6 +32,32 @@ berbeda; progres mode klasik tetap utuh.
   Kejari Lembah Sari (praktik calon jaksa), Kejari Waringin, Kejari Tanjung
   Sela, Kejari Bukit Kemuning, Kejati Nusa Karya, sampai Kejaksaan Agung.
   Pengecualian (tetap di satuan kerja yang sama) dijelaskan di cerita.
+- **Tiga akta baru yang menyambung antarsaga**:
+  - *Kemuning Memilih* (Akta 10, Kajari Bukit Kemuning): Forkopimda dan hibah
+    pilkada, Mbah Darmi dan sembilan kilogram brondolan (pencurian ringan
+    Pasal 478 dan pemaafan hakim Pasal 54 ayat (2) KUHP 2023), amplop digital
+    lewat dompet elektronik (Pasal 187A UU Pilkada), serangan fajar, dan
+    lembaga kajian PKDD yang menguji model persuasi pemilih untuk "pelanggan
+    nasional".
+  - *Dinding yang Berlubang* (Akta 15, Kajati Nusa Karya): surat dari Sel
+    Sembilan, mahasiswa kurir dan rehabilitasi, penyerahan di bawah
+    pengawasan, kalapas yang menutup mata, dan dompet kripto atas nama Bu
+    Ratih dari Saga I yang uangnya ditarik ke Corvin Digital Custody di Saint
+    Corvin.
+  - *Istana Kaca* (Akta 30): skor merah LUMEN untuk Presiden ternyata setengah
+    benar. Adik ipar Presiden membeli model persuasi PT Cakra Survei (d/h
+    PKDD) dengan harga tiga persen, dan saksi dari Bukit Kemuning membuktikan
+    racun itu dijual Kanopi sebelum Kanopi menilai siapa yang meminumnya.
+- **Pelaku kecil yang ternyata tersambung**: Rio Pradana, operator arisan di
+  Saga I, menjadi petugas pendaftar T-114 di "pabrik nama" Saint Corvin; kebun
+  sawit yang melaporkan Mbah Darmi didaftarkan agen yang sama; suara "orang
+  Kejaksaan" di rekaman hakim agung menunjuk kurir Sekretariat Pimpinan;
+  konsultan Kanopi membawa kunci "MEJA" berisi pesanan tujuh klien.
+- **Cabang berlapis baru**: 2551, 2552→2553 (bisa menyeberang ke cabang
+  2554), 3551→3552, 4352→4353, 5252→5253, 6352→6353, dan 7351→7352 (bisa juga dibuka
+  dari 7301). Masing-masing punya akhir cepat baru.
+- **Linimasa diluruskan**: Saga III dimulai setahun setelah Saga II berakhir,
+  dan semua penanda tahun sesudahnya bergeser.
 - **Bab baru**: prolog *Sumpah Jaksa* (calon jaksa diminta meneken berita
   acara pemusnahan barang bukti yang tidak ia saksikan) dan *Sehari sebagai
   Wakil* (pengawasan disiplin dan pengamanan Kajati sebelum bom Simpang Lima).
@@ -47,14 +73,16 @@ berbeda; progres mode klasik tetap utuh.
   di atas pengadilan setiap negara.
 - **Cabang seperti akar dan ranting**: cabang samping membuka bukti lalu
   bergabung kembali, cabang berlapis bercabang lagi, rute bersyarat menurut
-  integritas, kepemimpinan, dan ancaman, 27 akhir cepat, 18 akhir saga, dan 8
+  integritas, kepemimpinan, dan ancaman, 40 akhir cepat, 20 akhir saga, dan 9
   akhir final. Jejak dari Saga I bisa mengubah bab di Saga IV, VI, dan epilog
   final.
 - **Dasar hukum terkini**: UU 20/2025 (KUHAP), UU 1/2023 (KUHP), UU 1/2026
   (Penyesuaian Pidana), UU Kejaksaan, UUD 1945 Pasal 7A/7B/8, UU PDP, UU ITE,
   UU Pemilu, UU Keimigrasian, MLA dan ekstradisi, Konvensi Wina, UNCLOS, dan
-  UNCAC. Setiap pilihan memiliki penjelasan hukum. Glosarium 62 istilah dan 26
-  rujukan.
+  UNCAC. Setiap pilihan memiliki penjelasan hukum. Glosarium 74 istilah dan 30
+  rujukan, termasuk UU Pilkada, UU Pemasyarakatan, Pedoman Jaksa Agung
+  18/2021, serta UU 4/2023 dan POJK 27/2024 tentang pengawasan aset kripto oleh
+  OJK.
 - **Kemutakhiran hukum dan pelajaran perkara nyata**: Putusan MK
   15/PUU-XXIII/2025 (izin Jaksa Agung untuk memeriksa jaksa), Putusan MK
   20/PUU-XXI/2023 (jaksa tidak lagi berwenang mengajukan peninjauan kembali),
@@ -82,8 +110,8 @@ berbeda; progres mode klasik tetap utuh.
   `story/README.md`.
 - `npm run check:story` ditulis ulang: deteksi data basi, pemeriksaan struktur,
   dan simulasi ribuan permainan (terbaik, terburuk, acak, campuran, bertahan,
-  integritas rendah). Seluruh 176 bab dan 53 akhir tercapai; jalur terbaik
-  Saga I sampai akhir final bernilai 2069/2069 poin.
+  integritas rendah). Seluruh 206 bab dan 69 akhir tercapai; jalur terbaik
+  Saga I sampai akhir final bernilai 2409/2409 poin.
 - Format naskah baru: blok `@@JENJANG`, direktif `@jenjang` untuk akta dan
   bab, dan bab pembuka bernomor urut 00. Kompiler menolak jenjang akta yang
   turun dan jenjang yang tidak dikenal. `@promote` kini berarti cerita mutasi

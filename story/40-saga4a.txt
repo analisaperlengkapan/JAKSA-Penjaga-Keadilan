@@ -1,5 +1,5 @@
 // =====================================================================
-// SAGA IV · DAHAN — bagian A (Akta 14–15)
+// SAGA IV · DAHAN — bagian A (Akta 16–17)
 // Gedung Bundar: tanah urug yang ternyata bijih, menteri, dan sahabat.
 // =====================================================================
 
@@ -15,10 +15,10 @@ lintang | Daniel Lintang | DL | Pemilik PT Gunung Lintang Mineral | Pengusaha Ta
 @@SAGA 4 | Dahan | Sangat Sulit | Kejaksaan Agung, Gedung Bundar. Tambang, kementerian, pengadilan tertinggi, dan wajahmu sendiri di layar televisi. Di dahan, angin bertiup dari segala arah, dan kawan bisa menjadi celah.
 @start 4101
 @stats I=74 L=74 T=50
-@flags b_akta_berkah b_merpati_jejak wibisono_disidik bagas_pulih b_email_kael b_saham_snp b_bw_baskara b_tunas_jaringan kael_dpo baskara_dicatat b_server_kilat b_usb_endah usb_sah b_jalan_merdeka b_peta_tunas galang_bersaksi rute_bocor_jakarta b_dvi_ragu dvi_dicatat pemuda_bebas gubernur_tersangka_sah endah_dipercaya
+@flags b_akta_berkah b_merpati_jejak wibisono_disidik bagas_pulih b_email_kael b_saham_snp b_bw_baskara b_tunas_jaringan kael_dpo baskara_dicatat b_server_kilat b_usb_endah usb_sah b_jalan_merdeka b_peta_tunas galang_bersaksi rute_bocor_jakarta b_dvi_ragu dvi_dicatat pemuda_bebas gubernur_tersangka_sah endah_dipercaya b_hgu_kemuning hgu_diperiksa darmi_dimaafkan pilkada_bersih aldo_saksi b_pkdd_kemuning pkdd_dilaporkan serah_terima_rapi rentut_objektif b_corvin_custody b_garda_corvin corvin_dicatat kalapas_disidik kripto_dibekukan dodi_selamat kobra_dilindungi
 
 // ---------------------------------------------------------------------
-@@ACT 14 | Gedung Bundar | Dua koma empat juta ton "tanah urug" | Direktur Penyidikan · Jaksa Utama Muda · Kejaksaan Agung
+@@ACT 16 | Gedung Bundar | Dua koma empat juta ton "tanah urug" | Direktur Penyidikan · Jaksa Utama Muda · Kejaksaan Agung
 @promote Jaksa Agung mendefinitifkanmu sebagai Kepala Kejaksaan Tinggi Nusa Karya, pengecualian kedua selama perkara Gubernur berjalan. Lima bulan kemudian kamu ditarik ke Gedung Bundar sebagai Direktur Penyidikan pada Jaksa Agung Muda Tindak Pidana Khusus. Dari memimpin satu provinsi ke menyidik perkara seluruh negeri.
 @jenjang dirdik
 // ---------------------------------------------------------------------
@@ -38,7 +38,7 @@ lintang | Daniel Lintang | DL | Pemilik PT Gunung Lintang Mineral | Pengusaha Ta
 
 === 4101 | Gedung Bundar
 @place Kejaksaan Agung · Gedung Bundar · Ruang Direktur Penyidikan
-@time Tahun 9 · Bulan ke-2
+@time Tahun 10 · Bulan ke-2
 @bg agung
 @focus Penyidikan tindak pidana korupsi tingkat nasional dan menyusun tim yang dapat dipercaya.
 @note Gedung Bundar adalah markas Jaksa Agung Muda Tindak Pidana Khusus. Sebuah paket pengaduan dari dalam kementerian melaporkan ekspor "tanah urug" dalam jumlah yang mustahil.
@@ -47,6 +47,7 @@ hasan: Selamat datang, Direktur. Saya Hasan Basri. Saya membaca berkas Tanjung S
 johan: Johan Saputra. Saya mendengar banyak tentang Anda dari almarhumah Endah. Ia menyebut Anda "jaksa yang membaca koordinat". Kalau butuh apa pun, pintu saya selalu terbuka. Saya serius.
 narrator: Wakil Jaksa Agung itu menyalamimu dengan hangat, menepuk bahumu dua kali. Ia ingat tanggal ulang tahunmu dan nama kota tempat kamu lulus SMA.
 dimas: Kasubdit Dimas Anggara siap, Direktur. Saya sudah susun tim. Tujuh orang. Semuanya saya kenal.
+narrator [?corvin_dicatat]: Di antara berkas warisan di lemari Direktorat ada memo yang kamu kirim sebulan lalu sebagai Kajati Nusa Karya: permintaan bantuan hukum ke Saint Corvin tentang Corvin Digital Custody. Kini memo itu menunggu di meja penerimanya sendiri. Kamu.
 narrator: Di mejamu, paket pengaduan tanpa nama dari dalam Kementerian Mineral dan Hilirisasi: daftar ekspor "tanah urug" dua koma empat juta ton dalam setahun. Tanah urug, untuk menimbun pantai negara lain.
 ? Bagaimana kamu menyusun tim penyidikan?
 * [10 i+2 l+3 +tim_divetting] Bentuk tim dari surat perintah resmi, padukan usulan Dimas dengan jaksa yang kamu pilih sendiri dari rekam jejak, dan atur akses berkas berbasis peran yang tercatat.
@@ -61,7 +62,7 @@ narrator: Di mejamu, paket pengaduan tanpa nama dari dalam Kementerian Mineral d
 
 === 4102 | Tanah Urug
 @place Gedung Bundar · Ruang Analisis
-@time Tahun 9 · Bulan ke-3
+@time Tahun 10 · Bulan ke-3
 @bg server
 @focus Analisis data perdagangan lintas negara untuk membuktikan penyelundupan dan korupsi.
 @note Dokumen ekspor menyebut "tanah urug". Ekspor bijih nikel mentah dilarang sesuai kebijakan hilirisasi. Data negara tujuan mungkin bercerita lain.
@@ -91,7 +92,7 @@ narrator: Dimas menyerahkan berkas, lalu keluar untuk menerima telepon. Lewat ka
 @branch 4102
 @next 4103
 @place Selat Damar · Kapal Patroli Bea Cukai
-@time Tahun 9 · Bulan ke-3 · 03.20
+@time Tahun 10 · Bulan ke-3 · 03.20
 @bg sea
 @focus Penindakan di laut, pengambilan contoh muatan, dan keterangan awak kapal.
 @note Kapal patroli mencegat MV Lintang Timur. Manifes menyebut tanah urug. Nakhoda menolak membuka palka tanpa izin pemilik kapal.
@@ -108,7 +109,7 @@ narrator: Petugas Bea Cukai menunjukkan surat perintah. Palka dibuka. Di bawah l
 
 === 4103 | Berkas Biru dari Hadi
 @place Gedung Bundar · Ruang Tamu Direktur
-@time Tahun 9 · Bulan ke-4
+@time Tahun 10 · Bulan ke-4
 @bg agung
 @focus Menilai bukti dari pihak berkepentingan dan mengenali pola penggunaan penegak hukum sebagai alat persaingan.
 @note Hadi Prasetyo datang atas nama Baskara Wiratama dengan berkas lengkap tentang PT Gunung Lintang dan aliran dana ke Menteri Iskandar Mulya, menteri yang menolak izin smelter baru Wiratama.
@@ -129,7 +130,7 @@ narrator: Kamu membuka catatan lamamu. Darsa jatuh, truk Wiratama tetap jalan. B
 
 === 4104 | Lemari yang Sudah Kosong
 @place Kementerian Mineral dan Hilirisasi · Ruang Dirjen
-@time Tahun 9 · Bulan ke-5 · 07.00
+@time Tahun 10 · Bulan ke-5 · 07.00
 @bg hq
 @focus Kebocoran informasi di internal penegak hukum dan jalur pengawasan.
 @note Penggeledahan ruang Dirjen Hendarto menemukan lemari kosong dan komputer yang baru diformat. Log sistem perkara menunjukkan berkas rencana penggeledahan dibuka dari akun Dimas pukul 23.10 malam sebelumnya.
@@ -153,7 +154,7 @@ narrator: Matanya merah. Ia tidak tidur, katanya, karena Alya demam lagi.
 
 === 4105 | Menteri di Layar Kaca
 @place Gedung Bundar · Ruang Pemeriksaan Lantai Dua
-@time Tahun 9 · Bulan ke-6
+@time Tahun 10 · Bulan ke-6
 @bg agung
 @focus Memeriksa menteri sebagai saksi dan menyikapi serangan opini publik.
 @note Dirjen Hendarto ditahan. Keterangannya dan bukti aliran dana menyeret Menteri Iskandar Mulya. Menteri menggelar konferensi pers menyebut penyidikan sebagai "pesanan mafia tambang".
@@ -184,7 +185,7 @@ lintang: Saya dijebak, Pak Direktur. Semua orang di industri tahu Wiratama ingin
 ! Kejaksaan berperan dalam penegakan hukum lingkungan, antara lain melalui penuntutan pidana lingkungan dan Jaksa Pengacara Negara. Mengabaikannya berarti kerugian rakyat tidak pernah dipulihkan.
 
 // ---------------------------------------------------------------------
-@@ACT 15 | Kuota Bijih | Menteri, konglomerat, dan sahabat yang dibeli dengan jantung anaknya | Direktur Penyidikan · Jaksa Utama Madya · Kejaksaan Agung
+@@ACT 17 | Kuota Bijih | Menteri, konglomerat, dan sahabat yang dibeli dengan jantung anaknya | Direktur Penyidikan · Jaksa Utama Madya · Kejaksaan Agung
 @promote Kenaikan pangkat: Jaksa Utama Madya. Di Gedung Bundar, pangkat hanya menentukan siapa yang ditanya pertama kali ketika sebuah perkara bocor.
 @jenjang dirdik
 // ---------------------------------------------------------------------
@@ -205,7 +206,7 @@ lintang: Saya dijebak, Pak Direktur. Semua orang di industri tahu Wiratama ingin
 
 === 4201 | Jantung Alya
 @place Gedung Bundar · Atap
-@time Tahun 9 · Bulan ke-8 · 22.00
+@time Tahun 10 · Bulan ke-8 · 22.00
 @bg night
 @focus Ketika sahabat menjadi pelaku: kewajiban hukum, kejujuran, dan kemanusiaan.
 @note Dimas meminta bertemu di atap Gedung Bundar. Ia tahu pemeriksaan pengawasan sudah dekat. Ia memutuskan bicara lebih dulu.
@@ -237,7 +238,7 @@ dimas: Saya yang memberi rute itu. Saya membunuh Endah, {nama}. Dengan jantung a
 @branch 4201
 @next 4202
 @place Rumah Sakit Jantung Nasional · Ruang Anak
-@time Tahun 9 · Bulan ke-8
+@time Tahun 10 · Bulan ke-8
 @bg hospital
 @focus Melindungi pihak yang tidak bersalah dari dampak perkara.
 @note Yayasan Wiratama Peduli menghentikan pembiayaan kontrol pascaoperasi Alya begitu Dimas bersaksi. Istri Dimas menghubungimu.
@@ -254,7 +255,7 @@ narrator: Alya mengangkat gambarnya dan menunjukkannya kepadamu. "Om, ini jantun
 
 === 4202 | Meridian Trust
 @place Gedung Bundar · Ruang Analisis
-@time Tahun 9 · Bulan ke-10
+@time Tahun 10 · Bulan ke-10
 @bg server
 @focus Penelusuran aset lintas negara dan bantuan timbal balik dalam masalah pidana.
 @note Pembayaran untuk Dimas, rekening JM, dan pengacara Galang berasal dari rekening yang sama di Singapura: Meridian Trust. Bank di luar negeri hanya memberi data melalui jalur resmi.
@@ -275,7 +276,7 @@ narrator: Akar-akar itu, dari Waringin, Tanjung Sela, Nusa Karya, semuanya menja
 
 === 4203 | Pasir Kuarsa
 @place Pelabuhan Khusus Wiratama · Teluk Bayan
-@time Tahun 10 · Bulan ke-1
+@time Tahun 11 · Bulan ke-1
 @bg harbor
 @focus Penegakan hukum tanpa pandang bulu terhadap pihak yang memberi bukti tentang orang lain.
 @note Kapal-kapal anak usaha Wiratama mengirim bijih ke Sorin dengan manifes "pasir kuarsa", memakai rekomendasi lama. Baskara selama ini menyerahkan bukti tentang pesaing sambil melakukan hal yang sama.
@@ -297,7 +298,7 @@ baskara: Saya bukan Darsa. Saya bukan bupati. Saya punya kawan yang lebih tinggi
 
 === 4204 | Kursi yang Mendadak Kosong
 @place Gedung Bundar · Ruang Jaksa Agung Muda Tindak Pidana Khusus
-@time Tahun 10 · Bulan ke-3
+@time Tahun 11 · Bulan ke-3
 @bg agung
 @focus Kesinambungan kepemimpinan dan menjaga perkara dari pergantian pejabat.
 @note Menteri Iskandar Mulya ditetapkan tersangka. JAM Pidsus Hasan Basri tiba-tiba mengundurkan diri "karena alasan kesehatan". Jaksa Agung menunjukmu sebagai Pelaksana Tugas JAM Pidsus.

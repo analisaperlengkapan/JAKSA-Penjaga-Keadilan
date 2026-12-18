@@ -1,5 +1,5 @@
 // =====================================================================
-// SAGA III · BATANG — bagian B (Akta 12–13 + ending Saga III)
+// SAGA III · BATANG — bagian B (Akta 13–14 + ending Saga III)
 // Bom di Simpang Lima, kotak deposit Endah, dan "Jalan Merdeka".
 // =====================================================================
 
@@ -9,7 +9,7 @@ galang | Galang Prakoso | GP | "Si Jam" · Mantan juru ledak kontraktor tambang 
 @@END
 
 // ---------------------------------------------------------------------
-@@ACT 12 | Bom di Simpang Lima | Mentor yang gugur, tiga pemuda, dan juru ledak yang tepat waktu | Wakil Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya
+@@ACT 13 | Bom di Simpang Lima | Mentor yang gugur, tiga pemuda, dan juru ledak yang tepat waktu | Wakil Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya
 @promote Promosi menjadi Wakil Kepala Kejaksaan Tinggi. Biasanya jabatan ini berarti pindah provinsi; Kajati Endah meminta Jaksa Agung mempertahankanmu di Nusa Karya sampai perkara Jaringan Tunas tuntas. Pengecualian itu tertulis di SK, dan setiap orang yang membacanya tahu alasannya.
 @jenjang wakajati
 // ---------------------------------------------------------------------
@@ -26,7 +26,7 @@ galang | Galang Prakoso | GP | "Si Jam" · Mantan juru ledak kontraktor tambang 
 
 === 3300 | Sehari sebagai Wakil
 @place Kejati Nusa Karya · Ruang Wakil Kepala Kejaksaan Tinggi
-@time Tahun 7 · Bulan ke-11 · Sehari sebelum Simpang Lima
+@time Tahun 8 · Bulan ke-11 · Sehari sebelum Simpang Lima
 @bg hq
 @focus Tugas Wakil Kepala Kejaksaan Tinggi: mengoordinasikan bidang, mengawasi disiplin pegawai, dan mewakili Kajati bila berhalangan.
 @note Hari pertamamu sebagai Wakajati. Endah akan terbang ke ibu kota esok pagi dan menitipkan Kejati kepadamu. Di meja menunggu laporan pengawasan yang tidak bisa ditunda.
@@ -58,7 +58,7 @@ narrator: Endah keluar tanpa menoleh. Di ambang pintu ia berhenti sebentar, sepe
 
 === 3301 | Simpang Lima, Pukul 05.47
 @place Bundaran Simpang Lima · Bandar Karya
-@time Tahun 7 · Bulan ke-11 · 05.47
+@time Tahun 8 · Bulan ke-11 · 05.47
 @bg crisis
 @focus Kepemimpinan dalam krisis: pengamanan lembaga, saksi, dan bukti, tanpa menyimpulkan terlalu cepat.
 @note Mobil dinas Kajati meledak di Simpang Lima dalam perjalanan ke bandara. Endah Larasati dinyatakan meninggal bersama sopirnya. Sebagai Wakajati, kamu menjadi Pelaksana Tugas Kepala Kejati.
@@ -82,7 +82,7 @@ narrator: Kamu tidak sempat bertanya bagaimana Dimas sudah mendengar. Telepon da
 
 === 3302 | Surat Pengakuan
 @place Polda Nusa Karya · Ruang Gelar Perkara
-@time Tahun 7 · Bulan ke-11
+@time Tahun 8 · Bulan ke-11
 @bg office
 @echelon Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya
 @jenjang plt_kajati
@@ -113,7 +113,7 @@ narrator: Tanjung Sela. Sungai merah. Smelter. Benang yang kamu tinggalkan dua t
 @branch 3302
 @next 3303
 @place RS Bhayangkara · Ruang Identifikasi Korban
-@time Tahun 7 · Bulan ke-11
+@time Tahun 8 · Bulan ke-11
 @bg hospital
 @echelon Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya
 @jenjang plt_kajati
@@ -135,7 +135,7 @@ forensik: Data gigi sah sebagai data primer, Pak. Tapi saya tidak suka kebetulan
 
 === 3303 | Kotak Nomor 1147
 @place Bank Pemerintah Cabang Bandar Karya · Ruang Kotak Deposit
-@time Tahun 7 · Bulan ke-12
+@time Tahun 8 · Bulan ke-12
 @bg archive
 @echelon Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya
 @jenjang plt_kajati
@@ -157,7 +157,7 @@ narrator: Agenda lama itu berisi satu halaman yang belum pernah kamu lihat. Tuju
 
 === 3304 | Tiga Pemuda
 @place Kejati Nusa Karya · Ruang Penelitian Berkas
-@time Tahun 8 · Bulan ke-1
+@time Tahun 9 · Bulan ke-1
 @bg archive
 @echelon Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya
 @jenjang plt_kajati
@@ -181,7 +181,7 @@ narrator: Telepon dari ibu kota: "Publik butuh kepastian, Pak Plt. Kami harap be
 
 === 3305 | Dua Jam Tangan
 @place Rutan Polda Nusa Karya · Ruang Isolasi
-@time Tahun 8 · Bulan ke-3
+@time Tahun 9 · Bulan ke-3
 @bg detention
 @echelon Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya
 @jenjang plt_kajati
@@ -208,7 +208,7 @@ narrator: Ia mendorong kertas lusuh ke arahmu. Dua nama, dua jadwal. "E. Larasat
 ! Menetapkan fokus penyidikan wajar, tetapi kebocoran informasi rute pejabat adalah petunjuk penting tentang jaringan pelaku.
 
 // ---------------------------------------------------------------------
-@@ACT 13 | Jaringan Tunas | Dua ratus empat belas akar, satu vila di bukit, dan alamat bernama Jalan Merdeka | Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Muda · Kejati Nusa Karya
+@@ACT 14 | Jaringan Tunas | Dua ratus empat belas akar, satu vila di bukit, dan alamat bernama Jalan Merdeka | Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Muda · Kejati Nusa Karya
 @promote Sejak bom Simpang Lima kamu memegang jabatan Pelaksana Tugas Kepala Kejaksaan Tinggi Nusa Karya. Pangkatmu naik menjadi Jaksa Utama Muda, tetapi kursi Endah tetap terasa pinjaman.
 @jenjang plt_kajati
 // ---------------------------------------------------------------------
@@ -224,7 +224,7 @@ narrator: Ia mendorong kertas lusuh ke arahmu. Dua nama, dua jadwal. "E. Larasat
 
 === 3401 | Peta Akar
 @place Kejati Nusa Karya · Ruang Perang Lantai Tujuh
-@time Tahun 8 · Bulan ke-4
+@time Tahun 9 · Bulan ke-4
 @bg hq
 @focus Membangun perkara pencucian uang berjejaring dan koordinasi dengan Kejaksaan Agung.
 @note Data PPATK, server Kilat Data, dan USB Endah digabungkan. Jaringan Tunas terdiri atas 214 entitas di empat provinsi yang mengalirkan dana ke kampanye Gubernur, anak usaha Wiratama, dan rekening berkode JM.
@@ -246,7 +246,7 @@ narrator: Yayasan yang sama yang membayar ongkos kirim surat-surat merpati. Uang
 
 === 3402 | Vila di Bukit Pinus
 @place Bukit Pinus · Vila Peristirahatan Keluarga Atmaja
-@time Tahun 8 · Bulan ke-5 · 04.30
+@time Tahun 9 · Bulan ke-5 · 04.30
 @bg night
 @focus Penangkapan buronan di properti pejabat: surat perintah, koordinasi, dan keselamatan.
 @note Wibisono, yang kabur saat berstatus tahanan kota, terlacak bersembunyi di vila keluarga Gubernur. Vila dijaga petugas keamanan swasta bersenjata.
@@ -267,7 +267,7 @@ narrator: Kamu tidak memberi tahu Dimas soal Bukit Pinus. Kamu hanya memberi tah
 @branch 3402
 @next 3403
 @place Bukit Pinus · Jalan Berbatu
-@time Tahun 8 · Bulan ke-5 · 04.52
+@time Tahun 9 · Bulan ke-5 · 04.52
 @bg night
 @focus Keselamatan dalam operasi berisiko tinggi ketika ancaman sudah memuncak.
 @note Ancaman terhadapmu sudah terlalu tinggi. Ketika tim mendekat, tembakan terdengar dari arah vila. Seseorang sudah menunggu kedatanganmu.
@@ -283,7 +283,7 @@ maya: Pak! Turun! Mereka tahu mobil Bapak yang mana!
 
 === 3403 | Tukang Jahit Bicara
 @place Kejati Nusa Karya · Ruang Pemeriksaan Khusus
-@time Tahun 8 · Bulan ke-6
+@time Tahun 9 · Bulan ke-6
 @bg office
 @focus Saksi pelaku yang bekerja sama dalam pencucian uang dan informasi tentang pelaku di tingkat lebih tinggi.
 @note Wibisono bersedia menjadi saksi pelaku yang bekerja sama. Ia takut bernasib seperti Endah. Ia mengungkap siapa pemesan Jaringan Tunas.
@@ -306,7 +306,7 @@ wibisono: Saya punya rekaman. Gubernur memerintahkan yayasan istrinya dipakai se
 
 === 3404 | Praperadilan Gubernur
 @place Pengadilan Negeri Bandar Karya · Ruang Sidang Praperadilan
-@time Tahun 8 · Bulan ke-8
+@time Tahun 9 · Bulan ke-8
 @bg court
 @focus Praperadilan atas penetapan tersangka: minimal dua alat bukti yang sah.
 @note Gubernur Surya Atmaja ditetapkan tersangka dan mengajukan praperadilan. Hakim tunggal menguji apakah penetapan tersangka didasarkan pada minimal dua alat bukti yang sah.
@@ -327,29 +327,31 @@ narrator [?usb_disembunyikan]: Kamu merasakan keringat dingin. USB itu pernah te
 > Hadi membongkar kredibilitas keduanya: seorang pembunuh bayaran dan seorang buronan. Hakim mengabulkan sebagian permohonan. Penetapan tersangka harus diulang dengan bukti baru.
 ! Keterangan saksi pelaku perlu dikuatkan bukti lain. Bergantung hanya pada keterangan orang yang kredibilitasnya mudah diserang berisiko di praperadilan.
 
-=== 3405 | Dari Batang ke Dahan
+=== 3405 | Di Bawah Foto Endah
 @place Kejati Nusa Karya · Aula Utama
-@time Tahun 8 · Bulan ke-11
+@time Tahun 9 · Bulan ke-11
 @bg hq
 @echelon Kepala Kejaksaan Tinggi · Jaksa Utama Muda · Kejati Nusa Karya
 @jenjang kajati
-@focus Kepemimpinan Kejati, warisan pimpinan sebelumnya, dan langkah ke tingkat nasional.
-@note Gubernur Surya Atmaja didakwa. Pelaksana tugas biasanya tidak didefinitifkan di kursi yang sama, tetapi Jaksa Agung membuat pengecualian selama perkara Gubernur berjalan: kamu dilantik sebagai Kepala Kejaksaan Tinggi Nusa Karya. Tak lama, Kejaksaan Agung memanggilmu untuk jabatan Direktur Penyidikan pada Jaksa Agung Muda Tindak Pidana Khusus.
+@focus Pelantikan Kajati; rencana tuntutan berjenjang dan tanggung jawab pimpinan atas tuntutan perkara besar.
+@note Gubernur Surya Atmaja didakwa. Pelaksana tugas biasanya tidak didefinitifkan di kursi yang sama, tetapi Jaksa Agung membuat pengecualian selama perkara Gubernur berjalan: kamu dilantik sebagai Kepala Kejaksaan Tinggi Nusa Karya. Pekerjaan pertamamu sudah menunggu di meja: rencana tuntutan perkara Gubernur.
 narrator: Aula utama Kejati dihias janur dan foto besar Endah Larasati di samping panggung. Kamu dilantik di bawah tatapan foto itu.
 narrator [?gubernur_tersangka_sah]: Gubernur Surya Atmaja duduk di kursi terdakwa Pengadilan Tipikor sejak bulan lalu. Ny. Melinda menjadi saksi yang paling banyak menangis.
 narrator [?pemuda_bebas]: Fikri lulus sarjana teknik bulan ini. Skripsinya tentang sistem peringatan dini longsor untuk Lembah Hijau. Halaman persembahannya: "Untuk Bu Endah, yang tidak sempat saya kenal."
 sari: Hasil DNA pembanding sudah datang, Pak. Cocok, katanya. Tapi sampel pembandingnya dari sikat gigi di rumah dinas Bu Endah, yang dikirim "asisten rumah tangga" yang sudah berhenti bekerja.
 narrator [?dvi_dicatat]: Sari meletakkan berkas itu di mejamu dan menutupnya pelan, seperti menutup peti.
-dimas: (di lobi, setelah pelantikan) Gedung Bundar sudah menunggumu, Direktur. Saya Kasubdit di bawahmu nanti. Lucu, ya? Seperti diklat dulu, kamu di depan, saya di belakang.
-narrator: Dimas tertawa, tetapi matanya tidak. Ia memeriksa ponselnya tiga kali dalam satu menit. Ketika kamu bertanya kabar Alya, ia menjawab terlalu cepat: "Baik. Baik sekali. Operasinya sudah dijadwalkan. Di luar negeri. Ada yang bantu biayanya."
-narrator: Amplop merpati, diselipkan di antara karangan bunga ucapan selamat: "Dari batang ke dahan. Di dahan, angin lebih kencang dan semua orang bisa melihatmu. Aku juga."
-? Ke mana langkahmu berikutnya?
-* [10 i+1 l+1 ->4101] Terima panggilan ke Kejaksaan Agung sebagai Direktur Penyidikan pada JAM Pidsus.
-> Kamu menyerahkan jabatan Kajati kepada penggantimu setelah lima bulan. Di koper, agenda Endah, USB berlabel hash, dan daftar pendek nama-nama di ibu kota yang tahu rute ke bandara.
-! Penugasan ke Kejaksaan Agung memberi kewenangan menangani perkara berskala nasional, termasuk supervisi perkara besar di daerah.
-* [10 FIN:s3] Tetap menjadi Kajati Nusa Karya. Selesaikan warisan Endah di provinsi ini.
-> Kamu menolak dengan surat yang sopan. Jakarta tidak membalas. Provinsi ini masih punya dua ratus empat belas akar yang perlu dicabut satu per satu.
-! Kepala Kejaksaan Tinggi memimpin penegakan hukum di tingkat provinsi dan menyupervisi seluruh Kejari di wilayahnya.
+maya: Tim penuntut perkara Gubernur menyerahkan rencana tuntutan, Pak. Lima belas tahun penjara, uang pengganti sesuai aliran yang terbukti, dan perampasan vila Bukit Pinus. Mereka butuh persetujuan Kajati minggu ini.
+narrator: Sore harinya, telepon dari nomor Jakarta yang tidak kamu kenal. Suara laki-laki, sopan sekali: "Pak Kajati baru. Selamat. Kami hanya berharap tuntutannya manusiawi. Beliau sudah tua, dan banyak jasanya."
+? Bagaimana kamu memeriksa rencana tuntutan perkara Gubernur?
+* [10 i+2 l+2 +rentut_objektif] Teliti rencana tuntutan berdasarkan fakta persidangan, kerugian negara, peran terdakwa, dan pemulihan aset; tulis alasan setiap persetujuan atau koreksi dalam catatan resmi; catat telepon tadi dan laporkan sebagai upaya memengaruhi perkara.
+> Kamu mengoreksi satu hal: uang pengganti ditambah dengan aliran Jaringan Tunas yang sudah dibuktikan di persidangan. Catatanmu tiga halaman. Tim penuntut membacanya dan berhenti bertanya-tanya apakah Kajati baru akan "bermain".
+! Rencana tuntutan diajukan berjenjang kepada pimpinan untuk menjaga keseragaman dan akuntabilitas. Persetujuan pimpinan harus didasarkan pada fakta persidangan dan didokumentasikan; tekanan dari luar dicatat, bukan diikuti.
+* [5 +rentut_objektif] Setujui apa adanya. Tim penuntut paling memahami perkaranya.
+> Rencana tuntutan disetujui dalam satu hari. Telepon dari Jakarta tidak pernah kamu ceritakan kepada siapa pun.
+! Kepercayaan kepada tim itu baik, tetapi pimpinan tetap bertanggung jawab memeriksa tuntutan perkara besar dan melaporkan upaya intervensi.
+* [1 i-6 +rentut_ditawar] Turunkan tuntutan menjadi sepuluh tahun. "Manusiawi", kata penelepon itu, dan kamu baru seminggu di kursi ini.
+> Tim penuntut membacakan tuntutan sepuluh tahun dengan suara datar. Di bangku pengunjung, Fikri berdiri dan keluar ruangan tanpa menoleh.
+! Menurunkan tuntutan karena permintaan pihak luar, tanpa dasar fakta persidangan, adalah penyalahgunaan kewenangan pimpinan dalam sistem rencana tuntutan.
 
 // ---------------------------------------------------------------------
 // ENDING SAGA III
@@ -379,11 +381,29 @@ epi maya: Wibisono tertangkap sepuluh menit kemudian. Sepuluh menit. Bapak cukup
 epi dimas: Saya kehilangan dua orang dalam setahun. Persis seperti yang saya takutkan.
 epi merpati: "Kamu berlari terlalu cepat ke arah yang benar. Itu juga cara untuk kalah."
 
+@@ENDING kurir_hilang | Kurir yang Hilang | early
+Kamu menarik tim dan membiarkan saksi berusia sembilan belas tahun pulang sendirian di bawah pengawasan pembuntut.
+epi narrator: Ponsel Dodi ditemukan di saluran air Pasar Subuh tiga hari kemudian. Dodi tidak pernah ditemukan. BNN menghentikan kerja sama dengan Kejati Nusa Karya, dan Irawati Siahaan meminta mutasi.
+epi irawati: Bapak bilang penyamaran harus dijaga. Penyamaran siapa, Pak? Anak itu tidak menyamar. Anak itu percaya.
+epi merpati: "Batang yang mengorbankan tunasnya sendiri tidak akan pernah menjadi dahan."
+
+@@ENDING kripto_raib | Dompet yang Raib | early
+Kamu memindahkan aset kripto sitaan ke dompet yang dipegang satu orang. Empat ratus ribu dolar hilang bersama orang itu.
+epi narrator: Penyidik yang memegang dompet itu terakhir terlihat di bandara dengan tiket sekali jalan. Aset sitaan tidak pernah kembali, dan Kalapas Benny Tarigan mengajukan praperadilan dengan dalil "barang bukti dikuasai tanpa prosedur". Ia menang.
+epi vania: Kami sudah menyarankan dompet bersama dengan tanda tangan ganda, Pak. Tertulis, di surel jam dua pagi itu.
+epi hadi: Aset digital itu seperti kepercayaan, Pak Kajati. Sekali berpindah tangan tanpa catatan, tidak ada yang bisa membuktikan siapa pemiliknya.
+
 @@ENDING s3_batang_kokoh | Batang yang Kokoh | saga:s3 | I>=76 ?b_usb_endah ?b_jalan_merdeka !baskara_deal #3:pemuda_bebas,galang_bersaksi,gubernur_tersangka_sah,korban_dipulihkan,usb_sah,tuntutan_berat_sah,b_server_kilat
 Kamu menegakkan batang di tengah badai: bank yang dirampok mesin, bencana yang dijual, bom yang menyasar mentormu. Dan kamu menemukan alamat yang tidak tercantum di peta mana pun: Jalan Merdeka.
 epi narrator: Kamu memilih tetap di Nusa Karya. Peta 214 akar Tunas tergantung di ruang perang sampai titik terakhir dicoret.
 epi fikri [?pemuda_bebas]: Sistem peringatan longsor kami sudah dipasang di tiga desa. Kalau Bapak lewat, mampirlah. Kami beri nama alatnya "Endah".
 epi merpati: "Kamu sudah tahu terlalu banyak untuk berhenti, dan terlalu sedikit untuk menang. Aku akan menunggu di dahan."
+
+@@ENDING s3_dinding_runtuh | Dinding yang Runtuh | saga:s3 | I>=70 ?kalapas_disidik ?kripto_dibekukan !baskara_deal
+Kamu memimpin Kejati Nusa Karya dan meruntuhkan dinding yang selama ini melindungi peredaran dari dalam lapas.
+epi narrator: Kamu memilih tetap menjadi Kajati Nusa Karya sampai SK berikutnya. Sel sembilan blok C dijadikan gudang alat olahraga. Sipir-sipir baru dilatih untuk melaporkan, bukan menerima.
+epi dodi [?dodi_selamat]: Saya kuliah lagi, Pak, lewat program di lapas. Jurusan saya akuntansi. Kata dosen saya, saya teliti mencatat. Saya bilang saya pernah belajar dari buku yang salah.
+epi merpati: "Kamu menemukan satu akun di Saint Corvin. Di sana ada dua juta perusahaan. Yang kamu temukan hanya pintu belakangnya."
 
 @@ENDING s3_kajati_nusa | Kajati Nusa Karya | saga:s3 | I>=78
 Kamu memimpin Kejati yang kehilangan pemimpinnya, dan membuatnya berdiri lagi. Tidak semua akar tercabut, tetapi batangnya tidak tumbang.

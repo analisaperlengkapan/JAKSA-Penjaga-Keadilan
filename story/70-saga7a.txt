@@ -1,20 +1,20 @@
 // =====================================================================
-// SAGA VII · BENIH — bagian A (Akta 26–27)
+// SAGA VII · BENIH — bagian A (Akta 28–29)
 // Makam yang kosong, guru yang menjadi Penenun, dan konvensi seratus delapan puluh negara.
 // =====================================================================
 
 @@CAST
-penenun | Endah Larasati | EL | Penenun · Kursi Asia Tenggara Dewan Kanopi | Penenun | #d1a85e | hijab glasses grey | Endah Larasati. Guru pertamamu. Dimakamkan delapan tahun lalu. Masih menulis sesuatu di agenda kecil.
+penenun | Endah Larasati | EL | Penenun · Kursi Asia Tenggara Dewan Kanopi | Penenun | #d1a85e | hijab glasses grey | Endah Larasati. Guru pertamamu. Dimakamkan hampir sepuluh tahun lalu. Masih menulis sesuatu di agenda kecil.
 ayu | Ayu Rahmawati | AR | Mahasiswi keperawatan · putri almarhumah Sumarni | Putri Sumarni | #b8c9b0 | hijab | Ayu Rahmawati, dua puluh satu tahun. Ibunya tewas dalam bom mobil yang tercatat menewaskan orang lain.
 @@END
 
 @@SAGA 7 | Benih | Puncak | Konvensi dunia di Jakarta. Guru yang gugur ternyata hidup dan menenun jaringan di atas negara-negara. Seratus delapan puluh negara hendak menanam benih tatanan baru: dunia tanpa korupsi, dan tanpa kedaulatan untuk mengoreksi.
 @start 7101
 @stats I=80 L=86 T=85
-@flags b_akta_berkah b_merpati_jejak wibisono_disidik bagas_pulih kael_dpo b_usb_endah usb_sah b_jalan_merdeka b_dvi_ragu dvi_dicatat pemuda_bebas endah_dipercaya perkara_mirah_dihentikan korban_dipulihkan harun_dilepas pasir_putih_pulih tiara_dilindungi dimas_jc alya_aman b_meridian_trust b_johan_pesan paulus_bersaksi b_kirana_merpati pertemuan_dicatat b_merpati_sebelas b_proyek_cermin citra_dilindungi b_arsip_merah data_disegel b_infus_diganti b_kanopi_nota kirana_saksi presiden_tahu b_pilot_tiga brenner_png mk_bukti_kuat hartono_adil b_halcyon_induk arbiter_ditolak klaim_ditolak b_arus_selatan b_penyadap_kabel b_folder_dewan b_kael_intel kael_diadili konsuler_dipenuhi diplomasi_tegas b_dua_tujuan b_dua_bendera corvin_mla lhkpn_terbuka b_tujuh_perwalian b_weaver_trust jit_dibentuk forum_tegas b_lumen_data lumen_ditolak b_rekaman_dewan b_suara_penenun kunci_sah kursi_ditolak
+@flags b_akta_berkah b_merpati_jejak wibisono_disidik bagas_pulih kael_dpo b_usb_endah usb_sah b_jalan_merdeka b_dvi_ragu dvi_dicatat pemuda_bebas endah_dipercaya perkara_mirah_dihentikan korban_dipulihkan harun_dilepas pasir_putih_pulih tiara_dilindungi dimas_jc alya_aman b_meridian_trust b_johan_pesan paulus_bersaksi b_kirana_merpati pertemuan_dicatat b_merpati_sebelas b_proyek_cermin citra_dilindungi b_arsip_merah data_disegel b_infus_diganti b_kanopi_nota kirana_saksi presiden_tahu b_pilot_tiga brenner_png mk_bukti_kuat hartono_adil b_halcyon_induk arbiter_ditolak klaim_ditolak b_arus_selatan b_penyadap_kabel b_folder_dewan b_kael_intel kael_diadili konsuler_dipenuhi diplomasi_tegas b_dua_tujuan b_dua_bendera corvin_mla lhkpn_terbuka b_tujuh_perwalian b_weaver_trust jit_dibentuk forum_tegas b_lumen_data lumen_ditolak b_rekaman_dewan b_suara_penenun kunci_sah kursi_ditolak b_hgu_kemuning hgu_diperiksa darmi_dimaafkan pilkada_bersih aldo_saksi b_pkdd_kemuning pkdd_dilaporkan serah_terima_rapi rentut_objektif b_corvin_custody b_garda_corvin corvin_dicatat kalapas_disidik kripto_dibekukan dodi_selamat kobra_dilindungi b_utusan_kejaksaan utusan_dilaporkan b_kunci_kanopi rennard_diperiksa b_agen_t114 t114_dilacak rio_bersaksi b_perintah_weaver
 
 // ---------------------------------------------------------------------
-@@ACT 26 | Penenun | Makam yang kosong dan guru yang menenun jaringan | Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung
+@@ACT 28 | Penenun | Makam yang kosong dan guru yang menenun jaringan | Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung
 @summary Endah Larasati tidak pernah mati. Seseorang lain tewas di mobilnya, dan gurumu kini duduk di salah satu dari tujuh kursi.
 @promote Presiden Arifin terpilih kembali dan mengangkatmu kembali sebagai Jaksa Agung Republik Indonesia.
 @difficulty Puncak
@@ -34,13 +34,13 @@ ayu | Ayu Rahmawati | AR | Mahasiswi keperawatan · putri almarhumah Sumarni | P
 
 === 7101 | Makam yang Kosong
 @place Pemakaman Umum · Bandar Karya
-@time Tahun 17 · Bulan ke-2 · 05.30
+@time Tahun 18 · Bulan ke-2 · 05.30
 @bg village
 @focus Ekshumasi sesuai hukum: izin, keluarga, dan pemeriksaan forensik.
-@note Rekaman suara Penenun dan keraguan identifikasi korban delapan tahun lalu cukup untuk membuka kembali penyidikan. Kamu meminta ekshumasi makam Endah Larasati.
+@note Rekaman suara Penenun dan keraguan identifikasi korban sembilan tahun lalu cukup untuk membuka kembali penyidikan. Kamu meminta ekshumasi makam Endah Larasati.
 narrator: Kabut pagi menggantung rendah di pemakaman Bandar Karya. Nisan itu masih bersih, dengan tulisan yang dulu kamu pilih sendiri: "Endah Larasati. Penjaga Keadilan."
 narrator: Dokter Yohanes Tambunan, kini kepala laboratorium forensik nasional, berdiri di samping liang dengan sarung tangan. Rambutnya sudah putih semua. Di belakangnya, adik perempuan Endah memegang surat persetujuan keluarga dengan tangan gemetar.
-forensik: Delapan tahun lalu saya menulis "identifikasi belum meyakinkan" di laporan saya. Seseorang mengubahnya menjadi "teridentifikasi" sebelum dikirim. Saya sudah lama menunggu ada yang membuka ini.
+forensik: Sembilan tahun lalu saya menulis "identifikasi belum meyakinkan" di laporan saya. Seseorang mengubahnya menjadi "teridentifikasi" sebelum dikirim. Saya sudah lama menunggu ada yang membuka ini.
 ? Bagaimana ekshumasi dilaksanakan?
 * [10 i+2 l+2 +b_dna_berbeda +ekshumasi_sah] Laksanakan sesuai prosedur: atas permintaan penyidik, dengan persetujuan keluarga dan pemberitahuan kepada pemuka agama setempat, dipimpin dokter forensik, dengan berita acara dan pengambilan sampel yang terdokumentasi.
 > Hasil DNA keluar sembilan hari kemudian. Dokter Yohanes membacakannya sendiri kepadamu. "Bukan Endah. Perempuan, empat puluhan, pernah melahirkan. Kami belum tahu siapa dia." Adik Endah menangis, dan kamu tidak tahu apakah karena lega atau takut.
@@ -54,10 +54,10 @@ forensik: Delapan tahun lalu saya menulis "identifikasi belum meyakinkan" di lap
 
 === 7102 | Elena Laras
 @place Kantor Imigrasi · Ruang Data Perlintasan
-@time Tahun 17 · Bulan ke-3
+@time Tahun 18 · Bulan ke-3
 @bg archive
 @focus Penelusuran identitas palsu dan jejak lintas negara melalui kerja sama resmi.
-@note Tim menelusuri catatan perlintasan pada hari bom meledak di Simpang Lima, delapan tahun lalu.
+@note Tim menelusuri catatan perlintasan pada hari bom meledak di Simpang Lima, sembilan tahun lalu.
 narrator: Ribuan baris data perlintasan dari hari itu. Maya menyaring: perempuan, lima puluhan, keluar dari bandara Bandar Karya dalam enam jam setelah ledakan.
 maya: Ini. Elena Laras. Paspor Saint Corvin. Keluar pukul 09.40, dua jam setelah bom. Foto paspornya... Pak, lihat sendiri.
 narrator: Foto itu buram, tanpa kerudung, rambut dipotong pendek, tanpa kacamata. Tetapi caranya menatap kamera, sedikit mengangkat dagu, seperti sedang menilai saksi yang berbohong. Kamu mengenal tatapan itu.
@@ -72,7 +72,7 @@ narrator [?jit_dibentuk]: Tim penyidikan bersama mengirimkan data dari dua negar
 
 === 7103 | Kejari Waringin, Pukul Sembilan Malam
 @place Bekas Gedung Kejari Waringin
-@time Tahun 17 · Bulan ke-4 · 21.00
+@time Tahun 18 · Bulan ke-4 · 21.00
 @bg office
 @focus Berhadapan dengan guru yang menjadi pelaku: kewajiban, kekebalan, dan godaan.
 @note Sebuah amplop bercap tenun memintamu datang ke bekas gedung Kejari Waringin, kini kosong dan menunggu dipugar. Kamu datang dengan sepengetahuan Presiden dan pengamanan di luar.
@@ -96,7 +96,7 @@ narrator [?b_weaver_trust]: Kamu ingin menangkapnya. Tetapi Kementerian Luar Neg
 
 === 7104 | Sumarni
 @place Gedung Bundar · Ruang Tim Simpang Lima
-@time Tahun 17 · Bulan ke-5
+@time Tahun 18 · Bulan ke-5
 @bg agung
 @focus Korban yang terlupakan dan hak keluarganya atas kebenaran.
 @note Nama yang ditinggalkan Endah cocok dengan data kepegawaian Kejati Nusa Karya: Sumarni, petugas kebersihan, dilaporkan "pindah kerja ke luar kota" tepat setelah bom.
@@ -118,7 +118,7 @@ maya: Kiriman uangnya dari rekening Meridian Trust, Pak. Mereka membayar keluarg
 @branch 7104
 @next 7105
 @place Kamar Kos · Bandar Karya
-@time Tahun 17 · Bulan ke-5
+@time Tahun 18 · Bulan ke-5
 @bg village
 @focus Barang milik korban sebagai bukti dan pembuktian melalui data operator.
 @note Ayu Rahmawati, putri Sumarni, menerima kabar itu di kamar kosnya. Setelah lama diam, ia mengambil kotak sepatu dari bawah ranjang.
@@ -137,7 +137,7 @@ ayu: Bu Kajati yang menyuruhnya? Perempuan yang dimakamkan dengan nama orang lai
 
 === 7105 | Benang yang Ditarik
 @place Gedung Bundar · Ruang Tanpa Jendela
-@time Tahun 17 · Bulan ke-7
+@time Tahun 18 · Bulan ke-7
 @bg archive
 @focus Menyusun perkara besar terhadap jaringan yang dilindungi kekebalan, dengan tenggat yang ditentukan lawan.
 @note Konvensi Integritas Global tinggal lima bulan lagi. Tim harus memutuskan perkara apa yang akan dibangun lebih dulu, dan di forum mana.
@@ -153,7 +153,7 @@ ratna: Kita tidak bisa menyentuh Varga dan Endah selama Konvensi; mereka kebal u
 ! Menunggu tanpa langkah memberi lawan waktu. Banyak tindakan hukum tetap dapat diambil terhadap pihak tanpa kekebalan dan terhadap aset.
 
 // ---------------------------------------------------------------------
-@@ACT 27 | Konvensi | Seratus delapan puluh negara dan satu pasal yang menghapus koreksi | Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung
+@@ACT 29 | Konvensi | Seratus delapan puluh negara dan satu pasal yang menghapus koreksi | Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung
 @summary Jakarta menjadi tuan rumah Konvensi Integritas Global. Di balik pidato tentang dunia tanpa korupsi, sebuah pasal hendak menempatkan LUMEN di atas pengadilan setiap negara.
 @jenjang ja
 // ---------------------------------------------------------------------
@@ -170,13 +170,13 @@ ratna: Kita tidak bisa menyentuh Varga dan Endah selama Konvensi; mereka kebal u
 
 === 7201 | Tuan Rumah
 @place Kementerian Luar Negeri · Ruang Perundingan
-@time Tahun 17 · Bulan ke-9
+@time Tahun 18 · Bulan ke-9
 @bg palace
 @focus Perjanjian tuan rumah, cakupan kekebalan, dan pertimbangan hukum Jaksa Agung kepada pemerintah.
 @note Kementerian Luar Negeri meminta pertimbangan hukum Jaksa Agung atas perubahan perjanjian tuan rumah Konvensi. Komisi persiapan meminta kekebalan diperluas bagi "seluruh staf dan penasihat".
 narrator: Menteri Luar Negeri Bonifasius Siregar meletakkan dua versi perjanjian di meja. Versi lama memberi kekebalan untuk perbuatan dalam rangka tugas resmi. Versi baru, usulan komisi persiapan, menghapus frasa "dalam rangka tugas resmi".
 boni: Mereka bilang ini standar. Saya bilang menarik. Kalau kita tolak, Konvensi pindah ke negara lain, dan Indonesia kehilangan muka di depan seratus delapan puluh negara.
-narrator: Tanpa frasa itu, Endah dan Varga kebal atas segala perbuatan, termasuk yang terjadi delapan tahun lalu di Simpang Lima.
+narrator: Tanpa frasa itu, Endah dan Varga kebal atas segala perbuatan, termasuk yang terjadi hampir sepuluh tahun lalu di Simpang Lima.
 ? Apa pertimbangan hukummu?
 * [10 i+2 l+3 +kekebalan_dibatasi] Sarankan menolak perluasan itu: kekebalan hanya untuk perbuatan dalam rangka tugas resmi, sesuai praktik internasional; negara tuan rumah berhak meminta pencabutan kekebalan; dan tidak ada kekebalan yang berlaku surut untuk perbuatan sebelum Konvensi.
 > Komisi persiapan memprotes selama seminggu, lalu menyerah. Konvensi tetap di Jakarta. Frasa "dalam rangka tugas resmi" tetap ada, dan kamu menyimpan salinan perjanjian itu di laci, di samping agenda Endah.
@@ -187,7 +187,7 @@ narrator: Tanpa frasa itu, Endah dan Varga kebal atas segala perbuatan, termasuk
 
 === 7202 | Pasal 9
 @place Gedung Bundar · Ruang Kajian Hukum
-@time Tahun 17 · Bulan ke-10
+@time Tahun 18 · Bulan ke-10
 @bg agung
 @focus Perjanjian internasional, konstitusi, dan proses persetujuan DPR.
 @note Draf final Konvensi tiba. Pasal 9 mengatur kewajiban negara anggota menangguhkan pejabat yang dinilai "merah" oleh LUMEN dalam tiga puluh hari.
@@ -207,7 +207,7 @@ narrator [?b_lumen_data]: Kamu ingat wajah Presiden Arifin di layar LUMEN di Jen
 
 === 7203 | Hibah Integritas
 @place Hotel Delegasi · Jakarta
-@time Tahun 17 · Bulan ke-11
+@time Tahun 18 · Bulan ke-11
 @bg night
 @focus Suap kepada anggota parlemen dan batas kekebalan pemberi suap.
 @note Tim penyidikan bersama menemukan "hibah integritas" dari Corvin Futures kepada delegasi beberapa negara dan seorang anggota DPR yang paling gencar mendukung ratifikasi tanpa perubahan.
@@ -229,7 +229,7 @@ narrator [?brenner_png]: Brenner pernah dinyatakan persona non grata. Kini ia ke
 @branch 7203
 @next 7204
 @place Hotel Delegasi · Lantai 12
-@time Tahun 17 · Bulan ke-11 · 22.40
+@time Tahun 18 · Bulan ke-11 · 22.40
 @bg night
 @focus Tertangkap tangan dan kekebalan fungsional dalam satu ruangan.
 @note Rizal Fahmi menerima koper dari Lukas Brenner di kamar 1207. Tim menunggu aba-aba.
@@ -246,7 +246,7 @@ brenner: (melalui radio, ketika kamu tiba) Kita bertemu lagi, Bapak. Saya bilang
 
 === 7204 | Skor Merah
 @place Istana Negara · Ruang Kerja Presiden
-@time Tahun 17 · Bulan ke-12
+@time Tahun 18 · Bulan ke-12
 @bg palace
 @focus Penilaian algoritma, tekanan publik, dan asas praduga tak bersalah.
 @note Seminggu sebelum pemungutan suara, LUMEN menerbitkan "Indeks Integritas Pejabat Dunia" secara terbuka. Presiden Indonesia dinilai merah.
@@ -263,26 +263,3 @@ arifin: Rakyat bertanya kenapa Jaksa Agung tidak memeriksa Presiden yang "merah"
 * [0 i-15 END:algoritma_berkuasa] Buka penyelidikan terhadap Presiden. Kalau LUMEN menilai merah, pasti ada sesuatu.
 > Penyelidikan diumumkan sore itu. Presiden mundur seminggu kemudian. Indonesia meratifikasi konvensi tanpa perubahan, dan kamu menjadi Jaksa Agung pertama yang memulai perkara karena perintah mesin.
 ! Membuka penyelidikan semata-mata berdasarkan skor algoritma yang dibangun dari data ilegal melanggar asas praduga tak bersalah dan menyerahkan penegakan hukum kepada pihak asing.
-
-=== 7205 | Malam Sebelum Pemungutan Suara
-@place Masjid Kecil · Belakang Gedung Konvensi
-@time Tahun 18 · Bulan ke-1 · 23.00
-@bg night
-@focus Pelaku yang berbalik: kebenaran sebagai kunci, perlindungan, dan pertanggungjawaban yang tetap berjalan.
-@note Malam sebelum pemungutan suara, Endah memintamu bertemu di sebuah masjid kecil di belakang gedung Konvensi. Kamu membawa berkas Sumarni.
-narrator: Masjid kecil itu sepi, hanya seorang marbot yang menyapu teras. Endah duduk di serambi dengan mukena abu-abu, agenda kecilnya di pangkuan. Ia tampak lebih tua dari delapan tahun lalu. Ia tampak sangat lelah.
-penenun: Besok semuanya selesai, {nama}. Atau dimulai. Aku hanya ingin melihatmu sekali lagi, sebelum dunia berubah.
-narrator [?b_ponsel_lokasi]: Kamu meletakkan berkas di antara kalian: foto Sumarni, pesan "pindahkan mobil saya", dan data operator.
-you [?b_ponsel_lokasi]: Pukul 07.12 ponsel Ibu ada di kantor Kanopi Advisory. Ibu sudah di bandara sejak 06.30. Mereka memakai nama Ibu untuk menyuruh perempuan yang membersihkan ruangan Ibu setiap pagi masuk ke mobil itu.
-narrator [?b_ponsel_lokasi]: Endah membaca berkas itu tiga kali. Tangannya mulai gemetar. "Mereka bilang mobil itu kosong. Varga bersumpah padaku, mobil itu kosong." Ia menangis tanpa suara, seperti orang yang sudah lupa caranya.
-narrator [!b_ponsel_lokasi]: Kamu menunjukkan foto Sumarni. Endah menatapnya lama. "Aku tidak tahu siapa dia. Varga bilang mobil itu kosong." Kamu tidak punya bukti yang bisa membantahnya. Ia menutup berkas itu dan berdiri.
-? Apa yang kamu lakukan?
-* [10 i+3 l+3 ?b_ponsel_lokasi +endah_berbalik +b_kunci_penenun] Minta Endah melepaskan kekebalannya dengan mengundurkan diri dari komisi, bersaksi besok di depan Konvensi, dan menyerahkan arsip Weaver Trust; tawarkan perlindungan LPSK, dan katakan jujur bahwa ia tetap akan diadili.
-> Endah membuka agenda kecilnya dan merobek halaman terakhir: tujuh lingkaran, satu bertuliskan "E.L.", kini ia coret. Ia menyerahkan diska kecil dari balik mukenanya. "Arsip Weaver Trust. Perintah Varga untuk infus Presidenmu. Perintah untuk Simpang Lima. Asal-usul data LUMEN. Aku akan bersaksi. Lalu adili aku, muridku. Dengan berita acara yang rapi."
-! Pelaku yang bersedia bersaksi dapat dilindungi, tetapi pertanggungjawaban pidananya tetap berjalan. Pengunduran diri dari jabatan organisasi dapat mengakhiri kekebalan fungsional untuk perbuatan di luar tugas resmi.
-* [5 +endah_pergi] Katakan bahwa kamu akan menemuinya di pengadilan, dan biarkan ia pergi.
-> Endah mengangguk dan berjalan ke kegelapan. "Di pengadilan, kalau mereka membiarkan kita sampai di sana." Kamu tidak tahu apakah itu ancaman atau peringatan.
-! Menjaga jarak dari pelaku itu benar, tetapi kesempatan memperoleh kesaksian kunci melalui jalur yang sah juga patut diupayakan.
-* [1 i-4 +endah_pergi] Tawarkan untuk melindunginya diam-diam, di luar proses hukum, karena ia gurumu.
-> Endah tersenyum sedih. "Kamu menawarkan hal yang dulu aku tawarkan kepada diriku sendiri. Lihat ke mana aku sampai." Ia pergi tanpa menerima.
-! Perlindungan di luar proses hukum terhadap pelaku, atas dasar hubungan pribadi, adalah penyalahgunaan jabatan.

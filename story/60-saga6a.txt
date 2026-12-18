@@ -1,5 +1,5 @@
 // =====================================================================
-// SAGA VI · KANOPI — bagian A (Akta 22–23)
+// SAGA VI · KANOPI — bagian A (Akta 24–25)
 // Arbitrase senyap dan kabel di dasar laut: lawan yang tidak punya alamat.
 // =====================================================================
 
@@ -14,10 +14,10 @@ rendra | Rendra Wiguna | RW | Kolonel Laut · Komandan Satuan Patroli Keamanan L
 @@SAGA 6 | Kanopi | Global | Lintas negara. Arbitrase miliaran dolar, kabel di dasar laut, dua negara yang tampak bermusuhan, dan sebuah dewan bayangan dengan tujuh kursi. Di kanopi, lawanmu tidak punya alamat, dan hukummu berhenti di garis pantai.
 @start 6101
 @stats I=78 L=82 T=70
-@flags b_akta_berkah b_merpati_jejak wibisono_disidik bagas_pulih b_email_kael b_saham_snp b_bw_baskara b_tunas_jaringan kael_dpo baskara_dicatat b_server_kilat b_usb_endah usb_sah b_jalan_merdeka b_peta_tunas galang_bersaksi pemuda_bebas endah_dipercaya b_pola_baskara dimas_jc alya_aman b_meridian_trust b_pasir_kuarsa wiratama_disidik menteri_tersangka b_johan_pesan johan_kpk taat_pemeriksaan b_kirana_merpati pertemuan_dicatat b_merpati_sebelas b_jm_aliran jm_diblokir b_proyek_cermin citra_dilindungi b_server_cadangan b_arsip_merah data_disegel b_draf_medis sinta_dilindungi b_infus_diganti b_perintah_lukas b_kanopi_nota kirana_saksi opini_jujur presiden_tahu b_pilot_tiga b_brenner_paspor brenner_png mk_bukti_kuat hartono_adil bupati_tersangka snp_dituntut
+@flags b_akta_berkah b_merpati_jejak wibisono_disidik bagas_pulih b_email_kael b_saham_snp b_bw_baskara b_tunas_jaringan kael_dpo baskara_dicatat b_server_kilat b_usb_endah usb_sah b_jalan_merdeka b_peta_tunas galang_bersaksi pemuda_bebas endah_dipercaya b_pola_baskara dimas_jc alya_aman b_meridian_trust b_pasir_kuarsa wiratama_disidik menteri_tersangka b_johan_pesan johan_kpk taat_pemeriksaan b_kirana_merpati pertemuan_dicatat b_merpati_sebelas b_jm_aliran jm_diblokir b_proyek_cermin citra_dilindungi b_server_cadangan b_arsip_merah data_disegel b_draf_medis sinta_dilindungi b_infus_diganti b_perintah_lukas b_kanopi_nota kirana_saksi opini_jujur presiden_tahu b_pilot_tiga b_brenner_paspor brenner_png mk_bukti_kuat hartono_adil bupati_tersangka snp_dituntut b_hgu_kemuning hgu_diperiksa darmi_dimaafkan pilkada_bersih aldo_saksi b_pkdd_kemuning pkdd_dilaporkan serah_terima_rapi rentut_objektif b_corvin_custody b_garda_corvin corvin_dicatat kalapas_disidik kripto_dibekukan dodi_selamat kobra_dilindungi b_utusan_kejaksaan utusan_dilaporkan b_kunci_kanopi rennard_diperiksa
 
 // ---------------------------------------------------------------------
-@@ACT 22 | Arbitrase Senyap | Delapan koma empat miliar dolar untuk menghentikan sebuah penuntutan | Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung
+@@ACT 24 | Arbitrase Senyap | Delapan koma empat miliar dolar untuk menghentikan sebuah penuntutan | Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung
 @summary Halcyon Meridian Group, induk semua perusahaan bernama Meridian, menggugat Indonesia di arbitrase internasional. Salah satu arbiter menyimpan rahasia.
 @difficulty Global
 @jenjang ja
@@ -40,7 +40,7 @@ rendra | Rendra Wiguna | RW | Kolonel Laut · Komandan Satuan Patroli Keamanan L
 
 === 6101 | Delapan Koma Empat Miliar
 @place Istana Negara · Ruang Rapat Terbatas
-@time Tahun 13 · Bulan ke-7
+@time Tahun 14 · Bulan ke-7
 @bg palace
 @focus Arbitrase investasi internasional, peran Jaksa Pengacara Negara, dan pemisahan perkara pidana dari sengketa perdata.
 @note Halcyon Meridian Group menggugat Indonesia di arbitrase internasional berdasarkan perjanjian investasi bilateral dengan Saint Corvin. Tuntutannya: 8,4 miliar dolar dan penghentian "kampanye pidana" terhadap anak usahanya.
@@ -62,7 +62,7 @@ arifin: Jaksa Agung. Mereka meminta kita menghentikan perkara pidana. Bisakah ar
 
 === 6102 | Arbiter Ketiga
 @place Gedung Bundar · Ruang Tim Arbitrase
-@time Tahun 13 · Bulan ke-9
+@time Tahun 14 · Bulan ke-9
 @bg agung
 @focus Independensi arbiter dan hak mengajukan keberatan terhadap arbiter.
 @note Majelis arbitrase terdiri atas tiga arbiter: satu ditunjuk Indonesia, satu ditunjuk Halcyon, dan ketua yang disepakati. Tim menelusuri latar belakang Profesor Adrian Wexley, arbiter pilihan Halcyon.
@@ -92,7 +92,7 @@ maya: Pernyataan pengungkapannya kepada majelis kosong. Ia tidak menyebut yayasa
 @branch 6102
 @next 6103
 @place Hotel Tua · Den Haag
-@time Tahun 13 · Bulan ke-10 · 21.00
+@time Tahun 14 · Bulan ke-10 · 21.00
 @bg foreign
 @focus Etika komunikasi dengan arbiter dan pengakuan yang tidak terduga.
 @note Wexley datang ke ruang pertemuan hotel tanpa pengacara. Ia tampak lebih tua dari foto di bukunya. Kuasa hukum negara duduk di sampingmu, mencatat.
@@ -110,7 +110,7 @@ wexley: Satu hal lagi, sebagai permintaan maaf. Halcyon tidak menggugat Anda kar
 
 === 6103 | Suap sebagai Perisai
 @place Istana Perdamaian · Ruang Sidang Arbitrase
-@time Tahun 14 · Bulan ke-2
+@time Tahun 15 · Bulan ke-2
 @bg court
 @focus Pembelaan berdasarkan korupsi dalam arbitrase investasi dan kekuatan putusan pidana yang dibuat dengan benar.
 @note Sidang pokok perkara di Den Haag. Kuasa hukum Halcyon menyebut perkara-perkara pidana Indonesia sebagai "persekusi politik terhadap investor asing".
@@ -137,7 +137,7 @@ narrator: Kamu berdiri. Di belakangmu, dua puluh peti berkas. Dari Tanjung Sela:
 
 === 6104 | Tawaran Damai
 @place Gedung Bundar · Ruang Jaksa Agung
-@time Tahun 14 · Bulan ke-4
+@time Tahun 15 · Bulan ke-4
 @bg agung
 @focus Perdamaian dalam sengketa perdata tanpa mengorbankan perkara pidana.
 @note Sebelum majelis memutus, Halcyon menawarkan perdamaian. Menteri Keuangan membawa tawaran itu sendiri ke mejamu.
@@ -158,7 +158,7 @@ narrator: Edmund Kael. Nama itu sudah dua belas tahun di daftar pencarian. Sejak
 
 === 6105 | Putusan Sela
 @place Gedung Bundar · Ruang Tim Arbitrase
-@time Tahun 14 · Bulan ke-6
+@time Tahun 15 · Bulan ke-6
 @bg agung
 @focus Hasil arbitrase dan petunjuk menuju ancaman yang lebih nyata.
 @note Majelis arbitrase menjatuhkan putusan. Di hari yang sama, Badan Siber melaporkan anomali di jaringan komunikasi pemerintah.
@@ -175,7 +175,7 @@ narrator [?bagas_pulih]: Bagas sudah di ruang tunggu sebelum telepon itu selesai
 ! Ancaman siber yang melibatkan tindak pidana membutuhkan koordinasi penegak hukum sejak awal, bukan hanya penanganan teknis.
 
 // ---------------------------------------------------------------------
-@@ACT 23 | Kabel di Dasar Laut | Perwira intelijen dengan dua zona waktu di pergelangan tangannya | Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung
+@@ACT 25 | Kabel di Dasar Laut | Perwira intelijen dengan dua zona waktu di pergelangan tangannya | Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung
 @summary Sebuah kapal riset berbendera Arvena menyadap kabel bawah laut di perairan Indonesia. Di anjungannya, buron yang kamu kejar sejak Tanjung Sela.
 @jenjang ja
 // ---------------------------------------------------------------------
@@ -194,7 +194,7 @@ narrator [?bagas_pulih]: Bagas sudah di ruang tunggu sebelum telepon itu selesai
 
 === 6201 | Kapal yang Terlalu Bersih
 @place Laut Teritorial · Selat Damar · Kapal Patroli
-@time Tahun 14 · Bulan ke-6 · 04.30
+@time Tahun 15 · Bulan ke-6 · 04.30
 @bg sea
 @focus Kedaulatan di laut teritorial, kekebalan kapal pemerintah asing, dan dasar pemeriksaan kapal.
 @note Kapal patroli menemukan kapal riset Aster Grey berbendera Arvena tepat di atas unit percabangan kabel. Kapten kapal menolak diperiksa dan mengklaim kekebalan.
@@ -214,7 +214,7 @@ narrator: Petugas di kapal patroli menyerahkan hasil pemeriksaan daftar kapal in
 
 === 6202 | Anjungan
 @place Kapal Riset Aster Grey · Anjungan
-@time Tahun 14 · Bulan ke-6 · 06.10
+@time Tahun 15 · Bulan ke-6 · 06.10
 @bg sea
 @focus Pemeriksaan kapal, penyitaan perangkat, dan buron yang muncul kembali.
 @note Tim pemeriksa naik ke kapal riset. Di anjungan, seorang lelaki berambut pirang memutar jam tangan dua zona waktunya, seolah menunggumu.
@@ -234,7 +234,7 @@ narrator [?kael_dpo]: Nama Edmund Kael masih ada di daftar pencarian orang, seja
 @branch 6202
 @next 6203
 @place Kapal Riset Aster Grey · Palka
-@time Tahun 14 · Bulan ke-6 · 06.20
+@time Tahun 15 · Bulan ke-6 · 06.20
 @bg server
 @focus Penyitaan perangkat dan data di kapal asing.
 @note Palka kapal riset berisi laboratorium kedap air. Di tengahnya, rak server kecil yang tersambung ke robot bawah air, dan seorang teknisi yang sedang menarik diska keras.
@@ -251,7 +251,7 @@ narrator [!bagas_pulih]: Ahli forensikmu menahan kantong itu tepat sebelum dilem
 
 === 6203 | Dua Zona Waktu
 @place Gedung Bundar · Ruang Pemeriksaan Khusus
-@time Tahun 14 · Bulan ke-7
+@time Tahun 15 · Bulan ke-7
 @bg detention
 @focus Hak warga asing yang ditahan, akses konsuler, dan tawaran kerja sama tersangka.
 @note Edmund Kael diperiksa. Ia menolak bicara sampai konsulat negaranya diberi tahu. Lalu ia meminta bertemu Jaksa Agung.
@@ -272,7 +272,7 @@ narrator: Fajar Nugroho. Istrinya, Wulan, masih mengirimimu foto setiap tahun pa
 
 === 6204 | Nota Diplomatik
 @place Kementerian Luar Negeri · Ruang Krisis
-@time Tahun 14 · Bulan ke-8
+@time Tahun 15 · Bulan ke-8
 @bg crisis
 @focus Tekanan negara asing, hubungan diplomatik, dan kemandirian penuntutan.
 @note Arvena mengirim nota diplomatik keras, mengancam sanksi dagang. Pada hari yang sama, Sorin menawarkan "kemitraan keamanan" untuk melawan Arvena.
@@ -292,7 +292,7 @@ narrator: Kapal patroli gratis dari Sorin, negara yang membeli bijih nikel selun
 
 === 6205 | Dua Tujuan
 @place Badan Siber · Laboratorium Analisis
-@time Tahun 14 · Bulan ke-9
+@time Tahun 15 · Bulan ke-9
 @bg server
 @focus Analisis bukti siber dan pola yang menghubungkan pihak-pihak yang tampak berseberangan.
 @note Analisis perangkat penyadap selesai. Lalu lintas data yang disalin dikirim ke dua tujuan, dan keduanya dibayar oleh pihak yang sama.

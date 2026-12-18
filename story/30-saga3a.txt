@@ -1,5 +1,5 @@
 // =====================================================================
-// SAGA III · BATANG — bagian A (Akta 10–11)
+// SAGA III · BATANG — bagian A (Akta 11–12)
 // Kejati Nusa Karya: debitur hantu dan tenda yang tak pernah tiba.
 // =====================================================================
 
@@ -16,10 +16,10 @@ tiara | Tiara Puspita | TP | Relawan Posko Pengungsi · Lembah Hijau | Relawan |
 @@SAGA 3 | Batang | Sulit | Kejaksaan Tinggi Nusa Karya. Bank daerah, dana bencana, dan bom di tengah kota. Di batang, semua akar bertemu, dan yang menebang batang tidak perlu menyentuh akarnya.
 @start 3101
 @stats I=72 L=68 T=35
-@flags b_akta_berkah b_merpati_jejak b_hash_arisan wibisono_disidik merpati_2 bagas_pulih aset_diblokir danakilat_curiga b_email_kael b_saham_snp b_bw_baskara b_tunas_jaringan b_reza_bocor kael_dpo baskara_dicatat berkas_utuh solar_snp
+@flags b_akta_berkah b_merpati_jejak b_hash_arisan wibisono_disidik merpati_2 bagas_pulih aset_diblokir danakilat_curiga b_email_kael b_saham_snp b_bw_baskara b_tunas_jaringan b_reza_bocor kael_dpo baskara_dicatat berkas_utuh solar_snp b_hgu_kemuning hgu_diperiksa darmi_dimaafkan pilkada_bersih aldo_saksi b_pkdd_kemuning pkdd_dilaporkan serah_terima_rapi
 
 // ---------------------------------------------------------------------
-@@ACT 10 | Debitur Hantu | Tiga ribu empat ratus peminjam yang tidak pernah meminjam | Asisten Tindak Pidana Khusus · Jaksa Madya · Kejati Nusa Karya
+@@ACT 11 | Debitur Hantu | Tiga ribu empat ratus peminjam yang tidak pernah meminjam | Asisten Tindak Pidana Khusus · Jaksa Madya · Kejati Nusa Karya
 @promote Setahun memimpin Kejari Bukit Kemuning, lalu promosi ke tingkat provinsi atas usul Kajati Endah Larasati: Asisten Tindak Pidana Khusus Kejaksaan Tinggi Nusa Karya. Kamu pindah ke Bandar Karya, ibu kota provinsi, dan kini menyupervisi perkara belasan Kejari.
 @jenjang aspidsus
 // ---------------------------------------------------------------------
@@ -43,7 +43,7 @@ tiara | Tiara Puspita | TP | Relawan Posko Pengungsi · Lembah Hijau | Relawan |
 
 === 3101 | Kantor di Lantai Tujuh
 @place Kejati Nusa Karya · Ruang Asisten Tindak Pidana Khusus
-@time Tahun 6 · Bulan ke-5
+@time Tahun 7 · Bulan ke-5
 @bg hq
 @focus Penanganan dugaan korupsi di BUMD perbankan: kerugian negara dan pembuktian berbasis data.
 @note Laporan hasil pemeriksaan menemukan kredit macet Rp640 miliar di Bank Karya dari program kredit usaha mikro. Ribuan debitur tidak pernah membayar satu cicilan pun.
@@ -76,7 +76,7 @@ endah: Enam ratus empat puluh miliar. Tiga ribu empat ratus debitur kredit mikro
 
 === 3102 | Nama-Nama yang Kukenal
 @place Kejati Nusa Karya · Ruang Analisis Data
-@time Tahun 6 · Bulan ke-6
+@time Tahun 7 · Bulan ke-6
 @bg server
 @focus Korban pencurian identitas dalam kejahatan perbankan dan perlindungan data pribadi.
 @note Sampling menunjukkan sebagian besar "debitur" tidak pernah mengajukan kredit. Daftar nama itu memuat orang-orang dari perkaramu yang lama.
@@ -101,7 +101,7 @@ narrator: Identik. Sampai ke lipatan kerudung Bu Mirah dan cahaya lampu neon di 
 
 === 3103 | Mesin yang Menyetujui
 @place Bank Karya · Kantor Pusat · Divisi Kredit
-@time Tahun 6 · Bulan ke-7
+@time Tahun 7 · Bulan ke-7
 @bg hq
 @focus Pertanggungjawaban direksi dan korporasi mitra; pemblokiran dan penelusuran aliran dana.
 @note Persetujuan kredit dijalankan otomatis lewat API "SKOR" milik PT Kilat Data Nusantara. Dana kredit disapu ke Koperasi Tunas Sejahtera dalam hitungan jam.
@@ -126,7 +126,7 @@ narrator: Tunas. Kata yang dibisikkan Wibisono di ruang pemeriksaan Tanjung Sela
 @branch 3103
 @next 3104
 @place Gedung Kilat Data Nusantara · Ruang Server
-@time Tahun 6 · Bulan ke-7 · 23.50
+@time Tahun 7 · Bulan ke-7 · 23.50
 @bg server
 @focus Penyitaan bukti elektronik di pusat data: pencitraan forensik dan izin pengadilan.
 @note Tim TI Kilat Data diperintahkan menghapus log dan basis data. Penyitaan pusat data harus cepat tetapi tetap sah.
@@ -146,7 +146,7 @@ maya: Penetapan izin penyitaan dari pengadilan sudah keluar sejam lalu. Kita sah
 
 === 3104 | Direktur yang Menangis
 @place Kejati Nusa Karya · Ruang Pemeriksaan
-@time Tahun 6 · Bulan ke-8
+@time Tahun 7 · Bulan ke-8
 @bg office
 @focus Saksi pelaku yang bekerja sama dan pembuktian peran pejabat yang tidak menandatangani apa pun.
 @note Ferdinand bersedia bicara. Ia menyebut tekanan dari Komisaris Utama Rudy Atmaja, adik Gubernur, yang menentukan mitra penyalur dan mengawasi aliran dana.
@@ -168,7 +168,7 @@ narrator: Ferdinand mengeluarkan amplop dari saku. Salinan memo itu, dengan para
 
 === 3105 | Nama yang Dipulihkan
 @place Pasar Kembang · Waringin
-@time Tahun 6 · Bulan ke-11
+@time Tahun 7 · Bulan ke-11
 @bg market
 @focus Pemulihan korban dan aset dalam perkara korupsi berbasis data.
 @note Putusan perkara Bank Karya menyatakan ribuan kredit fiktif. Korban pencurian identitas perlu nama mereka dibersihkan dari catatan kredit, dan aset yang disita dikembalikan ke kas daerah.
@@ -192,7 +192,7 @@ narrator [?debitur_korban]: Kamu sudah mengirim surat kepada Bank Karya dan otor
 ! Memilah informasi yang belum matang itu wajar, tetapi pimpinan perlu tahu arah dugaan yang sedang berkembang.
 
 // ---------------------------------------------------------------------
-@@ACT 11 | Tenda yang Tak Pernah Tiba | Bencana, yayasan istri gubernur, dan tuntutan yang diteriakkan massa | Asisten Tindak Pidana Khusus · Jaksa Utama Pratama · Kejati Nusa Karya
+@@ACT 12 | Tenda yang Tak Pernah Tiba | Bencana, yayasan istri gubernur, dan tuntutan yang diteriakkan massa | Asisten Tindak Pidana Khusus · Jaksa Utama Pratama · Kejati Nusa Karya
 @promote Kenaikan pangkat: Jaksa Madya menjadi Jaksa Utama Pratama. Jabatanmu tetap Aspidsus Nusa Karya. Perkara berikutnya akan menguji apakah pangkat baru membuatmu lebih berani atau lebih berhati-hati.
 @jenjang aspidsus
 // ---------------------------------------------------------------------
@@ -210,7 +210,7 @@ narrator [?debitur_korban]: Kamu sudah mengirim surat kepada Bank Karya dan otor
 
 === 3201 | Lembah Hijau
 @place Kabupaten Lembah Hijau · Posko Pengungsian Lapangan Bola
-@time Tahun 7 · Bulan ke-2
+@time Tahun 8 · Bulan ke-2
 @bg crisis
 @focus Pengamanan bukti dalam situasi bencana tanpa mengganggu penanganan darurat.
 @note Banjir bandang dan longsor menewaskan 140 orang. Dana tanggap darurat Rp180 miliar disalurkan untuk tenda dan logistik, sebagian melalui Yayasan Kasih Bunda Nusantara. Tiga minggu kemudian, pengungsi masih tidur di bawah terpal.
@@ -239,7 +239,7 @@ melinda: (di layar ponsel Nadia, konferensi pers) Yayasan kami sudah menyalurkan
 
 === 3202 | Truk yang Tak Pernah Berangkat
 @place Bandar Karya · Kawasan Pergudangan Sungai Lima
-@time Tahun 7 · Bulan ke-3
+@time Tahun 8 · Bulan ke-3
 @bg archive
 @focus Menguji dokumen serah terima dengan data independen.
 @note Agus Salimin, Kalak BPBD Lembah Hijau, menandatangani tanda terima 1.200 tenda pada hari ke-4 bencana. Jalan ke Lembah Hijau saat itu terputus longsor selama sembilan hari.
@@ -261,7 +261,7 @@ narrator: Di lantai gudang, kardus berisi stiker baru: "Tenda Perkemahan Premium
 
 === 3203 | Rompi Oranye yang Tak Pernah Kotor
 @place Rumah Dinas Gubernur · Pendopo
-@time Tahun 7 · Bulan ke-4
+@time Tahun 8 · Bulan ke-4
 @bg palace
 @focus Memeriksa pihak berpengaruh sebagai saksi, tekanan politik, dan independensi.
 @note Yayasan Kasih Bunda Nusantara ditunjuk melalui keputusan Gubernur sebagai mitra penyalur. Pengadaannya dikerjakan CV Tunas Logistik. Ketua yayasan, Ny. Melinda Atmaja, dipanggil sebagai saksi.
@@ -285,7 +285,7 @@ endah: (pesan singkat) Gubernur menelepon saya. Saya bilang perkara berjalan ses
 @branch 3201
 @next 3202
 @place Posko Pengungsian Lembah Hijau
-@time Tahun 7 · Bulan ke-2 · Malam
+@time Tahun 8 · Bulan ke-2 · Malam
 @bg crisis
 @focus Perlindungan saksi dan pelapor dalam situasi rentan.
 @note Setelah menyerahkan kartu memori, Tiara diancam dua lelaki yang mengaku relawan yayasan. Ponselnya dirampas, tetapi salinan foto sudah ada di penyidik.
@@ -301,7 +301,7 @@ tiara: Mereka bilang tahu alamat ibu saya di kota. Pak, saya tidak takut untuk d
 
 === 3204 | Tuntutan yang Diteriakkan
 @place Pengadilan Tipikor Bandar Karya
-@time Tahun 7 · Bulan ke-9
+@time Tahun 8 · Bulan ke-9
 @bg court
 @focus Asas legalitas, perubahan undang-undang yang menguntungkan terdakwa, dan pemulihan bagi korban.
 @note Massa dan sebagian anggota DPRD menuntut pidana mati bagi pelaku korupsi dana bencana. Rumusan korupsi dalam KUHP baru tidak memuat pidana mati, dan status ancaman pidana mati "keadaan tertentu" dalam UU Tipikor diperdebatkan. Penuntut umum hanya menuntut pidana yang jelas diancamkan undang-undang.
@@ -325,7 +325,7 @@ endah: Ingat, {nama}. Jaksa yang menuntut untuk tepuk tangan suatu hari akan men
 @place Kejati Nusa Karya · Ruang Kepala Kejaksaan Tinggi
 @echelon Wakil Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya
 @jenjang wakajati
-@time Tahun 7 · Bulan ke-11 · 21.00
+@time Tahun 8 · Bulan ke-11 · 21.00
 @bg hq
 @focus Kesaksian pejabat dalam perkara besar dan kesinambungan kepemimpinan.
 @note Endah berencana memberikan keterangan di Kejaksaan Agung tentang Gubernur Surya Atmaja dan Jaringan Tunas. Kamu dilantik menjadi Wakil Kepala Kejaksaan Tinggi.

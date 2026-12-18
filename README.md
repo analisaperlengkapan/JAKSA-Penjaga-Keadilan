@@ -14,14 +14,14 @@ dewan bayangan internasional yang ingin menanam tatanan dunia baru.
 
 ## Ringkasan (versi 12.0.0)
 
-- **7 saga**, **28 akta**, **176 bab** (142 bab utama dan 34 cabang)
+- **7 saga**, **31 akta**, **206 bab** (157 bab utama dan 49 cabang)
 - **17 jenjang jabatan**, dari calon jaksa sampai Jaksa Agung, dengan mutasi
   antarsatuan kerja
-- **217 keputusan** dengan **574 pilihan**, masing-masing dengan akibat dan
+- **257 keputusan** dengan **688 pilihan**, masing-masing dengan akibat dan
   penjelasan hukum
-- **53 akhir**: 27 akhir cepat, 18 akhir saga, dan 8 akhir final
-- **114 bukti**, **85 tokoh**, **62 istilah** glosarium, **26 rujukan** hukum
-- Sekitar **57 ribu kata** naskah, ditulis dalam format teks di `story/`
+- **69 akhir**: 40 akhir cepat, 20 akhir saga, dan 9 akhir final
+- **133 bukti**, **103 tokoh**, **74 istilah** glosarium, **30 rujukan** hukum
+- Sekitar **71 ribu kata** naskah, ditulis dalam format teks di `story/`
 - Mode **visual novel** dan **mode klasik** berbasis kuis
 - Versi web, **APK Android offline**, dan **aplikasi desktop Windows portable**
 
@@ -58,11 +58,11 @@ cerita.
 | 4 | Kepala Subseksi Penyidikan | Kejari Waringin | Rencana penyidikan, memimpin tim, rantai barang bukti |
 | 5 | Kepala Seksi Pidsus | Kejari Tanjung Sela | Seluruh perkara pidana khusus satu kabupaten, pidana lingkungan |
 | 6 | Plt. Kepala Kejari | Kejari Tanjung Sela | Batas mandat (UU 30/2014), Jaksa Pengacara Negara, kebocoran internal |
-| 7 | Kepala Kejari | Kejari Bukit Kemuning | Serah terima perkara, pimpinan daerah |
+| 7 | Kepala Kejari | Kejari Bukit Kemuning | Serah terima perkara, Forkopimda, pilkada dan Sentra Gakkumdu, pemaafan hakim |
 | 8 | Aspidsus | Kejati Nusa Karya | Supervisi dan pengambilalihan perkara Kejari |
 | 9 | Wakil Kepala Kejati | Kejati Nusa Karya | Pengawasan disiplin, pengamanan pimpinan |
 | 10 | Plt. Kepala Kejati | Kejati Nusa Karya | Kepemimpinan krisis, keselamatan saksi |
-| 11 | Kepala Kejati | Kejati Nusa Karya (pengecualian) | Pimpinan provinsi |
+| 11 | Kepala Kejati | Kejati Nusa Karya (pengecualian) | Rencana tuntutan, pengawasan lapas, aset kripto, bantuan hukum timbal balik |
 | 12 | Direktur Penyidikan | Kejaksaan Agung | Penyidikan nasional, kerugian negara vs. kerugian lingkungan |
 | 13 | Plt. JAM Pidsus | Kejaksaan Agung | Makelar perkara, menjaga perkara dari pergantian pejabat |
 | 14 | JAM Pidsus | Kejaksaan Agung | Pemeriksaan terhadap jaksa (Putusan MK 15/PUU-XXIII/2025) |
@@ -78,26 +78,35 @@ cerita.
 - **Saga II · Akar Tunggang.** Solar nelayan untuk kapal hantu, sungai yang
   berubah warna, sertifikat ganda, dan bupati yang menelepon "BW". Akar kecil
   di Waringin ternyata menghunjam ke konglomerat Wiratama dan pemegang saham
-  asing bernama Meridian.
+  asing bernama Meridian. Sebagai Kajari Bukit Kemuning, kamu menghadapi
+  pilkada: seorang nenek yang dituduh mencuri sembilan kilogram brondolan,
+  amplop digital lewat dompet elektronik, dan lembaga kajian dari ibu kota
+  yang menguji model persuasi pemilih di kabupatenmu.
 - **Saga III · Batang.** Debitur fiktif dari data peminjam, dana bencana yang
   dikorupsi, bom yang menewaskan mentormu, dan Jaringan Tunas yang menerima
-  perintah dari "Jalan Merdeka".
+  perintah dari "Jalan Merdeka". Sebagai Kajati, kamu menemukan lapas yang
+  dindingnya berlubang: kurir narkoba mahasiswa, kalapas yang menutup mata,
+  dan dompet kripto yang uangnya mengalir ke kustodian di Saint Corvin.
 - **Saga IV · Dahan.** Kuota bijih, sahabat yang dibeli dengan jantung anaknya,
-  makelar perkara di pengadilan tertinggi, dan video palsu wajahmu sendiri yang
-  dipesan atasanmu.
+  makelar perkara di pengadilan tertinggi, suara "orang Kejaksaan" di rekaman
+  hakim agung, dan video palsu wajahmu sendiri yang dipesan atasanmu.
 - **Saga V · Mahkota.** Merpati membuka wajahnya, data 80 juta orang menjadi
-  senjata pemilu dan pemerasan, dan kursi Presiden hendak dikosongkan dengan
-  surat medis palsu. Proses pemberhentian Wakil Presiden mengikuti UUD 1945.
+  senjata pemilu dan pemerasan, konsultan asing membawa kunci "MEJA" ke ruang
+  server, dan kursi Presiden hendak dikosongkan dengan surat medis palsu.
+  Proses pemberhentian Wakil Presiden mengikuti UUD 1945.
 - **Saga VI · Kanopi.** Arbitrase miliaran dolar, kapal penyadap kabel bawah
-  laut, dua negara asing yang tampak bermusuhan, dan Dewan Kanopi dengan tujuh
+  laut, dua negara asing yang tampak bermusuhan, pabrik nama di Saint Corvin
+  yang dijalankan pelaku kecil dari Saga I, dan Dewan Kanopi dengan tujuh
   kursi.
 - **Saga VII · Benih.** Guru yang dimakamkan ternyata hidup dan menenun
-  jaringan di atas negara-negara. Konvensi Integritas Global hendak menaruh
-  mesin penilai LUMEN di atas pengadilan setiap negara: dunia tanpa korupsi,
-  dan tanpa koreksi.
+  jaringan di atas negara-negara. Presiden yang kamu selamatkan ternyata
+  memenangkan pemilu dengan data yang dijual Kanopi (*Istana Kaca*), lalu
+  Konvensi Integritas Global hendak menaruh mesin penilai LUMEN di atas
+  pengadilan setiap negara: dunia tanpa korupsi, dan tanpa koreksi.
 
 Cerita bercabang seperti akar dan ranting: cabang samping membuka bukti lalu
-kembali ke alur utama, cabang berlapis bisa bercabang lagi, dan banyak pilihan
+kembali ke alur utama, cabang berlapis bisa bercabang lagi (sampai tiga
+tingkat), cabang yang satu bisa menyeberang ke cabang lain, dan banyak pilihan
 berakhir lebih cepat. Jejak dari saga awal (misalnya perlakuanmu terhadap anak
 yang diperalat di Saga I) muncul lagi bertahun-tahun kemudian dan mengubah
 akhir final. Rancangan lengkap ada di [`docs/STORY.md`](docs/STORY.md).
