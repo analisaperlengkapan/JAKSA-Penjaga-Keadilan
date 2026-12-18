@@ -816,6 +816,7 @@ body.is-danger .meter.threat b { color: var(--red-2); animation: pulse 1.2s ease
   transition: opacity 240ms ease, transform 240ms ease;
 }
 .toast.is-show { opacity: 1; transform: translate(-50%, 0); }
+body[data-phase="ending"] .toast { top: auto; bottom: 18px; }
 .footer {
   display: flex;
   flex-wrap: wrap;
