@@ -1,0 +1,629 @@
+#!/usr/bin/env node
+/*
+ * Compiler naskah JAKSA.
+ *
+ * Membaca story/*.txt (urut nama berkas), memvalidasi, lalu menulis
+ * js/vn-data.js sebagai window.VN_DATA. Format naskah dijelaskan di
+ * story/README.md.
+ *
+ *   node scripts/build-story.mjs          # kompilasi + validasi
+ *   node scripts/build-story.mjs --check  # validasi saja, tidak menulis
+ */
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const STORY_DIR = path.join(ROOT, 'story');
+const OUT = process.env.STORY_OUT ? path.resolve(process.env.STORY_OUT) : path.join(ROOT, 'js', 'vn-data.js');
+const CHECK_ONLY = process.argv.includes('--check');
+
+const errors = [];
+const warnings = [];
+function fail(where, msg) { errors.push(`${where}: ${msg}`); }
+function warn(where, msg) { warnings.push(`${where}: ${msg}`); }
+
+const data = {
+  meta: {},
+  cast: {},
+  glossary: [],
+  references: [],
+  ranks: [],
+  ladder: [],
+  clues: {},
+  nodes: [],
+  links: [],
+  sagas: [],
+  acts: [],
+  chapters: [],
+  endings: [],
+  callbacks: []
+};
+
+const FLAG_RE = /^[a-z0-9_]+$/;
+// Konteks saga/akta berlanjut lintas berkas agar satu saga bisa dipecah.
+let sagaCtx = null;
+let actCtx = null;
+
+/* ---------- kondisi ---------- */
+function emptyCond() { return { all: [], any: [], none: [], min: {}, max: {}, count: [] }; }
+function condIsEmpty(c) {
+  return !c || (!c.all.length && !c.any.length && !c.none.length && !Object.keys(c.min).length && !Object.keys(c.max).length && !c.count.length);
+}
+function compactCond(c) {
+  if (condIsEmpty(c)) return undefined;
+  const out = {};
+  if (c.all.length) out.all = c.all;
+  if (c.any.length) out.any = c.any;
+  if (c.none.length) out.none = c.none;
+  if (Object.keys(c.min).length) out.min = c.min;
+  if (Object.keys(c.max).length) out.max = c.max;
+  if (c.count.length) out.count = c.count;
+  return out;
+}
+// Mengembalikan true bila token dikenali sebagai kondisi.
+function parseCondToken(tok, cond, where) {
+  let m;
+  if ((m = tok.match(/^\?([a-z0-9_|]+)$/))) {
+    const flags = m[1].split('|').filter(Boolean);
+    flags.forEach((f) => { if (!FLAG_RE.test(f)) fail(where, `flag tidak sah "${f}"`); });
+    if (flags.length === 1) cond.all.push(flags[0]); else cond.any.push(flags);
+    return true;
+  }
+  if ((m = tok.match(/^!([a-z0-9_]+)$/))) { cond.none.push(m[1]); return true; }
+  if ((m = tok.match(/^([ILTP])(>=|<=|>|<)(-?\d+(?:\.\d+)?)$/))) {
+    const key = m[1];
+    let val = parseFloat(m[3]);
+    const op = m[2];
+    if (key !== 'P') {
+      if (op === '>') val += 1;
+      if (op === '<') val -= 1;
+    }
+    if (op === '>=' || op === '>') cond.min[key] = val; else cond.max[key] = val;
+    return true;
+  }
+  if ((m = tok.match(/^#(\d+):([a-z0-9_,]+)$/))) {
+    cond.count.push({ n: parseInt(m[1], 10), flags: m[2].split(',').filter(Boolean) });
+    return true;
+  }
+  return false;
+}
+function parseCondString(str, where) {
+  const cond = emptyCond();
+  (str || '').trim().split(/\s+/).filter(Boolean).forEach((tok) => {
+    if (!parseCondToken(tok, cond, where)) fail(where, `token kondisi tidak dikenal "${tok}"`);
+  });
+  return cond;
+}
+function parseTarget(str, where) {
+  str = str.trim();
+  let m;
+  if ((m = str.match(/^END:([a-z0-9_]+)$/))) return { end: m[1] };
+  if ((m = str.match(/^FIN:([a-z0-9_]+)$/))) return { fin: m[1] };
+  if ((m = str.match(/^(\d+)$/))) return { next: parseInt(m[1], 10) };
+  fail(where, `target tidak dikenal "${str}"`);
+  return {};
+}
+
+/* ---------- baris beat ---------- */
+function parseBeat(line, where) {
+  const m = line.match(/^([a-z][a-z0-9_]*)\s*(?:\[([^\]]*)\])?\s*:\s*(.+)$/);
+  if (!m) return null;
+  const beat = { who: m[1], text: m[3].trim() };
+  if (m[2]) {
+    const c = compactCond(parseCondString(m[2], where));
+    if (c) beat.if = c;
+  }
+  return beat;
+}
+
+/* ---------- opsi ---------- */
+function parseOption(line, where) {
+  const m = line.match(/^\*\s*\[([^\]]*)\]\s*(.+)$/);
+  if (!m) { fail(where, `opsi tidak sah: ${line}`); return null; }
+  const opt = { label: m[2].trim(), points: 0 };
+  const cond = emptyCond();
+  const flags = [];
+  const routes = [];
+  m[1].trim().split(/\s+/).filter(Boolean).forEach((tok) => {
+    let r;
+    if ((r = tok.match(/^(\d+)$/))) { opt.points = parseInt(r[1], 10); return; }
+    if ((r = tok.match(/^([ilt])([+-]\d+)$/))) {
+      const key = { i: 'integrity', l: 'leadership', t: 'threat' }[r[1]];
+      opt[key] = parseInt(r[2], 10);
+      return;
+    }
+    if ((r = tok.match(/^\+([a-z0-9_]+)$/))) { flags.push(r[1]); return; }
+    if ((r = tok.match(/^->(.+)$/))) { Object.assign(opt, parseTarget(r[1], where)); return; }
+    if ((r = tok.match(/^(END:[a-z0-9_]+|FIN:[a-z0-9_]+)$/))) { Object.assign(opt, parseTarget(r[1], where)); return; }
+    if ((r = tok.match(/^(.+?)->(.+)$/))) {
+      const c = emptyCond();
+      r[1].split('&').forEach((part) => {
+        if (!parseCondToken(part, c, where)) fail(where, `kondisi rute tidak dikenal "${part}"`);
+      });
+      routes.push(Object.assign({ if: compactCond(c) }, parseTarget(r[2], where)));
+      return;
+    }
+    if (parseCondToken(tok, cond, where)) return;
+    fail(where, `token opsi tidak dikenal "${tok}"`);
+  });
+  if (flags.length) opt.flags = flags;
+  const c = compactCond(cond);
+  if (c) opt.if = c;
+  if (routes.length) opt.routes = routes;
+  return opt;
+}
+
+/* ---------- parser berkas ---------- */
+function parseFile(file) {
+  const rel = path.relative(ROOT, file);
+  const lines = fs.readFileSync(file, 'utf8').split(/\r?\n/);
+  let block = null; // 'cast' | 'gloss' | 'ref' | 'callbacks'
+  let saga = null;
+  let act = null;
+  let chapter = null;
+  let choice = null;
+  let option = null;
+  let ending = null;
+
+  function closeChapter() { chapter = null; choice = null; option = null; }
+  function closeAll() { closeChapter(); ending = null; saga = null; act = null; }
+
+  lines.forEach((raw, i) => {
+    const where = `${rel}:${i + 1}`;
+    const line = raw.trim();
+    if (!line || line.startsWith('//')) return;
+
+    if (block) {
+      if (line === '@@END') { block = null; return; }
+      const parts = line.split('|').map((s) => s.trim());
+      if (block === 'cast') {
+        const [key, name, initials, role, label, tone, look, intro] = parts;
+        if (!key || !name || !intro) { fail(where, 'baris cast butuh 8 kolom'); return; }
+        if (data.cast[key]) fail(where, `cast ganda "${key}"`);
+        data.cast[key] = { name, initials, role, label, tone, look, intro };
+      } else if (block === 'gloss') {
+        if (parts.length < 2) { fail(where, 'glosarium butuh "istilah | definisi"'); return; }
+        data.glossary.push({ term: parts[0], def: parts.slice(1).join(' | ') });
+      } else if (block === 'ref') {
+        if (parts.length < 3) { fail(where, 'rujukan butuh 3 kolom'); return; }
+        data.references.push({ source: parts[0], title: parts[1], note: parts.slice(2).join(' | ') });
+      } else if (block === 'ladder') {
+        const [key, title, level, pangkat, duty, basis] = parts;
+        if (!key || !title || !duty) { fail(where, 'jenjang butuh "kunci | jabatan | tingkat | pangkat | tugas | dasar"'); return; }
+        if (!FLAG_RE.test(key)) fail(where, `kunci jenjang tidak sah "${key}"`);
+        if (data.ladder.some((l) => l.key === key)) fail(where, `jenjang ganda "${key}"`);
+        data.ladder.push({ key, title, level: level || '', pangkat: pangkat || '', duty, basis: basis || '' });
+      } else if (block === 'callbacks') {
+        const beat = parseBeat(line, where);
+        if (!beat) fail(where, 'callback harus berbentuk "tokoh [kondisi]: teks"');
+        else data.callbacks.push(beat);
+      }
+      return;
+    }
+
+    let m;
+    if ((m = line.match(/^META\s+([a-z]+)\s*:\s*(.+)$/))) { data.meta[m[1]] = m[2].trim(); return; }
+    if (line === '@@CAST') { closeAll(); block = 'cast'; return; }
+    if (line === '@@GLOSS') { closeAll(); block = 'gloss'; return; }
+    if (line === '@@REF') { closeAll(); block = 'ref'; return; }
+    if (line === '@@CALLBACKS') { closeAll(); block = 'callbacks'; return; }
+    if (line === '@@JENJANG') { closeAll(); block = 'ladder'; return; }
+    if ((m = line.match(/^@@RANK\s+(.+)$/))) {
+      const [pct, name, desc] = m[1].split('|').map((s) => s.trim());
+      data.ranks.push({ minPct: parseFloat(pct), name, desc });
+      return;
+    }
+    if ((m = line.match(/^@@CLUE\s+(.+)$/))) {
+      const [id, name, desc] = m[1].split('|').map((s) => s.trim());
+      if (!FLAG_RE.test(id)) fail(where, `id bukti tidak sah "${id}"`);
+      if (data.clues[id]) fail(where, `bukti ganda "${id}"`);
+      data.clues[id] = { name, desc, saga: sagaCtx ? sagaCtx.number : null };
+      return;
+    }
+    if ((m = line.match(/^@@NODE\s+(.+)$/))) {
+      const [id, name, tier, role, ...rest] = m[1].split('|').map((s) => s.trim());
+      const cond = rest.join('|'); // syarat boleh memuat "?a|b" (salah satu dari)
+      const node = { id, name, tier: parseInt(tier, 10), role };
+      const c = compactCond(parseCondString(cond || '', where));
+      if (c) node.if = c;
+      data.nodes.push(node);
+      return;
+    }
+    if ((m = line.match(/^@@LINK\s+(.+)$/))) {
+      const [from, to, label, ...rest] = m[1].split('|').map((s) => s.trim());
+      const cond = rest.join('|');
+      const link = { from, to, label };
+      const c = compactCond(parseCondString(cond || '', where));
+      if (c) link.if = c;
+      data.links.push(link);
+      return;
+    }
+    if ((m = line.match(/^@@SAGA\s+(.+)$/))) {
+      closeAll();
+      const [num, title, difficulty, blurb] = m[1].split('|').map((s) => s.trim());
+      saga = { number: parseInt(num, 10), title, difficulty, blurb, start: null, stats: { integrity: 60, leadership: 50, threat: 10 }, flags: [] };
+      data.sagas.push(saga);
+      sagaCtx = saga;
+      return;
+    }
+    if ((m = line.match(/^@@ACT\s+(.+)$/))) {
+      closeAll();
+      const [num, title, motif, rank] = m[1].split('|').map((s) => s.trim());
+      if (!sagaCtx) fail(where, 'akta harus berada di dalam saga');
+      act = { number: parseInt(num, 10), title, motif, rank, saga: sagaCtx ? sagaCtx.number : 1 };
+      data.acts.push(act);
+      actCtx = act;
+      return;
+    }
+    if ((m = line.match(/^@@ENDING\s+(.+)$/))) {
+      closeAll();
+      const [id, name, kind, ...rest] = m[1].split('|').map((s) => s.trim());
+      const cond = rest.join('|');
+      const [k, pool] = (kind || '').split(':');
+      if (!['early', 'saga', 'final'].includes(k)) fail(where, `jenis ending tidak dikenal "${kind}"`);
+      ending = { id, name, kind: k, pool: pool || null, desc: '', epilogue: [], saga: sagaCtx ? sagaCtx.number : null };
+      const c = compactCond(parseCondString(cond || '', where));
+      if (c) ending.if = c;
+      data.endings.push(ending);
+      return;
+    }
+    if ((m = line.match(/^===\s*(\d+)\s*\|\s*(.+)$/))) {
+      closeAll();
+      if (!actCtx) fail(where, 'bab harus berada di dalam akta');
+      chapter = {
+        id: parseInt(m[1], 10),
+        title: m[2].trim(),
+        act: actCtx ? actCtx.number : 1,
+        saga: sagaCtx ? sagaCtx.number : 1,
+        beats: [],
+        choices: [],
+        _where: where
+      };
+      data.chapters.push(chapter);
+      return;
+    }
+
+    if (saga && line.startsWith('@')) {
+      if ((m = line.match(/^@start\s+(\d+)$/))) { saga.start = parseInt(m[1], 10); return; }
+      if ((m = line.match(/^@stats\s+(.+)$/))) {
+        m[1].split(/\s+/).forEach((tok) => {
+          const r = tok.match(/^([ILT])=(\d+)$/);
+          if (!r) { fail(where, `stat tidak sah "${tok}"`); return; }
+          saga.stats[{ I: 'integrity', L: 'leadership', T: 'threat' }[r[1]]] = parseInt(r[2], 10);
+        });
+        return;
+      }
+      if ((m = line.match(/^@flags\s+(.+)$/))) { saga.flags = m[1].split(/\s+/).filter(Boolean); return; }
+      fail(where, `direktif saga tidak dikenal: ${line}`);
+      return;
+    }
+    if (act && line.startsWith('@')) {
+      if ((m = line.match(/^@summary\s+(.+)$/))) { act.summary = m[1]; return; }
+      if ((m = line.match(/^@promote\s+(.+)$/))) { act.promote = m[1]; return; }
+      if ((m = line.match(/^@difficulty\s+(.+)$/))) { act.difficulty = m[1]; return; }
+      if ((m = line.match(/^@jenjang\s+([a-z0-9_]+)$/))) { act.jenjang = m[1]; act._where = where; return; }
+      fail(where, `direktif akta tidak dikenal: ${line}`);
+      return;
+    }
+
+    if (ending) {
+      if ((m = line.match(/^epi\s+(.+)$/))) {
+        const beat = parseBeat(m[1], where);
+        if (!beat) fail(where, 'beat epilog tidak sah'); else ending.epilogue.push(beat);
+        return;
+      }
+      ending.desc = ending.desc ? `${ending.desc} ${line}` : line;
+      return;
+    }
+
+    if (!chapter) { fail(where, `baris di luar bab: ${line}`); return; }
+
+    if (line.startsWith('@')) {
+      if ((m = line.match(/^@(place|time|bg|focus|note|puzzle|echelon)\s+(.+)$/))) {
+        chapter[m[1] === 'note' ? 'caseNote' : m[1]] = m[2].trim();
+        return;
+      }
+      if ((m = line.match(/^@jenjang\s+([a-z0-9_]+)$/))) { chapter.jenjang = m[1]; return; }
+      if ((m = line.match(/^@branch\s+(\d+)$/))) { chapter.branch = true; chapter.after = parseInt(m[1], 10); return; }
+      if ((m = line.match(/^@next\s+(\d+)$/))) { chapter.next = parseInt(m[1], 10); return; }
+      if ((m = line.match(/^@end\s+([a-z0-9_]+)$/))) { chapter.end = m[1]; return; }
+      if ((m = line.match(/^@route\s+(.*?)\s*->\s*(\S+)$/))) {
+        const route = Object.assign({}, parseTarget(m[2], where));
+        const c = compactCond(parseCondString(m[1], where));
+        if (c) route.if = c;
+        (chapter.routes ||= []).push(route);
+        return;
+      }
+      fail(where, `direktif bab tidak dikenal: ${line}`);
+      return;
+    }
+    if (line.startsWith('? ')) {
+      choice = { prompt: line.slice(2).trim(), options: [] };
+      chapter.choices.push(choice);
+      option = null;
+      return;
+    }
+    if (line.startsWith('* ')) {
+      if (!choice) { fail(where, 'opsi tanpa pertanyaan'); return; }
+      option = parseOption(line, where);
+      if (option) { option._where = where; choice.options.push(option); }
+      return;
+    }
+    if (line.startsWith('> ')) {
+      if (!option) { fail(where, 'hasil tanpa opsi'); return; }
+      option.outcome = option.outcome ? `${option.outcome} ${line.slice(2).trim()}` : line.slice(2).trim();
+      return;
+    }
+    if (line.startsWith('! ')) {
+      if (!option) { fail(where, 'catatan hukum tanpa opsi'); return; }
+      option.why = option.why ? `${option.why} ${line.slice(2).trim()}` : line.slice(2).trim();
+      return;
+    }
+    if (choice) { fail(where, `beat setelah pertanyaan dimulai: ${line}`); return; }
+    const beat = parseBeat(line, where);
+    if (!beat) { fail(where, `baris tidak dikenal: ${line}`); return; }
+    chapter.beats.push(beat);
+  });
+}
+
+/* ---------- jalankan ---------- */
+if (!fs.existsSync(STORY_DIR)) {
+  console.error('Folder story/ tidak ditemukan.');
+  process.exit(1);
+}
+const files = fs.readdirSync(STORY_DIR).filter((f) => f.endsWith('.txt')).sort();
+files.forEach((f) => parseFile(path.join(STORY_DIR, f)));
+
+/* ---------- normalisasi & validasi ---------- */
+const byId = new Map();
+data.chapters.forEach((ch) => {
+  if (byId.has(ch.id)) fail(ch._where, `id bab ganda ${ch.id}`);
+  byId.set(ch.id, ch);
+});
+const actByNum = new Map(data.acts.map((a) => [a.number, a]));
+data.acts.forEach((a, i) => {
+  if (a.number !== i + 1) fail(`akta ${a.number}`, `nomor akta harus berurutan (diharapkan ${i + 1})`);
+  const sagaObj = data.sagas.find((s) => s.number === a.saga);
+  if (!a.difficulty) a.difficulty = sagaObj ? sagaObj.difficulty : '';
+  // @promote menceritakan bagaimana jabatan akta ini dicapai (mutasi, promosi, atau kenaikan pangkat).
+  const prev = data.acts[i - 1];
+  if (!a.promote && prev && prev.rank !== a.rank) a.promote = `Jabatan baru: ${a.rank}.`;
+});
+// Tangga jabatan: setiap akta menunjuk satu jenjang, dan jenjang tidak boleh turun.
+const ladderIndex = new Map(data.ladder.map((l, i) => [l.key, i]));
+let lastLevel = -1;
+data.acts.forEach((a) => {
+  const where = a._where || `akta ${a.number}`;
+  delete a._where;
+  if (!data.ladder.length) return;
+  if (!a.jenjang) { warn(`akta ${a.number}`, 'tanpa @jenjang'); return; }
+  const idx = ladderIndex.get(a.jenjang);
+  if (idx == null) { fail(where, `jenjang "${a.jenjang}" tidak ada di @@JENJANG`); return; }
+  if (idx < lastLevel) fail(where, `jenjang "${a.jenjang}" lebih rendah dari akta sebelumnya`);
+  lastLevel = idx;
+});
+data.chapters.forEach((ch) => {
+  if (ch.jenjang && !ladderIndex.has(ch.jenjang)) fail(ch._where, `jenjang "${ch.jenjang}" tidak ada di @@JENJANG`);
+});
+data.sagas.forEach((s, i) => {
+  if (s.number !== i + 1) fail(`saga ${s.number}`, 'nomor saga harus berurutan');
+  const acts = data.acts.filter((a) => a.saga === s.number).map((a) => a.number);
+  s.acts = acts.length ? (acts.length > 1 ? `${acts[0]}–${acts[acts.length - 1]}` : `${acts[0]}`) : '';
+  if (!s.start) {
+    const first = data.chapters.find((c) => c.saga === s.number && !c.branch);
+    if (first) s.start = first.id;
+  }
+});
+
+const main = data.chapters.filter((c) => !c.branch);
+const mainIndex = new Map(main.map((c, i) => [c.id, i]));
+const endingIds = new Set();
+data.endings.forEach((e) => {
+  if (endingIds.has(e.id)) fail(`ending ${e.id}`, 'id ending ganda');
+  endingIds.add(e.id);
+});
+const pools = new Map();
+data.endings.forEach((e) => { if (e.pool) { if (!pools.has(e.pool)) pools.set(e.pool, []); pools.get(e.pool).push(e); } });
+
+function checkTarget(t, where) {
+  if (t.next != null && !byId.has(t.next)) fail(where, `target bab ${t.next} tidak ada`);
+  if (t.end && !endingIds.has(t.end)) fail(where, `ending ${t.end} tidak ada`);
+  if (t.fin && !pools.has(t.fin)) fail(where, `kumpulan ending ${t.fin} tidak ada`);
+}
+
+const flagsSet = new Set();
+const flagsUsed = new Map();
+function noteUse(cond, where) {
+  if (!cond) return;
+  (cond.all || []).forEach((f) => flagsUsed.set(f, where));
+  (cond.none || []).forEach((f) => flagsUsed.set(f, where));
+  (cond.any || []).forEach((g) => g.forEach((f) => flagsUsed.set(f, where)));
+  (cond.count || []).forEach((g) => g.flags.forEach((f) => flagsUsed.set(f, where)));
+}
+data.sagas.forEach((s) => s.flags.forEach((f) => flagsSet.add(f)));
+const SCENE_KEYS = ['office', 'archive', 'market', 'court', 'night', 'village', 'school', 'harbor', 'smelter', 'hq', 'palace', 'crisis', 'summit', 'server', 'sea', 'detention', 'hospital', 'road', 'foreign', 'agung'];
+
+data.chapters.forEach((ch) => {
+  const where = ch._where;
+  const act = actByNum.get(ch.act);
+  if (!ch.echelon && act) ch.echelon = act.rank;
+  if (!ch.place) fail(where, 'bab butuh @place');
+  if (!ch.time) fail(where, 'bab butuh @time');
+  if (!ch.focus) fail(where, 'bab butuh @focus');
+  if (!ch.caseNote) fail(where, 'bab butuh @note');
+  if (!ch.bg) ch.bg = 'office';
+  if (!SCENE_KEYS.includes(ch.bg)) fail(where, `latar @bg tidak dikenal "${ch.bg}" (pilihan: ${SCENE_KEYS.join(', ')})`);
+  if (!ch.beats.length) fail(where, 'bab tanpa beat');
+  ch.beats.forEach((b) => {
+    if (b.who !== 'narrator' && b.who !== 'you' && !data.cast[b.who]) fail(where, `tokoh tidak dikenal "${b.who}"`);
+    noteUse(b.if, where);
+  });
+  if (!ch.choices.length && !ch.end) fail(where, 'bab tanpa keputusan');
+  ch.choices.forEach((choice, ci) => {
+    if (choice.options.length < 2) fail(where, `keputusan ${ci + 1} butuh minimal 2 opsi`);
+    const unconditional = choice.options.filter((o) => !o.if);
+    if (!unconditional.length) fail(where, `keputusan ${ci + 1} butuh minimal satu opsi tanpa syarat`);
+    choice.options.forEach((o) => {
+      const ow = o._where;
+      if (!o.outcome) fail(ow, 'opsi butuh hasil (> ...)');
+      if (!o.why) fail(ow, 'opsi butuh catatan hukum (! ...)');
+      checkTarget(o, ow);
+      (o.routes || []).forEach((r) => { checkTarget(r, ow); noteUse(r.if, ow); });
+      (o.flags || []).forEach((f) => { if (!FLAG_RE.test(f)) fail(ow, `flag tidak sah "${f}"`); flagsSet.add(f); });
+      noteUse(o.if, ow);
+      delete o._where;
+    });
+  });
+  if (ch.next != null) checkTarget({ next: ch.next }, where);
+  if (ch.end) checkTarget({ end: ch.end }, where);
+  (ch.routes || []).forEach((r) => { checkTarget(r, where); noteUse(r.if, where); });
+  if (ch.branch && !byId.has(ch.after)) fail(where, `cabang menunjuk bab ${ch.after} yang tidak ada`);
+  // next bawaan
+  if (ch.next == null && !ch.end) {
+    if (!ch.branch) {
+      const nm = main[mainIndex.get(ch.id) + 1];
+      if (nm && nm.saga === ch.saga) ch.next = nm.id;
+    } else if (mainIndex.has(ch.after)) {
+      const nm = main[mainIndex.get(ch.after) + 1];
+      if (nm) ch.next = nm.id;
+    }
+  }
+});
+
+data.endings.forEach((e) => {
+  noteUse(e.if, `ending ${e.id}`);
+  e.epilogue.forEach((b) => {
+    if (b.who !== 'narrator' && b.who !== 'you' && !data.cast[b.who]) fail(`ending ${e.id}`, `tokoh tidak dikenal "${b.who}"`);
+    noteUse(b.if, `ending ${e.id}`);
+  });
+  if (!e.desc) fail(`ending ${e.id}`, 'ending butuh deskripsi');
+});
+data.callbacks.forEach((b) => {
+  if (b.who !== 'narrator' && b.who !== 'you' && !data.cast[b.who]) fail('callbacks', `tokoh tidak dikenal "${b.who}"`);
+  noteUse(b.if, 'callbacks');
+});
+pools.forEach((list, pool) => {
+  const last = list[list.length - 1];
+  if (last.if) warn(`kumpulan ${pool}`, `ending terakhir (${last.id}) sebaiknya tanpa syarat agar selalu ada cadangan`);
+});
+data.nodes.forEach((n) => noteUse(n.if, `node ${n.id}`));
+data.links.forEach((l) => {
+  noteUse(l.if, `link ${l.from}-${l.to}`);
+  if (!data.nodes.find((n) => n.id === l.from)) fail(`link ${l.from}-${l.to}`, `node ${l.from} tidak ada`);
+  if (!data.nodes.find((n) => n.id === l.to)) fail(`link ${l.from}-${l.to}`, `node ${l.to} tidak ada`);
+});
+flagsUsed.forEach((where, f) => {
+  if (!flagsSet.has(f) && !f.startsWith('end_')) fail(where, `flag "${f}" dipakai sebagai syarat tetapi tidak pernah diberikan`);
+});
+Object.keys(data.clues).forEach((id) => { if (!flagsSet.has(id)) warn(`bukti ${id}`, 'tidak pernah diberikan oleh opsi mana pun'); });
+
+/* keterjangkauan (abaikan syarat) */
+const reach = new Set();
+const endReach = new Set();
+const poolReach = new Set();
+const queue = [];
+function visitTarget(t) {
+  if (!t) return;
+  if (t.next != null && !reach.has(t.next)) { reach.add(t.next); queue.push(t.next); }
+  if (t.end) endReach.add(t.end);
+  if (t.fin) poolReach.add(t.fin);
+}
+data.sagas.forEach((s) => { if (s.start) visitTarget({ next: s.start }); });
+while (queue.length) {
+  const ch = byId.get(queue.shift());
+  if (!ch) continue;
+  let hasDefault = false;
+  ch.choices.forEach((choice, ci) => {
+    choice.options.forEach((o) => {
+      visitTarget(o);
+      (o.routes || []).forEach(visitTarget);
+      if (o.next == null && !o.end && !o.fin && ci === ch.choices.length - 1) hasDefault = true;
+    });
+  });
+  if (hasDefault || !ch.choices.length) {
+    (ch.routes || []).forEach(visitTarget);
+    if (ch.end) visitTarget({ end: ch.end });
+    if (ch.next != null) visitTarget({ next: ch.next });
+    if (ch.next == null && !ch.end && !(ch.routes || []).length) fail(ch._where, 'bab buntu: tidak ada bab berikut, ending, atau rute');
+  }
+}
+data.chapters.forEach((ch) => { if (!reach.has(ch.id)) warn(ch._where, `bab ${ch.id} tidak terjangkau`); });
+data.endings.forEach((e) => {
+  if (e.pool ? !poolReach.has(e.pool) : !endReach.has(e.id)) warn(`ending ${e.id}`, 'tidak terjangkau');
+});
+
+data.chapters.forEach((ch) => { delete ch._where; });
+
+/* ---------- laporan ---------- */
+const stats = {
+  sagas: data.sagas.length,
+  acts: data.acts.length,
+  main: main.length,
+  branches: data.chapters.length - main.length,
+  chapters: data.chapters.length,
+  decisions: data.chapters.reduce((n, c) => n + c.choices.length, 0),
+  options: data.chapters.reduce((n, c) => n + c.choices.reduce((m, ch) => m + ch.options.length, 0), 0),
+  beats: data.chapters.reduce((n, c) => n + c.beats.length, 0),
+  endings: data.endings.length,
+  early: data.endings.filter((e) => e.kind === 'early').length,
+  sagaEndings: data.endings.filter((e) => e.kind === 'saga').length,
+  finalEndings: data.endings.filter((e) => e.kind === 'final').length,
+  clues: Object.keys(data.clues).length,
+  cast: Object.keys(data.cast).length,
+  words: 0
+};
+function countWords(s) { return s ? s.split(/\s+/).filter(Boolean).length : 0; }
+data.chapters.forEach((c) => {
+  c.beats.forEach((b) => { stats.words += countWords(b.text); });
+  c.choices.forEach((ch) => {
+    stats.words += countWords(ch.prompt);
+    ch.options.forEach((o) => { stats.words += countWords(o.label) + countWords(o.outcome) + countWords(o.why); });
+  });
+});
+data.endings.forEach((e) => { stats.words += countWords(e.desc); e.epilogue.forEach((b) => { stats.words += countWords(b.text); }); });
+data.callbacks.forEach((b) => { stats.words += countWords(b.text); });
+
+warnings.forEach((w) => console.warn('PERINGATAN', w));
+if (errors.length) {
+  errors.forEach((e) => console.error('GALAT', e));
+  console.error(`\n${errors.length} galat. js/vn-data.js tidak ditulis.`);
+  process.exit(1);
+}
+
+const out = {
+  title: data.meta.title || 'JAKSA',
+  subtitle: data.meta.subtitle || 'Penjaga Keadilan',
+  tagline: data.meta.tagline || '',
+  intro: data.meta.intro || '',
+  disclaimer: data.meta.disclaimer || '',
+  creator: data.meta.creator || '',
+  closing: data.meta.closing || '',
+  defaultName: data.meta.defaultname || 'Arka',
+  stats,
+  cast: data.cast,
+  sagas: data.sagas,
+  acts: data.acts,
+  chapters: data.chapters,
+  endings: data.endings,
+  callbacks: data.callbacks,
+  ranks: data.ranks.sort((a, b) => b.minPct - a.minPct),
+  ladder: data.ladder,
+  clues: data.clues,
+  nodes: data.nodes,
+  links: data.links,
+  glossary: data.glossary,
+  references: data.references
+};
+
+console.log(
+  `Saga ${stats.sagas} · akta ${stats.acts} · bab utama ${stats.main} · cabang ${stats.branches} · ` +
+  `keputusan ${stats.decisions} · opsi ${stats.options} · beat ${stats.beats} · ending ${stats.endings} ` +
+  `(cepat ${stats.early}, saga ${stats.sagaEndings}, final ${stats.finalEndings}) · bukti ${stats.clues} · ` +
+  `tokoh ${stats.cast} · ±${stats.words.toLocaleString('id-ID')} kata`
+);
+if (CHECK_ONLY) process.exit(0);
+
+const banner = '/* Berkas ini dihasilkan oleh scripts/build-story.mjs dari story/*.txt. Jangan diedit langsung. */\n';
+fs.writeFileSync(OUT, `${banner}window.VN_DATA = ${JSON.stringify(out, null, 1)};\n`);
+console.log(`Ditulis: ${path.relative(ROOT, OUT)} (${(fs.statSync(OUT).size / 1024).toFixed(0)} KB)`);

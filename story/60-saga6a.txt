@@ -1,0 +1,309 @@
+// =====================================================================
+// SAGA VI · KANOPI — bagian A (Akta 24–25)
+// Arbitrase senyap dan kabel di dasar laut: lawan yang tidak punya alamat.
+// =====================================================================
+
+@@CAST
+ratri | Ratri Handayani | RH | Menteri Keuangan | Menteri Keuangan | #c3b7a3 | hijab glasses | Ratri Handayani, Menteri Keuangan. Ia membaca neraca negara seperti dokter membaca hasil rontgen.
+boni | Bonifasius Siregar | BS | Menteri Luar Negeri | Menteri Luar Negeri | #a9b9c6 | suit grey glasses | Bonifasius Siregar, Menteri Luar Negeri. Diplomat karier yang berkata "menarik" ketika maksudnya "berbahaya".
+wexley | Adrian Wexley | AW | Guru besar hukum investasi · arbiter yang ditunjuk Halcyon | Arbiter | #d2c8bb | suit grey pale | Profesor Adrian Wexley, arbiter yang ditunjuk Halcyon Meridian. Bukunya tentang etika arbitrase dipakai di banyak kampus.
+ashdown | Victoria Ashdown | VA | Kuasa hukum Halcyon Meridian Group | Kuasa Hukum Halcyon | #cdbfd6 | long pale suit | Victoria Ashdown, kuasa hukum Halcyon Meridian. Ia tidak pernah meninggikan suara; ia meninggikan angka.
+rendra | Rendra Wiguna | RW | Kolonel Laut · Komandan Satuan Patroli Keamanan Laut | Komandan Patroli | #9fb3a6 | short police mustache | Kolonel Laut Rendra Wiguna, komandan satuan patroli. Dua puluh tahun di laut membuatnya curiga pada kapal yang terlalu bersih.
+@@END
+
+@@SAGA 6 | Kanopi | Global | Lintas negara. Arbitrase miliaran dolar, kabel di dasar laut, dua negara yang tampak bermusuhan, dan sebuah dewan bayangan dengan tujuh kursi. Di kanopi, lawanmu tidak punya alamat, dan hukummu berhenti di garis pantai.
+@start 6101
+@stats I=78 L=82 T=70
+@flags b_akta_berkah b_merpati_jejak wibisono_disidik bagas_pulih b_email_kael b_saham_snp b_bw_baskara b_tunas_jaringan kael_dpo baskara_dicatat b_server_kilat b_usb_endah usb_sah b_jalan_merdeka b_peta_tunas galang_bersaksi pemuda_bebas endah_dipercaya b_pola_baskara dimas_jc alya_aman b_meridian_trust b_pasir_kuarsa wiratama_disidik menteri_tersangka b_johan_pesan johan_kpk taat_pemeriksaan b_kirana_merpati pertemuan_dicatat b_merpati_sebelas b_jm_aliran jm_diblokir b_proyek_cermin citra_dilindungi b_server_cadangan b_arsip_merah data_disegel b_draf_medis sinta_dilindungi b_infus_diganti b_perintah_lukas b_kanopi_nota kirana_saksi opini_jujur presiden_tahu b_pilot_tiga b_brenner_paspor brenner_png mk_bukti_kuat hartono_adil bupati_tersangka snp_dituntut b_hgu_kemuning hgu_diperiksa darmi_dimaafkan pilkada_bersih aldo_saksi b_pkdd_kemuning pkdd_dilaporkan serah_terima_rapi rentut_objektif b_corvin_custody b_garda_corvin corvin_dicatat kalapas_disidik kripto_dibekukan dodi_selamat kobra_dilindungi b_utusan_kejaksaan utusan_dilaporkan b_kunci_kanopi rennard_diperiksa
+
+// ---------------------------------------------------------------------
+@@ACT 24 | Arbitrase Senyap | Delapan koma empat miliar dolar untuk menghentikan sebuah penuntutan | Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung
+@summary Halcyon Meridian Group, induk semua perusahaan bernama Meridian, menggugat Indonesia di arbitrase internasional. Salah satu arbiter menyimpan rahasia.
+@difficulty Global
+@jenjang ja
+// ---------------------------------------------------------------------
+
+@@CLUE b_halcyon_induk | Induk segala Meridian | Halcyon Meridian Group, berkedudukan di Saint Corvin, adalah induk Meridian Resources, Meridian Capital Asia, Meridian Analytics, dan pengendali Meridian Trust.
+@@CLUE b_wexley_kanopi | Arbiter dan Kanopi | Arbiter Adrian Wexley duduk di dewan penasihat sebuah yayasan Saint Corvin yang mendanai Kanopi Advisory, dan tidak pernah mengungkapkannya.
+@@CLUE b_suap_perisai | Suap sebagai perisai | Putusan pidana perkara Bupati Hartawan dan Wiratama membuktikan izin Sela Nikel dan aset Wiratama diperoleh lewat suap.
+@@CLUE b_arus_selatan | Konsorsium Arus Selatan | Halcyon memegang saham pengendali konsorsium kabel bawah laut Arus Selatan, yang izin pendaratannya tercantum dalam Nota Kesepahaman Kanopi.
+
+@@NODE halcyon | Halcyon Meridian Group | 7 | Induk semua Meridian · Saint Corvin | ?b_halcyon_induk
+@@NODE wexley | Arbiter Wexley | 6 | Arbiter yang tidak mengungkap hubungannya | ?b_wexley_kanopi
+@@NODE arus_selatan | Konsorsium Arus Selatan | 6 | Kabel bawah laut | ?b_arus_selatan
+@@LINK halcyon | meridian | Induk Meridian Resources | ?b_halcyon_induk
+@@LINK halcyon | meridian_analytics | Induk Meridian Analytics | ?b_halcyon_induk
+@@LINK halcyon | meridian_trust | Pengendali | ?b_halcyon_induk
+@@LINK halcyon | kanopi | Kursi keuangan | ?b_halcyon_induk ?b_kanopi_nota
+@@LINK wexley | kanopi_adv | Dewan penasihat yayasan pendana | ?b_wexley_kanopi
+@@LINK halcyon | arus_selatan | Pemegang saham pengendali | ?b_arus_selatan
+
+=== 6101 | Delapan Koma Empat Miliar
+@place Istana Negara · Ruang Rapat Terbatas
+@time Tahun 14 · Bulan ke-7
+@bg palace
+@focus Arbitrase investasi internasional, peran Jaksa Pengacara Negara, dan pemisahan perkara pidana dari sengketa perdata.
+@note Halcyon Meridian Group menggugat Indonesia di arbitrase internasional berdasarkan perjanjian investasi bilateral dengan Saint Corvin. Tuntutannya: 8,4 miliar dolar dan penghentian "kampanye pidana" terhadap anak usahanya.
+narrator: Ruang rapat terbatas berbau kopi dan kecemasan. Presiden Arifin duduk di ujung meja dengan pensilnya. Di layar, satu angka: USD 8.400.000.000.
+ratri: Itu hampir sepersepuluh anggaran belanja negara, Pak Presiden. Kalau kalah, kita membayar dengan sekolah, puskesmas, dan jalan desa.
+boni: Halcyon berkedudukan di Saint Corvin, negara kepulauan kecil dengan tiga ratus ribu penduduk dan dua juta perusahaan. Kita punya perjanjian investasi dengan mereka sejak dua puluh tahun lalu. Menarik.
+narrator: Kamu membaca daftar anak usaha Halcyon. Meridian Resources, pemilik 49% Sela Nikel. Meridian Capital Asia, induk DanaKilat. Meridian Analytics, penerima data folder KNP-SEA. Meridian Trust, pembayar Dimas, Galang, dan seorang perawat. Satu akar, puluhan batang.
+arifin: Jaksa Agung. Mereka meminta kita menghentikan perkara pidana. Bisakah arbitrase memaksa itu?
+? Bagaimana kamu menyusun strategi negara?
+* [10 i+2 l+3 +b_halcyon_induk +jpn_dibentuk] Bentuk tim Jaksa Pengacara Negara bersama kementerian terkait untuk menghadapi arbitrase; tegaskan bahwa perkara pidana tidak tunduk pada majelis arbitrase; dan siapkan pembelaan bahwa investasi yang diperoleh lewat suap tidak layak dilindungi.
+> Presiden mengangguk pelan. "Jadi kita tidak membela diri dengan uang. Kita membela diri dengan berkas." Tim dibentuk malam itu: jaksa pengacara negara, ahli hukum internasional, dan dua puluh peti berkas perkara dari Tanjung Sela sampai Gedung Bundar.
+! Kejaksaan melalui Jaksa Pengacara Negara dapat mewakili negara dalam sengketa perdata. Sejumlah majelis arbitrase internasional menolak melindungi investasi yang diperoleh melalui korupsi.
+* [5 +b_halcyon_induk] Serahkan sepenuhnya kepada firma hukum internasional terbaik yang bisa dibayar negara.
+> Firma itu mahal, cakap, dan tidak tahu apa-apa tentang Tanjung Sela. Mereka meminta salinan berkas perkara pidana, dan baru membacanya tiga bulan kemudian.
+! Kuasa hukum asing dapat membantu, tetapi negara perlu tim yang menguasai fakta perkara pidana yang menjadi inti pembelaan.
+* [1 i-4] Usulkan penyelesaian cepat: hentikan sebagian perkara pidana supaya gugatan dicabut.
+> Presiden meletakkan pensilnya. "Anda Jaksa Agung yang saya angkat karena Anda tidak menjual perkara. Jangan mulai sekarang." Usulanmu dicatat dalam notulen, dan bocor dua hari kemudian.
+! Perkara pidana tidak boleh dijadikan alat tawar dalam sengketa perdata. Penghentian penuntutan hanya berdasarkan alasan yang diatur undang-undang.
+
+=== 6102 | Arbiter Ketiga
+@place Gedung Bundar · Ruang Tim Arbitrase
+@time Tahun 14 · Bulan ke-9
+@bg agung
+@focus Independensi arbiter dan hak mengajukan keberatan terhadap arbiter.
+@note Majelis arbitrase terdiri atas tiga arbiter: satu ditunjuk Indonesia, satu ditunjuk Halcyon, dan ketua yang disepakati. Tim menelusuri latar belakang Profesor Adrian Wexley, arbiter pilihan Halcyon.
+narrator: Profesor Adrian Wexley menulis buku tentang etika arbitrase. Halaman pertama bukunya berbunyi: "Arbiter yang tidak mengungkapkan konfliknya telah memutus perkaranya sendiri."
+maya: Kami menemukan ini di kardus Kanopi Advisory, Pak. Daftar dewan penasihat sebuah yayasan Saint Corvin bernama Corvin Futures Foundation. Yayasan itu pendana utama Kanopi Advisory. Nama ketiga: A. Wexley.
+narrator [?b_pilot_tiga]: Di presentasi pohon besar yang kamu sita di lantai 41, ada catatan kaki kecil: "Penasihat hukum: CFF Advisory Council." Corvin Futures Foundation.
+maya: Pernyataan pengungkapannya kepada majelis kosong. Ia tidak menyebut yayasan itu sama sekali.
+? Apa langkahmu?
+* [10 i+2 l+2 +b_wexley_kanopi +arbiter_digugat] Ajukan keberatan resmi terhadap Wexley sesuai aturan arbitrase, dengan bukti yang dapat diverifikasi tentang hubungan yang tidak diungkapkan, dalam batas waktu yang ditentukan.
+> Keberatan diajukan dua puluh tiga hari setelah temuan, di dalam batas waktu. Dua minggu kemudian, undangan datang dari Den Haag: Wexley ingin "bertemu secara informal" sebelum sidang keberatan.
+! Aturan arbitrase memungkinkan pihak mengajukan keberatan terhadap arbiter bila ada keraguan yang beralasan atas ketidakberpihakan atau independensinya, dalam batas waktu tertentu.
+* [5 +b_wexley_kanopi] Simpan temuan itu. Lebih berguna sebagai kartu terakhir bila putusan merugikan.
+> Kamu menyimpan kartu itu. Delapan bulan kemudian, saat kamu mengeluarkannya, majelis menyatakan keberatanmu terlambat dan dianggap telah dilepaskan.
+! Keberatan terhadap arbiter harus diajukan segera setelah alasan diketahui. Menunda dengan sengaja dapat membuat hak itu hilang.
+* [1 i-3 t+5] Bocorkan temuan itu ke media internasional untuk mempermalukan Wexley.
+> Artikel itu viral. Wexley mengajukan gugatan pencemaran nama baik di London dan menjadi korban di mata komunitas arbitrase. Keberatan resmimu kini tampak seperti balas dendam.
+! Persoalan independensi arbiter diselesaikan melalui mekanisme keberatan yang tersedia, bukan kampanye media.
+? Wexley mengundangmu bertemu empat mata di Den Haag, "tanpa catatan". Apa jawabanmu?
+* [10 i+2 ->6151] Datang, tetapi bersama kuasa hukum negara, dan beri tahu majelis serta pihak lawan secara tertulis bahwa pertemuan itu akan terjadi.
+> Surat pemberitahuanmu membuat Victoria Ashdown, kuasa hukum Halcyon, menelepon timmu tiga kali. Wexley tetap ingin bertemu. Itu sendiri sudah menarik, kata Menteri Luar Negeri.
+! Komunikasi sepihak dengan arbiter tentang perkara yang sedang berjalan dilarang. Transparansi kepada majelis dan pihak lawan menjaga keadilan proses.
+* [5] Tolak. Tidak ada pertemuan dengan arbiter di luar sidang.
+> Wexley tidak mengundang lagi. Kamu tidak pernah tahu apa yang ingin ia katakan.
+! Menolak komunikasi sepihak dengan arbiter adalah sikap yang aman dan benar.
+
+=== 6151 | Den Haag
+@branch 6102
+@next 6103
+@place Hotel Tua · Den Haag
+@time Tahun 14 · Bulan ke-10 · 21.00
+@bg foreign
+@focus Etika komunikasi dengan arbiter dan pengakuan yang tidak terduga.
+@note Wexley datang ke ruang pertemuan hotel tanpa pengacara. Ia tampak lebih tua dari foto di bukunya. Kuasa hukum negara duduk di sampingmu, mencatat.
+narrator: Hujan Den Haag mengetuk jendela tinggi. Wexley memesan teh dan tidak meminumnya. Ia memandangi catatan kuasa hukummu, lalu tersenyum lelah.
+wexley: Anda membawa saksi. Bagus. Saya juga ingin ada saksi. Saya akan mengundurkan diri dari majelis besok pagi. Tapi saya ingin Anda tahu mengapa saya tidak mengungkapkannya.
+wexley: Corvin Futures Foundation bukan sekadar yayasan. Ia mengelola tujuh dana perwalian. Saya diminta duduk di dewan penasihat, dan bayarannya membiayai rumah perawatan istri saya. Saya menulis buku tentang etika. Saya tidak pernah menyangka etika saya punya harga.
+wexley: Satu hal lagi, sebagai permintaan maaf. Halcyon tidak menggugat Anda karena uang. Mereka menggugat karena mereka butuh izin pendaratan kabel Arus Selatan tetap berlaku. Lihat siapa pemegang saham Arus Selatan.
+? Bagaimana kamu memperlakukan pengakuan Wexley?
+* [10 i+2 l+1 +b_arus_selatan +arbiter_ditolak] Biarkan kuasa hukum negara mencatat pertemuan itu sepenuhnya; sampaikan notulennya kepada majelis dan pihak lawan; dan telusuri informasi Arus Selatan melalui jalur resmi sebelum memakainya.
+> Wexley mengundurkan diri keesokan harinya, dengan surat yang mengutip halaman pertama bukunya sendiri. Notulen pertemuanmu dibagikan kepada semua pihak. Ashdown tidak punya bantahan.
+! Pertemuan yang diketahui semua pihak dan didokumentasikan tidak melanggar larangan komunikasi sepihak. Informasi yang diperoleh tetap perlu diverifikasi.
+* [5 +b_arus_selatan] Catat informasi Arus Selatan, tetapi jangan bagikan notulen pertemuan kepada pihak lawan.
+> Wexley tetap mengundurkan diri. Tetapi Ashdown kemudian menuduh Indonesia "mengadakan pertemuan rahasia dengan arbiter", dan notulenmu yang tidak dibagikan menjadi masalah.
+! Transparansi penuh atas pertemuan dengan arbiter melindungi integritas proses dan pihak yang melakukannya.
+
+=== 6103 | Suap sebagai Perisai
+@place Istana Perdamaian · Ruang Sidang Arbitrase
+@time Tahun 15 · Bulan ke-2
+@bg court
+@focus Pembelaan berdasarkan korupsi dalam arbitrase investasi dan kekuatan putusan pidana yang dibuat dengan benar.
+@note Sidang pokok perkara di Den Haag. Kuasa hukum Halcyon menyebut perkara-perkara pidana Indonesia sebagai "persekusi politik terhadap investor asing".
+narrator: Ruang sidang berpanel kayu gelap dan berlangit-langit tinggi. Majelis arbiter baru duduk di bawah lukisan-lukisan tua. Victoria Ashdown berdiri tanpa catatan.
+ashdown: Para arbiter yang terhormat. Investor kami menanamkan modal di Indonesia dengan iktikad baik. Lalu datang seorang jaksa muda dari kota kecil, yang kini Jaksa Agung, dan menyita segalanya. Ini bukan penegakan hukum. Ini perampasan.
+narrator: Kamu berdiri. Di belakangmu, dua puluh peti berkas. Dari Tanjung Sela: putusan perkara Bupati Hartawan dan suap izin Sela Nikel. Dari Gedung Bundar: putusan perkara Wiratama dan Meridian Trust. Dari Waringin: akta-akta Notaris Wibisono yang menjadi pintu jaringan Tunas.
+? Bagaimana kamu menyajikan pembelaan negara?
+* [10 i+3 l+2 ?b_halcyon_induk ?bupati_tersangka +b_suap_perisai +klaim_ditolak] Sajikan putusan pidana yang berkekuatan hukum tetap dengan salinan resmi, rantai bukti, dan keterangan ahli, untuk membuktikan bahwa izin dan aset diperoleh lewat suap, sehingga tidak layak dilindungi perjanjian investasi.
+> Ashdown mencoba menyerang satu berita acara dari Tanjung Sela, dua belas tahun lalu. Berita acara itu ditandatangani lengkap, dengan saksi dan jam. Ia beralih ke yang lain. Yang itu juga lengkap.
+! Putusan pidana yang dibuat melalui proses yang sah dan terdokumentasi menjadi bukti kuat di forum internasional. Investasi yang diperoleh lewat korupsi dapat kehilangan perlindungan.
+* [5 +b_suap_perisai] Fokus pada argumen kedaulatan: negara berhak menegakkan hukum pidananya sendiri.
+> Majelis mendengarkan dengan sopan. Argumen kedaulatan benar, tetapi tidak menjawab pertanyaan mereka: apakah investasinya sah sejak awal?
+! Argumen kedaulatan perlu didukung bukti konkret. Dalam arbitrase investasi, legalitas investasi sejak awal sering menjadi kunci.
+? Hari ketiga, Ashdown mengajukan dasar angka delapan koma empat miliar: dua belas izin perluasan konsesi bertanda tangan Bupati Tanjung Sela. Tim Jaksa Pengacara Negara memperhatikan dua hal. Tanda tangan di dua belas izin itu identik sampai ke getaran garis huruf terakhirnya. Dan tiga di antaranya bertanggal hari libur nasional, saat kantor bupati tutup.
+* [10 i+1 l+2] Minta majelis memerintahkan pemeriksaan forensik dokumen yang independen; hadirkan register perizinan daerah dan keterangan pegawai yang dulu mengagendakan surat; nyatakan bahwa klaim yang dibangun di atas dokumen palsu tidak dapat diterima.
+> Ahli yang ditunjuk majelis bekerja enam minggu. Kesimpulannya satu kalimat: kedua belas tanda tangan dicetak mesin dari satu dokumen asli yang sama. Register daerah tidak mencatat satu pun izin itu. Ashdown meminta jeda, dan tidak pernah kembali ke argumen tersebut.
+! Dalam arbitrase investasi, klaim yang bertumpu pada dokumen palsu dapat dinyatakan tidak dapat diterima. Indonesia pernah memenangi perkara arbitrase internasional setelah majelis menemukan bahwa izin tambang yang menjadi dasar gugatan dipalsukan. Pembuktian forensik yang independen lebih meyakinkan daripada tuduhan.
+* [5 l+1] Bantah keaslian izin dalam memori pembelaan tanpa meminta pemeriksaan forensik.
+> Ashdown menjawab dengan surat keterangan notaris Saint Corvin yang menyatakan semua dokumen sah. Majelis mencatat bantahanmu sebagai "tidak didukung bukti".
+! Tuduhan pemalsuan perlu dibuktikan. Tanpa pemeriksaan forensik, bantahan mudah dianggap sekadar sangkalan.
+* [2 t+2] Umumkan kepada pers bahwa Halcyon memakai izin palsu.
+> Berita itu ramai sehari. Esoknya Ashdown mengajukan keberatan atas "kampanye media negara termohon", dan majelis menegur delegasi Indonesia.
+! Menyerang di luar forum sebelum bukti diuji melemahkan posisi negara di depan majelis.
+
+=== 6104 | Tawaran Damai
+@place Gedung Bundar · Ruang Jaksa Agung
+@time Tahun 15 · Bulan ke-4
+@bg agung
+@focus Perdamaian dalam sengketa perdata tanpa mengorbankan perkara pidana.
+@note Sebelum majelis memutus, Halcyon menawarkan perdamaian. Menteri Keuangan membawa tawaran itu sendiri ke mejamu.
+narrator: Ratri Handayani datang tanpa ajudan, membawa map tipis. Ia duduk dan langsung bicara, seperti biasa.
+ratri: Halcyon mencabut gugatan. Seluruhnya. Syaratnya tiga: aset Wiratama dilepas, Wiratama mendapat perjanjian penundaan penuntutan, dan status buron Edmund Kael dicabut. Pak Presiden menyerahkan keputusannya kepada Anda.
+ratri: Saya tidak akan berpura-pura. Delapan koma empat miliar dolar. Kalau kita kalah, saya yang harus menjelaskan kepada rakyat mengapa puskesmas mereka tidak dibangun.
+narrator: Edmund Kael. Nama itu sudah dua belas tahun di daftar pencarian. Sejak seorang insinyur bernama Fajar jatuh dari menara pendingin di Tanjung Sela.
+? Apa keputusanmu?
+* [10 i+3 l+2 +damai_ditolak] Tolak syarat yang menyentuh perkara pidana; nyatakan bahwa negara terbuka berunding hanya tentang aspek perdata, secara terbuka dan diawasi; dan jelaskan kepada Presiden dan Menteri Keuangan risikonya secara jujur.
+> Ratri menutup mapnya. "Saya berharap Anda bilang begitu. Kalau Anda setuju, saya akan mundur." Senyum tipis muncul di wajah yang sejak tadi kaku. "Sekarang, menangkan perkara ini."
+! Perdamaian dalam sengketa perdata dimungkinkan, tetapi status tersangka, perjanjian penundaan penuntutan, dan daftar pencarian orang tidak dapat diperdagangkan di luar ketentuan hukum acara.
+* [5 l+1] Bawa tawaran itu kembali kepada Presiden. Keputusan sebesar ini bukan milik Jaksa Agung.
+> Presiden memanggilmu dan bertanya pendapatmu. Kamu menyampaikannya. Ia menolak tawaran itu, tetapi menulis di buku catatannya: "JA ragu memutuskan."
+! Jaksa Agung bertanggung jawab atas aspek penegakan hukum. Menyerahkan keputusan tentang perkara pidana kepada pertimbangan politik membuka celah intervensi.
+* [0 i-15 END:damai_dibeli] Terima. Satu buron dan satu konglomerat tidak sebanding dengan sepersepuluh anggaran negara.
+> Gugatan dicabut. Wiratama mendapat penundaan penuntutan. Nama Edmund Kael dihapus dari daftar pencarian. Seminggu kemudian, kapal riset berbendera Arvena masuk perairan Indonesia, dengan Kael di anjungannya.
+! Memperdagangkan perkara pidana untuk keuntungan perdata, betapapun besar nilainya, adalah penyalahgunaan kewenangan penuntutan.
+
+=== 6105 | Putusan Sela
+@place Gedung Bundar · Ruang Tim Arbitrase
+@time Tahun 15 · Bulan ke-6
+@bg agung
+@focus Hasil arbitrase dan petunjuk menuju ancaman yang lebih nyata.
+@note Majelis arbitrase menjatuhkan putusan. Di hari yang sama, Badan Siber melaporkan anomali di jaringan komunikasi pemerintah.
+narrator [?klaim_ditolak]: Putusan majelis: gugatan Halcyon ditolak seluruhnya. Investasi yang diperoleh lewat suap tidak dilindungi perjanjian. Ruang tim meledak dalam tepuk tangan. Kamu tidak ikut bertepuk tangan. Kamu memikirkan Arus Selatan.
+narrator [!klaim_ditolak]: Putusan majelis: Indonesia harus membayar sebagian ganti rugi, jauh lebih kecil dari tuntutan, karena sebagian suap tidak terbukti di forum arbitrase. Menteri Keuangan menghela napas panjang.
+narrator: Telepon dari Badan Siber dan Sandi Negara datang pukul empat sore. "Pak Jaksa Agung, lalu lintas data beberapa kementerian disalin di suatu titik di dasar laut. Kami pikir kabel Arus Selatan."
+narrator [?bagas_pulih]: Bagas sudah di ruang tunggu sebelum telepon itu selesai. "Saya yang menemukannya, Pak. Saya pinjam ke Badan Siber untuk proyek ini. Ada yang memasang penyadap di unit percabangan kabel, delapan belas kilometer dari pantai."
+? Bagaimana kamu menanggapinya?
+* [10 i+1 l+2 +b_arus_selatan +siber_terkoordinasi] Bentuk tim gabungan dengan Badan Siber, kepolisian, dan otoritas keamanan laut; Kejaksaan mendampingi sejak awal agar setiap langkah penyidikan dan penyitaan sah.
+> Rapat gabungan malam itu dihadiri dua belas lembaga. Kolonel Laut Rendra Wiguna membuka peta perairan. "Delapan belas kilometer. Masih laut teritorial kita. Kalau ada kapal di atas titik itu, kita berhak memeriksanya."
+! Penyidikan tindak pidana siber dan keamanan laut melibatkan banyak lembaga. Pendampingan jaksa sejak awal membantu memastikan bukti diperoleh secara sah.
+* [5 +b_arus_selatan] Serahkan seluruhnya kepada Badan Siber. Ini urusan teknis.
+> Badan Siber bekerja cepat. Tetapi ketika kapal tersangka ditemukan, tidak ada yang tahu siapa yang berwenang memeriksanya, dan kapal itu berlayar keluar dari laut teritorial dalam enam jam.
+! Ancaman siber yang melibatkan tindak pidana membutuhkan koordinasi penegak hukum sejak awal, bukan hanya penanganan teknis.
+
+// ---------------------------------------------------------------------
+@@ACT 25 | Kabel di Dasar Laut | Perwira intelijen dengan dua zona waktu di pergelangan tangannya | Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung
+@summary Sebuah kapal riset berbendera Arvena menyadap kabel bawah laut di perairan Indonesia. Di anjungannya, buron yang kamu kejar sejak Tanjung Sela.
+@jenjang ja
+// ---------------------------------------------------------------------
+
+@@CLUE b_penyadap_kabel | Penyadap kabel | Perangkat penyadap di unit percabangan kabel Arus Selatan menyalin lalu lintas data pemerintah ke dua tujuan: stasiun bumi Arvena dan satelit milik Sorin.
+@@CLUE b_kael_intel | Kael, perwira intelijen | Edmund Kael adalah perwira intelijen Arvena yang dipinjamkan kepada Kanopi; ia tidak memiliki status diplomatik.
+@@CLUE b_folder_dewan | Folder DEWAN | Diska dari palka Aster Grey memuat folder terenkripsi berlabel "DEWAN": rekaman rapat yang disadap dari jalur komunikasi Kanopi sendiri.
+@@CLUE b_dua_tujuan | Satu dompet, dua bendera | Sewa stasiun bumi Arvena dan satelit Sorin untuk data sadapan dibayar dari rekening yang sama: Corvin Futures Foundation.
+@@CLUE b_kapal_sewa | Kapal sewaan | Kapal riset Aster Grey terdaftar sebagai kapal komersial sewaan, bukan kapal pemerintah, sehingga tidak memiliki kekebalan.
+
+@@NODE kael_intel | Kael · intelijen Arvena | 6 | Perwira intelijen yang dipinjamkan | ?b_kael_intel
+@@LINK kael | kael_intel | Identitas sebenarnya | ?b_kael_intel
+@@LINK arvena | kael_intel | Meminjamkan perwira | ?b_kael_intel
+@@LINK kael_intel | arus_selatan | Memasang penyadap | ?b_penyadap_kabel
+@@LINK arus_selatan | sorin | Salinan data ke satelit Sorin | ?b_penyadap_kabel
+
+=== 6201 | Kapal yang Terlalu Bersih
+@place Laut Teritorial · Selat Damar · Kapal Patroli
+@time Tahun 15 · Bulan ke-6 · 04.30
+@bg sea
+@focus Kedaulatan di laut teritorial, kekebalan kapal pemerintah asing, dan dasar pemeriksaan kapal.
+@note Kapal patroli menemukan kapal riset Aster Grey berbendera Arvena tepat di atas unit percabangan kabel. Kapten kapal menolak diperiksa dan mengklaim kekebalan.
+narrator: Fajar belum pecah. Lampu kapal riset Aster Grey memantul di permukaan air yang hitam dan tenang. Kapal itu putih bersih, tanpa karat, tanpa jaring, terlalu bersih untuk kapal riset.
+rendra: Mereka bilang kapal pemerintah Arvena, kebal dari pemeriksaan. Tapi kapal pemerintah biasanya tidak menurunkan robot bawah air di atas kabel orang lain jam empat pagi.
+narrator: Petugas di kapal patroli menyerahkan hasil pemeriksaan daftar kapal internasional: Aster Grey terdaftar atas nama perusahaan pelayaran swasta di Saint Corvin, disewa "Lembaga Riset Kelautan Arvena" untuk enam bulan.
+? Apa saranmu kepada komandan patroli?
+* [10 i+2 l+2 t+5 +b_kapal_sewa +kapal_diperiksa] Berdasarkan pendaftarannya, kapal itu kapal komersial sewaan, bukan kapal pemerintah yang kebal; di laut teritorial, aparat berwenang dapat menghentikan dan memeriksanya bila ada dugaan tindak pidana. Dokumentasikan setiap langkah dan beri tahu Kementerian Luar Negeri.
+> Rendra mengangguk dan meraih radio. "Aster Grey, ini kapal patroli Republik Indonesia. Anda berada di laut teritorial Indonesia. Hentikan mesin dan bersiap untuk diperiksa." Lampu anjungan kapal riset itu padam.
+! Di laut teritorial, negara pantai berdaulat. Kapal perang dan kapal pemerintah untuk tujuan non-komersial memiliki kekebalan, tetapi kapal komersial sewaan pada umumnya tidak.
+* [5] Minta kapal patroli membayangi kapal itu sampai ada kejelasan diplomatik.
+> Kapal patroli membayangi Aster Grey selama sembilan jam. Pada jam kesepuluh, kapal itu keluar dari laut teritorial dan robot bawah airnya tidak pernah ditemukan.
+! Kehati-hatian diplomatik penting, tetapi negara pantai memiliki kewenangan penegakan hukum di laut teritorialnya.
+* [1 i-2 t+10] Perintahkan tembakan peringatan. Mereka harus tahu ini wilayah siapa.
+> Tembakan peringatan itu menjadi berita utama di Arvena: "Kapal Riset Ditembaki di Perairan Internasional." Sebutan itu salah, tetapi berita yang salah lebih cepat dari koreksinya.
+! Penggunaan kekuatan dalam penegakan hukum di laut harus proporsional dan menjadi upaya terakhir.
+
+=== 6202 | Anjungan
+@place Kapal Riset Aster Grey · Anjungan
+@time Tahun 15 · Bulan ke-6 · 06.10
+@bg sea
+@focus Pemeriksaan kapal, penyitaan perangkat, dan buron yang muncul kembali.
+@note Tim pemeriksa naik ke kapal riset. Di anjungan, seorang lelaki berambut pirang memutar jam tangan dua zona waktunya, seolah menunggumu.
+narrator: Edmund Kael berdiri di anjungan dengan kemeja linen dan jam tangan yang sama. Dua belas tahun lebih tua, tetapi senyumnya tidak menua sedikit pun.
+kael: Jaksa dari Tanjung Sela. Kini Jaksa Agung. Saya sudah membaca semua berkas Anda. Anda tahu, yang paling saya sukai adalah berita acara di menara pendingin. Rapi sekali.
+narrator: Di layar anjungan, peta dasar laut. Sebuah titik merah berkedip di atas kabel Arus Selatan. Seorang awak buru-buru menekan tombol di konsol.
+narrator [?kael_dpo]: Nama Edmund Kael masih ada di daftar pencarian orang, sejak dua belas tahun lalu. Tersangka penganjuran pembunuhan Fajar Nugroho.
+? Apa yang dilakukan tim pemeriksa?
+* [10 i+2 l+2 ->6251] Amankan konsol sebelum data dihapus, lalu turun ke palka bersama tim forensik untuk mencari perangkat penyadap sebelum dibuang ke laut.
+> Petugas menahan tangan awak itu di atas tombol. Kamu sudah menuruni tangga besi ke palka, mengikuti kabel-kabel serat optik yang menjalar seperti akar.
+! Bukti elektronik harus diamankan sebelum dapat dihapus. Pemeriksaan kapal dilakukan oleh aparat berwenang dengan pendampingan ahli.
+* [5 +b_penyadap_kabel] Fokus pada Kael. Tangkap dia sekarang.
+> Kael ditangkap. Konsol anjungan menghapus dirinya sendiri dalam empat menit, dan robot bawah air dilepaskan ke dasar laut. Yang tersisa hanya perangkat penyadap yang masih menempel di kabel.
+! Penangkapan tersangka penting, tetapi bukti elektronik yang mudah dihapus perlu diamankan bersamaan.
+
+=== 6251 | Palka Kering
+@branch 6202
+@next 6203
+@place Kapal Riset Aster Grey · Palka
+@time Tahun 15 · Bulan ke-6 · 06.20
+@bg server
+@focus Penyitaan perangkat dan data di kapal asing.
+@note Palka kapal riset berisi laboratorium kedap air. Di tengahnya, rak server kecil yang tersambung ke robot bawah air, dan seorang teknisi yang sedang menarik diska keras.
+narrator: Palka itu dingin dan kering, berbau oli dan ozon. Seorang teknisi berbadan kecil sedang mencabut diska keras satu per satu dan memasukkannya ke kantong pemberat.
+narrator [?bagas_pulih]: Bagas melompat dari tangga dan menahan kantong itu. "Jangan! Ini bukti!" Teknisi itu mengangkat tangan. Bagas langsung membaca label diska. "Pak, ini bukan cuma rekaman lalu lintas. Ada folder rapat. Terenkripsi."
+narrator [!bagas_pulih]: Ahli forensikmu menahan kantong itu tepat sebelum dilempar ke lubang pembuangan. Di label diska tertulis tanggal-tanggal dan satu kata berulang: "DEWAN".
+? Bagaimana perangkat dan data diamankan?
+* [10 i+2 l+1 +b_penyadap_kabel +b_folder_dewan +sita_kapal_sah] Sita diska, rak server, dan perangkat penyadap dengan berita acara di tempat, buat salinan forensik dengan nilai hash, dan catat rantai penguasaan sejak di kapal.
+> Berita acara ditandatangani di palka, di atas meja laboratorium yang masih basah. Di antara diska yang disita, satu folder terenkripsi bernama "DEWAN". Membukanya akan butuh waktu, dan seseorang yang sangat pandai.
+! Penyitaan di tempat dengan dokumentasi lengkap menjaga keaslian bukti, terutama bila bukti diperoleh di wilayah yang dapat dipersoalkan secara diplomatik.
+* [5 +b_penyadap_kabel] Bawa semua barang ke darat dulu; berita acara bisa dibuat di kantor.
+> Semua barang sampai di darat. Di pengadilan nanti, pengacara Kael bertanya bagaimana diska dari kapal bisa berpindah tangan empat kali tanpa catatan.
+! Rantai penguasaan bukti dimulai sejak barang ditemukan. Celah dokumentasi dapat dipakai untuk meragukan keaslian bukti.
+
+=== 6203 | Dua Zona Waktu
+@place Gedung Bundar · Ruang Pemeriksaan Khusus
+@time Tahun 15 · Bulan ke-7
+@bg detention
+@focus Hak warga asing yang ditahan, akses konsuler, dan tawaran kerja sama tersangka.
+@note Edmund Kael diperiksa. Ia menolak bicara sampai konsulat negaranya diberi tahu. Lalu ia meminta bertemu Jaksa Agung.
+narrator: Jam tangan Kael disita dan disimpan di kantong barang bukti. Zona waktu kedua ternyata bukan zona waktu Arvena. Itu waktu Saint Corvin.
+kael: Saya perwira intelijen Arvena. Itu benar. Tapi Arvena hanya meminjamkan saya. Seperti perpustakaan meminjamkan buku. Pemilik saya adalah meja dengan tujuh kursi.
+kael: Saya bisa memberi Anda nama-nama di meja itu. Sebagai gantinya, kembalikan saya ke Arvena. Di sana saya hanya akan dipensiunkan dini. Di sini saya akan diadili untuk insinyur yang jatuh dari menara.
+narrator: Fajar Nugroho. Istrinya, Wulan, masih mengirimimu foto setiap tahun pada hari peringatannya. Sungai Sela kini cokelat biasa.
+? Bagaimana kamu menanggapi Kael?
+* [10 i+3 l+2 t+5 +konsuler_dipenuhi +b_kael_intel +kael_diadili] Pastikan konsulat Arvena diberi tahu dan hak akses konsuler dipenuhi; proses Kael atas penganjuran pembunuhan Fajar dan penyadapan; terima keterangannya tentang jaringan, tetapi tanpa janji pemulangan di luar hukum.
+> Konsul Arvena datang keesokan harinya dan mengeluh panjang. Kael mendengarkan dengan tenang, lalu, ketika konsul pergi, berkata kepadamu: "Anda tahu? Saya akan bicara juga. Bukan untuk Anda. Untuk Fajar. Saya tidak pernah suka menara itu."
+! Warga asing yang ditahan berhak atas akses konsuler menurut Konvensi Wina 1963. Keterangan tersangka dapat diterima tanpa janji yang melanggar hukum.
+* [5 +b_kael_intel +kael_diadili] Proses Kael tanpa memberi kesempatan bicara tentang jaringan. Ia akan berbohong.
+> Kael diadili dan tidak mengatakan apa pun lagi. Nama-nama di meja tujuh kursi tetap di kepalanya, dan kepalanya kini di sel.
+! Keterangan tersangka tetap dapat diuji dan dikuatkan bukti lain. Menolak mendengarnya sama sekali dapat menutup jalan menuju pelaku lain.
+* [1 i-4 +kael_dilepas] Setujui. Nama-nama di meja itu lebih berharga daripada satu insinyur.
+> Kael memberikan tujuh nama, enam di antaranya ternyata palsu. Ia terbang ke Arvena dengan pesawat terjadwal, kelas bisnis. Wulan berhenti mengirim foto.
+! Membebaskan tersangka pembunuhan dengan imbalan informasi, di luar mekanisme hukum, mengkhianati korban dan proses peradilan.
+
+=== 6204 | Nota Diplomatik
+@place Kementerian Luar Negeri · Ruang Krisis
+@time Tahun 15 · Bulan ke-8
+@bg crisis
+@focus Tekanan negara asing, hubungan diplomatik, dan kemandirian penuntutan.
+@note Arvena mengirim nota diplomatik keras, mengancam sanksi dagang. Pada hari yang sama, Sorin menawarkan "kemitraan keamanan" untuk melawan Arvena.
+narrator: Di layar ruang krisis, dua dokumen berdampingan. Kiri: nota diplomatik Arvena, menuntut pembebasan "warga negara kami yang ditahan secara sewenang-wenang". Kanan: proposal kemitraan keamanan Sorin, tiga puluh halaman, dengan foto-foto kapal patroli baru.
+boni: Arvena mengancam membekukan impor minyak sawit kita. Sorin menawarkan kapal patroli gratis dan pertukaran intelijen untuk "melindungi kedaulatan Indonesia dari Arvena". Keduanya sangat menarik.
+narrator: Kapal patroli gratis dari Sorin, negara yang membeli bijih nikel selundupan dengan manifes palsu. Kamu teringat MV Lintang Timur dan "tanah urug" dua koma empat juta ton.
+? Apa sikapmu sebagai Jaksa Agung?
+* [10 i+2 l+3 +diplomasi_tegas] Sampaikan kepada Kementerian Luar Negeri bahwa perkara Kael berjalan menurut hukum dan tidak dapat dipertukarkan; dukung jalur diplomatik; dan ingatkan bahwa tawaran Sorin perlu dikaji karena Sorin juga penerima salinan data kabel.
+> Menteri Luar Negeri mengangkat alis. "Sorin juga?" Kamu menunjukkan analisis Badan Siber: salinan lalu lintas data mengalir ke dua tujuan. Ruang krisis hening. Dua negara yang saling bermusuhan menyadap kabel yang sama.
+! Penuntutan tidak boleh diperdagangkan dalam hubungan diplomatik. Kemandirian Kejaksaan tetap dijaga, sementara diplomasi dijalankan lembaga yang berwenang.
+* [5] Serahkan seluruh urusan diplomatik kepada Kementerian Luar Negeri dan fokus pada perkara.
+> Kementerian Luar Negeri menangani nota Arvena dengan baik. Tetapi proposal Sorin hampir ditandatangani sebelum ada yang menyadari isi analisis Badan Siber.
+! Fokus pada perkara itu tepat, tetapi informasi hukum yang relevan bagi keputusan negara perlu disampaikan kepada lembaga terkait.
+* [0 i-12 END:tawanan_ditukar] Usulkan pertukaran: Kael dipulangkan, Arvena mencabut ancaman sanksi dan menyerahkan data penyadapan.
+> Kael pulang. Arvena menyerahkan "data penyadapan" yang ternyata sudah disunting. Dunia belajar satu hal tentang Indonesia: tahanannya bisa ditawar.
+! Tersangka bukan alat tukar diplomatik. Pemulangan di luar mekanisme hukum seperti ekstradisi atau pemindahan narapidana merusak kedaulatan hukum.
+
+=== 6205 | Dua Tujuan
+@place Badan Siber · Laboratorium Analisis
+@time Tahun 15 · Bulan ke-9
+@bg server
+@focus Analisis bukti siber dan pola yang menghubungkan pihak-pihak yang tampak berseberangan.
+@note Analisis perangkat penyadap selesai. Lalu lintas data yang disalin dikirim ke dua tujuan, dan keduanya dibayar oleh pihak yang sama.
+narrator: Peta dunia di layar besar. Dua garis keluar dari titik kecil di Selat Damar. Satu ke stasiun bumi di Arvena. Satu ke satelit milik perusahaan negara Sorin.
+narrator [?bagas_pulih]: Bagas menunjuk sesuatu di layar. "Ini lucunya, Pak. Biaya sewa satelit Sorin dan biaya sewa stasiun bumi Arvena dibayar dari rekening yang sama. Corvin Futures Foundation. Saint Corvin."
+narrator [!bagas_pulih]: Analis Badan Siber menunjuk sesuatu di layar. "Biaya sewa satelit Sorin dan stasiun bumi Arvena dibayar dari rekening yang sama, Pak. Corvin Futures Foundation."
+narrator: Corvin Futures Foundation. Yayasan tempat Wexley duduk di dewan penasihat. Pendana Kanopi Advisory. Pengelola tujuh dana perwalian.
+? Apa langkahmu berikutnya?
+* [10 i+2 l+2 +b_dua_tujuan] Susun analisis lengkap untuk Presiden dan Menteri Luar Negeri, dan siapkan permintaan bantuan hukum timbal balik kepada Saint Corvin tentang pemilik manfaat Corvin Futures Foundation.
+> Presiden membaca analisismu dua kali. "Dua negara yang saling mengancam, dibayar dari dompet yang sama. Seperti dua boneka di tangan yang sama." Lalu ia menulis satu kata di buku catatannya: "Siapa?"
+! Analisis yang menghubungkan pola keuangan lintas negara menjadi dasar permintaan kerja sama hukum internasional.
+* [5 +b_dua_tujuan] Simpan temuan itu di tim. Terlalu sensitif untuk dibagikan.
+> Temuanmu aman. Terlalu aman: dua bulan kemudian, Kementerian Luar Negeri menandatangani nota kesepahaman awal dengan Sorin tanpa mengetahuinya.
+! Temuan yang memengaruhi kebijakan negara perlu disampaikan kepada pengambil keputusan melalui jalur yang aman.

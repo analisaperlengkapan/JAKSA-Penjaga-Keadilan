@@ -1,0 +1,386 @@
+// =====================================================================
+// SAGA V · MAHKOTA — bagian A (Akta 20–21)
+// Merpati membuka wajahnya, dan data delapan puluh juta orang menjadi senjata.
+// =====================================================================
+
+@@CAST
+kirana | Kirana Adiwangsa | KA | Kepala Staf Wakil Presiden | Merpati | #9fb7cf | bun glasses suit | Kirana Adiwangsa, kepala staf Wakil Presiden. Tulisan tangannya rapi dan miring ke kanan, seperti di amplop-amplop bercap merpati.
+hartono | Hartono Sasmita | HS | Wakil Presiden Republik Indonesia | Wakil Presiden | #c9b48a | suit grey peci | Hartono Sasmita, Wakil Presiden. Suaranya lembut, senyumnya sabar, dan ia tidak pernah lupa nama siapa pun.
+arifin | Arifin Dirgantara | AD | Presiden Republik Indonesia | Presiden | #d8c9a0 | suit grey peci glasses | Arifin Dirgantara, Presiden Republik Indonesia. Mantan guru besar teknik sipil yang masih menghitung segala sesuatu dengan pensil.
+citra | Citra Lestiani | CL | Mantan analis data · PT Kilat Data Nusantara | Pelapor | #a9c9b4 | long glasses | Citra Lestiani, mantan analis data Kilat Data. Ia mengundurkan diri setelah melihat namanya sendiri di sebuah daftar.
+yudha | Yudha Kartanegara | YK | Direktur Utama · PT Kilat Data Nusantara | Dirut Kilat Data | #b3a3c4 | suit short glasses | Yudha Kartanegara, direktur utama Kilat Data. Ia berbicara tentang data seperti petani berbicara tentang panen.
+rennard | Tobias Rennard | TR | Konsultan keamanan siber · Kanopi Advisory · warga Federasi Arvena | Konsultan Kanopi | #c7ccd6 | suit blond short pale | Tobias Rennard, konsultan keamanan Kanopi Advisory. Ia membawa kunci lemari orang lain, dan tidak pernah bertanya apa isinya.
+sekar | Sekar Wiranti | SW | Anggota Bawaslu | Anggota Bawaslu | #c4b49a | hijab glasses | Sekar Wiranti, anggota Bawaslu. Ia mengukur waktu dalam hitungan hari, karena hukum pemilu juga begitu.
+@@END
+
+@@SAGA 5 | Mahkota | Ekstrem | Jakarta, pusat kekuasaan. Merpati membuka wajahnya, data rakyat menjadi senjata, dan kursi tertinggi negeri hendak dikosongkan dengan selembar kertas. Di mahkota, hukum diuji oleh orang-orang yang membuat hukum.
+@start 5101
+@stats I=76 L=78 T=60
+@flags b_akta_berkah b_merpati_jejak wibisono_disidik bagas_pulih b_email_kael b_saham_snp b_bw_baskara b_tunas_jaringan kael_dpo baskara_dicatat b_server_kilat b_usb_endah usb_sah b_jalan_merdeka b_peta_tunas galang_bersaksi rute_bocor_jakarta b_dvi_ragu dvi_dicatat pemuda_bebas gubernur_tersangka_sah endah_dipercaya b_pola_baskara b_pengakuan_dimas dimas_jc alya_aman b_yayasan_wiratama b_meridian_trust b_pasir_kuarsa wiratama_disidik menteri_tersangka b_rekaman_paulus paulus_bersaksi b_teddy_pelanggan b_deepfake_sumber b_johan_pesan johan_kpk johan_bicara taat_pemeriksaan b_hgu_kemuning hgu_diperiksa darmi_dimaafkan pilkada_bersih aldo_saksi b_pkdd_kemuning pkdd_dilaporkan serah_terima_rapi rentut_objektif b_corvin_custody b_garda_corvin corvin_dicatat kalapas_disidik kripto_dibekukan dodi_selamat kobra_dilindungi b_utusan_kejaksaan utusan_dilaporkan
+
+// ---------------------------------------------------------------------
+@@ACT 20 | Merpati | Perempuan yang memilihkan musuh untukmu | Wakil Jaksa Agung · Jaksa Utama · Kejaksaan Agung
+@summary Pengirim amplop merpati membuka wajahnya. Setiap perkara yang kamu menangkan selama sebelas tahun ternyata menyingkirkan lawan satu faksi.
+@promote Presiden mengangkatmu sebagai Wakil Jaksa Agung atas usul Jaksa Agung, menggantikan Johan Saputra.
+@difficulty Ekstrem
+@jenjang wakilja
+// ---------------------------------------------------------------------
+
+@@CLUE b_kirana_merpati | Wajah Merpati | Kirana Adiwangsa, kepala staf Wakil Presiden, mengaku sebagai pengirim surat merpati sejak Waringin.
+@@CLUE b_papan_faksi | Papan lawan faksi | Setiap tersangka besar yang kamu tangani (Bupati Hartawan, Gubernur Surya, Menteri Iskandar, Johan) adalah penghalang faksi Wakil Presiden.
+@@CLUE b_merpati_sebelas | Sebelas penerima | Buku catatan kurir: surat merpati dikirim kepada sebelas jaksa lain selama dua puluh tahun. Salah satunya E. Larasati.
+@@CLUE b_jm_aliran | Aliran rekening JM | Rekening JM menerima dana dari Tunas, Meridian Trust, dan Kilat Data; keluar ke lembaga survei, agensi pendengung, dan Kanopi Advisory.
+@@CLUE b_indeks_am | Indeks AM-80 | Map di Yayasan Adiwangsa: "AM-80", daftar isi sebuah arsip berisi profil delapan puluh juta orang, dengan bagian khusus bertanda merah.
+
+@@NODE kirana | Kirana Adiwangsa | 5 | Merpati · kepala staf Wakil Presiden | ?b_kirana_merpati
+@@NODE hartono | Wapres Hartono Sasmita | 5 | Pemimpin faksi di lingkar istana | ?b_papan_faksi|b_jm_aliran
+@@NODE kanopi_adv | Kanopi Advisory | 6 | Konsultan asing penerima dana JM | ?b_jm_aliran
+@@LINK kirana | merpati | Pengirim surat yang sebenarnya | ?b_kirana_merpati
+@@LINK kirana | jm | Pengelola rekening JM | ?b_kirana_merpati ?b_jm_aliran
+@@LINK hartono | kirana | Atasan langsung | ?b_kirana_merpati
+@@LINK jm | kanopi_adv | Biaya "konsultasi strategis" | ?b_jm_aliran
+@@LINK kilatdata | jm | Setoran data dan dana | ?b_jm_aliran
+
+=== 5101 | Jalan Merdeka Selatan
+@place Rumah Makan Kecil · Jalan Merdeka Selatan
+@time Tahun 12 · Bulan ke-7 · 19.00
+@bg night
+@echelon Jaksa Agung Muda Tindak Pidana Khusus · Jaksa Utama · Kejaksaan Agung
+@jenjang jampidsus
+@focus Ketika informan ternyata punya kepentingan: menilai motif tanpa menolak fakta.
+@note Kamu datang ke alamat dalam surat terakhir merpati, dengan sepengetahuan Jaksa Agung dan pengamanan di sekitar lokasi. Seorang perempuan menunggumu di meja paling belakang.
+narrator: Rumah makan itu kecil, berbau kuah soto dan kretek, tiga ratus meter dari istana Wakil Presiden. Di meja paling belakang, seorang perempuan berblazer abu-abu menuang teh untuk dua orang.
+narrator: Ia mendorong sebuah amplop ke arahmu. Cap merpati biru. Kosong.
+kirana: Kirana Adiwangsa. Kepala staf Wakil Presiden. Kamu boleh duduk, atau boleh pergi. Tapi kamu sudah menempuh sebelas tahun untuk sampai ke meja ini.
+kirana: Waringin. Tanjung Sela. Nusa Karya. Gedung Bundar. Setiap surat yang kukirim benar, bukan? Aku tidak pernah memintamu melanggar hukum. Aku hanya memilih pelanggar hukum mana yang kamu temukan lebih dulu.
+narrator: Ia membuka tablet. Empat foto: Bupati Hartawan Lubis. Gubernur Surya Atmaja. Menteri Iskandar Mulya. Wakil Jaksa Agung Johan Saputra. Di bawah setiap foto, satu baris: "penghalang".
+kirana: Hartawan membiayai lawan kami di pemilihan. Surya menolak berbagi provinsinya. Iskandar mengincar kursi Wakil Presiden. Johan menjaga pintu untuk Baskara, yang mulai lupa siapa yang memberinya kunci. Kamu menyingkirkan mereka semua. Dengan bersih. Dengan berita acara.
+kirana: Sekarang Presiden sakit, lebih parah dari yang diumumkan. Kursi itu akan kosong. Ketika itu terjadi, aku ingin jaksa paling bersih di negeri ini berdiri di sisi kami.
+? Apa jawabanmu kepada Merpati?
+* [10 i+3 l+1 t+5 +b_kirana_merpati +b_papan_faksi +pertemuan_dicatat] Tolak tawaran itu. Katakan bahwa pertemuan ini diketahui Jaksa Agung dan akan kamu laporkan tertulis; setiap informasi darinya akan diuji seperti bukti lain, termasuk rekening JM atas nama yayasan keluarganya.
+> Kirana tersenyum tipis, seperti guru yang muridnya akhirnya menjawab dengan benar. "Itu sebabnya aku memilihmu. Kamu tidak bisa dibeli. Kamu hanya bisa diarahkan." Ia membayar teh dan pergi tanpa menoleh.
+! Informasi dari pihak yang berkepentingan tetap dapat diuji sebagai bukti, tetapi tidak menimbulkan kewajiban apa pun. Pertemuan dengan pihak terkait perkara perlu dilaporkan untuk menjaga independensi.
+* [5 +b_kirana_merpati +b_papan_faksi] Tolak, lalu pergi. Tidak perlu ada catatan tentang pertemuan yang tidak menghasilkan apa-apa.
+> Kamu meninggalkan meja tanpa menyentuh tehmu. Tidak ada laporan, tidak ada catatan. Tetapi seseorang di meja sebelah memotret kalian berdua.
+! Pertemuan dengan pihak yang terkait perkara tanpa catatan resmi dapat disalahartikan dan dipakai untuk menekanmu.
+* [0 i-15 END:sangkar_emas] Terima. Selama ia hanya menunjuk pelanggar hukum yang nyata, apa salahnya?
+> Kirana menuang teh kedua. "Selamat datang di rumah, Pak Jaksa." Kamu tidak sadar bahwa sejak malam itu setiap perkara yang kamu buka sudah dipilihkan.
+! Membiarkan satu faksi memilih sasaran penegakan hukum adalah penegakan hukum yang selektif, sekalipun setiap tersangkanya bersalah.
+? Sebelum pergi, Kirana meletakkan selembar kertas: "Tanyakan pada kurirku siapa lagi yang menerima suratku." Apa yang kamu lakukan dengan petunjuk itu?
+* [10 i+1 ->5151] Telusuri jaringan kurir merpati secara resmi. Kamu perlu tahu apakah kamu satu-satunya.
+> Bus malam ke Waringin berangkat pukul sepuluh. Kantor kurir itu masih di tempat yang sama, sebelas tahun kemudian.
+! Pola komunikasi informan dengan aparat penegak hukum lain dapat mengungkap motif dan jaringan di balik informasi yang diberikan.
+* [5] Abaikan. Kamu sudah tahu siapa Merpati. Itu cukup.
+> Kertas itu masuk laci. Beberapa pertanyaan memang lebih nyaman dibiarkan.
+! Petunjuk tentang pola informan dapat menjadi bukti penting tentang penyalahgunaan penegakan hukum.
+
+=== 5151 | Sebelas Amplop
+@branch 5101
+@next 5102
+@place Agen Kurir Ekspres · Waringin
+@time Tahun 12 · Bulan ke-7
+@bg village
+@focus Pola informan dan bagaimana penegakan hukum bisa diarahkan dari luar.
+@note Agen kurir di Waringin yang dulu mengirim surat merpati masih menyimpan buku pengiriman berlangganan milik Yayasan Adiwangsa Cendekia.
+narrator: Agen kurir itu kini menjual pulsa dan paket data juga. Pemiliknya sudah beruban, tetapi masih mengenalimu. "Pak Jaksa yang dulu bertanya soal ongkos kirim! Sekarang di televisi terus."
+narrator: Buku pengiriman berlangganan itu setebal kitab, dua puluh tahun catatan. Penerimanya bukan hanya kamu. Sebelas nama lain, semuanya jaksa, di sebelas kota.
+narrator: Kamu menelusuri nasib mereka satu per satu. Tiga dipromosikan cepat. Dua dimutasi ke daerah terpencil setelah menolak mengikuti petunjuk. Satu tewas dalam kecelakaan lalu lintas yang tidak pernah diselidiki. Lima pensiun dalam diam.
+narrator: Nama kesebelas ditulis dengan pensil, dua puluh tiga tahun lalu: "E. Larasati, Kejari Waringin."
+narrator: Kamu ingat suara Endah di ruangannya, bertahun-tahun lalu: "Pada usiamu, saya menerima surat seperti ini. Saya mengabaikannya. Seseorang meninggal karena itu."
+? Apa yang kamu lakukan dengan buku pengiriman itu?
+* [10 i+2 l+1 +b_merpati_sebelas +kurir_disita] Sita buku itu secara sah sebagai bukti pola pengarahan penegakan hukum, dan minta pemeriksaan ulang atas kecelakaan jaksa yang tewas.
+> Buku itu kini bernomor barang bukti. Penyelidikan ulang kecelakaan itu dibuka di kepolisian setempat. Kamu menulis sebelas nama di papan, dan menambahkan namamu sendiri di baris kedua belas.
+! Bukti pola perbuatan dapat menunjukkan motif dan niat. Kematian yang mencurigakan dan belum diselidiki tetap dapat dibuka kembali bila ada bukti baru.
+* [5 +b_merpati_sebelas] Foto halaman-halamannya saja. Penyitaan resmi akan menarik perhatian.
+> Foto-foto itu tersimpan di ponselmu. Dua minggu kemudian, agen kurir itu terbakar. Penyebabnya korsleting, kata laporan.
+! Dokumen asli yang tidak disita mudah hilang atau dimusnahkan. Foto tanpa berita acara lebih mudah dipersoalkan.
+
+=== 5102 | Sumpah di Istana
+@place Istana Negara · Ruang Kredensial
+@time Tahun 12 · Bulan ke-9
+@bg palace
+@focus Sumpah jabatan dan tugas Wakil Jaksa Agung; merancang penyelidikan atas lingkar istana.
+@note Presiden mengangkatmu sebagai Wakil Jaksa Agung atas usul Jaksa Agung Arief Wicaksono. Wakil Presiden hadir di barisan depan, bertepuk tangan paling lama.
+narrator: Ruang kredensial berlampu kristal. Kamu mengucapkan sumpah dengan tangan di atas kitab suci, dan suaramu terdengar lebih kecil dari yang kamu bayangkan.
+narrator: Presiden Arifin Dirgantara menyalamimu. Tangannya dingin dan gemetar halus. Dari dekat, riasan di wajahnya tidak menutupi warna kelabu di bawah matanya.
+arifin: (berbisik) Saya membaca berkas-berkas Anda dari Waringin. Satu pesan saja: jangan biarkan siapa pun memilihkan musuh untuk Anda. Termasuk saya.
+narrator: Di barisan depan, Wakil Presiden Hartono Sasmita bertepuk tangan paling lama. Di belakangnya, Kirana Adiwangsa mencatat sesuatu di buku kecil.
+arief: (di mobil) Yayasan Adiwangsa Cendekia. Rekening JM. Kepala staf Wakil Presiden. Anda tahu apa artinya kalau kita salah langkah sedikit saja?
+? Bagaimana kamu merancang penanganan rekening JM?
+* [10 i+2 l+3 +jm_terkendali] Buka penyelidikan tertutup dengan surat perintah resmi; batasi tim pada jaksa yang tidak pernah berhubungan dengan lingkar istana; minta PPATK menganalisis aliran dana; laporkan perkembangan hanya kepada Jaksa Agung, tertulis.
+> Tim kecil itu bekerja di lantai tujuh Gedung Bundar, di ruang tanpa jendela. Maya memimpinnya. Kamu memastikan namanya tidak tercantum di papan pengumuman mana pun.
+! Penyelidikan yang menyentuh pejabat tinggi perlu dasar hukum yang kuat, tim yang bebas konflik kepentingan, dan jalur pelaporan yang jelas.
+* [5 l+1] Tunggu sampai situasi politik tenang. Presiden sedang sakit; negara tidak butuh guncangan baru.
+> Kamu menunggu. Rekening JM tidak ikut menunggu: dalam dua bulan, isinya berpindah ke empat yayasan baru.
+! Penundaan penyelidikan karena pertimbangan politik membuka kesempatan bagi pihak terkait untuk memindahkan aset dan menghilangkan bukti.
+* [1 i-2 t+5] Umumkan ke publik bahwa Kejaksaan menyelidiki lingkar Wakil Presiden, supaya tidak ada yang berani menghalangi.
+> Pengumuman itu membuat pasar saham turun dua persen dan semua rekening terkait kosong sebelum surat pemblokiran ditandatangani.
+! Mengumumkan penyelidikan terlalu dini memberi kesempatan kepada pihak terkait untuk menghilangkan bukti dan aset.
+
+=== 5103 | Rekening JM
+@place PPATK · Ruang Analisis
+@time Tahun 12 · Bulan ke-11
+@bg server
+@focus Analisis aliran dana, penundaan transaksi, dan pemblokiran rekening.
+@note PPATK memetakan aliran rekening JM. Uangnya masuk dari banyak arah, dan keluar ke tempat yang tidak kamu duga.
+narrator: Ratna Kusuma kini direktur analisis di PPATK. Rambutnya mulai memutih, tetapi kacamatanya sama dengan yang ia pakai di Waringin.
+ratna: Masuk: Jaringan Tunas, Meridian Trust, dan setoran bulanan dari Kilat Data Nusantara. Keluar: tiga lembaga survei, tujuh agensi pendengung media sosial, dan satu perusahaan konsultan di Singapura.
+ratna: Kanopi Advisory Pte. Ltd. "Biaya konsultasi strategis." Dua ratus empat puluh miliar dalam tiga tahun.
+narrator: Kanopi. Kata di agenda Endah. Kata di folder server Kilat Data. Kini di laporan transaksi resmi negara.
+ratna: Ada yang lebih aneh, Pak. Setoran Kilat Data ke JM bukan dibayar dengan uang saja. Ada kontrak "pertukaran data" dengan nilai nol rupiah. Siapa yang membayar dengan data?
+? Apa langkahmu atas rekening JM?
+* [10 i+2 l+2 t+5 ?jm_terkendali +b_jm_aliran +jm_diblokir] Minta PPATK menunda transaksi, ajukan pemblokiran ke pengadilan sesuai hukum acara, dan tingkatkan perkara ke penyidikan pencucian uang dengan Yayasan Adiwangsa sebagai titik awal.
+> Rekening JM dan empat rekening yayasan terkait dibekukan dalam satu hari. Di layar ponsel, sebuah pesan dari nomor tak dikenal: "Langkah yang rapi. Aku bangga padamu." Tanpa cap merpati. Tidak perlu.
+! PPATK dapat menunda transaksi yang diduga hasil tindak pidana, dan penyidik dapat memblokir rekening. Pencucian uang dapat disidik bersama tindak pidana asalnya.
+* [6 +b_jm_aliran] Catat aliran dana dan tunggu laporan lengkap PPATK sebelum mengambil tindakan apa pun.
+> Laporan lengkap selesai dalam enam minggu. Dalam enam minggu itu, separuh dana sudah berpindah ke Singapura.
+! Kehati-hatian perlu, tetapi penundaan transaksi dan pemblokiran tersedia untuk mencegah aset berpindah selama analisis berjalan.
+* [2 i-2 +b_jm_aliran] Bocorkan aliran dana ke Kanopi Advisory ke wartawan asing, supaya tekanan datang dari luar negeri.
+> Artikel itu terbit di Singapura. Kanopi Advisory menutup kantornya keesokan harinya dan membuka kantor baru dengan nama lain.
+! Membocorkan hasil analisis transaksi melanggar kerahasiaan dan memberi waktu bagi pihak terkait untuk menghilangkan jejak.
+
+=== 5104 | Undangan Wakil Presiden
+@place Istana Wakil Presiden · Ruang Kerja
+@time Tahun 13 · Bulan ke-1
+@bg palace
+@focus Intervensi halus dari pejabat tertinggi; mencatat dan melaporkan setiap upaya.
+@note Wakil Presiden mengundangmu "minum kopi". Undangan resmi, tanpa agenda tertulis. Kirana tidak terlihat di mana pun.
+narrator: Ruang kerja Wakil Presiden dipenuhi lukisan pemandangan dan foto-foto kunjungan ke desa. Hartono Sasmita menuang kopi sendiri, menolak bantuan ajudan.
+hartono: Saya mendengar Anda memeriksa yayasan keluarga kepala staf saya. Saya tidak akan mencampuri. Saya hanya ingin Anda tahu: Kirana adalah patriot. Dia menyelamatkan banyak orang dari orang-orang jahat yang Anda tangkap.
+hartono: Negara sedang rapuh. Presiden sakit. Kalau Kejaksaan mengguncang istana sekarang, siapa yang diuntungkan? Pikirkan itu. Tunda sedikit. Enam bulan saja. Demi stabilitas.
+narrator: Kalimatnya lembut, kopinya enak, dan setiap kata dipilih supaya tidak ada satu pun yang bisa dikutip sebagai perintah.
+? Bagaimana kamu menjawab Wakil Presiden?
+* [10 i+3 l+2 t+5 +wapres_dicatat] Jawab dengan hormat bahwa penyidikan berjalan menurut bukti dan tidak dapat ditunda atas permintaan siapa pun; setelah pertemuan, buat catatan tertulis isi pembicaraan dan laporkan kepada Jaksa Agung.
+> Hartono tersenyum dan menyalamimu dengan kedua tangan. "Saya mengerti. Saya menghormati Anda." Catatanmu setebal dua halaman. Jaksa Agung Arief membacanya dan menyimpannya di laci yang sama dengan laporan Teddy.
+! Permintaan penundaan penyidikan dari pejabat mana pun adalah bentuk intervensi. Mencatat dan melaporkannya melindungi independensi penyidikan.
+* [5] Jawab bahwa kamu akan mempertimbangkannya, lalu tetap melanjutkan penyidikan tanpa mencatat pertemuan itu.
+> Penyidikan berjalan. Tetapi beberapa bulan kemudian, staf Wakil Presiden menyebut di media bahwa "Wakil Jaksa Agung sudah menyetujui penundaan dalam pertemuan pribadi".
+! Jawaban yang mengambang dalam pertemuan tanpa catatan dapat dipakai pihak lain untuk membangun narasi yang merugikan.
+* [1 i-5 +wapres_ditunda] Setujui penundaan enam bulan. Stabilitas negara memang penting.
+> Enam bulan berlalu. Yayasan Adiwangsa sudah bubar, berkas-berkasnya dihancurkan, dan Kirana mendapat penghargaan pengabdian dari negara.
+! Menunda penyidikan atas permintaan pejabat yang berkepentingan adalah tunduk pada intervensi, dengan alasan apa pun.
+
+=== 5105 | Map Bertanda AM-80
+@place Kantor Yayasan Adiwangsa Cendekia · Menteng
+@time Tahun 13 · Bulan ke-2 · 05.00
+@bg archive
+@focus Penggeledahan atas lembaga yang terhubung dengan pejabat tinggi dan bukti yang membuka perkara baru.
+@note Penggeledahan Yayasan Adiwangsa Cendekia dilakukan dengan izin pengadilan. Kantornya rapi, terlalu rapi. Hanya satu lemari besi yang terkunci.
+narrator [?wapres_ditunda]: Penggeledahan baru bisa dilakukan setelah enam bulan penundaan. Kantor yayasan sudah hampir kosong. Hanya satu lemari besi tertinggal, terkunci, terlalu berat untuk dipindahkan dengan terburu-buru.
+narrator [!wapres_ditunda]: Kantor yayasan itu rapi seperti kantor yang tahu akan didatangi. Rak-rak buku pendidikan, piala lomba cerdas cermat, dan satu lemari besi terkunci.
+narrator: Lemari besi itu dibuka ahli kunci yang kamu bawa. Isinya hanya satu map tebal. Di sampulnya, tulisan tangan miring ke kanan: "AM-80".
+maya: Daftar isi, Pak. Bukan arsipnya. Ini indeks. "Delapan puluh juta profil. Kategori: pemilih, debitur, pejabat. Sumber: Kilat Data. Bagian merah: tiga ribu dua ratus profil khusus."
+narrator: Di halaman terakhir, satu catatan tulisan tangan: "Kami hanya pembeli. Penjualnya masih menjual. —K."
+? Apa yang kamu lakukan dengan indeks AM-80?
+* [10 i+2 l+1 +b_indeks_am +am_diusut] Sita indeks itu, catat dalam berita acara, dan segera ajukan penyelidikan atas Kilat Data Nusantara sebagai sumber data, tanpa mengungkap isi indeks kepada siapa pun di luar tim.
+> Malam itu kamu tidak tidur. Delapan puluh juta. Hampir sepertiga penduduk dewasa negeri ini, dikategorikan dan diberi harga. Dan tiga ribu dua ratus orang yang ditandai merah.
+! Bukti yang menunjuk tindak pidana lain dapat menjadi dasar penyelidikan baru. Data pribadi dalam bukti harus dijaga kerahasiaannya.
+* [5 +b_indeks_am] Sita indeks itu, lalu fokus dulu menyelesaikan perkara JM sebelum membuka perkara baru.
+> Indeks itu masuk lemari barang bukti. Sementara itu, Kilat Data mengumumkan "pemutakhiran sistem keamanan" dan memindahkan servernya.
+! Perkara yang saling terkait perlu ditangani paralel bila buktinya berisiko hilang.
+
+// ---------------------------------------------------------------------
+@@ACT 21 | Data Rakyat | Delapan puluh juta orang yang tidak tahu bahwa mereka telah dijual | Wakil Jaksa Agung · Jaksa Utama · Kejaksaan Agung
+@summary Kilat Data mengubah data peminjam menjadi peta pemilih dan arsip pemerasan. Di dalamnya ada nama atasanmu sendiri.
+@jenjang wakilja
+// ---------------------------------------------------------------------
+
+@@CLUE b_proyek_cermin | Proyek Cermin | Kilat Data menggabungkan data 80 juta peminjam dengan kontak, lokasi, dan riwayat utang untuk penargetan pemilih dan pemerasan.
+@@CLUE b_server_cadangan | Server cadangan | Salinan cadangan Proyek Cermin di pusat data Cikarang diamankan sebelum perintah hapus otomatis berjalan.
+@@CLUE b_arsip_merah | Arsip Merah | 3.200 profil pejabat, hakim, anggota DPR, dan wartawan berisi utang, judi, dan rahasia pribadi untuk pemerasan. Profilmu bertuliskan: "Belum ditemukan. Pantau."
+@@CLUE b_arief_diperas | Jaksa Agung yang diperas | Utang judi daring putra Jaksa Agung Arief tercatat di Arsip Merah; Arief diminta memperlambat perkara tertentu.
+@@CLUE b_pemilu_lalu | Pemilu yang lalu | Proyek Cermin sudah dipakai untuk penargetan pemilih pada pemilu yang memenangkan pasangan Arifin dan Hartono.
+
+@@CLUE b_kunci_kanopi | Kunci "MEJA" | Kunci perangkat keras milik konsultan Kanopi Advisory, dibuka ahli dengan izin pengadilan: subfolder "MEJA" berisi pesanan analisis dari tujuh klien bernomor, K1 sampai K7.
+
+@@NODE kilatdata_cermin | Proyek Cermin | 5 | Data 80 juta orang menjadi senjata | ?b_proyek_cermin
+@@NODE arsip_merah | Arsip Merah | 5 | Pemerasan 3.200 pejabat | ?b_arsip_merah
+@@NODE arief | Jaksa Agung Arief | 5 | Diperas melalui utang judi putranya | ?b_arief_diperas
+@@LINK kilatdata | kilatdata_cermin | Mengolah data peminjam | ?b_proyek_cermin
+@@LINK kilatdata_cermin | arsip_merah | Profil pemerasan | ?b_arsip_merah
+@@LINK kilatdata_cermin | hartono | Penargetan pemilih di pemilu lalu | ?b_pemilu_lalu
+@@LINK arsip_merah | arief | Memeras Jaksa Agung | ?b_arief_diperas
+@@NODE rennard | Tobias Rennard | 6 | Konsultan Kanopi pembawa kunci "MEJA" | ?b_kunci_kanopi
+@@LINK kilatdata_cermin | rennard | Bagian terenkripsi "MEJA" | ?b_kunci_kanopi
+@@LINK rennard | kanopi_adv | Konsultan keamanan | ?b_kunci_kanopi
+
+=== 5201 | Delapan Puluh Juta
+@place Rumah Aman LPSK · Bogor
+@time Tahun 13 · Bulan ke-3
+@bg village
+@focus Pelapor (whistleblower), perlindungan saksi, dan pelanggaran data pribadi.
+@note Seorang mantan analis data Kilat Data menghubungi Kejaksaan melalui jalur pengaduan resmi. Ia membawa bukti, dan ketakutan.
+narrator: Rumah aman itu berdinding hijau pucat dan berbau minyak kayu putih. Citra Lestiani duduk memeluk tas laptop seperti memeluk bayi.
+citra: Mereka menyebutnya Proyek Cermin. Setiap orang yang pernah meminjam di DanaKilat memberi izin akses kontak, lokasi, galeri foto. Delapan puluh juta orang. Kami menggabungkannya dengan data lain dan membuat profil.
+citra: Siapa yang berutang, siapa yang berjudi, siapa yang selingkuh, siapa yang anaknya sakit. Lalu profil itu dijual ke tim kampanye: pesan yang berbeda untuk setiap orang. Yang berutang dijanji pemutihan. Yang takut diancam.
+citra: Saya berhenti waktu melihat nama ibu saya di daftar "rentan, mudah ditekan". Ibu saya meminjam tiga ratus ribu untuk beli obat.
+narrator: Bu Ratih, guru SD di Waringin, korban Arisan Berkah. Dulu kamu menemukan namanya di data DanaKilat. Kini kamu menemukannya lagi, di kategori "pemilih ragu, sensitif biaya pendidikan".
+? Bagaimana kamu menangani Citra dan buktinya?
+* [10 i+2 l+2 +b_proyek_cermin +citra_dilindungi] Ajukan perlindungan LPSK bagi Citra dan ibunya; terima bukti dengan berita acara dan nilai hash; jelaskan bahwa pelaporan dengan iktikad baik dilindungi; uji datanya melalui ahli sebelum menyimpulkan apa pun.
+> Citra menyerahkan laptopnya, dan baru saat itu tangisnya pecah. "Saya pikir tidak ada yang akan percaya. Saya cuma analis." Kamu menjawab: "Perkara terbesar di negeri ini sering dimulai dari orang yang merasa 'cuma'."
+! Pelapor dan saksi berhak atas perlindungan LPSK. Penggunaan data pribadi tanpa hak dapat dipidana menurut UU 27/2022 tentang Pelindungan Data Pribadi.
+* [5 +b_proyek_cermin] Ambil buktinya dan minta Citra pulang. Perlindungan bisa diurus nanti.
+> Citra pulang ke rumah kontrakannya. Seminggu kemudian, ibunya menerima pesan singkat berisi foto rumah mereka dari depan.
+! Pelapor dalam perkara besar sangat rentan terhadap ancaman. Perlindungan perlu diberikan sejak awal.
+* [1 i-3] Curigai Citra sebagai orang dalam yang ingin menyelamatkan diri. Periksa dia sebagai tersangka dulu.
+> Citra berhenti bicara dan meminta pengacara. Bukti di laptopnya tetap disita, tetapi penjelasannya, yang paling berharga, hilang.
+! Pelapor yang beriktikad baik perlu dilindungi. Memperlakukannya sebagai tersangka tanpa dasar akan membuat orang lain takut melapor.
+
+=== 5202 | Menara Kilat
+@place Menara Kilat Data · Kawasan Bisnis Selatan
+@time Tahun 13 · Bulan ke-4 · 06.00
+@bg server
+@focus Penggeledahan sistem elektronik: perintah hapus otomatis, salinan forensik, dan rantai bukti.
+@note Penggeledahan kantor pusat Kilat Data dimulai pukul enam pagi. Dalam dua belas menit, layar-layar di ruang server mulai menampilkan hitung mundur.
+narrator: Lantai tiga puluh Menara Kilat dingin seperti kulkas. Rak-rak server berderet, lampunya berkedip biru. Lalu, satu per satu, berubah merah.
+narrator [?bagas_pulih]: Bagas, kini kepala tim siber laboratorium nasional, sudah berlutut di depan rak pertama. "Perintah hapus otomatis, Pak. Terpicu saat kartu akses kita dipakai. Empat puluh menit. Tapi ini bukan server utama. Ini cermin."
+narrator [?bagas_kembali]: Bagas berdiri di sampingmu dengan rompi saksi pelaku dan wajah pucat. "Saya tahu sistem ini, Pak. Saya pernah bekerja di lantai ini. Server utamanya bukan di sini. Ada pusat data di Cikarang."
+narrator [!bagas_pulih !bagas_kembali]: Ahli forensik digitalmu berteriak di antara deru kipas pendingin. "Perintah hapus otomatis! Empat puluh menit! Dan ini hanya cermin. Server utamanya di tempat lain!"
+yudha: (berdiri di pintu, dengan kopi) Data adalah minyak baru, Pak. Dan minyak, Anda tahu, mudah terbakar.
+? Apa yang kamu lakukan dalam empat puluh menit?
+* [10 i+2 l+2 ->5251] Perintahkan tim membuat salinan forensik dari server yang ada sekarang, dan pimpin tim kedua ke pusat data Cikarang dengan izin penggeledahan tambahan dari pengadilan.
+> Hakim jaga menandatangani izin tambahan lewat surat elektronik dalam sembilan menit. Kamu sudah di jalan tol ketika tanda tangannya masuk.
+! Penggeledahan di tempat lain memerlukan izin pengadilan. Dalam keadaan mendesak, hukum acara memberi jalur untuk memperoleh izin dengan cepat.
+* [5 +b_proyek_cermin] Fokus menyelamatkan sebanyak mungkin data dari server di gedung ini.
+> Tim berhasil menyalin sepertiga data sebelum hitung mundur selesai. Pusat data Cikarang tidak pernah kamu datangi tepat waktu.
+! Bukti elektronik perlu diamankan secepat mungkin, termasuk di lokasi lain yang terhubung.
+* [2 i-2 t+5] Cabut kabel listrik semua server sekarang juga untuk menghentikan penghapusan.
+> Server mati. Hitung mundur berhenti. Tetapi data yang terenkripsi di memori ikut hilang, dan kunci dekripsinya tidak pernah ditemukan.
+! Mematikan sistem secara paksa dapat merusak bukti elektronik. Penanganan bukti digital memerlukan ahli dan prosedur forensik.
+
+=== 5251 | Kamar Dingin
+@branch 5202
+@next 5203
+@place Pusat Data · Cikarang
+@time Tahun 13 · Bulan ke-4 · 06.40
+@bg server
+@focus Penggeledahan pusat data, penyitaan elektronik, dan pengamanan pihak ketiga.
+@note Pusat data di Cikarang menyewakan ruang kepada ratusan perusahaan. Rak milik Kilat Data ada di Ruang Dingin 7, dan seseorang sudah lebih dulu di sana.
+narrator: Ruang Dingin 7 berdengung seperti sarang lebah. Seorang teknisi berseragam vendor sedang memasukkan diska lepas ke rak Kilat Data. Ia menoleh, lalu mencoba lari.
+narrator [?bagas_pulih|bagas_kembali]: Bagas menarik kabel jaringan dari panel atas dengan satu gerakan. "Hapus jarak jauh terputus. Sekarang mereka harus datang sendiri ke sini untuk menghapusnya. Dan mereka sudah datang."
+narrator: Diska di tangan teknisi itu berisi perintah penghapusan dan, ironisnya, salinan cadangan terakhir. Ia dibayar lima puluh juta rupiah oleh "orang Kilat" untuk satu kunjungan.
+? Bagaimana server dan diska itu diamankan?
+* [10 i+2 l+1 +b_server_cadangan +server_aman] Amankan teknisi itu sesuai hukum acara, sita diska dan rak Kilat Data dengan berita acara, buat salinan forensik dengan nilai hash, dan pastikan rak penyewa lain tidak tersentuh.
+> Pengelola pusat data menyaksikan penyitaan dan menandatangani berita acara. Salinan cadangan Proyek Cermin kini lengkap: delapan puluh juta profil, dan satu folder bernama "MERAH".
+! Penyitaan elektronik harus dibatasi pada barang yang relevan, disaksikan pihak terkait, dan didokumentasikan agar keasliannya dapat dibuktikan.
+* [5 +b_server_cadangan] Angkut semua server di ruangan itu ke kantor. Pilah nanti.
+> Kamu mendapatkan data Kilat Data, dan data dua ratus perusahaan lain yang tidak bersalah. Tiga gugatan praperadilan diajukan minggu berikutnya.
+! Penyitaan berlebihan atas barang yang tidak terkait perkara dapat digugat dan merugikan pihak ketiga yang tidak bersalah.
+? Teknisi itu gemetar di sudut ruangan. "Saya cuma disuruh datang duluan, Pak. Jam sembilan nanti ada tamu kedua. Orang asing. Dia yang bawa kuncinya." Apa yang kamu lakukan?
+* [10 i+1 l+1 ->5252] Kembalikan ruangan seperti semula, minta penetapan pengadilan untuk menyita apa pun yang dibawa tamu itu ke rak Kilat Data, dan tunggu bersama penyidik.
+> Pukul sembilan kurang lima, pintu Ruang Dingin 7 berdesis terbuka.
+! Penyitaan atas benda yang belum ada di tangan penyidik tetap memerlukan dasar hukum. Menyiapkannya lebih dulu membuat tindakan di lapangan sah.
+* [5] Cukup. Datanya sudah aman. Bawa teknisi itu dan tinggalkan Cikarang.
+> Pukul sembilan, kamera pusat data merekam lelaki jangkung berjas abu-abu berdiri di depan rak kosong Kilat Data selama sebelas detik. Lalu ia berbalik dan pergi.
+! Petunjuk tentang pihak lain yang terlibat perlu ditindaklanjuti selama ada dasar hukumnya.
+
+=== 5252 | Tamu Pukul Sembilan
+@branch 5251
+@next 5203
+@place Pusat Data · Cikarang · Ruang Dingin 7
+@time Tahun 13 · Bulan ke-4 · 09.00
+@bg server
+@focus Warga negara asing yang diperiksa: hak pemberitahuan konsuler, penyitaan perangkat, dan larangan pemaksaan.
+@note Tamu kedua adalah konsultan keamanan Kanopi Advisory, warga negara Federasi Arvena. Ia membawa kunci perangkat keras yang dapat membuka bagian terenkripsi Proyek Cermin.
+narrator: Lelaki itu jangkung, berjas abu-abu, dan membawa kotak logam seukuran bungkus rokok. Ia berhenti di ambang pintu, melihat rak yang kosong, lalu melihatmu. Ia tidak lari. Orang seperti dia jarang berlari.
+rennard: Tobias Rennard. Konsultan keamanan, Kanopi Advisory. Saya warga negara Federasi Arvena, dan saya bukan diplomat, kalau itu pertanyaan Anda berikutnya. Saya punya kontrak dengan Kilat Data. Kotak ini milik klien saya.
+narrator: Di dalam kotak logam itu ada kunci perangkat keras dengan layar kecil. Di layarnya, satu kata: "MEJA".
+narrator [?bagas_pulih|bagas_kembali]: Bagas menatap kunci itu seperti melihat hantu lama. "Itu kunci bagian Proyek Cermin yang tidak boleh dibuka analis biasa, Pak. Saya cuma pernah dengar namanya."
+rennard: Saya ingin perwakilan negara saya diberi tahu. Itu hak saya, bukan?
+? Apa yang kamu lakukan terhadap Rennard dan kuncinya?
+* [10 i+2 l+2 +b_kunci_kanopi +rennard_diperiksa] Amankan Rennard sesuai hukum acara, sita kunci itu dengan berita acara dan penetapan pengadilan, beri tahu perwakilan konsuler Arvena sesuai haknya, lalu periksa ia dengan penerjemah dan penasihat hukum. Kunci dibuka ahli forensik dengan izin pengadilan, bukan dengan memaksanya.
+> Tiga minggu kemudian, ahli forensik membuka "MEJA" secara sah. Isinya bukan data rakyat, melainkan daftar pesanan analisis dari tujuh klien bernomor, K1 sampai K7. Di ruang pemeriksaan, Rennard hanya berkata: "Saya tukang kunci. Saya tidak pernah duduk di meja."
+! Warga negara asing yang ditahan berhak meminta agar perwakilan konsuler negaranya diberi tahu tanpa ditunda, menurut Konvensi Wina 1963 tentang Hubungan Konsuler yang telah diratifikasi Indonesia. Bukan diplomat berarti tidak kebal, tetapi hak-haknya tetap harus dipenuhi.
+* [5 +kunci_tanpa_pin] Sita kuncinya, catat identitas Rennard, lalu lepaskan dia. Belum ada bukti ia terlibat langsung.
+> Rennard mengangguk sopan dan pergi. Kunci itu tersimpan di ruang barang bukti, layarnya meminta PIN yang tidak pernah kamu dapatkan.
+! Menyita barang bukti tanpa memeriksa pembawanya dapat membuat bukti itu sulit dibuka dan sulit dijelaskan asal-usulnya.
+* [1 i-4 t+10 ->5253] Tahan dia di ruang server tanpa memberi tahu siapa pun, dan paksa ia membuka kunci sekarang juga, sebelum kedutaannya tahu.
+> Kamu menutup pintu Ruang Dingin 7. Suhunya delapan belas derajat. Rennard melepas jasnya dan duduk di lantai. "Anda punya waktu, Pak Wakil Jaksa Agung. Saya juga."
+! Menahan orang tanpa prosedur dan memaksanya memberi keterangan atau membuka perangkat melanggar hak tersangka, dan dapat membuat bukti tidak sah.
+
+=== 5253 | Dua Jam di Ruang Dingin
+@branch 5252
+@next 5203
+@place Pusat Data · Cikarang · Ruang Dingin 7
+@time Tahun 13 · Bulan ke-4 · 11.10
+@bg server
+@focus Bukti yang diperoleh dengan cara tidak sah, dan keberanian menghentikan kekeliruan sendiri.
+@note Sudah dua jam Rennard ditahan tanpa berita acara. Kabarnya sudah sampai ke luar ruangan.
+narrator: Dua jam. Rennard masih duduk di lantai. Penyidik di sampingmu tidak lagi menatap matamu.
+narrator: Ponselmu bergetar. Pesan dari Kementerian Luar Negeri: Kedutaan Besar Arvena menanyakan keberadaan warga negaranya yang "terakhir terlihat memasuki pusat data Cikarang bersama aparat Indonesia".
+narrator: Ponselmu bergetar lagi. Kirana. "Orang Arvena di Cikarang? Hati-hati. Mereka menunggu kamu membuat kesalahan yang bisa mereka foto."
+rennard: Saya bisa membuka kunci ini, Pak. Tapi Anda tahu dan saya tahu: apa pun isinya, hakim mana pun akan membuangnya, karena Anda mendapatkannya di ruangan dingin, tanpa pengacara, tanpa kertas.
+? Apa yang kamu lakukan?
+* [6 i+2 l+1 +b_kunci_kanopi +rennard_diperiksa +kekeliruan_dicatat] Hentikan sekarang. Buat berita acara apa adanya, termasuk dua jam itu; beri tahu perwakilan konsuler; serahkan kunci untuk dibuka ahli dengan izin pengadilan; dan laporkan kekeliruanmu sendiri ke bidang pengawasan.
+> Pengawasan menegurmu secara tertulis. Kedutaan Arvena mengirim nota protes. Tetapi tiga minggu kemudian ahli membuka "MEJA" dengan izin pengadilan, terpisah dari dua jam itu, dan hakim menerima buktinya: daftar pesanan tujuh klien bernomor, K1 sampai K7.
+! Kekeliruan dalam penegakan hukum harus dihentikan dan diakui. Bukti yang kemudian diperoleh secara sah dan terpisah dari pelanggaran dapat dipertimbangkan, tetapi pelanggarannya tetap harus dipertanggungjawabkan.
+* [3 i-2 +rennard_insiden] Lepaskan dia diam-diam dan anggap dua jam itu tidak pernah terjadi.
+> Rennard memakai jasnya kembali, mengambil kotak logam dari tanganmu dengan sopan, lalu pergi. Malam itu Kedutaan Arvena mencatat sebuah "insiden" yang bisa mereka buka kapan saja mereka butuhkan.
+! Menutupi pelanggaran prosedur menciptakan rahasia yang dapat dipakai pihak lain untuk menekanmu.
+* [0 i-12 END:kunci_paksa] Teruskan. Satu jam lagi, dan kunci itu akan terbuka.
+> Pukul satu siang, Rennard mengetik PIN. "MEJA" terbuka. Pukul tiga, foto Rennard duduk di lantai ruang server tersebar di media Arvena. Pukul lima, pengacara Kilat Data mengajukan praperadilan.
+! Keterangan dan akses yang diperoleh dengan paksaan melanggar hak asasi dan hukum acara, dan dapat menggugurkan perkara yang semestinya kuat.
+
+=== 5203 | Arsip Merah
+@place Gedung Bundar · Ruang Tanpa Jendela
+@time Tahun 13 · Bulan ke-5
+@bg archive
+@focus Bukti yang dapat menjadi senjata: kerahasiaan, korban pemerasan, dan godaan kekuasaan.
+@note Folder "MERAH" berisi 3.200 profil pejabat, hakim, anggota DPR, dan wartawan, lengkap dengan rahasia yang dipakai untuk memeras mereka.
+narrator: Tim membuka folder "MERAH" di komputer yang tidak tersambung ke jaringan apa pun. Tiga ribu dua ratus nama. Tiga ribu dua ratus rahasia.
+narrator: Anggota DPR yang paling keras di rapat dengar pendapat, Rizal Fahmi: utang judi daring empat miliar. Dua hakim tinggi. Seorang pemimpin redaksi. Seorang kepala daerah yang dielu-elukan sebagai reformis. Dan banyak, sangat banyak orang yang namanya tidak pernah kamu sangka.
+narrator: Kamu mencari namamu sendiri. Profilmu ada. Isinya satu baris: "Belum ditemukan. Pantau."
+narrator: Malam itu, sebuah pesan masuk dari nomor yang kamu kenal. Kirana. "Dengan arsip itu, kamu bisa membersihkan negeri ini dalam setahun. Setiap orang yang menghalangimu, kamu tahu harganya. Pakai, atau orang lain yang akan memakainya."
+? Apa yang kamu lakukan dengan Arsip Merah?
+* [10 i+4 l+2 +b_arsip_merah +data_disegel] Segel arsip itu di bawah pengawasan pengadilan; gunakan hanya untuk membuktikan pemerasan; perlakukan orang-orang di dalamnya sebagai korban yang dapat dimintai keterangan, bukan sasaran; dan pastikan tidak ada satu salinan pun di luar sistem bukti.
+> Kamu menandatangani berita acara penyegelan dan menyerahkan kunci enkripsinya kepada panitera pengadilan. Lalu kamu membalas Kirana: "Orang lain tidak akan memakainya. Itu sebabnya disegel."
+! Bukti yang memuat data pribadi harus dijaga kerahasiaannya dan hanya dipakai untuk kepentingan pembuktian. Memakai rahasia orang untuk menekannya adalah pemerasan, siapa pun pelakunya.
+* [5 +b_arsip_merah] Serahkan seluruh arsip ke KPK dan Polri sekaligus, supaya tidak ada satu lembaga pun yang memegangnya sendirian.
+> Niatmu baik. Tetapi tiga salinan berarti tiga kemungkinan bocor. Dalam dua bulan, potongan-potongan arsip itu muncul di grup percakapan politik.
+! Berbagi bukti antarlembaga memerlukan dasar hukum dan pengamanan yang ketat, terutama bila bukti memuat data pribadi yang sangat sensitif.
+* [0 i-20 END:arsip_merah] Pakai arsip itu, diam-diam, untuk menekan pejabat yang menghalangi penyidikan. Hanya kali ini.
+> Rizal Fahmi berhenti menyerang Kejaksaan dalam satu hari. Dua hakim mengubah sikap. Semuanya berjalan sangat lancar, sampai seseorang memakai cara yang sama terhadapmu.
+! Menggunakan rahasia pribadi untuk menekan orang adalah pemerasan dan penyalahgunaan kekuasaan, apa pun tujuannya.
+
+=== 5204 | Sentra Gakkumdu
+@place Kantor Bawaslu · Ruang Sentra Gakkumdu
+@time Tahun 13 · Bulan ke-6
+@bg hq
+@focus Tindak pidana pemilu, batas waktu penanganan, dan pemisahan jalur perkara.
+@note Data Proyek Cermin menunjukkan dua hal: penargetan pemilih di pemilu yang lalu, dan kampanye pesan ancaman yang sedang disiapkan untuk pemilihan kepala daerah serentak enam bulan lagi.
+narrator: Ruang Sentra Gakkumdu sempit dan dipenuhi map berwarna. Di sini Bawaslu, Polri, dan Kejaksaan duduk di meja yang sama, setiap kali ada dugaan tindak pidana pemilu.
+sekar: Pemilu yang lalu sudah lewat dua tahun, Pak. Hukum pemilu memberi batas waktu pelaporan dan penanganan yang sangat singkat. Sebagai tindak pidana pemilu, itu sudah tertutup.
+sekar: Tapi pesan ancaman untuk pilkada belum dikirim. Kalau kita bergerak sekarang, kita bisa mencegahnya.
+narrator: Di layar, contoh pesan yang sudah disiapkan: "Ibu Ratih, utang Anda Rp300.000 di DanaKilat bisa diputihkan. Pastikan pilihan Anda tepat. Kami tahu alamat Anda."
+narrator [?b_proyek_cermin]: Data itu juga mengungkap satu hal yang membuat ruangan sunyi: Proyek Cermin dipakai di pemilu lalu, pemilu yang dimenangkan pasangan Arifin Dirgantara dan Hartono Sasmita.
+? Bagaimana kamu menata penanganannya?
+* [10 i+2 l+3 +b_pemilu_lalu +gakkumdu_jalan] Pisahkan jalurnya: pelanggaran data pribadi, pemerasan, dan pencucian uang disidik sebagai pidana umum dan khusus; ancaman untuk pilkada ditangani melalui Gakkumdu sejak dini; jangan menyebut kandidat mana pun tanpa bukti.
+> Bawaslu menerbitkan peringatan publik tentang pesan ancaman palsu. Penyidik menyita server pengirim pesan sebelum satu pesan pun terkirim. Bu Ratih tidak pernah menerima pesan itu.
+! Tindak pidana pemilu ditangani melalui Sentra Gakkumdu dengan batas waktu yang ketat. Pelanggaran data pribadi, pemerasan, dan pencucian uang tetap dapat disidik di luar batas waktu pemilu.
+* [5 +b_pemilu_lalu] Fokus pada pemilu lalu. Kalau kemenangan itu kotor, rakyat berhak tahu sekarang.
+> Kamu menghabiskan tiga bulan pada perkara yang sudah tertutup sebagai tindak pidana pemilu. Sementara itu, pesan ancaman pilkada terkirim ke dua juta orang.
+! Tindak pidana pemilu punya batas waktu yang ketat. Energi penegakan hukum lebih baik diarahkan pada pelanggaran yang masih dapat dicegah dan dituntut.
+* [1 i-3 t+5] Umumkan bahwa pemilu lalu dimenangkan dengan data curian. Publik harus tahu.
+> Pengumuman itu memicu demonstrasi di dua belas kota. Presiden yang sakit tidak bisa menjawab. Wakil Presiden menjawab untuknya: "Fitnah."
+! Pernyataan publik tentang hasil pemilu tanpa proses hukum yang tuntas dapat memicu kekacauan dan bukan kewenangan penuntut umum.
+
+=== 5205 | Laci yang Dikunci
+@place Gedung Bundar · Ruang Jaksa Agung
+@time Tahun 13 · Bulan ke-7 · 21.00
+@bg agung
+@focus Ketika pimpinan sendiri menjadi korban pemerasan dan pelaku perintangan.
+@note Di Arsip Merah ada satu nama yang tidak kamu bacakan kepada siapa pun: Jaksa Agung Arief Wicaksono. Malam itu ia memanggilmu.
+narrator: Ruang Jaksa Agung gelap kecuali lampu meja. Arief duduk tanpa jas, dasinya longgar. Di mejanya, laci yang dulu ia kunci terbuka.
+arief: Anak saya. Judi daring. Utangnya delapan ratus juta di aplikasi yang datanya dikelola Kilat Data. Dua tahun lalu seseorang mengirim fotonya kepada saya. Lalu permintaan kecil: perlambat berkas ini, tunda pemanggilan itu.
+arief: Saya mengunci laporan Teddy di laci bukan untuk melindungi Anda. Untuk melindungi diri saya. Saya tahu siapa yang suka menepuk bahu, dan saya diam.
+arief: Saya akan mundur besok pagi. Presiden belum tahu. Pertanyaannya, apa yang akan Anda lakukan dengan saya?
+? Apa yang kamu lakukan?
+* [10 i+3 l+2 +b_arief_diperas +arief_diperiksa] Terima pengunduran dirinya, catat keterangannya dalam berita acara malam ini sebagai korban pemerasan, dan serahkan dugaan perintangan yang ia lakukan kepada lembaga di luar Kejaksaan untuk diperiksa.
+> Arief menandatangani berita acara pukul dua dini hari. Ia memelukmu di pintu, lalu berkata pelan, "Kursi ini lebih dingin dari kelihatannya. Jangan biarkan ia membuat Anda dingin juga."
+! Korban pemerasan tetap bertanggung jawab atas perbuatan yang ia lakukan karena tekanan, walau tekanan itu dapat dipertimbangkan. Pemeriksaan oleh lembaga lain menjaga objektivitas.
+* [5 +b_arief_diperas] Biarkan ia mundur dengan tenang. Ia sudah cukup menanggung malu, dan ia korban.
+> Arief mundur karena "alasan kesehatan". Publik tidak pernah tahu. Tetapi Kirana tahu, dan sekarang ia tahu kamu juga bisa menyimpan rahasia.
+! Menutupi dugaan perintangan karena simpati menciptakan rahasia baru yang dapat dipakai untuk menekan.
+* [1 i-6 t+5 +arief_berutang] Tawarkan untuk menyimpan pengakuannya, asal ia merekomendasikanmu kepada Presiden sebagai penggantinya.
+> Arief menatapmu lama, lalu mengangguk. Keesokan harinya ia mundur dan menyebut namamu. Kamu mendapat kursinya dengan cara yang sama ia kehilangannya: sebuah rahasia.
+! Memanfaatkan kelemahan atasan untuk kepentingan sendiri adalah pemerasan dalam bentuk lain.

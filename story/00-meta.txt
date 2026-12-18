@@ -1,0 +1,153 @@
+// =====================================================================
+// JAKSA: Penjaga Keadilan — metadata, glosarium, rujukan, peringkat.
+// Format naskah: lihat story/README.md. Kompilasi: npm run build:story
+// =====================================================================
+
+META title: JAKSA
+META subtitle: Penjaga Keadilan
+META tagline: Dari karcis pasar sampai kanopi dunia: setiap perkara kecil bisa berdiri sendiri, atau menjadi akar dari sesuatu yang jauh lebih besar.
+META intro: Kamu adalah jaksa muda di Kejaksaan Negeri Waringin, kota kecil tempat semua orang saling kenal. Perkara pertamamu hanya dua belas kilo cabai. Dua puluh tahun kemudian, kamu duduk di meja Jaksa Agung dan berhadapan dengan jaringan yang ingin menguasai dunia. Tujuh saga, cabang yang bercabang lagi, bukti yang membuka jalan, ancaman yang terus naik, dan akhir yang ditentukan pilihanmu.
+META disclaimer: Cerita fiktif untuk edukasi. Tokoh, tempat, perusahaan, negara asing, dan organisasi tidak merujuk orang atau pihak nyata.
+META creator: Irhas Abdul Rosyid
+META defaultname: Arka
+META closing: Hukum tidak diselamatkan oleh satu jaksa yang sempurna. Ia diselamatkan oleh prosedur yang dijaga, saksi yang dilindungi, bukti yang dicatat, dan kesediaan untuk dikoreksi. Kekuasaan boleh berpindah; pertanggungjawabannya tidak boleh hilang.
+
+@@RANK 0.9 | Adhyaksa Teladan | Hampir setiap keputusanmu menjaga hukum acara, korban, dan integritas sekaligus.
+@@RANK 0.75 | Jaksa Berintegritas | Pembuktianmu kuat dan etikamu terjaga; sesekali kamu mengambil jalan pintas.
+@@RANK 0.55 | Jaksa yang Sedang Belajar | Dasarmu ada, tetapi beberapa keputusan membuka celah bagi lawan.
+@@RANK 0 | Perlu Pembinaan | Pelajari lagi hukum acara, pembuktian, dan perlindungan saksi sebelum berkas berikutnya.
+
+// ---------------------------------------------------------------------
+// Tangga jabatan, dari paling rendah sampai paling tinggi.
+// kunci | jabatan | tingkat | pangkat | tugas dan wewenang | dasar hukum
+// Jenjang tanpa akta (Kajari dan Kajati definitif) dijalani di antara saga.
+// ---------------------------------------------------------------------
+@@JENJANG
+calon | Calon Jaksa | Kejaksaan Negeri | CPNS golongan III/a · peserta pendidikan pembentukan jaksa | Belajar menangani perkara di bawah bimbingan jaksa senior: membaca berkas, menyusun konsep dakwaan dan tuntutan, mengikuti sidang, dan mencatat. Belum berwenang menuntut atas nama sendiri dan tidak boleh menandatangani dokumen perkara sebagai jaksa sebelum diangkat dan mengucapkan sumpah. | UU Kejaksaan Pasal 9 (syarat pengangkatan jaksa) dan Pasal 10 (sumpah atau janji jaksa)
+pidum | Jaksa Fungsional Seksi Pidana Umum | Kejaksaan Negeri | Ajun Jaksa Madya (III/a) sampai Ajun Jaksa (III/b) | Meneliti berkas dari penyidik (prapenuntutan), memberi petunjuk, menyusun surat dakwaan dan tuntutan, menuntut di sidang, melaksanakan putusan, serta menimbang keadilan restoratif dan diversi untuk perkara yang memenuhi syarat. | UU Kejaksaan Pasal 30 ayat (1); UU 20/2025 (KUHAP); UU 11/2012 (SPPA)
+pidsus | Jaksa Fungsional Seksi Pidana Khusus | Kejaksaan Negeri | Ajun Jaksa (III/b) | Menyelidiki dan menyidik tindak pidana tertentu seperti korupsi, menyusun berkas, menuntut di pengadilan tipikor, dan menelusuri aset hasil kejahatan untuk dipulihkan. | UU Kejaksaan Pasal 30 ayat (1) huruf d dan Pasal 30A; UU Tipikor; KUHP 2023
+kasubsi | Kepala Subseksi Penyidikan, Seksi Pidana Khusus | Kejaksaan Negeri | Ajun Jaksa (III/b) | Memimpin satu tim penyidik: menyusun rencana penyidikan, membagi tugas, mengendalikan barang bukti dan tenggat penanganan, lalu melapor kepada Kepala Seksi Pidana Khusus. Jabatan pertama yang mempertanggungjawabkan kerja orang lain. | Peraturan organisasi dan tata kerja Kejaksaan (PER-006/A/JA/07/2017 sebagaimana diubah)
+kasi | Kepala Seksi Pidana Khusus | Kejaksaan Negeri | Jaksa Pratama (III/c) sampai Jaksa Muda (III/d) | Memimpin seluruh penanganan perkara pidana khusus di satu kabupaten/kota: penyelidikan, penyidikan, penuntutan, upaya hukum, eksekusi, dan pemulihan aset; bertanggung jawab kepada Kepala Kejaksaan Negeri. | UU Kejaksaan Pasal 30 dan Pasal 30A; PER-006/A/JA/07/2017 sebagaimana diubah
+plt_kajari | Pelaksana Tugas Kepala Kejaksaan Negeri | Kejaksaan Negeri | Jaksa Muda (III/d) | Memimpin Kejaksaan Negeri untuk sementara: mengendalikan penuntutan dan rencana tuntutan, memimpin intelijen penegakan hukum dan Jaksa Pengacara Negara di daerah, serta menjaga integritas pegawai. Sebagai pelaksana tugas, tidak boleh mengambil keputusan strategis yang mengubah organisasi, kepegawaian, atau anggaran. | UU Kejaksaan Pasal 30 ayat (2) dan Pasal 30B; UU 30/2014 (Administrasi Pemerintahan) tentang batas kewenangan mandat
+kajari | Kepala Kejaksaan Negeri | Kejaksaan Negeri | Jaksa Muda (III/d) sampai Jaksa Madya (IV/a) | Pimpinan dan penanggung jawab Kejaksaan Negeri: menetapkan arah penanganan perkara di wilayahnya, memimpin ekspose keadilan restoratif, bertindak untuk pemerintah daerah sebagai Jaksa Pengacara Negara dengan surat kuasa khusus, dan bekerja sama dengan pimpinan daerah tanpa kehilangan independensi. | UU Kejaksaan Pasal 30; PER-006/A/JA/07/2017 sebagaimana diubah
+aspidsus | Asisten Tindak Pidana Khusus | Kejaksaan Tinggi | Jaksa Madya (IV/a) sampai Jaksa Utama Pratama (IV/b) | Membantu Kepala Kejaksaan Tinggi di bidang pidana khusus: menyidik perkara besar tingkat provinsi, menyupervisi dan mengendalikan penanganan perkara di semua Kejaksaan Negeri, dan menarik penanganan perkara yang macet atau rawan intervensi ke Kejaksaan Tinggi. | UU Kejaksaan Pasal 30; PER-006/A/JA/07/2017 sebagaimana diubah
+wakajati | Wakil Kepala Kejaksaan Tinggi | Kejaksaan Tinggi | Jaksa Utama Pratama (IV/b) | Membantu Kepala Kejaksaan Tinggi memimpin, mengoordinasikan seluruh bidang, mengawasi pelaksanaan tugas dan disiplin pegawai, serta mewakili Kajati bila berhalangan. | PER-006/A/JA/07/2017 sebagaimana diubah
+plt_kajati | Pelaksana Tugas Kepala Kejaksaan Tinggi | Kejaksaan Tinggi | Jaksa Utama Muda (IV/c) | Memimpin Kejaksaan Tinggi untuk sementara: mengendalikan penanganan perkara se-provinsi, memutus perkara penting yang memerlukan persetujuan pimpinan, dan menjaga lembaga dari tekanan politik daerah, dengan batas kewenangan seorang pelaksana tugas. | UU Kejaksaan; UU 30/2014 (Administrasi Pemerintahan)
+kajati | Kepala Kejaksaan Tinggi | Kejaksaan Tinggi | Jaksa Utama Muda (IV/c) | Pimpinan Kejaksaan di tingkat provinsi: menetapkan arah penegakan hukum di wilayahnya, mengendalikan dan mengawasi seluruh Kejaksaan Negeri, dan bertanggung jawab kepada Jaksa Agung. | UU Kejaksaan; PER-006/A/JA/07/2017 sebagaimana diubah
+dirdik | Direktur Penyidikan pada Jaksa Agung Muda Tindak Pidana Khusus | Kejaksaan Agung | Jaksa Utama Muda (IV/c) sampai Jaksa Utama Madya (IV/d) | Memimpin penyidikan perkara korupsi berskala nasional dan bernilai besar, berkoordinasi dengan KPK, Polri, PPATK, BPK, dan BPKP, menelusuri aset lintas negara, dan menyiapkan berkas untuk penuntutan. | UU Kejaksaan Pasal 30 ayat (1) huruf d dan Pasal 30A; Perpres 38/2010 jo. Perpres 15/2024
+plt_jampidsus | Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus | Kejaksaan Agung | Jaksa Utama Madya (IV/d) | Menjalankan sementara tugas JAM Pidsus: merumuskan dan melaksanakan kebijakan penanganan tindak pidana khusus serta mengendalikan penyidikan, penuntutan, upaya hukum, dan eksekusi di seluruh Indonesia, dengan batas kewenangan seorang pelaksana tugas. | Perpres 38/2010 jo. Perpres 15/2024; UU 30/2014
+jampidsus | Jaksa Agung Muda Tindak Pidana Khusus | Kejaksaan Agung | Jaksa Utama (IV/e) | Unsur pembantu pimpinan di bidang pidana khusus: menetapkan kebijakan teknis penanganan korupsi, pencucian uang, dan tindak pidana khusus lain, mengendalikan perkara penting nasional, dan bertanggung jawab kepada Jaksa Agung. | Perpres 38/2010 jo. Perpres 15/2024
+wakilja | Wakil Jaksa Agung | Kejaksaan Agung | Jaksa Utama (IV/e) | Membantu Jaksa Agung memimpin seluruh Kejaksaan, mengoordinasikan para Jaksa Agung Muda, dan menjalankan tugas Jaksa Agung bila berhalangan. Diangkat Presiden atas usul Jaksa Agung. | UU Kejaksaan; Perpres 38/2010 jo. Perpres 15/2024
+plt_ja | Pelaksana Tugas Jaksa Agung | Kejaksaan Agung | Jaksa Utama (IV/e) | Memimpin Kejaksaan sampai Presiden mengangkat Jaksa Agung definitif. Menjalankan tugas Jaksa Agung sehari-hari, tetapi kebijakan strategis menunggu pejabat definitif. | UU Kejaksaan; UU 30/2014 (Administrasi Pemerintahan)
+ja | Jaksa Agung Republik Indonesia | Pejabat negara | Pejabat Negara | Penuntut umum tertinggi dan pengacara negara tertinggi: menetapkan serta mengendalikan kebijakan penegakan hukum, mengesampingkan perkara demi kepentingan umum, mengajukan kasasi demi kepentingan hukum, mengoordinasikan penanganan perkara tertentu, dan memimpin kerja sama hukum internasional Kejaksaan. Diangkat dan diberhentikan oleh Presiden. | UU Kejaksaan Pasal 18, Pasal 19, dan Pasal 35 ayat (1)
+@@END
+
+@@GLOSS
+SPDP | Surat Pemberitahuan Dimulainya Penyidikan. Dikirim penyidik kepada penuntut umum sebagai tanda penyidikan dimulai; sejak itu jaksa yang ditunjuk mengikuti perkembangan penyidikan.
+Prapenuntutan | Tahap ketika penuntut umum meneliti berkas dari penyidik. Bila belum lengkap, berkas dikembalikan dengan petunjuk; bila lengkap, perkara siap dilimpahkan.
+P-16, P-18, P-19, P-21 | Kode administrasi perkara di Kejaksaan: penunjukan jaksa peneliti (P-16), hasil penelitian belum lengkap (P-18), pengembalian berkas dengan petunjuk (P-19), dan pemberitahuan berkas lengkap (P-21).
+Penghentian penuntutan | Keputusan penuntut umum untuk tidak melimpahkan perkara karena tidak cukup bukti, peristiwanya bukan tindak pidana, atau perkara ditutup demi hukum.
+Keadilan restoratif | Penyelesaian perkara yang menekankan pemulihan korban dan hubungan sosial. Diatur dalam KUHAP 2025 (Pasal 79–88) dan Peraturan Kejaksaan 15/2020, dengan syarat antara lain ancaman pidana tertentu dan pelaku bukan residivis; kesepakatan perlu penetapan pengadilan.
+Pengakuan bersalah | Mekanisme dalam KUHAP 2025 ketika terdakwa mengakui perbuatannya dan pemeriksaan disederhanakan di bawah pengawasan hakim. Bukan barter kebebasan.
+Perjanjian penundaan penuntutan | Mekanisme KUHAP 2025 khusus terdakwa korporasi: penuntutan ditunda dengan syarat pemulihan kerugian dan perbaikan kepatuhan, diawasi hakim; bila syarat dilanggar, penuntutan dilanjutkan.
+Diversi | Pengalihan penyelesaian perkara anak dari proses peradilan ke luar peradilan. Wajib diupayakan untuk tindak pidana yang diancam pidana penjara di bawah tujuh tahun dan bukan pengulangan (UU 11/2012).
+Pembimbing Kemasyarakatan | Petugas Bapas yang mendampingi anak, menyusun penelitian kemasyarakatan (litmas), dan memberi rekomendasi kepada aparat penegak hukum.
+Anak yang dieksploitasi | Anak yang dilibatkan atau dipaksa dalam peredaran narkotika berhak atas perlindungan khusus menurut UU Perlindungan Anak; orang dewasa yang menyuruhnya dapat dipidana berat.
+Daya paksa | Alasan yang dapat menghapus pidana bila seseorang berbuat karena paksaan atau ancaman yang tidak dapat dihindari. Harus dibuktikan dengan fakta.
+Metrologi legal | Pengaturan alat ukur, takar, timbang, dan perlengkapannya oleh negara (UU 2/1981). Menggunakan timbangan yang tidak ditera ulang atau dimodifikasi dapat dipidana.
+Alat bukti | Sarana pembuktian yang sah di persidangan, seperti keterangan saksi, keterangan ahli, surat, keterangan terdakwa, dan bukti elektronik sesuai hukum acara.
+Rantai penguasaan bukti | Catatan siapa memegang barang bukti, kapan, dan di mana, sejak disita sampai diperiksa di sidang. Rantai yang putus membuat bukti mudah diserang.
+Hash | Sidik jari digital sebuah berkas. Bila isi berkas berubah satu karakter pun, nilai hash berubah. Dipakai untuk membuktikan keaslian bukti elektronik.
+Penyitaan | Tindakan penyidik mengambil alih benda untuk pembuktian, dengan izin atau persetujuan pengadilan sesuai hukum acara.
+Penahanan | Penempatan tersangka atau terdakwa di tempat tertentu dengan syarat yang ketat dan alasan yang sah. Bukan hukuman, dan harus proporsional.
+Praperadilan | Mekanisme pengadilan untuk menguji sah tidaknya tindakan upaya paksa seperti penangkapan, penahanan, penyitaan, atau penetapan tersangka.
+Tuntutan bebas | Penuntut umum dapat menyatakan di persidangan bahwa dakwaannya tidak terbukti. Jaksa mewakili kepentingan hukum, bukan sekadar mencari kemenangan.
+Tipikor | Tindak pidana korupsi, antara lain perbuatan melawan hukum yang merugikan keuangan negara, penyalahgunaan wewenang, suap, gratifikasi, dan pemerasan oleh pejabat.
+Uang pengganti | Pidana tambahan dalam perkara korupsi untuk mengembalikan kerugian keuangan negara.
+TPPU | Tindak pidana pencucian uang: menyamarkan asal-usul harta hasil kejahatan agar tampak sah (UU 8/2010).
+PPATK | Pusat Pelaporan dan Analisis Transaksi Keuangan. Menganalisis transaksi mencurigakan dan menyerahkan hasil analisis kepada penegak hukum.
+LPSK | Lembaga Perlindungan Saksi dan Korban. Memberi perlindungan fisik, hukum, dan pemenuhan hak saksi serta korban (UU 31/2014).
+Justice collaborator | Saksi pelaku yang bekerja sama mengungkap perkara. Bukan pelaku utama, mengakui perbuatannya, dan dapat memperoleh keringanan sesuai ketentuan.
+Restitusi | Ganti kerugian yang dibayar pelaku kepada korban atau keluarganya, dapat dituntut bersama perkara pidana.
+Perintangan penyidikan | Perbuatan sengaja mencegah, merintangi, atau menggagalkan penyidikan, penuntutan, atau pemeriksaan di sidang, termasuk mengancam saksi atau menghilangkan bukti.
+Gratifikasi | Pemberian kepada pejabat yang berhubungan dengan jabatannya. Wajib dilaporkan; bila tidak, dapat dianggap suap.
+Bidang Intelijen Kejaksaan | Bidang yang melakukan penyelidikan, pengamanan, dan penggalangan untuk penegakan hukum, termasuk penerangan hukum dan pengamanan pembangunan strategis.
+Datun | Bidang Perdata dan Tata Usaha Negara. Jaksa bertindak sebagai Jaksa Pengacara Negara mewakili negara atau pemerintah dalam perkara perdata dan TUN.
+Lambang pangkat jaksa | Di game ini lambang digambar sederhana: balok untuk Ajun Jaksa Madya sampai Jaksa Pratama, melati untuk Jaksa Muda sampai Jaksa Utama Pratama, bintang untuk Jaksa Utama Muda sampai Jaksa Utama. Pita warna menandai satuan kerja.
+Jenjang jaksa | Ajun Jaksa Madya (III/a), Ajun Jaksa (III/b), Jaksa Pratama (III/c), Jaksa Muda (III/d), Jaksa Madya (IV/a), Jaksa Utama Pratama (IV/b), Jaksa Utama Muda (IV/c), Jaksa Utama Madya (IV/d), Jaksa Utama (IV/e).
+Jaksa Agung | Pimpinan dan penanggung jawab tertinggi Kejaksaan, diangkat dan diberhentikan oleh Presiden (UU 11/2021).
+Wakil Jaksa Agung | Membantu Jaksa Agung dalam memimpin Kejaksaan. Diangkat Presiden atas usul Jaksa Agung.
+Jaksa Pengacara Negara | Jaksa yang, dengan kuasa khusus, mewakili negara atau pemerintah dalam perkara perdata dan tata usaha negara, termasuk sengketa yang melibatkan aset negara.
+Mafia peradilan | Praktik suap dan perantara (makelar) untuk memengaruhi putusan pengadilan. Pengawasan etik hakim melibatkan Komisi Yudisial dan badan pengawas Mahkamah Agung; suapnya diproses sebagai tindak pidana.
+Manipulasi informasi elektronik | Membuat atau mengubah informasi elektronik seolah-olah autentik, misalnya video palsu, dapat dipidana menurut UU ITE.
+Pelindungan data pribadi | UU 27/2022 melarang memperoleh, mengungkapkan, dan menggunakan data pribadi orang lain secara melawan hukum, serta mengatur transfer data ke luar negeri.
+Sentra Gakkumdu | Sentra Penegakan Hukum Terpadu yang menyatukan Bawaslu, Polri, dan Kejaksaan untuk menangani tindak pidana pemilu, dengan batas waktu yang sangat singkat.
+Penundaan transaksi | Kewenangan PPATK menunda transaksi yang diduga terkait tindak pidana, agar dana tidak berpindah selama dianalisis.
+Presiden berhalangan | Pasal 8 UUD 1945: jika Presiden mangkat, berhenti, diberhentikan, atau tidak dapat melakukan kewajibannya dalam masa jabatannya, ia digantikan Wakil Presiden. Keadaan itu adalah fakta yang harus dapat dibuktikan.
+Pemberhentian Presiden/Wakil Presiden | Pasal 7A dan 7B UUD 1945: atas usul DPR, setelah Mahkamah Konstitusi memutus bahwa pendapat DPR terbukti, MPR dapat memberhentikan Presiden dan/atau Wakil Presiden. Presiden tidak dapat memberhentikan Wakil Presiden.
+Pencegahan ke luar negeri | Larangan sementara bagi seseorang untuk keluar wilayah Indonesia, antara lain atas permintaan Jaksa Agung sesuai UU Keimigrasian.
+Kekebalan diplomatik | Menurut Konvensi Wina 1961, agen diplomatik kebal dari yurisdiksi pidana negara penerima. Negara penerima dapat menyatakannya persona non grata dan meminta negara pengirim mencabut kekebalannya atau mengadilinya.
+Kekebalan fungsional | Kekebalan pejabat organisasi internasional yang pada umumnya hanya meliputi perbuatan dalam rangka tugas resmi, dan dapat dicabut oleh pihak yang berwenang.
+Akses konsuler | Warga negara asing yang ditahan berhak agar konsulat negaranya diberi tahu dan dapat menghubunginya (Konvensi Wina 1963 tentang Hubungan Konsuler).
+Laut teritorial | Laut selebar dua belas mil laut dari garis pangkal tempat negara pantai berdaulat (UNCLOS, disahkan dengan UU 17/1985). Kapal perang dan kapal pemerintah nonkomersial memiliki kekebalan; kapal komersial sewaan pada umumnya tidak.
+Arbitrase investasi | Penyelesaian sengketa antara investor asing dan negara berdasarkan perjanjian investasi. Pihak dapat mengajukan keberatan terhadap arbiter yang diragukan independensinya; investasi yang diperoleh lewat korupsi dapat kehilangan perlindungan.
+Bantuan hukum timbal balik | Kerja sama antarnegara dalam penyidikan, penuntutan, dan pemulihan aset (UU 1/2006), juga didorong Konvensi PBB Antikorupsi.
+Pemilik manfaat | Orang yang sebenarnya menikmati atau mengendalikan suatu korporasi atau perwalian, di balik nama-nama pengurus. Wajib dikenali menurut Perpres 13/2018.
+Perjanjian internasional | Pengesahan perjanjian yang menyangkut kedaulatan atau hak berdaulat negara dilakukan dengan undang-undang, dengan persetujuan DPR (UU 24/2000).
+Ekshumasi | Penggalian jenazah untuk kepentingan peradilan, atas permintaan penyidik, dilakukan dokter forensik dengan memperhatikan keluarga.
+Pengesampingan perkara demi kepentingan umum | Wewenang Jaksa Agung (Pasal 35 ayat (1) huruf c UU Kejaksaan) untuk tidak menuntut perkara yang cukup bukti demi kepentingan bangsa, negara, atau masyarakat, setelah memperhatikan saran lembaga negara terkait. Dikenal juga sebagai deponering. Berbeda dari penghentian penuntutan karena tidak cukup bukti.
+Kasasi demi kepentingan hukum | Upaya hukum yang hanya dapat diajukan Jaksa Agung, satu kali, terhadap putusan berkekuatan hukum tetap dari pengadilan selain Mahkamah Agung, untuk meluruskan penerapan hukum. Putusannya tidak boleh merugikan pihak yang berperkara.
+Peninjauan kembali oleh jaksa | Putusan MK 20/PUU-XXI/2023 menyatakan kewenangan jaksa mengajukan peninjauan kembali dalam UU Kejaksaan tidak lagi mempunyai kekuatan hukum mengikat. Peninjauan kembali tetap menjadi hak terpidana atau ahli warisnya.
+Mutasi, rotasi, dan promosi | Perpindahan jabatan atau tempat tugas pegawai Kejaksaan menurut kebutuhan organisasi, pola karier, dan sistem merit. Dalam praktik dikenal tour of duty (berpindah jabatan) dan tour of area (berpindah wilayah), sehingga kenaikan jenjang biasanya disertai pindah satuan kerja. Pelaksana tugas tidak otomatis didefinitifkan di kursi yang sama.
+Pelaksana tugas (Plt.) | Pejabat yang menjalankan tugas jabatan yang kosong berdasarkan mandat. Ia memimpin pekerjaan sehari-hari, tetapi tidak berwenang mengambil keputusan strategis yang mengubah organisasi, kepegawaian, atau anggaran (UU 30/2014).
+Pemulihan aset | Kegiatan penelusuran, perampasan, dan pengembalian aset hasil tindak pidana kepada negara, korban, atau yang berhak (Pasal 30A UU Kejaksaan).
+Perampasan aset tanpa pemidanaan | Perampasan aset hasil kejahatan tanpa menunggu pelakunya dipidana, misalnya karena pelaku buron atau meninggal. RUU Perampasan Aset disetujui DPR pada 19 November 2026; menurut pemberitaan, penerapannya menunggu terbentuknya badan pengelola aset yang diamanatkan.
+Kerugian lingkungan dan kerugian negara | Dalam perkara korupsi, kerugian keuangan negara harus nyata dan pasti. Mahkamah Agung pernah mengoreksi perhitungan yang memasukkan kerusakan lingkungan ke dalam kerugian negara; pemulihan lingkungan ditempuh lewat hukum lingkungan, misalnya gugatan ganti rugi dan pemulihan.
+Pemeriksaan terhadap jaksa | Dahulu pemanggilan, pemeriksaan, penangkapan, dan penahanan jaksa memerlukan izin Jaksa Agung. Putusan MK 15/PUU-XXIII/2025 menyatakan syarat itu inkonstitusional bersyarat: izin tidak diperlukan bila jaksa tertangkap tangan atau disangka melakukan tindak pidana tertentu, antara lain tindak pidana khusus dan kejahatan terhadap keamanan negara.
+Pemalsuan dalam arbitrase investasi | Klaim investor yang dibangun di atas dokumen palsu atau suap dapat dinyatakan tidak dapat diterima. Negara harus membuktikan pemalsuan itu dengan bukti forensik yang kuat, misalnya tanda tangan yang dipindai atau diterakan dengan mesin.
+Pencurian ringan | Pasal 478 KUHP 2023: pencurian yang tidak dilakukan di dalam rumah atau pekarangan tertutup yang ada rumahnya, dengan nilai barang tidak lebih dari Rp500.000. Ancamannya jauh lebih ringan daripada pencurian dengan pemberatan.
+Pemaafan hakim | Pasal 54 ayat (2) KUHP 2023: karena ringannya perbuatan, keadaan pribadi pelaku, atau keadaan saat dan sesudah tindak pidana, hakim dapat tidak menjatuhkan pidana atau tindakan dengan mempertimbangkan keadilan dan kemanusiaan.
+Rencana tuntutan | Mekanisme internal Kejaksaan: untuk perkara tertentu, penuntut umum mengajukan rencana tuntutan kepada pimpinan secara berjenjang sebelum membacakan tuntutan di sidang. Rencana itu harus bertumpu pada fakta persidangan, bukan pesanan.
+Politik uang dalam pilkada | Pasal 187A UU 10/2016: setiap orang yang menjanjikan atau memberikan uang atau materi lain untuk memengaruhi pemilih dapat dipidana, begitu pula pemilih yang dengan sengaja menerimanya. Ditangani melalui Sentra Gakkumdu.
+Pemungutan suara ulang | Pemungutan suara yang diulang di tempat tertentu, antara lain atas putusan Mahkamah Konstitusi dalam perselisihan hasil, bila pelanggaran terbukti memengaruhi hasil.
+Rehabilitasi penyalah guna narkotika | Penyalah guna dan pecandu dapat ditempatkan di lembaga rehabilitasi medis dan sosial. Pedoman Jaksa Agung 18/2021 mengatur penyelesaian perkara penyalahgunaan narkotika melalui rehabilitasi dengan pendekatan keadilan restoratif, dengan syarat yang ketat.
+Penyerahan di bawah pengawasan | Teknik penyidikan khusus dalam UU Narkotika: penyidik membiarkan barang berpindah tangan di bawah pengawasan untuk mengungkap jaringan, tanpa membahayakan orang yang tidak bersalah.
+Aset kripto dan OJK | Sejak 10 Januari 2025, pengaturan dan pengawasan perdagangan aset kripto beralih dari Bappebti ke Otoritas Jasa Keuangan (UU 4/2023 dan POJK 27/2024). Pedagang berizin wajib menerapkan prinsip mengenali pengguna.
+Pengawasan lapas | Lembaga pemasyarakatan diatur UU 22/2022. Petugas yang membantu peredaran narkotika dari dalam lapas dapat dipidana, dan pengendalian dari dalam sel menjadi tanggung jawab pimpinan lapas.
+Pemberitahuan konsuler | Warga negara asing yang ditahan, bila memintanya, berhak agar perwakilan konsuler negaranya diberi tahu tanpa ditunda. Hak ini berlaku juga bagi orang asing yang tidak punya kekebalan.
+Bukti yang diperoleh secara tidak sah | Keterangan yang diperoleh dengan paksaan atau tindakan yang melanggar hukum acara dapat dikesampingkan hakim, dan pelanggarannya harus dipertanggungjawabkan.
+Perwalian dan agen pendaftar | Di yurisdiksi kerahasiaan, perwalian dan perusahaan didaftarkan melalui agen. Data agen pendaftar sering menjadi pintu untuk menelusuri pemilik manfaat.
+@@END
+
+@@REF
+UU 16/2004 jo. UU 11/2021 | Kejaksaan Republik Indonesia | Kedudukan, tugas, dan wewenang Kejaksaan: penuntutan, pelaksanaan putusan, penyidikan tindak pidana tertentu, perdata dan TUN, intelijen (Pasal 30B), pemulihan aset (Pasal 30A), dan wewenang Jaksa Agung (Pasal 35). Putusan MK 15/PUU-XXIII/2025 menyatakan syarat izin Jaksa Agung untuk memanggil, memeriksa, atau menangkap jaksa (Pasal 8 ayat (5)) inkonstitusional bersyarat, antara lain tidak berlaku bila jaksa tertangkap tangan atau disangka melakukan tindak pidana khusus. Putusan MK 20/PUU-XXI/2023 menghapus kewenangan jaksa mengajukan peninjauan kembali (Pasal 30C huruf h). Putusan MK 70/PUU-XX/2022 menunda penerapan batas usia pensiun jaksa yang baru.
+UU 1/2023 | Kitab Undang-Undang Hukum Pidana (KUHP Nasional) | Berlaku 2 Januari 2026. Mengatur pertanggungjawaban korporasi, alasan penghapus pidana, pidana pengawasan, kerja sosial, dan pidana mati dengan masa percobaan.
+UU 20/2025 | Kitab Undang-Undang Hukum Acara Pidana | Berlaku 2 Januari 2026, menggantikan UU 8/1981. Antara lain mengatur keadilan restoratif (Pasal 79–88), pengakuan bersalah (Pasal 78), dan perjanjian penundaan penuntutan bagi korporasi (Pasal 328).
+UU 1/2026 | Penyesuaian Pidana | Menyelaraskan ketentuan pidana di luar KUHP dan peraturan daerah dengan Buku I KUHP Nasional.
+UU 31/1999 jo. UU 20/2001 | Pemberantasan Tindak Pidana Korupsi | Suap, gratifikasi, pemerasan, perintangan, dan uang pengganti. Sejak KUHP 2023 berlaku, delik inti kerugian negara juga diatur dalam KUHP dan disesuaikan oleh UU 1/2026. Kerugian lingkungan tidak otomatis menjadi kerugian keuangan negara; pemulihannya ditempuh lewat hukum lingkungan.
+UU 8/2010 | Pencegahan dan Pemberantasan TPPU | Pencucian uang, peran PPATK, penundaan transaksi, dan perampasan harta.
+UU 11/2012 | Sistem Peradilan Pidana Anak | Diversi, pendampingan, kerahasiaan identitas anak, dan keterangan anak melalui perangkat audiovisual.
+UU 35/2009 | Narkotika | Penggolongan, rehabilitasi, teknik penyidikan khusus, dan pidana bagi yang melibatkan anak.
+UU 31/2014 | Perlindungan Saksi dan Korban | Hak saksi dan korban, LPSK, restitusi, dan saksi pelaku yang bekerja sama.
+UU 2/1981 | Metrologi Legal | Tera dan tera ulang alat ukur, takar, timbang; larangan memakai alat ukur yang tidak sah.
+UNCAC | Konvensi PBB Antikorupsi | Kerja sama internasional, bantuan hukum timbal balik, dan pemulihan aset lintas negara.
+UUD 1945 Pasal 7A, 7B, 8 | Pemberhentian dan penggantian Presiden/Wakil Presiden | Usul DPR, putusan Mahkamah Konstitusi, keputusan MPR; penggantian Presiden oleh Wakil Presiden bila Presiden tidak dapat melakukan kewajibannya.
+UU 32/2009 sebagaimana diubah UU 6/2023 | Perlindungan dan Pengelolaan Lingkungan Hidup | Baku mutu, pencemaran, gugatan ganti rugi dan pemulihan lingkungan, serta pertanggungjawaban pidana korporasi atas kerusakan lingkungan.
+UU 27/2022 | Pelindungan Data Pribadi | Larangan memperoleh, mengungkapkan, dan menggunakan data pribadi secara melawan hukum; transfer data ke luar negeri.
+UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 | Informasi dan Transaksi Elektronik | Intersepsi tanpa hak dan manipulasi informasi elektronik agar seolah-olah autentik.
+UU 7/2017 sebagaimana diubah UU 7/2023 | Pemilihan Umum | Tindak pidana pemilu dan Sentra Penegakan Hukum Terpadu (Gakkumdu).
+UU 6/2011 sebagaimana terakhir diubah UU 63/2024 | Keimigrasian | Pencegahan ke luar negeri, antara lain atas permintaan Jaksa Agung, untuk jangka waktu tertentu yang dapat diperpanjang.
+UU 1/2006 dan UU 1/1979 | Bantuan Timbal Balik dan Ekstradisi | Kerja sama hukum antarnegara dalam perkara pidana.
+UU 24/2000 | Perjanjian Internasional | Pengesahan perjanjian yang menyangkut kedaulatan negara memerlukan undang-undang.
+Konvensi Wina 1961 dan 1963 | Hubungan Diplomatik dan Konsuler | Kekebalan agen diplomatik, persona non grata, dan hak akses konsuler bagi warga asing yang ditahan.
+UNCLOS (UU 17/1985) | Hukum Laut | Kedaulatan di laut teritorial, kekebalan kapal pemerintah, dan kabel bawah laut.
+Perpres 38/2010 jo. Perpres 15/2024 | Organisasi dan Tata Kerja Kejaksaan | Susunan Kejaksaan Agung: Jaksa Agung, Wakil Jaksa Agung, para Jaksa Agung Muda, dan direktorat di bawahnya, termasuk Direktorat Penyidikan pada JAM Pidsus.
+PER-006/A/JA/07/2017 sebagaimana diubah | Organisasi dan Tata Kerja Kejaksaan RI | Rincian tugas satuan kerja dari Kejaksaan Agung sampai seksi dan subseksi di Kejaksaan Negeri.
+UU 30/2014 | Administrasi Pemerintahan | Pejabat yang bertindak berdasarkan mandat, seperti pelaksana tugas, tidak berwenang mengambil keputusan strategis yang mengubah organisasi, kepegawaian, atau anggaran.
+UU 20/2023 | Aparatur Sipil Negara | Manajemen ASN berbasis sistem merit, termasuk pengembangan karier, mutasi, dan promosi.
+Peraturan Kejaksaan tentang Manajemen Karier Pegawai (BN 2019 No. 1573) | Pola karier Kejaksaan | Pangkat dan jabatan, pola karier, serta mutasi dan promosi pegawai Kejaksaan.
+UU 1/2015 jo. UU 8/2015 jo. UU 10/2016 | Pemilihan Gubernur, Bupati, dan Wali Kota | Pilkada langsung, politik uang bagi pemberi dan penerima (Pasal 187A), dan penanganan tindak pidana pemilihan melalui Sentra Gakkumdu.
+UU 22/2022 | Pemasyarakatan | Penyelenggaraan lembaga pemasyarakatan, hak dan kewajiban narapidana, serta pengamanan.
+Pedoman Jaksa Agung 18/2021 | Penyelesaian perkara penyalahgunaan narkotika | Penyelesaian perkara penyalahgunaan narkotika melalui rehabilitasi dengan pendekatan keadilan restoratif sebagai pelaksanaan asas dominus litis jaksa.
+UU 4/2023 dan POJK 27/2024 | Pengembangan dan Penguatan Sektor Keuangan; Aset Keuangan Digital | Peralihan pengawasan aset kripto dari Bappebti ke OJK, dan kewajiban penyelenggara perdagangan aset kripto.
+@@END

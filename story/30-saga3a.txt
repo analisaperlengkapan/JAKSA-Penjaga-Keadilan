@@ -1,0 +1,346 @@
+// =====================================================================
+// SAGA III · BATANG — bagian A (Akta 11–12)
+// Kejati Nusa Karya: debitur hantu dan tenda yang tak pernah tiba.
+// =====================================================================
+
+@@CAST
+maya | Maya Anindita | MA | Kepala Seksi Penyidikan · Aspidsus Kejati Nusa Karya | Kasi Penyidikan | #a3b9e0 | bun glasses | Maya Anindita, Kasi Penyidikan di bidangmu. Membaca laporan keuangan lebih cepat daripada membaca menu makan siang.
+ferdinand | Ferdinand Sitorus | FS | Direktur Kredit · PT Bank Karya (Perseroda) | Direktur Bank | #a9a2c2 | suit short glasses | Ferdinand Sitorus, direktur kredit bank daerah. Menandatangani ribuan persetujuan kredit tanpa pernah melihat wajah debiturnya.
+rudy | Rudy Atmaja | RA | Komisaris Utama · Bank Karya | Komisaris Utama | #c4ab83 | suit short mustache | Rudy Atmaja, komisaris utama Bank Karya dan adik kandung Gubernur.
+gubernur | Surya Atmaja | SA | Gubernur Nusa Karya | Gubernur | #d6b673 | suit grey peci | Surya Atmaja, gubernur yang memenangkan dua pemilihan dengan slogan "Nusa Karya Berdaulat".
+melinda | Melinda Atmaja | MA | Ketua Yayasan Kasih Bunda Nusantara · Istri Gubernur | Istri Gubernur | #e0b0b8 | hijab | Melinda Atmaja, istri gubernur yang selalu tampil di posko bencana dengan rompi oranye yang tidak pernah kotor.
+agus | Agus Salimin | AS | Kepala Pelaksana BPBD Kabupaten Lembah Hijau | Pejabat BPBD | #9b9a7e | short mustache | Agus Salimin, kepala pelaksana BPBD yang menandatangani tanda terima tenda yang tidak pernah ia lihat.
+tiara | Tiara Puspita | TP | Relawan Posko Pengungsi · Lembah Hijau | Relawan | #f0b98c | long cap | Tiara, relawan yang memotret setiap truk bantuan yang datang, dan yang tidak datang.
+@@END
+
+@@SAGA 3 | Batang | Sulit | Kejaksaan Tinggi Nusa Karya. Bank daerah, dana bencana, dan bom di tengah kota. Di batang, semua akar bertemu, dan yang menebang batang tidak perlu menyentuh akarnya.
+@start 3101
+@stats I=72 L=68 T=35
+@flags b_akta_berkah b_merpati_jejak b_hash_arisan wibisono_disidik merpati_2 bagas_pulih aset_diblokir danakilat_curiga b_email_kael b_saham_snp b_bw_baskara b_tunas_jaringan b_reza_bocor kael_dpo baskara_dicatat berkas_utuh solar_snp b_hgu_kemuning hgu_diperiksa darmi_dimaafkan pilkada_bersih aldo_saksi b_pkdd_kemuning pkdd_dilaporkan serah_terima_rapi
+
+// ---------------------------------------------------------------------
+@@ACT 11 | Debitur Hantu | Tiga ribu empat ratus peminjam yang tidak pernah meminjam | Asisten Tindak Pidana Khusus · Jaksa Madya · Kejati Nusa Karya
+@promote Setahun memimpin Kejari Bukit Kemuning, lalu promosi ke tingkat provinsi atas usul Kajati Endah Larasati: Asisten Tindak Pidana Khusus Kejaksaan Tinggi Nusa Karya. Kamu pindah ke Bandar Karya, ibu kota provinsi, dan kini menyupervisi perkara belasan Kejari.
+@jenjang aspidsus
+// ---------------------------------------------------------------------
+
+@@CLUE b_data_danakilat | Selfie yang sama | Foto KTP dan swafoto ribuan "debitur" Bank Karya identik dengan data verifikasi akun DanaKilat mereka.
+@@CLUE b_api_skor | Kredit oleh mesin | Persetujuan kredit Bank Karya dijalankan otomatis lewat API "SKOR" milik Kilat Data; direksi menyetujui secara massal tanpa analisis.
+@@CLUE b_tunas_koperasi | Koperasi Tunas Sejahtera | Dana 3.400 kredit disapu dari rekening debitur ke Koperasi Tunas Sejahtera dalam hitungan jam.
+@@CLUE b_server_kilat | Folder KNP-SEA | Salinan forensik server Kilat Data: data pengguna dikirim berkala ke "Meridian Analytics, Singapura" dalam folder berlabel KNP-SEA.
+@@CLUE b_memo_rudy | Memo Komisaris Utama | Memo Rudy Atmaja kepada direksi: "Program kredit mikro diprioritaskan. Mitra penyalur sudah ditentukan. Jangan dipersulit."
+
+@@NODE kilatdata | PT Kilat Data Nusantara | 3 | Mitra penyalur kredit & pemilik data | ?b_api_skor|b_data_danakilat
+@@NODE bankkarya | Bank Karya | 3 | Bank daerah, 3.400 kredit fiktif | ?b_api_skor
+@@NODE tunas | Jaringan Tunas | 3 | Ratusan koperasi & perusahaan cangkang | ?b_tunas_koperasi|b_tunas_jaringan
+@@NODE rudy | Rudy Atmaja | 3 | Komisaris Utama, adik Gubernur | ?b_memo_rudy
+@@LINK danakilat | kilatdata | Merek dagang PT Kilat Data Nusantara | ?b_data_danakilat|b_api_skor
+@@LINK kilatdata | bankkarya | Data peminjam dipakai untuk kredit fiktif | ?b_data_danakilat
+@@LINK bankkarya | tunas | Dana kredit disapu ke Koperasi Tunas | ?b_tunas_koperasi
+@@LINK rudy | bankkarya | Memerintahkan mitra penyalur | ?b_memo_rudy
+@@LINK wibisono | tunas | Merancang struktur perusahaan Tunas | ?b_tunas_koperasi ?b_tunas_jaringan
+@@LINK meridian | kilatdata | Menerima data pengguna (KNP-SEA) | ?b_server_kilat
+
+=== 3101 | Kantor di Lantai Tujuh
+@place Kejati Nusa Karya · Ruang Asisten Tindak Pidana Khusus
+@time Tahun 7 · Bulan ke-5
+@bg hq
+@focus Penanganan dugaan korupsi di BUMD perbankan: kerugian negara dan pembuktian berbasis data.
+@note Laporan hasil pemeriksaan menemukan kredit macet Rp640 miliar di Bank Karya dari program kredit usaha mikro. Ribuan debitur tidak pernah membayar satu cicilan pun.
+narrator: Ruang Asisten Tindak Pidana Khusus di lantai tujuh punya jendela yang menghadap ke seluruh Bandar Karya: menara bank, kubah masjid raya, dan kantor gubernur dengan atap joglo raksasa.
+endah: Selamat datang, Aspidsus. Duduk. Kopimu tanpa gula, kan? Saya masih ingat.
+narrator: Endah terlihat lebih tua. Rambutnya lebih banyak putih, dan agenda kecilnya diganti tablet. Tetapi ia masih menulis dengan pena di sampul map.
+sari: Pak Aspidsus! Saya minta pindah ke sini, ke Bidang Barang Bukti Kejati. Saya bilang ke Bu Kajati, kalau ada yang mau membakar gudang lagi, saya mau ada di sana.
+maya: Maya Anindita, Kasi Penyidikan. Saya sudah membaca semua berkas Tanjung Sela Bapak. Termasuk catatan kaki tentang "Tunas". Ini laporan BPK tentang Bank Karya.
+endah: Enam ratus empat puluh miliar. Tiga ribu empat ratus debitur kredit mikro, nol cicilan. Bank menyebutnya "risiko usaha". Saya menyebutnya terlalu rapi untuk disebut risiko.
+? Bagaimana kamu memulai penanganan perkara Bank Karya?
+* [10 i+2 l+2 +bank_diselidiki] Buka penyelidikan: minta data lengkap kredit secara sah, libatkan auditor untuk menghitung kerugian, dan sampling debitur untuk memastikan apakah mereka benar meminjam.
+> Maya menyusun matriks sampling dalam semalam: tiga ratus debitur acak dari tiga ribu empat ratus. Tim lapangan berangkat Senin pagi.
+! Kredit macet tidak otomatis korupsi. Penyelidikan harus menemukan perbuatan melawan hukum dan kerugian keuangan negara, termasuk pada BUMD yang modalnya dari kekayaan daerah.
+* [4 l+1] Panggil seluruh direksi Bank Karya sekaligus minggu ini.
+> Direksi datang bersama empat pengacara dan seorang konsultan komunikasi. Mereka membawa presentasi tentang "risiko kredit mikro di masa pandemi".
+! Memeriksa pihak yang diduga terlibat sebelum data terkumpul memberi mereka kesempatan menyusun narasi bersama.
+* [1 i-1 +debitur_ditekan] Kejar para debitur yang menunggak. Mereka yang tidak membayar.
+> Tim menagih seorang penjual gorengan di Waringin. Ia menangis karena tidak pernah tahu punya utang dua ratus juta.
+! Jaksa tidak bertindak sebagai penagih utang bank. Menyasar debitur tanpa memeriksa keabsahan kredit dapat mengorbankan korban.
+? Tiga Kejari di wilayahmu, Waringin, Tanjung Sela, dan Lembah Hijau, menangani laporan "kredit fiktif" Bank Karya sebagai perkara terpisah. Kajari Waringin bersikeras perkaranya hampir selesai: dua pegawai bank cabang siap dituntut.
+* [10 l+3 i+1] Gelar perkara bersama. Kejati menyupervisi dan menyatukan penanganan karena modusnya satu, wilayahnya lintas kabupaten, dan kerugiannya besar; pegawai cabang diperiksa sebagai bagian dari rantai, bukan kambing hitam.
+> Di gelar perkara, peta tiga Kejari ditumpuk menjadi satu. Pola yang sama muncul di ketiganya: pengajuan masuk pukul dua dini hari dan disetujui dalam empat menit. Pegawai cabang bukan otaknya. Mereka bahkan tidak bekerja pada jam itu.
+! Asisten Tindak Pidana Khusus membantu Kajati mengendalikan penanganan perkara pidana khusus di wilayahnya, termasuk menyupervisi dan, bila perlu, mengambil alih perkara Kejari yang lintas wilayah atau bernilai besar.
+* [5 l+1] Biarkan setiap Kejari bekerja sendiri. Mereka lebih mengenal wilayahnya.
+> Tiga Kejari menuntut tiga pegawai cabang dalam tiga perkara kecil. Media menyebutnya "kasus tuntas". Orang yang menyetujui kredit pada pukul dua dini hari tidak pernah disebut.
+! Penanganan terpisah atas modus yang sama cenderung berhenti pada pelaku lapangan dan kehilangan gambaran jaringan.
+* [2 i-1 l+2] Ambil alih semuanya ke Kejati tanpa gelar perkara. Kejari terlalu lamban.
+> Tiga Kajari mengirim keberatan ke Jaksa Agung Muda. Berkas berpindah tangan tanpa berita acara serah terima yang rapi, dan dua saksi penting lepas di tengah jalan.
+! Pengambilalihan perlu dasar, gelar perkara, dan serah terima yang tertib agar bukti dan saksi tidak tercecer.
+
+=== 3102 | Nama-Nama yang Kukenal
+@place Kejati Nusa Karya · Ruang Analisis Data
+@time Tahun 7 · Bulan ke-6
+@bg server
+@focus Korban pencurian identitas dalam kejahatan perbankan dan perlindungan data pribadi.
+@note Sampling menunjukkan sebagian besar "debitur" tidak pernah mengajukan kredit. Daftar nama itu memuat orang-orang dari perkaramu yang lama.
+@puzzle Apa yang dimiliki Bu Mirah, Laras, Bu Ratih, dan Daeng Rusli bersama-sama?
+narrator: Maya memproyeksikan daftar debitur di dinding. Ribuan nama bergulir. Lalu ia berhenti dan memperbesar satu baris.
+maya: Sumirah. Pedagang sayur, Pasar Kembang, Waringin. Kredit dua ratus juta untuk "usaha agribisnis".
+narrator: Kamu meminta Maya menggulir lagi. Laras Saputri. Ratih Kusumawati. Udin Saprudin. Daeng Rusli dan dua puluh anggota koperasinya. Nama-nama yang kamu kenal dari ruang tunggu, ruang sidang, dan kaleng biskuit.
+ratih: (telepon) Pak Jaksa? Iya, saya ditelepon bank soal kredit dua ratus juta. Saya kira penipuan lagi. Saya tidak pernah ke Bank Karya, Pak. Saya cuma pakai DanaKilat untuk bayar listrik.
+narrator: DanaKilat. Bu Mirah memakainya untuk menerima pembayaran dari pembeli. Laras untuk cicilan ponsel. Koperasi Daeng Rusli untuk tabungan anggota.
+maya: Dan lihat ini: swafoto pengajuan kredit di Bank Karya. Bandingkan dengan foto verifikasi akun DanaKilat mereka.
+narrator: Identik. Sampai ke lipatan kerudung Bu Mirah dan cahaya lampu neon di belakang Laras.
+? Bagaimana kamu memperlakukan para "debitur" ini?
+* [10 i+3 l+1 +b_data_danakilat +debitur_korban] Mereka korban pencurian identitas. Ambil keterangan mereka sebagai saksi korban, lindungi data mereka, dan minta bank menghentikan penagihan selama penyidikan.
+> Bank Karya menghentikan penagihan dalam seminggu. Bu Mirah mengirim pesan suara lewat cucunya: "Kok saya jadi korban terus, Nak? Tapi terima kasih sudah percaya."
+! Data pribadi dilindungi UU 27/2022. Orang yang identitasnya dipakai tanpa hak adalah korban, dan penyidikan harus melindungi kepentingan mereka.
+* [5 +b_data_danakilat] Catat mereka sebagai saksi dan biarkan bank menyelesaikan urusan kreditnya sendiri.
+> Penyidikan berjalan, tetapi telepon penagihan tetap datang ke rumah-rumah korban setiap pagi.
+! Saksi korban berhak atas perlindungan dari dampak lanjutan kejahatan, termasuk penagihan atas utang yang tidak pernah mereka buat.
+* [0 i-8 END:debitur_dikorbankan] Ribuan orang ini menikmati kredit. Tetapkan sampel debitur sebagai tersangka agar ada efek jera.
+> Bu Mirah, Laras, dan empat puluh orang lain diperiksa sebagai tersangka. Nadia menulis judul yang tidak akan pernah kamu lupakan: "Jaksa yang Dulu Membela Kini Menuduh".
+! Menetapkan korban pencurian identitas sebagai tersangka adalah kesalahan fatal. Penyidikan harus menemukan siapa yang sebenarnya mengajukan dan menikmati kredit.
+
+=== 3103 | Mesin yang Menyetujui
+@place Bank Karya · Kantor Pusat · Divisi Kredit
+@time Tahun 7 · Bulan ke-7
+@bg hq
+@focus Pertanggungjawaban direksi dan korporasi mitra; pemblokiran dan penelusuran aliran dana.
+@note Persetujuan kredit dijalankan otomatis lewat API "SKOR" milik PT Kilat Data Nusantara. Dana kredit disapu ke Koperasi Tunas Sejahtera dalam hitungan jam.
+narrator: Divisi Kredit Bank Karya sunyi. Deretan meja analis kredit kosong; sebagian masih menyimpan bingkai foto pemiliknya yang sudah dipindahtugaskan dua tahun lalu.
+ferdinand: Kami efisien, Pak Aspidsus. Mitra penyalur menyaring calon debitur dengan algoritme. Kami tinggal menyetujui. Tiga ribu empat ratus kredit dalam enam bulan. Itu prestasi.
+narrator: Log sistem menunjukkan Ferdinand menyetujui sembilan ratus kredit dalam satu malam, satu klik setiap empat detik.
+danakilat: Bram Sasongko, Direktur Kepatuhan Kilat Data. Kita pernah bertemu di Waringin. Algoritme SKOR kami hanya memberi rekomendasi. Keputusan kredit sepenuhnya tanggung jawab bank.
+ratna: (konferensi video) Saya ikuti uangnya. Dari rekening tiga ribu empat ratus debitur, dana disapu dalam hitungan jam ke satu rekening: Koperasi Tunas Sejahtera. Dari sana ke dua ratus empat belas entitas lain. Polanya seperti akar.
+narrator: Tunas. Kata yang dibisikkan Wibisono di ruang pemeriksaan Tanjung Sela. Kata yang ditulis di map dengan kolom pemesan dikosongkan.
+? Apa langkah penyidikanmu?
+* [10 i+2 l+2 t+5 +b_api_skor +b_tunas_koperasi +tunas_diblokir ->3151] Tingkatkan ke penyidikan, blokir rekening Koperasi Tunas dan entitas turunannya, dan segera amankan data server Kilat Data sebelum dihapus.
+> Surat pemblokiran dikirim pukul sembilan malam. Pukul sepuluh, Maya menerima kabar dari sumber di gedung Kilat Data: tim TI mereka diminta lembur malam ini.
+! Pemblokiran rekening dan pengamanan data elektronik dilakukan dengan prosedur sah. Dalam kejahatan berbasis data, kecepatan mengamankan server menentukan ada tidaknya bukti.
+* [5 +b_api_skor +b_tunas_koperasi] Tetapkan Ferdinand tersangka. Ia yang menyetujui semua kredit.
+> Ferdinand ditahan. Kilat Data mengeluarkan siaran pers: "Kami turut prihatin atas pelanggaran prosedur oleh oknum bank."
+! Pejabat yang menyetujui kredit tanpa analisis bertanggung jawab, tetapi pihak yang merancang skema dan menikmati dana juga harus ditelusuri.
+* [2] Minta OJK memeriksa Bank Karya lebih dulu. Ini urusan prudensial perbankan.
+> OJK menjadwalkan pemeriksaan. Rekening Koperasi Tunas kosong sebelum jadwal itu tiba.
+! Pengawasan perbankan oleh OJK penting, tetapi indikasi korupsi dan pencucian uang memerlukan tindakan penegak hukum yang cepat.
+
+=== 3151 | Ruang Server Lantai Basemen
+@branch 3103
+@next 3104
+@place Gedung Kilat Data Nusantara · Ruang Server
+@time Tahun 7 · Bulan ke-7 · 23.50
+@bg server
+@focus Penyitaan bukti elektronik di pusat data: pencitraan forensik dan izin pengadilan.
+@note Tim TI Kilat Data diperintahkan menghapus log dan basis data. Penyitaan pusat data harus cepat tetapi tetap sah.
+narrator: Lampu ruang server berkedip biru. Udara dingin menusuk sampai ke tulang. Tiga teknisi Kilat Data berdiri kaku di depan rak, satu masih memegang laptop yang terhubung ke konsol.
+narrator: Di layar laptop: perintah penghapusan berjalan. 37 persen. 38 persen.
+maya: Penetapan izin penyitaan dari pengadilan sudah keluar sejam lalu. Kita sah di sini.
+? Penghapusan berjalan. Apa yang kamu minta tim lakukan?
+* [10 i+2 +b_server_kilat +server_diamankan] Minta ahli forensik digital penyidik segera menghentikan proses dengan cara yang terdokumentasi, membuat citra forensik setiap disk, dan mencatat nilai hash di depan saksi.
+> Proses dihentikan di 41 persen. Citra forensik dibuat semalaman. Di salah satu disk, folder berlabel KNP-SEA: data jutaan pengguna dikirim setiap minggu ke "Meridian Analytics, Singapura".
+! Penyitaan bukti elektronik dilakukan oleh penyidik dengan izin pengadilan. Pencitraan forensik dan nilai hash menjaga keaslian data untuk persidangan.
+* [4 t+3] Cabut semua kabel listrik server sekarang.
+> Server mati mendadak. Sebagian data selamat, sebagian rusak karena basis data terputus di tengah penulisan.
+! Mematikan sistem secara paksa dapat merusak data. Penanganan bukti elektronik memerlukan keahlian agar data tetap utuh.
+
+@@NODE meridian_analytics | Meridian Analytics | 6 | Penerima data pengguna DanaKilat | ?b_server_kilat
+@@LINK meridian_analytics | meridian | Bagian dari grup Meridian | ?b_server_kilat
+
+=== 3104 | Direktur yang Menangis
+@place Kejati Nusa Karya · Ruang Pemeriksaan
+@time Tahun 7 · Bulan ke-8
+@bg office
+@focus Saksi pelaku yang bekerja sama dan pembuktian peran pejabat yang tidak menandatangani apa pun.
+@note Ferdinand bersedia bicara. Ia menyebut tekanan dari Komisaris Utama Rudy Atmaja, adik Gubernur, yang menentukan mitra penyalur dan mengawasi aliran dana.
+narrator: Ferdinand melepas kacamatanya dan mengusap mata dengan punggung tangan. Kemeja putihnya kusut, berbeda dengan dua bulan lalu.
+ferdinand: Saya tidak pernah memilih Kilat Data. Komisaris Utama yang memilih. Pak Rudy datang ke rapat direksi dengan memo. Satu halaman. "Mitra penyalur sudah ditentukan. Jangan dipersulit."
+ferdinand: Saya tahu kredit itu kosong. Tapi kalau saya menolak, saya diganti. Direktur sebelum saya menolak, dan sekarang dia mengurus kebun sawit di kampungnya.
+maya: Rudy tidak menandatangani satu kredit pun. Di atas kertas, dia bersih.
+narrator: Ferdinand mengeluarkan amplop dari saku. Salinan memo itu, dengan paraf Rudy di pojok kanan bawah, dan cap "SANGAT RAHASIA".
+? Bagaimana kamu menyikapi Ferdinand dan memo itu?
+* [10 i+2 l+1 t+5 +b_memo_rudy +ferdinand_jc] Proses Ferdinand sebagai tersangka yang dapat menjadi saksi pelaku bekerja sama; sita memo asli dari arsip direksi; periksa Rudy sebagai tersangka berdasarkan memo, aliran dana, dan keterangan direksi lain.
+> Memo asli ditemukan di brankas sekretariat direksi, lengkap dengan nomor agenda. Rudy datang ke pemeriksaan dengan senyum, lalu pulang dengan rompi tahanan.
+! Pejabat yang tidak menandatangani dokumen tetap dapat dimintai pertanggungjawaban bila terbukti menggerakkan, menyuruh, atau turut serta dalam tindak pidana.
+* [5 +b_memo_rudy] Terima salinan memo dan periksa Rudy sebagai saksi dulu.
+> Rudy memberi keterangan sebagai saksi selama tiga jam dan menyebut memo itu "arahan kebijakan umum". Malamnya, arsip direksi direnovasi.
+! Salinan dokumen perlu dikuatkan dengan aslinya. Pemeriksaan sebagai saksi tanpa mengamankan bukti dapat membuka peluang penghilangan dokumen.
+* [1 i-2] Ferdinand mencari kambing hitam. Abaikan memo itu dan tuntut dia sebagai pelaku tunggal.
+> Ferdinand divonis berat. Ia berhenti bicara sejak hari itu. Di seberang jalan, Rudy Atmaja dilantik menjadi komisaris di BUMD lain.
+! Mengabaikan bukti tentang pelaku lain hanya karena diserahkan tersangka membuat pelaku utama lolos.
+
+=== 3105 | Nama yang Dipulihkan
+@place Pasar Kembang · Waringin
+@time Tahun 7 · Bulan ke-11
+@bg market
+@focus Pemulihan korban dan aset dalam perkara korupsi berbasis data.
+@note Putusan perkara Bank Karya menyatakan ribuan kredit fiktif. Korban pencurian identitas perlu nama mereka dibersihkan dari catatan kredit, dan aset yang disita dikembalikan ke kas daerah.
+narrator: Pasar Kembang tidak banyak berubah. Timbangan di setiap lapak bertempel stiker "Sudah Ditera". Bu Mirah lebih bungkuk, tetapi suaranya masih bisa menghentikan anak-anak berlari di lorong.
+mirah: Nak Jaksa! Sudah jadi orang penting, katanya. Tapi masih ke pasar. Itu baru penting.
+mirah: Cucu saya mau kredit motor, ditolak karena nama Nenek masuk daftar hitam bank. Gara-gara utang yang Nenek tidak pernah buat.
+narrator [?debitur_korban]: Kamu sudah mengirim surat kepada Bank Karya dan otoritas jasa keuangan dengan lampiran putusan. Tetapi surat dan kenyataan sering berjalan dengan kecepatan berbeda.
+? Bagaimana kamu memastikan korban benar-benar pulih?
+* [10 i+2 l+2 +korban_dipulihkan] Pastikan putusan memerintahkan kredit fiktif dihapus dan catatan kredit korban dibersihkan; kawal pelaksanaannya dengan bank dan otoritas, termasuk saluran pengaduan bagi korban yang belum tercatat.
+> Enam minggu kemudian, cucu Bu Mirah mengirim foto motor bekasnya. Di jok belakang, Bu Mirah duduk menyamping dengan kantong cabai.
+! Pemulihan korban termasuk pemulihan hak-hak yang terdampak kejahatan. Pelaksanaan putusan perlu dikawal agar benar-benar dirasakan korban.
+* [5 +korban_dipulihkan] Kirim salinan putusan kepada bank dan biarkan bank memprosesnya.
+> Bank memproses pelan-pelan. Sebagian korban baru pulih setahun kemudian; sebagian lagi menyerah mengurusnya.
+! Pelaksanaan putusan yang menyangkut ribuan korban memerlukan pengawalan aktif agar tidak berhenti di atas kertas.
+? Endah memanggilmu ke ruangannya sore itu.
+* [10 i+1 l+1 +endah_dipercaya] Laporkan semua temuan, termasuk folder KNP-SEA, Meridian Analytics, dan pola Jaringan Tunas, lengkap dengan catatan apa yang belum terbukti.
+> Endah membaca diam-diam. Lalu ia menulis satu kata di sampul map dengan pena, dan menunjukkannya kepadamu: "KNP = Kanopi?" Ia merobek kertas itu dan memasukkannya ke penghancur.
+! Pelaporan berjenjang yang jujur, termasuk tentang apa yang belum terbukti, membantu pimpinan mengambil keputusan yang tepat.
+* [5] Laporkan hasil perkara saja. Dugaan soal Meridian belum matang.
+> Endah mengangguk. "Bagus. Selesai." Tetapi ia menatapmu sedikit terlalu lama, seperti menunggu kalimat lain.
+! Memilah informasi yang belum matang itu wajar, tetapi pimpinan perlu tahu arah dugaan yang sedang berkembang.
+
+// ---------------------------------------------------------------------
+@@ACT 12 | Tenda yang Tak Pernah Tiba | Bencana, yayasan istri gubernur, dan tuntutan yang diteriakkan massa | Asisten Tindak Pidana Khusus · Jaksa Utama Pratama · Kejati Nusa Karya
+@promote Kenaikan pangkat: Jaksa Madya menjadi Jaksa Utama Pratama. Jabatanmu tetap Aspidsus Nusa Karya. Perkara berikutnya akan menguji apakah pangkat baru membuatmu lebih berani atau lebih berhati-hati.
+@jenjang aspidsus
+// ---------------------------------------------------------------------
+
+@@CLUE b_foto_tiara | Foto relawan | Foto bertanggal dari relawan: tidak satu pun truk tenda tiba di posko selama 23 hari pertama.
+@@CLUE b_truk_gps | Truk yang tak pernah berangkat | Data GPS truk pengangkut menunjukkan truk "pengiriman tenda" tidak pernah keluar dari Bandar Karya saat jalan ke Lembah Hijau terputus longsor.
+@@CLUE b_tenda_dijual | Tenda yang dijual lagi | Tenda bantuan ditemukan di gudang distributor, labelnya diganti dan dijual ke proyek perkemahan swasta.
+@@CLUE b_yayasan_tunas | Yayasan dan Tunas | Pengadaan Yayasan Kasih Bunda dikerjakan oleh CV Tunas Logistik, salah satu dari 214 entitas Jaringan Tunas.
+
+@@NODE melinda | Yayasan Kasih Bunda | 3 | Penyalur dana bencana, diketuai istri Gubernur | ?b_yayasan_tunas|b_tenda_dijual
+@@NODE gubernur | Gubernur Surya Atmaja | 3 | Kepala daerah Nusa Karya | ?b_yayasan_tunas
+@@LINK melinda | tunas | Pengadaan lewat CV Tunas Logistik | ?b_yayasan_tunas
+@@LINK gubernur | melinda | Suami ketua yayasan; menetapkan yayasan sebagai penyalur | ?b_yayasan_tunas
+@@LINK gubernur | rudy | Kakak kandung | ?b_memo_rudy
+
+=== 3201 | Lembah Hijau
+@place Kabupaten Lembah Hijau · Posko Pengungsian Lapangan Bola
+@time Tahun 8 · Bulan ke-2
+@bg crisis
+@focus Pengamanan bukti dalam situasi bencana tanpa mengganggu penanganan darurat.
+@note Banjir bandang dan longsor menewaskan 140 orang. Dana tanggap darurat Rp180 miliar disalurkan untuk tenda dan logistik, sebagian melalui Yayasan Kasih Bunda Nusantara. Tiga minggu kemudian, pengungsi masih tidur di bawah terpal.
+narrator: Lapangan bola itu kini lautan terpal biru dan lumpur. Bau pakaian basah, asap kayu, dan obat antiseptik. Anak-anak batuk bersahutan seperti paduan suara yang salah nada.
+tiara: Tiara, relawan. Saya foto setiap truk yang masuk. Dua puluh tiga hari, Pak. Tidak satu pun truk tenda. Yang datang cuma spanduk Yayasan Kasih Bunda, dua kali, waktu ada kamera.
+narrator: Di tenda medis darurat, seorang ibu duduk memeluk selimut kosong. Petugas kesehatan berbisik: tujuh anak meninggal karena radang paru di posko ini.
+nadia: Kita bertemu lagi. Saya sekarang di media nasional. Saya sudah dua minggu di sini. Semua orang tahu tendanya tidak datang. Tidak ada yang tahu ke mana tendanya pergi.
+melinda: (di layar ponsel Nadia, konferensi pers) Yayasan kami sudah menyalurkan seribu dua ratus tenda. Mungkin ada kendala distribusi di lapangan. Kami terus memantau dengan cinta.
+? Apa langkah pertamamu di Lembah Hijau?
+* [10 i+2 l+2 +b_foto_tiara +bencana_disidik] Amankan dokumen pengadaan dan tanda terima, minta foto-foto Tiara secara sah dengan metadata utuh, dan koordinasikan agar penyelidikan tidak menghambat distribusi bantuan darurat.
+> Tiara menyerahkan kartu memori kameranya dengan berita acara. Kamu juga meminta Pemda segera mendatangkan tenda dari stok darurat provinsi, dan untuk sekali itu, birokrasi bergerak cepat.
+! Penegakan hukum dalam bencana harus cepat tanpa menghambat penyelamatan korban. Bukti digital dengan metadata asli sangat bernilai untuk membuktikan waktu dan tempat.
+* [5 l+1 +b_foto_tiara] Fokus membantu pengungsi dulu. Penyelidikan bisa menunggu setelah masa darurat.
+> Kamu membantu mendirikan tenda darurat dari Kejati. Sementara itu, di Bandar Karya, mesin penghancur kertas di sebuah kantor yayasan bekerja lembur.
+! Empati penting, tetapi dokumen pengadaan rawan dihilangkan. Pengamanan bukti dapat berjalan bersamaan dengan bantuan kemanusiaan.
+* [2 t+5] Gelar konferensi pers di posko dan umumkan bahwa korupsi dana bencana akan dituntut hukuman mati.
+> Kerumunan bersorak. Video itu viral. Tiga hari kemudian, pengacara yayasan mengutip pernyataanmu sebagai bukti bahwa jaksa sudah menghakimi sebelum menyelidiki.
+! Penegak hukum tidak menjanjikan jenis pidana sebelum perkara diperiksa. Pernyataan prematur merusak asas praduga tak bersalah.
+? Sebelum kamu pergi, Tiara berbisik: sejak kemarin dua lelaki berompi oranye yayasan terus mengamati tendanya.
+* [10 i+1 l+1 ->3251] Catat ciri mereka, tinggalkan nomormu, dan minta Tiara langsung menelepon bila didekati; beri tahu polsek setempat.
+> Tiara menyimpan nomormu di bawah nama "Om Sayur", supaya tidak ada yang curiga. Kamu kembali ke mobil dengan perasaan tidak enak.
+! Saksi yang menyerahkan bukti penting perlu diperhatikan keselamatannya sejak awal, bukan setelah ada ancaman.
+* [4] Bilang kepada Tiara bahwa rompi oranye itu mungkin memang relawan yayasan. Jangan berprasangka.
+> Tiara mengangguk ragu. Malam itu, dua lelaki berompi oranye mendatangi tendanya.
+! Mengabaikan tanda-tanda intimidasi terhadap saksi dapat berujung pada ancaman yang lebih serius.
+
+=== 3202 | Truk yang Tak Pernah Berangkat
+@place Bandar Karya · Kawasan Pergudangan Sungai Lima
+@time Tahun 8 · Bulan ke-3
+@bg archive
+@focus Menguji dokumen serah terima dengan data independen.
+@note Agus Salimin, Kalak BPBD Lembah Hijau, menandatangani tanda terima 1.200 tenda pada hari ke-4 bencana. Jalan ke Lembah Hijau saat itu terputus longsor selama sembilan hari.
+@puzzle Bagaimana 1.200 tenda tiba di lembah yang jalannya tertutup longsor?
+narrator: Gudang Sungai Lima berbau karet dan kardus lembap. Penyidik membuka pintu gudang ketiga. Tumpukan tenda pleton masih terbungkus plastik, labelnya dicopot setengah.
+agus: Saya tanda tangan tanda terima di kantor provinsi, Pak. Mereka bilang truk sudah berangkat. Saya percaya. Waktu itu saya sedang menggali jenazah dengan tangan.
+maya: Tanda terima bertanggal hari keempat. Data GPS truk pengangkut yang kami minta dari perusahaan ekspedisi: hari keempat sampai ketiga belas, truk-truk itu tidak pernah keluar dari Bandar Karya. Jalan ke Lembah Hijau baru dibuka hari ketiga belas.
+narrator: Di lantai gudang, kardus berisi stiker baru: "Tenda Perkemahan Premium. Cocok untuk Outbound Perusahaan." Di sebelahnya, faktur penjualan ke sebuah resor di pegunungan.
+? Apa simpulanmu dan langkah berikutnya?
+* [10 i+2 t+5 +b_truk_gps +b_tenda_dijual +gudang_disita] Tanda terima itu fiktif: barang tidak pernah dikirim dan sebagian dijual kembali. Sita tenda dan faktur, tetapkan penyedia sebagai tersangka, dan nilai peran Agus berdasarkan bukti, bukan tanda tangannya saja.
+> Tenda-tenda itu disita lalu, atas penetapan pengadilan, segera dimanfaatkan untuk pengungsi yang masih bertahan. Penyediannya ternyata CV Tunas Logistik.
+! Benda sitaan yang dibutuhkan untuk kepentingan mendesak dapat dimanfaatkan berdasarkan ketentuan dan penetapan yang berwenang. Bukti independen seperti GPS menguji kebenaran dokumen.
+* [5 +b_truk_gps] Agus yang menandatangani. Tetapkan dia tersangka utama.
+> Agus ditahan. Ia menangis di ruang pemeriksaan, masih dengan lumpur kering di sela kukunya.
+! Penanda tangan dokumen fiktif dapat bertanggung jawab, tetapi bukti juga harus diarahkan kepada pihak yang merancang dan menikmati hasilnya.
+* [2 i-1] Gudang ini milik swasta. Tunggu laporan audit BPK sebelum bertindak.
+> Ketika laporan audit terbit empat bulan kemudian, gudang Sungai Lima sudah kosong dan disewa perusahaan lain.
+! Audit penting untuk menghitung kerugian, tetapi barang bukti yang terlihat jelas perlu segera diamankan.
+
+=== 3203 | Rompi Oranye yang Tak Pernah Kotor
+@place Rumah Dinas Gubernur · Pendopo
+@time Tahun 8 · Bulan ke-4
+@bg palace
+@focus Memeriksa pihak berpengaruh sebagai saksi, tekanan politik, dan independensi.
+@note Yayasan Kasih Bunda Nusantara ditunjuk melalui keputusan Gubernur sebagai mitra penyalur. Pengadaannya dikerjakan CV Tunas Logistik. Ketua yayasan, Ny. Melinda Atmaja, dipanggil sebagai saksi.
+narrator: Pendopo rumah dinas gubernur berlantai marmer dingin dengan gamelan yang tidak pernah dimainkan. Ny. Melinda duduk dengan kebaya hijau dan rompi oranye yayasan yang tersampir di bahu, sangat bersih.
+melinda: Saya ketua kehormatan, Pak. Saya tidak mengurus pengadaan. Saya mengurus doa dan semangat. Pengadaan diurus bendahara dan mitra profesional kami.
+gubernur: Pak Aspidsus. Surya Atmaja. Saya hanya ingin menyampaikan, proses hukum silakan berjalan. Tapi jangan sampai menghambat pemulihan bencana. Investor sedang menilai stabilitas kita. Saya sudah bicara dengan Kajati, tentu.
+narrator: Ia menyebut "Kajati" seolah Endah adalah stafnya. Di dinding, foto Gubernur bersalaman dengan seorang lelaki berkemeja batik. Baskara Wiratama.
+endah: (pesan singkat) Gubernur menelepon saya. Saya bilang perkara berjalan sesuai bukti. Kamu jalan terus. Saya di belakangmu.
+? Bagaimana kamu memeriksa Ny. Melinda?
+* [10 i+2 +b_yayasan_tunas +melinda_diperiksa] Periksa sebagai saksi secara resmi di kantor Kejati, bukan di pendopo; tanyakan fakta penunjukan mitra, rekening yayasan, dan hubungan dengan CV Tunas Logistik.
+> Ny. Melinda datang ke Kejati dengan rombongan, lalu masuk ruang pemeriksaan sendirian. Ketika ditanya siapa yang memilih CV Tunas Logistik, ia menjawab, "Teman suami saya merekomendasikan. Pak Wibisono, notaris."
+! Saksi diperiksa sesuai prosedur dan di tempat yang menjamin kemandirian pemeriksaan. Kedudukan sosial tidak mengubah kewajiban memberi keterangan.
+* [4 l+1] Periksa di pendopo sesuai permintaan protokol Gubernur, supaya cepat dan tidak gaduh.
+> Pemeriksaan berlangsung sambil makan siang. Ny. Melinda menjawab setiap pertanyaan dengan senyum dan kalimat yang sudah disiapkan ajudannya.
+! Pemeriksaan di tempat yang dikendalikan pihak berpengaruh dapat mengurangi kemandirian keterangan saksi.
+* [0 i-10 END:tenda_kosong] Gubernur benar soal stabilitas. Hentikan penyelidikan sampai pemulihan bencana selesai.
+> Penyelidikan dihentikan "sementara". Sementara itu menjadi selamanya. Tujuh anak di posko Lembah Hijau tidak pernah mendapatkan namanya di berkas siapa pun.
+! Menghentikan perkara karena tekanan politik melanggar independensi kejaksaan dan mengkhianati korban.
+
+=== 3251 | Ancaman di Posko
+@branch 3201
+@next 3202
+@place Posko Pengungsian Lembah Hijau
+@time Tahun 8 · Bulan ke-2 · Malam
+@bg crisis
+@focus Perlindungan saksi dan pelapor dalam situasi rentan.
+@note Setelah menyerahkan kartu memori, Tiara diancam dua lelaki yang mengaku relawan yayasan. Ponselnya dirampas, tetapi salinan foto sudah ada di penyidik.
+narrator: Tiara menelepon pukul sepuluh malam dengan suara berbisik. Dua lelaki berompi oranye mendatangi tendanya, merampas ponselnya, dan berkata ia "tidak lagi diterima sebagai relawan".
+tiara: Mereka bilang tahu alamat ibu saya di kota. Pak, saya tidak takut untuk diri saya. Tapi ibu saya tinggal sendirian.
+? Apa yang kamu lakukan?
+* [10 i+2 l+1 +tiara_dilindungi] Minta kepolisian setempat mengamankan Tiara dan ibunya malam ini, bantu ajukan perlindungan ke LPSK, dan laporkan pengancaman sebagai tindak pidana tersendiri.
+> Patroli polisi tiba sebelum tengah malam. Seminggu kemudian, LPSK menempatkan Tiara dan ibunya di rumah aman. Dua lelaki berompi oranye ditangkap di warung kopi dekat posko.
+! Saksi dan pelapor yang terancam berhak atas perlindungan. Pengancaman terhadap saksi dapat dipidana tersendiri.
+* [4] Sarankan Tiara pulang ke kota dan berhenti menjadi relawan sementara.
+> Tiara pulang. Posko kehilangan satu-satunya relawan yang mencatat segalanya. Foto-foto berikutnya tidak pernah ada.
+! Saran untuk menghindar tidak menggantikan perlindungan resmi bagi saksi yang terancam.
+
+=== 3204 | Tuntutan yang Diteriakkan
+@place Pengadilan Tipikor Bandar Karya
+@time Tahun 8 · Bulan ke-9
+@bg court
+@focus Asas legalitas, perubahan undang-undang yang menguntungkan terdakwa, dan pemulihan bagi korban.
+@note Massa dan sebagian anggota DPRD menuntut pidana mati bagi pelaku korupsi dana bencana. Rumusan korupsi dalam KUHP baru tidak memuat pidana mati, dan status ancaman pidana mati "keadaan tertentu" dalam UU Tipikor diperdebatkan. Penuntut umum hanya menuntut pidana yang jelas diancamkan undang-undang.
+@puzzle Apa tuntutan yang paling berat sekaligus sah?
+narrator: Di luar gedung pengadilan, spanduk-spanduk merah: "HUKUM MATI KORUPTOR BENCANA!" Di dalam, Direktur CV Tunas Logistik dan bendahara Yayasan Kasih Bunda duduk berdampingan, tanpa sekali pun saling memandang.
+narrator: Anggota DPRD menelepon. Tokoh agama menelepon. Grup percakapan keluarga mengirim video massa. Semua orang punya jawaban untuk pertanyaan yang belum kamu ajukan.
+maya: Pak, kerugian negara Rp112 miliar. Tujuh anak meninggal di posko. Publik ingin darah. Tapi pasal korupsi dalam KUHP baru tidak mencantumkan pidana mati, dan ancaman "keadaan tertentu" di UU Tipikor masih diperdebatkan setelah KUHP baru berlaku.
+endah: Ingat, {nama}. Jaksa yang menuntut untuk tepuk tangan suatu hari akan menuntut untuk ditelepon.
+? Apa yang kamu tuntut?
+* [10 i+3 l+2 ?b_tenda_dijual +tuntutan_berat_sah +restitusi_bencana] Pidana penjara yang berat sesuai ancaman yang jelas berlaku, denda, uang pengganti, perampasan aset, dan pemulihan bagi korban; nyatakan di persidangan bahwa penuntut umum terikat asas legalitas.
+> Ruang sidang hening ketika kamu membacakan alasan mengapa tuntutanmu bukan pidana mati. Lalu majelis menjatuhkan pidana berat sesuai tuntutanmu. Di luar, sebagian massa mengecammu. Sebagian lagi, para orang tua dari Lembah Hijau, menunggu untuk menyalamimu.
+! Asas legalitas mengikat penuntut umum: hanya pidana yang diancamkan undang-undang yang boleh dituntut. Bila undang-undang berubah, berlaku aturan yang paling menguntungkan terdakwa. Pemulihan kerugian dan korban tetap dapat dituntut maksimal.
+* [3 t+5 +tuntutan_mati] Tuntut pidana mati. Keadaan bencana nasional cukup menjadi dasarnya, dan publik mendukung.
+> Tuntutanmu menjadi berita utama nasional. Majelis menolaknya dengan pertimbangan panjang tentang asas legalitas. Putusan banding menggunakan pertimbangan yang sama, kali ini sambil menegur penuntut umum.
+! Penuntut umum tidak boleh menuntut pidana yang dasar hukumnya tidak pasti demi tekanan publik. Tuntutan yang tidak berdasar mudah ditolak dan melemahkan wibawa penuntutan.
+* [2 i-1] Tuntut ringan saja karena terdakwa kooperatif dan sudah mengembalikan sebagian uang.
+> Terdakwa divonis lima tahun. Orang tua dari Lembah Hijau meninggalkan ruang sidang sebelum putusan selesai dibacakan.
+! Pengembalian kerugian dapat dipertimbangkan, tetapi tidak menghapus pidana dan tidak boleh membuat tuntutan tidak sebanding dengan akibat perbuatan.
+
+=== 3205 | Kunci Kotak Deposit
+@place Kejati Nusa Karya · Ruang Kepala Kejaksaan Tinggi
+@echelon Wakil Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya
+@jenjang wakajati
+@time Tahun 8 · Bulan ke-11 · 21.00
+@bg hq
+@focus Kesaksian pejabat dalam perkara besar dan kesinambungan kepemimpinan.
+@note Endah berencana memberikan keterangan di Kejaksaan Agung tentang Gubernur Surya Atmaja dan Jaringan Tunas. Kamu dilantik menjadi Wakil Kepala Kejaksaan Tinggi.
+narrator: Lampu ruang Kajati sudah setengah dimatikan. Endah berdiri di depan jendela, melihat kota yang lampunya berkedip seperti papan sirkuit raksasa.
+endah: Wakajati. Selamat. SK-nya baru turun sore ini. Saya yang mengusulkan, dan saya tidak menyesal.
+endah: Lusa saya terbang ke ibu kota. Saya akan memberi keterangan di Gedung Bundar tentang Gubernur, Bank Karya, Lembah Hijau, dan semua benang yang bermuara ke Jaringan Tunas. Saya punya bukti yang tidak ada di berkas mana pun.
+narrator: Ia meletakkan kunci kecil di telapak tanganmu. Kunci kotak deposit, dengan nomor yang diukir tangan.
+endah: Kalau saya kenapa-kenapa, buka kotak itu. Jangan sebelumnya. Dan jangan bilang siapa pun. Termasuk Dimas.
+narrator: "Termasuk Dimas." Kalimat itu menggantung lebih lama dari yang lain.
+narrator: Pulang malam itu, di bawah pintu rumah dinasmu, amplop bercap merpati. Satu baris.
+merpati: "Jangan biarkan dia naik mobil itu."
+? Apa yang kamu lakukan dengan peringatan Merpati?
+* [10 i+1 l+2 +peringatan_diteruskan] Sampaikan peringatan itu kepada Endah malam ini juga, dan usulkan pengamanan perjalanan resmi melalui kepolisian dan pengamanan internal.
+> Endah membaca foto surat itu di ponselnya. "Saya sudah menerima yang sama tadi siang. Pengamanan sudah diatur, rutenya diubah." Ia diam sebentar. "Terima kasih sudah memberi tahu. Itu lebih dari yang saya lakukan di usiamu."
+! Informasi ancaman terhadap pejabat harus segera diteruskan dan ditindaklanjuti dengan langkah pengamanan resmi.
+* [3] Simpan saja. Merpati selalu bicara dalam teka-teki, dan Endah pasti sudah tahu.
+> Kamu meletakkan surat itu di laci, di atas surat-surat merpati sebelumnya. Kamu tidur gelisah dan bermimpi tentang mobil hitam yang tidak berhenti.
+! Peringatan ancaman, sekalipun samar, sebaiknya diteruskan kepada pihak yang terancam dan aparat pengamanan.

@@ -2,170 +2,213 @@
 <html lang="id">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#161513">
-  <meta name="description" content="Visual novel edukasi JAKSA: Penjaga Keadilan — 885 bab utama, 460 cabang, dan 11 saga tentang tugas dan fungsi Kejaksaan Republik Indonesia.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0e1117">
+  <meta name="description" content="JAKSA: Penjaga Keadilan — visual novel edukasi tentang tugas dan fungsi Kejaksaan RI. Dari karcis pasar sampai konspirasi dunia: tujuh saga, cabang berlapis, dan banyak akhir.">
   <meta name="author" content="Irhas Abdul Rosyid">
   <meta name="color-scheme" content="dark">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="id_ID">
   <meta property="og:title" content="JAKSA: Penjaga Keadilan — Visual Novel Edukasi">
-  <meta property="og:description" content="Dari segel hitam di sekolah sampai warisan terakhir yang ingin mengunci masa depan peradaban. Visual novel edukasi tentang tugas dan fungsi Kejaksaan RI.">
+  <meta property="og:description" content="Mulai sebagai jaksa muda di kejaksaan negeri kecil, naik sampai Jaksa Agung, dan bongkar jaringan dari akar sampai kanopi dunia.">
   <meta name="twitter:card" content="summary">
   <title>JAKSA: Penjaga Keadilan — Visual Novel</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23161513'/%3E%3Cpath d='M32 8l2.4 6.1 6.5.5-5 4.2 1.6 6.4L32 21.6l-5.5 3.6 1.6-6.4-5-4.2 6.5-.5z' fill='%23c9aa6a'/%3E%3Cpath d='M32 30v18M22 48h20M21 34h22' stroke='%23c9aa6a' stroke-width='2.4' stroke-linecap='round'/%3E%3Cpath d='M21 34l-4 7a4 4 0 008 0zM43 34l-4 7a4 4 0 008 0z' fill='none' stroke='%23c9aa6a' stroke-width='2.2'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="vn.css?v=20261215-11">
-  <link rel="stylesheet" href="profile.css?v=20261215-11">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e1117'/%3E%3Cpath d='M32 8l2.4 6.1 6.5.5-5 4.2 1.6 6.4L32 21.6l-5.5 3.6 1.6-6.4-5-4.2 6.5-.5z' fill='%23d9b45a'/%3E%3Cpath d='M32 30v18M22 48h20M21 34h22' stroke='%23d9b45a' stroke-width='2.4' stroke-linecap='round'/%3E%3Cpath d='M21 34l-4 7a4 4 0 008 0zM43 34l-4 7a4 4 0 008 0z' fill='none' stroke='%23d9b45a' stroke-width='2.2'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="vn.css?v=20261218-15">
+  <link rel="stylesheet" href="profile.css?v=20261218-15">
 </head>
-<body data-bg="archive">
-  <div class="vn-bg" aria-hidden="true"></div>
-  <div class="vn-grain" aria-hidden="true"></div>
+<body data-bg="archive" data-screen="title">
+  <div class="backdrop" aria-hidden="true"></div>
 
-  <header class="vn-top">
-    <a class="vn-brand" href="index.html" aria-label="Kembali ke beranda">
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="JAKSA: Penjaga Keadilan — beranda">
       <svg viewBox="0 0 64 64" aria-hidden="true">
-        <path d="M32 4l24 8v18c0 14-10 24-24 30C18 54 8 44 8 30V12z" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M32 4l24 8v18c0 14-10 24-24 30C18 54 8 44 8 30V12z" fill="none" stroke="currentColor" stroke-width="2.2"/>
         <path d="M32 11l2 5.1 5.5.5-4.2 3.6 1.3 5.4L32 22.9l-4.6 2.7 1.3-5.4-4.2-3.6 5.5-.5z" fill="currentColor"/>
         <path d="M32 25v18M23 43h18M23 28h18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
         <path d="M23 28l-3.4 6.2a3.4 3.4 0 006.8 0zM41 28l-3.4 6.2a3.4 3.4 0 006.8 0z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
       </svg>
-      <span><small>Kejaksaan Republik Indonesia</small><strong>JAKSA <em>Visual Novel</em></strong></span>
+      <span><small>Visual Novel Edukasi</small><strong>JAKSA</strong></span>
     </a>
-    <div class="vn-top-actions">
-      <button class="vn-icon" id="vn-sound" type="button" aria-pressed="true" aria-label="Matikan suara" title="Suara">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h3l5 4V5L7 9z"/><path d="M16 8.5a5 5 0 010 7M18.5 6a8.5 8.5 0 010 12"/></svg>
+    <div class="topbar-actions">
+      <button class="icon-btn" id="btn-sound" type="button" aria-pressed="true" aria-label="Matikan suara" title="Suara">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h3l5 4V5L7 9z"/><path class="wave" d="M16 8.5a5 5 0 010 7M18.5 6a8.5 8.5 0 010 12"/><path class="mute" d="M16 9l5 6M21 9l-5 6"/></svg>
       </button>
-      <span class="vn-exp">Cerita Interaktif</span>
-      <a class="vn-back" href="classic.html">Mode Klasik</a>
+      <a class="link-btn" href="classic.html">Mode Klasik</a>
     </div>
   </header>
 
-  <main id="vn-root">
-    <section id="vn-title" class="vn-screen is-active">
-      <div class="vn-title-card">
-        <p class="vn-kicker">Visual Novel · Cerita Interaktif</p>
-        <h1>JAKSA<br><em>Penjaga Keadilan</em></h1>
-        <p class="vn-title-lede" id="vn-title-lede"></p>
-        <div class="vn-title-actions">
-          <button class="vn-btn vn-btn-gold" id="vn-start" type="button">Mulai Bab 1</button>
-          <button class="vn-btn vn-btn-ghost" id="vn-continue" type="button" hidden>Lanjutkan</button>
-          <a class="vn-btn vn-btn-ghost" href="classic.html">Mode Klasik</a>
+  <main id="app">
+    <!-- ===================== LAYAR JUDUL ===================== -->
+    <section id="screen-title" class="screen is-active" aria-labelledby="title-heading">
+      <div class="title-copy">
+        <p class="eyebrow">Kejaksaan · Cerita Interaktif · Fiksi Edukasi</p>
+        <h1 id="title-heading">JAKSA<em>Penjaga Keadilan</em></h1>
+        <p class="title-lede" id="title-lede"></p>
+        <div class="title-actions">
+          <button class="btn btn-gold btn-big" id="btn-resume" type="button" hidden>Lanjutkan</button>
+          <button class="btn btn-big" id="btn-start" type="button">Mulai Cerita Baru<small>Saga I · Akar Serabut</small></button>
+          <button class="btn" id="btn-sagas" type="button">Pilih Saga</button>
+          <button class="btn" id="btn-endings" type="button">Koleksi Akhir</button>
         </div>
         <div class="jaksa-profile-slot" id="vn-profile-slot"></div>
-        <p class="vn-autosave-note">Progres tersimpan otomatis di profil aktif pada perangkat ini. Tutup kapan saja, lalu pilih <strong>Lanjutkan</strong> saat kembali.</p>
-        <p class="vn-meta">885 bab utama · 460 cabang · 1528 keputusan · 80 akta · 11 saga · pilihan diacak · ±8.000 menit</p>
-        <p class="vn-credit">Dibuat oleh <strong>Irhas Abdul Rosyid</strong></p>
+        <p class="title-stats" id="title-stats"></p>
+        <p class="title-note">Progres tersimpan otomatis per profil di perangkat ini. Pilihan diacak setiap keputusan. Tekan <kbd>B</kbd> untuk Papan Bukti, <kbd>P</kbd> untuk Pohon Perkara.</p>
       </div>
-      <aside class="vn-title-art" aria-hidden="true">
-        <article class="vn-dossier">
-          <p>Kejaksaan Negeri Nusa Karya · Berkas 700</p>
-          <h2>Segel Hitam</h2>
-          <p class="vn-dossier-sub">Berkas pertama dari jaringan Ariadne</p>
-          <dl>
-            <div><dt>Peran</dt><dd>Ajun Jaksa</dd></div>
-            <div><dt>Bab</dt><dd>885 bab utama</dd></div>
-            <div><dt>Pilihan</dt><dd>1528 keputusan</dd></div>
-            <div><dt>Penilaian</dt><dd>Poin &amp; integritas</dd></div>
-          </dl>
-          <div class="vn-dossier-stamp">Perlu Ditelaah</div>
-        </article>
+      <aside class="title-tree" aria-label="Tujuh saga dari akar sampai benih">
+        <p class="tree-caption">Dari akar ke kanopi</p>
+        <ol class="saga-tree" id="saga-tree"></ol>
+        <p class="tree-root">Setiap perkara besar tumbuh dari perkara kecil yang dibiarkan.</p>
       </aside>
     </section>
 
-    <section id="vn-game" class="vn-screen">
-      <div class="vn-hud">
-        <div class="vn-hud-chapter">
-          <span id="vn-chapter-label">Bab 01</span>
-          <strong id="vn-chapter-title">Laporan yang Terlalu Rapi</strong>
-          <div class="vn-rank-line">
-            <span class="vn-rank-badge" id="vn-rank-badge" aria-hidden="true"></span>
-            <em id="vn-rank">Jabatan: Ajun Jaksa · Kejaksaan Negeri Nusa Karya</em>
+    <!-- ===================== LAYAR PERMAINAN ===================== -->
+    <section id="screen-game" class="screen" aria-label="Permainan">
+      <div class="game">
+        <div class="game-main">
+          <div class="hud">
+            <div class="hud-text">
+              <p class="hud-kicker" id="hud-kicker">Saga I</p>
+              <h2 class="hud-title" id="hud-title">—</h2>
+            </div>
+            <div class="hud-progress" id="hud-progress" aria-hidden="true"></div>
           </div>
+
+          <div class="stage" id="stage" tabindex="0" role="button" aria-label="Lanjutkan dialog">
+            <div class="scene" aria-hidden="true">
+              <div class="scene-art" id="scene-art"></div>
+              <p class="scene-caption" id="scene-caption"></p>
+            </div>
+            <figure class="portrait" id="portrait" aria-hidden="true"></figure>
+            <span class="portrait-name" id="portrait-name" aria-hidden="true"></span>
+            <div class="dialogue-box">
+              <div class="nameplate" id="nameplate"><span>Narasi</span></div>
+              <p class="speaker-intro" id="speaker-intro" hidden></p>
+              <p class="dialogue" id="dialogue" aria-live="polite"></p>
+              <span class="continue-hint" id="continue-hint">Ketuk untuk lanjut ▸</span>
+            </div>
+          </div>
+
+          <div class="panel choice" id="choice" hidden></div>
+          <div class="panel outcome" id="outcome" hidden></div>
+          <div class="chapter-wrap" id="chapter" hidden></div>
         </div>
-        <div class="vn-dots" id="vn-dots" aria-label="Progres bab"></div>
-        <div class="vn-hud-side">
-          <div class="vn-hud-stats">
-            <span>Poin <strong id="vn-score">0</strong></span>
-            <span>Integritas <strong id="vn-integrity">60</strong></span>
-            <span>Kepemimpinan <strong id="vn-leadership">50</strong></span>
+
+        <aside class="game-side" aria-label="Status jaksa">
+          <section class="id-card">
+            <div class="id-badge" id="card-badge"></div>
+            <div class="id-text">
+              <p class="id-label">Kartu Jaksa</p>
+              <strong id="card-name">—</strong>
+              <span id="card-rank">—</span>
+              <em><span id="card-pangkat"></span> · <span id="card-unit"></span></em>
+            </div>
+          </section>
+          <section class="meters" aria-label="Statistik">
+            <div class="meter integrity"><span>Integritas</span><b id="v-integrity">60</b><i id="m-integrity"></i></div>
+            <div class="meter leadership"><span>Kepemimpinan</span><b id="v-leadership">50</b><i id="m-leadership"></i></div>
+            <div class="meter threat"><span>Ancaman</span><b id="v-threat">10</b><i id="m-threat"></i></div>
+          </section>
+          <section class="counters">
+            <span>Poin<b id="v-score">0</b></span>
+            <span>Bukti<b id="v-clues">0</b></span>
+            <span>Benang<b id="v-threads">0</b></span>
+          </section>
+          <nav class="side-tools" id="side-tools" aria-label="Berkas">
+            <button type="button" data-open="clues">Papan Bukti</button>
+            <button type="button" data-open="tree">Pohon Perkara</button>
+            <button type="button" data-open="notes">Berkas</button>
+            <button type="button" data-open="career">Karier</button>
+            <button type="button" data-open="cast">Tokoh</button>
+            <button type="button" data-open="glossary">Glosarium</button>
+            <button type="button" data-open="log">Riwayat</button>
+          </nav>
+          <div class="side-actions">
+            <button class="tool" id="btn-auto" type="button" aria-pressed="false">Auto</button>
+            <button class="tool" id="btn-save" type="button">Simpan</button>
+            <button class="tool" id="btn-exit" type="button">Jeda</button>
           </div>
-          <div class="vn-hud-tools">
-            <button class="vn-tool" id="vn-codex-btn" type="button">Berkas</button>
-            <button class="vn-tool" id="vn-log-btn" type="button">Riwayat</button>
-            <button class="vn-tool" id="vn-save-btn" type="button">Simpan</button>
-            <button class="vn-tool" id="vn-exit-btn" type="button">Keluar</button>
-            <button class="vn-tool" id="vn-auto-btn" type="button" aria-pressed="false">Auto</button>
-          </div>
-        </div>
+        </aside>
       </div>
-
-      <div class="vn-stage" id="vn-stage" tabindex="0" role="button" aria-label="Lanjutkan dialog">
-        <div class="vn-portrait" id="vn-portrait">
-          <span class="vn-initials">§</span>
-          <span class="vn-portrait-role">Berkas Perkara</span>
-        </div>
-        <div class="vn-dialogue-wrap">
-          <div class="vn-nameplate" id="vn-nameplate">Narasi</div>
-          <div class="vn-speaker-intro" id="vn-speaker-intro" hidden></div>
-          <div class="vn-dialogue" id="vn-dialogue" aria-live="polite"></div>
-          <div class="vn-continue" id="vn-continue-hint">Klik untuk lanjut</div>
-        </div>
-      </div>
-
-      <div class="vn-choice" id="vn-choice" hidden></div>
-      <div class="vn-outcome" id="vn-outcome" hidden></div>
-
-      <div class="vn-chapter" id="vn-chapter" hidden></div>
-
-      <button class="vn-quick-save" id="vn-quick-save" type="button" aria-haspopup="dialog">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14M16 5v14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <button class="quick-exit" id="btn-quick-exit" type="button" aria-haspopup="dialog">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
         <span>Simpan &amp; Keluar</span>
       </button>
-
-      <div class="vn-pause" id="vn-pause" hidden>
-        <div class="vn-pause-card" id="vn-pause-card" role="dialog" aria-modal="true" aria-labelledby="vn-pause-title" tabindex="-1">
-          <p class="vn-kicker">Jeda Berkas</p>
-          <h2 id="vn-pause-title">Progresmu aman</h2>
-          <p class="vn-pause-copy" id="vn-pause-copy">Progres tersimpan otomatis di perangkat ini.</p>
-          <div class="vn-pause-actions">
-            <button class="vn-btn vn-btn-gold" id="vn-pause-exit" type="button">Simpan &amp; Keluar ke Judul</button>
-            <button class="vn-btn vn-btn-ghost" id="vn-pause-resume" type="button">Lanjut Baca</button>
-          </div>
-          <p class="vn-pause-hint" id="vn-pause-hint">Saat kembali, pilih <strong>Lanjutkan Bab</strong> di layar judul. Menutup tab juga tidak menghapus progres.</p>
-        </div>
-      </div>
     </section>
 
-    <section id="vn-end" class="vn-screen"></section>
+    <!-- ===================== LAYAR AKHIR ===================== -->
+    <section id="screen-end" class="screen" aria-live="polite"></section>
   </main>
 
-  <div class="vn-modal" id="vn-modal" hidden>
-    <div class="vn-modal-card" role="dialog" aria-modal="true" aria-labelledby="vn-modal-title">
-      <div class="vn-modal-head">
-        <p id="vn-modal-title">Berkas Kasus</p>
-        <button class="vn-modal-close" id="vn-modal-close" type="button" aria-label="Tutup">×</button>
+  <!-- Jeda -->
+  <div class="overlay" id="pause" hidden>
+    <div class="overlay-card" id="pause-card" role="dialog" aria-modal="true" aria-labelledby="pause-title" tabindex="-1">
+      <p class="eyebrow">Jeda Berkas</p>
+      <h2 id="pause-title">Progresmu aman</h2>
+      <p id="pause-copy">Progres tersimpan otomatis.</p>
+      <p class="pause-where" id="pause-where"></p>
+      <div class="speed" id="speed-group" role="group" aria-label="Kecepatan teks">
+        <span>Kecepatan teks</span>
+        <button type="button" data-speed="normal">Normal</button>
+        <button type="button" data-speed="cepat">Cepat</button>
+        <button type="button" data-speed="instan">Instan</button>
       </div>
-      <div class="vn-modal-tabs" id="vn-modal-tabs">
-        <button type="button" data-tab="notes" class="is-active">Berkas</button>
-        <button type="button" data-tab="cast">Pemeran</button>
-        <button type="button" data-tab="glossary">Glosarium</button>
-        <button type="button" data-tab="log">Riwayat</button>
-        <button type="button" data-tab="refs">Rujukan</button>
+      <div class="overlay-actions">
+        <button class="btn btn-gold" id="pause-exit" type="button">Simpan &amp; Keluar ke Judul</button>
+        <button class="btn btn-ghost" id="pause-resume" type="button">Lanjut Baca</button>
       </div>
-      <div class="vn-modal-body" id="vn-modal-body"></div>
     </div>
   </div>
 
-  <footer class="vn-foot">
-    <span id="vn-foot-note">Dibuat oleh Irhas Abdul Rosyid · Cerita fiktif untuk edukasi · bukan produk resmi Kejaksaan RI.</span>
-    <a href="classic.html">Mode Klasik</a>
+  <!-- Codex -->
+  <div class="overlay" id="modal" hidden>
+    <div class="overlay-card is-wide" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="overlay-head">
+        <h2 id="modal-title">Berkas</h2>
+        <button class="close-btn" id="modal-close" type="button" aria-label="Tutup">×</button>
+      </div>
+      <div class="tabs" id="modal-tabs"></div>
+      <div class="overlay-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Lembar layar judul -->
+  <div class="overlay" id="sheet" hidden>
+    <div class="overlay-card is-wide" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+      <div class="overlay-head">
+        <h2 id="sheet-title">Pilih Saga</h2>
+        <button class="close-btn" id="sheet-close" type="button" aria-label="Tutup">×</button>
+      </div>
+      <div class="overlay-body" id="sheet-body"></div>
+    </div>
+  </div>
+
+  <!-- Nama jaksa -->
+  <div class="overlay" id="name-modal" hidden>
+    <form class="overlay-card" id="name-form" role="dialog" aria-modal="true" aria-labelledby="name-title">
+      <p class="eyebrow" id="name-saga">Mulai dari Saga I</p>
+      <h2 id="name-title">Siapa nama jaksanya?</h2>
+      <p>Nama dipakai tokoh lain saat menyapamu. Kamu bisa memakai nama sendiri atau nama samaran.</p>
+      <label class="field"><span>Nama panggilan</span><input id="name-input" name="nama" maxlength="20" autocomplete="off" required></label>
+      <div class="overlay-actions">
+        <button class="btn btn-gold" type="submit">Mulai</button>
+        <button class="btn btn-ghost" id="name-cancel" type="button">Batal</button>
+      </div>
+    </form>
+  </div>
+
+  <div class="toast" id="toast" role="status" hidden></div>
+
+  <footer class="footer">
+    <span>Dibuat oleh <strong>Irhas Abdul Rosyid</strong> · Cerita fiktif untuk edukasi · bukan produk resmi Kejaksaan RI.</span>
+    <a href="download.html">Unduh</a>
   </footer>
 
-  <noscript><p class="vn-noscript">Aktifkan JavaScript untuk memainkan visual novel ini.</p></noscript>
+  <noscript><p class="noscript">Aktifkan JavaScript untuk memainkan visual novel ini.</p></noscript>
 
-  <script src="js/audio.js?v=20261215-11"></script>
-  <script src="js/profile.js?v=20261215-11"></script>
-  <script src="js/vn-data.js?v=20261215-11"></script>
-  <script src="js/vn.js?v=20261215-11"></script>
+  <script src="js/audio.js?v=20261218-15"></script>
+  <script src="js/profile.js?v=20261218-15"></script>
+  <script src="js/vn-data.js?v=20261218-15"></script>
+  <script src="js/vn.js?v=20261218-15"></script>
 </body>
 </html>

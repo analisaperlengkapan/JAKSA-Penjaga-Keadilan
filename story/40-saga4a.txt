@@ -1,0 +1,316 @@
+// =====================================================================
+// SAGA IV · DAHAN — bagian A (Akta 16–17)
+// Gedung Bundar: tanah urug yang ternyata bijih, menteri, dan sahabat.
+// =====================================================================
+
+@@CAST
+hasan | Hasan Basri | HB | Jaksa Agung Muda Tindak Pidana Khusus | JAM Pidsus | #c9b27e | grey glasses suit | Prof. Hasan Basri, JAM Pidsus. Guru besar hukum pidana yang lebih suka mengajar daripada rapat.
+johan | Johan Saputra | JS | Wakil Jaksa Agung | Wakil Jaksa Agung | #b8c4d6 | suit grey | Johan Saputra, Wakil Jaksa Agung. Mentor bagi banyak jaksa, termasuk yang tidak pernah memintanya.
+arief | Arief Wicaksono | AW | Jaksa Agung Republik Indonesia | Jaksa Agung | #e1c47a | suit grey glasses peci | Dr. Arief Wicaksono, Jaksa Agung. Pendiam di depan kamera, sangat cerewet tentang berita acara.
+iskandar | Iskandar Mulya | IM | Menteri Mineral dan Hilirisasi | Menteri | #d1b88d | suit grey mustache | Iskandar Mulya, menteri yang dikenal keras terhadap konglomerat tambang. Terutama satu konglomerat.
+hendarto | Hendarto Wibowo | HW | Direktur Jenderal Mineral · Kementerian Mineral dan Hilirisasi | Dirjen | #a9a58e | bald glasses suit | Hendarto, Dirjen yang menandatangani rekomendasi ekspor dengan pena emas pemberian seseorang.
+lintang | Daniel Lintang | DL | Pemilik PT Gunung Lintang Mineral | Pengusaha Tambang | #9cb0a6 | suit short | Daniel Lintang, pengusaha tambang yang menjadi pesaing terbesar Wiratama Group.
+@@END
+
+@@SAGA 4 | Dahan | Sangat Sulit | Kejaksaan Agung, Gedung Bundar. Tambang, kementerian, pengadilan tertinggi, dan wajahmu sendiri di layar televisi. Di dahan, angin bertiup dari segala arah, dan kawan bisa menjadi celah.
+@start 4101
+@stats I=74 L=74 T=50
+@flags b_akta_berkah b_merpati_jejak wibisono_disidik bagas_pulih b_email_kael b_saham_snp b_bw_baskara b_tunas_jaringan kael_dpo baskara_dicatat b_server_kilat b_usb_endah usb_sah b_jalan_merdeka b_peta_tunas galang_bersaksi rute_bocor_jakarta b_dvi_ragu dvi_dicatat pemuda_bebas gubernur_tersangka_sah endah_dipercaya b_hgu_kemuning hgu_diperiksa darmi_dimaafkan pilkada_bersih aldo_saksi b_pkdd_kemuning pkdd_dilaporkan serah_terima_rapi rentut_objektif b_corvin_custody b_garda_corvin corvin_dicatat kalapas_disidik kripto_dibekukan dodi_selamat kobra_dilindungi
+
+// ---------------------------------------------------------------------
+@@ACT 16 | Gedung Bundar | Dua koma empat juta ton "tanah urug" | Direktur Penyidikan · Jaksa Utama Muda · Kejaksaan Agung
+@promote Jaksa Agung mendefinitifkanmu sebagai Kepala Kejaksaan Tinggi Nusa Karya, pengecualian kedua selama perkara Gubernur berjalan. Lima bulan kemudian kamu ditarik ke Gedung Bundar sebagai Direktur Penyidikan pada Jaksa Agung Muda Tindak Pidana Khusus. Dari memimpin satu provinsi ke menyidik perkara seluruh negeri.
+@jenjang dirdik
+// ---------------------------------------------------------------------
+
+@@CLUE b_mirror_data | Data cermin | Data ekspor mencatat 2,4 juta ton "tanah urug" ke Sorin; data impor Sorin mencatat jumlah yang sama sebagai bijih nikel berkadar 1,8%.
+@@CLUE b_rekom_hendarto | Rekomendasi Dirjen | Rekomendasi ekspor "tanah urug" diteken Dirjen Hendarto untuk PT Gunung Lintang Mineral, tanpa verifikasi laboratorium.
+@@CLUE b_pola_baskara | Pola Baskara | Setiap berkas yang diserahkan kubu Baskara menjatuhkan pesaing atau penghalang Wiratama, dan tidak pernah menyentuh Wiratama.
+@@CLUE b_kapal_lintang | MV Lintang Timur | Kapal pengangkut "tanah urug" yang dicegat membawa bijih nikel; manifesnya dipalsukan di pelabuhan muat.
+@@CLUE b_log_akses | Log akses berkas | Log sistem perkara: berkas rencana penggeledahan Dirjen dibuka dari akun Kasubdit Dimas Anggara pukul 23.10, malam sebelum penggeledahan.
+
+@@NODE hendarto | Dirjen Hendarto | 4 | Rekomendasi ekspor "tanah urug" | ?b_rekom_hendarto
+@@NODE lintang | Gunung Lintang Mineral | 4 | Eksportir bijih berkedok tanah urug | ?b_mirror_data|b_kapal_lintang
+@@NODE sorin | Republik Sorin | 6 | Negara tujuan bijih | ?b_mirror_data
+@@LINK hendarto | lintang | Rekomendasi ekspor tanpa verifikasi | ?b_rekom_hendarto
+@@LINK lintang | sorin | Mengirim bijih berkedok tanah urug | ?b_mirror_data
+@@LINK baskara | hendarto | Menyerahkan bukti untuk menjatuhkan pesaing | ?b_pola_baskara
+
+=== 4101 | Gedung Bundar
+@place Kejaksaan Agung · Gedung Bundar · Ruang Direktur Penyidikan
+@time Tahun 10 · Bulan ke-2
+@bg agung
+@focus Penyidikan tindak pidana korupsi tingkat nasional dan menyusun tim yang dapat dipercaya.
+@note Gedung Bundar adalah markas Jaksa Agung Muda Tindak Pidana Khusus. Sebuah paket pengaduan dari dalam kementerian melaporkan ekspor "tanah urug" dalam jumlah yang mustahil.
+narrator: Gedung Bundar tidak sebesar namanya, tetapi bayangannya panjang. Lorong-lorongnya berbau kertas tua dan pendingin ruangan, dan setiap pintu menyimpan perkara yang pernah menjadi berita utama.
+hasan: Selamat datang, Direktur. Saya Hasan Basri. Saya membaca berkas Tanjung Sela dan Nusa Karya Anda dua kali. Yang kedua kali untuk menikmati.
+johan: Johan Saputra. Saya mendengar banyak tentang Anda dari almarhumah Endah. Ia menyebut Anda "jaksa yang membaca koordinat". Kalau butuh apa pun, pintu saya selalu terbuka. Saya serius.
+narrator: Wakil Jaksa Agung itu menyalamimu dengan hangat, menepuk bahumu dua kali. Ia ingat tanggal ulang tahunmu dan nama kota tempat kamu lulus SMA.
+dimas: Kasubdit Dimas Anggara siap, Direktur. Saya sudah susun tim. Tujuh orang. Semuanya saya kenal.
+narrator [?corvin_dicatat]: Di antara berkas warisan di lemari Direktorat ada memo yang kamu kirim sebulan lalu sebagai Kajati Nusa Karya: permintaan bantuan hukum ke Saint Corvin tentang Corvin Digital Custody. Kini memo itu menunggu di meja penerimanya sendiri. Kamu.
+narrator: Di mejamu, paket pengaduan tanpa nama dari dalam Kementerian Mineral dan Hilirisasi: daftar ekspor "tanah urug" dua koma empat juta ton dalam setahun. Tanah urug, untuk menimbun pantai negara lain.
+? Bagaimana kamu menyusun tim penyidikan?
+* [10 i+2 l+3 +tim_divetting] Bentuk tim dari surat perintah resmi, padukan usulan Dimas dengan jaksa yang kamu pilih sendiri dari rekam jejak, dan atur akses berkas berbasis peran yang tercatat.
+> Dimas mengangguk, tetapi rahangnya mengeras sedikit ketika melihat tiga nama tambahan. "Bijak, Direktur. Selalu bijak." Sistem akses berkas mulai mencatat setiap pembukaan dokumen.
+! Penyusunan tim penyidikan perkara besar perlu mempertimbangkan integritas, kompetensi, dan pengamanan informasi. Akses berbasis peran membantu menelusuri kebocoran.
+* [5 l+1] Percayakan sepenuhnya pada tim Dimas. Ia sahabatmu sejak diklat.
+> Tim Dimas bekerja cepat dan kompak. Mereka juga saling menutupi kesalahan dengan sangat kompak.
+! Kepercayaan pribadi penting, tetapi pengamanan informasi dalam perkara besar tidak boleh bergantung pada hubungan personal saja.
+* [2 i-1] Minta Wakil Jaksa Agung memilihkan tim. Ia paling tahu orang-orang di gedung ini.
+> Johan mengirim daftar dalam satu jam. Semua namanya orang yang berutang budi kepadanya.
+! Penyidik dalam perkara besar dipilih melalui mekanisme organisasi, bukan rekomendasi pribadi pejabat yang mungkin punya kepentingan.
+
+=== 4102 | Tanah Urug
+@place Gedung Bundar · Ruang Analisis
+@time Tahun 10 · Bulan ke-3
+@bg server
+@focus Analisis data perdagangan lintas negara untuk membuktikan penyelundupan dan korupsi.
+@note Dokumen ekspor menyebut "tanah urug". Ekspor bijih nikel mentah dilarang sesuai kebijakan hilirisasi. Data negara tujuan mungkin bercerita lain.
+@puzzle Bagaimana membuktikan bahwa "tanah urug" itu sebenarnya bijih nikel?
+narrator: Ratna, kini Direktur Analisis di PPATK, duduk di ruang analisis dengan dua laptop terbuka dan termos teh manis.
+ratna: Data ekspor kita: dua koma empat juta ton tanah urug ke Republik Sorin, nilai sangat murah. Sekarang lihat data impor Sorin dari basis data perdagangan internasional.
+narrator: Layar kedua: Sorin mencatat impor dua koma empat juta ton dari Indonesia. Kode barang: bijih nikel dan konsentratnya. Kadar rata-rata 1,8 persen. Nilai: dua puluh kali lipat.
+ratna: Kita menyebutnya data cermin. Barang yang sama, dua nama. Selisih nilainya hampir enam triliun rupiah.
+dimas: Eksportirnya PT Gunung Lintang Mineral. Rekomendasi ekspornya diteken Dirjen Hendarto.
+narrator: Dimas menyerahkan berkas, lalu keluar untuk menerima telepon. Lewat kaca pintu, kamu melihatnya bicara pelan dengan tangan menutup mulut.
+? Apa langkahmu?
+* [10 i+2 l+1 t+5 +b_mirror_data +b_rekom_hendarto +ekspor_disidik] Tingkatkan ke penyidikan dengan dasar data cermin; minta Bea Cukai dan otoritas laut mencegat pengiriman berikutnya; minta verifikasi laboratorium atas contoh muatan.
+> Bea Cukai merespons dalam dua hari: satu kapal pengangkut "tanah urug" akan berlayar dari pelabuhan muat di timur pekan depan.
+! Ekspor barang dengan pemberitahuan palsu dapat dipidana menurut UU Kepabeanan. Bila disertai suap kepada pejabat penerbit rekomendasi, perbuatan itu juga korupsi.
+* [5 +b_mirror_data] Kirim permintaan bantuan hukum timbal balik ke Sorin untuk mendapatkan dokumen impor resmi dulu.
+> Permintaan dikirim lewat otoritas pusat. Jawaban diperkirakan delapan bulan lagi. Kapal-kapal tetap berlayar setiap bulan.
+! Bantuan timbal balik penting untuk bukti resmi dari luar negeri, tetapi penyidikan dapat dimulai dengan data yang sudah tersedia sambil menunggu.
+? Bea Cukai menawarkan pencegatan kapal MV Lintang Timur di Selat Damar.
+* [10 i+1 l+1 ->4151] Dukung pencegatan oleh otoritas yang berwenang, dengan jaksa penyidik ikut untuk memastikan penyitaan dan pengambilan contoh muatan sah.
+> Kamu menandatangani surat penugasan untuk dua jaksa penyidik, dan, setelah ragu sebentar, menambahkan namamu sendiri.
+! Penindakan di laut dilakukan oleh instansi yang berwenang. Kehadiran penyidik membantu memastikan bukti yang disita dapat dipakai dalam perkara korupsi.
+* [5] Biarkan Bea Cukai menangani sendiri dan kirimkan hasilnya nanti.
+> Bea Cukai mencegat kapal itu dan menyita muatannya. Laporannya datang tiga minggu kemudian, rapi, tetapi tanpa satu pun keterangan awak kapal tentang siapa yang memerintah.
+! Koordinasi antarinstansi yang erat membantu menyambungkan bukti penyelundupan dengan bukti korupsi.
+
+=== 4151 | Selat Damar
+@branch 4102
+@next 4103
+@place Selat Damar · Kapal Patroli Bea Cukai
+@time Tahun 10 · Bulan ke-3 · 03.20
+@bg sea
+@focus Penindakan di laut, pengambilan contoh muatan, dan keterangan awak kapal.
+@note Kapal patroli mencegat MV Lintang Timur. Manifes menyebut tanah urug. Nakhoda menolak membuka palka tanpa izin pemilik kapal.
+narrator: Laut Selat Damar hitam dan bergelombang. Lampu sorot kapal patroli menyapu lambung MV Lintang Timur, kapal curah tua dengan nama yang dicat ulang.
+narrator: Nakhoda berdiri di anjungan dengan tangan terlipat. "Muatan tanah urug, sesuai manifes. Saya tidak buka palka tanpa perintah pemilik."
+narrator: Petugas Bea Cukai menunjukkan surat perintah. Palka dibuka. Di bawah lampu sorot, gundukan tanah merah kecokelatan, berkilat logam di beberapa tempat.
+? Bagaimana bukti di kapal diamankan?
+* [10 i+2 +b_kapal_lintang +awak_bersaksi] Pastikan contoh muatan diambil dengan berita acara dan disegel untuk uji laboratorium; periksa awak secara terpisah; sita manifes dan log komunikasi kapal.
+> Laboratorium mengonfirmasi kadar nikel 1,9 persen. Seorang mualim muda, diperiksa terpisah, menyebut manifes diganti di pelabuhan muat atas perintah "orang Jakarta dari Gunung Lintang".
+! Contoh barang bukti harus diambil dan disegel dengan prosedur agar hasil laboratorium dapat dipertanggungjawabkan. Pemeriksaan awak secara terpisah mencegah keterangan diseragamkan.
+* [5 +b_kapal_lintang] Foto palka dan muatan, lalu biarkan kapal ditarik ke pelabuhan untuk diperiksa di sana.
+> Kapal ditarik ke pelabuhan. Dalam perjalanan dua hari itu, separuh awak "kehilangan" ponsel mereka di laut.
+! Pengamanan bukti di tempat penindakan mencegah bukti berubah atau hilang selama pemindahan.
+
+=== 4103 | Berkas Biru dari Hadi
+@place Gedung Bundar · Ruang Tamu Direktur
+@time Tahun 10 · Bulan ke-4
+@bg agung
+@focus Menilai bukti dari pihak berkepentingan dan mengenali pola penggunaan penegak hukum sebagai alat persaingan.
+@note Hadi Prasetyo datang atas nama Baskara Wiratama dengan berkas lengkap tentang PT Gunung Lintang dan aliran dana ke Menteri Iskandar Mulya, menteri yang menolak izin smelter baru Wiratama.
+narrator: Hadi Prasetyo sudah beruban di pelipis, tetapi senyumnya tidak menua sedikit pun. Ia meletakkan map biru tebal di mejamu, persis seperti di Pengadilan Tipikor Bandar Karya bertahun-tahun lalu.
+hadi: Pak Direktur. Kali ini saya datang sebagai warga negara yang baik. Klien saya memiliki bukti bahwa Gunung Lintang menyuap Dirjen Hendarto, dan uangnya mengalir ke Menteri Iskandar Mulya.
+hadi: Menteri yang sama, kebetulan, yang menolak izin smelter baru Wiratama tiga kali. Tapi itu tentu tidak relevan.
+narrator: Kamu membuka catatan lamamu. Darsa jatuh, truk Wiratama tetap jalan. Bupati jatuh, Wiratama meresmikan pabrik. Gubernur jatuh, Wiratama memenangkan tender provinsi. Setiap kali, sebuah map biru.
+? Bagaimana kamu menanggapi berkas biru itu?
+* [10 i+3 +b_pola_baskara +berkas_diuji] Terima sebagai informasi melalui berita acara, uji setiap dokumen secara mandiri, dan catat dalam telaahan bahwa ada pola pihak tertentu memakai penegakan hukum untuk menyingkirkan pesaing; buka penelusuran atas ekspor Wiratama sendiri.
+> Hadi membaca tanda terima yang kamu tanda tangani, lalu berhenti di kalimat terakhir: "dan dilakukan penelusuran terhadap pihak pemberi informasi." Ia tertawa pelan. "Anda tidak pernah berubah, Pak Direktur."
+! Bukti dinilai dari keaslian dan relevansinya. Namun penegak hukum perlu waspada bila dijadikan alat persaingan, dan tidak boleh memilih sasaran hanya dari bukti yang disodorkan satu pihak.
+* [5 +berkas_diuji] Terima dan uji berkasnya. Siapa pun pemberinya, Gunung Lintang tetap harus diperiksa.
+> Dokumen-dokumen itu terbukti asli. Penyidikan Gunung Lintang menguat. Wiratama tidak disebut sama sekali dalam telaahanmu.
+! Menguji bukti itu benar. Tetapi mengabaikan motif pemberi bukti dapat membuat penegakan hukum menjadi selektif tanpa disadari.
+* [1 i-3] Tolak berkas itu. Apa pun yang datang dari Baskara pasti tercemar.
+> Hadi membawa map birunya pulang. Seminggu kemudian, isinya muncul di sebuah media daring, dan kamu dituduh "melindungi Gunung Lintang".
+! Bukti yang relevan tidak otomatis tercemar karena asal pemberinya. Menolaknya tanpa menguji bisa menghilangkan bukti dan menimbulkan kecurigaan.
+
+=== 4104 | Lemari yang Sudah Kosong
+@place Kementerian Mineral dan Hilirisasi · Ruang Dirjen
+@time Tahun 10 · Bulan ke-5 · 07.00
+@bg hq
+@focus Kebocoran informasi di internal penegak hukum dan jalur pengawasan.
+@note Penggeledahan ruang Dirjen Hendarto menemukan lemari kosong dan komputer yang baru diformat. Log sistem perkara menunjukkan berkas rencana penggeledahan dibuka dari akun Dimas pukul 23.10 malam sebelumnya.
+narrator: Ruang Dirjen berbau pengharum ruangan lavender yang terlalu tajam, seperti dipakai untuk menutupi bau lain. Lemari arsip kosong. Hard disk komputer baru diformat pukul 01.00.
+narrator: Tetapi Hendarto sendiri masih ada, duduk di kursinya, menunggu. Pena emas di saku kemejanya.
+hendarto: Silakan geledah, Pak Direktur. Saya tidak menyimpan apa-apa. Saya hanya menandatangani apa yang disodorkan anak buah.
+narrator: Kembali di Gedung Bundar, staf TI mencetak log akses berkas yang kamu minta. Satu baris disorot kuning: akun Dimas Anggara, pukul 23.10, membuka "Rencana Penggeledahan Dirjen — SANGAT RAHASIA".
+narrator [?tim_divetting]: Sistem akses berbasis peran yang kamu pasang di hari pertama mencatatnya. Tanpa itu, baris ini tidak akan ada.
+dimas: Saya memeriksa ulang rencananya, Direktur. Itu tugas saya. Kamu tidak berpikir saya...?
+narrator: Matanya merah. Ia tidak tidur, katanya, karena Alya demam lagi.
+? Apa yang kamu lakukan dengan log itu?
+* [10 i+3 l+1 +b_log_akses +pengawasan_dimas] Laporkan secara resmi kepada Jaksa Agung Muda Pengawasan untuk pemeriksaan, sertakan log lengkap semua akun yang membuka berkas, termasuk akunmu, tanpa menuduh.
+> Laporanmu memuat sebelas akun yang membuka berkas itu. Dimas membacanya di mejanya, lalu menatapmu lama dari seberang ruangan. Ia tidak marah. Itu yang paling menakutkan.
+! Dugaan pelanggaran aparat diperiksa oleh bidang pengawasan. Menyertakan semua data, termasuk akun sendiri, menjaga objektivitas pemeriksaan.
+* [5 +b_log_akses] Bicara empat mata dengan Dimas dulu. Ia sahabatmu; beri ia kesempatan menjelaskan.
+> Dimas menjelaskan dengan panjang dan masuk akal. Kamu ingin percaya. Kamu menyimpan log itu di laci dan tidak melaporkannya.
+! Memberi kesempatan menjelaskan itu manusiawi, tetapi dugaan kebocoran dalam perkara besar wajib diproses melalui jalur pengawasan.
+* [1 i-2 t+5] Hapus baris log itu. Dimas tidak mungkin berkhianat, dan tim tidak boleh pecah.
+> Staf TI menatapmu ragu, lalu menghapusnya. Tetapi sistem punya cadangan, dan cadangan itu kelak dibaca orang lain.
+! Menghapus catatan sistem untuk melindungi seseorang adalah menghilangkan bukti dan dapat menjadi perintangan penyidikan.
+
+=== 4105 | Menteri di Layar Kaca
+@place Gedung Bundar · Ruang Pemeriksaan Lantai Dua
+@time Tahun 10 · Bulan ke-6
+@bg agung
+@focus Memeriksa menteri sebagai saksi dan menyikapi serangan opini publik.
+@note Dirjen Hendarto ditahan. Keterangannya dan bukti aliran dana menyeret Menteri Iskandar Mulya. Menteri menggelar konferensi pers menyebut penyidikan sebagai "pesanan mafia tambang".
+narrator [?b_kapal_lintang]: Hendarto bicara setelah melihat hasil laboratorium muatan MV Lintang Timur. Ia menyebut nominal, tanggal, dan nama: Daniel Lintang membayar, Menteri Iskandar Mulya menerima.
+narrator [!b_kapal_lintang]: Hendarto bicara setelah tiga minggu di tahanan. Ia menyebut nominal, tanggal, dan nama: Daniel Lintang membayar, Menteri Iskandar Mulya menerima.
+iskandar: (di televisi) Saya menolak izin smelter konglomerat tertentu tiga kali. Sekarang saya diserang. Rakyat bisa menilai siapa yang memesan penyidikan ini!
+narrator: Ia tidak salah tentang siapa yang diuntungkan. Ia hanya salah tentang dirinya sendiri: rekening istrinya menerima transfer dari perusahaan konsultan milik Daniel Lintang, tiga belas kali.
+lintang: Saya dijebak, Pak Direktur. Semua orang di industri tahu Wiratama ingin kami mati. Kenapa hanya kami yang diperiksa?
+? Bagaimana kamu melangkah?
+* [10 i+2 l+2 t+5 ?b_pola_baskara +menteri_diperiksa +wiratama_ditelusuri] Panggil Menteri sebagai saksi tanpa perlakuan khusus; nyatakan ke publik bahwa penyidikan berdasarkan bukti; dan perkuat penelusuran ekspor Wiratama agar penegakan hukum tidak selektif.
+> Menteri Iskandar datang dengan dua puluh wartawan di belakangnya, lalu pulang lewat pintu belakang. Di saat yang sama, tim kecilmu menemukan sesuatu: kapal-kapal Wiratama juga berlayar ke Sorin, dengan manifes "pasir kuarsa".
+! Pemeriksaan pejabat negara sebagai saksi tidak memerlukan izin khusus. Penegakan hukum yang adil memeriksa semua pihak yang patut diduga, bukan hanya yang dilaporkan pesaingnya.
+* [6 i+1 +menteri_diperiksa] Panggil Menteri sebagai saksi dan fokus pada bukti Gunung Lintang.
+> Menteri diperiksa sepuluh jam. Lintang dan Hendarto ditetapkan tersangka. Di luar gedung, papan reklame Wiratama Group berbunyi: "Bersih Itu Kuat."
+! Fokus pada bukti yang kuat itu benar, tetapi tuduhan selektivitas perlu dijawab dengan pemeriksaan menyeluruh.
+* [2 i-2 +menteri_dilindungi] Tunda pemeriksaan Menteri sampai situasi politik tenang.
+> Penundaan itu bocor ke media sebagai "Kejaksaan takut pada menteri". Di Gedung Bundar, jaksa-jaksa mulai bertanya siapa yang meneleponmu.
+! Pertimbangan politik tidak boleh menunda pemeriksaan saksi yang diperlukan. Independensi penuntutan adalah prinsip kejaksaan.
+? Sebelum berkas Gunung Lintang dilimpahkan, ahli lingkungan menghitung kerusakan hutan dan pesisir di wilayah tambangnya: empat puluh satu triliun rupiah. Seorang Kasubdit ingin seluruhnya dimasukkan sebagai kerugian keuangan negara dalam dakwaan korupsi.
+* [10 i+1 l+2] Pilah dengan cermat. Dakwaan korupsi memuat kerugian keuangan negara yang nyata dan pasti dari ekspor ilegal, dihitung auditor berwenang. Kerusakan lingkungan ditempuh lewat jalur hukum lingkungan hidup, termasuk gugatan pemulihan bersama kementerian terkait.
+> Angka di dakwaanmu jauh lebih kecil dari yang diharapkan media: enam triliun, bukan empat puluh tujuh. Tetapi setiap rupiahnya bertahan sampai tingkat kasasi. Gugatan pemulihan berjalan di jalurnya sendiri, dan bekas tambang Gunung Lintang akhirnya punya penanggung jawab yang jelas.
+! Kerugian keuangan negara dalam perkara korupsi harus nyata dan pasti jumlahnya. Dalam perkara tata niaga timah, Mahkamah Agung menegaskan bahwa kerusakan lingkungan bukan kerugian keuangan negara dalam rezim tindak pidana korupsi; pemulihannya ditempuh melalui hukum lingkungan hidup. Memilah keduanya membuat dakwaan kuat dan lingkungan tetap dipulihkan.
+* [4 l+1 t+2] Masukkan seluruhnya. Angka besar membuat publik paham betapa seriusnya perkara ini.
+> Judul berita menyebut "korupsi empat puluh tujuh triliun". Dua tahun kemudian, Mahkamah Agung mengoreksi kerugian negara menjadi enam triliun dan menyebut perhitungan kerusakan lingkungan salah tempat. Para terdakwa tersenyum di depan kamera: "Lihat, angkanya dibesar-besarkan."
+! Memasukkan kerusakan lingkungan sebagai kerugian keuangan negara berisiko dikoreksi pengadilan dan merusak kepercayaan publik pada angka yang benar.
+* [2 i-1] Abaikan kerusakan lingkungan. Itu bukan urusan Kejaksaan.
+> Berkasmu rapi. Bekas tambang Gunung Lintang dibiarkan menganga, dan tidak seorang pun diwajibkan menutupnya.
+! Kejaksaan berperan dalam penegakan hukum lingkungan, antara lain melalui penuntutan pidana lingkungan dan Jaksa Pengacara Negara. Mengabaikannya berarti kerugian rakyat tidak pernah dipulihkan.
+
+// ---------------------------------------------------------------------
+@@ACT 17 | Kuota Bijih | Menteri, konglomerat, dan sahabat yang dibeli dengan jantung anaknya | Direktur Penyidikan · Jaksa Utama Madya · Kejaksaan Agung
+@promote Kenaikan pangkat: Jaksa Utama Madya. Di Gedung Bundar, pangkat hanya menentukan siapa yang ditanya pertama kali ketika sebuah perkara bocor.
+@jenjang dirdik
+// ---------------------------------------------------------------------
+
+@@CLUE b_pengakuan_dimas | Pengakuan Dimas | Dimas mengaku membocorkan rencana penggeledahan dan rute baru mobil Endah kepada orang yayasan yang membiayai operasi jantung Alya.
+@@CLUE b_yayasan_wiratama | Yayasan Wiratama Peduli | Biaya operasi Alya di luar negeri dibayar Yayasan Wiratama Peduli melalui Meridian Trust, Singapura.
+@@CLUE b_meridian_trust | Meridian Trust | Rekening Meridian Trust menampung dana dari Wiratama dan membayar Dimas, rekening JM, serta pengacara Galang.
+@@CLUE b_pasir_kuarsa | "Pasir kuarsa" Wiratama | Kapal-kapal anak usaha Wiratama mengirim bijih ke Sorin dengan manifes "pasir kuarsa", memakai kuota rekomendasi kementerian era sebelumnya.
+
+@@NODE dimas_node | Dimas Anggara | 4 | Sahabat yang membocorkan rencana | ?b_pengakuan_dimas
+@@NODE meridian_trust | Meridian Trust | 6 | Kendaraan keuangan Meridian di Singapura | ?b_meridian_trust
+@@NODE iskandar | Menteri Iskandar Mulya | 4 | Menerima suap Gunung Lintang | ?menteri_tersangka
+@@LINK lintang | iskandar | Suap melalui konsultan | ?menteri_tersangka
+@@LINK wiratama | dimas_node | Membiayai operasi Alya | ?b_yayasan_wiratama
+@@LINK meridian_trust | dimas_node | Membayar melalui rekening Singapura | ?b_meridian_trust
+@@LINK meridian_trust | jm | Transfer ke rekening JM | ?b_meridian_trust
+@@LINK wiratama | sorin | Bijih berkedok pasir kuarsa | ?b_pasir_kuarsa
+
+=== 4201 | Jantung Alya
+@place Gedung Bundar · Atap
+@time Tahun 10 · Bulan ke-8 · 22.00
+@bg night
+@focus Ketika sahabat menjadi pelaku: kewajiban hukum, kejujuran, dan kemanusiaan.
+@note Dimas meminta bertemu di atap Gedung Bundar. Ia tahu pemeriksaan pengawasan sudah dekat. Ia memutuskan bicara lebih dulu.
+narrator: Atap Gedung Bundar berangin. Lampu kota berkedip sampai cakrawala, dan dari sini Monas terlihat seperti korek api yang tegak.
+dimas: Kamu ingat Alya. Lubang di jantungnya. Dokter di sini bilang harus operasi di luar negeri. Biayanya dua miliar. Gaji saya, kamu tahu berapa.
+dimas: Ada yayasan yang menawarkan bantuan. Yayasan Wiratama Peduli. Mereka bayar semuanya. Operasinya berhasil. Alya sekarang bisa lari.
+narrator: Ia diam lama. Angin menerbangkan dasinya ke bahu.
+dimas: Lalu mereka minta "kabar". Kecil-kecil dulu. Jadwal rapat. Lalu rencana penggeledahan. Lalu... mereka bilang butuh rute Bu Endah ke bandara untuk "pengawalan tambahan". Saya percaya. Saya ingin percaya.
+dimas: Saya yang memberi rute itu. Saya membunuh Endah, {nama}. Dengan jantung anak saya.
+? Apa yang kamu lakukan?
+* [10 i+4 l+2 +b_pengakuan_dimas +dimas_jc] Katakan bahwa kamu harus melaporkannya; dampingi Dimas menyerahkan diri kepada penyidik dan pengawasan; ajukan dia sebagai saksi pelaku yang bekerja sama; minta perlindungan bagi istri dan Alya.
+> Dimas menangis seperti anak kecil, lalu mengangguk. Pukul satu dini hari, ia menandatangani berita acara keterangan sebagai saksi pelaku. Kamu duduk di sampingnya sampai halaman terakhir.
+! Hubungan pribadi tidak menghapus kewajiban hukum. Saksi pelaku yang bekerja sama dapat dipertimbangkan keringanannya oleh hakim dan berhak atas perlindungan.
+* [5 i+1 +b_pengakuan_dimas +dimas_diproses] Laporkan pengakuannya kepada pimpinan malam ini, tanpa mendampinginya.
+> Dimas dijemput petugas pengawasan pukul enam pagi, di depan rumahnya, di depan Alya. Ia tidak menoleh ke arahmu di lobi.
+! Melaporkan pelanggaran adalah kewajiban. Cara melaporkan dan perlindungan bagi keluarga yang tidak bersalah juga perlu dipikirkan.
+* [0 i-15 END:sahabat_dilindungi] Tutupi semuanya. Dimas sudah cukup menderita, dan Endah tidak akan kembali.
+> Kamu menghapus log cadangan dan menulis laporan pengawasan yang bersih. Tiga bulan kemudian, Meridian Trust mengirim tangkapan layar percakapan kalian di atap kepada seorang wartawan.
+! Menutupi tindak pidana sahabat adalah perintangan penyidikan dan menjadikan jaksa sandera pihak yang mengetahui rahasia itu.
+? Seminggu kemudian istri Dimas menelepon sambil menangis: rumah sakit menagih biaya kontrol jantung Alya. Apa yang kamu lakukan?
+* [10 i+1 ->4251] Datangi keluarga itu bersama petugas perlindungan saksi, dan pelajari apa yang sebenarnya terjadi.
+> Kamu menyetir sendiri ke rumah sakit. Di kursi belakang, petugas perlindungan saksi membaca berkas Alya.
+! Keluarga saksi pelaku rentan ditekan. Memeriksa langsung kondisi mereka, dengan pendamping resmi, membantu menilai kebutuhan perlindungan.
+* [5] Teruskan keluhan itu kepada bagian perlindungan saksi. Kamu tidak boleh terlalu dekat dengan keluarga saksi.
+> Bagian perlindungan saksi mencatat keluhan itu. Prosesnya tiga minggu. Alya menunggu tiga minggu.
+! Menjaga jarak dari saksi itu benar, tetapi penanganan yang lambat dapat membuat keluarga saksi rentan terhadap tekanan.
+
+=== 4251 | Alya
+@branch 4201
+@next 4202
+@place Rumah Sakit Jantung Nasional · Ruang Anak
+@time Tahun 10 · Bulan ke-8
+@bg hospital
+@focus Melindungi pihak yang tidak bersalah dari dampak perkara.
+@note Yayasan Wiratama Peduli menghentikan pembiayaan kontrol pascaoperasi Alya begitu Dimas bersaksi. Istri Dimas menghubungimu.
+narrator: Alya duduk di ranjang rumah sakit dengan gaun bergambar kelinci, menggambar jantung dengan krayon merah. Bekas operasi di dadanya tertutup plester bergambar bintang.
+narrator: Istri Dimas menunjukkan surat dari yayasan: "Pembiayaan dihentikan karena perubahan prioritas program." Ditandatangani sehari setelah Dimas bersaksi.
+narrator: Alya mengangkat gambarnya dan menunjukkannya kepadamu. "Om, ini jantung Alya. Sudah tidak bolong."
+? Apa yang kamu lakukan?
+* [10 i+2 l+2 +alya_aman] Bantu keluarga mengurus jaminan kesehatan dan program bantuan resmi pemerintah, serta catat penghentian pembiayaan itu sebagai bukti tekanan terhadap saksi.
+> Program jaminan kesehatan menanggung kontrol Alya. Surat penghentian dari yayasan kini bernomor barang bukti, dan menjadi salah satu dokumen paling penting dalam perkara Wiratama.
+! Penghentian bantuan sebagai balasan atas kesaksian dapat menjadi bentuk intimidasi terhadap saksi. Keluarga saksi berhak diarahkan ke layanan resmi yang tersedia.
+* [4 i-1] Bayar biaya kontrol Alya dari uang pribadimu.
+> Niatmu baik. Tetapi jaksa yang membiayai keluarga saksi pelaku dalam perkaranya sendiri menimbulkan pertanyaan, dan Hadi Prasetyo pandai bertanya.
+! Bantuan pribadi dari penyidik kepada saksi dalam perkara yang sama dapat dianggap memengaruhi kesaksian. Jalur resmi lebih aman bagi semua pihak.
+
+=== 4202 | Meridian Trust
+@place Gedung Bundar · Ruang Analisis
+@time Tahun 10 · Bulan ke-10
+@bg server
+@focus Penelusuran aset lintas negara dan bantuan timbal balik dalam masalah pidana.
+@note Pembayaran untuk Dimas, rekening JM, dan pengacara Galang berasal dari rekening yang sama di Singapura: Meridian Trust. Bank di luar negeri hanya memberi data melalui jalur resmi.
+narrator: Ratna menggambar lingkaran di papan tulis dan menulis "MERIDIAN TRUST" di tengahnya. Dari lingkaran itu, garis-garis keluar ke segala arah, seperti jari-jari roda.
+ratna: Yayasan Wiratama Peduli bukan sumber uangnya. Ia hanya pintu. Uangnya dari Meridian Trust. Dari rekening yang sama: biaya operasi Alya, pengacara Galang "Si Jam", dan iuran ke rekening JM.
+ratna: Meridian Trust juga pemegang saham Meridian Resources, yang punya 49 persen PT Sela Nikel Perkasa. Dan induk Meridian Capital Asia, yang punya DanaKilat.
+narrator: Akar-akar itu, dari Waringin, Tanjung Sela, Nusa Karya, semuanya menjalar ke satu batang di seberang laut.
+? Bagaimana memperoleh data Meridian Trust secara sah?
+* [10 i+2 l+2 +b_yayasan_wiratama +b_meridian_trust +mla_meridian] Ajukan permintaan bantuan timbal balik melalui otoritas pusat, sertai bukti yang cukup, dan secara paralel minta PPATK bertukar informasi dengan lembaga intelijen keuangan negara tersebut.
+> Pertukaran antar-lembaga intelijen keuangan bergerak lebih cepat: tiga minggu. Data awal mengonfirmasi aliran ke rekening JM dan ke Dimas. Permintaan resmi masih berjalan, tetapi arahnya sudah jelas.
+! Bantuan timbal balik dalam masalah pidana dijalankan melalui otoritas pusat. Pertukaran informasi antar-lembaga intelijen keuangan dapat memberi petunjuk awal, sedangkan bukti resmi diperoleh melalui jalur MLA.
+* [4 +b_yayasan_wiratama] Minta Dimas, sebagai saksi pelaku, mengakses rekeningnya sendiri dan menunjukkan pengirim dananya.
+> Dimas menunjukkan mutasi rekeningnya. Pengirimnya tercatat sebagai "Yayasan Wiratama Peduli". Di balik itu, dinding.
+! Keterangan dan dokumen saksi berguna, tetapi penelusuran lintas negara memerlukan jalur resmi agar sampai ke sumber dana.
+* [1 i-3 t+5] Minta kenalan di bank Singapura mengirim data secara diam-diam.
+> Data datang lewat surel pribadi. Tidak satu pun bisa dipakai di pengadilan, dan kenalanmu dipecat bulan berikutnya.
+! Data perbankan luar negeri yang diperoleh di luar jalur resmi tidak sah sebagai bukti dan dapat melanggar hukum negara lain.
+
+=== 4203 | Pasir Kuarsa
+@place Pelabuhan Khusus Wiratama · Teluk Bayan
+@time Tahun 11 · Bulan ke-1
+@bg harbor
+@focus Penegakan hukum tanpa pandang bulu terhadap pihak yang memberi bukti tentang orang lain.
+@note Kapal-kapal anak usaha Wiratama mengirim bijih ke Sorin dengan manifes "pasir kuarsa", memakai rekomendasi lama. Baskara selama ini menyerahkan bukti tentang pesaing sambil melakukan hal yang sama.
+narrator: Pelabuhan khusus Wiratama di Teluk Bayan bersih dan berpagar tinggi, dengan logo W emas di setiap derek. Ironisnya, di gerbang, spanduk "Patuhi Larangan Ekspor Bijih Mentah, Dukung Hilirisasi".
+narrator [?wiratama_ditelusuri]: Timmu sudah empat bulan menelusuri. Data cermin kapal-kapal Wiratama menunjukkan pola yang sama dengan Gunung Lintang: "pasir kuarsa" di sini, "bijih nikel" di Sorin.
+narrator [!wiratama_ditelusuri]: Petunjuk tentang kapal Wiratama datang dari mualim muda MV Lintang Timur, yang mengenali kapal-kapal itu di pelabuhan muat yang sama.
+baskara: (telepon, nomor tersembunyi) Pak Direktur. Saya kira kita sudah memahami satu sama lain. Saya membantu Anda membersihkan industri ini. Anda membalasnya dengan mendatangi pelabuhan saya?
+baskara: Saya bukan Darsa. Saya bukan bupati. Saya punya kawan yang lebih tinggi dari atasan Anda.
+? Apa sikapmu?
+* [10 i+3 l+1 t+10 +b_pasir_kuarsa +wiratama_disidik] Perlakukan Wiratama sama seperti Gunung Lintang: penyidikan atas penyelundupan dan suap, penyitaan dokumen ekspor, dan pemanggilan Baskara sebagai saksi; catat telepon itu sebagai upaya intervensi.
+> Baskara Wiratama datang ke Gedung Bundar dengan tujuh pengacara dan satu kalimat untuk wartawan: "Saya warga negara yang taat hukum." Ia duduk di ruang pemeriksaan selama dua belas jam dan pulang tanpa berkeringat. Tetapi ia pulang sebagai saksi dalam perkara yang menyebut namanya.
+! Kesetaraan di depan hukum berarti pemberi bukti tentang orang lain tetap dapat diperiksa atas perbuatannya sendiri. Upaya intervensi terhadap penyidik harus dicatat dan dilaporkan.
+* [5 +b_pasir_kuarsa] Laporkan temuan ke Bea Cukai untuk penindakan kepabeanan, tanpa membuka perkara korupsi baru.
+> Bea Cukai menjatuhkan sanksi administratif dan denda. Baskara membayarnya hari itu juga, lalu mengirimkan karangan bunga ucapan terima kasih ke Gedung Bundar.
+! Sanksi kepabeanan penting, tetapi bila ada indikasi suap kepada pejabat penerbit rekomendasi, perkara korupsinya juga perlu disidik.
+* [0 i-8 +baskara_deal] Simpan temuan itu. Satu konglomerat dalam satu tahun sudah cukup.
+> Baskara mengirim pesan singkat tanpa kata: emoji jempol. Kamu menghapusnya, tetapi tidak bisa menghapus fakta bahwa ia tahu kamu menerimanya.
+! Menyimpan temuan karena takut atau pertimbangan nonhukum adalah penegakan hukum selektif dan melanggar asas kesetaraan.
+
+=== 4204 | Kursi yang Mendadak Kosong
+@place Gedung Bundar · Ruang Jaksa Agung Muda Tindak Pidana Khusus
+@time Tahun 11 · Bulan ke-3
+@bg agung
+@focus Kesinambungan kepemimpinan dan menjaga perkara dari pergantian pejabat.
+@note Menteri Iskandar Mulya ditetapkan tersangka. JAM Pidsus Hasan Basri tiba-tiba mengundurkan diri "karena alasan kesehatan". Jaksa Agung menunjukmu sebagai Pelaksana Tugas JAM Pidsus.
+narrator: Hasan Basri membereskan rak bukunya sendiri. Ia menolak bantuan staf dan menyusun buku-buku hukum pidana ke dalam kardus seperti orang menyusun batu bata.
+hasan: Kesehatan saya baik-baik saja, Direktur. Yang tidak sehat adalah telepon-telepon yang saya terima sejak Anda memanggil Baskara. Setahun lagi saya pensiun. Saya ingin mengajar lagi, bukan berperang.
+hasan: Satu pesan dari orang tua: Wakil Jaksa Agung bertanya kepada saya dua kali minggu ini tentang berkas Wiratama. Dua kali. Ia tidak pernah bertanya tentang berkas apa pun.
+arief: (di ruang Jaksa Agung) Saya menunjuk Anda Plt. JAM Pidsus. Saya membaca semua berita acara Anda. Saya suka berita acara yang lengkap. Jangan buat saya menyesal.
+narrator [?menteri_diperiksa]: Di layar televisi ruang tunggu, Menteri Iskandar Mulya memakai rompi tahanan. Ia masih berteriak tentang mafia tambang. Separuh teriakannya benar.
+? Apa langkah pertamamu sebagai Plt. JAM Pidsus?
+* [10 i+2 l+3 +menteri_tersangka +perkara_dikunci] Pastikan semua perkara besar tetap berjalan dengan tim yang sama; buat matriks perkara yang diketahui Jaksa Agung secara langsung; dan catat setiap permintaan informasi dari pejabat mana pun tentang perkara Wiratama.
+> Dalam dua minggu, buku catatan permintaan informasi itu berisi satu nama, empat kali: Wakil Jaksa Agung Johan Saputra.
+! Pergantian pimpinan tidak boleh menghentikan perkara. Pencatatan permintaan informasi menjaga akuntabilitas dan menunjukkan pola intervensi bila ada.
+* [5 l+2 +menteri_tersangka] Rombak tim dan susun prioritas baru sesuai gaya kepemimpinanmu.
+> Tim baru butuh waktu belajar. Dua jaksa senior yang paling paham berkas Wiratama dipindahkan ke direktorat lain atas usul Wakil Jaksa Agung.
+! Perubahan tim di tengah perkara besar berisiko kehilangan pengetahuan perkara dan membuka celah intervensi.

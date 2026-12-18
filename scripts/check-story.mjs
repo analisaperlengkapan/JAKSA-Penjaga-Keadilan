@@ -1,219 +1,294 @@
+#!/usr/bin/env node
+/*
+ * Pemeriksa cerita JAKSA.
+ *
+ * 1. Mengompilasi story/*.txt ke berkas sementara (validasi compiler) dan
+ *    memastikan js/vn-data.js tidak basi.
+ * 2. Memeriksa struktur data hasil kompilasi.
+ * 3. Menyimulasikan ribuan permainan dengan aturan yang sama seperti
+ *    js/vn.js (syarat, rute, ending) untuk memastikan tidak ada jalan buntu,
+ *    setiap saga bisa diselesaikan, dan setiap bab serta ending dapat dicapai.
+ *    Strategi: terbaik, terburuk, acak, campuran (sebagian besar terbaik,
+ *    dengan variasi jejak saga sebelumnya), bertahan (pilihan terburuk yang
+ *    tidak langsung mengakhiri cerita), dan integritas rendah.
+ *    Galat menggagalkan pemeriksaan; bab/ending yang tidak tercapai hanya
+ *    peringatan, kecuali ending cepat.
+ *
+ *   node scripts/check-story.mjs            # pemeriksaan standar
+ *   node scripts/check-story.mjs --runs=2000 # simulasi lebih banyak
+ */
 import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
 import vm from 'node:vm';
+import { fileURLToPath } from 'node:url';
 
-const dataSource = fs.readFileSync(new URL('../js/vn-data.js', import.meta.url), 'utf8');
-const engineSource = fs.readFileSync(new URL('../js/vn.js', import.meta.url), 'utf8');
-const context = { window: {} };
-vm.createContext(context);
-vm.runInContext(dataSource, context);
-const D = context.window.VN_DATA;
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const runsArg = process.argv.find((a) => a.startsWith('--runs='));
+const RUNS = runsArg ? parseInt(runsArg.slice(7), 10) : 600;
+const problems = [];
+const warnings = [];
+const problem = (msg) => problems.push(msg);
+const warn = (msg) => warnings.push(msg);
 
-assert.match(engineSource, /endingScale: state\.endingScale/, 'save() must persist the ending scale');
-assert.match(engineSource, /function savedEndingScale/, 'resume must recover legacy ending scales');
-assert.match(engineSource, /endingScale: savedEndingScale\(saved\)/, 'resume must use the recovered ending scale');
-assert.match(engineSource, /scoreCeilingCache = playableScoreCeiling\(\)/, 'maxScore must use the playable ceiling');
-assert.doesNotMatch(engineSource, /D\.end\.maxScore/, 'maxScore must not fall back to a hardcoded total');
-assert.match(engineSource, /opt\.end \|\| opt\.finish/, 'finish options must be terminal in the score walk');
-assert.match(engineSource, /epiId: epiBeatId/, 'save() must persist the epilogue beat id');
-assert.match(engineSource, /function savedEpiIndex/, 'resume must map legacy epilogue indexes');
-assert.match(engineSource, /epiIndex = savedEpiIndex\(saved\)/, 'resume must use the mapped epilogue index');
-assert.doesNotMatch(engineSource, /epiIndex = saved\.epi \|\| 0/, 'resume must not trust the old epilogue index');
-
-const byId = new Map(D.chapters.map((chapter, index) => [chapter.id, index]));
-assert.equal(byId.size, D.chapters.length, 'duplicate chapter id');
-const endingIds = new Set(D.end.endings.map((ending) => ending.id));
-for (const chapter of D.chapters) {
-  if (chapter.next != null) assert(byId.has(chapter.next), `dangling next ${chapter.id} -> ${chapter.next}`);
-  if (chapter.branch) assert(byId.has(chapter.after), `dangling after ${chapter.id} -> ${chapter.after}`);
-  if (chapter.end) assert(endingIds.has(chapter.end), `dangling end ${chapter.id} -> ${chapter.end}`);
-  for (const choice of chapter.choices || []) {
-    for (const option of choice.options || []) {
-      if (option.next != null) assert(byId.has(option.next), `dangling option next ${chapter.id} -> ${option.next}`);
-      if (option.end) assert(endingIds.has(option.end), `dangling option end ${chapter.id} -> ${option.end}`);
-    }
-  }
-}
-const main = D.chapters.filter((chapter) => !chapter.branch);
-const mainIndex = new Map(main.map((chapter, index) => [chapter.id, index]));
-const targeted = new Set();
-for (const chapter of D.chapters) {
-  for (const choice of chapter.choices || []) {
-    for (const option of choice.options || []) if (option.next != null) targeted.add(option.next);
-  }
-}
-const branchesAfter = {};
-for (const chapter of D.chapters) {
-  if (!chapter.branch || targeted.has(chapter.id)) continue;
-  (branchesAfter[chapter.after] ||= []).push(chapter);
-}
-
-const memo = new Map();
-const visiting = new Set();
-function continuation(chapterIndex) {
-  const chapter = D.chapters[chapterIndex];
-  if (chapter.end) return 0;
-  let best = -Infinity;
-  if (chapter.next != null && byId.has(chapter.next)) {
-    best = Math.max(best, walk(byId.get(chapter.next), 0));
-  } else if (!chapter.branch) {
-    const next = main[mainIndex.get(chapter.id) + 1];
-    if (next) best = Math.max(best, walk(byId.get(next.id), 0));
-  } else if (mainIndex.has(chapter.after)) {
-    const next = main[mainIndex.get(chapter.after) + 1];
-    if (next) best = Math.max(best, walk(byId.get(next.id), 0));
-  }
-  if (!chapter.branch) {
-    for (const branch of branchesAfter[chapter.id] || []) best = Math.max(best, walk(byId.get(branch.id), 0));
-  }
-  return best === -Infinity ? 0 : best;
-}
-function walk(chapterIndex, decision) {
-  const key = `${chapterIndex}:${decision}`;
-  if (memo.has(key)) return memo.get(key);
-  if (visiting.has(key)) return 0;
-  visiting.add(key);
-  const chapter = D.chapters[chapterIndex];
-  const choices = chapter.choices || [];
-  let best = 0;
-  if (decision >= choices.length) {
-    best = continuation(chapterIndex);
-  } else {
-    for (const option of choices[decision].options || []) {
-      let value = option.points || 0;
-      if (option.end) {
-        // terminal
-      } else if (option.next != null && byId.has(option.next)) {
-        value += walk(byId.get(option.next), 0);
-      } else if (decision < choices.length - 1) {
-        value += walk(chapterIndex, decision + 1);
-      } else {
-        value += continuation(chapterIndex);
-      }
-      best = Math.max(best, value);
-    }
-  }
-  visiting.delete(key);
-  memo.set(key, best);
-  return best;
-}
-
-const ceiling = walk(0, 0);
-assert.equal(ceiling, 104907, 'playable score ceiling changed; update rank regression');
-assert.equal(D.end.maxScore, undefined, 'hardcoded maxScore must be removed');
-const rankAt = (score, scale) => D.end.ranks.find((rank) => score / scale >= rank.minPct);
-assert.equal(rankAt(ceiling, ceiling).name, 'Jaksa Agung: Karier Teladan', 'top rank must be reachable at the playable ceiling');
-assert.notEqual(rankAt(ceiling, 135042).name, 'Jaksa Agung: Karier Teladan', 'raw option total must not be used as the rank scale');
-
-const meja = D.chapters.find((chapter) => chapter.id === 119);
-const mejaOptions = meja.choices.at(-1).options;
-const stops = mejaOptions.filter((option) => option.finish);
-assert.equal(stops.length, 2, 'both Meja Agung stop options must reach the epilogue');
-for (const stop of stops) {
-  assert.equal(stop.endingScale, 39032, 'stop option must use the original Meja Agung scale');
-  assert.equal(stop.end, undefined, 'stop option must not jump straight to an ending');
-  assert.equal(stop.next, undefined, 'stop option must not jump to another chapter');
-}
-assert.equal(mejaOptions.filter((option) => option.next === 1000).length, 1, 'only the world-file option opens Berkas Dunia');
-
-const flags = new Set(['last_guardian', 'reform_institutionalized', 'sovereignty_defended', 'guardian_integrity']);
-const pct = 39007 / stops[0].endingScale;
-const ending = D.end.endings.find((item) => {
-  if (item.early) return false;
-  if (item.requiresFlag && !flags.has(item.requiresFlag)) return false;
-  if (item.requiresFlags && !item.requiresFlags.every((flag) => flags.has(flag))) return false;
-  if (item.requiresAnyFlag && !item.requiresAnyFlag.some((flag) => flags.has(flag))) return false;
-  if (item.excludesFlag && flags.has(item.excludesFlag)) return false;
-  if (item.excludesFlags && item.excludesFlags.some((flag) => flags.has(flag))) return false;
-  if (item.minPct != null && pct < item.minPct) return false;
-  if (item.maxPct != null && pct > item.maxPct) return false;
-  if (item.minIntegrity != null && 100 < item.minIntegrity) return false;
-  if (item.maxIntegrity != null && 100 > item.maxIntegrity) return false;
-  return true;
+/* ---------- 1. kompilasi & kesegaran data ---------- */
+const tmp = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'jaksa-')), 'vn-data.js');
+execFileSync(process.execPath, [path.join(ROOT, 'scripts', 'build-story.mjs')], {
+  env: { ...process.env, STORY_OUT: tmp },
+  stdio: ['ignore', 'ignore', 'inherit']
 });
-assert.equal(ending.id, 'penjaga_keadilan');
-
-const nineSeats = D.epilogue.beats.find((beat) => beat.text.includes('Sembilan kursi kosong'));
-assert(nineSeats, 'nine-seat epilogue beat missing');
-assert.equal(nineSeats.unless, 'ninth_seat');
-assert(nineSeats.unlessAny.includes('eternal_guardian11'));
-
-const finaleOptions = D.chapters.find((chapter) => chapter.id === 8119).choices[0].options;
-const finaleFlags = new Set();
-for (const option of finaleOptions) {
-  const category = option.flags.find((flag) => /^saga9_final_/.test(flag));
-  assert(category, `finale option ${option.end} has no specific flag`);
-  finaleFlags.add(category);
-  const ending = D.end.endings.find((item) => item.id === option.end);
-  assert(ending, `finale ending missing: ${option.end}`);
-  assert(ending.requiresFlags.includes(category), `ending ${option.end} does not require ${category}`);
-}
-assert(finaleFlags.size >= 2, 'finale options must use distinct outcome flags');
-
-function allowed(beat, flags) {
-  if (beat.requires && !flags.has(beat.requires)) return false;
-  if (beat.requiresAll && !beat.requiresAll.every((flag) => flags.has(flag))) return false;
-  if (beat.requiresAnyFlag && !beat.requiresAnyFlag.some((flag) => flags.has(flag))) return false;
-  if (beat.unless && flags.has(beat.unless)) return false;
-  if (beat.unlessAny && beat.unlessAny.some((flag) => flags.has(flag))) return false;
-  return true;
+const committed = fs.readFileSync(path.join(ROOT, 'js', 'vn-data.js'), 'utf8');
+if (fs.readFileSync(tmp, 'utf8') !== committed) {
+  problem('js/vn-data.js basi: jalankan "npm run build:story" lalu commit hasilnya.');
 }
 
-const epiIds = D.epilogue.beats.map((beat) => beat.id);
-assert(epiIds.every((id) => typeof id === 'string' && id.length > 0), 'every epilogue beat needs an id');
-assert.equal(new Set(epiIds).size, epiIds.length, 'duplicate epilogue beat id');
+const ctx = { window: {} };
+vm.createContext(ctx);
+vm.runInContext(committed, ctx);
+const D = ctx.window.VN_DATA;
+assert.ok(D && Array.isArray(D.chapters), 'window.VN_DATA tidak terbaca');
 
-function epilogueIndexById(id, flags) {
-  return D.epilogue.beats.filter((beat) => allowed(beat, flags)).findIndex((beat) => beat.id === id);
+/* ---------- 2. struktur ---------- */
+const byId = new Map(D.chapters.map((c) => [c.id, c]));
+const endingById = new Map(D.endings.map((e) => [e.id, e]));
+const sagaNums = D.sagas.map((s) => s.number);
+if (byId.size !== D.chapters.length) problem('ada id bab ganda');
+if (endingById.size !== D.endings.length) problem('ada id ending ganda');
+
+const pools = {};
+D.endings.forEach((e) => { if (e.pool) (pools[e.pool] ||= []).push(e); });
+for (const [pool, list] of Object.entries(pools)) {
+  if (list[list.length - 1].if) problem(`pool ending "${pool}": ending terakhir harus tanpa syarat`);
 }
-function legacyEpilogueIndex(savedEpi, flags) {
-  const visible = D.epilogue.beats.filter((beat) => allowed(beat, flags));
-  if (!visible.length) return 0;
-  const target = D.epilogue.beats[savedEpi];
-  if (target) {
-    const targetIndex = epilogueIndexById(target.id, flags);
-    if (targetIndex >= 0) return targetIndex;
-    for (let i = savedEpi + 1; i < D.epilogue.beats.length; i += 1) {
-      const nextIndex = epilogueIndexById(D.epilogue.beats[i].id, flags);
-      if (nextIndex >= 0) return nextIndex;
+if (!pools.final) problem('tidak ada ending final');
+
+function targetOk(t, where) {
+  if (t.next != null && !byId.has(t.next)) problem(`${where}: bab tujuan ${t.next} tidak ada`);
+  if (t.end && !endingById.has(t.end)) problem(`${where}: ending ${t.end} tidak ada`);
+  if (t.fin && !pools[t.fin]) problem(`${where}: pool ending ${t.fin} tidak ada`);
+}
+for (const ch of D.chapters) {
+  const where = `bab ${ch.id}`;
+  targetOk(ch, where);
+  (ch.routes || []).forEach((r) => targetOk(r, `${where} (rute)`));
+  if (ch.beats.some((b) => b.who !== 'narrator' && b.who !== 'you' && !D.cast[b.who])) problem(`${where}: tokoh tidak dikenal`);
+  (ch.choices || []).forEach((choice, di) => {
+    if (choice.options.length < 2) problem(`${where} keputusan ${di + 1}: kurang dari dua opsi`);
+    if (!choice.options.some((o) => !o.if)) problem(`${where} keputusan ${di + 1}: tidak ada opsi tanpa syarat`);
+    choice.options.forEach((o, oi) => {
+      const w = `${where} keputusan ${di + 1} opsi ${oi + 1}`;
+      targetOk(o, w);
+      (o.routes || []).forEach((r) => targetOk(r, `${w} (rute)`));
+      if (!o.outcome || !o.why) problem(`${w}: hasil (>) atau alasan (!) kosong`);
+    });
+  });
+}
+for (const s of D.sagas) {
+  if (!byId.has(s.start)) problem(`saga ${s.number}: bab awal ${s.start} tidak ada`);
+  else if (byId.get(s.start).saga !== s.number) problem(`saga ${s.number}: bab awal berada di saga lain`);
+}
+// Setiap saga (kecuali terakhir) harus bisa berlanjut ke bab awal saga berikutnya.
+for (const s of D.sagas.slice(0, -1)) {
+  const nextStart = D.sagas.find((x) => x.number === s.number + 1)?.start;
+  const linked = D.chapters.some((ch) => ch.saga === s.number && (ch.choices || []).some((c) => c.options.some((o) => o.next === nextStart)));
+  if (!linked) problem(`saga ${s.number}: tidak ada opsi lanjut ke saga berikutnya (${nextStart})`);
+}
+
+/* ---------- 3. simulasi ---------- */
+const clamp = (v) => Math.max(0, Math.min(100, v));
+function freshState(saga) {
+  return {
+    chapter: saga.start, decision: 0, score: 0, maxScore: 0,
+    integrity: saga.stats.integrity, leadership: saga.stats.leadership, threat: saga.stats.threat,
+    flags: new Set(saga.flags || [])
+  };
+}
+function makeCheck(st) {
+  const has = (f) => st.flags.has(f);
+  const stat = (k) => (k === 'I' ? st.integrity : k === 'L' ? st.leadership : k === 'T' ? st.threat : k === 'P' ? (st.maxScore ? st.score / st.maxScore : 0) : 0);
+  return function check(c) {
+    if (!c) return true;
+    if (c.all && !c.all.every(has)) return false;
+    if (c.none && c.none.some(has)) return false;
+    if (c.any && !c.any.every((g) => g.some(has))) return false;
+    if (c.min && Object.keys(c.min).some((k) => stat(k) < c.min[k])) return false;
+    if (c.max && Object.keys(c.max).some((k) => stat(k) > c.max[k])) return false;
+    if (c.count && c.count.some((g) => g.flags.filter(has).length < g.n)) return false;
+    return true;
+  };
+}
+function pickEnding(pool, check) {
+  const list = pools[pool] || [];
+  return list.find((e) => check(e.if)) || list[list.length - 1];
+}
+// Flag yang sendirian menentukan ending saga/final tertentu (mis. ?protag_gugur).
+const SPECIAL_FLAGS = new Set(D.endings
+  .filter((e) => e.pool && e.if && e.if.all && e.if.all.length === 1 && !e.if.any && !e.if.min && !e.if.count)
+  .map((e) => e.if.all[0]));
+const visitedChapters = new Set();
+const reachedEndings = new Map();
+
+// strategy: 'best' | 'worst' | 'random'; carry=false berhenti di akhir saga.
+function play(sagaNum, strategy, { carry = false, rng = Math.random, variant = null } = {}) {
+  const saga = D.sagas.find((s) => s.number === sagaNum);
+  const st = freshState(saga);
+  if (variant) variant.forEach((f) => (f[0] === '-' ? st.flags.delete(f.slice(1)) : st.flags.add(f)));
+  const check = makeCheck(st);
+  const path = [];
+  for (let guard = 0; guard < 5000; guard += 1) {
+    const ch = byId.get(st.chapter);
+    if (!ch) return { error: `bab ${st.chapter} tidak ada`, path };
+    if (st.decision === 0) { path.push(ch.id); visitedChapters.add(ch.id); }
+    const choices = ch.choices || [];
+    let exit;
+    if (!choices.length) {
+      exit = (ch.routes || []).find((r) => check(r.if)) || (ch.end ? { end: ch.end } : ch.next != null ? { next: ch.next } : { fin: 'final' });
+    } else {
+      const choice = choices[st.decision];
+      const avail = choice.options.filter((o) => check(o.if));
+      if (!avail.length) return { error: `bab ${ch.id} keputusan ${st.decision + 1}: tidak ada opsi tersedia`, path };
+      let opt;
+      const survives = (o) => !o.end && !(o.routes || []).some((r) => r.end);
+      const safe = avail.filter(survives);
+      if (strategy === 'random') opt = avail[Math.floor(rng() * avail.length)];
+      else if (strategy === 'mixed' && rng() < 0.25) opt = (safe.length ? safe : avail)[Math.floor(rng() * (safe.length || avail.length))];
+      else if (strategy === 'sink') {
+        // Menekan integritas serendah mungkin tanpa langsung mengakhiri cerita
+        // dan tanpa mengambil flag yang memicu ending khusus (gugur, kursi tinggi, ...).
+        const plain = safe.filter((o) => !(o.flags || []).some((f) => SPECIAL_FLAGS.has(f)));
+        const pool = plain.length ? plain : safe.length ? safe : avail;
+        opt = pool.slice().sort((a, b) => (a.integrity || 0) - (b.integrity || 0) || (a.points || 0) - (b.points || 0))[0];
+      } else if (strategy === 'survive') {
+        // Pilihan terburuk yang tidak langsung mengakhiri cerita; di akhir saga memilih berhenti.
+        const pool = safe.length ? safe : avail;
+        opt = pool.slice().sort((a, b) => (a.points || 0) - (b.points || 0) || ((b.fin ? 1 : 0) - (a.fin ? 1 : 0)))[0];
+      } else {
+        const sorted = avail.slice().sort((a, b) => (strategy !== 'worst' ? (b.points || 0) - (a.points || 0) : (a.points || 0) - (b.points || 0))
+          || ((b.next != null ? 1 : 0) - (a.next != null ? 1 : 0)));
+        opt = sorted[0];
+      }
+      const best = Math.max(0, ...avail.map((o) => o.points || 0));
+      st.score += opt.points || 0;
+      st.maxScore += best;
+      st.integrity = clamp(st.integrity + (opt.integrity || 0));
+      st.leadership = clamp(st.leadership + (opt.leadership || 0));
+      st.threat = clamp(st.threat + (opt.threat || 0));
+      (opt.flags || []).forEach((f) => st.flags.add(f));
+      const last = st.decision >= choices.length - 1;
+      exit = (opt.routes || []).find((r) => check(r.if))
+        || (opt.next != null ? { next: opt.next } : opt.end ? { end: opt.end } : opt.fin ? { fin: opt.fin } : null);
+      if (!exit && !last) { st.decision += 1; continue; }
+      if (!exit) exit = (ch.routes || []).find((r) => check(r.if)) || (ch.end ? { end: ch.end } : ch.next != null ? { next: ch.next } : { fin: 'final' });
+    }
+    if (exit.end || exit.fin) {
+      const e = exit.end ? endingById.get(exit.end) : pickEnding(exit.fin, check);
+      st.flags.add(`end_${e.id}`);
+      reachedEndings.set(e.id, (reachedEndings.get(e.id) || 0) + 1);
+      return { ending: e, path, st };
+    }
+    const target = byId.get(exit.next);
+    if (!target) return { error: `bab ${ch.id}: tujuan ${exit.next} tidak ada`, path };
+    if (target.saga !== ch.saga && !carry) {
+      // Berhenti di perbatasan saga seperti pemain yang memilih lanjut: dihitung sukses.
+      return { crossed: target.saga, path, st };
+    }
+    st.chapter = exit.next;
+    st.decision = 0;
+  }
+  return { error: 'putaran tak berujung (lebih dari 5000 langkah)', path };
+}
+
+// Pembangkit acak deterministik supaya hasil pemeriksaan stabil.
+function mulberry32(seed) {
+  return function () {
+    seed |= 0; seed = (seed + 0x6d2b79f5) | 0;
+    let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+const rng = mulberry32(20260102);
+const summary = [];
+for (const n of sagaNums) {
+  const best = play(n, 'best');
+  if (best.error) problem(`saga ${n} (terbaik): ${best.error} · jalur ${best.path.join('>')}`);
+  else if (best.ending && best.ending.kind === 'early') problem(`saga ${n} (terbaik) berakhir cepat di "${best.ending.id}"`);
+  else if (best.ending && best.ending.kind === 'saga' && best.ending.if == null && pools[best.ending.pool].length > 1) {
+    warn(`saga ${n} (terbaik) hanya mencapai ending cadangan "${best.ending.id}"`);
+  }
+  const worst = play(n, 'worst');
+  if (worst.error) problem(`saga ${n} (terburuk): ${worst.error}`);
+  let errs = 0;
+  for (let i = 0; i < RUNS; i += 1) {
+    const r = play(n, 'random', { rng });
+    if (r.error) { errs += 1; if (errs <= 3) problem(`saga ${n} (acak): ${r.error} · jalur ${r.path.join('>')}`); }
+  }
+  summary.push(`Saga ${n}: terbaik → ${best.ending ? best.ending.id : `lanjut ke Saga ${best.crossed}`}, terburuk → ${worst.ending ? worst.ending.id : '-'}`);
+}
+// Strategi bertahan dengan pilihan terburuk: menguji ending cadangan setiap saga.
+for (const n of sagaNums) {
+  const r = play(n, 'survive');
+  if (r.error) problem(`saga ${n} (bertahan): ${r.error}`);
+  else summary.push(`Saga ${n} bertahan dengan pilihan terburuk → ${r.ending ? r.ending.id : `lanjut ke Saga ${r.crossed}`}`);
+}
+// Strategi menekan integritas: menguji ending cadangan berintegritas rendah.
+// Bila simulasi sampai di perbatasan saga, ia dianggap berhenti di akhir saga itu.
+for (const n of sagaNums) {
+  const r = play(n, 'sink');
+  if (r.error) { problem(`saga ${n} (integritas rendah): ${r.error}`); continue; }
+  let e = r.ending;
+  if (!e && pools[`s${n}`]) {
+    e = pickEnding(`s${n}`, makeCheck(r.st));
+    reachedEndings.set(e.id, (reachedEndings.get(e.id) || 0) + 1);
+  }
+  summary.push(`Saga ${n} integritas rendah (I=${r.st.integrity}) → ${e ? e.id : `lanjut ke Saga ${r.crossed}`}`);
+}
+// Permainan penuh dari Saga I sampai akhir final.
+const full = play(sagaNums[0], 'best', { carry: true });
+if (full.error) problem(`permainan penuh: ${full.error}`);
+else if (!full.ending || full.ending.kind !== 'final') problem(`permainan penuh tidak mencapai akhir final (berhenti di ${full.ending && full.ending.id})`);
+else summary.push(`Permainan penuh: ${full.path.length} bab, ${full.st.score}/${full.st.maxScore} poin, akhir "${full.ending.id}"`);
+for (let i = 0; i < Math.max(50, RUNS / 6); i += 1) {
+  const r = play(sagaNums[0], 'random', { carry: true, rng });
+  if (r.error) { problem(`permainan penuh acak: ${r.error}`); break; }
+}
+// Permainan campuran per saga: sebagian besar pilihan baik, sesekali pilihan lain
+// yang tidak langsung mengakhiri cerita, dengan variasi jejak dari saga sebelumnya.
+const VARIANTS = [null, ['-bagas_pulih', 'bagas_lpka'], ['-bagas_pulih', 'bagas_lpka', 'bagas_kembali'], ['-kael_dpo', 'kirana_tewas', '-kirana_saksi']];
+for (const n of sagaNums) {
+  for (let i = 0; i < RUNS; i += 1) {
+    const r = play(n, 'mixed', { rng, variant: VARIANTS[i % VARIANTS.length] });
+    if (r.error) { problem(`saga ${n} (campuran): ${r.error}`); break; }
+    // Separuh simulasi yang sampai di perbatasan saga memilih berhenti di akhir saga.
+    if (r.crossed && i % 2) {
+      const saga = D.sagas.find((s) => s.number === n);
+      const pool = `s${n}`;
+      if (pools[pool]) {
+        const e = pickEnding(pool, makeCheck(r.st));
+        reachedEndings.set(e.id, (reachedEndings.get(e.id) || 0) + 1);
+      }
+      void saga;
     }
   }
-  return Math.min(savedEpi, visible.length - 1);
 }
 
-const baseFlags = ['saga2_final', 'saga3_final', 'saga4_final', 'saga5_final', 'saga6_final', 'saga7_final', 'saga8_final', 'saga9_final'];
-const reformOnly = /jendela tetap terbuka|rapat tertutup|Dana desa datang lagi|Kursi dunia masih punya veto|Perang informasi tidak hilang|Koperasi kami belajar/i;
-for (const option of finaleOptions) {
-  const flags = new Set([...baseFlags, ...option.flags]);
-  const category = option.flags.find((flag) => /^saga9_final_/.test(flag));
-  const visibleFinale = D.epilogue.beats.filter((beat) => {
-    if (!allowed(beat, flags)) return false;
-    return (beat.requiresAnyFlag || []).some((flag) => flag.startsWith('saga9_final_'));
-  });
-  assert(visibleFinale.length > 0, `no Saga XI epilogue beats for ${option.end}`);
-  for (const beat of visibleFinale) {
-    assert(beat.requiresAnyFlag.some((flag) => flags.has(flag)), `beat not gated for ${option.end}: ${beat.text}`);
-  }
-  assert(visibleFinale.some((beat) => beat.requiresAnyFlag.includes(category)), `no category beat for ${option.end}`);
-  if (category === 'saga9_final_abadi') {
-    for (const beat of visibleFinale) assert.doesNotMatch(beat.text, reformOnly, `reform beat leaks into Penjaga Abadi: ${beat.text}`);
-  }
-}
-const abadiFlags = new Set([...baseFlags, 'saga9_final_abadi', 'eternal_guardian11']);
-const lastReformBeat = D.epilogue.beats.find((beat) => beat.text.includes('jendela tetap terbuka'));
-assert(lastReformBeat, 'reform closing beat missing');
-const legacyIndex = D.epilogue.beats.indexOf(lastReformBeat);
-const mappedIndex = legacyEpilogueIndex(legacyIndex, abadiFlags);
-const mappedBeat = D.epilogue.beats.filter((beat) => allowed(beat, abadiFlags))[mappedIndex];
-assert(mappedBeat, 'legacy epilogue mapping returned no beat');
-assert(mappedBeat.requiresAnyFlag?.includes('saga9_final_abadi'), `legacy index skipped the ending-specific epilogue: ${mappedBeat.text}`);
-const visibleAbadi = D.epilogue.beats.filter((beat) => allowed(beat, abadiFlags));
-assert.equal(legacyEpilogueIndex(9999, abadiFlags), visibleAbadi.length - 1, 'out-of-range epilogue index must clamp to the last visible beat');
+D.chapters.forEach((ch) => { if (!visitedChapters.has(ch.id)) warn(`bab ${ch.id} tidak pernah dikunjungi simulasi`); });
+D.endings.forEach((e) => {
+  if (reachedEndings.has(e.id)) return;
+  if (e.kind === 'early') problem(`ending cepat "${e.id}" tidak pernah tercapai`);
+  else warn(`ending ${e.kind} "${e.id}" tidak tercapai dalam simulasi (mungkin butuh kombinasi pilihan khusus)`);
+});
 
-for (const beat of D.epilogue.beats) {
-  assert.notEqual(beat.requires, 'saga9_final', `generic saga9_final epilogue gate: ${beat.text}`);
-  if (!/tidak ada kursi terakhir|tidak lagi ingin menjadi penjaga terakhir/.test(beat.text)) continue;
-  assert(beat.unlessAny?.includes('eternal_guardian11'), `unguarded legacy beat: ${beat.text}`);
+/* ---------- laporan ---------- */
+console.log(`Cerita: ${D.sagas.length} saga · ${D.chapters.length} bab · ${D.endings.length} ending · ${RUNS} simulasi acak per saga`);
+summary.forEach((s) => console.log(`  ${s}`));
+console.log(`Bab terkunjungi: ${visitedChapters.size}/${D.chapters.length} · ending tercapai: ${reachedEndings.size}/${D.endings.length}`);
+warnings.forEach((w) => console.log(`PERINGATAN ${w}`));
+if (problems.length) {
+  problems.forEach((p) => console.error(`GALAT ${p}`));
+  console.error(`\n${problems.length} galat.`);
+  process.exit(1);
 }
-
-console.log(`Story checks passed: ceiling ${ceiling}, original finish ${ending.name}, finale and epilogue ids clean.`);
+console.log('OK');

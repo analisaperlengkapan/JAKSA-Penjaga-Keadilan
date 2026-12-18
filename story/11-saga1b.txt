@@ -1,0 +1,493 @@
+// =====================================================================
+// SAGA I · AKAR SERABUT — bagian B (Akta 4–5 + ending Saga I)
+// Benang pertama muncul: dua perkara yang tampak tak berhubungan
+// ternyata dirancang di meja notaris yang sama.
+// =====================================================================
+
+@@CAST
+harun | Harun Wijaya | HW | Kepala Desa Sukamaju | Kepala Desa | #b8a07a | peci grey mustache | Harun Wijaya, Kepala Desa Sukamaju dua periode. Dihormati warga, sakit jantung, dan terlalu percaya pada sekretarisnya.
+tono | Tono Sutisna | TS | Sekretaris Desa Sukamaju | Sekretaris Desa | #9c8c6c | short glasses | Tono Sutisna, sekretaris desa yang rajin, sopan, dan selalu membawa stempel desa di saku kemejanya.
+seno | Seno Hartanto | SH | Direktur CV Tunas Mandiri | Kontraktor | #8b7b9c | suit short mustache | Seno Hartanto, kontraktor muda dengan mobil terlalu mengilap untuk proyek jalan desa.
+wibisono | Bayu Wibisono | BW | Notaris & PPAT · Waringin | Notaris | #b49a6a | suit grey glasses | Bayu Wibisono, notaris paling sibuk di Waringin. Ramah kepada semua orang, terutama orang yang sedang kesulitan.
+auditor | Galih Saputra | GS | Auditor · Perwakilan BPKP Provinsi | Auditor Negara | #8fb3a3 | short glasses | Galih Saputra, auditor yang menghitung kerugian negara sampai ke pecahan rupiah.
+merpati | Merpati | ?? | Pengirim surat tanpa nama | Tak Dikenal | #b9bccb | shadow | Seseorang yang mengirim surat tanpa nama dengan cap burung merpati. Selalu tahu sedikit lebih banyak darimu.
+@@END
+
+// ---------------------------------------------------------------------
+@@ACT 4 | Surat Merpati | Jalan desa dua kilometer yang hanya ada di atas kertas | Jaksa Fungsional Seksi Pidsus · Ajun Jaksa · Kejari Waringin
+@promote Rotasi antarseksi: Kajari Endah memindahkanmu dari Seksi Pidum ke Seksi Pidsus Kejari Waringin. Dari perkara orang kecil ke perkara uang negara, dari menuntut ke menyidik.
+@jenjang pidsus
+// ---------------------------------------------------------------------
+
+@@CLUE b_surat_merpati | Surat bercap merpati | Pengaduan tanpa nama, diketik rapi, amplop dicap burung merpati biru. Isinya akurat sampai ke nomor rekening desa.
+@@CLUE b_ttd_tempel | Tanda tangan tempelan | Tanda tangan Kades Harun di tujuh dokumen LPJ identik sampai ke titik tinta: hasil pindai yang ditempel, bukan tanda tangan basah.
+@@CLUE b_invoice_tunas | Garis printer yang sama | Faktur CV Tunas Mandiri punya garis tinta bocor yang sama dengan surat-surat yang dicetak di printer kantor desa.
+@@CLUE b_akta_tunas | Akta CV Tunas Mandiri | CV Tunas Mandiri didirikan di kantor Notaris Bayu Wibisono; direkturnya Seno, adik ipar Sekdes Tono.
+@@CLUE b_buku_kas_tono | Buku kas kedua | Buku kas tulisan tangan Tono: pembagian uang proyek, termasuk catatan "Pak W — jasa legal 10%".
+@@CLUE b_merpati_jejak | Ongkos kirim dari yayasan | Kurir surat merpati dibayar oleh rekening "Yayasan Adiwangsa Cendekia" di ibu kota.
+
+@@NODE tono | Tono Sutisna | 1 | Sekdes, pemalsu laporan dana desa | ?b_ttd_tempel|b_buku_kas_tono
+@@NODE seno | Seno Hartanto | 1 | Kontraktor fiktif CV Tunas Mandiri | ?b_akta_tunas|b_invoice_tunas
+@@NODE merpati | "Merpati" | 2 | Pengirim surat tanpa nama | ?b_surat_merpati
+@@NODE adiwangsa | Yayasan Adiwangsa Cendekia | 3 | Membayar kurir surat merpati | ?b_merpati_jejak
+@@LINK seno | tono | Adik ipar; faktur dibuat di kantor desa | ?b_invoice_tunas|b_akta_tunas
+@@LINK adiwangsa | merpati | Membayar ongkos kirim surat | ?b_merpati_jejak
+
+=== 1401 | Surat Bercap Merpati
+@place Kejari Waringin · Ruang Seksi Pidsus
+@time Tahun 2 · Bulan ke-8
+@bg office
+@focus Menindaklanjuti pengaduan masyarakat: pengumpulan data dan keterangan sebelum penyelidikan.
+@note Pengaduan tanpa nama menuduh Kades Sukamaju menyelewengkan Dana Desa Rp1,2 miliar untuk jalan fiktif. Pengaduan anonim tetap bisa ditindaklanjuti, tetapi harus diverifikasi sebelum ada tindakan terhadap seseorang.
+narrator: Kamu dipindahkan ke Seksi Pidana Khusus pada Senin pagi. Mejamu yang baru menghadap jendela, dan jendela itu menghadap tembok.
+endah: Pidsus tidak lebih mulia daripada Pidum, {nama}. Hanya lebih sepi. Orang yang kamu periksa di sini biasanya pandai berpakaian dan punya pengacara sebelum punya masalah.
+dimas: Saya ikut dipindah. Katanya karena kita berdua "cocok bekerja sama". Saya curiga Bu Kajari cuma malas memisahkan kita.
+sari: Ada surat untuk Seksi Pidsus. Tanpa nama pengirim. Lihat capnya.
+narrator: Amplop cokelat biasa. Di sudut kirinya, cap tinta biru berbentuk burung merpati yang sedang terbang. Isinya diketik rapi, satu spasi, tanpa satu kesalahan ketik.
+merpati: "Dana Desa Sukamaju tahun lalu Rp1,2 miliar untuk jalan dua kilometer. Jalannya hanya enam ratus meter. Laporan ditandatangani Kades Harun. Rekening penerima: CV Tunas Mandiri. Periksa siapa yang memegang stempel."
+dimas: Surat kaleng. Biasanya dari lawan politik pilkades. Tapi yang ini... nomor rekeningnya lengkap.
+endah: Kalimat terakhir itu aneh. "Periksa siapa yang memegang stempel." Bukan "tangkap Kades". Pengirimnya tahu lebih banyak daripada yang ia tulis.
+? Bagaimana kamu menindaklanjuti surat itu?
+* [10 i+2 l+1 +b_surat_merpati +pulbaket_desa] Ajukan telaahan kepada pimpinan untuk pengumpulan data dan keterangan secara tertutup: cek dokumen APBDes, laporan realisasi, dan kondisi fisik jalan.
+> Endah menandatangani surat perintah tugas tanpa banyak bicara, lalu menyelipkan amplop merpati ke dalam map dengan hati-hati, seperti menyimpan sesuatu yang bisa menggigit.
+! Laporan masyarakat, termasuk yang anonim, dapat ditindaklanjuti dengan pengumpulan data dan keterangan. Verifikasi diperlukan sebelum suatu peristiwa ditingkatkan ke penyelidikan atau penyidikan.
+* [3 t+5 +b_surat_merpati +harun_dipanggil] Panggil Kades Harun ke kantor besok untuk dimintai klarifikasi terbuka.
+> Pemanggilan Kades menyebar ke grup desa dalam satu jam. Malamnya, seseorang membakar ban di depan rumah Harun.
+! Pemanggilan terbuka terhadap orang yang belum jelas perannya bisa merusak nama baik dan memberi waktu pelaku sebenarnya menghilangkan bukti.
+* [1 i-1] Abaikan. Surat kaleng tidak bisa dipertanggungjawabkan.
+> Surat itu masuk laci. Tiga minggu kemudian, amplop merpati kedua datang dengan satu kalimat: "Kamu juga tidak membaca?"
+! Pengaduan anonim memang perlu disikapi hati-hati, tetapi informasi yang spesifik dan dapat diverifikasi tidak seharusnya diabaikan.
+
+=== 1402 | Jalan yang Hanya Ada di Kertas
+@place Desa Sukamaju · Jalan Usaha Tani
+@time Tahun 2 · Bulan ke-9
+@bg village
+@focus Membandingkan dokumen dengan kondisi fisik dan menguji keaslian tanda tangan.
+@note Jalan yang dilaporkan dua kilometer ternyata enam ratus meter. Semua laporan ditandatangani Kades Harun, padahal pada bulan itu ia menjalani operasi jantung di rumah sakit provinsi.
+@puzzle Bagaimana orang yang sedang dioperasi menandatangani tujuh laporan dalam satu minggu?
+narrator: Jalan usaha tani Sukamaju berakhir tiba-tiba di tengah sawah, seperti kalimat yang dipotong. Setelah enam ratus meter beton, yang ada hanya pematang dan seekor kerbau yang menatapmu dengan bosan.
+dimas: Papan proyeknya bilang 2.000 meter. Kerbau itu bilang 600. Saya lebih percaya kerbau.
+harun: Saya Harun, kepala desa. Saya dengar ada jaksa datang. Silakan periksa apa saja. Saya tidak punya yang perlu disembunyikan, kecuali jahitan di dada saya.
+narrator: Harun membuka dua kancing kemejanya. Bekas operasi memanjang dari tulang dada sampai ulu hati.
+harun: Bulan Agustus saya di rumah sakit provinsi tiga minggu. Yang mengurus desa Sekdes Tono. Dia yang pegang stempel.
+tono: Betul, Pak Jaksa. Tapi Pak Kades tetap tanda tangan semua laporan. Saya antar dokumennya ke rumah sakit setiap hari. Saya ini cuma staf.
+narrator: Tono tersenyum sopan. Di saku kemejanya, kotak stempel desa membuat tonjolan kecil berbentuk persegi.
+narrator: Malamnya, kamu menjajarkan tujuh lembar laporan realisasi di meja. Tanda tangan Harun di ketujuhnya identik. Bukan mirip: identik, sampai ke titik tinta yang sedikit melebar di ujung huruf H.
+? Apa yang kamu lakukan dengan temuan tanda tangan itu?
+* [10 i+2 +b_ttd_tempel +ttd_diuji] Minta pemeriksaan laboratorium forensik atas dokumen asli, dan cocokkan dengan catatan rumah sakit tentang kondisi Harun pada tanggal-tanggal penandatanganan.
+> Laboratorium menyimpulkan tanda tangan itu hasil cetak dari satu pindaian. Rumah sakit mencatat Harun dalam perawatan intensif pada empat dari tujuh tanggal itu.
+! Keaslian tanda tangan diuji melalui pemeriksaan ahli. Dokumen pembanding dan alibi yang tercatat dapat menguatkan atau membantah suatu tuduhan.
+* [4 i+1 +b_ttd_tempel] Catat saja kecurigaanmu. Tanda tangan mirip itu wajar untuk orang yang sering menandatangani.
+> Kecurigaan itu tertulis di catatanmu dengan tanda tanya besar. Tanpa uji ahli, tanda tanya itu tetap tanda tanya.
+! Kecurigaan perlu diuji agar menjadi bukti. Tanpa pemeriksaan ahli, temuan penting bisa dianggap sekadar asumsi.
+* [0 i-3 t+5 +harun_ditahan ->1452] Laporan ditandatangani Harun. Usulkan Harun ditetapkan tersangka dan ditahan sebelum ia kabur.
+> Harun digiring keluar rumah dengan sarung dan kopiah. Warga Sukamaju berkumpul di jalan, dan Tono menunduk sangat dalam.
+! Penetapan tersangka dan penahanan memerlukan bukti permulaan yang cukup. Tanda tangan di dokumen belum membuktikan siapa yang membuat dan memanfaatkan dokumen itu.
+
+=== 1452 | Kepala Desa Mogok Makan
+@branch 1402
+@place Rutan Waringin · Ruang Kunjungan
+@time Tahun 2 · Bulan ke-9
+@bg detention
+@focus Mengoreksi kekeliruan penahanan dan hak tersangka atas kesehatan.
+@note Harun mogok makan di rutan. Kondisinya memburuk, dan hasil laboratorium menunjukkan tanda tangannya ditempel. Penahanan dapat ditangguhkan atau dicabut bila alasannya tidak lagi terpenuhi.
+narrator: Harun duduk di kursi plastik dengan wajah abu-abu. Sudah empat hari ia hanya minum air. Dokter rutan menunggu di pintu dengan wajah cemas.
+harun: Saya tidak marah sama Pak Jaksa. Saya marah sama diri sendiri. Saya kasih stempel desa ke orang yang saya anggap anak.
+narrator: Di tanganmu, hasil laboratorium forensik yang datang tadi pagi: tujuh tanda tangan, satu sumber pindaian.
+endah: Kesalahan prosedur bukan akhir karier, {nama}. Mempertahankannya, itu baru akhir.
+? Apa yang kamu lakukan?
+* [10 i+4 l+1 +b_ttd_tempel +harun_dilepas] Usulkan pencabutan penahanan Harun karena bukti tidak mendukung perannya, pastikan perawatan medisnya, dan sampaikan permohonan maaf secara resmi.
+> Harun dibawa ke rumah sakit dengan ambulans, bukan mobil tahanan. Seminggu kemudian, ia mengirim pesan lewat istrinya: "Saya sudah makan. Tangkap orang yang benar."
+! Penahanan wajib dicabut bila alasannya tidak terpenuhi. Mengakui kekeliruan adalah bagian dari akuntabilitas penegak hukum.
+* [4 i+1 +b_ttd_tempel +harun_dilepas] Ajukan penangguhan penahanan karena alasan kesehatan, tetapi status tersangka tetap.
+> Harun pulang dengan status tersangka. Warga masih menunjuknya di jalan, dan Tono tetap bekerja di kantor desa.
+! Penangguhan penahanan karena kesehatan dimungkinkan, tetapi bila bukti tidak mendukung, status tersangka juga perlu ditinjau.
+
+=== 1403 | Faktur dari Printer yang Sama
+@place Kejari Waringin · Ruang Pidsus
+@time Tahun 2 · Bulan ke-10
+@bg archive
+@focus Menemukan pembuat dokumen palsu melalui jejak fisik dokumen dan struktur badan usaha.
+@note Faktur CV Tunas Mandiri dan surat-surat desa tampak dicetak dari printer yang sama. CV itu didirikan di kantor Notaris Wibisono, dengan direktur adik ipar Sekdes Tono.
+@puzzle Di mana faktur kontraktor itu sebenarnya dicetak?
+narrator: Sari menjepit faktur-faktur CV Tunas Mandiri di papan gabus. Di bawah lampu meja, setiap lembar punya garis tinta tipis yang sama, kira-kira dua sentimeter dari tepi kanan.
+sari: Printer yang bocor meninggalkan garis di tempat yang sama setiap kali mencetak. Saya punya tiga surat undangan dari kantor desa Sukamaju. Lihat.
+narrator: Garis yang sama. Di tempat yang sama. Dua sentimeter dari tepi kanan.
+dimas: Jadi kontraktornya mencetak faktur di kantor desa? Itu seperti maling mencetak surat izin di kantor polisi.
+narrator: Di map lain, salinan akta pendirian CV Tunas Mandiri. Direktur: Seno Hartanto. Komisaris: istri Seno. Dibuat di hadapan Notaris Bayu Wibisono, Waringin.
+endah: Seno Hartanto adalah adik istri Tono. Wibisono notaris setengah kota ini. Itu sendiri belum kejahatan.
+? Apa langkah berikutmu?
+* [10 i+2 +b_invoice_tunas +b_akta_tunas +penyidikan_desa] Usulkan peningkatan ke penyidikan, sita printer kantor desa beserta dokumen CV secara sah, dan minta auditor menghitung kerugian keuangan negara.
+> Printer berdebu itu dibungkus dan disegel. Galih, auditor dari Perwakilan BPKP, datang membawa koper penuh kalkulator dan mulai bertanya dengan suara datar yang menakutkan.
+! Penyidikan tindak pidana korupsi dapat dilakukan Kejaksaan. Kerugian keuangan negara perlu dihitung oleh auditor yang berwenang agar unsur kerugian dapat dibuktikan.
+* [5 +b_invoice_tunas] Langsung periksa Seno dan Tono hari ini juga.
+> Seno datang dengan pengacara. Tono datang dengan wajah tenang. Keduanya membantah, dan kamu belum punya hitungan kerugian.
+! Memeriksa terlapor sebelum bukti dokumen dan kerugian terkumpul memberi mereka peta tentang apa yang sudah dan belum kamu ketahui.
+? Surat merpati itu juga perlu dipahami. Siapa yang mengirimnya, dan mengapa?
+* [10 i+1 l+1 ->1451] Telusuri pengirimnya secara sah lewat data jasa ekspedisi, tanpa mengganggu penyidikan utama.
+> Dimas mendengus. "Kamu mau mengejar tukang pos?" Tetapi ia tetap mencatat nomor resi di sudut amplop.
+! Menguji motif dan sumber pelapor membantu menilai kredibilitas informasi, selama tidak dimaksudkan untuk mengintimidasi pelapor.
+* [6] Pengirimnya tidak penting. Fokus pada isi laporan.
+> Kamu memasukkan amplop merpati kembali ke map. Cap birunya menatapmu seperti mata kecil yang sabar.
+! Isi laporan memang yang terpenting. Namun memahami sumber informasi kadang membantu membaca gambaran yang lebih luas.
+
+=== 1451 | Jejak Kurir Merpati
+@branch 1403
+@next 1404
+@place Agen Ekspedisi Kilat Jaya · Jalan Pemuda
+@time Tahun 2 · Bulan ke-10
+@bg road
+@focus Permintaan data kepada pihak swasta dan perlindungan identitas pelapor.
+@note Data ekspedisi menunjukkan ongkos kirim dibayar dari rekening sebuah yayasan di ibu kota. Identitas pelapor tindak pidana korupsi dilindungi undang-undang.
+narrator: Agen ekspedisi itu sempit dan penuh kardus. Petugas di balik meja menatap surat tugasmu dengan curiga, lalu menatap nomor resi di layar.
+narrator: "Pengirim tunai di agen kami, Pak. Tapi ini pengiriman berlangganan. Ongkosnya ditagih bulanan ke rekening... Yayasan Adiwangsa Cendekia. Alamatnya di ibu kota."
+dimas: Yayasan pendidikan di ibu kota membayar ongkos surat kaleng soal jalan desa di Waringin? Siapa yang punya waktu sebanyak itu?
+narrator: Di layar, riwayat pengiriman berlangganan yang sama: puluhan amplop, ke puluhan kantor kejaksaan dan kepolisian, di belasan kabupaten. Selama tiga tahun.
+? Apa yang kamu lakukan dengan temuan ini?
+* [10 i+2 +b_merpati_jejak +merpati_dicatat] Catat temuan sebagai informasi intelijen, laporkan kepada pimpinan, dan jangan mengungkap identitas pelapor kepada siapa pun.
+> Endah membaca laporanmu dua kali. Lalu ia menatap jendela cukup lama. "Simpan ini. Jangan dibicarakan di grup mana pun."
+! Pelapor tindak pidana korupsi berhak atas perlindungan identitas. Informasi yang belum jelas relevansinya disimpan dan dilaporkan melalui jalur yang tepat.
+* [5 +b_merpati_jejak] Telepon yayasan itu dan tanyakan langsung siapa yang mengirim.
+> Telepon diangkat mesin penjawab dengan suara perempuan yang sangat sopan. Seminggu kemudian, langganan ekspedisi itu dihentikan.
+! Mengonfirmasi langsung kepada pihak yang belum jelas perannya bisa membuat sumber informasi menutup diri.
+* [1 i-2 +merpati_dibocorkan] Ceritakan temuan ini ke Nadia. Ini cerita yang menarik.
+> Nadia menolak menulisnya. "Kamu sedang membuka identitas pelapor. Saya tidak mau ikut." Ia menutup telepon lebih dulu.
+! Membocorkan informasi tentang pelapor membahayakan pelapor dan melanggar kewajiban menjaga kerahasiaan.
+
+=== 1404 | Buku Kas Kedua
+@place Rumah Tono · Perumahan Griya Asri
+@time Tahun 2 · Bulan ke-11
+@bg night
+@focus Penggeledahan, saksi pelaku yang bekerja sama, dan batas negosiasi dengan tersangka.
+@note Penggeledahan rumah Tono menemukan buku kas kedua. Tono menawarkan diri menjadi saksi pelaku yang bekerja sama dan menyebut nama Seno serta "Pak W".
+narrator: Rumah Tono tidak sebesar mobil Seno, tetapi lantainya marmer dan televisinya lebih lebar dari lemari. Penyidik membuka laci satu per satu dengan sarung tangan.
+narrator: Di balik panel plafon kamar mandi, sebuah buku kas bersampul plastik. Tulisan tangan Tono, rapi, dengan pembagian setiap termin proyek: "Seno 50%. Saya 30%. Pak W, jasa legal, 10%. Desa: sisa."
+auditor: Kerugian keuangan negara dari proyek jalan ini Rp812 juta. Itu belum termasuk proyek embung dan balai warga tahun sebelumnya, yang memakai CV yang sama.
+tono: Pak Jaksa, saya bukan otaknya. Seno yang cari proyek. "Pak W" yang ajari kami cara bikin CV, cara bikin laporan, cara supaya auditor tidak curiga. Saya cuma pegang stempel.
+tono: Saya mau cerita semuanya. Tapi saya minta keringanan. Saya punya anak tiga.
+dimas: "Pak W." Kamu pikir yang saya pikir?
+narrator [?sumpah_w]: Kamu memikirkan hal lain: sebuah ponsel barang bukti di konter servis Lembah Sari, saat kamu masih calon jaksa, dengan satu kontak bernama "W. Notaris". Mungkin kebetulan. Kamu mulai tidak percaya pada kebetulan.
+? Bagaimana kamu menanggapi tawaran Tono?
+* [10 i+2 l+1 +b_buku_kas_tono +tono_jc] Jelaskan bahwa ia dapat mengajukan diri sebagai saksi pelaku yang bekerja sama bila bukan pelaku utama dan memberi keterangan lengkap; keringanan diputus hakim, bukan dijanjikan jaksa.
+> Tono menandatangani berita acara keterangan setebal empat puluh halaman. Tetapi ketika ditanya siapa "Pak W", ia berhenti di nama itu. "Kalau saya sebut, anak saya yang bayar."
+! Saksi pelaku yang bekerja sama dapat memperoleh penanganan khusus dan pertimbangan keringanan pidana menurut UU Perlindungan Saksi dan Korban. Jaksa tidak boleh menjanjikan putusan.
+* [4 +b_buku_kas_tono] Tolak. Tono pelaku yang memalsukan dokumen; tidak ada keringanan.
+> Tono diam. Buku kas itu tetap bukti kuat, tetapi tanpa penjelasannya, "Pak W" hanya dua huruf di kertas.
+! Kerja sama pelaku tidak wajib diterima, tetapi menolaknya berarti kehilangan keterangan orang dalam yang bisa mengungkap pelaku lebih besar.
+* [0 i-4 +b_buku_kas_tono +tono_dijanjikan] Janjikan Tono hanya akan dijadikan saksi, bukan tersangka, asal mau bicara.
+> Tono bicara panjang. Tetapi pengacara Seno kelak membacakan janjimu di sidang dan menyebut keterangan Tono "dibeli jaksa".
+! Jaksa tidak dapat menjanjikan seseorang tidak dituntut sebagai imbalan keterangan. Janji seperti itu merusak nilai pembuktian dan integritas proses.
+
+=== 1405 | Notaris di Kursi Saksi
+@place Pengadilan Tipikor pada PN Bandar Karya
+@time Tahun 3 · Bulan ke-2
+@bg court
+@focus Dakwaan subsidiaritas dalam perkara korupsi, pemeriksaan notaris, dan uang pengganti.
+@note Seno dan Tono disidangkan di Pengadilan Tipikor. Notaris Wibisono dipanggil sebagai saksi dan berlindung di balik rahasia jabatan. Pemanggilan notaris untuk proses peradilan memerlukan persetujuan Majelis Kehormatan Notaris.
+narrator: Pengadilan Tipikor di ibu kota provinsi berbau lantai baru dan pendingin ruangan yang terlalu dingin. Seno duduk dengan jas biru tua, tenang seperti sedang menunggu rapat tender.
+hadi: Kita bertemu lagi, Jaksa {nama}. Arisan, sekarang jalan desa. Waringin kota kecil, ya? Saya membela Saudara Seno.
+narrator: Hadi Prasetyo menyalamimu dengan genggaman yang terlalu lama. Di belakangnya, di bangku pengunjung, seorang lelaki beruban berkacamata tersenyum ramah kepada semua orang.
+wibisono: Saya Bayu Wibisono, notaris. Saya hadir karena dipanggil secara patut. Tetapi Saudara Penuntut Umum tentu paham, saya terikat rahasia jabatan atas isi akta dan keterangan para penghadap.
+hakim: Penuntut umum, bagaimana sikap Saudara?
+? Bagaimana kamu menyusun dakwaan terhadap Seno?
+* [10 i+1 +dakwaan_tepat] Dakwaan subsidiaritas: primair perbuatan melawan hukum yang memperkaya diri dan merugikan keuangan negara, subsidiair penyalahgunaan kewenangan atau kesempatan.
+> Hakim ketua mengangguk kecil saat dakwaan dibacakan. Hadi mencatat lebih cepat dari biasanya.
+! Dakwaan subsidiaritas menyusun pasal dari yang terberat ke yang lebih ringan sehingga hakim dapat memeriksa secara berurutan. Ini lazim dalam perkara korupsi.
+* [4] Dakwaan tunggal pasal terberat. Lebih tegas.
+> Dakwaan dibacakan dengan gagah. Tetapi jika satu unsur saja gagal dibuktikan, Seno bisa lolos sepenuhnya.
+! Dakwaan tunggal berisiko bila satu unsur tidak terbukti. Bentuk dakwaan perlu disesuaikan dengan kekuatan alat bukti.
+? Wibisono menolak bicara dengan alasan rahasia jabatan. Apa sikapmu?
+* [10 i+2 t+3 +wibisono_diperiksa] Ajukan bahwa pemeriksaan notaris telah memperoleh persetujuan Majelis Kehormatan Notaris, dan tanyakan fakta pembuatan akta, bukan isi rahasia para penghadap yang tidak relevan.
+> Wibisono mengangguk dengan sopan dan menjawab setiap pertanyaan dengan kalimat yang sempurna tetapi kosong. Satu jawaban tergelincir: ia mengaku "membantu menyusun" struktur usaha Seno, bukan sekadar mencatat kehendak penghadap.
+! Untuk kepentingan proses peradilan, penuntut umum dapat memanggil notaris dengan persetujuan Majelis Kehormatan Notaris menurut UU Jabatan Notaris. Rahasia jabatan tidak melindungi keterlibatan dalam kejahatan.
+* [3 t+3] Desak Wibisono di depan sidang sampai ia menyebut siapa "Pak W".
+> Hadi keberatan, hakim mengabulkan. Wibisono tersenyum sabar, seperti orang yang sudah membaca halaman terakhir lebih dulu.
+! Pemeriksaan saksi harus relevan dan sesuai prosedur. Menekan saksi tanpa dasar justru memberi pembela alasan menyerang proses.
+? Apa yang kamu tuntut dari Seno?
+* [10 i+2 ?b_buku_kas_tono +seno_dipenjara +uang_pengganti] Pidana penjara, denda, dan uang pengganti sebesar kerugian negara yang dinikmatinya, dengan perampasan aset bila tidak dibayar.
+> Majelis menjatuhkan pidana sesuai tuntutanmu, termasuk uang pengganti. Mobil Seno yang terlalu mengilap kini berdebu di halaman Rupbasan.
+! Dalam perkara korupsi, pidana tambahan uang pengganti bertujuan memulihkan kerugian negara. Aset terpidana dapat disita dan dilelang bila uang pengganti tidak dibayar.
+* [6 ?b_buku_kas_tono +seno_dipenjara] Pidana penjara saja. Uang pengganti sulit dieksekusi.
+> Seno divonis penjara. Kerugian negara tidak kembali, dan desa Sukamaju masih punya jalan enam ratus meter.
+! Mengabaikan pemulihan kerugian negara melemahkan efek jera dan tujuan pemberantasan korupsi.
+* [3 +seno_lolos] Tanpa buku kas, buktinya hanya faktur dan printer. Tuntut serendah mungkin agar setidaknya ada putusan.
+> Hadi membongkar setiap bukti faktur. Majelis membebaskan Seno dari dakwaan primair dan menjatuhkan pidana ringan. Ia bebas sebelum musim hujan berikutnya.
+! Lemahnya alat bukti tidak bisa ditutupi dengan tuntutan rendah. Pengumpulan bukti sejak penyidikan menentukan hasil di persidangan.
+
+=== 1406 | Kepala Desa yang Pulang
+@place Desa Sukamaju · Balai Desa
+@time Tahun 3 · Bulan ke-3
+@bg village
+@focus Pemulihan kepercayaan, pendampingan pengelolaan dana desa, dan pencegahan korupsi.
+@note Perkara selesai di tingkat pertama. Desa butuh mekanisme pencegahan agar pengelolaan dana desa tidak lagi bergantung pada satu orang yang memegang stempel.
+narrator [?harun_dilepas]: Harun berdiri di depan balai desa, lebih kurus tetapi tegak. Warga yang dulu menonton penangkapannya kini membawa tumpeng kecil.
+narrator [!harun_dilepas]: Harun berdiri di depan balai desa. Ia tidak pernah ditahan, tetapi ia tahu betapa dekatnya hal itu terjadi.
+harun: Stempel desa sekarang disimpan di brankas dengan dua kunci. Satu saya pegang, satu bendahara. Mahal juga pelajarannya.
+narrator [?seno_dipenjara]: Seno menjalani pidananya. Tono, sebagai saksi pelaku, mendapat pidana lebih ringan dan menangis ketika anak-anaknya menjenguk.
+narrator [?seno_lolos]: Seno sudah bebas dan membuka perusahaan baru dengan nama lain. Notaris yang membuat aktanya, tentu saja, Bayu Wibisono.
+dimas: Satu hal mengganggu saya. "Pak W" dapat sepuluh persen dari proyek desa kecil. Kalau dia mengajari semua kontraktor di Waringin dengan cara yang sama...
+endah: Maka kita baru melihat satu daun dari pohon yang besar. Jangan terburu-buru, {nama}. Pohon yang ditebang dari daunnya tidak akan mati.
+? Desa meminta bantuan agar kejadian ini tidak terulang. Apa usulmu?
+* [10 l+3 +jaga_desa] Usulkan pendampingan hukum pengelolaan dana desa bersama inspektorat: pelatihan perangkat desa, papan informasi APBDes, dan kanal pengaduan warga.
+> Papan informasi APBDes berdiri di depan balai desa dua bulan kemudian, dengan angka-angka yang bisa dibaca warga dari atas sepeda motor.
+! Kejaksaan dapat memberikan pendampingan dan penerangan hukum untuk mencegah penyimpangan. Transparansi anggaran membuat warga ikut mengawasi.
+* [4] Pencegahan urusan inspektorat. Tugas kita selesai di putusan.
+> Desa Sukamaju dibiarkan mencari jalannya sendiri. Tahun berikutnya, laporan realisasi kembali disusun oleh satu orang.
+! Penindakan tanpa pencegahan membuat pola yang sama berulang. Pendampingan dan penerangan hukum juga bagian dari tugas Kejaksaan.
+
+// ---------------------------------------------------------------------
+@@ACT 5 | Api di Gudang Bukti | Kebakaran, penagih bertato, dan notaris yang ramah kepada semua orang | Kepala Subseksi Penyidikan Seksi Pidsus · Ajun Jaksa · Kejari Waringin
+@promote Promosi pertama ke jabatan struktural: Kepala Subseksi Penyidikan pada Seksi Pidsus Kejari Waringin. Biasanya promosi datang bersama surat pindah; kali ini Kajari Endah mengusulkan kamu tetap di Waringin sampai banding perkara desa selesai. Untuk pertama kalinya, kamu bertanggung jawab atas kerja orang lain.
+@jenjang kasubsi
+// ---------------------------------------------------------------------
+
+@@CLUE b_flashdisk_sari | Salinan cadangan Sari | Sari menyimpan salinan bukti elektronik ber-hash di brankas lain. Nilai hash cocok dengan berita acara.
+@@CLUE b_kobra_ganda | Gaji dari dua perkara | Rekening "Kobra" menerima gaji dari PT Garda Tagih (penagih DanaKilat) dan dari CV Tunas Mandiri sebagai "sopir pribadi".
+@@CLUE b_akta_berkah | Akta PT Berkah Digital Abadi | Perusahaan penampung uang arisan Rio juga didirikan di kantor Notaris Wibisono, dua minggu setelah CV Tunas Mandiri.
+@@CLUE b_rekaman_wibisono | Laporan tawaran Wibisono | Berita acara resmi tentang tawaran "promosi" dan amplop dari Wibisono, dilaporkan ke Bidang Pengawasan.
+
+@@NODE wibisono | Bayu Wibisono | 2 | Notaris perancang perusahaan cangkang | ?b_akta_berkah
+@@LINK kobra | seno | Sopir pribadi dan tukang pukul Seno | ?b_kobra_ganda
+@@LINK wibisono | seno | Merancang CV Tunas Mandiri ("Pak W" 10%) | ?b_akta_berkah
+@@LINK wibisono | rio | Mendirikan PT Berkah Digital Abadi | ?b_akta_berkah
+
+=== 1501 | Gudang Terbakar
+@place Kejari Waringin · Gudang Barang Bukti
+@time Tahun 3 · Bulan ke-4 · 02.10
+@bg night
+@focus Pengamanan lokasi kejadian, inventarisasi barang bukti, dan bukti cadangan.
+@note Gudang barang bukti terbakar dua hari sebelum memori banding perkara Seno diajukan. Di dalamnya ada dokumen asli perkara desa dan perangkat dompet kripto dari perkara arisan.
+narrator: Telepon berdering pukul dua lewat sepuluh. Suara Sari pecah di ujung sana: "Gudang, Pak. Gudang terbakar."
+narrator: Langit di atas kantor Kejari berwarna jingga kotor. Dua mobil pemadam menyemprotkan air ke atap seng yang sudah melengkung. Bau plastik terbakar menempel di tenggorokan.
+sari: Rak dua sampai lima habis. Dokumen asli perkara Sukamaju di rak tiga. Dompet kripto perkara arisan di lemari besi rak lima. Lemari besinya... saya tidak tahu.
+dimas: Gudang ini tidak pernah terbakar dua puluh tahun. Lalu terbakar dua hari sebelum banding Seno dan seminggu sebelum lelang aset arisan?
+yoga: Tim pemadam bilang ada bau bensin di sisi belakang. Tapi mereka bukan penyelidik kebakaran.
+endah: {nama}. Apa yang kita lakukan dalam satu jam pertama menentukan apakah kebakaran ini menjadi perkara atau menjadi musibah.
+? Apa langkah pertamamu?
+* [10 i+2 l+2 +tkp_aman] Minta polisi mengamankan lokasi dan memanggil laboratorium forensik untuk olah TKP kebakaran; bersama Sari, inventarisasi barang yang selamat dan cek salinan bukti elektronik.
+> Garis polisi membentang sebelum subuh. Sari, dengan rambut basah dan mata merah, membuka brankas di ruang lain. Di dalamnya, sebuah flashdisk berlabel merah.
+! Lokasi kebakaran yang dicurigai disengaja harus diamankan agar jejak tidak rusak. Barang bukti yang selamat diinventarisasi dan dicatat ulang rantai penguasaannya.
+* [3 t+3 +sari_disalahkan] Perintahkan Sari membuat laporan pertanggungjawaban malam ini juga. Dia penanggung jawab gudang.
+> Sari menulis laporan sambil menangis. Lokasi kebakaran dibiarkan terbuka sampai pagi, dan petugas kebersihan menyapu sisa jelaga.
+! Mencari kambing hitam sebelum penyelidikan merusak semangat kerja dan sering mengalihkan perhatian dari pelaku sebenarnya.
+* [0 i-4 +kebakaran_ditutupi] Tutup informasi ini. Kalau publik tahu, banding Seno bisa runtuh dan Kejari dipermalukan.
+> Berita tetap bocor lewat grup wartawan. Judulnya: "Kejari Waringin Sembunyikan Kebakaran Gudang Bukti."
+! Menyembunyikan kejadian yang memengaruhi perkara melanggar akuntabilitas. Keterbukaan yang terukur menjaga kepercayaan publik.
+? Bagaimana dengan bukti perkara yang terbakar?
+* [10 i+2 ?b_hash_arisan +b_flashdisk_sari +bukti_selamat] Gunakan salinan bukti elektronik yang ber-hash; buat berita acara bahwa nilai hash salinan identik dengan berita acara penyitaan.
+> Nilai hash dicocokkan karakter demi karakter. Identik. Sari menutup mulutnya dengan kedua tangan, lalu tertawa sambil menangis.
+! Salinan bukti elektronik yang nilai hash-nya identik dengan saat penyitaan dapat menunjukkan bahwa isinya tidak berubah. Itulah gunanya mencatat hash sejak awal.
+* [5 !b_hash_arisan +bukti_sebagian] Kumpulkan salinan dokumen dari para pihak dan arsip pengadilan untuk merekonstruksi berkas.
+> Sebagian dokumen bisa direkonstruksi dari arsip pengadilan. Sebagian lagi hilang selamanya, termasuk catatan dompet kripto.
+! Tanpa salinan yang terautentikasi, rekonstruksi bukti hanya sebagian dan rentan dipersoalkan.
+* [5] Laporkan kerugian barang bukti kepada pimpinan dan pengadilan, lalu tunggu hasil olah TKP.
+> Laporan dikirim. Kamu menunggu, dan menunggu terasa seperti membiarkan api menyala lebih lama.
+! Melaporkan kerugian barang bukti adalah kewajiban, tetapi upaya pemulihan juga perlu dilakukan secepatnya.
+? Pukul enam pagi, Endah menunjukmu memimpin tim penyidikan dugaan perintangan perkara korupsi di balik kebakaran. Timmu: dua jaksa muda, Dimas, dan Sari. Tenggat memori banding tujuh hari. Bagaimana kamu memimpin tim?
+* [10 l+3 i+1] Susun rencana penyidikan tertulis: siapa memeriksa saksi, siapa menelusuri rekening, siapa menjaga rantai bukti. Evaluasi setiap sore dan laporkan perkembangan kepada Kasi Pidsus.
+> Papan tulis ruang Pidsus penuh kolom dan nama. Pada hari kedua, jaksa muda paling pendiam di timmu menemukan rekaman CCTV toko bangunan di seberang jalan, yang dilewatkan semua orang. Ia menemukannya karena ia tahu persis apa tugasnya.
+! Kepala Subseksi memimpin penyidikan di tingkat teknis: menyusun rencana penyidikan, membagi tugas, mengendalikan tenggat dan barang bukti, lalu melapor secara berjenjang. Tim yang tahu tugasnya bekerja lebih cepat daripada atasan yang mengerjakan semuanya sendiri.
+* [4 l-1] Kerjakan bagian terpenting sendiri. Tidak ada waktu menjelaskan kepada orang lain.
+> Lima malam berturut-turut kamu tidur tiga jam. Separuh pekerjaan tertunda karena hanya kamu yang tahu letak berkasnya. Dimas menawarkan bantuan dua kali, lalu berhenti menawarkan.
+! Pemimpin tim yang memonopoli pekerjaan menciptakan satu titik kegagalan. Bila ia sakit, diancam, atau disuap, seluruh penyidikan berhenti.
+* [2 i-1 t+2] Bagikan semua informasi ke grup percakapan kantor supaya semua orang bisa bergerak cepat.
+> Grup itu beranggotakan sebelas orang, dua di antaranya tidak kamu kenal. Seseorang meneruskan foto bukti ke "grup alumni". Dalam sehari, pengacara Seno tahu persis apa yang kamu cari.
+! Informasi penyidikan dibagikan menurut kebutuhan tugas. Kecepatan tanpa pengamanan informasi sama saja dengan memberi tahu lawan.
+
+=== 1502 | Lelaki di Rekaman CCTV
+@place Kejari Waringin · Ruang Rapat
+@time Tahun 3 · Bulan ke-4
+@bg office
+@focus Menghubungkan bukti lintas perkara dan menangkap pelaku secara sah.
+@note Rekaman CCTV toko di seberang menunjukkan lelaki bertopi membawa jeriken. Lengan kirinya bertato kobra. Penyidik menemukan rekeningnya menerima gaji dari dua sumber yang tak terduga.
+@puzzle Siapa yang punya alasan membakar bukti dua perkara yang berbeda?
+narrator: Rekaman CCTV toko bangunan di seberang jalan buram dan tanpa suara. Pukul 01.17, seorang lelaki bertopi menyeberang dengan jeriken. Saat ia mengangkat jeriken ke pagar, lengan bajunya tersingkap.
+narrator [?b_kobra_tato]: Kobra. Tato yang sama dengan penagih yang menggedor pintu Bu Ratih.
+narrator [!b_kobra_tato]: Tato kobra melilit lengan kirinya sampai siku. Dimas memperbesar gambar sampai pikselnya pecah.
+yoga: Namanya Bambang Sukirno, dipanggil Kobra. Terdaftar sebagai penagih lapangan PT Garda Tagih, mitra penagihan DanaKilat.
+yoga: Tapi ini yang aneh. Rekeningnya juga menerima transfer bulanan dari CV Tunas Mandiri. Keterangannya: "gaji sopir pribadi Direktur".
+dimas: Penagih DanaKilat dan sopir Seno. Satu orang, dua majikan, dan satu jeriken bensin untuk dua perkara.
+narrator: Di papan gabus, Sari memindahkan dua foto yang selama ini terpisah jauh, Rio dan Seno, lalu menaruh foto buram Kobra di antara keduanya.
+yoga: Ada kabar dari intel Polres. Kobra terlihat di warung dekat jalan lintas provinsi satu jam lalu. Tim kami butuh empat puluh menit untuk siap.
+? Bagaimana menangkap Kobra?
+* [10 i+2 t+3 +b_kobra_ganda +kobra_tertangkap] Serahkan penangkapan kepada penyidik Polri dengan surat perintah; kamu menyiapkan berkas dan memastikan bukti CCTV disita dengan benar.
+> Empat puluh menit terasa seperti empat jam. Tetapi Kobra ditangkap di warung yang sama, sedang menghabiskan kopi kedua. Ia tidak melawan; ia hanya tertawa.
+! Penangkapan adalah kewenangan penyidik dan harus disertai surat perintah. Jaksa berperan memastikan bukti dan berkas memenuhi syarat.
+* [2 i-1 t+10 +b_kobra_ganda ->1551] Tidak ada waktu. Ambil mobil dinas dan kejar sendiri sebelum dia pergi.
+> Dimas berteriak memanggil namamu ketika kamu menyambar kunci mobil. Sari memegang telepon dengan tangan gemetar.
+! Jaksa tidak berwenang melakukan penangkapan sendiri dan tidak terlatih untuk pengejaran. Bertindak sendiri membahayakan diri sendiri dan proses hukum.
+
+=== 1551 | Jalan Lintas Provinsi
+@branch 1502
+@next 1503
+@place Jalan Lintas Provinsi · Kilometer 37
+@time Tahun 3 · Bulan ke-4 · 23.40
+@bg road
+@focus Batas kewenangan jaksa dan keselamatan diri dalam penegakan hukum.
+@note Kamu mengejar Kobra sendirian di jalan lintas provinsi. Truk-truk besar, hujan, dan tidak ada sinyal.
+narrator: Hujan turun seperti tirai. Lampu belakang motor Kobra berkedip di antara truk-truk pengangkut sawit. Mobil dinasmu berbau pengharum jeruk dan ketakutan.
+narrator: Ponselmu tanpa sinyal. Di kilometer 37, motor Kobra berbelok ke jalan tanah tanpa lampu menuju perkebunan.
+narrator: Di ujung jalan tanah itu, dua pasang lampu motor lain menyala bersamaan. Kobra tidak sendirian.
+? Apa yang kamu lakukan?
+* [6 i+1 t-5 +kobra_lolos] Berhenti, putar balik ke jalan utama, cari sinyal, dan laporkan lokasi kepada penyidik.
+> Kamu memutar balik dengan tangan gemetar. Di pos polisi terdekat, kamu melaporkan arah pelarian. Kobra lolos malam itu, tetapi kamu masih hidup untuk menyesalinya.
+! Mengakui batas kewenangan dan keselamatan diri bukan kekalahan. Penegakan hukum adalah kerja lembaga, bukan aksi perorangan.
+* [0 i-2 t+20 END:jalan_lintas] Masuk ke jalan tanah. Kamu sudah sejauh ini.
+> Lampu-lampu itu mengepungmu. Kamu tidak pernah melihat siapa yang memukul kaca mobil pertama kali.
+! Keberanian tanpa perhitungan dan di luar kewenangan dapat mengorbankan diri sendiri dan perkara yang sedang ditangani.
+
+=== 1503 | "Pak W"
+@place Polres Waringin · Ruang Pemeriksaan
+@time Tahun 3 · Bulan ke-5
+@bg office
+@focus Menemukan benang merah antarperkara: notaris sebagai perancang perusahaan cangkang.
+@note Ponsel Kobra berisi kontak "Pak W". Akta PT Berkah Digital Abadi, perusahaan penampung uang arisan Rio, ternyata juga dibuat di kantor Notaris Wibisono.
+@puzzle Apa yang menghubungkan arisan Mira, jalan desa Sukamaju, dan kebakaran gudang bukti?
+narrator [?kobra_tertangkap]: Kobra duduk di ruang pemeriksaan dengan kaki di atas kursi. Ia hanya mau bicara tentang sepak bola.
+narrator [?kobra_lolos]: Kobra ditangkap tiga minggu kemudian di pelabuhan, saat mencoba menyeberang ke pulau lain. Ia hanya mau bicara tentang sepak bola.
+narrator: Ponselnya bicara lebih banyak. Kontak "Pak W" muncul dua puluh tiga kali dalam seminggu sebelum kebakaran. Panggilan terakhir: pukul 00.52, dua puluh lima menit sebelum jeriken diangkat ke pagar.
+sari: Saya cek ulang semua akta perusahaan dalam perkara kita. Ini PT Berkah Digital Abadi, rekening induk arisan Rio. Didirikan di kantor Notaris Bayu Wibisono. Dua minggu setelah CV Tunas Mandiri.
+dimas: Notaris yang sama. Kantor yang sama. Dua perusahaan cangkang. Satu untuk mencuri dana desa, satu untuk mencuci uang guru.
+endah: Dan satu penagih untuk menakut-nakuti siapa pun yang terlalu dekat. Wibisono bukan pencuri, {nama}. Ia arsitek. Ia menjual cara mencuri kepada siapa pun yang bisa membayar.
+narrator: Tiba-tiba kamu mengerti mengapa surat merpati itu menulis "periksa siapa yang memegang stempel". Bukan Tono. Orang yang mengajari Tono.
+? Bagaimana kamu memproses dugaan keterlibatan Wibisono?
+* [10 i+2 l+1 t+5 +b_akta_berkah +wibisono_disidik] Kumpulkan bukti peran aktifnya (buku kas Tono, panggilan Kobra, pola akta), ajukan persetujuan Majelis Kehormatan Notaris, dan minta PPATK menelusuri aliran "jasa legal" ke rekeningnya.
+> Telaahanmu setebal dua puluh halaman. Endah membacanya di mejanya sampai larut, lalu menulis satu kata di agendanya dan menggarisbawahinya dua kali.
+! Notaris yang secara aktif merancang dan menikmati hasil kejahatan dapat dimintai pertanggungjawaban pidana, termasuk pencucian uang. Notaris juga termasuk pihak pelapor transaksi mencurigakan.
+* [4 +b_akta_berkah] Panggil Wibisono hari ini juga untuk menjelaskan. Kalau tidak bersalah, dia pasti mau datang.
+> Wibisono datang tepat waktu, membawa kue lapis untuk staf, dan menjawab semua pertanyaan dengan sangat membantu. Kamu pulang tanpa satu fakta baru pun.
+! Memeriksa pihak yang diduga terlibat sebelum bukti cukup memberi mereka gambaran tentang arah penyidikan.
+? Malam itu, pesan masuk dari nomor tak dikenal: "Pak Jaksa, saya Wibisono. Mari ngopi. Saya rasa kita bisa saling membantu."
+* [10 i+2 +wibisono_dilaporkan +b_rekaman_wibisono ->1504] Jangan balas. Laporkan pesan itu kepada pimpinan dan Bidang Pengawasan, simpan sebagai bukti.
+> Endah membaca tangkapan layar itu dan tersenyum tipis, pertama kalinya kamu melihatnya tersenyum seperti itu. "Ia takut. Bagus."
+! Komunikasi dari pihak berperkara yang mengarah pada konflik kepentingan harus dihindari dan dilaporkan. Melapor melindungi jaksa dan integritas perkara.
+* [5 i-1 t+5 ->1552] Datang. Kamu ingin tahu apa yang ia tawarkan, dan mungkin ia akan tergelincir.
+> Kamu membalas: "Besok, jam delapan malam." Jempolmu ragu sedetik sebelum menekan kirim.
+! Bertemu pihak berperkara di luar prosedur resmi berisiko menimbulkan konflik kepentingan, sekalipun niatnya baik.
+
+=== 1552 | Kopi di Hotel Nusa
+@branch 1503
+@next 1504
+@place Hotel Nusa Waringin · Lounge Lantai Tujuh
+@time Tahun 3 · Bulan ke-5 · 20.00
+@bg night
+@focus Menolak suap dan tawaran jabatan; kewajiban melapor.
+@note Wibisono menawarkan "bantuan" agar kamu dipromosikan ke kota besar, ditambah amplop untuk "biaya pindah". Itu tawaran suap, dan setiap jawaban selain menolak dan melapor akan menjeratmu.
+narrator: Lounge lantai tujuh hampir kosong. Pianis memainkan lagu lama yang tidak didengarkan siapa pun. Wibisono sudah memesankan kopi untukmu, dan ia tahu kamu suka tanpa gula.
+wibisono: Saya mengagumi Anda, sungguh. Ajun Jaksa tiga tahun, sudah memegang perkara Tipikor. Orang seperti Anda terbuang di Waringin.
+wibisono: Saya punya kawan-kawan di ibu kota. Kawan yang bisa memastikan nama Anda muncul di daftar promosi. Kejati, mungkin Kejaksaan Agung. Anda cukup tidak terlalu bersemangat soal kebakaran gudang.
+narrator: Ia menggeser amplop cokelat tebal di bawah tatakan cangkir. Di sudut amplop, tidak ada cap merpati. Tentu saja tidak.
+wibisono: Ini bukan suap. Ini biaya pindah. Ibu kota mahal.
+? Apa yang kamu lakukan?
+* [10 i+4 +wibisono_dilaporkan +b_rekaman_wibisono] Tolak dengan tegas, tinggalkan meja, dan malam itu juga buat laporan resmi tertulis kepada pimpinan dan Bidang Pengawasan.
+> Kamu meninggalkan kopi yang belum disentuh. Di lift, tanganmu gemetar. Laporanmu masuk sebelum tengah malam, dan Endah membalas dengan satu kata: "Bagus."
+! Penawaran suap kepada penegak hukum adalah tindak pidana. Menolak dan segera melaporkan melindungi jaksa dan membuka jalan pengusutan terhadap pemberi.
+* [2 i-2 +wibisono_curiga] Tolak dengan sopan dan pulang. Tidak perlu membesar-besarkan.
+> Wibisono tersenyum dan mengangguk. "Saya menghargai prinsip Anda." Kamu tidak membuat laporan, dan kelak itu menjadi masalah.
+! Menolak tanpa melaporkan membuat tidak ada catatan resmi. Pemberi suap bisa memutarbalikkan cerita tentang pertemuan itu.
+* [0 i-15 END:jaksa_titipan] Ambil amplopnya. Promosi adalah promosi, dan kebakaran itu bukan perkaramu.
+> Amplop itu masuk tas kerjamu. Tiga bulan kemudian, namamu muncul di daftar promosi, dan di daftar lain yang jauh lebih berbahaya.
+! Menerima pemberian untuk mempengaruhi penanganan perkara adalah suap. Jabatan yang diperoleh dengan cara ini menjadikan jaksa alat pihak yang membelinya.
+
+=== 1504 | Surat Merpati Kedua
+@place Kejari Waringin · Ruang Kepala Kejaksaan Negeri
+@time Tahun 3 · Bulan ke-6
+@bg office
+@focus Pergantian pimpinan, kesinambungan perkara, dan informasi yang belum terverifikasi.
+@note Endah dipromosikan ke Kejaksaan Tinggi. Wibisono menutup kantornya di Waringin dan pindah ke Tanjung Sela sebelum penyidikan terhadapnya matang. Surat merpati kedua tiba.
+narrator: Kardus-kardus menumpuk di ruang Kajari. Endah menurunkan bingkai foto dari dinding: dirinya yang jauh lebih muda, berdiri di depan gedung kejaksaan yang sudah dirobohkan.
+endah: Wakil Kepala Kejaksaan Tinggi Nusa Karya. Kedengarannya penting. Isinya rapat.
+endah [?wibisono_disidik]: Wibisono menutup kantornya minggu lalu. Notarisnya pindah wilayah kerja ke Tanjung Sela. Penyidikanmu belum cukup untuk menahannya. Belum.
+endah [!wibisono_disidik]: Wibisono menutup kantornya minggu lalu dan pindah ke Tanjung Sela. Tanpa penyidikan, kita tidak bisa mencegahnya.
+narrator [?kobra_tertangkap]: Kobra tetap diam. Ia dituntut atas pembakaran, tetapi tidak satu kata pun tentang "Pak W" keluar dari mulutnya.
+dimas: Saya punya kabar juga. Istri saya hamil. Anak pertama. Jadi kalau kalian melihat saya makan rujak di jam kerja, itu solidaritas.
+sari: Bu Kajari, Pak {nama}. Ada amplop lagi.
+narrator: Cap merpati biru. Diketik rapi. Kali ini hanya tiga baris.
+merpati: "Tanjung Sela. Sungai merah. Jangan percaya yang paling ramah."
+endah: Tanjung Sela. Tempat Wibisono pergi. Pengirim ini tahu ke mana orang-orang bergerak sebelum mereka bergerak.
+endah: Saya akan mengatakan sesuatu yang tidak akan saya ulangi, {nama}. Pada usiamu, saya menerima surat seperti ini. Saya mengabaikannya. Seseorang meninggal karena itu.
+? Apa yang kamu lakukan dengan surat merpati kedua?
+* [10 i+1 l+2 +merpati_2] Catat dan laporkan sebagai informasi intelijen; teruskan berkas penyidikan Wibisono kepada Kejari Tanjung Sela dengan catatan lengkap.
+> Endah menandatangani surat pengantar berkas ke Tanjung Sela sebagai tindakan terakhirnya di Waringin. Lalu ia menyerahkan agenda kecilnya yang lama kepadamu. "Isinya membosankan. Simpan saja."
+! Informasi yang belum terverifikasi tetap dicatat dan diteruskan melalui jalur resmi. Penyerahan berkas antarsatuan kerja menjaga kesinambungan penanganan perkara.
+* [4 +merpati_2] Simpan suratnya di laci pribadi. Kamu tidak tahu siapa yang bisa dipercaya.
+> Surat itu tersimpan di antara surat Laras dan nota-nota lama. Tanpa catatan resmi, tidak ada yang akan menghubungkannya dengan perkara apa pun.
+! Kehati-hatian dapat dipahami, tetapi informasi yang relevan bagi perkara seharusnya dicatat melalui jalur resmi.
+* [2 t+3] Buang. Kamu tidak mau dipermainkan orang yang bersembunyi di balik cap burung.
+> Sari memungut surat itu dari tempat sampah dan menyimpannya sendiri tanpa memberitahumu.
+! Mengabaikan informasi tanpa memverifikasinya bisa berakibat fatal, seperti yang Endah alami.
+
+=== 1505 | Surat Keputusan Mutasi
+@place Kejari Waringin · Halaman Depan
+@time Tahun 3 · Bulan ke-7
+@bg office
+@focus Mutasi dan promosi sebagai bagian pembinaan karier jaksa.
+@note Kamu dipromosikan menjadi Kepala Seksi Pidana Khusus Kejari Tanjung Sela dengan pangkat Jaksa Pratama. Tanjung Sela: kota pelabuhan, tambang nikel, dan sungai yang berubah warna.
+narrator: SK mutasi datang lewat surat elektronik pada Jumat sore. Kepala Seksi Pidana Khusus, Kejaksaan Negeri Tanjung Sela. Pangkat Jaksa Pratama.
+dimas: Kasi Pidsus! Tiga tahun lalu kamu masih bingung membedakan SPDP dan SKPP. Jangan lupa saya waktu kamu jadi Jaksa Agung.
+narrator [?perkara_mirah_dihentikan]: Di gerbang, Bu Mirah menunggu dengan sekantong cabai. "Timbangannya sudah ditera, Nak. Satu kilo betul satu kilo."
+narrator [?bagas_pulih]: Ponselmu bergetar. Pesan dari Laras: foto Bagas berseragam, memegang piala lomba karya ilmiah. Judulnya: "Mengenali Rekaman Suara Palsu."
+narrator [?bagas_lpka]: Ponselmu bergetar. Pesan pertama Bagas dari LPKA: "Saya ikut kelas komputer di sini. Saya tidak tahu kenapa saya cerita ke Bapak."
+narrator [?aset_diblokir]: Bu Ratih mengirim foto anaknya yang baru selesai operasi jantung, tersenyum lemah dengan jempol terangkat.
+sari: Saya simpan semua salinan berkas perkara Anda. Dengan hash. Kalau suatu hari Anda butuh, Anda tahu harus menelepon siapa.
+narrator: Malam itu, kamu membuka agenda kecil Endah. Halaman-halamannya penuh jadwal rapat yang membosankan. Kecuali satu halaman di belakang, berisi satu kata yang digarisbawahi dua kali: "Kanopi?"
+narrator: Kamu tidak tahu apa artinya. Belum.
+? Ke mana kariermu melangkah?
+* [10 i+1 l+1 ->2101] Berangkat ke Tanjung Sela. Sungai merah, notaris yang ramah, dan pengirim surat tanpa nama menunggumu.
+> Bus malam ke Tanjung Sela berangkat pukul sembilan. Kamu tertidur dengan agenda Endah di pangkuan, dan bermimpi tentang akar yang menjalar di bawah kota.
+! Mutasi dan promosi jaksa merupakan bagian pembinaan karier untuk mengembangkan kemampuan dan memenuhi kebutuhan organisasi.
+* [10 FIN:s1] Tutup bab Waringin di sini. Biarkan kisah ini berakhir sebagai kisah seorang jaksa kota kecil.
+> Kamu menyimpan agenda Endah di laci paling bawah. Beberapa pertanyaan lebih baik dijawab oleh orang lain, di lain waktu.
+! Setiap jenjang karier punya pengabdiannya sendiri. Jaksa di daerah adalah wajah keadilan yang paling dekat dengan masyarakat.
+
+// ---------------------------------------------------------------------
+// ENDING SAGA I
+// ---------------------------------------------------------------------
+
+@@ENDING jaksa_stempel | Jaksa Stempel | early
+Kamu menuntut perkara yang kamu ragukan demi menyelesaikan berkas. Bu Mirah dipidana atas cabai miliknya sendiri, dan Darto terus mencurangi pasar.
+epi narrator: Bertahun-tahun kemudian, seorang jaksa muda membaca putusan itu dalam pelatihan sebagai contoh bagaimana fungsi penyaringan perkara bisa gagal.
+epi mirah: Saya sudah memaafkan. Tapi Blok C masih memanggil saya maling.
+epi endah: Jaksa yang hanya meneruskan berkas bukan penuntut umum. Ia stempel. Dan stempel bisa dipegang siapa saja.
+
+@@ENDING amplop_pertama | Amplop Pertama | early
+Kamu menerima amplop dari pengacara Darto. Rekaman CCTV pos satpam sampai ke Bidang Pengawasan tiga bulan kemudian.
+epi narrator: Pemeriksaan berlangsung singkat. Kariermu sebagai jaksa berakhir sebelum kamu sempat memegang perkara kedua yang berarti.
+epi dimas: Satu amplop. Cuma satu. Itu yang selalu mereka bilang.
+epi endah: Saya menulis namamu di agenda pada hari pertama. Sekarang saya harus mencoretnya.
+
+@@ENDING umpan_terakhir | Umpan Terakhir | early
+Kamu membiarkan Bagas dibawa pamannya demi mengungkap jaringan. Bagas selamat, tetapi tidak akan pernah sama lagi.
+epi pk: Anak itu sekarang takut pada semua orang berseragam. Termasuk saya.
+epi laras: Saya menelepon polisi untuk menyelamatkan adik saya. Kalian menjadikannya umpan.
+epi narrator: Pemeriksaan etik menyimpulkan kamu mengabaikan kewajiban melindungi anak. Kamu tidak lagi menangani perkara pidana.
+
+@@ENDING jalan_lintas | Jalan Lintas | early
+Kamu mengejar Kobra sendirian ke jalan tanah di kilometer 37. Kamu ditemukan petani sawit keesokan paginya.
+epi narrator: Kamu selamat setelah tiga bulan di rumah sakit, tetapi kaki kananmu tidak pernah pulih sepenuhnya. Kobra baru tertangkap setahun kemudian.
+epi dimas: Saya menunggu di Polres dengan surat perintah empat puluh menit kemudian. Empat puluh menit. Itu saja yang kamu perlu tunggu.
+epi endah: Keberanian itu modal. Tapi lembaga ada justru agar kita tidak harus berani sendirian.
+
+@@ENDING jaksa_titipan | Jaksa Titipan | early
+Kamu menerima amplop Wibisono. Namamu naik di daftar promosi, dan kini kamu milik orang yang membayarnya.
+epi narrator: Kamu dipindahkan ke kota besar. Setiap kali perkara tertentu sampai ke mejamu, ponselmu berdering lebih dulu.
+epi wibisono: Saya sudah bilang, kita bisa saling membantu. Anda membantu dengan cara tidak membaca terlalu teliti.
+epi merpati: "Satu lagi yang memilih stempel. Aku akan mencari jaksa lain."
+
+@@ENDING s1_akar_terbaca | Akar yang Terbaca | saga:s1 | I>=72 ?b_akta_berkah #3:darto_diproses,bagas_pulih,aset_diblokir,seno_dipenjara,kobra_tertangkap,harun_dilepas,tkp_aman
+Kamu tidak hanya menyelesaikan perkara-perkara kecil Waringin. Kamu membaca akarnya: notaris yang menjual cara mencuri, dan pengirim surat yang tahu terlalu banyak.
+epi narrator: Kamu memilih tinggal di Waringin. Kejari Waringin menjadi kantor kecil dengan tingkat kepercayaan publik tertinggi di provinsi.
+epi endah: Dari Kejati, saya membaca laporan tahunanmu. Saya menggarisbawahi namamu dua kali.
+epi merpati: "Kamu membaca. Itu sudah lebih dari kebanyakan. Mungkin suatu hari kamu akan mencari tahu siapa aku."
+
+@@ENDING s1_jaksa_kampung | Jaksa Kampung | saga:s1 | I>=58
+Kamu menjadi jaksa yang dikenal pedagang pasar, guru, dan kepala desa. Benang yang menghubungkan perkara-perkaramu tetap tersimpan di laci.
+epi narrator: Kamu tetap di Waringin bertahun-tahun. Perkara datang dan pergi, dan sebagian besar selesai dengan adil.
+epi mirah: Jaksa kami tidak pernah masuk televisi. Tapi timbangan di pasar ini jujur sejak dia datang.
+epi narrator: Kadang, di malam yang sepi, kamu membuka agenda Endah dan membaca kata yang digarisbawahi itu: "Kanopi?"
+
+@@ENDING s1_benang_terputus | Benang yang Terputus | saga:s1
+Kamu menyelesaikan masa tugasmu di Waringin, tetapi banyak keputusan meninggalkan luka. Benang-benang perkara terputus di tanganmu.
+epi narrator: Kamu dimutasi ke bagian administrasi. Bukan hukuman, kata mereka. Penyegaran.
+epi dimas: Kita pernah duduk di barisan depan dan belakang diklat. Sekarang saya tidak tahu kamu duduk di mana.
+epi endah: Belajar dari berkas yang salah juga belajar. Asal kamu belajar.
