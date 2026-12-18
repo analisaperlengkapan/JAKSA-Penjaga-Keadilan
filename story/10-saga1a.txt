@@ -26,6 +26,8 @@ nadia | Nadia Suryana | NS | Jurnalis · Lentera Waringin | Jurnalis | #e0a777 |
 ratna | Ratna Kusuma | RK | Analis Transaksi · PPATK | Analis PPATK | #9fc8b4 | bun glasses | Ratna Kusuma, analis PPATK yang membaca aliran uang seperti orang lain membaca peta.
 danakilat | Bram Sasongko | BS | Kepala Legal · PT Kilat Data Nusantara (DanaKilat) | Legal DanaKilat | #7fb4b4 | suit short | Bram Sasongko, kepala legal aplikasi pinjaman dan dompet digital DanaKilat.
 kobra | Bambang "Kobra" Sukirno | KB | Penagih utang · PT Garda Tagih | Penagih Utang | #7d6b58 | cap beard | Lelaki bertato kobra di lengan kiri. Penagih utang yang lebih sering mengancam daripada menagih.
+saptono | Saptono Adi | SA | Jaksa senior · pembimbing praktik PPPJ · Kejari Lembah Sari | Jaksa Pembimbing | #b8a27a | suit grey mustache | Saptono Adi, jaksa senior pembimbing praktik calon jaksa. Dua puluh delapan tahun menuntut, dan masih menulis setiap tuntutan dengan pensil lebih dulu.
+kosim | Kosim Rahmat | KR | Pengelola barang bukti · Kejari Lembah Sari | Pengelola Barang Bukti | #9a8f6e | cap mustache | Pak Kosim, pengelola barang bukti paling senior di Kejari Lembah Sari. Ramah, cepat, dan selalu kekurangan satu tanda tangan.
 @@END
 
 @@SAGA 1 | Akar Serabut | Dasar | Kejaksaan Negeri Waringin. Pasar, sekolah, arisan, dan dana desa: perkara kecil yang tampak berdiri sendiri. Sebagian memang berdiri sendiri. Sebagian tidak.
@@ -33,6 +35,7 @@ kobra | Bambang "Kobra" Sukirno | KB | Penagih utang · PT Garda Tagih | Penagih
 
 // ---------------------------------------------------------------------
 @@ACT 1 | Timbangan Pasar Kembang | Dua belas kilo cabai dan pelapor yang terlalu bersemangat | Jaksa Fungsional Seksi Pidum · Ajun Jaksa Madya · Kejari Waringin
+@jenjang pidum
 // ---------------------------------------------------------------------
 
 @@CLUE b_buku_rapi | Buku Darto yang terlalu rapi | Buku pembelian Darto ditulis dengan tinta yang sama selama enam bulan tanpa satu coretan pun.
@@ -43,13 +46,57 @@ kobra | Bambang "Kobra" Sukirno | KB | Penagih utang · PT Garda Tagih | Penagih
 @@NODE darto | Darto Suwignyo | 1 | Mandor pasar, timbangan curang | ?darto_diproses
 @@NODE mirah_korban | Bu Sumirah | 1 | Dilaporkan mencuri cabai miliknya sendiri | ?perkara_mirah_dihentikan|b_tanggal_banjir
 
+=== 1100 | Sumpah Jaksa
+@place Kejari Lembah Sari · Ruang Barang Bukti
+@time Tahun 0 · Minggu terakhir praktik kerja PPPJ
+@bg archive
+@echelon Calon Jaksa · CPNS golongan III/a · Kejari Lembah Sari (praktik PPPJ)
+@jenjang calon
+@focus Batas wewenang calon jaksa, berita acara sebagai kesaksian tertulis, dan sumpah jaksa sebelum bertugas.
+@note Minggu terakhir praktik kerja Pendidikan dan Pelatihan Pembentukan Jaksa (PPPJ). Kejari Lembah Sari baru memusnahkan barang bukti perkara yang sudah berkekuatan hukum tetap. Berita acara pemusnahannya kurang satu tanda tangan saksi.
+@puzzle Mengapa berita acara pemusnahan membutuhkan tanda tangan orang yang tidak hadir?
+narrator: Tiga minggu lagi kamu mengucapkan sumpah jaksa. Untuk sekarang kamu masih calon jaksa: belum boleh menuntut, belum boleh menandatangani apa pun atas nama jabatan, dan masih menyeduh kopi untuk jaksa pembimbingmu.
+saptono: Calon jaksa {nama}. Hari ini kamu tidak ikut sidang. Baca daftar barang bukti yang dimusnahkan kemarin, cocokkan dengan registernya, lalu ringkas jadi satu halaman.
+saptono: Membosankan, saya tahu. Kejahatan paling suka bersembunyi di pekerjaan yang membosankan, karena di situ tidak ada yang mau melihat.
+dimas: Aku dapat tugas memfotokopi putusan. Seratus dua belas halaman. Kalau aku tidak kembali, bilang ibuku aku gugur sebagai pahlawan administrasi.
+narrator: Ruang barang bukti berbau debu, plastik segel, dan obat nyamuk bakar. Pak Kosim, pengelola barang bukti paling senior di Lembah Sari, sedang merapikan sebuah map biru.
+kosim: Nah, kebetulan. Calon jaksa, ya? Tolong teken di sini, Dik. Saksi pemusnahan kurang satu. Yang seharusnya teken cuti mendadak.
+kosim: Pemusnahannya kemarin, di halaman belakang. Ganja tiga kilo, dua puluh ponsel, satu senapan angin. Semua sudah dibakar dan digiling. Fotonya lengkap. Cuma formalitas.
+narrator: Kemarin kamu seharian di ruang sidang, mencatat tuntutan Pak Saptono kata demi kata. Kamu tidak melihat api apa pun.
+kosim: Semua calon jaksa sebelum kamu juga teken. Masa saya harus menunggu seminggu cuma gara-gara satu paraf?
+narrator: Di kolom "Saksi II", namamu sudah diketik rapi. Seolah kehadiranmu kemarin sudah diputuskan orang lain.
+? Pak Kosim menyodorkan pulpen yang sudah terbuka tutupnya. Apa yang kamu lakukan?
+* [10 i+3 l+1 +sumpah_bersih] Tolak dengan sopan: kamu tidak hadir, jadi kamu tidak bisa bersaksi. Tawarkan bantuan mencocokkan daftar pemusnahan dengan register barang bukti.
+> Kosim mendengus, tetapi membiarkanmu membuka register. Di halaman ketiga kamu berhenti. Register mencatat dua puluh dua ponsel; berita acara pemusnahan hanya dua puluh. Dua ponsel lenyap di antara dua dokumen yang ditulis tangan yang sama.
+! Berita acara adalah kesaksian tertulis orang yang hadir. Menandatanganinya tanpa menyaksikan berarti memberi keterangan palsu dalam dokumen resmi. Calon jaksa belum berwenang bertindak sebagai jaksa, tetapi kewajiban untuk jujur berlaku sejak hari pertama.
+* [5 l+2 +sumpah_tanya] Katakan kamu harus minta izin dulu kepada jaksa pembimbing.
+> "Ya sudah, tanya saja," kata Kosim, lalu menutup map lebih cepat dari yang perlu. Saat kamu kembali bersama Pak Saptono, map biru itu sudah tidak ada di meja.
+! Bertanya kepada pembimbing adalah langkah aman bagi calon jaksa yang belum berwenang. Tetapi menunda tanpa mengamankan dokumen memberi waktu bagi orang lain untuk merapikan jejak.
+* [0 i-4 +sumpah_teken] Teken saja. Kamu masih calon, dan ini memang formalitas.
+> Tanda tanganmu kecil dan rapi di kolom "Saksi II". Kosim menepuk bahumu. "Nah, begitu. Cepat belajar." Malamnya, saat menyusun ringkasan untuk Pak Saptono, kamu memandangi foto pemusnahan itu lagi. Tidak ada satu ponsel pun di dalam api.
+! Formalitas adalah tempat favorit penyimpangan. Tanda tangan saksi menjamin bahwa peristiwa itu benar terjadi. Tanpa kehadiran, tanda tangan itu adalah kebohongan dengan namamu di bawahnya.
+? Tiga minggu kemudian, pagi hari pelantikan. Sebelum upacara, Pak Saptono menanyakan map biru itu. Apa jawabanmu?
+* [10 i+2 l+1 ?sumpah_bersih +sumpah_lapor +sumpah_w] Serahkan catatan tertulis: selisih dua ponsel, halaman register yang relevan, dan berita acara yang tidak kamu tandatangani.
+> Pak Saptono membaca catatanmu dua kali, lalu memasukkannya ke amplop untuk Kepala Kejari dan bidang pengawasan. Seminggu setelah pelantikan, kabar menyusul: dua ponsel itu ditemukan di konter servis milik keponakan Kosim. Satu masih menyimpan kontak bernama "W. Notaris". Di aula, kamu mengucapkan sumpah jaksa dengan suara yang tidak gemetar.
+! Dugaan penyimpangan barang bukti dilaporkan secara tertulis kepada pimpinan dan pengawasan internal, bukan diselesaikan sendiri. Sumpah jaksa (UU Kejaksaan Pasal 10) mengikat jaksa untuk menegakkan hukum, kebenaran, dan keadilan, dan untuk tidak menerima janji atau pemberian agar berbuat atau tidak berbuat sesuatu dalam jabatannya.
+* [6 i+1 ?sumpah_tanya +sumpah_lapor] Ceritakan bahwa map itu menghilang dari meja begitu kamu menyebut nama jaksa pembimbing.
+> Pak Saptono meminta register barang bukti hari itu juga. Selisihnya muncul dalam sejam: dua ponsel. Kosim bilang ia salah hitung; bidang pengawasan tidak sependapat. Di aula, kamu mengucapkan sumpah jaksa sambil memikirkan berapa banyak map yang menghilang sebelum ada yang bertanya.
+! Kejanggalan kecil yang dilaporkan dengan jujur sering cukup untuk membuka pemeriksaan. Calon jaksa tidak perlu membuktikan semuanya sendiri; ia cukup tidak diam.
+* [7 i+3 ?sumpah_teken +sumpah_lapor +sumpah_akui] Akui bahwa kamu menandatangani berita acara itu tanpa hadir, dan minta kesaksianmu dicabut secara resmi.
+> Pak Saptono diam lama. "Tanda tangan bisa dikoreksi dengan berita acara koreksi. Kejujuran tidak bisa dipalsukan." Ia membawamu menghadap Kepala Kejari. Register dibuka, selisih dua ponsel ditemukan, dan namamu tercatat sebagai saksi yang menarik kesaksiannya. Kamu mengucapkan sumpah jaksa dengan rasa malu yang tidak pernah benar-benar hilang. Mungkin memang tidak boleh hilang.
+! Mengakui kekeliruan sebelum ditemukan adalah bentuk integritas. Berita acara yang keliru dikoreksi secara resmi, bukan disobek atau didiamkan.
+* [0 i-3 +sumpah_diam] Diam. Hari ini hari pelantikanmu, besok kamu ditempatkan di kabupaten lain, dan map itu urusan Kejari Lembah Sari.
+> "Tidak ada apa-apa, Pak." Pak Saptono mengangguk, tetapi matanya tinggal sedetik lebih lama di wajahmu. Kamu mengucapkan sumpah jaksa dengan lancar; hanya kata "jujur" yang terasa lebih panjang dari kata-kata lainnya. Di bus menuju tempat tugas pertamamu, kamu baru sadar: "itu urusan orang lain" adalah keputusan pertamamu sebagai jaksa.
+! Jaksa yang mengetahui dugaan penyimpangan barang bukti wajib melaporkannya, dan pindah tempat tugas tidak menghapus apa yang sudah diketahui. Kebohongan atau diam di hari pertama menjadi utang yang biasanya ditagih oleh orang yang paling tidak kamu harapkan.
+
 === 1101 | Hari Pertama di Waringin
 @place Kejari Waringin · Ruang Seksi Pidum
+@jenjang pidum
 @time Tahun 1 · Senin, 07.15
 @bg office
 @focus Penunjukan jaksa dan tahap prapenuntutan setelah SPDP diterima.
 @note SPDP perkara pencurian di Pasar Kembang masuk. Jaksa yang ditunjuk mengikuti perkembangan penyidikan sejak awal agar berkas yang dilimpahkan memenuhi syarat formil dan materiil.
-narrator: Hujan pagi membuat papan nama Kejaksaan Negeri Waringin berkilat seperti baru dicat. Kamu baru tiga minggu dilantik, dan sepatu dinasmu masih terlalu keras.
+narrator: Hujan pagi membuat papan nama Kejaksaan Negeri Waringin berkilat seperti baru dicat. SK penempatan pertamamu menyebut satu nama yang harus kamu cari di peta: Waringin. Kamu baru tiga minggu dilantik, dan sepatu dinasmu masih terlalu keras.
 endah: Jaksa {nama}? Endah Larasati, Kepala Kejari. Selamat datang di kota yang semua orangnya saling kenal, termasuk orang-orang yang seharusnya tidak saling kenal.
 dimas: Dimas. Seangkatan Diklat PPPJ, ingat? Kamu duduk paling depan, saya paling belakang, dan nilai akhir kita beda tipis. Beda tipisnya ke arahmu, sayangnya.
 endah: Hari ini kalian bukan lagi peserta diklat. Satu paraf kalian bisa membuat orang pulang ke rumah atau tidur di tahanan.
@@ -258,6 +305,7 @@ endah: Tetapi cara kita menangani perkara kecil menentukan apakah orang percaya 
 
 // ---------------------------------------------------------------------
 @@ACT 2 | Tas Sekolah | Anak enam belas tahun, empat paket kecil, dan kakak yang menelepon polisi | Jaksa Fungsional Seksi Pidum · Ajun Jaksa Madya · Kejari Waringin
+@jenjang pidum
 // ---------------------------------------------------------------------
 
 @@CLUE b_kesaksian_laras | Kesaksian Laras | Laras mengaku sendiri yang menelepon polisi agar Bagas lepas dari pamannya; Bagas dipaksa mengantar "suku cadang".
@@ -458,6 +506,8 @@ endah: Semua jaksa yang cukup lama bekerja pernah salah menarik benang, Dimas.
 
 // ---------------------------------------------------------------------
 @@ACT 3 | Arisan Berkah | Delapan ratus ribu pengikut, empat puluh guru, dan rekening yang berlapis | Jaksa Fungsional Seksi Pidum · Ajun Jaksa · Kejari Waringin
+@promote Kenaikan pangkat reguler: Ajun Jaksa Madya menjadi Ajun Jaksa. Kamu masih di Seksi Pidum Kejari Waringin, tetapi berkas yang mampir ke mejamu makin tebal dan makin cepat.
+@jenjang pidum
 // ---------------------------------------------------------------------
 
 @@CLUE b_va_danakilat | Rekening virtual DanaKilat | Dana korban masuk ke 214 rekening virtual DanaKilat, lalu dikumpulkan ke PT Berkah Digital Abadi.

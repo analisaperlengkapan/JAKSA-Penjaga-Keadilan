@@ -53,6 +53,7 @@ Token **tampilan** potret (boleh lebih dari satu, dipisah spasi): `hijab`,
 | `@@CAST` | Tokoh (8 kolom, lihat di atas). |
 | `@@GLOSS` | `istilah \| definisi` untuk glosarium. |
 | `@@REF` | `sumber \| judul \| catatan` untuk rujukan hukum. |
+| `@@JENJANG` | Tangga jabatan: `kunci \| jabatan \| tingkat \| pangkat \| tugas \| dasar hukum`, urut dari paling rendah ke paling tinggi. Tampil di tab **Karier** dan baris "Tugas jabatan" pada kartu bab. |
 | `@@CALLBACKS` | Beat yang ditambahkan ke epilog setiap akhir saga dan akhir final, misalnya `bagas [?final_tiba ?bagas_pulih]: ...`. Beri syarat `?final_tiba` agar hanya tampil di akhir final. |
 
 ## Bukti dan pohon perkara
@@ -81,19 +82,40 @@ Token **tampilan** potret (boleh lebih dari satu, dipisah spasi): `hijab`,
 @@ACT 18 | Merpati | Perempuan yang memilihkan musuh untukmu | Wakil Jaksa Agung · Jaksa Utama · Kejaksaan Agung
 @summary Pengirim amplop merpati membuka wajahnya.
 @promote Presiden mengangkatmu sebagai Wakil Jaksa Agung atas usul Jaksa Agung.
+@jenjang wakilja
 ```
 
 - `@@SAGA n | judul | tingkat | ringkasan`, lalu `@start` (bab pertama),
   `@stats` (integritas, kepemimpinan, ancaman awal bila saga dimulai dari menu),
   dan `@flags` (jejak kanonik saga sebelumnya untuk pemain yang memulai dari
   tengah).
-- `@@ACT n | judul | motif | jabatan · pangkat · satuan`, lalu opsional
-  `@summary`, `@promote`, `@difficulty`.
+- `@@ACT n | judul | motif | jabatan · pangkat · satuan`, lalu `@jenjang`
+  (kunci dari `@@JENJANG`, wajib) dan opsional `@summary`, `@promote`,
+  `@difficulty`.
+- `@promote` menceritakan **bagaimana** jabatan akta itu dicapai: mutasi,
+  promosi, atau kenaikan pangkat, termasuk pindah satuan kerja. Teksnya tampil
+  sebagai "Mutasi & kenaikan" di kartu bab pertama akta. Bila kosong dan jabatan
+  berubah dari akta sebelumnya, kompiler mengisinya dengan "Jabatan baru: ...".
+- Jenjang akta tidak boleh turun dari akta sebelumnya (galat kompilasi). Bab
+  boleh menimpa jenjang aktanya dengan `@jenjang` bila tokoh menjabat sementara,
+  misalnya Wakajati yang menjadi Plt. Kajati; pasangkan dengan `@echelon`.
+
+### Tangga jabatan dan mutasi
+
+Tujuh belas jenjang di `00-meta.txt` mengikuti pola karier jaksa: calon jaksa,
+jaksa fungsional Pidum dan Pidsus, Kasubsi, Kasi, Plt. Kajari, Kajari,
+Aspidsus, Wakajati, Plt. Kajati, Kajati, Direktur Penyidikan, Plt. JAM Pidsus,
+JAM Pidsus, Wakil Jaksa Agung, Plt. Jaksa Agung, dan Jaksa Agung. Satuan kerja
+(kolom ketiga jabatan akta) sebaiknya berganti saat jenjang naik, karena dalam
+praktik kenaikan jabatan disertai mutasi (*tour of duty* dan *tour of area*).
+Bila tokoh tetap di satuan kerja yang sama, jelaskan alasannya di `@promote`.
 
 ### Penomoran bab
 
 `id = saga × 1000 + akta-dalam-saga × 100 + urutan`. Urutan 01–49 untuk bab
-utama, 51–99 untuk cabang. Contoh: `5302` adalah bab utama kedua akta ketiga
+utama, 51–99 untuk cabang. Urutan 00 dipakai untuk bab pembuka yang disisipkan
+sebelum bab 01, misalnya prolog `1100` (calon jaksa) dan `3300` (hari pertama
+Wakajati). Bab utama dimainkan menurut urutan di berkas, bukan menurut angka. Contoh: `5302` adalah bab utama kedua akta ketiga
 Saga V; `5351` adalah cabang pertama akta itu.
 
 ### Bab
@@ -107,6 +129,7 @@ Saga V; `5351` adalah cabang pertama akta itu.
 @note Catatan berkas yang tampil di tab Berkas.
 @puzzle Teka-teki yang tampil di kartu bab.
 @echelon Jabatan khusus untuk bab ini (menimpa jabatan akta)
+@jenjang plt_kajati     // jenjang khusus untuk bab ini (menimpa jenjang akta)
 @branch 5302            // hanya untuk bab cabang: bab asal
 @route T>=90 -> 5352    // rute bersyarat, diperiksa berurutan
 @next 5303              // bab berikutnya (bawaan: bab utama berikutnya)

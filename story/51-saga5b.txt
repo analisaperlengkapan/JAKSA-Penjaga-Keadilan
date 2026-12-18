@@ -13,6 +13,7 @@ brenner | Lukas Brenner | LB | Direktur Kanopi Advisory · warga Federasi Arvena
 @@ACT 20 | Kursi Kosong | Selembar surat untuk mengosongkan kursi Presiden | Pelaksana Tugas Jaksa Agung · Jaksa Utama · Kejaksaan Agung
 @summary Presiden jatuh sakit. Sebuah surat keterangan medis sudah ditulis sebelum pemeriksaan, dan cairan infus Presiden diganti.
 @promote Jaksa Agung Arief Wicaksono mundur. Presiden menunjukmu sebagai Pelaksana Tugas Jaksa Agung.
+@jenjang plt_ja
 // ---------------------------------------------------------------------
 
 @@CLUE b_draf_medis | Draf keterangan medis | Draf pernyataan bahwa Presiden "tidak dapat melakukan kewajibannya secara tetap" dibuat dari komputer kantor Wakil Presiden sebelum pemeriksaan dilakukan.
@@ -117,10 +118,11 @@ narrator: Kirana meletakkan map di depanmu. Pendapat hukum yang sudah diketik. T
 @focus Pelaku yang ingin bekerja sama: syarat saksi pelaku dan kejujuran tentang apa yang bisa dijanjikan.
 @route T>=90 -> 5352
 @note Lewat tengah malam, Kirana Adiwangsa datang sendirian ke lobi Gedung Bundar. Ia tidak membawa pengacara. Ia membawa satu map.
-narrator: Kirana duduk di bangku lobi tanpa riasan, rambutnya tergerai. Untuk pertama kalinya ia tampak lebih tua dari usianya.
+narrator: Kirana duduk di bangku lobi tanpa riasan, rambutnya tergerai. Hari itu, ia tampak lebih tua dari usianya.
 kirana: Infus itu. Aku tidak tahu. Aku bersumpah aku tidak tahu. Aku ingin Hartono duduk di kursi itu. Aku tidak ingin Arifin mati.
 kirana: Orang-orang Kanopi tidak bertanya padaku. Mereka tidak pernah bertanya. Aku pikir aku memakai mereka. Ternyata mereka memakai kami semua.
-narrator: Isi map itu: Nota Kesepahaman. Ditandatangani Hartono Sasmita dan Lukas Brenner atas nama Kanopi Advisory. Dana kampanye, data, dukungan internasional. Sebagai imbalan, bila Hartono menjadi Presiden: konsesi nikel dan logam tanah jarang, hak pendaratan kabel bawah laut, dan keikutsertaan Indonesia sebagai "negara percontohan ketiga" Otoritas Integritas Global, dengan akses penuh ke data negara.
+narrator: Isi map itu: Nota Kesepahaman. Ditandatangani Hartono Sasmita dan Lukas Brenner atas nama Kanopi Advisory. Dana kampanye, data, dukungan internasional.
+narrator: Sebagai imbalan, bila Hartono menjadi Presiden: konsesi nikel dan logam tanah jarang, hak pendaratan kabel bawah laut, dan keikutsertaan Indonesia sebagai "negara percontohan ketiga" Otoritas Integritas Global, dengan akses penuh ke data negara.
 kirana: Jadikan aku saksi pelaku. Aku akan bicara tentang semuanya.
 ? Bagaimana kamu menanggapi Kirana?
 * [10 i+3 l+2 +b_kanopi_nota +kirana_saksi] Terima keterangan dan dokumennya dengan berita acara, ajukan perlindungan LPSK, tetapi katakan jujur: status saksi pelaku tidak bisa dijanjikan karena ia pelaku utama dalam perkara JM; kerja samanya akan dicatat dan dapat dipertimbangkan hakim.
@@ -182,6 +184,7 @@ arifin: Kemenangan saya... dibantu data curian, dan saya tidak tahu. Lalu wakil 
 @@ACT 21 | Mahkota | Ketika mahkota ternyata hanya piring di meja yang lebih besar | Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung
 @summary Kamu menjadi Jaksa Agung. Wakil Presiden menghadapi proses pemberhentian, dan direktur Kanopi Advisory mencoba pulang dengan paspor diplomatik.
 @promote Presiden mengangkatmu sebagai Jaksa Agung Republik Indonesia.
+@jenjang ja
 // ---------------------------------------------------------------------
 
 @@CLUE b_brenner_paspor | Akreditasi kilat | Lukas Brenner didaftarkan sebagai atase ekonomi Kedutaan Arvena hanya tiga hari setelah Wahyu ditangkap. Akreditasinya diminta langsung oleh kantor menteri luar negeri Arvena.
@@ -269,6 +272,19 @@ narrator [?kirana_saksi !kirana_tewas]: Kirana Adiwangsa duduk di kursi saksi de
 * [5] Tegaskan bahwa Kejaksaan menjamin keaslian bukti itu, dengan reputasimu sebagai jaminannya.
 > Hakim konstitusi mencatat jaminanmu dengan sopan. "Reputasi bukan alat bukti, Saudara Jaksa Agung." Putusan menjadi lebih sulit diprediksi.
 ! Keaslian bukti dibuktikan dengan dokumentasi dan pengujian, bukan dengan reputasi pejabat yang menghadirkannya.
+? Di tengah sidang Mahkamah Konstitusi, berkas lain tiba di mejamu. Kilat Data melaporkan Citra Lestiani ke polisi atas akses ilegal dan pencurian data perusahaan. Berkasnya sudah lengkap, dan unsur pidananya, kata JAM Pidum, terpenuhi. LPSK, Komnas HAM, dan ribuan pesan publik memintamu menghentikannya.
+* [10 i+2 l+2] Gunakan wewenang Jaksa Agung mengesampingkan perkara demi kepentingan umum. Minta lebih dulu saran dan pendapat lembaga negara terkait, lalu umumkan pertimbangannya secara tertulis.
+> Pertimbanganmu tiga halaman. Kalimat terakhirnya dikutip di mana-mana: "Negara yang menghukum orang yang membongkar penjualan data delapan puluh juta warganya sedang menghukum dirinya sendiri." Citra menelepon sambil menangis. Ibunya di belakang, menyebut namamu dalam doa.
+! Mengesampingkan perkara demi kepentingan umum (UU Kejaksaan Pasal 35 ayat (1) huruf c) hanya dapat dilakukan Jaksa Agung, setelah memperhatikan saran dan pendapat badan kekuasaan negara yang terkait. Instrumen ini dipakai justru ketika unsur pidana terpenuhi, tetapi penuntutan bertentangan dengan kepentingan bangsa, negara, atau masyarakat luas.
+* [5 l+1] Teruskan ke pengadilan dengan tuntutan ringan. Biar hakim yang menilai.
+> Citra duduk di kursi terdakwa selama empat bulan. Ia divonis percobaan. Dua pelapor lain dari perusahaan berbeda menarik laporan mereka minggu itu juga.
+! Menuntut pelapor kepentingan publik, meski dengan tuntutan ringan, mengirim pesan yang membuat pelapor lain mundur.
+* [2 i-2] Hentikan penuntutan dengan alasan "tidak cukup bukti". Lebih cepat dan tidak perlu meminta pendapat siapa pun.
+> Kuasa hukum Kilat Data mengajukan praperadilan dan menang: buktinya jelas cukup. Perkara Citra dibuka kembali, kini dengan sorotan yang lebih kejam.
+! Penghentian penuntutan karena tidak cukup bukti hanya sah bila buktinya memang tidak cukup. Memakai alasan yang tidak benar merusak kepastian hukum.
+* [0 i-3] Lanjutkan penuntutan penuh. Hukum harus berlaku sama bagi semua orang, termasuk pelapor.
+> Tuntutanmu dibacakan dengan wajah datar. Di ruang sidang, pengacara Kilat Data mengangguk puas. Bulan berikutnya, tidak ada satu pun pengaduan masuk lewat jalur resmi Kejaksaan.
+! Persamaan di depan hukum tidak berarti mengabaikan kepentingan umum. UU Kejaksaan memberi Jaksa Agung wewenang khusus untuk keadaan seperti ini.
 
 === 5404 | Piring di Meja Besar
 @place Gedung Bundar · Ruang Pemeriksaan
@@ -290,6 +306,16 @@ yudha [!mk_bukti_kuat]: Hartono hanya pelanggan, Pak. Data kami dikirim ke tempa
 * [4 t+5] Tahan siapa pun yang ada di ruang pemeriksaan hari ini. Publik ingin melihat borgol.
 > Borgol itu menjadi foto sampul semua media. Tiga bulan kemudian, praperadilan membatalkan penahanan karena syaratnya tidak terpenuhi.
 ! Penahanan bukan alat pertunjukan. Penahanan tanpa alasan sah dapat dibatalkan dan merusak perkara.
+? Dari Bandar Karya, kabar buruk: Pengadilan Tinggi membebaskan direktur cabang Kilat Data dengan pertimbangan bahwa centang "izin akses" di aplikasi sudah merupakan persetujuan sah atas semua penggunaan data. Jaksa setempat terlambat mengajukan kasasi. Putusan itu kini berkekuatan hukum tetap, dan para pengacara mulai mengutipnya di perkara lain.
+* [10 i+1 l+3] Ajukan kasasi demi kepentingan hukum, agar Mahkamah Agung meluruskan tafsir persetujuan pemrosesan data pribadi. Periksa juga kelalaian jaksa setempat melalui bidang pengawasan.
+> Mahkamah Agung mengabulkannya delapan bulan kemudian: persetujuan harus spesifik untuk tujuan tertentu, bukan satu centang untuk segalanya. Direktur itu tetap bebas, karena putusan semacam ini tidak boleh merugikannya. Tetapi tafsir yang keliru itu berhenti dikutip di ruang sidang mana pun.
+! Kasasi demi kepentingan hukum hanya dapat diajukan Jaksa Agung, satu kali, terhadap putusan berkekuatan hukum tetap dari pengadilan selain Mahkamah Agung. Tujuannya meluruskan penerapan hukum demi keseragaman, dan putusannya tidak boleh merugikan pihak yang berkepentingan.
+* [3 l+1] Ajukan peninjauan kembali atas putusan bebas itu.
+> Permohonanmu ditolak bahkan sebelum disidangkan. Panitera mengutip putusan Mahkamah Konstitusi, dan seorang pengamat menulis, "Jaksa Agung lupa membaca putusan MK tentang lembaganya sendiri."
+! Putusan MK 20/PUU-XXI/2023 menyatakan kewenangan jaksa mengajukan peninjauan kembali dalam UU Kejaksaan tidak lagi mempunyai kekuatan hukum mengikat. Peninjauan kembali adalah hak terpidana atau ahli warisnya.
+* [1 i-1] Biarkan. Putusan sudah berkekuatan hukum tetap, dan Kejaksaan punya perkara yang lebih besar.
+> Dalam setahun, tiga perkara jual beli data lain kandas dengan pertimbangan yang sama, dikutip kata demi kata.
+! Putusan keliru yang dibiarkan menjadi rujukan bagi perkara lain. Jaksa Agung punya instrumen untuk meluruskannya tanpa merugikan terdakwa.
 
 === 5405 | Tenun di Amplop
 @place Rumah Dinas Jaksa Agung · Ruang Kerja

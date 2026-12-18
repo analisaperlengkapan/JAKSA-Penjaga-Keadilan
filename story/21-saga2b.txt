@@ -12,6 +12,8 @@ baskara | Baskara Wiratama | BW | Pemilik Wiratama Group | Konglomerat | #d8c38f
 
 // ---------------------------------------------------------------------
 @@ACT 8 | Sertifikat Ganda | Satu kampung, dua sertifikat, dan notaris yang kembali | Kepala Seksi Pidana Khusus · Jaksa Muda · Kejari Tanjung Sela
+@promote Kenaikan pangkat: Jaksa Pratama menjadi Jaksa Muda. Jabatanmu masih Kasi Pidsus Tanjung Sela, tetapi para pengusaha pelabuhan mulai menyapamu dengan nada yang berbeda.
+@jenjang kasi
 // ---------------------------------------------------------------------
 
 @@CLUE b_ajb_mati | Penjual yang sudah meninggal | Akta jual beli tanah Pasir Putih ditandatangani enam "penjual" yang sudah meninggal sebelum tanggal akta.
@@ -181,6 +183,8 @@ andi: Putusan pidana sudah ada. Tapi sertifikat HGB itu masih tercatat di Kantor
 
 // ---------------------------------------------------------------------
 @@ACT 9 | Bupati di Ujung Dermaga | Pembocor yang paling ramah dan "BW" yang lain | Pelaksana Tugas Kepala Kejaksaan Negeri · Jaksa Muda · Kejari Tanjung Sela
+@promote Kajari Rusdi Halim dimutasi mendadak menjadi jaksa fungsional di Kejati. Sampai Kajari definitif dilantik, Kepala Kejaksaan Tinggi menunjukmu sebagai Pelaksana Tugas Kepala Kejaksaan Negeri Tanjung Sela: penuh untuk perkara, terbatas untuk organisasi, kepegawaian, dan anggaran.
+@jenjang plt_kajari
 // ---------------------------------------------------------------------
 
 @@CLUE b_reza_bocor | Kanari yang bernyanyi | Tanggal palsu yang hanya diberikan kepada Reza bocor ke ajudan Bupati. Reza bertemu ajudan itu di parkiran pelabuhan.
@@ -217,6 +221,16 @@ reza: Selamat, Pak Plt.! Saya sudah siapkan matriks perkara Bupati untuk rapat b
 * [4 l+1] Bahas semuanya dalam rapat pimpinan lengkap. Transparansi internal membangun kepercayaan.
 > Rapat berlangsung tiga jam. Semua orang tahu semua hal, termasuk tanggal rencana penggeledahan.
 ! Keterbukaan internal penting, tetapi informasi operasional yang sensitif sebaiknya dibatasi untuk mencegah kebocoran.
+? Kepala Subbagian Pembinaan menyodorkan dua draf untuk kamu tandatangani: rotasi tiga pegawai, termasuk Kasi Intelijen yang dinilai "kurang kooperatif", dan revisi anggaran untuk "pengamanan perkara". "Mumpung Bapak memegang kendali, Pak Plt."
+* [10 i+2 l+1] Tolak keduanya. Sebagai pelaksana tugas, kamu tidak berwenang mengambil keputusan strategis di bidang kepegawaian dan anggaran; bila memang perlu, usulkan tertulis kepada Kajati.
+> Kasubbag menarik kembali drafnya dengan senyum kaku. Seminggu kemudian kamu tahu: Kasi Intelijen yang hendak dirotasi adalah satu-satunya pejabat di kantor ini yang menolak undangan makan malam Bupati.
+! Pelaksana tugas memegang wewenang melalui mandat. UU Administrasi Pemerintahan membatasi penerima mandat: ia tidak berwenang mengambil keputusan atau tindakan strategis yang mengubah status hukum organisasi, kepegawaian, dan alokasi anggaran.
+* [4 l+2] Tanda tangani rotasinya saja. Kantor ini butuh orang-orang yang bisa dipercaya.
+> Rotasi berjalan. Belakangan kamu tahu, Kasi Intelijen yang dipindahkan adalah satu-satunya yang menolak undangan makan malam Bupati. Penggantinya membawa kue bolu ke rapat pertamamu, "titipan seorang sahabat kantor".
+! Rotasi pegawai oleh pelaksana tugas melampaui batas mandat, dan mudah dimanfaatkan pihak yang ingin menyingkirkan pejabat yang tidak bisa dibeli.
+* [0 i-3 t+2] Tanda tangani keduanya. Keadaan darurat butuh langkah cepat.
+> Anggaran "pengamanan perkara" cair dalam seminggu. Separuhnya mengalir ke penyedia jasa keamanan yang alamatnya sama dengan kantor tim sukses Bupati.
+! Keputusan anggaran oleh pelaksana tugas di luar wewenangnya dapat dibatalkan dan berujung pemeriksaan, apalagi bila dananya mengalir ke pihak yang sedang disidik.
 
 === 2402 | Kantor yang Sudah Dibersihkan
 @place Kantor Bupati Tanjung Sela
@@ -259,7 +273,7 @@ narrator: Empat jam. Kael lolos empat jam sebelum pencegahan berlaku. Sekarang k
 * [10 i+3 l+1 t+5 +b_reza_bocor +reza_diproses] Serahkan Reza kepada bidang pengawasan untuk pemeriksaan disiplin dan teruskan dugaan pidana suap serta perintangan penyidikan kepada penyidik; minta keterangannya tentang "BW" dicatat resmi.
 > Reza menyerahkan kartu identitas dan ponselnya. Di ponsel itu, kontak "BW" yang sama dengan di ponsel Seno. Andi menatap Reza lama, lalu memalingkan wajah.
 ! Aparat yang membocorkan perkara dan menerima pemberian dapat dijatuhi hukuman disiplin sekaligus diproses pidana. Kedua jalur dapat berjalan bersamaan.
-* [5 +b_reza_bocor +reza_dimutasi] Selesaikan secara internal: Reza dipindahkan tanpa proses pidana, demi nama baik kantor.
+* [5 +b_reza_bocor +reza_dimutasi] Selesaikan diam-diam: usulkan kepada Kajati agar Reza dipindahkan, tanpa proses pidana, demi nama baik kantor.
 > Reza dimutasi ke daerah terpencil tanpa catatan. Ponselnya, dan kontak "BW" di dalamnya, ikut pergi bersamanya.
 ! Menyelesaikan pelanggaran pidana hanya secara administratif melindungi citra sesaat, tetapi menghilangkan bukti dan efek jera.
 
@@ -285,6 +299,16 @@ narrator: Baskara Wiratama. BW. Bukan Bayu Wibisono. Logo W emas di latar biru t
 * [5 t+6 +b_uang_mesin +bupati_tersangka] Fokus pada uang dan Bupati. Salam dari Baskara hanya gertakan pengacara.
 > Bupati ditahan. Ponsel kedua masuk kantong barang bukti dan antrean pemeriksaan forensik yang panjang.
 ! Menyita bukti utama itu benar, tetapi petunjuk yang mengarah ke pelaku lebih besar perlu segera ditelusuri sebelum jejaknya hilang.
+? Sehari setelah penetapan tersangka, Sekretaris Daerah mengirim surat: Pemkab meminta Kejari menjadi Jaksa Pengacara Negara dalam gugatan kontraktor dermaga terhadap Pemkab. Di lampirannya sudah ada rancangan perdamaian, "supaya tidak perlu bersidang lama".
+* [10 i+2 l+2] Teliti dulu. Gugatan itu menyangkut proyek yang sedang kamu sidik: tolak kuasa khusus karena benturan kepentingan, dan masukkan rancangan perdamaian itu ke berkas penyidikan sebagai petunjuk.
+> Nilai pembayaran dalam rancangan itu persis sama dengan selisih harga dermaga. Bila disahkan, uang suap akan keluar dari kas daerah dengan cap pengadilan dan paraf Kejaksaan. Kamu menempelkan rancangan itu di papan gabus, di samping foto Bupati.
+! Jaksa Pengacara Negara bertindak untuk negara atau pemerintah berdasarkan surat kuasa khusus (UU Kejaksaan Pasal 30 ayat (2)). Kuasa tidak patut diterima bila perkaranya berbenturan dengan penanganan pidana yang sedang berjalan; Kejaksaan tidak boleh menjadi alat untuk mengesahkan pembayaran yang patut diduga hasil korupsi.
+* [4 l+1] Terima kuasa, tetapi tugaskan tim Perdata dan Tata Usaha Negara yang terpisah dari tim penyidik.
+> Tembok antartim bertahan sebulan. Lalu tim Datun meminta paraf Plt. Kajari atas rancangan perdamaian. Nilainya persis sama dengan selisih harga dermaga. Kamu menolaknya di menit terakhir, dan Sekda menuduhmu menghambat pembangunan.
+! Pemisahan tim tidak menghapus benturan kepentingan bila pimpinan yang sama mengendalikan keduanya.
+* [0 i-4 t+2] Terima kuasa dan setujui perdamaian. Pemda untung karena tidak perlu bersidang lama.
+> Akta perdamaian dikuatkan pengadilan. Empat puluh dua miliar keluar dari kas daerah dengan cap pengadilan dan paraf Kejaksaan. Tiga bulan kemudian, uang itu muncul di rekening perusahaan pelayaran milik adik Bupati.
+! Menyetujui perdamaian tanpa meneliti dasar tagihan dapat menjadikan Jaksa Pengacara Negara bagian dari skema korupsi.
 
 === 2404 | Karangan Bunga
 @place Rumah Dinas Kajari Tanjung Sela
@@ -340,7 +364,7 @@ narrator: Map biru itu tebal. Isinya rapi, lengkap, dan sangat merusak bagi Bupa
 narrator: Kamu teringat Darsa, Supomo, Rusli, Hendra, Bupati. Semua tumbang satu per satu. Dan setiap kali, Wiratama Group berdiri lebih tinggi di kota ini.
 ? Bagaimana kamu menanggapi Baskara dan map birunya?
 * [10 i+3 +b_dokumen_baskara +baskara_dicatat] Terima dokumen sebagai bukti melalui berita acara resmi dan uji keasliannya; tolak segala bentuk kesepakatan; catat percakapan ini dan laporkan kepada pimpinan sebagai upaya mempengaruhi arah penyidikan.
-> Kamu menutup telepon tanpa salam. Hadi tersenyum seperti guru yang muridnya akhirnya menjawab dengan benar dan salah sekaligus. "Pak Baskara akan senang. Anda lebih menarik dari perkiraannya."
+> Kamu menutup telepon tanpa salam. Hadi tersenyum seperti penguji yang mendengar jawaban benar dengan alasan yang keliru. "Pak Baskara akan senang. Anda lebih menarik dari perkiraannya."
 ! Bukti dinilai dari keaslian dan relevansinya, bukan dari siapa yang menyerahkannya. Namun tawaran yang mensyaratkan arah penyidikan harus ditolak dan dilaporkan.
 * [5 +b_dokumen_baskara] Terima dokumennya untuk perkara Bupati. Soal Baskara, itu urusan lain waktu.
 > Dokumen itu membuat dakwaanmu tak terbantahkan. Kamu tidak mencatat percakapan telepon itu. Tidak ada yang tahu Baskara pernah bicara denganmu.
@@ -353,24 +377,26 @@ narrator: Kamu teringat Darsa, Supomo, Rusli, Hendra, Bupati. Semua tumbang satu
 @place Kejari Tanjung Sela · Halaman Depan
 @time Tahun 6 · Bulan ke-3
 @bg office
-@echelon Kepala Kejaksaan Negeri · Jaksa Madya · Kejari Tanjung Sela
-@focus Promosi, kesinambungan perkara, dan pilihan karier.
-@note Bupati Hartawan Lubis divonis. Kamu dilantik sebagai Kepala Kejari Tanjung Sela dengan pangkat Jaksa Madya. Lalu Endah Larasati, kini Kepala Kejaksaan Tinggi Nusa Karya, menelepon.
+@echelon Kepala Kejaksaan Negeri · Jaksa Madya · Kejari Bukit Kemuning
+@jenjang kajari
+@focus Mutasi dan promosi, serah terima perkara kepada pejabat baru, dan pilihan karier.
+@note Bupati Hartawan Lubis divonis. SK datang: kamu menjadi Kepala Kejaksaan Negeri Bukit Kemuning dengan pangkat Jaksa Madya. Pelaksana tugas jarang didefinitifkan di kursi yang sama; Tanjung Sela menerima Kajari baru, dan semua perkara harus diserahterimakan dengan rapi. Lalu Endah Larasati, kini Kepala Kejaksaan Tinggi Nusa Karya, menelepon.
 narrator [?bupati_tersangka]: Bupati Hartawan Lubis divonis sembilan tahun. Dermaga Pelabuhan Sela Jaya dibekukan. Di layar televisi kantor, Baskara Wiratama meresmikan pabrik baterai di provinsi lain, tersenyum ke kamera.
 narrator [?pasir_putih_pulih]: Di Pasir Putih, anak-anak bermain bola di atas tanah yang dulu dipatok merah.
 narrator [?snp_dpa]: Sungai Sela berwarna cokelat biasa lagi. Kolam pengendapan baru dijaga pemantau independen. Sarmin divonis atas pembunuhan Fajar. Nama Edmund Kael masih di daftar pencarian.
 narrator [?snp_dituntut]: Persidangan korporasi PT Sela Nikel Perkasa masih berjalan. Sarmin divonis atas pembunuhan Fajar. Nama Edmund Kael masih di daftar pencarian.
 wulan [?kael_dpo]: Nama Fajar dibersihkan, Pak. Di nisannya sekarang tertulis "Insinyur. Pelapor. Suami." Bukan "bunuh diri".
-andi: Pak Kajari definitif. Selamat. Kami siapkan tumpeng. Bukan dari pengusaha, Pak, patungan staf.
-endah: (telepon) Saya Kajati Nusa Karya sekarang, {nama}. Dan saya butuh Asisten Pidana Khusus. Bank Karya. Ada debitur yang tidak pernah ada. Ribuan. Beberapa namanya akan kamu kenali.
+andi: Pak Kajari Bukit Kemuning. Selamat. Kami siapkan tumpeng perpisahan. Bukan dari pengusaha, Pak, patungan staf.
+narrator: Di meja Kajari ada tumpukan berita acara serah terima: daftar perkara, barang bukti, tunggakan eksekusi, dan satu lemari besi berisi berkas Wiratama yang belum boleh dibuka siapa pun selain penyidiknya. Kamu menandatanganinya lembar demi lembar di depan Kajari baru.
+endah: (telepon) Saya Kajati Nusa Karya sekarang, {nama}. Pimpin Bukit Kemuning baik-baik setahun ini. Setelah itu saya butuh Asisten Tindak Pidana Khusus. Bank Karya. Ada debitur yang tidak pernah ada. Ribuan. Beberapa namanya akan kamu kenali.
 endah: Saya juga menerima surat bercap merpati. Isinya sama dengan yang kamu terima, kata demi kata: "Kamu sudah sampai batang. Batang lebih mudah ditebang daripada akar."
 ? Ke mana kariermu melangkah?
-* [10 i+1 l+1 ->3101] Terima panggilan Endah. Berangkat ke Kejati Nusa Karya sebagai Asisten Pidana Khusus.
-> Kamu melepas jabatan Kajari setelah enam bulan, dan Andi menangis lebih keras darimu. Bus ke Bandar Karya berangkat pagi-pagi. Di tas, agenda Endah, bagan kepemilikan SNP, dan satu kata yang belum kamu pahami: Kanopi.
-! Penugasan dari Kejari ke Kejati merupakan bagian pembinaan karier untuk menangani perkara dengan cakupan wilayah yang lebih luas.
-* [10 FIN:s2] Tetap di Tanjung Sela sebagai Kajari. Kota pesisir ini masih butuh penjaga.
+* [10 i+1 l+1 ->3101] Terima tawaran Endah. Setahun di Bukit Kemuning, lalu Kejati Nusa Karya sebagai Asisten Tindak Pidana Khusus.
+> Andi menangis lebih keras darimu di halaman Kejari Tanjung Sela. Setahun kemudian, SK promosi tiba di Bukit Kemuning, dan bus ke Bandar Karya berangkat pagi-pagi. Di tas, agenda Endah, bagan kepemilikan SNP, dan satu kata yang belum kamu pahami: Kanopi.
+! Mutasi dan promosi jaksa mengikuti kebutuhan organisasi serta pola tour of duty dan tour of area: pejabat berpindah satuan kerja agar tidak terikat jaringan lokal dan belajar menangani wilayah yang lebih luas.
+* [10 FIN:s2] Tetap di jalur kewilayahan. Bukit Kemuning baru kamu pimpin, dan pesisir Nusa Karya masih butuh penjaga.
 > Kamu menolak dengan sopan. Endah terdiam lama di telepon, lalu tertawa kecil. "Saya juga pernah menolak. Sekali. Jaga dirimu, Kajari."
-! Kepala Kejari memimpin penegakan hukum di wilayahnya. Pengabdian di daerah sama pentingnya dengan jabatan di tingkat yang lebih tinggi.
+! Kepala Kejari memimpin penegakan hukum di wilayahnya. Pengabdian di daerah sama pentingnya dengan jabatan di tingkat yang lebih tinggi, meski SK mutasi tetap datang setiap beberapa tahun.
 
 // ---------------------------------------------------------------------
 // ENDING SAGA II
@@ -402,13 +428,13 @@ epi endah: Perkara-perkaramu saya ambil alih. Saya janji, tidak satu pun yang hi
 
 @@ENDING s2_akar_tunggang | Akar Tunggang | saga:s2 | I>=74 ?b_bw_baskara !baskara_deal #3:b_email_kael,b_reza_bocor,pasir_putih_pulih,kael_dpo,sarmin_mengaku,b_garda_sarmin
 Kamu menelusuri akar sampai ke tunggangnya: solar, sungai, tanah, dan bupati, semua bermuara pada satu inisial yang ternyata bukan notaris tua dari Waringin.
-epi narrator: Kamu memilih tetap memimpin Kejari Tanjung Sela. Berkas Wiratama tidak pernah kamu tutup; ia menunggu di lemari besi dengan daftar inventaris dan nilai hash.
+epi narrator: Kamu memilih tetap di jalur kewilayahan: Bukit Kemuning, lalu kejari-kejari pesisir lainnya. Berkas Wiratama tidak pernah ditutup; ia menunggu di lemari besi Kejari Tanjung Sela dengan daftar inventaris dan nilai hash, dan setiap Kajari baru menandatangani serah terimanya.
 epi baskara: Akar yang terlalu dalam, Pak Kajari, akan menemukan batu. Tapi saya menghormati orang yang menggali.
 epi merpati: "Kamu menemukan BW yang benar. Sekarang tanyakan: mengapa setiap bupati yang jatuh membuat satu perusahaan berdiri lebih tinggi?"
 
 @@ENDING s2_kajari_pesisir | Kajari Pesisir | saga:s2 | I>=58 !baskara_deal
 Kamu menjadi Kajari yang dikenal nelayan, korban mafia tanah, dan janda seorang insinyur. Kota pesisir itu lebih jujur sejak kamu datang.
-epi narrator: Kamu memimpin Kejari Tanjung Sela sampai pensiun. Setiap tahun, Pak Lamri mengirim ikan asin terbaik dengan surat: "Bukan suap, Pak. Ini dari tanah kami sendiri."
+epi narrator: Kamu memimpin tiga kejari pesisir berturut-turut sampai pensiun. Ke mana pun SK membawamu, setiap tahun Pak Lamri mengirim ikan asin terbaik dengan surat: "Bukan suap, Pak. Ini dari tanah kami sendiri."
 epi wulan: Saya sekarang mengajar kimia di SMA. Murid-murid saya mengambil sampel Sungai Sela setiap bulan.
 epi narrator: Kadang, di televisi, kamu melihat Baskara Wiratama meresmikan pabrik di provinsi lain. Ia selalu tersenyum.
 

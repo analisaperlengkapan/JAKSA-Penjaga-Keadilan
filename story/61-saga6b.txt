@@ -13,6 +13,7 @@ varga | Ilse Varga | IV | Ketua Komisi Persiapan Otoritas Integritas Global | Ke
 // ---------------------------------------------------------------------
 @@ACT 24 | Dua Bendera | Dua negara yang saling mengancam, digerakkan tangan yang sama | Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung
 @summary Arvena dan Sorin bersaing merebut Indonesia. Di belakang keduanya, firma yang sama, yayasan yang sama, dan tujuh dana perwalian di sebuah negara pulau kecil.
+@jenjang ja
 // ---------------------------------------------------------------------
 
 @@CLUE b_dua_bendera | Dua bendera, satu meja | Kontrak Arvena dan Sorin dengan Indonesia disusun firma hukum Saint Corvin yang sama, dengan klausul arbitrase yang menunjuk daftar arbiter yang sama.
@@ -154,6 +155,7 @@ narrator: Weaver Trust. Wilayah: Asia Tenggara. Pelindung: hanya inisial, dituli
 // ---------------------------------------------------------------------
 @@ACT 25 | Dewan Bayangan | Tujuh kursi, dan satu suara yang kamu kenal | Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung
 @summary Kanopi menampilkan wajah terhormatnya di forum dunia: Otoritas Integritas Global dan mesin penilai LUMEN. Di balik panggung, satu kursi ditawarkan kepadamu.
+@jenjang ja
 // ---------------------------------------------------------------------
 
 @@CLUE b_lumen_data | LUMEN dan data curian | LUMEN dilatih dengan data Proyek Cermin dan Arsip Merah, serta merekomendasikan "intervensi" terhadap pejabat yang dinilai berisiko, termasuk Presiden.

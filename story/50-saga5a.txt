@@ -22,6 +22,7 @@ sekar | Sekar Wiranti | SW | Anggota Bawaslu | Anggota Bawaslu | #c4b49a | hijab
 @summary Pengirim amplop merpati membuka wajahnya. Setiap perkara yang kamu menangkan selama sebelas tahun ternyata menyingkirkan lawan satu faksi.
 @promote Presiden mengangkatmu sebagai Wakil Jaksa Agung atas usul Jaksa Agung, menggantikan Johan Saputra.
 @difficulty Ekstrem
+@jenjang wakilja
 // ---------------------------------------------------------------------
 
 @@CLUE b_kirana_merpati | Wajah Merpati | Kirana Adiwangsa, kepala staf Wakil Presiden, mengaku sebagai pengirim surat merpati sejak Waringin.
@@ -43,7 +44,8 @@ sekar | Sekar Wiranti | SW | Anggota Bawaslu | Anggota Bawaslu | #c4b49a | hijab
 @place Rumah Makan Kecil · Jalan Merdeka Selatan
 @time Tahun 11 · Bulan ke-7 · 19.00
 @bg night
-@echelon Jaksa Agung Muda Pidana Khusus · Jaksa Utama · Kejaksaan Agung
+@echelon Jaksa Agung Muda Tindak Pidana Khusus · Jaksa Utama · Kejaksaan Agung
+@jenjang jampidsus
 @focus Ketika informan ternyata punya kepentingan: menilai motif tanpa menolak fakta.
 @note Kamu datang ke alamat dalam surat terakhir merpati, dengan sepengetahuan Jaksa Agung dan pengamanan di sekitar lokasi. Seorang perempuan menunggumu di meja paling belakang.
 narrator: Rumah makan itu kecil, berbau kuah soto dan kretek, tiga ratus meter dari istana Wakil Presiden. Di meja paling belakang, seorang perempuan berblazer abu-abu menuang teh untuk dua orang.
@@ -179,6 +181,7 @@ narrator: Di halaman terakhir, satu catatan tulisan tangan: "Kami hanya pembeli.
 // ---------------------------------------------------------------------
 @@ACT 19 | Data Rakyat | Delapan puluh juta orang yang tidak tahu bahwa mereka telah dijual | Wakil Jaksa Agung · Jaksa Utama · Kejaksaan Agung
 @summary Kilat Data mengubah data peminjam menjadi peta pemilih dan arsip pemerasan. Di dalamnya ada nama atasanmu sendiri.
+@jenjang wakilja
 // ---------------------------------------------------------------------
 
 @@CLUE b_proyek_cermin | Proyek Cermin | Kilat Data menggabungkan data 80 juta peminjam dengan kontak, lokasi, dan riwayat utang untuk penargetan pemilih dan pemerasan.
@@ -208,7 +211,7 @@ citra: Saya berhenti waktu melihat nama ibu saya di daftar "rentan, mudah diteka
 narrator: Bu Ratih, guru SD di Waringin, korban Arisan Berkah. Dulu kamu menemukan namanya di data DanaKilat. Kini kamu menemukannya lagi, di kategori "pemilih ragu, sensitif biaya pendidikan".
 ? Bagaimana kamu menangani Citra dan buktinya?
 * [10 i+2 l+2 +b_proyek_cermin +citra_dilindungi] Ajukan perlindungan LPSK bagi Citra dan ibunya; terima bukti dengan berita acara dan nilai hash; jelaskan bahwa pelaporan dengan iktikad baik dilindungi; uji datanya melalui ahli sebelum menyimpulkan apa pun.
-> Citra menyerahkan laptopnya dan menangis untuk pertama kalinya. "Saya pikir tidak ada yang akan percaya. Saya cuma analis." Kamu menjawab: "Perkara terbesar di negeri ini sering dimulai dari orang yang merasa 'cuma'."
+> Citra menyerahkan laptopnya, dan baru saat itu tangisnya pecah. "Saya pikir tidak ada yang akan percaya. Saya cuma analis." Kamu menjawab: "Perkara terbesar di negeri ini sering dimulai dari orang yang merasa 'cuma'."
 ! Pelapor dan saksi berhak atas perlindungan LPSK. Penggunaan data pribadi tanpa hak dapat dipidana menurut UU 27/2022 tentang Pelindungan Data Pribadi.
 * [5 +b_proyek_cermin] Ambil buktinya dan minta Citra pulang. Perlindungan bisa diurus nanti.
 > Citra pulang ke rumah kontrakannya. Seminggu kemudian, ibunya menerima pesan singkat berisi foto rumah mereka dari depan.

@@ -26,6 +26,8 @@ garda | Sarmin | SA | Petugas Keamanan · PT Garda Sakti | Satpam Kontrak | #7f7
 
 // ---------------------------------------------------------------------
 @@ACT 6 | Solar untuk Siapa | Kapal hantu, koperasi yang berutang, dan pembeli yang tak terduga | Kepala Seksi Pidana Khusus · Jaksa Pratama · Kejari Tanjung Sela
+@promote Mutasi dan promosi: SK menempatkanmu sebagai Kepala Seksi Pidana Khusus Kejaksaan Negeri Tanjung Sela, kota pelabuhan tiga ratus kilometer dari Waringin. Kamu datang tanpa kenalan, dan di kota yang semua orangnya berutang budi kepada seseorang, itu keuntungan.
+@jenjang kasi
 // ---------------------------------------------------------------------
 
 @@CLUE b_kapal_hantu | Kapal hantu | Empat belas kapal penerima rekomendasi solar tidak pernah tercatat keluar-masuk pelabuhan. Fotonya adalah satu kapal yang sama dari sudut berbeda.
@@ -198,6 +200,7 @@ narrator: Meridian. Seperti Meridian Capital Asia, induk DanaKilat. Kebetulan, a
 
 // ---------------------------------------------------------------------
 @@ACT 7 | Sungai Merah | Insinyur yang "bunuh diri" dan hasil laboratorium yang terlalu bersih | Kepala Seksi Pidana Khusus · Jaksa Pratama · Kejari Tanjung Sela
+@jenjang kasi
 // ---------------------------------------------------------------------
 
 @@CLUE b_sampel_independen | Sampel independen | Sampel air yang diambil bersama ahli universitas dengan rantai penguasaan lengkap: kromium heksavalen lima belas kali di atas baku mutu.

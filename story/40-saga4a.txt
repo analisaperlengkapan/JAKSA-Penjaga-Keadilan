@@ -4,7 +4,7 @@
 // =====================================================================
 
 @@CAST
-hasan | Hasan Basri | HB | Jaksa Agung Muda Bidang Pidana Khusus | JAM Pidsus | #c9b27e | grey glasses suit | Prof. Hasan Basri, JAM Pidsus. Guru besar hukum pidana yang lebih suka mengajar daripada rapat.
+hasan | Hasan Basri | HB | Jaksa Agung Muda Tindak Pidana Khusus | JAM Pidsus | #c9b27e | grey glasses suit | Prof. Hasan Basri, JAM Pidsus. Guru besar hukum pidana yang lebih suka mengajar daripada rapat.
 johan | Johan Saputra | JS | Wakil Jaksa Agung | Wakil Jaksa Agung | #b8c4d6 | suit grey | Johan Saputra, Wakil Jaksa Agung. Mentor bagi banyak jaksa, termasuk yang tidak pernah memintanya.
 arief | Arief Wicaksono | AW | Jaksa Agung Republik Indonesia | Jaksa Agung | #e1c47a | suit grey glasses peci | Dr. Arief Wicaksono, Jaksa Agung. Pendiam di depan kamera, sangat cerewet tentang berita acara.
 iskandar | Iskandar Mulya | IM | Menteri Mineral dan Hilirisasi | Menteri | #d1b88d | suit grey mustache | Iskandar Mulya, menteri yang dikenal keras terhadap konglomerat tambang. Terutama satu konglomerat.
@@ -19,6 +19,8 @@ lintang | Daniel Lintang | DL | Pemilik PT Gunung Lintang Mineral | Pengusaha Ta
 
 // ---------------------------------------------------------------------
 @@ACT 14 | Gedung Bundar | Dua koma empat juta ton "tanah urug" | Direktur Penyidikan · Jaksa Utama Muda · Kejaksaan Agung
+@promote Jaksa Agung mendefinitifkanmu sebagai Kepala Kejaksaan Tinggi Nusa Karya, pengecualian kedua selama perkara Gubernur berjalan. Lima bulan kemudian kamu ditarik ke Gedung Bundar sebagai Direktur Penyidikan pada Jaksa Agung Muda Tindak Pidana Khusus. Dari memimpin satu provinsi ke menyidik perkara seluruh negeri.
+@jenjang dirdik
 // ---------------------------------------------------------------------
 
 @@CLUE b_mirror_data | Data cermin | Data ekspor mencatat 2,4 juta ton "tanah urug" ke Sorin; data impor Sorin mencatat jumlah yang sama sebagai bijih nikel berkadar 1,8%.
@@ -39,7 +41,7 @@ lintang | Daniel Lintang | DL | Pemilik PT Gunung Lintang Mineral | Pengusaha Ta
 @time Tahun 9 · Bulan ke-2
 @bg agung
 @focus Penyidikan tindak pidana korupsi tingkat nasional dan menyusun tim yang dapat dipercaya.
-@note Gedung Bundar adalah markas Jaksa Agung Muda Bidang Pidana Khusus. Sebuah paket pengaduan dari dalam kementerian melaporkan ekspor "tanah urug" dalam jumlah yang mustahil.
+@note Gedung Bundar adalah markas Jaksa Agung Muda Tindak Pidana Khusus. Sebuah paket pengaduan dari dalam kementerian melaporkan ekspor "tanah urug" dalam jumlah yang mustahil.
 narrator: Gedung Bundar tidak sebesar namanya, tetapi bayangannya panjang. Lorong-lorongnya berbau kertas tua dan pendingin ruangan, dan setiap pintu menyimpan perkara yang pernah menjadi berita utama.
 hasan: Selamat datang, Direktur. Saya Hasan Basri. Saya membaca berkas Tanjung Sela dan Nusa Karya Anda dua kali. Yang kedua kali untuk menikmati.
 johan: Johan Saputra. Saya mendengar banyak tentang Anda dari almarhumah Endah. Ia menyebut Anda "jaksa yang membaca koordinat". Kalau butuh apa pun, pintu saya selalu terbuka. Saya serius.
@@ -170,9 +172,21 @@ lintang: Saya dijebak, Pak Direktur. Semua orang di industri tahu Wiratama ingin
 * [2 i-2 +menteri_dilindungi] Tunda pemeriksaan Menteri sampai situasi politik tenang.
 > Penundaan itu bocor ke media sebagai "Kejaksaan takut pada menteri". Di Gedung Bundar, jaksa-jaksa mulai bertanya siapa yang meneleponmu.
 ! Pertimbangan politik tidak boleh menunda pemeriksaan saksi yang diperlukan. Independensi penuntutan adalah prinsip kejaksaan.
+? Sebelum berkas Gunung Lintang dilimpahkan, ahli lingkungan menghitung kerusakan hutan dan pesisir di wilayah tambangnya: empat puluh satu triliun rupiah. Seorang Kasubdit ingin seluruhnya dimasukkan sebagai kerugian keuangan negara dalam dakwaan korupsi.
+* [10 i+1 l+2] Pilah dengan cermat. Dakwaan korupsi memuat kerugian keuangan negara yang nyata dan pasti dari ekspor ilegal, dihitung auditor berwenang. Kerusakan lingkungan ditempuh lewat jalur hukum lingkungan hidup, termasuk gugatan pemulihan bersama kementerian terkait.
+> Angka di dakwaanmu jauh lebih kecil dari yang diharapkan media: enam triliun, bukan empat puluh tujuh. Tetapi setiap rupiahnya bertahan sampai tingkat kasasi. Gugatan pemulihan berjalan di jalurnya sendiri, dan bekas tambang Gunung Lintang akhirnya punya penanggung jawab yang jelas.
+! Kerugian keuangan negara dalam perkara korupsi harus nyata dan pasti jumlahnya. Dalam perkara tata niaga timah, Mahkamah Agung menegaskan bahwa kerusakan lingkungan bukan kerugian keuangan negara dalam rezim tindak pidana korupsi; pemulihannya ditempuh melalui hukum lingkungan hidup. Memilah keduanya membuat dakwaan kuat dan lingkungan tetap dipulihkan.
+* [4 l+1 t+2] Masukkan seluruhnya. Angka besar membuat publik paham betapa seriusnya perkara ini.
+> Judul berita menyebut "korupsi empat puluh tujuh triliun". Dua tahun kemudian, Mahkamah Agung mengoreksi kerugian negara menjadi enam triliun dan menyebut perhitungan kerusakan lingkungan salah tempat. Para terdakwa tersenyum di depan kamera: "Lihat, angkanya dibesar-besarkan."
+! Memasukkan kerusakan lingkungan sebagai kerugian keuangan negara berisiko dikoreksi pengadilan dan merusak kepercayaan publik pada angka yang benar.
+* [2 i-1] Abaikan kerusakan lingkungan. Itu bukan urusan Kejaksaan.
+> Berkasmu rapi. Bekas tambang Gunung Lintang dibiarkan menganga, dan tidak seorang pun diwajibkan menutupnya.
+! Kejaksaan berperan dalam penegakan hukum lingkungan, antara lain melalui penuntutan pidana lingkungan dan Jaksa Pengacara Negara. Mengabaikannya berarti kerugian rakyat tidak pernah dipulihkan.
 
 // ---------------------------------------------------------------------
 @@ACT 15 | Kuota Bijih | Menteri, konglomerat, dan sahabat yang dibeli dengan jantung anaknya | Direktur Penyidikan · Jaksa Utama Madya · Kejaksaan Agung
+@promote Kenaikan pangkat: Jaksa Utama Madya. Di Gedung Bundar, pangkat hanya menentukan siapa yang ditanya pertama kali ketika sebuah perkara bocor.
+@jenjang dirdik
 // ---------------------------------------------------------------------
 
 @@CLUE b_pengakuan_dimas | Pengakuan Dimas | Dimas mengaku membocorkan rencana penggeledahan dan rute baru mobil Endah kepada orang yayasan yang membiayai operasi jantung Alya.
@@ -282,13 +296,13 @@ baskara: Saya bukan Darsa. Saya bukan bupati. Saya punya kawan yang lebih tinggi
 ! Menyimpan temuan karena takut atau pertimbangan nonhukum adalah penegakan hukum selektif dan melanggar asas kesetaraan.
 
 === 4204 | Kursi yang Mendadak Kosong
-@place Gedung Bundar · Ruang Jaksa Agung Muda Pidana Khusus
+@place Gedung Bundar · Ruang Jaksa Agung Muda Tindak Pidana Khusus
 @time Tahun 10 · Bulan ke-3
 @bg agung
 @focus Kesinambungan kepemimpinan dan menjaga perkara dari pergantian pejabat.
 @note Menteri Iskandar Mulya ditetapkan tersangka. JAM Pidsus Hasan Basri tiba-tiba mengundurkan diri "karena alasan kesehatan". Jaksa Agung menunjukmu sebagai Pelaksana Tugas JAM Pidsus.
 narrator: Hasan Basri membereskan rak bukunya sendiri. Ia menolak bantuan staf dan menyusun buku-buku hukum pidana ke dalam kardus seperti orang menyusun batu bata.
-hasan: Kesehatan saya baik-baik saja, Direktur. Yang tidak sehat adalah telepon-telepon yang saya terima sejak Anda memanggil Baskara. Saya tujuh puluh satu tahun. Saya ingin mengajar lagi, bukan berperang.
+hasan: Kesehatan saya baik-baik saja, Direktur. Yang tidak sehat adalah telepon-telepon yang saya terima sejak Anda memanggil Baskara. Setahun lagi saya pensiun. Saya ingin mengajar lagi, bukan berperang.
 hasan: Satu pesan dari orang tua: Wakil Jaksa Agung bertanya kepada saya dua kali minggu ini tentang berkas Wiratama. Dua kali. Ia tidak pernah bertanya tentang berkas apa pun.
 arief: (di ruang Jaksa Agung) Saya menunjuk Anda Plt. JAM Pidsus. Saya membaca semua berita acara Anda. Saya suka berita acara yang lengkap. Jangan buat saya menyesal.
 narrator [?menteri_diperiksa]: Di layar televisi ruang tunggu, Menteri Iskandar Mulya memakai rompi tahanan. Ia masih berteriak tentang mafia tambang. Separuh teriakannya benar.

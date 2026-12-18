@@ -14,12 +14,14 @@ dewan bayangan internasional yang ingin menanam tatanan dunia baru.
 
 ## Ringkasan (versi 12.0.0)
 
-- **7 saga**, **28 akta**, **174 bab** (140 bab utama dan 34 cabang)
-- **204 keputusan** dengan **533 pilihan**, masing-masing dengan akibat dan
+- **7 saga**, **28 akta**, **176 bab** (142 bab utama dan 34 cabang)
+- **17 jenjang jabatan**, dari calon jaksa sampai Jaksa Agung, dengan mutasi
+  antarsatuan kerja
+- **217 keputusan** dengan **574 pilihan**, masing-masing dengan akibat dan
   penjelasan hukum
 - **53 akhir**: 27 akhir cepat, 18 akhir saga, dan 8 akhir final
-- **114 bukti**, **83 tokoh**, **52 istilah** glosarium, **21 rujukan** hukum
-- Sekitar **53 ribu kata** naskah, ditulis dalam format teks di `story/`
+- **114 bukti**, **85 tokoh**, **62 istilah** glosarium, **26 rujukan** hukum
+- Sekitar **57 ribu kata** naskah, ditulis dalam format teks di `story/`
 - Mode **visual novel** dan **mode klasik** berbasis kuis
 - Versi web, **APK Android offline**, dan **aplikasi desktop Windows portable**
 
@@ -32,13 +34,41 @@ internasional yang menaungi semuanya.
 
 | Saga | Judul | Tingkat | Wilayah | Jabatan protagonis |
 | --- | --- | --- | --- | --- |
-| I | Akar Serabut | Dasar | Kejari Waringin | Jaksa fungsional (Ajun Jaksa Madya → Ajun Jaksa) |
-| II | Akar Tunggang | Menengah | Kejari Tanjung Sela | Kasi Pidsus → Plt. Kajari |
-| III | Batang | Sulit | Kejati Nusa Karya | Aspidsus → Wakajati → Plt. Kajati |
+| I | Akar Serabut | Dasar | Kejari Lembah Sari → Kejari Waringin | Calon jaksa → Jaksa Pidum → Jaksa Pidsus → Kasubsi Penyidikan |
+| II | Akar Tunggang | Menengah | Kejari Tanjung Sela → Kejari Bukit Kemuning | Kasi Pidsus → Plt. Kajari → Kajari |
+| III | Batang | Sulit | Kejati Nusa Karya | Aspidsus → Wakajati → Plt. Kajati → Kajati |
 | IV | Dahan | Sangat Sulit | Kejaksaan Agung | Direktur Penyidikan → Plt. JAM Pidsus → JAM Pidsus |
 | V | Mahkota | Ekstrem | Jakarta, pusat kekuasaan | Wakil Jaksa Agung → Plt. Jaksa Agung → Jaksa Agung |
 | VI | Kanopi | Global | Lintas negara | Jaksa Agung Republik Indonesia |
 | VII | Benih | Puncak | Konvensi dunia di Jakarta | Jaksa Agung Republik Indonesia |
+
+### Tangga 17 jenjang
+
+Setiap akta menunjuk satu jenjang (`@jenjang`), dan kartu bab menampilkan tugas
+serta dasar hukum jabatan itu. Tab **Karier** di dalam game menampilkan seluruh
+tangga beserta satuan kerja tempat setiap jenjang dijabat. Kenaikan jabatan
+hampir selalu disertai mutasi ke satuan kerja lain; pengecualian dijelaskan di
+cerita.
+
+| No. | Jenjang | Satuan kerja di cerita | Wewenang yang diuji |
+| --- | --- | --- | --- |
+| 1 | Calon Jaksa | Kejari Lembah Sari (praktik PPPJ) | Belum berwenang; berita acara dan sumpah jaksa |
+| 2 | Jaksa Fungsional Pidum | Kejari Waringin | Prapenuntutan, dakwaan, tuntutan, diversi, keadilan restoratif |
+| 3 | Jaksa Fungsional Pidsus | Kejari Waringin (rotasi antarseksi) | Penyelidikan dan penyidikan korupsi dana desa |
+| 4 | Kepala Subseksi Penyidikan | Kejari Waringin | Rencana penyidikan, memimpin tim, rantai barang bukti |
+| 5 | Kepala Seksi Pidsus | Kejari Tanjung Sela | Seluruh perkara pidana khusus satu kabupaten, pidana lingkungan |
+| 6 | Plt. Kepala Kejari | Kejari Tanjung Sela | Batas mandat (UU 30/2014), Jaksa Pengacara Negara, kebocoran internal |
+| 7 | Kepala Kejari | Kejari Bukit Kemuning | Serah terima perkara, pimpinan daerah |
+| 8 | Aspidsus | Kejati Nusa Karya | Supervisi dan pengambilalihan perkara Kejari |
+| 9 | Wakil Kepala Kejati | Kejati Nusa Karya | Pengawasan disiplin, pengamanan pimpinan |
+| 10 | Plt. Kepala Kejati | Kejati Nusa Karya | Kepemimpinan krisis, keselamatan saksi |
+| 11 | Kepala Kejati | Kejati Nusa Karya (pengecualian) | Pimpinan provinsi |
+| 12 | Direktur Penyidikan | Kejaksaan Agung | Penyidikan nasional, kerugian negara vs. kerugian lingkungan |
+| 13 | Plt. JAM Pidsus | Kejaksaan Agung | Makelar perkara, menjaga perkara dari pergantian pejabat |
+| 14 | JAM Pidsus | Kejaksaan Agung | Pemeriksaan terhadap jaksa (Putusan MK 15/PUU-XXIII/2025) |
+| 15 | Wakil Jaksa Agung | Kejaksaan Agung | Koordinasi para JAM, perkara pejabat tinggi |
+| 16 | Plt. Jaksa Agung | Kejaksaan Agung | Kekosongan kekuasaan, batas pelaksana tugas |
+| 17 | Jaksa Agung | Kejaksaan Agung | Deponering, kasasi demi kepentingan hukum, JPN di arbitrase, kerja sama internasional |
 
 - **Saga I · Akar Serabut.** Timbangan Pasar Kembang, Tas Sekolah, Arisan
   Berkah, Surat Merpati, dan Api di Gudang Bukti. Dua perkara pertama tidak
@@ -246,8 +276,8 @@ npm run check:story   # validasi + simulasi permainan
 `check:story` memastikan `js/vn-data.js` tidak basi, memeriksa struktur
 (target, opsi, ending cadangan, sambungan antarsaga), lalu menyimulasikan
 ribuan permainan dengan strategi terbaik, terburuk, acak, campuran, bertahan,
-dan integritas rendah. Pada versi 12.0.0 seluruh 174 bab dan 53 akhir dapat
-dicapai, dan jalur terbaik dari Saga I sampai akhir final bernilai 1939/1939
+dan integritas rendah. Pada versi 12.0.0 seluruh 176 bab dan 53 akhir dapat
+dicapai, dan jalur terbaik dari Saga I sampai akhir final bernilai 2069/2069
 poin.
 
 ### Tanda tangan rilis

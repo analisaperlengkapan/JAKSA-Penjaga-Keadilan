@@ -20,6 +20,7 @@ rendra | Rendra Wiguna | RW | Kolonel Laut · Komandan Satuan Patroli Keamanan L
 @@ACT 22 | Arbitrase Senyap | Delapan koma empat miliar dolar untuk menghentikan sebuah penuntutan | Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung
 @summary Halcyon Meridian Group, induk semua perusahaan bernama Meridian, menggugat Indonesia di arbitrase internasional. Salah satu arbiter menyimpan rahasia.
 @difficulty Global
+@jenjang ja
 // ---------------------------------------------------------------------
 
 @@CLUE b_halcyon_induk | Induk segala Meridian | Halcyon Meridian Group, berkedudukan di Saint Corvin, adalah induk Meridian Resources, Meridian Capital Asia, Meridian Analytics, dan pengendali Meridian Trust.
@@ -123,6 +124,16 @@ narrator: Kamu berdiri. Di belakangmu, dua puluh peti berkas. Dari Tanjung Sela:
 * [5 +b_suap_perisai] Fokus pada argumen kedaulatan: negara berhak menegakkan hukum pidananya sendiri.
 > Majelis mendengarkan dengan sopan. Argumen kedaulatan benar, tetapi tidak menjawab pertanyaan mereka: apakah investasinya sah sejak awal?
 ! Argumen kedaulatan perlu didukung bukti konkret. Dalam arbitrase investasi, legalitas investasi sejak awal sering menjadi kunci.
+? Hari ketiga, Ashdown mengajukan dasar angka delapan koma empat miliar: dua belas izin perluasan konsesi bertanda tangan Bupati Tanjung Sela. Tim Jaksa Pengacara Negara memperhatikan dua hal. Tanda tangan di dua belas izin itu identik sampai ke getaran garis huruf terakhirnya. Dan tiga di antaranya bertanggal hari libur nasional, saat kantor bupati tutup.
+* [10 i+1 l+2] Minta majelis memerintahkan pemeriksaan forensik dokumen yang independen; hadirkan register perizinan daerah dan keterangan pegawai yang dulu mengagendakan surat; nyatakan bahwa klaim yang dibangun di atas dokumen palsu tidak dapat diterima.
+> Ahli yang ditunjuk majelis bekerja enam minggu. Kesimpulannya satu kalimat: kedua belas tanda tangan dicetak mesin dari satu dokumen asli yang sama. Register daerah tidak mencatat satu pun izin itu. Ashdown meminta jeda, dan tidak pernah kembali ke argumen tersebut.
+! Dalam arbitrase investasi, klaim yang bertumpu pada dokumen palsu dapat dinyatakan tidak dapat diterima. Indonesia pernah memenangi perkara arbitrase internasional setelah majelis menemukan bahwa izin tambang yang menjadi dasar gugatan dipalsukan. Pembuktian forensik yang independen lebih meyakinkan daripada tuduhan.
+* [5 l+1] Bantah keaslian izin dalam memori pembelaan tanpa meminta pemeriksaan forensik.
+> Ashdown menjawab dengan surat keterangan notaris Saint Corvin yang menyatakan semua dokumen sah. Majelis mencatat bantahanmu sebagai "tidak didukung bukti".
+! Tuduhan pemalsuan perlu dibuktikan. Tanpa pemeriksaan forensik, bantahan mudah dianggap sekadar sangkalan.
+* [2 t+2] Umumkan kepada pers bahwa Halcyon memakai izin palsu.
+> Berita itu ramai sehari. Esoknya Ashdown mengajukan keberatan atas "kampanye media negara termohon", dan majelis menegur delegasi Indonesia.
+! Menyerang di luar forum sebelum bukti diuji melemahkan posisi negara di depan majelis.
 
 === 6104 | Tawaran Damai
 @place Gedung Bundar · Ruang Jaksa Agung
@@ -136,7 +147,7 @@ ratri: Saya tidak akan berpura-pura. Delapan koma empat miliar dolar. Kalau kita
 narrator: Edmund Kael. Nama itu sudah dua belas tahun di daftar pencarian. Sejak seorang insinyur bernama Fajar jatuh dari menara pendingin di Tanjung Sela.
 ? Apa keputusanmu?
 * [10 i+3 l+2 +damai_ditolak] Tolak syarat yang menyentuh perkara pidana; nyatakan bahwa negara terbuka berunding hanya tentang aspek perdata, secara terbuka dan diawasi; dan jelaskan kepada Presiden dan Menteri Keuangan risikonya secara jujur.
-> Ratri menutup mapnya. "Saya berharap Anda bilang begitu. Kalau Anda setuju, saya akan mundur." Ia tersenyum untuk pertama kalinya. "Sekarang, menangkan perkara ini."
+> Ratri menutup mapnya. "Saya berharap Anda bilang begitu. Kalau Anda setuju, saya akan mundur." Senyum tipis muncul di wajah yang sejak tadi kaku. "Sekarang, menangkan perkara ini."
 ! Perdamaian dalam sengketa perdata dimungkinkan, tetapi status tersangka, perjanjian penundaan penuntutan, dan daftar pencarian orang tidak dapat diperdagangkan di luar ketentuan hukum acara.
 * [5 l+1] Bawa tawaran itu kembali kepada Presiden. Keputusan sebesar ini bukan milik Jaksa Agung.
 > Presiden memanggilmu dan bertanya pendapatmu. Kamu menyampaikannya. Ia menolak tawaran itu, tetapi menulis di buku catatannya: "JA ragu memutuskan."
@@ -166,6 +177,7 @@ narrator [?bagas_pulih]: Bagas sudah di ruang tunggu sebelum telepon itu selesai
 // ---------------------------------------------------------------------
 @@ACT 23 | Kabel di Dasar Laut | Perwira intelijen dengan dua zona waktu di pergelangan tangannya | Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung
 @summary Sebuah kapal riset berbendera Arvena menyadap kabel bawah laut di perairan Indonesia. Di anjungannya, buron yang kamu kejar sejak Tanjung Sela.
+@jenjang ja
 // ---------------------------------------------------------------------
 
 @@CLUE b_penyadap_kabel | Penyadap kabel | Perangkat penyadap di unit percabangan kabel Arus Selatan menyalin lalu lintas data pemerintah ke dua tujuan: stasiun bumi Arvena dan satelit milik Sorin.

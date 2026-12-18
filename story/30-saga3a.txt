@@ -19,7 +19,9 @@ tiara | Tiara Puspita | TP | Relawan Posko Pengungsi · Lembah Hijau | Relawan |
 @flags b_akta_berkah b_merpati_jejak b_hash_arisan wibisono_disidik merpati_2 bagas_pulih aset_diblokir danakilat_curiga b_email_kael b_saham_snp b_bw_baskara b_tunas_jaringan b_reza_bocor kael_dpo baskara_dicatat berkas_utuh solar_snp
 
 // ---------------------------------------------------------------------
-@@ACT 10 | Debitur Hantu | Tiga ribu empat ratus peminjam yang tidak pernah meminjam | Asisten Pidana Khusus · Jaksa Madya · Kejati Nusa Karya
+@@ACT 10 | Debitur Hantu | Tiga ribu empat ratus peminjam yang tidak pernah meminjam | Asisten Tindak Pidana Khusus · Jaksa Madya · Kejati Nusa Karya
+@promote Setahun memimpin Kejari Bukit Kemuning, lalu promosi ke tingkat provinsi atas usul Kajati Endah Larasati: Asisten Tindak Pidana Khusus Kejaksaan Tinggi Nusa Karya. Kamu pindah ke Bandar Karya, ibu kota provinsi, dan kini menyupervisi perkara belasan Kejari.
+@jenjang aspidsus
 // ---------------------------------------------------------------------
 
 @@CLUE b_data_danakilat | Selfie yang sama | Foto KTP dan swafoto ribuan "debitur" Bank Karya identik dengan data verifikasi akun DanaKilat mereka.
@@ -40,12 +42,12 @@ tiara | Tiara Puspita | TP | Relawan Posko Pengungsi · Lembah Hijau | Relawan |
 @@LINK meridian | kilatdata | Menerima data pengguna (KNP-SEA) | ?b_server_kilat
 
 === 3101 | Kantor di Lantai Tujuh
-@place Kejati Nusa Karya · Ruang Asisten Pidana Khusus
+@place Kejati Nusa Karya · Ruang Asisten Tindak Pidana Khusus
 @time Tahun 6 · Bulan ke-5
 @bg hq
 @focus Penanganan dugaan korupsi di BUMD perbankan: kerugian negara dan pembuktian berbasis data.
 @note Laporan hasil pemeriksaan menemukan kredit macet Rp640 miliar di Bank Karya dari program kredit usaha mikro. Ribuan debitur tidak pernah membayar satu cicilan pun.
-narrator: Ruang Asisten Pidana Khusus di lantai tujuh punya jendela yang menghadap ke seluruh Bandar Karya: menara bank, kubah masjid raya, dan kantor gubernur dengan atap joglo raksasa.
+narrator: Ruang Asisten Tindak Pidana Khusus di lantai tujuh punya jendela yang menghadap ke seluruh Bandar Karya: menara bank, kubah masjid raya, dan kantor gubernur dengan atap joglo raksasa.
 endah: Selamat datang, Aspidsus. Duduk. Kopimu tanpa gula, kan? Saya masih ingat.
 narrator: Endah terlihat lebih tua. Rambutnya lebih banyak putih, dan agenda kecilnya diganti tablet. Tetapi ia masih menulis dengan pena di sampul map.
 sari: Pak Aspidsus! Saya minta pindah ke sini, ke Bidang Barang Bukti Kejati. Saya bilang ke Bu Kajati, kalau ada yang mau membakar gudang lagi, saya mau ada di sana.
@@ -61,6 +63,16 @@ endah: Enam ratus empat puluh miliar. Tiga ribu empat ratus debitur kredit mikro
 * [1 i-1 +debitur_ditekan] Kejar para debitur yang menunggak. Mereka yang tidak membayar.
 > Tim menagih seorang penjual gorengan di Waringin. Ia menangis karena tidak pernah tahu punya utang dua ratus juta.
 ! Jaksa tidak bertindak sebagai penagih utang bank. Menyasar debitur tanpa memeriksa keabsahan kredit dapat mengorbankan korban.
+? Tiga Kejari di wilayahmu, Waringin, Tanjung Sela, dan Lembah Hijau, menangani laporan "kredit fiktif" Bank Karya sebagai perkara terpisah. Kajari Waringin bersikeras perkaranya hampir selesai: dua pegawai bank cabang siap dituntut.
+* [10 l+3 i+1] Gelar perkara bersama. Kejati menyupervisi dan menyatukan penanganan karena modusnya satu, wilayahnya lintas kabupaten, dan kerugiannya besar; pegawai cabang diperiksa sebagai bagian dari rantai, bukan kambing hitam.
+> Di gelar perkara, peta tiga Kejari ditumpuk menjadi satu. Pola yang sama muncul di ketiganya: pengajuan masuk pukul dua dini hari dan disetujui dalam empat menit. Pegawai cabang bukan otaknya. Mereka bahkan tidak bekerja pada jam itu.
+! Asisten Tindak Pidana Khusus membantu Kajati mengendalikan penanganan perkara pidana khusus di wilayahnya, termasuk menyupervisi dan, bila perlu, mengambil alih perkara Kejari yang lintas wilayah atau bernilai besar.
+* [5 l+1] Biarkan setiap Kejari bekerja sendiri. Mereka lebih mengenal wilayahnya.
+> Tiga Kejari menuntut tiga pegawai cabang dalam tiga perkara kecil. Media menyebutnya "kasus tuntas". Orang yang menyetujui kredit pada pukul dua dini hari tidak pernah disebut.
+! Penanganan terpisah atas modus yang sama cenderung berhenti pada pelaku lapangan dan kehilangan gambaran jaringan.
+* [2 i-1 l+2] Ambil alih semuanya ke Kejati tanpa gelar perkara. Kejari terlalu lamban.
+> Tiga Kajari mengirim keberatan ke Jaksa Agung Muda. Berkas berpindah tangan tanpa berita acara serah terima yang rapi, dan dua saksi penting lepas di tengah jalan.
+! Pengambilalihan perlu dasar, gelar perkara, dan serah terima yang tertib agar bukti dan saksi tidak tercecer.
 
 === 3102 | Nama-Nama yang Kukenal
 @place Kejati Nusa Karya · Ruang Analisis Data
@@ -180,7 +192,9 @@ narrator [?debitur_korban]: Kamu sudah mengirim surat kepada Bank Karya dan otor
 ! Memilah informasi yang belum matang itu wajar, tetapi pimpinan perlu tahu arah dugaan yang sedang berkembang.
 
 // ---------------------------------------------------------------------
-@@ACT 11 | Tenda yang Tak Pernah Tiba | Bencana, yayasan istri gubernur, dan tuntutan yang diteriakkan massa | Asisten Pidana Khusus · Jaksa Utama Pratama · Kejati Nusa Karya
+@@ACT 11 | Tenda yang Tak Pernah Tiba | Bencana, yayasan istri gubernur, dan tuntutan yang diteriakkan massa | Asisten Tindak Pidana Khusus · Jaksa Utama Pratama · Kejati Nusa Karya
+@promote Kenaikan pangkat: Jaksa Madya menjadi Jaksa Utama Pratama. Jabatanmu tetap Aspidsus Nusa Karya. Perkara berikutnya akan menguji apakah pangkat baru membuatmu lebih berani atau lebih berhati-hati.
+@jenjang aspidsus
 // ---------------------------------------------------------------------
 
 @@CLUE b_foto_tiara | Foto relawan | Foto bertanggal dari relawan: tidak satu pun truk tenda tiba di posko selama 23 hari pertama.
@@ -309,6 +323,8 @@ endah: Ingat, {nama}. Jaksa yang menuntut untuk tepuk tangan suatu hari akan men
 
 === 3205 | Kunci Kotak Deposit
 @place Kejati Nusa Karya · Ruang Kepala Kejaksaan Tinggi
+@echelon Wakil Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya
+@jenjang wakajati
 @time Tahun 7 · Bulan ke-11 · 21.00
 @bg hq
 @focus Kesaksian pejabat dalam perkara besar dan kesinambungan kepemimpinan.

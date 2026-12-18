@@ -100,6 +100,12 @@
   function sagaOf(ch) { return sagaByNum[ch.saga] || D.sagas[0]; }
   function mainNumber(id) { return (mainIdx[id] != null ? mainIdx[id] : 0) + 1; }
   function currentRank() { var ch = chapter(); return ch.echelon || actOf(ch).rank; }
+  // Tangga jenjang jabatan: bab boleh menimpa jenjang aktanya (mis. menjabat Plt. sementara).
+  var ladder = D.ladder || [];
+  var ladderIdx = {};
+  ladder.forEach(function (l, i) { ladderIdx[l.key] = i; });
+  function jenjangOf(ch) { return ch.jenjang || actOf(ch).jenjang || ''; }
+  function ladderStep(key) { return ladderIdx[key] != null ? ladder[ladderIdx[key]] : null; }
   function hasFlag(f) { return state.flags.indexOf(f) !== -1; }
   function addFlags(list) {
     (list || []).forEach(function (f) { if (f && state.flags.indexOf(f) === -1) state.flags.push(f); });
@@ -146,7 +152,9 @@
     return { jabatan: parts[0] || 'Jaksa', pangkat: parts[1] || '', satker: parts[2] || parts[1] || '' };
   }
   var SHORT_RANKS = [
+    ['Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus', 'Plt. JAM Pidsus'],
     ['Pelaksana Tugas Jaksa Agung Muda Pidana Khusus', 'Plt. JAM Pidsus'],
+    ['Jaksa Agung Muda Tindak Pidana Khusus', 'JAM Pidsus'],
     ['Jaksa Agung Muda Pidana Khusus', 'JAM Pidsus'],
     ['Pelaksana Tugas Jaksa Agung', 'Plt. Jaksa Agung'],
     ['Wakil Jaksa Agung', 'Wakil Jaksa Agung'],
@@ -155,10 +163,13 @@
     ['Pelaksana Tugas Kepala Kejaksaan Tinggi', 'Plt. Kajati'],
     ['Wakil Kepala Kejaksaan Tinggi', 'Wakajati'],
     ['Kepala Kejaksaan Tinggi', 'Kajati'],
+    ['Asisten Tindak Pidana Khusus', 'Aspidsus'],
     ['Asisten Pidana Khusus', 'Aspidsus'],
     ['Pelaksana Tugas Kepala Kejaksaan Negeri', 'Plt. Kajari'],
     ['Kepala Kejaksaan Negeri', 'Kajari'],
     ['Kepala Seksi Pidana Khusus', 'Kasi Pidsus'],
+    ['Kepala Subseksi Penyidikan', 'Kasubsi Penyidikan'],
+    ['Calon Jaksa', 'Calon Jaksa'],
     ['Jaksa Fungsional', 'Jaksa']
   ];
   function shortRank(rank) {
@@ -176,7 +187,8 @@
     ['Jaksa Muda', { flowers: 1 }],
     ['Jaksa Pratama', { bars: 3 }],
     ['Ajun Jaksa Madya', { bars: 1 }],
-    ['Ajun Jaksa', { bars: 2 }]
+    ['Ajun Jaksa', { bars: 2 }],
+    ['CPNS', { cadet: true }]
   ];
   function badgeSpec(rank) {
     var p = rankParts(rank);
@@ -187,6 +199,7 @@
   }
   function badgeLabel(rank) {
     var b = badgeSpec(rank).spec;
+    if (b.cadet) return 'belum berpangkat jaksa';
     if (b.bars) return b.bars + ' balok emas';
     if (b.flowers) return b.flowers + ' melati emas';
     return b.stars + ' bintang emas';
@@ -197,7 +210,9 @@
     var ribbon = { negeri: '#4f7a5a', tinggi: '#41658f', agung: '#a8863c' }[info.level];
     var body = '';
     var n, i, y;
-    if (s.bars) {
+    if (s.cadet) {
+      body = '<rect x="11" y="28" width="18" height="4" rx="1.2" fill="none" stroke="#e2c271" stroke-width=".9" stroke-dasharray="2 1.5"/>';
+    } else if (s.bars) {
       n = s.bars;
       for (i = 0; i < n; i += 1) {
         y = 30 - (n - 1) * 4 + i * 8;
@@ -710,6 +725,7 @@
     var firstOfAct = !ch.branch && actMain[act.number] && actMain[act.number][0] === ch.id;
     var firstOfSaga = sagaStartIds[ch.id] != null;
     var rank = currentRank();
+    var step = ladderStep(jenjangOf(ch));
     els.chapter.innerHTML =
       '<article class="dossier' + (ch.branch ? ' is-branch' : '') + (firstOfSaga ? ' is-saga' : '') + '">' +
         '<header class="dossier-head">' +
@@ -726,7 +742,8 @@
           '<div><dt>Jabatan</dt><dd class="with-badge"><i class="mini-badge">' + badgeSvg(rank) + '</i>' + esc(rank) + '</dd></div>' +
           '<div><dt>Fokus hukum</dt><dd>' + fmt(ch.focus) + '</dd></div>' +
           (ch.puzzle ? '<div class="is-puzzle"><dt>Teka-teki</dt><dd>' + fmt(ch.puzzle) + '</dd></div>' : '') +
-          (!ch.branch && firstOfAct && act.promote ? '<div><dt>Jenjang berikutnya</dt><dd>' + esc(act.promote) + '</dd></div>' : '') +
+          (step && (firstOfAct || ch.jenjang) ? '<div class="is-duty"><dt>Tugas jabatan</dt><dd><strong>' + esc(step.title) + '</strong> — ' + esc(step.duty) + (step.basis ? '<small>Dasar: ' + esc(step.basis) + '</small>' : '') + '</dd></div>' : '') +
+          (!ch.branch && firstOfAct && act.promote ? '<div><dt>Mutasi &amp; kenaikan</dt><dd>' + esc(act.promote) + '</dd></div>' : '') +
         '</dl>' +
         (ch.branch ? '<p class="dossier-note">Cabang bisa kembali ke alur utama, bercabang lagi, atau berakhir lebih cepat.</p>' : '') +
         '<button class="btn btn-gold" id="btn-begin" type="button">Buka ' + (ch.branch ? 'Cabang' : 'Berkas') + '</button>' +
@@ -1135,10 +1152,35 @@
     } else if (modalTab === 'career') {
       els.modalTitle.textContent = 'Jenjang Karier';
       var curAct = chapter().act;
+      var curKey = jenjangOf(chapter());
+      var curIdx = ladderIdx[curKey] != null ? ladderIdx[curKey] : -1;
       var visitedActs = {};
-      state.visited.forEach(function (id) { if (byId[id]) visitedActs[byId[id].act] = true; });
+      var heldKeys = {};
+      var heldWhere = {};
+      state.visited.forEach(function (id) {
+        var vc = byId[id];
+        if (!vc) return;
+        visitedActs[vc.act] = true;
+        var hk = jenjangOf(vc);
+        heldKeys[hk] = true;
+        var place = rankParts(vc.echelon || actOf(vc).rank).satker;
+        if (!heldWhere[hk]) heldWhere[hk] = [];
+        if (place && heldWhere[hk].indexOf(place) === -1) heldWhere[hk].push(place);
+      });
+      // Jenjang tertinggi yang pernah dijabat menentukan batas "sudah dilalui".
+      var topIdx = curIdx;
+      Object.keys(heldKeys).forEach(function (k) { if (ladderIdx[k] != null && ladderIdx[k] > topIdx) topIdx = ladderIdx[k]; });
+      if (ladder.length) {
+        body = '<p class="career-intro">' + ladder.length + ' anak tangga, dari calon jaksa sampai Jaksa Agung. Hampir setiap kenaikan datang bersama surat pindah ke satuan kerja lain, dan setiap jenjang membawa wewenang yang diuji keputusan di bab-babnya.</p>' +
+          '<ol class="ladder">' + ladder.map(function (l, i) {
+            var cls = l.key === curKey ? 'is-current' : heldKeys[l.key] ? 'is-done' : i < topIdx ? 'is-passed' : 'is-future';
+            var status = l.key === curKey ? 'Sedang dijabat' : heldKeys[l.key] ? 'Pernah dijabat' : i < topIdx ? 'Sudah dilalui' : 'Belum';
+            return '<li class="' + cls + '"><span class="ladder-no">' + pad(i + 1) + '</span><details' + (l.key === curKey ? ' open' : '') + '><summary><strong>' + esc(l.title) + '</strong><small>' + (heldWhere[l.key] && heldWhere[l.key].length ? 'Dijabat di ' + esc(heldWhere[l.key].join(', ')) : esc(l.level)) + (l.pangkat ? ' · ' + esc(l.pangkat) : '') + '</small><em>' + status + '</em></summary>' +
+              '<p>' + esc(l.duty) + '</p>' + (l.basis ? '<p class="ladder-basis">Dasar: ' + esc(l.basis) + '</p>' : '') + '</details></li>';
+          }).join('') + '</ol><h3 class="group-title">Lini masa akta</h3>';
+      }
       var lastRank = '';
-      body = '<ol class="career">' + D.acts.map(function (a) {
+      body += '<ol class="career">' + D.acts.map(function (a) {
         var stateCls = a.number === curAct ? 'is-current' : visitedActs[a.number] ? 'is-done' : a.number < curAct ? 'is-skipped' : 'is-future';
         var showRank = a.rank !== lastRank;
         lastRank = a.rank;

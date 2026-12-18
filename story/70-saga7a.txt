@@ -18,6 +18,7 @@ ayu | Ayu Rahmawati | AR | Mahasiswi keperawatan · putri almarhumah Sumarni | P
 @summary Endah Larasati tidak pernah mati. Seseorang lain tewas di mobilnya, dan gurumu kini duduk di salah satu dari tujuh kursi.
 @promote Presiden Arifin terpilih kembali dan mengangkatmu kembali sebagai Jaksa Agung Republik Indonesia.
 @difficulty Puncak
+@jenjang ja
 // ---------------------------------------------------------------------
 
 @@CLUE b_dna_berbeda | DNA yang berbeda | Hasil ekshumasi: jenazah di makam Endah Larasati adalah perempuan lain. DNA tidak cocok dengan keluarga Endah.
@@ -154,6 +155,7 @@ ratna: Kita tidak bisa menyentuh Varga dan Endah selama Konvensi; mereka kebal u
 // ---------------------------------------------------------------------
 @@ACT 27 | Konvensi | Seratus delapan puluh negara dan satu pasal yang menghapus koreksi | Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung
 @summary Jakarta menjadi tuan rumah Konvensi Integritas Global. Di balik pidato tentang dunia tanpa korupsi, sebuah pasal hendak menempatkan LUMEN di atas pengadilan setiap negara.
+@jenjang ja
 // ---------------------------------------------------------------------
 
 @@CLUE b_pasal_sembilan | Pasal 9 | Draf konvensi: negara anggota wajib menangguhkan pejabat yang dinilai "merah" oleh LUMEN dalam tiga puluh hari, tanpa pemeriksaan pengadilan nasional.

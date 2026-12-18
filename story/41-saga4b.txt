@@ -10,7 +10,9 @@ rizal | Rizal Fahmi | RF | Anggota DPR · Komisi Hukum | Anggota DPR | #b8a6c8 |
 @@END
 
 // ---------------------------------------------------------------------
-@@ACT 16 | Palu yang Dibeli | Makelar perkara dan rumah yang dindingnya uang | Pelaksana Tugas Jaksa Agung Muda Pidana Khusus · Jaksa Utama Madya · Kejaksaan Agung
+@@ACT 16 | Palu yang Dibeli | Makelar perkara dan rumah yang dindingnya uang | Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus · Jaksa Utama Madya · Kejaksaan Agung
+@promote JAM Pidsus Hasan Basri mengundurkan diri "karena alasan kesehatan". Jaksa Agung menunjukmu sebagai Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus, satu lantai di atas ruang Direktur yang baru dua tahun kamu tempati.
+@jenjang plt_jampidsus
 // ---------------------------------------------------------------------
 
 @@CLUE b_sadap_teddy | Percakapan Teddy | Hasil penyadapan yang sah: Teddy menawarkan "mengatur" putusan kasasi Menteri dan Lintang kepada kedua belah pihak sekaligus.
@@ -26,7 +28,8 @@ rizal | Rizal Fahmi | RF | Anggota DPR · Komisi Hukum | Anggota DPR | #b8a6c8 |
 @place Gedung Bundar · Ruang JAM Pidsus
 @time Tahun 10 · Bulan ke-5
 @bg agung
-@echelon Pelaksana Tugas Jaksa Agung Muda Pidana Khusus · Jaksa Utama Madya · Kejaksaan Agung
+@echelon Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus · Jaksa Utama Madya · Kejaksaan Agung
+@jenjang plt_jampidsus
 @focus Mafia peradilan: pengumpulan bukti suap terhadap proses pengadilan dan penyadapan yang sah.
 @note Perkara Menteri Iskandar dan Lintang sampai di tingkat kasasi. Seorang perantara menghubungi stafmu: Teddy Kurniawan, mantan pejabat pengadilan, "bisa memastikan" kasasi dimenangkan penuntut umum.
 narrator: Pesan itu datang ke ponsel sekretarismu dari nomor yang tidak terdaftar. "Pak JAM Pidsus tentu ingin kasasi berjalan lancar. Teman saya bisa membantu. Gratis untuk kali pertama."
@@ -135,7 +138,9 @@ narrator: Malamnya, amplop bercap merpati di meja rumah dinasmu. Kamu tidak tahu
 ! Informasi penting yang tidak dicatat tidak dapat ditindaklanjuti secara resmi dan hilang bila sesuatu terjadi pada orang yang mengingatnya.
 
 // ---------------------------------------------------------------------
-@@ACT 17 | Wajah Palsu | Video dua puluh detik dan wajahmu sendiri yang menerima suap | Jaksa Agung Muda Pidana Khusus · Jaksa Utama · Kejaksaan Agung
+@@ACT 17 | Wajah Palsu | Video dua puluh detik dan wajahmu sendiri yang menerima suap | Jaksa Agung Muda Tindak Pidana Khusus · Jaksa Utama · Kejaksaan Agung
+@promote Atas usul Jaksa Agung, Keputusan Presiden mengangkatmu sebagai Jaksa Agung Muda Tindak Pidana Khusus definitif dengan pangkat Jaksa Utama. Kini setiap perkara korupsi besar di negeri ini berujung di mejamu.
+@jenjang jampidsus
 // ---------------------------------------------------------------------
 
 @@CLUE b_deepfake_sumber | Wajah dari absensi | Video palsu dilatih dari rekaman wajah sistem absensi biometrik Kejaksaan yang dipasok PT Rupa Data, anak usaha Kilat Data.
@@ -155,7 +160,7 @@ narrator: Malamnya, amplop bercap merpati di meja rumah dinasmu. Kamu tidak tahu
 @bg night
 @focus Ketika penegak hukum dituduh: menghormati pemeriksaan, bukan melawannya.
 @note Video dua puluh detik menyebar: kamu menerima tas berisi uang dari seorang lelaki di parkiran. Wajahmu, suaramu, jam tanganmu. Jaksa Agung menonaktifkanmu sementara sambil menunggu pemeriksaan.
-narrator: Kamu baru sebulan dilantik sebagai Jaksa Agung Muda Pidana Khusus. Pangkat Jaksa Utama. Seragam barumu masih berbau toko.
+narrator: Kamu baru sebulan dilantik sebagai Jaksa Agung Muda Tindak Pidana Khusus. Pangkat Jaksa Utama. Seragam barumu masih berbau toko.
 narrator: Ponselmu berbunyi pukul 05.30. Lalu tidak berhenti. Video dua puluh detik, diunggah akun anonim, ditonton empat juta kali sebelum matahari terbit. Kamu, di parkiran gelap, menerima tas hitam. Kamu berkata, "Aman. Wiratama tidak akan disentuh." Suaramu. Caramu menggaruk alis.
 narrator: Kamu tidak pernah berada di parkiran itu. Kamu tahu itu. Empat juta orang tidak.
 arief: (telepon) Saya harus menonaktifkan Anda sementara. Bukan karena saya percaya video itu. Karena prosedur. Pengawasan akan memeriksa. Biarkan mereka bekerja.
@@ -170,6 +175,16 @@ johan: (pesan singkat) Saya sangat prihatin. Saya tahu Anda orang baik. Kalau bu
 * [0 i-8 t+10 END:wajah_runtuh] Pakai jaringanmu: minta kawan di media menurunkan video itu dan cari sendiri siapa pembuatnya, tanpa menunggu pemeriksaan.
 > Kawanmu di media menurunkan video itu dari satu kanal. Video itu muncul di seratus kanal lain dengan judul baru: "JAM Pidsus Berusaha Menghapus Bukti".
 ! Upaya menghapus atau menekan peredaran bukti di luar prosedur, bahkan bukti palsu, akan ditafsirkan sebagai upaya menghalangi pemeriksaan.
+? Sore itu surat panggilan dari KPK tiba: kamu diminta keterangan dalam penyelidikan dugaan suap yang direkam video itu. Ajudanmu berbisik, "Bapak jaksa, Pak. Tanpa izin Jaksa Agung, mereka tidak bisa memeriksa Bapak."
+* [10 i+2 l+1] Penuhi panggilan tanpa berlindung di balik izin. Bawa kronologi, bukti keberadaanmu pada jam itu, dan permintaan pemeriksaan forensik.
+> Kamu datang ke gedung KPK dengan kemeja putih biasa dan satu map tipis. Pemeriksaan berlangsung sembilan jam. Di akhirnya, seorang penyidik muda berkata pelan, "Bapak orang pertama di jabatan ini yang tidak menelepon siapa pun sebelum datang."
+! Putusan MK 15/PUU-XXIII/2025 menyatakan syarat izin Jaksa Agung untuk memanggil, memeriksa, menangkap, dan menahan jaksa bertentangan dengan UUD 1945 secara bersyarat: izin tidak diperlukan bila jaksa tertangkap tangan atau disangka melakukan tindak pidana tertentu, antara lain tindak pidana khusus seperti korupsi. Perlindungan jabatan bukan tameng dari pemeriksaan.
+* [3 t+3] Minta ajudan menyurati KPK bahwa pemeriksaan harus menunggu izin Jaksa Agung.
+> Surat itu bocor dalam dua jam. Judul berita malam: "JAM Pidsus Bersembunyi di Balik Izin Atasan." Pimpinan KPK menjawab di depan kamera dengan mengutip putusan Mahkamah Konstitusi, dan empat juta penonton video palsu itu merasa mendapat pembenaran.
+! Berlindung di balik syarat izin yang telah dibatasi Mahkamah Konstitusi bukan hanya keliru secara hukum, tetapi juga memperkuat kesan bersalah.
+* [0 i-3] Telepon Wakil Jaksa Agung Johan Saputra. Katanya, pintunya selalu terbuka.
+> Johan mengangkat pada dering pertama. "Serahkan pada saya." Esoknya, pemanggilan ditunda tanpa penjelasan. Dua minggu kemudian kamu mengerti: kini kamu berutang kepada orang yang paling tidak boleh kamu utangi.
+! Meminta perlindungan pejabat untuk menghindari pemeriksaan menciptakan utang budi dan benturan kepentingan, dan melemahkan pembelaan yang seharusnya bersandar pada bukti.
 
 === 4402 | Wajah dari Data
 @place Pusat Laboratorium Forensik · Unit Siber
@@ -229,7 +244,7 @@ narrator: Kamu ingat tepukan dua kali di bahu. Di lobi pertama kali. Di rapat DP
 arief: Anda korban dalam perkara ini, dan orang yang diduga adalah Wakil Jaksa Agung. Siapa pun di gedung ini yang menyidiknya akan dituduh berpihak. Apa saran Anda?
 ? Apa saranmu kepada Jaksa Agung?
 * [10 i+4 l+3 ?b_bagas_jc +b_johan_pesan +johan_kpk] Serahkan penanganan dugaan tindak pidana Johan kepada Komisi Pemberantasan Korupsi untuk menghindari konflik kepentingan; Kejaksaan menyerahkan semua bukti dan memeriksa aspek disiplin melalui pengawasan.
-> Jaksa Agung menandatangani surat koordinasi ke KPK malam itu. Kamu menyerahkan semua berkas WAJAH-JP dengan daftar inventaris dan nilai hash. Untuk pertama kalinya dalam setahun, kamu tidur nyenyak.
+> Jaksa Agung menandatangani surat koordinasi ke KPK malam itu. Kamu menyerahkan semua berkas WAJAH-JP dengan daftar inventaris dan nilai hash. Malam itu kamu tidur nyenyak, sesuatu yang tidak kamu rasakan selama setahun.
 ! KPK berwenang menangani korupsi yang melibatkan aparat penegak hukum. Menyerahkan perkara yang melibatkan pimpinan sendiri kepada lembaga lain menjaga objektivitas dan kepercayaan publik.
 * [6 i+1 +b_johan_pesan +johan_internal] Tangani di internal Kejaksaan dengan tim khusus yang tidak melibatkanmu.
 > Tim khusus bekerja keras. Tetapi setiap langkahnya dipertanyakan: mampukah jaksa memeriksa Wakil Jaksa Agung dengan bebas?
@@ -262,7 +277,7 @@ johan: Tanyakan pada merpatimu. Ia tahu. Ia selalu tahu. Ia yang menyusun jalan 
 @time Tahun 11 · Bulan ke-7
 @bg agung
 @focus Rehabilitasi nama baik dan kesiapan menghadapi perkara di puncak kekuasaan.
-@note Hasil pemeriksaan menyatakan video itu palsu. Kamu dipulihkan sebagai Jaksa Agung Muda Pidana Khusus. Lalu datang undangan dari pengirim surat yang selama ini tak bernama.
+@note Hasil pemeriksaan menyatakan video itu palsu. Kamu dipulihkan sebagai Jaksa Agung Muda Tindak Pidana Khusus. Lalu datang undangan dari pengirim surat yang selama ini tak bernama.
 narrator: Pemulihan namamu diumumkan dalam konferensi pers yang jauh lebih sepi dari konferensi pers tuduhan. Begitulah selalu: kebohongan berlari, kebenaran berjalan kaki.
 narrator [?bagas_kembali]: Bagas menjalani proses hukumnya sebagai saksi pelaku. Laras menulis: "Dia bilang, untuk pertama kalinya, ada yang meminta maaf kepadanya duluan."
 narrator [?bagas_pulih]: Bagas mendapat penghargaan dari laboratorium nasional. Ia mengirim foto piagamnya dengan satu kalimat: "Impas, Pak."
@@ -307,7 +322,7 @@ epi dimas: (surat dari lapas) Alya bertanya kenapa Om tidak pernah datang. Saya 
 epi merpati: "Kamu tidak datang ke Jalan Merdeka. Tidak apa-apa. Aku akan tetap mengawasi dahanmu, dari tempat yang lebih tinggi."
 
 @@ENDING s4_jam_pidsus | Jaksa Agung Muda | saga:s4 | I>=60
-Kamu menjadi Jaksa Agung Muda Pidana Khusus yang dikenal karena berita acaranya yang membosankan dan putusannya yang bertahan sampai kasasi.
+Kamu menjadi Jaksa Agung Muda Tindak Pidana Khusus yang dikenal karena berita acaranya yang membosankan dan putusannya yang bertahan sampai kasasi.
 epi narrator: Beberapa perkara besar selesai. Beberapa nama besar tetap di luar jangkauan, termasuk satu yang logonya huruf W emas.
 epi maya: Bapak mengajari saya bahwa perkara besar dimenangkan di berita acara, bukan di konferensi pers.
 epi narrator: Kamu pensiun sebagai JAM Pidsus. Di pesta perpisahan, seseorang menepuk bahumu dua kali, dan kamu menoleh terlalu cepat.

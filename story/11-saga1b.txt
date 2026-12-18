@@ -15,6 +15,8 @@ merpati | Merpati | ?? | Pengirim surat tanpa nama | Tak Dikenal | #b9bccb | sha
 
 // ---------------------------------------------------------------------
 @@ACT 4 | Surat Merpati | Jalan desa dua kilometer yang hanya ada di atas kertas | Jaksa Fungsional Seksi Pidsus · Ajun Jaksa · Kejari Waringin
+@promote Rotasi antarseksi: Kajari Endah memindahkanmu dari Seksi Pidum ke Seksi Pidsus Kejari Waringin. Dari perkara orang kecil ke perkara uang negara, dari menuntut ke menyidik.
+@jenjang pidsus
 // ---------------------------------------------------------------------
 
 @@CLUE b_surat_merpati | Surat bercap merpati | Pengaduan tanpa nama, diketik rapi, amplop dicap burung merpati biru. Isinya akurat sampai ke nomor rekening desa.
@@ -164,6 +166,7 @@ auditor: Kerugian keuangan negara dari proyek jalan ini Rp812 juta. Itu belum te
 tono: Pak Jaksa, saya bukan otaknya. Seno yang cari proyek. "Pak W" yang ajari kami cara bikin CV, cara bikin laporan, cara supaya auditor tidak curiga. Saya cuma pegang stempel.
 tono: Saya mau cerita semuanya. Tapi saya minta keringanan. Saya punya anak tiga.
 dimas: "Pak W." Kamu pikir yang saya pikir?
+narrator [?sumpah_w]: Kamu memikirkan hal lain: sebuah ponsel barang bukti di konter servis Lembah Sari, saat kamu masih calon jaksa, dengan satu kontak bernama "W. Notaris". Mungkin kebetulan. Kamu mulai tidak percaya pada kebetulan.
 ? Bagaimana kamu menanggapi tawaran Tono?
 * [10 i+2 l+1 +b_buku_kas_tono +tono_jc] Jelaskan bahwa ia dapat mengajukan diri sebagai saksi pelaku yang bekerja sama bila bukan pelaku utama dan memberi keterangan lengkap; keringanan diputus hakim, bukan dijanjikan jaksa.
 > Tono menandatangani berita acara keterangan setebal empat puluh halaman. Tetapi ketika ditanya siapa "Pak W", ia berhenti di nama itu. "Kalau saya sebut, anak saya yang bayar."
@@ -198,7 +201,7 @@ hakim: Penuntut umum, bagaimana sikap Saudara?
 > Wibisono mengangguk dengan sopan dan menjawab setiap pertanyaan dengan kalimat yang sempurna tetapi kosong. Satu jawaban tergelincir: ia mengaku "membantu menyusun" struktur usaha Seno, bukan sekadar mencatat kehendak penghadap.
 ! Untuk kepentingan proses peradilan, penuntut umum dapat memanggil notaris dengan persetujuan Majelis Kehormatan Notaris menurut UU Jabatan Notaris. Rahasia jabatan tidak melindungi keterlibatan dalam kejahatan.
 * [3 t+3] Desak Wibisono di depan sidang sampai ia menyebut siapa "Pak W".
-> Hadi keberatan, hakim mengabulkan. Wibisono tersenyum sabar seperti guru yang menunggu murid nakal selesai.
+> Hadi keberatan, hakim mengabulkan. Wibisono tersenyum sabar, seperti orang yang sudah membaca halaman terakhir lebih dulu.
 ! Pemeriksaan saksi harus relevan dan sesuai prosedur. Menekan saksi tanpa dasar justru memberi pembela alasan menyerang proses.
 ? Apa yang kamu tuntut dari Seno?
 * [10 i+2 ?b_buku_kas_tono +seno_dipenjara +uang_pengganti] Pidana penjara, denda, dan uang pengganti sebesar kerugian negara yang dinikmatinya, dengan perampasan aset bila tidak dibayar.
@@ -233,7 +236,9 @@ endah: Maka kita baru melihat satu daun dari pohon yang besar. Jangan terburu-bu
 ! Penindakan tanpa pencegahan membuat pola yang sama berulang. Pendampingan dan penerangan hukum juga bagian dari tugas Kejaksaan.
 
 // ---------------------------------------------------------------------
-@@ACT 5 | Api di Gudang Bukti | Kebakaran, penagih bertato, dan notaris yang ramah kepada semua orang | Jaksa Fungsional Seksi Pidsus · Ajun Jaksa · Kejari Waringin
+@@ACT 5 | Api di Gudang Bukti | Kebakaran, penagih bertato, dan notaris yang ramah kepada semua orang | Kepala Subseksi Penyidikan Seksi Pidsus · Ajun Jaksa · Kejari Waringin
+@promote Promosi pertama ke jabatan struktural: Kepala Subseksi Penyidikan pada Seksi Pidsus Kejari Waringin. Biasanya promosi datang bersama surat pindah; kali ini Kajari Endah mengusulkan kamu tetap di Waringin sampai banding perkara desa selesai. Untuk pertama kalinya, kamu bertanggung jawab atas kerja orang lain.
+@jenjang kasubsi
 // ---------------------------------------------------------------------
 
 @@CLUE b_flashdisk_sari | Salinan cadangan Sari | Sari menyimpan salinan bukti elektronik ber-hash di brankas lain. Nilai hash cocok dengan berita acara.
@@ -278,6 +283,16 @@ endah: {nama}. Apa yang kita lakukan dalam satu jam pertama menentukan apakah ke
 * [5] Laporkan kerugian barang bukti kepada pimpinan dan pengadilan, lalu tunggu hasil olah TKP.
 > Laporan dikirim. Kamu menunggu, dan menunggu terasa seperti membiarkan api menyala lebih lama.
 ! Melaporkan kerugian barang bukti adalah kewajiban, tetapi upaya pemulihan juga perlu dilakukan secepatnya.
+? Pukul enam pagi, Endah menunjukmu memimpin tim penyidikan dugaan perintangan perkara korupsi di balik kebakaran. Timmu: dua jaksa muda, Dimas, dan Sari. Tenggat memori banding tujuh hari. Bagaimana kamu memimpin tim?
+* [10 l+3 i+1] Susun rencana penyidikan tertulis: siapa memeriksa saksi, siapa menelusuri rekening, siapa menjaga rantai bukti. Evaluasi setiap sore dan laporkan perkembangan kepada Kasi Pidsus.
+> Papan tulis ruang Pidsus penuh kolom dan nama. Pada hari kedua, jaksa muda paling pendiam di timmu menemukan rekaman CCTV toko bangunan di seberang jalan, yang dilewatkan semua orang. Ia menemukannya karena ia tahu persis apa tugasnya.
+! Kepala Subseksi memimpin penyidikan di tingkat teknis: menyusun rencana penyidikan, membagi tugas, mengendalikan tenggat dan barang bukti, lalu melapor secara berjenjang. Tim yang tahu tugasnya bekerja lebih cepat daripada atasan yang mengerjakan semuanya sendiri.
+* [4 l-1] Kerjakan bagian terpenting sendiri. Tidak ada waktu menjelaskan kepada orang lain.
+> Lima malam berturut-turut kamu tidur tiga jam. Separuh pekerjaan tertunda karena hanya kamu yang tahu letak berkasnya. Dimas menawarkan bantuan dua kali, lalu berhenti menawarkan.
+! Pemimpin tim yang memonopoli pekerjaan menciptakan satu titik kegagalan. Bila ia sakit, diancam, atau disuap, seluruh penyidikan berhenti.
+* [2 i-1 t+2] Bagikan semua informasi ke grup percakapan kantor supaya semua orang bisa bergerak cepat.
+> Grup itu beranggotakan sebelas orang, dua di antaranya tidak kamu kenal. Seseorang meneruskan foto bukti ke "grup alumni". Dalam sehari, pengacara Seno tahu persis apa yang kamu cari.
+! Informasi penyidikan dibagikan menurut kebutuhan tugas. Kecepatan tanpa pengamanan informasi sama saja dengan memberi tahu lawan.
 
 === 1502 | Lelaki di Rekaman CCTV
 @place Kejari Waringin · Ruang Rapat
@@ -412,7 +427,7 @@ narrator: SK mutasi datang lewat surat elektronik pada Jumat sore. Kepala Seksi 
 dimas: Kasi Pidsus! Tiga tahun lalu kamu masih bingung membedakan SPDP dan SKPP. Jangan lupa saya waktu kamu jadi Jaksa Agung.
 narrator [?perkara_mirah_dihentikan]: Di gerbang, Bu Mirah menunggu dengan sekantong cabai. "Timbangannya sudah ditera, Nak. Satu kilo betul satu kilo."
 narrator [?bagas_pulih]: Ponselmu bergetar. Pesan dari Laras: foto Bagas berseragam, memegang piala lomba karya ilmiah. Judulnya: "Mengenali Rekaman Suara Palsu."
-narrator [?bagas_lpka]: Ponselmu bergetar. Bagas, dari LPKA, menulis untuk pertama kalinya: "Saya ikut kelas komputer di sini. Saya tidak tahu kenapa saya cerita ke Bapak."
+narrator [?bagas_lpka]: Ponselmu bergetar. Pesan pertama Bagas dari LPKA: "Saya ikut kelas komputer di sini. Saya tidak tahu kenapa saya cerita ke Bapak."
 narrator [?aset_diblokir]: Bu Ratih mengirim foto anaknya yang baru selesai operasi jantung, tersenyum lemah dengan jempol terangkat.
 sari: Saya simpan semua salinan berkas perkara Anda. Dengan hash. Kalau suatu hari Anda butuh, Anda tahu harus menelepon siapa.
 narrator: Malam itu, kamu membuka agenda kecil Endah. Halaman-halamannya penuh jadwal rapat yang membosankan. Kecuali satu halaman di belakang, berisi satu kata yang digarisbawahi dua kali: "Kanopi?"

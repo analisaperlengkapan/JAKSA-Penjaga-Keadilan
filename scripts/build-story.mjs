@@ -29,6 +29,7 @@ const data = {
   glossary: [],
   references: [],
   ranks: [],
+  ladder: [],
   clues: {},
   nodes: [],
   links: [],
@@ -187,6 +188,12 @@ function parseFile(file) {
       } else if (block === 'ref') {
         if (parts.length < 3) { fail(where, 'rujukan butuh 3 kolom'); return; }
         data.references.push({ source: parts[0], title: parts[1], note: parts.slice(2).join(' | ') });
+      } else if (block === 'ladder') {
+        const [key, title, level, pangkat, duty, basis] = parts;
+        if (!key || !title || !duty) { fail(where, 'jenjang butuh "kunci | jabatan | tingkat | pangkat | tugas | dasar"'); return; }
+        if (!FLAG_RE.test(key)) fail(where, `kunci jenjang tidak sah "${key}"`);
+        if (data.ladder.some((l) => l.key === key)) fail(where, `jenjang ganda "${key}"`);
+        data.ladder.push({ key, title, level: level || '', pangkat: pangkat || '', duty, basis: basis || '' });
       } else if (block === 'callbacks') {
         const beat = parseBeat(line, where);
         if (!beat) fail(where, 'callback harus berbentuk "tokoh [kondisi]: teks"');
@@ -201,6 +208,7 @@ function parseFile(file) {
     if (line === '@@GLOSS') { closeAll(); block = 'gloss'; return; }
     if (line === '@@REF') { closeAll(); block = 'ref'; return; }
     if (line === '@@CALLBACKS') { closeAll(); block = 'callbacks'; return; }
+    if (line === '@@JENJANG') { closeAll(); block = 'ladder'; return; }
     if ((m = line.match(/^@@RANK\s+(.+)$/))) {
       const [pct, name, desc] = m[1].split('|').map((s) => s.trim());
       data.ranks.push({ minPct: parseFloat(pct), name, desc });
@@ -294,6 +302,7 @@ function parseFile(file) {
       if ((m = line.match(/^@summary\s+(.+)$/))) { act.summary = m[1]; return; }
       if ((m = line.match(/^@promote\s+(.+)$/))) { act.promote = m[1]; return; }
       if ((m = line.match(/^@difficulty\s+(.+)$/))) { act.difficulty = m[1]; return; }
+      if ((m = line.match(/^@jenjang\s+([a-z0-9_]+)$/))) { act.jenjang = m[1]; act._where = where; return; }
       fail(where, `direktif akta tidak dikenal: ${line}`);
       return;
     }
@@ -315,6 +324,7 @@ function parseFile(file) {
         chapter[m[1] === 'note' ? 'caseNote' : m[1]] = m[2].trim();
         return;
       }
+      if ((m = line.match(/^@jenjang\s+([a-z0-9_]+)$/))) { chapter.jenjang = m[1]; return; }
       if ((m = line.match(/^@branch\s+(\d+)$/))) { chapter.branch = true; chapter.after = parseInt(m[1], 10); return; }
       if ((m = line.match(/^@next\s+(\d+)$/))) { chapter.next = parseInt(m[1], 10); return; }
       if ((m = line.match(/^@end\s+([a-z0-9_]+)$/))) { chapter.end = m[1]; return; }
@@ -376,8 +386,25 @@ data.acts.forEach((a, i) => {
   if (a.number !== i + 1) fail(`akta ${a.number}`, `nomor akta harus berurutan (diharapkan ${i + 1})`);
   const sagaObj = data.sagas.find((s) => s.number === a.saga);
   if (!a.difficulty) a.difficulty = sagaObj ? sagaObj.difficulty : '';
-  const next = data.acts[i + 1];
-  if (!a.promote && next && next.rank !== a.rank) a.promote = next.rank;
+  // @promote menceritakan bagaimana jabatan akta ini dicapai (mutasi, promosi, atau kenaikan pangkat).
+  const prev = data.acts[i - 1];
+  if (!a.promote && prev && prev.rank !== a.rank) a.promote = `Jabatan baru: ${a.rank}.`;
+});
+// Tangga jabatan: setiap akta menunjuk satu jenjang, dan jenjang tidak boleh turun.
+const ladderIndex = new Map(data.ladder.map((l, i) => [l.key, i]));
+let lastLevel = -1;
+data.acts.forEach((a) => {
+  const where = a._where || `akta ${a.number}`;
+  delete a._where;
+  if (!data.ladder.length) return;
+  if (!a.jenjang) { warn(`akta ${a.number}`, 'tanpa @jenjang'); return; }
+  const idx = ladderIndex.get(a.jenjang);
+  if (idx == null) { fail(where, `jenjang "${a.jenjang}" tidak ada di @@JENJANG`); return; }
+  if (idx < lastLevel) fail(where, `jenjang "${a.jenjang}" lebih rendah dari akta sebelumnya`);
+  lastLevel = idx;
+});
+data.chapters.forEach((ch) => {
+  if (ch.jenjang && !ladderIndex.has(ch.jenjang)) fail(ch._where, `jenjang "${ch.jenjang}" tidak ada di @@JENJANG`);
 });
 data.sagas.forEach((s, i) => {
   if (s.number !== i + 1) fail(`saga ${s.number}`, 'nomor saga harus berurutan');
@@ -581,6 +608,7 @@ const out = {
   endings: data.endings,
   callbacks: data.callbacks,
   ranks: data.ranks.sort((a, b) => b.minPct - a.minPct),
+  ladder: data.ladder,
   clues: data.clues,
   nodes: data.nodes,
   links: data.links,

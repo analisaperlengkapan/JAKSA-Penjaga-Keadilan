@@ -43,9 +43,10 @@ window.VN_DATA = {
   title, subtitle, tagline, intro, disclaimer, creator, closing, defaultName,
   cast: { kunci: { name, initials, role, label, tone, look, intro } },
   sagas: [{ number, title, difficulty, blurb, start, stats, flags, acts }],
-  acts: [{ number, saga, title, motif, rank, summary, promote, difficulty }],
+  acts: [{ number, saga, title, motif, rank, jenjang, summary, promote, difficulty }],
+  ladder: [{ key, title, level, pangkat, duty, basis }],
   chapters: [{
-    id, saga, act, title, place, time, bg, focus, caseNote, puzzle, echelon,
+    id, saga, act, title, place, time, bg, focus, caseNote, puzzle, echelon, jenjang,
     branch, after, next, end, routes: [{ if, next | end | fin }],
     beats: [{ who, text, if }],
     choices: [{

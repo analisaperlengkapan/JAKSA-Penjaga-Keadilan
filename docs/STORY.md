@@ -19,8 +19,8 @@ untuk menanam tatanan dunia baru.
 
 | Saga | Judul | Tingkat | Wilayah | Jabatan protagonis |
 | --- | --- | --- | --- | --- |
-| I | Akar Serabut | Dasar | Kejari Waringin | Jaksa fungsional (Ajun Jaksa Madya → Ajun Jaksa) |
-| II | Akar Tunggang | Menengah | Kejari Tanjung Sela | Kasi Pidsus (Jaksa Pratama → Jaksa Muda) → Kajari |
+| I | Akar Serabut | Dasar | Kejari Lembah Sari → Kejari Waringin | Calon jaksa → Jaksa Pidum → Jaksa Pidsus → Kasubsi Penyidikan (Ajun Jaksa Madya → Ajun Jaksa) |
+| II | Akar Tunggang | Menengah | Kejari Tanjung Sela → Kejari Bukit Kemuning | Kasi Pidsus (Jaksa Pratama → Jaksa Muda) → Plt. Kajari → Kajari |
 | III | Batang | Sulit | Kejati Nusa Karya | Aspidsus → Wakajati → Plt. Kajati → Kajati |
 | IV | Dahan | Sangat Sulit | Kejaksaan Agung (Gedung Bundar) | Direktur Penyidikan → Plt. JAM Pidsus → JAM Pidsus |
 | V | Mahkota | Ekstrem | Jakarta, pusat kekuasaan | Wakil Jaksa Agung → Plt. Jaksa Agung → Jaksa Agung |
@@ -35,6 +35,24 @@ Kejari, pimpinan Kejari, asisten dan pimpinan Kejati, direktur dan Jaksa Agung
 Muda di Kejaksaan Agung, Wakil Jaksa Agung, lalu Jaksa Agung yang diangkat
 Presiden. Setelah menjadi Jaksa Agung tidak ada gelar karangan: tantangan
 naik, jabatan tetap.
+
+Tangga lengkapnya 17 jenjang (`@@JENJANG` di `story/00-meta.txt`): calon
+jaksa, jaksa fungsional Pidum, jaksa fungsional Pidsus, Kasubsi Penyidikan,
+Kasi Pidsus, Plt. Kajari, Kajari, Aspidsus, Wakajati, Plt. Kajati, Kajati,
+Direktur Penyidikan, Plt. JAM Pidsus, JAM Pidsus, Wakil Jaksa Agung, Plt.
+Jaksa Agung, dan Jaksa Agung. Setiap jenjang punya keputusan yang memakai
+wewenang khasnya, misalnya batas mandat seorang Plt. (UU 30/2014), Jaksa
+Pengacara Negara yang menolak kuasa karena benturan kepentingan, supervisi
+Aspidsus atas Kejari, pengawasan disiplin oleh Wakajati, pemilahan kerugian
+negara dan kerugian lingkungan oleh Direktur Penyidikan, pemeriksaan jaksa
+tanpa izin Jaksa Agung setelah Putusan MK 15/PUU-XXIII/2025, serta
+pengesampingan perkara dan kasasi demi kepentingan hukum oleh Jaksa Agung.
+
+Kenaikan jabatan disertai mutasi: Kejari Lembah Sari (praktik calon jaksa),
+Kejari Waringin, Kejari Tanjung Sela, Kejari Bukit Kemuning, Kejati Nusa
+Karya, lalu Kejaksaan Agung. Bila tokoh bertahan di satuan kerja yang sama
+(Kasubsi di Waringin, Wakajati dan Kajati di Nusa Karya), cerita menyebut
+alasannya sebagai pengecualian.
 
 ## Benang merah lintas saga
 

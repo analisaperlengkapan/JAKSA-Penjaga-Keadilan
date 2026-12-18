@@ -6,6 +6,7 @@
 // ---------------------------------------------------------------------
 @@ACT 28 | Akar dan Kanopi | Dunia tanpa korupsi, atau dunia yang masih bisa mengoreksi dirinya | Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung
 @summary Hari pemungutan suara Konvensi. Saksi kunci di podium, penembak di balkon, Ketua Dewan Kanopi di ruang tunggu, dan pilihan terakhir tentang apa yang kamu wariskan.
+@jenjang ja
 // ---------------------------------------------------------------------
 
 @@CLUE b_kesaksian_pleno | Kesaksian di pleno | Di depan seratus delapan puluh delegasi, Penenun membuka perintah-perintah Ketua Dewan Kanopi dan asal-usul data LUMEN.
@@ -225,6 +226,9 @@ epi narrator: Di Waringin, seorang jaksa muda menerima amplop bercap tenun perta
 // ---------------------------------------------------------------------
 
 @@CALLBACKS
+narrator [?final_tiba ?sumpah_lapor]: Di laci mejamu, sejak hari pertama sampai hari terakhir, ada selembar fotokopi register barang bukti Kejari Lembah Sari. Dua angka dilingkari pensil oleh seorang calon jaksa: 22 dan 20.
+narrator [?final_tiba ?sumpah_diam ?sumpah_teken]: Di laci paling bawah, ada salinan berita acara pemusnahan dengan tanda tanganmu di kolom Saksi II. Kamu tidak pernah membuangnya. Kamu juga tidak pernah berani membacanya lagi.
+narrator [?final_tiba ?sumpah_diam !sumpah_teken]: Kadang, saat menandatangani berita acara, kamu teringat sebuah map biru di Lembah Sari yang tidak pernah kamu tanyakan lagi. Kamu tidak pernah tahu apa yang hilang bersamanya.
 narrator [?final_tiba ?perkara_mirah_dihentikan]: Di Pasar Kembang, Bu Mirah, kini hampir delapan puluh tahun, masih berjualan cabai. Ia selalu menyisihkan segenggam untuk "jaksa yang dulu membaca berkas saya sampai habis".
 narrator [?final_tiba ?mirah_divonis]: Bu Mirah tidak pernah kembali berjualan di Pasar Kembang. Setiap kali kamu lewat los sayur, kamu masih mencari wajahnya.
 narrator [?final_tiba ?bagas_pulih]: Bagas Saputra memimpin pusat forensik digital nasional. Di mejanya ada foto dirinya di usia enam belas, di ruang tunggu anak, dengan tulisan tangan Laras: "Jangan lupa dari mana kamu datang."

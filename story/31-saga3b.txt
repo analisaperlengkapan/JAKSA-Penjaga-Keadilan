@@ -10,6 +10,8 @@ galang | Galang Prakoso | GP | "Si Jam" · Mantan juru ledak kontraktor tambang 
 
 // ---------------------------------------------------------------------
 @@ACT 12 | Bom di Simpang Lima | Mentor yang gugur, tiga pemuda, dan juru ledak yang tepat waktu | Wakil Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya
+@promote Promosi menjadi Wakil Kepala Kejaksaan Tinggi. Biasanya jabatan ini berarti pindah provinsi; Kajati Endah meminta Jaksa Agung mempertahankanmu di Nusa Karya sampai perkara Jaringan Tunas tuntas. Pengecualian itu tertulis di SK, dan setiap orang yang membacanya tahu alasannya.
+@jenjang wakajati
 // ---------------------------------------------------------------------
 
 @@CLUE b_bahan_peledak | Kode batch bahan peledak | Sisa bahan peledak emulsi di lokasi ledakan memiliki kode batch milik kontraktor peledakan tambang yang melayani PT Sela Nikel Perkasa.
@@ -21,6 +23,38 @@ galang | Galang Prakoso | GP | "Si Jam" · Mantan juru ledak kontraktor tambang 
 @@NODE galang | Galang "Si Jam" | 2 | Juru ledak bayaran | ?b_bahan_peledak ?galang_ditangkap
 @@LINK galang | garda | Dibayar lewat Garda Sakti | ?galang_bersaksi
 @@LINK galang | tunas | Pembayaran via CV Tunas Keamanan | ?galang_bersaksi
+
+=== 3300 | Sehari sebagai Wakil
+@place Kejati Nusa Karya · Ruang Wakil Kepala Kejaksaan Tinggi
+@time Tahun 7 · Bulan ke-11 · Sehari sebelum Simpang Lima
+@bg hq
+@focus Tugas Wakil Kepala Kejaksaan Tinggi: mengoordinasikan bidang, mengawasi disiplin pegawai, dan mewakili Kajati bila berhalangan.
+@note Hari pertamamu sebagai Wakajati. Endah akan terbang ke ibu kota esok pagi dan menitipkan Kejati kepadamu. Di meja menunggu laporan pengawasan yang tidak bisa ditunda.
+narrator: Ruang Wakajati di lantai enam masih berbau cat. Papan namamu baru dipasang pagi ini, dan tukangnya salah mengeja satu huruf.
+endah: Mulai besok, selama saya di ibu kota, kamu mewakili saya. Rapat pimpinan, disposisi, tanda tangan. Kamu sudah tahu caranya; kamu hanya belum pernah merasakan beratnya.
+endah: Satu lagi. Laporan Asisten Pengawasan. Saya ingin kamu yang memutuskan, bukan saya. Pengawas yang baik harus sanggup menghukum orang yang ia sukai.
+maya: Kasi Pidsus Lembah Hijau itu seangkatan dengan saya, Pak. Paling pintar di kelas. Saya tidak minta Bapak lunak. Saya hanya... belum mau percaya.
+narrator: Endah keluar tanpa menoleh. Di ambang pintu ia berhenti sebentar, seperti hendak mengatakan sesuatu, lalu memutuskan tidak.
+? Laporan pengawasan: Kasi Pidsus Kejari Lembah Hijau diduga menerima "uang koordinasi" dari pemasok Yayasan Kasih Bunda selama perkara tenda bencana. Rekan-rekannya memohon agar perkara ini "diselesaikan di dalam".
+* [10 i+2 l+2] Perintahkan pemeriksaan pengawasan yang tertib: klarifikasi, berita acara, dan hak membela diri. Bebaskan ia sementara dari penanganan perkara, dan teruskan dugaan pidananya kepada penyidik.
+> Pemeriksaan dimulai sore itu juga. Rekening istrinya menerima delapan transfer dari pemasok tenda. Sebelum magrib ia menangis, lalu menyerahkan buku catatan berisi nama-nama yang meminta jatah sebelum dirinya. Salah satunya pejabat di Kantor Gubernur.
+! Wakil Kepala Kejaksaan Tinggi membantu Kajati mengawasi pelaksanaan tugas dan disiplin pegawai. Pemeriksaan internal dilakukan tertib dengan hak membela diri, dan dugaan pidana diteruskan kepada penyidik. Sejak Putusan MK 15/PUU-XXIII/2025, pemeriksaan jaksa yang disangka melakukan tindak pidana khusus tidak lagi menunggu izin Jaksa Agung.
+* [4 l+1] Selesaikan di dalam: teguran tertulis dan mutasi ke daerah terpencil.
+> Ia dimutasi ke Kejari paling ujung provinsi. Enam bulan kemudian namanya muncul lagi, kali ini di laporan pengawasan Kejati lain, dengan pemasok yang sama.
+! Sanksi internal tanpa menuntaskan dugaan pidana hanya memindahkan masalah ke tempat lain. Mutasi bukan hukuman.
+* [1 i-2] Tutup laporannya. Korps sedang diserang dari luar; jangan beri musuh amunisi.
+> Laporan itu masuk lemari arsip. Seminggu kemudian salinannya tiba di meja redaksi, dikirim seseorang yang tahu kamu menutupnya.
+! Menutupi pelanggaran demi nama baik korps justru merusak kepercayaan publik dan membuka celah pemerasan.
+? Menjelang malam, ajudan Endah menemuimu dengan wajah cemas. Bu Kajati menolak pengawalan Polda untuk perjalanan ke bandara besok. Rute barunya ia tulis sendiri dan tidak diberikan kepada siapa pun, termasuk ajudannya.
+* [10 l+2 i+1] Sebagai Wakajati, ajukan permintaan pengamanan pejabat secara tertulis kepada Polda, sampaikan kepada Endah dengan hormat, dan catat penolakannya bila ia tetap menolak.
+> Polda menyiapkan satu mobil pengawal untuk pukul lima pagi. Endah menandatangani surat penolakan tanpa membacanya. "Kamu akan jadi Kajati yang baik, {nama}." Kalimat itu terdengar seperti pamit.
+! Pengamanan pejabat yang terancam dimintakan secara resmi kepada kepolisian. Bila pejabat menolak, penolakan itu dicatat agar tanggung jawab jelas.
+* [5] Hormati keputusan Endah. Ia Kajati, dan ia paling tahu ancaman terhadap dirinya.
+> Ajudan mengangguk, tidak puas. Malam itu kamu menelepon Endah sekali. Suaranya tenang dengan cara yang aneh: "Tidurlah. Besok hari yang panjang untukmu."
+! Menghormati atasan tidak berarti mengabaikan kewajiban mengamankan lembaga. Keputusan pengamanan sebaiknya tercatat dan melibatkan aparat yang berwenang.
+* [3 t+2] Diam-diam perintahkan staf intelijen membuntuti mobil Endah besok pagi.
+> Staf intelijen yang kamu tugasi menunggu di ujung jalan rumah dinas sejak pukul empat. Mobil Endah keluar lebih awal dari jadwal, lewat gerbang belakang yang tidak pernah dipakai.
+! Pengamanan tanpa perintah resmi dan tanpa sepengetahuan pejabat yang diamankan menempatkan petugas dan lembaga dalam posisi rawan.
 
 === 3301 | Simpang Lima, Pukul 05.47
 @place Bundaran Simpang Lima · Bandar Karya
@@ -51,6 +85,7 @@ narrator: Kamu tidak sempat bertanya bagaimana Dimas sudah mendengar. Telepon da
 @time Tahun 7 · Bulan ke-11
 @bg office
 @echelon Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya
+@jenjang plt_kajati
 @focus Prapenuntutan perkara terorisme dan pengujian bukti ilmiah.
 @note Kelompok tak dikenal bernama "Front Pembebasan Lembah" mengaku bertanggung jawab. Polisi menangkap tiga mahasiswa, termasuk Fikri, koordinator aksi Lembah Hijau. Laboratorium menemukan kode batch pada sisa bahan peledak.
 @puzzle Dari mana bahan peledaknya berasal?
@@ -80,6 +115,8 @@ narrator: Tanjung Sela. Sungai merah. Smelter. Benang yang kamu tinggalkan dua t
 @place RS Bhayangkara · Ruang Identifikasi Korban
 @time Tahun 7 · Bulan ke-11
 @bg hospital
+@echelon Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya
+@jenjang plt_kajati
 @focus Identifikasi korban bencana dan kejahatan: data primer dan sekunder.
 @note Tim identifikasi menyatakan jenazah adalah Endah Larasati berdasarkan data gigi. Sari memperhatikan hal-hal yang tidak ada di laporan.
 narrator: Ruang identifikasi dingin dan terang. dr. Yohanes, yang kini bertugas di provinsi, menunjukkan berkas dengan suara yang lebih pelan dari biasanya.
@@ -100,6 +137,8 @@ forensik: Data gigi sah sebagai data primer, Pak. Tapi saya tidak suka kebetulan
 @place Bank Pemerintah Cabang Bandar Karya · Ruang Kotak Deposit
 @time Tahun 7 · Bulan ke-12
 @bg archive
+@echelon Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya
+@jenjang plt_kajati
 @focus Bukti yang ditemukan pejabat sendiri: penyerahan kepada penyidik, autentikasi, dan rantai penguasaan.
 @note Kotak deposit Endah berisi USB buku besar Jaringan Tunas dan sepucuk surat untukmu. Bukti itu hanya bernilai bila diperoleh dan ditangani sesuai prosedur.
 narrator: Ruang kotak deposit berbau logam dan sunyi seperti makam. Kotak nomor 1147 berisi tiga benda: USB berbungkus plastik, agenda kecil lama Endah, dan amplop bertuliskan namamu dengan tulisan tangannya.
@@ -121,6 +160,7 @@ narrator: Agenda lama itu berisi satu halaman yang belum pernah kamu lihat. Tuju
 @time Tahun 8 · Bulan ke-1
 @bg archive
 @echelon Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya
+@jenjang plt_kajati
 @focus Meneliti berkas yang dibuat di bawah tekanan: pengakuan, penggeledahan, dan bukti yang ditanam.
 @note Berkas tiga mahasiswa dikirim penyidik dengan tekanan dari banyak pihak agar segera dinyatakan lengkap. Bukti utama: pengakuan dan tas bahan peledak di kamar kos Fikri.
 @puzzle Kapan tas itu masuk ke kamar Fikri?
@@ -143,6 +183,8 @@ narrator: Telepon dari ibu kota: "Publik butuh kepastian, Pak Plt. Kami harap be
 @place Rutan Polda Nusa Karya · Ruang Isolasi
 @time Tahun 8 · Bulan ke-3
 @bg detention
+@echelon Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya
+@jenjang plt_kajati
 @focus Melindungi tersangka yang menjadi kunci pembuktian dan saksi pelaku.
 @note Galang "Si Jam" ditangkap di perbatasan provinsi. Dua hari kemudian, seorang tahanan lain mencoba menusuknya. Galang bersedia bicara bila dilindungi.
 narrator: Galang duduk dengan tangan diborgol ke meja. Ia memakai dua jam tangan, satu di masing-masing pergelangan, bahkan di rutan. Petugas sudah menyerah melarangnya.
@@ -167,6 +209,8 @@ narrator: Ia mendorong kertas lusuh ke arahmu. Dua nama, dua jadwal. "E. Larasat
 
 // ---------------------------------------------------------------------
 @@ACT 13 | Jaringan Tunas | Dua ratus empat belas akar, satu vila di bukit, dan alamat bernama Jalan Merdeka | Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Muda · Kejati Nusa Karya
+@promote Sejak bom Simpang Lima kamu memegang jabatan Pelaksana Tugas Kepala Kejaksaan Tinggi Nusa Karya. Pangkatmu naik menjadi Jaksa Utama Muda, tetapi kursi Endah tetap terasa pinjaman.
+@jenjang plt_kajati
 // ---------------------------------------------------------------------
 
 @@CLUE b_peta_tunas | Peta akar Tunas | Peta gabungan PPATK, server Kilat Data, dan USB Endah: 214 entitas Tunas mengalirkan dana ke kampanye Gubernur, anak usaha Wiratama, dan rekening berkode JM.
@@ -190,7 +234,7 @@ narrator: Yayasan pendidikan di ibu kota. Kamu membuka catatan lamamu dari Warin
 maya: Rekening JM atas nama Yayasan Adiwangsa Cendekia, Pak.
 narrator: Yayasan yang sama yang membayar ongkos kirim surat-surat merpati. Uang Tunas mengalir ke tangan yang sama yang menulis peringatan untukmu.
 ? Bagaimana kamu mengarahkan penanganan perkara sebesar ini?
-* [10 i+2 l+3 +b_peta_tunas +tunas_terkoordinasi] Laporkan ke Jaksa Agung Muda Pidana Khusus untuk supervisi; tetapkan tersangka secara bertahap mulai dari bukti terkuat; ajukan pemblokiran aset jaringan; catat temuan JM sebagai penyelidikan terpisah yang sangat terbatas.
+* [10 i+2 l+3 +b_peta_tunas +tunas_terkoordinasi] Laporkan ke Jaksa Agung Muda Tindak Pidana Khusus untuk supervisi; tetapkan tersangka secara bertahap mulai dari bukti terkuat; ajukan pemblokiran aset jaringan; catat temuan JM sebagai penyelidikan terpisah yang sangat terbatas.
 > Supervisi dari Gedung Bundar datang dalam bentuk satu tim kecil. Ketuanya kamu kenal: Dimas Anggara, kini Kepala Subdirektorat di Direktorat Penyidikan. Ia memelukmu terlalu lama di lobi.
 ! Perkara lintas wilayah dapat disupervisi Kejaksaan Agung. Penetapan tersangka bertahap berdasarkan kekuatan bukti mencegah perkara runtuh di praperadilan.
 * [5 +b_peta_tunas] Tetapkan semua pengurus 214 entitas sebagai tersangka sekaligus.
@@ -288,8 +332,9 @@ narrator [?usb_disembunyikan]: Kamu merasakan keringat dingin. USB itu pernah te
 @time Tahun 8 · Bulan ke-11
 @bg hq
 @echelon Kepala Kejaksaan Tinggi · Jaksa Utama Muda · Kejati Nusa Karya
+@jenjang kajati
 @focus Kepemimpinan Kejati, warisan pimpinan sebelumnya, dan langkah ke tingkat nasional.
-@note Gubernur Surya Atmaja didakwa. Kamu dilantik sebagai Kepala Kejaksaan Tinggi Nusa Karya. Tak lama, Kejaksaan Agung memanggilmu untuk jabatan Direktur Penyidikan pada Jaksa Agung Muda Bidang Pidana Khusus.
+@note Gubernur Surya Atmaja didakwa. Pelaksana tugas biasanya tidak didefinitifkan di kursi yang sama, tetapi Jaksa Agung membuat pengecualian selama perkara Gubernur berjalan: kamu dilantik sebagai Kepala Kejaksaan Tinggi Nusa Karya. Tak lama, Kejaksaan Agung memanggilmu untuk jabatan Direktur Penyidikan pada Jaksa Agung Muda Tindak Pidana Khusus.
 narrator: Aula utama Kejati dihias janur dan foto besar Endah Larasati di samping panggung. Kamu dilantik di bawah tatapan foto itu.
 narrator [?gubernur_tersangka_sah]: Gubernur Surya Atmaja duduk di kursi terdakwa Pengadilan Tipikor sejak bulan lalu. Ny. Melinda menjadi saksi yang paling banyak menangis.
 narrator [?pemuda_bebas]: Fikri lulus sarjana teknik bulan ini. Skripsinya tentang sistem peringatan dini longsor untuk Lembah Hijau. Halaman persembahannya: "Untuk Bu Endah, yang tidak sempat saya kenal."
