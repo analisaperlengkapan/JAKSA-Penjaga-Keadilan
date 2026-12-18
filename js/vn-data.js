@@ -9,21 +9,21 @@ window.VN_DATA = {
  "closing": "Hukum tidak diselamatkan oleh satu jaksa yang sempurna. Ia diselamatkan oleh prosedur yang dijaga, saksi yang dilindungi, bukti yang dicatat, dan kesediaan untuk dikoreksi. Kekuasaan boleh berpindah; pertanggungjawabannya tidak boleh hilang.",
  "defaultName": "Arka",
  "stats": {
-  "sagas": 3,
-  "acts": 10,
-  "main": 48,
-  "branches": 14,
-  "chapters": 62,
-  "decisions": 83,
-  "options": 218,
-  "beats": 386,
-  "endings": 15,
-  "early": 9,
-  "sagaEndings": 6,
+  "sagas": 4,
+  "acts": 14,
+  "main": 68,
+  "branches": 18,
+  "chapters": 86,
+  "decisions": 111,
+  "options": 288,
+  "beats": 505,
+  "endings": 22,
+  "early": 13,
+  "sagaEndings": 9,
   "finalEndings": 0,
-  "clues": 41,
-  "cast": 45,
-  "words": 19770
+  "clues": 58,
+  "cast": 54,
+  "words": 26670
  },
  "cast": {
   "endah": {
@@ -430,6 +430,87 @@ window.VN_DATA = {
    "tone": "#d8c38f",
    "look": "suit grey",
    "intro": "Baskara Wiratama, pemilik Wiratama Group. Jarang terlihat, jarang bersuara, dan selalu didengar."
+  },
+  "maya": {
+   "name": "Maya Anindita",
+   "initials": "MA",
+   "role": "Kepala Seksi Penyidikan · Aspidsus Kejati Nusa Karya",
+   "label": "Kasi Penyidikan",
+   "tone": "#a3b9e0",
+   "look": "bun glasses",
+   "intro": "Maya Anindita, Kasi Penyidikan di bidangmu. Membaca laporan keuangan lebih cepat daripada membaca menu makan siang."
+  },
+  "ferdinand": {
+   "name": "Ferdinand Sitorus",
+   "initials": "FS",
+   "role": "Direktur Kredit · PT Bank Karya (Perseroda)",
+   "label": "Direktur Bank",
+   "tone": "#a9a2c2",
+   "look": "suit short glasses",
+   "intro": "Ferdinand Sitorus, direktur kredit bank daerah. Menandatangani ribuan persetujuan kredit tanpa pernah melihat wajah debiturnya."
+  },
+  "rudy": {
+   "name": "Rudy Atmaja",
+   "initials": "RA",
+   "role": "Komisaris Utama · Bank Karya",
+   "label": "Komisaris Utama",
+   "tone": "#c4ab83",
+   "look": "suit short mustache",
+   "intro": "Rudy Atmaja, komisaris utama Bank Karya dan adik kandung Gubernur."
+  },
+  "gubernur": {
+   "name": "Surya Atmaja",
+   "initials": "SA",
+   "role": "Gubernur Nusa Karya",
+   "label": "Gubernur",
+   "tone": "#d6b673",
+   "look": "suit grey peci",
+   "intro": "Surya Atmaja, gubernur yang memenangkan dua pemilihan dengan slogan \"Nusa Karya Berdaulat\"."
+  },
+  "melinda": {
+   "name": "Melinda Atmaja",
+   "initials": "MA",
+   "role": "Ketua Yayasan Kasih Bunda Nusantara · Istri Gubernur",
+   "label": "Istri Gubernur",
+   "tone": "#e0b0b8",
+   "look": "hijab",
+   "intro": "Melinda Atmaja, istri gubernur yang selalu tampil di posko bencana dengan rompi oranye yang tidak pernah kotor."
+  },
+  "agus": {
+   "name": "Agus Salimin",
+   "initials": "AS",
+   "role": "Kepala Pelaksana BPBD Kabupaten Lembah Hijau",
+   "label": "Pejabat BPBD",
+   "tone": "#9b9a7e",
+   "look": "short mustache",
+   "intro": "Agus Salimin, kepala pelaksana BPBD yang menandatangani tanda terima tenda yang tidak pernah ia lihat."
+  },
+  "tiara": {
+   "name": "Tiara Puspita",
+   "initials": "TP",
+   "role": "Relawan Posko Pengungsi · Lembah Hijau",
+   "label": "Relawan",
+   "tone": "#f0b98c",
+   "look": "long cap",
+   "intro": "Tiara, relawan yang memotret setiap truk bantuan yang datang, dan yang tidak datang."
+  },
+  "fikri": {
+   "name": "Fikri Ramadhan",
+   "initials": "FR",
+   "role": "Mahasiswa · Koordinator Aksi Lembah Hijau",
+   "label": "Mahasiswa · Tersangka",
+   "tone": "#9fc0d8",
+   "look": "short",
+   "intro": "Fikri, mahasiswa teknik yang memimpin aksi menuntut keadilan bagi pengungsi Lembah Hijau. Kini dituduh meledakkan bom."
+  },
+  "galang": {
+   "name": "Galang Prakoso",
+   "initials": "GP",
+   "role": "\"Si Jam\" · Mantan juru ledak kontraktor tambang",
+   "label": "Pelaku Bom",
+   "tone": "#85796a",
+   "look": "short beard",
+   "intro": "Galang \"Si Jam\", mantan juru ledak tambang. Selalu memakai dua jam tangan dan tidak pernah terlambat satu detik pun."
   }
  },
  "sagas": [
@@ -479,15 +560,47 @@ window.VN_DATA = {
    "number": 3,
    "title": "Batang",
    "difficulty": "Sulit",
-   "blurb": "stub",
+   "blurb": "Kejaksaan Tinggi Nusa Karya. Bank daerah, dana bencana, dan bom di tengah kota. Di batang, semua akar bertemu, dan yang menebang batang tidak perlu menyentuh akarnya.",
    "start": 3101,
+   "stats": {
+    "integrity": 72,
+    "leadership": 68,
+    "threat": 35
+   },
+   "flags": [
+    "b_akta_berkah",
+    "b_merpati_jejak",
+    "b_hash_arisan",
+    "wibisono_disidik",
+    "merpati_2",
+    "bagas_pulih",
+    "aset_diblokir",
+    "danakilat_curiga",
+    "b_email_kael",
+    "b_saham_snp",
+    "b_bw_baskara",
+    "b_tunas_jaringan",
+    "b_reza_bocor",
+    "kael_dpo",
+    "baskara_dicatat",
+    "berkas_utuh",
+    "solar_snp"
+   ],
+   "acts": "10–13"
+  },
+  {
+   "number": 4,
+   "title": "Dahan",
+   "difficulty": "Sangat Sulit",
+   "blurb": "stub",
+   "start": 4101,
    "stats": {
     "integrity": 60,
     "leadership": 50,
     "threat": 10
    },
    "flags": [],
-   "acts": "10"
+   "acts": "14"
   }
  ],
  "acts": [
@@ -571,11 +684,47 @@ window.VN_DATA = {
   },
   {
    "number": 10,
-   "title": "Stub",
-   "motif": "stub",
+   "title": "Debitur Hantu",
+   "motif": "Tiga ribu empat ratus peminjam yang tidak pernah meminjam",
    "rank": "Asisten Pidana Khusus · Jaksa Madya · Kejati Nusa Karya",
    "saga": 3,
-   "difficulty": "Sulit"
+   "difficulty": "Sulit",
+   "promote": "Asisten Pidana Khusus · Jaksa Utama Pratama · Kejati Nusa Karya"
+  },
+  {
+   "number": 11,
+   "title": "Tenda yang Tak Pernah Tiba",
+   "motif": "Bencana, yayasan istri gubernur, dan tuntutan yang diteriakkan massa",
+   "rank": "Asisten Pidana Khusus · Jaksa Utama Pratama · Kejati Nusa Karya",
+   "saga": 3,
+   "difficulty": "Sulit",
+   "promote": "Wakil Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya"
+  },
+  {
+   "number": 12,
+   "title": "Bom di Simpang Lima",
+   "motif": "Mentor yang gugur, tiga pemuda, dan juru ledak yang tepat waktu",
+   "rank": "Wakil Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya",
+   "saga": 3,
+   "difficulty": "Sulit",
+   "promote": "Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Muda · Kejati Nusa Karya"
+  },
+  {
+   "number": 13,
+   "title": "Jaringan Tunas",
+   "motif": "Dua ratus empat belas akar, satu vila di bukit, dan alamat bernama Jalan Merdeka",
+   "rank": "Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Muda · Kejati Nusa Karya",
+   "saga": 3,
+   "difficulty": "Sulit",
+   "promote": "Direktur Penyidikan · Jaksa Utama Muda · Kejaksaan Agung"
+  },
+  {
+   "number": 14,
+   "title": "Stub",
+   "motif": "stub",
+   "rank": "Direktur Penyidikan · Jaksa Utama Muda · Kejaksaan Agung",
+   "saga": 4,
+   "difficulty": "Sangat Sulit"
   }
  ],
  "chapters": [
@@ -6096,9 +6245,1770 @@ window.VN_DATA = {
   },
   {
    "id": 3101,
-   "title": "Stub",
+   "title": "Kantor di Lantai Tujuh",
    "act": 10,
    "saga": 3,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Ruang Asisten Pidana Khusus di lantai tujuh punya jendela yang menghadap ke seluruh Bandar Karya: menara bank, kubah masjid raya, dan kantor gubernur dengan atap joglo raksasa."
+    },
+    {
+     "who": "endah",
+     "text": "Selamat datang, Aspidsus. Duduk. Kopimu tanpa gula, kan? Saya masih ingat."
+    },
+    {
+     "who": "narrator",
+     "text": "Endah terlihat lebih tua. Rambutnya lebih banyak putih, dan agenda kecilnya diganti tablet. Tetapi ia masih menulis dengan pena di sampul map."
+    },
+    {
+     "who": "sari",
+     "text": "Pak Aspidsus! Saya minta pindah ke sini, ke Bidang Barang Bukti Kejati. Saya bilang ke Bu Kajati, kalau ada yang mau membakar gudang lagi, saya mau ada di sana."
+    },
+    {
+     "who": "maya",
+     "text": "Maya Anindita, Kasi Penyidikan. Saya sudah membaca semua berkas Tanjung Sela Bapak. Termasuk catatan kaki tentang \"Tunas\". Ini laporan BPK tentang Bank Karya."
+    },
+    {
+     "who": "endah",
+     "text": "Enam ratus empat puluh miliar. Tiga ribu empat ratus debitur kredit mikro, nol cicilan. Bank menyebutnya \"risiko usaha\". Saya menyebutnya terlalu rapi untuk disebut risiko."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana kamu memulai penanganan perkara Bank Karya?",
+     "options": [
+      {
+       "label": "Buka penyelidikan: minta data lengkap kredit secara sah, libatkan auditor untuk menghitung kerugian, dan sampling debitur untuk memastikan apakah mereka benar meminjam.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 2,
+       "flags": [
+        "bank_diselidiki"
+       ],
+       "outcome": "Maya menyusun matriks sampling dalam semalam: tiga ratus debitur acak dari tiga ribu empat ratus. Tim lapangan berangkat Senin pagi.",
+       "why": "Kredit macet tidak otomatis korupsi. Penyelidikan harus menemukan perbuatan melawan hukum dan kerugian keuangan negara, termasuk pada BUMD yang modalnya dari kekayaan daerah."
+      },
+      {
+       "label": "Panggil seluruh direksi Bank Karya sekaligus minggu ini.",
+       "points": 4,
+       "leadership": 1,
+       "outcome": "Direksi datang bersama empat pengacara dan seorang konsultan komunikasi. Mereka membawa presentasi tentang \"risiko kredit mikro di masa pandemi\".",
+       "why": "Memeriksa pihak yang diduga terlibat sebelum data terkumpul memberi mereka kesempatan menyusun narasi bersama."
+      },
+      {
+       "label": "Kejar para debitur yang menunggak. Mereka yang tidak membayar.",
+       "points": 1,
+       "integrity": -1,
+       "flags": [
+        "debitur_ditekan"
+       ],
+       "outcome": "Tim menagih seorang penjual gorengan di Waringin. Ia menangis karena tidak pernah tahu punya utang dua ratus juta.",
+       "why": "Jaksa tidak bertindak sebagai penagih utang bank. Menyasar debitur tanpa memeriksa keabsahan kredit dapat mengorbankan korban."
+      }
+     ]
+    }
+   ],
+   "place": "Kejati Nusa Karya · Ruang Asisten Pidana Khusus",
+   "time": "Tahun 6 · Bulan ke-5",
+   "bg": "hq",
+   "focus": "Penanganan dugaan korupsi di BUMD perbankan: kerugian negara dan pembuktian berbasis data.",
+   "caseNote": "Laporan hasil pemeriksaan menemukan kredit macet Rp640 miliar di Bank Karya dari program kredit usaha mikro. Ribuan debitur tidak pernah membayar satu cicilan pun.",
+   "echelon": "Asisten Pidana Khusus · Jaksa Madya · Kejati Nusa Karya",
+   "next": 3102
+  },
+  {
+   "id": 3102,
+   "title": "Nama-Nama yang Kukenal",
+   "act": 10,
+   "saga": 3,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Maya memproyeksikan daftar debitur di dinding. Ribuan nama bergulir. Lalu ia berhenti dan memperbesar satu baris."
+    },
+    {
+     "who": "maya",
+     "text": "Sumirah. Pedagang sayur, Pasar Kembang, Waringin. Kredit dua ratus juta untuk \"usaha agribisnis\"."
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu meminta Maya menggulir lagi. Laras Saputri. Ratih Kusumawati. Udin Saprudin. Daeng Rusli dan dua puluh anggota koperasinya. Nama-nama yang kamu kenal dari ruang tunggu, ruang sidang, dan kaleng biskuit."
+    },
+    {
+     "who": "ratih",
+     "text": "(telepon) Pak Jaksa? Iya, saya ditelepon bank soal kredit dua ratus juta. Saya kira penipuan lagi. Saya tidak pernah ke Bank Karya, Pak. Saya cuma pakai DanaKilat untuk bayar listrik."
+    },
+    {
+     "who": "narrator",
+     "text": "DanaKilat. Bu Mirah memakainya untuk menerima pembayaran dari pembeli. Laras untuk cicilan ponsel. Koperasi Daeng Rusli untuk tabungan anggota."
+    },
+    {
+     "who": "maya",
+     "text": "Dan lihat ini: swafoto pengajuan kredit di Bank Karya. Bandingkan dengan foto verifikasi akun DanaKilat mereka."
+    },
+    {
+     "who": "narrator",
+     "text": "Identik. Sampai ke lipatan kerudung Bu Mirah dan cahaya lampu neon di belakang Laras."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana kamu memperlakukan para \"debitur\" ini?",
+     "options": [
+      {
+       "label": "Mereka korban pencurian identitas. Ambil keterangan mereka sebagai saksi korban, lindungi data mereka, dan minta bank menghentikan penagihan selama penyidikan.",
+       "points": 10,
+       "integrity": 3,
+       "leadership": 1,
+       "flags": [
+        "b_data_danakilat",
+        "debitur_korban"
+       ],
+       "outcome": "Bank Karya menghentikan penagihan dalam seminggu. Bu Mirah mengirim pesan suara lewat cucunya: \"Kok saya jadi korban terus, Nak? Tapi terima kasih sudah percaya.\"",
+       "why": "Data pribadi dilindungi UU 27/2022. Orang yang identitasnya dipakai tanpa hak adalah korban, dan penyidikan harus melindungi kepentingan mereka."
+      },
+      {
+       "label": "Catat mereka sebagai saksi dan biarkan bank menyelesaikan urusan kreditnya sendiri.",
+       "points": 5,
+       "flags": [
+        "b_data_danakilat"
+       ],
+       "outcome": "Penyidikan berjalan, tetapi telepon penagihan tetap datang ke rumah-rumah korban setiap pagi.",
+       "why": "Saksi korban berhak atas perlindungan dari dampak lanjutan kejahatan, termasuk penagihan atas utang yang tidak pernah mereka buat."
+      },
+      {
+       "label": "Ribuan orang ini menikmati kredit. Tetapkan sampel debitur sebagai tersangka agar ada efek jera.",
+       "points": 0,
+       "integrity": -8,
+       "end": "debitur_dikorbankan",
+       "outcome": "Bu Mirah, Laras, dan empat puluh orang lain diperiksa sebagai tersangka. Nadia menulis judul yang tidak akan pernah kamu lupakan: \"Jaksa yang Dulu Membela Kini Menuduh\".",
+       "why": "Menetapkan korban pencurian identitas sebagai tersangka adalah kesalahan fatal. Penyidikan harus menemukan siapa yang sebenarnya mengajukan dan menikmati kredit."
+      }
+     ]
+    }
+   ],
+   "place": "Kejati Nusa Karya · Ruang Analisis Data",
+   "time": "Tahun 6 · Bulan ke-6",
+   "bg": "server",
+   "focus": "Korban pencurian identitas dalam kejahatan perbankan dan perlindungan data pribadi.",
+   "caseNote": "Sampling menunjukkan sebagian besar \"debitur\" tidak pernah mengajukan kredit. Daftar nama itu memuat orang-orang dari perkaramu yang lama.",
+   "puzzle": "Apa yang dimiliki Bu Mirah, Laras, Bu Ratih, dan Daeng Rusli bersama-sama?",
+   "echelon": "Asisten Pidana Khusus · Jaksa Madya · Kejati Nusa Karya",
+   "next": 3103
+  },
+  {
+   "id": 3103,
+   "title": "Mesin yang Menyetujui",
+   "act": 10,
+   "saga": 3,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Divisi Kredit Bank Karya sunyi. Deretan meja analis kredit kosong; sebagian masih menyimpan bingkai foto pemiliknya yang sudah dipindahtugaskan dua tahun lalu."
+    },
+    {
+     "who": "ferdinand",
+     "text": "Kami efisien, Pak Aspidsus. Mitra penyalur menyaring calon debitur dengan algoritme. Kami tinggal menyetujui. Tiga ribu empat ratus kredit dalam enam bulan. Itu prestasi."
+    },
+    {
+     "who": "narrator",
+     "text": "Log sistem menunjukkan Ferdinand menyetujui sembilan ratus kredit dalam satu malam, satu klik setiap empat detik."
+    },
+    {
+     "who": "danakilat",
+     "text": "Bram Sasongko, Direktur Kepatuhan Kilat Data. Kita pernah bertemu di Waringin. Algoritme SKOR kami hanya memberi rekomendasi. Keputusan kredit sepenuhnya tanggung jawab bank."
+    },
+    {
+     "who": "ratna",
+     "text": "(konferensi video) Saya ikuti uangnya. Dari rekening tiga ribu empat ratus debitur, dana disapu dalam hitungan jam ke satu rekening: Koperasi Tunas Sejahtera. Dari sana ke dua ratus empat belas entitas lain. Polanya seperti akar."
+    },
+    {
+     "who": "narrator",
+     "text": "Tunas. Kata yang dibisikkan Wibisono di ruang pemeriksaan Tanjung Sela. Kata yang ditulis di map dengan kolom pemesan dikosongkan."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa langkah penyidikanmu?",
+     "options": [
+      {
+       "label": "Tingkatkan ke penyidikan, blokir rekening Koperasi Tunas dan entitas turunannya, dan segera amankan data server Kilat Data sebelum dihapus.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 2,
+       "threat": 5,
+       "next": 3151,
+       "flags": [
+        "b_api_skor",
+        "b_tunas_koperasi",
+        "tunas_diblokir"
+       ],
+       "outcome": "Surat pemblokiran dikirim pukul sembilan malam. Pukul sepuluh, Maya menerima kabar dari sumber di gedung Kilat Data: tim TI mereka diminta lembur malam ini.",
+       "why": "Pemblokiran rekening dan pengamanan data elektronik dilakukan dengan prosedur sah. Dalam kejahatan berbasis data, kecepatan mengamankan server menentukan ada tidaknya bukti."
+      },
+      {
+       "label": "Tetapkan Ferdinand tersangka. Ia yang menyetujui semua kredit.",
+       "points": 5,
+       "flags": [
+        "b_api_skor",
+        "b_tunas_koperasi"
+       ],
+       "outcome": "Ferdinand ditahan. Kilat Data mengeluarkan siaran pers: \"Kami turut prihatin atas pelanggaran prosedur oleh oknum bank.\"",
+       "why": "Pejabat yang menyetujui kredit tanpa analisis bertanggung jawab, tetapi pihak yang merancang skema dan menikmati dana juga harus ditelusuri."
+      },
+      {
+       "label": "Minta OJK memeriksa Bank Karya lebih dulu. Ini urusan prudensial perbankan.",
+       "points": 2,
+       "outcome": "OJK menjadwalkan pemeriksaan. Rekening Koperasi Tunas kosong sebelum jadwal itu tiba.",
+       "why": "Pengawasan perbankan oleh OJK penting, tetapi indikasi korupsi dan pencucian uang memerlukan tindakan penegak hukum yang cepat."
+      }
+     ]
+    }
+   ],
+   "place": "Bank Karya · Kantor Pusat · Divisi Kredit",
+   "time": "Tahun 6 · Bulan ke-7",
+   "bg": "hq",
+   "focus": "Pertanggungjawaban direksi dan korporasi mitra; pemblokiran dan penelusuran aliran dana.",
+   "caseNote": "Persetujuan kredit dijalankan otomatis lewat API \"SKOR\" milik PT Kilat Data Nusantara. Dana kredit disapu ke Koperasi Tunas Sejahtera dalam hitungan jam.",
+   "echelon": "Asisten Pidana Khusus · Jaksa Madya · Kejati Nusa Karya",
+   "next": 3104
+  },
+  {
+   "id": 3151,
+   "title": "Ruang Server Lantai Basemen",
+   "act": 10,
+   "saga": 3,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Lampu ruang server berkedip biru. Udara dingin menusuk sampai ke tulang. Tiga teknisi Kilat Data berdiri kaku di depan rak, satu masih memegang laptop yang terhubung ke konsol."
+    },
+    {
+     "who": "narrator",
+     "text": "Di layar laptop: perintah penghapusan berjalan. 37 persen. 38 persen."
+    },
+    {
+     "who": "maya",
+     "text": "Penetapan izin penyitaan dari pengadilan sudah keluar sejam lalu. Kita sah di sini."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Penghapusan berjalan. Apa yang kamu minta tim lakukan?",
+     "options": [
+      {
+       "label": "Minta ahli forensik digital penyidik segera menghentikan proses dengan cara yang terdokumentasi, membuat citra forensik setiap disk, dan mencatat nilai hash di depan saksi.",
+       "points": 10,
+       "integrity": 2,
+       "flags": [
+        "b_server_kilat",
+        "server_diamankan"
+       ],
+       "outcome": "Proses dihentikan di 41 persen. Citra forensik dibuat semalaman. Di salah satu disk, folder berlabel KNP-SEA: data jutaan pengguna dikirim setiap minggu ke \"Meridian Analytics, Singapura\".",
+       "why": "Penyitaan bukti elektronik dilakukan oleh penyidik dengan izin pengadilan. Pencitraan forensik dan nilai hash menjaga keaslian data untuk persidangan."
+      },
+      {
+       "label": "Cabut semua kabel listrik server sekarang.",
+       "points": 4,
+       "threat": 3,
+       "outcome": "Server mati mendadak. Sebagian data selamat, sebagian rusak karena basis data terputus di tengah penulisan.",
+       "why": "Mematikan sistem secara paksa dapat merusak data. Penanganan bukti elektronik memerlukan keahlian agar data tetap utuh."
+      }
+     ]
+    }
+   ],
+   "branch": true,
+   "after": 3103,
+   "next": 3104,
+   "place": "Gedung Kilat Data Nusantara · Ruang Server",
+   "time": "Tahun 6 · Bulan ke-7 · 23.50",
+   "bg": "server",
+   "focus": "Penyitaan bukti elektronik di pusat data: pencitraan forensik dan izin pengadilan.",
+   "caseNote": "Tim TI Kilat Data diperintahkan menghapus log dan basis data. Penyitaan pusat data harus cepat tetapi tetap sah.",
+   "echelon": "Asisten Pidana Khusus · Jaksa Madya · Kejati Nusa Karya"
+  },
+  {
+   "id": 3104,
+   "title": "Direktur yang Menangis",
+   "act": 10,
+   "saga": 3,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Ferdinand melepas kacamatanya dan mengusap mata dengan punggung tangan. Kemeja putihnya kusut, berbeda dengan dua bulan lalu."
+    },
+    {
+     "who": "ferdinand",
+     "text": "Saya tidak pernah memilih Kilat Data. Komisaris Utama yang memilih. Pak Rudy datang ke rapat direksi dengan memo. Satu halaman. \"Mitra penyalur sudah ditentukan. Jangan dipersulit.\""
+    },
+    {
+     "who": "ferdinand",
+     "text": "Saya tahu kredit itu kosong. Tapi kalau saya menolak, saya diganti. Direktur sebelum saya menolak, dan sekarang dia mengurus kebun sawit di kampungnya."
+    },
+    {
+     "who": "maya",
+     "text": "Rudy tidak menandatangani satu kredit pun. Di atas kertas, dia bersih."
+    },
+    {
+     "who": "narrator",
+     "text": "Ferdinand mengeluarkan amplop dari saku. Salinan memo itu, dengan paraf Rudy di pojok kanan bawah, dan cap \"SANGAT RAHASIA\"."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana kamu menyikapi Ferdinand dan memo itu?",
+     "options": [
+      {
+       "label": "Proses Ferdinand sebagai tersangka yang dapat menjadi saksi pelaku bekerja sama; sita memo asli dari arsip direksi; periksa Rudy sebagai tersangka berdasarkan memo, aliran dana, dan keterangan direksi lain.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 1,
+       "threat": 5,
+       "flags": [
+        "b_memo_rudy",
+        "ferdinand_jc"
+       ],
+       "outcome": "Memo asli ditemukan di brankas sekretariat direksi, lengkap dengan nomor agenda. Rudy datang ke pemeriksaan dengan senyum, lalu pulang dengan rompi tahanan.",
+       "why": "Pejabat yang tidak menandatangani dokumen tetap dapat dimintai pertanggungjawaban bila terbukti menggerakkan, menyuruh, atau turut serta dalam tindak pidana."
+      },
+      {
+       "label": "Terima salinan memo dan periksa Rudy sebagai saksi dulu.",
+       "points": 5,
+       "flags": [
+        "b_memo_rudy"
+       ],
+       "outcome": "Rudy memberi keterangan sebagai saksi selama tiga jam dan menyebut memo itu \"arahan kebijakan umum\". Malamnya, arsip direksi direnovasi.",
+       "why": "Salinan dokumen perlu dikuatkan dengan aslinya. Pemeriksaan sebagai saksi tanpa mengamankan bukti dapat membuka peluang penghilangan dokumen."
+      },
+      {
+       "label": "Ferdinand mencari kambing hitam. Abaikan memo itu dan tuntut dia sebagai pelaku tunggal.",
+       "points": 1,
+       "integrity": -2,
+       "outcome": "Ferdinand divonis berat. Ia berhenti bicara sejak hari itu. Di seberang jalan, Rudy Atmaja dilantik menjadi komisaris di BUMD lain.",
+       "why": "Mengabaikan bukti tentang pelaku lain hanya karena diserahkan tersangka membuat pelaku utama lolos."
+      }
+     ]
+    }
+   ],
+   "place": "Kejati Nusa Karya · Ruang Pemeriksaan",
+   "time": "Tahun 6 · Bulan ke-8",
+   "bg": "office",
+   "focus": "Saksi pelaku yang bekerja sama dan pembuktian peran pejabat yang tidak menandatangani apa pun.",
+   "caseNote": "Ferdinand bersedia bicara. Ia menyebut tekanan dari Komisaris Utama Rudy Atmaja, adik Gubernur, yang menentukan mitra penyalur dan mengawasi aliran dana.",
+   "echelon": "Asisten Pidana Khusus · Jaksa Madya · Kejati Nusa Karya",
+   "next": 3105
+  },
+  {
+   "id": 3105,
+   "title": "Nama yang Dipulihkan",
+   "act": 10,
+   "saga": 3,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Pasar Kembang tidak banyak berubah. Timbangan di setiap lapak bertempel stiker \"Sudah Ditera\". Bu Mirah lebih bungkuk, tetapi suaranya masih bisa menghentikan anak-anak berlari di lorong."
+    },
+    {
+     "who": "mirah",
+     "text": "Nak Jaksa! Sudah jadi orang penting, katanya. Tapi masih ke pasar. Itu baru penting."
+    },
+    {
+     "who": "mirah",
+     "text": "Cucu saya mau kredit motor, ditolak karena nama Nenek masuk daftar hitam bank. Gara-gara utang yang Nenek tidak pernah buat."
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu sudah mengirim surat kepada Bank Karya dan otoritas jasa keuangan dengan lampiran putusan. Tetapi surat dan kenyataan sering berjalan dengan kecepatan berbeda.",
+     "if": {
+      "all": [
+       "debitur_korban"
+      ]
+     }
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana kamu memastikan korban benar-benar pulih?",
+     "options": [
+      {
+       "label": "Pastikan putusan memerintahkan kredit fiktif dihapus dan catatan kredit korban dibersihkan; kawal pelaksanaannya dengan bank dan otoritas, termasuk saluran pengaduan bagi korban yang belum tercatat.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 2,
+       "flags": [
+        "korban_dipulihkan"
+       ],
+       "outcome": "Enam minggu kemudian, cucu Bu Mirah mengirim foto motor bekasnya. Di jok belakang, Bu Mirah duduk menyamping dengan kantong cabai.",
+       "why": "Pemulihan korban termasuk pemulihan hak-hak yang terdampak kejahatan. Pelaksanaan putusan perlu dikawal agar benar-benar dirasakan korban."
+      },
+      {
+       "label": "Kirim salinan putusan kepada bank dan biarkan bank memprosesnya.",
+       "points": 5,
+       "flags": [
+        "korban_dipulihkan"
+       ],
+       "outcome": "Bank memproses pelan-pelan. Sebagian korban baru pulih setahun kemudian; sebagian lagi menyerah mengurusnya.",
+       "why": "Pelaksanaan putusan yang menyangkut ribuan korban memerlukan pengawalan aktif agar tidak berhenti di atas kertas."
+      }
+     ]
+    },
+    {
+     "prompt": "Endah memanggilmu ke ruangannya sore itu.",
+     "options": [
+      {
+       "label": "Laporkan semua temuan, termasuk folder KNP-SEA, Meridian Analytics, dan pola Jaringan Tunas, lengkap dengan catatan apa yang belum terbukti.",
+       "points": 10,
+       "integrity": 1,
+       "leadership": 1,
+       "flags": [
+        "endah_dipercaya"
+       ],
+       "outcome": "Endah membaca diam-diam. Lalu ia menulis satu kata di sampul map dengan pena, dan menunjukkannya kepadamu: \"KNP = Kanopi?\" Ia merobek kertas itu dan memasukkannya ke penghancur.",
+       "why": "Pelaporan berjenjang yang jujur, termasuk tentang apa yang belum terbukti, membantu pimpinan mengambil keputusan yang tepat."
+      },
+      {
+       "label": "Laporkan hasil perkara saja. Dugaan soal Meridian belum matang.",
+       "points": 5,
+       "outcome": "Endah mengangguk. \"Bagus. Selesai.\" Tetapi ia menatapmu sedikit terlalu lama, seperti menunggu kalimat lain.",
+       "why": "Memilah informasi yang belum matang itu wajar, tetapi pimpinan perlu tahu arah dugaan yang sedang berkembang."
+      }
+     ]
+    }
+   ],
+   "place": "Pasar Kembang · Waringin",
+   "time": "Tahun 6 · Bulan ke-11",
+   "bg": "market",
+   "focus": "Pemulihan korban dan aset dalam perkara korupsi berbasis data.",
+   "caseNote": "Putusan perkara Bank Karya menyatakan ribuan kredit fiktif. Korban pencurian identitas perlu nama mereka dibersihkan dari catatan kredit, dan aset yang disita dikembalikan ke kas daerah.",
+   "echelon": "Asisten Pidana Khusus · Jaksa Madya · Kejati Nusa Karya",
+   "next": 3201
+  },
+  {
+   "id": 3201,
+   "title": "Lembah Hijau",
+   "act": 11,
+   "saga": 3,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Lapangan bola itu kini lautan terpal biru dan lumpur. Bau pakaian basah, asap kayu, dan obat antiseptik. Anak-anak batuk bersahutan seperti paduan suara yang salah nada."
+    },
+    {
+     "who": "tiara",
+     "text": "Tiara, relawan. Saya foto setiap truk yang masuk. Dua puluh tiga hari, Pak. Tidak satu pun truk tenda. Yang datang cuma spanduk Yayasan Kasih Bunda, dua kali, waktu ada kamera."
+    },
+    {
+     "who": "narrator",
+     "text": "Di tenda medis darurat, seorang ibu duduk memeluk selimut kosong. Petugas kesehatan berbisik: tujuh anak meninggal karena radang paru di posko ini."
+    },
+    {
+     "who": "nadia",
+     "text": "Kita bertemu lagi. Saya sekarang di media nasional. Saya sudah dua minggu di sini. Semua orang tahu tendanya tidak datang. Tidak ada yang tahu ke mana tendanya pergi."
+    },
+    {
+     "who": "melinda",
+     "text": "(di layar ponsel Nadia, konferensi pers) Yayasan kami sudah menyalurkan seribu dua ratus tenda. Mungkin ada kendala distribusi di lapangan. Kami terus memantau dengan cinta."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa langkah pertamamu di Lembah Hijau?",
+     "options": [
+      {
+       "label": "Amankan dokumen pengadaan dan tanda terima, minta foto-foto Tiara secara sah dengan metadata utuh, dan koordinasikan agar penyelidikan tidak menghambat distribusi bantuan darurat.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 2,
+       "flags": [
+        "b_foto_tiara",
+        "bencana_disidik"
+       ],
+       "outcome": "Tiara menyerahkan kartu memori kameranya dengan berita acara. Kamu juga meminta Pemda segera mendatangkan tenda dari stok darurat provinsi, dan untuk sekali itu, birokrasi bergerak cepat.",
+       "why": "Penegakan hukum dalam bencana harus cepat tanpa menghambat penyelamatan korban. Bukti digital dengan metadata asli sangat bernilai untuk membuktikan waktu dan tempat."
+      },
+      {
+       "label": "Fokus membantu pengungsi dulu. Penyelidikan bisa menunggu setelah masa darurat.",
+       "points": 5,
+       "leadership": 1,
+       "flags": [
+        "b_foto_tiara"
+       ],
+       "outcome": "Kamu membantu mendirikan tenda darurat dari Kejati. Sementara itu, di Bandar Karya, mesin penghancur kertas di sebuah kantor yayasan bekerja lembur.",
+       "why": "Empati penting, tetapi dokumen pengadaan rawan dihilangkan. Pengamanan bukti dapat berjalan bersamaan dengan bantuan kemanusiaan."
+      },
+      {
+       "label": "Gelar konferensi pers di posko dan umumkan bahwa korupsi dana bencana akan dituntut hukuman mati.",
+       "points": 2,
+       "threat": 5,
+       "outcome": "Kerumunan bersorak. Video itu viral. Tiga hari kemudian, pengacara yayasan mengutip pernyataanmu sebagai bukti bahwa jaksa sudah menghakimi sebelum menyelidiki.",
+       "why": "Penegak hukum tidak menjanjikan jenis pidana sebelum perkara diperiksa. Pernyataan prematur merusak asas praduga tak bersalah."
+      }
+     ]
+    },
+    {
+     "prompt": "Sebelum kamu pergi, Tiara berbisik: sejak kemarin dua lelaki berompi oranye yayasan terus mengamati tendanya.",
+     "options": [
+      {
+       "label": "Catat ciri mereka, tinggalkan nomormu, dan minta Tiara langsung menelepon bila didekati; beri tahu polsek setempat.",
+       "points": 10,
+       "integrity": 1,
+       "leadership": 1,
+       "next": 3251,
+       "outcome": "Tiara menyimpan nomormu di bawah nama \"Om Sayur\", supaya tidak ada yang curiga. Kamu kembali ke mobil dengan perasaan tidak enak.",
+       "why": "Saksi yang menyerahkan bukti penting perlu diperhatikan keselamatannya sejak awal, bukan setelah ada ancaman."
+      },
+      {
+       "label": "Bilang kepada Tiara bahwa rompi oranye itu mungkin memang relawan yayasan. Jangan berprasangka.",
+       "points": 4,
+       "outcome": "Tiara mengangguk ragu. Malam itu, dua lelaki berompi oranye mendatangi tendanya.",
+       "why": "Mengabaikan tanda-tanda intimidasi terhadap saksi dapat berujung pada ancaman yang lebih serius."
+      }
+     ]
+    }
+   ],
+   "place": "Kabupaten Lembah Hijau · Posko Pengungsian Lapangan Bola",
+   "time": "Tahun 7 · Bulan ke-2",
+   "bg": "crisis",
+   "focus": "Pengamanan bukti dalam situasi bencana tanpa mengganggu penanganan darurat.",
+   "caseNote": "Banjir bandang dan longsor menewaskan 140 orang. Dana tanggap darurat Rp180 miliar disalurkan untuk tenda dan logistik, sebagian melalui Yayasan Kasih Bunda Nusantara. Tiga minggu kemudian, pengungsi masih tidur di bawah terpal.",
+   "echelon": "Asisten Pidana Khusus · Jaksa Utama Pratama · Kejati Nusa Karya",
+   "next": 3202
+  },
+  {
+   "id": 3202,
+   "title": "Truk yang Tak Pernah Berangkat",
+   "act": 11,
+   "saga": 3,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Gudang Sungai Lima berbau karet dan kardus lembap. Penyidik membuka pintu gudang ketiga. Tumpukan tenda pleton masih terbungkus plastik, labelnya dicopot setengah."
+    },
+    {
+     "who": "agus",
+     "text": "Saya tanda tangan tanda terima di kantor provinsi, Pak. Mereka bilang truk sudah berangkat. Saya percaya. Waktu itu saya sedang menggali jenazah dengan tangan."
+    },
+    {
+     "who": "maya",
+     "text": "Tanda terima bertanggal hari keempat. Data GPS truk pengangkut yang kami minta dari perusahaan ekspedisi: hari keempat sampai ketiga belas, truk-truk itu tidak pernah keluar dari Bandar Karya. Jalan ke Lembah Hijau baru dibuka hari ketiga belas."
+    },
+    {
+     "who": "narrator",
+     "text": "Di lantai gudang, kardus berisi stiker baru: \"Tenda Perkemahan Premium. Cocok untuk Outbound Perusahaan.\" Di sebelahnya, faktur penjualan ke sebuah resor di pegunungan."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa simpulanmu dan langkah berikutnya?",
+     "options": [
+      {
+       "label": "Tanda terima itu fiktif: barang tidak pernah dikirim dan sebagian dijual kembali. Sita tenda dan faktur, tetapkan penyedia sebagai tersangka, dan nilai peran Agus berdasarkan bukti, bukan tanda tangannya saja.",
+       "points": 10,
+       "integrity": 2,
+       "threat": 5,
+       "flags": [
+        "b_truk_gps",
+        "b_tenda_dijual",
+        "gudang_disita"
+       ],
+       "outcome": "Tenda-tenda itu disita lalu, atas penetapan pengadilan, segera dimanfaatkan untuk pengungsi yang masih bertahan. Penyediannya ternyata CV Tunas Logistik.",
+       "why": "Benda sitaan yang dibutuhkan untuk kepentingan mendesak dapat dimanfaatkan berdasarkan ketentuan dan penetapan yang berwenang. Bukti independen seperti GPS menguji kebenaran dokumen."
+      },
+      {
+       "label": "Agus yang menandatangani. Tetapkan dia tersangka utama.",
+       "points": 5,
+       "flags": [
+        "b_truk_gps"
+       ],
+       "outcome": "Agus ditahan. Ia menangis di ruang pemeriksaan, masih dengan lumpur kering di sela kukunya.",
+       "why": "Penanda tangan dokumen fiktif dapat bertanggung jawab, tetapi bukti juga harus diarahkan kepada pihak yang merancang dan menikmati hasilnya."
+      },
+      {
+       "label": "Gudang ini milik swasta. Tunggu laporan audit BPK sebelum bertindak.",
+       "points": 2,
+       "integrity": -1,
+       "outcome": "Ketika laporan audit terbit empat bulan kemudian, gudang Sungai Lima sudah kosong dan disewa perusahaan lain.",
+       "why": "Audit penting untuk menghitung kerugian, tetapi barang bukti yang terlihat jelas perlu segera diamankan."
+      }
+     ]
+    }
+   ],
+   "place": "Bandar Karya · Kawasan Pergudangan Sungai Lima",
+   "time": "Tahun 7 · Bulan ke-3",
+   "bg": "archive",
+   "focus": "Menguji dokumen serah terima dengan data independen.",
+   "caseNote": "Agus Salimin, Kalak BPBD Lembah Hijau, menandatangani tanda terima 1.200 tenda pada hari ke-4 bencana. Jalan ke Lembah Hijau saat itu terputus longsor selama sembilan hari.",
+   "puzzle": "Bagaimana 1.200 tenda tiba di lembah yang jalannya tertutup longsor?",
+   "echelon": "Asisten Pidana Khusus · Jaksa Utama Pratama · Kejati Nusa Karya",
+   "next": 3203
+  },
+  {
+   "id": 3203,
+   "title": "Rompi Oranye yang Tak Pernah Kotor",
+   "act": 11,
+   "saga": 3,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Pendopo rumah dinas gubernur berlantai marmer dingin dengan gamelan yang tidak pernah dimainkan. Ny. Melinda duduk dengan kebaya hijau dan rompi oranye yayasan yang tersampir di bahu, sangat bersih."
+    },
+    {
+     "who": "melinda",
+     "text": "Saya ketua kehormatan, Pak. Saya tidak mengurus pengadaan. Saya mengurus doa dan semangat. Pengadaan diurus bendahara dan mitra profesional kami."
+    },
+    {
+     "who": "gubernur",
+     "text": "Pak Aspidsus. Surya Atmaja. Saya hanya ingin menyampaikan, proses hukum silakan berjalan. Tapi jangan sampai menghambat pemulihan bencana. Investor sedang menilai stabilitas kita. Saya sudah bicara dengan Kajati, tentu."
+    },
+    {
+     "who": "narrator",
+     "text": "Ia menyebut \"Kajati\" seolah Endah adalah stafnya. Di dinding, foto Gubernur bersalaman dengan seorang lelaki berkemeja batik. Baskara Wiratama."
+    },
+    {
+     "who": "endah",
+     "text": "(pesan singkat) Gubernur menelepon saya. Saya bilang perkara berjalan sesuai bukti. Kamu jalan terus. Saya di belakangmu."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana kamu memeriksa Ny. Melinda?",
+     "options": [
+      {
+       "label": "Periksa sebagai saksi secara resmi di kantor Kejati, bukan di pendopo; tanyakan fakta penunjukan mitra, rekening yayasan, dan hubungan dengan CV Tunas Logistik.",
+       "points": 10,
+       "integrity": 2,
+       "flags": [
+        "b_yayasan_tunas",
+        "melinda_diperiksa"
+       ],
+       "outcome": "Ny. Melinda datang ke Kejati dengan rombongan, lalu masuk ruang pemeriksaan sendirian. Ketika ditanya siapa yang memilih CV Tunas Logistik, ia menjawab, \"Teman suami saya merekomendasikan. Pak Wibisono, notaris.\"",
+       "why": "Saksi diperiksa sesuai prosedur dan di tempat yang menjamin kemandirian pemeriksaan. Kedudukan sosial tidak mengubah kewajiban memberi keterangan."
+      },
+      {
+       "label": "Periksa di pendopo sesuai permintaan protokol Gubernur, supaya cepat dan tidak gaduh.",
+       "points": 4,
+       "leadership": 1,
+       "outcome": "Pemeriksaan berlangsung sambil makan siang. Ny. Melinda menjawab setiap pertanyaan dengan senyum dan kalimat yang sudah disiapkan ajudannya.",
+       "why": "Pemeriksaan di tempat yang dikendalikan pihak berpengaruh dapat mengurangi kemandirian keterangan saksi."
+      },
+      {
+       "label": "Gubernur benar soal stabilitas. Hentikan penyelidikan sampai pemulihan bencana selesai.",
+       "points": 0,
+       "integrity": -10,
+       "end": "tenda_kosong",
+       "outcome": "Penyelidikan dihentikan \"sementara\". Sementara itu menjadi selamanya. Tujuh anak di posko Lembah Hijau tidak pernah mendapatkan namanya di berkas siapa pun.",
+       "why": "Menghentikan perkara karena tekanan politik melanggar independensi kejaksaan dan mengkhianati korban."
+      }
+     ]
+    }
+   ],
+   "place": "Rumah Dinas Gubernur · Pendopo",
+   "time": "Tahun 7 · Bulan ke-4",
+   "bg": "palace",
+   "focus": "Memeriksa pihak berpengaruh sebagai saksi, tekanan politik, dan independensi.",
+   "caseNote": "Yayasan Kasih Bunda Nusantara ditunjuk melalui keputusan Gubernur sebagai mitra penyalur. Pengadaannya dikerjakan CV Tunas Logistik. Ketua yayasan, Ny. Melinda Atmaja, dipanggil sebagai saksi.",
+   "echelon": "Asisten Pidana Khusus · Jaksa Utama Pratama · Kejati Nusa Karya",
+   "next": 3204
+  },
+  {
+   "id": 3251,
+   "title": "Ancaman di Posko",
+   "act": 11,
+   "saga": 3,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Tiara menelepon pukul sepuluh malam dengan suara berbisik. Dua lelaki berompi oranye mendatangi tendanya, merampas ponselnya, dan berkata ia \"tidak lagi diterima sebagai relawan\"."
+    },
+    {
+     "who": "tiara",
+     "text": "Mereka bilang tahu alamat ibu saya di kota. Pak, saya tidak takut untuk diri saya. Tapi ibu saya tinggal sendirian."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa yang kamu lakukan?",
+     "options": [
+      {
+       "label": "Minta kepolisian setempat mengamankan Tiara dan ibunya malam ini, bantu ajukan perlindungan ke LPSK, dan laporkan pengancaman sebagai tindak pidana tersendiri.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 1,
+       "flags": [
+        "tiara_dilindungi"
+       ],
+       "outcome": "Patroli polisi tiba sebelum tengah malam. Seminggu kemudian, LPSK menempatkan Tiara dan ibunya di rumah aman. Dua lelaki berompi oranye ditangkap di warung kopi dekat posko.",
+       "why": "Saksi dan pelapor yang terancam berhak atas perlindungan. Pengancaman terhadap saksi dapat dipidana tersendiri."
+      },
+      {
+       "label": "Sarankan Tiara pulang ke kota dan berhenti menjadi relawan sementara.",
+       "points": 4,
+       "outcome": "Tiara pulang. Posko kehilangan satu-satunya relawan yang mencatat segalanya. Foto-foto berikutnya tidak pernah ada.",
+       "why": "Saran untuk menghindar tidak menggantikan perlindungan resmi bagi saksi yang terancam."
+      }
+     ]
+    }
+   ],
+   "branch": true,
+   "after": 3201,
+   "next": 3202,
+   "place": "Posko Pengungsian Lembah Hijau",
+   "time": "Tahun 7 · Bulan ke-2 · Malam",
+   "bg": "crisis",
+   "focus": "Perlindungan saksi dan pelapor dalam situasi rentan.",
+   "caseNote": "Setelah menyerahkan kartu memori, Tiara diancam dua lelaki yang mengaku relawan yayasan. Ponselnya dirampas, tetapi salinan foto sudah ada di penyidik.",
+   "echelon": "Asisten Pidana Khusus · Jaksa Utama Pratama · Kejati Nusa Karya"
+  },
+  {
+   "id": 3204,
+   "title": "Tuntutan yang Diteriakkan",
+   "act": 11,
+   "saga": 3,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Di luar gedung pengadilan, spanduk-spanduk merah: \"HUKUM MATI KORUPTOR BENCANA!\" Di dalam, Direktur CV Tunas Logistik dan bendahara Yayasan Kasih Bunda duduk berdampingan, tanpa sekali pun saling memandang."
+    },
+    {
+     "who": "narrator",
+     "text": "Anggota DPRD menelepon. Tokoh agama menelepon. Grup percakapan keluarga mengirim video massa. Semua orang punya jawaban untuk pertanyaan yang belum kamu ajukan."
+    },
+    {
+     "who": "maya",
+     "text": "Pak, kerugian negara Rp112 miliar. Tujuh anak meninggal di posko. Publik ingin darah. Tapi pasal korupsi dalam KUHP baru tidak mencantumkan pidana mati, dan ancaman \"keadaan tertentu\" di UU Tipikor masih diperdebatkan setelah KUHP baru berlaku."
+    },
+    {
+     "who": "endah",
+     "text": "Ingat, {nama}. Jaksa yang menuntut untuk tepuk tangan suatu hari akan menuntut untuk ditelepon."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa yang kamu tuntut?",
+     "options": [
+      {
+       "label": "Pidana penjara yang berat sesuai ancaman yang jelas berlaku, denda, uang pengganti, perampasan aset, dan pemulihan bagi korban; nyatakan di persidangan bahwa penuntut umum terikat asas legalitas.",
+       "points": 10,
+       "integrity": 3,
+       "leadership": 2,
+       "flags": [
+        "tuntutan_berat_sah",
+        "restitusi_bencana"
+       ],
+       "if": {
+        "all": [
+         "b_tenda_dijual"
+        ]
+       },
+       "outcome": "Ruang sidang hening ketika kamu membacakan alasan mengapa tuntutanmu bukan pidana mati. Lalu majelis menjatuhkan pidana berat sesuai tuntutanmu. Di luar, sebagian massa mengecammu. Sebagian lagi, para orang tua dari Lembah Hijau, menunggu untuk menyalamimu.",
+       "why": "Asas legalitas mengikat penuntut umum: hanya pidana yang diancamkan undang-undang yang boleh dituntut. Bila undang-undang berubah, berlaku aturan yang paling menguntungkan terdakwa. Pemulihan kerugian dan korban tetap dapat dituntut maksimal."
+      },
+      {
+       "label": "Tuntut pidana mati. Keadaan bencana nasional cukup menjadi dasarnya, dan publik mendukung.",
+       "points": 3,
+       "threat": 5,
+       "flags": [
+        "tuntutan_mati"
+       ],
+       "outcome": "Tuntutanmu menjadi berita utama nasional. Majelis menolaknya dengan pertimbangan panjang tentang asas legalitas. Putusan banding menggunakan pertimbangan yang sama, kali ini sambil menegur penuntut umum.",
+       "why": "Penuntut umum tidak boleh menuntut pidana yang dasar hukumnya tidak pasti demi tekanan publik. Tuntutan yang tidak berdasar mudah ditolak dan melemahkan wibawa penuntutan."
+      },
+      {
+       "label": "Tuntut ringan saja karena terdakwa kooperatif dan sudah mengembalikan sebagian uang.",
+       "points": 2,
+       "integrity": -1,
+       "outcome": "Terdakwa divonis lima tahun. Orang tua dari Lembah Hijau meninggalkan ruang sidang sebelum putusan selesai dibacakan.",
+       "why": "Pengembalian kerugian dapat dipertimbangkan, tetapi tidak menghapus pidana dan tidak boleh membuat tuntutan tidak sebanding dengan akibat perbuatan."
+      }
+     ]
+    }
+   ],
+   "place": "Pengadilan Tipikor Bandar Karya",
+   "time": "Tahun 7 · Bulan ke-9",
+   "bg": "court",
+   "focus": "Asas legalitas, perubahan undang-undang yang menguntungkan terdakwa, dan pemulihan bagi korban.",
+   "caseNote": "Massa dan sebagian anggota DPRD menuntut pidana mati bagi pelaku korupsi dana bencana. Rumusan korupsi dalam KUHP baru tidak memuat pidana mati, dan status ancaman pidana mati \"keadaan tertentu\" dalam UU Tipikor diperdebatkan. Penuntut umum hanya menuntut pidana yang jelas diancamkan undang-undang.",
+   "puzzle": "Apa tuntutan yang paling berat sekaligus sah?",
+   "echelon": "Asisten Pidana Khusus · Jaksa Utama Pratama · Kejati Nusa Karya",
+   "next": 3205
+  },
+  {
+   "id": 3205,
+   "title": "Kunci Kotak Deposit",
+   "act": 11,
+   "saga": 3,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Lampu ruang Kajati sudah setengah dimatikan. Endah berdiri di depan jendela, melihat kota yang lampunya berkedip seperti papan sirkuit raksasa."
+    },
+    {
+     "who": "endah",
+     "text": "Wakajati. Selamat. SK-nya baru turun sore ini. Saya yang mengusulkan, dan saya tidak menyesal."
+    },
+    {
+     "who": "endah",
+     "text": "Lusa saya terbang ke ibu kota. Saya akan memberi keterangan di Gedung Bundar tentang Gubernur, Bank Karya, Lembah Hijau, dan semua benang yang bermuara ke Jaringan Tunas. Saya punya bukti yang tidak ada di berkas mana pun."
+    },
+    {
+     "who": "narrator",
+     "text": "Ia meletakkan kunci kecil di telapak tanganmu. Kunci kotak deposit, dengan nomor yang diukir tangan."
+    },
+    {
+     "who": "endah",
+     "text": "Kalau saya kenapa-kenapa, buka kotak itu. Jangan sebelumnya. Dan jangan bilang siapa pun. Termasuk Dimas."
+    },
+    {
+     "who": "narrator",
+     "text": "\"Termasuk Dimas.\" Kalimat itu menggantung lebih lama dari yang lain."
+    },
+    {
+     "who": "narrator",
+     "text": "Pulang malam itu, di bawah pintu rumah dinasmu, amplop bercap merpati. Satu baris."
+    },
+    {
+     "who": "merpati",
+     "text": "\"Jangan biarkan dia naik mobil itu.\""
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa yang kamu lakukan dengan peringatan Merpati?",
+     "options": [
+      {
+       "label": "Sampaikan peringatan itu kepada Endah malam ini juga, dan usulkan pengamanan perjalanan resmi melalui kepolisian dan pengamanan internal.",
+       "points": 10,
+       "integrity": 1,
+       "leadership": 2,
+       "flags": [
+        "peringatan_diteruskan"
+       ],
+       "outcome": "Endah membaca foto surat itu di ponselnya. \"Saya sudah menerima yang sama tadi siang. Pengamanan sudah diatur, rutenya diubah.\" Ia diam sebentar. \"Terima kasih sudah memberi tahu. Itu lebih dari yang saya lakukan di usiamu.\"",
+       "why": "Informasi ancaman terhadap pejabat harus segera diteruskan dan ditindaklanjuti dengan langkah pengamanan resmi."
+      },
+      {
+       "label": "Simpan saja. Merpati selalu bicara dalam teka-teki, dan Endah pasti sudah tahu.",
+       "points": 3,
+       "outcome": "Kamu meletakkan surat itu di laci, di atas surat-surat merpati sebelumnya. Kamu tidur gelisah dan bermimpi tentang mobil hitam yang tidak berhenti.",
+       "why": "Peringatan ancaman, sekalipun samar, sebaiknya diteruskan kepada pihak yang terancam dan aparat pengamanan."
+      }
+     ]
+    }
+   ],
+   "place": "Kejati Nusa Karya · Ruang Kepala Kejaksaan Tinggi",
+   "time": "Tahun 7 · Bulan ke-11 · 21.00",
+   "bg": "hq",
+   "focus": "Kesaksian pejabat dalam perkara besar dan kesinambungan kepemimpinan.",
+   "caseNote": "Endah berencana memberikan keterangan di Kejaksaan Agung tentang Gubernur Surya Atmaja dan Jaringan Tunas. Kamu dilantik menjadi Wakil Kepala Kejaksaan Tinggi.",
+   "echelon": "Asisten Pidana Khusus · Jaksa Utama Pratama · Kejati Nusa Karya",
+   "next": 3301
+  },
+  {
+   "id": 3301,
+   "title": "Simpang Lima, Pukul 05.47",
+   "act": 12,
+   "saga": 3,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Ledakan itu terdengar sampai lantai tujuh rumah dinasmu. Kaca jendela bergetar. Dua menit kemudian, ponselmu tidak berhenti berbunyi."
+    },
+    {
+     "who": "narrator",
+     "text": "Simpang Lima berasap. Bangkai mobil dinas hitam terbalik di depan patung pahlawan, apinya sudah padam tetapi panasnya masih terasa dari balik garis polisi. Bau besi terbakar dan sesuatu yang tidak ingin kamu namai."
+    },
+    {
+     "who": "maya",
+     "text": "Pak... Bu Kajati dan sopirnya. Tim gegana sudah di lokasi. Rutenya sudah diubah, Pak. Rute yang baru hanya diketahui segelintir orang."
+    },
+    {
+     "who": "sari",
+     "text": "(menangis) Saya mau ke sana. Saya mau lihat sendiri."
+    },
+    {
+     "who": "narrator",
+     "text": "Ponselmu bergetar lagi. Dimas, dari ibu kota. Pukul 05.51. Berita belum ada di televisi mana pun."
+    },
+    {
+     "who": "dimas",
+     "text": "Kamu baik-baik saja? Saya... saya dengar ada ledakan. Endah? Ya Tuhan. Ya Tuhan."
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu tidak sempat bertanya bagaimana Dimas sudah mendengar. Telepon dari Kejaksaan Agung masuk: kamu ditetapkan sebagai Pelaksana Tugas Kepala Kejaksaan Tinggi, berlaku saat itu juga."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa perintah pertamamu sebagai Plt. Kajati?",
+     "options": [
+      {
+       "label": "Koordinasikan dengan Polda dan tim gegana; amankan gedung Kejati, ruang kerja dan berkas Endah, serta semua saksi perkara Tunas; sampaikan pernyataan singkat tanpa menuduh siapa pun.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 4,
+       "flags": [
+        "krisis_terkendali"
+       ],
+       "outcome": "Ruang kerja Endah disegel sebelum pukul tujuh. Ferdinand, Tiara, dan saksi lain dipindahkan ke rumah aman. Pernyataanmu di depan kamera hanya empat kalimat, dan tidak satu pun menyebut nama kelompok mana pun.",
+       "why": "Dalam krisis, pimpinan memastikan keselamatan, keberlanjutan perkara, dan pengamanan bukti. Penyidikan peristiwa ledakan adalah kewenangan kepolisian; kejaksaan berkoordinasi dan mengawal prapenuntutan."
+      },
+      {
+       "label": "Umumkan bahwa serangan ini balasan atas perkara korupsi Gubernur. Publik harus tahu siapa yang diuntungkan.",
+       "points": 5,
+       "leadership": 2,
+       "threat": 5,
+       "outcome": "Pernyataanmu disiarkan berulang-ulang. Gubernur mengumumkan akan menggugatmu, dan perhatian publik beralih dari bom ke pertengkaran kalian berdua.",
+       "why": "Menuduh pihak tertentu tanpa bukti dalam situasi krisis dapat mengganggu penyidikan dan membuka gugatan terhadap lembaga."
+      },
+      {
+       "label": "Tunggu instruksi Jakarta sebelum melakukan apa pun.",
+       "points": 2,
+       "integrity": -1,
+       "outcome": "Instruksi datang empat jam kemudian. Saat itu, seseorang sudah masuk ke ruang kerja Endah \"untuk mengambil barang pribadi\".",
+       "why": "Pelaksana tugas memegang kewenangan memimpin. Menunggu terlalu lama dalam krisis membuka celah hilangnya bukti."
+      }
+     ]
+    }
+   ],
+   "place": "Bundaran Simpang Lima · Bandar Karya",
+   "time": "Tahun 7 · Bulan ke-11 · 05.47",
+   "bg": "crisis",
+   "focus": "Kepemimpinan dalam krisis: pengamanan lembaga, saksi, dan bukti, tanpa menyimpulkan terlalu cepat.",
+   "caseNote": "Mobil dinas Kajati meledak di Simpang Lima dalam perjalanan ke bandara. Endah Larasati dinyatakan meninggal bersama sopirnya. Sebagai Wakajati, kamu menjadi Pelaksana Tugas Kepala Kejati.",
+   "echelon": "Wakil Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya",
+   "next": 3302
+  },
+  {
+   "id": 3302,
+   "title": "Surat Pengakuan",
+   "act": 12,
+   "saga": 3,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Surat pengakuan itu diketik rapi, satu spasi, dengan logo tangan terkepal yang tampak digambar terburu-buru. Dikirim ke tiga media sekaligus, dua jam setelah ledakan."
+    },
+    {
+     "who": "narrator",
+     "text": "Di layar, foto tiga mahasiswa yang ditangkap. Fikri di tengah, dengan kaus bertuliskan \"Tenda untuk Lembah Hijau\"."
+    },
+    {
+     "who": "narrator",
+     "text": "Laporan laboratorium forensik datang belakangan. Bahan peledak jenis emulsi, bukan rakitan pupuk. Di serpihan pembungkusnya, kode batch tercetak samar: SBP-2207-K."
+    },
+    {
+     "who": "maya",
+     "text": "SBP. Sela Bahan Peledak. Kontraktor peledakan untuk tambang-tambang di sekitar kawasan PT Sela Nikel Perkasa. Bahan peledak tambang dicatat ketat per batch. Mahasiswa tidak punya akses ke gudangnya."
+    },
+    {
+     "who": "narrator",
+     "text": "Tanjung Sela. Sungai merah. Smelter. Benang yang kamu tinggalkan dua tahun lalu ternyata tidak pernah putus."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana kamu menyikapi temuan kode batch?",
+     "options": [
+      {
+       "label": "Minta penyidik menelusuri catatan keluar-masuk batch SBP-2207-K di gudang kontraktor dan siapa yang memiliki akses; catat bahwa temuan ini bertentangan dengan dugaan terhadap mahasiswa.",
+       "points": 10,
+       "integrity": 2,
+       "threat": 5,
+       "flags": [
+        "b_bahan_peledak",
+        "batch_ditelusuri"
+       ],
+       "outcome": "Catatan gudang menunjukkan batch itu \"dimusnahkan\" tiga bulan lalu, ditandatangani juru ledak yang dipecat seminggu kemudian. Namanya Galang Prakoso.",
+       "why": "Bukti ilmiah seperti kode batch dapat menguji atau membantah dugaan awal. Penuntut umum perlu memperhatikan bukti yang meringankan maupun memberatkan."
+      },
+      {
+       "label": "Catat temuan itu. Mungkin mahasiswa mendapatkannya dari pasar gelap.",
+       "points": 4,
+       "flags": [
+        "b_bahan_peledak"
+       ],
+       "outcome": "Temuan dicatat sebagai \"asal-usul bahan masih didalami\". Berkas tiga mahasiswa terus disusun.",
+       "why": "Dugaan tanpa dasar bahwa barang diperoleh dari pasar gelap tidak boleh menggantikan penelusuran asal-usul bukti."
+      }
+     ]
+    },
+    {
+     "prompt": "Sari meminta izin ikut membantu tim identifikasi korban di rumah sakit.",
+     "options": [
+      {
+       "label": "Izinkan, dan minta ia mendampingi dr. Yohanes sebagai perwakilan Kejati.",
+       "points": 10,
+       "integrity": 1,
+       "next": 3351,
+       "outcome": "Sari mengangguk, menghapus air mata dengan punggung tangan, lalu mengambil buku catatannya. \"Saya akan mencatat semuanya, Pak. Seperti biasa.\"",
+       "why": "Pendampingan proses identifikasi oleh perwakilan instansi membantu keluarga dan menjaga ketelitian administrasi."
+      },
+      {
+       "label": "Jangan. Sari terlalu dekat dengan Bu Endah. Biarkan tim DVI bekerja.",
+       "points": 5,
+       "outcome": "Sari tidak membantah. Ia hanya duduk di meja barang bukti sepanjang hari, menatap foto Endah di dinding.",
+       "why": "Pertimbangan psikologis wajar, tetapi orang yang mengenal korban kadang menyadari detail yang terlewat."
+      }
+     ]
+    }
+   ],
+   "place": "Polda Nusa Karya · Ruang Gelar Perkara",
+   "time": "Tahun 7 · Bulan ke-11",
+   "bg": "office",
+   "echelon": "Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya",
+   "focus": "Prapenuntutan perkara terorisme dan pengujian bukti ilmiah.",
+   "caseNote": "Kelompok tak dikenal bernama \"Front Pembebasan Lembah\" mengaku bertanggung jawab. Polisi menangkap tiga mahasiswa, termasuk Fikri, koordinator aksi Lembah Hijau. Laboratorium menemukan kode batch pada sisa bahan peledak.",
+   "puzzle": "Dari mana bahan peledaknya berasal?",
+   "next": 3303
+  },
+  {
+   "id": 3351,
+   "title": "Identifikasi",
+   "act": 12,
+   "saga": 3,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Ruang identifikasi dingin dan terang. dr. Yohanes, yang kini bertugas di provinsi, menunjukkan berkas dengan suara yang lebih pelan dari biasanya."
+    },
+    {
+     "who": "forensik",
+     "text": "Identifikasi berdasarkan data gigi, yang termasuk data primer. Rekam medis gigi dikirim oleh praktik dokter gigi Bu Endah. Cocok."
+    },
+    {
+     "who": "sari",
+     "text": "Dok, cincinnya mana? Bu Endah tidak pernah melepas cincin kawinnya. Dua puluh tahun. Bahkan setelah suaminya meninggal."
+    },
+    {
+     "who": "forensik",
+     "text": "Tidak ada cincin di daftar barang korban. Bisa terlempar saat ledakan."
+    },
+    {
+     "who": "narrator",
+     "text": "Sari menelepon praktik dokter gigi Endah. Resepsionis menjawab: dokter giginya pindah ke luar negeri sebulan lalu. Rekam medis dikirim lewat surel oleh \"asisten\" yang namanya tidak dikenal resepsionis."
+    },
+    {
+     "who": "forensik",
+     "text": "Data gigi sah sebagai data primer, Pak. Tapi saya tidak suka kebetulan. Saya akan mencatat keberatan ini."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa yang kamu lakukan?",
+     "options": [
+      {
+       "label": "Minta pemeriksaan DNA pembanding dari kerabat Endah sebagai konfirmasi, dan catat semua kejanggalan secara resmi tanpa mengumumkannya.",
+       "points": 10,
+       "integrity": 2,
+       "flags": [
+        "b_dvi_ragu",
+        "dvi_dicatat"
+       ],
+       "outcome": "Sampel DNA dikirim ke laboratorium pusat. Hasilnya akan memakan waktu berminggu-minggu. Sari menyimpan salinan berkas identifikasi di brankasnya sendiri.",
+       "why": "Identifikasi korban dapat dikonfirmasi dengan beberapa metode. Kejanggalan dicatat resmi agar dapat ditelusuri tanpa menimbulkan spekulasi publik."
+      },
+      {
+       "label": "Data gigi sudah sah. Jangan menambah duka dengan keraguan.",
+       "points": 4,
+       "outcome": "Kamu menandatangani berita acara penerimaan jenazah. Sari menatapmu lama, lalu mengangguk tanpa kata.",
+       "why": "Prosedur yang sah memang cukup secara hukum, tetapi kejanggalan yang nyata layak dicatat dan ditelusuri."
+      }
+     ]
+    }
+   ],
+   "branch": true,
+   "after": 3302,
+   "next": 3303,
+   "place": "RS Bhayangkara · Ruang Identifikasi Korban",
+   "time": "Tahun 7 · Bulan ke-11",
+   "bg": "hospital",
+   "focus": "Identifikasi korban bencana dan kejahatan: data primer dan sekunder.",
+   "caseNote": "Tim identifikasi menyatakan jenazah adalah Endah Larasati berdasarkan data gigi. Sari memperhatikan hal-hal yang tidak ada di laporan.",
+   "echelon": "Wakil Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya"
+  },
+  {
+   "id": 3303,
+   "title": "Kotak Nomor 1147",
+   "act": 12,
+   "saga": 3,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Ruang kotak deposit berbau logam dan sunyi seperti makam. Kotak nomor 1147 berisi tiga benda: USB berbungkus plastik, agenda kecil lama Endah, dan amplop bertuliskan namamu dengan tulisan tangannya."
+    },
+    {
+     "who": "endah",
+     "text": "(surat) \"Kalau kamu membaca ini, saya sudah tidak bisa bersaksi. USB ini berisi buku besar Tunas yang saya kumpulkan tiga tahun. Jangan cari siapa yang membunuh saya. Cari siapa yang diuntungkan. Dan jangan pernah percaya sesuatu sudah selesai hanya karena semua orang mengatakannya.\""
+    },
+    {
+     "who": "narrator",
+     "text": "Agenda lama itu berisi satu halaman yang belum pernah kamu lihat. Tujuh lingkaran tersusun seperti kursi di meja bundar. Satu lingkaran diberi tanda tanya. Di bawahnya: \"Kanopi. Tujuh kursi. Penenun?\""
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana USB itu diperlakukan?",
+     "options": [
+      {
+       "label": "Hubungi penyidik untuk membuka kotak ulang secara resmi dengan berita acara dan saksi bank; serahkan USB untuk pencitraan forensik dan hash; catat surat pribadi Endah sebagai dokumen terpisah.",
+       "points": 10,
+       "integrity": 3,
+       "leadership": 1,
+       "threat": 5,
+       "flags": [
+        "b_usb_endah",
+        "usb_sah"
+       ],
+       "outcome": "Prosesnya memakan dua hari lebih lama. Tetapi ketika buku besar itu dibuka di laboratorium, setiap berkasnya punya hash, setiap langkah punya saksi, dan tidak ada pengacara yang bisa bertanya bagaimana kamu mendapatkannya.",
+       "why": "Bukti yang ditemukan pejabat sendiri harus diserahkan kepada penyidik dengan prosedur sah. Pencitraan forensik dan berita acara memastikan bukti dapat diterima di persidangan."
+      },
+      {
+       "label": "Bawa USB ke kantor dan minta tim TI Kejati menyalinnya malam ini.",
+       "points": 5,
+       "flags": [
+        "b_usb_endah"
+       ],
+       "outcome": "Isinya luar biasa. Tetapi tanpa berita acara pembukaan kotak, buku besar itu akan dipersoalkan di setiap sidang yang memakainya.",
+       "why": "Bukti yang kuat secara isi bisa lemah secara prosedur. Rantai penguasaan sejak ditemukan menentukan nilai pembuktian."
+      },
+      {
+       "label": "Simpan USB itu sendiri. Kamu tidak tahu siapa di kantor yang bisa dipercaya.",
+       "points": 1,
+       "integrity": -3,
+       "flags": [
+        "usb_disembunyikan"
+       ],
+       "outcome": "USB itu tersimpan di saku dalam jasmu, di samping kunci rumah. Setiap kali kamu ingin memakainya, kamu harus menjelaskan dari mana asalnya, dan kamu tidak bisa.",
+       "why": "Menyimpan bukti secara pribadi di luar prosedur menghilangkan nilai pembuktian dan dapat dianggap menghalangi penyidikan."
+      }
+     ]
+    }
+   ],
+   "place": "Bank Pemerintah Cabang Bandar Karya · Ruang Kotak Deposit",
+   "time": "Tahun 7 · Bulan ke-12",
+   "bg": "archive",
+   "focus": "Bukti yang ditemukan pejabat sendiri: penyerahan kepada penyidik, autentikasi, dan rantai penguasaan.",
+   "caseNote": "Kotak deposit Endah berisi USB buku besar Jaringan Tunas dan sepucuk surat untukmu. Bukti itu hanya bernilai bila diperoleh dan ditangani sesuai prosedur.",
+   "echelon": "Wakil Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya",
+   "next": 3304
+  },
+  {
+   "id": 3304,
+   "title": "Tiga Pemuda",
+   "act": 12,
+   "saga": 3,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Berkas itu tebal dan rapi. Terlalu rapi untuk perkara yang dikerjakan dalam tiga minggu. Pengakuan Fikri ditandatangani pukul 03.40 pagi, setelah pemeriksaan sembilan belas jam."
+    },
+    {
+     "who": "fikri",
+     "text": "(dalam rekaman pemeriksaan) Saya demo soal tenda, Pak. Kenapa saya yang meledakkan orang yang menuntut koruptor tenda?"
+    },
+    {
+     "who": "narrator",
+     "text": "Penasihat hukum Fikri menyerahkan salinan rekaman CCTV warung di seberang kos. Penggeledahan dimulai pukul 10.05. Pukul 10.22, seorang lelaki berjaket hitam, bukan anggota tim yang tercantum di surat perintah, masuk membawa tas olahraga biru. Tas yang sama dengan foto barang bukti."
+    },
+    {
+     "who": "narrator",
+     "text": "Telepon dari ibu kota: \"Publik butuh kepastian, Pak Plt. Kami harap berkas ini segera P-21.\""
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana sikapmu terhadap berkas tiga mahasiswa?",
+     "options": [
+      {
+       "label": "Nyatakan berkas belum lengkap dan kembalikan dengan petunjuk: uji rekaman CCTV, periksa lelaki berjaket hitam, telusuri batch bahan peledak, dan nilai keabsahan pengakuan yang diperoleh dari pemeriksaan sembilan belas jam.",
+       "points": 10,
+       "integrity": 4,
+       "leadership": 2,
+       "flags": [
+        "b_tas_ditanam",
+        "pemuda_bebas"
+       ],
+       "if": {
+        "all": [
+         "b_bahan_peledak"
+        ]
+       },
+       "outcome": "Penyidik membaca petunjukmu dengan wajah tegang. Dua minggu kemudian, ketiga mahasiswa dilepaskan karena masa penahanan tidak dapat diperpanjang tanpa bukti baru. Fikri keluar dari rutan dan langsung menuju makam Endah.",
+       "why": "Penuntut umum wajib menilai apakah alat bukti sah dan cukup. Pengakuan yang diperoleh dengan tekanan dan barang bukti yang diragukan perolehannya tidak dapat menjadi dasar penuntutan."
+      },
+      {
+       "label": "Kembalikan berkas dengan petunjuk umum bahwa alat bukti belum cukup, tanpa menyebut rekaman CCTV.",
+       "points": 6,
+       "integrity": 2,
+       "flags": [
+        "b_tas_ditanam",
+        "pemuda_bebas"
+       ],
+       "outcome": "Berkas kembali ke penyidik. Prosesnya lebih lama, tetapi akhirnya ketiga mahasiswa dilepaskan. Lelaki berjaket hitam tidak pernah diperiksa.",
+       "why": "Petunjuk yang terlalu umum memperlambat penyidikan. Petunjuk yang spesifik membantu penyidik mengungkap kebenaran."
+      },
+      {
+       "label": "Nyatakan lengkap. Tekanan terlalu besar, dan pengadilan bisa menilai sendiri.",
+       "points": 0,
+       "integrity": -15,
+       "end": "kambing_hitam",
+       "outcome": "Tiga mahasiswa dilimpahkan ke pengadilan. Pembunuh Endah tidak pernah dicari. Di suatu tempat, seseorang menyetel jam tangannya dan tersenyum.",
+       "why": "Penuntut umum adalah penyaring terakhir sebelum pengadilan. Melimpahkan perkara yang ia sendiri ragukan karena tekanan adalah pelanggaran berat terhadap keadilan."
+      }
+     ]
+    }
+   ],
+   "place": "Kejati Nusa Karya · Ruang Penelitian Berkas",
+   "time": "Tahun 8 · Bulan ke-1",
+   "bg": "archive",
+   "echelon": "Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya",
+   "focus": "Meneliti berkas yang dibuat di bawah tekanan: pengakuan, penggeledahan, dan bukti yang ditanam.",
+   "caseNote": "Berkas tiga mahasiswa dikirim penyidik dengan tekanan dari banyak pihak agar segera dinyatakan lengkap. Bukti utama: pengakuan dan tas bahan peledak di kamar kos Fikri.",
+   "puzzle": "Kapan tas itu masuk ke kamar Fikri?",
+   "next": 3305
+  },
+  {
+   "id": 3305,
+   "title": "Dua Jam Tangan",
+   "act": 12,
+   "saga": 3,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Galang duduk dengan tangan diborgol ke meja. Ia memakai dua jam tangan, satu di masing-masing pergelangan, bahkan di rutan. Petugas sudah menyerah melarangnya."
+    },
+    {
+     "who": "galang",
+     "text": "Jam kiri waktu Bandar Karya. Jam kanan waktu orang yang membayar saya. Saya selalu tepat waktu, Pak Plt. Itu sebabnya saya masih hidup. Sampai minggu lalu."
+    },
+    {
+     "who": "narrator",
+     "text": "Lehernya berbalut perban. Tahanan yang menyerangnya dengan sikat gigi yang diasah kini dipindahkan ke rutan lain, dan menolak bicara."
+    },
+    {
+     "who": "galang",
+     "text": "Saya dibayar lewat Garda Sakti. Kontraknya atas nama CV Tunas Keamanan. Ada dua nama di daftar. Satu sudah selesai."
+    },
+    {
+     "who": "narrator",
+     "text": "Ia mendorong kertas lusuh ke arahmu. Dua nama, dua jadwal. \"E. Larasati — Kamis, rute bandara.\" Dan di bawahnya, namamu. \"Belum dijadwalkan.\""
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana kamu memastikan Galang tetap hidup dan keterangannya sah?",
+     "options": [
+      {
+       "label": "Pastikan ia ditempatkan di sel isolasi dengan pengamanan khusus, ajukan perlindungan saksi pelaku ke LPSK, dan rekam seluruh pemeriksaannya dengan didampingi penasihat hukum.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 2,
+       "threat": 10,
+       "flags": [
+        "b_target_kedua",
+        "galang_ditangkap",
+        "galang_bersaksi"
+       ],
+       "outcome": "Galang bersaksi selama tiga hari. Setiap kalimat direkam, setiap rekaman diberi hash. Ia menyebut siapa yang membayar, siapa yang memberi rute, dan satu frasa yang membuatmu dingin: \"Perintahnya dari orang Jalan Merdeka.\"",
+       "why": "Saksi pelaku yang terancam berhak atas perlindungan. Pemeriksaan yang direkam dan didampingi penasihat hukum membuat keterangannya sulit dicabut atau dibantah."
+      },
+      {
+       "label": "Biarkan ia di rutan biasa dengan penjagaan tambahan. Kita butuh keterangannya cepat.",
+       "points": 5,
+       "flags": [
+        "b_target_kedua",
+        "galang_ditangkap"
+       ],
+       "outcome": "Galang memberi keterangan sebagian. Pada malam keempat, ia ditemukan tak sadarkan diri karena \"keracunan makanan\". Ia selamat, tetapi berhenti bicara.",
+       "why": "Tersangka kunci yang terancam perlu perlindungan khusus. Keterangan yang terputus karena ancaman merugikan pembuktian."
+      }
+     ]
+    },
+    {
+     "prompt": "Satu pertanyaan terus mengganggumu: siapa yang memberi tahu Galang rute baru mobil Endah?",
+     "options": [
+      {
+       "label": "Telusuri dari keterangan Galang: rute dikirim lewat pesan dari nomor sekali pakai yang aktif di ibu kota. Catat, dan jangan menuduh siapa pun sebelum bukti lengkap.",
+       "points": 10,
+       "integrity": 1,
+       "flags": [
+        "rute_bocor_jakarta"
+       ],
+       "if": {
+        "all": [
+         "galang_bersaksi"
+        ]
+       },
+       "outcome": "Nomor itu aktif hanya lima menit, di sekitar kompleks Kejaksaan Agung. Kamu memandang nama-nama orang di ibu kota yang tahu rute itu. Daftarnya pendek. Kamu menutup berkas dan tidak tidur malam itu.",
+       "why": "Penelusuran kebocoran harus berbasis bukti. Menyimpulkan pelaku dari kedekatan atau perasaan dapat menyesatkan penyidikan."
+      },
+      {
+       "label": "Hal itu di luar jangkauan. Fokus pada Galang dan pemberi bayaran.",
+       "points": 5,
+       "outcome": "Kamu memfokuskan berkas pada Garda Sakti dan CV Tunas Keamanan. Pertanyaan tentang rute tetap menggantung, seperti asap di Simpang Lima.",
+       "why": "Menetapkan fokus penyidikan wajar, tetapi kebocoran informasi rute pejabat adalah petunjuk penting tentang jaringan pelaku."
+      }
+     ]
+    }
+   ],
+   "place": "Rutan Polda Nusa Karya · Ruang Isolasi",
+   "time": "Tahun 8 · Bulan ke-3",
+   "bg": "detention",
+   "focus": "Melindungi tersangka yang menjadi kunci pembuktian dan saksi pelaku.",
+   "caseNote": "Galang \"Si Jam\" ditangkap di perbatasan provinsi. Dua hari kemudian, seorang tahanan lain mencoba menusuknya. Galang bersedia bicara bila dilindungi.",
+   "echelon": "Wakil Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya",
+   "next": 3401
+  },
+  {
+   "id": 3401,
+   "title": "Peta Akar",
+   "act": 13,
+   "saga": 3,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Ruang rapat lantai tujuh kini disebut staf \"ruang perang\". Satu dinding penuh peta: 214 titik kecil terhubung benang merah, menyatu ke tiga simpul besar seperti akar yang naik menjadi batang."
+    },
+    {
+     "who": "ratna",
+     "text": "Simpul pertama: rekening kampanye Gubernur Surya Atmaja. Simpul kedua: lima anak usaha Wiratama Group. Simpul ketiga: rekening atas nama yayasan pendidikan di ibu kota, iuran bulanan, kode JM."
+    },
+    {
+     "who": "narrator",
+     "text": "Yayasan pendidikan di ibu kota. Kamu membuka catatan lamamu dari Waringin. Kurir surat merpati dibayar oleh Yayasan Adiwangsa Cendekia, ibu kota."
+    },
+    {
+     "who": "maya",
+     "text": "Rekening JM atas nama Yayasan Adiwangsa Cendekia, Pak."
+    },
+    {
+     "who": "narrator",
+     "text": "Yayasan yang sama yang membayar ongkos kirim surat-surat merpati. Uang Tunas mengalir ke tangan yang sama yang menulis peringatan untukmu."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana kamu mengarahkan penanganan perkara sebesar ini?",
+     "options": [
+      {
+       "label": "Laporkan ke Jaksa Agung Muda Pidana Khusus untuk supervisi; tetapkan tersangka secara bertahap mulai dari bukti terkuat; ajukan pemblokiran aset jaringan; catat temuan JM sebagai penyelidikan terpisah yang sangat terbatas.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 3,
+       "flags": [
+        "b_peta_tunas",
+        "tunas_terkoordinasi"
+       ],
+       "outcome": "Supervisi dari Gedung Bundar datang dalam bentuk satu tim kecil. Ketuanya kamu kenal: Dimas Anggara, kini Kepala Subdirektorat di Direktorat Penyidikan. Ia memelukmu terlalu lama di lobi.",
+       "why": "Perkara lintas wilayah dapat disupervisi Kejaksaan Agung. Penetapan tersangka bertahap berdasarkan kekuatan bukti mencegah perkara runtuh di praperadilan."
+      },
+      {
+       "label": "Tetapkan semua pengurus 214 entitas sebagai tersangka sekaligus.",
+       "points": 5,
+       "flags": [
+        "b_peta_tunas"
+       ],
+       "outcome": "Penetapan massal itu menjadi berita besar. Seratus dua puluh praperadilan diajukan bersamaan, dan sebagian dikabulkan karena bukti per orang belum lengkap.",
+       "why": "Penetapan tersangka harus didasarkan pada bukti yang cukup untuk setiap orang. Penetapan massal tanpa bukti individual mudah digugurkan."
+      },
+      {
+       "label": "Fokus pada Gubernur saja. Jaringan terlalu besar untuk satu Kejati.",
+       "points": 2,
+       "integrity": -1,
+       "outcome": "Gubernur menjadi target tunggal. Dua ratus empat belas entitas mengganti nama dalam tiga bulan.",
+       "why": "Perkara pencucian uang berjejaring perlu ditangani sebagai jaringan. Memotong satu cabang membiarkan akarnya tumbuh kembali."
+      }
+     ]
+    }
+   ],
+   "place": "Kejati Nusa Karya · Ruang Perang Lantai Tujuh",
+   "time": "Tahun 8 · Bulan ke-4",
+   "bg": "hq",
+   "focus": "Membangun perkara pencucian uang berjejaring dan koordinasi dengan Kejaksaan Agung.",
+   "caseNote": "Data PPATK, server Kilat Data, dan USB Endah digabungkan. Jaringan Tunas terdiri atas 214 entitas di empat provinsi yang mengalirkan dana ke kampanye Gubernur, anak usaha Wiratama, dan rekening berkode JM.",
+   "echelon": "Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Muda · Kejati Nusa Karya",
+   "next": 3402
+  },
+  {
+   "id": 3402,
+   "title": "Vila di Bukit Pinus",
+   "act": 13,
+   "saga": 3,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Kabut turun di antara pohon pinus seperti tirai basah. Vila keluarga Atmaja berdiri di ujung jalan berbatu, lampu terasnya menyala, empat penjaga berjaket gelap berjalan bolak-balik."
+    },
+    {
+     "who": "maya",
+     "text": "Pelacakan ponsel istri Wibisono menunjuk ke sini. Penjaganya dari Garda Sakti. Bersenjata, berizin, tapi tetap bersenjata."
+    },
+    {
+     "who": "dimas",
+     "text": "(telepon) Saya dengar kalian mau ke Bukit Pinus. Hati-hati. Saya tidak mau kehilangan dua orang dalam setahun."
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu tidak memberi tahu Dimas soal Bukit Pinus. Kamu hanya memberi tahu tim inti dan Polda."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana penangkapan dilakukan?",
+     "options": [
+      {
+       "label": "Serahkan pelaksanaan kepada tim gabungan kepolisian dengan surat perintah; minta penjaga dilucuti melalui negosiasi; kamu menunggu di pos komando.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 2,
+       "flags": [
+        "wibisono_tertangkap"
+       ],
+       "outcome": "Negosiasi berjalan empat puluh menit. Penjaga Garda Sakti meletakkan senjata satu per satu. Wibisono ditemukan di ruang bawah tanah, memeluk koper berisi hard disk, memakai piyama sutra.",
+       "why": "Penangkapan dilaksanakan penyidik dengan surat perintah dan perencanaan keamanan. Jaksa tidak memimpin operasi bersenjata."
+      },
+      {
+       "label": "Masuk bersama tim pada gelombang pertama. Kamu ingin melihat wajahnya sendiri.",
+       "points": 4,
+       "threat": 5,
+       "flags": [
+        "wibisono_tertangkap"
+       ],
+       "outcome": "Penangkapan berhasil, tetapi seorang penjaga sempat mengokang senjata ke arahmu sebelum dilumpuhkan. Laporan operasi mencatat kehadiranmu sebagai \"risiko tidak perlu\".",
+       "why": "Kehadiran pejabat kejaksaan di garis depan operasi bersenjata membahayakan diri dan operasi."
+      }
+     ]
+    }
+   ],
+   "place": "Bukit Pinus · Vila Peristirahatan Keluarga Atmaja",
+   "time": "Tahun 8 · Bulan ke-5 · 04.30",
+   "bg": "night",
+   "focus": "Penangkapan buronan di properti pejabat: surat perintah, koordinasi, dan keselamatan.",
+   "caseNote": "Wibisono, yang kabur saat berstatus tahanan kota, terlacak bersembunyi di vila keluarga Gubernur. Vila dijaga petugas keamanan swasta bersenjata.",
+   "routes": [
+    {
+     "next": 3452,
+     "if": {
+      "min": {
+       "T": 72
+      }
+     }
+    }
+   ],
+   "echelon": "Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Muda · Kejati Nusa Karya",
+   "next": 3403
+  },
+  {
+   "id": 3452,
+   "title": "Tembakan di Bukit Pinus",
+   "act": 13,
+   "saga": 3,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Tembakan pertama memecah kaca mobil di depanmu. Tembakan kedua menghantam batang pinus sejengkal dari kepalamu. Ini bukan penjaga yang panik. Ini seseorang yang membidik."
+    },
+    {
+     "who": "maya",
+     "text": "Pak! Turun! Mereka tahu mobil Bapak yang mana!"
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa yang kamu lakukan?",
+     "options": [
+      {
+       "label": "Berlindung di balik mobil, biarkan tim taktis mengambil alih, dan mundur ke pos komando saat ada kesempatan.",
+       "points": 6,
+       "leadership": 1,
+       "threat": -10,
+       "flags": [
+        "selamat_bukit_pinus",
+        "wibisono_tertangkap"
+       ],
+       "outcome": "Tim taktis melumpuhkan penembak dalam sepuluh menit. Ia membawa senapan berteleskop dan foto mobilmu. Wibisono tertangkap di ruang bawah tanah, gemetar.",
+       "why": "Dalam situasi tembak-menembak, pejabat sipil berlindung dan menyerahkan penanganan kepada tim taktis."
+      },
+      {
+       "label": "Lari ke arah vila. Wibisono tidak boleh lolos lagi.",
+       "points": 0,
+       "threat": 20,
+       "end": "bukit_pinus",
+       "outcome": "Kamu berlari tiga langkah. Langkah keempat tidak pernah ada.",
+       "why": "Mengejar buronan di bawah tembakan tanpa perlindungan adalah keputusan yang tidak dapat dibenarkan, sepenting apa pun perkaranya."
+      }
+     ]
+    }
+   ],
+   "branch": true,
+   "after": 3402,
+   "next": 3403,
+   "place": "Bukit Pinus · Jalan Berbatu",
+   "time": "Tahun 8 · Bulan ke-5 · 04.52",
+   "bg": "night",
+   "focus": "Keselamatan dalam operasi berisiko tinggi ketika ancaman sudah memuncak.",
+   "caseNote": "Ancaman terhadapmu sudah terlalu tinggi. Ketika tim mendekat, tembakan terdengar dari arah vila. Seseorang sudah menunggu kedatanganmu.",
+   "echelon": "Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Muda · Kejati Nusa Karya"
+  },
+  {
+   "id": 3403,
+   "title": "Tukang Jahit Bicara",
+   "act": 13,
+   "saga": 3,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Wibisono tanpa batik sutra dan tanpa senyum terlihat sepuluh tahun lebih tua. Ia meminta segelas teh manis dan menghabiskannya sebelum bicara."
+    },
+    {
+     "who": "wibisono",
+     "text": "Saya tukang jahit, Pak. Saya sudah bilang. Saya menjahit perusahaan, akta, koperasi. Pemesannya dua. Pak Baskara, untuk bisnis. Dan \"Jalan Merdeka\", untuk politik."
+    },
+    {
+     "who": "wibisono",
+     "text": "Jalan Merdeka itu bukan orang. Itu alamat. Orang-orang di lingkaran istana. Rekening JM dikelola yayasan yang tidak pernah Anda lihat di berita, karena yayasan itu sendiri yang menulis beritanya."
+    },
+    {
+     "who": "wibisono",
+     "text": "Dan, Pak. Merpati. Anda kira Merpati membantu Anda? Setiap perkara yang Anda menangkan menyingkirkan saingan satu kelompok. Darto tidak. Bagas tidak. Mereka kecil. Tapi Seno, Darsa, Bupati, Gubernur... semuanya menghalangi jalan seseorang."
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu ingat Merpati di Sukamaju: \"Periksa siapa yang memegang stempel.\" Di Tanjung Sela: \"Jangan percaya yang paling ramah.\" Di malam sebelum Simpang Lima: \"Jangan biarkan dia naik mobil itu.\" Merpati selalu benar. Merpati selalu tahu lebih dulu."
+    },
+    {
+     "who": "wibisono",
+     "text": "Saya punya rekaman. Gubernur memerintahkan yayasan istrinya dipakai sebagai keran dana bencana. Rekaman itu bagian dari harga perlindungan saya."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana kamu menanggapi Wibisono?",
+     "options": [
+      {
+       "label": "Catat seluruh keterangannya dalam pemeriksaan resmi yang didampingi penasihat hukum; sita rekaman dan uji keasliannya; ajukan perlindungan saksi pelaku; jelaskan bahwa keringanan diputus hakim.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 1,
+       "flags": [
+        "b_jalan_merdeka",
+        "b_rekaman_gubernur",
+        "wibisono_jc"
+       ],
+       "outcome": "Rekaman diuji laboratorium dan dinyatakan asli. Suara Gubernur jelas: \"Yayasan Ibu dipakai saja. Lewat Tunas. Biar bersih.\" Wibisono menatap rekaman itu diputar dan berbisik, \"Akhirnya saya berguna untuk sesuatu yang benar.\"",
+       "why": "Keterangan saksi pelaku yang bekerja sama harus dikuatkan bukti lain. Rekaman yang diuji keasliannya dapat menjadi bukti elektronik yang sah."
+      },
+      {
+       "label": "Ambil rekamannya, abaikan cerita tentang Merpati dan Jalan Merdeka. Itu terlalu jauh.",
+       "points": 5,
+       "flags": [
+        "b_rekaman_gubernur"
+       ],
+       "outcome": "Rekaman Gubernur cukup untuk dakwaan. Sisanya kamu simpan di kepala, tidak di berkas.",
+       "why": "Informasi tentang pelaku di tingkat lebih tinggi sebaiknya dicatat resmi meskipun belum dapat dibuktikan, agar dapat ditelusuri kemudian."
+      },
+      {
+       "label": "Wibisono pembohong profesional. Tolak kerja samanya dan tuntut dia sebagai pelaku utama.",
+       "points": 1,
+       "integrity": -2,
+       "outcome": "Wibisono dituntut berat. Ia tersenyum di sidang terakhirnya. \"Anda baru saja melindungi pemesan saya, Pak.\"",
+       "why": "Menolak kerja sama boleh, tetapi kehilangan keterangan perancang jaringan berarti kehilangan jalan menuju pemesan."
+      }
+     ]
+    }
+   ],
+   "place": "Kejati Nusa Karya · Ruang Pemeriksaan Khusus",
+   "time": "Tahun 8 · Bulan ke-6",
+   "bg": "office",
+   "focus": "Saksi pelaku yang bekerja sama dalam pencucian uang dan informasi tentang pelaku di tingkat lebih tinggi.",
+   "caseNote": "Wibisono bersedia menjadi saksi pelaku yang bekerja sama. Ia takut bernasib seperti Endah. Ia mengungkap siapa pemesan Jaringan Tunas.",
+   "echelon": "Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Muda · Kejati Nusa Karya",
+   "next": 3404
+  },
+  {
+   "id": 3404,
+   "title": "Praperadilan Gubernur",
+   "act": 13,
+   "saga": 3,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Ruang sidang praperadilan penuh. Pendukung Gubernur memakai kaus putih bertuliskan \"Nusa Karya Berdaulat\". Hadi Prasetyo duduk di kursi kuasa pemohon. Tentu saja."
+    },
+    {
+     "who": "hadi",
+     "text": "Yang Mulia, penetapan tersangka klien kami didasarkan pada USB dari kotak deposit almarhumah, rekaman dari buronan, dan keterangan juru ledak. Semuanya bermasalah."
+    },
+    {
+     "who": "hadi",
+     "text": "Dan saya ingin bertanya kepada termohon: bagaimana USB itu diperoleh? Siapa yang membuka kotaknya? Dengan berita acara apa?"
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu tersenyum kecil. Berita acara pembukaan kotak, dengan dua saksi bank dan penyidik, ada di map paling atas.",
+     "if": {
+      "all": [
+       "usb_sah"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu merasakan keringat dingin. USB itu pernah tersimpan di saku jasmu selama tiga minggu.",
+     "if": {
+      "all": [
+       "usb_disembunyikan"
+      ]
+     }
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bukti apa yang kamu tonjolkan di praperadilan?",
+     "options": [
+      {
+       "label": "Rekaman Gubernur yang telah diuji keasliannya, dokumen aliran dana dari PPATK dan perbankan, serta keterangan saksi; tunjukkan bahwa setiap alat bukti diperoleh dengan prosedur yang sah.",
+       "points": 10,
+       "integrity": 2,
+       "flags": [
+        "gubernur_tersangka_sah"
+       ],
+       "if": {
+        "all": [
+         "b_rekaman_gubernur",
+         "b_peta_tunas"
+        ]
+       },
+       "outcome": "Hakim praperadilan menolak permohonan Gubernur. Hadi membereskan berkasnya dengan tenang. \"Babak pertama untuk Anda, Pak Plt. Ini pertandingan panjang.\"",
+       "why": "Penetapan tersangka sah bila didasarkan minimal dua alat bukti yang sah. Hakim praperadilan menguji aspek formil perolehan dan kecukupan bukti, bukan pokok perkara."
+      },
+      {
+       "label": "Buku besar dari USB Endah, lengkap dengan berita acara pembukaan kotak dan hasil forensik, ditambah keterangan saksi.",
+       "points": 8,
+       "integrity": 1,
+       "flags": [
+        "gubernur_tersangka_sah"
+       ],
+       "if": {
+        "all": [
+         "usb_sah"
+        ]
+       },
+       "outcome": "Hakim menimbang lama, lalu menolak permohonan Gubernur. Pertimbangannya menyebut berita acara pembukaan kotak deposit sebagai \"contoh kehati-hatian penyidikan\".",
+       "why": "Bukti yang diperoleh dengan prosedur yang terdokumentasi sulit digugurkan di praperadilan."
+      },
+      {
+       "label": "Keterangan Galang dan Wibisono. Dua saksi sudah cukup.",
+       "points": 3,
+       "flags": [
+        "gubernur_lolos_praperadilan"
+       ],
+       "outcome": "Hadi membongkar kredibilitas keduanya: seorang pembunuh bayaran dan seorang buronan. Hakim mengabulkan sebagian permohonan. Penetapan tersangka harus diulang dengan bukti baru.",
+       "why": "Keterangan saksi pelaku perlu dikuatkan bukti lain. Bergantung hanya pada keterangan orang yang kredibilitasnya mudah diserang berisiko di praperadilan."
+      }
+     ]
+    }
+   ],
+   "place": "Pengadilan Negeri Bandar Karya · Ruang Sidang Praperadilan",
+   "time": "Tahun 8 · Bulan ke-8",
+   "bg": "court",
+   "focus": "Praperadilan atas penetapan tersangka: minimal dua alat bukti yang sah.",
+   "caseNote": "Gubernur Surya Atmaja ditetapkan tersangka dan mengajukan praperadilan. Hakim tunggal menguji apakah penetapan tersangka didasarkan pada minimal dua alat bukti yang sah.",
+   "puzzle": "Alat bukti mana yang paling kokoh di hadapan hakim praperadilan?",
+   "echelon": "Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Muda · Kejati Nusa Karya",
+   "next": 3405
+  },
+  {
+   "id": 3405,
+   "title": "Dari Batang ke Dahan",
+   "act": 13,
+   "saga": 3,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Aula utama Kejati dihias janur dan foto besar Endah Larasati di samping panggung. Kamu dilantik di bawah tatapan foto itu."
+    },
+    {
+     "who": "narrator",
+     "text": "Gubernur Surya Atmaja duduk di kursi terdakwa Pengadilan Tipikor sejak bulan lalu. Ny. Melinda menjadi saksi yang paling banyak menangis.",
+     "if": {
+      "all": [
+       "gubernur_tersangka_sah"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Fikri lulus sarjana teknik bulan ini. Skripsinya tentang sistem peringatan dini longsor untuk Lembah Hijau. Halaman persembahannya: \"Untuk Bu Endah, yang tidak sempat saya kenal.\"",
+     "if": {
+      "all": [
+       "pemuda_bebas"
+      ]
+     }
+    },
+    {
+     "who": "sari",
+     "text": "Hasil DNA pembanding sudah datang, Pak. Cocok, katanya. Tapi sampel pembandingnya dari sikat gigi di rumah dinas Bu Endah, yang dikirim \"asisten rumah tangga\" yang sudah berhenti bekerja."
+    },
+    {
+     "who": "narrator",
+     "text": "Sari meletakkan berkas itu di mejamu dan menutupnya pelan, seperti menutup peti.",
+     "if": {
+      "all": [
+       "dvi_dicatat"
+      ]
+     }
+    },
+    {
+     "who": "dimas",
+     "text": "(di lobi, setelah pelantikan) Gedung Bundar sudah menunggumu, Direktur. Saya Kasubdit di bawahmu nanti. Lucu, ya? Seperti diklat dulu, kamu di depan, saya di belakang."
+    },
+    {
+     "who": "narrator",
+     "text": "Dimas tertawa, tetapi matanya tidak. Ia memeriksa ponselnya tiga kali dalam satu menit. Ketika kamu bertanya kabar Alya, ia menjawab terlalu cepat: \"Baik. Baik sekali. Operasinya sudah dijadwalkan. Di luar negeri. Ada yang bantu biayanya.\""
+    },
+    {
+     "who": "narrator",
+     "text": "Amplop merpati, diselipkan di antara karangan bunga ucapan selamat: \"Dari batang ke dahan. Di dahan, angin lebih kencang dan semua orang bisa melihatmu. Aku juga.\""
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Ke mana langkahmu berikutnya?",
+     "options": [
+      {
+       "label": "Terima panggilan ke Kejaksaan Agung sebagai Direktur Penyidikan pada JAM Pidsus.",
+       "points": 10,
+       "integrity": 1,
+       "leadership": 1,
+       "next": 4101,
+       "outcome": "Kamu menyerahkan jabatan Kajati kepada penggantimu setelah lima bulan. Di koper, agenda Endah, USB berlabel hash, dan daftar pendek nama-nama di ibu kota yang tahu rute ke bandara.",
+       "why": "Penugasan ke Kejaksaan Agung memberi kewenangan menangani perkara berskala nasional, termasuk supervisi perkara besar di daerah."
+      },
+      {
+       "label": "Tetap menjadi Kajati Nusa Karya. Selesaikan warisan Endah di provinsi ini.",
+       "points": 10,
+       "fin": "s3",
+       "outcome": "Kamu menolak dengan surat yang sopan. Jakarta tidak membalas. Provinsi ini masih punya dua ratus empat belas akar yang perlu dicabut satu per satu.",
+       "why": "Kepala Kejaksaan Tinggi memimpin penegakan hukum di tingkat provinsi dan menyupervisi seluruh Kejari di wilayahnya."
+      }
+     ]
+    }
+   ],
+   "place": "Kejati Nusa Karya · Aula Utama",
+   "time": "Tahun 8 · Bulan ke-11",
+   "bg": "hq",
+   "echelon": "Kepala Kejaksaan Tinggi · Jaksa Utama Muda · Kejati Nusa Karya",
+   "focus": "Kepemimpinan Kejati, warisan pimpinan sebelumnya, dan langkah ke tingkat nasional.",
+   "caseNote": "Gubernur Surya Atmaja didakwa. Kamu dilantik sebagai Kepala Kejaksaan Tinggi Nusa Karya. Tak lama, Kejaksaan Agung memanggilmu untuk jabatan Direktur Penyidikan pada Jaksa Agung Muda Bidang Pidana Khusus."
+  },
+  {
+   "id": 4101,
+   "title": "Stub",
+   "act": 14,
+   "saga": 4,
    "beats": [
     {
      "who": "narrator",
@@ -6112,14 +8022,14 @@ window.VN_DATA = {
       {
        "label": "a",
        "points": 10,
-       "fin": "s2",
+       "fin": "s3",
        "outcome": "a",
        "why": "a"
       },
       {
        "label": "b",
        "points": 5,
-       "fin": "s2",
+       "fin": "s3",
        "outcome": "b",
        "why": "b"
       }
@@ -6130,7 +8040,7 @@ window.VN_DATA = {
    "time": "X",
    "focus": "X",
    "caseNote": "X",
-   "echelon": "Asisten Pidana Khusus · Jaksa Madya · Kejati Nusa Karya",
+   "echelon": "Direktur Penyidikan · Jaksa Utama Muda · Kejaksaan Agung",
    "bg": "office"
   }
  ],
@@ -6533,6 +8443,196 @@ window.VN_DATA = {
     }
    ],
    "saga": 2
+  },
+  {
+   "id": "debitur_dikorbankan",
+   "name": "Debitur yang Dikorbankan",
+   "kind": "early",
+   "pool": null,
+   "desc": "Kamu menetapkan korban pencurian identitas sebagai tersangka. Nama-nama yang dulu kamu bela kini kamu tuduh.",
+   "epilogue": [
+    {
+     "who": "mirah",
+     "text": "Dulu Nak Jaksa bilang saya bukan pencuri. Sekarang Nak Jaksa bilang saya penipu bank. Mana yang benar?"
+    },
+    {
+     "who": "narrator",
+     "text": "Perkara Bank Karya runtuh di praperadilan massal. Kamu dicopot dari jabatan Aspidsus."
+    },
+    {
+     "who": "danakilat",
+     "text": "Terima kasih, Pak. Anda menghemat biaya litigasi kami bertahun-tahun."
+    }
+   ],
+   "saga": 3
+  },
+  {
+   "id": "tenda_kosong",
+   "name": "Tenda yang Kosong",
+   "kind": "early",
+   "pool": null,
+   "desc": "Kamu menghentikan penyelidikan dana bencana karena tekanan Gubernur. Penghentian \"sementara\" itu berlangsung selamanya.",
+   "epilogue": [
+    {
+     "who": "tiara",
+     "text": "Saya menyimpan foto-foto itu. Dua puluh tiga hari tanpa tenda. Suatu hari ada jaksa lain yang mau melihatnya."
+    },
+    {
+     "who": "endah",
+     "text": "Saya di belakangmu, kata saya. Ternyata kamu tidak di depan."
+    },
+    {
+     "who": "narrator",
+     "text": "Tahun berikutnya, Yayasan Kasih Bunda kembali ditunjuk sebagai penyalur bantuan bencana di provinsi tetangga."
+    }
+   ],
+   "saga": 3
+  },
+  {
+   "id": "kambing_hitam",
+   "name": "Kambing Hitam",
+   "kind": "early",
+   "pool": null,
+   "desc": "Kamu melimpahkan berkas tiga mahasiswa yang kamu ragukan. Pembunuh Endah tidak pernah dicari.",
+   "epilogue": [
+    {
+     "who": "fikri",
+     "text": "Saya dihukum karena bom yang tidak saya buat, oleh jaksa yang menggantikan orang yang saya kagumi."
+    },
+    {
+     "who": "narrator",
+     "text": "Lima tahun kemudian, rekaman CCTV warung itu beredar luas. Kamu sudah pensiun dini. Pertanyaannya tetap mengikutimu."
+    },
+    {
+     "who": "galang",
+     "text": "(di suatu tempat, menyetel dua jam tangan) Saya selalu tepat waktu. Kalian selalu terlambat."
+    }
+   ],
+   "saga": 3
+  },
+  {
+   "id": "bukit_pinus",
+   "name": "Bukit Pinus",
+   "kind": "early",
+   "pool": null,
+   "desc": "Kamu berlari ke arah vila di bawah tembakan. Penembak itu sudah menunggumu sejak lama.",
+   "epilogue": [
+    {
+     "who": "maya",
+     "text": "Wibisono tertangkap sepuluh menit kemudian. Sepuluh menit. Bapak cukup menunggu sepuluh menit."
+    },
+    {
+     "who": "dimas",
+     "text": "Saya kehilangan dua orang dalam setahun. Persis seperti yang saya takutkan."
+    },
+    {
+     "who": "merpati",
+     "text": "\"Kamu berlari terlalu cepat ke arah yang benar. Itu juga cara untuk kalah.\""
+    }
+   ],
+   "saga": 3
+  },
+  {
+   "id": "s3_batang_kokoh",
+   "name": "Batang yang Kokoh",
+   "kind": "saga",
+   "pool": "s3",
+   "desc": "Kamu menegakkan batang di tengah badai: bank yang dirampok mesin, bencana yang dijual, bom yang menyasar mentormu. Dan kamu menemukan alamat yang tidak tercantum di peta mana pun: Jalan Merdeka.",
+   "epilogue": [
+    {
+     "who": "narrator",
+     "text": "Kamu memilih tetap di Nusa Karya. Peta 214 akar Tunas tergantung di ruang perang sampai titik terakhir dicoret."
+    },
+    {
+     "who": "fikri",
+     "text": "Sistem peringatan longsor kami sudah dipasang di tiga desa. Kalau Bapak lewat, mampirlah. Kami beri nama alatnya \"Endah\".",
+     "if": {
+      "all": [
+       "pemuda_bebas"
+      ]
+     }
+    },
+    {
+     "who": "merpati",
+     "text": "\"Kamu sudah tahu terlalu banyak untuk berhenti, dan terlalu sedikit untuk menang. Aku akan menunggu di dahan.\""
+    }
+   ],
+   "saga": 3,
+   "if": {
+    "all": [
+     "b_usb_endah",
+     "b_jalan_merdeka"
+    ],
+    "none": [
+     "baskara_deal"
+    ],
+    "min": {
+     "I": 76
+    },
+    "count": [
+     {
+      "n": 3,
+      "flags": [
+       "pemuda_bebas",
+       "galang_bersaksi",
+       "gubernur_tersangka_sah",
+       "korban_dipulihkan",
+       "usb_sah",
+       "tuntutan_berat_sah",
+       "b_server_kilat"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "s3_kajati_nusa",
+   "name": "Kajati Nusa Karya",
+   "kind": "saga",
+   "pool": "s3",
+   "desc": "Kamu memimpin Kejati yang kehilangan pemimpinnya, dan membuatnya berdiri lagi. Tidak semua akar tercabut, tetapi batangnya tidak tumbang.",
+   "epilogue": [
+    {
+     "who": "narrator",
+     "text": "Gubernur Surya Atmaja menjalani persidangan panjang. Beberapa cabang Tunas tumbuh lagi dengan nama baru di provinsi lain."
+    },
+    {
+     "who": "sari",
+     "text": "Saya masih menyimpan berkas identifikasi Bu Endah di brankas saya. Bapak tahu kenapa."
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu menjadi Kajati sampai masa jabatanmu habis. Undangan ke Jakarta datang sekali lagi, lalu berhenti datang."
+    }
+   ],
+   "saga": 3,
+   "if": {
+    "min": {
+     "I": 60
+    }
+   }
+  },
+  {
+   "id": "s3_batang_retak",
+   "name": "Batang yang Retak",
+   "kind": "saga",
+   "pool": "s3",
+   "desc": "Kamu bertahan di Kejati Nusa Karya, tetapi beberapa keputusan meninggalkan retak yang tidak bisa ditambal.",
+   "epilogue": [
+    {
+     "who": "narrator",
+     "text": "Perkara-perkara besar berjalan setengah jalan. Sebagian pelaku dihukum, sebagian lagi bebas dengan cara yang tidak pernah kamu pahami sepenuhnya."
+    },
+    {
+     "who": "maya",
+     "text": "Saya belajar banyak dari Bapak. Termasuk apa yang tidak boleh saya ulangi."
+    },
+    {
+     "who": "narrator",
+     "text": "Di laci, surat Endah masih tersimpan. \"Jangan pernah percaya sesuatu sudah selesai hanya karena semua orang mengatakannya.\""
+    }
+   ],
+   "saga": 3
   }
  ],
  "callbacks": [],
@@ -6763,6 +8863,91 @@ window.VN_DATA = {
    "name": "Bukti yang diserahkan Baskara",
    "desc": "Dokumen yang menjerat Bupati, diserahkan kubu Baskara: lengkap, rapi, dan sama sekali tidak menyebut Wiratama.",
    "saga": 2
+  },
+  "b_data_danakilat": {
+   "name": "Selfie yang sama",
+   "desc": "Foto KTP dan swafoto ribuan \"debitur\" Bank Karya identik dengan data verifikasi akun DanaKilat mereka.",
+   "saga": 3
+  },
+  "b_api_skor": {
+   "name": "Kredit oleh mesin",
+   "desc": "Persetujuan kredit Bank Karya dijalankan otomatis lewat API \"SKOR\" milik Kilat Data; direksi menyetujui secara massal tanpa analisis.",
+   "saga": 3
+  },
+  "b_tunas_koperasi": {
+   "name": "Koperasi Tunas Sejahtera",
+   "desc": "Dana 3.400 kredit disapu dari rekening debitur ke Koperasi Tunas Sejahtera dalam hitungan jam.",
+   "saga": 3
+  },
+  "b_server_kilat": {
+   "name": "Folder KNP-SEA",
+   "desc": "Salinan forensik server Kilat Data: data pengguna dikirim berkala ke \"Meridian Analytics, Singapura\" dalam folder berlabel KNP-SEA.",
+   "saga": 3
+  },
+  "b_memo_rudy": {
+   "name": "Memo Komisaris Utama",
+   "desc": "Memo Rudy Atmaja kepada direksi: \"Program kredit mikro diprioritaskan. Mitra penyalur sudah ditentukan. Jangan dipersulit.\"",
+   "saga": 3
+  },
+  "b_foto_tiara": {
+   "name": "Foto relawan",
+   "desc": "Foto bertanggal dari relawan: tidak satu pun truk tenda tiba di posko selama 23 hari pertama.",
+   "saga": 3
+  },
+  "b_truk_gps": {
+   "name": "Truk yang tak pernah berangkat",
+   "desc": "Data GPS truk pengangkut menunjukkan truk \"pengiriman tenda\" tidak pernah keluar dari Bandar Karya saat jalan ke Lembah Hijau terputus longsor.",
+   "saga": 3
+  },
+  "b_tenda_dijual": {
+   "name": "Tenda yang dijual lagi",
+   "desc": "Tenda bantuan ditemukan di gudang distributor, labelnya diganti dan dijual ke proyek perkemahan swasta.",
+   "saga": 3
+  },
+  "b_yayasan_tunas": {
+   "name": "Yayasan dan Tunas",
+   "desc": "Pengadaan Yayasan Kasih Bunda dikerjakan oleh CV Tunas Logistik, salah satu dari 214 entitas Jaringan Tunas.",
+   "saga": 3
+  },
+  "b_bahan_peledak": {
+   "name": "Kode batch bahan peledak",
+   "desc": "Sisa bahan peledak emulsi di lokasi ledakan memiliki kode batch milik kontraktor peledakan tambang yang melayani PT Sela Nikel Perkasa.",
+   "saga": 3
+  },
+  "b_dvi_ragu": {
+   "name": "Identifikasi yang janggal",
+   "desc": "Jenazah di mobil Kajati diidentifikasi hanya dari data gigi. Dokter gigi Endah pindah ke luar negeri sebulan sebelumnya; cincin kawin Endah tidak ditemukan.",
+   "saga": 3
+  },
+  "b_usb_endah": {
+   "name": "USB di kotak deposit",
+   "desc": "Buku besar Jaringan Tunas: aliran dana ke kampanye Gubernur, ke anak usaha Wiratama, dan \"iuran bulanan\" ke rekening berkode JM.",
+   "saga": 3
+  },
+  "b_tas_ditanam": {
+   "name": "Tas yang ditanam",
+   "desc": "Rekaman CCTV kos Fikri: tas berisi bahan peledak dibawa masuk setelah penggeledahan dimulai, oleh orang yang bukan anggota tim penggeledah resmi.",
+   "saga": 3
+  },
+  "b_target_kedua": {
+   "name": "Target kedua",
+   "desc": "Catatan Galang: dua nama target dengan jadwal. Endah Larasati. Dan kamu.",
+   "saga": 3
+  },
+  "b_peta_tunas": {
+   "name": "Peta akar Tunas",
+   "desc": "Peta gabungan PPATK, server Kilat Data, dan USB Endah: 214 entitas Tunas mengalirkan dana ke kampanye Gubernur, anak usaha Wiratama, dan rekening berkode JM.",
+   "saga": 3
+  },
+  "b_jalan_merdeka": {
+   "name": "\"Jalan Merdeka\"",
+   "desc": "Keterangan Wibisono: rekening JM dikelola orang di lingkaran istana; pemesan Tunas adalah Baskara dan \"Jalan Merdeka\", dan Merpati tahu keduanya.",
+   "saga": 3
+  },
+  "b_rekaman_gubernur": {
+   "name": "Rekaman pertemuan",
+   "desc": "Rekaman yang disimpan Wibisono: Gubernur memerintahkan Yayasan Kasih Bunda dipakai sebagai \"keran\" dana bencana.",
+   "saga": 3
   }
  },
  "nodes": [
@@ -7029,6 +9214,106 @@ window.VN_DATA = {
      "b_bw_baskara"
     ]
    }
+  },
+  {
+   "id": "kilatdata",
+   "name": "PT Kilat Data Nusantara",
+   "tier": 3,
+   "role": "Mitra penyalur kredit & pemilik data",
+   "if": {
+    "all": [
+     "b_api_skor"
+    ]
+   }
+  },
+  {
+   "id": "bankkarya",
+   "name": "Bank Karya",
+   "tier": 3,
+   "role": "Bank daerah, 3.400 kredit fiktif",
+   "if": {
+    "all": [
+     "b_api_skor"
+    ]
+   }
+  },
+  {
+   "id": "tunas",
+   "name": "Jaringan Tunas",
+   "tier": 3,
+   "role": "Ratusan koperasi & perusahaan cangkang",
+   "if": {
+    "all": [
+     "b_tunas_koperasi"
+    ]
+   }
+  },
+  {
+   "id": "rudy",
+   "name": "Rudy Atmaja",
+   "tier": 3,
+   "role": "Komisaris Utama, adik Gubernur",
+   "if": {
+    "all": [
+     "b_memo_rudy"
+    ]
+   }
+  },
+  {
+   "id": "meridian_analytics",
+   "name": "Meridian Analytics",
+   "tier": 6,
+   "role": "Penerima data pengguna DanaKilat",
+   "if": {
+    "all": [
+     "b_server_kilat"
+    ]
+   }
+  },
+  {
+   "id": "melinda",
+   "name": "Yayasan Kasih Bunda",
+   "tier": 3,
+   "role": "Penyalur dana bencana, diketuai istri Gubernur",
+   "if": {
+    "all": [
+     "b_yayasan_tunas"
+    ]
+   }
+  },
+  {
+   "id": "gubernur",
+   "name": "Gubernur Surya Atmaja",
+   "tier": 3,
+   "role": "Kepala daerah Nusa Karya",
+   "if": {
+    "all": [
+     "b_yayasan_tunas"
+    ]
+   }
+  },
+  {
+   "id": "galang",
+   "name": "Galang \"Si Jam\"",
+   "tier": 2,
+   "role": "Juru ledak bayaran",
+   "if": {
+    "all": [
+     "b_bahan_peledak",
+     "galang_ditangkap"
+    ]
+   }
+  },
+  {
+   "id": "jm",
+   "name": "\"Jalan Merdeka\"",
+   "tier": 5,
+   "role": "Rekening JM di lingkaran istana",
+   "if": {
+    "all": [
+     "b_jalan_merdeka"
+    ]
+   }
   }
  ],
  "links": [
@@ -7270,6 +9555,157 @@ window.VN_DATA = {
     "all": [
      "b_bw_baskara",
      "b_ponsel_lapas"
+    ]
+   }
+  },
+  {
+   "from": "danakilat",
+   "to": "kilatdata",
+   "label": "Merek dagang PT Kilat Data Nusantara",
+   "if": {
+    "all": [
+     "b_data_danakilat"
+    ]
+   }
+  },
+  {
+   "from": "kilatdata",
+   "to": "bankkarya",
+   "label": "Data peminjam dipakai untuk kredit fiktif",
+   "if": {
+    "all": [
+     "b_data_danakilat"
+    ]
+   }
+  },
+  {
+   "from": "bankkarya",
+   "to": "tunas",
+   "label": "Dana kredit disapu ke Koperasi Tunas",
+   "if": {
+    "all": [
+     "b_tunas_koperasi"
+    ]
+   }
+  },
+  {
+   "from": "rudy",
+   "to": "bankkarya",
+   "label": "Memerintahkan mitra penyalur",
+   "if": {
+    "all": [
+     "b_memo_rudy"
+    ]
+   }
+  },
+  {
+   "from": "wibisono",
+   "to": "tunas",
+   "label": "Merancang struktur perusahaan Tunas",
+   "if": {
+    "all": [
+     "b_tunas_koperasi",
+     "b_tunas_jaringan"
+    ]
+   }
+  },
+  {
+   "from": "meridian",
+   "to": "kilatdata",
+   "label": "Menerima data pengguna (KNP-SEA)",
+   "if": {
+    "all": [
+     "b_server_kilat"
+    ]
+   }
+  },
+  {
+   "from": "meridian_analytics",
+   "to": "meridian",
+   "label": "Bagian dari grup Meridian",
+   "if": {
+    "all": [
+     "b_server_kilat"
+    ]
+   }
+  },
+  {
+   "from": "melinda",
+   "to": "tunas",
+   "label": "Pengadaan lewat CV Tunas Logistik",
+   "if": {
+    "all": [
+     "b_yayasan_tunas"
+    ]
+   }
+  },
+  {
+   "from": "gubernur",
+   "to": "melinda",
+   "label": "Suami ketua yayasan; menetapkan yayasan sebagai penyalur",
+   "if": {
+    "all": [
+     "b_yayasan_tunas"
+    ]
+   }
+  },
+  {
+   "from": "gubernur",
+   "to": "rudy",
+   "label": "Kakak kandung",
+   "if": {
+    "all": [
+     "b_memo_rudy"
+    ]
+   }
+  },
+  {
+   "from": "galang",
+   "to": "garda",
+   "label": "Dibayar lewat Garda Sakti",
+   "if": {
+    "all": [
+     "galang_bersaksi"
+    ]
+   }
+  },
+  {
+   "from": "galang",
+   "to": "tunas",
+   "label": "Pembayaran via CV Tunas Keamanan",
+   "if": {
+    "all": [
+     "galang_bersaksi"
+    ]
+   }
+  },
+  {
+   "from": "tunas",
+   "to": "jm",
+   "label": "Iuran bulanan ke rekening JM",
+   "if": {
+    "all": [
+     "b_peta_tunas"
+    ]
+   }
+  },
+  {
+   "from": "tunas",
+   "to": "wiratama",
+   "label": "Aliran ke anak usaha Wiratama",
+   "if": {
+    "all": [
+     "b_peta_tunas"
+    ]
+   }
+  },
+  {
+   "from": "tunas",
+   "to": "gubernur",
+   "label": "Dana kampanye Gubernur",
+   "if": {
+    "all": [
+     "b_peta_tunas"
     ]
    }
   }

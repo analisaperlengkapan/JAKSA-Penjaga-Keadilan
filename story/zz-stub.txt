@@ -1,15 +1,15 @@
-@@SAGA 3 | Batang | Sulit | stub
-@@ACT 10 | Stub | stub | Asisten Pidana Khusus · Jaksa Madya · Kejati Nusa Karya
-=== 3101 | Stub
+@@SAGA 4 | Dahan | Sangat Sulit | stub
+@@ACT 14 | Stub | stub | Direktur Penyidikan · Jaksa Utama Muda · Kejaksaan Agung
+=== 4101 | Stub
 @place X
 @time X
 @focus X
 @note X
 narrator: stub
 ? stub
-* [10 FIN:s2] a
+* [10 FIN:s3] a
 > a
 ! a
-* [5 FIN:s2] b
+* [5 FIN:s3] b
 > b
 ! b
