@@ -194,7 +194,7 @@ hakim: Penuntut umum, bagaimana sikap Saudara?
 > Dakwaan dibacakan dengan gagah. Tetapi jika satu unsur saja gagal dibuktikan, Seno bisa lolos sepenuhnya.
 ! Dakwaan tunggal berisiko bila satu unsur tidak terbukti. Bentuk dakwaan perlu disesuaikan dengan kekuatan alat bukti.
 ? Wibisono menolak bicara dengan alasan rahasia jabatan. Apa sikapmu?
-* [10 i+2 +wibisono_diperiksa] Ajukan bahwa pemeriksaan notaris telah memperoleh persetujuan Majelis Kehormatan Notaris, dan tanyakan fakta pembuatan akta, bukan isi rahasia para penghadap yang tidak relevan.
+* [10 i+2 t+3 +wibisono_diperiksa] Ajukan bahwa pemeriksaan notaris telah memperoleh persetujuan Majelis Kehormatan Notaris, dan tanyakan fakta pembuatan akta, bukan isi rahasia para penghadap yang tidak relevan.
 > Wibisono mengangguk dengan sopan dan menjawab setiap pertanyaan dengan kalimat yang sempurna tetapi kosong. Satu jawaban tergelincir: ia mengaku "membantu menyusun" struktur usaha Seno, bukan sekadar mencatat kehendak penghadap.
 ! Untuk kepentingan proses peradilan, penuntut umum dapat memanggil notaris dengan persetujuan Majelis Kehormatan Notaris menurut UU Jabatan Notaris. Rahasia jabatan tidak melindungi keterlibatan dalam kejahatan.
 * [3 t+3] Desak Wibisono di depan sidang sampai ia menyebut siapa "Pak W".
@@ -295,7 +295,7 @@ dimas: Penagih DanaKilat dan sopir Seno. Satu orang, dua majikan, dan satu jerik
 narrator: Di papan gabus, Sari memindahkan dua foto yang selama ini terpisah jauh, Rio dan Seno, lalu menaruh foto buram Kobra di antara keduanya.
 yoga: Ada kabar dari intel Polres. Kobra terlihat di warung dekat jalan lintas provinsi satu jam lalu. Tim kami butuh empat puluh menit untuk siap.
 ? Bagaimana menangkap Kobra?
-* [10 i+2 +b_kobra_ganda +kobra_tertangkap] Serahkan penangkapan kepada penyidik Polri dengan surat perintah; kamu menyiapkan berkas dan memastikan bukti CCTV disita dengan benar.
+* [10 i+2 t+3 +b_kobra_ganda +kobra_tertangkap] Serahkan penangkapan kepada penyidik Polri dengan surat perintah; kamu menyiapkan berkas dan memastikan bukti CCTV disita dengan benar.
 > Empat puluh menit terasa seperti empat jam. Tetapi Kobra ditangkap di warung yang sama, sedang menghabiskan kopi kedua. Ia tidak melawan; ia hanya tertawa.
 ! Penangkapan adalah kewenangan penyidik dan harus disertai surat perintah. Jaksa berperan memastikan bukti dan berkas memenuhi syarat.
 * [2 i-1 t+10 +b_kobra_ganda ->1551] Tidak ada waktu. Ambil mobil dinas dan kejar sendiri sebelum dia pergi.
@@ -336,7 +336,7 @@ dimas: Notaris yang sama. Kantor yang sama. Dua perusahaan cangkang. Satu untuk 
 endah: Dan satu penagih untuk menakut-nakuti siapa pun yang terlalu dekat. Wibisono bukan pencuri, {nama}. Ia arsitek. Ia menjual cara mencuri kepada siapa pun yang bisa membayar.
 narrator: Tiba-tiba kamu mengerti mengapa surat merpati itu menulis "periksa siapa yang memegang stempel". Bukan Tono. Orang yang mengajari Tono.
 ? Bagaimana kamu memproses dugaan keterlibatan Wibisono?
-* [10 i+2 l+1 +b_akta_berkah +wibisono_disidik] Kumpulkan bukti peran aktifnya (buku kas Tono, panggilan Kobra, pola akta), ajukan persetujuan Majelis Kehormatan Notaris, dan minta PPATK menelusuri aliran "jasa legal" ke rekeningnya.
+* [10 i+2 l+1 t+5 +b_akta_berkah +wibisono_disidik] Kumpulkan bukti peran aktifnya (buku kas Tono, panggilan Kobra, pola akta), ajukan persetujuan Majelis Kehormatan Notaris, dan minta PPATK menelusuri aliran "jasa legal" ke rekeningnya.
 > Telaahanmu setebal dua puluh halaman. Endah membacanya di mejanya sampai larut, lalu menulis satu kata di agendanya dan menggarisbawahinya dua kali.
 ! Notaris yang secara aktif merancang dan menikmati hasil kejahatan dapat dimintai pertanggungjawaban pidana, termasuk pencucian uang. Notaris juga termasuk pihak pelapor transaksi mencurigakan.
 * [4 +b_akta_berkah] Panggil Wibisono hari ini juga untuk menjelaskan. Kalau tidak bersalah, dia pasti mau datang.

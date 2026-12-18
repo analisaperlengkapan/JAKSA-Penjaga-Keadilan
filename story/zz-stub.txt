@@ -1,15 +1,15 @@
-@@SAGA 2 | Akar Tunggang | Menengah | stub
-@@ACT 6 | Stub | stub | Kepala Seksi Pidana Khusus · Jaksa Pratama · Kejari Tanjung Sela
-=== 2101 | Stub
+@@SAGA 3 | Batang | Sulit | stub
+@@ACT 10 | Stub | stub | Asisten Pidana Khusus · Jaksa Madya · Kejati Nusa Karya
+=== 3101 | Stub
 @place X
 @time X
 @focus X
 @note X
 narrator: stub
 ? stub
-* [10 FIN:s1] a
+* [10 FIN:s2] a
 > a
 ! a
-* [5 FIN:s1] b
+* [5 FIN:s2] b
 > b
 ! b

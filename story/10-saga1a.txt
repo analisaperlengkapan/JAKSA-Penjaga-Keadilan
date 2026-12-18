@@ -537,7 +537,7 @@ yoga: Jadi akun Mira tidak diretas. Akunnya memang dipegang orang lain sejak awa
 ratna: Satu hal lagi. DanaKilat lambat sekali merespons permintaan data. Biasanya platform sebesar itu punya tim kepatuhan yang cepat. Mereka malah mengirim surat keberatan.
 dimas: Kalau dompet kripto itu dikosongkan malam ini, guru-guru pulang dengan tangan kosong.
 ? Langkah apa yang kamu sarankan kepada penyidik?
-* [10 i+2 l+2 +b_va_danakilat +b_login_rio +aset_diblokir ->1351] Minta pemblokiran rekening dan pembekuan aset kripto sekarang, sita perangkat Rio secara sah, dan telusuri apakah Rio menyiapkan pelarian.
+* [10 i+2 l+2 t+3 +b_va_danakilat +b_login_rio +aset_diblokir ->1351] Minta pemblokiran rekening dan pembekuan aset kripto sekarang, sita perangkat Rio secara sah, dan telusuri apakah Rio menyiapkan pelarian.
 > Pukul 22.40, rekening induk diblokir dan bursa kripto membekukan dompet yang ditandai. Ratna menutup laptop. "Dua jam lagi, ini semua sudah di luar negeri."
 ! Penyidik dapat memblokir rekening dan PPATK dapat menunda transaksi yang diduga hasil kejahatan. Kecepatan bertindak menentukan apakah aset korban masih bisa diselamatkan.
 * [5 +b_va_danakilat] Tangkap Mira sekarang. Dia wajah perkara ini, dan publik menunggu.
@@ -618,7 +618,7 @@ kobra: Bu Ratih Kusumawati? Saya dari PT Garda Tagih, mitra DanaKilat. Ibu punya
 ratih: Saya tidak pernah pinjam di DanaKilat. Saya cuma transfer arisan lewat aplikasinya!
 narrator: Kobra melihatmu dan seragammu. Matanya menyipit sedetik, lalu ia tertawa kecil dan pergi tanpa sepatah kata pun.
 ? Apa yang kamu lakukan?
-* [10 i+2 l+1 +b_pinjol_palsu +b_kobra_tato +danakilat_curiga] Bantu Bu Ratih melaporkan pencurian data dan penagihan dengan ancaman ke polisi dan otoritas jasa keuangan, catat ciri penagih, dan simpan pola ini di catatan perkaramu.
+* [10 i+2 l+1 t+3 +b_pinjol_palsu +b_kobra_tato +danakilat_curiga] Bantu Bu Ratih melaporkan pencurian data dan penagihan dengan ancaman ke polisi dan otoritas jasa keuangan, catat ciri penagih, dan simpan pola ini di catatan perkaramu.
 > Laporan dibuat. Ratna, ketika kamu menelepon, terdiam sebentar. "Bu Ratih bukan satu-satunya. Ada sebelas korban arisan yang tiba-tiba punya pinjaman di DanaKilat."
 ! Penggunaan data pribadi tanpa hak dan penagihan dengan ancaman dapat dipidana. Mencatat pola dari perkara berbeda membantu mengungkap kejahatan yang lebih besar.
 * [5 i+1 +b_kobra_tato] Usir penagih itu dan suruh Bu Ratih mengabaikan tagihan.
