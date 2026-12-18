@@ -1,0 +1,319 @@
+// =====================================================================
+// SAGA IV · DAHAN — bagian B (Akta 16–17 + ending Saga IV)
+// Makelar perkara, wajah palsu, dan tangan yang menepuk bahumu.
+// =====================================================================
+
+@@CAST
+teddy | Teddy Kurniawan | TK | Mantan pejabat pengadilan · "konsultan hukum" | Makelar Perkara | #b69f86 | suit bald glasses | Teddy Kurniawan, mantan pejabat pengadilan yang pensiun dengan rumah lebih besar dari gedung pengadilan tempatnya bekerja.
+paulus | Paulus Hendrawan | PH | Hakim Agung · Kamar Pidana | Hakim Agung | #c8c1a5 | grey glasses suit | Paulus Hendrawan, hakim agung yang menyimpan setiap amplop yang dikembalikannya, lengkap dengan foto.
+rizal | Rizal Fahmi | RF | Anggota DPR · Komisi Hukum | Anggota DPR | #b8a6c8 | suit short mustache | Rizal Fahmi, anggota DPR yang paling keras bertanya, dan paling cepat lupa pertanyaannya sendiri.
+@@END
+
+// ---------------------------------------------------------------------
+@@ACT 16 | Palu yang Dibeli | Makelar perkara dan rumah yang dindingnya uang | Pelaksana Tugas Jaksa Agung Muda Pidana Khusus · Jaksa Utama Madya · Kejaksaan Agung
+// ---------------------------------------------------------------------
+
+@@CLUE b_sadap_teddy | Percakapan Teddy | Hasil penyadapan yang sah: Teddy menawarkan "mengatur" putusan kasasi Menteri dan Lintang kepada kedua belah pihak sekaligus.
+@@CLUE b_catatan_makelar | Buku kode makelar | Catatan Teddy: nomor perkara, inisial, dan nominal. Sebagian inisial cocok dengan hakim; sebagian lagi tidak pernah menerima apa pun.
+@@CLUE b_rekaman_paulus | Amplop yang dikembalikan | Hakim Agung Paulus Hendrawan menyimpan foto dan rekaman setiap upaya suap yang ia tolak, termasuk dari utusan Teddy.
+@@CLUE b_teddy_pelanggan | Pelanggan di gedungmu | Teddy menyebut seorang pejabat tinggi Kejaksaan pernah memakai jasanya: "orang yang suka menepuk bahu".
+
+@@NODE teddy | Teddy Kurniawan | 4 | Makelar perkara di pengadilan tertinggi | ?b_sadap_teddy|b_catatan_makelar
+@@LINK teddy | iskandar | Menawarkan pengaturan putusan kasasi | ?b_sadap_teddy
+@@LINK teddy | lintang | Menawarkan pengaturan putusan kasasi | ?b_sadap_teddy
+
+=== 4301 | Tawaran untuk Dua Pihak
+@place Gedung Bundar · Ruang JAM Pidsus
+@time Tahun 10 · Bulan ke-5
+@bg agung
+@echelon Pelaksana Tugas Jaksa Agung Muda Pidana Khusus · Jaksa Utama Madya · Kejaksaan Agung
+@focus Mafia peradilan: pengumpulan bukti suap terhadap proses pengadilan dan penyadapan yang sah.
+@note Perkara Menteri Iskandar dan Lintang sampai di tingkat kasasi. Seorang perantara menghubungi stafmu: Teddy Kurniawan, mantan pejabat pengadilan, "bisa memastikan" kasasi dimenangkan penuntut umum.
+narrator: Pesan itu datang ke ponsel sekretarismu dari nomor yang tidak terdaftar. "Pak JAM Pidsus tentu ingin kasasi berjalan lancar. Teman saya bisa membantu. Gratis untuk kali pertama."
+maya: (Maya kini Direktur Penyidikan, menggantikanmu) Nomornya terhubung ke Teddy Kurniawan. Pensiunan pejabat pengadilan. Rumahnya di Jakarta Selatan punya garasi untuk sembilan mobil.
+maya: Sumber kami di pihak Lintang bilang Teddy juga menawarkan hal yang sama kepada mereka: kasasi dimenangkan terdakwa. Ia menjual palu ke dua pihak, Pak.
+narrator: "Gratis untuk kali pertama." Seperti penagih pinjaman daring yang menawarkan bunga nol persen di bulan pertama.
+? Bagaimana kamu menanggapi tawaran Teddy?
+* [10 i+3 l+1 t+5 +b_sadap_teddy +teddy_diselidiki] Jangan menanggapi. Buka penyelidikan atas Teddy, ajukan penyadapan sesuai ketentuan undang-undang, dan koordinasikan dengan Komisi Yudisial serta badan pengawas pengadilan tanpa membocorkan nama.
+> Dalam tiga minggu, rekaman penyadapan mengungkap Teddy menawarkan hal yang sama kepada Lintang dengan harga dua ratus miliar. Kepada stafmu, ia hanya minta "dikenang".
+! Upaya memengaruhi putusan pengadilan dengan imbalan adalah suap. Penyadapan hanya dilakukan sesuai ketentuan undang-undang, dan pengawasan hakim melibatkan Komisi Yudisial dan badan pengawas Mahkamah Agung.
+* [5 +teddy_diselidiki] Laporkan tawaran itu kepada Mahkamah Agung dan Komisi Yudisial, lalu tunggu.
+> Laporanmu diterima. Pemeriksaan etik dijadwalkan. Teddy, yang punya kawan di mana-mana, mendengar tentang laporan itu sebelum jadwalnya ditetapkan.
+! Pelaporan ke lembaga pengawas tepat, tetapi tindak pidana suap juga memerlukan penyelidikan penegak hukum agar bukti tidak hilang.
+* [0 i-15 END:palu_dibeli] Balas: "Kalau memang gratis, silakan." Kemenangan kasasi penting bagi perkara negara.
+> Kasasi dimenangkan. Setahun kemudian, catatan Teddy disita dalam perkara lain. Di halaman tiga, namamu tertulis di samping kata "gratis".
+! Menerima "bantuan" pengaturan putusan, sekalipun untuk kepentingan negara, adalah keterlibatan dalam mafia peradilan dan menghancurkan keabsahan putusan.
+
+=== 4302 | Rumah yang Dindingnya Uang
+@place Kediaman Teddy Kurniawan · Jakarta Selatan
+@time Tahun 10 · Bulan ke-6 · 06.00
+@bg night
+@focus Penggeledahan, penyitaan aset dalam jumlah besar, dan menjaga kehormatan lembaga lain.
+@note Penggeledahan rumah Teddy menemukan uang tunai dalam berbagai mata uang dan emas batangan. Buku catatannya memuat nomor perkara, inisial, dan nominal.
+narrator: Brankas pertama dibuka. Lalu yang kedua. Lalu lemari pakaian yang ternyata berisi tumpukan uang dolar dalam kantong plastik vakum, disusun seperti bantal.
+maya: Hitungan sementara sembilan ratus dua puluh miliar dalam rupiah, ditambah emas batangan lima puluh satu kilogram. Mesin hitung kami panas, Pak.
+narrator: Di meja kerja Teddy, buku catatan bersampul kulit. Nomor perkara, inisial, nominal. Puluhan perkara selama bertahun-tahun. Beberapa inisial dilingkari, beberapa dicoret, satu diberi tanda silang dan kata "MENOLAK".
+teddy: Itu catatan harapan, Pak. Bukan catatan transaksi. Separuh nama di situ tidak pernah menerima apa pun. Saya hanya menjual kesan bahwa saya bisa.
+narrator: Kalimat itu, anehnya, mungkin benar. Dan itu justru membuat buku catatan ini berbahaya bagi orang-orang yang tidak bersalah.
+? Bagaimana kamu menangani buku catatan dan inisial di dalamnya?
+* [10 i+3 l+2 +b_catatan_makelar +catatan_dijaga] Sita sebagai barang bukti, jangan umumkan inisial apa pun; uji setiap inisial dengan bukti aliran dana sebelum menyebut siapa pun; serahkan dugaan pelanggaran etik kepada Komisi Yudisial dan badan pengawas secara tertutup.
+> Dari tiga puluh inisial, hanya empat yang terbukti menerima aliran dana. Inisial yang diberi tanda "MENOLAK" membawamu ke seorang hakim agung yang menyimpan sesuatu.
+! Bukti yang menyebut pihak lain harus diuji sebelum diumumkan. Menjaga kehormatan orang yang belum terbukti melindungi lembaga peradilan sekaligus kredibilitas penyidikan.
+* [5 +b_catatan_makelar] Sita dan periksa semua yang inisialnya tercantum, satu per satu, secara terbuka.
+> Pemanggilan terbuka puluhan hakim mengguncang pengadilan. Sebagian besar tidak bersalah, dan namanya kini selamanya terkait dengan "buku Teddy".
+! Pemeriksaan terbuka atas nama-nama yang belum diuji dapat merusak kehormatan orang yang tidak bersalah dan membuat lembaga peradilan defensif.
+* [1 i-3 t+5] Bocorkan beberapa inisial ke media supaya publik mendukung pembersihan pengadilan.
+> Media berpesta. Dua hakim yang tidak bersalah mengajukan gugatan. Teddy tertawa di sel. "Anda melakukan pekerjaan saya, Pak: menjual kesan."
+! Membocorkan bahan penyidikan yang belum diuji melanggar kerahasiaan dan dapat merugikan pihak yang tidak bersalah.
+? Inisial yang diberi tanda "MENOLAK" adalah P.H. Apa yang kamu lakukan?
+* [10 i+1 ->4351] Minta waktu bertemu Hakim Agung P.H. secara resmi, melalui jalur kelembagaan, sebagai saksi.
+> Surat permohonanmu dijawab dalam sehari, dengan satu kalimat tulisan tangan: "Saya sudah menunggu ada yang bertanya."
+! Hakim yang menolak suap dapat menjadi saksi penting. Pemeriksaannya dilakukan dengan menghormati kemandirian kekuasaan kehakiman.
+* [5] Tidak perlu. Orang yang menolak tidak relevan dengan perkara suap.
+> Inisial P.H. tetap di buku catatan, dengan tanda silang yang tidak pernah kamu pahami.
+! Saksi yang pernah ditawari suap dapat memberi gambaran modus dan bukti penting, meskipun ia menolak.
+
+=== 4351 | Amplop yang Dikembalikan
+@branch 4302
+@next 4303
+@place Mahkamah Agung · Ruang Kerja Hakim Agung
+@time Tahun 10 · Bulan ke-7
+@bg court
+@focus Hakim sebagai saksi dan bukti dari pihak yang menolak suap.
+@note Hakim Agung Paulus Hendrawan menyimpan dokumentasi setiap upaya suap yang ia tolak selama dua belas tahun.
+narrator: Ruang kerja Hakim Agung Paulus penuh buku hingga langit-langit dan berbau kayu cendana. Ia menuangkan teh untukmu dengan tangan yang sedikit gemetar karena usia.
+paulus: Dua belas tahun. Tiga puluh tujuh amplop. Saya kembalikan semuanya. Tapi sebelum mengembalikan, saya memotretnya, mencatat siapa yang datang, dan menyimpan rekaman dari ponsel di saku jas saya.
+paulus: Orang mengira hakim yang menolak suap adalah pahlawan. Bukan. Kami hanya orang yang kelelahan. Ambil ini. Saya sudah terlalu tua untuk menyimpannya sendirian.
+narrator: Flashdisk itu berisi foto, catatan, dan rekaman. Di salah satu rekaman, utusan Teddy berkata: "Pak Hakim, ini titipan. Bukan dari Teddy saja. Ada orang Kejaksaan juga yang ingin perkara ini aman."
+? Bagaimana bukti dari Hakim Agung Paulus diperlakukan?
+* [10 i+2 +b_rekaman_paulus +paulus_bersaksi] Terima dengan berita acara penyerahan, uji keaslian rekaman, dan periksa Hakim Agung Paulus sebagai saksi dengan memperhatikan kemandirian kehakiman.
+> Rekaman diuji dan dinyatakan asli. "Orang Kejaksaan juga." Kamu memutar kalimat itu sebelas kali malam itu.
+! Bukti dari saksi yang diserahkan sukarela tetap harus dicatat dan diuji keasliannya. Pemeriksaan hakim sebagai saksi menghormati kemandirian peradilan.
+* [5 +b_rekaman_paulus] Ambil flashdisk itu dan berterima kasih. Rekaman bisa diuji nanti.
+> Flashdisk itu masuk tasmu. Tanpa berita acara, Hadi Prasetyo kelak bertanya di sidang: "Bagaimana kami tahu isinya tidak berubah sejak di tas Anda?"
+! Bukti yang diserahkan tanpa berita acara rentan dipersoalkan keasliannya.
+
+=== 4303 | Rapat Dengar Pendapat
+@place Gedung DPR · Ruang Rapat Komisi Hukum
+@time Tahun 10 · Bulan ke-8
+@bg palace
+@focus Akuntabilitas kepada DPR dan kerahasiaan materi penyidikan.
+@note Komisi Hukum DPR memanggil Kejaksaan Agung dalam rapat dengar pendapat. Beberapa anggota menuntut daftar nama dalam buku Teddy dan mempertanyakan penyidikan Wiratama.
+narrator: Ruang rapat Komisi Hukum berbentuk tapal kuda. Kamu duduk di samping Wakil Jaksa Agung Johan Saputra, yang mewakili Jaksa Agung. Kamera televisi menyala merah di setiap sudut.
+rizal: Saudara Plt. JAM Pidsus! Publik berhak tahu nama-nama hakim di buku makelar itu! Dan kenapa Saudara menyidik Wiratama, perusahaan yang membuka lapangan kerja untuk ratusan ribu rakyat? Apa ini pesanan pesaing?
+narrator: Johan menepuk bahumu dua kali, pelan, di bawah meja. "Jawab dengan tenang," bisiknya. Lalu, keras, ke mikrofon: "Kejaksaan tentu menghormati setiap masukan anggota dewan, termasuk soal fokus penyidikan."
+narrator: "Termasuk soal fokus penyidikan." Kalimat yang terdengar netral. Kalimat yang, di telinga wartawan, berarti Kejaksaan mungkin mengubah arah.
+? Bagaimana kamu menjawab di depan DPR?
+* [10 i+2 l+3 +rdp_tegas] Jelaskan proses dan dasar hukum penyidikan secara terbuka, tolak menyebut nama yang belum diuji karena melanggar kerahasiaan dan praduga tak bersalah, dan tegaskan bahwa penyidikan berjalan berdasarkan bukti, bukan pesanan.
+> Rizal memotongmu tiga kali. Kamu menyelesaikan kalimatmu tiga kali. Di akhir rapat, ketua komisi berkata, "Jawaban yang membosankan, Saudara. Itu pujian." Johan tidak menepuk bahumu lagi.
+! Kejaksaan bertanggung jawab kepada publik dan DPR melalui fungsi pengawasan, tetapi materi penyidikan yang belum diuji wajib dirahasiakan.
+* [5 l+1] Jawab singkat dan biarkan Wakil Jaksa Agung yang menjelaskan arah kebijakan.
+> Johan berbicara dua puluh menit tentang "keseimbangan antara penegakan hukum dan iklim investasi". Malam itu, saham Wiratama naik empat persen.
+! Pimpinan perkara sebaiknya menjelaskan prosesnya sendiri agar tidak terjadi penafsiran yang keliru tentang arah penyidikan.
+* [1 i-2 t+5] Sebutkan beberapa nama dari buku Teddy untuk menunjukkan Kejaksaan serius.
+> Nama-nama itu menjadi berita utama. Dua di antaranya tidak pernah menerima apa pun. Rapat berakhir dengan sorakan; penyidikanmu berakhir dengan tiga gugatan.
+! Membuka nama yang belum diuji di forum publik melanggar asas praduga tak bersalah dan kerahasiaan penyidikan.
+
+=== 4304 | Kasasi
+@place Gedung Bundar · Ruang Pemeriksaan
+@time Tahun 10 · Bulan ke-10
+@bg agung
+@focus Putusan kasasi, saksi pelaku makelar, dan petunjuk tentang orang dalam.
+@note Mahkamah Agung memutus kasasi Menteri Iskandar dan Daniel Lintang sesuai tuntutan. Teddy, yang terancam pidana berat, meminta bicara empat mata.
+narrator [?menteri_tersangka]: Putusan kasasi dibacakan Senin pagi. Menteri Iskandar Mulya dan Daniel Lintang: pidana berat, uang pengganti, dan perampasan aset. Palu yang hendak dibeli Teddy tidak pernah terjual.
+narrator: Teddy duduk di ruang pemeriksaan dengan kemeja tahanan yang membuatnya tampak lebih kecil. Ia meminta kopi hitam dan meminumnya sebelum dingin.
+teddy: Saya akan bicara tentang satu pelanggan, Pak. Satu saja. Sebagai investasi untuk masa tua saya yang kini sepertinya akan panjang dan sempit.
+teddy: Ada orang di gedung Anda sendiri yang pernah memakai jasa saya. Untuk perkara lain, bertahun-tahun lalu. Orang yang ramah. Orang yang suka menepuk bahu orang lain dua kali.
+narrator: Dua kali. Kamu merasakan sentuhan itu lagi di bahumu, di bawah meja rapat DPR.
+narrator: Malamnya, amplop bercap merpati di meja rumah dinasmu. Kamu tidak tahu bagaimana amplop itu sampai di sana. "Perhatikan siapa yang menepuk bahumu."
+? Apa yang kamu lakukan dengan petunjuk Teddy?
+* [10 i+2 l+1 +b_teddy_pelanggan +petunjuk_dicatat] Catat keterangan Teddy dalam berita acara resmi dengan penasihat hukumnya, tanpa menyebut nama yang ia isyaratkan, dan laporkan langsung kepada Jaksa Agung secara tertulis.
+> Jaksa Agung Arief membaca laporanmu di ruangannya, lalu mengunci laci dan mengantongi kuncinya. "Kita tidak pernah membicarakan ini. Lanjutkan bekerja. Dan hati-hati."
+! Keterangan yang mengarah kepada pejabat di internal lembaga harus dicatat resmi dan dilaporkan kepada pimpinan tertinggi untuk menjaga independensi penanganannya.
+* [4 +b_teddy_pelanggan] Simpan keterangan itu di kepala. Terlalu berbahaya untuk dicatat.
+> Kamu tidak menulis apa pun. Tetapi kamu mulai memperhatikan siapa yang menepuk bahu siapa di lorong Gedung Bundar.
+! Informasi penting yang tidak dicatat tidak dapat ditindaklanjuti secara resmi dan hilang bila sesuatu terjadi pada orang yang mengingatnya.
+
+// ---------------------------------------------------------------------
+@@ACT 17 | Wajah Palsu | Video dua puluh detik dan wajahmu sendiri yang menerima suap | Jaksa Agung Muda Pidana Khusus · Jaksa Utama · Kejaksaan Agung
+// ---------------------------------------------------------------------
+
+@@CLUE b_deepfake_sumber | Wajah dari absensi | Video palsu dilatih dari rekaman wajah sistem absensi biometrik Kejaksaan yang dipasok PT Rupa Data, anak usaha Kilat Data.
+@@CLUE b_bagas_jc | Pengakuan sang pembuat | Pembuat video mengaku dipekerjakan Kilat Data dan menyerahkan berkas proyek, termasuk catatan pemesan.
+@@CLUE b_johan_pesan | Pemesan video | Pesan terenkripsi dari ajudan Wakil Jaksa Agung Johan Saputra memesan video "sebelum JAM Pidsus menyentuh Wiratama"; dibayar Meridian Trust.
+
+@@NODE rupadata | PT Rupa Data | 3 | Pemasok absensi biometrik & pembuat video palsu | ?b_deepfake_sumber
+@@NODE johan | Wakil JA Johan Saputra | 5 | Memesan video palsu terhadapmu | ?b_johan_pesan
+@@LINK kilatdata | rupadata | Anak usaha | ?b_deepfake_sumber
+@@LINK johan | rupadata | Memesan video palsu | ?b_johan_pesan
+@@LINK meridian_trust | johan | Membayar pesanan video | ?b_johan_pesan
+@@LINK johan | baskara | Melindungi Wiratama dari dalam Kejaksaan | ?b_johan_pesan
+
+=== 4401 | Dua Puluh Detik
+@place Rumah Dinas JAM Pidsus · Ruang Keluarga
+@time Tahun 11 · Bulan ke-1 · 05.30
+@bg night
+@focus Ketika penegak hukum dituduh: menghormati pemeriksaan, bukan melawannya.
+@note Video dua puluh detik menyebar: kamu menerima tas berisi uang dari seorang lelaki di parkiran. Wajahmu, suaramu, jam tanganmu. Jaksa Agung menonaktifkanmu sementara sambil menunggu pemeriksaan.
+narrator: Kamu baru sebulan dilantik sebagai Jaksa Agung Muda Pidana Khusus. Pangkat Jaksa Utama. Seragam barumu masih berbau toko.
+narrator: Ponselmu berbunyi pukul 05.30. Lalu tidak berhenti. Video dua puluh detik, diunggah akun anonim, ditonton empat juta kali sebelum matahari terbit. Kamu, di parkiran gelap, menerima tas hitam. Kamu berkata, "Aman. Wiratama tidak akan disentuh." Suaramu. Caramu menggaruk alis.
+narrator: Kamu tidak pernah berada di parkiran itu. Kamu tahu itu. Empat juta orang tidak.
+arief: (telepon) Saya harus menonaktifkan Anda sementara. Bukan karena saya percaya video itu. Karena prosedur. Pengawasan akan memeriksa. Biarkan mereka bekerja.
+johan: (pesan singkat) Saya sangat prihatin. Saya tahu Anda orang baik. Kalau butuh apa pun, pintu saya selalu terbuka.
+? Bagaimana kamu menghadapi tuduhan itu?
+* [10 i+3 l+2 +taat_pemeriksaan] Terima penonaktifan, serahkan diri pada pemeriksaan pengawasan, minta pemeriksaan forensik independen atas video, dan laporkan pembuat serta penyebarnya sebagai tindak pidana manipulasi informasi elektronik.
+> Kamu menyerahkan kartu identitas dinas dan ponsel kerjamu dengan berita acara. Di luar rumah dinas, wartawan berkerumun. Kamu hanya berkata: "Saya akan diperiksa. Itu yang semestinya."
+! Pejabat yang dituduh wajib tunduk pada pemeriksaan. Manipulasi informasi elektronik agar seolah-olah autentik dapat dipidana menurut UU ITE, dan penggunaan data biometrik tanpa hak melanggar UU Pelindungan Data Pribadi.
+* [4 l+1 t+5] Gelar konferensi pers sendiri dan sebut video itu rekayasa Wiratama.
+> Konferensi pers itu ditonton dua juta orang. Satu juta percaya padamu. Satu juta lagi menganggapmu panik. Pengawasan mencatat bahwa kamu "mendahului pemeriksaan".
+! Membela diri di depan publik dengan menuduh pihak lain tanpa bukti dapat memperkeruh pemeriksaan dan melanggar asas praduga tak bersalah.
+* [0 i-8 t+10 END:wajah_runtuh] Pakai jaringanmu: minta kawan di media menurunkan video itu dan cari sendiri siapa pembuatnya, tanpa menunggu pemeriksaan.
+> Kawanmu di media menurunkan video itu dari satu kanal. Video itu muncul di seratus kanal lain dengan judul baru: "JAM Pidsus Berusaha Menghapus Bukti".
+! Upaya menghapus atau menekan peredaran bukti di luar prosedur, bahkan bukti palsu, akan ditafsirkan sebagai upaya menghalangi pemeriksaan.
+
+=== 4402 | Wajah dari Data
+@place Pusat Laboratorium Forensik · Unit Siber
+@time Tahun 11 · Bulan ke-2
+@bg server
+@focus Pembuktian video palsu: analisis forensik, sumber data latih, dan rantai bukti.
+@note Laboratorium forensik memeriksa video. Pertanyaannya bukan hanya apakah video itu palsu, tetapi dari mana pembuatnya mendapatkan begitu banyak rekaman wajah dan suaramu.
+narrator: Ruang laboratorium unit siber gelap, hanya diterangi layar-layar besar. Video dua puluh detik diputar bingkai demi bingkai, dan wajahmu terlihat aneh dalam gerakan lambat, seperti topeng yang hampir pas.
+narrator [?bagas_pulih]: Analis yang memimpin pemeriksaan berdiri dan menyalamimu dengan kedua tangan. Bagas Saputra. Dua puluh tujuh tahun, kacamata, kartu identitas laboratorium nasional.
+bagas [?bagas_pulih]: Pak Jaksa. Saya sudah bilang ke kakak saya, suatu hari saya mau kerja di laboratorium yang memutar pesan suara. Saya tidak menyangka pesan suara yang saya periksa suatu hari adalah suara Bapak.
+bagas [?bagas_pulih]: Ini palsu, Pak. Pantulan cahaya di mata tidak konsisten, dan sinkronisasi bibirnya tertinggal empat milidetik pada konsonan. Tapi yang paling menarik bukan itu.
+narrator [?bagas_lpka]: Analis laboratorium menunjukkan sesuatu yang membuatmu menahan napas. Di metadata tersembunyi video, sebuah tanda tangan digital pembuatnya: "bgs16".
+narrator [?bagas_lpka]: Bagas. Enam belas tahun, usianya saat kamu menuntutnya ke LPKA. Ia menandatangani karyanya dengan luka itu.
+narrator: Data latih video itu adalah ribuan potongan rekaman wajahmu dari sudut yang sama: kamera sistem absensi biometrik di lobi Gedung Bundar dan Kejati Nusa Karya. Setiap pagi, setiap sore, selama bertahun-tahun.
+maya: Sistem absensi biometrik Kejaksaan dipasok PT Rupa Data. Anak usaha Kilat Data Nusantara.
+narrator: DanaKilat. Dari arisan para guru di Waringin sampai wajahmu sendiri. Mereka tidak perlu mencuri datamu. Kamu menyerahkannya setiap pagi, dengan tersenyum ke kamera.
+? Apa langkahmu berikutnya?
+* [10 i+2 l+1 ?bagas_lpka +b_deepfake_sumber ->4451] Minta penyidik menelusuri "bgs16" secara sah. Kamu ingin bertemu Bagas, didampingi penyidik, sebelum orang lain menemukannya lebih dulu.
+> Penyidik melacak "bgs16" ke sebuah apartemen sewaan di pinggir kota. Kamu meminta ikut, sebagai saksi korban dan sebagai orang yang berutang penjelasan.
+! Korban dapat dimintai keterangan dan dilibatkan dalam proses sesuai kedudukannya, tetapi penindakan tetap dilakukan penyidik.
+* [10 i+2 ?bagas_pulih +b_deepfake_sumber +b_bagas_jc] Minta laporan ahli resmi dari tim Bagas, termasuk analisis sumber data latih, dan teruskan ke penyidik untuk menelusuri pemesan di Rupa Data.
+> Laporan Bagas setebal seratus dua puluh halaman. Halaman terakhir berisi lampiran yang ia temukan di server Rupa Data atas izin pengadilan: berkas proyek "WAJAH-JP", dengan catatan pemesan.
+! Laporan ahli yang menjelaskan metode dan temuannya dapat diuji di persidangan. Penelusuran ke pemesan memerlukan penyitaan data yang sah.
+* [5 +b_deepfake_sumber] Laporkan temuan ke pemeriksa pengawasan dan tunggu hasil resmi.
+> Pemeriksa pengawasan menerima laporan itu dan memasukkannya ke antrean. Kamu menunggu di rumah dinas, dengan televisi yang terus memutar wajahmu.
+! Menunggu proses resmi itu benar, tetapi korban dapat aktif membantu penyidik dengan informasi yang relevan.
+
+=== 4451 | bgs16
+@branch 4402
+@next 4403
+@place Apartemen Sewaan · Pinggir Ibu Kota
+@time Tahun 11 · Bulan ke-2 · 21.00
+@bg night
+@focus Pelaku muda yang pernah menjadi korban: tanggung jawab, kerja sama, dan kesempatan kedua.
+@note Penyidik menemukan Bagas, kini dua puluh tujuh tahun, di apartemen penuh perangkat komputer. Ia dibayar Kilat Data untuk membuat video itu.
+narrator: Apartemen itu gelap dan dingin, penuh kabel dan kotak mi instan. Bagas duduk di depan tiga monitor, tidak berbalik ketika penyidik masuk. Ia sudah tahu kamu akan datang.
+bagas: Bapak lama sekali. Saya menandatangani video itu dengan "bgs16" supaya Bapak tahu. Saya mau Bapak tahu rasanya dituduh atas sesuatu yang tidak Bapak lakukan.
+bagas: Kilat Data merekrut saya waktu keluar LPKA. Tidak ada yang mau menerima anak bekas narkoba, kecuali mereka. Mereka bayar dua kali gaji jaksa.
+narrator: Tangannya gemetar di atas papan ketik, sama seperti di ruang tunggu anak bertahun-tahun lalu.
+? Apa yang kamu katakan kepada Bagas?
+* [10 i+3 l+2 +b_bagas_jc +bagas_kembali] Akui kesalahanmu bertahun-tahun lalu tanpa membela diri; jelaskan bahwa ia tetap harus bertanggung jawab, tetapi dapat bekerja sama sebagai saksi pelaku dan mendapat perlindungan.
+> Bagas menatap layarnya lama. Lalu ia menyalin satu folder ke flashdisk dan menyerahkannya kepada penyidik. "WAJAH-JP. Catatan pemesan ada di dalam. Saya ingin, sekali saja, ada orang dewasa yang menepati kata-katanya."
+! Saksi pelaku yang bekerja sama dapat dipertimbangkan keringanannya. Mengakui kesalahan masa lalu bisa membuka kepercayaan yang dibutuhkan untuk mengungkap pelaku utama.
+* [4 t+5 +b_bagas_jc] Katakan bahwa ia penjahat sekarang, dan satu-satunya pilihan adalah mengaku.
+> Bagas menyerahkan folder itu dengan wajah datar. "Saya memang selalu penjahat di mata Bapak." Ia tidak mengatakan apa-apa lagi selama pemeriksaan.
+! Pendekatan yang merendahkan dapat menutup kerja sama yang lebih dalam, sekalipun bukti tetap diperoleh.
+
+=== 4403 | Siapa yang Memesan Wajahmu
+@place Gedung Merah Putih · Ruang Koordinasi
+@time Tahun 11 · Bulan ke-3
+@bg hq
+@focus Konflik kepentingan ketika atasan sendiri diduga terlibat; koordinasi dengan lembaga lain.
+@note Berkas proyek "WAJAH-JP" menunjukkan pemesan video adalah ajudan Wakil Jaksa Agung Johan Saputra, dan pembayaran dari Meridian Trust. Kamu korban, dan orang yang diduga memesan adalah atasanmu.
+narrator: Berkas "WAJAH-JP" dibuka di layar. Pesan terenkripsi, setelah dibuka ahli: "Selesaikan sebelum JAM Pidsus menyentuh Wiratama. Bapak ingin ini rapi." Pengirim: nomor milik ajudan pribadi Wakil Jaksa Agung.
+narrator: Pembayaran: Meridian Trust, Singapura. Rekening yang sama yang membayar biaya operasi Alya, pengacara Galang, dan iuran rekening JM.
+narrator: Kamu ingat tepukan dua kali di bahu. Di lobi pertama kali. Di rapat DPR. "Pintu saya selalu terbuka."
+arief: Anda korban dalam perkara ini, dan orang yang diduga adalah Wakil Jaksa Agung. Siapa pun di gedung ini yang menyidiknya akan dituduh berpihak. Apa saran Anda?
+? Apa saranmu kepada Jaksa Agung?
+* [10 i+4 l+3 ?b_bagas_jc +b_johan_pesan +johan_kpk] Serahkan penanganan dugaan tindak pidana Johan kepada Komisi Pemberantasan Korupsi untuk menghindari konflik kepentingan; Kejaksaan menyerahkan semua bukti dan memeriksa aspek disiplin melalui pengawasan.
+> Jaksa Agung menandatangani surat koordinasi ke KPK malam itu. Kamu menyerahkan semua berkas WAJAH-JP dengan daftar inventaris dan nilai hash. Untuk pertama kalinya dalam setahun, kamu tidur nyenyak.
+! KPK berwenang menangani korupsi yang melibatkan aparat penegak hukum. Menyerahkan perkara yang melibatkan pimpinan sendiri kepada lembaga lain menjaga objektivitas dan kepercayaan publik.
+* [6 i+1 +b_johan_pesan +johan_internal] Tangani di internal Kejaksaan dengan tim khusus yang tidak melibatkanmu.
+> Tim khusus bekerja keras. Tetapi setiap langkahnya dipertanyakan: mampukah jaksa memeriksa Wakil Jaksa Agung dengan bebas?
+! Penanganan internal dimungkinkan, tetapi dalam perkara yang melibatkan pimpinan tinggi, keterlibatan lembaga lain memperkuat kepercayaan pada hasilnya.
+* [2 i-3 t+10] Minta dirimu sendiri yang memimpin penyidikan. Kamu paling paham perkaranya.
+> Jaksa Agung menatapmu lama. "Anda korbannya. Anda tidak bisa menjadi penyidiknya." Permintaanmu ditolak, dan tercatat.
+! Korban tidak boleh menyidik perkaranya sendiri. Konflik kepentingan merusak keabsahan dan kepercayaan pada proses.
+
+=== 4404 | Penjaga Pintu
+@place Gedung Merah Putih · Ruang Pemeriksaan
+@time Tahun 11 · Bulan ke-5
+@bg detention
+@focus Pemulihan nama baik dan keterangan pelaku tentang jaringan di atasnya.
+@note Johan Saputra ditahan. Sebelum diperiksa lebih lanjut, ia meminta bertemu denganmu, didampingi penyidik dan penasihat hukumnya.
+narrator [?johan_kpk]: Johan duduk di ruang pemeriksaan dengan rompi tahanan. Penyidik yang menangani perkaranya duduk di sudut, mencatat.
+narrator [!johan_kpk]: Johan duduk di ruang pemeriksaan dengan rompi tahanan. Tim khusus Kejaksaan mencatat setiap kata dengan wajah tegang.
+johan: Saya tidak membenci Anda. Sungguh. Saya menepuk bahu Anda karena saya sungguh menyukai Anda. Saya hanya penjaga pintu.
+johan: Saya menjaga pintu supaya orang-orang seperti Anda tidak masuk terlalu jauh. Pemilik rumahnya bukan saya. Bukan Baskara. Pemilik rumahnya di Jalan Merdeka.
+johan: Tanyakan pada merpatimu. Ia tahu. Ia selalu tahu. Ia yang menyusun jalan Anda dari Waringin sampai ke sini.
+? Bagaimana kamu menanggapi Johan?
+* [10 i+2 l+1 +johan_bicara] Katakan bahwa semua keterangannya harus diberikan kepada penyidik secara resmi; kamu tidak akan bernegosiasi apa pun di luar itu.
+> Johan tersenyum. "Anda tidak berubah sejak Waringin." Lalu ia berbalik kepada penyidik dan mulai bicara tentang rekening JM. Empat jam.
+! Keterangan tersangka diberikan kepada penyidik yang menangani perkaranya. Korban tidak boleh menjadi saluran negosiasi.
+* [4 t+5] Desak Johan menyebut siapa "Jalan Merdeka" sekarang, di sini.
+> Penasihat hukum Johan menghentikan pertemuan. Penyidik menegurmu dengan sopan. Johan hanya mengangkat bahu: "Lain kali."
+! Mendesak tersangka di luar pemeriksaan resmi dapat mengganggu proses dan merugikan perkara.
+
+=== 4405 | Dari Dahan ke Mahkota
+@place Gedung Bundar · Aula
+@time Tahun 11 · Bulan ke-7
+@bg agung
+@focus Rehabilitasi nama baik dan kesiapan menghadapi perkara di puncak kekuasaan.
+@note Hasil pemeriksaan menyatakan video itu palsu. Kamu dipulihkan sebagai Jaksa Agung Muda Pidana Khusus. Lalu datang undangan dari pengirim surat yang selama ini tak bernama.
+narrator: Pemulihan namamu diumumkan dalam konferensi pers yang jauh lebih sepi dari konferensi pers tuduhan. Begitulah selalu: kebohongan berlari, kebenaran berjalan kaki.
+narrator [?bagas_kembali]: Bagas menjalani proses hukumnya sebagai saksi pelaku. Laras menulis: "Dia bilang, untuk pertama kalinya, ada yang meminta maaf kepadanya duluan."
+narrator [?bagas_pulih]: Bagas mendapat penghargaan dari laboratorium nasional. Ia mengirim foto piagamnya dengan satu kalimat: "Impas, Pak."
+narrator [?alya_aman]: Alya, kini lima tahun, berlari di halaman rumah barunya. Dimas, dari balik jeruji, meminta istrinya mengirim video itu kepadamu setiap bulan.
+maya: Pak JAM. Ada amplop di meja Bapak. Saya tidak tahu siapa yang meletakkannya. CCTV lorong mati selama dua menit.
+narrator: Cap merpati biru. Untuk pertama kalinya, tulisan tangan, bukan ketikan. Rapi, miring ke kanan, tulisan perempuan.
+merpati: "Sudah waktunya kita bertemu. Jalan Merdeka Selatan, Rabu, pukul tujuh malam. Datanglah, dan kamu akan tahu siapa yang menyusun jalanmu. Jangan datang, dan aku tidak akan menulis lagi."
+? Apa yang kamu lakukan?
+* [10 i+1 l+1 ->5101] Datang, tetapi tidak sendirian: beri tahu Jaksa Agung secara tertulis dan pastikan ada pengamanan di sekitar lokasi.
+> Jaksa Agung Arief membaca suratmu dan mengangguk pelan. "Jalan Merdeka Selatan. Itu alamat istana Wakil Presiden, Anda tahu?" Kamu tahu.
+! Pertemuan dengan pihak yang informasinya relevan dengan perkara sebaiknya diketahui pimpinan dan didokumentasikan, untuk melindungi diri dan keabsahan proses.
+* [10 FIN:s4] Jangan datang. Kamu Jaksa Agung Muda, bukan pion seseorang. Selesaikan perkara di dahan ini.
+> Kamu membakar surat itu di asbak. Merpati menepati janjinya: tidak ada surat lagi. Kadang kamu merindukannya, dan itu membuatmu takut.
+! Jaksa berhak menolak komunikasi di luar jalur resmi. Penegakan hukum bekerja dengan bukti, bukan undangan.
+
+// ---------------------------------------------------------------------
+// ENDING SAGA IV
+// ---------------------------------------------------------------------
+
+@@ENDING sahabat_dilindungi | Sahabat yang Dilindungi | early
+Kamu menutupi pengakuan Dimas. Meridian Trust menyimpan rekaman percakapan kalian di atap, dan sejak hari itu kamu milik mereka.
+epi narrator: Tangkapan layar itu terbit di media tiga bulan kemudian. Kamu dan Dimas diperiksa bersama. Tidak ada lagi yang bisa kamu lindungi.
+epi dimas: Saya minta kamu melindungi saya, dan kamu melakukannya. Itu kesalahan terbesar kita berdua.
+epi merpati: "Kesetiaan yang menutupi kejahatan bukan kesetiaan. Itu borgol yang kamu pakai sendiri."
+
+@@ENDING palu_dibeli | Palu yang Dibeli | early
+Kamu menerima "bantuan gratis" Teddy untuk memenangkan kasasi. Namamu tercatat di buku makelar perkara.
+epi narrator: Putusan kasasi yang kamu menangkan dibatalkan dalam peninjauan kembali. Menteri Iskandar dan Lintang bebas.
+epi paulus: Saya menolak tiga puluh tujuh amplop dalam dua belas tahun. Anda menerima yang pertama.
+epi teddy: Saya menjual kesan, Pak. Anda membelinya. Itu bisnis.
+
+@@ENDING wajah_runtuh | Wajah yang Runtuh | early
+Kamu melawan video palsu dengan cara yang membuatnya tampak asli. Penghapusan, tekanan, dan bantahan tanpa prosedur.
+epi narrator: Pemeriksaan akhirnya membuktikan video itu palsu. Tetapi upayamu menghapusnya terbukti nyata. Kamu diberhentikan dari jabatan.
+epi johan: Saya hanya membuat video dua puluh detik. Sisanya Anda kerjakan sendiri.
+epi bagas [?bagas_pulih]: Saya bisa membuktikan video itu palsu dalam seminggu, Pak. Bapak tidak mau menunggu seminggu.
+
+@@ENDING s4_dahan_teguh | Dahan yang Teguh | saga:s4 | I>=78 ?b_johan_pesan ?b_meridian_trust !baskara_deal #3:wiratama_disidik,dimas_jc,alya_aman,b_rekaman_paulus,catatan_dijaga,johan_kpk,taat_pemeriksaan
+Kamu bertahan di dahan yang paling diterpa angin: konglomerat, menteri, makelar pengadilan, sahabat, dan atasanmu sendiri. Kamu jatuh sekali, karena wajah palsu, dan berdiri lagi karena prosedur yang kamu jaga.
+epi narrator: Kamu memilih tetap menjadi JAM Pidsus. Perkara Wiratama berjalan lambat, tetapi tidak pernah berhenti.
+epi dimas: (surat dari lapas) Alya bertanya kenapa Om tidak pernah datang. Saya bilang Om sedang menjaga jantung banyak orang lain. Datanglah sekali.
+epi merpati: "Kamu tidak datang ke Jalan Merdeka. Tidak apa-apa. Aku akan tetap mengawasi dahanmu, dari tempat yang lebih tinggi."
+
+@@ENDING s4_jam_pidsus | Jaksa Agung Muda | saga:s4 | I>=60
+Kamu menjadi Jaksa Agung Muda Pidana Khusus yang dikenal karena berita acaranya yang membosankan dan putusannya yang bertahan sampai kasasi.
+epi narrator: Beberapa perkara besar selesai. Beberapa nama besar tetap di luar jangkauan, termasuk satu yang logonya huruf W emas.
+epi maya: Bapak mengajari saya bahwa perkara besar dimenangkan di berita acara, bukan di konferensi pers.
+epi narrator: Kamu pensiun sebagai JAM Pidsus. Di pesta perpisahan, seseorang menepuk bahumu dua kali, dan kamu menoleh terlalu cepat.
+
+@@ENDING s4_dahan_patah | Dahan yang Patah | saga:s4
+Kamu sampai di dahan, tetapi beberapa keputusan membuatnya patah di tempat yang paling rapuh.
+epi narrator [?baskara_deal]: Wiratama Group meresmikan smelter terbesar di Asia Tenggara. Kamu tidak diundang. Kamu tidak perlu diundang.
+epi narrator: Kamu dipindahkan ke jabatan fungsional menjelang pensiun. Tidak ada yang memecatmu. Tidak ada yang perlu.
+epi hasan: Di dahan, angin tidak pernah berhenti. Yang bisa kita lakukan hanyalah memilih ke arah mana kita condong.

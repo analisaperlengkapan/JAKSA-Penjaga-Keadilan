@@ -9,21 +9,21 @@ window.VN_DATA = {
  "closing": "Hukum tidak diselamatkan oleh satu jaksa yang sempurna. Ia diselamatkan oleh prosedur yang dijaga, saksi yang dilindungi, bukti yang dicatat, dan kesediaan untuk dikoreksi. Kekuasaan boleh berpindah; pertanggungjawabannya tidak boleh hilang.",
  "defaultName": "Arka",
  "stats": {
-  "sagas": 4,
-  "acts": 14,
-  "main": 68,
-  "branches": 18,
-  "chapters": 86,
-  "decisions": 111,
-  "options": 288,
-  "beats": 505,
-  "endings": 22,
-  "early": 13,
-  "sagaEndings": 9,
+  "sagas": 5,
+  "acts": 18,
+  "main": 86,
+  "branches": 22,
+  "chapters": 108,
+  "decisions": 136,
+  "options": 351,
+  "beats": 616,
+  "endings": 28,
+  "early": 16,
+  "sagaEndings": 12,
   "finalEndings": 0,
-  "clues": 58,
-  "cast": 54,
-  "words": 26670
+  "clues": 74,
+  "cast": 63,
+  "words": 33045
  },
  "cast": {
   "endah": {
@@ -511,6 +511,87 @@ window.VN_DATA = {
    "tone": "#85796a",
    "look": "short beard",
    "intro": "Galang \"Si Jam\", mantan juru ledak tambang. Selalu memakai dua jam tangan dan tidak pernah terlambat satu detik pun."
+  },
+  "hasan": {
+   "name": "Hasan Basri",
+   "initials": "HB",
+   "role": "Jaksa Agung Muda Bidang Pidana Khusus",
+   "label": "JAM Pidsus",
+   "tone": "#c9b27e",
+   "look": "grey glasses suit",
+   "intro": "Prof. Hasan Basri, JAM Pidsus. Guru besar hukum pidana yang lebih suka mengajar daripada rapat."
+  },
+  "johan": {
+   "name": "Johan Saputra",
+   "initials": "JS",
+   "role": "Wakil Jaksa Agung",
+   "label": "Wakil Jaksa Agung",
+   "tone": "#b8c4d6",
+   "look": "suit grey",
+   "intro": "Johan Saputra, Wakil Jaksa Agung. Mentor bagi banyak jaksa, termasuk yang tidak pernah memintanya."
+  },
+  "arief": {
+   "name": "Arief Wicaksono",
+   "initials": "AW",
+   "role": "Jaksa Agung Republik Indonesia",
+   "label": "Jaksa Agung",
+   "tone": "#e1c47a",
+   "look": "suit grey glasses peci",
+   "intro": "Dr. Arief Wicaksono, Jaksa Agung. Pendiam di depan kamera, sangat cerewet tentang berita acara."
+  },
+  "iskandar": {
+   "name": "Iskandar Mulya",
+   "initials": "IM",
+   "role": "Menteri Mineral dan Hilirisasi",
+   "label": "Menteri",
+   "tone": "#d1b88d",
+   "look": "suit grey mustache",
+   "intro": "Iskandar Mulya, menteri yang dikenal keras terhadap konglomerat tambang. Terutama satu konglomerat."
+  },
+  "hendarto": {
+   "name": "Hendarto Wibowo",
+   "initials": "HW",
+   "role": "Direktur Jenderal Mineral · Kementerian Mineral dan Hilirisasi",
+   "label": "Dirjen",
+   "tone": "#a9a58e",
+   "look": "bald glasses suit",
+   "intro": "Hendarto, Dirjen yang menandatangani rekomendasi ekspor dengan pena emas pemberian seseorang."
+  },
+  "lintang": {
+   "name": "Daniel Lintang",
+   "initials": "DL",
+   "role": "Pemilik PT Gunung Lintang Mineral",
+   "label": "Pengusaha Tambang",
+   "tone": "#9cb0a6",
+   "look": "suit short",
+   "intro": "Daniel Lintang, pengusaha tambang yang menjadi pesaing terbesar Wiratama Group."
+  },
+  "teddy": {
+   "name": "Teddy Kurniawan",
+   "initials": "TK",
+   "role": "Mantan pejabat pengadilan · \"konsultan hukum\"",
+   "label": "Makelar Perkara",
+   "tone": "#b69f86",
+   "look": "suit bald glasses",
+   "intro": "Teddy Kurniawan, mantan pejabat pengadilan yang pensiun dengan rumah lebih besar dari gedung pengadilan tempatnya bekerja."
+  },
+  "paulus": {
+   "name": "Paulus Hendrawan",
+   "initials": "PH",
+   "role": "Hakim Agung · Kamar Pidana",
+   "label": "Hakim Agung",
+   "tone": "#c8c1a5",
+   "look": "grey glasses suit",
+   "intro": "Paulus Hendrawan, hakim agung yang menyimpan setiap amplop yang dikembalikannya, lengkap dengan foto."
+  },
+  "rizal": {
+   "name": "Rizal Fahmi",
+   "initials": "RF",
+   "role": "Anggota DPR · Komisi Hukum",
+   "label": "Anggota DPR",
+   "tone": "#b8a6c8",
+   "look": "suit short mustache",
+   "intro": "Rizal Fahmi, anggota DPR yang paling keras bertanya, dan paling cepat lupa pertanyaannya sendiri."
   }
  },
  "sagas": [
@@ -592,15 +673,52 @@ window.VN_DATA = {
    "number": 4,
    "title": "Dahan",
    "difficulty": "Sangat Sulit",
-   "blurb": "stub",
+   "blurb": "Kejaksaan Agung, Gedung Bundar. Tambang, kementerian, pengadilan tertinggi, dan wajahmu sendiri di layar televisi. Di dahan, angin bertiup dari segala arah, dan kawan bisa menjadi celah.",
    "start": 4101,
+   "stats": {
+    "integrity": 74,
+    "leadership": 74,
+    "threat": 50
+   },
+   "flags": [
+    "b_akta_berkah",
+    "b_merpati_jejak",
+    "wibisono_disidik",
+    "bagas_pulih",
+    "b_email_kael",
+    "b_saham_snp",
+    "b_bw_baskara",
+    "b_tunas_jaringan",
+    "kael_dpo",
+    "baskara_dicatat",
+    "b_server_kilat",
+    "b_usb_endah",
+    "usb_sah",
+    "b_jalan_merdeka",
+    "b_peta_tunas",
+    "galang_bersaksi",
+    "rute_bocor_jakarta",
+    "b_dvi_ragu",
+    "dvi_dicatat",
+    "pemuda_bebas",
+    "gubernur_tersangka_sah",
+    "endah_dipercaya"
+   ],
+   "acts": "14–17"
+  },
+  {
+   "number": 5,
+   "title": "Mahkota",
+   "difficulty": "Ekstrem",
+   "blurb": "stub",
+   "start": 5101,
    "stats": {
     "integrity": 60,
     "leadership": 50,
     "threat": 10
    },
    "flags": [],
-   "acts": "14"
+   "acts": "18"
   }
  ],
  "acts": [
@@ -720,11 +838,47 @@ window.VN_DATA = {
   },
   {
    "number": 14,
-   "title": "Stub",
-   "motif": "stub",
+   "title": "Gedung Bundar",
+   "motif": "Dua koma empat juta ton \"tanah urug\"",
    "rank": "Direktur Penyidikan · Jaksa Utama Muda · Kejaksaan Agung",
    "saga": 4,
-   "difficulty": "Sangat Sulit"
+   "difficulty": "Sangat Sulit",
+   "promote": "Direktur Penyidikan · Jaksa Utama Madya · Kejaksaan Agung"
+  },
+  {
+   "number": 15,
+   "title": "Kuota Bijih",
+   "motif": "Menteri, konglomerat, dan sahabat yang dibeli dengan jantung anaknya",
+   "rank": "Direktur Penyidikan · Jaksa Utama Madya · Kejaksaan Agung",
+   "saga": 4,
+   "difficulty": "Sangat Sulit",
+   "promote": "Pelaksana Tugas Jaksa Agung Muda Pidana Khusus · Jaksa Utama Madya · Kejaksaan Agung"
+  },
+  {
+   "number": 16,
+   "title": "Palu yang Dibeli",
+   "motif": "Makelar perkara dan rumah yang dindingnya uang",
+   "rank": "Pelaksana Tugas Jaksa Agung Muda Pidana Khusus · Jaksa Utama Madya · Kejaksaan Agung",
+   "saga": 4,
+   "difficulty": "Sangat Sulit",
+   "promote": "Jaksa Agung Muda Pidana Khusus · Jaksa Utama · Kejaksaan Agung"
+  },
+  {
+   "number": 17,
+   "title": "Wajah Palsu",
+   "motif": "Video dua puluh detik dan wajahmu sendiri yang menerima suap",
+   "rank": "Jaksa Agung Muda Pidana Khusus · Jaksa Utama · Kejaksaan Agung",
+   "saga": 4,
+   "difficulty": "Sangat Sulit",
+   "promote": "Wakil Jaksa Agung · Jaksa Utama · Kejaksaan Agung"
+  },
+  {
+   "number": 18,
+   "title": "Stub",
+   "motif": "stub",
+   "rank": "Wakil Jaksa Agung · Jaksa Utama · Kejaksaan Agung",
+   "saga": 5,
+   "difficulty": "Ekstrem"
   }
  ],
  "chapters": [
@@ -8006,9 +8160,1671 @@ window.VN_DATA = {
   },
   {
    "id": 4101,
-   "title": "Stub",
+   "title": "Gedung Bundar",
    "act": 14,
    "saga": 4,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Gedung Bundar tidak sebesar namanya, tetapi bayangannya panjang. Lorong-lorongnya berbau kertas tua dan pendingin ruangan, dan setiap pintu menyimpan perkara yang pernah menjadi berita utama."
+    },
+    {
+     "who": "hasan",
+     "text": "Selamat datang, Direktur. Saya Hasan Basri. Saya membaca berkas Tanjung Sela dan Nusa Karya Anda dua kali. Yang kedua kali untuk menikmati."
+    },
+    {
+     "who": "johan",
+     "text": "Johan Saputra. Saya mendengar banyak tentang Anda dari almarhumah Endah. Ia menyebut Anda \"jaksa yang membaca koordinat\". Kalau butuh apa pun, pintu saya selalu terbuka. Saya serius."
+    },
+    {
+     "who": "narrator",
+     "text": "Wakil Jaksa Agung itu menyalamimu dengan hangat, menepuk bahumu dua kali. Ia ingat tanggal ulang tahunmu dan nama kota tempat kamu lulus SMA."
+    },
+    {
+     "who": "dimas",
+     "text": "Kasubdit Dimas Anggara siap, Direktur. Saya sudah susun tim. Tujuh orang. Semuanya saya kenal."
+    },
+    {
+     "who": "narrator",
+     "text": "Di mejamu, paket pengaduan tanpa nama dari dalam Kementerian Mineral dan Hilirisasi: daftar ekspor \"tanah urug\" dua koma empat juta ton dalam setahun. Tanah urug, untuk menimbun pantai negara lain."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana kamu menyusun tim penyidikan?",
+     "options": [
+      {
+       "label": "Bentuk tim dari surat perintah resmi, padukan usulan Dimas dengan jaksa yang kamu pilih sendiri dari rekam jejak, dan atur akses berkas berbasis peran yang tercatat.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 3,
+       "flags": [
+        "tim_divetting"
+       ],
+       "outcome": "Dimas mengangguk, tetapi rahangnya mengeras sedikit ketika melihat tiga nama tambahan. \"Bijak, Direktur. Selalu bijak.\" Sistem akses berkas mulai mencatat setiap pembukaan dokumen.",
+       "why": "Penyusunan tim penyidikan perkara besar perlu mempertimbangkan integritas, kompetensi, dan pengamanan informasi. Akses berbasis peran membantu menelusuri kebocoran."
+      },
+      {
+       "label": "Percayakan sepenuhnya pada tim Dimas. Ia sahabatmu sejak diklat.",
+       "points": 5,
+       "leadership": 1,
+       "outcome": "Tim Dimas bekerja cepat dan kompak. Mereka juga saling menutupi kesalahan dengan sangat kompak.",
+       "why": "Kepercayaan pribadi penting, tetapi pengamanan informasi dalam perkara besar tidak boleh bergantung pada hubungan personal saja."
+      },
+      {
+       "label": "Minta Wakil Jaksa Agung memilihkan tim. Ia paling tahu orang-orang di gedung ini.",
+       "points": 2,
+       "integrity": -1,
+       "outcome": "Johan mengirim daftar dalam satu jam. Semua namanya orang yang berutang budi kepadanya.",
+       "why": "Penyidik dalam perkara besar dipilih melalui mekanisme organisasi, bukan rekomendasi pribadi pejabat yang mungkin punya kepentingan."
+      }
+     ]
+    }
+   ],
+   "place": "Kejaksaan Agung · Gedung Bundar · Ruang Direktur Penyidikan",
+   "time": "Tahun 9 · Bulan ke-2",
+   "bg": "agung",
+   "focus": "Penyidikan tindak pidana korupsi tingkat nasional dan menyusun tim yang dapat dipercaya.",
+   "caseNote": "Gedung Bundar adalah markas Jaksa Agung Muda Bidang Pidana Khusus. Sebuah paket pengaduan dari dalam kementerian melaporkan ekspor \"tanah urug\" dalam jumlah yang mustahil.",
+   "echelon": "Direktur Penyidikan · Jaksa Utama Muda · Kejaksaan Agung",
+   "next": 4102
+  },
+  {
+   "id": 4102,
+   "title": "Tanah Urug",
+   "act": 14,
+   "saga": 4,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Ratna, kini Direktur Analisis di PPATK, duduk di ruang analisis dengan dua laptop terbuka dan termos teh manis."
+    },
+    {
+     "who": "ratna",
+     "text": "Data ekspor kita: dua koma empat juta ton tanah urug ke Republik Sorin, nilai sangat murah. Sekarang lihat data impor Sorin dari basis data perdagangan internasional."
+    },
+    {
+     "who": "narrator",
+     "text": "Layar kedua: Sorin mencatat impor dua koma empat juta ton dari Indonesia. Kode barang: bijih nikel dan konsentratnya. Kadar rata-rata 1,8 persen. Nilai: dua puluh kali lipat."
+    },
+    {
+     "who": "ratna",
+     "text": "Kita menyebutnya data cermin. Barang yang sama, dua nama. Selisih nilainya hampir enam triliun rupiah."
+    },
+    {
+     "who": "dimas",
+     "text": "Eksportirnya PT Gunung Lintang Mineral. Rekomendasi ekspornya diteken Dirjen Hendarto."
+    },
+    {
+     "who": "narrator",
+     "text": "Dimas menyerahkan berkas, lalu keluar untuk menerima telepon. Lewat kaca pintu, kamu melihatnya bicara pelan dengan tangan menutup mulut."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa langkahmu?",
+     "options": [
+      {
+       "label": "Tingkatkan ke penyidikan dengan dasar data cermin; minta Bea Cukai dan otoritas laut mencegat pengiriman berikutnya; minta verifikasi laboratorium atas contoh muatan.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 1,
+       "threat": 5,
+       "flags": [
+        "b_mirror_data",
+        "b_rekom_hendarto",
+        "ekspor_disidik"
+       ],
+       "outcome": "Bea Cukai merespons dalam dua hari: satu kapal pengangkut \"tanah urug\" akan berlayar dari pelabuhan muat di timur pekan depan.",
+       "why": "Ekspor barang dengan pemberitahuan palsu dapat dipidana menurut UU Kepabeanan. Bila disertai suap kepada pejabat penerbit rekomendasi, perbuatan itu juga korupsi."
+      },
+      {
+       "label": "Kirim permintaan bantuan hukum timbal balik ke Sorin untuk mendapatkan dokumen impor resmi dulu.",
+       "points": 5,
+       "flags": [
+        "b_mirror_data"
+       ],
+       "outcome": "Permintaan dikirim lewat otoritas pusat. Jawaban diperkirakan delapan bulan lagi. Kapal-kapal tetap berlayar setiap bulan.",
+       "why": "Bantuan timbal balik penting untuk bukti resmi dari luar negeri, tetapi penyidikan dapat dimulai dengan data yang sudah tersedia sambil menunggu."
+      }
+     ]
+    },
+    {
+     "prompt": "Bea Cukai menawarkan pencegatan kapal MV Lintang Timur di Selat Damar.",
+     "options": [
+      {
+       "label": "Dukung pencegatan oleh otoritas yang berwenang, dengan jaksa penyidik ikut untuk memastikan penyitaan dan pengambilan contoh muatan sah.",
+       "points": 10,
+       "integrity": 1,
+       "leadership": 1,
+       "next": 4151,
+       "outcome": "Kamu menandatangani surat penugasan untuk dua jaksa penyidik, dan, setelah ragu sebentar, menambahkan namamu sendiri.",
+       "why": "Penindakan di laut dilakukan oleh instansi yang berwenang. Kehadiran penyidik membantu memastikan bukti yang disita dapat dipakai dalam perkara korupsi."
+      },
+      {
+       "label": "Biarkan Bea Cukai menangani sendiri dan kirimkan hasilnya nanti.",
+       "points": 5,
+       "outcome": "Bea Cukai mencegat kapal itu dan menyita muatannya. Laporannya datang tiga minggu kemudian, rapi, tetapi tanpa satu pun keterangan awak kapal tentang siapa yang memerintah.",
+       "why": "Koordinasi antarinstansi yang erat membantu menyambungkan bukti penyelundupan dengan bukti korupsi."
+      }
+     ]
+    }
+   ],
+   "place": "Gedung Bundar · Ruang Analisis",
+   "time": "Tahun 9 · Bulan ke-3",
+   "bg": "server",
+   "focus": "Analisis data perdagangan lintas negara untuk membuktikan penyelundupan dan korupsi.",
+   "caseNote": "Dokumen ekspor menyebut \"tanah urug\". Ekspor bijih nikel mentah dilarang sesuai kebijakan hilirisasi. Data negara tujuan mungkin bercerita lain.",
+   "puzzle": "Bagaimana membuktikan bahwa \"tanah urug\" itu sebenarnya bijih nikel?",
+   "echelon": "Direktur Penyidikan · Jaksa Utama Muda · Kejaksaan Agung",
+   "next": 4103
+  },
+  {
+   "id": 4151,
+   "title": "Selat Damar",
+   "act": 14,
+   "saga": 4,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Laut Selat Damar hitam dan bergelombang. Lampu sorot kapal patroli menyapu lambung MV Lintang Timur, kapal curah tua dengan nama yang dicat ulang."
+    },
+    {
+     "who": "narrator",
+     "text": "Nakhoda berdiri di anjungan dengan tangan terlipat. \"Muatan tanah urug, sesuai manifes. Saya tidak buka palka tanpa perintah pemilik.\""
+    },
+    {
+     "who": "narrator",
+     "text": "Petugas Bea Cukai menunjukkan surat perintah. Palka dibuka. Di bawah lampu sorot, gundukan tanah merah kecokelatan, berkilat logam di beberapa tempat."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana bukti di kapal diamankan?",
+     "options": [
+      {
+       "label": "Pastikan contoh muatan diambil dengan berita acara dan disegel untuk uji laboratorium; periksa awak secara terpisah; sita manifes dan log komunikasi kapal.",
+       "points": 10,
+       "integrity": 2,
+       "flags": [
+        "b_kapal_lintang",
+        "awak_bersaksi"
+       ],
+       "outcome": "Laboratorium mengonfirmasi kadar nikel 1,9 persen. Seorang mualim muda, diperiksa terpisah, menyebut manifes diganti di pelabuhan muat atas perintah \"orang Jakarta dari Gunung Lintang\".",
+       "why": "Contoh barang bukti harus diambil dan disegel dengan prosedur agar hasil laboratorium dapat dipertanggungjawabkan. Pemeriksaan awak secara terpisah mencegah keterangan diseragamkan."
+      },
+      {
+       "label": "Foto palka dan muatan, lalu biarkan kapal ditarik ke pelabuhan untuk diperiksa di sana.",
+       "points": 5,
+       "flags": [
+        "b_kapal_lintang"
+       ],
+       "outcome": "Kapal ditarik ke pelabuhan. Dalam perjalanan dua hari itu, separuh awak \"kehilangan\" ponsel mereka di laut.",
+       "why": "Pengamanan bukti di tempat penindakan mencegah bukti berubah atau hilang selama pemindahan."
+      }
+     ]
+    }
+   ],
+   "branch": true,
+   "after": 4102,
+   "next": 4103,
+   "place": "Selat Damar · Kapal Patroli Bea Cukai",
+   "time": "Tahun 9 · Bulan ke-3 · 03.20",
+   "bg": "sea",
+   "focus": "Penindakan di laut, pengambilan contoh muatan, dan keterangan awak kapal.",
+   "caseNote": "Kapal patroli mencegat MV Lintang Timur. Manifes menyebut tanah urug. Nakhoda menolak membuka palka tanpa izin pemilik kapal.",
+   "echelon": "Direktur Penyidikan · Jaksa Utama Muda · Kejaksaan Agung"
+  },
+  {
+   "id": 4103,
+   "title": "Berkas Biru dari Hadi",
+   "act": 14,
+   "saga": 4,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Hadi Prasetyo sudah beruban di pelipis, tetapi senyumnya tidak menua sedikit pun. Ia meletakkan map biru tebal di mejamu, persis seperti di Pengadilan Tipikor Bandar Karya bertahun-tahun lalu."
+    },
+    {
+     "who": "hadi",
+     "text": "Pak Direktur. Kali ini saya datang sebagai warga negara yang baik. Klien saya memiliki bukti bahwa Gunung Lintang menyuap Dirjen Hendarto, dan uangnya mengalir ke Menteri Iskandar Mulya."
+    },
+    {
+     "who": "hadi",
+     "text": "Menteri yang sama, kebetulan, yang menolak izin smelter baru Wiratama tiga kali. Tapi itu tentu tidak relevan."
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu membuka catatan lamamu. Darsa jatuh, truk Wiratama tetap jalan. Bupati jatuh, Wiratama meresmikan pabrik. Gubernur jatuh, Wiratama memenangkan tender provinsi. Setiap kali, sebuah map biru."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana kamu menanggapi berkas biru itu?",
+     "options": [
+      {
+       "label": "Terima sebagai informasi melalui berita acara, uji setiap dokumen secara mandiri, dan catat dalam telaahan bahwa ada pola pihak tertentu memakai penegakan hukum untuk menyingkirkan pesaing; buka penelusuran atas ekspor Wiratama sendiri.",
+       "points": 10,
+       "integrity": 3,
+       "flags": [
+        "b_pola_baskara",
+        "berkas_diuji"
+       ],
+       "outcome": "Hadi membaca tanda terima yang kamu tanda tangani, lalu berhenti di kalimat terakhir: \"dan dilakukan penelusuran terhadap pihak pemberi informasi.\" Ia tertawa pelan. \"Anda tidak pernah berubah, Pak Direktur.\"",
+       "why": "Bukti dinilai dari keaslian dan relevansinya. Namun penegak hukum perlu waspada bila dijadikan alat persaingan, dan tidak boleh memilih sasaran hanya dari bukti yang disodorkan satu pihak."
+      },
+      {
+       "label": "Terima dan uji berkasnya. Siapa pun pemberinya, Gunung Lintang tetap harus diperiksa.",
+       "points": 5,
+       "flags": [
+        "berkas_diuji"
+       ],
+       "outcome": "Dokumen-dokumen itu terbukti asli. Penyidikan Gunung Lintang menguat. Wiratama tidak disebut sama sekali dalam telaahanmu.",
+       "why": "Menguji bukti itu benar. Tetapi mengabaikan motif pemberi bukti dapat membuat penegakan hukum menjadi selektif tanpa disadari."
+      },
+      {
+       "label": "Tolak berkas itu. Apa pun yang datang dari Baskara pasti tercemar.",
+       "points": 1,
+       "integrity": -3,
+       "outcome": "Hadi membawa map birunya pulang. Seminggu kemudian, isinya muncul di sebuah media daring, dan kamu dituduh \"melindungi Gunung Lintang\".",
+       "why": "Bukti yang relevan tidak otomatis tercemar karena asal pemberinya. Menolaknya tanpa menguji bisa menghilangkan bukti dan menimbulkan kecurigaan."
+      }
+     ]
+    }
+   ],
+   "place": "Gedung Bundar · Ruang Tamu Direktur",
+   "time": "Tahun 9 · Bulan ke-4",
+   "bg": "agung",
+   "focus": "Menilai bukti dari pihak berkepentingan dan mengenali pola penggunaan penegak hukum sebagai alat persaingan.",
+   "caseNote": "Hadi Prasetyo datang atas nama Baskara Wiratama dengan berkas lengkap tentang PT Gunung Lintang dan aliran dana ke Menteri Iskandar Mulya, menteri yang menolak izin smelter baru Wiratama.",
+   "echelon": "Direktur Penyidikan · Jaksa Utama Muda · Kejaksaan Agung",
+   "next": 4104
+  },
+  {
+   "id": 4104,
+   "title": "Lemari yang Sudah Kosong",
+   "act": 14,
+   "saga": 4,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Ruang Dirjen berbau pengharum ruangan lavender yang terlalu tajam, seperti dipakai untuk menutupi bau lain. Lemari arsip kosong. Hard disk komputer baru diformat pukul 01.00."
+    },
+    {
+     "who": "narrator",
+     "text": "Tetapi Hendarto sendiri masih ada, duduk di kursinya, menunggu. Pena emas di saku kemejanya."
+    },
+    {
+     "who": "hendarto",
+     "text": "Silakan geledah, Pak Direktur. Saya tidak menyimpan apa-apa. Saya hanya menandatangani apa yang disodorkan anak buah."
+    },
+    {
+     "who": "narrator",
+     "text": "Kembali di Gedung Bundar, staf TI mencetak log akses berkas yang kamu minta. Satu baris disorot kuning: akun Dimas Anggara, pukul 23.10, membuka \"Rencana Penggeledahan Dirjen — SANGAT RAHASIA\"."
+    },
+    {
+     "who": "narrator",
+     "text": "Sistem akses berbasis peran yang kamu pasang di hari pertama mencatatnya. Tanpa itu, baris ini tidak akan ada.",
+     "if": {
+      "all": [
+       "tim_divetting"
+      ]
+     }
+    },
+    {
+     "who": "dimas",
+     "text": "Saya memeriksa ulang rencananya, Direktur. Itu tugas saya. Kamu tidak berpikir saya...?"
+    },
+    {
+     "who": "narrator",
+     "text": "Matanya merah. Ia tidak tidur, katanya, karena Alya demam lagi."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa yang kamu lakukan dengan log itu?",
+     "options": [
+      {
+       "label": "Laporkan secara resmi kepada Jaksa Agung Muda Pengawasan untuk pemeriksaan, sertakan log lengkap semua akun yang membuka berkas, termasuk akunmu, tanpa menuduh.",
+       "points": 10,
+       "integrity": 3,
+       "leadership": 1,
+       "flags": [
+        "b_log_akses",
+        "pengawasan_dimas"
+       ],
+       "outcome": "Laporanmu memuat sebelas akun yang membuka berkas itu. Dimas membacanya di mejanya, lalu menatapmu lama dari seberang ruangan. Ia tidak marah. Itu yang paling menakutkan.",
+       "why": "Dugaan pelanggaran aparat diperiksa oleh bidang pengawasan. Menyertakan semua data, termasuk akun sendiri, menjaga objektivitas pemeriksaan."
+      },
+      {
+       "label": "Bicara empat mata dengan Dimas dulu. Ia sahabatmu; beri ia kesempatan menjelaskan.",
+       "points": 5,
+       "flags": [
+        "b_log_akses"
+       ],
+       "outcome": "Dimas menjelaskan dengan panjang dan masuk akal. Kamu ingin percaya. Kamu menyimpan log itu di laci dan tidak melaporkannya.",
+       "why": "Memberi kesempatan menjelaskan itu manusiawi, tetapi dugaan kebocoran dalam perkara besar wajib diproses melalui jalur pengawasan."
+      },
+      {
+       "label": "Hapus baris log itu. Dimas tidak mungkin berkhianat, dan tim tidak boleh pecah.",
+       "points": 1,
+       "integrity": -2,
+       "threat": 5,
+       "outcome": "Staf TI menatapmu ragu, lalu menghapusnya. Tetapi sistem punya cadangan, dan cadangan itu kelak dibaca orang lain.",
+       "why": "Menghapus catatan sistem untuk melindungi seseorang adalah menghilangkan bukti dan dapat menjadi perintangan penyidikan."
+      }
+     ]
+    }
+   ],
+   "place": "Kementerian Mineral dan Hilirisasi · Ruang Dirjen",
+   "time": "Tahun 9 · Bulan ke-5 · 07.00",
+   "bg": "hq",
+   "focus": "Kebocoran informasi di internal penegak hukum dan jalur pengawasan.",
+   "caseNote": "Penggeledahan ruang Dirjen Hendarto menemukan lemari kosong dan komputer yang baru diformat. Log sistem perkara menunjukkan berkas rencana penggeledahan dibuka dari akun Dimas pukul 23.10 malam sebelumnya.",
+   "echelon": "Direktur Penyidikan · Jaksa Utama Muda · Kejaksaan Agung",
+   "next": 4105
+  },
+  {
+   "id": 4105,
+   "title": "Menteri di Layar Kaca",
+   "act": 14,
+   "saga": 4,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Hendarto bicara setelah melihat hasil laboratorium muatan MV Lintang Timur. Ia menyebut nominal, tanggal, dan nama: Daniel Lintang membayar, Menteri Iskandar Mulya menerima.",
+     "if": {
+      "all": [
+       "b_kapal_lintang"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Hendarto bicara setelah tiga minggu di tahanan. Ia menyebut nominal, tanggal, dan nama: Daniel Lintang membayar, Menteri Iskandar Mulya menerima.",
+     "if": {
+      "none": [
+       "b_kapal_lintang"
+      ]
+     }
+    },
+    {
+     "who": "iskandar",
+     "text": "(di televisi) Saya menolak izin smelter konglomerat tertentu tiga kali. Sekarang saya diserang. Rakyat bisa menilai siapa yang memesan penyidikan ini!"
+    },
+    {
+     "who": "narrator",
+     "text": "Ia tidak salah tentang siapa yang diuntungkan. Ia hanya salah tentang dirinya sendiri: rekening istrinya menerima transfer dari perusahaan konsultan milik Daniel Lintang, tiga belas kali."
+    },
+    {
+     "who": "lintang",
+     "text": "Saya dijebak, Pak Direktur. Semua orang di industri tahu Wiratama ingin kami mati. Kenapa hanya kami yang diperiksa?"
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana kamu melangkah?",
+     "options": [
+      {
+       "label": "Panggil Menteri sebagai saksi tanpa perlakuan khusus; nyatakan ke publik bahwa penyidikan berdasarkan bukti; dan perkuat penelusuran ekspor Wiratama agar penegakan hukum tidak selektif.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 2,
+       "threat": 5,
+       "flags": [
+        "menteri_diperiksa",
+        "wiratama_ditelusuri"
+       ],
+       "if": {
+        "all": [
+         "b_pola_baskara"
+        ]
+       },
+       "outcome": "Menteri Iskandar datang dengan dua puluh wartawan di belakangnya, lalu pulang lewat pintu belakang. Di saat yang sama, tim kecilmu menemukan sesuatu: kapal-kapal Wiratama juga berlayar ke Sorin, dengan manifes \"pasir kuarsa\".",
+       "why": "Pemeriksaan pejabat negara sebagai saksi tidak memerlukan izin khusus. Penegakan hukum yang adil memeriksa semua pihak yang patut diduga, bukan hanya yang dilaporkan pesaingnya."
+      },
+      {
+       "label": "Panggil Menteri sebagai saksi dan fokus pada bukti Gunung Lintang.",
+       "points": 6,
+       "integrity": 1,
+       "flags": [
+        "menteri_diperiksa"
+       ],
+       "outcome": "Menteri diperiksa sepuluh jam. Lintang dan Hendarto ditetapkan tersangka. Di luar gedung, papan reklame Wiratama Group berbunyi: \"Bersih Itu Kuat.\"",
+       "why": "Fokus pada bukti yang kuat itu benar, tetapi tuduhan selektivitas perlu dijawab dengan pemeriksaan menyeluruh."
+      },
+      {
+       "label": "Tunda pemeriksaan Menteri sampai situasi politik tenang.",
+       "points": 2,
+       "integrity": -2,
+       "flags": [
+        "menteri_dilindungi"
+       ],
+       "outcome": "Penundaan itu bocor ke media sebagai \"Kejaksaan takut pada menteri\". Di Gedung Bundar, jaksa-jaksa mulai bertanya siapa yang meneleponmu.",
+       "why": "Pertimbangan politik tidak boleh menunda pemeriksaan saksi yang diperlukan. Independensi penuntutan adalah prinsip kejaksaan."
+      }
+     ]
+    }
+   ],
+   "place": "Gedung Bundar · Ruang Pemeriksaan Lantai Dua",
+   "time": "Tahun 9 · Bulan ke-6",
+   "bg": "agung",
+   "focus": "Memeriksa menteri sebagai saksi dan menyikapi serangan opini publik.",
+   "caseNote": "Dirjen Hendarto ditahan. Keterangannya dan bukti aliran dana menyeret Menteri Iskandar Mulya. Menteri menggelar konferensi pers menyebut penyidikan sebagai \"pesanan mafia tambang\".",
+   "echelon": "Direktur Penyidikan · Jaksa Utama Muda · Kejaksaan Agung",
+   "next": 4201
+  },
+  {
+   "id": 4201,
+   "title": "Jantung Alya",
+   "act": 15,
+   "saga": 4,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Atap Gedung Bundar berangin. Lampu kota berkedip sampai cakrawala, dan dari sini Monas terlihat seperti korek api yang tegak."
+    },
+    {
+     "who": "dimas",
+     "text": "Kamu ingat Alya. Lubang di jantungnya. Dokter di sini bilang harus operasi di luar negeri. Biayanya dua miliar. Gaji saya, kamu tahu berapa."
+    },
+    {
+     "who": "dimas",
+     "text": "Ada yayasan yang menawarkan bantuan. Yayasan Wiratama Peduli. Mereka bayar semuanya. Operasinya berhasil. Alya sekarang bisa lari."
+    },
+    {
+     "who": "narrator",
+     "text": "Ia diam lama. Angin menerbangkan dasinya ke bahu."
+    },
+    {
+     "who": "dimas",
+     "text": "Lalu mereka minta \"kabar\". Kecil-kecil dulu. Jadwal rapat. Lalu rencana penggeledahan. Lalu... mereka bilang butuh rute Bu Endah ke bandara untuk \"pengawalan tambahan\". Saya percaya. Saya ingin percaya."
+    },
+    {
+     "who": "dimas",
+     "text": "Saya yang memberi rute itu. Saya membunuh Endah, {nama}. Dengan jantung anak saya."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa yang kamu lakukan?",
+     "options": [
+      {
+       "label": "Katakan bahwa kamu harus melaporkannya; dampingi Dimas menyerahkan diri kepada penyidik dan pengawasan; ajukan dia sebagai saksi pelaku yang bekerja sama; minta perlindungan bagi istri dan Alya.",
+       "points": 10,
+       "integrity": 4,
+       "leadership": 2,
+       "flags": [
+        "b_pengakuan_dimas",
+        "dimas_jc"
+       ],
+       "outcome": "Dimas menangis seperti anak kecil, lalu mengangguk. Pukul satu dini hari, ia menandatangani berita acara keterangan sebagai saksi pelaku. Kamu duduk di sampingnya sampai halaman terakhir.",
+       "why": "Hubungan pribadi tidak menghapus kewajiban hukum. Saksi pelaku yang bekerja sama dapat dipertimbangkan keringanannya oleh hakim dan berhak atas perlindungan."
+      },
+      {
+       "label": "Laporkan pengakuannya kepada pimpinan malam ini, tanpa mendampinginya.",
+       "points": 5,
+       "integrity": 1,
+       "flags": [
+        "b_pengakuan_dimas",
+        "dimas_diproses"
+       ],
+       "outcome": "Dimas dijemput petugas pengawasan pukul enam pagi, di depan rumahnya, di depan Alya. Ia tidak menoleh ke arahmu di lobi.",
+       "why": "Melaporkan pelanggaran adalah kewajiban. Cara melaporkan dan perlindungan bagi keluarga yang tidak bersalah juga perlu dipikirkan."
+      },
+      {
+       "label": "Tutupi semuanya. Dimas sudah cukup menderita, dan Endah tidak akan kembali.",
+       "points": 0,
+       "integrity": -15,
+       "end": "sahabat_dilindungi",
+       "outcome": "Kamu menghapus log cadangan dan menulis laporan pengawasan yang bersih. Tiga bulan kemudian, Meridian Trust mengirim tangkapan layar percakapan kalian di atap kepada seorang wartawan.",
+       "why": "Menutupi tindak pidana sahabat adalah perintangan penyidikan dan menjadikan jaksa sandera pihak yang mengetahui rahasia itu."
+      }
+     ]
+    },
+    {
+     "prompt": "Seminggu kemudian istri Dimas menelepon sambil menangis: rumah sakit menagih biaya kontrol jantung Alya. Apa yang kamu lakukan?",
+     "options": [
+      {
+       "label": "Datangi keluarga itu bersama petugas perlindungan saksi, dan pelajari apa yang sebenarnya terjadi.",
+       "points": 10,
+       "integrity": 1,
+       "next": 4251,
+       "outcome": "Kamu menyetir sendiri ke rumah sakit. Di kursi belakang, petugas perlindungan saksi membaca berkas Alya.",
+       "why": "Keluarga saksi pelaku rentan ditekan. Memeriksa langsung kondisi mereka, dengan pendamping resmi, membantu menilai kebutuhan perlindungan."
+      },
+      {
+       "label": "Teruskan keluhan itu kepada bagian perlindungan saksi. Kamu tidak boleh terlalu dekat dengan keluarga saksi.",
+       "points": 5,
+       "outcome": "Bagian perlindungan saksi mencatat keluhan itu. Prosesnya tiga minggu. Alya menunggu tiga minggu.",
+       "why": "Menjaga jarak dari saksi itu benar, tetapi penanganan yang lambat dapat membuat keluarga saksi rentan terhadap tekanan."
+      }
+     ]
+    }
+   ],
+   "place": "Gedung Bundar · Atap",
+   "time": "Tahun 9 · Bulan ke-8 · 22.00",
+   "bg": "night",
+   "focus": "Ketika sahabat menjadi pelaku: kewajiban hukum, kejujuran, dan kemanusiaan.",
+   "caseNote": "Dimas meminta bertemu di atap Gedung Bundar. Ia tahu pemeriksaan pengawasan sudah dekat. Ia memutuskan bicara lebih dulu.",
+   "echelon": "Direktur Penyidikan · Jaksa Utama Madya · Kejaksaan Agung",
+   "next": 4202
+  },
+  {
+   "id": 4251,
+   "title": "Alya",
+   "act": 15,
+   "saga": 4,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Alya duduk di ranjang rumah sakit dengan gaun bergambar kelinci, menggambar jantung dengan krayon merah. Bekas operasi di dadanya tertutup plester bergambar bintang."
+    },
+    {
+     "who": "narrator",
+     "text": "Istri Dimas menunjukkan surat dari yayasan: \"Pembiayaan dihentikan karena perubahan prioritas program.\" Ditandatangani sehari setelah Dimas bersaksi."
+    },
+    {
+     "who": "narrator",
+     "text": "Alya mengangkat gambarnya dan menunjukkannya kepadamu. \"Om, ini jantung Alya. Sudah tidak bolong.\""
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa yang kamu lakukan?",
+     "options": [
+      {
+       "label": "Bantu keluarga mengurus jaminan kesehatan dan program bantuan resmi pemerintah, serta catat penghentian pembiayaan itu sebagai bukti tekanan terhadap saksi.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 2,
+       "flags": [
+        "alya_aman"
+       ],
+       "outcome": "Program jaminan kesehatan menanggung kontrol Alya. Surat penghentian dari yayasan kini bernomor barang bukti, dan menjadi salah satu dokumen paling penting dalam perkara Wiratama.",
+       "why": "Penghentian bantuan sebagai balasan atas kesaksian dapat menjadi bentuk intimidasi terhadap saksi. Keluarga saksi berhak diarahkan ke layanan resmi yang tersedia."
+      },
+      {
+       "label": "Bayar biaya kontrol Alya dari uang pribadimu.",
+       "points": 4,
+       "integrity": -1,
+       "outcome": "Niatmu baik. Tetapi jaksa yang membiayai keluarga saksi pelaku dalam perkaranya sendiri menimbulkan pertanyaan, dan Hadi Prasetyo pandai bertanya.",
+       "why": "Bantuan pribadi dari penyidik kepada saksi dalam perkara yang sama dapat dianggap memengaruhi kesaksian. Jalur resmi lebih aman bagi semua pihak."
+      }
+     ]
+    }
+   ],
+   "branch": true,
+   "after": 4201,
+   "next": 4202,
+   "place": "Rumah Sakit Jantung Nasional · Ruang Anak",
+   "time": "Tahun 9 · Bulan ke-8",
+   "bg": "hospital",
+   "focus": "Melindungi pihak yang tidak bersalah dari dampak perkara.",
+   "caseNote": "Yayasan Wiratama Peduli menghentikan pembiayaan kontrol pascaoperasi Alya begitu Dimas bersaksi. Istri Dimas menghubungimu.",
+   "echelon": "Direktur Penyidikan · Jaksa Utama Madya · Kejaksaan Agung"
+  },
+  {
+   "id": 4202,
+   "title": "Meridian Trust",
+   "act": 15,
+   "saga": 4,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Ratna menggambar lingkaran di papan tulis dan menulis \"MERIDIAN TRUST\" di tengahnya. Dari lingkaran itu, garis-garis keluar ke segala arah, seperti jari-jari roda."
+    },
+    {
+     "who": "ratna",
+     "text": "Yayasan Wiratama Peduli bukan sumber uangnya. Ia hanya pintu. Uangnya dari Meridian Trust. Dari rekening yang sama: biaya operasi Alya, pengacara Galang \"Si Jam\", dan iuran ke rekening JM."
+    },
+    {
+     "who": "ratna",
+     "text": "Meridian Trust juga pemegang saham Meridian Resources, yang punya 49 persen PT Sela Nikel Perkasa. Dan induk Meridian Capital Asia, yang punya DanaKilat."
+    },
+    {
+     "who": "narrator",
+     "text": "Akar-akar itu, dari Waringin, Tanjung Sela, Nusa Karya, semuanya menjalar ke satu batang di seberang laut."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana memperoleh data Meridian Trust secara sah?",
+     "options": [
+      {
+       "label": "Ajukan permintaan bantuan timbal balik melalui otoritas pusat, sertai bukti yang cukup, dan secara paralel minta PPATK bertukar informasi dengan lembaga intelijen keuangan negara tersebut.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 2,
+       "flags": [
+        "b_yayasan_wiratama",
+        "b_meridian_trust",
+        "mla_meridian"
+       ],
+       "outcome": "Pertukaran antar-lembaga intelijen keuangan bergerak lebih cepat: tiga minggu. Data awal mengonfirmasi aliran ke rekening JM dan ke Dimas. Permintaan resmi masih berjalan, tetapi arahnya sudah jelas.",
+       "why": "Bantuan timbal balik dalam masalah pidana dijalankan melalui otoritas pusat. Pertukaran informasi antar-lembaga intelijen keuangan dapat memberi petunjuk awal, sedangkan bukti resmi diperoleh melalui jalur MLA."
+      },
+      {
+       "label": "Minta Dimas, sebagai saksi pelaku, mengakses rekeningnya sendiri dan menunjukkan pengirim dananya.",
+       "points": 4,
+       "flags": [
+        "b_yayasan_wiratama"
+       ],
+       "outcome": "Dimas menunjukkan mutasi rekeningnya. Pengirimnya tercatat sebagai \"Yayasan Wiratama Peduli\". Di balik itu, dinding.",
+       "why": "Keterangan dan dokumen saksi berguna, tetapi penelusuran lintas negara memerlukan jalur resmi agar sampai ke sumber dana."
+      },
+      {
+       "label": "Minta kenalan di bank Singapura mengirim data secara diam-diam.",
+       "points": 1,
+       "integrity": -3,
+       "threat": 5,
+       "outcome": "Data datang lewat surel pribadi. Tidak satu pun bisa dipakai di pengadilan, dan kenalanmu dipecat bulan berikutnya.",
+       "why": "Data perbankan luar negeri yang diperoleh di luar jalur resmi tidak sah sebagai bukti dan dapat melanggar hukum negara lain."
+      }
+     ]
+    }
+   ],
+   "place": "Gedung Bundar · Ruang Analisis",
+   "time": "Tahun 9 · Bulan ke-10",
+   "bg": "server",
+   "focus": "Penelusuran aset lintas negara dan bantuan timbal balik dalam masalah pidana.",
+   "caseNote": "Pembayaran untuk Dimas, rekening JM, dan pengacara Galang berasal dari rekening yang sama di Singapura: Meridian Trust. Bank di luar negeri hanya memberi data melalui jalur resmi.",
+   "echelon": "Direktur Penyidikan · Jaksa Utama Madya · Kejaksaan Agung",
+   "next": 4203
+  },
+  {
+   "id": 4203,
+   "title": "Pasir Kuarsa",
+   "act": 15,
+   "saga": 4,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Pelabuhan khusus Wiratama di Teluk Bayan bersih dan berpagar tinggi, dengan logo W emas di setiap derek. Ironisnya, di gerbang, spanduk \"Patuhi Larangan Ekspor Bijih Mentah, Dukung Hilirisasi\"."
+    },
+    {
+     "who": "narrator",
+     "text": "Timmu sudah empat bulan menelusuri. Data cermin kapal-kapal Wiratama menunjukkan pola yang sama dengan Gunung Lintang: \"pasir kuarsa\" di sini, \"bijih nikel\" di Sorin.",
+     "if": {
+      "all": [
+       "wiratama_ditelusuri"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Petunjuk tentang kapal Wiratama datang dari mualim muda MV Lintang Timur, yang mengenali kapal-kapal itu di pelabuhan muat yang sama.",
+     "if": {
+      "none": [
+       "wiratama_ditelusuri"
+      ]
+     }
+    },
+    {
+     "who": "baskara",
+     "text": "(telepon, nomor tersembunyi) Pak Direktur. Saya kira kita sudah memahami satu sama lain. Saya membantu Anda membersihkan industri ini. Anda membalasnya dengan mendatangi pelabuhan saya?"
+    },
+    {
+     "who": "baskara",
+     "text": "Saya bukan Darsa. Saya bukan bupati. Saya punya kawan yang lebih tinggi dari atasan Anda."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa sikapmu?",
+     "options": [
+      {
+       "label": "Perlakukan Wiratama sama seperti Gunung Lintang: penyidikan atas penyelundupan dan suap, penyitaan dokumen ekspor, dan pemanggilan Baskara sebagai saksi; catat telepon itu sebagai upaya intervensi.",
+       "points": 10,
+       "integrity": 3,
+       "leadership": 1,
+       "threat": 10,
+       "flags": [
+        "b_pasir_kuarsa",
+        "wiratama_disidik"
+       ],
+       "outcome": "Baskara Wiratama datang ke Gedung Bundar dengan tujuh pengacara dan satu kalimat untuk wartawan: \"Saya warga negara yang taat hukum.\" Ia duduk di ruang pemeriksaan selama dua belas jam dan pulang tanpa berkeringat. Tetapi ia pulang sebagai saksi dalam perkara yang menyebut namanya.",
+       "why": "Kesetaraan di depan hukum berarti pemberi bukti tentang orang lain tetap dapat diperiksa atas perbuatannya sendiri. Upaya intervensi terhadap penyidik harus dicatat dan dilaporkan."
+      },
+      {
+       "label": "Laporkan temuan ke Bea Cukai untuk penindakan kepabeanan, tanpa membuka perkara korupsi baru.",
+       "points": 5,
+       "flags": [
+        "b_pasir_kuarsa"
+       ],
+       "outcome": "Bea Cukai menjatuhkan sanksi administratif dan denda. Baskara membayarnya hari itu juga, lalu mengirimkan karangan bunga ucapan terima kasih ke Gedung Bundar.",
+       "why": "Sanksi kepabeanan penting, tetapi bila ada indikasi suap kepada pejabat penerbit rekomendasi, perkara korupsinya juga perlu disidik."
+      },
+      {
+       "label": "Simpan temuan itu. Satu konglomerat dalam satu tahun sudah cukup.",
+       "points": 0,
+       "integrity": -8,
+       "flags": [
+        "baskara_deal"
+       ],
+       "outcome": "Baskara mengirim pesan singkat tanpa kata: emoji jempol. Kamu menghapusnya, tetapi tidak bisa menghapus fakta bahwa ia tahu kamu menerimanya.",
+       "why": "Menyimpan temuan karena takut atau pertimbangan nonhukum adalah penegakan hukum selektif dan melanggar asas kesetaraan."
+      }
+     ]
+    }
+   ],
+   "place": "Pelabuhan Khusus Wiratama · Teluk Bayan",
+   "time": "Tahun 10 · Bulan ke-1",
+   "bg": "harbor",
+   "focus": "Penegakan hukum tanpa pandang bulu terhadap pihak yang memberi bukti tentang orang lain.",
+   "caseNote": "Kapal-kapal anak usaha Wiratama mengirim bijih ke Sorin dengan manifes \"pasir kuarsa\", memakai rekomendasi lama. Baskara selama ini menyerahkan bukti tentang pesaing sambil melakukan hal yang sama.",
+   "echelon": "Direktur Penyidikan · Jaksa Utama Madya · Kejaksaan Agung",
+   "next": 4204
+  },
+  {
+   "id": 4204,
+   "title": "Kursi yang Mendadak Kosong",
+   "act": 15,
+   "saga": 4,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Hasan Basri membereskan rak bukunya sendiri. Ia menolak bantuan staf dan menyusun buku-buku hukum pidana ke dalam kardus seperti orang menyusun batu bata."
+    },
+    {
+     "who": "hasan",
+     "text": "Kesehatan saya baik-baik saja, Direktur. Yang tidak sehat adalah telepon-telepon yang saya terima sejak Anda memanggil Baskara. Saya tujuh puluh satu tahun. Saya ingin mengajar lagi, bukan berperang."
+    },
+    {
+     "who": "hasan",
+     "text": "Satu pesan dari orang tua: Wakil Jaksa Agung bertanya kepada saya dua kali minggu ini tentang berkas Wiratama. Dua kali. Ia tidak pernah bertanya tentang berkas apa pun."
+    },
+    {
+     "who": "arief",
+     "text": "(di ruang Jaksa Agung) Saya menunjuk Anda Plt. JAM Pidsus. Saya membaca semua berita acara Anda. Saya suka berita acara yang lengkap. Jangan buat saya menyesal."
+    },
+    {
+     "who": "narrator",
+     "text": "Di layar televisi ruang tunggu, Menteri Iskandar Mulya memakai rompi tahanan. Ia masih berteriak tentang mafia tambang. Separuh teriakannya benar.",
+     "if": {
+      "all": [
+       "menteri_diperiksa"
+      ]
+     }
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa langkah pertamamu sebagai Plt. JAM Pidsus?",
+     "options": [
+      {
+       "label": "Pastikan semua perkara besar tetap berjalan dengan tim yang sama; buat matriks perkara yang diketahui Jaksa Agung secara langsung; dan catat setiap permintaan informasi dari pejabat mana pun tentang perkara Wiratama.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 3,
+       "flags": [
+        "menteri_tersangka",
+        "perkara_dikunci"
+       ],
+       "outcome": "Dalam dua minggu, buku catatan permintaan informasi itu berisi satu nama, empat kali: Wakil Jaksa Agung Johan Saputra.",
+       "why": "Pergantian pimpinan tidak boleh menghentikan perkara. Pencatatan permintaan informasi menjaga akuntabilitas dan menunjukkan pola intervensi bila ada."
+      },
+      {
+       "label": "Rombak tim dan susun prioritas baru sesuai gaya kepemimpinanmu.",
+       "points": 5,
+       "leadership": 2,
+       "flags": [
+        "menteri_tersangka"
+       ],
+       "outcome": "Tim baru butuh waktu belajar. Dua jaksa senior yang paling paham berkas Wiratama dipindahkan ke direktorat lain atas usul Wakil Jaksa Agung.",
+       "why": "Perubahan tim di tengah perkara besar berisiko kehilangan pengetahuan perkara dan membuka celah intervensi."
+      }
+     ]
+    }
+   ],
+   "place": "Gedung Bundar · Ruang Jaksa Agung Muda Pidana Khusus",
+   "time": "Tahun 10 · Bulan ke-3",
+   "bg": "agung",
+   "focus": "Kesinambungan kepemimpinan dan menjaga perkara dari pergantian pejabat.",
+   "caseNote": "Menteri Iskandar Mulya ditetapkan tersangka. JAM Pidsus Hasan Basri tiba-tiba mengundurkan diri \"karena alasan kesehatan\". Jaksa Agung menunjukmu sebagai Pelaksana Tugas JAM Pidsus.",
+   "echelon": "Direktur Penyidikan · Jaksa Utama Madya · Kejaksaan Agung",
+   "next": 4301
+  },
+  {
+   "id": 4301,
+   "title": "Tawaran untuk Dua Pihak",
+   "act": 16,
+   "saga": 4,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Pesan itu datang ke ponsel sekretarismu dari nomor yang tidak terdaftar. \"Pak JAM Pidsus tentu ingin kasasi berjalan lancar. Teman saya bisa membantu. Gratis untuk kali pertama.\""
+    },
+    {
+     "who": "maya",
+     "text": "(Maya kini Direktur Penyidikan, menggantikanmu) Nomornya terhubung ke Teddy Kurniawan. Pensiunan pejabat pengadilan. Rumahnya di Jakarta Selatan punya garasi untuk sembilan mobil."
+    },
+    {
+     "who": "maya",
+     "text": "Sumber kami di pihak Lintang bilang Teddy juga menawarkan hal yang sama kepada mereka: kasasi dimenangkan terdakwa. Ia menjual palu ke dua pihak, Pak."
+    },
+    {
+     "who": "narrator",
+     "text": "\"Gratis untuk kali pertama.\" Seperti penagih pinjaman daring yang menawarkan bunga nol persen di bulan pertama."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana kamu menanggapi tawaran Teddy?",
+     "options": [
+      {
+       "label": "Jangan menanggapi. Buka penyelidikan atas Teddy, ajukan penyadapan sesuai ketentuan undang-undang, dan koordinasikan dengan Komisi Yudisial serta badan pengawas pengadilan tanpa membocorkan nama.",
+       "points": 10,
+       "integrity": 3,
+       "leadership": 1,
+       "threat": 5,
+       "flags": [
+        "b_sadap_teddy",
+        "teddy_diselidiki"
+       ],
+       "outcome": "Dalam tiga minggu, rekaman penyadapan mengungkap Teddy menawarkan hal yang sama kepada Lintang dengan harga dua ratus miliar. Kepada stafmu, ia hanya minta \"dikenang\".",
+       "why": "Upaya memengaruhi putusan pengadilan dengan imbalan adalah suap. Penyadapan hanya dilakukan sesuai ketentuan undang-undang, dan pengawasan hakim melibatkan Komisi Yudisial dan badan pengawas Mahkamah Agung."
+      },
+      {
+       "label": "Laporkan tawaran itu kepada Mahkamah Agung dan Komisi Yudisial, lalu tunggu.",
+       "points": 5,
+       "flags": [
+        "teddy_diselidiki"
+       ],
+       "outcome": "Laporanmu diterima. Pemeriksaan etik dijadwalkan. Teddy, yang punya kawan di mana-mana, mendengar tentang laporan itu sebelum jadwalnya ditetapkan.",
+       "why": "Pelaporan ke lembaga pengawas tepat, tetapi tindak pidana suap juga memerlukan penyelidikan penegak hukum agar bukti tidak hilang."
+      },
+      {
+       "label": "Balas: \"Kalau memang gratis, silakan.\" Kemenangan kasasi penting bagi perkara negara.",
+       "points": 0,
+       "integrity": -15,
+       "end": "palu_dibeli",
+       "outcome": "Kasasi dimenangkan. Setahun kemudian, catatan Teddy disita dalam perkara lain. Di halaman tiga, namamu tertulis di samping kata \"gratis\".",
+       "why": "Menerima \"bantuan\" pengaturan putusan, sekalipun untuk kepentingan negara, adalah keterlibatan dalam mafia peradilan dan menghancurkan keabsahan putusan."
+      }
+     ]
+    }
+   ],
+   "place": "Gedung Bundar · Ruang JAM Pidsus",
+   "time": "Tahun 10 · Bulan ke-5",
+   "bg": "agung",
+   "echelon": "Pelaksana Tugas Jaksa Agung Muda Pidana Khusus · Jaksa Utama Madya · Kejaksaan Agung",
+   "focus": "Mafia peradilan: pengumpulan bukti suap terhadap proses pengadilan dan penyadapan yang sah.",
+   "caseNote": "Perkara Menteri Iskandar dan Lintang sampai di tingkat kasasi. Seorang perantara menghubungi stafmu: Teddy Kurniawan, mantan pejabat pengadilan, \"bisa memastikan\" kasasi dimenangkan penuntut umum.",
+   "next": 4302
+  },
+  {
+   "id": 4302,
+   "title": "Rumah yang Dindingnya Uang",
+   "act": 16,
+   "saga": 4,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Brankas pertama dibuka. Lalu yang kedua. Lalu lemari pakaian yang ternyata berisi tumpukan uang dolar dalam kantong plastik vakum, disusun seperti bantal."
+    },
+    {
+     "who": "maya",
+     "text": "Hitungan sementara sembilan ratus dua puluh miliar dalam rupiah, ditambah emas batangan lima puluh satu kilogram. Mesin hitung kami panas, Pak."
+    },
+    {
+     "who": "narrator",
+     "text": "Di meja kerja Teddy, buku catatan bersampul kulit. Nomor perkara, inisial, nominal. Puluhan perkara selama bertahun-tahun. Beberapa inisial dilingkari, beberapa dicoret, satu diberi tanda silang dan kata \"MENOLAK\"."
+    },
+    {
+     "who": "teddy",
+     "text": "Itu catatan harapan, Pak. Bukan catatan transaksi. Separuh nama di situ tidak pernah menerima apa pun. Saya hanya menjual kesan bahwa saya bisa."
+    },
+    {
+     "who": "narrator",
+     "text": "Kalimat itu, anehnya, mungkin benar. Dan itu justru membuat buku catatan ini berbahaya bagi orang-orang yang tidak bersalah."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana kamu menangani buku catatan dan inisial di dalamnya?",
+     "options": [
+      {
+       "label": "Sita sebagai barang bukti, jangan umumkan inisial apa pun; uji setiap inisial dengan bukti aliran dana sebelum menyebut siapa pun; serahkan dugaan pelanggaran etik kepada Komisi Yudisial dan badan pengawas secara tertutup.",
+       "points": 10,
+       "integrity": 3,
+       "leadership": 2,
+       "flags": [
+        "b_catatan_makelar",
+        "catatan_dijaga"
+       ],
+       "outcome": "Dari tiga puluh inisial, hanya empat yang terbukti menerima aliran dana. Inisial yang diberi tanda \"MENOLAK\" membawamu ke seorang hakim agung yang menyimpan sesuatu.",
+       "why": "Bukti yang menyebut pihak lain harus diuji sebelum diumumkan. Menjaga kehormatan orang yang belum terbukti melindungi lembaga peradilan sekaligus kredibilitas penyidikan."
+      },
+      {
+       "label": "Sita dan periksa semua yang inisialnya tercantum, satu per satu, secara terbuka.",
+       "points": 5,
+       "flags": [
+        "b_catatan_makelar"
+       ],
+       "outcome": "Pemanggilan terbuka puluhan hakim mengguncang pengadilan. Sebagian besar tidak bersalah, dan namanya kini selamanya terkait dengan \"buku Teddy\".",
+       "why": "Pemeriksaan terbuka atas nama-nama yang belum diuji dapat merusak kehormatan orang yang tidak bersalah dan membuat lembaga peradilan defensif."
+      },
+      {
+       "label": "Bocorkan beberapa inisial ke media supaya publik mendukung pembersihan pengadilan.",
+       "points": 1,
+       "integrity": -3,
+       "threat": 5,
+       "outcome": "Media berpesta. Dua hakim yang tidak bersalah mengajukan gugatan. Teddy tertawa di sel. \"Anda melakukan pekerjaan saya, Pak: menjual kesan.\"",
+       "why": "Membocorkan bahan penyidikan yang belum diuji melanggar kerahasiaan dan dapat merugikan pihak yang tidak bersalah."
+      }
+     ]
+    },
+    {
+     "prompt": "Inisial yang diberi tanda \"MENOLAK\" adalah P.H. Apa yang kamu lakukan?",
+     "options": [
+      {
+       "label": "Minta waktu bertemu Hakim Agung P.H. secara resmi, melalui jalur kelembagaan, sebagai saksi.",
+       "points": 10,
+       "integrity": 1,
+       "next": 4351,
+       "outcome": "Surat permohonanmu dijawab dalam sehari, dengan satu kalimat tulisan tangan: \"Saya sudah menunggu ada yang bertanya.\"",
+       "why": "Hakim yang menolak suap dapat menjadi saksi penting. Pemeriksaannya dilakukan dengan menghormati kemandirian kekuasaan kehakiman."
+      },
+      {
+       "label": "Tidak perlu. Orang yang menolak tidak relevan dengan perkara suap.",
+       "points": 5,
+       "outcome": "Inisial P.H. tetap di buku catatan, dengan tanda silang yang tidak pernah kamu pahami.",
+       "why": "Saksi yang pernah ditawari suap dapat memberi gambaran modus dan bukti penting, meskipun ia menolak."
+      }
+     ]
+    }
+   ],
+   "place": "Kediaman Teddy Kurniawan · Jakarta Selatan",
+   "time": "Tahun 10 · Bulan ke-6 · 06.00",
+   "bg": "night",
+   "focus": "Penggeledahan, penyitaan aset dalam jumlah besar, dan menjaga kehormatan lembaga lain.",
+   "caseNote": "Penggeledahan rumah Teddy menemukan uang tunai dalam berbagai mata uang dan emas batangan. Buku catatannya memuat nomor perkara, inisial, dan nominal.",
+   "echelon": "Pelaksana Tugas Jaksa Agung Muda Pidana Khusus · Jaksa Utama Madya · Kejaksaan Agung",
+   "next": 4303
+  },
+  {
+   "id": 4351,
+   "title": "Amplop yang Dikembalikan",
+   "act": 16,
+   "saga": 4,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Ruang kerja Hakim Agung Paulus penuh buku hingga langit-langit dan berbau kayu cendana. Ia menuangkan teh untukmu dengan tangan yang sedikit gemetar karena usia."
+    },
+    {
+     "who": "paulus",
+     "text": "Dua belas tahun. Tiga puluh tujuh amplop. Saya kembalikan semuanya. Tapi sebelum mengembalikan, saya memotretnya, mencatat siapa yang datang, dan menyimpan rekaman dari ponsel di saku jas saya."
+    },
+    {
+     "who": "paulus",
+     "text": "Orang mengira hakim yang menolak suap adalah pahlawan. Bukan. Kami hanya orang yang kelelahan. Ambil ini. Saya sudah terlalu tua untuk menyimpannya sendirian."
+    },
+    {
+     "who": "narrator",
+     "text": "Flashdisk itu berisi foto, catatan, dan rekaman. Di salah satu rekaman, utusan Teddy berkata: \"Pak Hakim, ini titipan. Bukan dari Teddy saja. Ada orang Kejaksaan juga yang ingin perkara ini aman.\""
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana bukti dari Hakim Agung Paulus diperlakukan?",
+     "options": [
+      {
+       "label": "Terima dengan berita acara penyerahan, uji keaslian rekaman, dan periksa Hakim Agung Paulus sebagai saksi dengan memperhatikan kemandirian kehakiman.",
+       "points": 10,
+       "integrity": 2,
+       "flags": [
+        "b_rekaman_paulus",
+        "paulus_bersaksi"
+       ],
+       "outcome": "Rekaman diuji dan dinyatakan asli. \"Orang Kejaksaan juga.\" Kamu memutar kalimat itu sebelas kali malam itu.",
+       "why": "Bukti dari saksi yang diserahkan sukarela tetap harus dicatat dan diuji keasliannya. Pemeriksaan hakim sebagai saksi menghormati kemandirian peradilan."
+      },
+      {
+       "label": "Ambil flashdisk itu dan berterima kasih. Rekaman bisa diuji nanti.",
+       "points": 5,
+       "flags": [
+        "b_rekaman_paulus"
+       ],
+       "outcome": "Flashdisk itu masuk tasmu. Tanpa berita acara, Hadi Prasetyo kelak bertanya di sidang: \"Bagaimana kami tahu isinya tidak berubah sejak di tas Anda?\"",
+       "why": "Bukti yang diserahkan tanpa berita acara rentan dipersoalkan keasliannya."
+      }
+     ]
+    }
+   ],
+   "branch": true,
+   "after": 4302,
+   "next": 4303,
+   "place": "Mahkamah Agung · Ruang Kerja Hakim Agung",
+   "time": "Tahun 10 · Bulan ke-7",
+   "bg": "court",
+   "focus": "Hakim sebagai saksi dan bukti dari pihak yang menolak suap.",
+   "caseNote": "Hakim Agung Paulus Hendrawan menyimpan dokumentasi setiap upaya suap yang ia tolak selama dua belas tahun.",
+   "echelon": "Pelaksana Tugas Jaksa Agung Muda Pidana Khusus · Jaksa Utama Madya · Kejaksaan Agung"
+  },
+  {
+   "id": 4303,
+   "title": "Rapat Dengar Pendapat",
+   "act": 16,
+   "saga": 4,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Ruang rapat Komisi Hukum berbentuk tapal kuda. Kamu duduk di samping Wakil Jaksa Agung Johan Saputra, yang mewakili Jaksa Agung. Kamera televisi menyala merah di setiap sudut."
+    },
+    {
+     "who": "rizal",
+     "text": "Saudara Plt. JAM Pidsus! Publik berhak tahu nama-nama hakim di buku makelar itu! Dan kenapa Saudara menyidik Wiratama, perusahaan yang membuka lapangan kerja untuk ratusan ribu rakyat? Apa ini pesanan pesaing?"
+    },
+    {
+     "who": "narrator",
+     "text": "Johan menepuk bahumu dua kali, pelan, di bawah meja. \"Jawab dengan tenang,\" bisiknya. Lalu, keras, ke mikrofon: \"Kejaksaan tentu menghormati setiap masukan anggota dewan, termasuk soal fokus penyidikan.\""
+    },
+    {
+     "who": "narrator",
+     "text": "\"Termasuk soal fokus penyidikan.\" Kalimat yang terdengar netral. Kalimat yang, di telinga wartawan, berarti Kejaksaan mungkin mengubah arah."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana kamu menjawab di depan DPR?",
+     "options": [
+      {
+       "label": "Jelaskan proses dan dasar hukum penyidikan secara terbuka, tolak menyebut nama yang belum diuji karena melanggar kerahasiaan dan praduga tak bersalah, dan tegaskan bahwa penyidikan berjalan berdasarkan bukti, bukan pesanan.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 3,
+       "flags": [
+        "rdp_tegas"
+       ],
+       "outcome": "Rizal memotongmu tiga kali. Kamu menyelesaikan kalimatmu tiga kali. Di akhir rapat, ketua komisi berkata, \"Jawaban yang membosankan, Saudara. Itu pujian.\" Johan tidak menepuk bahumu lagi.",
+       "why": "Kejaksaan bertanggung jawab kepada publik dan DPR melalui fungsi pengawasan, tetapi materi penyidikan yang belum diuji wajib dirahasiakan."
+      },
+      {
+       "label": "Jawab singkat dan biarkan Wakil Jaksa Agung yang menjelaskan arah kebijakan.",
+       "points": 5,
+       "leadership": 1,
+       "outcome": "Johan berbicara dua puluh menit tentang \"keseimbangan antara penegakan hukum dan iklim investasi\". Malam itu, saham Wiratama naik empat persen.",
+       "why": "Pimpinan perkara sebaiknya menjelaskan prosesnya sendiri agar tidak terjadi penafsiran yang keliru tentang arah penyidikan."
+      },
+      {
+       "label": "Sebutkan beberapa nama dari buku Teddy untuk menunjukkan Kejaksaan serius.",
+       "points": 1,
+       "integrity": -2,
+       "threat": 5,
+       "outcome": "Nama-nama itu menjadi berita utama. Dua di antaranya tidak pernah menerima apa pun. Rapat berakhir dengan sorakan; penyidikanmu berakhir dengan tiga gugatan.",
+       "why": "Membuka nama yang belum diuji di forum publik melanggar asas praduga tak bersalah dan kerahasiaan penyidikan."
+      }
+     ]
+    }
+   ],
+   "place": "Gedung DPR · Ruang Rapat Komisi Hukum",
+   "time": "Tahun 10 · Bulan ke-8",
+   "bg": "palace",
+   "focus": "Akuntabilitas kepada DPR dan kerahasiaan materi penyidikan.",
+   "caseNote": "Komisi Hukum DPR memanggil Kejaksaan Agung dalam rapat dengar pendapat. Beberapa anggota menuntut daftar nama dalam buku Teddy dan mempertanyakan penyidikan Wiratama.",
+   "echelon": "Pelaksana Tugas Jaksa Agung Muda Pidana Khusus · Jaksa Utama Madya · Kejaksaan Agung",
+   "next": 4304
+  },
+  {
+   "id": 4304,
+   "title": "Kasasi",
+   "act": 16,
+   "saga": 4,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Putusan kasasi dibacakan Senin pagi. Menteri Iskandar Mulya dan Daniel Lintang: pidana berat, uang pengganti, dan perampasan aset. Palu yang hendak dibeli Teddy tidak pernah terjual.",
+     "if": {
+      "all": [
+       "menteri_tersangka"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Teddy duduk di ruang pemeriksaan dengan kemeja tahanan yang membuatnya tampak lebih kecil. Ia meminta kopi hitam dan meminumnya sebelum dingin."
+    },
+    {
+     "who": "teddy",
+     "text": "Saya akan bicara tentang satu pelanggan, Pak. Satu saja. Sebagai investasi untuk masa tua saya yang kini sepertinya akan panjang dan sempit."
+    },
+    {
+     "who": "teddy",
+     "text": "Ada orang di gedung Anda sendiri yang pernah memakai jasa saya. Untuk perkara lain, bertahun-tahun lalu. Orang yang ramah. Orang yang suka menepuk bahu orang lain dua kali."
+    },
+    {
+     "who": "narrator",
+     "text": "Dua kali. Kamu merasakan sentuhan itu lagi di bahumu, di bawah meja rapat DPR."
+    },
+    {
+     "who": "narrator",
+     "text": "Malamnya, amplop bercap merpati di meja rumah dinasmu. Kamu tidak tahu bagaimana amplop itu sampai di sana. \"Perhatikan siapa yang menepuk bahumu.\""
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa yang kamu lakukan dengan petunjuk Teddy?",
+     "options": [
+      {
+       "label": "Catat keterangan Teddy dalam berita acara resmi dengan penasihat hukumnya, tanpa menyebut nama yang ia isyaratkan, dan laporkan langsung kepada Jaksa Agung secara tertulis.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 1,
+       "flags": [
+        "b_teddy_pelanggan",
+        "petunjuk_dicatat"
+       ],
+       "outcome": "Jaksa Agung Arief membaca laporanmu di ruangannya, lalu mengunci laci dan mengantongi kuncinya. \"Kita tidak pernah membicarakan ini. Lanjutkan bekerja. Dan hati-hati.\"",
+       "why": "Keterangan yang mengarah kepada pejabat di internal lembaga harus dicatat resmi dan dilaporkan kepada pimpinan tertinggi untuk menjaga independensi penanganannya."
+      },
+      {
+       "label": "Simpan keterangan itu di kepala. Terlalu berbahaya untuk dicatat.",
+       "points": 4,
+       "flags": [
+        "b_teddy_pelanggan"
+       ],
+       "outcome": "Kamu tidak menulis apa pun. Tetapi kamu mulai memperhatikan siapa yang menepuk bahu siapa di lorong Gedung Bundar.",
+       "why": "Informasi penting yang tidak dicatat tidak dapat ditindaklanjuti secara resmi dan hilang bila sesuatu terjadi pada orang yang mengingatnya."
+      }
+     ]
+    }
+   ],
+   "place": "Gedung Bundar · Ruang Pemeriksaan",
+   "time": "Tahun 10 · Bulan ke-10",
+   "bg": "agung",
+   "focus": "Putusan kasasi, saksi pelaku makelar, dan petunjuk tentang orang dalam.",
+   "caseNote": "Mahkamah Agung memutus kasasi Menteri Iskandar dan Daniel Lintang sesuai tuntutan. Teddy, yang terancam pidana berat, meminta bicara empat mata.",
+   "echelon": "Pelaksana Tugas Jaksa Agung Muda Pidana Khusus · Jaksa Utama Madya · Kejaksaan Agung",
+   "next": 4401
+  },
+  {
+   "id": 4401,
+   "title": "Dua Puluh Detik",
+   "act": 17,
+   "saga": 4,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Kamu baru sebulan dilantik sebagai Jaksa Agung Muda Pidana Khusus. Pangkat Jaksa Utama. Seragam barumu masih berbau toko."
+    },
+    {
+     "who": "narrator",
+     "text": "Ponselmu berbunyi pukul 05.30. Lalu tidak berhenti. Video dua puluh detik, diunggah akun anonim, ditonton empat juta kali sebelum matahari terbit. Kamu, di parkiran gelap, menerima tas hitam. Kamu berkata, \"Aman. Wiratama tidak akan disentuh.\" Suaramu. Caramu menggaruk alis."
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu tidak pernah berada di parkiran itu. Kamu tahu itu. Empat juta orang tidak."
+    },
+    {
+     "who": "arief",
+     "text": "(telepon) Saya harus menonaktifkan Anda sementara. Bukan karena saya percaya video itu. Karena prosedur. Pengawasan akan memeriksa. Biarkan mereka bekerja."
+    },
+    {
+     "who": "johan",
+     "text": "(pesan singkat) Saya sangat prihatin. Saya tahu Anda orang baik. Kalau butuh apa pun, pintu saya selalu terbuka."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana kamu menghadapi tuduhan itu?",
+     "options": [
+      {
+       "label": "Terima penonaktifan, serahkan diri pada pemeriksaan pengawasan, minta pemeriksaan forensik independen atas video, dan laporkan pembuat serta penyebarnya sebagai tindak pidana manipulasi informasi elektronik.",
+       "points": 10,
+       "integrity": 3,
+       "leadership": 2,
+       "flags": [
+        "taat_pemeriksaan"
+       ],
+       "outcome": "Kamu menyerahkan kartu identitas dinas dan ponsel kerjamu dengan berita acara. Di luar rumah dinas, wartawan berkerumun. Kamu hanya berkata: \"Saya akan diperiksa. Itu yang semestinya.\"",
+       "why": "Pejabat yang dituduh wajib tunduk pada pemeriksaan. Manipulasi informasi elektronik agar seolah-olah autentik dapat dipidana menurut UU ITE, dan penggunaan data biometrik tanpa hak melanggar UU Pelindungan Data Pribadi."
+      },
+      {
+       "label": "Gelar konferensi pers sendiri dan sebut video itu rekayasa Wiratama.",
+       "points": 4,
+       "leadership": 1,
+       "threat": 5,
+       "outcome": "Konferensi pers itu ditonton dua juta orang. Satu juta percaya padamu. Satu juta lagi menganggapmu panik. Pengawasan mencatat bahwa kamu \"mendahului pemeriksaan\".",
+       "why": "Membela diri di depan publik dengan menuduh pihak lain tanpa bukti dapat memperkeruh pemeriksaan dan melanggar asas praduga tak bersalah."
+      },
+      {
+       "label": "Pakai jaringanmu: minta kawan di media menurunkan video itu dan cari sendiri siapa pembuatnya, tanpa menunggu pemeriksaan.",
+       "points": 0,
+       "integrity": -8,
+       "threat": 10,
+       "end": "wajah_runtuh",
+       "outcome": "Kawanmu di media menurunkan video itu dari satu kanal. Video itu muncul di seratus kanal lain dengan judul baru: \"JAM Pidsus Berusaha Menghapus Bukti\".",
+       "why": "Upaya menghapus atau menekan peredaran bukti di luar prosedur, bahkan bukti palsu, akan ditafsirkan sebagai upaya menghalangi pemeriksaan."
+      }
+     ]
+    }
+   ],
+   "place": "Rumah Dinas JAM Pidsus · Ruang Keluarga",
+   "time": "Tahun 11 · Bulan ke-1 · 05.30",
+   "bg": "night",
+   "focus": "Ketika penegak hukum dituduh: menghormati pemeriksaan, bukan melawannya.",
+   "caseNote": "Video dua puluh detik menyebar: kamu menerima tas berisi uang dari seorang lelaki di parkiran. Wajahmu, suaramu, jam tanganmu. Jaksa Agung menonaktifkanmu sementara sambil menunggu pemeriksaan.",
+   "echelon": "Jaksa Agung Muda Pidana Khusus · Jaksa Utama · Kejaksaan Agung",
+   "next": 4402
+  },
+  {
+   "id": 4402,
+   "title": "Wajah dari Data",
+   "act": 17,
+   "saga": 4,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Ruang laboratorium unit siber gelap, hanya diterangi layar-layar besar. Video dua puluh detik diputar bingkai demi bingkai, dan wajahmu terlihat aneh dalam gerakan lambat, seperti topeng yang hampir pas."
+    },
+    {
+     "who": "narrator",
+     "text": "Analis yang memimpin pemeriksaan berdiri dan menyalamimu dengan kedua tangan. Bagas Saputra. Dua puluh tujuh tahun, kacamata, kartu identitas laboratorium nasional.",
+     "if": {
+      "all": [
+       "bagas_pulih"
+      ]
+     }
+    },
+    {
+     "who": "bagas",
+     "text": "Pak Jaksa. Saya sudah bilang ke kakak saya, suatu hari saya mau kerja di laboratorium yang memutar pesan suara. Saya tidak menyangka pesan suara yang saya periksa suatu hari adalah suara Bapak.",
+     "if": {
+      "all": [
+       "bagas_pulih"
+      ]
+     }
+    },
+    {
+     "who": "bagas",
+     "text": "Ini palsu, Pak. Pantulan cahaya di mata tidak konsisten, dan sinkronisasi bibirnya tertinggal empat milidetik pada konsonan. Tapi yang paling menarik bukan itu.",
+     "if": {
+      "all": [
+       "bagas_pulih"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Analis laboratorium menunjukkan sesuatu yang membuatmu menahan napas. Di metadata tersembunyi video, sebuah tanda tangan digital pembuatnya: \"bgs16\".",
+     "if": {
+      "all": [
+       "bagas_lpka"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Bagas. Enam belas tahun, usianya saat kamu menuntutnya ke LPKA. Ia menandatangani karyanya dengan luka itu.",
+     "if": {
+      "all": [
+       "bagas_lpka"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Data latih video itu adalah ribuan potongan rekaman wajahmu dari sudut yang sama: kamera sistem absensi biometrik di lobi Gedung Bundar dan Kejati Nusa Karya. Setiap pagi, setiap sore, selama bertahun-tahun."
+    },
+    {
+     "who": "maya",
+     "text": "Sistem absensi biometrik Kejaksaan dipasok PT Rupa Data. Anak usaha Kilat Data Nusantara."
+    },
+    {
+     "who": "narrator",
+     "text": "DanaKilat. Dari arisan para guru di Waringin sampai wajahmu sendiri. Mereka tidak perlu mencuri datamu. Kamu menyerahkannya setiap pagi, dengan tersenyum ke kamera."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa langkahmu berikutnya?",
+     "options": [
+      {
+       "label": "Minta penyidik menelusuri \"bgs16\" secara sah. Kamu ingin bertemu Bagas, didampingi penyidik, sebelum orang lain menemukannya lebih dulu.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 1,
+       "next": 4451,
+       "flags": [
+        "b_deepfake_sumber"
+       ],
+       "if": {
+        "all": [
+         "bagas_lpka"
+        ]
+       },
+       "outcome": "Penyidik melacak \"bgs16\" ke sebuah apartemen sewaan di pinggir kota. Kamu meminta ikut, sebagai saksi korban dan sebagai orang yang berutang penjelasan.",
+       "why": "Korban dapat dimintai keterangan dan dilibatkan dalam proses sesuai kedudukannya, tetapi penindakan tetap dilakukan penyidik."
+      },
+      {
+       "label": "Minta laporan ahli resmi dari tim Bagas, termasuk analisis sumber data latih, dan teruskan ke penyidik untuk menelusuri pemesan di Rupa Data.",
+       "points": 10,
+       "integrity": 2,
+       "flags": [
+        "b_deepfake_sumber",
+        "b_bagas_jc"
+       ],
+       "if": {
+        "all": [
+         "bagas_pulih"
+        ]
+       },
+       "outcome": "Laporan Bagas setebal seratus dua puluh halaman. Halaman terakhir berisi lampiran yang ia temukan di server Rupa Data atas izin pengadilan: berkas proyek \"WAJAH-JP\", dengan catatan pemesan.",
+       "why": "Laporan ahli yang menjelaskan metode dan temuannya dapat diuji di persidangan. Penelusuran ke pemesan memerlukan penyitaan data yang sah."
+      },
+      {
+       "label": "Laporkan temuan ke pemeriksa pengawasan dan tunggu hasil resmi.",
+       "points": 5,
+       "flags": [
+        "b_deepfake_sumber"
+       ],
+       "outcome": "Pemeriksa pengawasan menerima laporan itu dan memasukkannya ke antrean. Kamu menunggu di rumah dinas, dengan televisi yang terus memutar wajahmu.",
+       "why": "Menunggu proses resmi itu benar, tetapi korban dapat aktif membantu penyidik dengan informasi yang relevan."
+      }
+     ]
+    }
+   ],
+   "place": "Pusat Laboratorium Forensik · Unit Siber",
+   "time": "Tahun 11 · Bulan ke-2",
+   "bg": "server",
+   "focus": "Pembuktian video palsu: analisis forensik, sumber data latih, dan rantai bukti.",
+   "caseNote": "Laboratorium forensik memeriksa video. Pertanyaannya bukan hanya apakah video itu palsu, tetapi dari mana pembuatnya mendapatkan begitu banyak rekaman wajah dan suaramu.",
+   "echelon": "Jaksa Agung Muda Pidana Khusus · Jaksa Utama · Kejaksaan Agung",
+   "next": 4403
+  },
+  {
+   "id": 4451,
+   "title": "bgs16",
+   "act": 17,
+   "saga": 4,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Apartemen itu gelap dan dingin, penuh kabel dan kotak mi instan. Bagas duduk di depan tiga monitor, tidak berbalik ketika penyidik masuk. Ia sudah tahu kamu akan datang."
+    },
+    {
+     "who": "bagas",
+     "text": "Bapak lama sekali. Saya menandatangani video itu dengan \"bgs16\" supaya Bapak tahu. Saya mau Bapak tahu rasanya dituduh atas sesuatu yang tidak Bapak lakukan."
+    },
+    {
+     "who": "bagas",
+     "text": "Kilat Data merekrut saya waktu keluar LPKA. Tidak ada yang mau menerima anak bekas narkoba, kecuali mereka. Mereka bayar dua kali gaji jaksa."
+    },
+    {
+     "who": "narrator",
+     "text": "Tangannya gemetar di atas papan ketik, sama seperti di ruang tunggu anak bertahun-tahun lalu."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa yang kamu katakan kepada Bagas?",
+     "options": [
+      {
+       "label": "Akui kesalahanmu bertahun-tahun lalu tanpa membela diri; jelaskan bahwa ia tetap harus bertanggung jawab, tetapi dapat bekerja sama sebagai saksi pelaku dan mendapat perlindungan.",
+       "points": 10,
+       "integrity": 3,
+       "leadership": 2,
+       "flags": [
+        "b_bagas_jc",
+        "bagas_kembali"
+       ],
+       "outcome": "Bagas menatap layarnya lama. Lalu ia menyalin satu folder ke flashdisk dan menyerahkannya kepada penyidik. \"WAJAH-JP. Catatan pemesan ada di dalam. Saya ingin, sekali saja, ada orang dewasa yang menepati kata-katanya.\"",
+       "why": "Saksi pelaku yang bekerja sama dapat dipertimbangkan keringanannya. Mengakui kesalahan masa lalu bisa membuka kepercayaan yang dibutuhkan untuk mengungkap pelaku utama."
+      },
+      {
+       "label": "Katakan bahwa ia penjahat sekarang, dan satu-satunya pilihan adalah mengaku.",
+       "points": 4,
+       "threat": 5,
+       "flags": [
+        "b_bagas_jc"
+       ],
+       "outcome": "Bagas menyerahkan folder itu dengan wajah datar. \"Saya memang selalu penjahat di mata Bapak.\" Ia tidak mengatakan apa-apa lagi selama pemeriksaan.",
+       "why": "Pendekatan yang merendahkan dapat menutup kerja sama yang lebih dalam, sekalipun bukti tetap diperoleh."
+      }
+     ]
+    }
+   ],
+   "branch": true,
+   "after": 4402,
+   "next": 4403,
+   "place": "Apartemen Sewaan · Pinggir Ibu Kota",
+   "time": "Tahun 11 · Bulan ke-2 · 21.00",
+   "bg": "night",
+   "focus": "Pelaku muda yang pernah menjadi korban: tanggung jawab, kerja sama, dan kesempatan kedua.",
+   "caseNote": "Penyidik menemukan Bagas, kini dua puluh tujuh tahun, di apartemen penuh perangkat komputer. Ia dibayar Kilat Data untuk membuat video itu.",
+   "echelon": "Jaksa Agung Muda Pidana Khusus · Jaksa Utama · Kejaksaan Agung"
+  },
+  {
+   "id": 4403,
+   "title": "Siapa yang Memesan Wajahmu",
+   "act": 17,
+   "saga": 4,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Berkas \"WAJAH-JP\" dibuka di layar. Pesan terenkripsi, setelah dibuka ahli: \"Selesaikan sebelum JAM Pidsus menyentuh Wiratama. Bapak ingin ini rapi.\" Pengirim: nomor milik ajudan pribadi Wakil Jaksa Agung."
+    },
+    {
+     "who": "narrator",
+     "text": "Pembayaran: Meridian Trust, Singapura. Rekening yang sama yang membayar biaya operasi Alya, pengacara Galang, dan iuran rekening JM."
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu ingat tepukan dua kali di bahu. Di lobi pertama kali. Di rapat DPR. \"Pintu saya selalu terbuka.\""
+    },
+    {
+     "who": "arief",
+     "text": "Anda korban dalam perkara ini, dan orang yang diduga adalah Wakil Jaksa Agung. Siapa pun di gedung ini yang menyidiknya akan dituduh berpihak. Apa saran Anda?"
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa saranmu kepada Jaksa Agung?",
+     "options": [
+      {
+       "label": "Serahkan penanganan dugaan tindak pidana Johan kepada Komisi Pemberantasan Korupsi untuk menghindari konflik kepentingan; Kejaksaan menyerahkan semua bukti dan memeriksa aspek disiplin melalui pengawasan.",
+       "points": 10,
+       "integrity": 4,
+       "leadership": 3,
+       "flags": [
+        "b_johan_pesan",
+        "johan_kpk"
+       ],
+       "if": {
+        "all": [
+         "b_bagas_jc"
+        ]
+       },
+       "outcome": "Jaksa Agung menandatangani surat koordinasi ke KPK malam itu. Kamu menyerahkan semua berkas WAJAH-JP dengan daftar inventaris dan nilai hash. Untuk pertama kalinya dalam setahun, kamu tidur nyenyak.",
+       "why": "KPK berwenang menangani korupsi yang melibatkan aparat penegak hukum. Menyerahkan perkara yang melibatkan pimpinan sendiri kepada lembaga lain menjaga objektivitas dan kepercayaan publik."
+      },
+      {
+       "label": "Tangani di internal Kejaksaan dengan tim khusus yang tidak melibatkanmu.",
+       "points": 6,
+       "integrity": 1,
+       "flags": [
+        "b_johan_pesan",
+        "johan_internal"
+       ],
+       "outcome": "Tim khusus bekerja keras. Tetapi setiap langkahnya dipertanyakan: mampukah jaksa memeriksa Wakil Jaksa Agung dengan bebas?",
+       "why": "Penanganan internal dimungkinkan, tetapi dalam perkara yang melibatkan pimpinan tinggi, keterlibatan lembaga lain memperkuat kepercayaan pada hasilnya."
+      },
+      {
+       "label": "Minta dirimu sendiri yang memimpin penyidikan. Kamu paling paham perkaranya.",
+       "points": 2,
+       "integrity": -3,
+       "threat": 10,
+       "outcome": "Jaksa Agung menatapmu lama. \"Anda korbannya. Anda tidak bisa menjadi penyidiknya.\" Permintaanmu ditolak, dan tercatat.",
+       "why": "Korban tidak boleh menyidik perkaranya sendiri. Konflik kepentingan merusak keabsahan dan kepercayaan pada proses."
+      }
+     ]
+    }
+   ],
+   "place": "Gedung Merah Putih · Ruang Koordinasi",
+   "time": "Tahun 11 · Bulan ke-3",
+   "bg": "hq",
+   "focus": "Konflik kepentingan ketika atasan sendiri diduga terlibat; koordinasi dengan lembaga lain.",
+   "caseNote": "Berkas proyek \"WAJAH-JP\" menunjukkan pemesan video adalah ajudan Wakil Jaksa Agung Johan Saputra, dan pembayaran dari Meridian Trust. Kamu korban, dan orang yang diduga memesan adalah atasanmu.",
+   "echelon": "Jaksa Agung Muda Pidana Khusus · Jaksa Utama · Kejaksaan Agung",
+   "next": 4404
+  },
+  {
+   "id": 4404,
+   "title": "Penjaga Pintu",
+   "act": 17,
+   "saga": 4,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Johan duduk di ruang pemeriksaan dengan rompi tahanan. Penyidik yang menangani perkaranya duduk di sudut, mencatat.",
+     "if": {
+      "all": [
+       "johan_kpk"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Johan duduk di ruang pemeriksaan dengan rompi tahanan. Tim khusus Kejaksaan mencatat setiap kata dengan wajah tegang.",
+     "if": {
+      "none": [
+       "johan_kpk"
+      ]
+     }
+    },
+    {
+     "who": "johan",
+     "text": "Saya tidak membenci Anda. Sungguh. Saya menepuk bahu Anda karena saya sungguh menyukai Anda. Saya hanya penjaga pintu."
+    },
+    {
+     "who": "johan",
+     "text": "Saya menjaga pintu supaya orang-orang seperti Anda tidak masuk terlalu jauh. Pemilik rumahnya bukan saya. Bukan Baskara. Pemilik rumahnya di Jalan Merdeka."
+    },
+    {
+     "who": "johan",
+     "text": "Tanyakan pada merpatimu. Ia tahu. Ia selalu tahu. Ia yang menyusun jalan Anda dari Waringin sampai ke sini."
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Bagaimana kamu menanggapi Johan?",
+     "options": [
+      {
+       "label": "Katakan bahwa semua keterangannya harus diberikan kepada penyidik secara resmi; kamu tidak akan bernegosiasi apa pun di luar itu.",
+       "points": 10,
+       "integrity": 2,
+       "leadership": 1,
+       "flags": [
+        "johan_bicara"
+       ],
+       "outcome": "Johan tersenyum. \"Anda tidak berubah sejak Waringin.\" Lalu ia berbalik kepada penyidik dan mulai bicara tentang rekening JM. Empat jam.",
+       "why": "Keterangan tersangka diberikan kepada penyidik yang menangani perkaranya. Korban tidak boleh menjadi saluran negosiasi."
+      },
+      {
+       "label": "Desak Johan menyebut siapa \"Jalan Merdeka\" sekarang, di sini.",
+       "points": 4,
+       "threat": 5,
+       "outcome": "Penasihat hukum Johan menghentikan pertemuan. Penyidik menegurmu dengan sopan. Johan hanya mengangkat bahu: \"Lain kali.\"",
+       "why": "Mendesak tersangka di luar pemeriksaan resmi dapat mengganggu proses dan merugikan perkara."
+      }
+     ]
+    }
+   ],
+   "place": "Gedung Merah Putih · Ruang Pemeriksaan",
+   "time": "Tahun 11 · Bulan ke-5",
+   "bg": "detention",
+   "focus": "Pemulihan nama baik dan keterangan pelaku tentang jaringan di atasnya.",
+   "caseNote": "Johan Saputra ditahan. Sebelum diperiksa lebih lanjut, ia meminta bertemu denganmu, didampingi penyidik dan penasihat hukumnya.",
+   "echelon": "Jaksa Agung Muda Pidana Khusus · Jaksa Utama · Kejaksaan Agung",
+   "next": 4405
+  },
+  {
+   "id": 4405,
+   "title": "Dari Dahan ke Mahkota",
+   "act": 17,
+   "saga": 4,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Pemulihan namamu diumumkan dalam konferensi pers yang jauh lebih sepi dari konferensi pers tuduhan. Begitulah selalu: kebohongan berlari, kebenaran berjalan kaki."
+    },
+    {
+     "who": "narrator",
+     "text": "Bagas menjalani proses hukumnya sebagai saksi pelaku. Laras menulis: \"Dia bilang, untuk pertama kalinya, ada yang meminta maaf kepadanya duluan.\"",
+     "if": {
+      "all": [
+       "bagas_kembali"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Bagas mendapat penghargaan dari laboratorium nasional. Ia mengirim foto piagamnya dengan satu kalimat: \"Impas, Pak.\"",
+     "if": {
+      "all": [
+       "bagas_pulih"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Alya, kini lima tahun, berlari di halaman rumah barunya. Dimas, dari balik jeruji, meminta istrinya mengirim video itu kepadamu setiap bulan.",
+     "if": {
+      "all": [
+       "alya_aman"
+      ]
+     }
+    },
+    {
+     "who": "maya",
+     "text": "Pak JAM. Ada amplop di meja Bapak. Saya tidak tahu siapa yang meletakkannya. CCTV lorong mati selama dua menit."
+    },
+    {
+     "who": "narrator",
+     "text": "Cap merpati biru. Untuk pertama kalinya, tulisan tangan, bukan ketikan. Rapi, miring ke kanan, tulisan perempuan."
+    },
+    {
+     "who": "merpati",
+     "text": "\"Sudah waktunya kita bertemu. Jalan Merdeka Selatan, Rabu, pukul tujuh malam. Datanglah, dan kamu akan tahu siapa yang menyusun jalanmu. Jangan datang, dan aku tidak akan menulis lagi.\""
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Apa yang kamu lakukan?",
+     "options": [
+      {
+       "label": "Datang, tetapi tidak sendirian: beri tahu Jaksa Agung secara tertulis dan pastikan ada pengamanan di sekitar lokasi.",
+       "points": 10,
+       "integrity": 1,
+       "leadership": 1,
+       "next": 5101,
+       "outcome": "Jaksa Agung Arief membaca suratmu dan mengangguk pelan. \"Jalan Merdeka Selatan. Itu alamat istana Wakil Presiden, Anda tahu?\" Kamu tahu.",
+       "why": "Pertemuan dengan pihak yang informasinya relevan dengan perkara sebaiknya diketahui pimpinan dan didokumentasikan, untuk melindungi diri dan keabsahan proses."
+      },
+      {
+       "label": "Jangan datang. Kamu Jaksa Agung Muda, bukan pion seseorang. Selesaikan perkara di dahan ini.",
+       "points": 10,
+       "fin": "s4",
+       "outcome": "Kamu membakar surat itu di asbak. Merpati menepati janjinya: tidak ada surat lagi. Kadang kamu merindukannya, dan itu membuatmu takut.",
+       "why": "Jaksa berhak menolak komunikasi di luar jalur resmi. Penegakan hukum bekerja dengan bukti, bukan undangan."
+      }
+     ]
+    }
+   ],
+   "place": "Gedung Bundar · Aula",
+   "time": "Tahun 11 · Bulan ke-7",
+   "bg": "agung",
+   "focus": "Rehabilitasi nama baik dan kesiapan menghadapi perkara di puncak kekuasaan.",
+   "caseNote": "Hasil pemeriksaan menyatakan video itu palsu. Kamu dipulihkan sebagai Jaksa Agung Muda Pidana Khusus. Lalu datang undangan dari pengirim surat yang selama ini tak bernama.",
+   "echelon": "Jaksa Agung Muda Pidana Khusus · Jaksa Utama · Kejaksaan Agung"
+  },
+  {
+   "id": 5101,
+   "title": "Stub",
+   "act": 18,
+   "saga": 5,
    "beats": [
     {
      "who": "narrator",
@@ -8022,14 +9838,14 @@ window.VN_DATA = {
       {
        "label": "a",
        "points": 10,
-       "fin": "s3",
+       "fin": "s4",
        "outcome": "a",
        "why": "a"
       },
       {
        "label": "b",
        "points": 5,
-       "fin": "s3",
+       "fin": "s4",
        "outcome": "b",
        "why": "b"
       }
@@ -8040,7 +9856,7 @@ window.VN_DATA = {
    "time": "X",
    "focus": "X",
    "caseNote": "X",
-   "echelon": "Direktur Penyidikan · Jaksa Utama Muda · Kejaksaan Agung",
+   "echelon": "Wakil Jaksa Agung · Jaksa Utama · Kejaksaan Agung",
    "bg": "office"
   }
  ],
@@ -8633,6 +10449,179 @@ window.VN_DATA = {
     }
    ],
    "saga": 3
+  },
+  {
+   "id": "sahabat_dilindungi",
+   "name": "Sahabat yang Dilindungi",
+   "kind": "early",
+   "pool": null,
+   "desc": "Kamu menutupi pengakuan Dimas. Meridian Trust menyimpan rekaman percakapan kalian di atap, dan sejak hari itu kamu milik mereka.",
+   "epilogue": [
+    {
+     "who": "narrator",
+     "text": "Tangkapan layar itu terbit di media tiga bulan kemudian. Kamu dan Dimas diperiksa bersama. Tidak ada lagi yang bisa kamu lindungi."
+    },
+    {
+     "who": "dimas",
+     "text": "Saya minta kamu melindungi saya, dan kamu melakukannya. Itu kesalahan terbesar kita berdua."
+    },
+    {
+     "who": "merpati",
+     "text": "\"Kesetiaan yang menutupi kejahatan bukan kesetiaan. Itu borgol yang kamu pakai sendiri.\""
+    }
+   ],
+   "saga": 4
+  },
+  {
+   "id": "palu_dibeli",
+   "name": "Palu yang Dibeli",
+   "kind": "early",
+   "pool": null,
+   "desc": "Kamu menerima \"bantuan gratis\" Teddy untuk memenangkan kasasi. Namamu tercatat di buku makelar perkara.",
+   "epilogue": [
+    {
+     "who": "narrator",
+     "text": "Putusan kasasi yang kamu menangkan dibatalkan dalam peninjauan kembali. Menteri Iskandar dan Lintang bebas."
+    },
+    {
+     "who": "paulus",
+     "text": "Saya menolak tiga puluh tujuh amplop dalam dua belas tahun. Anda menerima yang pertama."
+    },
+    {
+     "who": "teddy",
+     "text": "Saya menjual kesan, Pak. Anda membelinya. Itu bisnis."
+    }
+   ],
+   "saga": 4
+  },
+  {
+   "id": "wajah_runtuh",
+   "name": "Wajah yang Runtuh",
+   "kind": "early",
+   "pool": null,
+   "desc": "Kamu melawan video palsu dengan cara yang membuatnya tampak asli. Penghapusan, tekanan, dan bantahan tanpa prosedur.",
+   "epilogue": [
+    {
+     "who": "narrator",
+     "text": "Pemeriksaan akhirnya membuktikan video itu palsu. Tetapi upayamu menghapusnya terbukti nyata. Kamu diberhentikan dari jabatan."
+    },
+    {
+     "who": "johan",
+     "text": "Saya hanya membuat video dua puluh detik. Sisanya Anda kerjakan sendiri."
+    },
+    {
+     "who": "bagas",
+     "text": "Saya bisa membuktikan video itu palsu dalam seminggu, Pak. Bapak tidak mau menunggu seminggu.",
+     "if": {
+      "all": [
+       "bagas_pulih"
+      ]
+     }
+    }
+   ],
+   "saga": 4
+  },
+  {
+   "id": "s4_dahan_teguh",
+   "name": "Dahan yang Teguh",
+   "kind": "saga",
+   "pool": "s4",
+   "desc": "Kamu bertahan di dahan yang paling diterpa angin: konglomerat, menteri, makelar pengadilan, sahabat, dan atasanmu sendiri. Kamu jatuh sekali, karena wajah palsu, dan berdiri lagi karena prosedur yang kamu jaga.",
+   "epilogue": [
+    {
+     "who": "narrator",
+     "text": "Kamu memilih tetap menjadi JAM Pidsus. Perkara Wiratama berjalan lambat, tetapi tidak pernah berhenti."
+    },
+    {
+     "who": "dimas",
+     "text": "(surat dari lapas) Alya bertanya kenapa Om tidak pernah datang. Saya bilang Om sedang menjaga jantung banyak orang lain. Datanglah sekali."
+    },
+    {
+     "who": "merpati",
+     "text": "\"Kamu tidak datang ke Jalan Merdeka. Tidak apa-apa. Aku akan tetap mengawasi dahanmu, dari tempat yang lebih tinggi.\""
+    }
+   ],
+   "saga": 4,
+   "if": {
+    "all": [
+     "b_johan_pesan",
+     "b_meridian_trust"
+    ],
+    "none": [
+     "baskara_deal"
+    ],
+    "min": {
+     "I": 78
+    },
+    "count": [
+     {
+      "n": 3,
+      "flags": [
+       "wiratama_disidik",
+       "dimas_jc",
+       "alya_aman",
+       "b_rekaman_paulus",
+       "catatan_dijaga",
+       "johan_kpk",
+       "taat_pemeriksaan"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "s4_jam_pidsus",
+   "name": "Jaksa Agung Muda",
+   "kind": "saga",
+   "pool": "s4",
+   "desc": "Kamu menjadi Jaksa Agung Muda Pidana Khusus yang dikenal karena berita acaranya yang membosankan dan putusannya yang bertahan sampai kasasi.",
+   "epilogue": [
+    {
+     "who": "narrator",
+     "text": "Beberapa perkara besar selesai. Beberapa nama besar tetap di luar jangkauan, termasuk satu yang logonya huruf W emas."
+    },
+    {
+     "who": "maya",
+     "text": "Bapak mengajari saya bahwa perkara besar dimenangkan di berita acara, bukan di konferensi pers."
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu pensiun sebagai JAM Pidsus. Di pesta perpisahan, seseorang menepuk bahumu dua kali, dan kamu menoleh terlalu cepat."
+    }
+   ],
+   "saga": 4,
+   "if": {
+    "min": {
+     "I": 60
+    }
+   }
+  },
+  {
+   "id": "s4_dahan_patah",
+   "name": "Dahan yang Patah",
+   "kind": "saga",
+   "pool": "s4",
+   "desc": "Kamu sampai di dahan, tetapi beberapa keputusan membuatnya patah di tempat yang paling rapuh.",
+   "epilogue": [
+    {
+     "who": "narrator",
+     "text": "Wiratama Group meresmikan smelter terbesar di Asia Tenggara. Kamu tidak diundang. Kamu tidak perlu diundang.",
+     "if": {
+      "all": [
+       "baskara_deal"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu dipindahkan ke jabatan fungsional menjelang pensiun. Tidak ada yang memecatmu. Tidak ada yang perlu."
+    },
+    {
+     "who": "hasan",
+     "text": "Di dahan, angin tidak pernah berhenti. Yang bisa kita lakukan hanyalah memilih ke arah mana kita condong."
+    }
+   ],
+   "saga": 4
   }
  ],
  "callbacks": [],
@@ -8948,6 +10937,86 @@ window.VN_DATA = {
    "name": "Rekaman pertemuan",
    "desc": "Rekaman yang disimpan Wibisono: Gubernur memerintahkan Yayasan Kasih Bunda dipakai sebagai \"keran\" dana bencana.",
    "saga": 3
+  },
+  "b_mirror_data": {
+   "name": "Data cermin",
+   "desc": "Data ekspor mencatat 2,4 juta ton \"tanah urug\" ke Sorin; data impor Sorin mencatat jumlah yang sama sebagai bijih nikel berkadar 1,8%.",
+   "saga": 4
+  },
+  "b_rekom_hendarto": {
+   "name": "Rekomendasi Dirjen",
+   "desc": "Rekomendasi ekspor \"tanah urug\" diteken Dirjen Hendarto untuk PT Gunung Lintang Mineral, tanpa verifikasi laboratorium.",
+   "saga": 4
+  },
+  "b_pola_baskara": {
+   "name": "Pola Baskara",
+   "desc": "Setiap berkas yang diserahkan kubu Baskara menjatuhkan pesaing atau penghalang Wiratama, dan tidak pernah menyentuh Wiratama.",
+   "saga": 4
+  },
+  "b_kapal_lintang": {
+   "name": "MV Lintang Timur",
+   "desc": "Kapal pengangkut \"tanah urug\" yang dicegat membawa bijih nikel; manifesnya dipalsukan di pelabuhan muat.",
+   "saga": 4
+  },
+  "b_log_akses": {
+   "name": "Log akses berkas",
+   "desc": "Log sistem perkara: berkas rencana penggeledahan Dirjen dibuka dari akun Kasubdit Dimas Anggara pukul 23.10, malam sebelum penggeledahan.",
+   "saga": 4
+  },
+  "b_pengakuan_dimas": {
+   "name": "Pengakuan Dimas",
+   "desc": "Dimas mengaku membocorkan rencana penggeledahan dan rute baru mobil Endah kepada orang yayasan yang membiayai operasi jantung Alya.",
+   "saga": 4
+  },
+  "b_yayasan_wiratama": {
+   "name": "Yayasan Wiratama Peduli",
+   "desc": "Biaya operasi Alya di luar negeri dibayar Yayasan Wiratama Peduli melalui Meridian Trust, Singapura.",
+   "saga": 4
+  },
+  "b_meridian_trust": {
+   "name": "Meridian Trust",
+   "desc": "Rekening Meridian Trust menampung dana dari Wiratama dan membayar Dimas, rekening JM, serta pengacara Galang.",
+   "saga": 4
+  },
+  "b_pasir_kuarsa": {
+   "name": "\"Pasir kuarsa\" Wiratama",
+   "desc": "Kapal-kapal anak usaha Wiratama mengirim bijih ke Sorin dengan manifes \"pasir kuarsa\", memakai kuota rekomendasi kementerian era sebelumnya.",
+   "saga": 4
+  },
+  "b_sadap_teddy": {
+   "name": "Percakapan Teddy",
+   "desc": "Hasil penyadapan yang sah: Teddy menawarkan \"mengatur\" putusan kasasi Menteri dan Lintang kepada kedua belah pihak sekaligus.",
+   "saga": 4
+  },
+  "b_catatan_makelar": {
+   "name": "Buku kode makelar",
+   "desc": "Catatan Teddy: nomor perkara, inisial, dan nominal. Sebagian inisial cocok dengan hakim; sebagian lagi tidak pernah menerima apa pun.",
+   "saga": 4
+  },
+  "b_rekaman_paulus": {
+   "name": "Amplop yang dikembalikan",
+   "desc": "Hakim Agung Paulus Hendrawan menyimpan foto dan rekaman setiap upaya suap yang ia tolak, termasuk dari utusan Teddy.",
+   "saga": 4
+  },
+  "b_teddy_pelanggan": {
+   "name": "Pelanggan di gedungmu",
+   "desc": "Teddy menyebut seorang pejabat tinggi Kejaksaan pernah memakai jasanya: \"orang yang suka menepuk bahu\".",
+   "saga": 4
+  },
+  "b_deepfake_sumber": {
+   "name": "Wajah dari absensi",
+   "desc": "Video palsu dilatih dari rekaman wajah sistem absensi biometrik Kejaksaan yang dipasok PT Rupa Data, anak usaha Kilat Data.",
+   "saga": 4
+  },
+  "b_bagas_jc": {
+   "name": "Pengakuan sang pembuat",
+   "desc": "Pembuat video mengaku dipekerjakan Kilat Data dan menyerahkan berkas proyek, termasuk catatan pemesan.",
+   "saga": 4
+  },
+  "b_johan_pesan": {
+   "name": "Pemesan video",
+   "desc": "Pesan terenkripsi dari ajudan Wakil Jaksa Agung Johan Saputra memesan video \"sebelum JAM Pidsus menyentuh Wiratama\"; dibayar Meridian Trust.",
+   "saga": 4
   }
  },
  "nodes": [
@@ -9312,6 +11381,105 @@ window.VN_DATA = {
    "if": {
     "all": [
      "b_jalan_merdeka"
+    ]
+   }
+  },
+  {
+   "id": "hendarto",
+   "name": "Dirjen Hendarto",
+   "tier": 4,
+   "role": "Rekomendasi ekspor \"tanah urug\"",
+   "if": {
+    "all": [
+     "b_rekom_hendarto"
+    ]
+   }
+  },
+  {
+   "id": "lintang",
+   "name": "Gunung Lintang Mineral",
+   "tier": 4,
+   "role": "Eksportir bijih berkedok tanah urug",
+   "if": {
+    "all": [
+     "b_mirror_data"
+    ]
+   }
+  },
+  {
+   "id": "sorin",
+   "name": "Republik Sorin",
+   "tier": 6,
+   "role": "Negara tujuan bijih",
+   "if": {
+    "all": [
+     "b_mirror_data"
+    ]
+   }
+  },
+  {
+   "id": "dimas_node",
+   "name": "Dimas Anggara",
+   "tier": 4,
+   "role": "Sahabat yang membocorkan rencana",
+   "if": {
+    "all": [
+     "b_pengakuan_dimas"
+    ]
+   }
+  },
+  {
+   "id": "meridian_trust",
+   "name": "Meridian Trust",
+   "tier": 6,
+   "role": "Kendaraan keuangan Meridian di Singapura",
+   "if": {
+    "all": [
+     "b_meridian_trust"
+    ]
+   }
+  },
+  {
+   "id": "iskandar",
+   "name": "Menteri Iskandar Mulya",
+   "tier": 4,
+   "role": "Menerima suap Gunung Lintang",
+   "if": {
+    "all": [
+     "menteri_tersangka"
+    ]
+   }
+  },
+  {
+   "id": "teddy",
+   "name": "Teddy Kurniawan",
+   "tier": 4,
+   "role": "Makelar perkara di pengadilan tertinggi",
+   "if": {
+    "all": [
+     "b_sadap_teddy"
+    ]
+   }
+  },
+  {
+   "id": "rupadata",
+   "name": "PT Rupa Data",
+   "tier": 3,
+   "role": "Pemasok absensi biometrik & pembuat video palsu",
+   "if": {
+    "all": [
+     "b_deepfake_sumber"
+    ]
+   }
+  },
+  {
+   "id": "johan",
+   "name": "Wakil JA Johan Saputra",
+   "tier": 5,
+   "role": "Memesan video palsu terhadapmu",
+   "if": {
+    "all": [
+     "b_johan_pesan"
     ]
    }
   }
@@ -9706,6 +11874,146 @@ window.VN_DATA = {
    "if": {
     "all": [
      "b_peta_tunas"
+    ]
+   }
+  },
+  {
+   "from": "hendarto",
+   "to": "lintang",
+   "label": "Rekomendasi ekspor tanpa verifikasi",
+   "if": {
+    "all": [
+     "b_rekom_hendarto"
+    ]
+   }
+  },
+  {
+   "from": "lintang",
+   "to": "sorin",
+   "label": "Mengirim bijih berkedok tanah urug",
+   "if": {
+    "all": [
+     "b_mirror_data"
+    ]
+   }
+  },
+  {
+   "from": "baskara",
+   "to": "hendarto",
+   "label": "Menyerahkan bukti untuk menjatuhkan pesaing",
+   "if": {
+    "all": [
+     "b_pola_baskara"
+    ]
+   }
+  },
+  {
+   "from": "lintang",
+   "to": "iskandar",
+   "label": "Suap melalui konsultan",
+   "if": {
+    "all": [
+     "menteri_tersangka"
+    ]
+   }
+  },
+  {
+   "from": "wiratama",
+   "to": "dimas_node",
+   "label": "Membiayai operasi Alya",
+   "if": {
+    "all": [
+     "b_yayasan_wiratama"
+    ]
+   }
+  },
+  {
+   "from": "meridian_trust",
+   "to": "dimas_node",
+   "label": "Membayar melalui rekening Singapura",
+   "if": {
+    "all": [
+     "b_meridian_trust"
+    ]
+   }
+  },
+  {
+   "from": "meridian_trust",
+   "to": "jm",
+   "label": "Transfer ke rekening JM",
+   "if": {
+    "all": [
+     "b_meridian_trust"
+    ]
+   }
+  },
+  {
+   "from": "wiratama",
+   "to": "sorin",
+   "label": "Bijih berkedok pasir kuarsa",
+   "if": {
+    "all": [
+     "b_pasir_kuarsa"
+    ]
+   }
+  },
+  {
+   "from": "teddy",
+   "to": "iskandar",
+   "label": "Menawarkan pengaturan putusan kasasi",
+   "if": {
+    "all": [
+     "b_sadap_teddy"
+    ]
+   }
+  },
+  {
+   "from": "teddy",
+   "to": "lintang",
+   "label": "Menawarkan pengaturan putusan kasasi",
+   "if": {
+    "all": [
+     "b_sadap_teddy"
+    ]
+   }
+  },
+  {
+   "from": "kilatdata",
+   "to": "rupadata",
+   "label": "Anak usaha",
+   "if": {
+    "all": [
+     "b_deepfake_sumber"
+    ]
+   }
+  },
+  {
+   "from": "johan",
+   "to": "rupadata",
+   "label": "Memesan video palsu",
+   "if": {
+    "all": [
+     "b_johan_pesan"
+    ]
+   }
+  },
+  {
+   "from": "meridian_trust",
+   "to": "johan",
+   "label": "Membayar pesanan video",
+   "if": {
+    "all": [
+     "b_johan_pesan"
+    ]
+   }
+  },
+  {
+   "from": "johan",
+   "to": "baskara",
+   "label": "Melindungi Wiratama dari dalam Kejaksaan",
+   "if": {
+    "all": [
+     "b_johan_pesan"
     ]
    }
   }
