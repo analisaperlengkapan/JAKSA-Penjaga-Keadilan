@@ -207,15 +207,16 @@ epi narrator [?endah_dikejar]: Endah ditangkap dua tahun kemudian, sedang mengaj
 epi narrator [!endah_berbalik !endah_dikejar]: Endah tidak pernah ditemukan. Setiap tahun, di hari pertama diklat jaksa baru, seseorang mengirim karangan melati tanpa nama ke Kejari Waringin.
 epi narrator: Kanopi masih ada di dunia, kata orang. Tetapi di Waringin, di Tanjung Sela, di Nusa Karya, benih yang kamu tanam tumbuh lebih cepat dari yang bisa mereka tebang.
 
-@@ENDING f_akar_tumbuh | Akar yang Tumbuh Kembali | final:final | I>=60
+@@ENDING f_akar_tumbuh | Akar yang Tumbuh Kembali | final:final | I>=76
 Kanopi tidak sepenuhnya tumbang, dan tidak semua pilihanmu tepat. Tetapi akar-akar yang kamu jaga sejak Waringin tetap hidup dan tumbuh kembali.
 epi narrator: Konvensi berjalan dengan cacat-cacatnya. Indonesia terus berdebat tentang batas antara kerja sama dan kedaulatan. Perdebatan itu, kamu tahu, adalah tanda bahwa koreksi masih mungkin.
 epi maya: Bapak tidak memenangkan semuanya. Tapi Bapak tidak pernah menjual satu pun berkas. Itu yang kami ceritakan kepada jaksa-jaksa baru.
 epi narrator: Kamu pensiun dan pulang ke Waringin. Di meja kecilmu, agenda Endah dan satu halaman kosong yang belum kamu isi.
 
 @@ENDING f_kanopi_menaungi | Kanopi Menaungi Dunia | final:final
-Kamu sampai di puncak, tetapi terlalu banyak keputusan membuka celah. Konvensi disahkan dengan Pasal 9, dan dunia kini dinaungi kanopi yang tidak bisa digugat.
-epi narrator: LUMEN menilai para pejabat di seratus negara. Mereka yang merah ditangguhkan dalam tiga puluh hari. Tidak ada yang tahu siapa yang menilai LUMEN.
+Kamu sampai di puncak, tetapi terlalu banyak keputusan membuka celah. Konvensi disahkan, dan sisa-sisa Kanopi belajar menyusup lewat setiap celah yang kamu tinggalkan.
+epi narrator [!konvensi_dikoreksi]: Pasal 9 lolos. LUMEN menilai para pejabat di seratus negara. Mereka yang merah ditangguhkan dalam tiga puluh hari. Tidak ada yang tahu siapa yang menilai LUMEN.
+epi narrator [?konvensi_dikoreksi]: Pasal 9 memang dihapus di atas kertas. Tetapi LUMEN tetap dipakai diam-diam oleh lembaga-lembaga yang tidak pernah meratifikasi apa pun, dan tidak ada yang cukup bersih untuk menggugatnya.
 epi varga: Anda lawan yang terhormat, Bapak. Tetapi dunia tidak butuh lawan yang terhormat. Dunia butuh ketertiban.
 epi narrator: Di Waringin, seorang jaksa muda menerima amplop bercap tenun pertamanya. Ia membacanya, lalu, entah kenapa, memutuskan untuk melaporkannya. Benih kadang tumbuh di tempat yang tidak diduga.
 

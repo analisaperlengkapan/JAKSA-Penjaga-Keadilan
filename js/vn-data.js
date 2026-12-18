@@ -23,7 +23,7 @@ window.VN_DATA = {
   "finalEndings": 8,
   "clues": 114,
   "cast": 83,
-  "words": 53344
+  "words": 53374
  },
  "cast": {
   "endah": {
@@ -15637,7 +15637,7 @@ window.VN_DATA = {
    "saga": 3,
    "if": {
     "min": {
-     "I": 60
+     "I": 78
     }
    }
   },
@@ -16514,8 +16514,14 @@ window.VN_DATA = {
    "saga": 7,
    "if": {
     "all": [
-     "benih_rakyat",
-     "konvensi_dikoreksi"
+     "benih_rakyat"
+    ],
+    "any": [
+     [
+      "konvensi_dikoreksi",
+      "konvensi_ditunda",
+      "konvensi_ditolak"
+     ]
     ],
     "min": {
      "I": 75
@@ -16545,7 +16551,7 @@ window.VN_DATA = {
    "saga": 7,
    "if": {
     "min": {
-     "I": 60
+     "I": 76
     }
    }
   },
@@ -16554,11 +16560,25 @@ window.VN_DATA = {
    "name": "Kanopi Menaungi Dunia",
    "kind": "final",
    "pool": "final",
-   "desc": "Kamu sampai di puncak, tetapi terlalu banyak keputusan membuka celah. Konvensi disahkan dengan Pasal 9, dan dunia kini dinaungi kanopi yang tidak bisa digugat.",
+   "desc": "Kamu sampai di puncak, tetapi terlalu banyak keputusan membuka celah. Konvensi disahkan, dan sisa-sisa Kanopi belajar menyusup lewat setiap celah yang kamu tinggalkan.",
    "epilogue": [
     {
      "who": "narrator",
-     "text": "LUMEN menilai para pejabat di seratus negara. Mereka yang merah ditangguhkan dalam tiga puluh hari. Tidak ada yang tahu siapa yang menilai LUMEN."
+     "text": "Pasal 9 lolos. LUMEN menilai para pejabat di seratus negara. Mereka yang merah ditangguhkan dalam tiga puluh hari. Tidak ada yang tahu siapa yang menilai LUMEN.",
+     "if": {
+      "none": [
+       "konvensi_dikoreksi"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Pasal 9 memang dihapus di atas kertas. Tetapi LUMEN tetap dipakai diam-diam oleh lembaga-lembaga yang tidak pernah meratifikasi apa pun, dan tidak ada yang cukup bersih untuk menggugatnya.",
+     "if": {
+      "all": [
+       "konvensi_dikoreksi"
+      ]
+     }
     },
     {
      "who": "varga",
@@ -17372,8 +17392,11 @@ window.VN_DATA = {
    "tier": 1,
    "role": "Dilaporkan mencuri cabai miliknya sendiri",
    "if": {
-    "all": [
-     "perkara_mirah_dihentikan"
+    "any": [
+     [
+      "perkara_mirah_dihentikan",
+      "b_tanggal_banjir"
+     ]
     ]
    }
   },
@@ -17383,8 +17406,11 @@ window.VN_DATA = {
    "tier": 1,
    "role": "Paman yang memperalat keponakan",
    "if": {
-    "all": [
-     "jarot_tertangkap"
+    "any": [
+     [
+      "jarot_tertangkap",
+      "b_chat_jarot"
+     ]
     ]
    }
   },
@@ -17438,8 +17464,11 @@ window.VN_DATA = {
    "tier": 1,
    "role": "Sekdes, pemalsu laporan dana desa",
    "if": {
-    "all": [
-     "b_ttd_tempel"
+    "any": [
+     [
+      "b_ttd_tempel",
+      "b_buku_kas_tono"
+     ]
     ]
    }
   },
@@ -17449,8 +17478,11 @@ window.VN_DATA = {
    "tier": 1,
    "role": "Kontraktor fiktif CV Tunas Mandiri",
    "if": {
-    "all": [
-     "b_akta_tunas"
+    "any": [
+     [
+      "b_akta_tunas",
+      "b_invoice_tunas"
+     ]
     ]
    }
   },
@@ -17515,8 +17547,11 @@ window.VN_DATA = {
    "tier": 2,
    "role": "Smelter nikel, pembeli solar subsidi",
    "if": {
-    "all": [
-     "b_tongkang_snp"
+    "any": [
+     [
+      "b_tongkang_snp",
+      "b_buku_darsa"
+     ]
     ]
    }
   },
@@ -17526,8 +17561,11 @@ window.VN_DATA = {
    "tier": 6,
    "role": "Pemegang 49% SNP; induk DanaKilat",
    "if": {
-    "all": [
-     "solar_snp"
+    "any": [
+     [
+      "solar_snp",
+      "b_saham_snp"
+     ]
     ]
    }
   },
@@ -17625,8 +17663,11 @@ window.VN_DATA = {
    "tier": 3,
    "role": "Mitra penyalur kredit & pemilik data",
    "if": {
-    "all": [
-     "b_api_skor"
+    "any": [
+     [
+      "b_api_skor",
+      "b_data_danakilat"
+     ]
     ]
    }
   },
@@ -17647,8 +17688,11 @@ window.VN_DATA = {
    "tier": 3,
    "role": "Ratusan koperasi & perusahaan cangkang",
    "if": {
-    "all": [
-     "b_tunas_koperasi"
+    "any": [
+     [
+      "b_tunas_koperasi",
+      "b_tunas_jaringan"
+     ]
     ]
    }
   },
@@ -17680,8 +17724,11 @@ window.VN_DATA = {
    "tier": 3,
    "role": "Penyalur dana bencana, diketuai istri Gubernur",
    "if": {
-    "all": [
-     "b_yayasan_tunas"
+    "any": [
+     [
+      "b_yayasan_tunas",
+      "b_tenda_dijual"
+     ]
     ]
    }
   },
@@ -17714,8 +17761,11 @@ window.VN_DATA = {
    "tier": 5,
    "role": "Rekening JM di lingkaran istana",
    "if": {
-    "all": [
-     "b_jalan_merdeka"
+    "any": [
+     [
+      "b_jalan_merdeka",
+      "b_usb_endah"
+     ]
     ]
    }
   },
@@ -17736,8 +17786,11 @@ window.VN_DATA = {
    "tier": 4,
    "role": "Eksportir bijih berkedok tanah urug",
    "if": {
-    "all": [
-     "b_mirror_data"
+    "any": [
+     [
+      "b_mirror_data",
+      "b_kapal_lintang"
+     ]
     ]
    }
   },
@@ -17791,8 +17844,11 @@ window.VN_DATA = {
    "tier": 4,
    "role": "Makelar perkara di pengadilan tertinggi",
    "if": {
-    "all": [
-     "b_sadap_teddy"
+    "any": [
+     [
+      "b_sadap_teddy",
+      "b_catatan_makelar"
+     ]
     ]
    }
   },
@@ -17835,8 +17891,11 @@ window.VN_DATA = {
    "tier": 5,
    "role": "Pemimpin faksi di lingkar istana",
    "if": {
-    "all": [
-     "b_papan_faksi"
+    "any": [
+     [
+      "b_papan_faksi",
+      "b_jm_aliran"
+     ]
     ]
    }
   },
@@ -17890,8 +17949,11 @@ window.VN_DATA = {
    "tier": 6,
    "role": "Direktur Kanopi Advisory",
    "if": {
-    "all": [
-     "b_perintah_lukas"
+    "any": [
+     [
+      "b_perintah_lukas",
+      "b_kanopi_nota"
+     ]
     ]
    }
   },
@@ -17967,8 +18029,11 @@ window.VN_DATA = {
    "tier": 7,
    "role": "Yayasan dengan tujuh dana perwalian",
    "if": {
-    "all": [
-     "b_dua_tujuan"
+    "any": [
+     [
+      "b_dua_tujuan",
+      "b_tujuh_perwalian"
+     ]
     ]
    }
   },
@@ -17989,8 +18054,11 @@ window.VN_DATA = {
    "tier": 7,
    "role": "Mesin penilai integritas Kanopi",
    "if": {
-    "all": [
-     "b_lumen_data"
+    "any": [
+     [
+      "b_lumen_data",
+      "b_lumen_kode"
+     ]
     ]
    }
   },
@@ -18011,8 +18079,11 @@ window.VN_DATA = {
    "tier": 7,
    "role": "Ketua Komisi Persiapan Otoritas Integritas Global",
    "if": {
-    "all": [
-     "b_lumen_data"
+    "any": [
+     [
+      "b_lumen_data",
+      "b_rekaman_dewan"
+     ]
     ]
    }
   },
@@ -18087,8 +18158,11 @@ window.VN_DATA = {
    "to": "tono",
    "label": "Adik ipar; faktur dibuat di kantor desa",
    "if": {
-    "all": [
-     "b_invoice_tunas"
+    "any": [
+     [
+      "b_invoice_tunas",
+      "b_akta_tunas"
+     ]
     ]
    }
   },
@@ -18147,8 +18221,11 @@ window.VN_DATA = {
    "to": "snp",
    "label": "Menjual solar subsidi ke kontraktor smelter",
    "if": {
-    "all": [
-     "b_tongkang_snp"
+    "any": [
+     [
+      "b_tongkang_snp",
+      "b_buku_darsa"
+     ]
     ]
    }
   },
@@ -18157,8 +18234,11 @@ window.VN_DATA = {
    "to": "snp",
    "label": "Memiliki 49% saham",
    "if": {
-    "all": [
-     "solar_snp"
+    "any": [
+     [
+      "solar_snp",
+      "b_saham_snp"
+     ]
     ]
    }
   },
@@ -18167,8 +18247,11 @@ window.VN_DATA = {
    "to": "danakilat",
    "label": "Induk usaha PT Kilat Data Nusantara",
    "if": {
-    "all": [
-     "solar_snp"
+    "any": [
+     [
+      "solar_snp",
+      "b_saham_snp"
+     ]
     ]
    }
   },
@@ -18298,8 +18381,11 @@ window.VN_DATA = {
    "to": "kilatdata",
    "label": "Merek dagang PT Kilat Data Nusantara",
    "if": {
-    "all": [
-     "b_data_danakilat"
+    "any": [
+     [
+      "b_data_danakilat",
+      "b_api_skor"
+     ]
     ]
    }
   },
@@ -18419,8 +18505,11 @@ window.VN_DATA = {
    "to": "jm",
    "label": "Iuran bulanan ke rekening JM",
    "if": {
-    "all": [
-     "b_peta_tunas"
+    "any": [
+     [
+      "b_peta_tunas",
+      "b_usb_endah"
+     ]
     ]
    }
   },
@@ -18439,8 +18528,11 @@ window.VN_DATA = {
    "to": "gubernur",
    "label": "Dana kampanye Gubernur",
    "if": {
-    "all": [
-     "b_peta_tunas"
+    "any": [
+     [
+      "b_peta_tunas",
+      "b_rekaman_gubernur"
+     ]
     ]
    }
   },
@@ -18911,8 +19003,11 @@ window.VN_DATA = {
    "to": "kilatdata_cermin",
    "label": "Dilatih dengan Proyek Cermin",
    "if": {
-    "all": [
-     "b_lumen_data"
+    "any": [
+     [
+      "b_lumen_data",
+      "b_lumen_kode"
+     ]
     ]
    }
   },
@@ -19140,6 +19235,82 @@ window.VN_DATA = {
   {
    "term": "Jaksa Agung",
    "def": "Pimpinan dan penanggung jawab tertinggi Kejaksaan, diangkat dan diberhentikan oleh Presiden (UU 11/2021)."
+  },
+  {
+   "term": "Wakil Jaksa Agung",
+   "def": "Membantu Jaksa Agung dalam memimpin Kejaksaan. Diangkat Presiden atas usul Jaksa Agung."
+  },
+  {
+   "term": "Jaksa Pengacara Negara",
+   "def": "Jaksa yang, dengan kuasa khusus, mewakili negara atau pemerintah dalam perkara perdata dan tata usaha negara, termasuk sengketa yang melibatkan aset negara."
+  },
+  {
+   "term": "Mafia peradilan",
+   "def": "Praktik suap dan perantara (makelar) untuk memengaruhi putusan pengadilan. Pengawasan etik hakim melibatkan Komisi Yudisial dan badan pengawas Mahkamah Agung; suapnya diproses sebagai tindak pidana."
+  },
+  {
+   "term": "Manipulasi informasi elektronik",
+   "def": "Membuat atau mengubah informasi elektronik seolah-olah autentik, misalnya video palsu, dapat dipidana menurut UU ITE."
+  },
+  {
+   "term": "Pelindungan data pribadi",
+   "def": "UU 27/2022 melarang memperoleh, mengungkapkan, dan menggunakan data pribadi orang lain secara melawan hukum, serta mengatur transfer data ke luar negeri."
+  },
+  {
+   "term": "Sentra Gakkumdu",
+   "def": "Sentra Penegakan Hukum Terpadu yang menyatukan Bawaslu, Polri, dan Kejaksaan untuk menangani tindak pidana pemilu, dengan batas waktu yang sangat singkat."
+  },
+  {
+   "term": "Penundaan transaksi",
+   "def": "Kewenangan PPATK menunda transaksi yang diduga terkait tindak pidana, agar dana tidak berpindah selama dianalisis."
+  },
+  {
+   "term": "Presiden berhalangan",
+   "def": "Pasal 8 UUD 1945: jika Presiden mangkat, berhenti, diberhentikan, atau tidak dapat melakukan kewajibannya dalam masa jabatannya, ia digantikan Wakil Presiden. Keadaan itu adalah fakta yang harus dapat dibuktikan."
+  },
+  {
+   "term": "Pemberhentian Presiden/Wakil Presiden",
+   "def": "Pasal 7A dan 7B UUD 1945: atas usul DPR, setelah Mahkamah Konstitusi memutus bahwa pendapat DPR terbukti, MPR dapat memberhentikan Presiden dan/atau Wakil Presiden. Presiden tidak dapat memberhentikan Wakil Presiden."
+  },
+  {
+   "term": "Pencegahan ke luar negeri",
+   "def": "Larangan sementara bagi seseorang untuk keluar wilayah Indonesia, antara lain atas permintaan Jaksa Agung sesuai UU Keimigrasian."
+  },
+  {
+   "term": "Kekebalan diplomatik",
+   "def": "Menurut Konvensi Wina 1961, agen diplomatik kebal dari yurisdiksi pidana negara penerima. Negara penerima dapat menyatakannya persona non grata dan meminta negara pengirim mencabut kekebalannya atau mengadilinya."
+  },
+  {
+   "term": "Kekebalan fungsional",
+   "def": "Kekebalan pejabat organisasi internasional yang pada umumnya hanya meliputi perbuatan dalam rangka tugas resmi, dan dapat dicabut oleh pihak yang berwenang."
+  },
+  {
+   "term": "Akses konsuler",
+   "def": "Warga negara asing yang ditahan berhak agar konsulat negaranya diberi tahu dan dapat menghubunginya (Konvensi Wina 1963 tentang Hubungan Konsuler)."
+  },
+  {
+   "term": "Laut teritorial",
+   "def": "Laut selebar dua belas mil laut dari garis pangkal tempat negara pantai berdaulat (UNCLOS, disahkan dengan UU 17/1985). Kapal perang dan kapal pemerintah nonkomersial memiliki kekebalan; kapal komersial sewaan pada umumnya tidak."
+  },
+  {
+   "term": "Arbitrase investasi",
+   "def": "Penyelesaian sengketa antara investor asing dan negara berdasarkan perjanjian investasi. Pihak dapat mengajukan keberatan terhadap arbiter yang diragukan independensinya; investasi yang diperoleh lewat korupsi dapat kehilangan perlindungan."
+  },
+  {
+   "term": "Bantuan hukum timbal balik",
+   "def": "Kerja sama antarnegara dalam penyidikan, penuntutan, dan pemulihan aset (UU 1/2006), juga didorong Konvensi PBB Antikorupsi."
+  },
+  {
+   "term": "Pemilik manfaat",
+   "def": "Orang yang sebenarnya menikmati atau mengendalikan suatu korporasi atau perwalian, di balik nama-nama pengurus. Wajib dikenali menurut Perpres 13/2018."
+  },
+  {
+   "term": "Perjanjian internasional",
+   "def": "Pengesahan perjanjian yang menyangkut kedaulatan atau hak berdaulat negara dilakukan dengan undang-undang, dengan persetujuan DPR (UU 24/2000)."
+  },
+  {
+   "term": "Ekshumasi",
+   "def": "Penggalian jenazah untuk kepentingan peradilan, atas permintaan penyidik, dilakukan dokter forensik dengan memperhatikan keluarga."
   }
  ],
  "references": [
@@ -19197,6 +19368,56 @@ window.VN_DATA = {
    "source": "UNCAC",
    "title": "Konvensi PBB Antikorupsi",
    "note": "Kerja sama internasional, bantuan hukum timbal balik, dan pemulihan aset lintas negara."
+  },
+  {
+   "source": "UUD 1945 Pasal 7A, 7B, 8",
+   "title": "Pemberhentian dan penggantian Presiden/Wakil Presiden",
+   "note": "Usul DPR, putusan Mahkamah Konstitusi, keputusan MPR; penggantian Presiden oleh Wakil Presiden bila Presiden tidak dapat melakukan kewajibannya."
+  },
+  {
+   "source": "UU 32/2009",
+   "title": "Perlindungan dan Pengelolaan Lingkungan Hidup",
+   "note": "Baku mutu, pencemaran, dan pertanggungjawaban pidana korporasi atas kerusakan lingkungan."
+  },
+  {
+   "source": "UU 27/2022",
+   "title": "Pelindungan Data Pribadi",
+   "note": "Larangan memperoleh, mengungkapkan, dan menggunakan data pribadi secara melawan hukum; transfer data ke luar negeri."
+  },
+  {
+   "source": "UU 11/2008 jo. UU 19/2016 jo. UU 1/2024",
+   "title": "Informasi dan Transaksi Elektronik",
+   "note": "Intersepsi tanpa hak dan manipulasi informasi elektronik agar seolah-olah autentik."
+  },
+  {
+   "source": "UU 7/2017",
+   "title": "Pemilihan Umum",
+   "note": "Tindak pidana pemilu dan Sentra Penegakan Hukum Terpadu (Gakkumdu)."
+  },
+  {
+   "source": "UU 6/2011",
+   "title": "Keimigrasian",
+   "note": "Pencegahan ke luar negeri, antara lain atas permintaan Jaksa Agung."
+  },
+  {
+   "source": "UU 1/2006 dan UU 1/1979",
+   "title": "Bantuan Timbal Balik dan Ekstradisi",
+   "note": "Kerja sama hukum antarnegara dalam perkara pidana."
+  },
+  {
+   "source": "UU 24/2000",
+   "title": "Perjanjian Internasional",
+   "note": "Pengesahan perjanjian yang menyangkut kedaulatan negara memerlukan undang-undang."
+  },
+  {
+   "source": "Konvensi Wina 1961 dan 1963",
+   "title": "Hubungan Diplomatik dan Konsuler",
+   "note": "Kekebalan agen diplomatik, persona non grata, dan hak akses konsuler bagi warga asing yang ditahan."
+  },
+  {
+   "source": "UNCLOS (UU 17/1985)",
+   "title": "Hukum Laut",
+   "note": "Kedaulatan di laut teritorial, kekebalan kapal pemerintah, dan kabel bawah laut."
   }
  ]
 };

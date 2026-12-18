@@ -15,7 +15,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const STORY_DIR = path.join(ROOT, 'story');
-const OUT = path.join(ROOT, 'js', 'vn-data.js');
+const OUT = process.env.STORY_OUT ? path.resolve(process.env.STORY_OUT) : path.join(ROOT, 'js', 'vn-data.js');
 const CHECK_ONLY = process.argv.includes('--check');
 
 const errors = [];
@@ -214,7 +214,8 @@ function parseFile(file) {
       return;
     }
     if ((m = line.match(/^@@NODE\s+(.+)$/))) {
-      const [id, name, tier, role, cond] = m[1].split('|').map((s) => s.trim());
+      const [id, name, tier, role, ...rest] = m[1].split('|').map((s) => s.trim());
+      const cond = rest.join('|'); // syarat boleh memuat "?a|b" (salah satu dari)
       const node = { id, name, tier: parseInt(tier, 10), role };
       const c = compactCond(parseCondString(cond || '', where));
       if (c) node.if = c;
@@ -222,7 +223,8 @@ function parseFile(file) {
       return;
     }
     if ((m = line.match(/^@@LINK\s+(.+)$/))) {
-      const [from, to, label, cond] = m[1].split('|').map((s) => s.trim());
+      const [from, to, label, ...rest] = m[1].split('|').map((s) => s.trim());
+      const cond = rest.join('|');
       const link = { from, to, label };
       const c = compactCond(parseCondString(cond || '', where));
       if (c) link.if = c;
@@ -248,7 +250,8 @@ function parseFile(file) {
     }
     if ((m = line.match(/^@@ENDING\s+(.+)$/))) {
       closeAll();
-      const [id, name, kind, cond] = m[1].split('|').map((s) => s.trim());
+      const [id, name, kind, ...rest] = m[1].split('|').map((s) => s.trim());
+      const cond = rest.join('|');
       const [k, pool] = (kind || '').split(':');
       if (!['early', 'saga', 'final'].includes(k)) fail(where, `jenis ending tidak dikenal "${kind}"`);
       ending = { id, name, kind: k, pool: pool || null, desc: '', epilogue: [], saga: sagaCtx ? sagaCtx.number : null };

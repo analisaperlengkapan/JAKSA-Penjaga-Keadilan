@@ -340,7 +340,7 @@ epi narrator: Kamu memilih tetap di Nusa Karya. Peta 214 akar Tunas tergantung d
 epi fikri [?pemuda_bebas]: Sistem peringatan longsor kami sudah dipasang di tiga desa. Kalau Bapak lewat, mampirlah. Kami beri nama alatnya "Endah".
 epi merpati: "Kamu sudah tahu terlalu banyak untuk berhenti, dan terlalu sedikit untuk menang. Aku akan menunggu di dahan."
 
-@@ENDING s3_kajati_nusa | Kajati Nusa Karya | saga:s3 | I>=60
+@@ENDING s3_kajati_nusa | Kajati Nusa Karya | saga:s3 | I>=78
 Kamu memimpin Kejati yang kehilangan pemimpinnya, dan membuatnya berdiri lagi. Tidak semua akar tercabut, tetapi batangnya tidak tumbang.
 epi narrator: Gubernur Surya Atmaja menjalani persidangan panjang. Beberapa cabang Tunas tumbuh lagi dengan nama baru di provinsi lain.
 epi sari: Saya masih menyimpan berkas identifikasi Bu Endah di brankas saya. Bapak tahu kenapa.

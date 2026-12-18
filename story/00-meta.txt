@@ -51,6 +51,25 @@ Datun | Bidang Perdata dan Tata Usaha Negara. Jaksa bertindak sebagai Jaksa Peng
 Lambang pangkat jaksa | Di game ini lambang digambar sederhana: balok untuk Ajun Jaksa Madya sampai Jaksa Pratama, melati untuk Jaksa Muda sampai Jaksa Utama Pratama, bintang untuk Jaksa Utama Muda sampai Jaksa Utama. Pita warna menandai satuan kerja.
 Jenjang jaksa | Ajun Jaksa Madya (III/a), Ajun Jaksa (III/b), Jaksa Pratama (III/c), Jaksa Muda (III/d), Jaksa Madya (IV/a), Jaksa Utama Pratama (IV/b), Jaksa Utama Muda (IV/c), Jaksa Utama Madya (IV/d), Jaksa Utama (IV/e).
 Jaksa Agung | Pimpinan dan penanggung jawab tertinggi Kejaksaan, diangkat dan diberhentikan oleh Presiden (UU 11/2021).
+Wakil Jaksa Agung | Membantu Jaksa Agung dalam memimpin Kejaksaan. Diangkat Presiden atas usul Jaksa Agung.
+Jaksa Pengacara Negara | Jaksa yang, dengan kuasa khusus, mewakili negara atau pemerintah dalam perkara perdata dan tata usaha negara, termasuk sengketa yang melibatkan aset negara.
+Mafia peradilan | Praktik suap dan perantara (makelar) untuk memengaruhi putusan pengadilan. Pengawasan etik hakim melibatkan Komisi Yudisial dan badan pengawas Mahkamah Agung; suapnya diproses sebagai tindak pidana.
+Manipulasi informasi elektronik | Membuat atau mengubah informasi elektronik seolah-olah autentik, misalnya video palsu, dapat dipidana menurut UU ITE.
+Pelindungan data pribadi | UU 27/2022 melarang memperoleh, mengungkapkan, dan menggunakan data pribadi orang lain secara melawan hukum, serta mengatur transfer data ke luar negeri.
+Sentra Gakkumdu | Sentra Penegakan Hukum Terpadu yang menyatukan Bawaslu, Polri, dan Kejaksaan untuk menangani tindak pidana pemilu, dengan batas waktu yang sangat singkat.
+Penundaan transaksi | Kewenangan PPATK menunda transaksi yang diduga terkait tindak pidana, agar dana tidak berpindah selama dianalisis.
+Presiden berhalangan | Pasal 8 UUD 1945: jika Presiden mangkat, berhenti, diberhentikan, atau tidak dapat melakukan kewajibannya dalam masa jabatannya, ia digantikan Wakil Presiden. Keadaan itu adalah fakta yang harus dapat dibuktikan.
+Pemberhentian Presiden/Wakil Presiden | Pasal 7A dan 7B UUD 1945: atas usul DPR, setelah Mahkamah Konstitusi memutus bahwa pendapat DPR terbukti, MPR dapat memberhentikan Presiden dan/atau Wakil Presiden. Presiden tidak dapat memberhentikan Wakil Presiden.
+Pencegahan ke luar negeri | Larangan sementara bagi seseorang untuk keluar wilayah Indonesia, antara lain atas permintaan Jaksa Agung sesuai UU Keimigrasian.
+Kekebalan diplomatik | Menurut Konvensi Wina 1961, agen diplomatik kebal dari yurisdiksi pidana negara penerima. Negara penerima dapat menyatakannya persona non grata dan meminta negara pengirim mencabut kekebalannya atau mengadilinya.
+Kekebalan fungsional | Kekebalan pejabat organisasi internasional yang pada umumnya hanya meliputi perbuatan dalam rangka tugas resmi, dan dapat dicabut oleh pihak yang berwenang.
+Akses konsuler | Warga negara asing yang ditahan berhak agar konsulat negaranya diberi tahu dan dapat menghubunginya (Konvensi Wina 1963 tentang Hubungan Konsuler).
+Laut teritorial | Laut selebar dua belas mil laut dari garis pangkal tempat negara pantai berdaulat (UNCLOS, disahkan dengan UU 17/1985). Kapal perang dan kapal pemerintah nonkomersial memiliki kekebalan; kapal komersial sewaan pada umumnya tidak.
+Arbitrase investasi | Penyelesaian sengketa antara investor asing dan negara berdasarkan perjanjian investasi. Pihak dapat mengajukan keberatan terhadap arbiter yang diragukan independensinya; investasi yang diperoleh lewat korupsi dapat kehilangan perlindungan.
+Bantuan hukum timbal balik | Kerja sama antarnegara dalam penyidikan, penuntutan, dan pemulihan aset (UU 1/2006), juga didorong Konvensi PBB Antikorupsi.
+Pemilik manfaat | Orang yang sebenarnya menikmati atau mengendalikan suatu korporasi atau perwalian, di balik nama-nama pengurus. Wajib dikenali menurut Perpres 13/2018.
+Perjanjian internasional | Pengesahan perjanjian yang menyangkut kedaulatan atau hak berdaulat negara dilakukan dengan undang-undang, dengan persetujuan DPR (UU 24/2000).
+Ekshumasi | Penggalian jenazah untuk kepentingan peradilan, atas permintaan penyidik, dilakukan dokter forensik dengan memperhatikan keluarga.
 @@END
 
 @@REF
@@ -65,4 +84,14 @@ UU 35/2009 | Narkotika | Penggolongan, rehabilitasi, teknik penyidikan khusus, d
 UU 31/2014 | Perlindungan Saksi dan Korban | Hak saksi dan korban, LPSK, restitusi, dan saksi pelaku yang bekerja sama.
 UU 2/1981 | Metrologi Legal | Tera dan tera ulang alat ukur, takar, timbang; larangan memakai alat ukur yang tidak sah.
 UNCAC | Konvensi PBB Antikorupsi | Kerja sama internasional, bantuan hukum timbal balik, dan pemulihan aset lintas negara.
+UUD 1945 Pasal 7A, 7B, 8 | Pemberhentian dan penggantian Presiden/Wakil Presiden | Usul DPR, putusan Mahkamah Konstitusi, keputusan MPR; penggantian Presiden oleh Wakil Presiden bila Presiden tidak dapat melakukan kewajibannya.
+UU 32/2009 | Perlindungan dan Pengelolaan Lingkungan Hidup | Baku mutu, pencemaran, dan pertanggungjawaban pidana korporasi atas kerusakan lingkungan.
+UU 27/2022 | Pelindungan Data Pribadi | Larangan memperoleh, mengungkapkan, dan menggunakan data pribadi secara melawan hukum; transfer data ke luar negeri.
+UU 11/2008 jo. UU 19/2016 jo. UU 1/2024 | Informasi dan Transaksi Elektronik | Intersepsi tanpa hak dan manipulasi informasi elektronik agar seolah-olah autentik.
+UU 7/2017 | Pemilihan Umum | Tindak pidana pemilu dan Sentra Penegakan Hukum Terpadu (Gakkumdu).
+UU 6/2011 | Keimigrasian | Pencegahan ke luar negeri, antara lain atas permintaan Jaksa Agung.
+UU 1/2006 dan UU 1/1979 | Bantuan Timbal Balik dan Ekstradisi | Kerja sama hukum antarnegara dalam perkara pidana.
+UU 24/2000 | Perjanjian Internasional | Pengesahan perjanjian yang menyangkut kedaulatan negara memerlukan undang-undang.
+Konvensi Wina 1961 dan 1963 | Hubungan Diplomatik dan Konsuler | Kekebalan agen diplomatik, persona non grata, dan hak akses konsuler bagi warga asing yang ditahan.
+UNCLOS (UU 17/1985) | Hukum Laut | Kedaulatan di laut teritorial, kekebalan kapal pemerintah, dan kabel bawah laut.
 @@END
