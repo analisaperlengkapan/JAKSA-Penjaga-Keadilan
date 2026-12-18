@@ -270,8 +270,9 @@ body[data-bg="palace"] .backdrop {
 .saga-tree li div { display: flex; flex-direction: column; line-height: 1.2; }
 .saga-tree strong { font: 600 16px var(--serif); }
 .saga-tree small { color: var(--muted); font-size: 12px; }
-.saga-tree li.is-locked { opacity: 0.45; }
-.saga-tree li.is-locked .saga-no { color: var(--dim); }
+/* Redupkan teks saja: opacity pada li membuat latar lingkaran tembus garis. */
+.saga-tree li.is-locked div { opacity: 0.45; }
+.saga-tree li.is-locked .saga-no { color: var(--muted); border-color: var(--line); }
 .saga-tree li.is-open .saga-no { box-shadow: 0 0 0 4px rgba(217, 180, 90, 0.08); }
 
 /* ---------- permainan ---------- */

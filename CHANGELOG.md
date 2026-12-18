@@ -2,6 +2,73 @@
 
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/).
 
+## [12.0.0] - 2026-12-18
+
+Rombak total: cerita, struktur, tampilan, dan mesin visual novel ditulis ulang.
+Save cerita versi 11 ke bawah tidak dapat dilanjutkan karena strukturnya
+berbeda; progres mode klasik tetap utuh.
+
+### Cerita
+
+- **Tujuh saga dari akar ke kanopi**: Akar Serabut (Kejari Waringin), Akar
+  Tunggang (Kejari Tanjung Sela), Batang (Kejati Nusa Karya), Dahan (Kejaksaan
+  Agung), Mahkota (pusat kekuasaan), Kanopi (lintas negara), dan Benih
+  (Konvensi dunia di Jakarta). Total 28 akta, 174 bab (34 cabang), 204
+  keputusan, 533 pilihan, dan 53 akhir.
+- **Kesulitan naik bertahap**: dari perkara yang benar-benar berdiri sendiri
+  (timbangan pasar, anak yang diperalat), ke pelaku yang ternyata saling
+  terhubung (DanaKilat, Notaris Wibisono, Wiratama, Meridian), pejabat paling
+  berpengaruh (menteri, hakim agung, Wakil Jaksa Agung, Wakil Presiden), sampai
+  perusahaan multinasional, dua negara asing, dan dewan bayangan yang ingin
+  menanam tatanan dunia baru.
+- **Kenaikan jabatan yang wajar**: jaksa fungsional, Kasi Pidsus, Plt. Kajari,
+  Aspidsus, Wakajati, Plt. Kajati, Direktur Penyidikan, JAM Pidsus, Wakil Jaksa
+  Agung, Plt. Jaksa Agung, lalu Jaksa Agung yang diangkat Presiden. Pangkat
+  fungsional mengikuti jenjang Ajun Jaksa Madya sampai Jaksa Utama.
+- **Plot twist berlapis**: pelapor yang ternyata pelaku, pengirim surat
+  merpati yang memilihkan musuh, atasan yang memesan video palsu, guru yang
+  dimakamkan ternyata hidup, dan mesin penilai integritas yang hendak berdiri
+  di atas pengadilan setiap negara.
+- **Cabang seperti akar dan ranting**: cabang samping membuka bukti lalu
+  bergabung kembali, cabang berlapis bercabang lagi, rute bersyarat menurut
+  integritas, kepemimpinan, dan ancaman, 27 akhir cepat, 18 akhir saga, dan 8
+  akhir final. Jejak dari Saga I bisa mengubah bab di Saga IV, VI, dan epilog
+  final.
+- **Dasar hukum terkini**: UU 20/2025 (KUHAP), UU 1/2023 (KUHP), UU 1/2026
+  (Penyesuaian Pidana), UU Kejaksaan, UUD 1945 Pasal 7A/7B/8, UU PDP, UU ITE,
+  UU Pemilu, UU Keimigrasian, MLA dan ekstradisi, Konvensi Wina, UNCLOS, dan
+  UNCAC. Setiap pilihan memiliki penjelasan hukum. Glosarium 52 istilah dan 21
+  rujukan.
+
+### Tampilan dan mesin
+
+- Mesin visual novel baru (`js/vn.js`, ES5) dengan kartu bab bergaya berkas
+  perkara, potret tokoh berlapis, latar per lokasi, statistik ancaman, opsi
+  bergembok bukti, pohon perkara lintas saga, tab karier dan tokoh, peta saga,
+  koleksi akhir, dan epilog yang memanggil kembali nasib tokoh.
+- Tata letak menyesuaikan fase permainan (`body[data-phase]`); notifikasi di
+  layar akhir tidak lagi menutupi judul.
+- Saga yang sudah dicapai dapat dimulai langsung dari menu **Pilih Saga**.
+
+### Alat pengembang
+
+- Naskah kini ditulis di `story/*.txt` dan dikompilasi dengan
+  `npm run build:story` (`scripts/build-story.mjs`). Format dijelaskan di
+  `story/README.md`.
+- `npm run check:story` ditulis ulang: deteksi data basi, pemeriksaan struktur,
+  dan simulasi ribuan permainan (terbaik, terburuk, acak, campuran, bertahan,
+  integritas rendah). Seluruh 174 bab dan 53 akhir tercapai; jalur terbaik
+  Saga I sampai akhir final bernilai 1939/1939 poin.
+- CI menjalankan validasi cerita sebelum build APK.
+
+### Diubah
+
+- Versi menjadi **12.0.0** (`versionCode 55`).
+- Dokumentasi `README.md`, `docs/STORY.md`, dan `docs/ARCHITECTURE.md`
+  diperbarui.
+- APK di `download/` masih versi 11.0.4 dan perlu dibangun ulang untuk memuat
+  cerita baru.
+
 ## [11.0.4] - 2026-12-22
 
 ### Diperbaiki

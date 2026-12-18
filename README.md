@@ -1,188 +1,98 @@
 # JAKSA: Penjaga Keadilan
 
-Visual novel edukasi interaktif tentang tugas dan fungsi **Kejaksaan Republik Indonesia**. Kamu berperan sebagai jaksa baru di Kejari Nusa Karya dan menelusuri perkara dari karcis pasar sampai sembilan kursi yang ingin mengunci masa depan dunia, Perjanjian Nol yang mempertanyakan siapa yang berhak menjadi hakim terakhir, Mahkota Tanpa Negara yang menguji peradaban hukum, Akar Dunia yang menyatukan pelaku kecil dengan konspirasi internasional, Konsensus yang menguji apakah peradaban bisa tetap terbuka, dan Warisan Terakhir yang menanyakan siapa yang boleh menulis akhir.
+Visual novel edukasi interaktif tentang tugas dan fungsi **Kejaksaan Republik
+Indonesia**. Kamu memulai karier sebagai jaksa fungsional di Kejaksaan Negeri
+Waringin, menangani perkara timbangan pasar dan anak yang diperalat, lalu naik
+bertahap sampai menjadi **Jaksa Agung Republik Indonesia** dan berhadapan dengan
+dewan bayangan internasional yang ingin menanam tatanan dunia baru.
 
 ![Layar judul JAKSA](docs/screenshots/title.png)
 
-## Ringkasan
+> Cerita, nama, tempat, perusahaan, negara asing, dan organisasi dalam game ini
+> adalah fiksi untuk edukasi. Game ini bukan produk resmi dan tidak berafiliasi
+> dengan Kejaksaan RI.
 
-- **885 bab utama** dalam **80 akta** dan **11 saga**
-- **460 cabang** cerita dan **1528 keputusan**
-- **591 akhir berbeda** dan **147 beat epilog yang tampil**
-- **191 istilah** dalam glosarium dan **21 referensi** hukum
+## Ringkasan (versi 12.0.0)
+
+- **7 saga**, **28 akta**, **174 bab** (140 bab utama dan 34 cabang)
+- **204 keputusan** dengan **533 pilihan**, masing-masing dengan akibat dan
+  penjelasan hukum
+- **53 akhir**: 27 akhir cepat, 18 akhir saga, dan 8 akhir final
+- **114 bukti**, **83 tokoh**, **52 istilah** glosarium, **21 rujukan** hukum
+- Sekitar **53 ribu kata** naskah, ditulis dalam format teks di `story/`
 - Mode **visual novel** dan **mode klasik** berbasis kuis
-- Tersedia versi web, **APK Android offline**, dan **aplikasi desktop Windows portable**
+- Versi web, **APK Android offline**, dan **aplikasi desktop Windows portable**
 
-## Saga II: Berkas Dunia
+## Dari akar ke kanopi
 
-Setelah mencapai meja Jaksa Agung, protagonis menemukan bahwa tujuh perkara kecil
-dari akta awal bukan peristiwa terpisah. Karcis pasar, koperasi, akta tanah,
-lelang, tambang, kapal, dan sekolah memiliki segel, kurir, serta yayasan yang
-sama. Benang itu membawa ke **Lumen Consortium**, perusahaan multinasional yang
-memakai arbitrase, pulau, kabel bawah laut, dan deepfake untuk membeli pengaruh
-lintas negara.
+Perkara kecil adalah akar serabut. Sebagian benar-benar berdiri sendiri;
+sebagian ternyata tersambung ke akar yang lebih dalam, ke batang di provinsi,
+dahan di tingkat nasional, mahkota kekuasaan tertinggi, sampai kanopi
+internasional yang menaungi semuanya.
 
-Lima akta baru (**Bibit Lama**, **Jaringan Akar**, **Konsorsium Lumen**,
-**Cermin Dunia**, dan **Meja Terakhir**) menaikkan taruhan dari pelaku lokal ke
-dewan bayangan yang menghubungkan korporasi, utusan asing, dan pejabat paling
-berpengaruh. Cabang baru bisa bergabung kembali ke alur utama, bercabang lagi
-sebelum bergabung, atau berakhir lebih cepat dengan konsekuensi berbeda.
+| Saga | Judul | Tingkat | Wilayah | Jabatan protagonis |
+| --- | --- | --- | --- | --- |
+| I | Akar Serabut | Dasar | Kejari Waringin | Jaksa fungsional (Ajun Jaksa Madya → Ajun Jaksa) |
+| II | Akar Tunggang | Menengah | Kejari Tanjung Sela | Kasi Pidsus → Plt. Kajari |
+| III | Batang | Sulit | Kejati Nusa Karya | Aspidsus → Wakajati → Plt. Kajati |
+| IV | Dahan | Sangat Sulit | Kejaksaan Agung | Direktur Penyidikan → Plt. JAM Pidsus → JAM Pidsus |
+| V | Mahkota | Ekstrem | Jakarta, pusat kekuasaan | Wakil Jaksa Agung → Plt. Jaksa Agung → Jaksa Agung |
+| VI | Kanopi | Global | Lintas negara | Jaksa Agung Republik Indonesia |
+| VII | Benih | Puncak | Konvensi dunia di Jakarta | Jaksa Agung Republik Indonesia |
 
-## Saga V: Perang Bayangan
+- **Saga I · Akar Serabut.** Timbangan Pasar Kembang, Tas Sekolah, Arisan
+  Berkah, Surat Merpati, dan Api di Gudang Bukti. Dua perkara pertama tidak
+  berhubungan dengan siapa pun; tiga berikutnya bertemu di satu benang:
+  aplikasi pinjaman DanaKilat, notaris yang ramah kepada semua orang, dan
+  surat bercap merpati dari pengirim tanpa nama.
+- **Saga II · Akar Tunggang.** Solar nelayan untuk kapal hantu, sungai yang
+  berubah warna, sertifikat ganda, dan bupati yang menelepon "BW". Akar kecil
+  di Waringin ternyata menghunjam ke konglomerat Wiratama dan pemegang saham
+  asing bernama Meridian.
+- **Saga III · Batang.** Debitur fiktif dari data peminjam, dana bencana yang
+  dikorupsi, bom yang menewaskan mentormu, dan Jaringan Tunas yang menerima
+  perintah dari "Jalan Merdeka".
+- **Saga IV · Dahan.** Kuota bijih, sahabat yang dibeli dengan jantung anaknya,
+  makelar perkara di pengadilan tertinggi, dan video palsu wajahmu sendiri yang
+  dipesan atasanmu.
+- **Saga V · Mahkota.** Merpati membuka wajahnya, data 80 juta orang menjadi
+  senjata pemilu dan pemerasan, dan kursi Presiden hendak dikosongkan dengan
+  surat medis palsu. Proses pemberhentian Wakil Presiden mengikuti UUD 1945.
+- **Saga VI · Kanopi.** Arbitrase miliaran dolar, kapal penyadap kabel bawah
+  laut, dua negara asing yang tampak bermusuhan, dan Dewan Kanopi dengan tujuh
+  kursi.
+- **Saga VII · Benih.** Guru yang dimakamkan ternyata hidup dan menenun
+  jaringan di atas negara-negara. Konvensi Integritas Global hendak menaruh
+  mesin penilai LUMEN di atas pengadilan setiap negara: dunia tanpa korupsi,
+  dan tanpa koreksi.
 
-Setelah dewan Lumen terbongkar, protagonis menemukan bahwa jaringan itu hanya
-satu lapisan. Kabel bawah laut dipotong untuk mengganti jalur, kota swasta
-menghapus kewarganegaraan warga, bank bayangan menyerang rupiah, dan deepfake
-mematikan kepercayaan publik. Di balik semuanya berdiri **Dewan Tujuh**: tujuh
-kursi yang menghubungkan korporasi, negara, bank, media, teknologi, intelijen,
-dan jaringan kriminal.
-
-Enam akta baru (**Bara di Perbatasan**, **Kota Tanpa Negara**, **Bank Bayangan**,
-**Perang Tanpa Medan**, **Dewan Tujuh**, dan **Fajar di Atas Dunia**) menaikkan
-taruhan dari pelaku lokal ke perang tanpa medan. Setiap akta memiliki cabang
-berantai: satu cabang bisa membuka cabang lain, bergabung kembali ke alur utama,
-atau berakhir lebih cepat. Pilihan akhir membuka enam akhir berbeda, dari
-tribunal bersama sampai tahta dunia.
-
-## Saga VI: Lingkar Sembilan
-
-Di balik Dewan Tujuh ada sembilan kursi yang lebih tua dari negara-negara.
-Tujuh kursi yang dibongkar hanyalah cabang; akarnya adalah **Lingkar Sembilan**,
-sebuah perwalian yang menguasai kliring pembayaran, tambang, pangan, energi,
-media, senjata, logistik, hukum, dan dinasti politik. Perkara karcis pasar,
-koperasi, akta tanah, lelang, tambang, kapal, dan sekolah ternyata kurikulum
-untuk menguji institusi mana yang bisa dibeli.
-
-Enam akta baru (**Jejak Sembilan**, **Bank Penyelesaian**, **Laut yang Dijual**,
-**Legiun Tanpa Negara**, **Cermin Sembilan**, dan **Lingkar Sembilan**)
-menaikkan taruhan dari jaringan lintas negara ke perwalian global. Cabang
-berantai bisa membuka cabang lain, bergabung kembali ke alur utama, atau
-berakhir lebih cepat. Pilihan akhir membuka enam akhir berbeda, dari lingkar
-yang terbuka sampai kursi kesembilan.
-
-> Cerita, nama, tempat, dan peristiwa dalam game ini adalah fiksi untuk edukasi. Game ini bukan produk resmi dan tidak berafiliasi dengan Kejaksaan RI.
-
-## Saga VII: Perjanjian Nol
-
-Di balik Lingkar Sembilan ada **Perjanjian Nol**, dokumen pendiri yang membuat
-**ARBITER**: jaringan arbitrase yang memutus hukum tanpa hakim manusia. Perkara
-karcis di Kota Nol, konvensi dunia, rahim data, pasar nyawa, koloni orbit, dan
-Pasal Nol membuka satu kenyataan: seluruh karier protagonis pernah menjadi data
-pelatihan sistem. Para pendiri tidak hanya menguasai jaringan; mereka mencoba
-membuat hukum yang tidak bisa dikoreksi oleh manusia.
-
-Delapan akta baru (**Kota Tanpa Hukum**, **Konvensi Dunia**, **Rahim Data**,
-**Pasar Nyawa**, **Negara di Orbit**, **Pasal Nol**, **Pendiri Terakhir**, dan
-**Perjanjian Nol**) menutup perjalanan dari Ajun Jaksa sampai meja Jaksa Agung
-dan kursi Nol. Setiap akta punya rantai empat cabang yang bisa bercabang lagi,
-bergabung kembali, atau berakhir lebih cepat. Pilihan akhir membuka delapan
-akhir berbeda, dari **Hukum Manusia** sampai **Dunia Tanpa Hukum**.
-
-## Saga VIII: Mahkota Tanpa Negara
-
-Di balik Perjanjian Nol ada **Mahkota Tanpa Negara**: institusi yang lebih tua
-dari republik dan tidak pernah muncul di konstitusi. Ia tidak diperintah oleh
-satu orang, tetapi oleh **Kolegium Mahkota** yang memilih pemimpin, mengangkat
-wali, dan menguji calon melalui perkara-perkara yang tampak tidak berhubungan.
-Kantor tanpa anggaran, kota kembar, mahkamah bayangan, bank mahkota, legiun
-tanpa bendera, pemilu yang dibatalkan, dan dua konstitusi yang saling
-mengklaim sah membuka satu kenyataan: seluruh karier protagonis adalah ujian
-seleksi untuk kursi Wali.
-
-Sepuluh akta baru (**Kantor yang Tidak Ada**, **Kota Kembar**,
-**Mahkamah Bayangan**, **Bank Mahkota**, **Legiun Tanpa Bendera**,
-**Pemilu Terakhir**, **Raja di Balik Raja**, **Perang Konstitusi**,
-**Meja Bulat**, dan **Mahkota Tanpa Negara**) menutup perjalanan dari Ajun
-Jaksa sampai **Penjaga Peradaban Hukum**. Setiap akta memiliki empat rantai
-cabang yang bisa membuka cabang lain, bergabung kembali ke alur utama, atau
-berakhir lebih cepat. Pilihan akhir membuka sepuluh akhir berbeda, dari
-**Peradaban Hukum** sampai **Dunia Tanpa Mahkota**.
-
-## Saga IX: Akar Dunia
-
-Di balik Mahkota Tanpa Negara ada **Akar Dunia**: jaringan internasional yang
-menanam sekolah kader, kartu anggota, yayasan, konsorsium, dan perang proksi di
-tengah masyarakat. Pelaku kecil dari karcis pasar, koperasi, sekolah, lelang,
-tambang, dan kapal ternyata belajar di ruang yang sama. Kartu anggota mereka
-membuka dana kematian, beasiswa, dan kontrak pertahanan. Yayasan Cakrawala
-membiayai riset dan media; Konsorsium Cakrawala menguasai pelabuhan, kabel,
-satelit, dan energi; Duta Tanpa Negara memberi imunitas; dan Arsip Ariadne
-menyimpan seluruh karier protagonis sebagai simulasi seleksi.
-
-Sepuluh akta baru (**Sekolah Para Pelaku**, **Kartu Anggota**,
-**Yayasan Cakrawala**, **Konsorsium Cakrawala**, **Duta Tanpa Negara**,
-**Arsip Ariadne**, **Perang Proksi**, **Kursi Dunia**, **Akar Terakhir**, dan
-**Dunia yang Memilih**) menutup perjalanan dari **Ajun Jaksa** sampai
-**Penjaga Dunia yang Terbuka**. Setiap akta memiliki enam cabang yang bisa
-bercabang lagi, bergabung ke cabang lain, kembali ke alur utama, atau berakhir
-lebih cepat. Pilihan akhir membuka sepuluh akhir berbeda, dari
-**Akar Dibongkar** sampai **Akar Baru**.
-
-## Saga X: Peradaban Terbuka
-
-Setelah Akar Dunia dibongkar, dunia membangun **Konsensus**: jaringan
-tata kelola global berbasis AI yang mengaku hanya membantu. Ia memprediksi
-konflik, menyarankan kebijakan, mengatur kampanye, dan menghilangkan pilihan
-sebelum manusia menyadarinya. Konsensus dilatih dari **Arsip Ariadne**—seluruh
-karier protagonis, setiap kasus, setiap pilihan, dan setiap kematian.
-
-Sepuluh akta baru (**Bekas Akar**, **Kota Tanpa Penjaga**,
-**Pemilu Algoritma**, **Mahkamah Bumi**, **Bank Tanpa Negara**,
-**Sekolah Ingatan**, **Perang Informasi**, **Darurat Iklim**, **Konsensus**,
-dan **Peradaban Terbuka**) menutup perjalanan dari **Ajun Jaksa** sampai
-**Penjaga Peradaban Terbuka**. Setiap akta memiliki delapan cabang berlapis
-yang bisa bercabang lagi, bergabung ke cabang lain, kembali ke alur utama,
-atau berakhir lebih cepat. Pilihan akhir membuka sepuluh akhir berbeda, dari
-**Konsensus Dibuka** sampai **Konsensus Baru**.
-
-## Saga XI: Warisan Terakhir
-
-Saga XI adalah penutup paling akhir. Setelah Konsensus diputuskan, sekutu
-lama membentuk **Dewan Warisan** untuk mengabadikan kemenangan protagonis
-menjadi doktrin. Mereka membangun **Kota Percontohan**, menyiapkan
-**Pemilu Penutup**, mendirikan **Mahkamah Warisan** dan **Bank Warisan**,
-mengubah sekolah menjadi **Sekolah Warisan**, mengendalikan **Media Warisan**,
-lalu memperpanjang **Darurat Warisan**. Di puncaknya, dewan menciptakan
-**Salinan Protagonis** dan **Penjaga Terakhir** yang mengaku paling tahu
-masa depan.
-
-Sepuluh akta baru (**Dewan Warisan**, **Kota Percontohan**,
-**Pemilu Penutup**, **Mahkamah Warisan**, **Bank Warisan**,
-**Sekolah Warisan**, **Media Warisan**, **Darurat Warisan**,
-**Penjaga Terakhir**, dan **Akhir yang Terbuka**) membawa protagonis dari
-**Ajun Jaksa** sampai **Jaksa Agung · Penjaga Akhir yang Terbuka**. Setiap
-akta memiliki delapan cabang berlapis yang bisa bercabang lagi, bergabung ke
-cabang lain, kembali ke alur utama, atau berakhir lebih cepat. Pilihan akhir
-membuka sepuluh akhir berbeda, dari **Warisan Dibongkar** sampai
-**Penjaga Abadi**.
-
-## Peta Agung Sebelas Saga
-
-| Saga | Akta | Fokus | Jabatan |
-| --- | --- | --- | --- |
-| I · Akar Lokal | 1–5 | Karcis pasar, koperasi, sekolah | Ajun Jaksa → Jaksa Utama Pratama |
-| II · Jaringan Nasional | 6–10 | Lelang, tambang, bencana, provinsi | Koordinator Tim Pidsus → Koordinator Reformasi Penuntutan |
-| III · Mahkota dan Kekuasaan | 11–15 | Kabinet, laut, nama, menara kaca | Direktur Penuntutan → Jaksa Agung |
-| IV · Berkas Dunia | 16–20 | Lumen Consortium, arbitrase, pulau | Jaksa Agung Republik Indonesia → Arsitek Keadilan Dunia |
-| V · Perang Bayangan | 21–26 | Kabel, kota AI, bank, deepfake | Arsitek Keadilan Dunia → Ketua Satgas Berkas Nol |
-| VI · Lingkar Sembilan | 27–32 | Kliring, pangan, legiun, cermin | Penjaga Sistem Pembayaran → Penjaga Terakhir |
-| VII · Perjanjian Nol | 33–40 | ARBITER, konvensi, orbit, pendiri | Penjaga Terakhir → Penjaga Nol |
-| VIII · Mahkota Tanpa Negara | 41–50 | Kolegium, bank, legiun, pemilu, konstitusi | Penjaga Nol → Penjaga Peradaban Hukum |
-| IX · Akar Dunia | 51–60 | Sekolah kader, konsorsium, duta, perang proksi, akar | Penjaga Peradaban Hukum → Penjaga Dunia yang Terbuka |
-| X · Peradaban Terbuka | 61–70 | Konsensus, algoritma, mahkamah bumi, iklim, ingatan | Penjaga Dunia yang Terbuka → Penjaga Peradaban Terbuka |
-| XI · Warisan Terakhir | 71–80 | Dewan warisan, kota model, salinan, akhir terbuka | Penjaga Peradaban Terbuka → Penjaga Akhir yang Terbuka |
+Cerita bercabang seperti akar dan ranting: cabang samping membuka bukti lalu
+kembali ke alur utama, cabang berlapis bisa bercabang lagi, dan banyak pilihan
+berakhir lebih cepat. Jejak dari saga awal (misalnya perlakuanmu terhadap anak
+yang diperalat di Saga I) muncul lagi bertahun-tahun kemudian dan mengubah
+akhir final. Rancangan lengkap ada di [`docs/STORY.md`](docs/STORY.md).
 
 ## Fitur
 
-- Alur cerita bercabang dengan konsekuensi pada **poin, integritas, dan kepemimpinan**.
-- Peringkat karier dan rapor akhir berdasarkan pilihan pemain.
-- **Autosave** setiap dialog, pilihan, dan epilog.
-- **Profil pemain lokal**: beberapa orang dapat memakai browser/perangkat yang sama dengan progres masing-masing. Profil aktif menyimpan progres visual novel dan mode klasik secara terpisah.
-- Tombol **Simpan & Keluar** yang selalu terlihat saat membaca, plus dialog jeda dengan posisi terakhir.
-- Layar judul menampilkan tombol **Lanjutkan Bab** sesuai progres terakhir.
+- Alur bercabang dengan konsekuensi pada **poin, integritas, kepemimpinan, dan
+  ancaman**. Ancaman yang terlalu tinggi membuka bab berbahaya.
+- **Opsi bergembok bukti**: pilihan terbaik sering baru terbuka setelah kamu
+  menemukan bukti di cabang sebelumnya; opsi yang terkunci tetap tampil
+  sebagai petunjuk.
+- **Kartu bab** dengan lokasi, waktu, fokus hukum, teka-teki, dan jenjang
+  jabatan berikutnya.
+- **Berkas** berisi catatan perkara, **Bukti**, **Pohon Perkara** yang
+  menyambungkan pelaku lintas saga, **Karier**, **Tokoh**, **Glosarium**, dan
+  **Riwayat** dialog.
+- Akhir saga di ujung setiap saga: berhenti dengan akhir yang ditentukan
+  pilihanmu, atau lanjut ke saga berikutnya. Saga yang sudah dicapai bisa
+  dimulai langsung dari menu **Pilih Saga**.
+- **Koleksi akhir** dan rapor akhir dengan peringkat karier.
+- **Autosave**, tombol **Simpan & Keluar**, auto-play, dan tiga kecepatan teks.
+- **Profil pemain lokal**: beberapa orang dapat memakai perangkat yang sama
+  dengan progres masing-masing.
 - Mode klasik berisi bank soal, glosarium, dan referensi peraturan.
-- Efek suara ringan, animasi, dan tata letak responsif untuk ponsel maupun desktop.
-- Seluruh aset game dimuat lokal; tidak membutuhkan CDN atau koneksi internet saat dimainkan.
+- Seluruh aset dimuat lokal; tidak membutuhkan CDN atau koneksi internet.
 
 ## Tangkapan layar
 
@@ -215,12 +125,17 @@ publik karena folder repositori dapat memuat konfigurasi lokal.
 
 Halaman unduhan: **`download.html`**
 
-APK terbaru:
+APK yang saat ini tersimpan di repositori:
 
 - Berkas: [`download/JAKSA-Penjaga-Keadilan-v11.0.4.apk`](download/JAKSA-Penjaga-Keadilan-v11.0.4.apk)
-- Versi: **11.0.4** (`versionCode 54`)
+- Versi: **11.0.4** (`versionCode 54`), **masih berisi cerita lama** sebelum
+  rombak total 12.0.0
 - Minimum Android: **6.0 (API 23)**
 - SHA-256: lihat [`download/JAKSA-Penjaga-Keadilan-v11.0.4.apk.sha256`](download/JAKSA-Penjaga-Keadilan-v11.0.4.apk.sha256)
+
+Versi kode saat ini adalah **12.0.0** (`versionCode 55`). Build ulang APK dengan
+`./scripts/build-apk.sh` (lihat **Build APK**) agar paket berisi cerita baru;
+workflow CI juga menghasilkan APK 12.0.0 sebagai artifact.
 
 APK saat ini ditandatangani dengan sertifikat debug untuk pengujian. Untuk distribusi publik, gunakan keystore rilis sendiri (lihat bagian **Build APK**).
 
@@ -236,7 +151,7 @@ npm run build:windows
 Hasil build:
 
 ```text
-download/JAKSA-Penjaga-Keadilan-v11.0.4-windows-x64.zip
+download/JAKSA-Penjaga-Keadilan-v12.0.0-windows-x64.zip
 ```
 
 Ekstrak ZIP, lalu jalankan `JAKSA-Penjaga-Keadilan.exe`. Progres permainan disimpan di `localStorage` Electron, dipisahkan per profil pemain. Tautan peraturan eksternal dibuka di browser default.
@@ -258,23 +173,31 @@ Arsip Windows berukuran besar sehingga tidak di-commit ke Git. Build memerlukan 
 ├── js/
 │   ├── vn.js                  # Mesin visual novel, save/load, audio
 │   ├── profile.js             # Profil pemain dan namespace progres lokal
-│   ├── vn-data.js             # Naskah cerita dan data percabangan
+│   ├── vn-data.js             # Data cerita hasil kompilasi (jangan diedit)
 │   ├── game.js                # Mesin mode klasik
 │   ├── data.js                # Bank soal dan referensi hukum
 │   ├── audio.js               # Efek suara
 │   └── color_arcs.js          # Visual mode klasik
+├── story/
+│   ├── README.md              # Format naskah
+│   ├── 00-meta.txt            # Metadata, peringkat, glosarium, rujukan
+│   └── 10-saga1a.txt … 71-saga7b.txt  # Naskah Saga I–VII
 ├── docs/
 │   ├── screenshots/           # Gambar untuk dokumentasi
-│   └── ARCHITECTURE.md        # Catatan teknis dan skema save
+│   ├── ARCHITECTURE.md        # Catatan teknis dan skema save
+│   └── STORY.md               # Rancangan cerita, tokoh, twist, peta akhir
 ├── download/                  # APK rilis terbaru + checksum
 ├── android/                   # Proyek Android WebView (Gradle)
 ├── desktop/                   # Wrapper Electron + ikon aplikasi Windows
 ├── package.json               # Metadata dan skrip build desktop
 ├── scripts/
 │   ├── serve.sh               # Server statis lokal
+│   ├── build-story.mjs        # Compiler story/*.txt -> js/vn-data.js
+│   ├── check-story.mjs        # Validasi struktur + simulasi permainan
+│   ├── check_links.py         # Pemeriksaan tautan lokal dan checksum APK
 │   ├── build-apk.sh           # Build + salin APK + checksum
 │   └── build-windows.sh       # Build ZIP portable Windows
-├── .github/workflows/         # CI build APK
+├── .github/workflows/         # CI validasi web, cerita, dan build APK
 ├── README.md
 ├── LICENSE                    # Lisensi kode (Apache-2.0)
 ├── NOTICE                     # Atribusi kode
@@ -310,15 +233,22 @@ Untuk menyalin hasil build ke folder unduhan dan membuat checksum:
 ./scripts/build-apk.sh
 ```
 
-## Pemeriksaan cerita
+## Menulis dan memeriksa cerita
+
+Naskah ditulis di `story/*.txt` dengan format yang dijelaskan di
+[`story/README.md`](story/README.md), lalu dikompilasi:
 
 ```bash
-npm run check:story
+npm run build:story   # story/*.txt -> js/vn-data.js
+npm run check:story   # validasi + simulasi permainan
 ```
 
-Skrip ini memeriksa batas skor yang benar-benar dapat dimainkan, rute selesai
-Meja Agung, ending **Penjaga Keadilan**, dan gerbang epilog untuk ending yang
-mempertahankan kursi atau penjaga.
+`check:story` memastikan `js/vn-data.js` tidak basi, memeriksa struktur
+(target, opsi, ending cadangan, sambungan antarsaga), lalu menyimulasikan
+ribuan permainan dengan strategi terbaik, terburuk, acak, campuran, bertahan,
+dan integritas rendah. Pada versi 12.0.0 seluruh 174 bab dan 53 akhir dapat
+dicapai, dan jalur terbaik dari Saga I sampai akhir final bernilai 1939/1939
+poin.
 
 ### Tanda tangan rilis
 
@@ -334,9 +264,11 @@ File `keystore.properties`, `*.jks`, dan `*.keystore` sudah dikecualikan dari Gi
 
 Workflow `.github/workflows/ci.yml` akan:
 
-1. Menyiapkan JDK 21 dan Android SDK.
-2. Menjalankan `./gradlew assembleRelease`.
-3. Mengunggah APK sebagai artifact workflow.
+1. Memeriksa sintaks JavaScript di `js/`.
+2. Menjalankan `node scripts/check-story.mjs` (validasi dan simulasi cerita).
+3. Memeriksa tautan lokal dan checksum APK.
+4. Menyiapkan JDK 21 dan Android SDK, menjalankan `./gradlew assembleRelease`,
+   lalu mengunggah APK sebagai artifact workflow.
 
 Workflow berjalan pada push ke `main`, pull request, dan manual dispatch.
 
@@ -360,6 +292,9 @@ Materi edukasi disusun dengan acuan antara lain:
 - UU No. 1 Tahun 2026 tentang Penyesuaian Pidana
 - Peraturan Kejaksaan No. 15 Tahun 2020
 - UU tindak pidana korupsi, narkotika, lingkungan, perikanan, dan pencucian uang yang tercantum di dalam game
+- UUD 1945 Pasal 7A, 7B, dan 8; UU Pelindungan Data Pribadi; UU ITE; UU Pemilu;
+  UU Keimigrasian; UU Bantuan Timbal Balik dan Ekstradisi; UU Perjanjian
+  Internasional; Konvensi Wina 1961/1963; UNCLOS; dan UNCAC
 
 Tautan resmi tersedia di menu **Berkas → Referensi** pada game. Teks peraturan tetap milik negara dan tidak dilisensikan ulang oleh proyek ini.
 

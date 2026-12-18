@@ -42,7 +42,7 @@ naik, jabatan tetap.
    (Darto) dan Tas Sekolah Bagas (Om Jarot) tidak pernah tersambung ke jaringan
    mana pun. Pemain belajar bahwa tidak semua kejahatan adalah konspirasi.
 2. **Perkara yang ternyata tersambung.** Arisan Berkah (Mira dan Rio) memakai
-   rekening virtual **DanaKilat**. Dana desa Sukatani (Tono dan Seno) memakai
+   rekening virtual **DanaKilat**. Dana desa Sukamaju (Tono dan Seno) memakai
    **CV Tunas Mandiri** yang aktanya dibuat **Notaris Wibisono**. Pembakar gudang
    bukti adalah penagih utang DanaKilat. Dua perkara "kecil" bertemu di satu
    benang.
@@ -59,9 +59,15 @@ naik, jabatan tetap.
 6. **Endah Larasati.** Mentor pertama, Kajari Waringin, lalu Kajati. Gugur dalam
    bom mobil di Saga III. Saga VII membuka bahwa kematiannya direkayasa.
 7. **Bagas.** Remaja yang diperalat pamannya di Saga I. Jika protagonis
-   memperlakukannya sebagai anak korban eksploitasi, ia kembali di Saga VI
-   sebagai analis forensik digital. Jika tidak, ia kembali sebagai peretas yang
-   bekerja untuk lawan, dan masih bisa ditarik pulang.
+   memperlakukannya sebagai anak korban eksploitasi, ia kembali di Saga IV
+   sebagai analis forensik yang membongkar video palsu. Jika ia dituntut ke
+   LPKA, ia kembali sebagai peretas bertanda tangan "bgs16" yang membuat video
+   itu (Saga IV) atau menjual data di Saint Corvin (Saga VI), dan masih bisa
+   ditarik pulang.
+8. **Kael dan Meridian.** Direktur teknik smelter di Saga II yang kabur
+   sebelum ditangkap muncul lagi di Saga VI sebagai perwira intelijen di kapal
+   penyadap kabel. Meridian, pemegang saham smelter dan induk DanaKilat,
+   ternyata anak usaha Halcyon Meridian Group yang menggugat Indonesia.
 
 ## Ringkasan saga dan twist
 
@@ -69,10 +75,10 @@ naik, jabatan tetap.
 
 | Akta | Judul | Pelaku | Twist |
 | --- | --- | --- | --- |
-| 1 | Timbangan Pasar Kembang | Darto, mandor pasar | Pelapor pencurian adalah pelaku pengurangan takaran; Bu Mirah mengambil barang miliknya sendiri. |
+| 1 | Timbangan Pasar Kembang | Darto, mandor pasar | Pelapor pencurian adalah pelaku pengurangan takaran; Bu Sumirah mengambil barang miliknya sendiri. |
 | 2 | Tas Sekolah | Om Jarot | Kakak Bagas sendiri yang melapor; Bagas bukan pemakai, ia anak yang diperalat. |
 | 3 | Arisan Berkah | Mira Kartika, Rio Pradana | Pemengaruh yang tampak menipu adalah wajah; suaminya operator, uang lewat DanaKilat. |
-| 4 | Surat Merpati | Tono, Seno Pratama | Kepala desa yang ditahan tidak bersalah; pengadu anonim adalah pelaku. Amplop merpati pertama muncul. |
+| 4 | Surat Merpati | Tono Sutisna, Seno Hartanto | Kepala desa Harun yang ditahan tidak bersalah; sekdes memalsukan laporan dan adik iparnya memasok faktur. Surat merpati pertama datang dari pengirim tanpa nama di luar perkara, yang kurirnya dibayar sebuah yayasan di ibu kota. |
 | 5 | Api di Gudang Bukti | "Kobra", penagih utang | Pembakar gudang dibayar dari dua perkara berbeda: benang pertama antarpelaku. |
 
 ### Saga II · Akar Tunggang (Akta 6–9)
@@ -106,27 +112,27 @@ naik, jabatan tetap.
 
 | Akta | Judul | Pelaku | Twist |
 | --- | --- | --- | --- |
-| 18 | Merpati | Kirana Adiwangsa | Pengirim amplop adalah kepala staf Wakil Presiden. Semua kemenangan protagonis menyingkirkan saingan faksinya. |
-| 19 | Data Rakyat | Kilat Data | Data 80 juta peminjam dipakai untuk pemetaan pemilih dan pemerasan. |
-| 20 | Kursi Kosong | Faksi Wakil Presiden | Presiden sakit; laporan medis hendak dipalsukan untuk menyatakan "berhalangan tetap". |
-| 21 | Mahkota | Wakil Presiden Hartono Sasmita | Wapres pun tunduk pada dokumen bernama "Proyek Kanopi". |
+| 18 | Merpati | Kirana Adiwangsa, kepala staf Wakil Presiden | Pengirim amplop merpati membuka wajahnya: setiap kemenangan protagonis menyingkirkan saingan faksinya. Buku kurir mencatat sebelas jaksa lain yang juga "dibantu", salah satunya "E. Larasati". |
+| 19 | Data Rakyat | PT Kilat Data Nusantara | Data 80 juta peminjam DanaKilat diolah menjadi peta pemilih (Proyek Cermin) dan arsip pemerasan (Arsip Merah). Jaksa Agung Arief sendiri diperas dan mundur. |
+| 20 | Kursi Kosong | Faksi Wakil Presiden, Lukas Brenner | Surat keterangan medis ditulis sebelum Presiden diperiksa, dan infusnya diganti atas perintah "Pak Lukas". Kirana berbalik dan menyerahkan Nota Kesepahaman Kanopi. |
+| 21 | Mahkota | Wakil Presiden Hartono Sasmita, Lukas Brenner | Wapres menghadapi proses pemberhentian di DPR, MK, dan MPR; direktur Kanopi Advisory mencoba pulang dengan paspor diplomatik. Mahkota ternyata hanya "piring di meja yang lebih besar". |
 
 ### Saga VI · Kanopi (Akta 22–25)
 
 | Akta | Judul | Pelaku | Twist |
 | --- | --- | --- | --- |
-| 22 | Arbitrase Senyap | Halcyon Meridian Group | Gugatan arbitrase miliaran dolar untuk menghentikan penuntutan; satu arbiter punya hubungan tersembunyi. |
-| 23 | Kabel di Dasar Laut | Edmund Kael, intelijen Federasi Arvena | Direktur teknik smelter dari Saga II adalah perwira intelijen berkekebalan diplomatik. |
-| 24 | Dua Bendera | Arvena dan Sorin | Dua negara yang tampak bermusuhan diatur oleh meja yang sama. |
-| 25 | Dewan Bayangan | Dewan Kanopi | Tujuh kursi, satu bernama Penenun, dan suaranya sangat dikenal protagonis. |
+| 22 | Arbitrase Senyap | Halcyon Meridian Group | Gugatan arbitrase US$8,4 miliar untuk menghentikan penuntutan. Arbiter Adrian Wexley punya hubungan tersembunyi dengan penggugat; bukti suap bisa menggugurkan klaim. |
+| 23 | Kabel di Dasar Laut | Edmund Kael, perwira intelijen Federasi Arvena | Kapal riset *Aster Grey* menyadap kabel bawah laut. Buron dari Saga II ada di anjungannya, dan datanya dikirim ke dua tujuan yang dibayar Corvin Futures. |
+| 24 | Dua Bendera | Arvena dan Sorin | Dua negara yang saling mengancam memakai firma hukum yang sama. Tujuh dana perwalian di Saint Corvin; salah satunya, Weaver Trust, milik "E.L.". |
+| 25 | Dewan Bayangan | Dewan Kanopi, Dr. Ilse Varga | Otoritas Integritas Global dan mesin penilai LUMEN adalah wajah terhormat Kanopi. Kursi Asia Tenggara ditawarkan kepadamu, dan suara Penenun cocok 97% dengan Endah. |
 
 ### Saga VII · Benih (Akta 26–28)
 
 | Akta | Judul | Pelaku | Twist |
 | --- | --- | --- | --- |
-| 26 | Penenun | Endah Larasati | Mentor yang gugur masih hidup dan memimpin cabang Kanopi Asia Tenggara. |
-| 27 | Konvensi | Dr. Ilse Varga | Ketua komisi persiapan Otoritas Integritas Global adalah Ketua Dewan Kanopi. |
-| 28 | Akar dan Kanopi | Seluruh jaringan | Kanopi ingin mengakhiri korupsi dengan mengakhiri kedaulatan dan koreksi demokratis. |
+| 26 | Penenun | Endah Larasati | Makam Endah berisi orang lain: Sumarni, yang tewas di mobilnya. Endah hidup dengan paspor "Elena Laras" dan menduduki kursi Asia Tenggara Dewan Kanopi. |
+| 27 | Konvensi | Dr. Ilse Varga, Rizal Fahmi, Lukas Brenner | Pasal 9 Konvensi menempatkan LUMEN di atas pengadilan setiap negara, dan LUMEN memberi skor merah kepada Presiden. Endah bisa berbalik bila ponsel Sumarni ditemukan. |
+| 28 | Akar dan Kanopi | Seluruh jaringan | Penembak di balkon pleno, pemungutan suara Konvensi, dan pilihan terakhir: menolak atau menerima kewenangan tanpa batas. |
 
 ## Struktur cabang
 
@@ -140,15 +146,60 @@ naik, jabatan tetap.
   kepemimpinan, atau tingkat ancaman.
 - **Akhir saga**: di ujung setiap saga, pemain bisa berhenti dengan akhir saga
   yang ditentukan pilihannya, atau lanjut ke saga berikutnya.
+- **Jejak lintas saga**: flag dari saga awal mengubah bab dan epilog jauh di
+  depan. Contoh: perlakuan terhadap Bagas (Saga I) menentukan siapa yang
+  memeriksa video palsu (Saga IV) dan siapa yang kamu temui di Saint Corvin
+  (Saga VI); keselamatan Kirana (Saga V) dan ponsel Sumarni (Saga VII)
+  menentukan apakah Endah berbalik. Epilog akhir final memanggil kembali nasib
+  tokoh-tokoh dari Saga I sampai VII.
+
+Contoh cabang yang bergabung kembali dan bercabang lagi:
+
+| Cabang | Dibuka oleh | Kembali ke | Akibat |
+| --- | --- | --- | --- |
+| 4451 bgs16 | Bagas dituntut ke LPKA (Saga I) | 4403 | Bagas bisa kembali (`bagas_kembali`), mengubah cabang 6351. |
+| 5352 Rumah Aman | Ancaman ≥ 90 | 5305 | Kirana bisa selamat atau tewas; memengaruhi epilog final. |
+| 6451 Kalimat Kunci | Pilihan di 6403 | 6404 | Rekaman Dewan dan suara Penenun, pembuka Saga VII. |
+| 7351 Balkon Timur | Ancaman ≥ 95 | 7302 atau akhir | Pleno aman, protagonis terluka, atau gugur (akhir **Tumbang di Ujung**). |
 
 ## Statistik
 
 - **Integritas** (0–100): kejujuran dan kepatuhan prosedur.
 - **Kepemimpinan** (0–100): kemampuan menggerakkan tim dan lembaga.
 - **Ancaman** (0–100): seberapa besar lawan menganggapmu bahaya. Ancaman tinggi
-  membuka bab berbahaya dan sebagian akhir tragis.
+  membuka bab berbahaya (serangan rumah aman di Saga V pada ancaman ≥ 90,
+  balkon pleno di Saga VII pada ancaman ≥ 95) dan sebagian akhir tragis.
 - **Poin**: kualitas keputusan; peringkat akhir dihitung dari poin dibanding
   poin maksimum pada jalur yang benar-benar kamu lalui.
+
+## Peta akhir
+
+Total **53 akhir**: 27 akhir cepat, 18 akhir saga (tiga per saga I–VI), dan 8
+akhir final. Akhir saga dan final dipilih dari yang paling khusus ke yang
+paling umum; yang terakhir di setiap kelompok selalu tersedia.
+
+| Saga | Akhir cepat | Akhir saga (terbaik → cadangan) |
+| --- | --- | --- |
+| I | Jaksa Stempel, Amplop Pertama, Umpan Terakhir, Jalan Lintas, Jaksa Titipan | Akar yang Terbaca → Jaksa Kampung → Benang yang Terputus |
+| II | Wakaf Haji Darsa, Sungai yang Dibeli, Tahanan yang Lepas, Karangan Bunga | Akar Tunggang → Kajari Pesisir → Kota yang Tenang |
+| III | Debitur yang Dikorbankan, Tenda yang Kosong, Kambing Hitam, Bukit Pinus | Batang yang Kokoh → Kajati Nusa Karya → Batang yang Retak |
+| IV | Sahabat yang Dilindungi, Palu yang Dibeli, Wajah yang Runtuh | Dahan yang Teguh → Jaksa Agung Muda → Dahan yang Patah |
+| V | Sangkar Emas, Arsip Merah, Kudeta Selembar Kertas, Kekebalan yang Dilanggar | Mahkota di Bawah Hukum → Jaksa Agung → Mahkota yang Utuh |
+| VI | Damai yang Dibeli, Tawanan yang Ditukar, Bukti Curian, Kursi Ketujuh | Kanopi Tersingkap → Jaksa di Panggung Dunia → Kanopi yang Rapat |
+| VII | Murid Sang Penenun, Algoritma yang Berkuasa, Kanopi yang Berpindah | — |
+
+Akhir final (urutan pemeriksaan):
+
+1. **Tumbang di Ujung**: protagonis gugur di balkon pleno.
+2. **Penenun Baru**: menyimpan kunci Penenun untuk mengawasi semua orang.
+3. **Kursi yang Terlalu Tinggi**: menerima kewenangan khusus tanpa batas waktu.
+4. **Kedaulatan Tanpa Kawan**: menarik diri dari seluruh kerja sama antikorupsi.
+5. **Hukum yang Bisa Dikoreksi**: akhir terbaik; integritas ≥ 85, Konvensi
+   dikoreksi, Endah berbalik, kewenangan ditolak, dan minimal tiga jejak kunci.
+6. **Benih di Tangan Rakyat**: integritas ≥ 75, kewenangan ditolak, dan
+   Konvensi dikoreksi, ditunda, atau ditolak.
+7. **Akar yang Tumbuh Kembali**: integritas ≥ 76.
+8. **Kanopi Menaungi Dunia**: cadangan bila terlalu banyak celah.
 
 ## Dasar hukum yang dipakai
 
@@ -159,5 +210,9 @@ penundaan penuntutan bagi korporasi Pasal 328); UU 1/2026 tentang Penyesuaian
 Pidana; UU 31/1999 jo. UU 20/2001 tentang Tipikor; UU 8/2010 tentang TPPU;
 UU 11/2012 tentang SPPA; UU 35/2009 tentang Narkotika; UU 31/2014 tentang
 Perlindungan Saksi dan Korban; UU 32/2009 tentang PPLH; UU 27/2022 tentang
-Pelindungan Data Pribadi; UU 1/2006 tentang Bantuan Timbal Balik; UU 1/1979
-tentang Ekstradisi; UNCAC; Konvensi Wina 1961.
+Pelindungan Data Pribadi; UU ITE (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024);
+UU 7/2017 tentang Pemilu (Sentra Gakkumdu); UU 6/2011 tentang Keimigrasian;
+UU 1/2006 tentang Bantuan Timbal Balik; UU 1/1979 tentang Ekstradisi; UU 24/2000
+tentang Perjanjian Internasional; Perpres 13/2018 tentang pemilik manfaat;
+UUD 1945 Pasal 7A, 7B, dan 8 (pemberhentian dan penggantian Presiden/Wakil
+Presiden); Konvensi Wina 1961 dan 1963; UNCLOS (UU 17/1985); UNCAC.

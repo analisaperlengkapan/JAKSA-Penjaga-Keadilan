@@ -1,0 +1,201 @@
+# Format Naskah JAKSA
+
+Seluruh cerita visual novel ditulis di folder ini sebagai berkas teks biasa,
+lalu dikompilasi menjadi `js/vn-data.js` (`window.VN_DATA`) yang dibaca mesin
+`js/vn.js`. Jangan mengedit `js/vn-data.js` dengan tangan.
+
+```bash
+npm run build:story   # kompilasi story/*.txt -> js/vn-data.js
+npm run check:story   # validasi + simulasi ribuan permainan
+node scripts/build-story.mjs --check   # validasi saja, tanpa menulis
+```
+
+Berkas dibaca berurutan menurut nama (`00-meta.txt`, `10-saga1a.txt`, ...).
+Satu saga boleh dipecah ke beberapa berkas: konteks saga dan akta berlanjut ke
+berkas berikutnya.
+
+Rancangan alur, tokoh, dan twist ada di [`docs/STORY.md`](../docs/STORY.md).
+
+## Aturan isi
+
+- Semua tokoh, perusahaan, negara asing, dan organisasi adalah **fiksi**.
+  Lembaga negara Indonesia boleh disebut sebagai institusi, tidak sebagai orang
+  nyata.
+- Setiap pilihan wajib punya akibat (`>`) dan penjelasan hukum (`!`). Penjelasan
+  merujuk aturan yang berlaku, antara lain UU 20/2025 (KUHAP), UU 1/2023
+  (KUHP), dan UU 1/2026 (Penyesuaian Pidana).
+- Pilihan terbaik bernilai 10 poin, pilihan cukup 4–7, pilihan buruk 0–3.
+
+## Baris umum
+
+| Bentuk | Arti |
+| --- | --- |
+| `// teks` | Komentar, diabaikan. |
+| `META kunci: nilai` | Metadata game: `title`, `subtitle`, `tagline`, `intro`, `disclaimer`, `creator`, `defaultname`, `closing`. |
+| `@@RANK 0.9 \| Nama \| Keterangan` | Peringkat akhir menurut persentase poin (0..1). |
+
+## Blok
+
+Blok dibuka dengan nama blok dan ditutup dengan `@@END`. Kolom dipisah `|`.
+
+```text
+@@CAST
+kunci | Nama Lengkap | Inisial | Jabatan · Satuan | Label singkat | #warna | tampilan | Perkenalan satu kalimat.
+@@END
+```
+
+Token **tampilan** potret (boleh lebih dari satu, dipisah spasi): `hijab`,
+`glasses`, `short`, `long`, `bun`, `grey`, `bald`, `mustache`, `beard`, `cap`,
+`peci`, `suit`, `police`, `child`, `shadow`, `blond`, `pale`.
+
+| Blok | Isi per baris |
+| --- | --- |
+| `@@CAST` | Tokoh (8 kolom, lihat di atas). |
+| `@@GLOSS` | `istilah \| definisi` untuk glosarium. |
+| `@@REF` | `sumber \| judul \| catatan` untuk rujukan hukum. |
+| `@@CALLBACKS` | Beat yang ditambahkan ke epilog setiap akhir saga dan akhir final, misalnya `bagas [?final_tiba ?bagas_pulih]: ...`. Beri syarat `?final_tiba` agar hanya tampil di akhir final. |
+
+## Bukti dan pohon perkara
+
+```text
+@@CLUE b_buku_kas | Buku kas desa | Catatan tulisan tangan sekdes yang tidak cocok dengan laporan resmi.
+@@NODE tono | Tono Sutisna | 1 | Sekdes, pemalsu laporan | ?b_buku_kas|b_ttd_tempel
+@@LINK seno | tono | Adik ipar; faktur dibuat di kantor desa | ?b_invoice_tunas
+```
+
+- `@@CLUE id | nama | deskripsi`: bukti yang muncul di tab **Bukti** saat flag
+  `id` diperoleh.
+- `@@NODE id | nama | tingkat | peran | syarat`: simpul di tab **Pohon
+  Perkara**. Tingkat 1 = akar serabut sampai 7 = kanopi.
+- `@@LINK dari | ke | label | syarat`: garis antarsimpul. Kedua ujung harus
+  berupa `@@NODE`.
+
+## Saga, akta, dan bab
+
+```text
+@@SAGA 5 | Mahkota | Ekstrem | Jakarta, pusat kekuasaan. ...
+@start 5101
+@stats I=76 L=78 T=60
+@flags b_akta_berkah bagas_pulih ...
+
+@@ACT 18 | Merpati | Perempuan yang memilihkan musuh untukmu | Wakil Jaksa Agung · Jaksa Utama · Kejaksaan Agung
+@summary Pengirim amplop merpati membuka wajahnya.
+@promote Presiden mengangkatmu sebagai Wakil Jaksa Agung atas usul Jaksa Agung.
+```
+
+- `@@SAGA n | judul | tingkat | ringkasan`, lalu `@start` (bab pertama),
+  `@stats` (integritas, kepemimpinan, ancaman awal bila saga dimulai dari menu),
+  dan `@flags` (jejak kanonik saga sebelumnya untuk pemain yang memulai dari
+  tengah).
+- `@@ACT n | judul | motif | jabatan · pangkat · satuan`, lalu opsional
+  `@summary`, `@promote`, `@difficulty`.
+
+### Penomoran bab
+
+`id = saga × 1000 + akta-dalam-saga × 100 + urutan`. Urutan 01–49 untuk bab
+utama, 51–99 untuk cabang. Contoh: `5302` adalah bab utama kedua akta ketiga
+Saga V; `5351` adalah cabang pertama akta itu.
+
+### Bab
+
+```text
+=== 5302 | Infus yang Tertukar
+@place RSPAD · Ruang VVIP
+@time Tahun 12 · 02.10
+@bg hospital
+@focus Perintangan penyidikan; pembuktian ilmiah
+@note Catatan berkas yang tampil di tab Berkas.
+@puzzle Teka-teki yang tampil di kartu bab.
+@echelon Jabatan khusus untuk bab ini (menimpa jabatan akta)
+@branch 5302            // hanya untuk bab cabang: bab asal
+@route T>=90 -> 5352    // rute bersyarat, diperiksa berurutan
+@next 5303              // bab berikutnya (bawaan: bab utama berikutnya)
+@end arsip_merah        // atau langsung ke ending
+```
+
+Nilai `@bg`: `office`, `archive`, `market`, `court`, `night`, `village`,
+`school`, `harbor`, `smelter`, `hq`, `palace`, `crisis`, `summit`, `server`,
+`sea`, `detention`, `hospital`, `road`, `foreign`, `agung`.
+
+### Beat
+
+```text
+narrator: Teks narasi.
+you: Ucapan protagonis (nama pemain).
+maya [?b_server_kilat !maya_cuti]: Beat yang hanya tampil bila syarat terpenuhi.
+```
+
+Semua beat harus ditulis **sebelum** keputusan pertama di bab itu.
+
+### Keputusan
+
+```text
+? Apa langkahmu?
+* [10 i+2 l+1 ?b_infus +infus_disita ->5351] Label pilihan.
+> Akibat yang dibaca pemain.
+! Penjelasan hukum: mengapa pilihan ini tepat atau keliru.
+* [3 i-4 END:kudeta_kertas] Pilihan lain.
+> ...
+! ...
+```
+
+Satu bab boleh memiliki beberapa keputusan berurutan. Setiap keputusan butuh
+minimal dua opsi dan minimal satu opsi tanpa syarat.
+
+Token opsi:
+
+| Token | Arti |
+| --- | --- |
+| `10` | Poin. |
+| `i+2`, `l-1`, `t+5` | Ubah integritas, kepemimpinan, ancaman (dibatasi 0–100). |
+| `+flag` | Beri flag. |
+| `?flag`, `?a\|b`, `!flag` | Syarat: punya flag, punya salah satu, tidak punya. |
+| `I>=80`, `L<50`, `T>=90`, `P>=0.8` | Syarat statistik; `P` adalah persentase poin (0..1). |
+| `#3:a,b,c,d` | Syarat: minimal 3 dari daftar flag. |
+| `->5351` | Pindah ke bab. |
+| `END:id` | Langsung ke ending cepat. |
+| `FIN:pool` | Pilih ending pertama yang cocok dari pool (`s5`, `final`, ...). |
+| `syarat&syarat->target` | Rute bersyarat pada opsi. |
+
+Opsi yang terkunci hanya karena kurang bukti tetap ditampilkan sebagai petunjuk.
+
+## Ending
+
+```text
+@@ENDING s5_mahkota_hukum | Mahkota di Bawah Hukum | saga:s5 | I>=80 ?mk_bukti_kuat #3:a,b,c,d
+Deskripsi ending (boleh beberapa baris).
+epi narrator: Beat epilog.
+epi citra [?citra_dilindungi]: Beat epilog bersyarat.
+```
+
+Jenis ending:
+
+- `early`: akhir cepat, dicapai lewat `END:id` atau `@end id`.
+- `saga:pool`: akhir saga; dipilih lewat `FIN:pool` saat pemain berhenti di
+  ujung saga.
+- `final:pool`: akhir final game.
+
+Mesin memilih ending **pertama** di pool yang syaratnya cocok, jadi urutkan
+dari yang paling khusus ke yang paling umum. Ending terakhir di setiap pool
+wajib tanpa syarat. Saat ending dimulai, mesin memberi flag `end_<id>`.
+
+## Pemeriksaan otomatis
+
+Compiler **menolak** naskah bila ada:
+
+- id bab, tokoh, bukti, atau ending ganda; nomor saga/akta tidak berurutan;
+- target bab, ending, atau pool yang tidak ada; tokoh beat yang tidak dikenal;
+- bab tanpa `@place`, `@time`, `@focus`, `@note`, beat, atau keputusan;
+  bab buntu tanpa bab berikut, ending, atau rute;
+- keputusan dengan kurang dari dua opsi atau tanpa opsi tanpa syarat;
+- opsi tanpa `>` atau `!`; beat setelah keputusan; `@bg` yang tidak dikenal;
+- flag yang dipakai sebagai syarat tetapi tidak pernah diberikan.
+
+Compiler **memperingatkan** bila ada bab atau ending yang tidak terjangkau,
+bukti yang tidak pernah diberikan, atau pool ending yang ending terakhirnya
+masih bersyarat. Naskah yang dirilis sebaiknya tanpa peringatan.
+
+`scripts/check-story.mjs` lalu menyimulasikan permainan dengan strategi
+terbaik, terburuk, acak, campuran, bertahan, dan integritas rendah. Pemeriksaan
+gagal bila ada jalan buntu, data basi, atau ending cepat yang tidak tercapai.
+Bab atau ending saga/final yang tidak tercapai dilaporkan sebagai peringatan.

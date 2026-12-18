@@ -13,7 +13,8 @@ Sertakan:
 
 ## Mengusulkan cerita atau koreksi hukum
 
-- Jelaskan bab/adegan yang ingin diubah.
+- Jelaskan bab/adegan yang ingin diubah, sebutkan nomor babnya (misalnya
+  `5302`) bila ada.
 - Cantumkan dasar hukum atau sumber resmi bila koreksi menyangkut materi hukum.
 - Ingat bahwa seluruh nama, tempat, dan peristiwa dalam cerita adalah fiksi.
 
@@ -24,10 +25,14 @@ Sertakan:
    ```bash
    ./scripts/serve.sh 8000
    ```
-3. Lakukan perubahan pada HTML/CSS/JS di root. Tidak ada proses build web.
-4. Periksa sintaks JavaScript:
+3. Lakukan perubahan pada HTML/CSS/JS di root. Cerita ditulis di `story/*.txt`
+   (format: `story/README.md`); jangan mengedit `js/vn-data.js` langsung.
+4. Kompilasi dan periksa:
    ```bash
+   npm run build:story
+   npm run check:story
    for f in js/*.js; do node --check "$f"; done
+   python3 scripts/check_links.py
    ```
 5. Untuk perubahan Android:
    ```bash
@@ -39,9 +44,12 @@ Sertakan:
 ## Gaya penulisan
 
 - Gunakan bahasa Indonesia yang jelas dan konsisten.
-- Pertahankan nada cerita yang sudah ada: tenang, reflektif, dan tidak sensasional.
+- Jaga nada cerita: menegangkan tetapi tidak sensasional, dan prosedurnya
+  akurat menurut peraturan yang berlaku.
+- Jangan memakai nama orang, perusahaan, atau negara nyata untuk tokoh fiksi.
 - Jangan menambahkan dependensi eksternal tanpa diskusi terlebih dahulu.
-- Jangan meng-commit build output, keystore, atau berkas rahasia.
+- Jangan meng-commit build output (kecuali `js/vn-data.js` hasil
+  `npm run build:story`), keystore, atau berkas rahasia.
 
 ## Lisensi kontribusi
 
