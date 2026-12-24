@@ -12,7 +12,7 @@ dewan bayangan internasional yang ingin menanam tatanan dunia baru.
 > adalah fiksi untuk edukasi. Game ini bukan produk resmi dan tidak berafiliasi
 > dengan Kejaksaan RI.
 
-## Ringkasan (versi 12.1.0)
+## Ringkasan (versi 12.2.0)
 
 - **7 saga**, **32 akta**, **217 bab** (165 bab utama dan 52 cabang)
 - **17 jenjang jabatan**, dari calon jaksa sampai Jaksa Agung, dengan mutasi
@@ -24,6 +24,8 @@ dewan bayangan internasional yang ingin menanam tatanan dunia baru.
 - **73 akhir**: 44 akhir cepat, 20 akhir saga, dan 9 akhir final
 - **143 bukti**, **108 tokoh**, **81 istilah** glosarium, **34 rujukan** hukum
 - Sekitar **79 ribu kata** naskah, ditulis dalam format teks di `story/`
+- **Ilustrasi realistis** satu layar penuh: potret semua tokoh, 72 latar lokasi,
+  dan 81 foto barang bukti
 - Mode **visual novel** dan **mode klasik** berbasis kuis
 - Versi web, **APK Android offline**, dan **aplikasi desktop Windows portable**
 
@@ -134,6 +136,9 @@ akhir final. Rancangan lengkap ada di [`docs/STORY.md`](docs/STORY.md).
 - **Profil pemain lokal**: beberapa orang dapat memakai perangkat yang sama
   dengan progres masing-masing.
 - Mode klasik berisi bank soal, glosarium, dan referensi peraturan.
+- Tampilan sinematik satu layar penuh: tokoh berhadapan di depan foto lokasi,
+  suasana mengikuti jam kejadian, dan protagonis menua seiring kariernya.
+- Barang bukti tampil sebagai foto di hasil keputusan dan di Papan Bukti.
 - Seluruh aset dimuat lokal; tidak membutuhkan CDN atau koneksi internet.
 
 ## Tangkapan layar
@@ -175,9 +180,9 @@ APK yang saat ini tersimpan di repositori:
 - Minimum Android: **6.0 (API 23)**
 - SHA-256: lihat [`download/JAKSA-Penjaga-Keadilan-v11.0.4.apk.sha256`](download/JAKSA-Penjaga-Keadilan-v11.0.4.apk.sha256)
 
-Versi kode saat ini adalah **12.1.0** (`versionCode 56`). Build ulang APK dengan
+Versi kode saat ini adalah **12.2.0** (`versionCode 57`). Build ulang APK dengan
 `./scripts/build-apk.sh` (lihat **Build APK**) agar paket berisi cerita baru;
-workflow CI juga menghasilkan APK 12.1.0 sebagai artifact.
+workflow CI juga menghasilkan APK 12.2.0 sebagai artifact.
 
 APK saat ini ditandatangani dengan sertifikat debug untuk pengujian. Untuk distribusi publik, gunakan keystore rilis sendiri (lihat bagian **Build APK**).
 
@@ -193,7 +198,7 @@ npm run build:windows
 Hasil build:
 
 ```text
-download/JAKSA-Penjaga-Keadilan-v12.1.0-windows-x64.zip
+download/JAKSA-Penjaga-Keadilan-v12.2.0-windows-x64.zip
 ```
 
 Ekstrak ZIP, lalu jalankan `JAKSA-Penjaga-Keadilan.exe`. Progres permainan disimpan di `localStorage` Electron, dipisahkan per profil pemain. Tautan peraturan eksternal dibuka di browser default.
@@ -212,8 +217,14 @@ Arsip Windows berukuran besar sehingga tidak di-commit ke Git. Build memerlukan 
 ├── styles.css                 # Gaya mode klasik
 ├── unslop.css                 # Lapisan gaya tambahan
 ├── profile.css                # Gaya tombol dan dialog profil pemain
+├── fonts/                     # Plus Jakarta Sans dan Marcellus (OFL 1.1)
+├── img/
+│   ├── tokoh/                 # Potret tokoh; kecil/ untuk daftar dan pohon
+│   ├── latar/                 # Latar lokasi
+│   └── bukti/                 # Foto barang bukti
 ├── js/
 │   ├── vn.js                  # Mesin visual novel, save/load, audio
+│   ├── vn-media.js            # Peta gambar: tempat, tokoh, dan bukti
 │   ├── profile.js             # Profil pemain dan namespace progres lokal
 │   ├── vn-data.js             # Data cerita hasil kompilasi (jangan diedit)
 │   ├── game.js                # Mesin mode klasik
@@ -236,6 +247,7 @@ Arsip Windows berukuran besar sehingga tidak di-commit ke Git. Build memerlukan 
 │   ├── serve.sh               # Server statis lokal
 │   ├── build-story.mjs        # Compiler story/*.txt -> js/vn-data.js
 │   ├── check-story.mjs        # Validasi struktur + simulasi permainan
+│   ├── check-media.mjs        # Setiap bab, tokoh, dan bukti punya gambar
 │   ├── check_links.py         # Pemeriksaan tautan lokal dan checksum APK
 │   ├── build-apk.sh           # Build + salin APK + checksum
 │   └── build-windows.sh       # Build ZIP portable Windows
@@ -283,6 +295,7 @@ Naskah ditulis di `story/*.txt` dengan format yang dijelaskan di
 ```bash
 npm run build:story   # story/*.txt -> js/vn-data.js
 npm run check:story   # validasi + simulasi permainan
+npm run check:media   # setiap bab, tokoh, dan bukti punya gambar
 ```
 
 `check:story` memastikan `js/vn-data.js` tidak basi, memeriksa struktur
@@ -290,7 +303,7 @@ npm run check:story   # validasi + simulasi permainan
 ribuan permainan dengan strategi terbaik, terburuk, acak, campuran, bertahan,
 dan integritas rendah. Pemeriksaan ini juga menghitung ulang jawaban setiap
 teka-teki langsung dari tabelnya (`scripts/check-puzzles.mjs`) dan menjaga agar
-jawaban terbaik tidak bisa ditebak dari panjang teksnya. Pada versi 12.1.0
+jawaban terbaik tidak bisa ditebak dari panjang teksnya. Pada versi 12.2.0
 seluruh 217 bab dan 73 akhir dapat dicapai, dan jalur terbaik dari Saga I sampai
 akhir final bernilai 2699/2699 poin.
 

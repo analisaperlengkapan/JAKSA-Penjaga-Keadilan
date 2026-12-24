@@ -21,6 +21,10 @@ Teks lengkap lisensi: <https://creativecommons.org/licenses/by-nc-sa/4.0/legalco
   **Apache License 2.0**; lihat [`LICENSE`](LICENSE) dan [`NOTICE`](NOTICE).
 - **Teks peraturan, putusan, dan dokumen hukum** yang dirujuk tetap milik
   penerbit resmi masing-masing dan tidak dilisensikan ulang oleh proyek ini.
+- **Gambar di `img/`** dibuat dengan bantuan AI (Stable Diffusion XL Base 1.0).
+  Semua wajah adalah hasil sintesis; kemiripan dengan orang nyata tidak
+  disengaja. Batasan penggunaan lisensi model tetap berlaku.
+- **Font di `fonts/`** memakai SIL Open Font License 1.1.
 - Nama dan lambang institusi negara tidak diklaim sebagai milik proyek.
 
 ## Atribusi yang disarankan

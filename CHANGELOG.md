@@ -2,6 +2,49 @@
 
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/).
 
+## [12.2.0] - 2026-12-24
+
+Seluruh ilustrasi diganti dengan gambar realistis, dan tampilan visual novel
+dirombak menjadi satu layar penuh. Cerita, keputusan, dan simpanan tidak
+berubah.
+
+### Gambar
+
+- **Potret realistis** untuk semua tokoh, menggantikan ilustrasi vektor.
+  Protagonis menua dalam tiga tahap sepanjang kariernya, dan Bagas tampil lebih
+  dewasa saat kembali di saga terakhir.
+- **72 latar lokasi realistis**: pasar subuh, ruang arsip, pengadilan, smelter,
+  pelabuhan, laut malam, istana, sampai ruang pleno konvensi. Latar dipilih dari
+  tempat dan jam kejadian di setiap bab.
+- **81 foto barang bukti** untuk 143 bukti, tampil di hasil keputusan dan di
+  Papan Bukti.
+- Gambar dibuat dengan bantuan AI. Semua wajah adalah hasil sintesis dan tidak
+  menggambarkan orang nyata (lihat `NOTICE` dan `CONTENT-LICENSE.md`).
+
+### Tampilan
+
+- **Panggung satu layar penuh**: dua tokoh berhadapan di depan latar, yang
+  sedang bicara disorot, dan teks berada di kotak dialog di bawah.
+- **Layar judul** baru dengan gambar kunci, tokoh utama, dan tujuh saga yang
+  bisa diklik.
+- **Kartu bab** berbentuk map perkara dengan foto lokasi.
+- **Papan Bukti** bergaya papan gabus, **Tokoh** dan **Pohon Perkara** memakai
+  wajah, dan **layar akhir** memakai latar yang mengikuti nasib protagonis.
+- Font Plus Jakarta Sans dan Marcellus ikut dalam repositori sehingga tampilan
+  sama di semua perangkat dan tetap berjalan tanpa internet.
+- Menu cepat di bawah layar berisi ikon; di ponsel, Glosarium tetap ada di dalam
+  jendela Berkas dan Simpan ada di menu Jeda.
+- Suara bisa dimatikan dari menu Jeda.
+
+### Teknis
+
+- `js/vn-media.js` memetakan tempat, tokoh, dan bukti ke berkas gambar.
+- `scripts/check-media.mjs` (`npm run check:media`) memastikan setiap bab, tokoh,
+  dan bukti punya gambar; pemeriksaan ini juga berjalan di CI.
+- Paket Android dan Windows ikut menyertakan `img/` dan `fonts/`; aplikasi
+  Android kini mengenali berkas WebP.
+- Versi menjadi **12.2.0** (`versionCode 57`).
+
 ## [12.1.0] - 2026-12-24
 
 Teka-teki yang benar-benar dipecahkan, satu provinsi baru, dan pilihan yang

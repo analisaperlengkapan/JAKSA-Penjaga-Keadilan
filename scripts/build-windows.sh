@@ -48,6 +48,7 @@ for file in index.html classic.html vn.html styles.css vn.css unslop.css profile
   cp "$ROOT/$file" "$APP_DIR/$file"
 done
 cp "$ROOT"/js/*.js "$APP_DIR/js/"
+cp -R "$ROOT/img" "$ROOT/fonts" "$APP_DIR/"
 
 node "$PACKAGER" "$APP_DIR" "JAKSA-Penjaga-Keadilan" \
   --platform=win32 \

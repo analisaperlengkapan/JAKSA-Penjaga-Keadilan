@@ -10,15 +10,15 @@ story/*.txt ──(scripts/build-story.mjs)──► js/vn-data.js ──► js/
 ```
 
 - `index.html` memuat `vn.css`, `profile.css`, `js/audio.js`, `js/profile.js`,
-  `js/vn-data.js`, dan `js/vn.js`. Parameter `?v=` pada aset dinaikkan setiap
+  `js/vn-data.js`, `js/vn-media.js`, dan `js/vn.js`. Parameter `?v=` pada aset dinaikkan setiap
   rilis agar cache browser dan WebView tidak memakai berkas lama.
 - `classic.html` memuat `styles.css`, `unslop.css`, `profile.css`,
   `js/profile.js`, `js/color_arcs.js`, `js/data.js`, dan `js/game.js`.
 - `vn.html` hanya mengalihkan ke `index.html`.
 - `download.html` adalah halaman unduhan mandiri dengan CSS inline.
 
-Tidak ada framework, bundler, CDN, atau font eksternal. Semua aset dimuat dari
-repositori yang sama sehingga game berjalan penuh tanpa internet.
+Tidak ada framework, bundler, atau CDN. Font (`fonts/`) dan gambar (`img/`)
+ikut di repositori. Semua aset dimuat dari repositori yang sama sehingga game berjalan penuh tanpa internet.
 
 ## Naskah dan compiler
 
@@ -89,7 +89,26 @@ menangani:
 
 `document.body.dataset.phase` selalu mencerminkan fase saat ini (`chapter`,
 `dialogue`, `choice`, `outcome`, `epilogue`, `ending`) sehingga CSS dapat
-menyesuaikan tata letak per fase.
+menyesuaikan tata letak per fase. `dataset.time` (`day`/`night`) mengatur
+suasana dan `dataset.speaker` menandai siapa yang sedang bicara.
+
+### Gambar
+
+`js/vn-media.js` (`window.VN_MEDIA`) adalah satu-satunya tempat yang tahu nama
+berkas gambar:
+
+- `scene(bg, place, time)` memilih latar dari nama tempat dan jam kejadian,
+  dengan cadangan per `@bg`;
+- `face(key, act)` memilih potret, termasuk varian usia (`you`, `you-2`,
+  `you-3`, `bagas-2`);
+- `clue(id)` memilih foto bukti; satu foto boleh dipakai beberapa bukti;
+- `NODE_FACE` menghubungkan simpul pohon perkara dengan tokoh.
+
+Ukuran baku: potret 640×800 dengan wajah selebar kira-kira 205 piksel di posisi
+yang sama (supaya tokoh sejajar di panggung), kepala kecil 256×256, latar
+1216×704, dan foto bukti 560×420, semuanya WebP. Gambar bab berikutnya dimuat
+lebih dulu supaya pergantian adegan tidak berkedip. Jalankan
+`node scripts/check-media.mjs --peta` untuk melihat latar setiap bab.
 
 ### Urutan keluar bab
 

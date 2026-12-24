@@ -1,4 +1,4 @@
-/* Mesin visual novel JAKSA v12. Tanpa framework, tanpa aset eksternal.
+/* Mesin visual novel JAKSA v12. Tanpa framework; semua aset ada di repo ini.
  * Data cerita: window.VN_DATA (dihasilkan scripts/build-story.mjs dari story/*.txt).
  * Ditulis dalam ES5 agar tetap berjalan di WebView Android lama. */
 (function () {
@@ -254,236 +254,27 @@
   }
 
   /* ------------------------------------------------------------------ *
-   * Ilustrasi adegan (SVG prosedural)
+   * Gambar: latar, potret, dan foto bukti (peta di js/vn-media.js)
    * ------------------------------------------------------------------ */
-  var SCENES = {
-    office: { sky: ['#2b3340', '#161a22'], art: function () {
-      return blinds(60, 40, 200, 150) + '<rect x="0" y="250" width="800" height="110" fill="#11141a"/>' +
-        '<rect x="480" y="150" width="70" height="110" fill="#1a1f28"/><rect x="560" y="120" width="70" height="140" fill="#1d232d"/>' +
-        '<rect x="300" y="215" width="260" height="14" fill="#2a2f39"/><rect x="320" y="229" width="10" height="40" fill="#20242c"/><rect x="530" y="229" width="10" height="40" fill="#20242c"/>' +
-        '<path d="M360 215l20-40h6l-10 40z" fill="#3a3f49"/><circle cx="386" cy="172" r="10" fill="#f1d08a" opacity=".55"/>' +
-        '<rect x="420" y="196" width="60" height="19" fill="#d9c9a3" opacity=".7"/><rect x="426" y="190" width="54" height="6" fill="#bfae86" opacity=".7"/>';
-    } },
-    archive: { sky: ['#2c2a24', '#15140f'], art: function () {
-      var s = '';
-      for (var x = 20; x < 800; x += 130) {
-        s += '<rect x="' + x + '" y="40" width="110" height="260" fill="#1c1a15" stroke="#3b362a"/>';
-        for (var y = 60; y < 290; y += 46) for (var k = 0; k < 9; k += 1) {
-          s += '<rect x="' + (x + 8 + k * 11) + '" y="' + y + '" width="9" height="36" fill="' + (k % 3 ? '#8a7650' : '#a8895a') + '" opacity=".55"/>';
-        }
-      }
-      return s + '<rect x="0" y="300" width="800" height="60" fill="#100f0b"/>';
-    } },
-    market: { sky: ['#3d3226', '#1a140e'], art: function () {
-      var s = '';
-      var cols = ['#9c4a3a', '#3f6e5a', '#a8833d', '#4b5f8a'];
-      for (var i = 0; i < 6; i += 1) {
-        var x = i * 140 - 20;
-        s += '<path d="M' + x + ' 150h130l-14 40H' + (x + 14) + 'z" fill="' + cols[i % 4] + '" opacity=".75"/>' +
-          '<rect x="' + (x + 14) + '" y="190" width="4" height="90" fill="#2a2119"/><rect x="' + (x + 112) + '" y="190" width="4" height="90" fill="#2a2119"/>' +
-          '<rect x="' + (x + 10) + '" y="240" width="110" height="40" fill="#2d241a"/>' +
-          '<circle cx="' + (x + 40) + '" cy="236" r="9" fill="#b5462e" opacity=".8"/><circle cx="' + (x + 60) + '" cy="236" r="9" fill="#6c8a3a" opacity=".8"/><circle cx="' + (x + 80) + '" cy="236" r="9" fill="#c9952e" opacity=".8"/>';
-      }
-      return s + '<rect x="0" y="280" width="800" height="80" fill="#15110c"/>' +
-        '<circle cx="180" cy="120" r="5" fill="#f3cf7a"/><circle cx="420" cy="118" r="5" fill="#f3cf7a"/><circle cx="660" cy="122" r="5" fill="#f3cf7a"/>';
-    } },
-    court: { sky: ['#232838', '#10131b'], art: function () {
-      return '<circle cx="400" cy="90" r="44" fill="none" stroke="#c9a24a" stroke-width="3" opacity=".6"/>' +
-        '<path d="M400 60v50M376 78h48M380 78l-10 18h20zM420 78l-10 18h20z" stroke="#c9a24a" stroke-width="2" fill="none" opacity=".7"/>' +
-        '<rect x="180" y="170" width="440" height="80" fill="#2b2219"/><rect x="170" y="160" width="460" height="14" fill="#3a2d20"/>' +
-        '<rect x="230" y="130" width="40" height="40" fill="#2a2a33"/><rect x="380" y="122" width="40" height="48" fill="#2a2a33"/><rect x="530" y="130" width="40" height="40" fill="#2a2a33"/>' +
-        '<rect x="0" y="250" width="800" height="110" fill="#14110d"/><rect x="60" y="280" width="200" height="30" fill="#241c14"/><rect x="540" y="280" width="200" height="30" fill="#241c14"/>';
-    } },
-    night: { sky: ['#14203a', '#070a12'], art: function () {
-      return '<circle cx="640" cy="70" r="26" fill="#e8e2c6" opacity=".8"/>' + skyline('#0d121d', 200) + skyline('#0a0e16', 240, 1) +
-        '<rect x="0" y="300" width="800" height="60" fill="#06080c"/><rect x="120" y="190" width="4" height="110" fill="#1b2130"/><circle cx="122" cy="186" r="8" fill="#f3d58a" opacity=".7"/>';
-    } },
-    village: { sky: ['#3f5a5a', '#1b2524'], art: function () {
-      return '<path d="M0 210q200-80 400-10t400-20v180H0z" fill="#22362c"/><path d="M0 250q200-40 400 0t400-10v120H0z" fill="#2c4636"/>' +
-        '<path d="M0 290h800M0 310h800M0 330h800" stroke="#3d5a44" stroke-width="2"/>' +
-        '<path d="M520 230l40-34 40 34z" fill="#3b2b1d"/><rect x="528" y="230" width="64" height="34" fill="#4a3725"/>' +
-        '<path d="M160 260c0-60 6-110 10-130M170 130c-30 4-46 18-54 30M170 130c26 0 42 14 50 26M170 130c-8-20-24-26-40-26M170 130c12-16 30-20 44-14" stroke="#1f3024" stroke-width="5" fill="none"/>';
-    } },
-    school: { sky: ['#4a5a6a', '#1e252c'], art: function () {
-      return '<rect x="160" y="150" width="480" height="120" fill="#cfc7b2" opacity=".18"/><path d="M140 150l260-60 260 60z" fill="#7a3b2e" opacity=".6"/>' +
-        '<rect x="200" y="180" width="60" height="50" fill="#1b2128"/><rect x="300" y="180" width="60" height="50" fill="#1b2128"/><rect x="440" y="180" width="60" height="50" fill="#1b2128"/><rect x="540" y="180" width="60" height="50" fill="#1b2128"/>' +
-        '<rect x="380" y="200" width="40" height="70" fill="#2b2016"/><rect x="700" y="70" width="4" height="200" fill="#c9c2b0" opacity=".5"/><rect x="704" y="72" width="40" height="13" fill="#b33a2e"/><rect x="704" y="85" width="40" height="13" fill="#e9e4d6"/>' +
-        '<rect x="0" y="270" width="800" height="90" fill="#1d2420"/>';
-    } },
-    harbor: { sky: ['#2c4258', '#101a24'], art: function () {
-      return '<rect x="0" y="220" width="800" height="140" fill="#0f2233"/>' + waves(240) + waves(280) +
-        '<path d="M80 230h160l-20 30H100z" fill="#1d2a33"/><rect x="150" y="170" width="4" height="60" fill="#1d2a33"/><path d="M154 172l40 40h-40z" fill="#c9b892" opacity=".45"/>' +
-        '<path d="M460 236h220l-24 34H484z" fill="#1a252e"/><rect x="520" y="200" width="80" height="36" fill="#22303a"/>' +
-        '<path d="M650 40v180M650 50h110M740 50v40" stroke="#2a3a48" stroke-width="7" fill="none"/>';
-    } },
-    smelter: { sky: ['#4a2a22', '#1a0f0c'], art: function () {
-      return '<rect x="120" y="70" width="34" height="170" fill="#211915"/><rect x="200" y="40" width="40" height="200" fill="#1d1612"/><rect x="290" y="90" width="30" height="150" fill="#241b16"/>' +
-        '<path d="M137 70c-10-30 20-40 10-70M220 40c-14-30 24-36 8-70M305 90c-12-26 18-36 6-60" stroke="#6a4c42" stroke-width="16" fill="none" opacity=".45" stroke-linecap="round"/>' +
-        '<rect x="80" y="200" width="360" height="60" fill="#1c1411"/>' +
-        '<path d="M0 300q200-30 400 0t400 0v60H0z" fill="#8a2a1e" opacity=".75"/><path d="M0 320q200-20 400 0t400 0" stroke="#b5432c" stroke-width="3" fill="none"/>' +
-        '<path d="M500 260l60-40 80 30 90-20 70 30v60H500z" fill="#2a1a14"/>';
-    } },
-    hq: { sky: ['#30261e', '#130f0b'], art: function () {
-      var cols = '';
-      for (var i = 0; i < 9; i += 1) cols += '<rect x="' + (230 + i * 40) + '" y="140" width="14" height="120" fill="#cbb991" opacity=".35"/>';
-      return '<ellipse cx="400" cy="140" rx="200" ry="26" fill="#4a3d2c"/><path d="M200 140v120h400V140" fill="#2a2219"/>' + cols +
-        '<ellipse cx="400" cy="120" rx="150" ry="40" fill="#3a3024"/><path d="M290 110q110-70 220 0" fill="#463a2a"/>' +
-        '<rect x="0" y="260" width="800" height="100" fill="#120e0a"/><rect x="380" y="200" width="40" height="60" fill="#151109"/>';
-    } },
-    palace: { sky: ['#e2d6b8', '#2b2a26'], art: function () {
-      var cols = '';
-      for (var i = 0; i < 8; i += 1) cols += '<rect x="' + (210 + i * 52) + '" y="140" width="18" height="120" fill="#efe7d4" opacity=".75"/>';
-      return '<path d="M180 140l220-60 220 60z" fill="#e8dfc9" opacity=".8"/><rect x="180" y="136" width="440" height="10" fill="#d8cdb4"/>' + cols +
-        '<rect x="170" y="260" width="460" height="14" fill="#cfc4aa"/><rect x="0" y="274" width="800" height="86" fill="#3b4a36"/>' +
-        '<rect x="398" y="20" width="4" height="64" fill="#5a5448"/><rect x="402" y="22" width="34" height="11" fill="#b33a2e"/><rect x="402" y="33" width="34" height="11" fill="#f3efe4"/>';
-    } },
-    crisis: { sky: ['#5a1e16', '#170807'], art: function () {
-      return skyline('#1a0a08', 210) + '<path d="M100 220c20-60 60-40 70-100 20 40 50 50 40 100M480 210c10-50 50-60 50-110 30 40 60 60 40 110" fill="#d0542e" opacity=".55"/>' +
-        '<path d="M80 120c80-60 160-30 240-80M420 100c90-50 180-10 300-70" stroke="#4a2a24" stroke-width="30" fill="none" opacity=".5" stroke-linecap="round"/>' +
-        '<rect x="0" y="300" width="800" height="60" fill="#0d0605"/>';
-    } },
-    summit: { sky: ['#1f2b3f', '#0b0f17'], art: function () {
-      var flags = '';
-      var c = ['#b33a2e', '#3c5f9a', '#3e7a52', '#c9a24a', '#7a4a8a', '#d0d0d0', '#2e6f7a'];
-      for (var i = 0; i < 7; i += 1) flags += '<rect x="' + (120 + i * 90) + '" y="70" width="3" height="120" fill="#5b6270"/><rect x="' + (123 + i * 90) + '" y="72" width="34" height="22" fill="' + c[i] + '" opacity=".8"/>';
-      return flags + '<ellipse cx="400" cy="270" rx="300" ry="46" fill="#1a2232" stroke="#3a4660"/><ellipse cx="400" cy="264" rx="250" ry="30" fill="#121825"/>' +
-        '<circle cx="400" cy="150" r="40" fill="none" stroke="#6f86b0" stroke-width="2" opacity=".6"/><path d="M360 150h80M400 110v80M372 125q28 25 56 0M372 175q28-25 56 0" stroke="#6f86b0" stroke-width="1.5" fill="none" opacity=".6"/>';
-    } },
-    server: { sky: ['#0f1e26', '#05090c'], art: function () {
-      var s = '';
-      for (var x = 40; x < 800; x += 120) {
-        s += '<rect x="' + x + '" y="60" width="90" height="240" fill="#0c151b" stroke="#1f3440"/>';
-        for (var y = 74; y < 290; y += 18) s += '<rect x="' + (x + 8) + '" y="' + y + '" width="74" height="10" fill="#122029"/><circle cx="' + (x + 74) + '" cy="' + (y + 5) + '" r="2" fill="' + ((x + y) % 3 ? '#39d98a' : '#e0a33a') + '"/>';
-      }
-      return s + '<rect x="0" y="300" width="800" height="60" fill="#04070a"/>';
-    } },
-    sea: { sky: ['#0d3046', '#03101a'], art: function () {
-      return '<path d="M0 60q200-20 400 0t400 0" stroke="#3f7a96" stroke-width="2" fill="none" opacity=".5"/>' +
-        '<path d="M0 300q120-30 260-10t280 0 260-20v90H0z" fill="#06141e"/>' +
-        '<path d="M-10 262q200 40 420 6t400 16" stroke="#e0a33a" stroke-width="5" fill="none"/><path d="M-10 262q200 40 420 6t400 16" stroke="#000" stroke-width="1" fill="none" opacity=".4" stroke-dasharray="6 10"/>' +
-        '<circle cx="200" cy="150" r="3" fill="#9fd3e6" opacity=".5"/><circle cx="560" cy="110" r="2" fill="#9fd3e6" opacity=".5"/><circle cx="640" cy="190" r="3" fill="#9fd3e6" opacity=".4"/>';
-    } },
-    detention: { sky: ['#2a2d31', '#111214'], art: function () {
-      var bars = '';
-      for (var x = 120; x < 700; x += 44) bars += '<rect x="' + x + '" y="40" width="8" height="260" fill="#4a4e55"/>';
-      return '<rect x="100" y="40" width="600" height="10" fill="#4a4e55"/>' + bars + '<rect x="0" y="300" width="800" height="60" fill="#0d0e10"/>' +
-        '<rect x="520" y="80" width="80" height="50" fill="#d9d6cf" opacity=".12"/>';
-    } },
-    hospital: { sky: ['#2c3b3b', '#121a1a'], art: function () {
-      return '<rect x="200" y="120" width="400" height="150" fill="#cfd8d6" opacity=".14"/><rect x="380" y="60" width="40" height="40" fill="#b33a2e" opacity=".8"/>' +
-        '<rect x="392" y="66" width="16" height="28" fill="#f2f2f2"/><rect x="386" y="72" width="28" height="16" fill="#f2f2f2"/>' +
-        '<rect x="240" y="230" width="160" height="22" fill="#e9eeee" opacity=".3"/><rect x="0" y="270" width="800" height="90" fill="#0f1515"/>';
-    } },
-    road: { sky: ['#1b2232', '#07090e'], art: function () {
-      return '<path d="M0 230h800v130H0z" fill="#0c0f15"/><path d="M400 230L120 360M400 230L680 360" stroke="#2a3140" stroke-width="3"/>' +
-        '<path d="M400 236v20M400 270v30M400 316v40" stroke="#d9c06a" stroke-width="4"/>' +
-        '<circle cx="360" cy="250" r="5" fill="#f6eec8"/><circle cx="380" cy="250" r="5" fill="#f6eec8"/><path d="M0 230q200-30 400-10t400-10" fill="#121722"/>';
-    } },
-    foreign: { sky: ['#3b4a63', '#121826'], art: function () {
-      return '<path d="M80 300V150l30-40 30 40v150zM190 300V80h50v220zM270 300V180q40-60 80 0v120zM420 300V60l20-30 20 30v240zM520 300V130h70v170zM640 300V170l40-50 40 50v130z" fill="#0f1522"/>' +
-        '<path d="M560 70l90-16 6 6-80 22 30 30-10 4-40-26-30 6z" fill="#c9cfd8" opacity=".6"/><rect x="0" y="300" width="800" height="60" fill="#080b12"/>';
-    } },
-    agung: { sky: ['#3a2c18', '#120d07'], art: function () {
-      return '<circle cx="400" cy="120" r="70" fill="none" stroke="#c9a24a" stroke-width="2" opacity=".55"/><circle cx="400" cy="120" r="54" fill="none" stroke="#c9a24a" stroke-width="1" opacity=".4"/>' +
-        '<path d="M400 76l8 22h23l-18 14 7 22-20-14-20 14 7-22-18-14h23z" fill="#c9a24a" opacity=".6"/>' +
-        '<rect x="150" y="230" width="500" height="20" fill="#2a2014"/><rect x="0" y="250" width="800" height="110" fill="#100c07"/>';
-    } }
-  };
-  function blinds(x, y, w, h) {
-    var s = '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" fill="#d9c58f" opacity=".14"/>';
-    for (var i = 0; i < h; i += 12) s += '<rect x="' + x + '" y="' + (y + i) + '" width="' + w + '" height="6" fill="#0f1318" opacity=".55"/>';
-    return s;
+  var M = window.VN_MEDIA;
+  var loaded = {};
+  function preload(url) {
+    if (loaded[url]) return;
+    loaded[url] = new Image();
+    loaded[url].src = url;
   }
-  function skyline(color, base, alt) {
-    var s = '';
-    var x = alt ? -20 : 0;
-    var seed = alt ? 7 : 3;
-    while (x < 800) {
-      seed = (seed * 9301 + 49297) % 233280;
-      var w = 40 + (seed % 50);
-      var h = 50 + (seed % 120);
-      s += '<rect x="' + x + '" y="' + (base - h + 100) + '" width="' + w + '" height="' + (h + 100) + '" fill="' + color + '"/>';
-      for (var wy = base - h + 112; wy < base + 80; wy += 16) {
-        if ((wy + x) % 5 === 0) s += '<rect x="' + (x + 8) + '" y="' + wy + '" width="5" height="6" fill="#f3d58a" opacity=".35"/>';
-      }
-      x += w + 6;
-    }
-    return s;
+  function faceOf(key, act) { return M.face(key, act || chapter().act); }
+  // Gambar yang gagal dimuat disembunyikan; cerita tetap terbaca.
+  function img(url, cls, lazy) {
+    return '<img src="' + esc(url) + '" alt=""' + (cls ? ' class="' + cls + '"' : '') + (lazy ? ' loading="lazy"' : '') + ' decoding="async" draggable="false" onerror="this.style.visibility=\'hidden\'">';
   }
-  function waves(y) {
-    return '<path d="M0 ' + y + 'q50-8 100 0t100 0 100 0 100 0 100 0 100 0 100 0 100 0" stroke="#3f6e8c" stroke-width="2" fill="none" opacity=".4"/>';
-  }
-  function sceneSvg(bg) {
-    var sc = SCENES[bg] || SCENES.office;
-    return '<svg viewBox="0 0 800 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">' +
-      '<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="' + sc.sky[0] + '"/><stop offset="1" stop-color="' + sc.sky[1] + '"/></linearGradient>' +
-      '<radialGradient id="vig" cx=".5" cy=".45" r=".75"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".65"/></radialGradient></defs>' +
-      '<rect width="800" height="360" fill="url(#sky)"/>' + sc.art() + '<rect width="800" height="360" fill="url(#vig)"/></svg>';
-  }
-
-  /* ------------------------------------------------------------------ *
-   * Potret tokoh (SVG prosedural dari warna & ciri)
-   * ------------------------------------------------------------------ */
-  function shade(hex, amt) {
-    var h = String(hex || '#888888').replace('#', '');
-    if (h.length === 3) h = h.replace(/(.)/g, '$1$1');
-    var num = parseInt(h, 16);
-    var r = Math.max(0, Math.min(255, (num >> 16) + amt));
-    var g = Math.max(0, Math.min(255, ((num >> 8) & 255) + amt));
-    var b = Math.max(0, Math.min(255, (num & 255) + amt));
-    return '#' + ((1 << 24) + (r << 16) + (g << 8) + b).toString(16).slice(1);
-  }
-  function portraitSvg(key) {
-    var c = castOf(key);
-    var look = ' ' + (c.look || '') + ' ';
-    var tone = c.tone || '#9aa4b0';
-    if (key === 'narrator' || look.indexOf(' narrator ') !== -1) {
-      return '<svg viewBox="0 0 120 150" aria-hidden="true"><rect x="22" y="18" width="76" height="100" rx="4" fill="#e9dfc7" opacity=".9"/>' +
-        '<path d="M34 40h52M34 52h52M34 64h40M34 76h52M34 88h30" stroke="#6b5f48" stroke-width="3"/><rect x="62" y="92" width="30" height="16" fill="none" stroke="#b33a2e" stroke-width="2.5" transform="rotate(-8 77 100)"/></svg>';
-    }
-    var skin = look.indexOf(' dark ') !== -1 ? '#8a5f42' : look.indexOf(' pale ') !== -1 ? '#e3c3a2' : '#c08e68';
-    var hairCol = look.indexOf(' grey ') !== -1 ? '#9a9a96' : look.indexOf(' blond ') !== -1 ? '#c9a86a' : '#1e1a17';
-    var cloth = look.indexOf(' uniform ') !== -1 ? '#58613f' : look.indexOf(' suit ') !== -1 ? '#22262e' : tone;
-    var s = '<svg viewBox="0 0 120 150" aria-hidden="true" focusable="false">';
-    // bahu & pakaian
-    s += '<path d="M10 150c2-30 20-44 50-44s48 14 50 44z" fill="' + cloth + '"/>';
-    if (look.indexOf(' suit ') !== -1) s += '<path d="M50 108l10 26 10-26" fill="#f1efe9"/><path d="M58 112h4l2 20h-8z" fill="' + tone + '"/>';
-    if (look.indexOf(' uniform ') !== -1) s += '<path d="M44 110l16 18 16-18" fill="none" stroke="#3d4429" stroke-width="3"/><rect x="22" y="118" width="16" height="6" fill="#c9a24a"/><rect x="82" y="118" width="16" height="6" fill="#c9a24a"/>';
-    if (look.indexOf(' police ') !== -1) s += '<rect x="10" y="118" width="100" height="32" fill="#5b4632" opacity=".5"/><circle cx="84" cy="126" r="4" fill="#c9a24a"/>';
-    // leher
-    s += '<rect x="51" y="88" width="18" height="22" fill="' + shade(skin, -14) + '"/>';
-    // hijab di belakang kepala
-    if (look.indexOf(' hijab ') !== -1) s += '<path d="M28 64c0-26 14-42 32-42s32 16 32 42v26c0 14-14 26-32 30-18-4-32-16-32-30z" fill="' + shade(tone, -30) + '"/>';
-    if (look.indexOf(' long ') !== -1) s += '<path d="M33 56c-4 26-2 44 6 56h42c8-12 10-30 6-56z" fill="' + hairCol + '"/>';
-    // kepala
-    s += '<ellipse cx="60" cy="62" rx="24" ry="28" fill="' + skin + '"/>';
-    // rambut / penutup kepala
-    if (look.indexOf(' hijab ') !== -1) {
-      s += '<path d="M34 58c0-22 12-34 26-34s26 12 26 34c-6-12-16-18-26-18s-20 6-26 18z" fill="' + shade(tone, -30) + '"/>';
-    } else if (look.indexOf(' peci ') !== -1) {
-      s += '<path d="M38 44h44l-2-14H40z" fill="#1b1b1d"/><path d="M38 44c0 6 2 10 4 12M82 44c0 6-2 10-4 12" stroke="' + hairCol + '" stroke-width="5"/>';
-    } else if (look.indexOf(' cap ') !== -1) {
-      s += '<path d="M36 46c2-18 14-24 24-24s22 6 24 24z" fill="' + shade(tone, -40) + '"/><path d="M60 46h34c-2 4-6 6-12 6H60z" fill="' + shade(tone, -55) + '"/>';
-    } else if (look.indexOf(' bald ') !== -1) {
-      s += '<path d="M37 60c0-10 2-16 4-18M83 60c0-10-2-16-4-18" stroke="' + hairCol + '" stroke-width="5" fill="none"/>';
-    } else if (look.indexOf(' bun ') !== -1) {
-      s += '<circle cx="60" cy="28" r="11" fill="' + hairCol + '"/><path d="M35 60c-2-22 10-34 25-34s27 12 25 34c-4-14-14-20-25-20s-21 6-25 20z" fill="' + hairCol + '"/>';
-    } else if (look.indexOf(' long ') !== -1) {
-      s += '<path d="M35 62c-2-24 10-38 25-38s27 14 25 38c-6-16-14-24-25-24s-19 8-25 24z" fill="' + hairCol + '"/>';
-    } else if (look.indexOf(' curly ') !== -1) {
-      s += '<path d="M34 56c-4-20 8-34 26-34s30 14 26 34c-2-4-6-8-10-8 0-6-6-10-16-10s-16 4-16 10c-4 0-8 4-10 8z" fill="' + hairCol + '"/><circle cx="40" cy="40" r="7" fill="' + hairCol + '"/><circle cx="80" cy="40" r="7" fill="' + hairCol + '"/><circle cx="60" cy="30" r="8" fill="' + hairCol + '"/>';
-    } else {
-      s += '<path d="M36 56c-2-20 10-32 24-32s26 12 24 32c-4-10-12-14-24-14s-20 4-24 14z" fill="' + hairCol + '"/>';
-    }
-    // wajah
-    s += '<circle cx="51" cy="64" r="2.4" fill="#1a1410"/><circle cx="69" cy="64" r="2.4" fill="#1a1410"/>';
-    s += '<path d="M53 78q7 4 14 0" stroke="#6b3f2c" stroke-width="2" fill="none" stroke-linecap="round"/>';
-    if (look.indexOf(' glasses ') !== -1) s += '<circle cx="51" cy="64" r="7" fill="none" stroke="#24211d" stroke-width="2"/><circle cx="69" cy="64" r="7" fill="none" stroke="#24211d" stroke-width="2"/><path d="M58 64h4" stroke="#24211d" stroke-width="2"/>';
-    if (look.indexOf(' beard ') !== -1) s += '<path d="M40 70c2 18 10 26 20 26s18-8 20-26c-4 8-10 12-20 12s-16-4-20-12z" fill="' + hairCol + '" opacity=".85"/>';
-    if (look.indexOf(' mustache ') !== -1) s += '<path d="M50 74q10-5 20 0" stroke="' + hairCol + '" stroke-width="3.5" fill="none" stroke-linecap="round"/>';
-    if (look.indexOf(' child ') !== -1) s = s.replace('viewBox="0 0 120 150"', 'viewBox="-10 -14 140 170"');
-    if (look.indexOf(' shadow ') !== -1) s += '<rect width="120" height="150" fill="#05060a" opacity=".55"/><text x="60" y="70" text-anchor="middle" font-size="30" fill="#d8d0bd" opacity=".75" font-family="Georgia,serif">?</text>';
-    return s + '</svg>';
+  function sceneOf(ch) { return M.scene(ch.bg, ch.place, ch.time); }
+  // Muat dulu potret dan latar bab ini serta latar bab berikutnya selagi kartu bab dibaca.
+  function preloadChapter(ch) {
+    preload(M.sceneUrl(sceneOf(ch)));
+    preload(M.faceUrl(faceOf('you', ch.act)));
+    ch.beats.forEach(function (b) { if (D.cast[b.who]) preload(M.faceUrl(faceOf(b.who, ch.act))); });
+    if (byId[ch.next]) preload(M.sceneUrl(sceneOf(byId[ch.next])));
   }
 
   /* ------------------------------------------------------------------ *
@@ -492,10 +283,10 @@
   var els = {};
   [
     'screen-title', 'screen-game', 'screen-end', 'title-lede', 'title-meta', 'title-stats', 'btn-start', 'btn-resume', 'btn-sagas', 'btn-endings',
-    'saga-tree', 'hud-kicker', 'hud-title', 'hud-progress', 'stage', 'scene-art', 'portrait', 'portrait-name', 'nameplate', 'speaker-intro',
+    'saga-tree', 'hud-kicker', 'hud-title', 'hud-progress', 'play', 'stage', 'scene-art', 'portrait', 'portrait-you', 'title-cast', 'nameplate', 'speaker-intro',
     'dialogue', 'continue-hint', 'choice', 'outcome', 'chapter', 'card-name', 'card-rank', 'card-badge', 'card-unit', 'card-pangkat',
     'm-integrity', 'm-leadership', 'm-threat', 'v-integrity', 'v-leadership', 'v-threat', 'v-score', 'v-clues', 'v-threads', 'side-tools',
-    'btn-save', 'btn-exit', 'btn-auto', 'btn-sound', 'btn-quick-exit', 'pause', 'pause-card', 'pause-title', 'pause-copy', 'pause-exit', 'pause-resume',
+    'btn-save', 'btn-exit', 'btn-auto', 'btn-sound', 'pause-sound', 'pause', 'pause-card', 'pause-title', 'pause-copy', 'pause-exit', 'pause-resume',
     'pause-where', 'speed-group', 'modal', 'modal-title', 'modal-tabs', 'modal-body', 'modal-close', 'sheet', 'sheet-title', 'sheet-body', 'sheet-close',
     'name-modal', 'name-form', 'name-input', 'name-cancel', 'name-saga', 'toast', 'scene-caption'
   ].forEach(function (id) { els[id.replace(/-([a-z])/g, function (_, c) { return c.toUpperCase(); })] = $(id); });
@@ -682,27 +473,49 @@
   }
   function roman(n) { return ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'][n] || String(n); }
 
-  function setScene(bg, caption) {
-    document.body.dataset.bg = bg || 'office';
-    if (els.sceneArt && els.sceneArt.dataset.bg !== bg) {
-      els.sceneArt.dataset.bg = bg;
-      els.sceneArt.innerHTML = sceneSvg(bg);
+  function setScene(key, caption, time) {
+    document.body.dataset.time = M.isNight(time) || /malam|subuh|laut|jalan-lintas|akhir-kelam/.test(key) ? 'night' : 'day';
+    if (els.sceneArt && els.sceneArt.dataset.key !== key) {
+      els.sceneArt.dataset.key = key;
+      var old = els.sceneArt.querySelector('img');
+      var next = document.createElement('img');
+      next.alt = '';
+      next.decoding = 'async';
+      next.onload = function () {
+        next.className = 'is-shown';
+        if (old) setTimeout(function () { if (old.parentNode) old.parentNode.removeChild(old); }, 900);
+      };
+      next.onerror = function () { if (next.src.indexOf('judul.webp') === -1) next.src = M.sceneUrl('judul'); };
+      next.src = M.sceneUrl(key);
+      els.sceneArt.appendChild(next);
     }
     if (els.sceneCaption) els.sceneCaption.textContent = caption || '';
   }
+  function setActor(el, who) {
+    var file = who ? faceOf(who) : '';
+    if (el.dataset.face === file) return;
+    el.dataset.face = file;
+    el.dataset.who = who || '';
+    el.innerHTML = file ? img(M.faceUrl(file)) : '';
+    el.classList.remove('is-enter');
+    void el.offsetWidth;
+    if (file) el.classList.add('is-enter');
+  }
+  function clearActors() {
+    lastSpeaker = null;
+    setActor(els.portrait, '');
+    setActor(els.portraitYou, '');
+  }
   function renderSpeaker(who) {
     var c = castOf(who);
+    var narr = who === 'narrator' || !(who === 'you' || D.cast[who]);
     if (who !== lastSpeaker) {
       lastSpeaker = who;
-      els.portrait.dataset.who = who;
-      els.portrait.style.setProperty('--tone', c.tone || '#8e8578');
-      els.portrait.innerHTML = portraitSvg(who);
-      els.portrait.classList.remove('is-enter');
-      void els.portrait.offsetWidth;
-      els.portrait.classList.add('is-enter');
+      if (who === 'you') setActor(els.portraitYou, 'you');
+      else if (!narr) setActor(els.portrait, who);
       if (els.speakerIntro) {
         var seen = state.seenCast || (state.seenCast = []);
-        var show = who !== 'narrator' && who !== 'you' && c.intro && seen.indexOf(who) === -1;
+        var show = !narr && who !== 'you' && c.intro && seen.indexOf(who) === -1;
         els.speakerIntro.hidden = !show;
         els.speakerIntro.textContent = show ? plain(c.intro) : '';
         if (show) seen.push(who);
@@ -710,12 +523,12 @@
     } else if (els.speakerIntro) {
       els.speakerIntro.hidden = true;
     }
-    var narr = who === 'narrator';
+    els.portraitYou.classList.toggle('is-active', who === 'you');
+    els.portrait.classList.toggle('is-active', !narr && who !== 'you');
     els.nameplate.classList.toggle('is-narration', narr);
     els.nameplate.style.setProperty('--tone', c.tone || '#8e8578');
     els.nameplate.innerHTML = narr ? '<span>Narasi</span>' :
       '<strong>' + esc(who === 'you' ? state.name : c.name) + '</strong><span>' + esc(who === 'you' ? shortRank(currentRank()) : (c.label || c.role)) + '</span>';
-    if (els.portraitName) els.portraitName.textContent = narr ? '' : (who === 'you' ? state.name : c.name);
     document.body.dataset.speaker = narr ? 'narrator' : who === 'you' ? 'you' : 'other';
   }
 
@@ -731,17 +544,22 @@
     state.decision = 0;
     state.outcome = null;
     clearAuto();
-    setScene(ch.bg, ch.place);
+    setScene(sceneOf(ch), ch.place, ch.time);
+    clearActors();
+    preloadChapter(ch);
     els.stage.hidden = true;
     els.choice.hidden = true;
     els.outcome.hidden = true;
     els.chapter.hidden = false;
+    els.play.scrollTop = 0;
     var firstOfAct = !ch.branch && actMain[act.number] && actMain[act.number][0] === ch.id;
     var firstOfSaga = sagaStartIds[ch.id] != null;
     var rank = currentRank();
     var step = ladderStep(jenjangOf(ch));
     els.chapter.innerHTML =
       '<article class="dossier' + (ch.branch ? ' is-branch' : '') + (firstOfSaga ? ' is-saga' : '') + '">' +
+        '<figure class="dossier-photo">' + img(M.sceneUrl(sceneOf(ch))) + '<figcaption>' + fmt(ch.place) + '<span>' + fmt(ch.time) + '</span></figcaption></figure>' +
+        '<div class="dossier-body">' +
         '<header class="dossier-head">' +
           '<p class="dossier-kicker">Saga ' + roman(saga.number) + ' · ' + esc(saga.title) + '</p>' +
           '<p class="dossier-no">' + (ch.branch ? 'Cabang · setelah Bab ' + pad(mainNumber(ch.after), 3) : 'Berkas No. ' + pad(ch.id, 4) + ' · Bab ' + pad(mainNumber(ch.id), 3) + ' dari ' + pad(main.length, 3)) + '</p>' +
@@ -751,8 +569,6 @@
         (ch.branch ? '<p class="dossier-stamp is-branch">Cabang</p>' : '<p class="dossier-stamp">' + esc(saga.difficulty || act.difficulty || '') + '</p>') +
         '<h2>' + fmt(ch.title) + '</h2>' +
         '<dl class="dossier-meta">' +
-          '<div><dt>Lokasi</dt><dd>' + fmt(ch.place) + '</dd></div>' +
-          '<div><dt>Waktu</dt><dd>' + fmt(ch.time) + '</dd></div>' +
           '<div><dt>Jabatan</dt><dd class="with-badge"><i class="mini-badge">' + badgeSvg(rank) + '</i>' + esc(rank) + '</dd></div>' +
           '<div><dt>Fokus hukum</dt><dd>' + fmt(ch.focus) + '</dd></div>' +
           (ch.puzzle ? '<div class="is-puzzle"><dt>Teka-teki</dt><dd>' + fmt(ch.puzzle) + '</dd></div>' : '') +
@@ -760,7 +576,8 @@
           (!ch.branch && firstOfAct && act.promote ? '<div><dt>Mutasi &amp; kenaikan</dt><dd>' + esc(act.promote) + '</dd></div>' : '') +
         '</dl>' +
         (ch.branch ? '<p class="dossier-note">Cabang bisa kembali ke alur utama, bercabang lagi, atau berakhir lebih cepat.</p>' : '') +
-        '<button class="btn btn-gold" id="btn-begin" type="button">Buka ' + (ch.branch ? 'Cabang' : 'Berkas') + '</button>' +
+        '<div class="dossier-go"><button class="btn btn-gold" id="btn-begin" type="button">Buka ' + (ch.branch ? 'Cabang' : 'Berkas') + '</button></div>' +
+        '</div>' +
       '</article>';
     $('btn-begin').onclick = function () { sound('flip'); beginChapter(); };
     updateHud();
@@ -774,7 +591,7 @@
     els.chapter.hidden = true;
     els.stage.hidden = false;
     state.beat = 0;
-    lastSpeaker = null;
+    clearActors();
     renderBeat();
   }
   function renderBeat() {
@@ -915,8 +732,8 @@
     scrollIntoViewSoft(els.choice);
   }
   function scrollIntoViewSoft(el) {
-    if (!el || window.innerWidth > 980) return;
-    try { el.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); } catch (e) { /* abaikan */ }
+    // Panel baru selalu dibaca dari atas, termasuk pertanyaannya.
+    if (el && els.play) els.play.scrollTop = 0;
   }
   function choose(index) {
     if (state.phase !== 'choice') return;
@@ -953,8 +770,7 @@
     sound(state.lastDelta.best ? 'correct' : 'wrong');
     save();
     renderOutcome();
-    if (newClues.length) toast('Bukti baru: ' + newClues.map(function (f) { return D.clues[f].name; }).join(', '));
-    else if (state.lastDelta.links > 0) toast('Benang merah baru terungkap di Pohon Perkara');
+    if (state.lastDelta.links > 0) toast('Benang merah baru terungkap di Pohon Perkara');
   }
   function clamp(v) { return Math.max(0, Math.min(100, v)); }
 
@@ -1012,10 +828,12 @@
     if (d.i) chips.push('<span class="chip ' + (d.i > 0 ? 'up' : 'down') + '">Integritas ' + (d.i > 0 ? '+' : '') + d.i + '</span>');
     if (d.l) chips.push('<span class="chip ' + (d.l > 0 ? 'up' : 'down') + '">Kepemimpinan ' + (d.l > 0 ? '+' : '') + d.l + '</span>');
     if (d.t) chips.push('<span class="chip ' + (d.t > 0 ? 'threat-up' : 'threat-down') + '">Ancaman ' + (d.t > 0 ? '+' : '') + d.t + '</span>');
-    (d.clues || []).forEach(function (f) { chips.push('<span class="chip clue">Bukti: ' + esc(D.clues[f].name) + '</span>'); });
     if (d.links > 0) chips.push('<span class="chip thread">Benang merah +' + d.links + '</span>');
     els.outcome.innerHTML =
       (chips.length ? '<div class="chips">' + chips.join('') + '</div>' : '') +
+      ((d.clues || []).length ? '<div class="finds">' + d.clues.map(function (f) {
+        return '<article class="find">' + img(M.clueUrl(M.clue(f))) + '<div><small>Bukti baru</small><strong>' + esc(D.clues[f].name) + '</strong><p>' + fmt(D.clues[f].desc) + '</p></div></article>';
+      }).join('') + '</div>' : '') +
       '<p class="outcome-label">' + (choice.exhibit ? 'Cara Memecahkannya' : 'Catatan Hukum') + '</p>' +
       '<p class="outcome-why">' + fmt(opt.why) + '</p>' +
       '<div class="outcome-actions"><button class="btn btn-gold" id="btn-next" type="button">' + esc(label) + '</button></div>';
@@ -1064,12 +882,12 @@
     if (!epilogueBeats().length) { showEnd(); return; }
     state.phase = 'epilogue';
     clearAuto();
-    setScene(e.kind === 'final' ? 'agung' : e.kind === 'early' ? 'night' : 'archive', 'Epilog');
+    setScene(endScene(e), 'Epilog');
     els.chapter.hidden = true;
     els.choice.hidden = true;
     els.outcome.hidden = true;
     els.stage.hidden = false;
-    lastSpeaker = null;
+    clearActors();
     renderEpiBeat();
   }
   function renderEpiBeat() {
@@ -1084,6 +902,11 @@
     pushLog('epi', beat.who, plain(beat.text));
     updateHud();
     save();
+  }
+  // Akhir dini berlatar badai; akhir lain mengikuti rapor pemain.
+  function endScene(e) {
+    if (e && e.kind === 'early') return 'akhir-kelam';
+    return pct() >= 0.6 ? 'akhir-terang' : 'judul';
   }
   function rankFor(p) {
     for (var i = 0; i < D.ranks.length; i += 1) if (p >= D.ranks[i].minPct) return D.ranks[i];
@@ -1105,11 +928,12 @@
     var finished = { saga: chapter().saga, startSaga: state.startSaga, name: state.name };
     clearSave();
     state.phase = 'ending';
-    setScene(e.kind === 'final' ? 'agung' : e.kind === 'early' ? 'night' : 'archive', '');
+    setScene(endScene(e), '');
     var kindLabel = e.kind === 'early' ? 'Tamat Lebih Cepat' : e.kind === 'saga' ? 'Akhir Saga ' + roman(e.saga || finished.saga) : 'Akhir Final';
     var totalVisited = state.visited.length;
     var tally = puzzleTally();
     els.screenEnd.innerHTML =
+      '<div class="end-art" aria-hidden="true">' + img(M.sceneUrl(endScene(e))) + '</div>' +
       '<article class="end-card is-' + e.kind + '">' +
         '<p class="end-kicker">' + esc(kindLabel) + (isNew ? ' · <b>akhir baru terbuka</b>' : '') + '</p>' +
         '<h1>' + fmt(e.name) + '</h1>' +
@@ -1202,7 +1026,7 @@
         body += '<h3 class="group-title">Saga ' + roman(s.number) + ' · ' + esc(s.title) + ' <small>' + has.length + '/' + ids.length + '</small></h3><div class="clue-grid">' +
           ids.map(function (id) {
             var got = owned.indexOf(id) !== -1;
-            return '<article class="clue' + (got ? '' : ' is-missing') + '"><strong>' + (got ? esc(D.clues[id].name) : 'Belum ditemukan') + '</strong><p>' + (got ? fmt(D.clues[id].desc) : '—') + '</p></article>';
+            return '<article class="clue' + (got ? '' : ' is-missing') + '">' + (got ? img(M.clueUrl(M.clue(id)), '', true) : '<i aria-hidden="true">?</i>') + '<strong>' + (got ? esc(D.clues[id].name) : 'Belum ditemukan') + '</strong><p>' + (got ? fmt(D.clues[id].desc) : '—') + '</p></article>';
           }).join('') + '</div>';
       });
     } else if (modalTab === 'tree') {
@@ -1251,7 +1075,7 @@
       var seen = state.seenCast || [];
       body = '<p class="empty">Tokoh muncul di daftar setelah pertama kali bicara.</p><div class="cast-grid">' + Object.keys(D.cast).filter(function (k) { return seen.indexOf(k) !== -1; }).map(function (k) {
         var c = D.cast[k];
-        return '<article class="cast-item" style="--tone:' + esc(c.tone) + '"><div class="cast-portrait">' + portraitSvg(k) + '</div><div><strong>' + esc(c.name) + '</strong><span>' + esc(c.label || c.role) + '</span><p>' + fmt(c.intro) + '</p></div></article>';
+        return '<article class="cast-item" style="--tone:' + esc(c.tone) + '"><div class="cast-portrait">' + img(M.thumbUrl(faceOf(k)), '', true) + '</div><div><strong>' + esc(c.name) + '</strong><span>' + esc(c.label || c.role) + '</span><p>' + fmt(c.intro) + '</p></div></article>';
       }).join('') + '</div>';
     } else if (modalTab === 'glossary') {
       els.modalTitle.textContent = 'Glosarium & Rujukan';
@@ -1266,47 +1090,111 @@
       }).join('') : '<p class="empty">Riwayat muncul setelah kamu mulai membaca.</p>';
     }
     els.modalBody.innerHTML = body;
+    Array.prototype.forEach.call(els.modalBody.querySelectorAll('[data-node]'), function (g) {
+      g.addEventListener('click', function () { focusNode(g.getAttribute('data-node')); });
+      g.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); focusNode(g.getAttribute('data-node')); } });
+    });
     if (modalTab === 'log') els.modalBody.scrollTop = els.modalBody.scrollHeight;
     else els.modalBody.scrollTop = 0;
   }
   var TIER_NAMES = ['', 'Akar Serabut · lokal', 'Akar Tunggang · kabupaten', 'Batang · provinsi', 'Dahan · nasional', 'Mahkota · puncak negeri', 'Kanopi · lintas negara', 'Benih · dewan dunia'];
+  function markOf(name) {
+    var w = String(name).replace(/[^A-Za-z0-9 -]/g, '').split(/[ -]+/).filter(function (x) { return x && x !== 'PT' && x !== 'CV'; });
+    return ((w[0] || '?').charAt(0) + (w[1] || '').charAt(0)).toUpperCase();
+  }
+  function wrapName(name) {
+    var out = [''];
+    String(name).split(' ').forEach(function (w) {
+      var last = out[out.length - 1];
+      if (last && (last + ' ' + w).length > 19 && out.length < 2) out.push(w);
+      else out[out.length - 1] = last ? last + ' ' + w : w;
+    });
+    if (out[1] && out[1].length > 22) out[1] = out[1].slice(0, 21) + '…';
+    return out;
+  }
+  function focusNode(id) {
+    var svg = els.modalBody.querySelector('.tree');
+    var info = $('tree-info');
+    if (!svg || !info) return;
+    var near = {};
+    near[id] = true;
+    var byId = {};
+    (D.nodes || []).forEach(function (n) { byId[n.id] = n; });
+    var rows = visibleLinks().filter(function (l) { return l.from === id || l.to === id; }).map(function (l) {
+      var o = l.from === id ? l.to : l.from;
+      near[o] = true;
+      return '<li><strong>' + esc(byId[o].name) + '</strong><span>' + esc(l.label) + '</span></li>';
+    });
+    svg.classList.add('has-focus');
+    Array.prototype.forEach.call(svg.querySelectorAll('.node'), function (g) {
+      g.classList.toggle('is-near', !!near[g.getAttribute('data-node')]);
+      g.classList.toggle('is-focus', g.getAttribute('data-node') === id);
+    });
+    Array.prototype.forEach.call(svg.querySelectorAll('.thread'), function (l) {
+      l.classList.toggle('is-near', l.getAttribute('data-a') === id || l.getAttribute('data-b') === id);
+    });
+    info.hidden = false;
+    info.innerHTML = '<strong>' + esc(byId[id].name) + '</strong><span>' + esc(byId[id].role) + '</span>' +
+      (rows.length ? '<ul>' + rows.join('') + '</ul>' : '<p>Belum ada hubungan yang terbukti dengan pelaku lain.</p>');
+  }
   function treeSvg() {
     var nodes = (D.nodes || []).filter(function (n) { return check(n.if); });
     if (!nodes.length) return '<p class="empty">Belum ada pelaku yang tercatat. Pohon tumbuh setiap kali kamu membuktikan siapa berbuat apa.</p>';
     var links = visibleLinks();
     var maxTier = 1;
     nodes.forEach(function (n) { if (n.tier > maxTier) maxTier = n.tier; });
-    var W = 760;
-    var rowH = 92;
-    var H = maxTier * rowH + 40;
+    /* Paling banyak enam pelaku per baris; tingkat yang ramai memakai beberapa baris. */
+    var W = 1020;
+    var PER = 6;
+    var LINE = 118;
+    var HEAD = 40;
     var pos = {};
+    var tiers = [];
     for (var t = 1; t <= maxTier; t += 1) {
-      var row = nodes.filter(function (n) { return n.tier === t; });
-      row.forEach(function (n, i) {
-        pos[n.id] = { x: Math.round(70 + (i + 0.5) * ((W - 120) / row.length)), y: H - 40 - (t - 1) * rowH - 20 };
+      var row = nodes.filter(function (n) { return n.tier === t; }).map(function (n, i) {
+        var sum = 0;
+        var cnt = 0;
+        links.forEach(function (l) {
+          var o = l.from === n.id ? l.to : l.to === n.id ? l.from : '';
+          if (o && pos[o]) { sum += pos[o].x; cnt += 1; }
+        });
+        return { n: n, w: cnt ? sum / cnt : W / 2, i: i };
+      }).sort(function (x, y) { return x.w - y.w || x.i - y.i; });
+      var lines = Math.max(1, Math.ceil(row.length / PER));
+      tiers.push({ t: t, lines: lines });
+      /* Bagikan bergiliran supaya setiap baris tetap mengikuti letak rekannya. */
+      var buckets = [];
+      row.forEach(function (r, i) { (buckets[i % lines] = buckets[i % lines] || []).push(r.n); });
+      buckets.forEach(function (list, li) {
+        list.forEach(function (n, i) { pos[n.id] = { x: Math.round((i + 0.5) * (W / list.length)), line: li, t: t }; });
       });
     }
-    var s = '<div class="tree-wrap"><svg class="tree" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Pohon perkara: ' + nodes.length + ' pelaku, ' + links.length + ' benang merah">';
-    for (var tt = 1; tt <= maxTier; tt += 1) {
-      var y = H - 40 - (tt - 1) * rowH - 20;
-      s += '<line x1="0" x2="' + W + '" y1="' + (y + 46) + '" y2="' + (y + 46) + '" class="tier-line"/>' +
-        '<text x="6" y="' + (y - 30) + '" class="tier-label">' + esc(TIER_NAMES[tt] || ('Tingkat ' + tt)) + '</text>';
+    var y0 = 0;
+    var s = '';
+    for (var k = tiers.length - 1; k >= 0; k -= 1) {
+      var tr = tiers[k];
+      tr.y = y0;
+      s += '<rect x="0" y="' + y0 + '" width="' + W + '" height="' + (HEAD + tr.lines * LINE) + '" class="tier-band' + (tr.t % 2 ? ' is-odd' : '') + '"/>' +
+        '<text x="16" y="' + (y0 + 25) + '" class="tier-label">' + esc(TIER_NAMES[tr.t] || ('Tingkat ' + tr.t)) + '</text>';
+      y0 += HEAD + tr.lines * LINE;
     }
-    s += '<path d="M' + (W / 2) + ' ' + (H - 4) + 'V18" class="trunk"/>';
+    nodes.forEach(function (n) { var q = pos[n.id]; q.y = tiers[n.tier - 1].y + HEAD + q.line * LINE + 34; });
     links.forEach(function (l) {
       var a = pos[l.from];
       var b = pos[l.to];
       if (!a || !b) return;
-      var mx = (a.x + b.x) / 2;
-      var my = (a.y + b.y) / 2 - 18;
-      s += '<path d="M' + a.x + ' ' + a.y + 'Q' + mx + ' ' + my + ' ' + b.x + ' ' + b.y + '" class="thread"><title>' + esc(l.label) + '</title></path>';
+      var my = a.y === b.y ? a.y - 60 : (a.y + b.y) / 2;
+      s += '<path d="M' + a.x + ' ' + a.y + 'C' + a.x + ' ' + my + ' ' + b.x + ' ' + my + ' ' + b.x + ' ' + b.y + '" class="thread" data-a="' + esc(l.from) + '" data-b="' + esc(l.to) + '"/>';
     });
     nodes.forEach(function (n) {
-      var p = pos[n.id];
-      s += '<g class="node tier-' + n.tier + '" transform="translate(' + p.x + ' ' + p.y + ')"><title>' + esc(n.name + ' — ' + n.role) + '</title>' +
-        '<circle r="13"/><text y="30" class="node-name">' + esc(n.name) + '</text><text y="42" class="node-role">' + esc(n.role) + '</text></g>';
+      var q = pos[n.id];
+      var face = M.nodeFace[n.id] || (D.cast[n.id] ? n.id : '');
+      s += '<g class="node tier-' + n.tier + '" data-node="' + esc(n.id) + '" role="button" tabindex="0" aria-label="' + esc(n.name + ', ' + n.role) + '" transform="translate(' + q.x + ' ' + q.y + ')"><circle r="31"/>' +
+        (face ? '<image xlink:href="' + M.thumbUrl(faceOf(face, 1)) + '" x="-29" y="-29" width="58" height="58" clip-path="url(#node-clip)"/>' : '<text y="7" class="node-mark">' + esc(markOf(n.name)) + '</text>') +
+        wrapName(n.name).map(function (w, i) { return '<text y="' + (49 + i * 16) + '" class="node-name">' + esc(w) + '</text>'; }).join('') + '</g>';
     });
-    s += '</svg></div>';
+    s = '<p class="empty">Ketuk seorang pelaku untuk melihat hubungannya.</p><div class="tree-wrap"><svg class="tree" viewBox="0 0 ' + W + ' ' + y0 + '" aria-label="Pohon perkara: ' + nodes.length + ' pelaku, ' + links.length + ' benang merah">' +
+      '<defs><clipPath id="node-clip"><circle r="29"/></clipPath></defs>' + s + '</svg></div><div class="tree-info" id="tree-info" aria-live="polite" hidden></div>';
     s += '<h3 class="group-title">Benang merah terungkap (' + links.length + ')</h3>' +
       (links.length ? '<ul class="thread-list">' + links.map(function (l) {
         var a = nodes.filter(function (n) { return n.id === l.from; })[0];
@@ -1326,7 +1214,7 @@
       els.sheetBody.innerHTML = '<p class="empty">Saga terbuka setelah kamu mencapainya sekali. Memulai dari saga tertentu memakai keadaan awal kanonik saga itu dan menimpa simpanan yang sedang berjalan.</p>' +
         '<ol class="saga-list">' + D.sagas.map(function (s) {
           var open = meta.sagas.indexOf(s.number) !== -1;
-          return '<li class="' + (open ? 'is-open' : 'is-locked') + '"><div><small>Saga ' + roman(s.number) + ' · Akta ' + esc(s.acts) + ' · ' + esc(s.difficulty) + '</small><strong>' + esc(s.title) + '</strong><p>' + esc(s.blurb) + '</p></div>' +
+          return '<li class="' + (open ? 'is-open' : 'is-locked') + '">' + img(M.sceneUrl(M.sagaCover[s.number]), 'cover', true) + '<div><small>Saga ' + roman(s.number) + ' · Akta ' + esc(s.acts) + ' · ' + esc(s.difficulty) + '</small><strong>' + esc(s.title) + '</strong><p>' + esc(s.blurb) + '</p></div>' +
             (open ? '<button class="btn btn-gold" type="button" data-saga="' + s.number + '">Mulai</button>' : '<span class="lock">Terkunci</span>') + '</li>';
         }).join('') + '</ol>';
       Array.prototype.forEach.call(els.sheetBody.querySelectorAll('[data-saga]'), function (b) {
@@ -1384,10 +1272,12 @@
     lastSpeaker = null;
     showScreen('screen-game');
     var ch = chapter();
-    setScene(ch.bg, ch.place);
+    clearActors();
+    preloadChapter(ch);
+    setScene(sceneOf(ch), ch.place, ch.time);
     if (state.phase === 'epilogue' && state.pendingEnding) {
       els.chapter.hidden = true; els.choice.hidden = true; els.outcome.hidden = true; els.stage.hidden = false;
-      setScene('archive', 'Epilog');
+      setScene(endScene(endingById[state.pendingEnding]), 'Epilog');
       renderEpiBeat();
       return;
     }
@@ -1436,7 +1326,6 @@
     typing = false;
     showScreen('screen-title');
     setupTitle();
-    setScene('archive', '');
   }
 
   /* ------------------------------------------------------------------ *
@@ -1463,10 +1352,16 @@
     if (els.btnEndings) els.btnEndings.innerHTML = 'Koleksi Akhir<small>' + meta.endings.length + ' / ' + D.endings.length + '</small>';
     if (els.btnSagas) els.btnSagas.innerHTML = 'Pilih Saga<small>' + meta.sagas.length + ' / ' + D.sagas.length + ' terbuka</small>';
     if (els.sagaTree) {
-      els.sagaTree.innerHTML = D.sagas.slice().reverse().map(function (s) {
+      els.sagaTree.innerHTML = D.sagas.map(function (s) {
         var open = meta.sagas.indexOf(s.number) !== -1;
-        return '<li class="' + (open ? 'is-open' : 'is-locked') + '" style="--i:' + s.number + '"><span class="saga-no">' + roman(s.number) + '</span><div><strong>' + esc(s.title) + '</strong><small>' + esc(s.difficulty) + ' · Akta ' + esc(s.acts) + '</small></div></li>';
+        return '<li class="' + (open ? 'is-open' : 'is-locked') + '"><button type="button" data-saga="' + s.number + '"' + (open ? '' : ' disabled') + '>' + img(M.sceneUrl(M.sagaCover[s.number])) + '<span class="saga-no">' + roman(s.number) + '</span><strong>' + esc(s.title) + '</strong><small>' + (open ? esc(s.difficulty) : 'Terkunci') + '</small></button></li>';
       }).join('');
+      Array.prototype.forEach.call(els.sagaTree.querySelectorAll('[data-saga]'), function (b) {
+        b.onclick = function () { sound('click'); askName(parseInt(b.dataset.saga, 10)); };
+      });
+    }
+    if (els.titleCast && !els.titleCast.innerHTML) {
+      els.titleCast.innerHTML = ['endah', 'merpati', 'you'].map(function (k) { return '<figure class="is-' + k + '">' + img(M.faceUrl(k)) + '</figure>'; }).join('');
     }
   }
 
@@ -1496,7 +1391,6 @@
     toast(ok ? 'Progres tersimpan.' : 'Penyimpanan diblokir browser.');
   });
   els.btnExit.addEventListener('click', function () { sound('click'); openPause(); });
-  if (els.btnQuickExit) els.btnQuickExit.addEventListener('click', function () { sound('click'); openPause(); });
   els.pauseExit.addEventListener('click', function () { save(); goTitle(); });
   els.pauseResume.addEventListener('click', function () { closePause(); });
   els.pause.addEventListener('click', function (e) { if (e.target === els.pause) closePause(); });
@@ -1508,7 +1402,7 @@
     renderSpeed();
   });
   els.btnAuto.addEventListener('click', function () { sound('click'); setAuto(!autoEnabled); });
-  els.sideTools.addEventListener('click', function (e) {
+  $('screen-game').addEventListener('click', function (e) {
     var b = e.target.closest('[data-open]');
     if (!b) return;
     sound('click');
@@ -1528,14 +1422,24 @@
     els.btnSound.setAttribute('aria-pressed', on ? 'true' : 'false');
     els.btnSound.setAttribute('aria-label', on ? 'Matikan suara' : 'Nyalakan suara');
     els.btnSound.classList.toggle('is-off', !on);
+    els.pauseSound.setAttribute('aria-pressed', on ? 'true' : 'false');
+    els.pauseSound.textContent = on ? 'Suara: nyala' : 'Suara: mati';
   }
   if (els.btnSound) {
     if (window.Sound) {
       els.btnSound.addEventListener('click', function () { window.Sound.setEnabled(!window.Sound.isEnabled()); updateSoundButton(); sound('click'); });
+      els.pauseSound.addEventListener('click', function () { els.btnSound.click(); });
     } else {
       els.btnSound.hidden = true;
+      els.pauseSound.hidden = true;
     }
   }
+  /* Gambar yang gagal dimuat disembunyikan supaya tidak tampak ikon rusak. */
+  document.addEventListener('error', function (e) {
+    var el = e.target;
+    if (!el || !el.tagName || !/^(img|image)$/i.test(el.tagName) || (el.parentNode && el.parentNode.id === 'scene-art')) return;
+    el.style.visibility = 'hidden';
+  }, true);
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape') {
       if (!els.nameModal.hidden) { els.nameModal.hidden = true; return; }
@@ -1582,5 +1486,4 @@
   showScreen('screen-title');
   setupTitle();
   updateSoundButton();
-  setScene('archive', '');
 }());

@@ -48,9 +48,16 @@ kunci | Nama Lengkap | Inisial | Jabatan · Satuan | Label singkat | #warna | ta
 @@END
 ```
 
-Token **tampilan** potret (boleh lebih dari satu, dipisah spasi): `hijab`,
-`glasses`, `short`, `long`, `bun`, `grey`, `bald`, `mustache`, `beard`, `cap`,
-`peci`, `suit`, `police`, `child`, `shadow`, `blond`, `pale`.
+Token **tampilan** (boleh lebih dari satu, dipisah spasi) adalah catatan
+penampilan tokoh untuk pembuat gambar: `hijab`, `glasses`, `short`, `long`,
+`bun`, `grey`, `bald`, `mustache`, `beard`, `cap`, `peci`, `suit`, `police`,
+`child`, `shadow`, `blond`, `pale`.
+
+Setiap tokoh baru butuh potret `img/tokoh/<kunci>.webp` (640×800, latar
+transparan) dan `img/tokoh/kecil/<kunci>.webp` (256×256). Setiap bukti baru
+didaftarkan pada satu foto di `js/vn-media.js`. Latar bab dipilih dari nama
+`@place` dan jam di `@time`. Jalankan `node scripts/check-media.mjs` untuk
+menemukan gambar yang belum ada.
 
 | Blok | Isi per baris |
 | --- | --- |
