@@ -216,7 +216,7 @@ Arsip Windows berukuran besar sehingga tidak di-commit ke Git. Build memerlukan 
 ├── vn.css                     # Gaya visual novel
 ├── styles.css                 # Gaya mode klasik
 ├── unslop.css                 # Lapisan gaya tambahan
-├── klasik.css                # Warna, font, dan foto Mode Klasik
+├── klasik.css                 # Warna, font, dan foto Mode Klasik
 ├── profile.css                # Gaya tombol dan dialog profil pemain
 ├── fonts/                     # Plus Jakarta Sans dan Marcellus (OFL 1.1)
 ├── img/
