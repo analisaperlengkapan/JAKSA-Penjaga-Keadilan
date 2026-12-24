@@ -6,7 +6,7 @@ Waringin, menangani perkara timbangan pasar dan anak yang diperalat, lalu naik
 bertahap sampai menjadi **Jaksa Agung Republik Indonesia** dan berhadapan dengan
 dewan bayangan internasional yang ingin menanam tatanan dunia baru.
 
-![Layar judul JAKSA](docs/screenshots/title.png)
+![Layar judul JAKSA](docs/screenshots/title.jpg)
 
 > Cerita, nama, tempat, perusahaan, negara asing, dan organisasi dalam game ini
 > adalah fiksi untuk edukasi. Game ini bukan produk resmi dan tidak berafiliasi
@@ -145,7 +145,7 @@ akhir final. Rancangan lengkap ada di [`docs/STORY.md`](docs/STORY.md).
 
 | Visual novel | Dialog simpan (mobile) |
 | --- | --- |
-| ![Gameplay](docs/screenshots/gameplay.png) | ![Simpan dan keluar](docs/screenshots/pause-mobile.png) |
+| ![Gameplay](docs/screenshots/gameplay.jpg) | ![Simpan dan keluar](docs/screenshots/pause-mobile.jpg) |
 
 ## Cara memainkan
 
