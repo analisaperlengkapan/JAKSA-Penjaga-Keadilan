@@ -177,7 +177,7 @@ body[data-phase="choice"] .scene::after, body[data-phase="outcome"] .scene::afte
 
 .actors { z-index: 1; pointer-events: none; }
 .actors::after { content: ""; position: absolute; z-index: 3; left: 0; right: 0; bottom: 0; height: 40%; background: linear-gradient(0deg, rgba(5, 11, 9, 0.97) 14%, rgba(5, 11, 9, 0.55) 55%, transparent); }
-.actor { position: absolute; bottom: 0; margin: 0; height: min(86vh, 980px); aspect-ratio: 4 / 5; opacity: 0.94; filter: brightness(0.5) saturate(0.7); transform: scale(0.96); transform-origin: 50% 100%; transition: filter 320ms ease, transform 320ms ease, opacity 320ms ease; }
+.actor { position: absolute; bottom: 0; margin: 0; height: min(86vh, 980px); aspect-ratio: 4 / 5; opacity: 1; filter: brightness(0.47) saturate(0.7); transform: scale(0.96); transform-origin: 50% 100%; transition: filter 320ms ease, transform 320ms ease, opacity 320ms ease; }
 .actor:empty { opacity: 0; }
 .actor.is-active { opacity: 1; filter: none; transform: none; z-index: 2; }
 body[data-time="night"] .actor.is-active { filter: brightness(0.9) saturate(0.92); }
@@ -584,7 +584,7 @@ body[data-phase="ending"] .toast { top: auto; bottom: 18px; }
 
   .actor { left: 50% !important; right: auto !important; height: 66vh; bottom: 12vh; margin-left: calc(66vh * -0.4); opacity: 0; transform: none; }
   .actor.is-active { opacity: 1; }
-  body[data-speaker="narrator"] .actor.is-other:not(:empty) { opacity: 0.8; }
+  body[data-speaker="narrator"] .actor.is-other:not(:empty) { opacity: 1; }
   .actors::after { height: 52%; }
   body[data-phase="choice"] .actors, body[data-phase="outcome"] .actors { display: none; }
   body[data-phase="choice"] .scene::after, body[data-phase="outcome"] .scene::after { background: linear-gradient(180deg, rgba(5, 11, 9, 0.6), rgba(5, 11, 9, 0.82) 40%); }
