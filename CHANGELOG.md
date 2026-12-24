@@ -34,7 +34,11 @@ berubah.
   sama di semua perangkat dan tetap berjalan tanpa internet.
 - Menu cepat di bawah layar berisi ikon; di ponsel, Glosarium tetap ada di dalam
   jendela Berkas dan Simpan ada di menu Jeda.
+- **Mode Klasik**, halaman unduhan, dan halaman 404 memakai warna, font, dan foto
+  latar yang sama lewat `klasik.css`.
 - Suara bisa dimatikan dari menu Jeda.
+- Paling banyak dua gambar latar aktif sekaligus, sehingga layar tidak menjadi
+  kosong saat pemain melaju cepat.
 
 ### Teknis
 

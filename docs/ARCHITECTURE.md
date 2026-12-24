@@ -12,7 +12,7 @@ story/*.txt ──(scripts/build-story.mjs)──► js/vn-data.js ──► js/
 - `index.html` memuat `vn.css`, `profile.css`, `js/audio.js`, `js/profile.js`,
   `js/vn-data.js`, `js/vn-media.js`, dan `js/vn.js`. Parameter `?v=` pada aset dinaikkan setiap
   rilis agar cache browser dan WebView tidak memakai berkas lama.
-- `classic.html` memuat `styles.css`, `unslop.css`, `profile.css`,
+- `classic.html` memuat `styles.css`, `unslop.css`, `profile.css`, `klasik.css`,
   `js/profile.js`, `js/color_arcs.js`, `js/data.js`, dan `js/game.js`.
 - `vn.html` hanya mengalihkan ke `index.html`.
 - `download.html` adalah halaman unduhan mandiri dengan CSS inline.
