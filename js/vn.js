@@ -56,6 +56,9 @@
       log: [],
       phase: 'chapter',
       optionOrders: {},
+      puzzles: {},
+      hints: {},
+      build: D.build || '',
       outcome: null,
       lastDelta: null,
       pendingEnding: null,
@@ -527,6 +530,7 @@
       if (!raw) return null;
       var s = JSON.parse(raw);
       if (!s || s.v !== 3 || !byId[s.chapter]) return null;
+      var sameBuild = s.build === (D.build || '');
       var base = freshState(s.startSaga || 1, s.name);
       for (var k in base) if (Object.prototype.hasOwnProperty.call(base, k) && s[k] == null) s[k] = base[k];
       if (!Array.isArray(s.flags)) s.flags = [];
@@ -534,6 +538,16 @@
       if (!Array.isArray(s.visited)) s.visited = [];
       if (!Array.isArray(s.log)) s.log = [];
       if (typeof s.optionOrders !== 'object' || !s.optionOrders) s.optionOrders = {};
+      if (typeof s.puzzles !== 'object' || !s.puzzles) s.puzzles = {};
+      if (typeof s.hints !== 'object' || !s.hints) s.hints = {};
+      if (!sameBuild) {
+        // Susunan bab berubah sejak disimpan: ulangi bab ini dari awal supaya nomor keputusan tetap cocok.
+        s.build = D.build || '';
+        s.optionOrders = {};
+        if (s.phase === 'choice' || s.phase === 'outcome' || s.phase === 'dialogue') {
+          s.phase = 'chapter'; s.beat = 0; s.decision = 0; s.outcome = null; s.lastDelta = null;
+        }
+      }
       if (s.pendingEnding && !endingById[s.pendingEnding]) s.pendingEnding = null;
       return s;
     } catch (e) { return null; }
@@ -811,6 +825,31 @@
     if (c.min && c.min.T != null) out.push('Ancaman ≥ ' + c.min.T);
     return out;
   }
+  function exhibitHtml(ex, key) {
+    return '<figure class="exhibit">' +
+      '<figcaption><b>Lampiran</b>' + fmt(ex.title) + '</figcaption>' +
+      '<div class="exhibit-scroll" tabindex="0" role="region" aria-label="' + esc(plain(ex.title)) + '"><table><thead><tr>' +
+        ex.head.map(function (h) { return '<th scope="col">' + fmt(h) + '</th>'; }).join('') +
+      '</tr></thead><tbody>' +
+        ex.rows.map(function (r) {
+          return '<tr>' + r.map(function (c, i) { return i ? '<td>' + fmt(c) + '</td>' : '<th scope="row">' + fmt(c) + '</th>'; }).join('') + '</tr>';
+        }).join('') +
+      '</tbody></table></div>' +
+      '<p class="exhibit-swipe" aria-hidden="true">Geser tabel ke samping untuk kolom berikutnya →</p>' +
+      (ex.note ? '<p class="exhibit-note">' + fmt(ex.note) + '</p>' : '') +
+      (state.hints[key]
+        ? '<p class="exhibit-hint"><b>Petunjuk</b> ' + fmt(ex.hint) + '</p>'
+        : '<button class="exhibit-ask" id="btn-hint" type="button">Buka petunjuk</button>') +
+      '</figure>';
+  }
+  function puzzleTally() {
+    var out = { solved: 0, seen: 0, clean: 0 };
+    Object.keys(state.puzzles).forEach(function (k) {
+      out.seen += 1;
+      if (state.puzzles[k]) { out.solved += 1; if (!state.hints[k]) out.clean += 1; }
+    });
+    return out;
+  }
   function showChoice() {
     var ch = chapter();
     var choices = choicesOf(ch);
@@ -840,8 +879,10 @@
       for (var j = order.length - 1; j > 0; j -= 1) { var r = Math.floor(Math.random() * (j + 1)); var t = order[j]; order[j] = order[r]; order[r] = t; }
       state.optionOrders[key] = order;
     }
+    els.choice.classList.toggle('has-exhibit', !!choice.exhibit);
     els.choice.innerHTML =
-      '<p class="choice-label">' + (choices.length > 1 ? 'Keputusan ' + (state.decision + 1) + ' dari ' + choices.length : 'Keputusan') + '<span>urutan diacak</span></p>' +
+      '<p class="choice-label">' + (choice.exhibit ? 'Teka-teki' : 'Keputusan') + (choices.length > 1 ? ' ' + (state.decision + 1) + ' dari ' + choices.length : '') + '<span>urutan diacak</span></p>' +
+      (choice.exhibit ? exhibitHtml(choice.exhibit, key) : '') +
       '<div class="options">' +
         order.map(function (i, pos) {
           var opt = choice.options[i];
@@ -857,6 +898,17 @@
     Array.prototype.forEach.call(els.choice.querySelectorAll('[data-choice]'), function (btn) {
       btn.addEventListener('click', function () { choose(parseInt(btn.dataset.choice, 10)); });
     });
+    var wide = els.choice.querySelector('.exhibit-scroll');
+    if (wide && wide.scrollWidth > wide.clientWidth + 4) wide.parentNode.classList.add('is-wide');
+    if ($('btn-hint')) $('btn-hint').onclick = function () {
+      state.hints[key] = 1;
+      sound('flip');
+      save();
+      var p = document.createElement('p');
+      p.className = 'exhibit-hint';
+      p.innerHTML = '<b>Petunjuk</b> ' + fmt(choice.exhibit.hint);
+      this.parentNode.replaceChild(p, this);
+    };
     pushLog('choice', 'you', plain(choice.prompt));
     updateHud();
     save();
@@ -890,6 +942,10 @@
       links: visibleLinks().length - before.links,
       best: (opt.points || 0) >= best
     };
+    if (choice.exhibit) {
+      state.puzzles[ch.id + ':' + state.decision] = state.lastDelta.best ? 1 : 0;
+      state.lastDelta.puzzle = state.lastDelta.best ? 'ok' : 'miss';
+    }
     if (state.notes.indexOf(ch.id) === -1) state.notes.push(ch.id);
     pushLog('outcome', 'you', plain(opt.label) + ' — ' + plain(opt.outcome));
     state.outcome = index;
@@ -952,6 +1008,7 @@
     }
     var d = state.lastDelta || {};
     var chips = [];
+    if (d.puzzle) chips.push('<span class="chip ' + (d.puzzle === 'ok' ? 'up' : 'down') + '">' + (d.puzzle === 'ok' ? 'Teka-teki terpecahkan' : 'Teka-teki meleset') + '</span>');
     if (d.i) chips.push('<span class="chip ' + (d.i > 0 ? 'up' : 'down') + '">Integritas ' + (d.i > 0 ? '+' : '') + d.i + '</span>');
     if (d.l) chips.push('<span class="chip ' + (d.l > 0 ? 'up' : 'down') + '">Kepemimpinan ' + (d.l > 0 ? '+' : '') + d.l + '</span>');
     if (d.t) chips.push('<span class="chip ' + (d.t > 0 ? 'threat-up' : 'threat-down') + '">Ancaman ' + (d.t > 0 ? '+' : '') + d.t + '</span>');
@@ -959,7 +1016,7 @@
     if (d.links > 0) chips.push('<span class="chip thread">Benang merah +' + d.links + '</span>');
     els.outcome.innerHTML =
       (chips.length ? '<div class="chips">' + chips.join('') + '</div>' : '') +
-      '<p class="outcome-label">Catatan Hukum</p>' +
+      '<p class="outcome-label">' + (choice.exhibit ? 'Cara Memecahkannya' : 'Catatan Hukum') + '</p>' +
       '<p class="outcome-why">' + fmt(opt.why) + '</p>' +
       '<div class="outcome-actions"><button class="btn btn-gold" id="btn-next" type="button">' + esc(label) + '</button></div>';
     els.outcome.hidden = false;
@@ -1051,6 +1108,7 @@
     setScene(e.kind === 'final' ? 'agung' : e.kind === 'early' ? 'night' : 'archive', '');
     var kindLabel = e.kind === 'early' ? 'Tamat Lebih Cepat' : e.kind === 'saga' ? 'Akhir Saga ' + roman(e.saga || finished.saga) : 'Akhir Final';
     var totalVisited = state.visited.length;
+    var tally = puzzleTally();
     els.screenEnd.innerHTML =
       '<article class="end-card is-' + e.kind + '">' +
         '<p class="end-kicker">' + esc(kindLabel) + (isNew ? ' · <b>akhir baru terbuka</b>' : '') + '</p>' +
@@ -1064,6 +1122,7 @@
           '<span>Kepemimpinan<strong>' + state.leadership + '</strong></span>' +
           '<span>Ancaman<strong>' + state.threat + '</strong></span>' +
           '<span>Bukti<strong>' + cluesOwned().length + ' / ' + Object.keys(D.clues || {}).length + '</strong></span>' +
+          (tally.seen ? '<span>Teka-teki<strong>' + tally.solved + ' / ' + tally.seen + (tally.clean ? ' · ' + tally.clean + ' tanpa petunjuk' : '') + '</strong></span>' : '') +
           '<span>Berkas dibuka<strong>' + totalVisited + ' / ' + D.chapters.length + '</strong></span>' +
           '<span>Koleksi akhir<strong>' + meta.endings.length + ' / ' + D.endings.length + '</strong></span>' +
         '</div>' +

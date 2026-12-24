@@ -21,7 +21,7 @@ untuk menanam tatanan dunia baru.
 | --- | --- | --- | --- | --- |
 | I | Akar Serabut | Dasar | Kejari Lembah Sari → Kejari Waringin | Calon jaksa → Jaksa Pidum → Jaksa Pidsus → Kasubsi Penyidikan (Ajun Jaksa Madya → Ajun Jaksa) |
 | II | Akar Tunggang | Menengah | Kejari Tanjung Sela → Kejari Bukit Kemuning | Kasi Pidsus (Jaksa Pratama → Jaksa Muda) → Plt. Kajari → Kajari |
-| III | Batang | Sulit | Kejati Nusa Karya | Aspidsus → Wakajati → Plt. Kajati → Kajati |
+| III | Batang | Sulit | Kejati Nusa Karya → Kejati Kepulauan Sagara → Kejati Nusa Karya | Aspidsus → Wakajati → Plt. Kajati → Kajati |
 | IV | Dahan | Sangat Sulit | Kejaksaan Agung (Gedung Bundar) | Direktur Penyidikan → Plt. JAM Pidsus → JAM Pidsus |
 | V | Mahkota | Ekstrem | Jakarta, pusat kekuasaan | Wakil Jaksa Agung → Plt. Jaksa Agung → Jaksa Agung |
 | VI | Kanopi | Global | Lintas negara | Jaksa Agung Republik Indonesia |
@@ -50,8 +50,9 @@ pengesampingan perkara dan kasasi demi kepentingan hukum oleh Jaksa Agung.
 
 Kenaikan jabatan disertai mutasi: Kejari Lembah Sari (praktik calon jaksa),
 Kejari Waringin, Kejari Tanjung Sela, Kejari Bukit Kemuning, Kejati Nusa
-Karya, lalu Kejaksaan Agung. Bila tokoh bertahan di satuan kerja yang sama
-(Kasubsi di Waringin, Wakajati dan Kajati di Nusa Karya), cerita menyebut
+Karya, Kejati Kepulauan Sagara, kembali ke Kejati Nusa Karya, lalu Kejaksaan
+Agung. Bila tokoh bertahan di satuan kerja yang sama
+(Kasubsi di Waringin, Plt. Kajati dan Kajati di Nusa Karya), cerita menyebut
 alasannya sebagai pengecualian.
 
 ## Benang merah lintas saga
@@ -100,7 +101,16 @@ alasannya sebagai pengecualian.
 11. **Rio Pradana.** Operator arisan daring di Saga I memakai KTP palsu atas
     nama "R. Pradipta". Empat belas tahun kemudian ia adalah petugas pendaftar
     T-114 di "pabrik nama" Saint Corvin (Saga VI).
-12. **"Ada orang Kejaksaan juga."** Suara utusan di rekaman Hakim Agung Paulus
+12. **Kapal rampasan → Tunas → Lintang Timur.** Uang jaminan pembeli kapal
+    rampasan di Kepulauan Sagara (Saga III) dibayar CV Tunas Keamanan di Bandar
+    Karya. Pelat cetak nama "Lintang Timur" yang ditemukan di palka kapal induk
+    baru terpasang pada kapal penyelundup bijih di Selat Damar (Saga IV). Awak
+    yang diselamatkan atau hilang, dan kapal yang diserahkan kepada nelayan,
+    kembali di epilog.
+13. **Jam kanan Galang.** Juru ledak Simpang Lima mencatat waktu pembayarnya
+    di jam kedua (Saga III). Selisih jamnya sama dengan jam di tangan Kael di
+    anjungan *Aster Grey* (Saga VI).
+14. **"Ada orang Kejaksaan juga."** Suara utusan di rekaman Hakim Agung Paulus
     (Saga IV) adalah kurir Sekretariat Pimpinan yang namanya kelak muncul di
     ponsel ajudan Wakil Jaksa Agung.
 
@@ -126,51 +136,52 @@ alasannya sebagai pengecualian.
 | 9 | Bupati di Ujung Dermaga | Bupati Hartawan Lubis | Kasi Intel yang paling ramah adalah pembocor. Ponsel bupati menyimpan panggilan ke "BW". |
 | 10 | Kemuning Memilih | Tim calon Nomor 1, korlap Kaswadi, PKDD | Nenek pemungut brondolan dilaporkan kebun yang HGU-nya sudah habis. Amplop pilkada berbentuk saldo dompet elektronik, dan lembaga kajian ibu kota menguji model persuasi untuk "pelanggan nasional". |
 
-### Saga III · Batang (Akta 11–15)
+### Saga III · Batang (Akta 11–16)
 
 | Akta | Judul | Pelaku | Twist |
 | --- | --- | --- | --- |
 | 11 | Debitur Hantu | Direksi Bank Karya | Debitur fiktif memakai identitas peminjam DanaKilat, termasuk orang-orang dari Saga I. |
 | 12 | Tenda yang Tak Pernah Tiba | Yayasan istri gubernur | Dana bencana dikorupsi; pertanyaan tuntutan pidana mati dalam keadaan tertentu. |
-| 13 | Bom di Simpang Lima | Profesional bayaran | Endah gugur sebelum bersaksi. Kelompok yang dituduh hanya kambing hitam. |
-| 14 | Jaringan Tunas | Gubernur Surya Atmaja, Wibisono | Jaringan Tunas adalah mesin cuci uang Wiratama Group; perintah datang dari "Jalan Merdeka". |
-| 15 | Dinding yang Berlubang | Kalapas Benny Tarigan, bandar "Pakde" | Mahasiswa kurir, sipir pengambil paket, dan dompet kripto atas nama Bu Ratih dari Saga I. Uangnya ditarik ke Corvin Digital Custody, yang juga membayar Garda Holding pembakar Waringin. |
+| 13 | Kapal yang Dilelang Tiga Kali | CV Tunas Bahari, Asisten Pengawasan Yusran | Satu kapal rampasan dilelang tiga kali dengan nama berbeda dan selalu dibeli pemilik lamanya. Direktur pembelinya tukang becak yang namanya dipinjam. Orang yang memberi tahu jadwal patroli adalah pengawas yang datang paling pagi. |
+| 14 | Bom di Simpang Lima | Profesional bayaran | Endah gugur sebelum bersaksi. Kelompok yang dituduh hanya kambing hitam. |
+| 15 | Jaringan Tunas | Gubernur Surya Atmaja, Wibisono | Jaringan Tunas adalah mesin cuci uang Wiratama Group; perintah datang dari "Jalan Merdeka". |
+| 16 | Dinding yang Berlubang | Kalapas Benny Tarigan, bandar "Pakde" | Mahasiswa kurir, sipir pengambil paket, dan dompet kripto atas nama Bu Ratih dari Saga I. Uangnya ditarik ke Corvin Digital Custody, yang juga membayar Garda Holding pembakar Waringin. |
 
-### Saga IV · Dahan (Akta 16–19)
-
-| Akta | Judul | Pelaku | Twist |
-| --- | --- | --- | --- |
-| 16 | Gedung Bundar | Pejabat kementerian | Kuota ekspor bijih dijual; sahabat lama Dimas punya utang budi pada Wiratama. |
-| 17 | Kuota Bijih | Menteri Iskandar Mulya, Baskara Wiratama | Baskara menyerahkan bukti terhadap menteri: korban yang ia pilih adalah saingannya. |
-| 18 | Palu yang Dibeli | Makelar perkara | Putusan kasasi hendak dibeli; uang tunai menumpuk di rumah mantan pejabat pengadilan. Suara "orang Kejaksaan" di rekaman hakim agung adalah kurir Sekretariat Pimpinan. |
-| 19 | Wajah Palsu | Wakil Jaksa Agung Johan Saputra | Video suap protagonis adalah rekayasa dari data Kilat Data; atasan sendiri yang memesannya. |
-
-### Saga V · Mahkota (Akta 20–23)
+### Saga IV · Dahan (Akta 17–20)
 
 | Akta | Judul | Pelaku | Twist |
 | --- | --- | --- | --- |
-| 20 | Merpati | Kirana Adiwangsa, kepala staf Wakil Presiden | Pengirim amplop merpati membuka wajahnya: setiap kemenangan protagonis menyingkirkan saingan faksinya. Buku kurir mencatat sebelas jaksa lain yang juga "dibantu", salah satunya "E. Larasati". |
-| 21 | Data Rakyat | PT Kilat Data Nusantara | Data 80 juta peminjam DanaKilat diolah menjadi peta pemilih (Proyek Cermin) dan arsip pemerasan (Arsip Merah). Konsultan Kanopi membawa kunci "MEJA" berisi pesanan tujuh klien bernomor. Jaksa Agung Arief sendiri diperas dan mundur. |
-| 22 | Kursi Kosong | Faksi Wakil Presiden, Lukas Brenner | Surat keterangan medis ditulis sebelum Presiden diperiksa, dan infusnya diganti atas perintah "Pak Lukas". Kirana berbalik dan menyerahkan Nota Kesepahaman Kanopi. |
-| 23 | Mahkota | Wakil Presiden Hartono Sasmita, Lukas Brenner | Wapres menghadapi proses pemberhentian di DPR, MK, dan MPR; direktur Kanopi Advisory mencoba pulang dengan paspor diplomatik. Mahkota ternyata hanya "piring di meja yang lebih besar". |
+| 17 | Gedung Bundar | Pejabat kementerian | Kuota ekspor bijih dijual; sahabat lama Dimas punya utang budi pada Wiratama. |
+| 18 | Kuota Bijih | Menteri Iskandar Mulya, Baskara Wiratama | Baskara menyerahkan bukti terhadap menteri: korban yang ia pilih adalah saingannya. |
+| 19 | Palu yang Dibeli | Makelar perkara | Putusan kasasi hendak dibeli; uang tunai menumpuk di rumah mantan pejabat pengadilan. Suara "orang Kejaksaan" di rekaman hakim agung adalah kurir Sekretariat Pimpinan. |
+| 20 | Wajah Palsu | Wakil Jaksa Agung Johan Saputra | Video suap protagonis adalah rekayasa dari data Kilat Data; atasan sendiri yang memesannya. |
 
-### Saga VI · Kanopi (Akta 24–27)
-
-| Akta | Judul | Pelaku | Twist |
-| --- | --- | --- | --- |
-| 24 | Arbitrase Senyap | Halcyon Meridian Group | Gugatan arbitrase US$8,4 miliar untuk menghentikan penuntutan. Arbiter Adrian Wexley punya hubungan tersembunyi dengan penggugat; bukti suap bisa menggugurkan klaim. |
-| 25 | Kabel di Dasar Laut | Edmund Kael, perwira intelijen Federasi Arvena | Kapal riset *Aster Grey* menyadap kabel bawah laut. Buron dari Saga II ada di anjungannya, dan datanya dikirim ke dua tujuan yang dibayar Corvin Futures. |
-| 26 | Dua Bendera | Arvena dan Sorin | Dua negara yang saling mengancam memakai firma hukum yang sama. Tujuh dana perwalian di Saint Corvin; salah satunya, Weaver Trust, milik "E.L.". Corvin Papers menanam namamu lewat petugas T-114, yang ternyata Rio Pradana dari Saga I. |
-| 27 | Dewan Bayangan | Dewan Kanopi, Dr. Ilse Varga | Otoritas Integritas Global dan mesin penilai LUMEN adalah wajah terhormat Kanopi. Kursi Asia Tenggara ditawarkan kepadamu, dan suara Penenun cocok 97% dengan Endah. |
-
-### Saga VII · Benih (Akta 28–31)
+### Saga V · Mahkota (Akta 21–24)
 
 | Akta | Judul | Pelaku | Twist |
 | --- | --- | --- | --- |
-| 28 | Penenun | Endah Larasati | Makam Endah berisi orang lain: Sumarni, yang tewas di mobilnya. Endah hidup dengan paspor "Elena Laras" dan menduduki kursi Asia Tenggara Dewan Kanopi. |
-| 29 | Konvensi | Dr. Ilse Varga, Rizal Fahmi, Lukas Brenner | Pasal 9 Konvensi menempatkan LUMEN di atas pengadilan setiap negara, dan LUMEN memberi skor merah kepada Presiden. Endah bisa berbalik bila ponsel Sumarni ditemukan. |
-| 30 | Istana Kaca | Bondan Satria, PT Cakra Survei Nusantara | Presiden yang kamu selamatkan di Saga V menang dengan model persuasi yang dijual murah Kanopi: racun yang ditanam supaya LUMEN kelak bisa menilainya "merah". |
-| 31 | Akar dan Kanopi | Seluruh jaringan | Penembak di balkon pleno, pemungutan suara Konvensi, dan pilihan terakhir: menolak atau menerima kewenangan tanpa batas. |
+| 21 | Merpati | Kirana Adiwangsa, kepala staf Wakil Presiden | Pengirim amplop merpati membuka wajahnya: setiap kemenangan protagonis menyingkirkan saingan faksinya. Buku kurir mencatat sebelas jaksa lain yang juga "dibantu", salah satunya "E. Larasati". |
+| 22 | Data Rakyat | PT Kilat Data Nusantara | Data 80 juta peminjam DanaKilat diolah menjadi peta pemilih (Proyek Cermin) dan arsip pemerasan (Arsip Merah). Konsultan Kanopi membawa kunci "MEJA" berisi pesanan tujuh klien bernomor. Jaksa Agung Arief sendiri diperas dan mundur. |
+| 23 | Kursi Kosong | Faksi Wakil Presiden, Lukas Brenner | Surat keterangan medis ditulis sebelum Presiden diperiksa, dan infusnya diganti atas perintah "Pak Lukas". Kirana berbalik dan menyerahkan Nota Kesepahaman Kanopi. |
+| 24 | Mahkota | Wakil Presiden Hartono Sasmita, Lukas Brenner | Wapres menghadapi proses pemberhentian di DPR, MK, dan MPR; direktur Kanopi Advisory mencoba pulang dengan paspor diplomatik. Mahkota ternyata hanya "piring di meja yang lebih besar". |
+
+### Saga VI · Kanopi (Akta 25–28)
+
+| Akta | Judul | Pelaku | Twist |
+| --- | --- | --- | --- |
+| 25 | Arbitrase Senyap | Halcyon Meridian Group | Gugatan arbitrase US$8,4 miliar untuk menghentikan penuntutan. Arbiter Adrian Wexley punya hubungan tersembunyi dengan penggugat; bukti suap bisa menggugurkan klaim. |
+| 26 | Kabel di Dasar Laut | Edmund Kael, perwira intelijen Federasi Arvena | Kapal riset *Aster Grey* menyadap kabel bawah laut. Buron dari Saga II ada di anjungannya, dan datanya dikirim ke dua tujuan yang dibayar Corvin Futures. |
+| 27 | Dua Bendera | Arvena dan Sorin | Dua negara yang saling mengancam memakai firma hukum yang sama. Tujuh dana perwalian di Saint Corvin; salah satunya, Weaver Trust, milik "E.L.". Corvin Papers menanam namamu lewat petugas T-114, yang ternyata Rio Pradana dari Saga I. |
+| 28 | Dewan Bayangan | Dewan Kanopi, Dr. Ilse Varga | Otoritas Integritas Global dan mesin penilai LUMEN adalah wajah terhormat Kanopi. Kursi Asia Tenggara ditawarkan kepadamu, dan suara Penenun cocok 97% dengan Endah. |
+
+### Saga VII · Benih (Akta 29–32)
+
+| Akta | Judul | Pelaku | Twist |
+| --- | --- | --- | --- |
+| 29 | Penenun | Endah Larasati | Makam Endah berisi orang lain: Sumarni, yang tewas di mobilnya. Endah hidup dengan paspor "Elena Laras" dan menduduki kursi Asia Tenggara Dewan Kanopi. |
+| 30 | Konvensi | Dr. Ilse Varga, Rizal Fahmi, Lukas Brenner | Pasal 9 Konvensi menempatkan LUMEN di atas pengadilan setiap negara, dan LUMEN memberi skor merah kepada Presiden. Endah bisa berbalik bila ponsel Sumarni ditemukan. |
+| 31 | Istana Kaca | Bondan Satria, PT Cakra Survei Nusantara | Presiden yang kamu selamatkan di Saga V menang dengan model persuasi yang dijual murah Kanopi: racun yang ditanam supaya LUMEN kelak bisa menilainya "merah". |
+| 32 | Akar dan Kanopi | Seluruh jaringan | Penembak di balkon pleno, pemungutan suara Konvensi, dan pilihan terakhir: menolak atau menerima kewenangan tanpa batas. |
 
 ## Struktur cabang
 
@@ -198,6 +209,8 @@ Contoh cabang yang bergabung kembali dan bercabang lagi:
 | 2551 Empat Puluh Dua Titik Merah | Pemaafan hakim untuk Mbah Darmi (2502) | 2503 | HGU kebun yang sudah habis; benih perkara Kemuning Agro. |
 | 2552 → 2553 → 2554 | Sumber saldo amplop digital (2503) | 2504 atau 2554 | Cabang berlapis. Dari 2553, saksi PKDD bisa menyeberang langsung ke cabang serangan fajar (2554) yang biasanya dibuka dari 2504. |
 | 3551 → 3552 | Mahasiswa kurir (3502) | 3503 | Penyerahan di bawah pengawasan; kurir bisa hilang (akhir **Kurir yang Hilang**). |
+| 3651 Sandi di Bawah Kompor | Buku nakhoda (3602) | 3603 | Teka-teki sandi; menunjuk orang dalam yang membocorkan jadwal patroli. |
+| 3652 → 3653 | Jadwal patroli jebakan (3604) | 3605 | Penyergapan di laut; anak buah kapal selamat atau hilang (akhir **Hilang di Laut**). |
 | 4352 → 4353 | Rekaman Hakim Agung Paulus | 4303 | Pencocokan suara "orang Kejaksaan"; klarifikasi informal bisa berujung akhir **Kursi Staf Ahli**. Membuka opsi KPK di 4403 walau Bagas tidak bekerja sama. |
 | 4451 bgs16 | Bagas dituntut ke LPKA (Saga I) | 4403 | Bagas bisa kembali (`bagas_kembali`), mengubah cabang 6351. |
 | 5252 → 5253 | Tamu kedua di Ruang Dingin 7 | 5203 | Konsultan asing, hak konsuler, kunci "MEJA"; pemaksaan berujung akhir **Kunci yang Dipaksa**. |
@@ -206,6 +219,31 @@ Contoh cabang yang bergabung kembali dan bercabang lagi:
 | 5352 Rumah Aman | Ancaman ≥ 90 | 5305 | Kirana bisa selamat atau tewas; memengaruhi epilog final. |
 | 6451 Kalimat Kunci | Pilihan di 6403 | 6404 | Rekaman Dewan dan suara Penenun, pembuka Saga VII. |
 | 7451 Balkon Timur | Ancaman ≥ 95 | 7402 atau akhir | Pleno aman, protagonis terluka, atau gugur (akhir **Tumbang di Ujung**). |
+
+## Teka-teki berlampiran
+
+Empat belas keputusan menampilkan tabel data perkara. Jawabannya tidak bisa
+ditebak dari nada kalimat; pemain harus menghitung atau mencocokkan sendiri.
+Tingkatnya naik dari pembagian sederhana sampai kombinasi suara. Petunjuk boleh
+dibuka tanpa mengurangi poin, dan layar akhir mencatat berapa yang terpecahkan
+tanpa petunjuk.
+
+| Bab | Teka-teki | Kemampuan yang diuji |
+| --- | --- | --- |
+| 1103 | Berat yang sebenarnya | Perbandingan timbangan |
+| 1402 | Laporan yang mustahil | Mencocokkan tanggal |
+| 2202 | Sumber kromium | Membaca perubahan sepanjang sungai |
+| 2504 | Desa kelima belas menit | Urutan rute dan waktu tempuh |
+| 3103 | Uang yang berputar | Selisih masuk dan keluar tiap rekening |
+| 3305 | Jam yang luntur | Koreksi selisih jam |
+| 3601 | Kapal dengan nama lain | Memilih ciri yang tidak bisa diubah: lunas dan pelat galangan |
+| 3651 | Sandi nakhoda | Kata dibalik dan digeser satu huruf |
+| 3603 | Pendamping lelang | Pola penawaran satu persen |
+| 4302 | Penerima yang sebenarnya | Urutan tanggal dan jumlah uang |
+| 5103 | Cek yang hilang dari buku | Rekonsiliasi saldo |
+| 6404 | Tujuh kursi Dewan | Logika tempat duduk |
+| 7304 | Kapan Istana tahu | Metadata dokumen |
+| 7403 | Menghitung suara | Koalisi dua pertiga suara |
 
 ## Statistik
 
@@ -219,7 +257,7 @@ Contoh cabang yang bergabung kembali dan bercabang lagi:
 
 ## Peta akhir
 
-Total **69 akhir**: 40 akhir cepat, 20 akhir saga (tiga atau empat per saga
+Total **73 akhir**: 44 akhir cepat, 20 akhir saga (tiga atau empat per saga
 I–VI), dan 9 akhir final. Akhir saga dan final dipilih dari yang paling khusus ke yang
 paling umum; yang terakhir di setiap kelompok selalu tersedia.
 
@@ -227,7 +265,7 @@ paling umum; yang terakhir di setiap kelompok selalu tersedia.
 | --- | --- | --- |
 | I | Jaksa Stempel, Amplop Pertama, Umpan Terakhir, Jalan Lintas, Jaksa Titipan | Akar yang Terbaca → Jaksa Kampung → Benang yang Terputus |
 | II | Wakaf Haji Darsa, Sungai yang Dibeli, Tahanan yang Lepas, Karangan Bunga, Mobil dari Pendopo, Calon yang Dijebak, Kajari Viral | Akar Tunggang → Kemuning yang Jernih → Kajari Pesisir → Kota yang Tenang |
-| III | Debitur yang Dikorbankan, Tenda yang Kosong, Kambing Hitam, Bukit Pinus, Kurir yang Hilang, Dompet yang Raib | Batang yang Kokoh → Dinding yang Runtuh → Kajati Nusa Karya → Batang yang Retak |
+| III | Debitur yang Dikorbankan, Tenda yang Kosong, Setia di Lantai Tujuh, Tanda Tangan Keempat, Hilang di Laut, Penjaga Laut, Kambing Hitam, Bukit Pinus, Kurir yang Hilang, Dompet yang Raib | Batang yang Kokoh → Dinding yang Runtuh → Kajati Nusa Karya → Batang yang Retak |
 | IV | Sahabat yang Dilindungi, Palu yang Dibeli, Wajah yang Runtuh, Kursi Staf Ahli | Dahan yang Teguh → Jaksa Agung Muda → Dahan yang Patah |
 | V | Sangkar Emas, Arsip Merah, Kudeta Selembar Kertas, Kekebalan yang Dilanggar, Kunci yang Dipaksa | Mahkota di Bawah Hukum → Jaksa Agung → Mahkota yang Utuh |
 | VI | Damai yang Dibeli, Tawanan yang Ditukar, Bukti Curian, Kursi Ketujuh, Impunitas yang Ditawar | Kanopi Tersingkap → Jaksa di Panggung Dunia → Kanopi yang Rapat |
@@ -262,7 +300,9 @@ UU 7/2017 tentang Pemilu (Sentra Gakkumdu); UU 1/2015 jo. UU 8/2015 jo. UU 10/20
 tentang Pilkada (politik uang, Pasal 187A); UU 22/2022 tentang Pemasyarakatan;
 Pedoman Jaksa Agung 18/2021 (rehabilitasi penyalah guna narkotika); UU 4/2023
 dan POJK 27/2024 (pengawasan aset kripto oleh OJK); UU 6/2011 tentang Keimigrasian;
-UU 1/2006 tentang Bantuan Timbal Balik; UU 1/1979 tentang Ekstradisi; UU 24/2000
+UU 21/2007 tentang Pemberantasan TPPO (korban tidak dipidana, Pasal 18);
+UU 31/2004 jo. UU 45/2009 tentang Perikanan; PMK 122/2023 (lelang) dan PMK
+145/PMK.06/2021 (barang rampasan negara); UU 1/2006 tentang Bantuan Timbal Balik; UU 1/1979 tentang Ekstradisi; UU 24/2000
 tentang Perjanjian Internasional; Perpres 13/2018 tentang pemilik manfaat;
 UUD 1945 Pasal 7A, 7B, dan 8 (pemberhentian dan penggantian Presiden/Wakil
 Presiden); Konvensi Wina 1961 dan 1963; UNCLOS (UU 17/1985); UNCAC.

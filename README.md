@@ -12,16 +12,18 @@ dewan bayangan internasional yang ingin menanam tatanan dunia baru.
 > adalah fiksi untuk edukasi. Game ini bukan produk resmi dan tidak berafiliasi
 > dengan Kejaksaan RI.
 
-## Ringkasan (versi 12.0.0)
+## Ringkasan (versi 12.1.0)
 
-- **7 saga**, **31 akta**, **206 bab** (157 bab utama dan 49 cabang)
+- **7 saga**, **32 akta**, **217 bab** (165 bab utama dan 52 cabang)
 - **17 jenjang jabatan**, dari calon jaksa sampai Jaksa Agung, dengan mutasi
   antarsatuan kerja
-- **257 keputusan** dengan **688 pilihan**, masing-masing dengan akibat dan
+- **287 keputusan** dengan **777 pilihan**, masing-masing dengan akibat dan
   penjelasan hukum
-- **69 akhir**: 40 akhir cepat, 20 akhir saga, dan 9 akhir final
-- **133 bukti**, **103 tokoh**, **74 istilah** glosarium, **30 rujukan** hukum
-- Sekitar **71 ribu kata** naskah, ditulis dalam format teks di `story/`
+- **14 teka-teki berlampiran**: tabel data asli perkara yang harus dihitung
+  sendiri, dengan petunjuk opsional
+- **73 akhir**: 44 akhir cepat, 20 akhir saga, dan 9 akhir final
+- **143 bukti**, **108 tokoh**, **81 istilah** glosarium, **34 rujukan** hukum
+- Sekitar **79 ribu kata** naskah, ditulis dalam format teks di `story/`
 - Mode **visual novel** dan **mode klasik** berbasis kuis
 - Versi web, **APK Android offline**, dan **aplikasi desktop Windows portable**
 
@@ -36,7 +38,7 @@ internasional yang menaungi semuanya.
 | --- | --- | --- | --- | --- |
 | I | Akar Serabut | Dasar | Kejari Lembah Sari → Kejari Waringin | Calon jaksa → Jaksa Pidum → Jaksa Pidsus → Kasubsi Penyidikan |
 | II | Akar Tunggang | Menengah | Kejari Tanjung Sela → Kejari Bukit Kemuning | Kasi Pidsus → Plt. Kajari → Kajari |
-| III | Batang | Sulit | Kejati Nusa Karya | Aspidsus → Wakajati → Plt. Kajati → Kajati |
+| III | Batang | Sulit | Kejati Nusa Karya → Kejati Kepulauan Sagara → Kejati Nusa Karya | Aspidsus → Wakajati → Plt. Kajati → Kajati |
 | IV | Dahan | Sangat Sulit | Kejaksaan Agung | Direktur Penyidikan → Plt. JAM Pidsus → JAM Pidsus |
 | V | Mahkota | Ekstrem | Jakarta, pusat kekuasaan | Wakil Jaksa Agung → Plt. Jaksa Agung → Jaksa Agung |
 | VI | Kanopi | Global | Lintas negara | Jaksa Agung Republik Indonesia |
@@ -60,7 +62,7 @@ cerita.
 | 6 | Plt. Kepala Kejari | Kejari Tanjung Sela | Batas mandat (UU 30/2014), Jaksa Pengacara Negara, kebocoran internal |
 | 7 | Kepala Kejari | Kejari Bukit Kemuning | Serah terima perkara, Forkopimda, pilkada dan Sentra Gakkumdu, pemaafan hakim |
 | 8 | Aspidsus | Kejati Nusa Karya | Supervisi dan pengambilalihan perkara Kejari |
-| 9 | Wakil Kepala Kejati | Kejati Nusa Karya | Pengawasan disiplin, pengamanan pimpinan |
+| 9 | Wakil Kepala Kejati | Kejati Kepulauan Sagara, lalu Kejati Nusa Karya | Pengawasan disiplin, lelang barang rampasan, korban perdagangan orang, pengamanan pimpinan |
 | 10 | Plt. Kepala Kejati | Kejati Nusa Karya | Kepemimpinan krisis, keselamatan saksi |
 | 11 | Kepala Kejati | Kejati Nusa Karya (pengecualian) | Rencana tuntutan, pengawasan lapas, aset kripto, bantuan hukum timbal balik |
 | 12 | Direktur Penyidikan | Kejaksaan Agung | Penyidikan nasional, kerugian negara vs. kerugian lingkungan |
@@ -83,8 +85,9 @@ cerita.
   amplop digital lewat dompet elektronik, dan lembaga kajian dari ibu kota
   yang menguji model persuasi pemilih di kabupatenmu.
 - **Saga III · Batang.** Debitur fiktif dari data peminjam, dana bencana yang
-  dikorupsi, bom yang menewaskan mentormu, dan Jaringan Tunas yang menerima
-  perintah dari "Jalan Merdeka". Sebagai Kajati, kamu menemukan lapas yang
+  dikorupsi, kapal rampasan di Kepulauan Sagara yang tiga kali dilelang kepada
+  pemilik lamanya, bom yang menewaskan mentormu, dan Jaringan Tunas yang
+  menerima perintah dari "Jalan Merdeka". Sebagai Kajati, kamu menemukan lapas yang
   dindingnya berlubang: kurir narkoba mahasiswa, kalapas yang menutup mata,
   dan dompet kripto yang uangnya mengalir ke kustodian di Saint Corvin.
 - **Saga IV · Dahan.** Kuota bijih, sahabat yang dibeli dengan jantung anaknya,
@@ -168,13 +171,13 @@ APK yang saat ini tersimpan di repositori:
 
 - Berkas: [`download/JAKSA-Penjaga-Keadilan-v11.0.4.apk`](download/JAKSA-Penjaga-Keadilan-v11.0.4.apk)
 - Versi: **11.0.4** (`versionCode 54`), **masih berisi cerita lama** sebelum
-  rombak total 12.0.0
+  rombak total 12
 - Minimum Android: **6.0 (API 23)**
 - SHA-256: lihat [`download/JAKSA-Penjaga-Keadilan-v11.0.4.apk.sha256`](download/JAKSA-Penjaga-Keadilan-v11.0.4.apk.sha256)
 
-Versi kode saat ini adalah **12.0.0** (`versionCode 55`). Build ulang APK dengan
+Versi kode saat ini adalah **12.1.0** (`versionCode 56`). Build ulang APK dengan
 `./scripts/build-apk.sh` (lihat **Build APK**) agar paket berisi cerita baru;
-workflow CI juga menghasilkan APK 12.0.0 sebagai artifact.
+workflow CI juga menghasilkan APK 12.1.0 sebagai artifact.
 
 APK saat ini ditandatangani dengan sertifikat debug untuk pengujian. Untuk distribusi publik, gunakan keystore rilis sendiri (lihat bagian **Build APK**).
 
@@ -190,7 +193,7 @@ npm run build:windows
 Hasil build:
 
 ```text
-download/JAKSA-Penjaga-Keadilan-v12.0.0-windows-x64.zip
+download/JAKSA-Penjaga-Keadilan-v12.1.0-windows-x64.zip
 ```
 
 Ekstrak ZIP, lalu jalankan `JAKSA-Penjaga-Keadilan.exe`. Progres permainan disimpan di `localStorage` Electron, dipisahkan per profil pemain. Tautan peraturan eksternal dibuka di browser default.
@@ -285,9 +288,11 @@ npm run check:story   # validasi + simulasi permainan
 `check:story` memastikan `js/vn-data.js` tidak basi, memeriksa struktur
 (target, opsi, ending cadangan, sambungan antarsaga), lalu menyimulasikan
 ribuan permainan dengan strategi terbaik, terburuk, acak, campuran, bertahan,
-dan integritas rendah. Pada versi 12.0.0 seluruh 176 bab dan 53 akhir dapat
-dicapai, dan jalur terbaik dari Saga I sampai akhir final bernilai 2069/2069
-poin.
+dan integritas rendah. Pemeriksaan ini juga menghitung ulang jawaban setiap
+teka-teki langsung dari tabelnya (`scripts/check-puzzles.mjs`) dan menjaga agar
+jawaban terbaik tidak bisa ditebak dari panjang teksnya. Pada versi 12.1.0
+seluruh 217 bab dan 73 akhir dapat dicapai, dan jalur terbaik dari Saga I sampai
+akhir final bernilai 2699/2699 poin.
 
 ### Tanda tangan rilis
 

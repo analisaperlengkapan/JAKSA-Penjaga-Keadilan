@@ -493,7 +493,7 @@ button.option:hover { border-color: var(--gold); background: #202838; transform:
 }
 .option.is-locked { opacity: 0.5; border-style: dashed; cursor: not-allowed; }
 .option.is-locked b { color: var(--dim); }
-.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+.chips { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 12px; }
 .chip {
   padding: 3px 10px;
   border: 1px solid rgba(255, 255, 255, 0.12);
@@ -509,6 +509,53 @@ button.option:hover { border-color: var(--gold); background: #202838; transform:
 .outcome-label { margin: 0; color: var(--gold); font: 600 11px var(--mono); letter-spacing: 0.14em; text-transform: uppercase; }
 .outcome-why { margin: 6px 0 14px; color: #d6cebd; font-size: 15px; }
 .outcome-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+
+/* ---------- lampiran teka-teki ---------- */
+.exhibit {
+  margin: 0 0 14px;
+  padding: 14px;
+  border: 1px solid var(--line-2);
+  border-radius: 13px;
+  background: #ece3cd;
+  color: #2a2418;
+}
+.exhibit figcaption { margin-bottom: 10px; font-weight: 600; line-height: 1.4; }
+.exhibit figcaption b {
+  display: block;
+  color: #8a3327;
+  font: 600 10.5px var(--mono);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.exhibit-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.exhibit-scroll:focus-visible { outline: 2px solid #8a3327; outline-offset: 2px; }
+.exhibit table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.35; }
+.exhibit th, .exhibit td { padding: 7px 10px; border-bottom: 1px solid rgba(42, 36, 24, 0.2); text-align: left; vertical-align: top; }
+.exhibit thead th { border-bottom: 2px solid rgba(42, 36, 24, 0.5); font: 600 11.5px var(--mono); }
+.exhibit tbody th { font-weight: 600; }
+.exhibit tbody tr:last-child > * { border-bottom: 0; }
+.exhibit-note { margin: 10px 0 0; font-size: 14px; line-height: 1.5; }
+.exhibit-hint { margin: 10px 0 0; padding: 9px 12px; border-left: 3px solid #8a3327; background: rgba(138, 51, 39, 0.09); font-size: 14px; line-height: 1.5; }
+.exhibit-hint b { color: #8a3327; }
+.exhibit-ask {
+  margin-top: 10px;
+  padding: 8px 14px;
+  border: 1px solid rgba(138, 51, 39, 0.55);
+  border-radius: 999px;
+  background: transparent;
+  color: #7a2b20;
+  font: 600 12.5px var(--mono);
+}
+.exhibit-swipe { display: none; margin: 8px 0 0; color: #7a2b20; font: 600 11.5px var(--mono); }
+.exhibit.is-wide .exhibit-swipe { display: block; }
+.exhibit.is-wide .exhibit-scroll { box-shadow: inset -14px 0 12px -12px rgba(42, 36, 24, 0.45); }
+@media (max-width: 640px) {
+  .exhibit { padding: 12px 10px; }
+  .exhibit table { font-size: 13px; }
+  .exhibit thead th { font-size: 10.5px; }
+  .exhibit th, .exhibit td { padding: 6px 5px; }
+}
+.exhibit-ask:hover { background: rgba(138, 51, 39, 0.12); }
 
 /* ---------- kartu berkas (awal bab) ---------- */
 .chapter-wrap { display: grid; place-items: center; min-height: clamp(400px, 60vh, 580px); }

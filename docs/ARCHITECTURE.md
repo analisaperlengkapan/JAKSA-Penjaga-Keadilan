@@ -40,6 +40,7 @@ Bentuk data hasil kompilasi (disingkat):
 
 ```js
 window.VN_DATA = {
+  build, // sidik susunan bab; berubah bila jumlah bab, beat, atau opsi berubah
   title, subtitle, tagline, intro, disclaimer, creator, closing, defaultName,
   cast: { kunci: { name, initials, role, label, tone, look, intro } },
   sagas: [{ number, title, difficulty, blurb, start, stats, flags, acts }],
@@ -50,7 +51,7 @@ window.VN_DATA = {
     branch, after, next, end, routes: [{ if, next | end | fin }],
     beats: [{ who, text, if }],
     choices: [{
-      prompt,
+      prompt, exhibit: { title, head, rows, note, hint }, // exhibit hanya pada teka-teki
       options: [{
         label, points, integrity, leadership, threat, flags, if,
         next | end | fin, routes, outcome, why

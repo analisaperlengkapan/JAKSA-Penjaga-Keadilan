@@ -2,6 +2,54 @@
 
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/).
 
+## [12.1.0] - 2026-12-24
+
+Teka-teki yang benar-benar dipecahkan, satu provinsi baru, dan pilihan yang
+tidak bisa lagi ditebak dari panjang teksnya. Simpanan versi 12.0.0 tetap bisa
+dilanjutkan; bab yang sedang dimainkan diulang dari awal.
+
+### Cerita
+
+- **Akta baru: *Kapal yang Dilelang Tiga Kali*** (Akta 13, Wakajati Kepulauan
+  Sagara). Protagonis kini benar-benar pindah provinsi saat naik menjadi
+  Wakajati. Satu kapal rampasan dilelang tiga kali dan selalu kembali ke pemilik
+  lamanya; anak buah kapal ternyata korban perdagangan orang; direktur pembeli
+  kapal adalah tukang becak yang namanya dipinjam; dan pembocor jadwal patroli
+  ada di kantor sendiri. Sebelas bab baru dengan cabang berlapis dan empat akhir
+  cepat: Setia di Lantai Tujuh, Tanda Tangan Keempat, Hilang di Laut, dan
+  Penjaga Laut.
+- **Sambungan ke saga lain**: uang jaminan lelang berujung ke Jaringan Tunas,
+  pelat nama di kapal induk ke penyelundupan bijih di Saga IV, dan nasib anak buah kapal serta kapal
+  nelayan kembali di epilog final.
+- Kembalinya protagonis ke Nusa Karya (Akta 14) kini diceritakan sebagai mutasi
+  kedua. Linimasa akta sesudahnya bergeser satu tahun dan rujukan waktu di
+  naskah disesuaikan.
+- Total 32 akta, 217 bab (52 cabang), 287 keputusan, 777 pilihan, 73 akhir, dan
+  sekitar 79 ribu kata.
+- Glosarium bertambah 7 istilah dan rujukan bertambah 4 aturan (UU 21/2007, UU
+  Perikanan, PMK 122/2023, PMK 145/PMK.06/2021).
+
+### Teka-teki
+
+- **14 teka-teki berlampiran** dari Saga I sampai VII: timbangan, tanggal
+  mustahil, sungai tercemar, aliran dana, sandi, pola penawaran lelang,
+  rekonsiliasi saldo, susunan kursi Dewan, sampai koalisi suara Konvensi.
+- Petunjuk bisa dibuka tanpa mengurangi poin. Layar akhir mencatat jumlah yang
+  terpecahkan dan yang dipecahkan tanpa petunjuk.
+
+### Perbaikan
+
+- Teks pilihan di seluruh saga ditimbang ulang. Jawaban terbaik kini paling
+  panjang pada 41% keputusan dan paling pendek pada 40%.
+- Simpanan dari versi dengan susunan bab berbeda tidak lagi salah menunjuk nomor
+  keputusan.
+
+### Alat
+
+- `scripts/check-puzzles.mjs` menghitung ulang setiap jawaban teka-teki dari
+  tabelnya.
+- `npm run check:story` ikut memeriksa teka-teki dan bias panjang jawaban.
+
 ## [12.0.0] - 2026-12-18
 
 Rombak total: cerita, struktur, tampilan, dan mesin visual novel ditulis ulang.

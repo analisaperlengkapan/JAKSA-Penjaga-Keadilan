@@ -40,13 +40,13 @@ andi: PT Pelabuhan Sela Jaya punya sertifikat HGB yang terbit dua tahun lalu. Bi
 iyah: Ahli waris siapa? Tidak ada satu pun dari kami yang pernah menjual.
 narrator: Kamu baru saja naik pangkat menjadi Jaksa Muda. Selempang kenaikan pangkatmu masih terlipat di laci. Rasanya tidak penting di depan kaleng biskuit itu.
 ? Bagaimana kamu menilai perkara ini?
-* [10 i+2 l+1 +tanah_pidana] Sengketa kepemilikan bisa diuji di pengadilan perdata, tetapi bila ada akta dan sertifikat yang dipalsukan, itu tindak pidana. Ajukan penyelidikan atas proses terbitnya sertifikat HGB.
+* [10 i+2 l+1 +tanah_pidana] Kepemilikannya perdata, tetapi pemalsuan akta adalah pidana. Selidiki proses terbitnya sertifikat HGB itu.
 > Pak Lamri menutup kaleng biskuitnya dengan hati-hati. "Jadi Bapak tidak menyuruh kami ke pengadilan sendiri?" "Kalian boleh ke sana. Tapi pemalsuan adalah urusan negara."
 ! Sengketa hak atas tanah pada umumnya ranah perdata dan tata usaha negara. Namun pemalsuan surat, keterangan palsu dalam akta autentik, dan penyalahgunaan jabatan dalam penerbitan sertifikat adalah tindak pidana.
-* [4] Ini sengketa perdata. Sarankan warga menggugat ke pengadilan dan menyiapkan pengacara.
+* [4] Ini sengketa perdata. Sarankan warga menggugat ke pengadilan, dan bantu mereka mencari pengacara yang bersedia.
 > Warga tidak punya uang untuk pengacara. Dua minggu kemudian, alat berat datang dengan pengawalan.
 ! Benar bahwa sengketa kepemilikan diselesaikan secara perdata, tetapi indikasi pemalsuan tidak boleh diabaikan.
-* [1 i-2 t+3] Panggil direksi PT Pelabuhan Sela Jaya dan minta mereka "menahan diri" secara informal.
+* [1 i-2 t+3] Panggil direksi PT Pelabuhan Sela Jaya, dan minta mereka menahan diri sampai suasana di kampung lebih tenang.
 > Direksi tersenyum, berterima kasih atas "atensi Kejaksaan", lalu menyebut nama Bupati tiga kali dalam satu kalimat.
 ! Pendekatan informal kepada pihak bersengketa tanpa dasar hukum yang jelas berisiko disalahartikan dan tidak melindungi warga.
 
@@ -64,10 +64,10 @@ narrator: Wibisono. Ia memang pindah ke sini. Seperti kata surat merpati.
 iyah: Nama-nama ini... Pak Hamid meninggal empat tahun lalu, saya ikut memandikan jenazahnya. Ibu Saodah, dua tahun lalu. Daeng Baco, waktu banjir.
 narrator: Akta jual beli bertanggal delapan belas bulan lalu. Enam penjualnya sudah meninggal sebelum tanggal itu.
 ? Apa langkahmu?
-* [10 i+2 +b_ajb_mati +b_warkah_hilang +tanah_disidik] Kumpulkan akta kematian dan keterangan keluarga para "penjual", periksa buku tamu dan log peminjaman arsip Kantor Pertanahan, dan usulkan penyidikan pemalsuan.
+* [10 i+2 +b_ajb_mati +b_warkah_hilang +tanah_disidik] Kumpulkan akta kematian para "penjual", periksa log peminjaman arsip Kantor Pertanahan, dan usulkan penyidikan pemalsuan akta.
 > Buku tamu arsip mencatat satu nama yang meminjam warkah rak 14-C dua hari sebelum "hilang": Hendra Kusnadi. Hendra berkeringat ketika namanya dibacakan.
 ! Akta kematian adalah bukti surat yang kuat untuk membuktikan bahwa seseorang tidak mungkin hadir dalam penandatanganan akta. Log arsip membantu menelusuri siapa yang menghilangkan dokumen.
-* [5 +b_ajb_mati] Laporkan temuan akta palsu ke Majelis Pengawas Notaris dan tunggu pemeriksaan etik.
+* [5 +b_ajb_mati] Laporkan temuannya ke Majelis Pengawas Notaris, dan tunggu pemeriksaan etik selesai sebelum masuk ke ranah pidana.
 > Majelis Pengawas menjadwalkan sidang etik tiga bulan lagi. Alat berat sudah lebih dulu sampai di ujung kampung.
 ! Pengawasan etik notaris penting, tetapi pemalsuan akta adalah tindak pidana yang tidak perlu menunggu sidang etik.
 ? Andi menemukan bahwa "penjual" diantar ke kantor Wibisono oleh orang suruhan Seno Hartanto, kontraktor dari Waringin.
@@ -77,7 +77,7 @@ narrator: Akta jual beli bertanggal delapan belas bulan lalu. Enam penjualnya su
 * [10 i+1 ?seno_lolos +seno_konsultan] Seno sudah bebas. Telusuri hubungannya dengan PT Pelabuhan Sela Jaya.
 > Nama Seno tercantum sebagai "konsultan perizinan" di PT Pelabuhan Sela Jaya, dengan honor bulanan lebih besar dari gaji bupati.
 ! Pelaku lama yang muncul kembali dalam perkara baru perlu ditelusuri perannya berdasarkan bukti baru, bukan reputasi lama.
-* [6] Catat peran Seno untuk diperiksa nanti. Fokus pada Wibisono.
+* [6] Catat peran Seno untuk diperiksa nanti. Pemalsu utamanya Wibisono, dan tim ini terlalu kecil untuk dua sasaran.
 > Nama Seno masuk daftar saksi. Kamu belum tahu seberapa panjang tangannya.
 ! Menentukan prioritas pemeriksaan wajar, tetapi peran perantara sering kunci untuk membuktikan peran pemesan.
 
@@ -96,10 +96,10 @@ narrator: Riwayat panggilan: "BW" empat puluh dua kali dalam tiga bulan. "Ajudan
 seno: BW. Bayu Wibisono, siapa lagi? Saya cuma perantara. Notaris itu yang atur semuanya.
 narrator: Seno menjawab terlalu cepat, seperti orang yang sudah menghafal jawabannya.
 ? Bagaimana kamu menangani ponsel itu?
-* [10 i+2 +b_ponsel_lapas +seno_diproses_lagi] Sita ponsel secara sah dengan berita acara, minta pemeriksaan forensik nomor "BW", dan proses Seno atas tindak pidana baru.
+* [10 i+2 +b_ponsel_lapas +seno_diproses_lagi] Sita dengan berita acara, minta forensik atas nomor "BW", dan proses Seno atas tindak pidana barunya.
 > Forensik menunjukkan nomor "BW" terdaftar atas nama perusahaan jasa kurir di ibu kota, bukan atas nama Wibisono. Nomor itu aktif hanya di tiga lokasi: ibu kota, Singapura, dan kawasan industri Sela.
 ! Ponsel selundupan di lapas dapat disita sebagai barang bukti. Menelusuri pemilik nomor sebenarnya penting, karena nama kontak bisa menyesatkan.
-* [5 +b_ponsel_lapas] Terima penjelasan Seno: BW adalah Bayu Wibisono. Itu cocok dengan semua bukti.
+* [5 +b_ponsel_lapas] Terima penjelasan Seno: BW adalah Bayu Wibisono. Inisialnya cocok, perannya cocok, dan semua bukti sudah mengarah ke sana.
 > Kamu mencatat "BW = Bayu Wibisono" di berkas. Catatan itu terlihat masuk akal. Terlalu masuk akal.
 ! Inisial kontak bukan bukti identitas. Asumsi yang cocok dengan dugaan awal perlu tetap diuji.
 
@@ -115,20 +115,20 @@ narrator [?wibisono_disidik]: Di mejamu, berkas Waringin: buku kas Tono dengan "
 narrator [!wibisono_disidik]: Di mejamu, berkas Waringin yang tipis. Kamu menyesal tidak menyidiknya lebih serius dulu.
 wibisono: Para penghadap datang membawa KTP. Saya mencocokkan foto. Kalau ternyata KTP-nya palsu, saya juga korban.
 ? Bagaimana kamu menyusun pembuktian terhadap Wibisono?
-* [10 i+2 t+5 ?b_ajb_mati +wibisono_tersangka] Gabungkan pola: akta Pasir Putih dengan penjual yang sudah meninggal, akta perusahaan cangkang di Waringin, dan aliran "jasa legal". Tetapkan Wibisono tersangka pemalsuan akta autentik dan pencucian uang.
+* [10 i+2 t+5 ?b_ajb_mati +wibisono_tersangka] Gabungkan polanya: akta Pasir Putih dengan penjual yang sudah mati, perusahaan cangkang di Waringin, dan aliran "jasa legal".
 > Wibisono berhenti tersenyum untuk pertama kalinya. Lalu ia tersenyum lagi, lebih kecil. "Anda membaca terlalu banyak, Pak Kasi."
 ! Rangkaian perbuatan yang sama polanya dapat menunjukkan kesengajaan. PPAT yang secara sadar membuat akta dengan keterangan palsu dapat dipidana, dan hasilnya dapat ditelusuri sebagai pencucian uang.
-* [5 +wibisono_tersangka] Tetapkan Wibisono tersangka hanya untuk akta Pasir Putih. Perkara Waringin sudah lama.
+* [5 +wibisono_tersangka] Batasi pada akta Pasir Putih. Buktinya paling segar, sedangkan perkara Waringin sudah lama dan bisa mengaburkan dakwaan.
 > Dakwaannya sempit dan rapi. Tetapi peran Wibisono sebagai arsitek kejahatan di banyak tempat tidak tergambar.
 ! Fokus pada satu perbuatan memudahkan pembuktian, tetapi pola berulang menunjukkan peran yang lebih besar dan relevan untuk pencucian uang.
-* [2 i-1] Wibisono mungkin benar korban KTP palsu. Periksa para penghadap dulu.
+* [2 i-1] Periksa para penghadapnya dulu. Bisa jadi Wibisono sendiri korban KTP palsu, seperti yang ia katakan.
 > Para "penghadap" tidak bisa ditemukan. Mereka hanya ada di fotokopi KTP yang fotonya buram.
 ! Membela diri sebagai korban identitas palsu harus diuji dengan fakta. Akta kematian para penjual menunjukkan kejanggalan yang tidak bisa diabaikan notaris yang cermat.
 ? Wibisono berbisik ketika pengacaranya ke toilet: "Saya hanya tukang jahit, Pak. Yang memesan baju jauh lebih tinggi. Ada yang namanya Tunas."
-* [10 i+1 +b_tunas_jaringan +tunas_dicatat] Catat bisikan itu dalam berita acara dengan kehadiran pengacaranya, dan tawarkan mekanisme saksi pelaku bila ia mau mengungkap pemesan.
+* [10 i+1 +b_tunas_jaringan +tunas_dicatat] Catat dalam berita acara dengan kehadiran pengacaranya, dan tawarkan jalur saksi pelaku.
 > Pengacara kembali dan menghentikan pemeriksaan. Tetapi seminggu kemudian, penyidik menemukan map berjudul "Tunas" di brankas kantor Wibisono, dengan kolom "pemesan" yang dikosongkan.
 ! Keterangan tersangka harus dicatat dalam pemeriksaan yang sah dan didampingi penasihat hukum. Saksi pelaku dapat menjadi pintu ke pelaku utama.
-* [4] Abaikan. Tersangka sering melempar nama besar untuk menyelamatkan diri.
+* [4] Abaikan. Tersangka sering melempar nama besar untuk menyelamatkan diri, dan "Tunas" bisa berarti apa saja.
 > "Tunas" menjadi satu kata dalam catatan kakimu. Kamu akan mendengarnya lagi.
 ! Kehati-hatian terhadap keterangan tersangka wajar, tetapi informasi tentang pelaku lain tetap perlu dicatat dan diverifikasi.
 
@@ -143,23 +143,23 @@ wibisono: Rumah sakit ini tidak punya alat yang saya butuhkan. Dokter pribadi sa
 wibisono: Dan dengarkan. Ada brankas kedua di rumah saya. Isinya nama pemesan, transfer, rekaman. Kodenya hanya saya yang tahu. Bawa saya ke sana malam ini, berdua saja. Besok, mungkin saya sudah tidak bisa bicara.
 narrator: Monitor jantungnya tetap berbunyi teratur. Dokter jaga, ketika kamu tanya, mengangkat bahu: "Tekanan darahnya lebih baik dari saya."
 ? Apa yang kamu lakukan?
-* [10 i+2 +wibisono_tetap_ditahan] Minta pemeriksaan dokter pemerintah yang independen; bila dirawat, tetap di rumah sakit pemerintah dengan pengawalan. Brankas digeledah penyidik dengan izin pengadilan, didampingi pengacaranya.
+* [10 i+2 +wibisono_tetap_ditahan] Minta pemeriksaan dokter pemerintah yang independen, dan biarkan penyidik menggeledah brankasnya dengan izin pengadilan.
 > Dokter independen menyatakan Wibisono layak ditahan dengan kontrol rutin. Penggeledahan brankas kedua menemukan... brankas kosong, dengan bekas debu persegi di dasarnya. Seseorang sudah lebih dulu datang.
 ! Tahanan berhak atas layanan kesehatan, dan pembantaran dapat dilakukan bila perlu. Namun tahanan tidak boleh dibawa keluar di luar prosedur, dan penggeledahan dilakukan penyidik dengan izin pengadilan.
-* [4 l+1] Izinkan dipindah ke RS Mutiara dengan pengawalan, demi kemanusiaan.
+* [4 l+1] Izinkan dipindah ke RS Mutiara dengan pengawalan. Bila ia meninggal di sel, seluruh perkara ini ikut mati.
 > Wibisono dirawat di kamar VIP dengan pemandangan laut. Pengunjungnya banyak, semuanya mengaku keluarga.
 ! Pemindahan perawatan tanpa dasar medis yang kuat membuka peluang tahanan berkomunikasi bebas dan mengatur kesaksian.
-* [0 i-8 t+10 END:tahanan_lepas] Bawa Wibisono sendiri ke rumahnya malam ini. Brankas itu bisa membuka segalanya.
+* [0 i-8 t+10 END:tahanan_lepas] Bawa Wibisono sendiri ke rumahnya malam ini, selagi ia bersedia. Brankas itu bisa membuka segalanya.
 > Di depan rumahnya, Wibisono meminta izin ke toilet. Dua menit. Lima menit. Pintu belakang terbuka ke gang gelap menuju pelabuhan.
 ! Membawa tahanan keluar tanpa prosedur adalah pelanggaran berat. Tahanan dapat melarikan diri, dan jaksa yang membawanya bertanggung jawab penuh.
 ? Dua hari kemudian, surat dari Kejati Nusa Karya: perkara Wibisono "diambil alih" Kejati. Endah menelepon pelan: "Saya Wakajati, tapi ini bukan keputusan saya. Perintahnya datang dari atas Kajati. Saya hanya bisa memastikan berkasmu utuh." Apa yang kamu lakukan?
-* [10 i+1 l+2 +berkas_utuh] Serahkan berkas secara lengkap dengan daftar inventaris, salinan ber-hash, dan nota pendapat tentang Jaringan Tunas; minta tanda terima rinci.
+* [10 i+1 l+2 +berkas_utuh] Serahkan lengkap dengan inventaris, salinan ber-hash, dan nota pendapat tentang Tunas, lalu minta tanda terima yang rinci.
 > Andi menghabiskan dua malam menyalin dan mencatat hash setiap berkas. Tanda terima dari Kejati setebal enam halaman. Kamu menyimpan salinannya di tiga tempat.
 ! Pengambilalihan perkara oleh satuan kerja yang lebih tinggi dimungkinkan. Serah terima berkas yang lengkap dan terdokumentasi menjaga perkara tetap dapat diawasi.
-* [4] Serahkan saja. Itu perintah pimpinan, dan berkas akan aman di Kejati.
+* [4] Serahkan saja malam ini juga. Itu perintah pimpinan, dan Endah sendiri yang menjamin berkasnya aman di Kejati.
 > Berkas dikirim dalam dua kardus. Tanpa daftar inventaris, kamu tidak akan pernah bisa memastikan apa yang sampai dan apa yang tidak.
 ! Mematuhi perintah pimpinan adalah kewajiban, tetapi dokumentasi serah terima melindungi perkara dan jaksa yang menyerahkannya.
-* [1 i-2 +berkas_ditahan] Tolak menyerahkan berkas sampai ada penjelasan tertulis.
+* [1 i-2 +berkas_ditahan] Tahan berkasnya sampai ada penjelasan tertulis. Kewenangan menyidik ada padamu sejak surat perintah pertama.
 > Penolakanmu dicatat sebagai pembangkangan. Berkas tetap diambil, kali ini oleh petugas yang datang tanpa pemberitahuan.
 ! Keberatan atas perintah pimpinan disampaikan melalui jalur resmi, bukan dengan menahan berkas.
 
@@ -174,10 +174,10 @@ narrator [!tanah_disidik]: Perkara pemalsuan berjalan tersendat karena bukti yan
 lamri: Pak Jaksa, patok merahnya masih di sana. Kapan dicabut?
 andi: Putusan pidana sudah ada. Tapi sertifikat HGB itu masih tercatat di Kantor Pertanahan sampai ada pembatalan.
 ? Bagaimana memastikan hak warga pulih?
-* [10 i+2 l+2 +pasir_putih_pulih] Mintakan dalam tuntutan agar barang bukti akta dan sertifikat palsu dinyatakan tidak berlaku, lalu kirim salinan putusan berkekuatan tetap kepada Kantor Pertanahan sebagai dasar pembatalan; dampingi warga.
+* [10 i+2 l+2 +pasir_putih_pulih] Mintakan akta dan sertifikat palsunya dinyatakan tidak berlaku, lalu dampingi pembatalannya di Kantor Pertanahan.
 > Tiga bulan kemudian, petugas Kantor Pertanahan mencabut patok merah di depan rumah Pak Lamri. Ia memakai kopiah terbaiknya dan menangis tanpa malu.
 ! Putusan pidana yang menyatakan surat palsu dapat menjadi dasar pembatalan sertifikat oleh Kantor Pertanahan. Pemulihan hak korban adalah bagian dari tujuan penegakan hukum.
-* [5 l+1 +pasir_putih_pulih] Sarankan warga mengajukan permohonan pembatalan sendiri dengan putusan yang sudah ada.
+* [5 l+1 +pasir_putih_pulih] Sarankan warga mengajukan pembatalan sendiri dengan putusan yang sudah ada, supaya jaksa tidak dianggap memihak.
 > Warga mengurus pembatalan selama setahun, bolak-balik dengan perahu ke kota. Akhirnya berhasil, tetapi dengan ongkos yang tidak sedikit.
 ! Memberi petunjuk itu baik, tetapi mendampingi proses pemulihan membuat putusan benar-benar dirasakan korban.
 
@@ -215,20 +215,20 @@ narrator: Amplop merpati ketiga datang bersama koran pagi.
 merpati: "Yang ramah sudah membaca semua berkasmu. Kursi Kajari bukan tempat yang aman untuk menyimpan rahasia."
 reza: Selamat, Pak Plt.! Saya sudah siapkan matriks perkara Bupati untuk rapat besok. Lengkap dengan jadwal tindakan.
 ? Bagaimana kamu mengelola informasi perkara Bupati?
-* [10 i+2 l+3 +info_terkunci] Batasi informasi pada tim inti yang ditunjuk tertulis; setiap anggota hanya tahu bagian yang ia kerjakan; rapat tidak membahas jadwal tindakan.
+* [10 i+2 l+3 +info_terkunci] Batasi pada tim inti yang ditunjuk tertulis. Setiap anggota hanya tahu bagiannya.
 > Reza mengangguk dengan senyum yang sedikit kaku. "Tentu, Pak. Prinsip kebutuhan untuk tahu." Ia menutup matriksnya pelan-pelan.
 ! Penanganan perkara besar memerlukan pengamanan informasi. Pembagian informasi berdasarkan kebutuhan mengurangi risiko kebocoran tanpa menuduh siapa pun.
-* [4 l+1] Bahas semuanya dalam rapat pimpinan lengkap. Transparansi internal membangun kepercayaan.
+* [4 l+1] Bahas semuanya dalam rapat pimpinan lengkap. Kecurigaan antarkolega lebih merusak daripada kebocoran yang belum tentu ada.
 > Rapat berlangsung tiga jam. Semua orang tahu semua hal, termasuk tanggal rencana penggeledahan.
 ! Keterbukaan internal penting, tetapi informasi operasional yang sensitif sebaiknya dibatasi untuk mencegah kebocoran.
 ? Kepala Subbagian Pembinaan menyodorkan dua draf untuk kamu tandatangani: rotasi tiga pegawai, termasuk Kasi Intelijen yang dinilai "kurang kooperatif", dan revisi anggaran untuk "pengamanan perkara". "Mumpung Bapak memegang kendali, Pak Plt."
-* [10 i+2 l+1] Tolak keduanya. Sebagai pelaksana tugas, kamu tidak berwenang mengambil keputusan strategis di bidang kepegawaian dan anggaran; bila memang perlu, usulkan tertulis kepada Kajati.
+* [10 i+2 l+1] Tolak keduanya. Pelaksana tugas tidak berwenang atas kepegawaian dan anggaran; bila perlu, usulkan tertulis ke Kajati.
 > Kasubbag menarik kembali drafnya dengan senyum kaku. Seminggu kemudian kamu tahu: Kasi Intelijen yang hendak dirotasi adalah satu-satunya pejabat di kantor ini yang menolak undangan makan malam Bupati.
 ! Pelaksana tugas memegang wewenang melalui mandat. UU Administrasi Pemerintahan membatasi penerima mandat: ia tidak berwenang mengambil keputusan atau tindakan strategis yang mengubah status hukum organisasi, kepegawaian, dan alokasi anggaran.
-* [4 l+2] Tanda tangani rotasinya saja. Kantor ini butuh orang-orang yang bisa dipercaya.
+* [4 l+2] Tanda tangani rotasinya saja. Kantor ini butuh orang yang bisa dipercaya, sedangkan anggaran bisa menunggu Kajari baru.
 > Rotasi berjalan. Belakangan kamu tahu, Kasi Intelijen yang dipindahkan adalah satu-satunya yang menolak undangan makan malam Bupati. Penggantinya membawa kue bolu ke rapat pertamamu, "titipan seorang sahabat kantor".
 ! Rotasi pegawai oleh pelaksana tugas melampaui batas mandat, dan mudah dimanfaatkan pihak yang ingin menyingkirkan pejabat yang tidak bisa dibeli.
-* [0 i-3 t+2] Tanda tangani keduanya. Keadaan darurat butuh langkah cepat.
+* [0 i-3 t+2] Tanda tangani keduanya. Perkara Bupati tidak bisa menunggu, dan keadaan darurat membenarkan langkah cepat.
 > Anggaran "pengamanan perkara" cair dalam seminggu. Separuhnya mengalir ke penyedia jasa keamanan yang alamatnya sama dengan kantor tim sukses Bupati.
 ! Keputusan anggaran oleh pelaksana tugas di luar wewenangnya dapat dibatalkan dan berujung pemeriksaan, apalagi bila dananya mengalir ke pihak yang sedang disidik.
 
@@ -245,13 +245,13 @@ andi: Pak, yang tahu tanggal penggeledahan hanya empat orang. Bapak, saya, Kasi 
 narrator: Andi mengatakannya dengan suara bergetar. Ia tahu ia ada di daftar itu. Ia juga tahu ia yang paling muda dan paling mudah dikorbankan.
 reza: Saya curiga Andi, Pak. Dia sering pulang larut, dan saya pernah lihat dia ngopi dengan staf Pemda.
 ? Bagaimana kamu mencari sumber kebocoran?
-* [10 i+3 l+2 ?info_terkunci +kanari ->2451] Pasang "jebakan kanari": beri setiap orang informasi rencana tindakan berikutnya yang sedikit berbeda, lalu lihat versi mana yang bocor, dengan sepengetahuan Asisten Pengawasan Kejati.
+* [10 i+3 l+2 ?info_terkunci +kanari ->2451] Pasang "jebakan kanari": beri tiap orang rencana yang sedikit berbeda, dengan sepengetahuan Asisten Pengawasan.
 > Kamu menulis empat versi rencana, masing-masing dengan tanggal dan lokasi berbeda. Asisten Pengawasan Kejati menandatangani persetujuan pukul sebelas malam.
 ! Pengawasan internal kejaksaan dilaksanakan bidang pengawasan. Teknik verifikasi seperti ini harus dilakukan dengan sepengetahuan pengawas agar sah dan tidak menjadi jebakan liar.
-* [7 i+2 +kebocoran_dilaporkan] Laporkan dugaan kebocoran kepada Asisten Pengawasan Kejati dan minta pemeriksaan internal atas keempat orang, termasuk dirimu sendiri.
+* [7 i+2 +kebocoran_dilaporkan] Laporkan kepada Asisten Pengawasan Kejati, dan minta pemeriksaan internal atas keempat orang, termasuk dirimu sendiri.
 > Pemeriksaan internal dimulai. Prosesnya lambat, tetapi adil. Andi menyalamimu di lorong: "Terima kasih tidak langsung menunjuk saya."
 ! Dugaan pelanggaran oleh aparat diperiksa bidang pengawasan. Melibatkan diri sendiri dalam pemeriksaan menunjukkan objektivitas.
-* [0 i-5 +andi_dituduh] Ikuti saran Reza. Nonaktifkan Andi sekarang dan laporkan dia.
+* [0 i-5 +andi_dituduh] Ikuti saran Reza. Nonaktifkan Andi sekarang dan laporkan dia, sebelum satu penggeledahan lagi gagal karena bocor.
 > Andi menyerahkan kartu identitasnya dengan tangan gemetar. Malam itu, tanpa Andi di kantor, kebocoran berikutnya terjadi lagi.
 ! Menuduh tanpa bukti merusak orang yang mungkin tidak bersalah dan membiarkan pelaku sebenarnya bebas.
 
@@ -270,10 +270,10 @@ reza: Pak Plt. Saya bisa jelaskan. Ibu saya naik haji dibiayai Pak Bupati. Rumah
 reza: Saya juga dihubungi orang Jakarta. Orang "BW". Mereka ingin tahu semua tentang perkara smelter. Saya kirim semuanya. Termasuk permintaan pencegahan Kael.
 narrator: Empat jam. Kael lolos empat jam sebelum pencegahan berlaku. Sekarang kamu tahu mengapa.
 ? Apa yang kamu lakukan terhadap Reza?
-* [10 i+3 l+1 t+5 +b_reza_bocor +reza_diproses] Serahkan Reza kepada bidang pengawasan untuk pemeriksaan disiplin dan teruskan dugaan pidana suap serta perintangan penyidikan kepada penyidik; minta keterangannya tentang "BW" dicatat resmi.
+* [10 i+3 l+1 t+5 +b_reza_bocor +reza_diproses] Serahkan ke bidang pengawasan, teruskan dugaan pidananya ke penyidik, dan catat resmi keterangannya tentang "BW".
 > Reza menyerahkan kartu identitas dan ponselnya. Di ponsel itu, kontak "BW" yang sama dengan di ponsel Seno. Andi menatap Reza lama, lalu memalingkan wajah.
 ! Aparat yang membocorkan perkara dan menerima pemberian dapat dijatuhi hukuman disiplin sekaligus diproses pidana. Kedua jalur dapat berjalan bersamaan.
-* [5 +b_reza_bocor +reza_dimutasi] Selesaikan diam-diam: usulkan kepada Kajati agar Reza dipindahkan, tanpa proses pidana, demi nama baik kantor.
+* [5 +b_reza_bocor +reza_dimutasi] Selesaikan diam-diam. Usulkan ia dipindahkan tanpa proses pidana, demi keluarganya dan demi nama baik kantor ini.
 > Reza dimutasi ke daerah terpencil tanpa catatan. Ponselnya, dan kontak "BW" di dalamnya, ikut pergi bersamanya.
 ! Menyelesaikan pelanggaran pidana hanya secara administratif melindungi citra sesaat, tetapi menghilangkan bukti dan efek jera.
 
@@ -293,20 +293,20 @@ hadi: Selamat pagi, Pak Plt. Kajari. Hadi Prasetyo. Saya kuasa hukum Pak Bupati.
 hadi: Oh, dan Pak Baskara Wiratama titip salam.
 narrator: Baskara Wiratama. BW. Bukan Bayu Wibisono. Logo W emas di latar biru tua: Wiratama Group, pemilik 51% PT Sela Nikel Perkasa.
 ? Apa langkahmu atas temuan ini?
-* [10 i+2 t+10 +b_uang_mesin +b_bw_baskara +bupati_tersangka] Sita uang dan ponsel dengan berita acara; tetapkan Bupati tersangka suap dan pencucian uang; minta forensik dan PPATK menelusuri nomor "BW" dan hubungannya dengan Wiratama Group.
+* [10 i+2 t+10 +b_uang_mesin +b_bw_baskara +bupati_tersangka] Sita uang dan ponselnya, tetapkan Bupati tersangka suap, dan telusuri nomor "BW" sampai ke Wiratama lewat forensik dan PPATK.
 > Forensik dan PPATK bergerak dalam dua minggu. Nomor "BW" dipakai asisten pribadi Baskara Wiratama. Tidak ada satu pun bukti langsung yang menyebut Baskara sendiri. Ia seperti hantu di balik inisialnya sendiri.
 ! Penggeledahan dan penyitaan dilakukan dengan izin dan berita acara. Sejak putusan Mahkamah Konstitusi, penyidikan terhadap kepala daerah tidak lagi menunggu persetujuan tertulis Presiden.
-* [5 t+6 +b_uang_mesin +bupati_tersangka] Fokus pada uang dan Bupati. Salam dari Baskara hanya gertakan pengacara.
+* [5 t+6 +b_uang_mesin +bupati_tersangka] Fokus pada uang dan Bupati. Salam dari Baskara hanya gertakan pengacara, dan mengejarnya akan memecah perhatian tim.
 > Bupati ditahan. Ponsel kedua masuk kantong barang bukti dan antrean pemeriksaan forensik yang panjang.
 ! Menyita bukti utama itu benar, tetapi petunjuk yang mengarah ke pelaku lebih besar perlu segera ditelusuri sebelum jejaknya hilang.
 ? Sehari setelah penetapan tersangka, Sekretaris Daerah mengirim surat: Pemkab meminta Kejari menjadi Jaksa Pengacara Negara dalam gugatan kontraktor dermaga terhadap Pemkab. Di lampirannya sudah ada rancangan perdamaian, "supaya tidak perlu bersidang lama".
-* [10 i+2 l+2] Teliti dulu. Gugatan itu menyangkut proyek yang sedang kamu sidik: tolak kuasa khusus karena benturan kepentingan, dan masukkan rancangan perdamaian itu ke berkas penyidikan sebagai petunjuk.
+* [10 i+2 l+2] Tolak karena benturan kepentingan, dan masukkan rancangan perdamaian itu ke berkas penyidikan sebagai petunjuk.
 > Nilai pembayaran dalam rancangan itu persis sama dengan selisih harga dermaga. Bila disahkan, uang suap akan keluar dari kas daerah dengan cap pengadilan dan paraf Kejaksaan. Kamu menempelkan rancangan itu di papan gabus, di samping foto Bupati.
 ! Jaksa Pengacara Negara bertindak untuk negara atau pemerintah berdasarkan surat kuasa khusus (UU Kejaksaan Pasal 30 ayat (2)). Kuasa tidak patut diterima bila perkaranya berbenturan dengan penanganan pidana yang sedang berjalan; Kejaksaan tidak boleh menjadi alat untuk mengesahkan pembayaran yang patut diduga hasil korupsi.
-* [4 l+1] Terima kuasa, tetapi tugaskan tim Perdata dan Tata Usaha Negara yang terpisah dari tim penyidik.
+* [4 l+1] Terima kuasanya, tetapi tugaskan tim Perdata dan Tata Usaha Negara yang terpisah dari tim penyidik.
 > Tembok antartim bertahan sebulan. Lalu tim Datun meminta paraf Plt. Kajari atas rancangan perdamaian. Nilainya persis sama dengan selisih harga dermaga. Kamu menolaknya di menit terakhir, dan Sekda menuduhmu menghambat pembangunan.
 ! Pemisahan tim tidak menghapus benturan kepentingan bila pimpinan yang sama mengendalikan keduanya.
-* [0 i-4 t+2] Terima kuasa dan setujui perdamaian. Pemda untung karena tidak perlu bersidang lama.
+* [0 i-4 t+2] Terima kuasa dan setujui perdamaiannya. Membela pemerintah daerah adalah tugas Kejari, dan sidang panjang merugikan kas daerah.
 > Akta perdamaian dikuatkan pengadilan. Empat puluh dua miliar keluar dari kas daerah dengan cap pengadilan dan paraf Kejaksaan. Tiga bulan kemudian, uang itu muncul di rekening perusahaan pelayaran milik adik Bupati.
 ! Menyetujui perdamaian tanpa meneliti dasar tagihan dapat menjadikan Jaksa Pengacara Negara bagian dari skema korupsi.
 
@@ -322,13 +322,13 @@ narrator: Paginya, sopir kantor melapor dengan wajah pucat: baut rem mobil dinas
 dimas: (telepon) Kamu di mana? Saya lihat foto karangan bunga itu di grup. Siapa yang mengirim? Kamu sudah lapor? Jangan bilang "nanti".
 dimas: Alya sudah lahir, omong-omong. Anak perempuan. Ada lubang kecil di jantungnya, kata dokter. Bisa ditutup kalau dia sudah lebih besar. Saya cuma... ingin kamu hidup cukup lama untuk melihat dia tumbuh. Kamu om-nya, suka atau tidak.
 ? Bagaimana kamu menanggapi ancaman itu?
-* [10 i+1 l+2 t-10 +lindungan_jaksa] Laporkan ancaman secara resmi kepada pimpinan dan kepolisian, minta pengamanan sesuai hak perlindungan jaksa, dan biarkan penyidik memeriksa mobil serta karangan bunga.
+* [10 i+1 l+2 t-10 +lindungan_jaksa] Laporkan secara resmi, minta pengamanan, dan biarkan penyidik memeriksa mobil serta karangan bunganya.
 > Dua petugas pengamanan dikirim dari Kejati. Toko bunga yang mengirim karangan itu ternyata menerima pesanan dari nomor yang dipakai hanya sekali. Nomornya dibeli di kawasan industri Sela.
 ! UU Kejaksaan memberi jaksa dan keluarganya hak perlindungan negara dari ancaman yang membahayakan diri, jiwa, dan harta benda dalam menjalankan tugas.
-* [4 t+5] Abaikan. Ancaman adalah bagian dari pekerjaan. Jangan membuat tim panik.
+* [4 t+5] Abaikan. Ancaman adalah bagian dari pekerjaan, dan menanggapinya hanya akan membuat tim panik di minggu terpenting.
 > Kamu memperbaiki rem dengan uang sendiri dan membuang karangan bunga itu. Malam berikutnya, motor yang sama lewat dua kali di depan rumah dinas.
 ! Mengabaikan ancaman nyata membahayakan diri dan keluarga. Pelaporan resmi juga mencatat pola intimidasi sebagai bukti.
-* [2 i-1 t+10] Balas dengan konferensi pers: sebut nama Baskara Wiratama sebagai dalang ancaman.
+* [2 i-1 t+10] Balas dengan konferensi pers. Sebut nama Baskara Wiratama sebagai dalangnya, supaya ia tidak berani melangkah lebih jauh.
 > Nama Baskara masuk berita nasional. Dalam dua jam, kuasa hukumnya mengumumkan laporan pencemaran nama baik. Motor itu kini lewat tiga kali setiap malam.
 ! Menuduh seseorang di muka umum tanpa bukti melanggar asas praduga tak bersalah dan dapat menjadi masalah hukum bagi jaksa sendiri.
 
@@ -363,13 +363,13 @@ baskara: Di map itu ada semua yang Anda butuhkan untuk menghukumnya: rekaman, tr
 narrator: Map biru itu tebal. Isinya rapi, lengkap, dan sangat merusak bagi Bupati. Tidak ada satu lembar pun yang menyebut Wiratama.
 narrator: Kamu teringat Darsa, Supomo, Rusli, Hendra, Bupati. Semua tumbang satu per satu. Dan setiap kali, Wiratama Group berdiri lebih tinggi di kota ini.
 ? Bagaimana kamu menanggapi Baskara dan map birunya?
-* [10 i+3 +b_dokumen_baskara +baskara_dicatat] Terima dokumen sebagai bukti melalui berita acara resmi dan uji keasliannya; tolak segala bentuk kesepakatan; catat percakapan ini dan laporkan kepada pimpinan sebagai upaya mempengaruhi arah penyidikan.
+* [10 i+3 +b_dokumen_baskara +baskara_dicatat] Terima dokumennya dengan berita acara, uji keasliannya, tolak kesepakatannya, dan laporkan percakapan ini.
 > Kamu menutup telepon tanpa salam. Hadi tersenyum seperti penguji yang mendengar jawaban benar dengan alasan yang keliru. "Pak Baskara akan senang. Anda lebih menarik dari perkiraannya."
 ! Bukti dinilai dari keaslian dan relevansinya, bukan dari siapa yang menyerahkannya. Namun tawaran yang mensyaratkan arah penyidikan harus ditolak dan dilaporkan.
-* [5 +b_dokumen_baskara] Terima dokumennya untuk perkara Bupati. Soal Baskara, itu urusan lain waktu.
+* [5 +b_dokumen_baskara] Terima dokumennya untuk memperkuat perkara Bupati. Soal Baskara dan maksudnya, itu urusan lain waktu.
 > Dokumen itu membuat dakwaanmu tak terbantahkan. Kamu tidak mencatat percakapan telepon itu. Tidak ada yang tahu Baskara pernah bicara denganmu.
 ! Bukti yang relevan boleh diterima, tetapi komunikasi dari pihak yang berkepentingan atas arah perkara sebaiknya dicatat dan dilaporkan.
-* [0 i-12 +b_dokumen_baskara +baskara_deal] Katakan kamu memahami pesannya. Bupati cukup. Wiratama bukan prioritas.
+* [0 i-12 +b_dokumen_baskara +baskara_deal] Katakan kamu memahami pesannya. Bupati sudah cukup besar untuk satu tahun, dan Wiratama bukan prioritas.
 > Baskara tertawa kecil. "Kita akan bertemu lagi, Pak {nama}. Dan saya selalu ingat kawan." Sambungan terputus. Di laci kantormu, berkas penyelidikan Wiratama tidak pernah dibuka lagi.
 ! Menyepakati batas penyidikan dengan pihak yang diduga terlibat adalah penyalahgunaan kewenangan dan menjadikan jaksa alat persaingan bisnis.
 
@@ -390,13 +390,13 @@ andi: Pak Kajari Bukit Kemuning. Selamat. Kami siapkan tumpeng perpisahan. Bukan
 narrator: Di meja Kajari ada tumpukan berita acara serah terima: daftar perkara, barang bukti, tunggakan eksekusi, dan satu lemari besi berisi berkas Wiratama yang belum boleh dibuka siapa pun selain penyidiknya. Kajari baru, Pak Sitompul, membaca daftar itu sambil mengernyit. Ia datang dari Kejari di pegunungan dan belum pernah melihat laut sedekat ini.
 narrator: Andi berbisik di sampingmu: "Pak, berkas Wiratama itu... kalau Kajari baru tidak paham, bisa tidur lima tahun di lemari. Bapak bawa salinannya saja. Siapa yang tahu?"
 ? Bagaimana kamu menyerahkan jabatan dan perkara?
-* [10 i+2 l+2 +serah_terima_rapi] Serahkan seluruh perkara dengan berita acara, termasuk lemari besi yang disegel; tulis memo risiko untuk Kajari baru: kebocoran dari Kasi Intel, saksi yang perlu dilindungi, dan tenggat berkas Wiratama. Tolak usul Andi dengan halus.
+* [10 i+2 l+2 +serah_terima_rapi] Serahkan semua dengan berita acara, lengkap dengan memo risiko dan tenggat untuk Kajari baru. Tolak usul Andi dengan halus.
 > Pak Sitompul membaca memo itu dua kali, lalu menyalami Andi. "Kalau begitu kamu yang jaga lemari ini. Kamu yang paling tahu isinya." Andi berdiri lebih tegak daripada biasanya.
 ! Serah terima jabatan dituangkan dalam berita acara yang memuat perkara, barang bukti, dan tanggung jawab yang beralih. Berkas perkara bersifat rahasia dan hanya boleh dikuasai pejabat yang berwenang; pejabat lama menjamin kesinambungan lewat catatan resmi, bukan lewat salinan pribadi.
-* [5] Serahkan semuanya sesuai daftar. Kajari baru pasti tahu tugasnya.
+* [5] Serahkan semuanya sesuai daftar, tanpa catatan tambahan. Kajari baru berhak menilai perkara tanpa prasangka darimu.
 > Serah terima selesai dalam satu jam. Pak Sitompul meletakkan kunci lemari besi di laci, di bawah kalender meja. Andi menatap laci itu lama.
 ! Serah terima yang lengkap secara administratif sudah memenuhi kewajiban. Catatan risiko akan membantu pejabat baru memahami perkara yang sensitif.
-* [1 i-4 +salinan_wiratama] Ikuti usul Andi. Bawa salinan berkas Wiratama ke Bukit Kemuning, untuk berjaga-jaga.
+* [1 i-4 +salinan_wiratama] Ikuti usul Andi. Bawa salinan berkas Wiratama ke Bukit Kemuning untuk berjaga-jaga, tanpa memberi tahu siapa pun.
 > Salinan itu kamu masukkan ke kardus bertuliskan "Buku Pribadi". Tiga bulan kemudian, seseorang di Bukit Kemuning tahu persis apa isi kardus itu.
 ! Membawa salinan berkas perkara yang tidak lagi menjadi wewenangmu melanggar kewajiban menjaga kerahasiaan dan dapat dijadikan alat untuk menyerangmu, bahkan bila niatnya baik.
 

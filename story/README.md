@@ -13,7 +13,8 @@ node scripts/build-story.mjs --check   # validasi saja, tanpa menulis
 Berkas dibaca berurutan menurut nama (`00-meta.txt`, `10-saga1a.txt`, ...).
 Satu saga boleh dipecah ke beberapa berkas: konteks saga dan akta berlanjut ke
 berkas berikutnya. Contoh: Saga II ada di `20-saga2a.txt`, `21-saga2b.txt`, dan
-`22-saga2c.txt`; Saga VII di `70-saga7a.txt` sampai `72-saga7c.txt`. Nomor
+`22-saga2c.txt`; Akta 13 ada di `30b-saga3-sagara.txt`, dibaca di antara
+`30-saga3a.txt` dan `31-saga3b.txt`; Saga VII di `70-saga7a.txt` sampai `72-saga7c.txt`. Nomor
 `@@ACT` harus berurutan di seluruh berkas, jadi menyisipkan akta di tengah
 berarti menomori ulang akta sesudahnya.
 
@@ -118,7 +119,10 @@ Bila tokoh tetap di satuan kerja yang sama, jelaskan alasannya di `@promote`.
 `id = saga × 1000 + akta-dalam-saga × 100 + urutan`. Urutan 01–49 untuk bab
 utama, 51–99 untuk cabang. Urutan 00 dipakai untuk bab pembuka yang disisipkan
 sebelum bab 01, misalnya prolog `1100` (calon jaksa) dan `3300` (hari pertama
-Wakajati). Bab utama dimainkan menurut urutan di berkas, bukan menurut angka. Contoh: `5302` adalah bab utama kedua akta ketiga
+Wakajati). Bab utama dimainkan menurut urutan di berkas, bukan menurut angka.
+Pengecualian: Akta 13 (Kejati Kepulauan Sagara) memakai `3601`–`3653` walau
+letaknya sebelum `3300`, supaya id bab lama dan simpanan pemain tidak berubah.
+Contoh: `5302` adalah bab utama kedua akta ketiga
 Saga V; `5351` adalah cabang pertama akta itu.
 
 ### Bab
@@ -169,6 +173,35 @@ Semua beat harus ditulis **sebelum** keputusan pertama di bab itu.
 Satu bab boleh memiliki beberapa keputusan berurutan. Setiap keputusan butuh
 minimal dua opsi dan minimal satu opsi tanpa syarat.
 
+### Teka-teki berlampiran
+
+Keputusan yang dimulai dengan `??` menampilkan lampiran berisi tabel. Lampiran
+ditulis sesudah pertanyaan dan sebelum opsi pertama.
+
+```text
+?? Berapa berat yang sebenarnya?
+# Hasil uji timbangan
+| Berat asli | Terbaca |
+| 1 kg | 0,8 kg |
+| 5 kg | 4 kg |
+% Catatan di bawah tabel (opsional).
+~ Petunjuk yang muncul bila pemain menekan "Buka petunjuk" (wajib).
+* [10 i+2] Jawaban yang benar.
+> Akibat.
+! Cara memecahkannya.
+```
+
+| Awalan | Arti |
+| --- | --- |
+| `#` | Judul lampiran (wajib). |
+| `\|` | Baris tabel. Baris pertama menjadi judul kolom; jumlah kolom harus sama. |
+| `%` | Catatan. |
+| `~` | Petunjuk (wajib). |
+
+Teka-teki harus punya tepat satu jawaban terbaik. Setiap teka-teki juga butuh
+pemecah di `scripts/check-puzzles.mjs` yang menghitung ulang jawabannya dari
+tabel, jadi angka yang diubah tanpa memperbarui jawaban akan ketahuan.
+
 Token opsi:
 
 | Token | Arti |
@@ -216,7 +249,9 @@ Compiler **menolak** naskah bila ada:
   bab buntu tanpa bab berikut, ending, atau rute;
 - keputusan dengan kurang dari dua opsi atau tanpa opsi tanpa syarat;
 - opsi tanpa `>` atau `!`; beat setelah keputusan; `@bg` yang tidak dikenal;
-- flag yang dipakai sebagai syarat tetapi tidak pernah diberikan.
+- flag yang dipakai sebagai syarat tetapi tidak pernah diberikan;
+- teka-teki tanpa judul, tabel, atau petunjuk, jumlah kolom yang tidak sama,
+  atau jawaban terbaik lebih dari satu.
 
 Compiler **memperingatkan** bila ada bab atau ending yang tidak terjangkau,
 bukti yang tidak pernah diberikan, atau pool ending yang ending terakhirnya
@@ -224,5 +259,7 @@ masih bersyarat. Naskah yang dirilis sebaiknya tanpa peringatan.
 
 `scripts/check-story.mjs` lalu menyimulasikan permainan dengan strategi
 terbaik, terburuk, acak, campuran, bertahan, dan integritas rendah. Pemeriksaan
-gagal bila ada jalan buntu, data basi, atau ending cepat yang tidak tercapai.
+gagal bila ada jalan buntu, data basi, ending cepat yang tidak tercapai,
+teka-teki yang jawabannya tidak cocok dengan tabelnya, atau jawaban terbaik yang
+terlalu sering paling panjang atau paling pendek (batas 60%).
 Bab atau ending saga/final yang tidak tercapai dilaporkan sebagai peringatan.
