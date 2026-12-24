@@ -31,6 +31,9 @@ for (const [node, k] of Object.entries(M.nodeFace)) {
 }
 for (const id of Object.keys(D.clues)) { if (!M.clue(id)) problems.push(`bukti ${id} belum punya foto`); else use(M.clueUrl(M.clue(id)), id); }
 
+// Tekstur yang dipanggil langsung dari lembar gaya.
+for (const m of fs.readFileSync(path.join(ROOT, 'vn.css'), 'utf8').matchAll(/url\("(img\/[^"]+)"\)/g)) use(m[1], 'vn.css');
+
 let bytes = 0;
 let files = 0;
 const walk = (dir) => fs.existsSync(dir) && fs.readdirSync(dir, { withFileTypes: true }).forEach((e) => {

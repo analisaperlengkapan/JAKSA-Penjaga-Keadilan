@@ -477,13 +477,16 @@
     document.body.dataset.time = M.isNight(time) || /malam|subuh|laut|jalan-lintas|akhir-kelam/.test(key) ? 'night' : 'day';
     if (els.sceneArt && els.sceneArt.dataset.key !== key) {
       els.sceneArt.dataset.key = key;
-      var old = els.sceneArt.querySelector('img');
+      // Paling banyak dua lapis: gambar yang sedang tampil dan penggantinya.
+      var layers = [].slice.call(els.sceneArt.querySelectorAll('img'));
+      var shown = layers.filter(function (n) { return n.className === 'is-shown'; }).pop();
+      layers.forEach(function (n) { if (n !== shown) els.sceneArt.removeChild(n); });
       var next = document.createElement('img');
       next.alt = '';
       next.decoding = 'async';
       next.onload = function () {
         next.className = 'is-shown';
-        if (old) setTimeout(function () { if (old.parentNode) old.parentNode.removeChild(old); }, 900);
+        setTimeout(function () { while (next.parentNode && next.previousSibling) next.parentNode.removeChild(next.previousSibling); }, 900);
       };
       next.onerror = function () { if (next.src.indexOf('judul.webp') === -1) next.src = M.sceneUrl('judul'); };
       next.src = M.sceneUrl(key);
