@@ -1,5 +1,5 @@
 // =====================================================================
-// SAGA VI · KANOPI — bagian B (Akta 26–27 + ending Saga VI)
+// SAGA VI · KANOPI — bagian B (Akta 27–28 + ending Saga VI)
 // Dua bendera di satu tangan, dan dewan bayangan dengan tujuh kursi.
 // =====================================================================
 
@@ -11,7 +11,7 @@ varga | Ilse Varga | IV | Ketua Komisi Persiapan Otoritas Integritas Global | Ke
 @@END
 
 // ---------------------------------------------------------------------
-@@ACT 26 | Dua Bendera | Dua negara yang saling mengancam, digerakkan tangan yang sama | Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung
+@@ACT 27 | Dua Bendera | Dua negara yang saling mengancam, digerakkan tangan yang sama | Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung
 @summary Arvena dan Sorin bersaing merebut Indonesia. Di belakang keduanya, firma yang sama, yayasan yang sama, dan tujuh dana perwalian di sebuah negara pulau kecil.
 @jenjang ja
 // ---------------------------------------------------------------------
@@ -37,7 +37,7 @@ varga | Ilse Varga | IV | Ketua Komisi Persiapan Otoritas Integritas Global | Ke
 
 === 6301 | KTT Samudra
 @place Konferensi Tingkat Tinggi Samudra · Nusa Dua
-@time Tahun 16 · Bulan ke-2
+@time Tahun 17 · Bulan ke-2
 @bg summit
 @focus Tawaran intelijen dari negara asing dan jalur resmi kerja sama hukum.
 @note Di sela konferensi tingkat tinggi kawasan, duta besar Arvena dan Sorin masing-masing meminta bertemu Jaksa Agung secara pribadi.
@@ -46,19 +46,19 @@ marsh: Kami tahu Sorin menerima salinan data kabel Anda. Kami punya buktinya. Ka
 vasq: Arvena menyadap kabel Anda, menculik nikel Anda lewat perusahaan cangkang, dan sekarang menuntut Anda membebaskan mata-matanya. Sorin adalah sahabat. Kami punya bukti keterlibatan Arvena. Tanda tangani kemitraan keamanan, dan semuanya milik Anda.
 narrator: Dua tawaran. Dua bukti tentang satu sama lain. Dan keduanya, kamu ingat, dibayar dari rekening yang sama.
 ? Bagaimana kamu menanggapi kedua duta besar?
-* [10 i+2 l+2 +tawaran_dicatat] Sampaikan bahwa Indonesia menerima bukti hanya melalui permintaan bantuan hukum timbal balik yang resmi, tanpa imbalan apa pun dalam perkara; catat kedua pertemuan dan laporkan kepada Presiden dan Menteri Luar Negeri.
+* [10 i+2 l+2 +tawaran_dicatat] Terima bukti hanya lewat permintaan bantuan hukum resmi, tanpa imbalan, dan laporkan kedua pertemuan itu.
 > Marsh tersenyum kaku. Vasq tertawa dan menepuk lenganmu. Malam itu, laporan dua halamanmu tiba di meja Presiden. Di pinggirnya, ia menulis dengan pensil: "Mereka bersaing menawarkan hal yang sama. Menarik."
 ! Bukti dari negara lain diperoleh melalui mekanisme bantuan hukum timbal balik yang sah. Penuntutan tidak boleh ditukar dengan bukti atau keuntungan diplomatik.
-* [5] Terima dokumen dari keduanya secara informal, tanpa menjanjikan apa pun.
+* [5] Terima dokumen dari keduanya secara informal tanpa menjanjikan apa pun. Menguji isinya tidak merugikan siapa pun.
 > Dua map tebal masuk tasmu. Isinya saling menuduh, saling melengkapi, dan sebagian besar tidak dapat dipakai di pengadilan karena asal-usulnya tidak jelas.
 ! Dokumen yang diterima secara informal dari negara asing sulit diverifikasi dan dipakai sebagai alat bukti.
-* [1 i-3 t+5] Pilih Sorin. Musuh dari musuhmu adalah kawanmu.
+* [1 i-3 t+5] Pilih Sorin. Arvena jelas menyembunyikan sesuatu, dan musuh dari musuhmu setidaknya punya alasan untuk jujur.
 > Kemitraan keamanan dengan Sorin ditandatangani tiga bulan kemudian, dengan klausul arbitrase yang menunjuk daftar arbiter dari Saint Corvin.
 ! Keputusan kemitraan antarnegara adalah kewenangan pemerintah. Jaksa Agung tidak semestinya memihak dalam persaingan negara asing atas dasar perkara.
 
 === 6302 | Firma yang Sama
 @place Gedung Bundar · Ruang Tim Kanopi
-@time Tahun 16 · Bulan ke-3
+@time Tahun 17 · Bulan ke-3
 @bg agung
 @focus Analisis pola lintas dokumen dan membangun perkara dari keterhubungan.
 @note Tim membandingkan semua kontrak Arvena dan Sorin dengan Indonesia selama sepuluh tahun terakhir, termasuk kontrak yang ditandatangani di masa Hartono Sasmita.
@@ -67,16 +67,16 @@ maya: Lihat. Klausul arbitrase, kalimat demi kalimat. Sama persis, termasuk sala
 ratna: Dan firma yang menyusun keduanya: Hale and Corvin, Saint Corvin. Firma yang sama yang mendaftarkan Halcyon dan Corvin Futures Foundation.
 narrator: Dua negara yang di televisi saling mengancam, ternyata memakai pengacara yang sama, templat yang sama, dan salah ketik yang sama.
 ? Bagaimana kamu menggunakan temuan ini?
-* [10 i+2 l+2 ?b_dua_tujuan +b_dua_bendera +pola_tersusun] Susun analisis pola sebagai dasar permintaan bantuan hukum kepada Saint Corvin dan sebagai bahan kajian pemerintah atas semua kontrak dengan klausul serupa, tanpa mengumumkannya dulu.
+* [10 i+2 l+2 ?b_dua_tujuan +b_dua_bendera +pola_tersusun] Susun analisis polanya sebagai dasar permintaan ke Saint Corvin, tanpa mengumumkannya dulu.
 > Laporan pola itu setebal dua ratus halaman, dan setiap halamannya menunjuk dokumen resmi. Menteri Luar Negeri membacanya dan menunda dua penandatanganan kontrak, dengan alasan "kajian teknis".
 ! Pola yang konsisten di banyak dokumen dapat menunjukkan pengendalian yang sama. Analisis harus berbasis dokumen yang dapat diverifikasi.
-* [5 +b_dua_bendera] Laporkan temuan itu ke Menteri Luar Negeri dan serahkan tindak lanjutnya kepada kementerian.
+* [5 +b_dua_bendera] Laporkan ke Menteri Luar Negeri, dan serahkan tindak lanjutnya. Klausul perjanjian bukan urusan penyidik.
 > Kementerian menerima laporanmu dengan terima kasih. Tanpa analisis hukum yang mendalam, temuan itu masuk arsip sebagai "kemiripan administratif".
 ! Temuan yang berpotensi tindak pidana perlu dikembangkan secara hukum, tidak hanya dilaporkan sebagai informasi.
 
 === 6303 | Saint Corvin
 @place Saint Corvin · Kantor Jaksa Agung
-@time Tahun 16 · Bulan ke-5
+@time Tahun 17 · Bulan ke-5
 @bg foreign
 @focus Bantuan hukum timbal balik dengan yurisdiksi kerahasiaan, UNCAC, dan godaan bukti yang tidak sah.
 @note Kamu terbang ke Saint Corvin untuk meminta data pemilik manfaat Corvin Futures Foundation. Jaksa Agung Saint Corvin menyambutmu dengan teh dan penolakan yang sangat sopan.
@@ -86,16 +86,16 @@ delaine: Namun, jika Indonesia bersedia mendukung pencabutan negara kami dari da
 narrator [?corvin_dicatat]: Di map di pangkuanmu ada memo yang kamu tulis sebagai Kajati Nusa Karya enam tahun lalu: Corvin Digital Custody, kustodian dompet kripto bandar Pakde. Permintaan bantuan hukum itu tidak pernah dijawab. Kali ini kamu datang sendiri untuk menanyakannya.
 narrator: Di lobi hotel malam itu, seorang lelaki muda dengan topi menghampirimu. "Pak Jaksa Agung? Saya bisa ambilkan data registri mereka malam ini. Tidak ada yang akan tahu."
 ? Apa yang kamu lakukan?
-* [10 i+3 l+2 +corvin_mla] Tolak jalan informal dan tawaran peretasan; tegaskan permintaan resmi berdasarkan Konvensi PBB Antikorupsi yang diikuti kedua negara; dan galang negara-negara lain yang juga dirugikan untuk mengajukan permintaan serupa.
+* [10 i+3 l+2 +corvin_mla] Tolak keduanya, tegaskan Konvensi PBB Antikorupsi, dan ajak negara lain yang dirugikan mengajukan permintaan serupa.
 > Delaine mengantar kepulanganmu dengan wajah masam. Dalam tiga bulan, empat negara lain mengajukan permintaan serupa, dan lembaga antipencucian uang internasional mengirim tim evaluasi ke Saint Corvin. Kerahasiaan mulai retak.
 ! Konvensi PBB Antikorupsi mewajibkan negara pihak bekerja sama, termasuk dalam pemulihan aset. Bukti yang diperoleh dengan cara melawan hukum berisiko dikesampingkan dan merusak perkara.
-* [5 +corvin_mla] Ajukan permintaan resmi dan tunggu, berapa pun lamanya.
+* [5 +corvin_mla] Ajukan permintaan resmi dan tunggu berapa pun lamanya. Mendesak negara kecil yang tersinggung hanya memperlambat.
 > Permintaanmu masuk antrean. Antreannya sangat panjang, dan Saint Corvin sangat sabar.
 ! Jalur resmi itu benar, tetapi tekanan multilateral sering diperlukan untuk menghadapi yurisdiksi yang tertutup.
-* [10 i+2 l+1 ?bagas_lpka !bagas_kembali +corvin_mla ->6351] Tolak jalan informal dan tegaskan permintaan resmi berdasarkan Konvensi PBB Antikorupsi. Lalu, karena lelaki di lobi menyebut dirinya "bgs16", ikuti dia, bukan untuk membeli datanya, tetapi untuk bicara.
+* [10 i+2 l+1 ?bagas_lpka !bagas_kembali +corvin_mla ->6351] Tolak jalan informal dan tegaskan Konvensi. Lalu ikuti lelaki di lobi yang menyebut diri "bgs16", bukan untuk datanya, tetapi untuk bicara.
 > Lelaki itu menurunkan topinya. Wajahnya lebih tua dari usianya, tetapi matanya masih mata anak enam belas tahun di ruang tunggu anak.
 ! Kesempatan menarik kembali seseorang dari jaringan kejahatan kadang datang di tempat yang paling tidak terduga, tetapi bukti tetap harus diperoleh secara sah.
-* [0 i-12 END:bukti_curian] Terima tawaran lelaki itu. Saint Corvin tidak bermain adil; mengapa Indonesia harus?
+* [0 i-12 END:bukti_curian] Terima tawaran lelaki itu. Saint Corvin tidak pernah bermain adil, dan datanya bisa kita cocokkan sendiri nanti.
 > Data registri sampai di surelmu pukul tiga pagi. Seminggu kemudian, Saint Corvin mengumumkan bahwa Jaksa Agung Indonesia membeli data curian, lengkap dengan rekaman lobi hotel.
 ! Memperoleh bukti dengan peretasan adalah tindak pidana dan membuat bukti itu tidak sah. Lawan yang tidak adil tidak membenarkan cara yang melawan hukum.
 
@@ -103,7 +103,7 @@ narrator: Di lobi hotel malam itu, seorang lelaki muda dengan topi menghampirimu
 @branch 6303
 @next 6304
 @place Saint Corvin · Kedai Kopi di Pelabuhan
-@time Tahun 16 · Bulan ke-5 · 23.00
+@time Tahun 17 · Bulan ke-5 · 23.00
 @bg harbor
 @focus Kesempatan kedua, kesaksian sukarela, dan perbedaan antara pelapor dan peretas bayaran.
 @note Bagas, kini tiga puluh satu tahun, bekerja untuk tim teknis LUMEN di Saint Corvin. Ia tidak menyangka orang yang ia tawari data adalah kamu.
@@ -112,16 +112,16 @@ bagas: Saya tidak tahu itu Bapak. Sumpah. Mereka bilang ada pejabat Indonesia ya
 bagas: Saya kerja di tim LUMEN. Mesin yang menilai siapa koruptor dan siapa bukan. Bapak tahu mesin itu belajar dari mana? Dari berkas-berkas Bapak. Berita acara Waringin. Perkara saya juga ada di dalamnya, Pak. Saya data latih.
 narrator: Ia tertawa kecil, tanpa suara. Di luar, kapal-kapal pesiar berlabuh dengan lampu warna-warni.
 ? Apa yang kamu katakan kepada Bagas?
-* [10 i+3 l+2 +bagas_kembali +b_lumen_kode] Akui kesalahanmu dulu; tolak data curian, tetapi minta ia menyerahkan berkas kerjanya sendiri secara sukarela dan menjadi saksi melalui jalur resmi, dengan perlindungan yang dijamin hukum.
+* [10 i+3 l+2 +bagas_kembali +b_lumen_kode] Akui kesalahanmu dulu, tolak data curiannya, dan minta ia menyerahkan berkas kerjanya sendiri lewat jalur resmi.
 > Bagas menatap kopinya lama. "Bapak satu-satunya orang dewasa yang pernah minta maaf duluan ke saya." Ia pulang ke Indonesia dua minggu kemudian, dengan satu diska berisi berkas kerjanya sendiri dan surat pengunduran diri dari LUMEN.
 ! Saksi dapat menyerahkan dokumen yang ia kuasai secara sah dengan sukarela. Perlindungan saksi dan pelapor tersedia menurut UU 31/2014.
-* [5 +bagas_kembali] Katakan bahwa ia selalu punya jalan pulang, lalu tinggalkan kartu namamu.
+* [5 +bagas_kembali] Katakan bahwa ia selalu punya jalan pulang, tinggalkan kartu namamu, dan jangan mendesaknya malam ini.
 > Bagas menyimpan kartu itu di dompetnya. Setahun kemudian ia menelepon. Bukan dengan data, hanya dengan suara yang bergetar: "Pak, saya mau pulang."
 ! Membuka jalan pulang itu baik, tetapi dukungan konkret dan jalur hukum yang jelas membuat kesempatan kedua lebih mungkin diambil.
 
 === 6304 | Corvin Papers
 @place Gedung Bundar · Ruang Jaksa Agung
-@time Tahun 16 · Bulan ke-7
+@time Tahun 17 · Bulan ke-7
 @bg agung
 @focus Data bocoran sebagai petunjuk, verifikasi, dan transparansi harta pejabat.
 @note Konsorsium jurnalis internasional menerbitkan "Corvin Papers": jutaan dokumen registri Saint Corvin. Salah satu jurnalisnya meneleponmu sebelum terbit.
@@ -130,20 +130,20 @@ narrator: Kamu tidak pernah punya rekening di luar negeri. Gajimu masuk ke bank 
 nadia: Saya juga tidak percaya. Tanggal pembuatannya tiga minggu lalu, tapi dibuat seolah-olah sudah ada sejak sepuluh tahun. Ada yang menanam nama Bapak di dalam bocoran ini. Dan nama-nama reformis lain di negara lain.
 narrator: Kanopi tidak hanya bocor. Kanopi membocorkan dirinya sendiri, dengan racun di dalamnya.
 ? Bagaimana kamu menanggapi Corvin Papers?
-* [10 i+3 l+2 +lhkpn_terbuka +bocoran_diuji] Umumkan laporan harta kekayaanmu yang lengkap, minta lembaga yang berwenang memeriksanya, dan perlakukan Corvin Papers sebagai petunjuk yang harus diverifikasi melalui jalur resmi sebelum dipakai dalam perkara apa pun.
+* [10 i+3 l+2 +lhkpn_terbuka +bocoran_diuji] Umumkan laporan hartamu yang lengkap, minta diperiksa, dan perlakukan Corvin Papers sebagai petunjuk yang harus diverifikasi.
 > Laporan hartamu diperiksa dan tidak ditemukan apa pun. Konsorsium jurnalis menerbitkan analisis lanjutan: entri palsu ditanam untuk enam reformis di lima negara. Kanopi baru saja meninggalkan sidik jarinya sendiri.
 ! Penyelenggara negara wajib melaporkan harta kekayaannya. Data bocoran dapat menjadi petunjuk, tetapi harus diverifikasi dan diperoleh secara sah sebelum menjadi alat bukti.
-* [5 +bocoran_diuji] Bantah keras di konferensi pers dan minta konsorsium tidak menerbitkan namamu.
+* [5 +bocoran_diuji] Bantah keras di konferensi pers, dan minta konsorsium tidak menerbitkan namamu sampai pemeriksaannya selesai.
 > Bantahanmu ramai dikutip. Tetapi tanpa pemeriksaan harta yang terbuka, separuh publik tetap bertanya: kalau bersih, kenapa marah?
 ! Bantahan tanpa transparansi kurang meyakinkan. Pemeriksaan harta oleh lembaga yang berwenang adalah jawaban terkuat.
-* [1 i-3 t+5] Minta penyidik memeriksa konsorsium jurnalis atas penyebaran data curian.
+* [1 i-3 t+5] Minta penyidik memeriksa konsorsium jurnalis itu. Apa pun isinya, data curian tetap data curian.
 > Langkah itu dikecam organisasi pers sedunia. Nadia menulis kolom berjudul "Jaksa yang Dulu Saya Kagumi". Kanopi tidak perlu melakukan apa-apa lagi.
 ! Kerja jurnalistik dilindungi undang-undang pers. Menekan jurnalis atas pemberitaan merusak kebebasan pers dan kepercayaan publik.
 ? Nadia mengirimkan salinan entri palsu itu sebelum terbit. Di pojok bawahnya, kode agen pendaftar: "CDC/T-114". Apa yang kamu lakukan dengan kode itu?
-* [10 i+1 ?bocoran_diuji ->6352] Minta tim forensik digital menguji metadata entri itu secara resmi, lalu bandingkan kode agen pendaftarnya dengan semua berkas perkara yang pernah kamu tangani, dari Waringin sampai sekarang.
+* [10 i+1 ?bocoran_diuji ->6352] Uji metadatanya secara resmi, lalu bandingkan kode agen itu dengan semua berkas perkaramu sejak Waringin.
 > Tim forensik bekerja dua minggu. Pada hari keempat belas, Ratna Kusuma dari PPATK datang tanpa janji, membawa tiga map yang dulu kamu tanda tangani sendiri.
 ! Data bocoran dapat diuji sebagai petunjuk. Membandingkannya dengan bukti sah dari perkara lama dapat mengungkap jaringan yang tidak terlihat dari satu perkara saja.
-* [5] Cukup. Namamu sudah bersih. Sisanya urusan konsorsium jurnalis.
+* [5] Tidak ada. Namamu sudah bersih, dan mengejar pembuat entri palsu akan terlihat seperti urusan pribadi.
 > Kode "CDC/T-114" tetap di pojok bawah salinan yang kamu simpan di laci. Kecil, rapi, dan tidak pernah kamu tanyai.
 ! Membersihkan nama sendiri itu penting, tetapi entri palsu juga petunjuk tentang siapa yang membuatnya.
 
@@ -151,7 +151,7 @@ narrator: Kanopi tidak hanya bocor. Kanopi membocorkan dirinya sendiri, dengan r
 @branch 6304
 @next 6305
 @place Gedung Bundar · Laboratorium Forensik Digital
-@time Tahun 16 · Bulan ke-8
+@time Tahun 17 · Bulan ke-8
 @bg server
 @focus Forensik dokumen elektronik, keterhubungan lintas perkara, dan pemanfaatan bukti lama yang sah.
 @note Entri palsu atas namamu dibuat melalui agen pendaftar yang sama dengan entri palsu lima reformis di empat negara lain. Kodenya "CDC/T-114".
@@ -162,13 +162,13 @@ narrator [!b_corvin_custody]: Corvin Digital Custody. Nama itu belum berarti apa
 ratna: Dan T-114 mendaftarkan entitas lain juga, Pak. Salah satunya Kemuning Agro Holdings Ltd., pemegang saham PT Kemuning Agro Lestari.
 narrator: Bukit Kemuning. Kebun sawit dengan HGU yang habis. Sembilan kilogram brondolan dan seorang nenek di Polsek. Antara sembilan kilo itu dan Saint Corvin, ternyata hanya ada satu meja petugas pendaftar.
 ? Apa langkahmu dengan temuan T-114?
-* [10 i+3 l+2 +b_agen_t114 +t114_dilacak ->6353] Susun memo analisis yang menyatukan perkara-perkara lama dengan bukti baru ini, ajukan permintaan bantuan hukum tambahan ke Saint Corvin untuk identitas T-114, dan bagikan temuan entri palsu kepada empat negara lain melalui jalur resmi.
+* [10 i+3 l+2 +b_agen_t114 +t114_dilacak ->6353] Satukan perkara lama dengan bukti baru dalam satu memo analisis, dan minta Saint Corvin membuka identitas T-114 secara resmi.
 > Kali ini Saint Corvin menjawab dalam sebelas hari, bukan sebelas bulan. Tim evaluasi antipencucian uang internasional sedang duduk di lobi gedung mereka. Jawabannya satu baris: "Petugas T-114 bersedia memberi keterangan kepada otoritas Indonesia."
 ! Analisis lintas perkara membuka hubungan yang tidak terlihat dari satu berkas. Permintaan bantuan timbal balik yang spesifik dan didukung bukti lebih mungkin dijawab.
-* [5 +b_agen_t114] Catat temuan itu sebagai petunjuk dan tetap fokus pada perkara utama.
+* [5 +b_agen_t114] Catat temuan itu sebagai petunjuk, dan tetap fokus pada perkara utama. Seorang agen pendaftar hanya tukang ketik.
 > Memo satu halaman itu masuk berkas Kanopi, di antara ratusan petunjuk lain. Di Saint Corvin, petugas T-114 tetap duduk di mejanya, mendaftarkan nama-nama baru.
 ! Petunjuk yang tidak dikembangkan sering kehilangan nilainya karena pelaku sempat berpindah.
-* [1 i-3 t+5 +t114_kabur] Minta Nadia menerbitkannya lebih dulu, supaya Saint Corvin tidak sempat menghapus jejak T-114.
+* [1 i-3 t+5 +t114_kabur] Minta Nadia menerbitkannya lebih dulu, supaya Saint Corvin tidak sempat menghapus jejak T-114 dari register.
 > Berita itu terbit dengan judul besar. Dua hari kemudian, petugas T-114 "mengundurkan diri karena alasan keluarga" dan menghilang bersama arsip mejanya.
 ! Penegak hukum tidak memakai media untuk menggantikan proses hukum. Publikasi dini membuat pihak yang diselidiki sempat menghilangkan bukti dan dirinya sendiri.
 
@@ -176,7 +176,7 @@ narrator: Bukit Kemuning. Kebun sawit dengan HGU yang habis. Sembilan kilogram b
 @branch 6352
 @next 6305
 @place Gedung Bundar · Ruang Konferensi Video
-@time Tahun 16 · Bulan ke-9
+@time Tahun 17 · Bulan ke-9
 @bg agung
 @focus Saksi pelaku di luar negeri, batas kewenangan pengesampingan perkara, dan godaan menukar perkara dengan kesaksian.
 @note Petugas T-114 memberi keterangan melalui konferensi video dari kantor polisi Saint Corvin, di hadapan penyidik kedua negara. Ia meminta bicara langsung dengan Jaksa Agung Indonesia.
@@ -188,19 +188,19 @@ narrator [!rio_tertangkap]: R. Pradipta. Nama di KTP palsu yang ia pakai membeli
 rio: Arisan Mira itu latihan, Pak. Di sini saya mendaftarkan nama untuk orang-orang yang tidak mau punya nama. Kemuning Agro, Koinara, enam reformis. Satu klien, banyak nama. Dan saya punya salinan setiap mandat yang pernah masuk ke meja saya.
 rio: Saya bisa bicara. Tapi saya mau pulang tanpa perkara. Bapak Jaksa Agung. Bapak bisa mengesampingkan perkara demi kepentingan umum, kan? Saya sudah belajar hukum Indonesia di sini. Banyak waktu luang.
 ? Rio menunggu jawabanmu, disaksikan penyidik dua negara. Apa jawabanmu?
-* [10 i+3 l+2 +rio_bersaksi +b_perintah_weaver] Katakan bahwa kamu tidak menjanjikan apa pun di luar hukum. Ia dapat pulang, menyerahkan diri, dan bersaksi sebagai saksi pelaku yang bekerja sama; kerja samanya dicatat dan dapat dipertimbangkan dalam tuntutan, tetapi perkaranya tetap berjalan.
+* [10 i+3 l+2 +rio_bersaksi +b_perintah_weaver] Ia bisa pulang, menyerahkan diri, dan bersaksi. Kerja samanya dicatat, tetapi perkaranya tetap berjalan.
 > Rio tertawa, panjang, lalu berhenti. "Bapak masih sama. Membosankan." Ia mengangkat selembar kertas ke kamera: mandat Weaver Trust untuk entri atas namamu, bertanda tangan "E.L.", dengan catatan tangan di pinggirnya. "Biar ia tahu rasanya dituduh oleh data." Tiga minggu kemudian, Rio mendarat di Jakarta dengan borgol dan map tebal.
 ! Saksi pelaku yang bekerja sama dapat dipertimbangkan keringanannya oleh penuntut umum dan hakim. Pengesampingan perkara demi kepentingan umum adalah kewenangan Jaksa Agung untuk kepentingan bangsa, negara, atau masyarakat luas, bukan alat tawar kesaksian.
 * [5] Dengarkan, catat, dan jangan menawarkan apa pun. Biarkan otoritas Saint Corvin yang memutuskan nasibnya.
 > Rio bicara satu jam tentang prosedur pendaftaran, tanpa satu nama pun. Seminggu kemudian, polisi Saint Corvin memberi tahu bahwa ia "dipindahkan ke yurisdiksi lain atas permintaannya sendiri".
 ! Saksi pelaku membutuhkan kepastian jalur hukum. Tanpa itu, keterangannya sering berhenti di permukaan.
-* [0 i-12 END:impunitas_ditawar] Janjikan perkaranya akan kamu kesampingkan demi kepentingan umum, asalkan ia bicara sekarang. Kanopi lebih penting daripada satu pemalsu nama.
+* [0 i-12 END:impunitas_ditawar] Janjikan perkaranya kamu kesampingkan demi kepentingan umum, asalkan ia bicara sekarang. Kanopi lebih penting daripada satu pemalsu nama.
 > Rio tersenyum dan mengangguk ke arah kamera kecil di kerah kemejanya, yang tidak dipasang oleh polisi Saint Corvin. "Terima kasih, Pak. Sudah saya simpan. Kebiasaan lama."
 ! Pengesampingan perkara demi kepentingan umum hanya untuk kepentingan bangsa, negara, atau masyarakat luas, dengan memperhatikan saran lembaga negara terkait. Menjanjikannya sebagai imbalan kesaksian adalah penyalahgunaan kewenangan.
 
 === 6305 | Tujuh Wali Amanat
 @place Gedung Bundar · Ruang Tim Kanopi
-@time Tahun 16 · Bulan ke-10
+@time Tahun 17 · Bulan ke-10
 @bg archive
 @focus Kerja sama penyidikan lintas negara dan bukti yang diperoleh secara sah.
 @note Di bawah tekanan multilateral, Saint Corvin akhirnya menjawab permintaan bantuan hukum. Data resmi tiba dalam kotak bersegel diplomatik.
@@ -209,22 +209,23 @@ narrator: Halcyon Trust: keuangan. Meridian Data Trust: data. Hale Trust: hukum.
 narrator: Weaver Trust. Wilayah: Asia Tenggara. Pelindung: hanya inisial, ditulis tangan. "E.L." Tulisannya kecil, rapi, sedikit condong ke kiri. Seperti catatan di agenda kecil yang sudah lusuh di laci mejamu.
 narrator [?b_perintah_weaver]: Inisial yang sama dengan tanda tangan di mandat yang diangkat Rio ke kamera dari kantor polisi Saint Corvin. Seseorang di kursi Asia Tenggara memerintahkan namamu ditanam di registri. Seseorang yang ingin kamu tahu rasanya dituduh oleh data.
 ? Apa langkahmu dengan data tujuh dana perwalian?
-* [10 i+2 l+3 t+5 ?corvin_mla +b_tujuh_perwalian +b_weaver_trust +jit_dibentuk] Usulkan tim penyidikan bersama dengan negara-negara yang juga menjadi "pilot" Kanopi, berbagi bukti melalui perjanjian resmi, dan jaga agar setiap bukti tetap dapat diterima di pengadilan masing-masing.
+* [10 i+2 l+3 t+5 ?corvin_mla +b_tujuh_perwalian +b_weaver_trust +jit_dibentuk] Usulkan tim penyidikan bersama dengan negara "pilot" lain, dengan pertukaran bukti yang sah di setiap pengadilan.
 > Dua negara pilot lainnya menerima usulanmu dalam sebulan. Tim penyidikan bersama dibentuk dengan perjanjian tertulis. Untuk pertama kalinya, Kanopi menghadapi lawan yang juga punya meja.
 ! Tim penyidikan bersama lintas negara dimungkinkan melalui perjanjian dan kerja sama yang didorong Konvensi PBB Antikorupsi. Bukti yang dibagikan harus memenuhi syarat keabsahan di setiap negara.
-* [5 +b_tujuh_perwalian +b_weaver_trust] Simpan data itu untuk perkara Indonesia saja. Negara lain bisa mengurus dirinya sendiri.
+* [5 +b_tujuh_perwalian +b_weaver_trust] Simpan data itu untuk perkara Indonesia saja. Semakin banyak negara yang tahu, semakin cepat Kanopi berpindah.
 > Perkara Indonesia maju. Di dua negara pilot lain, Kanopi memindahkan asetnya tanpa hambatan, dan sebagian kembali ke Indonesia lewat pintu belakang.
 ! Jaringan lintas negara hanya dapat dihadapi dengan kerja sama lintas negara. Penegakan hukum yang terkotak memberi ruang bagi jaringan untuk berpindah.
-* [1 i-3 +b_tujuh_perwalian] Umumkan seluruh bagan itu ke publik dunia. Biar Kanopi telanjang.
+* [1 i-3 +b_tujuh_perwalian] Umumkan seluruh bagan itu ke publik dunia malam ini. Jaringan yang hidup dari kerahasiaan akan mati oleh cahaya.
 > Bagan itu menjadi berita dunia selama tiga hari. Saint Corvin menghentikan semua kerja sama dengan Indonesia karena pelanggaran kerahasiaan perjanjian. Tujuh pelindung memindahkan perwaliannya dalam seminggu.
 ! Bukti yang diperoleh melalui bantuan hukum timbal balik terikat syarat penggunaan. Melanggarnya merusak kerja sama dan dapat membuat bukti tidak dapat dipakai.
 
 // ---------------------------------------------------------------------
-@@ACT 27 | Dewan Bayangan | Tujuh kursi, dan satu suara yang kamu kenal | Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung
+@@ACT 28 | Dewan Bayangan | Tujuh kursi, dan satu suara yang kamu kenal | Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung
 @summary Kanopi menampilkan wajah terhormatnya di forum dunia: Otoritas Integritas Global dan mesin penilai LUMEN. Di balik panggung, satu kursi ditawarkan kepadamu.
 @jenjang ja
 // ---------------------------------------------------------------------
 
+@@CLUE b_satu_suara | Satu suara setuju | Kata Varga, Penenun selalu abstain dalam urusan Indonesia, kecuali satu kali: tentang sebuah mobil di bundaran. Suaranya setuju.
 @@CLUE b_lumen_data | LUMEN dan data curian | LUMEN dilatih dengan data Proyek Cermin dan Arsip Merah, serta merekomendasikan "intervensi" terhadap pejabat yang dinilai berisiko, termasuk Presiden.
 @@CLUE b_rekaman_dewan | Rekaman Dewan | Rekaman rapat Dewan Kanopi dari folder DEWAN: tujuh suara membahas Indonesia sebagai "pilot ketiga".
 @@CLUE b_suara_penenun | Suara Penenun | Analisis suara: suara Penenun dalam rekaman Dewan cocok 97% dengan rekaman pidato Endah Larasati.
@@ -238,7 +239,7 @@ narrator [?b_perintah_weaver]: Inisial yang sama dengan tanda tangan di mandat y
 
 === 6401 | Jenewa
 @place Forum Integritas Global · Jenewa
-@time Tahun 17 · Bulan ke-1
+@time Tahun 18 · Bulan ke-1
 @bg summit
 @focus Kerja sama antikorupsi internasional dan batas kewenangan Jaksa Agung dalam komitmen antarnegara.
 @note Forum Integritas Global mempertemukan para pemimpin penegak hukum dunia. Ketua komisi persiapan Otoritas Integritas Global membuka forum dengan pidato tentang korupsi sebagai "penyakit kedaulatan".
@@ -247,19 +248,19 @@ varga: Korupsi adalah penyakit kedaulatan. Ia tumbuh di ruang gelap antara undan
 varga: Dan izinkan saya memberi penghormatan kepada seorang tamu. Jaksa yang memulai kariernya dengan dua belas kilo cabai, dan kini menjatuhkan seorang wakil presiden. Kami menyebut metodenya "Standar Waringin". Indonesia, kami harap, akan menjadi mitra percontohan kami.
 narrator: Seratus dua puluh negara bertepuk tangan. Kamera berbalik ke arahmu. Kamu teringat presentasi pohon besar di lantai 41: "Pilot 3 · tertunda".
 ? Bagaimana kamu menanggapi di depan forum?
-* [10 i+2 l+3 +forum_tegas] Hargai upaya antikorupsi global, tetapi tegaskan bahwa kerja sama harus menghormati kedaulatan hukum dan perlindungan data; keputusan menjadi negara mitra adalah kewenangan pemerintah dan DPR, bukan Jaksa Agung; dan minta transparansi asal-usul data Otoritas itu.
+* [10 i+2 l+3 +forum_tegas] Hargai upayanya, tegaskan kedaulatan hukum dan pelindungan data, dan minta keterbukaan asal-usul datanya.
 > Tepuk tangan kali ini lebih tipis. Beberapa delegasi dari negara kecil mendekatimu setelah sesi. "Kami juga diminta menjadi mitra. Kami juga ingin bertanya soal data." Varga tersenyum dari jauh, seperti guru catur yang menghargai langkah lawan.
 ! Komitmen internasional yang mengikat negara memerlukan proses pemerintahan dan persetujuan sesuai konstitusi. Jaksa Agung tidak berwenang mengikatkan negara secara sepihak.
-* [5] Ucapkan terima kasih dan jangan berkomitmen apa pun.
+* [5] Ucapkan terima kasih dan jangan berkomitmen apa pun. Sikap resmi sebaiknya datang dari Jakarta, bukan dari panggung.
 > Ucapan terima kasihmu dikutip media dunia sebagai "dukungan hangat Indonesia". Klarifikasimu seminggu kemudian dimuat di halaman tujuh.
 ! Diam di forum internasional dapat ditafsirkan sebagai persetujuan. Sikap yang jelas dan sesuai kewenangan lebih aman.
-* [1 i-3 l-1] Nyatakan Indonesia siap menjadi mitra percontohan.
+* [1 i-3 l-1] Nyatakan Indonesia siap menjadi mitra percontohan. Dari dalam, kita bisa mengawasi cara mereka bekerja.
 > Pernyataanmu menjadi berita utama. Di Jakarta, Presiden menelepon pukul tiga pagi waktu Jenewa. "Sejak kapan Jaksa Agung menandatangani perjanjian internasional?"
 ! Jaksa Agung tidak berwenang menyatakan komitmen negara dalam perjanjian internasional.
 
 === 6402 | LUMEN
 @place Forum Integritas Global · Ruang Demonstrasi
-@time Tahun 17 · Bulan ke-1
+@time Tahun 18 · Bulan ke-1
 @bg server
 @focus Kecerdasan buatan dalam penegakan hukum: asas praduga tak bersalah, perlindungan data, dan kedaulatan.
 @note Varga mengundangmu ke demonstrasi tertutup sistem penilai integritas bernama LUMEN.
@@ -269,29 +270,29 @@ varga: Ia belajar dari jaksa terbaik dunia. Dari berkas-berkas Anda, Bapak Jaksa
 narrator: Di layar, satu wajah yang kamu kenal: Presiden Arifin Dirgantara. Angkanya merah. Di bawahnya: "Risiko tinggi. Rekomendasi: intervensi." Kamu bertanya dari mana LUMEN mendapat datanya. Varga hanya tersenyum.
 narrator [?b_lumen_kode]: Kamu tidak perlu jawabannya. Berkas kerja Bagas sudah memberitahumu: Proyek Cermin, delapan puluh juta orang Indonesia, dan Arsip Merah.
 ? Bagaimana sikapmu terhadap LUMEN?
-* [10 i+3 l+2 t+5 +b_lumen_data +lumen_ditolak] Nyatakan keberatan resmi: data warga Indonesia dipindahkan dan diolah tanpa dasar hukum; tidak ada algoritma yang boleh menggantikan pembuktian dan praduga tak bersalah; dan minta data dikembalikan serta dihapus melalui jalur hukum.
+* [10 i+3 l+2 t+5 +b_lumen_data +lumen_ditolak] Nyatakan keberatan: data warga diolah tanpa dasar, dan algoritma tidak boleh menggantikan pembuktian. Minta datanya dihapus.
 > Varga mendengarkan keberatanmu sampai selesai. "Anda menolak mesin yang dibangun dari tangan Anda sendiri." "Saya menolak mesin yang tidak bisa diadili," jawabmu. Ia mencatat sesuatu di buku kecil. Untuk pertama kalinya, ia tidak tersenyum.
 ! Transfer data pribadi ke luar negeri diatur UU Pelindungan Data Pribadi. Penilaian otomatis tidak dapat menggantikan pembuktian di pengadilan dan asas praduga tak bersalah.
-* [5 +b_lumen_data] Ajukan pertanyaan kritis, tetapi jangan nyatakan sikap sebelum berkonsultasi dengan pemerintah.
+* [5 +b_lumen_data] Ajukan pertanyaan kritis, tetapi jangan nyatakan sikap sebelum berkonsultasi dengan pemerintah di Jakarta.
 > Pertanyaanmu dijawab dengan presentasi panjang. Ketika kamu pulang dan menyusun sikap resmi, tiga negara lain sudah menandatangani nota minat.
 ! Konsultasi itu penting, tetapi pelanggaran hukum yang jelas terhadap data warga dapat segera dinyatakan keberatannya.
-* [1 i-4] Minta akses LUMEN untuk Kejaksaan. Alat seperti ini bisa mempercepat penyidikan.
+* [1 i-4] Minta akses LUMEN untuk Kejaksaan. Alat seperti ini bisa mempercepat ribuan penyidikan yang tersendat.
 > Akses diberikan dalam sehari. Di layar komputermu, LUMEN menilai jaksa-jaksamu sendiri. Maya mendapat angka kuning karena ibunya punya utang di DanaKilat.
 ! Memakai sistem yang dibangun dari data yang diperoleh secara melawan hukum turut melanggar hukum dan merusak asas praduga tak bersalah.
 
 === 6403 | Folder DEWAN
 @place Gedung Bundar · Laboratorium Forensik Digital
-@time Tahun 17 · Bulan ke-2
+@time Tahun 18 · Bulan ke-2
 @bg server
 @focus Membuka bukti terenkripsi secara sah.
 @note Folder "DEWAN" dari kapal riset Aster Grey masih terkunci. Tanpa kuncinya, isinya hanya derau.
 narrator [?b_folder_dewan]: Folder DEWAN terbuka di layar seperti pintu baja: dua ratus berkas audio, semuanya terkunci enkripsi berlapis. Para ahli sudah mencoba selama berbulan-bulan.
 narrator [!b_folder_dewan]: Diska dari kapal riset itu tidak pernah disita dengan baik. Yang tersisa hanya potongan metadata: tanggal-tanggal rapat, tujuh peserta, dan satu kata yang berulang, "Penenun".
 ? Bagaimana kamu membuka jalan ke isi rapat Dewan?
-* [10 i+2 l+1 ?b_folder_dewan ->6451] Minta izin pengadilan untuk membuka isi bukti elektronik yang disita, lalu cari kuncinya melalui ahli dan, bila mungkin, melalui keterangan tersangka.
+* [10 i+2 l+1 ?b_folder_dewan ->6451] Minta izin pengadilan untuk membukanya, lalu cari kuncinya lewat ahli atau keterangan tersangka.
 > Penetapan pengadilan keluar dalam seminggu. Kamu tahu siapa yang mungkin punya kuncinya. Ia sedang menunggu sidang di rumah tahanan.
 ! Pembukaan isi bukti elektronik yang disita dilakukan dengan dasar hukum yang jelas, agar hasilnya sah sebagai alat bukti.
-* [5] Hentikan upaya dekripsi. Waktu tim lebih baik dipakai untuk bukti yang sudah terbuka.
+* [5] Hentikan upaya dekripsi. Berbulan-bulan tanpa hasil, dan waktu tim lebih baik dipakai untuk bukti yang sudah terbuka.
 > Folder itu disimpan di gudang barang bukti. Apa yang dibicarakan tujuh kursi tentang negerimu tetap menjadi rahasia mereka.
 ! Memprioritaskan bukti yang tersedia itu wajar, tetapi bukti kunci yang terkunci layak diupayakan melalui jalur yang sah.
 
@@ -299,7 +300,7 @@ narrator [!b_folder_dewan]: Diska dari kapal riset itu tidak pernah disita denga
 @branch 6403
 @next 6404
 @place Rumah Tahanan · Ruang Kunjungan Khusus
-@time Tahun 17 · Bulan ke-2
+@time Tahun 18 · Bulan ke-2
 @bg detention
 @focus Keterangan tersangka yang sah dan kunci yang tidak terduga.
 @note Kamu menemui Edmund Kael, didampingi penasihat hukumnya dan penyidik. Ia sudah menunggu, seolah tahu kamu akan datang.
@@ -308,18 +309,18 @@ narrator [!kael_diadili]: Kael tidak di rumah tahanan. Ia sudah lama di Arvena. 
 kael [?kael_diadili]: Kuncinya bukan angka, Jaksa Agung. Penenun memilih kalimat. Ia bilang kalimat itu hanya akan dipahami oleh satu orang di dunia. Saya kira ia sedang sentimental.
 kael [?kael_diadili]: "Pohon yang ditebang dari daunnya tidak akan mati." Tanpa spasi, huruf kecil semua. Anda kenal kalimat itu, bukan? Wajah Anda bilang begitu.
 narrator [!kael_diadili]: Teknisi itu menuliskan kuncinya di kertas dengan tangan gemetar: sebuah kalimat panjang dalam bahasa Indonesia, tanpa spasi. "pohonyangditebangdaridaunnyatidakakanmati".
-narrator: Kalimat Endah. Di ruang kecil Kejari Waringin, dua puluh tahun lalu. "Jangan terburu-buru. Pohon yang ditebang dari daunnya tidak akan mati."
+narrator: Kalimat Endah. Di ruang kecil Kejari Waringin, hampir dua puluh tahun lalu. "Jangan terburu-buru. Pohon yang ditebang dari daunnya tidak akan mati."
 ? Bagaimana keterangan itu ditindaklanjuti?
-* [10 i+2 l+1 +b_rekaman_dewan +b_suara_penenun +kunci_sah] Catat keterangan itu dalam berita acara, gunakan kuncinya di laboratorium dengan disaksikan ahli dan dicatat dalam laporan pemeriksaan forensik, dan simpan salinan rekaman dengan nilai hash.
+* [10 i+2 l+1 +b_rekaman_dewan +b_suara_penenun +kunci_sah] Catat dalam berita acara, lalu buka di laboratorium dengan disaksikan ahli dan salinan ber-hash.
 > Folder DEWAN terbuka pukul 01.12. Dua ratus rekaman rapat. Tujuh suara. Kamu memasang pengeras suara di ruang tanpa jendela dan menekan tombol putar pada rekaman terakhir.
 ! Keterangan tersangka yang membuka akses bukti harus dicatat resmi, dan proses pembukaan bukti didokumentasikan agar dapat diuji di persidangan.
-* [5 +b_rekaman_dewan +b_suara_penenun] Coba kunci itu sendiri di laptopmu malam ini juga.
+* [5 +b_rekaman_dewan +b_suara_penenun] Coba kunci itu sendiri di laptopmu malam ini juga. Kalau salah, tidak ada yang perlu dipermalukan besok pagi.
 > Folder terbuka di laptopmu. Rekaman-rekamannya asli. Tetapi pengacara siapa pun kelak akan bertanya mengapa bukti terpenting dibuka sendirian di rumah dinas Jaksa Agung.
 ! Pembukaan bukti elektronik oleh satu orang tanpa saksi dan dokumentasi melemahkan keasliannya di persidangan.
 
 === 6404 | Kursi Asia Tenggara
 @place Jenewa · Vila di Tepi Danau
-@time Tahun 17 · Bulan ke-3
+@time Tahun 18 · Bulan ke-3
 @bg foreign
 @focus Tawaran kekuasaan global dan kesetiaan pada hukum yang bisa dikoreksi.
 @note Dr. Ilse Varga mengundangmu ke sebuah vila di tepi danau. Tanpa delegasi. Kamu datang dengan sepengetahuan Presiden dan pengamanan kedutaan.
@@ -327,11 +328,30 @@ narrator: Vila itu berdinding batu tua dan berjendela ke danau yang abu-abu. Var
 varga: Tujuh kursi. Anda sudah tahu sebagian. Penenun, kursi Asia Tenggara, ingin beristirahat. Ia sendiri yang mengusulkan Anda sebagai penggantinya. Katanya, ia sudah mendidik Anda sejak lama.
 varga: Bayangkan. Dengan LUMEN dan sumber daya kami, korupsi di negeri Anda bisa berakhir dalam lima tahun. Tidak ada lagi Darto, Jarot, Wibisono, Baskara. Tidak ada lagi infus yang diganti. Anda bisa menyelamatkan jutaan orang yang tidak akan pernah tahu nama Anda.
 varga: Harganya hanya satu: berhenti percaya bahwa rakyat Anda mampu mengoreksi pemimpinnya sendiri. Mereka tidak mampu, Bapak. Anda sudah melihatnya. Delapan puluh juta orang menjual datanya demi pinjaman tiga ratus ribu.
+?? Varga menata tujuh cangkir melingkar di meja. "Kata Penenun, Anda murid yang teliti. Ini tata cara duduk kami. Tunjukkan kursinya, dan saya jawab satu hal dengan jujur." Di kursi nomor berapa Penenun duduk?
+# Aturan meja Dewan: tujuh kursi melingkar, nomor 1 sampai 7 searah jarum jam
+| Aturan | Bunyi
+| 1 | Ketua selalu menempati kursi nomor 1.
+| 2 | Penasihat Hukum duduk tepat di sebelah Ketua.
+| 3 | Nomor kursi Sorin dua kali nomor kursi Penasihat Hukum.
+| 4 | Arvena dan Sorin tidak pernah duduk bersebelahan.
+| 5 | Keuangan duduk tepat di antara Data dan Arvena.
+| 6 | Penenun, kursi Asia Tenggara, menempati kursi yang tersisa.
+~ Meja itu melingkar, jadi kursi 7 bersebelahan dengan kursi 1. Mulai dari aturan 2 dan 3 bersama-sama: hanya satu nomor yang mungkin untuk Penasihat Hukum.
+* [10 i+1 +b_satu_suara] Kursi 3, di antara Penasihat Hukum dan Sorin.
+> Varga memutar cangkir ketiga. "Tepat. Dan ini kejujuran saya: Penenun selalu abstain bila kami membahas negeri Anda. Selalu, kecuali satu kali. Delapan tahun lalu, tentang sebuah mobil di bundaran." Ia menyesap anggurnya. "Suaranya setuju."
+! Penasihat Hukum di kursi 2 atau 7. Kursi 7 mustahil, karena dua kalinya 14. Jadi Hukum di 2 dan Sorin di 4. Data, Keuangan, dan Arvena harus berurutan, dan hanya kursi 5, 6, 7 yang muat. Arvena tidak boleh di sebelah Sorin, jadi Arvena di 7. Tersisa kursi 3.
+* [5] Kursi 5, tepat di seberang Ketua dan Penasihat Hukum.
+> "Itu Data," kata Varga. "Data selalu merasa duduk di tengah segalanya." Ia menumpuk kembali cangkir-cangkirnya tanpa menjawab apa pun. Cangkir ketiga ia letakkan paling akhir.
+! Setelah Ketua (1), Hukum (2), dan Sorin (4), tiga kursi berurutan yang tersisa hanya 5, 6, 7 untuk Data, Keuangan, dan Arvena. Penenun di kursi 3.
+* [3] Kursi 7, di sebelah Ketua. Orang yang paling dipercaya duduk paling dekat.
+> "Romantis," kata Varga. "Tetapi itu Arvena. Penenun tidak pernah meminta duduk dekat." Ia menutup permainan itu dengan satu jari di atas cangkir ketiga.
+! Kursi 7 milik Arvena: ia tidak boleh di sebelah Sorin (kursi 4), sehingga dari kursi 5, 6, 7 ia harus di ujung yang jauh. Penenun di kursi 3.
 ? Apa jawabanmu kepada Varga?
-* [10 i+4 l+2 t+10 +kursi_ditolak] Tolak. Katakan bahwa hukum yang tidak bisa dikoreksi rakyat bukan hukum, melainkan kekuasaan; laporkan pertemuan ini kepada Presiden secara tertulis.
+* [10 i+4 l+2 t+10 +kursi_ditolak] Tolak. Hukum yang tidak bisa dikoreksi rakyat adalah kekuasaan. Laporkan pertemuan ini kepada Presiden.
 > Varga meletakkan gelasnya. "Penenun bilang Anda akan menjawab begitu. Ia kalah taruhan dengan saya." Ia berdiri, membuka pintu, dan berkata pelan: "Sampai jumpa di Jakarta. Kami akan datang dengan seluruh dunia."
 ! Kekuasaan yang tidak dapat dikoreksi melalui mekanisme demokratis dan hukum bertentangan dengan negara hukum, betapapun baik tujuannya.
-* [5] Katakan bahwa kamu perlu waktu untuk berpikir.
+* [5] Katakan bahwa kamu perlu waktu untuk berpikir. Menolak sekarang akan menutup satu-satunya pintu ke dalam Dewan.
 > Varga mengangguk. "Tentu. Pikirkan. Penenun juga butuh waktu lama dulu." Tawaran itu menggantung di atas kepalamu seperti kanopi, berbulan-bulan.
 ! Menunda jawaban atas tawaran yang jelas bertentangan dengan sumpah jabatan memberi ruang bagi tekanan berikutnya.
 * [0 i-25 END:kursi_ketujuh] Terima. Kalau lima tahun cukup untuk mengakhiri korupsi, demokrasi bisa menunggu.
@@ -340,7 +360,7 @@ varga: Harganya hanya satu: berhenti percaya bahwa rakyat Anda mampu mengoreksi 
 
 === 6405 | Suara Penenun
 @place Gedung Bundar · Ruang Tanpa Jendela
-@time Tahun 17 · Bulan ke-4 · 02.00
+@time Tahun 18 · Bulan ke-4 · 02.00
 @bg archive
 @focus Akhir Saga Kanopi dan kebenaran yang paling pribadi.
 @note Rekaman terakhir Dewan Kanopi diputar di ruang tanpa jendela. Atau, bila rekaman itu tak pernah terbuka, sebuah amplop bercap tenun menunggumu.

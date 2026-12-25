@@ -2,3 +2,13 @@ JAKSA: Penjaga Keadilan
 Copyright 2026 Irhas Abdul Rosyid
 
 This product includes software developed by Irhas Abdul Rosyid.
+
+Komponen pihak ketiga
+---------------------
+Font Plus Jakarta Sans (Copyright 2020 The Plus Jakarta Sans Project Authors)
+dan Marcellus (Copyright 2012 Brian J. Bonislawsky DBA Astigmatic) dipakai di
+bawah SIL Open Font License 1.1. Teks lisensi ada di folder fonts/.
+
+Gambar di folder img/ dibuat dengan model Stable Diffusion XL Base 1.0
+(Stability AI, CreativeML Open RAIL++-M License). Semua wajah adalah hasil
+sintesis dan tidak menggambarkan orang nyata.

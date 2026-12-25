@@ -14,6 +14,9 @@
  *    Galat menggagalkan pemeriksaan; bab/ending yang tidak tercapai hanya
  *    peringatan, kecuali ending cepat.
  *
+ * 4. Menghitung ulang jawaban setiap teka-teki (scripts/check-puzzles.mjs).
+ * 5. Menjaga agar jawaban terbaik tidak bisa ditebak dari panjang teksnya.
+ *
  *   node scripts/check-story.mjs            # pemeriksaan standar
  *   node scripts/check-story.mjs --runs=2000 # simulasi lebih banyak
  */
@@ -24,6 +27,7 @@ import os from 'node:os';
 import path from 'node:path';
 import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
+import { checkPuzzles } from './check-puzzles.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const runsArg = process.argv.find((a) => a.startsWith('--runs='));
@@ -94,6 +98,32 @@ for (const s of D.sagas.slice(0, -1)) {
   const nextStart = D.sagas.find((x) => x.number === s.number + 1)?.start;
   const linked = D.chapters.some((ch) => ch.saga === s.number && (ch.choices || []).some((c) => c.options.some((o) => o.next === nextStart)));
   if (!linked) problem(`saga ${s.number}: tidak ada opsi lanjut ke saga berikutnya (${nextStart})`);
+}
+
+/* ---------- teka-teki & panjang jawaban ---------- */
+const puzzles = checkPuzzles(D);
+puzzles.problems.forEach(problem);
+
+// Bila jawaban terbaik hampir selalu paling panjang (atau paling pendek), pemain
+// cukup membandingkan panjang teks tanpa membaca. Teka-teki dan keputusan dengan
+// beberapa jawaban terbaik tidak dihitung.
+const bias = { n: 0, longest: 0, shortest: 0, ratio: 0 };
+D.chapters.forEach((ch) => ch.choices.forEach((choice) => {
+  if (choice.exhibit) return;
+  const top = Math.max(...choice.options.map((o) => o.points));
+  const best = choice.options.filter((o) => o.points === top);
+  if (best.length !== 1) return;
+  const len = best[0].label.length;
+  const rest = choice.options.filter((o) => o !== best[0]).map((o) => o.label.length);
+  bias.n += 1;
+  if (len > Math.max(...rest)) bias.longest += 1;
+  if (len < Math.min(...rest)) bias.shortest += 1;
+  bias.ratio += len / (rest.reduce((a, b) => a + b, 0) / rest.length);
+}));
+const share = (k) => Math.round((bias[k] / bias.n) * 100);
+const meanRatio = bias.ratio / bias.n;
+if (meanRatio < 0.85 || meanRatio > 1.15 || share('longest') > 60 || share('shortest') > 60) {
+  problem(`panjang teks membocorkan jawaban terbaik: paling panjang ${share('longest')}%, paling pendek ${share('shortest')}%, rasio ${meanRatio.toFixed(2)}`);
 }
 
 /* ---------- 3. simulasi ---------- */
@@ -285,6 +315,7 @@ D.endings.forEach((e) => {
 console.log(`Cerita: ${D.sagas.length} saga · ${D.chapters.length} bab · ${D.endings.length} ending · ${RUNS} simulasi acak per saga`);
 summary.forEach((s) => console.log(`  ${s}`));
 console.log(`Bab terkunjungi: ${visitedChapters.size}/${D.chapters.length} · ending tercapai: ${reachedEndings.size}/${D.endings.length}`);
+console.log(`Teka-teki: ${puzzles.count} dihitung ulang · jawaban terbaik paling panjang ${share('longest')}%, paling pendek ${share('shortest')}%, rasio ${meanRatio.toFixed(2)}`);
 warnings.forEach((w) => console.log(`PERINGATAN ${w}`));
 if (problems.length) {
   problems.forEach((p) => console.error(`GALAT ${p}`));

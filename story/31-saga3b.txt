@@ -1,5 +1,5 @@
 // =====================================================================
-// SAGA III · BATANG — bagian B (Akta 13–14 + ending Saga III)
+// SAGA III · BATANG — bagian B (Akta 14–15 + ending Saga III)
 // Bom di Simpang Lima, kotak deposit Endah, dan "Jalan Merdeka".
 // =====================================================================
 
@@ -9,8 +9,8 @@ galang | Galang Prakoso | GP | "Si Jam" · Mantan juru ledak kontraktor tambang 
 @@END
 
 // ---------------------------------------------------------------------
-@@ACT 13 | Bom di Simpang Lima | Mentor yang gugur, tiga pemuda, dan juru ledak yang tepat waktu | Wakil Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya
-@promote Promosi menjadi Wakil Kepala Kejaksaan Tinggi. Biasanya jabatan ini berarti pindah provinsi; Kajati Endah meminta Jaksa Agung mempertahankanmu di Nusa Karya sampai perkara Jaringan Tunas tuntas. Pengecualian itu tertulis di SK, dan setiap orang yang membacanya tahu alasannya.
+@@ACT 14 | Bom di Simpang Lima | Mentor yang gugur, tiga pemuda, dan juru ledak yang tepat waktu | Wakil Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya
+@promote Mutasi setara: hampir setahun di Kepulauan Sagara, SK Jaksa Agung memindahkanmu kembali ke Bandar Karya sebagai Wakil Kepala Kejaksaan Tinggi Nusa Karya, atas permintaan tertulis Kajati Endah Larasati. Kembali ke satuan kerja lama bukan hal biasa. Alasannya tertulis di SK: perkara Jaringan Tunas.
 @jenjang wakajati
 // ---------------------------------------------------------------------
 
@@ -18,47 +18,72 @@ galang | Galang Prakoso | GP | "Si Jam" · Mantan juru ledak kontraktor tambang 
 @@CLUE b_dvi_ragu | Identifikasi yang janggal | Jenazah di mobil Kajati diidentifikasi hanya dari data gigi. Dokter gigi Endah pindah ke luar negeri sebulan sebelumnya; cincin kawin Endah tidak ditemukan.
 @@CLUE b_usb_endah | USB di kotak deposit | Buku besar Jaringan Tunas: aliran dana ke kampanye Gubernur, ke anak usaha Wiratama, dan "iuran bulanan" ke rekening berkode JM.
 @@CLUE b_tas_ditanam | Tas yang ditanam | Rekaman CCTV kos Fikri: tas berisi bahan peledak dibawa masuk setelah penggeledahan dimulai, oleh orang yang bukan anggota tim penggeledah resmi.
+@@CLUE b_jam_galang | Jam kanan Galang | Jam tangan kanan juru ledak itu tertinggal sebelas jam dari Bandar Karya. Rute baru mobil Endah dikirim pukul 03.35 waktu ibu kota.
 @@CLUE b_target_kedua | Target kedua | Catatan Galang: dua nama target dengan jadwal. Endah Larasati. Dan kamu.
 
 @@NODE galang | Galang "Si Jam" | 2 | Juru ledak bayaran | ?b_bahan_peledak ?galang_ditangkap
 @@LINK galang | garda | Dibayar lewat Garda Sakti | ?galang_bersaksi
 @@LINK galang | tunas | Pembayaran via CV Tunas Keamanan | ?galang_bersaksi
 
+=== 3205 | Kunci Kotak Deposit
+@place Kejati Nusa Karya · Ruang Kepala Kejaksaan Tinggi
+@echelon Wakil Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya
+@jenjang wakajati
+@time Tahun 9 · Bulan ke-11 · 21.00
+@bg hq
+@focus Kesaksian pejabat dalam perkara besar dan kesinambungan kepemimpinan.
+@note Endah berencana memberikan keterangan di Kejaksaan Agung tentang Gubernur Surya Atmaja dan Jaringan Tunas. Kamu baru dua hari kembali ke Bandar Karya, kali ini sebagai Wakil Kepala Kejaksaan Tinggi Nusa Karya.
+narrator: Lampu ruang Kajati sudah setengah dimatikan. Endah berdiri di depan jendela, melihat kota yang lampunya berkedip seperti papan sirkuit raksasa.
+endah: Wakajati. Selamat pulang. Kulitmu lebih gelap, dan matamu lebih curiga. Bagus. Saya memintamu kembali justru karena itu.
+endah: Lusa saya terbang ke ibu kota. Saya akan memberi keterangan di Gedung Bundar tentang Gubernur, Bank Karya, Lembah Hijau, dan semua benang yang bermuara ke Jaringan Tunas. Saya punya bukti yang tidak ada di berkas mana pun.
+narrator: Ia meletakkan kunci kecil di telapak tanganmu. Kunci kotak deposit, dengan nomor yang diukir tangan.
+endah: Kalau saya kenapa-kenapa, buka kotak itu. Jangan sebelumnya. Dan jangan bilang siapa pun. Termasuk Dimas.
+narrator: "Termasuk Dimas." Kalimat itu menggantung lebih lama dari yang lain.
+narrator: Pulang malam itu, di bawah pintu rumah dinasmu, amplop bercap merpati. Satu baris.
+merpati: "Jangan biarkan dia naik mobil itu."
+? Apa yang kamu lakukan dengan peringatan Merpati?
+* [10 i+1 l+2 +peringatan_diteruskan] Sampaikan kepada Endah malam ini juga, dan usulkan pengamanan perjalanan resmi.
+> Endah membaca foto surat itu di ponselnya. "Saya sudah menerima yang sama tadi siang. Pengamanan sudah diatur, rutenya diubah." Ia diam sebentar. "Terima kasih sudah memberi tahu. Itu lebih dari yang saya lakukan di usiamu."
+! Informasi ancaman terhadap pejabat harus segera diteruskan dan ditindaklanjuti dengan langkah pengamanan resmi.
+* [3] Simpan saja dulu. Merpati selalu bicara dalam teka-teki, dan Endah punya sumber yang jauh lebih baik darimu.
+> Kamu meletakkan surat itu di laci, di atas surat-surat merpati sebelumnya. Kamu tidur gelisah dan bermimpi tentang mobil hitam yang tidak berhenti.
+! Peringatan ancaman, sekalipun samar, sebaiknya diteruskan kepada pihak yang terancam dan aparat pengamanan.
+
 === 3300 | Sehari sebagai Wakil
 @place Kejati Nusa Karya · Ruang Wakil Kepala Kejaksaan Tinggi
-@time Tahun 8 · Bulan ke-11 · Sehari sebelum Simpang Lima
+@time Tahun 9 · Bulan ke-11 · Sehari sebelum Simpang Lima
 @bg hq
 @focus Tugas Wakil Kepala Kejaksaan Tinggi: mengoordinasikan bidang, mengawasi disiplin pegawai, dan mewakili Kajati bila berhalangan.
-@note Hari pertamamu sebagai Wakajati. Endah akan terbang ke ibu kota esok pagi dan menitipkan Kejati kepadamu. Di meja menunggu laporan pengawasan yang tidak bisa ditunda.
+@note Hari pertamamu di ruang Wakajati Nusa Karya. Endah akan terbang ke ibu kota esok pagi dan menitipkan Kejati kepadamu. Di meja menunggu laporan pengawasan yang tidak bisa ditunda.
 narrator: Ruang Wakajati di lantai enam masih berbau cat. Papan namamu baru dipasang pagi ini, dan tukangnya salah mengeja satu huruf.
-endah: Mulai besok, selama saya di ibu kota, kamu mewakili saya. Rapat pimpinan, disposisi, tanda tangan. Kamu sudah tahu caranya; kamu hanya belum pernah merasakan beratnya.
+endah: Mulai besok, selama saya di ibu kota, kamu mewakili saya. Rapat pimpinan, disposisi, tanda tangan. Di Sagara kamu menjaga laut. Di sini kamu menjaga kursi, dan kursi lebih cepat tenggelam.
 endah: Satu lagi. Laporan Asisten Pengawasan. Saya ingin kamu yang memutuskan, bukan saya. Pengawas yang baik harus sanggup menghukum orang yang ia sukai.
 maya: Kasi Pidsus Lembah Hijau itu seangkatan dengan saya, Pak. Paling pintar di kelas. Saya tidak minta Bapak lunak. Saya hanya... belum mau percaya.
 narrator: Endah keluar tanpa menoleh. Di ambang pintu ia berhenti sebentar, seperti hendak mengatakan sesuatu, lalu memutuskan tidak.
 ? Laporan pengawasan: Kasi Pidsus Kejari Lembah Hijau diduga menerima "uang koordinasi" dari pemasok Yayasan Kasih Bunda selama perkara tenda bencana. Rekan-rekannya memohon agar perkara ini "diselesaikan di dalam".
-* [10 i+2 l+2] Perintahkan pemeriksaan pengawasan yang tertib: klarifikasi, berita acara, dan hak membela diri. Bebaskan ia sementara dari penanganan perkara, dan teruskan dugaan pidananya kepada penyidik.
+* [10 i+2 l+2] Perintahkan pemeriksaan pengawasan yang tertib dengan hak membela diri, bebaskan ia dari perkara, dan teruskan dugaan pidananya.
 > Pemeriksaan dimulai sore itu juga. Rekening istrinya menerima delapan transfer dari pemasok tenda. Sebelum magrib ia menangis, lalu menyerahkan buku catatan berisi nama-nama yang meminta jatah sebelum dirinya. Salah satunya pejabat di Kantor Gubernur.
 ! Wakil Kepala Kejaksaan Tinggi membantu Kajati mengawasi pelaksanaan tugas dan disiplin pegawai. Pemeriksaan internal dilakukan tertib dengan hak membela diri, dan dugaan pidana diteruskan kepada penyidik. Sejak Putusan MK 15/PUU-XXIII/2025, pemeriksaan jaksa yang disangka melakukan tindak pidana khusus tidak lagi menunggu izin Jaksa Agung.
-* [4 l+1] Selesaikan di dalam: teguran tertulis dan mutasi ke daerah terpencil.
+* [4 l+1] Selesaikan di dalam dengan teguran tertulis dan mutasi ke daerah terpencil. Hukumannya nyata, dan nama korps terjaga.
 > Ia dimutasi ke Kejari paling ujung provinsi. Enam bulan kemudian namanya muncul lagi, kali ini di laporan pengawasan Kejati lain, dengan pemasok yang sama.
 ! Sanksi internal tanpa menuntaskan dugaan pidana hanya memindahkan masalah ke tempat lain. Mutasi bukan hukuman.
-* [1 i-2] Tutup laporannya. Korps sedang diserang dari luar; jangan beri musuh amunisi.
+* [1 i-2] Tutup laporannya. Korps sedang diserang dari luar, dan satu berita buruk bisa menjatuhkan seluruh perkara tenda.
 > Laporan itu masuk lemari arsip. Seminggu kemudian salinannya tiba di meja redaksi, dikirim seseorang yang tahu kamu menutupnya.
 ! Menutupi pelanggaran demi nama baik korps justru merusak kepercayaan publik dan membuka celah pemerasan.
 ? Menjelang malam, ajudan Endah menemuimu dengan wajah cemas. Bu Kajati menolak pengawalan Polda untuk perjalanan ke bandara besok. Rute barunya ia tulis sendiri dan tidak diberikan kepada siapa pun, termasuk ajudannya.
-* [10 l+2 i+1] Sebagai Wakajati, ajukan permintaan pengamanan pejabat secara tertulis kepada Polda, sampaikan kepada Endah dengan hormat, dan catat penolakannya bila ia tetap menolak.
+* [10 l+2 i+1] Minta pengamanan pejabat secara tertulis kepada Polda, beri tahu Endah, dan catat bila ia tetap menolak.
 > Polda menyiapkan satu mobil pengawal untuk pukul lima pagi. Endah menandatangani surat penolakan tanpa membacanya. "Kamu akan jadi Kajati yang baik, {nama}." Kalimat itu terdengar seperti pamit.
 ! Pengamanan pejabat yang terancam dimintakan secara resmi kepada kepolisian. Bila pejabat menolak, penolakan itu dicatat agar tanggung jawab jelas.
-* [5] Hormati keputusan Endah. Ia Kajati, dan ia paling tahu ancaman terhadap dirinya.
+* [5] Hormati keputusan Endah. Ia Kajati, ia paling tahu ancaman terhadap dirinya, dan seorang wakil tidak melangkahi atasannya.
 > Ajudan mengangguk, tidak puas. Malam itu kamu menelepon Endah sekali. Suaranya tenang dengan cara yang aneh: "Tidurlah. Besok hari yang panjang untukmu."
 ! Menghormati atasan tidak berarti mengabaikan kewajiban mengamankan lembaga. Keputusan pengamanan sebaiknya tercatat dan melibatkan aparat yang berwenang.
-* [3 t+2] Diam-diam perintahkan staf intelijen membuntuti mobil Endah besok pagi.
+* [3 t+2] Perintahkan staf intelijen membuntuti mobil Endah besok pagi, tanpa memberi tahu siapa pun, termasuk Endah.
 > Staf intelijen yang kamu tugasi menunggu di ujung jalan rumah dinas sejak pukul empat. Mobil Endah keluar lebih awal dari jadwal, lewat gerbang belakang yang tidak pernah dipakai.
 ! Pengamanan tanpa perintah resmi dan tanpa sepengetahuan pejabat yang diamankan menempatkan petugas dan lembaga dalam posisi rawan.
 
 === 3301 | Simpang Lima, Pukul 05.47
 @place Bundaran Simpang Lima · Bandar Karya
-@time Tahun 8 · Bulan ke-11 · 05.47
+@time Tahun 9 · Bulan ke-11 · 05.47
 @bg crisis
 @focus Kepemimpinan dalam krisis: pengamanan lembaga, saksi, dan bukti, tanpa menyimpulkan terlalu cepat.
 @note Mobil dinas Kajati meledak di Simpang Lima dalam perjalanan ke bandara. Endah Larasati dinyatakan meninggal bersama sopirnya. Sebagai Wakajati, kamu menjadi Pelaksana Tugas Kepala Kejati.
@@ -70,19 +95,19 @@ narrator: Ponselmu bergetar lagi. Dimas, dari ibu kota. Pukul 05.51. Berita belu
 dimas: Kamu baik-baik saja? Saya... saya dengar ada ledakan. Endah? Ya Tuhan. Ya Tuhan.
 narrator: Kamu tidak sempat bertanya bagaimana Dimas sudah mendengar. Telepon dari Kejaksaan Agung masuk: kamu ditetapkan sebagai Pelaksana Tugas Kepala Kejaksaan Tinggi, berlaku saat itu juga.
 ? Apa perintah pertamamu sebagai Plt. Kajati?
-* [10 i+2 l+4 +krisis_terkendali] Koordinasikan dengan Polda dan tim gegana; amankan gedung Kejati, ruang kerja dan berkas Endah, serta semua saksi perkara Tunas; sampaikan pernyataan singkat tanpa menuduh siapa pun.
+* [10 i+2 l+4 +krisis_terkendali] Koordinasi dengan Polda dan gegana, amankan ruang kerja Endah serta para saksi, dan jangan menuduh siapa pun.
 > Ruang kerja Endah disegel sebelum pukul tujuh. Ferdinand, Tiara, dan saksi lain dipindahkan ke rumah aman. Pernyataanmu di depan kamera hanya empat kalimat, dan tidak satu pun menyebut nama kelompok mana pun.
 ! Dalam krisis, pimpinan memastikan keselamatan, keberlanjutan perkara, dan pengamanan bukti. Penyidikan peristiwa ledakan adalah kewenangan kepolisian; kejaksaan berkoordinasi dan mengawal prapenuntutan.
-* [5 l+2 t+5] Umumkan bahwa serangan ini balasan atas perkara korupsi Gubernur. Publik harus tahu siapa yang diuntungkan.
+* [5 l+2 t+5] Umumkan bahwa serangan ini balasan atas perkara Gubernur. Publik harus tahu siapa yang diuntungkan sebelum jejaknya dingin.
 > Pernyataanmu disiarkan berulang-ulang. Gubernur mengumumkan akan menggugatmu, dan perhatian publik beralih dari bom ke pertengkaran kalian berdua.
 ! Menuduh pihak tertentu tanpa bukti dalam situasi krisis dapat mengganggu penyidikan dan membuka gugatan terhadap lembaga.
-* [2 i-1] Tunggu instruksi Jakarta sebelum melakukan apa pun.
+* [2 i-1] Tunggu instruksi Jakarta sebelum melakukan apa pun. Seorang pelaksana tugas tidak boleh salah langkah di jam pertama.
 > Instruksi datang empat jam kemudian. Saat itu, seseorang sudah masuk ke ruang kerja Endah "untuk mengambil barang pribadi".
 ! Pelaksana tugas memegang kewenangan memimpin. Menunggu terlalu lama dalam krisis membuka celah hilangnya bukti.
 
 === 3302 | Surat Pengakuan
 @place Polda Nusa Karya · Ruang Gelar Perkara
-@time Tahun 8 · Bulan ke-11
+@time Tahun 9 · Bulan ke-11
 @bg office
 @echelon Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya
 @jenjang plt_kajati
@@ -93,19 +118,19 @@ narrator: Surat pengakuan itu diketik rapi, satu spasi, dengan logo tangan terke
 narrator: Di layar, foto tiga mahasiswa yang ditangkap. Fikri di tengah, dengan kaus bertuliskan "Tenda untuk Lembah Hijau".
 narrator: Laporan laboratorium forensik datang belakangan. Bahan peledak jenis emulsi, bukan rakitan pupuk. Di serpihan pembungkusnya, kode batch tercetak samar: SBP-2207-K.
 maya: SBP. Sela Bahan Peledak. Kontraktor peledakan untuk tambang-tambang di sekitar kawasan PT Sela Nikel Perkasa. Bahan peledak tambang dicatat ketat per batch. Mahasiswa tidak punya akses ke gudangnya.
-narrator: Tanjung Sela. Sungai merah. Smelter. Benang yang kamu tinggalkan dua tahun lalu ternyata tidak pernah putus.
+narrator: Tanjung Sela. Sungai merah. Smelter. Benang yang kamu tinggalkan tiga tahun lalu ternyata tidak pernah putus.
 ? Bagaimana kamu menyikapi temuan kode batch?
-* [10 i+2 t+5 +b_bahan_peledak +batch_ditelusuri] Minta penyidik menelusuri catatan keluar-masuk batch SBP-2207-K di gudang kontraktor dan siapa yang memiliki akses; catat bahwa temuan ini bertentangan dengan dugaan terhadap mahasiswa.
+* [10 i+2 t+5 +b_bahan_peledak +batch_ditelusuri] Telusuri keluar-masuk batch SBP-2207-K di gudang kontraktor, dan catat resmi bahwa temuan ini melemahkan dugaan terhadap mahasiswa.
 > Catatan gudang menunjukkan batch itu "dimusnahkan" tiga bulan lalu, ditandatangani juru ledak yang dipecat seminggu kemudian. Namanya Galang Prakoso.
 ! Bukti ilmiah seperti kode batch dapat menguji atau membantah dugaan awal. Penuntut umum perlu memperhatikan bukti yang meringankan maupun memberatkan.
-* [4 +b_bahan_peledak] Catat temuan itu. Mungkin mahasiswa mendapatkannya dari pasar gelap.
+* [4 +b_bahan_peledak] Catat temuan itu sebagai pelengkap. Bahan peledak industri banyak beredar di pasar gelap, dan mahasiswa bisa saja membelinya.
 > Temuan dicatat sebagai "asal-usul bahan masih didalami". Berkas tiga mahasiswa terus disusun.
 ! Dugaan tanpa dasar bahwa barang diperoleh dari pasar gelap tidak boleh menggantikan penelusuran asal-usul bukti.
 ? Sari meminta izin ikut membantu tim identifikasi korban di rumah sakit.
-* [10 i+1 ->3351] Izinkan, dan minta ia mendampingi dr. Yohanes sebagai perwakilan Kejati.
+* [10 i+1 ->3351] Izinkan, sebagai perwakilan Kejati yang mendampingi dr. Yohanes.
 > Sari mengangguk, menghapus air mata dengan punggung tangan, lalu mengambil buku catatannya. "Saya akan mencatat semuanya, Pak. Seperti biasa."
 ! Pendampingan proses identifikasi oleh perwakilan instansi membantu keluarga dan menjaga ketelitian administrasi.
-* [5] Jangan. Sari terlalu dekat dengan Bu Endah. Biarkan tim DVI bekerja.
+* [5] Jangan. Sari terlalu dekat dengan Bu Endah, dan luka seperti itu tidak perlu ia lihat. Biarkan tim DVI bekerja.
 > Sari tidak membantah. Ia hanya duduk di meja barang bukti sepanjang hari, menatap foto Endah di dinding.
 ! Pertimbangan psikologis wajar, tetapi orang yang mengenal korban kadang menyadari detail yang terlewat.
 
@@ -113,7 +138,7 @@ narrator: Tanjung Sela. Sungai merah. Smelter. Benang yang kamu tinggalkan dua t
 @branch 3302
 @next 3303
 @place RS Bhayangkara · Ruang Identifikasi Korban
-@time Tahun 8 · Bulan ke-11
+@time Tahun 9 · Bulan ke-11
 @bg hospital
 @echelon Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya
 @jenjang plt_kajati
@@ -126,16 +151,16 @@ forensik: Tidak ada cincin di daftar barang korban. Bisa terlempar saat ledakan.
 narrator: Sari menelepon praktik dokter gigi Endah. Resepsionis menjawab: dokter giginya pindah ke luar negeri sebulan lalu. Rekam medis dikirim lewat surel oleh "asisten" yang namanya tidak dikenal resepsionis.
 forensik: Data gigi sah sebagai data primer, Pak. Tapi saya tidak suka kebetulan. Saya akan mencatat keberatan ini.
 ? Apa yang kamu lakukan?
-* [10 i+2 +b_dvi_ragu +dvi_dicatat] Minta pemeriksaan DNA pembanding dari kerabat Endah sebagai konfirmasi, dan catat semua kejanggalan secara resmi tanpa mengumumkannya.
+* [10 i+2 +b_dvi_ragu +dvi_dicatat] Minta pembanding DNA dari kerabat Endah, dan catat kejanggalannya tanpa mengumumkannya.
 > Sampel DNA dikirim ke laboratorium pusat. Hasilnya akan memakan waktu berminggu-minggu. Sari menyimpan salinan berkas identifikasi di brankasnya sendiri.
 ! Identifikasi korban dapat dikonfirmasi dengan beberapa metode. Kejanggalan dicatat resmi agar dapat ditelusuri tanpa menimbulkan spekulasi publik.
-* [4] Data gigi sudah sah. Jangan menambah duka dengan keraguan.
+* [4] Terima hasilnya. Data gigi sudah sah secara ilmiah, dan keluarganya tidak perlu ditambah beban dengan keraguan.
 > Kamu menandatangani berita acara penerimaan jenazah. Sari menatapmu lama, lalu mengangguk tanpa kata.
 ! Prosedur yang sah memang cukup secara hukum, tetapi kejanggalan yang nyata layak dicatat dan ditelusuri.
 
 === 3303 | Kotak Nomor 1147
 @place Bank Pemerintah Cabang Bandar Karya · Ruang Kotak Deposit
-@time Tahun 8 · Bulan ke-12
+@time Tahun 9 · Bulan ke-12
 @bg archive
 @echelon Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya
 @jenjang plt_kajati
@@ -145,19 +170,19 @@ narrator: Ruang kotak deposit berbau logam dan sunyi seperti makam. Kotak nomor 
 endah: (surat) "Kalau kamu membaca ini, saya sudah tidak bisa bersaksi. USB ini berisi buku besar Tunas yang saya kumpulkan tiga tahun. Jangan cari siapa yang membunuh saya. Cari siapa yang diuntungkan. Dan jangan pernah percaya sesuatu sudah selesai hanya karena semua orang mengatakannya."
 narrator: Agenda lama itu berisi satu halaman yang belum pernah kamu lihat. Tujuh lingkaran tersusun seperti kursi di meja bundar. Satu lingkaran diberi tanda tanya. Di bawahnya: "Kanopi. Tujuh kursi. Penenun?"
 ? Bagaimana USB itu diperlakukan?
-* [10 i+3 l+1 t+5 +b_usb_endah +usb_sah] Hubungi penyidik untuk membuka kotak ulang secara resmi dengan berita acara dan saksi bank; serahkan USB untuk pencitraan forensik dan hash; catat surat pribadi Endah sebagai dokumen terpisah.
+* [10 i+3 l+1 t+5 +b_usb_endah +usb_sah] Buka ulang kotaknya secara resmi bersama penyidik dan saksi bank, dan serahkan USB itu untuk pencitraan forensik.
 > Prosesnya memakan dua hari lebih lama. Tetapi ketika buku besar itu dibuka di laboratorium, setiap berkasnya punya hash, setiap langkah punya saksi, dan tidak ada pengacara yang bisa bertanya bagaimana kamu mendapatkannya.
 ! Bukti yang ditemukan pejabat sendiri harus diserahkan kepada penyidik dengan prosedur sah. Pencitraan forensik dan berita acara memastikan bukti dapat diterima di persidangan.
-* [5 +b_usb_endah] Bawa USB ke kantor dan minta tim TI Kejati menyalinnya malam ini.
+* [5 +b_usb_endah] Bawa USB ke kantor, dan minta tim TI Kejati menyalinnya malam ini. Semakin cepat ada salinan, semakin aman.
 > Isinya luar biasa. Tetapi tanpa berita acara pembukaan kotak, buku besar itu akan dipersoalkan di setiap sidang yang memakainya.
 ! Bukti yang kuat secara isi bisa lemah secara prosedur. Rantai penguasaan sejak ditemukan menentukan nilai pembuktian.
-* [1 i-3 +usb_disembunyikan] Simpan USB itu sendiri. Kamu tidak tahu siapa di kantor yang bisa dipercaya.
+* [1 i-3 +usb_disembunyikan] Simpan USB itu sendiri di tempat yang hanya kamu tahu. Endah mempercayakannya kepadamu, bukan kepada kantor.
 > USB itu tersimpan di saku dalam jasmu, di samping kunci rumah. Setiap kali kamu ingin memakainya, kamu harus menjelaskan dari mana asalnya, dan kamu tidak bisa.
 ! Menyimpan bukti secara pribadi di luar prosedur menghilangkan nilai pembuktian dan dapat dianggap menghalangi penyidikan.
 
 === 3304 | Tiga Pemuda
 @place Kejati Nusa Karya · Ruang Penelitian Berkas
-@time Tahun 9 · Bulan ke-1
+@time Tahun 10 · Bulan ke-1
 @bg archive
 @echelon Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya
 @jenjang plt_kajati
@@ -169,19 +194,19 @@ fikri: (dalam rekaman pemeriksaan) Saya demo soal tenda, Pak. Kenapa saya yang m
 narrator: Penasihat hukum Fikri menyerahkan salinan rekaman CCTV warung di seberang kos. Penggeledahan dimulai pukul 10.05. Pukul 10.22, seorang lelaki berjaket hitam, bukan anggota tim yang tercantum di surat perintah, masuk membawa tas olahraga biru. Tas yang sama dengan foto barang bukti.
 narrator: Telepon dari ibu kota: "Publik butuh kepastian, Pak Plt. Kami harap berkas ini segera P-21."
 ? Bagaimana sikapmu terhadap berkas tiga mahasiswa?
-* [10 i+4 l+2 ?b_bahan_peledak +b_tas_ditanam +pemuda_bebas] Nyatakan berkas belum lengkap dan kembalikan dengan petunjuk: uji rekaman CCTV, periksa lelaki berjaket hitam, telusuri batch bahan peledak, dan nilai keabsahan pengakuan yang diperoleh dari pemeriksaan sembilan belas jam.
+* [10 i+4 l+2 ?b_bahan_peledak +b_tas_ditanam +pemuda_bebas] Kembalikan dengan petunjuk rinci: rekaman CCTV, lelaki berjaket hitam, batch bahan peledak, dan pemeriksaan sembilan belas jam.
 > Penyidik membaca petunjukmu dengan wajah tegang. Dua minggu kemudian, ketiga mahasiswa dilepaskan karena masa penahanan tidak dapat diperpanjang tanpa bukti baru. Fikri keluar dari rutan dan langsung menuju makam Endah.
 ! Penuntut umum wajib menilai apakah alat bukti sah dan cukup. Pengakuan yang diperoleh dengan tekanan dan barang bukti yang diragukan perolehannya tidak dapat menjadi dasar penuntutan.
-* [6 i+2 +b_tas_ditanam +pemuda_bebas] Kembalikan berkas dengan petunjuk umum bahwa alat bukti belum cukup, tanpa menyebut rekaman CCTV.
+* [6 i+2 +b_tas_ditanam +pemuda_bebas] Kembalikan dengan petunjuk umum bahwa alat bukti belum cukup. Soal rekaman CCTV, simpan dulu untuk dirimu sendiri.
 > Berkas kembali ke penyidik. Prosesnya lebih lama, tetapi akhirnya ketiga mahasiswa dilepaskan. Lelaki berjaket hitam tidak pernah diperiksa.
 ! Petunjuk yang terlalu umum memperlambat penyidikan. Petunjuk yang spesifik membantu penyidik mengungkap kebenaran.
-* [0 i-15 END:kambing_hitam] Nyatakan lengkap. Tekanan terlalu besar, dan pengadilan bisa menilai sendiri.
+* [0 i-15 END:kambing_hitam] Nyatakan lengkap. Ada tiga pengakuan, tekanan terlalu besar, dan pengadilan bisa menilai sendiri keabsahannya.
 > Tiga mahasiswa dilimpahkan ke pengadilan. Pembunuh Endah tidak pernah dicari. Di suatu tempat, seseorang menyetel jam tangannya dan tersenyum.
 ! Penuntut umum adalah penyaring terakhir sebelum pengadilan. Melimpahkan perkara yang ia sendiri ragukan karena tekanan adalah pelanggaran berat terhadap keadilan.
 
 === 3305 | Dua Jam Tangan
 @place Rutan Polda Nusa Karya · Ruang Isolasi
-@time Tahun 9 · Bulan ke-3
+@time Tahun 10 · Bulan ke-3
 @bg detention
 @echelon Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya
 @jenjang plt_kajati
@@ -191,24 +216,42 @@ narrator: Galang duduk dengan tangan diborgol ke meja. Ia memakai dua jam tangan
 galang: Jam kiri waktu Bandar Karya. Jam kanan waktu orang yang membayar saya. Saya selalu tepat waktu, Pak Plt. Itu sebabnya saya masih hidup. Sampai minggu lalu.
 narrator: Lehernya berbalut perban. Tahanan yang menyerangnya dengan sikat gigi yang diasah kini dipindahkan ke rutan lain, dan menolak bicara.
 galang: Saya dibayar lewat Garda Sakti. Kontraknya atas nama CV Tunas Keamanan. Ada dua nama di daftar. Satu sudah selesai.
+narrator [?b_rekening_diam]: CV Tunas Keamanan. Rekening tempat uang Bank Karya berhenti, dan tidak pernah bergerak. Kini kamu tahu seratus empat puluh enam miliar itu disimpan untuk menjaga apa.
 narrator: Ia mendorong kertas lusuh ke arahmu. Dua nama, dua jadwal. "E. Larasati — Kamis, rute bandara." Dan di bawahnya, namamu. "Belum dijadwalkan."
 ? Bagaimana kamu memastikan Galang tetap hidup dan keterangannya sah?
-* [10 i+2 l+2 t+10 +b_target_kedua +galang_ditangkap +galang_bersaksi] Pastikan ia ditempatkan di sel isolasi dengan pengamanan khusus, ajukan perlindungan saksi pelaku ke LPSK, dan rekam seluruh pemeriksaannya dengan didampingi penasihat hukum.
+* [10 i+2 l+2 t+10 +b_target_kedua +galang_ditangkap +galang_bersaksi] Tempatkan di sel isolasi yang diamankan khusus, ajukan ke LPSK, dan rekam setiap pemeriksaannya.
 > Galang bersaksi selama tiga hari. Setiap kalimat direkam, setiap rekaman diberi hash. Ia menyebut siapa yang membayar, siapa yang memberi rute, dan satu frasa yang membuatmu dingin: "Perintahnya dari orang Jalan Merdeka."
 ! Saksi pelaku yang terancam berhak atas perlindungan. Pemeriksaan yang direkam dan didampingi penasihat hukum membuat keterangannya sulit dicabut atau dibantah.
-* [5 +b_target_kedua +galang_ditangkap] Biarkan ia di rutan biasa dengan penjagaan tambahan. Kita butuh keterangannya cepat.
+* [5 +b_target_kedua +galang_ditangkap] Biarkan di rutan biasa dengan penjagaan tambahan. Pemindahan akan menarik perhatian, dan kita butuh keterangannya cepat.
 > Galang memberi keterangan sebagian. Pada malam keempat, ia ditemukan tak sadarkan diri karena "keracunan makanan". Ia selamat, tetapi berhenti bicara.
 ! Tersangka kunci yang terancam perlu perlindungan khusus. Keterangan yang terputus karena ancaman merugikan pembuktian.
+?? Galang mencatat hidupnya dengan jam kanan. Baris terakhir di kertasnya luntur kena keringat, dan jam kirinya hilang. Pukul berapa, menurut waktu ibu kota, seseorang mengirim rute baru mobil Endah?
+# Catatan waktu Galang, hari pengeboman
+| Peristiwa | Jam kiri (Bandar Karya) | Jam kanan (pembayar)
+| Bom meledak | 05.47 | 18.47, hari sebelumnya
+| Pelunasan masuk | 09.10 | 22.10, hari sebelumnya
+| Rute baru diterima | (luntur) | 17.35, hari sebelumnya
+% Ibu kota satu jam lebih lambat daripada Bandar Karya.
+~ Cari dulu selisih kedua jam tangan dari dua baris yang utuh. Pakai selisih itu untuk baris ketiga, lalu ubah lagi ke waktu ibu kota.
+* [10 i+1 +b_jam_galang] Pukul 03.35. Tujuh puluh dua menit sebelum bom itu meledak.
+> Kamu menulis angka itu di sudut berkas. Pukul 03.35 di ibu kota. Pada jam itu, hanya dua jenis orang yang terjaga di kompleks Kejaksaan Agung: penjaga malam, dan orang yang tidak bisa tidur.
+! Jam kanan tertinggal 11 jam dari jam kiri (05.47 dan 18.47 hari sebelumnya). Jadi 17.35 + 11 jam = 04.35 waktu Bandar Karya. Ibu kota satu jam lebih lambat: 03.35. Selisihnya dengan ledakan 05.47 (04.47 waktu ibu kota) adalah 72 menit.
+* [5] Pukul 04.35. Jam kanan tertinggal sebelas jam, jadi sebelas jam itu harus ditambahkan.
+> "Itu waktu sini, Pak," kata Galang, hampir geli. "Orang di sana bangun satu jam lebih malam." Kamu mencoret dan menulis ulang: 03.35.
+! Sebelas jam itu benar, tetapi 04.35 adalah waktu Bandar Karya. Ibu kota satu jam lebih lambat, jadi rute dikirim pukul 03.35.
+* [3] Pukul 05.35. Dua belas menit sebelum ledakan, tepat ketika mobil itu keluar dari gerbang.
+> Galang menggeleng. "Dua belas menit tidak cukup untuk memindahkan barang saya, Pak. Saya butuh satu jam. Saya selalu dapat satu jam." Hitungan yang benar: 03.35.
+! Waktu ibu kota lebih lambat, jadi satu jam dikurangkan, bukan ditambahkan: 17.35 + 11 jam = 04.35 waktu Bandar Karya = 03.35 waktu ibu kota.
 ? Satu pertanyaan terus mengganggumu: siapa yang memberi tahu Galang rute baru mobil Endah?
-* [10 i+1 ?galang_bersaksi +rute_bocor_jakarta] Telusuri dari keterangan Galang: rute dikirim lewat pesan dari nomor sekali pakai yang aktif di ibu kota. Catat, dan jangan menuduh siapa pun sebelum bukti lengkap.
+* [10 i+1 ?galang_bersaksi +rute_bocor_jakarta] Telusuri nomor sekali pakai yang mengiriminya rute. Catat hasilnya, dan jangan menuduh siapa pun dulu.
 > Nomor itu aktif hanya lima menit, di sekitar kompleks Kejaksaan Agung. Kamu memandang nama-nama orang di ibu kota yang tahu rute itu. Daftarnya pendek. Kamu menutup berkas dan tidak tidur malam itu.
 ! Penelusuran kebocoran harus berbasis bukti. Menyimpulkan pelaku dari kedekatan atau perasaan dapat menyesatkan penyidikan.
-* [5] Hal itu di luar jangkauan. Fokus pada Galang dan pemberi bayaran.
+* [5] Hal itu di luar jangkauan Kejati. Fokus pada Galang dan pemberi bayarannya, karena dua nama itu yang bisa dibuktikan.
 > Kamu memfokuskan berkas pada Garda Sakti dan CV Tunas Keamanan. Pertanyaan tentang rute tetap menggantung, seperti asap di Simpang Lima.
 ! Menetapkan fokus penyidikan wajar, tetapi kebocoran informasi rute pejabat adalah petunjuk penting tentang jaringan pelaku.
 
 // ---------------------------------------------------------------------
-@@ACT 14 | Jaringan Tunas | Dua ratus empat belas akar, satu vila di bukit, dan alamat bernama Jalan Merdeka | Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Muda · Kejati Nusa Karya
+@@ACT 15 | Jaringan Tunas | Dua ratus empat belas akar, satu vila di bukit, dan alamat bernama Jalan Merdeka | Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Muda · Kejati Nusa Karya
 @promote Sejak bom Simpang Lima kamu memegang jabatan Pelaksana Tugas Kepala Kejaksaan Tinggi Nusa Karya. Pangkatmu naik menjadi Jaksa Utama Muda, tetapi kursi Endah tetap terasa pinjaman.
 @jenjang plt_kajati
 // ---------------------------------------------------------------------
@@ -224,7 +267,7 @@ narrator: Ia mendorong kertas lusuh ke arahmu. Dua nama, dua jadwal. "E. Larasat
 
 === 3401 | Peta Akar
 @place Kejati Nusa Karya · Ruang Perang Lantai Tujuh
-@time Tahun 9 · Bulan ke-4
+@time Tahun 10 · Bulan ke-4
 @bg hq
 @focus Membangun perkara pencucian uang berjejaring dan koordinasi dengan Kejaksaan Agung.
 @note Data PPATK, server Kilat Data, dan USB Endah digabungkan. Jaringan Tunas terdiri atas 214 entitas di empat provinsi yang mengalirkan dana ke kampanye Gubernur, anak usaha Wiratama, dan rekening berkode JM.
@@ -234,19 +277,19 @@ narrator: Yayasan pendidikan di ibu kota. Kamu membuka catatan lamamu dari Warin
 maya: Rekening JM atas nama Yayasan Adiwangsa Cendekia, Pak.
 narrator: Yayasan yang sama yang membayar ongkos kirim surat-surat merpati. Uang Tunas mengalir ke tangan yang sama yang menulis peringatan untukmu.
 ? Bagaimana kamu mengarahkan penanganan perkara sebesar ini?
-* [10 i+2 l+3 +b_peta_tunas +tunas_terkoordinasi] Laporkan ke Jaksa Agung Muda Tindak Pidana Khusus untuk supervisi; tetapkan tersangka secara bertahap mulai dari bukti terkuat; ajukan pemblokiran aset jaringan; catat temuan JM sebagai penyelidikan terpisah yang sangat terbatas.
+* [10 i+2 l+3 +b_peta_tunas +tunas_terkoordinasi] Minta supervisi JAM Pidsus, tetapkan tersangka bertahap dari bukti terkuat, dan sisihkan "JM" ke penyelidikan terbatas.
 > Supervisi dari Gedung Bundar datang dalam bentuk satu tim kecil. Ketuanya kamu kenal: Dimas Anggara, kini Kepala Subdirektorat di Direktorat Penyidikan. Ia memelukmu terlalu lama di lobi.
 ! Perkara lintas wilayah dapat disupervisi Kejaksaan Agung. Penetapan tersangka bertahap berdasarkan kekuatan bukti mencegah perkara runtuh di praperadilan.
-* [5 +b_peta_tunas] Tetapkan semua pengurus 214 entitas sebagai tersangka sekaligus.
+* [5 +b_peta_tunas] Tetapkan semua pengurus 214 entitas sebagai tersangka sekaligus, supaya tidak ada yang sempat memindahkan aset.
 > Penetapan massal itu menjadi berita besar. Seratus dua puluh praperadilan diajukan bersamaan, dan sebagian dikabulkan karena bukti per orang belum lengkap.
 ! Penetapan tersangka harus didasarkan pada bukti yang cukup untuk setiap orang. Penetapan massal tanpa bukti individual mudah digugurkan.
-* [2 i-1] Fokus pada Gubernur saja. Jaringan terlalu besar untuk satu Kejati.
+* [2 i-1] Fokus pada Gubernur saja. Jaringan ini terlalu besar untuk satu Kejati, dan satu kemenangan lebih baik daripada seratus berkas.
 > Gubernur menjadi target tunggal. Dua ratus empat belas entitas mengganti nama dalam tiga bulan.
 ! Perkara pencucian uang berjejaring perlu ditangani sebagai jaringan. Memotong satu cabang membiarkan akarnya tumbuh kembali.
 
 === 3402 | Vila di Bukit Pinus
 @place Bukit Pinus · Vila Peristirahatan Keluarga Atmaja
-@time Tahun 9 · Bulan ke-5 · 04.30
+@time Tahun 10 · Bulan ke-5 · 04.30
 @bg night
 @focus Penangkapan buronan di properti pejabat: surat perintah, koordinasi, dan keselamatan.
 @note Wibisono, yang kabur saat berstatus tahanan kota, terlacak bersembunyi di vila keluarga Gubernur. Vila dijaga petugas keamanan swasta bersenjata.
@@ -256,10 +299,10 @@ maya: Pelacakan ponsel istri Wibisono menunjuk ke sini. Penjaganya dari Garda Sa
 dimas: (telepon) Saya dengar kalian mau ke Bukit Pinus. Hati-hati. Saya tidak mau kehilangan dua orang dalam setahun.
 narrator: Kamu tidak memberi tahu Dimas soal Bukit Pinus. Kamu hanya memberi tahu tim inti dan Polda.
 ? Bagaimana penangkapan dilakukan?
-* [10 i+2 l+2 +wibisono_tertangkap] Serahkan pelaksanaan kepada tim gabungan kepolisian dengan surat perintah; minta penjaga dilucuti melalui negosiasi; kamu menunggu di pos komando.
+* [10 i+2 l+2 +wibisono_tertangkap] Serahkan kepada tim gabungan kepolisian dengan surat perintah. Kamu menunggu di pos komando.
 > Negosiasi berjalan empat puluh menit. Penjaga Garda Sakti meletakkan senjata satu per satu. Wibisono ditemukan di ruang bawah tanah, memeluk koper berisi hard disk, memakai piyama sutra.
 ! Penangkapan dilaksanakan penyidik dengan surat perintah dan perencanaan keamanan. Jaksa tidak memimpin operasi bersenjata.
-* [4 t+5 +wibisono_tertangkap] Masuk bersama tim pada gelombang pertama. Kamu ingin melihat wajahnya sendiri.
+* [4 t+5 +wibisono_tertangkap] Masuk bersama tim pada gelombang pertama. Tujuh tahun kamu mengejarnya, dan kamu ingin melihat wajahnya sendiri.
 > Penangkapan berhasil, tetapi seorang penjaga sempat mengokang senjata ke arahmu sebelum dilumpuhkan. Laporan operasi mencatat kehadiranmu sebagai "risiko tidak perlu".
 ! Kehadiran pejabat kejaksaan di garis depan operasi bersenjata membahayakan diri dan operasi.
 
@@ -267,14 +310,14 @@ narrator: Kamu tidak memberi tahu Dimas soal Bukit Pinus. Kamu hanya memberi tah
 @branch 3402
 @next 3403
 @place Bukit Pinus · Jalan Berbatu
-@time Tahun 9 · Bulan ke-5 · 04.52
+@time Tahun 10 · Bulan ke-5 · 04.52
 @bg night
 @focus Keselamatan dalam operasi berisiko tinggi ketika ancaman sudah memuncak.
 @note Ancaman terhadapmu sudah terlalu tinggi. Ketika tim mendekat, tembakan terdengar dari arah vila. Seseorang sudah menunggu kedatanganmu.
 narrator: Tembakan pertama memecah kaca mobil di depanmu. Tembakan kedua menghantam batang pinus sejengkal dari kepalamu. Ini bukan penjaga yang panik. Ini seseorang yang membidik.
 maya: Pak! Turun! Mereka tahu mobil Bapak yang mana!
 ? Apa yang kamu lakukan?
-* [6 l+1 t-10 +selamat_bukit_pinus +wibisono_tertangkap] Berlindung di balik mobil, biarkan tim taktis mengambil alih, dan mundur ke pos komando saat ada kesempatan.
+* [6 l+1 t-10 +selamat_bukit_pinus +wibisono_tertangkap] Berlindung di balik mobil, dan mundur ke pos komando saat ada kesempatan.
 > Tim taktis melumpuhkan penembak dalam sepuluh menit. Ia membawa senapan berteleskop dan foto mobilmu. Wibisono tertangkap di ruang bawah tanah, gemetar.
 ! Dalam situasi tembak-menembak, pejabat sipil berlindung dan menyerahkan penanganan kepada tim taktis.
 * [0 t+20 END:bukit_pinus] Lari ke arah vila. Wibisono tidak boleh lolos lagi.
@@ -283,7 +326,7 @@ maya: Pak! Turun! Mereka tahu mobil Bapak yang mana!
 
 === 3403 | Tukang Jahit Bicara
 @place Kejati Nusa Karya · Ruang Pemeriksaan Khusus
-@time Tahun 9 · Bulan ke-6
+@time Tahun 10 · Bulan ke-6
 @bg office
 @focus Saksi pelaku yang bekerja sama dalam pencucian uang dan informasi tentang pelaku di tingkat lebih tinggi.
 @note Wibisono bersedia menjadi saksi pelaku yang bekerja sama. Ia takut bernasib seperti Endah. Ia mengungkap siapa pemesan Jaringan Tunas.
@@ -294,19 +337,19 @@ wibisono: Dan, Pak. Merpati. Anda kira Merpati membantu Anda? Setiap perkara yan
 narrator: Kamu ingat Merpati di Sukamaju: "Periksa siapa yang memegang stempel." Di Tanjung Sela: "Jangan percaya yang paling ramah." Di malam sebelum Simpang Lima: "Jangan biarkan dia naik mobil itu." Merpati selalu benar. Merpati selalu tahu lebih dulu.
 wibisono: Saya punya rekaman. Gubernur memerintahkan yayasan istrinya dipakai sebagai keran dana bencana. Rekaman itu bagian dari harga perlindungan saya.
 ? Bagaimana kamu menanggapi Wibisono?
-* [10 i+2 l+1 +b_jalan_merdeka +b_rekaman_gubernur +wibisono_jc] Catat seluruh keterangannya dalam pemeriksaan resmi yang didampingi penasihat hukum; sita rekaman dan uji keasliannya; ajukan perlindungan saksi pelaku; jelaskan bahwa keringanan diputus hakim.
+* [10 i+2 l+1 +b_jalan_merdeka +b_rekaman_gubernur +wibisono_jc] Catat dalam pemeriksaan resmi bersama penasihat hukumnya, uji keaslian rekamannya, dan jelaskan bahwa keringanan diputus hakim.
 > Rekaman diuji laboratorium dan dinyatakan asli. Suara Gubernur jelas: "Yayasan Ibu dipakai saja. Lewat Tunas. Biar bersih." Wibisono menatap rekaman itu diputar dan berbisik, "Akhirnya saya berguna untuk sesuatu yang benar."
 ! Keterangan saksi pelaku yang bekerja sama harus dikuatkan bukti lain. Rekaman yang diuji keasliannya dapat menjadi bukti elektronik yang sah.
-* [5 +b_rekaman_gubernur] Ambil rekamannya, abaikan cerita tentang Merpati dan Jalan Merdeka. Itu terlalu jauh.
+* [5 +b_rekaman_gubernur] Ambil rekamannya, dan abaikan cerita tentang Merpati dan Jalan Merdeka. Itu terlalu jauh dari perkara Gubernur.
 > Rekaman Gubernur cukup untuk dakwaan. Sisanya kamu simpan di kepala, tidak di berkas.
 ! Informasi tentang pelaku di tingkat lebih tinggi sebaiknya dicatat resmi meskipun belum dapat dibuktikan, agar dapat ditelusuri kemudian.
-* [1 i-2] Wibisono pembohong profesional. Tolak kerja samanya dan tuntut dia sebagai pelaku utama.
+* [1 i-2] Tolak kerja samanya. Wibisono pembohong profesional, dan hakim akan bertanya mengapa jaksa mempercayainya.
 > Wibisono dituntut berat. Ia tersenyum di sidang terakhirnya. "Anda baru saja melindungi pemesan saya, Pak."
 ! Menolak kerja sama boleh, tetapi kehilangan keterangan perancang jaringan berarti kehilangan jalan menuju pemesan.
 
 === 3404 | Praperadilan Gubernur
 @place Pengadilan Negeri Bandar Karya · Ruang Sidang Praperadilan
-@time Tahun 9 · Bulan ke-8
+@time Tahun 10 · Bulan ke-8
 @bg court
 @focus Praperadilan atas penetapan tersangka: minimal dua alat bukti yang sah.
 @note Gubernur Surya Atmaja ditetapkan tersangka dan mengajukan praperadilan. Hakim tunggal menguji apakah penetapan tersangka didasarkan pada minimal dua alat bukti yang sah.
@@ -317,19 +360,19 @@ hadi: Dan saya ingin bertanya kepada termohon: bagaimana USB itu diperoleh? Siap
 narrator [?usb_sah]: Kamu tersenyum kecil. Berita acara pembukaan kotak, dengan dua saksi bank dan penyidik, ada di map paling atas.
 narrator [?usb_disembunyikan]: Kamu merasakan keringat dingin. USB itu pernah tersimpan di saku jasmu selama tiga minggu.
 ? Bukti apa yang kamu tonjolkan di praperadilan?
-* [10 i+2 ?b_rekaman_gubernur ?b_peta_tunas +gubernur_tersangka_sah] Rekaman Gubernur yang telah diuji keasliannya, dokumen aliran dana dari PPATK dan perbankan, serta keterangan saksi; tunjukkan bahwa setiap alat bukti diperoleh dengan prosedur yang sah.
+* [10 i+2 ?b_rekaman_gubernur ?b_peta_tunas +gubernur_tersangka_sah] Rekaman Gubernur yang sudah diuji, aliran dana dari PPATK, dan keterangan saksi, masing-masing dengan bukti cara perolehannya.
 > Hakim praperadilan menolak permohonan Gubernur. Hadi membereskan berkasnya dengan tenang. "Babak pertama untuk Anda, Pak Plt. Ini pertandingan panjang."
 ! Penetapan tersangka sah bila didasarkan minimal dua alat bukti yang sah. Hakim praperadilan menguji aspek formil perolehan dan kecukupan bukti, bukan pokok perkara.
 * [8 i+1 ?usb_sah +gubernur_tersangka_sah] Buku besar dari USB Endah, lengkap dengan berita acara pembukaan kotak dan hasil forensik, ditambah keterangan saksi.
 > Hakim menimbang lama, lalu menolak permohonan Gubernur. Pertimbangannya menyebut berita acara pembukaan kotak deposit sebagai "contoh kehati-hatian penyidikan".
 ! Bukti yang diperoleh dengan prosedur yang terdokumentasi sulit digugurkan di praperadilan.
-* [3 +gubernur_lolos_praperadilan] Keterangan Galang dan Wibisono. Dua saksi sudah cukup.
+* [3 +gubernur_lolos_praperadilan] Keterangan Galang dan Wibisono. Undang-undang meminta dua alat bukti, dan dua saksi yang saling menguatkan sudah cukup.
 > Hadi membongkar kredibilitas keduanya: seorang pembunuh bayaran dan seorang buronan. Hakim mengabulkan sebagian permohonan. Penetapan tersangka harus diulang dengan bukti baru.
 ! Keterangan saksi pelaku perlu dikuatkan bukti lain. Bergantung hanya pada keterangan orang yang kredibilitasnya mudah diserang berisiko di praperadilan.
 
 === 3405 | Di Bawah Foto Endah
 @place Kejati Nusa Karya · Aula Utama
-@time Tahun 9 · Bulan ke-11
+@time Tahun 10 · Bulan ke-11
 @bg hq
 @echelon Kepala Kejaksaan Tinggi · Jaksa Utama Muda · Kejati Nusa Karya
 @jenjang kajati
@@ -343,10 +386,10 @@ narrator [?dvi_dicatat]: Sari meletakkan berkas itu di mejamu dan menutupnya pel
 maya: Tim penuntut perkara Gubernur menyerahkan rencana tuntutan, Pak. Lima belas tahun penjara, uang pengganti sesuai aliran yang terbukti, dan perampasan vila Bukit Pinus. Mereka butuh persetujuan Kajati minggu ini.
 narrator: Sore harinya, telepon dari nomor Jakarta yang tidak kamu kenal. Suara laki-laki, sopan sekali: "Pak Kajati baru. Selamat. Kami hanya berharap tuntutannya manusiawi. Beliau sudah tua, dan banyak jasanya."
 ? Bagaimana kamu memeriksa rencana tuntutan perkara Gubernur?
-* [10 i+2 l+2 +rentut_objektif] Teliti rencana tuntutan berdasarkan fakta persidangan, kerugian negara, peran terdakwa, dan pemulihan aset; tulis alasan setiap persetujuan atau koreksi dalam catatan resmi; catat telepon tadi dan laporkan sebagai upaya memengaruhi perkara.
+* [10 i+2 l+2 +rentut_objektif] Uji terhadap fakta persidangan dan kerugian negaranya, tulis alasan setiap koreksi, dan laporkan telepon tadi sebagai intervensi.
 > Kamu mengoreksi satu hal: uang pengganti ditambah dengan aliran Jaringan Tunas yang sudah dibuktikan di persidangan. Catatanmu tiga halaman. Tim penuntut membacanya dan berhenti bertanya-tanya apakah Kajati baru akan "bermain".
 ! Rencana tuntutan diajukan berjenjang kepada pimpinan untuk menjaga keseragaman dan akuntabilitas. Persetujuan pimpinan harus didasarkan pada fakta persidangan dan didokumentasikan; tekanan dari luar dicatat, bukan diikuti.
-* [5 +rentut_objektif] Setujui apa adanya. Tim penuntut paling memahami perkaranya.
+* [5 +rentut_objektif] Setujui apa adanya. Tim penuntut paling memahami perkaranya, dan koreksi dari atas akan terlihat seperti intervensi.
 > Rencana tuntutan disetujui dalam satu hari. Telepon dari Jakarta tidak pernah kamu ceritakan kepada siapa pun.
 ! Kepercayaan kepada tim itu baik, tetapi pimpinan tetap bertanggung jawab memeriksa tuntutan perkara besar dan melaporkan upaya intervensi.
 * [1 i-6 +rentut_ditawar] Turunkan tuntutan menjadi sepuluh tahun. "Manusiawi", kata penelepon itu, dan kamu baru seminggu di kursi ini.

@@ -25,6 +25,8 @@ jobs:
           done
       - name: Validate story script and simulate playthroughs
         run: node scripts/check-story.mjs
+      - name: Check images
+        run: node scripts/check-media.mjs
       - name: Check local links and APK checksum
         run: python3 scripts/check_links.py
 

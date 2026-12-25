@@ -20,7 +20,7 @@ META closing: Hukum tidak diselamatkan oleh satu jaksa yang sempurna. Ia diselam
 // ---------------------------------------------------------------------
 // Tangga jabatan, dari paling rendah sampai paling tinggi.
 // kunci | jabatan | tingkat | pangkat | tugas dan wewenang | dasar hukum
-// Jenjang tanpa akta (Kajari dan Kajati definitif) dijalani di antara saga.
+// Setiap jenjang dijalani di sedikitnya satu akta atau bab.
 // ---------------------------------------------------------------------
 @@JENJANG
 calon | Calon Jaksa | Kejaksaan Negeri | CPNS golongan III/a · peserta pendidikan pembentukan jaksa | Belajar menangani perkara di bawah bimbingan jaksa senior: membaca berkas, menyusun konsep dakwaan dan tuntutan, mengikuti sidang, dan mencatat. Belum berwenang menuntut atas nama sendiri dan tidak boleh menandatangani dokumen perkara sebagai jaksa sebelum diangkat dan mengucapkan sumpah. | UU Kejaksaan Pasal 9 (syarat pengangkatan jaksa) dan Pasal 10 (sumpah atau janji jaksa)
@@ -101,6 +101,13 @@ Peninjauan kembali oleh jaksa | Putusan MK 20/PUU-XXI/2023 menyatakan kewenangan
 Mutasi, rotasi, dan promosi | Perpindahan jabatan atau tempat tugas pegawai Kejaksaan menurut kebutuhan organisasi, pola karier, dan sistem merit. Dalam praktik dikenal tour of duty (berpindah jabatan) dan tour of area (berpindah wilayah), sehingga kenaikan jenjang biasanya disertai pindah satuan kerja. Pelaksana tugas tidak otomatis didefinitifkan di kursi yang sama.
 Pelaksana tugas (Plt.) | Pejabat yang menjalankan tugas jabatan yang kosong berdasarkan mandat. Ia memimpin pekerjaan sehari-hari, tetapi tidak berwenang mengambil keputusan strategis yang mengubah organisasi, kepegawaian, atau anggaran (UU 30/2014).
 Pemulihan aset | Kegiatan penelusuran, perampasan, dan pengembalian aset hasil tindak pidana kepada negara, korban, atau yang berhak (Pasal 30A UU Kejaksaan).
+Barang rampasan negara | Barang bukti yang oleh putusan pengadilan dirampas untuk negara. Dapat dilelang, dipakai instansi, dihibahkan, atau dimusnahkan menurut aturan. Identitas dan kondisinya harus jelas sebelum dilepas.
+Asisten Pemulihan Aset (Aspema) | Pejabat di Kejaksaan Tinggi yang mengurus penelusuran, pengelolaan, dan penyelesaian aset serta barang rampasan, berkoordinasi dengan Badan Pemulihan Aset Kejaksaan Agung.
+Asisten Pengawasan (Aswas) | Pejabat di Kejaksaan Tinggi yang memeriksa dugaan pelanggaran pegawai dan pelaksanaan tugas di daerahnya. Bila ia sendiri yang diduga melanggar, laporannya ditujukan kepada pengawasan Kejaksaan Agung.
+Nilai limit | Harga minimal barang yang dilelang, ditetapkan penjual. Harga di atas nilai limit belum tentu harga yang wajar bila pesertanya bersekongkol.
+Prinsip tidak dipidananya korban | Korban perdagangan orang yang melakukan tindak pidana karena dipaksa pelaku tidak dipidana (Pasal 18 UU 21/2007). Dikenal sebagai non-punishment principle.
+Pembebasan kapal dengan jaminan | Kapal asing dan awaknya yang ditahan karena perkara perikanan di zona ekonomi eksklusif dapat dilepas dengan uang jaminan yang layak (Pasal 73 Konvensi Hukum Laut PBB, Pasal 104 UU Perikanan). Buktinya harus diamankan terpisah.
+Pinjaman nama | Orang yang namanya dicantumkan sebagai direktur atau pemilik, padahal pengendali dan penikmatnya orang lain. Penyidik mencari pemilik manfaat di belakangnya.
 Perampasan aset tanpa pemidanaan | Perampasan aset hasil kejahatan tanpa menunggu pelakunya dipidana, misalnya karena pelaku buron atau meninggal. RUU Perampasan Aset disetujui DPR pada 19 November 2026; menurut pemberitaan, penerapannya menunggu terbentuknya badan pengelola aset yang diamanatkan.
 Kerugian lingkungan dan kerugian negara | Dalam perkara korupsi, kerugian keuangan negara harus nyata dan pasti. Mahkamah Agung pernah mengoreksi perhitungan yang memasukkan kerusakan lingkungan ke dalam kerugian negara; pemulihan lingkungan ditempuh lewat hukum lingkungan, misalnya gugatan ganti rugi dan pemulihan.
 Pemeriksaan terhadap jaksa | Dahulu pemanggilan, pemeriksaan, penangkapan, dan penahanan jaksa memerlukan izin Jaksa Agung. Putusan MK 15/PUU-XXIII/2025 menyatakan syarat itu inkonstitusional bersyarat: izin tidak diperlukan bila jaksa tertangkap tangan atau disangka melakukan tindak pidana tertentu, antara lain tindak pidana khusus dan kejahatan terhadap keamanan negara.
@@ -150,4 +157,8 @@ UU 1/2015 jo. UU 8/2015 jo. UU 10/2016 | Pemilihan Gubernur, Bupati, dan Wali Ko
 UU 22/2022 | Pemasyarakatan | Penyelenggaraan lembaga pemasyarakatan, hak dan kewajiban narapidana, serta pengamanan.
 Pedoman Jaksa Agung 18/2021 | Penyelesaian perkara penyalahgunaan narkotika | Penyelesaian perkara penyalahgunaan narkotika melalui rehabilitasi dengan pendekatan keadilan restoratif sebagai pelaksanaan asas dominus litis jaksa.
 UU 4/2023 dan POJK 27/2024 | Pengembangan dan Penguatan Sektor Keuangan; Aset Keuangan Digital | Peralihan pengawasan aset kripto dari Bappebti ke OJK, dan kewajiban penyelenggara perdagangan aset kripto.
+UU 21/2007 | Pemberantasan Tindak Pidana Perdagangan Orang | Pelindungan dan restitusi korban. Pasal 18: korban yang melakukan tindak pidana karena dipaksa pelaku tidak dipidana. Rumusan delik pokoknya kini juga termuat dalam KUHP Nasional.
+UU 31/2004 jo. UU 45/2009 | Perikanan | Penyidikan dan penuntutan perkara perikanan, pembebasan kapal dengan uang jaminan (Pasal 104), serta lelang, penyerahan kepada nelayan atau koperasi, dan pemusnahan benda sitaan atau rampasan.
+PMK 122/2023 | Petunjuk Pelaksanaan Lelang | Tata cara lelang negara, nilai limit, uang jaminan, dan pihak yang dilarang ikut lelang, antara lain tereksekusi dan terpidana atas barangnya sendiri (Pasal 22).
+PMK 145/PMK.06/2021 jo. PMK 162/2023 | Pengelolaan Barang Rampasan Negara | Penyelesaian barang milik negara yang berasal dari barang rampasan: lelang, penetapan status penggunaan, hibah, dan pemusnahan.
 @@END

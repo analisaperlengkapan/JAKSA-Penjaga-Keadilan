@@ -11,6 +11,7 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -338,10 +339,26 @@ function parseFile(file) {
       fail(where, `direktif bab tidak dikenal: ${line}`);
       return;
     }
-    if (line.startsWith('? ')) {
-      choice = { prompt: line.slice(2).trim(), options: [] };
+    // "??" adalah teka-teki: keputusan yang jawabannya dihitung dari lampiran.
+    if ((m = line.match(/^(\?\??)\s+(.+)$/))) {
+      choice = { prompt: m[2].trim(), options: [] };
+      if (m[1] === '??') choice.exhibit = { title: '', head: [], rows: [], note: '', hint: '', _where: where };
       chapter.choices.push(choice);
       option = null;
+      return;
+    }
+    if (choice && !option && (m = line.match(/^([#|%~])\s*(.*)$/))) {
+      const ex = choice.exhibit;
+      if (!ex) { fail(where, 'lampiran hanya boleh di bawah pertanyaan "??"'); return; }
+      const text = m[2].trim();
+      if (m[1] === '#') ex.title = text;
+      else if (m[1] === '%') ex.note = ex.note ? `${ex.note} ${text}` : text;
+      else if (m[1] === '~') ex.hint = text;
+      else {
+        const cells = text.replace(/\|$/, '').split('|').map((c) => c.trim());
+        if (!ex.head.length) ex.head = cells; else ex.rows.push(cells);
+        if (cells.length !== ex.head.length) fail(where, `baris lampiran punya ${cells.length} kolom, kepala tabel ${ex.head.length}`);
+      }
       return;
     }
     if (line.startsWith('* ')) {
@@ -462,6 +479,16 @@ data.chapters.forEach((ch) => {
   if (!ch.choices.length && !ch.end) fail(where, 'bab tanpa keputusan');
   ch.choices.forEach((choice, ci) => {
     if (choice.options.length < 2) fail(where, `keputusan ${ci + 1} butuh minimal 2 opsi`);
+    if (choice.exhibit) {
+      const ex = choice.exhibit;
+      const ew = ex._where;
+      delete ex._where;
+      if (!ex.title || !ex.rows.length) fail(ew, 'teka-teki butuh judul lampiran (# ...) dan tabel (| ...)');
+      if (!ex.hint) fail(ew, 'teka-teki butuh petunjuk (~ ...)');
+      if (!ex.note) delete ex.note;
+      const top = Math.max(...choice.options.map((o) => o.points));
+      if (choice.options.filter((o) => o.points === top).length !== 1) fail(ew, 'teka-teki harus punya tepat satu jawaban terbaik');
+    }
     const unconditional = choice.options.filter((o) => !o.if);
     if (!unconditional.length) fail(where, `keputusan ${ci + 1} butuh minimal satu opsi tanpa syarat`);
     choice.options.forEach((o) => {
@@ -563,6 +590,7 @@ const stats = {
   branches: data.chapters.length - main.length,
   chapters: data.chapters.length,
   decisions: data.chapters.reduce((n, c) => n + c.choices.length, 0),
+  puzzles: data.chapters.reduce((n, c) => n + c.choices.filter((ch) => ch.exhibit).length, 0),
   options: data.chapters.reduce((n, c) => n + c.choices.reduce((m, ch) => m + ch.options.length, 0), 0),
   beats: data.chapters.reduce((n, c) => n + c.beats.length, 0),
   endings: data.endings.length,
@@ -591,7 +619,13 @@ if (errors.length) {
   process.exit(1);
 }
 
+// Sidik jari susunan bab: simpanan lama yang susunannya berbeda dimulai ulang dari awal bab.
+const build = crypto.createHash('sha256')
+  .update(JSON.stringify(data.chapters.map((c) => [c.id, c.beats.length, c.choices.map((ch) => ch.options.length)])))
+  .digest('hex').slice(0, 12);
+
 const out = {
+  build,
   title: data.meta.title || 'JAKSA',
   subtitle: data.meta.subtitle || 'Penjaga Keadilan',
   tagline: data.meta.tagline || '',
@@ -618,7 +652,7 @@ const out = {
 
 console.log(
   `Saga ${stats.sagas} · akta ${stats.acts} · bab utama ${stats.main} · cabang ${stats.branches} · ` +
-  `keputusan ${stats.decisions} · opsi ${stats.options} · beat ${stats.beats} · ending ${stats.endings} ` +
+  `keputusan ${stats.decisions} · teka-teki ${stats.puzzles} · opsi ${stats.options} · beat ${stats.beats} · ending ${stats.endings} ` +
   `(cepat ${stats.early}, saga ${stats.sagaEndings}, final ${stats.finalEndings}) · bukti ${stats.clues} · ` +
   `tokoh ${stats.cast} · ±${stats.words.toLocaleString('id-ID')} kata`
 );

@@ -1,0 +1,50 @@
+// Memastikan setiap bab, tokoh, dan bukti punya gambar, dan tidak ada gambar yang tak terpakai.
+// Pakai: node scripts/check-media.mjs [--peta]
+import fs from 'node:fs';
+import path from 'node:path';
+import vm from 'node:vm';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const box = { window: {} };
+vm.createContext(box);
+for (const f of ['js/vn-data.js', 'js/vn-media.js']) vm.runInContext(fs.readFileSync(path.join(ROOT, f), 'utf8'), box);
+const D = box.window.VN_DATA;
+const M = box.window.VN_MEDIA;
+const problems = [];
+const used = new Set(['img/latar/judul.webp', 'img/latar/akhir-terang.webp', 'img/latar/akhir-kelam.webp']);
+const use = (url, why) => { used.add(url); if (!fs.existsSync(path.join(ROOT, url))) problems.push(`tidak ada: ${url} (${why})`); };
+
+for (const c of D.chapters) {
+  const key = M.scene(c.bg, c.place, c.time);
+  if (process.argv.includes('--peta')) console.log(`${key.padEnd(18)} ${c.bg.padEnd(10)} ${c.id} ${c.place} · ${c.time}`);
+  if (!M.places.some((p) => p[0].test(c.place))) problems.push(`bab ${c.id}: tempat "${c.place}" hanya memakai latar cadangan`);
+  use(M.sceneUrl(key), `bab ${c.id}`);
+}
+M.sagaCover.filter(Boolean).forEach((k) => use(M.sceneUrl(k), 'sampul saga'));
+for (const k of ['you', ...Object.keys(D.cast)]) {
+  for (const f of M.ages[k] ? M.ages[k].map((a) => a[1]) : [k]) { use(M.faceUrl(f), `tokoh ${k}`); use(M.thumbUrl(f), `tokoh ${k}`); }
+}
+for (const [node, k] of Object.entries(M.nodeFace)) {
+  if (!D.nodes.some((n) => n.id === node)) problems.push(`simpul "${node}" tidak ada di naskah`);
+  if (!D.cast[k]) problems.push(`simpul "${node}" memakai tokoh "${k}" yang tidak ada`);
+}
+for (const id of Object.keys(D.clues)) { if (!M.clue(id)) problems.push(`bukti ${id} belum punya foto`); else use(M.clueUrl(M.clue(id)), id); }
+
+// Tekstur yang dipanggil langsung dari lembar gaya.
+for (const m of fs.readFileSync(path.join(ROOT, 'vn.css'), 'utf8').matchAll(/url\("(img\/[^"]+)"\)/g)) use(m[1], 'vn.css');
+
+let bytes = 0;
+let files = 0;
+const walk = (dir) => fs.existsSync(dir) && fs.readdirSync(dir, { withFileTypes: true }).forEach((e) => {
+  const p = path.join(dir, e.name);
+  if (e.isDirectory()) return walk(p);
+  files += 1;
+  bytes += fs.statSync(p).size;
+  const rel = path.relative(ROOT, p).split(path.sep).join('/');
+  if (!used.has(rel)) problems.push(`tak terpakai: ${rel}`);
+});
+walk(path.join(ROOT, 'img'));
+console.log(`Gambar: ${files} berkas, ${(bytes / 1048576).toFixed(1)} MB, dipakai ${used.size}`);
+if (problems.length) { console.error(problems.join('\n')); process.exit(1); }
+console.log('OK: semua bab, tokoh, dan bukti punya gambar.');

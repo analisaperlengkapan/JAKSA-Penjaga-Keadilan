@@ -1,0 +1,153 @@
+/*
+ * Pemeriksa teka-teki berlampiran.
+ *
+ * Setiap keputusan "??" punya pemecah di bawah ini. Pemecah membaca angka
+ * langsung dari tabel yang dilihat pemain (js/vn-data.js), menghitung ulang
+ * jawabannya, lalu memastikan jawaban itu tunggal dan sama dengan opsi
+ * terbaik. Mengubah satu angka di naskah tanpa memperbarui jawabannya
+ * akan menggagalkan pemeriksaan.
+ */
+const num = (s) => parseFloat(String(s).replace(/\./g, '').replace(',', '.').replace(/[^\d.-]/g, ''));
+const clock = (s) => { const m = s.match(/(\d\d)\.(\d\d)/); return m[1] * 60 + +m[2]; };
+const hhmm = (n) => { n = (n + 1440) % 1440; return `${String(Math.floor(n / 60)).padStart(2, '0')}.${String(n % 60).padStart(2, '0')}`; };
+const only = (list, what) => { if (list.length !== 1) throw new Error(`${what}: ${list.length} jawaban (${JSON.stringify(list)}), seharusnya satu`); return list[0]; };
+const subsets = (list) => list.reduce((acc, x) => acc.concat(acc.map((s) => [...s, x])), [[]]);
+const permutations = (list) => list.length < 2 ? [list] : list.flatMap((x, i) => permutations([...list.slice(0, i), ...list.slice(i + 1)]).map((p) => [x, ...p]));
+const MONTHS = ['Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni', 'Juli', 'Agustus', 'September', 'Oktober', 'November', 'Desember'];
+const dayOf = (s) => { const m = s.match(/(\d+) ([A-Z]\w+)/); return m ? MONTHS.indexOf(m[2]) * 31 + +m[1] : null; };
+const joinList = (a) => a.length < 2 ? a.join('') : a.length === 2 ? a.join(' dan ') : `${a.slice(0, -1).join(', ')}, dan ${a[a.length - 1]}`;
+
+// Setiap pemecah mengembalikan awalan opsi yang benar.
+const SOLVERS = {
+  1103: ({ rows, note }) => {
+    const ratio = rows.map((r) => num(r[1]) / num(r[0]));
+    if (ratio.some((x) => Math.abs(x - ratio[0]) > 1e-9)) throw new Error('perbandingan timbangan tidak tetap');
+    return `${Math.round(num(note.match(/rawit (\d+) kg/)[1]) / ratio[0] * 100) / 100} kilogram`;
+  },
+  1402: ({ rows, note }) => {
+    const from = dayOf(note.match(/operasi (\d+ Agustus)/)[1]);
+    const to = dayOf(note.match(/sampai (\d+ Agustus)/)[1]);
+    return `Laporan ${joinList(rows.filter((r) => dayOf(r[2]) >= from && dayOf(r[2]) <= to).map((r) => r[0]))}`;
+  },
+  2202: ({ rows, note }) => {
+    const outlets = [...note.matchAll(/(tambang rakyat|smelter|bengkel galangan) di km (\d+,\d)/g)].map((m) => ({ name: m[1], km: num(m[2]) }));
+    const limit = num(note.match(/Baku mutu (\d+,\d+)/)[1]);
+    const pts = rows.map((r) => ({ km: num(r[1].replace('km', '')), v: num(r[2]) }));
+    const found = outlets.filter((o) => {
+      const before = pts.filter((p) => p.km < o.km).pop();
+      const after = pts.find((p) => p.km > o.km);
+      return after.v > before.v && after.v > limit && before.v <= limit;
+    });
+    const hit = only(found, 'sumber kromium');
+    return `${hit.name[0].toUpperCase()}${hit.name.slice(1)} di km ${String(hit.km).replace('.', ',')}`;
+  },
+  2504: ({ rows, note }, prompt) => {
+    let t = clock(note.match(/pukul (\d\d\.\d\d)/)[1]);
+    const stay = +note.match(/berhenti (\d+) menit/)[1];
+    const at = clock(prompt.match(/pukul (\d\d\.\d\d)/)[1]);
+    const hits = [];
+    [...rows].sort((a, b) => num(a[1]) - num(b[1])).forEach((r) => {
+      const arrive = t + num(r[2]);
+      t = arrive + stay;
+      if (at >= arrive && at <= t) hits.push(r[0]);
+    });
+    return `${only(hits, 'desa')}.`;
+  },
+  3103: ({ rows }) => {
+    const net = {};
+    rows.forEach(([from, to, v]) => { net[from] = (net[from] || 0) - num(v); net[to] = (net[to] || 0) + num(v); });
+    const keep = only(Object.entries(net).filter(([, v]) => v > 0), 'rekening penyimpan');
+    return `${keep[0]}. Rp${keep[1]} miliar`;
+  },
+  3305: ({ rows }) => {
+    const lags = rows.filter((r) => /\d/.test(r[1])).map((r) => (clock(r[1]) - clock(r[2]) + 1440) % 1440);
+    if (new Set(lags).size !== 1) throw new Error('selisih jam tidak tetap');
+    const target = only(rows.filter((r) => !/\d/.test(r[1])), 'baris luntur');
+    return `Pukul ${hhmm(clock(target[2]) + lags[0] - 60)}`;
+  },
+  3601: ({ rows }) => {
+    const [ref, ...ships] = rows;
+    const plate = (p) => new RegExp(`^${p.replace(/\?/g, '\\d')}$`);
+    return `${only(ships.filter((s) => s[2] === ref[2] && plate(s[4]).test(ref[4])), 'kapal')[0]}.`;
+  },
+  3603: ({ rows }) => {
+    const byName = {};
+    rows.forEach((r) => (byName[r[1]] ||= []).push(r));
+    const lots = new Set(rows.map((r) => r[0])).size;
+    const hit = Object.entries(byName).filter(([, list]) => {
+      const marks = new Set(list.map((r) => Math.round((num(r[3].split(',')[0]) / num(r[2]) - 1) * 1e5)));
+      return list.length === lots && marks.size === 1 && list.every((r) => !/menang/.test(r[3]));
+    });
+    return `${only(hit, 'pendamping')[0]}.`;
+  },
+  3651: ({ rows, note }) => {
+    const enc = (w) => [...w].reverse().map((c) => String.fromCharCode(c.charCodeAt(0) + 1)).join('');
+    rows.slice(0, 2).forEach((r) => { if (enc(r[2]) !== r[0]) throw new Error(`contoh sandi ${r[0]} tidak cocok`); });
+    const titles = [...note.matchAll(/\b(AS[A-Z]+)\b/g)].map((m) => m[1]);
+    return `${only(titles.filter((t) => enc(t) === rows[2][0]), 'sandi')}.`;
+  },
+  4302: ({ rows }) => {
+    const amount = (s) => num(s.split(', ')[1]);
+    const ok = rows.filter((r) => dayOf(r[2]) != null && dayOf(r[3]) != null && dayOf(r[3]) >= dayOf(r[2]) && amount(r[3]) <= amount(r[2]));
+    return `${joinList(ok.map((r) => r[0]))} Hanya`;
+  },
+  5103: ({ rows }) => {
+    const sum = (re) => rows.filter((r) => re.test(r[0])).reduce((n, r) => n + num(r[1]), 0);
+    const missing = sum(/^Saldo awal/) + sum(/^Masuk/) - sum(/^Keluar/) - sum(/^Saldo akhir/);
+    const checks = rows.filter((r) => /^Cek/.test(r[0]));
+    const hit = only(subsets(checks).filter((s) => s.reduce((n, r) => n + num(r[1]), 0) === missing), 'gabungan cek');
+    return `${joinList(hit.map((r) => r[0].match(/C-\d/)[0]))}. Jumlahnya Rp${missing} miliar`;
+  },
+  6404: () => {
+    const next = (a, b) => Math.abs(a - b) === 1 || Math.abs(a - b) === 6;
+    const seats = permutations([2, 3, 4, 5, 6, 7]).map(([hukum, sorin, arvena, uang, data, penenun]) => ({ hukum, sorin, arvena, uang, data, penenun }))
+      .filter((s) => next(s.hukum, 1) && s.sorin === 2 * s.hukum && !next(s.arvena, s.sorin) &&
+        next(s.uang, s.data) && next(s.uang, s.arvena) && s.data !== s.arvena);
+    return `Kursi ${only(seats, 'susunan kursi').penenun},`;
+  },
+  7304: ({ title, rows }) => {
+    const when = (s) => { const m = s.match(/Tahun (\d+) bulan (?:ke-)?(\d+)/); return m[1] * 12 + +m[2]; };
+    const contract = when(title);
+    const intent = /akan dinilai|nilai pembelinya|kriteria|siapkan skor/;
+    return `${only(rows.filter((r) => when(r[2]) >= when(r[4]) && when(r[2]) < contract && intent.test(r[1])), 'dokumen')[0]}.`;
+  },
+  7403: ({ rows }) => {
+    const items = ['P', 'U', 'M', 'D', 'S'];
+    const yes = (rule, pack) => rule.split(' dan ').every((part) => {
+      const letter = part.match(/\b([PUMDS])\b/)[1];
+      return / tidak/.test(part) ? !pack.includes(letter) : pack.includes(letter);
+    });
+    if (rows.reduce((n, r) => n + num(r[1]), 0) !== 180) throw new Error('jumlah suara bukan 180');
+    const packs = subsets(items).filter((s) => s.length === 3)
+      .map((pack) => ({ pack, votes: rows.filter((r) => yes(r[2], pack)).reduce((n, r) => n + num(r[1]), 0) }))
+      .filter((x) => x.votes >= 120);
+    const hit = only(packs, 'paket usulan');
+    if (hit.votes !== 127) throw new Error(`suara ${hit.votes}, narasi menyebut 127`);
+    return `${joinList(hit.pack)}.`;
+  }
+};
+
+export function checkPuzzles(D) {
+  const problems = [];
+  let count = 0;
+  const seen = new Set();
+  D.chapters.forEach((ch) => ch.choices.forEach((choice, di) => {
+    if (!choice.exhibit) return;
+    count += 1;
+    const where = `teka-teki bab ${ch.id} keputusan ${di + 1}`;
+    seen.add(String(ch.id));
+    const solve = SOLVERS[ch.id];
+    if (!solve) { problems.push(`${where}: belum punya pemecah di scripts/check-puzzles.mjs`); return; }
+    try {
+      const answer = solve(choice.exhibit, choice.prompt);
+      const match = choice.options.filter((o) => o.label.startsWith(answer));
+      const top = Math.max(...choice.options.map((o) => o.points));
+      if (match.length !== 1) problems.push(`${where}: hasil hitungan "${answer}" cocok dengan ${match.length} opsi`);
+      else if (match[0].points !== top) problems.push(`${where}: hasil hitungan "${answer}" bukan opsi terbaik`);
+    } catch (err) {
+      problems.push(`${where}: ${err.message}`);
+    }
+  }));
+  Object.keys(SOLVERS).forEach((id) => { if (!seen.has(id)) problems.push(`pemecah teka-teki ${id} tidak punya bab`); });
+  return { count, problems };
+}
