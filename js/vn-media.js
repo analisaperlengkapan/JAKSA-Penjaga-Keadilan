@@ -164,11 +164,63 @@
     'dokumen-niat': 'dokumen_niat',
     'podium': 'kesaksian_pleno'
   };
-  // Tokoh yang menua: [mulai akta, berkas potret].
+  // Tokoh yang menua atau naik pangkat: [mulai akta, berkas potret].
+  // Seragam, tanda pangkat, dan tanda jabatan Kejaksaan mengikuti Lampiran I dan II Perja 4/2021.
   var AGES = {
-    you: [[21, 'you-3'], [11, 'you-2'], [1, 'you']],
-    bagas: [[20, 'bagas-2'], [1, 'bagas']]
+    bagas: [[20, 'bagas-2'], [1, 'bagas']],
+    dimas: [[14, 'dimas-4'], [6, 'dimas-3'], [3, 'dimas-2'], [1, 'dimas']],
+    endah: [[10, 'endah-2'], [1, 'endah']],
+    maya: [[19, 'maya-2'], [1, 'maya']]
   };
+  // Potret tokoh utama per jabatan: [pola jabatan bab, berkas]. Pola pertama yang cocok dipakai.
+  // Pelaksana tugas tetap memakai lambang jabatan definitifnya.
+  var RANKS = [
+    [/^Calon Jaksa/, 'you-calon'],
+    [/^Jaksa Agung Republik/, 'you-3-ja'],
+    [/^Wakil Jaksa Agung|^Pelaksana Tugas Jaksa Agung ·/, 'you-3-waja'],
+    [/^Jaksa Agung Muda/, 'you-2-jam'],
+    [/^(Direktur|Pelaksana Tugas Jaksa Agung Muda).*Jaksa Utama Madya/, 'you-2-dirdik2'],
+    [/^Direktur/, 'you-2-dirdik'],
+    [/^Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Muda/, 'you-2-plt'],
+    [/^Kepala Kejaksaan Tinggi/, 'you-2-kajati'],
+    [/Kejaksaan Tinggi.*Kepulauan Sagara/, 'you-2-sagara'],
+    [/Kejaksaan Tinggi/, 'you-2-wakajati'],
+    [/^Asisten.*Jaksa Utama Pratama/, 'you-2-aspidsus'],
+    [/^Asisten/, 'you-2'],
+    [/^Kepala Kejaksaan Negeri/, 'you-kajari'],
+    [/· Jaksa Muda ·/, 'you-kasi2'],
+    [/^Kepala Seksi/, 'you-kasi'],
+    [/^Kepala Subseksi/, 'you-kasubsi'],
+    [/· Ajun Jaksa ·/, 'you-ajun']
+  ];
+  // Pakaian khusus per bab, selebihnya PDH.
+  // - Sidang pidana: toga untuk penuntut umum dan advokat.
+  // - Perkara anak: tanpa toga dan tanpa atribut kedinasan (Pasal 22 UU 11/2012).
+  // - Upacara kenegaraan, kunjungan resmi ke luar negeri, dan pertemuan internasional: PSL dengan
+  //   lencana Kejaksaan (Pasal 10 dan 35 PER-002/A/JA/04/2018 jo. Perja 13/2020 dan Perja 4/2021).
+  // - Nonaktif, di luar dinas, ditahan, atau purnatugas: tanpa seragam.
+  var OUTFIT = {
+    you: wear({
+      'you-toga': [1152, 1405, 2405],
+      'you-sipil': [1151, 1201, 1204, 1252, 1552],
+      'you-2-sipil': [4402, 4451, 4403, 4404],
+      'you-3-sipil': [5101, 5405, 6351, 7101, 7306, 7405],
+      'you-3-psl-waja': [5102],
+      'you-3-psl': [5401, 6151, 6103, 6301, 6303, 6401, 6402, 6404, 7401, 7451, 7402, 7403]
+    }),
+    yoga: wear({ 'yoga-sipil': [1151, 1201, 1252] }),
+    hadi: wear({ 'hadi-toga': [1405, 3404, 5403] }),
+    bantuan: wear({ 'bantuan-toga': [1152] }),
+    harun: wear({ 'harun-sipil': [1452] }),
+    johan: wear({ 'johan-tahanan': [4404] })
+  };
+  function wear(map) {
+    var out = {};
+    Object.keys(map).forEach(function (file) { map[file].forEach(function (id) { out[id] = file; }); });
+    return out;
+  }
+  // Papan nama kosong pada potret tokoh utama: [x, y, lebar, kain?] di bidang 640 x 800.
+  var PLATES = [[/^you-calon$/, [185.3, 575.7, 94.5, true]], [/^you-(2-|3-)?(sipil|toga)$/, null], [/^you-3-psl/, [162.1, 571.5, 85.4]], [/^you-3/, [183.9, 578.3, 90.5]], [/^you-2/, [178.6, 586.1, 93.7]], [/^you/, [185.3, 575.7, 89.4]]];
   // Simpul Pohon Perkara yang namanya berbeda dari kunci tokoh.
   var NODE_FACE = {
     mirah_korban: 'mirah', danakilat: 'danakilat', kobra: 'kobra', merpati: 'merpati', supomo: 'supomo', bupati: 'bupati',
@@ -193,16 +245,31 @@
     }
     return FALLBACK[bg] || 'kantor-siang';
   }
-  function face(key, act) {
-    var list = AGES[key];
-    if (!list) return key;
-    for (var i = 0; i < list.length; i += 1) if ((act || 1) >= list[i][0]) return list[i][1];
+  // when: nomor akta, atau bab lengkap bila pakaian dan jabatannya ikut menentukan.
+  function face(key, when) {
+    var ch = when && typeof when === 'object' ? when : null;
+    var act = ch ? ch.act : when || 1;
+    var i;
+    if (ch && OUTFIT[key] && OUTFIT[key][ch.id]) return OUTFIT[key][ch.id];
+    if (key === 'you') {
+      for (i = 0; ch && i < RANKS.length; i += 1) {
+        if (RANKS[i][0].test(ch.echelon || '')) return RANKS[i][1];
+      }
+      return 'you';
+    }
+    var list = AGES[key] || [];
+    for (i = 0; i < list.length; i += 1) if (act >= list[i][0]) return list[i][1];
     return key;
+  }
+  function plate(file) {
+    for (var i = 0; i < PLATES.length; i += 1) if (PLATES[i][0].test(file)) return PLATES[i][1];
+    return null;
   }
 
   window.VN_MEDIA = {
     scene: scene,
     face: face,
+    plate: plate,
     isNight: isNight,
     ages: AGES,
     nodeFace: NODE_FACE,

@@ -397,7 +397,7 @@ narrator [?b_proyek_cermin]: Data itu juga mengungkap satu hal yang membuat ruan
 @bg agung
 @focus Ketika pimpinan sendiri menjadi korban pemerasan dan pelaku perintangan.
 @note Di Arsip Merah ada satu nama yang tidak kamu bacakan kepada siapa pun: Jaksa Agung Arief Wicaksono. Malam itu ia memanggilmu.
-narrator: Ruang Jaksa Agung gelap kecuali lampu meja. Arief duduk tanpa jas, dasinya longgar. Di mejanya, laci yang dulu ia kunci terbuka.
+narrator: Ruang Jaksa Agung gelap kecuali lampu meja. Arief masih berseragam lengkap, seperti menunggu upacara yang tidak akan datang. Di mejanya, laci yang dulu ia kunci terbuka.
 arief: Anak saya. Judi daring. Utangnya delapan ratus juta di aplikasi yang datanya dikelola Kilat Data. Dua tahun lalu seseorang mengirim fotonya kepada saya. Lalu permintaan kecil: perlambat berkas ini, tunda pemanggilan itu.
 arief: Saya mengunci laporan Teddy di laci bukan untuk melindungi Anda. Untuk melindungi diri saya. Saya tahu siapa yang suka menepuk bahu, dan saya diam.
 arief: Saya akan mundur besok pagi. Presiden belum tahu. Pertanyaannya, apa yang akan Anda lakukan dengan saya?

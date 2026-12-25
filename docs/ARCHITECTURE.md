@@ -99,8 +99,12 @@ berkas gambar:
 
 - `scene(bg, place, time)` memilih latar dari nama tempat dan jam kejadian,
   dengan cadangan per `@bg`;
-- `face(key, act)` memilih potret, termasuk varian usia (`you`, `you-2`,
-  `you-3`, `bagas-2`);
+- `face(key, when)` memilih potret. `when` adalah bab (atau nomor akta, untuk
+  daftar tokoh). Urutannya: `OUTFIT` (pakaian khusus per bab), `RANKS` (seragam
+  protagonis menurut `@echelon` bab), lalu `AGES` (usia atau kenaikan pangkat
+  tokoh lain per akta);
+- `plate(file)` memberi letak papan nama kosong pada potret protagonis; mesin
+  menulis nama pemain di sana dengan huruf kapital;
 - `clue(id)` memilih foto bukti; satu foto boleh dipakai beberapa bukti;
 - `NODE_FACE` menghubungkan simpul pohon perkara dengan tokoh.
 
@@ -109,6 +113,38 @@ yang sama (supaya tokoh sejajar di panggung), kepala kecil 256×256, latar
 1216×704, dan foto bukti 560×420, semuanya WebP. Gambar bab berikutnya dimuat
 lebih dulu supaya pergantian adegan tidak berkedip. Jalankan
 `node scripts/check-media.mjs --peta` untuk melihat latar setiap bab.
+
+#### Seragam dan atribut
+
+Dasarnya PER-002/A/JA/04/2018 sebagaimana diubah dengan Peraturan Kejaksaan
+13/2020 dan 4/2021. Bentuk lambang mengikuti Lampiran II Peraturan Kejaksaan
+4/2021.
+
+| Potret | Pangkat dan jabatan | Tanda pangkat |
+| --- | --- | --- |
+| `you-calon` | calon jaksa (siswa PPPJ) | papan PPPJ |
+| `you` | Ajun Jaksa Madya (III/a) | satu balok |
+| `you-ajun`, `you-kasubsi` | Ajun Jaksa (III/b) | dua balok |
+| `you-kasi` | Jaksa Pratama (III/c), kepala seksi | tiga balok |
+| `you-kasi2` | Jaksa Muda (III/d), kepala seksi | satu melati |
+| `you-kajari` | Jaksa Madya (IV/a), Kajari | dua melati, lis merah |
+| `you-2` | Jaksa Madya (IV/a), asisten | dua melati |
+| `you-2-aspidsus` | Jaksa Utama Pratama (IV/b), asisten | tiga melati |
+| `you-2-sagara`, `you-2-wakajati` | IV/b, Wakajati | tiga melati, lis merah |
+| `you-2-plt`, `you-2-kajati` | Jaksa Utama Muda (IV/c), Kajati | satu bintang, lis merah |
+| `you-2-dirdik` | IV/c, direktur | satu bintang |
+| `you-2-dirdik2` | Jaksa Utama Madya (IV/d) | dua bintang |
+| `you-2-jam` | Jaksa Utama (IV/e), JAM | tiga bintang |
+| `you-3-waja` | Wakil Jaksa Agung | tiga bintang, lis merah |
+| `you-3-ja` | Jaksa Agung | empat bintang, lis merah |
+
+Pakaian selain PDH diatur per bab di `OUTFIT`: toga untuk sidang pidana, pakaian
+biasa untuk perkara anak dan di luar dinas, serta PSL dengan lencana Kejaksaan
+untuk upacara kenegaraan dan kunjungan resmi. Setiap `@echelon` baru perlu pola
+di `RANKS`; `check-media.mjs` gagal bila ada bab yang potretnya tidak tersedia.
+
+Atribut instansi lain sengaja dibuat polos (kemeja dinas dan papan nama), karena
+rinciannya belum diperiksa pada peraturan instansi masing-masing.
 
 ### Urutan keluar bab
 

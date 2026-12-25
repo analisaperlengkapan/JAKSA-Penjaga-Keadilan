@@ -358,7 +358,7 @@ narrator: Ruang sidang praperadilan penuh. Pendukung Gubernur memakai kaus putih
 hadi: Yang Mulia, penetapan tersangka klien kami didasarkan pada USB dari kotak deposit almarhumah, rekaman dari buronan, dan keterangan juru ledak. Semuanya bermasalah.
 hadi: Dan saya ingin bertanya kepada termohon: bagaimana USB itu diperoleh? Siapa yang membuka kotaknya? Dengan berita acara apa?
 narrator [?usb_sah]: Kamu tersenyum kecil. Berita acara pembukaan kotak, dengan dua saksi bank dan penyidik, ada di map paling atas.
-narrator [?usb_disembunyikan]: Kamu merasakan keringat dingin. USB itu pernah tersimpan di saku jasmu selama tiga minggu.
+narrator [?usb_disembunyikan]: Kamu merasakan keringat dingin. USB itu pernah tersimpan di saku seragammu selama tiga minggu.
 ? Bukti apa yang kamu tonjolkan di praperadilan?
 * [10 i+2 ?b_rekaman_gubernur ?b_peta_tunas +gubernur_tersangka_sah] Rekaman Gubernur yang sudah diuji, aliran dana dari PPATK, dan keterangan saksi, masing-masing dengan bukti cara perolehannya.
 > Hakim praperadilan menolak permohonan Gubernur. Hadi membereskan berkasnya dengan tenang. "Babak pertama untuk Anda, Pak Plt. Ini pertandingan panjang."

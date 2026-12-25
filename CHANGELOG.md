@@ -2,6 +2,41 @@
 
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/).
 
+## [12.3.0] - 2026-12-25
+
+Seragam, tanda pangkat, dan atribut di semua gambar disesuaikan dengan peraturan
+yang berlaku. Keputusan dan simpanan tidak berubah.
+
+### Gambar
+
+- **Seragam Kejaksaan** mengikuti PER-002/A/JA/04/2018 sebagaimana diubah dengan
+  Peraturan Kejaksaan 13/2020 dan 4/2021: tanda pangkat, tanda jabatan, lencana
+  kewenangan, papan nama, dan tanda lokasi digambar menurut Lampiran II.
+- **Seragam protagonis berganti mengikuti jabatan**, dari calon jaksa sampai
+  Jaksa Agung. Lis merah hanya dipakai pada jabatan komando.
+- **Papan nama** protagonis menampilkan nama yang dipilih pemain.
+- **Tokoh lain ikut naik pangkat**: Endah sebagai Kajati, Dimas di empat tahap
+  karier, dan Maya di Kejaksaan Agung.
+- **Pakaian mengikuti adegan**: toga hakim, jaksa, dan advokat di ruang sidang;
+  tanpa toga dan tanpa atribut dinas dalam perkara anak; PSL saat pelantikan di
+  Istana dan kunjungan resmi; tanpa seragam saat nonaktif, ditahan, atau di luar
+  dinas.
+- Lencana dan tanda pangkat karangan pada seragam instansi lain dihapus.
+
+### Tampilan
+
+- Lencana pangkat di bilah atas dan daftar jenjang digambar ulang menurut
+  Lampiran II Peraturan Kejaksaan 4/2021.
+- Glosarium "Lambang pangkat jaksa" dikoreksi, dan peraturan pakaian dinas masuk
+  daftar referensi.
+
+### Teknis
+
+- `js/vn-media.js` memilih potret dari jabatan (`RANKS`), pakaian per bab
+  (`OUTFIT`), dan akta (`AGES`).
+- `scripts/check-media.mjs` memeriksa potret yang dipakai di setiap bab.
+- Versi menjadi **12.3.0** (`versionCode 58`).
+
 ## [12.2.0] - 2026-12-24
 
 Seluruh ilustrasi diganti dengan gambar realistis, dan tampilan visual novel

@@ -25,7 +25,8 @@ Teks lengkap lisensi: <https://creativecommons.org/licenses/by-nc-sa/4.0/legalco
   Semua wajah adalah hasil sintesis; kemiripan dengan orang nyata tidak
   disengaja. Batasan penggunaan lisensi model tetap berlaku.
 - **Font di `fonts/`** memakai SIL Open Font License 1.1.
-- Nama dan lambang institusi negara tidak diklaim sebagai milik proyek.
+- Nama dan lambang institusi negara tidak diklaim sebagai milik proyek. Lambang
+  pada seragam tokoh digambar mengikuti lampiran peraturan hanya untuk edukasi.
 
 ## Atribusi yang disarankan
 
