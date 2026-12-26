@@ -25,7 +25,7 @@ window.VN_DATA = {
   "finalEndings": 9,
   "clues": 143,
   "cast": 108,
-  "words": 79152
+  "words": 79157
  },
  "cast": {
   "endah": {
@@ -11786,7 +11786,7 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "Kamu merasakan keringat dingin. USB itu pernah tersimpan di saku jasmu selama tiga minggu.",
+     "text": "Kamu merasakan keringat dingin. USB itu pernah tersimpan di saku seragammu selama tiga minggu.",
      "if": {
       "all": [
        "usb_disembunyikan"
@@ -15651,7 +15651,7 @@ window.VN_DATA = {
    "beats": [
     {
      "who": "narrator",
-     "text": "Ruang Jaksa Agung gelap kecuali lampu meja. Arief duduk tanpa jas, dasinya longgar. Di mejanya, laci yang dulu ia kunci terbuka."
+     "text": "Ruang Jaksa Agung gelap kecuali lampu meja. Arief masih berseragam lengkap, seperti menunggu upacara yang tidak akan datang. Di mejanya, laci yang dulu ia kunci terbuka."
     },
     {
      "who": "arief",
@@ -26421,7 +26421,7 @@ window.VN_DATA = {
   },
   {
    "term": "Lambang pangkat jaksa",
-   "def": "Di game ini lambang digambar sederhana: balok untuk Ajun Jaksa Madya sampai Jaksa Pratama, melati untuk Jaksa Muda sampai Jaksa Utama Pratama, bintang untuk Jaksa Utama Muda sampai Jaksa Utama. Pita warna menandai satuan kerja."
+   "def": "Mengikuti Lampiran II Peraturan Kejaksaan 4/2021: satu sampai tiga balok untuk III/a sampai III/c, satu sampai tiga melati untuk III/d sampai IV/b, dan satu sampai tiga bintang untuk IV/c sampai IV/e. Lis merah menandai jabatan komando, seperti Kajari, Kajati, dan Jaksa Agung."
   },
   {
    "term": "Jenjang jaksa",
@@ -26754,6 +26754,11 @@ window.VN_DATA = {
    "source": "Peraturan Kejaksaan tentang Manajemen Karier Pegawai (BN 2019 No. 1573)",
    "title": "Pola karier Kejaksaan",
    "note": "Pangkat dan jabatan, pola karier, serta mutasi dan promosi pegawai Kejaksaan."
+  },
+  {
+   "source": "PER-002/A/JA/04/2018 jo. Peraturan Kejaksaan 13/2020 dan 4/2021",
+   "title": "Pakaian Dinas Pegawai Kejaksaan RI",
+   "note": "Jenis pakaian dinas, tanda pangkat, tanda jabatan, lencana, dan atribut lain. Lampiran I dan II yang berlaku adalah lampiran Peraturan Kejaksaan 4/2021."
   },
   {
    "source": "UU 1/2015 jo. UU 8/2015 jo. UU 10/2016",

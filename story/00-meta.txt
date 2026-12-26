@@ -73,7 +73,7 @@ Perintangan penyidikan | Perbuatan sengaja mencegah, merintangi, atau menggagalk
 Gratifikasi | Pemberian kepada pejabat yang berhubungan dengan jabatannya. Wajib dilaporkan; bila tidak, dapat dianggap suap.
 Bidang Intelijen Kejaksaan | Bidang yang melakukan penyelidikan, pengamanan, dan penggalangan untuk penegakan hukum, termasuk penerangan hukum dan pengamanan pembangunan strategis.
 Datun | Bidang Perdata dan Tata Usaha Negara. Jaksa bertindak sebagai Jaksa Pengacara Negara mewakili negara atau pemerintah dalam perkara perdata dan TUN.
-Lambang pangkat jaksa | Di game ini lambang digambar sederhana: balok untuk Ajun Jaksa Madya sampai Jaksa Pratama, melati untuk Jaksa Muda sampai Jaksa Utama Pratama, bintang untuk Jaksa Utama Muda sampai Jaksa Utama. Pita warna menandai satuan kerja.
+Lambang pangkat jaksa | Mengikuti Lampiran II Peraturan Kejaksaan 4/2021: satu sampai tiga balok untuk III/a sampai III/c, satu sampai tiga melati untuk III/d sampai IV/b, dan satu sampai tiga bintang untuk IV/c sampai IV/e. Lis merah menandai jabatan komando, seperti Kajari, Kajati, dan Jaksa Agung.
 Jenjang jaksa | Ajun Jaksa Madya (III/a), Ajun Jaksa (III/b), Jaksa Pratama (III/c), Jaksa Muda (III/d), Jaksa Madya (IV/a), Jaksa Utama Pratama (IV/b), Jaksa Utama Muda (IV/c), Jaksa Utama Madya (IV/d), Jaksa Utama (IV/e).
 Jaksa Agung | Pimpinan dan penanggung jawab tertinggi Kejaksaan, diangkat dan diberhentikan oleh Presiden (UU 11/2021).
 Wakil Jaksa Agung | Membantu Jaksa Agung dalam memimpin Kejaksaan. Diangkat Presiden atas usul Jaksa Agung.
@@ -153,6 +153,7 @@ PER-006/A/JA/07/2017 sebagaimana diubah | Organisasi dan Tata Kerja Kejaksaan RI
 UU 30/2014 | Administrasi Pemerintahan | Pejabat yang bertindak berdasarkan mandat, seperti pelaksana tugas, tidak berwenang mengambil keputusan strategis yang mengubah organisasi, kepegawaian, atau anggaran.
 UU 20/2023 | Aparatur Sipil Negara | Manajemen ASN berbasis sistem merit, termasuk pengembangan karier, mutasi, dan promosi.
 Peraturan Kejaksaan tentang Manajemen Karier Pegawai (BN 2019 No. 1573) | Pola karier Kejaksaan | Pangkat dan jabatan, pola karier, serta mutasi dan promosi pegawai Kejaksaan.
+PER-002/A/JA/04/2018 jo. Peraturan Kejaksaan 13/2020 dan 4/2021 | Pakaian Dinas Pegawai Kejaksaan RI | Jenis pakaian dinas, tanda pangkat, tanda jabatan, lencana, dan atribut lain. Lampiran I dan II yang berlaku adalah lampiran Peraturan Kejaksaan 4/2021.
 UU 1/2015 jo. UU 8/2015 jo. UU 10/2016 | Pemilihan Gubernur, Bupati, dan Wali Kota | Pilkada langsung, politik uang bagi pemberi dan penerima (Pasal 187A), dan penanganan tindak pidana pemilihan melalui Sentra Gakkumdu.
 UU 22/2022 | Pemasyarakatan | Penyelenggaraan lembaga pemasyarakatan, hak dan kewajiban narapidana, serta pengamanan.
 Pedoman Jaksa Agung 18/2021 | Penyelesaian perkara penyalahgunaan narkotika | Penyelesaian perkara penyalahgunaan narkotika melalui rehabilitasi dengan pendekatan keadilan restoratif sebagai pelaksanaan asas dominus litis jaksa.

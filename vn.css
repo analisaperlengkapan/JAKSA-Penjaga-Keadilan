@@ -183,6 +183,8 @@ body[data-phase="choice"] .scene::after, body[data-phase="outcome"] .scene::afte
 .actor.is-active { opacity: 1; filter: none; transform: none; z-index: 2; }
 body[data-time="night"] .actor.is-active { filter: brightness(0.9) saturate(0.92); }
 .actor img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; animation: breathe 6s ease-in-out infinite; transform-origin: 50% 100%; }
+.uniform-name { position: absolute; left: 0; top: 0; width: 100%; height: 100%; font-family: "Liberation Sans", Arial, Helvetica, sans-serif; font-weight: 700; text-anchor: middle; }
+.actor .uniform-name { animation: breathe 6s ease-in-out infinite; transform-origin: 50% 100%; }
 @keyframes breathe { 50% { transform: scale(1.006); } }
 .actor.is-you { left: clamp(-60px, 1vw, 60px); }
 .actor.is-other { right: clamp(-60px, 1vw, 60px); }

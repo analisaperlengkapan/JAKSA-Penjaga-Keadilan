@@ -12,7 +12,7 @@ dewan bayangan internasional yang ingin menanam tatanan dunia baru.
 > adalah fiksi untuk edukasi. Game ini bukan produk resmi dan tidak berafiliasi
 > dengan Kejaksaan RI.
 
-## Ringkasan (versi 12.2.0)
+## Ringkasan (versi 12.3.0)
 
 - **7 saga**, **32 akta**, **217 bab** (165 bab utama dan 52 cabang)
 - **17 jenjang jabatan**, dari calon jaksa sampai Jaksa Agung, dengan mutasi
@@ -22,10 +22,12 @@ dewan bayangan internasional yang ingin menanam tatanan dunia baru.
 - **14 teka-teki berlampiran**: tabel data asli perkara yang harus dihitung
   sendiri, dengan petunjuk opsional
 - **73 akhir**: 44 akhir cepat, 20 akhir saga, dan 9 akhir final
-- **143 bukti**, **108 tokoh**, **81 istilah** glosarium, **34 rujukan** hukum
+- **143 bukti**, **108 tokoh**, **81 istilah** glosarium, **35 rujukan** hukum
 - Sekitar **79 ribu kata** naskah, ditulis dalam format teks di `story/`
 - **Ilustrasi realistis** satu layar penuh: potret semua tokoh, 72 latar lokasi,
   dan 81 foto barang bukti
+- **Seragam, tanda pangkat, dan atribut Kejaksaan** mengikuti Peraturan
+  Kejaksaan 4/2021, dan berganti sesuai jabatan serta adegan
 - Mode **visual novel** dan **mode klasik** berbasis kuis
 - Versi web, **APK Android offline**, dan **aplikasi desktop Windows portable**
 
@@ -180,9 +182,9 @@ APK yang saat ini tersimpan di repositori:
 - Minimum Android: **6.0 (API 23)**
 - SHA-256: lihat [`download/JAKSA-Penjaga-Keadilan-v11.0.4.apk.sha256`](download/JAKSA-Penjaga-Keadilan-v11.0.4.apk.sha256)
 
-Versi kode saat ini adalah **12.2.0** (`versionCode 57`). Build ulang APK dengan
+Versi kode saat ini adalah **12.3.0** (`versionCode 58`). Build ulang APK dengan
 `./scripts/build-apk.sh` (lihat **Build APK**) agar paket berisi cerita baru;
-workflow CI juga menghasilkan APK 12.2.0 sebagai artifact.
+workflow CI juga menghasilkan APK 12.3.0 sebagai artifact.
 
 APK saat ini ditandatangani dengan sertifikat debug untuk pengujian. Untuk distribusi publik, gunakan keystore rilis sendiri (lihat bagian **Build APK**).
 
@@ -198,7 +200,7 @@ npm run build:windows
 Hasil build:
 
 ```text
-download/JAKSA-Penjaga-Keadilan-v12.2.0-windows-x64.zip
+download/JAKSA-Penjaga-Keadilan-v12.3.0-windows-x64.zip
 ```
 
 Ekstrak ZIP, lalu jalankan `JAKSA-Penjaga-Keadilan.exe`. Progres permainan disimpan di `localStorage` Electron, dipisahkan per profil pemain. Tautan peraturan eksternal dibuka di browser default.
@@ -304,7 +306,7 @@ npm run check:media   # setiap bab, tokoh, dan bukti punya gambar
 ribuan permainan dengan strategi terbaik, terburuk, acak, campuran, bertahan,
 dan integritas rendah. Pemeriksaan ini juga menghitung ulang jawaban setiap
 teka-teki langsung dari tabelnya (`scripts/check-puzzles.mjs`) dan menjaga agar
-jawaban terbaik tidak bisa ditebak dari panjang teksnya. Pada versi 12.2.0
+jawaban terbaik tidak bisa ditebak dari panjang teksnya. Pada versi 12.3.0
 seluruh 217 bab dan 73 akhir dapat dicapai, dan jalur terbaik dari Saga I sampai
 akhir final bernilai 2699/2699 poin.
 

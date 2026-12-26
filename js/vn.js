@@ -193,64 +193,73 @@
     ['Ajun Jaksa', { bars: 2 }],
     ['CPNS', { cadet: true }]
   ];
+  // Tanda pangkat PDH menurut Lampiran II Peraturan Kejaksaan Nomor 4 Tahun 2021 (hlm. 77-96).
+  // Lis merah = tanda pangkat komando: Jaksa Agung, Wakil Jaksa Agung, Kajati, Wakajati, dan Kajari.
+  // Pelaksana Tugas tetap memakai tanda pangkat dari jabatan definitifnya.
+  var KOMANDO = /^(Kepala Kejaksaan|Wakil Kepala Kejaksaan|Pelaksana Tugas Kepala Kejaksaan Tinggi|Wakil Jaksa Agung|Pelaksana Tugas Jaksa Agung(?! Muda)|Jaksa Agung(?! Muda))/;
   function badgeSpec(rank) {
     var p = rankParts(rank);
     var spec = { bars: 1 };
     for (var i = 0; i < PANGKAT.length; i += 1) if (p.pangkat.indexOf(PANGKAT[i][0]) === 0) { spec = PANGKAT[i][1]; break; }
-    var lvl = /Kejaksaan Agung/.test(p.satker) ? 'agung' : /Kejati/.test(p.satker) ? 'tinggi' : 'negeri';
-    return { spec: spec, level: lvl, leader: /^(Kepala|Pelaksana Tugas Kepala|Wakil|Jaksa Agung|Pelaksana Tugas Jaksa Agung)/.test(p.jabatan) };
+    return { spec: spec, komando: !spec.cadet && KOMANDO.test(p.jabatan) };
   }
   function badgeLabel(rank) {
-    var b = badgeSpec(rank).spec;
-    if (b.cadet) return 'belum berpangkat jaksa';
-    if (b.bars) return b.bars + ' balok emas';
-    if (b.flowers) return b.flowers + ' melati emas';
-    return b.stars + ' bintang emas';
+    var info = badgeSpec(rank);
+    var b = info.spec;
+    if (b.cadet) return 'tanda siswa PPPJ, dasar hitam berlis kuning';
+    var t = b.bars ? b.bars + ' balok kuning' : b.flowers ? b.flowers + ' melati kuning' : b.stars + ' bintang emas bersudut tiga';
+    return t + (info.komando ? ', lis merah tanda pangkat komando' : ', lis coklat tua');
   }
   function badgeSvg(rank) {
     var info = badgeSpec(rank);
     var s = info.spec;
-    var ribbon = { negeri: '#4f7a5a', tinggi: '#41658f', agung: '#a8863c' }[info.level];
     var body = '';
-    var n, i, y;
+    var i, n;
     if (s.cadet) {
-      body = '<rect x="11" y="28" width="18" height="4" rx="1.2" fill="none" stroke="#e2c271" stroke-width=".9" stroke-dasharray="2 1.5"/>';
-    } else if (s.bars) {
-      n = s.bars;
-      for (i = 0; i < n; i += 1) {
-        y = 30 - (n - 1) * 4 + i * 8;
-        body += '<rect x="11" y="' + y + '" width="18" height="4" rx="1.2" fill="#e2c271" stroke="#f6e3a8" stroke-width=".5"/>';
-      }
-    } else if (s.flowers) {
-      n = s.flowers;
-      for (i = 0; i < n; i += 1) body += flower(20, 32 - (n - 1) * 6 + i * 12, n > 2 ? 4.4 : 5.4);
-    } else {
-      n = s.stars;
-      if (n === 4) body += star(14, 25, 4.6) + star(26, 25, 4.6) + star(14, 37, 4.6) + star(26, 37, 4.6);
-      else for (i = 0; i < n; i += 1) body += star(20, 32 - (n - 1) * 6 + i * 12, n > 2 ? 4.8 : 6);
+      return '<svg viewBox="0 0 40 56" aria-hidden="true" focusable="false">' +
+        '<path d="M9 2h22l2.6 52H6.4z" fill="#0c0b0a" stroke="#f0b51f" stroke-width="2"/>' +
+        '<path d="M7.6 27.5h24.8" stroke="#f0b51f" stroke-width="1.6"/>' + logo(20, 15.5, 7) +
+        '<text x="20" y="38.5" text-anchor="middle" font-family="Arial Narrow, Arial, sans-serif" font-weight="700" font-size="9" textLength="19" lengthAdjust="spacingAndGlyphs" fill="#f0b51f">PPPJ</text>' +
+        '<text x="20" y="49.5" text-anchor="middle" font-family="Arial Narrow, Arial, sans-serif" font-weight="700" font-size="9" fill="#f0b51f">I</text></svg>';
     }
+    if (s.bars) for (i = 0, n = s.bars; i < n; i += 1) body += '<rect x="12" y="' + (29 - (n - 1) * 3.6 + i * 7.2) + '" width="16" height="4.4" rx=".8" fill="#e9bd22" stroke="#fbe38a" stroke-width=".4"/>';
+    if (s.flowers) for (i = 0, n = s.flowers; i < n; i += 1) body += flower(20, (n > 2 ? 30.6 : 31) - (n - 1) * 4.7 + i * 9.4, n > 2 ? 4 : 4.7);
+    if (s.stars) for (i = 0, n = s.stars; i < n; i += 1) body += star(20, (n === 4 ? 25.4 : 27.5) - (n - 1) * 5.2 + i * 10.4, 6.6);
     return '<svg viewBox="0 0 40 56" aria-hidden="true" focusable="false">' +
-      '<path d="M4 3h32l3 6v38l-3 6H4l-3-6V9z" fill="#14161c" stroke="#c9a24a" stroke-width="1.4"/>' +
-      '<rect x="4" y="6" width="32" height="7" fill="' + ribbon + '"/>' +
-      (info.leader ? '<path d="M7 48c-3-5-3-12 1-18M33 48c3-5 3-12-1-18" fill="none" stroke="#b8923f" stroke-width="1.3"/>' : '') +
-      body + '</svg>';
+      '<path d="M9 2h22l2.6 52H6.4z" fill="#4a3020" stroke="' + (info.komando ? '#e0201c' : '#2f1d12') + '" stroke-width="' + (info.komando ? 2.2 : 1.4) + '" stroke-linejoin="round"/>' +
+      (s.stars ? '' : logo(20, 10.2, 5.4)) + body +
+      '<text x="20" y="51" text-anchor="middle" font-family="Arial Narrow, Arial, sans-serif" font-weight="700" font-size="7.4" textLength="20" lengthAdjust="spacingAndGlyphs" fill="' + (s.stars ? '#f3dfa0' : '#e9bd22') + '">JAKSA</text></svg>';
   }
+  // Logo Kejaksaan yang disederhanakan: timbangan dan pedang di dalam padi dan kapas.
+  function logo(cx, cy, r) {
+    var g = '<g transform="translate(' + cx + ' ' + cy + ') scale(' + (r / 10).toFixed(2) + ')" fill="none" stroke="#e9bd22">';
+    return g + '<path d="M-3-8.6C-9-6-10.4 1-7 6c1.8 2.6 4.4 3.6 7 3.6S5.200 8.600 7 6C10.400 1 9-6 3-8.600" stroke-width="2.4" stroke-dasharray="2.200 .7"/>' +
+      '<path d="M0-6.600V6.400M-4.800-3.600h9.600M-1.600 4h3.200" stroke-width="1.300"/><path d="M-6.600 1.400h3.600l-1.800-4.600zM3 1.400h3.600L4.800-3.200z" stroke-width=".9"/></g>';
+  }
+  // Melati: tiga kelopak bulat. Bintang: bersudut tiga dan berfaset, seperti gambar lampiran.
   function flower(cx, cy, r) {
-    var p = r * 0.58;
-    return '<g fill="#e2c271" stroke="#f6e3a8" stroke-width=".5">' +
-      '<circle cx="' + cx + '" cy="' + (cy - r * 0.62) + '" r="' + p + '"/>' +
-      '<circle cx="' + (cx - r * 0.56) + '" cy="' + (cy + r * 0.36) + '" r="' + p + '"/>' +
-      '<circle cx="' + (cx + r * 0.56) + '" cy="' + (cy + r * 0.36) + '" r="' + p + '"/>' +
-      '<circle cx="' + cx + '" cy="' + cy + '" r="' + (r * 0.3) + '" fill="#fff1c4"/></g>';
+    var p = r * 0.56;
+    return '<g fill="#e9bd22" stroke="#b98a10" stroke-width=".4">' +
+      '<circle cx="' + (cx - r * 0.55) + '" cy="' + (cy + r * 0.38) + '" r="' + p + '"/>' +
+      '<circle cx="' + (cx + r * 0.55) + '" cy="' + (cy + r * 0.38) + '" r="' + p + '"/>' +
+      '<circle cx="' + cx + '" cy="' + (cy - r * 0.55) + '" r="' + p + '"/></g>' +
+      '<path d="M' + cx + ' ' + cy + 'v' + (-r * 0.6) + 'M' + cx + ' ' + cy + 'l' + (r * 0.55) + ' ' + (r * 0.4) + 'M' + cx + ' ' + cy + 'l' + (-r * 0.55) + ' ' + (r * 0.4) + '" stroke="#fbe38a" stroke-width=".6"/>';
   }
   function star(cx, cy, r) {
-    var pts = [];
-    for (var i = 0; i < 10; i += 1) {
-      var a = -Math.PI / 2 + i * Math.PI / 5;
-      var rr = i % 2 ? r * 0.45 : r;
-      pts.push((cx + Math.cos(a) * rr).toFixed(1) + ',' + (cy + Math.sin(a) * rr).toFixed(1));
+    var tip = [];
+    var dent = [];
+    var i, a;
+    for (i = 0; i < 3; i += 1) {
+      a = -Math.PI / 2 + i * 2 * Math.PI / 3;
+      tip.push([cx + Math.cos(a) * r, cy + Math.sin(a) * r * 0.86]);
+      a += Math.PI / 3;
+      dent.push([cx + Math.cos(a) * r * 0.27, cy + Math.sin(a) * r * 0.27]);
     }
-    return '<polygon points="' + pts.join(' ') + '" fill="#e2c271" stroke="#f6e3a8" stroke-width=".55"/>';
+    var side = ['#fbe08a', '#b97d1d', '#8a5a12', '#e8b84a', '#f3cc62', '#a86f18'];
+    var out = '';
+    function face(p, q, c) { return '<path d="M' + cx + ' ' + cy + 'L' + p[0].toFixed(1) + ' ' + p[1].toFixed(1) + 'L' + q[0].toFixed(1) + ' ' + q[1].toFixed(1) + 'z" fill="' + c + '"/>'; }
+    for (i = 0; i < 3; i += 1) out += face(tip[i], dent[i], side[i * 2 + 1]) + face(dent[i], tip[(i + 1) % 3], side[(i * 2 + 2) % 6]);
+    return '<g stroke="#5e3b0a" stroke-width=".15">' + out + '</g>';
   }
 
   /* ------------------------------------------------------------------ *
@@ -263,7 +272,8 @@
     loaded[url] = new Image();
     loaded[url].src = url;
   }
-  function faceOf(key, act) { return M.face(key, act || chapter().act); }
+  // when: bab atau nomor akta; kosong berarti bab yang sedang dimainkan.
+  function faceOf(key, when) { return M.face(key, when || chapter()); }
   // Gambar yang gagal dimuat disembunyikan; cerita tetap terbaca.
   function img(url, cls, lazy) {
     return '<img src="' + esc(url) + '" alt=""' + (cls ? ' class="' + cls + '"' : '') + (lazy ? ' loading="lazy"' : '') + ' decoding="async" draggable="false" onerror="this.style.visibility=\'hidden\'">';
@@ -272,8 +282,8 @@
   // Muat dulu potret dan latar bab ini serta latar bab berikutnya selagi kartu bab dibaca.
   function preloadChapter(ch) {
     preload(M.sceneUrl(sceneOf(ch)));
-    preload(M.faceUrl(faceOf('you', ch.act)));
-    ch.beats.forEach(function (b) { if (D.cast[b.who]) preload(M.faceUrl(faceOf(b.who, ch.act))); });
+    preload(M.faceUrl(faceOf('you', ch)));
+    ch.beats.forEach(function (b) { if (D.cast[b.who]) preload(M.faceUrl(faceOf(b.who, ch))); });
     if (byId[ch.next]) preload(M.sceneUrl(sceneOf(byId[ch.next])));
   }
 
@@ -462,7 +472,7 @@
     if (els.cardRank) els.cardRank.textContent = rp.jabatan;
     if (els.cardPangkat) els.cardPangkat.textContent = rp.pangkat;
     if (els.cardUnit) els.cardUnit.textContent = rp.satker;
-    if (els.cardBadge) { els.cardBadge.innerHTML = badgeSvg(rank); els.cardBadge.title = 'Lambang pangkat (disederhanakan): ' + badgeLabel(rank); }
+    if (els.cardBadge) { els.cardBadge.innerHTML = badgeSvg(rank); els.cardBadge.title = 'Tanda pangkat PDH: ' + badgeLabel(rank); }
     setMeter(els.mIntegrity, els.vIntegrity, state.integrity);
     setMeter(els.mLeadership, els.vLeadership, state.leadership);
     setMeter(els.mThreat, els.vThreat, state.threat);
@@ -494,12 +504,20 @@
     }
     if (els.sceneCaption) els.sceneCaption.textContent = caption || '';
   }
+  // Nama pemain di papan nama seragam.
+  function nameplate(file, who) {
+    var p = M.plate(file);
+    var name = String(who || state.name || '').toUpperCase();
+    if (!p || !name) return '';
+    var size = Math.min(p[2] * 0.126, p[2] * 0.87 / (name.length * 0.7));
+    return '<svg class="uniform-name" viewBox="0 0 640 800" aria-hidden="true"><text x="' + p[0] + '" y="' + (p[1] + size * 0.36).toFixed(1) + '" font-size="' + size.toFixed(1) + '" fill="' + (p[3] ? '#e2ba2c' : '#efeee8') + '">' + esc(name) + '</text></svg>';
+  }
   function setActor(el, who) {
     var file = who ? faceOf(who) : '';
     if (el.dataset.face === file) return;
     el.dataset.face = file;
     el.dataset.who = who || '';
-    el.innerHTML = file ? img(M.faceUrl(file)) : '';
+    el.innerHTML = file ? img(M.faceUrl(file)) + (who === 'you' ? nameplate(file) : '') : '';
     el.classList.remove('is-enter');
     void el.offsetWidth;
     if (file) el.classList.add('is-enter');
@@ -1078,7 +1096,7 @@
       var seen = state.seenCast || [];
       body = '<p class="empty">Tokoh muncul di daftar setelah pertama kali bicara.</p><div class="cast-grid">' + Object.keys(D.cast).filter(function (k) { return seen.indexOf(k) !== -1; }).map(function (k) {
         var c = D.cast[k];
-        return '<article class="cast-item" style="--tone:' + esc(c.tone) + '"><div class="cast-portrait">' + img(M.thumbUrl(faceOf(k)), '', true) + '</div><div><strong>' + esc(c.name) + '</strong><span>' + esc(c.label || c.role) + '</span><p>' + fmt(c.intro) + '</p></div></article>';
+        return '<article class="cast-item" style="--tone:' + esc(c.tone) + '"><div class="cast-portrait">' + img(M.thumbUrl(faceOf(k, chapter().act)), '', true) + '</div><div><strong>' + esc(c.name) + '</strong><span>' + esc(c.label || c.role) + '</span><p>' + fmt(c.intro) + '</p></div></article>';
       }).join('') + '</div>';
     } else if (modalTab === 'glossary') {
       els.modalTitle.textContent = 'Glosarium & Rujukan';
@@ -1364,7 +1382,7 @@
       });
     }
     if (els.titleCast && !els.titleCast.innerHTML) {
-      els.titleCast.innerHTML = ['endah', 'merpati', 'you'].map(function (k) { return '<figure class="is-' + k + '">' + img(M.faceUrl(k)) + '</figure>'; }).join('');
+      els.titleCast.innerHTML = ['endah', 'merpati', 'you'].map(function (k) { return '<figure class="is-' + k + '">' + img(M.faceUrl(k)) + (k === 'you' ? nameplate(k, defaultName()) : '') + '</figure>'; }).join('');
     }
   }
 

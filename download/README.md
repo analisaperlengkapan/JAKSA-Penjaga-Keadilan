@@ -8,8 +8,8 @@ digunakan langsung di GitHub Pages.
 - `JAKSA-Penjaga-Keadilan-v11.0.4.apk`
 - `JAKSA-Penjaga-Keadilan-v11.0.4.apk.sha256`
 
-APK ini masih berisi cerita versi 11. Kode sumber sudah versi 12.2.0 (rombak
-total); jalankan skrip di bawah untuk membuat `JAKSA-Penjaga-Keadilan-v12.2.0.apk`.
+APK ini masih berisi cerita versi 11. Kode sumber sudah versi 12.3.0 (rombak
+total); jalankan skrip di bawah untuk membuat `JAKSA-Penjaga-Keadilan-v12.3.0.apk`.
 
 ## Membuat ulang
 

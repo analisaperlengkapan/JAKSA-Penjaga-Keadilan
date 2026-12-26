@@ -22,9 +22,13 @@ for (const c of D.chapters) {
   use(M.sceneUrl(key), `bab ${c.id}`);
 }
 M.sagaCover.filter(Boolean).forEach((k) => use(M.sceneUrl(k), 'sampul saga'));
-for (const k of ['you', ...Object.keys(D.cast)]) {
-  for (const f of M.ages[k] ? M.ages[k].map((a) => a[1]) : [k]) { use(M.faceUrl(f), `tokoh ${k}`); use(M.thumbUrl(f), `tokoh ${k}`); }
+// Potret mengikuti jabatan dan pakaian di setiap bab; kepala kecil dipakai daftar tokoh dan Pohon Perkara.
+for (const c of D.chapters) {
+  for (const k of new Set(['you', ...c.beats.map((b) => b.who).filter((w) => D.cast[w])])) use(M.faceUrl(M.face(k, c)), `tokoh ${k} di bab ${c.id}`);
+  if (M.face('you', c) === 'you' && !/· Ajun Jaksa Madya ·/.test(c.echelon)) problems.push(`bab ${c.id}: jabatan "${c.echelon}" belum punya potret`);
 }
+use(M.faceUrl('you'), 'layar judul');
+for (const k of Object.keys(D.cast)) for (const f of M.ages[k] ? M.ages[k].map((a) => a[1]) : [k]) { use(M.faceUrl(f), `tokoh ${k}`); use(M.thumbUrl(f), `tokoh ${k}`); }
 for (const [node, k] of Object.entries(M.nodeFace)) {
   if (!D.nodes.some((n) => n.id === node)) problems.push(`simpul "${node}" tidak ada di naskah`);
   if (!D.cast[k]) problems.push(`simpul "${node}" memakai tokoh "${k}" yang tidak ada`);
