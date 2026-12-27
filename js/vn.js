@@ -22,7 +22,13 @@
   var endingById = {};
   D.endings.forEach(function (e) { endingById[e.id] = e; });
   var actMain = {};
-  main.forEach(function (c) { (actMain[c.act] = actMain[c.act] || []).push(c.id); });
+  var sagaCard = {}; // bab yang menampilkan kartu pembuka saga; prolog mendahuluinya
+  var prologs = 0;
+  main.forEach(function (c) {
+    if (c.prolog) { prologs += 1; return; }
+    (actMain[c.act] = actMain[c.act] || []).push(c.id);
+    if (!sagaCard[c.saga]) sagaCard[c.saga] = c.id;
+  });
   var sagaStartIds = {};
   D.sagas.forEach(function (s) { if (s.start) sagaStartIds[s.start] = s.number; });
 
@@ -91,7 +97,7 @@
   function fmt(s) { return esc(s).replace(/\{nama\}/g, esc(state.name)); }
   function plain(s) { return String(s == null ? '' : s).replace(/\{nama\}/g, state.name); }
   function castOf(key) {
-    if (key === 'you') return { name: state.name, initials: initialsOf(state.name), role: rankParts(currentRank()).jabatan, label: 'Jaksa', tone: '#d9b45a', look: 'uniform short', intro: '' };
+    if (key === 'you') return { name: state.name, initials: initialsOf(state.name), role: rankParts(currentRank()).jabatan, label: jenjangOf(chapter()) === D.ladder[0].key ? D.ladder[0].title : 'Jaksa', tone: '#d9b45a', look: 'uniform short', intro: '' };
     return D.cast[key] || { name: 'Narasi', initials: '§', role: 'Berkas Perkara', label: 'Narasi', tone: '#8e8578', look: 'narrator', intro: '' };
   }
   function initialsOf(name) {
@@ -101,7 +107,33 @@
   function chapter() { return byId[state.chapter] || D.chapters[0]; }
   function actOf(ch) { return actByNum[ch.act] || D.acts[0]; }
   function sagaOf(ch) { return sagaByNum[ch.saga] || D.sagas[0]; }
-  function mainNumber(id) { return (mainIdx[id] != null ? mainIdx[id] : 0) + 1; }
+  function mainNumber(id) { return (mainIdx[id] != null ? mainIdx[id] : 0) + 1 - prologs; }
+  function babLabel(ch) { return ch.branch ? 'Cabang' : 'Bab ' + pad(mainNumber(ch.id), 3); }
+  // Letak bab untuk HUD, jeda, catatan, dan tombol Lanjutkan.
+  function whereOf(ch, brief) {
+    if (ch.prolog) return 'Prolog';
+    return 'Saga ' + roman(ch.saga) + (brief ? '' : ' · Akta ' + pad(ch.act)) + ' · ' + babLabel(ch);
+  }
+  // Cerita yang belum dibuka tidak boleh bocor: istilah, jabatan, dan akta hanya tampil setelah babnya tercapai.
+  function storyPos(id) {
+    var ch = byId[id];
+    var hop = 0;
+    while (ch && ch.branch && hop < 9) { ch = byId[ch.after]; hop += 1; }
+    return ch && mainIdx[ch.id] != null ? mainIdx[ch.id] : -1;
+  }
+  function furthestPos() {
+    var from = sagaByNum[state.startSaga];
+    var before = from && from.number > 1 ? storyPos(from.start) - 1 : -1;
+    return state.visited.reduce(function (top, id) { return Math.max(top, storyPos(id)); }, before);
+  }
+  function reached(id, top) {
+    if (state.visited.indexOf(id) !== -1) return true;
+    var pos = storyPos(id);
+    return byId[id] && byId[id].branch ? pos < top : pos <= top;
+  }
+  function finishedOnce(meta) {
+    return meta.endings.some(function (id) { return endingById[id] && endingById[id].kind === 'final'; });
+  }
   function currentRank() { var ch = chapter(); return ch.echelon || actOf(ch).rank; }
   // Tangga jenjang jabatan: bab boleh menimpa jenjang aktanya (mis. menjabat Plt. sementara).
   var ladder = D.ladder || [];
@@ -220,7 +252,7 @@
         '<path d="M9 2h22l2.6 52H6.4z" fill="#0c0b0a" stroke="#f0b51f" stroke-width="2"/>' +
         '<path d="M7.6 27.5h24.8" stroke="#f0b51f" stroke-width="1.6"/>' + logo(20, 15.5, 7) +
         '<text x="20" y="38.5" text-anchor="middle" font-family="Arial Narrow, Arial, sans-serif" font-weight="700" font-size="9" textLength="19" lengthAdjust="spacingAndGlyphs" fill="#f0b51f">PPPJ</text>' +
-        '<text x="20" y="49.5" text-anchor="middle" font-family="Arial Narrow, Arial, sans-serif" font-weight="700" font-size="9" fill="#f0b51f">I</text></svg>';
+        '<text x="20" y="49.5" text-anchor="middle" font-family="Arial Narrow, Arial, sans-serif" font-weight="700" font-size="9" fill="#f0b51f">VIII</text></svg>';
     }
     if (s.bars) for (i = 0, n = s.bars; i < n; i += 1) body += '<rect x="12" y="' + (29 - (n - 1) * 3.6 + i * 7.2) + '" width="16" height="4.4" rx=".8" fill="#e9bd22" stroke="#fbe38a" stroke-width=".4"/>';
     if (s.flowers) for (i = 0, n = s.flowers; i < n; i += 1) body += flower(20, (n > 2 ? 30.6 : 31) - (n - 1) * 4.7 + i * 9.4, n > 2 ? 4 : 4.7);
@@ -292,13 +324,13 @@
    * ------------------------------------------------------------------ */
   var els = {};
   [
-    'screen-title', 'screen-game', 'screen-end', 'title-lede', 'title-meta', 'title-stats', 'btn-start', 'btn-resume', 'btn-sagas', 'btn-endings',
+    'screen-title', 'screen-game', 'screen-end', 'title-lede', 'title-stats', 'btn-start', 'btn-resume', 'btn-sagas', 'btn-endings',
     'saga-tree', 'hud-kicker', 'hud-title', 'hud-progress', 'play', 'stage', 'scene-art', 'portrait', 'portrait-you', 'title-cast', 'nameplate', 'speaker-intro',
     'dialogue', 'continue-hint', 'choice', 'outcome', 'chapter', 'card-name', 'card-rank', 'card-badge', 'card-unit', 'card-pangkat',
     'm-integrity', 'm-leadership', 'm-threat', 'v-integrity', 'v-leadership', 'v-threat', 'v-score', 'v-clues', 'v-threads', 'side-tools',
     'btn-save', 'btn-exit', 'btn-auto', 'btn-sound', 'pause-sound', 'pause', 'pause-card', 'pause-title', 'pause-copy', 'pause-exit', 'pause-resume',
     'pause-where', 'speed-group', 'modal', 'modal-title', 'modal-tabs', 'modal-body', 'modal-close', 'sheet', 'sheet-title', 'sheet-body', 'sheet-close',
-    'name-modal', 'name-form', 'name-input', 'name-cancel', 'name-saga', 'toast', 'scene-caption'
+    'name-modal', 'name-form', 'name-input', 'name-cancel', 'name-saga', 'name-title', 'toast', 'scene-caption'
   ].forEach(function (id) { els[id.replace(/-([a-z])/g, function (_, c) { return c.toUpperCase(); })] = $(id); });
 
   function showScreen(id) {
@@ -448,23 +480,22 @@
   function updateHud() {
     var ch = chapter();
     var act = actOf(ch);
-    var saga = sagaOf(ch);
     var epilogue = state.phase === 'epilogue';
     document.body.dataset.phase = state.phase || '';
     if (els.hudKicker) {
       els.hudKicker.textContent = epilogue ? 'Epilog' :
-        'Saga ' + roman(saga.number) + ' · Akta ' + pad(act.number) + ' · ' + (ch.branch ? 'Cabang' : 'Bab ' + pad(mainNumber(ch.id), 3));
+        whereOf(ch);
     }
     if (els.hudTitle) els.hudTitle.textContent = epilogue ? (endingById[state.pendingEnding] || {}).name || 'Epilog' : ch.title;
     if (els.hudProgress) {
-      var ids = actMain[act.number] || [];
+      var ids = ch.prolog ? [ch.id] : actMain[act.number] || [];
       var curMain = ch.branch ? ch.after : ch.id;
       var pos = ids.indexOf(curMain);
       els.hudProgress.innerHTML = ids.map(function (id, i) {
         var cls = epilogue || i < pos ? 'is-done' : i === pos ? 'is-current' : '';
         return '<i class="' + cls + '"></i>';
       }).join('');
-      els.hudProgress.title = 'Akta ' + act.number + ': ' + act.title + ' — bab ' + (pos + 1) + ' dari ' + ids.length;
+      els.hudProgress.title = ch.prolog ? 'Prolog' : 'Akta ' + act.number + ': ' + act.title + ' — bab ' + (pos + 1) + ' dari ' + ids.length;
     }
     var rank = currentRank();
     var rp = rankParts(rank);
@@ -481,6 +512,8 @@
     if (els.vClues) els.vClues.textContent = cluesOwned().length;
     if (els.vThreads) els.vThreads.textContent = visibleLinks().length;
   }
+  // Jumlah keseluruhan baru dibuka setelah pemain menamatkan cerita sampai akhir final.
+  function ofTotal(n, total, meta) { return finishedOnce(meta) ? n + ' / ' + total : String(n); }
   function roman(n) { return ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'][n] || String(n); }
 
   function setScene(key, caption, time) {
@@ -574,7 +607,7 @@
     els.chapter.hidden = false;
     els.play.scrollTop = 0;
     var firstOfAct = !ch.branch && actMain[act.number] && actMain[act.number][0] === ch.id;
-    var firstOfSaga = sagaStartIds[ch.id] != null;
+    var firstOfSaga = sagaCard[saga.number] === ch.id;
     var rank = currentRank();
     var step = ladderStep(jenjangOf(ch));
     els.chapter.innerHTML =
@@ -582,19 +615,19 @@
         '<figure class="dossier-photo">' + img(M.sceneUrl(sceneOf(ch))) + '<figcaption>' + fmt(ch.place) + '<span>' + fmt(ch.time) + '</span></figcaption></figure>' +
         '<div class="dossier-body">' +
         '<header class="dossier-head">' +
-          '<p class="dossier-kicker">Saga ' + roman(saga.number) + ' · ' + esc(saga.title) + '</p>' +
-          '<p class="dossier-no">' + (ch.branch ? 'Cabang · setelah Bab ' + pad(mainNumber(ch.after), 3) : 'Berkas No. ' + pad(ch.id, 4) + ' · Bab ' + pad(mainNumber(ch.id), 3) + ' dari ' + pad(main.length, 3)) + '</p>' +
+          '<p class="dossier-kicker">' + (ch.prolog ? 'Prolog' : 'Saga ' + roman(saga.number) + ' · ' + esc(saga.title)) + '</p>' +
+          '<p class="dossier-no">' + (ch.branch ? 'Cabang · setelah Bab ' + pad(mainNumber(ch.after), 3) : 'Berkas No. ' + pad(ch.id, 4) + (ch.prolog ? '' : ' · ' + babLabel(ch))) + '</p>' +
         '</header>' +
         (firstOfSaga ? '<p class="dossier-saga-blurb">' + esc(saga.blurb) + '</p>' : '') +
-        (firstOfAct || firstOfSaga ? '<p class="dossier-act">Akta ' + pad(act.number) + ' — ' + esc(act.title) + (act.motif ? '<small>' + esc(act.motif) + '</small>' : '') + '</p>' : '<p class="dossier-act is-quiet">Akta ' + pad(act.number) + ' — ' + esc(act.title) + '</p>') +
-        (ch.branch ? '<p class="dossier-stamp is-branch">Cabang</p>' : '<p class="dossier-stamp">' + esc(saga.difficulty || act.difficulty || '') + '</p>') +
+        (ch.prolog ? '<p class="dossier-act">' + esc(ch.prolog) + '</p>' : firstOfAct || firstOfSaga ? '<p class="dossier-act">Akta ' + pad(act.number) + ' — ' + esc(act.title) + (act.motif ? '<small>' + esc(act.motif) + '</small>' : '') + '</p>' : '<p class="dossier-act is-quiet">Akta ' + pad(act.number) + ' — ' + esc(act.title) + '</p>') +
+        (ch.branch ? '<p class="dossier-stamp is-branch">Cabang</p>' : '<p class="dossier-stamp">' + esc(ch.prolog ? 'Prolog' : saga.difficulty || act.difficulty || '') + '</p>') +
         '<h2>' + fmt(ch.title) + '</h2>' +
         '<dl class="dossier-meta">' +
+          (!ch.branch && firstOfAct && act.promote ? '<div><dt>Surat keputusan</dt><dd>' + esc(act.promote) + '</dd></div>' : '') +
           '<div><dt>Jabatan</dt><dd class="with-badge"><i class="mini-badge">' + badgeSvg(rank) + '</i>' + esc(rank) + '</dd></div>' +
           '<div><dt>Fokus hukum</dt><dd>' + fmt(ch.focus) + '</dd></div>' +
           (ch.puzzle ? '<div class="is-puzzle"><dt>Teka-teki</dt><dd>' + fmt(ch.puzzle) + '</dd></div>' : '') +
           (step && (firstOfAct || ch.jenjang) ? '<div class="is-duty"><dt>Tugas jabatan</dt><dd><strong>' + esc(step.title) + '</strong> — ' + esc(step.duty) + (step.basis ? '<small>Dasar: ' + esc(step.basis) + '</small>' : '') + '</dd></div>' : '') +
-          (!ch.branch && firstOfAct && act.promote ? '<div><dt>Mutasi &amp; kenaikan</dt><dd>' + esc(act.promote) + '</dd></div>' : '') +
         '</dl>' +
         (ch.branch ? '<p class="dossier-note">Cabang bisa kembali ke alur utama, bercabang lagi, atau berakhir lebih cepat.</p>' : '') +
         '<div class="dossier-go"><button class="btn btn-gold" id="btn-begin" type="button">Buka ' + (ch.branch ? 'Cabang' : 'Berkas') + '</button></div>' +
@@ -838,8 +871,8 @@
     else {
       var target = byId[exit.next];
       if (!target) label = 'Lanjut';
-      else if (target.saga !== ch.saga) label = 'Masuk Saga ' + roman(target.saga);
-      else if (target.branch) label = 'Masuk Cabang · ' + plain(target.title);
+      else if (target.saga !== ch.saga || (ch.prolog && !target.prolog)) label = 'Masuk Saga ' + roman(target.saga);
+      else if (target.branch) label = 'Masuk Cabang';
       else if (ch.branch) label = 'Kembali ke Alur Utama · Bab ' + pad(mainNumber(target.id), 3);
       else label = 'Lanjut ke Bab ' + pad(mainNumber(target.id), 3);
     }
@@ -966,10 +999,10 @@
           '<span>Integritas<strong>' + state.integrity + '</strong></span>' +
           '<span>Kepemimpinan<strong>' + state.leadership + '</strong></span>' +
           '<span>Ancaman<strong>' + state.threat + '</strong></span>' +
-          '<span>Bukti<strong>' + cluesOwned().length + ' / ' + Object.keys(D.clues || {}).length + '</strong></span>' +
+          '<span>Bukti<strong>' + ofTotal(cluesOwned().length, Object.keys(D.clues || {}).length, meta) + '</strong></span>' +
           (tally.seen ? '<span>Teka-teki<strong>' + tally.solved + ' / ' + tally.seen + (tally.clean ? ' · ' + tally.clean + ' tanpa petunjuk' : '') + '</strong></span>' : '') +
-          '<span>Berkas dibuka<strong>' + totalVisited + ' / ' + D.chapters.length + '</strong></span>' +
-          '<span>Koleksi akhir<strong>' + meta.endings.length + ' / ' + D.endings.length + '</strong></span>' +
+          '<span>Berkas dibuka<strong>' + ofTotal(totalVisited, D.chapters.length, meta) + '</strong></span>' +
+          '<span>Akhir ditemukan<strong>' + ofTotal(meta.endings.length, D.endings.length, meta) + '</strong></span>' +
         '</div>' +
         '<p class="end-closing">' + fmt(D.closing) + '</p>' +
         '<div class="end-actions">' +
@@ -1031,65 +1064,64 @@
       els.modalTitle.textContent = 'Berkas Perkara';
       var notes = D.chapters.filter(function (c) { return state.notes.indexOf(c.id) !== -1; });
       body = notes.length ? notes.slice().reverse().map(function (c) {
-        return '<article class="note"><p class="note-label">Saga ' + roman(c.saga) + ' · Akta ' + pad(c.act) + ' · ' + (c.branch ? 'Cabang' : 'Bab ' + pad(mainNumber(c.id), 3)) + ' · ' + fmt(c.title) + '</p>' +
+        return '<article class="note"><p class="note-label">' + whereOf(c) + ' · ' + fmt(c.title) + '</p>' +
           '<h3>' + fmt(c.focus) + '</h3><p>' + fmt(c.caseNote) + '</p>' + (c.puzzle ? '<p class="note-puzzle">Teka-teki: ' + fmt(c.puzzle) + '</p>' : '') + '</article>';
       }).join('') : '<p class="empty">Belum ada catatan. Ambil satu keputusan untuk membuka catatan hukum bab itu.</p>';
     } else if (modalTab === 'clues') {
       els.modalTitle.textContent = 'Papan Bukti';
       var owned = cluesOwned();
-      var all = Object.keys(D.clues || {});
-      body = '<p class="empty">Bukti terkumpul: <strong>' + owned.length + '</strong> dari ' + all.length + '. Bukti membuka opsi khusus di bab berikutnya.</p>';
+      body = '<p class="empty">' + (owned.length ? 'Bukti terkumpul: <strong>' + owned.length + '</strong>. Bukti yang tepat membuka pilihan khusus di bab berikutnya.' : 'Papan ini masih kosong. Bukti menempel di sini setiap kali keputusanmu menemukannya.') + '</p>';
       D.sagas.forEach(function (s) {
-        var ids = all.filter(function (id) { return D.clues[id].saga === s.number; });
-        if (!ids.length) return;
+        if (s.number > chapter().saga) return;
+        var ids = Object.keys(D.clues || {}).filter(function (id) { return D.clues[id].saga === s.number; });
         var has = ids.filter(function (id) { return owned.indexOf(id) !== -1; });
-        if (!has.length && s.number > chapter().saga) return;
-        body += '<h3 class="group-title">Saga ' + roman(s.number) + ' · ' + esc(s.title) + ' <small>' + has.length + '/' + ids.length + '</small></h3><div class="clue-grid">' +
-          ids.map(function (id) {
-            var got = owned.indexOf(id) !== -1;
-            return '<article class="clue' + (got ? '' : ' is-missing') + '">' + (got ? img(M.clueUrl(M.clue(id)), '', true) : '<i aria-hidden="true">?</i>') + '<strong>' + (got ? esc(D.clues[id].name) : 'Belum ditemukan') + '</strong><p>' + (got ? fmt(D.clues[id].desc) : '—') + '</p></article>';
-          }).join('') + '</div>';
+        // Yang terlewat hanya disebut untuk saga yang sudah selesai.
+        var missed = s.number < chapter().saga ? ids.length - has.length : 0;
+        if (!has.length && !missed) return;
+        body += '<h3 class="group-title">Saga ' + roman(s.number) + ' · ' + esc(s.title) + (missed ? ' <small>' + missed + ' terlewat</small>' : '') + '</h3>' +
+          (has.length ? '<div class="clue-grid">' + has.map(function (id) {
+            return '<article class="clue">' + img(M.clueUrl(M.clue(id)), '', true) + '<strong>' + esc(D.clues[id].name) + '</strong><p>' + fmt(D.clues[id].desc) + '</p></article>';
+          }).join('') + '</div>' : '');
       });
     } else if (modalTab === 'tree') {
-      els.modalTitle.textContent = 'Pohon Perkara — dari akar ke kanopi';
+      els.modalTitle.textContent = 'Pohon Perkara';
       body = treeSvg();
     } else if (modalTab === 'career') {
       els.modalTitle.textContent = 'Jenjang Karier';
-      var curAct = chapter().act;
       var curKey = jenjangOf(chapter());
-      var curIdx = ladderIdx[curKey] != null ? ladderIdx[curKey] : -1;
-      var visitedActs = {};
-      var heldKeys = {};
-      var heldWhere = {};
-      state.visited.forEach(function (id) {
-        var vc = byId[id];
-        if (!vc) return;
-        visitedActs[vc.act] = true;
-        var hk = jenjangOf(vc);
-        heldKeys[hk] = true;
-        var place = rankParts(vc.echelon || actOf(vc).rank).satker;
-        if (!heldWhere[hk]) heldWhere[hk] = [];
-        if (place && heldWhere[hk].indexOf(place) === -1) heldWhere[hk].push(place);
+      var topIdx = ladderIdx[curKey] != null ? ladderIdx[curKey] : -1;
+      var held = {};
+      // Bab yang sudah dibuka menurut urutan cerita, termasuk bab yang kartunya sedang tampil.
+      var opened = D.chapters.filter(function (c) { return c.id === chapter().id || state.visited.indexOf(c.id) !== -1; });
+      opened.forEach(function (c) {
+        var k = jenjangOf(c);
+        var place = rankParts(c.echelon || actOf(c).rank).satker;
+        if (!held[k]) held[k] = [];
+        if (place && held[k].indexOf(place) === -1) held[k].push(place);
+        if (ladderIdx[k] != null && ladderIdx[k] > topIdx) topIdx = ladderIdx[k];
       });
-      // Jenjang tertinggi yang pernah dijabat menentukan batas "sudah dilalui".
-      var topIdx = curIdx;
-      Object.keys(heldKeys).forEach(function (k) { if (ladderIdx[k] != null && ladderIdx[k] > topIdx) topIdx = ladderIdx[k]; });
-      if (ladder.length) {
-        body = '<p class="career-intro">' + ladder.length + ' anak tangga, dari calon jaksa sampai Jaksa Agung. Hampir setiap kenaikan datang bersama surat pindah ke satuan kerja lain, dan setiap jenjang membawa wewenang yang diuji keputusan di bab-babnya.</p>' +
-          '<ol class="ladder">' + ladder.map(function (l, i) {
-            var cls = l.key === curKey ? 'is-current' : heldKeys[l.key] ? 'is-done' : i < topIdx ? 'is-passed' : 'is-future';
-            var status = l.key === curKey ? 'Sedang dijabat' : heldKeys[l.key] ? 'Pernah dijabat' : i < topIdx ? 'Sudah dilalui' : 'Belum';
-            return '<li class="' + cls + '"><span class="ladder-no">' + pad(i + 1) + '</span><details' + (l.key === curKey ? ' open' : '') + '><summary><strong>' + esc(l.title) + '</strong><small>' + (heldWhere[l.key] && heldWhere[l.key].length ? 'Dijabat di ' + esc(heldWhere[l.key].join(', ')) : esc(l.level)) + (l.pangkat ? ' · ' + esc(l.pangkat) : '') + '</small><em>' + status + '</em></summary>' +
-              '<p>' + esc(l.duty) + '</p>' + (l.basis ? '<p class="ladder-basis">Dasar: ' + esc(l.basis) + '</p>' : '') + '</details></li>';
-          }).join('') + '</ol><h3 class="group-title">Lini masa akta</h3>';
-      }
+      body = '<p class="career-intro">Hanya jabatan yang sudah kamu jalani yang tercatat di sini. Kenaikan hampir selalu datang bersama surat pindah, dan setiap jabatan membawa wewenang yang diuji keputusan di bab-babnya.</p>' +
+        '<ol class="ladder">' + ladder.slice(0, topIdx + 1).map(function (l, i) {
+          var cls = l.key === curKey ? 'is-current' : held[l.key] ? 'is-done' : 'is-passed';
+          var status = l.key === curKey ? 'Sedang dijabat' : held[l.key] ? 'Pernah dijabat' : 'Sudah dilalui';
+          return '<li class="' + cls + '"><span class="ladder-no">' + pad(i + 1) + '</span><details' + (l.key === curKey ? ' open' : '') + '><summary><strong>' + esc(l.title) + '</strong><small>' + (held[l.key] && held[l.key].length ? 'Dijabat di ' + esc(held[l.key].join(', ')) : esc(l.level)) + (l.pangkat ? ' · ' + esc(l.pangkat) : '') + '</small><em>' + status + '</em></summary>' +
+            '<p>' + esc(l.duty) + '</p>' + (l.basis ? '<p class="ladder-basis">Dasar: ' + esc(l.basis) + '</p>' : '') + '</details></li>';
+        }).join('') +
+        (topIdx + 1 < ladder.length ? '<li class="is-future"><span class="ladder-no">?</span><div class="ladder-next"><strong>Jabatan berikutnya</strong><small>Belum ada surat keputusan. Kamu akan tahu ketika amplopnya tiba.</small></div></li>' : '') +
+        '</ol><h3 class="group-title">Lini masa</h3>';
       var lastRank = '';
-      body += '<ol class="career">' + D.acts.map(function (a) {
-        var stateCls = a.number === curAct ? 'is-current' : visitedActs[a.number] ? 'is-done' : a.number < curAct ? 'is-skipped' : 'is-future';
-        var showRank = a.rank !== lastRank;
-        lastRank = a.rank;
-        return '<li class="' + stateCls + '"><i class="mini-badge">' + badgeSvg(a.rank) + '</i><div><small>Saga ' + roman(a.saga) + ' · Akta ' + pad(a.number) + ' · ' + esc(a.title) + '</small>' +
-          '<strong>' + (showRank ? esc(a.rank) : '<span class="muted">' + esc(rankParts(a.rank).jabatan) + ' (lanjutan)</span>') + '</strong></div></li>';
+      var lastAct = '';
+      body += '<ol class="career">' + opened.map(function (c) {
+        var rank = c.echelon || actOf(c).rank;
+        var where = c.prolog ? 'Prolog' : 'Saga ' + roman(c.saga) + ' · Akta ' + pad(c.act) + ' · ' + esc(actOf(c).title);
+        if (where === lastAct && (rank === lastRank || c.branch)) return null;
+        var row = { act: c.act, rank: rank, where: where, same: rank === lastRank };
+        lastRank = rank;
+        lastAct = where;
+        return row;
+      }).filter(Boolean).map(function (row, i, rows) {
+        return '<li class="' + (i === rows.length - 1 ? 'is-current' : 'is-done') + '"><i class="mini-badge">' + badgeSvg(row.rank) + '</i><div><small>' + row.where + '</small>' +
+          '<strong>' + (row.same ? '<span class="muted">' + esc(rankParts(row.rank).jabatan) + ' (lanjutan)</span>' : esc(row.rank)) + '</strong></div></li>';
       }).join('') + '</ol>';
     } else if (modalTab === 'cast') {
       els.modalTitle.textContent = 'Tokoh';
@@ -1100,9 +1132,13 @@
       }).join('') + '</div>';
     } else if (modalTab === 'glossary') {
       els.modalTitle.textContent = 'Glosarium & Rujukan';
-      body = D.glossary.map(function (g) { return '<div class="gloss"><strong>' + esc(g.term) + '</strong><p>' + esc(g.def) + '</p></div>'; }).join('') +
-        '<h3 class="group-title">Rujukan hukum</h3>' +
-        (D.references || []).map(function (r) { return '<div class="gloss"><strong>' + esc(r.source) + ' · <em>' + esc(r.title) + '</em></strong><p>' + esc(r.note) + '</p></div>'; }).join('');
+      var top = furthestPos();
+      var open = function (g) { return g.from == null || reached(g.from, top); };
+      var terms = D.glossary.filter(open);
+      var refs = (D.references || []).filter(open);
+      body = '<p class="empty">Istilah dan peraturan tercatat di sini setelah dipakai di cerita.</p>' +
+        terms.map(function (g) { return '<div class="gloss"><strong>' + esc(g.term) + '</strong><p>' + esc(g.def) + '</p></div>'; }).join('') +
+        (refs.length ? '<h3 class="group-title">Rujukan hukum</h3>' + refs.map(function (r) { return '<div class="gloss"><strong>' + esc(r.source) + ' · <em>' + esc(r.title) + '</em></strong><p>' + esc(r.note) + '</p></div>'; }).join('') : '');
     } else {
       els.modalTitle.textContent = 'Riwayat';
       body = state.log.length ? state.log.map(function (it) {
@@ -1118,7 +1154,7 @@
     if (modalTab === 'log') els.modalBody.scrollTop = els.modalBody.scrollHeight;
     else els.modalBody.scrollTop = 0;
   }
-  var TIER_NAMES = ['', 'Akar Serabut · lokal', 'Akar Tunggang · kabupaten', 'Batang · provinsi', 'Dahan · nasional', 'Mahkota · puncak negeri', 'Kanopi · lintas negara', 'Benih · dewan dunia'];
+  var TIER_NAMES = ['', 'Tingkat lokal', 'Tingkat kabupaten', 'Tingkat provinsi', 'Tingkat nasional', 'Puncak negeri', 'Lintas negara', 'Meja paling atas'];
   function markOf(name) {
     var w = String(name).replace(/[^A-Za-z0-9 -]/g, '').split(/[ -]+/).filter(function (x) { return x && x !== 'PT' && x !== 'CV'; });
     return ((w[0] || '?').charAt(0) + (w[1] || '').charAt(0)).toUpperCase();
@@ -1159,7 +1195,11 @@
       (rows.length ? '<ul>' + rows.join('') + '</ul>' : '<p>Belum ada hubungan yang terbukti dengan pelaku lain.</p>');
   }
   function treeSvg() {
-    var nodes = (D.nodes || []).filter(function (n) { return check(n.if); });
+    // Pelaku yang tingkatnya di atas perjalananmu dikumpulkan di satu baris tanpa menyebut letaknya.
+    var known = chapter().saga;
+    var nodes = (D.nodes || []).filter(function (n) { return check(n.if); }).map(function (n) {
+      return { id: n.id, name: n.name, role: n.role, tier: Math.min(n.tier, known + 1) };
+    });
     if (!nodes.length) return '<p class="empty">Belum ada pelaku yang tercatat. Pohon tumbuh setiap kali kamu membuktikan siapa berbuat apa.</p>';
     var links = visibleLinks();
     var maxTier = 1;
@@ -1181,7 +1221,8 @@
         });
         return { n: n, w: cnt ? sum / cnt : W / 2, i: i };
       }).sort(function (x, y) { return x.w - y.w || x.i - y.i; });
-      var lines = Math.max(1, Math.ceil(row.length / PER));
+      if (!row.length) continue;
+      var lines = Math.ceil(row.length / PER);
       tiers.push({ t: t, lines: lines });
       /* Bagikan bergiliran supaya setiap baris tetap mengikuti letak rekannya. */
       var buckets = [];
@@ -1196,10 +1237,12 @@
       var tr = tiers[k];
       tr.y = y0;
       s += '<rect x="0" y="' + y0 + '" width="' + W + '" height="' + (HEAD + tr.lines * LINE) + '" class="tier-band' + (tr.t % 2 ? ' is-odd' : '') + '"/>' +
-        '<text x="16" y="' + (y0 + 25) + '" class="tier-label">' + esc(TIER_NAMES[tr.t] || ('Tingkat ' + tr.t)) + '</text>';
+        '<text x="16" y="' + (y0 + 25) + '" class="tier-label">' + esc(tr.t > known ? 'Belum diketahui letaknya' : TIER_NAMES[tr.t]) + '</text>';
       y0 += HEAD + tr.lines * LINE;
     }
-    nodes.forEach(function (n) { var q = pos[n.id]; q.y = tiers[n.tier - 1].y + HEAD + q.line * LINE + 34; });
+    var rowOf = {};
+    tiers.forEach(function (tr) { rowOf[tr.t] = tr; });
+    nodes.forEach(function (n) { var q = pos[n.id]; q.y = rowOf[n.tier].y + HEAD + q.line * LINE + 34; });
     links.forEach(function (l) {
       var a = pos[l.from];
       var b = pos[l.to];
@@ -1228,31 +1271,36 @@
   /* ------------------------------------------------------------------ *
    * Lembar layar judul: pilih saga & koleksi akhir
    * ------------------------------------------------------------------ */
+  function openSagas(meta) { return D.sagas.filter(function (s) { return meta.sagas.indexOf(s.number) !== -1; }); }
   function openSheet(kind) {
     var meta = loadMeta();
     if (kind === 'sagas') {
       els.sheetTitle.textContent = 'Pilih Saga';
-      els.sheetBody.innerHTML = '<p class="empty">Saga terbuka setelah kamu mencapainya sekali. Memulai dari saga tertentu memakai keadaan awal kanonik saga itu dan menimpa simpanan yang sedang berjalan.</p>' +
-        '<ol class="saga-list">' + D.sagas.map(function (s) {
-          var open = meta.sagas.indexOf(s.number) !== -1;
-          return '<li class="' + (open ? 'is-open' : 'is-locked') + '">' + img(M.sceneUrl(M.sagaCover[s.number]), 'cover', true) + '<div><small>Saga ' + roman(s.number) + ' · Akta ' + esc(s.acts) + ' · ' + esc(s.difficulty) + '</small><strong>' + esc(s.title) + '</strong><p>' + esc(s.blurb) + '</p></div>' +
-            (open ? '<button class="btn btn-gold" type="button" data-saga="' + s.number + '">Mulai</button>' : '<span class="lock">Terkunci</span>') + '</li>';
-        }).join('') + '</ol>';
+      els.sheetBody.innerHTML = '<p class="empty">Saga berikutnya terbuka setelah ceritamu sampai di sana. Memulai dari saga tertentu memakai keadaan awal baku saga itu dan menimpa simpanan yang sedang berjalan.</p>' +
+        '<ol class="saga-list">' + openSagas(meta).map(function (s) {
+          return '<li class="is-open">' + img(M.sceneUrl(M.sagaCover[s.number]), 'cover', true) + '<div><small>Saga ' + roman(s.number) + ' · ' + esc(s.difficulty) + '</small><strong>' + esc(s.title) + '</strong><p>' + esc(s.blurb) + '</p></div>' +
+            '<button class="btn btn-gold" type="button" data-saga="' + s.number + '">Mulai</button></li>';
+        }).join('') +
+        (openSagas(meta).length < D.sagas.length ? '<li class="is-locked"><span class="cover" aria-hidden="true">?</span><div><strong>Belum terungkap</strong><p>Kelanjutannya bergantung pada keputusanmu.</p></div></li>' : '') + '</ol>';
       Array.prototype.forEach.call(els.sheetBody.querySelectorAll('[data-saga]'), function (b) {
         b.onclick = function () { closeSheet(); askName(parseInt(b.dataset.saga, 10)); };
       });
     } else {
       els.sheetTitle.textContent = 'Koleksi Akhir';
+      var all = finishedOnce(meta);
       var groups = [['final', 'Akhir Final'], ['saga', 'Akhir Saga'], ['early', 'Tamat Lebih Cepat']];
-      els.sheetBody.innerHTML = '<p class="empty">Terbuka <strong>' + meta.endings.length + '</strong> dari ' + D.endings.length + ' akhir. Ketepatan terbaik: ' + (meta.best || 0) + '%.</p>' +
+      var found = D.endings.filter(function (e) { return meta.endings.indexOf(e.id) !== -1; });
+      els.sheetBody.innerHTML = '<p class="empty">' + (found.length ? 'Ditemukan: <strong>' + ofTotal(found.length, D.endings.length, meta) + '</strong> akhir. Ketepatan terbaik: ' + (meta.best || 0) + '%.' : 'Belum ada akhir yang kamu temukan. Setiap keputusan bisa menjadi yang terakhir.') + '</p>' +
         groups.map(function (g) {
-          var list = D.endings.filter(function (e) { return e.kind === g[0]; });
-          return '<h3 class="group-title">' + g[1] + ' <small>' + list.filter(function (e) { return meta.endings.indexOf(e.id) !== -1; }).length + '/' + list.length + '</small></h3><div class="ending-grid">' +
+          var list = found.filter(function (e) { return e.kind === g[0]; });
+          if (!list.length) return '';
+          var total = D.endings.filter(function (e) { return e.kind === g[0]; }).length;
+          return '<h3 class="group-title">' + g[1] + ' <small>' + (all ? list.length + '/' + total : list.length) + '</small></h3><div class="ending-grid">' +
             list.map(function (e) {
-              var got = meta.endings.indexOf(e.id) !== -1;
-              return '<article class="ending-tile' + (got ? '' : ' is-locked') + '"><small>' + (e.saga ? 'Saga ' + roman(e.saga) : '') + '</small><strong>' + (got ? esc(e.name) : '???') + '</strong><p>' + (got ? esc(plain(e.desc)) : 'Belum ditemukan.') + '</p></article>';
+              return '<article class="ending-tile"><small>' + (e.saga ? 'Saga ' + roman(e.saga) : '') + '</small><strong>' + esc(e.name) + '</strong><p>' + esc(plain(e.desc)) + '</p></article>';
             }).join('') + '</div>';
-        }).join('');
+        }).join('') +
+        (found.length && found.length < D.endings.length ? '<p class="empty">Masih ada akhir lain di balik pilihan yang belum pernah kamu ambil.</p>' : '');
     }
     els.sheet.hidden = false;
     try { els.sheetClose.focus(); } catch (e) { /* abaikan */ }
@@ -1272,7 +1320,10 @@
     pendingNewSaga = sagaNum || 1;
     els.nameInput.value = defaultName();
     var s = sagaByNum[pendingNewSaga];
-    if (els.nameSaga) els.nameSaga.textContent = 'Mulai dari Saga ' + roman(pendingNewSaga) + ' · ' + (s ? s.title : '');
+    var opening = byId[s && s.start];
+    var prolog = opening && opening.prolog;
+    if (els.nameSaga) els.nameSaga.textContent = prolog ? 'Prolog · ' + prolog : 'Mulai dari Saga ' + roman(pendingNewSaga) + ' · ' + (s ? s.title : '');
+    if (els.nameTitle) els.nameTitle.textContent = prolog ? 'Siapa namamu, calon jaksa?' : 'Siapa namamu, jaksa?';
     els.nameModal.hidden = false;
     try { els.nameInput.focus(); els.nameInput.select(); } catch (e) { /* abaikan */ }
   }
@@ -1322,7 +1373,7 @@
     var ch = chapter();
     els.pauseTitle.textContent = stored ? 'Progresmu aman' : 'Penyimpanan diblokir';
     els.pauseCopy.textContent = stored ? 'Progres tersimpan otomatis di profil aktif pada perangkat ini.' : 'Browser memblokir penyimpanan lokal. Jangan tutup tab sebelum menyelesaikan bab.';
-    if (els.pauseWhere) els.pauseWhere.textContent = state.phase === 'epilogue' ? 'Epilog' : 'Saga ' + roman(ch.saga) + ' · Akta ' + pad(ch.act) + ' · ' + (ch.branch ? 'Cabang' : 'Bab ' + pad(mainNumber(ch.id), 3)) + ' — ' + plain(ch.title);
+    if (els.pauseWhere) els.pauseWhere.textContent = state.phase === 'epilogue' ? 'Epilog' : whereOf(ch) + ' — ' + plain(ch.title);
     els.pauseExit.textContent = stored ? 'Simpan & Keluar ke Judul' : 'Keluar tanpa Simpan';
     renderSpeed();
     els.pause.hidden = false;
@@ -1354,35 +1405,46 @@
    * ------------------------------------------------------------------ */
   function setupTitle() {
     var meta = loadMeta();
-    if (els.titleLede) els.titleLede.textContent = D.intro;
-    var st = D.stats || {};
-    if (els.titleStats) {
-      els.titleStats.innerHTML =
-        '<span><strong>' + st.sagas + '</strong> saga</span><span><strong>' + st.acts + '</strong> akta</span>' +
-        '<span><strong>' + st.main + '</strong> bab utama</span><span><strong>' + st.branches + '</strong> cabang</span>' +
-        '<span><strong>' + st.decisions + '</strong> keputusan</span><span><strong>' + st.endings + '</strong> akhir</span>';
-    }
     var saved = loadSave();
-    if (saved) {
-      var sc = byId[saved.chapter];
+    var sc = saved && byId[saved.chapter];
+    if (els.titleLede) els.titleLede.textContent = sc && !sc.prolog ? D.tagline : D.intro;
+    if (els.titleStats) {
+      els.titleStats.hidden = !meta.runs;
+      els.titleStats.innerHTML = meta.runs ? '<span><strong>' + meta.runs + '</strong> kali tamat</span><span>ketepatan terbaik <strong>' + (meta.best || 0) + '%</strong></span>' : '';
+    }
+    if (sc) {
       els.btnResume.hidden = false;
-      els.btnResume.innerHTML = 'Lanjutkan<small>' + (saved.phase === 'epilogue' ? 'Epilog' : 'Saga ' + roman(sc.saga) + ' · ' + (sc.branch ? 'Cabang' : 'Bab ' + pad(mainNumber(sc.id), 3)) + ' — ' + esc(plain(sc.title))) + '</small>';
+      els.btnResume.innerHTML = 'Lanjutkan<small>' + (saved.phase === 'epilogue' ? 'Epilog' : whereOf(sc, true) + ' — ' + esc(plain(sc.title))) + '</small>';
     } else {
       els.btnResume.hidden = true;
     }
-    if (els.btnEndings) els.btnEndings.innerHTML = 'Koleksi Akhir<small>' + meta.endings.length + ' / ' + D.endings.length + '</small>';
-    if (els.btnSagas) els.btnSagas.innerHTML = 'Pilih Saga<small>' + meta.sagas.length + ' / ' + D.sagas.length + ' terbuka</small>';
+    if (els.btnEndings) {
+      els.btnEndings.hidden = !meta.endings.length;
+      els.btnEndings.innerHTML = 'Koleksi Akhir<small>' + ofTotal(meta.endings.length, D.endings.length, meta) + ' ditemukan</small>';
+    }
+    if (els.btnSagas) {
+      els.btnSagas.hidden = openSagas(meta).length < 2;
+      els.btnSagas.classList.toggle('is-wide', !meta.endings.length);
+      els.btnSagas.innerHTML = 'Pilih Saga<small>' + openSagas(meta).length + ' terbuka</small>';
+    }
+    // Hanya saga yang sudah dicapai yang memperlihatkan judul dan gambarnya.
     if (els.sagaTree) {
-      els.sagaTree.innerHTML = D.sagas.map(function (s) {
-        var open = meta.sagas.indexOf(s.number) !== -1;
-        return '<li class="' + (open ? 'is-open' : 'is-locked') + '"><button type="button" data-saga="' + s.number + '"' + (open ? '' : ' disabled') + '>' + img(M.sceneUrl(M.sagaCover[s.number])) + '<span class="saga-no">' + roman(s.number) + '</span><strong>' + esc(s.title) + '</strong><small>' + (open ? esc(s.difficulty) : 'Terkunci') + '</small></button></li>';
-      }).join('');
+      els.sagaTree.innerHTML = openSagas(meta).length < 2 ? '' : openSagas(meta).map(function (s) {
+        return '<li class="is-open"><button type="button" data-saga="' + s.number + '">' + img(M.sceneUrl(M.sagaCover[s.number])) + '<span class="saga-no">' + roman(s.number) + '</span><strong>' + esc(s.title) + '</strong><small>' + esc(s.difficulty) + '</small></button></li>';
+      }).join('') + (openSagas(meta).length < D.sagas.length ? '<li class="is-locked"><button type="button" disabled><strong>?</strong><small>Belum terungkap</small></button></li>' : '');
       Array.prototype.forEach.call(els.sagaTree.querySelectorAll('[data-saga]'), function (b) {
         b.onclick = function () { sound('click'); askName(parseInt(b.dataset.saga, 10)); };
       });
     }
-    if (els.titleCast && !els.titleCast.innerHTML) {
-      els.titleCast.innerHTML = ['endah', 'merpati', 'you'].map(function (k) { return '<figure class="is-' + k + '">' + img(M.faceUrl(k)) + (k === 'you' ? nameplate(k, defaultName()) : '') + '</figure>'; }).join('');
+    if (els.titleCast) {
+      // Tokoh utama tampil sesuai jabatan di simpanan; tokoh lain hanya bila sudah pernah ditemui.
+      var met = function (k) { return openSagas(meta).length > 1 || (saved && (saved.seenCast || []).indexOf(k) !== -1); };
+      var opening = byId[D.sagas[0].start] || D.chapters[0];
+      els.titleCast.innerHTML = ['endah', 'merpati'].filter(met).concat('you').map(function (k) {
+        var file = M.face(k, sc || opening);
+        return '<figure class="is-' + k + '">' + img(M.faceUrl(file)) + (k === 'you' ? nameplate(file, saved ? saved.name : defaultName()) : '') + '</figure>';
+      }).join('');
+      els.titleCast.classList.toggle('is-solo', els.titleCast.children.length === 1);
     }
   }
 

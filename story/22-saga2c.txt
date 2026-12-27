@@ -5,19 +5,19 @@
 // =====================================================================
 
 @@CAST
-ningsih | Ningsih Paramitha | NP | Kepala Seksi Intelijen · Kejari Bukit Kemuning | Kasi Intel | #b6a3c9 | hijab glasses | Ningsih Paramitha, Kasi Intel Kejari Bukit Kemuning. Mencatat semua hal di buku bersampul batik, termasuk siapa yang terlalu sering tersenyum.
-fadli | Fadli Ramadhan | FR | Kepala Seksi Pidana Umum · Kejari Bukit Kemuning | Kasi Pidum | #9db7a4 | short glasses | Fadli Ramadhan, Kasi Pidum. Membaca berkas dengan pensil merah dan tidak pernah membiarkan satu pasal pun lewat tanpa ditanya.
-teguh | Teguh Santosa | TS | Ketua Bawaslu Kabupaten Bukit Kemuning | Ketua Bawaslu | #a7b08f | short grey | Teguh Santosa, ketua Bawaslu kabupaten. Selalu membawa kalender tahapan pilkada yang dilipat empat di saku kemeja.
-darmi | Darmi | DM | Buruh tani · Desa Sungai Rambai | Tersangka | #c7a684 | hijab grey | Mbah Darmi, enam puluh delapan tahun, memungut brondolan sawit di tepi kebun seperti yang dilakukan orang kampungnya sejak dulu.
-sutan | Sutan Harahap | SH | General Manager · PT Kemuning Agro Lestari | GM Perkebunan | #a59c7f | suit short mustache | Sutan Harahap, manajer kebun sawit terbesar di kabupaten. Bicara dalam ton dan hektare, jarang dalam nama orang.
-wardah | Wardah Siregar | WS | Calon Bupati Nomor Urut 1 | Calon Nomor 1 | #c9a1a6 | hijab | Hj. Wardah Siregar, istri bupati dua periode yang baru selesai menjabat. Ramah, berhitung, dan selalu ditemani tiga ajudan.
-rangga | Rangga Kusuma | RK | Calon Bupati Nomor Urut 2 | Calon Nomor 2 | #8eaacb | short | Rangga Kusuma, mantan camat berusia tiga puluh delapan. Kampanyenya kebanyakan lewat video pendek dan sepeda motor.
-kaswadi | Kaswadi | KW | Koordinator Lapangan · Posko "Kemuning Maju" | Korlap Relawan | #8d806d | cap mustache | Kaswadi, koordinator relawan yang hafal nama setiap ketua RT dan utang setiap warganya.
-aldo | Aldo Wirasena | AW | Analis Data · Pusat Kajian Demokrasi Digital | Analis Survei | #9aa7c4 | short glasses | Aldo Wirasena, analis data dari sebuah lembaga kajian di ibu kota. Menyebut warga sebagai "segmen" dan desa sebagai "klaster".
+ningsih | Ningsih Paramitha | NP | Kepala Seksi Intelijen · Kejari Bukit Kemuning | Kasi Intel | #b6a3c9 | hijab glasses | Mencatat semua hal di buku bersampul batik, termasuk siapa yang terlalu sering tersenyum.
+fadli | Fadli Ramadhan | FR | Kepala Seksi Pidana Umum · Kejari Bukit Kemuning | Kasi Pidum | #9db7a4 | short glasses | Membaca berkas dengan pensil merah. Tidak ada pasal yang lolos tanpa ditanya.
+teguh | Teguh Santosa | TS | Ketua Bawaslu Kabupaten Bukit Kemuning | Ketua Bawaslu | #a7b08f | short grey | Selalu membawa kalender tahapan pilkada yang dilipat empat di saku kemejanya.
+darmi | Darmi | DM | Buruh tani · Desa Sungai Rambai | Tersangka | #c7a684 | hijab grey | Enam puluh delapan tahun. Dua juta orang sudah menonton videonya. Ia sendiri belum.
+sutan | Sutan Harahap | SH | General Manager · PT Kemuning Agro Lestari | GM Perkebunan | #a59c7f | suit short mustache | Bicara dalam ton dan hektare, jarang dalam nama orang.
+wardah | Wardah Siregar | WS | Calon Bupati Nomor Urut 1 | Calon Nomor 1 | #c9a1a6 | hijab | Istri bupati yang baru selesai dua periode. Ramah, dan selalu berhitung.
+rangga | Rangga Kusuma | RK | Calon Bupati Nomor Urut 2 | Calon Nomor 2 | #8eaacb | short | Mantan camat, tiga puluh delapan tahun. Kampanyenya sebagian besar lewat video pendek.
+kaswadi | Kaswadi | KW | Koordinator Lapangan · Posko "Kemuning Maju" | Korlap Relawan | #8d806d | cap mustache | Kenal setiap ketua RT, dan tahu siapa yang sedang butuh uang.
+aldo | Aldo Wirasena | AW | Analis Data · Pusat Kajian Demokrasi Digital | Analis Survei | #9aa7c4 | short glasses | Menyebut warga "segmen" dan desa "klaster".
 @@END
 
 // ---------------------------------------------------------------------
-@@ACT 10 | Kemuning Memilih | Pilkada, nenek di tepi kebun, dan survei yang terlalu tepat | Kepala Kejaksaan Negeri · Jaksa Madya · Kejari Bukit Kemuning
+@@ACT 10 | Kemuning Memilih | Sawit di lereng, kopi di puncak, dan pilkada tujuh bulan lagi | Kepala Kejaksaan Negeri · Jaksa Madya · Kejari Bukit Kemuning
 @summary Setahun pertama sebagai Kajari definitif: Forkopimda, prapenuntutan, Sentra Gakkumdu, dan uji coba yang kelak menjadi senjata nasional.
 @promote Mutasi dan promosi: SK Jaksa Agung menempatkanmu sebagai Kepala Kejaksaan Negeri Bukit Kemuning dengan kenaikan pangkat menjadi Jaksa Madya. Tanjung Sela menerima Kajari definitif baru, dan kamu menyeberang ke kabupaten di punggung bukit: kebun sawit di lereng, kopi di puncak, dan pilkada tujuh bulan lagi.
 @jenjang kajari
@@ -44,10 +44,10 @@ aldo | Aldo Wirasena | AW | Analis Data · Pusat Kajian Demokrasi Digital | Anal
 @focus Kajari di Forkopimda: koordinasi tanpa kehilangan independensi; hibah daerah dan gratifikasi di masa pilkada; Sentra Gakkumdu.
 @note Minggu pertamamu sebagai Kajari Bukit Kemuning. Pilkada tinggal tujuh bulan. Penjabat Bupati mengundang Forkopimda dan menawarkan hibah kendaraan "untuk mendukung pengamanan pilkada". Bawaslu meminta jaksa terbaik untuk Sentra Gakkumdu.
 @puzzle Mana yang boleh diterima, mana yang harus ditolak, dan kapan?
-narrator: Bukit Kemuning adalah kabupaten di punggung bukit: kebun sawit di lereng, kopi di puncak, dan satu jalan provinsi yang macet setiap musim panen. Kejarinya kecil, gedungnya tua, dan mobil dinasnya tinggal dua yang kuat menanjak.
-ningsih: Ningsih Paramitha, Kasi Intel, Pak. Sebelum rapat, tiga hal. Pilkada tujuh bulan lagi. Dua pasangan calon. Dan semua orang di ruangan itu nanti akan memanggil Bapak "Pak Kajari kita".
+narrator: Dari teras pendopo, seluruh kabupaten terlihat sekaligus: sawit, kopi, dan satu jalan provinsi yang macet setiap musim panen. Kejarinya kecil, gedungnya tua, dan mobil dinasnya tinggal dua yang kuat menanjak.
+ningsih: Sebelum rapat, tiga hal, Pak. Pilkada tujuh bulan lagi. Dua pasangan calon. Dan semua orang di ruangan itu nanti akan memanggil Bapak "Pak Kajari kita".
 narrator: Pendopo kabupaten sejuk dan wangi melati. Penjabat Bupati, birokrat provinsi yang bertugas sampai bupati baru dilantik, membuka rapat dengan pantun tentang kopi.
-narrator: Di kursi undangan duduk dua calon. Nomor 1, Hj. Wardah Siregar, istri bupati dua periode yang baru selesai menjabat. Nomor 2, Rangga Kusuma, mantan camat yang kampanyenya kebanyakan lewat video pendek.
+narrator: Di kursi undangan, dua calon bupati duduk berseberangan. Nomor urut 1 dikawal tiga ajudan. Nomor urut 2 datang sendiri, dan masih memegang helmnya.
 wardah: Pak Kajari. Suami saya dulu dekat sekali dengan Kajari sebelum Bapak. Pintu rumah kami selalu terbuka.
 rangga: Saya cuma minta satu hal, Pak. Adil. Saya tidak punya uang untuk yang lain.
 teguh: Bawaslu butuh jaksa terbaik di Sentra Gakkumdu, Pak. Undang-undang pilkada menghitung tenggat dalam hari. Telat satu tahap, perkara gugur sebelum lahir.
@@ -55,7 +55,7 @@ narrator: Penjabat Bupati menyodorkan map: naskah perjanjian hibah tiga mobil do
 narrator [?salinan_wiratama]: Saat bersalaman, ajudan Bu Wardah berbisik di telingamu: "Kardus buku pribadi Bapak sudah sampai dengan selamat, ya?" Ia tersenyum. Kamu tidak.
 ? Bagaimana kamu menanggapi hibah dan amplop itu?
 * [10 i+2 l+1 +hibah_ditunda] Tolak amplopnya di tempat. Tunda hibah kendaraan sampai pilkada selesai, lalu lewat mekanisme resmi bila masih perlu.
-> Pendopo hening sebentar. Penjabat Bupati menarik amplop itu kembali seperti menarik kartu yang salah. Ningsih menulis sesuatu di buku batiknya dan tersenyum kecil.
+> Pendopo hening sebentar. Penjabat Bupati menarik amplop itu kembali, seperti orang yang salah membuka kartu. Ningsih menulis sesuatu di buku batiknya.
 ! Hibah daerah kepada instansi vertikal dimungkinkan melalui perjanjian hibah dan pencatatan resmi, tetapi menerimanya di tengah tahapan pilkada dari pemerintah daerah yang dekat dengan salah satu calon menimbulkan benturan kepentingan. Uang "operasional" di luar anggaran adalah gratifikasi yang wajib ditolak atau dilaporkan ke KPK dalam tiga puluh hari kerja (Pasal 12B dan 12C UU Tipikor).
 * [5 +hibah_diterima] Tolak amplopnya, tetapi terima mobilnya sekarang secara resmi. Hibah antarinstansi sah, dan kendaraan Kejari memang kurang.
 > Tiga mobil baru parkir di halaman Kejari minggu depan, lengkap dengan stiker "Bantuan Pemkab Bukit Kemuning". Dua minggu kemudian, fotonya beredar di grup relawan Nomor 2: "Kejari sudah dibeli petahana."
@@ -141,7 +141,7 @@ narrator: Undang-undang pilkada menghitung waktu dalam hari. Pengawas, penyidik,
 rangga: (datang sendiri, tanpa pengacara) Saya tidak tahu apa-apa soal KilatPay, Pak. Kalau saya punya enam ratus juta, saya pakai buat baliho.
 ningsih: Kami cek lima puluh penerima. Ada yang aneh, Pak: semuanya peminjam DanaKilat, dan semuanya sedang menunggak.
 narrator: DanaKilat. Kilat Data. Nama itu mengikutimu dari Waringin sampai ke bukit ini.
-narrator [?danakilat_curiga]: Kamu ingat Bram Sasongko di Waringin, dan caranya mengucapkan "data adalah minyak baru" seperti orang berdoa.
+narrator [?danakilat_curiga]: Kamu ingat Bram Sasongko di Waringin, dan caranya mengucapkan "prosedur grup global" seperti orang berdoa.
 ? Bagaimana Sentra Gakkumdu menelusuri pengirimnya?
 * [10 i+2 l+2 +b_topup_kilatpay +b_sumber_topup +b_daftar_penunggak] Minta data transaksi resmi ke KilatPay dan PPATK, dan jangan menyimpulkan pengirim dari isi pesannya.
 > Data resmi tiba dalam empat hari. Dananya bukan dari tim Nomor 2. Rekening penampungnya milik PT Mitra Survei Kemuning, konsultan yang dibayar tim Nomor 1. Pesan "Ingat No. 2" ternyata umpan: tujuannya membuat Rangga dibatalkan.
@@ -175,7 +175,7 @@ narrator: Kantor itu lebih mirip ruang kendali daripada kantor survei. Enam laya
 narrator: Di pojok layar ada logo kecil: PKDD. Pusat Kajian Demokrasi Digital. Di bawahnya: "Model Persuasi v0.3 · Uji Coba Kabupaten".
 ningsih: Pak, menurut resepsionis, analis PKDD-nya berangkat ke bandara satu jam lalu. Namanya Aldo Wirasena. Laptopnya ikut.
 narrator: Di meja yang ditinggalkan Aldo ada invoice tercetak: "Uji coba model persuasi tingkat kabupaten. Sumber data: mitra KDN." KDN. Kilat Data Nusantara.
-? Apa langkahmu?
+? Server masih menyala di sini, dan orang yang mengisinya sedang menuju pesawat. Mana yang kamu dahulukan, dan dengan cara apa?
 * [10 i+2 l+2 +b_pkdd_kemuning ->2553] Sita server dengan salinan forensik ber-hash, minta penyidik memanggil Aldo, dan susul ke bandara bersama mereka.
 > Penyidik forensik mulai menyalin server. Kamu dan dua penyidik Gakkumdu masuk mobil. Bandara provinsi satu jam perjalanan. Pesawat Aldo berangkat satu jam lima belas menit lagi.
 ! Penyitaan bukti elektronik harus terdokumentasi agar keasliannya dapat diuji. Pencegahan ke luar negeri dan pemanggilan saksi dilakukan oleh pejabat yang berwenang menurut hukum acara dan UU Keimigrasian.
@@ -198,7 +198,7 @@ narrator: Ruang tunggu gerbang 4 penuh penumpang dan ponsel yang siap merekam ap
 aldo: Saya cuma analis, Pak. Saya bikin model. Saya tidak pernah pegang uang. Saya tidak tahu siapa bayar siapa.
 narrator: Petugas imigrasi menggeleng kepada penyidik: belum ada surat pencegahan di sistem. Aldo warga negara Indonesia dengan tiket yang sah.
 narrator: Di layar ponselnya yang menyala, sekilas kamu melihat jadwal: "Fase 2 · H-1 · 04.00 · 14 desa".
-? Apa yang kamu lakukan?
+? Pintu gerbang hampir ditutup, dan seluruh buktinya ada di ransel yang ia peluk. Apa yang kamu lakukan?
 * [10 i+3 l+2 +aldo_saksi +b_jadwal_fajar ->2554] Biarkan penyidik menyerahkan panggilan saksi secara resmi, dan jelaskan bahwa ia bisa datang sebagai saksi yang membantu.
 > Aldo menatap surat panggilan itu lama. Lalu ia membuka ponselnya sendiri dan menunjukkan jadwal fase dua kepada penyidik. "Saya bikin modelnya. Saya tidak mau jadi yang dihukum karenanya." Ia membatalkan penerbangannya.
 ! Saksi wajib memenuhi panggilan yang sah, tetapi tidak dapat ditahan tanpa dasar hukum. Bujukan yang jujur tentang status dan perlindungan saksi lebih efektif daripada paksaan, dan hasilnya sah dipakai.
@@ -206,7 +206,7 @@ narrator: Di layar ponselnya yang menyala, sekilas kamu melihat jadwal: "Fase 2 
 > Video berdurasi empat puluh detik itu sudah beredar sebelum kamu kembali ke mobil: "Kajari Arogan Rampas Laptop Penumpang". Malam itu juga, nomormu masuk daftar pemeriksaan bidang pengawasan.
 ! Pejabat penegak hukum tidak berwenang menahan orang atau merampas barang tanpa dasar hukum dan prosedur. Tindakan sewenang-wenang merusak perkara dan dapat menjadi pelanggaran disiplin maupun pidana.
 * [5 ->2504] Biarkan dia terbang. Servernya sudah di tangan kita, dan menahan orang tanpa dasar hanya memberi pengacaranya senjata.
-> Pesawat Aldo lepas landas tepat waktu. Kamu kembali ke Bukit Kemuning dengan server di bagasi dan perasaan ada sesuatu yang tertinggal di gerbang 4.
+> Pesawat Aldo lepas landas tepat waktu. Kamu kembali ke Bukit Kemuning dengan server di bagasi. Sepanjang jalan menanjak, yang kamu pikirkan justru ransel yang dipeluknya.
 ! Membiarkan saksi pergi tanpa panggilan resmi bukan pelanggaran, tetapi kesempatan memperoleh keterangan kunci hilang.
 
 === 2504 | Masa Tenang
@@ -268,7 +268,7 @@ narrator: Matahari belum terbit. Pukul tujuh, tempat pemungutan suara dibuka.
 > Kaswadi mengisap rokoknya sampai habis. Lalu ia menyebut tiga nama: ajudan Bu Wardah, direktur Mitra Survei, dan "orang PKDD yang tidak pernah datang". Berkasnya dilimpahkan dalam tenggat. Dua minggu kemudian, ia divonis, dan pengatur skemanya ikut duduk di kursi terdakwa.
 ! Penuntut umum tidak berwenang menjanjikan pembebasan. Kerja sama tersangka dapat dihargai melalui tuntutan yang lebih ringan sesuai hukum, setelah keterangannya diuji dengan bukti lain.
 * [5 +kaswadi_tertangkap +pilkada_bersih] Proses Kaswadi saja. Keterangannya tentang pihak lain tidak perlu dikejar, karena tenggat pidana pemilu terlalu sempit.
-> Kaswadi divonis. Ajudan Bu Wardah tidak pernah dipanggil. Di pengadilan, Kaswadi menatapmu dengan mata yang berkata: aku sudah menawarkan semuanya.
+> Kaswadi divonis. Ajudan Bu Wardah tidak pernah dipanggil. Di pengadilan, Kaswadi menoleh ke meja penuntut umum dan mengangkat bahu. Ia sudah menawarkan semuanya.
 ! Pemrosesan pelaku lapangan sudah benar, tetapi keterangan tentang pengatur skema semestinya ditindaklanjuti selama tenggat masih memungkinkan.
 * [1 i-5] Lepaskan Kaswadi sekarang kalau ia mau menandatangani pernyataan yang menyebut Bu Wardah. Ikan kecil ditukar ikan besar.
 > Kaswadi menandatangani apa saja yang kamu sodorkan. Di sidang, ia mencabut semuanya: "Saya ditekan Kajari." Hadi Prasetyo tersenyum di kursi penonton.
@@ -290,7 +290,7 @@ endah: (telepon) Saya Kajati Nusa Karya sekarang, {nama}. Laporanmu soal pilkada
 endah: Saya juga menerima surat bercap merpati. Isinya sama dengan yang kamu terima, kata demi kata: "Kamu sudah sampai batang. Batang lebih mudah ditebang daripada akar."
 ? Apa yang kamu lakukan dengan temuan tentang PKDD dan Kilat Data?
 * [10 i+2 l+2 ?b_pkdd_kemuning +pkdd_dilaporkan] Kirim nota resmi ke Kajati dan Kejaksaan Agung beserta bukti ber-hash, dan teruskan dugaan pelanggaran data pribadinya.
-> Notamu dicatat dengan nomor agenda. Endah membalas satu kalimat: "Simpan juga salinan resminya di Kejati. Ini akan dibutuhkan lagi, lebih besar dari kabupatenmu." Kamu belum tahu betapa benar kalimat itu.
+> Notamu dicatat dengan nomor agenda. Endah membalas satu kalimat: "Simpan juga salinan resminya di Kejati. Ini akan dibutuhkan lagi, lebih besar dari kabupatenmu." Kamu menggarisbawahi dua kata, "lebih besar", dan berharap sekali ini ia keliru.
 ! Perkara yang melampaui wilayah hukum Kejari dilaporkan secara berjenjang agar ditangani satuan kerja yang berwenang. Pemrosesan data pribadi tanpa dasar yang sah dapat dipidana menurut UU 27/2022 tentang Pelindungan Data Pribadi.
 * [5] Tuntaskan perkara pilkada di wilayahmu. Yayasan di ibu kota berada di luar daerah hukum Kejari Bukit Kemuning.
 > Berkas PKDD masuk lemari arsip Kejari Bukit Kemuning. Bertahun-tahun kemudian, seseorang akan mencarinya dan menemukan debu.

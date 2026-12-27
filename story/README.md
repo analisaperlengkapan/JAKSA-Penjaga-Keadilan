@@ -62,8 +62,8 @@ menemukan gambar yang belum ada.
 | Blok | Isi per baris |
 | --- | --- |
 | `@@CAST` | Tokoh (8 kolom, lihat di atas). |
-| `@@GLOSS` | `istilah \| definisi` untuk glosarium. |
-| `@@REF` | `sumber \| judul \| catatan` untuk rujukan hukum. |
+| `@@GLOSS` | `istilah @bab \| definisi` untuk glosarium. `@bab` adalah id bab pertama yang memakai istilah itu; istilah baru tampil setelah bab itu dibuka. |
+| `@@REF` | `sumber @bab \| judul \| catatan` untuk rujukan hukum, dengan aturan `@bab` yang sama. |
 | `@@JENJANG` | Tangga jabatan: `kunci \| jabatan \| tingkat \| pangkat \| tugas \| dasar hukum`, urut dari paling rendah ke paling tinggi. Tampil di tab **Karier** dan baris "Tugas jabatan" pada kartu bab. |
 | `@@CALLBACKS` | Beat yang ditambahkan ke epilog setiap akhir saga dan akhir final, misalnya `bagas [?final_tiba ?bagas_pulih]: ...`. Beri syarat `?final_tiba` agar hanya tampil di akhir final. |
 
@@ -105,7 +105,7 @@ menemukan gambar yang belum ada.
   `@difficulty`.
 - `@promote` menceritakan **bagaimana** jabatan akta itu dicapai: mutasi,
   promosi, atau kenaikan pangkat, termasuk pindah satuan kerja. Teksnya tampil
-  sebagai "Mutasi & kenaikan" di kartu bab pertama akta. Bila kosong dan jabatan
+  sebagai "Surat keputusan" di kartu bab pertama akta. Bila kosong dan jabatan
   berubah dari akta sebelumnya, kompiler mengisinya dengan "Jabatan baru: ...".
 - Jenjang akta tidak boleh turun dari akta sebelumnya (galat kompilasi). Bab
   boleh menimpa jenjang aktanya dengan `@jenjang` bila tokoh menjabat sementara,
@@ -142,6 +142,7 @@ Saga V; `5351` adalah cabang pertama akta itu.
 @focus Perintangan penyidikan; pembuktian ilmiah
 @note Catatan berkas yang tampil di tab Berkas.
 @puzzle Teka-teki yang tampil di kartu bab.
+@prolog Tiga minggu sebelum sumpah   // bab pembuka sebelum akta pertama; di luar hitungan bab
 @echelon Jabatan khusus untuk bab ini (menimpa jabatan akta)
 @jenjang plt_kajati     // jenjang khusus untuk bab ini (menimpa jenjang akta)
 @branch 5302            // hanya untuk bab cabang: bab asal
@@ -269,4 +270,13 @@ terbaik, terburuk, acak, campuran, bertahan, dan integritas rendah. Pemeriksaan
 gagal bila ada jalan buntu, data basi, ending cepat yang tidak tercapai,
 teka-teki yang jawabannya tidak cocok dengan tabelnya, atau jawaban terbaik yang
 terlalu sering paling panjang atau paling pendek (batas 60%).
+Pemeriksaan juga gagal bila naskah memakai "jaksa muda" dengan huruf kecil
+(rancu dengan pangkat Jaksa Muda, III/d; tulis "jaksa baru"), atau bila
+perkenalan tokoh berulang. Papan nama sudah menampilkan nama dan jabatan, jadi
+keterangan tokoh di `@@CAST` dan kalimat pertamanya harus menambah hal baru.
+
+Pemeriksaan yang sama menolak **bocoran**: `META intro` dan `tagline`, ringkasan
+saga, judul dan motif akta, serta judul, fokus, dan teka-teki bab tidak boleh
+menyebut tokoh yang belum muncul atau jabatan yang belum dicapai. Cerita juga wajib
+dibuka dengan bab `@prolog` pada jenjang terendah.
 Bab atau ending saga/final yang tidak tercapai dilaporkan sebagai peringatan.

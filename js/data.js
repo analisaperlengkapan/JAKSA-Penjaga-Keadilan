@@ -25,7 +25,7 @@ window.GAME_DATA = {
   story: {
     title: 'Jejak Keadilan',
     subtitle: 'Berkas Nusa Karya',
-    tagline: 'Satu laporan dari desa, enam jenjang karier, tiga jalur investigasi, dan puluhan berkas warna yang membentuk akhir cerita. Mulai dari laporan kecil di desa dan pelabuhan, naik ke jaringan provinsi, lalu berakhir di meja Jaksa Agung.',
+    tagline: 'Satu laporan dari desa, sebuah map kusam, dan kuitansi yang terlalu rapi. Cerita ini terbuka bab demi bab, mengikuti tahap yang kamu selesaikan.',
     disclaimer: 'Cerita fiktif untuk edukasi. Nama, tempat, dan peristiwa tidak merujuk orang atau instansi nyata.',
     prologue: {
       label: 'Prolog · Senin, 05.40',

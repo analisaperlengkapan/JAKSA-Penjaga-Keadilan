@@ -46,7 +46,7 @@ narrator [!endah_berbalik]: Kamu naik ke podium sendirian, membawa dua puluh men
 narrator: Kilatan kecil di balkon timur. Teriakan petugas pengamanan. Lalu suara yang tidak pernah kamu dengar di ruang sidang mana pun: letusan yang memantul di dinding kayu jati.
 narrator [?endah_berbalik]: Penembak itu membidik Endah, yang masih berdiri di dekat podium dengan agenda kecil di tangan.
 narrator [!endah_berbalik]: Penembak itu membidikmu. Peluru pertama memecahkan gelas air di podium, sejengkal dari tanganmu.
-? Apa yang kamu lakukan?
+? Delapan puluh meter ke balkon, satu langkah ke orang di sampingmu. Ke mana tubuhmu bergerak?
 * [10 i+2 l+3 +pleno_aman] Tiarap, biarkan petugas bertindak, dan arahkan evakuasi saksi lewat jalur yang sudah direncanakan.
 > Petugas pengamanan melumpuhkan penembak dalam empat puluh detik. Tidak ada delegasi yang terluka. Diska bukti tetap di tas petugas, bersegel. Di lantai, di sampingmu, Endah memegang tanganmu erat seperti dua puluh tahun lalu di gudang bukti yang terbakar.
 ! Dalam serangan, keselamatan dijaga dengan mengikuti protokol dan membiarkan petugas terlatih bertindak. Pengamanan bukti tetap bagian dari prosedur.
@@ -57,7 +57,7 @@ narrator [!endah_berbalik]: Penembak itu membidikmu. Peluru pertama memecahkan g
 > Kamu berlari menaiki tangga balkon. Penembak itu berbalik. Hal terakhir yang kamu dengar adalah suara seseorang memanggil namamu, seperti di hari pertamamu di Waringin.
 ! Pejabat yang bukan petugas pengamanan tidak semestinya mengejar pelaku bersenjata. Keputusan itu membahayakan diri dan orang lain.
 
-=== 7402 | Ketua Dewan
+=== 7402 | Penundaan Dua Jam
 @place Gedung Konvensi · Ruang Tunggu Pimpinan
 @time Tahun 20 · Bulan ke-1 · 13.00
 @bg foreign
@@ -132,9 +132,9 @@ narrator [?endah_berbalik]: Endah duduk di ruang kunjungan dengan baju tahanan d
 penenun [?endah_berbalik]: Aku ingin kamu yang menuntutku, {nama}. Tidak ada orang lain yang mengenal berkasku sebaik kamu. Dan ini... kunci jaringan Weaver Trust. Data, aset, akses ke ribuan rekening. Pakailah untuk kebaikan. Kamu satu-satunya yang kupercaya.
 narrator [!endah_berbalik]: Endah lolos dari Konvensi. Yang tersisa di mejamu adalah akses ke jaringan Weaver Trust yang diblokir tim penyidikan bersama: data, aset, dan ribuan rekening. Dan sepucuk surat dari Endah, tanpa alamat: "Kunci itu milikmu sekarang. Pakailah untuk kebaikan."
 narrator: Kunci itu bisa membuka segalanya. Siapa pun pejabat di Asia Tenggara, kamu bisa melihat rekeningnya, pesannya, rahasianya. Tanpa surat perintah. Tanpa hakim. Tanpa siapa pun tahu.
-? Apa yang kamu lakukan?
+? Satu kunci, ribuan rahasia, dan tidak seorang pun yang akan tahu. Kamu apakan kunci itu?
 * [10 i+3 l+2 ?endah_berbalik +mundur_dari_perkara +kunci_diserahkan] Mundur dari perkara Endah karena hubungan pribadi, dan serahkan kunci Weaver Trust kepada tim penyidikan bersama.
-> Endah mengangguk pelan, seolah lulus ujian yang ia rancang sendiri. "Tim independen. Bagus. Aku dulu tidak akan melakukannya." Maya memimpin tim penuntut. Kamu menandatangani berita acara penyerahan kunci, lalu pulang dan tidur sebelas jam.
+> Endah memejamkan mata sebentar, seperti penguji yang akhirnya boleh berhenti menguji. "Tim independen. Bagus. Aku dulu tidak akan melakukannya." Maya memimpin tim penuntut. Kamu menandatangani berita acara penyerahan kunci, lalu pulang dan tidur sebelas jam.
 ! Jaksa yang memiliki hubungan pribadi dengan terdakwa wajib menghindari konflik kepentingan. Akses ke data dan aset hasil kejahatan hanya dipakai melalui proses hukum yang sah.
 * [10 i+3 l+2 !endah_berbalik +kunci_diserahkan +endah_dikejar] Serahkan kunci Weaver Trust kepada tim penyidikan bersama, dan ajukan ekstradisi Endah lewat jalur resmi.
 > Kunci itu diserahkan. Dua tahun kemudian, Endah ditangkap di sebuah kota kecil di negara anggota tim penyidikan bersama, sedang mengajar anak-anak membaca. Ia tidak melawan.
@@ -143,7 +143,7 @@ narrator: Kunci itu bisa membuka segalanya. Siapa pun pejabat di Asia Tenggara, 
 > Kamu memimpin penuntutan. Hadi Prasetyo membuka pembelaannya dengan satu pertanyaan: "Apakah murid boleh menuntut gurunya sendiri?" Pertanyaan itu menghantui perkara sampai putusan.
 ! Pengetahuan mendalam tentang perkara tidak menghapus konflik kepentingan. Objektivitas penuntutan harus terlihat, bukan hanya diyakini.
 * [0 i-20 +penenun_baru] Simpan kunci itu. Dengan itu kamu bisa mencegah korupsi sebelum terjadi, tanpa birokrasi dan tanpa korban seperti Fajar.
-> Kamu menyimpan kunci itu di laci, di samping agenda kecil Endah. Malam itu, untuk pertama kalinya, kamu membuka rekening seorang menteri tanpa surat perintah. Hanya untuk berjaga-jaga, katamu pada diri sendiri.
+> Kamu menyimpan kunci itu di laci, di samping agenda kecil Endah. Malam itu kamu membuka rekening seorang menteri tanpa surat perintah. Hanya untuk berjaga-jaga, katamu pada diri sendiri.
 ! Mengakses data dan rekening orang tanpa dasar hukum adalah pelanggaran hukum dan penyalahgunaan kekuasaan, apa pun niatnya.
 
 === 7405 | Benih
@@ -153,17 +153,17 @@ narrator: Kunci itu bisa membuka segalanya. Siapa pun pejabat di Asia Tenggara, 
 @focus Warisan seorang penegak hukum: lembaga yang lebih kuat atau kekuasaan yang lebih besar.
 @note Dua tahun setelah Konvensi. Masa jabatanmu akan berakhir bersama masa jabatan Presiden. Kamu kembali ke Waringin, ke pasar tempat semuanya dimulai.
 narrator: Pasar Kembang pukul enam pagi masih berbau sama: cabai, bawang, tanah basah, dan solar dari truk pengangkut. Timbangan-timbangan di los sayur kini bertanda tera ulang tahun ini, ditempel rapi.
-narrator: Seorang jaksa muda, baru lulus diklat, sedang mewawancarai pedagang tentang timbangan. Ia memegang berkas perkara kecil dengan dua tangan, seperti memegang sesuatu yang bisa pecah. Ia tidak mengenalimu tanpa seragam.
+narrator: Seorang jaksa yang baru lulus diklat sedang mewawancarai pedagang tentang timbangan. Ia memegang berkas perkara kecil dengan dua tangan, seperti memegang sesuatu yang bisa pecah. Ia tidak mengenalimu tanpa seragam.
 narrator: Di ponselmu, dua pesan. Dari Ketua DPR: "Ada usulan memberi Jaksa Agung kewenangan khusus tanpa batas waktu untuk membasmi sisa Kanopi. Kami menunggu kesediaan Bapak." Dari Presiden: "Masa jabatan kita hampir selesai. Apa rencana Anda?"
 ? Apa yang kamu wariskan?
 * [10 i+3 l+3 +benih_rakyat +final_tiba FIN:final] Tolak kewenangan khusus itu, selesaikan masa jabatanmu dengan wajar, lalu kembali ke Waringin untuk mengajar.
-> Kamu menghampiri jaksa muda itu dan bertanya, "Sudah baca berkasnya sampai habis?" Ia mengangguk ragu. "Bagus. 'Paling-paling' adalah kalimat yang sudah memenjarakan banyak orang yang salah." Ia mencatatnya di agenda kecil, dan kamu tersenyum.
+> Kamu menghampirinya dan bertanya, "Sudah baca berkasnya sampai habis?" Ia mengangguk ragu. "Bagus. 'Paling-paling' adalah kalimat yang sudah memenjarakan banyak orang yang salah." Ia mencatatnya di agenda kecil, dan kamu tersenyum.
 ! Kekuasaan penegakan hukum harus selalu berada di bawah pengawasan dan dapat dikoreksi. Warisan terbesar seorang pejabat adalah lembaga yang tetap kuat setelah ia pergi.
 * [6 i+1 +tetap_menjabat +final_tiba FIN:final] Bersedia diangkat kembali bila Presiden berikutnya memintamu. Pekerjaan ini belum selesai, dan penggantimu belum siap.
 > Presiden berikutnya memintamu bertahan. Kamu bertahan. Pekerjaan memang belum selesai; pekerjaan seperti ini tidak pernah selesai.
 ! Pengabdian yang panjang dapat bermanfaat, tetapi regenerasi kepemimpinan memperkuat lembaga dan mencegah ketergantungan pada satu orang.
 * [2 i-6 +kursi_tinggi +final_tiba FIN:final] Terima kewenangan khusus tanpa batas waktu. Sisa-sisa Kanopi tidak akan habis dengan prosedur biasa.
-> Undang-undang khusus disahkan dalam tiga bulan. Kewenanganmu tak terbatas waktu dan tak tersentuh praperadilan. Di Pasar Kembang, jaksa muda itu menatap televisi yang menyiarkan pelantikanmu, lalu menutup berkasnya pelan-pelan.
+> Undang-undang khusus disahkan dalam tiga bulan. Kewenanganmu tak terbatas waktu dan tak tersentuh praperadilan. Di Pasar Kembang, jaksa baru itu menatap televisi yang menyiarkan pelantikanmu, lalu menutup berkasnya pelan-pelan.
 ! Kewenangan penegakan hukum tanpa batas waktu dan tanpa pengawasan pengadilan bertentangan dengan negara hukum, apa pun alasannya.
 
 // ---------------------------------------------------------------------
@@ -174,7 +174,7 @@ narrator: Di ponselmu, dua pesan. Dari Ketua DPR: "Ada usulan memberi Jaksa Agun
 Kamu memilih gurumu di atas sumpahmu. Konvensi disahkan dengan suara Indonesia, dan LUMEN mulai menilai negerimu.
 epi penenun: Kita menyelesaikan apa yang kita mulai di ruangan itu, {nama}. Mengapa rasanya tidak seperti kemenangan?
 epi narrator: Lima tahun kemudian, LUMEN menilai Jaksa Agung Indonesia "merah" karena hubungan dekat dengan anggota Dewan. Kamu ditangguhkan dalam tiga puluh hari, tanpa sidang. Persis seperti Pasal 9.
-epi ayu [?b_korban_sumarni]: Ibu saya tidak pernah mendapat sidang. Ternyata Bapak juga tidak.
+epi maya: Saya menulis keberatan malam itu, Pak. Bapak tidak pernah membalasnya. Sekarang tidak ada lagi tempat untuk mengirim keberatan.
 
 @@ENDING algoritma_berkuasa | Algoritma yang Berkuasa | early
 Kamu membuka perkara karena perintah mesin. Presiden mundur, Konvensi disahkan, dan hukum di negerimu kini dimulai dari angka.
@@ -184,7 +184,7 @@ epi varga: Terima kasih, Bapak. Indonesia kini negara percontohan terbaik kami.
 
 @@ENDING kanopi_berpindah | Kanopi yang Berpindah | early
 Kamu membiarkan Ketua Dewan Kanopi pergi demi Asia Tenggara yang "bersih". Kanopi tidak mati; ia pindah ke langit lain.
-epi narrator: Kanopi tumbuh di Afrika Timur dan Amerika Selatan. Seorang jaksa muda di sana menerima amplop bercap tenun pertamanya.
+epi narrator: Kanopi tumbuh di Afrika Timur dan Amerika Selatan. Di sana, seorang jaksa yang baru dilantik menerima amplop bercap tenun pertamanya.
 epi varga: Anda jaksa yang paham proporsi, Bapak. Saya selalu bilang begitu.
 epi narrator: Di laci mejamu, agenda kecil Endah. Kamu tidak pernah lagi membukanya.
 
@@ -236,7 +236,7 @@ epi penenun: Aku dulu juga berpikir bisa memakai kunci itu untuk kebaikan. Selam
 
 @@ENDING f_kursi_tinggi | Kursi yang Terlalu Tinggi | final:final | ?kursi_tinggi
 Kamu menerima kewenangan tanpa batas waktu dan tanpa pengawasan. Sisa-sisa Kanopi memang habis, dan bersama mereka, habis pula kemampuan siapa pun untuk mengoreksimu.
-epi narrator: Sepuluh tahun kemudian, kamu masih Jaksa Agung. Praperadilan terhadap tindakanmu ditolak berdasarkan undang-undang khusus. Para jaksa muda menyebut namamu dengan takut, bukan dengan hormat.
+epi narrator: Sepuluh tahun kemudian, kamu masih Jaksa Agung. Praperadilan terhadap tindakanmu ditolak berdasarkan undang-undang khusus. Para jaksa baru menyebut namamu dengan takut, bukan dengan hormat.
 epi arifin: Saya dulu bilang struktur yang baik tidak bergantung pada satu tiang. Anda sekarang tiangnya, satu-satunya.
 epi penenun: Aku ingin dunia tanpa korupsi, dan berakhir di sel. Kamu ingin negeri tanpa Kanopi, dan berakhir menjadi kanopinya.
 
@@ -260,7 +260,7 @@ epi narrator [!endah_dikejar]: Endah tidak pernah ditemukan. Di agenda kecilnya 
 epi narrator [?endah_dikejar]: Endah ditangkap dua tahun kemudian. Ia meminta satu hal kepada penyidik: salinan rekaman konferensi pers di lobi Gedung Bundar.
 
 @@ENDING f_benih_rakyat | Benih di Tangan Rakyat | final:final | I>=75 ?benih_rakyat ?konvensi_dikoreksi|konvensi_ditunda|konvensi_ditolak
-Kamu tidak menang di setiap ruang sidang, tetapi kamu meninggalkan sesuatu yang lebih tahan lama: lembaga yang diawasi, saksi yang dilindungi, dan jaksa-jaksa muda yang membaca berkas sampai habis.
+Kamu tidak menang di setiap ruang sidang, tetapi kamu meninggalkan sesuatu yang lebih tahan lama: lembaga yang diawasi, saksi yang dilindungi, dan jaksa-jaksa baru yang membaca berkas sampai habis.
 epi narrator [?endah_dikejar]: Endah ditangkap dua tahun kemudian, sedang mengajar anak-anak membaca di sebuah kota kecil. Ia meminta agar berkasnya diperiksa jaksa yang tidak pernah mengenalnya.
 epi narrator [!endah_berbalik !endah_dikejar]: Endah tidak pernah ditemukan. Setiap tahun, di hari pertama diklat jaksa baru, seseorang mengirim karangan melati tanpa nama ke Kejari Waringin.
 epi narrator: Kanopi masih ada di dunia, kata orang. Tetapi di Waringin, di Tanjung Sela, di Nusa Karya, benih yang kamu tanam tumbuh lebih cepat dari yang bisa mereka tebang.
@@ -276,7 +276,7 @@ Kamu sampai di puncak, tetapi terlalu banyak keputusan membuka celah. Konvensi d
 epi narrator [!konvensi_dikoreksi]: Pasal 9 lolos. LUMEN menilai para pejabat di seratus negara. Mereka yang merah ditangguhkan dalam tiga puluh hari. Tidak ada yang tahu siapa yang menilai LUMEN.
 epi narrator [?konvensi_dikoreksi]: Pasal 9 memang dihapus di atas kertas. Tetapi LUMEN tetap dipakai diam-diam oleh lembaga-lembaga yang tidak pernah meratifikasi apa pun, dan tidak ada yang cukup bersih untuk menggugatnya.
 epi varga: Anda lawan yang terhormat, Bapak. Tetapi dunia tidak butuh lawan yang terhormat. Dunia butuh ketertiban.
-epi narrator: Di Waringin, seorang jaksa muda menerima amplop bercap tenun pertamanya. Ia membacanya, lalu, entah kenapa, memutuskan untuk melaporkannya. Benih kadang tumbuh di tempat yang tidak diduga.
+epi narrator: Di Waringin, seorang jaksa yang baru setahun bertugas menerima amplop bercap tenun pertamanya. Ia membacanya, lalu, entah kenapa, memutuskan untuk melaporkannya. Benih kadang tumbuh di tempat yang tidak diduga.
 
 // ---------------------------------------------------------------------
 // EPILOG GABUNGAN (muncul di akhir final, sesuai jejak pilihanmu)

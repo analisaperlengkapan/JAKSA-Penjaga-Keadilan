@@ -47,7 +47,7 @@ window.VN_DATA = {
   acts: [{ number, saga, title, motif, rank, jenjang, summary, promote, difficulty }],
   ladder: [{ key, title, level, pangkat, duty, basis }],
   chapters: [{
-    id, saga, act, title, place, time, bg, focus, caseNote, puzzle, echelon, jenjang,
+    id, saga, act, title, prolog, place, time, bg, focus, caseNote, puzzle, echelon, jenjang,
     branch, after, next, end, routes: [{ if, next | end | fin }],
     beats: [{ who, text, if }],
     choices: [{
@@ -64,8 +64,8 @@ window.VN_DATA = {
   clues: { id: { name, desc, saga } },
   nodes: [{ id, name, tier, role, if }],
   links: [{ from, to, label, if }],
-  glossary: [{ term, def }],
-  references: [{ source, title, note }]
+  glossary: [{ term, def, from }],          // from: bab pertama yang memakai istilah itu
+  references: [{ source, title, note, from }]
 }
 ```
 
@@ -254,7 +254,8 @@ atau memicu `pagehide`. Saat berpindah profil halaman dimuat ulang, dan flag
   Strategi: terbaik, terburuk, acak, campuran (dengan variasi jejak saga
   sebelumnya), bertahan, dan integritas rendah, termasuk permainan penuh dari
   Saga I sampai akhir final. Pemeriksaan gagal bila ada jalan buntu, data
-  basi, atau akhir cepat yang tidak tercapai.
+  basi, akhir cepat yang tidak tercapai, perkenalan tokoh yang mengulang nama
+  atau jabatannya, atau "jaksa muda" yang bukan pangkat.
 - `python3 scripts/check_links.py` memeriksa tautan lokal dan checksum APK.
 - CI (`.github/workflows/ci.yml`) menjalankan semuanya, lalu membangun APK.
 

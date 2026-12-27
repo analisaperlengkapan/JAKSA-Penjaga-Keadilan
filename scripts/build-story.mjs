@@ -41,6 +41,12 @@ const data = {
   callbacks: []
 };
 
+// "Istilah @1101" -> ['Istilah', 1101]
+function splitFrom(text, where) {
+  const m = text.match(/^(.*?)\s+@(\d+)$/);
+  if (!m) { fail(where, `"${text}" butuh bab kemunculan pertama, misalnya "${text} @1101"`); return [text, null]; }
+  return [m[1], parseInt(m[2], 10)];
+}
 const FLAG_RE = /^[a-z0-9_]+$/;
 // Konteks saga/akta berlanjut lintas berkas agar satu saga bisa dipecah.
 let sagaCtx = null;
@@ -184,11 +190,13 @@ function parseFile(file) {
         if (data.cast[key]) fail(where, `cast ganda "${key}"`);
         data.cast[key] = { name, initials, role, label, tone, look, intro };
       } else if (block === 'gloss') {
-        if (parts.length < 2) { fail(where, 'glosarium butuh "istilah | definisi"'); return; }
-        data.glossary.push({ term: parts[0], def: parts.slice(1).join(' | ') });
+        if (parts.length < 2) { fail(where, 'glosarium butuh "istilah @bab | definisi"'); return; }
+        const [term, from] = splitFrom(parts[0], where);
+        data.glossary.push({ term, def: parts.slice(1).join(' | '), from, _where: where });
       } else if (block === 'ref') {
         if (parts.length < 3) { fail(where, 'rujukan butuh 3 kolom'); return; }
-        data.references.push({ source: parts[0], title: parts[1], note: parts.slice(2).join(' | ') });
+        const [source, from] = splitFrom(parts[0], where);
+        data.references.push({ source, title: parts[1], note: parts.slice(2).join(' | '), from, _where: where });
       } else if (block === 'ladder') {
         const [key, title, level, pangkat, duty, basis] = parts;
         if (!key || !title || !duty) { fail(where, 'jenjang butuh "kunci | jabatan | tingkat | pangkat | tugas | dasar"'); return; }
@@ -326,6 +334,7 @@ function parseFile(file) {
         return;
       }
       if ((m = line.match(/^@jenjang\s+([a-z0-9_]+)$/))) { chapter.jenjang = m[1]; return; }
+      if ((m = line.match(/^@prolog\s+(.+)$/))) { chapter.prolog = m[1].trim(); return; }
       if ((m = line.match(/^@branch\s+(\d+)$/))) { chapter.branch = true; chapter.after = parseInt(m[1], 10); return; }
       if ((m = line.match(/^@next\s+(\d+)$/))) { chapter.next = parseInt(m[1], 10); return; }
       if ((m = line.match(/^@end\s+([a-z0-9_]+)$/))) { chapter.end = m[1]; return; }
@@ -397,6 +406,17 @@ const byId = new Map();
 data.chapters.forEach((ch) => {
   if (byId.has(ch.id)) fail(ch._where, `id bab ganda ${ch.id}`);
   byId.set(ch.id, ch);
+});
+// Istilah dan rujukan baru tampil setelah bab @from dibuka, supaya tidak membocorkan perkara berikutnya.
+[...data.glossary, ...data.references].forEach((g) => {
+  if (g.from != null && !byId.has(g.from)) fail(g._where, `bab @${g.from} tidak ada`);
+  delete g._where;
+});
+// Prolog mendahului akta pertama: kartu saga dan akta baru tampil di bab sesudahnya.
+data.chapters.forEach((ch, i) => {
+  if (!ch.prolog) return;
+  if (ch.branch) fail(ch._where, 'prolog tidak boleh berupa cabang');
+  if (data.chapters.slice(0, i).some((c) => c.saga === ch.saga && !c.prolog)) fail(ch._where, 'prolog harus mendahului bab lain di saganya');
 });
 const actByNum = new Map(data.acts.map((a) => [a.number, a]));
 data.acts.forEach((a, i) => {

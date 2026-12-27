@@ -751,7 +751,10 @@
 
   function competencyHtml() {
     var touched = 0;
-    var cards = D.areas.map(function (area) {
+    var areas = D.areas.filter(function (a) {
+      return a.id === 'Operasi Khusus I' ? specialUnlocked(0) : a.id === 'Operasi Khusus II' ? specialUnlocked(1) : true;
+    });
+    var cards = areas.map(function (area) {
       var s = areaStats(area.id);
       if (s.attempted) touched++;
       return '<article class="competency-card">' +
@@ -766,7 +769,7 @@
         '<button class="btn btn-ghost btn-small" data-practice-area="' + area.id + '" type="button">Latih ' + Math.min(6, s.total) + ' Soal</button>' +
       '</article>';
     }).join('');
-    return '<h3>Peta Kompetensi <span class="count-chip">' + touched + '/' + D.areas.length + '</span></h3>' +
+    return '<h3>Peta Kompetensi <span class="count-chip">' + touched + '/' + areas.length + '</span></h3>' +
       '<p class="competency-lede">Akurasi dihitung dari jawaban kuis yang tercatat. Pilih area lalu asah soal area itu lewat Latihan Terarah.</p>' +
       '<div class="competency-grid">' + cards + '</div>';
   }
@@ -848,7 +851,7 @@
     return '<article class="story-chapter ' + status + '">' +
       '<div class="story-chapter-head">' +
         '<span class="story-num">' + pad2(ch.stage) + '</span>' +
-        '<div class="story-chapter-title"><span class="story-chapter-meta">' + ch.tier + ' · ' + ch.time + ' · ' + ch.place + '</span><h4>' + ch.title + '</h4></div>' +
+        '<div class="story-chapter-title">' + (status === 'locked' ? '<h4>Belum terungkap</h4>' : '<span class="story-chapter-meta">' + ch.tier + ' · ' + ch.time + ' · ' + ch.place + '</span><h4>' + ch.title + '</h4>') + '</div>' +
         '<span class="story-status">' + labels[status] + '</span>' +
       '</div>' +
       body +
@@ -922,7 +925,7 @@
       return '<article class="shadow-scene ' + status + '">' +
         '<div class="shadow-scene-head">' +
           '<span class="shadow-num">' + scene.label + '</span>' +
-          '<div><span class="story-chapter-meta">' + scene.place + ' · ' + scene.time + '</span><h4>' + scene.title + '</h4></div>' +
+          '<div>' + (status === 'locked' ? '<h4>Belum terungkap</h4>' : '<span class="story-chapter-meta">' + scene.place + ' · ' + scene.time + '</span><h4>' + scene.title + '</h4>') + '</div>' +
           '<span class="story-status">' + (status === 'done' ? 'Selesai' : status === 'current' ? 'Sedang Dibuka' : 'Terkunci') + '</span>' +
         '</div>' +
         body +
@@ -1018,7 +1021,7 @@
       return '<article class="shadow-scene ' + status + '">' +
         '<div class="shadow-scene-head">' +
           '<span class="shadow-num">' + scene.label + '</span>' +
-          '<div><span class="story-chapter-meta">' + scene.place + ' · ' + scene.time + '</span><h4>' + scene.title + '</h4></div>' +
+          '<div>' + (status === 'locked' ? '<h4>Belum terungkap</h4>' : '<span class="story-chapter-meta">' + scene.place + ' · ' + scene.time + '</span><h4>' + scene.title + '</h4>') + '</div>' +
           '<span class="story-status">' + (status === 'done' ? 'Selesai' : status === 'current' ? 'Sedang Dibuka' : 'Terkunci') + '</span>' +
         '</div>' +
         body +
@@ -1124,7 +1127,7 @@
       return '<article class="shadow-scene ' + status + '">' +
         '<div class="shadow-scene-head">' +
           '<span class="shadow-num">' + scene.label + '</span>' +
-          '<div><span class="story-chapter-meta">' + scene.place + ' · ' + scene.time + '</span><h4>' + scene.title + '</h4></div>' +
+          '<div>' + (status === 'locked' ? '<h4>Belum terungkap</h4>' : '<span class="story-chapter-meta">' + scene.place + ' · ' + scene.time + '</span><h4>' + scene.title + '</h4>') + '</div>' +
           '<span class="story-status">' + (status === 'done' ? 'Selesai' : status === 'current' ? 'Sedang Dibuka' : 'Terkunci') + '</span>' +
         '</div>' +
         body +
@@ -1256,7 +1259,7 @@
       return '<article class="shadow-scene ' + status + '">' +
         '<div class="shadow-scene-head">' +
           '<span class="shadow-num">' + scene.label + '</span>' +
-          '<div><span class="story-chapter-meta">' + scene.place + ' · ' + scene.time + '</span><h4>' + scene.title + '</h4></div>' +
+          '<div>' + (status === 'locked' ? '<h4>Belum terungkap</h4>' : '<span class="story-chapter-meta">' + scene.place + ' · ' + scene.time + '</span><h4>' + scene.title + '</h4>') + '</div>' +
           '<span class="story-status">' + (status === 'done' ? 'Selesai' : status === 'current' ? 'Sedang Dibuka' : 'Terkunci') + '</span>' +
         '</div>' +
         body +
@@ -1404,7 +1407,7 @@
       return '<article class="shadow-scene ' + status + '">' +
         '<div class="shadow-scene-head">' +
           '<span class="shadow-num">' + scene.label + '</span>' +
-          '<div><span class="story-chapter-meta">' + scene.place + ' · ' + scene.time + '</span><h4>' + scene.title + '</h4></div>' +
+          '<div>' + (status === 'locked' ? '<h4>Belum terungkap</h4>' : '<span class="story-chapter-meta">' + scene.place + ' · ' + scene.time + '</span><h4>' + scene.title + '</h4>') + '</div>' +
           '<span class="story-status">' + (status === 'done' ? 'Selesai' : status === 'current' ? 'Sedang Dibuka' : 'Terkunci') + '</span>' +
         '</div>' +
         body +
@@ -1450,8 +1453,21 @@
       '<div class="file-color-grid">' + D.material.fileColors.map(function (item) {
         return '<div class="file-color-item"><i style="background:' + item.hex + '"></i><div><strong>' + item.color + '</strong><span>' + item.bidang + '</span><p>' + item.note + '</p></div></div>';
       }).join('') + '</div>' +
-      '<p class="file-color-source">' + D.material.fileColorSource + ' Berkas Hitam adalah arsip fiktif, bukan warna bidang resmi.</p>' +
+      '<p class="file-color-source">' + D.material.fileColorSource.split('. ')[0].replace(/\.$/, '') + '.' + (openFiles().length > 1 ? ' Warna lain di cerita ini fiktif, bukan warna bidang resmi.' : '') + '</p>' +
     '</details>';
+  }
+
+  // Berkas lanjutan yang sudah terbuka, berurutan. Yang belum terbuka tidak disebut namanya.
+  function openFiles() {
+    var list = [
+      { id: 'shadow', open: storyDoneCount() === D.story.chapters.length, title: 'Berkas Bayangan', note: 'Merah Tua · Pidana Umum', done: shadowDoneCount(), total: D.story.shadow.scenes.length, html: shadowHtml },
+      { id: 'black', open: shadowDoneCount() === D.story.shadow.scenes.length, title: 'Berkas Hitam', note: 'Hitam · arsip internal fiktif', done: blackDoneCount(), total: D.story.black.scenes.length, html: blackHtml },
+      { id: 'red', open: blackDoneCount() === D.story.black.scenes.length, title: 'Berkas Merah', note: 'Merah Muda · Pidsus', done: redDoneCount(), total: D.story.red.scenes.length, html: redHtml },
+      { id: 'yellow', open: redDoneCount() === D.story.red.scenes.length, title: 'Berkas Kuning', note: 'Kuning Muda · Datun', done: yellowDoneCount(), total: yellowTotalCount(), html: yellowHtml }
+    ].concat(D.story.colorArcs.map(function (arc) {
+      return { id: arc.id, open: arcUnlocked(arc.id), title: arc.title, note: arc.jenjang + ' · ' + arc.color + ' · ' + arc.bidang, jenjang: arc.jenjang, done: arcDone(arc.id), total: arc.scenes.length, html: function () { return arcHtml(arc.id); } };
+    }));
+    return list.filter(function (f) { return f.open; });
   }
 
   function storyHtml() {
@@ -1463,13 +1479,15 @@
     var chapters = D.story.chapters.map(function (ch, i) {
       return storyChapterHtml(ch, i, done);
     }).join('');
-    var cast = D.story.cast.map(function (p) {
+    // Tokoh dan berkas lanjutan baru tampil setelah ceritanya sampai di sana.
+    var read = JSON.stringify(D.story.prologue) + JSON.stringify(D.story.chapters.slice(0, done + 1));
+    var cast = D.story.cast.filter(function (p) { return read.indexOf(p.name.split(' ')[0]) !== -1; }).map(function (p) {
       return '<article class="story-person">' +
         '<span class="cast-avatar">' + p.initials + '</span>' +
         '<div><strong>' + p.name + '</strong><em>' + p.role + '</em><p>' + p.desc + '</p></div>' +
       '</article>';
     }).join('');
-    var after = D.story.after.map(function (a) {
+    var after = D.story.after.filter(function (a, i) { return i < 2 ? specialUnlocked(i) : agungUnlocked(); }).map(function (a) {
       return '<article class="story-after-card"><span>' + a.label + '</span><strong>' + a.title + '</strong><p>' + a.text + '</p></article>';
     }).join('');
     var epilogue = complete
@@ -1487,7 +1505,7 @@
       '<div class="story-integrity">' +
         '<div class="story-integrity-head"><span>Jejak Integritas</span><strong>' + state.integrity + '/100</strong></div>' +
         '<div class="story-meter"><span style="width:' + state.integrity + '%"></span></div>' +
-        '<p>' + (state.prestige ? 'Prestise ' + state.prestige + ' · ' : '') + dilemmaDoneCount() + '/' + D.story.dilemmas.length + ' dilema diputuskan · Berkas Bayangan <strong>' + shadowDoneCount() + '/4</strong> · Berkas Hitam <strong>' + blackDoneCount() + '/5</strong> · Berkas Merah <strong>' + redDoneCount() + '/6</strong> · Berkas Kuning <strong>' + yellowDoneCount() + '/' + yellowTotalCount() + '</strong> · Berkas Warna <strong>' + colorComplete + '/' + D.story.colorArcs.length + '</strong> · akhir saat ini: <strong>' + endingLabel(ending) + '</strong></p>' +
+        '<p>' + (state.prestige ? 'Prestise ' + state.prestige + ' · ' : '') + dilemmaDoneCount() + ' dilema diputuskan' + openFiles().map(function (f) { return ' · ' + f.title + ' <strong>' + f.done + '/' + f.total + '</strong>'; }).join('') + '</p>' +
         '<p class="story-route-status">Cabang: <strong>' + (branchInfo('route', state.route) ? branchInfo('route', state.route).title : 'Belum dipilih') + '</strong> · Strategi: <strong>' + (branchInfo('strategy', state.strategy) ? branchInfo('strategy', state.strategy).title : 'Belum dipilih') + '</strong></p>' +
       '</div>' +
       '<div class="story-prologue">' +
@@ -1499,23 +1517,14 @@
       '<h3>Berkas Perkara <span class="count-chip">' + done + '/08</span></h3>' +
       '<div class="story-chapters">' + chapters + '</div>' +
       '<h3>Jejak Keputusan</h3>' + decisionLogHtml() +
-      '<h3>Lanjutan Berkas</h3>' +
-      '<div class="story-after">' + after + '</div>' +
+      (after ? '<h3>Lanjutan Berkas</h3><div class="story-after">' + after + '</div>' : '') +
       '<h3>Tokoh Berkas</h3>' +
       '<div class="story-cast">' + cast + '</div>' +
       epilogue +
-      '<h3 id="story-shadow">Berkas Bayangan <span class="count-chip">' + shadowDoneCount() + '/04</span><span class="file-color-note">Merah Tua · Pidana Umum</span></h3>' +
-      '<div>' + shadowHtml() + '</div>' +
-      '<h3 id="story-black">Berkas Hitam <span class="count-chip">' + blackDoneCount() + '/05</span><span class="file-color-note">Hitam · arsip internal fiktif</span></h3>' +
-      '<div>' + blackHtml() + '</div>' +
-      '<h3 id="story-red">Berkas Merah <span class="count-chip">' + redDoneCount() + '/06</span><span class="file-color-note">Merah Muda · Pidsus</span></h3>' +
-      '<div>' + redHtml() + '</div>' +
-      '<h3 id="story-yellow">Berkas Kuning <span class="count-chip">' + yellowDoneCount() + '/' + yellowTotalCount() + '</span><span class="file-color-note">Kuning Muda · Datun</span></h3>' +
-      '<div>' + yellowHtml() + '</div>' +
-      D.story.colorArcs.map(function (arc) {
-        return '<h3 id="story-' + arc.id + '">' + arc.title + ' <span class="count-chip">' + arcDone(arc.id) + '/' + arc.scenes.length + '</span><span class="file-color-note">' + arc.jenjang + ' · ' + arc.color + ' · ' + arc.bidang + '</span></h3>' +
-          '<div>' + arcHtml(arc.id) + '</div>';
+      openFiles().map(function (f) {
+        return '<h3 id="story-' + f.id + '">' + f.title + ' <span class="count-chip">' + f.done + '/' + f.total + '</span><span class="file-color-note">' + f.note + '</span></h3><div>' + f.html() + '</div>';
       }).join('') +
+      (openFiles().length < 4 + D.story.colorArcs.length ? '<p class="story-epilogue-locked">Berkas berikutnya belum terungkap.</p>' : '') +
       '<p class="story-disclaimer">' + D.story.disclaimer + '</p>' +
       '<div class="progress-actions"><button class="btn btn-ghost btn-small" id="story-close" type="button">Tutup Berkas</button></div>' +
     '</div>';
@@ -1803,16 +1812,14 @@
 
   function decisionLogHtml() {
     var rows = D.story.dilemmas.map(function (d, i) {
-      var chosen = state.dilemmas[i];
-      var opt = chosen ? d.options.filter(function (o) { return o.id === chosen; })[0] : null;
-      return '<div class="story-log-item' + (opt ? ' is-done' : '') + '">' +
+      var opt = d.options.filter(function (o) { return o.id === state.dilemmas[i]; })[0];
+      if (!opt) return '';
+      return '<div class="story-log-item is-done">' +
         '<span>Bab ' + pad2(d.stage) + '</span>' +
         '<strong>' + d.title + '</strong>' +
-        (opt
-          ? '<em class="story-log-impact ' + (opt.impact > 0 ? 'good' : opt.impact < 0 ? 'bad' : '') + '">' + impactText(opt.impact) + '</em><p>' + opt.label + '</p>'
-          : '<p class="story-log-open">Belum diputuskan</p>') +
+        '<em class="story-log-impact ' + (opt.impact > 0 ? 'good' : opt.impact < 0 ? 'bad' : '') + '">' + impactText(opt.impact) + '</em><p>' + opt.label + '</p>' +
       '</div>';
-    }).join('');
+    }).join('') || '<p class="story-log-open">Belum ada dilema yang kamu putuskan.</p>';
     var route = branchInfo('route', state.route);
     var strategy = branchInfo('strategy', state.strategy);
     return '<div class="story-log">' + rows +
@@ -2781,7 +2788,7 @@
 
   function startTrial() {
     if (!trialUnlocked()) {
-      toast('Selesaikan Tahap 2 — Berkas Penuntutan untuk membuka Berkas Dakwaan.', 'bad');
+      toast('Selesaikan Tahap 2 untuk membukanya.', 'bad');
       return;
     }
 
@@ -5052,6 +5059,11 @@
   /* ================================================================
      PETA KARIER & RAPOR
      ================================================================ */
+  function lockedCardHtml(note) {
+    return '<div class="special-card is-locked"><div class="special-main"><div class="special-seal">?</div>' +
+      '<div class="special-copy"><p class="eyebrow">Terkunci</p><h2>Belum terungkap</h2><p>' + note + '</p></div></div></div>';
+  }
+
   function specialCardHtml(caseIdx) {
     var data = specialCaseData(caseIdx);
     var run = specialRun(caseIdx);
@@ -5078,7 +5090,7 @@
     var note = !unlocked
       ? (caseIdx === 1
         ? 'Selesaikan Operasi Khusus I untuk membuka kasus TPPU.'
-        : 'Selesaikan delapan tahap karier untuk membuka kasus khusus.')
+        : 'Kelanjutannya terbuka setelah semua tahap inti selesai.')
       : replaying
         ? 'Replay Operasi ' + (caseIdx === 1 ? 'II' : 'I') + ' · lanjut fase ' + (next + 1) + '. Rekor ' + best + '/300.'
         : done
@@ -5093,7 +5105,9 @@
       : '<button class="btn ' + (done ? 'btn-ghost' : 'btn-gold') + ' btn-small" id="map-special-' + caseIdx + '" type="button">' +
         (replaying ? 'Lanjutkan Fase ' + (next + 1) : done ? 'Ulangi Operasi' : next === 0 ? 'Mulai Operasi' : 'Lanjutkan Fase ' + (next + 1)) + '</button>';
 
-    return '<div class="special-card ' + (caseIdx === 1 ? 'case-two ' : '') + (!unlocked ? 'is-locked' : '') + ' ' + (done ? 'is-done' : '') + '">' +
+    if (!unlocked) return caseIdx === 0 ? lockedCardHtml(note) : '';
+
+    return '<div class="special-card ' + (caseIdx === 1 ? 'case-two ' : '') + (done ? 'is-done' : '') + '">' +
       '<div class="special-main">' +
         '<div class="special-seal">' + icon(caseIdx === 1 ? 'search' : 'shield') + '</div>' +
         '<div class="special-copy">' +
@@ -5129,7 +5143,9 @@
       ? '<button class="btn btn-ghost btn-small" type="button" disabled>Terkunci</button>'
       : '<button class="btn btn-gold btn-small" id="map-agung" type="button">' + (best ? 'Ulangi Sidang' : 'Mulai Sidang') + '</button>';
 
-    return '<div class="special-card agung-card ' + (!unlocked ? 'is-locked' : '') + '">' +
+    if (!unlocked) return '';
+
+    return '<div class="special-card agung-card">' +
       '<div class="special-main">' +
         '<div class="special-seal">' + icon('gavel') + '</div>' +
         '<div class="special-copy">' +
@@ -5204,10 +5220,9 @@
       '</div>' +
       '<div class="daily-card community-card community-advanced-card ' + (state.communityAdvancedBest >= 90 ? 'is-done' : '') + '">' +
         '<div class="daily-copy">' +
-          '<p class="eyebrow">Berkas Pengabdian II</p>' +
-          '<h2>Jaksa Pembina Utama</h2>' +
-          '<p>Delapan situasi lanjutan. Tentukan program, lalu pilih langkah penanganan yang tepat.</p>' +
-          (!advancedUnlocked ? '<p class="daily-lock">Terkunci: raih 85+ pada Berkas Pengabdian.</p>' : '') +
+          (advancedUnlocked
+            ? '<p class="eyebrow">Berkas Pengabdian II</p><h2>Jaksa Pembina Utama</h2><p>Delapan situasi lanjutan. Tentukan program, lalu pilih langkah penanganan yang tepat.</p>'
+            : '<p class="eyebrow">Terkunci</p><h2>Belum terungkap</h2><p class="daily-lock">Raih 85+ pada Berkas Pengabdian.</p>') +
         '</div>' +
         '<div class="daily-side">' +
           (state.communityAdvancedBest ? '<span class="daily-streak">Rekor <strong>' + state.communityAdvancedBest + '/100</strong></span>' : '') +
@@ -5216,10 +5231,9 @@
       '</div>' +
       '<div class="daily-card community-card trial-card ' + (state.trialBest >= 270 ? 'is-done' : '') + '">' +
         '<div class="daily-copy">' +
-          '<p class="eyebrow">Berkas Dakwaan</p>' +
-          '<h2>Meja Penuntut</h2>' +
-          '<p>Tiga berkas, tiga fase: pilih pasal dakwaan, ajukan empat alat bukti, lalu jawab eksepsi penasihat hukum.</p>' +
-          (!trialOpen ? '<p class="daily-lock">Terkunci: selesaikan Tahap 2 — Berkas Penuntutan.</p>' : '') +
+          (trialOpen
+            ? '<p class="eyebrow">Berkas Dakwaan</p><h2>Meja Penuntut</h2><p>Tiga berkas, tiga fase: pilih pasal dakwaan, ajukan empat alat bukti, lalu jawab eksepsi penasihat hukum.</p>'
+            : '<p class="eyebrow">Terkunci</p><h2>Belum terungkap</h2><p class="daily-lock">Selesaikan Tahap 2.</p>') +
         '</div>' +
         '<div class="daily-side">' +
           (state.trialBest ? '<span class="daily-streak">Rekor <strong>' + state.trialBest + '/300</strong></span>' : '') +
@@ -5231,14 +5245,9 @@
       agungCardHtml() +
       reviewCardHtml() +
       '<div class="map-foot map-foot-extra">' +
-        '<button class="btn btn-ghost btn-small" id="map-shadow" type="button"' + (completedCount() < D.stages.length ? ' disabled' : '') + '>Berkas Bayangan</button>' +
-        '<button class="btn btn-ghost btn-small" id="map-black" type="button"' + (shadowDoneCount() < D.story.shadow.scenes.length ? ' disabled' : '') + '>Berkas Hitam</button>' +
-        '<button class="btn btn-ghost btn-small" id="map-red" type="button"' + (blackDoneCount() < D.story.black.scenes.length ? ' disabled' : '') + '>Berkas Merah</button>' +
-        '<button class="btn btn-ghost btn-small" id="map-yellow" type="button"' + (redDoneCount() < D.story.red.scenes.length ? ' disabled' : '') + '>Berkas Kuning</button>' +
-        D.story.colorArcs.map(function (arc, i) {
-          var prev = i ? D.story.colorArcs[i - 1].jenjang : '';
-          var label = prev === arc.jenjang ? '' : '<span class="arc-stage-label">' + arc.jenjang + '</span>';
-          return label + '<button class="btn btn-ghost btn-small" id="map-' + arc.id + '" type="button"' + (!arcUnlocked(arc.id) ? ' disabled' : '') + '>' + arc.title + '</button>';
+        openFiles().map(function (f, i, list) {
+          var label = f.jenjang && (!i || list[i - 1].jenjang !== f.jenjang) ? '<span class="arc-stage-label">' + f.jenjang + '</span>' : '';
+          return label + '<button class="btn btn-ghost btn-small" id="map-' + f.id + '" type="button">' + f.title + '</button>';
         }).join('') +
       '</div>' +
     '</div>';
@@ -5253,13 +5262,20 @@
     var cards = D.stages.map(function (s, i) {
       var sc = state.scores[i];
       var locked = i > 0 && state.scores[i - 1] === null;
-      var stateLabel = sc !== null ? 'Selesai' : locked ? 'Terkunci' : 'Siap';
+      var stateLabel = sc !== null ? 'Selesai' : 'Siap';
       var thresholds = [40, 65, 85];
       var stars = thresholds.map(function (min) {
         return '<svg class="' + (sc !== null && sc >= min ? 'on' : '') + '" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true">' + ICONS.star + '</svg>';
       }).join('');
 
-      return '<article class="stage-card ' + (locked ? 'locked' : '') + ' ' + (sc !== null ? 'done' : '') + '">' +
+      if (locked) {
+        return '<article class="stage-card locked">' +
+          '<div class="stage-card-top"><span class="stage-num">' + pad2(s.id) + '</span><span class="stage-state">Terkunci</span></div>' +
+          '<div class="stage-body"><h2>Belum terungkap</h2><p class="stage-desc">Selesaikan Tahap ' + (s.id - 1) + ' untuk membuka berkas ini.</p></div>' +
+        '</article>';
+      }
+
+      return '<article class="stage-card ' + (sc !== null ? 'done' : '') + '">' +
         '<div class="stage-card-top">' +
           '<span class="stage-num">' + pad2(s.id) + '</span>' +
           '<span class="stage-icon">' + icon(s.icon) + '</span>' +
@@ -5275,7 +5291,7 @@
         '</div>' +
         '<div class="stage-card-foot">' +
           '<div class="stars" aria-label="Bintang">' + stars + '</div>' +
-          '<button class="btn ' + (sc !== null ? 'btn-ghost' : 'btn-gold') + ' btn-small" data-stage="' + s.id + '" type="button"' + (locked ? ' disabled' : '') + '>' +
+          '<button class="btn ' + (sc !== null ? 'btn-ghost' : 'btn-gold') + ' btn-small" data-stage="' + s.id + '" type="button">' +
             (sc !== null ? 'Ulangi' : 'Mulai') +
           '</button>' +
         '</div>' +
@@ -5287,7 +5303,7 @@
         '<div>' +
           '<p class="eyebrow">Peta Karier</p>' +
           '<h1 class="map-title">Jalur Karier Adhyaksa</h1>' +
-          '<p class="map-sub">Delapan tahap berurutan. Mulai dari satu berkas; mode latihan dan cerita bisa dibuka kapan saja.</p>' +
+          '<p class="map-sub">Setiap tahap yang selesai membuka tahap berikutnya. Mode latihan bisa dibuka kapan saja.</p>' +
         '</div>' +
         '<div class="map-status">' +
           '<div class="rank-chip"><span>Jabatan saat ini</span><strong>' + rank.name + '</strong><em>' + rank.rank + ' · ' + rank.echelon + '</em></div>' +
@@ -5335,7 +5351,7 @@
     document.getElementById('map-daily').onclick = function () { Sound.click(); startDaily(); };
     document.getElementById('map-community').onclick = function () { Sound.click(); startCommunity(); };
     document.getElementById('map-trial').onclick = function () {
-      if (!trialUnlocked()) { toast('Selesaikan Tahap 2 — Berkas Penuntutan untuk membuka Berkas Dakwaan.', 'bad'); return; }
+      if (!trialUnlocked()) { toast('Selesaikan Tahap 2 untuk membukanya.', 'bad'); return; }
       Sound.click(); startTrial();
     };
     var advancedBtn = document.getElementById('map-community-advanced');
@@ -5394,7 +5410,26 @@
           '<p class="final-cert-line">Program Edukasi JAKSA: Penjaga Keadilan · ' + new Date().toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' }) + '</p>' +
           '<div class="final-predikat">Predikat <strong>' + pred.name + '</strong> · ' + pred.desc + '</div>' +
           '<div class="final-score"><strong>' + total + '</strong><span>/ ' + max + ' poin</span></div>' +
-          '<p class="final-meta">Lencana <strong>' + state.badges.length + '/' + D.badges.length + '</strong> · Operasi I <strong>' + specialMeta + '</strong> · Operasi II <strong>' + specialMeta2 + '</strong> · Sidang Agung <strong>' + agungMeta + '</strong> · Tantangan harian <strong>' + state.stats.dailyCount + '</strong> · Berkas Pengabdian <strong>' + (state.communityBest ? state.communityBest + '/100' : '—') + '</strong> · Pengabdian II <strong>' + (state.communityAdvancedBest ? state.communityAdvancedBest + '/100' : '—') + '</strong> · Berkas Dakwaan <strong>' + (state.trialBest ? state.trialBest + '/300' : '—') + '</strong> · Streak <strong>' + currentStreak() + ' hari</strong> · Integritas <strong>' + state.integrity + '/100</strong>' + (state.prestige ? ' · Prestise <strong>' + state.prestige + '</strong>' : '') + (state.route ? ' · Jalur <strong>' + branchInfo('route', state.route).title + '</strong>' : '') + (state.strategy ? ' · Strategi <strong>' + branchInfo('strategy', state.strategy).title + '</strong>' : '') + ' · Berkas Bayangan <strong>' + shadowDoneCount() + '/4' + (shadowEnding() ? ' · ' + shadowEnding().title : '') + '</strong>' + ' · Berkas Hitam <strong>' + blackDoneCount() + '/5' + (blackEnding() ? ' · ' + blackEnding().title : '') + '</strong>' + ' · Berkas Merah <strong>' + redDoneCount() + '/6' + (redEnding() ? ' · ' + redEnding().title : '') + '</strong>' + ' · Berkas Kuning <strong>' + yellowDoneCount() + '/' + yellowTotalCount() + (yellowEnding() ? ' · ' + yellowEnding().title : '') + '</strong>' + ' · Berkas Warna <strong>' + colorComplete + '/' + D.story.colorArcs.length + '</strong>' + '</p>' +
+          '<p class="final-meta">' + [
+            ['Lencana', state.badges.length],
+            ['Operasi I', specialUnlocked(0) ? specialMeta : ''],
+            ['Operasi II', specialUnlocked(1) ? specialMeta2 : ''],
+            ['Sidang Agung', agungUnlocked() ? agungMeta : ''],
+            ['Tantangan harian', state.stats.dailyCount],
+            ['Berkas Pengabdian', state.communityBest ? state.communityBest + '/100' : ''],
+            ['Pengabdian II', state.communityAdvancedBest ? state.communityAdvancedBest + '/100' : ''],
+            ['Berkas Dakwaan', state.trialBest ? state.trialBest + '/300' : ''],
+            ['Streak', currentStreak() ? currentStreak() + ' hari' : ''],
+            ['Integritas', state.integrity + '/100'],
+            ['Prestise', state.prestige],
+            ['Jalur', state.route ? branchInfo('route', state.route).title : ''],
+            ['Strategi', state.strategy ? branchInfo('strategy', state.strategy).title : ''],
+            ['Berkas Bayangan', shadowEnding() ? shadowEnding().title : ''],
+            ['Berkas Hitam', blackEnding() ? blackEnding().title : ''],
+            ['Berkas Merah', redEnding() ? redEnding().title : ''],
+            ['Berkas Kuning', yellowEnding() ? yellowEnding().title : ''],
+            ['Berkas warna tuntas', colorComplete]
+          ].filter(function (row) { return row[1]; }).map(function (row) { return row[0] + ' <strong>' + row[1] + '</strong>'; }).join(' · ') + '</p>' +
           '<div class="final-story"><p class="story-beat-label">Epilog · ' + endingLabel(ending) + '</p><p>' + ending.short + (branchEndText('route') ? ' ' + branchEndText('route') : '') + (branchEndText('strategy') ? ' ' + branchEndText('strategy') : '') + '</p></div>' +
         '</div>' +
         '<div class="stage-bars">' + D.stages.map(function (s, i) {
@@ -5633,8 +5668,8 @@
       ['Streak harian', currentStreak() + ' hari'],
       ['Skor harian terbaik', state.stats.bestDaily || '—'],
       ['Operasi dimainkan', state.stats.opsPlays],
-      ['Fase operasi I', specialPhaseText(0)],
-      ['Fase operasi II', specialPhaseText(1)],
+      ['Fase operasi I', specialUnlocked(0) ? specialPhaseText(0) : '—'],
+      ['Fase operasi II', specialUnlocked(1) ? specialPhaseText(1) : '—'],
       ['Rekor operasi I', state.specialBest ? state.specialBest + '/300' : '—'],
       ['Rekor operasi II', state.special2Best ? state.special2Best + '/300' : '—'],
       ['Sidang Agung dimainkan', state.gauntletRuns],
@@ -5651,23 +5686,25 @@
       ['Rekor pengabdian II', state.communityAdvancedBest ? state.communityAdvancedBest + '/100' : '—'],
       ['Berkas dakwaan', state.trialRuns],
       ['Rekor berkas dakwaan', state.trialBest ? state.trialBest + '/300' : '—'],
-      ['Dilema diputuskan', dilemmaDoneCount() + '/' + D.story.dilemmas.length],
+      ['Dilema diputuskan', dilemmaDoneCount()],
       ['Jejak integritas', state.integrity + '/100'],
-      ['Akhir cerita', storyEnding().title],
+      ['Akhir cerita', storyDoneCount() === D.story.chapters.length ? storyEnding().title : '—'],
       ['Jalur investigasi', branchInfo('route', state.route) ? branchInfo('route', state.route).title : '—'],
       ['Strategi akhir', branchInfo('strategy', state.strategy) ? branchInfo('strategy', state.strategy).title : '—'],
-      ['Berkas warna', D.story.colorArcs.filter(function (arc) { return arcDone(arc.id) === arc.scenes.length; }).length + '/' + D.story.colorArcs.length],
+      ['Berkas warna tuntas', D.story.colorArcs.filter(function (arc) { return arcDone(arc.id) === arc.scenes.length; }).length],
       ['Prestise', state.prestige ? state.prestige : '—']
-    ].map(function (row) {
+    ].filter(function (row, i) {
+      // Enam baris inti selalu tampil; sisanya menunggu sampai ada isinya.
+      return i < 6 || (row[1] && row[1] !== '—' && !/^0(\/| hari)/.test(row[1]));
+    }).map(function (row) {
       return '<div class="progress-stat"><span>' + row[0] + '</span><strong>' + row[1] + '</strong></div>';
     }).join('');
 
-    var cards = D.badges.map(function (b) {
-      var on = state.badges.indexOf(b.id) !== -1;
-      return '<article class="badge-card ' + (on ? 'on' : 'locked') + '">' +
+    var cards = D.badges.filter(function (b) { return state.badges.indexOf(b.id) !== -1; }).map(function (b) {
+      return '<article class="badge-card on">' +
         '<span class="badge-icon">' + icon(b.icon) + '</span>' +
         '<div class="badge-copy"><h4>' + b.name + '</h4><p>' + b.desc + '</p></div>' +
-        '<span class="badge-status">' + (on ? 'Terbuka' : 'Terkunci') + '</span>' +
+        '<span class="badge-status">Terbuka</span>' +
       '</article>';
     }).join('');
 
@@ -5676,8 +5713,9 @@
       competencyHtml() +
       '<h3>Statistik Karier</h3>' +
       '<div class="progress-grid">' + stats + '</div>' +
-      '<h3>Koleksi lencana <span class="count-chip">' + unlocked + '/' + D.badges.length + '</span></h3>' +
+      '<h3>Koleksi lencana <span class="count-chip">' + unlocked + '</span></h3>' +
       '<div class="badge-grid">' + cards + '</div>' +
+      (unlocked < D.badges.length ? '<p class="competency-lede">Lencana lain belum terungkap. Namanya baru muncul setelah kamu meraihnya.</p>' : '') +
       '<div class="progress-actions"><button class="btn btn-ghost btn-small" id="progress-glossary" type="button">Buka Glosarium</button></div>';
   }
 

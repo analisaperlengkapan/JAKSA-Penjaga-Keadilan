@@ -8,15 +8,15 @@
 // =====================================================================
 
 @@CAST
-gunadi | Gunadi Prawira | GP | Kepala Kejaksaan Tinggi Kepulauan Sagara | Kajati | #b9b3a0 | uniform grey glasses | Gunadi Prawira, kepala kejaksaan tinggi yang tujuh bulan lagi pensiun. Ramah kepada semua orang, dan menandatangani apa pun yang map-nya rapi.
-meilani | Meilani Hutapea | MH | Asisten Pemulihan Aset · Kejati Kepulauan Sagara | Aspema | #d9a58c | uniform short | Meilani Hutapea, penanggung jawab barang rampasan. Bicaranya tajam, bukunya rapi, dan semua orang mencurigainya karena ia yang memegang kunci dermaga.
-yusran | Yusran Halim | YH | Asisten Pengawasan · Kejati Kepulauan Sagara | Aswas | #8fae9b | uniform peci grey | Yusran Halim, asisten pengawasan. Empat belas tahun memeriksa jaksa lain, selalu datang paling pagi, dan membuatkan kopi untuk siapa pun yang datang kedua.
-tuwo | Rasyid Tuwo | RT | Nakhoda KM Cahaya Laut 12 | Nakhoda | #7f8b96 | beard cap | Rasyid Tuwo, nakhoda kapal penangkap ikan yang hafal semua celah patroli dan mencatat semuanya, karena ia tidak percaya kepada siapa pun yang membayarnya.
-sarpin | Sarpin | SP | Pengayuh Becak · "Direktur" CV Tunas Bahari | Direktur di atas kertas | #c0a27a | cap mustache | Sarpin, pengayuh becak di Pasar Muara. Menurut akta perusahaan, ia memiliki tiga kapal dan pernah menang lelang negara dua kali.
+gunadi | Gunadi Prawira | GP | Kepala Kejaksaan Tinggi Kepulauan Sagara | Kajati | #b9b3a0 | uniform grey glasses | Dikenal ramah oleh semua orang, termasuk oleh mereka yang seharusnya takut kepadanya.
+meilani | Meilani Hutapea | MH | Asisten Pemulihan Aset · Kejati Kepulauan Sagara | Aspema | #d9a58c | uniform short | Bicaranya tajam, bukunya rapi, dan ia sudah lama tahu apa yang orang katakan di belakangnya.
+yusran | Yusran Halim | YH | Asisten Pengawasan · Kejati Kepulauan Sagara | Aswas | #8fae9b | uniform peci grey | Empat belas tahun memeriksa jaksa lain. Membuatkan kopi untuk siapa pun yang datang kedua.
+tuwo | Rasyid Tuwo | RT | Nakhoda KM Cahaya Laut 12 | Nakhoda | #7f8b96 | beard cap | Tahu semua celah patroli, dan mencatat semuanya, karena ia tidak percaya kepada siapa pun yang membayarnya.
+sarpin | Sarpin | SP | Pengayuh Becak · "Direktur" CV Tunas Bahari | Direktur di atas kertas | #c0a27a | cap mustache | Menurut akta perusahaan, ia memiliki tiga kapal dan dua kali memenangkan lelang negara.
 @@END
 
 // ---------------------------------------------------------------------
-@@ACT 13 | Kapal yang Dilelang Tiga Kali | Barang rampasan negara, sebelas orang di ruang es, dan pengawas yang tidak diawasi siapa pun | Wakil Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Kepulauan Sagara
+@@ACT 13 | Laut Sagara | Sembilan belas kapal sitaan, seorang juru kunci, dan provinsi yang lebih banyak airnya daripada tanahnya | Wakil Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Kepulauan Sagara
 @summary Mutasi pertamamu sebagai orang kedua di sebuah provinsi. Kapal pencuri ikan dirampas, dilelang negara, dibeli pemilik lamanya lewat orang lain, berganti nama, dan kembali mencuri. Seseorang di dalam kantor memberi tahu mereka kapan laut kosong.
 @promote Promosi lintas provinsi: SK Jaksa Agung mengangkatmu sebagai Wakil Kepala Kejaksaan Tinggi Kepulauan Sagara. Dua hari perjalanan laut dan udara dari Nusa Karya. Pangkatmu tetap Jaksa Utama Pratama, tetapi kini setiap bidang di satu provinsi melapor kepadamu lebih dulu.
 @jenjang wakajati
@@ -46,7 +46,7 @@ sarpin | Sarpin | SP | Pengayuh Becak · "Direktur" CV Tunas Bahari | Direktur d
 narrator: Kepulauan Sagara lebih banyak airnya daripada tanahnya. Kantor Kejati berdiri menghadap pelabuhan, sehingga dari jendela ruang Wakajati kamu bisa menghitung barang bukti sambil minum kopi.
 gunadi: Selamat datang, Wakajati. Saya tujuh bulan lagi pensiun, jadi saya orang paling santai di gedung ini. Tanda tangan saya cepat, tetapi hati saya baik.
 narrator: Selama bersalaman denganmu, ia menandatangani tiga surat. Tidak satu pun ia baca.
-yusran: Yusran, Asisten Pengawasan. Saya datang pukul lima setiap pagi, Pak. Kalau Bapak butuh orang yang bisa dipercaya di sini, pintu saya yang paling dekat dengan musala.
+yusran: Saya datang pukul lima setiap pagi, Pak. Kalau Bapak butuh orang yang bisa dipercaya di sini, pintu saya yang paling dekat dengan musala.
 narrator: Sore itu kamu turun ke dermaga. Sembilan belas kapal berbaris rapat, catnya mengelupas, tali tambatnya berlumut. Seekor kucing tidur di atas kemudi kapal yang nilainya empat miliar.
 meilani: Saya yang memegang kuncinya, Pak. Kalau ada kapal yang hilang, saya yang dicari. Kalau tidak ada yang hilang, saya juga yang dicari. Jadi lebih baik Bapak dengar dari saya dulu.
 narrator: Meilani memanggil juru kunci dermaga, lelaki tua dengan sebuah batu di tangan. Ia mengetuk lambung satu per satu, mendengarkan, lalu berhenti di depan sebuah kapal biru. "Yang ini sudah tiga kali saya jaga, Pak. Namanya saja yang baru."
@@ -84,9 +84,9 @@ narrator: Meilani memanggil juru kunci dermaga, lelaki tua dengan sebuah batu di
 @place Muara Sagara · Dermaga Patroli
 @time Tahun 8 · Bulan ke-12 · 02.30
 @bg sea
-@focus Membedakan pelaku dari korban: korban perdagangan orang yang dipaksa melakukan tindak pidana tidak dipidana.
+@focus Memeriksa awak kapal yang tertangkap: siapa pelaku, siapa korban, dan apa akibat hukumnya.
 @note KM Cahaya Laut 12 ditangkap mencuri ikan. Dua puluh tiga orang di atas kapal. Sebelas di antaranya ditemukan terkunci di ruang es.
-rendra: Rendra Wiguna, komandan patroli. Maaf membangunkan, Pak. Biasanya saya serahkan kapal dan daftar tersangka, lalu pulang. Malam ini saya tidak tahu harus menulis apa di daftarnya.
+rendra: Maaf membangunkan, Pak. Biasanya saya serahkan kapal dan daftar tersangka, lalu pulang. Malam ini saya tidak tahu harus menulis apa di daftarnya.
 narrator: Ia membuka palka. Uap dingin naik seperti napas. Di antara balok es dan ikan yang belum sempat membeku, sebelas orang duduk berhimpitan, menutup mata dari cahaya senter.
 tuwo: Mereka awak saya. Pemalas. Saya suruh mereka mendinginkan ikan, mereka malah tidur.
 narrator: Gembok palka itu berada di sisi luar.
@@ -125,7 +125,7 @@ udin: Agen bilang gajinya tiga kali lipat. KTP saya dipegang mereka. Sejak itu s
 @place Kejati Kepulauan Sagara · Ruang Wakajati
 @time Tahun 8 · Bulan ke-12 · 23.15
 @bg archive
-@focus Membaca bukti surat yang disandikan; dugaan pelanggaran oleh pejabat pengawas dan jalur pelaporannya.
+@focus Membaca bukti surat yang disandikan, dan menentukan kepada siapa hasilnya boleh dilaporkan.
 @note Buku nakhoda memuat pembayaran bulanan kepada seseorang yang "memberi tahu sebelum patroli". Namanya ditulis dengan sandi.
 @puzzle TBXTB. Lima huruf yang harus dibaca dari arah yang salah.
 narrator: Buku itu disita, difoto, dan diberi nomor. Salinannya kini terbuka di mejamu, di bawah lampu yang mengundang laron.
@@ -204,7 +204,7 @@ narrator: Tidak ada yang menjawab. Di luar jendela, sebuah kapal penangkap ikan 
 > Pulpenmu bergerak lebih cepat daripada yang kamu kira. KM Bintang Rezeki terjual dalam sebelas menit.
 ! Paraf pejabat yang mengetahui adanya kejanggalan bukan formalitas. Membiarkan lelang yang diduga diatur berarti ikut memungkinkannya.
 
-=== 3604 | Yang Datang Paling Pagi
+=== 3604 | Laut yang Selalu Kosong
 @place Kejati Kepulauan Sagara · Lantai Dua
 @time Tahun 9 · Bulan ke-4 · 04.50
 @bg office
@@ -212,7 +212,7 @@ narrator: Tidak ada yang menjawab. Di luar jendela, sebuah kapal penangkap ikan 
 @note Tiga operasi patroli berturut-turut menemukan laut yang kosong. Hanya lima orang yang tahu jadwalnya. Kapal induk para pencuri ikan diperkirakan melintas malam ini.
 narrator: Tiga kali Rendra berangkat, tiga kali ia pulang dengan foto laut yang tenang. "Laut tidak pernah sekosong itu, Pak," katanya di telepon. "Kosong seperti rumah yang penghuninya baru saja keluar."
 narrator: Pukul lima kurang sepuluh kamu sudah di kantor. Satu lampu menyala di lantai dua, di pintu yang paling dekat dengan musala.
-yusran: Pagi, Pak. Bapak mendahului saya hampir saja. Kopi? Kalau orang lain datang sepagi ini, saya curiga. Kalau Bapak, saya senang.
+yusran: Pagi, Pak. Hampir saja Bapak mendahului saya. Kopi? Kalau orang lain datang sepagi ini, saya curiga. Kalau Bapak, saya senang.
 narrator [?b_sandi_aswas]: Kopinya enak. Itu yang paling mengganggumu. Kamu menghirup kopi buatan orang yang namanya kamu baca dari belakang, dan ia menanyakan kabar keluargamu dengan tulus.
 yusran: Empat belas tahun saya memeriksa jaksa, Pak. Dua puluh tiga orang saya jatuhi hukuman. Tidak satu pun yang pernah bertanya siapa yang memeriksa saya.
 yusran [!b_sandi_aswas]: Sabar soal patroli itu, Pak. Laut di utara memang sulit bulan begini.
@@ -288,7 +288,7 @@ narrator: Nakhoda kapal induk duduk tenang di tangga. "Silakan catat semuanya," 
 > Rendra menatapmu sampai kamu sendiri mendengar apa yang baru saja kamu ucapkan. "Saya anggap Bapak lelah," katanya. Ia tidak pernah melaporkannya. Ia juga tidak pernah lagi menurunkan perahu karet untukmu.
 ! Pemusnahan kapal hanya dapat dilakukan menurut undang-undang dan penetapan yang berwenang. Merusak barang bukti dengan sengaja adalah tindak pidana, apa pun alasannya.
 
-=== 3605 | Direktur yang Mengayuh Becak
+=== 3605 | Alamat Sang Direktur
 @place Muara Sagara · Pasar Muara
 @time Tahun 9 · Bulan ke-6
 @bg market
@@ -312,11 +312,11 @@ narrator [!b_rekening_diam]: Tunas lagi. Kamu mengira akar itu tertinggal dua ha
 > Dua minggu kemudian, pohon ketapang itu menjadi kantor pusat perusahaan lain. Becaknya baru.
 ! Orang yang namanya dipinjam mungkin tidak bersalah, tetapi ia saksi penting. Melepasnya tanpa keterangan memutus satu-satunya jalan menuju pengendali.
 
-=== 3606 | Pengawas yang Tidak Diawasi
+=== 3606 | Lima Cangkir Kopi
 @place Kejati Kepulauan Sagara · Ruang Asisten Pengawasan
 @time Tahun 9 · Bulan ke-7 · 05.00
 @bg office
-@focus Pelanggaran oleh pejabat pengawas: pemeriksaan disiplin, pidana, dan penanganan data pegawai yang ia kumpulkan.
+@focus Memeriksa rekan sendiri: jalur disiplin, jalur pidana, dan penanganan data pegawai yang ditemukan.
 @note Tim pengawasan dari Kejaksaan Agung tiba tanpa pemberitahuan. Yusran Halim menerima mereka seperti menerima tamu yang sudah lama ditunggu.
 narrator: Satu lampu menyala di lantai dua. Kali ini kamu datang bersama tiga pemeriksa dari Jakarta. Di meja sudah tersedia lima cangkir. Yusran menghitung langkah kaki di tangga dan menuang kopi sesuai jumlahnya.
 yusran: Duduk, Pak. Saya sudah lama ingin tahu siapa yang akhirnya datang lebih pagi dari saya.
@@ -342,7 +342,7 @@ narrator: Dari laci, Yusran mengeluarkan sebuah buku bersampul hitam dan mendoro
 > Sembilan melapor sendiri. Enam menawarkan sesuatu. Delapan tidak pernah lagi menatap matamu di lorong, dan kamu mulai mengerti bagaimana Yusran memulainya.
 ! Memberi kesempatan melapor terdengar bijak, tetapi melakukannya di luar jalur resmi menaruh kuasa besar di tangan satu orang, persis cara buku itu semula dipakai.
 * [1 i-4] Bakar buku itu di halaman belakang. Dua puluh tiga karier tidak pantas hancur oleh catatan seorang pengkhianat.
-> Apinya kecil dan cepat. Pekan berikutnya, seseorang mengirim fotokopi halaman pertama ke meja redaksi. Tentu saja Yusran punya salinannya.
+> Apinya kecil dan cepat. Pekan berikutnya, seseorang mengirim fotokopi halaman pertama ke meja redaksi. Orang yang empat belas tahun memeriksa jaksa tidak pernah menyimpan bukti hanya di satu tempat.
 ! Memusnahkan bukti dugaan pelanggaran adalah pelanggaran baru, sekalipun niatnya melindungi. Mereka yang tidak bersalah juga kehilangan kesempatan dibersihkan namanya.
 
 === 3607 | Nama yang Tidak Diganti Lagi
@@ -382,7 +382,7 @@ meilani: Kapal-kapal ini harus ke mana, Pak? Kalau dilelang, saya takut bertemu 
 Kamu menolak SK ke Kepulauan Sagara dan memilih tetap di ruangan yang sudah kamu kenal. Dua tahun kemudian ruangan itu masih sama. Orang-orang di sekitarnya tidak.
 epi endah: Saya pernah melihat orang menolak karena takut, dan orang menolak karena setia. Dari luar, keduanya kelihatan sama, {nama}.
 epi maya: Saya dimutasi bulan depan, Pak. Semua orang dimutasi. Bapak tidak pernah tanya kenapa hanya Bapak yang tidak.
-epi narrator: Kapal-kapal di Laut Sagara terus berganti nama. Tidak ada yang menghitungnya, karena orang yang seharusnya menghitung memilih tidak berangkat.
+epi narrator: Di Kepulauan Sagara ada sesuatu yang seharusnya dihitung ulang. Tidak ada yang menghitungnya, karena orang yang seharusnya menghitung memilih tidak berangkat.
 
 @@ENDING tanda_tangan_keempat | Tanda Tangan Keempat | early
 KM Bintang Rezeki dilelang untuk keempat kalinya, dengan parafmu di sudut kanan bawah. Dokumennya lengkap. Semua dokumennya selalu lengkap.
@@ -399,5 +399,5 @@ epi narrator: Namamu diukir di tugu dermaga. Setiap pagi pukul lima, seseorang m
 @@ENDING penjaga_laut | Penjaga Laut | early
 Kamu tidak kembali ke Nusa Karya. Kamu menjaga laut yang tidak pernah lagi sekosong dulu.
 epi meilani: Dermaga sudah sepi, Pak. Dulu saya takut kalau sepi. Sekarang saya bawa anak saya memancing di situ.
-epi narrator: Dua bulan setelah teleponnya, kamu melihat berita dari Bandar Karya: sebuah mobil dinas, bundaran, asap. Kamu memutar ulang percakapan terakhir itu berkali-kali. "Lebih selamat daripada yang kamu kira."
+epi narrator: Dua bulan setelah teleponnya, satu berita dari Bandar Karya membuatmu memutar ulang percakapan terakhir itu berkali-kali. "Lebih selamat daripada yang kamu kira." Kamu tidak pernah tahu apa yang ia ketahui malam itu.
 epi merpati: "Kamu menutup satu pelabuhan. Kapalnya masih ada. Pertanyaannya masih ada. Hanya kamu yang tidak lagi di dalam cerita ini."
