@@ -177,11 +177,13 @@ narrator [?presiden_saksi]: Presiden turun dari mobil tanpa sirene, membawa pens
 narrator [!presiden_saksi]: Kamu tidak memanggilnya. Presiden datang sendiri, membawa surat permintaan untuk diperiksa. "Kalau Jaksa Agung tidak memanggil saya, rakyat akan mengira saya yang melarangnya."
 you: Silakan duduk, Saudara Saksi.
 arifin: (duduk, lalu mengukur tinggi meja dengan matanya) Kursi saya lebih rendah daripada kursi Anda. Bagus. Biarkan begitu.
+arifin [?istana_diselidiki]: Saya berjanji tidak akan menelepon Anda soal ini. Tiga kali saya angkat teleponnya, tiga kali saya letakkan lagi. Itu boleh dicatat.
+arifin [?pintu_samping_dicatat]: Dan saya sudah membaca catatan Anda tentang pintu samping. Bu Utami yang menyerahkannya, bersama surat pengunduran diri. Catatan Anda saya simpan. Suratnya saya kembalikan; ada salah ketik, dan saya butuh dia.
 arifin: Saya menandatangani laporan dana kampanye, termasuk baris "jasa survei dan analisis". Saya tidak membaca rinciannya. Itu kesalahan saya. Apakah itu kejahatan, Bapak yang menentukan, bukan saya, dan bukan mesin di Jenewa.
 arifin: Satu pertanyaan, di luar berita acara. Haruskah saya mundur? Kalau saya mundur, LUMEN kehilangan sasarannya, dan Konvensi kehilangan alasannya.
 ? Bagaimana pemeriksaan Presiden dijalankan?
 * [10 i+2 l+1 +presiden_diperiksa] Seperti saksi lain: pertanyaan yang sama, berita acara lengkap, dan pengumuman hanya soal faktanya.
-> Pemeriksaan berlangsung lima jam. Presiden membaca ulang berita acaranya dua kali, mengoreksi satu ejaan, lalu menandatanganinya dengan pensil sebelum diminta memakai pulpen.
+> Pemeriksaan berlangsung lima jam. Presiden membaca ulang berita acaranya dari halaman pertama, mengoreksi satu ejaan, lalu menandatanganinya dengan pensil sebelum diminta memakai pulpen.
 ! Pemeriksaan saksi, siapa pun dia, mengikuti hukum acara yang sama. Isi keterangan saksi tidak diumumkan agar tidak mengganggu penyidikan.
 < you: Nama lengkap, tempat lahir, pekerjaan. Setelah itu kita mulai dari hari Saudara menandatangani laporan dana kampanye, dan tidak ada yang mewakili Saudara menjawab.
 < arifin: Pekerjaan: Presiden. (berpikir) Kalau kolomnya sempit, tulis dosen saja.
@@ -306,7 +308,9 @@ narrator: Rangga meninggalkan dua kilo kopi di meja penerima tamu, dengan nota p
 narrator: Lobi Gedung Bundar penuh kamera dari tiga puluh negara. Di barisan depan, wartawan dari Jenewa yang dua minggu lalu menulis bahwa Indonesia tidak mampu memeriksa Presidennya.
 narrator [?presiden_bertahan]: Presiden masih menjabat. Di Istana, ia memimpin rapat kabinet seperti biasa, dengan pensil di saku.
 narrator [?korporasi_cakra]: PT Cakra Survei Nusantara sudah berstatus tersangka korporasi. Direksinya dicegah ke luar negeri.
+narrator [?bondan_tersangka]: Bondan ditahan di rutan cabang. Setiap pagi istrinya mengantar lemper, dan setiap pagi petugas mencatatnya di buku titipan: makanan, enam, bungkus daun.
 nadia: Pertanyaan saya sederhana, Pak Jaksa Agung. Kenapa kami harus percaya kejaksaan, bukan LUMEN?
+nadia [?istana_ditunda]: Bapak sendiri sempat menundanya. Saya yang menulis beritanya, di halaman satu.
 narrator: Ia mengucapkannya tanpa senyum. Kamu ingat ia pernah menunggumu semalaman di lobi yang jauh lebih kecil, hanya untuk pertanyaan yang jauh lebih kecil.
 ? Apa yang kamu umumkan?
 * [10 i+3 l+3 +istana_kaca] Fakta hukumnya saja: siapa tersangka, siapa saksi, dan siapa yang menjual data itu ke LUMEN. Yang bersalah ditentukan pengadilan.
@@ -338,6 +342,7 @@ ibu: Ibu sudah isi formulirnya. Pakai huruf besar semua. (bunyi kertas dibalik) 
 @note Malam sebelum pemungutan suara, Endah memintamu bertemu di sebuah masjid kecil di belakang gedung Konvensi. Kamu membawa berkas Sumarni.
 narrator: Masjid kecil itu sepi, hanya seorang marbot yang menyapu teras. Endah duduk di serambi dengan mukena abu-abu, agenda kecilnya di pangkuan. Dulu ia yang mengajarimu duduk tegak di depan hakim. Malam ini punggungnya sendiri yang membungkuk.
 penenun [?istana_kaca]: Aku melihat konferensi persmu. Kamu memeriksa Presidenmu sendiri sepuluh hari sebelum pemungutan suara. Varga bersumpah tidak ada jaksa di dunia yang berani melakukannya. Aku juga dulu percaya itu.
+penenun [?guru_ditolak]: Di Waringin kemarin kamu menolakku sebelum aku selesai bicara. Dulu aku yang mengajarimu menunggu orang selesai. (menggeser agendanya supaya ada tempat) Duduklah. Kali ini aku yang menunggu.
 penenun: Besok semuanya selesai, {nama}. Atau dimulai. Aku hanya ingin melihatmu sekali lagi, sebelum dunia berubah.
 you: Ibu tidak pernah bilang bahwa Ibu yang menuntut bapak saya.
 penenun: (lama tidak menjawab) Jadi ibumu sudah membuka lacinya.
@@ -354,7 +359,7 @@ you: Dan Ibu meneruskannya.
 penenun: Yang sudah kubayar terlalu banyak untuk berhenti. Kamu akan mengerti, kalau kamu pernah punya yang seperti itu.
 narrator [?b_ponsel_lokasi]: Kamu meletakkan berkas di antara kalian: foto Sumarni, pesan "antarkan tas saya", dan data operator.
 you [?b_ponsel_lokasi]: Pukul 05.20 ponsel Ibu ada di kantor Kanopi Advisory. Ibu sudah di bandara sejak 04.50. Mereka memakai nama Ibu untuk menyuruh perempuan yang membersihkan ruangan Ibu setiap pagi naik ke mobil itu. Dua puluh tujuh menit sebelum meledak, ia masih membalas pesan.
-narrator [?b_ponsel_lokasi]: Endah membaca berkas itu tiga kali. Pada kali ketiga, kertasnya bergetar. "Mereka bilang perempuan itu diambil dari kamar jenazah. Varga bersumpah padaku, ia sudah meninggal sebelum diletakkan di sana." Ia menangis tanpa suara, seperti orang yang sudah lupa caranya.
+narrator [?b_ponsel_lokasi]: Endah membaca berkas itu tiga kali. Pada kali ketiga, kertasnya bergetar. "Mereka bilang perempuan itu diambil dari kamar jenazah. Varga bersumpah padaku, ia sudah meninggal sebelum diletakkan di sana." Ia menangis tanpa suara, seolah sudah lupa caranya.
 narrator [!b_ponsel_lokasi]: Kamu menunjukkan foto Sumarni. Endah menatapnya lama. "Namanya aku tahu. Varga bilang ia sudah meninggal sebelum diletakkan di mobil itu." Kamu tidak punya bukti yang bisa membantahnya. Ia menutup berkas itu dan berdiri.
 ? Gurumu baru tahu untuk apa namanya dipakai, atau pura-pura baru tahu. Apa yang kamu minta darinya?
 * [10 i+3 l+3 ?b_ponsel_lokasi +endah_berbalik +b_kunci_penenun +b_halaman_pertama] Minta ia mundur dari komisi, bersaksi besok, dan menyerahkan arsipnya. Katakan jujur bahwa ia tetap akan diadili.

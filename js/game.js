@@ -1460,7 +1460,7 @@
   // Berkas lanjutan yang sudah terbuka, berurutan. Yang belum terbuka tidak disebut namanya.
   function openFiles() {
     var list = [
-      { id: 'shadow', open: storyDoneCount() === D.story.chapters.length, title: 'Berkas Bayangan', note: 'Merah Tua · Pidana Umum', done: shadowDoneCount(), total: D.story.shadow.scenes.length, html: shadowHtml },
+      { id: 'shadow', open: storyDoneCount() === D.story.chapters.length, title: 'Berkas Bayangan', note: 'Merah Tua · Pidum', done: shadowDoneCount(), total: D.story.shadow.scenes.length, html: shadowHtml },
       { id: 'black', open: shadowDoneCount() === D.story.shadow.scenes.length, title: 'Berkas Hitam', note: 'Hitam · arsip internal fiktif', done: blackDoneCount(), total: D.story.black.scenes.length, html: blackHtml },
       { id: 'red', open: blackDoneCount() === D.story.black.scenes.length, title: 'Berkas Merah', note: 'Merah Muda · Pidsus', done: redDoneCount(), total: D.story.red.scenes.length, html: redHtml },
       { id: 'yellow', open: redDoneCount() === D.story.red.scenes.length, title: 'Berkas Kuning', note: 'Kuning Muda · Datun', done: yellowDoneCount(), total: yellowTotalCount(), html: yellowHtml }

@@ -8,7 +8,7 @@
 @@CAST
 benny | Benny Tarigan | BT | Kepala Lapas Kelas I Bandar Karya | Kalapas | #a2967e | short mustache | Selalu bicara soal "kapasitas berlebih", tidak pernah soal ponsel di dalam sel.
 dodi | Dodi Pratama | DP | Mahasiswa · Tersangka Narkotika | Tersangka | #a9bcd0 | short | Sembilan belas tahun, semester tiga. Ditangkap dengan 0,8 gram sabu.
-irawati | Irawati Siahaan | IS | Kepala Bidang Pemberantasan · BNN Provinsi Nusa Karya | Kabid Berantas BNNP | #9fb5a8 | short police | Selalu duduk menghadap pintu, dan selalu tahu siapa yang baru saja keluar.
+irawati | Irawati Siahaan | IS | Kepala Bidang Pemberantasan dan Intelijen · BNN Provinsi Nusa Karya | Kabid Berantas BNNP | #9fb5a8 | short police | Selalu duduk menghadap pintu, dan selalu tahu siapa yang baru saja keluar.
 vania | Vania Kristanti | VK | Kepala Kepatuhan · PT Koinara Digital Aset | Kepatuhan Bursa Kripto | #c3a9c9 | long glasses | Bicara dalam alamat dompet dan nilai hash.
 @@END
 
@@ -68,11 +68,11 @@ benny: (telepon) Pak Kajati, saya dengar ada surat dari warga binaan saya. Mohon
 < kobra: (tertawa pelan) Semua yang duduk di kursi Bapak bilang begitu.
 
 === 3502 | Rehabilitasi
-@place Kejati Nusa Karya · Ruang Rapat Bidang Pidum
+@place Kejati Nusa Karya · Ruang Rapat Bidang Tindak Pidana Umum
 @time Tahun 10 · Bulan ke-12
 @bg office
 @focus Penyelesaian perkara penyalahguna narkotika melalui rehabilitasi; membedakan pemakai, kurir, dan pengedar; penyerahan di bawah pengawasan (Pasal 75 UU Narkotika).
-@note Kejari Lembah Hijau mengajukan persetujuan penyelesaian perkara Dodi Pratama, 19 tahun, melalui rehabilitasi. Barang bukti 0,8 gram sabu. Hasil asesmen terpadu: pemakai tingkat ringan. Seksi Pidum Kejati meminta Kajati memutuskan.
+@note Kejari Lembah Hijau mengajukan persetujuan penyelesaian perkara Dodi Pratama, 19 tahun, melalui rehabilitasi. Barang bukti 0,8 gram sabu. Hasil asesmen terpadu: pemakai tingkat ringan. Bidang Tindak Pidana Umum Kejati meminta Kajati memutuskan.
 @puzzle Pemakai yang membutuhkan rehabilitasi, atau kurir yang perlu dibongkar jaringannya? Lihat isi ponselnya.
 narrator: Berkas Dodi tipis dan rapi: surat permohonan orang tua, surat keterangan kampus, hasil asesmen tim terpadu, dan foto anak muda berkacamata yang tidak berani menatap kamera.
 maya: Asesmennya benar, Pak. Ia memang memakai. Tapi lihat lampiran sembilan: hasil forensik ponselnya. Ada tiga puluh foto pinggir jalan, masing-masing dengan koordinat. Tiang listrik, pot bunga, bawah jembatan.
@@ -177,8 +177,10 @@ kobra: (di ruang pemeriksaan, dengan pendamping LPSK) "Pak Dhe" itu bukan satu o
 kobra: Dan api di Waringin, Pak. Seno memang yang suruh. Tapi uangnya bukan dari Seno. Uangnya dari rekening Garda, transfer dari luar negeri.
 kobra: Orang yang sama yang bayar sipir-sipir di sini. Saya tahu karena rekening yang dulu transfer ke saya, sekarang transfer ke sipir-sipir di sini. Kode beritanya sama: GH-07.
 kobra [?kobra_lolos]: Kilometer 37, Pak. Hujan. Bapak putar balik. Kawan-kawan saya kecewa malam itu. Saya tidak. Saya juga punya anak yang menunggu.
+kobra [?kobra_dijanjikan]: Remisi yang Bapak janjikan malam itu tidak saya tagih, Pak. Orang-orang di sini sudah menagihkannya duluan. (menunjuk tulang rusuknya)
 narrator [?b_dompet_kripto]: Laptop dari gudang Nomor 11 sudah lebih dulu bicara: daftar sipir, jadwal jaga, dan dompet kripto yang menerima setoran.
 narrator [?b_sipir_kurir]: Sipir yang tertangkap di Pasar Subuh sudah mengaku: setoran untuk "Dinding" diambil setiap Jumat pukul dua dini hari, saat pergantian regu jaga.
+irawati [?operasi_bnn]: (telepon) Lima penyidik saya, yang bocor nol, Pak. Itu rekor kantor kami.
 benny: (di lorong, menghadang jaksamu) Ini lapas saya, Pak Kajati. Saya yang bertanggung jawab atas keamanan. Penggeledahan ini merusak program pembinaan.
 you: Pak Benny, buku ini ditulis di dalam lapas Bapak, dengan pulpen lapas Bapak. Siapa yang disebut "Dinding"?
 benny: Dinding? (memandang sekeliling) Ini penjara, Pak. Di sini semuanya dinding.
@@ -198,7 +200,7 @@ benny: Dinding? (memandang sekeliling) Ini penjara, Pak. Di sini semuanya dindin
 < narrator: Empat ratus orang ikut menunggu jawabanmu.
 
 === 3504 | Dompet Dingin
-@place Kejati Nusa Karya · Ruang Bidang Pidsus
+@place Kejati Nusa Karya · Ruang Bidang Tindak Pidana Khusus
 @time Tahun 11 · Bulan ke-1
 @bg server
 @focus Penelusuran dan pemblokiran aset kripto: pedagang berizin yang diawasi OJK, penghentian sementara transaksi oleh PPATK, dan penyitaan dengan izin pengadilan.
@@ -239,6 +241,8 @@ ratih: (telepon) Narkotika, Pak? (tertawa sampai batuk) Saya ini takut minum oba
 narrator [?kalapas_disidik]: Benny Tarigan ditetapkan tersangka suap. Di sel sembilan sekarang tidak ada siapa pun.
 narrator [?dodi_selamat]: Dodi divonis sebagai perantara dengan pidana yang diperingan karena kerja samanya, dan menjalani perawatan kecanduan di dalam lapas yang kini dijaga regu baru. Ibunya menjenguk setiap Jumat. Bukan pukul dua dini hari.
 narrator [?kobra_dilindungi]: Kobra bersaksi di sidang Kalapas dengan pendamping LPSK di sampingnya. Setelah sidang, ia meminta bertemu denganmu satu menit. "Bu Ratih," katanya. "Bilang ke dia saya minta maaf. Dulu saya yang menggedor pintunya."
+narrator [?rentut_objektif]: Fikri mengirim skripsinya yang sudah dijilid. Di halaman terima kasih ada dosennya, ibu pemilik kos, penjual nasi bungkus, dan "jaksa yang mengembalikan berkas saya".
+narrator [?rentut_ditawar]: Fikri mengirim skripsinya yang sudah dijilid. Di halaman terima kasih ada dosennya, ibu pemilik kos, dan penjual nasi bungkus. Kamu membacanya sampai bawah, lalu dari atas lagi, memastikan namamu memang tidak ada.
 maya: Kami menyusun bagan, Pak. Api di gudang bukti Waringin dibayar lewat Garda Tagih. Menara pendingin Tanjung Sela, lewat Garda Sakti. Juru ledak Simpang Lima, lewat CV Tunas Keamanan. Ketiganya menerima uang dari akun nominee yang sama di Saint Corvin.
 narrator: Tiga kekerasan di tiga kota yang pernah kamu tinggali, dan satu pembayar di negara kepulauan yang belum pernah kamu kunjungi. Di dinding lobi, foto Endah menghadap ke pintu masuk, seperti masih menunggu seseorang datang terlambat.
 dimas: (di lobi) Gedung Bundar sudah menunggumu, Direktur. Saya Kasubdit di bawahmu nanti. Lucu, ya? Seperti diklat dulu, kamu di depan, saya di belakang.
@@ -259,7 +263,7 @@ narrator: Amplop merpati, diselipkan di antara karangan bunga perpisahan: "Dari 
 < you: Yang membutuhkannya nanti pasti menemukannya.
 narrator: Sebelum pulang kamu masuk ke ruang Endah, yang belum juga bisa kamu sebut ruanganmu. Kamu mengembalikan kursinya ke tinggi semula. Selama setahun ini kamu diam-diam menurunkannya dua sentimeter.
 ? Ke mana langkahmu berikutnya?
-* [10 i+1 l+1 ->4101] Terima panggilan ke Kejaksaan Agung sebagai Direktur Penyidikan pada JAM Pidsus.
+* [10 i+1 l+1 ->4101] Terima panggilan ke Kejaksaan Agung sebagai Direktur Penyidikan.
 > Kamu menyerahkan jabatan Kajati kepada penggantimu setelah tiga bulan. Di koper: agenda Endah, USB berlabel hash, memo Saint Corvin, dan daftar pendek nama-nama di ibu kota yang tahu rute ke bandara.
 ! Penugasan ke Kejaksaan Agung memberi kewenangan menangani perkara berskala nasional, termasuk supervisi perkara besar di daerah.
 < ibu: (telepon) Jakarta? Di sana makan apa?

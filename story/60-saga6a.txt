@@ -123,6 +123,9 @@ arifin: Jaksa Agung. Mereka meminta kita menghentikan perkara pidana. Bisakah ar
 arifin: Ibu Anda bagaimana?
 you: Sudah minta dibawakan kain, Pak.
 arifin: Bagus. Orang yang masih minta pekerjaan biasanya selamat.
+arifin [?cuti_delegasi]: Kantor Anda empat hari tanpa Anda. Saya dengar ada dua keputusan yang malah lebih baik.
+you [?cuti_delegasi]: Betul, Pak.
+arifin [?cuti_delegasi]: Kapan Anda cuti lagi?
 
 === 6102 | Arbiter Ketiga
 @place Gedung Bundar · Ruang Tim Arbitrase
@@ -197,6 +200,7 @@ boni: Tujuh dana perwalian. (untuk sekali ini ia tidak menambahkan "menarik") Sa
 @focus Pembelaan berdasarkan korupsi dalam arbitrase investasi dan kekuatan putusan pidana yang dibuat dengan benar.
 @note Sidang pokok perkara di Den Haag. Kuasa hukum Halcyon menyebut perkara-perkara pidana Indonesia sebagai "persekusi politik terhadap investor asing".
 narrator: Ruang sidang berpanel kayu gelap dan berlangit-langit tinggi. Majelis arbiter baru duduk di bawah lukisan-lukisan tua. Victoria Ashdown berdiri tanpa catatan.
+narrator [?arbiter_digugat]: Kursi Wexley kini ditempati orang yang pernyataan pengungkapannya setebal sebelas halaman. Di halaman sembilan ia melaporkan bahwa iparnya pernah berlibur ke Bali.
 ashdown: Para arbiter yang terhormat. Investor kami menanamkan modal di Indonesia dengan iktikad baik. Lalu datang seorang jaksa dari sebuah kota kecil, yang kini duduk sebagai Jaksa Agung, dan menyita segalanya. Ini bukan penegakan hukum. Ini perampasan.
 ashdown: Saya hanya mencatat sebuah pola. Setiap kali Tuan Jaksa Agung naik jabatan, sebuah perusahaan asing kehilangan asetnya. Barangkali kebetulan. Klien saya tidak membayar saya untuk percaya pada kebetulan.
 you: Klien Anda membayar dari rekening yang mana, Nyonya Ashdown?
@@ -271,7 +275,9 @@ ratri: Waktu masih staf, saya pernah disuruh menghitung harga sebuah perkara. Ta
 @note Majelis arbitrase menjatuhkan putusan. Di hari yang sama, Badan Siber melaporkan anomali di jaringan komunikasi pemerintah.
 narrator [?klaim_ditolak]: Putusan majelis: gugatan Halcyon ditolak seluruhnya. Investasi yang diperoleh lewat suap tidak dilindungi perjanjian. Ruang tim meledak dalam tepuk tangan. Kamu tidak ikut bertepuk tangan. Kamu memikirkan Arus Selatan.
 narrator [!klaim_ditolak]: Putusan majelis: Indonesia harus membayar sebagian ganti rugi, jauh lebih kecil dari tuntutan, karena sebagian suap tidak terbukti di forum arbitrase. Menteri Keuangan menghela napas panjang.
-narrator: Di layar sambungan jarak jauh, Victoria Ashdown merapikan kertasnya tanpa tergesa. Kliennya baru saja kehilangan gugatan bernilai miliaran dolar, dan ia melihat jam seperti orang yang acaranya selesai tepat waktu.
+narrator [?jpn_dibentuk]: Jaksa Pengacara Negara paling muda di tim itu membaca putusannya sambil berdiri, lalu duduk, lalu minta izin keluar untuk menelepon ibunya.
+ratri [?damai_ditolak ?klaim_ditolak]: (telepon) Enam ratus dua belas puskesmas. (diam agak lama) Jadi dibangun, Pak. Semuanya.
+narrator: Di layar sambungan jarak jauh, Victoria Ashdown merapikan kertasnya tanpa tergesa. Kliennya baru saja kehilangan gugatan bernilai miliaran dolar, dan ia melihat jam, seolah acaranya selesai tepat waktu.
 narrator: Telepon dari Badan Siber dan Sandi Negara datang pukul empat sore. "Pak Jaksa Agung, lalu lintas data beberapa kementerian disalin di suatu titik di dasar laut. Kami pikir kabel Arus Selatan."
 you: Berapa lama sudah disalin?
 narrator: Jeda di ujung sana. "Empat belas bulan, Pak. Sejak minggu gugatan itu didaftarkan."
@@ -314,6 +320,7 @@ rendra: Berarti Bapak sudah berpengalaman.
 @focus Kedaulatan di laut teritorial, kekebalan kapal pemerintah asing, dan dasar pemeriksaan kapal.
 @note Kapal patroli menemukan kapal riset Aster Grey berbendera Arvena tepat di atas unit percabangan kabel. Kapten kapal menolak diperiksa dan mengklaim kekebalan.
 narrator: Fajar belum pecah. Lampu kapal riset Aster Grey memantul di permukaan air yang hitam dan tenang. Lambungnya putih bersih, tanpa karat, tanpa jaring, tanpa satu pun goresan dermaga.
+narrator [?siber_terkoordinasi]: Perintah geraknya memuat dua belas tanda tangan dari dua belas lembaga. Kamu sudah menghitungnya tiga kali sejak lepas pantai, karena setiap kali melihat ke luar kamu mual.
 rendra [?abk_diselamatkan]: Terakhir kali kita satu kapal, Pak, kita menemukan sebelas orang di ruang es. Sekarang kapalnya jauh lebih besar, dan lawannya jauh lebih sopan.
 rendra: Mereka bilang kapal pemerintah Arvena, kebal dari pemeriksaan. Tapi kapal pemerintah biasanya tidak menurunkan robot bawah air di atas kabel orang lain jam empat pagi.
 narrator: Suara di radio menjawab dalam bahasa Inggris yang ramah: mereka sedang mempelajari terumbu karang.
@@ -347,6 +354,7 @@ narrator: Edmund Kael berdiri di anjungan dengan kemeja linen dan jam tangan yan
 kael: Jaksa dari Tanjung Sela. Kini Jaksa Agung. Saya sudah membaca semua berkas Anda. Anda tahu, yang paling saya sukai adalah berita acara di menara pendingin. Rapi sekali.
 you: Fajar Nugroho.
 kael: Ya. Saya juga selalu memulainya dari situ. Tiga puluh empat tahun, takut ketinggian. Anda mau duduk? Saya punya teh yang layak, dan cerita yang cukup panjang.
+kael [?kapal_diperiksa]: Nakhoda saya sudah menyiapkan nota protes tentang tembakan peringatan. Tiga halaman. Lalu Anda tidak menembak. Sekarang ia bingung mau menulis apa.
 narrator: Ia terus bicara: tentang teh, tentang Tanjung Sela, tentang cuaca. Baru pada kalimat kelima kamu sadar bahwa ia sedang membeli waktu untuk seseorang di belakangnya.
 narrator: Di layar anjungan, peta dasar laut. Sebuah titik merah berkedip di atas kabel Arus Selatan. Seorang awak buru-buru menekan tombol di konsol.
 narrator [?kael_dpo]: Nama Edmund Kael masih ada di daftar pencarian orang, sejak dua belas tahun lalu. Tersangka penganjuran pembunuhan Fajar Nugroho.
@@ -460,7 +468,7 @@ you: Kalau dua-duanya dibayar dari dompet yang sama, mereka bertengkar untuk sia
 narrator: Tidak ada yang menjawab. Di layar, dua garis itu tampak seperti dua lengan dari badan yang belum kelihatan kepalanya.
 ? Dua musuh, satu dompet. Kepada siapa kamu membuka temuan ini?
 * [10 i+2 l+2 +b_dua_tujuan] Laporkan lengkap kepada Presiden, dan minta Saint Corvin membuka siapa pemilik manfaat Corvin Futures.
-> Presiden membaca analisismu dua kali. "Dua negara yang saling mengancam, dibayar dari dompet yang sama. Seperti dua boneka di tangan yang sama." Lalu ia menulis satu kata di buku catatannya: "Siapa?"
+> Presiden membaca analisismu sampai tehnya dingin. "Dua negara yang saling mengancam, dibayar dari dompet yang sama. Seperti dua boneka di tangan yang sama." Lalu ia menulis satu kata di buku catatannya: "Siapa?"
 ! Analisis yang menghubungkan pola keuangan lintas negara menjadi dasar permintaan kerja sama hukum internasional.
 < you: Laporan lengkap ke Presiden malam ini, tanpa satu kata sifat pun. Lalu surat ke Saint Corvin. Kita tidak bertanya siapa yang menyadap kita. Kita bertanya siapa yang membayar listriknya.
 * [5 +b_dua_tujuan] Simpan temuan itu di dalam tim. Terlalu sensitif untuk dibagikan, bahkan kepada Istana yang pernah bocor.

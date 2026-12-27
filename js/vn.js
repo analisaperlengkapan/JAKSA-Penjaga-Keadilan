@@ -204,9 +204,7 @@
   }
   var SHORT_RANKS = [
     ['Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus', 'Plt. JAM Pidsus'],
-    ['Pelaksana Tugas Jaksa Agung Muda Pidana Khusus', 'Plt. JAM Pidsus'],
     ['Jaksa Agung Muda Tindak Pidana Khusus', 'JAM Pidsus'],
-    ['Jaksa Agung Muda Pidana Khusus', 'JAM Pidsus'],
     ['Pelaksana Tugas Jaksa Agung', 'Plt. Jaksa Agung'],
     ['Wakil Jaksa Agung', 'Wakil Jaksa Agung'],
     ['Jaksa Agung', 'Jaksa Agung'],
@@ -215,10 +213,9 @@
     ['Wakil Kepala Kejaksaan Tinggi', 'Wakajati'],
     ['Kepala Kejaksaan Tinggi', 'Kajati'],
     ['Asisten Tindak Pidana Khusus', 'Aspidsus'],
-    ['Asisten Pidana Khusus', 'Aspidsus'],
     ['Pelaksana Tugas Kepala Kejaksaan Negeri', 'Plt. Kajari'],
     ['Kepala Kejaksaan Negeri', 'Kajari'],
-    ['Kepala Seksi Pidana Khusus', 'Kasi Pidsus'],
+    ['Kepala Seksi Tindak Pidana Khusus', 'Kasi Pidsus'],
     ['Kepala Subseksi Penyidikan', 'Kasubsi Penyidikan'],
     ['Calon Jaksa', 'Calon Jaksa'],
     ['Jaksa Fungsional', 'Jaksa']
@@ -320,7 +317,10 @@
     loaded[url].src = url;
   }
   // when: bab atau nomor akta; kosong berarti bab yang sedang dimainkan.
-  function faceOf(key, when) { return M.face(key, when || chapter()); }
+  function faceOf(key, when) {
+    var beat = !when && key === 'you' && state.phase === 'epilogue' ? epiBeat() : null;
+    return beat && beat.wear || M.face(key, when || chapter());
+  }
   // Gambar yang gagal dimuat disembunyikan; cerita tetap terbaca.
   function img(url, cls, lazy) {
     return '<img src="' + esc(url) + '" alt=""' + (cls ? ' class="' + cls + '"' : '') + (lazy ? ' loading="lazy"' : '') + ' decoding="async" draggable="false" onerror="this.style.visibility=\'hidden\'">';
@@ -394,6 +394,8 @@
         s.optionOrders = {};
         if (s.phase === 'choice' || s.phase === 'outcome' || s.phase === 'dialogue') {
           s.phase = 'chapter'; s.beat = 0; s.seg = 'open'; s.decision = 0; s.outcome = null; s.lastDelta = null;
+        } else if (s.phase === 'epilogue') {
+          s.epi = 0;
         }
       }
       if (s.pendingEnding && !endingById[s.pendingEnding]) s.pendingEnding = null;
@@ -498,7 +500,7 @@
     var epilogue = state.phase === 'epilogue';
     document.body.dataset.phase = state.phase || '';
     if (els.hudKicker) {
-      els.hudKicker.textContent = epilogue ? 'Epilog' :
+      els.hudKicker.textContent = epilogue ? ['Epilog', (epiBeat() || {}).time].filter(Boolean).join(' · ') :
         whereOf(ch);
     }
     if (els.hudTitle) els.hudTitle.textContent = epilogue ? (endingById[state.pendingEnding] || {}).name || 'Epilog' : ch.title;
@@ -976,7 +978,6 @@
     if (!epilogueBeats().length) { showEnd(); return; }
     state.phase = 'epilogue';
     clearAuto();
-    setScene(endScene(e), 'Epilog');
     els.chapter.hidden = true;
     els.choice.hidden = true;
     els.outcome.hidden = true;
@@ -984,12 +985,23 @@
     clearActors();
     renderEpiBeat();
   }
+  function epiBeat() {
+    var beats = epilogueBeats();
+    return beats[Math.min(state.epi || 0, beats.length - 1)];
+  }
+  // Setiap baris epilog tahu tempat dan waktunya; panggung dikosongkan saat tempatnya berganti.
+  function setEpiScene(beat) {
+    var caption = beat.place || 'Epilog';
+    if (els.sceneCaption && els.sceneCaption.textContent !== caption) { clearActors(); lastSpeaker = null; }
+    setScene(beat.place ? M.scene('', beat.place, beat.time) : endScene(endingById[state.pendingEnding]), caption, beat.time);
+  }
   function renderEpiBeat() {
     var beats = epilogueBeats();
     if (!beats.length) { showEnd(); return; }
     if (state.epi >= beats.length) state.epi = beats.length - 1;
     var beat = beats[state.epi];
     state.phase = 'epilogue';
+    setEpiScene(beat);
     els.continueHint.hidden = false;
     renderSpeaker(beat.who);
     typeText(plain(beat.text));
@@ -1412,7 +1424,6 @@
     setScene(sceneOf(ch), ch.place, ch.time);
     if (state.phase === 'epilogue' && state.pendingEnding) {
       els.chapter.hidden = true; els.choice.hidden = true; els.outcome.hidden = true; els.stage.hidden = false;
-      setScene(endScene(endingById[state.pendingEnding]), 'Epilog');
       renderEpiBeat();
       return;
     }
@@ -1634,7 +1645,8 @@
     advance: advance,
     proceed: function () { var b = $('btn-next'); if (b) b.click(); },
     begin: function () { var b = $('btn-begin'); if (b) b.click(); },
-    start: startNew
+    start: startNew,
+    end: function (id) { els.chapter.hidden = true; beginEnding(endingById[id]); }
   };
 
   // Halaman unduhan tidak ikut dibungkus ke dalam aplikasi Android dan Windows.

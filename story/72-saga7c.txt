@@ -26,6 +26,7 @@ narrator [?endah_berbalik]: Kamu naik ke podium, lalu mempersilakan seorang pere
 penenun [?endah_berbalik]: Nama saya Endah Larasati. Sepuluh tahun lalu saya dinyatakan meninggal. Saya Penenun, pemegang kursi Asia Tenggara Dewan Kanopi. Saya mengundurkan diri dari komisi persiapan tadi pagi, dan saya melepaskan segala kekebalan saya. Saya di sini untuk bersaksi.
 narrator [?endah_berbalik]: Mikrofon Varga mati, tetapi gerak bibirnya terbaca dari barisan depan. Satu kata. "Elena."
 narrator [!endah_berbalik]: Kamu naik ke podium sendirian, membawa dua puluh menit dan dua puluh tahun berkas. Di kursi ketua, Varga menatapmu seperti guru yang menunggu murid menjawab soal yang mustahil.
+narrator [?endah_pergi]: Di meja komisi persiapan ada satu papan nama yang menghadap kursi kosong. Petugas protokol bertanya ke kiri dan ke kanan apakah papan itu perlu dibalik. Semua orang mendadak sibuk membaca.
 ? Bagaimana bukti disampaikan kepada Konvensi?
 * [10 i+3 l+3 ?endah_berbalik +b_kesaksian_pleno +pleno_bukti] Pandu kesaksian Endah dengan bukti: arsip Weaver Trust, data ponsel Sumarni, infus Presiden, dan asal data LUMEN.
 > Dua puluh menit menjadi lima puluh. Tak satu delegasi pun keluar ruangan. Ketika Endah selesai, delegasi negara kecil di barisan belakang berdiri dan bertepuk tangan, lalu satu baris lagi, lalu seluruh ruangan, kecuali kursi ketua.
@@ -86,13 +87,14 @@ narrator: Dua puluh tahun, dan yang memegang pistol masih saja anak yang disuruh
 @focus Kekebalan pimpinan organisasi internasional, pencabutannya, dan godaan kesepakatan.
 @note Sidang ditunda dua jam. Varga memintamu datang ke ruang tunggu pimpinan. Ia sendirian, memandangi Jakarta dari jendela.
 narrator: Ruang tunggu itu berkarpet tebal dan sunyi seperti ruang tunggu dokter mahal. Varga berdiri di jendela, memandangi Monas di kejauhan.
+varga [?kunci_sah]: Penasihat hukum saya dua bulan mencari celah di rekaman itu, Bapak. Saksinya lengkap, jamnya lengkap. Jumat lalu ia mengundurkan diri dan mengirimi saya tagihannya.
 varga: Kami tidak ingin menguasai dunia, Bapak. Kami ingin menyelamatkannya dari dirinya sendiri. Anda sudah melihatnya: dua puluh tahun, dari timbangan pasar sampai istana. Manusia tidak bisa dipercaya mengoreksi dirinya sendiri.
 varga: Sumarni adalah kesalahan. Infus Presiden Anda adalah kesalahan. Kesalahan kecil, untuk menyelamatkan miliaran orang dari korupsi yang membunuh lebih banyak lagi. Anda jaksa. Anda tahu soal proporsi.
 you: Sumarni punya satu anak, Doktor. Satu ibu, satu anak. Itu proporsinya.
 varga [?b_kesaksian_pleno]: (meletakkan tujuh lembar fotokopi di meja kaca) Karsono. Namanya sudah disebut pagi tadi. Yang belum diketahui sidang: ia ayah Anda, dan yang menuntutnya orang yang Anda kejar setahun ini.
 varga [!b_kesaksian_pleno]: (meletakkan tujuh lembar fotokopi di meja kaca) Karsono. Yang belum diketahui sidang: siapa penuntut umumnya. Orang yang Anda kejar setahun ini. Kira-kira apa nama yang akan mereka berikan untuk itu? Penegakan hukum, atau dendam keluarga?
 you [?konflik_dilaporkan]: Sudah saya laporkan sendiri lima bulan lalu, Doktor, dengan putusan itu sebagai lampiran. Setiap keputusan tentang dia ditandatangani dua orang. Silakan dibagikan. Fotokopi Anda agak buram; saya punya yang lebih terbaca.
-narrator [?konflik_dilaporkan]: Varga merapikan lembaran itu kembali. Untuk sekejap ia tampak seperti orang yang menekan bel dan tidak mendengar bunyi apa-apa.
+narrator [?konflik_dilaporkan]: Varga merapikan lembaran itu kembali. Untuk sekejap ia tampak seperti tamu yang menekan bel dan tidak mendengar bunyi apa-apa.
 you [?konflik_disimpan]: Itu tidak ada hubungannya dengan perkara ini.
 varga [?konflik_disimpan]: Saya percaya. Tetapi Anda menyimpannya lima bulan. Orang jarang menyimpan sesuatu yang tidak ada hubungannya.
 varga: Saya menawarkan ini: Kanopi menarik diri dari Asia Tenggara. Seluruhnya. Data dikembalikan, aset dilepas. Sebagai gantinya, Indonesia tidak mengejar saya, dan Penenun... kami urus sendiri.
@@ -127,7 +129,7 @@ narrator: Presiden Arifin berdiri di podium dengan pensil di saku jas dan naskah
 narrator [?b_kesaksian_pleno]: Setelah kesaksian Endah, ruangan itu tidak lagi sama. Delegasi-delegasi yang tadi pagi siap menyetujui kini berbisik, mencatat, menelepon ibu kota mereka.
 narrator [?pleno_bukti]: Di baris kelima, delegasi dari negara kepulauan kecil itu sedang menulis satu nama di punggung kartu pengenalnya, huruf demi huruf, sambil bertanya ejaannya kepada penerjemah.
 arifin: Indonesia tidak menolak dunia tanpa korupsi. Indonesia menolak dunia tanpa koreksi. Jaksa Agung kami akan menjelaskan usulan kami.
-narrator [?b_dokumen_niat]: Di meja setiap delegasi ada satu halaman yang sama, dengan nomor bukti K-2. "Jual murah, lalu nilai pembelinya." Beberapa delegasi membacanya dua kali, lalu menoleh ke layar tempat skor negaranya sendiri pernah ditampilkan.
+narrator [?b_dokumen_niat]: Di meja setiap delegasi ada satu halaman yang sama, dengan nomor bukti K-2. "Jual murah, lalu nilai pembelinya." Beberapa delegasi membacanya, membaliknya, membacanya lagi, lalu menoleh ke layar tempat skor negaranya sendiri pernah ditampilkan.
 ?? Boni menaruh selembar kertas di bawah lampu podium. "Ketua sidang hanya memberi tempat untuk tiga perubahan, Pak. Butuh seratus dua puluh suara dari seratus delapan puluh. Tiga yang mana?"
 # Peta suara Konvensi. P: Pasal 9 dihapus. U: putusan bisa diuji pengadilan nasional. M: skor mesin hanya petunjuk. D: dana transisi. S: sekretariat tetap di Saint Corvin
 | Blok | Suara | Setuju hanya bila | Selain itu
@@ -163,7 +165,7 @@ boni: Hitungannya sudah. Sekarang bunyinya, Pak. Satu kalimat, tiga titik koma. 
 ! Negara berhak tidak menjadi pihak dalam perjanjian internasional. Kerja sama antikorupsi tetap dapat dijalankan melalui instrumen yang sudah ada.
 < you: Indonesia tidak ikut. Tetapi telepon kami tetap menyala untuk siapa pun yang mencari uangnya.
 * [2 i-2 +kedaulatan_sendiri] Rekomendasikan Indonesia menarik diri dari seluruh kerja sama antikorupsi internasional. Kedaulatan di atas segalanya.
-> Presiden membaca rekomendasimu lama sekali, lalu menyampaikannya dengan wajah yang tidak bisa kamu baca. Indonesia keluar dari ruang pleno sebelum pemungutan suara, dan dari banyak ruangan lain sesudahnya.
+> Presiden membaca rekomendasimu sampai pensilnya berhenti bergerak, lalu menyampaikannya dengan wajah yang tidak bisa kamu baca. Indonesia keluar dari ruang pleno sebelum pemungutan suara, dan dari banyak ruangan lain sesudahnya.
 ! Kedaulatan tidak berarti menutup diri. Korupsi lintas negara hanya dapat dihadapi dengan kerja sama lintas negara.
 < you: Kita keluar. Dari semuanya.
 < arifin: Dari semuanya, Bapak? (menatap naskah itu) Jembatan yang ditutup dari dua sisi juga aman. Tidak ada yang lewat.
@@ -213,10 +215,12 @@ narrator [!endah_berbalik]: Hari Minggu kamu membawa halaman yang dilipat delapa
 narrator: Ruang sidang itu sudah dicat ulang tiga kali sejak bapakmu berdiri di dalamnya. Kursi hakimnya baru. Jam dindingnya masih yang dulu.
 ibu: Itu jamnya. (menunjuk dengan dagu, tanpa menurunkan tasnya) Cepat dua menit dari dulu.
 narrator: Pemohon: Sulastri, ahli waris almarhum Karsono. Ia memakai kebaya hitam yang biasanya dipinjam tetangga. Di pangkuannya ada map plastik, dan di dalamnya formulir yang seluruhnya ditulis dengan huruf besar.
+ibu [?pk_dijanjikan]: (membaca papan jadwal di dinding, bibirnya bergerak) Ahli waris. Betul tulisannya.
 narrator [?pemuda_bebas]: Advokatnya Fikri Ramadhan. Ia menolak dibayar. Ibu menolak ditolak. Jalan tengahnya kemeja putih yang sekarang ia pakai, pas sekali di bahu, tanpa pernah diukur.
 narrator [!pemuda_bebas]: Advokatnya dari pos bantuan hukum, baru setahun disumpah. Kemejanya pas sekali di bahu. Ibu yang menjahitnya, tanpa pernah mengukur.
 narrator: Di meja seberang duduk jaksa dari Kejari Rengasgede. Umurnya paling dua puluh tujuh. Sejak tadi ia tidak berani menatapmu; kamu atasan dari atasan dari atasannya. Di depannya ada selembar kertas dengan satu baris judul, "Pendapat Jaksa", dan di bawah judul itu kosong.
 narrator [?penenun_baru]: Semalam, dengan kunci di lacimu, kamu membuka pesan-pesan ketiga hakim itu. Hanya untuk berjaga-jaga. Sekarang Ibu menggenggam tanganmu, dan kamu harus mengingat-ingat bagaimana wajah orang yang belum tahu.
+narrator [?kunci_diserahkan]: Semalam kamu ingin sekali tahu seperti apa ketiga hakim itu. Kuncinya sudah tidak ada padamu. Jadi kamu menyetrika kemeja yang sudah licin, dan menunggu pagi.
 ? Sidang dibuka sepuluh menit lagi, dan jaksa itu masih menunggu petunjukmu. Apa jawabanmu?
 * [10 i+3 l+2 +pk_bersih] Katakan bahwa petunjuknya tidak ada, serahkan pendapat itu kepadanya, lalu duduk di bangku pengunjung.
 > Ia menulis dua kalimat, mencoret satu kata, dan membubuhkan paraf di sebelah coretannya. Hakim ketua meminta panitera mencatat bahwa Jaksa Agung hadir di ruangan itu sebagai keluarga pemohon, di baris ketiga, tanpa hak bicara.
@@ -241,7 +245,7 @@ narrator [?endah_berbalik]: "Mengapa baru sekarang?" tanya hakim ketua. Endah ti
 narrator [!endah_berbalik]: Buktinya satu halaman kecil dengan bekas lipatan delapan. Ahli menyatakan tulisannya cocok. "Penulisnya di mana?" tanya hakim ketua. Advokat Ibu berdiri, membuka mulut, lalu duduk lagi.
 narrator [!endah_berbalik]: Hakim ketua menjelaskannya sendiri kepada Ibu, pelan-pelan, tanpa bahasa kantor. Kertas ini penting. Tetapi kertas tidak bisa ditanyai. Kalau diputus hari ini, kemungkinan besar ditolak.
 ibu [!endah_berbalik]: Kalau saya tarik dulu, terus orangnya ketemu, boleh saya ke sini lagi?
-narrator [!endah_berbalik]: "Boleh, Bu." Ibu mengangguk, seperti orang yang diberi tahu bahwa kainnya belum datang.
+narrator [!endah_berbalik]: "Boleh, Bu." Ibu mengangguk, seolah baru diberi tahu bahwa kainnya belum datang.
 narrator: Sebelum palu diketuk, hakim ketua bertanya apakah pemohon masih ingin menyampaikan sesuatu. Ibu berdiri. Ia tidak melihat hakimnya. Ia melihat jam dinding.
 ibu: Sidangnya tadi berapa lama, Pak Hakim?
 narrator [?endah_berbalik]: Hakim itu menoleh ke panitera, dan panitera menoleh ke jam. "Dua jam sebelas menit, Bu."
@@ -258,9 +262,10 @@ narrator [!endah_berbalik]: Di teras pengadilan, Ibu memasukkan halaman kecil it
 @note Dua tahun setelah Konvensi. Masa jabatanmu akan berakhir bersama masa jabatan Presiden. Kamu kembali ke Waringin, ke pasar tempat semuanya dimulai.
 narrator: Pasar Kembang pukul enam pagi masih berbau sama: cabai, bawang, tanah basah, dan solar dari truk pengangkut. Timbangan-timbangan di los sayur kini bertanda tera ulang tahun ini, ditempel rapi.
 narrator: Seorang jaksa yang baru lulus diklat sedang mewawancarai pedagang tentang timbangan. Ia memegang berkas perkara kecil dengan dua tangan, seperti memegang sesuatu yang bisa pecah. Ia tidak mengenalimu tanpa seragam.
+narrator [?pk_bersih]: Jaksa dari Rengasgede itu pernah mengirimimu kartu pos dari tempat tugasnya yang baru. Isinya dua kalimat. Satu kata dicoret, dengan paraf di sebelahnya.
 ibu: (telepon) Lagi di pasar? Belikan cabai setengah kilo. Lihat timbangannya.
 narrator: Di ponselmu, dua pesan. Dari Ketua DPR: "Ada usulan memberi Jaksa Agung kewenangan khusus tanpa batas waktu untuk membasmi sisa Kanopi. Kami menunggu kesediaan Bapak." Dari Presiden: "Masa jabatan kita hampir selesai. Apa rencana Anda?"
-narrator: Setengah kilo betul setengah kilo. Kamu memeriksanya dua kali, dan penjualnya membiarkanmu, seperti orang yang sudah biasa diperiksa.
+narrator: Setengah kilo betul setengah kilo. Kamu memeriksanya dua kali, dan penjualnya membiarkanmu. Ia sudah biasa diperiksa.
 ? Apa yang kamu wariskan?
 * [10 i+3 l+3 +benih_rakyat +final_tiba FIN:final] Tolak kewenangan khusus itu, selesaikan masa jabatanmu dengan wajar, lalu kembali ke Waringin untuk mengajar.
 > Kamu menghampirinya dan bertanya, "Sudah baca berkasnya sampai habis?" Ia mengangguk ragu. "Bagus. 'Paling-paling' adalah kalimat yang sudah memenjarakan banyak orang yang salah." Ia mencatatnya di agenda kecil, dan kamu tersenyum.
@@ -283,153 +288,400 @@ narrator: Setengah kilo betul setengah kilo. Kamu memeriksanya dua kali, dan pen
 
 @@ENDING murid_penenun | Murid Sang Penenun | early
 Kamu memilih gurumu di atas sumpahmu. Konvensi disahkan dengan suara Indonesia, dan LUMEN mulai menilai negerimu.
-epi penenun: Kita menyelesaikan apa yang kita mulai di ruangan itu, {nama}. Mengapa rasanya tidak seperti kemenangan?
-epi narrator: Lima tahun kemudian, LUMEN menilai Jaksa Agung Indonesia "merah" karena hubungan dekat dengan anggota Dewan. Kamu ditangguhkan dalam tiga puluh hari, tanpa sidang. Persis seperti Pasal 9.
-epi maya: Saya menulis keberatan malam itu, Pak. Bapak tidak pernah membalasnya. Sekarang tidak ada lagi tempat untuk mengirim keberatan.
+@place Rumah Ibu · Rengasgede
+@time Lima bulan kemudian
+epi narrator: Kamu datang naik mobil dinas. Ibu sudah meminyaki laci mesin jahit itu sejak April; tutupnya mengilap. Ia melihat mobilnya, melihat mukamu, lalu menurunkan tangannya dari gagang laci.
+epi ibu: Kamu bilang iya sama dia?
+epi you: Beliau tidak meminta apa-apa untuk dirinya sendiri, Bu.
+epi ibu: Iya. Dia memang begitu dari dulu. (memutar kunci laci itu, mencabutnya, dan memasukkannya ke saku kebaya) Ya sudah. Kalau kamu sudah percaya, tidak perlu lihat isinya.
+@place Gedung Bundar · Ruang Jaksa Agung
+@time Lima tahun kemudian
+epi narrator: Skor itu keluar pukul dua dini hari. Merah. Namamu, dan di bawahnya kolom alasan yang menurut Pasal 9 tidak wajib ditampilkan. Tiga puluh hari. Lencanamu diminta oleh petugas yang dulu kamu lantik.
+epi you: Saya boleh mengajukan keberatan ke mana?
+epi maya: Saya juga dulu bertanya begitu, Pak. Malam itu saya menulis empat halaman keberatan kepada Bapak. (mengambilkan jasmu dari sandaran kursi) Bapak menjawab "sudah dipertimbangkan".
+@place Halte depan Gedung Bundar
+@time Sore itu
+epi penenun: (telepon) Aku membetulkan angkamu setiap malam, {nama}. Lima tahun. Semalam aku tertidur. (napasnya pendek) Umurku hampir tujuh puluh. Aku hanya tertidur.
+epi narrator: Kamu menunggu ia mengatakan sesuatu lagi. Di ujung sana terdengar kertas dibalik, bolak-balik, seperti orang mencari prosedur yang lupa ia tulis.
 
 @@ENDING algoritma_berkuasa | Algoritma yang Berkuasa | early
 Kamu membuka perkara karena perintah mesin. Presiden mundur, Konvensi disahkan, dan hukum di negerimu kini dimulai dari angka.
-epi narrator: Dalam setahun, dua belas kepala daerah ditangguhkan karena skor merah. Tujuh di antaranya kemudian terbukti tidak bersalah. Tidak ada yang mengembalikan jabatan mereka.
-epi arifin: Saya mundur karena angka. Anda membuka perkara karena angka. Apa bedanya kita dengan mesin itu?
-epi varga: Terima kasih, Bapak. Indonesia kini negara percontohan terbaik kami.
+@place Istana Negara · Halaman
+@time Seminggu kemudian
+epi narrator: Presiden Arifin turun lewat tangga samping dengan satu kardus. Isinya penggaris, buku mekanika tanah, dan foto istrinya. Wartawan bertanya apakah ia menyesal. Ia bertanya balik, siapa yang menera alat ukurnya.
+epi arifin: Saya mundur karena angka. (berhenti di depanmu, memindahkan kardus itu ke lengan kiri supaya bisa bersalaman) Anda membuka perkara karena angka. Lalu apa pekerjaan kita berdua sebetulnya?
+@place Gedung Bundar · Ruang Analisis Data
+@time Satu tahun kemudian
+epi citra: Dua belas kepala daerah ditangguhkan, Pak. Tujuh sudah terbukti bersih. Saya sudah mengirim surat pemulihannya ke Jenewa sebelas kali.
+epi you: Jawabannya?
+epi citra: Otomatis. "Terima kasih atas masukan Anda." (menunjuk layar sebelahnya, ragu) Ada satu lagi. Tadi pagi. Nilai Bapak. Bukan sembilan puluh tujuh lagi.
+epi narrator: Tiga puluh satu. Merah. Faktor paling berat, tertulis dengan huruf kecil: orang tua terpidana. Di pojok ada catatan sistem: "Koreksi manual dihapus. Pemberi koreksi tidak lagi diperlukan."
+epi varga: (surat resmi, satu paragraf) Dengan berat hati kami memberitahukan penangguhan Bapak selama tiga puluh hari. Bapak tentu memahami. Bapak yang pertama menunjukkan kepada dunia bahwa angka cukup untuk memulai.
 
 @@ENDING kanopi_berpindah | Kanopi yang Berpindah | early
 Kamu membiarkan Ketua Dewan Kanopi pergi demi Asia Tenggara yang "bersih". Kanopi tidak mati; ia pindah ke langit lain.
-epi narrator: Kanopi tumbuh di Afrika Timur dan Amerika Selatan. Di sana, seorang jaksa yang baru dilantik menerima amplop bercap tenun pertamanya.
-epi varga: Anda jaksa yang paham proporsi, Bapak. Saya selalu bilang begitu.
-epi narrator: Di laci mejamu, agenda kecil Endah. Kamu tidak pernah lagi membukanya.
+@place Rumah Tahanan · Lorong
+@time Pagi berikutnya
+epi narrator: Kepala rutan membacakan laporannya: ikat pinggang, pukul tiga, tidak ada saksi. Endah tidak pernah memakai ikat pinggang. Kamu membaca laporan itu sampai habis, dan di kolom tanda tangan namamu sudah diketik, tinggal diparaf.
+epi maya: Rantangnya masih di meja petugas, Pak. (memegang ikatannya, tidak membukanya) Isinya habis. Orang yang mau mati tidak menghabiskan sayur asem.
+@place Rumah Ibu · Rengasgede
+@time Minggu berikutnya
+epi ibu: Jadi yang bisa cerita soal Bapak sudah tidak ada.
+epi you: Tidak ada, Bu.
+epi narrator: Formulir itu terletak di meja jahit. Semua kotaknya sudah terisi huruf besar, kecuali satu. Ibu mengambilnya, meniup debunya, dan meletakkannya kembali di laci. Lacinya macet lagi.
+@place Pasar kota kecil · Afrika Timur
+@time Satu tahun kemudian
+epi narrator: Seorang jaksa yang baru setahun dilantik menimbang tepung di atas timbangan sitaan. Ada selisih delapan puluh gram. Kepalanya bilang tidak usah dibesar-besarkan.
+epi narrator: Di mejanya menunggu amplop dengan motif tenun. Ia belum pernah menerima surat tanpa nama. Ia mengira itu undangan.
+epi varga: (telepon, kepadamu, dari kota yang tidak disebutkan) Bapak benar tentang proporsi. Asia Tenggara bersih sekali sekarang. Saya sering menceritakan Bapak kepada teman-teman baru kami. Mereka selalu bertanya berapa harganya.
 
 @@ENDING skor_dikubur | Skor yang Dikubur | early
 Kamu mengubur temuan tentang data kampanye Presiden agar LUMEN tidak terbukti benar. Kanopi tidak membutuhkan izinmu untuk menggalinya.
-epi narrator: Dua minggu kemudian, Jenewa menerbitkan folder pembeli Proyek Cermin bersama foto segel baru di gudang barang bukti Gedung Bundar. Judulnya: "Bukti Disegel oleh Jaksa Agung." Pasal 9 disahkan tanpa perubahan, dengan Indonesia sebagai contoh pertama di lampirannya.
-epi bondan: Saya menunggu dipanggil enam tahun, Pak. Ternyata yang memanggil saya wartawan dari Jenewa.
-epi varga: Anda membuktikan argumen kami lebih baik daripada LUMEN.
+@place Gedung Bundar · Lobi
+@time Dua minggu kemudian
+epi narrator: Foto itu diambil di gudang barang buktimu sendiri. Segel baru, tanda tanganmu, tanggalnya jelas. Jenewa menerbitkannya bersama isi folder yang kamu suruh lupakan. Judulnya tiga kata: "Disegel oleh Hukum."
+epi bondan: Saya mau menyerahkan diri. (memegang map plastik, berkeringat, dikelilingi mikrofon) Enam tahun saya menunggu ditelepon Kejaksaan, Pak. Setiap ada nomor tidak dikenal, saya berdiri. Minggu lalu akhirnya ada yang menelepon. Wartawan.
+epi you: Pak Bondan, mari masuk. Kita bicara di atas.
+epi bondan: Di atas? (melihat ke kamera, lalu kepadamu) Kalau di atas nanti disegel juga, Pak?
+@place Gedung Bundar · Ruang Analisis Data
+@time Malam itu
+epi citra: Waktu Bapak bilang lupakan, saya pulang dan mencoba. Betul-betul mencoba. (meletakkan kartu pegawainya di atas papan ketik) Dulu di Kilat Data atasan saya juga bilang begitu. Kalimatnya persis.
+epi varga: (dalam siaran pers) LUMEN hanya menilai Presidennya. Jaksa Agungnya menilai diri sendiri. Kami berterima kasih atas kejujuran yang tidak disengaja ini.
+epi narrator: Pasal 9 disahkan tanpa satu perubahan pun. Di lampiran, di bawah judul "Mengapa Pasal Ini Diperlukan", contoh pertamanya negerimu, dengan foto segel itu.
 
 @@ENDING kaca_pecah | Kaca yang Pecah | early
 Kamu membantah dokumen yang asli untuk melindungi keluarga Presiden. Dua jam kemudian, penandatangannya sendiri membenarkannya di depan kamera.
-epi narrator: DPR membentuk panitia khusus. Kamu diberhentikan dari jabatan Jaksa Agung sebelum pemungutan suara Konvensi, dan penggantimu memulai penyelidikan dari halaman pertama.
-epi maya: Kalau Bapak bilang "saya keliru" pagi itu, kita masih punya tiga minggu.
-epi narrator: Pasal 9 disahkan. Di lampiran contoh, tertulis: "Negara yang jaksa agungnya membantah bukti yang asli."
+@place Gedung DPR · Ruang Rapat Panitia Khusus
+@time Dua minggu kemudian
+epi narrator: Mereka memutar dua rekaman berurutan. Pukul tujuh: kamu, "dokumen itu palsu, buatan asing". Pukul sembilan: Bondan Satria di lobi kantormu, "dokumennya asli, saya yang tanda tangan". Jeda di antaranya sembilan detik. Terasa lebih lama.
+epi rizal: Saudara Jaksa Agung, saya cuma mau tanya satu. (menikmatinya, dan tidak menyembunyikannya) Pukul tujuh itu Saudara tahu, atau tidak tahu?
+epi maya: (dipanggil sebagai saksi, tidak menoleh kepadamu) Beliau tahu. Saya yang menyegel lemarinya, dan saya mengatakannya kepada beliau pukul tiga pagi.
+@place Gedung Bundar · Ruang Jaksa Agung
+@time Sore itu
+epi maya: Saya minta maaf soal tadi, Pak.
+epi you: Kamu menjawab yang benar.
+epi maya: Itu yang saya minta maafkan. Kalau pagi itu Bapak bilang "saya keliru", saya tidak perlu jadi saksi. (membantumu membawa kardus kedua) Dua kata, Pak. Kita punya tiga minggu untuk memperbaikinya.
+epi narrator: Penggantimu membuka penyelidikan dari halaman pertama. Hari pemungutan suara ia baru sampai halaman sembilan puluh. Di Lampiran C Konvensi ada satu kalimat tentang negara yang jaksa agungnya membantah bukti yang asli. Namanya tidak disebut. Tidak ada yang perlu bertanya.
 
 @@ENDING jaksa_agung_mundur | Surat Pengunduran Diri | early
 Kamu mundur dari jabatan Jaksa Agung untuk menanggung kesalahan penundaan. Terhormat, dan terlalu cepat.
-epi narrator: Penggantimu, jaksa karier yang jujur dan berhati-hati, memulai penyelidikan dari awal. Ia membutuhkan dua bulan untuk membaca berkas yang kamu kenal sejak Bukit Kemuning. Pemungutan suara Konvensi berlangsung dua minggu kemudian, tanpa usulan perubahan dari Indonesia.
-epi arifin: Saya menerima surat Anda dengan sedih. Saya juga menyimpan surat lain yang tidak pernah Anda tulis: yang berkata "saya keliru, dan saya perbaiki."
-epi narrator: Kamu kembali ke Waringin dan mengajar di diklat. Murid-muridmu tidak pernah tahu betapa dekat kamu dengan ruang pleno itu.
+@place Rumah Makan Bu Tati · Waringin
+@time Dua minggu kemudian
+@wear you-3-sipil
+epi narrator: Televisi di warung itu digantung terlalu tinggi, jadi semua orang menontonnya sambil mendongak. Ruang sidang pleno di layar kelihatan kecil. Kursi yang seharusnya kamu duduki diisi seseorang yang jujur, hati-hati, dan baru membaca berkasmu sampai bab tiga.
+epi narrator: Ketua sidang bertanya apakah Indonesia mempunyai usulan perubahan. Penggantimu membalik kertasnya, membaliknya lagi, dan menjawab bahwa Indonesia masih mempelajari.
+epi you: Halaman empat puluh. (kepada televisi) Halaman empat puluh, bukan yang itu.
+epi narrator: Pemilik warung menoleh. "Bapak kenal orangnya?" Kamu bilang tidak. Ia mengganti saluran, karena sebentar lagi ada bola.
+@place Kejari Waringin · Aula
+@time Bulan berikutnya
+epi arifin: (surat, dengan pensil) Surat pengunduran diri Anda saya simpan. Bagus sekali, tidak ada satu kata pun yang salah. Saya juga menyimpan satu lembar kosong di belakangnya, untuk surat yang tidak pernah Anda tulis: "Saya keliru. Besok saya perbaiki."
+epi narrator: Kamu mengajar di diklat dua hari seminggu. Murid-murid menyukaimu. Suatu kali ada yang bertanya kapan seorang jaksa sebaiknya mundur. Kamu menulis jawabannya di papan tulis, membacanya, lalu menghapusnya sebelum ada yang sempat menyalin.
 
 @@ENDING istana_berutang | Istana yang Berutang | early
 Kamu menukar penundaan perkara keluarga Presiden dengan kewenangan tanpa batas. Kanopi tidak perlu menang; kamu sudah menjadi seperti mereka.
-epi narrator: Peraturan Presiden itu terbit seminggu setelah Konvensi. Dalam setahun, kamu memblokir empat ratus rekening tanpa izin pengadilan. Sebagian benar milik jaringan Kanopi. Sebagian milik wartawan, aktivis, dan seorang petani kopi di Bukit Kemuning yang pernah menjadi calon bupati.
-epi utami: Presiden tidak pernah tahu isi pertemuan malam itu. Saya kira Bapak akan menolak. Saya kira semua orang punya harga, kecuali Bapak.
-epi varga: Selamat datang di Dewan, Bapak. Kursi Anda tidak punya nama, tetapi kewenangannya sama.
+@place Gedung Bundar · Lobi
+@time Satu tahun kemudian
+epi narrator: Empat ratus rekening dalam sebelas bulan. Tanpa hakim, tanpa surat, tanpa satu pun salah ketik. Petugas lobi sudah membuatkan nomor antrean untuk orang-orang yang datang bertanya, dan mesin nomornya sering macet.
+epi rangga: Pak Kajari. Eh, Pak Jaksa Agung. (berdiri, memegang helm, rambutnya sudah beruban) Rangga, Pak. Bukit Kemuning. Saya sekarang menanam kopi. Rekening koperasi saya diblokir, padahal minggu ini gajian pemetik.
+epi you: Alasannya tertulis apa?
+epi rangga: "Keadaan mendesak." Saya tanya petugasnya, siapa yang mendesak? Dia juga tidak tahu. (menyerahkan sekantong biji kopi, lalu menariknya lagi) Maaf. Nanti dikira apa-apa.
+@place Istana Negara · Ruang Kerja Mensesneg
+@time Malam itu
+epi utami: Bapak tahu nomor dokumen di sudut draf itu? Saya baru sadar minggu lalu. Bulannya ditulis lebih dulu daripada harinya. (suaranya pecah sedikit) Saya kira saya sedang menjebak mereka lewat Bapak.
+epi you: Kenapa Ibu tidak menghentikannya?
+epi utami: Saya menunggu Bapak menolak. Malam itu saya sudah menyiapkan kalimat untuk ditolak.
+epi varga: (kartu ucapan, tulisan tangan) Kepada rekan. Kami dahulu berdebat lama apakah kewenangan seperti ini mungkin ditawarkan kepada orang seperti Bapak. Saya yang kalah taruhan.
 
 @@ENDING istana_kosong | Istana yang Kosong | early
 Kamu menyarankan Presiden mundur karena skor mesin. Ia mendengarkanmu.
-epi narrator: Presiden Arifin Dirgantara mengundurkan diri tiga hari kemudian. Pemerintahan transisi meratifikasi Konvensi tanpa perubahan dalam sebulan, dengan alasan "memulihkan kepercayaan dunia". LUMEN mencatatnya sebagai keberhasilan pertama Pasal 9, sebelum Pasal 9 berlaku.
-epi arifin: Saya kembali mengajar teknik sipil. Di kelas pertama saya bertanya: siapa yang memeriksa alat ukur? Tidak ada yang bisa menjawab. Saya juga tidak.
-epi bondan: Saya dihukum. Itu adil. Yang tidak adil adalah Mas Arifin dihukum oleh mesin, tanpa hakim.
-
 // ---------------------------------------------------------------------
 // AKHIR FINAL
 // ---------------------------------------------------------------------
+@place Fakultas Teknik · Aula
+@time Enam bulan kemudian
+epi arifin: Pertanyaan pertama. (di depan papan tulis, lengan bajunya digulung, kapur di mana-mana) Kita punya alat ukur. Alat ukurnya bilang jembatan ini retak. Siapa yang memeriksa alat ukurnya?
+epi narrator: Tidak ada yang mengangkat tangan. Kamu duduk di baris paling belakang, di antara tas-tas ransel. Ia melihatmu, dan menunggu sedikit lebih lama daripada yang perlu.
+epi arifin: Tidak apa-apa. Saya juga dulu tidak menjawab. Saya langsung membongkar jembatannya.
+@place Rutan Kejaksaan · Ruang Kunjungan
+@time Hari yang sama
+epi bondan: Empat tahun, Pak. Saya terima. Saya yang tanda tangan. (membuka kedua telapak tangannya di atas meja) Ada hakimnya. Ada yang mendengarkan saya bicara tiga jam. Kakak ipar saya dihukum tidak pakai semua itu.
+@place Gedung Bundar · Ruang Pemeriksaan Lantai 3
+@time Malam itu
+epi narrator: Pensil itu masih di sana. Ia meletakkannya di mejamu hari itu dan tidak mengambilnya kembali, dan tidak ada yang tahu harus mencatatnya sebagai apa. Kamu mencobanya di sudut kertas. Ujungnya baru diraut. Ia datang dengan niat memakainya.
 
 @@ENDING f_tumbang | Tumbang di Ujung | final:final | ?protag_gugur
 Kamu gugur di balkon timur ruang sidang pleno, di hari dunia memutuskan masa depannya. Perjalanan dari dua belas kilo cabai berakhir di tangga marmer.
-epi narrator: Pemakamanmu dihadiri Presiden dan seratus delegasi. Di barisan belakang, seorang pedagang cabai dari Waringin datang dengan bus malam.
-epi narrator [?pleno_bukti]: Bukti yang kamu bawa ke podium tetap tersegel di tangan petugas. Konvensi ditunda. Tim yang kamu bangun melanjutkan perkaramu, dengan berita acara yang rapi seperti yang selalu kamu minta.
-epi maya: Bapak selalu bilang, biarkan petugas yang terlatih bertindak. Kali ini Bapak lupa. Kami tidak akan lupa.
+@place TPU Rengasgede
+@time Tahun 20 · Seminggu kemudian
+epi narrator: Presiden datang tanpa sirene. Seratus delegasi berdiri di jalan kampung yang hanya cukup untuk satu mobil. Tetangga-tetangga menjemur kasur, melihat bendera sebanyak itu, dan mengangkat jemurannya lagi.
+epi arifin: Saya menghitungnya, Bu. (kepada Ibu, topi di tangan) Petugas sampai di balkon empat puluh detik sesudahnya. Empat puluh. Saya insinyur. Saya tidak tahu harus berbuat apa dengan angka itu.
+epi ibu: Dia dari kecil begitu, Pak. Kalau ada yang lari, ikut lari. (merapikan ujung bendera di atas peti, menarik satu benang yang lepas) Sudah saya bilang duduk dekat pintu.
+epi narrator: Di barisan paling belakang berdiri seorang perempuan sangat tua dengan kantong plastik. Ia naik bus malam dari Waringin, dua belas jam. Di dalam kantong itu cabai, setengah kilo. Ia sudah menimbangnya sendiri sebelum berangkat.
+epi penenun [?endah_berbalik]: (di antara dua petugas, borgolnya ditutupi kerudung) Peluru yang pertama itu untukku. Ia menatap ke arahku sebelum lari. Dua puluh tahun aku menyuruhnya menatap orang. (tidak mendekat ke liang sampai Ibu yang menghampirinya) Bu Sulastri. Saya…
+epi ibu [?endah_berbalik]: Nanti. Ikut pulang dulu. Kamu pasti belum makan.
+@place Gedung Bundar · Ruang Jaksa Agung
+@time Malam itu
+epi maya: Bapak yang mengajari saya. Tunggu petugas yang terlatih. Saya menulisnya di halaman depan buku saya, di Bukit Pinus. (duduk di kursi tamu, karena tidak bisa duduk di kursi yang satu lagi) Kali ini Bapak yang lupa.
+epi narrator [?pleno_bukti]: Bukti itu tetap di tas petugas, tersegel. Seratus delapan puluh negara menunda pemungutan suara karena tidak ada yang sanggup mengangkat papan namanya. Ketika sidang dibuka lagi, Maya yang naik ke podium, dengan sebelas halamanmu, dan membacanya tanpa satu pun peribahasa.
+epi narrator [!pleno_bukti]: Sidang dibuka lagi tiga hari kemudian. Podium dibiarkan kosong satu menit, sebagai penghormatan. Sesudah itu ketua sidang melanjutkan agenda, dan sebelas halaman yang tidak pernah kamu bacakan masih ada di tas Boni.
+@place Pasar Kembang · Waringin
+@time Tahun berikutnya · 04.30
+epi narrator: Hari pertama, jaksa yang baru lulus diklat itu disuruh melihat timbangan. Di belakang los sayur ada papan kecil yang catnya masih baru, dengan namamu di atasnya dan satu kalimat di bawahnya. Ia membacanya dengan senter ponsel.
+epi narrator: "Sudah baca berkasnya sampai habis?" Tidak ada yang tahu siapa yang memasangnya. Ia mengeluarkan map dari tas, duduk di atas karung, dan mulai lagi dari halaman pertama.
 
 @@ENDING f_penenun_baru | Penenun Baru | final:final | ?penenun_baru
 Kamu menyimpan kunci jaringan Weaver Trust dan mulai mengawasi semua orang, demi kebaikan. Kamu menjadi apa yang kamu kejar selama dua puluh tahun.
-epi narrator: Tidak ada yang tahu. Korupsi memang turun. Pejabat-pejabat yang curang tiba-tiba mundur "karena alasan keluarga". Tidak ada sidang, tidak ada berita acara.
-epi narrator: Suatu malam, sebuah amplop di mejamu. Cap merpati. Tulisan tangan yang tidak kamu kenal: "Aku tahu apa yang kamu lakukan. Aku akan memilihkan musuh untukmu."
-epi penenun: Aku dulu juga berpikir bisa memakai kunci itu untuk kebaikan. Selamat datang di kursi yang paling sepi di dunia.
+@place Rumah Dinas Jaksa Agung · Ruang Kerja
+@time Tahun 23 · Malam
+epi narrator: Kuncinya tidak lebih besar dari ibu jari. Kamu memakainya pukul sebelas, sesudah lampu paviliun ajudan mati. Mula-mula seminggu sekali. Sekarang kamu tidak bisa tidur kalau belum.
+epi narrator: Ada direktur rumah sakit yang akan menandatangani kontrak palsu besok pagi. Kamu mengetik satu kalimat, tanpa nama, dan ia mengundurkan diri sebelum subuh. Tidak ada tersangka. Tidak ada korban. Tidak ada yang tahu ia pernah hampir.
+epi you: Bersih.
+epi narrator: Kamu mengucapkannya kepada ruangan yang kosong. Ruangan itu tidak bertanya siapa yang memeriksamu.
+epi maya: (di pintu, membawa buku register) Pak, tiga tahun lalu Bapak bilang kunci itu diserahkan besok. Saya sudah menulis tanggalnya waktu itu. (membuka halamannya) Kolomnya masih saya biarkan. Boleh saya isi malam ini?
+epi you: Besok, Maya.
+epi maya: Iya, Pak. (menutup buku itu) Saya juga menulis berapa kali Bapak menjawab begitu.
+@place Rumah Dinas Jaksa Agung · Ruang Kerja
+@time Minggu berikutnya · 23.10
+epi narrator: Pejabat-pejabat yang curang terus mundur "karena alasan keluarga". Korupsi turun. Tidak ada satu putusan pun yang menjelaskan sebabnya. Di Waringin, seorang jaksa yang baru dua tahun bertugas melihat polanya dan mewarnainya di peta.
+epi penenun [?endah_berbalik]: (surat dari lapas, satu halaman) Aku dulu mulai dari seorang direktur rumah sakit juga. Aku ingat namanya. Kamu ingat nama yang pertama, {nama}? Nanti kamu akan lupa. Itu tandanya.
+epi penenun [!endah_berbalik]: (surat, tanpa alamat pengirim) Aku tahu kamu memakainya. Ada bunyi kecil di ujung sini setiap kali. Aku dulu mulai dari seorang direktur rumah sakit juga. Selamat datang. Kursinya memang sepi.
+epi narrator: Di bawah surat itu ada satu amplop lagi, tanpa prangko. Seseorang meletakkannya di mejamu, di ruangan yang terkunci. Capnya merpati. Tulisan tangannya belum pernah kamu lihat.
+epi merpati: "Aku tahu apa yang kamu lakukan pukul sebelas malam. Tidak usah berhenti. Mulai sekarang, biar aku yang memilihkan musuhnya."
+epi narrator: Teleponmu akan berdering sebentar lagi. Kamu sudah tahu siapa, dan kamu sudah tahu ia belum makan, karena sejak sore kamu membaca pesannya kepada tetangga. Hanya untuk berjaga-jaga.
 
 @@ENDING f_kursi_tinggi | Kursi yang Terlalu Tinggi | final:final | ?kursi_tinggi
 Kamu menerima kewenangan tanpa batas waktu dan tanpa pengawasan. Sisa-sisa Kanopi memang habis, dan bersama mereka, habis pula kemampuan siapa pun untuk mengoreksimu.
-epi narrator: Sepuluh tahun kemudian, kamu masih Jaksa Agung. Praperadilan terhadap tindakanmu ditolak berdasarkan undang-undang khusus. Para jaksa baru menyebut namamu dengan takut, bukan dengan hormat.
-epi arifin: Saya dulu bilang struktur yang baik tidak bergantung pada satu tiang. Anda sekarang tiangnya, satu-satunya.
-epi penenun: Aku ingin dunia tanpa korupsi, dan berakhir di sel. Kamu ingin negeri tanpa Kanopi, dan berakhir menjadi kanopinya.
+@place Gedung Bundar · Ruang Jaksa Agung
+@time Tahun 32
+@wear you-3-ja
+epi narrator: Sepuluh tahun. Tiga presiden menandatangani perpanjanganmu, dan yang ketiga tidak membacanya lagi. Di lobi ada fotomu, lebih besar daripada foto pendahulu-pendahulumu. Kamu sudah meminta ukurannya dikurangi. Tidak ada yang berani mengerjakannya.
+epi narrator: Seorang jaksa baru mengantar berkas. Tangannya gemetar. Kamu menunjuk kursi, dan ia tetap berdiri.
+epi you: Ini penyitaan rumah atas nama siapa?
+epi narrator: "Atas perintah Bapak," jawabnya. Kamu menunggu ia menyebut nama pemilik rumahnya. Ia menunggu kamu menyuruhnya keluar.
+epi you: Kalau menurutmu ini keliru, bilang saja.
+epi narrator: Ia menatapmu dengan ketakutan yang sungguh-sungguh. Kamu mengenal tatapan itu. Bu Mirah melihatmu begitu, di meja pemeriksaan, tiga puluh satu tahun lalu, sebelum kamu menyuruhnya minum.
+@place Gedung Bundar · Lobi
+@time Sore itu
+epi arifin: Tadi saya ditanya mau bertemu siapa dan keperluannya apa. (berjalan dengan tongkat, umurnya delapan puluh lebih) Saya bilang mau tanya, apa ada keputusan Anda yang pernah dibatalkan hakim. Anak itu menjawab, "Tidak pernah, Pak!" Bangga sekali dia.
+epi you: Praperadilannya memang tidak berlaku untuk perkara khusus.
+epi arifin: Saya tahu. Saya membangun jembatan empat puluh tahun. Yang tidak pernah berbunyi sama sekali justru yang saya tutup duluan. (menepuk tiang lobi dengan tongkatnya, mendengarkan) Tiang yang satu ini bagus. Yang lain mana?
+@place Lapas Perempuan · Ruang Kunjungan
+@time Malam itu
+epi penenun [?endah_berbalik]: Kudengar kamu sudah tidak bisa digugat. (rambutnya putih semua, tangannya masih memegang pulpen) Dulu di ruang pleno itu aku berdiri dan bilang, jangan percaya, periksa. Seratus delapan puluh negara mencatatnya. Kukira kamu juga.
+epi narrator [!endah_berbalik]: Kamar di ujung blok itu tidak pernah terisi. Kamu menyiapkannya untuk Endah, dengan meja tulis dan lampu yang baik. Setiap tahun kamu datang melihatnya. Belakangan kamu duduk di dalamnya sebentar, karena di sana tidak ada yang berdiri.
+epi narrator: Di Pasar Kembang, seorang jaksa menemukan timbangan yang kurang delapan puluh gram. Pemiliknya memasang foto Jaksa Agung di atas mejanya. Jaksa itu melihat fotonya, melihat jarumnya, lalu menulis: "Dalam batas wajar."
+epi narrator: Undang-undang khususmu tidak punya pasal penutup. Kamu yang dulu membacanya dan membiarkannya begitu. Malam ini kamu mencarinya lagi, sampai halaman terakhir, sampai habis.
 
 @@ENDING f_kedaulatan_sendiri | Kedaulatan Tanpa Kawan | final:final | ?kedaulatan_sendiri
 Indonesia menarik diri dari seluruh kerja sama antikorupsi internasional. Kanopi tidak bisa masuk; tetapi uang hasil korupsi juga bisa keluar tanpa dikejar.
-epi narrator: Dalam lima tahun, aset hasil korupsi senilai puluhan triliun rupiah mengalir ke Saint Corvin dan negara-negara serupa. Tanpa perjanjian, tidak ada yang bisa memintanya kembali.
-epi ratna: Kita menutup pintu supaya pencuri tidak masuk, Pak. Ternyata pencurinya sudah di dalam, dan sekarang mereka bisa keluar dengan tenang.
-epi varga: Negara yang menutup diri adalah negara yang paling mudah dipetakan dari luar. Terima kasih, Bapak.
+@place Badan Siber · Ruang Analis PPATK
+@time Tahun 25
+epi narrator: Dulu ada dua warna di peta Ratna: biru untuk uang yang keluar, hijau untuk yang pulang. Sejak Indonesia menarik diri, hijaunya tidak pernah dipakai. Minggu lalu ia menghapus warna itu dari legenda, supaya layarnya lebih rapi.
+epi ratna: Pukul sepuluh tadi. (menunjuk satu garis tipis dari Nusa Karya ke Saint Corvin) Dana bencana. Saya tahu rekeningnya, saya tahu orangnya, saya tahu warna rumahnya di sana. Saya telepon Corvin. Petugasnya baik sekali. Dia bilang, "Dari negara mana, ya?"
+epi you: Kita masih bisa menyurati mereka.
+epi ratna: Bisa, Pak. Perjanjian yang mengharuskan mereka membalas itu yang kita tinggalkan. (mematikan layarnya) Kita menutup pintu supaya pencurinya tidak masuk. Pencurinya bilang terima kasih, dari dalam.
+@place Kementerian Luar Negeri · Kantor Menteri
+@time Bulan itu
+epi boni: Kursi kita di forum itu dipakai menaruh mantel. (memperlihatkan foto di ponselnya) Saya tidak bercanda. Delegasi Sorin yang mengirimkannya. Katanya, "Kami kira Anda tidak keberatan."
+epi wulan [?kael_dilepas]: (surat) Kael meninggal di rumahnya bulan ini. Saya membacanya di koran asing, dibantu kamus. Katanya ia dikelilingi keluarga. Saya cuma mau tanya, sekarang boleh saya berhenti menunggu, atau ada formulirnya?
+@place Pelabuhan Tanjung Sela
+@time Malam
+epi narrator: Laut kita dijaga bagus sekali. Tidak ada satu kapal asing pun yang bisa masuk tanpa izin. Di dermaga, sebuah kapal berbendera sendiri memuat peti-peti tanpa nama, dengan surat lengkap, dan berangkat keluar pukul dua dini hari.
+epi varga: (wawancara, dari teras rumahnya yang baru) Kami tidak pernah berencana mengurung Indonesia. Itu mahal sekali. Bayangkan betapa leganya kami ketika mereka mengerjakannya sendiri.
+epi narrator: Kamu berdiri di ujung dermaga dengan senter dan peluit, seperti penjaga malam. Lampu kapal itu mengecil. Kamu punya nama kapalnya, nama pemiliknya, dan nomor rekeningnya. Kamu tidak punya siapa pun untuk ditelepon.
 
 @@ENDING f_hukum_terkoreksi | Hukum yang Bisa Dikoreksi | final:final | I>=85 ?konvensi_dikoreksi ?endah_berbalik ?benih_rakyat #3:pleno_aman,mundur_dari_perkara,skor_ditolak,kekebalan_dibatasi,sumarni_dipulihkan,brenner_dicabut,varga_dicabut,strategi_berlapis,istana_kaca,b_benih_kemuning
 Dari dua belas kilo cabai sampai seratus delapan puluh negara, kamu tidak pernah memilih jalan pintas yang menghapus koreksi. Konvensi diubah, Kanopi tersingkap, gurumu bersaksi, dan kamu pulang ke Waringin dengan berkas yang rapi.
-epi narrator: Varga ditangkap di bandara sebuah negara anggota tim penyidikan bersama, delapan bulan setelah kekebalannya dicabut. Ia membawa satu koper dan satu buku tentang etika.
-epi penenun: (surat dari lapas) Aku menenun jaringan untuk menyelamatkan dunia dari manusia. Kamu menenun berita acara untuk menyelamatkan manusia dari dirinya sendiri, dengan cara yang masih bisa digugat. Caramu yang benar. Aku bangga, dan aku malu. Keduanya boleh, katamu dulu.
-epi arifin: Saya guru teknik. Jembatan terbaik bukan yang tidak pernah retak. Jembatan terbaik adalah yang retaknya bisa diperiksa dan diperbaiki. Begitu juga hukum.
+@place Kejari Waringin · Aula
+@time Tahun 23 · Bulan ke-3
+epi narrator: Dua puluh dua jaksa baru duduk tegak sekali. Mereka diberi tahu pengajarnya mantan Jaksa Agung, dan mereka menunggu cerita tentang seratus delapan puluh negara. Kamu menaruh sebuah timbangan tua di meja.
+epi you: Ini kurang seratus gram. Siapa yang tahu dari mana kita tahu?
+epi narrator: Hening. Lalu seseorang di baris ketiga, pelan: "Ditimbang pakai yang lain, Pak?"
+epi you: Betul. Itu seluruh kuliahnya. Sisanya nanti cuma contoh.
+epi narrator: Contoh pertamanya tujuh halaman, dibagikan dengan nama-nama yang tidak ditutup. Terdakwa: Karsono. Penuntut umum: E. Larasati, S.H. Di belakangnya dijepitkan putusan Mahkamah Agung yang membatalkannya, tiga puluh tujuh tahun kemudian. Penuntut umumnya sendiri yang meminta namanya dibiarkan terbaca.
+@place Lapas Perempuan · Ruang Kunjungan
+@time Hari Kamis
+epi penenun: Mereka bertanya apa? Murid-muridmu.
+epi you: Ada yang bertanya, kenapa jaksanya baru mengaku sekarang.
+epi penenun: Kamu jawab apa?
+epi you: Saya suruh menulis surat kepada Ibu.
+epi penenun: (memandang tumpukan amplop di mejanya; dua puluh dua, semuanya sudah dibuka, separuh sudah dibalas) Aku menenun jaringan untuk menyelamatkan dunia dari manusia. (membetulkan kacamata) Yang nomor empat belas ini tidak bisa membedakan "di" dan "di-". Kirim dia ke sini.
+@place Bandara Internasional · Ruang Transit
+@time Bulan yang sama
+epi nadia: (telepon) Varga. Sembilan tahun, dibacakan pagi tadi. (bunyi ketikan) Aku akhirnya bicara dengan polisi yang menangkapnya di bandara dulu. Umurnya dua puluh enam. Satu koper, satu buku tentang etika, itu saja bawaan orang itu. Aku tanya kenapa dia tidak takut. Katanya, "Suratnya lengkap."
+@place Rumah Makan Bu Tati · Waringin
+@time Hari Minggu
+epi arifin: Saya datang naik kereta. Berdiri dari Cirebon. (sudah bukan presiden, menyingsingkan lengan kemeja di depan sepiring pecel) Orang bertanya warisan saya apa. Saya bilang, saya pernah diperiksa kejaksaan saya sendiri, dan jembatannya tidak runtuh.
+epi arifin: Itu pelajaran semester satu, sebetulnya. Jembatan yang bagus itu bunyi. Kretek, kretek. Artinya dia masih memberi tahu kita.
+@place Pasar Kembang · Blok C
+@time Tahun 23 · Bulan ke-3 · 06.00
+epi narrator: Jaksa baru itu datang lebih pagi darimu. Ia menimbang satu kilo cabai di dua timbangan yang berbeda, mencatat keduanya, mengernyit, lalu menimbang lagi. Pedagangnya sudah menguap tiga kali.
+epi narrator: "Selisih dua gram, Pak," katanya. "Harus ditulis?" Kamu membuka mulut untuk menjawab, lalu menutupnya lagi, dan membiarkan ia yang memutuskan. Ia menulisnya. Kecil, rapi, dengan jam dan tanggal, supaya nanti ada yang bisa membetulkannya.
 
 @@ENDING f_istana_kaca | Istana Kaca | final:final | I>=82 ?istana_kaca ?benih_rakyat ?konvensi_dikoreksi|konvensi_ditunda
-Gurumu tidak pernah berbalik, tetapi kamu tetap mengoreksi Konvensi dengan cara yang paling sulit: memeriksa keluarga Presidenmu sendiri di depan seratus delapan puluh negara, dan membiarkan dunia melihat isi istana seperti melihat isi kaca.
-epi narrator: Bondan Satria divonis dengan pidana yang diperingan karena kerja samanya. PT Cakra Survei Nusantara dibubarkan dan asetnya dirampas. Di Jenewa, LUMEN dinonaktifkan untuk "audit independen" yang tidak pernah selesai.
-epi arifin: Saya Presiden pertama yang diperiksa kejaksaannya sendiri sebagai saksi. Saya kira itu akan menjadi aib dalam biografi saya. Ternyata itu satu-satunya halaman yang dibaca mahasiswa saya.
-epi narrator [!endah_dikejar]: Endah tidak pernah ditemukan. Di agenda kecilnya yang tertinggal di masjid, halaman terakhir hanya berisi satu kalimat dengan tulisan miring: "Muridku memeriksa istananya sendiri. Aku tidak pernah berani."
-epi narrator [?endah_dikejar]: Endah ditangkap dua tahun kemudian. Ia meminta satu hal kepada penyidik: salinan rekaman konferensi pers di lobi Gedung Bundar.
+Kamu mengoreksi Konvensi dengan cara yang paling sulit: memeriksa keluarga Presidenmu sendiri di depan seratus delapan puluh negara, dan membiarkan dunia melihat isi istana seperti melihat isi kaca.
+@place Pengadilan Tipikor · Ruang Sidang
+@time Tahun 21
+epi bondan: Saya tidak mengajukan banding, Yang Mulia. (menoleh ke belakang, ke bangku pengunjung, tempat kakak perempuannya duduk di sebelah Presiden) Saya cuma mau bilang kepada Mas Arifin. Waktu itu saya mau cerita. Setiap Lebaran saya mau cerita. Terus opornya keburu datang.
+epi narrator: Presiden mengangguk dari baris kedua. Ia datang naik mobil sendiri, dan kena tilang parkir. Slipnya ia simpan di saku, bersama pensil.
+@place Gedung Bundar · Lobi
+@time Tahun 22
+epi narrator: Di Jenewa, LUMEN dimatikan untuk audit independen. Auditnya belum selesai. Setiap kali ada yang bertanya kapan, timnya mengirim daftar kesalahan yang baru ditemukan, dan daftarnya sekarang setebal buku telepon.
+epi narrator: Ruang konferensi pers itu tidak pernah diberi papan nama lagi. Orang menyebutnya "yang kaca". Setiap jaksa yang akan memeriksa pejabat disuruh mengumumkannya di situ, dengan tirai terbuka, supaya kelihatan siapa yang berkeringat.
+@place Fakultas Teknik · Aula
+@time Tahun 23
+epi arifin: Biografi saya terbit. Enam ratus halaman. (menunjukkan bukunya yang sudah penuh lipatan) Mahasiswa hanya membaca satu bab. Yang saya diperiksa. Saya tanya, jembatannya bagaimana? Bendungannya? "Itu sudah biasa, Pak."
+epi you: Bab itu bagus, Pak.
+epi arifin: Yang menulis Anda. Itu salinan berita acaranya. Penerbitnya bilang tidak ada yang perlu disunting.
+@place Masjid Kecil · Belakang Gedung Konvensi
+@time Malam itu
+epi narrator [!endah_dikejar !endah_berbalik]: Marbotnya masih yang dulu. Ia menemukan sesuatu di balik lemari mukena, dan menyimpannya tiga tahun karena mengira ada yang akan kembali. Selembar kertas dengan tulisan miring ke kiri: "Muridku memeriksa istananya sendiri. Aku dulu tidak berani memeriksa satu buku timbang."
+epi narrator [?endah_dikejar]: Marbotnya masih yang dulu. Ia bertanya kabar ibu yang makan nasi bungkus itu tidak habis. Kamu bilang ia sudah ditemukan. Ketika ditangkap ia meminta satu hal: rekaman konferensi pers di ruang kaca. Ia menontonnya dua kali, kata penyidiknya, dan yang kedua tanpa suara.
+epi narrator [?endah_berbalik]: Marbotnya masih yang dulu. Ia bertanya kabar ibu yang makan nasi bungkusnya sampai habis itu. Kamu bilang ia sehat, di lapas, dan mengeluhkan ejaan orang. "Titip salam," katanya, dan mematikan lampu teras lebih lambat dari biasanya.
+epi narrator: Kamu duduk di serambi sampai kakimu kesemutan. Di seberang tembok, gedung konvensi gelap. Seseorang lupa menutup tirainya. Dari sini kelihatan semuanya: kursi, karpet, dan satu petugas kebersihan yang menari sendirian dengan alat pelnya.
 
 @@ENDING f_benih_rakyat | Benih di Tangan Rakyat | final:final | I>=75 ?benih_rakyat ?konvensi_dikoreksi|konvensi_ditunda|konvensi_ditolak
 Kamu tidak menang di setiap ruang sidang, tetapi kamu meninggalkan sesuatu yang lebih tahan lama: lembaga yang diawasi, saksi yang dilindungi, dan jaksa-jaksa baru yang membaca berkas sampai habis.
-epi narrator [?endah_dikejar]: Endah ditangkap dua tahun kemudian, sedang mengajar anak-anak membaca di sebuah kota kecil. Ia meminta agar berkasnya diperiksa jaksa yang tidak pernah mengenalnya.
-epi narrator [!endah_berbalik !endah_dikejar]: Endah tidak pernah ditemukan. Setiap tahun, di hari pertama diklat jaksa baru, seseorang mengirim karangan melati tanpa nama ke Kejari Waringin.
-epi narrator: Kanopi masih ada di dunia, kata orang. Tetapi di Waringin, di Tanjung Sela, di Nusa Karya, benih yang kamu tanam tumbuh lebih cepat dari yang bisa mereka tebang.
+@place Kejari Waringin · Halaman Depan
+@time Tahun 24 · Hari pertama diklat
+epi narrator: Kamu tidak memenangkan semua ruang sidang. Orang-orang baru ini membacanya di koran, dan salah satu dari mereka, yang duduk paling depan, menanyakannya langsung. Kamu menyukainya seketika.
+epi you: Yang kalah lebih banyak dari yang ditulis koran. Mau daftarnya?
+epi narrator: Ia mau. Kamu memberikannya. Daftar itu kamu ketik sendiri, tiga halaman, dengan kolom terakhir berjudul "Seharusnya". Mereka membacanya lebih lama daripada membaca undang-undang mana pun.
+epi sari: Lemari barang buktinya sudah saya tata, Pak. (sudah pensiun juga, dan tidak bisa berhenti) Anak-anak ini memberi nomor segel mulai dari satu lagi. Saya sampai harus duduk.
+epi narrator [?endah_dikejar]: Endah ditangkap di sebuah kota kecil, di tengah pelajaran membaca. Ia meminta waktu sepuluh menit supaya anak-anak itu bisa menyelesaikan kalimatnya. Lalu ia meminta jaksa yang tidak pernah mengenalnya.
+epi narrator [?endah_berbalik]: Dari lapas datang satu kardus buku tata bahasa, dengan catatan di setiap pinggir halaman. Pengirimnya menulis namanya lengkap, dan di bawahnya, dengan huruf yang sama kecilnya, nomor tahanannya.
+epi narrator [!endah_berbalik !endah_dikejar]: Seperti setiap tahun, ada karangan melati di gerbang, tanpa nama. Tukang bunganya bilang, yang memesan perempuan, tua, membayar tunai, dan minta pitanya dikosongkan. Kamu tidak menyuruh siapa pun mengikutinya. Kamu mengirimkan fotonya kepada tim yang berwenang, dengan surat pengantar.
+@place Pesisir Pasir Putih
+@time Tahun 24
+epi iyah: Koperasi kami punya jaksa sendiri sekarang, Pak. Cucu saya. (menepuk punggung seorang perempuan berkacamata yang salah tingkah) Perkara pertamanya timbangan ikan. Pelakunya paman dia sendiri. Lebaran kemarin duduknya jauh-jauhan.
+epi you: Dihukum?
+epi iyah: Didenda! Terus dia yang bayari, separuh, diam-diam. Tidak ada yang bilang jadi jaksa itu enak.
+epi narrator: Kanopi masih ada, kata orang. Dengan nama lain, di atas danau yang lain. Mungkin. Sore itu di halaman kejari seorang jaksa baru menyiram pohon ketapang yang masih setinggi lututnya. Ia menyiramnya terlalu banyak. Kamu membiarkannya. Besok tanahnya sendiri yang akan memberi tahu.
 
 @@ENDING f_akar_tumbuh | Akar yang Tumbuh Kembali | final:final | I>=76
 Kanopi tidak sepenuhnya tumbang, dan tidak semua pilihanmu tepat. Tetapi akar-akar yang kamu jaga sejak Waringin tetap hidup dan tumbuh kembali.
-epi narrator: Konvensi berjalan dengan cacat-cacatnya. Indonesia terus berdebat tentang batas antara kerja sama dan kedaulatan. Perdebatan itu, kamu tahu, adalah tanda bahwa koreksi masih mungkin.
-epi maya: Bapak tidak memenangkan semuanya. Tapi Bapak tidak pernah menjual satu pun berkas. Itu yang kami ceritakan kepada jaksa-jaksa baru.
-epi narrator: Kamu pensiun dan pulang ke Waringin. Di meja kecilmu, agenda Endah dan satu halaman kosong yang belum kamu isi.
+@place Gedung Bundar · Ruang Jaksa Agung
+@time Tahun 22 · Hari terakhir
+epi maya: Kolom terakhir, Pak. (membuka buku register serah terima) "Perkara yang belum selesai." Bapak mau saya isi berapa?
+epi you: Kamu sudah menghitungnya?
+epi maya: Sudah. Saya mau dengar dari Bapak dulu.
+epi you: Tiga ratus empat belas.
+epi maya: Tiga ratus enam belas. (menulisnya) Dua lagi baru masuk tadi pagi. Yang satu soal timbangan.
+epi narrator: Konvensi berjalan dengan cacat-cacatnya. Setiap bulan ada yang menggugatnya, dan setiap bulan ada pasal yang berubah sedikit. Di televisi orang menyebutnya kekacauan. Boni mengirimimu guntingan koran itu dengan satu kata di pinggirnya: "Bagus."
+@place Bekas Gedung Kejari Waringin
+@time Tahun 23
+epi narrator: Pohon mangga di halaman itu ditebang waktu kantornya pindah. Penjaga gedung bilang akarnya sudah mati. Tahun ini ada tunas keluar dari retakan semen, tepat di tempat orang biasa parkir motor. Semua orang memutar motornya ke sebelah.
+epi narrator [?mirah_divonis]: Kamu mampir ke los sayur. Mencari wajah yang tidak akan ada di situ sudah menjadi kebiasaan, seperti mengetuk kayu. Pedagang yang sekarang tidak tahu siapa yang kamu cari. Ia menawarkan daun pisang.
+epi narrator [!mirah_divonis]: Di los sayur orang masih memanggilmu Nak Jaksa, padahal rambutmu sudah putih. Kamu ditanyai soal batas tanah, soal cucu yang ditilang, dan soal apakah benar kamu pernah masuk istana. "Pernah," katamu. "Tehnya dingin."
+@place Rumah Dinas Lama · Waringin · Ruang Keluarga
+@time Malam itu
+epi narrator: Di mejamu ada agenda kecil Endah. Semua halamannya penuh, kecuali satu lembar di tengah yang rupanya menempel pada lembar sebelahnya, sehingga selama dua puluh tahun tidak ada yang tahu ia ada. Kamu memisahkannya dengan ujung kuku.
+epi narrator: Kosong. Kamu memegang pulpen di atasnya cukup lama. Lalu kamu menulis tanggal hari ini, dan di bawahnya, karena tidak terpikir kalimat yang lebih baik: "Dua kilo cabai di Blok C, kurang seratus gram. Besok dicek."
 
 @@ENDING f_kanopi_menaungi | Kanopi Menaungi Dunia | final:final
 Kamu sampai di puncak, tetapi terlalu banyak keputusan membuka celah. Konvensi disahkan, dan sisa-sisa Kanopi belajar menyusup lewat setiap celah yang kamu tinggalkan.
-epi narrator [!konvensi_dikoreksi]: Pasal 9 lolos. LUMEN menilai para pejabat di seratus negara. Mereka yang merah ditangguhkan dalam tiga puluh hari. Tidak ada yang tahu siapa yang menilai LUMEN.
-epi narrator [?konvensi_dikoreksi]: Pasal 9 memang dihapus di atas kertas. Tetapi LUMEN tetap dipakai diam-diam oleh lembaga-lembaga yang tidak pernah meratifikasi apa pun, dan tidak ada yang cukup bersih untuk menggugatnya.
-epi varga: Anda lawan yang terhormat, Bapak. Tetapi dunia tidak butuh lawan yang terhormat. Dunia butuh ketertiban.
-epi narrator: Di Waringin, seorang jaksa yang baru setahun bertugas menerima amplop bercap tenun pertamanya. Ia membacanya, lalu, entah kenapa, memutuskan untuk melaporkannya. Benih kadang tumbuh di tempat yang tidak diduga.
-
 // ---------------------------------------------------------------------
 // EPILOG GABUNGAN (muncul di akhir final, sesuai jejak pilihanmu)
 // ---------------------------------------------------------------------
+@place Gedung Bundar · Lantai Dasar
+@time Tahun 24
+epi narrator [!konvensi_dikoreksi]: Mesin nomor antrean di loket pengaduan diganti dengan layar. Orang memasukkan namanya, menunggu, lalu layar memberi warna. Yang hijau dipersilakan masuk. Yang merah tidak disuruh pulang; mereka hanya tidak pernah dipanggil.
+epi narrator [?konvensi_dikoreksi]: Pasal 9 dihapus di atas kertas, dan kertasnya kamu bingkai. Di loket pengaduan lantai bawah ada layar baru. Orang memasukkan namanya dan layar memberi warna. "Cuma untuk membantu petugas, Pak," kata vendornya. Perjanjiannya ditandatangani Biro Perlengkapan.
+epi citra [?citra_dilindungi]: Saya tanya mereka mesinnya dari mana. Katanya buatan sendiri. (memperlihatkan satu baris kode di ponselnya, dengan salah ketik yang ia hafal) "Dipsute." Dulu saya juga menemukan yang ini. Orang yang mengetiknya sudah bekerja di sembilan puluh negara.
+epi you: Siapa yang bisa kita gugat?
+epi narrator: Tidak ada yang menjawab. Di layar, seorang ibu dengan map plastik mendapat warna kuning, dan bertanya kepada satpam apa arti kuning. Satpam itu bertanya kepada layar.
+@place Jenewa · Vila di Tepi Danau
+@time Malam itu
+epi varga: (telepon) Saya tidak menelepon untuk menyombongkan diri. Saya sudah tua. Saya hanya ingin tahu, karena Bapak orang yang jujur: waktu pintu-pintu kecil itu dibiarkan terbuka, satu demi satu, sejak kota kecil Bapak yang pertama, Bapak menyadarinya?
+epi narrator: Kamu ingat semuanya. Pintu mana, tanggal berapa, alasan apa. Kamu menutup telepon tanpa menjawab, dan Varga, di seberang sana, tentu menganggapnya jawaban.
+@place Kejari Waringin · Ruang Jaksa
+@time Tahun 24 · Pukul 07.15
+epi narrator: Seorang jaksa yang baru setahun bertugas menemukan amplop di atas berkasnya. Capnya motif tenun. Isinya satu nama, satu kalimat, dan sebuah janji bahwa namanya sendiri akan selalu hijau.
+epi narrator: Ia membacanya dua kali. AC di atas kepalanya menetes ke ember plastik yang ikut pindah dari gedung lama. Tidak ada yang melihat, tidak ada kamera di ruangan itu, dan kepalanya baru saja menelepon supaya hal kecil tidak dibesar-besarkan.
+epi narrator: Ia mengambil kantong bukti, mengisinya, menempel segel, lalu pergi ke lorong mencari pulpen, karena punyanya habis. Kamu tidak pernah tahu namanya. Ia pun tidak pernah tahu bahwa kamu yang menaruh ember itu.
 
 @@CALLBACKS
-narrator [?final_tiba ?sumpah_lapor]: Di laci mejamu, sejak hari pertama sampai hari terakhir, ada selembar fotokopi register barang bukti Kejari Lembah Sari. Dua angka dilingkari pensil oleh seorang calon jaksa: 22 dan 20.
-narrator [?final_tiba ?sumpah_diam ?sumpah_teken]: Di laci paling bawah, ada salinan berita acara pemusnahan dengan tanda tanganmu di kolom Saksi II. Kamu tidak pernah membuangnya. Kamu juga tidak pernah berani membacanya lagi.
-narrator [?final_tiba ?sumpah_diam !sumpah_teken]: Kadang, saat menandatangani berita acara, kamu teringat sebuah map biru di Lembah Sari yang tidak pernah kamu tanyakan lagi. Kamu tidak pernah tahu apa yang hilang bersamanya.
-narrator [?final_tiba ?perkara_mirah_dihentikan]: Di Pasar Kembang, Bu Mirah, kini hampir delapan puluh tahun, masih berjualan cabai. Ia selalu menyisihkan segenggam untuk "jaksa yang dulu membaca berkas saya sampai habis".
-narrator [?final_tiba ?mirah_divonis]: Bu Mirah tidak pernah kembali berjualan di Pasar Kembang. Setiap kali kamu lewat los sayur, kamu masih mencari wajahnya.
-narrator [?final_tiba ?bagas_pulih]: Bagas Saputra memimpin pusat forensik digital nasional. Di mejanya ada foto dirinya di usia enam belas, di ruang tunggu anak, dengan tulisan tangan Laras: "Jangan lupa dari mana kamu datang."
-narrator [?final_tiba ?bagas_kembali]: Bagas mengajar keamanan siber kepada anak-anak di LPKA tempat ia dulu ditahan. Ia memulai setiap kelas dengan kalimat yang sama: "Ada orang dewasa yang minta maaf duluan kepada saya. Itu mengubah segalanya."
-narrator [?final_tiba ?bagas_lpka !bagas_kembali]: Kamu tidak pernah tahu di mana Bagas sekarang. Kadang, di metadata berkas tak dikenal, kamu masih mencari empat huruf dan dua angka: bgs16.
-narrator [?final_tiba ?harun_dilepas]: Pak Harun, kepala desa Sukamaju yang dulu ditahan karena stempel yang bukan miliknya, wafat dengan nama baik. Di batu nisannya, warga menulis: "Ia tidak pernah memegang stempel untuk dirinya sendiri."
-narrator [?final_tiba ?korban_dipulihkan]: Bu Ratih, guru SD yang dulu kehilangan tabungannya di arisan daring, pensiun dengan upacara kecil. Murid-muridnya menghadiahkan celengan berbentuk timbangan.
-narrator [?final_tiba ?pasir_putih_pulih]: Di Kampung Pasir Putih, cucu Pak Lamri kembali melaut. Sungai Sela cokelat biasa, dan ikan kembali ke muaranya.
-narrator [?final_tiba ?pemuda_bebas]: Fikri Ramadhan, mahasiswa yang dulu hampir dijadikan kambing hitam bom Simpang Lima, kini advokat bantuan hukum. Ia membela orang-orang yang tidak punya siapa pun.
-narrator [?final_tiba ?tiara_dilindungi]: Tiara, relawan posko pengungsi Lembah Hijau, kini memimpin badan penanggulangan bencana daerah. Tenda-tendanya selalu tiba tepat waktu.
-narrator [?final_tiba ?alya_aman]: Alya Anggara, tujuh belas tahun, menjuarai lomba debat nasional dengan mosi tentang integritas penegak hukum. Ayahnya menonton dari kursi paling belakang, bebas bersyarat, menangis.
-narrator [?final_tiba ?paulus_bersaksi]: Tiga puluh tujuh amplop Hakim Agung Paulus Hendrawan kini dipamerkan di museum antikorupsi, semuanya masih tertutup.
-narrator [?final_tiba ?citra_dilindungi]: Citra Lestiani memimpin lembaga pelindungan data pribadi. Ibunya, yang dulu masuk daftar "rentan, mudah ditekan", kini mengajar literasi digital di kampungnya.
-narrator [?final_tiba ?kirana_saksi !kirana_tewas]: Kirana Adiwangsa bebas setelah menjalani pidananya. Setiap tahun ia mengirimimu satu amplop kosong tanpa cap. Kamu mengerti maksudnya: tidak ada lagi yang perlu dipilihkan.
-narrator [?final_tiba ?kirana_tewas]: Di makam Kirana Adiwangsa, setiap tahun, seseorang meletakkan setangkai melati. Kamu tahu siapa sekarang. Kamu tidak pernah melarangnya.
-narrator [?final_tiba ?kael_diadili]: Wulan menerima salinan putusan Edmund Kael dan membacakannya di makam Fajar Nugroho. Lalu ia berhenti mengirimimu foto setiap tahun. Kali ini karena tidak perlu lagi.
-narrator [?final_tiba ?sumarni_dipulihkan]: Ayu Rahmawati lulus sebagai perawat. Ia bekerja di rumah sakit yang sama tempat Presiden hampir dibunuh, dan selalu memeriksa label kantong infus dua kali.
-narrator [?final_tiba ?endah_berbalik]: Di lapas perempuan, Endah Larasati mengajar narapidana membaca dan menulis. Setiap malam ia masih menulis sesuatu di agenda kecil, yang halaman pertamanya kini utuh. Setiap Lebaran datang rantang biru dari Rengasgede. Rantang itu selalu pulang kosong.
-udin [?final_tiba ?abk_diselamatkan]: Lapak saya di Blok C lagi, Pak. Timbangannya saya beli sendiri, ditera setiap tahun. Anak saya, yang dulu baru lahir waktu perkara Bu Mirah itu, sekarang kuliah. Katanya mau jadi jaksa. Saya bilang, siap-siap pindah.
-narrator [?final_tiba !abk_diselamatkan ?b_buku_nakhoda]: Nama Udin Saprudin masih tercatat di daftar orang hilang Kepulauan Sagara. Setiap tahun kamu memeriksa daftar itu sekali, pada hari yang sama.
-narrator [?final_tiba ?kapal_nelayan]: Di Laut Sagara, kapal bernama "Terakhir" masih melaut. Catnya sudah lima kali diganti. Namanya tidak pernah.
-narrator [?final_tiba ?buku_hitam_diserahkan]: Meilani Hutapea kini memimpin pengawasan di sebuah kejaksaan tinggi. Ia selalu datang paling siang, dengan sengaja, supaya semua orang sempat memeriksa mejanya lebih dulu.
-narrator [?final_tiba ?darmi_dimaafkan]: Mbah Darmi, yang dulu digiring ke Polsek karena sembilan kilogram brondolan, wafat tenang di rumahnya. Cucunya kini kuliah hukum dan menulis skripsi tentang pemaafan hakim. Halaman persembahannya hanya berisi satu kalimat: "Untuk Mbah, dan untuk jaksa yang membaca pasalnya sampai habis."
-narrator [?final_tiba ?pilkada_bersih]: Pemungutan suara ulang di empat belas desa Bukit Kemuning kini menjadi bahan ajar di setiap pelatihan Sentra Gakkumdu. Pak Teguh masih membawa kalender tahapan yang dilipat empat, kini untuk mengajar.
-narrator [?final_tiba ?aldo_dilindungi]: Aldo Wirasena, analis yang dulu menyebut warga sebagai "segmen", kini mengaudit algoritma kampanye untuk lembaga pengawas pemilu. Ia menyebut mereka "pemilih" sekarang. Butuh waktu, katanya.
-narrator [?final_tiba ?dodi_selamat]: Dodi Pratama lulus sarjana akuntansi dari program pendidikan di lapas. Ia bekerja di unit analisis transaksi, membaca dompet kripto seperti dulu membaca foto pinggir jalan, kali ini untuk menangkap bandarnya.
-narrator [?final_tiba ?kobra_dilindungi]: Kobra, setelah bebas, membuka bengkel kecil di pinggir Bandar Karya. Ia menolak setiap tamu yang datang dengan amplop. Di dindingnya tertempel surat yang dulu ia tulis dari Sel Sembilan.
-narrator [?final_tiba ?heru_lpsk]: Heru Lesmana pensiun dengan tenang. Di hari terakhirnya, ia mengantar satu surat lagi, tanpa titipan: undangan pernikahan anaknya, untukmu.
-narrator [?final_tiba ?rio_bersaksi]: Rio Pradana menjalani pidananya di lapas yang sama tempat Mira dulu ditahan. Ia mengajar narapidana mengenali dokumen palsu. "Siapa yang lebih tahu," katanya, "daripada orang yang membuatnya?"
-narrator [?final_tiba ?rennard_diperiksa]: Tobias Rennard diadili di Indonesia dan dideportasi setelah menjalani pidananya. Kunci "MEJA" kini dipajang di museum antikorupsi, di samping tiga puluh tujuh amplop Hakim Agung Paulus.
-narrator [?final_tiba ?endah_dikejar]: Kepada penyidik yang menangkapnya, kalimat pertama Endah bukan tentang Kanopi. "Saya mau memberi keterangan dalam perkara Karsono." Sebulan kemudian Ibu kembali ke ruang sidang yang sama, dengan map plastik yang sama. Sidangnya dua jam sebelas menit.
-narrator [?final_tiba !endah_berbalik !endah_dikejar !protag_gugur]: Di Rengasgede, map plastik itu disimpan Ibu di laci mesin jahit, paling atas. Lacinya tidak macet lagi. Setiap Lebaran ia menaruh satu piring lebih di meja, dan tidak pernah menjelaskan untuk siapa.
-narrator [?final_tiba ?protag_gugur]: Hari Minggu, pukul delapan malam, bunyi mesin jahit di Rengasgede berhenti. Telepon di sebelahnya tidak berdering. Setelah beberapa lama mesin itu berbunyi lagi, lebih pelan, dan Ibu menyelesaikan seragam cokelat yang tidak ada yang memesan.
-narrator [?final_tiba !protag_gugur]: Hari Minggu, pukul delapan malam tepat, teleponmu berdering. Di ujung sana bunyi mesin jahit berhenti.
+@place Kejari Lembah Sari · Ruang Arsip
+@time Yang tertinggal
+narrator [?final_tiba ?sumpah_lapor]: Selembar fotokopi register barang bukti Kejari Lembah Sari. Dua angka dilingkari pensil oleh seorang calon jaksa: 22 dan 20. Orang yang menyimpannya di laci meja selama dua puluh tahun lebih itu kamu. Aslinya masih di sini, dan sekarang jumlahnya cocok.
+narrator [?final_tiba ?sumpah_diam ?sumpah_teken]: Di sebuah berita acara pemusnahan, di kolom Saksi II, ada tanda tangan yang agak miring karena penanya ragu. Tanda tanganmu yang pertama sebagai orang kejaksaan. Tidak ada yang pernah menanyakannya. Kamu sampai sekarang masih menunggu.
+narrator [?final_tiba ?sumpah_diam !sumpah_teken]: Sebuah map biru seharusnya ada di rak ini. Kamu pernah melihatnya sekali, waktu masih calon jaksa, dan tidak bertanya. Tempatnya masih kosong selebar dua jari.
+@place Pasar Kembang · Los Sayur
+@time Yang masih buka
+mirah [?final_tiba ?perkara_mirah_dihentikan]: (hampir delapan puluh lima, menunjuk dengan sutil) Yang segenggam itu jangan diambil. Itu buat jaksa yang membaca berkas saya sampai habis. Dia suka lupa beli.
+narrator [?final_tiba ?mirah_divonis]: Di ujung emperan ada tempat yang selalu dibiarkan kosong oleh pedagang lain. Tidak ada yang ingat siapa yang memulai kebiasaan itu.
+udin [?final_tiba ?abk_diselamatkan]: Lapak saya di Blok C lagi, Pak. Timbangannya beli sendiri, ditera setiap tahun. Anak saya yang dulu baru lahir waktu perkara Bu Mirah itu, sekarang kuliah hukum. Maunya jadi jaksa. Saya bilang, siap-siap pindah.
+narrator [?final_tiba !abk_diselamatkan ?b_buku_nakhoda]: Di Blok C, istri Udin Saprudin masih membayar sewa lapak suaminya. Di Kepulauan Sagara nama Udin masih ada di daftar orang hilang. Setiap tahun, pada tanggal yang sama, seseorang memeriksa daftar itu.
+@place Sekolah Dasar Waringin · Halaman
+@time Jam pulang
+ratih [?final_tiba ?korban_dipulihkan]: (membuka hadiah perpisahan dari murid-muridnya: celengan berbentuk timbangan) Dari tadi saya mau bilang terima kasih, tapi ini tidak ada lubangnya. "Memang begitu, Bu," kata mereka. "Supaya uangnya tidak bisa diambil orang."
+@place Pusat Laboratorium Forensik Digital
+@time Malam jaga
+bagas [?final_tiba ?bagas_pulih]: Pak, saya mau lapor. Hari ini saya jadi kepala. (mengirim foto mejanya: di sudut ada potret anak enam belas tahun di ruang tunggu, dengan tulisan tangan kakaknya) Kak Laras minta fotonya jangan disingkirkan. "Biar ingat datang dari mana."
+@place Lembaga Pembinaan Khusus Anak · Aula
+@time Pelajaran pertama
+bagas [?final_tiba ?bagas_kembali]: (di depan dua belas anak dan satu komputer) Sebelum mulai. Saya dulu di ranjang yang dekat jendela itu. Ada orang dewasa yang datang ke sini dan minta maaf duluan. Aneh, ya? Saya juga pikir begitu.
+@place Badan Siber · Ruang Analis
+@time Pukul dua dini hari
+narrator [?final_tiba ?bagas_lpka !bagas_kembali]: Setiap kali ada berkas tanpa pengirim, para analis tahu kamu akan menelepon dan meminta metadatanya. Kamu mencari empat huruf dan dua angka. Mereka tidak pernah bertanya siapa bgs16.
+@place Desa Sukamaju
+@time Hari Jumat
+narrator [?final_tiba ?harun_dilepas]: Pak Harun dimakamkan di sebelah balai desa yang dulu disegel. Warga iuran untuk nisannya dan bertengkar tiga malam soal tulisannya. Yang menang usul anak SD: "Stempelnya hilang, orangnya jujur."
+@place Pesisir Pasir Putih
+@time Musim timur
+narrator [?final_tiba ?pasir_putih_pulih]: Cucu Pak Lamri menurunkan perahu ke Sungai Sela. Airnya cokelat, cokelat biasa, dan ada ikan yang melompat tanpa alasan.
+@place Balai Desa Lubuk Tua
+@time Yang diajarkan
+narrator [?final_tiba ?darmi_dimaafkan]: Mbah Darmi wafat dalam tidurnya, di rumahnya sendiri. Cucunya menulis skripsi tentang pemaafan hakim. Halaman persembahannya: "Untuk Mbah. Sembilan kilo." Dosennya bertanya sembilan kilo apa, lalu membaca sampai selesai.
+teguh [?final_tiba ?pilkada_bersih]: (membuka kalender yang lipatannya sudah diplester) Ini tahapan yang dulu itu. Empat belas desa diulang. Saya pakai mengajar. Kalau ada peserta yang mengantuk, saya ceritakan jam empat paginya.
+narrator [?final_tiba ?aldo_dilindungi]: Aldo Wirasena sekarang mengaudit algoritma kampanye. Di laporan pertamanya ia menulis "segmen", mencoretnya, dan menulis "orang". Coretannya sengaja tidak dihapus.
+@place Lapas Kelas I · Blok C
+@time Hari kunjungan
+dodi [?final_tiba ?dodi_selamat]: Saya lulus, Pak! Akuntansi! (mengangkat toga dengan dua tangan; ibunya di sebelahnya memakai toga yang sama) Kami berdua. Kampusnya bingung mau memanggil siapa duluan.
+kobra [?final_tiba ?kobra_dilindungi]: Bengkel saya di pinggir Bandar Karya. Kecil. Kalau ada yang datang bawa amplop, saya kasih bon. Tertulis: "Ganti oli." Sampai sekarang belum ada yang berani mengambil kembaliannya.
+@place Desa Lembah Hijau
+@time Musim hujan
+tiara [?final_tiba ?tiara_dilindungi]: (di atas truk pertama, membawa buku tulis yang sudah jilid ketujuh) Pukul berapa longsornya? Oke. Sekarang pukul berapa? (menulis) Empat puluh menit. Tahun lalu lima puluh dua.
+fikri [?final_tiba ?pemuda_bebas]: Kartu nama saya tidak ada tarifnya. Orang suka tanya, ini gratis atau lupa ditulis? (menyimpan kemeja putihnya baik-baik, karena besok ada sidang) Ada seorang ibu yang mengajari saya caranya menolak dibayar.
+@place Muara Sagara · Dermaga
+@time Pukul lima pagi
+narrator [?final_tiba ?kapal_nelayan]: Kapal bernama "Terakhir" berangkat melaut. Catnya sudah lima kali diganti. Setiap kali, nelayannya menutup namanya dulu dengan kertas koran, supaya tidak ikut tercat.
+meilani [?final_tiba ?buku_hitam_diserahkan]: Sekarang saya yang memimpin pengawasan. Saya sengaja datang paling siang, Pak. (menggantung serenceng kunci tanpa gembok di paku) Biar semua orang sempat memeriksa meja saya dulu.
+@place Sekolah Alya · Aula
+@time Final lomba debat
+narrator [?final_tiba ?alya_aman]: Mosinya tentang integritas penegak hukum. Alya Anggara, enam belas tahun, dapat sisi yang membela. Ayahnya duduk di kursi paling belakang, bebas bersyarat, dengan permen jahe di saku. Waktu Alya menyebut "manusia bisa salah dan harus bisa dikoreksi", ia keluar sebentar untuk mengambil napas.
+@place Museum Antikorupsi · Aula Pameran
+@time Hari libur
+narrator [?final_tiba ?paulus_bersaksi]: Tiga puluh tujuh amplop Hakim Agung Paulus dipajang di balik kaca, semuanya masih tertutup. Pengunjung paling lama berdiri di depan yang keempat. Keterangannya pendek: "Setelah ini saya dipindah ke sengketa merek."
+narrator [?final_tiba ?rennard_diperiksa]: Di lemari sebelahnya, sebuah kunci kecil bertuliskan "MEJA". Pemiliknya sudah menjalani pidananya dan dipulangkan. Ia sempat menyurati museum untuk mengoreksi tahun pembuatannya.
+@place Rutan Kejaksaan · Ruang Kunjungan
+@time Hari pembebasan
+kirana [?final_tiba ?kirana_saksi !kirana_tewas]: (surat; amplopnya kosong dari cap apa pun) Mereka bertanya aku mau pulang ke mana. Dua puluh tahun aku menyusun jalan orang, dan harus duduk dulu untuk menjawabnya. Aku memilih naik bus. Tidak tahu yang ke mana. Enak sekali rasanya.
+@place TPU Kota
+@time Setiap tahun
+narrator [?final_tiba ?kirana_tewas]: Di makam Kirana Adiwangsa ada setangkai melati. Kamu tahu siapa yang membawanya. Kamu datang satu jam sesudahnya, supaya kalian tidak perlu saling menyapa.
+@place TPU Kampung Teluk Batu
+@time Sore
+wulan [?final_tiba ?kael_diadili]: (membacakan putusan Edmund Kael, seratus empat puluh halaman, dari pukul satu; suaranya sudah habis di halaman delapan puluh) Sebentar ya, Jar. Tinggal pertimbangan hukumnya. (membasahi bibir) Kamu pasti suka bagian ini. Ada angkanya.
+@place Rumah Sakit Kepresidenan · Kamar Rawat
+@time Jaga malam
+ayu [?final_tiba ?sumarni_dipulihkan]: (memeriksa label kantong infus, lalu memeriksanya sekali lagi) Orang bilang sekali cukup. Ibu saya dulu mengunci pintu juga dua kali. Kalau ditanya kenapa, katanya, "Yang kedua buat orang lain."
+@place Gedung Bundar · Lantai Dasar
+@time Hari terakhir
+heru [?final_tiba ?heru_lpsk]: Yang ini tidak ada yang menitip, Pak. (menyerahkan amplop dengan dua tangan) Dari saya sendiri. Anak saya menikah. Sudah saya baca, kok, isinya. Tiga kali.
+rio [?final_tiba ?rio_bersaksi]: (kartu pos dari lapas) Di sini saya mengajar orang mengenali dokumen palsu. Murid saya empat puluh. Kemarin saya beri ujian: ijazah saya sendiri. Lulus semua, Pak. Saya terharu.
+citra [?final_tiba ?citra_dilindungi]: Lembaga pelindungan data kami sudah dua ratus orang. Ibu saya mengajar ibu-ibu di kampung cara membaca "saya setuju". Pelajaran pertamanya: jangan.
+@place Lapas Perempuan · Ruang Belajar
+@time Malam
+penenun [?final_tiba ?endah_berbalik]: (kepada enam perempuan dengan buku tulis baru) Baca pelan-pelan. Sampai habis. Tidak ada yang mengejar kereta. (di sudut mejanya, rantang biru dari Rengasgede, yang selalu pulang kosong)
+@place Pengadilan Negeri Rengasgede · Ruang Sidang
+@time Sidang kedua
+penenun [?final_tiba ?endah_dikejar]: Sebelum perkara yang lain, Yang Mulia, saya mau memberi keterangan dalam perkara Karsono. (menoleh ke bangku pemohon; di sana duduk seorang penjahit tua dengan map plastik yang sama) Kali ini saya sudah membaca buku timbangnya.
+narrator [?final_tiba ?endah_dikejar]: Sidangnya dua jam sebelas menit.
+@place Rumah Ibu · Rengasgede
+@time Hari Minggu, pukul delapan malam
+narrator [?final_tiba !endah_berbalik !endah_dikejar !protag_gugur]: Map plastik itu ada di laci mesin jahit, paling atas. Lacinya tidak macet lagi. Di meja makan, Ibu menaruh satu piring lebih, dan tidak menjelaskan untuk siapa.
+narrator [?final_tiba ?protag_gugur]: Bunyi mesin jahit berhenti. Telepon di sebelahnya tidak berdering. Setelah beberapa lama mesin itu berbunyi lagi, lebih pelan, dan Ibu menyelesaikan seragam cokelat yang tidak ada yang memesan.
+narrator [?final_tiba !protag_gugur]: Pukul delapan malam tepat, teleponmu berdering. Di ujung sana bunyi mesin jahit berhenti.
 ibu [?final_tiba !protag_gugur]: Sudah makan?
 @@END

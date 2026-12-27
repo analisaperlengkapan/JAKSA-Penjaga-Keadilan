@@ -19,7 +19,7 @@ lintang | Daniel Lintang | DL | Pemilik PT Gunung Lintang Mineral | Pengusaha Ta
 
 // ---------------------------------------------------------------------
 @@ACT 17 | Gedung Bundar | Dua koma empat juta ton "tanah urug" | Direktur Penyidikan · Jaksa Utama Muda · Kejaksaan Agung
-@promote Jaksa Agung mendefinitifkanmu sebagai Kepala Kejaksaan Tinggi Nusa Karya selama perkara Gubernur berjalan. Lima bulan kemudian kamu ditarik ke Gedung Bundar sebagai Direktur Penyidikan pada Jaksa Agung Muda Tindak Pidana Khusus. Dari memimpin satu provinsi ke menyidik perkara seluruh negeri.
+@promote Jaksa Agung mendefinitifkanmu sebagai Kepala Kejaksaan Tinggi Nusa Karya selama perkara Gubernur berjalan. Lima bulan kemudian kamu ditarik ke Gedung Bundar sebagai Direktur Penyidikan pada Jaksa Agung Muda Bidang Tindak Pidana Khusus. Dari memimpin satu provinsi ke menyidik perkara seluruh negeri.
 @jenjang dirdik
 // ---------------------------------------------------------------------
 
@@ -43,7 +43,7 @@ lintang | Daniel Lintang | DL | Pemilik PT Gunung Lintang Mineral | Pengusaha Ta
 @focus Penyidikan tindak pidana korupsi tingkat nasional dan menyusun tim yang dapat dipercaya.
 @note Gedung Bundar adalah markas Jaksa Agung Muda Tindak Pidana Khusus. Sebuah paket pengaduan dari dalam kementerian melaporkan ekspor "tanah urug" dalam jumlah yang mustahil.
 narrator: Gedung Bundar tidak sebesar namanya, tetapi bayangannya panjang. Lorong-lorongnya berbau kertas tua dan pendingin ruangan, dan setiap pintu menyimpan perkara yang pernah menjadi berita utama.
-hasan: Selamat datang, Direktur. Saya membaca berkas Tanjung Sela dan Nusa Karya Anda dua kali. Yang kedua kali untuk menikmati.
+hasan: Selamat datang, Direktur. Saya membaca berkas Tanjung Sela dan Nusa Karya Anda sampai ke lampirannya. Yang kedua kali untuk menikmati.
 johan: Saya mendengar banyak tentang Anda dari almarhumah Endah. Ia menyebut Anda "jaksa yang membaca koordinat". Kalau butuh apa pun, pintu saya selalu terbuka. Saya serius.
 narrator: Johan menyalamimu dengan hangat dan menepuk bahumu dua kali. Ia ingat tanggal ulang tahunmu dan nama kota tempat kamu lulus SMA.
 johan: Ibu Anda masih menerima jahitan? Istri saya mencari penjahit kebaya yang teliti. Sekarang susah sekali.
@@ -78,7 +78,7 @@ hasan: Boleh saya beri nasihat yang tidak ada di buku? Di gedung ini lorongnya m
 @focus Analisis data perdagangan lintas negara untuk membuktikan penyelundupan dan korupsi.
 @note Dokumen ekspor menyebut "tanah urug". Ekspor bijih nikel mentah dilarang sesuai kebijakan hilirisasi. Data negara tujuan mungkin bercerita lain.
 @puzzle Bagaimana membuktikan bahwa "tanah urug" itu sebenarnya bijih nikel?
-narrator: Ratna, kini Direktur Analisis di PPATK, duduk di ruang analisis dengan dua laptop terbuka dan termos teh manis.
+narrator: Ratna, kini Direktur Analisis dan Pemeriksaan II di PPATK, duduk di ruang analisis dengan dua laptop terbuka dan termos teh manis.
 ratna: Data ekspor kita: dua koma empat juta ton tanah urug ke Republik Sorin, nilai sangat murah. Sekarang lihat data impor Sorin dari basis data perdagangan internasional.
 narrator: Layar kedua: Sorin mencatat impor dua koma empat juta ton dari Indonesia. Kode barang: bijih nikel dan konsentratnya. Kadar rata-rata 1,8 persen. Nilai: dua puluh kali lipat.
 ratna: Kita menyebutnya data cermin. Barang yang sama, dua nama. Selisih nilainya hampir enam triliun rupiah.
@@ -131,7 +131,7 @@ narrator: Nakhoda itu melihat ke arah lain. "Tanah Indonesia memang subur, Pak."
 > Kapal ditarik ke pelabuhan. Dalam perjalanan dua hari itu, separuh awak "kehilangan" ponsel mereka di laut.
 ! Pengamanan bukti di tempat penindakan mencegah bukti berubah atau hilang selama pemindahan.
 < you: Kita tarik saja ke pelabuhan. Laut begini orang tidak bisa berpikir.
-narrator: Mualim muda itu umurnya dua puluh tiga. Ia muntah dua kali sebelum bicara, dan bukan karena ombak. Ia menanyakan apakah orang yang menyebut nama perusahaannya masih bisa melaut.
+narrator: Mualim muda itu umurnya dua puluh tiga. Ia muntah dulu sebelum bicara, dan bukan karena ombak. Ia menanyakan apakah orang yang menyebut nama perusahaannya masih bisa melaut.
 
 === 4103 | Berkas Biru dari Hadi
 @place Gedung Bundar · Ruang Tamu Direktur
@@ -140,6 +140,7 @@ narrator: Mualim muda itu umurnya dua puluh tiga. Ia muntah dua kali sebelum bic
 @focus Menilai bukti dari pihak berkepentingan dan mengenali pola penggunaan penegak hukum sebagai alat persaingan.
 @note Hadi Prasetyo datang atas nama Baskara Wiratama dengan berkas lengkap tentang PT Gunung Lintang dan aliran dana ke Menteri Iskandar Mulya, menteri yang menolak izin smelter baru Wiratama.
 narrator: Hadi Prasetyo sudah beruban di pelipis, tetapi senyumnya tidak menua sedikit pun. Ia meletakkan map biru tebal di mejamu, persis seperti di Pengadilan Tipikor Bandar Karya bertahun-tahun lalu.
+narrator [?ekspor_disidik]: Di luar pintu, contoh-contoh "tanah urug" berjajar dalam stoples di meja sekretarismu. Hadi sempat mengetuk salah satu tutupnya dan berkomentar bahwa barang itu terlalu berat untuk menimbun sawah.
 hadi: Pak Direktur. Kali ini saya datang sebagai warga negara yang baik. Klien saya memiliki bukti bahwa Gunung Lintang menyuap Dirjen Hendarto, dan uangnya mengalir ke Menteri Iskandar Mulya.
 hadi: Menteri yang sama, kebetulan, yang menolak izin smelter baru Wiratama tiga kali. Tapi itu tentu tidak relevan.
 you: Klien Anda yang mana, Pak Hadi?
@@ -174,7 +175,7 @@ narrator: Dimas sedang menunggu di lorong ketika Hadi keluar. Mereka bersalaman.
 @focus Kebocoran informasi di internal penegak hukum dan jalur pengawasan.
 @note Penggeledahan ruang Dirjen Hendarto menemukan lemari kosong dan komputer yang baru diformat. Log sistem perkara menunjukkan berkas rencana penggeledahan dibuka dari akun Dimas pukul 23.10 malam sebelumnya.
 narrator: Ruang Dirjen berbau pengharum ruangan lavender yang terlalu tajam, seperti dipakai untuk menutupi bau lain. Lemari arsip kosong. Hard disk komputer baru diformat pukul 01.00.
-narrator: Hendarto sendiri masih ada, duduk di kursinya, seperti orang yang tahu jam berapa tamunya datang. Di saku kemejanya terselip pena emas.
+narrator: Hendarto sendiri masih ada, duduk di kursinya. Rupanya ia tahu jam berapa tamunya datang. Di saku kemejanya terselip pena emas.
 hendarto: Silakan geledah, Pak Direktur. Saya tidak menyimpan apa-apa. Saya hanya menandatangani apa yang disodorkan anak buah.
 you: Penghancur kertasnya masih hangat, Pak Dirjen.
 hendarto: Kami menerapkan kantor tanpa kertas.
@@ -213,11 +214,13 @@ narrator: Malamnya kamu membuka laci dan menemukan gambar Alya: kamu, dengan kak
 @note Dirjen Hendarto ditahan. Keterangannya dan bukti aliran dana menyeret Menteri Iskandar Mulya. Menteri menggelar konferensi pers menyebut penyidikan sebagai "pesanan mafia tambang".
 narrator [?b_kapal_lintang]: Hendarto bicara setelah melihat hasil laboratorium muatan MV Lintang Timur. Ia menyebut nominal, tanggal, dan nama: Daniel Lintang membayar, Menteri Iskandar Mulya menerima.
 narrator [!b_kapal_lintang]: Hendarto bicara setelah tiga minggu di tahanan. Ia menyebut nominal, tanggal, dan nama: Daniel Lintang membayar, Menteri Iskandar Mulya menerima.
+narrator [?awak_bersaksi]: Mualim muda dari Selat Damar itu menandatangani keterangannya halaman demi halaman. Di kolom pekerjaan ia menulis: "dulu pelaut".
 iskandar: (di televisi) Saya menolak izin smelter konglomerat tertentu tiga kali. Sekarang saya diserang. Rakyat bisa menilai siapa yang memesan penyidikan ini!
 you: Boleh saya bertanya, Pak Lintang? Kalau Wiratama melakukan hal yang sama, apakah Anda merasa lebih bersih?
 lintang: Tidak. Saya merasa lebih bodoh. Mereka membayar orang yang benar.
 narrator: Ia tidak salah tentang siapa yang diuntungkan. Ia hanya salah tentang dirinya sendiri: rekening istrinya menerima transfer dari perusahaan konsultan milik Daniel Lintang, tiga belas kali.
 lintang: Saya dijebak, Pak Direktur. Semua orang di industri tahu Wiratama ingin kami mati. Kenapa hanya kami yang diperiksa?
+you [?berkas_diuji]: Dokumen yang menjerat Anda asli semua, Pak Lintang. Saya yang mengujinya. Saya juga sedang menguji siapa yang mengirimnya.
 iskandar: (di televisi, lebih pelan) Saya akan jawab semuanya di pengadilan. Tapi ingat kata saya: yang menebang pohon ini tidak sedang membersihkan hutan. Ia sedang butuh kayu.
 ? Seorang menteri di layar kaca, seorang pengusaha di ruang pemeriksaan, dan satu pihak yang diam-diam diuntungkan. Ke mana penyidikan diarahkan?
 * [10 i+2 l+2 t+5 ?b_pola_baskara +menteri_diperiksa +wiratama_ditelusuri] Panggil Menteri sebagai saksi tanpa perlakuan khusus, dan perkuat penelusuran ekspor Wiratama agar tidak tebang pilih.
@@ -277,6 +280,8 @@ narrator: Kasubdit itu membawa tiga lembar perhitungan, empat puluh satu triliun
 @note Dimas meminta bertemu di atap Gedung Bundar. Ia tahu pemeriksaan pengawasan sudah dekat. Ia memutuskan bicara lebih dulu.
 narrator: Dimas memintamu naik lewat pesan yang tidak pakai lelucon. Ia membawa dua gelas teh dari kantin dan meletakkannya di pagar atap, berdampingan, seperti dulu di asrama diklat.
 narrator: Atap Gedung Bundar berangin. Lampu kota berkedip sampai cakrawala, dan dari sini Monas terlihat seperti korek api yang tegak.
+dimas [?pengawasan_dimas]: Kamu melaporkan log itu. Sebelas akun, termasuk akunmu sendiri. Saya marah dua hari. Hari ketiga saya sadar, saya marah karena akhirnya ada yang memeriksa.
+dimas [!pengawasan_dimas]: Log itu tidak pernah kamu laporkan. Saya tahu, {nama}. Setiap pagi saya masuk kantor dan berharap hari itu kamu melaporkannya.
 dimas: Kamu ingat Alya. Lubang di jantungnya. Dokter di sini bilang harus operasi di luar negeri. Biayanya dua miliar. Gaji saya, kamu tahu berapa.
 dimas: Ada yayasan yang menawarkan bantuan. Yayasan Wiratama Peduli. Mereka bayar semuanya. Operasinya berhasil. Alya sekarang bisa lari.
 narrator: Ia diam lama. Angin menerbangkan dasinya ke bahu.
@@ -315,8 +320,8 @@ narrator: Sepekan kemudian ruang Kasubdit sudah kosong. Di laci paling bawah ter
 > Kamu menyetir sendiri ke rumah sakit. Di kursi belakang, petugas perlindungan saksi membaca berkas Alya.
 ! Keluarga saksi pelaku rentan ditekan. Memeriksa langsung kondisi mereka, dengan pendamping resmi, membantu menilai kebutuhan perlindungan.
 < you: Alya kenal saya, Bu. Bilang padanya omnya yang berkaki tiga sedang di jalan.
-* [5] Teruskan keluhannya kepada bagian perlindungan saksi. Kamu tidak boleh terlalu dekat dengan keluarga seorang saksi.
-> Bagian perlindungan saksi mencatat keluhan itu. Prosesnya tiga minggu. Alya menunggu tiga minggu.
+* [5] Teruskan keluhannya kepada petugas perlindungan saksi. Kamu tidak boleh terlalu dekat dengan keluarga seorang saksi.
+> Petugas perlindungan saksi mencatat keluhan itu. Prosesnya tiga minggu. Alya menunggu tiga minggu.
 ! Menjaga jarak dari saksi itu benar, tetapi penanganan yang lambat dapat membuat keluarga saksi rentan terhadap tekanan.
 < you: Ada bagian yang mengurusnya, Bu. Nanti saya teruskan.
 < narrator: Kata itu lagi. Nanti.
@@ -371,6 +376,7 @@ ratna: Orang mengira uang kotor itu ada baunya. Tidak, Pak Direktur. Baunya sama
 ! Data perbankan luar negeri yang diperoleh di luar jalur resmi tidak sah sebagai bukti dan dapat melanggar hukum negara lain.
 < ratna: Pak, kalau datanya datang lewat situ, saya tidak pernah melihatnya. Tolong jangan perlihatkan kepada saya.
 narrator: Kamu menjenguk Dimas sekali di rutan. Ia lebih kurus dan bercukur rapi. Kalian membicarakan jantung Alya, harga cabai, dan seorang dosen diklat yang selalu salah menyebut namanya. Waktu habis sebelum ada yang berani menyebut Endah.
+narrator [?dimas_diproses]: Ia masih ingat jam penjemputannya. Pukul enam, katanya. Alya sedang mencari kaus kaki yang sebelah.
 
 === 4203 | Pasir Kuarsa
 @place Pelabuhan Khusus Wiratama · Teluk Bayan
@@ -412,6 +418,7 @@ maya: Pak, ada yang aneh. Sebelum kita memanggil Baskara, sudah ada wartawan di 
 @note Menteri Iskandar Mulya ditetapkan tersangka. JAM Pidsus Hasan Basri tiba-tiba mengundurkan diri "karena alasan kesehatan". Jaksa Agung menunjukmu sebagai Pelaksana Tugas JAM Pidsus.
 narrator: Hasan Basri membereskan rak bukunya sendiri. Ia menolak bantuan staf dan menyusun buku-buku hukum pidana ke dalam kardus seperti orang menyusun batu bata.
 hasan: Kesehatan saya baik-baik saja, Direktur. Yang tidak sehat adalah telepon-telepon yang saya terima sejak Anda memanggil Baskara. Setahun lagi saya pensiun. Saya ingin mengajar lagi, bukan berperang.
+hasan [?menteri_dilindungi]: Sejak kita menunda memeriksa menteri itu, teleponnya malah bertambah. Orang jadi mengira kita bisa ditelepon.
 hasan: Satu pesan dari orang tua: Wakil Jaksa Agung bertanya kepada saya dua kali minggu ini tentang berkas Wiratama. Dua kali. Ia tidak pernah bertanya tentang berkas apa pun.
 you: Pak Hasan tidak pernah melaporkan telepon-telepon itu?
 hasan: Saya mencatatnya. Dua buku. (menepuk satu kardus) Saya mengajar hukum pembuktian, Direktur. Saya tahu persis kapan sebuah bukti masih terlalu muda.

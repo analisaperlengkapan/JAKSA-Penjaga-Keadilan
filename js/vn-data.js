@@ -1,6 +1,6 @@
 /* Berkas ini dihasilkan oleh scripts/build-story.mjs dari story/*.txt. Jangan diedit langsung. */
 window.VN_DATA = {
- "build": "59c25a9be182",
+ "build": "fed704715fe9",
  "title": "JAKSA",
  "subtitle": "Penjaga Keadilan",
  "tagline": "Setiap perkara kecil bisa berdiri sendiri, atau menjadi akar dari sesuatu yang jauh lebih besar.",
@@ -18,14 +18,14 @@ window.VN_DATA = {
   "decisions": 292,
   "puzzles": 14,
   "options": 792,
-  "beats": 3420,
+  "beats": 3610,
   "endings": 73,
   "early": 44,
   "sagaEndings": 20,
   "finalEndings": 9,
   "clues": 145,
   "cast": 109,
-  "words": 110451
+  "words": 123631
  },
  "cast": {
   "ibu": {
@@ -247,7 +247,7 @@ window.VN_DATA = {
   "kosim": {
    "name": "Kosim Rahmat",
    "initials": "KR",
-   "role": "Pengelola barang bukti · Kejari Lembah Sari",
+   "role": "Pengelola Barang Bukti · Kejari Lembah Sari",
    "label": "Pengelola Barang Bukti",
    "tone": "#9a8f6e",
    "look": "cap mustache",
@@ -328,7 +328,7 @@ window.VN_DATA = {
   "andi": {
    "name": "Andi Syahputra",
    "initials": "AS",
-   "role": "Jaksa Fungsional Seksi Pidsus",
+   "role": "Jaksa Fungsional Seksi Tindak Pidana Khusus",
    "label": "Jaksa Pidsus",
    "tone": "#8fb4cf",
    "look": "short",
@@ -436,7 +436,7 @@ window.VN_DATA = {
   "hendra": {
    "name": "Hendra Kusnadi",
    "initials": "HK",
-   "role": "Kepala Seksi Survei · Kantor Pertanahan",
+   "role": "Kepala Seksi Survei dan Pemetaan · Kantor Pertanahan",
    "label": "Pejabat Pertanahan",
    "tone": "#9aa0b0",
    "look": "short glasses mustache",
@@ -472,7 +472,7 @@ window.VN_DATA = {
   "fadli": {
    "name": "Fadli Ramadhan",
    "initials": "FR",
-   "role": "Kepala Seksi Pidana Umum · Kejari Bukit Kemuning",
+   "role": "Kepala Seksi Tindak Pidana Umum · Kejari Bukit Kemuning",
    "label": "Kasi Pidum",
    "tone": "#9db7a4",
    "look": "short glasses",
@@ -544,7 +544,7 @@ window.VN_DATA = {
   "maya": {
    "name": "Maya Anindita",
    "initials": "MA",
-   "role": "Kepala Seksi Penyidikan · Aspidsus Kejati Nusa Karya",
+   "role": "Kepala Seksi Penyidikan · Bidang Tindak Pidana Khusus Kejati Nusa Karya",
    "label": "Kasi Penyidikan",
    "tone": "#a3b9e0",
    "look": "bun glasses",
@@ -617,7 +617,7 @@ window.VN_DATA = {
    "name": "Meilani Hutapea",
    "initials": "MH",
    "role": "Asisten Pemulihan Aset · Kejati Kepulauan Sagara",
-   "label": "Aspema",
+   "label": "Asisten Pemulihan Aset",
    "tone": "#d9a58c",
    "look": "uniform short",
    "intro": "Bicaranya tajam, bukunya rapi, dan ia sudah lama tahu apa yang orang katakan di belakangnya."
@@ -688,7 +688,7 @@ window.VN_DATA = {
   "irawati": {
    "name": "Irawati Siahaan",
    "initials": "IS",
-   "role": "Kepala Bidang Pemberantasan · BNN Provinsi Nusa Karya",
+   "role": "Kepala Bidang Pemberantasan dan Intelijen · BNN Provinsi Nusa Karya",
    "label": "Kabid Berantas BNNP",
    "tone": "#9fb5a8",
    "look": "short police",
@@ -778,7 +778,7 @@ window.VN_DATA = {
   "heru": {
    "name": "Heru Lesmana",
    "initials": "HL",
-   "role": "Staf Sekretariat Pimpinan · Kejaksaan Agung",
+   "role": "Staf Bagian Tata Usaha Pimpinan · Kejaksaan Agung",
    "label": "Utusan",
    "tone": "#a9b3a0",
    "look": "short mustache",
@@ -1457,17 +1457,17 @@ window.VN_DATA = {
    "number": 1,
    "title": "Dua Belas Kilo Cabai",
    "motif": "Perkara pertamamu, dan pelapor yang terlalu bersemangat",
-   "rank": "Jaksa Fungsional Seksi Pidum · Ajun Jaksa Madya · Kejari Waringin",
+   "rank": "Jaksa Fungsional Seksi Tindak Pidana Umum · Ajun Jaksa Madya · Kejari Waringin",
    "saga": 1,
    "jenjang": "pidum",
-   "promote": "Pengangkatan pertama: setelah mengucapkan sumpah, kamu ditempatkan di Kejaksaan Negeri Waringin sebagai Jaksa Fungsional Seksi Pidana Umum, dengan pangkat Ajun Jaksa Madya. Mulai hari ini, tanda tanganmu berakibat bagi orang lain.",
+   "promote": "Pengangkatan pertama: setelah mengucapkan sumpah, kamu ditempatkan di Kejaksaan Negeri Waringin sebagai Jaksa Fungsional Seksi Tindak Pidana Umum, dengan pangkat Ajun Jaksa Madya. Mulai hari ini, tanda tanganmu berakibat bagi orang lain.",
    "difficulty": "Dasar"
   },
   {
    "number": 2,
    "title": "Tas Sekolah",
    "motif": "Anak enam belas tahun, empat paket kecil, dan tangan yang belum berhenti gemetar",
-   "rank": "Jaksa Fungsional Seksi Pidum · Ajun Jaksa Madya · Kejari Waringin",
+   "rank": "Jaksa Fungsional Seksi Tindak Pidana Umum · Ajun Jaksa Madya · Kejari Waringin",
    "saga": 1,
    "jenjang": "pidum",
    "difficulty": "Dasar"
@@ -1476,9 +1476,9 @@ window.VN_DATA = {
    "number": 3,
    "title": "Arisan Berkah",
    "motif": "Delapan ratus ribu pengikut, empat puluh guru, dan rekening yang berlapis",
-   "rank": "Jaksa Fungsional Seksi Pidum · Ajun Jaksa · Kejari Waringin",
+   "rank": "Jaksa Fungsional Seksi Tindak Pidana Umum · Ajun Jaksa · Kejari Waringin",
    "saga": 1,
-   "promote": "Kenaikan pangkat reguler: Ajun Jaksa Madya menjadi Ajun Jaksa. Kamu masih di Seksi Pidum Kejari Waringin, tetapi berkas yang mampir ke mejamu makin tebal dan makin cepat.",
+   "promote": "Kenaikan pangkat reguler: Ajun Jaksa Madya menjadi Ajun Jaksa. Kamu masih di Seksi Tindak Pidana Umum Kejari Waringin, tetapi berkas yang mampir ke mejamu makin tebal dan makin cepat.",
    "jenjang": "pidum",
    "difficulty": "Dasar"
   },
@@ -1486,9 +1486,9 @@ window.VN_DATA = {
    "number": 4,
    "title": "Surat Merpati",
    "motif": "Pengirim tanpa nama yang tahu terlalu banyak",
-   "rank": "Jaksa Fungsional Seksi Pidsus · Ajun Jaksa · Kejari Waringin",
+   "rank": "Jaksa Fungsional Seksi Tindak Pidana Khusus · Ajun Jaksa · Kejari Waringin",
    "saga": 1,
-   "promote": "Rotasi antarseksi: Kajari Endah memindahkanmu dari Seksi Pidum ke Seksi Pidsus Kejari Waringin. Dari perkara orang kecil ke perkara uang negara, dari menuntut ke menyidik.",
+   "promote": "Rotasi antarseksi: Kajari Endah memindahkanmu dari Seksi Tindak Pidana Umum ke Seksi Tindak Pidana Khusus Kejari Waringin. Dari perkara orang kecil ke perkara uang negara, dari menuntut ke menyidik.",
    "jenjang": "pidsus",
    "difficulty": "Dasar"
   },
@@ -1496,9 +1496,9 @@ window.VN_DATA = {
    "number": 5,
    "title": "Api di Gudang Bukti",
    "motif": "Telepon pukul dua pagi, dan dua perkara yang ingin dilupakan seseorang",
-   "rank": "Kepala Subseksi Penyidikan Seksi Pidsus · Ajun Jaksa · Kejari Waringin",
+   "rank": "Kepala Subseksi Penyidikan dan Pengendalian Operasi · Ajun Jaksa · Kejari Waringin",
    "saga": 1,
-   "promote": "Promosi pertama ke jabatan struktural: Kepala Subseksi Penyidikan pada Seksi Pidsus Kejari Waringin. Biasanya promosi datang bersama surat pindah; kali ini Kajari Endah mengusulkan kamu tetap di Waringin sampai banding perkara desa selesai. Untuk pertama kalinya, kamu bertanggung jawab atas kerja orang lain.",
+   "promote": "Promosi pertama ke jabatan struktural: Kepala Subseksi Penyidikan dan Pengendalian Operasi pada Seksi Tindak Pidana Khusus Kejari Waringin. Biasanya promosi datang bersama surat pindah; kali ini Kajari Endah mengusulkan kamu tetap di Waringin sampai banding perkara desa selesai. Untuk pertama kalinya, kamu bertanggung jawab atas kerja orang lain.",
    "jenjang": "kasubsi",
    "difficulty": "Dasar"
   },
@@ -1506,9 +1506,9 @@ window.VN_DATA = {
    "number": 6,
    "title": "Solar untuk Siapa",
    "motif": "Nelayan yang tidak bisa melaut, dan truk tangki yang selalu keluar penuh",
-   "rank": "Kepala Seksi Pidana Khusus · Jaksa Pratama · Kejari Tanjung Sela",
+   "rank": "Kepala Seksi Tindak Pidana Khusus · Jaksa Pratama · Kejari Tanjung Sela",
    "saga": 2,
-   "promote": "Mutasi dan promosi: SK menempatkanmu sebagai Kepala Seksi Pidana Khusus Kejaksaan Negeri Tanjung Sela, kota pelabuhan tiga ratus kilometer dari Waringin. Kamu datang tanpa kenalan, dan di kota yang semua orangnya berutang budi kepada seseorang, itu keuntungan.",
+   "promote": "Mutasi dan promosi: SK menempatkanmu sebagai Kepala Seksi Tindak Pidana Khusus Kejaksaan Negeri Tanjung Sela, kota pelabuhan tiga ratus kilometer dari Waringin. Kamu datang tanpa kenalan, dan di kota yang semua orangnya berutang budi kepada seseorang, itu keuntungan.",
    "jenjang": "kasi",
    "difficulty": "Menengah"
   },
@@ -1516,7 +1516,7 @@ window.VN_DATA = {
    "number": 7,
    "title": "Sungai Merah",
    "motif": "Air yang berubah warna, dan insinyur yang tidak sempat menjelaskan sebabnya",
-   "rank": "Kepala Seksi Pidana Khusus · Jaksa Pratama · Kejari Tanjung Sela",
+   "rank": "Kepala Seksi Tindak Pidana Khusus · Jaksa Pratama · Kejari Tanjung Sela",
    "saga": 2,
    "jenjang": "kasi",
    "difficulty": "Menengah"
@@ -1525,7 +1525,7 @@ window.VN_DATA = {
    "number": 8,
    "title": "Sertifikat Ganda",
    "motif": "Satu kampung, dua pemilik, dan rumah yang belum pernah dijual",
-   "rank": "Kepala Seksi Pidana Khusus · Jaksa Muda · Kejari Tanjung Sela",
+   "rank": "Kepala Seksi Tindak Pidana Khusus · Jaksa Muda · Kejari Tanjung Sela",
    "saga": 2,
    "promote": "Kenaikan pangkat: Jaksa Pratama menjadi Jaksa Muda. Jabatanmu masih Kasi Pidsus Tanjung Sela, tetapi para pengusaha pelabuhan mulai menyapamu dengan nada yang berbeda.",
    "jenjang": "kasi",
@@ -1620,7 +1620,7 @@ window.VN_DATA = {
    "motif": "Dua koma empat juta ton \"tanah urug\"",
    "rank": "Direktur Penyidikan · Jaksa Utama Muda · Kejaksaan Agung",
    "saga": 4,
-   "promote": "Jaksa Agung mendefinitifkanmu sebagai Kepala Kejaksaan Tinggi Nusa Karya selama perkara Gubernur berjalan. Lima bulan kemudian kamu ditarik ke Gedung Bundar sebagai Direktur Penyidikan pada Jaksa Agung Muda Tindak Pidana Khusus. Dari memimpin satu provinsi ke menyidik perkara seluruh negeri.",
+   "promote": "Jaksa Agung mendefinitifkanmu sebagai Kepala Kejaksaan Tinggi Nusa Karya selama perkara Gubernur berjalan. Lima bulan kemudian kamu ditarik ke Gedung Bundar sebagai Direktur Penyidikan pada Jaksa Agung Muda Bidang Tindak Pidana Khusus. Dari memimpin satu provinsi ke menyidik perkara seluruh negeri.",
    "jenjang": "dirdik",
    "difficulty": "Sangat Sulit"
   },
@@ -1911,7 +1911,7 @@ window.VN_DATA = {
          "sumpah_bersih"
         ]
        },
-       "outcome": "Pak Saptono membaca catatanmu dua kali, lalu memasukkannya ke amplop untuk Kepala Kejari dan bidang pengawasan. Seminggu setelah pelantikan, kabar menyusul: dua ponsel itu ditemukan di konter servis milik keponakan Kosim. Satu masih menyimpan kontak bernama \"W. Notaris\". Di aula, kamu mengucapkan sumpah jaksa dengan suara yang tidak gemetar.",
+       "outcome": "Pak Saptono membaca catatanmu dengan jari menyusuri tiap baris, lalu memasukkannya ke amplop untuk Kepala Kejari dan bidang pengawasan. Seminggu setelah pelantikan, kabar menyusul: dua ponsel itu ditemukan di konter servis milik keponakan Kosim. Satu masih menyimpan kontak bernama \"W. Notaris\". Di aula, kamu mengucapkan sumpah jaksa dengan suara yang tidak gemetar.",
        "why": "Dugaan penyimpangan barang bukti dilaporkan secara tertulis kepada pimpinan dan pengawasan internal, bukan diselesaikan sendiri. Sumpah jaksa (UU Kejaksaan Pasal 10) mengikat jaksa untuk menegakkan hukum, kebenaran, dan keadilan, dan untuk tidak menerima janji atau pemberian agar berbuat atau tidak berbuat sesuatu dalam jabatannya."
       },
       {
@@ -2143,13 +2143,13 @@ window.VN_DATA = {
      "text": "Kamu membuka mulut untuk menjelaskan bahwa unsur pencurian tidak mensyaratkan kemampuan berlari. Lalu kamu menutupnya lagi, dan menulis kalimat Ibu di sampul map."
     }
    ],
-   "place": "Kejari Waringin · Ruang Seksi Pidum",
+   "place": "Kejari Waringin · Ruang Seksi Tindak Pidana Umum",
    "jenjang": "pidum",
    "time": "Tahun 1 · Senin, 07.15",
    "bg": "office",
    "focus": "Penunjukan jaksa dan tahap prapenuntutan setelah SPDP diterima.",
    "caseNote": "SPDP perkara pencurian di Pasar Kembang masuk. Jaksa yang ditunjuk mengikuti perkembangan penyidikan sejak awal agar berkas yang dilimpahkan memenuhi syarat formil dan materiil.",
-   "echelon": "Jaksa Fungsional Seksi Pidum · Ajun Jaksa Madya · Kejari Waringin",
+   "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Ajun Jaksa Madya · Kejari Waringin",
    "next": 1102
   },
   {
@@ -2187,6 +2187,42 @@ window.VN_DATA = {
      "text": "Bu Mirah tidak punya nota. Pak Darto punya buku pembelian. Di atas kertas, cabai itu milik dia."
     },
     {
+     "who": "yoga",
+     "text": "Tiga pertanyaan di sampul map Pak Jaksa sudah saya bacakan ke dia. Yang ketiga, dari mana angka kerugiannya, bikin Pak Darto berdiri dari kursi.",
+     "if": {
+      "all": [
+       "prapenuntutan_rapi"
+      ]
+     }
+    },
+    {
+     "who": "yoga",
+     "text": "Pak Darto sekarang bawa-bawa nama Pak Jaksa. Katanya sudah ditelepon, sudah dijanjikan sampai sidang. Betul begitu?",
+     "if": {
+      "all": [
+       "vonis_dini"
+      ]
+     }
+    },
+    {
+     "who": "you",
+     "text": "Saya menelepon supaya dia tenang.",
+     "if": {
+      "all": [
+       "vonis_dini"
+      ]
+     }
+    },
+    {
+     "who": "yoga",
+     "text": "Berhasil, Pak. Dia tenang sekali.",
+     "if": {
+      "all": [
+       "vonis_dini"
+      ]
+     }
+    },
+    {
      "who": "narrator",
      "text": "Kamu membalik halaman. Salinan buku Darto mencatat pembelian dua belas kilo cabai dari \"pemasok\" pada Minggu, 3 Maret, pukul 04.00. Tulisannya rapi. Terlalu rapi: tinta yang sama, tanpa satu coretan, selama enam bulan."
     },
@@ -2211,7 +2247,7 @@ window.VN_DATA = {
         "p19_petunjuk",
         "b_buku_rapi"
        ],
-       "outcome": "Petunjukmu tiga halaman. Yoga membacanya dua kali sambil berdiri. \"Akhirnya ada jaksa yang tanya soal timbangan.\"",
+       "outcome": "Petunjukmu tiga halaman. Yoga membacanya sambil berdiri, sampai lupa duduk. \"Akhirnya ada jaksa yang tanya soal timbangan.\"",
        "why": "Bila berkas belum lengkap, penuntut umum mengembalikannya kepada penyidik dengan petunjuk yang jelas. Petunjuk yang spesifik mempercepat penyidikan dan melindungi orang dari dakwaan yang tidak berdasar.",
        "react": [
         {
@@ -2306,7 +2342,7 @@ window.VN_DATA = {
    "focus": "Meneliti kelengkapan formil dan materiil berkas: kapan berkas dikembalikan dengan petunjuk.",
    "caseNote": "Keterangan pelapor dan tersangka bertentangan soal kepemilikan cabai. Unsur \"barang milik orang lain\" adalah inti pencurian; bila meragukan, berkas dikembalikan kepada penyidik dengan petunjuk.",
    "puzzle": "Siapa pemilik dua belas kilo cabai itu, dan kapan cabai itu \"dibeli\"?",
-   "echelon": "Jaksa Fungsional Seksi Pidum · Ajun Jaksa Madya · Kejari Waringin",
+   "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Ajun Jaksa Madya · Kejari Waringin",
    "next": 1103
   },
   {
@@ -2530,7 +2566,7 @@ window.VN_DATA = {
    "bg": "market",
    "focus": "Barang bukti, keterangan ahli, dan peran metrologi legal.",
    "caseNote": "Penera memeriksa timbangan Darto. Barang bukti harus disita penyidik dengan prosedur sah dan dicatat rantai penguasaannya.",
-   "echelon": "Jaksa Fungsional Seksi Pidum · Ajun Jaksa Madya · Kejari Waringin",
+   "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Ajun Jaksa Madya · Kejari Waringin",
    "next": 1104
   },
   {
@@ -2566,6 +2602,15 @@ window.VN_DATA = {
     {
      "who": "yoga",
      "text": "Ini lain dengan buku yang dia serahkan ke kami. Yang ini jujur."
+    },
+    {
+     "who": "udin",
+     "text": "Yang diserahkan itu disalin semalam suntuk, Pak. Keponakannya yang menulis. Upahnya nasi goreng, makanya halaman belakangnya berminyak.",
+     "if": {
+      "all": [
+       "b_buku_rapi"
+      ]
+     }
     },
     {
      "who": "udin",
@@ -2645,7 +2690,7 @@ window.VN_DATA = {
    "bg": "night",
    "focus": "Saksi yang takut, surat sebagai alat bukti, dan perlindungan saksi.",
    "caseNote": "Udin menyerahkan buku utang asli: Darto meminjamkan uang berbunga sepuluh persen seminggu dan menahan barang pedagang yang telat bayar.",
-   "echelon": "Jaksa Fungsional Seksi Pidum · Ajun Jaksa Madya · Kejari Waringin"
+   "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Ajun Jaksa Madya · Kejari Waringin"
   },
   {
    "id": 1152,
@@ -2674,6 +2719,60 @@ window.VN_DATA = {
     {
      "who": "bantuan",
      "text": "Berkas klien saya baru sampai kemarin sore, Yang Mulia. Satu malam untuk membaca nasib seseorang. Kami tetap akan membela sebaik-baiknya."
+    },
+    {
+     "who": "hakim",
+     "text": "Penuntut umum, berkas ini diteliti berapa lama?",
+     "if": {
+      "all": [
+       "berkas_terburu"
+      ]
+     }
+    },
+    {
+     "who": "you",
+     "text": "Satu hari, Yang Mulia.",
+     "if": {
+      "all": [
+       "berkas_terburu"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Hakim menulisnya. Kamu belum pernah melihat orang menulis dua kata selama itu.",
+     "if": {
+      "all": [
+       "berkas_terburu"
+      ]
+     }
+    },
+    {
+     "who": "hakim",
+     "text": "Perkara ini sempat dibawa ke meja perdamaian. Siapa yang menolak?",
+     "if": {
+      "all": [
+       "mirah_dituntut"
+      ]
+     }
+    },
+    {
+     "who": "you",
+     "text": "Perdamaiannya tidak tercapai, Yang Mulia.",
+     "if": {
+      "all": [
+       "mirah_dituntut"
+      ]
+     }
+    },
+    {
+     "who": "hakim",
+     "text": "Saya bertanya siapa.",
+     "if": {
+      "all": [
+       "mirah_dituntut"
+      ]
+     }
     },
     {
      "who": "hakim",
@@ -2761,7 +2860,7 @@ window.VN_DATA = {
          "b_tanggal_banjir"
         ]
        },
-       "outcome": "Ruang sidang hening. Lalu Bu Mirah tertawa kecil di tengah tangisnya, seperti orang yang lupa caranya lega. Majelis membebaskannya seminggu kemudian.",
+       "outcome": "Ruang sidang hening. Lalu Bu Mirah tertawa kecil di tengah tangisnya, seperti lupa bagaimana caranya lega. Majelis membebaskannya seminggu kemudian.",
        "why": "Penuntut umum dapat menyatakan dakwaannya tidak terbukti. Keterangan palsu di bawah sumpah dapat diproses sebagai tindak pidana tersendiri.",
        "react": [
         {
@@ -2853,7 +2952,7 @@ window.VN_DATA = {
    "focus": "Pembuktian di persidangan dan kewajiban penuntut umum menyatakan bila dakwaan tidak terbukti.",
    "caseNote": "Perkara Bu Mirah sampai di sidang. Keterangan pelapor bisa diuji silang dengan fakta yang kamu ketahui. Jaksa mewakili kepentingan hukum, bukan mengejar kemenangan.",
    "puzzle": "Fakta apa yang membuat keterangan Darto mustahil?",
-   "echelon": "Jaksa Fungsional Seksi Pidum · Ajun Jaksa Madya · Kejari Waringin",
+   "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Ajun Jaksa Madya · Kejari Waringin",
    "next": 1103
   },
   {
@@ -2903,6 +3002,15 @@ window.VN_DATA = {
     {
      "who": "darto",
      "text": "Damai itu murah, Bu. Penjara lebih mahal."
+    },
+    {
+     "who": "darto",
+     "text": "Dan video itu tolong dihapus, Pak Jaksa. Enam ribu orang menonton timbangan saya. Beli rokok saja saya ditanya jarumnya lurus atau tidak.",
+     "if": {
+      "all": [
+       "video_viral"
+      ]
+     }
     },
     {
      "who": "dimas",
@@ -3049,7 +3157,7 @@ window.VN_DATA = {
    "focus": "Membedakan penghentian penuntutan dengan keadilan restoratif.",
    "caseNote": "Fakta baru menunjukkan cabai itu milik Bu Mirah yang ditahan Darto. Keadilan restoratif mensyaratkan ada pelaku dan korban; bila perbuatan bukan tindak pidana, yang tepat adalah penghentian.",
    "puzzle": "Layakkah perkara ini \"didamaikan\", atau sejak awal ia bukan pencurian?",
-   "echelon": "Jaksa Fungsional Seksi Pidum · Ajun Jaksa Madya · Kejari Waringin",
+   "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Ajun Jaksa Madya · Kejari Waringin",
    "next": 1105
   },
   {
@@ -3249,7 +3357,7 @@ window.VN_DATA = {
    "bg": "market",
    "focus": "Pencegahan, penerangan hukum, dan menolak gratifikasi.",
    "caseNote": "Perkara Bu Mirah selesai. Darto menawarkan \"uang terima kasih\" melalui pengacaranya. Pemberian kepada pejabat yang berhubungan dengan jabatannya adalah gratifikasi yang wajib ditolak atau dilaporkan.",
-   "echelon": "Jaksa Fungsional Seksi Pidum · Ajun Jaksa Madya · Kejari Waringin",
+   "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Ajun Jaksa Madya · Kejari Waringin",
    "next": 1201
   },
   {
@@ -3393,7 +3501,7 @@ window.VN_DATA = {
    "bg": "office",
    "focus": "Sistem Peradilan Pidana Anak: pendampingan, kerahasiaan identitas, dan kepentingan terbaik anak.",
    "caseNote": "Bagas (16) ditangkap membawa empat paket kecil sabu di gerbang sekolah. Perkara anak ditangani aparat khusus anak dengan pendampingan orang tua, pembimbing kemasyarakatan, dan penasihat hukum.",
-   "echelon": "Jaksa Fungsional Seksi Pidum · Ajun Jaksa Madya · Kejari Waringin",
+   "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Ajun Jaksa Madya · Kejari Waringin",
    "next": 1202
   },
   {
@@ -3413,6 +3521,15 @@ window.VN_DATA = {
     {
      "who": "laras",
      "text": "Sejak Bapak meninggal, Om Jarot tinggal di rumah kami. Bengkelnya di dekat terminal. Dia bilang Bagas antar \"suku cadang\". Kalau Bagas menolak, Ibu yang dimarahi. Pernah dipukul."
+    },
+    {
+     "who": "laras",
+     "text": "Mukanya Bapak buramkan di foto pengumuman itu. Tasnya tidak. Satu sekolah kenal tas itu, Pak.",
+     "if": {
+      "all": [
+       "bagas_dicap"
+      ]
+     }
     },
     {
      "who": "you",
@@ -3568,7 +3685,7 @@ window.VN_DATA = {
    "focus": "Menentukan posisi hukum anak: pemakai, perantara, atau anak yang dieksploitasi.",
    "caseNote": "Laras mengaku menelepon polisi agar Bagas lepas dari paman mereka. Tes urine Bagas negatif. Anak yang dipaksa terlibat peredaran narkotika berhak atas perlindungan khusus.",
    "puzzle": "Apa sebenarnya posisi Bagas: pemakai, perantara, atau korban?",
-   "echelon": "Jaksa Fungsional Seksi Pidum · Ajun Jaksa Madya · Kejari Waringin",
+   "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Ajun Jaksa Madya · Kejari Waringin",
    "next": 1203
   },
   {
@@ -3596,6 +3713,15 @@ window.VN_DATA = {
     {
      "who": "dimas",
      "text": "Tapi kalau Jarot lolos, Bagas yang menanggung semua tuduhan. Tanpa Jarot, perkara ini cuma soal anak dengan tas penuh sabu."
+    },
+    {
+     "who": "pk",
+     "text": "Hari pertama, Pak {nama} menunggu pendampingnya lengkap dulu, baru menanyakan namanya. Saya mencatat itu. Tolong hari ini juga begitu.",
+     "if": {
+      "all": [
+       "sppa_benar"
+      ]
+     }
     },
     {
      "who": "bagas",
@@ -3685,7 +3811,7 @@ window.VN_DATA = {
    "bg": "road",
    "focus": "Teknik penyidikan narkotika, batas etis, dan larangan memakai anak sebagai umpan.",
    "caseNote": "Jarot meminta Bagas mengantar paket lagi. Penyerahan di bawah pengawasan adalah teknik penyidik, tetapi anak tidak boleh dijadikan umpan. Ponsel Bagas berisi pesan yang perlu disita secara sah.",
-   "echelon": "Jaksa Fungsional Seksi Pidum · Ajun Jaksa Madya · Kejari Waringin",
+   "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Ajun Jaksa Madya · Kejari Waringin",
    "next": 1204
   },
   {
@@ -3799,7 +3925,7 @@ window.VN_DATA = {
    "focus": "Bukti elektronik: penyitaan, ekstraksi, hash, dan keterangan ahli.",
    "caseNote": "Ahli forensik mengekstrak pesan suara dari ponsel Bagas. Bukti elektronik harus dijaga keasliannya dengan nilai hash dan berita acara.",
    "puzzle": "Apa yang membuktikan bahwa suara \"Om J\" adalah Jarot, di bengkelnya?",
-   "echelon": "Jaksa Fungsional Seksi Pidum · Ajun Jaksa Madya · Kejari Waringin"
+   "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Ajun Jaksa Madya · Kejari Waringin"
   },
   {
    "id": 1252,
@@ -3921,7 +4047,7 @@ window.VN_DATA = {
    "bg": "road",
    "focus": "Tanggung jawab atas keselamatan anak dalam operasi penegakan hukum.",
    "caseNote": "Bagas dijadikan umpan. Jarot curiga. Setiap detik menambah risiko bagi anak yang seharusnya dilindungi.",
-   "echelon": "Jaksa Fungsional Seksi Pidum · Ajun Jaksa Madya · Kejari Waringin"
+   "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Ajun Jaksa Madya · Kejari Waringin"
   },
   {
    "id": 1204,
@@ -3956,6 +4082,33 @@ window.VN_DATA = {
      "text": "Litmas saya merekomendasikan Bagas dikembalikan kepada ibunya dengan pendampingan Bapas, dan sekolah diminta menerimanya kembali."
     },
     {
+     "who": "hakim",
+     "text": "Saya membaca lampirannya. Satu malam di belakang terminal. Itu rencana siapa?",
+     "if": {
+      "all": [
+       "bagas_umpan"
+      ]
+     }
+    },
+    {
+     "who": "you",
+     "text": "Saya yang menyetujui, Yang Mulia.",
+     "if": {
+      "all": [
+       "bagas_umpan"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Hakim menunggu kalimat berikutnya. Kamu tidak punya kalimat berikutnya.",
+     "if": {
+      "all": [
+       "bagas_umpan"
+      ]
+     }
+    },
+    {
      "who": "hadi",
      "text": "Saya ditunjuk keluarga besar Jarot. Saya hanya ingin memastikan keponakan klien saya tidak dijadikan kambing hitam oleh negara."
     },
@@ -3966,6 +4119,15 @@ window.VN_DATA = {
     {
      "who": "hadi",
      "text": "Aneh dan dilarang adalah dua kata yang berbeda, Pak Jaksa. Nanti Saudara akan menghargai bedanya."
+    },
+    {
+     "who": "hadi",
+     "text": "Saya dengar klien saya dikalahkan sebuah kompresor. Dua puluh tahun berpraktik, baru kali ini saya ingin memeriksa silang mesin.",
+     "if": {
+      "all": [
+       "bukti_suara_kuat"
+      ]
+     }
     },
     {
      "who": "narrator",
@@ -4144,7 +4306,7 @@ window.VN_DATA = {
    "bg": "court",
    "focus": "Keterangan anak melalui perangkat audiovisual dan tuntutan yang berpihak pada pemulihan.",
    "caseNote": "Hakim anak memeriksa perkara tanpa toga dan dalam suasana kekeluargaan. Anak saksi atau korban dapat memberi keterangan di luar ruang sidang melalui perangkat audiovisual.",
-   "echelon": "Jaksa Fungsional Seksi Pidum · Ajun Jaksa Madya · Kejari Waringin",
+   "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Ajun Jaksa Madya · Kejari Waringin",
    "next": 1205
   },
   {
@@ -4156,6 +4318,15 @@ window.VN_DATA = {
     {
      "who": "narrator",
      "text": "Surat itu datang tanpa perangko, diselipkan di bawah pintu kosmu. Kertas bergaris dari buku tulis, dilipat empat."
+    },
+    {
+     "who": "narrator",
+     "text": "Laras rupanya sudah mencoba menitipkannya di kantor. Sejak berita acara amplop Darto itu, satpammu menolak titipan apa pun, termasuk kue ulang tahun Bu Sari.",
+     "if": {
+      "all": [
+       "tolak_amplop_darto"
+      ]
+     }
     },
     {
      "who": "laras",
@@ -4177,6 +4348,16 @@ window.VN_DATA = {
     },
     {
      "who": "laras",
+     "text": "\"Dia minta saya menulis ini juga: terima kasih untuk ruangan hijau itu. Katanya di situ dia bisa mendengar suaranya sendiri.\"",
+     "if": {
+      "all": [
+       "bagas_audiovisual",
+       "bagas_pulih"
+      ]
+     }
+    },
+    {
+     "who": "laras",
      "text": "\"Om Jarot divonis. Ibu menangis, tapi bukan karena sedih.\"",
      "if": {
       "all": [
@@ -4190,6 +4371,36 @@ window.VN_DATA = {
      "if": {
       "all": [
        "jarot_kabur"
+      ]
+     }
+    },
+    {
+     "who": "laras",
+     "text": "\"Kami sudah pulang ke rumah. Petugas perlindungan mengganti semua kuncinya. Ibu tetap menaruh lemari di belakang pintu.\"",
+     "if": {
+      "all": [
+       "laras_dilindungi"
+      ]
+     }
+    },
+    {
+     "who": "laras",
+     "text": "\"Waktu itu saya disuruh tinggal di rumah dan bersikap biasa. Saya bersikap biasa sebelas hari. Sekarang saya lupa biasanya saya bagaimana.\"",
+     "if": {
+      "all": [
+       "jarot_tertangkap"
+      ],
+      "none": [
+       "laras_dilindungi"
+      ]
+     }
+    },
+    {
+     "who": "laras",
+     "text": "\"Ibu sudah berjualan gorengan lagi, di gang sebelah. Di gang kami orang masih ingat pengumuman Bapak.\"",
+     "if": {
+      "all": [
+       "bagas_dicap"
       ]
      }
     },
@@ -4267,7 +4478,7 @@ window.VN_DATA = {
          "bagas_lpka"
         ]
        },
-       "outcome": "Bagas menolak menemuimu dua kali. Kali ketiga, ia duduk di depanmu tanpa bicara selama dua puluh menit. Itu sebuah awal.",
+       "outcome": "Bagas menolak menemuimu, dan menolak lagi bulan berikutnya. Kali ketiga, ia duduk di depanmu tanpa bicara selama dua puluh menit. Itu sebuah awal.",
        "why": "Anak di LPKA tetap berhak atas pendidikan dan pembinaan. Mengakui kesalahan penanganan adalah bagian dari tanggung jawab profesional.",
        "react": [
         {
@@ -4326,7 +4537,7 @@ window.VN_DATA = {
    "bg": "night",
    "focus": "Perkara yang benar-benar berdiri sendiri dan tanggung jawab setelah putusan.",
    "caseNote": "Jarot dan Darto tidak saling kenal dan tidak punya jaringan. Tidak semua kejahatan adalah konspirasi; tetapi semua perkara meninggalkan orang yang harus hidup dengan akibatnya.",
-   "echelon": "Jaksa Fungsional Seksi Pidum · Ajun Jaksa Madya · Kejari Waringin",
+   "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Ajun Jaksa Madya · Kejari Waringin",
    "next": 1301
   },
   {
@@ -4350,6 +4561,15 @@ window.VN_DATA = {
     {
      "who": "ratih",
      "text": "Teman satu sekolah. Dia yang paling rajin mengingatkan kami salat. Sekarang dia yang paling sering menangis."
+    },
+    {
+     "who": "ratih",
+     "text": "Saya sempat mampir ke tenda penerangan Bapak di pasar dulu. Temanya utang. Saya pulang dengan bangga, karena saya tidak pernah berutang. (tertawa pendek) Saya berinvestasi.",
+     "if": {
+      "all": [
+       "penerangan_pasar"
+      ]
+     }
     },
     {
      "who": "narrator",
@@ -4461,7 +4681,7 @@ window.VN_DATA = {
    "bg": "office",
    "focus": "Penipuan daring berskala besar: peran jaksa sejak penyidikan dan kepentingan korban.",
    "caseNote": "Empat puluh guru kehilangan total Rp3,1 miliar dalam \"Arisan Berkah Mira\" yang menjanjikan keuntungan tiga puluh persen per bulan. Dana disetor ke rekening virtual sebuah aplikasi dompet digital.",
-   "echelon": "Jaksa Fungsional Seksi Pidum · Ajun Jaksa · Kejari Waringin",
+   "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Ajun Jaksa · Kejari Waringin",
    "next": 1302
   },
   {
@@ -4489,6 +4709,15 @@ window.VN_DATA = {
     {
      "who": "nadia",
      "text": "Vila di Bali yang sering muncul di unggahan Mira itu disewa atas nama Rio Pradana, suaminya. Dibayar tunai untuk dua tahun. Pemiliknya sudah bicara kepada saya."
+    },
+    {
+     "who": "nadia",
+     "text": "Video timbangan Anda dulu saya tonton tiga kali. Bagus sekali. Pengacaranya juga menonton tiga kali.",
+     "if": {
+      "all": [
+       "video_viral"
+      ]
+     }
     },
     {
      "who": "hadi",
@@ -4606,12 +4835,12 @@ window.VN_DATA = {
      "text": "Jadi siaran langsungnya pun tidak langsung. Mereka merekam air matanya dulu."
     }
    ],
-   "place": "Ruang Rapat Seksi Pidum · Layar Proyektor",
+   "place": "Ruang Rapat Seksi Tindak Pidana Umum · Layar Proyektor",
    "time": "Tahun 2 · Bulan ke-2 · 20.00",
    "bg": "office",
    "focus": "Hubungan dengan media, asas praduga tak bersalah, dan kerahasiaan penyidikan.",
    "caseNote": "Mira menyiarkan permintaan maaf dan mengaku akunnya diretas. Seorang jurnalis lokal menawarkan temuan tentang gaya hidup suaminya.",
-   "echelon": "Jaksa Fungsional Seksi Pidum · Ajun Jaksa · Kejari Waringin",
+   "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Ajun Jaksa · Kejari Waringin",
    "next": 1303
   },
   {
@@ -4623,6 +4852,15 @@ window.VN_DATA = {
     {
      "who": "narrator",
      "text": "Ratna Kusuma membuka laptop dan memproyeksikan diagram yang tampak seperti akar pohon: empat puluh garis kecil di bawah, menyatu ke beberapa garis tebal di atas."
+    },
+    {
+     "who": "ratna",
+     "text": "Empat puluh keterangan yang Bapak kirim ada tanggal, jam, dan nomor virtualnya. Saya tinggal menarik garis. Biasanya saya dikirimi curahan hati.",
+     "if": {
+      "all": [
+       "korban_didata"
+      ]
+     }
     },
     {
      "who": "ratna",
@@ -4639,6 +4877,15 @@ window.VN_DATA = {
     {
      "who": "ratna",
      "text": "Satu hal lagi. DanaKilat lambat sekali merespons permintaan data. Biasanya platform sebesar itu punya tim kepatuhan yang cepat. Mereka malah mengirim surat keberatan."
+    },
+    {
+     "who": "ratna",
+     "text": "Dan sejak berita tentang Rio keluar pagi-pagi itu, uangnya belajar berlari. Sebelumnya cuma jalan kaki.",
+     "if": {
+      "all": [
+       "bocor_media"
+      ]
+     }
     },
     {
      "who": "dimas",
@@ -4782,7 +5029,7 @@ window.VN_DATA = {
      }
     }
    ],
-   "echelon": "Jaksa Fungsional Seksi Pidum · Ajun Jaksa · Kejari Waringin",
+   "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Ajun Jaksa · Kejari Waringin",
    "next": 1304
   },
   {
@@ -4882,7 +5129,7 @@ window.VN_DATA = {
    "bg": "harbor",
    "focus": "Pencegahan pelarian tersangka dan pemalsuan identitas.",
    "caseNote": "Rio membeli tiket kapal ke Batam dengan KTP palsu. Penangkapan harus didasarkan pada status tersangka dan surat perintah yang sah.",
-   "echelon": "Jaksa Fungsional Seksi Pidum · Ajun Jaksa · Kejari Waringin"
+   "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Ajun Jaksa · Kejari Waringin"
   },
   {
    "id": 1304,
@@ -4911,6 +5158,15 @@ window.VN_DATA = {
     {
      "who": "mira",
      "text": "Rio yang pegang semuanya. Password, rekening, isi caption. Aku cuma baca naskah. Tapi aku tahu itu salah. Aku tahu dari bulan kedua. Aku cuma... suka hidup kayak gitu."
+    },
+    {
+     "who": "mira",
+     "text": "Vila yang di Bali itu disewa per jam. Kami datang bawa sepuluh baju ganti. Aku belum pernah tidur di sana, Pak.",
+     "if": {
+      "all": [
+       "b_villa_rio"
+      ]
+     }
     },
     {
      "who": "hadi",
@@ -5084,7 +5340,7 @@ window.VN_DATA = {
    "bg": "office",
    "focus": "Pengakuan bersalah dalam KUHAP 2025, saksi pelaku, dan permintaan data kepada platform.",
    "caseNote": "Mira bersedia mengakui perannya dan bersaksi terhadap Rio. KUHAP 2025 mengenal mekanisme pengakuan bersalah di bawah pengawasan hakim, tetapi itu bukan barter untuk membebaskan pelaku.",
-   "echelon": "Jaksa Fungsional Seksi Pidum · Ajun Jaksa · Kejari Waringin",
+   "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Ajun Jaksa · Kejari Waringin",
    "next": 1305
   },
   {
@@ -5114,6 +5370,56 @@ window.VN_DATA = {
     {
      "who": "ratih",
      "text": "Operasi anak saya dijadwalkan bulan depan. Saya pikir semuanya sudah selesai."
+    },
+    {
+     "who": "ratih",
+     "text": "Waktu di aula itu Bapak bilang uangnya pasti kembali. Suami saya menangis di parkiran. (melipat kuitansi putusan) Bapak sendiri waktu itu yakin, tidak?",
+     "if": {
+      "all": [
+       "janji_korban",
+       "aset_diblokir"
+      ]
+     }
+    },
+    {
+     "who": "you",
+     "text": "Tidak, Bu.",
+     "if": {
+      "all": [
+       "janji_korban",
+       "aset_diblokir"
+      ]
+     }
+    },
+    {
+     "who": "ratih",
+     "text": "Waktu di aula itu Bapak bilang pasti kembali. Saya membatalkan pinjaman koperasi karena kata \"pasti\" itu, Pak.",
+     "if": {
+      "all": [
+       "janji_korban"
+      ],
+      "none": [
+       "aset_diblokir"
+      ]
+     }
+    },
+    {
+     "who": "ratih",
+     "text": "Mira mengirim surat ke empat puluh orang. Tulisan tangan. Salah ejaannya banyak, jadi saya percaya dia menulisnya sendiri.",
+     "if": {
+      "all": [
+       "mira_mengaku"
+      ]
+     }
+    },
+    {
+     "who": "ratih",
+     "text": "Kemarin Mira siaran lagi. Judulnya \"Pelajaran Hidup\". Di tengahnya ada kode diskon.",
+     "if": {
+      "all": [
+       "mira_dibebaskan"
+      ]
+     }
     },
     {
      "who": "narrator",
@@ -5226,7 +5532,7 @@ window.VN_DATA = {
    "bg": "village",
    "focus": "Pemulihan kerugian korban, restitusi, dan pola pencurian identitas.",
    "caseNote": "Pengadilan memerintahkan aset yang disita dikembalikan kepada korban secara proporsional. Lalu seorang penagih utang datang menagih Bu Ratih atas pinjaman yang tidak pernah ia ajukan.",
-   "echelon": "Jaksa Fungsional Seksi Pidum · Ajun Jaksa · Kejari Waringin",
+   "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Ajun Jaksa · Kejari Waringin",
    "next": 1401
   },
   {
@@ -5237,7 +5543,7 @@ window.VN_DATA = {
    "beats": [
     {
      "who": "narrator",
-     "text": "Kamu dipindahkan ke Seksi Pidana Khusus pada Senin pagi. Mejamu yang baru menghadap jendela, dan jendela itu menghadap tembok."
+     "text": "Kamu dipindahkan ke Seksi Tindak Pidana Khusus pada Senin pagi. Mejamu yang baru menghadap jendela, dan jendela itu menghadap tembok."
     },
     {
      "who": "endah",
@@ -5345,12 +5651,12 @@ window.VN_DATA = {
      "text": "Besok kita naik motor saya ke Sukamaju. Jangan pakai seragam, dan jangan pakai sepatu yang kamu sayangi. Di jalan itu ada kubangan yang umurnya lebih tua daripada kita."
     }
    ],
-   "place": "Kejari Waringin · Ruang Seksi Pidsus",
+   "place": "Kejari Waringin · Ruang Seksi Tindak Pidana Khusus",
    "time": "Tahun 2 · Bulan ke-8",
    "bg": "office",
    "focus": "Menindaklanjuti pengaduan masyarakat: pengumpulan data dan keterangan sebelum penyelidikan.",
    "caseNote": "Pengaduan tanpa nama menuduh Kades Sukamaju menyelewengkan Dana Desa Rp1,2 miliar untuk jalan fiktif. Pengaduan anonim tetap bisa ditindaklanjuti, tetapi harus diverifikasi sebelum ada tindakan terhadap seseorang.",
-   "echelon": "Jaksa Fungsional Seksi Pidsus · Ajun Jaksa · Kejari Waringin",
+   "echelon": "Jaksa Fungsional Seksi Tindak Pidana Khusus · Ajun Jaksa · Kejari Waringin",
    "next": 1402
   },
   {
@@ -5364,12 +5670,39 @@ window.VN_DATA = {
      "text": "Jalan usaha tani Sukamaju berakhir tiba-tiba di tengah sawah, seperti kalimat yang dipotong. Setelah enam ratus meter beton, yang ada hanya pematang dan seekor kerbau yang menatapmu dengan bosan."
     },
     {
+     "who": "narrator",
+     "text": "APBDes, laporan realisasi, dan foto udaranya sudah kamu pelajari sebelum berangkat. Tidak satu pun menyebut kerbau.",
+     "if": {
+      "all": [
+       "pulbaket_desa"
+      ]
+     }
+    },
+    {
      "who": "dimas",
      "text": "Papan proyeknya bilang 2.000 meter. Kerbau itu bilang 600. Saya lebih percaya kerbau."
     },
     {
      "who": "harun",
      "text": "Saya dengar ada jaksa datang. Silakan periksa apa saja, Nak. Saya tidak punya yang perlu disembunyikan, kecuali jahitan di dada saya."
+    },
+    {
+     "who": "narrator",
+     "text": "Di aspal depan rumahnya masih ada lingkaran hitam bekas ban. Harun menggeser pot bunga dengan kaki sampai menutupinya.",
+     "if": {
+      "all": [
+       "harun_dipanggil"
+      ]
+     }
+    },
+    {
+     "who": "harun",
+     "text": "Itu tidak apa-apa. Memang sudah lama saya mau taruh pot di situ.",
+     "if": {
+      "all": [
+       "harun_dipanggil"
+      ]
+     }
     },
     {
      "who": "narrator",
@@ -5559,7 +5892,7 @@ window.VN_DATA = {
    "focus": "Membandingkan dokumen dengan kondisi fisik dan menguji keaslian tanda tangan.",
    "caseNote": "Jalan yang dilaporkan dua kilometer ternyata enam ratus meter. Semua laporan ditandatangani Kades Harun, padahal pada bulan itu ia menjalani operasi jantung di rumah sakit provinsi.",
    "puzzle": "Bagaimana orang yang sedang dioperasi menandatangani tujuh laporan dalam satu minggu?",
-   "echelon": "Jaksa Fungsional Seksi Pidsus · Ajun Jaksa · Kejari Waringin",
+   "echelon": "Jaksa Fungsional Seksi Tindak Pidana Khusus · Ajun Jaksa · Kejari Waringin",
    "next": 1403
   },
   {
@@ -5668,7 +6001,7 @@ window.VN_DATA = {
    "bg": "detention",
    "focus": "Mengoreksi kekeliruan penahanan dan hak tersangka atas kesehatan.",
    "caseNote": "Harun mogok makan di rutan. Kondisinya memburuk, dan hasil laboratorium menunjukkan tanda tangannya ditempel. Penahanan dapat ditangguhkan atau dicabut bila alasannya tidak lagi terpenuhi.",
-   "echelon": "Jaksa Fungsional Seksi Pidsus · Ajun Jaksa · Kejari Waringin",
+   "echelon": "Jaksa Fungsional Seksi Tindak Pidana Khusus · Ajun Jaksa · Kejari Waringin",
    "next": 1403
   },
   {
@@ -5796,13 +6129,13 @@ window.VN_DATA = {
      ]
     }
    ],
-   "place": "Kejari Waringin · Ruang Pidsus",
+   "place": "Kejari Waringin · Ruang Seksi Tindak Pidana Khusus",
    "time": "Tahun 2 · Bulan ke-10",
    "bg": "archive",
    "focus": "Menemukan pembuat dokumen palsu melalui jejak fisik dokumen dan struktur badan usaha.",
    "caseNote": "Faktur CV Tunas Mandiri dan surat-surat desa tampak dicetak dari printer yang sama. CV itu didirikan di kantor Notaris Wibisono, dengan direktur adik ipar Sekdes Tono.",
    "puzzle": "Di mana faktur kontraktor itu sebenarnya dicetak?",
-   "echelon": "Jaksa Fungsional Seksi Pidsus · Ajun Jaksa · Kejari Waringin",
+   "echelon": "Jaksa Fungsional Seksi Tindak Pidana Khusus · Ajun Jaksa · Kejari Waringin",
    "next": 1404
   },
   {
@@ -5848,7 +6181,7 @@ window.VN_DATA = {
         "b_merpati_jejak",
         "merpati_dicatat"
        ],
-       "outcome": "Endah membaca laporanmu dua kali, lalu berdiri di depan jendela cukup lama. \"Simpan ini. Jangan dibicarakan di grup mana pun.\"",
+       "outcome": "Endah membaca laporanmu tanpa berkata apa-apa, lalu berdiri di depan jendela cukup lama. \"Simpan ini. Jangan dibicarakan di grup mana pun.\"",
        "why": "Pelapor tindak pidana korupsi berhak atas perlindungan identitas. Informasi yang belum jelas relevansinya disimpan dan dilaporkan melalui jalur yang tepat.",
        "react": [
         {
@@ -5903,7 +6236,7 @@ window.VN_DATA = {
    "bg": "road",
    "focus": "Permintaan data kepada pihak swasta dan perlindungan identitas pelapor.",
    "caseNote": "Data ekspedisi menunjukkan ongkos kirim dibayar dari rekening sebuah yayasan di ibu kota. Identitas pelapor tindak pidana korupsi dilindungi undang-undang.",
-   "echelon": "Jaksa Fungsional Seksi Pidsus · Ajun Jaksa · Kejari Waringin"
+   "echelon": "Jaksa Fungsional Seksi Tindak Pidana Khusus · Ajun Jaksa · Kejari Waringin"
   },
   {
    "id": 1404,
@@ -5924,6 +6257,15 @@ window.VN_DATA = {
      "text": "Kerugian keuangan negara dari proyek jalan ini Rp812 juta. Itu belum termasuk proyek embung dan balai warga tahun sebelumnya, yang memakai CV yang sama."
     },
     {
+     "who": "auditor",
+     "text": "Saya hitung tiga kali. Yang ketiga karena Pak Kades mengantar pisang goreng dan saya lupa sampai baris berapa.",
+     "if": {
+      "all": [
+       "penyidikan_desa"
+      ]
+     }
+    },
+    {
      "who": "tono",
      "text": "Pak Jaksa, saya bukan otaknya. Seno yang cari proyek. \"Pak W\" yang ajari kami cara bikin CV, cara bikin laporan, cara supaya auditor tidak curiga. Saya cuma pegang stempel."
     },
@@ -5934,6 +6276,15 @@ window.VN_DATA = {
     {
      "who": "tono",
      "text": "Dua tahun. Yang pertama, tangan saya gemetar semalaman. Yang kedua, tidak. Itu yang saya takutkan sampai sekarang, Pak. Cepat sekali tidak gemetarnya."
+    },
+    {
+     "who": "tono",
+     "text": "Contohnya saya ambil dari kartu Lebaran beliau untuk anak saya. Laboratorium Bapak pasti tidak menulis bagian itu.",
+     "if": {
+      "all": [
+       "ttd_diuji"
+      ]
+     }
     },
     {
      "who": "tono",
@@ -6034,7 +6385,7 @@ window.VN_DATA = {
    "bg": "night",
    "focus": "Penggeledahan, saksi pelaku yang bekerja sama, dan batas negosiasi dengan tersangka.",
    "caseNote": "Penggeledahan rumah Tono menemukan buku kas kedua. Tono menawarkan diri menjadi saksi pelaku yang bekerja sama dan menyebut nama Seno serta \"Pak W\".",
-   "echelon": "Jaksa Fungsional Seksi Pidsus · Ajun Jaksa · Kejari Waringin",
+   "echelon": "Jaksa Fungsional Seksi Tindak Pidana Khusus · Ajun Jaksa · Kejari Waringin",
    "next": 1405
   },
   {
@@ -6054,6 +6405,15 @@ window.VN_DATA = {
     {
      "who": "narrator",
      "text": "Hadi Prasetyo menyalamimu dengan genggaman yang terlalu lama. Di belakangnya, di bangku pengunjung, seorang lelaki beruban berkacamata tersenyum ramah kepada semua orang."
+    },
+    {
+     "who": "narrator",
+     "text": "Tono sudah bersaksi lebih dulu, duduk di ujung kursi. Sepanjang keterangannya Wibisono mengangguk-angguk dengan ramah, dan suara Tono makin lama makin pelan.",
+     "if": {
+      "all": [
+       "tono_jc"
+      ]
+     }
     },
     {
      "who": "wibisono",
@@ -6134,7 +6494,7 @@ window.VN_DATA = {
        "label": "Desak Wibisono di depan sidang sampai ia menyebut siapa \"Pak W\". Rahasia jabatan tidak berlaku untuk perkara korupsi.",
        "points": 3,
        "threat": 3,
-       "outcome": "Hadi keberatan, hakim mengabulkan. Wibisono melipat kacamatanya dengan sabar, seperti orang yang sudah membaca halaman terakhir lebih dulu.",
+       "outcome": "Hadi keberatan, hakim mengabulkan. Wibisono melipat kacamatanya dengan sabar, seolah sudah membaca halaman terakhir lebih dulu.",
        "why": "Pemeriksaan saksi harus relevan dan sesuai prosedur. Menekan saksi tanpa dasar justru memberi pembela alasan menyerang proses.",
        "react": [
         {
@@ -6247,7 +6607,7 @@ window.VN_DATA = {
    "bg": "court",
    "focus": "Dakwaan subsidiaritas dalam perkara korupsi, pemeriksaan notaris, dan uang pengganti.",
    "caseNote": "Seno dan Tono disidangkan di Pengadilan Tipikor. Notaris Wibisono dipanggil sebagai saksi dan berlindung di balik rahasia jabatan. Pemanggilan notaris untuk proses peradilan memerlukan persetujuan Majelis Kehormatan Notaris.",
-   "echelon": "Jaksa Fungsional Seksi Pidsus · Ajun Jaksa · Kejari Waringin",
+   "echelon": "Jaksa Fungsional Seksi Tindak Pidana Khusus · Ajun Jaksa · Kejari Waringin",
    "next": 1406
   },
   {
@@ -6288,6 +6648,15 @@ window.VN_DATA = {
      }
     },
     {
+     "who": "harun",
+     "text": "Uang penggantinya sudah masuk, Nak. Aspalnya disambung mulai Senin. Yang keberatan cuma kerbaunya.",
+     "if": {
+      "all": [
+       "uang_pengganti"
+      ]
+     }
+    },
+    {
      "who": "narrator",
      "text": "Seno sudah bebas dan membuka perusahaan baru dengan nama lain. Aktanya dibuat di hadapan Notaris Bayu Wibisono.",
      "if": {
@@ -6299,6 +6668,15 @@ window.VN_DATA = {
     {
      "who": "dimas",
      "text": "Satu hal mengganggu saya. \"Pak W\" dapat sepuluh persen dari proyek desa kecil. Kalau dia mengajari semua kontraktor di Waringin dengan cara yang sama..."
+    },
+    {
+     "who": "you",
+     "text": "Di sidang dia bilang \"membantu menyusun\". Orang yang mencatat akta tidak membantu menyusun.",
+     "if": {
+      "all": [
+       "wibisono_diperiksa"
+      ]
+     }
     },
     {
      "who": "endah",
@@ -6387,7 +6765,7 @@ window.VN_DATA = {
    "bg": "village",
    "focus": "Pemulihan kepercayaan, pendampingan pengelolaan dana desa, dan pencegahan korupsi.",
    "caseNote": "Perkara selesai di tingkat pertama. Desa butuh mekanisme pencegahan agar pengelolaan dana desa tidak lagi bergantung pada satu orang yang memegang stempel.",
-   "echelon": "Jaksa Fungsional Seksi Pidsus · Ajun Jaksa · Kejari Waringin",
+   "echelon": "Jaksa Fungsional Seksi Tindak Pidana Khusus · Ajun Jaksa · Kejari Waringin",
    "next": 1501
   },
   {
@@ -6584,7 +6962,7 @@ window.VN_DATA = {
        "label": "Kerjakan sendiri bagian yang paling penting. Tujuh hari terlalu singkat untuk menjelaskan perkara ini kepada orang baru.",
        "points": 4,
        "leadership": -1,
-       "outcome": "Lima malam berturut-turut kamu tidur tiga jam. Separuh pekerjaan tertunda karena hanya kamu yang tahu letak berkasnya. Dimas menawarkan bantuan dua kali, lalu berhenti menawarkan.",
+       "outcome": "Lima malam berturut-turut kamu tidur tiga jam. Separuh pekerjaan tertunda karena hanya kamu yang tahu letak berkasnya. Dimas menawarkan bantuan, lalu berhenti menawarkan.",
        "why": "Pemimpin tim yang memonopoli pekerjaan menciptakan satu titik kegagalan. Bila ia sakit, diancam, atau disuap, seluruh penyidikan berhenti.",
        "react": [
         {
@@ -6623,7 +7001,7 @@ window.VN_DATA = {
    "bg": "night",
    "focus": "Pengamanan lokasi kejadian, inventarisasi barang bukti, dan bukti cadangan.",
    "caseNote": "Gudang barang bukti terbakar dua hari sebelum memori banding perkara Seno diajukan. Di dalamnya ada dokumen asli perkara desa dan perangkat dompet kripto dari perkara arisan.",
-   "echelon": "Kepala Subseksi Penyidikan Seksi Pidsus · Ajun Jaksa · Kejari Waringin",
+   "echelon": "Kepala Subseksi Penyidikan dan Pengendalian Operasi · Ajun Jaksa · Kejari Waringin",
    "next": 1502
   },
   {
@@ -6669,6 +7047,24 @@ window.VN_DATA = {
     {
      "who": "narrator",
      "text": "Di papan gabus, Sari memindahkan dua foto yang selama ini terpisah jauh, Rio dan Seno, lalu menaruh foto buram Kobra di antara keduanya."
+    },
+    {
+     "who": "narrator",
+     "text": "Ia belum bicara denganmu sejak laporan pertanggungjawaban malam itu. Ia menunggu sampai kamu melihat ketiga foto itu, lalu kembali ke mejanya.",
+     "if": {
+      "all": [
+       "sari_disalahkan"
+      ]
+     }
+    },
+    {
+     "who": "endah",
+     "text": "Kajati menelepon pagi ini. Beliau tahu soal gudang kita dari koran, dan bertanya apa lagi yang harus beliau baca di koran.",
+     "if": {
+      "all": [
+       "kebakaran_ditutupi"
+      ]
+     }
     },
     {
      "who": "yoga",
@@ -6747,7 +7143,7 @@ window.VN_DATA = {
    "focus": "Menghubungkan bukti lintas perkara dan menangkap pelaku secara sah.",
    "caseNote": "Rekaman CCTV toko di seberang menunjukkan lelaki bertopi membawa jeriken. Lengan kirinya bertato kobra. Penyidik menemukan rekeningnya menerima gaji dari dua sumber yang tak terduga.",
    "puzzle": "Siapa yang punya alasan membakar bukti dua perkara yang berbeda?",
-   "echelon": "Kepala Subseksi Penyidikan Seksi Pidsus · Ajun Jaksa · Kejari Waringin",
+   "echelon": "Kepala Subseksi Penyidikan dan Pengendalian Operasi · Ajun Jaksa · Kejari Waringin",
    "next": 1503
   },
   {
@@ -6853,7 +7249,7 @@ window.VN_DATA = {
    "bg": "road",
    "focus": "Batas kewenangan jaksa dan keselamatan diri dalam penegakan hukum.",
    "caseNote": "Kamu mengejar Kobra sendirian di jalan lintas provinsi. Truk-truk besar, hujan, dan tidak ada sinyal.",
-   "echelon": "Kepala Subseksi Penyidikan Seksi Pidsus · Ajun Jaksa · Kejari Waringin"
+   "echelon": "Kepala Subseksi Penyidikan dan Pengendalian Operasi · Ajun Jaksa · Kejari Waringin"
   },
   {
    "id": 1503,
@@ -6960,7 +7356,7 @@ window.VN_DATA = {
         "wibisono_dilaporkan",
         "b_rekaman_wibisono"
        ],
-       "outcome": "Endah membaca tangkapan layar itu dan tersenyum tipis. Baru pertama kali kamu melihatnya tersenyum karena seseorang. \"Ia takut. Bagus.\"",
+       "outcome": "Endah membaca tangkapan layar itu, dan sudut bibirnya bergerak sedikit. Baru pertama kali kamu melihatnya tersenyum karena seseorang. \"Ia takut. Bagus.\"",
        "why": "Komunikasi dari pihak berperkara yang mengarah pada konflik kepentingan harus dihindari dan dilaporkan. Melapor melindungi jaksa dan integritas perkara.",
        "react": [
         {
@@ -7007,7 +7403,7 @@ window.VN_DATA = {
    "focus": "Menemukan benang merah antarperkara: membandingkan akta, rekening, dan riwayat panggilan.",
    "caseNote": "Ponsel Kobra berisi kontak \"Pak W\". Akta PT Berkah Digital Abadi, perusahaan penampung uang arisan Rio, ternyata juga dibuat di kantor Notaris Wibisono.",
    "puzzle": "Tiga perkara, tiga pelaku yang tidak saling kenal. Apa yang ada di ketiganya?",
-   "echelon": "Kepala Subseksi Penyidikan Seksi Pidsus · Ajun Jaksa · Kejari Waringin",
+   "echelon": "Kepala Subseksi Penyidikan dan Pengendalian Operasi · Ajun Jaksa · Kejari Waringin",
    "next": 1504
   },
   {
@@ -7111,7 +7507,7 @@ window.VN_DATA = {
    "bg": "night",
    "focus": "Menolak suap dan tawaran jabatan; kewajiban melapor.",
    "caseNote": "Wibisono menawarkan \"bantuan\" agar kamu dipromosikan ke kota besar, ditambah amplop untuk \"biaya pindah\". Itu tawaran suap, dan setiap jawaban selain menolak dan melapor akan menjeratmu.",
-   "echelon": "Kepala Subseksi Penyidikan Seksi Pidsus · Ajun Jaksa · Kejari Waringin"
+   "echelon": "Kepala Subseksi Penyidikan dan Pengendalian Operasi · Ajun Jaksa · Kejari Waringin"
   },
   {
    "id": 1504,
@@ -7146,11 +7542,49 @@ window.VN_DATA = {
      }
     },
     {
+     "who": "endah",
+     "text": "Laporanmu tentang pesannya sudah di meja pengawasan. Ia tahu. Orang menutup kantor biasanya akhir bulan. Ia menutupnya hari Rabu.",
+     "if": {
+      "all": [
+       "wibisono_dilaporkan"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Di mejamu tadi pagi ada kartu nama Wibisono. Di baliknya, tulisan tangan: \"Terima kasih atas pengertiannya.\" Kamu tidak pernah memberinya pengertian apa-apa. Kamu hanya tidak melapor.",
+     "if": {
+      "all": [
+       "wibisono_curiga"
+      ]
+     }
+    },
+    {
      "who": "narrator",
      "text": "Kobra tetap diam. Ia dituntut atas pembakaran, tetapi tidak satu kata pun tentang \"Pak W\" keluar dari mulutnya.",
      "if": {
       "all": [
        "kobra_tertangkap"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Banding Seno ditolak. Majelis menyebut nilai hash empat kali dalam pertimbangannya, dan Sari menempelkan halaman itu di pintu gudang yang baru.",
+     "if": {
+      "all": [
+       "bukti_selamat",
+       "seno_dipenjara"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Banding Seno dikabulkan sebagian. Pada tiga halaman berturut-turut majelis menulis hal yang sama: \"tidak dapat diverifikasi\". Sari menggarisbawahinya memakai penggaris.",
+     "if": {
+      "all": [
+       "bukti_sebagian",
+       "seno_dipenjara"
       ]
      }
     },
@@ -7173,6 +7607,24 @@ window.VN_DATA = {
     {
      "who": "endah",
      "text": "Tanjung Sela. Tempat Wibisono pergi. Pengirim ini tahu ke mana orang-orang bergerak sebelum mereka bergerak."
+    },
+    {
+     "who": "endah",
+     "text": "Laporanmu soal langganan ekspedisi itu masih di brankas. Yang pernah membacanya dua orang. Kalau nanti ada yang ketiga, kita berdua yang harus diperiksa.",
+     "if": {
+      "all": [
+       "merpati_dicatat"
+      ]
+     }
+    },
+    {
+     "who": "endah",
+     "text": "Wartawan Lentera itu pernah menelepon saya. Tidak untuk minta berita. Ia minta saya memperingatkanmu.",
+     "if": {
+      "all": [
+       "merpati_dibocorkan"
+      ]
+     }
     },
     {
      "who": "endah",
@@ -7274,7 +7726,7 @@ window.VN_DATA = {
    "bg": "office",
    "focus": "Pergantian pimpinan, kesinambungan perkara, dan informasi yang belum terverifikasi.",
    "caseNote": "Endah dipromosikan ke Kejaksaan Tinggi. Wibisono menutup kantornya di Waringin dan pindah ke Tanjung Sela sebelum penyidikan terhadapnya matang. Surat merpati kedua tiba.",
-   "echelon": "Kepala Subseksi Penyidikan Seksi Pidsus · Ajun Jaksa · Kejari Waringin",
+   "echelon": "Kepala Subseksi Penyidikan dan Pengendalian Operasi · Ajun Jaksa · Kejari Waringin",
    "next": 1505
   },
   {
@@ -7285,7 +7737,7 @@ window.VN_DATA = {
    "beats": [
     {
      "who": "narrator",
-     "text": "SK mutasi datang lewat surat elektronik pada Jumat sore. Kepala Seksi Pidana Khusus, Kejaksaan Negeri Tanjung Sela. Pangkat Jaksa Pratama."
+     "text": "SK mutasi datang lewat surat elektronik pada Jumat sore. Kepala Seksi Tindak Pidana Khusus, Kejaksaan Negeri Tanjung Sela. Pangkat Jaksa Pratama."
     },
     {
      "who": "dimas",
@@ -7332,10 +7784,37 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
+     "text": "Di bawah foto itu ada ketikan Bagas sendiri: \"Pak, yang soal hak anak itu di halaman berapa? Teman saya butuh.\"",
+     "if": {
+      "all": [
+       "bagas_mentor"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Lalu satu pesan lagi: \"Waktu Bapak ke sini, dua puluh menit kita diam. Saya hitung. Bapak tidak lihat jam sama sekali.\"",
+     "if": {
+      "all": [
+       "bagas_dikunjungi"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
      "text": "Bu Ratih mengirim foto anaknya yang baru selesai operasi jantung, tersenyum lemah dengan jempol terangkat.",
      "if": {
       "all": [
        "aset_diblokir"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Ada juga kartu pos dari Lembah Sari. Tulisan Pak Saptono, dua kalimat: \"Berita acara koreksimu saya pakai mengajar. Namamu saya tutup.\"",
+     "if": {
+      "all": [
+       "sumpah_akui"
       ]
      }
     },
@@ -7401,8 +7880,8 @@ window.VN_DATA = {
    "time": "Tahun 3 · Bulan ke-7",
    "bg": "office",
    "focus": "Mutasi dan promosi sebagai bagian pembinaan karier jaksa.",
-   "caseNote": "Kamu dipromosikan menjadi Kepala Seksi Pidana Khusus Kejari Tanjung Sela dengan pangkat Jaksa Pratama. Tanjung Sela: kota pelabuhan, tambang nikel, dan sungai yang berubah warna.",
-   "echelon": "Kepala Subseksi Penyidikan Seksi Pidsus · Ajun Jaksa · Kejari Waringin"
+   "caseNote": "Kamu dipromosikan menjadi Kepala Seksi Tindak Pidana Khusus Kejari Tanjung Sela dengan pangkat Jaksa Pratama. Tanjung Sela: kota pelabuhan, tambang nikel, dan sungai yang berubah warna.",
+   "echelon": "Kepala Subseksi Penyidikan dan Pengendalian Operasi · Ajun Jaksa · Kejari Waringin"
   },
   {
    "id": 2101,
@@ -7530,9 +8009,9 @@ window.VN_DATA = {
    "place": "Pelabuhan Tanjung Sela · Dermaga Penumpang",
    "time": "Tahun 4 · Bulan ke-1",
    "bg": "harbor",
-   "focus": "Memetakan perkara baru sebagai Kepala Seksi Pidana Khusus dan menjaga jarak dengan semua pihak.",
+   "focus": "Memetakan perkara baru sebagai Kepala Seksi Tindak Pidana Khusus dan menjaga jarak dengan semua pihak.",
    "caseNote": "Tanjung Sela: kota pelabuhan dengan kawasan smelter nikel. Nelayan memprotes solar bersubsidi yang selalu habis. Kamu baru tiba sebagai Kasi Pidsus.",
-   "echelon": "Kepala Seksi Pidana Khusus · Jaksa Pratama · Kejari Tanjung Sela",
+   "echelon": "Kepala Seksi Tindak Pidana Khusus · Jaksa Pratama · Kejari Tanjung Sela",
    "next": 2102
   },
   {
@@ -7654,7 +8133,7 @@ window.VN_DATA = {
    "focus": "Penyalahgunaan BBM bersubsidi dan rekomendasi pejabat sebagai pintu korupsi.",
    "caseNote": "Solar subsidi nelayan disalurkan berdasarkan surat rekomendasi Dinas Perikanan. Empat belas kapal penerima rekomendasi terbesar milik anggota Koperasi Bahari Sela.",
    "puzzle": "Kapal mana yang benar-benar ada?",
-   "echelon": "Kepala Seksi Pidana Khusus · Jaksa Pratama · Kejari Tanjung Sela",
+   "echelon": "Kepala Seksi Tindak Pidana Khusus · Jaksa Pratama · Kejari Tanjung Sela",
    "next": 2103
   },
   {
@@ -7665,7 +8144,7 @@ window.VN_DATA = {
    "beats": [
     {
      "who": "narrator",
-     "text": "Kantor koperasi hanyalah satu ruangan dengan jala tergantung di dinding dan papan tulis berisi harga ikan yang sudah lama tidak dihapus. Daeng Rusli duduk menghadap pintu, seperti orang yang sudah lama menunggu ditangkap dan mulai lelah menunggu."
+     "text": "Kantor koperasi hanyalah satu ruangan dengan jala tergantung di dinding dan papan tulis berisi harga ikan yang sudah lama tidak dihapus. Daeng Rusli duduk menghadap pintu. Ia sudah lama menunggu ditangkap, dan mulai lelah menunggu."
     },
     {
      "who": "rusli",
@@ -7682,6 +8161,15 @@ window.VN_DATA = {
     {
      "who": "rusli",
      "text": "Saya punya buku catatan semua solar yang keluar. Jam, jumlah, plat truk. Saya simpan karena saya takut suatu hari saya yang ditumbalkan."
+    },
+    {
+     "who": "rusli",
+     "text": "Waktu Bapak memeriksa empat belas kapal itu, saya berdiri di ujung dermaga. Saya berharap Bapak menoleh. Bapak sedang menghitung burung.",
+     "if": {
+      "all": [
+       "solar_disidik"
+      ]
+     }
     },
     {
      "who": "you",
@@ -7811,7 +8299,7 @@ window.VN_DATA = {
    "bg": "village",
    "focus": "Membedakan pelaku utama dan orang yang terjerat; peran saksi pelaku.",
    "caseNote": "Daeng Rusli menandatangani surat pengantar koperasi untuk kapal-kapal fiktif. Ia berutang besar kepada Haji Darsa.",
-   "echelon": "Kepala Seksi Pidana Khusus · Jaksa Pratama · Kejari Tanjung Sela",
+   "echelon": "Kepala Seksi Tindak Pidana Khusus · Jaksa Pratama · Kejari Tanjung Sela",
    "next": 2104
   },
   {
@@ -7899,7 +8387,7 @@ window.VN_DATA = {
    "bg": "sea",
    "focus": "Pengamatan penyidik dan dokumentasi bukti yang sah.",
    "caseNote": "Di dermaga pribadi Haji Darsa, solar dari truk tangki dipompa ke tongkang. Tongkang itu menuju kawasan industri smelter.",
-   "echelon": "Kepala Seksi Pidana Khusus · Jaksa Pratama · Kejari Tanjung Sela"
+   "echelon": "Kepala Seksi Tindak Pidana Khusus · Jaksa Pratama · Kejari Tanjung Sela"
   },
   {
    "id": 2104,
@@ -7921,11 +8409,20 @@ window.VN_DATA = {
     },
     {
      "who": "rusdi",
-     "text": "Pak Kasi, massa makin banyak. Bupati menelepon saya dua kali. Mungkin penahanan Haji Darsa bisa kita tangguhkan dulu sampai suasana tenang?"
+     "text": "Pak Kasi, massa makin banyak. Bupati sudah menelepon saya, tadi dan barusan. Mungkin penahanan Haji Darsa bisa kita tangguhkan dulu sampai suasana tenang?"
     },
     {
      "who": "reza",
      "text": "Saya bisa bicara dengan tokoh-tokohnya, Pak. Saya kenal mereka semua. Serahkan ke saya."
+    },
+    {
+     "who": "narrator",
+     "text": "Di buku pencatatan pemberianmu, baris kesembilan berbunyi: \"Durian, satu buah, dari Kasi Intel.\" Reza pernah melihatnya dan tertawa sampai batuk. Sejak itu ia tidak pernah membawa durian lagi.",
+     "if": {
+      "all": [
+       "peta_perkara"
+      ]
+     }
     },
     {
      "who": "you",
@@ -8048,7 +8545,7 @@ window.VN_DATA = {
    "bg": "office",
    "focus": "Tekanan massa, tokoh masyarakat, dan penegakan hukum yang tetap tenang.",
    "caseNote": "Haji Darsa ditetapkan tersangka. Ratusan orang yang berutang kepadanya berdemo di depan Kejari. Ia menawarkan sumbangan pembangunan musala kantor.",
-   "echelon": "Kepala Seksi Pidana Khusus · Jaksa Pratama · Kejari Tanjung Sela",
+   "echelon": "Kepala Seksi Tindak Pidana Khusus · Jaksa Pratama · Kejari Tanjung Sela",
    "next": 2105
   },
   {
@@ -8062,8 +8559,44 @@ window.VN_DATA = {
      "text": "Buku penjualan Haji Darsa terbuka di meja. Kolom terakhir, \"Pembeli\", diisi satu nama berulang-ulang: CV Bintang Angkut Sela. Alamat: Kawasan Industri, Blok SNP-3."
     },
     {
+     "who": "narrator",
+     "text": "Di sebelahnya ada ember. Atap musala belum juga diperbaiki, dan sejak kamu menolak sumbangan Haji Darsa, bocornya merambat sampai ke ruang rapat.",
+     "if": {
+      "all": [
+       "tolak_wakaf"
+      ]
+     }
+    },
+    {
+     "who": "andi",
+     "text": "Cuma ini yang selamat, Pak. Yang lain terbakar malam beliau keluar. Buku ini sudah lebih dulu dibawa pulang istrinya, untuk mengganjal pintu.",
+     "if": {
+      "all": [
+       "darsa_ditangguhkan"
+      ]
+     }
+    },
+    {
      "who": "andi",
      "text": "CV Bintang Angkut mengangkut bijih untuk PT Sela Nikel Perkasa. Kontraknya ada di situs pengadaan perusahaan. Solar subsidi menggerakkan truk tambang."
+    },
+    {
+     "who": "andi",
+     "text": "Nomor lambung, plat truk, jamnya, semua cocok dengan catatan Bapak dari Teluk Batu. Meleset empat menit. Jam tangan Pak Kasi yang terlambat.",
+     "if": {
+      "all": [
+       "tongkang_tercatat"
+      ]
+     }
+    },
+    {
+     "who": "andi",
+     "text": "Daeng Rusli juga siap bersaksi. Permintaannya satu, jangan hari Jumat. Dia masih khatib.",
+     "if": {
+      "all": [
+       "rusli_jc"
+      ]
+     }
     },
     {
      "who": "rusdi",
@@ -8186,12 +8719,12 @@ window.VN_DATA = {
      "text": "Ibu menelepon Minggu malam dan menanyakan apakah Haji Darsa sudah makan. Kamu bilang dia dikirimi rantang tiga susun setiap hari. \"Bagus,\" kata Ibu. \"Terus yang berutang sama dia, siapa yang mengirimi?\""
     }
    ],
-   "place": "Kejari Tanjung Sela · Ruang Rapat Pidsus",
+   "place": "Kejari Tanjung Sela · Ruang Rapat Seksi Tindak Pidana Khusus",
    "time": "Tahun 4 · Bulan ke-4",
    "bg": "archive",
    "focus": "Pertanggungjawaban pembeli BBM subsidi dan korporasi; batas perkara yang sedang ditangani.",
    "caseNote": "Buku penjualan Darsa menunjukkan pembeli terbesar adalah kontraktor pengangkutan bijih nikel untuk PT Sela Nikel Perkasa. Perkara Darsa dan Supomo siap dilimpahkan.",
-   "echelon": "Kepala Seksi Pidana Khusus · Jaksa Pratama · Kejari Tanjung Sela",
+   "echelon": "Kepala Seksi Tindak Pidana Khusus · Jaksa Pratama · Kejari Tanjung Sela",
    "next": 2201
   },
   {
@@ -8207,6 +8740,24 @@ window.VN_DATA = {
     {
      "who": "iyah",
      "text": "Ikan mati semua, Pak. Anak saya mandi di sini kemarin sore. Sekarang kulitnya merah seperti kena air panas."
+    },
+    {
+     "who": "iyah",
+     "text": "Formulir yang Bapak ajarkan di aula itu sudah saya pakai dua kali, soal rentenir. Kalau yang rusak sungai, formulirnya yang mana?",
+     "if": {
+      "all": [
+       "massa_ditenangkan"
+      ]
+     }
+    },
+    {
+     "who": "iyah",
+     "text": "Dulu kalau kampung ada apa-apa, Daeng Rusli yang datang paling pagi. (melihat ke jalan setapak yang kosong) Sekarang tidak ada.",
+     "if": {
+      "all": [
+       "rusli_ditumbalkan"
+      ]
+     }
     },
     {
      "who": "narrator",
@@ -8340,7 +8891,7 @@ window.VN_DATA = {
    "bg": "village",
    "focus": "Tindak pidana lingkungan hidup: pengambilan sampel dan rantai penguasaan bukti.",
    "caseNote": "Setelah hujan semalam, Sungai Sela berwarna merah bata. Ikan mati mengapung, anak-anak mengalami ruam. Dua hari sebelumnya, insinyur lingkungan smelter, Fajar Nugroho, ditemukan tewas jatuh dari menara pendingin.",
-   "echelon": "Kepala Seksi Pidana Khusus · Jaksa Pratama · Kejari Tanjung Sela",
+   "echelon": "Kepala Seksi Tindak Pidana Khusus · Jaksa Pratama · Kejari Tanjung Sela",
    "next": 2202
   },
   {
@@ -8356,6 +8907,33 @@ window.VN_DATA = {
     {
      "who": "pratiwi",
      "text": "Saya tidak menuduh laboratorium mereka berbohong. Angka mereka mungkin benar. Pertanyaannya: air dari mana yang mereka periksa?"
+    },
+    {
+     "who": "andi",
+     "text": "Pengacara mereka sudah tiga kali menelepon, menanyakan apakah botol kita bersegel. Yang ketiga suaranya sudah kurang ramah.",
+     "if": {
+      "all": [
+       "sampel_sah"
+      ]
+     }
+    },
+    {
+     "who": "andi",
+     "text": "Surat pertama dari pengacara mereka cuma berisi satu pertanyaan, Bu. Siapa yang menyegel botol-botol itu.",
+     "if": {
+      "none": [
+       "sampel_sah"
+      ]
+     }
+    },
+    {
+     "who": "pratiwi",
+     "text": "Tidak ada. Saya membawanya pulang di tas belanja.",
+     "if": {
+      "none": [
+       "sampel_sah"
+      ]
+     }
     },
     {
      "who": "narrator",
@@ -8511,7 +9089,7 @@ window.VN_DATA = {
    "focus": "Menguji laporan ahli dan dokumen perusahaan; kontradiksi dalam data.",
    "caseNote": "Laboratorium perusahaan menyatakan air sungai aman. Laboratorium terakreditasi dari sampel resmi menemukan kromium heksavalen jauh di atas baku mutu.",
    "puzzle": "Kedua laboratorium jujur tentang sampelnya. Jadi mengapa hasilnya berbeda?",
-   "echelon": "Kepala Seksi Pidana Khusus · Jaksa Pratama · Kejari Tanjung Sela",
+   "echelon": "Kepala Seksi Tindak Pidana Khusus · Jaksa Pratama · Kejari Tanjung Sela",
    "next": 2203
   },
   {
@@ -8652,7 +9230,7 @@ window.VN_DATA = {
    "bg": "hospital",
    "focus": "Ekshumasi dan autopsi ulang: hak keluarga dan pembuktian sebab kematian.",
    "caseNote": "Kematian Fajar dicatat sebagai bunuh diri tanpa autopsi lengkap. Penggalian jenazah untuk pemeriksaan forensik dilakukan penyidik dengan pemberitahuan dan persetujuan keluarga.",
-   "echelon": "Kepala Seksi Pidana Khusus · Jaksa Pratama · Kejari Tanjung Sela",
+   "echelon": "Kepala Seksi Tindak Pidana Khusus · Jaksa Pratama · Kejari Tanjung Sela",
    "next": 2204
   },
   {
@@ -8664,6 +9242,24 @@ window.VN_DATA = {
     {
      "who": "narrator",
      "text": "Laboratorium yang sama, tempat suara \"Om J\" pernah diputar. Dengung kipas server yang sama. Yang berubah hanya pangkatmu, dan beratnya perkara yang kamu bawa."
+    },
+    {
+     "who": "narrator",
+     "text": "Kantong bukti laptop itu tergantung di dinding, sudah digunting rapi di tepi segelnya. Tanda tangan Wulan di labelnya masih kelihatan bergetar.",
+     "if": {
+      "all": [
+       "laptop_sah"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Di lembar penerimaannya, teknisi menulis satu catatan dengan tinta merah: \"Dibuka sebelum diterima. Tanggal akses berubah.\" Mereka tidak membicarakannya denganmu. Mereka hanya meletakkannya paling atas.",
+     "if": {
+      "none": [
+       "laptop_sah"
+      ]
+     }
     },
     {
      "who": "narrator",
@@ -8776,7 +9372,7 @@ window.VN_DATA = {
    "bg": "server",
    "focus": "Ekstraksi bukti elektronik terenkripsi dan relevansi isi.",
    "caseNote": "Laptop Fajar memiliki folder terenkripsi. Isinya data lingkungan asli, surel internal, dan dokumen struktur kepemilikan perusahaan.",
-   "echelon": "Kepala Seksi Pidana Khusus · Jaksa Pratama · Kejari Tanjung Sela"
+   "echelon": "Kepala Seksi Tindak Pidana Khusus · Jaksa Pratama · Kejari Tanjung Sela"
   },
   {
    "id": 2204,
@@ -8806,6 +9402,24 @@ window.VN_DATA = {
      "text": "Kael bicara tanpa jeda, tanpa keringat, dan tanpa sekali pun menoleh ke pengacaranya. Jam tangannya menunjukkan dua zona waktu: Tanjung Sela, dan sebuah tempat lain yang tidak ia sebutkan."
     },
     {
+     "who": "kael",
+     "text": "Surat penyidikan Anda sudah kami terima. Rapi sekali. Bagian hukum kami mengira itu buatan firma di Singapura.",
+     "if": {
+      "all": [
+       "snp_disidik"
+      ]
+     }
+    },
+    {
+     "who": "kael",
+     "text": "Dan laptopnya masih antre di laboratorium, saya dengar. Semoga segera selesai. Kami semua ingin tahu isinya.",
+     "if": {
+      "all": [
+       "laptop_lambat"
+      ]
+     }
+    },
+    {
      "who": "you",
      "text": "Tuan Kael, siapa yang menandatangani laporan bulan Juni?"
     },
@@ -8820,6 +9434,24 @@ window.VN_DATA = {
     {
      "who": "kael",
      "text": "(diam sebentar) Kalau begitu ada kekeliruan administratif. Saya akan meminta divisi terkait meninjaunya. Anda ingin air mineral?"
+    },
+    {
+     "who": "andi",
+     "text": "Rekaman kamera menaranya sudah diamankan penyidik sebelum siapa pun di sini tahu hasil autopsinya. Hujan, gelap. Dua orang naik. Wajahnya tidak kelihatan.",
+     "if": {
+      "all": [
+       "pembunuhan_disidik"
+      ]
+     }
+    },
+    {
+     "who": "andi",
+     "text": "Kameranya tidak bisa diharapkan, Pak. Rusak pada malam konferensi pers. Yang mereka lupa, pintu menaranya dibuka pakai kartu.",
+     "if": {
+      "all": [
+       "autopsi_diumumkan"
+      ]
+     }
     },
     {
      "who": "andi",
@@ -8975,7 +9607,7 @@ window.VN_DATA = {
    "bg": "smelter",
    "focus": "Pemeriksaan saksi korporasi, pencegahan ke luar negeri, dan pelaku lapangan.",
    "caseNote": "Edmund Kael, warga negara Federasi Arvena, diperiksa sebagai saksi. Data kartu akses menunjukkan satpam kontrak naik ke menara pendingin bersama Fajar dan turun sendirian.",
-   "echelon": "Kepala Seksi Pidana Khusus · Jaksa Pratama · Kejari Tanjung Sela",
+   "echelon": "Kepala Seksi Tindak Pidana Khusus · Jaksa Pratama · Kejari Tanjung Sela",
    "next": 2205
   },
   {
@@ -8987,6 +9619,15 @@ window.VN_DATA = {
     {
      "who": "narrator",
      "text": "Kabar itu datang pukul enam pagi. Edmund Kael terbang pukul 04.10 dengan pesawat carter dari bandara khusus kawasan industri. Surat pencegahan berlaku pukul 08.00."
+    },
+    {
+     "who": "narrator",
+     "text": "Permintaan itu akhirnya kamu ajukan juga, dua minggu sesudah Andi menyarankannya pertama kali.",
+     "if": {
+      "none": [
+       "cegah_kael"
+      ]
+     }
     },
     {
      "who": "reza",
@@ -9017,6 +9658,15 @@ window.VN_DATA = {
      "text": "Pukul sepuluh, tiga pengacara dari firma internasional duduk di ruang Kajari. Mereka membawa map tebal berlogo Meridian Resources."
     },
     {
+     "who": "narrator",
+     "text": "Yang paling muda membuka laporan ahli setebal delapan puluh halaman itu, mencari sesuatu, membalik ke belakang, membalik lagi ke depan. Lalu ia menutupnya dan meminta air.",
+     "if": {
+      "all": [
+       "laptop_lengkap"
+      ]
+     }
+    },
+    {
      "who": "rusdi",
      "text": "Mereka menawarkan perjanjian penundaan penuntutan untuk korporasi. Pemulihan sungai empat ratus miliar, kompensasi warga, pemantau kepatuhan independen, dan pengakuan fakta. Syaratnya: semua penuntutan terkait insiden ini ditunda."
     },
@@ -9027,6 +9677,15 @@ window.VN_DATA = {
     {
      "who": "wulan",
      "text": "Mereka mau membeli kematian suami saya dengan kolam pengendapan limbah?"
+    },
+    {
+     "who": "wulan",
+     "text": "Yang memegangi tangannya itu Sarmin. Setiap Lebaran Fajar mengirim parsel ke mesnya. Saya yang membungkus.",
+     "if": {
+      "all": [
+       "sarmin_ditangkap"
+      ]
+     }
     },
     {
      "who": "you",
@@ -9156,7 +9815,7 @@ window.VN_DATA = {
    "bg": "office",
    "focus": "Perjanjian penundaan penuntutan bagi korporasi dan batasnya: tidak menghapus pidana orang perorangan.",
    "caseNote": "Edmund Kael meninggalkan Indonesia dengan pesawat carter dari bandara khusus kawasan industri, beberapa jam sebelum pencegahan berlaku. Pengacara SNP menawarkan perjanjian penundaan penuntutan.",
-   "echelon": "Kepala Seksi Pidana Khusus · Jaksa Pratama · Kejari Tanjung Sela",
+   "echelon": "Kepala Seksi Tindak Pidana Khusus · Jaksa Pratama · Kejari Tanjung Sela",
    "next": 2301
   },
   {
@@ -9275,7 +9934,7 @@ window.VN_DATA = {
    "bg": "village",
    "focus": "Mafia tanah: membedakan sengketa perdata dan tindak pidana pemalsuan.",
    "caseNote": "Empat puluh keluarga nelayan di Pasir Putih digugat pengusiran oleh PT Pelabuhan Sela Jaya yang memegang sertifikat hak guna bangunan atas tanah mereka. Warga memegang sertifikat dan surat tanah lama.",
-   "echelon": "Kepala Seksi Pidana Khusus · Jaksa Muda · Kejari Tanjung Sela",
+   "echelon": "Kepala Seksi Tindak Pidana Khusus · Jaksa Muda · Kejari Tanjung Sela",
    "next": 2302
   },
   {
@@ -9454,7 +10113,7 @@ window.VN_DATA = {
    "focus": "Pembuktian pemalsuan akta: tanggal, identitas, dan dokumen pendukung.",
    "caseNote": "Warkah (dokumen pendukung) penerbitan sertifikat HGB tidak ditemukan. Salinan akta jual beli dibuat di hadapan PPAT Bayu Wibisono, yang kini berpraktik di Tanjung Sela.",
    "puzzle": "Bagaimana enam orang menjual tanah yang tidak pernah mereka miliki, pada tanggal ketika mereka sudah tidak ada?",
-   "echelon": "Kepala Seksi Pidana Khusus · Jaksa Muda · Kejari Tanjung Sela",
+   "echelon": "Kepala Seksi Tindak Pidana Khusus · Jaksa Muda · Kejari Tanjung Sela",
    "next": 2303
   },
   {
@@ -9557,7 +10216,7 @@ window.VN_DATA = {
    "bg": "detention",
    "focus": "Penggeledahan di lembaga pemasyarakatan dan bukti dari ponsel selundupan.",
    "caseNote": "Pemeriksaan sel Seno bersama petugas Lapas dan penyidik menemukan ponsel selundupan. Isinya panggilan ke kontak \"BW\" dan ke ajudan Bupati Tanjung Sela.",
-   "echelon": "Kepala Seksi Pidana Khusus · Jaksa Muda · Kejari Tanjung Sela"
+   "echelon": "Kepala Seksi Tindak Pidana Khusus · Jaksa Muda · Kejari Tanjung Sela"
   },
   {
    "id": 2303,
@@ -9588,6 +10247,24 @@ window.VN_DATA = {
      "if": {
       "none": [
        "wibisono_disidik"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Di atasnya kamu letakkan kartu nama Seno yang baru: \"Konsultan Perizinan\". Nomor telepon kantornya sama dengan nomor kantor Wibisono, selisih satu angka.",
+     "if": {
+      "all": [
+       "seno_konsultan"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Di atasnya kamu letakkan laporan forensik ponsel Seno. Nomor \"BW\" di dalamnya milik sebuah perusahaan kurir di ibu kota. Wibisono membacanya dari seberang meja, terbalik, sampai selesai. Anehnya, ia kelihatan lega.",
+     "if": {
+      "all": [
+       "seno_diproses_lagi"
       ]
      }
     },
@@ -9724,7 +10401,7 @@ window.VN_DATA = {
    "bg": "office",
    "focus": "Pertanggungjawaban PPAT atas akta palsu dan pencucian uang; memecah jaringan.",
    "caseNote": "Wibisono diperiksa dengan persetujuan Majelis Kehormatan Notaris. Bukti akta palsu kuat. Berkas lama dari Waringin tentang perannya dalam CV Tunas Mandiri dan PT Berkah Digital Abadi sudah diteruskan ke Tanjung Sela.",
-   "echelon": "Kepala Seksi Pidana Khusus · Jaksa Muda · Kejari Tanjung Sela",
+   "echelon": "Kepala Seksi Tindak Pidana Khusus · Jaksa Muda · Kejari Tanjung Sela",
    "next": 2304
   },
   {
@@ -9756,6 +10433,15 @@ window.VN_DATA = {
     {
      "who": "narrator",
      "text": "Monitor jantungnya tetap berbunyi teratur. Dokter jaga, ketika kamu tanya, mengangkat bahu: \"Tekanan darahnya lebih baik dari saya.\""
+    },
+    {
+     "who": "andi",
+     "text": "Surat penetapan tersangkanya sampai kemarin siang, Pak. Sesaknya mulai kemarin sore.",
+     "if": {
+      "all": [
+       "wibisono_tersangka"
+      ]
+     }
     }
    ],
    "choices": [
@@ -9890,7 +10576,7 @@ window.VN_DATA = {
    "bg": "hospital",
    "focus": "Hak kesehatan tahanan, pembantaran, dan larangan membawa tahanan keluar tanpa prosedur.",
    "caseNote": "Wibisono mengeluh sakit jantung dan meminta dirawat di rumah sakit swasta. Lalu ia menawarkan \"brankas kedua\" berisi bukti pemesan Jaringan Tunas, asal kamu membawanya sendiri ke rumahnya malam ini.",
-   "echelon": "Kepala Seksi Pidana Khusus · Jaksa Muda · Kejari Tanjung Sela",
+   "echelon": "Kepala Seksi Tindak Pidana Khusus · Jaksa Muda · Kejari Tanjung Sela",
    "next": 2305
   },
   {
@@ -9924,6 +10610,15 @@ window.VN_DATA = {
     {
      "who": "andi",
      "text": "Putusan pidana sudah ada. Tapi sertifikat HGB itu masih tercatat di Kantor Pertanahan sampai ada pembatalan."
+    },
+    {
+     "who": "lamri",
+     "text": "Bapak pernah bilang pemalsuan itu urusan negara. Saya pulang, saya bilang sama istri, kita tunggu negaranya. (tertawa, giginya tinggal sedikit) Datang juga.",
+     "if": {
+      "all": [
+       "tanah_pidana"
+      ]
+     }
     }
    ],
    "choices": [
@@ -9989,7 +10684,7 @@ window.VN_DATA = {
    "bg": "village",
    "focus": "Pemulihan hak korban mafia tanah: putusan pidana dan pembatalan sertifikat.",
    "caseNote": "Pengadilan menyatakan akta jual beli palsu dan Hendra bersalah. Warga Pasir Putih perlu kepastian bahwa sertifikat palsu dibatalkan dan tanah mereka kembali.",
-   "echelon": "Kepala Seksi Pidana Khusus · Jaksa Muda · Kejari Tanjung Sela",
+   "echelon": "Kepala Seksi Tindak Pidana Khusus · Jaksa Muda · Kejari Tanjung Sela",
    "next": 2401
   },
   {
@@ -10017,6 +10712,15 @@ window.VN_DATA = {
     {
      "who": "rusdi",
      "text": "Waktu yang mana? Mereka menelepon setiap hari selama dua tahun. Hari itu saya cuma lupa mengangkatnya."
+    },
+    {
+     "who": "rusdi",
+     "text": "Soal berkas yang kamu tahan itu, saya yang menjawab surat Kejati. Saya tulis kamu sedang sakit gigi.",
+     "if": {
+      "all": [
+       "berkas_ditahan"
+      ]
+     }
     },
     {
      "who": "narrator",
@@ -10407,6 +11111,24 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
+     "text": "Pemeriksaan internalnya masih berjalan. Kemarin giliranmu, tiga jam, termasuk soal cicilan motor. Kamu yang memintanya sendiri, jadi tidak ada orang yang bisa kamu marahi.",
+     "if": {
+      "all": [
+       "kebocoran_dilaporkan"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Andi datang juga, memakai kemeja biasa, tanpa kartu identitas. Ia berdiri di luar garis pembatas sampai kamu mengembalikan kartunya. Kalian tidak membicarakannya.",
+     "if": {
+      "all": [
+       "andi_dituduh"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
      "text": "Gudang di belakang rumah dinas berisi peti-peti kayu bertuliskan \"MESIN TEMPEL 40 PK\". Peti pertama dibuka. Bukan mesin. Uang tunai, diikat karet, ditumpuk seperti batu bata."
     },
     {
@@ -10589,7 +11311,7 @@ window.VN_DATA = {
     },
     {
      "who": "dimas",
-     "text": "Alya sudah lahir, omong-omong. Anak perempuan. Ada lubang kecil di jantungnya, kata dokter. Bisa ditutup kalau dia sudah lebih besar. Saya cuma... ingin kamu hidup cukup lama untuk melihat dia tumbuh. Kamu om-nya, suka atau tidak."
+     "text": "Alya sudah bisa jalan, omong-omong. Anak saya. Lima langkah, terus duduk, napasnya habis. Ada lubang kecil di jantungnya, kata dokter. Bisa ditutup kalau dia sudah lebih besar. Saya cuma... ingin kamu hidup cukup lama untuk melihat dia tumbuh. Kamu om-nya, suka atau tidak."
     }
    ],
    "choices": [
@@ -10622,7 +11344,7 @@ window.VN_DATA = {
        "label": "Abaikan. Ancaman adalah bagian dari pekerjaan, dan menanggapinya hanya akan membuat tim panik di minggu terpenting.",
        "points": 4,
        "threat": 5,
-       "outcome": "Kamu memperbaiki rem dengan uang sendiri dan membuang karangan bunga itu. Malam berikutnya, motor yang sama lewat dua kali di depan rumah dinas.",
+       "outcome": "Kamu memperbaiki rem dengan uang sendiri dan membuang karangan bunga itu. Malam berikutnya, motor yang sama lewat di depan rumah dinas, berputar di ujung jalan, lalu lewat lagi.",
        "why": "Mengabaikan ancaman nyata membahayakan diri dan keluarga. Pelaporan resmi juga mencatat pola intimidasi sebagai bukti.",
        "react": [
         {
@@ -10770,6 +11492,24 @@ window.VN_DATA = {
     {
      "who": "narrator",
      "text": "Ruang tunggu jaksa di Pengadilan Tipikor berbau kopi sachet. Hadi Prasetyo masuk tanpa mengetuk, membawa map biru dan ponsel yang sudah tersambung."
+    },
+    {
+     "who": "narrator",
+     "text": "Dua petugas pengamananmu memeriksa tasnya dulu di pintu. Hadi memuji ketelitian mereka, dan sungguh-sungguh.",
+     "if": {
+      "all": [
+       "lindungan_jaksa"
+      ]
+     }
+    },
+    {
+     "who": "hadi",
+     "text": "(menarik kursi) Saya dengar Anda sekarang selalu belok kiri di Jalan Pelabuhan. Bijaksana.",
+     "if": {
+      "all": [
+       "selamat_dari_buntut"
+      ]
+     }
     },
     {
      "who": "hadi",
@@ -10943,6 +11683,24 @@ window.VN_DATA = {
      }
     },
     {
+     "who": "narrator",
+     "text": "Reza menunggu sidangnya. Minggu lalu istrinya mengantar satu kotak durian ke kantor, dari Reza, lengkap dengan surat pengantar supaya gampang dicatat.",
+     "if": {
+      "all": [
+       "reza_diproses"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Reza mengirim kartu pos dari tempat tugasnya yang baru. Gambarnya pantai. Tulisannya: \"Di sini juga semua orang tahu semua orang, Pak.\"",
+     "if": {
+      "all": [
+       "reza_dimutasi"
+      ]
+     }
+    },
+    {
      "who": "wulan",
      "text": "Nama Fajar dibersihkan, Pak. Di nisannya sekarang tertulis \"Insinyur. Pelapor. Suami.\" Bukan \"bunuh diri\".",
      "if": {
@@ -10954,6 +11712,15 @@ window.VN_DATA = {
     {
      "who": "andi",
      "text": "Pak Kajari Bukit Kemuning. Selamat. Kami siapkan tumpeng perpisahan. Bukan dari pengusaha, Pak, patungan staf."
+    },
+    {
+     "who": "andi",
+     "text": "Kartu identitas saya yang dulu itu tidak saya buang. Saya simpan di dompet. Kalau nanti ada yang menunjuk anak buah saya, saya mau pegang kartu itu dulu sebentar.",
+     "if": {
+      "all": [
+       "andi_dituduh"
+      ]
+     }
     },
     {
      "who": "narrator",
@@ -10976,7 +11743,7 @@ window.VN_DATA = {
        "flags": [
         "serah_terima_rapi"
        ],
-       "outcome": "Pak Sitompul membaca memo itu dua kali, lalu menyalami Andi. \"Kalau begitu kamu yang jaga lemari ini. Kamu yang paling tahu isinya.\" Andi berdiri lebih tegak daripada biasanya.",
+       "outcome": "Pak Sitompul membaca memo itu, membuka kacamatanya, membacanya lagi, lalu menyalami Andi. \"Kalau begitu kamu yang jaga lemari ini. Kamu yang paling tahu isinya.\" Andi berdiri lebih tegak daripada biasanya.",
        "why": "Serah terima jabatan dituangkan dalam berita acara yang memuat perkara, barang bukti, dan tanggung jawab yang beralih. Berkas perkara bersifat rahasia dan hanya boleh dikuasai pejabat yang berwenang; pejabat lama menjamin kesinambungan lewat catatan resmi, bukan lewat salinan pribadi.",
        "react": [
         {
@@ -11115,7 +11882,7 @@ window.VN_DATA = {
        "flags": [
         "hibah_ditunda"
        ],
-       "outcome": "Pendopo hening sebentar. Penjabat Bupati menarik amplop itu kembali, seperti orang yang salah membuka kartu. Ningsih menulis sesuatu di buku batiknya.",
+       "outcome": "Pendopo hening sebentar. Penjabat Bupati menarik amplop itu kembali, seperti pemain yang salah membuka kartu. Ningsih menulis sesuatu di buku batiknya.",
        "why": "Hibah daerah kepada instansi vertikal dimungkinkan melalui perjanjian hibah dan pencatatan resmi, tetapi menerimanya di tengah tahapan pilkada dari pemerintah daerah yang dekat dengan salah satu calon menimbulkan benturan kepentingan. Uang \"operasional\" di luar anggaran adalah gratifikasi yang wajib ditolak atau dilaporkan ke KPK dalam tiga puluh hari kerja (Pasal 12B dan 12C UU Tipikor).",
        "react": [
         {
@@ -11338,7 +12105,7 @@ window.VN_DATA = {
      "prompt": "Perusahaan menolak berdamai. Bagaimana perkara ini diselesaikan?",
      "options": [
       {
-       "label": "Minta pemaafan hakim (Pasal 54 ayat (2) KUHP), dan minta Seksi Intel memetakan asal empat puluh dua laporan itu.",
+       "label": "Minta pemaafan hakim (Pasal 54 ayat (2) KUHP), dan minta Seksi Intelijen memetakan asal empat puluh dua laporan itu.",
        "points": 10,
        "integrity": 2,
        "leadership": 2,
@@ -11458,7 +12225,7 @@ window.VN_DATA = {
      "prompt": "Apa langkah Kejari?",
      "options": [
       {
-       "label": "Gelar perkara bersama Kapolres, laporkan status HGU-nya, dan perintahkan penyelidikan pidana khusus bila datanya mendukung.",
+       "label": "Gelar perkara bersama Kapolres, laporkan status HGU-nya, dan perintahkan penyelidikan tindak pidana khusus bila datanya mendukung.",
        "points": 10,
        "integrity": 2,
        "leadership": 2,
@@ -11532,7 +12299,7 @@ window.VN_DATA = {
    "time": "Tahun 6 · Bulan ke-6",
    "bg": "archive",
    "focus": "Laporan pidana sebagai alat tekan sengketa tanah; hak guna usaha yang habis; koordinasi lintas instansi.",
-   "caseNote": "Seksi Intel memetakan empat puluh dua laporan pencurian sawit tahun ini. Semuanya dari dua desa yang menolak menjual ladang, dan semuanya dibuat setelah rapat sosialisasi perluasan kebun.",
+   "caseNote": "Seksi Intelijen memetakan empat puluh dua laporan pencurian sawit tahun ini. Semuanya dari dua desa yang menolak menjual ladang, dan semuanya dibuat setelah rapat sosialisasi perluasan kebun.",
    "echelon": "Kepala Kejaksaan Negeri · Jaksa Madya · Kejari Bukit Kemuning"
   },
   {
@@ -11552,6 +12319,15 @@ window.VN_DATA = {
     {
      "who": "rangga",
      "text": "(datang sendiri, tanpa pengacara) Saya tidak tahu apa-apa soal KilatPay, Pak. Kalau saya punya enam ratus juta, saya pakai buat baliho."
+    },
+    {
+     "who": "rangga",
+     "text": "Sekalian saya minta maaf. Yang menyebarkan foto mobil hibah itu relawan saya. Sudah saya suruh hapus. (ragu) Tapi mobilnya memang ada, kan, Pak?",
+     "if": {
+      "all": [
+       "hibah_diterima"
+      ]
+     }
     },
     {
      "who": "you",
@@ -11939,6 +12715,15 @@ window.VN_DATA = {
      "text": "Klien saya hanya lembaga survei, Pak Kajari. Survei bukan kejahatan. Dan Bu Wardah, kebetulan, punya banyak teman di Kejaksaan Agung."
     },
     {
+     "who": "hadi",
+     "text": "Omong-omong, laporan Anda tentang percakapan di ruang tunggu itu sudah dibaca Pak Baskara. Dua kali. Beliau titip koreksi: karyawannya sebelas ribu empat ratus.",
+     "if": {
+      "all": [
+       "baskara_dicatat"
+      ]
+     }
+    },
+    {
      "who": "you",
      "text": "Banyak sekali yang kebetulan Bapak ketahui, Pak Hadi."
     },
@@ -12114,7 +12899,7 @@ window.VN_DATA = {
     },
     {
      "who": "ibu",
-     "text": "Ada pesanan toga. Besok ada anak orang yang mau jadi hakim. Ibu periksa jahitannya dua kali."
+     "text": "Ada pesanan toga. Besok ada anak orang yang mau jadi hakim. Ibu periksa jahitannya sampai ke dalam."
     }
    ],
    "place": "Rumah Dinas Kajari Bukit Kemuning",
@@ -12273,6 +13058,33 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
+     "text": "Kaswadi titip salam dari Lapas lewat Fadli. Ia menanyakan apakah Kejaksaan perlu orang lapangan untuk pilkada berikutnya.",
+     "if": {
+      "all": [
+       "kaswadi_tertangkap"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Di putusan, data dari diska lepasmu disebut satu kali. \"Dikesampingkan.\" Ningsih membaca kata itu keras-keras, lalu menutup mapnya pelan sekali.",
+     "if": {
+      "all": [
+       "bukti_cacat"
+      ]
+     }
+    },
+    {
+     "who": "teguh",
+     "text": "(telepon) Empat belas desa, Pak, dan kami patroli di desa yang salah semua. Petanya sudah betul. Jamnya yang tidak kami punya.",
+     "if": {
+      "all": [
+       "patroli_umum"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
      "text": "Mbah Darmi mengirim sekantong kopi dari pekarangannya. \"Bukan brondolan,\" tulis cucunya di kertas pembungkus.",
      "if": {
       "all": [
@@ -12282,10 +13094,37 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "Pengukuran ulang tanah selesai. Ladang Sungai Rambai dan Lubuk Tua dikeluarkan dari permohonan HGU. Penyelidikan pidana khusus atas pemanfaatan tanah negara tanpa hak naik ke penyidikan.",
+     "text": "Video Mbah Darmi di balik jeruji masih beredar. Setiap bulan ada yang mengunggahnya lagi, dan setiap bulan Fadli mengirimkan tautannya kepadamu, tanpa komentar.",
+     "if": {
+      "all": [
+       "darmi_ditahan_lama"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Pengukuran ulang tanah selesai. Ladang Sungai Rambai dan Lubuk Tua dikeluarkan dari permohonan HGU. Penyelidikan tindak pidana khusus atas pemanfaatan tanah negara tanpa hak naik ke penyidikan.",
      "if": {
       "all": [
        "hgu_diperiksa"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Penjabat Bupati mengirim lagi naskah hibah itu sebelum masa tugasnya habis, tanpa amplop, sesudah pilkada, persis seperti yang kamu minta. Ningsih menghitung mobilnya. Dari tiga tinggal dua.",
+     "if": {
+      "all": [
+       "hibah_ditunda"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Penjual gorengan di lorong Bawaslu mengembalikan dua ratus ribunya ke posko. Ia minta kuitansi, dan menempelkannya di gerobak.",
+     "if": {
+      "all": [
+       "gakkumdu_fokus_pemberi"
       ]
      }
     },
@@ -12469,11 +13308,47 @@ window.VN_DATA = {
     },
     {
      "who": "sari",
-     "text": "Pak Aspidsus! Saya minta pindah ke sini, ke Bidang Barang Bukti Kejati. Saya bilang ke Bu Kajati, kalau ada yang mau membakar gudang lagi, saya mau ada di sana."
+     "text": "Pak Aspidsus! Saya minta pindah ke sini, ke Bidang Pemulihan Aset Kejati. Saya bilang ke Bu Kajati, kalau ada yang mau membakar gudang lagi, saya mau ada di sana."
+    },
+    {
+     "who": "sari",
+     "text": "Berkas Wibisono yang Bapak kirim dari Tanjung Sela masih lengkap. Saya hitung sendiri, saya cocokkan hash-nya satu-satu. Enam halaman tanda terimanya saya laminating.",
+     "if": {
+      "all": [
+       "berkas_utuh"
+      ]
+     }
+    },
+    {
+     "who": "sari",
+     "text": "Berkas Wibisono yang dulu diambil dari Bapak itu kurang sebelas lembar, Pak. Tidak ada tanda terimanya, jadi tidak ada yang bisa saya tanya sebelas lembar itu ke mana.",
+     "if": {
+      "all": [
+       "berkas_ditahan"
+      ]
+     }
     },
     {
      "who": "maya",
      "text": "Saya sudah membaca semua berkas Tanjung Sela Bapak. Termasuk catatan kaki tentang \"Tunas\". Yang ini laporan BPK tentang Bank Karya. Siapkan kopi dulu, Pak."
+    },
+    {
+     "who": "maya",
+     "text": "Memo serah terima Bapak masih dipakai di sana. Andi menempelnya di dalam pintu lemari. Dia titip pesan, lemarinya masih terkunci.",
+     "if": {
+      "all": [
+       "serah_terima_rapi"
+      ]
+     }
+    },
+    {
+     "who": "maya",
+     "text": "Nota Bapak soal PKDD juga sudah saya beri nomor. Itu map paling tipis di lemari saya, dan paling sering dipinjam orang Jakarta. Kolom keperluannya selalu dikosongkan.",
+     "if": {
+      "all": [
+       "pkdd_dilaporkan"
+      ]
+     }
     },
     {
      "who": "endah",
@@ -12553,7 +13428,7 @@ window.VN_DATA = {
        "leadership": 3,
        "integrity": 1,
        "outcome": "Di gelar perkara, peta tiga Kejari ditumpuk menjadi satu. Pola yang sama muncul di ketiganya: pengajuan masuk pukul dua dini hari dan disetujui dalam empat menit. Pegawai cabang bukan otaknya. Mereka bahkan tidak bekerja pada jam itu.",
-       "why": "Asisten Tindak Pidana Khusus membantu Kajati mengendalikan penanganan perkara pidana khusus di wilayahnya, termasuk menyupervisi dan, bila perlu, mengambil alih perkara Kejari yang lintas wilayah atau bernilai besar.",
+       "why": "Asisten Tindak Pidana Khusus membantu Kajati mengendalikan penanganan perkara tindak pidana khusus di wilayahnya, termasuk menyupervisi dan, bila perlu, mengambil alih perkara Kejari yang lintas wilayah atau bernilai besar.",
        "react": [
         {
          "who": "you",
@@ -12623,6 +13498,15 @@ window.VN_DATA = {
    "act": 11,
    "saga": 3,
    "beats": [
+    {
+     "who": "maya",
+     "text": "Dari tiga ratus orang yang kami datangi, dua ratus delapan puluh enam baru tahu hari itu bahwa mereka punya utang. Sisanya tidak membukakan pintu. (menyalakan proyektor) Ini semuanya.",
+     "if": {
+      "all": [
+       "bank_diselidiki"
+      ]
+     }
+    },
     {
      "who": "narrator",
      "text": "Maya memproyeksikan daftar debitur di dinding. Ribuan nama bergulir. Lalu ia berhenti dan memperbesar satu baris."
@@ -13087,6 +13971,15 @@ window.VN_DATA = {
      "text": "Saya tahu kredit itu kosong. Tapi kalau saya menolak, saya diganti. Direktur sebelum saya menolak, dan sekarang dia mengurus kebun sawit di kampungnya."
     },
     {
+     "who": "ferdinand",
+     "text": "Sejak rekening Koperasi Tunas diblokir, telepon saya tidak ada yang mengangkat. Pak Rudy dulu menelepon saya setiap Lebaran.",
+     "if": {
+      "all": [
+       "tunas_diblokir"
+      ]
+     }
+    },
+    {
      "who": "you",
      "text": "Berapa lama Bapak menimbangnya, sebelum menekan yang pertama?"
     },
@@ -13204,6 +14097,33 @@ window.VN_DATA = {
     {
      "who": "mirah",
      "text": "Mbah Kakung? Meneken surat cerai saja dia tidak bisa, Nak. Makanya kami awet."
+    },
+    {
+     "who": "mirah",
+     "text": "Si Parto yang jual gorengan di depan itu pindah, Nak. Malu. Ada orang Kejaksaan menagih utang ke dia di depan pembelinya. Itu bukan kamu, kan?",
+     "if": {
+      "all": [
+       "debitur_ditekan"
+      ]
+     }
+    },
+    {
+     "who": "you",
+     "text": "Anak buah saya, Bu. Jadi saya.",
+     "if": {
+      "all": [
+       "debitur_ditekan"
+      ]
+     }
+    },
+    {
+     "who": "mirah",
+     "text": "Saya dapat surat dari orang bank. Tulisan tangan. Katanya dia sedang menulis ke tiga ribu empat ratus orang, dan saya nomor seratus dua belas. Dia minta maaf. Saya tidak kenal orangnya, jadi ya saya maafkan.",
+     "if": {
+      "all": [
+       "ferdinand_jc"
+      ]
+     }
     },
     {
      "who": "narrator",
@@ -13431,7 +14351,7 @@ window.VN_DATA = {
        "integrity": 1,
        "leadership": 1,
        "next": 3251,
-       "outcome": "Tiara menyimpan nomormu di bawah nama \"Om Sayur\", supaya tidak ada yang curiga. Di mobil, kamu menoleh ke belakang dua kali. Dua rompi oranye itu masih berdiri di tempat yang sama.",
+       "outcome": "Tiara menyimpan nomormu di bawah nama \"Om Sayur\", supaya tidak ada yang curiga. Di mobil, kamu berkali-kali menoleh ke belakang. Dua rompi oranye itu masih berdiri di tempat yang sama.",
        "why": "Saksi yang menyerahkan bukti penting perlu diperhatikan keselamatannya sejak awal, bukan setelah ada ancaman.",
        "react": [
         {
@@ -13479,6 +14399,15 @@ window.VN_DATA = {
    "act": 12,
    "saga": 3,
    "beats": [
+    {
+     "who": "maya",
+     "text": "Arsip yayasannya sudah jadi serpihan, Pak. Dua karung. Petugas kebersihannya memakainya untuk alas kandang ayam. Satu karung sudah saya minta baik-baik.",
+     "if": {
+      "none": [
+       "bencana_disidik"
+      ]
+     }
+    },
     {
      "who": "narrator",
      "text": "Gudang Sungai Lima berbau karet dan kardus lembap. Penyidik membuka pintu gudang ketiga. Tumpukan tenda pleton masih terbungkus plastik, labelnya dicopot setengah."
@@ -13614,6 +14543,15 @@ window.VN_DATA = {
     {
      "who": "melinda",
      "text": "(tersenyum) Ajudan saya sangat telaten, Pak."
+    },
+    {
+     "who": "you",
+     "text": "Tendanya sudah berdiri sekarang, Bu. Stiker harga untuk outbound-nya masih menempel.",
+     "if": {
+      "all": [
+       "gudang_disita"
+      ]
+     }
     },
     {
      "who": "gubernur",
@@ -13796,6 +14734,15 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
+     "text": "Ny. Melinda sudah bersaksi pagi tadi, berbaju putih polos. Ia mengulang keterangannya tentang siapa yang memilihkan CV itu, kata demi kata, tetapi kali ini tanpa menyebut nama suaminya.",
+     "if": {
+      "all": [
+       "melinda_diperiksa"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
      "text": "Anggota DPRD menelepon. Tokoh agama menelepon. Grup percakapan keluarga mengirim video massa. Semua orang punya jawaban untuk pertanyaan yang belum kamu ajukan."
     },
     {
@@ -13930,6 +14877,24 @@ window.VN_DATA = {
     {
      "who": "endah",
      "text": "Karena di sana ada yang pernah menulis laporan yang bagus sekali, sembilan tahun lalu, lalu berhenti menulis. Saya ingin tahu sebabnya. Dan karena di sana kamu tidak mengenal siapa-siapa. Itu keadaan terbaikmu."
+    },
+    {
+     "who": "endah",
+     "text": "Laporan panjangmu soal Meridian itu masih saya baca. Malam-malam. Kamu menulis \"belum terbukti\" sebelas kali. Saya hitung.",
+     "if": {
+      "all": [
+       "endah_dipercaya"
+      ]
+     }
+    },
+    {
+     "who": "endah",
+     "text": "Kamu tidak pernah menulis soal Meridian di laporanmu. Saya tahu ada yang kamu tahan. (menggeser cangkirnya) Bagus. Terus begitu, bahkan kepada saya.",
+     "if": {
+      "none": [
+       "endah_dipercaya"
+      ]
+     }
     },
     {
      "who": "maya",
@@ -14088,6 +15053,15 @@ window.VN_DATA = {
      "text": "Yang mana? (menengok) Oh. Pasti penting. Ada tiga parafnya."
     },
     {
+     "who": "gunadi",
+     "text": "Bapak yang menuntut mati di perkara tenda itu, ya? Istri saya tepuk tangan di depan televisi. Waktu putusan bandingnya keluar, dia sudah ganti saluran.",
+     "if": {
+      "all": [
+       "tuntutan_mati"
+      ]
+     }
+    },
+    {
      "who": "yusran",
      "text": "Saya datang pukul lima setiap pagi, Pak. Kalau Bapak butuh orang yang bisa dipercaya di sini, pintu saya yang paling dekat dengan musala."
     },
@@ -14113,7 +15087,7 @@ window.VN_DATA = {
        "points": 10,
        "integrity": 1,
        "leadership": 1,
-       "outcome": "Juru kunci menepuk lambung biru itu dua kali, seperti menepuk punggung kawan lama. \"Dia,\" katanya. Meilani menutup register pelan-pelan. \"Tiga kali, Pak. Kita merampas kapal yang sama tiga kali, dan menjualnya kembali tiga kali.\"",
+       "outcome": "Juru kunci menepuk lambung biru itu, seperti menepuk punggung kawan lama. \"Dia,\" katanya. Meilani menutup register pelan-pelan. \"Tiga kali, Pak. Kita merampas kapal yang sama tiga kali, dan menjualnya kembali tiga kali.\"",
        "why": "Mesin dan tonase dapat berubah, jadi keduanya bukan identitas. Yang melekat hanya panjang lunas (26,4 m) dan pelat galangan (88-4?7 cocok dengan 88-417). Hanya KM Bintang Rezeki yang memenuhi keduanya.",
        "react": [
         {
@@ -14213,7 +15187,7 @@ window.VN_DATA = {
         "b_kapal_sama",
         "lelang_ditunda"
        ],
-       "outcome": "Gunadi membaca notamu dua kali. Kamu curiga itu surat pertama yang ia baca bulan ini. \"Baik,\" katanya akhirnya. \"Tapi kalau dermaganya ambruk, Bapak yang menjelaskan ke Jakarta.\"",
+       "outcome": "Gunadi membaca notamu dengan bibir bergerak. Kamu curiga itu surat pertama yang ia baca bulan ini. \"Baik,\" katanya akhirnya. \"Tapi kalau dermaganya ambruk, Bapak yang menjelaskan ke Jakarta.\"",
        "why": "Wakil Kepala Kejaksaan Tinggi membantu pimpinan mengendalikan pelaksanaan tugas semua bidang. Paraf berarti sudah memeriksa. Barang rampasan negara harus jelas identitas, kondisi, dan riwayatnya sebelum dilepas.",
        "react": [
         {
@@ -14256,6 +15230,15 @@ window.VN_DATA = {
       {
        "who": "narrator",
        "text": "Malam pertamamu di Sagara, angin memukul-mukul tali tambat ke tiang. Sembilan belas kapal, sembilan belas bunyi. Meilani bilang ia bisa tahu kapal mana yang bocor dari ranjangnya."
+      },
+      {
+       "who": "narrator",
+       "text": "Di kopermu ada foto kiriman Tiara: empat puluh rumah pertama yang dibangun dari uang pengganti. Atapnya oranye semua. \"Sengaja,\" tulisnya di belakang foto.",
+       "if": {
+        "all": [
+         "restitusi_bencana"
+        ]
+       }
       }
      ]
     }
@@ -14693,6 +15676,15 @@ window.VN_DATA = {
     },
     {
      "who": "gunadi",
+     "text": "Nota Bapak yang menahan lelang itu saya bingkai, Wakajati. Surat pertama dalam lima tahun yang isinya saya ingat.",
+     "if": {
+      "all": [
+       "lelang_ditunda"
+      ]
+     }
+    },
+    {
+     "who": "gunadi",
      "text": "Lelang itu soal angka, Wakajati. Selama di atas nilai limit, negara tidak rugi. Benar, kan?"
     },
     {
@@ -14942,6 +15934,15 @@ window.VN_DATA = {
      "if": {
       "all": [
        "b_sandi_aswas"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Bersikap biasa, kata surat dari Jakarta. Kamu menanyakan tidurnya semalam. Baru kemudian kamu sadar, sebelum hari ini kamu belum pernah menanyakannya.",
+     "if": {
+      "all": [
+       "yusran_dilaporkan"
       ]
      }
     },
@@ -15492,6 +16493,33 @@ window.VN_DATA = {
      "text": "Ia mengatakannya tanpa menunduk. Yang membuatmu ngeri bukan kebohongannya. Laporan empat puluh halaman itu benar-benar ada. Kamu menemukannya di arsip. Itu laporan terbaik yang pernah kamu baca."
     },
     {
+     "who": "yusran",
+     "text": "Yang tidur di bawah pohon ketapang itu, sekarang di mana, Pak?",
+     "if": {
+      "all": [
+       "sarpin_saksi"
+      ]
+     }
+    },
+    {
+     "who": "you",
+     "text": "Di tempat aman.",
+     "if": {
+      "all": [
+       "sarpin_saksi"
+      ]
+     }
+    },
+    {
+     "who": "yusran",
+     "text": "(mengangguk lama) Waktu saya foto, dia bilang terima kasih.",
+     "if": {
+      "all": [
+       "sarpin_saksi"
+      ]
+     }
+    },
+    {
      "who": "narrator",
      "text": "Dari laci, Yusran mengeluarkan sebuah buku bersampul hitam dan mendorongnya ke arahmu. Dua puluh tiga nama jaksa. Pelanggaran yang tidak pernah ia laporkan, dan tanggal ia menagih balas budinya."
     }
@@ -15636,6 +16664,42 @@ window.VN_DATA = {
      "text": "Juru kunci dermaga mengetuk lambung KM Bintang Rezeki untuk terakhir kalinya. \"Kalau dia kembali ke sini lagi, Pak,\" katanya, \"saya yang berhenti.\""
     },
     {
+     "who": "narrator",
+     "text": "Laporan empat puluh halaman milik Yusran sekarang punya nomor perkara. Di sampulnya, seseorang di Jakarta menempelkan kertas kecil: \"Maaf, baru dibaca.\"",
+     "if": {
+      "all": [
+       "laporan_lama_dibuka"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Ruangan di lantai dua itu sudah punya penghuni baru, yang datang pukul delapan. Semua orang merasa lebih tenang. Kamu tidak bisa menjelaskan kepada siapa pun kenapa kamu tidak.",
+     "if": {
+      "all": [
+       "yusran_mundur"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Di lantai dua, Yusran masih menyalakan lampu pukul lima. Informasi darinya selalu benar, dan belakangan selalu terlambat satu jam.",
+     "if": {
+      "all": [
+       "yusran_dipakai"
+      ]
+     }
+    },
+    {
+     "who": "rendra",
+     "text": "(telepon) Yang besar itu lewat lagi semalam, Pak. Namanya sudah ganti. Saya lambaikan tangan. Mereka membalas.",
+     "if": {
+      "all": [
+       "kapal_induk_lolos"
+      ]
+     }
+    },
+    {
      "who": "gunadi",
      "text": "Saya pensiun bulan depan. Sejak hari itu saya membaca semua surat sampai habis, Wakajati. Ternyata banyak yang buruk sekali bahasanya.",
      "if": {
@@ -15663,11 +16727,30 @@ window.VN_DATA = {
      }
     },
     {
+     "who": "udin",
+     "text": "KTP saya ketemu di kaleng biskuit itu. Fotonya masih gemuk. Petugas imigrasinya sampai menengok dua kali.",
+     "if": {
+      "all": [
+       "dokumen_abk",
+       "abk_diselamatkan"
+      ]
+     }
+    },
+    {
      "who": "narrator",
-     "text": "Kamu mencari nama Udin Saprudin di daftar penumpang, daftar tahanan, dan daftar pasien. Tidak ada yang tahu ke mana ia pergi setelah malam itu.",
+     "text": "Kamu mencari nama Udin Saprudin di daftar penumpang, daftar tahanan, dan daftar pasien. Sesudah malam itu namanya tidak tercatat di mana-mana.",
      "if": {
       "none": [
        "abk_diselamatkan"
+      ]
+     }
+    },
+    {
+     "who": "meilani",
+     "text": "Anak saya sekarang ke sekolah diantar mobil patroli, Pak. Dia minta sirenenya dinyalakan. Saya bilang jangan. \"Sekali saja, Bu,\" katanya.",
+     "if": {
+      "all": [
+       "lelang_diselidiki"
       ]
      }
     },
@@ -16101,6 +17184,24 @@ window.VN_DATA = {
     {
      "who": "narrator",
      "text": "Di layar ponselmu, pertanyaan tentang nasi itu masih menjadi pesan terakhir. Kamu menggulirnya ke atas, supaya tidak kelihatan."
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu sudah memperingatkannya. Ia sudah berterima kasih. Rutenya sudah diubah. Kamu mengulang tiga kalimat itu berurutan, mencari mana yang salah.",
+     "if": {
+      "all": [
+       "peringatan_diteruskan"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Di laci meja rumahmu ada amplop itu: \"Jangan biarkan dia naik mobil itu.\" Kamu memutuskan untuk menyimpannya dulu. Sampai sekarang masih tersimpan, rapi sekali.",
+     "if": {
+      "none": [
+       "peringatan_diteruskan"
+      ]
+     }
     }
    ],
    "choices": [
@@ -16201,6 +17302,24 @@ window.VN_DATA = {
     {
      "who": "narrator",
      "text": "Laporan laboratorium forensik datang belakangan. Bahan peledak jenis emulsi, bukan rakitan pupuk. Di serpihan pembungkusnya, kode batch tercetak samar: SBP-2207-K."
+    },
+    {
+     "who": "maya",
+     "text": "Satu lagi, Pak. Ruang kerja Ibu disegel empat belas menit sebelum ada petugas datang meminta laptopnya. Suratnya lengkap. Nomor suratnya tidak terdaftar di mana pun.",
+     "if": {
+      "all": [
+       "krisis_terkendali"
+      ]
+     }
+    },
+    {
+     "who": "maya",
+     "text": "Satu lagi, Pak. Laptop Ibu sudah tidak ada di ruangannya. Diambil petugas pagi itu, sebelum ada yang ingat menyegel pintunya. Suratnya lengkap. Nomor suratnya tidak terdaftar di mana pun.",
+     "if": {
+      "none": [
+       "krisis_terkendali"
+      ]
+     }
     },
     {
      "who": "maya",
@@ -16646,6 +17765,25 @@ window.VN_DATA = {
      "text": "Jam kiri waktu Bandar Karya. Jam kanan waktu orang yang membayar saya. Saya selalu tepat waktu, Pak Plt. Itu sebabnya saya masih hidup. Sampai minggu lalu."
     },
     {
+     "who": "galang",
+     "text": "Berita acara pemusnahan yang Bapak temukan itu memang saya yang teken. Barangnya tidak pernah dimusnahkan. Jarang ada orang yang memeriksa yang begitu.",
+     "if": {
+      "all": [
+       "batch_ditelusuri"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Lembah Sari. Kolom \"Saksi II\". Pulpenmu berhenti di tengah kalimat, dan baru bergerak lagi setelah Galang menatapnya.",
+     "if": {
+      "all": [
+       "batch_ditelusuri",
+       "sumpah_teken"
+      ]
+     }
+    },
+    {
      "who": "narrator",
      "text": "Lehernya berbalut perban. Tahanan yang menyerangnya dengan sikat gigi yang diasah kini dipindahkan ke rutan lain, dan menolak bicara."
     },
@@ -16862,6 +18000,15 @@ window.VN_DATA = {
      "text": "Ruang rapat lantai tujuh kini disebut staf \"ruang perang\". Satu dinding penuh peta: 214 titik kecil terhubung benang merah, menyatu ke tiga simpul besar seperti akar yang naik menjadi batang."
     },
     {
+     "who": "maya",
+     "text": "Halaman tiga puluh satu memori serah terima Bapak saya salin ke sudut kiri. Lengkap dengan garis yang salah. Biar Bapak ingat.",
+     "if": {
+      "all": [
+       "serah_tunas"
+      ]
+     }
+    },
+    {
      "who": "ratna",
      "text": "Simpul pertama: rekening kampanye Gubernur Surya Atmaja. Simpul kedua: lima anak usaha Wiratama Group. Simpul ketiga: rekening atas nama yayasan pendidikan di ibu kota, iuran bulanan, kode JM."
     },
@@ -16913,7 +18060,7 @@ window.VN_DATA = {
         "b_peta_tunas",
         "tunas_terkoordinasi"
        ],
-       "outcome": "Supervisi dari Gedung Bundar datang dalam bentuk satu tim kecil. Ketuanya kamu kenal: Dimas Anggara, kini Kepala Subdirektorat di Direktorat Penyidikan. Ia memelukmu terlalu lama di lobi.",
+       "outcome": "Supervisi dari Gedung Bundar datang dalam bentuk satu tim kecil. Ketuanya kamu kenal: Dimas Anggara, kini Kepala Subdirektorat pada Direktorat Penyidikan. Ia memelukmu terlalu lama di lobi.",
        "why": "Perkara lintas wilayah dapat disupervisi Kejaksaan Agung. Penetapan tersangka bertahap berdasarkan kekuatan bukti mencegah perkara runtuh di praperadilan.",
        "react": [
         {
@@ -17008,6 +18155,15 @@ window.VN_DATA = {
     {
      "who": "dimas",
      "text": "(telepon) Apa? Suaramu putus-putus. Pokoknya hati-hati."
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu teringat daftar pendek di berkas Galang, yang kamu tutup malam itu dan belum kamu buka lagi.",
+     "if": {
+      "all": [
+       "rute_bocor_jakarta"
+      ]
+     }
     }
    ],
    "choices": [
@@ -17183,6 +18339,24 @@ window.VN_DATA = {
      "if": {
       "all": [
        "tunas_dicatat"
+      ]
+     }
+    },
+    {
+     "who": "wibisono",
+     "text": "Dan malam itu, di rumah sakit, waktu Bapak bilang brankas kedua saya sudah kosong? Baru malam itu saya sungguh-sungguh sesak napas.",
+     "if": {
+      "all": [
+       "wibisono_tetap_ditahan"
+      ]
+     }
+    },
+    {
+     "who": "wibisono",
+     "text": "Tembakan di jalan berbatu itu juga tidak ada dalam pesanan saya. Saya sedang menyeduh teh, Pak. Dua cangkir. Saya mengira yang datang duluan Bapak.",
+     "if": {
+      "all": [
+       "selamat_bukit_pinus"
       ]
      }
     },
@@ -17465,6 +18639,15 @@ window.VN_DATA = {
      "if": {
       "all": [
        "gubernur_tersangka_sah"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Penetapan tersangka Gubernur Surya Atmaja harus diulang dari awal. Sepuluh minggu, sebelas alat bukti baru, dan sekarang ia akhirnya duduk di kursi terdakwa. Hadi mengirim bunga untuk pelantikanmu, ukurannya sopan.",
+     "if": {
+      "all": [
+       "gubernur_lolos_praperadilan"
       ]
      }
     },
@@ -17882,11 +19065,11 @@ window.VN_DATA = {
      ]
     }
    ],
-   "place": "Kejati Nusa Karya · Ruang Rapat Bidang Pidum",
+   "place": "Kejati Nusa Karya · Ruang Rapat Bidang Tindak Pidana Umum",
    "time": "Tahun 10 · Bulan ke-12",
    "bg": "office",
    "focus": "Penyelesaian perkara penyalahguna narkotika melalui rehabilitasi; membedakan pemakai, kurir, dan pengedar; penyerahan di bawah pengawasan (Pasal 75 UU Narkotika).",
-   "caseNote": "Kejari Lembah Hijau mengajukan persetujuan penyelesaian perkara Dodi Pratama, 19 tahun, melalui rehabilitasi. Barang bukti 0,8 gram sabu. Hasil asesmen terpadu: pemakai tingkat ringan. Seksi Pidum Kejati meminta Kajati memutuskan.",
+   "caseNote": "Kejari Lembah Hijau mengajukan persetujuan penyelesaian perkara Dodi Pratama, 19 tahun, melalui rehabilitasi. Barang bukti 0,8 gram sabu. Hasil asesmen terpadu: pemakai tingkat ringan. Bidang Tindak Pidana Umum Kejati meminta Kajati memutuskan.",
    "puzzle": "Pemakai yang membutuhkan rehabilitasi, atau kurir yang perlu dibongkar jaringannya? Lihat isi ponselnya.",
    "echelon": "Kepala Kejaksaan Tinggi · Jaksa Utama Muda · Kejati Nusa Karya",
    "next": 3503
@@ -18110,6 +19293,15 @@ window.VN_DATA = {
      }
     },
     {
+     "who": "kobra",
+     "text": "Remisi yang Bapak janjikan malam itu tidak saya tagih, Pak. Orang-orang di sini sudah menagihkannya duluan. (menunjuk tulang rusuknya)",
+     "if": {
+      "all": [
+       "kobra_dijanjikan"
+      ]
+     }
+    },
+    {
      "who": "narrator",
      "text": "Laptop dari gudang Nomor 11 sudah lebih dulu bicara: daftar sipir, jadwal jaga, dan dompet kripto yang menerima setoran.",
      "if": {
@@ -18124,6 +19316,15 @@ window.VN_DATA = {
      "if": {
       "all": [
        "b_sipir_kurir"
+      ]
+     }
+    },
+    {
+     "who": "irawati",
+     "text": "(telepon) Lima penyidik saya, yang bocor nol, Pak. Itu rekor kantor kami.",
+     "if": {
+      "all": [
+       "operasi_bnn"
       ]
      }
     },
@@ -18323,7 +19524,7 @@ window.VN_DATA = {
      "text": "(telepon) Narkotika, Pak? (tertawa sampai batuk) Saya ini takut minum obat batuk. Ya sudah. Kalau ada formulirnya, saya isi. Saya sudah hafal urutannya."
     }
    ],
-   "place": "Kejati Nusa Karya · Ruang Bidang Pidsus",
+   "place": "Kejati Nusa Karya · Ruang Bidang Tindak Pidana Khusus",
    "time": "Tahun 11 · Bulan ke-1",
    "bg": "server",
    "focus": "Penelusuran dan pemblokiran aset kripto: pedagang berizin yang diawasi OJK, penghentian sementara transaksi oleh PPATK, dan penyitaan dengan izin pengadilan.",
@@ -18362,6 +19563,24 @@ window.VN_DATA = {
      "if": {
       "all": [
        "kobra_dilindungi"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Fikri mengirim skripsinya yang sudah dijilid. Di halaman terima kasih ada dosennya, ibu pemilik kos, penjual nasi bungkus, dan \"jaksa yang mengembalikan berkas saya\".",
+     "if": {
+      "all": [
+       "rentut_objektif"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Fikri mengirim skripsinya yang sudah dijilid. Di halaman terima kasih ada dosennya, ibu pemilik kos, dan penjual nasi bungkus. Kamu membacanya sampai bawah, lalu dari atas lagi, memastikan namamu memang tidak ada.",
+     "if": {
+      "all": [
+       "rentut_ditawar"
       ]
      }
     },
@@ -18447,7 +19666,7 @@ window.VN_DATA = {
      "prompt": "Ke mana langkahmu berikutnya?",
      "options": [
       {
-       "label": "Terima panggilan ke Kejaksaan Agung sebagai Direktur Penyidikan pada JAM Pidsus.",
+       "label": "Terima panggilan ke Kejaksaan Agung sebagai Direktur Penyidikan.",
        "points": 10,
        "integrity": 1,
        "leadership": 1,
@@ -18510,7 +19729,7 @@ window.VN_DATA = {
     },
     {
      "who": "hasan",
-     "text": "Selamat datang, Direktur. Saya membaca berkas Tanjung Sela dan Nusa Karya Anda dua kali. Yang kedua kali untuk menikmati."
+     "text": "Selamat datang, Direktur. Saya membaca berkas Tanjung Sela dan Nusa Karya Anda sampai ke lampirannya. Yang kedua kali untuk menikmati."
     },
     {
      "who": "johan",
@@ -18638,7 +19857,7 @@ window.VN_DATA = {
    "beats": [
     {
      "who": "narrator",
-     "text": "Ratna, kini Direktur Analisis di PPATK, duduk di ruang analisis dengan dua laptop terbuka dan termos teh manis."
+     "text": "Ratna, kini Direktur Analisis dan Pemeriksaan II di PPATK, duduk di ruang analisis dengan dua laptop terbuka dan termos teh manis."
     },
     {
      "who": "ratna",
@@ -18844,7 +20063,7 @@ window.VN_DATA = {
    "tail": [
     {
      "who": "narrator",
-     "text": "Mualim muda itu umurnya dua puluh tiga. Ia muntah dua kali sebelum bicara, dan bukan karena ombak. Ia menanyakan apakah orang yang menyebut nama perusahaannya masih bisa melaut."
+     "text": "Mualim muda itu umurnya dua puluh tiga. Ia muntah dulu sebelum bicara, dan bukan karena ombak. Ia menanyakan apakah orang yang menyebut nama perusahaannya masih bisa melaut."
     }
    ],
    "branch": true,
@@ -18866,6 +20085,15 @@ window.VN_DATA = {
     {
      "who": "narrator",
      "text": "Hadi Prasetyo sudah beruban di pelipis, tetapi senyumnya tidak menua sedikit pun. Ia meletakkan map biru tebal di mejamu, persis seperti di Pengadilan Tipikor Bandar Karya bertahun-tahun lalu."
+    },
+    {
+     "who": "narrator",
+     "text": "Di luar pintu, contoh-contoh \"tanah urug\" berjajar dalam stoples di meja sekretarismu. Hadi sempat mengetuk salah satu tutupnya dan berkomentar bahwa barang itu terlalu berat untuk menimbun sawah.",
+     "if": {
+      "all": [
+       "ekspor_disidik"
+      ]
+     }
     },
     {
      "who": "hadi",
@@ -18994,7 +20222,7 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "Hendarto sendiri masih ada, duduk di kursinya, seperti orang yang tahu jam berapa tamunya datang. Di saku kemejanya terselip pena emas."
+     "text": "Hendarto sendiri masih ada, duduk di kursinya. Rupanya ia tahu jam berapa tamunya datang. Di saku kemejanya terselip pena emas."
     },
     {
      "who": "hendarto",
@@ -19155,6 +20383,15 @@ window.VN_DATA = {
      }
     },
     {
+     "who": "narrator",
+     "text": "Mualim muda dari Selat Damar itu menandatangani keterangannya halaman demi halaman. Di kolom pekerjaan ia menulis: \"dulu pelaut\".",
+     "if": {
+      "all": [
+       "awak_bersaksi"
+      ]
+     }
+    },
+    {
      "who": "iskandar",
      "text": "(di televisi) Saya menolak izin smelter konglomerat tertentu tiga kali. Sekarang saya diserang. Rakyat bisa menilai siapa yang memesan penyidikan ini!"
     },
@@ -19173,6 +20410,15 @@ window.VN_DATA = {
     {
      "who": "lintang",
      "text": "Saya dijebak, Pak Direktur. Semua orang di industri tahu Wiratama ingin kami mati. Kenapa hanya kami yang diperiksa?"
+    },
+    {
+     "who": "you",
+     "text": "Dokumen yang menjerat Anda asli semua, Pak Lintang. Saya yang mengujinya. Saya juga sedang menguji siapa yang mengirimnya.",
+     "if": {
+      "all": [
+       "berkas_diuji"
+      ]
+     }
     },
     {
      "who": "iskandar",
@@ -19323,6 +20569,24 @@ window.VN_DATA = {
     {
      "who": "narrator",
      "text": "Atap Gedung Bundar berangin. Lampu kota berkedip sampai cakrawala, dan dari sini Monas terlihat seperti korek api yang tegak."
+    },
+    {
+     "who": "dimas",
+     "text": "Kamu melaporkan log itu. Sebelas akun, termasuk akunmu sendiri. Saya marah dua hari. Hari ketiga saya sadar, saya marah karena akhirnya ada yang memeriksa.",
+     "if": {
+      "all": [
+       "pengawasan_dimas"
+      ]
+     }
+    },
+    {
+     "who": "dimas",
+     "text": "Log itu tidak pernah kamu laporkan. Saya tahu, {nama}. Setiap pagi saya masuk kantor dan berharap hari itu kamu melaporkannya.",
+     "if": {
+      "none": [
+       "pengawasan_dimas"
+      ]
+     }
     },
     {
      "who": "dimas",
@@ -19479,9 +20743,9 @@ window.VN_DATA = {
        ]
       },
       {
-       "label": "Teruskan keluhannya kepada bagian perlindungan saksi. Kamu tidak boleh terlalu dekat dengan keluarga seorang saksi.",
+       "label": "Teruskan keluhannya kepada petugas perlindungan saksi. Kamu tidak boleh terlalu dekat dengan keluarga seorang saksi.",
        "points": 5,
-       "outcome": "Bagian perlindungan saksi mencatat keluhan itu. Prosesnya tiga minggu. Alya menunggu tiga minggu.",
+       "outcome": "Petugas perlindungan saksi mencatat keluhan itu. Prosesnya tiga minggu. Alya menunggu tiga minggu.",
        "why": "Menjaga jarak dari saksi itu benar, tetapi penanganan yang lambat dapat membuat keluarga saksi rentan terhadap tekanan.",
        "react": [
         {
@@ -19679,6 +20943,15 @@ window.VN_DATA = {
     {
      "who": "narrator",
      "text": "Kamu menjenguk Dimas sekali di rutan. Ia lebih kurus dan bercukur rapi. Kalian membicarakan jantung Alya, harga cabai, dan seorang dosen diklat yang selalu salah menyebut namanya. Waktu habis sebelum ada yang berani menyebut Endah."
+    },
+    {
+     "who": "narrator",
+     "text": "Ia masih ingat jam penjemputannya. Pukul enam, katanya. Alya sedang mencari kaus kaki yang sebelah.",
+     "if": {
+      "all": [
+       "dimas_diproses"
+      ]
+     }
     }
    ],
    "place": "Gedung Bundar · Ruang Analisis",
@@ -19837,6 +21110,15 @@ window.VN_DATA = {
     },
     {
      "who": "hasan",
+     "text": "Sejak kita menunda memeriksa menteri itu, teleponnya malah bertambah. Orang jadi mengira kita bisa ditelepon.",
+     "if": {
+      "all": [
+       "menteri_dilindungi"
+      ]
+     }
+    },
+    {
+     "who": "hasan",
      "text": "Satu pesan dari orang tua: Wakil Jaksa Agung bertanya kepada saya dua kali minggu ini tentang berkas Wiratama. Dua kali. Ia tidak pernah bertanya tentang berkas apa pun."
     },
     {
@@ -19947,6 +21229,15 @@ window.VN_DATA = {
      "text": "Sumber kami di pihak Lintang bilang Teddy juga menawarkan hal yang sama kepada mereka: kasasi dimenangkan terdakwa. Ia menjual palu ke dua pihak, Pak."
     },
     {
+     "who": "maya",
+     "text": "Buku catatan permintaan informasi itu saya teruskan. Bulan ini baru satu nama, dua kali. Nama yang sama dengan yang empat kali itu.",
+     "if": {
+      "all": [
+       "perkara_dikunci"
+      ]
+     }
+    },
+    {
      "who": "narrator",
      "text": "\"Gratis untuk kali pertama.\" Seperti penagih pinjaman daring yang menawarkan bunga nol persen di bulan pertama."
     },
@@ -19974,7 +21265,7 @@ window.VN_DATA = {
         "teddy_diselidiki"
        ],
        "outcome": "Dalam tiga minggu, rekaman penyadapan mengungkap Teddy menawarkan hal yang sama kepada Lintang dengan harga dua ratus miliar. Kepada stafmu, ia hanya minta \"dikenang\".",
-       "why": "Upaya memengaruhi putusan pengadilan dengan imbalan adalah suap. Penyadapan hanya dilakukan sesuai ketentuan undang-undang, dan pengawasan hakim melibatkan Komisi Yudisial dan badan pengawas Mahkamah Agung.",
+       "why": "Upaya memengaruhi putusan pengadilan dengan imbalan adalah suap. Penyadapan hanya dilakukan sesuai ketentuan undang-undang, dan pengawasan hakim melibatkan Komisi Yudisial dan Badan Pengawasan Mahkamah Agung.",
        "react": [
         {
          "who": "you",
@@ -20036,7 +21327,7 @@ window.VN_DATA = {
      "text": "Tolong antar ke atas."
     }
    ],
-   "place": "Gedung Bundar · Ruang JAM Pidsus",
+   "place": "Gedung Bundar · Ruang Jaksa Agung Muda Tindak Pidana Khusus",
    "time": "Tahun 12 · Bulan ke-5",
    "bg": "agung",
    "echelon": "Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus · Jaksa Utama Madya · Kejaksaan Agung",
@@ -20416,7 +21707,7 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "Nama di layar: Heru Lesmana. Staf Sekretariat Pimpinan Kejaksaan Agung. Lima belas tahun mengantar surat dari lantai ke lantai: ke meja Jaksa Agung, Wakil Jaksa Agung, dan para Jaksa Agung Muda."
+     "text": "Nama di layar: Heru Lesmana. Staf Bagian Tata Usaha Pimpinan Kejaksaan Agung. Lima belas tahun mengantar surat dari lantai ke lantai: ke meja Jaksa Agung, Wakil Jaksa Agung, dan para Jaksa Agung Muda."
     },
     {
      "who": "narrator",
@@ -20428,7 +21719,7 @@ window.VN_DATA = {
     },
     {
      "who": "rinjani",
-     "text": "Satu lagi, Pak. Data panggilan nomornya pada hari amplop diantar, diperoleh dengan penetapan yang sah. Tiga panggilan ke satu nomor. Nomor itu terdaftar atas nama Sekretariat Pimpinan. Saluran bersama. Siapa pun di lantai itu bisa memakainya."
+     "text": "Satu lagi, Pak. Data panggilan nomornya pada hari amplop diantar, diperoleh dengan penetapan yang sah. Tiga panggilan ke satu nomor. Nomor itu terdaftar atas nama Bagian Tata Usaha Pimpinan. Saluran bersama. Siapa pun di lantai itu bisa memakainya."
     },
     {
      "who": "narrator",
@@ -20448,7 +21739,7 @@ window.VN_DATA = {
         "b_utusan_kejaksaan",
         "utusan_dilaporkan"
        ],
-       "outcome": "Arief membaca laporanmu dua kali, lalu menyimpannya di lemari besi yang kuncinya hanya ia pegang. \"Kurir bukan tujuan. Kurir adalah jalan. Biarkan ia tetap berjalan, dan kita lihat di pintu mana ia berhenti.\" Salinan kedua kamu serahkan ke Jaksa Agung Muda Pengawasan, dengan tanda terima.",
+       "outcome": "Arief membaca laporanmu sampai tanda tangannya, lalu menyimpannya di lemari besi yang kuncinya hanya ia pegang. \"Kurir bukan tujuan. Kurir adalah jalan. Biarkan ia tetap berjalan, dan kita lihat di pintu mana ia berhenti.\" Salinan kedua kamu serahkan ke Jaksa Agung Muda Pengawasan, dengan tanda terima.",
        "why": "Penyelidikan atas orang dalam harus dijaga kerahasiaannya agar pelaku di atasnya tidak sempat menghilangkan jejak. Pelibatan pengawasan dan KPK menjaga objektivitas ketika lembaga memeriksa dirinya sendiri.",
        "react": [
         {
@@ -20524,7 +21815,7 @@ window.VN_DATA = {
     },
     {
      "who": "johan",
-     "text": "Malam-malam masih bekerja, Pak Plt.? Saya dengar staf sekretariat dipanggil ke ruangan Anda. Ada yang bisa saya bantu? Heru itu orang lama. Sudah seperti keluarga di lantai kami."
+     "text": "Malam-malam masih bekerja, Pak Plt.? Saya dengar staf tata usaha pimpinan dipanggil ke ruangan Anda. Ada yang bisa saya bantu? Heru itu orang lama. Sudah seperti keluarga di lantai kami."
     },
     {
      "who": "heru",
@@ -20532,7 +21823,7 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "Tidak ada yang melihat Heru masuk ke ruanganmu, kecuali satpam lorong dan kamera yang tiga bulan lalu dipasang Sekretariat Pimpinan."
+     "text": "Yang melihat Heru masuk ke ruanganmu hanya satpam lorong dan kamera yang tiga bulan lalu dipasang Bagian Protokol dan Pengamanan Pimpinan."
     }
    ],
    "choices": [
@@ -20561,7 +21852,7 @@ window.VN_DATA = {
       {
        "label": "Tutup telepon tanpa menjawab, suruh Heru pulang, dan pikirkan semuanya besok dengan kepala yang lebih dingin.",
        "points": 4,
-       "outcome": "Besoknya Heru tidak masuk kerja. Lusanya ia mengajukan pensiun dini. Permohonannya disetujui dalam satu hari, rekor tercepat dalam sejarah biro kepegawaian.",
+       "outcome": "Besoknya Heru tidak masuk kerja. Lusanya ia mengajukan pensiun dini. Permohonannya disetujui dalam satu hari, rekor tercepat dalam sejarah Biro Kepegawaian.",
        "why": "Terduga yang sudah tahu dirinya diperiksa harus segera ditindaklanjuti secara hukum atau dilindungi. Membiarkannya pergi tanpa tindak lanjut berisiko menghilangkan saksi.",
        "react": [
         {
@@ -20598,7 +21889,7 @@ window.VN_DATA = {
    "branch": true,
    "after": 4352,
    "next": 4303,
-   "place": "Gedung Bundar · Ruang JAM Pidsus",
+   "place": "Gedung Bundar · Ruang Jaksa Agung Muda Tindak Pidana Khusus",
    "time": "Tahun 12 · Bulan ke-7 · 22.40",
    "bg": "agung",
    "focus": "Kesalahan prosedur, kebocoran, dan keberanian mengakui kekeliruan sendiri.",
@@ -20729,6 +22020,15 @@ window.VN_DATA = {
      "if": {
       "all": [
        "menteri_tersangka"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Rizal dari Komisi Hukum mengirim pesan pendek sesudah putusan: \"Masih membosankan. Selamat.\"",
+     "if": {
+      "all": [
+       "rdp_tegas"
       ]
      }
     },
@@ -21251,6 +22551,15 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
+     "text": "Di sebelahnya, jawaban resmi dari Singapura atas permintaan yang kamu kirim tujuh belas bulan lalu. Tiga ratus halaman. Pada halaman dua ratus delapan belas ada satu tagihan dengan keterangan \"produksi visual, 20 dtk\".",
+     "if": {
+      "all": [
+       "mla_meridian"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
      "text": "Kamu ingat tepukan dua kali di bahu. Di lobi pertama kali. Di rapat DPR. \"Pintu saya selalu terbuka.\""
     },
     {
@@ -21260,6 +22569,42 @@ window.VN_DATA = {
     {
      "who": "arief",
      "text": "Saya makan siang dengannya setiap Kamis."
+    },
+    {
+     "who": "arief",
+     "text": "Laporan Anda sesudah Teddy bicara itu masih di laci saya, terkunci. Kamis berikutnya saya tetap makan siang dengannya. Supaya ia tidak curiga, kata saya kepada diri sendiri.",
+     "if": {
+      "all": [
+       "petunjuk_dicatat"
+      ]
+     }
+    },
+    {
+     "who": "arief",
+     "text": "Anda pernah punya dugaan sebelum ini?",
+     "if": {
+      "none": [
+       "petunjuk_dicatat"
+      ]
+     }
+    },
+    {
+     "who": "you",
+     "text": "Pernah, Pak. Sejak Teddy memberi isyarat itu. Tidak saya tulis.",
+     "if": {
+      "none": [
+       "petunjuk_dicatat"
+      ]
+     }
+    },
+    {
+     "who": "arief",
+     "text": "Saya juga pernah. Saya juga tidak menulisnya. Itu yang nanti akan ditanyakan orang kepada kita berdua.",
+     "if": {
+      "none": [
+       "petunjuk_dicatat"
+      ]
+     }
     },
     {
      "who": "narrator",
@@ -21489,7 +22834,7 @@ window.VN_DATA = {
    "tail": [
     {
      "who": "johan",
-     "text": "Satu lagi. Bukan untuk berita acara. Waktu almarhumah Endah mengusulkan nama Anda dulu, untuk Waringin, saya yang duduk di biro kepegawaian. Beliau bukan menerima Anda. Beliau meminta Anda. Dengan nama lengkap. Saya selalu ingin tahu kenapa."
+     "text": "Satu lagi. Bukan untuk berita acara. Waktu almarhumah Endah mengusulkan nama Anda dulu, untuk Waringin, saya yang duduk di Biro Kepegawaian. Beliau bukan menerima Anda. Beliau meminta Anda. Dengan nama lengkap. Saya selalu ingin tahu kenapa."
     }
    ],
    "place": "Gedung Merah Putih · Ruang Pemeriksaan",
@@ -21512,6 +22857,15 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
+     "text": "Hanya ada satu pertanyaan dari wartawan: apakah sebuah rumah bisa memeriksa pintunya sendiri. Juru bicara menjawab bahwa itu di luar tema hari ini.",
+     "if": {
+      "all": [
+       "johan_internal"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
      "text": "Bagas menjalani proses hukumnya sebagai saksi pelaku. Laras menulis: \"Dia bilang, untuk pertama kalinya, ada yang meminta maaf kepadanya duluan.\"",
      "if": {
       "all": [
@@ -21530,7 +22884,7 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "Alya, kini lima tahun, berlari di halaman rumah barunya. Dimas, dari balik jeruji, meminta istrinya mengirim video itu kepadamu setiap bulan.",
+     "text": "Alya, kini sembilan tahun, berlari di halaman rumah barunya. Dimas, dari balik jeruji, meminta istrinya mengirim video itu kepadamu setiap bulan.",
      "if": {
       "all": [
        "alya_aman"
@@ -21692,7 +23046,7 @@ window.VN_DATA = {
         "b_papan_faksi",
         "pertemuan_dicatat"
        ],
-       "outcome": "Kirana tersenyum tipis, seperti guru yang muridnya akhirnya menjawab dengan benar. \"Itu sebabnya aku memilihmu. Kamu tidak bisa dibeli. Kamu hanya bisa diarahkan.\" Ia membayar teh dan pergi tanpa menoleh.",
+       "outcome": "Kirana memandangmu seperti guru yang muridnya akhirnya menjawab dengan benar. \"Itu sebabnya aku memilihmu. Kamu tidak bisa dibeli. Kamu hanya bisa diarahkan.\" Ia membayar teh dan pergi tanpa menoleh.",
        "why": "Informasi dari pihak yang berkepentingan tetap dapat diuji sebagai bukti, tetapi tidak menimbulkan kewajiban apa pun. Pertemuan dengan pihak terkait perkara perlu dilaporkan untuk menjaga independensi.",
        "react": [
         {
@@ -21982,7 +23336,7 @@ window.VN_DATA = {
    "tail": [
     {
      "who": "arief",
-     "text": "Satu permintaan. Laporan JM jangan lewat sekretariat. Serahkan ke tangan saya, dan jangan dibuat salinan ketiga."
+     "text": "Satu permintaan. Laporan JM jangan lewat tata usaha pimpinan. Serahkan ke tangan saya, dan jangan dibuat salinan ketiga."
     },
     {
      "who": "narrator",
@@ -22010,6 +23364,15 @@ window.VN_DATA = {
     {
      "who": "ratna",
      "text": "Masuk: Jaringan Tunas, Meridian Trust, dan setoran bulanan dari Kilat Data Nusantara. Keluar: tiga lembaga survei, tujuh agensi pendengung media sosial, dan satu perusahaan konsultan di Singapura."
+    },
+    {
+     "who": "ratna",
+     "text": "Keterangan Johan soal rekening ini sudah saya cocokkan. Empat jam. Angkanya jujur semua. Begitu ditanya siapa pemilik rumahnya, dia minta minum, lalu minta pengacara.",
+     "if": {
+      "all": [
+       "johan_bicara"
+      ]
+     }
     },
     {
      "who": "ratna",
@@ -22565,6 +23928,15 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
+     "text": "Surat perintahnya sampai tiga minggu lebih cepat daripada jadwal pemindahan server mereka. Di lorong masih ada troli dengan kardus-kardus kosong, dilipat rapi, belum sempat dipakai.",
+     "if": {
+      "all": [
+       "am_diusut"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
      "text": "Bagas, kini kepala tim siber laboratorium nasional, sudah berlutut di depan rak pertama. \"Perintah hapus otomatis, Pak. Terpicu saat kartu akses kita dipakai. Empat puluh menit. Tapi ini bukan server utama. Ini cermin.\"",
      "if": {
       "all": [
@@ -23035,6 +24407,15 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
+     "text": "Salinannya utuh, nilai hash-nya cocok. Dua ratus perusahaan lain di Cikarang bekerja seperti biasa pagi itu, tanpa tahu siapa yang pernah berdiri di depan rak mereka.",
+     "if": {
+      "all": [
+       "server_aman"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
      "text": "Anggota DPR yang paling keras di rapat dengar pendapat, Rizal Fahmi: utang judi daring empat miliar. Dua hakim tinggi. Seorang pemimpin redaksi. Seorang kepala daerah yang dielu-elukan sebagai reformis. Dan banyak, sangat banyak orang yang namanya tidak pernah kamu sangka."
     },
     {
@@ -23473,7 +24854,7 @@ window.VN_DATA = {
    "tail": [
     {
      "who": "narrator",
-     "text": "Di ujung lorong seorang ajudan Wakil Presiden sedang memilih kopi dari mesin otomat, lama sekali, seperti orang yang belum pernah melihat kopi. Ia tidak menekan tombol apa pun sampai kamu lewat."
+     "text": "Di ujung lorong seorang ajudan Wakil Presiden sedang memilih kopi dari mesin otomat, lama sekali, untuk mesin yang hanya punya tiga tombol. Ia tidak menekan tombol apa pun sampai kamu lewat."
     }
    ],
    "place": "Rumah Sakit Pusat Nasional · Lantai Paviliun",
@@ -23703,6 +25084,15 @@ window.VN_DATA = {
      "text": "Ini hanya selembar kertas, Pak Plt. Kalau besok beliau pulih, kita robek bersama-sama. Saya sendiri yang akan menuangkan tehnya."
     },
     {
+     "who": "hartono",
+     "text": "Yang ini juga boleh Anda catat dua halaman, seperti yang dulu.",
+     "if": {
+      "all": [
+       "wapres_dicatat"
+      ]
+     }
+    },
+    {
      "who": "narrator",
      "text": "Dua puluh tiga menteri melihat ke arah kertas itu. Tidak satu pun melihat ke arahmu."
     }
@@ -23821,6 +25211,15 @@ window.VN_DATA = {
     {
      "who": "kirana",
      "text": "Sebelas tahun aku mengirim surat tanpa nama. (melihat jarinya yang terkena tinta) Rasanya aneh menulis nama sendiri."
+    },
+    {
+     "who": "kirana",
+     "text": "Buku agen kurir itu ada padamu. Aku dengar kamu menambahkan nama kedua belas. (lama memandangi lantai) Yang di jalan tol itu, suratku kembali. Aku mengganti alamatnya, lalu menulis kepada orang berikutnya.",
+     "if": {
+      "all": [
+       "kurir_disita"
+      ]
+     }
     },
     {
      "who": "kirana",
@@ -24079,6 +25478,15 @@ window.VN_DATA = {
      "text": "Mereka bilang saya hampir meninggal dua kali. Sekali karena stroke, sekali karena kantong infus. Ceritakan semuanya. Jangan ada yang disaring."
     },
     {
+     "who": "arifin",
+     "text": "Wahyu, perawat itu. Dari semua perawat di sini, dia yang paling pelan memasang jarum. Itu bagian yang tidak bisa saya mengerti.",
+     "if": {
+      "all": [
+       "perawat_ditangkap"
+      ]
+     }
+    },
+    {
      "who": "narrator",
      "text": "Kamu menceritakan semuanya. Draf keterangan medis. Infus. Nota Kesepahaman. Dan Proyek Cermin di pemilu yang memenangkannya."
     },
@@ -24188,6 +25596,15 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
+     "text": "Protokol membacakan riwayat jabatanmu. Teguran tertulis soal dua jam di Ruang Dingin 7 tidak ikut dibaca. Kamu menyebutnya sendiri di dalam hati, pada urutannya.",
+     "if": {
+      "all": [
+       "kekeliruan_dicatat"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
      "text": "Ibu duduk di baris ketiga, memakai kebaya buatannya sendiri. Kursi di sebelahnya ia tempati dengan tas. \"Ada orangnya,\" katanya kepada setiap petugas yang bertanya. Tidak ada yang datang, dan ia tidak pernah melihat ke arah pintu."
     },
     {
@@ -24201,10 +25618,37 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "Di antara karangan bunga, satu kecil dengan tulisan krayon: \"Selamat Om. Dari Alya. Jantungku sehat.\"",
+     "text": "Di antara karangan bunga, satu kecil dengan spidol ungu: \"Selamat, Om. Jantungku sehat. Alya, kelas lima.\"",
      "if": {
       "all": [
        "alya_aman"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Satu kartu ditulis dengan huruf sambung yang rapi: \"Kata Bawaslu, saya termasuk yang akan dikirimi pesan ancaman. Saya periksa tiap malam. Sampai hari ini tidak ada. Terima kasih. Ratih.\"",
+     "if": {
+      "all": [
+       "gakkumdu_jalan"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Arief Wicaksono datang tanpa ajudan dan duduk di baris paling belakang, dekat pintu. Di sebelahnya duduk anaknya, dengan kemeja batik yang masih ada bekas lipatan tokonya.",
+     "if": {
+      "all": [
+       "arief_diperiksa"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Di baris belakang ada kursi dengan kertas bertuliskan nama Arief Wicaksono. Kursi itu kosong sampai acara selesai. Kamu tidak menanyakannya kepada protokol.",
+     "if": {
+      "all": [
+       "arief_berutang"
       ]
      }
     },
@@ -24412,6 +25856,15 @@ window.VN_DATA = {
      "text": "Paspor diplomatik. Akreditasi diterbitkan tiga hari setelah Wahyu ditangkap, atas permintaan langsung kantor menteri luar negeri Arvena. Negara Arvena sendiri baru saja berdiri di belakang Brenner."
     },
     {
+     "who": "brenner",
+     "text": "Surat pencegahan Bapak sampai di konter ini lebih dulu daripada saya. Cepat sekali. Sayangnya surat itu mencari seorang konsultan.",
+     "if": {
+      "all": [
+       "cegah_diminta"
+      ]
+     }
+    },
+    {
      "who": "narrator",
      "text": "Di antrean di belakang Brenner, lelaki jangkung berjas abu-abu menunduk ke ponselnya. Tobias Rennard. Kunci \"MEJA\" miliknya masih terkunci di ruang barang buktimu, menunggu PIN yang akan terbang malam ini.",
      "if": {
@@ -24507,6 +25960,15 @@ window.VN_DATA = {
      "text": "Sembilan hakim konstitusi duduk di bawah lambang Garuda. Kursi pengunjung penuh. Di meja kuasa hukum Wakil Presiden, Hadi Prasetyo merapikan dasinya, seperti belasan tahun lalu di Pengadilan Negeri Waringin."
     },
     {
+     "who": "narrator",
+     "text": "Di meja kuasa DPR, map-map dari Kejaksaan berderet menurut nomor. Hadi sudah menghitungnya sebelum sidang dibuka, dan kelihatannya jumlahnya tidak ia sukai.",
+     "if": {
+      "all": [
+       "dpr_dilayani"
+      ]
+     }
+    },
+    {
      "who": "hadi",
      "text": "Yang Mulia, Nota Kesepahaman ini diserahkan oleh seorang kepala staf yang sakit hati, kepada Jaksa Agung yang pernah ia bantu selama sebelas tahun. Bagaimana kita tahu ini bukan rekayasa?"
     },
@@ -24528,6 +25990,19 @@ window.VN_DATA = {
      "text": "Kirana Adiwangsa duduk di kursi saksi dengan pengawalan LPSK, wajahnya tenang. \"Saya mengetik draf medis itu sendiri. Saya menyesal. Nota ini asli; saya menyaksikan penandatanganannya.\"",
      "if": {
       "all": [
+       "kirana_saksi"
+      ],
+      "none": [
+       "kirana_tewas"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Di bawah kursinya ada tas kecil. Sejak malam di Bogor itu ia tidak pernah lagi meletakkan tasnya lebih dari satu langkah dari kaki.",
+     "if": {
+      "all": [
+       "rumah_aman_selamat",
        "kirana_saksi"
       ],
       "none": [
@@ -24928,6 +26403,15 @@ window.VN_DATA = {
    "beats": [
     {
      "who": "narrator",
+     "text": "Televisi di ruang kerja menyiarkan sidang Yudha tanpa suara. Hartono masih berkantor di istananya. Kemarin ia mengirim parsel, dan kamu mengembalikannya dengan tanda terima.",
+     "if": {
+      "all": [
+       "penyidikan_lanjut"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
      "text": "Amplop itu bukan bercap merpati. Capnya motif tenun: benang-benang yang saling silang membentuk pohon dengan kanopi lebar."
     },
     {
@@ -25310,6 +26794,33 @@ window.VN_DATA = {
     {
      "who": "arifin",
      "text": "Bagus. Orang yang masih minta pekerjaan biasanya selamat."
+    },
+    {
+     "who": "arifin",
+     "text": "Kantor Anda empat hari tanpa Anda. Saya dengar ada dua keputusan yang malah lebih baik.",
+     "if": {
+      "all": [
+       "cuti_delegasi"
+      ]
+     }
+    },
+    {
+     "who": "you",
+     "text": "Betul, Pak.",
+     "if": {
+      "all": [
+       "cuti_delegasi"
+      ]
+     }
+    },
+    {
+     "who": "arifin",
+     "text": "Kapan Anda cuti lagi?",
+     "if": {
+      "all": [
+       "cuti_delegasi"
+      ]
+     }
     }
    ],
    "place": "Istana Negara · Ruang Rapat Terbatas",
@@ -25571,6 +27082,15 @@ window.VN_DATA = {
     {
      "who": "narrator",
      "text": "Ruang sidang berpanel kayu gelap dan berlangit-langit tinggi. Majelis arbiter baru duduk di bawah lukisan-lukisan tua. Victoria Ashdown berdiri tanpa catatan."
+    },
+    {
+     "who": "narrator",
+     "text": "Kursi Wexley kini ditempati orang yang pernyataan pengungkapannya setebal sebelas halaman. Di halaman sembilan ia melaporkan bahwa iparnya pernah berlibur ke Bali.",
+     "if": {
+      "all": [
+       "arbiter_digugat"
+      ]
+     }
     },
     {
      "who": "ashdown",
@@ -25877,7 +27397,26 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "Di layar sambungan jarak jauh, Victoria Ashdown merapikan kertasnya tanpa tergesa. Kliennya baru saja kehilangan gugatan bernilai miliaran dolar, dan ia melihat jam seperti orang yang acaranya selesai tepat waktu."
+     "text": "Jaksa Pengacara Negara paling muda di tim itu membaca putusannya sambil berdiri, lalu duduk, lalu minta izin keluar untuk menelepon ibunya.",
+     "if": {
+      "all": [
+       "jpn_dibentuk"
+      ]
+     }
+    },
+    {
+     "who": "ratri",
+     "text": "(telepon) Enam ratus dua belas puskesmas. (diam agak lama) Jadi dibangun, Pak. Semuanya.",
+     "if": {
+      "all": [
+       "damai_ditolak",
+       "klaim_ditolak"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Di layar sambungan jarak jauh, Victoria Ashdown merapikan kertasnya tanpa tergesa. Kliennya baru saja kehilangan gugatan bernilai miliaran dolar, dan ia melihat jam, seolah acaranya selesai tepat waktu."
     },
     {
      "who": "narrator",
@@ -25972,6 +27511,15 @@ window.VN_DATA = {
     {
      "who": "narrator",
      "text": "Fajar belum pecah. Lampu kapal riset Aster Grey memantul di permukaan air yang hitam dan tenang. Lambungnya putih bersih, tanpa karat, tanpa jaring, tanpa satu pun goresan dermaga."
+    },
+    {
+     "who": "narrator",
+     "text": "Perintah geraknya memuat dua belas tanda tangan dari dua belas lembaga. Kamu sudah menghitungnya tiga kali sejak lepas pantai, karena setiap kali melihat ke luar kamu mual.",
+     "if": {
+      "all": [
+       "siber_terkoordinasi"
+      ]
+     }
     },
     {
      "who": "rendra",
@@ -26096,6 +27644,15 @@ window.VN_DATA = {
     {
      "who": "kael",
      "text": "Ya. Saya juga selalu memulainya dari situ. Tiga puluh empat tahun, takut ketinggian. Anda mau duduk? Saya punya teh yang layak, dan cerita yang cukup panjang."
+    },
+    {
+     "who": "kael",
+     "text": "Nakhoda saya sudah menyiapkan nota protes tentang tembakan peringatan. Tiga halaman. Lalu Anda tidak menembak. Sekarang ia bingung mau menulis apa.",
+     "if": {
+      "all": [
+       "kapal_diperiksa"
+      ]
+     }
     },
     {
      "who": "narrator",
@@ -26544,7 +28101,7 @@ window.VN_DATA = {
        "flags": [
         "b_dua_tujuan"
        ],
-       "outcome": "Presiden membaca analisismu dua kali. \"Dua negara yang saling mengancam, dibayar dari dompet yang sama. Seperti dua boneka di tangan yang sama.\" Lalu ia menulis satu kata di buku catatannya: \"Siapa?\"",
+       "outcome": "Presiden membaca analisismu sampai tehnya dingin. \"Dua negara yang saling mengancam, dibayar dari dompet yang sama. Seperti dua boneka di tangan yang sama.\" Lalu ia menulis satu kata di buku catatannya: \"Siapa?\"",
        "why": "Analisis yang menghubungkan pola keuangan lintas negara menjadi dasar permintaan kerja sama hukum internasional.",
        "react": [
         {
@@ -26729,6 +28286,15 @@ window.VN_DATA = {
     {
      "who": "narrator",
      "text": "Dua negara yang di televisi saling mengancam, ternyata memakai pengacara yang sama, templat yang sama, dan salah ketik yang sama."
+    },
+    {
+     "who": "narrator",
+     "text": "Di map yang sama ada laporanmu dari Nusa Dua, dengan catatan pensil Presiden di pinggirnya. \"Mereka bersaing menawarkan hal yang sama.\" Sekarang kamu tahu kenapa bisa sama.",
+     "if": {
+      "all": [
+       "tawaran_dicatat"
+      ]
+     }
     }
    ],
    "choices": [
@@ -26787,7 +28353,7 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "Kalian berdua memandangi layar itu. Selama sebelas tahun, seseorang di sebuah pulau berwarna pastel mengetik terlalu cepat, dan tidak ada yang cukup teliti untuk memberitahunya."
+     "text": "Kalian berdua memandangi layar itu. Selama sebelas tahun, seseorang di sebuah pulau berwarna pastel mengetik terlalu cepat, dan belum pernah ada orang yang cukup teliti untuk memberitahunya."
     }
    ],
    "place": "Gedung Bundar · Ruang Tim Kanopi",
@@ -26819,6 +28385,15 @@ window.VN_DATA = {
     {
      "who": "delaine",
      "text": "Kami bangsa yang tidak terburu-buru, Bapak. Lihat jam menara kami. Sejak merdeka ia tertinggal empat menit, dan tidak ada yang mengeluh."
+    },
+    {
+     "who": "delaine",
+     "text": "Laporan Anda yang dua ratus halaman itu sudah saya baca. Di pantai. Istri saya mengira novel. (merapikan mansetnya) Ia bertanya siapa pelakunya.",
+     "if": {
+      "all": [
+       "pola_tersusun"
+      ]
+     }
     },
     {
      "who": "delaine",
@@ -27332,6 +28907,15 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
+     "text": "Sebelas hari. Di negeri yang jam menaranya tertinggal dan tidak ada yang mengeluh, rupanya ada juga yang bisa buru-buru.",
+     "if": {
+      "all": [
+       "t114_dilacak"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
      "text": "Kamu mengenali kacamata itu sebelum mengenali wajahnya."
     },
     {
@@ -27463,6 +29047,15 @@ window.VN_DATA = {
     {
      "who": "maya",
      "text": "Mereka bicara, Pak. Tiap tiga bulan. Di sini ada tanda terima kateringnya."
+    },
+    {
+     "who": "narrator",
+     "text": "Di dasar kotak ada satu map berlabel T-114. Isinya kosong. Orangnya lebih dulu membaca berita.",
+     "if": {
+      "all": [
+       "t114_kabur"
+      ]
+     }
     },
     {
      "who": "narrator",
@@ -27640,7 +29233,7 @@ window.VN_DATA = {
         },
         {
          "who": "narrator",
-         "text": "Kamu duduk kembali. Dari jauh, Varga mengangguk seperti orang yang menerima tanda tangan."
+         "text": "Kamu duduk kembali. Dari jauh, Varga mengangguk, seolah baru saja menerima tanda tanganmu."
         }
        ]
       },
@@ -27821,6 +29414,15 @@ window.VN_DATA = {
      "if": {
       "all": [
        "b_folder_dewan"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Catatan rantai penguasaannya sudah sembilan belas baris. Baris pertama ditulis di atas meja basah di palka, dan tidak ada satu baris pun yang kosong. Pengacara Kael sudah tiga kali memeriksanya.",
+     "if": {
+      "all": [
+       "sita_kapal_sah"
       ]
      }
     },
@@ -28023,6 +29625,15 @@ window.VN_DATA = {
     {
      "who": "narrator",
      "text": "Vila itu berdinding batu tua dan berjendela ke danau yang abu-abu. Varga menuang anggur untuk dirinya dan teh untukmu. Ia tahu kamu tidak minum."
+    },
+    {
+     "who": "varga",
+     "text": "Sejak pertanyaan Anda di forum, tiga negara kecil ikut bertanya dari mana data kami. Saya membalas semuanya dengan tangan. Melelahkan sekali, ditanyai orang yang sopan.",
+     "if": {
+      "all": [
+       "forum_tegas"
+      ]
+     }
     },
     {
      "who": "varga",
@@ -28757,6 +30368,15 @@ window.VN_DATA = {
      "text": "DNA dari makam cocok dengan putri Sumarni yang kini kuliah keperawatan di Bandar Karya. Sembilan tahun ia mengira ibunya meninggalkannya."
     },
     {
+     "who": "narrator",
+     "text": "Adik Endah menandatangani satu surat lagi: nisan itu boleh memakai nama yang benar. Lalu ia bertanya apakah ia masih boleh menyapunya. Sembilan tahun ia yang menyapu.",
+     "if": {
+      "all": [
+       "ekshumasi_sah"
+      ]
+     }
+    },
+    {
      "who": "maya",
      "text": "Kiriman uangnya dari rekening Meridian Trust, Pak. Mereka membayar keluarganya supaya tidak mencari."
     },
@@ -28954,6 +30574,15 @@ window.VN_DATA = {
     {
      "who": "narrator",
      "text": "Papan di ruang tanpa jendela kini berisi dua puluh tahun hidupmu. Pasar Kembang. Tas sekolah Bagas. Arisan. Stempel desa. Gudang yang terbakar. Sungai merah. Debitur hantu. Bom Simpang Lima. Gedung Bundar. Merpati. Kursi kosong. Kabel. Tujuh kursi. Dan satu foto paspor buram."
+    },
+    {
+     "who": "narrator",
+     "text": "Di sebelah foto itu ada nomor perkara Simpang Lima yang baru. Di bawah kata \"Terduga\" tertulis dua nama untuk satu orang, dan kamu yang menulis keduanya.",
+     "if": {
+      "all": [
+       "elena_dilacak"
+      ]
+     }
     },
     {
      "who": "narrator",
@@ -29212,7 +30841,7 @@ window.VN_DATA = {
        "flags": [
         "pk_dijanjikan"
        ],
-       "outcome": "Ibu mengucapkan \"ahli waris\" dua kali, seperti mencoba ukurannya. \"Buktinya apa?\" Buku timbang itu sudah musnah bersama arsip gudang. Yang tersisa hanya ingatan satu orang, dan orang itu menurut catatan negara dikubur di Bandar Karya.",
+       "outcome": "Ibu mengucapkan \"ahli waris\" pelan, lalu sekali lagi, seperti mencoba ukurannya. \"Buktinya apa?\" Buku timbang itu sudah musnah bersama arsip gudang. Yang tersisa hanya ingatan satu orang, dan orang itu menurut catatan negara dikubur di Bandar Karya.",
        "why": "Peninjauan kembali adalah hak terpidana atau ahli warisnya (Pasal 318 KUHAP, UU 20/2025), antara lain bila ada keadaan baru yang, seandainya diketahui waktu sidang, akan menghasilkan putusan lain.",
        "react": [
         {
@@ -29634,7 +31263,7 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "Rizal berteriak bahwa ia anggota Komisi Hukum. Ia mengulanginya dua kali, yang kedua lebih pelan, sambil memunguti uang yang bukan lagi miliknya."
+     "text": "Rizal berteriak bahwa ia anggota Komisi Hukum. Ia mengulanginya, kali ini lebih pelan, sambil memunguti uang yang bukan lagi miliknya."
     },
     {
      "who": "brenner",
@@ -29720,6 +31349,15 @@ window.VN_DATA = {
     {
      "who": "narrator",
      "text": "Indeks itu tersebar ke seluruh dunia dalam satu jam. Presiden Arifin Dirgantara: 23 dari 100. Merah. \"Pola transaksi berisiko: kampanye yang memanfaatkan data ilegal.\""
+    },
+    {
+     "who": "narrator",
+     "text": "Rizal Fahmi, yang bulan lalu tertangkap dengan koper terbuka: 71 dari 100. Hijau muda.",
+     "if": {
+      "all": [
+       "rizal_ditangkap"
+      ]
+     }
     },
     {
      "who": "narrator",
@@ -30378,6 +32016,24 @@ window.VN_DATA = {
     },
     {
      "who": "arifin",
+     "text": "Saya berjanji tidak akan menelepon Anda soal ini. Tiga kali saya angkat teleponnya, tiga kali saya letakkan lagi. Itu boleh dicatat.",
+     "if": {
+      "all": [
+       "istana_diselidiki"
+      ]
+     }
+    },
+    {
+     "who": "arifin",
+     "text": "Dan saya sudah membaca catatan Anda tentang pintu samping. Bu Utami yang menyerahkannya, bersama surat pengunduran diri. Catatan Anda saya simpan. Suratnya saya kembalikan; ada salah ketik, dan saya butuh dia.",
+     "if": {
+      "all": [
+       "pintu_samping_dicatat"
+      ]
+     }
+    },
+    {
+     "who": "arifin",
      "text": "Saya menandatangani laporan dana kampanye, termasuk baris \"jasa survei dan analisis\". Saya tidak membaca rinciannya. Itu kesalahan saya. Apakah itu kejahatan, Bapak yang menentukan, bukan saya, dan bukan mesin di Jenewa."
     },
     {
@@ -30397,7 +32053,7 @@ window.VN_DATA = {
        "flags": [
         "presiden_diperiksa"
        ],
-       "outcome": "Pemeriksaan berlangsung lima jam. Presiden membaca ulang berita acaranya dua kali, mengoreksi satu ejaan, lalu menandatanganinya dengan pensil sebelum diminta memakai pulpen.",
+       "outcome": "Pemeriksaan berlangsung lima jam. Presiden membaca ulang berita acaranya dari halaman pertama, mengoreksi satu ejaan, lalu menandatanganinya dengan pensil sebelum diminta memakai pulpen.",
        "why": "Pemeriksaan saksi, siapa pun dia, mengikuti hukum acara yang sama. Isi keterangan saksi tidak diumumkan agar tidak mengganggu penyidikan.",
        "react": [
         {
@@ -30898,8 +32554,26 @@ window.VN_DATA = {
      }
     },
     {
+     "who": "narrator",
+     "text": "Bondan ditahan di rutan cabang. Setiap pagi istrinya mengantar lemper, dan setiap pagi petugas mencatatnya di buku titipan: makanan, enam, bungkus daun.",
+     "if": {
+      "all": [
+       "bondan_tersangka"
+      ]
+     }
+    },
+    {
      "who": "nadia",
      "text": "Pertanyaan saya sederhana, Pak Jaksa Agung. Kenapa kami harus percaya kejaksaan, bukan LUMEN?"
+    },
+    {
+     "who": "nadia",
+     "text": "Bapak sendiri sempat menundanya. Saya yang menulis beritanya, di halaman satu.",
+     "if": {
+      "all": [
+       "istana_ditunda"
+      ]
+     }
     },
     {
      "who": "narrator",
@@ -31018,6 +32692,15 @@ window.VN_DATA = {
     },
     {
      "who": "penenun",
+     "text": "Di Waringin kemarin kamu menolakku sebelum aku selesai bicara. Dulu aku yang mengajarimu menunggu orang selesai. (menggeser agendanya supaya ada tempat) Duduklah. Kali ini aku yang menunggu.",
+     "if": {
+      "all": [
+       "guru_ditolak"
+      ]
+     }
+    },
+    {
+     "who": "penenun",
      "text": "Besok semuanya selesai, {nama}. Atau dimulai. Aku hanya ingin melihatmu sekali lagi, sebelum dunia berubah."
     },
     {
@@ -31092,7 +32775,7 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "Endah membaca berkas itu tiga kali. Pada kali ketiga, kertasnya bergetar. \"Mereka bilang perempuan itu diambil dari kamar jenazah. Varga bersumpah padaku, ia sudah meninggal sebelum diletakkan di sana.\" Ia menangis tanpa suara, seperti orang yang sudah lupa caranya.",
+     "text": "Endah membaca berkas itu tiga kali. Pada kali ketiga, kertasnya bergetar. \"Mereka bilang perempuan itu diambil dari kamar jenazah. Varga bersumpah padaku, ia sudah meninggal sebelum diletakkan di sana.\" Ia menangis tanpa suara, seolah sudah lupa caranya.",
      "if": {
       "all": [
        "b_ponsel_lokasi"
@@ -31308,6 +32991,15 @@ window.VN_DATA = {
      "if": {
       "none": [
        "endah_berbalik"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Di meja komisi persiapan ada satu papan nama yang menghadap kursi kosong. Petugas protokol bertanya ke kiri dan ke kanan apakah papan itu perlu dibalik. Semua orang mendadak sibuk membaca.",
+     "if": {
+      "all": [
+       "endah_pergi"
       ]
      }
     }
@@ -31620,6 +33312,15 @@ window.VN_DATA = {
     },
     {
      "who": "varga",
+     "text": "Penasihat hukum saya dua bulan mencari celah di rekaman itu, Bapak. Saksinya lengkap, jamnya lengkap. Jumat lalu ia mengundurkan diri dan mengirimi saya tagihannya.",
+     "if": {
+      "all": [
+       "kunci_sah"
+      ]
+     }
+    },
+    {
+     "who": "varga",
      "text": "Kami tidak ingin menguasai dunia, Bapak. Kami ingin menyelamatkannya dari dirinya sendiri. Anda sudah melihatnya: dua puluh tahun, dari timbangan pasar sampai istana. Manusia tidak bisa dipercaya mengoreksi dirinya sendiri."
     },
     {
@@ -31659,7 +33360,7 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "Varga merapikan lembaran itu kembali. Untuk sekejap ia tampak seperti orang yang menekan bel dan tidak mendengar bunyi apa-apa.",
+     "text": "Varga merapikan lembaran itu kembali. Untuk sekejap ia tampak seperti tamu yang menekan bel dan tidak mendengar bunyi apa-apa.",
      "if": {
       "all": [
        "konflik_dilaporkan"
@@ -31834,7 +33535,7 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "Di meja setiap delegasi ada satu halaman yang sama, dengan nomor bukti K-2. \"Jual murah, lalu nilai pembelinya.\" Beberapa delegasi membacanya dua kali, lalu menoleh ke layar tempat skor negaranya sendiri pernah ditampilkan.",
+     "text": "Di meja setiap delegasi ada satu halaman yang sama, dengan nomor bukti K-2. \"Jual murah, lalu nilai pembelinya.\" Beberapa delegasi membacanya, membaliknya, membacanya lagi, lalu menoleh ke layar tempat skor negaranya sendiri pernah ditampilkan.",
      "if": {
       "all": [
        "b_dokumen_niat"
@@ -31995,7 +33696,7 @@ window.VN_DATA = {
        "flags": [
         "kedaulatan_sendiri"
        ],
-       "outcome": "Presiden membaca rekomendasimu lama sekali, lalu menyampaikannya dengan wajah yang tidak bisa kamu baca. Indonesia keluar dari ruang pleno sebelum pemungutan suara, dan dari banyak ruangan lain sesudahnya.",
+       "outcome": "Presiden membaca rekomendasimu sampai pensilnya berhenti bergerak, lalu menyampaikannya dengan wajah yang tidak bisa kamu baca. Indonesia keluar dari ruang pleno sebelum pemungutan suara, dan dari banyak ruangan lain sesudahnya.",
        "why": "Kedaulatan tidak berarti menutup diri. Korupsi lintas negara hanya dapat dihadapi dengan kerja sama lintas negara.",
        "react": [
         {
@@ -32240,6 +33941,15 @@ window.VN_DATA = {
      "text": "Pemohon: Sulastri, ahli waris almarhum Karsono. Ia memakai kebaya hitam yang biasanya dipinjam tetangga. Di pangkuannya ada map plastik, dan di dalamnya formulir yang seluruhnya ditulis dengan huruf besar."
     },
     {
+     "who": "ibu",
+     "text": "(membaca papan jadwal di dinding, bibirnya bergerak) Ahli waris. Betul tulisannya.",
+     "if": {
+      "all": [
+       "pk_dijanjikan"
+      ]
+     }
+    },
+    {
      "who": "narrator",
      "text": "Advokatnya Fikri Ramadhan. Ia menolak dibayar. Ibu menolak ditolak. Jalan tengahnya kemeja putih yang sekarang ia pakai, pas sekali di bahu, tanpa pernah diukur.",
      "if": {
@@ -32267,6 +33977,15 @@ window.VN_DATA = {
      "if": {
       "all": [
        "penenun_baru"
+      ]
+     }
+    },
+    {
+     "who": "narrator",
+     "text": "Semalam kamu ingin sekali tahu seperti apa ketiga hakim itu. Kuncinya sudah tidak ada padamu. Jadi kamu menyetrika kemeja yang sudah licin, dan menunggu pagi.",
+     "if": {
+      "all": [
+       "kunci_diserahkan"
       ]
      }
     }
@@ -32403,7 +34122,7 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "\"Boleh, Bu.\" Ibu mengangguk, seperti orang yang diberi tahu bahwa kainnya belum datang.",
+     "text": "\"Boleh, Bu.\" Ibu mengangguk, seolah baru diberi tahu bahwa kainnya belum datang.",
      "if": {
       "none": [
        "endah_berbalik"
@@ -32482,6 +34201,15 @@ window.VN_DATA = {
      "text": "Seorang jaksa yang baru lulus diklat sedang mewawancarai pedagang tentang timbangan. Ia memegang berkas perkara kecil dengan dua tangan, seperti memegang sesuatu yang bisa pecah. Ia tidak mengenalimu tanpa seragam."
     },
     {
+     "who": "narrator",
+     "text": "Jaksa dari Rengasgede itu pernah mengirimimu kartu pos dari tempat tugasnya yang baru. Isinya dua kalimat. Satu kata dicoret, dengan paraf di sebelahnya.",
+     "if": {
+      "all": [
+       "pk_bersih"
+      ]
+     }
+    },
+    {
      "who": "ibu",
      "text": "(telepon) Lagi di pasar? Belikan cabai setengah kilo. Lihat timbangannya."
     },
@@ -32491,7 +34219,7 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "Setengah kilo betul setengah kilo. Kamu memeriksanya dua kali, dan penjualnya membiarkanmu, seperti orang yang sudah biasa diperiksa."
+     "text": "Setengah kilo betul setengah kilo. Kamu memeriksanya dua kali, dan penjualnya membiarkanmu. Ia sudah biasa diperiksa."
     }
    ],
    "choices": [
@@ -32582,15 +34310,63 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Bertahun-tahun kemudian, seorang peserta diklat jaksa membaca putusan itu sebagai contoh bagaimana fungsi penyaringan perkara bisa gagal."
+     "text": "Bu Mirah keluar pada hari Kamis. Kamu tahu tanggalnya karena namamu ada di surat pelaksanaan putusannya. Sabtu pagi kamu pergi ke Pasar Kembang, dengan alasan membeli cabai.",
+     "place": "Pasar Kembang · Blok C",
+     "time": "Empat bulan kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Lapaknya sudah ditempati orang lain. Ia duduk di emperan, di atas karung, menjual daun pisang.",
+     "place": "Pasar Kembang · Blok C",
+     "time": "Empat bulan kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Bu Mirah. Tidak jualan cabai lagi?",
+     "place": "Pasar Kembang · Blok C",
+     "time": "Empat bulan kemudian"
     },
     {
      "who": "mirah",
-     "text": "Saya sudah memaafkan. Tapi Blok C masih memanggil saya maling."
+     "text": "Kalau saya pegang cabai, orang lihat tangan saya, Nak Jaksa. (merapikan ikatan daunnya) Daun pisang tidak ada yang menuduh. Tidak usah ditimbang, lagi.",
+     "place": "Pasar Kembang · Blok C",
+     "time": "Empat bulan kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu membeli dua ikat. Ia menghitung kembaliannya, lalu menyuruhmu menghitungnya juga, supaya ada saksinya. Dari tengah blok terdengar timbangan Darto diketuk. Delapan ratus gram, lalu satu kilo.",
+     "place": "Pasar Kembang · Blok C",
+     "time": "Empat bulan kemudian"
     },
     {
      "who": "endah",
-     "text": "Jaksa yang hanya meneruskan berkas bukan penuntut umum. Ia stempel. Dan stempel bisa dipegang siapa saja."
+     "text": "Pengadilan mengabulkan tuntutanmu. Kejati memberi kita nilai tuntas. Namamu disebut di laporan bulanan. (menyodorkan selembar kertas) Ini hasil tera timbangan Darto. Datang sendiri, dua minggu sesudah putusan.",
+     "place": "Kejari Waringin · Ruang Kajari",
+     "time": "Sore itu"
+    },
+    {
+     "who": "you",
+     "text": "Saya tidak pernah memintanya, Bu.",
+     "place": "Kejari Waringin · Ruang Kajari",
+     "time": "Sore itu"
+    },
+    {
+     "who": "endah",
+     "text": "Tidak ada yang memintanya. Itu yang tertulis di kolom keterangan.",
+     "place": "Kejari Waringin · Ruang Kajari",
+     "time": "Sore itu"
+    },
+    {
+     "who": "narrator",
+     "text": "Ia tidak memarahimu. Ia hanya memandang kertas itu terlalu lama, dengan muka yang kamu kira kecewa kepadamu. Bertahun-tahun kemudian baru terpikir olehmu bahwa muka itu tidak sedang melihatmu.",
+     "place": "Kejari Waringin · Ruang Kajari",
+     "time": "Sore itu"
+    },
+    {
+     "who": "narrator",
+     "text": "Berkasmu sejak itu selalu selesai tepat waktu. Di Badan Pendidikan dan Pelatihan Kejaksaan, putusan Bu Mirah dipakai sebagai contoh soal, dengan nama penuntut umumnya ditutup tinta hitam. Setiap angkatan selalu ada satu peserta yang mengangkat tangan dan bertanya siapa.",
+     "place": "Kejari Waringin · Ruang Kajari",
+     "time": "Sore itu"
     }
    ],
    "saga": 1
@@ -32604,15 +34380,73 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Pemeriksaan berlangsung singkat. Kariermu sebagai jaksa berakhir sebelum kamu sempat memegang perkara kedua yang berarti."
+     "text": "Pemeriksanya memutar rekaman itu tanpa suara. Sebelas detik. Satpam yang baru masuk jaga, laci pos yang ditarik, dan kamu, yang menoleh ke kanan dan ke kiri dulu.",
+     "place": "Kejari Waringin · Ruang Pemeriksaan",
+     "time": "Tiga bulan kemudian",
+     "wear": "you-sipil"
+    },
+    {
+     "who": "you",
+     "text": "Perkaranya sudah selesai waktu itu. Tidak ada yang saya jual.",
+     "place": "Kejari Waringin · Ruang Pemeriksaan",
+     "time": "Tiga bulan kemudian",
+     "wear": "you-sipil"
+    },
+    {
+     "who": "narrator",
+     "text": "\"Kami tidak menanyakan harganya,\" kata pemeriksa itu. \"Kami menanyakan kenapa Saudara menoleh.\"",
+     "place": "Kejari Waringin · Ruang Pemeriksaan",
+     "time": "Tiga bulan kemudian",
+     "wear": "you-sipil"
     },
     {
      "who": "dimas",
-     "text": "Satu amplop. Cuma satu. Itu yang selalu mereka bilang."
+     "text": "(memegangkan kardus, tidak tahu harus memandang ke mana) Kamu bisa bilang kepada saya. Ibumu sakit? Kamu punya utang?",
+     "place": "Kejari Waringin · Ruang Jaksa",
+     "time": "Hari terakhir",
+     "wear": "you-sipil"
+    },
+    {
+     "who": "you",
+     "text": "Tidak ada apa-apa, Dim.",
+     "place": "Kejari Waringin · Ruang Jaksa",
+     "time": "Hari terakhir",
+     "wear": "you-sipil"
+    },
+    {
+     "who": "dimas",
+     "text": "Itu yang tidak bisa saya jelaskan ke orang-orang.",
+     "place": "Kejari Waringin · Ruang Jaksa",
+     "time": "Hari terakhir",
+     "wear": "you-sipil"
+    },
+    {
+     "who": "narrator",
+     "text": "Isi mejamu muat di satu kardus: dua pulpen, KUHAP yang baru separuh kamu garis bawahi, dan sampul map dengan kalimat Ibu tentang dua belas kilo.",
+     "place": "Kejari Waringin · Ruang Jaksa",
+     "time": "Hari terakhir",
+     "wear": "you-sipil"
     },
     {
      "who": "endah",
-     "text": "Saya menulis namamu di agenda pada hari pertama. Sekarang saya harus mencoretnya."
+     "text": "Saya menulis namamu di agenda ini pada hari pertama. (membalik ke halaman itu, mengambil pulpen, lalu menutupnya lagi) Besok saja. Hari ini saya belum sanggup mencoretnya.",
+     "place": "Kejari Waringin · Ruang Jaksa",
+     "time": "Hari terakhir",
+     "wear": "you-sipil"
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu tidak menelepon malam itu, karena kamu sudah duduk di sebelah teleponnya. Ibu menggantung seragam cokelatmu di balik pintu, di dalam sarung bantal, supaya tidak kusut.",
+     "place": "Rumah Ibu · Rengasgede",
+     "time": "Minggu, pukul delapan malam",
+     "wear": "you-sipil"
+    },
+    {
+     "who": "ibu",
+     "text": "Bukan untuk dipakai. Supaya Ibu ingat jahitannya di mana.",
+     "place": "Rumah Ibu · Rengasgede",
+     "time": "Minggu, pukul delapan malam",
+     "wear": "you-sipil"
     }
    ],
    "saga": 1
@@ -32625,16 +34459,58 @@ window.VN_DATA = {
    "desc": "Kamu membiarkan Bagas dibawa pamannya demi mengungkap jaringan. Bagas selamat, tetapi tidak akan pernah sama lagi.",
    "epilogue": [
     {
-     "who": "pk",
-     "text": "Anak itu sekarang takut pada siapa pun yang berseragam. Kemarin ia juga takut pada saya."
+     "who": "narrator",
+     "text": "Laras datang dengan sandal yang berbeda sebelah. Ia tidak berteriak. Ia berdiri di depanmu dan mengatur napas, karena kalimatnya sudah ia susun sepanjang jalan dan tidak boleh salah satu kata pun.",
+     "place": "RSUD Waringin · Lorong",
+     "time": "Malam itu · 23.40"
     },
     {
      "who": "laras",
-     "text": "Saya menelepon polisi untuk menyelamatkan adik saya. Kalian menjadikannya umpan."
+     "text": "Saya yang menelepon Bapak. Saya bilang, tolong adik saya. Bapak bilang, serahkan kepada kami.",
+     "place": "RSUD Waringin · Lorong",
+     "time": "Malam itu · 23.40"
+    },
+    {
+     "who": "you",
+     "text": "Kami membuntuti motornya. Saya kira…",
+     "place": "RSUD Waringin · Lorong",
+     "time": "Malam itu · 23.40"
+    },
+    {
+     "who": "laras",
+     "text": "Dia melihat Bapak, kan? Sebelum naik. Dia cerita di ambulans. Dia melihat Bapak, dan Bapak tidak bergerak.",
+     "place": "RSUD Waringin · Lorong",
+     "time": "Malam itu · 23.40"
     },
     {
      "who": "narrator",
-     "text": "Pemeriksaan etik menyimpulkan kamu mengabaikan kewajiban melindungi anak. Kamu tidak lagi menangani perkara pidana."
+     "text": "Di balik kaca, Bagas berbaring menghadap dinding. Setiap kali ada sepatu lewat, bahunya naik.",
+     "place": "RSUD Waringin · Lorong",
+     "time": "Malam itu · 23.40"
+    },
+    {
+     "who": "pk",
+     "text": "Tadi dia meminta saya melepas jaket dinas. Katanya semua yang ada lambangnya tolong ditaruh di luar. (jaket itu terlipat di lengannya) Sebelas tahun saya mendampingi anak. Baru kali ini saya yang disuruh keluar.",
+     "place": "RSUD Waringin · Lorong",
+     "time": "Malam itu · 23.40"
+    },
+    {
+     "who": "yoga",
+     "text": "Gudang pamannya kosong. Sudah kosong dari sore. Kita tidak dapat apa-apa, Pak.",
+     "place": "RSUD Waringin · Lorong",
+     "time": "Malam itu · 23.40"
+    },
+    {
+     "who": "endah",
+     "text": "Keputusan etiknya sudah turun. Kamu tidak dipecat. Kamu hanya tidak boleh lagi memegang perkara orang. (diam sebentar) Kalau kamu bertanya kepada saya, itu lebih berat.",
+     "place": "Kejari Waringin · Ruang Kajari",
+     "time": "Dua bulan kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Bagas pindah sekolah sebelum ujian. Surat dari sekolahnya yang lama masih datang ke mejamu, karena di kolom \"orang dewasa yang bisa dihubungi\" dulu ia menulis namamu.",
+     "place": "Kejari Waringin · Ruang Kajari",
+     "time": "Dua bulan kemudian"
     }
    ],
    "saga": 1
@@ -32648,15 +34524,51 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Kamu selamat setelah tiga bulan di rumah sakit, tetapi kaki kananmu tidak pernah pulih sepenuhnya. Kobra baru tertangkap setahun kemudian."
+     "text": "Yang menemukanmu petani sawit, pukul lima pagi. Ia mengira kamu karung pupuk yang jatuh dari truk. Ia menceritakannya sambil meminta maaf.",
+     "place": "RSUD Waringin · Ruang Rawat Inap",
+     "time": "Tiga minggu kemudian"
     },
     {
      "who": "dimas",
-     "text": "Saya menunggu di Polres dengan surat perintah empat puluh menit kemudian. Empat puluh menit. Itu saja yang kamu perlu tunggu."
+     "text": "Surat perintahnya terbit pukul dua belas lewat dua puluh. Empat puluh menit sesudah kamu belok. Saya di Polres, memegang kertasnya, sama delapan orang bersenjata yang mencari kunci mobil.",
+     "place": "RSUD Waringin · Ruang Rawat Inap",
+     "time": "Tiga minggu kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Kobra?",
+     "place": "RSUD Waringin · Ruang Rawat Inap",
+     "time": "Tiga minggu kemudian"
+    },
+    {
+     "who": "dimas",
+     "text": "Hilang. (menunjuk gipsmu dengan dagu) Dia meninggalkan kamu sebagai kuitansi.",
+     "place": "RSUD Waringin · Ruang Rawat Inap",
+     "time": "Tiga minggu kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Pintu didorong dengan siku. Ibu masuk membawa termos dan bantal dari rumah. Ia tidak berkata apa-apa. Ia melihat kakimu, lama, dari pangkal sampai ke ujung, seperti melihat kain yang salah potong.",
+     "place": "RSUD Waringin · Ruang Rawat Inap",
+     "time": "Tiga minggu kemudian"
+    },
+    {
+     "who": "ibu",
+     "text": "Yang kanan nanti pendek sedikit. Ibu sudah tanya dokternya. Semua celanamu Ibu bongkar, ya.",
+     "place": "RSUD Waringin · Ruang Rawat Inap",
+     "time": "Tiga minggu kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Kobra tertangkap di provinsi lain, karena menunggak kontrakan. Kamu membaca beritanya di meja administrasi, dengan tongkat bersandar di laci.",
+     "place": "Kejari Waringin · Ruang Kajari",
+     "time": "Delapan bulan kemudian"
     },
     {
      "who": "endah",
-     "text": "Keberanian itu modal. Tapi lembaga ada justru agar kita tidak harus berani sendirian."
+     "text": "Malam itu saya menelepon ibumu. Pukul tiga pagi. Beliau mengangkat pada dering pertama dan bertanya, \"Anak saya sudah makan?\" (merapikan letak agendanya) Saya tidak punya jawabannya, {nama}. Jangan pernah lagi menyuruh saya menelepon begitu.",
+     "place": "Kejari Waringin · Ruang Kajari",
+     "time": "Delapan bulan kemudian"
     }
    ],
    "saga": 1
@@ -32670,15 +34582,57 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Kamu dipindahkan ke kota besar. Setiap kali perkara tertentu sampai ke mejamu, ponselmu berdering lebih dulu."
+     "text": "Mejamu sekarang menghadap jendela, dan jendelanya menghadap ibu kota. Kamu mendapatkannya dalam empat bulan. Orang lain di ruangan itu menunggu sembilan tahun. Mereka sangat sopan kepadamu.",
+     "place": "Kejaksaan Agung · Ruang Tata Usaha",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Setiap kali berkas tertentu masuk, ponselmu berdering lebih dulu. Lama-lama kamu hafal urutannya: telepon, lalu berkas, lalu parsel.",
+     "place": "Kejaksaan Agung · Ruang Tata Usaha",
+     "time": "Satu tahun kemudian"
     },
     {
      "who": "wibisono",
-     "text": "Saya sudah bilang, kita bisa saling membantu. Anda membantu dengan cara tidak membaca terlalu teliti."
+     "text": "(telepon) Yang map hijau, Nak. Tidak usah ditolak. Cukup dibaca pelan-pelan. Sampai tahun depan, misalnya.",
+     "place": "Kejaksaan Agung · Ruang Tata Usaha",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Ini perkara apa sebenarnya, Pak?",
+     "place": "Kejaksaan Agung · Ruang Tata Usaha",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "wibisono",
+     "text": "Lho. Dulu di Hotel Nusa Anda juga tidak bertanya. Saya kira itu kelebihan Anda.",
+     "place": "Kejaksaan Agung · Ruang Tata Usaha",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "ibu",
+     "text": "Mobilnya baru?",
+     "place": "Rumah Ibu · Rengasgede",
+     "time": "Lebaran"
+    },
+    {
+     "who": "you",
+     "text": "Pinjaman kantor, Bu.",
+     "place": "Rumah Ibu · Rengasgede",
+     "time": "Lebaran"
+    },
+    {
+     "who": "narrator",
+     "text": "Ibu memegang lengan jasmu, membalik kelimnya, dan membaca mereknya. Lalu ia melepaskannya pelan-pelan dan pergi ke dapur. Malam itu, waktu kamu tidur, tidak ada yang membetulkan apa pun di jas itu.",
+     "place": "Rumah Ibu · Rengasgede",
+     "time": "Lebaran"
     },
     {
      "who": "merpati",
-     "text": "\"Satu lagi yang memilih stempel. Aku akan mencari jaksa lain.\""
+     "text": "\"Aku mengirimkan surat kepadamu karena kupikir kamu membaca. Ternyata kamu bisa dibeli dengan kamar yang ada jendelanya. Simpan saja surat ini. Tidak akan ada yang kedua.\"",
+     "place": "Kejaksaan Agung · Ruang Tata Usaha",
+     "time": "Senin berikutnya"
     }
    ],
    "saga": 1
@@ -32692,15 +34646,62 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Kamu memilih tinggal di Waringin. Kejari Waringin menjadi kantor kecil dengan tingkat kepercayaan publik tertinggi di provinsi."
+     "text": "SK pindah itu kamu kembalikan dengan satu halaman alasan. Orang Kejati mengira kamu sedang menawar. Tidak ada yang percaya kamu hanya ingin tinggal.",
+     "place": "Kejari Waringin · Ruang Jaksa",
+     "time": "Dua tahun kemudian"
+    },
+    {
+     "who": "yoga",
+     "text": "Ada laporan pagi ini. Hilang timbangan. Bukan dicongkel, Pak. Hilang. (menahan senyum) Pedagangnya mengejar sendiri, terus malingnya dibawa ke sini, sudah disuguhi pisang goreng.",
+     "place": "Kejari Waringin · Ruang Jaksa",
+     "time": "Dua tahun kemudian"
+    },
+    {
+     "who": "laras",
+     "text": "(di ambang pintu, membawa map) Pak, bab empat saya ditolak lagi. Kata dosennya, tidak mungkin ada jaksa yang mengembalikan berkas tujuh kali.",
+     "place": "Kejari Waringin · Ruang Jaksa",
+     "time": "Dua tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Bawa berkasnya. Yang ketujuh paling tipis.",
+     "place": "Kejari Waringin · Ruang Jaksa",
+     "time": "Dua tahun kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Di dinding ruanganmu ada peta yang dulu hanya coretan. Darto, Kobra, arisan, stempel desa. Di tengahnya satu nama yang membuatkan akta untuk semuanya. Kamu tidak lagi menyebutnya kebetulan.",
+     "place": "Kejari Waringin · Ruang Jaksa",
+     "time": "Dua tahun kemudian"
+    },
+    {
+     "who": "bagas",
+     "text": "Komputer kantornya sudah saya pasangi kata sandi baru. Yang lama \"waringin123\", Pak. Saya sampai tidak tega menulisnya di laporan.",
+     "if": {
+      "all": [
+       "bagas_pulih"
+      ]
+     },
+     "place": "Kejari Waringin · Ruang Jaksa",
+     "time": "Dua tahun kemudian"
     },
     {
      "who": "endah",
-     "text": "Dari Kejati, saya membaca laporan tahunanmu. Saya menggarisbawahi namamu dua kali."
+     "text": "(surat, dari Kejati) Laporan tahunanmu saya baca. Tidak ada satu pun perkara yang masuk koran, dan saya menggarisbawahi namamu dua kali. Salam untuk ibumu.",
+     "place": "Kejari Waringin · Ruang Jaksa",
+     "time": "Dua tahun kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Di dalam amplop yang sama, terselip amplop yang lebih kecil. Lilinnya biru tua. Endah tidak mungkin memasukkannya, dan kamu yakin segelnya tadi utuh.",
+     "place": "Kejari Waringin · Ruang Jaksa",
+     "time": "Dua tahun kemudian"
     },
     {
      "who": "merpati",
-     "text": "\"Kamu membaca. Itu sudah lebih dari kebanyakan. Mungkin suatu hari kamu akan mencari tahu siapa aku.\""
+     "text": "\"Jadi kamu memilih tinggal di akar. Baik. Akar yang dijaga orang jujur membuat pohonnya gelisah. Suatu hari seseorang akan datang menanyakan petamu. Jangan kasih yang asli.\"",
+     "place": "Kejari Waringin · Ruang Jaksa",
+     "time": "Dua tahun kemudian"
     }
    ],
    "saga": 1,
@@ -32736,15 +34737,61 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Kamu tetap di Waringin bertahun-tahun. Perkara datang dan pergi, dan sebagian besar selesai dengan adil."
+     "text": "Kamu hafal harga cabai tanpa bertanya. Kamu hafal juga siapa yang menunggak, siapa yang baru punya cucu, dan siapa yang tidak mau duduk bersebelahan sejak perkara batas tanah tahun lalu.",
+     "place": "Pasar Kembang · Blok C",
+     "time": "Tujuh tahun kemudian"
     },
     {
      "who": "mirah",
-     "text": "Jaksa kami tidak pernah masuk televisi. Tapi timbangan di pasar ini jujur sejak dia datang."
+     "text": "Jaksa kami tidak pernah masuk televisi. (menimbang, lalu melebihkan segenggam) Timbangannya jujur sejak dia datang. Yang ini bukan suap, ini karena kamu kurus.",
+     "if": {
+      "all": [
+       "perkara_mirah_dihentikan"
+      ]
+     },
+     "place": "Pasar Kembang · Blok C",
+     "time": "Tujuh tahun kemudian"
+    },
+    {
+     "who": "udin",
+     "text": "Ada anak baru tanya, Pak, kenapa jaksa sini kalau belanja selalu berhenti sebentar di emperan ujung itu. Saya bilang, jangan ditanya. Dulu ada yang duduk di situ.",
+     "if": {
+      "all": [
+       "mirah_divonis"
+      ]
+     },
+     "place": "Pasar Kembang · Blok C",
+     "time": "Tujuh tahun kemudian"
+    },
+    {
+     "who": "dimas",
+     "text": "(telepon, dari kota lain) Kamu ditawari pindah lagi, ya? Yang keberapa ini?",
+     "place": "Pasar Kembang · Blok C",
+     "time": "Tujuh tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Yang ketiga. Yang keempat mereka lupa.",
+     "place": "Pasar Kembang · Blok C",
+     "time": "Tujuh tahun kemudian"
     },
     {
      "who": "narrator",
-     "text": "Kadang, di malam yang sepi, kamu membuka agenda Endah dan membaca kata yang digarisbawahi itu: \"Kanopi?\""
+     "text": "Kajari sudah ganti lima kali. Hanya kamu dan lemari besi yang masih sama. Di laci paling bawah, agenda kecil Endah. Kamu membukanya setahun sekali, selalu di halaman yang sama.",
+     "place": "Kejari Waringin · Ruang Jaksa",
+     "time": "Malam itu"
+    },
+    {
+     "who": "narrator",
+     "text": "Satu kata, digarisbawahi dua kali, dengan tanda tanya: \"Kanopi?\" Tahun ini kamu menulis di bawahnya, dengan pensil, tujuh nama perkara lama yang semuanya sudah inkrah. Kamu mengambil penggaris, menarik satu garis dari nama pertama ke nama kelima, lalu berhenti.",
+     "place": "Kejari Waringin · Ruang Jaksa",
+     "time": "Malam itu"
+    },
+    {
+     "who": "narrator",
+     "text": "Garis itu pas. Kamu melihatnya sampai lampu lorong dimatikan orang. Lalu agendanya kamu kembalikan ke laci, karena besok pukul delapan ada sidang pencurian sepeda.",
+     "place": "Kejari Waringin · Ruang Jaksa",
+     "time": "Malam itu"
     }
    ],
    "saga": 1,
@@ -32763,15 +34810,63 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Kamu dimutasi ke bagian administrasi. Bukan hukuman, kata mereka. Penyegaran."
+     "text": "SK-nya menyebut \"penyegaran\". Ruanganmu yang baru ada di belakang tangga, dan semua yang masuk ke sana sudah selesai atau sudah tidak dicari.",
+     "place": "Kejari Waringin · Ruang Arsip",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Tugasmu memberi nomor pada berkas mati. Di minggu kedua kamu menemukan berkasmu sendiri. Kamu memberinya nomor, seperti yang lain.",
+     "place": "Kejari Waringin · Ruang Arsip",
+     "time": "Satu tahun kemudian"
     },
     {
      "who": "dimas",
-     "text": "Kita pernah duduk di barisan depan dan belakang diklat. Sekarang saya tidak tahu kamu duduk di mana."
+     "text": "(di pintu, tidak masuk) Saya dilantik jadi Kasubsi hari Senin. Di Kejari sebelah.",
+     "place": "Kejari Waringin · Ruang Arsip",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Selamat, Dim.",
+     "place": "Kejari Waringin · Ruang Arsip",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "dimas",
+     "text": "Waktu diklat, kamu yang selalu selesai duluan. Saya menyalin catatanmu. (memandang rak di belakangmu) Saya masih menyimpannya. Tulisannya rapi sekali, waktu itu.",
+     "place": "Kejari Waringin · Ruang Arsip",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Endah meninggalkan rombongannya di aula dan menuruni tangga sendirian. Ia memegang punggung map-map itu satu per satu, seperti mengabsen.",
+     "place": "Kejari Waringin · Ruang Arsip",
+     "time": "Hari supervisi dari Kejati"
     },
     {
      "who": "endah",
-     "text": "Belajar dari berkas yang salah juga belajar. Asal kamu belajar."
+     "text": "Orang mengira saya kecewa kepadamu. Saya kecewa kepada saya. Saya melihat benangnya longgar satu per satu dan setiap kali saya berpikir, nanti dia tahu sendiri.",
+     "place": "Kejari Waringin · Ruang Arsip",
+     "time": "Hari supervisi dari Kejati"
+    },
+    {
+     "who": "you",
+     "text": "Saya masih bisa belajar, Bu.",
+     "place": "Kejari Waringin · Ruang Arsip",
+     "time": "Hari supervisi dari Kejati"
+    },
+    {
+     "who": "endah",
+     "text": "Bisa. Yang sulit, orang-orang di berkas itu tidak bisa menunggu kamu selesai belajar. (sudah di anak tangga ketiga, lalu berhenti) Yang di rak ini, bacalah. Jangan cuma dinomori.",
+     "place": "Kejari Waringin · Ruang Arsip",
+     "time": "Hari supervisi dari Kejati"
+    },
+    {
+     "who": "narrator",
+     "text": "Malamnya kamu membuka map pertama dari rak paling bawah. Sampai pagi kamu baru menyelesaikan satu.",
+     "place": "Kejari Waringin · Ruang Arsip",
+     "time": "Hari supervisi dari Kejati"
     }
    ],
    "saga": 1
@@ -32785,15 +34880,63 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Perkara Darsa dilimpahkan ke jaksa lain. Kamu diperiksa Bidang Pengawasan dan dibebastugaskan dari jabatan struktural."
+     "text": "Atapnya tidak bocor lagi. Lantainya keramik dingin, pengeras suaranya baru, dan di sebelah pintu ada batu marmer dengan namanya dipahat tinta emas. Tukangnya menambahkan ukiran kubah tanpa diminta.",
+     "place": "Musala Kejari Tanjung Sela",
+     "time": "Tujuh bulan kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Pagi itu ada tiga orang Bidang Pengawasan yang salat di saf paling belakang. Mereka memotret marmer itu sebelum memakai sepatu.",
+     "place": "Musala Kejari Tanjung Sela",
+     "time": "Tujuh bulan kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Kuitansinya lengkap. Saya mencatatnya sebagai sumbangan rumah ibadah.",
+     "place": "Musala Kejari Tanjung Sela",
+     "time": "Tujuh bulan kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "\"Kami percaya, Pak,\" kata yang paling tua. \"Tersangkanya juga mencatatnya. Di nota pembelaan, halaman empat: 'Kejaksaan sendiri mengakui klien kami dermawan.'\"",
+     "place": "Musala Kejari Tanjung Sela",
+     "time": "Tujuh bulan kemudian"
     },
     {
      "who": "iyah",
-     "text": "Musala kantor jaksa bagus sekali sekarang. Perahu suami saya masih kering di pantai."
+     "text": "Bagus musalanya, Pak Kasi. Saya sudah salat di sana sekali. Dingin. (menepuk lambung perahu di sebelahnya, yang catnya mulai mengelupas) Saya mendoakan solar.",
+     "place": "Koperasi Nelayan · Tanjung Sela",
+     "time": "Sore itu"
+    },
+    {
+     "who": "you",
+     "text": "Perkaranya jalan terus, Mak. Hanya bukan saya lagi jaksanya.",
+     "place": "Koperasi Nelayan · Tanjung Sela",
+     "time": "Sore itu"
+    },
+    {
+     "who": "iyah",
+     "text": "Iya. Orang bilang begitu juga di sini. \"Bukan saya lagi.\" (memungut keranjang kosongnya) Suami saya masih yang itu.",
+     "place": "Koperasi Nelayan · Tanjung Sela",
+     "time": "Sore itu"
+    },
+    {
+     "who": "andi",
+     "text": "Marmernya mau dicopot, Pak. Tukangnya bilang tidak bisa. Kalau batunya dilepas, temboknya ikut.",
+     "place": "Koperasi Nelayan · Tanjung Sela",
+     "time": "Sore itu"
+    },
+    {
+     "who": "narrator",
+     "text": "Surat bebas tugasmu datang hari Jumat, tepat waktu azan. Kamu menunggu sampai selesai sebelum membukanya.",
+     "place": "Koperasi Nelayan · Tanjung Sela",
+     "time": "Sore itu"
     },
     {
      "who": "merpati",
-     "text": "\"Niat baik yang dibayar tersangka tetaplah utang. Dan utang selalu ditagih.\""
+     "text": "\"Ia membelimu dengan genting. Aku sudah menghitungnya: sebelas juta empat ratus ribu, termasuk ongkos tukang.\"",
+     "place": "Koperasi Nelayan · Tanjung Sela",
+     "time": "Sore itu"
     }
    ],
    "saga": 2
@@ -32806,16 +34949,58 @@ window.VN_DATA = {
    "desc": "Kamu menukar kematian Fajar Nugroho dengan kolam pengendapan limbah. Sungai Sela bersih, berkasnya juga.",
    "epilogue": [
     {
-     "who": "wulan",
-     "text": "Nisan suami saya masih bertuliskan \"bunuh diri\". Setiap ziarah, saya menghapusnya dengan tangan."
+     "who": "narrator",
+     "text": "Wulan membawa sikat gigi, sabun colek, dan air satu botol. Kamu melihatnya dari jauh dan mengira ia sedang membersihkan lumut.",
+     "place": "TPU Kampung Teluk Batu",
+     "time": "Dua tahun kemudian"
     },
     {
      "who": "narrator",
-     "text": "Dua tahun kemudian, perjanjianmu diperiksa ulang. Kamu diberhentikan dari jabatan karena melampaui kewenangan."
+     "text": "Setelah dekat, baru kelihatan. Di bawah nama Fajar Nugroho, tukang nisan memahat sebab kematian seperti yang tertulis di surat keterangan. Dua kata. Wulan menyikat keduanya, huruf demi huruf, dan hurufnya tetap di sana.",
+     "place": "TPU Kampung Teluk Batu",
+     "time": "Dua tahun kemudian"
+    },
+    {
+     "who": "wulan",
+     "text": "Santunannya cukup untuk mengganti nisan ini tiga puluh kali, Pak. Saya sudah menanyakan. Tukangnya mau, asal suratnya diganti dulu.",
+     "place": "TPU Kampung Teluk Batu",
+     "time": "Dua tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Sungainya sudah jernih, Bu. Saya lewat jembatan tadi. Ada anak-anak mandi.",
+     "place": "TPU Kampung Teluk Batu",
+     "time": "Dua tahun kemudian"
+    },
+    {
+     "who": "wulan",
+     "text": "Saya tahu. Dia pasti senang. (membilas batu itu) Dia pasti bertanya juga, siapa yang mendorong saya. Bapak mau menjawabnya, atau saya lagi?",
+     "place": "TPU Kampung Teluk Batu",
+     "time": "Dua tahun kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Pemeriksa dari Jakarta meletakkan perjanjian itu di depanmu. Ada satu klausul yang ditandai kuning: semua penuntutan terkait insiden, termasuk yang belum ditemukan. Tidak ada undang-undang yang memberimu hak menjual kalimat itu.",
+     "place": "Kejari Tanjung Sela · Ruang Pemeriksaan",
+     "time": "Bulan yang sama"
     },
     {
      "who": "kael",
-     "text": "Terima kasih atas pengertian Anda, Pak Jaksa. Sungai memang lebih mudah dibersihkan daripada nama."
+     "text": "(surel, melalui kuasa hukum) Klien kami menyampaikan simpati kepada Bapak dan menyatakan tidak keberatan memberi keterangan yang menguntungkan Bapak. Ia mengingat Bapak sebagai orang yang masuk akal.",
+     "place": "Kejari Tanjung Sela · Ruang Pemeriksaan",
+     "time": "Bulan yang sama"
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu diberhentikan dari jabatan. Pemeriksa itu mengumpulkan kertasnya, lalu bertanya, di luar berita acara, apakah benar sungainya bisa diminum sekarang.",
+     "place": "Kejari Tanjung Sela · Ruang Pemeriksaan",
+     "time": "Bulan yang sama"
+    },
+    {
+     "who": "you",
+     "text": "Bisa. Saya belum pernah mencobanya.",
+     "place": "Kejari Tanjung Sela · Ruang Pemeriksaan",
+     "time": "Bulan yang sama"
     }
    ],
    "saga": 2
@@ -32829,15 +35014,53 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Kamu diberhentikan sementara dan diperiksa atas kelalaian yang menyebabkan tahanan melarikan diri."
+     "text": "Brankas itu ada. Tim menemukannya di balik lemari pakaian, terbuka, berisi satu pak kartu remi dan debu berbentuk persegi panjang.",
+     "place": "Kejari Tanjung Sela · Ruang Kerja",
+     "time": "Pagi berikutnya · 06.10"
     },
     {
      "who": "andi",
-     "text": "Brankas itu tidak pernah ada, Pak. Atau sudah kosong sejak awal. Dia hanya butuh pintu."
+     "text": "Pintu belakangnya tidak dikunci dari dalam, Pak. Dikunci dari luar. Ada yang membukakan. (meletakkan kantong bukti kecil berisi gembok) Dia tidak butuh isi brankas. Dia butuh pintu, dan orang yang cukup berpangkat untuk membawanya ke sana tanpa surat.",
+     "place": "Kejari Tanjung Sela · Ruang Kerja",
+     "time": "Pagi berikutnya · 06.10"
+    },
+    {
+     "who": "you",
+     "text": "Dua menit, Andi. Saya beri dia dua menit.",
+     "place": "Kejari Tanjung Sela · Ruang Kerja",
+     "time": "Pagi berikutnya · 06.10"
+    },
+    {
+     "who": "andi",
+     "text": "Pengawalnya menunggu di rumah sakit semalaman. Mereka kira dia dirontgen.",
+     "place": "Kejari Tanjung Sela · Ruang Kerja",
+     "time": "Pagi berikutnya · 06.10"
+    },
+    {
+     "who": "narrator",
+     "text": "Monitor jantungnya masih menyala. Penjepitnya dipasangkan di jari sebuah sarung tangan karet yang ditiup, dan garisnya datar sejak pukul sembilan malam. Tidak ada yang memeriksa, karena kamu yang membawanya.",
+     "place": "RSUD Tanjung Sela · Ruang Perawatan Tahanan",
+     "time": "Siang itu"
+    },
+    {
+     "who": "rusdi",
+     "text": "Yang akan ditulis nanti bukan \"tertipu\", {nama}. Yang akan ditulis \"bersama-sama membantu\". Saya tahu kamu tidak begitu. Saya tahu, dan saya tidak punya kertas yang bisa membuktikannya.",
+     "place": "RSUD Tanjung Sela · Ruang Perawatan Tahanan",
+     "time": "Siang itu"
+    },
+    {
+     "who": "narrator",
+     "text": "Kartu pos itu bergambar pantai yang bisa berada di negara mana saja. Prangkonya sobek separuh. Tulisannya rapi, tulisan orang yang seumur hidup membuat akta.",
+     "place": "Kejari Tanjung Sela · Ruang Kerja",
+     "time": "Enam bulan kemudian",
+     "wear": "you-2-sipil"
     },
     {
      "who": "wibisono",
-     "text": "(kartu pos dari tempat tak dikenal) \"Terima kasih atas kepercayaan Anda. Salam untuk kota kecil kita.\""
+     "text": "\"Pak Kasi yang baik. Saya sudah sembuh. Dokternya benar, tekanan darah saya bagus sekali. Terima kasih sudah percaya. Di profesi saya, itu barang paling mahal.\"",
+     "place": "Kejari Tanjung Sela · Ruang Kerja",
+     "time": "Enam bulan kemudian",
+     "wear": "you-2-sipil"
     }
    ],
    "saga": 2
@@ -32851,15 +35074,57 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Kamu ditemukan nelayan subuh-subuh, hidup, dengan luka yang membuatmu tidak bisa kembali bekerja selama dua tahun."
+     "text": "Nelayan yang menemukanmu mengira perahu karet bocor. Ia membawa dua orang lagi untuk mengangkatmu, dan tidak seorang pun mau menyebut nama mereka kepada polisi.",
+     "place": "RSUD Tanjung Sela · Ruang Perawatan",
+     "time": "Dua minggu kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Di rumah sakit, karangan bunga berdatangan. Kamu meminta perawat membaca pitanya satu per satu dan melihat stempel tokonya. Yang kelima memakai pita yang sama dengan yang dulu. Hanya tanggalnya yang sudah diganti.",
+     "place": "RSUD Tanjung Sela · Ruang Perawatan",
+     "time": "Dua minggu kemudian"
     },
     {
      "who": "dimas",
-     "text": "Alya masih menunggu om-nya datang ke ulang tahunnya. Dari kursi roda pun boleh."
+     "text": "(duduk di tepi ranjang) Alya sudah bisa bilang \"Om\". Semalam saya tunjukkan fotomu, yang lama, yang kamu masih berdiri. Dia pegang layarnya, terus dia cari kamu di belakang ponsel saya.",
+     "place": "RSUD Tanjung Sela · Ruang Perawatan",
+     "time": "Dua minggu kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Berapa lama kata dokternya?",
+     "place": "RSUD Tanjung Sela · Ruang Perawatan",
+     "time": "Dua minggu kemudian"
+    },
+    {
+     "who": "dimas",
+     "text": "Dua tahun. Kalau rajin. (memandang ke luar jendela) Kamu tidak pernah rajin.",
+     "place": "RSUD Tanjung Sela · Ruang Perawatan",
+     "time": "Dua minggu kemudian"
+    },
+    {
+     "who": "ibu",
+     "text": "Bunganya bagus-bagus, tapi baunya kuburan semua. (membuka jendela lebar-lebar) Pitanya Ibu kumpulkan. Nanti jadi taplak.",
+     "place": "RSUD Tanjung Sela · Ruang Perawatan",
+     "time": "Dua minggu kemudian"
     },
     {
      "who": "endah",
-     "text": "Perkara-perkaramu saya ambil alih. Saya janji, tidak satu pun yang hilang."
+     "text": "(telepon) Berkas pelabuhan sudah saya tarik ke sini. Sungai, tanah, semuanya. Saya yang akan menandatanganinya sekarang. Kamu cukup belajar berjalan.",
+     "place": "Kejati Nusa Karya · Ruang Kerja",
+     "time": "Malam itu"
+    },
+    {
+     "who": "you",
+     "text": "Mereka menunggu saya berhenti, Bu. Mereka tahu saya akan berhenti.",
+     "place": "Kejati Nusa Karya · Ruang Kerja",
+     "time": "Malam itu"
+    },
+    {
+     "who": "endah",
+     "text": "Semua orang yang pernah membaca laporanmu juga tahu. (hening, lalu bunyi pulpen ditutup) Itu salah satu hal yang saya suka darimu. Saya menyesal mereka juga membacanya.",
+     "place": "Kejati Nusa Karya · Ruang Kerja",
+     "time": "Malam itu"
     }
    ],
    "saga": 2
@@ -32873,15 +35138,73 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Bupati terpilih membuka buku kas pendopo. Nama Kejari Bukit Kemuning tercatat di sana, dengan tanggal dan jumlah. Kamu dicopot dari jabatan dan diperiksa sebagai tersangka penerima gratifikasi."
+     "text": "Bupati yang baru membuka buku kas pendopo di minggu ketiga. Halaman April hanya berisi tujuh baris. Baris keempat menyebut kantormu, tanggalnya, dan angka dua dengan delapan nol di belakangnya.",
+     "place": "Pengadilan Negeri Bukit Kemuning · Ruang Sidang",
+     "time": "Tahun berikutnya",
+     "wear": "you-2-sipil"
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu mengenal ruang sidang ini. Kamu pernah menuntut tiga orang di sini, dari meja sebelah kanan. Kursi yang sekarang lebih rendah dari yang kamu kira.",
+     "place": "Pengadilan Negeri Bukit Kemuning · Ruang Sidang",
+     "time": "Tahun berikutnya",
+     "wear": "you-2-sipil"
+    },
+    {
+     "who": "hakim",
+     "text": "Saudara saksi, buku apa yang Saudara pegang itu?",
+     "place": "Pengadilan Negeri Bukit Kemuning · Ruang Sidang",
+     "time": "Tahun berikutnya",
+     "wear": "you-2-sipil"
     },
     {
      "who": "ningsih",
-     "text": "Saya mencatatnya di buku batik saya, Pak, hari itu juga. Saya cuma tidak menyangka akan diminta membacakannya di persidangan."
+     "text": "Buku catatan pribadi, Yang Mulia. Sampulnya batik, supaya disangka buku resep. (membuka halaman yang sudah ditandai) \"Pukul sepuluh lewat lima. Pak Kajari menerima amplop. Beliau minta dibuatkan tanda terima. Saya bertanya berapa rangkap.\"",
+     "place": "Pengadilan Negeri Bukit Kemuning · Ruang Sidang",
+     "time": "Tahun berikutnya",
+     "wear": "you-2-sipil"
+    },
+    {
+     "who": "hakim",
+     "text": "Lalu apa jawab terdakwa?",
+     "place": "Pengadilan Negeri Bukit Kemuning · Ruang Sidang",
+     "time": "Tahun berikutnya",
+     "wear": "you-2-sipil"
+    },
+    {
+     "who": "ningsih",
+     "text": "Beliau tidak menjawab, Yang Mulia. Beliau melihat ke luar jendela. Itu juga saya tulis.",
+     "place": "Pengadilan Negeri Bukit Kemuning · Ruang Sidang",
+     "time": "Tahun berikutnya",
+     "wear": "you-2-sipil"
+    },
+    {
+     "who": "you",
+     "text": "Bu Ningsih. Kenapa Ibu tidak bilang apa-apa waktu itu?",
+     "place": "Pengadilan Negeri Bukit Kemuning · Ruang Sidang",
+     "time": "Tahun berikutnya",
+     "wear": "you-2-sipil"
+    },
+    {
+     "who": "ningsih",
+     "text": "Saya sudah bilang, Pak. Bapak kira itu pertanyaan soal rangkap.",
+     "place": "Pengadilan Negeri Bukit Kemuning · Ruang Sidang",
+     "time": "Tahun berikutnya",
+     "wear": "you-2-sipil"
+    },
+    {
+     "who": "narrator",
+     "text": "Tiga mobil dobel kabin itu masih terparkir di bawah pohon mahoni, dengan segel di kaca depannya. Bannya sudah kempis. Seekor ayam bertelur di salah satu bak, dan tidak ada yang tahu telurnya barang bukti atau bukan.",
+     "place": "Kejari Bukit Kemuning · Halaman",
+     "time": "Sore itu",
+     "wear": "you-2-sipil"
     },
     {
      "who": "merpati",
-     "text": "\"Kursi Kajari pertamamu kamu jual murah. Kursi berikutnya tidak akan pernah ditawarkan.\""
+     "text": "\"Kursi pertamamu sebagai pimpinan, dan kamu menjualnya di minggu pertama. Pembelinya bahkan tidak menawar.\"",
+     "place": "Kejari Bukit Kemuning · Halaman",
+     "time": "Sore itu",
+     "wear": "you-2-sipil"
     }
    ],
    "saga": 2
@@ -32895,15 +35218,51 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Data transaksi yang terlambat tiba membuktikan Rangga Kusuma dijebak. Pembatalannya tidak bisa diulang, dan bupati terpilih tidak bisa dibatalkan oleh penyesalan seorang Kajari."
-    },
-    {
-     "who": "rangga",
-     "text": "Saya kembali jadi camat, Pak. Di kecamatan paling jauh. Kata orang, itu hadiah dari Ibu."
+     "text": "Data KilatPay itu datang sebagai lampiran empat halaman. Yang menarik hanya satu baris. Tiga ribu seratus dua belas amplop digital untuk \"memenangkan Nomor 2\" dibayar dari rekening yang sama dengan sewa panggung Nomor 1.",
+     "place": "Kejari Bukit Kemuning · Ruang Kajari",
+     "time": "Malam itu"
     },
     {
      "who": "narrator",
-     "text": "Di ibu kota, sebuah lembaga kajian menulis laporan internal: \"Uji coba Kemuning: berhasil. Aparat lokal mengikuti narasi pesan.\""
+     "text": "Kamu mengangkat telepon untuk menghubungi Bawaslu, KPU, siapa saja. Lalu kamu menghitung harinya dan meletakkannya lagi.",
+     "place": "Kejari Bukit Kemuning · Ruang Kajari",
+     "time": "Malam itu"
+    },
+    {
+     "who": "rangga",
+     "text": "Pak Kajari jauh-jauh ke sini? Jalannya putus dua kali, lho. (membersihkan kursi plastik dengan lengan bajunya) Duduk, Pak. Saya baru pindahan. Kecamatan ini tidak ada yang mau.",
+     "place": "Kantor Camat Hulu Rambai",
+     "time": "Seminggu sesudah pelantikan bupati"
+    },
+    {
+     "who": "you",
+     "text": "Datanya sudah sampai, Pak Rangga. Bapak benar.",
+     "place": "Kantor Camat Hulu Rambai",
+     "time": "Seminggu sesudah pelantikan bupati"
+    },
+    {
+     "who": "rangga",
+     "text": "Oh. (melipat tangannya di atas meja, membukanya, melipatnya lagi) Istri saya sempat bertanya apa betul saya mengirim uang itu. Istri saya, Pak. Sudah sebelas tahun menikah.",
+     "place": "Kantor Camat Hulu Rambai",
+     "time": "Seminggu sesudah pelantikan bupati"
+    },
+    {
+     "who": "you",
+     "text": "Kalau Bapak mau menggugat, saya bersedia jadi saksi.",
+     "place": "Kantor Camat Hulu Rambai",
+     "time": "Seminggu sesudah pelantikan bupati"
+    },
+    {
+     "who": "rangga",
+     "text": "Menggugat apa? Sudah dilantik. Ibu Wardah kemarin mengirim bunga ke sini. Ditulisnya \"selamat bertugas\". (memandang ke luar) Anak-anak SD di sini menyeberang sungai pakai ban. Saya urus itu dulu saja, Pak.",
+     "place": "Kantor Camat Hulu Rambai",
+     "time": "Seminggu sesudah pelantikan bupati"
+    },
+    {
+     "who": "aldo",
+     "text": "(membaca dari layar, untuk sebelas orang yang tidak mengangkat muka) Uji coba Kemuning selesai. Pemilih bergeser tujuh persen, sesuai model. Ada satu temuan di luar model. (membalik halaman) Penegak hukumnya bergeser seratus persen.",
+     "place": "Kantor Pusat Kajian Demokrasi Digital · Jakarta",
+     "time": "Hari yang sama"
     }
    ],
    "saga": 2
@@ -32917,15 +35276,45 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Laptop itu dikembalikan keesokan harinya karena disita tanpa prosedur. Isinya sudah terhapus dari jarak jauh. Kamu dinonaktifkan selama pemeriksaan bidang pengawasan, dan perkara pilkada dilanjutkan Kajari pengganti tanpa bukti kunci."
+     "text": "Empat puluh detik. Kamu menontonnya sekali, tanpa suara. Tanpa suara pun kelihatan siapa yang menarik dan siapa yang ditarik.",
+     "place": "Kejari Bukit Kemuning · Ruang Kajari",
+     "time": "Esok paginya"
+    },
+    {
+     "who": "ningsih",
+     "text": "Laptopnya harus kita kembalikan, Pak. Tidak ada penetapan, tidak ada berita acara. Pengacaranya sudah di depan. (meletakkannya di mejamu dengan dua tangan) Tadi malam masih menyala. Pukul satu, layarnya berkedip sendiri. Sekarang isinya cuma gambar pantai.",
+     "place": "Kejari Bukit Kemuning · Ruang Kajari",
+     "time": "Esok paginya"
     },
     {
      "who": "hadi",
-     "text": "Saya tidak perlu membela klien saya, Pak. Anda sudah melakukannya untuk saya."
+     "text": "Selamat pagi, Pak Kajari. Saya datang untuk satu tanda tangan. Saya membawa pulpen sendiri, supaya tidak ada yang dirampas. (menunggu kamu selesai) Terus terang saya sudah menyiapkan pembelaan dua puluh halaman untuk klien saya. Sekarang cukup satu video.",
+     "place": "Kejari Bukit Kemuning · Ruang Kajari",
+     "time": "Esok paginya"
     },
     {
      "who": "aldo",
-     "text": "Saya hampir menyerahkan semuanya waktu itu. Lalu Bapak berteriak."
+     "text": "(di antrean, ransel dipeluk) Waktu Bapak bilang soal orang yang umurnya tujuh puluh satu itu, tangan saya sudah di ritsleting. Bapak tahu? Sudah saya buka separuh.",
+     "place": "Bandara Provinsi · Gerbang 4",
+     "time": "Dua hari kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Kenapa tidak diteruskan?",
+     "place": "Bandara Provinsi · Gerbang 4",
+     "time": "Dua hari kemudian"
+    },
+    {
+     "who": "aldo",
+     "text": "Bapak berteriak. (menyerahkan paspornya kepada petugas) Kalau orang berteriak, saya balik jadi analis.",
+     "place": "Bandara Provinsi · Gerbang 4",
+     "time": "Dua hari kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Di empat belas desa, pemungutan suara berlangsung pukul delapan pagi. Yang sudah terjadi pukul empat subuh tidak dicatat siapa pun. Surat nonaktifmu dikirim lewat pos biasa, dan karena jalannya macet musim panen, kamu menerimanya paling akhir di kantor itu.",
+     "place": "Bandara Provinsi · Gerbang 4",
+     "time": "Dua hari kemudian"
     }
    ],
    "saga": 2
@@ -32939,15 +35328,57 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Kamu memilih tetap di jalur kewilayahan: Bukit Kemuning, lalu kejari-kejari pesisir lainnya. Berkas Wiratama tidak pernah ditutup; ia menunggu di lemari besi Kejari Tanjung Sela dengan daftar inventaris dan nilai hash, dan setiap Kajari baru menandatangani serah terimanya."
+     "text": "Serah terima Kajari Tanjung Sela punya satu acara yang tidak ada di kejari lain. Sebelum minum teh, pejabat lama membawa pejabat baru ke lemari besi di pojok, dan keduanya menandatangani daftar isinya.",
+     "place": "Kejari Tanjung Sela · Ruang Barang Bukti",
+     "time": "Empat tahun kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu bukan Kajari di sini lagi. Kamu datang dari dua kabupaten jauhnya, setiap serah terima, dengan mobil sendiri. Tidak ada yang mengundang dan tidak ada yang berani bertanya.",
+     "place": "Kejari Tanjung Sela · Ruang Barang Bukti",
+     "time": "Empat tahun kemudian"
+    },
+    {
+     "who": "andi",
+     "text": "Tiga ratus dua belas lembar, sebelas kantong, satu diska. Semuanya masih cocok, Pak. (menutup pintu lemari, mencobanya dua kali) Kajari barunya bertanya kenapa berkas yang tidak pernah disidangkan dijaga begini.",
+     "place": "Kejari Tanjung Sela · Ruang Barang Bukti",
+     "time": "Empat tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Kamu jawab apa?",
+     "place": "Kejari Tanjung Sela · Ruang Barang Bukti",
+     "time": "Empat tahun kemudian"
+    },
+    {
+     "who": "andi",
+     "text": "Saya bilang ini bukan berkas, Pak. Ini undangan. Tamunya saja yang belum datang.",
+     "place": "Kejari Tanjung Sela · Ruang Barang Bukti",
+     "time": "Empat tahun kemudian"
     },
     {
      "who": "baskara",
-     "text": "Akar yang terlalu dalam, Pak Kajari, akan menemukan batu. Tapi saya menghormati orang yang menggali."
+     "text": "Bapak tidak mengejar jabatan. (berdiri di sampingmu di ujung dermaga, dengan sepatu yang tidak cocok untuk dermaga) Orang seperti itu membuat saya repot. Saya terbiasa bertanya: maunya apa?",
+     "place": "Pelabuhan Tanjung Sela",
+     "time": "Sore itu"
+    },
+    {
+     "who": "you",
+     "text": "Saya mau Bapak menyebutkan nama orang yang jatuh dari menara pendingin itu.",
+     "place": "Pelabuhan Tanjung Sela",
+     "time": "Sore itu"
+    },
+    {
+     "who": "narrator",
+     "text": "Baskara Wiratama memandang laut cukup lama untuk ukuran orang sibuk. Lalu ia berkata ia harus mengejar pesawat. Ia tidak menyebutkannya, dan kalian berdua tahu ia tidak lupa.",
+     "place": "Pelabuhan Tanjung Sela",
+     "time": "Sore itu"
     },
     {
      "who": "merpati",
-     "text": "\"Kamu menemukan BW yang benar. Sekarang tanyakan: mengapa setiap bupati yang jatuh membuat satu perusahaan berdiri lebih tinggi?\""
+     "text": "\"Inisial yang benar, akhirnya. Berhentilah menghitung bupati yang jatuh. Hitunglah siapa yang selalu lebih tinggi sesudahnya.\"",
+     "place": "Pelabuhan Tanjung Sela",
+     "time": "Sore itu"
     }
    ],
    "saga": 2,
@@ -32985,15 +35416,45 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Kamu memilih tetap di jalur kewilayahan. Dari Bukit Kemuning, SK membawamu ke kabupaten-kabupaten lain yang menggelar pilkada, dan setiap kali kamu menyusun tim Sentra Gakkumdu dengan cara yang sama: periksa dulu siapa sepupu siapa."
+     "text": "Pilkada berikutnya, dan kamu sudah menjaga yang ketiga di kabupaten yang ketiga. Bukit Kemuning mengundangmu kembali sebagai pemantau. Honornya nasi bungkus.",
+     "place": "Balai Desa Lubuk Tua",
+     "time": "Lima tahun kemudian"
+    },
+    {
+     "who": "teguh",
+     "text": "Pukul empat pagi tadi saya keliling, Pak. Empat belas desa. (membuka kalender yang lipatannya sudah hampir putus) Saya ketuk pintu, orangnya marah-marah semua. Tidak ada yang dapat amplop. Bahagia sekali saya dimarahi.",
+     "place": "Balai Desa Lubuk Tua",
+     "time": "Lima tahun kemudian"
     },
     {
      "who": "darmi",
-     "text": "Cucu saya mau jadi jaksa, Nak. Saya bilang jangan. Dia tanya kenapa. Saya bilang, jaksa itu kerjanya berat. Tapi dia tetap mau."
+     "text": "Nak Jaksa! (menunjukkan kelingkingnya yang ungu) Mbah mencoblos paling dulu. Kata cucu Mbah, yang dulu masuk video dua juta orang itu harus memberi contoh.",
+     "place": "Balai Desa Lubuk Tua",
+     "time": "Lima tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Cucunya sekarang di mana, Mbah?",
+     "place": "Balai Desa Lubuk Tua",
+     "time": "Lima tahun kemudian"
+    },
+    {
+     "who": "darmi",
+     "text": "Mau kuliah. Maunya jadi jaksa. Mbah bilang jangan, berat, digaji kecil, pindah-pindah. Dia tanya, terus kenapa Mbah menyimpan kartu nama Pak Jaksa di bawah bantal?",
+     "place": "Balai Desa Lubuk Tua",
+     "time": "Lima tahun kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Hitungan selesai menjelang tengah malam, tanpa selisih. Di tumpukan surat yang belum dibuka, ada satu amplop dengan lilin biru tua. Teguh menyerahkannya kepadamu tanpa bertanya, dengan dua jari, karena pinggirnya basah oleh hujan.",
+     "place": "Kantor Bawaslu Bukit Kemuning",
+     "time": "Malam itu"
     },
     {
      "who": "merpati",
-     "text": "\"Kamu menutup satu uji coba. Mereka sudah menyiapkan seratus kabupaten lain. Tanyakan: siapa yang membayar lembaga kajian itu?\""
+     "text": "\"Satu kabupaten bersih, berkat seorang jaksa dan sebuah kalender. Mereka sudah memilih seratus kabupaten lain. Tidak apa-apa. Aku mulai mengerti kenapa orang menyimpan kartu namamu.\"",
+     "place": "Kantor Bawaslu Bukit Kemuning",
+     "time": "Malam itu"
     }
    ],
    "saga": 2,
@@ -33019,15 +35480,51 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Kamu memimpin tiga kejari pesisir berturut-turut sampai pensiun. Ke mana pun SK membawamu, setiap tahun Pak Lamri mengirim ikan asin terbaik dengan surat: \"Bukan suap, Pak. Ini dari tanah kami sendiri.\""
+     "text": "Tiga kejari pesisir, tiga lemari besi, tiga pohon ketapang di halaman. Yang ketiga kamu tinggalkan pagi ini, dengan pangkat yang sama selama delapan tahun dan satu kardus ikan asin di jok belakang.",
+     "place": "Pesisir Pasir Putih",
+     "time": "Dua belas tahun kemudian"
+    },
+    {
+     "who": "lamri",
+     "text": "Itu bukan suap! (berteriak dari tangga rumahnya, delapan puluh enam tahun, tanpa alas kaki) Itu dari tanah kami sendiri! Suratnya ada di dalam, dibaca dulu!",
+     "place": "Pesisir Pasir Putih",
+     "time": "Dua belas tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Setiap tahun suratnya sama, Pak Lamri!",
+     "place": "Pesisir Pasir Putih",
+     "time": "Dua belas tahun kemudian"
+    },
+    {
+     "who": "lamri",
+     "text": "Setiap tahun juga saya bilang ke anak saya, siapa tahu jaksanya ganti!",
+     "place": "Pesisir Pasir Putih",
+     "time": "Dua belas tahun kemudian"
     },
     {
      "who": "wulan",
-     "text": "Saya sekarang mengajar kimia di SMA. Murid-murid saya mengambil sampel Sungai Sela setiap bulan."
+     "text": "(mengajar di tepi muara, dikelilingi anak SMA dengan botol sampel) Jangan dicelup, diturunkan pelan-pelan. Catat jamnya. Kalau tidak ada jamnya, itu cuma air dalam botol. (melihatmu, melambaikan spidol) Itu kata suami saya. Yang marah-marah soal tanggal juga suami saya.",
+     "place": "Pesisir Pasir Putih",
+     "time": "Dua belas tahun kemudian"
+    },
+    {
+     "who": "iyah",
+     "text": "Solar kami sekarang dijatah di koperasi, Pak, pakai papan tulis. Namanya kelihatan semua. Yang malu ya malu sendiri.",
+     "place": "Pesisir Pasir Putih",
+     "time": "Dua belas tahun kemudian"
     },
     {
      "who": "narrator",
-     "text": "Kadang, di televisi, kamu melihat Baskara Wiratama meresmikan pabrik di provinsi lain. Ia selalu tersenyum."
+     "text": "Televisi di ruang tunggu menyala tanpa penonton. Baskara Wiratama menggunting pita di provinsi lain. Kamu mengenali caranya memegang gunting: tidak pernah ia sendiri yang membawanya pulang.",
+     "place": "Kejari pesisir ketiga · Ruang Kerja",
+     "time": "Sore itu"
+    },
+    {
+     "who": "narrator",
+     "text": "Di bawah surat Pak Lamri, di dasar kardus, ada bagan kepemilikan yang dulu kamu gambar sendiri. Kamu tidak pernah menyelesaikan kotak yang paling atas. Kamu melihat televisi, lalu melihat kotak itu, dan mencari pulpen.",
+     "place": "Kejari pesisir ketiga · Ruang Kerja",
+     "time": "Sore itu"
     }
    ],
    "saga": 2,
@@ -33049,25 +35546,60 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Wiratama Group membangun gedung baru di Tanjung Sela. Kamu diundang ke peresmiannya dan duduk di barisan depan.",
+     "text": "Gedung baru Wiratama Group diresmikan dengan sebelas pohon palem yang didatangkan dari luar pulau. Kursimu di barisan depan, dengan namamu dicetak di kertas tebal. Kamu tidak ingat pernah mengiyakan.",
      "if": {
       "all": [
        "baskara_deal"
       ]
-     }
+     },
+     "place": "Pelabuhan Tanjung Sela",
+     "time": "Tiga tahun kemudian"
+    },
+    {
+     "who": "baskara",
+     "text": "Pak {nama}. Saya selalu ingat kawan. (menyalamimu dengan dua tangan, supaya difoto) Bagaimana kabar berkas-berkas Anda? Sudah istirahat semua?",
+     "if": {
+      "all": [
+       "baskara_deal"
+      ]
+     },
+     "place": "Pelabuhan Tanjung Sela",
+     "time": "Tiga tahun kemudian"
     },
     {
      "who": "narrator",
-     "text": "Pengganti Bupati Hartawan meresmikan proyek dermaga baru dengan investor yang sama.",
+     "text": "Pengganti Bupati Hartawan meresmikan dermaga dengan investor yang sama, di pancang yang sama, memakai pidato yang sama. Hanya nama di spanduknya yang lebih baru, dan orang bertepuk tangan di tempat yang sama.",
      "if": {
       "none": [
        "baskara_deal"
       ]
-     }
+     },
+     "place": "Pelabuhan Tanjung Sela",
+     "time": "Tiga tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Yang di belakang itu siapa, Pak Rusdi? Yang tidak bertepuk tangan.",
+     "place": "Pelabuhan Tanjung Sela",
+     "time": "Tiga tahun kemudian"
     },
     {
      "who": "rusdi",
-     "text": "Saya pensiun dengan tenang, {nama}. Kamu juga akan begitu. Itu yang menakutkan."
+     "text": "Janda insinyur itu. Dia datang ke semua peresmian. Tidak pernah berbuat apa-apa. Dia hanya berdiri di sana dan melihat orang satu per satu.",
+     "place": "Pelabuhan Tanjung Sela",
+     "time": "Tiga tahun kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Wulan memandang ke barisan depan, dari kiri ke kanan. Waktu sampai di kursimu, matanya berhenti sama lamanya dengan di kursi-kursi yang lain. Itu yang paling sulit kamu lupakan.",
+     "place": "Pelabuhan Tanjung Sela",
+     "time": "Tiga tahun kemudian"
+    },
+    {
+     "who": "rusdi",
+     "text": "Saya pensiun bulan depan. Tidak ada satu pun perkara yang menggantung. Kota ini tenang, {nama}. Kamu juga nanti begitu. (mencari kunci mobilnya, lama, padahal sudah di tangannya) Enam tahun saya berusaha supaya tenang. Sekarang saya tidak bisa tidur kalau sepi.",
+     "place": "Kejari Tanjung Sela · Halaman",
+     "time": "Sore itu"
     }
    ],
    "saga": 2
@@ -33080,16 +35612,58 @@ window.VN_DATA = {
    "desc": "Kamu menolak SK ke Kepulauan Sagara dan memilih tetap di ruangan yang sudah kamu kenal. Dua tahun kemudian ruangan itu masih sama. Orang-orang di sekitarnya tidak.",
    "epilogue": [
     {
-     "who": "endah",
-     "text": "Saya pernah melihat orang menolak karena takut, dan orang menolak karena setia. Dari luar, keduanya kelihatan sama, {nama}."
+     "who": "narrator",
+     "text": "Mejanya sama. Jendelanya sama. Tanaman di pojok sudah tiga generasi. Bagan Jaringan Tunas masih penuh garis yang hanya bisa kamu baca sendiri, dan belakangan kamu pun kadang lupa artinya.",
+     "place": "Kejati Nusa Karya · Lantai Tujuh",
+     "time": "Satu tahun kemudian"
     },
     {
      "who": "maya",
-     "text": "Saya dimutasi bulan depan, Pak. Semua orang dimutasi. Bapak tidak pernah tanya kenapa hanya Bapak yang tidak."
+     "text": "Saya dimutasi bulan depan, Pak. Andi juga. Hampir satu lantai. (menunggu sebentar) Bapak tidak bertanya kenapa Bapak tidak?",
+     "place": "Kejati Nusa Karya · Lantai Tujuh",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Mungkin mereka menganggap saya masih dibutuhkan di sini.",
+     "place": "Kejati Nusa Karya · Lantai Tujuh",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "maya",
+     "text": "Saya melihat daftarnya di kepegawaian. Nama Bapak tidak dicoret. Tidak dilewati juga. Kolomnya sudah tidak dibuat.",
+     "place": "Kejati Nusa Karya · Lantai Tujuh",
+     "time": "Satu tahun kemudian"
     },
     {
      "who": "narrator",
-     "text": "Di Kepulauan Sagara ada sesuatu yang seharusnya dihitung ulang. Tidak ada yang menghitungnya, karena orang yang seharusnya menghitung memilih tidak berangkat."
+     "text": "Telepon meja berdering. Sambungannya putus-putus, dengan bunyi angin dan mesin kapal di belakangnya. Seorang perempuan menyebut nama provinsi yang dulu hampir menjadi alamatmu.",
+     "place": "Kejati Nusa Karya · Lantai Tujuh",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "\"Katanya tahun lalu ada yang mau dikirim ke sini,\" katanya. \"Saya menyiapkan mejanya. Saya cuma mau tanya satu hal. Bapak bisa menghitung kapal?\" Kamu bilang ia salah sambung. Ia minta maaf, sopan sekali.",
+     "place": "Kejati Nusa Karya · Lantai Tujuh",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "endah",
+     "text": "(di pintu, sudah memakai mantel, tidak masuk) Teh saya selalu dua cangkir hari itu. Kamu ingat? Yang satu saya siapkan untuk kalau kamu berangkat.",
+     "place": "Kejati Nusa Karya · Lantai Tujuh",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Dan yang satu lagi?",
+     "place": "Kejati Nusa Karya · Lantai Tujuh",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "endah",
+     "text": "Sama. (mematikan lampu lorong) Saya tidak menyiapkan apa-apa untuk kalau kamu tinggal.",
+     "place": "Kejati Nusa Karya · Lantai Tujuh",
+     "time": "Satu tahun kemudian"
     }
    ],
    "saga": 3
@@ -33103,15 +35677,51 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Juru kunci dermaga hanya berkata satu kali, kepada penyidik, sambil menggenggam batunya: \"Saya sudah bilang namanya saja yang baru, Pak.\""
-    },
-    {
-     "who": "meilani",
-     "text": "Yang diperiksa pertama kali justru saya, karena saya yang memegang kunci. Yang kedua Bapak, karena Bapak yang memegang pulpen."
+     "text": "Patroli menariknya masuk pelan-pelan, karena bannya tidak cukup. Lambungnya biru. Birunya masih menempel di tali tambat. Juru kunci dermaga berdiri di ujung papan dengan batu di tangan, tetapi ia tidak perlu lagi mengetuk.",
+     "place": "Dermaga Kayu · Muara Sagara",
+     "time": "Tujuh bulan kemudian · 05.15"
     },
     {
      "who": "narrator",
-     "text": "Tujuh bulan kemudian patroli menangkap sebuah kapal biru. Di ruang esnya ada sembilan orang. Lambungnya masih basah oleh cat."
+     "text": "\"Namanya saja yang baru, Pak,\" katanya kepada penyidik. Lalu ia membuka topinya, karena palka es sudah dibuka.",
+     "place": "Dermaga Kayu · Muara Sagara",
+     "time": "Tujuh bulan kemudian · 05.15"
+    },
+    {
+     "who": "narrator",
+     "text": "Sembilan orang. Yang paling muda memakai kaus tim sepak bola yang sama dengan anak Meilani.",
+     "place": "Dermaga Kayu · Muara Sagara",
+     "time": "Tujuh bulan kemudian · 05.15"
+    },
+    {
+     "who": "meilani",
+     "text": "Saya sudah menjelaskan soal kunci, soal gembok, soal risalah. (tidak duduk) Mereka memeriksa saya empat jam, Pak. Lalu saya tunjukkan penetapan lelangnya, dan mereka bertanya paraf siapa ini.",
+     "place": "Kejati Kepulauan Sagara · Ruang Pemeriksaan",
+     "time": "Dua hari kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Kamu bilang apa?",
+     "place": "Kejati Kepulauan Sagara · Ruang Pemeriksaan",
+     "time": "Dua hari kemudian"
+    },
+    {
+     "who": "meilani",
+     "text": "Saya bilang, paraf orang yang saya kira datang untuk menghitung ulang.",
+     "place": "Kejati Kepulauan Sagara · Ruang Pemeriksaan",
+     "time": "Dua hari kemudian"
+    },
+    {
+     "who": "gunadi",
+     "text": "Dokumennya lengkap! (kepada pemeriksa, kepada dinding, kepada siapa saja) Bapak lihat sendiri, tidak ada satu lembar pun yang kurang!",
+     "place": "Kejati Kepulauan Sagara · Ruang Pemeriksaan",
+     "time": "Dua hari kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Pemeriksa itu mengangguk dan membalik halaman. Memang tidak ada yang kurang. Ia menghitungnya dua kali, seratus empat lembar, dan menaruh foto sembilan orang itu di atasnya sebagai lembar yang keseratus lima.",
+     "place": "Kejati Kepulauan Sagara · Ruang Pemeriksaan",
+     "time": "Dua hari kemudian"
     }
    ],
    "saga": 3
@@ -33124,16 +35734,40 @@ window.VN_DATA = {
    "desc": "Kamu melompat ke perahu karet pertama. Perahu itu ditemukan dua hari kemudian, terbalik, tanpa penumpang.",
    "epilogue": [
     {
-     "who": "rendra",
-     "text": "Dia mendengar orang di palka itu berteriak, kata anak buah saya. Saya juga mendengarnya. Bedanya, saya menghitung sampai sepuluh."
+     "who": "narrator",
+     "text": "Perahu karet itu ditemukan terbalik di dekat karang, dua hari sesudahnya. Mesinnya masih hangat oleh matahari. Rendra menulis namamu di laporan, lalu menghapus kata \"gugur\" dan menggantinya dengan \"belum kembali\".",
+     "place": "Pelabuhan Patroli · Muara Sagara",
+     "time": "Hari kelima"
     },
     {
-     "who": "yusran",
-     "text": "Jadwal yang benar hanya diketahui tiga orang. Saya tidak termasuk. Saya ingin Bapak tahu, kali itu bukan saya."
+     "who": "rendra",
+     "text": "Dia mendengar bunyi itu dan langsung melompat. Saya juga mendengarnya, Bu. Saya menghitung sampai sepuluh dulu. Aturannya sepuluh. (tidak bisa meneruskan) Saya sampai di hitungan enam.",
+     "place": "Pelabuhan Patroli · Muara Sagara",
+     "time": "Hari kelima"
     },
     {
      "who": "narrator",
-     "text": "Namamu diukir di tugu dermaga. Setiap pagi pukul lima, seseorang meletakkan secangkir kopi di bawahnya."
+     "text": "Ibu datang naik dua bus dan satu kapal, dengan tas belanja. Ia tidak menangis di depan orang-orang berseragam itu. Ia minta melihat pelampung yang sejenis, membaliknya, dan menarik jahitannya kuat-kuat dengan kuku ibu jari.",
+     "place": "Pelabuhan Patroli · Muara Sagara",
+     "time": "Hari kelima"
+    },
+    {
+     "who": "ibu",
+     "text": "Ini benang nilon. Tidak putus kena air garam. (mengembalikannya kepada Rendra) Jadi tolong dicari lagi, ya, Pak. Dia pakai yang begini.",
+     "place": "Pelabuhan Patroli · Muara Sagara",
+     "time": "Hari kelima"
+    },
+    {
+     "who": "yusran",
+     "text": "Yang tahu jadwal sebenarnya hanya tiga orang. Saya bukan salah satunya. (menaruh dua cangkir di meja, lalu memandang cangkir kedua) Saya sudah menjual banyak hal, Pak Rendra. Yang ini tidak. Tidak akan ada yang percaya, dan itu harga yang wajar.",
+     "place": "Kejati Kepulauan Sagara · Ruang Pengawasan",
+     "time": "Malam itu"
+    },
+    {
+     "who": "narrator",
+     "text": "Di tugu dermaga ada satu nama yang hurufnya lebih baru dari yang lain. Setiap pagi sebelum melaut, para nelayan mengetuknya dua kali dengan buku jari, seperti mengetuk pintu orang yang mungkin masih tidur.",
+     "place": "Pelabuhan · Muara Sagara",
+     "time": "Setahun kemudian · 05.00"
     }
    ],
    "saga": 3
@@ -33146,16 +35780,58 @@ window.VN_DATA = {
    "desc": "Kamu tidak kembali ke Nusa Karya. Kamu menjaga laut yang tidak pernah lagi sekosong dulu.",
    "epilogue": [
     {
+     "who": "narrator",
+     "text": "Dermaga itu sekarang kosong, dan kosong yang ini membuat orang tenang. Tidak ada kapal yang dicat ulang. Meilani datang setiap Minggu dengan anaknya, dua joran, dan bekal yang selalu kebanyakan.",
+     "place": "Pelabuhan · Muara Sagara",
+     "time": "Dua bulan kemudian"
+    },
+    {
      "who": "meilani",
-     "text": "Dermaga sudah sepi, Pak. Dulu saya takut kalau sepi. Sekarang saya bawa anak saya memancing di situ."
+     "text": "Dia mengganti tulisannya, Pak. Pekerjaan ibu. (menunjukkan buku sekolah yang sudah lecek) \"Mama kerja menjaga laut.\" Kata gurunya terlalu muluk. Saya bilang biarkan.",
+     "place": "Pelabuhan · Muara Sagara",
+     "time": "Dua bulan kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Umpannya sudah dimakan dari tadi.",
+     "place": "Pelabuhan · Muara Sagara",
+     "time": "Dua bulan kemudian"
+    },
+    {
+     "who": "meilani",
+     "text": "Biarkan juga.",
+     "place": "Pelabuhan · Muara Sagara",
+     "time": "Dua bulan kemudian"
     },
     {
      "who": "narrator",
-     "text": "Dua bulan setelah teleponnya, satu berita dari Bandar Karya membuatmu memutar ulang percakapan terakhir itu berkali-kali. \"Lebih selamat daripada yang kamu kira.\" Kamu tidak pernah tahu apa yang ia ketahui malam itu."
+     "text": "Ponselmu bergetar tiga kali di saku, lalu tidak berhenti. Berita dari Bandar Karya. Kamu membacanya berdiri, dan tahu-tahu kamu sudah duduk di papan dermaga.",
+     "place": "Pelabuhan · Muara Sagara",
+     "time": "Dua bulan kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "\"Mungkin itu pilihan yang lebih selamat daripada yang kamu kira.\" Itu kalimat terakhirnya di telepon. Kamu memutarnya lagi malam itu, dan besoknya, dan tahun berikutnya. Nadanya tidak seperti orang memperingatkan. Nadanya lega.",
+     "place": "Pelabuhan · Muara Sagara",
+     "time": "Dua bulan kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Bu Meilani. Kalau ada orang yang sudah tahu sesuatu akan terjadi, dan ia hanya bilang \"saya mengerti\". Itu apa namanya?",
+     "place": "Pelabuhan · Muara Sagara",
+     "time": "Dua bulan kemudian"
+    },
+    {
+     "who": "meilani",
+     "text": "(menggulung senarnya pelan-pelan) Di sini kami menyebutnya air surut, Pak. Orang yang tidak kenal laut mengira itu tandanya aman.",
+     "place": "Pelabuhan · Muara Sagara",
+     "time": "Dua bulan kemudian"
     },
     {
      "who": "merpati",
-     "text": "\"Kamu menutup satu pelabuhan. Kapalnya masih ada. Pertanyaannya masih ada. Hanya kamu yang tidak lagi di dalam cerita ini.\""
+     "text": "\"Kamu menutup satu pelabuhan. Pertanyaanmu masih ada, tetapi bukan kamu lagi yang akan ditanya. Selamat memancing.\"",
+     "place": "Pelabuhan · Muara Sagara",
+     "time": "Dua bulan kemudian"
     }
    ],
    "saga": 3
@@ -33169,15 +35845,57 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "mirah",
-     "text": "Dulu Nak Jaksa bilang saya bukan pencuri. Sekarang Nak Jaksa bilang saya penipu bank. Mana yang benar?"
+     "text": "Dulu Nak Jaksa bilang saya bukan pencuri. (menaruh tasbih plastik di meja, di sebelah surat panggilan) Sekarang di sini tertulis saya menipu bank dua ratus juta. Saya mau tanya saja. Yang benar yang mana? Biar saya bisa menjawab tetangga.",
+     "place": "Kejati Nusa Karya · Ruang Pemeriksaan",
+     "time": "Minggu berikutnya"
     },
     {
-     "who": "narrator",
-     "text": "Perkara Bank Karya runtuh di praperadilan massal. Kamu dicopot dari jabatan Aspidsus."
+     "who": "you",
+     "text": "Bu Mirah, ini hanya supaya yang lain mau bicara.",
+     "place": "Kejati Nusa Karya · Ruang Pemeriksaan",
+     "time": "Minggu berikutnya"
+    },
+    {
+     "who": "mirah",
+     "text": "Yang lain siapa, Nak? Kan saya yang dipanggil.",
+     "place": "Kejati Nusa Karya · Ruang Pemeriksaan",
+     "time": "Minggu berikutnya"
     },
     {
      "who": "danakilat",
-     "text": "Terima kasih, Pak. Anda menghemat biaya litigasi kami bertahun-tahun."
+     "text": "(di lorong, menjabat tanganmu dengan dua tangan) Terima kasih, Pak. Klien kami sempat khawatir akan dianggap lalai menjaga data. Sekarang kami justru korban. Tiga ribu empat ratus penipu!",
+     "place": "Kejati Nusa Karya · Ruang Pemeriksaan",
+     "time": "Minggu berikutnya"
+    },
+    {
+     "who": "narrator",
+     "text": "Telepon berdering pukul delapan tepat. Mesin jahit di ujung sana berhenti. Kali ini Ibu tidak bertanya apakah kamu sudah makan.",
+     "place": "Kejati Nusa Karya · Ruang Kerja",
+     "time": "Minggu malam"
+    },
+    {
+     "who": "ibu",
+     "text": "Ada surat dari kantormu. Untuk Bapak.",
+     "place": "Kejati Nusa Karya · Ruang Kerja",
+     "time": "Minggu malam"
+    },
+    {
+     "who": "you",
+     "text": "Bapak siapa, Bu?",
+     "place": "Kejati Nusa Karya · Ruang Kerja",
+     "time": "Minggu malam"
+    },
+    {
+     "who": "ibu",
+     "text": "Bapakmu. Karsono. Disuruh datang hari Rabu, jam sembilan, sebagai tersangka. (bunyi kertas dilipat, hati-hati) Yang tanda tangan kamu, {nama}. Ibu harus jawab apa? Orangnya sudah tidak bisa naik bus.",
+     "place": "Kejati Nusa Karya · Ruang Kerja",
+     "time": "Minggu malam"
+    },
+    {
+     "who": "narrator",
+     "text": "Empat puluh permohonan praperadilan dikabulkan dalam satu pagi. Hakim membaca nama mereka satu per satu, dan kamu diwajibkan duduk sampai selesai. Nomor 3.118 dinyatakan gugur karena pemohonnya meninggal enam belas tahun sebelum mengajukan kredit.",
+     "place": "Pengadilan Negeri Bandar Karya · Ruang Sidang",
+     "time": "Dua bulan kemudian"
     }
    ],
    "saga": 3
@@ -33190,16 +35908,52 @@ window.VN_DATA = {
    "desc": "Kamu menghentikan penyelidikan dana bencana karena tekanan Gubernur. Penghentian \"sementara\" itu berlangsung selamanya.",
    "epilogue": [
     {
+     "who": "narrator",
+     "text": "Penyelidikan itu dihentikan \"sampai pemulihan selesai\". Kamu datang untuk melihat pemulihannya. Ada gapura baru, dengan foto Ny. Melinda setinggi tiga meter. Di belakang gapura, terpal yang sama, sudah jadi abu-abu.",
+     "place": "Posko Pengungsi · Lembah Hijau",
+     "time": "Satu tahun kemudian"
+    },
+    {
      "who": "tiara",
-     "text": "Saya menyimpan foto-foto itu. Dua puluh tiga hari tanpa tenda. Suatu hari ada jaksa lain yang mau melihatnya."
+     "text": "Hari ketiga ratus sembilan puluh satu, Pak. (tidak menutup buku tulisnya) Saya masih mencatat. Awalnya buat Bapak. Sekarang buat siapa saja yang datang.",
+     "place": "Posko Pengungsi · Lembah Hijau",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Yang tujuh anak itu…",
+     "place": "Posko Pengungsi · Lembah Hijau",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "tiara",
+     "text": "Delapan. Yang kedelapan bulan Maret. Batuk. (membalik halaman, menunjukkan sebuah nama yang ditulis besar-besar supaya tidak salah eja) Bapak mau menyalinnya? Tidak apa-apa kalau tidak. Orang biasanya cuma memotret.",
+     "place": "Posko Pengungsi · Lembah Hijau",
+     "time": "Satu tahun kemudian"
     },
     {
      "who": "endah",
-     "text": "Saya di belakangmu, kata saya. Ternyata kamu tidak di depan."
+     "text": "Waktu Gubernur menelepon saya, saya bilang perkara berjalan. Saya bilang saya berdiri di belakangmu. (memutar layar komputernya kepadamu: surat penghentian, tanda tanganmu) Saya belum pernah berdiri di belakang tempat yang kosong.",
+     "place": "Kejati Nusa Karya · Ruang Kepala Kejaksaan Tinggi",
+     "time": "Sore itu"
+    },
+    {
+     "who": "you",
+     "text": "Saya kira cuma sementara, Bu.",
+     "place": "Kejati Nusa Karya · Ruang Kepala Kejaksaan Tinggi",
+     "time": "Sore itu"
+    },
+    {
+     "who": "endah",
+     "text": "Saya tahu. Yang selamanya memang jarang ditulis \"selamanya\".",
+     "place": "Kejati Nusa Karya · Ruang Kepala Kejaksaan Tinggi",
+     "time": "Sore itu"
     },
     {
      "who": "narrator",
-     "text": "Tahun berikutnya, Yayasan Kasih Bunda kembali ditunjuk sebagai penyalur bantuan bencana di provinsi tetangga."
+     "text": "Tahun itu Yayasan Kasih Bunda ditunjuk menyalurkan bantuan banjir di provinsi tetangga. Penunjukannya memakai lampiran dari kantormu: \"Tidak ditemukan alasan untuk melanjutkan penyelidikan.\"",
+     "place": "Kejati Nusa Karya · Ruang Kepala Kejaksaan Tinggi",
+     "time": "Sore itu"
     }
    ],
    "saga": 3
@@ -33212,16 +35966,57 @@ window.VN_DATA = {
    "desc": "Kamu melimpahkan berkas tiga mahasiswa yang kamu ragukan. Pembunuh Endah tidak pernah dicari.",
    "epilogue": [
     {
+     "who": "narrator",
+     "text": "Fikri mendengarkan putusannya sambil berdiri. Dua puluh tahun. Umurnya dua puluh satu. Ia menoleh ke meja jaksa, mencari sesuatu di sana, dan yang ditemukannya hanya kamu.",
+     "place": "Pengadilan Negeri Bandar Karya · Ruang Sidang",
+     "time": "Tujuh bulan kemudian"
+    },
+    {
      "who": "fikri",
-     "text": "Saya dihukum karena bom yang tidak saya buat, oleh jaksa yang menggantikan orang yang saya kagumi."
+     "text": "Saya demo soal tenda, Pak. Di bawah hujan. Bu Kajati yang mengirimi kami nasi bungkus. (borgolnya dipasang lagi) Bapak tahu itu, kan? Itu ada di berkas. Halaman dua belas.",
+     "place": "Pengadilan Negeri Bandar Karya · Ruang Sidang",
+     "time": "Tujuh bulan kemudian"
     },
     {
      "who": "narrator",
-     "text": "Lima tahun kemudian, rekaman CCTV warung itu beredar luas. Kamu sudah pensiun dini. Pertanyaannya tetap mengikutimu."
+     "text": "Kamu tahu. Kamu memberi garis bawah di halaman dua belas, malam sebelum kamu menandatangani P-21.",
+     "place": "Pengadilan Negeri Bandar Karya · Ruang Sidang",
+     "time": "Tujuh bulan kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Rekaman warung itu akhirnya beredar. Delapan belas detik. Lelaki berjaket hitam masuk ke kos dengan tas, keluar tanpa tas. Pukul 10.22. Nadia Suryana memasang jam itu sebagai judul.",
+     "place": "Kejati Nusa Karya · Ruang Kerja",
+     "time": "Lima tahun kemudian",
+     "wear": "you-2-sipil"
+    },
+    {
+     "who": "nadia",
+     "text": "Kutipannya satu kalimat saja. Kapan pertama kali kamu melihat rekaman ini?",
+     "place": "Kejati Nusa Karya · Ruang Kerja",
+     "time": "Lima tahun kemudian",
+     "wear": "you-2-sipil"
+    },
+    {
+     "who": "you",
+     "text": "Lima tahun lalu.",
+     "place": "Kejati Nusa Karya · Ruang Kerja",
+     "time": "Lima tahun kemudian",
+     "wear": "you-2-sipil"
+    },
+    {
+     "who": "narrator",
+     "text": "Di ujung sambungan, bunyi ketikannya berhenti. Kamu menunggu pertanyaan berikutnya. Ia tidak bertanya lagi, dan esok paginya kalimatmu dimuat apa adanya.",
+     "place": "Kejati Nusa Karya · Ruang Kerja",
+     "time": "Lima tahun kemudian",
+     "wear": "you-2-sipil"
     },
     {
      "who": "galang",
-     "text": "(di suatu tempat, menyetel dua jam tangan) Saya selalu tepat waktu. Kalian selalu terlambat."
+     "text": "(menyetel dua jam tangan di atas meja, yang kiri lalu yang kanan) Lima tahun, dua bulan, sembilan hari. (mendekatkan keduanya ke telinga) Kalian pelan sekali.",
+     "place": "Kamar Kos · alamat tidak diketahui",
+     "time": "Malam yang sama",
+     "wear": "you-2-sipil"
     }
    ],
    "saga": 3
@@ -33234,16 +36029,46 @@ window.VN_DATA = {
    "desc": "Kamu berlari ke arah vila di bawah tembakan. Penembak itu sudah menunggumu sejak lama.",
    "epilogue": [
     {
+     "who": "narrator",
+     "text": "Wibisono keluar dari vila dengan tangan di atas kepala, memakai piyama dan sepatu yang tertukar. Pasukan yang ditunggu memang baru tiba. Tidak ada yang berlari.",
+     "place": "Bukit Pinus · Jalan Berbatu",
+     "time": "Sepuluh menit kemudian · 05.02"
+    },
+    {
      "who": "maya",
-     "text": "Wibisono tertangkap sepuluh menit kemudian. Sepuluh menit. Bapak cukup menunggu sepuluh menit."
+     "text": "(berlutut di jalan berbatu, tangannya tidak mau lepas dari seragammu) Sepuluh menit. Saya bilang jangan. Bapak dengar, kan? Saya tahu Bapak dengar, karena Bapak menoleh.",
+     "place": "Bukit Pinus · Jalan Berbatu",
+     "time": "Sepuluh menit kemudian · 05.02"
+    },
+    {
+     "who": "wibisono",
+     "text": "Siapa yang tertembak? (melihat, lalu lama tidak bersuara) Saya sebenarnya mau menyerah, Nak. Saya menunggu ada yang mengetuk.",
+     "place": "Bukit Pinus · Jalan Berbatu",
+     "time": "Sepuluh menit kemudian · 05.02"
     },
     {
      "who": "dimas",
-     "text": "Saya kehilangan dua orang dalam setahun. Persis seperti yang saya takutkan."
+     "text": "Saya mengangkat peti Bu Endah belum setahun yang lalu. Sekarang kamu. (memegang sapu tangan yang sudah tidak berguna) Alya bertanya apa Om juga naik tangga yang tinggi. Saya jawab iya. Saya bilang Om lari.",
+     "place": "TPU Rengasgede",
+     "time": "Tiga hari kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Ibu memeriksa seragam itu untuk terakhir kalinya sebelum petinya ditutup. Ada satu lubang kecil di dada kiri. Ia mengeluarkan jarum dari kerah bajunya, dan semua orang menunggu, dan tidak ada satu pun pejabat yang berani melihat jam.",
+     "place": "TPU Rengasgede",
+     "time": "Tiga hari kemudian"
+    },
+    {
+     "who": "ibu",
+     "text": "Dari luar tidak kelihatan. (menggigit putus benangnya) Tapi dia pasti tahu.",
+     "place": "TPU Rengasgede",
+     "time": "Tiga hari kemudian"
     },
     {
      "who": "merpati",
-     "text": "\"Kamu berlari terlalu cepat ke arah yang benar. Itu juga cara untuk kalah.\""
+     "text": "\"Aku mengirim surat ke alamat yang sudah kosong. Kamu berlari ke arah yang benar. Tidak ada yang mengajarimu bahwa itu juga bisa ditunggu.\"",
+     "place": "TPU Rengasgede",
+     "time": "Tiga hari kemudian"
     }
    ],
    "saga": 3
@@ -33257,15 +36082,45 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Ponsel Dodi ditemukan di saluran air Pasar Subuh tiga hari kemudian. Dodi tidak pernah ditemukan. BNN menghentikan kerja sama dengan Kejati Nusa Karya, dan Irawati Siahaan meminta mutasi."
+     "text": "Ponselnya ditemukan tukang ikan di saluran air, terbungkus plastik es. Layarnya masih menyala. Ada sebelas panggilan tak terjawab dari \"Mama\", dan satu pesan yang belum terkirim kepada nomor Irawati: \"Bu, saya diikuti. Saya belok ke mana?\"",
+     "place": "Pasar Subuh Bandar Karya",
+     "time": "Tiga hari kemudian · 04.30"
     },
     {
      "who": "irawati",
-     "text": "Bapak bilang penyamaran harus dijaga. Penyamaran siapa, Pak? Anak itu tidak menyamar. Anak itu percaya."
+     "text": "Saya baca ulang radio malam itu, Pak. Saya mengetiknya sendiri buat laporan. \"Tarik semua. Penyamaran harus dijaga.\" (melipat kertas itu menjadi persegi kecil) Penyamaran siapa? Anak itu tidak menyamar. Dia pakai nama aslinya.",
+     "place": "Pasar Subuh Bandar Karya",
+     "time": "Tiga hari kemudian · 04.30"
+    },
+    {
+     "who": "you",
+     "text": "Kita masih mencari.",
+     "place": "Pasar Subuh Bandar Karya",
+     "time": "Tiga hari kemudian · 04.30"
+    },
+    {
+     "who": "irawati",
+     "text": "Ibunya juga. Beliau di depan kantor saya sejak Senin. Bawa rantang. Bapak mau turun, atau saya lagi?",
+     "place": "Pasar Subuh Bandar Karya",
+     "time": "Tiga hari kemudian · 04.30"
+    },
+    {
+     "who": "narrator",
+     "text": "Ibu Dodi tidak menuduh siapa pun. Ia hanya ingin tahu anaknya pakai jaket atau tidak malam itu, karena di pasar dingin. Kamu membuka mulut, dan baru sadar bahwa kamu melihat anak itu di layar selama dua puluh menit dan tidak tahu jawabannya.",
+     "place": "Kejati Nusa Karya · Lobi",
+     "time": "Siang itu"
+    },
+    {
+     "who": "narrator",
+     "text": "BNN menarik diri dari kerja sama. Sipir berjaket hitam itu kembali bertugas hari Senin, dengan surat cuti yang sah. Paket berikutnya ditempel di tempat yang sama, dengan kurir yang lebih muda.",
+     "place": "Kejati Nusa Karya · Lobi",
+     "time": "Siang itu"
     },
     {
      "who": "merpati",
-     "text": "\"Batang yang mengorbankan tunasnya sendiri tidak akan pernah menjadi dahan.\""
+     "text": "\"Kamu menyelamatkan operasinya. Selamat. Operasi berikutnya butuh tunas yang baru.\"",
+     "place": "Kejati Nusa Karya · Lobi",
+     "time": "Siang itu"
     }
    ],
    "saga": 3
@@ -33279,15 +36134,45 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Penyidik yang memegang dompet itu terakhir terlihat di bandara dengan tiket sekali jalan. Aset sitaan tidak pernah kembali, dan Kalapas Benny Tarigan mengajukan praperadilan dengan dalil \"barang bukti dikuasai tanpa prosedur\". Ia menang."
+     "text": "Penyidik itu tidak masuk hari Senin. Hari Selasa kursinya masih kosong, dengan jaket tergantung di sandarannya. Hari Rabu Maya memeriksa saku jaket itu dan menemukan label harga yang belum dilepas.",
+     "place": "Kejati Nusa Karya · Ruang Bidang Tindak Pidana Khusus",
+     "time": "Tiga minggu kemudian"
     },
     {
      "who": "vania",
-     "text": "Kami sudah menyarankan dompet bersama dengan tanda tangan ganda, Pak. Tertulis, di surel jam dua pagi itu."
+     "text": "Keluar pukul 03.11, sekali transaksi, empat ratus ribu. (membagikan layarnya) Alamat tujuannya sudah dipecah jadi sembilan puluh. Saya bisa menunjukkan ke mana perginya, Pak. Saya cuma tidak bisa memintanya kembali.",
+     "place": "Kejati Nusa Karya · Ruang Bidang Tindak Pidana Khusus",
+     "time": "Tiga minggu kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Kalau saya bilang ini kelalaian satu orang?",
+     "place": "Kejati Nusa Karya · Ruang Bidang Tindak Pidana Khusus",
+     "time": "Tiga minggu kemudian"
+    },
+    {
+     "who": "vania",
+     "text": "Surel saya pukul dua pagi itu menyebut dompet bersama, tiga pemegang kunci, seratus delapan puluh kata. Balasan Bapak dua kata. (membacakannya) \"Orang saya.\"",
+     "place": "Kejati Nusa Karya · Ruang Bidang Tindak Pidana Khusus",
+     "time": "Tiga minggu kemudian"
     },
     {
      "who": "hadi",
-     "text": "Aset digital itu seperti kepercayaan, Pak Kajati. Sekali berpindah tangan tanpa catatan, tidak ada yang bisa membuktikan siapa pemiliknya."
+     "text": "Klien saya dituduh menguasai aset yang asal-usulnya gelap, Yang Mulia. (menoleh sopan ke mejamu) Pemohon bertanya, dengan segala hormat: aset itu sekarang di mana?",
+     "place": "Pengadilan Negeri Bandar Karya · Ruang Sidang",
+     "time": "Satu bulan kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Praperadilan Kalapas Benny Tarigan dikabulkan dalam dua puluh menit. Ia keluar lewat pintu depan dan menyalami petugas pengadilan satu per satu.",
+     "place": "Pengadilan Negeri Bandar Karya · Ruang Sidang",
+     "time": "Satu bulan kemudian"
+    },
+    {
+     "who": "ratih",
+     "text": "(telepon) Pak, saya baca beritanya. Akunnya atas nama saya, ya? Yang hilang itu? (menghela napas panjang) Berarti sekarang saya juga pencurinya, atau korbannya? Formulirnya beda soalnya.",
+     "place": "Pengadilan Negeri Bandar Karya · Ruang Sidang",
+     "time": "Satu bulan kemudian"
     }
    ],
    "saga": 3
@@ -33301,20 +36186,72 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Kamu memilih tetap di Nusa Karya. Peta 214 akar Tunas tergantung di ruang perang sampai titik terakhir dicoret."
+     "text": "Peta itu sudah menguning. Dua ratus empat belas titik, dan dua ratus sebelas di antaranya dicoret, masing-masing dengan tanggal dan paraf yang berbeda-beda, karena kamu tidak pernah mau mencoretnya sendirian.",
+     "place": "Kejati Nusa Karya · Ruang Perang",
+     "time": "Lima tahun kemudian"
+    },
+    {
+     "who": "sari",
+     "text": "Tinggal tiga, Pak. Nomor lima, nomor delapan puluh, dan yang ini. (menunjuk titik yang tidak punya nama kota, hanya nama jalan) Jalan Merdeka. Ini bukan di provinsi kita.",
+     "place": "Kejati Nusa Karya · Ruang Perang",
+     "time": "Lima tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Memang bukan.",
+     "place": "Kejati Nusa Karya · Ruang Perang",
+     "time": "Lima tahun kemudian"
+    },
+    {
+     "who": "sari",
+     "text": "Terus kenapa ada di peta kita?",
+     "place": "Kejati Nusa Karya · Ruang Perang",
+     "time": "Lima tahun kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu tidak menjawab. Di laci ada surat Endah yang menjelaskannya, dan surat itu berakhir dengan pertanyaan yang ditujukan kepada orang yang bersedia pindah ke ibu kota.",
+     "place": "Kejati Nusa Karya · Ruang Perang",
+     "time": "Lima tahun kemudian"
     },
     {
      "who": "fikri",
-     "text": "Sistem peringatan longsor kami sudah dipasang di tiga desa. Kalau Bapak lewat, mampirlah. Kami beri nama alatnya \"Endah\".",
+     "text": "Sensornya di atas sana, Pak, di bawah pohon itu. Kalau tanahnya bergeser dua milimeter, sirenenya bunyi. (menepuk kotak logam bercat kuning) Warga yang memberi nama. \"Endah sudah bangun,\" kata mereka, terus semua orang turun.",
      "if": {
       "all": [
        "pemuda_bebas"
       ]
-     }
+     },
+     "place": "Desa Lembah Hijau",
+     "time": "Minggu berikutnya"
+    },
+    {
+     "who": "narrator",
+     "text": "Sirenenya diuji pukul sepuluh. Empat ratus orang turun dari lereng sambil mengobrol dan membawa ayam. Kamu berdiri di antara mereka sampai suaranya berhenti.",
+     "if": {
+      "all": [
+       "pemuda_bebas"
+      ]
+     },
+     "place": "Desa Lembah Hijau",
+     "time": "Minggu berikutnya"
+    },
+    {
+     "who": "narrator",
+     "text": "Di lereng yang dulu longsor, warga menanam pinus. Barisannya tidak lurus. Tiara mencatat tanggal tanamnya satu per satu di buku tulis yang sama.",
+     "if": {
+      "none": [
+       "pemuda_bebas"
+      ]
+     },
+     "place": "Desa Lembah Hijau",
+     "time": "Minggu berikutnya"
     },
     {
      "who": "merpati",
-     "text": "\"Kamu sudah tahu terlalu banyak untuk berhenti, dan terlalu sedikit untuk menang. Aku akan menunggu di dahan.\""
+     "text": "\"Kamu tahu terlalu banyak untuk tidur nyenyak, dan memilih tetap tinggal. Aku menunggumu di dahan cukup lama. Kursinya sekarang kuberikan kepada orang yang lebih mudah ditebak.\"",
+     "place": "Desa Lembah Hijau",
+     "time": "Minggu berikutnya"
     }
    ],
    "saga": 3,
@@ -33354,20 +36291,71 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Kamu memilih tetap menjadi Kajati Nusa Karya sampai SK berikutnya. Sel sembilan blok C dijadikan gudang alat olahraga. Sipir-sipir baru dilatih untuk melaporkan, bukan menerima."
+     "text": "Sel sembilan sekarang berisi enam bola voli, dua matras, dan gawang yang netnya dijahit sendiri oleh penghuni. Nomornya tidak diganti. Kepala regu yang baru menolak: supaya orang ingat, katanya.",
+     "place": "Lapas Kelas I · Blok C",
+     "time": "Tiga tahun kemudian"
+    },
+    {
+     "who": "irawati",
+     "text": "Bulan ini nol, Pak. Nol ponsel, nol paket. (tetap duduk menghadap pintu) Saya tidak percaya angka nol. Jadi saya datang memeriksa sendiri tiap Jumat dini hari. Sipirnya sudah menyediakan kursi untuk saya.",
+     "place": "Lapas Kelas I · Blok C",
+     "time": "Tiga tahun kemudian"
     },
     {
      "who": "dodi",
-     "text": "Saya kuliah lagi, Pak, lewat program di lapas. Jurusan saya akuntansi. Kata dosen saya, saya teliti mencatat. Saya bilang saya pernah belajar dari buku yang salah.",
+     "text": "Semester lima, Pak. Akuntansi. (menunjukkan buku kas koperasi lapas, kolomnya lurus sekali) Kata dosen saya, saya teliti mencatat keluar masuk barang. Saya bilang, itu pengalaman kerja.",
      "if": {
       "all": [
        "dodi_selamat"
       ]
-     }
+     },
+     "place": "Lapas Kelas I · Blok C",
+     "time": "Tiga tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Ibumu masih datang hari Jumat?",
+     "if": {
+      "all": [
+       "dodi_selamat"
+      ]
+     },
+     "place": "Lapas Kelas I · Blok C",
+     "time": "Tiga tahun kemudian"
+    },
+    {
+     "who": "dodi",
+     "text": "Masih. Sekarang bawa soal ujian. Beliau ikut kuliah juga, Pak. Katanya supaya ada temannya.",
+     "if": {
+      "all": [
+       "dodi_selamat"
+      ]
+     },
+     "place": "Lapas Kelas I · Blok C",
+     "time": "Tiga tahun kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Di papan pengumuman lapas ada daftar kunjungan keluarga. Setiap Jumat ada satu nama ibu yang tetap menandatanganinya, walau yang dijenguk sudah lama tidak ada di dalam. Tidak ada petugas yang menolaknya.",
+     "if": {
+      "none": [
+       "dodi_selamat"
+      ]
+     },
+     "place": "Lapas Kelas I · Blok C",
+     "time": "Tiga tahun kemudian"
+    },
+    {
+     "who": "vania",
+     "text": "(surel) Dompet penampung di Saint Corvin itu bergerak lagi tadi malam, Pak. Setelah tiga tahun diam. Nilainya kecil sekali, satu dolar. Saya rasa itu bukan transaksi. Itu orang mencoba apakah pintunya masih terkunci.",
+     "place": "Kejati Nusa Karya · Ruang Kerja",
+     "time": "Malam itu"
     },
     {
      "who": "merpati",
-     "text": "\"Kamu menemukan satu akun di Saint Corvin. Di sana ada dua juta perusahaan. Yang kamu temukan hanya pintu belakangnya.\""
+     "text": "\"Satu akun yang kamu temukan itu hanya pintu belakang. Gedungnya punya dua juta kamar. Tetapi baiklah. Dinding yang satu ini memang runtuh, dan aku ikut senang mendengarnya.\"",
+     "place": "Kejati Nusa Karya · Ruang Kerja",
+     "time": "Malam itu"
     }
    ],
    "saga": 3,
@@ -33393,15 +36381,57 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Gubernur Surya Atmaja menjalani persidangan panjang. Beberapa cabang Tunas tumbuh lagi dengan nama baru di provinsi lain."
+     "text": "Sidang Gubernur Surya Atmaja sudah sampai ke tingkat kasasi. Fotonya masih tergantung di dua kantor camat. Setiap kali diturunkan, ada yang memasangnya lagi malam-malam.",
+     "place": "Kejati Nusa Karya · Ruang Barang Bukti",
+     "time": "Tiga tahun kemudian"
     },
     {
      "who": "sari",
-     "text": "Saya masih menyimpan berkas identifikasi Bu Endah di brankas saya. Bapak tahu kenapa."
+     "text": "Bapak pensiun besok, jadi ini harus Bapak putuskan hari ini. (membuka brankas kecil, mengeluarkan satu map) Berkas identifikasi Bu Endah. Saya simpan terpisah. Bapak tahu kenapa.",
+     "place": "Kejati Nusa Karya · Ruang Barang Bukti",
+     "time": "Tiga tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Sikat gigi.",
+     "place": "Kejati Nusa Karya · Ruang Barang Bukti",
+     "time": "Tiga tahun kemudian"
+    },
+    {
+     "who": "sari",
+     "text": "Sikat gigi. Dikirim asisten rumah tangga yang tidak pernah ada di daftar gaji mana pun. (tidak menyerahkan mapnya, tidak juga menyimpannya) Kalau saya kirim ke Jakarta, orang akan bilang saya gila. Kalau saya simpan, saya yang akan gila.",
+     "place": "Kejati Nusa Karya · Ruang Barang Bukti",
+     "time": "Tiga tahun kemudian"
     },
     {
      "who": "narrator",
-     "text": "Kamu menjadi Kajati sampai masa jabatanmu habis. Undangan ke Jakarta datang sekali lagi, lalu berhenti datang."
+     "text": "Kalian berdua memandang map itu. Di lobi, foto Endah menghadap ke pintu masuk, seperti sedang menunggu seseorang datang terlambat.",
+     "place": "Kejati Nusa Karya · Ruang Barang Bukti",
+     "time": "Tiga tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Taruh di berkas serah terima. Lembar paling atas. Biar Kajati berikutnya yang membacanya.",
+     "place": "Kejati Nusa Karya · Ruang Barang Bukti",
+     "time": "Tiga tahun kemudian"
+    },
+    {
+     "who": "sari",
+     "text": "Kalau dia tidak membaca?",
+     "place": "Kejati Nusa Karya · Ruang Barang Bukti",
+     "time": "Tiga tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Kajati yang tidak membaca lembar paling atas, Mbak, tidak akan kita titipi yang lain juga.",
+     "place": "Kejati Nusa Karya · Ruang Barang Bukti",
+     "time": "Tiga tahun kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Undangan ke Jakarta datang sekali lagi sesudah itu, lalu berhenti. Di perpisahanmu, seseorang mengirim karangan melati tanpa nama. Sari memeriksa pitanya, tokonya, lalu nomor telepon tokonya. Nomornya tidak tersambung.",
+     "place": "Kejati Nusa Karya · Ruang Barang Bukti",
+     "time": "Tiga tahun kemudian"
     }
    ],
    "saga": 3,
@@ -33420,15 +36450,45 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Perkara-perkara besar berjalan setengah jalan. Sebagian pelaku dihukum, sebagian lagi bebas dengan cara yang tidak pernah kamu pahami sepenuhnya."
+     "text": "Separuh perkaramu sampai ke pengadilan. Separuh yang lain berhenti di tempat-tempat yang tidak bisa kamu tunjuk dengan jari: berkas yang kurang satu lampiran, saksi yang pindah alamat, hakim yang mendadak cuti.",
+     "place": "Kejati Nusa Karya · Lobi",
+     "time": "Satu tahun kemudian"
     },
     {
      "who": "maya",
-     "text": "Saya belajar banyak dari Bapak. Termasuk apa yang tidak boleh saya ulangi."
+     "text": "Saya berangkat naik bus jam empat, Pak. (menyandarkan kopernya di bawah foto Endah) Saya mau pamit yang benar. Jadi saya sudah menulis tiga kalimat, terus saya coret dua.",
+     "place": "Kejati Nusa Karya · Lobi",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Yang tersisa apa?",
+     "place": "Kejati Nusa Karya · Lobi",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "maya",
+     "text": "\"Terima kasih, saya belajar banyak.\" (mencoba tersenyum) Yang saya coret itu contoh-contohnya.",
+     "place": "Kejati Nusa Karya · Lobi",
+     "time": "Satu tahun kemudian"
     },
     {
      "who": "narrator",
-     "text": "Di laci, surat Endah masih tersimpan. \"Jangan pernah percaya sesuatu sudah selesai hanya karena semua orang mengatakannya.\""
+     "text": "Ia menyalamimu. Di pintu putar ia berhenti, kembali, dan memberikan buku catatannya kepadamu. Semua keputusanmu selama tiga tahun ada di situ, dengan jam dan tanggal. Di pinggir beberapa halaman ada tanda tanya kecil dengan pensil.",
+     "place": "Kejati Nusa Karya · Lobi",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Tanda tanyanya tujuh belas. Kamu membaca satu per satu di bawah lampu meja, dan di setiap halaman kamu masih ingat alasan yang dulu kamu pakai. Alasan-alasan itu semuanya terdengar masuk akal. Itu yang membuatmu tidak bisa tidur.",
+     "place": "Kejati Nusa Karya · Ruang Kerja",
+     "time": "Malam itu"
+    },
+    {
+     "who": "narrator",
+     "text": "Di laci, surat Endah: \"Jangan pernah percaya sesuatu sudah selesai hanya karena semua orang mengatakannya.\" Kamu mengambil pensil dan menulis di tanda tanya yang pertama: \"Betul.\"",
+     "place": "Kejati Nusa Karya · Ruang Kerja",
+     "time": "Malam itu"
     }
    ],
    "saga": 3
@@ -33442,15 +36502,57 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Tangkapan layar itu terbit di media tiga bulan kemudian. Kamu dan Dimas diperiksa bersama. Tidak ada lagi yang bisa kamu lindungi."
+     "text": "Kalian diperiksa di dua ruangan yang bersebelahan. Dindingnya tipis. Kamu bisa mendengar Dimas batuk, dan kamu tahu dari batuknya bahwa ia tidak tidur.",
+     "place": "Gedung Bundar · Ruang Pemeriksaan",
+     "time": "Tiga bulan kemudian"
+    },
+    {
+     "who": "maya",
+     "text": "Saya yang diminta memeriksa Bapak. Saya sudah menolak dua kali. (menyalakan perekam, lalu tidak langsung bertanya) Di foto ini ada dua gelas teh di pagar atap. Tehnya tidak diminum. Bapak ingat?",
+     "place": "Gedung Bundar · Ruang Pemeriksaan",
+     "time": "Tiga bulan kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Saya ingat.",
+     "place": "Gedung Bundar · Ruang Pemeriksaan",
+     "time": "Tiga bulan kemudian"
+    },
+    {
+     "who": "maya",
+     "text": "Tanggal empat log cadangan dihapus dari akun Bapak. Pukul dua pagi. Kenapa pukul dua, Pak?",
+     "place": "Gedung Bundar · Ruang Pemeriksaan",
+     "time": "Tiga bulan kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Saya kira tidak ada yang bangun.",
+     "place": "Gedung Bundar · Ruang Pemeriksaan",
+     "time": "Tiga bulan kemudian"
     },
     {
      "who": "dimas",
-     "text": "Saya minta kamu melindungi saya, dan kamu melakukannya. Itu kesalahan terbesar kita berdua."
+     "text": "(dikawal, melewatimu, meminta waktu satu menit) Saya naik ke atap itu untuk menyerah. Saya bawa teh supaya tangan saya ada kerjaannya. Terus kamu bilang tidak pernah ada yang terjadi.",
+     "place": "Gedung Bundar · Lorong Ruang Pemeriksaan",
+     "time": "Sore itu"
+    },
+    {
+     "who": "you",
+     "text": "Saya memikirkan Alya.",
+     "place": "Gedung Bundar · Lorong Ruang Pemeriksaan",
+     "time": "Sore itu"
+    },
+    {
+     "who": "dimas",
+     "text": "Saya juga. Setiap malam. Itu yang dulu mereka pakai kepada saya. (borgolnya beradu) Sekarang dia punya ayah di dalam dan om di dalam. Kamu tahu siapa yang menjemputnya sekolah kemarin? Orang yayasan.",
+     "place": "Gedung Bundar · Lorong Ruang Pemeriksaan",
+     "time": "Sore itu"
     },
     {
      "who": "merpati",
-     "text": "\"Kesetiaan yang menutupi kejahatan bukan kesetiaan. Itu borgol yang kamu pakai sendiri.\""
+     "text": "\"Kamu tidak dibeli. Kamu bahkan tidak ditawar. Kamu memberikannya, karena sayang. Mereka menghemat banyak sekali.\"",
+     "place": "Gedung Bundar · Lorong Ruang Pemeriksaan",
+     "time": "Sore itu"
     }
    ],
    "saga": 4
@@ -33464,15 +36566,51 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Putusan kasasi yang kamu menangkan dibatalkan dalam peninjauan kembali. Menteri Iskandar dan Lintang bebas."
+     "text": "Buku catatan Teddy Kurniawan disita dalam perkara lain. Isinya dua kolom, seperti buku warung: siapa membayar, dan siapa menerima \"bonus\". Namamu ada di kolom kedua, halaman tiga, dengan tulisan tangan yang bagus sekali.",
+     "place": "Gedung Bundar · Ruang Jaksa Agung Muda Tindak Pidana Khusus",
+     "time": "Satu tahun kemudian"
     },
     {
      "who": "maya",
-     "text": "Ia menawarkan hal yang sama ke dua pihak, Pak. Bedanya, pihak sana merekam pembicaraannya."
+     "text": "Dia mencatat tanggal, jam, sama kutipannya. (membacakan) \"Kalau memang gratis, silakan. — JAM Pidsus.\" Dia memberi tanda bintang, Pak. Itu satu-satunya bintang di buku ini.",
+     "place": "Gedung Bundar · Ruang Jaksa Agung Muda Tindak Pidana Khusus",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Kita menang karena buktinya kuat. Kamu tahu itu. Kamu yang menyusunnya.",
+     "place": "Gedung Bundar · Ruang Jaksa Agung Muda Tindak Pidana Khusus",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "maya",
+     "text": "Saya tahu. Hakim agungnya juga tahu. Sekarang coba Bapak buktikan.",
+     "place": "Gedung Bundar · Ruang Jaksa Agung Muda Tindak Pidana Khusus",
+     "time": "Satu tahun kemudian"
     },
     {
      "who": "teddy",
-     "text": "Saya menjual kesan, Pak. Anda membelinya. Itu bisnis."
+     "text": "Pak Jaksa! Maaf tempatnya sempit. (menarikkan kursi untukmu, masih seperti tuan rumah) Saya mau meluruskan sesuatu. Saya tidak pernah menghubungi satu hakim pun. Tidak perlu. Saya cuma menebak, terus saya jual tebakannya.",
+     "place": "Lapas Kelas I · Ruang Kunjungan",
+     "time": "Bulan berikutnya"
+    },
+    {
+     "who": "you",
+     "text": "Jadi kasasi itu…",
+     "place": "Lapas Kelas I · Ruang Kunjungan",
+     "time": "Bulan berikutnya"
+    },
+    {
+     "who": "teddy",
+     "text": "Murni! Menang sendiri! (tertawa, benar-benar senang) Itu lucunya. Bapak tidak membeli apa-apa. Tapi Bapak mau. Di pengadilan, itu lebih mahal.",
+     "place": "Lapas Kelas I · Ruang Kunjungan",
+     "time": "Bulan berikutnya"
+    },
+    {
+     "who": "narrator",
+     "text": "Putusan itu diuji lagi lewat peninjauan kembali, dan orang-orang yang dulu kamu tuntut dengan bukti yang sah keluar lewat pintu depan. Lintang mengirim karangan bunga ke kantormu. Pitanya bertuliskan \"gratis\".",
+     "place": "Lapas Kelas I · Ruang Kunjungan",
+     "time": "Bulan berikutnya"
     }
    ],
    "saga": 4
@@ -33486,20 +36624,52 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Pemeriksaan akhirnya membuktikan video itu palsu. Tetapi upayamu menghapusnya terbukti nyata. Kamu diberhentikan dari jabatan."
+     "text": "Hasil laboratoriumnya bagus. Wajah di video itu buatan mesin, suaranya buatan mesin, dan kancing ketiganya miring dua milimeter. Pemeriksa membacakannya sampai habis. Lalu ia membuka map yang kedua.",
+     "place": "Gedung Bundar · Ruang Pemeriksaan",
+     "time": "Satu bulan kemudian",
+     "wear": "you-2-sipil"
+    },
+    {
+     "who": "narrator",
+     "text": "Map yang kedua tidak buatan mesin. Isinya sebelas telepon ke redaksi, tiga pesan suara, dan satu kalimatmu yang disalin utuh: \"Bilang saja ini demi kepentingan negara.\"",
+     "place": "Gedung Bundar · Ruang Pemeriksaan",
+     "time": "Satu bulan kemudian",
+     "wear": "you-2-sipil"
+    },
+    {
+     "who": "nadia",
+     "text": "Saya sudah bicara dengan ahli di empat kampus. Saya mau menulis bahwa kamu dijebak. Beritanya tinggal menunggu cetak. (meletakkan ponselnya di meja) Lalu kawanmu menelepon atasan saya. Suaranya asli, {nama}. Yang ini asli.",
+     "place": "Gedung Bundar · Ruang Pemeriksaan",
+     "time": "Satu bulan kemudian",
+     "wear": "you-2-sipil"
     },
     {
      "who": "johan",
-     "text": "Saya hanya membuat video dua puluh detik. Sisanya Anda kerjakan sendiri."
+     "text": "(di lorong, memegang sikumu dengan prihatin) Dua puluh detik. Cuma itu yang mereka buat, siapa pun mereka. Tiga puluh hari berikutnya Anda kerjakan sendiri. Saya sedih sekali melihatnya.",
+     "place": "Gedung Bundar · Ruang Pemeriksaan",
+     "time": "Satu bulan kemudian",
+     "wear": "you-2-sipil"
     },
     {
-     "who": "bagas",
-     "text": "Saya bisa membuktikan video itu palsu dalam seminggu, Pak. Bapak tidak mau menunggu seminggu.",
-     "if": {
-      "all": [
-       "bagas_pulih"
-      ]
-     }
+     "who": "ibu",
+     "text": "Ibu kan sudah bilang itu bukan kamu.",
+     "place": "Rumah Ibu · Rengasgede",
+     "time": "Minggu berikutnya",
+     "wear": "you-2-sipil"
+    },
+    {
+     "who": "you",
+     "text": "Iya, Bu.",
+     "place": "Rumah Ibu · Rengasgede",
+     "time": "Minggu berikutnya",
+     "wear": "you-2-sipil"
+    },
+    {
+     "who": "ibu",
+     "text": "Terus kenapa yang dicabut malah orang yang bilang itu kamu? (menggunting benang, memandangmu dari atas kacamata) Kalau ada noda, dicuci. Jangan kainnya digunting.",
+     "place": "Rumah Ibu · Rengasgede",
+     "time": "Minggu berikutnya",
+     "wear": "you-2-sipil"
     }
    ],
    "saga": 4
@@ -33513,19 +36683,51 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Tiga bulan kemudian kamu \"dipromosikan\" menjadi Staf Ahli Jaksa Agung. Ruangan lebih luas, tanpa satu pun berkas perkara."
+     "text": "Ruangannya dua kali lebih luas. Karpetnya baru. Ada tiga telepon di meja, dan tidak satu pun pernah berdering. Kamu membuka semua laci di hari pertama dan menemukan satu klip kertas.",
+     "place": "Gedung Bundar · Ruang Staf Ahli",
+     "time": "Tiga bulan kemudian"
     },
     {
      "who": "johan",
-     "text": "Anda orang baik, Pak. Orang baik selalu kami tempatkan di ruangan yang nyaman."
+     "text": "Betah? (membetulkan lukisan yang tidak miring) Anda tahu, tidak semua orang bisa diajak bicara baik-baik. Waktu itu saya menelepon, dan Anda menjawab, \"Hanya urusan administrasi.\" Saya langsung tahu kita akan cocok.",
+     "place": "Gedung Bundar · Ruang Staf Ahli",
+     "time": "Tiga bulan kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Rekaman Hakim Agung Paulus. Salinannya di laboratorium. Bapak tahu apa yang terjadi dengannya?",
+     "place": "Gedung Bundar · Ruang Staf Ahli",
+     "time": "Tiga bulan kemudian"
+    },
+    {
+     "who": "johan",
+     "text": "Rusak waktu migrasi data. Sayang sekali. (menutup pintu dari luar, pelan sekali) Pendingin ruangannya kalau terlalu dingin, bilang saja.",
+     "place": "Gedung Bundar · Ruang Staf Ahli",
+     "time": "Tiga bulan kemudian"
     },
     {
      "who": "paulus",
-     "text": "Saya menyimpan rekaman itu dua belas tahun. Anda menyimpannya dua minggu."
+     "text": "(surat, tulisan tangan) Saudara, saya menyimpan rekaman itu dua belas tahun, di bawah tumpukan majalah, karena saya menunggu orang yang tidak takut. Saya titipkan kepada Saudara. Bertahannya dua minggu.",
+     "place": "Gedung Bundar · Ruang Staf Ahli",
+     "time": "Tiga bulan kemudian"
     },
     {
      "who": "heru",
-     "text": "(surat tanpa nama, bertahun-tahun kemudian) Malam itu saya hampir bicara, Pak. Bapak yang menyuruh saya lupa."
+     "text": "(sudah tidak memakai tanda pengenal) Hari ini saya pensiun, Pak. Saya cuma mau bilang. Malam itu bibir saya sudah bergerak. Bapak lihat, kan? Saya sudah mau menyebut namanya.",
+     "place": "Gedung Bundar · Lantai Dasar",
+     "time": "Tahun terakhirmu"
+    },
+    {
+     "who": "you",
+     "text": "Saya kira saya melindungi Bapak.",
+     "place": "Gedung Bundar · Lantai Dasar",
+     "time": "Tahun terakhirmu"
+    },
+    {
+     "who": "heru",
+     "text": "Saya juga kira begitu. Lima tahun ini saya tetap mengantar surat beliau. (memberimu amplop cokelat, kosong) Ini yang malam itu jatuh di karpet. Isinya sudah lama tidak ada.",
+     "place": "Gedung Bundar · Lantai Dasar",
+     "time": "Tahun terakhirmu"
     }
    ],
    "saga": 4
@@ -33539,15 +36741,57 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Kamu memilih tetap menjadi JAM Pidsus. Perkara Wiratama berjalan lambat, tetapi tidak pernah berhenti."
+     "text": "Dimas lebih kurus dan lebih rapi. Ia membawa selembar kertas gambar yang dilipat delapan, dan membukanya dengan kuku supaya tidak sobek di lipatannya.",
+     "place": "Lapas Kelas I · Ruang Kunjungan",
+     "time": "Dua tahun kemudian"
     },
     {
      "who": "dimas",
-     "text": "(surat dari lapas) Alya bertanya kenapa Om tidak pernah datang. Saya bilang Om sedang menjaga jantung banyak orang lain. Datanglah sekali."
+     "text": "Alya sekarang kelas enam. Kakimu sudah digambar dua. Lihat. (menunjuk sosok paling tinggi) Ini kamu. Yang ini saya, di belakang garis-garis. Dia bilang garis itu hujan.",
+     "place": "Lapas Kelas I · Ruang Kunjungan",
+     "time": "Dua tahun kemudian"
     },
     {
-     "who": "merpati",
-     "text": "\"Kamu tidak datang ke Jalan Merdeka. Tidak apa-apa. Aku akan tetap mengawasi dahanmu, dari tempat yang lebih tinggi.\""
+     "who": "you",
+     "text": "Kamu bilang apa?",
+     "place": "Lapas Kelas I · Ruang Kunjungan",
+     "time": "Dua tahun kemudian"
+    },
+    {
+     "who": "dimas",
+     "text": "Saya bilang, hujannya empat tahun lagi. (tertawa sedikit, lalu tidak) Datangnya jangan setahun sekali. Saya punya bahan lelucon yang basi semua, tidak ada yang mau dengar.",
+     "place": "Lapas Kelas I · Ruang Kunjungan",
+     "time": "Dua tahun kemudian"
+    },
+    {
+     "who": "maya",
+     "text": "Wiratama Group mengajukan saksi yang keenam puluh. Hadi bilang masih ada empat puluh lagi. (menjatuhkan jadwal sidang di mejamu) Mereka menunggu Bapak pensiun.",
+     "place": "Gedung Bundar · Ruang Jaksa Agung Muda Tindak Pidana Khusus",
+     "time": "Malam itu"
+    },
+    {
+     "who": "you",
+     "text": "Kapan saksi yang terakhir?",
+     "place": "Gedung Bundar · Ruang Jaksa Agung Muda Tindak Pidana Khusus",
+     "time": "Malam itu"
+    },
+    {
+     "who": "maya",
+     "text": "Delapan bulan sesudah Bapak pensiun. Mereka menghitungnya. (duduk, membuka buku catatannya) Jadi saya juga menghitung. Saya baru pensiun dua puluh dua tahun lagi.",
+     "place": "Gedung Bundar · Ruang Jaksa Agung Muda Tindak Pidana Khusus",
+     "time": "Malam itu"
+    },
+    {
+     "who": "narrator",
+     "text": "Di asbak masih ada bekas kertas yang kamu bakar. Tidak pernah ada surat lagi. Kadang-kadang, sekitar pukul tujuh malam di hari Rabu, kamu melihat ke jam dan memikirkan sebuah meja di Jalan Merdeka Selatan, dengan dua cangkir di atasnya.",
+     "place": "Gedung Bundar · Ruang Jaksa Agung Muda Tindak Pidana Khusus",
+     "time": "Malam itu"
+    },
+    {
+     "who": "narrator",
+     "text": "Di kaca jendela seberang, seekor merpati hinggap, melihat ke dalam cukup lama, lalu terbang lebih tinggi.",
+     "place": "Gedung Bundar · Ruang Jaksa Agung Muda Tindak Pidana Khusus",
+     "time": "Malam itu"
     }
    ],
    "saga": 4,
@@ -33588,15 +36832,45 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Beberapa perkara besar selesai. Beberapa nama besar tetap di luar jangkauan, termasuk satu yang logonya huruf W emas."
+     "text": "Pesta perpisahanmu sederhana. Kue tar, organ tunggal, dan pidato Jaksa Agung yang memuji berita acaramu sebagai yang paling membosankan sepanjang sejarah korps. Semua orang tertawa. Tidak satu pun berita acara itu pernah dibatalkan hakim.",
+     "place": "Gedung Bundar · Aula",
+     "time": "Enam tahun kemudian"
     },
     {
      "who": "maya",
-     "text": "Bapak mengajari saya bahwa perkara besar dimenangkan di berita acara, bukan di konferensi pers."
+     "text": "Waktu saya baru di sini, Bapak menyuruh saya mengulang satu berita acara lima kali, karena saya menulis \"sekitar pukul sepuluh\". Saya menangis di toilet. (mengangkat gelasnya) Tahun lalu saya menyuruh anak buah saya mengulang enam kali.",
+     "place": "Gedung Bundar · Aula",
+     "time": "Enam tahun kemudian"
+    },
+    {
+     "who": "hasan",
+     "text": "Di kampus saya bacakan putusanmu sebagai penutup kuliah. Mahasiswa mengeluh tidak ada dramanya. Saya bilang, justru itu nilainya.",
+     "place": "Gedung Bundar · Aula",
+     "time": "Enam tahun kemudian"
     },
     {
      "who": "narrator",
-     "text": "Kamu pensiun sebagai JAM Pidsus. Di pesta perpisahan, seseorang menepuk bahumu dua kali, dan kamu menoleh terlalu cepat."
+     "text": "Televisi di pojok aula menyala tanpa suara. Sebuah gedung diresmikan. Di puncaknya ada huruf W berlapis emas, dan orang yang menggunting pitanya tidak menoleh ke kamera.",
+     "place": "Gedung Bundar · Aula",
+     "time": "Enam tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Itu di mana, Maya?",
+     "place": "Gedung Bundar · Aula",
+     "time": "Enam tahun kemudian"
+    },
+    {
+     "who": "maya",
+     "text": "Tidak jauh, Pak. Dari ruangan Bapak kelihatan, kalau tirainya dibuka.",
+     "place": "Gedung Bundar · Aula",
+     "time": "Enam tahun kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Waktu bersalam-salaman, seseorang di belakangmu menepuk bahumu dua kali. Kamu berbalik terlalu cepat sampai kuenya hampir jatuh. Ternyata hanya petugas katering, bertanya apakah piringmu sudah boleh diambil.",
+     "place": "Gedung Bundar · Aula",
+     "time": "Enam tahun kemudian"
     }
    ],
    "saga": 4,
@@ -33615,20 +36889,55 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Wiratama Group meresmikan smelter terbesar di Asia Tenggara. Kamu tidak diundang. Kamu tidak perlu diundang.",
+     "text": "Tidak ada yang memecatmu. SK-nya memakai kata \"pengabdian\" tiga kali. Kamu menjadi jaksa fungsional, dengan meja di ruangan berisi enam meja lain, semuanya milik orang yang dulu juga pernah penting.",
+     "place": "Gedung Bundar · Ruang Kerja",
+     "time": "Dua tahun kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Wiratama Group meresmikan smelter terbesar di Asia Tenggara. Undangannya sampai ke mejamu, tebal, dengan namamu ditulis tangan. Di sudut bawah ada tambahan kecil: \"Masih ingat kawan.\"",
      "if": {
       "all": [
        "baskara_deal"
       ]
-     }
+     },
+     "place": "Gedung Bundar · Ruang Kerja",
+     "time": "Dua tahun kemudian"
     },
     {
      "who": "narrator",
-     "text": "Kamu dipindahkan ke jabatan fungsional menjelang pensiun. Tidak ada yang memecatmu. Tidak ada yang perlu."
+     "text": "Lintang bebas. Iskandar menulis buku. Baskara Wiratama tidak menulis apa-apa. Namanya muncul di halaman ucapan terima kasih buku Iskandar, di antara nama istri dan nama anjingnya.",
+     "if": {
+      "none": [
+       "baskara_deal"
+      ]
+     },
+     "place": "Gedung Bundar · Ruang Kerja",
+     "time": "Dua tahun kemudian"
     },
     {
      "who": "hasan",
-     "text": "Di dahan, angin tidak pernah berhenti. Yang bisa kita lakukan hanyalah memilih ke arah mana kita condong."
+     "text": "Kamu tahu bedanya dahan sama ranting? (sudah tua, masuk tanpa permisi, membawa jeruk) Ranting patah tidak kedengaran. Dahan patah, orang satu kampung keluar rumah.",
+     "place": "Gedung Bundar · Ruang Kerja",
+     "time": "Dua tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Tidak ada yang keluar rumah, Pak.",
+     "place": "Gedung Bundar · Ruang Kerja",
+     "time": "Dua tahun kemudian"
+    },
+    {
+     "who": "hasan",
+     "text": "Tidak ada. (mengupas jeruknya, memberimu separuh) Itu yang saya pikirkan sepanjang jalan ke sini.",
+     "place": "Gedung Bundar · Ruang Kerja",
+     "time": "Dua tahun kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Kalian menghabiskan jeruk itu tanpa bicara. Bijinya kamu kumpulkan di atas nota dinas yang sudah tidak berlaku. Waktu Hasan pulang, kamu memasukkan satu biji ke dalam pot tanaman kantor. Entah kenapa. Tidak ada yang melihat.",
+     "place": "Gedung Bundar · Ruang Kerja",
+     "time": "Dua tahun kemudian"
     }
    ],
    "saga": 4
@@ -33642,15 +36951,51 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Dua tahun kemudian orang yang ia dukung memenangkan negeri ini, dan kamu mendapat kursi yang tidak pernah kamu minta. Pelantikanmu meriah."
-    },
-    {
-     "who": "kirana",
-     "text": "Kamu tidak pernah melanggar hukum, dan itu yang paling kusukai darimu. Kamu hanya tidak pernah memilih sendiri."
+     "text": "Pelantikanmu meriah. Ibu duduk di baris kedua dan tidak bertepuk tangan, karena tangannya memegang tas. Presiden yang baru menyalamimu sambil menyebut nama Ibu dengan lengkap. Kamu tidak pernah memberitahukannya.",
+     "place": "Rumah Dinas Jaksa Agung · Ruang Kerja",
+     "time": "Dua tahun kemudian"
     },
     {
      "who": "narrator",
-     "text": "Di laci kerjamu ada tumpukan amplop bercap merpati. Kamu tidak lagi membukanya. Kamu sudah tahu isinya: nama berikutnya."
+     "text": "Di laci ada dua belas amplop bercap merpati biru. Yang ketiga belas datang pagi ini. Kamu tidak perlu membukanya lagi. Lama-lama kamu bisa merasakan nama di dalamnya dari tebal kertasnya.",
+     "place": "Rumah Dinas Jaksa Agung · Ruang Kerja",
+     "time": "Dua tahun kemudian"
+    },
+    {
+     "who": "kirana",
+     "text": "Gubernur. Yang di selatan itu. Buktinya asli, seperti biasa. Kamu boleh memeriksanya tiga kali.",
+     "place": "Rumah Dinas Jaksa Agung · Ruang Kerja",
+     "time": "Dua tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Kalau saya periksa lawannya juga?",
+     "place": "Rumah Dinas Jaksa Agung · Ruang Kerja",
+     "time": "Dua tahun kemudian"
+    },
+    {
+     "who": "kirana",
+     "text": "Silakan. (mengaduk tehnya) Kamu bebas. Sejak dulu kamu bebas. Kamu hanya belum pernah sempat, ya?",
+     "place": "Rumah Dinas Jaksa Agung · Ruang Kerja",
+     "time": "Dua tahun kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu meminta daftar semua perkara besar dua tahun terakhir, lalu mewarnai peta dengan spidol merah untuk setiap pejabat yang jatuh. Maya membantumu tanpa bertanya. Pukul satu malam kalian berdiri melihat hasilnya.",
+     "place": "Gedung Bundar · Ruang Arsip",
+     "time": "Malam itu"
+    },
+    {
+     "who": "maya",
+     "text": "Rapi sekali, Pak. (suaranya datar) Seperti ada yang menyiangi kebun.",
+     "place": "Gedung Bundar · Ruang Arsip",
+     "time": "Malam itu"
+    },
+    {
+     "who": "narrator",
+     "text": "Ada satu kabupaten kecil yang tetap putih, karena kamu lupa. Kamu membuka tutup spidol, lalu berhenti, karena tidak ingat apakah kamu lupa, atau apakah tidak ada yang mengirimkannya.",
+     "place": "Gedung Bundar · Ruang Arsip",
+     "time": "Malam itu"
     }
    ],
    "saga": 5
@@ -33664,20 +37009,50 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Setahun kemudian, sebuah folder baru muncul di server yang tidak kamu kenal. Namanya: \"MERAH-2\". Profil pertamamu kini penuh."
+     "text": "Setahun yang bagus. DPR meloloskan anggaranmu tanpa rapat. Tiga hakim mengundurkan diri sebelum kamu selesai menyebut nama mereka. Kamu hanya perlu mengangkat telepon dan berkata, \"Kita sama-sama tahu, kan?\"",
+     "place": "Gedung Bundar · Ruang Tanpa Jendela",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Lalu pagi ini Maya memintamu turun. Di layar ada folder baru, di server yang bukan milikmu. Namanya \"MERAH-2\".",
+     "place": "Gedung Bundar · Ruang Tanpa Jendela",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "maya",
+     "text": "Profil Bapak yang pertama. (tidak duduk di sebelahmu) Dulu isinya satu baris. \"Belum ditemukan. Pantau.\" Sekarang sebelas halaman. Semua yang di situ Bapak lakukan sesudah kita membuka arsip ini.",
+     "place": "Gedung Bundar · Ruang Tanpa Jendela",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Siapa yang membuatnya?",
+     "place": "Gedung Bundar · Ruang Tanpa Jendela",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "maya",
+     "text": "Saya tidak tahu, Pak. Rizal Fahmi bilang bukan dia. Suaranya senang sekali waktu bilang begitu.",
+     "place": "Gedung Bundar · Ruang Tanpa Jendela",
+     "time": "Satu tahun kemudian"
     },
     {
      "who": "citra",
-     "text": "Saya melapor karena tidak ingin ada orang yang memegang arsip itu. Ternyata Bapak juga orang.",
+     "text": "Waktu saya melapor dulu, ibu saya bertanya apa saya tidak takut. Saya bilang, ada orang yang akan menutupnya. (memandang layar itu) Ibu saya ada di halaman tujuh, Pak. Sebagai \"tekanan yang disarankan\" terhadap saya. Yang menambahkan kantor Bapak.",
      "if": {
       "all": [
        "citra_dilindungi"
       ]
-     }
+     },
+     "place": "Gedung Bundar · Ruang Tanpa Jendela",
+     "time": "Satu tahun kemudian"
     },
     {
      "who": "kirana",
-     "text": "Sudah kubilang: pakai, atau orang lain yang akan memakainya. Aku tidak bilang keduanya tidak bisa terjadi sekaligus."
+     "text": "(telepon) Sudah kubilang, pakai, atau orang lain yang akan memakainya. Kamu lupa bertanya apakah bisa dua-duanya. (jeda) Mereka mau bertemu hari Kamis. Datang saja. Mereka tidak akan meminta apa-apa. Kali pertama biasanya tidak.",
+     "place": "Rumah Dinas · Ruang Keluarga",
+     "time": "Malam itu"
     }
    ],
    "saga": 5
@@ -33691,20 +37066,60 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Presiden Arifin siuman keesokan harinya. Krisis konstitusi berlangsung enam bulan. Kamu diberhentikan, dan pendapat hukummu menjadi bahan kuliah tentang apa yang tidak boleh dilakukan jaksa."
+     "text": "Presiden bangun pukul sembilan. Ia meminta pensil, segelas air, dan televisi. Perawat memberikan dua yang pertama dan pura-pura tidak menemukan remote-nya.",
+     "place": "Rumah Sakit Kepresidenan · Kamar Rawat",
+     "time": "Pagi berikutnya · 09.10"
+    },
+    {
+     "who": "arifin",
+     "text": "Siapa yang duduk di kursi saya? (menulis sesuatu di pinggir koran, pelan, karena tangan kanannya belum menurut) Saya hanya tidur, Dokter. Kapan tidur jadi berhalangan tetap?",
+     "place": "Rumah Sakit Kepresidenan · Kamar Rawat",
+     "time": "Pagi berikutnya · 09.10"
     },
     {
      "who": "sinta",
-     "text": "Saya menolak menandatangani draf medis itu. Saya kira Kejaksaan juga akan menolak.",
+     "text": "Saya tidak menandatangani drafnya, Pak. Saya menulis \"membaik\". Saya kira Kejaksaan akan bertanya kepada saya dulu.",
      "if": {
       "all": [
        "sinta_dilindungi"
       ]
-     }
+     },
+     "place": "Rumah Sakit Kepresidenan · Kamar Rawat",
+     "time": "Pagi berikutnya · 09.10"
     },
     {
      "who": "arifin",
-     "text": "Saya hampir mati dua kali. Sekali karena stroke, sekali karena tanda tangan Anda."
+     "text": "Lalu apa kata Kejaksaan?",
+     "place": "Rumah Sakit Kepresidenan · Kamar Rawat",
+     "time": "Pagi berikutnya · 09.10"
+    },
+    {
+     "who": "narrator",
+     "text": "Sidangnya terbuka. Pendapat hukummu ditampilkan di layar sebesar dinding, dengan tiga kata tambahan tulisan tanganmu yang berakhir tanpa kalimat: \"dengan catatan bahwa\".",
+     "place": "Mahkamah Konstitusi · Ruang Sidang",
+     "time": "Empat bulan kemudian",
+     "wear": "you-3-sipil"
+    },
+    {
+     "who": "narrator",
+     "text": "\"Catatannya apa?\" tanya hakim ketua. Ia bertanya dengan sopan. Ruangan itu menunggu, dan delapan juta orang di rumah juga menunggu, dan kamu masih belum menemukannya.",
+     "place": "Mahkamah Konstitusi · Ruang Sidang",
+     "time": "Empat bulan kemudian",
+     "wear": "you-3-sipil"
+    },
+    {
+     "who": "hartono",
+     "text": "(di kursi sebelah, tenang, melipat serbet kertas) Saya hanya meminta pendapat, Yang Mulia. Saya bukan ahli hukum. Beliau yang ahli.",
+     "place": "Mahkamah Konstitusi · Ruang Sidang",
+     "time": "Empat bulan kemudian",
+     "wear": "you-3-sipil"
+    },
+    {
+     "who": "narrator",
+     "text": "Krisis itu berakhir sesudah enam bulan. Pendapat hukummu dicetak di buku ajar semester tiga, lengkap dengan tulisan tangannya. Di bawahnya ada soal latihan: \"Lengkapilah catatan tersebut.\"",
+     "place": "Mahkamah Konstitusi · Ruang Sidang",
+     "time": "Empat bulan kemudian",
+     "wear": "you-3-sipil"
     }
    ],
    "saga": 5
@@ -33718,15 +37133,45 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Arvena membawa perkara itu ke forum internasional. Indonesia meminta maaf. Brenner pulang sebagai pahlawan di negaranya."
+     "text": "Sebelas jam. Brenner menolak pengacara, menolak sarapan, dan menerima dengan senang hati tawaran untuk difoto. Ia merapikan rambutnya dulu dengan tangan yang diborgol.",
+     "place": "Gedung Bundar · Ruang Tahanan Sementara",
+     "time": "Pagi berikutnya · 10.00"
     },
     {
      "who": "brenner",
-     "text": "Terima kasih, Bapak. Anda melakukan pekerjaan yang tidak bisa dilakukan sepuluh agensi humas: membuat saya menjadi korban."
+     "text": "Bapak tahu berapa lama agensi humas kami menyiapkan rencana untuk mengalihkan cerita infus itu? Enam minggu. Tiga lapis. (menyodorkan pergelangan tangannya supaya dibuka) Kami tidak jadi memakainya.",
+     "place": "Gedung Bundar · Ruang Tahanan Sementara",
+     "time": "Pagi berikutnya · 10.00"
+    },
+    {
+     "who": "boni",
+     "text": "Arvena menarik duta besar pukul dua. Pukul tiga perjanjian dagang. Pukul empat delapan negara lain, yang tidak punya urusan apa-apa, menyatakan prihatin. (meletakkan kertas terakhir) Menarik sekali, Pak.",
+     "place": "Kementerian Luar Negeri · Ruang Krisis",
+     "time": "Sore itu"
+    },
+    {
+     "who": "you",
+     "text": "Orang itu mencoba membunuh Presiden, Pak Menteri.",
+     "place": "Kementerian Luar Negeri · Ruang Krisis",
+     "time": "Sore itu"
+    },
+    {
+     "who": "boni",
+     "text": "Saya tahu. Bapak tahu. Coba cari satu koran hari ini yang memuatnya.",
+     "place": "Kementerian Luar Negeri · Ruang Krisis",
+     "time": "Sore itu"
     },
     {
      "who": "arifin",
-     "text": "Saya memilih Anda karena Anda mengikuti aturan, bahkan ketika aturan itu tidak menyenangkan. Apa yang terjadi?"
+     "text": "Saya harus menandatangani permintaan maaf. (pensilnya berhenti di atas kertas) Kepada negara orang yang menaruh sesuatu di infus saya. Tolong pegangkan kertasnya. Tangan kanan saya belum bisa menekan.",
+     "place": "Istana Negara · Ruang Kerja Presiden",
+     "time": "Seminggu kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu memegangkannya. Brenner pulang dengan pesawat kenegaraan, melambaikan tangan di anak tangga paling atas, dan televisi di seluruh dunia menayangkan pergelangan tangannya dari dekat.",
+     "place": "Istana Negara · Ruang Kerja Presiden",
+     "time": "Seminggu kemudian"
     }
    ],
    "saga": 5
@@ -33740,15 +37185,39 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Praperadilan dikabulkan. Bukti dari kunci itu dinyatakan tidak sah, dan pengacara Kilat Data memajang foto Ruang Dingin 7 di setiap sidang berikutnya."
+     "text": "Foto itu diambil dari ketinggian lutut. Rennard duduk di lantai ruang server, tanpa jas, uap keluar dari mulutnya. Di sudut kanan atas tampak setengah badanmu, berdiri, melihat arloji.",
+     "place": "Pengadilan Negeri Jakarta · Ruang Sidang",
+     "time": "Tiga minggu kemudian"
+    },
+    {
+     "who": "hakim",
+     "text": "Pukul berapa Pemohon ditawari pengacara?",
+     "place": "Pengadilan Negeri Jakarta · Ruang Sidang",
+     "time": "Tiga minggu kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Penyidik termudamu bangkit dari bangku saksi. Kamu menggeleng sedikit. Ia melihatmu menggeleng, dan majelis juga melihatnya.",
+     "place": "Pengadilan Negeri Jakarta · Ruang Sidang",
+     "time": "Tiga minggu kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "\"Tidak ditawari, Yang Mulia,\" katanya. \"Saya yang memegang jaketnya. Beliau memintanya empat kali.\" Ia baru setahun lulus diklat. Kamu yang memberi ceramah di wisudanya.",
+     "place": "Pengadilan Negeri Jakarta · Ruang Sidang",
+     "time": "Tiga minggu kemudian"
     },
     {
      "who": "rennard",
-     "text": "Terima kasih, Pak. Anda membuka kunci kami, lalu membuangnya sendiri. Kami tidak perlu melakukan apa pun."
+     "text": "(seusai sidang, menyalamimu) Isi \"MEJA\" itu luar biasa, Pak. Nama, tanggal, semuanya. Bapak satu-satunya orang di luar jaringan kami yang pernah membacanya. (memakai jasnya) Dan Bapak tidak boleh menyebutkannya di mana pun.",
+     "place": "Pengadilan Negeri Jakarta · Ruang Sidang",
+     "time": "Tiga minggu kemudian"
     },
     {
      "who": "citra",
-     "text": "Saya mempertaruhkan ibu saya untuk bukti itu, Pak. Bapak mempertaruhkannya untuk dua jam."
+     "text": "Saya yang memberi tahu Bapak ruangan itu ada. Sejak saya bicara, ibu saya pindah rumah tiap dua bulan. (tidak menangis, dan itu lebih buruk) Kami menunggu setahun, Pak. Bapak cuma disuruh menunggu surat.",
+     "place": "Gedung Bundar · Lorong",
+     "time": "Malam itu"
     }
    ],
    "saga": 5
@@ -33762,29 +37231,72 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "arifin",
-     "text": "Saya tidak memecat wakil saya. Undang-undang dasar yang melakukannya. Itu bedanya negara dengan kerajaan."
+     "text": "Lihat ini. (membuka gulungan kertas: gambar jembatan, setengah selesai) Tangan kanan saya sudah bisa menarik garis lurus. Dokter bilang mukjizat. Saya bilang penggaris.",
+     "place": "Istana Negara · Ruang Kerja Presiden",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "arifin",
+     "text": "Orang memuji saya karena memecat Hartono. Saya tidak memecat siapa-siapa. Saya membaca putusannya di televisi, seperti semua orang. Itu yang saya sukai.",
+     "place": "Istana Negara · Ruang Kerja Presiden",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Beliau mengirim surat dari rumah tahanan. Minta dipinjami buku.",
+     "place": "Istana Negara · Ruang Kerja Presiden",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "arifin",
+     "text": "Buku apa?",
+     "place": "Istana Negara · Ruang Kerja Presiden",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Undang-Undang Dasar.",
+     "place": "Istana Negara · Ruang Kerja Presiden",
+     "time": "Satu tahun kemudian"
     },
     {
      "who": "kirana",
-     "text": "(surat dari tahanan) Dua puluh tahun aku memilihkan musuh untuk orang lain. Kamu satu-satunya yang memilih sendiri. Hati-hati dengan Penenun. Aku hanya sekali mendengar suaranya, dan suara itu tidak terdengar seperti suara musuh.",
+     "text": "Tidak ada yang memilihkan siapa pun untukku di sini. Aku harus memilih sendiri mau duduk di mana waktu makan. (hampir tertawa) Kamu tahu itu butuh dua minggu?",
      "if": {
       "none": [
        "kirana_tewas"
       ]
-     }
+     },
+     "place": "Rutan Kejaksaan · Ruang Kunjungan",
+     "time": "Hari yang sama"
+    },
+    {
+     "who": "kirana",
+     "text": "Suara yang di atas kami itu, aku hanya sekali mendengarnya. Tidak terdengar seperti musuh. Sebelum menjawab ia menulis dulu, bunyi pulpennya kedengaran. (memandangmu sebentar) Kalau kamu memang tidak mau tahu, lupakan aku pernah bilang.",
+     "if": {
+      "none": [
+       "kirana_tewas"
+      ]
+     },
+     "place": "Rutan Kejaksaan · Ruang Kunjungan",
+     "time": "Hari yang sama"
     },
     {
      "who": "narrator",
-     "text": "Di makam Kirana Adiwangsa, seseorang meletakkan setangkai melati dan amplop kosong bercap merpati. Kamu tidak pernah tahu siapa.",
+     "text": "Kursi di seberangmu kosong. Kamu meminta ruangan itu setiap tahun, pada tanggal yang sama, selama sepuluh menit. Petugas tidak pernah menanyakan alasannya. Di meja, kamu menaruh amplop bercap merpati, dan membawanya pulang lagi.",
      "if": {
       "all": [
        "kirana_tewas"
       ]
-     }
+     },
+     "place": "Rutan Kejaksaan · Ruang Kunjungan",
+     "time": "Hari yang sama"
     },
     {
      "who": "narrator",
-     "text": "Di laci kerjamu, agenda kecil Endah dan amplop bercap tenun. Kamu menutup laci itu, dan memutuskan untuk tidak berhenti di sini."
+     "text": "Abu amplop itu sudah lama dibuang. Kamu masih ingat kalimatnya, dan setiap kali mengingatnya, kalimat itu berbunyi dengan suara yang sama. Kamu membuka agenda kecil di laci, melihat tujuh lingkaran di halaman belakang, lalu menutupnya sebelum sempat menghitung.",
+     "place": "Rumah Dinas Jaksa Agung · Ruang Kerja",
+     "time": "Malam itu"
     }
    ],
    "saga": 5,
@@ -33824,25 +37336,55 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Hartono Sasmita diberhentikan. Proses pidananya berjalan lambat, dan kamu belajar bahwa kemenangan konstitusional tidak selalu terasa seperti kemenangan.",
+     "text": "Hartono Sasmita divonis hari ini. Kamu menonton pembacaannya dengan suara dimatikan. Ia mengucapkan terima kasih kepada semua hakim dengan menyebut nama mereka satu per satu, dan tidak ada yang salah.",
      "if": {
       "all": [
        "mk_bukti_kuat"
       ]
-     }
+     },
+     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "time": "Empat tahun kemudian"
     },
     {
      "who": "narrator",
-     "text": "Hartono Sasmita menyelesaikan masa jabatannya. Ia tidak pernah lagi mengundangmu minum kopi.",
+     "text": "Hartono Sasmita menyelesaikan masa jabatannya sampai hari terakhir. Di upacara perpisahannya ia menyalamimu dan menanyakan kabar ibumu, lengkap dengan namanya.",
      "if": {
       "none": [
        "mk_bukti_kuat"
       ]
-     }
+     },
+     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "time": "Empat tahun kemudian"
     },
     {
      "who": "maya",
-     "text": "Bapak pernah bilang perkara besar dimenangkan di berita acara. Ternyata perkara terbesar dimenangkan di berita acara yang ditulis sebelas bulan sebelumnya."
+     "text": "Sudah tidak ada yang sakit di sini, Pak? (menengok ke lorong yang kosong) Tahun lalu setiap Kamis ada saja yang mengancam. Sekarang saya sampai rindu.",
+     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "time": "Empat tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Kamu masih menyimpan berita acara yang sebelas bulan itu?",
+     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "time": "Empat tahun kemudian"
+    },
+    {
+     "who": "maya",
+     "text": "Rangkap tiga. Yang asli sudah saya laminasi. Anak-anak baru saya suruh baca halaman empat, yang Bapak tulis \"pukul 22.47\" lalu Bapak coret jadi \"22.46\".",
+     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "time": "Empat tahun kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Ada mimpi yang datang lagi. Ruang kecil di Waringin, bunyi hujan, seseorang menulis. Kamu selalu bangun sebelum ia mengangkat muka.",
+     "place": "Rumah Dinas Jaksa Agung · Ruang Kerja",
+     "time": "Malam itu"
+    },
+    {
+     "who": "narrator",
+     "text": "Kali ini kamu tidak tidur lagi. Kamu duduk di tepi ranjang sampai subuh, dengan sebuah pertanyaan yang tidak pernah kamu masukkan ke berkas mana pun, karena sekali diberi nomor, pertanyaan itu harus dijawab.",
+     "place": "Rumah Dinas Jaksa Agung · Ruang Kerja",
+     "time": "Malam itu"
     }
    ],
    "saga": 5,
@@ -33861,15 +37403,45 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Hartono Sasmita kembali tersenyum di upacara-upacara kenegaraan. Kilat Data berganti nama. Proyek Cermin, kata orang, kini dijalankan dari luar negeri."
+     "text": "Upacara kenegaraan. Hartono Sasmita berdiri dua langkah di sebelah kiri Presiden, sabar, tidak pernah melihat arloji. Ia menyapa semua orang dengan nama kecil mereka, termasuk pembawa payung.",
+     "place": "Istana Negara · Halaman",
+     "time": "Dua tahun kemudian"
+    },
+    {
+     "who": "hartono",
+     "text": "Bapak Jaksa Agung kelihatan lelah. (menepuk punggung tanganmu, ringan) Jangan terlalu keras pada diri sendiri. Waktu itu Bapak sudah berusaha. Saya selalu bilang begitu kepada semua orang.",
+     "place": "Istana Negara · Halaman",
+     "time": "Dua tahun kemudian"
     },
     {
      "who": "arief",
-     "text": "Kursi ini lebih dingin dari kelihatannya. Saya sudah memperingatkan Anda."
+     "text": "(sudah pensiun, berdiri di sampingmu, tanpa menggerakkan bibir) Sekarang Anda paham kenapa saya dulu selalu berdiri di sebelah tiang.",
+     "place": "Istana Negara · Halaman",
+     "time": "Dua tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Kenapa, Pak?",
+     "place": "Istana Negara · Halaman",
+     "time": "Dua tahun kemudian"
+    },
+    {
+     "who": "arief",
+     "text": "Ada yang bisa dipegang.",
+     "place": "Istana Negara · Halaman",
+     "time": "Dua tahun kemudian"
     },
     {
      "who": "narrator",
-     "text": "Amplop bercap tenun datang setiap tahun di hari pelantikanmu. Isinya selalu sama: \"Kamu baru memotong satu dahan.\""
+     "text": "Papan nama Kilat Data sudah dicopot. Bekas bautnya masih ada di tembok. Nama penggantinya lebih pendek dan lebih ramah, dan satpamnya masih satpam yang sama. Ia mengenalimu dan menunduk.",
+     "place": "Kawasan Industri Cikarang",
+     "time": "Minggu berikutnya"
+    },
+    {
+     "who": "narrator",
+     "text": "Setiap tahun datang satu amplop. Capnya bukan merpati. Isinya tidak pernah berubah, satu kalimat, diketik, tanpa salah ketik. Kamu sudah berhenti membakarnya. Sekarang kamu menyusunnya di laci menurut tahun, dan kadang-kadang kamu membalasnya di kepala.",
+     "place": "Rumah Dinas Jaksa Agung · Ruang Kerja",
+     "time": "Hari pelantikanmu, setiap tahun"
     }
    ],
    "saga": 5
@@ -33883,15 +37455,51 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Gugatan Halcyon dicabut. Wiratama mendapat penundaan penuntutan dan tidak pernah memenuhi syaratnya. Edmund Kael kembali, kali ini membawa kapal riset."
+     "text": "Kapal riset itu putih, bersih, dan berbendera Arvena. Izinnya lengkap. Di anjungan, Edmund Kael melihatmu di dermaga dan mengangkat topi. Rambutnya sudah putih semua. Senyumnya masih yang dulu.",
+     "place": "Pelabuhan Peti Kemas · Dermaga Selatan",
+     "time": "Tujuh bulan kemudian"
     },
     {
-     "who": "wulan",
-     "text": "Nama suami saya dihapus dari daftar perkara bersamaan dengan nama orang yang menyuruh membunuhnya."
+     "who": "kael",
+     "text": "Pak Jaksa! Kota Anda di sana itu, Tanjung Sela, sungainya masih merah? (menuruni tangga kapal, bebas, dengan paspor di saku kemeja) Ah, tidak. Anda membereskannya. Anda selalu membereskan bagian airnya.",
+     "place": "Pelabuhan Peti Kemas · Dermaga Selatan",
+     "time": "Tujuh bulan kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Bapak kembali untuk apa?",
+     "place": "Pelabuhan Peti Kemas · Dermaga Selatan",
+     "time": "Tujuh bulan kemudian"
+    },
+    {
+     "who": "kael",
+     "text": "Kabel. Hanya memeriksa kabel. Semuanya tertulis di perjanjian kita. Halaman sebelas.",
+     "place": "Pelabuhan Peti Kemas · Dermaga Selatan",
+     "time": "Tujuh bulan kemudian"
     },
     {
      "who": "ratri",
-     "text": "Saya menyelamatkan delapan koma empat miliar dolar. Saya tidak tahu harganya ternyata lebih mahal."
+     "text": "Puskesmasnya sudah dibangun empat ratus. (memutar-mutar pulpen yang tidak ditutup) Saya datang ke peresmiannya. Bagus, ada pendingin ruangan. Seorang ibu di situ tanya saya, dari mana uangnya. Saya bilang, dari negara.",
+     "place": "Kementerian Keuangan · Kantor Menteri",
+     "time": "Sore itu"
+    },
+    {
+     "who": "ratri",
+     "text": "Lalu dia bertanya, apa boleh menamai ruang tunggunya. Nama suaminya. Dulu insinyur, katanya. Jatuh.",
+     "place": "Kementerian Keuangan · Kantor Menteri",
+     "time": "Sore itu"
+    },
+    {
+     "who": "narrator",
+     "text": "Ratri menutup map di mejanya. Isinya hanya satu halaman: daftar pencarian orang yang sudah diperbarui. Nama Fajar Nugroho pernah disebut di catatan kakinya, sebagai alasan nama yang lain dicantumkan. Karena nama itu dicabut, catatan kakinya ikut.",
+     "place": "Kementerian Keuangan · Kantor Menteri",
+     "time": "Sore itu"
+    },
+    {
+     "who": "wulan",
+     "text": "(surat, ditulis di balik foto) Biasanya saya mengirim foto dia setiap tahun supaya Bapak ingat. Tahun ini saya minta fotonya dikembalikan.",
+     "place": "Kementerian Keuangan · Kantor Menteri",
+     "time": "Sore itu"
     }
    ],
    "saga": 6
@@ -33905,15 +37513,55 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Dalam lima tahun berikutnya, tiga warga asing yang ditahan di Indonesia dipulangkan dengan cara yang sama. Setiap pertukaran membuat yang berikutnya lebih mudah."
+     "text": "Pertukarannya memakan waktu sebelas menit. Kael menaiki satu tangga, dan sebuah koper hitam menuruni tangga yang lain. Tidak ada yang menyebut kata \"tukar\". Boni menyebutnya \"kesamaan jadwal\".",
+     "place": "Bandara Internasional · Landasan Timur",
+     "time": "Dua minggu kemudian · 04.30"
     },
     {
      "who": "kael",
-     "text": "Terima kasih, Jaksa Agung. Saya akan mengenang menara pendingin itu dengan lebih tenang sekarang."
+     "text": "Terima kasih, Jaksa Agung. (memakai sabuk pengaman dari balik jendela, lalu menurunkan tirainya setengah) Dua belas tahun saya kira akhirnya akan di ruang sidang. Istri Fajar itu pasti sudah menyiapkan baju.",
+     "place": "Bandara Internasional · Landasan Timur",
+     "time": "Dua minggu kemudian · 04.30"
     },
     {
-     "who": "wulan",
-     "text": "Saya berhenti mengirim foto Fajar. Tidak ada lagi yang perlu diingatkan."
+     "who": "bagas",
+     "text": "Datanya asli, Pak. Yang hilang juga asli. (menunjukkan lubang-lubang di layar) Setiap kali seharusnya muncul nama orang mereka, ada spasi kosong yang panjangnya pas. Mereka bahkan tidak repot-repot merapatkannya.",
+     "if": {
+      "all": [
+       "bagas_pulih"
+      ]
+     },
+     "place": "Gedung Bundar · Ruang Analisis Data",
+     "time": "Tiga hari kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Datanya asli. Yang hilang juga asli. Di setiap tempat yang seharusnya memuat nama orang mereka, ada spasi kosong yang panjangnya pas. Analis itu menghitungnya sampai empat ratus, lalu berhenti.",
+     "if": {
+      "none": [
+       "bagas_pulih"
+      ]
+     },
+     "place": "Gedung Bundar · Ruang Analisis Data",
+     "time": "Tiga hari kemudian"
+    },
+    {
+     "who": "boni",
+     "text": "Yang ketiga, Pak. (menggeser nota diplomatik yang baru) Ditahan karena narkotika, sebelas kilo. Kedutaannya tidak menanyakan buktinya. Mereka menanyakan kita sedang butuh apa.",
+     "place": "Kementerian Luar Negeri · Ruang Krisis",
+     "time": "Lima tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Dan kalau kita tidak butuh apa-apa?",
+     "place": "Kementerian Luar Negeri · Ruang Krisis",
+     "time": "Lima tahun kemudian"
+    },
+    {
+     "who": "boni",
+     "text": "Mereka menunggu sampai kita butuh. (tidak memakai kata \"menarik\") Dulu mereka bertanya dulu apa Indonesia mau. Sekarang mereka langsung mengirim daftar harga.",
+     "place": "Kementerian Luar Negeri · Ruang Krisis",
+     "time": "Lima tahun kemudian"
     }
    ],
    "saga": 6
@@ -33927,20 +37575,44 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Bukti-bukti itu dikesampingkan di tiga negara. Saint Corvin menang di forum internasional. Kamu mengundurkan diri sebelum diberhentikan."
+     "text": "Konferensi persnya di lobi yang sama, di sebelah tanaman palem yang sama. Marcus Delaine memutar rekaman kamera sudut itu di layar. Lelaki bertopi berjalan ke mejamu. Kamu menoleh ke kamera. Gambarnya dibekukan di situ.",
+     "place": "Saint Corvin · Hotel · Lobi",
+     "time": "Seminggu kemudian"
     },
     {
      "who": "delaine",
-     "text": "Kami pulau kecil dengan rahasia besar, Bapak. Anda negara besar dengan satu jaksa yang tidak sabar."
+     "text": "Kami negara kecil dengan jam yang terlambat empat menit. Bapak Jaksa Agung tidak sabar menunggu empat menit kami. (menyesuaikan dasinya, betul-betul tampak sedih) Permintaan resmi Bapak sebenarnya sudah selesai diproses. Rencananya kami kabulkan hari Senin.",
+     "place": "Saint Corvin · Hotel · Lobi",
+     "time": "Seminggu kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Ia mengangkat surat itu. Bernomor, bertanda tangan, bertanggal kemarin.",
+     "place": "Saint Corvin · Hotel · Lobi",
+     "time": "Seminggu kemudian"
+    },
+    {
+     "who": "maya",
+     "text": "Tiga negara mengembalikan bukti kita. Dengan bungkusnya. (menurunkan kardus di lantai) Lelaki bertopi itu pegawai Corvin, Pak. Kartu pegawainya dipasang di bawah topi. Bagian humas.",
+     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "time": "Malam itu"
     },
     {
      "who": "bagas",
-     "text": "Saya bisa mendapatkan data itu secara sah dalam setahun, Pak. Bapak tidak mau menunggu setahun.",
+     "text": "Saya sudah punya jalurnya, Pak. Yang sah. Tujuh bulan lagi. Saya sudah bilang ke Bapak tujuh bulan lagi. (membuka laptopnya, menutupnya) Waktu saya enam belas tahun, saya juga dikasih tahu cuma mengantar. Tidak akan ada yang tahu.",
      "if": {
       "all": [
        "bagas_pulih"
       ]
-     }
+     },
+     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "time": "Malam itu"
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu menulis surat pengunduran diri. Kalimat pertamanya panjang dan memuat kata \"namun\" dua kali. Kamu mencoretnya, dan mulai lagi dari \"Saya\".",
+     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "time": "Malam itu"
     }
    ],
    "saga": 6
@@ -33954,15 +37626,51 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Lima tahun kemudian, LUMEN menilai sembilan puluh persen pejabat Indonesia \"hijau\". Mereka yang merah menghilang dari jabatan tanpa sidang. Tidak ada yang bertanya ke mana."
+     "text": "Rapatnya dua kali setahun. Tujuh cangkir, tujuh kolom, tidak ada notulen. Kursimu yang ketiga. Di mejanya masih ada bekas lingkaran gelas, dan pelayan minta maaf karena noda itu tidak bisa hilang.",
+     "place": "Jenewa · Vila di Tepi Danau",
+     "time": "Lima tahun kemudian"
     },
     {
      "who": "varga",
-     "text": "Anda Penenun terbaik yang pernah kami miliki. Anda bahkan menyusun berita acara untuk keputusan yang tidak pernah diperiksa siapa pun."
+     "text": "Asia Tenggara: sembilan puluh persen hijau. (menyentuhkan cangkirnya ke cangkirmu) Lihat? Lima tahun. Persis seperti yang saya janjikan. Tidak ada satu sidang pun.",
+     "place": "Jenewa · Vila di Tepi Danau",
+     "time": "Lima tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Yang sepuluh persen itu ke mana mereka?",
+     "place": "Jenewa · Vila di Tepi Danau",
+     "time": "Lima tahun kemudian"
+    },
+    {
+     "who": "varga",
+     "text": "Pulang ke rumah. Mengurus keluarga. (benar-benar tidak mengerti pertanyaannya) Bukankah itu yang Anda inginkan? Tidak ada yang dipenjara.",
+     "place": "Jenewa · Vila di Tepi Danau",
+     "time": "Lima tahun kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Lobi itu sepi. Tidak ada lagi orang antre membawa map plastik. Laporan masyarakat turun sembilan puluh empat persen. Petugas loket mengisi teka-teki silang, dan menanyakan kepadamu kata enam huruf untuk \"keberatan\".",
+     "place": "Gedung Bundar · Lobi",
+     "time": "Minggu berikutnya"
     },
     {
      "who": "arifin",
-     "text": "Saya mengangkat Anda karena Anda tidak membiarkan siapa pun memilihkan musuh. Sekarang Anda memilihkan musuh untuk seluruh negeri."
+     "text": "Saya tidak datang untuk marah. (sudah bukan presiden, memakai sandal) Kakak ipar tetangga saya guru. Kemarin ia berhenti mengajar. Merah. Tidak tahu kenapa. Saya bilang, saya kenal orang yang bisa menanyakannya.",
+     "place": "Gedung Bundar · Lobi",
+     "time": "Minggu berikutnya"
+    },
+    {
+     "who": "you",
+     "text": "Tidak ada yang bisa ditanya, Pak. Tidak ada berkasnya.",
+     "place": "Gedung Bundar · Lobi",
+     "time": "Minggu berikutnya"
+    },
+    {
+     "who": "arifin",
+     "text": "Oh. (memandangi loket yang kosong itu cukup lama) Jadi rapi, ya, sekarang.",
+     "place": "Gedung Bundar · Lobi",
+     "time": "Minggu berikutnya"
     }
    ],
    "saga": 6
@@ -33976,15 +37684,45 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Tiga hari kemudian, rekaman itu diputar di forum Otoritas Integritas Global sebagai \"contoh kasus\": Jaksa Agung yang memperdagangkan perkara. LUMEN menaikkan skormu ke merah, dan kali ini skor itu benar."
+     "text": "Rekamannya diputar dua kali: sekali dengan teks terjemahan, sekali tanpa. \"Baik. Perkaramu saya kesampingkan. Sekarang sebutkan siapa.\" Ilse Varga tidak memberi komentar. Ia hanya mematikan lampu proyektornya sendiri, seperti guru.",
+     "place": "Forum Integritas Global · Jenewa",
+     "time": "Tiga hari kemudian"
+    },
+    {
+     "who": "varga",
+     "text": "Kami tidak memerlukan contoh dari negara yang jaksanya buruk. Contoh ini lebih berguna. Ini jaksa yang baik.",
+     "place": "Forum Integritas Global · Jenewa",
+     "time": "Tiga hari kemudian"
     },
     {
      "who": "rio",
-     "text": "Dulu Bapak menangkap saya karena memalsukan nama. Hari ini Bapak menawarkan diri memalsukan nasib saya. Saya cuma menyimpan buktinya, Pak."
+     "text": "Bapak marah? Jangan, Pak. (membetulkan kerah kemejanya, yang kameranya sudah dilepas) Dulu Bapak menangkap saya karena saya menjual nama orang. Kemarin Bapak menjual pasal. Harganya lebih mahal, itu saja.",
+     "place": "Gedung Bundar · Ruang Konferensi Video",
+     "time": "Malam itu"
+    },
+    {
+     "who": "you",
+     "text": "Kamu bilang mau bicara.",
+     "place": "Gedung Bundar · Ruang Konferensi Video",
+     "time": "Malam itu"
+    },
+    {
+     "who": "rio",
+     "text": "Saya mau. Betul. Saya menunggu Bapak bilang tidak bisa. (diam sebentar, dan sekali itu tidak kelihatan sedang bercanda) Orang seperti saya cuma bisa bicara kepada orang yang bilang tidak bisa.",
+     "place": "Gedung Bundar · Ruang Konferensi Video",
+     "time": "Malam itu"
     },
     {
      "who": "nadia",
-     "text": "Saya membela Bapak waktu nama Bapak ditanam di Corvin Papers. Rekaman ini tidak ditanam siapa pun."
+     "text": "Waktu namamu ditanam di Corvin Papers, aku menulis delapan ribu kata untuk membelamu. Aku tidak tidur empat hari. (meletakkan alat perekamnya di meja, menyala) Yang ini tidak ada yang menanam. Kamu mau bicara dari mana dulu?",
+     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "time": "Esok paginya"
+    },
+    {
+     "who": "narrator",
+     "text": "Skormu di LUMEN berubah pada pukul sembilan. Merah. Maya memeriksa metodologinya dua kali, mencari kesalahan seperti biasa, dan tidak menemukannya.",
+     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "time": "Esok paginya"
     }
    ],
    "saga": 6
@@ -33997,16 +37735,53 @@ window.VN_DATA = {
    "desc": "Kamu menyingkap kanopi tanpa memanjat ke atasnya. Arbitrase, kabel, dua bendera, tujuh dana perwalian, dan dewan bayangan: semuanya kamu buka dengan berita acara, permintaan resmi, dan kesabaran.",
    "epilogue": [
     {
-     "who": "narrator",
-     "text": "Tim penyidikan bersama tiga negara menetapkan tersangka pertama dari Dewan Kanopi: pelindung Hale Trust, ditangkap di negaranya sendiri berdasarkan bukti yang dibagikan Indonesia."
+     "who": "nadia",
+     "text": "Tersangka pertama. Pelindung Hale Trust. Ditangkap di rumahnya sendiri, oleh polisi negaranya sendiri. (menunjuk layar) Tahu dia sedang apa? Menyiram mawar. Aku masukkan mawarnya di paragraf dua.",
+     "place": "Kantor Redaksi Lentera Waringin",
+     "time": "Satu tahun kemudian",
+     "wear": "you-3-sipil"
+    },
+    {
+     "who": "you",
+     "text": "Bukti yang dipakai?",
+     "place": "Kantor Redaksi Lentera Waringin",
+     "time": "Satu tahun kemudian",
+     "wear": "you-3-sipil"
     },
     {
      "who": "nadia",
-     "text": "Dua puluh tahun lalu saya menulis tentang arisan di Waringin. Hari ini saya menulis tentang dewan yang menguasai negara-negara. Jaksanya sama. Caranya juga sama."
+     "text": "Punyamu. Halaman tiga puluh satu, yang catatan kakinya lebih panjang dari isinya. (memutar kursinya) Berita pertamaku soal kamu itu arisan. Empat ratus delapan puluh kata. Redakturku bilang tidak ada yang mau baca. Ada satu yang baca: nenekku. Dia ikut arisannya.",
+     "place": "Kantor Redaksi Lentera Waringin",
+     "time": "Satu tahun kemudian",
+     "wear": "you-3-sipil"
     },
     {
      "who": "narrator",
-     "text": "Di laci, agenda kecil Endah dengan satu lingkaran yang kini terisi. Kamu memutuskan untuk tidak pensiun dulu."
+     "text": "Kamu datang naik bus, sebagai orang pensiun. Setahun lalu kamu menaruh agenda kecil itu di atas nisan ini, dibungkus plastik, ditindih batu, dan pergi tanpa menoleh. Kamu menoleh satu kali.",
+     "place": "TPU Bandar Karya",
+     "time": "Sore itu",
+     "wear": "you-3-sipil"
+    },
+    {
+     "who": "narrator",
+     "text": "Batunya masih ada. Plastiknya juga, dilipat rapi menjadi segi empat. Agendanya tidak ada.",
+     "place": "TPU Bandar Karya",
+     "time": "Sore itu",
+     "wear": "you-3-sipil"
+    },
+    {
+     "who": "narrator",
+     "text": "Di bawah batu itu ada selembar kertas kecil terlipat dua, dengan gigi-gigi sobekan di sisi kirinya. Kamu mengenali giginya. Bertahun-tahun kamu melihat pasangannya setiap kali membuka jilid agenda itu.",
+     "place": "TPU Bandar Karya",
+     "time": "Sore itu",
+     "wear": "you-3-sipil"
+    },
+    {
+     "who": "narrator",
+     "text": "Di sekelilingmu tidak ada siapa-siapa. Hanya penjaga makam yang menyapu, jauh di dekat gerbang. Kamu menaruh kertas itu di saku kemeja, mengancingkannya, dan duduk di tepi makam yang kosong itu sampai bisa memutuskan apakah kamu orang yang membacanya sampai habis.",
+     "place": "TPU Bandar Karya",
+     "time": "Sore itu",
+     "wear": "you-3-sipil"
     }
    ],
    "saga": 6,
@@ -34047,20 +37822,69 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Gugatan Halcyon ditolak, dan putusan itu dikutip di kampus-kampus hukum sebagai contoh pembelaan berbasis korupsi.",
+     "text": "Mereka mengajarkan putusan Halcyon di semester enam. Seorang mahasiswi bertanya bagaimana rasanya memenangkan delapan koma empat miliar dolar. Kamu menjawab bahwa uangnya tidak pernah lewat di mejamu, dan ia tampak kecewa.",
      "if": {
       "all": [
        "klaim_ditolak"
       ]
-     }
+     },
+     "place": "Fakultas Hukum · Aula",
+     "time": "Dua tahun kemudian",
+     "wear": "you-3-sipil"
     },
     {
      "who": "narrator",
-     "text": "Dewan Kanopi tetap bersidang, tetapi kini di tempat lain dan dengan nama lain. Di setiap pertemuan, kata mereka, ada yang menyebut namamu dengan nada waspada."
+     "text": "Mereka mengajarkan putusan Halcyon di semester enam, sebagai contoh kekalahan yang argumennya bagus. Seorang mahasiswi bertanya apakah itu menghibur. Kamu bilang sedikit, kalau hujan.",
+     "if": {
+      "none": [
+       "klaim_ditolak"
+      ]
+     },
+     "place": "Fakultas Hukum · Aula",
+     "time": "Dua tahun kemudian",
+     "wear": "you-3-sipil"
     },
     {
      "who": "boni",
-     "text": "Menarik. Itu kata yang saya pakai ketika maksud saya berbahaya. Untuk Anda, saya memakainya ketika maksud saya: terima kasih."
+     "text": "(berdiri di belakang, sudah pensiun juga, mengangkat tangan seperti mahasiswa) Pertanyaan. Dewan itu dikabarkan masih bersidang. Nama lain, danau lain. Kabarnya setiap rapat ada yang menyebut nama Bapak. Apa tanggapan Bapak?",
+     "place": "Fakultas Hukum · Aula",
+     "time": "Dua tahun kemudian",
+     "wear": "you-3-sipil"
+    },
+    {
+     "who": "you",
+     "text": "Menarik.",
+     "place": "Fakultas Hukum · Aula",
+     "time": "Dua tahun kemudian",
+     "wear": "you-3-sipil"
+    },
+    {
+     "who": "boni",
+     "text": "(tertawa sampai harus duduk) Tiga puluh empat tahun saya diplomat. Baru kali ini kata itu dicuri dari saya di depan umum.",
+     "place": "Fakultas Hukum · Aula",
+     "time": "Dua tahun kemudian",
+     "wear": "you-3-sipil"
+    },
+    {
+     "who": "narrator",
+     "text": "Agenda kecil yang kamu tinggalkan di atas makam itu sudah tidak ada. Penjaga makam bilang mungkin diambil pemulung. Ia mengatakannya sambil melihat sapunya.",
+     "place": "TPU Bandar Karya",
+     "time": "Bulan itu",
+     "wear": "you-3-sipil"
+    },
+    {
+     "who": "you",
+     "text": "Pemulungnya perempuan, Pak?",
+     "place": "TPU Bandar Karya",
+     "time": "Bulan itu",
+     "wear": "you-3-sipil"
+    },
+    {
+     "who": "narrator",
+     "text": "\"Saya tidak lihat, Pak.\" Ia menyapu lagi, ke arah yang sudah bersih. \"Tapi dia membersihkan nisannya dulu.\"",
+     "place": "TPU Bandar Karya",
+     "time": "Bulan itu",
+     "wear": "you-3-sipil"
     }
    ],
    "saga": 6,
@@ -34079,15 +37903,59 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Otoritas Integritas Global terbentuk dengan dua puluh negara anggota. Indonesia tidak ikut, tetapi data delapan puluh juta warganya sudah ikut lebih dulu."
+     "text": "Orang pensiun bangun pukul lima karena kebiasaan, lalu tidak punya alasan untuk berdiri. Ibu memberimu pekerjaan: memisahkan kancing menurut jumlah lubangnya.",
+     "place": "Rumah Ibu · Rengasgede",
+     "time": "Satu tahun kemudian",
+     "wear": "you-3-sipil"
     },
     {
-     "who": "varga",
-     "text": "Anda lawan yang terhormat, Bapak. Lawan yang terhormat jarang menang. Itu bukan penghinaan; itu statistik."
+     "who": "ibu",
+     "text": "Yang di televisi itu temanmu?",
+     "place": "Rumah Ibu · Rengasgede",
+     "time": "Satu tahun kemudian",
+     "wear": "you-3-sipil"
     },
     {
      "who": "narrator",
-     "text": "Setiap tahun, sebuah amplop bercap tenun datang di hari ulang tahun Kejaksaan. Isinya selalu satu kalimat: \"Pohon yang ditebang dari daunnya tidak akan mati.\""
+     "text": "Ilse Varga menandatangani pembentukan Otoritas Integritas Global. Dua puluh negara. Indonesia tidak ikut. Di layar berjalan tertulis bahwa basis data awalnya memuat delapan puluh juta profil, disumbangkan oleh mitra swasta di Asia Tenggara.",
+     "place": "Rumah Ibu · Rengasgede",
+     "time": "Satu tahun kemudian",
+     "wear": "you-3-sipil"
+    },
+    {
+     "who": "varga",
+     "text": "(di televisi) Ada seorang jaksa di Jakarta yang menentang kami dengan sangat hormat. Saya selalu menyebutnya kalau ditanya siapa lawan terbaik kami. (tersenyum tulus kepada kamera) Ia sudah pensiun. Mereka selalu pensiun.",
+     "place": "Rumah Ibu · Rengasgede",
+     "time": "Satu tahun kemudian",
+     "wear": "you-3-sipil"
+    },
+    {
+     "who": "ibu",
+     "text": "Kok ngomongnya begitu. (mematikan televisi dengan ujung gunting) Yang empat lubang taruh di kaleng biru.",
+     "place": "Rumah Ibu · Rengasgede",
+     "time": "Satu tahun kemudian",
+     "wear": "you-3-sipil"
+    },
+    {
+     "who": "narrator",
+     "text": "Sore itu tukang pos membawa amplop. Capnya motif tenun. Ibu yang menerimanya. Ia menimbang amplop itu di telapak tangan, membalik, memeriksa lemnya, dan menaruhnya di meja jahit. Ia memandangnya lebih lama daripada kamu.",
+     "place": "Rumah Ibu · Rengasgede",
+     "time": "Satu tahun kemudian",
+     "wear": "you-3-sipil"
+    },
+    {
+     "who": "you",
+     "text": "Ibu tahu ini dari siapa?",
+     "place": "Rumah Ibu · Rengasgede",
+     "time": "Satu tahun kemudian",
+     "wear": "you-3-sipil"
+    },
+    {
+     "who": "ibu",
+     "text": "(memasukkan benang ke jarum) Tulisannya diketik, kan? Ya sudah. Kalau orangnya mau bicara, dia pasti ke sini. Dulu juga begitu.",
+     "place": "Rumah Ibu · Rengasgede",
+     "time": "Satu tahun kemudian",
+     "wear": "you-3-sipil"
     }
    ],
    "saga": 6
@@ -34100,16 +37968,58 @@ window.VN_DATA = {
    "desc": "Kamu memilih gurumu di atas sumpahmu. Konvensi disahkan dengan suara Indonesia, dan LUMEN mulai menilai negerimu.",
    "epilogue": [
     {
-     "who": "penenun",
-     "text": "Kita menyelesaikan apa yang kita mulai di ruangan itu, {nama}. Mengapa rasanya tidak seperti kemenangan?"
+     "who": "narrator",
+     "text": "Kamu datang naik mobil dinas. Ibu sudah meminyaki laci mesin jahit itu sejak April; tutupnya mengilap. Ia melihat mobilnya, melihat mukamu, lalu menurunkan tangannya dari gagang laci.",
+     "place": "Rumah Ibu · Rengasgede",
+     "time": "Lima bulan kemudian"
+    },
+    {
+     "who": "ibu",
+     "text": "Kamu bilang iya sama dia?",
+     "place": "Rumah Ibu · Rengasgede",
+     "time": "Lima bulan kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Beliau tidak meminta apa-apa untuk dirinya sendiri, Bu.",
+     "place": "Rumah Ibu · Rengasgede",
+     "time": "Lima bulan kemudian"
+    },
+    {
+     "who": "ibu",
+     "text": "Iya. Dia memang begitu dari dulu. (memutar kunci laci itu, mencabutnya, dan memasukkannya ke saku kebaya) Ya sudah. Kalau kamu sudah percaya, tidak perlu lihat isinya.",
+     "place": "Rumah Ibu · Rengasgede",
+     "time": "Lima bulan kemudian"
     },
     {
      "who": "narrator",
-     "text": "Lima tahun kemudian, LUMEN menilai Jaksa Agung Indonesia \"merah\" karena hubungan dekat dengan anggota Dewan. Kamu ditangguhkan dalam tiga puluh hari, tanpa sidang. Persis seperti Pasal 9."
+     "text": "Skor itu keluar pukul dua dini hari. Merah. Namamu, dan di bawahnya kolom alasan yang menurut Pasal 9 tidak wajib ditampilkan. Tiga puluh hari. Lencanamu diminta oleh petugas yang dulu kamu lantik.",
+     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "time": "Lima tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Saya boleh mengajukan keberatan ke mana?",
+     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "time": "Lima tahun kemudian"
     },
     {
      "who": "maya",
-     "text": "Saya menulis keberatan malam itu, Pak. Bapak tidak pernah membalasnya. Sekarang tidak ada lagi tempat untuk mengirim keberatan."
+     "text": "Saya juga dulu bertanya begitu, Pak. Malam itu saya menulis empat halaman keberatan kepada Bapak. (mengambilkan jasmu dari sandaran kursi) Bapak menjawab \"sudah dipertimbangkan\".",
+     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "time": "Lima tahun kemudian"
+    },
+    {
+     "who": "penenun",
+     "text": "(telepon) Aku membetulkan angkamu setiap malam, {nama}. Lima tahun. Semalam aku tertidur. (napasnya pendek) Umurku hampir tujuh puluh. Aku hanya tertidur.",
+     "place": "Halte depan Gedung Bundar",
+     "time": "Sore itu"
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu menunggu ia mengatakan sesuatu lagi. Di ujung sana terdengar kertas dibalik, bolak-balik, seperti orang mencari prosedur yang lupa ia tulis.",
+     "place": "Halte depan Gedung Bundar",
+     "time": "Sore itu"
     }
    ],
    "saga": 7
@@ -34123,15 +38033,45 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Dalam setahun, dua belas kepala daerah ditangguhkan karena skor merah. Tujuh di antaranya kemudian terbukti tidak bersalah. Tidak ada yang mengembalikan jabatan mereka."
+     "text": "Presiden Arifin turun lewat tangga samping dengan satu kardus. Isinya penggaris, buku mekanika tanah, dan foto istrinya. Wartawan bertanya apakah ia menyesal. Ia bertanya balik, siapa yang menera alat ukurnya.",
+     "place": "Istana Negara · Halaman",
+     "time": "Seminggu kemudian"
     },
     {
      "who": "arifin",
-     "text": "Saya mundur karena angka. Anda membuka perkara karena angka. Apa bedanya kita dengan mesin itu?"
+     "text": "Saya mundur karena angka. (berhenti di depanmu, memindahkan kardus itu ke lengan kiri supaya bisa bersalaman) Anda membuka perkara karena angka. Lalu apa pekerjaan kita berdua sebetulnya?",
+     "place": "Istana Negara · Halaman",
+     "time": "Seminggu kemudian"
+    },
+    {
+     "who": "citra",
+     "text": "Dua belas kepala daerah ditangguhkan, Pak. Tujuh sudah terbukti bersih. Saya sudah mengirim surat pemulihannya ke Jenewa sebelas kali.",
+     "place": "Gedung Bundar · Ruang Analisis Data",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Jawabannya?",
+     "place": "Gedung Bundar · Ruang Analisis Data",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "citra",
+     "text": "Otomatis. \"Terima kasih atas masukan Anda.\" (menunjuk layar sebelahnya, ragu) Ada satu lagi. Tadi pagi. Nilai Bapak. Bukan sembilan puluh tujuh lagi.",
+     "place": "Gedung Bundar · Ruang Analisis Data",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Tiga puluh satu. Merah. Faktor paling berat, tertulis dengan huruf kecil: orang tua terpidana. Di pojok ada catatan sistem: \"Koreksi manual dihapus. Pemberi koreksi tidak lagi diperlukan.\"",
+     "place": "Gedung Bundar · Ruang Analisis Data",
+     "time": "Satu tahun kemudian"
     },
     {
      "who": "varga",
-     "text": "Terima kasih, Bapak. Indonesia kini negara percontohan terbaik kami."
+     "text": "(surat resmi, satu paragraf) Dengan berat hati kami memberitahukan penangguhan Bapak selama tiga puluh hari. Bapak tentu memahami. Bapak yang pertama menunjukkan kepada dunia bahwa angka cukup untuk memulai.",
+     "place": "Gedung Bundar · Ruang Analisis Data",
+     "time": "Satu tahun kemudian"
     }
    ],
    "saga": 7
@@ -34145,15 +38085,51 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Kanopi tumbuh di Afrika Timur dan Amerika Selatan. Di sana, seorang jaksa yang baru dilantik menerima amplop bercap tenun pertamanya."
+     "text": "Kepala rutan membacakan laporannya: ikat pinggang, pukul tiga, tidak ada saksi. Endah tidak pernah memakai ikat pinggang. Kamu membaca laporan itu sampai habis, dan di kolom tanda tangan namamu sudah diketik, tinggal diparaf.",
+     "place": "Rumah Tahanan · Lorong",
+     "time": "Pagi berikutnya"
     },
     {
-     "who": "varga",
-     "text": "Anda jaksa yang paham proporsi, Bapak. Saya selalu bilang begitu."
+     "who": "maya",
+     "text": "Rantangnya masih di meja petugas, Pak. (memegang ikatannya, tidak membukanya) Isinya habis. Orang yang mau mati tidak menghabiskan sayur asem.",
+     "place": "Rumah Tahanan · Lorong",
+     "time": "Pagi berikutnya"
+    },
+    {
+     "who": "ibu",
+     "text": "Jadi yang bisa cerita soal Bapak sudah tidak ada.",
+     "place": "Rumah Ibu · Rengasgede",
+     "time": "Minggu berikutnya"
+    },
+    {
+     "who": "you",
+     "text": "Tidak ada, Bu.",
+     "place": "Rumah Ibu · Rengasgede",
+     "time": "Minggu berikutnya"
     },
     {
      "who": "narrator",
-     "text": "Di laci mejamu, agenda kecil Endah. Kamu tidak pernah lagi membukanya."
+     "text": "Formulir itu terletak di meja jahit. Semua kotaknya sudah terisi huruf besar, kecuali satu. Ibu mengambilnya, meniup debunya, dan meletakkannya kembali di laci. Lacinya macet lagi.",
+     "place": "Rumah Ibu · Rengasgede",
+     "time": "Minggu berikutnya"
+    },
+    {
+     "who": "narrator",
+     "text": "Seorang jaksa yang baru setahun dilantik menimbang tepung di atas timbangan sitaan. Ada selisih delapan puluh gram. Kepalanya bilang tidak usah dibesar-besarkan.",
+     "place": "Pasar kota kecil · Afrika Timur",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Di mejanya menunggu amplop dengan motif tenun. Ia belum pernah menerima surat tanpa nama. Ia mengira itu undangan.",
+     "place": "Pasar kota kecil · Afrika Timur",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "varga",
+     "text": "(telepon, kepadamu, dari kota yang tidak disebutkan) Bapak benar tentang proporsi. Asia Tenggara bersih sekali sekarang. Saya sering menceritakan Bapak kepada teman-teman baru kami. Mereka selalu bertanya berapa harganya.",
+     "place": "Pasar kota kecil · Afrika Timur",
+     "time": "Satu tahun kemudian"
     }
    ],
    "saga": 7
@@ -34167,15 +38143,45 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Dua minggu kemudian, Jenewa menerbitkan folder pembeli Proyek Cermin bersama foto segel baru di gudang barang bukti Gedung Bundar. Judulnya: \"Bukti Disegel oleh Jaksa Agung.\" Pasal 9 disahkan tanpa perubahan, dengan Indonesia sebagai contoh pertama di lampirannya."
+     "text": "Foto itu diambil di gudang barang buktimu sendiri. Segel baru, tanda tanganmu, tanggalnya jelas. Jenewa menerbitkannya bersama isi folder yang kamu suruh lupakan. Judulnya tiga kata: \"Disegel oleh Hukum.\"",
+     "place": "Gedung Bundar · Lobi",
+     "time": "Dua minggu kemudian"
     },
     {
      "who": "bondan",
-     "text": "Saya menunggu dipanggil enam tahun, Pak. Ternyata yang memanggil saya wartawan dari Jenewa."
+     "text": "Saya mau menyerahkan diri. (memegang map plastik, berkeringat, dikelilingi mikrofon) Enam tahun saya menunggu ditelepon Kejaksaan, Pak. Setiap ada nomor tidak dikenal, saya berdiri. Minggu lalu akhirnya ada yang menelepon. Wartawan.",
+     "place": "Gedung Bundar · Lobi",
+     "time": "Dua minggu kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Pak Bondan, mari masuk. Kita bicara di atas.",
+     "place": "Gedung Bundar · Lobi",
+     "time": "Dua minggu kemudian"
+    },
+    {
+     "who": "bondan",
+     "text": "Di atas? (melihat ke kamera, lalu kepadamu) Kalau di atas nanti disegel juga, Pak?",
+     "place": "Gedung Bundar · Lobi",
+     "time": "Dua minggu kemudian"
+    },
+    {
+     "who": "citra",
+     "text": "Waktu Bapak bilang lupakan, saya pulang dan mencoba. Betul-betul mencoba. (meletakkan kartu pegawainya di atas papan ketik) Dulu di Kilat Data atasan saya juga bilang begitu. Kalimatnya persis.",
+     "place": "Gedung Bundar · Ruang Analisis Data",
+     "time": "Malam itu"
     },
     {
      "who": "varga",
-     "text": "Anda membuktikan argumen kami lebih baik daripada LUMEN."
+     "text": "(dalam siaran pers) LUMEN hanya menilai Presidennya. Jaksa Agungnya menilai diri sendiri. Kami berterima kasih atas kejujuran yang tidak disengaja ini.",
+     "place": "Gedung Bundar · Ruang Analisis Data",
+     "time": "Malam itu"
+    },
+    {
+     "who": "narrator",
+     "text": "Pasal 9 disahkan tanpa satu perubahan pun. Di lampiran, di bawah judul \"Mengapa Pasal Ini Diperlukan\", contoh pertamanya negerimu, dengan foto segel itu.",
+     "place": "Gedung Bundar · Ruang Analisis Data",
+     "time": "Malam itu"
     }
    ],
    "saga": 7
@@ -34189,15 +38195,45 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "DPR membentuk panitia khusus. Kamu diberhentikan dari jabatan Jaksa Agung sebelum pemungutan suara Konvensi, dan penggantimu memulai penyelidikan dari halaman pertama."
+     "text": "Mereka memutar dua rekaman berurutan. Pukul tujuh: kamu, \"dokumen itu palsu, buatan asing\". Pukul sembilan: Bondan Satria di lobi kantormu, \"dokumennya asli, saya yang tanda tangan\". Jeda di antaranya sembilan detik. Terasa lebih lama.",
+     "place": "Gedung DPR · Ruang Rapat Panitia Khusus",
+     "time": "Dua minggu kemudian"
+    },
+    {
+     "who": "rizal",
+     "text": "Saudara Jaksa Agung, saya cuma mau tanya satu. (menikmatinya, dan tidak menyembunyikannya) Pukul tujuh itu Saudara tahu, atau tidak tahu?",
+     "place": "Gedung DPR · Ruang Rapat Panitia Khusus",
+     "time": "Dua minggu kemudian"
     },
     {
      "who": "maya",
-     "text": "Kalau Bapak bilang \"saya keliru\" pagi itu, kita masih punya tiga minggu."
+     "text": "(dipanggil sebagai saksi, tidak menoleh kepadamu) Beliau tahu. Saya yang menyegel lemarinya, dan saya mengatakannya kepada beliau pukul tiga pagi.",
+     "place": "Gedung DPR · Ruang Rapat Panitia Khusus",
+     "time": "Dua minggu kemudian"
+    },
+    {
+     "who": "maya",
+     "text": "Saya minta maaf soal tadi, Pak.",
+     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "time": "Sore itu"
+    },
+    {
+     "who": "you",
+     "text": "Kamu menjawab yang benar.",
+     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "time": "Sore itu"
+    },
+    {
+     "who": "maya",
+     "text": "Itu yang saya minta maafkan. Kalau pagi itu Bapak bilang \"saya keliru\", saya tidak perlu jadi saksi. (membantumu membawa kardus kedua) Dua kata, Pak. Kita punya tiga minggu untuk memperbaikinya.",
+     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "time": "Sore itu"
     },
     {
      "who": "narrator",
-     "text": "Pasal 9 disahkan. Di lampiran contoh, tertulis: \"Negara yang jaksa agungnya membantah bukti yang asli.\""
+     "text": "Penggantimu membuka penyelidikan dari halaman pertama. Hari pemungutan suara ia baru sampai halaman sembilan puluh. Di Lampiran C Konvensi ada satu kalimat tentang negara yang jaksa agungnya membantah bukti yang asli. Namanya tidak disebut. Tidak ada yang perlu bertanya.",
+     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "time": "Sore itu"
     }
    ],
    "saga": 7
@@ -34211,15 +38247,45 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Penggantimu, jaksa karier yang jujur dan berhati-hati, memulai penyelidikan dari awal. Ia membutuhkan dua bulan untuk membaca berkas yang kamu kenal sejak Bukit Kemuning. Pemungutan suara Konvensi berlangsung dua minggu kemudian, tanpa usulan perubahan dari Indonesia."
-    },
-    {
-     "who": "arifin",
-     "text": "Saya menerima surat Anda dengan sedih. Saya juga menyimpan surat lain yang tidak pernah Anda tulis: yang berkata \"saya keliru, dan saya perbaiki.\""
+     "text": "Televisi di warung itu digantung terlalu tinggi, jadi semua orang menontonnya sambil mendongak. Ruang sidang pleno di layar kelihatan kecil. Kursi yang seharusnya kamu duduki diisi seseorang yang jujur, hati-hati, dan baru membaca berkasmu sampai bab tiga.",
+     "place": "Rumah Makan Bu Tati · Waringin",
+     "time": "Dua minggu kemudian",
+     "wear": "you-3-sipil"
     },
     {
      "who": "narrator",
-     "text": "Kamu kembali ke Waringin dan mengajar di diklat. Murid-muridmu tidak pernah tahu betapa dekat kamu dengan ruang pleno itu."
+     "text": "Ketua sidang bertanya apakah Indonesia mempunyai usulan perubahan. Penggantimu membalik kertasnya, membaliknya lagi, dan menjawab bahwa Indonesia masih mempelajari.",
+     "place": "Rumah Makan Bu Tati · Waringin",
+     "time": "Dua minggu kemudian",
+     "wear": "you-3-sipil"
+    },
+    {
+     "who": "you",
+     "text": "Halaman empat puluh. (kepada televisi) Halaman empat puluh, bukan yang itu.",
+     "place": "Rumah Makan Bu Tati · Waringin",
+     "time": "Dua minggu kemudian",
+     "wear": "you-3-sipil"
+    },
+    {
+     "who": "narrator",
+     "text": "Pemilik warung menoleh. \"Bapak kenal orangnya?\" Kamu bilang tidak. Ia mengganti saluran, karena sebentar lagi ada bola.",
+     "place": "Rumah Makan Bu Tati · Waringin",
+     "time": "Dua minggu kemudian",
+     "wear": "you-3-sipil"
+    },
+    {
+     "who": "arifin",
+     "text": "(surat, dengan pensil) Surat pengunduran diri Anda saya simpan. Bagus sekali, tidak ada satu kata pun yang salah. Saya juga menyimpan satu lembar kosong di belakangnya, untuk surat yang tidak pernah Anda tulis: \"Saya keliru. Besok saya perbaiki.\"",
+     "place": "Kejari Waringin · Aula",
+     "time": "Bulan berikutnya",
+     "wear": "you-3-sipil"
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu mengajar di diklat dua hari seminggu. Murid-murid menyukaimu. Suatu kali ada yang bertanya kapan seorang jaksa sebaiknya mundur. Kamu menulis jawabannya di papan tulis, membacanya, lalu menghapusnya sebelum ada yang sempat menyalin.",
+     "place": "Kejari Waringin · Aula",
+     "time": "Bulan berikutnya",
+     "wear": "you-3-sipil"
     }
    ],
    "saga": 7
@@ -34233,15 +38299,51 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Peraturan Presiden itu terbit seminggu setelah Konvensi. Dalam setahun, kamu memblokir empat ratus rekening tanpa izin pengadilan. Sebagian benar milik jaringan Kanopi. Sebagian milik wartawan, aktivis, dan seorang petani kopi di Bukit Kemuning yang pernah menjadi calon bupati."
+     "text": "Empat ratus rekening dalam sebelas bulan. Tanpa hakim, tanpa surat, tanpa satu pun salah ketik. Petugas lobi sudah membuatkan nomor antrean untuk orang-orang yang datang bertanya, dan mesin nomornya sering macet.",
+     "place": "Gedung Bundar · Lobi",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "rangga",
+     "text": "Pak Kajari. Eh, Pak Jaksa Agung. (berdiri, memegang helm, rambutnya sudah beruban) Rangga, Pak. Bukit Kemuning. Saya sekarang menanam kopi. Rekening koperasi saya diblokir, padahal minggu ini gajian pemetik.",
+     "place": "Gedung Bundar · Lobi",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Alasannya tertulis apa?",
+     "place": "Gedung Bundar · Lobi",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "rangga",
+     "text": "\"Keadaan mendesak.\" Saya tanya petugasnya, siapa yang mendesak? Dia juga tidak tahu. (menyerahkan sekantong biji kopi, lalu menariknya lagi) Maaf. Nanti dikira apa-apa.",
+     "place": "Gedung Bundar · Lobi",
+     "time": "Satu tahun kemudian"
     },
     {
      "who": "utami",
-     "text": "Presiden tidak pernah tahu isi pertemuan malam itu. Saya kira Bapak akan menolak. Saya kira semua orang punya harga, kecuali Bapak."
+     "text": "Bapak tahu nomor dokumen di sudut draf itu? Saya baru sadar minggu lalu. Bulannya ditulis lebih dulu daripada harinya. (suaranya pecah sedikit) Saya kira saya sedang menjebak mereka lewat Bapak.",
+     "place": "Istana Negara · Ruang Kerja Mensesneg",
+     "time": "Malam itu"
+    },
+    {
+     "who": "you",
+     "text": "Kenapa Ibu tidak menghentikannya?",
+     "place": "Istana Negara · Ruang Kerja Mensesneg",
+     "time": "Malam itu"
+    },
+    {
+     "who": "utami",
+     "text": "Saya menunggu Bapak menolak. Malam itu saya sudah menyiapkan kalimat untuk ditolak.",
+     "place": "Istana Negara · Ruang Kerja Mensesneg",
+     "time": "Malam itu"
     },
     {
      "who": "varga",
-     "text": "Selamat datang di Dewan, Bapak. Kursi Anda tidak punya nama, tetapi kewenangannya sama."
+     "text": "(kartu ucapan, tulisan tangan) Kepada rekan. Kami dahulu berdebat lama apakah kewenangan seperti ini mungkin ditawarkan kepada orang seperti Bapak. Saya yang kalah taruhan.",
+     "place": "Istana Negara · Ruang Kerja Mensesneg",
+     "time": "Malam itu"
     }
    ],
    "saga": 7
@@ -34254,16 +38356,34 @@ window.VN_DATA = {
    "desc": "Kamu menyarankan Presiden mundur karena skor mesin. Ia mendengarkanmu.",
    "epilogue": [
     {
+     "who": "arifin",
+     "text": "Pertanyaan pertama. (di depan papan tulis, lengan bajunya digulung, kapur di mana-mana) Kita punya alat ukur. Alat ukurnya bilang jembatan ini retak. Siapa yang memeriksa alat ukurnya?",
+     "place": "Fakultas Teknik · Aula",
+     "time": "Enam bulan kemudian"
+    },
+    {
      "who": "narrator",
-     "text": "Presiden Arifin Dirgantara mengundurkan diri tiga hari kemudian. Pemerintahan transisi meratifikasi Konvensi tanpa perubahan dalam sebulan, dengan alasan \"memulihkan kepercayaan dunia\". LUMEN mencatatnya sebagai keberhasilan pertama Pasal 9, sebelum Pasal 9 berlaku."
+     "text": "Tidak ada yang mengangkat tangan. Kamu duduk di baris paling belakang, di antara tas-tas ransel. Ia melihatmu, dan menunggu sedikit lebih lama daripada yang perlu.",
+     "place": "Fakultas Teknik · Aula",
+     "time": "Enam bulan kemudian"
     },
     {
      "who": "arifin",
-     "text": "Saya kembali mengajar teknik sipil. Di kelas pertama saya bertanya: siapa yang memeriksa alat ukur? Tidak ada yang bisa menjawab. Saya juga tidak."
+     "text": "Tidak apa-apa. Saya juga dulu tidak menjawab. Saya langsung membongkar jembatannya.",
+     "place": "Fakultas Teknik · Aula",
+     "time": "Enam bulan kemudian"
     },
     {
      "who": "bondan",
-     "text": "Saya dihukum. Itu adil. Yang tidak adil adalah Mas Arifin dihukum oleh mesin, tanpa hakim."
+     "text": "Empat tahun, Pak. Saya terima. Saya yang tanda tangan. (membuka kedua telapak tangannya di atas meja) Ada hakimnya. Ada yang mendengarkan saya bicara tiga jam. Kakak ipar saya dihukum tidak pakai semua itu.",
+     "place": "Rutan Kejaksaan · Ruang Kunjungan",
+     "time": "Hari yang sama"
+    },
+    {
+     "who": "narrator",
+     "text": "Pensil itu masih di sana. Ia meletakkannya di mejamu hari itu dan tidak mengambilnya kembali, dan tidak ada yang tahu harus mencatatnya sebagai apa. Kamu mencobanya di sudut kertas. Ujungnya baru diraut. Ia datang dengan niat memakainya.",
+     "place": "Gedung Bundar · Ruang Pemeriksaan Lantai 3",
+     "time": "Malam itu"
     }
    ],
    "saga": 7
@@ -34277,20 +38397,89 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Pemakamanmu dihadiri Presiden dan seratus delegasi. Di barisan belakang, seorang pedagang cabai dari Waringin datang dengan bus malam."
+     "text": "Presiden datang tanpa sirene. Seratus delegasi berdiri di jalan kampung yang hanya cukup untuk satu mobil. Tetangga-tetangga menjemur kasur, melihat bendera sebanyak itu, dan mengangkat jemurannya lagi.",
+     "place": "TPU Rengasgede",
+     "time": "Tahun 20 · Seminggu kemudian"
+    },
+    {
+     "who": "arifin",
+     "text": "Saya menghitungnya, Bu. (kepada Ibu, topi di tangan) Petugas sampai di balkon empat puluh detik sesudahnya. Empat puluh. Saya insinyur. Saya tidak tahu harus berbuat apa dengan angka itu.",
+     "place": "TPU Rengasgede",
+     "time": "Tahun 20 · Seminggu kemudian"
+    },
+    {
+     "who": "ibu",
+     "text": "Dia dari kecil begitu, Pak. Kalau ada yang lari, ikut lari. (merapikan ujung bendera di atas peti, menarik satu benang yang lepas) Sudah saya bilang duduk dekat pintu.",
+     "place": "TPU Rengasgede",
+     "time": "Tahun 20 · Seminggu kemudian"
     },
     {
      "who": "narrator",
-     "text": "Bukti yang kamu bawa ke podium tetap tersegel di tangan petugas. Konvensi ditunda. Tim yang kamu bangun melanjutkan perkaramu, dengan berita acara yang rapi seperti yang selalu kamu minta.",
+     "text": "Di barisan paling belakang berdiri seorang perempuan sangat tua dengan kantong plastik. Ia naik bus malam dari Waringin, dua belas jam. Di dalam kantong itu cabai, setengah kilo. Ia sudah menimbangnya sendiri sebelum berangkat.",
+     "place": "TPU Rengasgede",
+     "time": "Tahun 20 · Seminggu kemudian"
+    },
+    {
+     "who": "penenun",
+     "text": "(di antara dua petugas, borgolnya ditutupi kerudung) Peluru yang pertama itu untukku. Ia menatap ke arahku sebelum lari. Dua puluh tahun aku menyuruhnya menatap orang. (tidak mendekat ke liang sampai Ibu yang menghampirinya) Bu Sulastri. Saya…",
+     "if": {
+      "all": [
+       "endah_berbalik"
+      ]
+     },
+     "place": "TPU Rengasgede",
+     "time": "Tahun 20 · Seminggu kemudian"
+    },
+    {
+     "who": "ibu",
+     "text": "Nanti. Ikut pulang dulu. Kamu pasti belum makan.",
+     "if": {
+      "all": [
+       "endah_berbalik"
+      ]
+     },
+     "place": "TPU Rengasgede",
+     "time": "Tahun 20 · Seminggu kemudian"
+    },
+    {
+     "who": "maya",
+     "text": "Bapak yang mengajari saya. Tunggu petugas yang terlatih. Saya menulisnya di halaman depan buku saya, di Bukit Pinus. (duduk di kursi tamu, karena tidak bisa duduk di kursi yang satu lagi) Kali ini Bapak yang lupa.",
+     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "time": "Malam itu"
+    },
+    {
+     "who": "narrator",
+     "text": "Bukti itu tetap di tas petugas, tersegel. Seratus delapan puluh negara menunda pemungutan suara karena tidak ada yang sanggup mengangkat papan namanya. Ketika sidang dibuka lagi, Maya yang naik ke podium, dengan sebelas halamanmu, dan membacanya tanpa satu pun peribahasa.",
      "if": {
       "all": [
        "pleno_bukti"
       ]
-     }
+     },
+     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "time": "Malam itu"
     },
     {
-     "who": "maya",
-     "text": "Bapak selalu bilang, biarkan petugas yang terlatih bertindak. Kali ini Bapak lupa. Kami tidak akan lupa."
+     "who": "narrator",
+     "text": "Sidang dibuka lagi tiga hari kemudian. Podium dibiarkan kosong satu menit, sebagai penghormatan. Sesudah itu ketua sidang melanjutkan agenda, dan sebelas halaman yang tidak pernah kamu bacakan masih ada di tas Boni.",
+     "if": {
+      "none": [
+       "pleno_bukti"
+      ]
+     },
+     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "time": "Malam itu"
+    },
+    {
+     "who": "narrator",
+     "text": "Hari pertama, jaksa yang baru lulus diklat itu disuruh melihat timbangan. Di belakang los sayur ada papan kecil yang catnya masih baru, dengan namamu di atasnya dan satu kalimat di bawahnya. Ia membacanya dengan senter ponsel.",
+     "place": "Pasar Kembang · Waringin",
+     "time": "Tahun berikutnya · 04.30"
+    },
+    {
+     "who": "narrator",
+     "text": "\"Sudah baca berkasnya sampai habis?\" Tidak ada yang tahu siapa yang memasangnya. Ia mengeluarkan map dari tas, duduk di atas karung, dan mulai lagi dari halaman pertama.",
+     "place": "Pasar Kembang · Waringin",
+     "time": "Tahun berikutnya · 04.30"
     }
    ],
    "saga": 7,
@@ -34309,15 +38498,91 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Tidak ada yang tahu. Korupsi memang turun. Pejabat-pejabat yang curang tiba-tiba mundur \"karena alasan keluarga\". Tidak ada sidang, tidak ada berita acara."
+     "text": "Kuncinya tidak lebih besar dari ibu jari. Kamu memakainya pukul sebelas, sesudah lampu paviliun ajudan mati. Mula-mula seminggu sekali. Sekarang kamu tidak bisa tidur kalau belum.",
+     "place": "Rumah Dinas Jaksa Agung · Ruang Kerja",
+     "time": "Tahun 23 · Malam"
     },
     {
      "who": "narrator",
-     "text": "Suatu malam, sebuah amplop di mejamu. Cap merpati. Tulisan tangan yang tidak kamu kenal: \"Aku tahu apa yang kamu lakukan. Aku akan memilihkan musuh untukmu.\""
+     "text": "Ada direktur rumah sakit yang akan menandatangani kontrak palsu besok pagi. Kamu mengetik satu kalimat, tanpa nama, dan ia mengundurkan diri sebelum subuh. Tidak ada tersangka. Tidak ada korban. Tidak ada yang tahu ia pernah hampir.",
+     "place": "Rumah Dinas Jaksa Agung · Ruang Kerja",
+     "time": "Tahun 23 · Malam"
+    },
+    {
+     "who": "you",
+     "text": "Bersih.",
+     "place": "Rumah Dinas Jaksa Agung · Ruang Kerja",
+     "time": "Tahun 23 · Malam"
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu mengucapkannya kepada ruangan yang kosong. Ruangan itu tidak bertanya siapa yang memeriksamu.",
+     "place": "Rumah Dinas Jaksa Agung · Ruang Kerja",
+     "time": "Tahun 23 · Malam"
+    },
+    {
+     "who": "maya",
+     "text": "(di pintu, membawa buku register) Pak, tiga tahun lalu Bapak bilang kunci itu diserahkan besok. Saya sudah menulis tanggalnya waktu itu. (membuka halamannya) Kolomnya masih saya biarkan. Boleh saya isi malam ini?",
+     "place": "Rumah Dinas Jaksa Agung · Ruang Kerja",
+     "time": "Tahun 23 · Malam"
+    },
+    {
+     "who": "you",
+     "text": "Besok, Maya.",
+     "place": "Rumah Dinas Jaksa Agung · Ruang Kerja",
+     "time": "Tahun 23 · Malam"
+    },
+    {
+     "who": "maya",
+     "text": "Iya, Pak. (menutup buku itu) Saya juga menulis berapa kali Bapak menjawab begitu.",
+     "place": "Rumah Dinas Jaksa Agung · Ruang Kerja",
+     "time": "Tahun 23 · Malam"
+    },
+    {
+     "who": "narrator",
+     "text": "Pejabat-pejabat yang curang terus mundur \"karena alasan keluarga\". Korupsi turun. Tidak ada satu putusan pun yang menjelaskan sebabnya. Di Waringin, seorang jaksa yang baru dua tahun bertugas melihat polanya dan mewarnainya di peta.",
+     "place": "Rumah Dinas Jaksa Agung · Ruang Kerja",
+     "time": "Minggu berikutnya · 23.10"
     },
     {
      "who": "penenun",
-     "text": "Aku dulu juga berpikir bisa memakai kunci itu untuk kebaikan. Selamat datang di kursi yang paling sepi di dunia."
+     "text": "(surat dari lapas, satu halaman) Aku dulu mulai dari seorang direktur rumah sakit juga. Aku ingat namanya. Kamu ingat nama yang pertama, {nama}? Nanti kamu akan lupa. Itu tandanya.",
+     "if": {
+      "all": [
+       "endah_berbalik"
+      ]
+     },
+     "place": "Rumah Dinas Jaksa Agung · Ruang Kerja",
+     "time": "Minggu berikutnya · 23.10"
+    },
+    {
+     "who": "penenun",
+     "text": "(surat, tanpa alamat pengirim) Aku tahu kamu memakainya. Ada bunyi kecil di ujung sini setiap kali. Aku dulu mulai dari seorang direktur rumah sakit juga. Selamat datang. Kursinya memang sepi.",
+     "if": {
+      "none": [
+       "endah_berbalik"
+      ]
+     },
+     "place": "Rumah Dinas Jaksa Agung · Ruang Kerja",
+     "time": "Minggu berikutnya · 23.10"
+    },
+    {
+     "who": "narrator",
+     "text": "Di bawah surat itu ada satu amplop lagi, tanpa prangko. Seseorang meletakkannya di mejamu, di ruangan yang terkunci. Capnya merpati. Tulisan tangannya belum pernah kamu lihat.",
+     "place": "Rumah Dinas Jaksa Agung · Ruang Kerja",
+     "time": "Minggu berikutnya · 23.10"
+    },
+    {
+     "who": "merpati",
+     "text": "\"Aku tahu apa yang kamu lakukan pukul sebelas malam. Tidak usah berhenti. Mulai sekarang, biar aku yang memilihkan musuhnya.\"",
+     "place": "Rumah Dinas Jaksa Agung · Ruang Kerja",
+     "time": "Minggu berikutnya · 23.10"
+    },
+    {
+     "who": "narrator",
+     "text": "Teleponmu akan berdering sebentar lagi. Kamu sudah tahu siapa, dan kamu sudah tahu ia belum makan, karena sejak sore kamu membaca pesannya kepada tetangga. Hanya untuk berjaga-jaga.",
+     "place": "Rumah Dinas Jaksa Agung · Ruang Kerja",
+     "time": "Minggu berikutnya · 23.10"
     }
    ],
    "saga": 7,
@@ -34336,15 +38601,104 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Sepuluh tahun kemudian, kamu masih Jaksa Agung. Praperadilan terhadap tindakanmu ditolak berdasarkan undang-undang khusus. Para jaksa baru menyebut namamu dengan takut, bukan dengan hormat."
+     "text": "Sepuluh tahun. Tiga presiden menandatangani perpanjanganmu, dan yang ketiga tidak membacanya lagi. Di lobi ada fotomu, lebih besar daripada foto pendahulu-pendahulumu. Kamu sudah meminta ukurannya dikurangi. Tidak ada yang berani mengerjakannya.",
+     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "time": "Tahun 32",
+     "wear": "you-3-ja"
+    },
+    {
+     "who": "narrator",
+     "text": "Seorang jaksa baru mengantar berkas. Tangannya gemetar. Kamu menunjuk kursi, dan ia tetap berdiri.",
+     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "time": "Tahun 32",
+     "wear": "you-3-ja"
+    },
+    {
+     "who": "you",
+     "text": "Ini penyitaan rumah atas nama siapa?",
+     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "time": "Tahun 32",
+     "wear": "you-3-ja"
+    },
+    {
+     "who": "narrator",
+     "text": "\"Atas perintah Bapak,\" jawabnya. Kamu menunggu ia menyebut nama pemilik rumahnya. Ia menunggu kamu menyuruhnya keluar.",
+     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "time": "Tahun 32",
+     "wear": "you-3-ja"
+    },
+    {
+     "who": "you",
+     "text": "Kalau menurutmu ini keliru, bilang saja.",
+     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "time": "Tahun 32",
+     "wear": "you-3-ja"
+    },
+    {
+     "who": "narrator",
+     "text": "Ia menatapmu dengan ketakutan yang sungguh-sungguh. Kamu mengenal tatapan itu. Bu Mirah melihatmu begitu, di meja pemeriksaan, tiga puluh satu tahun lalu, sebelum kamu menyuruhnya minum.",
+     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "time": "Tahun 32",
+     "wear": "you-3-ja"
     },
     {
      "who": "arifin",
-     "text": "Saya dulu bilang struktur yang baik tidak bergantung pada satu tiang. Anda sekarang tiangnya, satu-satunya."
+     "text": "Tadi saya ditanya mau bertemu siapa dan keperluannya apa. (berjalan dengan tongkat, umurnya delapan puluh lebih) Saya bilang mau tanya, apa ada keputusan Anda yang pernah dibatalkan hakim. Anak itu menjawab, \"Tidak pernah, Pak!\" Bangga sekali dia.",
+     "place": "Gedung Bundar · Lobi",
+     "time": "Sore itu",
+     "wear": "you-3-ja"
+    },
+    {
+     "who": "you",
+     "text": "Praperadilannya memang tidak berlaku untuk perkara khusus.",
+     "place": "Gedung Bundar · Lobi",
+     "time": "Sore itu",
+     "wear": "you-3-ja"
+    },
+    {
+     "who": "arifin",
+     "text": "Saya tahu. Saya membangun jembatan empat puluh tahun. Yang tidak pernah berbunyi sama sekali justru yang saya tutup duluan. (menepuk tiang lobi dengan tongkatnya, mendengarkan) Tiang yang satu ini bagus. Yang lain mana?",
+     "place": "Gedung Bundar · Lobi",
+     "time": "Sore itu",
+     "wear": "you-3-ja"
     },
     {
      "who": "penenun",
-     "text": "Aku ingin dunia tanpa korupsi, dan berakhir di sel. Kamu ingin negeri tanpa Kanopi, dan berakhir menjadi kanopinya."
+     "text": "Kudengar kamu sudah tidak bisa digugat. (rambutnya putih semua, tangannya masih memegang pulpen) Dulu di ruang pleno itu aku berdiri dan bilang, jangan percaya, periksa. Seratus delapan puluh negara mencatatnya. Kukira kamu juga.",
+     "if": {
+      "all": [
+       "endah_berbalik"
+      ]
+     },
+     "place": "Lapas Perempuan · Ruang Kunjungan",
+     "time": "Malam itu",
+     "wear": "you-3-ja"
+    },
+    {
+     "who": "narrator",
+     "text": "Kamar di ujung blok itu tidak pernah terisi. Kamu menyiapkannya untuk Endah, dengan meja tulis dan lampu yang baik. Setiap tahun kamu datang melihatnya. Belakangan kamu duduk di dalamnya sebentar, karena di sana tidak ada yang berdiri.",
+     "if": {
+      "none": [
+       "endah_berbalik"
+      ]
+     },
+     "place": "Lapas Perempuan · Ruang Kunjungan",
+     "time": "Malam itu",
+     "wear": "you-3-ja"
+    },
+    {
+     "who": "narrator",
+     "text": "Di Pasar Kembang, seorang jaksa menemukan timbangan yang kurang delapan puluh gram. Pemiliknya memasang foto Jaksa Agung di atas mejanya. Jaksa itu melihat fotonya, melihat jarumnya, lalu menulis: \"Dalam batas wajar.\"",
+     "place": "Lapas Perempuan · Ruang Kunjungan",
+     "time": "Malam itu",
+     "wear": "you-3-ja"
+    },
+    {
+     "who": "narrator",
+     "text": "Undang-undang khususmu tidak punya pasal penutup. Kamu yang dulu membacanya dan membiarkannya begitu. Malam ini kamu mencarinya lagi, sampai halaman terakhir, sampai habis.",
+     "place": "Lapas Perempuan · Ruang Kunjungan",
+     "time": "Malam itu",
+     "wear": "you-3-ja"
     }
    ],
    "saga": 7,
@@ -34363,15 +38717,62 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Dalam lima tahun, aset hasil korupsi senilai puluhan triliun rupiah mengalir ke Saint Corvin dan negara-negara serupa. Tanpa perjanjian, tidak ada yang bisa memintanya kembali."
+     "text": "Dulu ada dua warna di peta Ratna: biru untuk uang yang keluar, hijau untuk yang pulang. Sejak Indonesia menarik diri, hijaunya tidak pernah dipakai. Minggu lalu ia menghapus warna itu dari legenda, supaya layarnya lebih rapi.",
+     "place": "Badan Siber · Ruang Analis PPATK",
+     "time": "Tahun 25"
     },
     {
      "who": "ratna",
-     "text": "Kita menutup pintu supaya pencuri tidak masuk, Pak. Ternyata pencurinya sudah di dalam, dan sekarang mereka bisa keluar dengan tenang."
+     "text": "Pukul sepuluh tadi. (menunjuk satu garis tipis dari Nusa Karya ke Saint Corvin) Dana bencana. Saya tahu rekeningnya, saya tahu orangnya, saya tahu warna rumahnya di sana. Saya telepon Corvin. Petugasnya baik sekali. Dia bilang, \"Dari negara mana, ya?\"",
+     "place": "Badan Siber · Ruang Analis PPATK",
+     "time": "Tahun 25"
+    },
+    {
+     "who": "you",
+     "text": "Kita masih bisa menyurati mereka.",
+     "place": "Badan Siber · Ruang Analis PPATK",
+     "time": "Tahun 25"
+    },
+    {
+     "who": "ratna",
+     "text": "Bisa, Pak. Perjanjian yang mengharuskan mereka membalas itu yang kita tinggalkan. (mematikan layarnya) Kita menutup pintu supaya pencurinya tidak masuk. Pencurinya bilang terima kasih, dari dalam.",
+     "place": "Badan Siber · Ruang Analis PPATK",
+     "time": "Tahun 25"
+    },
+    {
+     "who": "boni",
+     "text": "Kursi kita di forum itu dipakai menaruh mantel. (memperlihatkan foto di ponselnya) Saya tidak bercanda. Delegasi Sorin yang mengirimkannya. Katanya, \"Kami kira Anda tidak keberatan.\"",
+     "place": "Kementerian Luar Negeri · Kantor Menteri",
+     "time": "Bulan itu"
+    },
+    {
+     "who": "wulan",
+     "text": "(surat) Kael meninggal di rumahnya bulan ini. Saya membacanya di koran asing, dibantu kamus. Katanya ia dikelilingi keluarga. Saya cuma mau tanya, sekarang boleh saya berhenti menunggu, atau ada formulirnya?",
+     "if": {
+      "all": [
+       "kael_dilepas"
+      ]
+     },
+     "place": "Kementerian Luar Negeri · Kantor Menteri",
+     "time": "Bulan itu"
+    },
+    {
+     "who": "narrator",
+     "text": "Laut kita dijaga bagus sekali. Tidak ada satu kapal asing pun yang bisa masuk tanpa izin. Di dermaga, sebuah kapal berbendera sendiri memuat peti-peti tanpa nama, dengan surat lengkap, dan berangkat keluar pukul dua dini hari.",
+     "place": "Pelabuhan Tanjung Sela",
+     "time": "Malam"
     },
     {
      "who": "varga",
-     "text": "Negara yang menutup diri adalah negara yang paling mudah dipetakan dari luar. Terima kasih, Bapak."
+     "text": "(wawancara, dari teras rumahnya yang baru) Kami tidak pernah berencana mengurung Indonesia. Itu mahal sekali. Bayangkan betapa leganya kami ketika mereka mengerjakannya sendiri.",
+     "place": "Pelabuhan Tanjung Sela",
+     "time": "Malam"
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu berdiri di ujung dermaga dengan senter dan peluit, seperti penjaga malam. Lampu kapal itu mengecil. Kamu punya nama kapalnya, nama pemiliknya, dan nomor rekeningnya. Kamu tidak punya siapa pun untuk ditelepon.",
+     "place": "Pelabuhan Tanjung Sela",
+     "time": "Malam"
     }
    ],
    "saga": 7,
@@ -34390,15 +38791,93 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Varga ditangkap di bandara sebuah negara anggota tim penyidikan bersama, delapan bulan setelah kekebalannya dicabut. Ia membawa satu koper dan satu buku tentang etika."
+     "text": "Dua puluh dua jaksa baru duduk tegak sekali. Mereka diberi tahu pengajarnya mantan Jaksa Agung, dan mereka menunggu cerita tentang seratus delapan puluh negara. Kamu menaruh sebuah timbangan tua di meja.",
+     "place": "Kejari Waringin · Aula",
+     "time": "Tahun 23 · Bulan ke-3"
+    },
+    {
+     "who": "you",
+     "text": "Ini kurang seratus gram. Siapa yang tahu dari mana kita tahu?",
+     "place": "Kejari Waringin · Aula",
+     "time": "Tahun 23 · Bulan ke-3"
+    },
+    {
+     "who": "narrator",
+     "text": "Hening. Lalu seseorang di baris ketiga, pelan: \"Ditimbang pakai yang lain, Pak?\"",
+     "place": "Kejari Waringin · Aula",
+     "time": "Tahun 23 · Bulan ke-3"
+    },
+    {
+     "who": "you",
+     "text": "Betul. Itu seluruh kuliahnya. Sisanya nanti cuma contoh.",
+     "place": "Kejari Waringin · Aula",
+     "time": "Tahun 23 · Bulan ke-3"
+    },
+    {
+     "who": "narrator",
+     "text": "Contoh pertamanya tujuh halaman, dibagikan dengan nama-nama yang tidak ditutup. Terdakwa: Karsono. Penuntut umum: E. Larasati, S.H. Di belakangnya dijepitkan putusan Mahkamah Agung yang membatalkannya, tiga puluh tujuh tahun kemudian. Penuntut umumnya sendiri yang meminta namanya dibiarkan terbaca.",
+     "place": "Kejari Waringin · Aula",
+     "time": "Tahun 23 · Bulan ke-3"
     },
     {
      "who": "penenun",
-     "text": "(surat dari lapas) Aku menenun jaringan untuk menyelamatkan dunia dari manusia. Kamu menenun berita acara untuk menyelamatkan manusia dari dirinya sendiri, dengan cara yang masih bisa digugat. Caramu yang benar. Aku bangga, dan aku malu. Keduanya boleh, katamu dulu."
+     "text": "Mereka bertanya apa? Murid-muridmu.",
+     "place": "Lapas Perempuan · Ruang Kunjungan",
+     "time": "Hari Kamis"
+    },
+    {
+     "who": "you",
+     "text": "Ada yang bertanya, kenapa jaksanya baru mengaku sekarang.",
+     "place": "Lapas Perempuan · Ruang Kunjungan",
+     "time": "Hari Kamis"
+    },
+    {
+     "who": "penenun",
+     "text": "Kamu jawab apa?",
+     "place": "Lapas Perempuan · Ruang Kunjungan",
+     "time": "Hari Kamis"
+    },
+    {
+     "who": "you",
+     "text": "Saya suruh menulis surat kepada Ibu.",
+     "place": "Lapas Perempuan · Ruang Kunjungan",
+     "time": "Hari Kamis"
+    },
+    {
+     "who": "penenun",
+     "text": "(memandang tumpukan amplop di mejanya; dua puluh dua, semuanya sudah dibuka, separuh sudah dibalas) Aku menenun jaringan untuk menyelamatkan dunia dari manusia. (membetulkan kacamata) Yang nomor empat belas ini tidak bisa membedakan \"di\" dan \"di-\". Kirim dia ke sini.",
+     "place": "Lapas Perempuan · Ruang Kunjungan",
+     "time": "Hari Kamis"
+    },
+    {
+     "who": "nadia",
+     "text": "(telepon) Varga. Sembilan tahun, dibacakan pagi tadi. (bunyi ketikan) Aku akhirnya bicara dengan polisi yang menangkapnya di bandara dulu. Umurnya dua puluh enam. Satu koper, satu buku tentang etika, itu saja bawaan orang itu. Aku tanya kenapa dia tidak takut. Katanya, \"Suratnya lengkap.\"",
+     "place": "Bandara Internasional · Ruang Transit",
+     "time": "Bulan yang sama"
     },
     {
      "who": "arifin",
-     "text": "Saya guru teknik. Jembatan terbaik bukan yang tidak pernah retak. Jembatan terbaik adalah yang retaknya bisa diperiksa dan diperbaiki. Begitu juga hukum."
+     "text": "Saya datang naik kereta. Berdiri dari Cirebon. (sudah bukan presiden, menyingsingkan lengan kemeja di depan sepiring pecel) Orang bertanya warisan saya apa. Saya bilang, saya pernah diperiksa kejaksaan saya sendiri, dan jembatannya tidak runtuh.",
+     "place": "Rumah Makan Bu Tati · Waringin",
+     "time": "Hari Minggu"
+    },
+    {
+     "who": "arifin",
+     "text": "Itu pelajaran semester satu, sebetulnya. Jembatan yang bagus itu bunyi. Kretek, kretek. Artinya dia masih memberi tahu kita.",
+     "place": "Rumah Makan Bu Tati · Waringin",
+     "time": "Hari Minggu"
+    },
+    {
+     "who": "narrator",
+     "text": "Jaksa baru itu datang lebih pagi darimu. Ia menimbang satu kilo cabai di dua timbangan yang berbeda, mencatat keduanya, mengernyit, lalu menimbang lagi. Pedagangnya sudah menguap tiga kali.",
+     "place": "Pasar Kembang · Blok C",
+     "time": "Tahun 23 · Bulan ke-3 · 06.00"
+    },
+    {
+     "who": "narrator",
+     "text": "\"Selisih dua gram, Pak,\" katanya. \"Harus ditulis?\" Kamu membuka mulut untuk menjawab, lalu menutupnya lagi, dan membiarkan ia yang memutuskan. Ia menulisnya. Kecil, rapi, dengan jam dan tanggal, supaya nanti ada yang bisa membetulkannya.",
+     "place": "Pasar Kembang · Blok C",
+     "time": "Tahun 23 · Bulan ke-3 · 06.00"
     }
    ],
    "saga": 7,
@@ -34435,33 +38914,89 @@ window.VN_DATA = {
    "name": "Istana Kaca",
    "kind": "final",
    "pool": "final",
-   "desc": "Gurumu tidak pernah berbalik, tetapi kamu tetap mengoreksi Konvensi dengan cara yang paling sulit: memeriksa keluarga Presidenmu sendiri di depan seratus delapan puluh negara, dan membiarkan dunia melihat isi istana seperti melihat isi kaca.",
+   "desc": "Kamu mengoreksi Konvensi dengan cara yang paling sulit: memeriksa keluarga Presidenmu sendiri di depan seratus delapan puluh negara, dan membiarkan dunia melihat isi istana seperti melihat isi kaca.",
    "epilogue": [
     {
+     "who": "bondan",
+     "text": "Saya tidak mengajukan banding, Yang Mulia. (menoleh ke belakang, ke bangku pengunjung, tempat kakak perempuannya duduk di sebelah Presiden) Saya cuma mau bilang kepada Mas Arifin. Waktu itu saya mau cerita. Setiap Lebaran saya mau cerita. Terus opornya keburu datang.",
+     "place": "Pengadilan Tipikor · Ruang Sidang",
+     "time": "Tahun 21"
+    },
+    {
      "who": "narrator",
-     "text": "Bondan Satria divonis dengan pidana yang diperingan karena kerja samanya. PT Cakra Survei Nusantara dibubarkan dan asetnya dirampas. Di Jenewa, LUMEN dinonaktifkan untuk \"audit independen\" yang tidak pernah selesai."
+     "text": "Presiden mengangguk dari baris kedua. Ia datang naik mobil sendiri, dan kena tilang parkir. Slipnya ia simpan di saku, bersama pensil.",
+     "place": "Pengadilan Tipikor · Ruang Sidang",
+     "time": "Tahun 21"
+    },
+    {
+     "who": "narrator",
+     "text": "Di Jenewa, LUMEN dimatikan untuk audit independen. Auditnya belum selesai. Setiap kali ada yang bertanya kapan, timnya mengirim daftar kesalahan yang baru ditemukan, dan daftarnya sekarang setebal buku telepon.",
+     "place": "Gedung Bundar · Lobi",
+     "time": "Tahun 22"
+    },
+    {
+     "who": "narrator",
+     "text": "Ruang konferensi pers itu tidak pernah diberi papan nama lagi. Orang menyebutnya \"yang kaca\". Setiap jaksa yang akan memeriksa pejabat disuruh mengumumkannya di situ, dengan tirai terbuka, supaya kelihatan siapa yang berkeringat.",
+     "place": "Gedung Bundar · Lobi",
+     "time": "Tahun 22"
     },
     {
      "who": "arifin",
-     "text": "Saya Presiden pertama yang diperiksa kejaksaannya sendiri sebagai saksi. Saya kira itu akan menjadi aib dalam biografi saya. Ternyata itu satu-satunya halaman yang dibaca mahasiswa saya."
+     "text": "Biografi saya terbit. Enam ratus halaman. (menunjukkan bukunya yang sudah penuh lipatan) Mahasiswa hanya membaca satu bab. Yang saya diperiksa. Saya tanya, jembatannya bagaimana? Bendungannya? \"Itu sudah biasa, Pak.\"",
+     "place": "Fakultas Teknik · Aula",
+     "time": "Tahun 23"
+    },
+    {
+     "who": "you",
+     "text": "Bab itu bagus, Pak.",
+     "place": "Fakultas Teknik · Aula",
+     "time": "Tahun 23"
+    },
+    {
+     "who": "arifin",
+     "text": "Yang menulis Anda. Itu salinan berita acaranya. Penerbitnya bilang tidak ada yang perlu disunting.",
+     "place": "Fakultas Teknik · Aula",
+     "time": "Tahun 23"
     },
     {
      "who": "narrator",
-     "text": "Endah tidak pernah ditemukan. Di agenda kecilnya yang tertinggal di masjid, halaman terakhir hanya berisi satu kalimat dengan tulisan miring: \"Muridku memeriksa istananya sendiri. Aku tidak pernah berani.\"",
+     "text": "Marbotnya masih yang dulu. Ia menemukan sesuatu di balik lemari mukena, dan menyimpannya tiga tahun karena mengira ada yang akan kembali. Selembar kertas dengan tulisan miring ke kiri: \"Muridku memeriksa istananya sendiri. Aku dulu tidak berani memeriksa satu buku timbang.\"",
      "if": {
       "none": [
-       "endah_dikejar"
+       "endah_dikejar",
+       "endah_berbalik"
       ]
-     }
+     },
+     "place": "Masjid Kecil · Belakang Gedung Konvensi",
+     "time": "Malam itu"
     },
     {
      "who": "narrator",
-     "text": "Endah ditangkap dua tahun kemudian. Ia meminta satu hal kepada penyidik: salinan rekaman konferensi pers di lobi Gedung Bundar.",
+     "text": "Marbotnya masih yang dulu. Ia bertanya kabar ibu yang makan nasi bungkus itu tidak habis. Kamu bilang ia sudah ditemukan. Ketika ditangkap ia meminta satu hal: rekaman konferensi pers di ruang kaca. Ia menontonnya dua kali, kata penyidiknya, dan yang kedua tanpa suara.",
      "if": {
       "all": [
        "endah_dikejar"
       ]
-     }
+     },
+     "place": "Masjid Kecil · Belakang Gedung Konvensi",
+     "time": "Malam itu"
+    },
+    {
+     "who": "narrator",
+     "text": "Marbotnya masih yang dulu. Ia bertanya kabar ibu yang makan nasi bungkusnya sampai habis itu. Kamu bilang ia sehat, di lapas, dan mengeluhkan ejaan orang. \"Titip salam,\" katanya, dan mematikan lampu teras lebih lambat dari biasanya.",
+     "if": {
+      "all": [
+       "endah_berbalik"
+      ]
+     },
+     "place": "Masjid Kecil · Belakang Gedung Konvensi",
+     "time": "Malam itu"
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu duduk di serambi sampai kakimu kesemutan. Di seberang tembok, gedung konvensi gelap. Seseorang lupa menutup tirainya. Dari sini kelihatan semuanya: kursi, karpet, dan satu petugas kebersihan yang menari sendirian dengan alat pelnya.",
+     "place": "Masjid Kecil · Belakang Gedung Konvensi",
+     "time": "Malam itu"
     }
    ],
    "saga": 7,
@@ -34490,26 +39025,85 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Endah ditangkap dua tahun kemudian, sedang mengajar anak-anak membaca di sebuah kota kecil. Ia meminta agar berkasnya diperiksa jaksa yang tidak pernah mengenalnya.",
+     "text": "Kamu tidak memenangkan semua ruang sidang. Orang-orang baru ini membacanya di koran, dan salah satu dari mereka, yang duduk paling depan, menanyakannya langsung. Kamu menyukainya seketika.",
+     "place": "Kejari Waringin · Halaman Depan",
+     "time": "Tahun 24 · Hari pertama diklat"
+    },
+    {
+     "who": "you",
+     "text": "Yang kalah lebih banyak dari yang ditulis koran. Mau daftarnya?",
+     "place": "Kejari Waringin · Halaman Depan",
+     "time": "Tahun 24 · Hari pertama diklat"
+    },
+    {
+     "who": "narrator",
+     "text": "Ia mau. Kamu memberikannya. Daftar itu kamu ketik sendiri, tiga halaman, dengan kolom terakhir berjudul \"Seharusnya\". Mereka membacanya lebih lama daripada membaca undang-undang mana pun.",
+     "place": "Kejari Waringin · Halaman Depan",
+     "time": "Tahun 24 · Hari pertama diklat"
+    },
+    {
+     "who": "sari",
+     "text": "Lemari barang buktinya sudah saya tata, Pak. (sudah pensiun juga, dan tidak bisa berhenti) Anak-anak ini memberi nomor segel mulai dari satu lagi. Saya sampai harus duduk.",
+     "place": "Kejari Waringin · Halaman Depan",
+     "time": "Tahun 24 · Hari pertama diklat"
+    },
+    {
+     "who": "narrator",
+     "text": "Endah ditangkap di sebuah kota kecil, di tengah pelajaran membaca. Ia meminta waktu sepuluh menit supaya anak-anak itu bisa menyelesaikan kalimatnya. Lalu ia meminta jaksa yang tidak pernah mengenalnya.",
      "if": {
       "all": [
        "endah_dikejar"
       ]
-     }
+     },
+     "place": "Kejari Waringin · Halaman Depan",
+     "time": "Tahun 24 · Hari pertama diklat"
     },
     {
      "who": "narrator",
-     "text": "Endah tidak pernah ditemukan. Setiap tahun, di hari pertama diklat jaksa baru, seseorang mengirim karangan melati tanpa nama ke Kejari Waringin.",
+     "text": "Dari lapas datang satu kardus buku tata bahasa, dengan catatan di setiap pinggir halaman. Pengirimnya menulis namanya lengkap, dan di bawahnya, dengan huruf yang sama kecilnya, nomor tahanannya.",
+     "if": {
+      "all": [
+       "endah_berbalik"
+      ]
+     },
+     "place": "Kejari Waringin · Halaman Depan",
+     "time": "Tahun 24 · Hari pertama diklat"
+    },
+    {
+     "who": "narrator",
+     "text": "Seperti setiap tahun, ada karangan melati di gerbang, tanpa nama. Tukang bunganya bilang, yang memesan perempuan, tua, membayar tunai, dan minta pitanya dikosongkan. Kamu tidak menyuruh siapa pun mengikutinya. Kamu mengirimkan fotonya kepada tim yang berwenang, dengan surat pengantar.",
      "if": {
       "none": [
        "endah_berbalik",
        "endah_dikejar"
       ]
-     }
+     },
+     "place": "Kejari Waringin · Halaman Depan",
+     "time": "Tahun 24 · Hari pertama diklat"
+    },
+    {
+     "who": "iyah",
+     "text": "Koperasi kami punya jaksa sendiri sekarang, Pak. Cucu saya. (menepuk punggung seorang perempuan berkacamata yang salah tingkah) Perkara pertamanya timbangan ikan. Pelakunya paman dia sendiri. Lebaran kemarin duduknya jauh-jauhan.",
+     "place": "Pesisir Pasir Putih",
+     "time": "Tahun 24"
+    },
+    {
+     "who": "you",
+     "text": "Dihukum?",
+     "place": "Pesisir Pasir Putih",
+     "time": "Tahun 24"
+    },
+    {
+     "who": "iyah",
+     "text": "Didenda! Terus dia yang bayari, separuh, diam-diam. Tidak ada yang bilang jadi jaksa itu enak.",
+     "place": "Pesisir Pasir Putih",
+     "time": "Tahun 24"
     },
     {
      "who": "narrator",
-     "text": "Kanopi masih ada di dunia, kata orang. Tetapi di Waringin, di Tanjung Sela, di Nusa Karya, benih yang kamu tanam tumbuh lebih cepat dari yang bisa mereka tebang."
+     "text": "Kanopi masih ada, kata orang. Dengan nama lain, di atas danau yang lain. Mungkin. Sore itu di halaman kejari seorang jaksa baru menyiram pohon ketapang yang masih setinggi lututnya. Ia menyiramnya terlalu banyak. Kamu membiarkannya. Besok tanahnya sendiri yang akan memberi tahu.",
+     "place": "Pesisir Pasir Putih",
+     "time": "Tahun 24"
     }
    ],
    "saga": 7,
@@ -34537,16 +39131,80 @@ window.VN_DATA = {
    "desc": "Kanopi tidak sepenuhnya tumbang, dan tidak semua pilihanmu tepat. Tetapi akar-akar yang kamu jaga sejak Waringin tetap hidup dan tumbuh kembali.",
    "epilogue": [
     {
-     "who": "narrator",
-     "text": "Konvensi berjalan dengan cacat-cacatnya. Indonesia terus berdebat tentang batas antara kerja sama dan kedaulatan. Perdebatan itu, kamu tahu, adalah tanda bahwa koreksi masih mungkin."
+     "who": "maya",
+     "text": "Kolom terakhir, Pak. (membuka buku register serah terima) \"Perkara yang belum selesai.\" Bapak mau saya isi berapa?",
+     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "time": "Tahun 22 · Hari terakhir"
+    },
+    {
+     "who": "you",
+     "text": "Kamu sudah menghitungnya?",
+     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "time": "Tahun 22 · Hari terakhir"
     },
     {
      "who": "maya",
-     "text": "Bapak tidak memenangkan semuanya. Tapi Bapak tidak pernah menjual satu pun berkas. Itu yang kami ceritakan kepada jaksa-jaksa baru."
+     "text": "Sudah. Saya mau dengar dari Bapak dulu.",
+     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "time": "Tahun 22 · Hari terakhir"
+    },
+    {
+     "who": "you",
+     "text": "Tiga ratus empat belas.",
+     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "time": "Tahun 22 · Hari terakhir"
+    },
+    {
+     "who": "maya",
+     "text": "Tiga ratus enam belas. (menulisnya) Dua lagi baru masuk tadi pagi. Yang satu soal timbangan.",
+     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "time": "Tahun 22 · Hari terakhir"
     },
     {
      "who": "narrator",
-     "text": "Kamu pensiun dan pulang ke Waringin. Di meja kecilmu, agenda Endah dan satu halaman kosong yang belum kamu isi."
+     "text": "Konvensi berjalan dengan cacat-cacatnya. Setiap bulan ada yang menggugatnya, dan setiap bulan ada pasal yang berubah sedikit. Di televisi orang menyebutnya kekacauan. Boni mengirimimu guntingan koran itu dengan satu kata di pinggirnya: \"Bagus.\"",
+     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "time": "Tahun 22 · Hari terakhir"
+    },
+    {
+     "who": "narrator",
+     "text": "Pohon mangga di halaman itu ditebang waktu kantornya pindah. Penjaga gedung bilang akarnya sudah mati. Tahun ini ada tunas keluar dari retakan semen, tepat di tempat orang biasa parkir motor. Semua orang memutar motornya ke sebelah.",
+     "place": "Bekas Gedung Kejari Waringin",
+     "time": "Tahun 23"
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu mampir ke los sayur. Mencari wajah yang tidak akan ada di situ sudah menjadi kebiasaan, seperti mengetuk kayu. Pedagang yang sekarang tidak tahu siapa yang kamu cari. Ia menawarkan daun pisang.",
+     "if": {
+      "all": [
+       "mirah_divonis"
+      ]
+     },
+     "place": "Bekas Gedung Kejari Waringin",
+     "time": "Tahun 23"
+    },
+    {
+     "who": "narrator",
+     "text": "Di los sayur orang masih memanggilmu Nak Jaksa, padahal rambutmu sudah putih. Kamu ditanyai soal batas tanah, soal cucu yang ditilang, dan soal apakah benar kamu pernah masuk istana. \"Pernah,\" katamu. \"Tehnya dingin.\"",
+     "if": {
+      "none": [
+       "mirah_divonis"
+      ]
+     },
+     "place": "Bekas Gedung Kejari Waringin",
+     "time": "Tahun 23"
+    },
+    {
+     "who": "narrator",
+     "text": "Di mejamu ada agenda kecil Endah. Semua halamannya penuh, kecuali satu lembar di tengah yang rupanya menempel pada lembar sebelahnya, sehingga selama dua puluh tahun tidak ada yang tahu ia ada. Kamu memisahkannya dengan ujung kuku.",
+     "place": "Rumah Dinas Lama · Waringin · Ruang Keluarga",
+     "time": "Malam itu"
+    },
+    {
+     "who": "narrator",
+     "text": "Kosong. Kamu memegang pulpen di atasnya cukup lama. Lalu kamu menulis tanggal hari ini, dan di bawahnya, karena tidak terpikir kalimat yang lebih baik: \"Dua kilo cabai di Blok C, kurang seratus gram. Besok dicek.\"",
+     "place": "Rumah Dinas Lama · Waringin · Ruang Keluarga",
+     "time": "Malam itu"
     }
    ],
    "saga": 7,
@@ -34565,29 +39223,78 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Pasal 9 lolos. LUMEN menilai para pejabat di seratus negara. Mereka yang merah ditangguhkan dalam tiga puluh hari. Tidak ada yang tahu siapa yang menilai LUMEN.",
+     "text": "Mesin nomor antrean di loket pengaduan diganti dengan layar. Orang memasukkan namanya, menunggu, lalu layar memberi warna. Yang hijau dipersilakan masuk. Yang merah tidak disuruh pulang; mereka hanya tidak pernah dipanggil.",
      "if": {
       "none": [
        "konvensi_dikoreksi"
       ]
-     }
+     },
+     "place": "Gedung Bundar · Lantai Dasar",
+     "time": "Tahun 24"
     },
     {
      "who": "narrator",
-     "text": "Pasal 9 memang dihapus di atas kertas. Tetapi LUMEN tetap dipakai diam-diam oleh lembaga-lembaga yang tidak pernah meratifikasi apa pun, dan tidak ada yang cukup bersih untuk menggugatnya.",
+     "text": "Pasal 9 dihapus di atas kertas, dan kertasnya kamu bingkai. Di loket pengaduan lantai bawah ada layar baru. Orang memasukkan namanya dan layar memberi warna. \"Cuma untuk membantu petugas, Pak,\" kata vendornya. Perjanjiannya ditandatangani Biro Perlengkapan.",
      "if": {
       "all": [
        "konvensi_dikoreksi"
       ]
-     }
+     },
+     "place": "Gedung Bundar · Lantai Dasar",
+     "time": "Tahun 24"
     },
     {
-     "who": "varga",
-     "text": "Anda lawan yang terhormat, Bapak. Tetapi dunia tidak butuh lawan yang terhormat. Dunia butuh ketertiban."
+     "who": "citra",
+     "text": "Saya tanya mereka mesinnya dari mana. Katanya buatan sendiri. (memperlihatkan satu baris kode di ponselnya, dengan salah ketik yang ia hafal) \"Dipsute.\" Dulu saya juga menemukan yang ini. Orang yang mengetiknya sudah bekerja di sembilan puluh negara.",
+     "if": {
+      "all": [
+       "citra_dilindungi"
+      ]
+     },
+     "place": "Gedung Bundar · Lantai Dasar",
+     "time": "Tahun 24"
+    },
+    {
+     "who": "you",
+     "text": "Siapa yang bisa kita gugat?",
+     "place": "Gedung Bundar · Lantai Dasar",
+     "time": "Tahun 24"
     },
     {
      "who": "narrator",
-     "text": "Di Waringin, seorang jaksa yang baru setahun bertugas menerima amplop bercap tenun pertamanya. Ia membacanya, lalu, entah kenapa, memutuskan untuk melaporkannya. Benih kadang tumbuh di tempat yang tidak diduga."
+     "text": "Tidak ada yang menjawab. Di layar, seorang ibu dengan map plastik mendapat warna kuning, dan bertanya kepada satpam apa arti kuning. Satpam itu bertanya kepada layar.",
+     "place": "Gedung Bundar · Lantai Dasar",
+     "time": "Tahun 24"
+    },
+    {
+     "who": "varga",
+     "text": "(telepon) Saya tidak menelepon untuk menyombongkan diri. Saya sudah tua. Saya hanya ingin tahu, karena Bapak orang yang jujur: waktu pintu-pintu kecil itu dibiarkan terbuka, satu demi satu, sejak kota kecil Bapak yang pertama, Bapak menyadarinya?",
+     "place": "Jenewa · Vila di Tepi Danau",
+     "time": "Malam itu"
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu ingat semuanya. Pintu mana, tanggal berapa, alasan apa. Kamu menutup telepon tanpa menjawab, dan Varga, di seberang sana, tentu menganggapnya jawaban.",
+     "place": "Jenewa · Vila di Tepi Danau",
+     "time": "Malam itu"
+    },
+    {
+     "who": "narrator",
+     "text": "Seorang jaksa yang baru setahun bertugas menemukan amplop di atas berkasnya. Capnya motif tenun. Isinya satu nama, satu kalimat, dan sebuah janji bahwa namanya sendiri akan selalu hijau.",
+     "place": "Kejari Waringin · Ruang Jaksa",
+     "time": "Tahun 24 · Pukul 07.15"
+    },
+    {
+     "who": "narrator",
+     "text": "Ia membacanya dua kali. AC di atas kepalanya menetes ke ember plastik yang ikut pindah dari gedung lama. Tidak ada yang melihat, tidak ada kamera di ruangan itu, dan kepalanya baru saja menelepon supaya hal kecil tidak dibesar-besarkan.",
+     "place": "Kejari Waringin · Ruang Jaksa",
+     "time": "Tahun 24 · Pukul 07.15"
+    },
+    {
+     "who": "narrator",
+     "text": "Ia mengambil kantong bukti, mengisinya, menempel segel, lalu pergi ke lorong mencari pulpen, karena punyanya habis. Kamu tidak pernah tahu namanya. Ia pun tidak pernah tahu bahwa kamu yang menaruh ember itu.",
+     "place": "Kejari Waringin · Ruang Jaksa",
+     "time": "Tahun 24 · Pukul 07.15"
     }
    ],
    "saga": 7
@@ -34596,28 +39303,32 @@ window.VN_DATA = {
  "callbacks": [
   {
    "who": "narrator",
-   "text": "Di laci mejamu, sejak hari pertama sampai hari terakhir, ada selembar fotokopi register barang bukti Kejari Lembah Sari. Dua angka dilingkari pensil oleh seorang calon jaksa: 22 dan 20.",
+   "text": "Selembar fotokopi register barang bukti Kejari Lembah Sari. Dua angka dilingkari pensil oleh seorang calon jaksa: 22 dan 20. Orang yang menyimpannya di laci meja selama dua puluh tahun lebih itu kamu. Aslinya masih di sini, dan sekarang jumlahnya cocok.",
    "if": {
     "all": [
      "final_tiba",
      "sumpah_lapor"
     ]
-   }
+   },
+   "place": "Kejari Lembah Sari · Ruang Arsip",
+   "time": "Yang tertinggal"
   },
   {
    "who": "narrator",
-   "text": "Di laci paling bawah, ada salinan berita acara pemusnahan dengan tanda tanganmu di kolom Saksi II. Kamu tidak pernah membuangnya. Kamu juga tidak pernah berani membacanya lagi.",
+   "text": "Di sebuah berita acara pemusnahan, di kolom Saksi II, ada tanda tangan yang agak miring karena penanya ragu. Tanda tanganmu yang pertama sebagai orang kejaksaan. Tidak ada yang pernah menanyakannya. Kamu sampai sekarang masih menunggu.",
    "if": {
     "all": [
      "final_tiba",
      "sumpah_diam",
      "sumpah_teken"
     ]
-   }
+   },
+   "place": "Kejari Lembah Sari · Ruang Arsip",
+   "time": "Yang tertinggal"
   },
   {
    "who": "narrator",
-   "text": "Kadang, saat menandatangani berita acara, kamu teringat sebuah map biru di Lembah Sari yang tidak pernah kamu tanyakan lagi. Kamu tidak pernah tahu apa yang hilang bersamanya.",
+   "text": "Sebuah map biru seharusnya ada di rak ini. Kamu pernah melihatnya sekali, waktu masih calon jaksa, dan tidak bertanya. Tempatnya masih kosong selebar dua jari.",
    "if": {
     "all": [
      "final_tiba",
@@ -34626,207 +39337,49 @@ window.VN_DATA = {
     "none": [
      "sumpah_teken"
     ]
-   }
+   },
+   "place": "Kejari Lembah Sari · Ruang Arsip",
+   "time": "Yang tertinggal"
   },
   {
-   "who": "narrator",
-   "text": "Di Pasar Kembang, Bu Mirah, kini hampir delapan puluh tahun, masih berjualan cabai. Ia selalu menyisihkan segenggam untuk \"jaksa yang dulu membaca berkas saya sampai habis\".",
+   "who": "mirah",
+   "text": "(hampir delapan puluh lima, menunjuk dengan sutil) Yang segenggam itu jangan diambil. Itu buat jaksa yang membaca berkas saya sampai habis. Dia suka lupa beli.",
    "if": {
     "all": [
      "final_tiba",
      "perkara_mirah_dihentikan"
     ]
-   }
+   },
+   "place": "Pasar Kembang · Los Sayur",
+   "time": "Yang masih buka"
   },
   {
    "who": "narrator",
-   "text": "Bu Mirah tidak pernah kembali berjualan di Pasar Kembang. Setiap kali kamu lewat los sayur, kamu masih mencari wajahnya.",
+   "text": "Di ujung emperan ada tempat yang selalu dibiarkan kosong oleh pedagang lain. Tidak ada yang ingat siapa yang memulai kebiasaan itu.",
    "if": {
     "all": [
      "final_tiba",
      "mirah_divonis"
     ]
-   }
-  },
-  {
-   "who": "narrator",
-   "text": "Bagas Saputra memimpin pusat forensik digital nasional. Di mejanya ada foto dirinya di usia enam belas, di ruang tunggu anak, dengan tulisan tangan Laras: \"Jangan lupa dari mana kamu datang.\"",
-   "if": {
-    "all": [
-     "final_tiba",
-     "bagas_pulih"
-    ]
-   }
-  },
-  {
-   "who": "narrator",
-   "text": "Bagas mengajar keamanan siber kepada anak-anak di LPKA tempat ia dulu ditahan. Ia memulai setiap kelas dengan kalimat yang sama: \"Ada orang dewasa yang minta maaf duluan kepada saya. Itu mengubah segalanya.\"",
-   "if": {
-    "all": [
-     "final_tiba",
-     "bagas_kembali"
-    ]
-   }
-  },
-  {
-   "who": "narrator",
-   "text": "Kamu tidak pernah tahu di mana Bagas sekarang. Kadang, di metadata berkas tak dikenal, kamu masih mencari empat huruf dan dua angka: bgs16.",
-   "if": {
-    "all": [
-     "final_tiba",
-     "bagas_lpka"
-    ],
-    "none": [
-     "bagas_kembali"
-    ]
-   }
-  },
-  {
-   "who": "narrator",
-   "text": "Pak Harun, kepala desa Sukamaju yang dulu ditahan karena stempel yang bukan miliknya, wafat dengan nama baik. Di batu nisannya, warga menulis: \"Ia tidak pernah memegang stempel untuk dirinya sendiri.\"",
-   "if": {
-    "all": [
-     "final_tiba",
-     "harun_dilepas"
-    ]
-   }
-  },
-  {
-   "who": "narrator",
-   "text": "Bu Ratih, guru SD yang dulu kehilangan tabungannya di arisan daring, pensiun dengan upacara kecil. Murid-muridnya menghadiahkan celengan berbentuk timbangan.",
-   "if": {
-    "all": [
-     "final_tiba",
-     "korban_dipulihkan"
-    ]
-   }
-  },
-  {
-   "who": "narrator",
-   "text": "Di Kampung Pasir Putih, cucu Pak Lamri kembali melaut. Sungai Sela cokelat biasa, dan ikan kembali ke muaranya.",
-   "if": {
-    "all": [
-     "final_tiba",
-     "pasir_putih_pulih"
-    ]
-   }
-  },
-  {
-   "who": "narrator",
-   "text": "Fikri Ramadhan, mahasiswa yang dulu hampir dijadikan kambing hitam bom Simpang Lima, kini advokat bantuan hukum. Ia membela orang-orang yang tidak punya siapa pun.",
-   "if": {
-    "all": [
-     "final_tiba",
-     "pemuda_bebas"
-    ]
-   }
-  },
-  {
-   "who": "narrator",
-   "text": "Tiara, relawan posko pengungsi Lembah Hijau, kini memimpin badan penanggulangan bencana daerah. Tenda-tendanya selalu tiba tepat waktu.",
-   "if": {
-    "all": [
-     "final_tiba",
-     "tiara_dilindungi"
-    ]
-   }
-  },
-  {
-   "who": "narrator",
-   "text": "Alya Anggara, tujuh belas tahun, menjuarai lomba debat nasional dengan mosi tentang integritas penegak hukum. Ayahnya menonton dari kursi paling belakang, bebas bersyarat, menangis.",
-   "if": {
-    "all": [
-     "final_tiba",
-     "alya_aman"
-    ]
-   }
-  },
-  {
-   "who": "narrator",
-   "text": "Tiga puluh tujuh amplop Hakim Agung Paulus Hendrawan kini dipamerkan di museum antikorupsi, semuanya masih tertutup.",
-   "if": {
-    "all": [
-     "final_tiba",
-     "paulus_bersaksi"
-    ]
-   }
-  },
-  {
-   "who": "narrator",
-   "text": "Citra Lestiani memimpin lembaga pelindungan data pribadi. Ibunya, yang dulu masuk daftar \"rentan, mudah ditekan\", kini mengajar literasi digital di kampungnya.",
-   "if": {
-    "all": [
-     "final_tiba",
-     "citra_dilindungi"
-    ]
-   }
-  },
-  {
-   "who": "narrator",
-   "text": "Kirana Adiwangsa bebas setelah menjalani pidananya. Setiap tahun ia mengirimimu satu amplop kosong tanpa cap. Kamu mengerti maksudnya: tidak ada lagi yang perlu dipilihkan.",
-   "if": {
-    "all": [
-     "final_tiba",
-     "kirana_saksi"
-    ],
-    "none": [
-     "kirana_tewas"
-    ]
-   }
-  },
-  {
-   "who": "narrator",
-   "text": "Di makam Kirana Adiwangsa, setiap tahun, seseorang meletakkan setangkai melati. Kamu tahu siapa sekarang. Kamu tidak pernah melarangnya.",
-   "if": {
-    "all": [
-     "final_tiba",
-     "kirana_tewas"
-    ]
-   }
-  },
-  {
-   "who": "narrator",
-   "text": "Wulan menerima salinan putusan Edmund Kael dan membacakannya di makam Fajar Nugroho. Lalu ia berhenti mengirimimu foto setiap tahun. Kali ini karena tidak perlu lagi.",
-   "if": {
-    "all": [
-     "final_tiba",
-     "kael_diadili"
-    ]
-   }
-  },
-  {
-   "who": "narrator",
-   "text": "Ayu Rahmawati lulus sebagai perawat. Ia bekerja di rumah sakit yang sama tempat Presiden hampir dibunuh, dan selalu memeriksa label kantong infus dua kali.",
-   "if": {
-    "all": [
-     "final_tiba",
-     "sumarni_dipulihkan"
-    ]
-   }
-  },
-  {
-   "who": "narrator",
-   "text": "Di lapas perempuan, Endah Larasati mengajar narapidana membaca dan menulis. Setiap malam ia masih menulis sesuatu di agenda kecil, yang halaman pertamanya kini utuh. Setiap Lebaran datang rantang biru dari Rengasgede. Rantang itu selalu pulang kosong.",
-   "if": {
-    "all": [
-     "final_tiba",
-     "endah_berbalik"
-    ]
-   }
+   },
+   "place": "Pasar Kembang · Los Sayur",
+   "time": "Yang masih buka"
   },
   {
    "who": "udin",
-   "text": "Lapak saya di Blok C lagi, Pak. Timbangannya saya beli sendiri, ditera setiap tahun. Anak saya, yang dulu baru lahir waktu perkara Bu Mirah itu, sekarang kuliah. Katanya mau jadi jaksa. Saya bilang, siap-siap pindah.",
+   "text": "Lapak saya di Blok C lagi, Pak. Timbangannya beli sendiri, ditera setiap tahun. Anak saya yang dulu baru lahir waktu perkara Bu Mirah itu, sekarang kuliah hukum. Maunya jadi jaksa. Saya bilang, siap-siap pindah.",
    "if": {
     "all": [
      "final_tiba",
      "abk_diselamatkan"
     ]
-   }
+   },
+   "place": "Pasar Kembang · Los Sayur",
+   "time": "Yang masih buka"
   },
   {
    "who": "narrator",
-   "text": "Nama Udin Saprudin masih tercatat di daftar orang hilang Kepulauan Sagara. Setiap tahun kamu memeriksa daftar itu sekali, pada hari yang sama.",
+   "text": "Di Blok C, istri Udin Saprudin masih membayar sewa lapak suaminya. Di Kepulauan Sagara nama Udin masih ada di daftar orang hilang. Setiap tahun, pada tanggal yang sama, seseorang memeriksa daftar itu.",
    "if": {
     "all": [
      "final_tiba",
@@ -34835,121 +39388,355 @@ window.VN_DATA = {
     "none": [
      "abk_diselamatkan"
     ]
-   }
+   },
+   "place": "Pasar Kembang · Los Sayur",
+   "time": "Yang masih buka"
   },
   {
-   "who": "narrator",
-   "text": "Di Laut Sagara, kapal bernama \"Terakhir\" masih melaut. Catnya sudah lima kali diganti. Namanya tidak pernah.",
+   "who": "ratih",
+   "text": "(membuka hadiah perpisahan dari murid-muridnya: celengan berbentuk timbangan) Dari tadi saya mau bilang terima kasih, tapi ini tidak ada lubangnya. \"Memang begitu, Bu,\" kata mereka. \"Supaya uangnya tidak bisa diambil orang.\"",
    "if": {
     "all": [
      "final_tiba",
-     "kapal_nelayan"
+     "korban_dipulihkan"
     ]
-   }
+   },
+   "place": "Sekolah Dasar Waringin · Halaman",
+   "time": "Jam pulang"
   },
   {
-   "who": "narrator",
-   "text": "Meilani Hutapea kini memimpin pengawasan di sebuah kejaksaan tinggi. Ia selalu datang paling siang, dengan sengaja, supaya semua orang sempat memeriksa mejanya lebih dulu.",
+   "who": "bagas",
+   "text": "Pak, saya mau lapor. Hari ini saya jadi kepala. (mengirim foto mejanya: di sudut ada potret anak enam belas tahun di ruang tunggu, dengan tulisan tangan kakaknya) Kak Laras minta fotonya jangan disingkirkan. \"Biar ingat datang dari mana.\"",
    "if": {
     "all": [
      "final_tiba",
-     "buku_hitam_diserahkan"
+     "bagas_pulih"
     ]
-   }
+   },
+   "place": "Pusat Laboratorium Forensik Digital",
+   "time": "Malam jaga"
+  },
+  {
+   "who": "bagas",
+   "text": "(di depan dua belas anak dan satu komputer) Sebelum mulai. Saya dulu di ranjang yang dekat jendela itu. Ada orang dewasa yang datang ke sini dan minta maaf duluan. Aneh, ya? Saya juga pikir begitu.",
+   "if": {
+    "all": [
+     "final_tiba",
+     "bagas_kembali"
+    ]
+   },
+   "place": "Lembaga Pembinaan Khusus Anak · Aula",
+   "time": "Pelajaran pertama"
   },
   {
    "who": "narrator",
-   "text": "Mbah Darmi, yang dulu digiring ke Polsek karena sembilan kilogram brondolan, wafat tenang di rumahnya. Cucunya kini kuliah hukum dan menulis skripsi tentang pemaafan hakim. Halaman persembahannya hanya berisi satu kalimat: \"Untuk Mbah, dan untuk jaksa yang membaca pasalnya sampai habis.\"",
+   "text": "Setiap kali ada berkas tanpa pengirim, para analis tahu kamu akan menelepon dan meminta metadatanya. Kamu mencari empat huruf dan dua angka. Mereka tidak pernah bertanya siapa bgs16.",
+   "if": {
+    "all": [
+     "final_tiba",
+     "bagas_lpka"
+    ],
+    "none": [
+     "bagas_kembali"
+    ]
+   },
+   "place": "Badan Siber · Ruang Analis",
+   "time": "Pukul dua dini hari"
+  },
+  {
+   "who": "narrator",
+   "text": "Pak Harun dimakamkan di sebelah balai desa yang dulu disegel. Warga iuran untuk nisannya dan bertengkar tiga malam soal tulisannya. Yang menang usul anak SD: \"Stempelnya hilang, orangnya jujur.\"",
+   "if": {
+    "all": [
+     "final_tiba",
+     "harun_dilepas"
+    ]
+   },
+   "place": "Desa Sukamaju",
+   "time": "Hari Jumat"
+  },
+  {
+   "who": "narrator",
+   "text": "Cucu Pak Lamri menurunkan perahu ke Sungai Sela. Airnya cokelat, cokelat biasa, dan ada ikan yang melompat tanpa alasan.",
+   "if": {
+    "all": [
+     "final_tiba",
+     "pasir_putih_pulih"
+    ]
+   },
+   "place": "Pesisir Pasir Putih",
+   "time": "Musim timur"
+  },
+  {
+   "who": "narrator",
+   "text": "Mbah Darmi wafat dalam tidurnya, di rumahnya sendiri. Cucunya menulis skripsi tentang pemaafan hakim. Halaman persembahannya: \"Untuk Mbah. Sembilan kilo.\" Dosennya bertanya sembilan kilo apa, lalu membaca sampai selesai.",
    "if": {
     "all": [
      "final_tiba",
      "darmi_dimaafkan"
     ]
-   }
+   },
+   "place": "Balai Desa Lubuk Tua",
+   "time": "Yang diajarkan"
   },
   {
-   "who": "narrator",
-   "text": "Pemungutan suara ulang di empat belas desa Bukit Kemuning kini menjadi bahan ajar di setiap pelatihan Sentra Gakkumdu. Pak Teguh masih membawa kalender tahapan yang dilipat empat, kini untuk mengajar.",
+   "who": "teguh",
+   "text": "(membuka kalender yang lipatannya sudah diplester) Ini tahapan yang dulu itu. Empat belas desa diulang. Saya pakai mengajar. Kalau ada peserta yang mengantuk, saya ceritakan jam empat paginya.",
    "if": {
     "all": [
      "final_tiba",
      "pilkada_bersih"
     ]
-   }
+   },
+   "place": "Balai Desa Lubuk Tua",
+   "time": "Yang diajarkan"
   },
   {
    "who": "narrator",
-   "text": "Aldo Wirasena, analis yang dulu menyebut warga sebagai \"segmen\", kini mengaudit algoritma kampanye untuk lembaga pengawas pemilu. Ia menyebut mereka \"pemilih\" sekarang. Butuh waktu, katanya.",
+   "text": "Aldo Wirasena sekarang mengaudit algoritma kampanye. Di laporan pertamanya ia menulis \"segmen\", mencoretnya, dan menulis \"orang\". Coretannya sengaja tidak dihapus.",
    "if": {
     "all": [
      "final_tiba",
      "aldo_dilindungi"
     ]
-   }
+   },
+   "place": "Balai Desa Lubuk Tua",
+   "time": "Yang diajarkan"
   },
   {
-   "who": "narrator",
-   "text": "Dodi Pratama lulus sarjana akuntansi dari program pendidikan di lapas. Ia bekerja di unit analisis transaksi, membaca dompet kripto seperti dulu membaca foto pinggir jalan, kali ini untuk menangkap bandarnya.",
+   "who": "dodi",
+   "text": "Saya lulus, Pak! Akuntansi! (mengangkat toga dengan dua tangan; ibunya di sebelahnya memakai toga yang sama) Kami berdua. Kampusnya bingung mau memanggil siapa duluan.",
    "if": {
     "all": [
      "final_tiba",
      "dodi_selamat"
     ]
-   }
+   },
+   "place": "Lapas Kelas I · Blok C",
+   "time": "Hari kunjungan"
   },
   {
-   "who": "narrator",
-   "text": "Kobra, setelah bebas, membuka bengkel kecil di pinggir Bandar Karya. Ia menolak setiap tamu yang datang dengan amplop. Di dindingnya tertempel surat yang dulu ia tulis dari Sel Sembilan.",
+   "who": "kobra",
+   "text": "Bengkel saya di pinggir Bandar Karya. Kecil. Kalau ada yang datang bawa amplop, saya kasih bon. Tertulis: \"Ganti oli.\" Sampai sekarang belum ada yang berani mengambil kembaliannya.",
    "if": {
     "all": [
      "final_tiba",
      "kobra_dilindungi"
     ]
-   }
+   },
+   "place": "Lapas Kelas I · Blok C",
+   "time": "Hari kunjungan"
   },
   {
-   "who": "narrator",
-   "text": "Heru Lesmana pensiun dengan tenang. Di hari terakhirnya, ia mengantar satu surat lagi, tanpa titipan: undangan pernikahan anaknya, untukmu.",
+   "who": "tiara",
+   "text": "(di atas truk pertama, membawa buku tulis yang sudah jilid ketujuh) Pukul berapa longsornya? Oke. Sekarang pukul berapa? (menulis) Empat puluh menit. Tahun lalu lima puluh dua.",
    "if": {
     "all": [
      "final_tiba",
-     "heru_lpsk"
+     "tiara_dilindungi"
     ]
-   }
+   },
+   "place": "Desa Lembah Hijau",
+   "time": "Musim hujan"
   },
   {
-   "who": "narrator",
-   "text": "Rio Pradana menjalani pidananya di lapas yang sama tempat Mira dulu ditahan. Ia mengajar narapidana mengenali dokumen palsu. \"Siapa yang lebih tahu,\" katanya, \"daripada orang yang membuatnya?\"",
+   "who": "fikri",
+   "text": "Kartu nama saya tidak ada tarifnya. Orang suka tanya, ini gratis atau lupa ditulis? (menyimpan kemeja putihnya baik-baik, karena besok ada sidang) Ada seorang ibu yang mengajari saya caranya menolak dibayar.",
    "if": {
     "all": [
      "final_tiba",
-     "rio_bersaksi"
+     "pemuda_bebas"
     ]
-   }
+   },
+   "place": "Desa Lembah Hijau",
+   "time": "Musim hujan"
   },
   {
    "who": "narrator",
-   "text": "Tobias Rennard diadili di Indonesia dan dideportasi setelah menjalani pidananya. Kunci \"MEJA\" kini dipajang di museum antikorupsi, di samping tiga puluh tujuh amplop Hakim Agung Paulus.",
+   "text": "Kapal bernama \"Terakhir\" berangkat melaut. Catnya sudah lima kali diganti. Setiap kali, nelayannya menutup namanya dulu dengan kertas koran, supaya tidak ikut tercat.",
+   "if": {
+    "all": [
+     "final_tiba",
+     "kapal_nelayan"
+    ]
+   },
+   "place": "Muara Sagara · Dermaga",
+   "time": "Pukul lima pagi"
+  },
+  {
+   "who": "meilani",
+   "text": "Sekarang saya yang memimpin pengawasan. Saya sengaja datang paling siang, Pak. (menggantung serenceng kunci tanpa gembok di paku) Biar semua orang sempat memeriksa meja saya dulu.",
+   "if": {
+    "all": [
+     "final_tiba",
+     "buku_hitam_diserahkan"
+    ]
+   },
+   "place": "Muara Sagara · Dermaga",
+   "time": "Pukul lima pagi"
+  },
+  {
+   "who": "narrator",
+   "text": "Mosinya tentang integritas penegak hukum. Alya Anggara, enam belas tahun, dapat sisi yang membela. Ayahnya duduk di kursi paling belakang, bebas bersyarat, dengan permen jahe di saku. Waktu Alya menyebut \"manusia bisa salah dan harus bisa dikoreksi\", ia keluar sebentar untuk mengambil napas.",
+   "if": {
+    "all": [
+     "final_tiba",
+     "alya_aman"
+    ]
+   },
+   "place": "Sekolah Alya · Aula",
+   "time": "Final lomba debat"
+  },
+  {
+   "who": "narrator",
+   "text": "Tiga puluh tujuh amplop Hakim Agung Paulus dipajang di balik kaca, semuanya masih tertutup. Pengunjung paling lama berdiri di depan yang keempat. Keterangannya pendek: \"Setelah ini saya dipindah ke sengketa merek.\"",
+   "if": {
+    "all": [
+     "final_tiba",
+     "paulus_bersaksi"
+    ]
+   },
+   "place": "Museum Antikorupsi · Aula Pameran",
+   "time": "Hari libur"
+  },
+  {
+   "who": "narrator",
+   "text": "Di lemari sebelahnya, sebuah kunci kecil bertuliskan \"MEJA\". Pemiliknya sudah menjalani pidananya dan dipulangkan. Ia sempat menyurati museum untuk mengoreksi tahun pembuatannya.",
    "if": {
     "all": [
      "final_tiba",
      "rennard_diperiksa"
     ]
-   }
+   },
+   "place": "Museum Antikorupsi · Aula Pameran",
+   "time": "Hari libur"
+  },
+  {
+   "who": "kirana",
+   "text": "(surat; amplopnya kosong dari cap apa pun) Mereka bertanya aku mau pulang ke mana. Dua puluh tahun aku menyusun jalan orang, dan harus duduk dulu untuk menjawabnya. Aku memilih naik bus. Tidak tahu yang ke mana. Enak sekali rasanya.",
+   "if": {
+    "all": [
+     "final_tiba",
+     "kirana_saksi"
+    ],
+    "none": [
+     "kirana_tewas"
+    ]
+   },
+   "place": "Rutan Kejaksaan · Ruang Kunjungan",
+   "time": "Hari pembebasan"
   },
   {
    "who": "narrator",
-   "text": "Kepada penyidik yang menangkapnya, kalimat pertama Endah bukan tentang Kanopi. \"Saya mau memberi keterangan dalam perkara Karsono.\" Sebulan kemudian Ibu kembali ke ruang sidang yang sama, dengan map plastik yang sama. Sidangnya dua jam sebelas menit.",
+   "text": "Di makam Kirana Adiwangsa ada setangkai melati. Kamu tahu siapa yang membawanya. Kamu datang satu jam sesudahnya, supaya kalian tidak perlu saling menyapa.",
+   "if": {
+    "all": [
+     "final_tiba",
+     "kirana_tewas"
+    ]
+   },
+   "place": "TPU Kota",
+   "time": "Setiap tahun"
+  },
+  {
+   "who": "wulan",
+   "text": "(membacakan putusan Edmund Kael, seratus empat puluh halaman, dari pukul satu; suaranya sudah habis di halaman delapan puluh) Sebentar ya, Jar. Tinggal pertimbangan hukumnya. (membasahi bibir) Kamu pasti suka bagian ini. Ada angkanya.",
+   "if": {
+    "all": [
+     "final_tiba",
+     "kael_diadili"
+    ]
+   },
+   "place": "TPU Kampung Teluk Batu",
+   "time": "Sore"
+  },
+  {
+   "who": "ayu",
+   "text": "(memeriksa label kantong infus, lalu memeriksanya sekali lagi) Orang bilang sekali cukup. Ibu saya dulu mengunci pintu juga dua kali. Kalau ditanya kenapa, katanya, \"Yang kedua buat orang lain.\"",
+   "if": {
+    "all": [
+     "final_tiba",
+     "sumarni_dipulihkan"
+    ]
+   },
+   "place": "Rumah Sakit Kepresidenan · Kamar Rawat",
+   "time": "Jaga malam"
+  },
+  {
+   "who": "heru",
+   "text": "Yang ini tidak ada yang menitip, Pak. (menyerahkan amplop dengan dua tangan) Dari saya sendiri. Anak saya menikah. Sudah saya baca, kok, isinya. Tiga kali.",
+   "if": {
+    "all": [
+     "final_tiba",
+     "heru_lpsk"
+    ]
+   },
+   "place": "Gedung Bundar · Lantai Dasar",
+   "time": "Hari terakhir"
+  },
+  {
+   "who": "rio",
+   "text": "(kartu pos dari lapas) Di sini saya mengajar orang mengenali dokumen palsu. Murid saya empat puluh. Kemarin saya beri ujian: ijazah saya sendiri. Lulus semua, Pak. Saya terharu.",
+   "if": {
+    "all": [
+     "final_tiba",
+     "rio_bersaksi"
+    ]
+   },
+   "place": "Gedung Bundar · Lantai Dasar",
+   "time": "Hari terakhir"
+  },
+  {
+   "who": "citra",
+   "text": "Lembaga pelindungan data kami sudah dua ratus orang. Ibu saya mengajar ibu-ibu di kampung cara membaca \"saya setuju\". Pelajaran pertamanya: jangan.",
+   "if": {
+    "all": [
+     "final_tiba",
+     "citra_dilindungi"
+    ]
+   },
+   "place": "Gedung Bundar · Lantai Dasar",
+   "time": "Hari terakhir"
+  },
+  {
+   "who": "penenun",
+   "text": "(kepada enam perempuan dengan buku tulis baru) Baca pelan-pelan. Sampai habis. Tidak ada yang mengejar kereta. (di sudut mejanya, rantang biru dari Rengasgede, yang selalu pulang kosong)",
+   "if": {
+    "all": [
+     "final_tiba",
+     "endah_berbalik"
+    ]
+   },
+   "place": "Lapas Perempuan · Ruang Belajar",
+   "time": "Malam"
+  },
+  {
+   "who": "penenun",
+   "text": "Sebelum perkara yang lain, Yang Mulia, saya mau memberi keterangan dalam perkara Karsono. (menoleh ke bangku pemohon; di sana duduk seorang penjahit tua dengan map plastik yang sama) Kali ini saya sudah membaca buku timbangnya.",
    "if": {
     "all": [
      "final_tiba",
      "endah_dikejar"
     ]
-   }
+   },
+   "place": "Pengadilan Negeri Rengasgede · Ruang Sidang",
+   "time": "Sidang kedua"
   },
   {
    "who": "narrator",
-   "text": "Di Rengasgede, map plastik itu disimpan Ibu di laci mesin jahit, paling atas. Lacinya tidak macet lagi. Setiap Lebaran ia menaruh satu piring lebih di meja, dan tidak pernah menjelaskan untuk siapa.",
+   "text": "Sidangnya dua jam sebelas menit.",
+   "if": {
+    "all": [
+     "final_tiba",
+     "endah_dikejar"
+    ]
+   },
+   "place": "Pengadilan Negeri Rengasgede · Ruang Sidang",
+   "time": "Sidang kedua"
+  },
+  {
+   "who": "narrator",
+   "text": "Map plastik itu ada di laci mesin jahit, paling atas. Lacinya tidak macet lagi. Di meja makan, Ibu menaruh satu piring lebih, dan tidak menjelaskan untuk siapa.",
    "if": {
     "all": [
      "final_tiba"
@@ -34959,21 +39746,25 @@ window.VN_DATA = {
      "endah_dikejar",
      "protag_gugur"
     ]
-   }
+   },
+   "place": "Rumah Ibu · Rengasgede",
+   "time": "Hari Minggu, pukul delapan malam"
   },
   {
    "who": "narrator",
-   "text": "Hari Minggu, pukul delapan malam, bunyi mesin jahit di Rengasgede berhenti. Telepon di sebelahnya tidak berdering. Setelah beberapa lama mesin itu berbunyi lagi, lebih pelan, dan Ibu menyelesaikan seragam cokelat yang tidak ada yang memesan.",
+   "text": "Bunyi mesin jahit berhenti. Telepon di sebelahnya tidak berdering. Setelah beberapa lama mesin itu berbunyi lagi, lebih pelan, dan Ibu menyelesaikan seragam cokelat yang tidak ada yang memesan.",
    "if": {
     "all": [
      "final_tiba",
      "protag_gugur"
     ]
-   }
+   },
+   "place": "Rumah Ibu · Rengasgede",
+   "time": "Hari Minggu, pukul delapan malam"
   },
   {
    "who": "narrator",
-   "text": "Hari Minggu, pukul delapan malam tepat, teleponmu berdering. Di ujung sana bunyi mesin jahit berhenti.",
+   "text": "Pukul delapan malam tepat, teleponmu berdering. Di ujung sana bunyi mesin jahit berhenti.",
    "if": {
     "all": [
      "final_tiba"
@@ -34981,7 +39772,9 @@ window.VN_DATA = {
     "none": [
      "protag_gugur"
     ]
-   }
+   },
+   "place": "Rumah Ibu · Rengasgede",
+   "time": "Hari Minggu, pukul delapan malam"
   },
   {
    "who": "ibu",
@@ -34993,7 +39786,9 @@ window.VN_DATA = {
     "none": [
      "protag_gugur"
     ]
-   }
+   },
+   "place": "Rumah Ibu · Rengasgede",
+   "time": "Hari Minggu, pukul delapan malam"
   }
  ],
  "ranks": [
@@ -35029,7 +39824,7 @@ window.VN_DATA = {
   },
   {
    "key": "pidum",
-   "title": "Jaksa Fungsional Seksi Pidana Umum",
+   "title": "Jaksa Fungsional Seksi Tindak Pidana Umum",
    "level": "Kejaksaan Negeri",
    "pangkat": "Ajun Jaksa Madya (III/a) sampai Ajun Jaksa (III/b)",
    "duty": "Meneliti berkas dari penyidik (prapenuntutan), memberi petunjuk, menyusun surat dakwaan dan tuntutan, menuntut di sidang, melaksanakan putusan, serta menimbang keadilan restoratif dan diversi untuk perkara yang memenuhi syarat.",
@@ -35037,7 +39832,7 @@ window.VN_DATA = {
   },
   {
    "key": "pidsus",
-   "title": "Jaksa Fungsional Seksi Pidana Khusus",
+   "title": "Jaksa Fungsional Seksi Tindak Pidana Khusus",
    "level": "Kejaksaan Negeri",
    "pangkat": "Ajun Jaksa (III/b)",
    "duty": "Menyelidiki dan menyidik tindak pidana tertentu seperti korupsi, menyusun berkas, menuntut di pengadilan tipikor, dan menelusuri aset hasil kejahatan untuk dipulihkan.",
@@ -35045,19 +39840,19 @@ window.VN_DATA = {
   },
   {
    "key": "kasubsi",
-   "title": "Kepala Subseksi Penyidikan, Seksi Pidana Khusus",
+   "title": "Kepala Subseksi Penyidikan dan Pengendalian Operasi, Seksi Tindak Pidana Khusus",
    "level": "Kejaksaan Negeri",
    "pangkat": "Ajun Jaksa (III/b)",
-   "duty": "Memimpin satu tim penyidik: menyusun rencana penyidikan, membagi tugas, mengendalikan barang bukti dan tenggat penanganan, lalu melapor kepada Kepala Seksi Pidana Khusus. Jabatan pertama yang mempertanggungjawabkan kerja orang lain.",
-   "basis": "Peraturan organisasi dan tata kerja Kejaksaan (PER-006/A/JA/07/2017 sebagaimana diubah)"
+   "duty": "Memimpin satu tim penyidik: menyusun rencana penyidikan, membagi tugas, mengendalikan barang bukti dan tenggat penanganan, lalu melapor kepada Kepala Seksi Tindak Pidana Khusus. Jabatan pertama yang mempertanggungjawabkan kerja orang lain.",
+   "basis": "Peraturan organisasi dan tata kerja Kejaksaan (PER-006/A/JA/07/2017 jo. Peraturan Kejaksaan 3/2024)"
   },
   {
    "key": "kasi",
-   "title": "Kepala Seksi Pidana Khusus",
+   "title": "Kepala Seksi Tindak Pidana Khusus",
    "level": "Kejaksaan Negeri",
    "pangkat": "Jaksa Pratama (III/c) sampai Jaksa Muda (III/d)",
-   "duty": "Memimpin seluruh penanganan perkara pidana khusus di satu kabupaten/kota: penyelidikan, penyidikan, penuntutan, upaya hukum, eksekusi, dan pemulihan aset; bertanggung jawab kepada Kepala Kejaksaan Negeri.",
-   "basis": "UU Kejaksaan Pasal 30 dan Pasal 30A; PER-006/A/JA/07/2017 sebagaimana diubah"
+   "duty": "Memimpin seluruh penanganan perkara tindak pidana khusus di satu kabupaten/kota: penyelidikan, penyidikan, penuntutan, upaya hukum, eksekusi, dan pemulihan aset; bertanggung jawab kepada Kepala Kejaksaan Negeri.",
+   "basis": "UU Kejaksaan Pasal 30 dan Pasal 30A; PER-006/A/JA/07/2017 jo. Peraturan Kejaksaan 3/2024"
   },
   {
    "key": "plt_kajari",
@@ -35073,15 +39868,15 @@ window.VN_DATA = {
    "level": "Kejaksaan Negeri",
    "pangkat": "Jaksa Muda (III/d) sampai Jaksa Madya (IV/a)",
    "duty": "Pimpinan dan penanggung jawab Kejaksaan Negeri: menetapkan arah penanganan perkara di wilayahnya, memimpin ekspose keadilan restoratif, bertindak untuk pemerintah daerah sebagai Jaksa Pengacara Negara dengan surat kuasa khusus, dan bekerja sama dengan pimpinan daerah tanpa kehilangan independensi.",
-   "basis": "UU Kejaksaan Pasal 30; PER-006/A/JA/07/2017 sebagaimana diubah"
+   "basis": "UU Kejaksaan Pasal 30; PER-006/A/JA/07/2017 jo. Peraturan Kejaksaan 3/2024"
   },
   {
    "key": "aspidsus",
    "title": "Asisten Tindak Pidana Khusus",
    "level": "Kejaksaan Tinggi",
    "pangkat": "Jaksa Madya (IV/a) sampai Jaksa Utama Pratama (IV/b)",
-   "duty": "Membantu Kepala Kejaksaan Tinggi di bidang pidana khusus: menyidik perkara besar tingkat provinsi, menyupervisi dan mengendalikan penanganan perkara di semua Kejaksaan Negeri, dan menarik penanganan perkara yang macet atau rawan intervensi ke Kejaksaan Tinggi.",
-   "basis": "UU Kejaksaan Pasal 30; PER-006/A/JA/07/2017 sebagaimana diubah"
+   "duty": "Membantu Kepala Kejaksaan Tinggi di bidang tindak pidana khusus: menyidik perkara besar tingkat provinsi, menyupervisi dan mengendalikan penanganan perkara di semua Kejaksaan Negeri, dan menarik penanganan perkara yang macet atau rawan intervensi ke Kejaksaan Tinggi.",
+   "basis": "UU Kejaksaan Pasal 30; PER-006/A/JA/07/2017 jo. Peraturan Kejaksaan 3/2024"
   },
   {
    "key": "wakajati",
@@ -35089,7 +39884,7 @@ window.VN_DATA = {
    "level": "Kejaksaan Tinggi",
    "pangkat": "Jaksa Utama Pratama (IV/b)",
    "duty": "Membantu Kepala Kejaksaan Tinggi memimpin, mengoordinasikan seluruh bidang, mengawasi pelaksanaan tugas dan disiplin pegawai, serta mewakili Kajati bila berhalangan.",
-   "basis": "PER-006/A/JA/07/2017 sebagaimana diubah"
+   "basis": "PER-006/A/JA/07/2017 jo. Peraturan Kejaksaan 3/2024"
   },
   {
    "key": "plt_kajati",
@@ -35105,11 +39900,11 @@ window.VN_DATA = {
    "level": "Kejaksaan Tinggi",
    "pangkat": "Jaksa Utama Muda (IV/c)",
    "duty": "Pimpinan Kejaksaan di tingkat provinsi: menetapkan arah penegakan hukum di wilayahnya, mengendalikan dan mengawasi seluruh Kejaksaan Negeri, dan bertanggung jawab kepada Jaksa Agung.",
-   "basis": "UU Kejaksaan; PER-006/A/JA/07/2017 sebagaimana diubah"
+   "basis": "UU Kejaksaan; PER-006/A/JA/07/2017 jo. Peraturan Kejaksaan 3/2024"
   },
   {
    "key": "dirdik",
-   "title": "Direktur Penyidikan pada Jaksa Agung Muda Tindak Pidana Khusus",
+   "title": "Direktur Penyidikan pada Jaksa Agung Muda Bidang Tindak Pidana Khusus",
    "level": "Kejaksaan Agung",
    "pangkat": "Jaksa Utama Muda (IV/c) sampai Jaksa Utama Madya (IV/d)",
    "duty": "Memimpin penyidikan perkara korupsi berskala nasional dan bernilai besar, berkoordinasi dengan KPK, Polri, PPATK, BPK, dan BPKP, menelusuri aset lintas negara, dan menyiapkan berkas untuk penuntutan.",
@@ -35128,7 +39923,7 @@ window.VN_DATA = {
    "title": "Jaksa Agung Muda Tindak Pidana Khusus",
    "level": "Kejaksaan Agung",
    "pangkat": "Jaksa Utama (IV/e)",
-   "duty": "Unsur pembantu pimpinan di bidang pidana khusus: menetapkan kebijakan teknis penanganan korupsi, pencucian uang, dan tindak pidana khusus lain, mengendalikan perkara penting nasional, dan bertanggung jawab kepada Jaksa Agung.",
+   "duty": "Unsur pembantu pimpinan di bidang tindak pidana khusus: menetapkan kebijakan teknis penanganan korupsi, pencucian uang, dan tindak pidana khusus lain, mengendalikan perkara penting nasional, dan bertanggung jawab kepada Jaksa Agung.",
    "basis": "Perpres 38/2010 jo. Perpres 15/2024"
   },
   {
@@ -35614,7 +40409,7 @@ window.VN_DATA = {
   },
   "b_utusan_kejaksaan": {
    "name": "Suara utusan kedua",
-   "desc": "Pencocokan suara resmi: \"orang Kejaksaan\" dalam rekaman Hakim Agung Paulus adalah Heru Lesmana, staf Sekretariat Pimpinan yang melayani beberapa pimpinan sekaligus. Ia menelepon saluran bersama Sekretariat Pimpinan tiga kali pada hari amplop diantar.",
+   "desc": "Pencocokan suara resmi: \"orang Kejaksaan\" dalam rekaman Hakim Agung Paulus adalah Heru Lesmana, staf Bagian Tata Usaha Pimpinan yang melayani beberapa pimpinan sekaligus. Ia menelepon saluran bersama Tata Usaha Pimpinan tiga kali pada hari amplop diantar.",
    "saga": 4
   },
   "b_deepfake_sumber": {
@@ -37479,7 +42274,7 @@ window.VN_DATA = {
   {
    "from": "johan",
    "to": "heru",
-   "label": "Memakai kurir sekretariat untuk menitip amplop ke Mahkamah Agung",
+   "label": "Memakai staf tata usaha pimpinan untuk menitip amplop ke Mahkamah Agung",
    "if": {
     "all": [
      "b_utusan_kejaksaan",
@@ -38026,6 +42821,21 @@ window.VN_DATA = {
  ],
  "glossary": [
   {
+   "term": "Pidum",
+   "def": "Tindak pidana umum. Di Kejaksaan Negeri ditangani Seksi Tindak Pidana Umum, yang terdiri atas Subseksi Prapenuntutan serta Subseksi Penuntutan, Eksekusi, dan Eksaminasi.",
+   "from": 1101
+  },
+  {
+   "term": "Pidsus",
+   "def": "Tindak pidana khusus, terutama korupsi dan pencucian uang. Di Kejaksaan Negeri ditangani Seksi Tindak Pidana Khusus, yang terdiri atas Subseksi Penyidikan dan Pengendalian Operasi serta Subseksi Penuntutan, Upaya Hukum Luar Biasa, dan Eksekusi.",
+   "from": 1401
+  },
+  {
+   "term": "Seksi Pemulihan Aset dan Pengelolaan Barang Bukti",
+   "def": "Seksi di Kejaksaan Negeri yang menyimpan, merawat, dan mengembalikan barang bukti, serta menelusuri dan menyelesaikan aset hasil tindak pidana. Sebelum Peraturan Kejaksaan 3/2024 bernama Seksi Pengelolaan Barang Bukti dan Barang Rampasan.",
+   "from": 1501
+  },
+  {
    "term": "SPDP",
    "def": "Surat Pemberitahuan Dimulainya Penyidikan. Dikirim penyidik kepada penuntut umum sebagai tanda penyidikan dimulai; sejak itu jaksa yang ditunjuk mengikuti perkembangan penyidikan.",
    "from": 1101
@@ -38202,7 +43012,7 @@ window.VN_DATA = {
   },
   {
    "term": "Mafia peradilan",
-   "def": "Praktik suap dan perantara (makelar) untuk memengaruhi putusan pengadilan. Pengawasan etik hakim melibatkan Komisi Yudisial dan badan pengawas Mahkamah Agung; suapnya diproses sebagai tindak pidana.",
+   "def": "Praktik suap dan perantara (makelar) untuk memengaruhi putusan pengadilan. Pengawasan etik hakim melibatkan Komisi Yudisial dan Badan Pengawasan Mahkamah Agung; suapnya diproses sebagai tindak pidana.",
    "from": 4301
   },
   {
@@ -38321,13 +43131,13 @@ window.VN_DATA = {
    "from": 3601
   },
   {
-   "term": "Asisten Pemulihan Aset (Aspema)",
-   "def": "Pejabat di Kejaksaan Tinggi yang mengurus penelusuran, pengelolaan, dan penyelesaian aset serta barang rampasan, berkoordinasi dengan Badan Pemulihan Aset Kejaksaan Agung.",
+   "term": "Asisten Pemulihan Aset",
+   "def": "Pejabat di Kejaksaan Tinggi, pemimpin Asisten Bidang Pemulihan Aset, yang mengurus penelusuran, pengelolaan, dan penyelesaian aset serta barang rampasan, berkoordinasi dengan Badan Pemulihan Aset Kejaksaan Agung.",
    "from": 3603
   },
   {
    "term": "Asisten Pengawasan (Aswas)",
-   "def": "Pejabat di Kejaksaan Tinggi yang memeriksa dugaan pelanggaran pegawai dan pelaksanaan tugas di daerahnya. Bila ia sendiri yang diduga melanggar, laporannya ditujukan kepada pengawasan Kejaksaan Agung.",
+   "def": "Pejabat di Kejaksaan Tinggi yang memeriksa dugaan pelanggaran pegawai dan pelaksanaan tugas di daerahnya. Bila ia sendiri yang diduga melanggar, laporannya ditujukan kepada Jaksa Agung Muda Pengawasan.",
    "from": 2402
   },
   {
@@ -38561,11 +43371,11 @@ window.VN_DATA = {
   {
    "source": "Perpres 38/2010 jo. Perpres 15/2024",
    "title": "Organisasi dan Tata Kerja Kejaksaan",
-   "note": "Susunan Kejaksaan Agung: Jaksa Agung, Wakil Jaksa Agung, para Jaksa Agung Muda, dan direktorat di bawahnya, termasuk Direktorat Penyidikan pada JAM Pidsus.",
+   "note": "Susunan Kejaksaan Agung: Jaksa Agung, Wakil Jaksa Agung, para Jaksa Agung Muda, dan direktorat di bawahnya, termasuk Direktorat Penyidikan pada Jaksa Agung Muda Bidang Tindak Pidana Khusus.",
    "from": 4101
   },
   {
-   "source": "PER-006/A/JA/07/2017 sebagaimana diubah",
+   "source": "PER-006/A/JA/07/2017 jo. Peraturan Kejaksaan 3/2024",
    "title": "Organisasi dan Tata Kerja Kejaksaan RI",
    "note": "Rincian tugas satuan kerja dari Kejaksaan Agung sampai seksi dan subseksi di Kejaksaan Negeri.",
    "from": 1501

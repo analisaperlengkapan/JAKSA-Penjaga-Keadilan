@@ -173,8 +173,17 @@ function parseFile(file) {
   let option = null;
   let ending = null;
 
+  let epiAt = {}; // tempat, waktu, dan pakaian yang berlaku untuk baris epilog berikutnya
+
   function closeChapter() { chapter = null; choice = null; option = null; }
-  function closeAll() { closeChapter(); ending = null; saga = null; act = null; }
+  function closeAll() { closeChapter(); ending = null; saga = null; act = null; epiAt = {}; }
+  function setEpiAt(line) {
+    const r = line.match(/^@(place|time|wear)\s+(.+)$/);
+    if (!r) return false;
+    if (r[2] === '-') delete epiAt[r[1]]; else epiAt[r[1]] = r[2];
+    return true;
+  }
+  const stampBeat = (beat) => Object.assign(beat, epiAt);
 
   lines.forEach((raw, i) => {
     const where = `${rel}:${i + 1}`;
@@ -204,9 +213,10 @@ function parseFile(file) {
         if (data.ladder.some((l) => l.key === key)) fail(where, `jenjang ganda "${key}"`);
         data.ladder.push({ key, title, level: level || '', pangkat: pangkat || '', duty, basis: basis || '' });
       } else if (block === 'callbacks') {
+        if (setEpiAt(line)) return;
         const beat = parseBeat(line, where);
         if (!beat) fail(where, 'callback harus berbentuk "tokoh [kondisi]: teks"');
-        else data.callbacks.push(beat);
+        else data.callbacks.push(stampBeat(beat));
       }
       return;
     }
@@ -317,12 +327,15 @@ function parseFile(file) {
       return;
     }
 
+    // Tempat, waktu, dan pakaian di dalam epilog berlaku untuk semua baris sesudahnya.
+    if (ending && setEpiAt(line)) return;
     if (ending) {
       if ((m = line.match(/^epi\s+(.+)$/))) {
         const beat = parseBeat(m[1], where);
-        if (!beat) fail(where, 'beat epilog tidak sah'); else ending.epilogue.push(beat);
+        if (!beat) fail(where, 'beat epilog tidak sah'); else ending.epilogue.push(stampBeat(beat));
         return;
       }
+      if (line.startsWith('@')) { fail(where, `direktif ending tidak dikenal: ${line}`); return; }
       ending.desc = ending.desc ? `${ending.desc} ${line}` : line;
       return;
     }
@@ -562,6 +575,10 @@ data.endings.forEach((e) => {
     noteUse(b.if, `ending ${e.id}`);
   });
   if (!e.desc) fail(`ending ${e.id}`, 'ending butuh deskripsi');
+});
+[...data.endings.flatMap((e) => e.epilogue.map((b) => [`ending ${e.id}`, b])), ...data.callbacks.map((b) => ['callbacks', b])].forEach(([where, b]) => {
+  if (!!b.place !== !!b.time) fail(where, '@place dan @time harus ditulis berpasangan');
+  if (b.wear && !/^you(-[a-z0-9]+)*$/.test(b.wear)) fail(where, `pakaian tidak dikenal "${b.wear}"`);
 });
 data.callbacks.forEach((b) => {
   if (b.who !== 'narrator' && b.who !== 'you' && !data.cast[b.who]) fail('callbacks', `tokoh tidak dikenal "${b.who}"`);

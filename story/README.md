@@ -250,9 +250,25 @@ Opsi yang terkunci hanya karena kurang bukti tetap ditampilkan sebagai petunjuk.
 ```text
 @@ENDING s5_mahkota_hukum | Mahkota di Bawah Hukum | saga:s5 | I>=80 ?mk_bukti_kuat #3:a,b,c,d
 Deskripsi ending (boleh beberapa baris).
+@place Gedung Bundar · Lobi
+@time Dua tahun kemudian
 epi narrator: Beat epilog.
 epi citra [?citra_dilindungi]: Beat epilog bersyarat.
+@place Rumah Ibu · Rengasgede
+@time Minggu malam
+@wear you-sipil
+epi ibu: Beat berikutnya, di tempat lain.
 ```
+
+Setiap akhir ditulis sebagai adegan, bukan ringkasan. `@place` dan `@time` ditulis
+berpasangan sebelum beat pertama, dan boleh diganti di tengah epilog; semua beat
+sesudahnya memakai tempat dan waktu itu. `@wear` mengganti pakaian tokoh utama
+sejak baris itu (`@wear -` mengembalikan yang biasa). Ketiganya juga berlaku di
+`@@CALLBACKS`. Latar dicari dari `@place` dengan cara yang sama seperti bab, dan
+`check-media.mjs` menolak tempat yang tidak punya gambar.
+
+Akhir cepat tidak boleh membocorkan kejadian, jabatan, atau pelaku yang baru
+terungkap di bab sesudahnya.
 
 Jenis ending:
 
@@ -264,6 +280,33 @@ Jenis ending:
 Mesin memilih ending **pertama** di pool yang syaratnya cocok, jadi urutkan
 dari yang paling khusus ke yang paling umum. Ending terakhir di setiap pool
 wajib tanpa syarat. Saat ending dimulai, mesin memberi flag `end_<id>`.
+
+## Nama jabatan dan satuan kerja
+
+Ikuti PER-006/A/JA/07/2017 yang terakhir diubah dengan Peraturan Kejaksaan 3/2024.
+Pakai nama lengkap di `@place`, `@@ACT`, `@promote`, `@echelon`, `@@CAST`, dan
+kalimat yang menjelaskan jabatan. Singkatan hanya untuk ucapan tokoh.
+
+| Tingkat | Unit | Pemimpinnya |
+| --- | --- | --- |
+| Kejaksaan Negeri | Seksi Tindak Pidana Umum | Kepala Seksi Tindak Pidana Umum (Kasi Pidum) |
+| Kejaksaan Negeri | Seksi Tindak Pidana Khusus | Kepala Seksi Tindak Pidana Khusus (Kasi Pidsus) |
+| Kejaksaan Negeri | Subseksi Penyidikan dan Pengendalian Operasi | Kepala Subseksi (Kasubsi) |
+| Kejaksaan Negeri | Seksi Intelijen; Seksi Perdata dan Tata Usaha Negara | Kepala Seksi |
+| Kejaksaan Negeri | Seksi Pemulihan Aset dan Pengelolaan Barang Bukti | Kepala Seksi |
+| Kejaksaan Negeri | Subbagian Pembinaan | Kepala Subbagian Pembinaan |
+| Kejaksaan Tinggi | Asisten Bidang Tindak Pidana Khusus (dan bidang lain) | Asisten Tindak Pidana Khusus (Aspidsus) |
+| Kejaksaan Agung | Jaksa Agung Muda Bidang Tindak Pidana Khusus | Jaksa Agung Muda Tindak Pidana Khusus (JAM Pidsus) |
+| Kejaksaan Agung | Direktorat Penyidikan | Direktur Penyidikan |
+
+`check:story` menolak "Pidana Umum" dan "Pidana Khusus" tanpa kata "Tindak".
+
+## Gema pilihan
+
+Flag yang diberikan sebuah opsi sebaiknya muncul lagi setidaknya sekali di bab
+berikutnya: satu atau dua beat bersyarat (`narrator [?flag]: ...`) yang menunjukkan
+akibatnya lewat kejadian kecil. Letakkan di tempat yang tidak memutus tanya jawab,
+dan pastikan beat sesudahnya tetap nyambung bila gema itu tidak tampil.
 
 ## Pemeriksaan otomatis
 

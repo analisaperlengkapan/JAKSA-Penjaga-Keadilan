@@ -27,6 +27,12 @@ for (const c of D.chapters) {
   for (const k of new Set(['you', ...[...c.beats, ...c.choices.flatMap((q) => [...(q.lead || []), ...q.options.flatMap((o) => o.react || [])]), ...(c.tail || [])].map((b) => b.who).filter((w) => D.cast[w])])) use(M.faceUrl(M.face(k, c)), `tokoh ${k} di bab ${c.id}`);
   if (M.face('you', c) === 'you' && !/· Ajun Jaksa Madya ·/.test(c.echelon)) problems.push(`bab ${c.id}: jabatan "${c.echelon}" belum punya potret`);
 }
+for (const [where, b] of [...D.endings.flatMap((e) => e.epilogue.map((x) => [`akhir ${e.id}`, x])), ...D.callbacks.map((x) => ['epilog bersama', x])]) {
+  if (b.wear) use(M.faceUrl(b.wear), where);
+  if (!b.place) continue;
+  if (!M.places.some((p) => p[0].test(b.place))) problems.push(`${where}: tempat "${b.place}" hanya memakai latar cadangan`);
+  use(M.sceneUrl(M.scene('', b.place, b.time)), where);
+}
 use(M.faceUrl('you'), 'layar judul');
 for (const k of Object.keys(D.cast)) for (const f of M.ages[k] ? M.ages[k].map((a) => a[1]) : [k]) { use(M.faceUrl(f), `tokoh ${k}`); use(M.thumbUrl(f), `tokoh ${k}`); }
 for (const [node, k] of Object.entries(M.nodeFace)) {

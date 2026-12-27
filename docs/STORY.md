@@ -61,10 +61,10 @@ alasannya sebagai pengecualian.
 | No. | Jenjang | Satuan kerja di cerita | Wewenang yang diuji |
 | --- | --- | --- | --- |
 | 1 | Calon Jaksa | Kejari Lembah Sari (praktik PPPJ) | Belum berwenang; berita acara dan sumpah jaksa |
-| 2 | Jaksa Fungsional Pidum | Kejari Waringin | Prapenuntutan, dakwaan, tuntutan, diversi, keadilan restoratif |
-| 3 | Jaksa Fungsional Pidsus | Kejari Waringin (rotasi antarseksi) | Penyelidikan dan penyidikan korupsi dana desa |
-| 4 | Kepala Subseksi Penyidikan | Kejari Waringin | Rencana penyidikan, memimpin tim, rantai barang bukti |
-| 5 | Kepala Seksi Pidsus | Kejari Tanjung Sela | Seluruh perkara pidana khusus satu kabupaten, pidana lingkungan |
+| 2 | Jaksa Fungsional Seksi Tindak Pidana Umum | Kejari Waringin | Prapenuntutan, dakwaan, tuntutan, diversi, keadilan restoratif |
+| 3 | Jaksa Fungsional Seksi Tindak Pidana Khusus | Kejari Waringin (rotasi antarseksi) | Penyelidikan dan penyidikan korupsi dana desa |
+| 4 | Kepala Subseksi Penyidikan dan Pengendalian Operasi | Kejari Waringin | Rencana penyidikan, memimpin tim, rantai barang bukti |
+| 5 | Kepala Seksi Tindak Pidana Khusus | Kejari Tanjung Sela | Seluruh perkara tindak pidana khusus satu kabupaten, pidana lingkungan |
 | 6 | Plt. Kepala Kejari | Kejari Tanjung Sela | Batas mandat (UU 30/2014), Jaksa Pengacara Negara, kebocoran internal |
 | 7 | Kepala Kejari | Kejari Bukit Kemuning | Serah terima perkara, Forkopimda, pilkada dan Sentra Gakkumdu, pemaafan hakim |
 | 8 | Aspidsus | Kejati Nusa Karya | Supervisi dan pengambilalihan perkara Kejari |
@@ -278,6 +278,8 @@ Ibu **tetap hidup** sampai akhir di semua jalur.
   (Saga VI); keselamatan Kirana (Saga V) dan ponsel Sumarni (Saga VII)
   menentukan apakah Endah berbalik. Epilog akhir final memanggil kembali nasib
   tokoh-tokoh dari Saga I sampai VII.
+- **Gema pilihan**: hampir setiap flag, termasuk yang tidak mengubah jalur,
+  disinggung lagi sekurangnya sekali di bab sesudahnya lewat beat bersyarat.
 
 Contoh cabang yang bergabung kembali dan bercabang lagi:
 

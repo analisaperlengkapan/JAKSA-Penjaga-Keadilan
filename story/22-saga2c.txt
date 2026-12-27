@@ -6,7 +6,7 @@
 
 @@CAST
 ningsih | Ningsih Paramitha | NP | Kepala Seksi Intelijen · Kejari Bukit Kemuning | Kasi Intel | #b6a3c9 | hijab glasses | Mencatat semua hal di buku bersampul batik, termasuk siapa yang terlalu sering tersenyum.
-fadli | Fadli Ramadhan | FR | Kepala Seksi Pidana Umum · Kejari Bukit Kemuning | Kasi Pidum | #9db7a4 | short glasses | Membaca berkas dengan pensil merah. Tidak ada pasal yang lolos tanpa ditanya.
+fadli | Fadli Ramadhan | FR | Kepala Seksi Tindak Pidana Umum · Kejari Bukit Kemuning | Kasi Pidum | #9db7a4 | short glasses | Membaca berkas dengan pensil merah. Tidak ada pasal yang lolos tanpa ditanya.
 teguh | Teguh Santosa | TS | Ketua Bawaslu Kabupaten Bukit Kemuning | Ketua Bawaslu | #a7b08f | short grey | Selalu membawa kalender tahapan pilkada yang dilipat empat di saku kemejanya.
 darmi | Darmi | DM | Buruh tani · Desa Sungai Rambai | Tersangka | #c7a684 | hijab grey | Enam puluh delapan tahun. Dua juta orang sudah menonton videonya. Ia sendiri belum.
 sutan | Sutan Harahap | SH | General Manager · PT Kemuning Agro Lestari | GM Perkebunan | #a59c7f | suit short mustache | Bicara dalam ton dan hektare, jarang dalam nama orang.
@@ -59,7 +59,7 @@ narrator: Penjabat Bupati tertawa sebentar, lalu sadar bahwa hanya dia yang tert
 narrator [?salinan_wiratama]: Saat bersalaman, ajudan Bu Wardah berbisik di telingamu: "Kardus buku pribadi Bapak sudah sampai dengan selamat, ya?" Ia tersenyum. Kamu tidak.
 ? Bagaimana kamu menanggapi hibah dan amplop itu?
 * [10 i+2 l+1 +hibah_ditunda] Tolak amplopnya di tempat. Tunda hibah kendaraan sampai pilkada selesai, lalu lewat mekanisme resmi bila masih perlu.
-> Pendopo hening sebentar. Penjabat Bupati menarik amplop itu kembali, seperti orang yang salah membuka kartu. Ningsih menulis sesuatu di buku batiknya.
+> Pendopo hening sebentar. Penjabat Bupati menarik amplop itu kembali, seperti pemain yang salah membuka kartu. Ningsih menulis sesuatu di buku batiknya.
 ! Hibah daerah kepada instansi vertikal dimungkinkan melalui perjanjian hibah dan pencatatan resmi, tetapi menerimanya di tengah tahapan pilkada dari pemerintah daerah yang dekat dengan salah satu calon menimbulkan benturan kepentingan. Uang "operasional" di luar anggaran adalah gratifikasi yang wajib ditolak atau dilaporkan ke KPK dalam tiga puluh hari kerja (Pasal 12B dan 12C UU Tipikor).
 < you: Amplopnya ketinggalan, Pak. Mobilnya kita bicarakan setelah pemungutan suara. Kalau memang untuk negara, ia tidak keberatan menunggu tujuh bulan.
 * [5 +hibah_diterima] Tolak amplopnya, tetapi terima mobilnya sekarang secara resmi. Hibah antarinstansi sah, dan kendaraan Kejari memang kurang.
@@ -120,7 +120,7 @@ fadli: Satu hal lagi, Pak. Mbah Darmi bukan satu-satunya. Tahun ini perusahaan m
 sutan: Kami tidak butuh dua puluh tujuh ribu itu, Pak Kajari. Kami butuh orang takut memungut. Kalau dimaafkan, besok yang datang satu kampung.
 you: Yang Bapak minta ini hukuman, atau pagar?
 ? Perusahaan menolak berdamai. Bagaimana perkara ini diselesaikan?
-* [10 i+2 l+2 ?darmi_pasal_tepat +darmi_dimaafkan ->2551] Minta pemaafan hakim (Pasal 54 ayat (2) KUHP), dan minta Seksi Intel memetakan asal empat puluh dua laporan itu.
+* [10 i+2 l+2 ?darmi_pasal_tepat +darmi_dimaafkan ->2551] Minta pemaafan hakim (Pasal 54 ayat (2) KUHP), dan minta Seksi Intelijen memetakan asal empat puluh dua laporan itu.
 > Putusan hakim satu halaman: Mbah Darmi terbukti memungut brondolan, dan hakim tidak menjatuhkan pidana. Mbah Darmi mencium tangan Fadli, lalu tanganmu. Sore itu Ningsih masuk ruanganmu membawa peta yang penuh titik merah.
 ! Penghentian penuntutan berdasarkan keadilan restoratif membutuhkan perdamaian dengan korban. Bila korban menolak, KUHP baru masih memberi jalan: hakim dapat tidak menjatuhkan pidana dengan mempertimbangkan ringannya perbuatan, keadaan pribadi pelaku, dan keadaan saat perbuatan terjadi. Penuntut umum dapat memintanya dalam tuntutan.
 < fadli: Saya akan minta hakimnya memaafkan. Dua belas tahun jadi jaksa, Pak, baru sekali ini saya menulis kalimat itu.
@@ -142,7 +142,7 @@ you: Yang Bapak minta ini hukuman, atau pagar?
 @time Tahun 6 · Bulan ke-6
 @bg archive
 @focus Laporan pidana sebagai alat tekan sengketa tanah; hak guna usaha yang habis; koordinasi lintas instansi.
-@note Seksi Intel memetakan empat puluh dua laporan pencurian sawit tahun ini. Semuanya dari dua desa yang menolak menjual ladang, dan semuanya dibuat setelah rapat sosialisasi perluasan kebun.
+@note Seksi Intelijen memetakan empat puluh dua laporan pencurian sawit tahun ini. Semuanya dari dua desa yang menolak menjual ladang, dan semuanya dibuat setelah rapat sosialisasi perluasan kebun.
 ningsih: Empat puluh dua laporan, Pak. Pelapornya satu orang: staf legal kebun. Saksinya tiga orang yang sama di setiap laporan. Dan lihat tanggalnya.
 narrator: Di peta, titik-titik merah bergerombol di Sungai Rambai dan Lubuk Tua. Laporan pertama dibuat dua hari setelah warga menolak harga ganti rugi dalam rapat desa.
 ningsih: Satu lagi. Saya minta data ke Kantor Pertanahan. Hak guna usaha PT Kemuning Agro Lestari habis tiga tahun lalu. Permohonan perpanjangannya mencakup ladang dua desa itu.
@@ -151,7 +151,7 @@ you: Pencuri yang mana, sebenarnya, yang sedang kita bicarakan ini, Bu Ningsih?
 ningsih: Saya juga mulai bingung, Pak. Itu sebabnya saya pakai pin warna merah semua.
 sutan: (di telepon) Pak Kajari, saya dengar Intel Bapak minta data HGU kami. Itu urusan perdata dan pertanahan, Pak. Bukan urusan kejaksaan, kan?
 ? Apa langkah Kejari?
-* [10 i+2 l+2 +hgu_diperiksa +b_hgu_kemuning] Gelar perkara bersama Kapolres, laporkan status HGU-nya, dan perintahkan penyelidikan pidana khusus bila datanya mendukung.
+* [10 i+2 l+2 +hgu_diperiksa +b_hgu_kemuning] Gelar perkara bersama Kapolres, laporkan status HGU-nya, dan perintahkan penyelidikan tindak pidana khusus bila datanya mendukung.
 > Kapolres datang sendiri ke gelar perkara. Tiga puluh sembilan laporan dihentikan karena tidak cukup bukti. Kantor Pertanahan membekukan permohonan perpanjangan HGU sampai batas ladang warga diukur ulang. Sutan Harahap berhenti menelepon.
 ! Laporan pidana yang dipakai untuk menekan warga dalam sengketa tanah dapat diuji melalui gelar perkara. Pemanfaatan tanah negara tanpa hak yang sah dapat menimbulkan kerugian negara, dan kejaksaan berwenang menyelidikinya bila unsur tindak pidana korupsi terpenuhi.
 < you: Betul, Pak Sutan, izin tanah memang urusan pertanahan. Tapi kalau seseorang memakai laporan polisi untuk mengosongkan ladang orang, itu sudah pindah ke meja saya.
@@ -178,6 +178,7 @@ narrator: Kemudian datang musim kampanye, dan seluruh kabupaten mulai berbicara 
 teguh: Tiga ribu seratus dua belas pemilih, Pak. Pesannya sama. Tim Nomor 1 sudah melapor, lengkap dengan tangkapan layar, dan minta Rangga dibatalkan.
 narrator: Undang-undang pilkada menghitung waktu dalam hari. Pengawas, penyidik, jaksa, dan hakim masing-masing punya tenggat sempit. Terlambat satu hari, perkara gugur.
 rangga: (datang sendiri, tanpa pengacara) Saya tidak tahu apa-apa soal KilatPay, Pak. Kalau saya punya enam ratus juta, saya pakai buat baliho.
+rangga [?hibah_diterima]: Sekalian saya minta maaf. Yang menyebarkan foto mobil hibah itu relawan saya. Sudah saya suruh hapus. (ragu) Tapi mobilnya memang ada, kan, Pak?
 you: Kalau bukan Bapak yang mengirim, siapa yang untung kalau orang percaya itu dari Bapak?
 rangga: Kalau saya dibatalkan? Tinggal satu nama di surat suara, Pak.
 ningsih: Kami cek lima puluh penerima. Ada yang aneh, Pak: semuanya peminjam DanaKilat, dan semuanya sedang menunggak.
@@ -281,6 +282,7 @@ you: Saya bertemu salah satunya. Umurnya tujuh puluh satu. Ia dibonceng cucunya.
 @note Masa tenang tiga hari. Konsultan tim Nomor 1 diperiksa. Hadi Prasetyo tiba sebagai kuasa hukum PT Mitra Survei Kemuning, dan rumah dinasmu mulai difilmkan dari mobil yang diparkir di seberang jalan.
 narrator: Hadi Prasetyo duduk di ruang tamu rumah dinasmu seperti tamu yang sudah lama diundang. Ia memuji kopi Bukit Kemuning, menolak gula, dan tidak menyentuh cangkirnya.
 hadi: Klien saya hanya lembaga survei, Pak Kajari. Survei bukan kejahatan. Dan Bu Wardah, kebetulan, punya banyak teman di Kejaksaan Agung.
+hadi [?baskara_dicatat]: Omong-omong, laporan Anda tentang percakapan di ruang tunggu itu sudah dibaca Pak Baskara. Dua kali. Beliau titip koreksi: karyawannya sebelas ribu empat ratus.
 you: Banyak sekali yang kebetulan Bapak ketahui, Pak Hadi.
 hadi: Pekerjaan saya memang mengetahui kebetulan. Boleh saya jujur? Waringin, Tanjung Sela, sekarang bukit ini. Setiap kali saya membela orang, di seberang meja selalu ada Anda. Klien saya mulai bertanya apakah saya yang membawa sial.
 you: Klien yang mana?
@@ -325,7 +327,7 @@ narrator: Kalian bertiga berdiri mengelilingi peta itu. Tidak ada yang mau menja
 < ningsih: Saya ikut, Pak. Tapi kalau ada yang tanya, saya sedang mengantar Bapak mencari angin.
 ibu: (telepon) Kok belum tidur? Ini jam dua.
 you: Ibu juga belum.
-ibu: Ada pesanan toga. Besok ada anak orang yang mau jadi hakim. Ibu periksa jahitannya dua kali.
+ibu: Ada pesanan toga. Besok ada anak orang yang mau jadi hakim. Ibu periksa jahitannya sampai ke dalam.
 
 === 2554 | Serangan Fajar
 @branch 2504
@@ -368,8 +370,14 @@ narrator: Pukul tujuh, pintu TPS dibuka. Mbah Darmi datang paling pagi dengan ke
 @note Pilkada usai, dan sengketanya belum. Lembaga di balik "uji coba Kemuning" berkantor di ibu kota, di luar wilayah hukummu. Lalu Endah Larasati menelepon.
 narrator [?pilkada_bersih]: Wardah unggul tipis. Rangga membawa sengketa hasil ke Mahkamah Konstitusi, dan putusan pidana Gakkumdu yang sudah berkekuatan hukum tetap menjadi buktinya. MK memerintahkan pemungutan suara ulang di empat belas desa. Rangga menang dengan selisih empat ratus suara dan dilantik dengan jas pinjaman.
 narrator [!pilkada_bersih]: Wardah Siregar menang tipis. Rangga mengajukan sengketa hasil ke Mahkamah Konstitusi dan kalah karena bukti tidak cukup.
+narrator [?kaswadi_tertangkap]: Kaswadi titip salam dari Lapas lewat Fadli. Ia menanyakan apakah Kejaksaan perlu orang lapangan untuk pilkada berikutnya.
+narrator [?bukti_cacat]: Di putusan, data dari diska lepasmu disebut satu kali. "Dikesampingkan." Ningsih membaca kata itu keras-keras, lalu menutup mapnya pelan sekali.
+teguh [?patroli_umum]: (telepon) Empat belas desa, Pak, dan kami patroli di desa yang salah semua. Petanya sudah betul. Jamnya yang tidak kami punya.
 narrator [?darmi_dimaafkan]: Mbah Darmi mengirim sekantong kopi dari pekarangannya. "Bukan brondolan," tulis cucunya di kertas pembungkus.
-narrator [?hgu_diperiksa]: Pengukuran ulang tanah selesai. Ladang Sungai Rambai dan Lubuk Tua dikeluarkan dari permohonan HGU. Penyelidikan pidana khusus atas pemanfaatan tanah negara tanpa hak naik ke penyidikan.
+narrator [?darmi_ditahan_lama]: Video Mbah Darmi di balik jeruji masih beredar. Setiap bulan ada yang mengunggahnya lagi, dan setiap bulan Fadli mengirimkan tautannya kepadamu, tanpa komentar.
+narrator [?hgu_diperiksa]: Pengukuran ulang tanah selesai. Ladang Sungai Rambai dan Lubuk Tua dikeluarkan dari permohonan HGU. Penyelidikan tindak pidana khusus atas pemanfaatan tanah negara tanpa hak naik ke penyidikan.
+narrator [?hibah_ditunda]: Penjabat Bupati mengirim lagi naskah hibah itu sebelum masa tugasnya habis, tanpa amplop, sesudah pilkada, persis seperti yang kamu minta. Ningsih menghitung mobilnya. Dari tiga tinggal dua.
+narrator [?gakkumdu_fokus_pemberi]: Penjual gorengan di lorong Bawaslu mengembalikan dua ratus ribunya ke posko. Ia minta kuitansi, dan menempelkannya di gerobak.
 rangga [?pilkada_bersih]: Saya tidak tahu harus berterima kasih atau tidak, Pak. Kata orang, Kajari tidak boleh dekat dengan bupati.
 narrator: Di mejamu, invoice PKDD dalam kantong bukti: "Uji coba model persuasi tingkat kabupaten." Uji coba. Artinya ada rencana yang lebih besar.
 endah: (telepon) Saya Kajati Nusa Karya sekarang, {nama}. Laporanmu soal pilkada sampai ke meja saya. Setahun di Bukit Kemuning, dan kamu sudah membuat Jakarta bertanya-tanya.

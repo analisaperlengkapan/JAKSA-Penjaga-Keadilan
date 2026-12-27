@@ -9,7 +9,7 @@
 
 @@CAST
 gunadi | Gunadi Prawira | GP | Kepala Kejaksaan Tinggi Kepulauan Sagara | Kajati | #b9b3a0 | uniform grey glasses | Dikenal ramah oleh semua orang, termasuk oleh mereka yang seharusnya takut kepadanya.
-meilani | Meilani Hutapea | MH | Asisten Pemulihan Aset · Kejati Kepulauan Sagara | Aspema | #d9a58c | uniform short | Bicaranya tajam, bukunya rapi, dan ia sudah lama tahu apa yang orang katakan di belakangnya.
+meilani | Meilani Hutapea | MH | Asisten Pemulihan Aset · Kejati Kepulauan Sagara | Asisten Pemulihan Aset | #d9a58c | uniform short | Bicaranya tajam, bukunya rapi, dan ia sudah lama tahu apa yang orang katakan di belakangnya.
 yusran | Yusran Halim | YH | Asisten Pengawasan · Kejati Kepulauan Sagara | Aswas | #8fae9b | uniform peci grey | Empat belas tahun memeriksa jaksa lain. Membuatkan kopi untuk siapa pun yang datang kedua.
 tuwo | Rasyid Tuwo | RT | Nakhoda KM Cahaya Laut 12 | Nakhoda | #7f8b96 | beard cap | Tahu semua celah patroli, dan mencatat semuanya, karena ia tidak percaya kepada siapa pun yang membayarnya.
 sarpin | Sarpin | SP | Pengayuh Becak · "Direktur" CV Tunas Bahari | Direktur di atas kertas | #c0a27a | cap mustache | Menurut akta perusahaan, ia memiliki tiga kapal dan dua kali memenangkan lelang negara.
@@ -48,6 +48,7 @@ gunadi: Selamat datang, Wakajati. Saya tujuh bulan lagi pensiun, jadi saya orang
 narrator: Selama bersalaman denganmu, ia menandatangani tiga surat. Tidak satu pun ia baca.
 you: Yang barusan Bapak teken itu surat apa, Pak Kajati?
 gunadi: Yang mana? (menengok) Oh. Pasti penting. Ada tiga parafnya.
+gunadi [?tuntutan_mati]: Bapak yang menuntut mati di perkara tenda itu, ya? Istri saya tepuk tangan di depan televisi. Waktu putusan bandingnya keluar, dia sudah ganti saluran.
 yusran: Saya datang pukul lima setiap pagi, Pak. Kalau Bapak butuh orang yang bisa dipercaya di sini, pintu saya yang paling dekat dengan musala.
 narrator: Sore itu kamu turun ke dermaga. Sembilan belas kapal berbaris rapat, catnya mengelupas, tali tambatnya berlumut. Seekor kucing tidur di atas kemudi kapal yang nilainya empat miliar.
 meilani: Saya yang memegang kuncinya, Pak. Kalau ada kapal yang hilang, saya yang dicari. Kalau tidak ada yang hilang, saya juga yang dicari. Jadi lebih baik Bapak dengar dari saya dulu.
@@ -63,7 +64,7 @@ narrator: Meilani memanggil juru kunci dermaga, lelaki tua dengan sebuah batu di
 % Nama dan cat bisa diganti, mesin bisa dipindah, dan tonase berubah bila kapal diukur ulang. Lunas dan pelat galangan melekat sejak kapal dibangun. Tanda tanya berarti angkanya sudah dikikir.
 ~ Abaikan dua kolom yang bisa diubah orang. Bandingkan hanya dua kolom yang melekat sejak kapal dibangun.
 * [10 i+1 l+1] KM Bintang Rezeki. Mesin dan tonasenya lain, tetapi lunas dan pelatnya cocok.
-> Juru kunci menepuk lambung biru itu dua kali, seperti menepuk punggung kawan lama. "Dia," katanya. Meilani menutup register pelan-pelan. "Tiga kali, Pak. Kita merampas kapal yang sama tiga kali, dan menjualnya kembali tiga kali."
+> Juru kunci menepuk lambung biru itu, seperti menepuk punggung kawan lama. "Dia," katanya. Meilani menutup register pelan-pelan. "Tiga kali, Pak. Kita merampas kapal yang sama tiga kali, dan menjualnya kembali tiga kali."
 ! Mesin dan tonase dapat berubah, jadi keduanya bukan identitas. Yang melekat hanya panjang lunas (26,4 m) dan pelat galangan (88-4?7 cocok dengan 88-417). Hanya KM Bintang Rezeki yang memenuhi keduanya.
 < you: Yang bisa dicat jangan dilihat. Yang bisa dilepas jangan dilihat. Tinggal dua kolom.
 * [4] KM Putra Selat. Nomor mesin dan tonasenya sama persis dengan yang tercatat di arsip.
@@ -76,9 +77,10 @@ narrator: Meilani memanggil juru kunci dermaga, lelaki tua dengan sebuah batu di
 ! Lunasnya memang sama, tetapi pelat galangannya 91-4?7, bukan 88-417. Dua kolom yang melekat harus cocok bersama-sama, dan itu hanya terjadi pada KM Bintang Rezeki.
 < you: Beda satu angka saja. Bisa jadi salah tulis.
 narrator: Malam pertamamu di Sagara, angin memukul-mukul tali tambat ke tiang. Sembilan belas kapal, sembilan belas bunyi. Meilani bilang ia bisa tahu kapal mana yang bocor dari ranjangnya.
+narrator [?restitusi_bencana]: Di kopermu ada foto kiriman Tiara: empat puluh rumah pertama yang dibangun dari uang pengganti. Atapnya oranye semua. "Sengaja," tulisnya di belakang foto.
 ? Esok paginya Gunadi menyodorkan penetapan lelang keempat. KM Bintang Rezeki ada di urutan pertama. "Tinggal paraf wakil, lalu saya tanda tangan. Putusannya sudah berkekuatan hukum tetap, dan kapal yang diam itu biaya."
 * [10 i+2 l+2 +b_kapal_sama +lelang_ditunda] Tahan parafmu dengan nota tertulis, dan minta pemeriksaan fisik seluruh kapal lebih dulu.
-> Gunadi membaca notamu dua kali. Kamu curiga itu surat pertama yang ia baca bulan ini. "Baik," katanya akhirnya. "Tapi kalau dermaganya ambruk, Bapak yang menjelaskan ke Jakarta."
+> Gunadi membaca notamu dengan bibir bergerak. Kamu curiga itu surat pertama yang ia baca bulan ini. "Baik," katanya akhirnya. "Tapi kalau dermaganya ambruk, Bapak yang menjelaskan ke Jakarta."
 ! Wakil Kepala Kejaksaan Tinggi membantu pimpinan mengendalikan pelaksanaan tugas semua bidang. Paraf berarti sudah memeriksa. Barang rampasan negara harus jelas identitas, kondisi, dan riwayatnya sebelum dilepas.
 < you: Saya tidak menolak lelangnya, Pak. Saya cuma mau tahu dulu apa yang kita jual, dan sudah berapa kali.
 * [5 +b_kapal_sama] Paraf sekarang karena putusannya memang harus dieksekusi, sambil meminta Meilani menelusuri riwayat kapal itu.
@@ -207,6 +209,7 @@ narrator: Laron berjatuhan di atas buku itu. Kamu memikirkan sebuah ruangan yang
 @puzzle Peserta mana yang datang ke lelang untuk kalah?
 narrator: Meilani menempelkan tiga risalah lelang di dinding. Semuanya berstempel, bernomor, dan rapi. Kejahatan yang baik memang selalu rapi.
 meilani: Pelakunya tidak bisa membeli kembali kapalnya sendiri, Pak. Aturannya melarang terpidana dan tereksekusi ikut lelang. Jadi mereka mengirim orang lain. Orang lain itu harus kelihatan bersaing.
+gunadi [?lelang_ditunda]: Nota Bapak yang menahan lelang itu saya bingkai, Wakajati. Surat pertama dalam lima tahun yang isinya saya ingat.
 gunadi: Lelang itu soal angka, Wakajati. Selama di atas nilai limit, negara tidak rugi. Benar, kan?
 narrator: Tidak ada yang menjawab. Di luar jendela, sebuah kapal penangkap ikan yang baru dicat keluar dari muara. Meilani memandangnya seperti orang memandang mobilnya sendiri dikendarai pencuri.
 ?? "Lelang butuh kelihatan ramai," kata Meilani. "Jadi selalu ada pendamping: orang yang dibayar untuk menawar dan kalah." Peserta mana yang sejak awal tidak pernah berniat menang?
@@ -264,6 +267,7 @@ yusran: Pagi, Pak. Hampir saja Bapak mendahului saya. Kopi? Kalau orang lain dat
 narrator [?b_sandi_aswas]: Kopinya enak. Itu yang paling mengganggumu. Kamu menghirup kopi buatan orang yang namanya kamu baca dari belakang, dan ia menanyakan kabar keluargamu dengan tulus.
 yusran [?b_sandi_aswas]: Bu Sulastri masih kuat duduk lama di mesin jahit, Pak? Ibu saya dulu berhenti karena pinggang.
 narrator [?b_sandi_aswas]: Kamu tidak pernah menyebut nama itu di gedung ini. Reza dulu juga begitu. Rupanya ada semacam aturan tidak tertulis di antara orang-orang yang ingin memegangmu: pegang dulu nama ibunya.
+narrator [?yusran_dilaporkan]: Bersikap biasa, kata surat dari Jakarta. Kamu menanyakan tidurnya semalam. Baru kemudian kamu sadar, sebelum hari ini kamu belum pernah menanyakannya.
 yusran: Empat belas tahun saya memeriksa jaksa, Pak. Dua puluh tiga orang saya jatuhi hukuman. Tidak satu pun yang pernah bertanya siapa yang memeriksa saya.
 yusran [!b_sandi_aswas]: Sabar soal patroli itu, Pak. Laut di utara memang sulit bulan begini.
 narrator [!b_sandi_aswas]: Kamu mengangguk, mengucapkan terima kasih, dan membawa cangkirmu keluar. Baru di tangga kamu berhenti. Kamu tidak pernah memberi tahu siapa pun bahwa patroli itu ke utara.
@@ -410,6 +414,9 @@ you: Jadi Bapak berhenti menulis.
 yusran: Saya berhenti berharap ada yang membaca. Menulisnya masih. Lihat laci saya.
 yusran: Jadi saya berhitung. Kapal itu akan dijual lagi, dengan atau tanpa saya. Yang berbeda hanya siapa yang dapat bagian. Saya pilih saya. Tiga puluh juta sebulan. Murah, ya?
 narrator: Ia mengatakannya tanpa menunduk. Yang membuatmu ngeri bukan kebohongannya. Laporan empat puluh halaman itu benar-benar ada. Kamu menemukannya di arsip. Itu laporan terbaik yang pernah kamu baca.
+yusran [?sarpin_saksi]: Yang tidur di bawah pohon ketapang itu, sekarang di mana, Pak?
+you [?sarpin_saksi]: Di tempat aman.
+yusran [?sarpin_saksi]: (mengangguk lama) Waktu saya foto, dia bilang terima kasih.
 narrator: Dari laci, Yusran mengeluarkan sebuah buku bersampul hitam dan mendorongnya ke arahmu. Dua puluh tiga nama jaksa. Pelanggaran yang tidak pernah ia laporkan, dan tanggal ia menagih balas budinya.
 ? Bagaimana Yusran diproses?
 * [10 i+3 l+2 +yusran_diproses +laporan_lama_dibuka] Pemeriksaan disiplin dan pidananya berjalan bersama, dan laporan sembilan tahun lalu itu dibuka kembali sebagai bukti.
@@ -449,10 +456,16 @@ yusran: Halaman tujuh menarik, Pak. Saya tidak bilang apa-apa. Cuma menarik.
 @focus Pemanfaatan barang rampasan negara bagi masyarakat; pilihan karier dan mutasi setara.
 @note Pengadilan perikanan menjatuhkan putusan. Delapan belas kapal menunggu keputusan akhir. Lalu telepon berdering dari Bandar Karya.
 narrator: Juru kunci dermaga mengetuk lambung KM Bintang Rezeki untuk terakhir kalinya. "Kalau dia kembali ke sini lagi, Pak," katanya, "saya yang berhenti."
+narrator [?laporan_lama_dibuka]: Laporan empat puluh halaman milik Yusran sekarang punya nomor perkara. Di sampulnya, seseorang di Jakarta menempelkan kertas kecil: "Maaf, baru dibaca."
+narrator [?yusran_mundur]: Ruangan di lantai dua itu sudah punya penghuni baru, yang datang pukul delapan. Semua orang merasa lebih tenang. Kamu tidak bisa menjelaskan kepada siapa pun kenapa kamu tidak.
+narrator [?yusran_dipakai]: Di lantai dua, Yusran masih menyalakan lampu pukul lima. Informasi darinya selalu benar, dan belakangan selalu terlambat satu jam.
+rendra [?kapal_induk_lolos]: (telepon) Yang besar itu lewat lagi semalam, Pak. Namanya sudah ganti. Saya lambaikan tangan. Mereka membalas.
 gunadi [?gunadi_sadar]: Saya pensiun bulan depan. Sejak hari itu saya membaca semua surat sampai habis, Wakajati. Ternyata banyak yang buruk sekali bahasanya.
 udin [?abk_diselamatkan]: Saya pulang besok, Pak. Naik kapal. Lucu, ya? Restitusinya cukup buat sewa lapak. Kali ini saya mau beli timbangan sendiri. Yang ditera.
 udin [?abk_diselamatkan]: Kalau Bapak ke Pasar Kembang, mampir ke lapak saya. Tapi bayar, ya, Pak. Nanti saya dituduh menyuap.
-narrator [!abk_diselamatkan]: Kamu mencari nama Udin Saprudin di daftar penumpang, daftar tahanan, dan daftar pasien. Tidak ada yang tahu ke mana ia pergi setelah malam itu.
+udin [?dokumen_abk ?abk_diselamatkan]: KTP saya ketemu di kaleng biskuit itu. Fotonya masih gemuk. Petugas imigrasinya sampai menengok dua kali.
+narrator [!abk_diselamatkan]: Kamu mencari nama Udin Saprudin di daftar penumpang, daftar tahanan, dan daftar pasien. Sesudah malam itu namanya tidak tercatat di mana-mana.
+meilani [?lelang_diselidiki]: Anak saya sekarang ke sekolah diantar mobil patroli, Pak. Dia minta sirenenya dinyalakan. Saya bilang jangan. "Sekali saja, Bu," katanya.
 meilani: Kapal-kapal ini harus ke mana, Pak? Kalau dilelang, saya takut bertemu mereka lagi. Kalau didiamkan, mereka tenggelam di depan kantor kita.
 ? Apa usulmu untuk kapal-kapal yang sudah dirampas negara?
 * [10 i+2 l+2 +kapal_nelayan] Kapal yang layak diserahkan kepada koperasi nelayan. Sisanya dilelang dengan pemeriksaan pemilik manfaat, atau dimusnahkan.
@@ -486,24 +499,58 @@ narrator: Meilani menyerahkan tali kecil dengan serenceng kunci yang sudah tidak
 
 @@ENDING setia_di_lantai_tujuh | Setia di Lantai Tujuh | early
 Kamu menolak SK ke Kepulauan Sagara dan memilih tetap di ruangan yang sudah kamu kenal. Dua tahun kemudian ruangan itu masih sama. Orang-orang di sekitarnya tidak.
-epi endah: Saya pernah melihat orang menolak karena takut, dan orang menolak karena setia. Dari luar, keduanya kelihatan sama, {nama}.
-epi maya: Saya dimutasi bulan depan, Pak. Semua orang dimutasi. Bapak tidak pernah tanya kenapa hanya Bapak yang tidak.
-epi narrator: Di Kepulauan Sagara ada sesuatu yang seharusnya dihitung ulang. Tidak ada yang menghitungnya, karena orang yang seharusnya menghitung memilih tidak berangkat.
+@place Kejati Nusa Karya · Lantai Tujuh
+@time Satu tahun kemudian
+epi narrator: Mejanya sama. Jendelanya sama. Tanaman di pojok sudah tiga generasi. Bagan Jaringan Tunas masih penuh garis yang hanya bisa kamu baca sendiri, dan belakangan kamu pun kadang lupa artinya.
+epi maya: Saya dimutasi bulan depan, Pak. Andi juga. Hampir satu lantai. (menunggu sebentar) Bapak tidak bertanya kenapa Bapak tidak?
+epi you: Mungkin mereka menganggap saya masih dibutuhkan di sini.
+epi maya: Saya melihat daftarnya di kepegawaian. Nama Bapak tidak dicoret. Tidak dilewati juga. Kolomnya sudah tidak dibuat.
+epi narrator: Telepon meja berdering. Sambungannya putus-putus, dengan bunyi angin dan mesin kapal di belakangnya. Seorang perempuan menyebut nama provinsi yang dulu hampir menjadi alamatmu.
+epi narrator: "Katanya tahun lalu ada yang mau dikirim ke sini," katanya. "Saya menyiapkan mejanya. Saya cuma mau tanya satu hal. Bapak bisa menghitung kapal?" Kamu bilang ia salah sambung. Ia minta maaf, sopan sekali.
+epi endah: (di pintu, sudah memakai mantel, tidak masuk) Teh saya selalu dua cangkir hari itu. Kamu ingat? Yang satu saya siapkan untuk kalau kamu berangkat.
+epi you: Dan yang satu lagi?
+epi endah: Sama. (mematikan lampu lorong) Saya tidak menyiapkan apa-apa untuk kalau kamu tinggal.
 
 @@ENDING tanda_tangan_keempat | Tanda Tangan Keempat | early
 KM Bintang Rezeki dilelang untuk keempat kalinya, dengan parafmu di sudut kanan bawah. Dokumennya lengkap. Semua dokumennya selalu lengkap.
-epi narrator: Juru kunci dermaga hanya berkata satu kali, kepada penyidik, sambil menggenggam batunya: "Saya sudah bilang namanya saja yang baru, Pak."
-epi meilani: Yang diperiksa pertama kali justru saya, karena saya yang memegang kunci. Yang kedua Bapak, karena Bapak yang memegang pulpen.
-epi narrator: Tujuh bulan kemudian patroli menangkap sebuah kapal biru. Di ruang esnya ada sembilan orang. Lambungnya masih basah oleh cat.
+@place Dermaga Kayu · Muara Sagara
+@time Tujuh bulan kemudian · 05.15
+epi narrator: Patroli menariknya masuk pelan-pelan, karena bannya tidak cukup. Lambungnya biru. Birunya masih menempel di tali tambat. Juru kunci dermaga berdiri di ujung papan dengan batu di tangan, tetapi ia tidak perlu lagi mengetuk.
+epi narrator: "Namanya saja yang baru, Pak," katanya kepada penyidik. Lalu ia membuka topinya, karena palka es sudah dibuka.
+epi narrator: Sembilan orang. Yang paling muda memakai kaus tim sepak bola yang sama dengan anak Meilani.
+@place Kejati Kepulauan Sagara · Ruang Pemeriksaan
+@time Dua hari kemudian
+epi meilani: Saya sudah menjelaskan soal kunci, soal gembok, soal risalah. (tidak duduk) Mereka memeriksa saya empat jam, Pak. Lalu saya tunjukkan penetapan lelangnya, dan mereka bertanya paraf siapa ini.
+epi you: Kamu bilang apa?
+epi meilani: Saya bilang, paraf orang yang saya kira datang untuk menghitung ulang.
+epi gunadi: Dokumennya lengkap! (kepada pemeriksa, kepada dinding, kepada siapa saja) Bapak lihat sendiri, tidak ada satu lembar pun yang kurang!
+epi narrator: Pemeriksa itu mengangguk dan membalik halaman. Memang tidak ada yang kurang. Ia menghitungnya dua kali, seratus empat lembar, dan menaruh foto sembilan orang itu di atasnya sebagai lembar yang keseratus lima.
 
 @@ENDING hilang_di_laut | Hilang di Laut | early
 Kamu melompat ke perahu karet pertama. Perahu itu ditemukan dua hari kemudian, terbalik, tanpa penumpang.
-epi rendra: Dia mendengar orang di palka itu berteriak, kata anak buah saya. Saya juga mendengarnya. Bedanya, saya menghitung sampai sepuluh.
-epi yusran: Jadwal yang benar hanya diketahui tiga orang. Saya tidak termasuk. Saya ingin Bapak tahu, kali itu bukan saya.
-epi narrator: Namamu diukir di tugu dermaga. Setiap pagi pukul lima, seseorang meletakkan secangkir kopi di bawahnya.
+@place Pelabuhan Patroli · Muara Sagara
+@time Hari kelima
+epi narrator: Perahu karet itu ditemukan terbalik di dekat karang, dua hari sesudahnya. Mesinnya masih hangat oleh matahari. Rendra menulis namamu di laporan, lalu menghapus kata "gugur" dan menggantinya dengan "belum kembali".
+epi rendra: Dia mendengar bunyi itu dan langsung melompat. Saya juga mendengarnya, Bu. Saya menghitung sampai sepuluh dulu. Aturannya sepuluh. (tidak bisa meneruskan) Saya sampai di hitungan enam.
+epi narrator: Ibu datang naik dua bus dan satu kapal, dengan tas belanja. Ia tidak menangis di depan orang-orang berseragam itu. Ia minta melihat pelampung yang sejenis, membaliknya, dan menarik jahitannya kuat-kuat dengan kuku ibu jari.
+epi ibu: Ini benang nilon. Tidak putus kena air garam. (mengembalikannya kepada Rendra) Jadi tolong dicari lagi, ya, Pak. Dia pakai yang begini.
+@place Kejati Kepulauan Sagara · Ruang Pengawasan
+@time Malam itu
+epi yusran: Yang tahu jadwal sebenarnya hanya tiga orang. Saya bukan salah satunya. (menaruh dua cangkir di meja, lalu memandang cangkir kedua) Saya sudah menjual banyak hal, Pak Rendra. Yang ini tidak. Tidak akan ada yang percaya, dan itu harga yang wajar.
+@place Pelabuhan · Muara Sagara
+@time Setahun kemudian · 05.00
+epi narrator: Di tugu dermaga ada satu nama yang hurufnya lebih baru dari yang lain. Setiap pagi sebelum melaut, para nelayan mengetuknya dua kali dengan buku jari, seperti mengetuk pintu orang yang mungkin masih tidur.
 
 @@ENDING penjaga_laut | Penjaga Laut | early
 Kamu tidak kembali ke Nusa Karya. Kamu menjaga laut yang tidak pernah lagi sekosong dulu.
-epi meilani: Dermaga sudah sepi, Pak. Dulu saya takut kalau sepi. Sekarang saya bawa anak saya memancing di situ.
-epi narrator: Dua bulan setelah teleponnya, satu berita dari Bandar Karya membuatmu memutar ulang percakapan terakhir itu berkali-kali. "Lebih selamat daripada yang kamu kira." Kamu tidak pernah tahu apa yang ia ketahui malam itu.
-epi merpati: "Kamu menutup satu pelabuhan. Kapalnya masih ada. Pertanyaannya masih ada. Hanya kamu yang tidak lagi di dalam cerita ini."
+@place Pelabuhan · Muara Sagara
+@time Dua bulan kemudian
+epi narrator: Dermaga itu sekarang kosong, dan kosong yang ini membuat orang tenang. Tidak ada kapal yang dicat ulang. Meilani datang setiap Minggu dengan anaknya, dua joran, dan bekal yang selalu kebanyakan.
+epi meilani: Dia mengganti tulisannya, Pak. Pekerjaan ibu. (menunjukkan buku sekolah yang sudah lecek) "Mama kerja menjaga laut." Kata gurunya terlalu muluk. Saya bilang biarkan.
+epi you: Umpannya sudah dimakan dari tadi.
+epi meilani: Biarkan juga.
+epi narrator: Ponselmu bergetar tiga kali di saku, lalu tidak berhenti. Berita dari Bandar Karya. Kamu membacanya berdiri, dan tahu-tahu kamu sudah duduk di papan dermaga.
+epi narrator: "Mungkin itu pilihan yang lebih selamat daripada yang kamu kira." Itu kalimat terakhirnya di telepon. Kamu memutarnya lagi malam itu, dan besoknya, dan tahun berikutnya. Nadanya tidak seperti orang memperingatkan. Nadanya lega.
+epi you: Bu Meilani. Kalau ada orang yang sudah tahu sesuatu akan terjadi, dan ia hanya bilang "saya mengerti". Itu apa namanya?
+epi meilani: (menggulung senarnya pelan-pelan) Di sini kami menyebutnya air surut, Pak. Orang yang tidak kenal laut mengira itu tandanya aman.
+epi merpati: "Kamu menutup satu pelabuhan. Pertanyaanmu masih ada, tetapi bukan kamu lagi yang akan ditanya. Selamat memancing."

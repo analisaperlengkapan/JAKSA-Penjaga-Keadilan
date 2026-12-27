@@ -5,13 +5,13 @@
 
 @@CAST
 lamri | Lamri Daeng Manai | LM | Nelayan tua · Kampung Pasir Putih | Pemilik Tanah | #b39b78 | peci grey beard | Tujuh puluh empat tahun, dan belum pernah tinggal di rumah lain.
-hendra | Hendra Kusnadi | HK | Kepala Seksi Survei · Kantor Pertanahan | Pejabat Pertanahan | #9aa0b0 | short glasses mustache | Hafal semua nomor bidang tanah, kecuali yang sedang ditanyakan.
+hendra | Hendra Kusnadi | HK | Kepala Seksi Survei dan Pemetaan · Kantor Pertanahan | Pejabat Pertanahan | #9aa0b0 | short glasses mustache | Hafal semua nomor bidang tanah, kecuali yang sedang ditanyakan.
 bupati | Hartawan Lubis | HL | Bupati Tanjung Sela | Bupati | #c7a66a | peci suit grey | Pandai berpidato tentang "kemajuan" dengan latar dermaga yang belum jadi.
 baskara | Baskara Wiratama | BW | Pemilik Wiratama Group | Konglomerat | #d8c38f | suit grey | Jarang terlihat, jarang bersuara, dan selalu didengar.
 @@END
 
 // ---------------------------------------------------------------------
-@@ACT 8 | Sertifikat Ganda | Satu kampung, dua pemilik, dan rumah yang belum pernah dijual | Kepala Seksi Pidana Khusus · Jaksa Muda · Kejari Tanjung Sela
+@@ACT 8 | Sertifikat Ganda | Satu kampung, dua pemilik, dan rumah yang belum pernah dijual | Kepala Seksi Tindak Pidana Khusus · Jaksa Muda · Kejari Tanjung Sela
 @promote Kenaikan pangkat: Jaksa Pratama menjadi Jaksa Muda. Jabatanmu masih Kasi Pidsus Tanjung Sela, tetapi para pengusaha pelabuhan mulai menyapamu dengan nada yang berbeda.
 @jenjang kasi
 // ---------------------------------------------------------------------
@@ -145,6 +145,8 @@ narrator: Wibisono datang dengan batik sutra dan tas kulit kecil. Ia menyalami s
 wibisono: Pak Kasi {nama}, akhirnya kita bertemu lagi. Saya sudah bilang dulu, kota kecil membuat orang bertemu berkali-kali.
 narrator [?wibisono_disidik]: Di mejamu, berkas Waringin: buku kas Tono dengan "Pak W 10%", akta CV Tunas Mandiri, akta PT Berkah Digital Abadi, dan catatan panggilan Kobra ke "Pak W" malam kebakaran.
 narrator [!wibisono_disidik]: Di mejamu, berkas Waringin yang tipis. Kamu menyesal tidak menyidiknya lebih serius dulu.
+narrator [?seno_konsultan]: Di atasnya kamu letakkan kartu nama Seno yang baru: "Konsultan Perizinan". Nomor telepon kantornya sama dengan nomor kantor Wibisono, selisih satu angka.
+narrator [?seno_diproses_lagi]: Di atasnya kamu letakkan laporan forensik ponsel Seno. Nomor "BW" di dalamnya milik sebuah perusahaan kurir di ibu kota. Wibisono membacanya dari seberang meja, terbalik, sampai selesai. Anehnya, ia kelihatan lega.
 wibisono: Para penghadap datang membawa KTP. Saya mencocokkan foto. Kalau ternyata KTP-nya palsu, saya juga korban.
 you: Enam-enamnya tidak Saudara curigai?
 wibisono: Pak Kasi, kalau saya mencurigai setiap orang yang duduk di depan saya, tidak akan pernah ada orang yang bisa menikah, mewariskan, atau membeli rumah. Seluruh negeri ini berdiri di atas orang yang memilih percaya pada selembar kertas. Saya hanya menjaga kertasnya.
@@ -188,6 +190,7 @@ wibisono: Dan dengarkan. Ada brankas kedua di rumah saya. Isinya nama pemesan, t
 you: Siapa yang sudah lebih dulu sampai ke brankas itu kalau kita menunggu besok?
 wibisono: Justru itu pertanyaannya, Pak Kasi. Anda punya malam ini. Mereka punya kuncinya.
 narrator: Monitor jantungnya tetap berbunyi teratur. Dokter jaga, ketika kamu tanya, mengangkat bahu: "Tekanan darahnya lebih baik dari saya."
+andi [?wibisono_tersangka]: Surat penetapan tersangkanya sampai kemarin siang, Pak. Sesaknya mulai kemarin sore.
 ? Orang sakit, atau orang yang pandai berakting? Apa keputusanmu atas permintaan Wibisono?
 * [10 i+2 +wibisono_tetap_ditahan] Minta pemeriksaan dokter pemerintah yang independen, dan biarkan penyidik menggeledah brankasnya dengan izin pengadilan.
 > Dokter independen menyatakan Wibisono layak ditahan dengan kontrol rutin. Penggeledahan brankas kedua menemukan... brankas kosong, dengan bekas debu persegi di dasarnya. Seseorang sudah lebih dulu datang.
@@ -231,6 +234,7 @@ narrator [?tanah_disidik]: Putusan dibacakan pada hari Jumat. Akta jual beli din
 narrator [!tanah_disidik]: Perkara pemalsuan berjalan tersendat karena bukti yang tipis. Warga menunggu di luar ruang sidang tanpa banyak harapan.
 lamri: Pak Jaksa, patok merahnya masih di sana. Kapan dicabut?
 andi: Putusan pidana sudah ada. Tapi sertifikat HGB itu masih tercatat di Kantor Pertanahan sampai ada pembatalan.
+lamri [?tanah_pidana]: Bapak pernah bilang pemalsuan itu urusan negara. Saya pulang, saya bilang sama istri, kita tunggu negaranya. (tertawa, giginya tinggal sedikit) Datang juga.
 ? Bagaimana memastikan hak warga pulih?
 * [10 i+2 l+2 +pasir_putih_pulih] Mintakan akta dan sertifikat palsunya dinyatakan tidak berlaku, lalu dampingi pembatalannya di Kantor Pertanahan.
 > Tiga bulan kemudian, petugas Kantor Pertanahan mencabut patok merah di depan rumah Pak Lamri. Ia memakai kopiah terbaiknya dan menangis tanpa malu.
@@ -276,6 +280,7 @@ rusdi: Saya cuma ingin dua tahun yang tenang, {nama}. Ternyata satu tanda tangan
 rusdi: Jangan menyesal karena saya. Saya yang memilih menandatangani. Untuk pertama kalinya dalam sepuluh tahun, saya merasa seperti jaksa lagi.
 you: Siapa yang menelepon Bapak, waktu itu?
 rusdi: Waktu yang mana? Mereka menelepon setiap hari selama dua tahun. Hari itu saya cuma lupa mengangkatnya.
+rusdi [?berkas_ditahan]: Soal berkas yang kamu tahan itu, saya yang menjawab surat Kejati. Saya tulis kamu sedang sakit gigi.
 narrator: Di papan gabus kantormu, semua benang mulai bertemu di satu titik: Pelabuhan Sela Jaya. Solar Darsa untuk truk smelter. Tanah Pasir Putih untuk jetty smelter. Sertifikat Wibisono. Dan Bupati Hartawan Lubis yang meresmikan semuanya.
 narrator: Amplop merpati ketiga datang bersama koran pagi.
 merpati: "Yang ramah sudah membaca semua berkasmu. Kursi Kajari bukan tempat yang aman untuk menyimpan rahasia."
@@ -376,6 +381,8 @@ wulan: (lama) Suami saya juga bilang begitu. "Orang kejaksaannya ramah, Lan. Aku
 @note Penggeledahan rumah dinas Bupati menemukan uang tunai di peti-peti mesin kapal dan ponsel dengan panggilan ke kontak "BW". Pengacara Bupati datang dengan pesan yang tidak terduga.
 narrator [?b_reza_bocor]: Kali ini tidak ada yang bocor. Truk boks ajudan Bupati masih terparkir di tempat yang salah ketika timmu datang pukul lima pagi.
 narrator [!b_reza_bocor]: Kali ini kamu memberi tahu tanggalnya hanya kepada penyidik yang berangkat. Timmu datang pukul lima pagi, sebelum truk boks siapa pun tiba.
+narrator [?kebocoran_dilaporkan]: Pemeriksaan internalnya masih berjalan. Kemarin giliranmu, tiga jam, termasuk soal cicilan motor. Kamu yang memintanya sendiri, jadi tidak ada orang yang bisa kamu marahi.
+narrator [?andi_dituduh]: Andi datang juga, memakai kemeja biasa, tanpa kartu identitas. Ia berdiri di luar garis pembatas sampai kamu mengembalikan kartunya. Kalian tidak membicarakannya.
 narrator: Gudang di belakang rumah dinas berisi peti-peti kayu bertuliskan "MESIN TEMPEL 40 PK". Peti pertama dibuka. Bukan mesin. Uang tunai, diikat karet, ditumpuk seperti batu bata.
 andi: Dua puluh tujuh miliar, Pak. Dan ini masih empat peti.
 bupati: Itu titipan partai! Itu dana kampanye! Saya tidak tahu apa-apa soal peti-peti itu!
@@ -425,7 +432,7 @@ andi: Kontraktornya menggugat, Pemkabnya langsung mau damai, Pak. Belum pernah s
 narrator: Karangan bunga itu berdiri di depan pagar rumah dinas ketika kamu pulang. Bunga krisan putih, pita hitam. "TURUT BERDUKA CITA ATAS WAFATNYA JAKSA {nama}."
 narrator: Paginya, sopir kantor melapor dengan wajah pucat: baut rem mobil dinasmu longgar. "Bukan aus, Pak. Dilonggarkan."
 dimas: (telepon) Kamu di mana? Saya lihat foto karangan bunga itu di grup. Siapa yang mengirim? Kamu sudah lapor? Jangan bilang "nanti".
-dimas: Alya sudah lahir, omong-omong. Anak perempuan. Ada lubang kecil di jantungnya, kata dokter. Bisa ditutup kalau dia sudah lebih besar. Saya cuma... ingin kamu hidup cukup lama untuk melihat dia tumbuh. Kamu om-nya, suka atau tidak.
+dimas: Alya sudah bisa jalan, omong-omong. Anak saya. Lima langkah, terus duduk, napasnya habis. Ada lubang kecil di jantungnya, kata dokter. Bisa ditutup kalau dia sudah lebih besar. Saya cuma... ingin kamu hidup cukup lama untuk melihat dia tumbuh. Kamu om-nya, suka atau tidak.
 ? Bagaimana kamu menanggapi ancaman itu?
 * [10 i+1 l+2 t-10 +lindungan_jaksa] Laporkan secara resmi, minta pengamanan, dan biarkan penyidik memeriksa mobil serta karangan bunganya.
 > Dua petugas pengamanan dikirim dari Kejati. Toko bunga yang mengirim karangan itu ternyata menerima pesanan dari nomor yang dipakai hanya sekali. Nomornya dibeli di kawasan industri Sela.
@@ -433,7 +440,7 @@ dimas: Alya sudah lahir, omong-omong. Anak perempuan. Ada lubang kecil di jantun
 < you: Saya sudah lapor, Dim. Barusan. Suara saya sampai jelek waktu mengeja nama sendiri.
 < dimas: Bagus. Lanjutkan begitu. Jelek tidak apa-apa.
 * [4 t+5] Abaikan. Ancaman adalah bagian dari pekerjaan, dan menanggapinya hanya akan membuat tim panik di minggu terpenting.
-> Kamu memperbaiki rem dengan uang sendiri dan membuang karangan bunga itu. Malam berikutnya, motor yang sama lewat dua kali di depan rumah dinas.
+> Kamu memperbaiki rem dengan uang sendiri dan membuang karangan bunga itu. Malam berikutnya, motor yang sama lewat di depan rumah dinas, berputar di ujung jalan, lalu lewat lagi.
 ! Mengabaikan ancaman nyata membahayakan diri dan keluarga. Pelaporan resmi juga mencatat pola intimidasi sebagai bukti.
 < dimas: Kamu tahu bedanya berani dan malas lapor? Saya juga tidak. Dari sini kelihatannya sama saja.
 * [2 i-1 t+10] Balas dengan konferensi pers. Sebut nama Baskara Wiratama sebagai dalangnya, supaya ia tidak berani melangkah lebih jauh.
@@ -475,6 +482,8 @@ narrator: Di halaman Polres, kamu duduk di balik setir sampai tanganmu bisa dipa
 @focus Bukti yang ditawarkan pihak berkepentingan: menerima bukti, menolak kesepakatan.
 @note Menjelang sidang Bupati, kubu Baskara Wiratama menawarkan dokumen yang memperkuat dakwaan terhadap Bupati, dengan satu permintaan tersirat: jangan menyentuh Wiratama.
 narrator: Ruang tunggu jaksa di Pengadilan Tipikor berbau kopi sachet. Hadi Prasetyo masuk tanpa mengetuk, membawa map biru dan ponsel yang sudah tersambung.
+narrator [?lindungan_jaksa]: Dua petugas pengamananmu memeriksa tasnya dulu di pintu. Hadi memuji ketelitian mereka, dan sungguh-sungguh.
+hadi [?selamat_dari_buntut]: (menarik kursi) Saya dengar Anda sekarang selalu belok kiri di Jalan Pelabuhan. Bijaksana.
 hadi: Ada yang ingin bicara langsung dengan Anda. Hanya dua menit.
 baskara: Pak {nama}. Akhirnya. Saya mengagumi kerja Anda di Tanjung Sela. Hartawan Lubis adalah kanker. Ia memeras semua investor, termasuk kami.
 baskara: Di map itu ada semua yang Anda butuhkan untuk menghukumnya: rekaman, transfer, notulen. Saya serahkan tanpa syarat. Saya hanya berharap Anda tidak membuang waktu mengejar hantu, seperti inisial di ponsel orang.
@@ -517,13 +526,16 @@ narrator [?bupati_tersangka]: Bupati Hartawan Lubis divonis sembilan tahun. Derm
 narrator [?pasir_putih_pulih]: Di Pasir Putih, anak-anak bermain bola di atas tanah yang dulu dipatok merah.
 narrator [?snp_dpa]: Sungai Sela berwarna cokelat biasa lagi. Kolam pengendapan baru dijaga pemantau independen. Sarmin divonis atas pembunuhan Fajar. Nama Edmund Kael masih di daftar pencarian.
 narrator [?snp_dituntut]: Persidangan korporasi PT Sela Nikel Perkasa masih berjalan. Sarmin divonis atas pembunuhan Fajar. Nama Edmund Kael masih di daftar pencarian.
+narrator [?reza_diproses]: Reza menunggu sidangnya. Minggu lalu istrinya mengantar satu kotak durian ke kantor, dari Reza, lengkap dengan surat pengantar supaya gampang dicatat.
+narrator [?reza_dimutasi]: Reza mengirim kartu pos dari tempat tugasnya yang baru. Gambarnya pantai. Tulisannya: "Di sini juga semua orang tahu semua orang, Pak."
 wulan [?kael_dpo]: Nama Fajar dibersihkan, Pak. Di nisannya sekarang tertulis "Insinyur. Pelapor. Suami." Bukan "bunuh diri".
 andi: Pak Kajari Bukit Kemuning. Selamat. Kami siapkan tumpeng perpisahan. Bukan dari pengusaha, Pak, patungan staf.
+andi [?andi_dituduh]: Kartu identitas saya yang dulu itu tidak saya buang. Saya simpan di dompet. Kalau nanti ada yang menunjuk anak buah saya, saya mau pegang kartu itu dulu sebentar.
 narrator: Di meja Kajari ada tumpukan berita acara serah terima: daftar perkara, barang bukti, tunggakan eksekusi, dan satu lemari besi berisi berkas Wiratama yang belum boleh dibuka siapa pun selain penyidiknya. Kajari baru, Pak Sitompul, membaca daftar itu sambil mengernyit. Ia datang dari Kejari di pegunungan dan belum pernah melihat laut sedekat ini.
 narrator: Andi berbisik di sampingmu: "Pak, berkas Wiratama itu... kalau Kajari baru tidak paham, bisa tidur lima tahun di lemari. Bapak bawa salinannya saja. Siapa yang tahu?"
 ? Bagaimana kamu menyerahkan jabatan dan perkara?
 * [10 i+2 l+2 +serah_terima_rapi] Serahkan semua dengan berita acara, lengkap dengan memo risiko dan tenggat untuk Kajari baru. Tolak usul Andi dengan halus.
-> Pak Sitompul membaca memo itu dua kali, lalu menyalami Andi. "Kalau begitu kamu yang jaga lemari ini. Kamu yang paling tahu isinya." Andi berdiri lebih tegak daripada biasanya.
+> Pak Sitompul membaca memo itu, membuka kacamatanya, membacanya lagi, lalu menyalami Andi. "Kalau begitu kamu yang jaga lemari ini. Kamu yang paling tahu isinya." Andi berdiri lebih tegak daripada biasanya.
 ! Serah terima jabatan dituangkan dalam berita acara yang memuat perkara, barang bukti, dan tanggung jawab yang beralih. Berkas perkara bersifat rahasia dan hanya boleh dikuasai pejabat yang berwenang; pejabat lama menjamin kesinambungan lewat catatan resmi, bukan lewat salinan pribadi.
 < you: Kalau saya membawanya pulang, Pak Andi, berkas itu berubah menjadi milik saya. Selama ada di lemari ini, ia tetap milik negara. Yang saya bawa cukup ingatan saya.
 * [5] Serahkan semuanya sesuai daftar, tanpa catatan tambahan. Kajari baru berhak menilai perkara tanpa prasangka darimu.
@@ -544,66 +556,175 @@ narrator: Dari buritan kapal, Tanjung Sela mengecil sampai tinggal cerobongnya. 
 
 @@ENDING wakaf_solar | Wakaf Haji Darsa | early
 Kamu menerima sumbangan pembangunan musala dari tersangka penyelewengan solar. Prasasti bertuliskan namanya kini berdiri di kantor kejaksaan.
-epi narrator: Perkara Darsa dilimpahkan ke jaksa lain. Kamu diperiksa Bidang Pengawasan dan dibebastugaskan dari jabatan struktural.
-epi iyah: Musala kantor jaksa bagus sekali sekarang. Perahu suami saya masih kering di pantai.
-epi merpati: "Niat baik yang dibayar tersangka tetaplah utang. Dan utang selalu ditagih."
+@place Musala Kejari Tanjung Sela
+@time Tujuh bulan kemudian
+epi narrator: Atapnya tidak bocor lagi. Lantainya keramik dingin, pengeras suaranya baru, dan di sebelah pintu ada batu marmer dengan namanya dipahat tinta emas. Tukangnya menambahkan ukiran kubah tanpa diminta.
+epi narrator: Pagi itu ada tiga orang Bidang Pengawasan yang salat di saf paling belakang. Mereka memotret marmer itu sebelum memakai sepatu.
+epi you: Kuitansinya lengkap. Saya mencatatnya sebagai sumbangan rumah ibadah.
+epi narrator: "Kami percaya, Pak," kata yang paling tua. "Tersangkanya juga mencatatnya. Di nota pembelaan, halaman empat: 'Kejaksaan sendiri mengakui klien kami dermawan.'"
+@place Koperasi Nelayan · Tanjung Sela
+@time Sore itu
+epi iyah: Bagus musalanya, Pak Kasi. Saya sudah salat di sana sekali. Dingin. (menepuk lambung perahu di sebelahnya, yang catnya mulai mengelupas) Saya mendoakan solar.
+epi you: Perkaranya jalan terus, Mak. Hanya bukan saya lagi jaksanya.
+epi iyah: Iya. Orang bilang begitu juga di sini. "Bukan saya lagi." (memungut keranjang kosongnya) Suami saya masih yang itu.
+epi andi: Marmernya mau dicopot, Pak. Tukangnya bilang tidak bisa. Kalau batunya dilepas, temboknya ikut.
+epi narrator: Surat bebas tugasmu datang hari Jumat, tepat waktu azan. Kamu menunggu sampai selesai sebelum membukanya.
+epi merpati: "Ia membelimu dengan genting. Aku sudah menghitungnya: sebelas juta empat ratus ribu, termasuk ongkos tukang."
 
 @@ENDING sungai_dibeli | Sungai yang Dibeli | early
 Kamu menukar kematian Fajar Nugroho dengan kolam pengendapan limbah. Sungai Sela bersih, berkasnya juga.
-epi wulan: Nisan suami saya masih bertuliskan "bunuh diri". Setiap ziarah, saya menghapusnya dengan tangan.
-epi narrator: Dua tahun kemudian, perjanjianmu diperiksa ulang. Kamu diberhentikan dari jabatan karena melampaui kewenangan.
-epi kael: Terima kasih atas pengertian Anda, Pak Jaksa. Sungai memang lebih mudah dibersihkan daripada nama.
+@place TPU Kampung Teluk Batu
+@time Dua tahun kemudian
+epi narrator: Wulan membawa sikat gigi, sabun colek, dan air satu botol. Kamu melihatnya dari jauh dan mengira ia sedang membersihkan lumut.
+epi narrator: Setelah dekat, baru kelihatan. Di bawah nama Fajar Nugroho, tukang nisan memahat sebab kematian seperti yang tertulis di surat keterangan. Dua kata. Wulan menyikat keduanya, huruf demi huruf, dan hurufnya tetap di sana.
+epi wulan: Santunannya cukup untuk mengganti nisan ini tiga puluh kali, Pak. Saya sudah menanyakan. Tukangnya mau, asal suratnya diganti dulu.
+epi you: Sungainya sudah jernih, Bu. Saya lewat jembatan tadi. Ada anak-anak mandi.
+epi wulan: Saya tahu. Dia pasti senang. (membilas batu itu) Dia pasti bertanya juga, siapa yang mendorong saya. Bapak mau menjawabnya, atau saya lagi?
+@place Kejari Tanjung Sela · Ruang Pemeriksaan
+@time Bulan yang sama
+epi narrator: Pemeriksa dari Jakarta meletakkan perjanjian itu di depanmu. Ada satu klausul yang ditandai kuning: semua penuntutan terkait insiden, termasuk yang belum ditemukan. Tidak ada undang-undang yang memberimu hak menjual kalimat itu.
+epi kael: (surel, melalui kuasa hukum) Klien kami menyampaikan simpati kepada Bapak dan menyatakan tidak keberatan memberi keterangan yang menguntungkan Bapak. Ia mengingat Bapak sebagai orang yang masuk akal.
+epi narrator: Kamu diberhentikan dari jabatan. Pemeriksa itu mengumpulkan kertasnya, lalu bertanya, di luar berita acara, apakah benar sungainya bisa diminum sekarang.
+epi you: Bisa. Saya belum pernah mencobanya.
 
 @@ENDING tahanan_lepas | Tahanan yang Lepas | early
 Kamu membawa Wibisono keluar tahanan tanpa prosedur. Ia menghilang lewat pintu belakang rumahnya dan tidak pernah kembali ke selnya.
-epi narrator: Kamu diberhentikan sementara dan diperiksa atas kelalaian yang menyebabkan tahanan melarikan diri.
-epi andi: Brankas itu tidak pernah ada, Pak. Atau sudah kosong sejak awal. Dia hanya butuh pintu.
-epi wibisono: (kartu pos dari tempat tak dikenal) "Terima kasih atas kepercayaan Anda. Salam untuk kota kecil kita."
+@place Kejari Tanjung Sela · Ruang Kerja
+@time Pagi berikutnya · 06.10
+epi narrator: Brankas itu ada. Tim menemukannya di balik lemari pakaian, terbuka, berisi satu pak kartu remi dan debu berbentuk persegi panjang.
+epi andi: Pintu belakangnya tidak dikunci dari dalam, Pak. Dikunci dari luar. Ada yang membukakan. (meletakkan kantong bukti kecil berisi gembok) Dia tidak butuh isi brankas. Dia butuh pintu, dan orang yang cukup berpangkat untuk membawanya ke sana tanpa surat.
+epi you: Dua menit, Andi. Saya beri dia dua menit.
+epi andi: Pengawalnya menunggu di rumah sakit semalaman. Mereka kira dia dirontgen.
+@place RSUD Tanjung Sela · Ruang Perawatan Tahanan
+@time Siang itu
+epi narrator: Monitor jantungnya masih menyala. Penjepitnya dipasangkan di jari sebuah sarung tangan karet yang ditiup, dan garisnya datar sejak pukul sembilan malam. Tidak ada yang memeriksa, karena kamu yang membawanya.
+epi rusdi: Yang akan ditulis nanti bukan "tertipu", {nama}. Yang akan ditulis "bersama-sama membantu". Saya tahu kamu tidak begitu. Saya tahu, dan saya tidak punya kertas yang bisa membuktikannya.
+@place Kejari Tanjung Sela · Ruang Kerja
+@time Enam bulan kemudian
+@wear you-2-sipil
+epi narrator: Kartu pos itu bergambar pantai yang bisa berada di negara mana saja. Prangkonya sobek separuh. Tulisannya rapi, tulisan orang yang seumur hidup membuat akta.
+epi wibisono: "Pak Kasi yang baik. Saya sudah sembuh. Dokternya benar, tekanan darah saya bagus sekali. Terima kasih sudah percaya. Di profesi saya, itu barang paling mahal."
 
 @@ENDING karangan_bunga | Karangan Bunga | early
 Kamu berhenti di jalan pelabuhan yang sepi untuk menghadapi orang-orang yang membuntutimu. Karangan bunga itu ternyata dikirim lebih dulu.
-epi narrator: Kamu ditemukan nelayan subuh-subuh, hidup, dengan luka yang membuatmu tidak bisa kembali bekerja selama dua tahun.
-epi dimas: Alya masih menunggu om-nya datang ke ulang tahunnya. Dari kursi roda pun boleh.
-epi endah: Perkara-perkaramu saya ambil alih. Saya janji, tidak satu pun yang hilang.
+@place RSUD Tanjung Sela · Ruang Perawatan
+@time Dua minggu kemudian
+epi narrator: Nelayan yang menemukanmu mengira perahu karet bocor. Ia membawa dua orang lagi untuk mengangkatmu, dan tidak seorang pun mau menyebut nama mereka kepada polisi.
+epi narrator: Di rumah sakit, karangan bunga berdatangan. Kamu meminta perawat membaca pitanya satu per satu dan melihat stempel tokonya. Yang kelima memakai pita yang sama dengan yang dulu. Hanya tanggalnya yang sudah diganti.
+epi dimas: (duduk di tepi ranjang) Alya sudah bisa bilang "Om". Semalam saya tunjukkan fotomu, yang lama, yang kamu masih berdiri. Dia pegang layarnya, terus dia cari kamu di belakang ponsel saya.
+epi you: Berapa lama kata dokternya?
+epi dimas: Dua tahun. Kalau rajin. (memandang ke luar jendela) Kamu tidak pernah rajin.
+epi ibu: Bunganya bagus-bagus, tapi baunya kuburan semua. (membuka jendela lebar-lebar) Pitanya Ibu kumpulkan. Nanti jadi taplak.
+@place Kejati Nusa Karya · Ruang Kerja
+@time Malam itu
+epi endah: (telepon) Berkas pelabuhan sudah saya tarik ke sini. Sungai, tanah, semuanya. Saya yang akan menandatanganinya sekarang. Kamu cukup belajar berjalan.
+epi you: Mereka menunggu saya berhenti, Bu. Mereka tahu saya akan berhenti.
+epi endah: Semua orang yang pernah membaca laporanmu juga tahu. (hening, lalu bunyi pulpen ditutup) Itu salah satu hal yang saya suka darimu. Saya menyesal mereka juga membacanya.
 
 @@ENDING mobil_pendopo | Mobil dari Pendopo | early
 Kamu menerima hibah dan amplop "operasional pengawalan" di minggu pertamamu sebagai Kajari. Setahun kemudian, amplop itu punya nomor perkara.
-epi narrator: Bupati terpilih membuka buku kas pendopo. Nama Kejari Bukit Kemuning tercatat di sana, dengan tanggal dan jumlah. Kamu dicopot dari jabatan dan diperiksa sebagai tersangka penerima gratifikasi.
-epi ningsih: Saya mencatatnya di buku batik saya, Pak, hari itu juga. Saya cuma tidak menyangka akan diminta membacakannya di persidangan.
-epi merpati: "Kursi Kajari pertamamu kamu jual murah. Kursi berikutnya tidak akan pernah ditawarkan."
+@place Pengadilan Negeri Bukit Kemuning · Ruang Sidang
+@time Tahun berikutnya
+@wear you-2-sipil
+epi narrator: Bupati yang baru membuka buku kas pendopo di minggu ketiga. Halaman April hanya berisi tujuh baris. Baris keempat menyebut kantormu, tanggalnya, dan angka dua dengan delapan nol di belakangnya.
+epi narrator: Kamu mengenal ruang sidang ini. Kamu pernah menuntut tiga orang di sini, dari meja sebelah kanan. Kursi yang sekarang lebih rendah dari yang kamu kira.
+epi hakim: Saudara saksi, buku apa yang Saudara pegang itu?
+epi ningsih: Buku catatan pribadi, Yang Mulia. Sampulnya batik, supaya disangka buku resep. (membuka halaman yang sudah ditandai) "Pukul sepuluh lewat lima. Pak Kajari menerima amplop. Beliau minta dibuatkan tanda terima. Saya bertanya berapa rangkap."
+epi hakim: Lalu apa jawab terdakwa?
+epi ningsih: Beliau tidak menjawab, Yang Mulia. Beliau melihat ke luar jendela. Itu juga saya tulis.
+epi you: Bu Ningsih. Kenapa Ibu tidak bilang apa-apa waktu itu?
+epi ningsih: Saya sudah bilang, Pak. Bapak kira itu pertanyaan soal rangkap.
+@place Kejari Bukit Kemuning · Halaman
+@time Sore itu
+epi narrator: Tiga mobil dobel kabin itu masih terparkir di bawah pohon mahoni, dengan segel di kaca depannya. Bannya sudah kempis. Seekor ayam bertelur di salah satu bak, dan tidak ada yang tahu telurnya barang bukti atau bukan.
+epi merpati: "Kursi pertamamu sebagai pimpinan, dan kamu menjualnya di minggu pertama. Pembelinya bahkan tidak menawar."
 
 @@ENDING calon_dijebak | Calon yang Dijebak | early
 Kamu merekomendasikan pembatalan calon berdasarkan tangkapan layar. Pesannya menyebut Nomor 2; uangnya dari Nomor 1.
-epi narrator: Data transaksi yang terlambat tiba membuktikan Rangga Kusuma dijebak. Pembatalannya tidak bisa diulang, dan bupati terpilih tidak bisa dibatalkan oleh penyesalan seorang Kajari.
-epi rangga: Saya kembali jadi camat, Pak. Di kecamatan paling jauh. Kata orang, itu hadiah dari Ibu.
-epi narrator: Di ibu kota, sebuah lembaga kajian menulis laporan internal: "Uji coba Kemuning: berhasil. Aparat lokal mengikuti narasi pesan."
+@place Kejari Bukit Kemuning · Ruang Kajari
+@time Malam itu
+epi narrator: Data KilatPay itu datang sebagai lampiran empat halaman. Yang menarik hanya satu baris. Tiga ribu seratus dua belas amplop digital untuk "memenangkan Nomor 2" dibayar dari rekening yang sama dengan sewa panggung Nomor 1.
+epi narrator: Kamu mengangkat telepon untuk menghubungi Bawaslu, KPU, siapa saja. Lalu kamu menghitung harinya dan meletakkannya lagi.
+@place Kantor Camat Hulu Rambai
+@time Seminggu sesudah pelantikan bupati
+epi rangga: Pak Kajari jauh-jauh ke sini? Jalannya putus dua kali, lho. (membersihkan kursi plastik dengan lengan bajunya) Duduk, Pak. Saya baru pindahan. Kecamatan ini tidak ada yang mau.
+epi you: Datanya sudah sampai, Pak Rangga. Bapak benar.
+epi rangga: Oh. (melipat tangannya di atas meja, membukanya, melipatnya lagi) Istri saya sempat bertanya apa betul saya mengirim uang itu. Istri saya, Pak. Sudah sebelas tahun menikah.
+epi you: Kalau Bapak mau menggugat, saya bersedia jadi saksi.
+epi rangga: Menggugat apa? Sudah dilantik. Ibu Wardah kemarin mengirim bunga ke sini. Ditulisnya "selamat bertugas". (memandang ke luar) Anak-anak SD di sini menyeberang sungai pakai ban. Saya urus itu dulu saja, Pak.
+@place Kantor Pusat Kajian Demokrasi Digital · Jakarta
+@time Hari yang sama
+epi aldo: (membaca dari layar, untuk sebelas orang yang tidak mengangkat muka) Uji coba Kemuning selesai. Pemilih bergeser tujuh persen, sesuai model. Ada satu temuan di luar model. (membalik halaman) Penegak hukumnya bergeser seratus persen.
 
 @@ENDING kajari_viral | Kajari Viral | early
 Kamu merampas laptop seorang saksi di gerbang bandara tanpa dasar hukum. Video empat puluh detik itu menjadi akhir kariermu.
-epi narrator: Laptop itu dikembalikan keesokan harinya karena disita tanpa prosedur. Isinya sudah terhapus dari jarak jauh. Kamu dinonaktifkan selama pemeriksaan bidang pengawasan, dan perkara pilkada dilanjutkan Kajari pengganti tanpa bukti kunci.
-epi hadi: Saya tidak perlu membela klien saya, Pak. Anda sudah melakukannya untuk saya.
-epi aldo: Saya hampir menyerahkan semuanya waktu itu. Lalu Bapak berteriak.
+@place Kejari Bukit Kemuning · Ruang Kajari
+@time Esok paginya
+epi narrator: Empat puluh detik. Kamu menontonnya sekali, tanpa suara. Tanpa suara pun kelihatan siapa yang menarik dan siapa yang ditarik.
+epi ningsih: Laptopnya harus kita kembalikan, Pak. Tidak ada penetapan, tidak ada berita acara. Pengacaranya sudah di depan. (meletakkannya di mejamu dengan dua tangan) Tadi malam masih menyala. Pukul satu, layarnya berkedip sendiri. Sekarang isinya cuma gambar pantai.
+epi hadi: Selamat pagi, Pak Kajari. Saya datang untuk satu tanda tangan. Saya membawa pulpen sendiri, supaya tidak ada yang dirampas. (menunggu kamu selesai) Terus terang saya sudah menyiapkan pembelaan dua puluh halaman untuk klien saya. Sekarang cukup satu video.
+@place Bandara Provinsi · Gerbang 4
+@time Dua hari kemudian
+epi aldo: (di antrean, ransel dipeluk) Waktu Bapak bilang soal orang yang umurnya tujuh puluh satu itu, tangan saya sudah di ritsleting. Bapak tahu? Sudah saya buka separuh.
+epi you: Kenapa tidak diteruskan?
+epi aldo: Bapak berteriak. (menyerahkan paspornya kepada petugas) Kalau orang berteriak, saya balik jadi analis.
+epi narrator: Di empat belas desa, pemungutan suara berlangsung pukul delapan pagi. Yang sudah terjadi pukul empat subuh tidak dicatat siapa pun. Surat nonaktifmu dikirim lewat pos biasa, dan karena jalannya macet musim panen, kamu menerimanya paling akhir di kantor itu.
 
 @@ENDING s2_akar_tunggang | Akar Tunggang | saga:s2 | I>=74 ?b_bw_baskara !baskara_deal #3:b_email_kael,b_reza_bocor,pasir_putih_pulih,kael_dpo,sarmin_mengaku,b_garda_sarmin
 Kamu menelusuri akar sampai ke tunggangnya: solar, sungai, tanah, dan bupati, semua bermuara pada satu inisial yang ternyata bukan notaris tua dari Waringin.
-epi narrator: Kamu memilih tetap di jalur kewilayahan: Bukit Kemuning, lalu kejari-kejari pesisir lainnya. Berkas Wiratama tidak pernah ditutup; ia menunggu di lemari besi Kejari Tanjung Sela dengan daftar inventaris dan nilai hash, dan setiap Kajari baru menandatangani serah terimanya.
-epi baskara: Akar yang terlalu dalam, Pak Kajari, akan menemukan batu. Tapi saya menghormati orang yang menggali.
-epi merpati: "Kamu menemukan BW yang benar. Sekarang tanyakan: mengapa setiap bupati yang jatuh membuat satu perusahaan berdiri lebih tinggi?"
+@place Kejari Tanjung Sela · Ruang Barang Bukti
+@time Empat tahun kemudian
+epi narrator: Serah terima Kajari Tanjung Sela punya satu acara yang tidak ada di kejari lain. Sebelum minum teh, pejabat lama membawa pejabat baru ke lemari besi di pojok, dan keduanya menandatangani daftar isinya.
+epi narrator: Kamu bukan Kajari di sini lagi. Kamu datang dari dua kabupaten jauhnya, setiap serah terima, dengan mobil sendiri. Tidak ada yang mengundang dan tidak ada yang berani bertanya.
+epi andi: Tiga ratus dua belas lembar, sebelas kantong, satu diska. Semuanya masih cocok, Pak. (menutup pintu lemari, mencobanya dua kali) Kajari barunya bertanya kenapa berkas yang tidak pernah disidangkan dijaga begini.
+epi you: Kamu jawab apa?
+epi andi: Saya bilang ini bukan berkas, Pak. Ini undangan. Tamunya saja yang belum datang.
+@place Pelabuhan Tanjung Sela
+@time Sore itu
+epi baskara: Bapak tidak mengejar jabatan. (berdiri di sampingmu di ujung dermaga, dengan sepatu yang tidak cocok untuk dermaga) Orang seperti itu membuat saya repot. Saya terbiasa bertanya: maunya apa?
+epi you: Saya mau Bapak menyebutkan nama orang yang jatuh dari menara pendingin itu.
+epi narrator: Baskara Wiratama memandang laut cukup lama untuk ukuran orang sibuk. Lalu ia berkata ia harus mengejar pesawat. Ia tidak menyebutkannya, dan kalian berdua tahu ia tidak lupa.
+epi merpati: "Inisial yang benar, akhirnya. Berhentilah menghitung bupati yang jatuh. Hitunglah siapa yang selalu lebih tinggi sesudahnya."
 
 @@ENDING s2_kemuning_jernih | Kemuning yang Jernih | saga:s2 | I>=68 ?pilkada_bersih ?darmi_dimaafkan !baskara_deal
 Kamu memimpin Bukit Kemuning melewati pilkada yang hendak dijadikan ladang uji coba, dan seorang nenek pulang tanpa dipidana karena sembilan kilo brondolan.
-epi narrator: Kamu memilih tetap di jalur kewilayahan. Dari Bukit Kemuning, SK membawamu ke kabupaten-kabupaten lain yang menggelar pilkada, dan setiap kali kamu menyusun tim Sentra Gakkumdu dengan cara yang sama: periksa dulu siapa sepupu siapa.
-epi darmi: Cucu saya mau jadi jaksa, Nak. Saya bilang jangan. Dia tanya kenapa. Saya bilang, jaksa itu kerjanya berat. Tapi dia tetap mau.
-epi merpati: "Kamu menutup satu uji coba. Mereka sudah menyiapkan seratus kabupaten lain. Tanyakan: siapa yang membayar lembaga kajian itu?"
+@place Balai Desa Lubuk Tua
+@time Lima tahun kemudian
+epi narrator: Pilkada berikutnya, dan kamu sudah menjaga yang ketiga di kabupaten yang ketiga. Bukit Kemuning mengundangmu kembali sebagai pemantau. Honornya nasi bungkus.
+epi teguh: Pukul empat pagi tadi saya keliling, Pak. Empat belas desa. (membuka kalender yang lipatannya sudah hampir putus) Saya ketuk pintu, orangnya marah-marah semua. Tidak ada yang dapat amplop. Bahagia sekali saya dimarahi.
+epi darmi: Nak Jaksa! (menunjukkan kelingkingnya yang ungu) Mbah mencoblos paling dulu. Kata cucu Mbah, yang dulu masuk video dua juta orang itu harus memberi contoh.
+epi you: Cucunya sekarang di mana, Mbah?
+epi darmi: Mau kuliah. Maunya jadi jaksa. Mbah bilang jangan, berat, digaji kecil, pindah-pindah. Dia tanya, terus kenapa Mbah menyimpan kartu nama Pak Jaksa di bawah bantal?
+@place Kantor Bawaslu Bukit Kemuning
+@time Malam itu
+epi narrator: Hitungan selesai menjelang tengah malam, tanpa selisih. Di tumpukan surat yang belum dibuka, ada satu amplop dengan lilin biru tua. Teguh menyerahkannya kepadamu tanpa bertanya, dengan dua jari, karena pinggirnya basah oleh hujan.
+epi merpati: "Satu kabupaten bersih, berkat seorang jaksa dan sebuah kalender. Mereka sudah memilih seratus kabupaten lain. Tidak apa-apa. Aku mulai mengerti kenapa orang menyimpan kartu namamu."
 
 @@ENDING s2_kajari_pesisir | Kajari Pesisir | saga:s2 | I>=58 !baskara_deal
 Kamu menjadi Kajari yang dikenal nelayan, korban mafia tanah, dan janda seorang insinyur. Kota pesisir itu lebih jujur sejak kamu datang.
-epi narrator: Kamu memimpin tiga kejari pesisir berturut-turut sampai pensiun. Ke mana pun SK membawamu, setiap tahun Pak Lamri mengirim ikan asin terbaik dengan surat: "Bukan suap, Pak. Ini dari tanah kami sendiri."
-epi wulan: Saya sekarang mengajar kimia di SMA. Murid-murid saya mengambil sampel Sungai Sela setiap bulan.
-epi narrator: Kadang, di televisi, kamu melihat Baskara Wiratama meresmikan pabrik di provinsi lain. Ia selalu tersenyum.
+@place Pesisir Pasir Putih
+@time Dua belas tahun kemudian
+epi narrator: Tiga kejari pesisir, tiga lemari besi, tiga pohon ketapang di halaman. Yang ketiga kamu tinggalkan pagi ini, dengan pangkat yang sama selama delapan tahun dan satu kardus ikan asin di jok belakang.
+epi lamri: Itu bukan suap! (berteriak dari tangga rumahnya, delapan puluh enam tahun, tanpa alas kaki) Itu dari tanah kami sendiri! Suratnya ada di dalam, dibaca dulu!
+epi you: Setiap tahun suratnya sama, Pak Lamri!
+epi lamri: Setiap tahun juga saya bilang ke anak saya, siapa tahu jaksanya ganti!
+epi wulan: (mengajar di tepi muara, dikelilingi anak SMA dengan botol sampel) Jangan dicelup, diturunkan pelan-pelan. Catat jamnya. Kalau tidak ada jamnya, itu cuma air dalam botol. (melihatmu, melambaikan spidol) Itu kata suami saya. Yang marah-marah soal tanggal juga suami saya.
+epi iyah: Solar kami sekarang dijatah di koperasi, Pak, pakai papan tulis. Namanya kelihatan semua. Yang malu ya malu sendiri.
+@place Kejari pesisir ketiga · Ruang Kerja
+@time Sore itu
+epi narrator: Televisi di ruang tunggu menyala tanpa penonton. Baskara Wiratama menggunting pita di provinsi lain. Kamu mengenali caranya memegang gunting: tidak pernah ia sendiri yang membawanya pulang.
+epi narrator: Di bawah surat Pak Lamri, di dasar kardus, ada bagan kepemilikan yang dulu kamu gambar sendiri. Kamu tidak pernah menyelesaikan kotak yang paling atas. Kamu melihat televisi, lalu melihat kotak itu, dan mencari pulpen.
 
 @@ENDING s2_kota_tenang | Kota yang Tenang | saga:s2
 Kamu menyelesaikan masa tugas di Tanjung Sela. Beberapa perkara tuntas, beberapa dikubur dengan rapi. Kota itu kembali tenang, dan ketenangan itu ada harganya.
-epi narrator [?baskara_deal]: Wiratama Group membangun gedung baru di Tanjung Sela. Kamu diundang ke peresmiannya dan duduk di barisan depan.
-epi narrator [!baskara_deal]: Pengganti Bupati Hartawan meresmikan proyek dermaga baru dengan investor yang sama.
-epi rusdi: Saya pensiun dengan tenang, {nama}. Kamu juga akan begitu. Itu yang menakutkan.
+@place Pelabuhan Tanjung Sela
+@time Tiga tahun kemudian
+epi narrator [?baskara_deal]: Gedung baru Wiratama Group diresmikan dengan sebelas pohon palem yang didatangkan dari luar pulau. Kursimu di barisan depan, dengan namamu dicetak di kertas tebal. Kamu tidak ingat pernah mengiyakan.
+epi baskara [?baskara_deal]: Pak {nama}. Saya selalu ingat kawan. (menyalamimu dengan dua tangan, supaya difoto) Bagaimana kabar berkas-berkas Anda? Sudah istirahat semua?
+epi narrator [!baskara_deal]: Pengganti Bupati Hartawan meresmikan dermaga dengan investor yang sama, di pancang yang sama, memakai pidato yang sama. Hanya nama di spanduknya yang lebih baru, dan orang bertepuk tangan di tempat yang sama.
+epi you: Yang di belakang itu siapa, Pak Rusdi? Yang tidak bertepuk tangan.
+epi rusdi: Janda insinyur itu. Dia datang ke semua peresmian. Tidak pernah berbuat apa-apa. Dia hanya berdiri di sana dan melihat orang satu per satu.
+epi narrator: Wulan memandang ke barisan depan, dari kiri ke kanan. Waktu sampai di kursimu, matanya berhenti sama lamanya dengan di kursi-kursi yang lain. Itu yang paling sulit kamu lupakan.
+@place Kejari Tanjung Sela · Halaman
+@time Sore itu
+epi rusdi: Saya pensiun bulan depan. Tidak ada satu pun perkara yang menggantung. Kota ini tenang, {nama}. Kamu juga nanti begitu. (mencari kunci mobilnya, lama, padahal sudah di tangannya) Enam tahun saya berusaha supaya tenang. Sekarang saya tidak bisa tidur kalau sepi.

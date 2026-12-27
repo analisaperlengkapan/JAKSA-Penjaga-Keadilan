@@ -4,7 +4,7 @@
 // =====================================================================
 
 @@CAST
-maya | Maya Anindita | MA | Kepala Seksi Penyidikan · Aspidsus Kejati Nusa Karya | Kasi Penyidikan | #a3b9e0 | bun glasses | Membaca laporan keuangan lebih cepat daripada membaca menu makan siang.
+maya | Maya Anindita | MA | Kepala Seksi Penyidikan · Bidang Tindak Pidana Khusus Kejati Nusa Karya | Kasi Penyidikan | #a3b9e0 | bun glasses | Membaca laporan keuangan lebih cepat daripada membaca menu makan siang.
 ferdinand | Ferdinand Sitorus | FS | Direktur Kredit · PT Bank Karya (Perseroda) | Direktur Bank | #a9a2c2 | suit short glasses | Menandatangani ribuan persetujuan kredit tanpa pernah melihat wajah debiturnya.
 rudy | Rudy Atmaja | RA | Komisaris Utama · Bank Karya | Komisaris Utama | #c4ab83 | suit short mustache | Adik kandung Gubernur, dan tidak ada yang berani lupa akan hal itu.
 gubernur | Surya Atmaja | SA | Gubernur Nusa Karya | Gubernur | #d6b673 | suit grey peci | Memenangkan dua pemilihan dengan satu slogan: "Nusa Karya Berdaulat".
@@ -54,8 +54,12 @@ narrator: Endah terlihat lebih tua. Rambutnya lebih banyak putih, dan agenda kec
 endah: Ibumu sehat?
 you: Sehat, Bu. Matanya mulai susah memasukkan benang.
 endah: (merapikan map yang sudah rapi) Sampaikan salam saya.
-sari: Pak Aspidsus! Saya minta pindah ke sini, ke Bidang Barang Bukti Kejati. Saya bilang ke Bu Kajati, kalau ada yang mau membakar gudang lagi, saya mau ada di sana.
+sari: Pak Aspidsus! Saya minta pindah ke sini, ke Bidang Pemulihan Aset Kejati. Saya bilang ke Bu Kajati, kalau ada yang mau membakar gudang lagi, saya mau ada di sana.
+sari [?berkas_utuh]: Berkas Wibisono yang Bapak kirim dari Tanjung Sela masih lengkap. Saya hitung sendiri, saya cocokkan hash-nya satu-satu. Enam halaman tanda terimanya saya laminating.
+sari [?berkas_ditahan]: Berkas Wibisono yang dulu diambil dari Bapak itu kurang sebelas lembar, Pak. Tidak ada tanda terimanya, jadi tidak ada yang bisa saya tanya sebelas lembar itu ke mana.
 maya: Saya sudah membaca semua berkas Tanjung Sela Bapak. Termasuk catatan kaki tentang "Tunas". Yang ini laporan BPK tentang Bank Karya. Siapkan kopi dulu, Pak.
+maya [?serah_terima_rapi]: Memo serah terima Bapak masih dipakai di sana. Andi menempelnya di dalam pintu lemari. Dia titip pesan, lemarinya masih terkunci.
+maya [?pkdd_dilaporkan]: Nota Bapak soal PKDD juga sudah saya beri nomor. Itu map paling tipis di lemari saya, dan paling sering dipinjam orang Jakarta. Kolom keperluannya selalu dikosongkan.
 endah: Enam ratus empat puluh miliar. Tiga ribu empat ratus debitur kredit mikro, nol cicilan. Bank menyebutnya "risiko usaha". Saya menyebutnya terlalu rapi untuk disebut risiko.
 you: Siapa yang melapor, Bu?
 endah: Tidak ada. Itulah yang membuat saya memanggilmu. Tiga ribu empat ratus orang punya utang, dan tidak satu pun yang mengeluh.
@@ -77,7 +81,7 @@ narrator: Belum sampai sebulan, telepon dari Waringin masuk tiga kali dalam seha
 ? Tiga Kejari di wilayahmu, Waringin, Tanjung Sela, dan Lembah Hijau, menangani laporan "kredit fiktif" Bank Karya sebagai perkara terpisah. Kajari Waringin bersikeras perkaranya hampir selesai: dua pegawai bank cabang siap dituntut.
 * [10 l+3 i+1] Gelar perkara bersama, lalu satukan penanganannya di Kejati karena modusnya satu. Pegawai cabang diperiksa sebagai bagian dari rantai.
 > Di gelar perkara, peta tiga Kejari ditumpuk menjadi satu. Pola yang sama muncul di ketiganya: pengajuan masuk pukul dua dini hari dan disetujui dalam empat menit. Pegawai cabang bukan otaknya. Mereka bahkan tidak bekerja pada jam itu.
-! Asisten Tindak Pidana Khusus membantu Kajati mengendalikan penanganan perkara pidana khusus di wilayahnya, termasuk menyupervisi dan, bila perlu, mengambil alih perkara Kejari yang lintas wilayah atau bernilai besar.
+! Asisten Tindak Pidana Khusus membantu Kajati mengendalikan penanganan perkara tindak pidana khusus di wilayahnya, termasuk menyupervisi dan, bila perlu, mengambil alih perkara Kejari yang lintas wilayah atau bernilai besar.
 < you: Saya tidak mau mengambil perkara Bapak. Saya mau meletakkannya di sebelah dua perkara lain, supaya kelihatan bentuknya.
 * [5 l+1] Biarkan setiap Kejari menyelesaikan perkaranya. Mereka lebih mengenal wilayahnya, dan Waringin sudah hampir ke penuntutan.
 > Tiga Kejari menuntut tiga pegawai cabang dalam tiga perkara kecil. Media menyebutnya "kasus tuntas". Orang yang menyetujui kredit pada pukul dua dini hari tidak pernah disebut.
@@ -98,6 +102,7 @@ narrator: Belum sampai sebulan, telepon dari Waringin masuk tiga kali dalam seha
 @focus Korban pencurian identitas dalam kejahatan perbankan dan perlindungan data pribadi.
 @note Sampling menunjukkan sebagian besar "debitur" tidak pernah mengajukan kredit. Daftar nama itu memuat orang-orang dari perkaramu yang lama.
 @puzzle Empat nama di daftar itu tidak saling kenal. Apa yang mereka miliki bersama?
+maya [?bank_diselidiki]: Dari tiga ratus orang yang kami datangi, dua ratus delapan puluh enam baru tahu hari itu bahwa mereka punya utang. Sisanya tidak membukakan pintu. (menyalakan proyektor) Ini semuanya.
 narrator: Maya memproyeksikan daftar debitur di dinding. Ribuan nama bergulir. Lalu ia berhenti dan memperbesar satu baris.
 maya: Sumirah. Pedagang sayur, Pasar Kembang, Waringin. Kredit dua ratus juta untuk "usaha agribisnis".
 you: Dia pernah memperkarakan timbangan yang kurang seratus gram. Sekarang dia berutang dua ratus juta?
@@ -226,6 +231,7 @@ maya: Pengadilan. Pidana. Yang paling tua lebih dari empat puluh tahun. Untuk ap
 narrator: Ferdinand melepas kacamatanya dan mengusap mata dengan punggung tangan. Kemeja putihnya kusut, berbeda dengan dua bulan lalu.
 ferdinand: Saya tidak pernah memilih Kilat Data. Komisaris Utama yang memilih. Pak Rudy datang ke rapat direksi dengan memo. Satu halaman. "Mitra penyalur sudah ditentukan. Jangan dipersulit."
 ferdinand: Saya tahu kredit itu kosong. Tapi kalau saya menolak, saya diganti. Direktur sebelum saya menolak, dan sekarang dia mengurus kebun sawit di kampungnya.
+ferdinand [?tunas_diblokir]: Sejak rekening Koperasi Tunas diblokir, telepon saya tidak ada yang mengangkat. Pak Rudy dulu menelepon saya setiap Lebaran.
 you: Berapa lama Bapak menimbangnya, sebelum menekan yang pertama?
 ferdinand: Satu malam. Yang pertama memang sampai satu malam, Pak. Yang kesembilan ratus, empat detik.
 maya: Rudy tidak menandatangani satu kredit pun. Di atas kertas, dia bersih.
@@ -258,6 +264,9 @@ mirah: Nak Jaksa! Sudah jadi orang penting, katanya. Tapi masih ke pasar. Itu ba
 mirah: Cucu saya mau kredit motor, ditolak karena nama Nenek masuk daftar hitam bank. Gara-gara utang yang Nenek tidak pernah buat.
 you: Mbah Kakung itu dulu pinjam ke bank juga, Bu?
 mirah: Mbah Kakung? Meneken surat cerai saja dia tidak bisa, Nak. Makanya kami awet.
+mirah [?debitur_ditekan]: Si Parto yang jual gorengan di depan itu pindah, Nak. Malu. Ada orang Kejaksaan menagih utang ke dia di depan pembelinya. Itu bukan kamu, kan?
+you [?debitur_ditekan]: Anak buah saya, Bu. Jadi saya.
+mirah [?ferdinand_jc]: Saya dapat surat dari orang bank. Tulisan tangan. Katanya dia sedang menulis ke tiga ribu empat ratus orang, dan saya nomor seratus dua belas. Dia minta maaf. Saya tidak kenal orangnya, jadi ya saya maafkan.
 narrator [?debitur_korban]: Kamu sudah mengirim surat kepada Bank Karya dan otoritas jasa keuangan dengan lampiran putusan. Tetapi surat dan kenyataan sering berjalan dengan kecepatan berbeda.
 ? Bagaimana kamu memastikan korban benar-benar pulih?
 * [10 i+2 l+2 +korban_dipulihkan] Pastikan putusan memerintahkan penghapusan kredit fiktifnya, lalu kawal pembersihan catatan setiap korban.
@@ -333,7 +342,7 @@ tiara: Mi instan, Pak. Dan orang yang mengajari kami cara mengucapkan terima kas
 narrator: Hujan mulai lagi. Seorang anak berlari melewatimu memakai spanduk Kasih Bunda sebagai jas hujan; huruf "K"-nya tepat di punggung.
 ? Sebelum kamu pergi, Tiara berbisik: sejak kemarin dua lelaki berompi oranye yayasan terus mengamati tendanya.
 * [10 i+1 l+1 ->3251] Catat ciri mereka, tinggalkan nomormu kepada Tiara, dan beri tahu polsek setempat.
-> Tiara menyimpan nomormu di bawah nama "Om Sayur", supaya tidak ada yang curiga. Di mobil, kamu menoleh ke belakang dua kali. Dua rompi oranye itu masih berdiri di tempat yang sama.
+> Tiara menyimpan nomormu di bawah nama "Om Sayur", supaya tidak ada yang curiga. Di mobil, kamu berkali-kali menoleh ke belakang. Dua rompi oranye itu masih berdiri di tempat yang sama.
 ! Saksi yang menyerahkan bukti penting perlu diperhatikan keselamatannya sejak awal, bukan setelah ada ancaman.
 < you: Simpan nomor ini. Kalau ada apa-apa, jangan menunggu yakin dulu.
 * [4] Tenangkan Tiara. Rompi oranye itu memang seragam relawan yayasan, dan prasangka bisa merusak kerja sama di posko.
@@ -349,6 +358,7 @@ narrator: Hujan mulai lagi. Seorang anak berlari melewatimu memakai spanduk Kasi
 @focus Menguji dokumen serah terima dengan data independen.
 @note Agus Salimin, Kalak BPBD Lembah Hijau, menandatangani tanda terima 1.200 tenda pada hari ke-4 bencana. Jalan ke Lembah Hijau saat itu terputus longsor selama sembilan hari.
 @puzzle Bagaimana 1.200 tenda tiba di lembah yang jalannya tertutup longsor?
+maya [!bencana_disidik]: Arsip yayasannya sudah jadi serpihan, Pak. Dua karung. Petugas kebersihannya memakainya untuk alas kandang ayam. Satu karung sudah saya minta baik-baik.
 narrator: Gudang Sungai Lima berbau karet dan kardus lembap. Penyidik membuka pintu gudang ketiga. Tumpukan tenda pleton masih terbungkus plastik, labelnya dicopot setengah.
 agus: Saya tanda tangan tanda terima di kantor provinsi, Pak. Mereka bilang truk sudah berangkat. Saya percaya. Waktu itu saya sedang menggali jenazah dengan tangan.
 maya: Tanda terima bertanggal hari keempat. Data GPS truk pengangkut yang kami minta dari perusahaan ekspedisi: hari keempat sampai ketiga belas, truk-truk itu tidak pernah keluar dari Bandar Karya. Jalan ke Lembah Hijau baru dibuka hari ketiga belas.
@@ -385,6 +395,7 @@ you: Rompi itu pernah Ibu pakai ke Lembah Hijau?
 melinda: Dua kali.
 you: Kena lumpur?
 melinda: (tersenyum) Ajudan saya sangat telaten, Pak.
+you [?gudang_disita]: Tendanya sudah berdiri sekarang, Bu. Stiker harga untuk outbound-nya masih menempel.
 gubernur: Pak Aspidsus. Saya hanya ingin menyampaikan, proses hukum silakan berjalan. Tapi jangan sampai menghambat pemulihan bencana. Investor sedang menilai stabilitas kita. Saya sudah bicara dengan Kajati, tentu.
 narrator: Ia menyebut "Kajati" seolah Endah adalah stafnya. Di dinding, foto Gubernur bersalaman dengan seorang lelaki berkemeja batik. Baskara Wiratama.
 you: Tujuh anak meninggal di posko itu, Pak Gubernur.
@@ -438,6 +449,7 @@ narrator: Sebelum tidur kamu menelepon Ibu, menanyakan apakah pintu dapur sudah 
 @note Massa dan sebagian anggota DPRD menuntut pidana mati bagi pelaku korupsi dana bencana. Rumusan korupsi dalam KUHP baru tidak memuat pidana mati, dan status ancaman pidana mati "keadaan tertentu" dalam UU Tipikor diperdebatkan. Penuntut umum hanya menuntut pidana yang jelas diancamkan undang-undang.
 @puzzle Apa tuntutan yang paling berat sekaligus sah?
 narrator: Di luar gedung pengadilan, spanduk-spanduk merah: "HUKUM MATI KORUPTOR BENCANA!" Di dalam, Direktur CV Tunas Logistik dan bendahara Yayasan Kasih Bunda duduk berdampingan, tanpa sekali pun saling memandang.
+narrator [?melinda_diperiksa]: Ny. Melinda sudah bersaksi pagi tadi, berbaju putih polos. Ia mengulang keterangannya tentang siapa yang memilihkan CV itu, kata demi kata, tetapi kali ini tanpa menyebut nama suaminya.
 narrator: Anggota DPRD menelepon. Tokoh agama menelepon. Grup percakapan keluarga mengirim video massa. Semua orang punya jawaban untuk pertanyaan yang belum kamu ajukan.
 maya: Pak, kerugian negara Rp112 miliar. Tujuh anak meninggal di posko. Publik ingin darah. Tapi pasal korupsi dalam KUHP baru tidak mencantumkan pidana mati, dan ancaman "keadaan tertentu" di UU Tipikor masih diperdebatkan setelah KUHP baru berlaku.
 narrator: Di antara tumpukan map ada sepucuk surat dengan huruf besar-besar, ditulis seorang bapak dari Lembah Hijau. Anaknya yang berumur dua tahun. Suratnya tidak meminta siapa pun dihukum mati. Ia bertanya apakah nama anaknya akan disebut di ruang sidang.
@@ -473,6 +485,8 @@ narrator: Kamu mencari provinsi itu di peta dindingnya. Titik-titik kecil di ten
 endah: Saya yang mengusulkan. Saya juga yang keberatan melepasmu. Dua-duanya saya tulis di surat yang sama. Di korps ini orang naik dengan pindah, {nama}. Yang tidak pernah pindah lama-lama mengira ruangannya adalah miliknya.
 you: Kenapa Sagara, Bu?
 endah: Karena di sana ada yang pernah menulis laporan yang bagus sekali, sembilan tahun lalu, lalu berhenti menulis. Saya ingin tahu sebabnya. Dan karena di sana kamu tidak mengenal siapa-siapa. Itu keadaan terbaikmu.
+endah [?endah_dipercaya]: Laporan panjangmu soal Meridian itu masih saya baca. Malam-malam. Kamu menulis "belum terbukti" sebelas kali. Saya hitung.
+endah [!endah_dipercaya]: Kamu tidak pernah menulis soal Meridian di laporanmu. Saya tahu ada yang kamu tahan. (menggeser cangkirnya) Bagus. Terus begitu, bahkan kepada saya.
 maya: Peta 214 akar itu bagaimana, Pak? Kalau Bapak pergi, siapa yang hafal garis-garisnya?
 narrator: Di mejamu, bagan Jaringan Tunas penuh catatan tangan yang hanya bisa kamu baca sendiri. Kamu baru sadar betapa berbahayanya itu.
 ? Aspidsus penggantimu tiba lusa. Bagaimana kamu menyerahkan perkara Tunas?
