@@ -50,6 +50,10 @@ garda | Sarmin | SA | Petugas Keamanan · PT Garda Sakti | Satpam Kontrak | #7f7
 narrator: Kapal penumpang merapat di bawah langit yang kelabu oleh asap cerobong. Di kejauhan, kawasan industri berkilau seperti kota kedua yang dibangun dari seng dan lampu.
 reza: Pak Kasi {nama}! Selamat datang di Tanjung Sela. Saya bawakan durian, yang terbaik di pulau ini. Mobil dinas sudah menunggu, rumah dinas sudah dibersihkan.
 narrator: Reza menyalamimu dengan dua tangan. Ia sudah tahu nama ibumu, kampung halamanmu, dan klub sepak bola yang kamu dukung. Kamu tidak ingat pernah menceritakannya kepada siapa pun di pulau ini.
+reza: Bu Sulastri sehat, Pak? Kabarnya jahitan beliau rapi sekali.
+you: Dari mana Bapak tahu ibu saya menjahit?
+reza: (tertawa) Di sini semua orang tahu semua orang, Pak Kasi. Nanti juga terbiasa.
+narrator: Ini orang kedua dalam setahun yang menanyakan jahitan ibumu tanpa pernah kamu beri tahu.
 narrator: Kalimat di surat merpati kedua lewat di kepalamu: "Jangan percaya yang paling ramah."
 rusdi: Selamat datang, Pak Kasi. Saya dua tahun lagi pensiun, dan saya ingin dua tahun yang tenang. Tolong bantu saya mewujudkannya.
 narrator: Di depan kantor Kejari, puluhan nelayan membentangkan spanduk: "SOLAR UNTUK NELAYAN, BUKAN UNTUK TAMBANG". Seorang perempuan berkerudung memegang jeriken kosong seperti memegang bayi.
@@ -59,12 +63,19 @@ dimas: (telepon) Bagaimana kota barumu? Di sini hujan terus. Oh, dan istri saya 
 * [10 i+2 l+2 +peta_perkara] Pelajari perkara dan pengaduan yang tertunda, temui perwakilan nelayan secara resmi, dan catat setiap "fasilitas" yang ditawarkan.
 > Kamu menolak rumah dinas yang "sudah dibersihkan" sampai inventarisnya dicatat resmi. Reza tertawa, "Pak Kasi teliti sekali," dan kamu mencatat bahwa ia tertawa sedikit terlalu cepat.
 ! Pejabat baru perlu memetakan perkara dan menjaga independensi sejak awal. Fasilitas di luar ketentuan dari pihak mana pun berpotensi menjadi konflik kepentingan.
+< you: Rumah dinasnya nanti saja, Pak Reza. Saya mau lihat lemari berkas dulu.
+< reza: Hari Minggu, Pak?
+< you: Lemarinya libur?
 * [5 l+1] Terima sambutan Reza dan ikuti jadwal perkenalannya. Ia orang lokal yang paling mengerti kota ini.
 > Reza mengantarmu ke rumah dinas, ke warung terenak, dan ke "tokoh-tokoh yang perlu dikenal". Pada hari ketiga, kamu sudah makan malam dengan dua pengusaha yang perkaranya ada di laci seksimu.
 ! Membangun hubungan kerja itu penting, tetapi pertemuan informal dengan pihak yang berkepentingan atas perkara harus dihindari.
+< reza: Nah, begitu. Kota ini gampang, Pak, asal Bapak makan bersama orang yang tepat.
 * [2 t+3] Turun menemui massa nelayan sendirian, dan janjikan solar tersedia minggu depan supaya mereka mau pulang.
 > Tepuk tangan. Lalu minggu depan datang, solar tetap habis, dan spanduk baru bertuliskan namamu.
 ! Jaksa tidak mengurus distribusi BBM dan tidak boleh menjanjikan hasil di luar kewenangannya. Pengaduan masyarakat dijawab dengan langkah hukum yang nyata.
+< you: Minggu depan solarnya ada. Saya jamin.
+< iyah: Jaksa yang sebelum Bapak juga bilang begitu. Beliau sekarang di mana, ya?
+narrator: Malam pertama di Tanjung Sela, listrik mati dua kali. Kamu makan durian Reza di teras sambil membaca berkas dengan senter ponsel. Duriannya memang yang terbaik. Itu yang membuatmu kesal.
 
 === 2102 | Buku Syahbandar
 @place Kantor Syahbandar · Pelabuhan Perikanan Tanjung Sela
@@ -79,16 +90,26 @@ narrator: Kamu membuka buku syahbandar. KM Harapan Sela 1 sampai 14. Tidak satu 
 supomo: Kapal nelayan kecil tidak selalu lapor syahbandar, Pak. Itu kebiasaan. Rekomendasi kami berdasarkan foto kapal dan surat koperasi.
 narrator: Andi menyusun empat belas foto kapal di meja. Kapal kayu biru dengan lambung bertambal. Di setiap foto, di buritan, ada noda karat berbentuk pulau kecil. Noda yang sama, empat belas kali.
 andi: Satu kapal, difoto dari empat belas sudut. Kadang dengan cat nama yang ditempel.
+you: Pak Supomo, kapal nomor sembilan dan nomor dua ini kapal yang berbeda?
+supomo: Tentu berbeda, Pak. Lihat, namanya lain.
+you: Burung yang bertengger di tiangnya sama.
+supomo: Burung di sini memang banyak, Pak Kasi.
 ? Apa yang kamu usulkan?
 * [10 i+2 +b_kapal_hantu +solar_disidik] Usulkan penyelidikan: cek fisik kapal bersama syahbandar, sita dokumen rekomendasinya, dan telusuri penyaluran solarnya.
 > Pemeriksaan lapangan menemukan satu kapal biru yang memang ada, terikat di dermaga Haji Darsa. Tiga belas lainnya hanya ada di atas kertas.
 ! Penyalahgunaan niaga BBM bersubsidi diancam pidana menurut UU Minyak dan Gas Bumi. Bila pejabat menerbitkan rekomendasi fiktif dan merugikan keuangan negara, perbuatan itu dapat menjadi korupsi.
+< you: Kita cek di air, Pak Andi, jangan di map. Empat belas kapal seharusnya sulit disembunyikan.
 * [4 +b_kapal_hantu] Panggil Supomo dan minta klarifikasi tertulis dalam seminggu. Pejabat berhak menjelaskan sebelum diselidiki.
 > Klarifikasi Supomo datang tepat waktu, rapi, dan dilampiri foto empat belas kapal baru yang entah dari mana.
 ! Meminta klarifikasi sebelum mengamankan dokumen memberi kesempatan pihak terkait menyiapkan versi baru.
+< andi: Seminggu itu cukup untuk mengecat satu kapal lagi, Pak.
 * [1 i-1] Serahkan ke inspektorat. Rekomendasi kapal adalah urusan administratif dinas, bukan urusan pidana.
 > Inspektorat berterima kasih atas laporanmu dan menjadwalkan audit enam bulan lagi.
 ! Pelanggaran administratif memang ranah pengawasan internal, tetapi indikasi pidana yang jelas perlu ditindaklanjuti penegak hukum.
+< andi: Inspektoratnya satu gedung dengan Pak Supomo, Pak Kasi. Satu kantin juga.
+andi: Ada satu orang yang meneken semua surat koperasinya. Setiap habis salat Magrib ia duduk di kantor sendirian. Kata orang, ia sedang menunggu.
+you: Menunggu siapa?
+andi: Itu yang tidak ada yang tahu, Pak. Mungkin Bapak.
 
 === 2103 | Utang Daeng Rusli
 @place Koperasi Nelayan Bahari Sela · Kampung Teluk Batu
@@ -101,24 +122,36 @@ rusli: Saya yang tanda tangan, Pak. Semua surat koperasi. Saya tahu kapal-kapal 
 rusli: Tiga tahun lalu anak saya masuk kuliah kedokteran. Haji Darsa pinjamkan uang. Tiga ratus empat puluh juta. Setiap bulan saya tanda tangan surat, utang saya "dipotong" sepuluh juta.
 iyah: Daeng ini yang dulu memperjuangkan koperasi. Sekarang dia yang membuat suami saya tidak bisa melaut.
 rusli: Saya punya buku catatan semua solar yang keluar. Jam, jumlah, plat truk. Saya simpan karena saya takut suatu hari saya yang ditumbalkan.
+you: Tanda tangan pertama itu, Daeng, Daeng baca dulu suratnya?
+rusli: Tidak. Katanya cuma formalitas.
+narrator: Kata itu lagi. Di Rengasgede dulu, bapakmu mengucapkannya dengan nada yang persis sama: seperti orang menyebut nama penyakit setelah divonis.
 narrator: Di luar, sebuah motor berhenti di depan koperasi. Lampunya tetap menyala. Tidak ada yang turun.
 ? Bagaimana kamu menyikapi Daeng Rusli?
 * [10 i+2 l+1 t+3 +b_utang_rusli +rusli_jc] Catat keterangannya sebagai saksi yang mungkin juga pelaku, amankan bukunya secara sah, dan ajukan perlindungan malam ini.
 > Buku catatan Rusli disita dengan berita acara malam itu juga. Petugas LPSK menghubunginya keesokan harinya. Motor di luar sudah pergi.
 ! Orang yang terlibat karena tekanan tetap bertanggung jawab, tetapi keterangannya penting untuk menjerat pelaku utama. Saksi yang terancam berhak atas perlindungan.
+< you: Malam ini Daeng jangan pulang sendirian. Ada orang dari LPSK yang akan menelepon. Selama ini Daeng menulis sendirian; mulai sekarang ada yang ikut membaca.
 * [5 +b_utang_rusli] Tetapkan Rusli tersangka sekarang. Ia sendiri mengaku menandatangani, dan pengakuan itu bisa ditarik besok.
 > Rusli ditahan. Bukunya disita. Tetapi ia berhenti bicara, dan Haji Darsa mengirim pengacara untuk "membantu" keluarganya.
 ! Penetapan tersangka harus mempertimbangkan peran dan kepentingan pembuktian. Menahan pelaku kecil lebih dulu bisa memutus jalan ke pelaku utama.
+< rusli: Anak saya semester enam, Pak. Tolong jangan dia tahu dari televisi.
 * [2 i-1] Jangan catat soal tanda tangannya. Biarkan ia membantu diam-diam sebagai informan, supaya tidak ketakutan.
 > Rusli setuju. Tetapi tanpa catatan resmi, keterangannya tidak bisa dipakai, dan ia tidak terlindungi.
 ! Keterangan yang tidak dicatat secara sah tidak bernilai pembuktian dan membuat saksi tanpa perlindungan.
+< you: Untuk sekarang, saya tidak menulis bagian tanda tangannya.
+< rusli: Terima kasih, Pak. Tapi kalau saya mati, siapa yang tahu saya pernah bicara?
+rusli: Truknya datang kalau bulan tidak ada. Di halaman paling belakang ada jadwalnya sampai akhir bulan. Mereka memang memakai kalender pasang surut, sama seperti kami.
 ? Buku catatan Rusli menyebut truk tangki keluar setiap malam ke Teluk Batu. Apa langkahmu?
 * [10 i+1 l+1 ->2151] Atur pengintaian malam bersama penyidik, supaya isi buku itu punya saksi mata dan foto.
 > Andi menyiapkan peta pesisir. Reza menawarkan diri ikut. Kamu bilang tim sudah cukup.
 ! Pengamatan lapangan oleh penyidik dapat menguatkan bukti dokumen. Membatasi jumlah orang yang tahu mencegah kebocoran.
+< iyah: Kalau lewat bakau, jangan pakai sepatu. Bunyinya sampai ke seberang.
 * [6] Pakai buku catatannya saja. Buku itu sudah memuat tanggal dan jumlah, dan pengintaian bisa membocorkan penyelidikan.
 > Buku itu rapi. Tetapi tanpa pengamatan, pengacara Darsa akan menyebutnya karangan orang yang berutang.
 ! Bukti dokumen dari saksi yang berkepentingan perlu dikuatkan bukti lain agar tidak mudah dibantah.
+< andi: Buku ini ditulis orang yang punya utang, Pak. Lawan kita pasti memulai dari situ.
+narrator: Mak Iyah mengantarmu sampai ke mobil. Jeriken kosongnya dibawa pulang lagi.
+iyah: Kalau nanti Pak Jaksa berhenti di tengah jalan, tolong bilang. Supaya kami tahu kapan harus mulai berharap ke orang lain.
 
 === 2151 | Tongkang di Teluk Batu
 @branch 2103
@@ -136,9 +169,14 @@ yoga: (pesan singkat dari Waringin) Saya dengar kamu mengintai malam-malam. Inga
 * [10 i+2 +b_tongkang_snp +tongkang_tercatat] Dokumentasikan dulu, biarkan tongkang berangkat, lalu sergap di tujuannya dengan surat perintah.
 > Tongkang dilacak sampai ke dermaga khusus kawasan smelter. Dokumentasimu lengkap: waktu, koordinat, plat truk, nomor lambung tongkang.
 ! Mengikuti aliran barang sampai tujuan membuka rantai pelaku yang lebih luas. Dokumentasi yang lengkap memperkuat bukti di persidangan.
+< you: Tiga truk, satu tongkang, dan belum ada satu nama pun. Kalau disergap sekarang, kita dapat sopirnya. Biar mereka yang mengantar kita ke pembelinya.
 * [5 t+5 +b_tongkang_snp] Sergap sekarang. Barang buktinya ada di depan mata, dan tongkang yang sudah lepas belum tentu bisa ditemukan lagi.
 > Tiga sopir truk ditangkap. Tongkang lepas tambat dan menghilang di kegelapan. Paginya, perusahaan pemilik tongkang menyatakan kapalnya "disewa pihak tidak dikenal".
 ! Penindakan yang terlalu cepat bisa menangkap pelaku lapangan tetapi kehilangan jejak penerima.
+< you: Sergap.
+< narrator: Senter menyala bersamaan. Hal pertama yang bergerak bukan orang, melainkan tali tambat tongkang.
+narrator: Pukul empat pagi kamu mencuci lumpur bakau dari kaki di keran masjid. Seorang marbot tua menunggu giliran wudu di belakangmu dan mengamati kakimu cukup lama.
+narrator: "Habis dari Teluk Batu, Pak?" katanya. "Lumpur di sana hitamnya lain. Sejak ada pabrik, tidak mau hilang."
 
 === 2104 | Masjid Haji Darsa
 @place Halaman Kejari Tanjung Sela
@@ -151,23 +189,34 @@ darsa: Pak Kasi, saya bangun dua masjid di kota ini. Saya pinjamkan uang ke oran
 darsa: Saya dengar musala kantor Kejari bocor. Biar saya yang perbaiki. Lillahi ta'ala. Tidak ada hubungannya dengan perkara.
 rusdi: Pak Kasi, massa makin banyak. Bupati menelepon saya dua kali. Mungkin penahanan Haji Darsa bisa kita tangguhkan dulu sampai suasana tenang?
 reza: Saya bisa bicara dengan tokoh-tokohnya, Pak. Saya kenal mereka semua. Serahkan ke saya.
+you: Utang yang Bapak pinjamkan itu, Pak Haji, ada yang pernah lunas?
+darsa: Yang lunas tidak pernah kembali menyapa saya, Pak Kasi. Yang belum lunas selalu datang ke pengajian. Bapak pikir mana yang lebih saya sukai?
 ? Bagaimana kamu menanggapi tawaran sumbangan Darsa?
 * [10 i+3 +tolak_wakaf] Tolak dengan sopan, catat, dan laporkan kepada pimpinan.
 > Darsa tersenyum tipis. "Pak Kasi tidak percaya niat baik." "Saya percaya prosedur, Pak Haji."
 ! Pemberian dari pihak berperkara, termasuk dalam bentuk sumbangan untuk kantor, dapat menjadi gratifikasi atau suap dan wajib ditolak.
+< you: Atapnya memang bocor, Pak Haji. Biar saja bocor. Yang salat di bawahnya jaksa yang sedang memeriksa Bapak.
 * [0 i-12 END:wakaf_solar] Terima atas nama pengurus musala, dengan kuitansi. Atapnya memang bocor, dan sumbangan rumah ibadah bukan suap.
 > Tukang datang keesokan harinya. Musala kantor jadi indah. Tiga bulan kemudian, foto prasasti "Wakaf Haji Darsa" di musala Kejari beredar di media nasional.
 ! Niat ibadah tidak mengubah sifat pemberian dari pihak berperkara. Sumbangan semacam itu menciptakan konflik kepentingan yang merusak perkara dan lembaga.
+< darsa: Alhamdulillah. Kuitansinya tidak usah besar-besar, Pak Kasi. Prasastinya saja.
+narrator: Di luar, orasi berganti yel-yel. Sebutir batu mendarat di atap seng tempat parkir, disusul sorak yang belum yakin apakah ia sebuah sorak kemenangan.
 ? Massa di depan kantor makin keras. Apa langkahmu?
 * [10 l+3 +massa_ditenangkan] Bersama pimpinan, temui perwakilan massa. Jelaskan prosesnya, dan tawarkan penerangan hukum soal utang mereka.
 > Perwakilan massa masuk ke aula. Mereka mendengarkan, berdebat, lalu sebagian besar pulang. Mak Iyah tinggal paling akhir dan bertanya tentang cara melaporkan rentenir.
 ! Penerangan hukum membantu masyarakat memahami proses. Keterbukaan yang terukur mengurangi ketegangan tanpa mengorbankan perkara.
+< you: Pak Kajari, saya minta aula dan dua puluh kursi. Yang mau bicara, masuk. Yang mau berteriak, saya siapkan air minum.
+< rusdi: Kalau mereka merusak aula?
+< you: Kursi bisa dibeli, Pak.
 * [4 l+1] Minta Reza mengurus massa karena ia kenal mereka satu per satu. Kamu fokus pada berkas yang tenggatnya dekat.
 > Massa bubar dalam satu jam. Kamu tidak tahu apa yang Reza katakan kepada mereka. Ketika ditanya, ia menawarimu gorengan.
 ! Mendelegasikan memang perlu, tetapi pimpinan perkara harus tahu pesan apa yang disampaikan atas nama lembaga.
+< reza: Beres, Pak. Beri saya satu jam. Jangan tanya caranya, nanti Bapak ikut pusing.
 * [2 i-2 +darsa_ditangguhkan] Setujui penangguhan penahanan Darsa dengan jaminan keluarganya, supaya kota tenang dan kapal bisa melaut lagi.
 > Massa bersorak. Malam itu juga, tiga truk tangki keluar dari SPBU Nelayan, dan buku catatan di kantor Darsa terbakar "karena korsleting".
 ! Penangguhan penahanan karena tekanan massa, bukan karena pertimbangan hukum, membuka peluang hilangnya bukti.
+< rusdi: Terima kasih, Pak Kasi. Kota ini akan tidur nyenyak malam ini.
+andi: Pak Kasi, buku penjualan Haji Darsa sudah dibuka tim. Kolom "Pembeli" cuma berisi satu nama. Berulang-ulang, tiga tahun.
 
 === 2105 | Pembeli Terakhir
 @place Kejari Tanjung Sela · Ruang Rapat Pidsus
@@ -180,19 +229,29 @@ andi: CV Bintang Angkut mengangkut bijih untuk PT Sela Nikel Perkasa. Kontraknya
 rusdi: Perkara Darsa dan Supomo sudah cukup. Itu prestasi. Pak Kasi, smelter itu menghidupi sepertiga kota ini. Jangan sentuh dulu.
 narrator: Ponselmu bergetar. Pesan dari Ratna, PPATK, yang kamu hubungi minggu lalu: "PT Sela Nikel Perkasa: 51% PT Wiratama Mineral, 49% Meridian Resources Pte. Ltd. Meridian. Kedengarannya familier?"
 narrator: Meridian. Seperti Meridian Capital Asia, induk DanaKilat. Kebetulan, atau akar yang sama?
+you: Pak Kajari, siapa yang memberi tahu Bapak bahwa smelter itu tidak boleh disentuh?
+rusdi: Tidak ada. Itulah masalahnya, Pak Kasi. Tidak pernah ada yang perlu mengatakannya.
 ? Bagaimana kamu menangani temuan pembeli solar itu?
 * [10 i+2 l+1 t+5 ?b_tongkang_snp +b_buku_darsa +solar_snp +darsa_dituntut] Limpahkan perkara Darsa dan Supomo, lalu pisahkan temuan pembeli ke penyelidikan baru dengan telaahan tertulis.
 > Rusdi membaca telaahanmu dengan dahi berkerut, lalu menandatanganinya. "Saya tidak menghalangi. Saya hanya ingin tahu siapa yang akan menelepon saya besok pagi."
 ! Memisahkan perkara (splitsing) menjaga agar perkara yang siap tidak tertunda, sementara dugaan baru diselidiki dengan dasar yang cukup.
+< you: Perkara yang ini kita selesaikan. Yang satunya jangan kita kubur; cukup kita beri nomor.
 * [7 i+1 +b_buku_darsa +solar_snp +darsa_dituntut] Sita buku penjualan Darsa secara sah, dan catat pembeli terbesarnya untuk penyelidikan berikutnya.
 > Buku penjualan masuk berita acara. Nama CV Bintang Angkut dilingkari merah di catatanmu.
 ! Bukti tentang pihak lain yang ditemukan dalam satu perkara dapat menjadi dasar penyelidikan baru bila disita dan dicatat dengan benar.
+< you: Bukunya dulu, Pak. Buku ini tidak bisa pura-pura sakit.
 * [4 +darsa_dituntut] Ikuti saran Kajari. Selesaikan Darsa dan Supomo sampai tuntas dulu, jangan buka front baru dengan tim sekecil ini.
 > Perkara dilimpahkan. Truk tambang tetap minum solar subsidi, kali ini dari pemasok lain.
 ! Menutup mata terhadap penerima manfaat terbesar membuat pola kejahatan berulang dengan pelaku lapangan yang berganti.
+< andi: Jadi truknya kita biarkan jalan, Pak?
+< you: Kita belum mampu mengejarnya, Pak Andi.
 * [0 i-3 +darsa_dituntut +rusli_ditumbalkan] Jadikan Daeng Rusli terdakwa utama. Ia yang menandatangani, buktinya paling lengkap, dan perkara lebih cepat selesai.
 > Rusli divonis lebih berat dari Supomo. Di ruang sidang, Mak Iyah tidak menatap Rusli. Ia menatapmu.
 ! Menjadikan pelaku kecil sebagai terdakwa utama demi kecepatan mengabaikan peran pelaku yang lebih besar dan merusak keadilan.
+< andi: Daeng Rusli, Pak? Yang memberi kita bukunya?
+< you: Tanda tangannya ada di semua lembar.
+rusdi: Dua tahun lagi saya pensiun, Pak Kasi. Dulu saya kira orang tenang karena tidak punya musuh. Ternyata bisa juga karena tidak pernah bertanya.
+narrator: Ibu menelepon Minggu malam dan menanyakan apakah Haji Darsa sudah makan. Kamu bilang dia dikirimi rantang tiga susun setiap hari. "Bagus," kata Ibu. "Terus yang berutang sama dia, siapa yang mengirimi?"
 
 @@NODE meridian | Meridian | 6 | Pemegang 49% SNP; induk DanaKilat | ?solar_snp|b_saham_snp
 @@LINK meridian | snp | Memiliki 49% saham | ?solar_snp|b_saham_snp
@@ -230,23 +289,33 @@ narrator: Di tepi sungai, seorang perempuan memeluk tas laptop hitam. Matanya be
 wulan: Suami saya Fajar Nugroho. Polisi bilang dia bunuh diri. Dia takut ketinggian, Pak. Dia tidak pernah naik menara pendingin, apalagi malam-malam.
 wulan: Seminggu sebelum meninggal, dia mau lapor ke pemerintah soal sungai ini. Pesannya, "Kalau aku kenapa-kenapa, bawa tas ini ke jaksa, jangan ke perusahaan."
 pratiwi: Saya ambil sampel tadi pagi atas permintaan warga. Warna ini khas limpasan pengolahan bijih nikel laterit. Yang saya takutkan bukan warnanya, Pak, tapi yang tidak kelihatan: kromium heksavalen.
+you: Bu Wulan, siapa saja yang tahu tas ini ada pada Ibu?
+wulan: Kemarin ada dua orang dari HRD datang melayat. Mereka menanyakan tas itu tiga kali. Menanyakan anak saya satu kali.
 ? Bagaimana bukti lingkungan diamankan?
 * [10 i+2 l+1 +b_sampel_independen +sampel_sah] Minta penyidik mengambil sampel resmi bersama ahli independen, dengan berita acara, koordinat, waktu, dan segel di setiap botol.
 > Botol-botol sampel disegel di tepi sungai, difoto dengan koordinat, dan dibawa ke laboratorium terakreditasi dengan pengawalan. Pratiwi menandatangani setiap label.
 ! Pidana lingkungan hidup menurut UU 32/2009 memerlukan pembuktian ilmiah. Sampel yang diambil tanpa rantai penguasaan yang jelas mudah dipersoalkan di sidang.
+< you: Setiap botol diberi jam, koordinat, dan dua tanda tangan. Nanti akan ada orang yang dibayar mahal untuk bilang air ini dari comberan.
 * [4 +b_sampel_independen] Pakai sampel Pratiwi tadi pagi. Dia ahli yang diakui, dan air sungai besok sudah tidak sama dengan air tadi pagi.
 > Sampelnya memang akurat. Tetapi diambil tanpa penyidik dan tanpa berita acara, dan pengacara perusahaan akan menanyakan itu.
 ! Keahlian tidak menggantikan prosedur. Bukti harus diperoleh dengan cara yang dapat dipertanggungjawabkan.
+< pratiwi: Saya bisa bersaksi soal isi botolnya, Pak Kasi. Soal perjalanannya, saya cuma bisa minta dipercaya.
 * [1] Tunggu laporan resmi perusahaan. Undang-undang mewajibkan mereka memantau limbahnya sendiri, jadi datanya pasti ada.
 > Laporan perusahaan datang sepuluh hari kemudian, menyatakan semua parameter "di bawah baku mutu". Sungai sudah jernih kembali.
 ! Pemantauan mandiri perusahaan penting, tetapi tidak bisa menjadi satu-satunya sumber ketika ada dugaan pencemaran.
+< iyah: Laporan perusahaan? Pak, sungainya di depan Bapak.
+narrator: Wulan belum juga melepaskan tas itu. Jemarinya sudah meninggalkan bekas di kulit imitasinya.
+wulan: Dia tidak pernah bilang apa isinya. Dia cuma bilang, kalau aku pulang terlambat, tasnya jangan ditinggal di mobil.
 ? Wulan menyerahkan tas laptop Fajar. Apa yang kamu lakukan?
 * [10 i+2 +laptop_sah] Terima lewat penyidik dengan berita acara, dan jangan dibuka sebelum diperiksa ahli.
 > Laptop dibungkus kantong bukti dan dikirim ke laboratorium forensik digital. Wulan menandatangani berita acara dengan tangan yang akhirnya gemetar.
 ! Bukti elektronik yang diserahkan keluarga tetap harus melalui prosedur penyitaan dan pemeriksaan ahli agar keasliannya terjaga.
+< you: Saya terima di depan penyidik, Bu, dan Ibu ikut meneken. Mulai detik ini, tidak seorang pun boleh sendirian dengan tas ini. Saya juga tidak.
 * [3 i-1] Buka laptop itu sekarang di mobil, dengan Wulan sebagai saksi. Kalau ada nama pelaku di dalamnya, setiap jam berharga.
 > Laptop meminta kata sandi. Kamu mencoba tiga kali, lalu layar mengunci selama satu jam. Setiap percobaanmu tercatat di sistem.
 ! Mengakses bukti elektronik tanpa prosedur dapat mengubah data dan merusak nilai pembuktiannya.
+< you: Kita buka di mobil. Ibu lihat sendiri dari samping saya.
+andi: Pak, polisi menutup perkara ini dalam empat hari. Saya cari rekornya. Pencurian ayam saja di sini rata-rata sebelas hari.
 
 === 2202 | Hasil Lab yang Terlalu Bersih
 @place Kejari Tanjung Sela · Ruang Gelar Perkara
@@ -280,16 +349,22 @@ narrator: Di berita acara pengambilan sampel milik perusahaan ada tanda tangan p
 * [4] Bengkel galangan di km 6,0. Titik setelah salurannya masih delapan kali lipat di atas baku mutu.
 > "Masih tinggi, tapi sudah turun," kata Pratiwi. "Kalau galangan menambah racun, angkanya naik, bukan turun." Andi menghapus satu nama dari papan.
 ! Kadar turun dari 0,750 (km 4,8) menjadi 0,410 (km 7,0) meski melewati saluran galangan. Itu pengenceran, bukan sumber baru. Sumbernya smelter di km 4,5.
+andi: Jadi mereka tidak memalsukan angkanya. Mereka cuma memilih airnya.
+you: Lalu meminjam tangan orang mati untuk menandatanganinya.
 ? Apa kesimpulanmu dan langkah selanjutnya?
 * [10 i+2 t+5 +b_lab_palsu +snp_disidik] Titik sampelnya sengaja dipindah ke hulu, dan penandatangannya sudah meninggal. Usulkan penyidikan pencemaran dan pemalsuan.
 > Andi menulis "PEMALSUAN" di papan tulis dan menggarisbawahinya. Rusdi membaca telaahanmu tanpa bicara, lalu memanggil sekretarisnya untuk menunda semua janji minggu ini.
 ! Korporasi dapat dimintai pertanggungjawaban pidana lingkungan hidup. Pemalsuan dokumen pemantauan memperberat dugaan kesengajaan.
+< you: Ada orang yang duduk di kantor berpendingin udara, dua hari setelah Fajar dimakamkan, lalu menulis nama Fajar pelan-pelan supaya mirip. Saya mau tahu siapa yang memegang pulpennya.
 * [5 +b_lab_palsu] Dua laboratorium bersertifikat memberi hasil yang berbeda. Minta laboratorium ketiga memeriksa ulang sebagai penengah.
 > Laboratorium ketiga mengonfirmasi hasil resmi. Tiga minggu berlalu, dan smelter terus beroperasi.
 ! Uji pembanding dapat menguatkan bukti, tetapi analisis atas metode pengambilan sampel sering lebih cepat mengungkap masalah.
+< pratiwi: Laboratorium ketiga akan memeriksa air yang mana, Pak? Air kejadian itu sudah sampai di laut.
 * [1 i-1] Hasil perusahaan dan laboratorium resmi bertentangan, dan keraguan harus menguntungkan terlapor. Hentikan penyelidikannya.
 > Pratiwi menatapmu lama, lalu memasukkan botol sampelnya ke tas. "Saya kira jaksa membaca koordinat."
 ! Perbedaan hasil harus diuji, bukan dijadikan alasan menghentikan perkara. Membaca metode adalah kunci menilai bukti ilmiah.
+< pratiwi: Ragu yang mana, Pak? Yang di dalam botol, atau yang di dalam kepala Bapak?
+narrator: Malamnya Wulan mengirim pesan. Ia sudah menandatangani izin pembongkaran makam. Kalimat terakhirnya: "Dia pasti marah kalau tahu saya cuma menunggu."
 
 === 2203 | Penggalian Kedua
 @place TPU Kampung Teluk Batu · RS Bhayangkara
@@ -302,21 +377,31 @@ forensik: Saya tidak akan menebak, Pak Kasi. Saya hanya akan menuliskan apa yang
 narrator: Dua hari kemudian, di ruang autopsi yang dingin, dr. Yohanes menunjuk layar dengan pena.
 forensik: Memar berpola di kedua pergelangan tangan. Seperti digenggam keras oleh tangan yang lebih besar. Patah tulang di lengan bawah tidak cocok dengan posisi jatuh bebas. Ia tidak melompat. Ia dijatuhkan, atau dipaksa.
 wulan: Saya sudah tahu. Tapi mendengarnya dari dokter... rasanya seperti dia meninggal dua kali.
+forensik: Satu hal lagi, Bu. Di bawah kukunya ada serat kain. Ia sempat memegang baju seseorang.
+wulan: Jadi dia melawan.
+forensik: Sampai akhir, Bu.
 reza: Pak Kasi, saya dengar soal autopsi. Ini akan jadi berita besar. Mau saya bantu siapkan konferensi pers?
 ? Bagaimana kamu menangani hasil autopsi?
 * [10 i+2 +b_autopsi +pembunuhan_disidik] Serahkan ke penyidik sebagai dugaan pembunuhan, jaga kerahasiaannya, dan tolak konferensi pers untuk sementara.
 > Reza mengangkat bahu. "Siap, Pak." Kamu memperhatikan ia mengetik pesan panjang di ponselnya begitu keluar ruangan.
 ! Hasil autopsi adalah bagian dari berkas penyidikan. Mengumumkannya terlalu dini dapat memperingatkan pelaku dan menghilangkan bukti.
+< you: Belum ada konferensi pers, Pak Reza. Yang tahu hasil ini baru kita bertiga dan penyidik.
+< reza: Berempat dengan saya, Pak.
+< you: Ya. Berempat.
 * [5 l+1 +b_autopsi +autopsi_diumumkan] Setujui konferensi pers. Publik berhak tahu, dan sorotan media akan melindungi penyidikan dari campur tangan perusahaan.
 > Berita menyebar ke seluruh negeri. Simpati besar. Malam itu juga, rekaman CCTV kawasan smelter "rusak karena lonjakan listrik".
 ! Keterbukaan penting, tetapi waktunya harus memperhitungkan risiko hilangnya bukti dan keselamatan saksi.
+< you: Undang semua media. Kalau lampunya cukup terang, tidak ada yang berani mematikannya.
 ? Laptop Fajar sudah dua minggu di laboratorium forensik digital. Folder utamanya terenkripsi. Apa yang kamu lakukan?
 * [10 i+1 l+1 ->2251] Datangi laboratorium bersama penyidik, dan pastikan setiap langkah pembukaan enkripsinya didokumentasikan oleh ahli yang mengerjakannya.
 > Kamu memesan tiket bus ke Bandar Karya malam itu juga. Wulan menitipkan foto Fajar untuk ditaruh di meja laboratorium, "supaya dia ikut melihat".
 ! Jaksa dapat berkoordinasi dengan penyidik dan ahli agar pemeriksaan bukti elektronik terdokumentasi dan dapat diuji di persidangan.
+< wulan: Tolong bawa fotonya, Pak. Dia tidak suka orang membuka komputernya tanpa izin.
 * [5 +laptop_lambat] Tunggu laporan tertulis ahli. Antreannya panjang, tetapi mendesak laboratorium bisa merusak kepercayaan pada hasilnya.
 > Laporan ahli dijadwalkan tiga bulan lagi. Sementara itu, penyidikan berjalan tanpa isi laptop Fajar.
 ! Menghormati antrean pemeriksaan itu wajar, tetapi bukti kunci dalam perkara kematian perlu diprioritaskan melalui koordinasi.
+< andi: Tiga bulan, Pak. Perusahaan sebesar itu bisa membangun pabrik baru dalam tiga bulan.
+narrator: Di tempat parkir rumah sakit, Reza merokok sendirian dengan ponsel di telinga. Ia melambai kepadamu. Bibirnya terus bergerak.
 
 === 2251 | Kata Sandi "Anak Sungai"
 @branch 2203
@@ -331,14 +416,21 @@ narrator [?bagas_pulih]: Seorang pemuda berkemeja laboratorium menoleh dan berdi
 bagas [?bagas_pulih]: Pak Jaksa! Saya magang di sini, semester lima. Saya... saya yang memecahkan enkripsi folder ini tadi malam. Kata sandinya "anaksungai" dengan tanggal lahir istrinya.
 narrator [!bagas_pulih]: Seorang teknisi muda menunjukkan folder yang sudah terbuka. Kata sandinya "anaksungai" dengan tanggal lahir istri Fajar.
 narrator: Di dalam folder: data pemantauan asli setahun penuh, semua merah. Surel dari Edmund Kael, Direktur Teknik: "Geser titik sampel ke hulu. Siapa pun yang membocorkan data internal akan diproses secara hukum dan diberhentikan."
+narrator: Kamu membaca surel itu dengan suara Kael yang belum pernah kamu dengar. Anehnya, kalimat itu bahkan tidak marah. Ia rapi, bernomor, dan ditutup dengan "Best regards".
 narrator: Dokumen terakhir: bagan kepemilikan. PT Sela Nikel Perkasa, 51% PT Wiratama Mineral, 49% Meridian Resources Pte. Ltd., Singapura. Di bawahnya, tulisan tangan Fajar dipindai: "Meridian = DanaKilat? Tanya jaksa."
+you: Dia menulis ini untuk kita.
+bagas [?bagas_pulih]: Tanggal berkasnya malam terakhir, Pak. Pukul 21.50. Habis itu tidak ada lagi yang dibuka.
 ? Bagaimana temuan ini diamankan?
 * [10 i+2 +b_email_kael +b_saham_snp +laptop_lengkap] Minta laporan ahli yang lengkap: nilai hash, salinan forensik, dan metode dekripsinya.
 > Laporan ahli setebal delapan puluh halaman, dengan lampiran hash untuk setiap berkas. Bagan kepemilikan itu kamu tempel di dinding kantormu, di samping foto Sungai Sela.
 ! Laporan ahli forensik digital harus menjelaskan metode, termasuk cara membuka enkripsi, agar hasilnya dapat diuji di persidangan.
+< you: Setiap langkahnya ditulis. Orang yang menulis ini meninggal supaya kita bisa membacanya; jangan sampai kita kalah karena lupa mencatat jam.
 * [5 +b_email_kael] Cetak surel Kael dan bawa langsung ke rapat pimpinan sore ini, sebelum ada yang sempat memperingatkannya.
 > Cetakan itu membuat rapat hening. Tetapi tanpa laporan ahli, pengacara perusahaan akan bertanya bagaimana kamu mendapatkannya.
 ! Bukti elektronik yang kuat tetap perlu laporan ahli dan rantai penguasaan yang jelas.
+< you: Cetak dua rangkap. Saya bawa sendiri sore ini.
+narrator: Di bus pulang, kamu menelepon Wulan dan memberi tahu kata sandinya. Lama tidak ada suara.
+wulan: "Anaksungai." Itu panggilan saya waktu kecil, Pak. Saya yang mandi di sungai itu sampai umur dua belas.
 
 === 2204 | Direktur yang Sopan
 @place Kawasan Industri Sela · Kantor Direksi PT SNP
@@ -350,28 +442,43 @@ narrator: Kantor direksi smelter putih, dingin, dan kedap suara. Dari jendelanya
 kael: Pak Kasi {nama}. Selamat datang. Kami sangat berduka atas Fajar. Ia insinyur yang brilian, tetapi... rapuh. Kami sudah menawarkan konseling berkali-kali.
 kael [?b_email_kael]: Surel itu? Saya meminta penyesuaian metodologi pengambilan sampel. Itu diskusi teknis. Bahasa Indonesia saya mungkin terdengar terlalu keras.
 narrator: Kael bicara tanpa jeda, tanpa keringat, dan tanpa sekali pun menoleh ke pengacaranya. Jam tangannya menunjukkan dua zona waktu: Tanjung Sela, dan sebuah tempat lain yang tidak ia sebutkan.
+you: Tuan Kael, siapa yang menandatangani laporan bulan Juni?
+kael: Pengawas lingkungan kami.
+you: Yang waktu itu sudah dimakamkan dua hari.
+kael: (diam sebentar) Kalau begitu ada kekeliruan administratif. Saya akan meminta divisi terkait meninjaunya. Anda ingin air mineral?
 andi: Pak, data kartu akses menara pendingin. Malam kematian Fajar, pukul 23.14, dua kartu naik: Fajar dan satpam bernama Sarmin dari PT Garda Sakti. Pukul 23.31, hanya satu kartu turun. Sarmin.
 narrator [?b_kobra_tato]: Garda Sakti. Anak usaha Garda Tagih. Perusahaan yang dulu mempekerjakan Kobra untuk menagih utang Bu Ratih.
 ? Apa yang kamu prioritaskan?
 * [10 i+2 l+1 t+5 +b_garda_sarmin +sarmin_ditangkap +cegah_kael] Tangkap Sarmin berdasarkan data kartu aksesnya, dan ajukan permintaan pencegahan Kael ke luar negeri melalui jalur pimpinan.
 > Sarmin ditangkap di mes karyawan sambil menonton sinetron. Permintaan pencegahan dikirim berjenjang ke Kejaksaan Agung malam itu juga.
 ! Pencegahan ke luar negeri dapat dilakukan atas permintaan Jaksa Agung sesuai kewenangannya menurut UU Keimigrasian. Pelaku lapangan perlu diamankan agar tidak dihilangkan.
+< you: Ada orang naik berdua lalu turun sendirian. Mulai dari yang turun, Pak Andi. Untuk yang duduk di ruangan ini, siapkan surat ke Jakarta malam ini juga.
 * [5 +b_garda_sarmin +sarmin_ditangkap] Tangkap Sarmin dulu. Kael masih berstatus saksi, dan mencegah warga asing tanpa status tersangka mengundang protes.
 > Sarmin ditangkap. Kael mengirim karangan bunga duka cita ke rumah Wulan atas nama perusahaan.
 ! Saksi dengan peran penting yang berpotensi melarikan diri dapat dimintakan pencegahan. Menilai risiko sejak awal penting dalam perkara lintas negara.
+< andi: Yang ini jelas kabur kalau dibiarkan, Pak.
+< you: Dia masih saksi. Kita tidak bisa mencegah orang karena kesopanannya.
 * [1 t+5] Tunjukkan semua bukti kepada Kael sekarang juga di ruang ini, dan desak ia mengaku sebelum pengacaranya datang.
 > Kael mendengarkan semuanya dengan saksama, berterima kasih, lalu pamit karena ada rapat. Kamu baru saja memberinya peta lengkap penyidikanmu.
 ! Memperlihatkan seluruh bukti kepada saksi yang berpotensi menjadi tersangka membuka peluang ia menghindar atau menghilangkan bukti.
+< kael: Terima kasih, Pak Kasi. Jarang sekali saya bertemu pejabat yang seterbuka ini.
+narrator: Sarmin lebih kecil daripada yang kamu bayangkan. Tangannya tidak. Ia menaruhnya di atas meja seolah itu barang titipan orang.
+garda: Saya juga pernah naik ke menara itu cuma untuk melihat laut, Pak. Pak Fajar orangnya baik. Tiap Lebaran saya dikirimi sarung.
 ? Sarmin, di ruang pemeriksaan, berkata: "Saya cuma disuruh menakut-nakuti. Dia terpeleset." Lalu: "Yang suruh orang bule itu. Lewat atasan saya."
 * [10 i+2 ?b_autopsi +sarmin_mengaku] Hadapkan pada hasil autopsinya dengan tenang, dan catat siapa "atasan" yang meneruskan perintah itu serta bagaimana caranya.
 > Sarmin terdiam lama melihat foto memar di pergelangan tangan. Lalu ia menyebut nama atasannya, nomor ponselnya, dan satu kalimat: "Pak Kael bilang, buat dia diam selamanya."
 ! Pemeriksaan yang menghadapkan keterangan dengan bukti ilmiah membantu menguji kebenaran keterangan tanpa tekanan yang melanggar hak.
+< you: Ini pergelangan tangan Pak Fajar, Pak Sarmin. Dokter bilang yang menggenggamnya lebih besar daripada tangannya. Boleh saya minta Bapak lihat sebentar saja?
 * [5 +sarmin_mengaku] Catat semua keterangannya apa adanya dan cocokkan nanti. Menyelanya sekarang bisa membuatnya berhenti bicara.
 > Keterangan Sarmin tercatat lengkap, termasuk versi "terpeleset" yang jelas bertentangan dengan autopsi.
 ! Mencatat keterangan apa adanya itu benar, tetapi menguji keterangan dengan bukti lain membantu mendapatkan kebenaran.
+< you: Tulis persis seperti yang dia ucapkan. Termasuk "terpeleset".
 * [0 i-4 t+3] Lanjutkan pemeriksaan sampai pagi. Ia hampir menyebut Kael, dan jeda tidur akan memberinya waktu menyusun cerita.
 > Sarmin akhirnya menyebut Kael. Di sidang nanti, ia mencabut keterangannya dan mengaku ditekan, dan rekaman pemeriksaan mendukungnya.
 ! Keterangan yang diperoleh dengan tekanan melanggar hak tersangka dan dapat dicabut di persidangan.
+< garda: Saya boleh tidur sebentar, Pak?
+< you: Sebutkan dulu namanya.
+narrator: Lewat tengah malam kamu masih menunggu kabar dari Kejaksaan Agung. Andi tertidur di atas tumpukan map. Di seberang laut, lampu bandara khusus kawasan industri menyala, padahal malam itu tidak ada jadwal penerbangan.
 
 === 2205 | Tawaran dari Singapura
 @place Kejari Tanjung Sela · Ruang Kajari
@@ -382,24 +489,39 @@ narrator [?b_kobra_tato]: Garda Sakti. Anak usaha Garda Tagih. Perusahaan yang d
 narrator: Kabar itu datang pukul enam pagi. Edmund Kael terbang pukul 04.10 dengan pesawat carter dari bandara khusus kawasan industri. Surat pencegahan berlaku pukul 08.00.
 reza: Sayang sekali, Pak. Kita terlambat empat jam. Birokrasi.
 narrator: Wajah prihatin Reza nyaris sempurna. Kamu mencatat, sekali lagi, bahwa permintaan pencegahan itu hanya diketahui lima orang di kantor ini.
+you: Siapa saja yang tahu, Pak Kajari?
+rusdi: Saya. Kamu. Andi. Reza. Dan staf yang mengetik.
+you: Staf yang mengetik sedang cuti melahirkan. Saya yang mengetik.
+narrator: Rusdi melepas kacamatanya. Kalian tidak saling memandang cukup lama.
 narrator: Pukul sepuluh, tiga pengacara dari firma internasional duduk di ruang Kajari. Mereka membawa map tebal berlogo Meridian Resources.
 rusdi: Mereka menawarkan perjanjian penundaan penuntutan untuk korporasi. Pemulihan sungai empat ratus miliar, kompensasi warga, pemantau kepatuhan independen, dan pengakuan fakta. Syaratnya: semua penuntutan terkait insiden ini ditunda.
 pratiwi: Empat ratus miliar bisa memulihkan sungai. Tapi Fajar tidak bisa dipulihkan.
 wulan: Mereka mau membeli kematian suami saya dengan kolam pengendapan limbah?
+you: Bu Wulan, kalau perusahaan dituntut habis-habisan, sungainya menunggu bertahun-tahun. Kalau tidak, orang akan bilang harganya sudah dibayar.
+wulan: Jangan tanya saya mana yang harus Bapak pilih. Saya tidak sanggup memilih antara dia dan sungainya. Dia pasti memilih sungainya. Itu yang bikin saya marah.
 ? Bagaimana sikapmu atas tawaran itu?
 * [10 i+3 l+2 +dpa_terbatas +snp_dpa] Penundaan penuntutan hanya untuk korporasi atas pencemaran, dengan pemulihan penuh. Pembunuhan dan pemalsuan tetap dituntut.
 > Pengacara Meridian saling pandang. Lalu yang paling senior mengangguk perlahan. "Kami akan menyampaikan kepada klien." Wulan menggenggam tanganmu: "Jangan biarkan mereka menutup nama Fajar."
 ! KUHAP 2025 mengenal perjanjian penundaan penuntutan bagi korporasi dengan syarat-syarat tertentu. Mekanisme itu tidak dapat dipakai untuk membebaskan orang perorangan dari tindak pidana seperti pembunuhan.
+< you: Perusahaan membayar kerusakan yang dibuat perusahaan. Orang membayar perbuatan orang. Kalau kedua hal itu mau dimasukkan ke satu amplop, saya tidak teken.
 * [7 i+2 +snp_dituntut] Tolak seluruh tawaran. Tuntut korporasi dan semua pelaku di pengadilan, berapa pun lamanya.
 > Pengacara Meridian membereskan map mereka tanpa ekspresi. Persidangan korporasi akan memakan waktu bertahun-tahun, dan selama itu sungai menunggu.
 ! Penuntutan penuh terhadap korporasi sah, tetapi penuntut umum juga mempertimbangkan kecepatan pemulihan bagi korban dan lingkungan.
+< you: Tidak ada penundaan. Kita bertemu di sidang.
 * [0 i-10 END:sungai_dibeli] Terima seluruh tawaran. Sungai dipulihkan mulai bulan depan, kota tetap bekerja, dan keluarga Fajar mendapat santunan besar.
 > Perjanjian ditandatangani. Sungai Sela dipasangi kolam pengendapan baru. Berkas kematian Fajar Nugroho kembali bertuliskan "bunuh diri".
 ! Perjanjian penundaan penuntutan korporasi bukan alat menghapus tindak pidana orang perorangan. Menukar kematian dengan kompensasi mengkhianati korban dan hukum.
+< you: Kota ini perlu sungainya lebih daripada perlu sebuah persidangan.
+< wulan: Kota ini. Saya bukan kota ini, Pak. Saya istrinya.
+narrator: Setelah para pengacara pulang, kamu dan Andi berdiri di depan peta dunia yang sudah pudar di ruang Kajari. Andi mencari Singapura dengan telunjuk. Titiknya tertutup bekas paku.
 ? Kael sudah di luar negeri. Apa yang kamu lakukan terhadapnya?
 * [10 i+2 t+5 ?b_email_kael +kael_dpo] Tetapkan ia tersangka dari bukti surelnya, terbitkan daftar pencarian orang, dan mulai kerja sama internasional lewat pimpinan.
 > Nama Edmund Kael masuk daftar pencarian orang. Permintaan red notice dan bantuan timbal balik dikirim lewat jalur resmi. Kamu tahu itu akan lama. Kamu tidak tahu akan selama apa.
 ! Tersangka yang berada di luar negeri dapat dikejar melalui ekstradisi dan bantuan timbal balik dalam masalah pidana, yang dijalankan melalui otoritas pusat.
+< you: Dia sopan, sabar, dan punya uang untuk menunggu. Kita punya satu surel dan nomor perkara. Mari kita lihat siapa yang lebih tahan.
 * [4] Fokus pada Sarmin dan korporasi yang bisa dijangkau. Mengejar Kael ke luar negeri memakan waktu bertahun-tahun.
 > Kael hilang dari berkas. Tetapi pada malam-malam tertentu kamu masih memikirkan jam tangannya, dan bertanya-tanya kota mana yang ia tunggu paginya.
 ! Pelaku di luar negeri memang sulit dijangkau, tetapi menetapkan status hukumnya menjaga peluang penegakan hukum di kemudian hari.
+< andi: Fotonya saya turunkan dari papan, Pak?
+< you: Biarkan dulu.
+narrator: Malam itu kamu menulis lima nama di secarik kertas: orang-orang yang tahu soal surat pencegahan. Kamu mencoret namamu sendiri, lalu Andi, lalu Rusdi. Pensilmu berhenti di atas nama yang tersisa, dan di kepalamu lewat rasa durian.

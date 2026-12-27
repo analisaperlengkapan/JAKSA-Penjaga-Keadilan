@@ -144,6 +144,52 @@ muncul, dan jabatan yang belum dicapai. `scripts/check-story.mjs` memeriksanya.
 14. **"Ada orang Kejaksaan juga."** Suara utusan di rekaman Hakim Agung Paulus
     (Saga IV) adalah kurir Sekretariat Pimpinan yang namanya kelak muncul di
     ponsel ajudan Wakil Jaksa Agung.
+15. **Laci mesin jahit Ibu.** Ini benang yang mengikat semuanya; lihat bagian
+    berikut.
+
+## Benang inti: Karsono, Ibu, dan Endah
+
+Bapak protagonis, **Karsono**, juru tulis gudang beras di Rengasgede. Ia meneken
+tanda terima empat puluh ton beras yang tidak pernah ia lihat, "cuma formalitas",
+lalu dipenjara delapan bulan ketika protagonis berumur delapan tahun. Sidang
+putusannya berlangsung empat belas menit. Ia meninggal sebelum namanya
+dipulihkan. Itu sebabnya permintaan pertama dalam cerita, meneken berita acara
+yang tidak disaksikan, terasa lebih berat bagi protagonis daripada yang ia akui.
+
+Penuntut umumnya **Endah Larasati**, waktu itu jaksa baru. Ia menang, lalu
+menemukan buku timbang yang membuktikan kekeliruannya. Ia datang ke rumah, dan
+**Ibu** (Sulastri, penjahit) memberinya sepiring nasi. Dari sana lahir pertanyaan
+Ibu: "Sudah makan?" Endah berhenti percaya bahwa hukum manusia bisa memperbaiki
+diri, dan itulah yang membawanya ke Kanopi dan LUMEN. LUMEN sendiri dilatih
+dengan tujuh juta putusan lama, termasuk putusan Karsono yang keliru.
+
+| Saga | Yang ditanam | Yang ditagih |
+| --- | --- | --- |
+| I | Ibu menjahit seragam dan bertanya "yang kamu tahan sudah makan belum?"; Endah pernah "salah menarik benang"; halaman pertama agendanya disobek; ia menanyakan Ibu yang tidak pernah kamu ceritakan. | |
+| II | Orang berbahaya selalu tahu nama Ibu; catatan tangan di berkas kepegawaianmu: "Ibunya penjahit. Jangan diusik." | |
+| III | Karsono muncul sebagai debitur fiktif nomor 3.118, dengan foto dari pindaian putusan lama; sopir Endah, Pak Marno, tewas; Ibu datang ke pemakaman: "Waktu itu dia makan sedikit sekali." | |
+| IV | Johan bilang Endah meminta kamu dengan nama lengkap untuk Waringin. | Ibu yang pertama tahu video suap itu palsu: kancing ketiganya miring. |
+| V | Mesin dilatih putusan lama; profil Ibu bertanda "Jangan disentuh. Perintah Meja."; alasan di surat usulan Endah: "Utang pribadi." | |
+| VI | Bunga tanpa nama di rumah sakit: "Jahitan yang baik dilihat dari dalam" (6100). | Kalimat itu pernah diucapkan Endah di Saga I. |
+| VII | | Laci dibuka (7106); Endah mengaku dan mengembalikan halaman pertama agenda (7306); sidang peninjauan kembali (7405); kalimat terakhir saga milik Ibu. |
+
+Akhir benang ini bergantung pada pilihan. Bila Endah berbalik
+(`endah_berbalik`), ia bersaksi di sidang peninjauan kembali yang diajukan Ibu
+sebagai ahli waris, dan Karsono dibebaskan. Bila tidak, Ibu mencabut permohonan
+itu sampai penulis halaman tersebut ditemukan. Protagonis boleh melaporkan
+benturan kepentingannya (`konflik_dilaporkan`) atau menyimpannya
+(`konflik_disimpan`); Varga memakai pilihan itu di sidang pleno (7402).
+
+Ibu **tetap hidup** sampai akhir di semua jalur.
+
+### Cara adegan ditulis
+
+- Tokoh utama ikut bicara. Sebelum keputusan ia bertanya atau ragu; sikapnya baru
+  terdengar di reaksi (`< `) supaya jawaban terbaik tidak tertebak.
+- Hampir setiap opsi punya reaksi; teka-teki tidak, supaya jawabannya tidak
+  tersirat. Bab ditutup adegan pendek bila akibat pilihannya belum cukup menarik
+  ke bab berikutnya.
+- Tiap tokoh punya cara bicara sendiri, dan lawan membawa argumen yang masuk akal.
 
 ## Ringkasan saga dan twist
 
@@ -200,7 +246,7 @@ muncul, dan jabatan yang belum dicapai. `scripts/check-story.mjs` memeriksanya.
 
 | Akta | Judul | Pelaku | Twist |
 | --- | --- | --- | --- |
-| 25 | Arbitrase Senyap | Halcyon Meridian Group | Gugatan arbitrase US$8,4 miliar untuk menghentikan penuntutan. Arbiter Adrian Wexley punya hubungan tersembunyi dengan penggugat; bukti suap bisa menggugurkan klaim. |
+| 25 | Arbitrase Senyap | Halcyon Meridian Group | Dibuka di rumah sakit: Ibu jatuh sakit, dan pemain memilih cuti dengan pelaksana harian atau membawa mejanya ke kamar rawat (6100). Gugatan arbitrase US$8,4 miliar untuk menghentikan penuntutan. Arbiter Adrian Wexley punya hubungan tersembunyi dengan penggugat; bukti suap bisa menggugurkan klaim. |
 | 26 | Selat Damar | Edmund Kael, perwira intelijen Federasi Arvena | Kapal riset *Aster Grey* menyadap kabel bawah laut. Buron dari Saga II ada di anjungannya, dan datanya dikirim ke dua tujuan yang dibayar Corvin Futures. |
 | 27 | Dua Bendera | Arvena dan Sorin | Dua negara yang saling mengancam memakai firma hukum yang sama. Tujuh dana perwalian di Saint Corvin; salah satunya, Weaver Trust, milik "E.L.". Corvin Papers menanam namamu lewat petugas T-114, yang ternyata Rio Pradana dari Saga I. |
 | 28 | Meja Bundar | Dewan Kanopi, Dr. Ilse Varga | Otoritas Integritas Global dan mesin penilai LUMEN adalah wajah terhormat Kanopi. Kursi Asia Tenggara ditawarkan kepadamu, dan suara Penenun cocok 97% dengan Endah. |
@@ -209,10 +255,10 @@ muncul, dan jabatan yang belum dicapai. `scripts/check-story.mjs` memeriksanya.
 
 | Akta | Judul | Pelaku | Twist |
 | --- | --- | --- | --- |
-| 29 | Penenun | Endah Larasati | Makam Endah berisi orang lain: Sumarni, yang tewas di mobilnya. Endah hidup dengan paspor "Elena Laras" dan menduduki kursi Asia Tenggara Dewan Kanopi. |
+| 29 | Penenun | Endah Larasati | Akta ditutup di rumah Ibu: nama penuntut umum di putusan Bapak adalah E. Larasati (7106). Makam Endah berisi orang lain: Sumarni, yang tewas di mobilnya. Endah hidup dengan paspor "Elena Laras" dan menduduki kursi Asia Tenggara Dewan Kanopi. |
 | 30 | Konvensi | Dr. Ilse Varga, Rizal Fahmi, Lukas Brenner | Pasal 9 Konvensi menempatkan LUMEN di atas pengadilan setiap negara, dan LUMEN memberi skor merah kepada Presiden. Endah bisa berbalik bila ponsel Sumarni ditemukan. |
 | 31 | Istana Kaca | Bondan Satria, PT Cakra Survei Nusantara | Presiden yang kamu selamatkan di Saga V menang dengan model persuasi yang dijual murah Kanopi: racun yang ditanam supaya LUMEN kelak bisa menilainya "merah". |
-| 32 | Akar dan Kanopi | Seluruh jaringan | Penembak di balkon pleno, pemungutan suara Konvensi, dan pilihan terakhir: menolak atau menerima kewenangan tanpa batas. |
+| 32 | Akar dan Kanopi | Seluruh jaringan | Penembak di balkon pleno, pemungutan suara Konvensi, sidang peninjauan kembali perkara Bapak (7405), dan pilihan terakhir: menolak atau menerima kewenangan tanpa batas (7406). |
 
 ## Struktur cabang
 

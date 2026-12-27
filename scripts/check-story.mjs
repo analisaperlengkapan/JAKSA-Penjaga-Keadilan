@@ -57,6 +57,8 @@ const D = ctx.window.VN_DATA;
 assert.ok(D && Array.isArray(D.chapters), 'window.VN_DATA tidak terbaca');
 
 /* ---------- 2. struktur ---------- */
+// Pembuka, sambungan antarkeputusan, reaksi tiap opsi, dan penutup bab.
+const allBeats = (ch) => [...ch.beats, ...(ch.choices || []).flatMap((c) => [...(c.lead || []), ...c.options.flatMap((o) => o.react || [])]), ...(ch.tail || [])];
 const byId = new Map(D.chapters.map((c) => [c.id, c]));
 const endingById = new Map(D.endings.map((e) => [e.id, e]));
 const sagaNums = D.sagas.map((s) => s.number);
@@ -79,7 +81,7 @@ for (const ch of D.chapters) {
   const where = `bab ${ch.id}`;
   targetOk(ch, where);
   (ch.routes || []).forEach((r) => targetOk(r, `${where} (rute)`));
-  if (ch.beats.some((b) => b.who !== 'narrator' && b.who !== 'you' && !D.cast[b.who])) problem(`${where}: tokoh tidak dikenal`);
+  if (allBeats(ch).some((b) => b.who !== 'narrator' && b.who !== 'you' && !D.cast[b.who])) problem(`${where}: tokoh tidak dikenal`);
   (ch.choices || []).forEach((choice, di) => {
     if (choice.options.length < 2) problem(`${where} keputusan ${di + 1}: kurang dari dua opsi`);
     if (!choice.options.some((o) => !o.if)) problem(`${where} keputusan ${di + 1}: tidak ada opsi tanpa syarat`);
@@ -339,7 +341,7 @@ Object.keys(D.cast).forEach((key) => {
     .find((p) => p.includes(' ') && intro.includes(p));
   if (repeated && !ROLE_IN_INTRO_OK.has(key)) problem(`tokoh ${key}: keterangan mengulang jabatannya ("${repeated}")`);
 });
-D.chapters.forEach((ch) => ch.beats.forEach((b) => {
+D.chapters.forEach((ch) => allBeats(ch).forEach((b) => {
   const c = D.cast[b.who];
   if (!c || introduced.has(b.who)) return;
   introduced.add(b.who);
@@ -353,7 +355,7 @@ const NAME_NOISE = new Set(['Jaksa', 'Kepala', 'Kajari', 'Direktur', 'Presiden',
 const TITLE_NAMES_OK = new Set(['Merpati', 'Daeng', 'Rusli']); // sengaja diperkenalkan lewat judul bab
 const castWords = new Set(Object.values(D.cast).flatMap((c) => c.name.split(/[^\p{L}]+/u)
   .filter((w) => w.length >= 4 && /^\p{Lu}/u.test(w) && !NAME_NOISE.has(w) && !TITLE_NAMES_OK.has(w))));
-const chapterText = (ch) => [...ch.beats.flatMap((b) => [b.text, D.cast[b.who] ? D.cast[b.who].name : '']), ch.caseNote,
+const chapterText = (ch) => [...allBeats(ch).flatMap((b) => [b.text, D.cast[b.who] ? D.cast[b.who].name : '']), ch.caseNote,
   ...ch.choices.flatMap((c) => [c.prompt, c.exhibit ? JSON.stringify(c.exhibit) : '', ...c.options.flatMap((o) => [o.label, o.outcome, o.why])])].join('\n');
 const rungOf = (ch) => D.ladder.findIndex((l) => l.key === (ch.jenjang || D.acts.find((a) => a.number === ch.act).jenjang));
 const sagaShown = new Set();

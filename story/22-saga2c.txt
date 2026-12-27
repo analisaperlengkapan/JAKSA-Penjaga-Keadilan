@@ -46,30 +46,47 @@ aldo | Aldo Wirasena | AW | Analis Data · Pusat Kajian Demokrasi Digital | Anal
 @puzzle Mana yang boleh diterima, mana yang harus ditolak, dan kapan?
 narrator: Dari teras pendopo, seluruh kabupaten terlihat sekaligus: sawit, kopi, dan satu jalan provinsi yang macet setiap musim panen. Kejarinya kecil, gedungnya tua, dan mobil dinasnya tinggal dua yang kuat menanjak.
 ningsih: Sebelum rapat, tiga hal, Pak. Pilkada tujuh bulan lagi. Dua pasangan calon. Dan semua orang di ruangan itu nanti akan memanggil Bapak "Pak Kajari kita".
+you: Kajari sebelum saya dipanggil apa?
+ningsih: Sama, Pak. "Pak Kajari kita". Yang sebelum beliau juga. Panggilannya tidak pernah pensiun.
 narrator: Pendopo kabupaten sejuk dan wangi melati. Penjabat Bupati, birokrat provinsi yang bertugas sampai bupati baru dilantik, membuka rapat dengan pantun tentang kopi.
 narrator: Di kursi undangan, dua calon bupati duduk berseberangan. Nomor urut 1 dikawal tiga ajudan. Nomor urut 2 datang sendiri, dan masih memegang helmnya.
 wardah: Pak Kajari. Suami saya dulu dekat sekali dengan Kajari sebelum Bapak. Pintu rumah kami selalu terbuka.
 rangga: Saya cuma minta satu hal, Pak. Adil. Saya tidak punya uang untuk yang lain.
 teguh: Bawaslu butuh jaksa terbaik di Sentra Gakkumdu, Pak. Undang-undang pilkada menghitung tenggat dalam hari. Telat satu tahap, perkara gugur sebelum lahir.
 narrator: Penjabat Bupati menyodorkan map: naskah perjanjian hibah tiga mobil dobel kabin "untuk mendukung pengamanan pilkada". Di bawah map, amplop cokelat tebal bertuliskan "operasional pengawalan".
+you: Pengawalan siapa ini, Pak Penjabat?
+narrator: Penjabat Bupati tertawa sebentar, lalu sadar bahwa hanya dia yang tertawa.
 narrator [?salinan_wiratama]: Saat bersalaman, ajudan Bu Wardah berbisik di telingamu: "Kardus buku pribadi Bapak sudah sampai dengan selamat, ya?" Ia tersenyum. Kamu tidak.
 ? Bagaimana kamu menanggapi hibah dan amplop itu?
 * [10 i+2 l+1 +hibah_ditunda] Tolak amplopnya di tempat. Tunda hibah kendaraan sampai pilkada selesai, lalu lewat mekanisme resmi bila masih perlu.
 > Pendopo hening sebentar. Penjabat Bupati menarik amplop itu kembali, seperti orang yang salah membuka kartu. Ningsih menulis sesuatu di buku batiknya.
 ! Hibah daerah kepada instansi vertikal dimungkinkan melalui perjanjian hibah dan pencatatan resmi, tetapi menerimanya di tengah tahapan pilkada dari pemerintah daerah yang dekat dengan salah satu calon menimbulkan benturan kepentingan. Uang "operasional" di luar anggaran adalah gratifikasi yang wajib ditolak atau dilaporkan ke KPK dalam tiga puluh hari kerja (Pasal 12B dan 12C UU Tipikor).
+< you: Amplopnya ketinggalan, Pak. Mobilnya kita bicarakan setelah pemungutan suara. Kalau memang untuk negara, ia tidak keberatan menunggu tujuh bulan.
 * [5 +hibah_diterima] Tolak amplopnya, tetapi terima mobilnya sekarang secara resmi. Hibah antarinstansi sah, dan kendaraan Kejari memang kurang.
 > Tiga mobil baru parkir di halaman Kejari minggu depan, lengkap dengan stiker "Bantuan Pemkab Bukit Kemuning". Dua minggu kemudian, fotonya beredar di grup relawan Nomor 2: "Kejari sudah dibeli petahana."
 ! Hibah yang dicatat resmi tidak otomatis melanggar hukum, tetapi waktunya penting. Di masa pilkada, independensi penegak hukum harus tampak, bukan hanya ada.
+< you: Mobilnya kami perlukan. Amplopnya tidak.
+< ningsih: (pelan) Di foto nanti, Pak, amplopnya tidak akan kelihatan. Yang kelihatan cuma mobilnya.
 * [0 i-10 END:mobil_pendopo] Terima keduanya dengan tanda terima. Pengamanan pilkada butuh biaya, dan Bupati belum tentu ikut mencalonkan diri lagi.
 > Amplop itu berisi dua ratus juta rupiah. Kamu mencatatnya sebagai "dukungan operasional" di buku yang tidak pernah diperiksa siapa pun. Sampai suatu hari, seseorang memeriksanya.
 ! Uang dari pemerintah daerah di luar anggaran yang diterima pejabat penegak hukum berkaitan dengan jabatannya adalah gratifikasi yang dianggap suap bila tidak dilaporkan, dan dapat menjadi suap bila terkait kewenangan yang sedang dijalankan.
+< you: Siapkan tanda terimanya, Bu Ningsih.
+< ningsih: Untuk berapa rangkap, Pak? Yang ini biasanya selalu butuh rangkap lebih.
+teguh: Tinggal nama, Pak Kajari. Besok pukul sembilan daftarnya saya bawa ke KPU. Kabupaten ini kecil. Semua orang sepupunya seseorang.
 ? Siapa yang kamu tugaskan ke Sentra Gakkumdu?
 * [10 l+2 +gakkumdu_kemuning] Dua jaksa berpengalaman yang sudah diperiksa bebas hubungan dengan kedua calon, ditambah satu cadangan.
 > Ningsih menemukan satu nama yang harus dicoret: Jaksa Hamid, sepupu jauh ketua tim pemenangan Nomor 1. Hamid tidak tersinggung. "Lebih baik dicoret sekarang, Pak, daripada dicoret wartawan nanti."
 ! Jaksa di Sentra Gakkumdu bekerja bersama pengawas pemilu dan penyidik dengan tenggat yang sangat singkat. Personel dipilih berdasarkan kompetensi dan bebas benturan kepentingan.
+< you: Bu Ningsih, sebelum saya teken, tolong cek undangan pernikahan lima tahun terakhir.
+< ningsih: Undangan, Pak?
+< you: Orang bisa lupa mengaku punya hubungan keluarga. Fotografernya tidak.
 * [5 +gakkumdu_kemuning] Jaksa paling senior seorang diri. Ia hafal undang-undangnya, dan satu suara lebih cepat daripada tiga pendapat.
 > Jaksa Hamid memang hafal undang-undangnya. Ia juga sepupu jauh ketua tim pemenangan Nomor 1, hal yang kamu ketahui dari unggahan undangan pernikahan tiga bulan kemudian.
 ! Kompetensi saja tidak cukup; benturan kepentingan perlu diperiksa sejak awal.
+< you: Pak Hamid saja. Beliau hafal semuanya.
+ibu: (telepon) Kajari itu lebih tinggi dari yang kemarin?
+you: Lebih tinggi sedikit, Bu.
+ibu: Berarti kalau jatuh lebih sakit. Pegangan.
 
 === 2502 | Sembilan Kilo Brondolan
 @place Kejari Bukit Kemuning · Ruang Kajari
@@ -82,28 +99,41 @@ narrator: Brondolan: buah sawit yang lepas dari tandannya dan jatuh ke tanah. Ha
 fadli: Sangkaannya Pasal 477, Pak. Pencurian pada malam hari, di pekarangan tertutup, dilakukan dua orang atau lebih. Penyidik minta perpanjangan penahanan.
 narrator: Kamu membuka foto tempat kejadian. "Pekarangan tertutup" itu tepi blok kebun di pinggir jalan desa, tanpa pagar dan tanpa rumah. "Dua orang atau lebih" itu Mbah Darmi dan cucunya yang berumur sembilan tahun. "Malam hari" itu pukul 17.40.
 darmi: (lewat panggilan video dari ruang tahanan Polsek) Saya cuma mungut yang jatuh, Nak. Dari dulu orang kampung mungut. Dulu kebun itu ladang bapak saya.
+you: Mbah sudah makan?
+darmi: Sudah, Nak. Nasinya keras. Cucu saya yang belum. Dia tidak mau makan kalau saya tidak ada.
 sutan: (datang tanpa janji) Pak Kajari, ini bukan soal sembilan kilo. Kami kehilangan dua ratus ton setahun dari "mungut-mungut" begitu. Kami perlu contoh.
 fadli: Satu hal lagi, Pak. Mbah Darmi bukan satu-satunya. Tahun ini perusahaan melaporkan empat puluh dua warga. Semuanya dari Sungai Rambai dan Lubuk Tua, dua desa yang menolak menjual ladang untuk perluasan kebun.
 ? Apa petunjukmu untuk berkas Mbah Darmi?
 * [10 i+3 l+1 +darmi_pasal_tepat] Kembalikan berkasnya: ini pencurian ringan (Pasal 478 KUHP) dengan acara cepat, dan Mbah Darmi harus segera dikeluarkan dari tahanan.
 > Mbah Darmi pulang sore itu juga, dibonceng cucunya. Penyidik Polsek menelepon Fadli dengan nada tersinggung, lalu dua hari kemudian dengan nada lega: "Sebenarnya kami juga ditekan, Pak."
 ! Dalam KUHP baru, pencurian ringan adalah pencurian yang tidak dilakukan di rumah atau pekarangan tertutup yang ada rumahnya, dengan nilai barang tidak lebih dari Rp500.000. Ancamannya ringan sehingga diperiksa dengan acara cepat dan tidak memenuhi syarat penahanan. Prapenuntutan adalah saat jaksa meluruskan pasal sebelum perkara masuk persidangan.
+< you: Pagar tidak ada, rumah tidak ada, dan matahari belum terbenam. Tiga unsur, Pak Fadli, tiga-tiganya karangan. Telepon Polsek sekarang. Saya tunggu di sini sampai pintunya dibuka.
 * [5 +darmi_ditahan_lama] Setujui perpanjangan penahanan supaya penyidik punya waktu melengkapi berkas. Pasalnya diperbaiki nanti di surat dakwaan.
 > Mbah Darmi menghabiskan dua puluh hari lagi di sel Polsek. Video keduanya, menangis di balik jeruji, ditonton lima juta kali.
 ! Kesalahan pasal sebaiknya diluruskan di prapenuntutan. Menyetujui penahanan atas sangkaan yang tidak sesuai fakta merampas kebebasan tanpa dasar yang cukup.
+< you: Beri penyidiknya waktu. Nanti pasalnya kita rapikan.
+< fadli: Mbahnya umur tujuh puluh satu, Pak. Waktunya yang mana yang kita pakai?
 * [1 i-4 +darmi_ditahan_lama] Ikuti sangkaan penyidik. Perusahaan ada benarnya: kalau yang satu ini dibiarkan, pencurian sawit akan merajalela.
 > Berkas dinyatakan lengkap. Di sidang pertama, hakim menatap Mbah Darmi yang duduk membungkuk, lalu menatapmu lebih lama.
 ! Efek jera bukan alasan untuk memaksakan pasal yang tidak sesuai fakta. Penuntut umum wajib menilai berkas secara objektif, termasuk hal yang meringankan tersangka.
+< sutan: Saya tahu Bapak orang yang bisa diajak berpikir panjang.
+sutan: Kami tidak butuh dua puluh tujuh ribu itu, Pak Kajari. Kami butuh orang takut memungut. Kalau dimaafkan, besok yang datang satu kampung.
+you: Yang Bapak minta ini hukuman, atau pagar?
 ? Perusahaan menolak berdamai. Bagaimana perkara ini diselesaikan?
 * [10 i+2 l+2 ?darmi_pasal_tepat +darmi_dimaafkan ->2551] Minta pemaafan hakim (Pasal 54 ayat (2) KUHP), dan minta Seksi Intel memetakan asal empat puluh dua laporan itu.
 > Putusan hakim satu halaman: Mbah Darmi terbukti memungut brondolan, dan hakim tidak menjatuhkan pidana. Mbah Darmi mencium tangan Fadli, lalu tanganmu. Sore itu Ningsih masuk ruanganmu membawa peta yang penuh titik merah.
 ! Penghentian penuntutan berdasarkan keadilan restoratif membutuhkan perdamaian dengan korban. Bila korban menolak, KUHP baru masih memberi jalan: hakim dapat tidak menjatuhkan pidana dengan mempertimbangkan ringannya perbuatan, keadaan pribadi pelaku, dan keadaan saat perbuatan terjadi. Penuntut umum dapat memintanya dalam tuntutan.
+< fadli: Saya akan minta hakimnya memaafkan. Dua belas tahun jadi jaksa, Pak, baru sekali ini saya menulis kalimat itu.
 * [7 +darmi_dimaafkan] Minta pemaafan hakim di sidang. Empat puluh dua laporan lainnya biar ditangani penyidiknya masing-masing.
 > Mbah Darmi dimaafkan. Laporan-laporan lain terus berdatangan ke Polsek, satu per minggu, dari dua desa yang sama.
 ! Permintaan pemaafan hakim tepat. Namun pola laporan pidana yang menyasar warga yang menolak menjual tanah patut diperiksa, karena hukum pidana bisa dipakai sebagai alat tekan dalam sengketa tanah.
+< fadli: Yang empat puluh dua lagi, Pak?
+< you: Satu-satu dulu.
 * [3 i-1] Tuntut denda ringan sebagai jalan tengah. Perusahaan merasa didengar, dan Mbah Darmi tidak sampai dipenjara.
 > Denda dibayar patungan warga dengan uang receh dalam kantong plastik. Sutan Harahap mengunggah salinan putusan di papan pengumuman kebun: "Ini akibatnya."
 ! Tuntutan didasarkan pada fakta, kesalahan, dan tujuan pemidanaan, bukan untuk memuaskan pelapor.
+< you: Denda saja. Yang paling kecil.
+< fadli: Paling kecil untuk siapa, Pak?
 
 === 2551 | Empat Puluh Dua Titik Merah
 @branch 2502
@@ -117,17 +147,26 @@ ningsih: Empat puluh dua laporan, Pak. Pelapornya satu orang: staf legal kebun. 
 narrator: Di peta, titik-titik merah bergerombol di Sungai Rambai dan Lubuk Tua. Laporan pertama dibuat dua hari setelah warga menolak harga ganti rugi dalam rapat desa.
 ningsih: Satu lagi. Saya minta data ke Kantor Pertanahan. Hak guna usaha PT Kemuning Agro Lestari habis tiga tahun lalu. Permohonan perpanjangannya mencakup ladang dua desa itu.
 narrator: Jadi kebun itu menanam di atas tanah yang izinnya sudah habis, dan melaporkan pencurian terhadap orang-orang yang tanahnya hendak dimasukkan ke izin baru.
+you: Pencuri yang mana, sebenarnya, yang sedang kita bicarakan ini, Bu Ningsih?
+ningsih: Saya juga mulai bingung, Pak. Itu sebabnya saya pakai pin warna merah semua.
 sutan: (di telepon) Pak Kajari, saya dengar Intel Bapak minta data HGU kami. Itu urusan perdata dan pertanahan, Pak. Bukan urusan kejaksaan, kan?
 ? Apa langkah Kejari?
 * [10 i+2 l+2 +hgu_diperiksa +b_hgu_kemuning] Gelar perkara bersama Kapolres, laporkan status HGU-nya, dan perintahkan penyelidikan pidana khusus bila datanya mendukung.
 > Kapolres datang sendiri ke gelar perkara. Tiga puluh sembilan laporan dihentikan karena tidak cukup bukti. Kantor Pertanahan membekukan permohonan perpanjangan HGU sampai batas ladang warga diukur ulang. Sutan Harahap berhenti menelepon.
 ! Laporan pidana yang dipakai untuk menekan warga dalam sengketa tanah dapat diuji melalui gelar perkara. Pemanfaatan tanah negara tanpa hak yang sah dapat menimbulkan kerugian negara, dan kejaksaan berwenang menyelidikinya bila unsur tindak pidana korupsi terpenuhi.
+< you: Betul, Pak Sutan, izin tanah memang urusan pertanahan. Tapi kalau seseorang memakai laporan polisi untuk mengosongkan ladang orang, itu sudah pindah ke meja saya.
 * [5 +b_hgu_kemuning] Teruskan data HGU kepada Kantor Pertanahan yang berwenang. Empat puluh dua laporan pidana itu urusan polisi.
 > Kantor Pertanahan mencatat suratmu. Laporan-laporan baru tetap datang, meski lebih jarang.
 ! Meneruskan data adalah langkah awal yang benar, tetapi pola kriminalisasi juga perlu diuji bersama penyidik.
+< you: Datanya kita kirim ke yang berwenang.
+< ningsih: Pin-nya saya cabut, Pak?
+< you: Biarkan dulu.
 * [2 i-2 t+5] Panggil Sutan Harahap ke kantor dan peringatkan dia secara pribadi. Orang terpandang biasanya berhenti kalau diberi muka.
 > Sutan datang dengan dua pengacara dan perekam suara. Seminggu kemudian, keluhan "Kajari mengintimidasi investor" sampai ke Kejati.
 ! Peringatan pribadi di luar prosedur tidak punya kekuatan hukum dan mudah dipelintir. Gunakan jalur resmi.
+< you: Kita bicara dari hati ke hati saja, Pak Sutan.
+< sutan: Dengan senang hati. Saya bawa dua orang hati.
+narrator: Kemudian datang musim kampanye, dan seluruh kabupaten mulai berbicara lebih keras. Baliho Bu Wardah menutupi pohon-pohon di jalan provinsi. Baliho Rangga dari kain bekas spanduk pupuk; kalau hujan, merek pupuknya muncul lagi.
 
 === 2503 | Amplop Digital
 @place Sentra Gakkumdu · Kantor Bawaslu Bukit Kemuning
@@ -139,6 +178,8 @@ sutan: (di telepon) Pak Kajari, saya dengar Intel Bapak minta data HGU kami. Itu
 teguh: Tiga ribu seratus dua belas pemilih, Pak. Pesannya sama. Tim Nomor 1 sudah melapor, lengkap dengan tangkapan layar, dan minta Rangga dibatalkan.
 narrator: Undang-undang pilkada menghitung waktu dalam hari. Pengawas, penyidik, jaksa, dan hakim masing-masing punya tenggat sempit. Terlambat satu hari, perkara gugur.
 rangga: (datang sendiri, tanpa pengacara) Saya tidak tahu apa-apa soal KilatPay, Pak. Kalau saya punya enam ratus juta, saya pakai buat baliho.
+you: Kalau bukan Bapak yang mengirim, siapa yang untung kalau orang percaya itu dari Bapak?
+rangga: Kalau saya dibatalkan? Tinggal satu nama di surat suara, Pak.
 ningsih: Kami cek lima puluh penerima. Ada yang aneh, Pak: semuanya peminjam DanaKilat, dan semuanya sedang menunggak.
 narrator: DanaKilat. Kilat Data. Nama itu mengikutimu dari Waringin sampai ke bukit ini.
 narrator [?danakilat_curiga]: Kamu ingat Bram Sasongko di Waringin, dan caranya mengucapkan "prosedur grup global" seperti orang berdoa.
@@ -146,22 +187,34 @@ narrator [?danakilat_curiga]: Kamu ingat Bram Sasongko di Waringin, dan caranya 
 * [10 i+2 l+2 +b_topup_kilatpay +b_sumber_topup +b_daftar_penunggak] Minta data transaksi resmi ke KilatPay dan PPATK, dan jangan menyimpulkan pengirim dari isi pesannya.
 > Data resmi tiba dalam empat hari. Dananya bukan dari tim Nomor 2. Rekening penampungnya milik PT Mitra Survei Kemuning, konsultan yang dibayar tim Nomor 1. Pesan "Ingat No. 2" ternyata umpan: tujuannya membuat Rangga dibatalkan.
 ! Alat bukti elektronik harus diperoleh secara sah agar dapat dipakai di persidangan. Isi pesan tidak membuktikan siapa pengirimnya; aliran dana yang membuktikannya. Pasal 187A UU Pilkada mengancam pidana pemberi uang untuk memengaruhi pemilih, dan juga penerimanya.
+< you: Isi pesan itu cuma isi pesan. Saya mau tahu siapa yang mengisi saldonya.
+< teguh: Empat hari untuk data, tiga hari untuk gelar perkara. Kita punya sisa satu hari, Pak.
+< you: Kalau begitu jangan ada yang sakit.
 * [5 +b_topup_kilatpay] Periksa Rangga dan tim kampanyenya sebagai terlapor. Pesannya jelas menyebut Nomor 2, dan tenggatnya menghitung hari.
 > Rangga diperiksa dua hari, dan judul "Calon Nomor 2 Diperiksa Politik Uang" memenuhi grup percakapan. Data transaksi baru datang setelah tenggat lewat.
 ! Kesimpulan dari isi pesan tanpa penelusuran aliran dana membuka peluang penjebakan, dan tenggat pilkada tidak memberi waktu untuk memperbaiki langkah yang keliru.
+< you: Pesannya menyebut nomor dua. Mulai dari nomor dua.
+< rangga: Saya punya dua kemeja, Pak. Yang hari ini saya pakai untuk diperiksa. Yang satu lagi untuk debat.
 * [0 i-8 t+5 END:calon_dijebak] Teruskan laporan tim Nomor 1, dan rekomendasikan agar Rangga dibatalkan. Ratusan tangkapan layar yang sama sudah cukup.
 > Rangga dibatalkan sebagai calon. Wardah menang tanpa lawan. Tiga bulan kemudian, data transaksi KilatPay akhirnya tiba di mejamu, dan kamu membacanya sendirian di ruang kerja yang sangat sunyi.
 ! Pembatalan pasangan calon karena politik uang yang terstruktur, sistematis, dan masif memerlukan pembuktian ketat oleh lembaga yang berwenang. Tangkapan layar tanpa penelusuran sumber dana mudah dipalsukan.
+< you: Tangkapan layarnya terlalu banyak untuk disebut kebetulan.
+< teguh: Tangkapan layarnya terlalu sama, Pak, kalau boleh saya bilang.
+narrator: Di lorong Bawaslu, seorang penjual gorengan berdiri mencengkeram ponselnya. "Dua ratus ribu itu langsung hilang, Pak. Dipotong utang. Saya belum sempat jadi orang yang disuap."
 ? Pidana politik uang juga mengancam penerima. Siapa yang dikejar lebih dulu?
 * [10 i+2 l+2 ?b_sumber_topup +gakkumdu_fokus_pemberi ->2552] Pemberi dan pengaturnya. Penerima yang terjerat utang diperiksa sebagai saksi, dan kantor konsultannya digeledah dengan izin.
 > Surat izin penggeledahan terbit pukul empat sore. Pukul lima, tim Gakkumdu berdiri di depan ruko nomor tiga di jalan provinsi, kantor sebuah "lembaga survei" yang papan namanya baru dicat.
 ! Penuntut umum menimbang prioritas berdasarkan peran dan kesalahan. Penerima yang dipilih karena kerentanannya tetap dapat dimintai keterangan, tetapi pengatur skema adalah sasaran utama.
+< you: Orang yang menerima dua ratus ribu itu lapar. Orang yang membagi enam ratus juta itu punya rencana. Kita cari yang punya rencana.
 * [5 +gakkumdu_fokus_pemberi] Pemberinya saja, tanpa penggeledahan. Izin pengadilan memakan waktu yang tidak kita punya.
 > Konsultan Mitra Survei datang memenuhi panggilan dengan cerita tentang "dana riset". Laptop-laptopnya tidak pernah diperiksa.
 ! Fokus pada pemberi sudah tepat, tetapi tanpa penggeledahan yang sah, bukti elektronik di kantor konsultan bisa hilang.
+< teguh: Kantornya tidak digeledah, Pak?
+< you: Tidak ada waktunya. Panggil saja orangnya.
 * [2 i-2] Semua penerima diproses juga. Undang-undang mengancam keduanya, dan hukum harus berlaku sama bagi siapa pun.
 > Tiga ribu nama dipanggil. Kantor Bawaslu penuh ibu-ibu yang menangis dan bapak-bapak yang membawa surat utang. Tenggat lewat sebelum satu pun konsultan diperiksa.
 ! Kesamaan di depan hukum tidak berarti semua perkara diperlakukan seragam tanpa menimbang peran dan kesalahan. Sumber daya yang terbatas harus diarahkan ke pengatur skema.
+< fadli: Tiga ribu orang, Pak. Kursi tunggu kita dua belas.
 
 === 2552 | Ruko Nomor Tiga
 @branch 2503
@@ -175,16 +228,21 @@ narrator: Kantor itu lebih mirip ruang kendali daripada kantor survei. Enam laya
 narrator: Di pojok layar ada logo kecil: PKDD. Pusat Kajian Demokrasi Digital. Di bawahnya: "Model Persuasi v0.3 · Uji Coba Kabupaten".
 ningsih: Pak, menurut resepsionis, analis PKDD-nya berangkat ke bandara satu jam lalu. Namanya Aldo Wirasena. Laptopnya ikut.
 narrator: Di meja yang ditinggalkan Aldo ada invoice tercetak: "Uji coba model persuasi tingkat kabupaten. Sumber data: mitra KDN." KDN. Kilat Data Nusantara.
+narrator: Di layar paling kiri, sebuah baris berkedip. Kamu mendekat. Desa: Lubuk Tua. Nama: Darmi. Umur: 71. Tunggakan: 0. Catatan: "Berpengaruh. Pernah viral. Dekati lewat cucu."
 ? Server masih menyala di sini, dan orang yang mengisinya sedang menuju pesawat. Mana yang kamu dahulukan, dan dengan cara apa?
 * [10 i+2 l+2 +b_pkdd_kemuning ->2553] Sita server dengan salinan forensik ber-hash, minta penyidik memanggil Aldo, dan susul ke bandara bersama mereka.
 > Penyidik forensik mulai menyalin server. Kamu dan dua penyidik Gakkumdu masuk mobil. Bandara provinsi satu jam perjalanan. Pesawat Aldo berangkat satu jam lima belas menit lagi.
 ! Penyitaan bukti elektronik harus terdokumentasi agar keasliannya dapat diuji. Pencegahan ke luar negeri dan pemanggilan saksi dilakukan oleh pejabat yang berwenang menurut hukum acara dan UU Keimigrasian.
+< you: Jangan ada yang menyentuh papan ketik sebelum ahlinya mulai menyalin. Dua orang ikut saya. Kalau analis itu membawa kepalanya ke Jakarta, server ini cuma lemari besi yang hangat.
 * [6 +b_pkdd_kemuning ->2504] Sita servernya dengan berita acara dan biarkan analisnya pergi. Ia hanya pegawai, dan yang kita cari ada di mesin itu.
 > Server diangkut ke kantor Gakkumdu. Malam itu, akses jarak jauh ke server dicabut dari suatu tempat di ibu kota. Untung salinannya sudah dibuat.
 ! Penyitaan yang terdokumentasi menjaga bukti. Namun saksi kunci yang membawa perangkat lain juga perlu dipanggil.
+< you: Mesinnya tidak bisa naik pesawat. Itu saja yang kita butuhkan.
 * [1 i-4 +bukti_cacat ->2504] Salin isi server ke diska lepas milikmu sekarang juga sebelum dihapus dari jauh. Berita acara bisa menyusul.
 > Diska lepas itu penuh dalam dua puluh menit. Di persidangan nanti, Hadi Prasetyo akan bertanya satu kalimat: "Diska siapa itu, dan di mana ia bermalam?"
 ! Bukti elektronik yang disalin tanpa prosedur dan tanpa berita acara rentan ditolak karena keaslian dan rantai penguasaannya tidak dapat dibuktikan.
+< ningsih: Pak, itu diska lepas yang Bapak pakai untuk foto keluarga.
+< you: Masih ada tempatnya.
 
 === 2553 | Gerbang Keberangkatan
 @branch 2552
@@ -198,16 +256,22 @@ narrator: Ruang tunggu gerbang 4 penuh penumpang dan ponsel yang siap merekam ap
 aldo: Saya cuma analis, Pak. Saya bikin model. Saya tidak pernah pegang uang. Saya tidak tahu siapa bayar siapa.
 narrator: Petugas imigrasi menggeleng kepada penyidik: belum ada surat pencegahan di sistem. Aldo warga negara Indonesia dengan tiket yang sah.
 narrator: Di layar ponselnya yang menyala, sekilas kamu melihat jadwal: "Fase 2 · H-1 · 04.00 · 14 desa".
+aldo: Itu cuma kolom, Pak. Di layar saya mereka cuma kolom. "Kerentanan nol koma tujuh." Saya tidak pernah ketemu orangnya.
+you: Saya bertemu salah satunya. Umurnya tujuh puluh satu. Ia dibonceng cucunya.
 ? Pintu gerbang hampir ditutup, dan seluruh buktinya ada di ransel yang ia peluk. Apa yang kamu lakukan?
 * [10 i+3 l+2 +aldo_saksi +b_jadwal_fajar ->2554] Biarkan penyidik menyerahkan panggilan saksi secara resmi, dan jelaskan bahwa ia bisa datang sebagai saksi yang membantu.
 > Aldo menatap surat panggilan itu lama. Lalu ia membuka ponselnya sendiri dan menunjukkan jadwal fase dua kepada penyidik. "Saya bikin modelnya. Saya tidak mau jadi yang dihukum karenanya." Ia membatalkan penerbangannya.
 ! Saksi wajib memenuhi panggilan yang sah, tetapi tidak dapat ditahan tanpa dasar hukum. Bujukan yang jujur tentang status dan perlindungan saksi lebih efektif daripada paksaan, dan hasilnya sah dipakai.
+< you: Anda tidak ditahan. Tidak ada yang akan memegang ransel itu. Anda dipanggil sebagai saksi, hari Senin, dan boleh didampingi pengacara. Kalau tetap mau naik pesawat, silakan. Saya cuma berharap Anda membaca suratnya dulu sebelum pintunya ditutup.
 * [0 i-8 t+5 END:kajari_viral] Hadang dia di depan pintu gerbang dan rampas laptopnya. Lima menit lagi pesawat itu membawa pergi seluruh buktinya.
 > Video berdurasi empat puluh detik itu sudah beredar sebelum kamu kembali ke mobil: "Kajari Arogan Rampas Laptop Penumpang". Malam itu juga, nomormu masuk daftar pemeriksaan bidang pengawasan.
 ! Pejabat penegak hukum tidak berwenang menahan orang atau merampas barang tanpa dasar hukum dan prosedur. Tindakan sewenang-wenang merusak perkara dan dapat menjadi pelanggaran disiplin maupun pidana.
+< narrator: Kamu melihat pintu, kamu melihat ransel, dan kamu tidak melihat empat puluh ponsel yang sudah terangkat di kiri-kananmu.
 * [5 ->2504] Biarkan dia terbang. Servernya sudah di tangan kita, dan menahan orang tanpa dasar hanya memberi pengacaranya senjata.
 > Pesawat Aldo lepas landas tepat waktu. Kamu kembali ke Bukit Kemuning dengan server di bagasi. Sepanjang jalan menanjak, yang kamu pikirkan justru ransel yang dipeluknya.
 ! Membiarkan saksi pergi tanpa panggilan resmi bukan pelanggaran, tetapi kesempatan memperoleh keterangan kunci hilang.
+< you: Selamat jalan, Mas Aldo.
+< aldo: (ragu-ragu) Itu saja?
 
 === 2504 | Masa Tenang
 @place Rumah Dinas Kajari Bukit Kemuning
@@ -217,6 +281,10 @@ narrator: Di layar ponselnya yang menyala, sekilas kamu melihat jadwal: "Fase 2 
 @note Masa tenang tiga hari. Konsultan tim Nomor 1 diperiksa. Hadi Prasetyo tiba sebagai kuasa hukum PT Mitra Survei Kemuning, dan rumah dinasmu mulai difilmkan dari mobil yang diparkir di seberang jalan.
 narrator: Hadi Prasetyo duduk di ruang tamu rumah dinasmu seperti tamu yang sudah lama diundang. Ia memuji kopi Bukit Kemuning, menolak gula, dan tidak menyentuh cangkirnya.
 hadi: Klien saya hanya lembaga survei, Pak Kajari. Survei bukan kejahatan. Dan Bu Wardah, kebetulan, punya banyak teman di Kejaksaan Agung.
+you: Banyak sekali yang kebetulan Bapak ketahui, Pak Hadi.
+hadi: Pekerjaan saya memang mengetahui kebetulan. Boleh saya jujur? Waringin, Tanjung Sela, sekarang bukit ini. Setiap kali saya membela orang, di seberang meja selalu ada Anda. Klien saya mulai bertanya apakah saya yang membawa sial.
+you: Klien yang mana?
+hadi: (berdiri, mengancingkan jas) Kopinya enak. Sayang kalau dingin.
 narrator [?salinan_wiratama]: Hadi menambahkan, ringan: "Oh, dan soal kardus buku pribadi dari Tanjung Sela itu. Saya kira Bapak tidak ingin itu jadi pembicaraan."
 narrator: Malam itu, ponselmu menerima video: rumah dinasmu difilmkan dari mobil, lampu kamarmu menyala. Teksnya pendek: "Pak Kajari tinggal sendiri, ya?"
 ningsih: Informan saya di Lubuk Tua bilang, Pak. Ada pembagian amplop tunai dini hari sebelum pencoblosan. "Serangan fajar". Empat belas desa. Koordinatornya Kaswadi.
@@ -233,22 +301,31 @@ ningsih: Informan saya di Lubuk Tua bilang, Pak. Ada pembagian amplop tunai dini
 * [10 l+2] Lubuk Tua. Kaswadi tiba di sana pukul 04.05 dan baru pergi pukul 04.30.
 > Ningsih menancapkan jarum merah di balai dusun Lubuk Tua. "Dua puluh menit," katanya. "Itu waktu yang kita punya, dan tidak lebih."
 ! Urutan selisih: Air Hitam (tiba 02.45, pergi 03.10), Batu Kuda (03.20–03.45), Lubuk Tua (04.05–04.30), Talang Jaya (04.55), Sungai Rambai. Pukul 04.10 ia ada di Lubuk Tua.
+< teguh: Dua desa pertama tidak bisa kita selamatkan, Pak.
+< you: Tidak. Tapi dua belas yang lain masih tidur.
 * [4] Batu Kuda. Itu desa kedua, dan dua desa pertama memakan waktu satu setengah jam.
 > Teguh menghitung ulang dengan kalender tahapan pilkadanya sebagai alas. "Pukul 04.10 Batu Kuda sudah kosong, Pak. Lubuk Tua." Jarumnya dipindahkan sepuluh menit sebelum tim berangkat.
 ! Kaswadi berada di Batu Kuda pukul 03.20 sampai 03.45. Pukul 04.10 ia sudah di desa ketiga, Lubuk Tua (04.05–04.30).
 * [3] Talang Jaya. Lebih aman menunggu satu desa di depan daripada mengejar dari belakang.
 > "Di Talang Jaya dia baru tiba pukul lima kurang lima," kata Ningsih. "Tiga desa sudah selesai dibagi." Kalian memilih Lubuk Tua, tempat ia seharusnya berada pukul 04.10.
 ! Menunggu di depan berarti membiarkan satu desa lagi selesai dibagi. Pukul 04.10 Kaswadi berada di Lubuk Tua (04.05–04.30), dan baru tiba di Talang Jaya pukul 04.55.
+narrator: Kalian bertiga berdiri mengelilingi peta itu. Tidak ada yang mau menjadi orang pertama yang duduk. Jam dinding rumah dinas berbunyi sebelas kali, terlambat empat menit.
 ? Bagaimana kamu menanggapi informasi serangan fajar itu?
 * [10 i+2 l+2 +b_serangan_fajar ->2554] Gerakkan Sentra Gakkumdu untuk patroli dan tangkap tangan sesuai wewenangnya, dengan jaksa mendampingi agar buktinya sah sejak awal.
 > Rapat Gakkumdu selesai pukul satu dini hari. Teguh Santosa membagi peta empat belas desa kepada tim patroli. Polres menempatkan dua anggota di depan rumah dinasmu. Kamu tidak tidur.
 ! Tangkap tangan politik uang dilakukan pengawas pemilu dan penyidik dalam kerangka Sentra Gakkumdu; pendampingan jaksa sejak awal menjaga kecukupan dan keabsahan bukti. Ancaman terhadap penegak hukum dilaporkan, bukan dipendam.
+< you: Jaksa berdiri di belakang petugas, tidak di depannya. Tugas kita malam ini cuma memastikan bahwa apa yang mereka temukan masih bisa kita pakai besok lusa.
 * [5 +patroli_umum] Minta Bawaslu memperbanyak patroli. Penindakan menunggu laporan masuk, supaya Kejari tidak dituduh memihak salah satu calon.
 > Patroli berjalan, tetapi tidak tahu ke mana harus melihat. Pagi harinya, tiga laporan masuk dari desa yang berbeda, dan semuanya tanpa barang bukti.
 ! Patroli umum bermanfaat sebagai pencegahan, tetapi informasi intelijen yang spesifik semestinya diteruskan kepada tim yang berwenang menindak.
+< teguh: Menunggu laporan, Pak? Orang yang baru menerima amplop jarang melapor.
 * [2 i-2 t+10] Turun sendiri ke desa bersama staf intel yang menyamar. Setelah kebocoran kemarin, kamu tidak percaya siapa pun malam ini.
 > Kalian berkeliling tiga jam di jalan berlumpur dan tidak menemukan apa pun. Kaswadi, yang sudah diberi tahu seseorang, memindahkan pembagian ke dua jam lebih awal.
 ! Kajari memimpin dan mengoordinasikan, bukan menjalankan operasi lapangan di luar kewenangan dan tanpa tim yang berwenang. Langkah sendirian juga membahayakan keselamatan.
+< ningsih: Saya ikut, Pak. Tapi kalau ada yang tanya, saya sedang mengantar Bapak mencari angin.
+ibu: (telepon) Kok belum tidur? Ini jam dua.
+you: Ibu juga belum.
+ibu: Ada pesanan toga. Besok ada anak orang yang mau jadi hakim. Ibu periksa jahitannya dua kali.
 
 === 2554 | Serangan Fajar
 @branch 2504
@@ -260,6 +337,8 @@ ningsih: Informan saya di Lubuk Tua bilang, Pak. Ada pembagian amplop tunai dini
 @note Pukul empat pagi di hari pencoblosan, tim Gakkumdu menangkap tangan Kaswadi dan dua relawan membagikan amplop di balai dusun Lubuk Tua. Di jok motornya: Rp380 juta dalam amplop dan daftar nama yang dicetak dengan kop kecil "PKDD".
 narrator: Kabut turun di Lubuk Tua. Di balai dusun, antrean warga bubar seperti kawanan burung ketika lampu senter menyala. Kaswadi tidak lari. Ia duduk di bangku dan menyalakan rokok.
 kaswadi: Saya ini cuma kurir, Pak. Yang pegang daftar itu orang Jakarta. Yang pegang uang, ajudan Ibu. Saya bisa sebut semuanya. Asal saya pulang hari ini.
+you: "Ibu" yang mana?
+kaswadi: Pak Kajari, saya ini sudah lima kali pilkada. Kalau saya sebut sekarang, harganya turun.
 narrator: Daftar nama di tangan penyidik dicetak rapi: nama, desa, jumlah utang di DanaKilat, dan satu kolom berjudul "Tekanan efektif". Di bawahnya, kop kecil PKDD.
 narrator [?aldo_saksi]: Aldo, yang datang bersama tim sebagai saksi, menatap daftar itu dan memalingkan wajah. "Kolom terakhir itu saya yang bikin," katanya pelan.
 narrator: Matahari belum terbit. Pukul tujuh, tempat pemungutan suara dibuka.
@@ -267,12 +346,19 @@ narrator: Matahari belum terbit. Pukul tujuh, tempat pemungutan suara dibuka.
 * [10 i+3 l+2 +kaswadi_tertangkap +pilkada_bersih] Tidak ada janji pembebasan. Uji keterangannya, dan jadikan kerja samanya pertimbangan dalam tuntutan.
 > Kaswadi mengisap rokoknya sampai habis. Lalu ia menyebut tiga nama: ajudan Bu Wardah, direktur Mitra Survei, dan "orang PKDD yang tidak pernah datang". Berkasnya dilimpahkan dalam tenggat. Dua minggu kemudian, ia divonis, dan pengatur skemanya ikut duduk di kursi terdakwa.
 ! Penuntut umum tidak berwenang menjanjikan pembebasan. Kerja sama tersangka dapat dihargai melalui tuntutan yang lebih ringan sesuai hukum, setelah keterangannya diuji dengan bukti lain.
+< you: Tidak ada pulang hari ini, Pak Kaswadi. Yang ada kopi, pengacara, dan orang yang menulis. Apa yang Bapak sebut akan diuji satu-satu, dan hasilnya saya sampaikan ke hakim. Itu tawaran saya.
+< kaswadi: Yang dulu-dulu lebih gampang orangnya.
 * [5 +kaswadi_tertangkap +pilkada_bersih] Proses Kaswadi saja. Keterangannya tentang pihak lain tidak perlu dikejar, karena tenggat pidana pemilu terlalu sempit.
 > Kaswadi divonis. Ajudan Bu Wardah tidak pernah dipanggil. Di pengadilan, Kaswadi menoleh ke meja penuntut umum dan mengangkat bahu. Ia sudah menawarkan semuanya.
 ! Pemrosesan pelaku lapangan sudah benar, tetapi keterangan tentang pengatur skema semestinya ditindaklanjuti selama tenggat masih memungkinkan.
+< kaswadi: Bapak tidak mau tahu siapa ajudannya?
+< you: Tenggatnya tidak cukup.
 * [1 i-5] Lepaskan Kaswadi sekarang kalau ia mau menandatangani pernyataan yang menyebut Bu Wardah. Ikan kecil ditukar ikan besar.
 > Kaswadi menandatangani apa saja yang kamu sodorkan. Di sidang, ia mencabut semuanya: "Saya ditekan Kajari." Hadi Prasetyo tersenyum di kursi penonton.
 ! Melepaskan tersangka tangkap tangan sebagai imbalan keterangan tidak ada dasarnya dalam hukum acara dan merusak nilai keterangan itu sendiri.
+< you: Teken di sini, dan Bapak bisa pulang sebelum subuh.
+< kaswadi: Bapak yang mengetik namanya, atau saya?
+narrator: Pukul tujuh, pintu TPS dibuka. Mbah Darmi datang paling pagi dengan kebaya hijau. Ia lama sekali di bilik suara. Ketika keluar, ia mengangkat kelingkingnya yang ungu ke arahmu seperti anak kecil memamerkan gigi tanggal.
 
 === 2505 | Kemuning Memilih
 @place Kejari Bukit Kemuning · Halaman Depan
@@ -286,22 +372,34 @@ narrator [?darmi_dimaafkan]: Mbah Darmi mengirim sekantong kopi dari pekarangann
 narrator [?hgu_diperiksa]: Pengukuran ulang tanah selesai. Ladang Sungai Rambai dan Lubuk Tua dikeluarkan dari permohonan HGU. Penyelidikan pidana khusus atas pemanfaatan tanah negara tanpa hak naik ke penyidikan.
 rangga [?pilkada_bersih]: Saya tidak tahu harus berterima kasih atau tidak, Pak. Kata orang, Kajari tidak boleh dekat dengan bupati.
 narrator: Di mejamu, invoice PKDD dalam kantong bukti: "Uji coba model persuasi tingkat kabupaten." Uji coba. Artinya ada rencana yang lebih besar.
-endah: (telepon) Saya Kajati Nusa Karya sekarang, {nama}. Laporanmu soal pilkada sampai ke meja saya. Setahun di Bukit Kemuning, dan kamu sudah membuat Jakarta bertanya-tanya. Saya butuh Asisten Tindak Pidana Khusus. Bank Karya. Ada debitur yang tidak pernah ada. Ribuan. Beberapa namanya akan kamu kenali.
+endah: (telepon) Saya Kajati Nusa Karya sekarang, {nama}. Laporanmu soal pilkada sampai ke meja saya. Setahun di Bukit Kemuning, dan kamu sudah membuat Jakarta bertanya-tanya.
+endah: Saya butuh Asisten Tindak Pidana Khusus. Bank Karya. Ada debitur yang tidak pernah ada. Ribuan. Beberapa namanya akan kamu kenali.
 endah: Saya juga menerima surat bercap merpati. Isinya sama dengan yang kamu terima, kata demi kata: "Kamu sudah sampai batang. Batang lebih mudah ditebang daripada akar."
+you: Bu, merpati itu menulis kepada kita berdua. Kata demi kata. Dia ingin kita tahu bahwa kita sama-sama membaca.
+endah: (lama tidak menjawab) Atau dia cuma malas mengetik dua kali.
 ? Apa yang kamu lakukan dengan temuan tentang PKDD dan Kilat Data?
 * [10 i+2 l+2 ?b_pkdd_kemuning +pkdd_dilaporkan] Kirim nota resmi ke Kajati dan Kejaksaan Agung beserta bukti ber-hash, dan teruskan dugaan pelanggaran data pribadinya.
 > Notamu dicatat dengan nomor agenda. Endah membalas satu kalimat: "Simpan juga salinan resminya di Kejati. Ini akan dibutuhkan lagi, lebih besar dari kabupatenmu." Kamu menggarisbawahi dua kata, "lebih besar", dan berharap sekali ini ia keliru.
 ! Perkara yang melampaui wilayah hukum Kejari dilaporkan secara berjenjang agar ditangani satuan kerja yang berwenang. Pemrosesan data pribadi tanpa dasar yang sah dapat dipidana menurut UU 27/2022 tentang Pelindungan Data Pribadi.
+< you: Saya tulis apa adanya: ini percobaan, bukan perkara lokal. Yang di Jakarta boleh mengabaikannya, asal mengabaikannya tertulis.
 * [5] Tuntaskan perkara pilkada di wilayahmu. Yayasan di ibu kota berada di luar daerah hukum Kejari Bukit Kemuning.
 > Berkas PKDD masuk lemari arsip Kejari Bukit Kemuning. Bertahun-tahun kemudian, seseorang akan mencarinya dan menemukan debu.
 ! Kewenangan Kejari memang terbatas wilayahnya, tetapi temuan yang melampaui wilayah sebaiknya dilaporkan kepada satuan kerja yang lebih tinggi.
+< ningsih: Jadi yang di ibu kota kita biarkan, Pak?
+< you: Kita tidak punya jangkauannya, Bu.
 * [1 i-3] Kirim semuanya ke Nadia Suryana. Nota resmi bisa mengendap bertahun-tahun, sedangkan berita terbit besok pagi.
 > Lentera Waringin menerbitkan "Uji Coba di Bukit Kemuning" tiga hari kemudian. PKDD mengganti nama dalam seminggu, dan server mereka sudah kosong sebelum ada yang sempat meminta.
 ! Membocorkan berkas perkara kepada media melanggar kewajiban kerahasiaan dan sering membuat pihak yang diselidiki sempat menghilangkan bukti.
+< nadia: Kamu yakin? Kalau terbit sekarang, mereka tahu kamu punya apa.
+< you: Terbitkan saja.
+narrator: Hujan turun di halaman, jenis hujan pegunungan yang tidak terburu-buru. Endah masih menunggu di ujung telepon. Di sela-sela bunyi hujan kamu mendengar halaman kertas dibalik, satu, dua, seperti ada yang dilewati.
 ? Ke mana kariermu melangkah?
 * [10 i+1 l+1 ->3101] Terima tawaran Endah: promosi ke Kejati Nusa Karya sebagai Asisten Tindak Pidana Khusus.
 > Ningsih memberimu buku bersampul batik yang masih kosong. "Untuk mencatat siapa yang terlalu sering tersenyum di Bandar Karya, Pak." Bus ke ibu kota provinsi berangkat pagi-pagi. Di tas: agenda Endah, bagan kepemilikan SNP, invoice PKDD, dan satu kata yang belum kamu pahami: Kanopi.
 ! Mutasi dan promosi jaksa mengikuti kebutuhan organisasi serta pola tour of duty dan tour of area: pejabat berpindah satuan kerja agar tidak terikat jaringan lokal dan belajar menangani wilayah yang lebih luas.
+< endah: Bagus. Bawa jas hujan. Dan titip salam untuk ibumu.
 * [10 FIN:s2] Tetap di jalur kewilayahan. Bukit Kemuning baru setahun kamu pimpin, dan kabupaten-kabupaten lain masih butuh penjaga.
 > Kamu menolak dengan sopan. Endah terdiam lama di telepon, lalu tertawa kecil. "Saya juga pernah menolak. Sekali. Jaga dirimu, Kajari."
 ! Kepala Kejari memimpin penegakan hukum di wilayahnya. Pengabdian di daerah sama pentingnya dengan jabatan di tingkat yang lebih tinggi, meski SK mutasi tetap datang setiap beberapa tahun.
+< you: Masih ada empat puluh dua titik merah yang perlu dijaga, Bu.
+narrator: Kamu baru menyadarinya di tikungan ketujuh: Endah tidak pernah lupa menitipkan salam untuk Ibu. Ibu tidak pernah bertanya siapa Endah.
