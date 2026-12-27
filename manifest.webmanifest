@@ -1,0 +1,28 @@
+{
+  "name": "JAKSA: Penjaga Keadilan",
+  "short_name": "JAKSA",
+  "description": "Visual novel edukasi tentang tugas dan fungsi Kejaksaan RI. Mulai sebagai calon jaksa, putuskan perkaranya, dan tanggung akibatnya.",
+  "lang": "id",
+  "dir": "ltr",
+  "start_url": "index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1512",
+  "theme_color": "#0b1512",
+  "categories": ["games", "education"],
+  "icons": [
+    { "src": "ikon/ikon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "ikon/ikon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "ikon/ikon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "ikon/ikon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": [
+    { "src": "ikon/layar-ponsel-1.jpg", "sizes": "720x1440", "type": "image/jpeg", "form_factor": "narrow", "label": "Layar judul" },
+    { "src": "ikon/layar-ponsel-2.jpg", "sizes": "720x1440", "type": "image/jpeg", "form_factor": "narrow", "label": "Percakapan" },
+    { "src": "ikon/layar-lebar-1.jpg", "sizes": "1280x800", "type": "image/jpeg", "form_factor": "wide", "label": "Layar judul" },
+    { "src": "ikon/layar-lebar-2.jpg", "sizes": "1280x800", "type": "image/jpeg", "form_factor": "wide", "label": "Percakapan" }
+  ],
+  "shortcuts": [
+    { "name": "Mode Klasik", "url": "classic.html", "icons": [{ "src": "ikon/ikon-192.png", "sizes": "192x192", "type": "image/png" }] }
+  ]
+}

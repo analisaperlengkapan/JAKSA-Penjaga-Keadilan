@@ -242,25 +242,24 @@
     var t = b.bars ? b.bars + ' balok kuning' : b.flowers ? b.flowers + ' melati kuning' : b.stars + ' bintang emas bersudut tiga';
     return t + (info.komando ? ', lis merah tanda pangkat komando' : ', lis coklat tua');
   }
+  // Dasar tanda pangkat digambar oleh CSS (.pangkat), bukan SVG: mode gelap paksa membalik isian SVG yang gelap.
   function badgeSvg(rank) {
     var info = badgeSpec(rank);
     var s = info.spec;
     var body = '';
     var i, n;
     if (s.cadet) {
-      return '<svg viewBox="0 0 40 56" aria-hidden="true" focusable="false">' +
-        '<path d="M9 2h22l2.6 52H6.4z" fill="#0c0b0a" stroke="#f0b51f" stroke-width="2"/>' +
+      return '<span class="pangkat is-siswa"><svg viewBox="0 0 40 56" aria-hidden="true" focusable="false">' +
         '<path d="M7.6 27.5h24.8" stroke="#f0b51f" stroke-width="1.6"/>' + logo(20, 15.5, 7) +
         '<text x="20" y="38.5" text-anchor="middle" font-family="Arial Narrow, Arial, sans-serif" font-weight="700" font-size="9" textLength="19" lengthAdjust="spacingAndGlyphs" fill="#f0b51f">PPPJ</text>' +
-        '<text x="20" y="49.5" text-anchor="middle" font-family="Arial Narrow, Arial, sans-serif" font-weight="700" font-size="9" fill="#f0b51f">VIII</text></svg>';
+        '<text x="20" y="49.5" text-anchor="middle" font-family="Arial Narrow, Arial, sans-serif" font-weight="700" font-size="9" fill="#f0b51f">VIII</text></svg></span>';
     }
     if (s.bars) for (i = 0, n = s.bars; i < n; i += 1) body += '<rect x="12" y="' + (29 - (n - 1) * 3.6 + i * 7.2) + '" width="16" height="4.4" rx=".8" fill="#e9bd22" stroke="#fbe38a" stroke-width=".4"/>';
     if (s.flowers) for (i = 0, n = s.flowers; i < n; i += 1) body += flower(20, (n > 2 ? 30.6 : 31) - (n - 1) * 4.7 + i * 9.4, n > 2 ? 4 : 4.7);
     if (s.stars) for (i = 0, n = s.stars; i < n; i += 1) body += star(20, (n === 4 ? 25.4 : 27.5) - (n - 1) * 5.2 + i * 10.4, 6.6);
-    return '<svg viewBox="0 0 40 56" aria-hidden="true" focusable="false">' +
-      '<path d="M9 2h22l2.6 52H6.4z" fill="#4a3020" stroke="' + (info.komando ? '#e0201c' : '#2f1d12') + '" stroke-width="' + (info.komando ? 2.2 : 1.4) + '" stroke-linejoin="round"/>' +
+    return '<span class="pangkat' + (info.komando ? ' is-komando' : '') + '"><svg viewBox="0 0 40 56" aria-hidden="true" focusable="false">' +
       (s.stars ? '' : logo(20, 10.2, 5.4)) + body +
-      '<text x="20" y="51" text-anchor="middle" font-family="Arial Narrow, Arial, sans-serif" font-weight="700" font-size="7.4" textLength="20" lengthAdjust="spacingAndGlyphs" fill="' + (s.stars ? '#f3dfa0' : '#e9bd22') + '">JAKSA</text></svg>';
+      '<text x="20" y="51" text-anchor="middle" font-family="Arial Narrow, Arial, sans-serif" font-weight="700" font-size="7.4" textLength="20" lengthAdjust="spacingAndGlyphs" fill="' + (s.stars ? '#f3dfa0' : '#e9bd22') + '">JAKSA</text></svg></span>';
   }
   // Logo Kejaksaan yang disederhanakan: timbangan dan pedang di dalam padi dan kapas.
   function logo(cx, cy, r) {
@@ -1023,6 +1022,10 @@
   /* ------------------------------------------------------------------ *
    * Toast
    * ------------------------------------------------------------------ */
+  function hideToast() {
+    clearTimeout(toastTimer);
+    if (els.toast) { els.toast.classList.remove('is-show'); els.toast.hidden = true; }
+  }
   function toast(text) {
     if (!els.toast) return;
     els.toast.textContent = text;
@@ -1031,7 +1034,7 @@
     void els.toast.offsetWidth;
     els.toast.classList.add('is-show');
     clearTimeout(toastTimer);
-    toastTimer = setTimeout(function () { els.toast.classList.remove('is-show'); els.toast.hidden = true; }, 3600);
+    toastTimer = setTimeout(hideToast, 3600);
   }
 
   /* ------------------------------------------------------------------ *
@@ -1043,6 +1046,7 @@
   ];
   function openCodex(tab) {
     clearAuto();
+    hideToast();
     modalTab = tab || 'notes';
     els.modalTabs.innerHTML = TABS.map(function (t) {
       return '<button type="button" data-tab="' + t[0] + '" class="' + (t[0] === modalTab ? 'is-active' : '') + '">' + t[1] + '</button>';
@@ -1159,14 +1163,15 @@
     var w = String(name).replace(/[^A-Za-z0-9 -]/g, '').split(/[ -]+/).filter(function (x) { return x && x !== 'PT' && x !== 'CV'; });
     return ((w[0] || '?').charAt(0) + (w[1] || '').charAt(0)).toUpperCase();
   }
-  function wrapName(name) {
+  function wrapName(name, max, rows) {
     var out = [''];
     String(name).split(' ').forEach(function (w) {
       var last = out[out.length - 1];
-      if (last && (last + ' ' + w).length > 19 && out.length < 2) out.push(w);
+      if (last && (last + ' ' + w).length > max && out.length < rows) out.push(w);
       else out[out.length - 1] = last ? last + ' ' + w : w;
     });
-    if (out[1] && out[1].length > 22) out[1] = out[1].slice(0, 21) + '…';
+    var end = out.length - 1;
+    if (out[end].length > max + 3) out[end] = out[end].slice(0, max + 2) + '…';
     return out;
   }
   function focusNode(id) {
@@ -1204,10 +1209,14 @@
     var links = visibleLinks();
     var maxTier = 1;
     nodes.forEach(function (n) { if (n.tier > maxTier) maxTier = n.tier; });
-    /* Paling banyak enam pelaku per baris; tingkat yang ramai memakai beberapa baris. */
-    var W = 1020;
-    var PER = 6;
-    var LINE = 118;
+    /* Paling banyak enam pelaku per baris; di ponsel susunannya mengikuti lebar layar supaya nama tidak terpotong. */
+    var box = window.getComputedStyle(els.modalBody);
+    var room = els.modalBody.clientWidth - parseFloat(box.paddingLeft) - parseFloat(box.paddingRight) - 2;
+    var narrow = room < 860;
+    var W = narrow ? Math.max(280, Math.floor(room)) : 1020;
+    var PER = narrow ? Math.min(6, Math.max(2, Math.floor(W / 104))) : 6;
+    var LINE = narrow ? 134 : 118;
+    var CHARS = narrow ? Math.min(19, Math.floor((W / PER - 6) / 7.6)) : 19;
     var HEAD = 40;
     var pos = {};
     var tiers = [];
@@ -1243,6 +1252,18 @@
     var rowOf = {};
     tiers.forEach(function (tr) { rowOf[tr.t] = tr; });
     nodes.forEach(function (n) { var q = pos[n.id]; q.y = rowOf[n.tier].y + HEAD + q.line * LINE + 34; });
+    /* Nama tidak diberi garis tepi: mode gelap paksa di sebagian peramban membaliknya menjadi putih.
+       Sebagai gantinya benang merah dipotong di belakang nama. */
+    var gaps = '';
+    nodes.forEach(function (n) {
+      var q = pos[n.id];
+      n.lines = wrapName(n.name, CHARS, narrow ? 3 : 2);
+      n.lines.forEach(function (w, i) {
+        var half = Math.round(w.length * 3.9 + 5);
+        gaps += 'M' + (q.x - half) + ' ' + (q.y + 36 + i * 16) + 'h' + half * 2 + 'v16h' + -half * 2 + 'z';
+      });
+    });
+    s += '<g clip-path="url(#thread-clip)">';
     links.forEach(function (l) {
       var a = pos[l.from];
       var b = pos[l.to];
@@ -1250,15 +1271,16 @@
       var my = a.y === b.y ? a.y - 60 : (a.y + b.y) / 2;
       s += '<path d="M' + a.x + ' ' + a.y + 'C' + a.x + ' ' + my + ' ' + b.x + ' ' + my + ' ' + b.x + ' ' + b.y + '" class="thread" data-a="' + esc(l.from) + '" data-b="' + esc(l.to) + '"/>';
     });
+    s += '</g>';
     nodes.forEach(function (n) {
       var q = pos[n.id];
       var face = M.nodeFace[n.id] || (D.cast[n.id] ? n.id : '');
       s += '<g class="node tier-' + n.tier + '" data-node="' + esc(n.id) + '" role="button" tabindex="0" aria-label="' + esc(n.name + ', ' + n.role) + '" transform="translate(' + q.x + ' ' + q.y + ')"><circle r="31"/>' +
         (face ? '<image xlink:href="' + M.thumbUrl(faceOf(face, 1)) + '" x="-29" y="-29" width="58" height="58" clip-path="url(#node-clip)"/>' : '<text y="7" class="node-mark">' + esc(markOf(n.name)) + '</text>') +
-        wrapName(n.name).map(function (w, i) { return '<text y="' + (49 + i * 16) + '" class="node-name">' + esc(w) + '</text>'; }).join('') + '</g>';
+        n.lines.map(function (w, i) { return '<text y="' + (49 + i * 16) + '" class="node-name">' + esc(w) + '</text>'; }).join('') + '</g>';
     });
-    s = '<p class="empty">Ketuk seorang pelaku untuk melihat hubungannya.</p><div class="tree-wrap"><svg class="tree" viewBox="0 0 ' + W + ' ' + y0 + '" aria-label="Pohon perkara: ' + nodes.length + ' pelaku, ' + links.length + ' benang merah">' +
-      '<defs><clipPath id="node-clip"><circle r="29"/></clipPath></defs>' + s + '</svg></div><div class="tree-info" id="tree-info" aria-live="polite" hidden></div>';
+    s = '<p class="empty">Ketuk seorang pelaku untuk melihat hubungannya.</p><div class="tree-wrap"><svg class="tree' + (narrow ? ' is-narrow' : '') + '" viewBox="0 0 ' + W + ' ' + y0 + '" aria-label="Pohon perkara: ' + nodes.length + ' pelaku, ' + links.length + ' benang merah">' +
+      '<defs><clipPath id="node-clip"><circle r="29"/></clipPath><clipPath id="thread-clip"><path clip-rule="evenodd" d="M0 0H' + W + 'V' + y0 + 'H0z' + gaps + '"/></clipPath></defs>' + s + '</svg></div><div class="tree-info" id="tree-info" aria-live="polite" hidden></div>';
     s += '<h3 class="group-title">Benang merah terungkap (' + links.length + ')</h3>' +
       (links.length ? '<ul class="thread-list">' + links.map(function (l) {
         var a = nodes.filter(function (n) { return n.id === l.from; })[0];
@@ -1547,11 +1569,19 @@
     sound('tick');
     advance();
   });
+  // Pohon perkara disusun ulang ketika ponsel diputar atau jendela diubah ukurannya.
+  var treeWidth = window.innerWidth;
+  window.addEventListener('resize', function () {
+    if (window.innerWidth === treeWidth) return;
+    treeWidth = window.innerWidth;
+    if (modalTab === 'tree' && !els.modal.hidden) renderCodex();
+  });
   function persist() {
     if (window.JaksaProfiles && window.JaksaProfiles.isSwitching()) return;
     if (document.body.dataset.screen === 'game') save();
   }
   document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden') persist(); });
+  window.addEventListener('jaksa:kabar', function (e) { toast(e.detail); }); // dari js/pwa.js
   window.addEventListener('pagehide', persist);
 
   // API kecil untuk uji otomatis.

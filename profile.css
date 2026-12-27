@@ -1,6 +1,5 @@
 /* Profil pemain lokal: tombol dan dialog yang dipakai mode visual novel + klasik. */
 .jaksa-profile-slot { display: inline-flex; align-items: center; }
-#vn-profile-slot { margin-top: 16px; }
 #classic-profile-slot { margin-left: 4px; }
 
 .jaksa-profile-button {

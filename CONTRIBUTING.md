@@ -31,6 +31,7 @@ Sertakan:
    ```bash
    npm run build:story
    npm run check:story
+   npm run build:pwa
    for f in js/*.js; do node --check "$f"; done
    python3 scripts/check_links.py
    ```

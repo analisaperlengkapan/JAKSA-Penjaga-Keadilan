@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#161513">
-  <meta name="description" content="Unduh APK offline JAKSA: Penjaga Keadilan untuk Android 6.0+. Versi web 12.5.0: mulai sebagai calon jaksa, putuskan perkaranya, dan tanggung akibatnya.">
+  <meta name="description" content="Pasang JAKSA: Penjaga Keadilan di Android, iPhone, iPad, Windows, atau Mac langsung dari web, atau unduh APK Android. Mulai sebagai calon jaksa, putuskan perkaranya, dan tanggung akibatnya.">
   <meta name="author" content="Irhas Abdul Rosyid">
   <meta name="color-scheme" content="dark">
   <meta property="og:type" content="website">
@@ -12,6 +12,13 @@
   <meta property="og:title" content="Unduh APK — JAKSA: Penjaga Keadilan">
   <meta property="og:description" content="Visual novel edukasi Kejaksaan RI, offline, dengan mode klasik, tujuh saga, dan 53 akhir berbeda.">
   <title>Unduh APK — JAKSA: Penjaga Keadilan</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="ikon/apple-touch-icon.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="JAKSA">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <link rel="stylesheet" href="pwa.css?v=8820377d">
   <style>
     @font-face { font-family:"Jakarta"; src:url("fonts/plus-jakarta-sans.woff2") format("woff2"); font-weight:200 800; font-display:swap; }
     @font-face { font-family:"Marcellus"; src:url("fonts/marcellus.woff2") format("woff2"); font-display:swap; }
@@ -32,39 +39,62 @@
     .btn-secondary { border-color:var(--line); color:var(--ink); }
     .note { padding:12px 14px; border-left:2px solid var(--gold); background:rgba(201,170,106,.06); font-size:13px; }
     code { color:var(--gold-2); font:12px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; word-break:break-all; }
+    section { margin-top:26px; padding-top:22px; border-top:1px solid var(--line); }
+    h2 { margin:0 0 6px; font:400 23px/1.25 "Marcellus",Georgia,serif; }
+    h2 small { margin-left:8px; padding:3px 9px; border:1px solid var(--gold); border-radius:999px; color:var(--gold-2); font:600 12px/1 "Jakarta",system-ui,sans-serif; vertical-align:middle; }
+    dl { margin:20px 0 0; }
+    dt { color:var(--gold-2); font-weight:600; font-size:14px; }
+    dd { margin:2px 0 12px; color:var(--muted); font-size:14px; }
+    dd b { color:var(--ink); }
+    .sha { margin:18px 0 6px; font-size:13px; }
+    button.btn { font-family:inherit; cursor:pointer; }
+    .btn[hidden] { display:none; }
+    .note + .note { margin-top:10px; }
     footer { margin-top:22px; font-size:12px; color:var(--muted); }
     a { color:var(--gold-2); }
   </style>
 </head>
-<body>
+<body data-halaman-unduh>
   <main>
-    <p class="kicker">Berkas unduhan · Versi 12.5.0 · Android dan web</p>
+    <p class="kicker">Versi 12.6.0 · Android, iPhone, iPad, Windows, dan Mac</p>
     <h1>JAKSA: Penjaga Keadilan</h1>
     <p class="creator">Dibuat oleh <strong>Irhas Abdul Rosyid</strong></p>
-    <p>Visual novel edukasi tentang tugas dan fungsi Kejaksaan RI, lengkap dengan mode klasik. APK ini membungkus seluruh game secara offline; tidak perlu koneksi internet setelah dipasang.</p>
+    <p>Visual novel edukasi tentang tugas dan fungsi Kejaksaan RI, lengkap dengan mode klasik. Kamu mulai sebagai calon jaksa, tiga minggu sebelum sumpah; jabatan, tempat, dan perkara berikutnya baru terungkap ketika kamu sampai di sana. Seluruhnya <strong>217 bab</strong>, <strong>287 keputusan</strong>, <strong>14 teka-teki</strong> berlampiran data, dan <strong>73 akhir</strong>.</p>
 
-    <div class="meta">
-      <span>Ukuran <strong>± 13 MB</strong></span>
-      <span>Android <strong>6.0+</strong></span>
-      <span>Paket <strong>id.edukasi.jaksa</strong></span>
-      <span>Sertifikat <strong>debug</strong></span>
-    </div>
+    <section>
+      <h2>Pasang dari web <small>disarankan</small></h2>
+      <p>Berjalan di semua perangkat, memperbarui diri sendiri, dan bisa dimainkan tanpa internet setelah semua gambarnya tersimpan (± 12 MB).</p>
+      <div class="actions">
+        <button class="btn btn-primary" type="button" data-pasang hidden>Pasang aplikasi</button>
+        <a class="btn btn-secondary" href="index.html">Main di peramban</a>
+      </div>
+      <dl>
+        <dt>Android</dt><dd>Chrome atau Samsung Internet: buka menu, lalu <b>Instal aplikasi</b> atau <b>Tambahkan ke layar utama</b>.</dd>
+        <dt>iPhone, iPad</dt><dd>Ketuk tombol <b>Bagikan</b>, lalu <b>Tambah ke Layar Utama</b>. Simpanan di Safari tidak ikut pindah, jadi pasang dulu sebelum mulai bermain.</dd>
+        <dt>Windows, Mac, Linux</dt><dd>Chrome atau Edge: ketuk ikon pasang di kolom alamat. Safari di Mac: <b>File</b>, lalu <b>Tambahkan ke Dock</b>.</dd>
+      </dl>
+    </section>
 
-    <div class="note" style="margin-bottom:22px"><strong>Versi 12.5.0:</strong> cerita, tampilan, dan mesin visual novel ditulis ulang, dengan potret, latar, dan foto barang bukti realistis serta seragam yang mengikuti Peraturan Kejaksaan 4/2021. Kamu mulai sebagai calon jaksa, tiga minggu sebelum sumpah; jabatan, tempat, dan perkara berikutnya baru terungkap ketika kamu sampai di sana. Seluruhnya <strong>217 bab</strong> (52 di antaranya cabang) dengan <strong>287 keputusan</strong>, <strong>14 teka-teki</strong> berlampiran data, dan <strong>73 akhir</strong>. Game ini dibuat oleh <strong>Irhas Abdul Rosyid</strong>.</div>
-
-    <div class="actions">
-      <a class="btn btn-primary" href="download/JAKSA-Penjaga-Keadilan-v12.5.0.apk" download>Unduh APK</a>
-      <a class="btn btn-secondary" href="index.html">Buka versi web</a>
-    </div>
-
-    <p class="note" style="margin-bottom:12px"><strong>Sudah memasang versi 11?</strong> Hapus dulu aplikasi lamanya, lalu pasang APK ini. Sertifikat kedua APK berbeda, jadi Android menolak memasangnya langsung di atas versi lama. Simpanan di aplikasi lama ikut terhapus.</p>
-
-    <p class="note">Di Android, izinkan “Instal aplikasi tidak dikenal” untuk browser atau pengelola berkas yang kamu pakai. APK ini ditandatangani dengan sertifikat debug untuk keperluan uji, bukan untuk distribusi toko aplikasi.</p>
-
-    <p style="margin-top:18px;margin-bottom:6px;font-size:13px;">SHA-256</p>
-    <code>4b20a0b02e821ca960f756191e354d9aba395a563b8fa86c70583a43a16403a6</code>
+    <section>
+      <h2>Berkas APK Android</h2>
+      <p>Untuk memasang tanpa peramban. APK membawa seluruh game dan tidak memerlukan internet, tetapi tidak memperbarui diri sendiri.</p>
+      <div class="meta">
+        <span>Versi <strong>12.6.0</strong></span>
+        <span>Ukuran <strong>± 13 MB</strong></span>
+        <span>Android <strong>6.0+</strong></span>
+        <span>Sertifikat <strong>debug</strong></span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-secondary" href="download/JAKSA-Penjaga-Keadilan-v12.6.0.apk" download>Unduh APK</a>
+      </div>
+      <p class="note">Izinkan “Instal aplikasi tidak dikenal” untuk peramban atau pengelola berkas yang kamu pakai. APK ini ditandatangani dengan sertifikat debug untuk keperluan uji, bukan untuk toko aplikasi.</p>
+      <p class="note"><strong>Sudah memakai APK 12.5.0?</strong> Pasang langsung di atasnya; simpananmu tetap ada. <strong>Masih versi 11?</strong> Hapus dulu aplikasi lamanya, karena sertifikatnya berbeda dan Android akan menolak pembaruan langsung. Simpanan di aplikasi lama ikut terhapus.</p>
+      <p class="sha">SHA-256</p>
+      <code>fdc11fe69372ae908bf82132bff11ccc9e41912c2515aec8f7d9443e76fdf2fc</code>
+    </section>
 
     <footer>Dibuat oleh Irhas Abdul Rosyid · Game edukasi independen · tidak berafiliasi dengan Kejaksaan RI · cerita fiktif.</footer>
   </main>
+  <script src="js/pwa.js?v=d7f9712e"></script>
 </body>
 </html>
