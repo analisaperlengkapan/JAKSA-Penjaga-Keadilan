@@ -206,7 +206,8 @@ narrator: Kamu berdiri. Di belakangmu, dua puluh peti berkas. Dari Tanjung Sela:
 * [10 i+3 l+2 ?b_halcyon_induk ?bupati_tersangka +b_suap_perisai +klaim_ditolak] Buktikan dari putusan pidana yang berkekuatan hukum tetap bahwa izin dan asetnya diperoleh lewat suap.
 > Ashdown mencoba menyerang satu berita acara dari Tanjung Sela, dua belas tahun lalu. Berita acara itu ditandatangani lengkap, dengan saksi dan jam. Ia beralih ke yang lain. Yang itu juga lengkap.
 ! Putusan pidana yang dibuat melalui proses yang sah dan terdokumentasi menjadi bukti kuat di forum internasional. Investasi yang diperoleh lewat korupsi dapat kehilangan perlindungan.
-< you: Saya tidak akan bicara tentang kedaulatan, para arbiter. Saya akan bicara tentang satu tanda tangan. Izin pertama Sela Nikel dibeli dari seorang bupati; hakim sudah memutusnya, dan putusan itu sudah tidak bisa dilawan. Perjanjian ini ditulis untuk melindungi investor. Tidak seorang pun menulisnya untuk melindungi harga seorang bupati.
+< you: Saya tidak akan bicara tentang kedaulatan, para arbiter. Saya akan bicara tentang satu tanda tangan. Izin pertama Sela Nikel dibeli dari seorang bupati; hakim sudah memutusnya, dan putusan itu sudah tidak bisa dilawan.
+< you: Perjanjian ini ditulis untuk melindungi investor. Tidak seorang pun menulisnya untuk melindungi harga seorang bupati.
 * [5 +b_suap_perisai] Bertumpu pada kedaulatan: setiap negara berhak menegakkan hukum pidananya sendiri, dan majelis asing tidak berwenang menilainya.
 > Majelis mendengarkan dengan sopan. Argumen kedaulatan benar, tetapi tidak menjawab pertanyaan mereka: apakah investasinya sah sejak awal?
 ! Argumen kedaulatan perlu didukung bukti konkret. Dalam arbitrase investasi, legalitas investasi sejak awal sering menjadi kunci.

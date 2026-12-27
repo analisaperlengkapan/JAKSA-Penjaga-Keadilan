@@ -388,7 +388,8 @@ melinda: (tersenyum) Ajudan saya sangat telaten, Pak.
 gubernur: Pak Aspidsus. Saya hanya ingin menyampaikan, proses hukum silakan berjalan. Tapi jangan sampai menghambat pemulihan bencana. Investor sedang menilai stabilitas kita. Saya sudah bicara dengan Kajati, tentu.
 narrator: Ia menyebut "Kajati" seolah Endah adalah stafnya. Di dinding, foto Gubernur bersalaman dengan seorang lelaki berkemeja batik. Baskara Wiratama.
 you: Tujuh anak meninggal di posko itu, Pak Gubernur.
-gubernur: Saya tahu. Saya yang menandatangani santunannya. Pak Aspidsus, saya memimpin sembilan juta orang. Setiap pagi ada yang meninggal karena sesuatu yang bisa saya kerjakan lebih cepat. Kalau saya berhenti untuk setiap satu, saya tidak akan sampai ke yang berikutnya. Anda cuma perlu benar. Saya perlu selesai.
+gubernur: Saya tahu. Saya yang menandatangani santunannya. Pak Aspidsus, saya memimpin sembilan juta orang. Setiap pagi ada yang meninggal karena sesuatu yang bisa saya kerjakan lebih cepat.
+gubernur: Kalau saya berhenti untuk setiap satu, saya tidak akan sampai ke yang berikutnya. Anda cuma perlu benar. Saya perlu selesai.
 endah: (pesan singkat) Gubernur menelepon saya. Saya bilang perkara berjalan sesuai bukti. Kamu jalan terus. Saya di belakangmu.
 ? Bagaimana kamu memeriksa Ny. Melinda?
 * [10 i+2 +b_yayasan_tunas +melinda_diperiksa] Periksa resmi sebagai saksi di kantor Kejati, bukan pendopo: penunjukan mitra, rekening yayasan, dan CV Tunas Logistik.

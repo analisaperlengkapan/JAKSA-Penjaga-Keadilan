@@ -153,7 +153,8 @@ narrator: Di sudut bawah halaman terakhir, tergeser separuh dari kertas, terting
 * [8 i+2 l+1 +presiden_saksi +pintu_samping_dicatat ->7303] Tolak keduanya, catat pertemuan ini, dan minta Presiden hadir sebagai saksi seperti warga lain.
 > Utami menatapmu lama, lalu memasukkan sendiri draf itu ke mesin penghancur kertas. "Bertahun-tahun saya mengatur pintu Istana," katanya. "Baru kali ini ada yang menolak dibukakan." Catatanmu tentang malam itu panjangnya satu halaman, termasuk soal teh melati yang dingin.
 ! Pertemuan yang terlanjur terjadi harus didokumentasikan agar tidak menjadi celah intervensi. Kewenangan penegakan hukum tanpa pengawasan pengadilan bertentangan dengan negara hukum, sekalipun ditawarkan untuk tujuan baik.
-< you: Lihat sudut bawahnya, Mbak Utami. Tanggalnya ditulis terbalik. Orang yang memberi "masukan" itu ingin Jaksa Agung Indonesia menerima kekuasaan tanpa hakim, tiga minggu sebelum dunia memutuskan apakah negeri kita membutuhkan mesin. Saya menolak keduanya. Dan malam ini saya catat, demi Mbak juga.
+< you: Lihat sudut bawahnya, Mbak Utami. Tanggalnya ditulis terbalik. Orang yang memberi "masukan" itu ingin Jaksa Agung Indonesia menerima kekuasaan tanpa hakim, tiga minggu sebelum dunia memutuskan apakah negeri kita membutuhkan mesin.
+< you: Saya menolak keduanya. Dan malam ini saya catat, demi Mbak juga.
 * [3 i-3 +istana_ditunda ->7352] Setujui penundaan tiga minggu demi Konvensi, tetapi tolak draf kewenangan khusus itu dengan tegas.
 > Kamu pulang pukul satu dini hari. Pukul tiga, ponsel Maya berdering: "Pak, Jenewa."
 ! Menunda pemeriksaan atas permintaan pihak terkait perkara tetap merupakan intervensi, meski tawaran imbalannya ditolak.

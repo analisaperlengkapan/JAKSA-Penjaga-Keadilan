@@ -1,6 +1,6 @@
 /* Berkas ini dihasilkan oleh scripts/build-story.mjs dari story/*.txt. Jangan diedit langsung. */
 window.VN_DATA = {
- "build": "eb9f648c4e22",
+ "build": "59a9779408d9",
  "title": "JAKSA",
  "subtitle": "Penjaga Keadilan",
  "tagline": "Setiap perkara kecil bisa berdiri sendiri, atau menjadi akar dari sesuatu yang jauh lebih besar.",
@@ -18,14 +18,14 @@ window.VN_DATA = {
   "decisions": 292,
   "puzzles": 14,
   "options": 792,
-  "beats": 3403,
+  "beats": 3420,
   "endings": 73,
   "early": 44,
   "sagaEndings": 20,
   "finalEndings": 9,
   "clues": 145,
   "cast": 109,
-  "words": 110414
+  "words": 110428
  },
  "cast": {
   "ibu": {
@@ -7092,7 +7092,7 @@ window.VN_DATA = {
        "integrity": -15,
        "end": "jaksa_titipan",
        "outcome": "Amplop itu masuk tas kerjamu. Tiga bulan kemudian, namamu muncul di daftar promosi, dan di daftar lain yang jauh lebih berbahaya.",
-       "why": "Menerima pemberian untuk mempengaruhi penanganan perkara adalah suap. Jabatan yang diperoleh dengan cara ini menjadikan jaksa alat pihak yang membelinya.",
+       "why": "Menerima pemberian untuk memengaruhi penanganan perkara adalah suap. Jabatan yang diperoleh dengan cara ini menjadikan jaksa alat pihak yang membelinya.",
        "react": [
         {
          "who": "wibisono",
@@ -12304,7 +12304,11 @@ window.VN_DATA = {
     },
     {
      "who": "endah",
-     "text": "(telepon) Saya Kajati Nusa Karya sekarang, {nama}. Laporanmu soal pilkada sampai ke meja saya. Setahun di Bukit Kemuning, dan kamu sudah membuat Jakarta bertanya-tanya. Saya butuh Asisten Tindak Pidana Khusus. Bank Karya. Ada debitur yang tidak pernah ada. Ribuan. Beberapa namanya akan kamu kenali."
+     "text": "(telepon) Saya Kajati Nusa Karya sekarang, {nama}. Laporanmu soal pilkada sampai ke meja saya. Setahun di Bukit Kemuning, dan kamu sudah membuat Jakarta bertanya-tanya."
+    },
+    {
+     "who": "endah",
+     "text": "Saya butuh Asisten Tindak Pidana Khusus. Bank Karya. Ada debitur yang tidak pernah ada. Ribuan. Beberapa namanya akan kamu kenali."
     },
     {
      "who": "endah",
@@ -13625,7 +13629,11 @@ window.VN_DATA = {
     },
     {
      "who": "gubernur",
-     "text": "Saya tahu. Saya yang menandatangani santunannya. Pak Aspidsus, saya memimpin sembilan juta orang. Setiap pagi ada yang meninggal karena sesuatu yang bisa saya kerjakan lebih cepat. Kalau saya berhenti untuk setiap satu, saya tidak akan sampai ke yang berikutnya. Anda cuma perlu benar. Saya perlu selesai."
+     "text": "Saya tahu. Saya yang menandatangani santunannya. Pak Aspidsus, saya memimpin sembilan juta orang. Setiap pagi ada yang meninggal karena sesuatu yang bisa saya kerjakan lebih cepat."
+    },
+    {
+     "who": "gubernur",
+     "text": "Kalau saya berhenti untuk setiap satu, saya tidak akan sampai ke yang berikutnya. Anda cuma perlu benar. Saya perlu selesai."
     },
     {
      "who": "endah",
@@ -18086,7 +18094,11 @@ window.VN_DATA = {
     },
     {
      "who": "kobra",
-     "text": "Dan api di Waringin, Pak. Seno memang yang suruh. Tapi uangnya bukan dari Seno. Uangnya dari rekening Garda, transfer dari luar negeri. Orang yang sama yang bayar sipir-sipir di sini. Saya tahu karena rekening yang dulu transfer ke saya, sekarang transfer ke sipir-sipir di sini. Kode beritanya sama: GH-07."
+     "text": "Dan api di Waringin, Pak. Seno memang yang suruh. Tapi uangnya bukan dari Seno. Uangnya dari rekening Garda, transfer dari luar negeri."
+    },
+    {
+     "who": "kobra",
+     "text": "Orang yang sama yang bayar sipir-sipir di sini. Saya tahu karena rekening yang dulu transfer ke saya, sekarang transfer ke sipir-sipir di sini. Kode beritanya sama: GH-07."
     },
     {
      "who": "kobra",
@@ -23718,7 +23730,11 @@ window.VN_DATA = {
        "react": [
         {
          "who": "you",
-         "text": "Undang-Undang Dasar berkata \"tidak dapat melakukan kewajibannya\". Kalimat itu tidak bisa saya buktikan dari meja ini. Tempatnya di sebelah ranjang pasien. Dan ada yang sudah mencoba membuktikannya, Bapak Wakil Presiden: sebuah keterangan dokter yang selesai diketik dua setengah jam sebelum pasiennya tiba. Berkas itu sekarang bernomor perkara. Jadi maaf, kertas ini tidak bisa saya tanda tangani. Saya hanya bisa menyitanya."
+         "text": "Undang-Undang Dasar berkata \"tidak dapat melakukan kewajibannya\". Kalimat itu tidak bisa saya buktikan dari meja ini. Tempatnya di sebelah ranjang pasien."
+        },
+        {
+         "who": "you",
+         "text": "Dan ada yang sudah mencoba membuktikannya, Bapak Wakil Presiden: sebuah keterangan dokter yang selesai diketik dua setengah jam sebelum pasiennya tiba. Berkas itu sekarang bernomor perkara. Jadi maaf, kertas ini tidak bisa saya tanda tangani. Saya hanya bisa menyitanya."
         }
        ]
       },
@@ -24101,7 +24117,11 @@ window.VN_DATA = {
        "react": [
         {
          "who": "you",
-         "text": "Tidak, Pak. Wakil Presiden dipilih rakyat bersama Bapak dalam satu surat suara. Yang bisa mengakhirinya DPR, Mahkamah Konstitusi, lalu MPR, dalam urutan itu. Dan soal penuntutan, sebaiknya Bapak tidak meminta apa-apa dari saya. Kalau nanti ada yang bertanya apakah Presiden memerintahkannya, saya mau menjawab tidak, dan saya mau itu benar."
+         "text": "Tidak, Pak. Wakil Presiden dipilih rakyat bersama Bapak dalam satu surat suara. Yang bisa mengakhirinya DPR, Mahkamah Konstitusi, lalu MPR, dalam urutan itu."
+        },
+        {
+         "who": "you",
+         "text": "Dan soal penuntutan, sebaiknya Bapak tidak meminta apa-apa dari saya. Kalau nanti ada yang bertanya apakah Presiden memerintahkannya, saya mau menjawab tidak, dan saya mau itu benar."
         }
        ]
       },
@@ -24543,7 +24563,11 @@ window.VN_DATA = {
        "react": [
         {
          "who": "you",
-         "text": "Yang Mulia, Bapak Hadi benar. Jangan percaya kepada saya. Karena itu saya tidak membawa kesaksian saya; saya membawa berkas yang tidak bisa saya ubah. Nilai hash yang dicatat panitera pada hari yang sama. Darah yang diperiksa dua laboratorium. Uang yang berjalan melewati empat bank."
+         "text": "Yang Mulia, Bapak Hadi benar. Jangan percaya kepada saya. Karena itu saya tidak membawa kesaksian saya; saya membawa berkas yang tidak bisa saya ubah."
+        },
+        {
+         "who": "you",
+         "text": "Nilai hash yang dicatat panitera pada hari yang sama. Darah yang diperiksa dua laboratorium. Uang yang berjalan melewati empat bank."
         },
         {
          "who": "you",
@@ -25593,7 +25617,11 @@ window.VN_DATA = {
        "react": [
         {
          "who": "you",
-         "text": "Saya tidak akan bicara tentang kedaulatan, para arbiter. Saya akan bicara tentang satu tanda tangan. Izin pertama Sela Nikel dibeli dari seorang bupati; hakim sudah memutusnya, dan putusan itu sudah tidak bisa dilawan. Perjanjian ini ditulis untuk melindungi investor. Tidak seorang pun menulisnya untuk melindungi harga seorang bupati."
+         "text": "Saya tidak akan bicara tentang kedaulatan, para arbiter. Saya akan bicara tentang satu tanda tangan. Izin pertama Sela Nikel dibeli dari seorang bupati; hakim sudah memutusnya, dan putusan itu sudah tidak bisa dilawan."
+        },
+        {
+         "who": "you",
+         "text": "Perjanjian ini ditulis untuk melindungi investor. Tidak seorang pun menulisnya untuk melindungi harga seorang bupati."
         }
        ]
       },
@@ -26970,7 +26998,11 @@ window.VN_DATA = {
        "react": [
         {
          "who": "you",
-         "text": "Saya menuntutmu waktu masih ada pilihan lain, karena saya ingin terlihat tegas. Itu salah, dan salahnya di saya. Mesin itu belajar dari berkas yang saya tulis dengan buruk. Kalau kamu mau membawa pulang pekerjaanmu sendiri, yang memang milikmu, saya tunggu di pintu depan. Bukan data orang lain, Bagas."
+         "text": "Saya menuntutmu waktu masih ada pilihan lain, karena saya ingin terlihat tegas. Itu salah, dan salahnya di saya. Mesin itu belajar dari berkas yang saya tulis dengan buruk."
+        },
+        {
+         "who": "you",
+         "text": "Kalau kamu mau membawa pulang pekerjaanmu sendiri, yang memang milikmu, saya tunggu di pintu depan. Bukan data orang lain, Bagas."
         }
        ]
       },
@@ -27588,7 +27620,11 @@ window.VN_DATA = {
        "react": [
         {
          "who": "you",
-         "text": "Terima kasih atas penghormatannya, Doktor Varga. Dua belas kilo cabai itu milik seorang penjual bernama Bu Mirah. Beliau tidak pernah dimintai izin untuk menjadi standar. Jadi sebelum Indonesia menjadi mitra, kami ingin tahu dari mana Anda mendapatkan beliau, dan apakah beliau bisa minta dikeluarkan."
+         "text": "Terima kasih atas penghormatannya, Doktor Varga. Dua belas kilo cabai itu milik seorang penjual bernama Bu Mirah. Beliau tidak pernah dimintai izin untuk menjadi standar."
+        },
+        {
+         "who": "you",
+         "text": "Jadi sebelum Indonesia menjadi mitra, kami ingin tahu dari mana Anda mendapatkan beliau, dan apakah beliau bisa minta dikeluarkan."
         }
        ]
       },
@@ -28096,7 +28132,11 @@ window.VN_DATA = {
        "react": [
         {
          "who": "you",
-         "text": "Bu Mirah tidak bisa membaca timbangan yang dicurangi, Doktor, tetapi ia tahu ia ditipu, dan ia mengatakannya kepada saya. Rakyat saya sering salah memilih. Lalu mereka marah, lalu mereka memperbaikinya, dan itu berisik sekali. Mesin Anda tidak berisik. Itu yang membuat saya takut kepadanya. Jawaban saya tidak."
+         "text": "Bu Mirah tidak bisa membaca timbangan yang dicurangi, Doktor, tetapi ia tahu ia ditipu, dan ia mengatakannya kepada saya. Rakyat saya sering salah memilih."
+        },
+        {
+         "who": "you",
+         "text": "Lalu mereka marah, lalu mereka memperbaikinya, dan itu berisik sekali. Mesin Anda tidak berisik. Itu yang membuat saya takut kepadanya. Jawaban saya tidak."
         }
        ]
       },
@@ -28602,7 +28642,7 @@ window.VN_DATA = {
     },
     {
      "who": "penenun",
-     "text": "(memasang tutup penanya, pelan) Di agenda yang kuberikan kepadamu ada satu halaman yang tidak ada. Dua puluh tahun kamu menyimpannya, dan kamu tidak pernah menanyakannya."
+     "text": "(memasang tutup penanya, pelan) Di agenda yang kuberikan kepadamu ada satu halaman yang tidak ada. Enam belas tahun kamu menyimpannya, dan kamu tidak pernah menanyakannya."
     },
     {
      "who": "you",
@@ -28631,7 +28671,11 @@ window.VN_DATA = {
        "react": [
         {
          "who": "you",
-         "text": "Di mobil itu ada dua korban, Bu. Yang satu bernama Marno. Yang satu lagi saya kuburkan dengan nama Ibu, karena saya percaya pada selembar kertas. Malam ini saya tidak bisa menangkap Ibu, dan Ibu tahu itu. Tetapi pertemuan ini akan saya laporkan, lengkap dengan jamnya, termasuk empat menit saya terlambat."
+         "text": "Di mobil itu ada dua korban, Bu. Yang satu bernama Marno. Yang satu lagi saya kuburkan dengan nama Ibu, karena saya percaya pada selembar kertas."
+        },
+        {
+         "who": "you",
+         "text": "Malam ini saya tidak bisa menangkap Ibu, dan Ibu tahu itu. Tetapi pertemuan ini akan saya laporkan, lengkap dengan jamnya, termasuk empat menit saya terlambat."
         }
        ]
       },
@@ -29016,7 +29060,7 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "Kaleng kancing. Foto Bapak, kerah kemejanya dikancingkan sampai atas. Kartu kecil dari rumah sakit. Di bawahnya, tujuh lembar kertas yang distaples, sudah menguning di lipatannya."
+     "text": "Kaleng kancing. Foto Bapak, kerah kemejanya dikancingkan sampai atas. Di bawahnya, tujuh lembar kertas yang distaples, sudah menguning di lipatannya."
     },
     {
      "who": "ibu",
@@ -30236,7 +30280,11 @@ window.VN_DATA = {
        "react": [
         {
          "who": "you",
-         "text": "Lihat sudut bawahnya, Mbak Utami. Tanggalnya ditulis terbalik. Orang yang memberi \"masukan\" itu ingin Jaksa Agung Indonesia menerima kekuasaan tanpa hakim, tiga minggu sebelum dunia memutuskan apakah negeri kita membutuhkan mesin. Saya menolak keduanya. Dan malam ini saya catat, demi Mbak juga."
+         "text": "Lihat sudut bawahnya, Mbak Utami. Tanggalnya ditulis terbalik. Orang yang memberi \"masukan\" itu ingin Jaksa Agung Indonesia menerima kekuasaan tanpa hakim, tiga minggu sebelum dunia memutuskan apakah negeri kita membutuhkan mesin."
+        },
+        {
+         "who": "you",
+         "text": "Saya menolak keduanya. Dan malam ini saya catat, demi Mbak juga."
         }
        ]
       },
@@ -31360,7 +31408,16 @@ window.VN_DATA = {
     },
     {
      "who": "penenun",
-     "text": "Jangan percaya. Periksa. Saya yang memilihkan tujuh juta putusan untuk mesin ini, dan salah satunya perkara saya sendiri. Karsono, juru tulis gudang beras. Sidangnya empat belas menit. Saya tahu putusan itu keliru, dan saya memasukkannya untuk menguji mesin kami. Nilainya sembilan puluh delapan.",
+     "text": "Jangan percaya. Periksa. Saya yang memilihkan tujuh juta putusan untuk mesin ini, dan salah satunya perkara saya sendiri. Karsono, juru tulis gudang beras.",
+     "if": {
+      "all": [
+       "b_kesaksian_pleno"
+      ]
+     }
+    },
+    {
+     "who": "penenun",
+     "text": "Sidangnya empat belas menit. Saya tahu putusan itu keliru, dan saya memasukkannya untuk menguji mesin kami. Nilainya sembilan puluh delapan.",
      "if": {
       "all": [
        "b_kesaksian_pleno"
@@ -31369,7 +31426,19 @@ window.VN_DATA = {
     },
     {
      "who": "you",
-     "text": "Satu hal terakhir. Mesin ini memberi saya nilai sembilan puluh tujuh. Nilai saya yang asli tiga puluh satu, merah, karena bapak saya pernah dipidana. Namanya Karsono. Putusannya keliru. Penuntutnya sendiri yang menulis begitu, dan mesin ini menilai putusan itu \"sangat meyakinkan\".",
+     "text": "Satu hal terakhir. Mesin ini memberi saya nilai sembilan puluh tujuh. Nilai saya yang asli tiga puluh satu, merah, karena bapak saya pernah dipidana.",
+     "if": {
+      "all": [
+       "pleno_bukti"
+      ],
+      "none": [
+       "b_kesaksian_pleno"
+      ]
+     }
+    },
+    {
+     "who": "you",
+     "text": "Namanya Karsono. Putusannya keliru. Penuntutnya sendiri yang menulis begitu, dan mesin ini menilai putusan itu \"sangat meyakinkan\".",
      "if": {
       "all": [
        "pleno_bukti"
@@ -31669,7 +31738,25 @@ window.VN_DATA = {
        "react": [
         {
          "who": "you",
-         "text": "Jawaban saya tidak, untuk semuanya. Permintaan pencabutan kekebalan Anda berangkat sore ini, dengan tembusan kepada setiap negara yang benderanya ada di bawah. Penenun tidak akan Anda \"urus sendiri\". Ia tahanan saya, dan malam ini ia akan tidur, makan, dan dijaga."
+         "text": "Jawaban saya tidak, untuk semuanya. Permintaan pencabutan kekebalan Anda berangkat sore ini, dengan tembusan kepada setiap negara yang benderanya ada di bawah."
+        },
+        {
+         "who": "you",
+         "text": "Dan Penenun tidak akan Anda \"urus sendiri\". Ia tahanan saya. Malam ini ia akan makan, tidur, dan dijaga.",
+         "if": {
+          "all": [
+           "endah_berbalik"
+          ]
+         }
+        },
+        {
+         "who": "you",
+         "text": "Dan Penenun tidak akan Anda \"urus sendiri\". Ia buronan saya, dan saya mau ia ditemukan hidup.",
+         "if": {
+          "none": [
+           "endah_berbalik"
+          ]
+         }
         }
        ]
       },
@@ -31749,7 +31836,12 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "Di baris kelima, delegasi dari negara kepulauan kecil itu sedang menulis satu nama di punggung kartu pengenalnya, huruf demi huruf, sambil bertanya ejaannya kepada penerjemah."
+     "text": "Di baris kelima, delegasi dari negara kepulauan kecil itu sedang menulis satu nama di punggung kartu pengenalnya, huruf demi huruf, sambil bertanya ejaannya kepada penerjemah.",
+     "if": {
+      "all": [
+       "pleno_bukti"
+      ]
+     }
     },
     {
      "who": "arifin",
@@ -32215,7 +32307,7 @@ window.VN_DATA = {
         },
         {
          "who": "narrator",
-         "text": "\"Kalau saya keliru, Pak?\""
+         "text": "\"Kalau saya keliru, Pak?\" tanya jaksa itu."
         },
         {
          "who": "you",
@@ -32272,7 +32364,16 @@ window.VN_DATA = {
     },
     {
      "who": "penenun",
-     "text": "Saya penuntut umum dalam perkara itu, Yang Mulia. Buku timbang gudang ada di meja saya selama persidangan, dan saya tidak membacanya. Tiga minggu setelah putusan, saya membacanya. Berasnya tidak pernah datang. Sejak hari itu saya tahu Karsono tidak bersalah, dan saya diam selama tiga puluh tujuh tahun.",
+     "text": "Saya penuntut umum dalam perkara itu, Yang Mulia. Buku timbang gudang ada di meja saya selama persidangan, dan saya tidak membacanya.",
+     "if": {
+      "all": [
+       "endah_berbalik"
+      ]
+     }
+    },
+    {
+     "who": "penenun",
+     "text": "Tiga minggu setelah putusan, saya membacanya. Berasnya tidak pernah datang. Sejak hari itu saya tahu Karsono tidak bersalah, dan saya diam selama tiga puluh tujuh tahun.",
      "if": {
       "all": [
        "endah_berbalik"

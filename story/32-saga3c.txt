@@ -174,7 +174,8 @@ narrator: Fajar. Dodi duduk di ambulans memegang gelas plastik. Ia menanyakan ap
 narrator: Pukul tiga pagi, ratusan petugas masuk serentak. Blok C bangun dengan teriakan dan bunyi gembok. Di sel sembilan, petugas menemukan empat belas ponsel, satu router di dalam toren air, dan buku tulis bersampul gambar kartun.
 narrator: Isi buku itu rapi seperti pembukuan koperasi: pemasok, kurir, sipir, dan satu baris yang ditulis tiap minggu dengan nominal paling besar. Keterangannya satu kata: "Dinding."
 kobra: (di ruang pemeriksaan, dengan pendamping LPSK) "Pak Dhe" itu bukan satu orang, Pak. Itu kursi. Yang duduk di sel sembilan ganti-ganti. Yang tidak pernah ganti cuma "Dinding". Kalapas.
-kobra: Dan api di Waringin, Pak. Seno memang yang suruh. Tapi uangnya bukan dari Seno. Uangnya dari rekening Garda, transfer dari luar negeri. Orang yang sama yang bayar sipir-sipir di sini. Saya tahu karena rekening yang dulu transfer ke saya, sekarang transfer ke sipir-sipir di sini. Kode beritanya sama: GH-07.
+kobra: Dan api di Waringin, Pak. Seno memang yang suruh. Tapi uangnya bukan dari Seno. Uangnya dari rekening Garda, transfer dari luar negeri.
+kobra: Orang yang sama yang bayar sipir-sipir di sini. Saya tahu karena rekening yang dulu transfer ke saya, sekarang transfer ke sipir-sipir di sini. Kode beritanya sama: GH-07.
 kobra [?kobra_lolos]: Kilometer 37, Pak. Hujan. Bapak putar balik. Kawan-kawan saya kecewa malam itu. Saya tidak. Saya juga punya anak yang menunggu.
 narrator [?b_dompet_kripto]: Laptop dari gudang Nomor 11 sudah lebih dulu bicara: daftar sipir, jadwal jaga, dan dompet kripto yang menerima setoran.
 narrator [?b_sipir_kurir]: Sipir yang tertangkap di Pasar Subuh sudah mengaku: setoran untuk "Dinding" diambil setiap Jumat pukul dua dini hari, saat pergantian regu jaga.

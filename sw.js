@@ -5,7 +5,7 @@
    Daftar di antara tanda BERKAS ditulis oleh scripts/build-pwa.mjs; jangan disunting langsung. */
 'use strict';
 /* BERKAS:mulai */
-const VERSI = '28ad7c18';
+const VERSI = 'dc239f63';
 const INTI = [
  "classic.html",
  "download.html",
@@ -19,8 +19,8 @@ const INTI = [
  "js/game.js?v=7d649dc8",
  "js/profile.js?v=7c8a32e1",
  "js/pwa.js?v=d7f9712e",
- "js/vn-data.js?v=fe2853f8",
- "js/vn-media.js?v=2ad87e38",
+ "js/vn-data.js?v=4de841da",
+ "js/vn-media.js?v=1e3bb427",
  "js/vn.js?v=a73c8e43",
  "klasik.css?v=040cfb5e",
  "profile.css?v=34fb9f20",
@@ -53,6 +53,7 @@ const GAMBAR = {
  "img/bukti/flashdisk.webp": "6df6522d",
  "img/bukti/foto-lapangan.webp": "7b2416a6",
  "img/bukti/gps.webp": "97cb9810",
+ "img/bukti/halaman-agenda.webp": "99948ea6",
  "img/bukti/hibah.webp": "1ae1384b",
  "img/bukti/identitas.webp": "49d37ae0",
  "img/bukti/indeks.webp": "b3099e4d",
@@ -91,6 +92,7 @@ const GAMBAR = {
  "img/bukti/peta-lahan.webp": "52ac0f72",
  "img/bukti/podium.webp": "0f24757e",
  "img/bukti/ponsel.webp": "46d2be51",
+ "img/bukti/putusan-lama.webp": "6fb688e7",
  "img/bukti/ransel.webp": "2d454e4c",
  "img/bukti/rekening.webp": "4039171a",
  "img/bukti/resi.webp": "5dac5558",
@@ -172,6 +174,7 @@ const GAMBAR = {
  "img/latar/ruang-perang.webp": "dd4e7a98",
  "img/latar/ruang-rapat.webp": "afca7bbf",
  "img/latar/ruang-tunggu.webp": "138031ca",
+ "img/latar/rumah-jahit.webp": "a521b52a",
  "img/latar/rumah-malam.webp": "853be422",
  "img/latar/server.webp": "f7f30ddf",
  "img/latar/sidang.webp": "407dce03",
@@ -316,7 +319,7 @@ const GAMBAR = {
  "img/tokoh/kecil/nadia.webp": "435d1159",
  "img/tokoh/kecil/ningsih.webp": "0bb839c7",
  "img/tokoh/kecil/paulus.webp": "eee97399",
- "img/tokoh/kecil/penenun.webp": "959157ac",
+ "img/tokoh/kecil/penenun.webp": "ac77a6bf",
  "img/tokoh/kecil/pk.webp": "4657b559",
  "img/tokoh/kecil/pratiwi.webp": "350217d2",
  "img/tokoh/kecil/rangga.webp": "cb9ae666",
@@ -376,7 +379,7 @@ const GAMBAR = {
  "img/tokoh/nadia.webp": "9fe7cd3b",
  "img/tokoh/ningsih.webp": "e2eb10e8",
  "img/tokoh/paulus.webp": "e28dc2ef",
- "img/tokoh/penenun.webp": "65c3aca6",
+ "img/tokoh/penenun.webp": "395744b8",
  "img/tokoh/pk.webp": "25b251a7",
  "img/tokoh/pratiwi.webp": "99439706",
  "img/tokoh/rangga.webp": "ec143e91",

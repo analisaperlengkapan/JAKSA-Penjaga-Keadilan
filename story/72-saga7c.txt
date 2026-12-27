@@ -41,8 +41,10 @@ narrator [!endah_berbalik]: Kamu naik ke podium sendirian, membawa dua puluh men
 < you: Dua puluh tahun lalu, di sebuah pasar, ada seorang ibu dengan dua karung cabai...
 < boni: (berbisik, dari belakang) Pak, sebelas halamannya masih di tangan saya.
 varga [?b_kesaksian_pleno]: (menunggu tepuk tangan itu reda; ia pandai menunggu) Saksi ini memalsukan kematiannya sendiri. Mengapa sidang harus percaya kepada satu pun kalimatnya?
-penenun [?b_kesaksian_pleno]: Jangan percaya. Periksa. Saya yang memilihkan tujuh juta putusan untuk mesin ini, dan salah satunya perkara saya sendiri. Karsono, juru tulis gudang beras. Sidangnya empat belas menit. Saya tahu putusan itu keliru, dan saya memasukkannya untuk menguji mesin kami. Nilainya sembilan puluh delapan.
-you [!b_kesaksian_pleno ?pleno_bukti]: Satu hal terakhir. Mesin ini memberi saya nilai sembilan puluh tujuh. Nilai saya yang asli tiga puluh satu, merah, karena bapak saya pernah dipidana. Namanya Karsono. Putusannya keliru. Penuntutnya sendiri yang menulis begitu, dan mesin ini menilai putusan itu "sangat meyakinkan".
+penenun [?b_kesaksian_pleno]: Jangan percaya. Periksa. Saya yang memilihkan tujuh juta putusan untuk mesin ini, dan salah satunya perkara saya sendiri. Karsono, juru tulis gudang beras.
+penenun [?b_kesaksian_pleno]: Sidangnya empat belas menit. Saya tahu putusan itu keliru, dan saya memasukkannya untuk menguji mesin kami. Nilainya sembilan puluh delapan.
+you [!b_kesaksian_pleno ?pleno_bukti]: Satu hal terakhir. Mesin ini memberi saya nilai sembilan puluh tujuh. Nilai saya yang asli tiga puluh satu, merah, karena bapak saya pernah dipidana.
+you [!b_kesaksian_pleno ?pleno_bukti]: Namanya Karsono. Putusannya keliru. Penuntutnya sendiri yang menulis begitu, dan mesin ini menilai putusan itu "sangat meyakinkan".
 narrator [?pleno_bukti]: Seorang delegasi dari negara kepulauan kecil mengangkat papan namanya. Suaranya pelan, penerjemahnya lebih pelan lagi. "Berapa banyak Karsono di dalam mesin itu?"
 varga [?pleno_bukti]: Secara statistik...
 narrator [?pleno_bukti]: Ia berhenti. Seratus delapan puluh negara menunggu ujung kalimat itu, dan ia tidak menemukannya.
@@ -99,7 +101,9 @@ narrator [?kekebalan_dibatasi]: Kamu tahu isi perjanjian tuan rumah: kekebalanny
 * [10 i+3 l+2 ?b_kunci_penenun|b_rekaman_dewan +varga_dicabut] Tolak. Minta pencabutan kekebalan Varga dengan bukti, siapkan surat perintah bersama, dan jaga para saksi.
 > Varga tersenyum dan duduk. "Anda tahu berapa lama proses pencabutan kekebalan?" "Saya tahu," jawabmu. "Saya sudah menunggu dua puluh tahun untuk perkara yang lebih kecil." Malam itu, empat puluh negara menyatakan dukungan atas permintaan Indonesia.
 ! Kekebalan fungsional dapat dicabut oleh organisasi atau negara yang berwenang, terutama untuk perbuatan di luar tugas resmi. Kerja sama lintas negara memastikan pelaku tidak aman di mana pun.
-< you: Jawaban saya tidak, untuk semuanya. Permintaan pencabutan kekebalan Anda berangkat sore ini, dengan tembusan kepada setiap negara yang benderanya ada di bawah. Penenun tidak akan Anda "urus sendiri". Ia tahanan saya, dan malam ini ia akan tidur, makan, dan dijaga.
+< you: Jawaban saya tidak, untuk semuanya. Permintaan pencabutan kekebalan Anda berangkat sore ini, dengan tembusan kepada setiap negara yang benderanya ada di bawah.
+< you [?endah_berbalik]: Dan Penenun tidak akan Anda "urus sendiri". Ia tahanan saya. Malam ini ia akan makan, tidur, dan dijaga.
+< you [!endah_berbalik]: Dan Penenun tidak akan Anda "urus sendiri". Ia buronan saya, dan saya mau ia ditemukan hidup.
 * [5] Tolak tanpa langkah lanjutan. Kekebalannya akan berakhir sendiri setelah Konvensi, dan kita bisa menunggu beberapa minggu.
 > Varga mengangguk. "Bijaksana." Konvensi berakhir tiga hari kemudian. Varga terbang ke negara yang tidak punya perjanjian apa pun dengan Indonesia.
 ! Menunggu kekebalan berakhir tanpa menyiapkan kerja sama penangkapan memberi kesempatan pelaku pindah ke yurisdiksi yang aman.
@@ -121,7 +125,7 @@ you: Dua perempuan, Doktor. Yang satu pernah duduk di meja Anda. Yang satu lagi 
 @note Sidang dilanjutkan. Sebelum pemungutan suara, delegasi Indonesia, dipimpin Presiden, menyampaikan posisi. Presiden meminta Jaksa Agung menyusun usulan akhirnya.
 narrator: Presiden Arifin berdiri di podium dengan pensil di saku jas dan naskah yang kamu susun di tangannya. Ia membaca naskah itu dengan suara guru yang sudah mengajar ribuan mahasiswa.
 narrator [?b_kesaksian_pleno]: Setelah kesaksian Endah, ruangan itu tidak lagi sama. Delegasi-delegasi yang tadi pagi siap menyetujui kini berbisik, mencatat, menelepon ibu kota mereka.
-narrator: Di baris kelima, delegasi dari negara kepulauan kecil itu sedang menulis satu nama di punggung kartu pengenalnya, huruf demi huruf, sambil bertanya ejaannya kepada penerjemah.
+narrator [?pleno_bukti]: Di baris kelima, delegasi dari negara kepulauan kecil itu sedang menulis satu nama di punggung kartu pengenalnya, huruf demi huruf, sambil bertanya ejaannya kepada penerjemah.
 arifin: Indonesia tidak menolak dunia tanpa korupsi. Indonesia menolak dunia tanpa koreksi. Jaksa Agung kami akan menjelaskan usulan kami.
 narrator [?b_dokumen_niat]: Di meja setiap delegasi ada satu halaman yang sama, dengan nomor bukti K-2. "Jual murah, lalu nilai pembelinya." Beberapa delegasi membacanya dua kali, lalu menoleh ke layar tempat skor negaranya sendiri pernah ditampilkan.
 ?? Boni menaruh selembar kertas di bawah lampu podium. "Ketua sidang hanya memberi tempat untuk tiga perubahan, Pak. Butuh seratus dua puluh suara dari seratus delapan puluh. Tiga yang mana?"
@@ -218,7 +222,7 @@ narrator [?penenun_baru]: Semalam, dengan kunci di lacimu, kamu membuka pesan-pe
 > Ia menulis dua kalimat, mencoret satu kata, dan membubuhkan paraf di sebelah coretannya. Hakim ketua meminta panitera mencatat bahwa Jaksa Agung hadir di ruangan itu sebagai keluarga pemohon, di baris ketiga, tanpa hak bicara.
 ! Pejabat yang keluarganya menjadi pihak dalam perkara tidak ikut menentukan sikap lembaganya. Pendapat jaksa di sidang disusun dari bukti oleh jaksa yang memeriksanya, sekalipun atasannya sedang duduk di ruangan itu.
 < you: Saya tidak punya petunjuk. Baca putusannya, baca buktinya, tatap pemohonnya, lalu katakan apa yang menurut Anda benar. Kalau menurut Anda permintaan ini harus ditolak, katakan juga.
-< narrator: "Kalau saya keliru, Pak?"
+< narrator: "Kalau saya keliru, Pak?" tanya jaksa itu.
 < you: Ditulis yang jelas, supaya nanti ada yang bisa membetulkannya.
 * [5 l-1] Perintahkan ia mendukung permintaan itu. Buktinya cukup, dan ibumu sudah menunggu tiga puluh tujuh tahun.
 > Ia membacakan pendapat yang kamu diktekan, kata demi kata. Hakim ketua meletakkan pulpennya. "Ini pendapat Saudara, atau pendapat anak terpidana?" Di berita acara sidang, pertanyaan itu tercatat lengkap. Jawabannya tidak ada.
@@ -231,7 +235,8 @@ narrator [?penenun_baru]: Semalam, dengan kunci di lacimu, kamu membuka pesan-pe
 < you: Dua tahun lagi saja, Bu. Biar orang tidak bicara macam-macam.
 < ibu: Bapakmu orangnya sabar. Dua tahun lagi juga boleh. (merapikan map di pangkuannya) Ibu yang tidak.
 narrator [?endah_berbalik]: Saksi masuk diantar dua petugas. Kerudungnya abu-abu. Ia mengucapkan sumpah tanpa melihat teks, dengan suara yang dulu mengajarimu membaca surat dakwaan.
-penenun [?endah_berbalik]: Saya penuntut umum dalam perkara itu, Yang Mulia. Buku timbang gudang ada di meja saya selama persidangan, dan saya tidak membacanya. Tiga minggu setelah putusan, saya membacanya. Berasnya tidak pernah datang. Sejak hari itu saya tahu Karsono tidak bersalah, dan saya diam selama tiga puluh tujuh tahun.
+penenun [?endah_berbalik]: Saya penuntut umum dalam perkara itu, Yang Mulia. Buku timbang gudang ada di meja saya selama persidangan, dan saya tidak membacanya.
+penenun [?endah_berbalik]: Tiga minggu setelah putusan, saya membacanya. Berasnya tidak pernah datang. Sejak hari itu saya tahu Karsono tidak bersalah, dan saya diam selama tiga puluh tujuh tahun.
 narrator [?endah_berbalik]: "Mengapa baru sekarang?" tanya hakim ketua. Endah tidak langsung menjawab. Ia memutar badannya, melewati meja jaksa, melewati meja advokat, sampai ia menatap Ibu. "Dulu saya tidak menatap suami Ibu," katanya. "Saya minta maaf. Kepada Ibu, dan kepada beliau."
 narrator [!endah_berbalik]: Buktinya satu halaman kecil dengan bekas lipatan delapan. Ahli menyatakan tulisannya cocok. "Penulisnya di mana?" tanya hakim ketua. Advokat Ibu berdiri, membuka mulut, lalu duduk lagi.
 narrator [!endah_berbalik]: Hakim ketua menjelaskannya sendiri kepada Ibu, pelan-pelan, tanpa bahasa kantor. Kertas ini penting. Tetapi kertas tidak bisa ditanyai. Kalau diputus hari ini, kemungkinan besar ditolak.

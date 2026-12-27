@@ -115,14 +115,15 @@ penenun: Tidak akan ada yang keliru. Aku sendiri yang memilihkan bahannya. Satu 
 narrator: Ia menjawab terlalu cepat. Dari semua kalimatnya malam ini, hanya yang satu itu yang tidak ia timbang lebih dulu.
 narrator [?b_weaver_trust]: Kamu ingin menangkapnya. Tetapi Kementerian Luar Negeri sudah mengonfirmasi: anggota komisi persiapan Konvensi memiliki kekebalan berdasarkan perjanjian tuan rumah yang ditandatangani tahun lalu. Termasuk "penasihat senior Elena Laras".
 you: Ibu yang meminta saya ditempatkan di sini. Dengan nama lengkap. Waktu itu saya belum menjadi siapa-siapa.
-penenun: (memasang tutup penanya, pelan) Di agenda yang kuberikan kepadamu ada satu halaman yang tidak ada. Dua puluh tahun kamu menyimpannya, dan kamu tidak pernah menanyakannya.
+penenun: (memasang tutup penanya, pelan) Di agenda yang kuberikan kepadamu ada satu halaman yang tidak ada. Enam belas tahun kamu menyimpannya, dan kamu tidak pernah menanyakannya.
 you: Saya kira hilang.
 penenun: Tidak pernah ada yang hilang dari tanganku. Tanyakan kepada ibumu.
 ? Apa jawabanmu kepada Endah?
 * [10 i+4 l+2 t+5 +guru_ditolak] Tolak. Ia akan dimintai pertanggungjawaban, termasuk atas perempuan di mobilnya. Laporkan pertemuan ini malam ini juga.
 > Endah menutup agendanya. "Kamu tidak bertanya siapa perempuan itu. Kamu langsung menyebutnya korban. Aku mengajarimu dengan baik." Ia berdiri, merapikan kerudung, dan melangkah ke hujan. Di meja, ia meninggalkan satu nama: "Sumarni."
 ! Hubungan pribadi tidak menghapus kewajiban penegakan hukum. Kekebalan berdasarkan perjanjian tidak berarti pelaku bebas selamanya; ia membatasi cara dan waktu penegakan.
-< you: Di mobil itu ada dua korban, Bu. Yang satu bernama Marno. Yang satu lagi saya kuburkan dengan nama Ibu, karena saya percaya pada selembar kertas. Malam ini saya tidak bisa menangkap Ibu, dan Ibu tahu itu. Tetapi pertemuan ini akan saya laporkan, lengkap dengan jamnya, termasuk empat menit saya terlambat.
+< you: Di mobil itu ada dua korban, Bu. Yang satu bernama Marno. Yang satu lagi saya kuburkan dengan nama Ibu, karena saya percaya pada selembar kertas.
+< you: Malam ini saya tidak bisa menangkap Ibu, dan Ibu tahu itu. Tetapi pertemuan ini akan saya laporkan, lengkap dengan jamnya, termasuk empat menit saya terlambat.
 * [5] Dengarkan semuanya tanpa menjawab apa pun. Kamu butuh waktu, dan diam tidak mengikatmu pada apa-apa.
 > Endah tersenyum. "Diam juga jawaban, {nama}. Aku akan menunggu." Ia pergi tanpa meninggalkan apa pun kecuali bau melati dan pertanyaan.
 ! Tidak menjawab tawaran yang melawan hukum dapat ditafsirkan sebagai pertimbangan. Sikap tegas lebih melindungi diri dan proses.
@@ -229,7 +230,7 @@ ratna: Tangan juga punya rekening, Pak.
 narrator: Kamu datang naik bus, sendirian. Ibu memeriksa mukamu di ambang pintu seperti memeriksa sambungan lengan baju, lama, dari dua sisi.
 ibu: Nah. Ini baru muka anak Ibu.
 narrator: Ia menyuruhmu makan dulu. Sayur asem, ikan asin, nasi yang terlalu banyak. Tidak ada yang boleh dibicarakan sampai piringmu kosong. Baru sesudah itu ia mengetuk sisi kiri laci dengan gunting, dua kali, dan laci itu terbuka tanpa berbunyi.
-narrator: Kaleng kancing. Foto Bapak, kerah kemejanya dikancingkan sampai atas. Kartu kecil dari rumah sakit. Di bawahnya, tujuh lembar kertas yang distaples, sudah menguning di lipatannya.
+narrator: Kaleng kancing. Foto Bapak, kerah kemejanya dikancingkan sampai atas. Di bawahnya, tujuh lembar kertas yang distaples, sudah menguning di lipatannya.
 ibu: Baca sampai habis. Kamu kan yang selalu bilang begitu ke orang.
 narrator: Putusan Pengadilan Negeri Rengasgede. Terdakwa: Karsono, juru tulis gudang. Kamu membacanya seperti membaca berkas orang lain, karena hanya itu cara yang kamu tahu. Penasihat hukum: tidak didampingi. Pembelaan terdakwa dicatat dalam satu kalimat pendek. "Terdakwa menyatakan tidak tahu."
 narrator: Halaman terakhir. Tiga nama hakim, satu nama panitera. Lalu satu baris yang diketik sedikit lebih miring daripada yang lain: Penuntut Umum, E. Larasati, S.H.

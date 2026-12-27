@@ -533,7 +533,7 @@ wibisono: Maka Anda tetap jaksa yang baik, di kota yang kecil, dengan ibu yang m
 < wibisono: Betah itu bagus. Orang yang betah biasanya punya sesuatu yang tidak ingin ia tinggalkan.
 * [0 i-15 END:jaksa_titipan] Ambil amplopnya. Itu rekomendasi promosi, bukan uang, dan kebakaran itu bukan lagi perkaramu.
 > Amplop itu masuk tas kerjamu. Tiga bulan kemudian, namamu muncul di daftar promosi, dan di daftar lain yang jauh lebih berbahaya.
-! Menerima pemberian untuk mempengaruhi penanganan perkara adalah suap. Jabatan yang diperoleh dengan cara ini menjadikan jaksa alat pihak yang membelinya.
+! Menerima pemberian untuk memengaruhi penanganan perkara adalah suap. Jabatan yang diperoleh dengan cara ini menjadikan jaksa alat pihak yang membelinya.
 < wibisono: Orang cerdas tahu kapan sebuah berkas perlu dibaca, dan kapan cukup disimpan.
 
 === 1504 | Surat Merpati Kedua

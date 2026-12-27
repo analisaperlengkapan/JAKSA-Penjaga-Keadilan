@@ -129,7 +129,8 @@ narrator: Dua puluh tiga menteri melihat ke arah kertas itu. Tidak satu pun meli
 * [10 i+4 l+3 t+5 ?b_draf_medis +opini_jujur] Jelaskan bahwa itu fakta medis yang harus dibuktikan. Drafnya sedang disidik; usulkan tim dokter independen.
 > Ruangan hening. Seorang menteri tua menutup mapnya. Ketua DPR berdiri: "Rapat ini kita tunda sampai tim dokter independen bekerja." Hartono tersenyum. Kirana tidak.
 ! Pasal 8 UUD 1945 mengatur penggantian Presiden oleh Wakil Presiden, tetapi keadaan tidak dapat melakukan kewajiban adalah fakta yang harus dibuktikan, bukan ditetapkan dengan surat pesanan.
-< you: Undang-Undang Dasar berkata "tidak dapat melakukan kewajibannya". Kalimat itu tidak bisa saya buktikan dari meja ini. Tempatnya di sebelah ranjang pasien. Dan ada yang sudah mencoba membuktikannya, Bapak Wakil Presiden: sebuah keterangan dokter yang selesai diketik dua setengah jam sebelum pasiennya tiba. Berkas itu sekarang bernomor perkara. Jadi maaf, kertas ini tidak bisa saya tanda tangani. Saya hanya bisa menyitanya.
+< you: Undang-Undang Dasar berkata "tidak dapat melakukan kewajibannya". Kalimat itu tidak bisa saya buktikan dari meja ini. Tempatnya di sebelah ranjang pasien.
+< you: Dan ada yang sudah mencoba membuktikannya, Bapak Wakil Presiden: sebuah keterangan dokter yang selesai diketik dua setengah jam sebelum pasiennya tiba. Berkas itu sekarang bernomor perkara. Jadi maaf, kertas ini tidak bisa saya tanda tangani. Saya hanya bisa menyitanya.
 * [5 l+1] Tolak memberikan pendapat. Itu bukan kewenangan Kejaksaan, dan apa pun jawabanmu akan dipakai salah satu pihak.
 > Penolakanmu dicatat. Rapat berlanjut tanpa pendapat hukummu, dan berakhir tanpa keputusan. Hartono berkata, "Kita bertemu lagi besok."
 ! Kejaksaan dapat memberi pertimbangan hukum kepada pemerintah, tetapi tidak berwenang menetapkan kondisi kesehatan Presiden.
@@ -226,7 +227,8 @@ arifin: Saya punya hak itu, bukan? Katakan bahwa saya punya hak itu.
 * [10 i+3 l+2 +presiden_tahu] Jelaskan bahwa Presiden tidak bisa memberhentikan Wakil Presiden, dan sebaiknya tidak memerintahkan penuntutan siapa pun.
 > Presiden meletakkan pensilnya. "Saya guru teknik. Saya tahu struktur yang baik tidak bergantung pada satu tiang." Lalu ia menandatangani keputusan yang sudah lama ia siapkan: pengangkatanmu sebagai Jaksa Agung.
 ! Pemberhentian Presiden dan/atau Wakil Presiden diatur Pasal 7A dan 7B UUD 1945 melalui DPR, Mahkamah Konstitusi, dan MPR. Penuntutan tidak boleh diperintahkan oleh kekuasaan politik.
-< you: Tidak, Pak. Wakil Presiden dipilih rakyat bersama Bapak dalam satu surat suara. Yang bisa mengakhirinya DPR, Mahkamah Konstitusi, lalu MPR, dalam urutan itu. Dan soal penuntutan, sebaiknya Bapak tidak meminta apa-apa dari saya. Kalau nanti ada yang bertanya apakah Presiden memerintahkannya, saya mau menjawab tidak, dan saya mau itu benar.
+< you: Tidak, Pak. Wakil Presiden dipilih rakyat bersama Bapak dalam satu surat suara. Yang bisa mengakhirinya DPR, Mahkamah Konstitusi, lalu MPR, dalam urutan itu.
+< you: Dan soal penuntutan, sebaiknya Bapak tidak meminta apa-apa dari saya. Kalau nanti ada yang bertanya apakah Presiden memerintahkannya, saya mau menjawab tidak, dan saya mau itu benar.
 * [5] Laporkan faktanya saja, lalu serahkan langkah berikutnya kepada Presiden. Nasihat politik bukan bagian tugasmu.
 > Presiden mengangguk dan meminta waktu sendiri. Keesokan harinya, ia mengangkatmu sebagai Jaksa Agung, tanpa banyak kata.
 ! Melaporkan fakta itu tepat, tetapi Presiden juga perlu memahami batas kewenangannya agar tidak mengambil langkah yang inkonstitusional.
@@ -352,7 +354,8 @@ hadi: Saya tidak menuduh Saudara Jaksa Agung berbohong. Saya hanya bertanya, kal
 * [10 i+3 l+2 ?b_kanopi_nota ?b_infus_diganti +mk_bukti_kuat] Hadirkan bukti yang saling menguatkan: nilai hash, uji tanda tangan, hasil laboratorium, dr. Sinta, dan aliran dananya.
 > Hadi membaca laporan pertemuan di rumah makan Jalan Merdeka Selatan, yang kamu tulis sebelas bulan lalu. Ia menutup mapnya. "Saya tidak punya pertanyaan lagi, Yang Mulia."
 ! Bukti yang kuat adalah bukti yang saling menguatkan dan terdokumentasi sejak awal. Pemberhentian Wakil Presiden memerlukan putusan Mahkamah Konstitusi bahwa pendapat DPR terbukti.
-< you: Yang Mulia, Bapak Hadi benar. Jangan percaya kepada saya. Karena itu saya tidak membawa kesaksian saya; saya membawa berkas yang tidak bisa saya ubah. Nilai hash yang dicatat panitera pada hari yang sama. Darah yang diperiksa dua laboratorium. Uang yang berjalan melewati empat bank.
+< you: Yang Mulia, Bapak Hadi benar. Jangan percaya kepada saya. Karena itu saya tidak membawa kesaksian saya; saya membawa berkas yang tidak bisa saya ubah.
+< you: Nilai hash yang dicatat panitera pada hari yang sama. Darah yang diperiksa dua laboratorium. Uang yang berjalan melewati empat bank.
 < you [?pertemuan_dicatat]: Dan laporan pertemuan saya dengan Kirana Adiwangsa, yang saya tulis malam itu juga, ketika saya belum tahu suatu hari Bapak Hadi akan menanyakannya.
 * [5] Tegaskan bahwa Kejaksaan menjamin keaslian bukti itu, dengan reputasimu dan sumpah jabatanmu sebagai jaminannya.
 > Hakim konstitusi mencatat jaminanmu dengan sopan. "Reputasi bukan alat bukti, Saudara Jaksa Agung." Putusan menjadi lebih sulit diprediksi.

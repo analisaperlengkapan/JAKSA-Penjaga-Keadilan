@@ -146,7 +146,8 @@ narrator: Ia tertawa kecil, tanpa suara. Di luar, kapal-kapal pesiar berlabuh de
 * [10 i+3 l+2 +bagas_kembali +b_lumen_kode] Akui kesalahanmu dulu, tolak data curiannya, dan minta ia menyerahkan berkas kerjanya sendiri lewat jalur resmi.
 > Bagas menatap kopinya lama. "Bapak satu-satunya orang dewasa yang pernah minta maaf duluan ke saya." Ia pulang ke Indonesia dua minggu kemudian, dengan satu diska berisi berkas kerjanya sendiri dan surat pengunduran diri dari LUMEN.
 ! Saksi dapat menyerahkan dokumen yang ia kuasai secara sah dengan sukarela. Perlindungan saksi dan pelapor tersedia menurut UU 31/2014.
-< you: Saya menuntutmu waktu masih ada pilihan lain, karena saya ingin terlihat tegas. Itu salah, dan salahnya di saya. Mesin itu belajar dari berkas yang saya tulis dengan buruk. Kalau kamu mau membawa pulang pekerjaanmu sendiri, yang memang milikmu, saya tunggu di pintu depan. Bukan data orang lain, Bagas.
+< you: Saya menuntutmu waktu masih ada pilihan lain, karena saya ingin terlihat tegas. Itu salah, dan salahnya di saya. Mesin itu belajar dari berkas yang saya tulis dengan buruk.
+< you: Kalau kamu mau membawa pulang pekerjaanmu sendiri, yang memang milikmu, saya tunggu di pintu depan. Bukan data orang lain, Bagas.
 * [5 +bagas_kembali] Katakan bahwa ia selalu punya jalan pulang, tinggalkan kartu namamu, dan jangan mendesaknya malam ini.
 > Bagas menyimpan kartu itu di dompetnya. Setahun kemudian ia menelepon. Bukan dengan data, hanya dengan suara yang bergetar: "Pak, saya mau pulang."
 ! Membuka jalan pulang itu baik, tetapi dukungan konkret dan jalur hukum yang jelas membuat kesempatan kedua lebih mungkin diambil.
@@ -324,7 +325,8 @@ maya: Dari berkas kita, Pak. (menutup buku acaranya) Yang belum pernah kita kiri
 * [10 i+2 l+3 +forum_tegas] Hargai upayanya, tegaskan kedaulatan hukum dan pelindungan data, dan minta keterbukaan asal-usul datanya.
 > Tepuk tangan kali ini lebih tipis. Beberapa delegasi dari negara kecil mendekatimu setelah sesi. "Kami juga diminta menjadi mitra. Kami juga ingin bertanya soal data." Varga tersenyum dari jauh, seperti guru catur yang menghargai langkah lawan.
 ! Komitmen internasional yang mengikat negara memerlukan proses pemerintahan dan persetujuan sesuai konstitusi. Jaksa Agung tidak berwenang mengikatkan negara secara sepihak.
-< you: Terima kasih atas penghormatannya, Doktor Varga. Dua belas kilo cabai itu milik seorang penjual bernama Bu Mirah. Beliau tidak pernah dimintai izin untuk menjadi standar. Jadi sebelum Indonesia menjadi mitra, kami ingin tahu dari mana Anda mendapatkan beliau, dan apakah beliau bisa minta dikeluarkan.
+< you: Terima kasih atas penghormatannya, Doktor Varga. Dua belas kilo cabai itu milik seorang penjual bernama Bu Mirah. Beliau tidak pernah dimintai izin untuk menjadi standar.
+< you: Jadi sebelum Indonesia menjadi mitra, kami ingin tahu dari mana Anda mendapatkan beliau, dan apakah beliau bisa minta dikeluarkan.
 * [5] Ucapkan terima kasih dan jangan berkomitmen apa pun. Sikap resmi sebaiknya datang dari Jakarta, bukan dari panggung.
 > Ucapan terima kasihmu dikutip media dunia sebagai "dukungan hangat Indonesia". Klarifikasimu seminggu kemudian dimuat di halaman tujuh.
 ! Diam di forum internasional dapat ditafsirkan sebagai persetujuan. Sikap yang jelas dan sesuai kewenangan lebih aman.
@@ -456,7 +458,8 @@ narrator: Tujuh cangkir itu dibiarkan berdiri. Di luar, seorang tukang kebun men
 * [10 i+4 l+2 t+10 +kursi_ditolak] Tolak. Hukum yang tidak bisa dikoreksi rakyat adalah kekuasaan. Laporkan pertemuan ini kepada Presiden.
 > Varga meletakkan gelasnya. "Penenun bilang Anda akan menjawab begitu. Ia kalah taruhan dengan saya." Ia berdiri, membuka pintu, dan berkata pelan: "Sampai jumpa di Jakarta. Kami akan datang dengan seluruh dunia."
 ! Kekuasaan yang tidak dapat dikoreksi melalui mekanisme demokratis dan hukum bertentangan dengan negara hukum, betapapun baik tujuannya.
-< you: Bu Mirah tidak bisa membaca timbangan yang dicurangi, Doktor, tetapi ia tahu ia ditipu, dan ia mengatakannya kepada saya. Rakyat saya sering salah memilih. Lalu mereka marah, lalu mereka memperbaikinya, dan itu berisik sekali. Mesin Anda tidak berisik. Itu yang membuat saya takut kepadanya. Jawaban saya tidak.
+< you: Bu Mirah tidak bisa membaca timbangan yang dicurangi, Doktor, tetapi ia tahu ia ditipu, dan ia mengatakannya kepada saya. Rakyat saya sering salah memilih.
+< you: Lalu mereka marah, lalu mereka memperbaikinya, dan itu berisik sekali. Mesin Anda tidak berisik. Itu yang membuat saya takut kepadanya. Jawaban saya tidak.
 * [5] Katakan bahwa kamu perlu waktu untuk berpikir. Menolak sekarang akan menutup satu-satunya pintu ke dalam Dewan.
 > Varga mengangguk. "Tentu. Pikirkan. Penenun juga butuh waktu lama dulu." Tawaran itu menggantung di atas kepalamu seperti kanopi, berbulan-bulan.
 ! Menunda jawaban atas tawaran yang jelas bertentangan dengan sumpah jabatan memberi ruang bagi tekanan berikutnya.
