@@ -49,6 +49,7 @@
       v: 3,
       chapter: saga.start || D.chapters[0].id,
       beat: 0,
+      seg: 'open',
       decision: 0,
       score: 0,
       maxScore: 0,
@@ -176,7 +177,22 @@
     var rest = { none: cond.none, any: cond.any, min: cond.min, max: cond.max, count: cond.count };
     return check(rest);
   }
-  function beatsOf(ch) { return ch.beats.filter(function (b) { return check(b.if); }); }
+  // Adegan bab terbagi menjadi bagian: open (pembuka), react (reaksi atas pilihan),
+  // lead (sambungan sebelum keputusan berikutnya), dan tail (penutup).
+  function beatsOf(ch, seg) {
+    var choice = choicesOf(ch)[state.decision];
+    var opt = choice && choice.options[state.outcome];
+    var list = seg === 'react' ? opt && opt.react : seg === 'lead' ? choice && choice.lead : seg === 'tail' ? ch.tail : ch.beats;
+    return (list || []).filter(function (b) { return check(b.if); });
+  }
+  function allBeats(ch) {
+    var out = ch.beats.concat(ch.tail || []);
+    choicesOf(ch).forEach(function (c) {
+      out = out.concat(c.lead || []);
+      c.options.forEach(function (o) { out = out.concat(o.react || []); });
+    });
+    return out;
+  }
   function choicesOf(ch) { return ch.choices || []; }
 
   /* ------------------------------------------------------------------ *
@@ -314,7 +330,7 @@
   function preloadChapter(ch) {
     preload(M.sceneUrl(sceneOf(ch)));
     preload(M.faceUrl(faceOf('you', ch)));
-    ch.beats.forEach(function (b) { if (D.cast[b.who]) preload(M.faceUrl(faceOf(b.who, ch))); });
+    allBeats(ch).forEach(function (b) { if (D.cast[b.who]) preload(M.faceUrl(faceOf(b.who, ch))); });
     if (byId[ch.next]) preload(M.sceneUrl(sceneOf(byId[ch.next])));
   }
 
@@ -377,7 +393,7 @@
         s.build = D.build || '';
         s.optionOrders = {};
         if (s.phase === 'choice' || s.phase === 'outcome' || s.phase === 'dialogue') {
-          s.phase = 'chapter'; s.beat = 0; s.decision = 0; s.outcome = null; s.lastDelta = null;
+          s.phase = 'chapter'; s.beat = 0; s.seg = 'open'; s.decision = 0; s.outcome = null; s.lastDelta = null;
         }
       }
       if (s.pendingEnding && !endingById[s.pendingEnding]) s.pendingEnding = null;
@@ -594,6 +610,7 @@
     var saga = sagaOf(ch);
     state.phase = 'chapter';
     state.beat = 0;
+    state.seg = 'open';
     state.decision = 0;
     state.outcome = null;
     clearAuto();
@@ -643,18 +660,29 @@
     if (sagaStartIds[ch.id] != null) unlockSaga(sagaStartIds[ch.id]);
     els.chapter.hidden = true;
     els.stage.hidden = false;
-    state.beat = 0;
     clearActors();
-    renderBeat();
+    playSeg('open');
+  }
+  // Mainkan satu bagian adegan; bagian kosong langsung dilewati.
+  function playSeg(seg) {
+    state.seg = seg;
+    state.beat = 0;
+    if (beatsOf(chapter(), seg).length) renderBeat(); else endSeg();
+  }
+  function endSeg() {
+    var ch = chapter();
+    var choice = choicesOf(ch)[state.decision];
+    if (state.seg === 'react') { renderOutcome(); return; }
+    if (state.seg === 'tail' || !choice) { proceed(exitFor(ch, choice && choice.options[state.outcome])); return; }
+    showChoice();
   }
   function renderBeat() {
     var ch = chapter();
-    var beats = beatsOf(ch);
-    if (!beats.length) { showChoice(); return; }
+    var beats = beatsOf(ch, state.seg);
+    if (!beats.length) { endSeg(); return; }
     if (state.beat >= beats.length) state.beat = beats.length - 1;
     var beat = beats[state.beat];
     state.phase = 'dialogue';
-    state.outcome = null;
     clearAuto();
     els.stage.hidden = false;
     els.chapter.hidden = true;
@@ -679,10 +707,8 @@
     }
     if (state.phase !== 'dialogue') return;
     if (typing) { finishTyping(); return; }
-    var ch = chapter();
-    if (state.beat < beatsOf(ch).length - 1) { state.beat += 1; renderBeat(); return; }
-    if (!choicesOf(ch).length) { leaveChapter(null); return; }
-    showChoice();
+    if (state.beat < beatsOf(chapter(), state.seg).length - 1) { state.beat += 1; renderBeat(); return; }
+    endSeg();
   }
 
   function optionCondBadges(opt) {
@@ -724,7 +750,7 @@
     var ch = chapter();
     var choices = choicesOf(ch);
     var choice = choices[state.decision];
-    if (!choice) { leaveChapter(null); return; }
+    if (!choice) { proceed(exitFor(ch, null)); return; }
     state.phase = 'choice';
     state.outcome = null;
     setAuto(false);
@@ -817,13 +843,10 @@
       state.lastDelta.puzzle = state.lastDelta.best ? 'ok' : 'miss';
     }
     if (state.notes.indexOf(ch.id) === -1) state.notes.push(ch.id);
-    pushLog('outcome', 'you', plain(opt.label) + ' — ' + plain(opt.outcome));
+    pushLog('outcome', 'you', plain(opt.label));
     state.outcome = index;
-    state.phase = 'outcome';
-    sound(state.lastDelta.best ? 'correct' : 'wrong');
-    save();
+    if (beatsOf(ch, 'react').length) { sound('click'); playSeg('react'); return; }
     renderOutcome();
-    if (state.lastDelta.links > 0) toast('Benang merah baru terungkap di Pohon Perkara');
   }
   function clamp(v) { return Math.max(0, Math.min(100, v)); }
 
@@ -853,7 +876,9 @@
     var choice = choicesOf(ch)[state.decision];
     var opt = choice && choice.options[state.outcome];
     if (!opt) { showChoice(); return; }
+    var fresh = state.phase !== 'outcome';
     state.phase = 'outcome';
+    clearAuto();
     els.stage.hidden = false;
     els.chapter.hidden = true;
     els.choice.hidden = true;
@@ -864,7 +889,8 @@
     els.dialogue.textContent = plain(opt.outcome);
     var exit = exitFor(ch, opt);
     var label;
-    if (exit.more) label = 'Lanjut ke Keputusan ' + (state.decision + 2);
+    if (exit.more ? moreScene(ch) : closing(ch, exit)) label = 'Lanjutkan Adegan';
+    else if (exit.more) label = 'Lanjut ke Keputusan ' + (state.decision + 2);
     else if (exit.end) label = endingById[exit.end] && endingById[exit.end].kind === 'early' ? 'Akhir Cerita Ini' : 'Baca Epilog';
     else if (exit.fin) label = 'Baca Epilog';
     else {
@@ -892,17 +918,32 @@
       '<div class="outcome-actions"><button class="btn btn-gold" id="btn-next" type="button">' + esc(label) + '</button></div>';
     els.outcome.hidden = false;
     $('btn-next').onclick = function () { sound('click'); proceed(exit); };
+    if (fresh) {
+      var d0 = state.lastDelta || {};
+      pushLog('beat', 'narrator', plain(opt.outcome));
+      sound(d0.best ? 'correct' : 'wrong');
+      if (d0.links > 0) toast('Benang merah baru terungkap di Pohon Perkara');
+      save();
+    }
     updateHud();
     scrollIntoViewSoft(els.outcome);
     try { $('btn-next').focus({ preventScroll: true }); } catch (e) { /* abaikan */ }
   }
+  function moreScene(ch) {
+    var next = choicesOf(ch)[state.decision + 1];
+    return !!next && (next.lead || []).some(function (b) { return check(b.if); });
+  }
+  // Penutup bab hanya dimainkan sesudah keputusan terakhir, bila ceritanya berlanjut ke bab lain.
+  function closing(ch, exit) {
+    return state.seg !== 'tail' && exit.next != null && state.decision >= choicesOf(ch).length - 1 && beatsOf(ch, 'tail').length > 0;
+  }
   function proceed(exit) {
-    if (exit.more) { state.decision += 1; state.outcome = null; showChoice(); return; }
+    if (exit.more) { state.decision += 1; state.outcome = null; playSeg('lead'); return; }
+    if (closing(chapter(), exit)) { playSeg('tail'); return; }
     if (exit.end) { beginEnding(endingById[exit.end]); return; }
     if (exit.fin) { beginEnding(pickEnding(exit.fin)); return; }
     goChapter(exit.next);
   }
-  function leaveChapter(opt) { proceed(exitFor(chapter(), opt)); }
   function goChapter(id) {
     if (!byId[id]) { beginEnding(pickEnding('final')); return; }
     state.chapter = id;

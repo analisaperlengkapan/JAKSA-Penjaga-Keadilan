@@ -5,7 +5,7 @@
    Daftar di antara tanda BERKAS ditulis oleh scripts/build-pwa.mjs; jangan disunting langsung. */
 'use strict';
 /* BERKAS:mulai */
-const VERSI = '777f127b';
+const VERSI = '28ad7c18';
 const INTI = [
  "classic.html",
  "download.html",
@@ -19,9 +19,9 @@ const INTI = [
  "js/game.js?v=7d649dc8",
  "js/profile.js?v=7c8a32e1",
  "js/pwa.js?v=d7f9712e",
- "js/vn-data.js?v=7411a990",
+ "js/vn-data.js?v=fe2853f8",
  "js/vn-media.js?v=2ad87e38",
- "js/vn.js?v=e6199fd5",
+ "js/vn.js?v=a73c8e43",
  "klasik.css?v=040cfb5e",
  "profile.css?v=34fb9f20",
  "pwa.css?v=8820377d",
@@ -234,6 +234,7 @@ const GAMBAR = {
  "img/tokoh/hendarto.webp": "0a5f2c88",
  "img/tokoh/hendra.webp": "707e190b",
  "img/tokoh/heru.webp": "549399a4",
+ "img/tokoh/ibu.webp": "a2d9eb1d",
  "img/tokoh/irawati.webp": "7ca587e1",
  "img/tokoh/iskandar.webp": "be6d3c84",
  "img/tokoh/iyah.webp": "cde8949e",
@@ -289,6 +290,7 @@ const GAMBAR = {
  "img/tokoh/kecil/hendarto.webp": "8e9c5d04",
  "img/tokoh/kecil/hendra.webp": "fc152178",
  "img/tokoh/kecil/heru.webp": "98c7d80d",
+ "img/tokoh/kecil/ibu.webp": "0579d8f7",
  "img/tokoh/kecil/irawati.webp": "f8dad07b",
  "img/tokoh/kecil/iskandar.webp": "9fad1049",
  "img/tokoh/kecil/iyah.webp": "9d9d11bc",

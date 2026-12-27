@@ -287,6 +287,7 @@ function parseFile(file) {
         saga: sagaCtx ? sagaCtx.number : 1,
         beats: [],
         choices: [],
+        tail: [],
         _where: where
       };
       data.chapters.push(chapter);
@@ -352,6 +353,7 @@ function parseFile(file) {
     if ((m = line.match(/^(\?\??)\s+(.+)$/))) {
       choice = { prompt: m[2].trim(), options: [] };
       if (m[1] === '??') choice.exhibit = { title: '', head: [], rows: [], note: '', hint: '', _where: where };
+      if (chapter.tail.length) { choice.lead = chapter.tail; chapter.tail = []; }
       chapter.choices.push(choice);
       option = null;
       return;
@@ -386,9 +388,19 @@ function parseFile(file) {
       option.why = option.why ? `${option.why} ${line.slice(2).trim()}` : line.slice(2).trim();
       return;
     }
-    if (choice) { fail(where, `beat setelah pertanyaan dimulai: ${line}`); return; }
+    // "< tokoh: teks" adalah reaksi langsung atas opsi di atasnya, dibaca sebelum hasilnya.
+    if (line.startsWith('< ')) {
+      if (!option) { fail(where, 'reaksi tanpa opsi'); return; }
+      const react = parseBeat(line.slice(2).trim(), where);
+      if (!react) { fail(where, `reaksi harus berbentuk "< tokoh: teks": ${line}`); return; }
+      (option.react ||= []).push(react);
+      return;
+    }
     const beat = parseBeat(line, where);
     if (!beat) { fail(where, `baris tidak dikenal: ${line}`); return; }
+    if (choice && !choice.options.length) { fail(where, `beat di antara pertanyaan dan opsinya: ${line}`); return; }
+    // Beat sesudah opsi menyambung adegan: menjadi pembuka keputusan berikutnya, atau penutup bab.
+    if (choice) { chapter.tail.push(beat); option = null; return; }
     chapter.beats.push(beat);
   });
 }
@@ -402,6 +414,10 @@ const files = fs.readdirSync(STORY_DIR).filter((f) => f.endsWith('.txt')).sort()
 files.forEach((f) => parseFile(path.join(STORY_DIR, f)));
 
 /* ---------- normalisasi & validasi ---------- */
+// Semua beat sebuah bab menurut urutan baca: pembuka, reaksi tiap opsi, sambungan, lalu penutup.
+function allBeats(ch) {
+  return [...ch.beats, ...ch.choices.flatMap((c) => [...(c.lead || []), ...c.options.flatMap((o) => o.react || [])]), ...(ch.tail || [])];
+}
 const byId = new Map();
 data.chapters.forEach((ch) => {
   if (byId.has(ch.id)) fail(ch._where, `id bab ganda ${ch.id}`);
@@ -492,10 +508,11 @@ data.chapters.forEach((ch) => {
   if (!ch.bg) ch.bg = 'office';
   if (!SCENE_KEYS.includes(ch.bg)) fail(where, `latar @bg tidak dikenal "${ch.bg}" (pilihan: ${SCENE_KEYS.join(', ')})`);
   if (!ch.beats.length) fail(where, 'bab tanpa beat');
-  ch.beats.forEach((b) => {
+  allBeats(ch).forEach((b) => {
     if (b.who !== 'narrator' && b.who !== 'you' && !data.cast[b.who]) fail(where, `tokoh tidak dikenal "${b.who}"`);
     noteUse(b.if, where);
   });
+  if (!ch.tail.length) delete ch.tail;
   if (!ch.choices.length && !ch.end) fail(where, 'bab tanpa keputusan');
   ch.choices.forEach((choice, ci) => {
     if (choice.options.length < 2) fail(where, `keputusan ${ci + 1} butuh minimal 2 opsi`);
@@ -612,7 +629,7 @@ const stats = {
   decisions: data.chapters.reduce((n, c) => n + c.choices.length, 0),
   puzzles: data.chapters.reduce((n, c) => n + c.choices.filter((ch) => ch.exhibit).length, 0),
   options: data.chapters.reduce((n, c) => n + c.choices.reduce((m, ch) => m + ch.options.length, 0), 0),
-  beats: data.chapters.reduce((n, c) => n + c.beats.length, 0),
+  beats: data.chapters.reduce((n, c) => n + allBeats(c).length, 0),
   endings: data.endings.length,
   early: data.endings.filter((e) => e.kind === 'early').length,
   sagaEndings: data.endings.filter((e) => e.kind === 'saga').length,
@@ -623,7 +640,7 @@ const stats = {
 };
 function countWords(s) { return s ? s.split(/\s+/).filter(Boolean).length : 0; }
 data.chapters.forEach((c) => {
-  c.beats.forEach((b) => { stats.words += countWords(b.text); });
+  allBeats(c).forEach((b) => { stats.words += countWords(b.text); });
   c.choices.forEach((ch) => {
     stats.words += countWords(ch.prompt);
     ch.options.forEach((o) => { stats.words += countWords(o.label) + countWords(o.outcome) + countWords(o.why); });
@@ -641,7 +658,7 @@ if (errors.length) {
 
 // Sidik jari susunan bab: simpanan lama yang susunannya berbeda dimulai ulang dari awal bab.
 const build = crypto.createHash('sha256')
-  .update(JSON.stringify(data.chapters.map((c) => [c.id, c.beats.length, c.choices.map((ch) => ch.options.length)])))
+  .update(JSON.stringify(data.chapters.map((c) => [c.id, c.beats.length, c.choices.map((ch) => [(ch.lead || []).length, ch.options.map((o) => (o.react || []).length)]), (c.tail || []).length])))
   .digest('hex').slice(0, 12);
 
 const out = {

@@ -46,6 +46,8 @@ sarpin | Sarpin | SP | Pengayuh Becak · "Direktur" CV Tunas Bahari | Direktur d
 narrator: Kepulauan Sagara lebih banyak airnya daripada tanahnya. Kantor Kejati berdiri menghadap pelabuhan, sehingga dari jendela ruang Wakajati kamu bisa menghitung barang bukti sambil minum kopi.
 gunadi: Selamat datang, Wakajati. Saya tujuh bulan lagi pensiun, jadi saya orang paling santai di gedung ini. Tanda tangan saya cepat, tetapi hati saya baik.
 narrator: Selama bersalaman denganmu, ia menandatangani tiga surat. Tidak satu pun ia baca.
+you: Yang barusan Bapak teken itu surat apa, Pak Kajati?
+gunadi: Yang mana? (menengok) Oh. Pasti penting. Ada tiga parafnya.
 yusran: Saya datang pukul lima setiap pagi, Pak. Kalau Bapak butuh orang yang bisa dipercaya di sini, pintu saya yang paling dekat dengan musala.
 narrator: Sore itu kamu turun ke dermaga. Sembilan belas kapal berbaris rapat, catnya mengelupas, tali tambatnya berlumut. Seekor kucing tidur di atas kemudi kapal yang nilainya empat miliar.
 meilani: Saya yang memegang kuncinya, Pak. Kalau ada kapal yang hilang, saya yang dicari. Kalau tidak ada yang hilang, saya juga yang dicari. Jadi lebih baik Bapak dengar dari saya dulu.
@@ -63,22 +65,31 @@ narrator: Meilani memanggil juru kunci dermaga, lelaki tua dengan sebuah batu di
 * [10 i+1 l+1] KM Bintang Rezeki. Mesin dan tonasenya lain, tetapi lunas dan pelatnya cocok.
 > Juru kunci menepuk lambung biru itu dua kali, seperti menepuk punggung kawan lama. "Dia," katanya. Meilani menutup register pelan-pelan. "Tiga kali, Pak. Kita merampas kapal yang sama tiga kali, dan menjualnya kembali tiga kali."
 ! Mesin dan tonase dapat berubah, jadi keduanya bukan identitas. Yang melekat hanya panjang lunas (26,4 m) dan pelat galangan (88-4?7 cocok dengan 88-417). Hanya KM Bintang Rezeki yang memenuhi keduanya.
+< you: Yang bisa dicat jangan dilihat. Yang bisa dilepas jangan dilihat. Tinggal dua kolom.
 * [4] KM Putra Selat. Nomor mesin dan tonasenya sama persis dengan yang tercatat di arsip.
 > "Mesinnya memang dari sana," kata Meilani. "Mesin bisa dijual terpisah. Tapi kapal tidak bisa menyusut satu setengah meter." Juru kunci menggeleng dan menunjuk kapal biru: KM Bintang Rezeki.
 ! Nomor mesin yang sama hanya membuktikan mesinnya berpindah kapal. Panjang lunas KM Putra Selat 24,9 m, bukan 26,4 m. Kapal yang sama adalah KM Bintang Rezeki.
+< you: Nomor mesinnya sama persis. Tonasenya sama persis.
+< meilani: Kalau mau menyamar, Pak, apa yang paling dulu Bapak samakan?
 * [3] KM Mutiara Abadi. Panjang lunasnya tepat sama, dan nomor mesinnya hanya berbeda satu angka.
 > "Pelatnya sembilan puluh satu, Pak," kata Meilani. "Itu tahun galangannya. Kapal ini adiknya, bukan orangnya." Juru kunci menunggu dengan sabar di depan KM Bintang Rezeki.
 ! Lunasnya memang sama, tetapi pelat galangannya 91-4?7, bukan 88-417. Dua kolom yang melekat harus cocok bersama-sama, dan itu hanya terjadi pada KM Bintang Rezeki.
+< you: Beda satu angka saja. Bisa jadi salah tulis.
+narrator: Malam pertamamu di Sagara, angin memukul-mukul tali tambat ke tiang. Sembilan belas kapal, sembilan belas bunyi. Meilani bilang ia bisa tahu kapal mana yang bocor dari ranjangnya.
 ? Esok paginya Gunadi menyodorkan penetapan lelang keempat. KM Bintang Rezeki ada di urutan pertama. "Tinggal paraf wakil, lalu saya tanda tangan. Putusannya sudah berkekuatan hukum tetap, dan kapal yang diam itu biaya."
 * [10 i+2 l+2 +b_kapal_sama +lelang_ditunda] Tahan parafmu dengan nota tertulis, dan minta pemeriksaan fisik seluruh kapal lebih dulu.
 > Gunadi membaca notamu dua kali. Kamu curiga itu surat pertama yang ia baca bulan ini. "Baik," katanya akhirnya. "Tapi kalau dermaganya ambruk, Bapak yang menjelaskan ke Jakarta."
 ! Wakil Kepala Kejaksaan Tinggi membantu pimpinan mengendalikan pelaksanaan tugas semua bidang. Paraf berarti sudah memeriksa. Barang rampasan negara harus jelas identitas, kondisi, dan riwayatnya sebelum dilepas.
+< you: Saya tidak menolak lelangnya, Pak. Saya cuma mau tahu dulu apa yang kita jual, dan sudah berapa kali.
 * [5 +b_kapal_sama] Paraf sekarang karena putusannya memang harus dieksekusi, sambil meminta Meilani menelusuri riwayat kapal itu.
 > Riwayatnya selesai ditelusuri sebelas hari setelah lelang diumumkan. Menarik kembali pengumuman ternyata jauh lebih sulit daripada menahannya, dan orang yang menunggu kapal itu kini tahu kamu bertanya.
 ! Eksekusi putusan memang wajib, tetapi keraguan atas identitas barang harus diselesaikan sebelum lelang diumumkan, bukan sesudahnya.
+< meilani: Bapak paraf, lalu saya disuruh mencari riwayatnya. Biasanya urutannya terbalik, Pak.
 * [2 i-1 t+4] Bekukan semua lelang barang rampasan di provinsi ini, lalu umumkan kepada wartawan bahwa ada mafia kapal di dermaga negara.
 > Beritanya besar. Malam itu juga, juru kunci dermaga menerima tamu yang menanyakan jam kerjanya. Pagi berikutnya ia mengundurkan diri.
 ! Mengumumkan dugaan sebelum bukti diamankan memperingatkan pelaku dan membahayakan saksi. Penundaan cukup dilakukan untuk barang yang identitasnya diragukan.
+< meilani: Wartawan, Pak? Yang jaga dermaga malam cuma satu orang, dan orangnya tujuh puluh tahun.
+yusran: (dari balik pintu yang terbuka) Hari yang panjang, Pak? Kalau capek, duduk di sini saja. Di kantor ini cuma ruangan saya yang kursinya tidak ada yang mau menduduki.
 
 === 3602 | Ruang Es
 @place Muara Sagara · Dermaga Patroli
@@ -91,6 +102,10 @@ narrator: Ia membuka palka. Uap dingin naik seperti napas. Di antara balok es da
 tuwo: Mereka awak saya. Pemalas. Saya suruh mereka mendinginkan ikan, mereka malah tidur.
 narrator: Gembok palka itu berada di sisi luar.
 narrator: Satu per satu mereka naik. Tangan yang pecah-pecah, kaki tanpa alas. Orang keempat menarik topinya sampai menutupi alis. Kamu mengenali gerakan itu sebelum mengingat namanya.
+you: Kapten, kenapa gemboknya di luar?
+tuwo: Supaya hawa dinginnya tidak keluar.
+you: Kuncinya di mana?
+narrator: Tuwo menepuk saku dadanya, lalu menyesal telah menepuknya.
 udin: Pak Jaksa? Jangan lihat saya, Pak. Saya malu. Dulu saya jual bawang.
 narrator: Udin Saprudin. Los sayur Blok C, Pasar Kembang. Musala belakang, pukul sebelas malam, buku tulis bergambar kartun.
 udin [?udin_terbuka]: Habis sidang Pak Darto, lapak saya dibongkar. Saya pindah-pindah. Lalu ada surat dari bank, katanya saya punya utang dua ratus juta.
@@ -102,22 +117,35 @@ udin: Agen bilang gajinya tiga kali lipat. KTP saya dipegang mereka. Sejak itu s
 * [10 i+3 l+1 +abk_diselamatkan] Pisahkan sebelas orang dari ruang es itu sebagai terduga korban, obati dulu, lalu selidiki siapa yang memaksa mereka melaut.
 > Dokter pelabuhan menghitung delapan orang kurang gizi dan dua tulang yang tersambung miring. Penyidik perikanan merobek sebelas surat, lalu bertanya pelan apakah ia boleh ikut mencatat keterangan mereka.
 ! Korban yang melakukan tindak pidana karena dipaksa pelaku perdagangan orang tidak dipidana (Pasal 18 UU 21/2007). Penapisan korban dilakukan sejak awal, dan unsur pemaksaannya dibuktikan dalam penyidikan tersendiri.
+< you: Sebelas surat ini jangan diteken dulu, Pak. Orang yang dikunci dari luar tidak sedang mencuri ikan. Dia bagian dari muatannya.
 * [4] Tetapkan semuanya tersangka dulu. Kalau memang korban, mereka bisa membuktikannya di sidang bersama penasihat hukum.
 > Sebelas orang itu masuk sel yang sama dengan nakhoda yang mengunci mereka. Dalam dua hari, kesebelasnya mencabut cerita tentang ruang es.
 ! Menunggu persidangan untuk mengenali korban berarti menghukum mereka dulu dan memulihkan belakangan. Korban yang ditahan bersama pelaku juga akan berhenti bicara.
+< udin: Saya ditangkap, Pak Jaksa?
+< you: Untuk sementara. Nanti di sidang bisa dijelaskan.
+< udin: Dulu Bapak yang menjelaskan untuk saya.
 * [2 i-2] Pulangkan sebelas orang itu malam ini juga dengan biaya kantor. Mereka sudah cukup menderita, dan perkara pencurian ikannya sudah kuat.
 > Kapal feri berangkat pukul enam membawa sebelas orang tanpa KTP, tanpa keterangan, dan tanpa perlindungan. Agen yang merekrut mereka menunggu di pelabuhan tujuan.
 ! Memulangkan korban tanpa pemeriksaan, pendataan, dan perlindungan membuat mereka mudah direkrut kembali dan menghilangkan bukti perdagangan orang.
+< you: Pulang saja semua. Malam ini. Saya yang bayar.
+< rendra: Pak, KTP mereka tidak ada. Mereka pulang sebagai siapa?
+narrator: Seorang perawat menyelimuti Udin. Ia terus menatap kakinya di atas dermaga, menginjak-injakkannya pelan, mengecek apakah lantainya benar-benar tidak bergerak.
+udin: Dua tahun, Pak. Saya sampai lupa kalau tanah itu diam.
 ? Udin menahan lenganmu sebelum naik ambulans. "Nakhoda punya buku, Pak. Disembunyikan di bawah kompor. Kami semua tahu, karena kami yang disuruh memasak di atasnya."
 * [10 l+1 +b_buku_nakhoda ->3651] Minta penyidik menggeledah dapur kapal sekarang, di depan nakhoda, dan membuat berita acaranya.
 > Kompor itu masih hangat. Di bawah pelat besinya, terbungkus plastik bekas bumbu, ada buku tulis tebal yang penuh angka dan huruf-huruf yang tidak membentuk kata apa pun.
 ! Barang bukti yang diketahui letaknya dari saksi segera diamankan penyidik secara sah, dengan berita acara dan disaksikan pihak yang menguasai tempatnya.
+< rendra: Dapur, sekarang. Kapten ikut. Biar dia lihat sendiri apa yang kami angkat.
 * [4] Catat keterangannya dulu dengan lengkap. Penggeledahan dapur bisa dilakukan besok siang, ketika cahayanya cukup.
 > Besok siang, di bawah pelat kompor itu hanya ada abu kertas. Nakhoda Tuwo mengaku memasak mi.
 ! Bukti yang mudah dimusnahkan tidak bisa menunggu. Kapal yang sudah dikuasai penyidik dapat segera diamankan dan digeledah menurut prosedur.
+< you: Besok saja. Gelap begini kita bisa merusak barang.
+< udin: Kompornya masih menyala, Pak.
 * [2 i-1] Suruh Udin kembali ke dapur dan mengambilnya diam-diam. Nakhoda tidak akan curiga kepada awaknya sendiri.
 > Udin menatapmu lama. Lalu ia turun lagi ke kapal yang mengurungnya dua tahun. Ia kembali tanpa buku, dengan pipi bengkak.
 ! Korban dan saksi tidak boleh dijadikan alat untuk mengambil bukti. Selain berbahaya, bukti yang diperoleh dengan cara itu mudah dipersoalkan.
+< udin: Saya, Pak? Turun lagi?
+< you: Sebentar saja. Kamu yang tahu tempatnya.
 
 === 3651 | Sandi di Bawah Kompor
 @branch 3602
@@ -143,22 +171,32 @@ meilani: Saya tahu apa kata orang tentang saya. Yang memegang kunci pasti yang m
 * [10 i+2 l+1 +b_sandi_aswas] ASWAS. Asisten Pengawasan, orang yang datang paling pagi.
 > Meilani membaca jawabanmu, lalu menarik kursi dan duduk tanpa diminta. Lama ia tidak bicara. "Dia yang memeriksa saya tahun lalu," katanya. "Tiga bulan. Dia bilang hanya menjalankan tugas."
 ! Sandinya dua langkah: kata ditulis terbalik, lalu setiap huruf dimajukan satu. LAUT → TUAL → UVBM. Untuk membacanya, mundurkan satu huruf lalu balik: TBXTB → SAWSA → ASWAS.
+< you: Tulis dari belakang, lalu mundurkan satu huruf. TBXTB. SAWSA. Dibalik...
+< narrator: Kamu tidak menyelesaikan kalimatnya.
 * [4 l-1 +b_sandi_aswas] ASPEMA. Asisten Pemulihan Aset, orang yang memegang kunci dermaga.
 > Meilani menatap jawabanmu tanpa berkedip. "Hitung hurufnya, Pak." Enam. Tulisan di buku itu lima. Ia mengambil pensil dari tanganmu dan mengerjakannya sendiri sampai selesai: ASWAS. Ia tidak minta maafmu, dan kamu tidak lupa bahwa ia tidak memintanya.
 ! ASPEMA punya enam huruf, sedangkan TBXTB lima. Balik kata lalu majukan satu huruf: ASWAS → SAWSA → TBXTB. Prasangka mendahului hitungan, dan hampir menghancurkan orang yang jujur.
+< you: Orang yang memegang kunci dermaga...
+< meilani: Itu saya, Pak. Silakan. Saya tunggu.
 * [4 +b_sandi_aswas] ASBIN. Asisten Pembinaan, orang yang menyimpan jadwal dinas semua pegawai.
 > "Lima huruf, betul," kata Meilani. "Tapi coba tulis balik, Pak." ASBIN menjadi OJCTB. Bukan itu. Ia mencoba satu singkatan lagi, dan pensilnya berhenti di udara: ASWAS.
 ! ASBIN dibalik menjadi NIBSA, lalu dimajukan satu huruf menjadi OJCTB, bukan TBXTB. Yang cocok hanya ASWAS → SAWSA → TBXTB.
+< you: Yang menyimpan jadwal semua orang.
+narrator: Laron berjatuhan di atas buku itu. Kamu memikirkan sebuah ruangan yang kursinya tidak ada yang mau menduduki, dan segelas minuman hangat yang sudah tiga pagi berturut-turut kamu terima.
 ? Yusran Halim. Setiap pagi ia menyapamu dari pintu yang paling dekat dengan musala. Apa yang kamu lakukan dengan lima huruf itu?
 * [10 i+3 l+1 +yusran_dilaporkan] Laporkan tertutup kepada Jaksa Agung Muda Pengawasan, dan bagikan jadwal patroli hanya kepada orang yang harus tahu.
 > Jawabannya datang lewat kurir, bukan surel: tim pemeriksa dari Jakarta akan tiba dalam beberapa bulan, dan sampai saat itu kamu diminta bersikap biasa. Bersikap biasa ternyata pekerjaan paling berat yang pernah kamu terima.
 ! Dugaan pelanggaran oleh pejabat pengawasan di daerah dilaporkan kepada pengawasan di tingkat yang lebih tinggi. Pembatasan informasi mencegah kebocoran tanpa menuduh orang sebelum diperiksa.
+< you: Dia yang menghukum orang di kantor ini, Bu Meilani. Kalau kita salah, kita menghancurkan orang baik. Kalau kita benar dan ceroboh, dia yang menghancurkan perkaranya. Jadi: satu surat, satu kurir, satu alamat.
 * [5] Tanyakan langsung kepada Yusran, empat mata. Satu kata dalam buku penyelundup belum cukup untuk menuduh siapa pun.
 > Yusran mendengarkan sampai selesai, lalu tersenyum sedih. "Orang seperti saya memang banyak musuhnya, Pak." Ia menuangkan kopi. Esok harinya, tiga kapal yang sedang diintai Rendra menghilang dari radar.
 ! Klarifikasi langsung terasa adil, tetapi memperingatkan orang yang sedang diduga membocorkan operasi. Ada jalur pemeriksaan resmi yang juga melindungi haknya.
+< you: Saya mau dengar dari mulutnya sendiri dulu.
+< meilani: Orang yang menginterogasi jaksa empat belas tahun, Pak? Bapak yang akan pulang dengan jawaban, atau dia yang pulang dengan pertanyaan?
 * [1 i-3 t+3] Minta staf intelijen menyadap ponselnya malam ini, tanpa surat. Bukti dulu, izin bisa menyusul.
 > Penyadapan itu ketahuan dalam sepekan, karena orang yang paling tahu cara memeriksa pelanggaran jaksa adalah orang yang kamu sadap. Ia mencatat pelanggaranmu dengan tulisan yang sangat rapi.
 ! Penyadapan tanpa dasar dan izin yang sah melanggar hukum, merusak bukti, dan menyerahkan senjata kepada orang yang sedang kamu selidiki.
+< you: Sekali ini saja. Bukti dulu.
 
 === 3603 | Harga Limit
 @place Kejati Kepulauan Sagara · Ruang Pemulihan Aset
@@ -187,22 +225,32 @@ narrator: Tidak ada yang menjawab. Di luar jendela, sebuah kapal penangkap ikan 
 * [10 i+2 l+1] PT Laut Makmur. Penawarannya selalu tepat satu persen di atas nilai limit.
 > Meilani menghitung ulang di kertas buram, tiga kali, lalu melempar pensilnya ke meja. "Dan jaminannya selalu disetor tiga menit setelah pemenang. Dari cabang bank yang sama. Mereka antre bersama, Pak."
 ! 4.040 = 4.000 × 1,01; 5.555 = 5.500 × 1,01; 3.232 = 3.200 × 1,01. Tiga kali tepat satu persen, dan jaminannya selalu tiga menit setelah pemenang. UD Karang Jaya justru peserta sungguhan: ia selalu kalah tipis karena seseorang membocorkan angkanya.
+< meilani: Yang satu persen itu, Pak?
+< you: Orang yang sungguh-sungguh mau membeli kapal biasanya menghitung karat. Yang ini cuma menghitung koma.
 * [5] UD Karang Jaya. Tiga kali ikut, tiga kali kalah, dan selisihnya paling banyak dua puluh juta.
 > "Itu koperasi nelayan yang patungan, Pak," kata Meilani. "Mereka sungguh-sungguh mau kapal itu. Mereka kalah tipis karena ada yang memberi tahu pemenang angka mereka." Ia menunjuk nama lain: PT Laut Makmur.
 ! Kalah tipis berarti menawar sungguh-sungguh, dan angkanya dibocorkan. Yang tidak berniat menang adalah PT Laut Makmur: selalu tepat 1 persen di atas limit, dengan jaminan disetor tiga menit setelah pemenang.
+< you: Tiga kali kalah tipis. Terlalu tipis.
 * [3] PT Sagara Mina. Perusahaan itu datang sekali, langsung menang, lalu tidak pernah muncul lagi.
 > "Dia menang, Pak," kata Meilani. "Pendamping tidak boleh menang." PT Sagara Mina memang patut dicurigai sebagai pembeli pinjaman nama. Tetapi yang selalu hadir untuk kalah adalah PT Laut Makmur.
 ! PT Sagara Mina menang di lelang II, jadi bukan pendamping. PT Laut Makmur hadir di ketiga lelang dengan penawaran 1,01 kali limit, dan selalu menyetor jaminan tiga menit setelah pemenangnya.
+< you: Datang sekali, menang, lalu hilang.
+narrator: Meilani mencopot risalah lelang dari dinding dan melipatnya kecil-kecil. Pakunya ia simpan di saku.
+meilani: Tahun lalu, waktu saya diperiksa tiga bulan itu, anak saya menuliskan pekerjaan ibunya di buku sekolah: "Mama kerja jaga kapal rusak." Gurunya memberi tanda tanya merah. Saya pikir, gurunya betul.
 ? Sore itu Gunadi menyodorkan penetapan lelang keempat sekali lagi. Matanya lelah. "Dokumennya lengkap, Wakajati. Saya hanya ingin pensiun tanpa dermaga yang ambruk."
 * [10 i+2 l+2 +b_lelang_atur +lelang_diselidiki] Tolak memaraf. Minta kantor lelang negara menangguhkan, dan naikkan temuan ini ke penyelidikan.
 > Surat penangguhan terbit dalam dua hari. Pada hari ketiga, seseorang menelepon Meilani dan membacakan alamat sekolah anaknya, pelan-pelan, seperti mengeja. Meilani mencatat jam teleponnya, lalu melanjutkan makan siang.
 ! Persekongkolan peserta lelang merugikan negara sekalipun harganya di atas nilai limit. Penjual dapat meminta penangguhan sebelum lelang, dan dugaan pengaturan peserta diselidiki bersama asal uang jaminannya.
+< you: Dermaganya boleh ambruk, Pak Gunadi. Nanti saya yang menjelaskan ke Jakarta. Saya bahkan sudah menyiapkan kalimatnya.
 * [4 +b_lelang_atur] Paraf dengan syarat PT Laut Makmur dicoret dari daftar peserta. Lelang yang bersih tetap menguntungkan negara.
 > PT Laut Makmur dicoret. Sepekan kemudian mendaftar PT Laut Sentosa, dengan alamat yang sama dan direktur yang berbeda.
 ! Mencoret satu pendamping tidak menyentuh pengaturnya. Selama pemilik manfaat tidak ditelusuri, nama perusahaan akan terus berganti.
+< you: Coret satu nama, sisanya jalan.
+< meilani: Nama itu harganya dua ratus ribu sebuah, Pak.
 * [0 i-12 END:tanda_tangan_keempat] Paraf. Dokumennya lengkap, Kajati sudah setuju, dan kapal yang membusuk di dermaga tidak menghasilkan apa-apa bagi negara.
 > Pulpenmu bergerak lebih cepat daripada yang kamu kira. KM Bintang Rezeki terjual dalam sebelas menit.
 ! Paraf pejabat yang mengetahui adanya kejanggalan bukan formalitas. Membiarkan lelang yang diduga diatur berarti ikut memungkinkannya.
+< gunadi: Alhamdulillah. Satu paraf lagi, dan kita semua bisa tidur.
 
 === 3604 | Laut yang Selalu Kosong
 @place Kejati Kepulauan Sagara · Lantai Dua
@@ -214,30 +262,43 @@ narrator: Tiga kali Rendra berangkat, tiga kali ia pulang dengan foto laut yang 
 narrator: Pukul lima kurang sepuluh kamu sudah di kantor. Satu lampu menyala di lantai dua, di pintu yang paling dekat dengan musala.
 yusran: Pagi, Pak. Hampir saja Bapak mendahului saya. Kopi? Kalau orang lain datang sepagi ini, saya curiga. Kalau Bapak, saya senang.
 narrator [?b_sandi_aswas]: Kopinya enak. Itu yang paling mengganggumu. Kamu menghirup kopi buatan orang yang namanya kamu baca dari belakang, dan ia menanyakan kabar keluargamu dengan tulus.
+yusran [?b_sandi_aswas]: Bu Sulastri masih kuat duduk lama di mesin jahit, Pak? Ibu saya dulu berhenti karena pinggang.
+narrator [?b_sandi_aswas]: Kamu tidak pernah menyebut nama itu di gedung ini. Reza dulu juga begitu. Rupanya ada semacam aturan tidak tertulis di antara orang-orang yang ingin memegangmu: pegang dulu nama ibunya.
 yusran: Empat belas tahun saya memeriksa jaksa, Pak. Dua puluh tiga orang saya jatuhi hukuman. Tidak satu pun yang pernah bertanya siapa yang memeriksa saya.
 yusran [!b_sandi_aswas]: Sabar soal patroli itu, Pak. Laut di utara memang sulit bulan begini.
 narrator [!b_sandi_aswas]: Kamu mengangguk, mengucapkan terima kasih, dan membawa cangkirmu keluar. Baru di tangga kamu berhenti. Kamu tidak pernah memberi tahu siapa pun bahwa patroli itu ke utara.
 narrator: Di meja Gunadi, di antara map yang menunggu tanda tangan, kamu menemukan tembusan sembilan izin keluar kapal. Semuanya diteken Gunadi. Semuanya untuk kapal yang masih berstatus barang bukti.
+you: Sembilan. Dan beliau sedang di toko roti.
+narrator: Kamu mengucapkannya kepada ruangan yang kosong. Pena Gunadi masih terbuka di atas map kesepuluh.
 ? Gunadi datang pukul delapan, membawa kue untuk staf. Bagaimana kamu menyampaikan sembilan surat itu kepada atasanmu sendiri?
 * [10 i+2 l+2 +gunadi_sadar] Jejerkan kesembilannya di mejanya, minta ia membatalkan semuanya hari ini, dan minta ia sendiri yang melapor ke Kejaksaan Agung.
 > Gunadi membaca surat pertama. Lalu kedua. Pada surat keenam ia melepas kacamatanya. "Ini tanda tangan saya," katanya, seperti orang yang baru melihat fotonya sendiri dari belakang. "Saya tidak pernah bertanya. Tidak sekali pun." Ia menulis laporan itu dengan tangan.
 ! Wakil yang menemukan kekeliruan pimpinannya wajib menyampaikannya secara jujur dan tertulis. Memberi kesempatan memperbaiki dan melapor sendiri, tanpa menutupinya, menjaga lembaga dan orangnya sekaligus.
+< you: Saya bisa melaporkan ini sendiri, Pak. Tapi saya ingin orang yang melapor adalah orang yang meneken.
 * [5] Laporkan langsung ke Kejaksaan Agung tanpa memberi tahu Gunadi. Ia terlalu dekat dengan orang-orang yang menyodorkan surat itu.
 > Laporanmu diterima. Gunadi tahu dari telepon orang Jakarta, bukan darimu. Ia tetap membagikan kue setiap Jumat, tetapi tidak pernah lagi memanggilmu Wakajati. Hanya "Pak".
 ! Pelaporan ke atas itu sah dan kadang perlu. Tetapi tanpa tanda bahwa pimpinannya terlibat, menyampaikan langsung lebih dulu biasanya lebih patut dan lebih cepat menghentikan kerugian.
+< meilani: Beliau pasti tersinggung kalau tahu dari orang lain, Pak.
+< you: Beliau meneken tanpa membaca sembilan kali. Sekarang saya tidak tahu siapa yang akan membacakannya.
 * [2 i-2] Simpan dulu. Tujuh bulan lagi ia pensiun, dan membuka ini sekarang hanya akan merusak akhir karier orang baik.
 > Kamu mengembalikan map itu ke tumpukan. Sore harinya, izin kesepuluh ditandatangani.
 ! Rasa iba kepada pimpinan tidak menghapus kewajiban mencegah pelanggaran. Setiap hari penundaan berarti satu kapal lagi yang dilepas.
+< gunadi: Kue lapisnya dimakan, Wakajati. Hari ini saya yang beli sendiri.
+rendra: (telepon) Langit bersih, tidak ada bulan. Kalau saya jadi mereka, saya berangkat malam ini.
 ? Kapal induk itu melintas malam ini. Rendra hanya punya satu kesempatan, dan jadwal patroli selama ini selalu sampai ke laut lebih cepat daripada kapalnya.
 * [10 l+2 i+1 ->3652] Beri setiap orang jadwal yang berbeda atas sepengetahuan pengawasan pusat. Jadwal yang benar hanya untukmu, Rendra, dan jaksa yang ikut berlayar.
 > Lima orang menerima lima jadwal. Yusran menerima miliknya dengan dua tangan, mengucapkan terima kasih, dan menawarkan kopi. Pukul sembilan malam kamu naik ke kapal patroli.
 ! Membedakan informasi untuk menemukan kebocoran sah dilakukan bila terkendali dan diketahui pengawas yang berwenang. Jaksa dapat mendampingi agar tindakan di laut memenuhi syarat pembuktian.
+< you: Yang bocor tidak akan saya cari, Kapten. Saya cuma mau mendengar jadwal siapa yang dibacakan laut.
 * [5 +kapal_induk_lolos] Serahkan sepenuhnya kepada Rendra tanpa memberi tahu siapa pun di Kejati, termasuk bahwa operasinya ada.
 > Rendra berangkat sendiri dan menemukan kapal induk itu. Ia menghentikannya, memotretnya, dan harus melepaskannya enam jam kemudian karena tidak ada jaksa yang bisa menilai kelengkapan buktinya tepat waktu.
 ! Kerahasiaan penting, tetapi memutus koordinasi sama sekali membuat hasil operasi rawan gugur. Koordinasi terbatas lebih baik daripada tidak ada koordinasi.
+< you: Berangkat saja, Kapten. Jangan beri tahu saya jamnya.
+< rendra: Kalau ada jaksa di atas kapal saya, Pak, saya tahu apa yang boleh saya bawa pulang.
 * [2 +kapal_induk_lolos] Batalkan. Selama orang dalam itu belum diproses, setiap operasi hanya membuang bahan bakar negara.
 > Laut malam itu tidak kosong. Nelayan di pulau utara melihat sebuah kapal besar tanpa lampu, dikelilingi tujuh kapal kecil, seperti induk babi dengan anak-anaknya.
 ! Kebocoran di dalam harus diproses, tetapi tidak dengan menghentikan penegakan hukum. Informasinya yang dibatasi, bukan operasinya.
+< rendra: Jadi kami di dermaga saja, Pak?
 
 === 3652 | Titik Temu Tanpa Lampu
 @branch 3604
@@ -250,18 +311,26 @@ narrator: Di meja Gunadi, di antara map yang menunggu tanda tangan, kamu menemuk
 narrator: Kapal patroli mematikan mesin. Tanpa bulan, laut dan langit menyatu, dan satu-satunya suara adalah air yang menjilat lambung.
 narrator: Lalu radio berderak. Suara tenang, tanpa salam, membaca seperti membaca pengumuman: "Selatan, pukul dua. Utara bersih sampai subuh."
 narrator: Selatan, pukul dua. Kamu menulis kalimat itu dengan tanganmu sendiri tadi siang, di kertas yang kamu serahkan kepada Yusran Halim.
+you: Dia membacakannya dari kertas saya.
+rendra: Siapa, Pak?
+you: Orang yang membuatkan saya minuman setiap pagi.
 rendra: Itu mereka, Pak. Satu kapal induk, tujuh kapal kecil menempel di lambungnya. Lampunya mati semua. Mereka kira kita di selatan.
 narrator: Di layar radar, delapan titik diam berkumpul seperti keluarga di meja makan.
 ? Rendra menunggu. Perahu karet sudah diturunkan. Dari kapal induk terdengar bunyi sesuatu yang berat dijatuhkan ke air.
 * [10 i+2 l+2 +kapal_induk_dicegat ->3653] Rekam siaran radio itu, biarkan Rendra menghentikan dan mengamankan kapalnya, lalu naiklah setelah ia menyatakan aman.
 > Lampu sorot menyala serentak. Tujuh kapal kecil buyar seperti ikan. Yang besar tidak sempat. Pukul 00.52 Rendra melambaikan senter dari geladaknya: tiga ayunan pendek. Aman.
 ! Penghentian dan pemeriksaan kapal dilakukan aparat yang berwenang di laut. Jaksa memastikan rekaman, penyitaan, dan pemeriksaan awak memenuhi syarat pembuktian, dan tidak menggantikan tugas petugas lapangan.
+< you: Rekam sampai habis, lalu lampu. Kapten yang naik lebih dulu. Saya baru naik kalau Kapten bilang boleh.
+< rendra: Pertama kali ada pejabat yang bilang begitu ke saya.
 * [5 +kapal_induk_dicegat] Bayangi sampai fajar. Menghentikan kapal sebesar itu dalam gelap terlalu berbahaya bagi awak kapal patroli.
 > Fajar datang. Kapal induk itu sendirian, geladaknya basah dan bersih, palkanya kosong. Yang tersisa hanya nakhoda yang mengaku tersesat.
 ! Keselamatan petugas memang pertimbangan sah, tetapi pembuangan barang bukti yang sedang berlangsung menuntut tindakan segera yang terukur, bukan menunggu.
+< rendra: Kalau kita cuma melihat, Pak, mereka juga cuma melihat.
 * [0 t+20 END:hilang_di_laut] Lompat ke perahu karet pertama. Orang-orang di palka itu bisa ditenggelamkan sebelum tim kedua siap.
 > Rendra meneriakkan namamu. Perahu karet itu sudah melaju, dan suaranya tertinggal di belakang bersama lampu.
 ! Jaksa bukan pasukan penindak. Bertindak sendirian di luar kendali komandan operasi membahayakan diri, petugas, dan orang yang hendak diselamatkan.
+< you: Itu tadi bunyi orang.
+< rendra: Pak, tunggu tim dua. Pak!
 
 === 3653 | Palka Nomor Tiga
 @branch 3652
@@ -273,20 +342,29 @@ narrator: Di layar radar, delapan titik diam berkumpul seperti keluarga di meja 
 @note Di palka ketiga tersimpan empat puluh paspor dan KTP dalam kaleng biskuit, serta setumpuk pelat kuningan: cetakan nama kapal.
 narrator: Palka pertama berisi ikan. Palka kedua berisi ikan. Palka ketiga berbau cat.
 narrator: Di raknya tersusun pelat-pelat kuningan berlubang, cetakan untuk mengecat nama di lambung. SAMUDRA JAYA. CAHAYA LAUT. BINTANG REZEKI. Lubang-lubangnya penuh kerak cat biru, putih, hijau, lapis demi lapis, seperti lingkaran umur pohon.
+rendra: Berapa kali kapal-kapal itu lahir di sini, Pak?
+you: Hitung lapisan catnya.
 narrator: Satu pelat lebih besar daripada yang lain, dan masih bersih mengilap. Belum pernah dipakai. LINTANG TIMUR.
 rendra: Itu bukan ukuran kapal ikan, Pak. Itu ukuran kapal ini. Kapal yang sedang kita injak.
 narrator: Di samping rak, sebuah kaleng biskuit. Isinya bukan biskuit. Empat puluh paspor dan KTP, diikat karet gelang per sepuluh. Milik orang-orang yang masih berada di tujuh kapal kecil di luar sana.
 narrator: Nakhoda kapal induk duduk tenang di tangga. "Silakan catat semuanya," katanya dalam bahasa Indonesia yang sopan. "Tiga bulan lagi pemilik saya membayar jaminan, dan kapal ini berlayar. Selalu begitu, Pak."
+you: Nama Anda siapa, Kapten?
+narrator: Nakhoda itu tersenyum dan menyebut tiga nama, satu untuk setiap paspor yang ia miliki. "Pilih yang paling mudah ditulis," katanya.
 ? Ia mungkin benar. Kapal berbendera asing dapat dilepas dengan uang jaminan yang layak. Apa yang harus tetap tinggal bila kapalnya pergi?
 * [10 i+2 l+2 +b_pelat_lintang +dokumen_abk] Sita pelat, paspor, dan catatan navigasinya sebagai bukti terpisah, dan periksa awaknya sekarang selagi mereka masih di sini.
 > Dua belas awak diperiksa sebelum matahari naik. Tiga bulan kemudian kapal itu memang berlayar, persis seperti kata nakhodanya. Tetapi pelat kuningannya tinggal di lemari besi Meilani, dan empat puluh orang mendapatkan kembali namanya.
 ! Hukum laut mengenal pembebasan kapal dan awaknya dengan jaminan yang layak. Karena itu bukti yang tidak bergantung pada kapal, seperti dokumen, benda, rekaman, dan keterangan saksi, harus diamankan sejak hari pertama.
+< you: Kapalnya boleh pergi. Namanya tinggal di sini. Bu Meilani punya lemari untuk itu.
 * [5 +b_pelat_lintang] Pusatkan tenaga untuk menolak uang jaminannya. Selama kapalnya tertahan, semua buktinya ikut tertahan.
 > Pengadilan tetap menetapkan jaminan, dan kapal itu pergi. Paspornya sempat terselamatkan, tetapi tidak seorang pun awaknya pernah diperiksa.
 ! Keberatan atas jaminan boleh diajukan, tetapi menggantungkan seluruh pembuktian pada keberadaan kapal berisiko besar bila permohonan pembebasannya dikabulkan.
+< you: Pertahankan kapalnya. Selama ia di sini, semuanya di sini.
+< rendra: Laut tidak pernah begitu, Pak.
 * [2 i-3 t+5] Lubangi lambungnya sedikit di dekat dermaga. Kapal yang tenggelam tidak bisa berlayar tiga bulan lagi.
 > Rendra menatapmu sampai kamu sendiri mendengar apa yang baru saja kamu ucapkan. "Saya anggap Bapak lelah," katanya. Ia tidak pernah melaporkannya. Ia juga tidak pernah lagi menurunkan perahu karet untukmu.
 ! Pemusnahan kapal hanya dapat dilakukan menurut undang-undang dan penetapan yang berwenang. Merusak barang bukti dengan sengaja adalah tindak pidana, apa pun alasannya.
+< rendra: Bapak bilang apa barusan?
+narrator: Matahari terbit di antara tujuh kapal kecil. Satu per satu orang-orang di atasnya dipanggil menurut kartu yang diikat karet. Setiap kali sebuah nama disebut, ada jeda sebelum pemiliknya menjawab, seolah ia harus mengingat dulu bahwa itu memang dirinya.
 
 === 3605 | Alamat Sang Direktur
 @place Muara Sagara · Pasar Muara
@@ -305,12 +383,19 @@ narrator [!b_rekening_diam]: Tunas lagi. Kamu mengira akar itu tertinggal dua ha
 * [10 i+2 l+1 +b_jaminan_tunas +sarpin_saksi] Jadikan saksi, lindungi, dan pakai keterangannya untuk menelusuri siapa yang membayar, mengendalikan, dan menikmati kapalnya.
 > Sarpin mengingat satu hal: orang yang memotretnya memakai sepatu dinas. Ia menunjuk satu foto dari dua belas yang diletakkan penyidik. Kamu tidak perlu melihat ke bawah untuk tahu foto siapa.
 ! Orang yang namanya dipinjam belum tentu memahami atau mengendalikan perbuatan. Penyidikan diarahkan kepada pemilik manfaat: siapa yang membayar, mengendalikan, dan menikmati hasilnya.
+< you: Bapak bukan direktur, Pak Sarpin, dan Bapak juga bukan tersangka. Bapak orang yang melihat wajahnya. Itu jauh lebih berbahaya, jadi mulai malam ini becaknya kita titipkan dulu.
+< sarpin: Becaknya ikut dilindungi juga, Pak?
 * [4 +b_jaminan_tunas] Tetapkan tersangka. Namanya tercantum di akta, dan pengadilan bisa menilai sendiri apakah ia sungguh tidak tahu.
 > Foto Sarpin dengan rompi tahanan menghiasi koran selama sehari. Pemilik kapal yang sebenarnya menggunting foto itu dan, menurut kabar, membingkainya.
 ! Menjerat pinjaman nama tanpa menelusuri pengendalinya justru menguntungkan pelaku utama. Tanggung jawab pidana menuntut kesalahan, bukan sekadar nama di akta.
+< sarpin: Pak, waktu difoto itu saya disuruh senyum. Itu salah juga?
 * [2 i-1] Biarkan Sarpin pulang, dan cukup coret perusahaannya dari daftar peserta lelang. Ia tidak tahu apa-apa.
 > Dua minggu kemudian, pohon ketapang itu menjadi kantor pusat perusahaan lain. Becaknya baru.
 ! Orang yang namanya dipinjam mungkin tidak bersalah, tetapi ia saksi penting. Melepasnya tanpa keterangan memutus satu-satunya jalan menuju pengendali.
+< you: Lain kali jangan mau difoto, Pak.
+< sarpin: Dua ratus ribu, Pak. Itu empat hari.
+narrator: Tim pemeriksa dari Jakarta tiba dengan penerbangan malam. Mereka menanyakan di mana hotelnya, di mana kantornya, dan pukul berapa Asisten Pengawasan biasanya datang.
+you: Lima. Tapi beliau sudah tahu kalian di sini.
 
 === 3606 | Lima Cangkir Kopi
 @place Kejati Kepulauan Sagara · Ruang Asisten Pengawasan
@@ -321,6 +406,8 @@ narrator [!b_rekening_diam]: Tunas lagi. Kamu mengira akar itu tertinggal dua ha
 narrator: Satu lampu menyala di lantai dua. Kali ini kamu datang bersama tiga pemeriksa dari Jakarta. Di meja sudah tersedia lima cangkir. Yusran menghitung langkah kaki di tangga dan menuang kopi sesuai jumlahnya.
 yusran: Duduk, Pak. Saya sudah lama ingin tahu siapa yang akhirnya datang lebih pagi dari saya.
 yusran: Sembilan tahun lalu saya menulis laporan tentang lelang kapal. Empat puluh halaman. Lengkap. Laporan itu kembali dengan satu kalimat: "Tidak ditemukan kerugian negara." Yang menulis kalimat itu kini pejabat di Jakarta.
+you: Jadi Bapak berhenti menulis.
+yusran: Saya berhenti berharap ada yang membaca. Menulisnya masih. Lihat laci saya.
 yusran: Jadi saya berhitung. Kapal itu akan dijual lagi, dengan atau tanpa saya. Yang berbeda hanya siapa yang dapat bagian. Saya pilih saya. Tiga puluh juta sebulan. Murah, ya?
 narrator: Ia mengatakannya tanpa menunduk. Yang membuatmu ngeri bukan kebohongannya. Laporan empat puluh halaman itu benar-benar ada. Kamu menemukannya di arsip. Itu laporan terbaik yang pernah kamu baca.
 narrator: Dari laci, Yusran mengeluarkan sebuah buku bersampul hitam dan mendorongnya ke arahmu. Dua puluh tiga nama jaksa. Pelanggaran yang tidak pernah ia laporkan, dan tanggal ia menagih balas budinya.
@@ -328,22 +415,32 @@ narrator: Dari laci, Yusran mengeluarkan sebuah buku bersampul hitam dan mendoro
 * [10 i+3 l+2 +yusran_diproses +laporan_lama_dibuka] Pemeriksaan disiplin dan pidananya berjalan bersama, dan laporan sembilan tahun lalu itu dibuka kembali sebagai bukti.
 > Yusran berdiri dan menyerahkan kartu identitasnya. Ketika mendengar nomor laporannya disebut, untuk pertama kalinya tangannya gemetar. "Bapak membacanya," katanya. "Sampai habis?" Kamu mengangguk. Ia menangis tanpa suara.
 ! Pemeriksaan disiplin tidak menggantikan proses pidana. Sejak Putusan MK 15/PUU-XXIII/2025, jaksa yang disangka melakukan tindak pidana khusus dapat diperiksa tanpa menunggu izin Jaksa Agung. Laporan lama yang diabaikan juga layak diuji kembali.
+< you: Laporan nomor 14 itu kami buka lagi, Pak. Sebagai bukti. Nama Bapak ada di sampulnya, sebagai penulis.
 * [4 +yusran_mundur] Terima surat pengunduran dirinya. Membuka perkara Asisten Pengawasan akan menggugurkan kepercayaan pada semua hukuman yang pernah ia jatuhkan.
 > Ia pensiun dini dengan upacara kecil dan sepotong kue dari Gunadi. Setahun kemudian ia tercatat sebagai "konsultan kepatuhan" sebuah perusahaan pelayaran.
 ! Pengunduran diri tidak menghapus dugaan pidana. Menutupinya demi wibawa lembaga membuat pelanggaran itu tetap hidup di tempat lain.
+< yusran: Pensiun. Terima kasih, Pak. Bapak juga pandai berhitung rupanya.
 * [2 i-3 +yusran_dipakai] Biarkan ia bekerja seperti biasa, tetapi untukmu. Orang yang dipercaya para penyelundup lebih berguna di luar daripada di dalam sel.
 > Selama dua bulan ia memberimu informasi yang bagus. Pada bulan ketiga kamu sadar, informasi yang ia berikan kepada mereka juga bagus.
 ! Memakai pelaku sebagai sumber tanpa dasar, tanpa pengawasan, dan tanpa mencatatnya menjadikanmu bagian dari pelanggarannya.
+< you: Bapak tetap di ruangan ini. Tetap datang pukul lima. Bedanya, mulai besok saya yang menentukan apa yang Bapak bocorkan.
+< yusran: (menuang isi cangkirmu sampai penuh) Lihat? Bapak belajar cepat sekali.
+narrator: Buku itu tipis dan ringan. Kamu memegangnya dengan satu tangan dan memikirkan bahwa mungkin ada nama yang kamu kenal di dalamnya. Lalu kamu memikirkan bahwa beginilah persisnya hal itu dimulai.
+yusran: Halaman tujuh menarik, Pak. Saya tidak bilang apa-apa. Cuma menarik.
 ? Tinggal buku hitam itu. Dua puluh tiga jaksa yang selama ini bisa disetir oleh Yusran, dan kini bisa disetir oleh siapa pun yang memegangnya. Saat ini, kamu.
 * [10 i+3 l+1 +buku_hitam_diserahkan] Segel di depan ketiga pemeriksa tanpa membacanya, dan serahkan seluruhnya kepada pengawasan pusat.
 > Lilin segel menetes ke sampul hitam itu. Salah satu pemeriksa bertanya apakah kamu tidak ingin tahu isinya. Kamu ingin. Itulah sebabnya kamu menyegelnya.
 ! Data pelanggaran pegawai hanya boleh ditangani pejabat yang berwenang menurut prosedur. Menyimpannya untuk diri sendiri mengubah pengawasan menjadi pemerasan.
+< you: Ada yang punya lilin?
 * [4] Panggil kedua puluh tiga orang itu satu per satu, dan beri mereka kesempatan melapor sendiri sebelum buku ini berpindah tangan.
 > Sembilan melapor sendiri. Enam menawarkan sesuatu. Delapan tidak pernah lagi menatap matamu di lorong, dan kamu mulai mengerti bagaimana Yusran memulainya.
 ! Memberi kesempatan melapor terdengar bijak, tetapi melakukannya di luar jalur resmi menaruh kuasa besar di tangan satu orang, persis cara buku itu semula dipakai.
+< you: Mereka berhak mendengar dari saya dulu.
 * [1 i-4] Bakar buku itu di halaman belakang. Dua puluh tiga karier tidak pantas hancur oleh catatan seorang pengkhianat.
 > Apinya kecil dan cepat. Pekan berikutnya, seseorang mengirim fotokopi halaman pertama ke meja redaksi. Orang yang empat belas tahun memeriksa jaksa tidak pernah menyimpan bukti hanya di satu tempat.
 ! Memusnahkan bukti dugaan pelanggaran adalah pelanggaran baru, sekalipun niatnya melindungi. Mereka yang tidak bersalah juga kehilangan kesempatan dibersihkan namanya.
+< you: Dua puluh tiga orang. Mereka juga punya anak.
+< yusran: Itu juga kalimat pertama saya dulu.
 
 === 3607 | Nama yang Tidak Diganti Lagi
 @place Muara Sagara · Dermaga Barang Rampasan Negara
@@ -354,25 +451,34 @@ narrator: Dari laci, Yusran mengeluarkan sebuah buku bersampul hitam dan mendoro
 narrator: Juru kunci dermaga mengetuk lambung KM Bintang Rezeki untuk terakhir kalinya. "Kalau dia kembali ke sini lagi, Pak," katanya, "saya yang berhenti."
 gunadi [?gunadi_sadar]: Saya pensiun bulan depan. Sejak hari itu saya membaca semua surat sampai habis, Wakajati. Ternyata banyak yang buruk sekali bahasanya.
 udin [?abk_diselamatkan]: Saya pulang besok, Pak. Naik kapal. Lucu, ya? Restitusinya cukup buat sewa lapak. Kali ini saya mau beli timbangan sendiri. Yang ditera.
+udin [?abk_diselamatkan]: Kalau Bapak ke Pasar Kembang, mampir ke lapak saya. Tapi bayar, ya, Pak. Nanti saya dituduh menyuap.
 narrator [!abk_diselamatkan]: Kamu mencari nama Udin Saprudin di daftar penumpang, daftar tahanan, dan daftar pasien. Tidak ada yang tahu ke mana ia pergi setelah malam itu.
 meilani: Kapal-kapal ini harus ke mana, Pak? Kalau dilelang, saya takut bertemu mereka lagi. Kalau didiamkan, mereka tenggelam di depan kantor kita.
 ? Apa usulmu untuk kapal-kapal yang sudah dirampas negara?
 * [10 i+2 l+2 +kapal_nelayan] Kapal yang layak diserahkan kepada koperasi nelayan. Sisanya dilelang dengan pemeriksaan pemilik manfaat, atau dimusnahkan.
 > Tujuh kapal diserahkan pada Hari Nusantara. Nelayan UD Karang Jaya, yang tiga kali kalah tipis, mengecat ulang KM Bintang Rezeki dengan kuas mereka sendiri. Mereka memintamu memilih nama. Kamu menolak. Mereka memilih "Terakhir".
 ! Kapal rampasan perkara perikanan dapat diserahkan kepada kelompok usaha bersama nelayan atau koperasi perikanan menurut UU Perikanan. Lelang tetap mungkin, asal identitas kapal dan pemilik manfaat pembelinya diperiksa.
+< you: Orang yang paling rugi oleh kapal ini nelayan yang tiga kali kalah tipis. Kapal ini utang kita kepada mereka.
 * [6] Lelang semuanya, dengan peserta yang diperiksa sampai pemilik manfaatnya. Uangnya masuk kas negara, dan negara butuh uang.
 > Lelangnya bersih, untuk pertama kalinya dalam empat tahun. Koperasi nelayan ikut lagi, dan kalah lagi, kali ini dengan jujur.
 ! Lelang yang transparan itu sah dan bermanfaat bagi kas negara. Untuk kapal perikanan, undang-undang juga membuka pilihan penyerahan kepada nelayan yang manfaatnya langsung dirasakan masyarakat.
+< meilani: Kalau mereka kalah lagi, Pak?
+< you: Setidaknya kali ini kalahnya betulan.
 * [3] Tenggelamkan semuanya. Kapal di dasar laut tidak bisa dibeli siapa pun, dan pesannya akan terdengar sampai jauh.
 > Ledakannya indah di televisi. Koperasi nelayan menonton dari dermaga kecil mereka, menghitung kapal yang tenggelam satu per satu.
 ! Pemusnahan kapal dimungkinkan dalam keadaan tertentu menurut undang-undang, tetapi memusnahkan semua kapal yang layak menghilangkan nilai bagi negara dan nelayan.
+< meilani: Semuanya, Pak? Yang masih bagus juga?
+narrator: Meilani menyerahkan tali kecil dengan serenceng kunci yang sudah tidak ada pasangannya. "Kenang-kenangan," katanya. "Semua gemboknya sudah saya buang."
 ? Telepon berdering. Suara Endah, lebih pelan daripada yang kamu ingat. "Pulanglah, {nama}. Saya butuh wakil yang sudah pernah melihat laut kosong. Jabatannya sama, Nusa Karya. Ada sesuatu yang harus saya selesaikan, dan saya tidak bisa menitipkannya kepada orang yang belum saya kenal."
 * [10 l+1 i+1 +surat_kapal ->3205] Terima mutasi itu, dan serahkan perkara ini kepada Meilani dengan berita acara yang lengkap.
 > Di dalam koper, terselip di antara dua kemeja, kamu menemukan amplop bercap merpati. Kamu tidak tahu kapan amplop itu masuk ke sana. Isinya satu baris: "Kapal bisa berganti nama. Orang juga."
 ! Perpindahan pada jabatan setara lazim dalam karier jaksa. Serah terima yang tertib menjaga perkara tetap berjalan tanpa bergantung pada satu orang.
+< you: Ibu baik-baik saja?
+< endah: (telepon) Saya menyiapkan pensiun, {nama}. Itu saja. Orang selalu mengira ada yang lebih menarik daripada itu.
 * [6 END:penjaga_laut] Tolak dengan hormat. Laut ini baru saja mulai dijaga, dan kamu ingin memastikan ia tidak kosong lagi.
 > Endah tidak langsung menjawab. Lewat telepon terdengar ia menutup sebuah agenda. "Saya mengerti," katanya. "Mungkin itu pilihan yang lebih selamat daripada yang kamu kira."
 ! Permohonan untuk tetap bertugas dapat disampaikan kepada pimpinan, tetapi keputusan penempatan tetap berada pada lembaga.
+< you: Sagara baru saja mulai percaya, Bu.
 
 // ---------------------------------------------------------------------
 // ENDING CEPAT AKTA 12–13

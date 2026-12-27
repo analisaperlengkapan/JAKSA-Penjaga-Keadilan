@@ -24,7 +24,7 @@ for (const c of D.chapters) {
 M.sagaCover.filter(Boolean).forEach((k) => use(M.sceneUrl(k), 'sampul saga'));
 // Potret mengikuti jabatan dan pakaian di setiap bab; kepala kecil dipakai daftar tokoh dan Pohon Perkara.
 for (const c of D.chapters) {
-  for (const k of new Set(['you', ...c.beats.map((b) => b.who).filter((w) => D.cast[w])])) use(M.faceUrl(M.face(k, c)), `tokoh ${k} di bab ${c.id}`);
+  for (const k of new Set(['you', ...[...c.beats, ...c.choices.flatMap((q) => [...(q.lead || []), ...q.options.flatMap((o) => o.react || [])]), ...(c.tail || [])].map((b) => b.who).filter((w) => D.cast[w])])) use(M.faceUrl(M.face(k, c)), `tokoh ${k} di bab ${c.id}`);
   if (M.face('you', c) === 'you' && !/· Ajun Jaksa Madya ·/.test(c.echelon)) problems.push(`bab ${c.id}: jabatan "${c.echelon}" belum punya potret`);
 }
 use(M.faceUrl('you'), 'layar judul');

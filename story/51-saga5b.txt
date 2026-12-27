@@ -38,17 +38,26 @@ brenner | Lukas Brenner | LB | Direktur Kanopi Advisory · warga Federasi Arvena
 narrator: Lorong paviliun sunyi, hanya suara mesin dan sepatu petugas pengamanan presiden yang berjalan pelan. dr. Sinta Maharani menemuimu di ruang istirahat dokter, masih memakai jas putih.
 sinta: Stroke ringan. Beliau bisa pulih, kalau ditangani dengan benar. Tapi tadi sore saya menerima ini. Dari kantor Wakil Presiden. Untuk saya tanda tangani malam ini.
 narrator: Draf pernyataan tim dokter: Presiden "tidak dapat melakukan kewajibannya secara tetap". Tanggal hari ini. Jam pembuatan di properti berkas: 14.12. Presiden baru tiba di rumah sakit pukul 16.40.
+you: Apa yang mereka tawarkan kalau Dokter setuju?
+sinta: Rumah sakit dengan nama saya. (melepas sarung tangannya) Saya sudah punya nama. Saya cuma butuh pasien saya hidup sampai Senin.
 sinta: Mereka menulis diagnosisnya dua setengah jam sebelum pasiennya datang. Lalu mereka menelepon suami saya soal izin usaha kliniknya.
+you: Kalau Dokter menolak, apa yang terjadi besok?
+sinta: Besok ada dokter lain, dan pulpen yang sama.
 ? Diagnosis itu lebih dulu ada daripada pasiennya. Bagaimana kamu menyelamatkan buktinya, dan dokternya?
 * [10 i+3 l+1 +b_draf_medis +sinta_dilindungi] Catat keterangannya, terima drafnya dengan nilai hash, lindungi keluarganya, dan sarankan ia tidak menandatangani.
 > dr. Sinta menandatangani berita acara tanpa ragu. "Saya dokter. Saya menulis apa yang saya periksa. Itu sumpah saya juga."
 ! Pemalsuan surat keterangan dapat dipidana. Saksi yang ditekan berhak atas perlindungan, dan bukti elektronik harus dijaga keasliannya.
+< you: Dokter tidak perlu berani, cukup tepat. Tulis apa yang Dokter periksa dan jam berapa. Izin klinik suami Dokter, mulai malam ini, juga ada di berkas saya.
 * [5 +b_draf_medis] Minta dr. Sinta menolak menandatangani dan menyimpan drafnya sendiri. Semakin sedikit yang tahu, semakin aman dia.
 > dr. Sinta menolak menandatangani. Dua hari kemudian, ia diganti sebagai ketua tim dokter "atas permintaan keluarga". Drafnya ikut hilang dari laptop kerjanya.
 ! Saksi yang menyimpan bukti sendiri tanpa perlindungan rentan kehilangan bukti dan jabatannya.
+< you: Tolak saja, dan simpan drafnya baik-baik. Jangan bilang siapa pun, termasuk staf saya.
+< sinta: Jadi kalau saya hilang, yang tahu cuma kita berdua?
 * [1 i-4] Sarankan dr. Sinta menandatangani saja demi keselamatannya. Kejaksaan tetap bisa mengusut pembuatnya nanti.
 > dr. Sinta menatapmu seperti menatap pasien yang tidak bisa diselamatkan. Ia tidak menandatangani. Ia juga tidak pernah lagi menghubungimu.
 ! Menyarankan saksi ikut menandatangani dokumen palsu berarti mendorong tindak pidana pemalsuan.
+< you: Tanda tangani dulu. Dokter selamat, keluarga Dokter selamat. Nanti saya usut.
+narrator: Di ujung lorong seorang ajudan Wakil Presiden sedang memilih kopi dari mesin otomat, lama sekali, seperti orang yang belum pernah melihat kopi. Ia tidak menekan tombol apa pun sampai kamu lewat.
 
 === 5302 | Hasil Darah
 @place Rumah Sakit Pusat Nasional · Laboratorium
@@ -59,16 +68,22 @@ sinta: Mereka menulis diagnosisnya dua setengah jam sebelum pasiennya datang. La
 narrator: Hasil darah dicetak di kertas termal yang masih hangat. Kadar obat pengencer darah dalam tubuh Presiden berkali lipat dari dosis yang diresepkan. Untuk pasien stroke, itu bisa berarti pendarahan otak.
 narrator: Kantong infus yang terpasang berlabel benar. Isinya tidak.
 narrator: Dokter muda itu berbisik: "Bukan kesalahan, Pak. Kesalahan tidak terjadi tiga malam berturut-turut, selalu di jam yang sama."
+you: Jam berapa?
+narrator: "02.47," jawabnya. "Seperti orang yang memasang alarm."
 ? Bagaimana kamu menyelidikinya?
 * [10 i+2 l+2 +b_infus_diganti ->5351] Bersama pengamanan presiden, perbaiki pengobatannya diam-diam, dan siapkan pengintaian sah di lorong paviliun.
 > Pengamanan presiden memasang kamera tambahan dengan izin yang tercatat. Infus Presiden diganti dari stok yang diambil langsung dari pabrik. Malam keempat, kalian menunggu.
 ! Dugaan percobaan pembunuhan perlu ditangani penyidik yang berwenang dengan menjaga keselamatan korban sebagai prioritas utama.
+< you: Obatnya kita betulkan malam ini. Orangnya kita biarkan mengira belum ada yang tahu. Dan tolong, wajah Dokter harus tetap kelihatan mengantuk seperti biasa.
 * [5 +b_infus_diganti] Ganti semua perawat paviliun malam ini juga. Keselamatan Presiden lebih penting daripada tahu siapa pelakunya.
 > Presiden aman. Pelakunya juga aman: ia dipindahkan bersama perawat lain dan tidak pernah teridentifikasi.
 ! Keselamatan korban utama, tetapi penggantian massal tanpa penyelidikan dapat menghilangkan kesempatan mengungkap pelaku.
+< you: Semua perawat diganti. Sekarang. Saya tidak mau berjudi dengan nyawa Presiden.
+< narrator: Dua belas orang pulang lebih awal malam itu. Salah satunya menekan tombol lift dua kali.
 * [1 i-3 t+10] Umumkan bahwa Presiden diracun. Pelaku tidak akan berani melanjutkan bila seluruh negeri sedang melihat.
 > Pengumuman itu memicu kepanikan nasional dan teori konspirasi. Pelaku menghilang. Pasar saham ditutup sementara.
 ! Mengumumkan dugaan tindak pidana sebelum pelaku teridentifikasi dapat menghilangkan bukti dan memicu kekacauan.
+< you: Biar seluruh negeri tahu. Tidak ada yang berani menyentuhnya kalau semua orang melihat.
 
 === 5351 | Shift Malam
 @branch 5302
@@ -81,14 +96,19 @@ narrator: Dokter muda itu berbisik: "Bukan kesalahan, Pak. Kesalahan tidak terja
 narrator: Di layar monitor pengintaian, perawat itu menoleh ke kamera lorong, lalu ke pintu, lalu ke kantong infus di sakunya. Dua kali selang itu lepas dari genggamannya.
 narrator: Petugas pengamanan presiden masuk dalam empat detik. Kantong infus jatuh ke lantai dan tidak pecah.
 wahyu: Saya tidak tahu itu apa! Saya cuma disuruh ganti! Pak Lukas bilang itu vitamin! Cicilan rumah saya... anak saya tiga...
+you: Vitamin tidak perlu diantar pukul tiga pagi, Pak Wahyu.
+wahyu: Saya tahu. (menangis) Saya tahu, Pak. Malam pertama saya tidak tahu. Malam kedua saya sudah tahu.
 narrator: Di ponsel Wahyu: transfer dari rekening Meridian Trust, dan pesan dari kontak bernama "Pak Lukas": "Malam keempat. Setelah itu kamu bebas."
 ? Bagaimana penangkapan dan bukti ini ditangani?
 * [10 i+2 l+1 +b_perintah_lukas +perawat_ditangkap] Proses sebagai tertangkap tangan dengan penasihat hukum, sita infus dan ponselnya, dan jaga perawatan Presiden.
 > Wahyu menangis sepanjang pemeriksaan dan menceritakan semuanya. "Pak Lukas" menemuinya di kafe dekat rumah sakit. "Orang asing, Pak," katanya. "Tapi bahasa Indonesianya lebih halus daripada saya."
 ! Dalam tertangkap tangan, penangkapan dapat dilakukan tanpa surat perintah lebih dulu, tetapi hak tersangka dan penanganan barang bukti tetap harus sesuai hukum acara.
+< you: Penasihat hukumnya kita tunggu, berapa pun lamanya. Pak Wahyu, sampai beliau datang, jangan jawab apa-apa, termasuk pertanyaan saya. Ini air minum. Segelnya masih utuh, silakan dilihat.
 * [5 +b_perintah_lukas] Interogasi Wahyu di tempat malam ini juga. Begitu pengacaranya datang, nama orang yang menyuruhnya akan hilang.
 > Wahyu menyebut nama "Pak Lukas" dalam sepuluh menit. Dalam sepuluh bulan, pengacaranya menyebut interogasi itu di pengadilan, dan keterangannya dikesampingkan.
 ! Pemeriksaan tanpa memenuhi hak tersangka dapat membuat keterangannya dipersoalkan di persidangan.
+< you: Siapa Pak Lukas? Di mana? Jawab sekarang, sebelum semuanya jadi rumit.
+narrator: Paginya Presiden, yang belum boleh bicara banyak, menulis satu pertanyaan dengan pensil di balik kartu menu: "Anaknya tiga. Siapa yang menjaga mereka malam ini?"
 
 === 5303 | Rapat Malam di Istana
 @place Istana Negara · Ruang Sidang Kabinet
@@ -99,17 +119,28 @@ narrator: Di ponsel Wahyu: transfer dari rekening Meridian Trust, dan pesan dari
 narrator: Kursi Presiden di ujung meja sidang kabinet kosong. Hartono Sasmita duduk di kursi sebelahnya, tidak menyentuhnya. Kirana berdiri di belakangnya, memegang map.
 hartono: Saudara-saudara, kita semua berdoa untuk Bapak Presiden. Tetapi negara tidak boleh berhenti. Undang-Undang Dasar sudah mengatur: bila Presiden tidak dapat melakukan kewajibannya, Wakil Presiden menggantikannya.
 hartono: Saya hanya meminta satu hal dari Pelaksana Tugas Jaksa Agung: pendapat hukum tertulis bahwa keadaan itu sudah terpenuhi. Supaya semuanya sah.
+you: Kop surat itu ada di brankas saya, Bu Kirana.
+kirana: Kami hanya membantu supaya Bapak tidak kelelahan.
+narrator: "Kelelahan." Kata yang sama dengan yang tertulis di siaran pers rumah sakit.
 narrator: Kirana meletakkan map di depanmu. Pendapat hukum yang sudah diketik. Tinggal ditandatangani. Kop suratnya kop Kejaksaan Agung.
+hartono: Ini hanya selembar kertas, Pak Plt. Kalau besok beliau pulih, kita robek bersama-sama. Saya sendiri yang akan menuangkan tehnya.
+narrator: Dua puluh tiga menteri melihat ke arah kertas itu. Tidak satu pun melihat ke arahmu.
 ? Pena sudah diletakkan di sampingmu, dan semua orang menunggu. Apa yang kamu tulis, atau tidak kamu tulis?
 * [10 i+4 l+3 t+5 ?b_draf_medis +opini_jujur] Jelaskan bahwa itu fakta medis yang harus dibuktikan. Drafnya sedang disidik; usulkan tim dokter independen.
 > Ruangan hening. Seorang menteri tua menutup mapnya. Ketua DPR berdiri: "Rapat ini kita tunda sampai tim dokter independen bekerja." Hartono tersenyum. Kirana tidak.
 ! Pasal 8 UUD 1945 mengatur penggantian Presiden oleh Wakil Presiden, tetapi keadaan tidak dapat melakukan kewajiban adalah fakta yang harus dibuktikan, bukan ditetapkan dengan surat pesanan.
+< you: Undang-Undang Dasar berkata "tidak dapat melakukan kewajibannya". Kalimat itu tidak bisa saya buktikan dari meja ini. Tempatnya di sebelah ranjang pasien. Dan ada yang sudah mencoba membuktikannya, Bapak Wakil Presiden: sebuah keterangan dokter yang selesai diketik dua setengah jam sebelum pasiennya tiba. Berkas itu sekarang bernomor perkara. Jadi maaf, kertas ini tidak bisa saya tanda tangani. Saya hanya bisa menyitanya.
 * [5 l+1] Tolak memberikan pendapat. Itu bukan kewenangan Kejaksaan, dan apa pun jawabanmu akan dipakai salah satu pihak.
 > Penolakanmu dicatat. Rapat berlanjut tanpa pendapat hukummu, dan berakhir tanpa keputusan. Hartono berkata, "Kita bertemu lagi besok."
 ! Kejaksaan dapat memberi pertimbangan hukum kepada pemerintah, tetapi tidak berwenang menetapkan kondisi kesehatan Presiden.
+< you: Kejaksaan tidak akan memberi pendapat tentang ini, Bapak Wakil Presiden. Silakan dicatat.
+< hartono: Tidak memberi pendapat juga sebuah pendapat.
 * [0 i-20 END:kudeta_kertas] Tanda tangani dengan catatan. Kalau Presiden memang tidak bisa bekerja, negara butuh kepastian malam ini.
 > Pendapat hukummu dibacakan di televisi pukul satu dini hari. Pukul sembilan pagi, Presiden siuman dan bertanya mengapa ada orang lain di kursinya.
 ! Menandatangani pendapat hukum yang sudah disiapkan pihak berkepentingan, tanpa dasar fakta, menjadikan jaksa alat perebutan kekuasaan.
+< narrator: Kamu menulis tiga kata, "dengan catatan bahwa", lalu tidak bisa menemukan catatannya. Tintanya telanjur kering. Kirana menarik kertas itu dengan dua jari.
+kirana [?opini_jujur]: (di lorong, tanpa menoleh) Dua setengah jam? Mereka bilang kepadaku beliau sudah jatuh. Aku mengetiknya karena mereka bilang beliau sudah jatuh.
+narrator [!opini_jujur]: Di lorong, Kirana berhenti di depan jam dinding dan menatapnya lama, seperti sedang mengurangi satu angka dari angka lain dan tidak menyukai hasilnya.
 
 === 5304 | Tamu Lewat Tengah Malam
 @place Gedung Bundar · Lobi
@@ -119,21 +150,33 @@ narrator: Kirana meletakkan map di depanmu. Pendapat hukum yang sudah diketik. T
 @route T>=90 -> 5352
 @note Lewat tengah malam, Kirana Adiwangsa datang sendirian ke lobi Gedung Bundar. Ia tidak membawa pengacara. Ia membawa satu map.
 narrator: Kirana duduk di bangku lobi tanpa riasan, rambutnya tergerai. Untuk sekali ini, tidak ada satu pun yang sudah ia susun lebih dulu.
+kirana: Satpammu menyuruhku mengisi buku tamu.
+you: Terutama Ibu, Bu Kirana.
+kirana: Sebelas tahun aku mengirim surat tanpa nama. (melihat jarinya yang terkena tinta) Rasanya aneh menulis nama sendiri.
 kirana: Infus itu. Aku tidak tahu. Aku bersumpah aku tidak tahu. Aku ingin Hartono duduk di kursi itu. Aku tidak ingin Arifin mati.
 kirana: Orang-orang Kanopi tidak bertanya padaku. Mereka tidak pernah bertanya. Aku pikir aku memakai mereka. Ternyata mereka memakai kami semua.
 narrator: Isi map itu: Nota Kesepahaman. Ditandatangani Hartono Sasmita dan Lukas Brenner atas nama Kanopi Advisory. Dana kampanye, data, dukungan internasional.
 narrator: Sebagai imbalan, bila Hartono menjadi Presiden: konsesi nikel dan logam tanah jarang, hak pendaratan kabel bawah laut, dan keikutsertaan Indonesia sebagai "negara percontohan ketiga" Otoritas Integritas Global, dengan akses penuh ke data negara.
+you: Negara percontohan. Yang dua lagi, apa kabarnya?
+kirana: Aku tidak pernah diberi tahu. Waktu aku bertanya, mereka mengirimiku bunga.
 kirana: Jadikan aku saksi pelaku. Aku akan bicara tentang semuanya.
+you: Kamu datang karena menyesal, atau karena takut?
+kirana: Malam ini aku tidak bisa membedakannya. Boleh dua-duanya?
 ? Bagaimana kamu menanggapi Kirana?
 * [10 i+3 l+2 +b_kanopi_nota +kirana_saksi] Terima dokumennya dan ajukan perlindungan. Katakan jujur bahwa pelaku utama tidak bisa dijanjikan status saksi pelaku.
 > Kirana tertawa pelan, getir. "Bahkan sekarang kamu tidak mau berbohong padaku." Ia menandatangani berita acara sampai halaman tiga puluh dua.
 ! Saksi pelaku yang bekerja sama bukan pelaku utama. Jaksa tidak boleh menjanjikan keringanan di luar ketentuan, tetapi kerja sama pelaku dapat menjadi pertimbangan.
+< you: Pelaku utama tidak bisa menjadi saksi pelaku. Kalau saya menjanjikannya malam ini, saya berbohong, dan pengacaramu sendiri yang nanti akan membuktikannya. Yang bisa saya janjikan cuma pintu yang dikunci dari dalam, dan berita acara yang jujur.
 * [5 i-1 +b_kanopi_nota +kirana_saksi] Janjikan status saksi pelaku supaya ia segera menyerahkan semuanya. Tanpa dia, tujuh kursi itu tidak akan pernah bernama.
 > Kirana menyerahkan semuanya. Delapan bulan kemudian, pengacaranya menuntut janji itu di depan hakim, dan hakim bertanya siapa yang berwenang menjanjikannya.
 ! Menjanjikan status atau keringanan yang tidak sesuai ketentuan dapat merusak keabsahan kesaksian dan kepercayaan pada proses.
+< you: Baik. Saksi pelaku. Asal semuanya diserahkan malam ini.
+< kirana: (menatapmu, sedikit terlalu lama) Kamu tidak pandai berbohong. Tapi aku terlalu lelah untuk menolaknya.
 * [1 i-2] Tolak. Kesaksian dari dalang yang bertahun-tahun mempermainkan Kejaksaan tidak akan dipercaya hakim mana pun.
 > Kirana memasukkan map itu kembali ke tasnya dan pergi. Seminggu kemudian, map itu ditemukan terbakar di mobilnya di jalan tol, dengan Kirana di dalamnya.
 ! Keterangan pelaku tetap dapat diuji dan dikuatkan bukti lain. Menolaknya sama sekali dapat menghilangkan bukti penting dan membahayakan nyawa.
+< you: Tidak ada hakim yang akan percaya kepadamu, Kirana. Termasuk saya.
+kirana [?kirana_saksi]: Yang memintamu ke Waringin itu. Aku membaca lagi surat usulannya. Di kolom alasan, semua orang menulis "kebutuhan organisasi". Ia menulis dua kata, dengan tangan. "Utang pribadi."
 
 === 5352 | Rumah Aman
 @branch 5304
@@ -146,17 +189,24 @@ kirana: Jadikan aku saksi pelaku. Aku akan bicara tentang semuanya.
 narrator: Kamu sedang meninjau berita acara di ruang tengah rumah aman ketika listrik padam. Generator tidak menyala. Seseorang sudah memotong kabelnya.
 narrator: Lewat jendela, dua mobil berhenti di ujung jalan. Lampunya mati. Petugas LPSK di sampingmu mencabut senjata dan berbisik ke radio.
 narrator: Lalu ketukan di pintu depan. "Polisi! Kami datang untuk mengevakuasi saksi!" Tidak ada evakuasi yang dijadwalkan.
+you: Siapa yang tahu alamat ini?
+narrator: Petugas LPSK itu mengangkat tiga jari. Kamu, dia, dan seseorang yang seharusnya tidak ada.
 kirana: (berbisik dari kamar) Itu mereka. Mereka selalu datang dengan seragam orang lain.
 ? Ketukan kedua lebih keras. Kamu punya beberapa detik. Apa perintahmu?
 * [10 i+2 l+3 +rumah_aman_selamat] Jangan buka pintu. Konfirmasi lewat jalur komando resmi, dan pindahkan Kirana lewat rute cadangan LPSK.
 > Konfirmasi datang dalam sembilan puluh detik: tidak ada satuan polisi yang dikirim. Kalian keluar lewat pintu belakang ke mobil cadangan. Di kaca spion, dua mobil itu menyalakan lampu, lalu pergi.
 ! Perlindungan saksi bergantung pada protokol yang disiplin: verifikasi identitas melalui jalur resmi dan rute evakuasi yang direncanakan.
+< you: Tidak ada yang membuka pintu itu. Hubungi komandonya lewat nomor yang kita punya, jangan nomor yang mereka sebut. Kirana, pakai sepatu. Kita lewat dapur.
 * [5 t+5] Ambil kunci mobil, dan bawa Kirana sendiri lewat pintu belakang selagi mereka masih mengetuk di depan.
 > Kamu selamat. Kirana selamat. Petugas LPSK yang tertinggal ditembak di kaki ketika menahan pintu, dan kamu tidak pernah memaafkan dirimu.
 ! Keputusan sendiri di luar protokol dapat membahayakan petugas dan saksi. Pengamanan adalah tugas petugas terlatih.
+< you: Kuncinya mana? Kirana, ikut saya. Jangan berhenti, apa pun yang kamu dengar.
 * [1 i-2 +kirana_tewas] Buka pintu dan minta surat tugasnya. Mereka berseragam polisi, dan menolak petugas bisa menjadi masalah hukum.
 > Seragamnya asli. Orangnya tidak. Kirana Adiwangsa tewas di tangga rumah aman, memegang buku kecil berisi tulisan tangan yang rapi dan miring ke kanan.
 ! Identitas petugas yang datang tanpa jadwal harus diverifikasi melalui jalur komando resmi sebelum saksi diserahkan.
+< you: Tunggu. Mereka polisi. Kita minta surat tugasnya dulu, baik-baik.
+< kirana: (sangat pelan) Dulu aku yang mengajari mereka mengetuk seperti itu.
+kirana [!kirana_tewas]: (di mobil, setelah lama diam) Kamu tahu apa yang lucu? Selama bertahun-tahun aku memilihkan musuh untukmu. Malam ini kita punya musuh yang sama, dan aku tidak kenal namanya.
 
 === 5305 | Tanpa Ajudan
 @place Rumah Sakit Pusat Nasional · Kamar Presiden
@@ -165,20 +215,29 @@ kirana: (berbisik dari kamar) Itu mereka. Mereka selalu datang dengan seragam or
 @focus Kemandirian Kejaksaan di hadapan Presiden dan mekanisme konstitusional pemberhentian Wakil Presiden.
 @note Dengan pengobatan yang benar, Presiden pulih. Hal pertama yang ia minta adalah bertemu Pelaksana Tugas Jaksa Agung, tanpa ajudan.
 narrator: Presiden Arifin duduk bersandar di ranjang, dengan selang oksigen di hidung dan pensil di tangan. Ia sedang menghitung sesuatu di buku catatan.
+you: Bapak menghitung apa?
+arifin: Berapa orang yang harus setia supaya saya hidup sampai malam ini. Delapan. Jembatan mana pun akan saya tolak kalau cuma punya delapan baut.
 arifin: Mereka bilang saya hampir meninggal dua kali. Sekali karena stroke, sekali karena kantong infus. Ceritakan semuanya. Jangan ada yang disaring.
 narrator: Kamu menceritakan semuanya. Draf keterangan medis. Infus. Nota Kesepahaman. Dan Proyek Cermin di pemilu yang memenangkannya.
 narrator [?kirana_tewas]: Kamu juga menceritakan Kirana, yang tewas di tangga rumah aman. Presiden memejamkan mata lama.
 arifin: Kemenangan saya... dibantu data curian, dan saya tidak tahu. Lalu wakil saya menjual negeri ini dengan syarat saya mati lebih dulu. Saya ingin memberhentikannya besok pagi.
+arifin: Saya punya hak itu, bukan? Katakan bahwa saya punya hak itu.
 ? Apa nasihatmu kepada Presiden?
 * [10 i+3 l+2 +presiden_tahu] Jelaskan bahwa Presiden tidak bisa memberhentikan Wakil Presiden, dan sebaiknya tidak memerintahkan penuntutan siapa pun.
 > Presiden meletakkan pensilnya. "Saya guru teknik. Saya tahu struktur yang baik tidak bergantung pada satu tiang." Lalu ia menandatangani keputusan yang sudah lama ia siapkan: pengangkatanmu sebagai Jaksa Agung.
 ! Pemberhentian Presiden dan/atau Wakil Presiden diatur Pasal 7A dan 7B UUD 1945 melalui DPR, Mahkamah Konstitusi, dan MPR. Penuntutan tidak boleh diperintahkan oleh kekuasaan politik.
+< you: Tidak, Pak. Wakil Presiden dipilih rakyat bersama Bapak dalam satu surat suara. Yang bisa mengakhirinya DPR, Mahkamah Konstitusi, lalu MPR, dalam urutan itu. Dan soal penuntutan, sebaiknya Bapak tidak meminta apa-apa dari saya. Kalau nanti ada yang bertanya apakah Presiden memerintahkannya, saya mau menjawab tidak, dan saya mau itu benar.
 * [5] Laporkan faktanya saja, lalu serahkan langkah berikutnya kepada Presiden. Nasihat politik bukan bagian tugasmu.
 > Presiden mengangguk dan meminta waktu sendiri. Keesokan harinya, ia mengangkatmu sebagai Jaksa Agung, tanpa banyak kata.
 ! Melaporkan fakta itu tepat, tetapi Presiden juga perlu memahami batas kewenangannya agar tidak mengambil langkah yang inkonstitusional.
+< you: Itu faktanya, Bapak Presiden. Selebihnya bukan bagian saya.
+< arifin: Jadi saya sendirian di bagian itu.
 * [1 i-4 t+5] Tawarkan untuk menangkap Wakil Presiden malam ini juga atas perintah Presiden, sebelum ia sempat menggalang partainya.
 > Presiden menatapmu dengan mata guru yang kecewa. "Kalau saya bisa memerintahkan Anda menangkap wakil saya malam ini, wakil berikutnya bisa memerintahkan Anda menangkap saya." Ia tetap mengangkatmu, tetapi tidak pernah lagi memanggilmu tanpa ajudan.
 ! Penuntutan atas perintah politik, bahkan terhadap orang yang bersalah, merusak kemandirian penegakan hukum.
+< you: Beri saya perintahnya, Pak. Malam ini juga ia saya tangkap.
+arifin: Ibu Anda penjahit, ya? Tolong tanyakan. Kalau kain sudah telanjur dijahit, lalu ketahuan salah sejak potongan pertama, apa yang harus dilakukan?
+narrator: Kamu menanyakannya hari Minggu. Ibu tidak perlu berpikir. "Dibuka jahitannya. Kainnya tidak salah apa-apa."
 
 // ---------------------------------------------------------------------
 @@ACT 24 | Mahkota | Kemenangan yang terasa terlalu cepat | Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung
@@ -202,20 +261,30 @@ arifin: Kemenangan saya... dibantu data curian, dan saya tidak tahu. Lalu wakil 
 @focus Kemandirian Jaksa Agung dan hubungan dengan DPR dalam proses pemberhentian Wakil Presiden.
 @note Kamu dilantik sebagai Jaksa Agung. Di saat yang sama, DPR memulai proses hak menyatakan pendapat terhadap Wakil Presiden, dan meminta Kejaksaan menyerahkan "seluruh bukti".
 narrator: Hampir empat belas tahun lalu kamu membaca berkas dua belas kilo cabai di ruang yang AC-nya bocor. Hari ini kamu mengucapkan sumpah Jaksa Agung di bawah lampu kristal, dan Presiden menyalamimu dengan tangan yang kini hangat.
+narrator: Ibu duduk di baris ketiga, memakai kebaya buatannya sendiri. Kursi di sebelahnya ia tempati dengan tas. "Ada orangnya," katanya kepada setiap petugas yang bertanya. Tidak ada yang datang, dan ia tidak pernah melihat ke arah pintu.
 narrator [?bagas_pulih]: Di barisan tamu, Laras dan Bagas duduk berdampingan. Bagas mengacungkan jempol diam-diam, seperti anak SMA.
 narrator [?alya_aman]: Di antara karangan bunga, satu kecil dengan tulisan krayon: "Selamat Om. Dari Alya. Jantungku sehat."
 narrator: Surat pertama di mejamu sebagai Jaksa Agung: dari Komisi Hukum DPR, ditandatangani Rizal Fahmi. "Kejaksaan diminta menyerahkan seluruh bukti terkait, termasuk arsip yang disebut Arsip Merah, dalam tujuh hari."
 narrator: Rizal Fahmi. Utang judi empat miliar. Ia tidak meminta bukti tentang Wakil Presiden. Ia meminta daftar orang yang bisa diperas.
+you: Tujuh hari. Kenapa ia begitu terburu-buru?
+maya: Karena di hari kedelapan orang mulai bertanya, Pak.
 ? Bagaimana kamu menanggapi permintaan DPR?
 * [10 i+3 l+3 ?data_disegel +dpr_dilayani] Serahkan yang relevan lewat prosedur yang sah, dan tolak membuka Arsip Merah yang memuat data pribadi korban.
 > Rizal Fahmi berteriak di rapat. Ketua DPR tidak. Bukti yang relevan diterima, Arsip Merah tetap tersegel, dan proses pemberhentian berjalan dengan bukti yang bisa dipertanggungjawabkan.
 ! DPR menjalankan fungsi pengawasan dan proses pemberhentian sesuai UUD 1945. Bukti diserahkan sesuai hukum, dan data pribadi yang tidak relevan tetap dilindungi.
+< you: Kirim semua yang menyangkut Wakil Presiden, lengkap, dengan daftar isinya. Arsip Merah tetap di pengadilan. Di dalamnya ada tiga ribu dua ratus korban, dan salah satunya sedang menandatangani surat ini kepada saya.
 * [5 +dpr_dilayani] Serahkan semua yang diminta, termasuk Arsip Merah. DPR wakil rakyat, dan menahan bukti akan terlihat seperti melindungi.
 > Arsip Merah berpindah tangan ke gedung DPR. Dalam sebulan, lima anggota DPR berubah sikap dalam pemungutan suara yang tidak ada hubungannya dengan Wakil Presiden.
 ! Penyerahan bukti harus dibatasi pada yang relevan dan sah. Data pribadi korban pemerasan tidak boleh berpindah tangan tanpa dasar hukum.
+< you: Mereka wakil rakyat. Beri semua yang mereka minta.
+< maya: Semuanya, Pak? (menutup map itu sedikit lebih rapat) Baik.
 * [1 i-3 l-2] Tolak seluruh permintaan DPR. Penyidikan masih berjalan, dan Kejaksaan tidak boleh menjadi alat proses politik.
 > Penolakanmu dianggap menghalangi proses konstitusional. Wakil Presiden tersenyum di televisi: "Bahkan Jaksa Agung tidak percaya pada buktinya sendiri."
 ! Kemandirian Kejaksaan tidak berarti menolak kerja sama yang sah dengan lembaga negara dalam proses yang diatur konstitusi.
+< you: Tidak satu lembar pun. Ini penyidikan, bukan tontonan.
+ibu: Kamu tadi mengucapkan sumpahnya terlalu cepat.
+you: Gugup, Bu.
+ibu: Bapakmu juga begitu waktu menikah. (melipat selembar serbet Istana ke dalam tasnya) Ini Ibu pinjam. Mau lihat jahitan pinggirnya.
 
 === 5402 | Kantor Kosong
 @place Kantor Kanopi Advisory · Lantai 41
@@ -226,14 +295,19 @@ narrator: Rizal Fahmi. Utang judi empat miliar. Ia tidak meminta bukti tentang W
 narrator: Lantai 41 berkarpet abu-abu dan berbau cat baru. Semua meja kosong. Di sudut, satu kardus berlabel "untuk dihancurkan" yang belum sempat dihancurkan.
 narrator: Isinya presentasi bergambar pohon besar. Akar bertuliskan "data". Batang bertuliskan "elite lokal". Mahkota bertuliskan "kepala negara". Dan di atasnya, kanopi lebar: "Otoritas Integritas Global — LUMEN".
 narrator: Slide berikutnya: tiga peta. Dua negara yang tidak kamu kenal, dicentang. Yang ketiga Indonesia, dengan tulisan "Pilot 3 · tertunda".
+you: Siapa dua negara itu?
+narrator: Maya membuka peta di ponselnya. Satu di pesisir Afrika, satu di Samudra Hindia. Dalam tiga tahun terakhir keduanya mengganti presiden tanpa satu peluru pun, dan keduanya masuk berita selama dua hari.
 maya: Brenner punya tiket penerbangan pukul 23.40, Pak. Kita punya tiga jam.
 ? Kardus itu di tanganmu, dan pemiliknya sedang menuju bandara. Bagaimana kamu memakai tiga jam itu?
 * [10 i+2 l+2 +b_pilot_tiga +cegah_diminta ->5451] Sita dokumennya, minta pencegahan Brenner ke luar negeri, dan hubungi Kementerian Luar Negeri.
 > Surat permintaan pencegahan kamu tandatangani di kap mobil, di lapangan parkir gedung. Imigrasi mengonfirmasi dalam empat puluh menit. Kamu berangkat ke bandara.
 ! Jaksa Agung dapat meminta pencegahan seseorang ke luar negeri sesuai UU Keimigrasian. Perkara yang melibatkan warga asing memerlukan koordinasi dengan Kementerian Luar Negeri.
+< you: Imigrasi dulu, lalu Kementerian Luar Negeri, lalu mobil. Dalam urutan itu. Kalau kita sampai di bandara sebelum suratnya, kita cuma orang yang mengantar.
 * [5 +b_pilot_tiga] Sita dokumen itu dan susun berkasnya dulu sampai rapi. Brenner bisa diekstradisi nanti, dan berkas yang lemah tidak bisa ditebus.
 > Brenner terbang pukul 23.40. Ekstradisi dari Arvena membutuhkan perjanjian yang tidak pernah ada.
 ! Pencegahan ke luar negeri tersedia untuk mencegah tersangka atau saksi penting meninggalkan negara selama proses berjalan.
+< you: Jangan terburu-buru. Berkas ini harus rapi.
+< maya: Pak, orangnya sedang menimbang koper.
 
 === 5451 | Terminal Tiga
 @branch 5402
@@ -249,13 +323,18 @@ narrator: Paspor diplomatik. Akreditasi diterbitkan tiga hari setelah Wahyu dita
 narrator [?kunci_tanpa_pin]: Di antrean di belakang Brenner, lelaki jangkung berjas abu-abu menunduk ke ponselnya. Tobias Rennard. Kunci "MEJA" miliknya masih terkunci di ruang barang buktimu, menunggu PIN yang akan terbang malam ini.
 narrator [?rennard_insiden]: Di antrean di belakang Brenner, lelaki jangkung berjas abu-abu mengangkat tangan kepadamu, ramah. Tobias Rennard. Dua jam di Ruang Dingin 7 tidak pernah kamu tulis. Ia tidak pernah lupa.
 brenner: Wahyu perawat yang malang. Saya hanya memberinya vitamin. Selamat malam, Bapak. Kita akan bertemu lagi, saya yakin, di tempat yang lebih besar.
+brenner: Satu pertanyaan, karena Bapak sopan. Berapa lama sebuah negara boleh bertahan kalau nyawanya bergantung pada seorang perawat yang sedang mencicil rumah? Kami hanya mengujinya. Percayalah, kami sedih melihat hasilnya.
 ? Ia berdiri dua meter darimu, di negerimu, dan hukum melindunginya. Sejauh mana kamu bertindak?
 * [10 i+3 l+2 +b_brenner_paspor +brenner_png] Hormati kekebalannya, catat semua, dan minta ia dinyatakan persona non grata serta diadili negaranya.
 > Brenner menaiki pesawat. Pagi harinya, Kementerian Luar Negeri memanggil Duta Besar Arvena. Brenner kini tidak bisa kembali ke Indonesia tanpa ditangkap begitu kekebalannya berakhir, dan Arvena tahu bahwa kamu tahu.
 ! Menurut Konvensi Wina 1961, agen diplomatik kebal dari yurisdiksi pidana negara penerima. Negara penerima dapat menyatakannya persona non grata dan meminta negara pengirim mencabut kekebalan atau mengadilinya.
+< you: Selamat jalan, Tuan Brenner. Nama Anda sudah saya eja dengan benar di tiga dokumen. Kekebalan itu milik jabatan Anda, bukan milik Anda, dan jabatan selalu ada tanggal habisnya. Perawat itu akan disidang. Saya simpan satu kursi di sebelahnya.
+< narrator: Untuk sesaat Brenner lupa tersenyum. Lalu petugas konter memanggil nomor antreannya.
 * [0 i-10 t+15 END:kekebalan_dilanggar] Tangkap dia. Seseorang yang mencoba membunuh Presiden tidak boleh pergi begitu saja.
 > Brenner ditahan selama sebelas jam. Arvena memanggil pulang duta besarnya dan membekukan perjanjian dagang. Dunia tidak membicarakan infus di kamar Presiden. Dunia membicarakan Indonesia yang melanggar Konvensi Wina.
 ! Menangkap agen diplomatik yang memiliki kekebalan melanggar hukum internasional, betapapun berat dugaan perbuatannya.
+< you: Saya tidak peduli paspornya warna apa. Borgol.
+< brenner: (mengulurkan kedua tangannya, hampir ramah) Terima kasih. Saya sempat khawatir Bapak akan bersikap bijaksana.
 
 === 5403 | Mahkamah Konstitusi
 @place Gedung Mahkamah Konstitusi · Ruang Sidang Pleno
@@ -265,28 +344,45 @@ brenner: Wahyu perawat yang malang. Saya hanya memberinya vitamin. Selamat malam
 @note DPR meminta Mahkamah Konstitusi memeriksa pendapatnya bahwa Wakil Presiden melakukan pelanggaran hukum. Kejaksaan diminta menghadirkan bukti dan saksi.
 narrator: Sembilan hakim konstitusi duduk di bawah lambang Garuda. Kursi pengunjung penuh. Di meja kuasa hukum Wakil Presiden, Hadi Prasetyo merapikan dasinya, seperti belasan tahun lalu di Pengadilan Negeri Waringin.
 hadi: Yang Mulia, Nota Kesepahaman ini diserahkan oleh seorang kepala staf yang sakit hati, kepada Jaksa Agung yang pernah ia bantu selama sebelas tahun. Bagaimana kita tahu ini bukan rekayasa?
+narrator: Ia benar, dan ia tahu bahwa ia benar. Dua ratus orang di kursi pengunjung menoleh kepadamu bersamaan.
 narrator [?kirana_tewas]: Saksi kuncinya sudah tiada. Yang tersisa hanya berita acara yang ia tandatangani sebelum tewas di tangga rumah aman.
 narrator [?kirana_saksi !kirana_tewas]: Kirana Adiwangsa duduk di kursi saksi dengan pengawalan LPSK, wajahnya tenang. "Saya mengetik draf medis itu sendiri. Saya menyesal. Nota ini asli; saya menyaksikan penandatanganannya."
+hadi: Saya tidak menuduh Saudara Jaksa Agung berbohong. Saya hanya bertanya, kalau beliau keliru, dari mana kita akan tahu?
 ? Bagaimana kamu menghadapi serangan terhadap keaslian bukti?
 * [10 i+3 l+2 ?b_kanopi_nota ?b_infus_diganti +mk_bukti_kuat] Hadirkan bukti yang saling menguatkan: nilai hash, uji tanda tangan, hasil laboratorium, dr. Sinta, dan aliran dananya.
 > Hadi membaca laporan pertemuan di rumah makan Jalan Merdeka Selatan, yang kamu tulis sebelas bulan lalu. Ia menutup mapnya. "Saya tidak punya pertanyaan lagi, Yang Mulia."
 ! Bukti yang kuat adalah bukti yang saling menguatkan dan terdokumentasi sejak awal. Pemberhentian Wakil Presiden memerlukan putusan Mahkamah Konstitusi bahwa pendapat DPR terbukti.
+< you: Yang Mulia, Bapak Hadi benar. Jangan percaya kepada saya. Karena itu saya tidak membawa kesaksian saya; saya membawa berkas yang tidak bisa saya ubah. Nilai hash yang dicatat panitera pada hari yang sama. Darah yang diperiksa dua laboratorium. Uang yang berjalan melewati empat bank.
+< you [?pertemuan_dicatat]: Dan laporan pertemuan saya dengan Kirana Adiwangsa, yang saya tulis malam itu juga, ketika saya belum tahu suatu hari Bapak Hadi akan menanyakannya.
 * [5] Tegaskan bahwa Kejaksaan menjamin keaslian bukti itu, dengan reputasimu dan sumpah jabatanmu sebagai jaminannya.
 > Hakim konstitusi mencatat jaminanmu dengan sopan. "Reputasi bukan alat bukti, Saudara Jaksa Agung." Putusan menjadi lebih sulit diprediksi.
 ! Keaslian bukti dibuktikan dengan dokumentasi dan pengujian, bukan dengan reputasi pejabat yang menghadirkannya.
+< you: Yang Mulia, saya bersumpah atas jabatan saya bahwa bukti itu asli.
+< hadi: (duduk kembali, nyaris menyesal) Terima kasih. Itu jawaban yang saya harapkan.
+narrator: Sidang diskors dua puluh menit. Maya mendatangimu di selasar dengan map kuning dan wajah yang tidak bertanya apakah kamu sempat makan.
 ? Di tengah sidang Mahkamah Konstitusi, berkas lain tiba di mejamu. Kilat Data melaporkan Citra Lestiani ke polisi atas akses ilegal dan pencurian data perusahaan. Berkasnya sudah lengkap, dan unsur pidananya, kata JAM Pidum, terpenuhi. LPSK, Komnas HAM, dan ribuan pesan publik memintamu menghentikannya.
 * [10 i+2 l+2] Kesampingkan demi kepentingan umum, setelah meminta pendapat lembaga terkait, dan umumkan pertimbangannya.
 > Pertimbanganmu tiga halaman. Kalimat terakhirnya dikutip di mana-mana: "Negara yang menghukum orang yang membongkar penjualan data delapan puluh juta warganya sedang menghukum dirinya sendiri." Citra menelepon sambil menangis. Ibunya di belakang, menyebut namamu dalam doa.
 ! Mengesampingkan perkara demi kepentingan umum (UU Kejaksaan Pasal 35 ayat (1) huruf c) hanya dapat dilakukan Jaksa Agung, setelah memperhatikan saran dan pendapat badan kekuasaan negara yang terkait. Instrumen ini dipakai justru ketika unsur pidana terpenuhi, tetapi penuntutan bertentangan dengan kepentingan bangsa, negara, atau masyarakat luas.
+< you: Kalau ia tidak mengambil data itu, kita tidak pernah tahu ada delapan puluh juta orang yang dijual. Minta pendapat tertulis mereka semua, lalu saya kesampingkan perkaranya, dengan nama saya di bawahnya.
 * [5 l+1] Teruskan ke pengadilan dengan tuntutan ringan. Unsurnya terpenuhi, dan biar hakim yang menilai keadaannya.
 > Citra duduk di kursi terdakwa selama empat bulan. Ia divonis percobaan. Dua pelapor lain dari perusahaan berbeda menarik laporan mereka minggu itu juga.
 ! Menuntut pelapor kepentingan publik, meski dengan tuntutan ringan, mengirim pesan yang membuat pelapor lain mundur.
+< you: Unsurnya terpenuhi. Kita tuntut ringan, biar hakim yang memutuskan.
+< maya: Dan empat bulan di kursi itu, Pak? Itu juga hukuman.
 * [2 i-2] Hentikan penuntutan dengan alasan "tidak cukup bukti". Hasilnya sama, lebih cepat, dan tidak perlu meminta pendapat siapa pun.
 > Kuasa hukum Kilat Data mengajukan praperadilan dan menang: buktinya jelas cukup. Perkara Citra dibuka kembali, kini dengan sorotan yang lebih kejam.
 ! Penghentian penuntutan karena tidak cukup bukti hanya sah bila buktinya memang tidak cukup. Memakai alasan yang tidak benar merusak kepastian hukum.
+< you: Tulis saja buktinya kurang.
+< maya: Buktinya ada di lemari kita, Pak. Dia sendiri yang mengantarkannya.
 * [0 i-3] Lanjutkan penuntutan penuh. Hukum harus berlaku sama bagi semua orang, termasuk pelapor yang berjasa bagi negara.
 > Tuntutanmu dibacakan dengan wajah datar. Di ruang sidang, pengacara Kilat Data mengangguk puas. Bulan berikutnya, tidak ada satu pun pengaduan masuk lewat jalur resmi Kejaksaan.
 ! Persamaan di depan hukum tidak berarti mengabaikan kepentingan umum. UU Kejaksaan memberi Jaksa Agung wewenang khusus untuk keadaan seperti ini.
+< you: Hukum tidak mengenal orang yang berjasa.
+< maya: Tidak, Pak. Tapi ia mengenal kepentingan umum.
+hadi: (di tangga gedung, memegang rokok yang tidak jadi ia nyalakan) Belasan tahun saya mencari satu berita acara Anda yang lupa diberi jam. Siapa yang mengajari Anda separah itu?
+you: Almarhumah Bu Endah.
+hadi: Ya. (memasukkan kembali rokoknya) Tentu saja beliau.
 
 === 5404 | Piring di Meja Besar
 @place Gedung Bundar · Ruang Pemeriksaan
@@ -297,28 +393,42 @@ narrator [?kirana_saksi !kirana_tewas]: Kirana Adiwangsa duduk di kursi saksi de
 narrator [?mk_bukti_kuat]: Mahkamah Konstitusi menyatakan pendapat DPR terbukti. MPR memberhentikan Hartono Sasmita sebagai Wakil Presiden. Seminggu kemudian, ia duduk di ruang pemeriksaan Gedung Bundar sebagai tersangka, didampingi Hadi Prasetyo.
 narrator [!mk_bukti_kuat]: Mahkamah Konstitusi menyatakan sebagian pendapat DPR tidak cukup terbukti. Hartono Sasmita tetap Wakil Presiden. Hari ini yang duduk di ruang pemeriksaan adalah Yudha Kartanegara, Dirut Kilat Data, yang bersedia bicara tentang atasan-atasannya.
 hartono [?mk_bukti_kuat]: Anda pikir Anda menangkap pemilik rumah? Saya bahkan bukan penyewanya. Saya hanya piring di meja yang lebih besar. Mereka menyebutnya Kanopi. Tujuh kursi. Saya tidak pernah duduk di sana. Saya hanya disajikan.
+you [?mk_bukti_kuat]: Tujuh kursi. Berapa yang orang Indonesia?
+hartono [?mk_bukti_kuat]: Satu. Saya diberi tahu supaya saya bangga.
 narrator [?b_kunci_kanopi]: Tujuh kursi. Kamu teringat subfolder "MEJA" dari kunci Rennard: tujuh klien bernomor, K1 sampai K7. Bukan tujuh nama. Tujuh pemesan, yang membeli negeri ini per bab.
 yudha [!mk_bukti_kuat]: Hartono hanya pelanggan, Pak. Data kami dikirim ke tempat lain juga. Ke sebuah meja dengan tujuh kursi. Mereka menyebutnya Kanopi. Wakil Presiden Anda hanya piring di meja itu.
+you [!mk_bukti_kuat]: Ada orang kita di meja itu?
+yudha [!mk_bukti_kuat]: Satu, Pak. Katanya yang paling jarang bicara. Kalau dia bicara, yang lain mencatat.
 ? Bagaimana kamu melanjutkan perkara?
 * [10 i+3 l+2 ?mk_bukti_kuat +hartono_adil] Perlakukan Hartono seperti tersangka lain, dan fokuskan pertanyaannya pada tujuh kursi itu.
 > Hartono tidak ditahan karena tidak ada alasan sah. Ia datang ke setiap pemeriksaan tepat waktu. Pada pemeriksaan kesembilan, ia menyerahkan satu nama: "Penenun. Hanya itu yang saya tahu. Kirana pernah mendengar suaranya."
 ! Setiap tersangka, termasuk mantan Wakil Presiden, berhak atas perlakuan yang sama di depan hukum. Penahanan harus memenuhi syarat objektif dan subjektif menurut hukum acara.
+< you: Bapak akan ditanya seperti orang lain, diberi minum seperti orang lain, dan pulang seperti orang lain. Tetapi sembilan pertanyaan pertama saya bukan tentang Bapak.
 * [10 i+2 l+2 !mk_bukti_kuat +penyidikan_lanjut] Terima putusan itu, lanjutkan penyidikan terhadap pelaku lain, dan jangan menyerang lembaga yang memutusnya.
 > Kamu tidak berkomentar tentang putusan Mahkamah Konstitusi di depan kamera. Kamu menetapkan Yudha dan tiga direktur Kilat Data sebagai tersangka minggu itu, dan Hartono menonton beritanya dari istana yang kini terasa lebih sepi.
 ! Putusan pengadilan wajib dihormati. Penegakan hukum terhadap pihak lain tetap berjalan berdasarkan bukti.
+< you: Mahkamah sudah bicara, dan putusannya kita hormati tanpa catatan kaki. Sekarang Pak Yudha, kita mulai dari kabel yang keluar dari gedung Bapak.
 * [4 t+5] Tahan siapa pun yang ada di ruang pemeriksaan hari ini. Publik sudah menunggu setahun untuk melihat borgol.
 > Borgol itu menjadi foto sampul semua media. Tiga bulan kemudian, praperadilan membatalkan penahanan karena syaratnya tidak terpenuhi.
 ! Penahanan bukan alat pertunjukan. Penahanan tanpa alasan sah dapat dibatalkan dan merusak perkara.
+< you: Borgol. Hari ini juga.
+< maya: Syaratnya, Pak?
+< you: Nanti kita cari.
+narrator: Fadli Ramadhan mengantar berkas itu sendiri dari Bandar Karya. Pensil merahnya masih yang dulu ia pakai di Bukit Kemuning. Di halaman terakhir satu tanggal sudah ia lingkari: tenggat kasasi, lewat dua hari.
 ? Dari Bandar Karya, kabar buruk: Pengadilan Tinggi membebaskan direktur cabang Kilat Data dengan pertimbangan bahwa centang "izin akses" di aplikasi sudah merupakan persetujuan sah atas semua penggunaan data. Jaksa setempat terlambat mengajukan kasasi. Putusan itu kini berkekuatan hukum tetap, dan para pengacara mulai mengutipnya di perkara lain.
 * [10 i+1 l+3] Ajukan kasasi demi kepentingan hukum untuk meluruskan tafsirnya, dan periksa kelalaian jaksa setempat.
 > Mahkamah Agung mengabulkannya delapan bulan kemudian: persetujuan harus spesifik untuk tujuan tertentu, bukan satu centang untuk segalanya. Direktur itu tetap bebas, karena putusan semacam ini tidak boleh merugikannya. Tetapi tafsir yang keliru itu berhenti dikutip di ruang sidang mana pun.
 ! Kasasi demi kepentingan hukum hanya dapat diajukan Jaksa Agung, satu kali, terhadap putusan berkekuatan hukum tetap dari pengadilan selain Mahkamah Agung. Tujuannya meluruskan penerapan hukum demi keseragaman, dan putusannya tidak boleh merugikan pihak yang berkepentingan.
+< you: Orangnya tidak akan kita sentuh lagi. Kalimatnya yang harus kita kejar. Kasasi demi kepentingan hukum, dan saya sendiri yang menandatanganinya. Lalu tanyakan kepada jaksa setempat kenapa kalendernya berhenti.
 * [3 l+1] Ajukan peninjauan kembali atas putusan bebas itu, dengan dasar kekhilafan hakim yang nyata tentang arti persetujuan.
 > Permohonanmu ditolak bahkan sebelum disidangkan. Panitera mengutip putusan Mahkamah Konstitusi, dan seorang pengamat menulis, "Jaksa Agung lupa membaca putusan MK tentang lembaganya sendiri."
 ! Putusan MK 20/PUU-XXI/2023 menyatakan kewenangan jaksa mengajukan peninjauan kembali dalam UU Kejaksaan tidak lagi mempunyai kekuatan hukum mengikat. Peninjauan kembali adalah hak terpidana atau ahli warisnya.
+< you: Ajukan PK. Kekhilafannya nyata sekali.
+< narrator: Pensil merah Fadli melayang di atas kata "bebas", lalu turun lagi. Ia melirik buku putusan Mahkamah Konstitusi di rak belakangmu dan tidak berkata apa-apa.
 * [1 i-1] Biarkan. Putusan sudah berkekuatan hukum tetap, dan Kejaksaan punya perkara yang jauh lebih besar tahun ini.
 > Dalam setahun, tiga perkara jual beli data lain kandas dengan pertimbangan yang sama, dikutip kata demi kata.
 ! Putusan keliru yang dibiarkan menjadi rujukan bagi perkara lain. Jaksa Agung punya instrumen untuk meluruskannya tanpa merugikan terdakwa.
+< you: Sudah inkrah. Lanjut ke yang lain.
 
 === 5405 | Tenun di Amplop
 @place Rumah Dinas Jaksa Agung · Ruang Kerja
@@ -329,14 +439,19 @@ yudha [!mk_bukti_kuat]: Hartono hanya pelanggan, Pak. Data kami dikirim ke tempa
 narrator: Amplop itu bukan bercap merpati. Capnya motif tenun: benang-benang yang saling silang membentuk pohon dengan kanopi lebar.
 narrator: Isinya satu kalimat, diketik: "Pohon yang ditebang dari daunnya tidak akan mati. Kamu baru memotong satu dahan. —Penenun"
 narrator: Tanganmu dingin. Kalimat itu pernah kamu dengar sekali, belasan tahun lalu, di ruang kecil Kejari Waringin, dari seseorang yang selalu menulis sesuatu di agenda kecilnya. Seseorang yang sudah dimakamkan.
+you: Bukan. (suaramu serak) Banyak orang bisa menulis kalimat seperti itu.
+narrator: Tidak ada siapa pun di ruangan itu yang membantahmu.
 narrator: Ponselmu berdering. Menteri Luar Negeri. "Halcyon Meridian Group menggugat Indonesia di arbitrase internasional. Delapan koma empat miliar dolar, atas penyitaan aset Sela Nikel dan Wiratama. Dan Arvena meminta kita menghentikan 'kampanye terhadap diplomatnya'. Kita butuh Anda besok pagi."
 ? Kamu bisa berhenti di sini sebagai Jaksa Agung yang menang. Atau membuka berkas yang belum bernomor. Mana yang kamu pilih?
-* [10 i+1 l+1 ->6101] Kamu Jaksa Agung. Siapkan tim, dan buka berkas berikutnya: kali ini lawannya bukan orang, tetapi kanopi.
+* [10 i+1 l+1 ->6100] Kamu Jaksa Agung. Siapkan tim, dan buka berkas berikutnya: kali ini lawannya bukan orang, tetapi kanopi.
 > Kamu menyimpan amplop bercap tenun di laci, di samping agenda kecil Endah yang sudah lusuh. Di halaman belakang agenda itu, tujuh lingkaran seperti kursi di meja bundar. Satu bertanda tanya.
 ! Perkara lintas negara membutuhkan kerja sama internasional, diplomasi, dan ketekunan yang sama dengan perkara kecil di kota kecil.
+< you: Bawa berkas arbitrasenya malam ini, Pak Menteri. Dan satu ruang kosong, tanpa papan nama. Saya belum tahu perkara ini namanya apa.
 * [10 FIN:s5] Mahkota sudah tunduk pada hukum. Kanopi biarlah menjadi urusan Jaksa Agung berikutnya.
 > Kamu membakar amplop itu. Tetapi malam itu, dan banyak malam sesudahnya, kamu bermimpi tentang Waringin, tentang agenda kecil, dan tentang suara yang kamu kira sudah lama diam.
 ! Setiap pejabat memilih sampai di mana ia memikul perkara. Yang penting adalah meninggalkan lembaga yang lebih kuat bagi penerusnya.
+< narrator: Kamu mengambil korek dari laci. Perlu tiga kali sampai apinya menyala.
+narrator: Minggu malam itu telepon Ibu tidak datang. Kamu menunggu sampai pukul sepuluh, lalu menelepon sendiri. Yang mengangkat tetangganya.
 
 // ---------------------------------------------------------------------
 // ENDING SAGA V
