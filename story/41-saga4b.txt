@@ -12,7 +12,7 @@ rizal | Rizal Fahmi | RF | Anggota DPR · Komisi Hukum | Anggota DPR | #b8a6c8 |
 @@END
 
 // ---------------------------------------------------------------------
-@@ACT 19 | Palu yang Dibeli | Makelar perkara dan rumah yang dindingnya uang | Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus · Jaksa Utama Madya · Kejaksaan Agung
+@@ACT 19 | Harga Sebuah Palu | Dua pihak yang berperkara, dan satu orang yang menawari keduanya | Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus · Jaksa Utama Madya · Kejaksaan Agung
 @promote JAM Pidsus Hasan Basri mengundurkan diri "karena alasan kesehatan". Jaksa Agung menunjukmu sebagai Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus, satu lantai di atas ruang Direktur yang baru dua tahun kamu tempati.
 @jenjang plt_jampidsus
 // ---------------------------------------------------------------------
@@ -135,7 +135,7 @@ narrator: Flashdisk itu berisi foto, catatan, dan rekaman. Di salah satu rekaman
 @place Pusat Laboratorium Forensik · Unit Audio
 @time Tahun 12 · Bulan ke-7 · 22.00
 @bg server
-@focus Pembuktian ilmiah atas dugaan keterlibatan aparat internal, dan kerahasiaan penyelidikan.
+@focus Pembuktian ilmiah lewat analisis suara, dan kerahasiaan penyelidikan.
 @note Ahli forensik suara mencocokkan suara utusan dalam rekaman Hakim Agung Paulus dengan arsip rekaman rapat internal Kejaksaan Agung. Hasilnya mengarah ke dalam gedungmu sendiri.
 narrator: Unit audio laboratorium forensik hanya punya satu jendela, dan jendela itu menghadap tembok. Ahli suaranya sudah dua hari tidak pulang.
 rinjani: Spektrogramnya cocok, Pak. Bukan hanya warna suara. Cara dia menahan napas sebelum huruf "p". Kebiasaan seperti itu tidak bisa dipalsukan, kecuali oleh mesin, dan rekaman ini dibuat sebelum mesin semacam itu murah.
@@ -203,7 +203,7 @@ narrator: "Termasuk soal fokus penyidikan." Kalimat yang terdengar netral. Kalim
 @place Gedung Bundar · Ruang Pemeriksaan
 @time Tahun 12 · Bulan ke-10
 @bg agung
-@focus Putusan kasasi, saksi pelaku makelar, dan petunjuk tentang orang dalam.
+@focus Putusan kasasi, saksi pelaku yang ingin bekerja sama, dan cara memperlakukan petunjuk yang belum terbukti.
 @note Mahkamah Agung memutus kasasi Menteri Iskandar dan Daniel Lintang sesuai tuntutan. Teddy, yang terancam pidana berat, meminta bicara empat mata.
 narrator [?menteri_tersangka]: Putusan kasasi dibacakan Senin pagi. Menteri Iskandar Mulya dan Daniel Lintang: pidana berat, uang pengganti, dan perampasan aset. Palu yang hendak dibeli Teddy tidak pernah terjual.
 narrator: Teddy duduk di ruang pemeriksaan dengan kemeja tahanan yang membuatnya tampak lebih kecil. Ia meminta kopi hitam dan meminumnya sebelum dingin.
@@ -220,7 +220,7 @@ narrator: Malamnya, amplop bercap merpati di meja rumah dinasmu. Kamu tidak tahu
 ! Informasi penting yang tidak dicatat tidak dapat ditindaklanjuti secara resmi dan hilang bila sesuatu terjadi pada orang yang mengingatnya.
 
 // ---------------------------------------------------------------------
-@@ACT 20 | Wajah Palsu | Video dua puluh detik dan wajahmu sendiri yang menerima suap | Jaksa Agung Muda Tindak Pidana Khusus · Jaksa Utama · Kejaksaan Agung
+@@ACT 20 | Wajah Palsu | Dua puluh detik yang cukup untuk menghapus tiga belas tahun | Jaksa Agung Muda Tindak Pidana Khusus · Jaksa Utama · Kejaksaan Agung
 @promote Atas usul Jaksa Agung, Keputusan Presiden mengangkatmu sebagai Jaksa Agung Muda Tindak Pidana Khusus definitif dengan pangkat Jaksa Utama. Kini setiap perkara korupsi besar di negeri ini berujung di mejamu.
 @jenjang jampidsus
 // ---------------------------------------------------------------------
@@ -319,7 +319,7 @@ narrator: Tangannya gemetar di atas papan ketik, sama seperti di ruang tunggu an
 @place Gedung Merah Putih · Ruang Koordinasi
 @time Tahun 13 · Bulan ke-3
 @bg hq
-@focus Konflik kepentingan ketika atasan sendiri diduga terlibat; koordinasi dengan lembaga lain.
+@focus Konflik kepentingan di lingkungan sendiri, dan koordinasi dengan lembaga lain.
 @note Berkas proyek "WAJAH-JP" menunjukkan pemesan video adalah ajudan Wakil Jaksa Agung Johan Saputra, dan pembayaran dari Meridian Trust. Kamu korban, dan orang yang diduga memesan adalah atasanmu.
 narrator: Berkas "WAJAH-JP" dibuka di layar. Pesan terenkripsi, setelah dibuka ahli: "Selesaikan sebelum JAM Pidsus menyentuh Wiratama. Bapak ingin ini rapi." Pengirim: nomor milik ajudan pribadi Wakil Jaksa Agung.
 narrator: Pembayaran: Meridian Trust, Singapura. Rekening yang sama yang membayar biaya operasi Alya, pengacara Galang, dan iuran rekening JM.
@@ -395,7 +395,7 @@ epi merpati: "Kesetiaan yang menutupi kejahatan bukan kesetiaan. Itu borgol yang
 @@ENDING palu_dibeli | Palu yang Dibeli | early
 Kamu menerima "bantuan gratis" Teddy untuk memenangkan kasasi. Namamu tercatat di buku makelar perkara.
 epi narrator: Putusan kasasi yang kamu menangkan dibatalkan dalam peninjauan kembali. Menteri Iskandar dan Lintang bebas.
-epi paulus: Saya menolak tiga puluh tujuh amplop dalam dua belas tahun. Anda menerima yang pertama.
+epi maya: Ia menawarkan hal yang sama ke dua pihak, Pak. Bedanya, pihak sana merekam pembicaraannya.
 epi teddy: Saya menjual kesan, Pak. Anda membelinya. Itu bisnis.
 
 @@ENDING wajah_runtuh | Wajah yang Runtuh | early

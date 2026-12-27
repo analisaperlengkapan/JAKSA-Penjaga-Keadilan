@@ -2,6 +2,41 @@
 
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/).
 
+## [12.5.0] - 2026-12-27
+
+Cerita kini benar-benar dibuka sebagai calon jaksa, dan semua yang belum dicapai
+disembunyikan. Susunan bab, poin, dan simpanan tidak berubah.
+
+### Cerita
+
+- **Awal cerita diluruskan**. Layar judul, isian nama, dan kartu bab pertama kini
+  menyebut kamu masih calon jaksa; versi sebelumnya keliru menulis "baru dilantik".
+  Bab Sumpah Jaksa menjadi **prolog**, lalu Saga I dimulai dengan surat keputusan
+  pengangkatanmu di Kejari Waringin.
+- **Judul dan ringkasan tanpa bocoran**. Ringkasan ketujuh saga, enam judul akta,
+  puluhan motif akta dan judul bab, serta beberapa akhir ditulis ulang supaya tidak
+  menyebut pelaku, tempat, atau kejadian yang belum tiba.
+
+### Tampilan
+
+- **Layar judul** menampilkan potret calon jaksa, lalu mengikuti jabatan di
+  simpananmu. Saga yang belum dicapai hanya tertulis "Belum terungkap".
+- **Karier** mencatat jabatan yang sudah dijalani saja; jabatan berikutnya bertanda
+  tanya. **Bukti**, **Glosarium**, **Rujukan**, dan **Koleksi Akhir** hanya memuat
+  yang sudah ditemukan, tanpa jumlah keseluruhan sampai cerita tamat.
+- **Pohon Perkara** mengumpulkan pelaku yang letaknya belum diketahui di satu baris,
+  tanpa menyebut setinggi apa jaringannya.
+- **Mode Klasik** menutup tahap, bab, berkas lanjutan, dan lencana yang belum
+  terbuka.
+
+### Teknis
+
+- Naskah mengenal `@prolog`, dan setiap istilah serta rujukan mencantumkan bab
+  pertama pemakaiannya (`istilah @1101 | definisi`).
+- `scripts/check-story.mjs` menolak kartu saga, akta, atau bab yang menyebut tokoh
+  yang belum muncul atau jabatan yang belum dicapai.
+- Versi menjadi **12.5.0** (`versionCode 60`).
+
 ## [12.4.0] - 2026-12-27
 
 Naskah ketujuh saga dibaca ulang dan dirapikan. Pilihan, poin, dan simpanan

@@ -12,7 +12,7 @@ hendarto | Hendarto Wibowo | HW | Direktur Jenderal Mineral · Kementerian Miner
 lintang | Daniel Lintang | DL | Pemilik PT Gunung Lintang Mineral | Pengusaha Tambang | #9cb0a6 | suit short | Pesaing terbesar Wiratama Group, dan selalu memastikan orang mengingatnya.
 @@END
 
-@@SAGA 4 | Dahan | Sangat Sulit | Kejaksaan Agung, Gedung Bundar. Tambang, kementerian, pengadilan tertinggi, dan wajahmu sendiri di layar televisi. Di dahan, angin bertiup dari segala arah, dan kawan bisa menjadi celah.
+@@SAGA 4 | Dahan | Sangat Sulit | Kejaksaan Agung, Gedung Bundar. Perkara di sini berukuran negara, dan setiap langkahmu ditonton orang yang belum pernah kamu temui. Di dahan, angin bertiup dari segala arah.
 @start 4101
 @stats I=74 L=74 T=50
 @flags b_akta_berkah b_merpati_jejak wibisono_disidik bagas_pulih b_email_kael b_saham_snp b_bw_baskara b_tunas_jaringan kael_dpo baskara_dicatat b_server_kilat b_usb_endah usb_sah b_jalan_merdeka b_peta_tunas galang_bersaksi rute_bocor_jakarta b_dvi_ragu dvi_dicatat pemuda_bebas gubernur_tersangka_sah endah_dipercaya b_hgu_kemuning hgu_diperiksa darmi_dimaafkan pilkada_bersih aldo_saksi b_pkdd_kemuning pkdd_dilaporkan serah_terima_rapi rentut_objektif b_corvin_custody b_garda_corvin corvin_dicatat kalapas_disidik kripto_dibekukan dodi_selamat kobra_dilindungi b_rekening_diam abk_diselamatkan b_kapal_sama b_sandi_aswas b_lelang_atur b_jaminan_tunas b_pelat_lintang yusran_diproses kapal_nelayan surat_kapal b_jam_galang
@@ -186,7 +186,7 @@ lintang: Saya dijebak, Pak Direktur. Semua orang di industri tahu Wiratama ingin
 ! Kejaksaan berperan dalam penegakan hukum lingkungan, antara lain melalui penuntutan pidana lingkungan dan Jaksa Pengacara Negara. Mengabaikannya berarti kerugian rakyat tidak pernah dipulihkan.
 
 // ---------------------------------------------------------------------
-@@ACT 18 | Kuota Bijih | Menteri, konglomerat, dan sahabat yang dibeli dengan jantung anaknya | Direktur Penyidikan · Jaksa Utama Madya · Kejaksaan Agung
+@@ACT 18 | Kuota Bijih | Seorang menteri, seorang konglomerat, dan kebocoran yang harus kamu telusuri sendiri | Direktur Penyidikan · Jaksa Utama Madya · Kejaksaan Agung
 @promote Kenaikan pangkat: Jaksa Utama Madya. Di Gedung Bundar, pangkat hanya menentukan siapa yang ditanya pertama kali ketika sebuah perkara bocor.
 @jenjang dirdik
 // ---------------------------------------------------------------------
@@ -205,11 +205,11 @@ lintang: Saya dijebak, Pak Direktur. Semua orang di industri tahu Wiratama ingin
 @@LINK meridian_trust | jm | Transfer ke rekening JM | ?b_meridian_trust
 @@LINK wiratama | sorin | Bijih berkedok pasir kuarsa | ?b_pasir_kuarsa
 
-=== 4201 | Jantung Alya
+=== 4201 | Atap Gedung Bundar
 @place Gedung Bundar · Atap
 @time Tahun 11 · Bulan ke-8 · 22.00
 @bg night
-@focus Ketika sahabat menjadi pelaku: kewajiban hukum, kejujuran, dan kemanusiaan.
+@focus Kebocoran di lingkungan sendiri: kewajiban hukum, kejujuran, dan kemanusiaan.
 @note Dimas meminta bertemu di atap Gedung Bundar. Ia tahu pemeriksaan pengawasan sudah dekat. Ia memutuskan bicara lebih dulu.
 narrator: Atap Gedung Bundar berangin. Lampu kota berkedip sampai cakrawala, dan dari sini Monas terlihat seperti korek api yang tegak.
 dimas: Kamu ingat Alya. Lubang di jantungnya. Dokter di sini bilang harus operasi di luar negeri. Biayanya dua miliar. Gaji saya, kamu tahu berapa.

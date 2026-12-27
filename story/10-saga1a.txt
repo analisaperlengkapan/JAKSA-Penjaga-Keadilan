@@ -30,12 +30,13 @@ saptono | Saptono Adi | SA | Jaksa senior · pembimbing praktik PPPJ · Kejari L
 kosim | Kosim Rahmat | KR | Pengelola barang bukti · Kejari Lembah Sari | Pengelola Barang Bukti | #9a8f6e | cap mustache | Ramah, cepat, dan selalu kekurangan satu tanda tangan.
 @@END
 
-@@SAGA 1 | Akar Serabut | Dasar | Kejaksaan Negeri Waringin. Pasar, sekolah, arisan, dan dana desa: perkara kecil yang tampak berdiri sendiri. Sebagian memang berdiri sendiri. Sebagian tidak.
+@@SAGA 1 | Akar Serabut | Dasar | Kejaksaan Negeri Waringin, kota kecil tempat semua orang saling kenal. Perkara yang sampai ke mejamu kecil-kecil. Justru pada perkara kecil, kata para jaksa senior, orang paling mudah salah.
 @stats I=60 L=50 T=10
 
 // ---------------------------------------------------------------------
-@@ACT 1 | Timbangan Pasar Kembang | Dua belas kilo cabai dan pelapor yang terlalu bersemangat | Jaksa Fungsional Seksi Pidum · Ajun Jaksa Madya · Kejari Waringin
+@@ACT 1 | Dua Belas Kilo Cabai | Perkara pertamamu, dan pelapor yang terlalu bersemangat | Jaksa Fungsional Seksi Pidum · Ajun Jaksa Madya · Kejari Waringin
 @jenjang pidum
+@promote Pengangkatan pertama: setelah mengucapkan sumpah, kamu ditempatkan di Kejaksaan Negeri Waringin sebagai Jaksa Fungsional Seksi Pidana Umum, dengan pangkat Ajun Jaksa Madya. Mulai hari ini, tanda tanganmu berakibat bagi orang lain.
 // ---------------------------------------------------------------------
 
 @@CLUE b_buku_rapi | Buku Darto yang terlalu rapi | Buku pembelian Darto ditulis dengan tinta yang sama selama enam bulan tanpa satu coretan pun.
@@ -52,6 +53,7 @@ kosim | Kosim Rahmat | KR | Pengelola barang bukti · Kejari Lembah Sari | Penge
 @bg archive
 @echelon Calon Jaksa · CPNS golongan III/a · Kejari Lembah Sari (praktik PPPJ)
 @jenjang calon
+@prolog Tiga minggu sebelum sumpah
 @focus Batas wewenang calon jaksa, berita acara sebagai kesaksian tertulis, dan sumpah jaksa sebelum bertugas.
 @note Minggu terakhir praktik kerja Pendidikan dan Pelatihan Pembentukan Jaksa (PPPJ). Kejari Lembah Sari baru memusnahkan barang bukti perkara yang sudah berkekuatan hukum tetap. Berita acara pemusnahannya kurang satu tanda tangan saksi.
 @puzzle Mengapa berita acara pemusnahan membutuhkan tanda tangan orang yang tidak hadir?
@@ -85,7 +87,7 @@ narrator: Di kolom "Saksi II", namamu sudah diketik rapi. Rupanya kehadiranmu ke
 * [7 i+3 ?sumpah_teken +sumpah_lapor +sumpah_akui] Akui bahwa kamu menandatangani berita acara itu tanpa hadir, dan minta kesaksianmu dicabut secara resmi.
 > Pak Saptono diam lama. "Tanda tangan bisa dikoreksi dengan berita acara koreksi. Kejujuran tidak bisa dipalsukan." Ia membawamu menghadap Kepala Kejari. Register dibuka, selisih dua ponsel ditemukan, dan namamu tercatat sebagai saksi yang menarik kesaksiannya. Kamu mengucapkan sumpah jaksa dengan rasa malu yang tidak pernah benar-benar hilang. Mungkin memang tidak boleh hilang.
 ! Mengakui kekeliruan sebelum ditemukan adalah bentuk integritas. Berita acara yang keliru dikoreksi secara resmi, bukan disobek atau didiamkan.
-* [0 i-3 +sumpah_diam] Diam. Hari ini hari pelantikanmu, besok kamu ditempatkan di kabupaten lain, dan map itu urusan Kejari Lembah Sari.
+* [0 i-3 +sumpah_diam] Diam. Hari ini hari pelantikanmu, sebentar lagi kamu ditempatkan di kabupaten lain, dan map itu urusan Kejari Lembah Sari.
 > "Tidak ada apa-apa, Pak." Pak Saptono mengangguk, tetapi matanya tinggal sedetik lebih lama di wajahmu. Kamu mengucapkan sumpah jaksa dengan lancar; hanya kata "jujur" yang terasa lebih panjang dari kata-kata lainnya. Di bus menuju tempat tugas pertamamu, kamu baru sadar: "itu urusan orang lain" adalah keputusan pertamamu sebagai jaksa.
 ! Jaksa yang mengetahui dugaan penyimpangan barang bukti wajib melaporkannya, dan pindah tempat tugas tidak menghapus apa yang sudah diketahui. Kebohongan atau diam di hari pertama menjadi utang yang biasanya ditagih oleh orang yang paling tidak kamu harapkan.
 
@@ -143,7 +145,7 @@ you: Kalau barangnya milik sendiri, unsur mengambil barang milik orang lain tida
 > Penahanan diajukan. Malam itu seorang perempuan enam puluh dua tahun tidur di sel karena dua karung cabai.
 ! Penahanan harus memenuhi syarat dan alasan yang sah serta proporsional. Menahan lansia untuk perkara bernilai kecil tanpa alasan kuat bertentangan dengan asas kebutuhan.
 
-=== 1103 | Timbangan yang Berbohong
+=== 1103 | Segel Tera
 @place Pasar Kembang · Los Sayur Blok C
 @time Tahun 1 · Hari ke-14 · 04.40
 @bg market
@@ -321,7 +323,7 @@ endah: Tetapi cara kita menangani perkara kecil menentukan apakah orang percaya 
 ! Penerangan dan penyuluhan hukum termasuk tugas Kejaksaan. Jaksa tidak hanya menunggu perkara.
 
 // ---------------------------------------------------------------------
-@@ACT 2 | Tas Sekolah | Anak enam belas tahun, empat paket kecil, dan kakak yang menelepon polisi | Jaksa Fungsional Seksi Pidum · Ajun Jaksa Madya · Kejari Waringin
+@@ACT 2 | Tas Sekolah | Anak enam belas tahun, empat paket kecil, dan tangan yang belum berhenti gemetar | Jaksa Fungsional Seksi Pidum · Ajun Jaksa Madya · Kejari Waringin
 @jenjang pidum
 // ---------------------------------------------------------------------
 
@@ -356,7 +358,7 @@ endah: Yang menelepon saya lebih banyak. Ada yang ingin anak ini dijadikan conto
 > Wajah Bagas yang diburamkan tetap dikenali satu sekolah. Ibunya berhenti berjualan gorengan karena malu.
 ! Identitas anak yang berhadapan dengan hukum wajib dirahasiakan. Pemberitaan yang membuka identitas anak dilarang UU SPPA.
 
-=== 1202 | Kakak yang Menelepon Polisi
+=== 1202 | Fotokopi Cahaya
 @place Fotokopi "Cahaya" · Depan Kampus
 @time Tahun 1 · Bulan ke-4 · Malam
 @bg night
@@ -641,7 +643,7 @@ rio: Saya mau ke Batam jenguk ibu. Ada masalah?
 > Rio tertangkap. Sebulan kemudian, Hadi Prasetyo mengajukan praperadilan atas penangkapan yang dokumennya disusulkan.
 ! Upaya paksa tanpa dokumen yang sah membuka celah praperadilan, meskipun tersangka memang bersalah.
 
-=== 1304 | Suami di Balik Layar
+=== 1304 | Di Luar Bingkai
 @place Kejari Waringin · Ruang Pemeriksaan
 @time Tahun 2 · Bulan ke-4
 @bg office

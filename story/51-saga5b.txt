@@ -10,7 +10,7 @@ brenner | Lukas Brenner | LB | Direktur Kanopi Advisory · warga Federasi Arvena
 @@END
 
 // ---------------------------------------------------------------------
-@@ACT 23 | Kursi Kosong | Selembar surat untuk mengosongkan kursi Presiden | Pelaksana Tugas Jaksa Agung · Jaksa Utama · Kejaksaan Agung
+@@ACT 23 | Kursi Kosong | Selembar surat, dan seorang dokter yang harus menandatanganinya malam ini | Pelaksana Tugas Jaksa Agung · Jaksa Utama · Kejaksaan Agung
 @summary Presiden jatuh sakit. Sebuah surat keterangan medis sudah ditulis sebelum pemeriksaan, dan cairan infus Presiden diganti.
 @promote Jaksa Agung Arief Wicaksono mundur. Presiden menunjukmu sebagai Pelaksana Tugas Jaksa Agung.
 @jenjang plt_ja
@@ -54,7 +54,7 @@ sinta: Mereka menulis diagnosisnya dua setengah jam sebelum pasiennya datang. La
 @place Rumah Sakit Pusat Nasional · Laboratorium
 @time Tahun 14 · Bulan ke-8
 @bg hospital
-@focus Dugaan percobaan pembunuhan dan penyelidikan senyap di lingkungan yang dijaga ketat.
+@focus Penyelidikan senyap dan barang bukti medis di lingkungan yang dijaga ketat.
 @note Kondisi Presiden memburuk tiba-tiba di hari ketiga. Seorang dokter muda di laboratorium menemukan sesuatu yang tidak sesuai resep.
 narrator: Hasil darah dicetak di kertas termal yang masih hangat. Kadar obat pengencer darah dalam tubuh Presiden berkali lipat dari dosis yang diresepkan. Untuk pasien stroke, itu bisa berarti pendarahan otak.
 narrator: Kantong infus yang terpasang berlabel benar. Isinya tidak.
@@ -111,7 +111,7 @@ narrator: Kirana meletakkan map di depanmu. Pendapat hukum yang sudah diketik. T
 > Pendapat hukummu dibacakan di televisi pukul satu dini hari. Pukul sembilan pagi, Presiden siuman dan bertanya mengapa ada orang lain di kursinya.
 ! Menandatangani pendapat hukum yang sudah disiapkan pihak berkepentingan, tanpa dasar fakta, menjadikan jaksa alat perebutan kekuasaan.
 
-=== 5304 | Kirana di Pintu
+=== 5304 | Tamu Lewat Tengah Malam
 @place Gedung Bundar · Lobi
 @time Tahun 14 · Bulan ke-8 · 00.40
 @bg agung
@@ -158,7 +158,7 @@ kirana: (berbisik dari kamar) Itu mereka. Mereka selalu datang dengan seragam or
 > Seragamnya asli. Orangnya tidak. Kirana Adiwangsa tewas di tangga rumah aman, memegang buku kecil berisi tulisan tangan yang rapi dan miring ke kanan.
 ! Identitas petugas yang datang tanpa jadwal harus diverifikasi melalui jalur komando resmi sebelum saksi diserahkan.
 
-=== 5305 | Presiden Siuman
+=== 5305 | Tanpa Ajudan
 @place Rumah Sakit Pusat Nasional · Kamar Presiden
 @time Tahun 14 · Bulan ke-9
 @bg hospital
@@ -181,7 +181,7 @@ arifin: Kemenangan saya... dibantu data curian, dan saya tidak tahu. Lalu wakil 
 ! Penuntutan atas perintah politik, bahkan terhadap orang yang bersalah, merusak kemandirian penegakan hukum.
 
 // ---------------------------------------------------------------------
-@@ACT 24 | Mahkota | Ketika mahkota ternyata hanya piring di meja yang lebih besar | Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung
+@@ACT 24 | Mahkota | Kemenangan yang terasa terlalu cepat | Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung
 @summary Kamu menjadi Jaksa Agung. Wakil Presiden menghadapi proses pemberhentian, dan direktur Kanopi Advisory mencoba pulang dengan paspor diplomatik.
 @promote Presiden mengangkatmu sebagai Jaksa Agung Republik Indonesia.
 @jenjang ja
@@ -324,7 +324,7 @@ yudha [!mk_bukti_kuat]: Hartono hanya pelanggan, Pak. Data kami dikirim ke tempa
 @place Rumah Dinas Jaksa Agung · Ruang Kerja
 @time Tahun 15 · Bulan ke-6
 @bg night
-@focus Akhir Saga Mahkota dan pintu menuju jaringan internasional.
+@focus Menutup perkara di dalam negeri, dan mencatat apa yang belum terjawab.
 @note Malam di rumah dinas Jaksa Agung. Sebuah amplop tergeletak di meja kerjamu, dan penjaga bersumpah tidak ada yang masuk.
 narrator: Amplop itu bukan bercap merpati. Capnya motif tenun: benang-benang yang saling silang membentuk pohon dengan kanopi lebar.
 narrator: Isinya satu kalimat, diketik: "Pohon yang ditebang dari daunnya tidak akan mati. Kamu baru memotong satu dahan. —Penenun"
@@ -344,7 +344,7 @@ narrator: Ponselmu berdering. Menteri Luar Negeri. "Halcyon Meridian Group mengg
 
 @@ENDING sangkar_emas | Sangkar Emas | early
 Kamu menerima tawaran Merpati. Setiap perkara yang kamu buka sejak malam itu sudah dipilihkan untukmu.
-epi narrator: Kamu menjadi Jaksa Agung dua tahun kemudian, tepat setelah Hartono Sasmita menjadi Presiden. Pelantikanmu meriah.
+epi narrator: Dua tahun kemudian orang yang ia dukung memenangkan negeri ini, dan kamu mendapat kursi yang tidak pernah kamu minta. Pelantikanmu meriah.
 epi kirana: Kamu tidak pernah melanggar hukum, dan itu yang paling kusukai darimu. Kamu hanya tidak pernah memilih sendiri.
 epi narrator: Di laci kerjamu ada tumpukan amplop bercap merpati. Kamu tidak lagi membukanya. Kamu sudah tahu isinya: nama berikutnya.
 
@@ -369,13 +369,13 @@ epi arifin: Saya memilih Anda karena Anda mengikuti aturan, bahkan ketika aturan
 @@ENDING kunci_paksa | Kunci yang Dipaksa | early
 Kamu membuka rahasia terdalam Proyek Cermin dengan cara yang membuat semua isinya tidak bisa dipakai.
 epi narrator: Praperadilan dikabulkan. Bukti dari kunci itu dinyatakan tidak sah, dan pengacara Kilat Data memajang foto Ruang Dingin 7 di setiap sidang berikutnya.
-epi brenner: Terima kasih, Bapak. Anda membuka kunci kami, lalu membuangnya sendiri. Kami tidak perlu melakukan apa pun.
+epi rennard: Terima kasih, Pak. Anda membuka kunci kami, lalu membuangnya sendiri. Kami tidak perlu melakukan apa pun.
 epi citra: Saya mempertaruhkan ibu saya untuk bukti itu, Pak. Bapak mempertaruhkannya untuk dua jam.
 
 @@ENDING s5_mahkota_hukum | Mahkota di Bawah Hukum | saga:s5 | I>=80 ?mk_bukti_kuat ?data_disegel #3:pertemuan_dicatat,jm_diblokir,citra_dilindungi,sinta_dilindungi,opini_jujur,kirana_saksi,hartono_adil,brenner_png,presiden_tahu,rennard_diperiksa
 Seorang Wakil Presiden diberhentikan melalui jalan yang diatur konstitusi, dengan bukti yang dikumpulkan tanpa satu pun jalan pintas. Kursi Presiden tetap terisi oleh orang yang dipilih rakyat, dan Arsip Merah tetap tersegel.
 epi arifin: Saya tidak memecat wakil saya. Undang-undang dasar yang melakukannya. Itu bedanya negara dengan kerajaan.
-epi kirana [!kirana_tewas]: (surat dari tahanan) Dua puluh tahun aku memilihkan musuh untuk orang lain. Kamu satu-satunya yang memilih sendiri. Hati-hati dengan Penenun. Suaranya... kamu akan mengenalnya.
+epi kirana [!kirana_tewas]: (surat dari tahanan) Dua puluh tahun aku memilihkan musuh untuk orang lain. Kamu satu-satunya yang memilih sendiri. Hati-hati dengan Penenun. Aku hanya sekali mendengar suaranya, dan suara itu tidak terdengar seperti suara musuh.
 epi narrator [?kirana_tewas]: Di makam Kirana Adiwangsa, seseorang meletakkan setangkai melati dan amplop kosong bercap merpati. Kamu tidak pernah tahu siapa.
 epi narrator: Di laci kerjamu, agenda kecil Endah dan amplop bercap tenun. Kamu menutup laci itu, dan memutuskan untuk tidak berhenti di sini.
 

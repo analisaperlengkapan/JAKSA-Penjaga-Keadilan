@@ -9,7 +9,7 @@ galang | Galang Prakoso | GP | "Si Jam" · Mantan juru ledak kontraktor tambang 
 @@END
 
 // ---------------------------------------------------------------------
-@@ACT 14 | Bom di Simpang Lima | Mentor yang gugur, tiga pemuda, dan juru ledak yang tepat waktu | Wakil Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya
+@@ACT 14 | Simpang Lima | Kembali ke kantor lama, dan bukti yang tidak ada di berkas mana pun | Wakil Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya
 @promote Mutasi setara: hampir setahun di Kepulauan Sagara, SK Jaksa Agung memindahkanmu kembali ke Bandar Karya sebagai Wakil Kepala Kejaksaan Tinggi Nusa Karya, atas permintaan tertulis Kajati Endah Larasati. Kembali ke satuan kerja lama bukan hal biasa. Alasannya tertulis di SK: perkara Jaringan Tunas.
 @jenjang wakajati
 // ---------------------------------------------------------------------
@@ -251,7 +251,7 @@ narrator: Ia mendorong kertas lusuh ke arahmu. Dua nama, dua jadwal. "E. Larasat
 ! Menetapkan fokus penyidikan wajar, tetapi kebocoran informasi rute pejabat adalah petunjuk penting tentang jaringan pelaku.
 
 // ---------------------------------------------------------------------
-@@ACT 15 | Jaringan Tunas | Dua ratus empat belas akar, satu vila di bukit, dan alamat bernama Jalan Merdeka | Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Muda · Kejati Nusa Karya
+@@ACT 15 | Jaringan Tunas | Kursi yang terasa pinjaman, dan peta yang memenuhi satu dinding | Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Muda · Kejati Nusa Karya
 @promote Sejak bom Simpang Lima kamu memegang jabatan Pelaksana Tugas Kepala Kejaksaan Tinggi Nusa Karya. Pangkatmu naik menjadi Jaksa Utama Muda, tetapi kursi Endah tetap terasa pinjaman.
 @jenjang plt_kajati
 // ---------------------------------------------------------------------
@@ -260,7 +260,7 @@ narrator: Ia mendorong kertas lusuh ke arahmu. Dua nama, dua jadwal. "E. Larasat
 @@CLUE b_jalan_merdeka | "Jalan Merdeka" | Keterangan Wibisono: rekening JM dikelola orang di lingkaran istana; pemesan Tunas adalah Baskara dan "Jalan Merdeka", dan Merpati tahu keduanya.
 @@CLUE b_rekaman_gubernur | Rekaman pertemuan | Rekaman yang disimpan Wibisono: Gubernur memerintahkan Yayasan Kasih Bunda dipakai sebagai "keran" dana bencana.
 
-@@NODE jm | "Jalan Merdeka" | 5 | Rekening JM di lingkaran istana | ?b_jalan_merdeka|b_usb_endah
+@@NODE jm | Rekening "JM" | 5 | Penerima "iuran bulanan" dari Jaringan Tunas | ?b_jalan_merdeka|b_usb_endah
 @@LINK tunas | jm | Iuran bulanan ke rekening JM | ?b_peta_tunas|b_usb_endah
 @@LINK tunas | wiratama | Aliran ke anak usaha Wiratama | ?b_peta_tunas
 @@LINK tunas | gubernur | Dana kampanye Gubernur | ?b_peta_tunas|b_rekaman_gubernur

@@ -47,7 +47,7 @@ window.VN_DATA = {
   acts: [{ number, saga, title, motif, rank, jenjang, summary, promote, difficulty }],
   ladder: [{ key, title, level, pangkat, duty, basis }],
   chapters: [{
-    id, saga, act, title, place, time, bg, focus, caseNote, puzzle, echelon, jenjang,
+    id, saga, act, title, prolog, place, time, bg, focus, caseNote, puzzle, echelon, jenjang,
     branch, after, next, end, routes: [{ if, next | end | fin }],
     beats: [{ who, text, if }],
     choices: [{
@@ -64,8 +64,8 @@ window.VN_DATA = {
   clues: { id: { name, desc, saga } },
   nodes: [{ id, name, tier, role, if }],
   links: [{ from, to, label, if }],
-  glossary: [{ term, def }],
-  references: [{ source, title, note }]
+  glossary: [{ term, def, from }],          // from: bab pertama yang memakai istilah itu
+  references: [{ source, title, note, from }]
 }
 ```
 

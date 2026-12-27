@@ -19,13 +19,13 @@ kael | Edmund Kael | EK | Direktur Teknik · PT Sela Nikel Perkasa | Direktur Te
 garda | Sarmin | SA | Petugas Keamanan · PT Garda Sakti | Satpam Kontrak | #7f7466 | cap mustache | Penjaga kawasan smelter. Seragamnya bertuliskan Garda Sakti, anak usaha Garda Tagih.
 @@END
 
-@@SAGA 2 | Akar Tunggang | Menengah | Kejaksaan Negeri Tanjung Sela. Kota pelabuhan dengan tambang nikel, sungai yang berubah warna, dan orang-orang yang sangat ramah. Akar yang kecil di Waringin ternyata menghunjam jauh ke bawah.
+@@SAGA 2 | Akar Tunggang | Menengah | Kejaksaan Negeri Tanjung Sela, kota pelabuhan yang hidup dari ikan dan nikel. Semua orang di sini ramah kepada pejabat baru. Kamu datang tanpa kenalan, dan mereka sudah tahu namamu.
 @start 2101
 @stats I=70 L=60 T=20
 @flags b_akta_berkah b_buku_kas_tono b_merpati_jejak b_hash_arisan wibisono_disidik merpati_2 seno_dipenjara kobra_tertangkap bagas_pulih aset_diblokir perkara_mirah_dihentikan darto_diproses danakilat_curiga
 
 // ---------------------------------------------------------------------
-@@ACT 6 | Solar untuk Siapa | Kapal hantu, koperasi yang berutang, dan pembeli yang tak terduga | Kepala Seksi Pidana Khusus · Jaksa Pratama · Kejari Tanjung Sela
+@@ACT 6 | Solar untuk Siapa | Nelayan yang tidak bisa melaut, dan truk tangki yang selalu keluar penuh | Kepala Seksi Pidana Khusus · Jaksa Pratama · Kejari Tanjung Sela
 @promote Mutasi dan promosi: SK menempatkanmu sebagai Kepala Seksi Pidana Khusus Kejaksaan Negeri Tanjung Sela, kota pelabuhan tiga ratus kilometer dari Waringin. Kamu datang tanpa kenalan, dan di kota yang semua orangnya berutang budi kepada seseorang, itu keuntungan.
 @jenjang kasi
 // ---------------------------------------------------------------------
@@ -66,7 +66,7 @@ dimas: (telepon) Bagaimana kota barumu? Di sini hujan terus. Oh, dan istri saya 
 > Tepuk tangan. Lalu minggu depan datang, solar tetap habis, dan spanduk baru bertuliskan namamu.
 ! Jaksa tidak mengurus distribusi BBM dan tidak boleh menjanjikan hasil di luar kewenangannya. Pengaduan masyarakat dijawab dengan langkah hukum yang nyata.
 
-=== 2102 | Kapal Hantu
+=== 2102 | Buku Syahbandar
 @place Kantor Syahbandar · Pelabuhan Perikanan Tanjung Sela
 @time Tahun 4 · Bulan ke-2
 @bg harbor
@@ -199,7 +199,7 @@ narrator: Meridian. Seperti Meridian Capital Asia, induk DanaKilat. Kebetulan, a
 @@LINK meridian | danakilat | Induk usaha PT Kilat Data Nusantara | ?solar_snp|b_saham_snp
 
 // ---------------------------------------------------------------------
-@@ACT 7 | Sungai Merah | Insinyur yang "bunuh diri" dan hasil laboratorium yang terlalu bersih | Kepala Seksi Pidana Khusus · Jaksa Pratama · Kejari Tanjung Sela
+@@ACT 7 | Sungai Merah | Air yang berubah warna, dan insinyur yang tidak sempat menjelaskan sebabnya | Kepala Seksi Pidana Khusus · Jaksa Pratama · Kejari Tanjung Sela
 @jenjang kasi
 // ---------------------------------------------------------------------
 

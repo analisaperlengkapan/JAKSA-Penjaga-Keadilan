@@ -14,7 +14,7 @@ merpati | Merpati | ?? | Pengirim surat tanpa nama | Tak Dikenal | #b9bccb | sha
 @@END
 
 // ---------------------------------------------------------------------
-@@ACT 4 | Surat Merpati | Jalan desa dua kilometer yang hanya ada di atas kertas | Jaksa Fungsional Seksi Pidsus · Ajun Jaksa · Kejari Waringin
+@@ACT 4 | Surat Merpati | Pengirim tanpa nama yang tahu terlalu banyak | Jaksa Fungsional Seksi Pidsus · Ajun Jaksa · Kejari Waringin
 @promote Rotasi antarseksi: Kajari Endah memindahkanmu dari Seksi Pidum ke Seksi Pidsus Kejari Waringin. Dari perkara orang kecil ke perkara uang negara, dari menuntut ke menyidik.
 @jenjang pidsus
 // ---------------------------------------------------------------------
@@ -124,7 +124,7 @@ endah: Kesalahan prosedur bukan akhir karier, {nama}. Mempertahankannya, itu bar
 > Harun pulang dengan status tersangka. Warga masih menunjuknya di jalan, dan Tono tetap bekerja di kantor desa.
 ! Penangguhan penahanan karena kesehatan dimungkinkan, tetapi bila bukti tidak mendukung, status tersangka juga perlu ditinjau.
 
-=== 1403 | Faktur dari Printer yang Sama
+=== 1403 | Dua Sentimeter dari Tepi
 @place Kejari Waringin · Ruang Pidsus
 @time Tahun 2 · Bulan ke-10
 @bg archive
@@ -175,7 +175,7 @@ narrator: Di layar, riwayat pengiriman berlangganan yang sama: puluhan amplop, k
 > Nadia menolak menulisnya. "Kamu sedang membuka identitas pelapor. Saya tidak mau ikut." Ia menutup telepon lebih dulu.
 ! Membocorkan informasi tentang pelapor membahayakan pelapor dan melanggar kewajiban menjaga kerahasiaan.
 
-=== 1404 | Buku Kas Kedua
+=== 1404 | Lantai Marmer
 @place Rumah Tono · Perumahan Griya Asri
 @time Tahun 2 · Bulan ke-11
 @bg night
@@ -257,7 +257,7 @@ endah: Maka kita baru melihat satu daun dari pohon yang besar. Jangan terburu-bu
 ! Penindakan tanpa pencegahan membuat pola yang sama berulang. Pendampingan dan penerangan hukum juga bagian dari tugas Kejaksaan.
 
 // ---------------------------------------------------------------------
-@@ACT 5 | Api di Gudang Bukti | Kebakaran, penagih bertato, dan notaris yang ramah kepada semua orang | Kepala Subseksi Penyidikan Seksi Pidsus · Ajun Jaksa · Kejari Waringin
+@@ACT 5 | Api di Gudang Bukti | Telepon pukul dua pagi, dan dua perkara yang ingin dilupakan seseorang | Kepala Subseksi Penyidikan Seksi Pidsus · Ajun Jaksa · Kejari Waringin
 @promote Promosi pertama ke jabatan struktural: Kepala Subseksi Penyidikan pada Seksi Pidsus Kejari Waringin. Biasanya promosi datang bersama surat pindah; kali ini Kajari Endah mengusulkan kamu tetap di Waringin sampai banding perkara desa selesai. Untuk pertama kalinya, kamu bertanggung jawab atas kerja orang lain.
 @jenjang kasubsi
 // ---------------------------------------------------------------------
@@ -361,9 +361,9 @@ narrator: Di ujung jalan tanah itu, dua pasang lampu motor lain menyala bersamaa
 @place Polres Waringin · Ruang Pemeriksaan
 @time Tahun 3 · Bulan ke-5
 @bg office
-@focus Menemukan benang merah antarperkara: notaris sebagai perancang perusahaan cangkang.
+@focus Menemukan benang merah antarperkara: membandingkan akta, rekening, dan riwayat panggilan.
 @note Ponsel Kobra berisi kontak "Pak W". Akta PT Berkah Digital Abadi, perusahaan penampung uang arisan Rio, ternyata juga dibuat di kantor Notaris Wibisono.
-@puzzle Apa yang menghubungkan arisan Mira, jalan desa Sukamaju, dan kebakaran gudang bukti?
+@puzzle Tiga perkara, tiga pelaku yang tidak saling kenal. Apa yang ada di ketiganya?
 narrator [?kobra_tertangkap]: Kobra duduk di ruang pemeriksaan dengan kaki di atas kursi. Ia hanya mau bicara tentang sepak bola.
 narrator [?kobra_lolos]: Kobra ditangkap tiga minggu kemudian di pelabuhan, saat mencoba menyeberang ke pulau lain. Ia hanya mau bicara tentang sepak bola.
 narrator: Ponselnya bicara lebih banyak. Kontak "Pak W" muncul dua puluh tiga kali dalam seminggu sebelum kebakaran. Panggilan terakhir: pukul 00.52, dua puluh lima menit sebelum jeriken diangkat ke pagar.

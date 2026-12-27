@@ -1,5 +1,8 @@
 # Rancangan Cerita — JAKSA: Penjaga Keadilan (v12, rombak total)
 
+> **Peringatan: dokumen ini membocorkan seluruh cerita**, termasuk pelaku, twist,
+> jabatan, dan akhir. Bacalah setelah tamat, atau bila kamu ikut menulis naskah.
+
 Dokumen ini adalah *story bible*: pegangan penulis untuk alur, tokoh, twist,
 jenjang jabatan, dan peta cabang. Naskah lengkap ada di `story/*.txt` dan
 dikompilasi ke `js/vn-data.js` dengan `npm run build:story`.
@@ -55,9 +58,37 @@ Agung. Bila tokoh bertahan di satuan kerja yang sama
 (Kasubsi di Waringin, Plt. Kajati dan Kajati di Nusa Karya), cerita menyebut
 alasannya sebagai pengecualian.
 
+| No. | Jenjang | Satuan kerja di cerita | Wewenang yang diuji |
+| --- | --- | --- | --- |
+| 1 | Calon Jaksa | Kejari Lembah Sari (praktik PPPJ) | Belum berwenang; berita acara dan sumpah jaksa |
+| 2 | Jaksa Fungsional Pidum | Kejari Waringin | Prapenuntutan, dakwaan, tuntutan, diversi, keadilan restoratif |
+| 3 | Jaksa Fungsional Pidsus | Kejari Waringin (rotasi antarseksi) | Penyelidikan dan penyidikan korupsi dana desa |
+| 4 | Kepala Subseksi Penyidikan | Kejari Waringin | Rencana penyidikan, memimpin tim, rantai barang bukti |
+| 5 | Kepala Seksi Pidsus | Kejari Tanjung Sela | Seluruh perkara pidana khusus satu kabupaten, pidana lingkungan |
+| 6 | Plt. Kepala Kejari | Kejari Tanjung Sela | Batas mandat (UU 30/2014), Jaksa Pengacara Negara, kebocoran internal |
+| 7 | Kepala Kejari | Kejari Bukit Kemuning | Serah terima perkara, Forkopimda, pilkada dan Sentra Gakkumdu, pemaafan hakim |
+| 8 | Aspidsus | Kejati Nusa Karya | Supervisi dan pengambilalihan perkara Kejari |
+| 9 | Wakil Kepala Kejati | Kejati Kepulauan Sagara, lalu Kejati Nusa Karya | Pengawasan disiplin, lelang barang rampasan, korban perdagangan orang, pengamanan pimpinan |
+| 10 | Plt. Kepala Kejati | Kejati Nusa Karya | Kepemimpinan krisis, keselamatan saksi |
+| 11 | Kepala Kejati | Kejati Nusa Karya (pengecualian) | Rencana tuntutan, pengawasan lapas, aset kripto, bantuan hukum timbal balik |
+| 12 | Direktur Penyidikan | Kejaksaan Agung | Penyidikan nasional, kerugian negara vs. kerugian lingkungan |
+| 13 | Plt. JAM Pidsus | Kejaksaan Agung | Makelar perkara, menjaga perkara dari pergantian pejabat |
+| 14 | JAM Pidsus | Kejaksaan Agung | Pemeriksaan terhadap jaksa (Putusan MK 15/PUU-XXIII/2025) |
+| 15 | Wakil Jaksa Agung | Kejaksaan Agung | Koordinasi para JAM, perkara pejabat tinggi |
+| 16 | Plt. Jaksa Agung | Kejaksaan Agung | Kekosongan kekuasaan, batas pelaksana tugas |
+| 17 | Jaksa Agung | Kejaksaan Agung | Deponering, kasasi demi kepentingan hukum, JPN di arbitrase, kerja sama internasional |
+
+### Yang tidak boleh bocor di layar
+
+Pemain hanya melihat apa yang sudah dicapai tokohnya. Mesin menyembunyikan saga,
+jabatan, tokoh, bukti, istilah, dan akhir yang belum terbuka, jadi teks yang tampil
+**sebelum** sebuah bab dimainkan (intro, ringkasan saga, judul dan motif akta, judul
+bab, fokus, dan teka-teki) juga harus bebas dari nama pelaku, tokoh yang belum
+muncul, dan jabatan yang belum dicapai. `scripts/check-story.mjs` memeriksanya.
+
 ## Benang merah lintas saga
 
-1. **Perkara yang benar-benar berdiri sendiri.** Timbangan Pasar Kembang
+1. **Perkara yang benar-benar berdiri sendiri.** Dua Belas Kilo Cabai
    (Darto) dan Tas Sekolah Bagas (Om Jarot) tidak pernah tersambung ke jaringan
    mana pun. Pemain belajar bahwa tidak semua kejahatan adalah konspirasi.
 2. **Perkara yang ternyata tersambung.** Arisan Berkah (Mira dan Rio) memakai
@@ -120,7 +151,7 @@ alasannya sebagai pengecualian.
 
 | Akta | Judul | Pelaku | Twist |
 | --- | --- | --- | --- |
-| 1 | Timbangan Pasar Kembang | Darto, mandor pasar | Pelapor pencurian adalah pelaku pengurangan takaran; Bu Sumirah mengambil barang miliknya sendiri. |
+| 1 | Dua Belas Kilo Cabai | Darto, mandor pasar | Pelapor pencurian adalah pelaku pengurangan takaran; Bu Sumirah mengambil barang miliknya sendiri. |
 | 2 | Tas Sekolah | Om Jarot | Kakak Bagas sendiri yang melapor; Bagas bukan pemakai, ia anak yang diperalat. |
 | 3 | Arisan Berkah | Mira Kartika, Rio Pradana | Pemengaruh yang tampak menipu adalah wajah; suaminya operator, uang lewat DanaKilat. |
 | 4 | Surat Merpati | Tono Sutisna, Seno Hartanto | Kepala desa Harun yang ditahan tidak bersalah; sekdes memalsukan laporan dan adik iparnya memasok faktur. Surat merpati pertama datang dari pengirim tanpa nama di luar perkara, yang kurirnya dibayar sebuah yayasan di ibu kota. |
@@ -142,8 +173,8 @@ alasannya sebagai pengecualian.
 | --- | --- | --- | --- |
 | 11 | Debitur Hantu | Direksi Bank Karya | Debitur fiktif memakai identitas peminjam DanaKilat, termasuk orang-orang dari Saga I. |
 | 12 | Tenda yang Tak Pernah Tiba | Yayasan istri gubernur | Dana bencana dikorupsi; pertanyaan tuntutan pidana mati dalam keadaan tertentu. |
-| 13 | Kapal yang Dilelang Tiga Kali | CV Tunas Bahari, Asisten Pengawasan Yusran | Satu kapal rampasan dilelang tiga kali dengan nama berbeda dan selalu dibeli pemilik lamanya. Direktur pembelinya tukang becak yang namanya dipinjam. Orang yang memberi tahu jadwal patroli adalah pengawas yang datang paling pagi. |
-| 14 | Bom di Simpang Lima | Profesional bayaran | Endah gugur sebelum bersaksi. Kelompok yang dituduh hanya kambing hitam. |
+| 13 | Laut Sagara | CV Tunas Bahari, Asisten Pengawasan Yusran | Satu kapal rampasan dilelang tiga kali dengan nama berbeda dan selalu dibeli pemilik lamanya. Direktur pembelinya tukang becak yang namanya dipinjam. Orang yang memberi tahu jadwal patroli adalah pengawas yang datang paling pagi. |
+| 14 | Simpang Lima | Profesional bayaran | Endah gugur sebelum bersaksi. Kelompok yang dituduh hanya kambing hitam. |
 | 15 | Jaringan Tunas | Gubernur Surya Atmaja, Wibisono | Jaringan Tunas adalah mesin cuci uang Wiratama Group; perintah datang dari "Jalan Merdeka". |
 | 16 | Dinding yang Berlubang | Kalapas Benny Tarigan, bandar "Pakde" | Mahasiswa kurir, sipir pengambil paket, dan dompet kripto atas nama Bu Ratih dari Saga I. Uangnya ditarik ke Corvin Digital Custody, yang juga membayar Garda Holding pembakar Waringin. |
 
@@ -153,7 +184,7 @@ alasannya sebagai pengecualian.
 | --- | --- | --- | --- |
 | 17 | Gedung Bundar | Pejabat kementerian | Kuota ekspor bijih dijual; sahabat lama Dimas punya utang budi pada Wiratama. |
 | 18 | Kuota Bijih | Menteri Iskandar Mulya, Baskara Wiratama | Baskara menyerahkan bukti terhadap menteri: korban yang ia pilih adalah saingannya. |
-| 19 | Palu yang Dibeli | Makelar perkara | Putusan kasasi hendak dibeli; uang tunai menumpuk di rumah mantan pejabat pengadilan. Suara "orang Kejaksaan" di rekaman hakim agung adalah kurir Sekretariat Pimpinan. |
+| 19 | Harga Sebuah Palu | Makelar perkara | Putusan kasasi hendak dibeli; uang tunai menumpuk di rumah mantan pejabat pengadilan. Suara "orang Kejaksaan" di rekaman hakim agung adalah kurir Sekretariat Pimpinan. |
 | 20 | Wajah Palsu | Wakil Jaksa Agung Johan Saputra | Video suap protagonis adalah rekayasa dari data Kilat Data; atasan sendiri yang memesannya. |
 
 ### Saga V · Mahkota (Akta 21–24)
@@ -170,9 +201,9 @@ alasannya sebagai pengecualian.
 | Akta | Judul | Pelaku | Twist |
 | --- | --- | --- | --- |
 | 25 | Arbitrase Senyap | Halcyon Meridian Group | Gugatan arbitrase US$8,4 miliar untuk menghentikan penuntutan. Arbiter Adrian Wexley punya hubungan tersembunyi dengan penggugat; bukti suap bisa menggugurkan klaim. |
-| 26 | Kabel di Dasar Laut | Edmund Kael, perwira intelijen Federasi Arvena | Kapal riset *Aster Grey* menyadap kabel bawah laut. Buron dari Saga II ada di anjungannya, dan datanya dikirim ke dua tujuan yang dibayar Corvin Futures. |
+| 26 | Selat Damar | Edmund Kael, perwira intelijen Federasi Arvena | Kapal riset *Aster Grey* menyadap kabel bawah laut. Buron dari Saga II ada di anjungannya, dan datanya dikirim ke dua tujuan yang dibayar Corvin Futures. |
 | 27 | Dua Bendera | Arvena dan Sorin | Dua negara yang saling mengancam memakai firma hukum yang sama. Tujuh dana perwalian di Saint Corvin; salah satunya, Weaver Trust, milik "E.L.". Corvin Papers menanam namamu lewat petugas T-114, yang ternyata Rio Pradana dari Saga I. |
-| 28 | Dewan Bayangan | Dewan Kanopi, Dr. Ilse Varga | Otoritas Integritas Global dan mesin penilai LUMEN adalah wajah terhormat Kanopi. Kursi Asia Tenggara ditawarkan kepadamu, dan suara Penenun cocok 97% dengan Endah. |
+| 28 | Meja Bundar | Dewan Kanopi, Dr. Ilse Varga | Otoritas Integritas Global dan mesin penilai LUMEN adalah wajah terhormat Kanopi. Kursi Asia Tenggara ditawarkan kepadamu, dan suara Penenun cocok 97% dengan Endah. |
 
 ### Saga VII · Benih (Akta 29–32)
 

@@ -11,7 +11,7 @@ varga | Ilse Varga | IV | Ketua Komisi Persiapan Otoritas Integritas Global | Ke
 @@END
 
 // ---------------------------------------------------------------------
-@@ACT 27 | Dua Bendera | Dua negara yang saling mengancam, digerakkan tangan yang sama | Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung
+@@ACT 27 | Dua Bendera | Dua negara yang saling mengancam, dan kamu di antaranya | Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung
 @summary Arvena dan Sorin bersaing merebut Indonesia. Di belakang keduanya, firma yang sama, yayasan yang sama, dan tujuh dana perwalian di sebuah negara pulau kecil.
 @jenjang ja
 // ---------------------------------------------------------------------
@@ -56,7 +56,7 @@ narrator: Dua tawaran. Dua bukti tentang satu sama lain. Dan keduanya, kamu inga
 > Kemitraan keamanan dengan Sorin ditandatangani tiga bulan kemudian, dengan klausul arbitrase yang menunjuk daftar arbiter dari Saint Corvin.
 ! Keputusan kemitraan antarnegara adalah kewenangan pemerintah. Jaksa Agung tidak semestinya memihak dalam persaingan negara asing atas dasar perkara.
 
-=== 6302 | Firma yang Sama
+=== 6302 | Dua Tumpukan Kontrak
 @place Gedung Bundar · Ruang Tim Kanopi
 @time Tahun 17 · Bulan ke-3
 @bg agung
@@ -99,7 +99,7 @@ narrator: Di lobi hotel malam itu, seorang lelaki muda dengan topi menghampirimu
 > Data registri sampai di surelmu pukul tiga pagi. Seminggu kemudian, Saint Corvin mengumumkan bahwa Jaksa Agung Indonesia membeli data curian, lengkap dengan rekaman lobi hotel.
 ! Memperoleh bukti dengan peretasan adalah tindak pidana dan membuat bukti itu tidak sah. Lawan yang tidak adil tidak membenarkan cara yang melawan hukum.
 
-=== 6351 | bgs16 di Saint Corvin
+=== 6351 | Kedai di Pelabuhan
 @branch 6303
 @next 6304
 @place Saint Corvin · Kedai Kopi di Pelabuhan
@@ -172,7 +172,7 @@ narrator: Bukit Kemuning. Kebun sawit dengan HGU yang habis. Sembilan kilogram b
 > Berita itu terbit dengan judul besar. Dua hari kemudian, petugas T-114 "mengundurkan diri karena alasan keluarga" dan menghilang bersama arsip mejanya.
 ! Penegak hukum tidak memakai media untuk menggantikan proses hukum. Publikasi dini membuat pihak yang diselidiki sempat menghilangkan bukti dan dirinya sendiri.
 
-=== 6353 | Lelaki di Luar Bingkai
+=== 6353 | Petugas T-114
 @branch 6352
 @next 6305
 @place Gedung Bundar · Ruang Konferensi Video
@@ -220,7 +220,7 @@ narrator [?b_perintah_weaver]: Inisial yang sama dengan tanda tangan di mandat y
 ! Bukti yang diperoleh melalui bantuan hukum timbal balik terikat syarat penggunaan. Melanggarnya merusak kerja sama dan dapat membuat bukti tidak dapat dipakai.
 
 // ---------------------------------------------------------------------
-@@ACT 28 | Dewan Bayangan | Tujuh kursi, dan satu suara yang kamu kenal | Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung
+@@ACT 28 | Meja Bundar | Aula kaca di tepi danau, dan pujian yang terasa seperti undangan | Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung
 @summary Kanopi menampilkan wajah terhormatnya di forum dunia: Otoritas Integritas Global dan mesin penilai LUMEN. Di balik panggung, satu kursi ditawarkan kepadamu.
 @jenjang ja
 // ---------------------------------------------------------------------
@@ -362,7 +362,7 @@ varga: Harganya hanya satu: berhenti percaya bahwa rakyat Anda mampu mengoreksi 
 @place Gedung Bundar · Ruang Tanpa Jendela
 @time Tahun 18 · Bulan ke-4 · 02.00
 @bg archive
-@focus Akhir Saga Kanopi dan kebenaran yang paling pribadi.
+@focus Identifikasi suara secara forensik: apa yang dibuktikannya, dan apa yang belum.
 @note Rekaman terakhir Dewan Kanopi diputar di ruang tanpa jendela. Atau, bila rekaman itu tak pernah terbuka, sebuah amplop bercap tenun menunggumu.
 narrator [?b_rekaman_dewan]: Rekaman terakhir. Tujuh suara. Suara Varga memimpin rapat. Suara-suara lain menyebut angka dan nama negara. Lalu satu suara perempuan, tenang, hemat kata, yang membuat bulu kudukmu berdiri.
 narrator [?b_rekaman_dewan]: "Jaksa Agung itu tidak bisa dibeli. Saya yang mendidiknya, sejak dua belas kilo cabai. Tetapi ia bisa diyakinkan. Beri saya waktu sampai Konvensi."

@@ -13,13 +13,13 @@ rennard | Tobias Rennard | TR | Konsultan keamanan siber · Kanopi Advisory · w
 sekar | Sekar Wiranti | SW | Anggota Bawaslu | Anggota Bawaslu | #c4b49a | hijab glasses | Mengukur waktu dalam hitungan hari, karena hukum pemilu juga begitu.
 @@END
 
-@@SAGA 5 | Mahkota | Ekstrem | Jakarta, pusat kekuasaan. Merpati membuka wajahnya, data rakyat menjadi senjata, dan kursi tertinggi negeri hendak dikosongkan dengan selembar kertas. Di mahkota, hukum diuji oleh orang-orang yang membuat hukum.
+@@SAGA 5 | Mahkota | Ekstrem | Jakarta, pusat kekuasaan. Pengirim surat yang mengikutimu sejak Waringin akhirnya punya alamat. Di mahkota, hukum diuji oleh orang-orang yang ikut membuatnya.
 @start 5101
 @stats I=76 L=78 T=60
 @flags b_akta_berkah b_merpati_jejak wibisono_disidik bagas_pulih b_email_kael b_saham_snp b_bw_baskara b_tunas_jaringan kael_dpo baskara_dicatat b_server_kilat b_usb_endah usb_sah b_jalan_merdeka b_peta_tunas galang_bersaksi rute_bocor_jakarta b_dvi_ragu dvi_dicatat pemuda_bebas gubernur_tersangka_sah endah_dipercaya b_pola_baskara b_pengakuan_dimas dimas_jc alya_aman b_yayasan_wiratama b_meridian_trust b_pasir_kuarsa wiratama_disidik menteri_tersangka b_rekaman_paulus paulus_bersaksi b_teddy_pelanggan b_deepfake_sumber b_johan_pesan johan_kpk johan_bicara taat_pemeriksaan b_hgu_kemuning hgu_diperiksa darmi_dimaafkan pilkada_bersih aldo_saksi b_pkdd_kemuning pkdd_dilaporkan serah_terima_rapi rentut_objektif b_corvin_custody b_garda_corvin corvin_dicatat kalapas_disidik kripto_dibekukan dodi_selamat kobra_dilindungi b_utusan_kejaksaan utusan_dilaporkan b_rekening_diam abk_diselamatkan b_kapal_sama b_sandi_aswas b_lelang_atur b_jaminan_tunas b_pelat_lintang yusran_diproses kapal_nelayan surat_kapal b_jam_galang
 
 // ---------------------------------------------------------------------
-@@ACT 21 | Merpati | Perempuan yang memilihkan musuh untukmu | Wakil Jaksa Agung · Jaksa Utama · Kejaksaan Agung
+@@ACT 21 | Merpati | Undangan makan malam dari orang yang selalu tahu lebih dulu | Wakil Jaksa Agung · Jaksa Utama · Kejaksaan Agung
 @summary Pengirim amplop merpati membuka wajahnya. Setiap perkara yang kamu menangkan selama sebelas tahun ternyata menyingkirkan lawan satu faksi.
 @promote Presiden mengangkatmu sebagai Wakil Jaksa Agung atas usul Jaksa Agung, menggantikan Johan Saputra.
 @difficulty Ekstrem
@@ -47,7 +47,7 @@ sekar | Sekar Wiranti | SW | Anggota Bawaslu | Anggota Bawaslu | #c4b49a | hijab
 @bg night
 @echelon Jaksa Agung Muda Tindak Pidana Khusus · Jaksa Utama · Kejaksaan Agung
 @jenjang jampidsus
-@focus Ketika informan ternyata punya kepentingan: menilai motif tanpa menolak fakta.
+@focus Menemui pengirim informasi: menilai motifnya tanpa menolak faktanya.
 @note Kamu datang ke alamat dalam surat terakhir merpati, dengan sepengetahuan Jaksa Agung dan pengamanan di sekitar lokasi. Seorang perempuan menunggumu di meja paling belakang.
 narrator: Rumah makan itu kecil, berbau kuah soto dan kretek, tiga ratus meter dari istana Wakil Presiden. Di meja paling belakang, seorang perempuan berblazer abu-abu menuang teh untuk dua orang.
 narrator: Ia mendorong sebuah amplop ke arahmu. Cap merpati biru. Kosong.
@@ -207,7 +207,7 @@ narrator: Di halaman terakhir, satu catatan tulisan tangan: "Kami hanya pembeli.
 ! Perkara yang saling terkait perlu ditangani paralel bila buktinya berisiko hilang.
 
 // ---------------------------------------------------------------------
-@@ACT 22 | Data Rakyat | Delapan puluh juta orang yang tidak tahu bahwa mereka telah dijual | Wakil Jaksa Agung · Jaksa Utama · Kejaksaan Agung
+@@ACT 22 | Data Rakyat | Map bertanda AM-80, dan pelapor yang tidak mau melepas tasnya | Wakil Jaksa Agung · Jaksa Utama · Kejaksaan Agung
 @summary Kilat Data mengubah data peminjam menjadi peta pemilih dan arsip pemerasan. Di dalamnya ada nama atasanmu sendiri.
 @jenjang wakilja
 // ---------------------------------------------------------------------
@@ -395,7 +395,7 @@ narrator [?b_proyek_cermin]: Data itu juga mengungkap satu hal yang membuat ruan
 @place Gedung Bundar · Ruang Jaksa Agung
 @time Tahun 14 · Bulan ke-7 · 21.00
 @bg agung
-@focus Ketika pimpinan sendiri menjadi korban pemerasan dan pelaku perintangan.
+@focus Loyalitas kepada pimpinan dan kewajiban mencatat apa yang ia katakan.
 @note Di Arsip Merah ada satu nama yang tidak kamu bacakan kepada siapa pun: Jaksa Agung Arief Wicaksono. Malam itu ia memanggilmu.
 narrator: Ruang Jaksa Agung gelap kecuali lampu meja. Arief masih berseragam lengkap, seperti menunggu upacara yang tidak akan datang. Di mejanya, laci yang dulu ia kunci terbuka.
 arief: Anak saya. Judi daring. Utangnya delapan ratus juta di aplikasi yang datanya dikelola Kilat Data. Dua tahun lalu seseorang mengirim fotonya kepada saya. Lalu permintaan kecil: perlambat berkas ini, tunda pemanggilan itu.

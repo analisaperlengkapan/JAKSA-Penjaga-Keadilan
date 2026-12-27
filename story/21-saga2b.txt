@@ -11,7 +11,7 @@ baskara | Baskara Wiratama | BW | Pemilik Wiratama Group | Konglomerat | #d8c38f
 @@END
 
 // ---------------------------------------------------------------------
-@@ACT 8 | Sertifikat Ganda | Satu kampung, dua sertifikat, dan notaris yang kembali | Kepala Seksi Pidana Khusus · Jaksa Muda · Kejari Tanjung Sela
+@@ACT 8 | Sertifikat Ganda | Satu kampung, dua pemilik, dan rumah yang belum pernah dijual | Kepala Seksi Pidana Khusus · Jaksa Muda · Kejari Tanjung Sela
 @promote Kenaikan pangkat: Jaksa Pratama menjadi Jaksa Muda. Jabatanmu masih Kasi Pidsus Tanjung Sela, tetapi para pengusaha pelabuhan mulai menyapamu dengan nada yang berbeda.
 @jenjang kasi
 // ---------------------------------------------------------------------
@@ -103,7 +103,7 @@ narrator: Seno menjawab terlalu cepat. Pertanyaannya belum selesai kamu ucapkan.
 > Kamu mencatat "BW = Bayu Wibisono" di berkas. Catatan itu terlihat masuk akal. Terlalu masuk akal.
 ! Inisial kontak bukan bukti identitas. Asumsi yang cocok dengan dugaan awal perlu tetap diuji.
 
-=== 2303 | Notaris yang Kembali
+=== 2303 | Tamu Lama
 @place Kejari Tanjung Sela · Ruang Pemeriksaan
 @time Tahun 5 · Bulan ke-3
 @bg office
@@ -182,7 +182,7 @@ andi: Putusan pidana sudah ada. Tapi sertifikat HGB itu masih tercatat di Kantor
 ! Memberi petunjuk itu baik, tetapi mendampingi proses pemulihan membuat putusan benar-benar dirasakan korban.
 
 // ---------------------------------------------------------------------
-@@ACT 9 | Bupati di Ujung Dermaga | Pembocor yang paling ramah dan "BW" yang lain | Pelaksana Tugas Kepala Kejaksaan Negeri · Jaksa Muda · Kejari Tanjung Sela
+@@ACT 9 | Bupati di Ujung Dermaga | Kursi pinjaman, dan rahasia yang selalu tiba lebih dulu di tempat tujuan | Pelaksana Tugas Kepala Kejaksaan Negeri · Jaksa Muda · Kejari Tanjung Sela
 @promote Kajari Rusdi Halim dimutasi mendadak menjadi jaksa fungsional di Kejati. Sampai Kajari definitif dilantik, Kepala Kejaksaan Tinggi menunjukmu sebagai Pelaksana Tugas Kepala Kejaksaan Negeri Tanjung Sela: penuh untuk perkara, terbatas untuk organisasi, kepegawaian, dan anggaran.
 @jenjang plt_kajari
 // ---------------------------------------------------------------------
@@ -277,7 +277,7 @@ narrator: Empat jam. Kael lolos empat jam sebelum pencegahan berlaku. Sekarang k
 > Reza dimutasi ke daerah terpencil tanpa catatan. Ponselnya, dan kontak "BW" di dalamnya, ikut pergi bersamanya.
 ! Menyelesaikan pelanggaran pidana hanya secara administratif melindungi citra sesaat, tetapi menghilangkan bukti dan efek jera.
 
-=== 2403 | Uang di Peti Mesin Kapal
+=== 2403 | Mesin Tempel 40 PK
 @place Rumah Dinas Bupati · Gudang Belakang
 @time Tahun 5 · Bulan ke-10 · 05.00
 @bg night

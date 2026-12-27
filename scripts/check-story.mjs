@@ -346,6 +346,49 @@ D.chapters.forEach((ch) => ch.beats.forEach((b) => {
   if (nameWords(c).some((w) => hasWord(b.text, w))) problem(`bab ${ch.id}: ${b.who} menyebut namanya sendiri di kalimat pertama, padahal papan nama sudah menampilkannya`);
 }));
 
+/* ---------- 7. bocoran cerita ---------- */
+// Kartu saga, akta, dan bab, serta layar judul dibaca sebelum babnya dimainkan. Teksnya
+// tidak boleh menyebut tokoh yang belum muncul atau jabatan yang belum dicapai.
+const NAME_NOISE = new Set(['Jaksa', 'Kepala', 'Kajari', 'Direktur', 'Presiden', 'Wakil', 'Hakim', 'Ketua', 'Mbah', 'Kapten', 'Arbiter', 'Petugas']);
+const TITLE_NAMES_OK = new Set(['Merpati', 'Daeng', 'Rusli']); // sengaja diperkenalkan lewat judul bab
+const castWords = new Set(Object.values(D.cast).flatMap((c) => c.name.split(/[^\p{L}]+/u)
+  .filter((w) => w.length >= 4 && /^\p{Lu}/u.test(w) && !NAME_NOISE.has(w) && !TITLE_NAMES_OK.has(w))));
+const chapterText = (ch) => [...ch.beats.flatMap((b) => [b.text, D.cast[b.who] ? D.cast[b.who].name : '']), ch.caseNote,
+  ...ch.choices.flatMap((c) => [c.prompt, c.exhibit ? JSON.stringify(c.exhibit) : '', ...c.options.flatMap((o) => [o.label, o.outcome, o.why])])].join('\n');
+const rungOf = (ch) => D.ladder.findIndex((l) => l.key === (ch.jenjang || D.acts.find((a) => a.number === ch.act).jenjang));
+const sagaShown = new Set();
+const actShown = new Set();
+let readSoFar = '';
+let topRung = 0;
+if (!D.chapters[0].prolog || rungOf(D.chapters[0]) !== 0) problem('cerita harus dibuka dengan @prolog pada jenjang terendah');
+[['intro', D.intro], ['tagline', D.tagline]].forEach(([where, text]) => {
+  [...castWords].filter((w) => hasWord(text, w)).forEach((w) => problem(`META ${where}: menyebut tokoh "${w}" sebelum cerita dimulai`));
+  D.ladder.slice(1).filter((l) => text.includes(l.title)).forEach((l) => problem(`META ${where}: menyebut jabatan "${l.title}" sebelum cerita dimulai`));
+});
+D.chapters.forEach((ch) => {
+  const cards = [['judul', ch.title], ['fokus', ch.focus], ['teka-teki', ch.puzzle]];
+  if (!ch.prolog && !sagaShown.has(ch.saga)) {
+    sagaShown.add(ch.saga);
+    const saga = D.sagas.find((x) => x.number === ch.saga);
+    cards.push(['saga', `${saga.title} ${saga.blurb}`]);
+  }
+  if (!ch.prolog && !actShown.has(ch.act)) {
+    actShown.add(ch.act);
+    const act = D.acts.find((x) => x.number === ch.act);
+    cards.push(['akta', `${act.title} ${act.motif || ''}`]);
+  }
+  topRung = Math.max(topRung, rungOf(ch));
+  cards.forEach(([where, text]) => {
+    if (!text) return;
+    [...castWords].filter((w) => hasWord(text, w) && !hasWord(readSoFar, w)).forEach((w) => problem(`bab ${ch.id} ${where}: menyebut "${w}" sebelum tokohnya muncul`));
+    if (where === 'fokus') return; // fokus hukum boleh menyebut jabatan yang berwenang
+    D.ladder.slice(topRung + 1).filter((l) => text.includes(l.title)).forEach((l) => problem(`bab ${ch.id} ${where}: menyebut jabatan "${l.title}" sebelum dicapai`));
+  });
+  readSoFar += `\n${chapterText(ch)}`;
+});
+// Glosarium dibuka per bab; akta pertama harus sudah punya istilah untuk dibaca.
+if (!D.glossary.some((g) => g.from < 1200)) problem('glosarium: tidak ada istilah untuk akta pertama');
+
 /* ---------- laporan ---------- */
 console.log(`Cerita: ${D.sagas.length} saga · ${D.chapters.length} bab · ${D.endings.length} ending · ${RUNS} simulasi acak per saga`);
 summary.forEach((s) => console.log(`  ${s}`));

@@ -57,7 +57,7 @@ narrator [!endah_berbalik]: Penembak itu membidikmu. Peluru pertama memecahkan g
 > Kamu berlari menaiki tangga balkon. Penembak itu berbalik. Hal terakhir yang kamu dengar adalah suara seseorang memanggil namamu, seperti di hari pertamamu di Waringin.
 ! Pejabat yang bukan petugas pengamanan tidak semestinya mengejar pelaku bersenjata. Keputusan itu membahayakan diri dan orang lain.
 
-=== 7402 | Ketua Dewan
+=== 7402 | Penundaan Dua Jam
 @place Gedung Konvensi · Ruang Tunggu Pimpinan
 @time Tahun 20 · Bulan ke-1 · 13.00
 @bg foreign
@@ -174,7 +174,7 @@ narrator: Di ponselmu, dua pesan. Dari Ketua DPR: "Ada usulan memberi Jaksa Agun
 Kamu memilih gurumu di atas sumpahmu. Konvensi disahkan dengan suara Indonesia, dan LUMEN mulai menilai negerimu.
 epi penenun: Kita menyelesaikan apa yang kita mulai di ruangan itu, {nama}. Mengapa rasanya tidak seperti kemenangan?
 epi narrator: Lima tahun kemudian, LUMEN menilai Jaksa Agung Indonesia "merah" karena hubungan dekat dengan anggota Dewan. Kamu ditangguhkan dalam tiga puluh hari, tanpa sidang. Persis seperti Pasal 9.
-epi ayu [?b_korban_sumarni]: Ibu saya tidak pernah mendapat sidang. Ternyata Bapak juga tidak.
+epi maya: Saya menulis keberatan malam itu, Pak. Bapak tidak pernah membalasnya. Sekarang tidak ada lagi tempat untuk mengirim keberatan.
 
 @@ENDING algoritma_berkuasa | Algoritma yang Berkuasa | early
 Kamu membuka perkara karena perintah mesin. Presiden mundur, Konvensi disahkan, dan hukum di negerimu kini dimulai dari angka.

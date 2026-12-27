@@ -11,7 +11,7 @@ ashdown | Victoria Ashdown | VA | Kuasa hukum Halcyon Meridian Group | Kuasa Huk
 rendra | Rendra Wiguna | RW | Perwira Laut · Komandan Patroli Keamanan Laut | Komandan Patroli | #9fb3a6 | short police mustache | Dua puluh tahun di laut membuatnya curiga pada kapal yang terlalu bersih.
 @@END
 
-@@SAGA 6 | Kanopi | Global | Lintas negara. Arbitrase miliaran dolar, kabel di dasar laut, dua negara yang tampak bermusuhan, dan sebuah dewan bayangan dengan tujuh kursi. Di kanopi, lawanmu tidak punya alamat, dan hukummu berhenti di garis pantai.
+@@SAGA 6 | Kanopi | Global | Lintas negara. Di kanopi, lawanmu tidak punya alamat, dan hukummu berhenti di garis pantai.
 @start 6101
 @stats I=78 L=82 T=70
 @flags b_akta_berkah b_merpati_jejak wibisono_disidik bagas_pulih b_email_kael b_saham_snp b_bw_baskara b_tunas_jaringan kael_dpo baskara_dicatat b_server_kilat b_usb_endah usb_sah b_jalan_merdeka b_peta_tunas galang_bersaksi pemuda_bebas endah_dipercaya b_pola_baskara dimas_jc alya_aman b_meridian_trust b_pasir_kuarsa wiratama_disidik menteri_tersangka b_johan_pesan johan_kpk taat_pemeriksaan b_kirana_merpati pertemuan_dicatat b_merpati_sebelas b_jm_aliran jm_diblokir b_proyek_cermin citra_dilindungi b_server_cadangan b_arsip_merah data_disegel b_draf_medis sinta_dilindungi b_infus_diganti b_perintah_lukas b_kanopi_nota kirana_saksi opini_jujur presiden_tahu b_pilot_tiga b_brenner_paspor brenner_png mk_bukti_kuat hartono_adil bupati_tersangka snp_dituntut b_hgu_kemuning hgu_diperiksa darmi_dimaafkan pilkada_bersih aldo_saksi b_pkdd_kemuning pkdd_dilaporkan serah_terima_rapi rentut_objektif b_corvin_custody b_garda_corvin corvin_dicatat kalapas_disidik kripto_dibekukan dodi_selamat kobra_dilindungi b_utusan_kejaksaan utusan_dilaporkan b_kunci_kanopi rennard_diperiksa b_rekening_diam abk_diselamatkan b_kapal_sama b_sandi_aswas b_lelang_atur b_jaminan_tunas b_pelat_lintang yusran_diproses kapal_nelayan surat_kapal b_jam_galang
@@ -160,7 +160,7 @@ narrator: Edmund Kael. Nama itu sudah dua belas tahun di daftar pencarian. Sejak
 @place Gedung Bundar · Ruang Tim Arbitrase
 @time Tahun 16 · Bulan ke-6
 @bg agung
-@focus Hasil arbitrase dan petunjuk menuju ancaman yang lebih nyata.
+@focus Menerima putusan arbitrase dan menggerakkan banyak lembaga dalam satu malam.
 @note Majelis arbitrase menjatuhkan putusan. Di hari yang sama, Badan Siber melaporkan anomali di jaringan komunikasi pemerintah.
 narrator [?klaim_ditolak]: Putusan majelis: gugatan Halcyon ditolak seluruhnya. Investasi yang diperoleh lewat suap tidak dilindungi perjanjian. Ruang tim meledak dalam tepuk tangan. Kamu tidak ikut bertepuk tangan. Kamu memikirkan Arus Selatan.
 narrator [!klaim_ditolak]: Putusan majelis: Indonesia harus membayar sebagian ganti rugi, jauh lebih kecil dari tuntutan, karena sebagian suap tidak terbukti di forum arbitrase. Menteri Keuangan menghela napas panjang.
@@ -175,7 +175,7 @@ narrator [?bagas_pulih]: Bagas sudah di ruang tunggu sebelum telepon itu selesai
 ! Ancaman siber yang melibatkan tindak pidana membutuhkan koordinasi penegak hukum sejak awal, bukan hanya penanganan teknis.
 
 // ---------------------------------------------------------------------
-@@ACT 26 | Kabel di Dasar Laut | Perwira intelijen dengan dua zona waktu di pergelangan tangannya | Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung
+@@ACT 26 | Selat Damar | Laut yang tenang, dan kapal yang lambungnya terlalu bersih | Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung
 @summary Sebuah kapal riset berbendera Arvena menyadap kabel bawah laut di perairan Indonesia. Di anjungannya, buron yang kamu kejar sejak Tanjung Sela.
 @jenjang ja
 // ---------------------------------------------------------------------
@@ -217,7 +217,7 @@ narrator: Petugas di kapal patroli menyerahkan hasil pemeriksaan daftar kapal in
 @place Kapal Riset Aster Grey · Anjungan
 @time Tahun 16 · Bulan ke-6 · 06.10
 @bg sea
-@focus Pemeriksaan kapal, penyitaan perangkat, dan buron yang muncul kembali.
+@focus Pemeriksaan kapal, penyitaan perangkat, dan kewenangan jaksa di atas kapal berbendera asing.
 @note Tim pemeriksa naik ke kapal riset. Di anjungan, seorang lelaki berambut pirang memutar jam tangan dua zona waktunya, seolah menunggumu.
 narrator: Edmund Kael berdiri di anjungan dengan kemeja linen dan jam tangan yang sama. Dua belas tahun buron, dan kerahnya masih disetrika.
 kael: Jaksa dari Tanjung Sela. Kini Jaksa Agung. Saya sudah membaca semua berkas Anda. Anda tahu, yang paling saya sukai adalah berita acara di menara pendingin. Rapi sekali.
@@ -296,7 +296,7 @@ narrator: Kapal patroli gratis dari Sorin, negara yang membeli bijih nikel selun
 @place Badan Siber · Laboratorium Analisis
 @time Tahun 16 · Bulan ke-9
 @bg server
-@focus Analisis bukti siber dan pola yang menghubungkan pihak-pihak yang tampak berseberangan.
+@focus Analisis bukti siber: menelusuri tujuan pengiriman data tanpa menyimpulkan terlalu cepat.
 @note Analisis perangkat penyadap selesai. Lalu lintas data yang disalin dikirim ke dua tujuan, dan keduanya dibayar oleh pihak yang sama.
 narrator: Peta dunia di layar besar. Dua garis keluar dari titik kecil di Selat Damar. Satu ke stasiun bumi di Arvena. Satu ke satelit milik perusahaan negara Sorin.
 narrator [?bagas_pulih]: Bagas menunjuk sesuatu di layar. "Ini lucunya, Pak. Biaya sewa satelit Sorin dan biaya sewa stasiun bumi Arvena dibayar dari rekening yang sama. Corvin Futures Foundation. Saint Corvin."

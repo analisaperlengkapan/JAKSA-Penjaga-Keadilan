@@ -10,7 +10,7 @@ utami | Utami Rahayu | UR | Menteri Sekretaris Negara | Mensesneg | #b7a6b8 | hi
 @@END
 
 // ---------------------------------------------------------------------
-@@ACT 31 | Istana Kaca | Skor yang setengah benar dan saudara yang terlalu dekat | Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung
+@@ACT 31 | Istana Kaca | Satu angka merah, dan perintah yang tidak kamu umumkan | Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung
 @summary LUMEN menilai Presiden merah. Sebagian tuduhannya ternyata benar, dan kebenaran itu sengaja ditanam bertahun-tahun lalu, mulai dari sebuah kabupaten di punggung bukit.
 @jenjang ja
 // ---------------------------------------------------------------------
@@ -247,7 +247,7 @@ nadia: Pertanyaan saya sederhana, Pak Jaksa Agung. Kenapa kami harus percaya kej
 @place Masjid Kecil · Belakang Gedung Konvensi
 @time Tahun 20 · Bulan ke-1 · 23.00
 @bg night
-@focus Pelaku yang berbalik: kebenaran sebagai kunci, perlindungan, dan pertanggungjawaban yang tetap berjalan.
+@focus Kebenaran sebagai kunci kerja sama, perlindungan saksi, dan pertanggungjawaban yang tetap berjalan.
 @note Malam sebelum pemungutan suara, Endah memintamu bertemu di sebuah masjid kecil di belakang gedung Konvensi. Kamu membawa berkas Sumarni.
 narrator: Masjid kecil itu sepi, hanya seorang marbot yang menyapu teras. Endah duduk di serambi dengan mukena abu-abu, agenda kecilnya di pangkuan. Dulu ia yang mengajarimu duduk tegak di depan hakim. Malam ini punggungnya sendiri yang membungkuk.
 penenun [?istana_kaca]: Aku melihat konferensi persmu. Kamu memeriksa Presidenmu sendiri sepuluh hari sebelum pemungutan suara. Varga bersumpah tidak ada jaksa di dunia yang berani melakukannya. Aku juga dulu percaya itu.
