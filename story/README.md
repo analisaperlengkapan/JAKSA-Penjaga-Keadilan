@@ -269,4 +269,8 @@ terbaik, terburuk, acak, campuran, bertahan, dan integritas rendah. Pemeriksaan
 gagal bila ada jalan buntu, data basi, ending cepat yang tidak tercapai,
 teka-teki yang jawabannya tidak cocok dengan tabelnya, atau jawaban terbaik yang
 terlalu sering paling panjang atau paling pendek (batas 60%).
+Pemeriksaan juga gagal bila naskah memakai "jaksa muda" dengan huruf kecil
+(rancu dengan pangkat Jaksa Muda, III/d; tulis "jaksa baru"), atau bila
+perkenalan tokoh berulang. Papan nama sudah menampilkan nama dan jabatan, jadi
+keterangan tokoh di `@@CAST` dan kalimat pertamanya harus menambah hal baru.
 Bab atau ending saga/final yang tidak tercapai dilaporkan sebagai peringatan.

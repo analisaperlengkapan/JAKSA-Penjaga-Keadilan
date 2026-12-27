@@ -2,6 +2,34 @@
 
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/).
 
+## [12.4.0] - 2026-12-27
+
+Naskah ketujuh saga dibaca ulang dan dirapikan. Pilihan, poin, dan simpanan
+tidak berubah.
+
+### Cerita
+
+- **"Jaksa muda" tidak lagi dipakai untuk usia**. Istilah itu kini hanya berarti
+  pangkat Jaksa Muda (III/d); di tempat lain diganti "jaksa baru" atau kata yang
+  lebih tepat, termasuk di layar judul dan mode klasik.
+- **Perkenalan tokoh tidak lagi ganda**. Papan nama menampilkan nama dan jabatan,
+  keterangan miring memberi satu ciri khas, dan percakapan langsung masuk ke
+  persoalan. Keterangan semua tokoh ditulis ulang.
+- **Kata-kata dipertajam**: perumpamaan klise dan frasa yang berulang dikurangi,
+  dan pertanyaan umum seperti "Apa yang kamu lakukan?" kini menyebut apa yang
+  dipertaruhkan.
+- **Sambungan baru**: Citra, pelapor Kilat Data di Saga V, ternyata anak
+  Bu Ratih yang biaya operasinya lenyap di Arisan Berkah pada Saga I.
+- Kesalahan alur diperbaiki, antara lain pejabat yang menolak undangan Bupati di
+  Akta 9 (kini Kasi Pidum, karena Kasi Intelijen adalah Reza) dan ucapan yang
+  saling bertentangan di Istana (Akta 31).
+
+### Teknis
+
+- `scripts/check-story.mjs` menolak "jaksa muda" yang bukan pangkat dan
+  perkenalan tokoh yang mengulang nama atau jabatannya.
+- Versi menjadi **12.4.0** (`versionCode 59`).
+
 ## [12.3.0] - 2026-12-25
 
 Seragam, tanda pangkat, dan atribut di semua gambar disesuaikan dengan peraturan

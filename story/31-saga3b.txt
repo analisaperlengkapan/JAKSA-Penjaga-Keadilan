@@ -4,8 +4,8 @@
 // =====================================================================
 
 @@CAST
-fikri | Fikri Ramadhan | FR | Mahasiswa · Koordinator Aksi Lembah Hijau | Mahasiswa · Tersangka | #9fc0d8 | short | Fikri, mahasiswa teknik yang memimpin aksi menuntut keadilan bagi pengungsi Lembah Hijau. Kini dituduh meledakkan bom.
-galang | Galang Prakoso | GP | "Si Jam" · Mantan juru ledak kontraktor tambang | Pelaku Bom | #85796a | short beard | Galang "Si Jam", mantan juru ledak tambang. Selalu memakai dua jam tangan dan tidak pernah terlambat satu detik pun.
+fikri | Fikri Ramadhan | FR | Mahasiswa · Koordinator Aksi Lembah Hijau | Mahasiswa · Tersangka | #9fc0d8 | short | Suaranya di atas mobil komando jauh lebih besar daripada tubuhnya.
+galang | Galang Prakoso | GP | "Si Jam" · Mantan juru ledak kontraktor tambang | Pelaku Bom | #85796a | short beard | Orang yang membayarnya tidak pernah tahu nama aslinya.
 @@END
 
 // ---------------------------------------------------------------------
@@ -33,7 +33,7 @@ galang | Galang Prakoso | GP | "Si Jam" · Mantan juru ledak kontraktor tambang 
 @bg hq
 @focus Kesaksian pejabat dalam perkara besar dan kesinambungan kepemimpinan.
 @note Endah berencana memberikan keterangan di Kejaksaan Agung tentang Gubernur Surya Atmaja dan Jaringan Tunas. Kamu baru dua hari kembali ke Bandar Karya, kali ini sebagai Wakil Kepala Kejaksaan Tinggi Nusa Karya.
-narrator: Lampu ruang Kajati sudah setengah dimatikan. Endah berdiri di depan jendela, melihat kota yang lampunya berkedip seperti papan sirkuit raksasa.
+narrator: Lampu ruang Kajati sudah setengah dimatikan. Endah berdiri di depan jendela, membelakangi kota yang tidak pernah benar-benar gelap.
 endah: Wakajati. Selamat pulang. Kulitmu lebih gelap, dan matamu lebih curiga. Bagus. Saya memintamu kembali justru karena itu.
 endah: Lusa saya terbang ke ibu kota. Saya akan memberi keterangan di Gedung Bundar tentang Gubernur, Bank Karya, Lembah Hijau, dan semua benang yang bermuara ke Jaringan Tunas. Saya punya bukti yang tidak ada di berkas mana pun.
 narrator: Ia meletakkan kunci kecil di telapak tanganmu. Kunci kotak deposit, dengan nomor yang diukir tangan.
@@ -87,7 +87,7 @@ narrator: Endah keluar tanpa menoleh. Di ambang pintu ia berhenti sebentar, sepe
 @bg crisis
 @focus Kepemimpinan dalam krisis: pengamanan lembaga, saksi, dan bukti, tanpa menyimpulkan terlalu cepat.
 @note Mobil dinas Kajati meledak di Simpang Lima dalam perjalanan ke bandara. Endah Larasati dinyatakan meninggal bersama sopirnya. Sebagai Wakajati, kamu menjadi Pelaksana Tugas Kepala Kejati.
-narrator: Ledakan itu terdengar sampai lantai tujuh rumah dinasmu. Kaca jendela bergetar. Dua menit kemudian, ponselmu tidak berhenti berbunyi.
+narrator: Ledakan itu terdengar sampai ke rumah dinasmu. Kaca jendela bergetar. Dua menit kemudian, ponselmu tidak berhenti berbunyi.
 narrator: Simpang Lima berasap. Bangkai mobil dinas hitam terbalik di depan patung pahlawan, apinya sudah padam tetapi panasnya masih terasa dari balik garis polisi. Bau besi terbakar dan sesuatu yang tidak ingin kamu namai.
 maya: Pak... Bu Kajati dan sopirnya. Tim gegana sudah di lokasi. Rutenya sudah diubah, Pak. Rute yang baru hanya diketahui segelintir orang.
 sari: (menangis) Saya mau ke sana. Saya mau lihat sendiri.
@@ -131,7 +131,7 @@ narrator: Tanjung Sela. Sungai merah. Smelter. Benang yang kamu tinggalkan tiga 
 > Sari mengangguk, menghapus air mata dengan punggung tangan, lalu mengambil buku catatannya. "Saya akan mencatat semuanya, Pak. Seperti biasa."
 ! Pendampingan proses identifikasi oleh perwakilan instansi membantu keluarga dan menjaga ketelitian administrasi.
 * [5] Jangan. Sari terlalu dekat dengan Bu Endah, dan luka seperti itu tidak perlu ia lihat. Biarkan tim DVI bekerja.
-> Sari tidak membantah. Ia hanya duduk di meja barang bukti sepanjang hari, menatap foto Endah di dinding.
+> Sari tidak membantah. Sepanjang hari ia duduk di meja barang bukti, menghadap foto Endah, dan tidak menyegel apa pun.
 ! Pertimbangan psikologis wajar, tetapi orang yang mengenal korban kadang menyadari detail yang terlewat.
 
 === 3351 | Identifikasi
@@ -150,12 +150,12 @@ sari: Dok, cincinnya mana? Bu Endah tidak pernah melepas cincin kawinnya. Dua pu
 forensik: Tidak ada cincin di daftar barang korban. Bisa terlempar saat ledakan.
 narrator: Sari menelepon praktik dokter gigi Endah. Resepsionis menjawab: dokter giginya pindah ke luar negeri sebulan lalu. Rekam medis dikirim lewat surel oleh "asisten" yang namanya tidak dikenal resepsionis.
 forensik: Data gigi sah sebagai data primer, Pak. Tapi saya tidak suka kebetulan. Saya akan mencatat keberatan ini.
-? Apa yang kamu lakukan?
+? Rekam medis dari pengirim tanpa wajah, dan keluarga yang menunggu pemakaman. Apa yang kamu putuskan?
 * [10 i+2 +b_dvi_ragu +dvi_dicatat] Minta pembanding DNA dari kerabat Endah, dan catat kejanggalannya tanpa mengumumkannya.
 > Sampel DNA dikirim ke laboratorium pusat. Hasilnya akan memakan waktu berminggu-minggu. Sari menyimpan salinan berkas identifikasi di brankasnya sendiri.
 ! Identifikasi korban dapat dikonfirmasi dengan beberapa metode. Kejanggalan dicatat resmi agar dapat ditelusuri tanpa menimbulkan spekulasi publik.
 * [4] Terima hasilnya. Data gigi sudah sah secara ilmiah, dan keluarganya tidak perlu ditambah beban dengan keraguan.
-> Kamu menandatangani berita acara penerimaan jenazah. Sari menatapmu lama, lalu mengangguk tanpa kata.
+> Kamu menandatangani berita acara penerimaan jenazah. Sari menunggu kamu berubah pikiran. Lalu ia menutup buku catatannya.
 ! Prosedur yang sah memang cukup secara hukum, tetapi kejanggalan yang nyata layak dicatat dan ditelusuri.
 
 === 3303 | Kotak Nomor 1147
@@ -166,7 +166,7 @@ forensik: Data gigi sah sebagai data primer, Pak. Tapi saya tidak suka kebetulan
 @jenjang plt_kajati
 @focus Bukti yang ditemukan pejabat sendiri: penyerahan kepada penyidik, autentikasi, dan rantai penguasaan.
 @note Kotak deposit Endah berisi USB buku besar Jaringan Tunas dan sepucuk surat untukmu. Bukti itu hanya bernilai bila diperoleh dan ditangani sesuai prosedur.
-narrator: Ruang kotak deposit berbau logam dan sunyi seperti makam. Kotak nomor 1147 berisi tiga benda: USB berbungkus plastik, agenda kecil lama Endah, dan amplop bertuliskan namamu dengan tulisan tangannya.
+narrator: Ruang kotak deposit berbau logam, dan pintunya menutup tanpa bunyi. Kotak nomor 1147 berisi tiga benda: USB berbungkus plastik, agenda kecil lama Endah, dan amplop bertuliskan namamu dengan tulisan tangannya.
 endah: (surat) "Kalau kamu membaca ini, saya sudah tidak bisa bersaksi. USB ini berisi buku besar Tunas yang saya kumpulkan tiga tahun. Jangan cari siapa yang membunuh saya. Cari siapa yang diuntungkan. Dan jangan pernah percaya sesuatu sudah selesai hanya karena semua orang mengatakannya."
 narrator: Agenda lama itu berisi satu halaman yang belum pernah kamu lihat. Tujuh lingkaran tersusun seperti kursi di meja bundar. Satu lingkaran diberi tanda tanya. Di bawahnya: "Kanopi. Tujuh kursi. Penenun?"
 ? Bagaimana USB itu diperlakukan?
@@ -189,7 +189,7 @@ narrator: Agenda lama itu berisi satu halaman yang belum pernah kamu lihat. Tuju
 @focus Meneliti berkas yang dibuat di bawah tekanan: pengakuan, penggeledahan, dan bukti yang ditanam.
 @note Berkas tiga mahasiswa dikirim penyidik dengan tekanan dari banyak pihak agar segera dinyatakan lengkap. Bukti utama: pengakuan dan tas bahan peledak di kamar kos Fikri.
 @puzzle Kapan tas itu masuk ke kamar Fikri?
-narrator: Berkas itu tebal dan rapi. Terlalu rapi untuk perkara yang dikerjakan dalam tiga minggu. Pengakuan Fikri ditandatangani pukul 03.40 pagi, setelah pemeriksaan sembilan belas jam.
+narrator: Berkas tiga mahasiswa itu tebalnya sejengkal dan selesai dalam tiga minggu. Berkas dua karung cabai Bu Mirah saja butuh waktu lebih lama. Pengakuan Fikri ditandatangani pukul 03.40 pagi, setelah pemeriksaan sembilan belas jam.
 fikri: (dalam rekaman pemeriksaan) Saya demo soal tenda, Pak. Kenapa saya yang meledakkan orang yang menuntut koruptor tenda?
 narrator: Penasihat hukum Fikri menyerahkan salinan rekaman CCTV warung di seberang kos. Penggeledahan dimulai pukul 10.05. Pukul 10.22, seorang lelaki berjaket hitam, bukan anggota tim yang tercantum di surat perintah, masuk membawa tas olahraga biru. Tas yang sama dengan foto barang bukti.
 narrator: Telepon dari ibu kota: "Publik butuh kepastian, Pak Plt. Kami harap berkas ini segera P-21."
@@ -201,7 +201,7 @@ narrator: Telepon dari ibu kota: "Publik butuh kepastian, Pak Plt. Kami harap be
 > Berkas kembali ke penyidik. Prosesnya lebih lama, tetapi akhirnya ketiga mahasiswa dilepaskan. Lelaki berjaket hitam tidak pernah diperiksa.
 ! Petunjuk yang terlalu umum memperlambat penyidikan. Petunjuk yang spesifik membantu penyidik mengungkap kebenaran.
 * [0 i-15 END:kambing_hitam] Nyatakan lengkap. Ada tiga pengakuan, tekanan terlalu besar, dan pengadilan bisa menilai sendiri keabsahannya.
-> Tiga mahasiswa dilimpahkan ke pengadilan. Pembunuh Endah tidak pernah dicari. Di suatu tempat, seseorang menyetel jam tangannya dan tersenyum.
+> Tiga mahasiswa dilimpahkan ke pengadilan. Pembunuh Endah tidak pernah dicari. Di suatu tempat, seseorang yang memakai dua jam tangan melihat keduanya, lalu tidur nyenyak.
 ! Penuntut umum adalah penyaring terakhir sebelum pengadilan. Melimpahkan perkara yang ia sendiri ragukan karena tekanan adalah pelanggaran berat terhadap keadilan.
 
 === 3305 | Dua Jam Tangan
@@ -273,9 +273,10 @@ narrator: Ia mendorong kertas lusuh ke arahmu. Dua nama, dua jadwal. "E. Larasat
 @note Data PPATK, server Kilat Data, dan USB Endah digabungkan. Jaringan Tunas terdiri atas 214 entitas di empat provinsi yang mengalirkan dana ke kampanye Gubernur, anak usaha Wiratama, dan rekening berkode JM.
 narrator: Ruang rapat lantai tujuh kini disebut staf "ruang perang". Satu dinding penuh peta: 214 titik kecil terhubung benang merah, menyatu ke tiga simpul besar seperti akar yang naik menjadi batang.
 ratna: Simpul pertama: rekening kampanye Gubernur Surya Atmaja. Simpul kedua: lima anak usaha Wiratama Group. Simpul ketiga: rekening atas nama yayasan pendidikan di ibu kota, iuran bulanan, kode JM.
-narrator: Yayasan pendidikan di ibu kota. Kamu membuka catatan lamamu dari Waringin. Kurir surat merpati dibayar oleh Yayasan Adiwangsa Cendekia, ibu kota.
-maya: Rekening JM atas nama Yayasan Adiwangsa Cendekia, Pak.
-narrator: Yayasan yang sama yang membayar ongkos kirim surat-surat merpati. Uang Tunas mengalir ke tangan yang sama yang menulis peringatan untukmu.
+maya: Namanya Yayasan Adiwangsa Cendekia, Pak. Di atas kertas, kegiatannya beasiswa.
+narrator [?b_merpati_jejak]: Kamu pernah membaca nama itu di layar sebuah agen ekspedisi di Waringin. Yayasan Adiwangsa Cendekia, pembayar ongkos kirim surat-surat merpati.
+narrator [!b_merpati_jejak]: Di lampirannya ada satu pengeluaran kecil yang berulang setiap bulan selama bertahun-tahun: ongkos kurir berlangganan, ke puluhan kantor kejaksaan dan kepolisian. Kamu teringat amplop-amplop cokelat bercap merpati.
+narrator: Uang Tunas ternyata mengalir ke tangan yang sama dengan tangan yang menulis peringatan untukmu.
 ? Bagaimana kamu mengarahkan penanganan perkara sebesar ini?
 * [10 i+2 l+3 +b_peta_tunas +tunas_terkoordinasi] Minta supervisi JAM Pidsus, tetapkan tersangka bertahap dari bukti terkuat, dan sisihkan "JM" ke penyelidikan terbatas.
 > Supervisi dari Gedung Bundar datang dalam bentuk satu tim kecil. Ketuanya kamu kenal: Dimas Anggara, kini Kepala Subdirektorat di Direktorat Penyidikan. Ia memelukmu terlalu lama di lobi.
@@ -294,7 +295,7 @@ narrator: Yayasan yang sama yang membayar ongkos kirim surat-surat merpati. Uang
 @focus Penangkapan buronan di properti pejabat: surat perintah, koordinasi, dan keselamatan.
 @note Wibisono, yang kabur saat berstatus tahanan kota, terlacak bersembunyi di vila keluarga Gubernur. Vila dijaga petugas keamanan swasta bersenjata.
 @route T>=72 -> 3452
-narrator: Kabut turun di antara pohon pinus seperti tirai basah. Vila keluarga Atmaja berdiri di ujung jalan berbatu, lampu terasnya menyala, empat penjaga berjaket gelap berjalan bolak-balik.
+narrator: Kabut menelan pohon pinus satu per satu. Vila keluarga Atmaja berdiri di ujung jalan berbatu, lampu terasnya menyala, empat penjaga berjaket gelap berjalan bolak-balik.
 maya: Pelacakan ponsel istri Wibisono menunjuk ke sini. Penjaganya dari Garda Sakti. Bersenjata, berizin, tapi tetap bersenjata.
 dimas: (telepon) Saya dengar kalian mau ke Bukit Pinus. Hati-hati. Saya tidak mau kehilangan dua orang dalam setahun.
 narrator: Kamu tidak memberi tahu Dimas soal Bukit Pinus. Kamu hanya memberi tahu tim inti dan Polda.
@@ -316,9 +317,9 @@ narrator: Kamu tidak memberi tahu Dimas soal Bukit Pinus. Kamu hanya memberi tah
 @note Ancaman terhadapmu sudah terlalu tinggi. Ketika tim mendekat, tembakan terdengar dari arah vila. Seseorang sudah menunggu kedatanganmu.
 narrator: Tembakan pertama memecah kaca mobil di depanmu. Tembakan kedua menghantam batang pinus sejengkal dari kepalamu. Ini bukan penjaga yang panik. Ini seseorang yang membidik.
 maya: Pak! Turun! Mereka tahu mobil Bapak yang mana!
-? Apa yang kamu lakukan?
+? Penembak itu mengenali mobilmu, dan lampu vila masih menyala di depan. Ke mana kamu bergerak?
 * [6 l+1 t-10 +selamat_bukit_pinus +wibisono_tertangkap] Berlindung di balik mobil, dan mundur ke pos komando saat ada kesempatan.
-> Tim taktis melumpuhkan penembak dalam sepuluh menit. Ia membawa senapan berteleskop dan foto mobilmu. Wibisono tertangkap di ruang bawah tanah, gemetar.
+> Tim taktis melumpuhkan penembak dalam sepuluh menit. Ia membawa senapan berteleskop dan foto mobilmu. Wibisono tertangkap di ruang bawah tanah, masih memegang cangkir tehnya.
 ! Dalam situasi tembak-menembak, pejabat sipil berlindung dan menyerahkan penanganan kepada tim taktis.
 * [0 t+20 END:bukit_pinus] Lari ke arah vila. Wibisono tidak boleh lolos lagi.
 > Kamu berlari tiga langkah. Langkah keempat tidak pernah ada.
@@ -354,7 +355,7 @@ wibisono: Saya punya rekaman. Gubernur memerintahkan yayasan istrinya dipakai se
 @focus Praperadilan atas penetapan tersangka: minimal dua alat bukti yang sah.
 @note Gubernur Surya Atmaja ditetapkan tersangka dan mengajukan praperadilan. Hakim tunggal menguji apakah penetapan tersangka didasarkan pada minimal dua alat bukti yang sah.
 @puzzle Alat bukti mana yang paling kokoh di hadapan hakim praperadilan?
-narrator: Ruang sidang praperadilan penuh. Pendukung Gubernur memakai kaus putih bertuliskan "Nusa Karya Berdaulat". Hadi Prasetyo duduk di kursi kuasa pemohon. Tentu saja.
+narrator: Ruang sidang praperadilan penuh. Pendukung Gubernur memakai kaus putih bertuliskan "Nusa Karya Berdaulat". Hadi Prasetyo duduk di kursi kuasa pemohon. Kali ini kamu yang tidak terkejut.
 hadi: Yang Mulia, penetapan tersangka klien kami didasarkan pada USB dari kotak deposit almarhumah, rekaman dari buronan, dan keterangan juru ledak. Semuanya bermasalah.
 hadi: Dan saya ingin bertanya kepada termohon: bagaimana USB itu diperoleh? Siapa yang membuka kotaknya? Dengan berita acara apa?
 narrator [?usb_sah]: Kamu tersenyum kecil. Berita acara pembukaan kotak, dengan dua saksi bank dan penyidik, ada di map paling atas.

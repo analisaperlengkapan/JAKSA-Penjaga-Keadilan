@@ -4,11 +4,11 @@
 // =====================================================================
 
 @@CAST
-ratri | Ratri Handayani | RH | Menteri Keuangan | Menteri Keuangan | #c3b7a3 | hijab glasses | Ratri Handayani, Menteri Keuangan. Ia membaca neraca negara seperti dokter membaca hasil rontgen.
-boni | Bonifasius Siregar | BS | Menteri Luar Negeri | Menteri Luar Negeri | #a9b9c6 | suit grey glasses | Bonifasius Siregar, Menteri Luar Negeri. Diplomat karier yang berkata "menarik" ketika maksudnya "berbahaya".
-wexley | Adrian Wexley | AW | Guru besar hukum investasi · arbiter yang ditunjuk Halcyon | Arbiter | #d2c8bb | suit grey pale | Profesor Adrian Wexley, arbiter yang ditunjuk Halcyon Meridian. Bukunya tentang etika arbitrase dipakai di banyak kampus.
-ashdown | Victoria Ashdown | VA | Kuasa hukum Halcyon Meridian Group | Kuasa Hukum Halcyon | #cdbfd6 | long pale suit | Victoria Ashdown, kuasa hukum Halcyon Meridian. Ia tidak pernah meninggikan suara; ia meninggikan angka.
-rendra | Rendra Wiguna | RW | Perwira Laut · Komandan Patroli Keamanan Laut | Komandan Patroli | #9fb3a6 | short police mustache | Rendra Wiguna, komandan patroli laut. Dua puluh tahun di laut membuatnya curiga pada kapal yang terlalu bersih.
+ratri | Ratri Handayani | RH | Menteri Keuangan | Menteri Keuangan | #c3b7a3 | hijab glasses | Tidak pernah meminta maaf atas sebuah angka.
+boni | Bonifasius Siregar | BS | Menteri Luar Negeri | Menteri Luar Negeri | #a9b9c6 | suit grey glasses | Diplomat karier. Berkata "menarik" ketika maksudnya "berbahaya".
+wexley | Adrian Wexley | AW | Guru besar hukum investasi · arbiter yang ditunjuk Halcyon | Arbiter | #d2c8bb | suit grey pale | Tiga puluh tahun ia duduk sebagai penilai. Malam ini ia memilih kursi yang lain.
+ashdown | Victoria Ashdown | VA | Kuasa hukum Halcyon Meridian Group | Kuasa Hukum Halcyon | #cdbfd6 | long pale suit | Tidak pernah meninggikan suara. Ia meninggikan angka.
+rendra | Rendra Wiguna | RW | Perwira Laut · Komandan Patroli Keamanan Laut | Komandan Patroli | #9fb3a6 | short police mustache | Dua puluh tahun di laut membuatnya curiga pada kapal yang terlalu bersih.
 @@END
 
 @@SAGA 6 | Kanopi | Global | Lintas negara. Arbitrase miliaran dolar, kabel di dasar laut, dua negara yang tampak bermusuhan, dan sebuah dewan bayangan dengan tujuh kursi. Di kanopi, lawanmu tidak punya alamat, dan hukummu berhenti di garis pantai.
@@ -51,7 +51,7 @@ narrator: Kamu membaca daftar anak usaha Halcyon. Meridian Resources, pemilik 49
 arifin: Jaksa Agung. Mereka meminta kita menghentikan perkara pidana. Bisakah arbitrase memaksa itu?
 ? Bagaimana kamu menyusun strategi negara?
 * [10 i+2 l+3 +b_halcyon_induk +jpn_dibentuk] Hadapi dengan tim Jaksa Pengacara Negara. Perkara pidana tidak tunduk pada arbitrase, dan investasi hasil suap tidak layak dilindungi.
-> Presiden mengangguk pelan. "Jadi kita tidak membela diri dengan uang. Kita membela diri dengan berkas." Tim dibentuk malam itu: jaksa pengacara negara, ahli hukum internasional, dan dua puluh peti berkas perkara dari Tanjung Sela sampai Gedung Bundar.
+> Presiden mencoret angka di kertasnya. "Jadi kita tidak membela diri dengan uang. Kita membela diri dengan berkas." Tim dibentuk malam itu: jaksa pengacara negara, ahli hukum internasional, dan dua puluh peti berkas perkara dari Tanjung Sela sampai Gedung Bundar.
 ! Kejaksaan melalui Jaksa Pengacara Negara dapat mewakili negara dalam sengketa perdata. Sejumlah majelis arbitrase internasional menolak melindungi investasi yang diperoleh melalui korupsi.
 * [5 +b_halcyon_induk] Serahkan sepenuhnya kepada firma hukum internasional terbaik yang bisa dibayar negara. Ini medan mereka, bukan medan jaksa.
 > Firma itu mahal, cakap, dan tidak tahu apa-apa tentang Tanjung Sela. Mereka meminta salinan berkas perkara pidana, dan baru membacanya tiga bulan kemudian.
@@ -70,7 +70,7 @@ narrator: Profesor Adrian Wexley menulis buku tentang etika arbitrase. Halaman p
 maya: Kami menemukan ini di kardus Kanopi Advisory, Pak. Daftar dewan penasihat sebuah yayasan Saint Corvin bernama Corvin Futures Foundation. Yayasan itu pendana utama Kanopi Advisory. Nama ketiga: A. Wexley.
 narrator [?b_pilot_tiga]: Di presentasi pohon besar yang kamu sita di lantai 41, ada catatan kaki kecil: "Penasihat hukum: CFF Advisory Council." Corvin Futures Foundation.
 maya: Pernyataan pengungkapannya kepada majelis kosong. Ia tidak menyebut yayasan itu sama sekali.
-? Apa langkahmu?
+? Halaman pertama buku Wexley kini berlaku untuk penulisnya. Bagaimana kamu memakai temuan itu?
 * [10 i+2 l+2 +b_wexley_kanopi +arbiter_digugat] Ajukan keberatan resmi terhadap Wexley dalam tenggat aturan arbitrase, dengan bukti hubungan yang tidak pernah ia ungkapkan.
 > Keberatan diajukan dua puluh tiga hari setelah temuan, di dalam batas waktu. Dua minggu kemudian, undangan datang dari Den Haag: Wexley ingin "bertemu secara informal" sebelum sidang keberatan.
 ! Aturan arbitrase memungkinkan pihak mengajukan keberatan terhadap arbiter bila ada keraguan yang beralasan atas ketidakberpihakan atau independensinya, dalam batas waktu tertentu.
@@ -115,7 +115,7 @@ wexley: Satu hal lagi, sebagai permintaan maaf. Halcyon tidak menggugat Anda kar
 @focus Pembelaan berdasarkan korupsi dalam arbitrase investasi dan kekuatan putusan pidana yang dibuat dengan benar.
 @note Sidang pokok perkara di Den Haag. Kuasa hukum Halcyon menyebut perkara-perkara pidana Indonesia sebagai "persekusi politik terhadap investor asing".
 narrator: Ruang sidang berpanel kayu gelap dan berlangit-langit tinggi. Majelis arbiter baru duduk di bawah lukisan-lukisan tua. Victoria Ashdown berdiri tanpa catatan.
-ashdown: Para arbiter yang terhormat. Investor kami menanamkan modal di Indonesia dengan iktikad baik. Lalu datang seorang jaksa muda dari kota kecil, yang kini Jaksa Agung, dan menyita segalanya. Ini bukan penegakan hukum. Ini perampasan.
+ashdown: Para arbiter yang terhormat. Investor kami menanamkan modal di Indonesia dengan iktikad baik. Lalu datang seorang jaksa dari sebuah kota kecil, yang kini duduk sebagai Jaksa Agung, dan menyita segalanya. Ini bukan penegakan hukum. Ini perampasan.
 narrator: Kamu berdiri. Di belakangmu, dua puluh peti berkas. Dari Tanjung Sela: putusan perkara Bupati Hartawan dan suap izin Sela Nikel. Dari Gedung Bundar: putusan perkara Wiratama dan Meridian Trust. Dari Waringin: akta-akta Notaris Wibisono yang menjadi pintu jaringan Tunas.
 ? Bagaimana kamu menyajikan pembelaan negara?
 * [10 i+3 l+2 ?b_halcyon_induk ?bupati_tersangka +b_suap_perisai +klaim_ditolak] Buktikan dari putusan pidana yang berkekuatan hukum tetap bahwa izin dan asetnya diperoleh lewat suap.
@@ -165,8 +165,8 @@ narrator: Edmund Kael. Nama itu sudah dua belas tahun di daftar pencarian. Sejak
 narrator [?klaim_ditolak]: Putusan majelis: gugatan Halcyon ditolak seluruhnya. Investasi yang diperoleh lewat suap tidak dilindungi perjanjian. Ruang tim meledak dalam tepuk tangan. Kamu tidak ikut bertepuk tangan. Kamu memikirkan Arus Selatan.
 narrator [!klaim_ditolak]: Putusan majelis: Indonesia harus membayar sebagian ganti rugi, jauh lebih kecil dari tuntutan, karena sebagian suap tidak terbukti di forum arbitrase. Menteri Keuangan menghela napas panjang.
 narrator: Telepon dari Badan Siber dan Sandi Negara datang pukul empat sore. "Pak Jaksa Agung, lalu lintas data beberapa kementerian disalin di suatu titik di dasar laut. Kami pikir kabel Arus Selatan."
-narrator [?bagas_pulih]: Bagas sudah di ruang tunggu sebelum telepon itu selesai. "Saya yang menemukannya, Pak. Saya pinjam ke Badan Siber untuk proyek ini. Ada yang memasang penyadap di unit percabangan kabel, delapan belas kilometer dari pantai."
-? Bagaimana kamu menanggapinya?
+narrator [?bagas_pulih]: Bagas sudah di ruang tunggu sebelum telepon itu selesai. "Saya sedang diperbantukan ke Badan Siber, Pak. Kami yang menemukannya. Ada yang memasang penyadap di unit percabangan kabel, delapan belas kilometer dari pantai."
+? Penyadapnya masih menempel di kabel, dan pemiliknya mungkin masih di atasnya. Siapa yang kamu gerakkan?
 * [10 i+1 l+2 +b_arus_selatan +siber_terkoordinasi] Bentuk tim gabungan siber, kepolisian, dan keamanan laut, dengan jaksa mendampingi sejak awal.
 > Rapat gabungan malam itu dihadiri dua belas lembaga. Kolonel Laut Rendra Wiguna membuka peta perairan. "Delapan belas kilometer. Masih laut teritorial kita. Kalau ada kapal di atas titik itu, kita berhak memeriksanya."
 ! Penyidikan tindak pidana siber dan keamanan laut melibatkan banyak lembaga. Pendampingan jaksa sejak awal membantu memastikan bukti diperoleh secara sah.
@@ -198,7 +198,7 @@ narrator [?bagas_pulih]: Bagas sudah di ruang tunggu sebelum telepon itu selesai
 @bg sea
 @focus Kedaulatan di laut teritorial, kekebalan kapal pemerintah asing, dan dasar pemeriksaan kapal.
 @note Kapal patroli menemukan kapal riset Aster Grey berbendera Arvena tepat di atas unit percabangan kabel. Kapten kapal menolak diperiksa dan mengklaim kekebalan.
-narrator: Fajar belum pecah. Lampu kapal riset Aster Grey memantul di permukaan air yang hitam dan tenang. Kapal itu putih bersih, tanpa karat, tanpa jaring, terlalu bersih untuk kapal riset.
+narrator: Fajar belum pecah. Lampu kapal riset Aster Grey memantul di permukaan air yang hitam dan tenang. Lambungnya putih bersih, tanpa karat, tanpa jaring, tanpa satu pun goresan dermaga.
 rendra [?abk_diselamatkan]: Terakhir kali kita satu kapal, Pak, kita menemukan sebelas orang di ruang es. Sekarang kapalnya jauh lebih besar, dan lawannya jauh lebih sopan.
 rendra: Mereka bilang kapal pemerintah Arvena, kebal dari pemeriksaan. Tapi kapal pemerintah biasanya tidak menurunkan robot bawah air di atas kabel orang lain jam empat pagi.
 narrator: Petugas di kapal patroli menyerahkan hasil pemeriksaan daftar kapal internasional: Aster Grey terdaftar atas nama perusahaan pelayaran swasta di Saint Corvin, disewa "Lembaga Riset Kelautan Arvena" untuk enam bulan.
@@ -219,7 +219,7 @@ narrator: Petugas di kapal patroli menyerahkan hasil pemeriksaan daftar kapal in
 @bg sea
 @focus Pemeriksaan kapal, penyitaan perangkat, dan buron yang muncul kembali.
 @note Tim pemeriksa naik ke kapal riset. Di anjungan, seorang lelaki berambut pirang memutar jam tangan dua zona waktunya, seolah menunggumu.
-narrator: Edmund Kael berdiri di anjungan dengan kemeja linen dan jam tangan yang sama. Dua belas tahun lebih tua, tetapi senyumnya tidak menua sedikit pun.
+narrator: Edmund Kael berdiri di anjungan dengan kemeja linen dan jam tangan yang sama. Dua belas tahun buron, dan kerahnya masih disetrika.
 kael: Jaksa dari Tanjung Sela. Kini Jaksa Agung. Saya sudah membaca semua berkas Anda. Anda tahu, yang paling saya sukai adalah berita acara di menara pendingin. Rapi sekali.
 narrator: Di layar anjungan, peta dasar laut. Sebuah titik merah berkedip di atas kabel Arus Selatan. Seorang awak buru-buru menekan tombol di konsol.
 narrator [?kael_dpo]: Nama Edmund Kael masih ada di daftar pencarian orang, sejak dua belas tahun lalu. Tersangka penganjuran pembunuhan Fajar Nugroho.
@@ -302,7 +302,7 @@ narrator: Peta dunia di layar besar. Dua garis keluar dari titik kecil di Selat 
 narrator [?bagas_pulih]: Bagas menunjuk sesuatu di layar. "Ini lucunya, Pak. Biaya sewa satelit Sorin dan biaya sewa stasiun bumi Arvena dibayar dari rekening yang sama. Corvin Futures Foundation. Saint Corvin."
 narrator [!bagas_pulih]: Analis Badan Siber menunjuk sesuatu di layar. "Biaya sewa satelit Sorin dan stasiun bumi Arvena dibayar dari rekening yang sama, Pak. Corvin Futures Foundation."
 narrator: Corvin Futures Foundation. Yayasan tempat Wexley duduk di dewan penasihat. Pendana Kanopi Advisory. Pengelola tujuh dana perwalian.
-? Apa langkahmu berikutnya?
+? Dua musuh, satu dompet. Kepada siapa kamu membuka temuan ini?
 * [10 i+2 l+2 +b_dua_tujuan] Laporkan lengkap kepada Presiden, dan minta Saint Corvin membuka siapa pemilik manfaat Corvin Futures.
 > Presiden membaca analisismu dua kali. "Dua negara yang saling mengancam, dibayar dari dompet yang sama. Seperti dua boneka di tangan yang sama." Lalu ia menulis satu kata di buku catatannya: "Siapa?"
 ! Analisis yang menghubungkan pola keuangan lintas negara menjadi dasar permintaan kerja sama hukum internasional.

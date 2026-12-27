@@ -4,8 +4,8 @@
 // =====================================================================
 
 @@CAST
-penenun | Endah Larasati | EL | Penenun · Kursi Asia Tenggara Dewan Kanopi | Penenun | #d1a85e | hijab glasses grey | Endah Larasati. Guru pertamamu. Dimakamkan hampir sepuluh tahun lalu. Masih menulis sesuatu di agenda kecil.
-ayu | Ayu Rahmawati | AR | Mahasiswi keperawatan · putri almarhumah Sumarni | Putri Sumarni | #b8c9b0 | hijab | Ayu Rahmawati, dua puluh satu tahun. Ibunya tewas dalam bom mobil yang tercatat menewaskan orang lain.
+penenun | Endah Larasati | EL | Penenun · Kursi Asia Tenggara Dewan Kanopi | Penenun | #d1a85e | hijab glasses grey | Guru pertamamu. Dimakamkan hampir sepuluh tahun lalu.
+ayu | Ayu Rahmawati | AR | Mahasiswi keperawatan · putri almarhumah Sumarni | Putri Sumarni | #b8c9b0 | hijab | Selama delapan tahun ia marah kepada orang yang salah.
 @@END
 
 @@SAGA 7 | Benih | Puncak | Konvensi dunia di Jakarta. Guru yang gugur ternyata hidup dan menenun jaringan di atas negara-negara. Seratus delapan puluh negara hendak menanam benih tatanan baru: dunia tanpa korupsi, dan tanpa kedaulatan untuk mengoreksi.
@@ -39,7 +39,7 @@ ayu | Ayu Rahmawati | AR | Mahasiswi keperawatan · putri almarhumah Sumarni | P
 @focus Ekshumasi sesuai hukum: izin, keluarga, dan pemeriksaan forensik.
 @note Rekaman suara Penenun dan keraguan identifikasi korban sembilan tahun lalu cukup untuk membuka kembali penyidikan. Kamu meminta ekshumasi makam Endah Larasati.
 narrator: Kabut pagi menggantung rendah di pemakaman Bandar Karya. Nisan itu masih bersih, dengan tulisan yang dulu kamu pilih sendiri: "Endah Larasati. Penjaga Keadilan."
-narrator: Dokter Yohanes Tambunan, kini kepala laboratorium forensik nasional, berdiri di samping liang dengan sarung tangan. Rambutnya sudah putih semua. Di belakangnya, adik perempuan Endah memegang surat persetujuan keluarga dengan tangan gemetar.
+narrator: Dokter Yohanes Tambunan, kini kepala laboratorium forensik nasional, berdiri di samping liang dengan sarung tangan. Rambutnya sudah putih semua. Di belakangnya, adik perempuan Endah memegang surat persetujuan keluarga yang sudut-sudutnya sudah kusut.
 forensik: Sembilan tahun lalu saya menulis "identifikasi belum meyakinkan" di laporan saya. Seseorang mengubahnya menjadi "teridentifikasi" sebelum dikirim. Saya sudah lama menunggu ada yang membuka ini.
 ? Bagaimana ekshumasi dilaksanakan?
 * [10 i+2 l+2 +b_dna_berbeda +ekshumasi_sah] Dengan persetujuan keluarga, dipimpin dokter forensik, dan setiap sampelnya dicatat dalam berita acara.
@@ -63,7 +63,7 @@ maya: Ini. Elena Laras. Paspor Saint Corvin. Keluar pukul 09.40, hampir empat ja
 narrator: Foto itu buram, tanpa kerudung, rambut dipotong pendek, tanpa kacamata. Tetapi caranya menatap kamera, sedikit mengangkat dagu, seperti sedang menilai saksi yang berbohong. Kamu mengenal tatapan itu.
 narrator [?surat_kapal]: "Kapal bisa berganti nama. Orang juga." Satu baris dalam amplop merpati, hampir sepuluh tahun lalu, di dermaga Sagara. Kamu mengira surat itu bicara tentang kapal.
 narrator [?jit_dibentuk]: Tim penyidikan bersama mengirimkan data dari dua negara pilot: Elena Laras tercatat sebagai pelindung Weaver Trust, dan penasihat senior komisi persiapan Otoritas Integritas Global.
-? Apa langkahmu?
+? Nama di paspor itu Elena Laras. Nama yang ingin kamu ucapkan bukan itu. Apa langkahmu?
 * [10 i+2 l+2 +b_paspor_elena +elena_dilacak] Minta data perlintasan Elena Laras lewat jalur resmi, dan masukkan ke berkas bom Simpang Lima yang dibuka kembali.
 > Berkas bom Simpang Lima dibuka kembali dengan nomor baru. Di halaman pertama, kamu menulis kalimat yang tidak pernah kamu bayangkan akan kamu tulis: "Terduga: Endah Larasati, alias Elena Laras."
 ! Penelusuran identitas lintas negara dilakukan melalui kerja sama resmi agar hasilnya dapat dipakai di pengadilan.
@@ -80,14 +80,14 @@ narrator [?jit_dibentuk]: Tim penyidikan bersama mengirimkan data dari dua negar
 narrator: Gedung tua itu berbau debu dan hujan. AC di ruang yang dulu ruanganmu masih bocor, meneteskan air ke ember plastik yang sama. Di ruang Kajari, satu lampu meja menyala.
 narrator: Ia duduk di kursi yang dulu ia duduki dua puluh tahun lalu, dengan kerudung abu-abu dan kacamata baru. Di depannya, agenda kecil, terbuka. Ia sedang menulis sesuatu.
 penenun: Jaksa {nama}. Duduklah. Kamu terlambat empat menit. Dulu kamu selalu datang lima menit lebih awal.
-penenun: Dua puluh enam tahun lalu aku menerima surat merpati dan mengabaikannya. Seorang jaksa muda tewas di jalan tol karena itu. Aku belajar satu hal: lembaga kita tidak bisa membersihkan dirinya sendiri. Selalu ada Jalan Merdeka di atas Jalan Merdeka.
+penenun: Dua puluh enam tahun lalu aku menerima surat merpati dan mengabaikannya. Seorang jaksa yang baru setahun dilantik tewas di jalan tol karena itu. Aku belajar satu hal: lembaga kita tidak bisa membersihkan dirinya sendiri. Selalu ada Jalan Merdeka di atas Jalan Merdeka.
 penenun: Kanopi datang kepadaku ketika aku Kajati. Mereka menawarkan cara membersihkan dari atas. Lalu faksi Jalan Merdeka memutuskan aku harus mati sebelum bersaksi. Kanopi menyelamatkanku. Aku memilih mati di atas kertas.
 narrator [?b_satu_suara]: Selalu abstain, kata Varga di vila itu. Kecuali satu kali, tentang sebuah mobil di bundaran. Kini kamu mengerti suara apa itu: Penenun memberikan suara setuju untuk mobilnya sendiri. Dan ada orang lain di dalamnya.
 penenun: Konvensi akan disahkan di Jakarta. Otoritas Integritas Global, LUMEN, dan akhir dari setiap Darto, Wibisono, Baskara, dan Hartono. Aku butuh suaramu. Presiden mendengarkanmu. Bantu aku menyelesaikan apa yang kita mulai di ruangan ini.
 narrator [?b_weaver_trust]: Kamu ingin menangkapnya. Tetapi Kementerian Luar Negeri sudah mengonfirmasi: anggota komisi persiapan Konvensi memiliki kekebalan berdasarkan perjanjian tuan rumah yang ditandatangani tahun lalu. Termasuk "penasihat senior Elena Laras".
 ? Apa jawabanmu kepada Endah?
 * [10 i+4 l+2 t+5 +guru_ditolak] Tolak. Ia akan dimintai pertanggungjawaban, termasuk atas perempuan di mobilnya. Laporkan pertemuan ini malam ini juga.
-> Endah menutup agendanya pelan. "Kamu tidak bertanya siapa perempuan itu. Kamu langsung menyebutnya korban. Aku mengajarimu dengan baik." Ia berdiri, merapikan kerudung, dan melangkah ke hujan. Di meja, ia meninggalkan satu nama: "Sumarni."
+> Endah menutup agendanya. "Kamu tidak bertanya siapa perempuan itu. Kamu langsung menyebutnya korban. Aku mengajarimu dengan baik." Ia berdiri, merapikan kerudung, dan melangkah ke hujan. Di meja, ia meninggalkan satu nama: "Sumarni."
 ! Hubungan pribadi tidak menghapus kewajiban penegakan hukum. Kekebalan berdasarkan perjanjian tidak berarti pelaku bebas selamanya; ia membatasi cara dan waktu penegakan.
 * [5] Dengarkan semuanya tanpa menjawab apa pun. Kamu butuh waktu, dan diam tidak mengikatmu pada apa-apa.
 > Endah tersenyum. "Diam juga jawaban, {nama}. Aku akan menunggu." Ia pergi tanpa meninggalkan apa pun kecuali bau melati dan pertanyaan.
@@ -176,7 +176,7 @@ ratna: Kita tidak bisa menyentuh Varga dan Endah selama Konvensi; mereka kebal u
 @bg palace
 @focus Perjanjian tuan rumah, cakupan kekebalan, dan pertimbangan hukum Jaksa Agung kepada pemerintah.
 @note Kementerian Luar Negeri meminta pertimbangan hukum Jaksa Agung atas perubahan perjanjian tuan rumah Konvensi. Komisi persiapan meminta kekebalan diperluas bagi "seluruh staf dan penasihat".
-narrator: Menteri Luar Negeri Bonifasius Siregar meletakkan dua versi perjanjian di meja. Versi lama memberi kekebalan untuk perbuatan dalam rangka tugas resmi. Versi baru, usulan komisi persiapan, menghapus frasa "dalam rangka tugas resmi".
+narrator: Dua versi perjanjian tergeletak di meja. Versi lama memberi kekebalan untuk perbuatan dalam rangka tugas resmi. Versi baru, usulan komisi persiapan, menghapus frasa "dalam rangka tugas resmi".
 boni: Mereka bilang ini standar. Saya bilang menarik. Kalau kita tolak, Konvensi pindah ke negara lain, dan Indonesia kehilangan muka di depan seratus delapan puluh negara.
 narrator: Tanpa frasa itu, Endah dan Varga kebal atas segala perbuatan, termasuk yang terjadi hampir sepuluh tahun lalu di Simpang Lima.
 ? Apa pertimbangan hukummu?

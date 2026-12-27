@@ -6,10 +6,10 @@
 // =====================================================================
 
 @@CAST
-benny | Benny Tarigan | BT | Kepala Lapas Kelas I Bandar Karya | Kalapas | #a2967e | short mustache | Benny Tarigan, kepala lapas yang selalu bicara soal "kapasitas berlebih" dan tidak pernah soal ponsel di dalam sel.
-dodi | Dodi Pratama | DP | Mahasiswa · Tersangka Narkotika | Tersangka | #a9bcd0 | short | Dodi Pratama, sembilan belas tahun, mahasiswa semester tiga yang ditangkap dengan 0,8 gram sabu dan ponsel penuh foto pinggir jalan.
-irawati | Irawati Siahaan | IS | Kepala Bidang Pemberantasan · BNN Provinsi Nusa Karya | Kabid Berantas BNNP | #9fb5a8 | short police | Irawati Siahaan, perwira BNN provinsi yang sudah dua kali kehilangan informan karena kebocoran dari dalam.
-vania | Vania Kristanti | VK | Kepala Kepatuhan · PT Koinara Digital Aset | Kepatuhan Bursa Kripto | #c3a9c9 | long glasses | Vania Kristanti, kepala kepatuhan pedagang aset kripto berizin. Bicara dalam alamat dompet dan nilai hash.
+benny | Benny Tarigan | BT | Kepala Lapas Kelas I Bandar Karya | Kalapas | #a2967e | short mustache | Selalu bicara soal "kapasitas berlebih", tidak pernah soal ponsel di dalam sel.
+dodi | Dodi Pratama | DP | Mahasiswa · Tersangka Narkotika | Tersangka | #a9bcd0 | short | Sembilan belas tahun, semester tiga. Ditangkap dengan 0,8 gram sabu.
+irawati | Irawati Siahaan | IS | Kepala Bidang Pemberantasan · BNN Provinsi Nusa Karya | Kabid Berantas BNNP | #9fb5a8 | short police | Selalu duduk menghadap pintu, dan selalu tahu siapa yang baru saja keluar.
+vania | Vania Kristanti | VK | Kepala Kepatuhan · PT Koinara Digital Aset | Kepatuhan Bursa Kripto | #c3a9c9 | long glasses | Bicara dalam alamat dompet dan nilai hash.
 @@END
 
 // ---------------------------------------------------------------------
@@ -127,7 +127,7 @@ narrator: Dodi berdiri di tengah ruangan, gemetar. Pembuntutnya, laki-laki berka
 irawati: (berbisik) Mereka akan menghapus laptop itu, Pak. Kita tidak sempat minta izin pengadilan. Undang-undang membolehkan penggeledahan dalam keadaan sangat perlu dan mendesak, dengan persetujuan pengadilan menyusul.
 ? Apa yang kamu sarankan kepada penyidik?
 * [10 i+2 l+2 +b_dompet_kripto +dodi_selamat ->3503] Masuk sekarang dengan dasar keadaan sangat mendesak, amankan Dodi lebih dulu, dan segera mintakan persetujuan pengadilan.
-> Dua menit. Pembuntut tertangkap dengan ponsel masih tersambung. Laptop diamankan dalam keadaan menyala, dan penyidik forensik BNN menyalin dompet kripto sebelum perintah hapus jarak jauh sempat berjalan. Dodi duduk di lantai, menangis, dan untuk pertama kalinya menatap mata orang dewasa.
+> Dua menit. Pembuntut tertangkap dengan ponsel masih tersambung. Laptop diamankan dalam keadaan menyala, dan penyidik forensik BNN menyalin dompet kripto sebelum perintah hapus jarak jauh sempat berjalan. Dodi duduk di lantai, menangis, lalu mengangkat wajah dan menatap matamu.
 ! Hukum acara memungkinkan penggeledahan tanpa izin lebih dahulu dalam keadaan sangat perlu dan mendesak, dengan kewajiban segera meminta persetujuan pengadilan. Perangkat elektronik diamankan dengan cara yang menjaga keutuhan datanya.
 * [5 ->3503] Tunggu surat izin pengadilan sambil menjaga gudang dari luar. Bukti yang diperoleh tanpa izin bisa gugur semuanya.
 > Surat izin terbit pukul delapan pagi. Laptopnya sudah kosong. Dodi berhasil dikeluarkan, tetapi pembuntutnya keluar lewat pintu belakang yang menghadap laut.
@@ -148,7 +148,7 @@ narrator [?b_sipir_kurir]: Sipir yang tertangkap di Pasar Subuh sudah mengaku: s
 benny: (di lorong, menghadang jaksamu) Ini lapas saya, Pak Kajati. Saya yang bertanggung jawab atas keamanan. Penggeledahan ini merusak program pembinaan.
 ? Bagaimana Kejati menangani Kalapas Benny Tarigan?
 * [10 i+2 l+2 +b_buku_pakde +kalapas_disidik] Sidik dugaan suapnya dari buku setoran dan aliran dana, dan minta kementeriannya menonaktifkannya.
-> Benny Tarigan dinonaktifkan pukul sepuluh pagi. Pukul sebelas, ia datang ke Kejati dengan pengacara: Hadi Prasetyo. Tentu saja. "Klien saya korban fitnah warga binaan," kata Hadi. Kamu menyerahkan fotokopi buku bersampul kartun itu kepadanya.
+> Benny Tarigan dinonaktifkan pukul sepuluh pagi. Pukul sebelas, ia datang ke Kejati bersama Hadi Prasetyo. "Klien saya korban fitnah warga binaan," kata Hadi. Kamu menyerahkan fotokopi buku bersampul kartun itu kepadanya, dan menunggu sampai ia tiba di halaman terakhir.
 ! Suap kepada penyelenggara negara adalah tindak pidana korupsi yang dapat disidik kejaksaan, sementara tindak pidana narkotikanya disidik penyidik BNN atau Polri. Penonaktifan pejabat diputuskan oleh instansinya atas permintaan penegak hukum.
 * [5 +b_buku_pakde] Serahkan temuan ini kepada instansi pemasyarakatan. Seorang Kalapas diperiksa lebih dulu oleh atasannya sendiri.
 > Benny Tarigan dimutasi ke kantor wilayah dengan jabatan staf ahli. Buku bersampul kartun itu disimpan di laci yang bukan milikmu.
@@ -190,7 +190,7 @@ narrator [?kalapas_disidik]: Benny Tarigan ditetapkan tersangka suap. Di sel sem
 narrator [?dodi_selamat]: Dodi divonis sebagai perantara dengan pidana yang diperingan karena kerja samanya, dan menjalani perawatan kecanduan di dalam lapas yang kini dijaga regu baru. Ibunya menjenguk setiap Jumat. Bukan pukul dua dini hari.
 narrator [?kobra_dilindungi]: Kobra bersaksi di sidang Kalapas dengan pendamping LPSK di sampingnya. Setelah sidang, ia meminta bertemu denganmu satu menit. "Bu Ratih," katanya. "Bilang ke dia saya minta maaf. Dulu saya yang menggedor pintunya."
 maya: Kami menyusun bagan, Pak. Api di gudang bukti Waringin dibayar lewat Garda Tagih. Menara pendingin Tanjung Sela, lewat Garda Sakti. Juru ledak Simpang Lima, lewat CV Tunas Keamanan. Ketiganya menerima uang dari akun nominee yang sama di Saint Corvin.
-narrator: Tiga kekerasan, tiga provinsi kecil dalam hidupmu, satu pembayar di negara kepulauan yang belum pernah kamu kunjungi. Kamu menatap foto Endah di dinding lobi. Simpang Lima. Akun yang sama.
+narrator: Tiga kekerasan di tiga kota yang pernah kamu tinggali, dan satu pembayar di negara kepulauan yang belum pernah kamu kunjungi. Di dinding lobi, foto Endah menghadap ke pintu masuk, seperti masih menunggu seseorang datang terlambat.
 dimas: (di lobi) Gedung Bundar sudah menunggumu, Direktur. Saya Kasubdit di bawahmu nanti. Lucu, ya? Seperti diklat dulu, kamu di depan, saya di belakang.
 narrator: Dimas tertawa, tetapi matanya tidak. Ia memeriksa ponselnya tiga kali dalam satu menit. Ketika kamu bertanya kabar Alya, ia menjawab terlalu cepat: "Baik. Baik sekali. Operasinya sudah dijadwalkan. Di luar negeri. Ada yang bantu biayanya."
 narrator: Amplop merpati, diselipkan di antara karangan bunga perpisahan: "Dari batang ke dahan. Di dahan, angin lebih kencang dan semua orang bisa melihatmu. Aku juga."

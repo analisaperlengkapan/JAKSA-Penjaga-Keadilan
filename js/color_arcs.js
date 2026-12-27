@@ -266,11 +266,11 @@
         },
         {
           id: 'kader', label: 'Adegan 04', title: 'Kader', place: 'Pusat Pendidikan · Kelas Malam', time: 'Hari 404 · 19.00',
-          text: 'Program pendidikan kader dibuka. Ada tiga usulan: kurikulum baru tentang integritas dan teknologi, program mentor untuk jaksa muda, atau upacara seremonial tanpa perubahan kurikulum. Anggaran dan waktu terbatas.',
+          text: 'Program pendidikan kader dibuka. Ada tiga usulan: kurikulum baru tentang integritas dan teknologi, program mentor untuk jaksa baru, atau upacara seremonial tanpa perubahan kurikulum. Anggaran dan waktu terbatas.',
           question: 'Program mana yang kamu dukung?',
           options: [
             { id: 'kurikulum', label: 'Kurikulum integritas dan teknologi.', result: 'Kader mendapat bekal baru. Namun kurikulum butuh waktu untuk terasa di lapangan.', institusi: 2, publik: 1 },
-            { id: 'mentor', label: 'Mentor untuk jaksa muda di daerah.', result: 'Jaksa muda merasa didampingi. Program ini sulit diukur dalam angka.', institusi: 1, publik: 2 },
+            { id: 'mentor', label: 'Mentor untuk jaksa baru di daerah.', result: 'Para jaksa baru merasa didampingi. Program ini sulit diukur dalam angka.', institusi: 1, publik: 2 },
             { id: 'seremonial', label: 'Upacara dan sertifikat tanpa perubahan besar.', result: 'Semua hadir dan foto bersama. Tidak ada yang berubah setelah acara selesai.', institusi: 1, publik: 1 }
           ]
         },
@@ -712,7 +712,7 @@
         },
         {
           id: 'restoratif', label: 'Adegan 03', title: 'Restorative Justice', place: 'Ruang Mediasi · Meja Bundar', time: 'Hari 567 · 10.00',
-          text: 'Seorang jaksa muda mengusulkan keadilan restoratif. Perusahaan bersedia mengembalikan dana dan meminta maaf. Korban menunggu. Di layar, Pasal 82 KUHAP 2025 terbuka.',
+          text: 'Seorang jaksa di timmu mengusulkan keadilan restoratif. Perusahaan bersedia mengembalikan dana dan meminta maaf. Korban menunggu. Di layar, Pasal 82 KUHAP 2025 terbuka.',
           question: 'Apa jawabanmu?',
           options: [
             { id: 'tolak', label: 'Tolak: Pasal 82 huruf c KUHAP mengecualikan tindak pidana korupsi.', result: 'Usulan ditolak dengan dasar hukum jelas. Korban tetap mendapat jalur restitusi, tetapi perkara tidak dihentikan.', kepatuhan: 2, keadilan: 1 },
@@ -778,7 +778,7 @@
       scenes: [
         {
           id: 'tawaran', label: 'Adegan 01', title: 'Tawaran di Ruang Dingin', place: 'Ruang Rapat Pidsus · Lantai Dua', time: 'Hari 590 · 08.15',
-          text: 'Pengacara PT Nusa Karya Energi meletakkan draft DPA di meja. Perusahaan mengaku salah, tetapi ingin menghindari sidang panjang. Jaksa muda di sebelahmu berbisik, “Korupsi kan tidak boleh restorative justice.” Kamu harus memisahkan dua mekanisme yang berbeda.',
+          text: 'Pengacara PT Nusa Karya Energi meletakkan draft DPA di meja. Perusahaan mengaku salah, tetapi ingin menghindari sidang panjang. Jaksa di sebelahmu berbisik, “Korupsi kan tidak boleh restorative justice.” Kamu harus memisahkan dua mekanisme yang berbeda.',
           question: 'Bagaimana kamu merespons permohonan DPA?',
           options: [
             { id: 'dpa', label: 'Buka DPA terbatas untuk korporasi dengan syarat ketat Pasal 328 KUHAP.', result: 'DPA dibuka dengan syarat restitusi, kepatuhan, dan kerja sama. Pasal 82 memang melarang restorative justice untuk korupsi, tetapi DPA adalah mekanisme yang berbeda.', kepatuhan: 2, keadilan: 1 },
@@ -1060,7 +1060,7 @@
         },
         {
           id: 'kewenangan', label: 'Adegan 07', title: 'Batas Kewenangan', place: 'Ruang Rapat Hukum · Papan Tulis', time: 'Hari 816 · 09.00',
-          text: 'Jaksa muda di timmu berkata, “Kita ajukan PK saja.” Kamu harus menjelaskan bahwa Pasal 318 ayat (2) KUHAP membatasi permintaan PK kepada terpidana atau ahli warisnya, sementara Pasal 30C huruf h UU Kejaksaan juga menyebut kewenangan Kejaksaan mengajukan PK. Jalur paling aman adalah mendukung permohonan terpidana dan hadir sebagai perwakilan Jaksa Agung.',
+          text: 'Seorang jaksa di timmu berkata, “Kita ajukan PK saja.” Kamu harus menjelaskan bahwa Pasal 318 ayat (2) KUHAP membatasi permintaan PK kepada terpidana atau ahli warisnya, sementara Pasal 30C huruf h UU Kejaksaan juga menyebut kewenangan Kejaksaan mengajukan PK. Jalur paling aman adalah mendukung permohonan terpidana dan hadir sebagai perwakilan Jaksa Agung.',
           question: 'Bagaimana kamu merespons?',
           options: [
             { id: 'benar', label: 'Dukung advokat terpidana mengajukan PK dan siapkan kehadiran Jaksa Agung.', result: 'Proses berjalan sesuai kewenangan. Kejaksaan tetap berperan tanpa melanggar batas.', koreksi: 2, keadilan: 1 },

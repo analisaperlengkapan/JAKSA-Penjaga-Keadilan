@@ -4,11 +4,11 @@
 // =====================================================================
 
 @@CAST
-teddy | Teddy Kurniawan | TK | Mantan pejabat pengadilan · "konsultan hukum" | Makelar Perkara | #b69f86 | suit bald glasses | Teddy Kurniawan, mantan pejabat pengadilan yang pensiun dengan rumah lebih besar dari gedung pengadilan tempatnya bekerja.
-paulus | Paulus Hendrawan | PH | Hakim Agung · Kamar Pidana | Hakim Agung | #c8c1a5 | grey glasses suit | Paulus Hendrawan, hakim agung yang menyimpan setiap amplop yang dikembalikannya, lengkap dengan foto.
-heru | Heru Lesmana | HL | Staf Sekretariat Pimpinan · Kejaksaan Agung | Utusan | #a9b3a0 | short mustache | Heru Lesmana, lima belas tahun mengantar surat dari lantai ke lantai. Ia tahu nama anak setiap pejabat, dan tidak pernah membaca satu pun surat yang dibawanya.
-rinjani | Rinjani Putri | RP | Ahli Forensik Suara · Pusat Laboratorium Forensik | Ahli Suara | #a6c3c0 | short glasses | Rinjani Putri, ahli forensik suara. Headphone selalu di lehernya, seperti stetoskop dokter.
-rizal | Rizal Fahmi | RF | Anggota DPR · Komisi Hukum | Anggota DPR | #b8a6c8 | suit short mustache | Rizal Fahmi, anggota DPR yang paling keras bertanya, dan paling cepat lupa pertanyaannya sendiri.
+teddy | Teddy Kurniawan | TK | Mantan pejabat pengadilan · "konsultan hukum" | Makelar Perkara | #b69f86 | suit bald glasses | Rumahnya lebih besar daripada gedung pengadilan tempatnya dulu bekerja.
+paulus | Paulus Hendrawan | PH | Hakim Agung · Kamar Pidana | Hakim Agung | #c8c1a5 | grey glasses suit | Di kalangan calo perkara, namanya hanya diberi satu keterangan: percuma.
+heru | Heru Lesmana | HL | Staf Sekretariat Pimpinan · Kejaksaan Agung | Utusan | #a9b3a0 | short mustache | Tidak pernah membaca satu pun surat yang dibawanya. Setidaknya, begitu yang selalu ia katakan.
+rinjani | Rinjani Putri | RP | Ahli Forensik Suara · Pusat Laboratorium Forensik | Ahli Suara | #a6c3c0 | short glasses | Headphone selalu melingkar di lehernya, seperti stetoskop dokter.
+rizal | Rizal Fahmi | RF | Anggota DPR · Komisi Hukum | Anggota DPR | #b8a6c8 | suit short mustache | Paling keras bertanya, paling cepat lupa pertanyaannya sendiri.
 @@END
 
 // ---------------------------------------------------------------------
@@ -39,7 +39,7 @@ rizal | Rizal Fahmi | RF | Anggota DPR · Komisi Hukum | Anggota DPR | #b8a6c8 |
 @focus Mafia peradilan: pengumpulan bukti suap terhadap proses pengadilan dan penyadapan yang sah.
 @note Perkara Menteri Iskandar dan Lintang sampai di tingkat kasasi. Seorang perantara menghubungi stafmu: Teddy Kurniawan, mantan pejabat pengadilan, "bisa memastikan" kasasi dimenangkan penuntut umum.
 narrator: Pesan itu datang ke ponsel sekretarismu dari nomor yang tidak terdaftar. "Pak JAM Pidsus tentu ingin kasasi berjalan lancar. Teman saya bisa membantu. Gratis untuk kali pertama."
-maya: (Maya kini Direktur Penyidikan, menggantikanmu) Nomornya terhubung ke Teddy Kurniawan. Pensiunan pejabat pengadilan. Rumahnya di Jakarta Selatan punya garasi untuk sembilan mobil.
+maya: (kini Direktur Penyidikan, menggantikanmu) Nomornya terhubung ke Teddy Kurniawan. Pensiunan pejabat pengadilan. Rumahnya di Jakarta Selatan punya garasi untuk sembilan mobil.
 maya: Sumber kami di pihak Lintang bilang Teddy juga menawarkan hal yang sama kepada mereka: kasasi dimenangkan terdakwa. Ia menjual palu ke dua pihak, Pak.
 narrator: "Gratis untuk kali pertama." Seperti penagih pinjaman daring yang menawarkan bunga nol persen di bulan pertama.
 ? Bagaimana kamu menanggapi tawaran Teddy?
@@ -260,7 +260,7 @@ johan: (pesan singkat) Saya sangat prihatin. Saya tahu Anda orang baik. Kalau bu
 ! Upaya menghapus atau menekan peredaran bukti di luar prosedur, bahkan bukti palsu, akan ditafsirkan sebagai upaya menghalangi pemeriksaan.
 ? Sore itu surat panggilan dari KPK tiba: kamu diminta keterangan dalam penyelidikan dugaan suap yang direkam video itu. Ajudanmu berbisik, "Bapak jaksa, Pak. Tanpa izin Jaksa Agung, mereka tidak bisa memeriksa Bapak."
 * [10 i+2 l+1] Penuhi panggilannya. Bawa kronologi, bukti keberadaanmu, dan permintaan pemeriksaan forensik.
-> Kamu datang ke gedung KPK dengan kemeja putih biasa dan satu map tipis. Pemeriksaan berlangsung sembilan jam. Di akhirnya, seorang penyidik muda berkata pelan, "Bapak orang pertama di jabatan ini yang tidak menelepon siapa pun sebelum datang."
+> Kamu datang ke gedung KPK dengan kemeja putih biasa dan satu map tipis. Pemeriksaan berlangsung sembilan jam. Ketika semuanya selesai, seorang penyidik mengantarmu ke lift dan berkata pelan, "Bapak orang pertama di jabatan ini yang tidak menelepon siapa pun sebelum datang."
 ! Putusan MK 15/PUU-XXIII/2025 menyatakan syarat izin Jaksa Agung untuk memanggil, memeriksa, menangkap, dan menahan jaksa bertentangan dengan UUD 1945 secara bersyarat: izin tidak diperlukan bila jaksa tertangkap tangan atau disangka melakukan tindak pidana tertentu, antara lain tindak pidana khusus seperti korupsi. Perlindungan jabatan bukan tameng dari pemeriksaan.
 * [3 t+3] Minta ajudan menyurati KPK bahwa pemeriksaan harus menunggu izin Jaksa Agung, demi marwah institusi.
 > Surat itu bocor dalam dua jam. Judul berita malam: "JAM Pidsus Bersembunyi di Balik Izin Atasan." Pimpinan KPK menjawab di depan kamera dengan mengutip putusan Mahkamah Konstitusi, dan empat juta penonton video palsu itu merasa mendapat pembenaran.
@@ -284,7 +284,7 @@ narrator [?bagas_lpka]: Bagas. Enam belas tahun, usianya saat kamu menuntutnya k
 narrator: Data latih video itu adalah ribuan potongan rekaman wajahmu dari sudut yang sama: kamera sistem absensi biometrik di lobi Gedung Bundar dan Kejati Nusa Karya. Setiap pagi, setiap sore, selama bertahun-tahun.
 maya: Sistem absensi biometrik Kejaksaan dipasok PT Rupa Data. Anak usaha Kilat Data Nusantara.
 narrator: DanaKilat. Dari arisan para guru di Waringin sampai wajahmu sendiri. Mereka tidak perlu mencuri datamu. Kamu menyerahkannya setiap pagi, dengan tersenyum ke kamera.
-? Apa langkahmu berikutnya?
+? Wajahmu dicuri dari pintu masuk kantormu sendiri. Dari mana kamu mulai merebutnya kembali?
 * [10 i+2 l+1 ?bagas_lpka +b_deepfake_sumber ->4451] Minta penyidik menelusuri "bgs16" secara sah, dan temui Bagas bersama mereka sebelum orang lain menemukannya.
 > Penyidik melacak "bgs16" ke sebuah apartemen sewaan di pinggir kota. Kamu meminta ikut, sebagai saksi korban dan sebagai orang yang berutang penjelasan.
 ! Korban dapat dimintai keterangan dan dilibatkan dalam proses sesuai kedudukannya, tetapi penindakan tetap dilakukan penyidik.
@@ -303,7 +303,7 @@ narrator: DanaKilat. Dari arisan para guru di Waringin sampai wajahmu sendiri. M
 @bg night
 @focus Pelaku muda yang pernah menjadi korban: tanggung jawab, kerja sama, dan kesempatan kedua.
 @note Penyidik menemukan Bagas, kini dua puluh tujuh tahun, di apartemen penuh perangkat komputer. Ia dibayar Kilat Data untuk membuat video itu.
-narrator: Apartemen itu gelap dan dingin, penuh kabel dan kotak mi instan. Bagas duduk di depan tiga monitor, tidak berbalik ketika penyidik masuk. Ia sudah tahu kamu akan datang.
+narrator: Apartemen itu gelap, penuh kabel dan kotak mi instan. Bagas duduk di depan tiga monitor dan tidak berbalik ketika penyidik masuk. Ia sudah tahu kamu akan datang.
 bagas: Bapak lama sekali. Saya menandatangani video itu dengan "bgs16" supaya Bapak tahu. Saya mau Bapak tahu rasanya dituduh atas sesuatu yang tidak Bapak lakukan.
 bagas: Kilat Data merekrut saya waktu keluar LPKA. Tidak ada yang mau menerima anak bekas narkoba, kecuali mereka. Mereka bayar dua kali gaji jaksa.
 narrator: Tangannya gemetar di atas papan ketik, sama seperti di ruang tunggu anak bertahun-tahun lalu.
@@ -324,7 +324,7 @@ narrator: Tangannya gemetar di atas papan ketik, sama seperti di ruang tunggu an
 narrator: Berkas "WAJAH-JP" dibuka di layar. Pesan terenkripsi, setelah dibuka ahli: "Selesaikan sebelum JAM Pidsus menyentuh Wiratama. Bapak ingin ini rapi." Pengirim: nomor milik ajudan pribadi Wakil Jaksa Agung.
 narrator: Pembayaran: Meridian Trust, Singapura. Rekening yang sama yang membayar biaya operasi Alya, pengacara Galang, dan iuran rekening JM.
 narrator: Kamu ingat tepukan dua kali di bahu. Di lobi pertama kali. Di rapat DPR. "Pintu saya selalu terbuka."
-narrator [?b_utusan_kejaksaan]: Di daftar kontak ponsel ajudan itu, satu nama muncul paling sering: Heru Lesmana. Suara di rekaman Hakim Agung Paulus. Setahun kamu menyimpan setengah jawaban. Malam ini setengahnya lagi datang.
+narrator [?b_utusan_kejaksaan]: Di daftar kontak ponsel ajudan itu, satu nama muncul paling sering: Heru Lesmana. Suara di rekaman Hakim Agung Paulus. Setahun kamu menyimpan separuh jawaban. Malam ini separuhnya lagi datang.
 narrator [?utusan_disimpan]: Di daftar kontak ponsel ajudan itu, satu nama muncul paling sering: Heru Lesmana. Hasil pencocokan suaranya masih di laci mejamu, di bawah map rapat yang tidak pernah kamu buka.
 arief: Anda korban dalam perkara ini, dan orang yang diduga adalah Wakil Jaksa Agung. Siapa pun di gedung ini yang menyidiknya akan dituduh berpihak. Apa saran Anda?
 ? Apa saranmu kepada Jaksa Agung?
@@ -372,9 +372,9 @@ narrator [?bagas_kembali]: Bagas menjalani proses hukumnya sebagai saksi pelaku.
 narrator [?bagas_pulih]: Bagas mendapat penghargaan dari laboratorium nasional. Ia mengirim foto piagamnya dengan satu kalimat: "Impas, Pak."
 narrator [?alya_aman]: Alya, kini lima tahun, berlari di halaman rumah barunya. Dimas, dari balik jeruji, meminta istrinya mengirim video itu kepadamu setiap bulan.
 maya: Pak JAM. Ada amplop di meja Bapak. Saya tidak tahu siapa yang meletakkannya. CCTV lorong mati selama dua menit.
-narrator: Cap merpati biru. Untuk pertama kalinya, tulisan tangan, bukan ketikan. Rapi, miring ke kanan, tulisan perempuan.
+narrator: Cap merpati biru. Tetapi kali ini isinya tulisan tangan, bukan ketikan. Rapi, dan miring ke kanan.
 merpati: "Sudah waktunya kita bertemu. Jalan Merdeka Selatan, Rabu, pukul tujuh malam. Datanglah, dan kamu akan tahu siapa yang menyusun jalanmu. Jangan datang, dan aku tidak akan menulis lagi."
-? Apa yang kamu lakukan?
+? Merpati menawarkan jawaban, dan harganya hanya satu malam di Jalan Merdeka. Kamu datang?
 * [10 i+1 l+1 ->5101] Datang, tetapi beri tahu Jaksa Agung secara tertulis dan pastikan ada pengamanan di sekitar lokasi.
 > Jaksa Agung Arief membaca suratmu dan mengangguk pelan. "Jalan Merdeka Selatan. Itu alamat istana Wakil Presiden, Anda tahu?" Kamu tahu.
 ! Pertemuan dengan pihak yang informasinya relevan dengan perkara sebaiknya diketahui pimpinan dan didokumentasikan, untuk melindungi diri dan keabsahan proses.

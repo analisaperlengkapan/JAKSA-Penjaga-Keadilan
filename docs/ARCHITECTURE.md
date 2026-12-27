@@ -254,7 +254,8 @@ atau memicu `pagehide`. Saat berpindah profil halaman dimuat ulang, dan flag
   Strategi: terbaik, terburuk, acak, campuran (dengan variasi jejak saga
   sebelumnya), bertahan, dan integritas rendah, termasuk permainan penuh dari
   Saga I sampai akhir final. Pemeriksaan gagal bila ada jalan buntu, data
-  basi, atau akhir cepat yang tidak tercapai.
+  basi, akhir cepat yang tidak tercapai, perkenalan tokoh yang mengulang nama
+  atau jabatannya, atau "jaksa muda" yang bukan pangkat.
 - `python3 scripts/check_links.py` memeriksa tautan lokal dan checksum APK.
 - CI (`.github/workflows/ci.yml`) menjalankan semuanya, lalu membangun APK.
 

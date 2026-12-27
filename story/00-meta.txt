@@ -6,7 +6,7 @@
 META title: JAKSA
 META subtitle: Penjaga Keadilan
 META tagline: Dari karcis pasar sampai kanopi dunia: setiap perkara kecil bisa berdiri sendiri, atau menjadi akar dari sesuatu yang jauh lebih besar.
-META intro: Kamu adalah jaksa muda di Kejaksaan Negeri Waringin, kota kecil tempat semua orang saling kenal. Perkara pertamamu hanya dua belas kilo cabai. Dua puluh tahun kemudian, kamu duduk di meja Jaksa Agung dan berhadapan dengan jaringan yang ingin menguasai dunia. Tujuh saga, cabang yang bercabang lagi, bukti yang membuka jalan, ancaman yang terus naik, dan akhir yang ditentukan pilihanmu.
+META intro: Kamu baru dilantik sebagai jaksa di Kejaksaan Negeri Waringin, kota kecil tempat semua orang saling kenal. Perkara pertamamu hanya dua belas kilo cabai. Dua puluh tahun kemudian, kamu duduk di kursi Jaksa Agung dan berhadapan dengan jaringan yang mengatur negara-negara dari balik satu meja. Tujuh saga, pilihan yang terus bercabang, dan akhir yang kamu tentukan sendiri.
 META disclaimer: Cerita fiktif untuk edukasi. Tokoh, tempat, perusahaan, negara asing, dan organisasi tidak merujuk orang atau pihak nyata.
 META creator: Irhas Abdul Rosyid
 META defaultname: Arka

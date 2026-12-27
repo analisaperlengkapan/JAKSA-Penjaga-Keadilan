@@ -4,19 +4,19 @@
 // =====================================================================
 
 @@CAST
-rusdi | Rusdi Halim | RH | Kepala Kejaksaan Negeri Tanjung Sela | Kajari Tanjung Sela | #b9a27c | grey glasses mustache | Rusdi Halim, Kajari Tanjung Sela, dua tahun lagi pensiun. Hati-hati, sopan, dan sangat ingin pensiun dengan tenang.
-reza | Reza Mahendra | RM | Kepala Seksi Intelijen · Kejari Tanjung Sela | Kasi Intel | #9cb38d | short mustache | Reza Mahendra, Kasi Intel. Orang pertama yang menjemputmu di pelabuhan, dan orang yang paling sering membawakan makanan ke kantor.
-andi | Andi Syahputra | AS | Jaksa Fungsional Seksi Pidsus | Jaksa Pidsus | #8fb4cf | short | Andi Syahputra, jaksa muda di seksimu. Pendiam, rapi, dan selalu datang paling pagi.
-iyah | Siti Rahmah | SR | Istri nelayan · Kampung Teluk Batu | Warga Pesisir | #c2a47e | hijab grey | Mak Iyah, istri nelayan yang perahunya sudah tiga minggu tidak melaut karena solar habis.
-rusli | Daeng Rusli | DR | Ketua Koperasi Nelayan Bahari Sela | Ketua Koperasi | #a3906d | peci beard | Daeng Rusli, ketua koperasi nelayan. Suaranya keras di rapat dan sangat pelan ketika ditanya soal utang.
-darsa | Haji Darsa | HD | Pemilik SPBU Nelayan & armada tongkang | Pengusaha Solar | #a78b5c | peci grey | Haji Darsa, pengusaha solar yang membangun dua masjid dan meminjamkan uang ke separuh kampung nelayan.
-supomo | Supomo Hadi | SH | Kepala Bidang Perikanan Tangkap · Dinas Perikanan | Pejabat Dinas | #9e9a85 | bald glasses | Supomo, kepala bidang yang menandatangani rekomendasi solar dengan stempel yang tidak pernah kering.
-wulan | Wulan Fitriani | WF | Istri mendiang Fajar Nugroho | Janda Korban | #cfa6a0 | long | Wulan, istri insinyur lingkungan yang dinyatakan bunuh diri. Ia datang ke kejaksaan membawa tas laptop suaminya.
-fajar | Fajar Nugroho | FN | Insinyur Lingkungan · PT Sela Nikel Perkasa (mendiang) | Mendiang | #9fbab0 | short glasses | Fajar Nugroho, insinyur lingkungan smelter. Meninggal jatuh dari menara pendingin dua hari sebelum Sungai Sela berubah merah.
-pratiwi | Pratiwi Lestari | PL | Ahli Lingkungan · Universitas Tanjung Sela | Ahli Lingkungan | #9cc7a7 | hijab glasses | Dr. Pratiwi Lestari, ahli kimia lingkungan yang membawa botol sampel ke mana pun ia pergi.
-forensik | Yohanes Tambunan | YT | Dokter Spesialis Forensik · RS Bhayangkara | Dokter Forensik | #b4b8c9 | short grey glasses | dr. Yohanes Tambunan, Sp.FM. Bicara pelan, menulis cepat, dan tidak pernah menebak.
-kael | Edmund Kael | EK | Direktur Teknik · PT Sela Nikel Perkasa | Direktur Teknik | #a9b6c9 | suit blond short pale | Edmund Kael, warga negara Federasi Arvena. Bahasa Indonesianya sempurna, senyumnya juga.
-garda | Sarmin | SA | Petugas Keamanan · PT Garda Sakti | Satpam Kontrak | #7f7466 | cap mustache | Sarmin, petugas keamanan kontrak di kawasan smelter. Seragamnya bertuliskan Garda Sakti, anak usaha Garda Tagih.
+rusdi | Rusdi Halim | RH | Kepala Kejaksaan Negeri Tanjung Sela | Kajari Tanjung Sela | #b9a27c | grey glasses mustache | Hati-hati, sopan, dan sudah menghitung mundur sisa hari kerjanya.
+reza | Reza Mahendra | RM | Kepala Seksi Intelijen · Kejari Tanjung Sela | Kasi Intel | #9cb38d | short mustache | Tidak pernah datang dengan tangan kosong.
+andi | Andi Syahputra | AS | Jaksa Fungsional Seksi Pidsus | Jaksa Pidsus | #8fb4cf | short | Paling belia di seksimu. Pendiam, rapi, dan selalu datang paling pagi.
+iyah | Siti Rahmah | SR | Istri nelayan · Kampung Teluk Batu | Warga Pesisir | #c2a47e | hijab grey | Dikenal sekampung sebagai Mak Iyah, yang tidak pernah pulang dari rapat sebelum pertanyaannya dijawab.
+rusli | Daeng Rusli | DR | Ketua Koperasi Nelayan Bahari Sela | Ketua Koperasi | #a3906d | peci beard | Suaranya paling keras di rapat koperasi, sampai tiga tahun yang lalu.
+darsa | Haji Darsa | HD | Pemilik SPBU Nelayan & armada tongkang | Pengusaha Solar | #a78b5c | peci grey | Separuh kampung nelayan berutang kepadanya. Ia tidak pernah perlu menagih dengan suara keras.
+supomo | Supomo Hadi | SH | Kepala Bidang Perikanan Tangkap · Dinas Perikanan | Pejabat Dinas | #9e9a85 | bald glasses | Stempelnya tidak pernah sempat kering.
+wulan | Wulan Fitriani | WF | Istri mendiang Fajar Nugroho | Janda Korban | #cfa6a0 | long | Sudah membawa satu pertanyaan yang sama ke tiga kantor, dan belum mendapat satu jawaban.
+fajar | Fajar Nugroho | FN | Insinyur Lingkungan · PT Sela Nikel Perkasa (mendiang) | Mendiang | #9fbab0 | short glasses | Jatuh dari menara pendingin dua hari sebelum Sungai Sela berubah merah.
+pratiwi | Pratiwi Lestari | PL | Ahli Lingkungan · Universitas Tanjung Sela | Ahli Lingkungan | #9cc7a7 | hijab glasses | Membawa botol sampel ke mana pun, termasuk ke undangan pernikahan.
+forensik | Yohanes Tambunan | YT | Dokter Spesialis Forensik · RS Bhayangkara | Dokter Forensik | #b4b8c9 | short grey glasses | Bicara pelan, menulis cepat.
+kael | Edmund Kael | EK | Direktur Teknik · PT Sela Nikel Perkasa | Direktur Teknik | #a9b6c9 | suit blond short pale | Warga negara Federasi Arvena. Bahasa Indonesianya sempurna, senyumnya juga.
+garda | Sarmin | SA | Petugas Keamanan · PT Garda Sakti | Satpam Kontrak | #7f7466 | cap mustache | Penjaga kawasan smelter. Seragamnya bertuliskan Garda Sakti, anak usaha Garda Tagih.
 @@END
 
 @@SAGA 2 | Akar Tunggang | Menengah | Kejaksaan Negeri Tanjung Sela. Kota pelabuhan dengan tambang nikel, sungai yang berubah warna, dan orang-orang yang sangat ramah. Akar yang kecil di Waringin ternyata menghunjam jauh ke bawah.
@@ -47,11 +47,11 @@ garda | Sarmin | SA | Petugas Keamanan · PT Garda Sakti | Satpam Kontrak | #7f7
 @bg harbor
 @focus Memetakan perkara baru sebagai Kepala Seksi Pidana Khusus dan menjaga jarak dengan semua pihak.
 @note Tanjung Sela: kota pelabuhan dengan kawasan smelter nikel. Nelayan memprotes solar bersubsidi yang selalu habis. Kamu baru tiba sebagai Kasi Pidsus.
-narrator: Kapal penumpang merapat di bawah langit yang kelabu oleh asap cerobong. Di kejauhan, kawasan industri berkilau seperti kota kecil yang terbuat dari seng dan lampu.
-reza: Pak Kasi {nama}! Reza Mahendra, Kasi Intel. Selamat datang di Tanjung Sela. Saya bawakan durian, yang terbaik di pulau ini. Mobil dinas sudah menunggu, rumah dinas sudah dibersihkan.
-narrator: Reza menyalamimu dengan dua tangan. Ia tahu nama ibumu, kampung halamanmu, dan klub sepak bola yang kamu dukung. Ia tidak pernah bertanya; ia hanya tahu.
-narrator: Kalimat di surat merpati kedua terngiang sebentar di kepalamu: "Jangan percaya yang paling ramah."
-rusdi: Rusdi Halim, Kajari. Selamat datang. Saya dua tahun lagi pensiun, Pak Kasi. Saya ingin dua tahun yang tenang. Tolong bantu saya mewujudkannya.
+narrator: Kapal penumpang merapat di bawah langit yang kelabu oleh asap cerobong. Di kejauhan, kawasan industri berkilau seperti kota kedua yang dibangun dari seng dan lampu.
+reza: Pak Kasi {nama}! Selamat datang di Tanjung Sela. Saya bawakan durian, yang terbaik di pulau ini. Mobil dinas sudah menunggu, rumah dinas sudah dibersihkan.
+narrator: Reza menyalamimu dengan dua tangan. Ia sudah tahu nama ibumu, kampung halamanmu, dan klub sepak bola yang kamu dukung. Kamu tidak ingat pernah menceritakannya kepada siapa pun di pulau ini.
+narrator: Kalimat di surat merpati kedua lewat di kepalamu: "Jangan percaya yang paling ramah."
+rusdi: Selamat datang, Pak Kasi. Saya dua tahun lagi pensiun, dan saya ingin dua tahun yang tenang. Tolong bantu saya mewujudkannya.
 narrator: Di depan kantor Kejari, puluhan nelayan membentangkan spanduk: "SOLAR UNTUK NELAYAN, BUKAN UNTUK TAMBANG". Seorang perempuan berkerudung memegang jeriken kosong seperti memegang bayi.
 iyah: Pak Jaksa yang baru? Suami saya tiga minggu tidak melaut. SPBU Nelayan selalu bilang solar habis. Tapi tiap malam truk tangki keluar dari sana penuh.
 dimas: (telepon) Bagaimana kota barumu? Di sini hujan terus. Oh, dan istri saya sudah tujuh bulan. Katanya anak perempuan.
@@ -74,10 +74,10 @@ dimas: (telepon) Bagaimana kota barumu? Di sini hujan terus. Oh, dan istri saya 
 @note Solar subsidi nelayan disalurkan berdasarkan surat rekomendasi Dinas Perikanan. Empat belas kapal penerima rekomendasi terbesar milik anggota Koperasi Bahari Sela.
 @puzzle Kapal mana yang benar-benar ada?
 narrator: Kantor syahbandar berbau kertas basah dan oli. Buku catatan kapal masuk-keluar menumpuk sampai langit-langit, ditulis tangan selama dua puluh tahun.
-andi: Andi, Pak. Jaksa Pidsus. Saya sudah salin daftar penerima rekomendasi solar. Empat belas kapal, masing-masing tiga puluh gross tonnage, menerima jatah penuh setiap bulan. Semuanya anggota Koperasi Bahari Sela.
+andi: Saya sudah salin daftar penerima rekomendasi solar, Pak. Empat belas kapal, masing-masing tiga puluh gross tonnage, menerima jatah penuh setiap bulan. Semuanya anggota Koperasi Bahari Sela.
 narrator: Kamu membuka buku syahbandar. KM Harapan Sela 1 sampai 14. Tidak satu pun tercatat keluar atau masuk pelabuhan selama setahun terakhir.
-supomo: Supomo, Kabid Perikanan Tangkap. Kapal nelayan kecil tidak selalu lapor syahbandar, Pak. Itu kebiasaan. Rekomendasi kami berdasarkan foto kapal dan surat koperasi.
-narrator: Andi menyusun empat belas foto kapal di meja. Kapal kayu biru dengan lambung bertambal. Di setiap foto, di buritan, ada noda karat berbentuk peta pulau kecil. Noda yang sama. Empat belas kali.
+supomo: Kapal nelayan kecil tidak selalu lapor syahbandar, Pak. Itu kebiasaan. Rekomendasi kami berdasarkan foto kapal dan surat koperasi.
+narrator: Andi menyusun empat belas foto kapal di meja. Kapal kayu biru dengan lambung bertambal. Di setiap foto, di buritan, ada noda karat berbentuk pulau kecil. Noda yang sama, empat belas kali.
 andi: Satu kapal, difoto dari empat belas sudut. Kadang dengan cat nama yang ditempel.
 ? Apa yang kamu usulkan?
 * [10 i+2 +b_kapal_hantu +solar_disidik] Usulkan penyelidikan: cek fisik kapal bersama syahbandar, sita dokumen rekomendasinya, dan telusuri penyaluran solarnya.
@@ -96,12 +96,12 @@ andi: Satu kapal, difoto dari empat belas sudut. Kadang dengan cat nama yang dit
 @bg village
 @focus Membedakan pelaku utama dan orang yang terjerat; peran saksi pelaku.
 @note Daeng Rusli menandatangani surat pengantar koperasi untuk kapal-kapal fiktif. Ia berutang besar kepada Haji Darsa.
-narrator: Kantor koperasi hanyalah satu ruangan dengan jala tergantung di dinding dan papan tulis berisi harga ikan yang tidak pernah dihapus. Daeng Rusli duduk menghadap pintu, seperti orang yang menunggu ditangkap sejak lama.
+narrator: Kantor koperasi hanyalah satu ruangan dengan jala tergantung di dinding dan papan tulis berisi harga ikan yang sudah lama tidak dihapus. Daeng Rusli duduk menghadap pintu, seperti orang yang sudah lama menunggu ditangkap dan mulai lelah menunggu.
 rusli: Saya yang tanda tangan, Pak. Semua surat koperasi. Saya tahu kapal-kapal itu tidak ada.
 rusli: Tiga tahun lalu anak saya masuk kuliah kedokteran. Haji Darsa pinjamkan uang. Tiga ratus empat puluh juta. Setiap bulan saya tanda tangan surat, utang saya "dipotong" sepuluh juta.
 iyah: Daeng ini yang dulu memperjuangkan koperasi. Sekarang dia yang membuat suami saya tidak bisa melaut.
 rusli: Saya punya buku catatan semua solar yang keluar. Jam, jumlah, plat truk. Saya simpan karena saya takut suatu hari saya yang ditumbalkan.
-narrator: Di luar, motor berhenti di depan kantor koperasi. Lampunya tidak dimatikan. Tidak ada yang turun.
+narrator: Di luar, sebuah motor berhenti di depan koperasi. Lampunya tetap menyala. Tidak ada yang turun.
 ? Bagaimana kamu menyikapi Daeng Rusli?
 * [10 i+2 l+1 t+3 +b_utang_rusli +rusli_jc] Catat keterangannya sebagai saksi yang mungkin juga pelaku, amankan bukunya secara sah, dan ajukan perlindungan malam ini.
 > Buku catatan Rusli disita dengan berita acara malam itu juga. Petugas LPSK menghubunginya keesokan harinya. Motor di luar sudah pergi.
@@ -163,7 +163,7 @@ reza: Saya bisa bicara dengan tokoh-tokohnya, Pak. Saya kenal mereka semua. Sera
 > Perwakilan massa masuk ke aula. Mereka mendengarkan, berdebat, lalu sebagian besar pulang. Mak Iyah tinggal paling akhir dan bertanya tentang cara melaporkan rentenir.
 ! Penerangan hukum membantu masyarakat memahami proses. Keterbukaan yang terukur mengurangi ketegangan tanpa mengorbankan perkara.
 * [4 l+1] Minta Reza mengurus massa karena ia kenal mereka satu per satu. Kamu fokus pada berkas yang tenggatnya dekat.
-> Massa bubar dalam satu jam. Kamu tidak tahu apa yang Reza katakan kepada mereka, dan Reza hanya tersenyum ketika ditanya.
+> Massa bubar dalam satu jam. Kamu tidak tahu apa yang Reza katakan kepada mereka. Ketika ditanya, ia menawarimu gorengan.
 ! Mendelegasikan memang perlu, tetapi pimpinan perkara harus tahu pesan apa yang disampaikan atas nama lembaga.
 * [2 i-2 +darsa_ditangguhkan] Setujui penangguhan penahanan Darsa dengan jaminan keluarganya, supaya kota tenang dan kapal bisa melaut lagi.
 > Massa bersorak. Malam itu juga, tiga truk tangki keluar dari SPBU Nelayan, dan buku catatan di kantor Darsa terbakar "karena korsleting".
@@ -191,7 +191,7 @@ narrator: Meridian. Seperti Meridian Capital Asia, induk DanaKilat. Kebetulan, a
 > Perkara dilimpahkan. Truk tambang tetap minum solar subsidi, kali ini dari pemasok lain.
 ! Menutup mata terhadap penerima manfaat terbesar membuat pola kejahatan berulang dengan pelaku lapangan yang berganti.
 * [0 i-3 +darsa_dituntut +rusli_ditumbalkan] Jadikan Daeng Rusli terdakwa utama. Ia yang menandatangani, buktinya paling lengkap, dan perkara lebih cepat selesai.
-> Rusli divonis lebih berat dari Supomo. Mak Iyah menatapmu di ruang sidang dengan wajah yang tidak bisa kamu baca.
+> Rusli divonis lebih berat dari Supomo. Di ruang sidang, Mak Iyah tidak menatap Rusli. Ia menatapmu.
 ! Menjadikan pelaku kecil sebagai terdakwa utama demi kecepatan mengabaikan peran pelaku yang lebih besar dan merusak keadilan.
 
 @@NODE meridian | Meridian | 6 | Pemegang 49% SNP; induk DanaKilat | ?solar_snp|b_saham_snp
@@ -224,12 +224,12 @@ narrator: Meridian. Seperti Meridian Capital Asia, induk DanaKilat. Kebetulan, a
 @bg village
 @focus Tindak pidana lingkungan hidup: pengambilan sampel dan rantai penguasaan bukti.
 @note Setelah hujan semalam, Sungai Sela berwarna merah bata. Ikan mati mengapung, anak-anak mengalami ruam. Dua hari sebelumnya, insinyur lingkungan smelter, Fajar Nugroho, ditemukan tewas jatuh dari menara pendingin.
-narrator: Sungai Sela tidak seperti sungai pagi itu. Ia seperti luka yang terbuka. Merah bata, kental, dengan busa kekuningan yang tersangkut di akar bakau.
+narrator: Pagi itu Sungai Sela tampak seperti luka yang terbuka: merah bata, kental, dengan busa kekuningan yang tersangkut di akar bakau.
 iyah: Ikan mati semua, Pak. Anak saya mandi di sini kemarin sore. Sekarang kulitnya merah seperti kena air panas.
-narrator: Di tepi sungai, seorang perempuan muda berdiri memeluk tas laptop hitam. Matanya bengkak, tetapi suaranya tidak bergetar.
-wulan: Saya Wulan. Istri Fajar Nugroho. Polisi bilang suami saya bunuh diri. Suami saya takut ketinggian. Dia tidak pernah naik menara pendingin, apalagi malam-malam.
-wulan: Seminggu sebelum meninggal, dia bilang mau lapor ke pemerintah soal sungai ini. Dia bilang, "Kalau aku kenapa-kenapa, bawa tas ini ke jaksa, jangan ke perusahaan."
-pratiwi: Pratiwi, dari universitas. Saya ambil sampel tadi pagi atas permintaan warga. Warna ini khas limpasan pengolahan bijih nikel laterit. Saya khawatir kromium heksavalen.
+narrator: Di tepi sungai, seorang perempuan memeluk tas laptop hitam. Matanya bengkak, tetapi suaranya tidak bergetar.
+wulan: Suami saya Fajar Nugroho. Polisi bilang dia bunuh diri. Dia takut ketinggian, Pak. Dia tidak pernah naik menara pendingin, apalagi malam-malam.
+wulan: Seminggu sebelum meninggal, dia mau lapor ke pemerintah soal sungai ini. Pesannya, "Kalau aku kenapa-kenapa, bawa tas ini ke jaksa, jangan ke perusahaan."
+pratiwi: Saya ambil sampel tadi pagi atas permintaan warga. Warna ini khas limpasan pengolahan bijih nikel laterit. Yang saya takutkan bukan warnanya, Pak, tapi yang tidak kelihatan: kromium heksavalen.
 ? Bagaimana bukti lingkungan diamankan?
 * [10 i+2 l+1 +b_sampel_independen +sampel_sah] Minta penyidik mengambil sampel resmi bersama ahli independen, dengan berita acara, koordinat, waktu, dan segel di setiap botol.
 > Botol-botol sampel disegel di tepi sungai, difoto dengan koordinat, dan dibawa ke laboratorium terakreditasi dengan pengawalan. Pratiwi menandatangani setiap label.
@@ -259,7 +259,7 @@ narrator: Dua laporan laboratorium terbentang berdampingan. Kiri: logo PT Sela N
 pratiwi: Saya tidak menuduh laboratorium mereka berbohong. Angka mereka mungkin benar. Pertanyaannya: air dari mana yang mereka periksa?
 narrator: Kamu membuka lampiran laporan perusahaan. Titik sampel: 2°41'12" LS, pada pukul 07.00. Di peta, titik itu tiga ratus meter di hulu saluran buangan smelter.
 andi: Mereka mengambil air sebelum air itu tercemar. Seperti mengukur suhu pasien di kakinya padahal demamnya di kepala.
-narrator: Di berita acara pengambilan sampel milik perusahaan, ada tanda tangan pengawas lingkungan. Tanda tangan itu bertanggal dua hari setelah kematiannya: Fajar Nugroho.
+narrator: Di berita acara pengambilan sampel milik perusahaan ada tanda tangan pengawas lingkungan: Fajar Nugroho. Tanggalnya dua hari setelah ia meninggal.
 ?? Penasihat hukum perusahaan sudah menyiapkan dua kambing hitam: tambang rakyat di hulu dan bengkel galangan di hilir. Pratiwi menyodorkan hasil enam titik sampel. Saluran mana yang memasukkan kromium itu ke Sungai Sela?
 # Kromium heksavalen di sepanjang Sungai Sela
 | Titik | Jarak dari hulu | Kadar (mg/L)
@@ -297,8 +297,8 @@ narrator: Di berita acara pengambilan sampel milik perusahaan, ada tanda tangan 
 @bg hospital
 @focus Ekshumasi dan autopsi ulang: hak keluarga dan pembuktian sebab kematian.
 @note Kematian Fajar dicatat sebagai bunuh diri tanpa autopsi lengkap. Penggalian jenazah untuk pemeriksaan forensik dilakukan penyidik dengan pemberitahuan dan persetujuan keluarga.
-narrator: Pemakaman di bukit kecil itu sunyi kecuali suara cangkul dan doa yang dibisikkan Wulan. Tenda biru menutupi liang dari pandangan warga yang berdiri di kejauhan.
-forensik: Saya dr. Yohanes. Saya tidak akan menebak, Pak Kasi. Saya hanya akan menuliskan apa yang ditunjukkan tubuh ini.
+narrator: Pemakaman di bukit kecil itu hening, selain bunyi cangkul dan doa yang dibisikkan Wulan. Tenda biru menutupi liang dari pandangan warga yang berdiri di kejauhan.
+forensik: Saya tidak akan menebak, Pak Kasi. Saya hanya akan menuliskan apa yang ditunjukkan tubuh ini.
 narrator: Dua hari kemudian, di ruang autopsi yang dingin, dr. Yohanes menunjuk layar dengan pena.
 forensik: Memar berpola di kedua pergelangan tangan. Seperti digenggam keras oleh tangan yang lebih besar. Patah tulang di lengan bawah tidak cocok dengan posisi jatuh bebas. Ia tidak melompat. Ia dijatuhkan, atau dipaksa.
 wulan: Saya sudah tahu. Tapi mendengarnya dari dokter... rasanya seperti dia meninggal dua kali.
@@ -326,7 +326,7 @@ reza: Pak Kasi, saya dengar soal autopsi. Ini akan jadi berita besar. Mau saya b
 @bg server
 @focus Ekstraksi bukti elektronik terenkripsi dan relevansi isi.
 @note Laptop Fajar memiliki folder terenkripsi. Isinya data lingkungan asli, surel internal, dan dokumen struktur kepemilikan perusahaan.
-narrator: Laboratorium yang sama tempat suara "Om J" pernah diputar. Dengung kipas server yang sama. Hanya saja kali ini kamu datang dengan pangkat yang berbeda dan beban yang lebih berat.
+narrator: Laboratorium yang sama, tempat suara "Om J" pernah diputar. Dengung kipas server yang sama. Yang berubah hanya pangkatmu, dan beratnya perkara yang kamu bawa.
 narrator [?bagas_pulih]: Seorang pemuda berkemeja laboratorium menoleh dan berdiri terlalu cepat. Bagas. Lebih tinggi, lebih tenang, dengan kartu magang di dadanya.
 bagas [?bagas_pulih]: Pak Jaksa! Saya magang di sini, semester lima. Saya... saya yang memecahkan enkripsi folder ini tadi malam. Kata sandinya "anaksungai" dengan tanggal lahir istrinya.
 narrator [!bagas_pulih]: Seorang teknisi muda menunjukkan folder yang sudah terbuka. Kata sandinya "anaksungai" dengan tanggal lahir istri Fajar.
@@ -346,10 +346,10 @@ narrator: Dokumen terakhir: bagan kepemilikan. PT Sela Nikel Perkasa, 51% PT Wir
 @bg smelter
 @focus Pemeriksaan saksi korporasi, pencegahan ke luar negeri, dan pelaku lapangan.
 @note Edmund Kael, warga negara Federasi Arvena, diperiksa sebagai saksi. Data kartu akses menunjukkan satpam kontrak naik ke menara pendingin bersama Fajar dan turun sendirian.
-narrator: Kantor direksi smelter dingin, putih, dan sunyi seperti ruang operasi. Dari jendela, cerobong-cerobong mengepulkan asap ke langit yang tidak pernah biru.
+narrator: Kantor direksi smelter putih, dingin, dan kedap suara. Dari jendelanya, cerobong-cerobong mengepulkan asap ke langit yang sudah lama lupa warna biru.
 kael: Pak Kasi {nama}. Selamat datang. Kami sangat berduka atas Fajar. Ia insinyur yang brilian, tetapi... rapuh. Kami sudah menawarkan konseling berkali-kali.
 kael [?b_email_kael]: Surel itu? Saya meminta penyesuaian metodologi pengambilan sampel. Itu diskusi teknis. Bahasa Indonesia saya mungkin terdengar terlalu keras.
-narrator: Kael bicara tanpa jeda, tanpa keringat, tanpa sekali pun menoleh ke pengacaranya. Ia memakai jam tangan yang menunjukkan dua zona waktu: Tanjung Sela dan sesuatu yang lain.
+narrator: Kael bicara tanpa jeda, tanpa keringat, dan tanpa sekali pun menoleh ke pengacaranya. Jam tangannya menunjukkan dua zona waktu: Tanjung Sela, dan sebuah tempat lain yang tidak ia sebutkan.
 andi: Pak, data kartu akses menara pendingin. Malam kematian Fajar, pukul 23.14, dua kartu naik: Fajar dan satpam bernama Sarmin dari PT Garda Sakti. Pukul 23.31, hanya satu kartu turun. Sarmin.
 narrator [?b_kobra_tato]: Garda Sakti. Anak usaha Garda Tagih. Perusahaan yang dulu mempekerjakan Kobra untuk menagih utang Bu Ratih.
 ? Apa yang kamu prioritaskan?
@@ -381,7 +381,7 @@ narrator [?b_kobra_tato]: Garda Sakti. Anak usaha Garda Tagih. Perusahaan yang d
 @note Edmund Kael meninggalkan Indonesia dengan pesawat carter dari bandara khusus kawasan industri, beberapa jam sebelum pencegahan berlaku. Pengacara SNP menawarkan perjanjian penundaan penuntutan.
 narrator: Kabar itu datang pukul enam pagi. Edmund Kael terbang pukul 04.10 dengan pesawat carter dari bandara khusus kawasan industri. Surat pencegahan berlaku pukul 08.00.
 reza: Sayang sekali, Pak. Kita terlambat empat jam. Birokrasi.
-narrator: Reza mengatakannya dengan wajah prihatin yang sempurna. Kamu mencatat, sekali lagi, bahwa permintaan pencegahan itu hanya diketahui lima orang di kantor ini.
+narrator: Wajah prihatin Reza nyaris sempurna. Kamu mencatat, sekali lagi, bahwa permintaan pencegahan itu hanya diketahui lima orang di kantor ini.
 narrator: Pukul sepuluh, tiga pengacara dari firma internasional duduk di ruang Kajari. Mereka membawa map tebal berlogo Meridian Resources.
 rusdi: Mereka menawarkan perjanjian penundaan penuntutan untuk korporasi. Pemulihan sungai empat ratus miliar, kompensasi warga, pemantau kepatuhan independen, dan pengakuan fakta. Syaratnya: semua penuntutan terkait insiden ini ditunda.
 pratiwi: Empat ratus miliar bisa memulihkan sungai. Tapi Fajar tidak bisa dipulihkan.
@@ -401,5 +401,5 @@ wulan: Mereka mau membeli kematian suami saya dengan kolam pengendapan limbah?
 > Nama Edmund Kael masuk daftar pencarian orang. Permintaan red notice dan bantuan timbal balik dikirim lewat jalur resmi. Kamu tahu itu akan lama. Kamu tidak tahu akan selama apa.
 ! Tersangka yang berada di luar negeri dapat dikejar melalui ekstradisi dan bantuan timbal balik dalam masalah pidana, yang dijalankan melalui otoritas pusat.
 * [4] Fokus pada Sarmin dan korporasi yang bisa dijangkau. Mengejar Kael ke luar negeri memakan waktu bertahun-tahun.
-> Kael hilang dari berkas. Tetapi namanya tidak hilang dari pikiranmu, dan tidak hilang dari jam tangan dua zona waktunya.
+> Kael hilang dari berkas. Tetapi pada malam-malam tertentu kamu masih memikirkan jam tangannya, dan bertanya-tanya kota mana yang ia tunggu paginya.
 ! Pelaku di luar negeri memang sulit dijangkau, tetapi menetapkan status hukumnya menjaga peluang penegakan hukum di kemudian hari.

@@ -5,8 +5,8 @@
 // =====================================================================
 
 @@CAST
-bondan | Bondan Satria | BS | Adik ipar Presiden · mantan bendahara tim kampanye | Bendahara Kampanye | #b39f86 | short glasses | Bondan Satria, adik ipar Presiden. Mantan bendahara tim kampanye yang menyimpan setiap kuitansi dalam map plastik menurut tanggal.
-utami | Utami Rahayu | UR | Menteri Sekretaris Negara | Mensesneg | #b7a6b8 | hijab glasses | Utami Rahayu, Menteri Sekretaris Negara. Mengatur jadwal Presiden sampai hitungan menit, dan pintu Istana sampai hitungan engsel.
+bondan | Bondan Satria | BS | Adik ipar Presiden · mantan bendahara tim kampanye | Bendahara Kampanye | #b39f86 | short glasses | Di keluarga itu hanya ia yang suka mencatat. Karena itulah uang kampanye dititipkan kepadanya.
+utami | Utami Rahayu | UR | Menteri Sekretaris Negara | Mensesneg | #b7a6b8 | hijab glasses | Mengatur jadwal Presiden sampai hitungan menit, dan pintu Istana sampai hitungan engsel.
 @@END
 
 // ---------------------------------------------------------------------
@@ -66,7 +66,7 @@ narrator: Pukul tiga pagi, ruanganmu terang seperti siang. Di layar, berita dari
 varga: (dalam siaran pers) Kami tidak menuduh siapa pun. Kami hanya menunjukkan bahwa institusi nasional tidak mampu memeriksa pemimpinnya sendiri. Itulah sebabnya dunia membutuhkan Pasal 9.
 maya: Ada yang memotret lemari besi kita, Pak. Dari dalam. Dan dua puluh negara yang kemarin mendukung kajian kita sekarang menunggu jawaban.
 narrator: Ponselmu berdering. Presiden. Kamu belum mengangkatnya.
-? Apa yang kamu lakukan pagi ini?
+? Ponsel masih berdering, dan dunia menunggu kalimat pertamamu. Apa yang kamu katakan pagi ini?
 * [8 i+2 l+1 +istana_diselidiki +bondan_tersangka +presiden_saksi +penundaan_diakui ->7304] Akui bahwa penundaan itu keliru dan tanggung jawabmu. Buka penyelidikan hari ini, dan periksa kebocorannya.
 > Konferensi persmu pukul tujuh pagi berlangsung enam menit. Kalimat pertamanya: "Saya menunda, dan saya keliru." Bondan ditetapkan tersangka pukul sepuluh. Presiden diperiksa sebagai saksi dua hari kemudian. Di Jenewa, Varga kehilangan satu kalimat favoritnya.
 ! Pimpinan lembaga yang mengakui kekeliruan dan segera memperbaikinya melalui proses hukum menjaga kepercayaan pada institusi. Kebocoran dokumen dari dalam lembaga harus diperiksa sebagai pelanggaran.
@@ -91,7 +91,7 @@ maya: Bondan minta status saksi pelaku yang bekerja sama, Pak. Dan Istana menany
 utami: (telepon) Pak Jaksa Agung, Presiden bertanya kapan beliau perlu datang. Tapi saya pribadi minta Bapak menimbang: tiga minggu lagi pemungutan suara Konvensi. Bisakah kita bicara di Istana malam ini? Lewat pintu samping saja.
 ? Bagaimana kamu menangani Bondan dan Presiden?
 * [10 i+3 l+2 +bondan_tersangka +presiden_saksi] Tetapkan Bondan tersangka, panggil Presiden sebagai saksi lewat surat resmi, dan tolak pertemuan lewat pintu samping.
-> Bondan menandatangani berita acara dengan tangan gemetar dan berkata terima kasih, entah untuk apa. Dua jam kemudian, surat dari Istana tiba: Presiden akan datang ke Gedung Bundar, Senin pukul sembilan, "seperti saksi lain".
+> Bondan menandatangani berita acara, menyusun kembali kuitansinya menurut tanggal, lalu berkata terima kasih, entah untuk apa. Dua jam kemudian, surat dari Istana tiba: Presiden akan datang ke Gedung Bundar, Senin pukul sembilan, "seperti saksi lain".
 ! Tidak ada pengecualian hukum acara bagi keluarga pejabat. Saksi pelaku yang bekerja sama dapat memperoleh perlakuan khusus bila memenuhi syarat dan bukan pelaku utama. Presiden dapat dimintai keterangan sebagai saksi; pemeriksaan yang tercatat dan terbuka secara prosedur menjaga kepercayaan publik.
 * [5 +bondan_tersangka] Tetapkan Bondan tersangka. Presiden tidak perlu diperiksa; ia sudah menulis dengan tangannya sendiri bahwa ia tidak tahu.
 > Bondan ditahan. Media bertanya mengapa Presiden tidak diperiksa, dan pertanyaan itu menjadi judul utama di Jenewa: "Jaksa Agung Melindungi Atasannya."
@@ -112,9 +112,9 @@ narrator: Ruang kerja Mensesneg berbau kertas baru dan teh melati yang sudah din
 utami: Presiden tidak tahu saya mengundang Bapak. Dengar dulu. Tunda pemeriksaan Bondan sampai Konvensi selesai. Tiga minggu saja. Sebagai gantinya, draf ini: Peraturan Presiden tentang kewenangan khusus Jaksa Agung untuk memberantas jaringan asing. Tanpa batas waktu.
 utami: Bapak bisa menghabisi sisa Kanopi dengan ini. Bukankah itu yang Bapak mau sejak Waringin?
 narrator: Draf itu rapi. Pasal 4-nya memberi Jaksa Agung wewenang memblokir rekening dan menyadap "tanpa persetujuan pengadilan dalam keadaan mendesak". Keadaan mendesak tidak didefinisikan.
-? Apa jawabanmu?
+? Semua yang pernah kamu inginkan sejak Waringin ada di map itu, kecuali hakim. Apa jawabanmu?
 * [8 i+2 l+1 +presiden_saksi +pintu_samping_dicatat ->7303] Tolak keduanya, catat pertemuan ini, dan minta Presiden hadir sebagai saksi seperti warga lain.
-> Utami menatapmu lama, lalu memasukkan draf itu ke mesin penghancur kertas sendiri. "Presiden bilang Bapak akan menjawab begitu. Saya kalah taruhan." Catatanmu tentang malam ini panjangnya satu halaman, termasuk soal teh melati yang dingin.
+> Utami menatapmu lama, lalu memasukkan sendiri draf itu ke mesin penghancur kertas. "Bertahun-tahun saya mengatur pintu Istana," katanya. "Baru kali ini ada yang menolak dibukakan." Catatanmu tentang malam itu panjangnya satu halaman, termasuk soal teh melati yang dingin.
 ! Pertemuan yang terlanjur terjadi harus didokumentasikan agar tidak menjadi celah intervensi. Kewenangan penegakan hukum tanpa pengawasan pengadilan bertentangan dengan negara hukum, sekalipun ditawarkan untuk tujuan baik.
 * [3 i-3 +istana_ditunda ->7352] Setujui penundaan tiga minggu demi Konvensi, tetapi tolak draf kewenangan khusus itu dengan tegas.
 > Kamu pulang pukul satu dini hari. Pukul tiga, ponsel Maya berdering: "Pak, Jenewa."
@@ -141,7 +141,7 @@ arifin: Satu pertanyaan, di luar berita acara. Haruskah saya mundur? Kalau saya 
 > Pemeriksaan selesai dalam satu jam. Pengacara Bondan kelak memakai durasi itu di persidangan: "Klien saya diperiksa sembilan jam. Presiden satu jam."
 ! Penghormatan kepada jabatan tidak boleh mengurangi kelengkapan pemeriksaan. Perbedaan perlakuan akan dipakai untuk meragukan objektivitas perkara.
 * [2 i-3] Siapkan ruang khusus di lantai pimpinan, dan biarkan staf Istana menyusun draf jawabannya lebih dulu agar tidak keliru.
-> Berita acara itu rapi sekali. Terlalu rapi. Ketika dibacakan di persidangan Bondan, hakim bertanya siapa yang mengetiknya.
+> Berita acara itu selesai tanpa satu pun coretan. Ketika dibacakan di persidangan Bondan, hakim bertanya siapa yang mengetiknya.
 ! Keterangan saksi harus diberikan sendiri dan dicatat penyidik, bukan disusun pihak lain.
 ? Apa jawabanmu atas pertanyaan Presiden di luar berita acara?
 * [10 i+3 l+3 +presiden_bertahan] Itu urusan nurani dan politiknya, bukan nasihat jaksa. Tetapi mundur karena skor mesin justru membenarkan Pasal 9.
@@ -249,14 +249,14 @@ nadia: Pertanyaan saya sederhana, Pak Jaksa Agung. Kenapa kami harus percaya kej
 @bg night
 @focus Pelaku yang berbalik: kebenaran sebagai kunci, perlindungan, dan pertanggungjawaban yang tetap berjalan.
 @note Malam sebelum pemungutan suara, Endah memintamu bertemu di sebuah masjid kecil di belakang gedung Konvensi. Kamu membawa berkas Sumarni.
-narrator: Masjid kecil itu sepi, hanya seorang marbot yang menyapu teras. Endah duduk di serambi dengan mukena abu-abu, agenda kecilnya di pangkuan. Ia tampak lebih tua dari sepuluh tahun lalu. Ia tampak sangat lelah.
+narrator: Masjid kecil itu sepi, hanya seorang marbot yang menyapu teras. Endah duduk di serambi dengan mukena abu-abu, agenda kecilnya di pangkuan. Dulu ia yang mengajarimu duduk tegak di depan hakim. Malam ini punggungnya sendiri yang membungkuk.
 penenun [?istana_kaca]: Aku melihat konferensi persmu. Kamu memeriksa Presidenmu sendiri sepuluh hari sebelum pemungutan suara. Varga bersumpah tidak ada jaksa di dunia yang berani melakukannya. Aku juga dulu percaya itu.
 penenun: Besok semuanya selesai, {nama}. Atau dimulai. Aku hanya ingin melihatmu sekali lagi, sebelum dunia berubah.
 narrator [?b_ponsel_lokasi]: Kamu meletakkan berkas di antara kalian: foto Sumarni, pesan "pindahkan mobil saya", dan data operator.
 you [?b_ponsel_lokasi]: Pukul 07.12 ponsel Ibu ada di kantor Kanopi Advisory. Ibu sudah di bandara sejak 06.30. Mereka memakai nama Ibu untuk menyuruh perempuan yang membersihkan ruangan Ibu setiap pagi masuk ke mobil itu.
-narrator [?b_ponsel_lokasi]: Endah membaca berkas itu tiga kali. Tangannya mulai gemetar. "Mereka bilang mobil itu kosong. Varga bersumpah padaku, mobil itu kosong." Ia menangis tanpa suara, seperti orang yang sudah lupa caranya.
+narrator [?b_ponsel_lokasi]: Endah membaca berkas itu tiga kali. Pada kali ketiga, kertasnya bergetar. "Mereka bilang mobil itu kosong. Varga bersumpah padaku, mobil itu kosong." Ia menangis tanpa suara, seperti orang yang sudah lupa caranya.
 narrator [!b_ponsel_lokasi]: Kamu menunjukkan foto Sumarni. Endah menatapnya lama. "Aku tidak tahu siapa dia. Varga bilang mobil itu kosong." Kamu tidak punya bukti yang bisa membantahnya. Ia menutup berkas itu dan berdiri.
-? Apa yang kamu lakukan?
+? Gurumu baru tahu untuk apa namanya dipakai, atau pura-pura baru tahu. Apa yang kamu minta darinya?
 * [10 i+3 l+3 ?b_ponsel_lokasi +endah_berbalik +b_kunci_penenun] Minta ia mundur dari komisi, bersaksi besok, dan menyerahkan arsipnya. Katakan jujur bahwa ia tetap akan diadili.
 > Endah membuka agenda kecilnya dan merobek halaman terakhir: tujuh lingkaran, satu bertuliskan "E.L.", kini ia coret. Ia menyerahkan diska kecil dari balik mukenanya. "Arsip Weaver Trust. Perintah Varga untuk infus Presidenmu. Perintah untuk Simpang Lima. Asal-usul data LUMEN. Aku akan bersaksi. Lalu adili aku, muridku. Dengan berita acara yang rapi."
 ! Pelaku yang bersedia bersaksi dapat dilindungi, tetapi pertanggungjawaban pidananya tetap berjalan. Pengunduran diri dari jabatan organisasi dapat mengakhiri kekebalan fungsional untuk perbuatan di luar tugas resmi.

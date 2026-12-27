@@ -16,6 +16,8 @@
  *
  * 4. Menghitung ulang jawaban setiap teka-teki (scripts/check-puzzles.mjs).
  * 5. Menjaga agar jawaban terbaik tidak bisa ditebak dari panjang teksnya.
+ * 6. Menjaga perkenalan tokoh: "Jaksa Muda" hanya untuk pangkat III/d, dan
+ *    nama atau jabatan tokoh tidak dijelaskan dua kali saat ia baru muncul.
  *
  *   node scripts/check-story.mjs            # pemeriksaan standar
  *   node scripts/check-story.mjs --runs=2000 # simulasi lebih banyak
@@ -310,6 +312,39 @@ D.endings.forEach((e) => {
   if (e.kind === 'early') problem(`ending cepat "${e.id}" tidak pernah tercapai`);
   else warn(`ending ${e.kind} "${e.id}" tidak tercapai dalam simulasi (mungkin butuh kombinasi pilihan khusus)`);
 });
+
+/* ---------- 6. perkenalan tokoh ---------- */
+// "Jaksa Muda" adalah pangkat (III/d). Huruf kecil berarti "jaksa yang masih
+// muda" dan mudah disalahpahami, jadi naskah memakai kata lain untuk itu.
+const YOUNG = /\b[Jj]aksa(-jaksa)? muda\b/;
+(function scan(value, where) {
+  if (typeof value === 'string') {
+    if (YOUNG.test(value)) problem(`${where}: "jaksa muda" rancu dengan pangkat Jaksa Muda (III/d), pakai "jaksa baru" atau kata lain`);
+  } else if (value && typeof value === 'object') {
+    Object.keys(value).forEach((k) => scan(value[k], `${where}/${value[k] && value[k].id ? value[k].id : k}`));
+  }
+}(D, 'naskah'));
+// Papan nama sudah menampilkan nama dan jabatan. Keterangan tokoh dan kalimat
+// pertamanya harus menambah hal baru, bukan mengulangnya.
+const nameWords = (c) => c.name.split(/[^\p{L}]+/u).filter((w) => w.length >= 4);
+const hasWord = (text, w) => new RegExp(`(^|[^\\p{L}])${w}($|[^\\p{L}])`, 'u').test(text);
+const ROLE_IN_INTRO_OK = new Set(['kirana']); // papan namanya hanya "Merpati"
+const introduced = new Set();
+Object.keys(D.cast).forEach((key) => {
+  const c = D.cast[key];
+  if (!c.intro) return;
+  if (nameWords(c).some((w) => hasWord(c.intro, w))) problem(`tokoh ${key}: keterangan mengulang namanya`);
+  const intro = c.intro.toLowerCase();
+  const repeated = `${c.role} · ${c.label || ''}`.toLowerCase().split('·').map((p) => p.trim())
+    .find((p) => p.includes(' ') && intro.includes(p));
+  if (repeated && !ROLE_IN_INTRO_OK.has(key)) problem(`tokoh ${key}: keterangan mengulang jabatannya ("${repeated}")`);
+});
+D.chapters.forEach((ch) => ch.beats.forEach((b) => {
+  const c = D.cast[b.who];
+  if (!c || introduced.has(b.who)) return;
+  introduced.add(b.who);
+  if (nameWords(c).some((w) => hasWord(b.text, w))) problem(`bab ${ch.id}: ${b.who} menyebut namanya sendiri di kalimat pertama, padahal papan nama sudah menampilkannya`);
+}));
 
 /* ---------- laporan ---------- */
 console.log(`Cerita: ${D.sagas.length} saga · ${D.chapters.length} bab · ${D.endings.length} ending · ${RUNS} simulasi acak per saga`);
