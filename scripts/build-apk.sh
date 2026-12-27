@@ -7,6 +7,7 @@ cd "$ROOT/android"
 VERSION="$(sed -n "s/.*versionName '\([^']*\)'.*/\1/p" app/build.gradle | head -1)"
 APK_NAME="JAKSA-Penjaga-Keadilan-v${VERSION}.apk"
 
+node "$ROOT/scripts/build-pwa.mjs" --periksa
 ./gradlew assembleRelease --no-daemon
 
 mkdir -p "$ROOT/download"

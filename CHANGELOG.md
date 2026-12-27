@@ -2,6 +2,35 @@
 
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/).
 
+## [12.6.0] - 2026-12-27
+
+### Tampilan
+
+- **Nama di Pohon Perkara terbaca lagi**. Mode gelap paksa di sebagian peramban
+  ponsel membalik garis tepi nama menjadi putih tebal; garis itu dihapus, dan
+  benang merah kini berhenti di belakang nama.
+- Di ponsel dan tablet, Pohon Perkara mengikuti lebar layar sehingga tidak perlu
+  digeser ke samping dan tidak ada nama yang terpotong.
+- **Tanda pangkat** tetap coklat dan kuning sesuai ketentuan pada peramban yang
+  memaksakan mode gelap; sebelumnya dasarnya berubah menjadi krem.
+- Notifikasi kecil tidak lagi menutupi tab berkas, dan teks sekunder lebih terang.
+
+### Pemasangan
+
+- **Bisa dipasang dari web (PWA)** di Android, iPhone, iPad, Windows, Mac, dan
+  Linux, dengan ikon baru dan tombol **Pasang aplikasi** di layar judul.
+- **Main tanpa internet**: sesudah dipasang, semua gambar disimpan ke perangkat.
+  Pembaruan datang sendiri dan hanya mengunduh yang berubah.
+- Halaman unduhan disusun ulang: pasang dari web lebih dulu, lalu berkas APK.
+- **APK 12.6.0** bisa dipasang langsung di atas APK 12.5.0 tanpa kehilangan
+  simpanan.
+
+### Teknis
+
+- `npm run build:pwa` menandai JS dan CSS dengan sidik isinya dan menulis daftar
+  berkas luring di `sw.js`; CI memeriksa keduanya.
+- Versi menjadi **12.6.0** (`versionCode 61`).
+
 ## [12.5.0] - 2026-12-27
 
 Cerita kini benar-benar dibuka sebagai calon jaksa, dan semua yang belum dicapai

@@ -5,7 +5,7 @@ lalu dikompilasi menjadi `js/vn-data.js` (`window.VN_DATA`) yang dibaca mesin
 `js/vn.js`. Jangan mengedit `js/vn-data.js` dengan tangan.
 
 ```bash
-npm run build:story   # kompilasi story/*.txt -> js/vn-data.js
+npm run build:story   # kompilasi story/*.txt -> js/vn-data.js, lalu perbarui sw.js
 npm run check:story   # validasi + simulasi ribuan permainan
 node scripts/build-story.mjs --check   # validasi saja, tanpa menulis
 ```

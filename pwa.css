@@ -1,0 +1,17 @@
+/* Tombol dan petunjuk pemasangan aplikasi (dipakai layar judul dan halaman unduhan). */
+.btn-pasang { display: inline-flex; align-items: center; gap: 9px; min-height: 42px; padding: 7px 15px 7px 12px; border: 1px solid rgba(240, 195, 90, 0.6); border-radius: 999px; background: rgba(35, 71, 59, 0.82); color: #fff3d0; font: inherit; font-size: 14px; font-weight: 600; line-height: 1.1; cursor: pointer; }
+.btn-pasang[hidden] { display: none; }
+.btn-pasang:hover, .btn-pasang:focus-visible { border-color: #ffe19a; background: rgba(48, 94, 78, 0.95); }
+.btn-pasang svg { width: 19px; height: 19px; fill: none; stroke: #f0c35a; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.pasang-tirai { position: fixed; top: 0; right: 0; bottom: 0; left: 0; z-index: 200; display: flex; align-items: center; justify-content: center; padding: calc(16px + env(safe-area-inset-top)) 16px calc(16px + env(safe-area-inset-bottom)); overflow-y: auto; background: rgba(3, 8, 6, 0.8); }
+.pasang-kartu { width: min(440px, 100%); margin: auto; padding: 24px 22px 22px; border: 1px solid rgba(240, 202, 106, 0.42); border-radius: 16px; background: #11201b; color: #f7f1e3; font-size: 15.5px; line-height: 1.55; box-shadow: 0 18px 50px rgba(0, 0, 0, 0.5); }
+.pasang-kartu h2 { margin: 0 0 6px; color: #fff7e2; font: 400 25px/1.2 "Marcellus", Georgia, serif; }
+.pasang-kartu p { margin: 0; color: #d8d4c4; }
+.pasang-kartu ol, .pasang-kartu ul { margin: 16px 0; padding: 0; list-style: none; counter-reset: langkah; }
+.pasang-kartu li { position: relative; margin: 0 0 12px; padding-left: 40px; counter-increment: langkah; }
+.pasang-kartu li::before { content: counter(langkah); position: absolute; left: 0; top: 0; width: 27px; height: 27px; border: 1px solid #f0c35a; border-radius: 50%; color: #ffe19a; font-size: 14px; font-weight: 700; line-height: 25px; text-align: center; }
+.pasang-kartu ul li::before { content: "•"; }
+.pasang-kartu b { color: #ffe19a; }
+.pasang-kartu i { color: #c8c5b5; font-style: normal; }
+.pasang-kartu .pasang-catatan { margin-bottom: 16px; padding: 10px 12px; border-left: 2px solid #f0c35a; background: rgba(240, 195, 90, 0.08); font-size: 14px; }
+.pasang-kartu button { width: 100%; min-height: 48px; border: 0; border-radius: 10px; background: linear-gradient(180deg, #ffd879, #dba53a); color: #251a05; font: inherit; font-weight: 700; cursor: pointer; }

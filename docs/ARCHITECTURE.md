@@ -10,8 +10,8 @@ story/*.txt ──(scripts/build-story.mjs)──► js/vn-data.js ──► js/
 ```
 
 - `index.html` memuat `vn.css`, `profile.css`, `js/audio.js`, `js/profile.js`,
-  `js/vn-data.js`, `js/vn-media.js`, dan `js/vn.js`. Parameter `?v=` pada aset dinaikkan setiap
-  rilis agar cache browser dan WebView tidak memakai berkas lama.
+  `js/vn-data.js`, `js/vn-media.js`, `js/vn.js`, dan `js/pwa.js`. Parameter `?v=` pada JS dan CSS berisi sidik isi berkas dan
+  ditulis oleh `npm run build:pwa`, jadi peramban tidak pernah memakai berkas lama.
 - `classic.html` memuat `styles.css`, `unslop.css`, `profile.css`, `klasik.css`,
   `js/profile.js`, `js/color_arcs.js`, `js/data.js`, dan `js/game.js`.
 - `vn.html` hanya mengalihkan ke `index.html`.
@@ -19,6 +19,31 @@ story/*.txt ──(scripts/build-story.mjs)──► js/vn-data.js ──► js/
 
 Tidak ada framework, bundler, atau CDN. Font (`fonts/`) dan gambar (`img/`)
 ikut di repositori. Semua aset dimuat dari repositori yang sama sehingga game berjalan penuh tanpa internet.
+
+## Pemasangan dari web dan mode luring
+
+`manifest.webmanifest` dan `sw.js` membuat situs ini bisa dipasang (PWA) dan
+dimainkan tanpa internet. Semua jalurnya relatif, jadi berjalan di subfolder
+GitHub Pages.
+
+- **Halaman** (`index.html`, `classic.html`, `download.html`): jaringan dulu supaya
+  pemain selalu mendapat versi terbaru. Simpanan dipakai bila luring atau bila
+  jaringan tidak menjawab dalam 4 detik.
+- **Berkas inti** (JS, CSS, font; ± 2,4 MB): disimpan saat service worker dipasang,
+  satu cache per versi (`jaksa-pk-inti-<versi>`).
+- **Gambar** (± 12 MB): cache tersendiri (`jaksa-pk-gambar`) dengan sidik per
+  gambar, jadi pembaruan hanya mengunduh gambar yang berubah. Pengunjung biasa
+  hanya menyimpan gambar yang tampil; sesudah game dipasang, `js/pwa.js` meminta
+  semua gambar yang belum ada, kecuali perangkat memakai mode hemat data.
+- Berkas di `download/` tidak pernah disimpan.
+- `js/pwa.js` tidak aktif di dalam APK (`window.JaksaAndroid`) dan Electron.
+- Di iOS, simpanan Safari terpisah dari simpanan aplikasi yang terpasang.
+
+Peramban seperti Samsung Internet dapat memaksakan mode gelapnya sendiri dan
+membalik warna gelap pada teks. Jangan memakai garis tepi gelap (`stroke`,
+`text-stroke`) untuk membuat teks terbaca; beri latar atau kosongkan ruang di
+belakangnya. Bidang gelap pada SVG juga dibalik; gambar bidang itu dengan latar CSS
+seperti pada `.pangkat`.
 
 ## Naskah dan compiler
 
@@ -257,6 +282,8 @@ atau memicu `pagehide`. Saat berpindah profil halaman dimuat ulang, dan flag
   basi, akhir cepat yang tidak tercapai, perkenalan tokoh yang mengulang nama
   atau jabatannya, atau "jaksa muda" yang bukan pangkat.
 - `python3 scripts/check_links.py` memeriksa tautan lokal dan checksum APK.
+- `npm run check:pwa` gagal bila tanda versi, daftar berkas di `sw.js`, ikon, atau
+  ukuran di manifest tidak cocok dengan isi repositori.
 - CI (`.github/workflows/ci.yml`) menjalankan semuanya, lalu membangun APK.
 
 ## Desktop Windows
@@ -301,7 +328,8 @@ ada. Untuk keystore sendiri, salin `android/keystore.properties.example`.
    galat maupun peringatan.
 3. Perbarui statistik di `README.md`, `download.html`, dan `docs/STORY.md`
    bila jumlah bab, cabang, atau akhir berubah.
-4. Naikkan parameter `?v=` aset di `index.html`.
+4. Jalankan `npm run build:pwa` bila HTML, CSS, JS, atau gambar berubah
+   (`build:story` sudah menjalankannya).
 5. Uji alur di browser, lalu build ulang APK dan paket Windows agar aset baru
    ikut terkemas.
 
@@ -319,5 +347,7 @@ ada. Untuk keystore sendiri, salin `android/keystore.properties.example`.
 - Mulai saga yang sudah terbuka dari menu **Pilih Saga**.
 - Uji mode klasik di `classic.html`.
 - Uji ukuran layar 390×844 dan desktop.
+- Pasang dari web, tunggu kabar "Semua gambar tersimpan", matikan internet, lalu
+  mainkan satu bab yang belum pernah dibuka.
 - Build Windows, ekstrak ZIP, lalu uji mulai bab, lanjut dialog, simpan, dan
   buka tautan referensi eksternal.

@@ -242,25 +242,24 @@
     var t = b.bars ? b.bars + ' balok kuning' : b.flowers ? b.flowers + ' melati kuning' : b.stars + ' bintang emas bersudut tiga';
     return t + (info.komando ? ', lis merah tanda pangkat komando' : ', lis coklat tua');
   }
+  // Dasar tanda pangkat digambar oleh CSS (.pangkat), bukan SVG: mode gelap paksa membalik isian SVG yang gelap.
   function badgeSvg(rank) {
     var info = badgeSpec(rank);
     var s = info.spec;
     var body = '';
     var i, n;
     if (s.cadet) {
-      return '<svg viewBox="0 0 40 56" aria-hidden="true" focusable="false">' +
-        '<path d="M9 2h22l2.6 52H6.4z" fill="#0c0b0a" stroke="#f0b51f" stroke-width="2"/>' +
+      return '<span class="pangkat is-siswa"><svg viewBox="0 0 40 56" aria-hidden="true" focusable="false">' +
         '<path d="M7.6 27.5h24.8" stroke="#f0b51f" stroke-width="1.6"/>' + logo(20, 15.5, 7) +
         '<text x="20" y="38.5" text-anchor="middle" font-family="Arial Narrow, Arial, sans-serif" font-weight="700" font-size="9" textLength="19" lengthAdjust="spacingAndGlyphs" fill="#f0b51f">PPPJ</text>' +
-        '<text x="20" y="49.5" text-anchor="middle" font-family="Arial Narrow, Arial, sans-serif" font-weight="700" font-size="9" fill="#f0b51f">VIII</text></svg>';
+        '<text x="20" y="49.5" text-anchor="middle" font-family="Arial Narrow, Arial, sans-serif" font-weight="700" font-size="9" fill="#f0b51f">VIII</text></svg></span>';
     }
     if (s.bars) for (i = 0, n = s.bars; i < n; i += 1) body += '<rect x="12" y="' + (29 - (n - 1) * 3.6 + i * 7.2) + '" width="16" height="4.4" rx=".8" fill="#e9bd22" stroke="#fbe38a" stroke-width=".4"/>';
     if (s.flowers) for (i = 0, n = s.flowers; i < n; i += 1) body += flower(20, (n > 2 ? 30.6 : 31) - (n - 1) * 4.7 + i * 9.4, n > 2 ? 4 : 4.7);
     if (s.stars) for (i = 0, n = s.stars; i < n; i += 1) body += star(20, (n === 4 ? 25.4 : 27.5) - (n - 1) * 5.2 + i * 10.4, 6.6);
-    return '<svg viewBox="0 0 40 56" aria-hidden="true" focusable="false">' +
-      '<path d="M9 2h22l2.6 52H6.4z" fill="#4a3020" stroke="' + (info.komando ? '#e0201c' : '#2f1d12') + '" stroke-width="' + (info.komando ? 2.2 : 1.4) + '" stroke-linejoin="round"/>' +
+    return '<span class="pangkat' + (info.komando ? ' is-komando' : '') + '"><svg viewBox="0 0 40 56" aria-hidden="true" focusable="false">' +
       (s.stars ? '' : logo(20, 10.2, 5.4)) + body +
-      '<text x="20" y="51" text-anchor="middle" font-family="Arial Narrow, Arial, sans-serif" font-weight="700" font-size="7.4" textLength="20" lengthAdjust="spacingAndGlyphs" fill="' + (s.stars ? '#f3dfa0' : '#e9bd22') + '">JAKSA</text></svg>';
+      '<text x="20" y="51" text-anchor="middle" font-family="Arial Narrow, Arial, sans-serif" font-weight="700" font-size="7.4" textLength="20" lengthAdjust="spacingAndGlyphs" fill="' + (s.stars ? '#f3dfa0' : '#e9bd22') + '">JAKSA</text></svg></span>';
   }
   // Logo Kejaksaan yang disederhanakan: timbangan dan pedang di dalam padi dan kapas.
   function logo(cx, cy, r) {
@@ -1582,6 +1581,7 @@
     if (document.body.dataset.screen === 'game') save();
   }
   document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden') persist(); });
+  window.addEventListener('jaksa:kabar', function (e) { toast(e.detail); }); // dari js/pwa.js
   window.addEventListener('pagehide', persist);
 
   // API kecil untuk uji otomatis.

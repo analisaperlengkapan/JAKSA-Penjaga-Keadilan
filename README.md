@@ -12,7 +12,7 @@ terungkap ketika kamu sampai di sana.
 > adalah fiksi untuk edukasi. Game ini bukan produk resmi dan tidak berafiliasi
 > dengan Kejaksaan RI.
 
-## Ringkasan (versi 12.5.0)
+## Ringkasan (versi 12.6.0)
 
 - **7 saga**, **32 akta**, **217 bab** (165 bab utama dan 52 cabang)
 - **17 jenjang jabatan**, dimulai dari calon jaksa, dengan mutasi antarsatuan
@@ -29,7 +29,9 @@ terungkap ketika kamu sampai di sana.
 - **Seragam, tanda pangkat, dan atribut Kejaksaan** mengikuti Peraturan
   Kejaksaan 4/2021, dan berganti sesuai jabatan serta adegan
 - Mode **visual novel** dan **mode klasik** berbasis kuis
-- Versi web, **APK Android offline**, dan **aplikasi desktop Windows portable**
+- Bisa **dipasang dari web (PWA)** di Android, iPhone, iPad, Windows, dan Mac,
+  serta dimainkan tanpa internet; tersedia juga **APK Android** dan **aplikasi
+  desktop Windows portable**
 
 ## Cerita
 
@@ -72,7 +74,7 @@ dan mengubah akhir final.
 - Tampilan sinematik satu layar penuh: tokoh berhadapan di depan foto lokasi,
   suasana mengikuti jam kejadian, dan protagonis menua seiring kariernya.
 - Barang bukti tampil sebagai foto di hasil keputusan dan di Papan Bukti.
-- Seluruh aset dimuat lokal; tidak membutuhkan CDN atau koneksi internet.
+- Seluruh aset dimuat dari repositori ini, tanpa CDN.
 
 ## Tangkapan layar
 
@@ -101,19 +103,35 @@ Skrip hanya mendengarkan localhost. Untuk menguji dari perangkat lain di jaringa
 tepercaya, set `JAKSA_HOST=0.0.0.0` secara sadar; jangan buka server ke jaringan
 publik karena folder repositori dapat memuat konfigurasi lokal.
 
-### Versi Android
+### Memasang dari web (PWA)
+
+Buka [versi web](https://analisaperlengkapan.github.io/JAKSA-Penjaga-Keadilan/),
+lalu ketuk **Pasang aplikasi** di layar judul, atau:
+
+- **Android**: menu Chrome atau Samsung Internet, lalu **Instal aplikasi** atau
+  **Tambahkan ke layar utama**.
+- **iPhone dan iPad**: tombol **Bagikan**, lalu **Tambah ke Layar Utama**.
+  Simpanan di Safari tidak ikut pindah ke aplikasi yang terpasang.
+- **Windows, Mac, Linux**: ikon pasang di kolom alamat Chrome atau Edge, atau
+  **File → Tambahkan ke Dock** di Safari.
+
+Saat pertama kali dibuka sesudah dipasang, semua gambar (± 12 MB) disimpan ke
+perangkat. Setelah itu seluruh game, termasuk Mode Klasik, berjalan tanpa
+internet dan memperbarui diri sendiri setiap kali ada versi baru.
+
+### Versi Android (APK)
 
 Halaman unduhan: **`download.html`**
 
 APK yang saat ini tersimpan di repositori:
 
-- Berkas: [`download/JAKSA-Penjaga-Keadilan-v12.5.0.apk`](download/JAKSA-Penjaga-Keadilan-v12.5.0.apk) (± 13 MB)
-- Versi: **12.5.0** (`versionCode 60`), isinya sama dengan versi web
+- Berkas: [`download/JAKSA-Penjaga-Keadilan-v12.6.0.apk`](download/JAKSA-Penjaga-Keadilan-v12.6.0.apk) (± 13 MB)
+- Versi: **12.6.0** (`versionCode 61`), isinya sama dengan versi web
 - Minimum Android: **6.0 (API 23)**
-- SHA-256: lihat [`download/JAKSA-Penjaga-Keadilan-v12.5.0.apk.sha256`](download/JAKSA-Penjaga-Keadilan-v12.5.0.apk.sha256)
+- SHA-256: lihat [`download/JAKSA-Penjaga-Keadilan-v12.6.0.apk.sha256`](download/JAKSA-Penjaga-Keadilan-v12.6.0.apk.sha256)
 
-Bila versi 11 sudah terpasang, hapus dulu aplikasi lamanya: sertifikatnya berbeda
-sehingga Android menolak pembaruan langsung. Simpanan di aplikasi lama ikut
+APK 12.5.0 bisa langsung diperbarui dengan APK ini. Versi 11 harus dihapus dulu:
+sertifikatnya berbeda sehingga Android menolak pembaruan langsung. Simpanan di aplikasi lama ikut
 terhapus. Untuk membuat APK sendiri, jalankan `./scripts/build-apk.sh` (lihat
 **Build APK**).
 
@@ -131,7 +149,7 @@ npm run build:windows
 Hasil build:
 
 ```text
-download/JAKSA-Penjaga-Keadilan-v12.5.0-windows-x64.zip
+download/JAKSA-Penjaga-Keadilan-v12.6.0-windows-x64.zip
 ```
 
 Ekstrak ZIP, lalu jalankan `JAKSA-Penjaga-Keadilan.exe`. Progres permainan disimpan di `localStorage` Electron, dipisahkan per profil pemain. Tautan peraturan eksternal dibuka di browser default.
@@ -145,12 +163,16 @@ Arsip Windows berukuran besar sehingga tidak di-commit ke Git. Build memerlukan 
 ├── index.html                 # Entry point visual novel
 ├── classic.html               # Mode klasik / kuis
 ├── vn.html                    # Redirect ke index.html
-├── download.html              # Halaman unduhan APK
+├── download.html              # Halaman pemasangan (PWA dan APK)
+├── manifest.webmanifest       # Identitas aplikasi untuk pemasangan dari web
+├── sw.js                      # Service worker: simpanan luring dan pembaruan
+├── ikon/                      # Ikon aplikasi dan tangkapan layar manifest
 ├── vn.css                     # Gaya visual novel
 ├── styles.css                 # Gaya mode klasik
 ├── unslop.css                 # Lapisan gaya tambahan
 ├── klasik.css                 # Warna, font, dan foto Mode Klasik
 ├── profile.css                # Gaya tombol dan dialog profil pemain
+├── pwa.css                    # Tombol dan petunjuk pemasangan
 ├── fonts/                     # Plus Jakarta Sans dan Marcellus (OFL 1.1)
 ├── img/
 │   ├── tokoh/                 # Potret tokoh; kecil/ untuk daftar dan pohon
@@ -159,6 +181,7 @@ Arsip Windows berukuran besar sehingga tidak di-commit ke Git. Build memerlukan 
 ├── js/
 │   ├── vn.js                  # Mesin visual novel, save/load, audio
 │   ├── vn-media.js            # Peta gambar: tempat, tokoh, dan bukti
+│   ├── pwa.js                 # Pemasangan dari web dan penyimpanan gambar
 │   ├── profile.js             # Profil pemain dan namespace progres lokal
 │   ├── vn-data.js             # Data cerita hasil kompilasi (jangan diedit)
 │   ├── game.js                # Mesin mode klasik
@@ -182,6 +205,7 @@ Arsip Windows berukuran besar sehingga tidak di-commit ke Git. Build memerlukan 
 │   ├── build-story.mjs        # Compiler story/*.txt -> js/vn-data.js
 │   ├── check-story.mjs        # Validasi struktur + simulasi permainan
 │   ├── check-media.mjs        # Setiap bab, tokoh, dan bukti punya gambar
+│   ├── build-pwa.mjs          # Tanda versi aset dan daftar berkas sw.js
 │   ├── check_links.py         # Pemeriksaan tautan lokal dan checksum APK
 │   ├── build-apk.sh           # Build + salin APK + checksum
 │   └── build-windows.sh       # Build ZIP portable Windows
@@ -230,16 +254,19 @@ Naskah ditulis di `story/*.txt` dengan format yang dijelaskan di
 npm run build:story   # story/*.txt -> js/vn-data.js
 npm run check:story   # validasi + simulasi permainan
 npm run check:media   # setiap bab, tokoh, dan bukti punya gambar
+npm run build:pwa     # tanda versi aset + daftar berkas luring di sw.js
+npm run check:pwa     # memastikan langkah di atas tidak terlewat
 ```
 
-`check:story` memastikan `js/vn-data.js` tidak basi, memeriksa struktur
+Jalankan `npm run build:pwa` setiap kali HTML, CSS, JS, atau gambar berubah;
+`build:story` sudah menjalankannya. `check:story` memastikan `js/vn-data.js` tidak basi, memeriksa struktur
 (target, opsi, ending cadangan, sambungan antarsaga), lalu menyimulasikan
 ribuan permainan dengan strategi terbaik, terburuk, acak, campuran, bertahan,
 dan integritas rendah. Pemeriksaan ini juga menghitung ulang jawaban setiap
 teka-teki langsung dari tabelnya (`scripts/check-puzzles.mjs`) dan menjaga agar
 jawaban terbaik tidak bisa ditebak dari panjang teksnya. Perkenalan tokoh juga
 dijaga: nama dan jabatan tidak dijelaskan dua kali, dan "Jaksa Muda" hanya
-dipakai sebagai pangkat (III/d). Pada versi 12.5.0
+dipakai sebagai pangkat (III/d). Pada versi 12.6.0
 seluruh 217 bab dan 73 akhir dapat dicapai, dan jalur terbaik dari Saga I sampai
 akhir final bernilai 2699/2699 poin.
 
@@ -257,10 +284,11 @@ File `keystore.properties`, `*.jks`, dan `*.keystore` sudah dikecualikan dari Gi
 
 Workflow `.github/workflows/ci.yml` akan:
 
-1. Memeriksa sintaks JavaScript di `js/`.
+1. Memeriksa sintaks JavaScript di `js/` dan `sw.js`.
 2. Menjalankan `node scripts/check-story.mjs` (validasi dan simulasi cerita).
-3. Memeriksa tautan lokal dan checksum APK.
-4. Menyiapkan JDK 21 dan Android SDK, menjalankan `./gradlew assembleRelease`,
+3. Memeriksa gambar, manifest PWA, dan daftar berkas luring.
+4. Memeriksa tautan lokal dan checksum APK.
+5. Menyiapkan JDK 21 dan Android SDK, menjalankan `./gradlew assembleRelease`,
    lalu mengunggah APK sebagai artifact workflow.
 
 Workflow berjalan pada push ke `main`, pull request, dan manual dispatch.
