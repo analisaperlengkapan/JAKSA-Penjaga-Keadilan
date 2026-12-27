@@ -1566,6 +1566,9 @@
     start: startNew
   };
 
+  // Halaman unduhan tidak ikut dibungkus ke dalam aplikasi Android dan Windows.
+  if (window.JaksaAndroid || /Electron/i.test(navigator.userAgent)) $('link-download').hidden = true;
+
   showScreen('screen-title');
   setupTitle();
   updateSoundButton();

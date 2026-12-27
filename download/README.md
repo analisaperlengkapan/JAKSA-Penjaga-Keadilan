@@ -5,11 +5,11 @@ digunakan langsung di GitHub Pages.
 
 ## Berkas saat ini
 
-- `JAKSA-Penjaga-Keadilan-v11.0.4.apk`
-- `JAKSA-Penjaga-Keadilan-v11.0.4.apk.sha256`
+- `JAKSA-Penjaga-Keadilan-v12.5.0.apk`
+- `JAKSA-Penjaga-Keadilan-v12.5.0.apk.sha256`
 
-APK ini masih berisi cerita versi 11. Kode sumber sudah versi 12.5.0 (rombak
-total); jalankan skrip di bawah untuk membuat `JAKSA-Penjaga-Keadilan-v12.5.0.apk`.
+Isinya sama dengan versi web 12.5.0. APK versi 11 harus dihapus dulu dari
+perangkat karena ditandatangani dengan sertifikat yang berbeda.
 
 ## Membuat ulang
 
@@ -24,5 +24,7 @@ di `download.html` bila nomor versi berubah.
 ## Catatan
 
 APK ditandatangani dengan debug keystore bila `android/keystore.properties`
-tidak tersedia. Untuk distribusi publik, gunakan keystore rilis sendiri dan
-pertimbangkan mengunggah APK ke GitHub Releases alih-alih menyimpannya di Git.
+tidak tersedia. Setiap komputer membuat debug keystore sendiri, jadi APK dari
+komputer lain tidak bisa dipasang sebagai pembaruan. Untuk distribusi publik,
+gunakan keystore rilis sendiri dan pertimbangkan mengunggah APK ke GitHub
+Releases alih-alih menyimpannya di Git.
