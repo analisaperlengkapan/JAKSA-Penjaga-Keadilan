@@ -157,6 +157,7 @@ narrator: Kamu mengira ia sedang berhati-hati.
 @note PPATK memetakan aliran rekening JM. Uangnya masuk dari banyak arah, dan keluar ke tempat yang tidak kamu duga.
 narrator: Rambut Ratna mulai memutih, tetapi kacamatanya sama dengan yang ia pakai di Waringin. Di meja analisisnya, teh manis sudah dingin sejak siang.
 ratna: Masuk: Jaringan Tunas, Meridian Trust, dan setoran bulanan dari Kilat Data Nusantara. Keluar: tiga lembaga survei, tujuh agensi pendengung media sosial, dan satu perusahaan konsultan di Singapura.
+ratna [?johan_bicara]: Keterangan Johan soal rekening ini sudah saya cocokkan. Empat jam. Angkanya jujur semua. Begitu ditanya siapa pemilik rumahnya, dia minta minum, lalu minta pengacara.
 ratna: Kanopi Advisory Pte. Ltd. "Biaya konsultasi strategis." Dua ratus empat puluh miliar dalam tiga tahun.
 narrator: Kanopi. Kata di agenda Endah. Kata di folder server Kilat Data. Kini di laporan transaksi resmi negara.
 you: Kata ini lagi.
@@ -329,6 +330,7 @@ citra: Ibu masih mengajar, Pak. Kalau ada murid yang disuruh temannya mengisi da
 @focus Penggeledahan sistem elektronik: perintah hapus otomatis, salinan forensik, dan rantai bukti.
 @note Penggeledahan kantor pusat Kilat Data dimulai pukul enam pagi. Dalam dua belas menit, layar-layar di ruang server mulai menampilkan hitung mundur.
 narrator: Lantai tiga puluh Menara Kilat dingin dan berdengung. Rak-rak server berderet, lampunya berkedip biru. Lalu, satu per satu, berubah merah.
+narrator [?am_diusut]: Surat perintahnya sampai tiga minggu lebih cepat daripada jadwal pemindahan server mereka. Di lorong masih ada troli dengan kardus-kardus kosong, dilipat rapi, belum sempat dipakai.
 narrator [?bagas_pulih]: Bagas, kini kepala tim siber laboratorium nasional, sudah berlutut di depan rak pertama. "Perintah hapus otomatis, Pak. Terpicu saat kartu akses kita dipakai. Empat puluh menit. Tapi ini bukan server utama. Ini cermin."
 narrator [?bagas_kembali]: Bagas berdiri di sampingmu dengan rompi saksi pelaku dan wajah pucat. "Saya tahu sistem ini, Pak. Saya pernah bekerja di lantai ini. Server utamanya bukan di sini. Ada pusat data di Cikarang."
 narrator [!bagas_pulih !bagas_kembali]: Ahli forensik digitalmu berteriak di antara deru kipas pendingin. "Perintah hapus otomatis! Empat puluh menit! Dan ini hanya cermin. Server utamanya di tempat lain!"
@@ -454,6 +456,7 @@ rennard: Saya bisa membuka kunci ini, Pak. Tapi Anda tahu dan saya tahu: apa pun
 @focus Bukti yang dapat menjadi senjata: kerahasiaan, korban pemerasan, dan godaan kekuasaan.
 @note Folder "MERAH" berisi 3.200 profil pejabat, hakim, anggota DPR, dan wartawan, lengkap dengan rahasia yang dipakai untuk memeras mereka.
 narrator: Tim membuka folder "MERAH" di komputer yang tidak tersambung ke jaringan apa pun. Tiga ribu dua ratus nama. Tiga ribu dua ratus rahasia.
+narrator [?server_aman]: Salinannya utuh, nilai hash-nya cocok. Dua ratus perusahaan lain di Cikarang bekerja seperti biasa pagi itu, tanpa tahu siapa yang pernah berdiri di depan rak mereka.
 narrator: Anggota DPR yang paling keras di rapat dengar pendapat, Rizal Fahmi: utang judi daring empat miliar. Dua hakim tinggi. Seorang pemimpin redaksi. Seorang kepala daerah yang dielu-elukan sebagai reformis. Dan banyak, sangat banyak orang yang namanya tidak pernah kamu sangka.
 narrator: Kamu mencari namamu sendiri. Profilmu ada. Isinya satu baris: "Belum ditemukan. Pantau."
 narrator: Di bawahnya ada kolom kerabat. Satu nama: Sulastri, penjahit. Kolom tekanan yang disarankan: kosong. Lalu satu catatan operator, bertahun-tahun lebih tua daripada baris yang lain: "Jangan disentuh. Perintah Meja."

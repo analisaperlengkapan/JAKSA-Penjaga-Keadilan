@@ -178,6 +178,7 @@ narrator: Kemudian datang musim kampanye, dan seluruh kabupaten mulai berbicara 
 teguh: Tiga ribu seratus dua belas pemilih, Pak. Pesannya sama. Tim Nomor 1 sudah melapor, lengkap dengan tangkapan layar, dan minta Rangga dibatalkan.
 narrator: Undang-undang pilkada menghitung waktu dalam hari. Pengawas, penyidik, jaksa, dan hakim masing-masing punya tenggat sempit. Terlambat satu hari, perkara gugur.
 rangga: (datang sendiri, tanpa pengacara) Saya tidak tahu apa-apa soal KilatPay, Pak. Kalau saya punya enam ratus juta, saya pakai buat baliho.
+rangga [?hibah_diterima]: Sekalian saya minta maaf. Yang menyebarkan foto mobil hibah itu relawan saya. Sudah saya suruh hapus. (ragu) Tapi mobilnya memang ada, kan, Pak?
 you: Kalau bukan Bapak yang mengirim, siapa yang untung kalau orang percaya itu dari Bapak?
 rangga: Kalau saya dibatalkan? Tinggal satu nama di surat suara, Pak.
 ningsih: Kami cek lima puluh penerima. Ada yang aneh, Pak: semuanya peminjam DanaKilat, dan semuanya sedang menunggak.
@@ -281,6 +282,7 @@ you: Saya bertemu salah satunya. Umurnya tujuh puluh satu. Ia dibonceng cucunya.
 @note Masa tenang tiga hari. Konsultan tim Nomor 1 diperiksa. Hadi Prasetyo tiba sebagai kuasa hukum PT Mitra Survei Kemuning, dan rumah dinasmu mulai difilmkan dari mobil yang diparkir di seberang jalan.
 narrator: Hadi Prasetyo duduk di ruang tamu rumah dinasmu seperti tamu yang sudah lama diundang. Ia memuji kopi Bukit Kemuning, menolak gula, dan tidak menyentuh cangkirnya.
 hadi: Klien saya hanya lembaga survei, Pak Kajari. Survei bukan kejahatan. Dan Bu Wardah, kebetulan, punya banyak teman di Kejaksaan Agung.
+hadi [?baskara_dicatat]: Omong-omong, laporan Anda tentang percakapan di ruang tunggu itu sudah dibaca Pak Baskara. Dua kali. Beliau titip koreksi: karyawannya sebelas ribu empat ratus.
 you: Banyak sekali yang kebetulan Bapak ketahui, Pak Hadi.
 hadi: Pekerjaan saya memang mengetahui kebetulan. Boleh saya jujur? Waringin, Tanjung Sela, sekarang bukit ini. Setiap kali saya membela orang, di seberang meja selalu ada Anda. Klien saya mulai bertanya apakah saya yang membawa sial.
 you: Klien yang mana?
@@ -368,8 +370,14 @@ narrator: Pukul tujuh, pintu TPS dibuka. Mbah Darmi datang paling pagi dengan ke
 @note Pilkada usai, dan sengketanya belum. Lembaga di balik "uji coba Kemuning" berkantor di ibu kota, di luar wilayah hukummu. Lalu Endah Larasati menelepon.
 narrator [?pilkada_bersih]: Wardah unggul tipis. Rangga membawa sengketa hasil ke Mahkamah Konstitusi, dan putusan pidana Gakkumdu yang sudah berkekuatan hukum tetap menjadi buktinya. MK memerintahkan pemungutan suara ulang di empat belas desa. Rangga menang dengan selisih empat ratus suara dan dilantik dengan jas pinjaman.
 narrator [!pilkada_bersih]: Wardah Siregar menang tipis. Rangga mengajukan sengketa hasil ke Mahkamah Konstitusi dan kalah karena bukti tidak cukup.
+narrator [?kaswadi_tertangkap]: Kaswadi titip salam dari Lapas lewat Fadli. Ia menanyakan apakah Kejaksaan perlu orang lapangan untuk pilkada berikutnya.
+narrator [?bukti_cacat]: Di putusan, data dari diska lepasmu disebut satu kali. "Dikesampingkan." Ningsih membaca kata itu keras-keras, lalu menutup mapnya pelan sekali.
+teguh [?patroli_umum]: (telepon) Empat belas desa, Pak, dan kami patroli di desa yang salah semua. Petanya sudah betul. Jamnya yang tidak kami punya.
 narrator [?darmi_dimaafkan]: Mbah Darmi mengirim sekantong kopi dari pekarangannya. "Bukan brondolan," tulis cucunya di kertas pembungkus.
+narrator [?darmi_ditahan_lama]: Video Mbah Darmi di balik jeruji masih beredar. Setiap bulan ada yang mengunggahnya lagi, dan setiap bulan Fadli mengirimkan tautannya kepadamu, tanpa komentar.
 narrator [?hgu_diperiksa]: Pengukuran ulang tanah selesai. Ladang Sungai Rambai dan Lubuk Tua dikeluarkan dari permohonan HGU. Penyelidikan pidana khusus atas pemanfaatan tanah negara tanpa hak naik ke penyidikan.
+narrator [?hibah_ditunda]: Penjabat Bupati mengirim lagi naskah hibah itu sebelum masa tugasnya habis, tanpa amplop, sesudah pilkada, persis seperti yang kamu minta. Ningsih menghitung mobilnya. Dari tiga tinggal dua.
+narrator [?gakkumdu_fokus_pemberi]: Penjual gorengan di lorong Bawaslu mengembalikan dua ratus ribunya ke posko. Ia minta kuitansi, dan menempelkannya di gerobak.
 rangga [?pilkada_bersih]: Saya tidak tahu harus berterima kasih atau tidak, Pak. Kata orang, Kajari tidak boleh dekat dengan bupati.
 narrator: Di mejamu, invoice PKDD dalam kantong bukti: "Uji coba model persuasi tingkat kabupaten." Uji coba. Artinya ada rencana yang lebih besar.
 endah: (telepon) Saya Kajati Nusa Karya sekarang, {nama}. Laporanmu soal pilkada sampai ke meja saya. Setahun di Bukit Kemuning, dan kamu sudah membuat Jakarta bertanya-tanya.

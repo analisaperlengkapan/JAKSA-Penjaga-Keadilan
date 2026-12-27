@@ -120,6 +120,8 @@ narrator: Ponselmu bergetar lagi. Dimas, dari ibu kota. Pukul 05.51. Berita belu
 dimas: Kamu baik-baik saja? Saya... saya dengar ada ledakan. Endah? Ya Tuhan. Ya Tuhan.
 narrator: Kamu tidak sempat bertanya bagaimana Dimas sudah mendengar. Telepon dari Kejaksaan Agung masuk: kamu ditetapkan sebagai Pelaksana Tugas Kepala Kejaksaan Tinggi, berlaku saat itu juga.
 narrator: Di layar ponselmu, pertanyaan tentang nasi itu masih menjadi pesan terakhir. Kamu menggulirnya ke atas, supaya tidak kelihatan.
+narrator [?peringatan_diteruskan]: Kamu sudah memperingatkannya. Ia sudah berterima kasih. Rutenya sudah diubah. Kamu mengulang tiga kalimat itu berurutan, mencari mana yang salah.
+narrator [!peringatan_diteruskan]: Di laci meja rumahmu ada amplop itu: "Jangan biarkan dia naik mobil itu." Kamu memutuskan untuk menyimpannya dulu. Sampai sekarang masih tersimpan, rapi sekali.
 ? Apa perintah pertamamu sebagai Plt. Kajati?
 * [10 i+2 l+4 +krisis_terkendali] Koordinasi dengan Polda dan gegana, amankan ruang kerja Endah serta para saksi, dan jangan menuduh siapa pun.
 > Ruang kerja Endah disegel sebelum pukul tujuh. Ferdinand, Tiara, dan saksi lain dipindahkan ke rumah aman. Pernyataanmu di depan kamera hanya empat kalimat, dan tidak satu pun menyebut nama kelompok mana pun.
@@ -151,6 +153,8 @@ narrator: Pukul sepuluh pagi, istri Pak Marno datang ke Kejati membawa rantang. 
 narrator: Surat pengakuan itu diketik rapi, satu spasi, dengan logo tangan terkepal yang tampak digambar terburu-buru. Dikirim ke tiga media sekaligus, dua jam setelah ledakan.
 narrator: Di layar, foto tiga mahasiswa yang ditangkap. Fikri di tengah, dengan kaus bertuliskan "Tenda untuk Lembah Hijau".
 narrator: Laporan laboratorium forensik datang belakangan. Bahan peledak jenis emulsi, bukan rakitan pupuk. Di serpihan pembungkusnya, kode batch tercetak samar: SBP-2207-K.
+maya [?krisis_terkendali]: Satu lagi, Pak. Ruang kerja Ibu disegel empat belas menit sebelum ada petugas datang meminta laptopnya. Suratnya lengkap. Nomor suratnya tidak terdaftar di mana pun.
+maya [!krisis_terkendali]: Satu lagi, Pak. Laptop Ibu sudah tidak ada di ruangannya. Diambil petugas pagi itu, sebelum ada yang ingat menyegel pintunya. Suratnya lengkap. Nomor suratnya tidak terdaftar di mana pun.
 maya: SBP. Sela Bahan Peledak. Kontraktor peledakan untuk tambang-tambang di sekitar kawasan PT Sela Nikel Perkasa. Bahan peledak tambang dicatat ketat per batch. Mahasiswa tidak punya akses ke gudangnya.
 you: Anak-anak itu mendirikan tenda, Maya. Setengah dari mereka tidak bisa menyalakan kompor minyak.
 maya: Surat pengakuannya juga aneh, Pak. Tanpa salah ketik. Tiga mahasiswa teknik, mengetik di tengah pelarian, tanpa satu pun salah ketik.
@@ -280,6 +284,8 @@ narrator: Orang di ujung telepon terdiam, lalu tertawa pendek. "Pak Plt., saya m
 @note Galang "Si Jam" ditangkap di perbatasan provinsi. Dua hari kemudian, seorang tahanan lain mencoba menusuknya. Galang bersedia bicara bila dilindungi.
 narrator: Galang duduk dengan tangan diborgol ke meja. Ia memakai dua jam tangan, satu di masing-masing pergelangan, bahkan di rutan. Petugas sudah menyerah melarangnya.
 galang: Jam kiri waktu Bandar Karya. Jam kanan waktu orang yang membayar saya. Saya selalu tepat waktu, Pak Plt. Itu sebabnya saya masih hidup. Sampai minggu lalu.
+galang [?batch_ditelusuri]: Berita acara pemusnahan yang Bapak temukan itu memang saya yang teken. Barangnya tidak pernah dimusnahkan. Jarang ada orang yang memeriksa yang begitu.
+narrator [?batch_ditelusuri ?sumpah_teken]: Lembah Sari. Kolom "Saksi II". Pulpenmu berhenti di tengah kalimat, dan baru bergerak lagi setelah Galang menatapnya.
 narrator: Lehernya berbalut perban. Tahanan yang menyerangnya dengan sikat gigi yang diasah kini dipindahkan ke rutan lain, dan menolak bicara.
 galang: Saya dibayar lewat Garda Sakti. Kontraknya atas nama CV Tunas Keamanan. Ada dua nama di daftar. Satu sudah selesai.
 narrator [?b_rekening_diam]: CV Tunas Keamanan. Rekening tempat uang Bank Karya berhenti, dan tidak pernah bergerak. Kini kamu tahu seratus empat puluh enam miliar itu disimpan untuk menjaga apa.
@@ -351,6 +357,7 @@ narrator: Tujuh puluh dua menit. Kamu menuliskannya di telapak tangan, kebiasaan
 @focus Membangun perkara pencucian uang berjejaring dan koordinasi dengan Kejaksaan Agung.
 @note Data PPATK, server Kilat Data, dan USB Endah digabungkan. Jaringan Tunas terdiri atas 214 entitas di empat provinsi yang mengalirkan dana ke kampanye Gubernur, anak usaha Wiratama, dan rekening berkode JM.
 narrator: Ruang rapat lantai tujuh kini disebut staf "ruang perang". Satu dinding penuh peta: 214 titik kecil terhubung benang merah, menyatu ke tiga simpul besar seperti akar yang naik menjadi batang.
+maya [?serah_tunas]: Halaman tiga puluh satu memori serah terima Bapak saya salin ke sudut kiri. Lengkap dengan garis yang salah. Biar Bapak ingat.
 ratna: Simpul pertama: rekening kampanye Gubernur Surya Atmaja. Simpul kedua: lima anak usaha Wiratama Group. Simpul ketiga: rekening atas nama yayasan pendidikan di ibu kota, iuran bulanan, kode JM.
 maya: Namanya Yayasan Adiwangsa Cendekia, Pak. Di atas kertas, kegiatannya beasiswa.
 narrator [?b_merpati_jejak]: Kamu pernah membaca nama itu di layar sebuah agen ekspedisi di Waringin. Yayasan Adiwangsa Cendekia, pembayar ongkos kirim surat-surat merpati.
@@ -389,6 +396,7 @@ dimas: (telepon) Saya dengar kalian mau ke Bukit Pinus. Hati-hati. Saya tidak ma
 narrator: Kamu tidak memberi tahu Dimas soal Bukit Pinus. Kamu hanya memberi tahu tim inti dan Polda.
 you: Dari mana kamu dengar?
 dimas: (telepon) Apa? Suaramu putus-putus. Pokoknya hati-hati.
+narrator [?rute_bocor_jakarta]: Kamu teringat daftar pendek di berkas Galang, yang kamu tutup malam itu dan belum kamu buka lagi.
 ? Bagaimana penangkapan dilakukan?
 * [10 i+2 l+2 +wibisono_tertangkap] Serahkan kepada tim gabungan kepolisian dengan surat perintah. Kamu menunggu di pos komando.
 > Negosiasi berjalan empat puluh menit. Penjaga Garda Sakti meletakkan senjata satu per satu. Wibisono ditemukan di ruang bawah tanah, memeluk koper berisi hard disk, memakai piyama sutra.
@@ -434,6 +442,8 @@ maya: Pak! Turun! Mereka tahu mobil Bapak yang mana!
 narrator: Wibisono tanpa batik sutra dan tanpa senyum terlihat sepuluh tahun lebih tua. Ia meminta segelas teh manis dan menghabiskannya sebelum bicara.
 wibisono: Saya tukang jahit, Pak. Saya sudah bilang. Saya menjahit perusahaan, akta, koperasi. Pemesannya dua. Pak Baskara, untuk bisnis. Dan "Jalan Merdeka", untuk politik.
 wibisono [?tunas_dicatat]: Dulu Anda bilang ibu Anda tidak pernah menjahit baju untuk orang mati. Kalimat itu saya bawa ke mana-mana, Pak. Saya biasanya selalu punya jawaban.
+wibisono [?wibisono_tetap_ditahan]: Dan malam itu, di rumah sakit, waktu Bapak bilang brankas kedua saya sudah kosong? Baru malam itu saya sungguh-sungguh sesak napas.
+wibisono [?selamat_bukit_pinus]: Tembakan di jalan berbatu itu juga tidak ada dalam pesanan saya. Saya sedang menyeduh teh, Pak. Dua cangkir. Saya mengira yang datang duluan Bapak.
 wibisono: Jalan Merdeka itu bukan orang. Itu alamat. Orang-orang di lingkaran istana. Rekening JM dikelola yayasan yang tidak pernah Anda lihat di berita, karena yayasan itu sendiri yang menulis beritanya.
 wibisono: Dan, Pak. Merpati. Anda kira Merpati membantu Anda? Setiap perkara yang Anda menangkan menyingkirkan saingan satu kelompok. Darto tidak. Bagas tidak. Mereka kecil. Tapi Seno, Darsa, Bupati, Gubernur... semuanya menghalangi jalan seseorang.
 you: Kalau Merpati memakai saya, kenapa ia memperingatkan saya soal mobil itu?
@@ -504,6 +514,7 @@ narrator: Aula utama Kejati dihias janur dan foto besar Endah Larasati di sampin
 ibu: Bintangnya miring sedikit. Sini.
 narrator: Di depan dua ratus undangan, Ibu membetulkan tanda pangkatmu dengan peniti dari kerah bajunya sendiri. Lalu ia menengok ke foto itu dan mengangguk kecil, seperti kepada tetangga.
 narrator [?gubernur_tersangka_sah]: Gubernur Surya Atmaja duduk di kursi terdakwa Pengadilan Tipikor sejak bulan lalu. Ny. Melinda menjadi saksi yang paling banyak menangis.
+narrator [?gubernur_lolos_praperadilan]: Penetapan tersangka Gubernur Surya Atmaja harus diulang dari awal. Sepuluh minggu, sebelas alat bukti baru, dan sekarang ia akhirnya duduk di kursi terdakwa. Hadi mengirim bunga untuk pelantikanmu, ukurannya sopan.
 narrator [?pemuda_bebas]: Fikri lulus sarjana teknik bulan ini. Skripsinya tentang sistem peringatan dini longsor untuk Lembah Hijau. Halaman persembahannya: "Untuk Bu Endah, yang tidak sempat saya kenal."
 sari: Hasil DNA pembanding sudah datang, Pak. Cocok, katanya. Tapi sampel pembandingnya dari sikat gigi di rumah dinas Bu Endah, yang dikirim "asisten rumah tangga" yang sudah berhenti bekerja.
 narrator [?dvi_dicatat]: Sari meletakkan berkas itu di mejamu dan menutupnya pelan, seperti menutup peti.

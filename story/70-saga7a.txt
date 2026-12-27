@@ -147,6 +147,7 @@ ibu: Ibu lihat di rumah sakit, di balik kaca. Ibu kira sudah giliran Ibu, soalny
 @note Nama yang ditinggalkan Endah cocok dengan data kepegawaian Kejati Nusa Karya: Sumarni, petugas kebersihan, dilaporkan "pindah kerja ke luar kota" tepat setelah bom.
 narrator: Sumarni. Empat puluh satu tahun. Petugas kebersihan Kejati Nusa Karya selama sembilan tahun. Setelah bom, keluarganya diberi tahu bahwa ia mendapat pekerjaan di Malaysia. Kiriman uang bulanan datang selama dua tahun, lalu berhenti.
 narrator: DNA dari makam cocok dengan putri Sumarni yang kini kuliah keperawatan di Bandar Karya. Sembilan tahun ia mengira ibunya meninggalkannya.
+narrator [?ekshumasi_sah]: Adik Endah menandatangani satu surat lagi: nisan itu boleh memakai nama yang benar. Lalu ia bertanya apakah ia masih boleh menyapunya. Sembilan tahun ia yang menyapu.
 maya: Kiriman uangnya dari rekening Meridian Trust, Pak. Mereka membayar keluarganya supaya tidak mencari.
 you: Ditulis sebagai apa di pembukuan mereka?
 maya: "Biaya keheningan." (menggeser kertas itu ke tengah meja) Dua juta sebulan. Lebih murah daripada sewa mesin fotokopi kita.
@@ -203,6 +204,7 @@ narrator: Nisan di Bandar Karya diganti bulan itu juga. Ayu memilih sendiri tuli
 @focus Menyusun perkara besar terhadap jaringan yang dilindungi kekebalan, dengan tenggat yang ditentukan lawan.
 @note Konvensi Integritas Global tinggal lima bulan lagi. Tim harus memutuskan perkara apa yang akan dibangun lebih dulu, dan di forum mana.
 narrator: Papan di ruang tanpa jendela kini berisi dua puluh tahun hidupmu. Pasar Kembang. Tas sekolah Bagas. Arisan. Stempel desa. Gudang yang terbakar. Sungai merah. Debitur hantu. Bom Simpang Lima. Gedung Bundar. Merpati. Kursi kosong. Kabel. Tujuh kursi. Dan satu foto paspor buram.
+narrator [?elena_dilacak]: Di sebelah foto itu ada nomor perkara Simpang Lima yang baru. Di bawah kata "Terduga" tertulis dua nama untuk satu orang, dan kamu yang menulis keduanya.
 narrator [?bagas_pulih|bagas_kembali]: Bagas menarik garis-garis merah di layar. "Semua lewat Meridian Trust, Pak. Semuanya. Dari pembayar penagih utang di Waringin sampai pengirim uang ke keluarga Bu Sumarni."
 narrator: Hasan Basri wafat bulan lalu, di rumahnya, setelah selesai mengoreksi ujian mahasiswa. Malam sesudah pemakamannya kamu akhirnya membuka buku kedua yang ia titipkan di dalam sampul lagu anak-anak.
 hasan: (tulisan tangan) "Dua tahun setelah pemakaman itu, pukul sebelas malam. Perempuan, sopan, tidak menyebut nama. Ia bertanya apakah Direktur saya membaca berkas Wiratama sampai habis. Saya pernah menguji tesisnya. Saya hafal caranya bertanya."
@@ -416,6 +418,7 @@ narrator: Di bawah lapisan uang ada selembar kertas. Tiga puluh empat nama negar
 @focus Penilaian algoritma, tekanan publik, dan asas praduga tak bersalah.
 @note Seminggu sebelum pemungutan suara, LUMEN menerbitkan "Indeks Integritas Pejabat Dunia" secara terbuka. Presiden Indonesia dinilai merah.
 narrator: Indeks itu tersebar ke seluruh dunia dalam satu jam. Presiden Arifin Dirgantara: 23 dari 100. Merah. "Pola transaksi berisiko: kampanye yang memanfaatkan data ilegal."
+narrator [?rizal_ditangkap]: Rizal Fahmi, yang bulan lalu tertangkap dengan koper terbuka: 71 dari 100. Hijau muda.
 narrator: Di bawah daftar, satu nama lagi yang kamu kenal: namamu sendiri. 97 dari 100. Hijau tua. Dengan catatan: "Kandidat ideal Kepala Penuntut Otoritas Integritas Global."
 you: Kapan saya melamar pekerjaan itu?
 maya: Kelihatannya Bapak sudah diterima.

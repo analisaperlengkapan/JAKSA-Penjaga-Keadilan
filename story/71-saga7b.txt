@@ -177,6 +177,8 @@ narrator [?presiden_saksi]: Presiden turun dari mobil tanpa sirene, membawa pens
 narrator [!presiden_saksi]: Kamu tidak memanggilnya. Presiden datang sendiri, membawa surat permintaan untuk diperiksa. "Kalau Jaksa Agung tidak memanggil saya, rakyat akan mengira saya yang melarangnya."
 you: Silakan duduk, Saudara Saksi.
 arifin: (duduk, lalu mengukur tinggi meja dengan matanya) Kursi saya lebih rendah daripada kursi Anda. Bagus. Biarkan begitu.
+arifin [?istana_diselidiki]: Saya berjanji tidak akan menelepon Anda soal ini. Tiga kali saya angkat teleponnya, tiga kali saya letakkan lagi. Itu boleh dicatat.
+arifin [?pintu_samping_dicatat]: Dan saya sudah membaca catatan Anda tentang pintu samping. Bu Utami yang menyerahkannya, bersama surat pengunduran diri. Catatan Anda saya simpan. Suratnya saya kembalikan; ada salah ketik, dan saya butuh dia.
 arifin: Saya menandatangani laporan dana kampanye, termasuk baris "jasa survei dan analisis". Saya tidak membaca rinciannya. Itu kesalahan saya. Apakah itu kejahatan, Bapak yang menentukan, bukan saya, dan bukan mesin di Jenewa.
 arifin: Satu pertanyaan, di luar berita acara. Haruskah saya mundur? Kalau saya mundur, LUMEN kehilangan sasarannya, dan Konvensi kehilangan alasannya.
 ? Bagaimana pemeriksaan Presiden dijalankan?
@@ -306,7 +308,9 @@ narrator: Rangga meninggalkan dua kilo kopi di meja penerima tamu, dengan nota p
 narrator: Lobi Gedung Bundar penuh kamera dari tiga puluh negara. Di barisan depan, wartawan dari Jenewa yang dua minggu lalu menulis bahwa Indonesia tidak mampu memeriksa Presidennya.
 narrator [?presiden_bertahan]: Presiden masih menjabat. Di Istana, ia memimpin rapat kabinet seperti biasa, dengan pensil di saku.
 narrator [?korporasi_cakra]: PT Cakra Survei Nusantara sudah berstatus tersangka korporasi. Direksinya dicegah ke luar negeri.
+narrator [?bondan_tersangka]: Bondan ditahan di rutan cabang. Setiap pagi istrinya mengantar lemper, dan setiap pagi petugas mencatatnya di buku titipan: makanan, enam, bungkus daun.
 nadia: Pertanyaan saya sederhana, Pak Jaksa Agung. Kenapa kami harus percaya kejaksaan, bukan LUMEN?
+nadia [?istana_ditunda]: Bapak sendiri sempat menundanya. Saya yang menulis beritanya, di halaman satu.
 narrator: Ia mengucapkannya tanpa senyum. Kamu ingat ia pernah menunggumu semalaman di lobi yang jauh lebih kecil, hanya untuk pertanyaan yang jauh lebih kecil.
 ? Apa yang kamu umumkan?
 * [10 i+3 l+3 +istana_kaca] Fakta hukumnya saja: siapa tersangka, siapa saksi, dan siapa yang menjual data itu ke LUMEN. Yang bersalah ditentukan pengadilan.
@@ -338,6 +342,7 @@ ibu: Ibu sudah isi formulirnya. Pakai huruf besar semua. (bunyi kertas dibalik) 
 @note Malam sebelum pemungutan suara, Endah memintamu bertemu di sebuah masjid kecil di belakang gedung Konvensi. Kamu membawa berkas Sumarni.
 narrator: Masjid kecil itu sepi, hanya seorang marbot yang menyapu teras. Endah duduk di serambi dengan mukena abu-abu, agenda kecilnya di pangkuan. Dulu ia yang mengajarimu duduk tegak di depan hakim. Malam ini punggungnya sendiri yang membungkuk.
 penenun [?istana_kaca]: Aku melihat konferensi persmu. Kamu memeriksa Presidenmu sendiri sepuluh hari sebelum pemungutan suara. Varga bersumpah tidak ada jaksa di dunia yang berani melakukannya. Aku juga dulu percaya itu.
+penenun [?guru_ditolak]: Di Waringin kemarin kamu menolakku sebelum aku selesai bicara. Dulu aku yang mengajarimu menunggu orang selesai. (menggeser agendanya supaya ada tempat) Duduklah. Kali ini aku yang menunggu.
 penenun: Besok semuanya selesai, {nama}. Atau dimulai. Aku hanya ingin melihatmu sekali lagi, sebelum dunia berubah.
 you: Ibu tidak pernah bilang bahwa Ibu yang menuntut bapak saya.
 penenun: (lama tidak menjawab) Jadi ibumu sudah membuka lacinya.

@@ -124,6 +124,7 @@ kirana: Kami hanya membantu supaya Bapak tidak kelelahan.
 narrator: "Kelelahan." Kata yang sama dengan yang tertulis di siaran pers rumah sakit.
 narrator: Kirana meletakkan map di depanmu. Pendapat hukum yang sudah diketik. Tinggal ditandatangani. Kop suratnya kop Kejaksaan Agung.
 hartono: Ini hanya selembar kertas, Pak Plt. Kalau besok beliau pulih, kita robek bersama-sama. Saya sendiri yang akan menuangkan tehnya.
+hartono [?wapres_dicatat]: Yang ini juga boleh Anda catat dua halaman, seperti yang dulu.
 narrator: Dua puluh tiga menteri melihat ke arah kertas itu. Tidak satu pun melihat ke arahmu.
 ? Pena sudah diletakkan di sampingmu, dan semua orang menunggu. Apa yang kamu tulis, atau tidak kamu tulis?
 * [10 i+4 l+3 t+5 ?b_draf_medis +opini_jujur] Jelaskan bahwa itu fakta medis yang harus dibuktikan. Drafnya sedang disidik; usulkan tim dokter independen.
@@ -154,6 +155,7 @@ narrator: Kirana duduk di bangku lobi tanpa riasan, rambutnya tergerai. Untuk se
 kirana: Satpammu menyuruhku mengisi buku tamu.
 you: Terutama Ibu, Bu Kirana.
 kirana: Sebelas tahun aku mengirim surat tanpa nama. (melihat jarinya yang terkena tinta) Rasanya aneh menulis nama sendiri.
+kirana [?kurir_disita]: Buku agen kurir itu ada padamu. Aku dengar kamu menambahkan nama kedua belas. (lama memandangi lantai) Yang di jalan tol itu, suratku kembali. Aku mengganti alamatnya, lalu menulis kepada orang berikutnya.
 kirana: Infus itu. Aku tidak tahu. Aku bersumpah aku tidak tahu. Aku ingin Hartono duduk di kursi itu. Aku tidak ingin Arifin mati.
 kirana: Orang-orang Kanopi tidak bertanya padaku. Mereka tidak pernah bertanya. Aku pikir aku memakai mereka. Ternyata mereka memakai kami semua.
 narrator: Isi map itu: Nota Kesepahaman. Ditandatangani Hartono Sasmita dan Lukas Brenner atas nama Kanopi Advisory. Dana kampanye, data, dukungan internasional.
@@ -219,6 +221,7 @@ narrator: Presiden Arifin duduk bersandar di ranjang, dengan selang oksigen di h
 you: Bapak menghitung apa?
 arifin: Berapa orang yang harus setia supaya saya hidup sampai malam ini. Delapan. Jembatan mana pun akan saya tolak kalau cuma punya delapan baut.
 arifin: Mereka bilang saya hampir meninggal dua kali. Sekali karena stroke, sekali karena kantong infus. Ceritakan semuanya. Jangan ada yang disaring.
+arifin [?perawat_ditangkap]: Wahyu, perawat itu. Dari semua perawat di sini, dia yang paling pelan memasang jarum. Itu bagian yang tidak bisa saya mengerti.
 narrator: Kamu menceritakan semuanya. Draf keterangan medis. Infus. Nota Kesepahaman. Dan Proyek Cermin di pemilu yang memenangkannya.
 narrator [?kirana_tewas]: Kamu juga menceritakan Kirana, yang tewas di tangga rumah aman. Presiden memejamkan mata lama.
 arifin: Kemenangan saya... dibantu data curian, dan saya tidak tahu. Lalu wakil saya menjual negeri ini dengan syarat saya mati lebih dulu. Saya ingin memberhentikannya besok pagi.
@@ -263,9 +266,13 @@ narrator: Kamu menanyakannya hari Minggu. Ibu tidak perlu berpikir. "Dibuka jahi
 @focus Kemandirian Jaksa Agung dan hubungan dengan DPR dalam proses pemberhentian Wakil Presiden.
 @note Kamu dilantik sebagai Jaksa Agung. Di saat yang sama, DPR memulai proses hak menyatakan pendapat terhadap Wakil Presiden, dan meminta Kejaksaan menyerahkan "seluruh bukti".
 narrator: Hampir empat belas tahun lalu kamu membaca berkas dua belas kilo cabai di ruang yang AC-nya bocor. Hari ini kamu mengucapkan sumpah Jaksa Agung di bawah lampu kristal, dan Presiden menyalamimu dengan tangan yang kini hangat.
+narrator [?kekeliruan_dicatat]: Protokol membacakan riwayat jabatanmu. Teguran tertulis soal dua jam di Ruang Dingin 7 tidak ikut dibaca. Kamu menyebutnya sendiri di dalam hati, pada urutannya.
 narrator: Ibu duduk di baris ketiga, memakai kebaya buatannya sendiri. Kursi di sebelahnya ia tempati dengan tas. "Ada orangnya," katanya kepada setiap petugas yang bertanya. Tidak ada yang datang, dan ia tidak pernah melihat ke arah pintu.
 narrator [?bagas_pulih]: Di barisan tamu, Laras dan Bagas duduk berdampingan. Bagas mengacungkan jempol diam-diam, seperti anak SMA.
-narrator [?alya_aman]: Di antara karangan bunga, satu kecil dengan tulisan krayon: "Selamat Om. Dari Alya. Jantungku sehat."
+narrator [?alya_aman]: Di antara karangan bunga, satu kecil dengan spidol ungu: "Selamat, Om. Jantungku sehat. Alya, kelas lima."
+narrator [?gakkumdu_jalan]: Satu kartu ditulis dengan huruf sambung yang rapi: "Kata Bawaslu, saya termasuk yang akan dikirimi pesan ancaman. Saya periksa tiap malam. Sampai hari ini tidak ada. Terima kasih. Ratih."
+narrator [?arief_diperiksa]: Arief Wicaksono datang tanpa ajudan dan duduk di baris paling belakang, dekat pintu. Di sebelahnya duduk anaknya, dengan kemeja batik yang masih ada bekas lipatan tokonya.
+narrator [?arief_berutang]: Di baris belakang ada kursi dengan kertas bertuliskan nama Arief Wicaksono. Kursi itu kosong sampai acara selesai. Kamu tidak menanyakannya kepada protokol.
 narrator: Surat pertama di mejamu sebagai Jaksa Agung: dari Komisi Hukum DPR, ditandatangani Rizal Fahmi. "Kejaksaan diminta menyerahkan seluruh bukti terkait, termasuk arsip yang disebut Arsip Merah, dalam tujuh hari."
 narrator: Rizal Fahmi. Utang judi empat miliar. Ia tidak meminta bukti tentang Wakil Presiden. Ia meminta daftar orang yang bisa diperas.
 you: Tujuh hari. Kenapa ia begitu terburu-buru?
@@ -322,6 +329,7 @@ maya: Brenner punya tiket penerbangan pukul 23.40, Pak. Kita punya tiga jam.
 narrator: Brenner berdiri di depan konter dengan jas abu-abu dan koper kecil. Ia tersenyum ketika melihatmu, seperti tuan rumah menyambut tamu yang terlambat.
 brenner: Bapak Jaksa Agung. Selamat atas pelantikannya. Saya atase ekonomi Kedutaan Besar Federasi Arvena, terakreditasi sejak Selasa. Konvensi Wina, Pasal 31. Saya yakin Bapak sudah membacanya.
 narrator: Paspor diplomatik. Akreditasi diterbitkan tiga hari setelah Wahyu ditangkap, atas permintaan langsung kantor menteri luar negeri Arvena. Negara Arvena sendiri baru saja berdiri di belakang Brenner.
+brenner [?cegah_diminta]: Surat pencegahan Bapak sampai di konter ini lebih dulu daripada saya. Cepat sekali. Sayangnya surat itu mencari seorang konsultan.
 narrator [?kunci_tanpa_pin]: Di antrean di belakang Brenner, lelaki jangkung berjas abu-abu menunduk ke ponselnya. Tobias Rennard. Kunci "MEJA" miliknya masih terkunci di ruang barang buktimu, menunggu PIN yang akan terbang malam ini.
 narrator [?rennard_insiden]: Di antrean di belakang Brenner, lelaki jangkung berjas abu-abu mengangkat tangan kepadamu, ramah. Tobias Rennard. Dua jam di Ruang Dingin 7 tidak pernah kamu tulis. Ia tidak pernah lupa.
 brenner: Wahyu perawat yang malang. Saya hanya memberinya vitamin. Selamat malam, Bapak. Kita akan bertemu lagi, saya yakin, di tempat yang lebih besar.
@@ -345,10 +353,12 @@ brenner: Satu pertanyaan, karena Bapak sopan. Berapa lama sebuah negara boleh be
 @focus Pembuktian di Mahkamah Konstitusi dan pentingnya rantai bukti yang terdokumentasi.
 @note DPR meminta Mahkamah Konstitusi memeriksa pendapatnya bahwa Wakil Presiden melakukan pelanggaran hukum. Kejaksaan diminta menghadirkan bukti dan saksi.
 narrator: Sembilan hakim konstitusi duduk di bawah lambang Garuda. Kursi pengunjung penuh. Di meja kuasa hukum Wakil Presiden, Hadi Prasetyo merapikan dasinya, seperti belasan tahun lalu di Pengadilan Negeri Waringin.
+narrator [?dpr_dilayani]: Di meja kuasa DPR, map-map dari Kejaksaan berderet menurut nomor. Hadi sudah menghitungnya dua kali sebelum sidang dibuka.
 hadi: Yang Mulia, Nota Kesepahaman ini diserahkan oleh seorang kepala staf yang sakit hati, kepada Jaksa Agung yang pernah ia bantu selama sebelas tahun. Bagaimana kita tahu ini bukan rekayasa?
 narrator: Ia benar, dan ia tahu bahwa ia benar. Dua ratus orang di kursi pengunjung menoleh kepadamu bersamaan.
 narrator [?kirana_tewas]: Saksi kuncinya sudah tiada. Yang tersisa hanya berita acara yang ia tandatangani sebelum tewas di tangga rumah aman.
 narrator [?kirana_saksi !kirana_tewas]: Kirana Adiwangsa duduk di kursi saksi dengan pengawalan LPSK, wajahnya tenang. "Saya mengetik draf medis itu sendiri. Saya menyesal. Nota ini asli; saya menyaksikan penandatanganannya."
+narrator [?rumah_aman_selamat ?kirana_saksi !kirana_tewas]: Di bawah kursinya ada tas kecil. Sejak malam di Bogor itu ia tidak pernah lagi meletakkan tasnya lebih dari satu langkah dari kaki.
 hadi: Saya tidak menuduh Saudara Jaksa Agung berbohong. Saya hanya bertanya, kalau beliau keliru, dari mana kita akan tahu?
 ? Bagaimana kamu menghadapi serangan terhadap keaslian bukti?
 * [10 i+3 l+2 ?b_kanopi_nota ?b_infus_diganti +mk_bukti_kuat] Hadirkan bukti yang saling menguatkan: nilai hash, uji tanda tangan, hasil laboratorium, dr. Sinta, dan aliran dananya.
@@ -439,6 +449,7 @@ narrator: Fadli Ramadhan mengantar berkas itu sendiri dari Bandar Karya. Pensil 
 @bg night
 @focus Menutup perkara di dalam negeri, dan mencatat apa yang belum terjawab.
 @note Malam di rumah dinas Jaksa Agung. Sebuah amplop tergeletak di meja kerjamu, dan penjaga bersumpah tidak ada yang masuk.
+narrator [?penyidikan_lanjut]: Televisi di ruang kerja menyiarkan sidang Yudha tanpa suara. Hartono masih berkantor di istananya. Kemarin ia mengirim parsel, dan kamu mengembalikannya dengan tanda terima.
 narrator: Amplop itu bukan bercap merpati. Capnya motif tenun: benang-benang yang saling silang membentuk pohon dengan kanopi lebar.
 narrator: Isinya satu kalimat, diketik: "Pohon yang ditebang dari daunnya tidak akan mati. Kamu baru memotong satu dahan. —Penenun"
 narrator: Tanganmu dingin. Kalimat itu pernah kamu dengar sekali, belasan tahun lalu, di ruang kecil Kejari Waringin, dari seseorang yang selalu menulis sesuatu di agenda kecilnya. Seseorang yang sudah dimakamkan.

@@ -41,6 +41,7 @@ rizal | Rizal Fahmi | RF | Anggota DPR · Komisi Hukum | Anggota DPR | #b8a6c8 |
 narrator: Pesan itu datang ke ponsel sekretarismu dari nomor yang tidak terdaftar. "Pak JAM Pidsus tentu ingin kasasi berjalan lancar. Teman saya bisa membantu. Gratis untuk kali pertama."
 maya: (kini Direktur Penyidikan, menggantikanmu) Nomornya terhubung ke Teddy Kurniawan. Pensiunan pejabat pengadilan. Rumahnya di Jakarta Selatan punya garasi untuk sembilan mobil.
 maya: Sumber kami di pihak Lintang bilang Teddy juga menawarkan hal yang sama kepada mereka: kasasi dimenangkan terdakwa. Ia menjual palu ke dua pihak, Pak.
+maya [?perkara_dikunci]: Buku catatan permintaan informasi itu saya teruskan. Bulan ini baru satu nama, dua kali. Nama yang sama dengan yang empat kali itu.
 narrator: "Gratis untuk kali pertama." Seperti penagih pinjaman daring yang menawarkan bunga nol persen di bulan pertama.
 you: Kalau dua-duanya membayar, siapa yang ia menangkan?
 maya: Yang memang sudah akan menang, Pak. Itu cantiknya. Dia menebak putusan, menjual tebakannya ke dua pihak, lalu mengembalikan uang yang kalah. Pelanggannya selalu puas.
@@ -256,6 +257,7 @@ ibu: Orang baik tangannya di atas meja.
 @focus Putusan kasasi, saksi pelaku yang ingin bekerja sama, dan cara memperlakukan petunjuk yang belum terbukti.
 @note Mahkamah Agung memutus kasasi Menteri Iskandar dan Daniel Lintang sesuai tuntutan. Teddy, yang terancam pidana berat, meminta bicara empat mata.
 narrator [?menteri_tersangka]: Putusan kasasi dibacakan Senin pagi. Menteri Iskandar Mulya dan Daniel Lintang: pidana berat, uang pengganti, dan perampasan aset. Palu yang hendak dibeli Teddy tidak pernah terjual.
+narrator [?rdp_tegas]: Rizal dari Komisi Hukum mengirim pesan pendek sesudah putusan: "Masih membosankan. Selamat."
 narrator: Teddy duduk di ruang pemeriksaan dengan kemeja tahanan yang membuatnya tampak lebih kecil. Ia meminta kopi hitam dan meminumnya sebelum dingin.
 teddy: Saya akan bicara tentang satu pelanggan, Pak. Satu saja. Sebagai investasi untuk masa tua saya yang kini sepertinya akan panjang dan sempit.
 teddy: Ada orang di gedung Anda sendiri yang pernah memakai jasa saya. Untuk perkara lain, bertahun-tahun lalu. Orang yang ramah. Orang yang suka menepuk bahu orang lain dua kali.
@@ -406,9 +408,14 @@ narrator: Tangannya gemetar di atas papan ketik, sama seperti di ruang tunggu an
 @note Berkas proyek "WAJAH-JP" menunjukkan pemesan video adalah ajudan Wakil Jaksa Agung Johan Saputra, dan pembayaran dari Meridian Trust. Kamu korban, dan orang yang diduga memesan adalah atasanmu.
 narrator: Berkas "WAJAH-JP" dibuka di layar. Pesan terenkripsi, setelah dibuka ahli: "Selesaikan sebelum JAM Pidsus menyentuh Wiratama. Bapak ingin ini rapi." Pengirim: nomor milik ajudan pribadi Wakil Jaksa Agung.
 narrator: Pembayaran: Meridian Trust, Singapura. Rekening yang sama yang membayar biaya operasi Alya, pengacara Galang, dan iuran rekening JM.
+narrator [?mla_meridian]: Di sebelahnya, jawaban resmi dari Singapura atas permintaan yang kamu kirim tujuh belas bulan lalu. Tiga ratus halaman. Pada halaman dua ratus delapan belas ada satu tagihan dengan keterangan "produksi visual, 20 dtk".
 narrator: Kamu ingat tepukan dua kali di bahu. Di lobi pertama kali. Di rapat DPR. "Pintu saya selalu terbuka."
 you: Dia menyapa saya setiap pagi, Pak. Tiga belas bulan. Orang yang memesan wajah saya.
 arief: Saya makan siang dengannya setiap Kamis.
+arief [?petunjuk_dicatat]: Laporan Anda sesudah Teddy bicara itu masih di laci saya, terkunci. Kamis berikutnya saya tetap makan siang dengannya. Supaya ia tidak curiga, kata saya kepada diri sendiri.
+arief [!petunjuk_dicatat]: Anda pernah punya dugaan sebelum ini?
+you [!petunjuk_dicatat]: Pernah, Pak. Sejak Teddy memberi isyarat itu. Tidak saya tulis.
+arief [!petunjuk_dicatat]: Saya juga pernah. Saya juga tidak menulisnya. Itu yang nanti akan ditanyakan orang kepada kita berdua.
 narrator [?b_utusan_kejaksaan]: Di daftar kontak ponsel ajudan itu, satu nama muncul paling sering: Heru Lesmana. Suara di rekaman Hakim Agung Paulus. Setahun kamu menyimpan separuh jawaban. Malam ini separuhnya lagi datang.
 narrator [?utusan_disimpan]: Di daftar kontak ponsel ajudan itu, satu nama muncul paling sering: Heru Lesmana. Hasil pencocokan suaranya masih di laci mejamu, di bawah map rapat yang tidak pernah kamu buka.
 arief: Anda korban dalam perkara ini, dan orang yang diduga adalah Wakil Jaksa Agung. Siapa pun di gedung ini yang menyidiknya akan dituduh berpihak. Apa saran Anda?
@@ -466,9 +473,10 @@ johan: Satu lagi. Bukan untuk berita acara. Waktu almarhumah Endah mengusulkan n
 @focus Rehabilitasi nama baik dan kesiapan menghadapi perkara di puncak kekuasaan.
 @note Hasil pemeriksaan menyatakan video itu palsu. Kamu dipulihkan sebagai Jaksa Agung Muda Tindak Pidana Khusus. Lalu datang undangan dari pengirim surat yang selama ini tak bernama.
 narrator: Pemulihan namamu diumumkan dalam konferensi pers yang jauh lebih sepi dari konferensi pers tuduhan. Begitulah selalu: kebohongan berlari, kebenaran berjalan kaki.
+narrator [?johan_internal]: Hanya ada satu pertanyaan dari wartawan: apakah sebuah rumah bisa memeriksa pintunya sendiri. Juru bicara menjawab bahwa itu di luar tema hari ini.
 narrator [?bagas_kembali]: Bagas menjalani proses hukumnya sebagai saksi pelaku. Laras menulis: "Dia bilang, untuk pertama kalinya, ada yang meminta maaf kepadanya duluan."
 narrator [?bagas_pulih]: Bagas mendapat penghargaan dari laboratorium nasional. Ia mengirim foto piagamnya dengan satu kalimat: "Impas, Pak."
-narrator [?alya_aman]: Alya, kini lima tahun, berlari di halaman rumah barunya. Dimas, dari balik jeruji, meminta istrinya mengirim video itu kepadamu setiap bulan.
+narrator [?alya_aman]: Alya, kini sembilan tahun, berlari di halaman rumah barunya. Dimas, dari balik jeruji, meminta istrinya mengirim video itu kepadamu setiap bulan.
 maya: Pak JAM. Ada amplop di meja Bapak. Saya tidak tahu siapa yang meletakkannya. CCTV lorong mati selama dua menit.
 narrator: Cap merpati biru. Tetapi kali ini isinya tulisan tangan, bukan ketikan. Rapi, dan miring ke kanan.
 narrator: Tidak ada satu pun orang di lantai ini yang masuk ke ruanganmu selama dua menit itu. Maya sudah memeriksa sidik jari di gagang pintu. Hanya ada sidik jarimu sendiri, berumur dua hari.
@@ -556,7 +564,7 @@ Kamu bertahan di dahan yang paling diterpa angin: konglomerat, menteri, makelar 
 @place Lapas Kelas I · Ruang Kunjungan
 @time Dua tahun kemudian
 epi narrator: Dimas lebih kurus dan lebih rapi. Ia membawa selembar kertas gambar yang dilipat delapan, dan membukanya dengan kuku supaya tidak sobek di lipatannya.
-epi dimas: Alya sudah bisa menggambar kaki. Dua. Lihat. (menunjuk sosok paling tinggi) Ini kamu. Yang ini saya, di belakang garis-garis. Dia bilang garis itu hujan.
+epi dimas: Alya sekarang kelas enam. Kakimu sudah digambar dua. Lihat. (menunjuk sosok paling tinggi) Ini kamu. Yang ini saya, di belakang garis-garis. Dia bilang garis itu hujan.
 epi you: Kamu bilang apa?
 epi dimas: Saya bilang, hujannya empat tahun lagi. (tertawa sedikit, lalu tidak) Datangnya jangan setahun sekali. Saya punya bahan lelucon yang basi semua, tidak ada yang mau dengar.
 @place Gedung Bundar · Ruang JAM Pidsus

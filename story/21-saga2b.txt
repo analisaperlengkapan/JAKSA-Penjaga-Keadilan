@@ -145,6 +145,8 @@ narrator: Wibisono datang dengan batik sutra dan tas kulit kecil. Ia menyalami s
 wibisono: Pak Kasi {nama}, akhirnya kita bertemu lagi. Saya sudah bilang dulu, kota kecil membuat orang bertemu berkali-kali.
 narrator [?wibisono_disidik]: Di mejamu, berkas Waringin: buku kas Tono dengan "Pak W 10%", akta CV Tunas Mandiri, akta PT Berkah Digital Abadi, dan catatan panggilan Kobra ke "Pak W" malam kebakaran.
 narrator [!wibisono_disidik]: Di mejamu, berkas Waringin yang tipis. Kamu menyesal tidak menyidiknya lebih serius dulu.
+narrator [?seno_konsultan]: Di atasnya kamu letakkan kartu nama Seno yang baru: "Konsultan Perizinan". Nomor telepon kantornya sama dengan nomor kantor Wibisono, selisih satu angka.
+narrator [?seno_diproses_lagi]: Di atasnya kamu letakkan laporan forensik ponsel Seno. Nomor "BW" di dalamnya milik sebuah perusahaan kurir di ibu kota. Wibisono membacanya dari seberang meja, terbalik, sampai selesai. Anehnya, ia kelihatan lega.
 wibisono: Para penghadap datang membawa KTP. Saya mencocokkan foto. Kalau ternyata KTP-nya palsu, saya juga korban.
 you: Enam-enamnya tidak Saudara curigai?
 wibisono: Pak Kasi, kalau saya mencurigai setiap orang yang duduk di depan saya, tidak akan pernah ada orang yang bisa menikah, mewariskan, atau membeli rumah. Seluruh negeri ini berdiri di atas orang yang memilih percaya pada selembar kertas. Saya hanya menjaga kertasnya.
@@ -188,6 +190,7 @@ wibisono: Dan dengarkan. Ada brankas kedua di rumah saya. Isinya nama pemesan, t
 you: Siapa yang sudah lebih dulu sampai ke brankas itu kalau kita menunggu besok?
 wibisono: Justru itu pertanyaannya, Pak Kasi. Anda punya malam ini. Mereka punya kuncinya.
 narrator: Monitor jantungnya tetap berbunyi teratur. Dokter jaga, ketika kamu tanya, mengangkat bahu: "Tekanan darahnya lebih baik dari saya."
+andi [?wibisono_tersangka]: Surat penetapan tersangkanya sampai kemarin siang, Pak. Sesaknya mulai kemarin sore.
 ? Orang sakit, atau orang yang pandai berakting? Apa keputusanmu atas permintaan Wibisono?
 * [10 i+2 +wibisono_tetap_ditahan] Minta pemeriksaan dokter pemerintah yang independen, dan biarkan penyidik menggeledah brankasnya dengan izin pengadilan.
 > Dokter independen menyatakan Wibisono layak ditahan dengan kontrol rutin. Penggeledahan brankas kedua menemukan... brankas kosong, dengan bekas debu persegi di dasarnya. Seseorang sudah lebih dulu datang.
@@ -231,6 +234,7 @@ narrator [?tanah_disidik]: Putusan dibacakan pada hari Jumat. Akta jual beli din
 narrator [!tanah_disidik]: Perkara pemalsuan berjalan tersendat karena bukti yang tipis. Warga menunggu di luar ruang sidang tanpa banyak harapan.
 lamri: Pak Jaksa, patok merahnya masih di sana. Kapan dicabut?
 andi: Putusan pidana sudah ada. Tapi sertifikat HGB itu masih tercatat di Kantor Pertanahan sampai ada pembatalan.
+lamri [?tanah_pidana]: Bapak pernah bilang pemalsuan itu urusan negara. Saya pulang, saya bilang sama istri, kita tunggu negaranya. (tertawa, giginya tinggal sedikit) Datang juga.
 ? Bagaimana memastikan hak warga pulih?
 * [10 i+2 l+2 +pasir_putih_pulih] Mintakan akta dan sertifikat palsunya dinyatakan tidak berlaku, lalu dampingi pembatalannya di Kantor Pertanahan.
 > Tiga bulan kemudian, petugas Kantor Pertanahan mencabut patok merah di depan rumah Pak Lamri. Ia memakai kopiah terbaiknya dan menangis tanpa malu.
@@ -276,6 +280,7 @@ rusdi: Saya cuma ingin dua tahun yang tenang, {nama}. Ternyata satu tanda tangan
 rusdi: Jangan menyesal karena saya. Saya yang memilih menandatangani. Untuk pertama kalinya dalam sepuluh tahun, saya merasa seperti jaksa lagi.
 you: Siapa yang menelepon Bapak, waktu itu?
 rusdi: Waktu yang mana? Mereka menelepon setiap hari selama dua tahun. Hari itu saya cuma lupa mengangkatnya.
+rusdi [?berkas_ditahan]: Soal berkas yang kamu tahan itu, saya yang menjawab surat Kejati. Saya tulis kamu sedang sakit gigi.
 narrator: Di papan gabus kantormu, semua benang mulai bertemu di satu titik: Pelabuhan Sela Jaya. Solar Darsa untuk truk smelter. Tanah Pasir Putih untuk jetty smelter. Sertifikat Wibisono. Dan Bupati Hartawan Lubis yang meresmikan semuanya.
 narrator: Amplop merpati ketiga datang bersama koran pagi.
 merpati: "Yang ramah sudah membaca semua berkasmu. Kursi Kajari bukan tempat yang aman untuk menyimpan rahasia."
@@ -376,6 +381,8 @@ wulan: (lama) Suami saya juga bilang begitu. "Orang kejaksaannya ramah, Lan. Aku
 @note Penggeledahan rumah dinas Bupati menemukan uang tunai di peti-peti mesin kapal dan ponsel dengan panggilan ke kontak "BW". Pengacara Bupati datang dengan pesan yang tidak terduga.
 narrator [?b_reza_bocor]: Kali ini tidak ada yang bocor. Truk boks ajudan Bupati masih terparkir di tempat yang salah ketika timmu datang pukul lima pagi.
 narrator [!b_reza_bocor]: Kali ini kamu memberi tahu tanggalnya hanya kepada penyidik yang berangkat. Timmu datang pukul lima pagi, sebelum truk boks siapa pun tiba.
+narrator [?kebocoran_dilaporkan]: Pemeriksaan internalnya masih berjalan. Kemarin giliranmu, tiga jam, termasuk soal cicilan motor. Kamu yang memintanya sendiri, jadi tidak ada orang yang bisa kamu marahi.
+narrator [?andi_dituduh]: Andi datang juga, memakai kemeja biasa, tanpa kartu identitas. Ia berdiri di luar garis pembatas sampai kamu mengembalikan kartunya. Kalian tidak membicarakannya.
 narrator: Gudang di belakang rumah dinas berisi peti-peti kayu bertuliskan "MESIN TEMPEL 40 PK". Peti pertama dibuka. Bukan mesin. Uang tunai, diikat karet, ditumpuk seperti batu bata.
 andi: Dua puluh tujuh miliar, Pak. Dan ini masih empat peti.
 bupati: Itu titipan partai! Itu dana kampanye! Saya tidak tahu apa-apa soal peti-peti itu!
@@ -425,7 +432,7 @@ andi: Kontraktornya menggugat, Pemkabnya langsung mau damai, Pak. Belum pernah s
 narrator: Karangan bunga itu berdiri di depan pagar rumah dinas ketika kamu pulang. Bunga krisan putih, pita hitam. "TURUT BERDUKA CITA ATAS WAFATNYA JAKSA {nama}."
 narrator: Paginya, sopir kantor melapor dengan wajah pucat: baut rem mobil dinasmu longgar. "Bukan aus, Pak. Dilonggarkan."
 dimas: (telepon) Kamu di mana? Saya lihat foto karangan bunga itu di grup. Siapa yang mengirim? Kamu sudah lapor? Jangan bilang "nanti".
-dimas: Alya sudah lahir, omong-omong. Anak perempuan. Ada lubang kecil di jantungnya, kata dokter. Bisa ditutup kalau dia sudah lebih besar. Saya cuma... ingin kamu hidup cukup lama untuk melihat dia tumbuh. Kamu om-nya, suka atau tidak.
+dimas: Alya sudah bisa jalan, omong-omong. Anak saya. Lima langkah, terus duduk, napasnya habis. Ada lubang kecil di jantungnya, kata dokter. Bisa ditutup kalau dia sudah lebih besar. Saya cuma... ingin kamu hidup cukup lama untuk melihat dia tumbuh. Kamu om-nya, suka atau tidak.
 ? Bagaimana kamu menanggapi ancaman itu?
 * [10 i+1 l+2 t-10 +lindungan_jaksa] Laporkan secara resmi, minta pengamanan, dan biarkan penyidik memeriksa mobil serta karangan bunganya.
 > Dua petugas pengamanan dikirim dari Kejati. Toko bunga yang mengirim karangan itu ternyata menerima pesanan dari nomor yang dipakai hanya sekali. Nomornya dibeli di kawasan industri Sela.
@@ -475,6 +482,8 @@ narrator: Di halaman Polres, kamu duduk di balik setir sampai tanganmu bisa dipa
 @focus Bukti yang ditawarkan pihak berkepentingan: menerima bukti, menolak kesepakatan.
 @note Menjelang sidang Bupati, kubu Baskara Wiratama menawarkan dokumen yang memperkuat dakwaan terhadap Bupati, dengan satu permintaan tersirat: jangan menyentuh Wiratama.
 narrator: Ruang tunggu jaksa di Pengadilan Tipikor berbau kopi sachet. Hadi Prasetyo masuk tanpa mengetuk, membawa map biru dan ponsel yang sudah tersambung.
+narrator [?lindungan_jaksa]: Dua petugas pengamananmu memeriksa tasnya dulu di pintu. Hadi memuji ketelitian mereka, dan sungguh-sungguh.
+hadi [?selamat_dari_buntut]: (menarik kursi) Saya dengar Anda sekarang selalu belok kiri di Jalan Pelabuhan. Bijaksana.
 hadi: Ada yang ingin bicara langsung dengan Anda. Hanya dua menit.
 baskara: Pak {nama}. Akhirnya. Saya mengagumi kerja Anda di Tanjung Sela. Hartawan Lubis adalah kanker. Ia memeras semua investor, termasuk kami.
 baskara: Di map itu ada semua yang Anda butuhkan untuk menghukumnya: rekaman, transfer, notulen. Saya serahkan tanpa syarat. Saya hanya berharap Anda tidak membuang waktu mengejar hantu, seperti inisial di ponsel orang.
@@ -517,8 +526,11 @@ narrator [?bupati_tersangka]: Bupati Hartawan Lubis divonis sembilan tahun. Derm
 narrator [?pasir_putih_pulih]: Di Pasir Putih, anak-anak bermain bola di atas tanah yang dulu dipatok merah.
 narrator [?snp_dpa]: Sungai Sela berwarna cokelat biasa lagi. Kolam pengendapan baru dijaga pemantau independen. Sarmin divonis atas pembunuhan Fajar. Nama Edmund Kael masih di daftar pencarian.
 narrator [?snp_dituntut]: Persidangan korporasi PT Sela Nikel Perkasa masih berjalan. Sarmin divonis atas pembunuhan Fajar. Nama Edmund Kael masih di daftar pencarian.
+narrator [?reza_diproses]: Reza menunggu sidangnya. Minggu lalu istrinya mengantar satu kotak durian ke kantor, dari Reza, lengkap dengan surat pengantar supaya gampang dicatat.
+narrator [?reza_dimutasi]: Reza mengirim kartu pos dari tempat tugasnya yang baru. Gambarnya pantai. Tulisannya: "Di sini juga semua orang tahu semua orang, Pak."
 wulan [?kael_dpo]: Nama Fajar dibersihkan, Pak. Di nisannya sekarang tertulis "Insinyur. Pelapor. Suami." Bukan "bunuh diri".
 andi: Pak Kajari Bukit Kemuning. Selamat. Kami siapkan tumpeng perpisahan. Bukan dari pengusaha, Pak, patungan staf.
+andi [?andi_dituduh]: Kartu identitas saya yang dulu itu tidak saya buang. Saya simpan di dompet. Kalau nanti ada yang menunjuk anak buah saya, saya mau pegang kartu itu dulu sebentar.
 narrator: Di meja Kajari ada tumpukan berita acara serah terima: daftar perkara, barang bukti, tunggakan eksekusi, dan satu lemari besi berisi berkas Wiratama yang belum boleh dibuka siapa pun selain penyidiknya. Kajari baru, Pak Sitompul, membaca daftar itu sambil mengernyit. Ia datang dari Kejari di pegunungan dan belum pernah melihat laut sedekat ini.
 narrator: Andi berbisik di sampingmu: "Pak, berkas Wiratama itu... kalau Kajari baru tidak paham, bisa tidur lima tahun di lemari. Bapak bawa salinannya saja. Siapa yang tahu?"
 ? Bagaimana kamu menyerahkan jabatan dan perkara?
@@ -599,7 +611,7 @@ Kamu berhenti di jalan pelabuhan yang sepi untuk menghadapi orang-orang yang mem
 @time Dua minggu kemudian
 epi narrator: Nelayan yang menemukanmu mengira perahu karet bocor. Ia membawa dua orang lagi untuk mengangkatmu, dan tidak seorang pun mau menyebut nama mereka kepada polisi.
 epi narrator: Di rumah sakit, karangan bunga berdatangan. Kamu meminta perawat membaca pitanya satu per satu dan melihat stempel tokonya. Yang kelima memakai pita yang sama dengan yang dulu. Hanya tanggalnya yang sudah diganti.
-epi dimas: (duduk di tepi ranjang) Alya bikin gambar lagi. Kamu pakai kursi roda. Rodanya empat, terus dia tambahi sayap. Saya bilang Om tidak perlu sayap. Dia bilang, terus pulangnya naik apa?
+epi dimas: (duduk di tepi ranjang) Alya sudah bisa bilang "Om". Semalam saya tunjukkan fotomu, yang lama, yang kamu masih berdiri. Dia pegang layarnya, terus dia cari kamu di belakang ponsel saya.
 epi you: Berapa lama kata dokternya?
 epi dimas: Dua tahun. Kalau rajin. (memandang ke luar jendela) Kamu tidak pernah rajin.
 epi ibu: Bunganya bagus-bagus, tapi baunya kuburan semua. (membuka jendela lebar-lebar) Pitanya Ibu kumpulkan. Nanti jadi taplak.

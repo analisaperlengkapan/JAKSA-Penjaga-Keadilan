@@ -122,6 +122,7 @@ rusli: Saya yang tanda tangan, Pak. Semua surat koperasi. Saya tahu kapal-kapal 
 rusli: Tiga tahun lalu anak saya masuk kuliah kedokteran. Haji Darsa pinjamkan uang. Tiga ratus empat puluh juta. Setiap bulan saya tanda tangan surat, utang saya "dipotong" sepuluh juta.
 iyah: Daeng ini yang dulu memperjuangkan koperasi. Sekarang dia yang membuat suami saya tidak bisa melaut.
 rusli: Saya punya buku catatan semua solar yang keluar. Jam, jumlah, plat truk. Saya simpan karena saya takut suatu hari saya yang ditumbalkan.
+rusli [?solar_disidik]: Waktu Bapak memeriksa empat belas kapal itu, saya berdiri di ujung dermaga. Saya berharap Bapak menoleh. Bapak sedang menghitung burung.
 you: Tanda tangan pertama itu, Daeng, Daeng baca dulu suratnya?
 rusli: Tidak. Katanya cuma formalitas.
 narrator: Kata itu lagi. Di Rengasgede dulu, bapakmu mengucapkannya dengan nada yang persis sama: seperti orang menyebut nama penyakit setelah divonis.
@@ -189,6 +190,7 @@ darsa: Pak Kasi, saya bangun dua masjid di kota ini. Saya pinjamkan uang ke oran
 darsa: Saya dengar musala kantor Kejari bocor. Biar saya yang perbaiki. Lillahi ta'ala. Tidak ada hubungannya dengan perkara.
 rusdi: Pak Kasi, massa makin banyak. Bupati menelepon saya dua kali. Mungkin penahanan Haji Darsa bisa kita tangguhkan dulu sampai suasana tenang?
 reza: Saya bisa bicara dengan tokoh-tokohnya, Pak. Saya kenal mereka semua. Serahkan ke saya.
+narrator [?peta_perkara]: Di buku pencatatan pemberianmu, baris kesembilan berbunyi: "Durian, satu buah, dari Kasi Intel." Reza pernah melihatnya dan tertawa sampai batuk. Sejak itu ia tidak pernah membawa durian lagi.
 you: Utang yang Bapak pinjamkan itu, Pak Haji, ada yang pernah lunas?
 darsa: Yang lunas tidak pernah kembali menyapa saya, Pak Kasi. Yang belum lunas selalu datang ke pengajian. Bapak pikir mana yang lebih saya sukai?
 ? Bagaimana kamu menanggapi tawaran sumbangan Darsa?
@@ -225,7 +227,11 @@ andi: Pak Kasi, buku penjualan Haji Darsa sudah dibuka tim. Kolom "Pembeli" cuma
 @focus Pertanggungjawaban pembeli BBM subsidi dan korporasi; batas perkara yang sedang ditangani.
 @note Buku penjualan Darsa menunjukkan pembeli terbesar adalah kontraktor pengangkutan bijih nikel untuk PT Sela Nikel Perkasa. Perkara Darsa dan Supomo siap dilimpahkan.
 narrator: Buku penjualan Haji Darsa terbuka di meja. Kolom terakhir, "Pembeli", diisi satu nama berulang-ulang: CV Bintang Angkut Sela. Alamat: Kawasan Industri, Blok SNP-3.
+narrator [?tolak_wakaf]: Di sebelahnya ada ember. Atap musala belum juga diperbaiki, dan sejak kamu menolak sumbangan Haji Darsa, bocornya merambat sampai ke ruang rapat.
+andi [?darsa_ditangguhkan]: Cuma ini yang selamat, Pak. Yang lain terbakar malam beliau keluar. Buku ini sudah lebih dulu dibawa pulang istrinya, untuk mengganjal pintu.
 andi: CV Bintang Angkut mengangkut bijih untuk PT Sela Nikel Perkasa. Kontraknya ada di situs pengadaan perusahaan. Solar subsidi menggerakkan truk tambang.
+andi [?tongkang_tercatat]: Nomor lambung, plat truk, jamnya, semua cocok dengan catatan Bapak dari Teluk Batu. Meleset empat menit. Jam tangan Pak Kasi yang terlambat.
+andi [?rusli_jc]: Daeng Rusli juga siap bersaksi. Permintaannya satu, jangan hari Jumat. Dia masih khatib.
 rusdi: Perkara Darsa dan Supomo sudah cukup. Itu prestasi. Pak Kasi, smelter itu menghidupi sepertiga kota ini. Jangan sentuh dulu.
 narrator: Ponselmu bergetar. Pesan dari Ratna, PPATK, yang kamu hubungi minggu lalu: "PT Sela Nikel Perkasa: 51% PT Wiratama Mineral, 49% Meridian Resources Pte. Ltd. Meridian. Kedengarannya familier?"
 narrator: Meridian. Seperti Meridian Capital Asia, induk DanaKilat. Kebetulan, atau akar yang sama?
@@ -285,6 +291,8 @@ narrator: Ibu menelepon Minggu malam dan menanyakan apakah Haji Darsa sudah maka
 @note Setelah hujan semalam, Sungai Sela berwarna merah bata. Ikan mati mengapung, anak-anak mengalami ruam. Dua hari sebelumnya, insinyur lingkungan smelter, Fajar Nugroho, ditemukan tewas jatuh dari menara pendingin.
 narrator: Pagi itu Sungai Sela tampak seperti luka yang terbuka: merah bata, kental, dengan busa kekuningan yang tersangkut di akar bakau.
 iyah: Ikan mati semua, Pak. Anak saya mandi di sini kemarin sore. Sekarang kulitnya merah seperti kena air panas.
+iyah [?massa_ditenangkan]: Formulir yang Bapak ajarkan di aula itu sudah saya pakai dua kali, soal rentenir. Kalau yang rusak sungai, formulirnya yang mana?
+iyah [?rusli_ditumbalkan]: Dulu kalau kampung ada apa-apa, Daeng Rusli yang datang paling pagi. (melihat ke jalan setapak yang kosong) Sekarang tidak ada.
 narrator: Di tepi sungai, seorang perempuan memeluk tas laptop hitam. Matanya bengkak, tetapi suaranya tidak bergetar.
 wulan: Suami saya Fajar Nugroho. Polisi bilang dia bunuh diri. Dia takut ketinggian, Pak. Dia tidak pernah naik menara pendingin, apalagi malam-malam.
 wulan: Seminggu sebelum meninggal, dia mau lapor ke pemerintah soal sungai ini. Pesannya, "Kalau aku kenapa-kenapa, bawa tas ini ke jaksa, jangan ke perusahaan."
@@ -326,6 +334,9 @@ andi: Pak, polisi menutup perkara ini dalam empat hari. Saya cari rekornya. Penc
 @puzzle Kedua laboratorium jujur tentang sampelnya. Jadi mengapa hasilnya berbeda?
 narrator: Dua laporan laboratorium terbentang berdampingan. Kiri: logo PT Sela Nikel Perkasa, semua angka hijau. Kanan: laboratorium terakreditasi, satu angka merah menyala. Kromium heksavalen, lima belas kali di atas baku mutu.
 pratiwi: Saya tidak menuduh laboratorium mereka berbohong. Angka mereka mungkin benar. Pertanyaannya: air dari mana yang mereka periksa?
+andi [?sampel_sah]: Pengacara mereka sudah tiga kali menelepon, menanyakan apakah botol kita bersegel. Yang ketiga suaranya sudah kurang ramah.
+andi [!sampel_sah]: Surat pertama dari pengacara mereka cuma berisi satu pertanyaan, Bu. Siapa yang menyegel botol-botol itu.
+pratiwi [!sampel_sah]: Tidak ada. Saya membawanya pulang di tas belanja.
 narrator: Kamu membuka lampiran laporan perusahaan. Titik sampel: 2°41'12" LS, pada pukul 07.00. Di peta, titik itu tiga ratus meter di hulu saluran buangan smelter.
 andi: Mereka mengambil air sebelum air itu tercemar. Seperti mengukur suhu pasien di kakinya padahal demamnya di kepala.
 narrator: Di berita acara pengambilan sampel milik perusahaan ada tanda tangan pengawas lingkungan: Fajar Nugroho. Tanggalnya dua hari setelah ia meninggal.
@@ -412,6 +423,8 @@ narrator: Di tempat parkir rumah sakit, Reza merokok sendirian dengan ponsel di 
 @focus Ekstraksi bukti elektronik terenkripsi dan relevansi isi.
 @note Laptop Fajar memiliki folder terenkripsi. Isinya data lingkungan asli, surel internal, dan dokumen struktur kepemilikan perusahaan.
 narrator: Laboratorium yang sama, tempat suara "Om J" pernah diputar. Dengung kipas server yang sama. Yang berubah hanya pangkatmu, dan beratnya perkara yang kamu bawa.
+narrator [?laptop_sah]: Kantong bukti laptop itu tergantung di dinding, sudah digunting rapi di tepi segelnya. Tanda tangan Wulan di labelnya masih kelihatan bergetar.
+narrator [!laptop_sah]: Di lembar penerimaannya, teknisi menulis satu catatan dengan tinta merah: "Dibuka sebelum diterima. Tanggal akses berubah." Tidak ada yang membicarakannya denganmu. Mereka hanya meletakkannya paling atas.
 narrator [?bagas_pulih]: Seorang pemuda berkemeja laboratorium menoleh dan berdiri terlalu cepat. Bagas. Lebih tinggi, lebih tenang, dengan kartu magang di dadanya.
 bagas [?bagas_pulih]: Pak Jaksa! Saya magang di sini, semester lima. Saya... saya yang memecahkan enkripsi folder ini tadi malam. Kata sandinya "anaksungai" dengan tanggal lahir istrinya.
 narrator [!bagas_pulih]: Seorang teknisi muda menunjukkan folder yang sudah terbuka. Kata sandinya "anaksungai" dengan tanggal lahir istri Fajar.
@@ -442,10 +455,14 @@ narrator: Kantor direksi smelter putih, dingin, dan kedap suara. Dari jendelanya
 kael: Pak Kasi {nama}. Selamat datang. Kami sangat berduka atas Fajar. Ia insinyur yang brilian, tetapi... rapuh. Kami sudah menawarkan konseling berkali-kali.
 kael [?b_email_kael]: Surel itu? Saya meminta penyesuaian metodologi pengambilan sampel. Itu diskusi teknis. Bahasa Indonesia saya mungkin terdengar terlalu keras.
 narrator: Kael bicara tanpa jeda, tanpa keringat, dan tanpa sekali pun menoleh ke pengacaranya. Jam tangannya menunjukkan dua zona waktu: Tanjung Sela, dan sebuah tempat lain yang tidak ia sebutkan.
+kael [?snp_disidik]: Surat penyidikan Anda sudah kami terima. Rapi sekali. Bagian hukum kami mengira itu buatan firma di Singapura.
+kael [?laptop_lambat]: Dan laptopnya masih antre di laboratorium, saya dengar. Semoga segera selesai. Kami semua ingin tahu isinya.
 you: Tuan Kael, siapa yang menandatangani laporan bulan Juni?
 kael: Pengawas lingkungan kami.
 you: Yang waktu itu sudah dimakamkan dua hari.
 kael: (diam sebentar) Kalau begitu ada kekeliruan administratif. Saya akan meminta divisi terkait meninjaunya. Anda ingin air mineral?
+andi [?pembunuhan_disidik]: Rekaman kamera menaranya sudah diamankan penyidik sebelum siapa pun di sini tahu hasil autopsinya. Hujan, gelap. Dua orang naik. Wajahnya tidak kelihatan.
+andi [?autopsi_diumumkan]: Kameranya tidak bisa diharapkan, Pak. Rusak pada malam konferensi pers. Yang mereka lupa, pintu menaranya dibuka pakai kartu.
 andi: Pak, data kartu akses menara pendingin. Malam kematian Fajar, pukul 23.14, dua kartu naik: Fajar dan satpam bernama Sarmin dari PT Garda Sakti. Pukul 23.31, hanya satu kartu turun. Sarmin.
 narrator [?b_kobra_tato]: Garda Sakti. Anak usaha Garda Tagih. Perusahaan yang dulu mempekerjakan Kobra untuk menagih utang Bu Ratih.
 ? Apa yang kamu prioritaskan?
@@ -487,6 +504,7 @@ narrator: Lewat tengah malam kamu masih menunggu kabar dari Kejaksaan Agung. And
 @focus Perjanjian penundaan penuntutan bagi korporasi dan batasnya: tidak menghapus pidana orang perorangan.
 @note Edmund Kael meninggalkan Indonesia dengan pesawat carter dari bandara khusus kawasan industri, beberapa jam sebelum pencegahan berlaku. Pengacara SNP menawarkan perjanjian penundaan penuntutan.
 narrator: Kabar itu datang pukul enam pagi. Edmund Kael terbang pukul 04.10 dengan pesawat carter dari bandara khusus kawasan industri. Surat pencegahan berlaku pukul 08.00.
+narrator [!cegah_kael]: Permintaan itu akhirnya kamu ajukan juga, dua minggu sesudah Andi menyarankannya pertama kali.
 reza: Sayang sekali, Pak. Kita terlambat empat jam. Birokrasi.
 narrator: Wajah prihatin Reza nyaris sempurna. Kamu mencatat, sekali lagi, bahwa permintaan pencegahan itu hanya diketahui lima orang di kantor ini.
 you: Siapa saja yang tahu, Pak Kajari?
@@ -494,9 +512,11 @@ rusdi: Saya. Kamu. Andi. Reza. Dan staf yang mengetik.
 you: Staf yang mengetik sedang cuti melahirkan. Saya yang mengetik.
 narrator: Rusdi melepas kacamatanya. Kalian tidak saling memandang cukup lama.
 narrator: Pukul sepuluh, tiga pengacara dari firma internasional duduk di ruang Kajari. Mereka membawa map tebal berlogo Meridian Resources.
+narrator [?laptop_lengkap]: Yang paling muda membuka laporan ahli setebal delapan puluh halaman itu, mencari sesuatu, membalik ke belakang, membalik lagi ke depan. Lalu ia menutupnya dan meminta air.
 rusdi: Mereka menawarkan perjanjian penundaan penuntutan untuk korporasi. Pemulihan sungai empat ratus miliar, kompensasi warga, pemantau kepatuhan independen, dan pengakuan fakta. Syaratnya: semua penuntutan terkait insiden ini ditunda.
 pratiwi: Empat ratus miliar bisa memulihkan sungai. Tapi Fajar tidak bisa dipulihkan.
 wulan: Mereka mau membeli kematian suami saya dengan kolam pengendapan limbah?
+wulan [?sarmin_ditangkap]: Yang memegangi tangannya itu Sarmin. Setiap Lebaran Fajar mengirim parsel ke mesnya. Saya yang membungkus.
 you: Bu Wulan, kalau perusahaan dituntut habis-habisan, sungainya menunggu bertahun-tahun. Kalau tidak, orang akan bilang harganya sudah dibayar.
 wulan: Jangan tanya saya mana yang harus Bapak pilih. Saya tidak sanggup memilih antara dia dan sungainya. Dia pasti memilih sungainya. Itu yang bikin saya marah.
 ? Bagaimana sikapmu atas tawaran itu?

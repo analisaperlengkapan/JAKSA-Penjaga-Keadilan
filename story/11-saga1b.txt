@@ -74,8 +74,11 @@ dimas: Besok kita naik motor saya ke Sukamaju. Jangan pakai seragam, dan jangan 
 @note Jalan yang dilaporkan dua kilometer ternyata enam ratus meter. Semua laporan ditandatangani Kades Harun, padahal pada bulan itu ia menjalani operasi jantung di rumah sakit provinsi.
 @puzzle Bagaimana orang yang sedang dioperasi menandatangani tujuh laporan dalam satu minggu?
 narrator: Jalan usaha tani Sukamaju berakhir tiba-tiba di tengah sawah, seperti kalimat yang dipotong. Setelah enam ratus meter beton, yang ada hanya pematang dan seekor kerbau yang menatapmu dengan bosan.
+narrator [?pulbaket_desa]: APBDes, laporan realisasi, dan foto udaranya sudah kamu pelajari sebelum berangkat. Tidak satu pun menyebut kerbau.
 dimas: Papan proyeknya bilang 2.000 meter. Kerbau itu bilang 600. Saya lebih percaya kerbau.
 harun: Saya dengar ada jaksa datang. Silakan periksa apa saja, Nak. Saya tidak punya yang perlu disembunyikan, kecuali jahitan di dada saya.
+narrator [?harun_dipanggil]: Di aspal depan rumahnya masih ada lingkaran hitam bekas ban. Harun menggeser pot bunga dengan kaki sampai menutupinya.
+harun [?harun_dipanggil]: Itu tidak apa-apa. Memang sudah lama saya mau taruh pot di situ.
 narrator: Harun membuka dua kancing kemejanya. Bekas operasi memanjang dari tulang dada sampai ulu hati.
 harun: Bulan Agustus saya di rumah sakit provinsi tiga minggu. Yang mengurus desa Sekdes Tono. Dia yang pegang stempel.
 tono: Betul, Pak Jaksa. Tapi Pak Kades tetap tanda tangan semua laporan. Saya antar dokumennya ke rumah sakit setiap hari. Saya ini cuma staf.
@@ -227,9 +230,11 @@ narrator: Petugas itu menggulir layarnya ke bawah. "Kalau yang kartu balasannya 
 narrator: Rumah Tono tidak sebesar mobil Seno, tetapi lantainya marmer dan televisinya lebih lebar dari lemari. Penyidik membuka laci satu per satu dengan sarung tangan.
 narrator: Di balik panel plafon kamar mandi, sebuah buku kas bersampul plastik. Tulisan tangan Tono, rapi, dengan pembagian setiap termin proyek: "Seno 50%. Saya 30%. Pak W, jasa legal, 10%. Desa: sisa."
 auditor: Kerugian keuangan negara dari proyek jalan ini Rp812 juta. Itu belum termasuk proyek embung dan balai warga tahun sebelumnya, yang memakai CV yang sama.
+auditor [?penyidikan_desa]: Saya hitung tiga kali. Yang ketiga karena Pak Kades mengantar pisang goreng dan saya lupa sampai baris berapa.
 tono: Pak Jaksa, saya bukan otaknya. Seno yang cari proyek. "Pak W" yang ajari kami cara bikin CV, cara bikin laporan, cara supaya auditor tidak curiga. Saya cuma pegang stempel.
 you: Berapa lama Bapak memalsukan tanda tangan beliau?
 tono: Dua tahun. Yang pertama, tangan saya gemetar semalaman. Yang kedua, tidak. Itu yang saya takutkan sampai sekarang, Pak. Cepat sekali tidak gemetarnya.
+tono [?ttd_diuji]: Contohnya saya ambil dari kartu Lebaran beliau untuk anak saya. Laboratorium Bapak pasti tidak menulis bagian itu.
 tono: Saya mau cerita semuanya. Tapi saya minta keringanan. Saya punya anak tiga.
 dimas: "Pak W." Kamu pikir yang saya pikir?
 narrator [?sumpah_w]: Kamu memikirkan hal lain: sebuah ponsel barang bukti di konter servis Lembah Sari, saat kamu masih calon jaksa, dengan satu kontak bernama "W. Notaris". Mungkin kebetulan. Kamu mulai tidak percaya pada kebetulan.
@@ -259,6 +264,7 @@ tono [?b_buku_kas_tono]: Pak Jaksa. Kalau suatu hari Bapak bertemu Pak W, ingat 
 narrator: Pengadilan Tipikor di ibu kota provinsi berbau lantai baru dan pendingin ruangan yang terlalu dingin. Seno duduk dengan jas biru tua, tenang seperti sedang menunggu rapat tender.
 hadi: Kita bertemu lagi, Jaksa {nama}. Arisan, sekarang jalan desa. Waringin kota kecil, ya? Saya membela Saudara Seno.
 narrator: Hadi Prasetyo menyalamimu dengan genggaman yang terlalu lama. Di belakangnya, di bangku pengunjung, seorang lelaki beruban berkacamata tersenyum ramah kepada semua orang.
+narrator [?tono_jc]: Tono sudah bersaksi lebih dulu, duduk di ujung kursi. Sepanjang keterangannya Wibisono mengangguk-angguk dengan ramah, dan suara Tono makin lama makin pelan.
 wibisono: Saya hadir karena dipanggil secara patut, dan saya menghormati panggilan itu. Tetapi Saudara Penuntut Umum tentu paham: sebagai notaris, saya terikat rahasia jabatan atas isi akta dan keterangan para penghadap.
 hakim: Penuntut umum, bagaimana sikap Saudara?
 ? Bagaimana kamu menyusun dakwaan terhadap Seno?
@@ -313,8 +319,10 @@ narrator [?harun_dilepas]: Harun berdiri di depan balai desa, lebih kurus tetapi
 narrator [!harun_dilepas]: Harun berdiri di depan balai desa. Ia tidak pernah ditahan, tetapi ia tahu betapa dekatnya hal itu terjadi.
 harun: Stempel desa sekarang disimpan di brankas dengan dua kunci. Satu saya pegang, satu bendahara. Mahal juga pelajarannya.
 narrator [?seno_dipenjara]: Seno menjalani pidananya. Tono, sebagai saksi pelaku, mendapat pidana lebih ringan dan menangis ketika anak-anaknya menjenguk.
+harun [?uang_pengganti]: Uang penggantinya sudah masuk, Nak. Aspalnya disambung mulai Senin. Yang keberatan cuma kerbaunya.
 narrator [?seno_lolos]: Seno sudah bebas dan membuka perusahaan baru dengan nama lain. Aktanya dibuat di hadapan Notaris Bayu Wibisono.
 dimas: Satu hal mengganggu saya. "Pak W" dapat sepuluh persen dari proyek desa kecil. Kalau dia mengajari semua kontraktor di Waringin dengan cara yang sama...
+you [?wibisono_diperiksa]: Di sidang dia bilang "membantu menyusun". Orang yang mencatat akta tidak membantu menyusun.
 endah: Maka kita baru melihat satu daun dari pohon yang besar. Jangan terburu-buru, {nama}. Pohon yang ditebang dari daunnya tidak akan mati.
 you: Kalau tidak dari daunnya, dari mana, Bu?
 endah: Dari tanahnya. Cari apa yang membuat semua itu bisa tumbuh.
@@ -427,6 +435,8 @@ yoga: Namanya Bambang Sukirno, dipanggil Kobra. Terdaftar sebagai penagih lapang
 yoga: Tapi ini yang aneh. Rekeningnya juga menerima transfer bulanan dari CV Tunas Mandiri. Keterangannya: "gaji sopir pribadi Direktur".
 dimas: Penagih DanaKilat dan sopir Seno. Satu orang, dua majikan, dan satu jeriken bensin untuk dua perkara.
 narrator: Di papan gabus, Sari memindahkan dua foto yang selama ini terpisah jauh, Rio dan Seno, lalu menaruh foto buram Kobra di antara keduanya.
+narrator [?sari_disalahkan]: Ia belum bicara denganmu sejak laporan pertanggungjawaban malam itu. Ia menunggu sampai kamu melihat ketiga foto itu, lalu kembali ke mejanya.
+endah [?kebakaran_ditutupi]: Kajati menelepon pagi ini. Beliau tahu soal gudang kita dari koran, dan bertanya apa lagi yang harus beliau baca di koran.
 yoga: Ada kabar dari intel Polres. Kobra terlihat di warung dekat jalan lintas provinsi satu jam lalu. Tim kami butuh empat puluh menit untuk siap.
 you: Kalau dia pergi sekarang, jam berapa dia sampai di pelabuhan?
 yoga: Jam satu. Kalau tidak mampir makan.
@@ -546,12 +556,18 @@ narrator: Kardus-kardus menumpuk di ruang Kajari. Endah menurunkan bingkai foto 
 endah: Wakil Kepala Kejaksaan Tinggi Nusa Karya. Kedengarannya penting. Isinya rapat.
 endah [?wibisono_disidik]: Wibisono menutup kantornya minggu lalu. Notarisnya pindah wilayah kerja ke Tanjung Sela. Penyidikanmu belum cukup untuk menahannya. Belum.
 endah [!wibisono_disidik]: Wibisono menutup kantornya minggu lalu dan pindah ke Tanjung Sela. Tanpa penyidikan, kita tidak bisa mencegahnya.
+endah [?wibisono_dilaporkan]: Laporanmu tentang pesannya sudah di meja pengawasan. Ia tahu. Orang menutup kantor biasanya akhir bulan. Ia menutupnya hari Rabu.
+narrator [?wibisono_curiga]: Di mejamu tadi pagi ada kartu nama Wibisono. Di baliknya, tulisan tangan: "Terima kasih atas pengertiannya." Kamu tidak pernah memberinya pengertian apa-apa. Kamu hanya tidak melapor.
 narrator [?kobra_tertangkap]: Kobra tetap diam. Ia dituntut atas pembakaran, tetapi tidak satu kata pun tentang "Pak W" keluar dari mulutnya.
+narrator [?bukti_selamat ?seno_dipenjara]: Banding Seno ditolak. Majelis menyebut nilai hash empat kali dalam pertimbangannya, dan Sari menempelkan halaman itu di pintu gudang yang baru.
+narrator [?bukti_sebagian ?seno_dipenjara]: Banding Seno dikabulkan sebagian. Pada tiga halaman berturut-turut majelis menulis hal yang sama: "tidak dapat diverifikasi". Sari menggarisbawahinya memakai penggaris.
 dimas: Saya punya kabar juga. Istri saya hamil. Anak pertama. Jadi kalau kalian melihat saya makan rujak di jam kerja, itu solidaritas.
 sari: Bu Kajari, Pak {nama}. Ada amplop lagi.
 narrator: Cap merpati biru. Diketik rapi. Kali ini hanya tiga baris.
 merpati: "Tanjung Sela. Sungai merah. Jangan percaya yang paling ramah."
 endah: Tanjung Sela. Tempat Wibisono pergi. Pengirim ini tahu ke mana orang-orang bergerak sebelum mereka bergerak.
+endah [?merpati_dicatat]: Laporanmu soal langganan ekspedisi itu masih di brankas. Yang pernah membacanya dua orang. Kalau nanti ada yang ketiga, kita berdua yang harus diperiksa.
+endah [?merpati_dibocorkan]: Wartawan Lentera itu pernah menelepon saya. Tidak untuk minta berita. Ia minta saya memperingatkanmu.
 endah: Saya akan mengatakan sesuatu yang tidak akan saya ulangi, {nama}. Tujuh tahun lalu, saya menerima surat seperti ini. Saya mengabaikannya. Seseorang meninggal karena itu.
 you: Siapa, Bu?
 endah: Orang yang tidak bersalah. Untuk hari ini, itu saja yang perlu kamu tahu.
@@ -590,7 +606,10 @@ you: Dua rangkap.
 narrator [?perkara_mirah_dihentikan]: Di gerbang, Bu Mirah menunggu dengan sekantong cabai. "Timbangannya sudah ditera, Nak. Satu kilo betul satu kilo."
 narrator [?bagas_pulih]: Ponselmu bergetar. Pesan dari Laras: foto Bagas berseragam, memegang piala lomba karya ilmiah. Judulnya: "Mengenali Rekaman Suara Palsu."
 narrator [?bagas_lpka]: Ponselmu bergetar. Pesan pertama Bagas dari LPKA: "Saya ikut kelas komputer di sini. Saya tidak tahu kenapa saya cerita ke Bapak."
+narrator [?bagas_mentor]: Di bawah foto itu ada ketikan Bagas sendiri: "Pak, yang soal hak anak itu di halaman berapa? Teman saya butuh."
+narrator [?bagas_dikunjungi]: Lalu satu pesan lagi: "Waktu Bapak ke sini, dua puluh menit kita diam. Saya hitung. Bapak tidak lihat jam sama sekali."
 narrator [?aset_diblokir]: Bu Ratih mengirim foto anaknya yang baru selesai operasi jantung, tersenyum lemah dengan jempol terangkat.
+narrator [?sumpah_akui]: Ada juga kartu pos dari Lembah Sari. Tulisan Pak Saptono, dua kalimat: "Berita acara koreksimu saya pakai mengajar. Namamu saya tutup."
 sari: Saya simpan semua salinan berkas perkara Anda. Dengan hash. Kalau suatu hari Anda butuh, Anda tahu harus menelepon siapa.
 narrator: Malam itu, kamu membuka agenda kecil Endah. Halaman-halamannya penuh jadwal rapat yang membosankan. Kecuali satu halaman di belakang, berisi satu kata yang digarisbawahi dua kali: "Kanopi?"
 narrator: Halaman pertamanya tidak ada. Halaman yang selalu ia lewati dengan ibu jari itu sudah disobek, hati-hati sekali, sampai yang tersisa hanya gigi-gigi kertas di jilidnya.
