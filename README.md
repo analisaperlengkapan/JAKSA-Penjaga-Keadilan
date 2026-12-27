@@ -12,20 +12,22 @@ terungkap ketika kamu sampai di sana.
 > adalah fiksi untuk edukasi. Game ini bukan produk resmi dan tidak berafiliasi
 > dengan Kejaksaan RI.
 
-## Ringkasan (versi 12.6.0)
+## Ringkasan (versi 12.7.0)
 
-- **7 saga**, **32 akta**, **217 bab** (165 bab utama dan 52 cabang)
+- **7 saga**, **32 akta**, **220 bab** (168 bab utama dan 52 cabang)
 - **17 jenjang jabatan**, dimulai dari calon jaksa, dengan mutasi antarsatuan
   kerja
-- **287 keputusan** dengan **777 pilihan**, masing-masing dengan akibat dan
+- **292 keputusan** dengan **792 pilihan**, masing-masing dengan akibat dan
   penjelasan hukum
 - **14 teka-teki berlampiran**: tabel data asli perkara yang harus dihitung
   sendiri, dengan petunjuk opsional
 - **73 akhir**: 44 akhir cepat, 20 akhir saga, dan 9 akhir final
-- **143 bukti**, **108 tokoh**, **81 istilah** glosarium, **35 rujukan** hukum
-- Sekitar **80 ribu kata** naskah, ditulis dalam format teks di `story/`
-- **Ilustrasi realistis** satu layar penuh: potret semua tokoh, 72 latar lokasi,
-  dan 81 foto barang bukti
+- **145 bukti**, **109 tokoh**, **81 istilah** glosarium, **35 rujukan** hukum
+- Sekitar **110 ribu kata** naskah, ditulis dalam format teks di `story/`
+- **Adegan yang menanggapi pilihanmu**: tokoh utama ikut bicara, lawan bicaranya
+  menjawab, dan banyak bab ditutup kejadian yang menarik ke bab berikutnya
+- **Ilustrasi realistis** satu layar penuh: potret semua tokoh, 73 latar lokasi,
+  dan 83 foto barang bukti
 - **Seragam, tanda pangkat, dan atribut Kejaksaan** mengikuti Peraturan
   Kejaksaan 4/2021, dan berganti sesuai jabatan serta adegan
 - Mode **visual novel** dan **mode klasik** berbasis kuis
@@ -39,6 +41,9 @@ Kamu mulai dari perkara yang tampak kecil: dua belas kilogram cabai, tas sekolah
 seorang anak, uang arisan. Sebagian perkara benar-benar berdiri sendiri. Sebagian
 lagi ternyata menyambung ke sesuatu yang lebih besar, dan makin tinggi jabatanmu,
 makin mahal harga setiap keputusan.
+
+Di rumah, seorang penjahit yang menelepon setiap Minggu malam selalu bertanya
+lebih dulu apakah orang yang kamu tahan sudah makan.
 
 Cerita bercabang seperti akar dan ranting: cabang samping membuka bukti lalu
 kembali ke alur utama, cabang berlapis bisa bercabang lagi (sampai tiga
@@ -125,14 +130,14 @@ Halaman unduhan: **`download.html`**
 
 APK yang saat ini tersimpan di repositori:
 
-- Berkas: [`download/JAKSA-Penjaga-Keadilan-v12.6.0.apk`](download/JAKSA-Penjaga-Keadilan-v12.6.0.apk) (± 13 MB)
-- Versi: **12.6.0** (`versionCode 61`), isinya sama dengan versi web
+- Berkas: [`download/JAKSA-Penjaga-Keadilan-v12.7.0.apk`](download/JAKSA-Penjaga-Keadilan-v12.7.0.apk) (± 13 MB)
+- Versi: **12.7.0** (`versionCode 62`), isinya sama dengan versi web
 - Minimum Android: **6.0 (API 23)**
-- SHA-256: lihat [`download/JAKSA-Penjaga-Keadilan-v12.6.0.apk.sha256`](download/JAKSA-Penjaga-Keadilan-v12.6.0.apk.sha256)
+- SHA-256: lihat [`download/JAKSA-Penjaga-Keadilan-v12.7.0.apk.sha256`](download/JAKSA-Penjaga-Keadilan-v12.7.0.apk.sha256)
 
-APK 12.5.0 bisa langsung diperbarui dengan APK ini. Versi 11 harus dihapus dulu:
-sertifikatnya berbeda sehingga Android menolak pembaruan langsung. Simpanan di aplikasi lama ikut
-terhapus. Untuk membuat APK sendiri, jalankan `./scripts/build-apk.sh` (lihat
+APK 12.5.0 dan 12.6.0 bisa langsung diperbarui dengan APK ini. Versi 11 harus dihapus dulu:
+sertifikatnya berbeda sehingga Android menolak pembaruan langsung. Simpanan di
+aplikasi lama ikut terhapus. Untuk membuat APK sendiri, jalankan `./scripts/build-apk.sh` (lihat
 **Build APK**).
 
 APK saat ini ditandatangani dengan sertifikat debug untuk pengujian. Untuk distribusi publik, gunakan keystore rilis sendiri (lihat bagian **Build APK**).
@@ -149,7 +154,7 @@ npm run build:windows
 Hasil build:
 
 ```text
-download/JAKSA-Penjaga-Keadilan-v12.6.0-windows-x64.zip
+download/JAKSA-Penjaga-Keadilan-v12.7.0-windows-x64.zip
 ```
 
 Ekstrak ZIP, lalu jalankan `JAKSA-Penjaga-Keadilan.exe`. Progres permainan disimpan di `localStorage` Electron, dipisahkan per profil pemain. Tautan peraturan eksternal dibuka di browser default.
@@ -266,9 +271,9 @@ dan integritas rendah. Pemeriksaan ini juga menghitung ulang jawaban setiap
 teka-teki langsung dari tabelnya (`scripts/check-puzzles.mjs`) dan menjaga agar
 jawaban terbaik tidak bisa ditebak dari panjang teksnya. Perkenalan tokoh juga
 dijaga: nama dan jabatan tidak dijelaskan dua kali, dan "Jaksa Muda" hanya
-dipakai sebagai pangkat (III/d). Pada versi 12.6.0
-seluruh 217 bab dan 73 akhir dapat dicapai, dan jalur terbaik dari Saga I sampai
-akhir final bernilai 2699/2699 poin.
+dipakai sebagai pangkat (III/d). Pada versi 12.7.0
+seluruh 220 bab dan 73 akhir dapat dicapai, dan jalur terbaik dari Saga I sampai
+akhir final bernilai 2764/2764 poin.
 
 ### Tanda tangan rilis
 

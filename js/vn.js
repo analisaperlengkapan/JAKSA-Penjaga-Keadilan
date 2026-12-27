@@ -922,7 +922,7 @@
       var d0 = state.lastDelta || {};
       pushLog('beat', 'narrator', plain(opt.outcome));
       sound(d0.best ? 'correct' : 'wrong');
-      if (d0.links > 0) toast('Benang merah baru terungkap di Pohon Perkara');
+      if (d0.links > 0) toast('Benang merah baru di Pohon Perkara');
       save();
     }
     updateHud();

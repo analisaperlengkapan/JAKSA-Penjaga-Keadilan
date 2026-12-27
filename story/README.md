@@ -164,7 +164,17 @@ you: Ucapan protagonis (nama pemain).
 maya [?b_server_kilat !maya_cuti]: Beat yang hanya tampil bila syarat terpenuhi.
 ```
 
-Semua beat harus ditulis **sebelum** keputusan pertama di bab itu.
+Beat sebelum keputusan pertama adalah **pembuka** bab. Beat juga boleh ditulis
+sesudah opsi terakhir sebuah keputusan; adegan lalu berlanjut di sana:
+
+- bila masih ada keputusan sesudahnya, beat itu menjadi **sambungan** yang dibaca
+  sebelum keputusan berikutnya;
+- bila tidak ada, beat itu menjadi **penutup** bab. Penutup hanya diputar ketika
+  permainan berlanjut ke bab lain, bukan ketika opsi terakhir menuju akhir.
+
+Semuanya boleh bersyarat (`[?flag]`), jadi sambungan dan penutup bisa menanggapi
+pilihan yang baru saja diambil. Beat di antara pertanyaan dan opsi pertamanya
+ditolak compiler.
 
 ### Keputusan
 
@@ -174,9 +184,17 @@ Semua beat harus ditulis **sebelum** keputusan pertama di bab itu.
 > Akibat yang dibaca pemain.
 ! Penjelasan hukum: mengapa pilihan ini tepat atau keliru.
 * [3 i-4 END:kudeta_kertas] Pilihan lain.
+< you: Ucapan atau kejadian tepat sesudah opsi ini dipilih.
+< maya [?maya_cuti]: Tanggapan lawan bicara (boleh bersyarat).
 > ...
 ! ...
+narrator: Sambungan ke keputusan berikutnya, atau penutup bab.
 ```
+
+Baris `< ` adalah **reaksi**: dibaca sesudah opsi dipilih dan sebelum akibat (`>`)
+ditampilkan. Jangan mengulang akibatnya, dan jangan membocorkan nilai pilihan itu.
+Ucapan tokoh utama (`you`) sebelum keputusan sebaiknya berupa pertanyaan atau
+keraguan; sikap tegasnya ditaruh di reaksi supaya jawaban terbaik tidak tertebak.
 
 Satu bab boleh memiliki beberapa keputusan berurutan. Setiap keputusan butuh
 minimal dua opsi dan minimal satu opsi tanpa syarat.
@@ -256,7 +274,8 @@ Compiler **menolak** naskah bila ada:
 - bab tanpa `@place`, `@time`, `@focus`, `@note`, beat, atau keputusan;
   bab buntu tanpa bab berikut, ending, atau rute;
 - keputusan dengan kurang dari dua opsi atau tanpa opsi tanpa syarat;
-- opsi tanpa `>` atau `!`; beat setelah keputusan; `@bg` yang tidak dikenal;
+- opsi tanpa `>` atau `!`; reaksi tanpa opsi; beat di antara pertanyaan dan opsi
+  pertamanya; `@bg` yang tidak dikenal;
 - flag yang dipakai sebagai syarat tetapi tidak pernah diberikan;
 - teka-teki tanpa judul, tabel, atau petunjuk, jumlah kolom yang tidak sama,
   atau jawaban terbaik lebih dari satu.

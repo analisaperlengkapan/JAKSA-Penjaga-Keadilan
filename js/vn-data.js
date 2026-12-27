@@ -1,6 +1,6 @@
 /* Berkas ini dihasilkan oleh scripts/build-story.mjs dari story/*.txt. Jangan diedit langsung. */
 window.VN_DATA = {
- "build": "59a9779408d9",
+ "build": "59c25a9be182",
  "title": "JAKSA",
  "subtitle": "Penjaga Keadilan",
  "tagline": "Setiap perkara kecil bisa berdiri sendiri, atau menjadi akar dari sesuatu yang jauh lebih besar.",
@@ -25,7 +25,7 @@ window.VN_DATA = {
   "finalEndings": 9,
   "clues": 145,
   "cast": 109,
-  "words": 110428
+  "words": 110451
  },
  "cast": {
   "ibu": {
@@ -31128,7 +31128,7 @@ window.VN_DATA = {
          "b_ponsel_lokasi"
         ]
        },
-       "outcome": "Endah membuka agenda kecilnya dan merobek halaman terakhir: tujuh lingkaran, satu bertuliskan \"E.L.\", kini ia coret. Ia menyerahkan diska kecil dari balik mukenanya. \"Arsip Weaver Trust. Perintah Varga untuk infus Presidenmu. Perintah untuk Simpang Lima. Asal-usul data LUMEN. Aku akan bersaksi. Lalu adili aku, muridku. Dengan berita acara yang rapi.\"",
+       "outcome": "Halaman pertama sudah kembali kepadamu. Sekarang Endah merobek halaman terakhir: tujuh lingkaran, satu bertuliskan \"E.L.\", kini ia coret. Ia menyerahkan diska kecil dari balik mukenanya. \"Arsip Weaver Trust. Perintah Varga untuk infus Presidenmu. Perintah untuk Simpang Lima. Asal-usul data LUMEN. Aku akan bersaksi. Lalu adili aku, muridku. Dengan berita acara yang rapi.\"",
        "why": "Pelaku yang bersedia bersaksi dapat dilindungi, tetapi pertanggungjawaban pidananya tetap berjalan. Pengunduran diri dari jabatan organisasi dapat mengakhiri kekebalan fungsional untuk perbuatan di luar tugas resmi.",
        "react": [
         {
@@ -31138,6 +31138,18 @@ window.VN_DATA = {
         {
          "who": "penenun",
          "text": "(lama sekali) Itu kalimat ibumu."
+        },
+        {
+         "who": "penenun",
+         "text": "(dari balik sampul agenda ia mengeluarkan kertas yang dilipat delapan) Ini milikmu sejak awal. Kusobek pagi itu di Waringin. Kamu sudah berdiri di depan pintu, dan aku tidak berani."
+        },
+        {
+         "who": "narrator",
+         "text": "Halaman pertama. Gigi-gigi sobekannya kamu kenal. Tulisannya kecil, hemat, miring ke kiri: \"Karsono. Perkara pertamaku yang salah. Buku timbang sudah kubaca. Berasnya tidak pernah ada. Empat belas menit. Jangan pernah lagi.\""
+        },
+        {
+         "who": "narrator",
+         "text": "Kamu teringat satu kotak yang kosong di formulir Ibu."
         }
        ]
       },
@@ -31148,7 +31160,7 @@ window.VN_DATA = {
         "endah_pergi",
         "b_halaman_pertama"
        ],
-       "outcome": "Endah mengangguk dan berjalan ke kegelapan. \"Di pengadilan, kalau mereka membiarkan kita sampai di sana.\" Kamu tidak tahu apakah itu ancaman atau peringatan.",
+       "outcome": "Endah mengangguk dan berjalan ke kegelapan. \"Di pengadilan, kalau mereka membiarkan kita sampai di sana.\" Kamu tidak tahu apakah itu ancaman atau peringatan. Di tikar tempat ia duduk tertinggal selembar kertas kecil, dilipat delapan.",
        "why": "Menjaga jarak dari pelaku itu benar, tetapi kesempatan memperoleh kesaksian kunci melalui jalur yang sah juga patut diupayakan.",
        "react": [
         {
@@ -31173,7 +31185,7 @@ window.VN_DATA = {
         "endah_pergi",
         "b_halaman_pertama"
        ],
-       "outcome": "Endah tersenyum sedih. \"Kamu menawarkan hal yang dulu aku tawarkan kepada diriku sendiri. Lihat ke mana aku sampai.\" Ia pergi tanpa menerima.",
+       "outcome": "Endah tersenyum sedih. \"Kamu menawarkan hal yang dulu aku tawarkan kepada diriku sendiri. Lihat ke mana aku sampai.\" Ia pergi tanpa menerima. Di tikar tempat ia duduk tertinggal selembar kertas kecil, dilipat delapan.",
        "why": "Perlindungan di luar proses hukum terhadap pelaku, atas dasar hubungan pribadi, adalah penyalahgunaan jabatan.",
        "react": [
         {
@@ -31186,33 +31198,6 @@ window.VN_DATA = {
     }
    ],
    "tail": [
-    {
-     "who": "penenun",
-     "text": "Satu lagi. Ini milikmu sejak awal. (dari balik sampul agenda ia mengeluarkan kertas yang dilipat delapan) Kusobek pagi itu di Waringin. Kamu sudah berdiri di depan pintu, dan aku tidak berani.",
-     "if": {
-      "all": [
-       "endah_berbalik"
-      ]
-     }
-    },
-    {
-     "who": "narrator",
-     "text": "Halaman pertama. Gigi-gigi sobekannya kamu kenal. Tulisannya kecil, hemat, miring ke kiri: \"Karsono. Perkara pertamaku yang salah. Buku timbang sudah kubaca. Berasnya tidak pernah ada. Empat belas menit. Jangan pernah lagi.\"",
-     "if": {
-      "all": [
-       "endah_berbalik"
-      ]
-     }
-    },
-    {
-     "who": "narrator",
-     "text": "Kamu teringat satu kotak yang kosong di formulir Ibu.",
-     "if": {
-      "all": [
-       "endah_berbalik"
-      ]
-     }
-    },
     {
      "who": "you",
      "text": "Ibu saya titip satu pertanyaan.",
@@ -31251,7 +31236,7 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "Di tikar tempat ia duduk tertinggal kertas kecil, dilipat delapan. Halaman pertama. Gigi-gigi sobekannya kamu kenal. \"Karsono. Perkara pertamaku yang salah. Buku timbang sudah kubaca. Berasnya tidak pernah ada. Empat belas menit. Jangan pernah lagi.\"",
+     "text": "Kamu membuka lipatannya. Halaman pertama agenda itu. Gigi-gigi sobekannya kamu kenal, juga tulisannya, kecil dan miring ke kiri: \"Karsono. Perkara pertamaku yang salah. Buku timbang sudah kubaca. Berasnya tidak pernah ada. Empat belas menit. Jangan pernah lagi.\"",
      "if": {
       "none": [
        "endah_berbalik"
@@ -31260,7 +31245,7 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "Kamu memegangnya di bawah lampu teras. Tanpa orang yang menulisnya, itu hanya kertas. Kamu tahu persis apa yang akan dikatakan hakim, karena kamu sendiri pernah mengatakannya.",
+     "text": "Kamu mendekatkannya ke lampu teras. Tanpa orang yang menulisnya, itu hanya kertas. Kamu tahu persis apa yang akan dikatakan hakim, karena kamu sendiri pernah mengatakannya.",
      "if": {
       "none": [
        "endah_berbalik"

@@ -65,7 +65,7 @@ Bentuk data hasil kompilasi (disingkat):
 
 ```js
 window.VN_DATA = {
-  build, // sidik susunan bab; berubah bila jumlah bab, beat, atau opsi berubah
+  build, // sidik susunan bab; berubah bila jumlah bab, beat (termasuk reaksi, sambungan, penutup), atau opsi berubah
   title, subtitle, tagline, intro, disclaimer, creator, closing, defaultName,
   cast: { kunci: { name, initials, role, label, tone, look, intro } },
   sagas: [{ number, title, difficulty, blurb, start, stats, flags, acts }],
@@ -74,12 +74,15 @@ window.VN_DATA = {
   chapters: [{
     id, saga, act, title, prolog, place, time, bg, focus, caseNote, puzzle, echelon, jenjang,
     branch, after, next, end, routes: [{ if, next | end | fin }],
-    beats: [{ who, text, if }],
+    beats: [{ who, text, if }], // pembuka
+    tail: [{ who, text, if }],  // penutup, hanya bila ada
     choices: [{
+      lead: [{ who, text, if }], // sambungan dari keputusan sebelumnya, hanya bila ada
       prompt, exhibit: { title, head, rows, note, hint }, // exhibit hanya pada teka-teki
       options: [{
         label, points, integrity, leadership, threat, flags, if,
-        next | end | fin, routes, outcome, why
+        next | end | fin, routes, outcome, why,
+        react: [{ who, text, if }] // reaksi, hanya bila ada
       }]
     }]
   }],
@@ -173,6 +176,23 @@ rinciannya belum diperiksa pada peraturan instansi masing-masing.
 
 ### Urutan keluar bab
 
+### Urutan adegan
+
+Dialog sebuah bab dimainkan per bagian. `state.seg` mencatat bagian yang sedang
+diputar dan `state.beat` posisi di dalamnya:
+
+| `seg` | Sumber | Diputar |
+| --- | --- | --- |
+| `open` | `chapter.beats` | sesudah kartu bab |
+| `react` | `option.react` | sesudah opsi dipilih, sebelum akibat |
+| `lead` | `choice.lead` | sebelum keputusan kedua dan seterusnya |
+| `tail` | `chapter.tail` | sesudah keputusan terakhir, bila berlanjut ke bab lain |
+
+`beatsOf(bab, seg)` menyaring beat yang syaratnya cocok, `playSeg()` memulai satu
+bagian (bagian kosong dilewati), dan `endSeg()` menentukan langkah sesudahnya.
+Simpanan dari versi yang belum mengenal `seg` dianggap berada di `open`; bila
+sidik `build` berbeda, permainan dilanjutkan dari awal bab yang sama.
+
 Setelah sebuah opsi dipilih, `exitFor()` menentukan tujuan dengan prioritas:
 
 1. rute bersyarat pada opsi;
@@ -226,6 +246,7 @@ Save visual novel versi 12 (`v: 3`):
 {
   "v": 3,
   "chapter": 5302,
+  "seg": "open",
   "beat": 4,
   "decision": 0,
   "score": 820,

@@ -358,26 +358,26 @@ narrator [?b_ponsel_lokasi]: Endah membaca berkas itu tiga kali. Pada kali ketig
 narrator [!b_ponsel_lokasi]: Kamu menunjukkan foto Sumarni. Endah menatapnya lama. "Namanya aku tahu. Varga bilang ia sudah meninggal sebelum diletakkan di mobil itu." Kamu tidak punya bukti yang bisa membantahnya. Ia menutup berkas itu dan berdiri.
 ? Gurumu baru tahu untuk apa namanya dipakai, atau pura-pura baru tahu. Apa yang kamu minta darinya?
 * [10 i+3 l+3 ?b_ponsel_lokasi +endah_berbalik +b_kunci_penenun +b_halaman_pertama] Minta ia mundur dari komisi, bersaksi besok, dan menyerahkan arsipnya. Katakan jujur bahwa ia tetap akan diadili.
-> Endah membuka agenda kecilnya dan merobek halaman terakhir: tujuh lingkaran, satu bertuliskan "E.L.", kini ia coret. Ia menyerahkan diska kecil dari balik mukenanya. "Arsip Weaver Trust. Perintah Varga untuk infus Presidenmu. Perintah untuk Simpang Lima. Asal-usul data LUMEN. Aku akan bersaksi. Lalu adili aku, muridku. Dengan berita acara yang rapi."
+> Halaman pertama sudah kembali kepadamu. Sekarang Endah merobek halaman terakhir: tujuh lingkaran, satu bertuliskan "E.L.", kini ia coret. Ia menyerahkan diska kecil dari balik mukenanya. "Arsip Weaver Trust. Perintah Varga untuk infus Presidenmu. Perintah untuk Simpang Lima. Asal-usul data LUMEN. Aku akan bersaksi. Lalu adili aku, muridku. Dengan berita acara yang rapi."
 ! Pelaku yang bersedia bersaksi dapat dilindungi, tetapi pertanggungjawaban pidananya tetap berjalan. Pengunduran diri dari jabatan organisasi dapat mengakhiri kekebalan fungsional untuk perbuatan di luar tugas resmi.
 < you: Saya tidak punya apa-apa untuk ditukar, Bu. Kalau Ibu bersaksi besok, lusa Ibu tetap tahanan, dan saya tidak akan bilang sebaliknya supaya Ibu mau. Saya hanya minta satu hal yang dulu tidak Ibu lakukan. Buka jahitannya.
 < penenun: (lama sekali) Itu kalimat ibumu.
+< penenun: (dari balik sampul agenda ia mengeluarkan kertas yang dilipat delapan) Ini milikmu sejak awal. Kusobek pagi itu di Waringin. Kamu sudah berdiri di depan pintu, dan aku tidak berani.
+< narrator: Halaman pertama. Gigi-gigi sobekannya kamu kenal. Tulisannya kecil, hemat, miring ke kiri: "Karsono. Perkara pertamaku yang salah. Buku timbang sudah kubaca. Berasnya tidak pernah ada. Empat belas menit. Jangan pernah lagi."
+< narrator: Kamu teringat satu kotak yang kosong di formulir Ibu.
 * [5 +endah_pergi +b_halaman_pertama] Katakan bahwa kamu akan menemuinya di pengadilan, dan biarkan ia pergi. Kesaksiannya tidak sebanding dengan risikonya.
-> Endah mengangguk dan berjalan ke kegelapan. "Di pengadilan, kalau mereka membiarkan kita sampai di sana." Kamu tidak tahu apakah itu ancaman atau peringatan.
+> Endah mengangguk dan berjalan ke kegelapan. "Di pengadilan, kalau mereka membiarkan kita sampai di sana." Kamu tidak tahu apakah itu ancaman atau peringatan. Di tikar tempat ia duduk tertinggal selembar kertas kecil, dilipat delapan.
 ! Menjaga jarak dari pelaku itu benar, tetapi kesempatan memperoleh kesaksian kunci melalui jalur yang sah juga patut diupayakan.
 < you: Kita bertemu lagi di pengadilan, Bu.
 < penenun: Kamu bahkan tidak bertanya apa yang kupegang.
 < you: Saya takut Ibu memberikannya.
 * [1 i-4 +endah_pergi +b_halaman_pertama] Tawarkan untuk melindunginya diam-diam di luar proses hukum. Ia gurumu, dan tidak ada yang perlu tahu dari mana buktimu.
-> Endah tersenyum sedih. "Kamu menawarkan hal yang dulu aku tawarkan kepada diriku sendiri. Lihat ke mana aku sampai." Ia pergi tanpa menerima.
+> Endah tersenyum sedih. "Kamu menawarkan hal yang dulu aku tawarkan kepada diriku sendiri. Lihat ke mana aku sampai." Ia pergi tanpa menerima. Di tikar tempat ia duduk tertinggal selembar kertas kecil, dilipat delapan.
 ! Perlindungan di luar proses hukum terhadap pelaku, atas dasar hubungan pribadi, adalah penyalahgunaan jabatan.
 < you: Ada cara lain, Bu. Tidak lewat siapa-siapa. Saya bisa mengatur supaya Ibu aman, dan tidak ada yang perlu tahu.
-penenun [?endah_berbalik]: Satu lagi. Ini milikmu sejak awal. (dari balik sampul agenda ia mengeluarkan kertas yang dilipat delapan) Kusobek pagi itu di Waringin. Kamu sudah berdiri di depan pintu, dan aku tidak berani.
-narrator [?endah_berbalik]: Halaman pertama. Gigi-gigi sobekannya kamu kenal. Tulisannya kecil, hemat, miring ke kiri: "Karsono. Perkara pertamaku yang salah. Buku timbang sudah kubaca. Berasnya tidak pernah ada. Empat belas menit. Jangan pernah lagi."
-narrator [?endah_berbalik]: Kamu teringat satu kotak yang kosong di formulir Ibu.
 you [?endah_berbalik]: Ibu saya titip satu pertanyaan.
 penenun [?endah_berbalik]: Tanyakan.
 you [?endah_berbalik]: Ibu sudah makan belum?
 narrator [?endah_berbalik]: Endah menutup mulutnya dengan ujung mukena. Marbot itu, yang rupanya mendengar lebih banyak daripada yang ia tunjukkan, meletakkan sebungkus nasi di antara kalian dan pergi mematikan lampu teras. Endah makan pelan-pelan. Kali ini ia menghabiskannya.
-narrator [!endah_berbalik]: Di tikar tempat ia duduk tertinggal kertas kecil, dilipat delapan. Halaman pertama. Gigi-gigi sobekannya kamu kenal. "Karsono. Perkara pertamaku yang salah. Buku timbang sudah kubaca. Berasnya tidak pernah ada. Empat belas menit. Jangan pernah lagi."
-narrator [!endah_berbalik]: Kamu memegangnya di bawah lampu teras. Tanpa orang yang menulisnya, itu hanya kertas. Kamu tahu persis apa yang akan dikatakan hakim, karena kamu sendiri pernah mengatakannya.
+narrator [!endah_berbalik]: Kamu membuka lipatannya. Halaman pertama agenda itu. Gigi-gigi sobekannya kamu kenal, juga tulisannya, kecil dan miring ke kiri: "Karsono. Perkara pertamaku yang salah. Buku timbang sudah kubaca. Berasnya tidak pernah ada. Empat belas menit. Jangan pernah lagi."
+narrator [!endah_berbalik]: Kamu mendekatkannya ke lampu teras. Tanpa orang yang menulisnya, itu hanya kertas. Kamu tahu persis apa yang akan dikatakan hakim, karena kamu sendiri pernah mengatakannya.

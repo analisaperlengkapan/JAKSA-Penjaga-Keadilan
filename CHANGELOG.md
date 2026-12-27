@@ -2,6 +2,40 @@
 
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/).
 
+## [12.7.0] - 2026-12-27
+
+Naskah ditulis ulang adegan demi adegan di ketiga puluh dua akta, dari sekitar
+80 ribu menjadi 110 ribu kata. Catatan ini bebas bocoran.
+
+### Cerita
+
+- **Tokoh utama ikut bicara.** Sebelumnya ia hampir selalu diam; kini ia bertanya,
+  ragu, menjawab, dan sesekali salah bicara di setiap bab.
+- **Pilihan ditanggapi langsung.** Lebih dari seribu reaksi baru dibaca tepat
+  sesudah kamu memilih, sebelum akibatnya tampil.
+- **Adegan menyambung.** Bab dengan beberapa keputusan punya kelanjutan di antara
+  keputusan, dan sebagian besar bab ditutup kejadian yang menarik ke bab berikutnya.
+- **Satu benang baru dari prolog sampai kalimat terakhir**, tentang keluarga tokoh
+  utama, sebuah laci, dan alasan ia menjadi jaksa. Petunjuknya tersebar sejak
+  Akta 1 dan baru terjawab jauh di belakang.
+- **Tiga bab utama baru**, satu tokoh baru berpotret, dan dua bukti baru.
+- Lawan lebih cerdas: argumennya diperkuat, dan cara bicara tiap tokoh dibedakan.
+- Penghitungan waktu, tanggal, dan alibi di beberapa akta dirapikan supaya cocok
+  satu sama lain.
+- Epilog bertambah dan menyebut lebih banyak jejak pilihanmu.
+
+### Gambar
+
+- Latar, potret, dan foto bukti baru untuk bab-bab tersebut; satu potret lama
+  disesuaikan dengan penggambaran di naskah.
+
+### Teknis
+
+- Format naskah mengenal reaksi (`< tokoh: teks`), sambungan antarkeputusan, dan
+  penutup bab; compiler, mesin, simpanan, dan pemeriksa cerita mengikutinya.
+- Simpanan 12.6.0 tetap terpakai dan dilanjutkan dari awal bab yang sama.
+- Versi menjadi **12.7.0** (`versionCode 62`).
+
 ## [12.6.0] - 2026-12-27
 
 ### Tampilan
