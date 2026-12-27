@@ -540,60 +540,152 @@ ibu: Tidak apa-apa. Lacinya tidak ke mana-mana.
 
 @@ENDING debitur_dikorbankan | Debitur yang Dikorbankan | early
 Kamu menetapkan korban pencurian identitas sebagai tersangka. Nama-nama yang dulu kamu bela kini kamu tuduh.
-epi mirah: Dulu Nak Jaksa bilang saya bukan pencuri. Sekarang Nak Jaksa bilang saya penipu bank. Mana yang benar?
-epi narrator: Perkara Bank Karya runtuh di praperadilan massal. Kamu dicopot dari jabatan Aspidsus.
-epi danakilat: Terima kasih, Pak. Anda menghemat biaya litigasi kami bertahun-tahun.
+@place Kejati Nusa Karya · Ruang Pemeriksaan
+@time Minggu berikutnya
+epi mirah: Dulu Nak Jaksa bilang saya bukan pencuri. (menaruh tasbih plastik di meja, di sebelah surat panggilan) Sekarang di sini tertulis saya menipu bank dua ratus juta. Saya mau tanya saja. Yang benar yang mana? Biar saya bisa menjawab tetangga.
+epi you: Bu Mirah, ini hanya supaya yang lain mau bicara.
+epi mirah: Yang lain siapa, Nak? Kan saya yang dipanggil.
+epi danakilat: (di lorong, menjabat tanganmu dengan dua tangan) Terima kasih, Pak. Klien kami sempat khawatir akan dianggap lalai menjaga data. Sekarang kami justru korban. Tiga ribu empat ratus penipu!
+@place Kejati Nusa Karya · Ruang Kerja
+@time Minggu malam
+epi narrator: Telepon berdering pukul delapan tepat. Mesin jahit di ujung sana berhenti. Kali ini Ibu tidak bertanya apakah kamu sudah makan.
+epi ibu: Ada surat dari kantormu. Untuk Bapak.
+epi you: Bapak siapa, Bu?
+epi ibu: Bapakmu. Karsono. Disuruh datang hari Rabu, jam sembilan, sebagai tersangka. (bunyi kertas dilipat, hati-hati) Yang tanda tangan kamu, {nama}. Ibu harus jawab apa? Orangnya sudah tidak bisa naik bus.
+@place Pengadilan Negeri Bandar Karya · Ruang Sidang
+@time Dua bulan kemudian
+epi narrator: Empat puluh permohonan praperadilan dikabulkan dalam satu pagi. Hakim membaca nama mereka satu per satu, dan kamu diwajibkan duduk sampai selesai. Nomor 3.118 dinyatakan gugur karena pemohonnya meninggal enam belas tahun sebelum mengajukan kredit.
 
 @@ENDING tenda_kosong | Tenda yang Kosong | early
 Kamu menghentikan penyelidikan dana bencana karena tekanan Gubernur. Penghentian "sementara" itu berlangsung selamanya.
-epi tiara: Saya menyimpan foto-foto itu. Dua puluh tiga hari tanpa tenda. Suatu hari ada jaksa lain yang mau melihatnya.
-epi endah: Saya di belakangmu, kata saya. Ternyata kamu tidak di depan.
-epi narrator: Tahun berikutnya, Yayasan Kasih Bunda kembali ditunjuk sebagai penyalur bantuan bencana di provinsi tetangga.
+@place Posko Pengungsi · Lembah Hijau
+@time Satu tahun kemudian
+epi narrator: Penyelidikan itu dihentikan "sampai pemulihan selesai". Kamu datang untuk melihat pemulihannya. Ada gapura baru, dengan foto Ny. Melinda setinggi tiga meter. Di belakang gapura, terpal yang sama, sudah jadi abu-abu.
+epi tiara: Hari ketiga ratus sembilan puluh satu, Pak. (tidak menutup buku tulisnya) Saya masih mencatat. Awalnya buat Bapak. Sekarang buat siapa saja yang datang.
+epi you: Yang tujuh anak itu…
+epi tiara: Delapan. Yang kedelapan bulan Maret. Batuk. (membalik halaman, menunjukkan sebuah nama yang ditulis besar-besar supaya tidak salah eja) Bapak mau menyalinnya? Tidak apa-apa kalau tidak. Orang biasanya cuma memotret.
+@place Kejati Nusa Karya · Ruang Kepala Kejaksaan Tinggi
+@time Sore itu
+epi endah: Waktu Gubernur menelepon saya, saya bilang perkara berjalan. Saya bilang saya berdiri di belakangmu. (memutar layar komputernya kepadamu: surat penghentian, tanda tanganmu) Saya belum pernah berdiri di belakang tempat yang kosong.
+epi you: Saya kira cuma sementara, Bu.
+epi endah: Saya tahu. Yang selamanya memang jarang ditulis "selamanya".
+epi narrator: Tahun itu Yayasan Kasih Bunda ditunjuk menyalurkan bantuan banjir di provinsi tetangga. Penunjukannya memakai lampiran dari kantormu: "Tidak ditemukan alasan untuk melanjutkan penyelidikan."
 
 @@ENDING kambing_hitam | Kambing Hitam | early
 Kamu melimpahkan berkas tiga mahasiswa yang kamu ragukan. Pembunuh Endah tidak pernah dicari.
-epi fikri: Saya dihukum karena bom yang tidak saya buat, oleh jaksa yang menggantikan orang yang saya kagumi.
-epi narrator: Lima tahun kemudian, rekaman CCTV warung itu beredar luas. Kamu sudah pensiun dini. Pertanyaannya tetap mengikutimu.
-epi galang: (di suatu tempat, menyetel dua jam tangan) Saya selalu tepat waktu. Kalian selalu terlambat.
+@place Pengadilan Negeri Bandar Karya · Ruang Sidang
+@time Tujuh bulan kemudian
+epi narrator: Fikri mendengarkan putusannya sambil berdiri. Dua puluh tahun. Umurnya dua puluh satu. Ia menoleh ke meja jaksa, mencari sesuatu di sana, dan yang ditemukannya hanya kamu.
+epi fikri: Saya demo soal tenda, Pak. Di bawah hujan. Bu Kajati yang mengirimi kami nasi bungkus. (borgolnya dipasang lagi) Bapak tahu itu, kan? Itu ada di berkas. Halaman dua belas.
+epi narrator: Kamu tahu. Kamu memberi garis bawah di halaman dua belas, malam sebelum kamu menandatangani P-21.
+@place Kejati Nusa Karya · Ruang Kerja
+@time Lima tahun kemudian
+@wear you-2-sipil
+epi narrator: Rekaman warung itu akhirnya beredar. Delapan belas detik. Lelaki berjaket hitam masuk ke kos dengan tas, keluar tanpa tas. Pukul 10.22. Nadia Suryana memasang jam itu sebagai judul.
+epi nadia: Kutipannya satu kalimat saja. Kapan pertama kali kamu melihat rekaman ini?
+epi you: Lima tahun lalu.
+epi narrator: Di ujung sambungan, bunyi ketikannya berhenti. Kamu menunggu pertanyaan berikutnya. Ia tidak bertanya lagi, dan esok paginya kalimatmu dimuat apa adanya.
+@place Kamar Kos · alamat tidak diketahui
+@time Malam yang sama
+epi galang: (menyetel dua jam tangan di atas meja, yang kiri lalu yang kanan) Lima tahun, dua bulan, sembilan hari. (mendekatkan keduanya ke telinga) Kalian pelan sekali.
 
 @@ENDING bukit_pinus | Bukit Pinus | early
 Kamu berlari ke arah vila di bawah tembakan. Penembak itu sudah menunggumu sejak lama.
-epi maya: Wibisono tertangkap sepuluh menit kemudian. Sepuluh menit. Bapak cukup menunggu sepuluh menit.
-epi dimas: Saya kehilangan dua orang dalam setahun. Persis seperti yang saya takutkan.
-epi merpati: "Kamu berlari terlalu cepat ke arah yang benar. Itu juga cara untuk kalah."
+@place Bukit Pinus · Jalan Berbatu
+@time Sepuluh menit kemudian · 05.02
+epi narrator: Wibisono keluar dari vila dengan tangan di atas kepala, memakai piyama dan sepatu yang tertukar. Pasukan yang ditunggu memang baru tiba. Tidak ada yang berlari.
+epi maya: (berlutut di jalan berbatu, tangannya tidak mau lepas dari seragammu) Sepuluh menit. Saya bilang jangan. Bapak dengar, kan? Saya tahu Bapak dengar, karena Bapak menoleh.
+epi wibisono: Siapa yang tertembak? (melihat, lalu lama tidak bersuara) Saya sebenarnya mau menyerah, Nak. Saya menunggu ada yang mengetuk.
+@place TPU Rengasgede
+@time Tiga hari kemudian
+epi dimas: Saya mengangkat peti Bu Endah bulan November. Sekarang kamu. (memegang sapu tangan yang sudah tidak berguna) Alya bertanya apa Om juga naik tangga yang tinggi. Saya jawab iya. Saya bilang Om lari.
+epi narrator: Ibu memeriksa seragam itu untuk terakhir kalinya sebelum petinya ditutup. Ada satu lubang kecil di dada kiri. Ia mengeluarkan jarum dari kerah bajunya, dan semua orang menunggu, dan tidak ada satu pun pejabat yang berani melihat jam.
+epi ibu: Dari luar tidak kelihatan. (menggigit putus benangnya) Tapi dia pasti tahu.
+epi merpati: "Aku mengirim surat ke alamat yang sudah kosong. Kamu berlari ke arah yang benar. Tidak ada yang mengajarimu bahwa itu juga bisa ditunggu."
 
 @@ENDING kurir_hilang | Kurir yang Hilang | early
 Kamu menarik tim dan membiarkan saksi berusia sembilan belas tahun pulang sendirian di bawah pengawasan pembuntut.
-epi narrator: Ponsel Dodi ditemukan di saluran air Pasar Subuh tiga hari kemudian. Dodi tidak pernah ditemukan. BNN menghentikan kerja sama dengan Kejati Nusa Karya, dan Irawati Siahaan meminta mutasi.
-epi irawati: Bapak bilang penyamaran harus dijaga. Penyamaran siapa, Pak? Anak itu tidak menyamar. Anak itu percaya.
-epi merpati: "Batang yang mengorbankan tunasnya sendiri tidak akan pernah menjadi dahan."
+@place Pasar Subuh Bandar Karya
+@time Tiga hari kemudian · 04.30
+epi narrator: Ponselnya ditemukan tukang ikan di saluran air, terbungkus plastik es. Layarnya masih menyala. Ada sebelas panggilan tak terjawab dari "Mama", dan satu pesan yang belum terkirim kepada nomor Irawati: "Bu, saya diikuti. Saya belok ke mana?"
+epi irawati: Saya baca ulang radio malam itu, Pak. Saya mengetiknya sendiri buat laporan. "Tarik semua. Penyamaran harus dijaga." (melipat kertas itu menjadi persegi kecil) Penyamaran siapa? Anak itu tidak menyamar. Dia pakai nama aslinya.
+epi you: Kita masih mencari.
+epi irawati: Ibunya juga. Beliau di depan kantor saya sejak Senin. Bawa rantang. Bapak mau turun, atau saya lagi?
+@place Kejati Nusa Karya · Lobi
+@time Siang itu
+epi narrator: Ibu Dodi tidak menuduh siapa pun. Ia hanya ingin tahu anaknya pakai jaket atau tidak malam itu, karena di pasar dingin. Kamu membuka mulut, dan baru sadar bahwa kamu melihat anak itu di layar selama dua puluh menit dan tidak tahu jawabannya.
+epi narrator: BNN menarik diri dari kerja sama. Sipir berjaket hitam itu kembali bertugas hari Senin, dengan surat cuti yang sah. Paket berikutnya ditempel di tempat yang sama, dengan kurir yang lebih muda.
+epi merpati: "Kamu menyelamatkan operasinya. Selamat. Operasi berikutnya butuh tunas yang baru."
 
 @@ENDING kripto_raib | Dompet yang Raib | early
 Kamu memindahkan aset kripto sitaan ke dompet yang dipegang satu orang. Empat ratus ribu dolar hilang bersama orang itu.
-epi narrator: Penyidik yang memegang dompet itu terakhir terlihat di bandara dengan tiket sekali jalan. Aset sitaan tidak pernah kembali, dan Kalapas Benny Tarigan mengajukan praperadilan dengan dalil "barang bukti dikuasai tanpa prosedur". Ia menang.
-epi vania: Kami sudah menyarankan dompet bersama dengan tanda tangan ganda, Pak. Tertulis, di surel jam dua pagi itu.
-epi hadi: Aset digital itu seperti kepercayaan, Pak Kajati. Sekali berpindah tangan tanpa catatan, tidak ada yang bisa membuktikan siapa pemiliknya.
+@place Kejati Nusa Karya · Ruang Bidang Pidsus
+@time Tiga minggu kemudian
+epi narrator: Penyidik itu tidak masuk hari Senin. Hari Selasa kursinya masih kosong, dengan jaket tergantung di sandarannya. Hari Rabu Maya memeriksa saku jaket itu dan menemukan label harga yang belum dilepas.
+epi vania: Keluar pukul 03.11, sekali transaksi, empat ratus ribu. (membagikan layarnya) Alamat tujuannya sudah dipecah jadi sembilan puluh. Saya bisa menunjukkan ke mana perginya, Pak. Saya cuma tidak bisa memintanya kembali.
+epi you: Kalau saya bilang ini kelalaian satu orang?
+epi vania: Surel saya pukul dua pagi itu menyebut dompet bersama, tiga pemegang kunci, seratus delapan puluh kata. Balasan Bapak dua kata. (membacakannya) "Orang saya."
+@place Pengadilan Negeri Bandar Karya · Ruang Sidang
+@time Satu bulan kemudian
+epi hadi: Klien saya dituduh menguasai aset yang asal-usulnya gelap, Yang Mulia. (menoleh sopan ke mejamu) Pemohon bertanya, dengan segala hormat: aset itu sekarang di mana?
+epi narrator: Praperadilan Kalapas Benny Tarigan dikabulkan dalam dua puluh menit. Ia keluar lewat pintu depan dan menyalami petugas pengadilan satu per satu.
+epi ratih: (telepon) Pak, saya baca beritanya. Akunnya atas nama saya, ya? Yang hilang itu? (menghela napas panjang) Berarti sekarang saya juga pencurinya, atau korbannya? Formulirnya beda soalnya.
 
 @@ENDING s3_batang_kokoh | Batang yang Kokoh | saga:s3 | I>=76 ?b_usb_endah ?b_jalan_merdeka !baskara_deal #3:pemuda_bebas,galang_bersaksi,gubernur_tersangka_sah,korban_dipulihkan,usb_sah,tuntutan_berat_sah,b_server_kilat
 Kamu menegakkan batang di tengah badai: bank yang dirampok mesin, bencana yang dijual, bom yang menyasar mentormu. Dan kamu menemukan alamat yang tidak tercantum di peta mana pun: Jalan Merdeka.
-epi narrator: Kamu memilih tetap di Nusa Karya. Peta 214 akar Tunas tergantung di ruang perang sampai titik terakhir dicoret.
-epi fikri [?pemuda_bebas]: Sistem peringatan longsor kami sudah dipasang di tiga desa. Kalau Bapak lewat, mampirlah. Kami beri nama alatnya "Endah".
-epi merpati: "Kamu sudah tahu terlalu banyak untuk berhenti, dan terlalu sedikit untuk menang. Aku akan menunggu di dahan."
+@place Kejati Nusa Karya · Ruang Perang
+@time Lima tahun kemudian
+epi narrator: Peta itu sudah menguning. Dua ratus empat belas titik, dan dua ratus sebelas di antaranya dicoret, masing-masing dengan tanggal dan paraf yang berbeda-beda, karena kamu tidak pernah mau mencoretnya sendirian.
+epi sari: Tinggal tiga, Pak. Nomor lima, nomor delapan puluh, dan yang ini. (menunjuk titik yang tidak punya nama kota, hanya nama jalan) Jalan Merdeka. Ini bukan di provinsi kita.
+epi you: Memang bukan.
+epi sari: Terus kenapa ada di peta kita?
+epi narrator: Kamu tidak menjawab. Di laci ada surat Endah yang menjelaskannya, dan surat itu berakhir dengan pertanyaan yang ditujukan kepada orang yang bersedia pindah ke ibu kota.
+@place Desa Lembah Hijau
+@time Minggu berikutnya
+epi fikri [?pemuda_bebas]: Sensornya di atas sana, Pak, di bawah pohon itu. Kalau tanahnya bergeser dua milimeter, sirenenya bunyi. (menepuk kotak logam bercat kuning) Warga yang memberi nama. "Endah sudah bangun," kata mereka, terus semua orang turun.
+epi narrator [?pemuda_bebas]: Sirenenya diuji pukul sepuluh. Empat ratus orang turun dari lereng sambil mengobrol dan membawa ayam. Kamu berdiri di antara mereka sampai suaranya berhenti.
+epi narrator [!pemuda_bebas]: Di lereng yang dulu longsor, warga menanam pinus. Barisannya tidak lurus. Tiara mencatat tanggal tanamnya satu per satu di buku tulis yang sama.
+epi merpati: "Kamu tahu terlalu banyak untuk tidur nyenyak, dan memilih tetap tinggal. Aku menunggumu di dahan cukup lama. Kursinya sekarang kuberikan kepada orang yang lebih mudah ditebak."
 
 @@ENDING s3_dinding_runtuh | Dinding yang Runtuh | saga:s3 | I>=70 ?kalapas_disidik ?kripto_dibekukan !baskara_deal
 Kamu memimpin Kejati Nusa Karya dan meruntuhkan dinding yang selama ini melindungi peredaran dari dalam lapas.
-epi narrator: Kamu memilih tetap menjadi Kajati Nusa Karya sampai SK berikutnya. Sel sembilan blok C dijadikan gudang alat olahraga. Sipir-sipir baru dilatih untuk melaporkan, bukan menerima.
-epi dodi [?dodi_selamat]: Saya kuliah lagi, Pak, lewat program di lapas. Jurusan saya akuntansi. Kata dosen saya, saya teliti mencatat. Saya bilang saya pernah belajar dari buku yang salah.
-epi merpati: "Kamu menemukan satu akun di Saint Corvin. Di sana ada dua juta perusahaan. Yang kamu temukan hanya pintu belakangnya."
+@place Lapas Kelas I · Blok C
+@time Tiga tahun kemudian
+epi narrator: Sel sembilan sekarang berisi enam bola voli, dua matras, dan gawang yang netnya dijahit sendiri oleh penghuni. Nomornya tidak diganti. Kepala regu yang baru menolak: supaya orang ingat, katanya.
+epi irawati: Bulan ini nol, Pak. Nol ponsel, nol paket. (tetap duduk menghadap pintu) Saya tidak percaya angka nol. Jadi saya datang memeriksa sendiri tiap Jumat dini hari. Sipirnya sudah menyediakan kursi untuk saya.
+epi dodi [?dodi_selamat]: Semester lima, Pak. Akuntansi. (menunjukkan buku kas koperasi lapas, kolomnya lurus sekali) Kata dosen saya, saya teliti mencatat keluar masuk barang. Saya bilang, itu pengalaman kerja.
+epi you [?dodi_selamat]: Ibumu masih datang hari Jumat?
+epi dodi [?dodi_selamat]: Masih. Sekarang bawa soal ujian. Beliau ikut kuliah juga, Pak. Katanya supaya ada temannya.
+epi narrator [!dodi_selamat]: Di papan pengumuman lapas ada daftar kunjungan keluarga. Setiap Jumat ada satu nama ibu yang tetap menandatanganinya, walau yang dijenguk sudah lama tidak ada di dalam. Tidak ada petugas yang menolaknya.
+@place Kejati Nusa Karya · Ruang Kerja
+@time Malam itu
+epi vania: (surel) Dompet penampung di Saint Corvin itu bergerak lagi tadi malam, Pak. Setelah tiga tahun diam. Nilainya kecil sekali, satu dolar. Saya rasa itu bukan transaksi. Itu orang mencoba apakah pintunya masih terkunci.
+epi merpati: "Satu akun yang kamu temukan itu hanya pintu belakang. Gedungnya punya dua juta kamar. Tetapi baiklah. Dinding yang satu ini memang runtuh, dan aku ikut senang mendengarnya."
 
 @@ENDING s3_kajati_nusa | Kajati Nusa Karya | saga:s3 | I>=78
 Kamu memimpin Kejati yang kehilangan pemimpinnya, dan membuatnya berdiri lagi. Tidak semua akar tercabut, tetapi batangnya tidak tumbang.
-epi narrator: Gubernur Surya Atmaja menjalani persidangan panjang. Beberapa cabang Tunas tumbuh lagi dengan nama baru di provinsi lain.
-epi sari: Saya masih menyimpan berkas identifikasi Bu Endah di brankas saya. Bapak tahu kenapa.
-epi narrator: Kamu menjadi Kajati sampai masa jabatanmu habis. Undangan ke Jakarta datang sekali lagi, lalu berhenti datang.
+@place Kejati Nusa Karya · Ruang Barang Bukti
+@time Tiga tahun kemudian
+epi narrator: Sidang Gubernur Surya Atmaja sudah sampai ke tingkat kasasi. Fotonya masih tergantung di dua kantor camat. Setiap kali diturunkan, ada yang memasangnya lagi malam-malam.
+epi sari: Bapak pensiun besok, jadi ini harus Bapak putuskan hari ini. (membuka brankas kecil, mengeluarkan satu map) Berkas identifikasi Bu Endah. Saya simpan terpisah. Bapak tahu kenapa.
+epi you: Sikat gigi.
+epi sari: Sikat gigi. Dikirim asisten rumah tangga yang tidak pernah ada di daftar gaji mana pun. (tidak menyerahkan mapnya, tidak juga menyimpannya) Kalau saya kirim ke Jakarta, orang akan bilang saya gila. Kalau saya simpan, saya yang akan gila.
+epi narrator: Kalian berdua memandang map itu. Di lobi, foto Endah menghadap ke pintu masuk, seperti sedang menunggu seseorang datang terlambat.
+epi you: Taruh di berkas serah terima. Lembar paling atas. Biar Kajati berikutnya yang membacanya.
+epi sari: Kalau dia tidak membaca?
+epi you: Kajati yang tidak membaca lembar paling atas, Mbak, tidak akan kita titipi yang lain juga.
+epi narrator: Undangan ke Jakarta datang sekali lagi sesudah itu, lalu berhenti. Di perpisahanmu, seseorang mengirim karangan melati tanpa nama. Sari memeriksa pitanya, tokonya, lalu nomor telepon tokonya. Nomornya tidak tersambung.
 
 @@ENDING s3_batang_retak | Batang yang Retak | saga:s3
 Kamu bertahan di Kejati Nusa Karya, tetapi beberapa keputusan meninggalkan retak yang tidak bisa ditambal.
-epi narrator: Perkara-perkara besar berjalan setengah jalan. Sebagian pelaku dihukum, sebagian lagi bebas dengan cara yang tidak pernah kamu pahami sepenuhnya.
-epi maya: Saya belajar banyak dari Bapak. Termasuk apa yang tidak boleh saya ulangi.
-epi narrator: Di laci, surat Endah masih tersimpan. "Jangan pernah percaya sesuatu sudah selesai hanya karena semua orang mengatakannya."
+@place Kejati Nusa Karya · Lobi
+@time Satu tahun kemudian
+epi narrator: Separuh perkaramu sampai ke pengadilan. Separuh yang lain berhenti di tempat-tempat yang tidak bisa kamu tunjuk dengan jari: berkas yang kurang satu lampiran, saksi yang pindah alamat, hakim yang mendadak cuti.
+epi maya: Saya berangkat naik bus jam empat, Pak. (menyandarkan kopernya di bawah foto Endah) Saya mau pamit yang benar. Jadi saya sudah menulis tiga kalimat, terus saya coret dua.
+epi you: Yang tersisa apa?
+epi maya: "Terima kasih, saya belajar banyak." (mencoba tersenyum) Yang saya coret itu contoh-contohnya.
+epi narrator: Ia menyalamimu. Di pintu putar ia berhenti, kembali, dan memberikan buku catatannya kepadamu. Semua keputusanmu selama tiga tahun ada di situ, dengan jam dan tanggal. Di pinggir beberapa halaman ada tanda tanya kecil dengan pensil.
+@place Kejati Nusa Karya · Ruang Kerja
+@time Malam itu
+epi narrator: Tanda tanyanya tujuh belas. Kamu membaca satu per satu di bawah lampu meja, dan di setiap halaman kamu masih ingat alasan yang dulu kamu pakai. Alasan-alasan itu semuanya terdengar masuk akal. Itu yang membuatmu tidak bisa tidur.
+epi narrator: Di laci, surat Endah: "Jangan pernah percaya sesuatu sudah selesai hanya karena semua orang mengatakannya." Kamu mengambil pensil dan menulis di tanda tanya yang pertama: "Betul."

@@ -25,7 +25,7 @@ window.VN_DATA = {
   "finalEndings": 9,
   "clues": 145,
   "cast": 109,
-  "words": 110451
+  "words": 114596
  },
  "cast": {
   "ibu": {
@@ -32582,15 +32582,63 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Bertahun-tahun kemudian, seorang peserta diklat jaksa membaca putusan itu sebagai contoh bagaimana fungsi penyaringan perkara bisa gagal."
+     "text": "Bu Mirah keluar pada hari Kamis. Kamu tahu tanggalnya karena namamu ada di surat pelaksanaan putusannya. Sabtu pagi kamu pergi ke Pasar Kembang, dengan alasan membeli cabai.",
+     "place": "Pasar Kembang · Blok C",
+     "time": "Empat bulan kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Lapaknya sudah ditempati orang lain. Ia duduk di emperan, di atas karung, menjual daun pisang.",
+     "place": "Pasar Kembang · Blok C",
+     "time": "Empat bulan kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Bu Mirah. Tidak jualan cabai lagi?",
+     "place": "Pasar Kembang · Blok C",
+     "time": "Empat bulan kemudian"
     },
     {
      "who": "mirah",
-     "text": "Saya sudah memaafkan. Tapi Blok C masih memanggil saya maling."
+     "text": "Kalau saya pegang cabai, orang lihat tangan saya, Nak Jaksa. (merapikan ikatan daunnya) Daun pisang tidak ada yang menuduh. Tidak usah ditimbang, lagi.",
+     "place": "Pasar Kembang · Blok C",
+     "time": "Empat bulan kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu membeli dua ikat. Ia menghitung kembaliannya dua kali, lalu menyuruhmu menghitungnya juga, supaya ada saksinya. Dari tengah blok terdengar timbangan Darto diketuk. Delapan ratus gram, lalu satu kilo.",
+     "place": "Pasar Kembang · Blok C",
+     "time": "Empat bulan kemudian"
     },
     {
      "who": "endah",
-     "text": "Jaksa yang hanya meneruskan berkas bukan penuntut umum. Ia stempel. Dan stempel bisa dipegang siapa saja."
+     "text": "Pengadilan mengabulkan tuntutanmu. Kejati memberi kita nilai tuntas. Namamu disebut di laporan bulanan. (menyodorkan selembar kertas) Ini hasil tera timbangan Darto. Datang sendiri, dua minggu sesudah putusan.",
+     "place": "Kejari Waringin · Ruang Kajari",
+     "time": "Sore itu"
+    },
+    {
+     "who": "you",
+     "text": "Saya tidak pernah memintanya, Bu.",
+     "place": "Kejari Waringin · Ruang Kajari",
+     "time": "Sore itu"
+    },
+    {
+     "who": "endah",
+     "text": "Tidak ada yang memintanya. Itu yang tertulis di kolom keterangan.",
+     "place": "Kejari Waringin · Ruang Kajari",
+     "time": "Sore itu"
+    },
+    {
+     "who": "narrator",
+     "text": "Ia tidak memarahimu. Ia hanya memandang kertas itu terlalu lama, dengan muka yang kamu kira kecewa kepadamu. Bertahun-tahun kemudian baru terpikir olehmu bahwa muka itu tidak sedang melihatmu.",
+     "place": "Kejari Waringin · Ruang Kajari",
+     "time": "Sore itu"
+    },
+    {
+     "who": "narrator",
+     "text": "Berkasmu sejak itu selalu selesai tepat waktu. Di Badan Diklat, putusan Bu Mirah dipakai sebagai contoh soal, dengan nama penuntut umumnya ditutup tinta hitam. Setiap angkatan selalu ada satu peserta yang mengangkat tangan dan bertanya siapa.",
+     "place": "Kejari Waringin · Ruang Kajari",
+     "time": "Sore itu"
     }
    ],
    "saga": 1
@@ -32604,15 +32652,73 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Pemeriksaan berlangsung singkat. Kariermu sebagai jaksa berakhir sebelum kamu sempat memegang perkara kedua yang berarti."
+     "text": "Pemeriksanya memutar rekaman itu tanpa suara. Sebelas detik. Satpam yang baru masuk jaga, laci pos yang ditarik, dan kamu, yang menoleh ke kanan dan ke kiri dulu.",
+     "place": "Kejari Waringin · Ruang Pemeriksaan",
+     "time": "Tiga bulan kemudian",
+     "wear": "you-sipil"
+    },
+    {
+     "who": "you",
+     "text": "Perkaranya sudah selesai waktu itu. Tidak ada yang saya jual.",
+     "place": "Kejari Waringin · Ruang Pemeriksaan",
+     "time": "Tiga bulan kemudian",
+     "wear": "you-sipil"
+    },
+    {
+     "who": "narrator",
+     "text": "\"Kami tidak menanyakan harganya,\" kata pemeriksa itu. \"Kami menanyakan kenapa Saudara menoleh.\"",
+     "place": "Kejari Waringin · Ruang Pemeriksaan",
+     "time": "Tiga bulan kemudian",
+     "wear": "you-sipil"
     },
     {
      "who": "dimas",
-     "text": "Satu amplop. Cuma satu. Itu yang selalu mereka bilang."
+     "text": "(memegangkan kardus, tidak tahu harus memandang ke mana) Kamu bisa bilang kepada saya. Ibumu sakit? Kamu punya utang?",
+     "place": "Kejari Waringin · Ruang Jaksa",
+     "time": "Hari terakhir",
+     "wear": "you-sipil"
+    },
+    {
+     "who": "you",
+     "text": "Tidak ada apa-apa, Dim.",
+     "place": "Kejari Waringin · Ruang Jaksa",
+     "time": "Hari terakhir",
+     "wear": "you-sipil"
+    },
+    {
+     "who": "dimas",
+     "text": "Itu yang tidak bisa saya jelaskan ke orang-orang.",
+     "place": "Kejari Waringin · Ruang Jaksa",
+     "time": "Hari terakhir",
+     "wear": "you-sipil"
+    },
+    {
+     "who": "narrator",
+     "text": "Isi mejamu muat di satu kardus: dua pulpen, KUHAP yang baru separuh kamu garis bawahi, dan sampul map dengan kalimat Ibu tentang dua belas kilo.",
+     "place": "Kejari Waringin · Ruang Jaksa",
+     "time": "Hari terakhir",
+     "wear": "you-sipil"
     },
     {
      "who": "endah",
-     "text": "Saya menulis namamu di agenda pada hari pertama. Sekarang saya harus mencoretnya."
+     "text": "Saya menulis namamu di agenda ini pada hari pertama. (membalik ke halaman itu, mengambil pulpen, lalu menutupnya lagi) Besok saja. Hari ini saya belum sanggup mencoretnya.",
+     "place": "Kejari Waringin · Ruang Jaksa",
+     "time": "Hari terakhir",
+     "wear": "you-sipil"
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu tidak menelepon malam itu, karena kamu sudah duduk di sebelah teleponnya. Ibu menggantung seragam cokelatmu di balik pintu, di dalam sarung bantal, supaya tidak kusut.",
+     "place": "Rumah Ibu · Rengasgede",
+     "time": "Minggu, pukul delapan malam",
+     "wear": "you-sipil"
+    },
+    {
+     "who": "ibu",
+     "text": "Bukan untuk dipakai. Supaya Ibu ingat jahitannya di mana.",
+     "place": "Rumah Ibu · Rengasgede",
+     "time": "Minggu, pukul delapan malam",
+     "wear": "you-sipil"
     }
    ],
    "saga": 1
@@ -32625,16 +32731,58 @@ window.VN_DATA = {
    "desc": "Kamu membiarkan Bagas dibawa pamannya demi mengungkap jaringan. Bagas selamat, tetapi tidak akan pernah sama lagi.",
    "epilogue": [
     {
-     "who": "pk",
-     "text": "Anak itu sekarang takut pada siapa pun yang berseragam. Kemarin ia juga takut pada saya."
+     "who": "narrator",
+     "text": "Laras datang dengan sandal yang berbeda sebelah. Ia tidak berteriak. Ia berdiri di depanmu dan mengatur napas, karena kalimatnya sudah ia susun sepanjang jalan dan tidak boleh salah satu kata pun.",
+     "place": "RSUD Waringin · Lorong",
+     "time": "Malam itu · 23.40"
     },
     {
      "who": "laras",
-     "text": "Saya menelepon polisi untuk menyelamatkan adik saya. Kalian menjadikannya umpan."
+     "text": "Saya yang menelepon Bapak. Saya bilang, tolong adik saya. Bapak bilang, serahkan kepada kami.",
+     "place": "RSUD Waringin · Lorong",
+     "time": "Malam itu · 23.40"
+    },
+    {
+     "who": "you",
+     "text": "Kami membuntuti motornya. Saya kira…",
+     "place": "RSUD Waringin · Lorong",
+     "time": "Malam itu · 23.40"
+    },
+    {
+     "who": "laras",
+     "text": "Dia melihat Bapak, kan? Sebelum naik. Dia cerita di ambulans. Dia melihat Bapak, dan Bapak tidak bergerak.",
+     "place": "RSUD Waringin · Lorong",
+     "time": "Malam itu · 23.40"
     },
     {
      "who": "narrator",
-     "text": "Pemeriksaan etik menyimpulkan kamu mengabaikan kewajiban melindungi anak. Kamu tidak lagi menangani perkara pidana."
+     "text": "Di balik kaca, Bagas berbaring menghadap dinding. Setiap kali ada sepatu lewat, bahunya naik.",
+     "place": "RSUD Waringin · Lorong",
+     "time": "Malam itu · 23.40"
+    },
+    {
+     "who": "pk",
+     "text": "Tadi dia meminta saya melepas jaket dinas. Katanya semua yang ada lambangnya tolong ditaruh di luar. (jaket itu terlipat di lengannya) Sebelas tahun saya mendampingi anak. Baru kali ini saya yang disuruh keluar.",
+     "place": "RSUD Waringin · Lorong",
+     "time": "Malam itu · 23.40"
+    },
+    {
+     "who": "yoga",
+     "text": "Gudang pamannya kosong. Sudah kosong dari sore. Kita tidak dapat apa-apa, Pak.",
+     "place": "RSUD Waringin · Lorong",
+     "time": "Malam itu · 23.40"
+    },
+    {
+     "who": "endah",
+     "text": "Keputusan etiknya sudah turun. Kamu tidak dipecat. Kamu hanya tidak boleh lagi memegang perkara orang. (diam sebentar) Kalau kamu bertanya kepada saya, itu lebih berat.",
+     "place": "Kejari Waringin · Ruang Kajari",
+     "time": "Dua bulan kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Bagas pindah sekolah sebelum ujian. Surat dari sekolahnya yang lama masih datang ke mejamu, karena di kolom \"orang dewasa yang bisa dihubungi\" dulu ia menulis namamu.",
+     "place": "Kejari Waringin · Ruang Kajari",
+     "time": "Dua bulan kemudian"
     }
    ],
    "saga": 1
@@ -32648,15 +32796,51 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Kamu selamat setelah tiga bulan di rumah sakit, tetapi kaki kananmu tidak pernah pulih sepenuhnya. Kobra baru tertangkap setahun kemudian."
+     "text": "Yang menemukanmu petani sawit, pukul lima pagi. Ia mengira kamu karung pupuk yang jatuh dari truk. Ia menceritakannya sambil meminta maaf.",
+     "place": "RSUD Waringin · Ruang Rawat Inap",
+     "time": "Tiga minggu kemudian"
     },
     {
      "who": "dimas",
-     "text": "Saya menunggu di Polres dengan surat perintah empat puluh menit kemudian. Empat puluh menit. Itu saja yang kamu perlu tunggu."
+     "text": "Surat perintahnya terbit pukul dua belas lewat dua puluh. Empat puluh menit sesudah kamu belok. Saya di Polres, memegang kertasnya, sama delapan orang bersenjata yang mencari kunci mobil.",
+     "place": "RSUD Waringin · Ruang Rawat Inap",
+     "time": "Tiga minggu kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Kobra?",
+     "place": "RSUD Waringin · Ruang Rawat Inap",
+     "time": "Tiga minggu kemudian"
+    },
+    {
+     "who": "dimas",
+     "text": "Hilang. (menunjuk gipsmu dengan dagu) Dia meninggalkan kamu sebagai kuitansi.",
+     "place": "RSUD Waringin · Ruang Rawat Inap",
+     "time": "Tiga minggu kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Pintu didorong dengan siku. Ibu masuk membawa termos dan bantal dari rumah. Ia tidak berkata apa-apa. Ia melihat kakimu, lama, dari pangkal sampai ke ujung, seperti melihat kain yang salah potong.",
+     "place": "RSUD Waringin · Ruang Rawat Inap",
+     "time": "Tiga minggu kemudian"
+    },
+    {
+     "who": "ibu",
+     "text": "Yang kanan nanti pendek sedikit. Ibu sudah tanya dokternya. Semua celanamu Ibu bongkar, ya.",
+     "place": "RSUD Waringin · Ruang Rawat Inap",
+     "time": "Tiga minggu kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Kobra tertangkap di provinsi lain, karena menunggak kontrakan. Kamu membaca beritanya di meja administrasi, dengan tongkat bersandar di laci.",
+     "place": "Kejari Waringin · Ruang Kajari",
+     "time": "Delapan bulan kemudian"
     },
     {
      "who": "endah",
-     "text": "Keberanian itu modal. Tapi lembaga ada justru agar kita tidak harus berani sendirian."
+     "text": "Malam itu saya menelepon ibumu. Pukul tiga pagi. Beliau mengangkat pada dering pertama dan bertanya, \"Anak saya sudah makan?\" (merapikan letak agendanya) Saya tidak punya jawabannya, {nama}. Jangan pernah lagi menyuruh saya menelepon begitu.",
+     "place": "Kejari Waringin · Ruang Kajari",
+     "time": "Delapan bulan kemudian"
     }
    ],
    "saga": 1
@@ -32670,15 +32854,57 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Kamu dipindahkan ke kota besar. Setiap kali perkara tertentu sampai ke mejamu, ponselmu berdering lebih dulu."
+     "text": "Mejamu sekarang menghadap jendela, dan jendelanya menghadap ibu kota. Kamu mendapatkannya dalam empat bulan. Orang lain di ruangan itu menunggu sembilan tahun. Mereka sangat sopan kepadamu.",
+     "place": "Kejaksaan Agung · Ruang Tata Usaha",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Setiap kali berkas tertentu masuk, ponselmu berdering lebih dulu. Lama-lama kamu hafal urutannya: telepon, lalu berkas, lalu parsel.",
+     "place": "Kejaksaan Agung · Ruang Tata Usaha",
+     "time": "Satu tahun kemudian"
     },
     {
      "who": "wibisono",
-     "text": "Saya sudah bilang, kita bisa saling membantu. Anda membantu dengan cara tidak membaca terlalu teliti."
+     "text": "(telepon) Yang map hijau, Nak. Tidak usah ditolak. Cukup dibaca pelan-pelan. Sampai tahun depan, misalnya.",
+     "place": "Kejaksaan Agung · Ruang Tata Usaha",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Ini perkara apa sebenarnya, Pak?",
+     "place": "Kejaksaan Agung · Ruang Tata Usaha",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "wibisono",
+     "text": "Lho. Dulu di Hotel Nusa Anda juga tidak bertanya. Saya kira itu kelebihan Anda.",
+     "place": "Kejaksaan Agung · Ruang Tata Usaha",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "ibu",
+     "text": "Mobilnya baru?",
+     "place": "Rumah Ibu · Rengasgede",
+     "time": "Lebaran"
+    },
+    {
+     "who": "you",
+     "text": "Pinjaman kantor, Bu.",
+     "place": "Rumah Ibu · Rengasgede",
+     "time": "Lebaran"
+    },
+    {
+     "who": "narrator",
+     "text": "Ibu memegang lengan jasmu, membalik kelimnya, dan membaca mereknya. Lalu ia melepaskannya pelan-pelan dan pergi ke dapur. Malam itu, waktu kamu tidur, tidak ada yang membetulkan apa pun di jas itu.",
+     "place": "Rumah Ibu · Rengasgede",
+     "time": "Lebaran"
     },
     {
      "who": "merpati",
-     "text": "\"Satu lagi yang memilih stempel. Aku akan mencari jaksa lain.\""
+     "text": "\"Aku mengirimkan surat kepadamu karena kupikir kamu membaca. Ternyata kamu bisa dibeli dengan kamar yang ada jendelanya. Simpan saja surat ini. Tidak akan ada yang kedua.\"",
+     "place": "Kejaksaan Agung · Ruang Tata Usaha",
+     "time": "Senin berikutnya"
     }
    ],
    "saga": 1
@@ -32692,15 +32918,62 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Kamu memilih tinggal di Waringin. Kejari Waringin menjadi kantor kecil dengan tingkat kepercayaan publik tertinggi di provinsi."
+     "text": "SK pindah itu kamu kembalikan dengan satu halaman alasan. Orang Kejati mengira kamu sedang menawar. Tidak ada yang percaya kamu hanya ingin tinggal.",
+     "place": "Kejari Waringin · Ruang Jaksa",
+     "time": "Dua tahun kemudian"
+    },
+    {
+     "who": "yoga",
+     "text": "Ada laporan pagi ini. Hilang timbangan. Bukan dicongkel, Pak. Hilang. (menahan senyum) Pedagangnya mengejar sendiri, terus malingnya dibawa ke sini, sudah disuguhi pisang goreng.",
+     "place": "Kejari Waringin · Ruang Jaksa",
+     "time": "Dua tahun kemudian"
+    },
+    {
+     "who": "laras",
+     "text": "(di ambang pintu, membawa map) Pak, bab empat saya ditolak lagi. Kata dosennya, tidak mungkin ada jaksa yang mengembalikan berkas tujuh kali.",
+     "place": "Kejari Waringin · Ruang Jaksa",
+     "time": "Dua tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Bawa berkasnya. Yang ketujuh paling tipis.",
+     "place": "Kejari Waringin · Ruang Jaksa",
+     "time": "Dua tahun kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Di dinding ruanganmu ada peta yang dulu hanya coretan. Darto, Kobra, arisan, stempel desa. Di tengahnya satu nama yang membuatkan akta untuk semuanya. Kamu tidak lagi menyebutnya kebetulan.",
+     "place": "Kejari Waringin · Ruang Jaksa",
+     "time": "Dua tahun kemudian"
+    },
+    {
+     "who": "bagas",
+     "text": "Komputer kantornya sudah saya pasangi kata sandi baru. Yang lama \"waringin123\", Pak. Saya sampai tidak tega menulisnya di laporan.",
+     "if": {
+      "all": [
+       "bagas_pulih"
+      ]
+     },
+     "place": "Kejari Waringin · Ruang Jaksa",
+     "time": "Dua tahun kemudian"
     },
     {
      "who": "endah",
-     "text": "Dari Kejati, saya membaca laporan tahunanmu. Saya menggarisbawahi namamu dua kali."
+     "text": "(surat, dari Kejati) Laporan tahunanmu saya baca. Tidak ada satu pun perkara yang masuk koran, dan saya menggarisbawahi namamu dua kali. Salam untuk ibumu.",
+     "place": "Kejari Waringin · Ruang Jaksa",
+     "time": "Dua tahun kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Di dalam amplop yang sama, terselip amplop yang lebih kecil. Lilinnya biru tua. Endah tidak mungkin memasukkannya, dan kamu yakin segelnya tadi utuh.",
+     "place": "Kejari Waringin · Ruang Jaksa",
+     "time": "Dua tahun kemudian"
     },
     {
      "who": "merpati",
-     "text": "\"Kamu membaca. Itu sudah lebih dari kebanyakan. Mungkin suatu hari kamu akan mencari tahu siapa aku.\""
+     "text": "\"Jadi kamu memilih tinggal di akar. Baik. Akar yang dijaga orang jujur membuat pohonnya gelisah. Suatu hari seseorang akan datang menanyakan petamu. Jangan kasih yang asli.\"",
+     "place": "Kejari Waringin · Ruang Jaksa",
+     "time": "Dua tahun kemudian"
     }
    ],
    "saga": 1,
@@ -32736,15 +33009,61 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Kamu tetap di Waringin bertahun-tahun. Perkara datang dan pergi, dan sebagian besar selesai dengan adil."
+     "text": "Kamu hafal harga cabai tanpa bertanya. Kamu hafal juga siapa yang menunggak, siapa yang baru punya cucu, dan siapa yang tidak mau duduk bersebelahan sejak perkara batas tanah tahun lalu.",
+     "place": "Pasar Kembang · Blok C",
+     "time": "Tujuh tahun kemudian"
     },
     {
      "who": "mirah",
-     "text": "Jaksa kami tidak pernah masuk televisi. Tapi timbangan di pasar ini jujur sejak dia datang."
+     "text": "Jaksa kami tidak pernah masuk televisi. (menimbang, lalu melebihkan segenggam) Timbangannya jujur sejak dia datang. Yang ini bukan suap, ini karena kamu kurus.",
+     "if": {
+      "all": [
+       "perkara_mirah_dihentikan"
+      ]
+     },
+     "place": "Pasar Kembang · Blok C",
+     "time": "Tujuh tahun kemudian"
+    },
+    {
+     "who": "udin",
+     "text": "Ada anak baru tanya, Pak, kenapa jaksa sini kalau belanja selalu berhenti sebentar di emperan ujung itu. Saya bilang, jangan ditanya. Dulu ada yang duduk di situ.",
+     "if": {
+      "all": [
+       "mirah_divonis"
+      ]
+     },
+     "place": "Pasar Kembang · Blok C",
+     "time": "Tujuh tahun kemudian"
+    },
+    {
+     "who": "dimas",
+     "text": "(telepon, dari kota lain) Kamu ditawari pindah lagi, ya? Yang keberapa ini?",
+     "place": "Pasar Kembang · Blok C",
+     "time": "Tujuh tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Yang ketiga. Yang keempat mereka lupa.",
+     "place": "Pasar Kembang · Blok C",
+     "time": "Tujuh tahun kemudian"
     },
     {
      "who": "narrator",
-     "text": "Kadang, di malam yang sepi, kamu membuka agenda Endah dan membaca kata yang digarisbawahi itu: \"Kanopi?\""
+     "text": "Kajari sudah ganti lima kali. Hanya kamu dan lemari besi yang masih sama. Di laci paling bawah, agenda kecil Endah. Kamu membukanya setahun sekali, selalu di halaman yang sama.",
+     "place": "Kejari Waringin · Ruang Jaksa",
+     "time": "Malam itu"
+    },
+    {
+     "who": "narrator",
+     "text": "Satu kata, digarisbawahi dua kali, dengan tanda tanya: \"Kanopi?\" Tahun ini kamu menulis di bawahnya, dengan pensil, tujuh nama perkara lama yang semuanya sudah inkrah. Kamu mengambil penggaris, menarik satu garis dari nama pertama ke nama kelima, lalu berhenti.",
+     "place": "Kejari Waringin · Ruang Jaksa",
+     "time": "Malam itu"
+    },
+    {
+     "who": "narrator",
+     "text": "Garis itu pas. Kamu melihatnya sampai lampu lorong dimatikan orang. Lalu agendanya kamu kembalikan ke laci, karena besok pukul delapan ada sidang pencurian sepeda.",
+     "place": "Kejari Waringin · Ruang Jaksa",
+     "time": "Malam itu"
     }
    ],
    "saga": 1,
@@ -32763,15 +33082,63 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Kamu dimutasi ke bagian administrasi. Bukan hukuman, kata mereka. Penyegaran."
+     "text": "SK-nya menyebut \"penyegaran\". Ruanganmu yang baru ada di belakang tangga, dan semua yang masuk ke sana sudah selesai atau sudah tidak dicari.",
+     "place": "Kejari Waringin · Ruang Arsip",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Tugasmu memberi nomor pada berkas mati. Di minggu kedua kamu menemukan berkasmu sendiri. Kamu memberinya nomor, seperti yang lain.",
+     "place": "Kejari Waringin · Ruang Arsip",
+     "time": "Satu tahun kemudian"
     },
     {
      "who": "dimas",
-     "text": "Kita pernah duduk di barisan depan dan belakang diklat. Sekarang saya tidak tahu kamu duduk di mana."
+     "text": "(di pintu, tidak masuk) Saya dilantik jadi Kasubsi hari Senin. Di Kejari sebelah.",
+     "place": "Kejari Waringin · Ruang Arsip",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Selamat, Dim.",
+     "place": "Kejari Waringin · Ruang Arsip",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "dimas",
+     "text": "Waktu diklat, kamu yang selalu selesai duluan. Saya menyalin catatanmu. (memandang rak di belakangmu) Saya masih menyimpannya. Tulisannya rapi sekali, waktu itu.",
+     "place": "Kejari Waringin · Ruang Arsip",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Endah meninggalkan rombongannya di aula dan menuruni tangga sendirian. Ia memegang punggung map-map itu satu per satu, seperti mengabsen.",
+     "place": "Kejari Waringin · Ruang Arsip",
+     "time": "Hari supervisi dari Kejati"
     },
     {
      "who": "endah",
-     "text": "Belajar dari berkas yang salah juga belajar. Asal kamu belajar."
+     "text": "Orang mengira saya kecewa kepadamu. Saya kecewa kepada saya. Saya melihat benangnya longgar satu per satu dan setiap kali saya berpikir, nanti dia tahu sendiri.",
+     "place": "Kejari Waringin · Ruang Arsip",
+     "time": "Hari supervisi dari Kejati"
+    },
+    {
+     "who": "you",
+     "text": "Saya masih bisa belajar, Bu.",
+     "place": "Kejari Waringin · Ruang Arsip",
+     "time": "Hari supervisi dari Kejati"
+    },
+    {
+     "who": "endah",
+     "text": "Bisa. Yang sulit, orang-orang di berkas itu tidak bisa menunggu kamu selesai belajar. (sudah di anak tangga ketiga, lalu berhenti) Yang di rak ini, bacalah. Jangan cuma dinomori.",
+     "place": "Kejari Waringin · Ruang Arsip",
+     "time": "Hari supervisi dari Kejati"
+    },
+    {
+     "who": "narrator",
+     "text": "Malamnya kamu membuka map pertama dari rak paling bawah. Sampai pagi kamu baru menyelesaikan satu.",
+     "place": "Kejari Waringin · Ruang Arsip",
+     "time": "Hari supervisi dari Kejati"
     }
    ],
    "saga": 1
@@ -32785,15 +33152,63 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Perkara Darsa dilimpahkan ke jaksa lain. Kamu diperiksa Bidang Pengawasan dan dibebastugaskan dari jabatan struktural."
+     "text": "Atapnya tidak bocor lagi. Lantainya keramik dingin, pengeras suaranya baru, dan di sebelah pintu ada batu marmer dengan namanya dipahat tinta emas. Tukangnya menambahkan ukiran kubah tanpa diminta.",
+     "place": "Musala Kejari Tanjung Sela",
+     "time": "Tujuh bulan kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Pagi itu ada tiga orang Bidang Pengawasan yang salat di saf paling belakang. Mereka memotret marmer itu sebelum memakai sepatu.",
+     "place": "Musala Kejari Tanjung Sela",
+     "time": "Tujuh bulan kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Kuitansinya lengkap. Saya mencatatnya sebagai sumbangan rumah ibadah.",
+     "place": "Musala Kejari Tanjung Sela",
+     "time": "Tujuh bulan kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "\"Kami percaya, Pak,\" kata yang paling tua. \"Tersangkanya juga mencatatnya. Di nota pembelaan, halaman empat: 'Kejaksaan sendiri mengakui klien kami dermawan.'\"",
+     "place": "Musala Kejari Tanjung Sela",
+     "time": "Tujuh bulan kemudian"
     },
     {
      "who": "iyah",
-     "text": "Musala kantor jaksa bagus sekali sekarang. Perahu suami saya masih kering di pantai."
+     "text": "Bagus musalanya, Pak Kasi. Saya sudah salat di sana sekali. Dingin. (menepuk lambung perahu di sebelahnya, yang catnya mulai mengelupas) Saya mendoakan solar.",
+     "place": "Koperasi Nelayan · Tanjung Sela",
+     "time": "Sore itu"
+    },
+    {
+     "who": "you",
+     "text": "Perkaranya jalan terus, Mak. Hanya bukan saya lagi jaksanya.",
+     "place": "Koperasi Nelayan · Tanjung Sela",
+     "time": "Sore itu"
+    },
+    {
+     "who": "iyah",
+     "text": "Iya. Orang bilang begitu juga di sini. \"Bukan saya lagi.\" (memungut keranjang kosongnya) Suami saya masih yang itu.",
+     "place": "Koperasi Nelayan · Tanjung Sela",
+     "time": "Sore itu"
+    },
+    {
+     "who": "andi",
+     "text": "Marmernya mau dicopot, Pak. Tukangnya bilang tidak bisa. Kalau batunya dilepas, temboknya ikut.",
+     "place": "Koperasi Nelayan · Tanjung Sela",
+     "time": "Sore itu"
+    },
+    {
+     "who": "narrator",
+     "text": "Surat bebas tugasmu datang hari Jumat, tepat waktu azan. Kamu menunggu sampai selesai sebelum membukanya.",
+     "place": "Koperasi Nelayan · Tanjung Sela",
+     "time": "Sore itu"
     },
     {
      "who": "merpati",
-     "text": "\"Niat baik yang dibayar tersangka tetaplah utang. Dan utang selalu ditagih.\""
+     "text": "\"Ia membelimu dengan genting. Aku sudah menghitungnya: sebelas juta empat ratus ribu, termasuk ongkos tukang.\"",
+     "place": "Koperasi Nelayan · Tanjung Sela",
+     "time": "Sore itu"
     }
    ],
    "saga": 2
@@ -32806,16 +33221,58 @@ window.VN_DATA = {
    "desc": "Kamu menukar kematian Fajar Nugroho dengan kolam pengendapan limbah. Sungai Sela bersih, berkasnya juga.",
    "epilogue": [
     {
-     "who": "wulan",
-     "text": "Nisan suami saya masih bertuliskan \"bunuh diri\". Setiap ziarah, saya menghapusnya dengan tangan."
+     "who": "narrator",
+     "text": "Wulan membawa sikat gigi, sabun colek, dan air satu botol. Kamu melihatnya dari jauh dan mengira ia sedang membersihkan lumut.",
+     "place": "TPU Kampung Teluk Batu",
+     "time": "Dua tahun kemudian"
     },
     {
      "who": "narrator",
-     "text": "Dua tahun kemudian, perjanjianmu diperiksa ulang. Kamu diberhentikan dari jabatan karena melampaui kewenangan."
+     "text": "Setelah dekat, baru kelihatan. Di bawah nama Fajar Nugroho, tukang nisan memahat sebab kematian seperti yang tertulis di surat keterangan. Dua kata. Wulan menyikat keduanya, huruf demi huruf, dan hurufnya tetap di sana.",
+     "place": "TPU Kampung Teluk Batu",
+     "time": "Dua tahun kemudian"
+    },
+    {
+     "who": "wulan",
+     "text": "Santunannya cukup untuk mengganti nisan ini tiga puluh kali, Pak. Saya sudah menanyakan. Tukangnya mau, asal suratnya diganti dulu.",
+     "place": "TPU Kampung Teluk Batu",
+     "time": "Dua tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Sungainya sudah jernih, Bu. Saya lewat jembatan tadi. Ada anak-anak mandi.",
+     "place": "TPU Kampung Teluk Batu",
+     "time": "Dua tahun kemudian"
+    },
+    {
+     "who": "wulan",
+     "text": "Saya tahu. Dia pasti senang. (membilas batu itu) Dia pasti bertanya juga, siapa yang mendorong saya. Bapak mau menjawabnya, atau saya lagi?",
+     "place": "TPU Kampung Teluk Batu",
+     "time": "Dua tahun kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Pemeriksa dari Jakarta meletakkan perjanjian itu di depanmu. Ada satu klausul yang ditandai kuning: semua penuntutan terkait insiden, termasuk yang belum ditemukan. Tidak ada undang-undang yang memberimu hak menjual kalimat itu.",
+     "place": "Kejari Tanjung Sela · Ruang Pemeriksaan",
+     "time": "Bulan yang sama"
     },
     {
      "who": "kael",
-     "text": "Terima kasih atas pengertian Anda, Pak Jaksa. Sungai memang lebih mudah dibersihkan daripada nama."
+     "text": "(surel, melalui kuasa hukum) Klien kami menyampaikan simpati kepada Bapak dan menyatakan tidak keberatan memberi keterangan yang menguntungkan Bapak. Ia mengingat Bapak sebagai orang yang masuk akal.",
+     "place": "Kejari Tanjung Sela · Ruang Pemeriksaan",
+     "time": "Bulan yang sama"
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu diberhentikan dari jabatan. Pemeriksa itu mengumpulkan kertasnya, lalu bertanya, di luar berita acara, apakah benar sungainya bisa diminum sekarang.",
+     "place": "Kejari Tanjung Sela · Ruang Pemeriksaan",
+     "time": "Bulan yang sama"
+    },
+    {
+     "who": "you",
+     "text": "Bisa. Saya belum pernah mencobanya.",
+     "place": "Kejari Tanjung Sela · Ruang Pemeriksaan",
+     "time": "Bulan yang sama"
     }
    ],
    "saga": 2
@@ -32829,15 +33286,53 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Kamu diberhentikan sementara dan diperiksa atas kelalaian yang menyebabkan tahanan melarikan diri."
+     "text": "Brankas itu ada. Tim menemukannya di balik lemari pakaian, terbuka, berisi satu pak kartu remi dan debu berbentuk persegi panjang.",
+     "place": "Kejari Tanjung Sela · Ruang Kerja",
+     "time": "Pagi berikutnya · 06.10"
     },
     {
      "who": "andi",
-     "text": "Brankas itu tidak pernah ada, Pak. Atau sudah kosong sejak awal. Dia hanya butuh pintu."
+     "text": "Pintu belakangnya tidak dikunci dari dalam, Pak. Dikunci dari luar. Ada yang membukakan. (meletakkan kantong bukti kecil berisi gembok) Dia tidak butuh isi brankas. Dia butuh pintu, dan orang yang cukup berpangkat untuk membawanya ke sana tanpa surat.",
+     "place": "Kejari Tanjung Sela · Ruang Kerja",
+     "time": "Pagi berikutnya · 06.10"
+    },
+    {
+     "who": "you",
+     "text": "Dua menit, Andi. Saya beri dia dua menit.",
+     "place": "Kejari Tanjung Sela · Ruang Kerja",
+     "time": "Pagi berikutnya · 06.10"
+    },
+    {
+     "who": "andi",
+     "text": "Pengawalnya menunggu di rumah sakit semalaman. Mereka kira dia dirontgen.",
+     "place": "Kejari Tanjung Sela · Ruang Kerja",
+     "time": "Pagi berikutnya · 06.10"
+    },
+    {
+     "who": "narrator",
+     "text": "Monitor jantungnya masih menyala. Penjepitnya dipasangkan di jari sebuah sarung tangan karet yang ditiup, dan garisnya datar sejak pukul sembilan malam. Tidak ada yang memeriksa, karena kamu yang membawanya.",
+     "place": "RSUD Tanjung Sela · Ruang Perawatan Tahanan",
+     "time": "Siang itu"
+    },
+    {
+     "who": "rusdi",
+     "text": "Yang akan ditulis nanti bukan \"tertipu\", {nama}. Yang akan ditulis \"bersama-sama membantu\". Saya tahu kamu tidak begitu. Saya tahu, dan saya tidak punya kertas yang bisa membuktikannya.",
+     "place": "RSUD Tanjung Sela · Ruang Perawatan Tahanan",
+     "time": "Siang itu"
+    },
+    {
+     "who": "narrator",
+     "text": "Kartu pos itu bergambar pantai yang bisa berada di negara mana saja. Prangkonya sobek separuh. Tulisannya rapi, tulisan orang yang seumur hidup membuat akta.",
+     "place": "Kejari Tanjung Sela · Ruang Kerja",
+     "time": "Enam bulan kemudian",
+     "wear": "you-2-sipil"
     },
     {
      "who": "wibisono",
-     "text": "(kartu pos dari tempat tak dikenal) \"Terima kasih atas kepercayaan Anda. Salam untuk kota kecil kita.\""
+     "text": "\"Pak Kasi yang baik. Saya sudah sembuh. Dokternya benar, tekanan darah saya bagus sekali. Terima kasih sudah percaya. Di profesi saya, itu barang paling mahal.\"",
+     "place": "Kejari Tanjung Sela · Ruang Kerja",
+     "time": "Enam bulan kemudian",
+     "wear": "you-2-sipil"
     }
    ],
    "saga": 2
@@ -32851,15 +33346,57 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Kamu ditemukan nelayan subuh-subuh, hidup, dengan luka yang membuatmu tidak bisa kembali bekerja selama dua tahun."
+     "text": "Nelayan yang menemukanmu mengira perahu karet bocor. Ia membawa dua orang lagi untuk mengangkatmu, dan tidak seorang pun mau menyebut nama mereka kepada polisi.",
+     "place": "RSUD Tanjung Sela · Ruang Perawatan",
+     "time": "Dua minggu kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Di rumah sakit, karangan bunga berdatangan. Kamu meminta perawat membaca pitanya satu per satu dan melihat stempel tokonya. Yang kelima memakai pita yang sama dengan yang dulu. Hanya tanggalnya yang sudah diganti.",
+     "place": "RSUD Tanjung Sela · Ruang Perawatan",
+     "time": "Dua minggu kemudian"
     },
     {
      "who": "dimas",
-     "text": "Alya masih menunggu om-nya datang ke ulang tahunnya. Dari kursi roda pun boleh."
+     "text": "(duduk di tepi ranjang) Alya bikin gambar lagi. Kamu pakai kursi roda. Rodanya empat, terus dia tambahi sayap. Saya bilang Om tidak perlu sayap. Dia bilang, terus pulangnya naik apa?",
+     "place": "RSUD Tanjung Sela · Ruang Perawatan",
+     "time": "Dua minggu kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Berapa lama kata dokternya?",
+     "place": "RSUD Tanjung Sela · Ruang Perawatan",
+     "time": "Dua minggu kemudian"
+    },
+    {
+     "who": "dimas",
+     "text": "Dua tahun. Kalau rajin. (memandang ke luar jendela) Kamu tidak pernah rajin.",
+     "place": "RSUD Tanjung Sela · Ruang Perawatan",
+     "time": "Dua minggu kemudian"
+    },
+    {
+     "who": "ibu",
+     "text": "Bunganya bagus-bagus, tapi baunya kuburan semua. (membuka jendela lebar-lebar) Pitanya Ibu kumpulkan. Nanti jadi taplak.",
+     "place": "RSUD Tanjung Sela · Ruang Perawatan",
+     "time": "Dua minggu kemudian"
     },
     {
      "who": "endah",
-     "text": "Perkara-perkaramu saya ambil alih. Saya janji, tidak satu pun yang hilang."
+     "text": "(telepon) Berkas pelabuhan sudah saya tarik ke sini. Sungai, tanah, semuanya. Saya yang akan menandatanganinya sekarang. Kamu cukup belajar berjalan.",
+     "place": "Kejati Nusa Karya · Ruang Kerja",
+     "time": "Malam itu"
+    },
+    {
+     "who": "you",
+     "text": "Mereka menunggu saya berhenti, Bu. Mereka tahu saya akan berhenti.",
+     "place": "Kejati Nusa Karya · Ruang Kerja",
+     "time": "Malam itu"
+    },
+    {
+     "who": "endah",
+     "text": "Semua orang yang pernah membaca laporanmu juga tahu. (hening, lalu bunyi pulpen ditutup) Itu salah satu hal yang saya suka darimu. Saya menyesal mereka juga membacanya.",
+     "place": "Kejati Nusa Karya · Ruang Kerja",
+     "time": "Malam itu"
     }
    ],
    "saga": 2
@@ -32873,15 +33410,73 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Bupati terpilih membuka buku kas pendopo. Nama Kejari Bukit Kemuning tercatat di sana, dengan tanggal dan jumlah. Kamu dicopot dari jabatan dan diperiksa sebagai tersangka penerima gratifikasi."
+     "text": "Bupati yang baru membuka buku kas pendopo di minggu ketiga. Halaman April hanya berisi tujuh baris. Baris keempat menyebut kantormu, tanggalnya, dan angka dua dengan delapan nol di belakangnya.",
+     "place": "Pengadilan Negeri Bukit Kemuning · Ruang Sidang",
+     "time": "Tahun berikutnya",
+     "wear": "you-2-sipil"
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu mengenal ruang sidang ini. Kamu pernah menuntut tiga orang di sini, dari meja sebelah kanan. Kursi yang sekarang lebih rendah dari yang kamu kira.",
+     "place": "Pengadilan Negeri Bukit Kemuning · Ruang Sidang",
+     "time": "Tahun berikutnya",
+     "wear": "you-2-sipil"
+    },
+    {
+     "who": "hakim",
+     "text": "Saudara saksi, buku apa yang Saudara pegang itu?",
+     "place": "Pengadilan Negeri Bukit Kemuning · Ruang Sidang",
+     "time": "Tahun berikutnya",
+     "wear": "you-2-sipil"
     },
     {
      "who": "ningsih",
-     "text": "Saya mencatatnya di buku batik saya, Pak, hari itu juga. Saya cuma tidak menyangka akan diminta membacakannya di persidangan."
+     "text": "Buku catatan pribadi, Yang Mulia. Sampulnya batik, supaya disangka buku resep. (membuka halaman yang sudah ditandai) \"Pukul sepuluh lewat lima. Pak Kajari menerima amplop. Beliau minta dibuatkan tanda terima. Saya bertanya berapa rangkap.\"",
+     "place": "Pengadilan Negeri Bukit Kemuning · Ruang Sidang",
+     "time": "Tahun berikutnya",
+     "wear": "you-2-sipil"
+    },
+    {
+     "who": "hakim",
+     "text": "Lalu apa jawab terdakwa?",
+     "place": "Pengadilan Negeri Bukit Kemuning · Ruang Sidang",
+     "time": "Tahun berikutnya",
+     "wear": "you-2-sipil"
+    },
+    {
+     "who": "ningsih",
+     "text": "Beliau tidak menjawab, Yang Mulia. Beliau melihat ke luar jendela. Itu juga saya tulis.",
+     "place": "Pengadilan Negeri Bukit Kemuning · Ruang Sidang",
+     "time": "Tahun berikutnya",
+     "wear": "you-2-sipil"
+    },
+    {
+     "who": "you",
+     "text": "Bu Ningsih. Kenapa Ibu tidak bilang apa-apa waktu itu?",
+     "place": "Pengadilan Negeri Bukit Kemuning · Ruang Sidang",
+     "time": "Tahun berikutnya",
+     "wear": "you-2-sipil"
+    },
+    {
+     "who": "ningsih",
+     "text": "Saya sudah bilang, Pak. Bapak kira itu pertanyaan soal rangkap.",
+     "place": "Pengadilan Negeri Bukit Kemuning · Ruang Sidang",
+     "time": "Tahun berikutnya",
+     "wear": "you-2-sipil"
+    },
+    {
+     "who": "narrator",
+     "text": "Tiga mobil dobel kabin itu masih terparkir di bawah pohon mahoni, dengan segel di kaca depannya. Bannya sudah kempis. Seekor ayam bertelur di salah satu bak, dan tidak ada yang tahu telurnya barang bukti atau bukan.",
+     "place": "Kejari Bukit Kemuning · Halaman",
+     "time": "Sore itu",
+     "wear": "you-2-sipil"
     },
     {
      "who": "merpati",
-     "text": "\"Kursi Kajari pertamamu kamu jual murah. Kursi berikutnya tidak akan pernah ditawarkan.\""
+     "text": "\"Kursi pertamamu sebagai pimpinan, dan kamu menjualnya di minggu pertama. Pembelinya bahkan tidak menawar.\"",
+     "place": "Kejari Bukit Kemuning · Halaman",
+     "time": "Sore itu",
+     "wear": "you-2-sipil"
     }
    ],
    "saga": 2
@@ -32895,15 +33490,51 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Data transaksi yang terlambat tiba membuktikan Rangga Kusuma dijebak. Pembatalannya tidak bisa diulang, dan bupati terpilih tidak bisa dibatalkan oleh penyesalan seorang Kajari."
-    },
-    {
-     "who": "rangga",
-     "text": "Saya kembali jadi camat, Pak. Di kecamatan paling jauh. Kata orang, itu hadiah dari Ibu."
+     "text": "Data KilatPay itu datang sebagai lampiran empat halaman. Yang menarik hanya satu baris. Tiga ribu seratus dua belas amplop digital untuk \"memenangkan Nomor 2\" dibayar dari rekening yang sama dengan sewa panggung Nomor 1.",
+     "place": "Kejari Bukit Kemuning · Ruang Kajari",
+     "time": "Malam itu"
     },
     {
      "who": "narrator",
-     "text": "Di ibu kota, sebuah lembaga kajian menulis laporan internal: \"Uji coba Kemuning: berhasil. Aparat lokal mengikuti narasi pesan.\""
+     "text": "Kamu mengangkat telepon untuk menghubungi Bawaslu, KPU, siapa saja. Lalu kamu menghitung harinya dan meletakkannya lagi.",
+     "place": "Kejari Bukit Kemuning · Ruang Kajari",
+     "time": "Malam itu"
+    },
+    {
+     "who": "rangga",
+     "text": "Pak Kajari jauh-jauh ke sini? Jalannya putus dua kali, lho. (membersihkan kursi plastik dengan lengan bajunya) Duduk, Pak. Saya baru pindahan. Kecamatan ini tidak ada yang mau.",
+     "place": "Kantor Camat Hulu Rambai",
+     "time": "Seminggu sesudah pelantikan bupati"
+    },
+    {
+     "who": "you",
+     "text": "Datanya sudah sampai, Pak Rangga. Bapak benar.",
+     "place": "Kantor Camat Hulu Rambai",
+     "time": "Seminggu sesudah pelantikan bupati"
+    },
+    {
+     "who": "rangga",
+     "text": "Oh. (melipat tangannya di atas meja, membukanya, melipatnya lagi) Istri saya sempat bertanya apa betul saya mengirim uang itu. Istri saya, Pak. Sudah sebelas tahun menikah.",
+     "place": "Kantor Camat Hulu Rambai",
+     "time": "Seminggu sesudah pelantikan bupati"
+    },
+    {
+     "who": "you",
+     "text": "Kalau Bapak mau menggugat, saya bersedia jadi saksi.",
+     "place": "Kantor Camat Hulu Rambai",
+     "time": "Seminggu sesudah pelantikan bupati"
+    },
+    {
+     "who": "rangga",
+     "text": "Menggugat apa? Sudah dilantik. Ibu Wardah kemarin mengirim bunga ke sini. Ditulisnya \"selamat bertugas\". (memandang ke luar) Anak-anak SD di sini menyeberang sungai pakai ban. Saya urus itu dulu saja, Pak.",
+     "place": "Kantor Camat Hulu Rambai",
+     "time": "Seminggu sesudah pelantikan bupati"
+    },
+    {
+     "who": "aldo",
+     "text": "(membaca dari layar, untuk sebelas orang yang tidak mengangkat muka) Uji coba Kemuning selesai. Pemilih bergeser tujuh persen, sesuai model. Ada satu temuan di luar model. (membalik halaman) Penegak hukumnya bergeser seratus persen.",
+     "place": "Kantor Pusat Kajian Demokrasi Digital · Jakarta",
+     "time": "Hari yang sama"
     }
    ],
    "saga": 2
@@ -32917,15 +33548,45 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Laptop itu dikembalikan keesokan harinya karena disita tanpa prosedur. Isinya sudah terhapus dari jarak jauh. Kamu dinonaktifkan selama pemeriksaan bidang pengawasan, dan perkara pilkada dilanjutkan Kajari pengganti tanpa bukti kunci."
+     "text": "Empat puluh detik. Kamu menontonnya sekali, tanpa suara. Tanpa suara pun kelihatan siapa yang menarik dan siapa yang ditarik.",
+     "place": "Kejari Bukit Kemuning · Ruang Kajari",
+     "time": "Esok paginya"
+    },
+    {
+     "who": "ningsih",
+     "text": "Laptopnya harus kita kembalikan, Pak. Tidak ada penetapan, tidak ada berita acara. Pengacaranya sudah di depan. (meletakkannya di mejamu dengan dua tangan) Tadi malam masih menyala. Pukul satu, layarnya berkedip sendiri. Sekarang isinya cuma gambar pantai.",
+     "place": "Kejari Bukit Kemuning · Ruang Kajari",
+     "time": "Esok paginya"
     },
     {
      "who": "hadi",
-     "text": "Saya tidak perlu membela klien saya, Pak. Anda sudah melakukannya untuk saya."
+     "text": "Selamat pagi, Pak Kajari. Saya datang untuk satu tanda tangan. Saya membawa pulpen sendiri, supaya tidak ada yang dirampas. (menunggu kamu selesai) Terus terang saya sudah menyiapkan pembelaan dua puluh halaman untuk klien saya. Sekarang cukup satu video.",
+     "place": "Kejari Bukit Kemuning · Ruang Kajari",
+     "time": "Esok paginya"
     },
     {
      "who": "aldo",
-     "text": "Saya hampir menyerahkan semuanya waktu itu. Lalu Bapak berteriak."
+     "text": "(di antrean, ransel dipeluk) Waktu Bapak bilang soal orang yang umurnya tujuh puluh satu itu, tangan saya sudah di ritsleting. Bapak tahu? Sudah saya buka separuh.",
+     "place": "Bandara Provinsi · Gerbang 4",
+     "time": "Dua hari kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Kenapa tidak diteruskan?",
+     "place": "Bandara Provinsi · Gerbang 4",
+     "time": "Dua hari kemudian"
+    },
+    {
+     "who": "aldo",
+     "text": "Bapak berteriak. (menyerahkan paspornya kepada petugas) Kalau orang berteriak, saya balik jadi analis.",
+     "place": "Bandara Provinsi · Gerbang 4",
+     "time": "Dua hari kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Di empat belas desa, pemungutan suara berlangsung pukul delapan pagi. Yang sudah terjadi pukul empat subuh tidak dicatat siapa pun. Surat nonaktifmu dikirim lewat pos biasa, dan karena jalannya macet musim panen, kamu menerimanya paling akhir di kantor itu.",
+     "place": "Bandara Provinsi · Gerbang 4",
+     "time": "Dua hari kemudian"
     }
    ],
    "saga": 2
@@ -32939,15 +33600,57 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Kamu memilih tetap di jalur kewilayahan: Bukit Kemuning, lalu kejari-kejari pesisir lainnya. Berkas Wiratama tidak pernah ditutup; ia menunggu di lemari besi Kejari Tanjung Sela dengan daftar inventaris dan nilai hash, dan setiap Kajari baru menandatangani serah terimanya."
+     "text": "Serah terima Kajari Tanjung Sela punya satu acara yang tidak ada di kejari lain. Sebelum minum teh, pejabat lama membawa pejabat baru ke lemari besi di pojok, dan keduanya menandatangani daftar isinya.",
+     "place": "Kejari Tanjung Sela · Ruang Barang Bukti",
+     "time": "Empat tahun kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu bukan Kajari di sini lagi. Kamu datang dari dua kabupaten jauhnya, setiap serah terima, dengan mobil sendiri. Tidak ada yang mengundang dan tidak ada yang berani bertanya.",
+     "place": "Kejari Tanjung Sela · Ruang Barang Bukti",
+     "time": "Empat tahun kemudian"
+    },
+    {
+     "who": "andi",
+     "text": "Tiga ratus dua belas lembar, sebelas kantong, satu diska. Semuanya masih cocok, Pak. (menutup pintu lemari, mencobanya dua kali) Kajari barunya bertanya kenapa berkas yang tidak pernah disidangkan dijaga begini.",
+     "place": "Kejari Tanjung Sela · Ruang Barang Bukti",
+     "time": "Empat tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Kamu jawab apa?",
+     "place": "Kejari Tanjung Sela · Ruang Barang Bukti",
+     "time": "Empat tahun kemudian"
+    },
+    {
+     "who": "andi",
+     "text": "Saya bilang ini bukan berkas, Pak. Ini undangan. Tamunya saja yang belum datang.",
+     "place": "Kejari Tanjung Sela · Ruang Barang Bukti",
+     "time": "Empat tahun kemudian"
     },
     {
      "who": "baskara",
-     "text": "Akar yang terlalu dalam, Pak Kajari, akan menemukan batu. Tapi saya menghormati orang yang menggali."
+     "text": "Bapak tidak mengejar jabatan. (berdiri di sampingmu di ujung dermaga, dengan sepatu yang tidak cocok untuk dermaga) Orang seperti itu membuat saya repot. Saya terbiasa bertanya: maunya apa?",
+     "place": "Pelabuhan Tanjung Sela",
+     "time": "Sore itu"
+    },
+    {
+     "who": "you",
+     "text": "Saya mau Bapak menyebutkan nama orang yang jatuh dari menara pendingin itu.",
+     "place": "Pelabuhan Tanjung Sela",
+     "time": "Sore itu"
+    },
+    {
+     "who": "narrator",
+     "text": "Baskara Wiratama memandang laut cukup lama untuk ukuran orang sibuk. Lalu ia berkata ia harus mengejar pesawat. Ia tidak menyebutkannya, dan kalian berdua tahu ia tidak lupa.",
+     "place": "Pelabuhan Tanjung Sela",
+     "time": "Sore itu"
     },
     {
      "who": "merpati",
-     "text": "\"Kamu menemukan BW yang benar. Sekarang tanyakan: mengapa setiap bupati yang jatuh membuat satu perusahaan berdiri lebih tinggi?\""
+     "text": "\"Inisial yang benar, akhirnya. Berhentilah menghitung bupati yang jatuh. Hitunglah siapa yang selalu lebih tinggi sesudahnya.\"",
+     "place": "Pelabuhan Tanjung Sela",
+     "time": "Sore itu"
     }
    ],
    "saga": 2,
@@ -32985,15 +33688,45 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Kamu memilih tetap di jalur kewilayahan. Dari Bukit Kemuning, SK membawamu ke kabupaten-kabupaten lain yang menggelar pilkada, dan setiap kali kamu menyusun tim Sentra Gakkumdu dengan cara yang sama: periksa dulu siapa sepupu siapa."
+     "text": "Pilkada berikutnya, dan kamu sudah menjaga yang ketiga di kabupaten yang ketiga. Bukit Kemuning mengundangmu kembali sebagai pemantau. Honornya nasi bungkus.",
+     "place": "Balai Desa Lubuk Tua",
+     "time": "Lima tahun kemudian"
+    },
+    {
+     "who": "teguh",
+     "text": "Pukul empat pagi tadi saya keliling, Pak. Empat belas desa. (membuka kalender yang lipatannya sudah hampir putus) Saya ketuk pintu, orangnya marah-marah semua. Tidak ada yang dapat amplop. Bahagia sekali saya dimarahi.",
+     "place": "Balai Desa Lubuk Tua",
+     "time": "Lima tahun kemudian"
     },
     {
      "who": "darmi",
-     "text": "Cucu saya mau jadi jaksa, Nak. Saya bilang jangan. Dia tanya kenapa. Saya bilang, jaksa itu kerjanya berat. Tapi dia tetap mau."
+     "text": "Nak Jaksa! (menunjukkan kelingkingnya yang ungu) Mbah mencoblos paling dulu. Kata cucu Mbah, yang dulu masuk video dua juta orang itu harus memberi contoh.",
+     "place": "Balai Desa Lubuk Tua",
+     "time": "Lima tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Cucunya sekarang di mana, Mbah?",
+     "place": "Balai Desa Lubuk Tua",
+     "time": "Lima tahun kemudian"
+    },
+    {
+     "who": "darmi",
+     "text": "Mau kuliah. Maunya jadi jaksa. Mbah bilang jangan, berat, digaji kecil, pindah-pindah. Dia tanya, terus kenapa Mbah menyimpan kartu nama Pak Jaksa di bawah bantal?",
+     "place": "Balai Desa Lubuk Tua",
+     "time": "Lima tahun kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Hitungan selesai menjelang tengah malam, tanpa selisih. Di tumpukan surat yang belum dibuka, ada satu amplop dengan lilin biru tua. Teguh menyerahkannya kepadamu tanpa bertanya, dengan dua jari, karena pinggirnya basah oleh hujan.",
+     "place": "Kantor Bawaslu Bukit Kemuning",
+     "time": "Malam itu"
     },
     {
      "who": "merpati",
-     "text": "\"Kamu menutup satu uji coba. Mereka sudah menyiapkan seratus kabupaten lain. Tanyakan: siapa yang membayar lembaga kajian itu?\""
+     "text": "\"Satu kabupaten bersih, berkat seorang jaksa dan sebuah kalender. Mereka sudah memilih seratus kabupaten lain. Tidak apa-apa. Aku mulai mengerti kenapa orang menyimpan kartu namamu.\"",
+     "place": "Kantor Bawaslu Bukit Kemuning",
+     "time": "Malam itu"
     }
    ],
    "saga": 2,
@@ -33019,15 +33752,51 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Kamu memimpin tiga kejari pesisir berturut-turut sampai pensiun. Ke mana pun SK membawamu, setiap tahun Pak Lamri mengirim ikan asin terbaik dengan surat: \"Bukan suap, Pak. Ini dari tanah kami sendiri.\""
+     "text": "Tiga kejari pesisir, tiga lemari besi, tiga pohon ketapang di halaman. Yang ketiga kamu tinggalkan pagi ini, dengan pangkat yang sama selama delapan tahun dan satu kardus ikan asin di jok belakang.",
+     "place": "Pesisir Pasir Putih",
+     "time": "Dua belas tahun kemudian"
+    },
+    {
+     "who": "lamri",
+     "text": "Itu bukan suap! (berteriak dari tangga rumahnya, delapan puluh enam tahun, tanpa alas kaki) Itu dari tanah kami sendiri! Suratnya ada di dalam, dibaca dulu!",
+     "place": "Pesisir Pasir Putih",
+     "time": "Dua belas tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Setiap tahun suratnya sama, Pak Lamri!",
+     "place": "Pesisir Pasir Putih",
+     "time": "Dua belas tahun kemudian"
+    },
+    {
+     "who": "lamri",
+     "text": "Setiap tahun juga saya bilang ke anak saya, siapa tahu jaksanya ganti!",
+     "place": "Pesisir Pasir Putih",
+     "time": "Dua belas tahun kemudian"
     },
     {
      "who": "wulan",
-     "text": "Saya sekarang mengajar kimia di SMA. Murid-murid saya mengambil sampel Sungai Sela setiap bulan."
+     "text": "(mengajar di tepi muara, dikelilingi anak SMA dengan botol sampel) Jangan dicelup, diturunkan pelan-pelan. Catat jamnya. Kalau tidak ada jamnya, itu cuma air dalam botol. (melihatmu, melambaikan spidol) Itu kata suami saya. Yang marah-marah soal tanggal juga suami saya.",
+     "place": "Pesisir Pasir Putih",
+     "time": "Dua belas tahun kemudian"
+    },
+    {
+     "who": "iyah",
+     "text": "Solar kami sekarang dijatah di koperasi, Pak, pakai papan tulis. Namanya kelihatan semua. Yang malu ya malu sendiri.",
+     "place": "Pesisir Pasir Putih",
+     "time": "Dua belas tahun kemudian"
     },
     {
      "who": "narrator",
-     "text": "Kadang, di televisi, kamu melihat Baskara Wiratama meresmikan pabrik di provinsi lain. Ia selalu tersenyum."
+     "text": "Televisi di ruang tunggu menyala tanpa penonton. Baskara Wiratama menggunting pita di provinsi lain. Kamu mengenali caranya memegang gunting: tidak pernah ia sendiri yang membawanya pulang.",
+     "place": "Kejari pesisir ketiga · Ruang Kerja",
+     "time": "Sore itu"
+    },
+    {
+     "who": "narrator",
+     "text": "Di bawah surat Pak Lamri, di dasar kardus, ada bagan kepemilikan yang dulu kamu gambar sendiri. Kamu tidak pernah menyelesaikan kotak yang paling atas. Kamu melihat televisi, lalu melihat kotak itu, dan mencari pulpen.",
+     "place": "Kejari pesisir ketiga · Ruang Kerja",
+     "time": "Sore itu"
     }
    ],
    "saga": 2,
@@ -33049,25 +33818,60 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Wiratama Group membangun gedung baru di Tanjung Sela. Kamu diundang ke peresmiannya dan duduk di barisan depan.",
+     "text": "Gedung baru Wiratama Group diresmikan dengan sebelas pohon palem yang didatangkan dari luar pulau. Kursimu di barisan depan, dengan namamu dicetak di kertas tebal. Kamu tidak ingat pernah mengiyakan.",
      "if": {
       "all": [
        "baskara_deal"
       ]
-     }
+     },
+     "place": "Pelabuhan Tanjung Sela",
+     "time": "Tiga tahun kemudian"
+    },
+    {
+     "who": "baskara",
+     "text": "Pak {nama}. Saya selalu ingat kawan. (menyalamimu dengan dua tangan, supaya difoto) Bagaimana kabar berkas-berkas Anda? Sudah istirahat semua?",
+     "if": {
+      "all": [
+       "baskara_deal"
+      ]
+     },
+     "place": "Pelabuhan Tanjung Sela",
+     "time": "Tiga tahun kemudian"
     },
     {
      "who": "narrator",
-     "text": "Pengganti Bupati Hartawan meresmikan proyek dermaga baru dengan investor yang sama.",
+     "text": "Pengganti Bupati Hartawan meresmikan dermaga dengan investor yang sama, di pancang yang sama, memakai pidato yang sama. Hanya nama di spanduknya yang lebih baru, dan orang bertepuk tangan di tempat yang sama.",
      "if": {
       "none": [
        "baskara_deal"
       ]
-     }
+     },
+     "place": "Pelabuhan Tanjung Sela",
+     "time": "Tiga tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Yang di belakang itu siapa, Pak Rusdi? Yang tidak bertepuk tangan.",
+     "place": "Pelabuhan Tanjung Sela",
+     "time": "Tiga tahun kemudian"
     },
     {
      "who": "rusdi",
-     "text": "Saya pensiun dengan tenang, {nama}. Kamu juga akan begitu. Itu yang menakutkan."
+     "text": "Janda insinyur itu. Dia datang ke semua peresmian. Tidak pernah berbuat apa-apa. Dia hanya berdiri di sana dan melihat orang satu per satu.",
+     "place": "Pelabuhan Tanjung Sela",
+     "time": "Tiga tahun kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Wulan memandang ke barisan depan, dari kiri ke kanan. Waktu sampai di kursimu, matanya berhenti sama lamanya dengan di kursi-kursi yang lain. Itu yang paling sulit kamu lupakan.",
+     "place": "Pelabuhan Tanjung Sela",
+     "time": "Tiga tahun kemudian"
+    },
+    {
+     "who": "rusdi",
+     "text": "Saya pensiun bulan depan. Tidak ada satu pun perkara yang menggantung. Kota ini tenang, {nama}. Kamu juga nanti begitu. (mencari kunci mobilnya, lama, padahal sudah di tangannya) Enam tahun saya berusaha supaya tenang. Sekarang saya tidak bisa tidur kalau sepi.",
+     "place": "Kejari Tanjung Sela · Halaman",
+     "time": "Sore itu"
     }
    ],
    "saga": 2
@@ -33080,16 +33884,58 @@ window.VN_DATA = {
    "desc": "Kamu menolak SK ke Kepulauan Sagara dan memilih tetap di ruangan yang sudah kamu kenal. Dua tahun kemudian ruangan itu masih sama. Orang-orang di sekitarnya tidak.",
    "epilogue": [
     {
-     "who": "endah",
-     "text": "Saya pernah melihat orang menolak karena takut, dan orang menolak karena setia. Dari luar, keduanya kelihatan sama, {nama}."
+     "who": "narrator",
+     "text": "Mejanya sama. Jendelanya sama. Tanaman di pojok sudah kamu ganti dua kali. Bagan Jaringan Tunas masih penuh garis yang hanya bisa kamu baca sendiri, dan belakangan kamu pun kadang lupa artinya.",
+     "place": "Kejati Nusa Karya · Lantai Tujuh",
+     "time": "Satu tahun kemudian"
     },
     {
      "who": "maya",
-     "text": "Saya dimutasi bulan depan, Pak. Semua orang dimutasi. Bapak tidak pernah tanya kenapa hanya Bapak yang tidak."
+     "text": "Saya dimutasi bulan depan, Pak. Andi juga. Hampir satu lantai. (menunggu sebentar) Bapak tidak bertanya kenapa Bapak tidak?",
+     "place": "Kejati Nusa Karya · Lantai Tujuh",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Mungkin mereka menganggap saya masih dibutuhkan di sini.",
+     "place": "Kejati Nusa Karya · Lantai Tujuh",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "maya",
+     "text": "Saya melihat daftarnya di kepegawaian. Nama Bapak tidak dicoret. Tidak dilewati juga. Kolomnya sudah tidak dibuat.",
+     "place": "Kejati Nusa Karya · Lantai Tujuh",
+     "time": "Satu tahun kemudian"
     },
     {
      "who": "narrator",
-     "text": "Di Kepulauan Sagara ada sesuatu yang seharusnya dihitung ulang. Tidak ada yang menghitungnya, karena orang yang seharusnya menghitung memilih tidak berangkat."
+     "text": "Telepon meja berdering. Sambungannya putus-putus, dengan bunyi angin dan mesin kapal di belakangnya. Seorang perempuan menyebut nama provinsi yang dulu hampir menjadi alamatmu.",
+     "place": "Kejati Nusa Karya · Lantai Tujuh",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "\"Katanya tahun lalu ada yang mau dikirim ke sini,\" katanya. \"Saya menyiapkan mejanya. Saya cuma mau tanya satu hal. Bapak bisa menghitung kapal?\" Kamu bilang ia salah sambung. Ia minta maaf, sopan sekali.",
+     "place": "Kejati Nusa Karya · Lantai Tujuh",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "endah",
+     "text": "(di pintu, sudah memakai mantel, tidak masuk) Teh saya selalu dua cangkir hari itu. Kamu ingat? Yang satu saya siapkan untuk kalau kamu berangkat.",
+     "place": "Kejati Nusa Karya · Lantai Tujuh",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Dan yang satu lagi?",
+     "place": "Kejati Nusa Karya · Lantai Tujuh",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "endah",
+     "text": "Sama. (mematikan lampu lorong) Saya tidak menyiapkan apa-apa untuk kalau kamu tinggal.",
+     "place": "Kejati Nusa Karya · Lantai Tujuh",
+     "time": "Satu tahun kemudian"
     }
    ],
    "saga": 3
@@ -33103,15 +33949,51 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Juru kunci dermaga hanya berkata satu kali, kepada penyidik, sambil menggenggam batunya: \"Saya sudah bilang namanya saja yang baru, Pak.\""
-    },
-    {
-     "who": "meilani",
-     "text": "Yang diperiksa pertama kali justru saya, karena saya yang memegang kunci. Yang kedua Bapak, karena Bapak yang memegang pulpen."
+     "text": "Patroli menariknya masuk pelan-pelan, karena bannya tidak cukup. Lambungnya biru. Birunya masih menempel di tali tambat. Juru kunci dermaga berdiri di ujung papan dengan batu di tangan, tetapi ia tidak perlu lagi mengetuk.",
+     "place": "Dermaga Kayu · Muara Sagara",
+     "time": "Tujuh bulan kemudian · 05.15"
     },
     {
      "who": "narrator",
-     "text": "Tujuh bulan kemudian patroli menangkap sebuah kapal biru. Di ruang esnya ada sembilan orang. Lambungnya masih basah oleh cat."
+     "text": "\"Namanya saja yang baru, Pak,\" katanya kepada penyidik. Lalu ia membuka topinya, karena palka es sudah dibuka.",
+     "place": "Dermaga Kayu · Muara Sagara",
+     "time": "Tujuh bulan kemudian · 05.15"
+    },
+    {
+     "who": "narrator",
+     "text": "Sembilan orang. Yang paling muda memakai kaus tim sepak bola yang sama dengan anak Meilani.",
+     "place": "Dermaga Kayu · Muara Sagara",
+     "time": "Tujuh bulan kemudian · 05.15"
+    },
+    {
+     "who": "meilani",
+     "text": "Saya sudah menjelaskan soal kunci, soal gembok, soal risalah. (tidak duduk) Mereka memeriksa saya empat jam, Pak. Lalu saya tunjukkan penetapan lelangnya, dan mereka bertanya paraf siapa ini.",
+     "place": "Kejati Kepulauan Sagara · Ruang Pemeriksaan",
+     "time": "Dua hari kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Kamu bilang apa?",
+     "place": "Kejati Kepulauan Sagara · Ruang Pemeriksaan",
+     "time": "Dua hari kemudian"
+    },
+    {
+     "who": "meilani",
+     "text": "Saya bilang, paraf orang yang saya kira datang untuk menghitung ulang.",
+     "place": "Kejati Kepulauan Sagara · Ruang Pemeriksaan",
+     "time": "Dua hari kemudian"
+    },
+    {
+     "who": "gunadi",
+     "text": "Dokumennya lengkap! (kepada pemeriksa, kepada dinding, kepada siapa saja) Bapak lihat sendiri, tidak ada satu lembar pun yang kurang!",
+     "place": "Kejati Kepulauan Sagara · Ruang Pemeriksaan",
+     "time": "Dua hari kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Pemeriksa itu mengangguk dan membalik halaman. Memang tidak ada yang kurang. Ia menghitungnya dua kali, seratus empat lembar, dan menaruh foto sembilan orang itu di atasnya sebagai lembar yang keseratus lima.",
+     "place": "Kejati Kepulauan Sagara · Ruang Pemeriksaan",
+     "time": "Dua hari kemudian"
     }
    ],
    "saga": 3
@@ -33124,16 +34006,40 @@ window.VN_DATA = {
    "desc": "Kamu melompat ke perahu karet pertama. Perahu itu ditemukan dua hari kemudian, terbalik, tanpa penumpang.",
    "epilogue": [
     {
-     "who": "rendra",
-     "text": "Dia mendengar orang di palka itu berteriak, kata anak buah saya. Saya juga mendengarnya. Bedanya, saya menghitung sampai sepuluh."
+     "who": "narrator",
+     "text": "Perahu karet itu ditemukan terbalik di dekat karang, dua hari sesudahnya. Mesinnya masih hangat oleh matahari. Rendra menulis namamu di laporan, lalu menghapus kata \"gugur\" dan menggantinya dengan \"belum kembali\".",
+     "place": "Pelabuhan Patroli · Muara Sagara",
+     "time": "Hari kelima"
     },
     {
-     "who": "yusran",
-     "text": "Jadwal yang benar hanya diketahui tiga orang. Saya tidak termasuk. Saya ingin Bapak tahu, kali itu bukan saya."
+     "who": "rendra",
+     "text": "Dia mendengar bunyi itu dan langsung melompat. Saya juga mendengarnya, Bu. Saya menghitung sampai sepuluh dulu. Aturannya sepuluh. (tidak bisa meneruskan) Saya sampai di hitungan enam.",
+     "place": "Pelabuhan Patroli · Muara Sagara",
+     "time": "Hari kelima"
     },
     {
      "who": "narrator",
-     "text": "Namamu diukir di tugu dermaga. Setiap pagi pukul lima, seseorang meletakkan secangkir kopi di bawahnya."
+     "text": "Ibu datang naik dua bus dan satu kapal, dengan tas belanja. Ia tidak menangis di depan orang-orang berseragam itu. Ia minta melihat pelampung yang sejenis, membaliknya, dan menarik jahitannya kuat-kuat dengan kuku ibu jari.",
+     "place": "Pelabuhan Patroli · Muara Sagara",
+     "time": "Hari kelima"
+    },
+    {
+     "who": "ibu",
+     "text": "Ini benang nilon. Tidak putus kena air garam. (mengembalikannya kepada Rendra) Jadi tolong dicari lagi, ya, Pak. Dia pakai yang begini.",
+     "place": "Pelabuhan Patroli · Muara Sagara",
+     "time": "Hari kelima"
+    },
+    {
+     "who": "yusran",
+     "text": "Yang tahu jadwal sebenarnya hanya tiga orang. Saya bukan salah satunya. (menaruh dua cangkir di meja, lalu memandang cangkir kedua) Saya sudah menjual banyak hal, Pak Rendra. Yang ini tidak. Tidak akan ada yang percaya, dan itu harga yang wajar.",
+     "place": "Kejati Kepulauan Sagara · Ruang Pengawasan",
+     "time": "Malam itu"
+    },
+    {
+     "who": "narrator",
+     "text": "Di tugu dermaga ada satu nama yang hurufnya lebih baru dari yang lain. Setiap pagi sebelum melaut, para nelayan mengetuknya dua kali dengan buku jari, seperti mengetuk pintu orang yang mungkin masih tidur.",
+     "place": "Pelabuhan · Muara Sagara",
+     "time": "Setahun kemudian · 05.00"
     }
    ],
    "saga": 3
@@ -33146,16 +34052,58 @@ window.VN_DATA = {
    "desc": "Kamu tidak kembali ke Nusa Karya. Kamu menjaga laut yang tidak pernah lagi sekosong dulu.",
    "epilogue": [
     {
+     "who": "narrator",
+     "text": "Dermaga itu sekarang kosong, dan kosong yang ini membuat orang tenang. Tidak ada kapal yang dicat ulang. Meilani datang setiap Minggu dengan anaknya, dua joran, dan bekal yang selalu kebanyakan.",
+     "place": "Pelabuhan · Muara Sagara",
+     "time": "Dua bulan kemudian"
+    },
+    {
      "who": "meilani",
-     "text": "Dermaga sudah sepi, Pak. Dulu saya takut kalau sepi. Sekarang saya bawa anak saya memancing di situ."
+     "text": "Dia mengganti tulisannya, Pak. Pekerjaan ibu. (menunjukkan buku sekolah yang sudah lecek) \"Mama kerja menjaga laut.\" Kata gurunya terlalu muluk. Saya bilang biarkan.",
+     "place": "Pelabuhan · Muara Sagara",
+     "time": "Dua bulan kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Umpannya sudah dimakan dari tadi.",
+     "place": "Pelabuhan · Muara Sagara",
+     "time": "Dua bulan kemudian"
+    },
+    {
+     "who": "meilani",
+     "text": "Biarkan juga.",
+     "place": "Pelabuhan · Muara Sagara",
+     "time": "Dua bulan kemudian"
     },
     {
      "who": "narrator",
-     "text": "Dua bulan setelah teleponnya, satu berita dari Bandar Karya membuatmu memutar ulang percakapan terakhir itu berkali-kali. \"Lebih selamat daripada yang kamu kira.\" Kamu tidak pernah tahu apa yang ia ketahui malam itu."
+     "text": "Ponselmu bergetar tiga kali di saku, lalu tidak berhenti. Berita dari Bandar Karya. Kamu membacanya berdiri, dan tahu-tahu kamu sudah duduk di papan dermaga.",
+     "place": "Pelabuhan · Muara Sagara",
+     "time": "Dua bulan kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "\"Mungkin itu pilihan yang lebih selamat daripada yang kamu kira.\" Itu kalimat terakhirnya di telepon. Kamu memutarnya lagi malam itu, dan besoknya, dan tahun berikutnya. Nadanya tidak seperti orang memperingatkan. Nadanya seperti orang yang lega.",
+     "place": "Pelabuhan · Muara Sagara",
+     "time": "Dua bulan kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Bu Meilani. Kalau ada orang yang sudah tahu sesuatu akan terjadi, dan ia hanya bilang \"saya mengerti\". Itu apa namanya?",
+     "place": "Pelabuhan · Muara Sagara",
+     "time": "Dua bulan kemudian"
+    },
+    {
+     "who": "meilani",
+     "text": "(menggulung senarnya pelan-pelan) Di sini kami menyebutnya air surut, Pak. Orang yang tidak kenal laut mengira itu tandanya aman.",
+     "place": "Pelabuhan · Muara Sagara",
+     "time": "Dua bulan kemudian"
     },
     {
      "who": "merpati",
-     "text": "\"Kamu menutup satu pelabuhan. Kapalnya masih ada. Pertanyaannya masih ada. Hanya kamu yang tidak lagi di dalam cerita ini.\""
+     "text": "\"Kamu menutup satu pelabuhan. Pertanyaanmu masih ada, tetapi bukan kamu lagi yang akan ditanya. Selamat memancing.\"",
+     "place": "Pelabuhan · Muara Sagara",
+     "time": "Dua bulan kemudian"
     }
    ],
    "saga": 3
@@ -33169,15 +34117,57 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "mirah",
-     "text": "Dulu Nak Jaksa bilang saya bukan pencuri. Sekarang Nak Jaksa bilang saya penipu bank. Mana yang benar?"
+     "text": "Dulu Nak Jaksa bilang saya bukan pencuri. (menaruh tasbih plastik di meja, di sebelah surat panggilan) Sekarang di sini tertulis saya menipu bank dua ratus juta. Saya mau tanya saja. Yang benar yang mana? Biar saya bisa menjawab tetangga.",
+     "place": "Kejati Nusa Karya · Ruang Pemeriksaan",
+     "time": "Minggu berikutnya"
     },
     {
-     "who": "narrator",
-     "text": "Perkara Bank Karya runtuh di praperadilan massal. Kamu dicopot dari jabatan Aspidsus."
+     "who": "you",
+     "text": "Bu Mirah, ini hanya supaya yang lain mau bicara.",
+     "place": "Kejati Nusa Karya · Ruang Pemeriksaan",
+     "time": "Minggu berikutnya"
+    },
+    {
+     "who": "mirah",
+     "text": "Yang lain siapa, Nak? Kan saya yang dipanggil.",
+     "place": "Kejati Nusa Karya · Ruang Pemeriksaan",
+     "time": "Minggu berikutnya"
     },
     {
      "who": "danakilat",
-     "text": "Terima kasih, Pak. Anda menghemat biaya litigasi kami bertahun-tahun."
+     "text": "(di lorong, menjabat tanganmu dengan dua tangan) Terima kasih, Pak. Klien kami sempat khawatir akan dianggap lalai menjaga data. Sekarang kami justru korban. Tiga ribu empat ratus penipu!",
+     "place": "Kejati Nusa Karya · Ruang Pemeriksaan",
+     "time": "Minggu berikutnya"
+    },
+    {
+     "who": "narrator",
+     "text": "Telepon berdering pukul delapan tepat. Mesin jahit di ujung sana berhenti. Kali ini Ibu tidak bertanya apakah kamu sudah makan.",
+     "place": "Kejati Nusa Karya · Ruang Kerja",
+     "time": "Minggu malam"
+    },
+    {
+     "who": "ibu",
+     "text": "Ada surat dari kantormu. Untuk Bapak.",
+     "place": "Kejati Nusa Karya · Ruang Kerja",
+     "time": "Minggu malam"
+    },
+    {
+     "who": "you",
+     "text": "Bapak siapa, Bu?",
+     "place": "Kejati Nusa Karya · Ruang Kerja",
+     "time": "Minggu malam"
+    },
+    {
+     "who": "ibu",
+     "text": "Bapakmu. Karsono. Disuruh datang hari Rabu, jam sembilan, sebagai tersangka. (bunyi kertas dilipat, hati-hati) Yang tanda tangan kamu, {nama}. Ibu harus jawab apa? Orangnya sudah tidak bisa naik bus.",
+     "place": "Kejati Nusa Karya · Ruang Kerja",
+     "time": "Minggu malam"
+    },
+    {
+     "who": "narrator",
+     "text": "Empat puluh permohonan praperadilan dikabulkan dalam satu pagi. Hakim membaca nama mereka satu per satu, dan kamu diwajibkan duduk sampai selesai. Nomor 3.118 dinyatakan gugur karena pemohonnya meninggal enam belas tahun sebelum mengajukan kredit.",
+     "place": "Pengadilan Negeri Bandar Karya · Ruang Sidang",
+     "time": "Dua bulan kemudian"
     }
    ],
    "saga": 3
@@ -33190,16 +34180,52 @@ window.VN_DATA = {
    "desc": "Kamu menghentikan penyelidikan dana bencana karena tekanan Gubernur. Penghentian \"sementara\" itu berlangsung selamanya.",
    "epilogue": [
     {
+     "who": "narrator",
+     "text": "Penyelidikan itu dihentikan \"sampai pemulihan selesai\". Kamu datang untuk melihat pemulihannya. Ada gapura baru, dengan foto Ny. Melinda setinggi tiga meter. Di belakang gapura, terpal yang sama, sudah jadi abu-abu.",
+     "place": "Posko Pengungsi · Lembah Hijau",
+     "time": "Satu tahun kemudian"
+    },
+    {
      "who": "tiara",
-     "text": "Saya menyimpan foto-foto itu. Dua puluh tiga hari tanpa tenda. Suatu hari ada jaksa lain yang mau melihatnya."
+     "text": "Hari ketiga ratus sembilan puluh satu, Pak. (tidak menutup buku tulisnya) Saya masih mencatat. Awalnya buat Bapak. Sekarang buat siapa saja yang datang.",
+     "place": "Posko Pengungsi · Lembah Hijau",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Yang tujuh anak itu…",
+     "place": "Posko Pengungsi · Lembah Hijau",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "tiara",
+     "text": "Delapan. Yang kedelapan bulan Maret. Batuk. (membalik halaman, menunjukkan sebuah nama yang ditulis besar-besar supaya tidak salah eja) Bapak mau menyalinnya? Tidak apa-apa kalau tidak. Orang biasanya cuma memotret.",
+     "place": "Posko Pengungsi · Lembah Hijau",
+     "time": "Satu tahun kemudian"
     },
     {
      "who": "endah",
-     "text": "Saya di belakangmu, kata saya. Ternyata kamu tidak di depan."
+     "text": "Waktu Gubernur menelepon saya, saya bilang perkara berjalan. Saya bilang saya berdiri di belakangmu. (memutar layar komputernya kepadamu: surat penghentian, tanda tanganmu) Saya belum pernah berdiri di belakang tempat yang kosong.",
+     "place": "Kejati Nusa Karya · Ruang Kepala Kejaksaan Tinggi",
+     "time": "Sore itu"
+    },
+    {
+     "who": "you",
+     "text": "Saya kira cuma sementara, Bu.",
+     "place": "Kejati Nusa Karya · Ruang Kepala Kejaksaan Tinggi",
+     "time": "Sore itu"
+    },
+    {
+     "who": "endah",
+     "text": "Saya tahu. Yang selamanya memang jarang ditulis \"selamanya\".",
+     "place": "Kejati Nusa Karya · Ruang Kepala Kejaksaan Tinggi",
+     "time": "Sore itu"
     },
     {
      "who": "narrator",
-     "text": "Tahun berikutnya, Yayasan Kasih Bunda kembali ditunjuk sebagai penyalur bantuan bencana di provinsi tetangga."
+     "text": "Tahun itu Yayasan Kasih Bunda ditunjuk menyalurkan bantuan banjir di provinsi tetangga. Penunjukannya memakai lampiran dari kantormu: \"Tidak ditemukan alasan untuk melanjutkan penyelidikan.\"",
+     "place": "Kejati Nusa Karya · Ruang Kepala Kejaksaan Tinggi",
+     "time": "Sore itu"
     }
    ],
    "saga": 3
@@ -33212,16 +34238,57 @@ window.VN_DATA = {
    "desc": "Kamu melimpahkan berkas tiga mahasiswa yang kamu ragukan. Pembunuh Endah tidak pernah dicari.",
    "epilogue": [
     {
+     "who": "narrator",
+     "text": "Fikri mendengarkan putusannya sambil berdiri. Dua puluh tahun. Umurnya dua puluh satu. Ia menoleh ke meja jaksa, mencari sesuatu di sana, dan yang ditemukannya hanya kamu.",
+     "place": "Pengadilan Negeri Bandar Karya · Ruang Sidang",
+     "time": "Tujuh bulan kemudian"
+    },
+    {
      "who": "fikri",
-     "text": "Saya dihukum karena bom yang tidak saya buat, oleh jaksa yang menggantikan orang yang saya kagumi."
+     "text": "Saya demo soal tenda, Pak. Di bawah hujan. Bu Kajati yang mengirimi kami nasi bungkus. (borgolnya dipasang lagi) Bapak tahu itu, kan? Itu ada di berkas. Halaman dua belas.",
+     "place": "Pengadilan Negeri Bandar Karya · Ruang Sidang",
+     "time": "Tujuh bulan kemudian"
     },
     {
      "who": "narrator",
-     "text": "Lima tahun kemudian, rekaman CCTV warung itu beredar luas. Kamu sudah pensiun dini. Pertanyaannya tetap mengikutimu."
+     "text": "Kamu tahu. Kamu memberi garis bawah di halaman dua belas, malam sebelum kamu menandatangani P-21.",
+     "place": "Pengadilan Negeri Bandar Karya · Ruang Sidang",
+     "time": "Tujuh bulan kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Rekaman warung itu akhirnya beredar. Delapan belas detik. Lelaki berjaket hitam masuk ke kos dengan tas, keluar tanpa tas. Pukul 10.22. Nadia Suryana memasang jam itu sebagai judul.",
+     "place": "Kejati Nusa Karya · Ruang Kerja",
+     "time": "Lima tahun kemudian",
+     "wear": "you-2-sipil"
+    },
+    {
+     "who": "nadia",
+     "text": "Kutipannya satu kalimat saja. Kapan pertama kali kamu melihat rekaman ini?",
+     "place": "Kejati Nusa Karya · Ruang Kerja",
+     "time": "Lima tahun kemudian",
+     "wear": "you-2-sipil"
+    },
+    {
+     "who": "you",
+     "text": "Lima tahun lalu.",
+     "place": "Kejati Nusa Karya · Ruang Kerja",
+     "time": "Lima tahun kemudian",
+     "wear": "you-2-sipil"
+    },
+    {
+     "who": "narrator",
+     "text": "Di ujung sambungan, bunyi ketikannya berhenti. Kamu menunggu pertanyaan berikutnya. Ia tidak bertanya lagi, dan esok paginya kalimatmu dimuat apa adanya.",
+     "place": "Kejati Nusa Karya · Ruang Kerja",
+     "time": "Lima tahun kemudian",
+     "wear": "you-2-sipil"
     },
     {
      "who": "galang",
-     "text": "(di suatu tempat, menyetel dua jam tangan) Saya selalu tepat waktu. Kalian selalu terlambat."
+     "text": "(menyetel dua jam tangan di atas meja, yang kiri lalu yang kanan) Lima tahun, dua bulan, sembilan hari. (mendekatkan keduanya ke telinga) Kalian pelan sekali.",
+     "place": "Kamar Kos · alamat tidak diketahui",
+     "time": "Malam yang sama",
+     "wear": "you-2-sipil"
     }
    ],
    "saga": 3
@@ -33234,16 +34301,46 @@ window.VN_DATA = {
    "desc": "Kamu berlari ke arah vila di bawah tembakan. Penembak itu sudah menunggumu sejak lama.",
    "epilogue": [
     {
+     "who": "narrator",
+     "text": "Wibisono keluar dari vila dengan tangan di atas kepala, memakai piyama dan sepatu yang tertukar. Pasukan yang ditunggu memang baru tiba. Tidak ada yang berlari.",
+     "place": "Bukit Pinus · Jalan Berbatu",
+     "time": "Sepuluh menit kemudian · 05.02"
+    },
+    {
      "who": "maya",
-     "text": "Wibisono tertangkap sepuluh menit kemudian. Sepuluh menit. Bapak cukup menunggu sepuluh menit."
+     "text": "(berlutut di jalan berbatu, tangannya tidak mau lepas dari seragammu) Sepuluh menit. Saya bilang jangan. Bapak dengar, kan? Saya tahu Bapak dengar, karena Bapak menoleh.",
+     "place": "Bukit Pinus · Jalan Berbatu",
+     "time": "Sepuluh menit kemudian · 05.02"
+    },
+    {
+     "who": "wibisono",
+     "text": "Siapa yang tertembak? (melihat, lalu lama tidak bersuara) Saya sebenarnya mau menyerah, Nak. Saya menunggu ada yang mengetuk.",
+     "place": "Bukit Pinus · Jalan Berbatu",
+     "time": "Sepuluh menit kemudian · 05.02"
     },
     {
      "who": "dimas",
-     "text": "Saya kehilangan dua orang dalam setahun. Persis seperti yang saya takutkan."
+     "text": "Saya mengangkat peti Bu Endah bulan November. Sekarang kamu. (memegang sapu tangan yang sudah tidak berguna) Alya bertanya apa Om juga naik tangga yang tinggi. Saya jawab iya. Saya bilang Om lari.",
+     "place": "TPU Rengasgede",
+     "time": "Tiga hari kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Ibu memeriksa seragam itu untuk terakhir kalinya sebelum petinya ditutup. Ada satu lubang kecil di dada kiri. Ia mengeluarkan jarum dari kerah bajunya, dan semua orang menunggu, dan tidak ada satu pun pejabat yang berani melihat jam.",
+     "place": "TPU Rengasgede",
+     "time": "Tiga hari kemudian"
+    },
+    {
+     "who": "ibu",
+     "text": "Dari luar tidak kelihatan. (menggigit putus benangnya) Tapi dia pasti tahu.",
+     "place": "TPU Rengasgede",
+     "time": "Tiga hari kemudian"
     },
     {
      "who": "merpati",
-     "text": "\"Kamu berlari terlalu cepat ke arah yang benar. Itu juga cara untuk kalah.\""
+     "text": "\"Aku mengirim surat ke alamat yang sudah kosong. Kamu berlari ke arah yang benar. Tidak ada yang mengajarimu bahwa itu juga bisa ditunggu.\"",
+     "place": "TPU Rengasgede",
+     "time": "Tiga hari kemudian"
     }
    ],
    "saga": 3
@@ -33257,15 +34354,45 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Ponsel Dodi ditemukan di saluran air Pasar Subuh tiga hari kemudian. Dodi tidak pernah ditemukan. BNN menghentikan kerja sama dengan Kejati Nusa Karya, dan Irawati Siahaan meminta mutasi."
+     "text": "Ponselnya ditemukan tukang ikan di saluran air, terbungkus plastik es. Layarnya masih menyala. Ada sebelas panggilan tak terjawab dari \"Mama\", dan satu pesan yang belum terkirim kepada nomor Irawati: \"Bu, saya diikuti. Saya belok ke mana?\"",
+     "place": "Pasar Subuh Bandar Karya",
+     "time": "Tiga hari kemudian · 04.30"
     },
     {
      "who": "irawati",
-     "text": "Bapak bilang penyamaran harus dijaga. Penyamaran siapa, Pak? Anak itu tidak menyamar. Anak itu percaya."
+     "text": "Saya baca ulang radio malam itu, Pak. Saya mengetiknya sendiri buat laporan. \"Tarik semua. Penyamaran harus dijaga.\" (melipat kertas itu menjadi persegi kecil) Penyamaran siapa? Anak itu tidak menyamar. Dia pakai nama aslinya.",
+     "place": "Pasar Subuh Bandar Karya",
+     "time": "Tiga hari kemudian · 04.30"
+    },
+    {
+     "who": "you",
+     "text": "Kita masih mencari.",
+     "place": "Pasar Subuh Bandar Karya",
+     "time": "Tiga hari kemudian · 04.30"
+    },
+    {
+     "who": "irawati",
+     "text": "Ibunya juga. Beliau di depan kantor saya sejak Senin. Bawa rantang. Bapak mau turun, atau saya lagi?",
+     "place": "Pasar Subuh Bandar Karya",
+     "time": "Tiga hari kemudian · 04.30"
+    },
+    {
+     "who": "narrator",
+     "text": "Ibu Dodi tidak menuduh siapa pun. Ia hanya ingin tahu anaknya pakai jaket atau tidak malam itu, karena di pasar dingin. Kamu membuka mulut, dan baru sadar bahwa kamu melihat anak itu di layar selama dua puluh menit dan tidak tahu jawabannya.",
+     "place": "Kejati Nusa Karya · Lobi",
+     "time": "Siang itu"
+    },
+    {
+     "who": "narrator",
+     "text": "BNN menarik diri dari kerja sama. Sipir berjaket hitam itu kembali bertugas hari Senin, dengan surat cuti yang sah. Paket berikutnya ditempel di tempat yang sama, dengan kurir yang lebih muda.",
+     "place": "Kejati Nusa Karya · Lobi",
+     "time": "Siang itu"
     },
     {
      "who": "merpati",
-     "text": "\"Batang yang mengorbankan tunasnya sendiri tidak akan pernah menjadi dahan.\""
+     "text": "\"Kamu menyelamatkan operasinya. Selamat. Operasi berikutnya butuh tunas yang baru.\"",
+     "place": "Kejati Nusa Karya · Lobi",
+     "time": "Siang itu"
     }
    ],
    "saga": 3
@@ -33279,15 +34406,45 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Penyidik yang memegang dompet itu terakhir terlihat di bandara dengan tiket sekali jalan. Aset sitaan tidak pernah kembali, dan Kalapas Benny Tarigan mengajukan praperadilan dengan dalil \"barang bukti dikuasai tanpa prosedur\". Ia menang."
+     "text": "Penyidik itu tidak masuk hari Senin. Hari Selasa kursinya masih kosong, dengan jaket tergantung di sandarannya. Hari Rabu Maya memeriksa saku jaket itu dan menemukan label harga yang belum dilepas.",
+     "place": "Kejati Nusa Karya · Ruang Bidang Pidsus",
+     "time": "Tiga minggu kemudian"
     },
     {
      "who": "vania",
-     "text": "Kami sudah menyarankan dompet bersama dengan tanda tangan ganda, Pak. Tertulis, di surel jam dua pagi itu."
+     "text": "Keluar pukul 03.11, sekali transaksi, empat ratus ribu. (membagikan layarnya) Alamat tujuannya sudah dipecah jadi sembilan puluh. Saya bisa menunjukkan ke mana perginya, Pak. Saya cuma tidak bisa memintanya kembali.",
+     "place": "Kejati Nusa Karya · Ruang Bidang Pidsus",
+     "time": "Tiga minggu kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Kalau saya bilang ini kelalaian satu orang?",
+     "place": "Kejati Nusa Karya · Ruang Bidang Pidsus",
+     "time": "Tiga minggu kemudian"
+    },
+    {
+     "who": "vania",
+     "text": "Surel saya pukul dua pagi itu menyebut dompet bersama, tiga pemegang kunci, seratus delapan puluh kata. Balasan Bapak dua kata. (membacakannya) \"Orang saya.\"",
+     "place": "Kejati Nusa Karya · Ruang Bidang Pidsus",
+     "time": "Tiga minggu kemudian"
     },
     {
      "who": "hadi",
-     "text": "Aset digital itu seperti kepercayaan, Pak Kajati. Sekali berpindah tangan tanpa catatan, tidak ada yang bisa membuktikan siapa pemiliknya."
+     "text": "Klien saya dituduh menguasai aset yang asal-usulnya gelap, Yang Mulia. (menoleh sopan ke mejamu) Pemohon bertanya, dengan segala hormat: aset itu sekarang di mana?",
+     "place": "Pengadilan Negeri Bandar Karya · Ruang Sidang",
+     "time": "Satu bulan kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Praperadilan Kalapas Benny Tarigan dikabulkan dalam dua puluh menit. Ia keluar lewat pintu depan dan menyalami petugas pengadilan satu per satu.",
+     "place": "Pengadilan Negeri Bandar Karya · Ruang Sidang",
+     "time": "Satu bulan kemudian"
+    },
+    {
+     "who": "ratih",
+     "text": "(telepon) Pak, saya baca beritanya. Akunnya atas nama saya, ya? Yang hilang itu? (menghela napas panjang) Berarti sekarang saya juga pencurinya, atau korbannya? Formulirnya beda soalnya.",
+     "place": "Pengadilan Negeri Bandar Karya · Ruang Sidang",
+     "time": "Satu bulan kemudian"
     }
    ],
    "saga": 3
@@ -33301,20 +34458,72 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Kamu memilih tetap di Nusa Karya. Peta 214 akar Tunas tergantung di ruang perang sampai titik terakhir dicoret."
+     "text": "Peta itu sudah menguning. Dua ratus empat belas titik, dan dua ratus sebelas di antaranya dicoret, masing-masing dengan tanggal dan paraf yang berbeda-beda, karena kamu tidak pernah mau mencoretnya sendirian.",
+     "place": "Kejati Nusa Karya · Ruang Perang",
+     "time": "Lima tahun kemudian"
+    },
+    {
+     "who": "sari",
+     "text": "Tinggal tiga, Pak. Nomor lima, nomor delapan puluh, dan yang ini. (menunjuk titik yang tidak punya nama kota, hanya nama jalan) Jalan Merdeka. Ini bukan di provinsi kita.",
+     "place": "Kejati Nusa Karya · Ruang Perang",
+     "time": "Lima tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Memang bukan.",
+     "place": "Kejati Nusa Karya · Ruang Perang",
+     "time": "Lima tahun kemudian"
+    },
+    {
+     "who": "sari",
+     "text": "Terus kenapa ada di peta kita?",
+     "place": "Kejati Nusa Karya · Ruang Perang",
+     "time": "Lima tahun kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Kamu tidak menjawab. Di laci ada surat Endah yang menjelaskannya, dan surat itu berakhir dengan pertanyaan yang ditujukan kepada orang yang bersedia pindah ke ibu kota.",
+     "place": "Kejati Nusa Karya · Ruang Perang",
+     "time": "Lima tahun kemudian"
     },
     {
      "who": "fikri",
-     "text": "Sistem peringatan longsor kami sudah dipasang di tiga desa. Kalau Bapak lewat, mampirlah. Kami beri nama alatnya \"Endah\".",
+     "text": "Sensornya di atas sana, Pak, di bawah pohon itu. Kalau tanahnya bergeser dua milimeter, sirenenya bunyi. (menepuk kotak logam bercat kuning) Warga yang memberi nama. \"Endah sudah bangun,\" kata mereka, terus semua orang turun.",
      "if": {
       "all": [
        "pemuda_bebas"
       ]
-     }
+     },
+     "place": "Desa Lembah Hijau",
+     "time": "Minggu berikutnya"
+    },
+    {
+     "who": "narrator",
+     "text": "Sirenenya diuji pukul sepuluh. Empat ratus orang turun dari lereng sambil mengobrol dan membawa ayam. Kamu berdiri di antara mereka sampai suaranya berhenti.",
+     "if": {
+      "all": [
+       "pemuda_bebas"
+      ]
+     },
+     "place": "Desa Lembah Hijau",
+     "time": "Minggu berikutnya"
+    },
+    {
+     "who": "narrator",
+     "text": "Di lereng yang dulu longsor, warga menanam pinus. Barisannya tidak lurus. Tiara mencatat tanggal tanamnya satu per satu di buku tulis yang sama.",
+     "if": {
+      "none": [
+       "pemuda_bebas"
+      ]
+     },
+     "place": "Desa Lembah Hijau",
+     "time": "Minggu berikutnya"
     },
     {
      "who": "merpati",
-     "text": "\"Kamu sudah tahu terlalu banyak untuk berhenti, dan terlalu sedikit untuk menang. Aku akan menunggu di dahan.\""
+     "text": "\"Kamu tahu terlalu banyak untuk tidur nyenyak, dan memilih tetap tinggal. Aku menunggumu di dahan cukup lama. Kursinya sekarang kuberikan kepada orang yang lebih mudah ditebak.\"",
+     "place": "Desa Lembah Hijau",
+     "time": "Minggu berikutnya"
     }
    ],
    "saga": 3,
@@ -33354,20 +34563,71 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Kamu memilih tetap menjadi Kajati Nusa Karya sampai SK berikutnya. Sel sembilan blok C dijadikan gudang alat olahraga. Sipir-sipir baru dilatih untuk melaporkan, bukan menerima."
+     "text": "Sel sembilan sekarang berisi enam bola voli, dua matras, dan gawang yang netnya dijahit sendiri oleh penghuni. Nomornya tidak diganti. Kepala regu yang baru menolak: supaya orang ingat, katanya.",
+     "place": "Lapas Kelas I · Blok C",
+     "time": "Tiga tahun kemudian"
+    },
+    {
+     "who": "irawati",
+     "text": "Bulan ini nol, Pak. Nol ponsel, nol paket. (tetap duduk menghadap pintu) Saya tidak percaya angka nol. Jadi saya datang memeriksa sendiri tiap Jumat dini hari. Sipirnya sudah menyediakan kursi untuk saya.",
+     "place": "Lapas Kelas I · Blok C",
+     "time": "Tiga tahun kemudian"
     },
     {
      "who": "dodi",
-     "text": "Saya kuliah lagi, Pak, lewat program di lapas. Jurusan saya akuntansi. Kata dosen saya, saya teliti mencatat. Saya bilang saya pernah belajar dari buku yang salah.",
+     "text": "Semester lima, Pak. Akuntansi. (menunjukkan buku kas koperasi lapas, kolomnya lurus sekali) Kata dosen saya, saya teliti mencatat keluar masuk barang. Saya bilang, itu pengalaman kerja.",
      "if": {
       "all": [
        "dodi_selamat"
       ]
-     }
+     },
+     "place": "Lapas Kelas I · Blok C",
+     "time": "Tiga tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Ibumu masih datang hari Jumat?",
+     "if": {
+      "all": [
+       "dodi_selamat"
+      ]
+     },
+     "place": "Lapas Kelas I · Blok C",
+     "time": "Tiga tahun kemudian"
+    },
+    {
+     "who": "dodi",
+     "text": "Masih. Sekarang bawa soal ujian. Beliau ikut kuliah juga, Pak. Katanya supaya ada temannya.",
+     "if": {
+      "all": [
+       "dodi_selamat"
+      ]
+     },
+     "place": "Lapas Kelas I · Blok C",
+     "time": "Tiga tahun kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Di papan pengumuman lapas ada daftar kunjungan keluarga. Setiap Jumat ada satu nama ibu yang tetap menandatanganinya, walau yang dijenguk sudah lama tidak ada di dalam. Tidak ada petugas yang menolaknya.",
+     "if": {
+      "none": [
+       "dodi_selamat"
+      ]
+     },
+     "place": "Lapas Kelas I · Blok C",
+     "time": "Tiga tahun kemudian"
+    },
+    {
+     "who": "vania",
+     "text": "(surel) Dompet penampung di Saint Corvin itu bergerak lagi tadi malam, Pak. Setelah tiga tahun diam. Nilainya kecil sekali, satu dolar. Saya rasa itu bukan transaksi. Itu orang mencoba apakah pintunya masih terkunci.",
+     "place": "Kejati Nusa Karya · Ruang Kerja",
+     "time": "Malam itu"
     },
     {
      "who": "merpati",
-     "text": "\"Kamu menemukan satu akun di Saint Corvin. Di sana ada dua juta perusahaan. Yang kamu temukan hanya pintu belakangnya.\""
+     "text": "\"Satu akun yang kamu temukan itu hanya pintu belakang. Gedungnya punya dua juta kamar. Tetapi baiklah. Dinding yang satu ini memang runtuh, dan aku ikut senang mendengarnya.\"",
+     "place": "Kejati Nusa Karya · Ruang Kerja",
+     "time": "Malam itu"
     }
    ],
    "saga": 3,
@@ -33393,15 +34653,57 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Gubernur Surya Atmaja menjalani persidangan panjang. Beberapa cabang Tunas tumbuh lagi dengan nama baru di provinsi lain."
+     "text": "Sidang Gubernur Surya Atmaja sudah sampai ke tingkat kasasi. Fotonya masih tergantung di dua kantor camat. Setiap kali diturunkan, ada yang memasangnya lagi malam-malam.",
+     "place": "Kejati Nusa Karya · Ruang Barang Bukti",
+     "time": "Tiga tahun kemudian"
     },
     {
      "who": "sari",
-     "text": "Saya masih menyimpan berkas identifikasi Bu Endah di brankas saya. Bapak tahu kenapa."
+     "text": "Bapak pensiun besok, jadi ini harus Bapak putuskan hari ini. (membuka brankas kecil, mengeluarkan satu map) Berkas identifikasi Bu Endah. Saya simpan terpisah. Bapak tahu kenapa.",
+     "place": "Kejati Nusa Karya · Ruang Barang Bukti",
+     "time": "Tiga tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Sikat gigi.",
+     "place": "Kejati Nusa Karya · Ruang Barang Bukti",
+     "time": "Tiga tahun kemudian"
+    },
+    {
+     "who": "sari",
+     "text": "Sikat gigi. Dikirim asisten rumah tangga yang tidak pernah ada di daftar gaji mana pun. (tidak menyerahkan mapnya, tidak juga menyimpannya) Kalau saya kirim ke Jakarta, orang akan bilang saya gila. Kalau saya simpan, saya yang akan gila.",
+     "place": "Kejati Nusa Karya · Ruang Barang Bukti",
+     "time": "Tiga tahun kemudian"
     },
     {
      "who": "narrator",
-     "text": "Kamu menjadi Kajati sampai masa jabatanmu habis. Undangan ke Jakarta datang sekali lagi, lalu berhenti datang."
+     "text": "Kalian berdua memandang map itu. Di lobi, foto Endah menghadap ke pintu masuk, seperti sedang menunggu seseorang datang terlambat.",
+     "place": "Kejati Nusa Karya · Ruang Barang Bukti",
+     "time": "Tiga tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Taruh di berkas serah terima. Lembar paling atas. Biar Kajati berikutnya yang membacanya.",
+     "place": "Kejati Nusa Karya · Ruang Barang Bukti",
+     "time": "Tiga tahun kemudian"
+    },
+    {
+     "who": "sari",
+     "text": "Kalau dia tidak membaca?",
+     "place": "Kejati Nusa Karya · Ruang Barang Bukti",
+     "time": "Tiga tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Kajati yang tidak membaca lembar paling atas, Mbak, tidak akan kita titipi yang lain juga.",
+     "place": "Kejati Nusa Karya · Ruang Barang Bukti",
+     "time": "Tiga tahun kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Undangan ke Jakarta datang sekali lagi sesudah itu, lalu berhenti. Di perpisahanmu, seseorang mengirim karangan melati tanpa nama. Sari memeriksa pitanya, tokonya, lalu nomor telepon tokonya. Nomornya tidak tersambung.",
+     "place": "Kejati Nusa Karya · Ruang Barang Bukti",
+     "time": "Tiga tahun kemudian"
     }
    ],
    "saga": 3,
@@ -33420,15 +34722,45 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Perkara-perkara besar berjalan setengah jalan. Sebagian pelaku dihukum, sebagian lagi bebas dengan cara yang tidak pernah kamu pahami sepenuhnya."
+     "text": "Separuh perkaramu sampai ke pengadilan. Separuh yang lain berhenti di tempat-tempat yang tidak bisa kamu tunjuk dengan jari: berkas yang kurang satu lampiran, saksi yang pindah alamat, hakim yang mendadak cuti.",
+     "place": "Kejati Nusa Karya · Lobi",
+     "time": "Satu tahun kemudian"
     },
     {
      "who": "maya",
-     "text": "Saya belajar banyak dari Bapak. Termasuk apa yang tidak boleh saya ulangi."
+     "text": "Saya berangkat naik bus jam empat, Pak. (menyandarkan kopernya di bawah foto Endah) Saya mau pamit yang benar. Jadi saya sudah menulis tiga kalimat, terus saya coret dua.",
+     "place": "Kejati Nusa Karya · Lobi",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Yang tersisa apa?",
+     "place": "Kejati Nusa Karya · Lobi",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "maya",
+     "text": "\"Terima kasih, saya belajar banyak.\" (mencoba tersenyum) Yang saya coret itu contoh-contohnya.",
+     "place": "Kejati Nusa Karya · Lobi",
+     "time": "Satu tahun kemudian"
     },
     {
      "who": "narrator",
-     "text": "Di laci, surat Endah masih tersimpan. \"Jangan pernah percaya sesuatu sudah selesai hanya karena semua orang mengatakannya.\""
+     "text": "Ia menyalamimu. Di pintu putar ia berhenti, kembali, dan memberikan buku catatannya kepadamu. Semua keputusanmu selama tiga tahun ada di situ, dengan jam dan tanggal. Di pinggir beberapa halaman ada tanda tanya kecil dengan pensil.",
+     "place": "Kejati Nusa Karya · Lobi",
+     "time": "Satu tahun kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Tanda tanyanya tujuh belas. Kamu membaca satu per satu di bawah lampu meja, dan di setiap halaman kamu masih ingat alasan yang dulu kamu pakai. Alasan-alasan itu semuanya terdengar masuk akal. Itu yang membuatmu tidak bisa tidur.",
+     "place": "Kejati Nusa Karya · Ruang Kerja",
+     "time": "Malam itu"
+    },
+    {
+     "who": "narrator",
+     "text": "Di laci, surat Endah: \"Jangan pernah percaya sesuatu sudah selesai hanya karena semua orang mengatakannya.\" Kamu mengambil pensil dan menulis di tanda tanya yang pertama: \"Betul.\"",
+     "place": "Kejati Nusa Karya · Ruang Kerja",
+     "time": "Malam itu"
     }
    ],
    "saga": 3

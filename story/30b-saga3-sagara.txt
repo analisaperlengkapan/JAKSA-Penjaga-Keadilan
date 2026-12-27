@@ -486,24 +486,58 @@ narrator: Meilani menyerahkan tali kecil dengan serenceng kunci yang sudah tidak
 
 @@ENDING setia_di_lantai_tujuh | Setia di Lantai Tujuh | early
 Kamu menolak SK ke Kepulauan Sagara dan memilih tetap di ruangan yang sudah kamu kenal. Dua tahun kemudian ruangan itu masih sama. Orang-orang di sekitarnya tidak.
-epi endah: Saya pernah melihat orang menolak karena takut, dan orang menolak karena setia. Dari luar, keduanya kelihatan sama, {nama}.
-epi maya: Saya dimutasi bulan depan, Pak. Semua orang dimutasi. Bapak tidak pernah tanya kenapa hanya Bapak yang tidak.
-epi narrator: Di Kepulauan Sagara ada sesuatu yang seharusnya dihitung ulang. Tidak ada yang menghitungnya, karena orang yang seharusnya menghitung memilih tidak berangkat.
+@place Kejati Nusa Karya · Lantai Tujuh
+@time Satu tahun kemudian
+epi narrator: Mejanya sama. Jendelanya sama. Tanaman di pojok sudah kamu ganti dua kali. Bagan Jaringan Tunas masih penuh garis yang hanya bisa kamu baca sendiri, dan belakangan kamu pun kadang lupa artinya.
+epi maya: Saya dimutasi bulan depan, Pak. Andi juga. Hampir satu lantai. (menunggu sebentar) Bapak tidak bertanya kenapa Bapak tidak?
+epi you: Mungkin mereka menganggap saya masih dibutuhkan di sini.
+epi maya: Saya melihat daftarnya di kepegawaian. Nama Bapak tidak dicoret. Tidak dilewati juga. Kolomnya sudah tidak dibuat.
+epi narrator: Telepon meja berdering. Sambungannya putus-putus, dengan bunyi angin dan mesin kapal di belakangnya. Seorang perempuan menyebut nama provinsi yang dulu hampir menjadi alamatmu.
+epi narrator: "Katanya tahun lalu ada yang mau dikirim ke sini," katanya. "Saya menyiapkan mejanya. Saya cuma mau tanya satu hal. Bapak bisa menghitung kapal?" Kamu bilang ia salah sambung. Ia minta maaf, sopan sekali.
+epi endah: (di pintu, sudah memakai mantel, tidak masuk) Teh saya selalu dua cangkir hari itu. Kamu ingat? Yang satu saya siapkan untuk kalau kamu berangkat.
+epi you: Dan yang satu lagi?
+epi endah: Sama. (mematikan lampu lorong) Saya tidak menyiapkan apa-apa untuk kalau kamu tinggal.
 
 @@ENDING tanda_tangan_keempat | Tanda Tangan Keempat | early
 KM Bintang Rezeki dilelang untuk keempat kalinya, dengan parafmu di sudut kanan bawah. Dokumennya lengkap. Semua dokumennya selalu lengkap.
-epi narrator: Juru kunci dermaga hanya berkata satu kali, kepada penyidik, sambil menggenggam batunya: "Saya sudah bilang namanya saja yang baru, Pak."
-epi meilani: Yang diperiksa pertama kali justru saya, karena saya yang memegang kunci. Yang kedua Bapak, karena Bapak yang memegang pulpen.
-epi narrator: Tujuh bulan kemudian patroli menangkap sebuah kapal biru. Di ruang esnya ada sembilan orang. Lambungnya masih basah oleh cat.
+@place Dermaga Kayu · Muara Sagara
+@time Tujuh bulan kemudian · 05.15
+epi narrator: Patroli menariknya masuk pelan-pelan, karena bannya tidak cukup. Lambungnya biru. Birunya masih menempel di tali tambat. Juru kunci dermaga berdiri di ujung papan dengan batu di tangan, tetapi ia tidak perlu lagi mengetuk.
+epi narrator: "Namanya saja yang baru, Pak," katanya kepada penyidik. Lalu ia membuka topinya, karena palka es sudah dibuka.
+epi narrator: Sembilan orang. Yang paling muda memakai kaus tim sepak bola yang sama dengan anak Meilani.
+@place Kejati Kepulauan Sagara · Ruang Pemeriksaan
+@time Dua hari kemudian
+epi meilani: Saya sudah menjelaskan soal kunci, soal gembok, soal risalah. (tidak duduk) Mereka memeriksa saya empat jam, Pak. Lalu saya tunjukkan penetapan lelangnya, dan mereka bertanya paraf siapa ini.
+epi you: Kamu bilang apa?
+epi meilani: Saya bilang, paraf orang yang saya kira datang untuk menghitung ulang.
+epi gunadi: Dokumennya lengkap! (kepada pemeriksa, kepada dinding, kepada siapa saja) Bapak lihat sendiri, tidak ada satu lembar pun yang kurang!
+epi narrator: Pemeriksa itu mengangguk dan membalik halaman. Memang tidak ada yang kurang. Ia menghitungnya dua kali, seratus empat lembar, dan menaruh foto sembilan orang itu di atasnya sebagai lembar yang keseratus lima.
 
 @@ENDING hilang_di_laut | Hilang di Laut | early
 Kamu melompat ke perahu karet pertama. Perahu itu ditemukan dua hari kemudian, terbalik, tanpa penumpang.
-epi rendra: Dia mendengar orang di palka itu berteriak, kata anak buah saya. Saya juga mendengarnya. Bedanya, saya menghitung sampai sepuluh.
-epi yusran: Jadwal yang benar hanya diketahui tiga orang. Saya tidak termasuk. Saya ingin Bapak tahu, kali itu bukan saya.
-epi narrator: Namamu diukir di tugu dermaga. Setiap pagi pukul lima, seseorang meletakkan secangkir kopi di bawahnya.
+@place Pelabuhan Patroli · Muara Sagara
+@time Hari kelima
+epi narrator: Perahu karet itu ditemukan terbalik di dekat karang, dua hari sesudahnya. Mesinnya masih hangat oleh matahari. Rendra menulis namamu di laporan, lalu menghapus kata "gugur" dan menggantinya dengan "belum kembali".
+epi rendra: Dia mendengar bunyi itu dan langsung melompat. Saya juga mendengarnya, Bu. Saya menghitung sampai sepuluh dulu. Aturannya sepuluh. (tidak bisa meneruskan) Saya sampai di hitungan enam.
+epi narrator: Ibu datang naik dua bus dan satu kapal, dengan tas belanja. Ia tidak menangis di depan orang-orang berseragam itu. Ia minta melihat pelampung yang sejenis, membaliknya, dan menarik jahitannya kuat-kuat dengan kuku ibu jari.
+epi ibu: Ini benang nilon. Tidak putus kena air garam. (mengembalikannya kepada Rendra) Jadi tolong dicari lagi, ya, Pak. Dia pakai yang begini.
+@place Kejati Kepulauan Sagara · Ruang Pengawasan
+@time Malam itu
+epi yusran: Yang tahu jadwal sebenarnya hanya tiga orang. Saya bukan salah satunya. (menaruh dua cangkir di meja, lalu memandang cangkir kedua) Saya sudah menjual banyak hal, Pak Rendra. Yang ini tidak. Tidak akan ada yang percaya, dan itu harga yang wajar.
+@place Pelabuhan · Muara Sagara
+@time Setahun kemudian · 05.00
+epi narrator: Di tugu dermaga ada satu nama yang hurufnya lebih baru dari yang lain. Setiap pagi sebelum melaut, para nelayan mengetuknya dua kali dengan buku jari, seperti mengetuk pintu orang yang mungkin masih tidur.
 
 @@ENDING penjaga_laut | Penjaga Laut | early
 Kamu tidak kembali ke Nusa Karya. Kamu menjaga laut yang tidak pernah lagi sekosong dulu.
-epi meilani: Dermaga sudah sepi, Pak. Dulu saya takut kalau sepi. Sekarang saya bawa anak saya memancing di situ.
-epi narrator: Dua bulan setelah teleponnya, satu berita dari Bandar Karya membuatmu memutar ulang percakapan terakhir itu berkali-kali. "Lebih selamat daripada yang kamu kira." Kamu tidak pernah tahu apa yang ia ketahui malam itu.
-epi merpati: "Kamu menutup satu pelabuhan. Kapalnya masih ada. Pertanyaannya masih ada. Hanya kamu yang tidak lagi di dalam cerita ini."
+@place Pelabuhan · Muara Sagara
+@time Dua bulan kemudian
+epi narrator: Dermaga itu sekarang kosong, dan kosong yang ini membuat orang tenang. Tidak ada kapal yang dicat ulang. Meilani datang setiap Minggu dengan anaknya, dua joran, dan bekal yang selalu kebanyakan.
+epi meilani: Dia mengganti tulisannya, Pak. Pekerjaan ibu. (menunjukkan buku sekolah yang sudah lecek) "Mama kerja menjaga laut." Kata gurunya terlalu muluk. Saya bilang biarkan.
+epi you: Umpannya sudah dimakan dari tadi.
+epi meilani: Biarkan juga.
+epi narrator: Ponselmu bergetar tiga kali di saku, lalu tidak berhenti. Berita dari Bandar Karya. Kamu membacanya berdiri, dan tahu-tahu kamu sudah duduk di papan dermaga.
+epi narrator: "Mungkin itu pilihan yang lebih selamat daripada yang kamu kira." Itu kalimat terakhirnya di telepon. Kamu memutarnya lagi malam itu, dan besoknya, dan tahun berikutnya. Nadanya tidak seperti orang memperingatkan. Nadanya seperti orang yang lega.
+epi you: Bu Meilani. Kalau ada orang yang sudah tahu sesuatu akan terjadi, dan ia hanya bilang "saya mengerti". Itu apa namanya?
+epi meilani: (menggulung senarnya pelan-pelan) Di sini kami menyebutnya air surut, Pak. Orang yang tidak kenal laut mengira itu tandanya aman.
+epi merpati: "Kamu menutup satu pelabuhan. Pertanyaanmu masih ada, tetapi bukan kamu lagi yang akan ditanya. Selamat memancing."

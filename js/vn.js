@@ -320,7 +320,10 @@
     loaded[url].src = url;
   }
   // when: bab atau nomor akta; kosong berarti bab yang sedang dimainkan.
-  function faceOf(key, when) { return M.face(key, when || chapter()); }
+  function faceOf(key, when) {
+    var beat = !when && key === 'you' && state.phase === 'epilogue' ? epiBeat() : null;
+    return beat && beat.wear || M.face(key, when || chapter());
+  }
   // Gambar yang gagal dimuat disembunyikan; cerita tetap terbaca.
   function img(url, cls, lazy) {
     return '<img src="' + esc(url) + '" alt=""' + (cls ? ' class="' + cls + '"' : '') + (lazy ? ' loading="lazy"' : '') + ' decoding="async" draggable="false" onerror="this.style.visibility=\'hidden\'">';
@@ -498,7 +501,7 @@
     var epilogue = state.phase === 'epilogue';
     document.body.dataset.phase = state.phase || '';
     if (els.hudKicker) {
-      els.hudKicker.textContent = epilogue ? 'Epilog' :
+      els.hudKicker.textContent = epilogue ? ['Epilog', (epiBeat() || {}).time].filter(Boolean).join(' · ') :
         whereOf(ch);
     }
     if (els.hudTitle) els.hudTitle.textContent = epilogue ? (endingById[state.pendingEnding] || {}).name || 'Epilog' : ch.title;
@@ -976,7 +979,6 @@
     if (!epilogueBeats().length) { showEnd(); return; }
     state.phase = 'epilogue';
     clearAuto();
-    setScene(endScene(e), 'Epilog');
     els.chapter.hidden = true;
     els.choice.hidden = true;
     els.outcome.hidden = true;
@@ -984,12 +986,23 @@
     clearActors();
     renderEpiBeat();
   }
+  function epiBeat() {
+    var beats = epilogueBeats();
+    return beats[Math.min(state.epi || 0, beats.length - 1)];
+  }
+  // Setiap baris epilog tahu tempat dan waktunya; panggung dikosongkan saat tempatnya berganti.
+  function setEpiScene(beat) {
+    var caption = beat.place || 'Epilog';
+    if (els.sceneCaption && els.sceneCaption.textContent !== caption) { clearActors(); lastSpeaker = null; }
+    setScene(beat.place ? M.scene('', beat.place, beat.time) : endScene(endingById[state.pendingEnding]), caption, beat.time);
+  }
   function renderEpiBeat() {
     var beats = epilogueBeats();
     if (!beats.length) { showEnd(); return; }
     if (state.epi >= beats.length) state.epi = beats.length - 1;
     var beat = beats[state.epi];
     state.phase = 'epilogue';
+    setEpiScene(beat);
     els.continueHint.hidden = false;
     renderSpeaker(beat.who);
     typeText(plain(beat.text));
@@ -1412,7 +1425,6 @@
     setScene(sceneOf(ch), ch.place, ch.time);
     if (state.phase === 'epilogue' && state.pendingEnding) {
       els.chapter.hidden = true; els.choice.hidden = true; els.outcome.hidden = true; els.stage.hidden = false;
-      setScene(endScene(endingById[state.pendingEnding]), 'Epilog');
       renderEpiBeat();
       return;
     }

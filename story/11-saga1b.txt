@@ -613,48 +613,132 @@ ibu: Dari suaramu. Kamu kurusan.
 
 @@ENDING jaksa_stempel | Jaksa Stempel | early
 Kamu menuntut perkara yang kamu ragukan demi menyelesaikan berkas. Bu Mirah dipidana atas cabai miliknya sendiri, dan Darto terus mencurangi pasar.
-epi narrator: Bertahun-tahun kemudian, seorang peserta diklat jaksa membaca putusan itu sebagai contoh bagaimana fungsi penyaringan perkara bisa gagal.
-epi mirah: Saya sudah memaafkan. Tapi Blok C masih memanggil saya maling.
-epi endah: Jaksa yang hanya meneruskan berkas bukan penuntut umum. Ia stempel. Dan stempel bisa dipegang siapa saja.
+@place Pasar Kembang · Blok C
+@time Empat bulan kemudian
+epi narrator: Bu Mirah keluar pada hari Kamis. Kamu tahu tanggalnya karena namamu ada di surat pelaksanaan putusannya. Sabtu pagi kamu pergi ke Pasar Kembang, dengan alasan membeli cabai.
+epi narrator: Lapaknya sudah ditempati orang lain. Ia duduk di emperan, di atas karung, menjual daun pisang.
+epi you: Bu Mirah. Tidak jualan cabai lagi?
+epi mirah: Kalau saya pegang cabai, orang lihat tangan saya, Nak Jaksa. (merapikan ikatan daunnya) Daun pisang tidak ada yang menuduh. Tidak usah ditimbang, lagi.
+epi narrator: Kamu membeli dua ikat. Ia menghitung kembaliannya dua kali, lalu menyuruhmu menghitungnya juga, supaya ada saksinya. Dari tengah blok terdengar timbangan Darto diketuk. Delapan ratus gram, lalu satu kilo.
+@place Kejari Waringin · Ruang Kajari
+@time Sore itu
+epi endah: Pengadilan mengabulkan tuntutanmu. Kejati memberi kita nilai tuntas. Namamu disebut di laporan bulanan. (menyodorkan selembar kertas) Ini hasil tera timbangan Darto. Datang sendiri, dua minggu sesudah putusan.
+epi you: Saya tidak pernah memintanya, Bu.
+epi endah: Tidak ada yang memintanya. Itu yang tertulis di kolom keterangan.
+epi narrator: Ia tidak memarahimu. Ia hanya memandang kertas itu terlalu lama, dengan muka yang kamu kira kecewa kepadamu. Bertahun-tahun kemudian baru terpikir olehmu bahwa muka itu tidak sedang melihatmu.
+epi narrator: Berkasmu sejak itu selalu selesai tepat waktu. Di Badan Diklat, putusan Bu Mirah dipakai sebagai contoh soal, dengan nama penuntut umumnya ditutup tinta hitam. Setiap angkatan selalu ada satu peserta yang mengangkat tangan dan bertanya siapa.
 
 @@ENDING amplop_pertama | Amplop Pertama | early
 Kamu menerima amplop dari pengacara Darto. Rekaman CCTV pos satpam sampai ke Bidang Pengawasan tiga bulan kemudian.
-epi narrator: Pemeriksaan berlangsung singkat. Kariermu sebagai jaksa berakhir sebelum kamu sempat memegang perkara kedua yang berarti.
-epi dimas: Satu amplop. Cuma satu. Itu yang selalu mereka bilang.
-epi endah: Saya menulis namamu di agenda pada hari pertama. Sekarang saya harus mencoretnya.
+@place Kejari Waringin · Ruang Pemeriksaan
+@time Tiga bulan kemudian
+@wear you-sipil
+epi narrator: Pemeriksanya memutar rekaman itu tanpa suara. Sebelas detik. Satpam yang baru masuk jaga, laci pos yang ditarik, dan kamu, yang menoleh ke kanan dan ke kiri dulu.
+epi you: Perkaranya sudah selesai waktu itu. Tidak ada yang saya jual.
+epi narrator: "Kami tidak menanyakan harganya," kata pemeriksa itu. "Kami menanyakan kenapa Saudara menoleh."
+@place Kejari Waringin · Ruang Jaksa
+@time Hari terakhir
+epi dimas: (memegangkan kardus, tidak tahu harus memandang ke mana) Kamu bisa bilang kepada saya. Ibumu sakit? Kamu punya utang?
+epi you: Tidak ada apa-apa, Dim.
+epi dimas: Itu yang tidak bisa saya jelaskan ke orang-orang.
+epi narrator: Isi mejamu muat di satu kardus: dua pulpen, KUHAP yang baru separuh kamu garis bawahi, dan sampul map dengan kalimat Ibu tentang dua belas kilo.
+epi endah: Saya menulis namamu di agenda ini pada hari pertama. (membalik ke halaman itu, mengambil pulpen, lalu menutupnya lagi) Besok saja. Hari ini saya belum sanggup mencoretnya.
+@place Rumah Ibu · Rengasgede
+@time Minggu, pukul delapan malam
+epi narrator: Kamu tidak menelepon malam itu, karena kamu sudah duduk di sebelah teleponnya. Ibu menggantung seragam cokelatmu di balik pintu, di dalam sarung bantal, supaya tidak kusut.
+epi ibu: Bukan untuk dipakai. Supaya Ibu ingat jahitannya di mana.
 
 @@ENDING umpan_terakhir | Umpan Terakhir | early
 Kamu membiarkan Bagas dibawa pamannya demi mengungkap jaringan. Bagas selamat, tetapi tidak akan pernah sama lagi.
-epi pk: Anak itu sekarang takut pada siapa pun yang berseragam. Kemarin ia juga takut pada saya.
-epi laras: Saya menelepon polisi untuk menyelamatkan adik saya. Kalian menjadikannya umpan.
-epi narrator: Pemeriksaan etik menyimpulkan kamu mengabaikan kewajiban melindungi anak. Kamu tidak lagi menangani perkara pidana.
+@place RSUD Waringin · Lorong
+@time Malam itu · 23.40
+epi narrator: Laras datang dengan sandal yang berbeda sebelah. Ia tidak berteriak. Ia berdiri di depanmu dan mengatur napas, karena kalimatnya sudah ia susun sepanjang jalan dan tidak boleh salah satu kata pun.
+epi laras: Saya yang menelepon Bapak. Saya bilang, tolong adik saya. Bapak bilang, serahkan kepada kami.
+epi you: Kami membuntuti motornya. Saya kira…
+epi laras: Dia melihat Bapak, kan? Sebelum naik. Dia cerita di ambulans. Dia melihat Bapak, dan Bapak tidak bergerak.
+epi narrator: Di balik kaca, Bagas berbaring menghadap dinding. Setiap kali ada sepatu lewat, bahunya naik.
+epi pk: Tadi dia meminta saya melepas jaket dinas. Katanya semua yang ada lambangnya tolong ditaruh di luar. (jaket itu terlipat di lengannya) Sebelas tahun saya mendampingi anak. Baru kali ini saya yang disuruh keluar.
+epi yoga: Gudang pamannya kosong. Sudah kosong dari sore. Kita tidak dapat apa-apa, Pak.
+@place Kejari Waringin · Ruang Kajari
+@time Dua bulan kemudian
+epi endah: Keputusan etiknya sudah turun. Kamu tidak dipecat. Kamu hanya tidak boleh lagi memegang perkara orang. (diam sebentar) Kalau kamu bertanya kepada saya, itu lebih berat.
+epi narrator: Bagas pindah sekolah sebelum ujian. Surat dari sekolahnya yang lama masih datang ke mejamu, karena di kolom "orang dewasa yang bisa dihubungi" dulu ia menulis namamu.
 
 @@ENDING jalan_lintas | Jalan Lintas | early
 Kamu mengejar Kobra sendirian ke jalan tanah di kilometer 37. Kamu ditemukan petani sawit keesokan paginya.
-epi narrator: Kamu selamat setelah tiga bulan di rumah sakit, tetapi kaki kananmu tidak pernah pulih sepenuhnya. Kobra baru tertangkap setahun kemudian.
-epi dimas: Saya menunggu di Polres dengan surat perintah empat puluh menit kemudian. Empat puluh menit. Itu saja yang kamu perlu tunggu.
-epi endah: Keberanian itu modal. Tapi lembaga ada justru agar kita tidak harus berani sendirian.
+@place RSUD Waringin · Ruang Rawat Inap
+@time Tiga minggu kemudian
+epi narrator: Yang menemukanmu petani sawit, pukul lima pagi. Ia mengira kamu karung pupuk yang jatuh dari truk. Ia menceritakannya sambil meminta maaf.
+epi dimas: Surat perintahnya terbit pukul dua belas lewat dua puluh. Empat puluh menit sesudah kamu belok. Saya di Polres, memegang kertasnya, sama delapan orang bersenjata yang mencari kunci mobil.
+epi you: Kobra?
+epi dimas: Hilang. (menunjuk gipsmu dengan dagu) Dia meninggalkan kamu sebagai kuitansi.
+epi narrator: Pintu didorong dengan siku. Ibu masuk membawa termos dan bantal dari rumah. Ia tidak berkata apa-apa. Ia melihat kakimu, lama, dari pangkal sampai ke ujung, seperti melihat kain yang salah potong.
+epi ibu: Yang kanan nanti pendek sedikit. Ibu sudah tanya dokternya. Semua celanamu Ibu bongkar, ya.
+@place Kejari Waringin · Ruang Kajari
+@time Delapan bulan kemudian
+epi narrator: Kobra tertangkap di provinsi lain, karena menunggak kontrakan. Kamu membaca beritanya di meja administrasi, dengan tongkat bersandar di laci.
+epi endah: Malam itu saya menelepon ibumu. Pukul tiga pagi. Beliau mengangkat pada dering pertama dan bertanya, "Anak saya sudah makan?" (merapikan letak agendanya) Saya tidak punya jawabannya, {nama}. Jangan pernah lagi menyuruh saya menelepon begitu.
 
 @@ENDING jaksa_titipan | Jaksa Titipan | early
 Kamu menerima amplop Wibisono. Namamu naik di daftar promosi, dan kini kamu milik orang yang membayarnya.
-epi narrator: Kamu dipindahkan ke kota besar. Setiap kali perkara tertentu sampai ke mejamu, ponselmu berdering lebih dulu.
-epi wibisono: Saya sudah bilang, kita bisa saling membantu. Anda membantu dengan cara tidak membaca terlalu teliti.
-epi merpati: "Satu lagi yang memilih stempel. Aku akan mencari jaksa lain."
+@place Kejaksaan Agung · Ruang Tata Usaha
+@time Satu tahun kemudian
+epi narrator: Mejamu sekarang menghadap jendela, dan jendelanya menghadap ibu kota. Kamu mendapatkannya dalam empat bulan. Orang lain di ruangan itu menunggu sembilan tahun. Mereka sangat sopan kepadamu.
+epi narrator: Setiap kali berkas tertentu masuk, ponselmu berdering lebih dulu. Lama-lama kamu hafal urutannya: telepon, lalu berkas, lalu parsel.
+epi wibisono: (telepon) Yang map hijau, Nak. Tidak usah ditolak. Cukup dibaca pelan-pelan. Sampai tahun depan, misalnya.
+epi you: Ini perkara apa sebenarnya, Pak?
+epi wibisono: Lho. Dulu di Hotel Nusa Anda juga tidak bertanya. Saya kira itu kelebihan Anda.
+@place Rumah Ibu · Rengasgede
+@time Lebaran
+epi ibu: Mobilnya baru?
+epi you: Pinjaman kantor, Bu.
+epi narrator: Ibu memegang lengan jasmu, membalik kelimnya, dan membaca mereknya. Lalu ia melepaskannya pelan-pelan dan pergi ke dapur. Malam itu, waktu kamu tidur, tidak ada yang membetulkan apa pun di jas itu.
+@place Kejaksaan Agung · Ruang Tata Usaha
+@time Senin berikutnya
+epi merpati: "Aku mengirimkan surat kepadamu karena kupikir kamu membaca. Ternyata kamu bisa dibeli dengan kamar yang ada jendelanya. Simpan saja surat ini. Tidak akan ada yang kedua."
 
 @@ENDING s1_akar_terbaca | Akar yang Terbaca | saga:s1 | I>=72 ?b_akta_berkah #3:darto_diproses,bagas_pulih,aset_diblokir,seno_dipenjara,kobra_tertangkap,harun_dilepas,tkp_aman
 Kamu tidak hanya menyelesaikan perkara-perkara kecil Waringin. Kamu membaca akarnya: notaris yang menjual cara mencuri, dan pengirim surat yang tahu terlalu banyak.
-epi narrator: Kamu memilih tinggal di Waringin. Kejari Waringin menjadi kantor kecil dengan tingkat kepercayaan publik tertinggi di provinsi.
-epi endah: Dari Kejati, saya membaca laporan tahunanmu. Saya menggarisbawahi namamu dua kali.
-epi merpati: "Kamu membaca. Itu sudah lebih dari kebanyakan. Mungkin suatu hari kamu akan mencari tahu siapa aku."
+@place Kejari Waringin · Ruang Jaksa
+@time Dua tahun kemudian
+epi narrator: SK pindah itu kamu kembalikan dengan satu halaman alasan. Orang Kejati mengira kamu sedang menawar. Tidak ada yang percaya kamu hanya ingin tinggal.
+epi yoga: Ada laporan pagi ini. Hilang timbangan. Bukan dicongkel, Pak. Hilang. (menahan senyum) Pedagangnya mengejar sendiri, terus malingnya dibawa ke sini, sudah disuguhi pisang goreng.
+epi laras: (di ambang pintu, membawa map) Pak, bab empat saya ditolak lagi. Kata dosennya, tidak mungkin ada jaksa yang mengembalikan berkas tujuh kali.
+epi you: Bawa berkasnya. Yang ketujuh paling tipis.
+epi narrator: Di dinding ruanganmu ada peta yang dulu hanya coretan. Darto, Kobra, arisan, stempel desa. Di tengahnya satu nama yang membuatkan akta untuk semuanya. Kamu tidak lagi menyebutnya kebetulan.
+epi bagas [?bagas_pulih]: Komputer kantornya sudah saya pasangi kata sandi baru. Yang lama "waringin123", Pak. Saya sampai tidak tega menulisnya di laporan.
+epi endah: (surat, dari Kejati) Laporan tahunanmu saya baca. Tidak ada satu pun perkara yang masuk koran, dan saya menggarisbawahi namamu dua kali. Salam untuk ibumu.
+epi narrator: Di dalam amplop yang sama, terselip amplop yang lebih kecil. Lilinnya biru tua. Endah tidak mungkin memasukkannya, dan kamu yakin segelnya tadi utuh.
+epi merpati: "Jadi kamu memilih tinggal di akar. Baik. Akar yang dijaga orang jujur membuat pohonnya gelisah. Suatu hari seseorang akan datang menanyakan petamu. Jangan kasih yang asli."
 
 @@ENDING s1_jaksa_kampung | Jaksa Kampung | saga:s1 | I>=58
 Kamu menjadi jaksa yang dikenal pedagang pasar, guru, dan kepala desa. Benang yang menghubungkan perkara-perkaramu tetap tersimpan di laci.
-epi narrator: Kamu tetap di Waringin bertahun-tahun. Perkara datang dan pergi, dan sebagian besar selesai dengan adil.
-epi mirah: Jaksa kami tidak pernah masuk televisi. Tapi timbangan di pasar ini jujur sejak dia datang.
-epi narrator: Kadang, di malam yang sepi, kamu membuka agenda Endah dan membaca kata yang digarisbawahi itu: "Kanopi?"
+@place Pasar Kembang · Blok C
+@time Tujuh tahun kemudian
+epi narrator: Kamu hafal harga cabai tanpa bertanya. Kamu hafal juga siapa yang menunggak, siapa yang baru punya cucu, dan siapa yang tidak mau duduk bersebelahan sejak perkara batas tanah tahun lalu.
+epi mirah [?perkara_mirah_dihentikan]: Jaksa kami tidak pernah masuk televisi. (menimbang, lalu melebihkan segenggam) Timbangannya jujur sejak dia datang. Yang ini bukan suap, ini karena kamu kurus.
+epi udin [?mirah_divonis]: Ada anak baru tanya, Pak, kenapa jaksa sini kalau belanja selalu berhenti sebentar di emperan ujung itu. Saya bilang, jangan ditanya. Dulu ada yang duduk di situ.
+epi dimas: (telepon, dari kota lain) Kamu ditawari pindah lagi, ya? Yang keberapa ini?
+epi you: Yang ketiga. Yang keempat mereka lupa.
+@place Kejari Waringin · Ruang Jaksa
+@time Malam itu
+epi narrator: Kajari sudah ganti lima kali. Hanya kamu dan lemari besi yang masih sama. Di laci paling bawah, agenda kecil Endah. Kamu membukanya setahun sekali, selalu di halaman yang sama.
+epi narrator: Satu kata, digarisbawahi dua kali, dengan tanda tanya: "Kanopi?" Tahun ini kamu menulis di bawahnya, dengan pensil, tujuh nama perkara lama yang semuanya sudah inkrah. Kamu mengambil penggaris, menarik satu garis dari nama pertama ke nama kelima, lalu berhenti.
+epi narrator: Garis itu pas. Kamu melihatnya sampai lampu lorong dimatikan orang. Lalu agendanya kamu kembalikan ke laci, karena besok pukul delapan ada sidang pencurian sepeda.
 
 @@ENDING s1_benang_terputus | Benang yang Terputus | saga:s1
 Kamu menyelesaikan masa tugasmu di Waringin, tetapi banyak keputusan meninggalkan luka. Benang-benang perkara terputus di tanganmu.
-epi narrator: Kamu dimutasi ke bagian administrasi. Bukan hukuman, kata mereka. Penyegaran.
-epi dimas: Kita pernah duduk di barisan depan dan belakang diklat. Sekarang saya tidak tahu kamu duduk di mana.
-epi endah: Belajar dari berkas yang salah juga belajar. Asal kamu belajar.
+@place Kejari Waringin · Ruang Arsip
+@time Satu tahun kemudian
+epi narrator: SK-nya menyebut "penyegaran". Ruanganmu yang baru ada di belakang tangga, dan semua yang masuk ke sana sudah selesai atau sudah tidak dicari.
+epi narrator: Tugasmu memberi nomor pada berkas mati. Di minggu kedua kamu menemukan berkasmu sendiri. Kamu memberinya nomor, seperti yang lain.
+epi dimas: (di pintu, tidak masuk) Saya dilantik jadi Kasubsi hari Senin. Di Kejari sebelah.
+epi you: Selamat, Dim.
+epi dimas: Waktu diklat, kamu yang selalu selesai duluan. Saya menyalin catatanmu. (memandang rak di belakangmu) Saya masih menyimpannya. Tulisannya rapi sekali, waktu itu.
+@place Kejari Waringin · Ruang Arsip
+@time Hari supervisi dari Kejati
+epi narrator: Endah meninggalkan rombongannya di aula dan menuruni tangga sendirian. Ia memegang punggung map-map itu satu per satu, seperti mengabsen.
+epi endah: Orang mengira saya kecewa kepadamu. Saya kecewa kepada saya. Saya melihat benangnya longgar satu per satu dan setiap kali saya berpikir, nanti dia tahu sendiri.
+epi you: Saya masih bisa belajar, Bu.
+epi endah: Bisa. Yang sulit, orang-orang di berkas itu tidak bisa menunggu kamu selesai belajar. (sudah di anak tangga ketiga, lalu berhenti) Yang di rak ini, bacalah. Jangan cuma dinomori.
+epi narrator: Malamnya kamu membuka map pertama dari rak paling bawah. Sampai pagi kamu baru menyelesaikan satu.
