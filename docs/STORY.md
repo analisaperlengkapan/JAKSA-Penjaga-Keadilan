@@ -278,6 +278,8 @@ Ibu **tetap hidup** sampai akhir di semua jalur.
   (Saga VI); keselamatan Kirana (Saga V) dan ponsel Sumarni (Saga VII)
   menentukan apakah Endah berbalik. Epilog akhir final memanggil kembali nasib
   tokoh-tokoh dari Saga I sampai VII.
+- **Gema pilihan**: hampir setiap flag, termasuk yang tidak mengubah jalur,
+  disinggung lagi sekurangnya sekali di bab sesudahnya lewat beat bersyarat.
 
 Contoh cabang yang bergabung kembali dan bercabang lagi:
 

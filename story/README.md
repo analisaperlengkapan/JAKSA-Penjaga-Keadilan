@@ -250,9 +250,25 @@ Opsi yang terkunci hanya karena kurang bukti tetap ditampilkan sebagai petunjuk.
 ```text
 @@ENDING s5_mahkota_hukum | Mahkota di Bawah Hukum | saga:s5 | I>=80 ?mk_bukti_kuat #3:a,b,c,d
 Deskripsi ending (boleh beberapa baris).
+@place Gedung Bundar · Lobi
+@time Dua tahun kemudian
 epi narrator: Beat epilog.
 epi citra [?citra_dilindungi]: Beat epilog bersyarat.
+@place Rumah Ibu · Rengasgede
+@time Minggu malam
+@wear you-sipil
+epi ibu: Beat berikutnya, di tempat lain.
 ```
+
+Setiap akhir ditulis sebagai adegan, bukan ringkasan. `@place` dan `@time` ditulis
+berpasangan sebelum beat pertama, dan boleh diganti di tengah epilog; semua beat
+sesudahnya memakai tempat dan waktu itu. `@wear` mengganti pakaian tokoh utama
+sejak baris itu (`@wear -` mengembalikan yang biasa). Ketiganya juga berlaku di
+`@@CALLBACKS`. Latar dicari dari `@place` dengan cara yang sama seperti bab, dan
+`check-media.mjs` menolak tempat yang tidak punya gambar.
+
+Akhir cepat tidak boleh membocorkan kejadian, jabatan, atau pelaku yang baru
+terungkap di bab sesudahnya.
 
 Jenis ending:
 
@@ -264,6 +280,13 @@ Jenis ending:
 Mesin memilih ending **pertama** di pool yang syaratnya cocok, jadi urutkan
 dari yang paling khusus ke yang paling umum. Ending terakhir di setiap pool
 wajib tanpa syarat. Saat ending dimulai, mesin memberi flag `end_<id>`.
+
+## Gema pilihan
+
+Flag yang diberikan sebuah opsi sebaiknya muncul lagi setidaknya sekali di bab
+berikutnya: satu atau dua beat bersyarat (`narrator [?flag]: ...`) yang menunjukkan
+akibatnya lewat kejadian kecil. Letakkan di tempat yang tidak memutus tanya jawab,
+dan pastikan beat sesudahnya tetap nyambung bila gema itu tidak tampil.
 
 ## Pemeriksaan otomatis
 

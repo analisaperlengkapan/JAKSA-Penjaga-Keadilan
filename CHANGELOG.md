@@ -2,6 +2,35 @@
 
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/).
 
+## [12.8.0] - 2026-12-27
+
+Semua akhir cerita ditulis ulang, dan pilihan lama kini kembali menemuimu.
+Catatan ini bebas bocoran.
+
+### Cerita
+
+- **Ke-73 akhir menjadi adegan.** Dulu sebagian besar akhir berupa ringkasan;
+  kini setiap akhir punya tempat, waktu, dan percakapannya sendiri, termasuk
+  akhir cepat.
+- **Pilihan lama kembali.** Lebih dari 150 pilihan yang dulu tidak pernah
+  disinggung lagi kini muncul di bab berikutnya: lewat surat, telepon, sindiran
+  lawan, atau benda yang tertinggal di meja.
+- Rangkaian adegan penutup akhir final ditulis ulang dan berpindah tempat
+  mengikuti tokohnya.
+- Umur, jarak waktu, dan urutan kejadian beberapa tokoh dirapikan; frasa yang
+  terlalu sering berulang diganti.
+
+### Tampilan
+
+- Latar, keterangan waktu, dan pakaian tokoh utama berganti di dalam epilog.
+
+### Teknis
+
+- Format naskah mengenal `@place`, `@time`, dan `@wear` di dalam akhir cerita
+  dan `@@CALLBACKS`; compiler dan pemeriksa gambar mengikutinya.
+- Simpanan 12.7.0 tetap terpakai dan dilanjutkan dari awal bab yang sama.
+- Versi menjadi **12.8.0** (`versionCode 63`).
+
 ## [12.7.0] - 2026-12-27
 
 Naskah ditulis ulang adegan demi adegan di ketiga puluh dua akta, dari sekitar

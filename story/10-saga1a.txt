@@ -91,7 +91,7 @@ ibu: Negara bisa menunggu satu kancing.
 narrator: Dari ujung lorong, Pak Saptono berjalan mendekat. Ia tidak membawa apa-apa di tangannya, dan justru itu yang membuatmu gugup.
 ? Tiga minggu kemudian, pagi hari pelantikan. Sebelum upacara, Pak Saptono menanyakan map biru itu. Apa jawabanmu?
 * [10 i+2 l+1 ?sumpah_bersih +sumpah_lapor +sumpah_w] Serahkan catatan tertulis tentang selisih dua ponsel, disertai halaman register dan berita acara yang tidak kamu tandatangani.
-> Pak Saptono membaca catatanmu dua kali, lalu memasukkannya ke amplop untuk Kepala Kejari dan bidang pengawasan. Seminggu setelah pelantikan, kabar menyusul: dua ponsel itu ditemukan di konter servis milik keponakan Kosim. Satu masih menyimpan kontak bernama "W. Notaris". Di aula, kamu mengucapkan sumpah jaksa dengan suara yang tidak gemetar.
+> Pak Saptono membaca catatanmu dengan jari menyusuri tiap baris, lalu memasukkannya ke amplop untuk Kepala Kejari dan bidang pengawasan. Seminggu setelah pelantikan, kabar menyusul: dua ponsel itu ditemukan di konter servis milik keponakan Kosim. Satu masih menyimpan kontak bernama "W. Notaris". Di aula, kamu mengucapkan sumpah jaksa dengan suara yang tidak gemetar.
 ! Dugaan penyimpangan barang bukti dilaporkan secara tertulis kepada pimpinan dan pengawasan internal, bukan diselesaikan sendiri. Sumpah jaksa (UU Kejaksaan Pasal 10) mengikat jaksa untuk menegakkan hukum, kebenaran, dan keadilan, dan untuk tidak menerima janji atau pemberian agar berbuat atau tidak berbuat sesuatu dalam jabatannya.
 * [6 i+1 ?sumpah_tanya +sumpah_lapor] Ceritakan secara lisan bahwa map itu menghilang dari meja begitu kamu menyebut nama jaksa pembimbing.
 > Pak Saptono meminta register barang bukti hari itu juga. Selisihnya muncul dalam sejam: dua ponsel. Kosim bilang ia salah hitung; bidang pengawasan tidak sependapat. Di aula, kamu mengucapkan sumpah jaksa sambil memikirkan berapa banyak map yang menghilang sebelum ada yang bertanya.
@@ -169,7 +169,7 @@ dimas: Ibu saya pedagang. Bukunya penuh noda kopi dan hitungan yang dicoret. Buk
 you: Kalau barangnya milik sendiri, unsur mengambil barang milik orang lain tidak terpenuhi. Perkara ini berdiri di atas satu pertanyaan.
 ? Bagaimana kamu menilai berkas ini?
 * [10 i+2 +p19_petunjuk +b_buku_rapi] Kembalikan dengan petunjuk: periksa pedagang lain, keaslian buku Darto, timbangannya, dan tanggal setiap transaksi yang ia sebut.
-> Petunjukmu tiga halaman. Yoga membacanya dua kali sambil berdiri. "Akhirnya ada jaksa yang tanya soal timbangan."
+> Petunjukmu tiga halaman. Yoga membacanya sambil berdiri, sampai lupa duduk. "Akhirnya ada jaksa yang tanya soal timbangan."
 ! Bila berkas belum lengkap, penuntut umum mengembalikannya kepada penyidik dengan petunjuk yang jelas. Petunjuk yang spesifik mempercepat penyidikan dan melindungi orang dari dakwaan yang tidak berdasar.
 < you: Buku ini ditulis sekali duduk, Pak Yoga. Saya perlu tahu kapan duduknya.
 * [3 l+1 +berkas_terburu ->1152] Nyatakan lengkap. Ada pelapor, ada barang bukti, dan Bu Mirah sendiri mengaku mengambil cabai itu di depan penyidik.
@@ -322,7 +322,7 @@ hakim: Penuntut umum, sebelum sampai ke tuntutan, majelis ingin bertanya sekali 
 narrator: Bu Mirah tidak memandang hakim. Ia memandangmu. Tujuh belas tahun lalu, di ruang sidang lain, Bapak menunggu seseorang di mejamu mengangkat kepala.
 ? Apa yang kamu ajukan dalam tuntutan?
 * [10 i+3 ?b_tanggal_banjir +perkara_mirah_dihentikan +darto_diproses ->1105] Ajukan tuntutan bebas, dan laporkan dugaan keterangan palsu Darto.
-> Ruang sidang hening. Lalu Bu Mirah tertawa kecil di tengah tangisnya, seperti orang yang lupa caranya lega. Majelis membebaskannya seminggu kemudian.
+> Ruang sidang hening. Lalu Bu Mirah tertawa kecil di tengah tangisnya, seperti lupa bagaimana caranya lega. Majelis membebaskannya seminggu kemudian.
 ! Penuntut umum dapat menyatakan dakwaannya tidak terbukti. Keterangan palsu di bawah sumpah dapat diproses sebagai tindak pidana tersendiri.
 < you: Tidak, Yang Mulia. Penuntut umum tidak lagi yakin, dan penuntut umum berutang kejujuran itu kepada terdakwa lebih dulu daripada kepada berkasnya sendiri.
 * [3 ?b_tanggal_banjir +mirah_dihukum_ringan ->1105] Tetap menuntut karena barangnya memang diambil, tetapi minta pidana pengawasan sebab kerugiannya kecil.
@@ -705,7 +705,7 @@ narrator: Matanya berhenti di wajahmu sedetik lebih lama daripada yang diperluka
 < you: Saya tidak pandai menulis surat, Dim. Kalau bicara di depan kelas, mungkin bisa.
 < dimas: Kamu gemetar waktu bicara di depan tiga hakim. Ini empat puluh anak kelas sebelas. Jauh lebih kejam.
 * [8 i+1 ?bagas_lpka +bagas_dikunjungi] Kunjungi Bagas di LPKA, minta maaf atas caramu menangani perkaranya, dan pastikan haknya atas pendidikan terpenuhi.
-> Bagas menolak menemuimu dua kali. Kali ketiga, ia duduk di depanmu tanpa bicara selama dua puluh menit. Itu sebuah awal.
+> Bagas menolak menemuimu, dan menolak lagi bulan berikutnya. Kali ketiga, ia duduk di depanmu tanpa bicara selama dua puluh menit. Itu sebuah awal.
 ! Anak di LPKA tetap berhak atas pendidikan dan pembinaan. Mengakui kesalahan penanganan adalah bagian dari tanggung jawab profesional.
 < you: Saya mau ke LPKA hari Sabtu.
 < endah: Jangan datang untuk dimaafkan. Datanglah untuk melihat keadaannya. Itu dua kunjungan yang berbeda.

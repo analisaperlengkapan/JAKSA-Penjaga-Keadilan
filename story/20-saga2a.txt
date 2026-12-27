@@ -117,7 +117,7 @@ andi: Itu yang tidak ada yang tahu, Pak. Mungkin Bapak.
 @bg village
 @focus Membedakan pelaku utama dan orang yang terjerat; peran saksi pelaku.
 @note Daeng Rusli menandatangani surat pengantar koperasi untuk kapal-kapal fiktif. Ia berutang besar kepada Haji Darsa.
-narrator: Kantor koperasi hanyalah satu ruangan dengan jala tergantung di dinding dan papan tulis berisi harga ikan yang sudah lama tidak dihapus. Daeng Rusli duduk menghadap pintu, seperti orang yang sudah lama menunggu ditangkap dan mulai lelah menunggu.
+narrator: Kantor koperasi hanyalah satu ruangan dengan jala tergantung di dinding dan papan tulis berisi harga ikan yang sudah lama tidak dihapus. Daeng Rusli duduk menghadap pintu. Ia sudah lama menunggu ditangkap, dan mulai lelah menunggu.
 rusli: Saya yang tanda tangan, Pak. Semua surat koperasi. Saya tahu kapal-kapal itu tidak ada.
 rusli: Tiga tahun lalu anak saya masuk kuliah kedokteran. Haji Darsa pinjamkan uang. Tiga ratus empat puluh juta. Setiap bulan saya tanda tangan surat, utang saya "dipotong" sepuluh juta.
 iyah: Daeng ini yang dulu memperjuangkan koperasi. Sekarang dia yang membuat suami saya tidak bisa melaut.
@@ -188,7 +188,7 @@ narrator: "Habis dari Teluk Batu, Pak?" katanya. "Lumpur di sana hitamnya lain. 
 narrator: Halaman Kejari penuh orang berpeci dan bersarung. Spanduk baru: "HAJI DARSA DERMAWAN, BUKAN PENJAHAT". Pengeras suara memutar selawat bercampur orasi.
 darsa: Pak Kasi, saya bangun dua masjid di kota ini. Saya pinjamkan uang ke orang yang tidak dilayani bank. Sekarang saya diperlakukan seperti bandar narkoba?
 darsa: Saya dengar musala kantor Kejari bocor. Biar saya yang perbaiki. Lillahi ta'ala. Tidak ada hubungannya dengan perkara.
-rusdi: Pak Kasi, massa makin banyak. Bupati menelepon saya dua kali. Mungkin penahanan Haji Darsa bisa kita tangguhkan dulu sampai suasana tenang?
+rusdi: Pak Kasi, massa makin banyak. Bupati sudah menelepon saya, tadi dan barusan. Mungkin penahanan Haji Darsa bisa kita tangguhkan dulu sampai suasana tenang?
 reza: Saya bisa bicara dengan tokoh-tokohnya, Pak. Saya kenal mereka semua. Serahkan ke saya.
 narrator [?peta_perkara]: Di buku pencatatan pemberianmu, baris kesembilan berbunyi: "Durian, satu buah, dari Kasi Intel." Reza pernah melihatnya dan tertawa sampai batuk. Sejak itu ia tidak pernah membawa durian lagi.
 you: Utang yang Bapak pinjamkan itu, Pak Haji, ada yang pernah lunas?
@@ -424,7 +424,7 @@ narrator: Di tempat parkir rumah sakit, Reza merokok sendirian dengan ponsel di 
 @note Laptop Fajar memiliki folder terenkripsi. Isinya data lingkungan asli, surel internal, dan dokumen struktur kepemilikan perusahaan.
 narrator: Laboratorium yang sama, tempat suara "Om J" pernah diputar. Dengung kipas server yang sama. Yang berubah hanya pangkatmu, dan beratnya perkara yang kamu bawa.
 narrator [?laptop_sah]: Kantong bukti laptop itu tergantung di dinding, sudah digunting rapi di tepi segelnya. Tanda tangan Wulan di labelnya masih kelihatan bergetar.
-narrator [!laptop_sah]: Di lembar penerimaannya, teknisi menulis satu catatan dengan tinta merah: "Dibuka sebelum diterima. Tanggal akses berubah." Tidak ada yang membicarakannya denganmu. Mereka hanya meletakkannya paling atas.
+narrator [!laptop_sah]: Di lembar penerimaannya, teknisi menulis satu catatan dengan tinta merah: "Dibuka sebelum diterima. Tanggal akses berubah." Mereka tidak membicarakannya denganmu. Mereka hanya meletakkannya paling atas.
 narrator [?bagas_pulih]: Seorang pemuda berkemeja laboratorium menoleh dan berdiri terlalu cepat. Bagas. Lebih tinggi, lebih tenang, dengan kartu magang di dadanya.
 bagas [?bagas_pulih]: Pak Jaksa! Saya magang di sini, semester lima. Saya... saya yang memecahkan enkripsi folder ini tadi malam. Kata sandinya "anaksungai" dengan tanggal lahir istrinya.
 narrator [!bagas_pulih]: Seorang teknisi muda menunjukkan folder yang sudah terbuka. Kata sandinya "anaksungai" dengan tanggal lahir istri Fajar.

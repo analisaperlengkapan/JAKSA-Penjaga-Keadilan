@@ -208,7 +208,7 @@ you: Puluhan kantor. Berapa yang menindaklanjuti?
 narrator: Petugas itu menggulir layarnya ke bawah. "Kalau yang kartu balasannya kembali... sebelas, Pak. Sama punya Bapak, dua belas."
 ? Apa yang kamu lakukan dengan temuan ini?
 * [10 i+2 +b_merpati_jejak +merpati_dicatat] Catat sebagai informasi intelijen, dan rahasiakan identitas pelapornya.
-> Endah membaca laporanmu dua kali, lalu berdiri di depan jendela cukup lama. "Simpan ini. Jangan dibicarakan di grup mana pun."
+> Endah membaca laporanmu tanpa berkata apa-apa, lalu berdiri di depan jendela cukup lama. "Simpan ini. Jangan dibicarakan di grup mana pun."
 ! Pelapor tindak pidana korupsi berhak atas perlindungan identitas. Informasi yang belum jelas relevansinya disimpan dan dilaporkan melalui jalur yang tepat.
 < you: Masukkan ke laporan intelijen. Nama yayasannya cukup ditulis satu kali, di satu lembar, di satu brankas.
 * [5 +b_merpati_jejak] Telepon yayasan itu dan tanyakan langsung siapa yang mengirim. Cara terbuka lebih jujur daripada menyelidiki diam-diam.
@@ -287,7 +287,7 @@ narrator: Bangku pengunjung tertawa. Salah satu hakim anggota ikut tersenyum. Ru
 ! Untuk kepentingan proses peradilan, penuntut umum dapat memanggil notaris dengan persetujuan Majelis Kehormatan Notaris menurut UU Jabatan Notaris. Rahasia jabatan tidak melindungi keterlibatan dalam kejahatan.
 < you: Saya tidak menanyakan isi aktanya, Saudara Saksi. Saya menanyakan jam berapa Saudara Seno datang, siapa yang membawa rancangannya, dan siapa yang membayar.
 * [3 t+3] Desak Wibisono di depan sidang sampai ia menyebut siapa "Pak W". Rahasia jabatan tidak berlaku untuk perkara korupsi.
-> Hadi keberatan, hakim mengabulkan. Wibisono melipat kacamatanya dengan sabar, seperti orang yang sudah membaca halaman terakhir lebih dulu.
+> Hadi keberatan, hakim mengabulkan. Wibisono melipat kacamatanya dengan sabar, seolah sudah membaca halaman terakhir lebih dulu.
 ! Pemeriksaan saksi harus relevan dan sesuai prosedur. Menekan saksi tanpa dasar justru memberi pembela alasan menyerang proses.
 < hadi: Keberatan, Yang Mulia. Penuntut umum sedang memeras, dan yang diperas sumpah jabatan orang.
 seno: Saya cuma kontraktor kecil, Yang Mulia. Kalau semua kontraktor kecil dipenjara, siapa yang membangun jalan desa?
@@ -412,7 +412,7 @@ narrator: Dua jaksa baru itu datang dengan sepatu yang masih mengilap dan rambut
 ! Kepala Subseksi memimpin penyidikan di tingkat teknis: menyusun rencana penyidikan, membagi tugas, mengendalikan tenggat dan barang bukti, lalu melapor secara berjenjang. Tim yang tahu tugasnya bekerja lebih cepat daripada atasan yang mengerjakan semuanya sendiri.
 < you: Di kolom ini saya tulis apa saja yang belum saya tahu. Tugas kalian mengosongkannya. Kalau kolomnya bertambah panjang, berarti kita bekerja dengan benar.
 * [4 l-1] Kerjakan sendiri bagian yang paling penting. Tujuh hari terlalu singkat untuk menjelaskan perkara ini kepada orang baru.
-> Lima malam berturut-turut kamu tidur tiga jam. Separuh pekerjaan tertunda karena hanya kamu yang tahu letak berkasnya. Dimas menawarkan bantuan dua kali, lalu berhenti menawarkan.
+> Lima malam berturut-turut kamu tidur tiga jam. Separuh pekerjaan tertunda karena hanya kamu yang tahu letak berkasnya. Dimas menawarkan bantuan, lalu berhenti menawarkan.
 ! Pemimpin tim yang memonopoli pekerjaan menciptakan satu titik kegagalan. Bila ia sakit, diancam, atau disuap, seluruh penyidikan berhenti.
 < dimas: Kamu kelihatan seperti barang bukti.
 < you: Saya baik-baik saja.
@@ -506,7 +506,7 @@ narrator: Baru sekarang kamu mengerti mengapa surat merpati itu menulis "periksa
 narrator: Pukul sebelas malam kamu masih di kantor, dikelilingi akta yang semuanya sah. Ponselmu menyala di atas tumpukan yang paling tinggi.
 ? Malam itu, pesan masuk dari nomor tak dikenal: "Pak Jaksa, saya Wibisono. Mari ngopi. Saya rasa kita bisa saling membantu."
 * [10 i+2 +wibisono_dilaporkan +b_rekaman_wibisono ->1504] Jangan balas. Simpan pesannya, dan laporkan kepada pimpinan dan pengawasan.
-> Endah membaca tangkapan layar itu dan tersenyum tipis. Baru pertama kali kamu melihatnya tersenyum karena seseorang. "Ia takut. Bagus."
+> Endah membaca tangkapan layar itu, dan sudut bibirnya bergerak sedikit. Baru pertama kali kamu melihatnya tersenyum karena seseorang. "Ia takut. Bagus."
 ! Komunikasi dari pihak berperkara yang mengarah pada konflik kepentingan harus dihindari dan dilaporkan. Melapor melindungi jaksa dan integritas perkara.
 < narrator: Kamu membacanya tiga kali. Tidak ada satu kata pun yang mengancam. Justru itu yang membuat tengkukmu dingin.
 * [5 i-1 t+5 ->1552] Datang dan dengarkan. Orang yang merasa pintar sering tergelincir justru ketika sedang menawarkan sesuatu.
@@ -638,7 +638,7 @@ epi narrator: Bu Mirah keluar pada hari Kamis. Kamu tahu tanggalnya karena namam
 epi narrator: Lapaknya sudah ditempati orang lain. Ia duduk di emperan, di atas karung, menjual daun pisang.
 epi you: Bu Mirah. Tidak jualan cabai lagi?
 epi mirah: Kalau saya pegang cabai, orang lihat tangan saya, Nak Jaksa. (merapikan ikatan daunnya) Daun pisang tidak ada yang menuduh. Tidak usah ditimbang, lagi.
-epi narrator: Kamu membeli dua ikat. Ia menghitung kembaliannya dua kali, lalu menyuruhmu menghitungnya juga, supaya ada saksinya. Dari tengah blok terdengar timbangan Darto diketuk. Delapan ratus gram, lalu satu kilo.
+epi narrator: Kamu membeli dua ikat. Ia menghitung kembaliannya, lalu menyuruhmu menghitungnya juga, supaya ada saksinya. Dari tengah blok terdengar timbangan Darto diketuk. Delapan ratus gram, lalu satu kilo.
 @place Kejari Waringin · Ruang Kajari
 @time Sore itu
 epi endah: Pengadilan mengabulkan tuntutanmu. Kejati memberi kita nilai tuntas. Namamu disebut di laporan bulanan. (menyodorkan selembar kertas) Ini hasil tera timbangan Darto. Datang sendiri, dua minggu sesudah putusan.

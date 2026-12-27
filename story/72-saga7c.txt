@@ -26,7 +26,7 @@ narrator [?endah_berbalik]: Kamu naik ke podium, lalu mempersilakan seorang pere
 penenun [?endah_berbalik]: Nama saya Endah Larasati. Sepuluh tahun lalu saya dinyatakan meninggal. Saya Penenun, pemegang kursi Asia Tenggara Dewan Kanopi. Saya mengundurkan diri dari komisi persiapan tadi pagi, dan saya melepaskan segala kekebalan saya. Saya di sini untuk bersaksi.
 narrator [?endah_berbalik]: Mikrofon Varga mati, tetapi gerak bibirnya terbaca dari barisan depan. Satu kata. "Elena."
 narrator [!endah_berbalik]: Kamu naik ke podium sendirian, membawa dua puluh menit dan dua puluh tahun berkas. Di kursi ketua, Varga menatapmu seperti guru yang menunggu murid menjawab soal yang mustahil.
-narrator [?endah_pergi]: Di meja komisi persiapan ada satu papan nama yang menghadap kursi kosong. Petugas protokol sudah dua kali bertanya apakah papan itu perlu dibalik. Tidak ada yang mau menjawab.
+narrator [?endah_pergi]: Di meja komisi persiapan ada satu papan nama yang menghadap kursi kosong. Petugas protokol bertanya ke kiri dan ke kanan apakah papan itu perlu dibalik. Semua orang mendadak sibuk membaca.
 ? Bagaimana bukti disampaikan kepada Konvensi?
 * [10 i+3 l+3 ?endah_berbalik +b_kesaksian_pleno +pleno_bukti] Pandu kesaksian Endah dengan bukti: arsip Weaver Trust, data ponsel Sumarni, infus Presiden, dan asal data LUMEN.
 > Dua puluh menit menjadi lima puluh. Tak satu delegasi pun keluar ruangan. Ketika Endah selesai, delegasi negara kecil di barisan belakang berdiri dan bertepuk tangan, lalu satu baris lagi, lalu seluruh ruangan, kecuali kursi ketua.
@@ -94,7 +94,7 @@ you: Sumarni punya satu anak, Doktor. Satu ibu, satu anak. Itu proporsinya.
 varga [?b_kesaksian_pleno]: (meletakkan tujuh lembar fotokopi di meja kaca) Karsono. Namanya sudah disebut pagi tadi. Yang belum diketahui sidang: ia ayah Anda, dan yang menuntutnya orang yang Anda kejar setahun ini.
 varga [!b_kesaksian_pleno]: (meletakkan tujuh lembar fotokopi di meja kaca) Karsono. Yang belum diketahui sidang: siapa penuntut umumnya. Orang yang Anda kejar setahun ini. Kira-kira apa nama yang akan mereka berikan untuk itu? Penegakan hukum, atau dendam keluarga?
 you [?konflik_dilaporkan]: Sudah saya laporkan sendiri lima bulan lalu, Doktor, dengan putusan itu sebagai lampiran. Setiap keputusan tentang dia ditandatangani dua orang. Silakan dibagikan. Fotokopi Anda agak buram; saya punya yang lebih terbaca.
-narrator [?konflik_dilaporkan]: Varga merapikan lembaran itu kembali. Untuk sekejap ia tampak seperti orang yang menekan bel dan tidak mendengar bunyi apa-apa.
+narrator [?konflik_dilaporkan]: Varga merapikan lembaran itu kembali. Untuk sekejap ia tampak seperti tamu yang menekan bel dan tidak mendengar bunyi apa-apa.
 you [?konflik_disimpan]: Itu tidak ada hubungannya dengan perkara ini.
 varga [?konflik_disimpan]: Saya percaya. Tetapi Anda menyimpannya lima bulan. Orang jarang menyimpan sesuatu yang tidak ada hubungannya.
 varga: Saya menawarkan ini: Kanopi menarik diri dari Asia Tenggara. Seluruhnya. Data dikembalikan, aset dilepas. Sebagai gantinya, Indonesia tidak mengejar saya, dan Penenun... kami urus sendiri.
@@ -129,7 +129,7 @@ narrator: Presiden Arifin berdiri di podium dengan pensil di saku jas dan naskah
 narrator [?b_kesaksian_pleno]: Setelah kesaksian Endah, ruangan itu tidak lagi sama. Delegasi-delegasi yang tadi pagi siap menyetujui kini berbisik, mencatat, menelepon ibu kota mereka.
 narrator [?pleno_bukti]: Di baris kelima, delegasi dari negara kepulauan kecil itu sedang menulis satu nama di punggung kartu pengenalnya, huruf demi huruf, sambil bertanya ejaannya kepada penerjemah.
 arifin: Indonesia tidak menolak dunia tanpa korupsi. Indonesia menolak dunia tanpa koreksi. Jaksa Agung kami akan menjelaskan usulan kami.
-narrator [?b_dokumen_niat]: Di meja setiap delegasi ada satu halaman yang sama, dengan nomor bukti K-2. "Jual murah, lalu nilai pembelinya." Beberapa delegasi membacanya dua kali, lalu menoleh ke layar tempat skor negaranya sendiri pernah ditampilkan.
+narrator [?b_dokumen_niat]: Di meja setiap delegasi ada satu halaman yang sama, dengan nomor bukti K-2. "Jual murah, lalu nilai pembelinya." Beberapa delegasi membacanya, membaliknya, membacanya lagi, lalu menoleh ke layar tempat skor negaranya sendiri pernah ditampilkan.
 ?? Boni menaruh selembar kertas di bawah lampu podium. "Ketua sidang hanya memberi tempat untuk tiga perubahan, Pak. Butuh seratus dua puluh suara dari seratus delapan puluh. Tiga yang mana?"
 # Peta suara Konvensi. P: Pasal 9 dihapus. U: putusan bisa diuji pengadilan nasional. M: skor mesin hanya petunjuk. D: dana transisi. S: sekretariat tetap di Saint Corvin
 | Blok | Suara | Setuju hanya bila | Selain itu
@@ -165,7 +165,7 @@ boni: Hitungannya sudah. Sekarang bunyinya, Pak. Satu kalimat, tiga titik koma. 
 ! Negara berhak tidak menjadi pihak dalam perjanjian internasional. Kerja sama antikorupsi tetap dapat dijalankan melalui instrumen yang sudah ada.
 < you: Indonesia tidak ikut. Tetapi telepon kami tetap menyala untuk siapa pun yang mencari uangnya.
 * [2 i-2 +kedaulatan_sendiri] Rekomendasikan Indonesia menarik diri dari seluruh kerja sama antikorupsi internasional. Kedaulatan di atas segalanya.
-> Presiden membaca rekomendasimu lama sekali, lalu menyampaikannya dengan wajah yang tidak bisa kamu baca. Indonesia keluar dari ruang pleno sebelum pemungutan suara, dan dari banyak ruangan lain sesudahnya.
+> Presiden membaca rekomendasimu sampai pensilnya berhenti bergerak, lalu menyampaikannya dengan wajah yang tidak bisa kamu baca. Indonesia keluar dari ruang pleno sebelum pemungutan suara, dan dari banyak ruangan lain sesudahnya.
 ! Kedaulatan tidak berarti menutup diri. Korupsi lintas negara hanya dapat dihadapi dengan kerja sama lintas negara.
 < you: Kita keluar. Dari semuanya.
 < arifin: Dari semuanya, Bapak? (menatap naskah itu) Jembatan yang ditutup dari dua sisi juga aman. Tidak ada yang lewat.
@@ -220,7 +220,7 @@ narrator [?pemuda_bebas]: Advokatnya Fikri Ramadhan. Ia menolak dibayar. Ibu men
 narrator [!pemuda_bebas]: Advokatnya dari pos bantuan hukum, baru setahun disumpah. Kemejanya pas sekali di bahu. Ibu yang menjahitnya, tanpa pernah mengukur.
 narrator: Di meja seberang duduk jaksa dari Kejari Rengasgede. Umurnya paling dua puluh tujuh. Sejak tadi ia tidak berani menatapmu; kamu atasan dari atasan dari atasannya. Di depannya ada selembar kertas dengan satu baris judul, "Pendapat Jaksa", dan di bawah judul itu kosong.
 narrator [?penenun_baru]: Semalam, dengan kunci di lacimu, kamu membuka pesan-pesan ketiga hakim itu. Hanya untuk berjaga-jaga. Sekarang Ibu menggenggam tanganmu, dan kamu harus mengingat-ingat bagaimana wajah orang yang belum tahu.
-narrator [?kunci_diserahkan]: Semalam kamu ingin sekali tahu seperti apa ketiga hakim itu. Kuncinya sudah tidak ada padamu. Jadi kamu menyetrika kemeja, dua kali, dan menunggu pagi.
+narrator [?kunci_diserahkan]: Semalam kamu ingin sekali tahu seperti apa ketiga hakim itu. Kuncinya sudah tidak ada padamu. Jadi kamu menyetrika kemeja yang sudah licin, dan menunggu pagi.
 ? Sidang dibuka sepuluh menit lagi, dan jaksa itu masih menunggu petunjukmu. Apa jawabanmu?
 * [10 i+3 l+2 +pk_bersih] Katakan bahwa petunjuknya tidak ada, serahkan pendapat itu kepadanya, lalu duduk di bangku pengunjung.
 > Ia menulis dua kalimat, mencoret satu kata, dan membubuhkan paraf di sebelah coretannya. Hakim ketua meminta panitera mencatat bahwa Jaksa Agung hadir di ruangan itu sebagai keluarga pemohon, di baris ketiga, tanpa hak bicara.
@@ -245,7 +245,7 @@ narrator [?endah_berbalik]: "Mengapa baru sekarang?" tanya hakim ketua. Endah ti
 narrator [!endah_berbalik]: Buktinya satu halaman kecil dengan bekas lipatan delapan. Ahli menyatakan tulisannya cocok. "Penulisnya di mana?" tanya hakim ketua. Advokat Ibu berdiri, membuka mulut, lalu duduk lagi.
 narrator [!endah_berbalik]: Hakim ketua menjelaskannya sendiri kepada Ibu, pelan-pelan, tanpa bahasa kantor. Kertas ini penting. Tetapi kertas tidak bisa ditanyai. Kalau diputus hari ini, kemungkinan besar ditolak.
 ibu [!endah_berbalik]: Kalau saya tarik dulu, terus orangnya ketemu, boleh saya ke sini lagi?
-narrator [!endah_berbalik]: "Boleh, Bu." Ibu mengangguk, seperti orang yang diberi tahu bahwa kainnya belum datang.
+narrator [!endah_berbalik]: "Boleh, Bu." Ibu mengangguk, seolah baru diberi tahu bahwa kainnya belum datang.
 narrator: Sebelum palu diketuk, hakim ketua bertanya apakah pemohon masih ingin menyampaikan sesuatu. Ibu berdiri. Ia tidak melihat hakimnya. Ia melihat jam dinding.
 ibu: Sidangnya tadi berapa lama, Pak Hakim?
 narrator [?endah_berbalik]: Hakim itu menoleh ke panitera, dan panitera menoleh ke jam. "Dua jam sebelas menit, Bu."
@@ -265,7 +265,7 @@ narrator: Seorang jaksa yang baru lulus diklat sedang mewawancarai pedagang tent
 narrator [?pk_bersih]: Jaksa dari Rengasgede itu pernah mengirimimu kartu pos dari tempat tugasnya yang baru. Isinya dua kalimat. Satu kata dicoret, dengan paraf di sebelahnya.
 ibu: (telepon) Lagi di pasar? Belikan cabai setengah kilo. Lihat timbangannya.
 narrator: Di ponselmu, dua pesan. Dari Ketua DPR: "Ada usulan memberi Jaksa Agung kewenangan khusus tanpa batas waktu untuk membasmi sisa Kanopi. Kami menunggu kesediaan Bapak." Dari Presiden: "Masa jabatan kita hampir selesai. Apa rencana Anda?"
-narrator: Setengah kilo betul setengah kilo. Kamu memeriksanya dua kali, dan penjualnya membiarkanmu, seperti orang yang sudah biasa diperiksa.
+narrator: Setengah kilo betul setengah kilo. Kamu memeriksanya dua kali, dan penjualnya membiarkanmu. Ia sudah biasa diperiksa.
 ? Apa yang kamu wariskan?
 * [10 i+3 l+3 +benih_rakyat +final_tiba FIN:final] Tolak kewenangan khusus itu, selesaikan masa jabatanmu dengan wajar, lalu kembali ke Waringin untuk mengajar.
 > Kamu menghampirinya dan bertanya, "Sudah baca berkasnya sampai habis?" Ia mengangguk ragu. "Bagus. 'Paling-paling' adalah kalimat yang sudah memenjarakan banyak orang yang salah." Ia mencatatnya di agenda kecil, dan kamu tersenyum.

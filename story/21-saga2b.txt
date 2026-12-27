@@ -440,7 +440,7 @@ dimas: Alya sudah bisa jalan, omong-omong. Anak saya. Lima langkah, terus duduk,
 < you: Saya sudah lapor, Dim. Barusan. Suara saya sampai jelek waktu mengeja nama sendiri.
 < dimas: Bagus. Lanjutkan begitu. Jelek tidak apa-apa.
 * [4 t+5] Abaikan. Ancaman adalah bagian dari pekerjaan, dan menanggapinya hanya akan membuat tim panik di minggu terpenting.
-> Kamu memperbaiki rem dengan uang sendiri dan membuang karangan bunga itu. Malam berikutnya, motor yang sama lewat dua kali di depan rumah dinas.
+> Kamu memperbaiki rem dengan uang sendiri dan membuang karangan bunga itu. Malam berikutnya, motor yang sama lewat di depan rumah dinas, berputar di ujung jalan, lalu lewat lagi.
 ! Mengabaikan ancaman nyata membahayakan diri dan keluarga. Pelaporan resmi juga mencatat pola intimidasi sebagai bukti.
 < dimas: Kamu tahu bedanya berani dan malas lapor? Saya juga tidak. Dari sini kelihatannya sama saja.
 * [2 i-1 t+10] Balas dengan konferensi pers. Sebut nama Baskara Wiratama sebagai dalangnya, supaya ia tidak berani melangkah lebih jauh.
@@ -535,7 +535,7 @@ narrator: Di meja Kajari ada tumpukan berita acara serah terima: daftar perkara,
 narrator: Andi berbisik di sampingmu: "Pak, berkas Wiratama itu... kalau Kajari baru tidak paham, bisa tidur lima tahun di lemari. Bapak bawa salinannya saja. Siapa yang tahu?"
 ? Bagaimana kamu menyerahkan jabatan dan perkara?
 * [10 i+2 l+2 +serah_terima_rapi] Serahkan semua dengan berita acara, lengkap dengan memo risiko dan tenggat untuk Kajari baru. Tolak usul Andi dengan halus.
-> Pak Sitompul membaca memo itu dua kali, lalu menyalami Andi. "Kalau begitu kamu yang jaga lemari ini. Kamu yang paling tahu isinya." Andi berdiri lebih tegak daripada biasanya.
+> Pak Sitompul membaca memo itu, membuka kacamatanya, membacanya lagi, lalu menyalami Andi. "Kalau begitu kamu yang jaga lemari ini. Kamu yang paling tahu isinya." Andi berdiri lebih tegak daripada biasanya.
 ! Serah terima jabatan dituangkan dalam berita acara yang memuat perkara, barang bukti, dan tanggung jawab yang beralih. Berkas perkara bersifat rahasia dan hanya boleh dikuasai pejabat yang berwenang; pejabat lama menjamin kesinambungan lewat catatan resmi, bukan lewat salinan pribadi.
 < you: Kalau saya membawanya pulang, Pak Andi, berkas itu berubah menjadi milik saya. Selama ada di lemari ini, ia tetap milik negara. Yang saya bawa cukup ingatan saya.
 * [5] Serahkan semuanya sesuai daftar, tanpa catatan tambahan. Kajari baru berhak menilai perkara tanpa prasangka darimu.

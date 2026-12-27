@@ -270,7 +270,7 @@ narrator: Sore turun ke pohon mangga. Ibu memasukkan benang ke lubang jarum dan 
 ibu: Sekarang kamu yang paling tinggi. Ibu mau tanya, jawabnya jangan pakai bahasa kantor. Nama bapakmu itu bisa dibetulkan tidak?
 ? Ibu menunggu, jarumnya berhenti di udara. Apa jawabmu?
 * [10 i+2 l+3 +pk_dijanjikan] Bisa. Yang meminta harus Ibu sebagai ahli warisnya, dengan bukti baru, dan saya tidak boleh menyentuhnya.
-> Ibu mengucapkan "ahli waris" dua kali, seperti mencoba ukurannya. "Buktinya apa?" Buku timbang itu sudah musnah bersama arsip gudang. Yang tersisa hanya ingatan satu orang, dan orang itu menurut catatan negara dikubur di Bandar Karya.
+> Ibu mengucapkan "ahli waris" pelan, lalu sekali lagi, seperti mencoba ukurannya. "Buktinya apa?" Buku timbang itu sudah musnah bersama arsip gudang. Yang tersisa hanya ingatan satu orang, dan orang itu menurut catatan negara dikubur di Bandar Karya.
 ! Peninjauan kembali adalah hak terpidana atau ahli warisnya (Pasal 318 KUHAP, UU 20/2025), antara lain bila ada keadaan baru yang, seandainya diketahui waktu sidang, akan menghasilkan putusan lain.
 < you: Kalau saya yang mengurus, orang akan bilang Bapak bersih karena anaknya Jaksa Agung.
 < ibu: Iya. Bapakmu dulu dihukum karena tanda tangan. Jangan dibersihkan pakai tanda tangan juga.
@@ -395,7 +395,7 @@ narrator [?brenner_png]: Brenner pernah dinyatakan persona non grata. Kini ia ke
 @note Rizal Fahmi menerima koper dari Lukas Brenner di kamar 1207. Tim menunggu aba-aba.
 narrator: Radio berdesis. "Koper diterima. Rizal membuka koper. Uang tunai dolar. Brenner berdiri di dekat jendela."
 narrator: Tim masuk. Rizal menjatuhkan koper dan uang berhamburan di karpet. Brenner tidak bergerak. Ia mengangkat kartu identitas biru organisasi internasional, tersenyum, dan berkata: "Selamat malam. Kekebalan fungsional. Saya yakin Jaksa Agung Anda sudah membacanya."
-narrator: Rizal berteriak bahwa ia anggota Komisi Hukum. Ia mengulanginya dua kali, yang kedua lebih pelan, sambil memunguti uang yang bukan lagi miliknya.
+narrator: Rizal berteriak bahwa ia anggota Komisi Hukum. Ia mengulanginya, kali ini lebih pelan, sambil memunguti uang yang bukan lagi miliknya.
 brenner: (melalui radio, ketika kamu tiba) Kita bertemu lagi, Bapak. Saya bilang dulu: di tempat yang lebih besar.
 you: Ini memang tempat yang lebih besar, Tuan Brenner. Kameranya juga lebih banyak.
 ? Bagaimana tim menangani keduanya?

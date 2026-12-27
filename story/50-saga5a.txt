@@ -66,7 +66,7 @@ you: Siapa yang meminta?
 kirana: Orang yang tidak bisa lagi kita tanyai.
 ? Apa jawabanmu kepada Merpati?
 * [10 i+3 l+1 t+5 +b_kirana_merpati +b_papan_faksi +pertemuan_dicatat] Tolak, dan katakan bahwa Jaksa Agung tahu tentang pertemuan ini. Informasinya akan diuji seperti bukti lain, termasuk soal JM.
-> Kirana tersenyum tipis, seperti guru yang muridnya akhirnya menjawab dengan benar. "Itu sebabnya aku memilihmu. Kamu tidak bisa dibeli. Kamu hanya bisa diarahkan." Ia membayar teh dan pergi tanpa menoleh.
+> Kirana memandangmu seperti guru yang muridnya akhirnya menjawab dengan benar. "Itu sebabnya aku memilihmu. Kamu tidak bisa dibeli. Kamu hanya bisa diarahkan." Ia membayar teh dan pergi tanpa menoleh.
 ! Informasi dari pihak yang berkepentingan tetap dapat diuji sebagai bukti, tetapi tidak menimbulkan kewajiban apa pun. Pertemuan dengan pihak terkait perkara perlu dilaporkan untuk menjaga independensi.
 < you: Nama saya ada di buku tamu warung ini, Bu Kirana. Nama Ibu juga; saya yang menuliskannya tadi di pintu. Untuk surat-surat Ibu, terima kasih. Besok pagi saya mulai memeriksa pengirimnya.
 * [5 +b_kirana_merpati +b_papan_faksi] Tolak, lalu pergi. Pertemuan yang tidak menghasilkan apa-apa tidak perlu dicatat, dan catatan bisa membahayakan kalian berdua.

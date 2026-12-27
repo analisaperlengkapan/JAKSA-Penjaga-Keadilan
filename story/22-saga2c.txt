@@ -59,7 +59,7 @@ narrator: Penjabat Bupati tertawa sebentar, lalu sadar bahwa hanya dia yang tert
 narrator [?salinan_wiratama]: Saat bersalaman, ajudan Bu Wardah berbisik di telingamu: "Kardus buku pribadi Bapak sudah sampai dengan selamat, ya?" Ia tersenyum. Kamu tidak.
 ? Bagaimana kamu menanggapi hibah dan amplop itu?
 * [10 i+2 l+1 +hibah_ditunda] Tolak amplopnya di tempat. Tunda hibah kendaraan sampai pilkada selesai, lalu lewat mekanisme resmi bila masih perlu.
-> Pendopo hening sebentar. Penjabat Bupati menarik amplop itu kembali, seperti orang yang salah membuka kartu. Ningsih menulis sesuatu di buku batiknya.
+> Pendopo hening sebentar. Penjabat Bupati menarik amplop itu kembali, seperti pemain yang salah membuka kartu. Ningsih menulis sesuatu di buku batiknya.
 ! Hibah daerah kepada instansi vertikal dimungkinkan melalui perjanjian hibah dan pencatatan resmi, tetapi menerimanya di tengah tahapan pilkada dari pemerintah daerah yang dekat dengan salah satu calon menimbulkan benturan kepentingan. Uang "operasional" di luar anggaran adalah gratifikasi yang wajib ditolak atau dilaporkan ke KPK dalam tiga puluh hari kerja (Pasal 12B dan 12C UU Tipikor).
 < you: Amplopnya ketinggalan, Pak. Mobilnya kita bicarakan setelah pemungutan suara. Kalau memang untuk negara, ia tidak keberatan menunggu tujuh bulan.
 * [5 +hibah_diterima] Tolak amplopnya, tetapi terima mobilnya sekarang secara resmi. Hibah antarinstansi sah, dan kendaraan Kejari memang kurang.
@@ -327,7 +327,7 @@ narrator: Kalian bertiga berdiri mengelilingi peta itu. Tidak ada yang mau menja
 < ningsih: Saya ikut, Pak. Tapi kalau ada yang tanya, saya sedang mengantar Bapak mencari angin.
 ibu: (telepon) Kok belum tidur? Ini jam dua.
 you: Ibu juga belum.
-ibu: Ada pesanan toga. Besok ada anak orang yang mau jadi hakim. Ibu periksa jahitannya dua kali.
+ibu: Ada pesanan toga. Besok ada anak orang yang mau jadi hakim. Ibu periksa jahitannya sampai ke dalam.
 
 === 2554 | Serangan Fajar
 @branch 2504

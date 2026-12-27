@@ -342,7 +342,7 @@ tiara: Mi instan, Pak. Dan orang yang mengajari kami cara mengucapkan terima kas
 narrator: Hujan mulai lagi. Seorang anak berlari melewatimu memakai spanduk Kasih Bunda sebagai jas hujan; huruf "K"-nya tepat di punggung.
 ? Sebelum kamu pergi, Tiara berbisik: sejak kemarin dua lelaki berompi oranye yayasan terus mengamati tendanya.
 * [10 i+1 l+1 ->3251] Catat ciri mereka, tinggalkan nomormu kepada Tiara, dan beri tahu polsek setempat.
-> Tiara menyimpan nomormu di bawah nama "Om Sayur", supaya tidak ada yang curiga. Di mobil, kamu menoleh ke belakang dua kali. Dua rompi oranye itu masih berdiri di tempat yang sama.
+> Tiara menyimpan nomormu di bawah nama "Om Sayur", supaya tidak ada yang curiga. Di mobil, kamu berkali-kali menoleh ke belakang. Dua rompi oranye itu masih berdiri di tempat yang sama.
 ! Saksi yang menyerahkan bukti penting perlu diperhatikan keselamatannya sejak awal, bukan setelah ada ancaman.
 < you: Simpan nomor ini. Kalau ada apa-apa, jangan menunggu yakin dulu.
 * [4] Tenangkan Tiara. Rompi oranye itu memang seragam relawan yayasan, dan prasangka bisa merusak kerja sama di posko.

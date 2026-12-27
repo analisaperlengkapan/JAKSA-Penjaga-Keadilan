@@ -176,7 +176,7 @@ rinjani: Satu lagi, Pak. Data panggilan nomornya pada hari amplop diantar, diper
 narrator: Saluran bersama. Satu kabel, enam ruangan, dan setiap ruangan dihuni orang yang pangkatnya lebih tinggi darimu.
 ? Hasil pencocokan menunjuk Heru Lesmana. Apa langkahmu?
 * [10 i+3 l+2 +b_utusan_kejaksaan +utusan_dilaporkan] Laporkan tertulis hanya kepada Jaksa Agung dan JAM Pengawasan, dan jangan sentuh Heru sebelum jejak di atasnya jelas.
-> Arief membaca laporanmu dua kali, lalu menyimpannya di lemari besi yang kuncinya hanya ia pegang. "Kurir bukan tujuan. Kurir adalah jalan. Biarkan ia tetap berjalan, dan kita lihat di pintu mana ia berhenti." Salinan kedua kamu serahkan ke Jaksa Agung Muda Pengawasan, dengan tanda terima.
+> Arief membaca laporanmu sampai tanda tangannya, lalu menyimpannya di lemari besi yang kuncinya hanya ia pegang. "Kurir bukan tujuan. Kurir adalah jalan. Biarkan ia tetap berjalan, dan kita lihat di pintu mana ia berhenti." Salinan kedua kamu serahkan ke Jaksa Agung Muda Pengawasan, dengan tanda terima.
 ! Penyelidikan atas orang dalam harus dijaga kerahasiaannya agar pelaku di atasnya tidak sempat menghilangkan jejak. Pelibatan pengawasan dan KPK menjaga objektivitas ketika lembaga memeriksa dirinya sendiri.
 < you: Saya tidak mau menangkap tukang pos. Biarkan ia tetap mengantar surat. Kita cuma perlu tahu pintu yang ia ketuk paling pelan.
 * [4 t+10 ->4353] Panggil Heru ke ruanganmu malam ini untuk "klarifikasi". Kamu ingin melihat matanya ketika ia mendengar suaranya sendiri.
@@ -202,7 +202,7 @@ heru: Saya cuma mengantar, Pak. Lima belas tahun saya cuma mengantar. Kalau saya
 narrator: Ponselmu berdering. Nomor kantor Wakil Jaksa Agung. Suara Johan Saputra hangat, seperti biasa.
 johan: Malam-malam masih bekerja, Pak Plt.? Saya dengar staf sekretariat dipanggil ke ruangan Anda. Ada yang bisa saya bantu? Heru itu orang lama. Sudah seperti keluarga di lantai kami.
 heru: (berbisik, tanpa suara, hanya bibirnya) Jangan bilang saya di sini.
-narrator: Tidak ada yang melihat Heru masuk ke ruanganmu, kecuali satpam lorong dan kamera yang tiga bulan lalu dipasang Sekretariat Pimpinan.
+narrator: Yang melihat Heru masuk ke ruanganmu hanya satpam lorong dan kamera yang tiga bulan lalu dipasang Sekretariat Pimpinan.
 ? Johan menunggu jawabanmu di telepon. Heru menunggu di kursinya. Apa yang kamu lakukan?
 * [8 i+2 l+1 +b_utusan_kejaksaan +utusan_dilaporkan +heru_lpsk] Jawab bahwa ini urusan perkara, lalu laporkan semuanya kepada Jaksa Agung malam itu juga, termasuk kekeliruanmu.
 > Laporanmu sampai di meja Arief pukul satu dini hari. Paginya ia memanggilmu: "Anda salah memanggilnya sendirian. Anda benar menuliskan kesalahan itu. Yang kedua menyelamatkan yang pertama." Heru masuk perlindungan LPSK minggu itu.

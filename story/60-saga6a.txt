@@ -277,7 +277,7 @@ narrator [?klaim_ditolak]: Putusan majelis: gugatan Halcyon ditolak seluruhnya. 
 narrator [!klaim_ditolak]: Putusan majelis: Indonesia harus membayar sebagian ganti rugi, jauh lebih kecil dari tuntutan, karena sebagian suap tidak terbukti di forum arbitrase. Menteri Keuangan menghela napas panjang.
 narrator [?jpn_dibentuk]: Jaksa Pengacara Negara paling muda di tim itu membaca putusannya sambil berdiri, lalu duduk, lalu minta izin keluar untuk menelepon ibunya.
 ratri [?damai_ditolak ?klaim_ditolak]: (telepon) Enam ratus dua belas puskesmas. (diam agak lama) Jadi dibangun, Pak. Semuanya.
-narrator: Di layar sambungan jarak jauh, Victoria Ashdown merapikan kertasnya tanpa tergesa. Kliennya baru saja kehilangan gugatan bernilai miliaran dolar, dan ia melihat jam seperti orang yang acaranya selesai tepat waktu.
+narrator: Di layar sambungan jarak jauh, Victoria Ashdown merapikan kertasnya tanpa tergesa. Kliennya baru saja kehilangan gugatan bernilai miliaran dolar, dan ia melihat jam, seolah acaranya selesai tepat waktu.
 narrator: Telepon dari Badan Siber dan Sandi Negara datang pukul empat sore. "Pak Jaksa Agung, lalu lintas data beberapa kementerian disalin di suatu titik di dasar laut. Kami pikir kabel Arus Selatan."
 you: Berapa lama sudah disalin?
 narrator: Jeda di ujung sana. "Empat belas bulan, Pak. Sejak minggu gugatan itu didaftarkan."
@@ -468,7 +468,7 @@ you: Kalau dua-duanya dibayar dari dompet yang sama, mereka bertengkar untuk sia
 narrator: Tidak ada yang menjawab. Di layar, dua garis itu tampak seperti dua lengan dari badan yang belum kelihatan kepalanya.
 ? Dua musuh, satu dompet. Kepada siapa kamu membuka temuan ini?
 * [10 i+2 l+2 +b_dua_tujuan] Laporkan lengkap kepada Presiden, dan minta Saint Corvin membuka siapa pemilik manfaat Corvin Futures.
-> Presiden membaca analisismu dua kali. "Dua negara yang saling mengancam, dibayar dari dompet yang sama. Seperti dua boneka di tangan yang sama." Lalu ia menulis satu kata di buku catatannya: "Siapa?"
+> Presiden membaca analisismu sampai tehnya dingin. "Dua negara yang saling mengancam, dibayar dari dompet yang sama. Seperti dua boneka di tangan yang sama." Lalu ia menulis satu kata di buku catatannya: "Siapa?"
 ! Analisis yang menghubungkan pola keuangan lintas negara menjadi dasar permintaan kerja sama hukum internasional.
 < you: Laporan lengkap ke Presiden malam ini, tanpa satu kata sifat pun. Lalu surat ke Saint Corvin. Kita tidak bertanya siapa yang menyadap kita. Kita bertanya siapa yang membayar listriknya.
 * [5 +b_dua_tujuan] Simpan temuan itu di dalam tim. Terlalu sensitif untuk dibagikan, bahkan kepada Istana yang pernah bocor.

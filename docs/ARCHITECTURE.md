@@ -86,8 +86,8 @@ window.VN_DATA = {
       }]
     }]
   }],
-  endings: [{ id, name, kind, pool, saga, if, desc, epilogue: [{ who, text, if }] }],
-  callbacks: [{ who, text, if }],
+  endings: [{ id, name, kind, pool, saga, if, desc, epilogue: [{ who, text, if, place, time, wear }] }],
+  callbacks: [{ who, text, if, place, time, wear }], // place, time, wear hanya bila ada
   ranks: [{ minPct, name, desc }],
   clues: { id: { name, desc, saga } },
   nodes: [{ id, name, tier, role, if }],
@@ -206,7 +206,9 @@ Setelah sebuah opsi dipilih, `exitFor()` menentukan tujuan dengan prioritas:
 `pickEnding(pool)` mengambil ending **pertama** di pool yang syaratnya cocok.
 `beginEnding()` memberi flag `end_<id>`, membuka akhir di koleksi, lalu
 menampilkan epilog: beat ending yang syaratnya cocok, ditambah beat
-`callbacks` untuk akhir saga dan final.
+`callbacks` untuk akhir saga dan final. Setiap beat epilog membawa tempat,
+waktu, dan pakaiannya sendiri; `setEpiScene()` mengganti latar dan keterangan
+waktu saat tempatnya berubah.
 
 Saat sebuah bab pembuka saga dimasuki, saga itu dibuka di menu **Pilih Saga**.
 Memulai dari menu memakai `@stats` dan `@flags` saga tersebut, yaitu jejak
@@ -215,8 +217,9 @@ kanonik dari saga sebelumnya.
 ### API uji
 
 Untuk pengujian otomatis, `window.JaksaVN` menyediakan `state()`, `data`,
-`check(cond)`, `choose(i)`, `advance()`, `proceed()`, `begin()`, dan
-`start(sagaNum, name)`.
+`check(cond)`, `choose(i)`, `advance()`, `proceed()`, `begin()`,
+`start(sagaNum, name)`, dan `end(idAkhir)` yang langsung memutar epilog sebuah
+akhir.
 
 ## Profil pemain dan skema save
 

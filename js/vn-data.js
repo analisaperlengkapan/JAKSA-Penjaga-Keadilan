@@ -25,7 +25,7 @@ window.VN_DATA = {
   "finalEndings": 9,
   "clues": 145,
   "cast": 109,
-  "words": 123604
+  "words": 123612
  },
  "cast": {
   "ibu": {
@@ -1911,7 +1911,7 @@ window.VN_DATA = {
          "sumpah_bersih"
         ]
        },
-       "outcome": "Pak Saptono membaca catatanmu dua kali, lalu memasukkannya ke amplop untuk Kepala Kejari dan bidang pengawasan. Seminggu setelah pelantikan, kabar menyusul: dua ponsel itu ditemukan di konter servis milik keponakan Kosim. Satu masih menyimpan kontak bernama \"W. Notaris\". Di aula, kamu mengucapkan sumpah jaksa dengan suara yang tidak gemetar.",
+       "outcome": "Pak Saptono membaca catatanmu dengan jari menyusuri tiap baris, lalu memasukkannya ke amplop untuk Kepala Kejari dan bidang pengawasan. Seminggu setelah pelantikan, kabar menyusul: dua ponsel itu ditemukan di konter servis milik keponakan Kosim. Satu masih menyimpan kontak bernama \"W. Notaris\". Di aula, kamu mengucapkan sumpah jaksa dengan suara yang tidak gemetar.",
        "why": "Dugaan penyimpangan barang bukti dilaporkan secara tertulis kepada pimpinan dan pengawasan internal, bukan diselesaikan sendiri. Sumpah jaksa (UU Kejaksaan Pasal 10) mengikat jaksa untuk menegakkan hukum, kebenaran, dan keadilan, dan untuk tidak menerima janji atau pemberian agar berbuat atau tidak berbuat sesuatu dalam jabatannya."
       },
       {
@@ -2247,7 +2247,7 @@ window.VN_DATA = {
         "p19_petunjuk",
         "b_buku_rapi"
        ],
-       "outcome": "Petunjukmu tiga halaman. Yoga membacanya dua kali sambil berdiri. \"Akhirnya ada jaksa yang tanya soal timbangan.\"",
+       "outcome": "Petunjukmu tiga halaman. Yoga membacanya sambil berdiri, sampai lupa duduk. \"Akhirnya ada jaksa yang tanya soal timbangan.\"",
        "why": "Bila berkas belum lengkap, penuntut umum mengembalikannya kepada penyidik dengan petunjuk yang jelas. Petunjuk yang spesifik mempercepat penyidikan dan melindungi orang dari dakwaan yang tidak berdasar.",
        "react": [
         {
@@ -2860,7 +2860,7 @@ window.VN_DATA = {
          "b_tanggal_banjir"
         ]
        },
-       "outcome": "Ruang sidang hening. Lalu Bu Mirah tertawa kecil di tengah tangisnya, seperti orang yang lupa caranya lega. Majelis membebaskannya seminggu kemudian.",
+       "outcome": "Ruang sidang hening. Lalu Bu Mirah tertawa kecil di tengah tangisnya, seperti lupa bagaimana caranya lega. Majelis membebaskannya seminggu kemudian.",
        "why": "Penuntut umum dapat menyatakan dakwaannya tidak terbukti. Keterangan palsu di bawah sumpah dapat diproses sebagai tindak pidana tersendiri.",
        "react": [
         {
@@ -4478,7 +4478,7 @@ window.VN_DATA = {
          "bagas_lpka"
         ]
        },
-       "outcome": "Bagas menolak menemuimu dua kali. Kali ketiga, ia duduk di depanmu tanpa bicara selama dua puluh menit. Itu sebuah awal.",
+       "outcome": "Bagas menolak menemuimu, dan menolak lagi bulan berikutnya. Kali ketiga, ia duduk di depanmu tanpa bicara selama dua puluh menit. Itu sebuah awal.",
        "why": "Anak di LPKA tetap berhak atas pendidikan dan pembinaan. Mengakui kesalahan penanganan adalah bagian dari tanggung jawab profesional.",
        "react": [
         {
@@ -6181,7 +6181,7 @@ window.VN_DATA = {
         "b_merpati_jejak",
         "merpati_dicatat"
        ],
-       "outcome": "Endah membaca laporanmu dua kali, lalu berdiri di depan jendela cukup lama. \"Simpan ini. Jangan dibicarakan di grup mana pun.\"",
+       "outcome": "Endah membaca laporanmu tanpa berkata apa-apa, lalu berdiri di depan jendela cukup lama. \"Simpan ini. Jangan dibicarakan di grup mana pun.\"",
        "why": "Pelapor tindak pidana korupsi berhak atas perlindungan identitas. Informasi yang belum jelas relevansinya disimpan dan dilaporkan melalui jalur yang tepat.",
        "react": [
         {
@@ -6494,7 +6494,7 @@ window.VN_DATA = {
        "label": "Desak Wibisono di depan sidang sampai ia menyebut siapa \"Pak W\". Rahasia jabatan tidak berlaku untuk perkara korupsi.",
        "points": 3,
        "threat": 3,
-       "outcome": "Hadi keberatan, hakim mengabulkan. Wibisono melipat kacamatanya dengan sabar, seperti orang yang sudah membaca halaman terakhir lebih dulu.",
+       "outcome": "Hadi keberatan, hakim mengabulkan. Wibisono melipat kacamatanya dengan sabar, seolah sudah membaca halaman terakhir lebih dulu.",
        "why": "Pemeriksaan saksi harus relevan dan sesuai prosedur. Menekan saksi tanpa dasar justru memberi pembela alasan menyerang proses.",
        "react": [
         {
@@ -6962,7 +6962,7 @@ window.VN_DATA = {
        "label": "Kerjakan sendiri bagian yang paling penting. Tujuh hari terlalu singkat untuk menjelaskan perkara ini kepada orang baru.",
        "points": 4,
        "leadership": -1,
-       "outcome": "Lima malam berturut-turut kamu tidur tiga jam. Separuh pekerjaan tertunda karena hanya kamu yang tahu letak berkasnya. Dimas menawarkan bantuan dua kali, lalu berhenti menawarkan.",
+       "outcome": "Lima malam berturut-turut kamu tidur tiga jam. Separuh pekerjaan tertunda karena hanya kamu yang tahu letak berkasnya. Dimas menawarkan bantuan, lalu berhenti menawarkan.",
        "why": "Pemimpin tim yang memonopoli pekerjaan menciptakan satu titik kegagalan. Bila ia sakit, diancam, atau disuap, seluruh penyidikan berhenti.",
        "react": [
         {
@@ -7356,7 +7356,7 @@ window.VN_DATA = {
         "wibisono_dilaporkan",
         "b_rekaman_wibisono"
        ],
-       "outcome": "Endah membaca tangkapan layar itu dan tersenyum tipis. Baru pertama kali kamu melihatnya tersenyum karena seseorang. \"Ia takut. Bagus.\"",
+       "outcome": "Endah membaca tangkapan layar itu, dan sudut bibirnya bergerak sedikit. Baru pertama kali kamu melihatnya tersenyum karena seseorang. \"Ia takut. Bagus.\"",
        "why": "Komunikasi dari pihak berperkara yang mengarah pada konflik kepentingan harus dihindari dan dilaporkan. Melapor melindungi jaksa dan integritas perkara.",
        "react": [
         {
@@ -8144,7 +8144,7 @@ window.VN_DATA = {
    "beats": [
     {
      "who": "narrator",
-     "text": "Kantor koperasi hanyalah satu ruangan dengan jala tergantung di dinding dan papan tulis berisi harga ikan yang sudah lama tidak dihapus. Daeng Rusli duduk menghadap pintu, seperti orang yang sudah lama menunggu ditangkap dan mulai lelah menunggu."
+     "text": "Kantor koperasi hanyalah satu ruangan dengan jala tergantung di dinding dan papan tulis berisi harga ikan yang sudah lama tidak dihapus. Daeng Rusli duduk menghadap pintu. Ia sudah lama menunggu ditangkap, dan mulai lelah menunggu."
     },
     {
      "who": "rusli",
@@ -8409,7 +8409,7 @@ window.VN_DATA = {
     },
     {
      "who": "rusdi",
-     "text": "Pak Kasi, massa makin banyak. Bupati menelepon saya dua kali. Mungkin penahanan Haji Darsa bisa kita tangguhkan dulu sampai suasana tenang?"
+     "text": "Pak Kasi, massa makin banyak. Bupati sudah menelepon saya, tadi dan barusan. Mungkin penahanan Haji Darsa bisa kita tangguhkan dulu sampai suasana tenang?"
     },
     {
      "who": "reza",
@@ -9254,7 +9254,7 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "Di lembar penerimaannya, teknisi menulis satu catatan dengan tinta merah: \"Dibuka sebelum diterima. Tanggal akses berubah.\" Tidak ada yang membicarakannya denganmu. Mereka hanya meletakkannya paling atas.",
+     "text": "Di lembar penerimaannya, teknisi menulis satu catatan dengan tinta merah: \"Dibuka sebelum diterima. Tanggal akses berubah.\" Mereka tidak membicarakannya denganmu. Mereka hanya meletakkannya paling atas.",
      "if": {
       "none": [
        "laptop_sah"
@@ -11344,7 +11344,7 @@ window.VN_DATA = {
        "label": "Abaikan. Ancaman adalah bagian dari pekerjaan, dan menanggapinya hanya akan membuat tim panik di minggu terpenting.",
        "points": 4,
        "threat": 5,
-       "outcome": "Kamu memperbaiki rem dengan uang sendiri dan membuang karangan bunga itu. Malam berikutnya, motor yang sama lewat dua kali di depan rumah dinas.",
+       "outcome": "Kamu memperbaiki rem dengan uang sendiri dan membuang karangan bunga itu. Malam berikutnya, motor yang sama lewat di depan rumah dinas, berputar di ujung jalan, lalu lewat lagi.",
        "why": "Mengabaikan ancaman nyata membahayakan diri dan keluarga. Pelaporan resmi juga mencatat pola intimidasi sebagai bukti.",
        "react": [
         {
@@ -11743,7 +11743,7 @@ window.VN_DATA = {
        "flags": [
         "serah_terima_rapi"
        ],
-       "outcome": "Pak Sitompul membaca memo itu dua kali, lalu menyalami Andi. \"Kalau begitu kamu yang jaga lemari ini. Kamu yang paling tahu isinya.\" Andi berdiri lebih tegak daripada biasanya.",
+       "outcome": "Pak Sitompul membaca memo itu, membuka kacamatanya, membacanya lagi, lalu menyalami Andi. \"Kalau begitu kamu yang jaga lemari ini. Kamu yang paling tahu isinya.\" Andi berdiri lebih tegak daripada biasanya.",
        "why": "Serah terima jabatan dituangkan dalam berita acara yang memuat perkara, barang bukti, dan tanggung jawab yang beralih. Berkas perkara bersifat rahasia dan hanya boleh dikuasai pejabat yang berwenang; pejabat lama menjamin kesinambungan lewat catatan resmi, bukan lewat salinan pribadi.",
        "react": [
         {
@@ -11882,7 +11882,7 @@ window.VN_DATA = {
        "flags": [
         "hibah_ditunda"
        ],
-       "outcome": "Pendopo hening sebentar. Penjabat Bupati menarik amplop itu kembali, seperti orang yang salah membuka kartu. Ningsih menulis sesuatu di buku batiknya.",
+       "outcome": "Pendopo hening sebentar. Penjabat Bupati menarik amplop itu kembali, seperti pemain yang salah membuka kartu. Ningsih menulis sesuatu di buku batiknya.",
        "why": "Hibah daerah kepada instansi vertikal dimungkinkan melalui perjanjian hibah dan pencatatan resmi, tetapi menerimanya di tengah tahapan pilkada dari pemerintah daerah yang dekat dengan salah satu calon menimbulkan benturan kepentingan. Uang \"operasional\" di luar anggaran adalah gratifikasi yang wajib ditolak atau dilaporkan ke KPK dalam tiga puluh hari kerja (Pasal 12B dan 12C UU Tipikor).",
        "react": [
         {
@@ -12899,7 +12899,7 @@ window.VN_DATA = {
     },
     {
      "who": "ibu",
-     "text": "Ada pesanan toga. Besok ada anak orang yang mau jadi hakim. Ibu periksa jahitannya dua kali."
+     "text": "Ada pesanan toga. Besok ada anak orang yang mau jadi hakim. Ibu periksa jahitannya sampai ke dalam."
     }
    ],
    "place": "Rumah Dinas Kajari Bukit Kemuning",
@@ -14351,7 +14351,7 @@ window.VN_DATA = {
        "integrity": 1,
        "leadership": 1,
        "next": 3251,
-       "outcome": "Tiara menyimpan nomormu di bawah nama \"Om Sayur\", supaya tidak ada yang curiga. Di mobil, kamu menoleh ke belakang dua kali. Dua rompi oranye itu masih berdiri di tempat yang sama.",
+       "outcome": "Tiara menyimpan nomormu di bawah nama \"Om Sayur\", supaya tidak ada yang curiga. Di mobil, kamu berkali-kali menoleh ke belakang. Dua rompi oranye itu masih berdiri di tempat yang sama.",
        "why": "Saksi yang menyerahkan bukti penting perlu diperhatikan keselamatannya sejak awal, bukan setelah ada ancaman.",
        "react": [
         {
@@ -15087,7 +15087,7 @@ window.VN_DATA = {
        "points": 10,
        "integrity": 1,
        "leadership": 1,
-       "outcome": "Juru kunci menepuk lambung biru itu dua kali, seperti menepuk punggung kawan lama. \"Dia,\" katanya. Meilani menutup register pelan-pelan. \"Tiga kali, Pak. Kita merampas kapal yang sama tiga kali, dan menjualnya kembali tiga kali.\"",
+       "outcome": "Juru kunci menepuk lambung biru itu, seperti menepuk punggung kawan lama. \"Dia,\" katanya. Meilani menutup register pelan-pelan. \"Tiga kali, Pak. Kita merampas kapal yang sama tiga kali, dan menjualnya kembali tiga kali.\"",
        "why": "Mesin dan tonase dapat berubah, jadi keduanya bukan identitas. Yang melekat hanya panjang lunas (26,4 m) dan pelat galangan (88-4?7 cocok dengan 88-417). Hanya KM Bintang Rezeki yang memenuhi keduanya.",
        "react": [
         {
@@ -15187,7 +15187,7 @@ window.VN_DATA = {
         "b_kapal_sama",
         "lelang_ditunda"
        ],
-       "outcome": "Gunadi membaca notamu dua kali. Kamu curiga itu surat pertama yang ia baca bulan ini. \"Baik,\" katanya akhirnya. \"Tapi kalau dermaganya ambruk, Bapak yang menjelaskan ke Jakarta.\"",
+       "outcome": "Gunadi membaca notamu dengan bibir bergerak. Kamu curiga itu surat pertama yang ia baca bulan ini. \"Baik,\" katanya akhirnya. \"Tapi kalau dermaganya ambruk, Bapak yang menjelaskan ke Jakarta.\"",
        "why": "Wakil Kepala Kejaksaan Tinggi membantu pimpinan mengendalikan pelaksanaan tugas semua bidang. Paraf berarti sudah memeriksa. Barang rampasan negara harus jelas identitas, kondisi, dan riwayatnya sebelum dilepas.",
        "react": [
         {
@@ -16738,7 +16738,7 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "Kamu mencari nama Udin Saprudin di daftar penumpang, daftar tahanan, dan daftar pasien. Tidak ada yang tahu ke mana ia pergi setelah malam itu.",
+     "text": "Kamu mencari nama Udin Saprudin di daftar penumpang, daftar tahanan, dan daftar pasien. Sesudah malam itu namanya tidak tercatat di mana-mana.",
      "if": {
       "none": [
        "abk_diselamatkan"
@@ -19577,7 +19577,7 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "Fikri mengirim skripsinya yang sudah dijilid. Di halaman terima kasih ada dosennya, ibu pemilik kos, dan penjual nasi bungkus. Kamu membacanya dua kali, memastikan namamu memang tidak ada.",
+     "text": "Fikri mengirim skripsinya yang sudah dijilid. Di halaman terima kasih ada dosennya, ibu pemilik kos, dan penjual nasi bungkus. Kamu membacanya sampai bawah, lalu dari atas lagi, memastikan namamu memang tidak ada.",
      "if": {
       "all": [
        "rentut_ditawar"
@@ -19729,7 +19729,7 @@ window.VN_DATA = {
     },
     {
      "who": "hasan",
-     "text": "Selamat datang, Direktur. Saya membaca berkas Tanjung Sela dan Nusa Karya Anda dua kali. Yang kedua kali untuk menikmati."
+     "text": "Selamat datang, Direktur. Saya membaca berkas Tanjung Sela dan Nusa Karya Anda sampai ke lampirannya. Yang kedua kali untuk menikmati."
     },
     {
      "who": "johan",
@@ -20063,7 +20063,7 @@ window.VN_DATA = {
    "tail": [
     {
      "who": "narrator",
-     "text": "Mualim muda itu umurnya dua puluh tiga. Ia muntah dua kali sebelum bicara, dan bukan karena ombak. Ia menanyakan apakah orang yang menyebut nama perusahaannya masih bisa melaut."
+     "text": "Mualim muda itu umurnya dua puluh tiga. Ia muntah dulu sebelum bicara, dan bukan karena ombak. Ia menanyakan apakah orang yang menyebut nama perusahaannya masih bisa melaut."
     }
    ],
    "branch": true,
@@ -20222,7 +20222,7 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "Hendarto sendiri masih ada, duduk di kursinya, seperti orang yang tahu jam berapa tamunya datang. Di saku kemejanya terselip pena emas."
+     "text": "Hendarto sendiri masih ada, duduk di kursinya. Rupanya ia tahu jam berapa tamunya datang. Di saku kemejanya terselip pena emas."
     },
     {
      "who": "hendarto",
@@ -21739,7 +21739,7 @@ window.VN_DATA = {
         "b_utusan_kejaksaan",
         "utusan_dilaporkan"
        ],
-       "outcome": "Arief membaca laporanmu dua kali, lalu menyimpannya di lemari besi yang kuncinya hanya ia pegang. \"Kurir bukan tujuan. Kurir adalah jalan. Biarkan ia tetap berjalan, dan kita lihat di pintu mana ia berhenti.\" Salinan kedua kamu serahkan ke Jaksa Agung Muda Pengawasan, dengan tanda terima.",
+       "outcome": "Arief membaca laporanmu sampai tanda tangannya, lalu menyimpannya di lemari besi yang kuncinya hanya ia pegang. \"Kurir bukan tujuan. Kurir adalah jalan. Biarkan ia tetap berjalan, dan kita lihat di pintu mana ia berhenti.\" Salinan kedua kamu serahkan ke Jaksa Agung Muda Pengawasan, dengan tanda terima.",
        "why": "Penyelidikan atas orang dalam harus dijaga kerahasiaannya agar pelaku di atasnya tidak sempat menghilangkan jejak. Pelibatan pengawasan dan KPK menjaga objektivitas ketika lembaga memeriksa dirinya sendiri.",
        "react": [
         {
@@ -21823,7 +21823,7 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "Tidak ada yang melihat Heru masuk ke ruanganmu, kecuali satpam lorong dan kamera yang tiga bulan lalu dipasang Sekretariat Pimpinan."
+     "text": "Yang melihat Heru masuk ke ruanganmu hanya satpam lorong dan kamera yang tiga bulan lalu dipasang Sekretariat Pimpinan."
     }
    ],
    "choices": [
@@ -23046,7 +23046,7 @@ window.VN_DATA = {
         "b_papan_faksi",
         "pertemuan_dicatat"
        ],
-       "outcome": "Kirana tersenyum tipis, seperti guru yang muridnya akhirnya menjawab dengan benar. \"Itu sebabnya aku memilihmu. Kamu tidak bisa dibeli. Kamu hanya bisa diarahkan.\" Ia membayar teh dan pergi tanpa menoleh.",
+       "outcome": "Kirana memandangmu seperti guru yang muridnya akhirnya menjawab dengan benar. \"Itu sebabnya aku memilihmu. Kamu tidak bisa dibeli. Kamu hanya bisa diarahkan.\" Ia membayar teh dan pergi tanpa menoleh.",
        "why": "Informasi dari pihak yang berkepentingan tetap dapat diuji sebagai bukti, tetapi tidak menimbulkan kewajiban apa pun. Pertemuan dengan pihak terkait perkara perlu dilaporkan untuk menjaga independensi.",
        "react": [
         {
@@ -24854,7 +24854,7 @@ window.VN_DATA = {
    "tail": [
     {
      "who": "narrator",
-     "text": "Di ujung lorong seorang ajudan Wakil Presiden sedang memilih kopi dari mesin otomat, lama sekali, seperti orang yang belum pernah melihat kopi. Ia tidak menekan tombol apa pun sampai kamu lewat."
+     "text": "Di ujung lorong seorang ajudan Wakil Presiden sedang memilih kopi dari mesin otomat, lama sekali, untuk mesin yang hanya punya tiga tombol. Ia tidak menekan tombol apa pun sampai kamu lewat."
     }
    ],
    "place": "Rumah Sakit Pusat Nasional · Lantai Paviliun",
@@ -25961,7 +25961,7 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "Di meja kuasa DPR, map-map dari Kejaksaan berderet menurut nomor. Hadi sudah menghitungnya dua kali sebelum sidang dibuka.",
+     "text": "Di meja kuasa DPR, map-map dari Kejaksaan berderet menurut nomor. Hadi sudah menghitungnya sebelum sidang dibuka, dan kelihatannya jumlahnya tidak ia sukai.",
      "if": {
       "all": [
        "dpr_dilayani"
@@ -27416,7 +27416,7 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "Di layar sambungan jarak jauh, Victoria Ashdown merapikan kertasnya tanpa tergesa. Kliennya baru saja kehilangan gugatan bernilai miliaran dolar, dan ia melihat jam seperti orang yang acaranya selesai tepat waktu."
+     "text": "Di layar sambungan jarak jauh, Victoria Ashdown merapikan kertasnya tanpa tergesa. Kliennya baru saja kehilangan gugatan bernilai miliaran dolar, dan ia melihat jam, seolah acaranya selesai tepat waktu."
     },
     {
      "who": "narrator",
@@ -28101,7 +28101,7 @@ window.VN_DATA = {
        "flags": [
         "b_dua_tujuan"
        ],
-       "outcome": "Presiden membaca analisismu dua kali. \"Dua negara yang saling mengancam, dibayar dari dompet yang sama. Seperti dua boneka di tangan yang sama.\" Lalu ia menulis satu kata di buku catatannya: \"Siapa?\"",
+       "outcome": "Presiden membaca analisismu sampai tehnya dingin. \"Dua negara yang saling mengancam, dibayar dari dompet yang sama. Seperti dua boneka di tangan yang sama.\" Lalu ia menulis satu kata di buku catatannya: \"Siapa?\"",
        "why": "Analisis yang menghubungkan pola keuangan lintas negara menjadi dasar permintaan kerja sama hukum internasional.",
        "react": [
         {
@@ -28353,7 +28353,7 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "Kalian berdua memandangi layar itu. Selama sebelas tahun, seseorang di sebuah pulau berwarna pastel mengetik terlalu cepat, dan tidak ada yang cukup teliti untuk memberitahunya."
+     "text": "Kalian berdua memandangi layar itu. Selama sebelas tahun, seseorang di sebuah pulau berwarna pastel mengetik terlalu cepat, dan belum pernah ada orang yang cukup teliti untuk memberitahunya."
     }
    ],
    "place": "Gedung Bundar · Ruang Tim Kanopi",
@@ -29233,7 +29233,7 @@ window.VN_DATA = {
         },
         {
          "who": "narrator",
-         "text": "Kamu duduk kembali. Dari jauh, Varga mengangguk seperti orang yang menerima tanda tangan."
+         "text": "Kamu duduk kembali. Dari jauh, Varga mengangguk, seolah baru saja menerima tanda tanganmu."
         }
        ]
       },
@@ -30841,7 +30841,7 @@ window.VN_DATA = {
        "flags": [
         "pk_dijanjikan"
        ],
-       "outcome": "Ibu mengucapkan \"ahli waris\" dua kali, seperti mencoba ukurannya. \"Buktinya apa?\" Buku timbang itu sudah musnah bersama arsip gudang. Yang tersisa hanya ingatan satu orang, dan orang itu menurut catatan negara dikubur di Bandar Karya.",
+       "outcome": "Ibu mengucapkan \"ahli waris\" pelan, lalu sekali lagi, seperti mencoba ukurannya. \"Buktinya apa?\" Buku timbang itu sudah musnah bersama arsip gudang. Yang tersisa hanya ingatan satu orang, dan orang itu menurut catatan negara dikubur di Bandar Karya.",
        "why": "Peninjauan kembali adalah hak terpidana atau ahli warisnya (Pasal 318 KUHAP, UU 20/2025), antara lain bila ada keadaan baru yang, seandainya diketahui waktu sidang, akan menghasilkan putusan lain.",
        "react": [
         {
@@ -31263,7 +31263,7 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "Rizal berteriak bahwa ia anggota Komisi Hukum. Ia mengulanginya dua kali, yang kedua lebih pelan, sambil memunguti uang yang bukan lagi miliknya."
+     "text": "Rizal berteriak bahwa ia anggota Komisi Hukum. Ia mengulanginya, kali ini lebih pelan, sambil memunguti uang yang bukan lagi miliknya."
     },
     {
      "who": "brenner",
@@ -32053,7 +32053,7 @@ window.VN_DATA = {
        "flags": [
         "presiden_diperiksa"
        ],
-       "outcome": "Pemeriksaan berlangsung lima jam. Presiden membaca ulang berita acaranya dua kali, mengoreksi satu ejaan, lalu menandatanganinya dengan pensil sebelum diminta memakai pulpen.",
+       "outcome": "Pemeriksaan berlangsung lima jam. Presiden membaca ulang berita acaranya dari halaman pertama, mengoreksi satu ejaan, lalu menandatanganinya dengan pensil sebelum diminta memakai pulpen.",
        "why": "Pemeriksaan saksi, siapa pun dia, mengikuti hukum acara yang sama. Isi keterangan saksi tidak diumumkan agar tidak mengganggu penyidikan.",
        "react": [
         {
@@ -32775,7 +32775,7 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "Endah membaca berkas itu tiga kali. Pada kali ketiga, kertasnya bergetar. \"Mereka bilang perempuan itu diambil dari kamar jenazah. Varga bersumpah padaku, ia sudah meninggal sebelum diletakkan di sana.\" Ia menangis tanpa suara, seperti orang yang sudah lupa caranya.",
+     "text": "Endah membaca berkas itu tiga kali. Pada kali ketiga, kertasnya bergetar. \"Mereka bilang perempuan itu diambil dari kamar jenazah. Varga bersumpah padaku, ia sudah meninggal sebelum diletakkan di sana.\" Ia menangis tanpa suara, seolah sudah lupa caranya.",
      "if": {
       "all": [
        "b_ponsel_lokasi"
@@ -32996,7 +32996,7 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "Di meja komisi persiapan ada satu papan nama yang menghadap kursi kosong. Petugas protokol sudah dua kali bertanya apakah papan itu perlu dibalik. Tidak ada yang mau menjawab.",
+     "text": "Di meja komisi persiapan ada satu papan nama yang menghadap kursi kosong. Petugas protokol bertanya ke kiri dan ke kanan apakah papan itu perlu dibalik. Semua orang mendadak sibuk membaca.",
      "if": {
       "all": [
        "endah_pergi"
@@ -33360,7 +33360,7 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "Varga merapikan lembaran itu kembali. Untuk sekejap ia tampak seperti orang yang menekan bel dan tidak mendengar bunyi apa-apa.",
+     "text": "Varga merapikan lembaran itu kembali. Untuk sekejap ia tampak seperti tamu yang menekan bel dan tidak mendengar bunyi apa-apa.",
      "if": {
       "all": [
        "konflik_dilaporkan"
@@ -33535,7 +33535,7 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "Di meja setiap delegasi ada satu halaman yang sama, dengan nomor bukti K-2. \"Jual murah, lalu nilai pembelinya.\" Beberapa delegasi membacanya dua kali, lalu menoleh ke layar tempat skor negaranya sendiri pernah ditampilkan.",
+     "text": "Di meja setiap delegasi ada satu halaman yang sama, dengan nomor bukti K-2. \"Jual murah, lalu nilai pembelinya.\" Beberapa delegasi membacanya, membaliknya, membacanya lagi, lalu menoleh ke layar tempat skor negaranya sendiri pernah ditampilkan.",
      "if": {
       "all": [
        "b_dokumen_niat"
@@ -33696,7 +33696,7 @@ window.VN_DATA = {
        "flags": [
         "kedaulatan_sendiri"
        ],
-       "outcome": "Presiden membaca rekomendasimu lama sekali, lalu menyampaikannya dengan wajah yang tidak bisa kamu baca. Indonesia keluar dari ruang pleno sebelum pemungutan suara, dan dari banyak ruangan lain sesudahnya.",
+       "outcome": "Presiden membaca rekomendasimu sampai pensilnya berhenti bergerak, lalu menyampaikannya dengan wajah yang tidak bisa kamu baca. Indonesia keluar dari ruang pleno sebelum pemungutan suara, dan dari banyak ruangan lain sesudahnya.",
        "why": "Kedaulatan tidak berarti menutup diri. Korupsi lintas negara hanya dapat dihadapi dengan kerja sama lintas negara.",
        "react": [
         {
@@ -33982,7 +33982,7 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "Semalam kamu ingin sekali tahu seperti apa ketiga hakim itu. Kuncinya sudah tidak ada padamu. Jadi kamu menyetrika kemeja, dua kali, dan menunggu pagi.",
+     "text": "Semalam kamu ingin sekali tahu seperti apa ketiga hakim itu. Kuncinya sudah tidak ada padamu. Jadi kamu menyetrika kemeja yang sudah licin, dan menunggu pagi.",
      "if": {
       "all": [
        "kunci_diserahkan"
@@ -34122,7 +34122,7 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "\"Boleh, Bu.\" Ibu mengangguk, seperti orang yang diberi tahu bahwa kainnya belum datang.",
+     "text": "\"Boleh, Bu.\" Ibu mengangguk, seolah baru diberi tahu bahwa kainnya belum datang.",
      "if": {
       "none": [
        "endah_berbalik"
@@ -34219,7 +34219,7 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "Setengah kilo betul setengah kilo. Kamu memeriksanya dua kali, dan penjualnya membiarkanmu, seperti orang yang sudah biasa diperiksa."
+     "text": "Setengah kilo betul setengah kilo. Kamu memeriksanya dua kali, dan penjualnya membiarkanmu. Ia sudah biasa diperiksa."
     }
    ],
    "choices": [
@@ -34334,7 +34334,7 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "Kamu membeli dua ikat. Ia menghitung kembaliannya dua kali, lalu menyuruhmu menghitungnya juga, supaya ada saksinya. Dari tengah blok terdengar timbangan Darto diketuk. Delapan ratus gram, lalu satu kilo.",
+     "text": "Kamu membeli dua ikat. Ia menghitung kembaliannya, lalu menyuruhmu menghitungnya juga, supaya ada saksinya. Dari tengah blok terdengar timbangan Darto diketuk. Delapan ratus gram, lalu satu kilo.",
      "place": "Pasar Kembang · Blok C",
      "time": "Empat bulan kemudian"
     },
@@ -35613,7 +35613,7 @@ window.VN_DATA = {
    "epilogue": [
     {
      "who": "narrator",
-     "text": "Mejanya sama. Jendelanya sama. Tanaman di pojok sudah kamu ganti dua kali. Bagan Jaringan Tunas masih penuh garis yang hanya bisa kamu baca sendiri, dan belakangan kamu pun kadang lupa artinya.",
+     "text": "Mejanya sama. Jendelanya sama. Tanaman di pojok sudah tiga generasi. Bagan Jaringan Tunas masih penuh garis yang hanya bisa kamu baca sendiri, dan belakangan kamu pun kadang lupa artinya.",
      "place": "Kejati Nusa Karya · Lantai Tujuh",
      "time": "Satu tahun kemudian"
     },
@@ -35811,7 +35811,7 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "\"Mungkin itu pilihan yang lebih selamat daripada yang kamu kira.\" Itu kalimat terakhirnya di telepon. Kamu memutarnya lagi malam itu, dan besoknya, dan tahun berikutnya. Nadanya tidak seperti orang memperingatkan. Nadanya seperti orang yang lega.",
+     "text": "\"Mungkin itu pilihan yang lebih selamat daripada yang kamu kira.\" Itu kalimat terakhirnya di telepon. Kamu memutarnya lagi malam itu, dan besoknya, dan tahun berikutnya. Nadanya tidak seperti orang memperingatkan. Nadanya lega.",
      "place": "Pelabuhan · Muara Sagara",
      "time": "Dua bulan kemudian"
     },

@@ -90,7 +90,7 @@ narrator [?tawaran_dicatat]: Di map yang sama ada laporanmu dari Nusa Dua, denga
 < you: Ini urusan Kemlu. Kirim dua halamannya saja, dengan catatan singkat.
 < maya: Tanpa penjelasan, Pak? Orang yang tidak curiga akan mengira ini cuma templat.
 maya: Saya mencari "dipsute" di semua arsip kita, iseng. Ketemu satu lagi. Akta jaminan tongkang di Tanjung Sela, sebelas tahun lalu.
-narrator: Kalian berdua memandangi layar itu. Selama sebelas tahun, seseorang di sebuah pulau berwarna pastel mengetik terlalu cepat, dan tidak ada yang cukup teliti untuk memberitahunya.
+narrator: Kalian berdua memandangi layar itu. Selama sebelas tahun, seseorang di sebuah pulau berwarna pastel mengetik terlalu cepat, dan belum pernah ada orang yang cukup teliti untuk memberitahunya.
 
 === 6303 | Saint Corvin
 @place Saint Corvin · Kantor Jaksa Agung
@@ -335,7 +335,7 @@ maya: Dari berkas kita, Pak. (menutup buku acaranya) Yang belum pernah kita kiri
 > Ucapan terima kasihmu dikutip media dunia sebagai "dukungan hangat Indonesia". Klarifikasimu seminggu kemudian dimuat di halaman tujuh.
 ! Diam di forum internasional dapat ditafsirkan sebagai persetujuan. Sikap yang jelas dan sesuai kewenangan lebih aman.
 < you: Terima kasih. Indonesia menghargai upaya ini.
-< narrator: Kamu duduk kembali. Dari jauh, Varga mengangguk seperti orang yang menerima tanda tangan.
+< narrator: Kamu duduk kembali. Dari jauh, Varga mengangguk, seolah baru saja menerima tanda tanganmu.
 * [1 i-3 l-1] Nyatakan Indonesia siap menjadi mitra percontohan. Dari dalam, kita bisa mengawasi cara mereka bekerja.
 > Pernyataanmu menjadi berita utama. Di Jakarta, Presiden menelepon pukul tiga pagi waktu Jenewa. "Sejak kapan Jaksa Agung menandatangani perjanjian internasional?"
 ! Jaksa Agung tidak berwenang menyatakan komitmen negara dalam perjanjian internasional.

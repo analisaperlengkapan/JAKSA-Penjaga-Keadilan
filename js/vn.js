@@ -397,6 +397,8 @@
         s.optionOrders = {};
         if (s.phase === 'choice' || s.phase === 'outcome' || s.phase === 'dialogue') {
           s.phase = 'chapter'; s.beat = 0; s.seg = 'open'; s.decision = 0; s.outcome = null; s.lastDelta = null;
+        } else if (s.phase === 'epilogue') {
+          s.epi = 0;
         }
       }
       if (s.pendingEnding && !endingById[s.pendingEnding]) s.pendingEnding = null;

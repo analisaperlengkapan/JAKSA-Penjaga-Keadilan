@@ -57,7 +57,7 @@ sinta: Besok ada dokter lain, dan pulpen yang sama.
 > dr. Sinta menatapmu seperti menatap pasien yang tidak bisa diselamatkan. Ia tidak menandatangani. Ia juga tidak pernah lagi menghubungimu.
 ! Menyarankan saksi ikut menandatangani dokumen palsu berarti mendorong tindak pidana pemalsuan.
 < you: Tanda tangani dulu. Dokter selamat, keluarga Dokter selamat. Nanti saya usut.
-narrator: Di ujung lorong seorang ajudan Wakil Presiden sedang memilih kopi dari mesin otomat, lama sekali, seperti orang yang belum pernah melihat kopi. Ia tidak menekan tombol apa pun sampai kamu lewat.
+narrator: Di ujung lorong seorang ajudan Wakil Presiden sedang memilih kopi dari mesin otomat, lama sekali, untuk mesin yang hanya punya tiga tombol. Ia tidak menekan tombol apa pun sampai kamu lewat.
 
 === 5302 | Hasil Darah
 @place Rumah Sakit Pusat Nasional · Laboratorium
@@ -353,7 +353,7 @@ brenner: Satu pertanyaan, karena Bapak sopan. Berapa lama sebuah negara boleh be
 @focus Pembuktian di Mahkamah Konstitusi dan pentingnya rantai bukti yang terdokumentasi.
 @note DPR meminta Mahkamah Konstitusi memeriksa pendapatnya bahwa Wakil Presiden melakukan pelanggaran hukum. Kejaksaan diminta menghadirkan bukti dan saksi.
 narrator: Sembilan hakim konstitusi duduk di bawah lambang Garuda. Kursi pengunjung penuh. Di meja kuasa hukum Wakil Presiden, Hadi Prasetyo merapikan dasinya, seperti belasan tahun lalu di Pengadilan Negeri Waringin.
-narrator [?dpr_dilayani]: Di meja kuasa DPR, map-map dari Kejaksaan berderet menurut nomor. Hadi sudah menghitungnya dua kali sebelum sidang dibuka.
+narrator [?dpr_dilayani]: Di meja kuasa DPR, map-map dari Kejaksaan berderet menurut nomor. Hadi sudah menghitungnya sebelum sidang dibuka, dan kelihatannya jumlahnya tidak ia sukai.
 hadi: Yang Mulia, Nota Kesepahaman ini diserahkan oleh seorang kepala staf yang sakit hati, kepada Jaksa Agung yang pernah ia bantu selama sebelas tahun. Bagaimana kita tahu ini bukan rekayasa?
 narrator: Ia benar, dan ia tahu bahwa ia benar. Dua ratus orang di kursi pengunjung menoleh kepadamu bersamaan.
 narrator [?kirana_tewas]: Saksi kuncinya sudah tiada. Yang tersisa hanya berita acara yang ia tandatangani sebelum tewas di tangga rumah aman.
