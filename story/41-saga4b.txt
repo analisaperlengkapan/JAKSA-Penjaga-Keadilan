@@ -492,43 +492,101 @@ ibu: Yang lengan kanannya sudah Ibu perbaiki. Kalau bertemu orang yang kamu belu
 
 @@ENDING sahabat_dilindungi | Sahabat yang Dilindungi | early
 Kamu menutupi pengakuan Dimas. Meridian Trust menyimpan rekaman percakapan kalian di atap, dan sejak hari itu kamu milik mereka.
-epi narrator: Tangkapan layar itu terbit di media tiga bulan kemudian. Kamu dan Dimas diperiksa bersama. Tidak ada lagi yang bisa kamu lindungi.
-epi dimas: Saya minta kamu melindungi saya, dan kamu melakukannya. Itu kesalahan terbesar kita berdua.
-epi merpati: "Kesetiaan yang menutupi kejahatan bukan kesetiaan. Itu borgol yang kamu pakai sendiri."
+@place Gedung Bundar · Ruang Pemeriksaan
+@time Tiga bulan kemudian
+epi narrator: Kalian diperiksa di dua ruangan yang bersebelahan. Dindingnya tipis. Kamu bisa mendengar Dimas batuk, dan kamu tahu dari batuknya bahwa ia tidak tidur.
+epi maya: Saya yang diminta memeriksa Bapak. Saya sudah menolak dua kali. (menyalakan perekam, lalu tidak langsung bertanya) Di foto ini ada dua gelas teh di pagar atap. Tehnya tidak diminum. Bapak ingat?
+epi you: Saya ingat.
+epi maya: Tanggal empat log cadangan dihapus dari akun Bapak. Pukul dua pagi. Kenapa pukul dua, Pak?
+epi you: Saya kira tidak ada yang bangun.
+@place Gedung Bundar · Lorong Ruang Pemeriksaan
+@time Sore itu
+epi dimas: (dikawal, melewatimu, meminta waktu satu menit) Saya naik ke atap itu untuk menyerah. Saya bawa teh supaya tangan saya ada kerjaannya. Terus kamu bilang tidak pernah ada yang terjadi.
+epi you: Saya memikirkan Alya.
+epi dimas: Saya juga. Setiap malam. Itu yang dulu mereka pakai kepada saya. (borgolnya beradu) Sekarang dia punya ayah di dalam dan om di dalam. Kamu tahu siapa yang menjemputnya sekolah kemarin? Orang yayasan.
+epi merpati: "Kamu tidak dibeli. Kamu bahkan tidak ditawar. Kamu memberikannya, karena sayang. Mereka menghemat banyak sekali."
 
 @@ENDING palu_dibeli | Palu yang Dibeli | early
 Kamu menerima "bantuan gratis" Teddy untuk memenangkan kasasi. Namamu tercatat di buku makelar perkara.
-epi narrator: Putusan kasasi yang kamu menangkan dibatalkan dalam peninjauan kembali. Menteri Iskandar dan Lintang bebas.
-epi maya: Ia menawarkan hal yang sama ke dua pihak, Pak. Bedanya, pihak sana merekam pembicaraannya.
-epi teddy: Saya menjual kesan, Pak. Anda membelinya. Itu bisnis.
+@place Gedung Bundar · Ruang JAM Pidsus
+@time Satu tahun kemudian
+epi narrator: Buku catatan Teddy Kurniawan disita dalam perkara lain. Isinya dua kolom, seperti buku warung: siapa membayar, dan siapa menerima "bonus". Namamu ada di kolom kedua, halaman tiga, dengan tulisan tangan yang bagus sekali.
+epi maya: Dia mencatat tanggal, jam, sama kutipannya. (membacakan) "Kalau memang gratis, silakan. — JAM Pidsus." Dia memberi tanda bintang, Pak. Itu satu-satunya bintang di buku ini.
+epi you: Kita menang karena buktinya kuat. Kamu tahu itu. Kamu yang menyusunnya.
+epi maya: Saya tahu. Hakim agungnya juga tahu. Sekarang coba Bapak buktikan.
+@place Lapas Kelas I · Ruang Kunjungan
+@time Bulan berikutnya
+epi teddy: Pak Jaksa! Maaf tempatnya sempit. (menarikkan kursi untukmu, masih seperti tuan rumah) Saya mau meluruskan sesuatu. Saya tidak pernah menghubungi satu hakim pun. Tidak perlu. Saya cuma menebak, terus saya jual tebakannya.
+epi you: Jadi kasasi itu…
+epi teddy: Murni! Menang sendiri! (tertawa, benar-benar senang) Itu lucunya. Bapak tidak membeli apa-apa. Tapi Bapak mau. Di pengadilan, itu lebih mahal.
+epi narrator: Putusan itu diuji lagi lewat peninjauan kembali, dan orang-orang yang dulu kamu tuntut dengan bukti yang sah keluar lewat pintu depan. Lintang mengirim karangan bunga ke kantormu. Pitanya bertuliskan "gratis".
 
 @@ENDING wajah_runtuh | Wajah yang Runtuh | early
 Kamu melawan video palsu dengan cara yang membuatnya tampak asli. Penghapusan, tekanan, dan bantahan tanpa prosedur.
-epi narrator: Pemeriksaan akhirnya membuktikan video itu palsu. Tetapi upayamu menghapusnya terbukti nyata. Kamu diberhentikan dari jabatan.
-epi johan: Saya hanya membuat video dua puluh detik. Sisanya Anda kerjakan sendiri.
-epi bagas [?bagas_pulih]: Saya bisa membuktikan video itu palsu dalam seminggu, Pak. Bapak tidak mau menunggu seminggu.
+@place Gedung Bundar · Ruang Pemeriksaan
+@time Satu bulan kemudian
+@wear you-2-sipil
+epi narrator: Hasil laboratoriumnya bagus. Wajah di video itu buatan mesin, suaranya buatan mesin, dan kancing ketiganya miring dua milimeter. Pemeriksa membacakannya sampai habis. Lalu ia membuka map yang kedua.
+epi narrator: Map yang kedua tidak buatan mesin. Isinya sebelas telepon ke redaksi, tiga pesan suara, dan satu kalimatmu yang disalin utuh: "Bilang saja ini demi kepentingan negara."
+epi nadia: Saya sudah bicara dengan ahli di empat kampus. Saya mau menulis bahwa kamu dijebak. Beritanya tinggal menunggu cetak. (meletakkan ponselnya di meja) Lalu kawanmu menelepon atasan saya. Suaranya asli, {nama}. Yang ini asli.
+epi johan: (di lorong, memegang sikumu dengan prihatin) Dua puluh detik. Cuma itu yang mereka buat, siapa pun mereka. Tiga puluh hari berikutnya Anda kerjakan sendiri. Saya sedih sekali melihatnya.
+@place Rumah Ibu · Rengasgede
+@time Minggu berikutnya
+epi ibu: Ibu kan sudah bilang itu bukan kamu.
+epi you: Iya, Bu.
+epi ibu: Terus kenapa yang dicabut malah orang yang bilang itu kamu? (menggunting benang, memandangmu dari atas kacamata) Kalau ada noda, dicuci. Jangan kainnya digunting.
 
 @@ENDING kursi_staf_ahli | Kursi Staf Ahli | early
 Kamu menukar kebenaran tentang "orang Kejaksaan" dengan satu malam yang tenang. Pemilik telepon itu kini tahu kamu bisa diajak diam.
-epi narrator: Tiga bulan kemudian kamu "dipromosikan" menjadi Staf Ahli Jaksa Agung. Ruangan lebih luas, tanpa satu pun berkas perkara.
-epi johan: Anda orang baik, Pak. Orang baik selalu kami tempatkan di ruangan yang nyaman.
-epi paulus: Saya menyimpan rekaman itu dua belas tahun. Anda menyimpannya dua minggu.
-epi heru: (surat tanpa nama, bertahun-tahun kemudian) Malam itu saya hampir bicara, Pak. Bapak yang menyuruh saya lupa.
+@place Gedung Bundar · Ruang Staf Ahli
+@time Tiga bulan kemudian
+epi narrator: Ruangannya dua kali lebih luas. Karpetnya baru. Ada tiga telepon di meja, dan tidak satu pun pernah berdering. Kamu membuka semua laci di hari pertama dan menemukan satu klip kertas.
+epi johan: Betah? (membetulkan lukisan yang tidak miring) Anda tahu, tidak semua orang bisa diajak bicara baik-baik. Waktu itu saya menelepon, dan Anda menjawab, "Hanya urusan administrasi." Saya langsung tahu kita akan cocok.
+epi you: Rekaman Hakim Agung Paulus. Salinannya di laboratorium. Bapak tahu apa yang terjadi dengannya?
+epi johan: Rusak waktu migrasi data. Sayang sekali. (menutup pintu dari luar, pelan sekali) Pendingin ruangannya kalau terlalu dingin, bilang saja.
+epi paulus: (surat, tulisan tangan) Saudara, saya menyimpan rekaman itu dua belas tahun, di bawah tumpukan majalah, karena saya menunggu orang yang tidak takut. Saya titipkan kepada Saudara. Bertahannya dua minggu.
+@place Gedung Bundar · Lantai Dasar
+@time Tahun terakhirmu
+epi heru: (sudah tidak memakai tanda pengenal) Hari ini saya pensiun, Pak. Saya cuma mau bilang. Malam itu bibir saya sudah bergerak. Bapak lihat, kan? Saya sudah mau menyebut namanya.
+epi you: Saya kira saya melindungi Bapak.
+epi heru: Saya juga kira begitu. Lima tahun ini saya tetap mengantar surat beliau. (memberimu amplop cokelat, kosong) Ini yang malam itu jatuh di karpet. Isinya sudah lama tidak ada.
 
 @@ENDING s4_dahan_teguh | Dahan yang Teguh | saga:s4 | I>=78 ?b_johan_pesan ?b_meridian_trust !baskara_deal #3:wiratama_disidik,dimas_jc,alya_aman,b_rekaman_paulus,catatan_dijaga,johan_kpk,taat_pemeriksaan,utusan_dilaporkan
 Kamu bertahan di dahan yang paling diterpa angin: konglomerat, menteri, makelar pengadilan, sahabat, dan atasanmu sendiri. Kamu jatuh sekali, karena wajah palsu, dan berdiri lagi karena prosedur yang kamu jaga.
-epi narrator: Kamu memilih tetap menjadi JAM Pidsus. Perkara Wiratama berjalan lambat, tetapi tidak pernah berhenti.
-epi dimas: (surat dari lapas) Alya bertanya kenapa Om tidak pernah datang. Saya bilang Om sedang menjaga jantung banyak orang lain. Datanglah sekali.
-epi merpati: "Kamu tidak datang ke Jalan Merdeka. Tidak apa-apa. Aku akan tetap mengawasi dahanmu, dari tempat yang lebih tinggi."
+@place Lapas Kelas I · Ruang Kunjungan
+@time Dua tahun kemudian
+epi narrator: Dimas lebih kurus dan lebih rapi. Ia membawa selembar kertas gambar yang dilipat delapan, dan membukanya dengan kuku supaya tidak sobek di lipatannya.
+epi dimas: Alya sudah bisa menggambar kaki. Dua. Lihat. (menunjuk sosok paling tinggi) Ini kamu. Yang ini saya, di belakang garis-garis. Dia bilang garis itu hujan.
+epi you: Kamu bilang apa?
+epi dimas: Saya bilang, hujannya empat tahun lagi. (tertawa sedikit, lalu tidak) Datangnya jangan setahun sekali. Saya punya bahan lelucon yang basi semua, tidak ada yang mau dengar.
+@place Gedung Bundar · Ruang JAM Pidsus
+@time Malam itu
+epi maya: Wiratama Group mengajukan saksi yang keenam puluh. Hadi bilang masih ada empat puluh lagi. (menjatuhkan jadwal sidang di mejamu) Mereka menunggu Bapak pensiun.
+epi you: Kapan saksi yang terakhir?
+epi maya: Delapan bulan sesudah Bapak pensiun. Mereka menghitungnya. (duduk, membuka buku catatannya) Jadi saya juga menghitung. Saya baru pensiun dua puluh dua tahun lagi.
+epi narrator: Di asbak masih ada bekas kertas yang kamu bakar. Tidak pernah ada surat lagi. Kadang-kadang, sekitar pukul tujuh malam di hari Rabu, kamu melihat ke jam dan memikirkan sebuah meja di Jalan Merdeka Selatan, dengan dua cangkir di atasnya.
+epi narrator: Di kaca jendela seberang, seekor merpati hinggap, melihat ke dalam cukup lama, lalu terbang lebih tinggi.
 
 @@ENDING s4_jam_pidsus | Jaksa Agung Muda | saga:s4 | I>=60
 Kamu menjadi Jaksa Agung Muda Tindak Pidana Khusus yang dikenal karena berita acaranya yang membosankan dan putusannya yang bertahan sampai kasasi.
-epi narrator: Beberapa perkara besar selesai. Beberapa nama besar tetap di luar jangkauan, termasuk satu yang logonya huruf W emas.
-epi maya: Bapak mengajari saya bahwa perkara besar dimenangkan di berita acara, bukan di konferensi pers.
-epi narrator: Kamu pensiun sebagai JAM Pidsus. Di pesta perpisahan, seseorang menepuk bahumu dua kali, dan kamu menoleh terlalu cepat.
+@place Gedung Bundar · Aula
+@time Enam tahun kemudian
+epi narrator: Pesta perpisahanmu sederhana. Kue tar, organ tunggal, dan pidato Jaksa Agung yang memuji berita acaramu sebagai yang paling membosankan sepanjang sejarah korps. Semua orang tertawa. Tidak satu pun berita acara itu pernah dibatalkan hakim.
+epi maya: Waktu saya baru di sini, Bapak menyuruh saya mengulang satu berita acara lima kali, karena saya menulis "sekitar pukul sepuluh". Saya menangis di toilet. (mengangkat gelasnya) Tahun lalu saya menyuruh anak buah saya mengulang enam kali.
+epi hasan: Di kampus saya bacakan putusanmu sebagai penutup kuliah. Mahasiswa mengeluh tidak ada dramanya. Saya bilang, justru itu nilainya.
+epi narrator: Televisi di pojok aula menyala tanpa suara. Sebuah gedung diresmikan. Di puncaknya ada huruf W berlapis emas, dan orang yang menggunting pitanya tidak menoleh ke kamera.
+epi you: Itu di mana, Maya?
+epi maya: Tidak jauh, Pak. Dari ruangan Bapak kelihatan, kalau tirainya dibuka.
+epi narrator: Waktu bersalam-salaman, seseorang di belakangmu menepuk bahumu dua kali. Kamu berbalik terlalu cepat sampai kuenya hampir jatuh. Ternyata hanya petugas katering, bertanya apakah piringmu sudah boleh diambil.
 
 @@ENDING s4_dahan_patah | Dahan yang Patah | saga:s4
 Kamu sampai di dahan, tetapi beberapa keputusan membuatnya patah di tempat yang paling rapuh.
-epi narrator [?baskara_deal]: Wiratama Group meresmikan smelter terbesar di Asia Tenggara. Kamu tidak diundang. Kamu tidak perlu diundang.
-epi narrator: Kamu dipindahkan ke jabatan fungsional menjelang pensiun. Tidak ada yang memecatmu. Tidak ada yang perlu.
-epi hasan: Di dahan, angin tidak pernah berhenti. Yang bisa kita lakukan hanyalah memilih ke arah mana kita condong.
+@place Gedung Bundar · Ruang Kerja
+@time Dua tahun kemudian
+epi narrator: Tidak ada yang memecatmu. SK-nya memakai kata "pengabdian" tiga kali. Kamu menjadi jaksa fungsional, dengan meja di ruangan berisi enam meja lain, semuanya milik orang yang dulu juga pernah penting.
+epi narrator [?baskara_deal]: Wiratama Group meresmikan smelter terbesar di Asia Tenggara. Undangannya sampai ke mejamu, tebal, dengan namamu ditulis tangan. Di sudut bawah ada tambahan kecil: "Masih ingat kawan."
+epi narrator [!baskara_deal]: Lintang bebas. Iskandar menulis buku. Baskara Wiratama tidak menulis apa-apa. Namanya muncul di halaman ucapan terima kasih buku Iskandar, di antara nama istri dan nama anjingnya.
+epi hasan: Kamu tahu bedanya dahan sama ranting? (sudah tua, masuk tanpa permisi, membawa jeruk) Ranting patah tidak kedengaran. Dahan patah, orang satu kampung keluar rumah.
+epi you: Tidak ada yang keluar rumah, Pak.
+epi hasan: Tidak ada. (mengupas jeruknya, memberimu separuh) Itu yang saya pikirkan sepanjang jalan ke sini.
+epi narrator: Kalian menghabiskan jeruk itu tanpa bicara. Bijinya kamu kumpulkan di atas nota dinas yang sudah tidak berlaku. Waktu Hasan pulang, kamu memasukkan satu biji ke dalam pot tanaman kantor. Entah kenapa. Tidak ada yang melihat.

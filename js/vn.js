@@ -1646,7 +1646,8 @@
     advance: advance,
     proceed: function () { var b = $('btn-next'); if (b) b.click(); },
     begin: function () { var b = $('btn-begin'); if (b) b.click(); },
-    start: startNew
+    start: startNew,
+    end: function (id) { els.chapter.hidden = true; beginEnding(endingById[id]); }
   };
 
   // Halaman unduhan tidak ikut dibungkus ke dalam aplikasi Android dan Windows.

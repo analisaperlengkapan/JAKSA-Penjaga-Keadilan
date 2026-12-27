@@ -598,7 +598,7 @@ epi maya: (berlutut di jalan berbatu, tangannya tidak mau lepas dari seragammu) 
 epi wibisono: Siapa yang tertembak? (melihat, lalu lama tidak bersuara) Saya sebenarnya mau menyerah, Nak. Saya menunggu ada yang mengetuk.
 @place TPU Rengasgede
 @time Tiga hari kemudian
-epi dimas: Saya mengangkat peti Bu Endah bulan November. Sekarang kamu. (memegang sapu tangan yang sudah tidak berguna) Alya bertanya apa Om juga naik tangga yang tinggi. Saya jawab iya. Saya bilang Om lari.
+epi dimas: Saya mengangkat peti Bu Endah belum setahun yang lalu. Sekarang kamu. (memegang sapu tangan yang sudah tidak berguna) Alya bertanya apa Om juga naik tangga yang tinggi. Saya jawab iya. Saya bilang Om lari.
 epi narrator: Ibu memeriksa seragam itu untuk terakhir kalinya sebelum petinya ditutup. Ada satu lubang kecil di dada kiri. Ia mengeluarkan jarum dari kerah bajunya, dan semua orang menunggu, dan tidak ada satu pun pejabat yang berani melihat jam.
 epi ibu: Dari luar tidak kelihatan. (menggigit putus benangnya) Tapi dia pasti tahu.
 epi merpati: "Aku mengirim surat ke alamat yang sudah kosong. Kamu berlari ke arah yang benar. Tidak ada yang mengajarimu bahwa itu juga bisa ditunggu."

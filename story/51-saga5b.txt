@@ -462,49 +462,122 @@ narrator: Minggu malam itu telepon Ibu tidak datang. Kamu menunggu sampai pukul 
 
 @@ENDING sangkar_emas | Sangkar Emas | early
 Kamu menerima tawaran Merpati. Setiap perkara yang kamu buka sejak malam itu sudah dipilihkan untukmu.
-epi narrator: Dua tahun kemudian orang yang ia dukung memenangkan negeri ini, dan kamu mendapat kursi yang tidak pernah kamu minta. Pelantikanmu meriah.
-epi kirana: Kamu tidak pernah melanggar hukum, dan itu yang paling kusukai darimu. Kamu hanya tidak pernah memilih sendiri.
-epi narrator: Di laci kerjamu ada tumpukan amplop bercap merpati. Kamu tidak lagi membukanya. Kamu sudah tahu isinya: nama berikutnya.
+@place Rumah Dinas Jaksa Agung · Ruang Kerja
+@time Dua tahun kemudian
+epi narrator: Pelantikanmu meriah. Ibu duduk di baris kedua dan tidak bertepuk tangan, karena tangannya memegang tas. Presiden yang baru menyalamimu sambil menyebut nama Ibu dengan lengkap. Kamu tidak pernah memberitahukannya.
+epi narrator: Di laci ada dua belas amplop bercap merpati biru. Yang ketiga belas datang pagi ini. Kamu tidak perlu membukanya lagi. Lama-lama kamu bisa merasakan nama di dalamnya dari tebal kertasnya.
+epi kirana: Gubernur. Yang di selatan itu. Buktinya asli, seperti biasa. Kamu boleh memeriksanya tiga kali.
+epi you: Kalau saya periksa lawannya juga?
+epi kirana: Silakan. (mengaduk tehnya) Kamu bebas. Sejak dulu kamu bebas. Kamu hanya belum pernah sempat, ya?
+@place Gedung Bundar · Ruang Arsip
+@time Malam itu
+epi narrator: Kamu meminta daftar semua perkara besar dua tahun terakhir, lalu mewarnai peta dengan spidol merah untuk setiap pejabat yang jatuh. Maya membantumu tanpa bertanya. Pukul satu malam kalian berdiri melihat hasilnya.
+epi maya: Rapi sekali, Pak. (suaranya datar) Seperti ada yang menyiangi kebun.
+epi narrator: Ada satu kabupaten kecil yang tetap putih, karena kamu lupa. Kamu membuka tutup spidol, lalu berhenti, karena tidak ingat apakah kamu lupa, atau apakah tidak ada yang mengirimkannya.
 
 @@ENDING arsip_merah | Arsip Merah | early
 Kamu memakai rahasia tiga ribu orang untuk menekan mereka. Semua berjalan lancar, sampai seseorang memakai cara yang sama terhadapmu.
-epi narrator: Setahun kemudian, sebuah folder baru muncul di server yang tidak kamu kenal. Namanya: "MERAH-2". Profil pertamamu kini penuh.
-epi citra [?citra_dilindungi]: Saya melapor karena tidak ingin ada orang yang memegang arsip itu. Ternyata Bapak juga orang.
-epi kirana: Sudah kubilang: pakai, atau orang lain yang akan memakainya. Aku tidak bilang keduanya tidak bisa terjadi sekaligus.
+@place Gedung Bundar · Ruang Tanpa Jendela
+@time Satu tahun kemudian
+epi narrator: Setahun yang bagus. DPR meloloskan anggaranmu tanpa rapat. Tiga hakim mengundurkan diri sebelum kamu selesai menyebut nama mereka. Kamu hanya perlu mengangkat telepon dan berkata, "Kita sama-sama tahu, kan?"
+epi narrator: Lalu pagi ini Maya memintamu turun. Di layar ada folder baru, di server yang bukan milikmu. Namanya "MERAH-2".
+epi maya: Profil Bapak yang pertama. (tidak duduk di sebelahmu) Dulu isinya satu baris. "Belum ditemukan. Pantau." Sekarang sebelas halaman. Semua yang di situ Bapak lakukan sesudah kita membuka arsip ini.
+epi you: Siapa yang membuatnya?
+epi maya: Saya tidak tahu, Pak. Rizal Fahmi bilang bukan dia. Suaranya senang sekali waktu bilang begitu.
+epi citra [?citra_dilindungi]: Waktu saya melapor dulu, ibu saya bertanya apa saya tidak takut. Saya bilang, ada orang yang akan menutupnya. (memandang layar itu) Ibu saya ada di halaman tujuh, Pak. Sebagai "tekanan yang disarankan" terhadap saya. Yang menambahkan kantor Bapak.
+@place Rumah Dinas · Ruang Keluarga
+@time Malam itu
+epi kirana: (telepon) Sudah kubilang, pakai, atau orang lain yang akan memakainya. Kamu lupa bertanya apakah bisa dua-duanya. (jeda) Mereka mau bertemu hari Kamis. Datang saja. Mereka tidak akan meminta apa-apa. Kali pertama biasanya tidak.
 
 @@ENDING kudeta_kertas | Kudeta Selembar Kertas | early
 Kamu menandatangani pendapat hukum yang mengosongkan kursi Presiden yang sebenarnya masih bisa pulih.
-epi narrator: Presiden Arifin siuman keesokan harinya. Krisis konstitusi berlangsung enam bulan. Kamu diberhentikan, dan pendapat hukummu menjadi bahan kuliah tentang apa yang tidak boleh dilakukan jaksa.
-epi sinta [?sinta_dilindungi]: Saya menolak menandatangani draf medis itu. Saya kira Kejaksaan juga akan menolak.
-epi arifin: Saya hampir mati dua kali. Sekali karena stroke, sekali karena tanda tangan Anda.
+@place Rumah Sakit Kepresidenan · Kamar Rawat
+@time Pagi berikutnya · 09.10
+epi narrator: Presiden bangun pukul sembilan. Ia meminta pensil, segelas air, dan televisi. Perawat memberikan dua yang pertama dan pura-pura tidak menemukan remote-nya.
+epi arifin: Siapa yang duduk di kursi saya? (menulis sesuatu di pinggir koran, pelan, karena tangan kanannya belum menurut) Saya hanya tidur, Dokter. Kapan tidur jadi berhalangan tetap?
+epi sinta [?sinta_dilindungi]: Saya tidak menandatangani drafnya, Pak. Saya menulis "membaik". Saya kira Kejaksaan akan bertanya kepada saya dulu.
+epi arifin: Lalu apa kata Kejaksaan?
+@place Mahkamah Konstitusi · Ruang Sidang
+@time Empat bulan kemudian
+@wear you-3-sipil
+epi narrator: Sidangnya terbuka. Pendapat hukummu ditampilkan di layar sebesar dinding, dengan tiga kata tambahan tulisan tanganmu yang berakhir tanpa kalimat: "dengan catatan bahwa".
+epi narrator: "Catatannya apa?" tanya hakim ketua. Ia bertanya dengan sopan. Ruangan itu menunggu, dan delapan juta orang di rumah juga menunggu, dan kamu masih belum menemukannya.
+epi hartono: (di kursi sebelah, tenang, melipat serbet kertas) Saya hanya meminta pendapat, Yang Mulia. Saya bukan ahli hukum. Beliau yang ahli.
+epi narrator: Krisis itu berakhir sesudah enam bulan. Pendapat hukummu dicetak di buku ajar semester tiga, lengkap dengan tulisan tangannya. Di bawahnya ada soal latihan: "Lengkapilah catatan tersebut."
 
 @@ENDING kekebalan_dilanggar | Kekebalan yang Dilanggar | early
 Kamu menangkap seorang diplomat yang berkekebalan. Kebenaran tentang infus Presiden tenggelam di bawah krisis diplomatik.
-epi narrator: Arvena membawa perkara itu ke forum internasional. Indonesia meminta maaf. Brenner pulang sebagai pahlawan di negaranya.
-epi brenner: Terima kasih, Bapak. Anda melakukan pekerjaan yang tidak bisa dilakukan sepuluh agensi humas: membuat saya menjadi korban.
-epi arifin: Saya memilih Anda karena Anda mengikuti aturan, bahkan ketika aturan itu tidak menyenangkan. Apa yang terjadi?
+@place Gedung Bundar · Ruang Tahanan Sementara
+@time Pagi berikutnya · 10.00
+epi narrator: Sebelas jam. Brenner menolak pengacara, menolak sarapan, dan menerima dengan senang hati tawaran untuk difoto. Ia merapikan rambutnya dulu dengan tangan yang diborgol.
+epi brenner: Bapak tahu berapa lama agensi humas kami menyiapkan rencana untuk mengalihkan cerita infus itu? Enam minggu. Tiga lapis. (menyodorkan pergelangan tangannya supaya dibuka) Kami tidak jadi memakainya.
+@place Kementerian Luar Negeri · Ruang Krisis
+@time Sore itu
+epi boni: Arvena menarik duta besar pukul dua. Pukul tiga perjanjian dagang. Pukul empat delapan negara lain, yang tidak punya urusan apa-apa, menyatakan prihatin. (meletakkan kertas terakhir) Menarik sekali, Pak.
+epi you: Orang itu mencoba membunuh Presiden, Pak Menteri.
+epi boni: Saya tahu. Bapak tahu. Coba cari satu koran hari ini yang memuatnya.
+@place Istana Negara · Ruang Kerja Presiden
+@time Seminggu kemudian
+epi arifin: Saya harus menandatangani permintaan maaf. (pensilnya berhenti di atas kertas) Kepada negara orang yang menaruh sesuatu di infus saya. Tolong pegangkan kertasnya. Tangan kanan saya belum bisa menekan.
+epi narrator: Kamu memegangkannya. Brenner pulang dengan pesawat kenegaraan, melambaikan tangan di anak tangga paling atas, dan televisi di seluruh dunia menayangkan pergelangan tangannya dari dekat.
 
 @@ENDING kunci_paksa | Kunci yang Dipaksa | early
 Kamu membuka rahasia terdalam Proyek Cermin dengan cara yang membuat semua isinya tidak bisa dipakai.
-epi narrator: Praperadilan dikabulkan. Bukti dari kunci itu dinyatakan tidak sah, dan pengacara Kilat Data memajang foto Ruang Dingin 7 di setiap sidang berikutnya.
-epi rennard: Terima kasih, Pak. Anda membuka kunci kami, lalu membuangnya sendiri. Kami tidak perlu melakukan apa pun.
-epi citra: Saya mempertaruhkan ibu saya untuk bukti itu, Pak. Bapak mempertaruhkannya untuk dua jam.
+@place Pengadilan Negeri Jakarta · Ruang Sidang
+@time Tiga minggu kemudian
+epi narrator: Foto itu diambil dari ketinggian lutut. Rennard duduk di lantai ruang server, tanpa jas, uap keluar dari mulutnya. Di sudut kanan atas tampak setengah badanmu, berdiri, melihat arloji.
+epi hakim: Pukul berapa Pemohon ditawari pengacara?
+epi narrator: Penyidik termudamu bangkit dari bangku saksi. Kamu menggeleng sedikit. Ia melihatmu menggeleng, dan majelis juga melihatnya.
+epi narrator: "Tidak ditawari, Yang Mulia," katanya. "Saya yang memegang jaketnya. Beliau memintanya empat kali." Ia baru setahun lulus diklat. Kamu yang memberi ceramah di wisudanya.
+epi rennard: (seusai sidang, menyalamimu) Isi "MEJA" itu luar biasa, Pak. Nama, tanggal, semuanya. Bapak satu-satunya orang di luar jaringan kami yang pernah membacanya. (memakai jasnya) Dan Bapak tidak boleh menyebutkannya di mana pun.
+@place Gedung Bundar · Lorong
+@time Malam itu
+epi citra: Saya yang memberi tahu Bapak ruangan itu ada. Sejak saya bicara, ibu saya pindah rumah tiap dua bulan. (tidak menangis, dan itu lebih buruk) Kami menunggu setahun, Pak. Bapak cuma disuruh menunggu surat.
 
 @@ENDING s5_mahkota_hukum | Mahkota di Bawah Hukum | saga:s5 | I>=80 ?mk_bukti_kuat ?data_disegel #3:pertemuan_dicatat,jm_diblokir,citra_dilindungi,sinta_dilindungi,opini_jujur,kirana_saksi,hartono_adil,brenner_png,presiden_tahu,rennard_diperiksa
 Seorang Wakil Presiden diberhentikan melalui jalan yang diatur konstitusi, dengan bukti yang dikumpulkan tanpa satu pun jalan pintas. Kursi Presiden tetap terisi oleh orang yang dipilih rakyat, dan Arsip Merah tetap tersegel.
-epi arifin: Saya tidak memecat wakil saya. Undang-undang dasar yang melakukannya. Itu bedanya negara dengan kerajaan.
-epi kirana [!kirana_tewas]: (surat dari tahanan) Dua puluh tahun aku memilihkan musuh untuk orang lain. Kamu satu-satunya yang memilih sendiri. Hati-hati dengan Penenun. Aku hanya sekali mendengar suaranya, dan suara itu tidak terdengar seperti suara musuh.
-epi narrator [?kirana_tewas]: Di makam Kirana Adiwangsa, seseorang meletakkan setangkai melati dan amplop kosong bercap merpati. Kamu tidak pernah tahu siapa.
-epi narrator: Di laci kerjamu, agenda kecil Endah dan amplop bercap tenun. Kamu menutup laci itu, dan memutuskan untuk tidak berhenti di sini.
+@place Istana Negara · Ruang Kerja Presiden
+@time Satu tahun kemudian
+epi arifin: Lihat ini. (membuka gulungan kertas: gambar jembatan, setengah selesai) Tangan kanan saya sudah bisa menarik garis lurus. Dokter bilang mukjizat. Saya bilang penggaris.
+epi arifin: Orang memuji saya karena memecat Hartono. Saya tidak memecat siapa-siapa. Saya membaca putusannya di televisi, seperti semua orang. Itu yang saya sukai.
+epi you: Beliau mengirim surat dari rumah tahanan. Minta dipinjami buku.
+epi arifin: Buku apa?
+epi you: Undang-Undang Dasar.
+@place Rutan Kejaksaan · Ruang Kunjungan
+@time Hari yang sama
+epi kirana [!kirana_tewas]: Tidak ada yang memilihkan siapa pun untukku di sini. Aku harus memilih sendiri mau duduk di mana waktu makan. (hampir tertawa) Kamu tahu itu butuh dua minggu?
+epi kirana [!kirana_tewas]: Suara yang di atas kami itu, aku hanya sekali mendengarnya. Tidak terdengar seperti musuh. Sebelum menjawab ia menulis dulu, bunyi pulpennya kedengaran. (memandangmu sebentar) Kalau kamu memang tidak mau tahu, lupakan aku pernah bilang.
+epi narrator [?kirana_tewas]: Kursi di seberangmu kosong. Kamu meminta ruangan itu setiap tahun, pada tanggal yang sama, selama sepuluh menit. Petugas tidak pernah menanyakan alasannya. Di meja, kamu menaruh amplop bercap merpati, dan membawanya pulang lagi.
+@place Rumah Dinas Jaksa Agung · Ruang Kerja
+@time Malam itu
+epi narrator: Abu amplop itu sudah lama dibuang. Kamu masih ingat kalimatnya, dan setiap kali mengingatnya, kalimat itu berbunyi dengan suara yang sama. Kamu membuka agenda kecil di laci, melihat tujuh lingkaran di halaman belakang, lalu menutupnya sebelum sempat menghitung.
 
 @@ENDING s5_jaksa_agung | Jaksa Agung | saga:s5 | I>=62
 Kamu menjadi Jaksa Agung di masa paling genting. Tidak semua orang jatuh, tetapi kursi Presiden tidak pernah dikosongkan dengan selembar kertas.
-epi narrator [?mk_bukti_kuat]: Hartono Sasmita diberhentikan. Proses pidananya berjalan lambat, dan kamu belajar bahwa kemenangan konstitusional tidak selalu terasa seperti kemenangan.
-epi narrator [!mk_bukti_kuat]: Hartono Sasmita menyelesaikan masa jabatannya. Ia tidak pernah lagi mengundangmu minum kopi.
-epi maya: Bapak pernah bilang perkara besar dimenangkan di berita acara. Ternyata perkara terbesar dimenangkan di berita acara yang ditulis sebelas bulan sebelumnya.
+@place Gedung Bundar · Ruang Jaksa Agung
+@time Empat tahun kemudian
+epi narrator [?mk_bukti_kuat]: Hartono Sasmita divonis hari ini. Kamu menonton pembacaannya dengan suara dimatikan. Ia mengucapkan terima kasih kepada semua hakim dengan menyebut nama mereka satu per satu, dan tidak ada yang salah.
+epi narrator [!mk_bukti_kuat]: Hartono Sasmita menyelesaikan masa jabatannya sampai hari terakhir. Di upacara perpisahannya ia menyalamimu dan menanyakan kabar ibumu, lengkap dengan namanya.
+epi maya: Sudah tidak ada yang sakit di sini, Pak? (menengok ke lorong yang kosong) Tahun lalu setiap Kamis ada saja yang mengancam. Sekarang saya sampai rindu.
+epi you: Kamu masih menyimpan berita acara yang sebelas bulan itu?
+epi maya: Rangkap tiga. Yang asli sudah saya laminasi. Anak-anak baru saya suruh baca halaman empat, yang Bapak tulis "pukul 22.47" lalu Bapak coret jadi "22.46".
+@place Rumah Dinas Jaksa Agung · Ruang Kerja
+@time Malam itu
+epi narrator: Ada mimpi yang datang lagi. Ruang kecil di Waringin, bunyi hujan, seseorang menulis. Kamu selalu bangun sebelum ia mengangkat muka.
+epi narrator: Kali ini kamu tidak tidur lagi. Kamu duduk di tepi ranjang sampai subuh, dengan sebuah pertanyaan yang tidak pernah kamu masukkan ke berkas mana pun, karena sekali diberi nomor, pertanyaan itu harus dijawab.
 
 @@ENDING s5_mahkota_utuh | Mahkota yang Utuh | saga:s5
 Kamu sampai di kursi tertinggi Kejaksaan, tetapi mahkota yang kamu kejar tetap utuh, dan tangan-tangan di atasnya tidak pernah terlihat.
-epi narrator: Hartono Sasmita kembali tersenyum di upacara-upacara kenegaraan. Kilat Data berganti nama. Proyek Cermin, kata orang, kini dijalankan dari luar negeri.
-epi arief: Kursi ini lebih dingin dari kelihatannya. Saya sudah memperingatkan Anda.
-epi narrator: Amplop bercap tenun datang setiap tahun di hari pelantikanmu. Isinya selalu sama: "Kamu baru memotong satu dahan."
+@place Istana Negara · Halaman
+@time Dua tahun kemudian
+epi narrator: Upacara kenegaraan. Hartono Sasmita berdiri dua langkah di sebelah kiri Presiden, sabar, tidak pernah melihat arloji. Ia menyapa semua orang dengan nama kecil mereka, termasuk pembawa payung.
+epi hartono: Bapak Jaksa Agung kelihatan lelah. (menepuk punggung tanganmu, ringan) Jangan terlalu keras pada diri sendiri. Waktu itu Bapak sudah berusaha. Saya selalu bilang begitu kepada semua orang.
+epi arief: (sudah pensiun, berdiri di sampingmu, tanpa menggerakkan bibir) Sekarang Anda paham kenapa saya dulu selalu berdiri di sebelah tiang.
+epi you: Kenapa, Pak?
+epi arief: Ada yang bisa dipegang.
+@place Kawasan Industri Cikarang
+@time Minggu berikutnya
+epi narrator: Papan nama Kilat Data sudah dicopot. Bekas bautnya masih ada di tembok. Nama penggantinya lebih pendek dan lebih ramah, dan satpamnya masih satpam yang sama. Ia mengenalimu dan menunduk.
+@place Rumah Dinas Jaksa Agung · Ruang Kerja
+@time Hari pelantikanmu, setiap tahun
+epi narrator: Setiap tahun datang satu amplop. Capnya bukan merpati. Isinya tidak pernah berubah, satu kalimat, diketik, tanpa salah ketik. Kamu sudah berhenti membakarnya. Sekarang kamu menyusunnya di laci menurut tahun, dan kadang-kadang kamu membalasnya di kepala.
