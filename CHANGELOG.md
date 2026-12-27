@@ -35,6 +35,10 @@ disembunyikan. Susunan bab, poin, dan simpanan tidak berubah.
   pertama pemakaiannya (`istilah @1101 | definisi`).
 - `scripts/check-story.mjs` menolak kartu saga, akta, atau bab yang menyebut tokoh
   yang belum muncul atau jabatan yang belum dicapai.
+- **APK 12.5.0** menggantikan APK 11.0.4 di halaman unduhan. Pemasang versi 11
+  perlu menghapus aplikasi lamanya lebih dulu karena sertifikatnya berbeda.
+- Tautan "Unduh" tidak lagi tampil di dalam aplikasi Android dan Windows, karena
+  halamannya tidak ikut dibungkus.
 - Versi menjadi **12.5.0** (`versionCode 60`).
 
 ## [12.4.0] - 2026-12-27

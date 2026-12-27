@@ -107,15 +107,15 @@ Halaman unduhan: **`download.html`**
 
 APK yang saat ini tersimpan di repositori:
 
-- Berkas: [`download/JAKSA-Penjaga-Keadilan-v11.0.4.apk`](download/JAKSA-Penjaga-Keadilan-v11.0.4.apk)
-- Versi: **11.0.4** (`versionCode 54`), **masih berisi cerita lama** sebelum
-  rombak total 12
+- Berkas: [`download/JAKSA-Penjaga-Keadilan-v12.5.0.apk`](download/JAKSA-Penjaga-Keadilan-v12.5.0.apk) (± 13 MB)
+- Versi: **12.5.0** (`versionCode 60`), isinya sama dengan versi web
 - Minimum Android: **6.0 (API 23)**
-- SHA-256: lihat [`download/JAKSA-Penjaga-Keadilan-v11.0.4.apk.sha256`](download/JAKSA-Penjaga-Keadilan-v11.0.4.apk.sha256)
+- SHA-256: lihat [`download/JAKSA-Penjaga-Keadilan-v12.5.0.apk.sha256`](download/JAKSA-Penjaga-Keadilan-v12.5.0.apk.sha256)
 
-Versi kode saat ini adalah **12.5.0** (`versionCode 60`). Build ulang APK dengan
-`./scripts/build-apk.sh` (lihat **Build APK**) agar paket berisi cerita baru;
-workflow CI juga menghasilkan APK 12.5.0 sebagai artifact.
+Bila versi 11 sudah terpasang, hapus dulu aplikasi lamanya: sertifikatnya berbeda
+sehingga Android menolak pembaruan langsung. Simpanan di aplikasi lama ikut
+terhapus. Untuk membuat APK sendiri, jalankan `./scripts/build-apk.sh` (lihat
+**Build APK**).
 
 APK saat ini ditandatangani dengan sertifikat debug untuk pengujian. Untuk distribusi publik, gunakan keystore rilis sendiri (lihat bagian **Build APK**).
 
