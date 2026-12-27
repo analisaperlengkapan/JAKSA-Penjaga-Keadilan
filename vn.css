@@ -2,6 +2,7 @@
 @font-face { font-family: "Jakarta"; src: url("fonts/plus-jakarta-sans.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
 @font-face { font-family: "Marcellus"; src: url("fonts/marcellus.woff2") format("woff2"); font-weight: 400; font-display: swap; }
 :root {
+  color-scheme: dark;
   --ink: #0a1411;
   --ink-2: #11201b;
   --ink-3: #182b25;
@@ -10,8 +11,8 @@
   --line: rgba(240, 202, 106, 0.2);
   --line-2: rgba(240, 202, 106, 0.42);
   --text: #f7f1e3;
-  --muted: #b8b6a6;
-  --dim: #8b8d80;
+  --muted: #c8c5b5;
+  --dim: #a2a395;
   --gold: #f0c35a;
   --gold-2: #ffe19a;
   --gold-3: #a77f2f;
@@ -436,6 +437,7 @@ button.option:focus-visible { border-color: var(--gold); background: rgba(34, 58
 .clue p { margin: 4px 0 0; color: #51472f !important; font-size: 13.5px; line-height: 1.5; }
 .tree-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 14px; background: #0c1814; }
 .tree { display: block; min-width: 860px; width: 100%; height: auto; }
+.tree.is-narrow { min-width: 0; }
 .tree .tier-band { fill: rgba(255, 255, 255, 0.025); }
 .tree .tier-band.is-odd { fill: rgba(240, 195, 90, 0.05); }
 .tree .tier-label { fill: var(--gold); font: 400 16px var(--serif); }
@@ -445,7 +447,7 @@ button.option:focus-visible { border-color: var(--gold); background: rgba(34, 58
 .tree .node.tier-5 circle { stroke: var(--red-2); }
 .tree .node.tier-6 circle { fill: #263a55; stroke: #8fb7ec; }
 .tree .node.tier-7 circle { fill: #3a2a55; stroke: #c7a6ff; }
-.tree .node-name { fill: var(--text); font: 600 13px var(--sans); text-anchor: middle; paint-order: stroke; stroke: #0c1814; stroke-width: 4px; stroke-linejoin: round; }
+.tree .node-name { fill: var(--text); font: 600 13px var(--sans); text-anchor: middle; }
 .tree .node-mark { fill: var(--gold-2); font: 400 20px var(--serif); text-anchor: middle; }
 .tree.has-focus .node { opacity: 0.32; }
 .tree.has-focus .node.is-near { opacity: 1; }
@@ -462,7 +464,7 @@ button.option:focus-visible { border-color: var(--gold); background: rgba(34, 58
 .tree-info li span { display: block; color: #51472f; font-size: 13.5px; }
 .thread-list { margin: 0; padding: 0; list-style: none; }
 .thread-list li { padding: 8px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.06); font-size: 14px; }
-.thread-list span { display: block; color: var(--muted); font-size: 13px; }
+.thread-list span { display: block; color: #d8d4c4; font-size: 14px; }
 .career-intro { margin: 0 0 12px; color: var(--muted); font-size: 14px; }
 .ladder { margin: 0 0 8px; padding: 0; list-style: none; counter-reset: none; }
 .ladder li { position: relative; display: flex; gap: 12px; padding: 0 0 0 2px; }
