@@ -9,7 +9,7 @@
 
 @@CAST
 gunadi | Gunadi Prawira | GP | Kepala Kejaksaan Tinggi Kepulauan Sagara | Kajati | #b9b3a0 | uniform grey glasses | Dikenal ramah oleh semua orang, termasuk oleh mereka yang seharusnya takut kepadanya.
-meilani | Meilani Hutapea | MH | Asisten Pemulihan Aset · Kejati Kepulauan Sagara | Aspema | #d9a58c | uniform short | Bicaranya tajam, bukunya rapi, dan ia sudah lama tahu apa yang orang katakan di belakangnya.
+meilani | Meilani Hutapea | MH | Asisten Pemulihan Aset · Kejati Kepulauan Sagara | Asisten Pemulihan Aset | #d9a58c | uniform short | Bicaranya tajam, bukunya rapi, dan ia sudah lama tahu apa yang orang katakan di belakangnya.
 yusran | Yusran Halim | YH | Asisten Pengawasan · Kejati Kepulauan Sagara | Aswas | #8fae9b | uniform peci grey | Empat belas tahun memeriksa jaksa lain. Membuatkan kopi untuk siapa pun yang datang kedua.
 tuwo | Rasyid Tuwo | RT | Nakhoda KM Cahaya Laut 12 | Nakhoda | #7f8b96 | beard cap | Tahu semua celah patroli, dan mencatat semuanya, karena ia tidak percaya kepada siapa pun yang membayarnya.
 sarpin | Sarpin | SP | Pengayuh Becak · "Direktur" CV Tunas Bahari | Direktur di atas kertas | #c0a27a | cap mustache | Menurut akta perusahaan, ia memiliki tiga kapal dan dua kali memenangkan lelang negara.

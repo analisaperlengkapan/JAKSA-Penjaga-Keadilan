@@ -367,7 +367,7 @@ maya: Jadi dia pencurinya atau pelapornya, Pak?
 you: Bagaimana kalau dua-duanya?
 ? Bagaimana kamu mengarahkan penanganan perkara sebesar ini?
 * [10 i+2 l+3 +b_peta_tunas +tunas_terkoordinasi] Minta supervisi JAM Pidsus, tetapkan tersangka bertahap dari bukti terkuat, dan sisihkan "JM" ke penyelidikan terbatas.
-> Supervisi dari Gedung Bundar datang dalam bentuk satu tim kecil. Ketuanya kamu kenal: Dimas Anggara, kini Kepala Subdirektorat di Direktorat Penyidikan. Ia memelukmu terlalu lama di lobi.
+> Supervisi dari Gedung Bundar datang dalam bentuk satu tim kecil. Ketuanya kamu kenal: Dimas Anggara, kini Kepala Subdirektorat pada Direktorat Penyidikan. Ia memelukmu terlalu lama di lobi.
 ! Perkara lintas wilayah dapat disupervisi Kejaksaan Agung. Penetapan tersangka bertahap berdasarkan kekuatan bukti mencegah perkara runtuh di praperadilan.
 < you: Bukti yang paling kuat jalan lebih dulu. Yang paling menakutkan jalan paling belakang, dan jangan ditulis di dinding ini.
 * [5 +b_peta_tunas] Tetapkan semua pengurus 214 entitas sebagai tersangka sekaligus, supaya tidak ada yang sempat memindahkan aset.
@@ -630,7 +630,7 @@ epi merpati: "Kamu menyelamatkan operasinya. Selamat. Operasi berikutnya butuh t
 
 @@ENDING kripto_raib | Dompet yang Raib | early
 Kamu memindahkan aset kripto sitaan ke dompet yang dipegang satu orang. Empat ratus ribu dolar hilang bersama orang itu.
-@place Kejati Nusa Karya · Ruang Bidang Pidsus
+@place Kejati Nusa Karya · Ruang Bidang Tindak Pidana Khusus
 @time Tiga minggu kemudian
 epi narrator: Penyidik itu tidak masuk hari Senin. Hari Selasa kursinya masih kosong, dengan jaket tergantung di sandarannya. Hari Rabu Maya memeriksa saku jaket itu dan menemukan label harga yang belum dilepas.
 epi vania: Keluar pukul 03.11, sekali transaksi, empat ratus ribu. (membagikan layarnya) Alamat tujuannya sudah dipecah jadi sembilan puluh. Saya bisa menunjukkan ke mana perginya, Pak. Saya cuma tidak bisa memintanya kembali.

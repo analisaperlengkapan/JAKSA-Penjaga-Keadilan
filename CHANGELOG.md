@@ -20,6 +20,17 @@ Catatan ini bebas bocoran.
 - Umur, jarak waktu, dan urutan kejadian beberapa tokoh dirapikan; frasa yang
   terlalu sering berulang diganti.
 
+### Nama jabatan dan satuan kerja
+
+- Disesuaikan dengan PER-006/A/JA/07/2017 yang terakhir diubah dengan Peraturan
+  Kejaksaan 3/2024: **Seksi Tindak Pidana Umum** dan **Seksi Tindak Pidana
+  Khusus** (sebelumnya tertulis "Seksi Pidana Umum" dan "Seksi Pidana Khusus"),
+  berikut nama subseksi, bidang, biro, dan bagian lain yang disebut dalam cerita.
+- Papan nama, keterangan tempat, dan surat keputusan memakai nama lengkap.
+  Singkatan seperti "Kasi Pidsus" hanya dipakai dalam percakapan.
+- Tiga istilah baru di glosarium menjelaskan seksi-seksi di Kejaksaan Negeri.
+- Nama unit di lembaga lain dan di mode klasik ikut dirapikan.
+
 ### Tampilan
 
 - Latar, keterangan waktu, dan pakaian tokoh utama berganti di dalam epilog.
@@ -28,6 +39,7 @@ Catatan ini bebas bocoran.
 
 - Format naskah mengenal `@place`, `@time`, dan `@wear` di dalam akhir cerita
   dan `@@CALLBACKS`; compiler dan pemeriksa gambar mengikutinya.
+- `check:story` menolak nama unit yang tidak sesuai peraturan organisasi.
 - Simpanan 12.7.0 tetap terpakai dan dilanjutkan dari awal bab yang sama.
 - Versi menjadi **12.8.0** (`versionCode 63`).
 

@@ -8,7 +8,7 @@
 @@CAST
 benny | Benny Tarigan | BT | Kepala Lapas Kelas I Bandar Karya | Kalapas | #a2967e | short mustache | Selalu bicara soal "kapasitas berlebih", tidak pernah soal ponsel di dalam sel.
 dodi | Dodi Pratama | DP | Mahasiswa · Tersangka Narkotika | Tersangka | #a9bcd0 | short | Sembilan belas tahun, semester tiga. Ditangkap dengan 0,8 gram sabu.
-irawati | Irawati Siahaan | IS | Kepala Bidang Pemberantasan · BNN Provinsi Nusa Karya | Kabid Berantas BNNP | #9fb5a8 | short police | Selalu duduk menghadap pintu, dan selalu tahu siapa yang baru saja keluar.
+irawati | Irawati Siahaan | IS | Kepala Bidang Pemberantasan dan Intelijen · BNN Provinsi Nusa Karya | Kabid Berantas BNNP | #9fb5a8 | short police | Selalu duduk menghadap pintu, dan selalu tahu siapa yang baru saja keluar.
 vania | Vania Kristanti | VK | Kepala Kepatuhan · PT Koinara Digital Aset | Kepatuhan Bursa Kripto | #c3a9c9 | long glasses | Bicara dalam alamat dompet dan nilai hash.
 @@END
 
@@ -68,11 +68,11 @@ benny: (telepon) Pak Kajati, saya dengar ada surat dari warga binaan saya. Mohon
 < kobra: (tertawa pelan) Semua yang duduk di kursi Bapak bilang begitu.
 
 === 3502 | Rehabilitasi
-@place Kejati Nusa Karya · Ruang Rapat Bidang Pidum
+@place Kejati Nusa Karya · Ruang Rapat Bidang Tindak Pidana Umum
 @time Tahun 10 · Bulan ke-12
 @bg office
 @focus Penyelesaian perkara penyalahguna narkotika melalui rehabilitasi; membedakan pemakai, kurir, dan pengedar; penyerahan di bawah pengawasan (Pasal 75 UU Narkotika).
-@note Kejari Lembah Hijau mengajukan persetujuan penyelesaian perkara Dodi Pratama, 19 tahun, melalui rehabilitasi. Barang bukti 0,8 gram sabu. Hasil asesmen terpadu: pemakai tingkat ringan. Seksi Pidum Kejati meminta Kajati memutuskan.
+@note Kejari Lembah Hijau mengajukan persetujuan penyelesaian perkara Dodi Pratama, 19 tahun, melalui rehabilitasi. Barang bukti 0,8 gram sabu. Hasil asesmen terpadu: pemakai tingkat ringan. Bidang Tindak Pidana Umum Kejati meminta Kajati memutuskan.
 @puzzle Pemakai yang membutuhkan rehabilitasi, atau kurir yang perlu dibongkar jaringannya? Lihat isi ponselnya.
 narrator: Berkas Dodi tipis dan rapi: surat permohonan orang tua, surat keterangan kampus, hasil asesmen tim terpadu, dan foto anak muda berkacamata yang tidak berani menatap kamera.
 maya: Asesmennya benar, Pak. Ia memang memakai. Tapi lihat lampiran sembilan: hasil forensik ponselnya. Ada tiga puluh foto pinggir jalan, masing-masing dengan koordinat. Tiang listrik, pot bunga, bawah jembatan.
@@ -200,7 +200,7 @@ benny: Dinding? (memandang sekeliling) Ini penjara, Pak. Di sini semuanya dindin
 < narrator: Empat ratus orang ikut menunggu jawabanmu.
 
 === 3504 | Dompet Dingin
-@place Kejati Nusa Karya · Ruang Bidang Pidsus
+@place Kejati Nusa Karya · Ruang Bidang Tindak Pidana Khusus
 @time Tahun 11 · Bulan ke-1
 @bg server
 @focus Penelusuran dan pemblokiran aset kripto: pedagang berizin yang diawasi OJK, penghentian sementara transaksi oleh PPATK, dan penyitaan dengan izin pengadilan.
@@ -263,7 +263,7 @@ narrator: Amplop merpati, diselipkan di antara karangan bunga perpisahan: "Dari 
 < you: Yang membutuhkannya nanti pasti menemukannya.
 narrator: Sebelum pulang kamu masuk ke ruang Endah, yang belum juga bisa kamu sebut ruanganmu. Kamu mengembalikan kursinya ke tinggi semula. Selama setahun ini kamu diam-diam menurunkannya dua sentimeter.
 ? Ke mana langkahmu berikutnya?
-* [10 i+1 l+1 ->4101] Terima panggilan ke Kejaksaan Agung sebagai Direktur Penyidikan pada JAM Pidsus.
+* [10 i+1 l+1 ->4101] Terima panggilan ke Kejaksaan Agung sebagai Direktur Penyidikan.
 > Kamu menyerahkan jabatan Kajati kepada penggantimu setelah tiga bulan. Di koper: agenda Endah, USB berlabel hash, memo Saint Corvin, dan daftar pendek nama-nama di ibu kota yang tahu rute ke bandara.
 ! Penugasan ke Kejaksaan Agung memberi kewenangan menangani perkara berskala nasional, termasuk supervisi perkara besar di daerah.
 < ibu: (telepon) Jakarta? Di sana makan apa?

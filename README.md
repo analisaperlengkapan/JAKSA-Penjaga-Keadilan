@@ -23,7 +23,7 @@ terungkap ketika kamu sampai di sana.
   sendiri, dengan petunjuk opsional
 - **73 akhir**: 44 akhir cepat, 20 akhir saga, dan 9 akhir final, masing-masing
   sebuah adegan dengan tempat, waktu, dan percakapannya sendiri
-- **145 bukti**, **109 tokoh**, **81 istilah** glosarium, **35 rujukan** hukum
+- **145 bukti**, **109 tokoh**, **84 istilah** glosarium, **35 rujukan** hukum
 - Sekitar **120 ribu kata** naskah, ditulis dalam format teks di `story/`
 - **Adegan yang menanggapi pilihanmu**: tokoh utama ikut bicara, lawan bicaranya
   menjawab, dan banyak bab ditutup kejadian yang menarik ke bab berikutnya
@@ -33,6 +33,8 @@ terungkap ketika kamu sampai di sana.
   dan 83 foto barang bukti
 - **Seragam, tanda pangkat, dan atribut Kejaksaan** mengikuti Peraturan
   Kejaksaan 4/2021, dan berganti sesuai jabatan serta adegan
+- **Nama jabatan dan satuan kerja** mengikuti PER-006/A/JA/07/2017 yang terakhir
+  diubah dengan Peraturan Kejaksaan 3/2024
 - Mode **visual novel** dan **mode klasik** berbasis kuis
 - Bisa **dipasang dari web (PWA)** di Android, iPhone, iPad, Windows, dan Mac,
   serta dimainkan tanpa internet; tersedia juga **APK Android** dan **aplikasi

@@ -326,6 +326,23 @@ const YOUNG = /\b[Jj]aksa(-jaksa)? muda\b/;
     Object.keys(value).forEach((k) => scan(value[k], `${where}/${value[k] && value[k].id ? value[k].id : k}`));
   }
 }(D, 'naskah'));
+// Nama unit menurut Peraturan Kejaksaan 3/2024: "Seksi Tindak Pidana Umum",
+// bukan "Seksi Pidana Umum". Singkatan (Pidum, Pidsus) hanya untuk percakapan,
+// bukan untuk papan nama, jabatan, dan keterangan tempat.
+const UNIT = /(?<!Tindak )Pidana (Umum|Khusus)\b/;
+(function scan(value, where) {
+  if (typeof value === 'string') {
+    if (UNIT.test(value)) problem(`${where}: tulis "Tindak ${value.match(UNIT)[0]}"`);
+  } else if (value && typeof value === 'object') {
+    Object.keys(value).forEach((k) => scan(value[k], `${where}/${value[k] && value[k].id ? value[k].id : k}`));
+  }
+}(D, 'naskah'));
+const SHORT_UNIT = /\b(Seksi|Bidang|Ruang|Rapat) (Pidum|Pidsus|Intel|Datun)\b/;
+const official = (text, where) => { if (SHORT_UNIT.test(text || '')) problem(`${where}: tulis nama unit lengkap, bukan "${text.match(SHORT_UNIT)[0]}"`); };
+Object.keys(D.cast).forEach((key) => official(D.cast[key].role, `tokoh ${key}`));
+D.acts.forEach((a) => { official(a.rank, `akta ${a.number}`); official(a.promote, `akta ${a.number}`); });
+D.chapters.forEach((ch) => { official(ch.place, `bab ${ch.id}`); official(ch.echelon, `bab ${ch.id}`); });
+D.endings.forEach((e) => (e.epilogue || []).forEach((b) => official(b.place, `akhir ${e.id}`)));
 // Papan nama sudah menampilkan nama dan jabatan. Keterangan tokoh dan kalimat
 // pertamanya harus menambah hal baru, bukan mengulangnya.
 const nameWords = (c) => c.name.split(/[^\p{L}]+/u).filter((w) => w.length >= 4);

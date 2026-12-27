@@ -586,7 +586,7 @@ Kamu sampai di puncak, tetapi terlalu banyak keputusan membuka celah. Konvensi d
 @place Gedung Bundar · Lantai Dasar
 @time Tahun 24
 epi narrator [!konvensi_dikoreksi]: Mesin nomor antrean di loket pengaduan diganti dengan layar. Orang memasukkan namanya, menunggu, lalu layar memberi warna. Yang hijau dipersilakan masuk. Yang merah tidak disuruh pulang; mereka hanya tidak pernah dipanggil.
-epi narrator [?konvensi_dikoreksi]: Pasal 9 dihapus di atas kertas, dan kertasnya kamu bingkai. Di loket pengaduan lantai bawah ada layar baru. Orang memasukkan namanya dan layar memberi warna. "Cuma untuk membantu petugas, Pak," kata vendornya. Perjanjiannya ditandatangani bagian umum.
+epi narrator [?konvensi_dikoreksi]: Pasal 9 dihapus di atas kertas, dan kertasnya kamu bingkai. Di loket pengaduan lantai bawah ada layar baru. Orang memasukkan namanya dan layar memberi warna. "Cuma untuk membantu petugas, Pak," kata vendornya. Perjanjiannya ditandatangani Biro Perlengkapan.
 epi citra [?citra_dilindungi]: Saya tanya mereka mesinnya dari mana. Katanya buatan sendiri. (memperlihatkan satu baris kode di ponselnya, dengan salah ketik yang ia hafal) "Dipsute." Dulu saya juga menemukan yang ini. Orang yang mengetiknya sudah bekerja di sembilan puluh negara.
 epi you: Siapa yang bisa kita gugat?
 epi narrator: Tidak ada yang menjawab. Di layar, seorang ibu dengan map plastik mendapat warna kuning, dan bertanya kepada satpam apa arti kuning. Satpam itu bertanya kepada layar.

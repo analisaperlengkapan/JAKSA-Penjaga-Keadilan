@@ -2428,12 +2428,12 @@
         },
         {
           id: 'delegasi', label: 'Adegan 07', title: 'Delegasi', place: 'Ruang Kerja · Organizing', time: 'Hari 2104 · 13.30',
-          text: 'Seorang deputi meminta kewenangan penuh untuk bernegosiasi dengan pengacara korporasi. Kamu tahu ia kompeten, tetapi juga dekat dengan salah satu pihak. Delegasi harus jelas, terukur, dan dapat ditarik kembali.',
+          text: 'Seorang direktur meminta kewenangan penuh untuk bernegosiasi dengan pengacara korporasi. Kamu tahu ia kompeten, tetapi juga dekat dengan salah satu pihak. Delegasi harus jelas, terukur, dan dapat ditarik kembali.',
           question: 'Bagaimana kamu mendelegasikan?',
           options: [
-            { id: 'delegasi', label: 'Beri mandat tertulis, batas negosiasi, dan kewajiban laporan harian.', result: 'Deputi bergerak dengan jelas. Akuntabilitas tetap terjaga.', strategi: 2, integritas: 1 },
-            { id: 'mikro', label: 'Awasi setiap langkahnya dan batalkan keputusan yang tidak kamu setujui.', result: 'Kontrol penuh. Namun deputi kehilangan kepercayaan dan waktu terbuang.', strategi: 2, integritas: 0 },
-            { id: 'lepas', label: 'Beri kewenangan tanpa batas agar ia leluasa.', result: 'Deputi cepat. Namun risiko konflik kepentingan dan penyalahgunaan meningkat.', strategi: 0, integritas: 2 }
+            { id: 'delegasi', label: 'Beri mandat tertulis, batas negosiasi, dan kewajiban laporan harian.', result: 'Direktur bergerak dengan jelas. Akuntabilitas tetap terjaga.', strategi: 2, integritas: 1 },
+            { id: 'mikro', label: 'Awasi setiap langkahnya dan batalkan keputusan yang tidak kamu setujui.', result: 'Kontrol penuh. Namun direktur kehilangan kepercayaan dan waktu terbuang.', strategi: 2, integritas: 0 },
+            { id: 'lepas', label: 'Beri kewenangan tanpa batas agar ia leluasa.', result: 'Direktur cepat. Namun risiko konflik kepentingan dan penyalahgunaan meningkat.', strategi: 0, integritas: 2 }
           ]
         },
         {
@@ -2488,7 +2488,7 @@
         },
         {
           id: 'konflik', label: 'Adegan 13', title: 'Konflik', place: 'Ruang Rapat · Actuating', time: 'Hari 2113 · 15.30',
-          text: 'Dua deputi berdebat keras. Satu ingin menahan pengusaha sekarang; satu ingin menunggu agar rantai korporasi terbuka. Keduanya punya alasan. Tim menunggu keputusanmu.',
+          text: 'Dua direktur berdebat keras. Satu ingin menahan pengusaha sekarang; satu ingin menunggu agar rantai korporasi terbuka. Keduanya punya alasan. Tim menunggu keputusanmu.',
           question: 'Bagaimana kamu memimpin keputusan?',
           options: [
             { id: 'dengar', label: 'Dengar kedua argumen, uji risiko, lalu putuskan dengan alasan tertulis.', result: 'Keputusan diterima karena prosesnya terbuka dan alasannya jelas.', strategi: 2, integritas: 1 },
@@ -2528,7 +2528,7 @@
         },
         {
           id: 'audit', label: 'Adegan 17', title: 'Audit Internal', place: 'Ruang Audit Internal · Controlling', time: 'Hari 2127 · 14.10',
-          text: 'Audit internal menemukan kebocoran dokumen dan penggunaan anggaran yang tidak efisien. Salah satu anggota tim adalah anak buah lama deputi. Kamu harus menindak tanpa membuat audit menjadi alat balas dendam.',
+          text: 'Audit internal menemukan kebocoran dokumen dan penggunaan anggaran yang tidak efisien. Salah satu anggota tim adalah anak buah lama direktur. Kamu harus menindak tanpa membuat audit menjadi alat balas dendam.',
           question: 'Bagaimana kamu menindak hasil audit?',
           options: [
             { id: 'audit', label: 'Tindak lanjuti temuan secara independen, transparan, dan sesuai prosedur.', result: 'Akuntabilitas berjalan. Tim melihat aturan berlaku untuk semua.', strategi: 2, integritas: 1 },
@@ -2637,7 +2637,7 @@
           text: 'Kamu membentuk satuan tugas dengan Kasi Pidsus, Kasi Intel, dan staf audit. Ada yang ingin langsung menahan tersangka; ada yang ingin menunggu. Kamu harus membagi kewenangan dan menjaga rentang kendali.',
           question: 'Bagaimana kamu menyusun satuan tugas?',
           options: [
-            { id: 'struktur', label: 'Tetapkan struktur, deputi, jalur laporan, dan batas kewenangan.', result: 'Tim bergerak dengan arah jelas. Kamu tetap memegang kendali strategis.', strategi: 2, integritas: 1 },
+            { id: 'struktur', label: 'Tetapkan struktur, wakil, jalur laporan, dan batas kewenangan.', result: 'Tim bergerak dengan arah jelas. Kamu tetap memegang kendali strategis.', strategi: 2, integritas: 1 },
             { id: 'sentral', label: 'Pusatkan semua keputusan di kamu agar seragam.', result: 'Kontrol ketat. Namun tim menunggu dan kehilangan inisiatif.', strategi: 2, integritas: 0 },
             { id: 'lepas', label: 'Biarkan setiap kasi bekerja sendiri tanpa koordinasi.', result: 'Tidak ada gesekan. Namun tugas tumpang tindih dan bukti terpecah.', strategi: 0, integritas: 2 }
           ]
@@ -2803,24 +2803,24 @@
     {
       id: 'puncak_krisis', title: 'Berkas Emas: Puncak Krisis', color: 'Emas', bidang: 'Kepemimpinan · Manajemen Krisis',
       kicker: 'Berkas Lanjutan XXVIII · Jaksa Agung & POAC',
-      intro: 'Pukul 03.00, data lima belas saksi bocor. Dua diancam, satu dirawat di rumah sakit. Seorang deputi dituding menjual data. Media menuntut pengunduran diri, mitra internasional mengancam menarik kerja sama, dan faksi internal saling menyalahkan. Sebagai Jaksa Agung, kamu harus memimpin krisis yang menyerang kepercayaan, bukan hanya satu perkara. Dua puluh dua adegan menguji POAC di titik paling dingin: ketika semua orang menunggu keputusanmu.',
+      intro: 'Pukul 03.00, data lima belas saksi bocor. Dua diancam, satu dirawat di rumah sakit. Seorang direktur dituding menjual data. Media menuntut pengunduran diri, mitra internasional mengancam menarik kerja sama, dan faksi internal saling menyalahkan. Sebagai Jaksa Agung, kamu harus memimpin krisis yang menyerang kepercayaan, bukan hanya satu perkara. Dua puluh dua adegan menguji POAC di titik paling dingin: ketika semua orang menunggu keputusanmu.',
       locked: 'Selesaikan berkas sebelumnya untuk membuka berkas ini.',
       axes: ['strategi', 'integritas'],
       axisLabels: ['Strategi', 'Integritas'],
       scenes: [
         {
           id: 'krisis', label: 'Adegan 01', title: 'Krisis Pukul 03.00', place: 'Ruang Krisis · Planning', time: 'Hari 2501 · 03.10',
-          text: 'Lima belas identitas saksi bocor dari sistem internal. Dua saksi diancam, satu dirawat karena serangan panik. Log akses menunjukkan akun deputi Pidsus. Kamu harus mendefinisikan krisis sebelum orang lain mendefinisikannya untukmu.',
+          text: 'Lima belas identitas saksi bocor dari sistem internal. Dua saksi diancam, satu dirawat karena serangan panik. Log akses menunjukkan akun direktur Pidsus. Kamu harus mendefinisikan krisis sebelum orang lain mendefinisikannya untukmu.',
           question: 'Apa langkah pertama?',
           options: [
             { id: 'aktifkan', label: 'Aktifkan protokol krisis, amankan saksi, dan bekukan log akses.', result: 'Krisis terdefinisi. Nyawa dan bukti menjadi prioritas pertama.', strategi: 2, integritas: 1 },
             { id: 'tutup', label: 'Tutup kantor dan hentikan semua komunikasi sampai jelas.', result: 'Kebocoran mungkin tertahan. Namun saksi dan publik merasa ditinggalkan.', strategi: 2, integritas: 0 },
-            { id: 'umbar', label: 'Umumkan nama deputi sebagai pembocor sebelum audit.', result: 'Publik mendapat sosok yang bisa disalahkan. Namun proses dan keadilan rusak.', strategi: 0, integritas: 2 }
+            { id: 'umbar', label: 'Umumkan nama direktur sebagai pembocor sebelum audit.', result: 'Publik mendapat sosok yang bisa disalahkan. Namun proses dan keadilan rusak.', strategi: 0, integritas: 2 }
           ]
         },
         {
           id: 'peta', label: 'Adegan 02', title: 'Peta Pemangku Kepentingan', place: 'Ruang Rapat · Planning', time: 'Hari 2501 · 05.40',
-          text: 'Ada saksi, keluarga saksi, deputi yang dituding, faksi internal, menteri, partai, media, mitra internasional, dan publik. Semua punya kepentingan, tetapi tidak semua punya pengaruh yang sama.',
+          text: 'Ada saksi, keluarga saksi, direktur yang dituding, faksi internal, menteri, partai, media, mitra internasional, dan publik. Semua punya kepentingan, tetapi tidak semua punya pengaruh yang sama.',
           question: 'Bagaimana kamu memetakan pemangku kepentingan?',
           options: [
             { id: 'peta', label: 'Petakan kepentingan, pengaruh, risiko, dan saluran komunikasi.', result: 'Prioritas jelas. Kamu tahu siapa yang harus dilindungi dan siapa yang harus dihadapi.', strategi: 2, integritas: 1 },
@@ -2840,7 +2840,7 @@
         },
         {
           id: 'kriteria', label: 'Adegan 04', title: 'Kriteria Keputusan', place: 'Ruang Jaksa Agung · Planning', time: 'Hari 2501 · 10.30',
-          text: 'Setiap keputusan punya biaya. Menahan deputi bisa mempercepat kepercayaan, tetapi berisiko melanggar prosedur. Menunggu audit bisa adil, tetapi publik bisa kehilangan sabar. Kamu harus menetapkan kriteria sebelum memilih.',
+          text: 'Setiap keputusan punya biaya. Menahan direktur bisa mempercepat kepercayaan, tetapi berisiko melanggar prosedur. Menunggu audit bisa adil, tetapi publik bisa kehilangan sabar. Kamu harus menetapkan kriteria sebelum memilih.',
           question: 'Kriteria apa yang kamu pakai?',
           options: [
             { id: 'kriteria', label: 'Tetapkan kriteria hukum, etika, keselamatan saksi, dan kepercayaan publik.', result: 'Keputusan punya dasar yang bisa dijelaskan dan diuji.', strategi: 2, integritas: 1 },
@@ -2863,19 +2863,19 @@
           text: 'Kamu membentuk tim krisis 24 jam. Ada bidang intelijen, pengawasan, hukum, komunikasi, dan perlindungan saksi. Tanpa struktur, semua orang akan menjadi “pemimpin” dan tidak ada yang bertanggung jawab.',
           question: 'Bagaimana kamu menyusun tim?',
           options: [
-            { id: 'raci', label: 'Tetapkan RACI, deputi, jalur laporan, dan pengganti shift.', result: 'Tim bekerja 24 jam dengan tanggung jawab jelas.', strategi: 2, integritas: 1 },
+            { id: 'raci', label: 'Tetapkan RACI, wakil, jalur laporan, dan pengganti shift.', result: 'Tim bekerja 24 jam dengan tanggung jawab jelas.', strategi: 2, integritas: 1 },
             { id: 'sentral', label: 'Pusatkan semua keputusan di kamu agar tidak ada penyimpangan.', result: 'Kontrol ketat. Namun kamu menjadi titik macet dan kelelahan.', strategi: 2, integritas: 0 },
             { id: 'lepas', label: 'Biarkan setiap bidang bekerja sendiri tanpa koordinasi.', result: 'Tim bergerak. Namun informasi dan keputusan saling bertabrakan.', strategi: 0, integritas: 2 }
           ]
         },
         {
           id: 'mandat', label: 'Adegan 07', title: 'Mandat Independen', place: 'Ruang Audit · Organizing', time: 'Hari 2502 · 08.30',
-          text: 'Deputi Pidsus yang dituding adalah orang dekatmu. Kamu tidak bisa memimpin audit terhadap diri sendiri. Kamu butuh panel independen, recusal, dan mandat yang tidak bisa diintervensi.',
+          text: 'Direktur Pidsus yang dituding adalah orang dekatmu. Kamu tidak bisa memimpin audit terhadap diri sendiri. Kamu butuh panel independen, recusal, dan mandat yang tidak bisa diintervensi.',
           question: 'Bagaimana kamu menyusun mandat?',
           options: [
             { id: 'mandat', label: 'Bentuk panel independen, minta recusal, dan tetapkan mandat tertulis.', result: 'Audit kredibel. Konflik kepentingan tidak menjadi celah.', strategi: 2, integritas: 1 },
             { id: 'internal', label: 'Serahkan audit ke tim internal yang kamu pimpin sendiri.', result: 'Cepat. Namun independensi dipertanyakan dan hasilnya mudah diserang.', strategi: 2, integritas: 0 },
-            { id: 'tuding', label: 'Umumkan deputi bersalah sebelum audit selesai.', result: 'Publik puas. Namun due process dan keadilan dilanggar.', strategi: 0, integritas: 2 }
+            { id: 'tuding', label: 'Umumkan direktur bersalah sebelum audit selesai.', result: 'Publik puas. Namun due process dan keadilan dilanggar.', strategi: 0, integritas: 2 }
           ]
         },
         {
@@ -2894,7 +2894,7 @@
           question: 'Bagaimana kamu mengalokasikan sumber daya?',
           options: [
             { id: 'alokasi', label: 'Alokasikan berdasarkan risiko, siapkan cadangan, dan tinjau ulang harian.', result: 'Sumber daya tepat sasaran. Ada ruang untuk perkembangan tak terduga.', strategi: 2, integritas: 1 },
-            { id: 'besar', label: 'Fokuskan semua sumber daya untuk menjerat satu deputi.', result: 'Satu target terlihat. Namun saksi dan sistem lain kehilangan dukungan.', strategi: 2, integritas: 0 },
+            { id: 'besar', label: 'Fokuskan semua sumber daya untuk menjerat satu direktur.', result: 'Satu target terlihat. Namun saksi dan sistem lain kehilangan dukungan.', strategi: 2, integritas: 0 },
             { id: 'minim', label: 'Gunakan sumber daya seminimal mungkin agar tidak dianggap berlebihan.', result: 'Anggaran aman. Namun krisis bisa membesar karena respons lambat.', strategi: 0, integritas: 2 }
           ]
         },
@@ -2910,7 +2910,7 @@
         },
         {
           id: 'kehadiran', label: 'Adegan 11', title: 'Kehadiran Pemimpin', place: 'Aula Kejaksaan · Actuating', time: 'Hari 2503 · 13.00',
-          text: 'Pegawai kejaksaan berkumpul. Mereka ingin tahu apakah institusi masih bisa dipercaya. Sebagian menyalahkan deputi, sebagian menyalahkan kamu. Kamu harus hadir, bukan hanya mengirim pernyataan tertulis.',
+          text: 'Pegawai kejaksaan berkumpul. Mereka ingin tahu apakah institusi masih bisa dipercaya. Sebagian menyalahkan direktur, sebagian menyalahkan kamu. Kamu harus hadir, bukan hanya mengirim pernyataan tertulis.',
           question: 'Bagaimana kamu memimpin di depan tim?',
           options: [
             { id: 'hadir', label: 'Hadir langsung, akui krisis, jelaskan langkah, dan buka ruang tanya.', result: 'Tim merasa dipimpin. Kepercayaan internal mulai pulih.', strategi: 2, integritas: 1 },
@@ -2920,11 +2920,11 @@
         },
         {
           id: 'faksi', label: 'Adegan 12', title: 'Faksi Internal', place: 'Ruang Rapat · Actuating', time: 'Hari 2504 · 09.10',
-          text: 'Satu faksi menuntut deputi dipecat hari ini. Faksi lain menuntut audit tuntas lebih dulu. Keduanya punya pendukung dan media. Kamu harus memimpin proses, bukan mengikuti faksi terkuat.',
+          text: 'Satu faksi menuntut direktur dipecat hari ini. Faksi lain menuntut audit tuntas lebih dulu. Keduanya punya pendukung dan media. Kamu harus memimpin proses, bukan mengikuti faksi terkuat.',
           question: 'Bagaimana kamu menangani faksi?',
           options: [
             { id: 'proses', label: 'Tetapkan due process, panel independen, dan tenggat yang jelas.', result: 'Proses diterima. Faksi tidak bisa memaksa keputusan di luar hukum.', strategi: 2, integritas: 1 },
-            { id: 'pecat', label: 'Pecat deputi segera agar krisis mereda.', result: 'Krisis mereda. Namun due process dilanggar dan preseden buruk muncul.', strategi: 2, integritas: 0 },
+            { id: 'pecat', label: 'Pecat direktur segera agar krisis mereda.', result: 'Krisis mereda. Namun due process dilanggar dan preseden buruk muncul.', strategi: 2, integritas: 0 },
             { id: 'biarkan', label: 'Biarkan faksi bersaing agar kamu bisa menilai kekuatan.', result: 'Kamu melihat peta kekuatan. Namun institusi terlihat pecah.', strategi: 0, integritas: 2 }
           ]
         },
@@ -2950,7 +2950,7 @@
         },
         {
           id: 'diskresi', label: 'Adegan 15', title: 'Diskresi', place: 'Ruang Keputusan · Actuating', time: 'Hari 2506 · 09.40',
-          text: 'Publik menuntut deputi ditahan. Sebagian internal menuntut ia dibebaskan karena belum terbukti. Pasal 35 ayat (1) huruf c memberi ruang diskresi, tetapi bukan kebebasan tanpa batas. Kamu harus memutuskan dengan alasan tertulis.',
+          text: 'Publik menuntut direktur ditahan. Sebagian internal menuntut ia dibebaskan karena belum terbukti. Pasal 35 ayat (1) huruf c memberi ruang diskresi, tetapi bukan kebebasan tanpa batas. Kamu harus memutuskan dengan alasan tertulis.',
           question: 'Bagaimana kamu menggunakan diskresi?',
           options: [
             { id: 'batas', label: 'Ambil keputusan proporsional, tertulis, dan diawasi panel independen.', result: 'Keputusan punya dasar. Diskresi tidak menjadi balas dendam atau perlindungan.', strategi: 2, integritas: 1 },
@@ -2970,7 +2970,7 @@
         },
         {
           id: 'audit', label: 'Adegan 17', title: 'Audit Forensik', place: 'Laboratorium Forensik · Controlling', time: 'Hari 2509 · 14.10',
-          text: 'Audit menemukan akses tidak sah dari akun deputi, tetapi juga dari akun lain yang dipakai bersama. Log menunjukkan penghapusan jejak. Kamu harus menindak tanpa menyimpulkan lebih dari bukti.',
+          text: 'Audit menemukan akses tidak sah dari akun direktur, tetapi juga dari akun lain yang dipakai bersama. Log menunjukkan penghapusan jejak. Kamu harus menindak tanpa menyimpulkan lebih dari bukti.',
           question: 'Bagaimana kamu menindak hasil audit?',
           options: [
             { id: 'forensik', label: 'Lanjutkan audit independen, jaga chain of custody, dan uji semua hipotesis.', result: 'Temuan teruji. Kesimpulan tidak melompat sebelum bukti lengkap.', strategi: 2, integritas: 1 },
@@ -3000,7 +3000,7 @@
         },
         {
           id: 'suksesi', label: 'Adegan 20', title: 'Suksesi', place: 'Ruang Pimpinan · Controlling', time: 'Hari 2525 · 11.00',
-          text: 'Krisis menunjukkan institusi terlalu bergantung pada satu orang. Deputi yang dituding tidak bisa langsung kembali. Kamu harus menyiapkan pelaksana tugas, jalur karier, dan rencana suksesi.',
+          text: 'Krisis menunjukkan institusi terlalu bergantung pada satu orang. Direktur yang dituding tidak bisa langsung kembali. Kamu harus menyiapkan pelaksana tugas, jalur karier, dan rencana suksesi.',
           question: 'Bagaimana kamu menyiapkan suksesi?',
           options: [
             { id: 'suksesi', label: 'Tetapkan pelaksana tugas, jalur karier, dan handover yang terdokumentasi.', result: 'Organisasi tetap berjalan tanpa kekosongan kewenangan.', strategi: 2, integritas: 1 },
@@ -3125,7 +3125,7 @@
           text: 'Kamu membentuk satuan tugas dengan Kasi Pidsus, Kasi Intel, dan staf audit. Ada yang ingin menahan tersangka sekarang; ada yang ingin menunggu. Kamu harus membagi kewenangan.',
           question: 'Bagaimana kamu menyusun satuan tugas?',
           options: [
-            { id: 'struktur', label: 'Tetapkan peran, deputi, jalur laporan, dan batas kewenangan.', result: 'Tim bergerak dengan arah jelas dan kontrol terjaga.', koordinasi: 2, integritas: 1 },
+            { id: 'struktur', label: 'Tetapkan peran, wakil, jalur laporan, dan batas kewenangan.', result: 'Tim bergerak dengan arah jelas dan kontrol terjaga.', koordinasi: 2, integritas: 1 },
             { id: 'sentral', label: 'Pusatkan semua keputusan di kamu.', result: 'Kontrol ketat. Namun tim menunggu dan kehilangan inisiatif.', koordinasi: 2, integritas: 0 },
             { id: 'lepas', label: 'Biarkan setiap kasi bekerja sendiri.', result: 'Tidak ada gesekan. Namun tugas tumpang tindih.', koordinasi: 0, integritas: 2 }
           ]

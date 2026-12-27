@@ -146,7 +146,7 @@ arief: (di mobil) Yayasan Adiwangsa Cendekia. Rekening JM. Kepala staf Wakil Pre
 ! Mengumumkan penyelidikan terlalu dini memberi kesempatan kepada pihak terkait untuk menghilangkan bukti dan aset.
 < you: Kalau semua orang tahu, tidak ada yang berani macam-macam.
 < arief: Atau semua orang jadi tahu harus lari ke mana.
-arief: Satu permintaan. Laporan JM jangan lewat sekretariat. Serahkan ke tangan saya, dan jangan dibuat salinan ketiga.
+arief: Satu permintaan. Laporan JM jangan lewat tata usaha pimpinan. Serahkan ke tangan saya, dan jangan dibuat salinan ketiga.
 narrator: Kamu mengira ia sedang berhati-hati.
 
 === 5103 | Rekening JM

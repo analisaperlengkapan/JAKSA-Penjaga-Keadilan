@@ -1175,8 +1175,8 @@ window.GAME_DATA = {
       q: 'Fungsi pengawasan internal terhadap kinerja dan kode etik jaksa dilaksanakan oleh...',
       opts: [
         { t: 'Jaksa Agung Muda Bidang Pengawasan', correct: true },
-        { t: 'Jaksa Agung Muda Bidang Pidsus', correct: false },
-        { t: 'Jaksa Agung Muda Bidang Datun', correct: false },
+        { t: 'Jaksa Agung Muda Bidang Tindak Pidana Khusus', correct: false },
+        { t: 'Jaksa Agung Muda Bidang Perdata dan Tata Usaha Negara', correct: false },
         { t: 'Badan Intelijen Negara', correct: false }
       ],
       why: 'Jaksa Agung Muda Bidang Pengawasan bertugas mengawasi pelaksanaan tugas dan kode etik jaksa serta pegawai kejaksaan.'

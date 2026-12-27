@@ -5,13 +5,13 @@
 
 @@CAST
 lamri | Lamri Daeng Manai | LM | Nelayan tua · Kampung Pasir Putih | Pemilik Tanah | #b39b78 | peci grey beard | Tujuh puluh empat tahun, dan belum pernah tinggal di rumah lain.
-hendra | Hendra Kusnadi | HK | Kepala Seksi Survei · Kantor Pertanahan | Pejabat Pertanahan | #9aa0b0 | short glasses mustache | Hafal semua nomor bidang tanah, kecuali yang sedang ditanyakan.
+hendra | Hendra Kusnadi | HK | Kepala Seksi Survei dan Pemetaan · Kantor Pertanahan | Pejabat Pertanahan | #9aa0b0 | short glasses mustache | Hafal semua nomor bidang tanah, kecuali yang sedang ditanyakan.
 bupati | Hartawan Lubis | HL | Bupati Tanjung Sela | Bupati | #c7a66a | peci suit grey | Pandai berpidato tentang "kemajuan" dengan latar dermaga yang belum jadi.
 baskara | Baskara Wiratama | BW | Pemilik Wiratama Group | Konglomerat | #d8c38f | suit grey | Jarang terlihat, jarang bersuara, dan selalu didengar.
 @@END
 
 // ---------------------------------------------------------------------
-@@ACT 8 | Sertifikat Ganda | Satu kampung, dua pemilik, dan rumah yang belum pernah dijual | Kepala Seksi Pidana Khusus · Jaksa Muda · Kejari Tanjung Sela
+@@ACT 8 | Sertifikat Ganda | Satu kampung, dua pemilik, dan rumah yang belum pernah dijual | Kepala Seksi Tindak Pidana Khusus · Jaksa Muda · Kejari Tanjung Sela
 @promote Kenaikan pangkat: Jaksa Pratama menjadi Jaksa Muda. Jabatanmu masih Kasi Pidsus Tanjung Sela, tetapi para pengusaha pelabuhan mulai menyapamu dengan nada yang berbeda.
 @jenjang kasi
 // ---------------------------------------------------------------------

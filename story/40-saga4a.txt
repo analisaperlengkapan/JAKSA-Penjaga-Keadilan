@@ -19,7 +19,7 @@ lintang | Daniel Lintang | DL | Pemilik PT Gunung Lintang Mineral | Pengusaha Ta
 
 // ---------------------------------------------------------------------
 @@ACT 17 | Gedung Bundar | Dua koma empat juta ton "tanah urug" | Direktur Penyidikan · Jaksa Utama Muda · Kejaksaan Agung
-@promote Jaksa Agung mendefinitifkanmu sebagai Kepala Kejaksaan Tinggi Nusa Karya selama perkara Gubernur berjalan. Lima bulan kemudian kamu ditarik ke Gedung Bundar sebagai Direktur Penyidikan pada Jaksa Agung Muda Tindak Pidana Khusus. Dari memimpin satu provinsi ke menyidik perkara seluruh negeri.
+@promote Jaksa Agung mendefinitifkanmu sebagai Kepala Kejaksaan Tinggi Nusa Karya selama perkara Gubernur berjalan. Lima bulan kemudian kamu ditarik ke Gedung Bundar sebagai Direktur Penyidikan pada Jaksa Agung Muda Bidang Tindak Pidana Khusus. Dari memimpin satu provinsi ke menyidik perkara seluruh negeri.
 @jenjang dirdik
 // ---------------------------------------------------------------------
 
@@ -78,7 +78,7 @@ hasan: Boleh saya beri nasihat yang tidak ada di buku? Di gedung ini lorongnya m
 @focus Analisis data perdagangan lintas negara untuk membuktikan penyelundupan dan korupsi.
 @note Dokumen ekspor menyebut "tanah urug". Ekspor bijih nikel mentah dilarang sesuai kebijakan hilirisasi. Data negara tujuan mungkin bercerita lain.
 @puzzle Bagaimana membuktikan bahwa "tanah urug" itu sebenarnya bijih nikel?
-narrator: Ratna, kini Direktur Analisis di PPATK, duduk di ruang analisis dengan dua laptop terbuka dan termos teh manis.
+narrator: Ratna, kini Direktur Analisis dan Pemeriksaan II di PPATK, duduk di ruang analisis dengan dua laptop terbuka dan termos teh manis.
 ratna: Data ekspor kita: dua koma empat juta ton tanah urug ke Republik Sorin, nilai sangat murah. Sekarang lihat data impor Sorin dari basis data perdagangan internasional.
 narrator: Layar kedua: Sorin mencatat impor dua koma empat juta ton dari Indonesia. Kode barang: bijih nikel dan konsentratnya. Kadar rata-rata 1,8 persen. Nilai: dua puluh kali lipat.
 ratna: Kita menyebutnya data cermin. Barang yang sama, dua nama. Selisih nilainya hampir enam triliun rupiah.
@@ -320,8 +320,8 @@ narrator: Sepekan kemudian ruang Kasubdit sudah kosong. Di laci paling bawah ter
 > Kamu menyetir sendiri ke rumah sakit. Di kursi belakang, petugas perlindungan saksi membaca berkas Alya.
 ! Keluarga saksi pelaku rentan ditekan. Memeriksa langsung kondisi mereka, dengan pendamping resmi, membantu menilai kebutuhan perlindungan.
 < you: Alya kenal saya, Bu. Bilang padanya omnya yang berkaki tiga sedang di jalan.
-* [5] Teruskan keluhannya kepada bagian perlindungan saksi. Kamu tidak boleh terlalu dekat dengan keluarga seorang saksi.
-> Bagian perlindungan saksi mencatat keluhan itu. Prosesnya tiga minggu. Alya menunggu tiga minggu.
+* [5] Teruskan keluhannya kepada petugas perlindungan saksi. Kamu tidak boleh terlalu dekat dengan keluarga seorang saksi.
+> Petugas perlindungan saksi mencatat keluhan itu. Prosesnya tiga minggu. Alya menunggu tiga minggu.
 ! Menjaga jarak dari saksi itu benar, tetapi penanganan yang lambat dapat membuat keluarga saksi rentan terhadap tekanan.
 < you: Ada bagian yang mengurusnya, Bu. Nanti saya teruskan.
 < narrator: Kata itu lagi. Nanti.

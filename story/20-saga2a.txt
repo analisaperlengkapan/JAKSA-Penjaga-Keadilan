@@ -6,7 +6,7 @@
 @@CAST
 rusdi | Rusdi Halim | RH | Kepala Kejaksaan Negeri Tanjung Sela | Kajari Tanjung Sela | #b9a27c | grey glasses mustache | Hati-hati, sopan, dan sudah menghitung mundur sisa hari kerjanya.
 reza | Reza Mahendra | RM | Kepala Seksi Intelijen · Kejari Tanjung Sela | Kasi Intel | #9cb38d | short mustache | Tidak pernah datang dengan tangan kosong.
-andi | Andi Syahputra | AS | Jaksa Fungsional Seksi Pidsus | Jaksa Pidsus | #8fb4cf | short | Paling belia di seksimu. Pendiam, rapi, dan selalu datang paling pagi.
+andi | Andi Syahputra | AS | Jaksa Fungsional Seksi Tindak Pidana Khusus | Jaksa Pidsus | #8fb4cf | short | Paling belia di seksimu. Pendiam, rapi, dan selalu datang paling pagi.
 iyah | Siti Rahmah | SR | Istri nelayan · Kampung Teluk Batu | Warga Pesisir | #c2a47e | hijab grey | Dikenal sekampung sebagai Mak Iyah, yang tidak pernah pulang dari rapat sebelum pertanyaannya dijawab.
 rusli | Daeng Rusli | DR | Ketua Koperasi Nelayan Bahari Sela | Ketua Koperasi | #a3906d | peci beard | Suaranya paling keras di rapat koperasi, sampai tiga tahun yang lalu.
 darsa | Haji Darsa | HD | Pemilik SPBU Nelayan & armada tongkang | Pengusaha Solar | #a78b5c | peci grey | Separuh kampung nelayan berutang kepadanya. Ia tidak pernah perlu menagih dengan suara keras.
@@ -25,8 +25,8 @@ garda | Sarmin | SA | Petugas Keamanan · PT Garda Sakti | Satpam Kontrak | #7f7
 @flags b_akta_berkah b_buku_kas_tono b_merpati_jejak b_hash_arisan wibisono_disidik merpati_2 seno_dipenjara kobra_tertangkap bagas_pulih aset_diblokir perkara_mirah_dihentikan darto_diproses danakilat_curiga
 
 // ---------------------------------------------------------------------
-@@ACT 6 | Solar untuk Siapa | Nelayan yang tidak bisa melaut, dan truk tangki yang selalu keluar penuh | Kepala Seksi Pidana Khusus · Jaksa Pratama · Kejari Tanjung Sela
-@promote Mutasi dan promosi: SK menempatkanmu sebagai Kepala Seksi Pidana Khusus Kejaksaan Negeri Tanjung Sela, kota pelabuhan tiga ratus kilometer dari Waringin. Kamu datang tanpa kenalan, dan di kota yang semua orangnya berutang budi kepada seseorang, itu keuntungan.
+@@ACT 6 | Solar untuk Siapa | Nelayan yang tidak bisa melaut, dan truk tangki yang selalu keluar penuh | Kepala Seksi Tindak Pidana Khusus · Jaksa Pratama · Kejari Tanjung Sela
+@promote Mutasi dan promosi: SK menempatkanmu sebagai Kepala Seksi Tindak Pidana Khusus Kejaksaan Negeri Tanjung Sela, kota pelabuhan tiga ratus kilometer dari Waringin. Kamu datang tanpa kenalan, dan di kota yang semua orangnya berutang budi kepada seseorang, itu keuntungan.
 @jenjang kasi
 // ---------------------------------------------------------------------
 
@@ -45,7 +45,7 @@ garda | Sarmin | SA | Petugas Keamanan · PT Garda Sakti | Satpam Kontrak | #7f7
 @place Pelabuhan Tanjung Sela · Dermaga Penumpang
 @time Tahun 4 · Bulan ke-1
 @bg harbor
-@focus Memetakan perkara baru sebagai Kepala Seksi Pidana Khusus dan menjaga jarak dengan semua pihak.
+@focus Memetakan perkara baru sebagai Kepala Seksi Tindak Pidana Khusus dan menjaga jarak dengan semua pihak.
 @note Tanjung Sela: kota pelabuhan dengan kawasan smelter nikel. Nelayan memprotes solar bersubsidi yang selalu habis. Kamu baru tiba sebagai Kasi Pidsus.
 narrator: Kapal penumpang merapat di bawah langit yang kelabu oleh asap cerobong. Di kejauhan, kawasan industri berkilau seperti kota kedua yang dibangun dari seng dan lampu.
 reza: Pak Kasi {nama}! Selamat datang di Tanjung Sela. Saya bawakan durian, yang terbaik di pulau ini. Mobil dinas sudah menunggu, rumah dinas sudah dibersihkan.
@@ -221,7 +221,7 @@ narrator: Di luar, orasi berganti yel-yel. Sebutir batu mendarat di atap seng te
 andi: Pak Kasi, buku penjualan Haji Darsa sudah dibuka tim. Kolom "Pembeli" cuma berisi satu nama. Berulang-ulang, tiga tahun.
 
 === 2105 | Pembeli Terakhir
-@place Kejari Tanjung Sela · Ruang Rapat Pidsus
+@place Kejari Tanjung Sela · Ruang Rapat Seksi Tindak Pidana Khusus
 @time Tahun 4 · Bulan ke-4
 @bg archive
 @focus Pertanggungjawaban pembeli BBM subsidi dan korporasi; batas perkara yang sedang ditangani.
@@ -264,7 +264,7 @@ narrator: Ibu menelepon Minggu malam dan menanyakan apakah Haji Darsa sudah maka
 @@LINK meridian | danakilat | Induk usaha PT Kilat Data Nusantara | ?solar_snp|b_saham_snp
 
 // ---------------------------------------------------------------------
-@@ACT 7 | Sungai Merah | Air yang berubah warna, dan insinyur yang tidak sempat menjelaskan sebabnya | Kepala Seksi Pidana Khusus · Jaksa Pratama · Kejari Tanjung Sela
+@@ACT 7 | Sungai Merah | Air yang berubah warna, dan insinyur yang tidak sempat menjelaskan sebabnya | Kepala Seksi Tindak Pidana Khusus · Jaksa Pratama · Kejari Tanjung Sela
 @jenjang kasi
 // ---------------------------------------------------------------------
 

@@ -4,7 +4,7 @@
 // =====================================================================
 
 @@CAST
-maya | Maya Anindita | MA | Kepala Seksi Penyidikan · Aspidsus Kejati Nusa Karya | Kasi Penyidikan | #a3b9e0 | bun glasses | Membaca laporan keuangan lebih cepat daripada membaca menu makan siang.
+maya | Maya Anindita | MA | Kepala Seksi Penyidikan · Bidang Tindak Pidana Khusus Kejati Nusa Karya | Kasi Penyidikan | #a3b9e0 | bun glasses | Membaca laporan keuangan lebih cepat daripada membaca menu makan siang.
 ferdinand | Ferdinand Sitorus | FS | Direktur Kredit · PT Bank Karya (Perseroda) | Direktur Bank | #a9a2c2 | suit short glasses | Menandatangani ribuan persetujuan kredit tanpa pernah melihat wajah debiturnya.
 rudy | Rudy Atmaja | RA | Komisaris Utama · Bank Karya | Komisaris Utama | #c4ab83 | suit short mustache | Adik kandung Gubernur, dan tidak ada yang berani lupa akan hal itu.
 gubernur | Surya Atmaja | SA | Gubernur Nusa Karya | Gubernur | #d6b673 | suit grey peci | Memenangkan dua pemilihan dengan satu slogan: "Nusa Karya Berdaulat".
@@ -54,7 +54,7 @@ narrator: Endah terlihat lebih tua. Rambutnya lebih banyak putih, dan agenda kec
 endah: Ibumu sehat?
 you: Sehat, Bu. Matanya mulai susah memasukkan benang.
 endah: (merapikan map yang sudah rapi) Sampaikan salam saya.
-sari: Pak Aspidsus! Saya minta pindah ke sini, ke Bidang Barang Bukti Kejati. Saya bilang ke Bu Kajati, kalau ada yang mau membakar gudang lagi, saya mau ada di sana.
+sari: Pak Aspidsus! Saya minta pindah ke sini, ke Bidang Pemulihan Aset Kejati. Saya bilang ke Bu Kajati, kalau ada yang mau membakar gudang lagi, saya mau ada di sana.
 sari [?berkas_utuh]: Berkas Wibisono yang Bapak kirim dari Tanjung Sela masih lengkap. Saya hitung sendiri, saya cocokkan hash-nya satu-satu. Enam halaman tanda terimanya saya laminating.
 sari [?berkas_ditahan]: Berkas Wibisono yang dulu diambil dari Bapak itu kurang sebelas lembar, Pak. Tidak ada tanda terimanya, jadi tidak ada yang bisa saya tanya sebelas lembar itu ke mana.
 maya: Saya sudah membaca semua berkas Tanjung Sela Bapak. Termasuk catatan kaki tentang "Tunas". Yang ini laporan BPK tentang Bank Karya. Siapkan kopi dulu, Pak.
@@ -81,7 +81,7 @@ narrator: Belum sampai sebulan, telepon dari Waringin masuk tiga kali dalam seha
 ? Tiga Kejari di wilayahmu, Waringin, Tanjung Sela, dan Lembah Hijau, menangani laporan "kredit fiktif" Bank Karya sebagai perkara terpisah. Kajari Waringin bersikeras perkaranya hampir selesai: dua pegawai bank cabang siap dituntut.
 * [10 l+3 i+1] Gelar perkara bersama, lalu satukan penanganannya di Kejati karena modusnya satu. Pegawai cabang diperiksa sebagai bagian dari rantai.
 > Di gelar perkara, peta tiga Kejari ditumpuk menjadi satu. Pola yang sama muncul di ketiganya: pengajuan masuk pukul dua dini hari dan disetujui dalam empat menit. Pegawai cabang bukan otaknya. Mereka bahkan tidak bekerja pada jam itu.
-! Asisten Tindak Pidana Khusus membantu Kajati mengendalikan penanganan perkara pidana khusus di wilayahnya, termasuk menyupervisi dan, bila perlu, mengambil alih perkara Kejari yang lintas wilayah atau bernilai besar.
+! Asisten Tindak Pidana Khusus membantu Kajati mengendalikan penanganan perkara tindak pidana khusus di wilayahnya, termasuk menyupervisi dan, bila perlu, mengambil alih perkara Kejari yang lintas wilayah atau bernilai besar.
 < you: Saya tidak mau mengambil perkara Bapak. Saya mau meletakkannya di sebelah dua perkara lain, supaya kelihatan bentuknya.
 * [5 l+1] Biarkan setiap Kejari menyelesaikan perkaranya. Mereka lebih mengenal wilayahnya, dan Waringin sudah hampir ke penuntutan.
 > Tiga Kejari menuntut tiga pegawai cabang dalam tiga perkara kecil. Media menyebutnya "kasus tuntas". Orang yang menyetujui kredit pada pukul dua dini hari tidak pernah disebut.

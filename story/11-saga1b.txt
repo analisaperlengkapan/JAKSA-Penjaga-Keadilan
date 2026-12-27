@@ -14,8 +14,8 @@ merpati | Merpati | ?? | Pengirim surat tanpa nama | Tak Dikenal | #b9bccb | sha
 @@END
 
 // ---------------------------------------------------------------------
-@@ACT 4 | Surat Merpati | Pengirim tanpa nama yang tahu terlalu banyak | Jaksa Fungsional Seksi Pidsus · Ajun Jaksa · Kejari Waringin
-@promote Rotasi antarseksi: Kajari Endah memindahkanmu dari Seksi Pidum ke Seksi Pidsus Kejari Waringin. Dari perkara orang kecil ke perkara uang negara, dari menuntut ke menyidik.
+@@ACT 4 | Surat Merpati | Pengirim tanpa nama yang tahu terlalu banyak | Jaksa Fungsional Seksi Tindak Pidana Khusus · Ajun Jaksa · Kejari Waringin
+@promote Rotasi antarseksi: Kajari Endah memindahkanmu dari Seksi Tindak Pidana Umum ke Seksi Tindak Pidana Khusus Kejari Waringin. Dari perkara orang kecil ke perkara uang negara, dari menuntut ke menyidik.
 @jenjang pidsus
 // ---------------------------------------------------------------------
 
@@ -34,12 +34,12 @@ merpati | Merpati | ?? | Pengirim surat tanpa nama | Tak Dikenal | #b9bccb | sha
 @@LINK adiwangsa | merpati | Membayar ongkos kirim surat | ?b_merpati_jejak
 
 === 1401 | Surat Bercap Merpati
-@place Kejari Waringin · Ruang Seksi Pidsus
+@place Kejari Waringin · Ruang Seksi Tindak Pidana Khusus
 @time Tahun 2 · Bulan ke-8
 @bg office
 @focus Menindaklanjuti pengaduan masyarakat: pengumpulan data dan keterangan sebelum penyelidikan.
 @note Pengaduan tanpa nama menuduh Kades Sukamaju menyelewengkan Dana Desa Rp1,2 miliar untuk jalan fiktif. Pengaduan anonim tetap bisa ditindaklanjuti, tetapi harus diverifikasi sebelum ada tindakan terhadap seseorang.
-narrator: Kamu dipindahkan ke Seksi Pidana Khusus pada Senin pagi. Mejamu yang baru menghadap jendela, dan jendela itu menghadap tembok.
+narrator: Kamu dipindahkan ke Seksi Tindak Pidana Khusus pada Senin pagi. Mejamu yang baru menghadap jendela, dan jendela itu menghadap tembok.
 endah: Pidsus tidak lebih mulia daripada Pidum, {nama}. Hanya lebih sepi. Orang yang kamu periksa di sini biasanya pandai berpakaian dan punya pengacara sebelum punya masalah.
 dimas: Saya ikut dipindah. Katanya karena kita berdua "cocok bekerja sama". Saya curiga Bu Kajari cuma malas memisahkan kita.
 sari: Ada surat untuk Seksi Pidsus. Tanpa nama pengirim. Lihat capnya.
@@ -156,7 +156,7 @@ endah: Kesalahan prosedur bukan akhir karier, {nama}. Mempertahankannya, itu bar
 narrator: Minggu itu kamu tidak mengangkat telepon Ibu. Kamu tahu persis apa yang akan ia tanyakan tentang orang yang kamu tahan.
 
 === 1403 | Dua Sentimeter dari Tepi
-@place Kejari Waringin · Ruang Pidsus
+@place Kejari Waringin · Ruang Seksi Tindak Pidana Khusus
 @time Tahun 2 · Bulan ke-10
 @bg archive
 @focus Menemukan pembuat dokumen palsu melalui jejak fisik dokumen dan struktur badan usaha.
@@ -345,8 +345,8 @@ ibu: Oh. Itu namanya jadi ibu-ibu.
 narrator: Sebulan setelah pelantikan, telepon kos itu berdering lagi. Bukan hari Minggu, dan bukan pukul delapan.
 
 // ---------------------------------------------------------------------
-@@ACT 5 | Api di Gudang Bukti | Telepon pukul dua pagi, dan dua perkara yang ingin dilupakan seseorang | Kepala Subseksi Penyidikan Seksi Pidsus · Ajun Jaksa · Kejari Waringin
-@promote Promosi pertama ke jabatan struktural: Kepala Subseksi Penyidikan pada Seksi Pidsus Kejari Waringin. Biasanya promosi datang bersama surat pindah; kali ini Kajari Endah mengusulkan kamu tetap di Waringin sampai banding perkara desa selesai. Untuk pertama kalinya, kamu bertanggung jawab atas kerja orang lain.
+@@ACT 5 | Api di Gudang Bukti | Telepon pukul dua pagi, dan dua perkara yang ingin dilupakan seseorang | Kepala Subseksi Penyidikan dan Pengendalian Operasi · Ajun Jaksa · Kejari Waringin
+@promote Promosi pertama ke jabatan struktural: Kepala Subseksi Penyidikan dan Pengendalian Operasi pada Seksi Tindak Pidana Khusus Kejari Waringin. Biasanya promosi datang bersama surat pindah; kali ini Kajari Endah mengusulkan kamu tetap di Waringin sampai banding perkara desa selesai. Untuk pertama kalinya, kamu bertanggung jawab atas kerja orang lain.
 @jenjang kasubsi
 // ---------------------------------------------------------------------
 
@@ -597,8 +597,8 @@ narrator: Baru di anak tangga ketiga kamu berhenti. Kamu mencoba mengingat kapan
 @time Tahun 3 · Bulan ke-7
 @bg office
 @focus Mutasi dan promosi sebagai bagian pembinaan karier jaksa.
-@note Kamu dipromosikan menjadi Kepala Seksi Pidana Khusus Kejari Tanjung Sela dengan pangkat Jaksa Pratama. Tanjung Sela: kota pelabuhan, tambang nikel, dan sungai yang berubah warna.
-narrator: SK mutasi datang lewat surat elektronik pada Jumat sore. Kepala Seksi Pidana Khusus, Kejaksaan Negeri Tanjung Sela. Pangkat Jaksa Pratama.
+@note Kamu dipromosikan menjadi Kepala Seksi Tindak Pidana Khusus Kejari Tanjung Sela dengan pangkat Jaksa Pratama. Tanjung Sela: kota pelabuhan, tambang nikel, dan sungai yang berubah warna.
+narrator: SK mutasi datang lewat surat elektronik pada Jumat sore. Kepala Seksi Tindak Pidana Khusus, Kejaksaan Negeri Tanjung Sela. Pangkat Jaksa Pratama.
 dimas: Kasi Pidsus! Tiga tahun lalu kamu masih bingung membedakan SPDP dan SKPP. Jangan lupa saya waktu kamu jadi Jaksa Agung.
 you: Kalau itu terjadi, kamu yang saya suruh memfotokopi putusan.
 dimas: Seratus dua belas halaman?
@@ -645,7 +645,7 @@ epi endah: Pengadilan mengabulkan tuntutanmu. Kejati memberi kita nilai tuntas. 
 epi you: Saya tidak pernah memintanya, Bu.
 epi endah: Tidak ada yang memintanya. Itu yang tertulis di kolom keterangan.
 epi narrator: Ia tidak memarahimu. Ia hanya memandang kertas itu terlalu lama, dengan muka yang kamu kira kecewa kepadamu. Bertahun-tahun kemudian baru terpikir olehmu bahwa muka itu tidak sedang melihatmu.
-epi narrator: Berkasmu sejak itu selalu selesai tepat waktu. Di Badan Diklat, putusan Bu Mirah dipakai sebagai contoh soal, dengan nama penuntut umumnya ditutup tinta hitam. Setiap angkatan selalu ada satu peserta yang mengangkat tangan dan bertanya siapa.
+epi narrator: Berkasmu sejak itu selalu selesai tepat waktu. Di Badan Pendidikan dan Pelatihan Kejaksaan, putusan Bu Mirah dipakai sebagai contoh soal, dengan nama penuntut umumnya ditutup tinta hitam. Setiap angkatan selalu ada satu peserta yang mengangkat tangan dan bertanya siapa.
 
 @@ENDING amplop_pertama | Amplop Pertama | early
 Kamu menerima amplop dari pengacara Darto. Rekaman CCTV pos satpam sampai ke Bidang Pengawasan tiga bulan kemudian.

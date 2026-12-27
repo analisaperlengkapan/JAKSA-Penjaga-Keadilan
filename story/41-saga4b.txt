@@ -6,7 +6,7 @@
 @@CAST
 teddy | Teddy Kurniawan | TK | Mantan pejabat pengadilan · "konsultan hukum" | Makelar Perkara | #b69f86 | suit bald glasses | Rumahnya lebih besar daripada gedung pengadilan tempatnya dulu bekerja.
 paulus | Paulus Hendrawan | PH | Hakim Agung · Kamar Pidana | Hakim Agung | #c8c1a5 | grey glasses suit | Di kalangan calo perkara, namanya hanya diberi satu keterangan: percuma.
-heru | Heru Lesmana | HL | Staf Sekretariat Pimpinan · Kejaksaan Agung | Utusan | #a9b3a0 | short mustache | Tidak pernah membaca satu pun surat yang dibawanya. Setidaknya, begitu yang selalu ia katakan.
+heru | Heru Lesmana | HL | Staf Bagian Tata Usaha Pimpinan · Kejaksaan Agung | Utusan | #a9b3a0 | short mustache | Tidak pernah membaca satu pun surat yang dibawanya. Setidaknya, begitu yang selalu ia katakan.
 rinjani | Rinjani Putri | RP | Ahli Forensik Suara · Pusat Laboratorium Forensik | Ahli Suara | #a6c3c0 | short glasses | Headphone selalu melingkar di lehernya, seperti stetoskop dokter.
 rizal | Rizal Fahmi | RF | Anggota DPR · Komisi Hukum | Anggota DPR | #b8a6c8 | suit short mustache | Paling keras bertanya, paling cepat lupa pertanyaannya sendiri.
 @@END
@@ -22,7 +22,7 @@ rizal | Rizal Fahmi | RF | Anggota DPR · Komisi Hukum | Anggota DPR | #b8a6c8 |
 @@CLUE b_rekaman_paulus | Amplop yang dikembalikan | Hakim Agung Paulus Hendrawan menyimpan foto dan rekaman setiap upaya suap yang ia tolak, termasuk dari utusan Teddy.
 @@CLUE b_teddy_pelanggan | Pelanggan di gedungmu | Teddy menyebut seorang pejabat tinggi Kejaksaan pernah memakai jasanya: "orang yang suka menepuk bahu".
 
-@@CLUE b_utusan_kejaksaan | Suara utusan kedua | Pencocokan suara resmi: "orang Kejaksaan" dalam rekaman Hakim Agung Paulus adalah Heru Lesmana, staf Sekretariat Pimpinan yang melayani beberapa pimpinan sekaligus. Ia menelepon saluran bersama Sekretariat Pimpinan tiga kali pada hari amplop diantar.
+@@CLUE b_utusan_kejaksaan | Suara utusan kedua | Pencocokan suara resmi: "orang Kejaksaan" dalam rekaman Hakim Agung Paulus adalah Heru Lesmana, staf Bagian Tata Usaha Pimpinan yang melayani beberapa pimpinan sekaligus. Ia menelepon saluran bersama Tata Usaha Pimpinan tiga kali pada hari amplop diantar.
 
 @@NODE teddy | Teddy Kurniawan | 4 | Makelar perkara di pengadilan tertinggi | ?b_sadap_teddy|b_catatan_makelar
 @@LINK teddy | iskandar | Menawarkan pengaturan putusan kasasi | ?b_sadap_teddy
@@ -31,7 +31,7 @@ rizal | Rizal Fahmi | RF | Anggota DPR · Komisi Hukum | Anggota DPR | #b8a6c8 |
 @@LINK heru | teddy | Menitip amplop bersama utusan Teddy | ?b_utusan_kejaksaan
 
 === 4301 | Tawaran untuk Dua Pihak
-@place Gedung Bundar · Ruang JAM Pidsus
+@place Gedung Bundar · Ruang Jaksa Agung Muda Tindak Pidana Khusus
 @time Tahun 12 · Bulan ke-5
 @bg agung
 @echelon Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus · Jaksa Utama Madya · Kejaksaan Agung
@@ -48,7 +48,7 @@ maya: Yang memang sudah akan menang, Pak. Itu cantiknya. Dia menebak putusan, me
 ? Bagaimana kamu menanggapi tawaran Teddy?
 * [10 i+3 l+1 t+5 +b_sadap_teddy +teddy_diselidiki] Jangan menanggapi. Buka penyelidikan, ajukan penyadapan sesuai undang-undang, dan jaga nama-namanya tetap tertutup.
 > Dalam tiga minggu, rekaman penyadapan mengungkap Teddy menawarkan hal yang sama kepada Lintang dengan harga dua ratus miliar. Kepada stafmu, ia hanya minta "dikenang".
-! Upaya memengaruhi putusan pengadilan dengan imbalan adalah suap. Penyadapan hanya dilakukan sesuai ketentuan undang-undang, dan pengawasan hakim melibatkan Komisi Yudisial dan badan pengawas Mahkamah Agung.
+! Upaya memengaruhi putusan pengadilan dengan imbalan adalah suap. Penyadapan hanya dilakukan sesuai ketentuan undang-undang, dan pengawasan hakim melibatkan Komisi Yudisial dan Badan Pengawasan Mahkamah Agung.
 < you: Jangan dibalas, jangan dihapus. Surat izinnya malam ini. Dan tolong, jangan ada yang menyebut "hakim" keras-keras di lorong. Belum ada satu pun hakim di perkara ini.
 * [5 +teddy_diselidiki] Laporkan tawaran itu kepada Mahkamah Agung dan Komisi Yudisial, lalu tunggu mereka membersihkan rumahnya sendiri.
 > Laporanmu diterima. Pemeriksaan etik dijadwalkan. Teddy, yang punya kawan di mana-mana, mendengar tentang laporan itu sebelum jadwalnya ditetapkan.
@@ -169,10 +169,10 @@ narrator: Di mobil, kamu memutar bagian itu berulang-ulang sampai sopir diam-dia
 @note Ahli forensik suara mencocokkan suara utusan dalam rekaman Hakim Agung Paulus dengan arsip rekaman rapat internal Kejaksaan Agung. Hasilnya mengarah ke dalam gedungmu sendiri.
 narrator: Unit audio laboratorium forensik hanya punya satu jendela, dan jendela itu menghadap tembok. Ahli suaranya sudah dua hari tidak pulang.
 rinjani: Spektrogramnya cocok, Pak. Bukan hanya warna suara. Cara dia menahan napas sebelum huruf "p". Kebiasaan seperti itu tidak bisa dipalsukan, kecuali oleh mesin, dan rekaman ini dibuat sebelum mesin semacam itu murah.
-narrator: Nama di layar: Heru Lesmana. Staf Sekretariat Pimpinan Kejaksaan Agung. Lima belas tahun mengantar surat dari lantai ke lantai: ke meja Jaksa Agung, Wakil Jaksa Agung, dan para Jaksa Agung Muda.
+narrator: Nama di layar: Heru Lesmana. Staf Bagian Tata Usaha Pimpinan Kejaksaan Agung. Lima belas tahun mengantar surat dari lantai ke lantai: ke meja Jaksa Agung, Wakil Jaksa Agung, dan para Jaksa Agung Muda.
 narrator: Kamu pernah satu lift dengannya. Ia menahan pintu untukmu dan menanyakan apakah Bu Sulastri sudah sembuh batuknya. Waktu itu kamu mengira ia hanya orang yang baik.
 narrator: Reza. Yusran. Sekarang Heru. Daftar orang yang menyayangi ibumu semakin panjang.
-rinjani: Satu lagi, Pak. Data panggilan nomornya pada hari amplop diantar, diperoleh dengan penetapan yang sah. Tiga panggilan ke satu nomor. Nomor itu terdaftar atas nama Sekretariat Pimpinan. Saluran bersama. Siapa pun di lantai itu bisa memakainya.
+rinjani: Satu lagi, Pak. Data panggilan nomornya pada hari amplop diantar, diperoleh dengan penetapan yang sah. Tiga panggilan ke satu nomor. Nomor itu terdaftar atas nama Bagian Tata Usaha Pimpinan. Saluran bersama. Siapa pun di lantai itu bisa memakainya.
 narrator: Saluran bersama. Satu kabel, enam ruangan, dan setiap ruangan dihuni orang yang pangkatnya lebih tinggi darimu.
 ? Hasil pencocokan menunjuk Heru Lesmana. Apa langkahmu?
 * [10 i+3 l+2 +b_utusan_kejaksaan +utusan_dilaporkan] Laporkan tertulis hanya kepada Jaksa Agung dan JAM Pengawasan, dan jangan sentuh Heru sebelum jejak di atasnya jelas.
@@ -192,7 +192,7 @@ narrator: Saluran bersama. Satu kabel, enam ruangan, dan setiap ruangan dihuni o
 === 4353 | Klarifikasi Pukul Sepuluh Malam
 @branch 4352
 @next 4303
-@place Gedung Bundar · Ruang JAM Pidsus
+@place Gedung Bundar · Ruang Jaksa Agung Muda Tindak Pidana Khusus
 @time Tahun 12 · Bulan ke-7 · 22.40
 @bg agung
 @focus Kesalahan prosedur, kebocoran, dan keberanian mengakui kekeliruan sendiri.
@@ -200,16 +200,16 @@ narrator: Saluran bersama. Satu kabel, enam ruangan, dan setiap ruangan dihuni o
 narrator: Heru mendengar suaranya sendiri berkata "ada orang Kejaksaan juga". Map di pangkuannya bergetar, lalu jatuh. Surat-surat bertebaran di karpet: undangan rapat, lembar disposisi, satu amplop cokelat tanpa nama.
 heru: Saya cuma mengantar, Pak. Lima belas tahun saya cuma mengantar. Kalau saya sebut siapa yang menitip, besok saya tidak punya pekerjaan. Lusa mungkin saya tidak punya apa-apa lagi.
 narrator: Ponselmu berdering. Nomor kantor Wakil Jaksa Agung. Suara Johan Saputra hangat, seperti biasa.
-johan: Malam-malam masih bekerja, Pak Plt.? Saya dengar staf sekretariat dipanggil ke ruangan Anda. Ada yang bisa saya bantu? Heru itu orang lama. Sudah seperti keluarga di lantai kami.
+johan: Malam-malam masih bekerja, Pak Plt.? Saya dengar staf tata usaha pimpinan dipanggil ke ruangan Anda. Ada yang bisa saya bantu? Heru itu orang lama. Sudah seperti keluarga di lantai kami.
 heru: (berbisik, tanpa suara, hanya bibirnya) Jangan bilang saya di sini.
-narrator: Yang melihat Heru masuk ke ruanganmu hanya satpam lorong dan kamera yang tiga bulan lalu dipasang Sekretariat Pimpinan.
+narrator: Yang melihat Heru masuk ke ruanganmu hanya satpam lorong dan kamera yang tiga bulan lalu dipasang Bagian Protokol dan Pengamanan Pimpinan.
 ? Johan menunggu jawabanmu di telepon. Heru menunggu di kursinya. Apa yang kamu lakukan?
 * [8 i+2 l+1 +b_utusan_kejaksaan +utusan_dilaporkan +heru_lpsk] Jawab bahwa ini urusan perkara, lalu laporkan semuanya kepada Jaksa Agung malam itu juga, termasuk kekeliruanmu.
 > Laporanmu sampai di meja Arief pukul satu dini hari. Paginya ia memanggilmu: "Anda salah memanggilnya sendirian. Anda benar menuliskan kesalahan itu. Yang kedua menyelamatkan yang pertama." Heru masuk perlindungan LPSK minggu itu.
 ! Kekeliruan prosedur harus diakui dan didokumentasikan, bukan ditutupi. Saksi yang terancam dapat dimohonkan perlindungan kepada LPSK.
 < you: (telepon) Terima kasih, Pak Wakil. Ini urusan perkara, jadi saya tidak bisa menjawabnya di telepon. Selamat malam. (menutup telepon) Pak Heru, Bapak tidak pulang ke rumah malam ini. Dan saya mau menulis bahwa saya sudah melakukan kesalahan dengan memanggil Bapak sendirian.
 * [4] Tutup telepon tanpa menjawab, suruh Heru pulang, dan pikirkan semuanya besok dengan kepala yang lebih dingin.
-> Besoknya Heru tidak masuk kerja. Lusanya ia mengajukan pensiun dini. Permohonannya disetujui dalam satu hari, rekor tercepat dalam sejarah biro kepegawaian.
+> Besoknya Heru tidak masuk kerja. Lusanya ia mengajukan pensiun dini. Permohonannya disetujui dalam satu hari, rekor tercepat dalam sejarah Biro Kepegawaian.
 ! Terduga yang sudah tahu dirinya diperiksa harus segera ditindaklanjuti secara hukum atau dilindungi. Membiarkannya pergi tanpa tindak lanjut berisiko menghilangkan saksi.
 < narrator: Kamu menekan tombol merah. Ruangan itu tiba-tiba hanya berisi dengung pendingin udara dan napas Heru.
 < you: Pulang dulu, Pak Heru. Besok kita bicara.
@@ -293,7 +293,7 @@ narrator: Dua bulan kemudian Istana mengumumkan namamu sebagai Jaksa Agung Muda.
 @@LINK johan | rupadata | Memesan video palsu | ?b_johan_pesan
 @@LINK meridian_trust | johan | Membayar pesanan video | ?b_johan_pesan
 @@LINK johan | baskara | Melindungi Wiratama dari dalam Kejaksaan | ?b_johan_pesan
-@@LINK johan | heru | Memakai kurir sekretariat untuk menitip amplop ke Mahkamah Agung | ?b_utusan_kejaksaan ?b_johan_pesan
+@@LINK johan | heru | Memakai staf tata usaha pimpinan untuk menitip amplop ke Mahkamah Agung | ?b_utusan_kejaksaan ?b_johan_pesan
 
 === 4401 | Dua Puluh Detik
 @place Rumah Dinas JAM Pidsus · Ruang Keluarga
@@ -464,7 +464,7 @@ narrator: Johan melihat ke bawah. Kedua tangannya ada di pangkuan. Ia memindahka
 > Penasihat hukum Johan menghentikan pertemuan. Penyidik menegurmu dengan sopan. Johan hanya mengangkat bahu: "Lain kali."
 ! Mendesak tersangka di luar pemeriksaan resmi dapat mengganggu proses dan merugikan perkara.
 < you: Sebut namanya. Sekarang.
-johan: Satu lagi. Bukan untuk berita acara. Waktu almarhumah Endah mengusulkan nama Anda dulu, untuk Waringin, saya yang duduk di biro kepegawaian. Beliau bukan menerima Anda. Beliau meminta Anda. Dengan nama lengkap. Saya selalu ingin tahu kenapa.
+johan: Satu lagi. Bukan untuk berita acara. Waktu almarhumah Endah mengusulkan nama Anda dulu, untuk Waringin, saya yang duduk di Biro Kepegawaian. Beliau bukan menerima Anda. Beliau meminta Anda. Dengan nama lengkap. Saya selalu ingin tahu kenapa.
 
 === 4405 | Dari Dahan ke Mahkota
 @place Gedung Bundar · Aula
@@ -516,7 +516,7 @@ epi merpati: "Kamu tidak dibeli. Kamu bahkan tidak ditawar. Kamu memberikannya, 
 
 @@ENDING palu_dibeli | Palu yang Dibeli | early
 Kamu menerima "bantuan gratis" Teddy untuk memenangkan kasasi. Namamu tercatat di buku makelar perkara.
-@place Gedung Bundar · Ruang JAM Pidsus
+@place Gedung Bundar · Ruang Jaksa Agung Muda Tindak Pidana Khusus
 @time Satu tahun kemudian
 epi narrator: Buku catatan Teddy Kurniawan disita dalam perkara lain. Isinya dua kolom, seperti buku warung: siapa membayar, dan siapa menerima "bonus". Namamu ada di kolom kedua, halaman tiga, dengan tulisan tangan yang bagus sekali.
 epi maya: Dia mencatat tanggal, jam, sama kutipannya. (membacakan) "Kalau memang gratis, silakan. — JAM Pidsus." Dia memberi tanda bintang, Pak. Itu satu-satunya bintang di buku ini.
@@ -567,7 +567,7 @@ epi narrator: Dimas lebih kurus dan lebih rapi. Ia membawa selembar kertas gamba
 epi dimas: Alya sekarang kelas enam. Kakimu sudah digambar dua. Lihat. (menunjuk sosok paling tinggi) Ini kamu. Yang ini saya, di belakang garis-garis. Dia bilang garis itu hujan.
 epi you: Kamu bilang apa?
 epi dimas: Saya bilang, hujannya empat tahun lagi. (tertawa sedikit, lalu tidak) Datangnya jangan setahun sekali. Saya punya bahan lelucon yang basi semua, tidak ada yang mau dengar.
-@place Gedung Bundar · Ruang JAM Pidsus
+@place Gedung Bundar · Ruang Jaksa Agung Muda Tindak Pidana Khusus
 @time Malam itu
 epi maya: Wiratama Group mengajukan saksi yang keenam puluh. Hadi bilang masih ada empat puluh lagi. (menjatuhkan jadwal sidang di mejamu) Mereka menunggu Bapak pensiun.
 epi you: Kapan saksi yang terakhir?

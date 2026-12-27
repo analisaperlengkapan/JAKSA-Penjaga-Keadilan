@@ -28,16 +28,16 @@ ratna | Ratna Kusuma | RK | Analis Transaksi · PPATK | Analis PPATK | #9fc8b4 |
 danakilat | Bram Sasongko | BS | Kepala Legal · PT Kilat Data Nusantara (DanaKilat) | Legal DanaKilat | #7fb4b4 | suit short | Surat keberatannya selalu tiba lebih cepat daripada data yang diminta.
 kobra | Bambang "Kobra" Sukirno | KB | Penagih utang · PT Garda Tagih | Penagih Utang | #7d6b58 | cap beard | Dibayar untuk menagih. Lebih sering mengancam.
 saptono | Saptono Adi | SA | Jaksa senior · pembimbing praktik PPPJ · Kejari Lembah Sari | Jaksa Pembimbing | #b8a27a | suit grey mustache | Dua puluh delapan tahun menuntut, dan masih menulis setiap tuntutan dengan pensil lebih dulu.
-kosim | Kosim Rahmat | KR | Pengelola barang bukti · Kejari Lembah Sari | Pengelola Barang Bukti | #9a8f6e | cap mustache | Ramah, cepat, dan selalu kekurangan satu tanda tangan.
+kosim | Kosim Rahmat | KR | Pengelola Barang Bukti · Kejari Lembah Sari | Pengelola Barang Bukti | #9a8f6e | cap mustache | Ramah, cepat, dan selalu kekurangan satu tanda tangan.
 @@END
 
 @@SAGA 1 | Akar Serabut | Dasar | Kejaksaan Negeri Waringin, kota kecil tempat semua orang saling kenal. Perkara yang sampai ke mejamu kecil-kecil. Justru pada perkara kecil, kata para jaksa senior, orang paling mudah salah.
 @stats I=60 L=50 T=10
 
 // ---------------------------------------------------------------------
-@@ACT 1 | Dua Belas Kilo Cabai | Perkara pertamamu, dan pelapor yang terlalu bersemangat | Jaksa Fungsional Seksi Pidum · Ajun Jaksa Madya · Kejari Waringin
+@@ACT 1 | Dua Belas Kilo Cabai | Perkara pertamamu, dan pelapor yang terlalu bersemangat | Jaksa Fungsional Seksi Tindak Pidana Umum · Ajun Jaksa Madya · Kejari Waringin
 @jenjang pidum
-@promote Pengangkatan pertama: setelah mengucapkan sumpah, kamu ditempatkan di Kejaksaan Negeri Waringin sebagai Jaksa Fungsional Seksi Pidana Umum, dengan pangkat Ajun Jaksa Madya. Mulai hari ini, tanda tanganmu berakibat bagi orang lain.
+@promote Pengangkatan pertama: setelah mengucapkan sumpah, kamu ditempatkan di Kejaksaan Negeri Waringin sebagai Jaksa Fungsional Seksi Tindak Pidana Umum, dengan pangkat Ajun Jaksa Madya. Mulai hari ini, tanda tanganmu berakibat bagi orang lain.
 // ---------------------------------------------------------------------
 
 @@CLUE b_buku_rapi | Buku Darto yang terlalu rapi | Buku pembelian Darto ditulis dengan tinta yang sama selama enam bulan tanpa satu coretan pun.
@@ -107,7 +107,7 @@ ibu: Jaksanya Bapak dulu tidak pernah menatap Bapak. Sidangnya empat belas menit
 ibu: Jadi kalau nanti kamu menuntut orang, lihat dulu mukanya. Tanya dia sudah makan atau belum. Itu saja pesan Ibu. Sisanya kan sudah diajari negara.
 
 === 1101 | Hari Pertama di Waringin
-@place Kejari Waringin · Ruang Seksi Pidum
+@place Kejari Waringin · Ruang Seksi Tindak Pidana Umum
 @jenjang pidum
 @time Tahun 1 · Senin, 07.15
 @bg office
@@ -430,7 +430,7 @@ narrator: Bulan keempat, hujan berhenti. Pada suatu Kamis malam Endah menerima t
 endah: {nama}. Besok pagi, ruang tunggu anak. Umurnya enam belas.
 
 // ---------------------------------------------------------------------
-@@ACT 2 | Tas Sekolah | Anak enam belas tahun, empat paket kecil, dan tangan yang belum berhenti gemetar | Jaksa Fungsional Seksi Pidum · Ajun Jaksa Madya · Kejari Waringin
+@@ACT 2 | Tas Sekolah | Anak enam belas tahun, empat paket kecil, dan tangan yang belum berhenti gemetar | Jaksa Fungsional Seksi Tindak Pidana Umum · Ajun Jaksa Madya · Kejari Waringin
 @jenjang pidum
 // ---------------------------------------------------------------------
 
@@ -721,8 +721,8 @@ you: Tidak, Bu.
 ibu: Bagus. Mudah-mudahan anak itu juga nanti tidak ingat.
 
 // ---------------------------------------------------------------------
-@@ACT 3 | Arisan Berkah | Delapan ratus ribu pengikut, empat puluh guru, dan rekening yang berlapis | Jaksa Fungsional Seksi Pidum · Ajun Jaksa · Kejari Waringin
-@promote Kenaikan pangkat reguler: Ajun Jaksa Madya menjadi Ajun Jaksa. Kamu masih di Seksi Pidum Kejari Waringin, tetapi berkas yang mampir ke mejamu makin tebal dan makin cepat.
+@@ACT 3 | Arisan Berkah | Delapan ratus ribu pengikut, empat puluh guru, dan rekening yang berlapis | Jaksa Fungsional Seksi Tindak Pidana Umum · Ajun Jaksa · Kejari Waringin
+@promote Kenaikan pangkat reguler: Ajun Jaksa Madya menjadi Ajun Jaksa. Kamu masih di Seksi Tindak Pidana Umum Kejari Waringin, tetapi berkas yang mampir ke mejamu makin tebal dan makin cepat.
 @jenjang pidum
 // ---------------------------------------------------------------------
 
@@ -778,7 +778,7 @@ dimas: Mira mengumumkan siaran langsung. Judulnya "Aku Akan Jujur". Dua belas ri
 you: Kalau begitu kita pasang proyektornya.
 
 === 1302 | Siaran Langsung Terakhir
-@place Ruang Rapat Seksi Pidum · Layar Proyektor
+@place Ruang Rapat Seksi Tindak Pidana Umum · Layar Proyektor
 @time Tahun 2 · Bulan ke-2 · 20.00
 @bg office
 @focus Hubungan dengan media, asas praduga tak bersalah, dan kerahasiaan penyidikan.

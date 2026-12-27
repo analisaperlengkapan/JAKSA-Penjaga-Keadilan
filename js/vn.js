@@ -204,9 +204,7 @@
   }
   var SHORT_RANKS = [
     ['Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus', 'Plt. JAM Pidsus'],
-    ['Pelaksana Tugas Jaksa Agung Muda Pidana Khusus', 'Plt. JAM Pidsus'],
     ['Jaksa Agung Muda Tindak Pidana Khusus', 'JAM Pidsus'],
-    ['Jaksa Agung Muda Pidana Khusus', 'JAM Pidsus'],
     ['Pelaksana Tugas Jaksa Agung', 'Plt. Jaksa Agung'],
     ['Wakil Jaksa Agung', 'Wakil Jaksa Agung'],
     ['Jaksa Agung', 'Jaksa Agung'],
@@ -215,10 +213,9 @@
     ['Wakil Kepala Kejaksaan Tinggi', 'Wakajati'],
     ['Kepala Kejaksaan Tinggi', 'Kajati'],
     ['Asisten Tindak Pidana Khusus', 'Aspidsus'],
-    ['Asisten Pidana Khusus', 'Aspidsus'],
     ['Pelaksana Tugas Kepala Kejaksaan Negeri', 'Plt. Kajari'],
     ['Kepala Kejaksaan Negeri', 'Kajari'],
-    ['Kepala Seksi Pidana Khusus', 'Kasi Pidsus'],
+    ['Kepala Seksi Tindak Pidana Khusus', 'Kasi Pidsus'],
     ['Kepala Subseksi Penyidikan', 'Kasubsi Penyidikan'],
     ['Calon Jaksa', 'Calon Jaksa'],
     ['Jaksa Fungsional', 'Jaksa']
