@@ -166,10 +166,11 @@ berkas gambar:
 
 - `scene(bg, place, time)` memilih latar dari nama tempat dan jam kejadian,
   dengan cadangan per `@bg`;
-- `face(key, when)` memilih potret. `when` adalah bab (atau nomor akta, untuk
-  daftar tokoh). Urutannya: `OUTFIT` (pakaian khusus per bab), `RANKS` (seragam
-  protagonis menurut `@echelon` bab), lalu `AGES` (usia atau kenaikan pangkat
-  tokoh lain per akta);
+- `face(key, when, ending)` memilih potret. `when` adalah bab (atau nomor akta,
+  untuk daftar tokoh); `ending` kunci akhir cerita selama epilognya dimainkan.
+  Urutannya: `OUTFIT` (pakaian khusus per bab atau per akhir), `RANKS` (seragam
+  protagonis menurut `@echelon` bab), lalu `AGES` (usia, kenaikan pangkat, atau
+  pakaian sesudah berhenti dan ditahan, per akta);
 - `plate(file)` memberi letak papan nama kosong pada potret protagonis; mesin
   menulis nama pemain di sana dengan huruf kapital;
 - `clue(id)` memilih foto bukti; satu foto boleh dipakai beberapa bukti;

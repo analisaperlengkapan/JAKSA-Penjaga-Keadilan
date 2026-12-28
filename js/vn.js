@@ -119,6 +119,7 @@
   // Cabang hanya terhitung tercapai bila pernah dimasuki.
   function arrived(id) {
     var now = chapter();
+    if (typeof id === 'string') return state.pendingEnding === id; // hanya berlaku di epilog akhir itu
     if (id === now.id) return true;
     return byId[id].branch ? state.visited.indexOf(id) !== -1 : storyPos(id) <= storyPos(now.id);
   }
@@ -349,7 +350,7 @@
   // when: bab atau nomor akta; kosong berarti bab yang sedang dimainkan.
   function faceOf(key, when) {
     var beat = !when && key === 'you' && state.phase === 'epilogue' ? epiBeat() : null;
-    return beat && beat.wear || M.face(key, when || chapter());
+    return beat && beat.wear || M.face(key, when || chapter(), state.pendingEnding);
   }
   // Gambar yang gagal dimuat disembunyikan; cerita tetap terbaca.
   function img(url, cls, lazy) {

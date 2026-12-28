@@ -391,8 +391,13 @@ ratna: Orang mengira uang kotor itu ada baunya. Tidak, Pak Direktur. Baunya sama
 < ratna: Pak, kalau datanya datang lewat situ, saya tidak pernah melihatnya. Tolong jangan perlihatkan kepada saya.
 @place Rutan Negara · Ruang Kunjungan
 @time Beberapa minggu kemudian
-narrator @dimas: Kamu menjenguk Dimas sekali di rutan. Ia lebih kurus dan bercukur rapi. Kalian membicarakan jantung Alya, harga cabai, dan seorang dosen diklat yang selalu salah menyebut namanya. Waktu habis sebelum ada yang berani menyebut Endah.
-narrator @dimas [?dimas_diproses]: Ia masih ingat jam penjemputannya. Pukul enam, katanya. Alya sedang mencari kaus kaki yang sebelah.
+narrator @dimas: Kamu menjenguk Dimas sekali di rutan. Ia lebih kurus dan bercukur rapi. Kaki meja di antara kalian dipaku ke lantai.
+dimas: Alya sekarang menggambar jantung. Semuanya diberi kaki, supaya bisa lari. Kakimu masih tiga.
+you: Harga cabai naik lagi.
+dimas: Di sini cabainya dibagi per orang. Satu. (hampir tertawa) Kamu ingat dosen diklat yang selalu memanggil saya Dimas Anggoro? Penjaga di sini juga begitu. Saya tidak pernah membetulkan. Rasanya seperti orang lain yang sedang ditahan.
+dimas [?dimas_diproses]: Mereka datang pukul enam pagi itu. Alya sedang mencari kaus kaki yang sebelah. Saya cuma sempat bilang, coba lihat di bawah ranjang.
+dimas [?dimas_jc]: Istri saya sudah tahu semuanya. Dia tidak bilang apa-apa. Dia menyetrika kemeja ini, lalu mengantarnya kemari.
+narrator @dimas: Petugas mengetuk pintu. Kalian berdiri bersamaan. Selama dua puluh menit, tidak seorang pun berani menyebut nama Endah.
 
 === 4203 | Pasir Kuarsa
 @place Pelabuhan Khusus Wiratama · Teluk Bayan

@@ -227,9 +227,9 @@ function parseFile(file) {
         if (data.cast[key]) fail(where, `cast ganda "${key}"`);
         data.cast[key] = { name, initials, role, label, tone, look, intro };
       } else if (block === 'titles') {
-        const h = (parts[0] || '').match(/^([a-z][a-z0-9_]*)\s+@(\d+)(?:\s+\[([^\]]*)\])?$/);
+        const h = (parts[0] || '').match(/^([a-z][a-z0-9_]*)\s+@(\d+|[a-z][a-z0-9_]*)(?:\s+\[([^\]]*)\])?$/);
         if (!h || parts.length < 3) { fail(where, 'jabatan tokoh butuh "kunci @bab [syarat] | peran | label | perkenalan"'); return; }
-        const t = { from: parseInt(h[2], 10), role: parts[1], label: parts[2] };
+        const t = { from: /^\d/.test(h[2]) ? parseInt(h[2], 10) : h[2], role: parts[1], label: parts[2] };
         if (parts[3]) t.intro = parts[3];
         const c = compactCond(parseCondString(h[3] || '', where));
         if (c) t.if = c;
@@ -551,7 +551,7 @@ castNarration([data.callbacks]);
 // Jabatan tokoh menurut waktu cerita.
 Object.entries(data.titles).forEach(([key, list]) => {
   if (!data.cast[key]) fail(list[0]._where, `tokoh tidak dikenal "${key}"`);
-  list.forEach((t) => { if (!byId.has(t.from)) fail(t._where, `bab @${t.from} tidak ada`); });
+  list.forEach((t) => { if (!byId.has(t.from) && !data.endings.some((e) => e.id === t.from)) fail(t._where, `bab atau akhir @${t.from} tidak ada`); });
 });
 // Istilah dan rujukan baru tampil setelah bab @from dibuka, supaya tidak membocorkan perkara berikutnya.
 [...data.glossary, ...data.references].forEach((g) => {

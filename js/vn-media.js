@@ -205,12 +205,17 @@
   };
   // Tokoh yang menua atau naik pangkat: [mulai akta, berkas potret].
   // Seragam, tanda pangkat, dan tanda jabatan Kejaksaan mengikuti Lampiran I dan II Perja 4/2021.
+  // Tokoh yang berhenti dari jabatan atau menjalani pidana tidak lagi memakai seragam dan pakaian lamanya.
   var AGES = {
+    arief: [[24, 'arief-sipil'], [1, 'arief']],
     bagas: [[6, 'bagas-2'], [1, 'bagas']],
-    dimas: [[14, 'dimas-4'], [6, 'dimas-3'], [3, 'dimas-2'], [1, 'dimas']],
+    dimas: [[19, 'dimas-5'], [14, 'dimas-4'], [6, 'dimas-3'], [3, 'dimas-2'], [1, 'dimas']],
     endah: [[11, 'endah-2'], [6, 'endah-wakajati'], [1, 'endah']],
+    hasan: [[19, 'hasan-sipil'], [1, 'hasan']],
+    kobra: [[16, 'kobra-lapas'], [1, 'kobra']],
     maya: [[19, 'maya-2'], [1, 'maya']],
-    ningsih: [[30, 'ningsih-2'], [1, 'ningsih']]
+    ningsih: [[30, 'ningsih-2'], [1, 'ningsih']],
+    seno: [[8, 'seno-lapas'], [1, 'seno']]
   };
   // Potret tokoh utama per jabatan: [pola jabatan bab, berkas]. Pola pertama yang cocok dipakai.
   // Pelaksana tugas tetap memakai lambang jabatan definitifnya.
@@ -233,7 +238,7 @@
     [/^Kepala Subseksi/, 'you-kasubsi'],
     [/· Ajun Jaksa ·/, 'you-ajun']
   ];
-  // Pakaian khusus per bab, selebihnya PDH.
+  // Pakaian khusus per bab atau per akhir cerita, selebihnya PDH.
   // - Sidang pidana: toga untuk penuntut umum dan advokat.
   // - Perkara anak: tanpa toga dan tanpa atribut kedinasan (Pasal 22 UU 11/2012).
   // - Upacara kenegaraan, kunjungan resmi ke luar negeri, dan pertemuan internasional: PSL dengan
@@ -253,7 +258,13 @@
     hadi: wear({ 'hadi-toga': [1405, 3404, 5403] }),
     bantuan: wear({ 'bantuan-toga': [1152] }),
     harun: wear({ 'harun-sipil': [1452] }),
-    johan: wear({ 'johan-tahanan': [4404] })
+    johan: wear({ 'johan-tahanan': [4404] }),
+    dimas: wear({ 'dimas-5': [4251, 4202, 4203, 4204, 'sahabat_dilindungi'] }), // ditahan sesudah malam di atap
+    wibisono: wear({ 'wibisono-rawat': [2304] }),
+    teddy: wear({ 'teddy-tahanan': [4304, 'palu_dibeli'] }),
+    heru: wear({ 'heru-sipil': [4404] }),
+    kirana: wear({ 'kirana-rutan': ['s5_mahkota_hukum'] }),
+    bondan: wear({ 'bondan-rutan': ['istana_kosong'] })
   };
   function wear(map) {
     var out = {};
@@ -287,10 +298,12 @@
     return FALLBACK[bg] || 'kantor-siang';
   }
   // when: nomor akta, atau bab lengkap bila pakaian dan jabatannya ikut menentukan.
-  function face(key, when) {
+  // ending: kunci akhir cerita selama epilognya dimainkan.
+  function face(key, when, ending) {
     var ch = when && typeof when === 'object' ? when : null;
     var act = ch ? ch.act : when || 1;
     var i;
+    if (ending && OUTFIT[key] && OUTFIT[key][ending]) return OUTFIT[key][ending];
     if (ch && OUTFIT[key] && OUTFIT[key][ch.id]) return OUTFIT[key][ch.id];
     if (key === 'you') {
       for (i = 0; ch && i < RANKS.length; i += 1) {

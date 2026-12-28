@@ -14,7 +14,9 @@ pilihan yang keliru bisa diulang. Catatan ini bebas bocoran.
 - Latar dan keterangan tempat berganti di tengah bab ketika adegannya berpindah.
 - Penelepon, pengirim pesan, dan orang di layar tampil dalam bingkai berlabel, tidak
   lagi berdiri di ruangan yang sama.
-- Jabatan, papan nama, dan seragam tokoh lain berubah menurut waktu cerita.
+- Jabatan, papan nama, dan seragam tokoh lain berubah menurut waktu cerita. Tokoh
+  yang sudah berhenti bertugas atau ditahan tidak lagi memakai seragam dan pakaian
+  lamanya.
 - Lebih dari seratus ucapan yang dulu tersembunyi di dalam narasi menjadi dialog
   langsung, dengan 17 tokoh baru.
 - 31 latar baru, termasuk versi siang dan malam dari tempat yang sama.

@@ -1,6 +1,6 @@
 /* Berkas ini dihasilkan oleh scripts/build-story.mjs dari story/*.txt. Jangan diedit langsung. */
 window.VN_DATA = {
- "build": "1d872b6ee545",
+ "build": "7c9ad488d06a",
  "title": "JAKSA",
  "subtitle": "Penjaga Keadilan",
  "tagline": "Setiap perkara kecil bisa berdiri sendiri, atau menjadi akar dari sesuatu yang jauh lebih besar.",
@@ -18,14 +18,14 @@ window.VN_DATA = {
   "decisions": 292,
   "puzzles": 14,
   "options": 792,
-  "beats": 3670,
+  "beats": 3675,
   "endings": 75,
   "early": 46,
   "sagaEndings": 20,
   "finalEndings": 9,
   "clues": 145,
   "cast": 126,
-  "words": 123586
+  "words": 123663
  },
  "cast": {
   "ibu": {
@@ -1205,6 +1205,11 @@ window.VN_DATA = {
    {
     "from": 4202,
     "role": "Mantan Kepala Subdirektorat · Direktorat Penyidikan",
+    "label": "Mantan Kasubdit"
+   },
+   {
+    "from": "sahabat_dilindungi",
+    "role": "Mantan Kepala Subdirektorat · Direktorat Penyidikan · Tersangka",
     "label": "Mantan Kasubdit"
    }
   ],
@@ -23027,20 +23032,55 @@ window.VN_DATA = {
    "tail": [
     {
      "who": "narrator",
-     "text": "Kamu menjenguk Dimas sekali di rutan. Ia lebih kurus dan bercukur rapi. Kalian membicarakan jantung Alya, harga cabai, dan seorang dosen diklat yang selalu salah menyebut namanya. Waktu habis sebelum ada yang berani menyebut Endah.",
+     "text": "Kamu menjenguk Dimas sekali di rutan. Ia lebih kurus dan bercukur rapi. Kaki meja di antara kalian dipaku ke lantai.",
      "show": "dimas",
      "place": "Rutan Negara · Ruang Kunjungan",
      "time": "Beberapa minggu kemudian"
     },
     {
-     "who": "narrator",
-     "text": "Ia masih ingat jam penjemputannya. Pukul enam, katanya. Alya sedang mencari kaus kaki yang sebelah.",
-     "show": "dimas",
+     "who": "dimas",
+     "text": "Alya sekarang menggambar jantung. Semuanya diberi kaki, supaya bisa lari. Kakimu masih tiga.",
+     "place": "Rutan Negara · Ruang Kunjungan",
+     "time": "Beberapa minggu kemudian"
+    },
+    {
+     "who": "you",
+     "text": "Harga cabai naik lagi.",
+     "place": "Rutan Negara · Ruang Kunjungan",
+     "time": "Beberapa minggu kemudian"
+    },
+    {
+     "who": "dimas",
+     "text": "Di sini cabainya dibagi per orang. Satu. (hampir tertawa) Kamu ingat dosen diklat yang selalu memanggil saya Dimas Anggoro? Penjaga di sini juga begitu. Saya tidak pernah membetulkan. Rasanya seperti orang lain yang sedang ditahan.",
+     "place": "Rutan Negara · Ruang Kunjungan",
+     "time": "Beberapa minggu kemudian"
+    },
+    {
+     "who": "dimas",
+     "text": "Mereka datang pukul enam pagi itu. Alya sedang mencari kaus kaki yang sebelah. Saya cuma sempat bilang, coba lihat di bawah ranjang.",
      "if": {
       "all": [
        "dimas_diproses"
       ]
      },
+     "place": "Rutan Negara · Ruang Kunjungan",
+     "time": "Beberapa minggu kemudian"
+    },
+    {
+     "who": "dimas",
+     "text": "Istri saya sudah tahu semuanya. Dia tidak bilang apa-apa. Dia menyetrika kemeja ini, lalu mengantarnya kemari.",
+     "if": {
+      "all": [
+       "dimas_jc"
+      ]
+     },
+     "place": "Rutan Negara · Ruang Kunjungan",
+     "time": "Beberapa minggu kemudian"
+    },
+    {
+     "who": "narrator",
+     "text": "Petugas mengetuk pintu. Kalian berdiri bersamaan. Selama dua puluh menit, tidak seorang pun berani menyebut nama Endah.",
+     "show": "dimas",
      "place": "Rutan Negara · Ruang Kunjungan",
      "time": "Beberapa minggu kemudian"
     }

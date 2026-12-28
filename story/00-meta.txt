@@ -45,6 +45,7 @@ ja | Jaksa Agung Republik Indonesia | Pejabat negara | Pejabat Negara | Penuntut
 // ---------------------------------------------------------------------
 // Jabatan dan status tokoh menurut waktu cerita.
 // kunci @bab [syarat] | peran resmi | label papan nama | perkenalan (opsional)
+// @bab boleh diganti kunci akhir cerita, untuk jabatan yang hanya berlaku di epilog itu.
 // Baris terakhir yang babnya sudah tercapai dan syaratnya terpenuhi dipakai.
 // Sebelum itu berlaku peran dan label di @@CAST.
 // ---------------------------------------------------------------------
@@ -57,6 +58,7 @@ dimas @1101 | Jaksa Fungsional · Kejari Waringin · rekan seangkatan | Jaksa ·
 dimas @3301 | Jaksa · Direktorat Penyidikan, Jaksa Agung Muda Tindak Pidana Khusus | Jaksa Gedung Bundar
 dimas @4101 | Kepala Subdirektorat · Direktorat Penyidikan, Jaksa Agung Muda Tindak Pidana Khusus | Kasubdit Penyidikan
 dimas @4202 | Mantan Kepala Subdirektorat · Direktorat Penyidikan | Mantan Kasubdit
+dimas @sahabat_dilindungi | Mantan Kepala Subdirektorat · Direktorat Penyidikan · Tersangka | Mantan Kasubdit
 sari @3101 | Bidang Pemulihan Aset · Kejati Nusa Karya | Staf Pemulihan Aset
 mirah @1152 | Pedagang sayur Pasar Kembang · Terdakwa | Pedagang · Terdakwa
 mirah @1105 | Pedagang sayur · Pasar Kembang Waringin | Pedagang Sayur | Memilih cabai sambil memejamkan mata, dan tidak pernah salah.

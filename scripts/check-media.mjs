@@ -42,6 +42,12 @@ for (const [where, b] of [...D.endings.flatMap((e) => e.epilogue.map((x) => [`ak
   if (!M.places.some((p) => p[0].test(b.place))) problems.push(`${where}: tempat "${b.place}" hanya memakai latar cadangan`);
   use(M.sceneUrl(M.scene('', b.place, b.time)), where);
 }
+// Tokoh di epilog memakai potret menurut bab terakhir sebelum akhir itu, atau pakaian khusus akhir itu.
+for (const e of D.endings) {
+  const from = D.chapters.filter((c) => c.choices.some((q) => q.options.some((o) => o.end === e.id)));
+  const last = D.chapters.filter((c) => !c.branch && (!e.saga || c.saga === e.saga)).pop();
+  for (const c of from.length ? from : [last]) for (const b of e.epilogue) for (const k of [b.who, b.show]) if (D.cast[k]) use(M.faceUrl(M.face(k, c, e.id)), `akhir ${e.id}`);
+}
 use(M.faceUrl('you'), 'layar judul');
 for (const k of Object.keys(D.cast)) for (const f of M.ages[k] ? M.ages[k].map((a) => a[1]) : [k]) { use(M.faceUrl(f), `tokoh ${k}`); use(M.thumbUrl(f), `tokoh ${k}`); }
 for (const [node, k] of Object.entries(M.nodeFace)) {

@@ -65,7 +65,7 @@ menemukan gambar yang belum ada.
 | `@@GLOSS` | `istilah @bab \| definisi` untuk glosarium. `@bab` adalah id bab pertama yang memakai istilah itu; istilah baru tampil setelah bab itu dibuka. |
 | `@@REF` | `sumber @bab \| judul \| catatan` untuk rujukan hukum, dengan aturan `@bab` yang sama. |
 | `@@JENJANG` | Tangga jabatan: `kunci \| jabatan \| tingkat \| pangkat \| tugas \| dasar hukum`, urut dari paling rendah ke paling tinggi. Tampil di tab **Karier** dan baris "Tugas jabatan" pada kartu bab. |
-| `@@JABATAN` | Jabatan yang berubah menurut waktu cerita: `kunci @bab [?syarat] \| jabatan · satuan \| label \| perkenalan`. Baris terakhir yang babnya sudah dibuka dan syaratnya cocok dipakai di papan nama dan tab Tokoh. Perkenalan boleh dikosongkan. |
+| `@@JABATAN` | Jabatan yang berubah menurut waktu cerita: `kunci @bab [?syarat] \| jabatan · satuan \| label \| perkenalan`. Baris terakhir yang babnya sudah dibuka dan syaratnya cocok dipakai di papan nama dan tab Tokoh. Perkenalan boleh dikosongkan. `@bab` boleh diganti kunci akhir cerita untuk jabatan yang hanya berlaku di epilog itu. |
 | `@@CALLBACKS` | Beat yang ditambahkan ke epilog setiap akhir saga dan akhir final, misalnya `bagas [?final_tiba ?bagas_pulih]: ...`. Beri syarat `?final_tiba` agar hanya tampil di akhir final. |
 
 ## Bukti dan pohon perkara
