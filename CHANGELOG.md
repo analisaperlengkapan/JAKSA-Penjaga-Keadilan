@@ -19,6 +19,9 @@ pilihan yang keliru bisa diulang. Catatan ini bebas bocoran.
   lamanya.
 - Lebih dari seratus ucapan yang dulu tersembunyi di dalam narasi menjadi dialog
   langsung, dengan 17 tokoh baru.
+- Potret dirapikan: bekas sambungan di leher, kerah, dan tepi jilbab hilang, mata
+  yang tidak seimbang diperbaiki, dan sisa latar di tepi rambut dibersihkan. Wajah
+  Arka, Dimas, dan Endah tetap sama.
 - 31 latar baru, termasuk versi siang dan malam dari tempat yang sama.
 - Potret yang gagal dimuat karena sinyal putus kini dimuat ulang sendiri. Selama
   menunggu, tokoh yang berbicara diwakili siluet, tidak lagi hilang.
