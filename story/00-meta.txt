@@ -56,7 +56,7 @@ endah @3303 | Mantan Kepala Kejaksaan Tinggi Nusa Karya · dimakamkan di Bandar 
 dimas @1100 | Calon Jaksa · rekan seangkatan diklat PPPJ | Calon Jaksa · Rekan
 dimas @1101 | Jaksa Fungsional · Kejari Waringin · rekan seangkatan | Jaksa · Rekan
 dimas @3301 | Jaksa · Direktorat Penyidikan, Jaksa Agung Muda Tindak Pidana Khusus | Jaksa Gedung Bundar
-dimas @4101 | Kepala Subdirektorat · Direktorat Penyidikan, Jaksa Agung Muda Tindak Pidana Khusus | Kasubdit Penyidikan
+dimas @3401 | Kepala Subdirektorat · Direktorat Penyidikan, Jaksa Agung Muda Tindak Pidana Khusus | Kasubdit Penyidikan
 dimas @4202 | Mantan Kepala Subdirektorat · Direktorat Penyidikan | Mantan Kasubdit
 dimas @sahabat_dilindungi | Mantan Kepala Subdirektorat · Direktorat Penyidikan · Tersangka | Mantan Kasubdit
 sari @3101 | Bidang Pemulihan Aset · Kejati Nusa Karya | Staf Pemulihan Aset
@@ -99,7 +99,7 @@ rangga @2505 [?pilkada_bersih] | Bupati Bukit Kemuning | Bupati Bukit Kemuning
 rangga @7101 | Petani kopi · Bukit Kemuning | Petani Kopi | Telapak tangannya kapalan. Kopinya ditimbang sendiri, dan notanya selalu lengkap.
 rangga @7101 [?pilkada_bersih] | Mantan Bupati Bukit Kemuning · petani kopi | Mantan Bupati | Dua periode memimpin Bukit Kemuning, lalu pulang ke kebun. Notanya selalu lengkap.
 aldo @7353 | Mantan analis data Pusat Kajian Demokrasi Digital · Saksi | Saksi
-maya @4203 | Jaksa · Direktorat Penyidikan, Jaksa Agung Muda Tindak Pidana Khusus | Jaksa Gedung Bundar
+maya @4203 | Kepala Subdirektorat · Direktorat Penyidikan, Jaksa Agung Muda Tindak Pidana Khusus | Kasubdit Penyidikan
 maya @4301 | Direktur Penyidikan · Jaksa Agung Muda Tindak Pidana Khusus | Direktur Penyidikan
 gubernur @3405 | Gubernur Nusa Karya nonaktif · Terdakwa | Gubernur Nonaktif
 fikri @3405 [?pemuda_bebas] | Sarjana Teknik · Bandar Karya | Sarjana Teknik

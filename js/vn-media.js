@@ -209,12 +209,15 @@
   var AGES = {
     arief: [[24, 'arief-sipil'], [1, 'arief']],
     bagas: [[6, 'bagas-2'], [1, 'bagas']],
-    dimas: [[19, 'dimas-5'], [14, 'dimas-4'], [6, 'dimas-3'], [3, 'dimas-2'], [1, 'dimas']],
+    dimas: [[19, 'dimas-5'], [15, 'dimas-4'], [14, 'dimas-gb'], [6, 'dimas-3'], [3, 'dimas-2'], [1, 'dimas']],
     endah: [[11, 'endah-2'], [6, 'endah-wakajati'], [1, 'endah']],
+    fadli: [[24, 'fadli-2'], [1, 'fadli']],
     hasan: [[19, 'hasan-sipil'], [1, 'hasan']],
     kobra: [[16, 'kobra-lapas'], [1, 'kobra']],
-    maya: [[19, 'maya-2'], [1, 'maya']],
+    maya: [[25, 'maya-3'], [19, 'maya-2'], [18, 'maya-kasubdit'], [1, 'maya']],
     ningsih: [[30, 'ningsih-2'], [1, 'ningsih']],
+    rusdi: [[9, 'rusdi-2'], [1, 'rusdi']],
+    sari: [[11, 'sari-2'], [1, 'sari']],
     seno: [[8, 'seno-lapas'], [1, 'seno']]
   };
   // Potret tokoh utama per jabatan: [pola jabatan bab, berkas]. Pola pertama yang cocok dipakai.
@@ -259,7 +262,8 @@
     bantuan: wear({ 'bantuan-toga': [1152] }),
     harun: wear({ 'harun-sipil': [1452] }),
     johan: wear({ 'johan-tahanan': [4404] }),
-    dimas: wear({ 'dimas-5': [4251, 4202, 4203, 4204, 'sahabat_dilindungi'] }), // ditahan sesudah malam di atap
+    reza: wear({ 'reza-2': [2406] }), // sesudah tidak lagi menjabat Kepala Seksi Intelijen
+    dimas: wear({ 'dimas-calon': [1100], 'dimas-5': [4251, 4202, 4203, 4204, 'sahabat_dilindungi'] }), // ditahan sesudah malam di atap
     wibisono: wear({ 'wibisono-rawat': [2304] }),
     teddy: wear({ 'teddy-tahanan': [4304, 'palu_dibeli'] }),
     heru: wear({ 'heru-sipil': [4404] }),

@@ -25,7 +25,7 @@ window.VN_DATA = {
   "finalEndings": 9,
   "clues": 145,
   "cast": 126,
-  "words": 123705
+  "words": 123712
  },
  "cast": {
   "ibu": {
@@ -1198,7 +1198,7 @@ window.VN_DATA = {
     "label": "Jaksa Gedung Bundar"
    },
    {
-    "from": 4101,
+    "from": 3401,
     "role": "Kepala Subdirektorat · Direktorat Penyidikan, Jaksa Agung Muda Tindak Pidana Khusus",
     "label": "Kasubdit Penyidikan"
    },
@@ -1519,8 +1519,8 @@ window.VN_DATA = {
   "maya": [
    {
     "from": 4203,
-    "role": "Jaksa · Direktorat Penyidikan, Jaksa Agung Muda Tindak Pidana Khusus",
-    "label": "Jaksa Gedung Bundar"
+    "role": "Kepala Subdirektorat · Direktorat Penyidikan, Jaksa Agung Muda Tindak Pidana Khusus",
+    "label": "Kasubdit Penyidikan"
    },
    {
     "from": 4301,
@@ -23221,7 +23221,7 @@ window.VN_DATA = {
    "tail": [
     {
      "who": "maya",
-     "text": "Pak, ada yang aneh. Sebelum kita memanggil Baskara, sudah ada wartawan di lobi. Mereka tahu jamnya. Dan kali ini Dimas ada di rutan."
+     "text": "(kini Kasubdit, di ruangan yang dikosongkan Dimas) Pak, ada yang aneh. Sebelum kita memanggil Baskara, sudah ada wartawan di lobi. Mereka tahu jamnya. Dan kali ini Dimas ada di rutan."
     }
    ],
    "place": "Pelabuhan Khusus Wiratama · Teluk Bayan",

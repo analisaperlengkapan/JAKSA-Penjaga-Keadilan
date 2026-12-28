@@ -429,7 +429,7 @@ baskara @telepon: Lalu saya tetap mengambilnya. Anda juga begitu, Pak Direktur. 
 ! Menyimpan temuan karena takut atau pertimbangan nonhukum adalah penegakan hukum selektif dan melanggar asas kesetaraan.
 < you: Tahun depan, Pak.
 < baskara @telepon: Tahun depan itu tempat yang bagus. Semua kawan saya menyimpan sesuatu di sana.
-maya: Pak, ada yang aneh. Sebelum kita memanggil Baskara, sudah ada wartawan di lobi. Mereka tahu jamnya. Dan kali ini Dimas ada di rutan.
+maya: (kini Kasubdit, di ruangan yang dikosongkan Dimas) Pak, ada yang aneh. Sebelum kita memanggil Baskara, sudah ada wartawan di lobi. Mereka tahu jamnya. Dan kali ini Dimas ada di rutan.
 
 === 4204 | Kursi yang Mendadak Kosong
 @place Gedung Bundar · Ruang Jaksa Agung Muda Tindak Pidana Khusus

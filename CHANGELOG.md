@@ -17,6 +17,8 @@ pilihan yang keliru bisa diulang. Catatan ini bebas bocoran.
 - Jabatan, papan nama, dan seragam tokoh lain berubah menurut waktu cerita. Tokoh
   yang sudah berhenti bertugas atau ditahan tidak lagi memakai seragam dan pakaian
   lamanya.
+- Tanda pangkat dan tanda jabatan pada seragam cocok dengan jabatan yang tertulis di
+  setiap bab, dan kenaikan pangkat berjalan bertahap. Pemeriksaan otomatis menjaganya.
 - Lebih dari seratus ucapan yang dulu tersembunyi di dalam narasi menjadi dialog
   langsung, dengan 17 tokoh baru.
 - Potret dirapikan: bekas sambungan di leher, kerah, dan tepi jilbab hilang, mata

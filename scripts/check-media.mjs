@@ -48,6 +48,32 @@ for (const e of D.endings) {
   const last = D.chapters.filter((c) => !c.branch && (!e.saga || c.saga === e.saga)).pop();
   for (const c of from.length ? from : [last]) for (const b of e.epilogue) for (const k of [b.who, b.show]) if (D.cast[k]) use(M.faceUrl(M.face(k, c, e.id)), `akhir ${e.id}`);
 }
+// Tanda pangkat dan tanda jabatan pada potret harus cocok dengan jabatan yang tertulis di bab yang sama.
+const POST = {
+  endah: /^Kepala Kejaksaan Negeri/, 'endah-wakajati': /^Wakil Kepala Kejaksaan Tinggi/, 'endah-2': /^(Mantan )?Kepala Kejaksaan Tinggi/,
+  'dimas-calon': /^Calon Jaksa/, dimas: /^Jaksa Fungsional/, 'dimas-2': /^Jaksa Fungsional/, 'dimas-3': /^Jaksa Fungsional/,
+  'dimas-gb': /^Jaksa ·/, 'dimas-4': /^Kepala Subdirektorat/, 'dimas-5': /^Mantan/,
+  maya: /^Kepala Seksi/, 'maya-kasubdit': /^Kepala Subdirektorat/, 'maya-2': /^Direktur/, 'maya-3': /^Direktur/,
+  sari: /^Pengelola Barang Bukti/, 'sari-2': /^Bidang Pemulihan Aset/, reza: /^Kepala Seksi/, 'reza-2': /^Mantan/,
+  rusdi: /^Kepala Kejaksaan Negeri/, 'rusdi-2': /^Jaksa Fungsional/, ningsih: /^Kepala Seksi/, 'ningsih-2': /^Kepala Kejaksaan Negeri/,
+  fadli: /^Kepala Seksi/, 'fadli-2': /^Jaksa ·/, andi: /^Jaksa Fungsional/, gunadi: /^Kepala Kejaksaan Tinggi/, meilani: /^Asisten/, yusran: /^Asisten/,
+  hasan: /^Jaksa Agung Muda/, johan: /^Wakil Jaksa Agung/, 'johan-tahanan': /^Mantan/, arief: /^Jaksa Agung Republik/, 'arief-sipil': /^Mantan/
+};
+const order = D.chapters.map((c) => c.id);
+const roles = (k, id) => {
+  let out = [D.cast[k].role];
+  for (const t of D.titles[k] || []) {
+    if (typeof t.from !== 'number' || order.indexOf(t.from) > order.indexOf(id)) continue;
+    out = t.when || t.if || t.cond ? [...out, t.role] : [t.role];
+  }
+  return out;
+};
+for (const c of D.chapters) {
+  for (const k of new Set(beatsOf(c).flatMap((b) => [b.who, b.show]).filter((w) => D.cast[w]))) {
+    const file = M.face(k, c);
+    if (POST[file] && !roles(k, c.id).some((r) => POST[file].test(r))) problems.push(`bab ${c.id}: potret ${file} tidak cocok dengan jabatan "${roles(k, c.id).join(' / ')}"`);
+  }
+}
 use(M.faceUrl('you'), 'layar judul');
 for (const k of Object.keys(D.cast)) for (const f of M.ages[k] ? M.ages[k].map((a) => a[1]) : [k]) { use(M.faceUrl(f), `tokoh ${k}`); use(M.thumbUrl(f), `tokoh ${k}`); }
 for (const [node, k] of Object.entries(M.nodeFace)) {
