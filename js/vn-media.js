@@ -4,75 +4,111 @@
 (function () {
   'use strict';
 
-  // [pola nama tempat, latar siang, latar malam]. Aturan pertama yang cocok dipakai.
+  // [pola nama tempat, latar siang, latar malam]. Aturan pertama yang cocok dipakai, jadi yang khusus ditulis lebih dulu.
   var PLACE = [
+    // Kendaraan dan jalan.
+    [/^Mobil/, 'mobil', 'mobil-malam'],
+    [/^Bus /, 'bus'],
+    [/^Pesawat/, 'pesawat'],
+    [/Ambulans/, 'ambulans'],
+    [/^Halte/, 'halte'],
+    [/Jalan Lintas|Pelabuhan Lama/, 'jalan-lintas'],
+    [/^Jalan |Jembatan/, 'desa-siang'],
+    [/Bundaran/, 'bundaran'],
+    // Ibadah dan makam.
     [/Musala|Masjid/, 'masjid'],
     [/TPU|Pemakaman/, 'makam'],
-    [/Bekas Gedung/, 'bekas-gedung'],
+    // Bagian gedung yang bentuknya sama di mana pun kantornya.
+    [/Bekas Gedung/, 'bekas-gedung-siang', 'bekas-gedung'],
+    [/Terbakar/, 'kebakaran'],
     [/Gudang|Pergudangan/, 'gudang'],
     [/Kotak Deposit/, 'kotak-deposit'],
     [/Tanpa Jendela/, 'arsip-malam'],
-    [/Bundaran/, 'bundaran'],
-    [/Posko/, 'posko', 'posko-malam'],
     [/Atap/, 'atap'],
-    [/Lobi/, 'lobi'],
+    [/Lobi|Lantai Dasar/, 'lobi'],
+    [/Tangga Depan/, 'tangga'],
+    // Kesehatan.
+    [/(RS|Rumah Sakit).*Parkir/, 'parkiran'],
+    [/(RS|Rumah Sakit).*(Lorong|Lantai Paviliun)/, 'rs-lorong'],
+    [/(RS|Rumah Sakit).*(Autopsi|Identifikasi|Laboratorium)/, 'rs-lab'],
+    [/RSUD|RS |Rumah Sakit/, 'rs-kamar-siang', 'rs-kamar'],
+    // Penjara dan tahanan.
+    [/Lapas.*Gerbang/, 'gerbang-lapas'],
+    [/Lapas.*Ruang Belajar/, 'kelas'],
+    [/(Lapas|Rutan|Tahanan).*(Kunjungan|Isolasi)/, 'tahanan'],
+    [/Lapas|Rutan|Tahanan/, 'blok-sel'],
+    // Lorong, halaman, dan teras gedung negara; istana memakai gambarnya sendiri.
+    [/^(?!Istana).*(Koridor|Selasar|Lorong)/, 'koridor', 'koridor-malam'],
+    [/^(?!Rumah).*(Halaman|Teras)/, 'halaman', 'halaman-malam'],
+    // Luar negeri, laut, dan pelabuhan.
     [/Kedai Kopi/, 'kedai-pelabuhan'],
     [/Hotel Tua/, 'den-haag'],
     [/Saint Corvin/, 'ruang-tunggu'],
     [/Hotel Nusa/, 'hotel-malam'],
-    [/Hotel Delegasi/, 'hotel-kamar'],
+    [/Hotel Delegasi/, 'hotel-kamar-siang', 'hotel-kamar'],
     [/Tepi Danau/, 'vila-danau'],
     [/Bukit Pinus/, 'vila-pinus'],
     [/Kanopi Advisory/, 'menara'],
     [/Istana Perdamaian/, 'arbitrase'],
-    [/Mahkamah Konstitusi/, 'mahkamah'],
-    [/Hakim Agung/, 'ruang-kepala'],
-    [/Pengadilan/, 'sidang'],
-    [/Bandara/, 'bandara'],
-    [/Terminal Waringin/, 'terminal', 'jalan-malam'],
-    [/Jalan Lintas|Pelabuhan Lama/, 'jalan-lintas'],
     [/Aster Grey · Palka/, 'kapal-palka'],
     [/Aster Grey/, 'anjungan'],
-    [/Ruang Server|Pusat Data|Menara Kilat/, 'server'],
-    [/Laboratorium Forensik|Pusat Laboratorium|Badan Siber|PPATK|Analis|Sentra Gakkumdu · Kantor|Mitra Survei|Demonstrasi/, 'analisis'],
-    [/Lorong|Lantai Paviliun/, 'rs-lorong'],
-    [/Identifikasi|Pusat Nasional · Laboratorium/, 'rs-lab'],
-    [/RSUD|Rumah Sakit/, 'rs-kamar'],
-    [/Lapas/, 'blok-sel'],
-    [/Rutan|Rumah Tahanan/, 'tahanan'],
-    [/Pemeriksaan|Ruang Saksi|Pengawasan/, 'periksa'],
-    [/Pasar/, 'pasar-siang', 'pasar-subuh'],
+    [/Palka Nomor Tiga/, 'palka'],
+    [/Kapal Patroli/, 'anjungan', 'laut-malam'],
     [/Muara Kampung/, 'muara'],
-    [/Koperasi Nelayan|Dermaga Kayu|Dermaga Patroli/, 'dermaga-malam'],
-    [/Laut |Selat /, 'laut-malam'],
+    [/Koperasi Nelayan|Dermaga Kayu/, 'pesisir', 'dermaga-malam'],
+    [/Dermaga Patroli/, 'pelabuhan', 'dermaga-malam'],
+    [/Syahbandar/, 'arsip-siang'],
+    [/Bandara/, 'bandara-siang', 'bandara'],
     [/Pasir Putih/, 'pesisir'],
+    [/Terminal Waringin/, 'terminal', 'jalan-malam'],
+    // Pasar, desa, dan tempat umum.
+    [/Pasar/, 'pasar-siang', 'pasar-subuh'],
     [/Pelabuhan|Muara Sagara/, 'pelabuhan', 'pelabuhan-malam'],
-    [/Balai/, 'balai-desa'],
-    [/^Desa/, 'desa-siang'],
+    [/Posko/, 'posko', 'posko-malam'],
+    [/Balai|Pemungutan Suara/, 'balai-desa', 'balai-malam'],
+    [/Fotokopi/, 'fotokopi'],
+    [/Ekspedisi|Kurir/, 'ekspedisi'],
+    [/Rumah Makan/, 'warung-siang', 'warung'],
     [/Kawasan Industri/, 'smelter'],
-    [/Kos Jaksa|Kamar Kos/, 'kos'],
-    [/Fotokopi/, 'jalan-malam'],
-    [/Rumah Makan/, 'warung'],
+    // Rumah dan kamar.
+    [/Kos |Penginapan/, 'kos', 'kos-malam'],
     [/Rumah Ibu/, 'rumah-jahit'],
-    [/Rumah Dinas Jaksa Agung/, 'agung-malam'],
+    [/Rumah Tono/, 'rumah-siang', 'rumah-malam'],
     [/Rumah Dinas Gubernur|Pendopo/, 'pendopo'],
-    [/Rumah Dinas Kajari|Rumah Tono/, 'rumah-malam'],
-    [/Rumah Bu Ratih|Rumah Dinas|Kediaman|Apartemen|Rumah Aman/, 'ruang-keluarga'],
+    [/Rumah Dinas Jaksa Agung · Ruang Kerja/, 'agung-malam'],
+    [/Rumah.*Teras/, 'rumah-siang', 'rumah-malam'],
+    [/^Rumah|Rumah Kepala Desa|Kediaman|Apartemen/, 'ruang-keluarga-siang', 'ruang-keluarga'],
+    [/^Desa/, 'desa-siang'],
+    // Pengadilan dan lembaga negara.
+    [/Ruang Tunggu Jaksa/, 'kantor-siang', 'kantor-malam'],
+    [/Mahkamah Konstitusi/, 'mahkamah'],
+    [/Hakim Agung/, 'ruang-kepala', 'ruang-kepala-malam'],
+    [/Pengadilan/, 'sidang'],
     [/DPR/, 'parlemen'],
+    [/Istana.*Halaman/, 'halaman', 'halaman-malam'],
     [/Istana Wakil|Ruang Kerja (Presiden|Mensesneg)/, 'istana-malam'],
     [/Istana/, 'istana', 'istana-malam'],
-    [/Ruang Tunggu Pimpinan|Perundingan/, 'ruang-tunggu'],
-    [/Pleno|Konferensi Tingkat|Forum Integritas/, 'pleno'],
+    [/Pleno|Konferensi Tingkat|Forum Integritas Global · Jenewa/, 'pleno'],
+    [/Ruang Tunggu Pimpinan|Ruang Tunggu$|Ruang Tamu Direktur/, 'ruang-tunggu'],
+    // Ruang kerja menurut fungsinya.
+    [/Kepulauan Sagara.*Pemeriksaan/, 'periksa'],
+    [/Kepulauan Sagara/, 'sagara-siang', 'sagara-malam'],
+    [/Pemeriksaan|Ruang Saksi/, 'periksa'],
+    [/Ramah Anak/, 'ruang-anak'],
+    [/Ruang Server|Pusat Data|Menara Kilat/, 'server'],
+    [/Laboratorium|Badan Siber|PPATK|Ruang Analisis|Mitra Survei|Demonstrasi/, 'analisis'],
     [/Ruang Perang|Ruang Krisis|Tim Simpang Lima/, 'ruang-perang'],
-    [/Gedung Bundar.*(Rapat|Tim|Gelar|Video|Kajian)/, 'rapat-agung'],
+    [/Gedung Bundar.*(Rapat|Tim|Gelar|Video|Kajian)|Perundingan/, 'rapat-agung'],
+    [/(Sekolah|Lembaga Pembinaan).*Aula/, 'aula-sekolah'],
     [/Aula/, 'aula'],
-    [/Gedung Bundar|Kejaksaan Agung/, 'agung-siang', 'agung-malam'],
     [/Barang Bukti|Arsip|Penelitian Berkas|Perlintasan|Yayasan/, 'arsip-siang', 'arsip-malam'],
-    [/Kejati|Polda|Bank Karya|Dirjen|Merah Putih|Bupati/, 'tinggi-siang', 'tinggi-malam'],
-    [/Halaman/, 'halaman'],
-    [/Kepala Kejaksaan Negeri|Ruang Kajari/, 'ruang-kepala'],
-    [/Rapat|Gelar|Restoratif|Proyektor|Gakkumdu/, 'ruang-rapat', 'kantor-malam'],
-    [/Kejari|Polres|Kantor|Agen/, 'kantor-siang', 'kantor-malam']
+    [/Rapat|Gelar|Restoratif|Proyektor|Gakkumdu|Koordinasi/, 'ruang-rapat'],
+    [/Tata Usaha|Gedung Bundar · Ruang Kerja/, 'kantor-siang', 'kantor-malam'],
+    [/Kepala Subdirektorat|Staf Ahli|Kantor Menteri/, 'tinggi-siang', 'tinggi-malam'],
+    [/Gedung Bundar|Kejaksaan Agung/, 'agung-siang', 'agung-malam'],
+    [/Kejati|Polda|Bank Karya|Dirjen|Merah Putih/, 'tinggi-siang', 'tinggi-malam'],
+    [/Kepala Kejaksaan Negeri|Bupati/, 'ruang-kepala', 'ruang-kepala-malam'],
+    [/Kejari|Polres|Kantor/, 'kantor-siang', 'kantor-malam']
   ];
   // Cadangan bila nama tempat tidak dikenali: dari kunci @bg bab.
   var FALLBACK = {
@@ -170,10 +206,11 @@
   // Tokoh yang menua atau naik pangkat: [mulai akta, berkas potret].
   // Seragam, tanda pangkat, dan tanda jabatan Kejaksaan mengikuti Lampiran I dan II Perja 4/2021.
   var AGES = {
-    bagas: [[20, 'bagas-2'], [1, 'bagas']],
+    bagas: [[6, 'bagas-2'], [1, 'bagas']],
     dimas: [[14, 'dimas-4'], [6, 'dimas-3'], [3, 'dimas-2'], [1, 'dimas']],
-    endah: [[10, 'endah-2'], [1, 'endah']],
-    maya: [[19, 'maya-2'], [1, 'maya']]
+    endah: [[11, 'endah-2'], [6, 'endah-wakajati'], [1, 'endah']],
+    maya: [[19, 'maya-2'], [1, 'maya']],
+    ningsih: [[30, 'ningsih-2'], [1, 'ningsih']]
   };
   // Potret tokoh utama per jabatan: [pola jabatan bab, berkas]. Pola pertama yang cocok dipakai.
   // Pelaksana tugas tetap memakai lambang jabatan definitifnya.
@@ -211,6 +248,7 @@
       'you-3-psl-waja': [5102],
       'you-3-psl': [5401, 6151, 6103, 6301, 6303, 6401, 6402, 6404, 7401, 7451, 7402, 7403]
     }),
+    endah: wear({ 'endah-2': [2505] }), // dilantik menjadi Kajati di bab terakhir Akta 10
     yoga: wear({ 'yoga-sipil': [1151, 1201, 1252] }),
     hadi: wear({ 'hadi-toga': [1405, 3404, 5403] }),
     bantuan: wear({ 'bantuan-toga': [1152] }),
@@ -240,7 +278,7 @@
   function isNight(time) {
     var m = /(\d{1,2})\.(\d{2})/.exec(time || '');
     if (m) return +m[1] < 6 || +m[1] >= 18;
-    return /malam/i.test(time || '');
+    return /malam|dini hari|subuh/i.test(time || '');
   }
   function scene(bg, place, time) {
     for (var i = 0; i < PLACE.length; i += 1) {

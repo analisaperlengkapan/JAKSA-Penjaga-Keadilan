@@ -13,7 +13,7 @@ rendra | Rendra Wiguna | RW | Perwira Laut · Komandan Patroli Keamanan Laut | K
 
 @@SAGA 6 | Kanopi | Global | Lintas negara. Di kanopi, lawanmu tidak punya alamat, dan hukummu berhenti di garis pantai.
 @start 6100
-@stats I=78 L=82 T=70
+@stats I=82 L=70 T=50
 @flags b_akta_berkah b_merpati_jejak wibisono_disidik bagas_pulih b_email_kael b_saham_snp b_bw_baskara b_tunas_jaringan kael_dpo baskara_dicatat b_server_kilat b_usb_endah usb_sah b_jalan_merdeka b_peta_tunas galang_bersaksi pemuda_bebas endah_dipercaya b_pola_baskara dimas_jc alya_aman b_meridian_trust b_pasir_kuarsa wiratama_disidik menteri_tersangka b_johan_pesan johan_kpk taat_pemeriksaan b_kirana_merpati pertemuan_dicatat b_merpati_sebelas b_jm_aliran jm_diblokir b_proyek_cermin citra_dilindungi b_server_cadangan b_arsip_merah data_disegel b_draf_medis sinta_dilindungi b_infus_diganti b_perintah_lukas b_kanopi_nota kirana_saksi opini_jujur presiden_tahu b_pilot_tiga b_brenner_paspor brenner_png mk_bukti_kuat hartono_adil bupati_tersangka snp_dituntut b_hgu_kemuning hgu_diperiksa darmi_dimaafkan pilkada_bersih aldo_saksi b_pkdd_kemuning pkdd_dilaporkan serah_terima_rapi rentut_objektif b_corvin_custody b_garda_corvin corvin_dicatat kalapas_disidik kripto_dibekukan dodi_selamat kobra_dilindungi b_utusan_kejaksaan utusan_dilaporkan b_kunci_kanopi rennard_diperiksa b_rekening_diam abk_diselamatkan b_kapal_sama b_sandi_aswas b_lelang_atur b_jaminan_tunas b_pelat_lintang yusran_diproses kapal_nelayan surat_kapal b_jam_galang
 
 // ---------------------------------------------------------------------
@@ -44,15 +44,16 @@ rendra | Rendra Wiguna | RW | Perwira Laut · Komandan Patroli Keamanan Laut | K
 @bg hospital
 @focus Cuti pejabat, pelaksana harian, dan benturan kepentingan ketika sebuah perkara menyentuh keluarga sendiri.
 @note Ibumu dirawat di RSUD Rengasgede setelah jatuh di depan mesin jahitnya. Rapat di Istana tinggal beberapa hari lagi, dan di mejamu ada empat puluh satu surat yang menunggu tanda tangan.
-narrator: Ibu tampak lebih kecil di ranjang itu. Selang infus menempel di punggung tangan yang selama lima puluh tahun tidak pernah diam selama ini. Di ujung telunjuknya masih ada bekas tusukan jarum.
+narrator @ibu: Ibu tampak lebih kecil di ranjang itu. Selang infus menempel di punggung tangan yang selama lima puluh tahun tidak pernah diam selama ini. Di ujung telunjuknya masih ada bekas tusukan jarum.
 ibu: Kok pulang? Kan belum Lebaran.
 you: Ibu pingsan di depan mesin jahit.
 ibu: Ibu istirahat. Cuma mendadak.
-narrator: Dokter menjelaskan di ambang pintu: satu pembuluh jantung tersumbat, cincinnya dipasang hari Rabu, lalu tiga hari diawasi. "Kemungkinannya baik." Ia mengucapkannya sambil melihat lencana di bajumu, lalu mengulanginya sambil melihat Ibu.
-narrator: Ponselmu bergetar terus. Empat puluh satu surat. Rapat di Istana hari Kamis. Di antara semuanya ada satu pesan pendek dari Maya: "Bapak di mana pun, tolong kabari saya harus menjawab apa."
+narrator @-: Dokter menjelaskan di ambang pintu: satu pembuluh jantung tersumbat, cincinnya dipasang hari Rabu, lalu tiga hari diawasi. Kemungkinannya baik. Ia mengucapkannya sambil melihat lencana di bajumu, lalu mengulanginya sambil melihat Ibu.
+narrator @-: Ponselmu bergetar terus. Empat puluh satu surat. Rapat di Istana hari Kamis. Di antara semuanya ada satu pesan pendek.
+maya @pesan: Bapak di mana pun, tolong kabari saya harus menjawab apa.
 ibu: Yang kamu tinggal di kantor itu, siapa yang pegang?
 ? Ibu masuk ruang tindakan hari Rabu, dan Istana menunggu hari Kamis. Apa yang kamu lakukan dengan empat hari ke depan?
-* [10 i+2 l+3 +cuti_delegasi] Minta izin resmi kepada Presiden, tunjuk pelaksana harian lewat surat, dan tuliskan batas kewenangannya.
+* [10 i+2 l+3 t-2 +cuti_delegasi] Minta izin resmi kepada Presiden, tunjuk pelaksana harian lewat surat, dan tuliskan batas kewenangannya.
 > Dalam empat hari, sebelas keputusan diambil tanpa kamu. Sembilan sama persis dengan yang akan kamu ambil. Dua lebih baik. Presiden membalas suratmu dengan pensil: "Disetujui. Jaga ibu Anda. Negara ini punya baut lain."
 ! UU 30/2014 tentang Administrasi Pemerintahan mengenal pelaksana harian untuk tugas rutin ketika pejabat berhalangan sementara. Keputusan strategis tetap menunggu pejabatnya. Lembaga yang sehat tidak bergantung pada satu orang.
 < you: Suratnya pendek saja, Maya. Siapa menggantikan saya, sampai kapan, apa yang boleh ia putuskan, dan apa yang harus menunggu. Kalau Kejaksaan berhenti karena saya menunggui ibu saya, berarti selama ini saya membangunnya dengan salah.
@@ -66,15 +67,18 @@ ibu: Yang kamu tinggal di kantor itu, siapa yang pegang?
 ! Peraturan kepegawaian menyediakan cuti karena alasan penting, termasuk ketika orang tua sakit keras. Merasa tidak tergantikan sering tampak seperti pengabdian, padahal ia kelemahan sebuah lembaga.
 < you: Hari Jumat saya kembali, Bu.
 < ibu: Iya. Yang bisa disuruh menunggu itu cuma kancing. Ibu sendiri yang bilang.
-narrator: Hari Jumat Ibu sudah boleh duduk. Di meja samping ranjangnya ada seikat sedap malam yang tidak kamu pesan. Tidak ada nama pengirimnya, hanya kartu kecil dengan tulisan tangan yang kecil dan hemat: "Jahitan yang baik dilihat dari dalam."
+@time Hari Jumat
+narrator @ibu: Hari Jumat Ibu sudah boleh duduk. Di meja samping ranjangnya ada seikat sedap malam yang tidak kamu pesan. Tidak ada nama pengirimnya, hanya kartu kecil dengan tulisan tangan yang kecil dan hemat: "Jahitan yang baik dilihat dari dalam."
 you: Ini dari siapa, Bu?
 ibu: Dari orang yang pernah makan di rumah kita.
 you: Siapa?
 ibu: Dulu sekali. Makannya sedikit. (memutar kartu itu supaya menghadap dinding) Airnya tolong diganti, {nama}. Kasihan bunganya.
-narrator: Di lorong, perawat jaga bercerita. Rabu malam, lewat jam besuk, ada perempuan berkerudung abu-abu yang tidak mau masuk. Ia duduk lima menit di balik kaca, menulis sesuatu di buku kecil, lalu pergi.
-narrator: Kamu berdiri memegang vas. Di luar rumah, kalimat di kartu itu hanya pernah kamu dengar sekali. Orang yang mengucapkannya sudah kamu antar ke makam.
+@place RSUD Rengasgede · Lorong
+narrator @-: Di lorong, perawat jaga bercerita. Rabu malam, lewat jam besuk, ada perempuan berkerudung abu-abu yang tidak mau masuk. Ia duduk lima menit di balik kaca, menulis sesuatu di buku kecil, lalu pergi.
+@place -
+narrator @-: Kamu berdiri memegang vas. Di luar rumah, kalimat di kartu itu hanya pernah kamu dengar sekali. Orang yang mengucapkannya sudah kamu antar ke makam.
 ? Rumah sakit menyimpan rekaman kamera lorong selama tujuh hari. Apa yang kamu lakukan?
-* [10 i+2 l+1 +kartu_bunga] Serahkan kepada Maya: kartu dan rekamannya diamankan secara resmi, dan kamu tidak ikut menanganinya.
+* [10 i+2 l+1 t-3 +kartu_bunga] Serahkan kepada Maya: kartu dan rekamannya diamankan secara resmi, dan kamu tidak ikut menanganinya.
 > Wajah di rekaman itu tertutup masker. Yang terlihat jelas hanya tangannya: sebelum pergi, ia meluruskan kartu di antara bunga. Maya memutarnya empat kali. "Pak, Bapak kenal cara orang ini berdiri?" Kamu memintanya menuliskan pertanyaan itu di berita acara, lebih dulu daripada jawabanmu.
 ! Jaksa wajib menghindari benturan kepentingan. Ketika keluarga sendiri terkait, penanganannya diserahkan kepada orang lain, dan apa yang kamu ketahui disampaikan sebagai keterangan seperti saksi lain.
 < you: Ini ibu saya, jadi ini tidak boleh menjadi perkara saya. Kamu yang pegang, Maya. Kalau butuh keterangan saya, panggil saya dengan surat.
@@ -83,7 +87,7 @@ narrator: Kamu berdiri memegang vas. Di luar rumah, kalimat di kartu itu hanya p
 ! Menjaga ketenangan orang tua itu wajar. Namun rekaman kamera biasanya tertimpa dalam hitungan hari, dan bukti yang sudah hilang tidak bisa diminta kembali.
 < you: Ibu istirahat saja. Saya tidak akan bertanya lagi.
 < ibu: Boleh bertanya. Ibu yang belum tahu cara menjawabnya.
-* [1 i-3 t+3] Kerahkan intelijen mencari perempuan itu malam ini. Tidak ada yang boleh mendekati ibumu tanpa kamu ketahui.
+* [1 i-3 t+3 l-4] Kerahkan intelijen mencari perempuan itu malam ini. Tidak ada yang boleh mendekati ibumu tanpa kamu ketahui.
 > Dua belas petugas menghentikan setiap perempuan berkerudung abu-abu di terminal dan penginapan Rengasgede. Enam puluh orang ditanyai. Tidak satu pun yang dicari, dan semuanya tahu siapa yang menyuruh.
 ! Kewenangan intelijen penegakan hukum diberikan untuk kepentingan umum. Memakainya untuk urusan keluarga adalah penyalahgunaan wewenang, sekalipun alasannya rasa takut.
 < you: Terminal, stasiun, penginapan. Cari sampai ketemu.
@@ -98,12 +102,12 @@ ibu: Jangan sekarang. Mukamu masih muka orang kantor.
 @bg palace
 @focus Arbitrase investasi internasional, peran Jaksa Pengacara Negara, dan pemisahan perkara pidana dari sengketa perdata.
 @note Halcyon Meridian Group menggugat Indonesia di arbitrase internasional berdasarkan perjanjian investasi bilateral dengan Saint Corvin. Tuntutannya: 8,4 miliar dolar dan penghentian "kampanye pidana" terhadap anak usahanya.
-narrator: Ruang rapat terbatas berbau kopi dan kecemasan. Presiden Arifin duduk di ujung meja dengan pensilnya. Di layar, satu angka: USD 8.400.000.000.
+narrator @arifin: Ruang rapat terbatas berbau kopi dan kecemasan. Presiden Arifin duduk di ujung meja dengan pensilnya. Di layar, satu angka: USD 8.400.000.000.
 ratri: Itu hampir sepersepuluh anggaran belanja negara, Pak Presiden. Kalau kalah, kita membayar dengan sekolah, puskesmas, dan jalan desa.
 boni: Halcyon berkedudukan di Saint Corvin, negara kepulauan kecil dengan tiga ratus ribu penduduk dan dua juta perusahaan. Kita punya perjanjian investasi dengan mereka sejak dua puluh tahun lalu. Menarik.
 you: Dua juta perusahaan, tiga ratus ribu penduduk. Siapa yang bekerja di semua kantor itu?
 boni: Tukang cat papan nama, Bapak Jaksa Agung.
-narrator: Kamu membaca daftar anak usaha Halcyon. Meridian Resources, pemilik 49% Sela Nikel. Meridian Capital Asia, induk DanaKilat. Meridian Analytics, penerima data folder KNP-SEA. Meridian Trust, pembayar Dimas, Galang, dan seorang perawat. Satu akar, puluhan batang.
+narrator @-: Kamu membaca daftar anak usaha Halcyon. Meridian Resources, pemilik 49% Sela Nikel. Meridian Capital Asia, induk DanaKilat. Meridian Analytics, penerima data folder KNP-SEA. Meridian Trust, pembayar Dimas, Galang, dan seorang perawat. Satu akar, puluhan batang.
 arifin: Jaksa Agung. Mereka meminta kita menghentikan perkara pidana. Bisakah arbitrase memaksa itu?
 ? Bagaimana kamu menyusun strategi negara?
 * [10 i+2 l+3 +b_halcyon_induk +jpn_dibentuk] Hadapi dengan tim Jaksa Pengacara Negara. Perkara pidana tidak tunduk pada arbitrase, dan investasi hasil suap tidak layak dilindungi.
@@ -115,11 +119,11 @@ arifin: Jaksa Agung. Mereka meminta kita menghentikan perkara pidana. Bisakah ar
 ! Kuasa hukum asing dapat membantu, tetapi negara perlu tim yang menguasai fakta perkara pidana yang menjadi inti pembelaan.
 < you: Ini bukan medan saya, Bapak Presiden. Sewa yang terbaik.
 < ratri: Yang terbaik ditagih per jam, Pak. Dan mereka berpikirnya pelan.
-* [1 i-4] Usulkan penyelesaian cepat: hentikan sebagian perkara pidana yang paling lemah, supaya gugatan delapan miliar itu dicabut.
+* [1 i-4 l-4] Usulkan penyelesaian cepat: hentikan sebagian perkara pidana yang paling lemah, supaya gugatan delapan miliar itu dicabut.
 > Presiden meletakkan pensilnya. "Anda Jaksa Agung yang saya angkat karena Anda tidak menjual perkara. Jangan mulai sekarang." Usulanmu dicatat dalam notulen, dan bocor dua hari kemudian.
 ! Perkara pidana tidak boleh dijadikan alat tawar dalam sengketa perdata. Penghentian penuntutan hanya berdasarkan alasan yang diatur undang-undang.
 < you: Ada beberapa perkara kita yang memang lemah. Kalau itu dilepas, gugatannya bisa hilang besok pagi.
-< narrator: Ujung pensil Presiden berhenti bergerak.
+< narrator @arifin: Ujung pensil Presiden berhenti bergerak.
 arifin: Ibu Anda bagaimana?
 you: Sudah minta dibawakan kain, Pak.
 arifin: Bagus. Orang yang masih minta pekerjaan biasanya selamat.
@@ -150,7 +154,7 @@ maya: Orang yang menulis satu bab tentang lupa, Pak?
 ! Keberatan terhadap arbiter harus diajukan segera setelah alasan diketahui. Menunda dengan sengaja dapat membuat hak itu hilang.
 < you: Kartu bagus jangan dikeluarkan di putaran pertama.
 < maya: Setahu saya ini bukan permainan kartu, Pak. Ada tenggatnya.
-* [1 i-3 t+5] Sampaikan temuan itu ke media internasional. Reputasi adalah satu-satunya hal yang ditakuti seorang arbiter.
+* [1 i-3 t+5 l-2] Sampaikan temuan itu ke media internasional. Reputasi adalah satu-satunya hal yang ditakuti seorang arbiter.
 > Artikel itu viral. Wexley mengajukan gugatan pencemaran nama baik di London dan menjadi korban di mata komunitas arbitrase. Keberatan resmimu kini tampak seperti balas dendam.
 ! Persoalan independensi arbiter diselesaikan melalui mekanisme keberatan yang tersedia, bukan kampanye media.
 < you: Orang seperti ini cuma takut pada satu hal: cermin. Kirimkan ke London.
@@ -174,7 +178,7 @@ narrator: Undangannya tiba lewat pos, ditulis tangan dengan tinta biru kehitaman
 @bg foreign
 @focus Etika komunikasi dengan arbiter dan pengakuan yang tidak terduga.
 @note Wexley datang ke ruang pertemuan hotel tanpa pengacara. Ia tampak lebih tua dari foto di bukunya. Kuasa hukum negara duduk di sampingmu, mencatat.
-narrator: Hujan Den Haag mengetuk jendela tinggi. Wexley memesan teh dan tidak meminumnya. Ia memandangi catatan kuasa hukummu, lalu tersenyum lelah.
+narrator @wexley: Hujan Den Haag mengetuk jendela tinggi. Wexley memesan teh dan tidak meminumnya. Ia memandangi catatan kuasa hukummu, lalu tersenyum lelah.
 wexley: Anda membawa saksi. Bagus. Saya juga ingin ada saksi. Saya akan mengundurkan diri dari majelis besok pagi. Tapi saya ingin Anda tahu mengapa saya tidak mengungkapkannya.
 you: Profesor tahu notulen ini akan saya bagikan kepada semua pihak.
 wexley: Saya mengandalkannya. Saya terlalu pengecut untuk mengirimkannya sendiri.
@@ -182,7 +186,7 @@ wexley: Corvin Futures Foundation bukan sekadar yayasan. Ia mengelola tujuh dana
 wexley: Margaret tidak lagi mengenali saya. Setiap pagi saya memperkenalkan diri, nama dan pekerjaan. Belakangan ini saya berhenti di nama.
 wexley: Satu hal lagi, sebagai permintaan maaf. Halcyon tidak menggugat Anda karena uang. Mereka menggugat karena mereka butuh izin pendaratan kabel Arus Selatan tetap berlaku. Lihat siapa pemegang saham Arus Selatan.
 ? Bagaimana kamu memperlakukan pengakuan Wexley?
-* [10 i+2 l+1 +b_arus_selatan +arbiter_ditolak] Sampaikan notulen lengkapnya kepada majelis dan pihak lawan, dan telusuri Arus Selatan lewat jalur resmi sebelum memakainya.
+* [10 i+2 l+1 t-2 +b_arus_selatan +arbiter_ditolak] Sampaikan notulen lengkapnya kepada majelis dan pihak lawan, dan telusuri Arus Selatan lewat jalur resmi sebelum memakainya.
 > Wexley mengundurkan diri keesokan harinya, dengan surat yang mengutip halaman pertama bukunya sendiri. Notulen pertemuanmu dibagikan kepada semua pihak. Ashdown tidak punya bantahan.
 ! Pertemuan yang diketahui semua pihak dan didokumentasikan tidak melanggar larangan komunikasi sepihak. Informasi yang diperoleh tetap perlu diverifikasi.
 < you: Rumah perawatan istri Anda tidak akan pernah muncul dalam pernyataan saya, Profesor. Yang saya bawa pulang hanya halaman pertama buku Anda. Dan soal Arus Selatan, saya akan mencarinya sendiri sampai ketemu di kertas yang sah.
@@ -190,7 +194,7 @@ wexley: Satu hal lagi, sebagai permintaan maaf. Halcyon tidak menggugat Anda kar
 > Wexley tetap mengundurkan diri. Tetapi Ashdown kemudian menuduh Indonesia "mengadakan pertemuan rahasia dengan arbiter", dan notulenmu yang tidak dibagikan menjadi masalah.
 ! Transparansi penuh atas pertemuan dengan arbiter melindungi integritas proses dan pihak yang melakukannya.
 < you: Yang ini kita simpan di dalam tim dulu.
-< narrator: Kuasa hukum di sebelahmu berhenti menulis. "Ashdown akan bertanya, Pak. Orang seperti dia menghitung kursi di setiap ruangan."
+< narrator @-: Kuasa hukum di sebelahmu berhenti menulis. Ashdown pasti akan bertanya, bisiknya. Orang seperti dia menghitung kursi di setiap ruangan.
 boni: Tujuh dana perwalian. (untuk sekali ini ia tidak menambahkan "menarik") Saya rasa saya perlu duduk.
 
 === 6103 | Suap sebagai Perisai
@@ -199,12 +203,13 @@ boni: Tujuh dana perwalian. (untuk sekali ini ia tidak menambahkan "menarik") Sa
 @bg court
 @focus Pembelaan berdasarkan korupsi dalam arbitrase investasi dan kekuatan putusan pidana yang dibuat dengan benar.
 @note Sidang pokok perkara di Den Haag. Kuasa hukum Halcyon menyebut perkara-perkara pidana Indonesia sebagai "persekusi politik terhadap investor asing".
-narrator: Ruang sidang berpanel kayu gelap dan berlangit-langit tinggi. Majelis arbiter baru duduk di bawah lukisan-lukisan tua. Victoria Ashdown berdiri tanpa catatan.
-narrator [?arbiter_digugat]: Kursi Wexley kini ditempati orang yang pernyataan pengungkapannya setebal sebelas halaman. Di halaman sembilan ia melaporkan bahwa iparnya pernah berlibur ke Bali.
+narrator @ashdown: Ruang sidang berpanel kayu gelap dan berlangit-langit tinggi. Majelis arbiter baru duduk di bawah lukisan-lukisan tua. Victoria Ashdown berdiri tanpa catatan.
+narrator @- [?arbiter_digugat]: Kursi Wexley kini ditempati orang yang pernyataan pengungkapannya setebal sebelas halaman. Di halaman sembilan ia melaporkan bahwa iparnya pernah berlibur ke Bali.
 ashdown: Para arbiter yang terhormat. Investor kami menanamkan modal di Indonesia dengan iktikad baik. Lalu datang seorang jaksa dari sebuah kota kecil, yang kini duduk sebagai Jaksa Agung, dan menyita segalanya. Ini bukan penegakan hukum. Ini perampasan.
 ashdown: Saya hanya mencatat sebuah pola. Setiap kali Tuan Jaksa Agung naik jabatan, sebuah perusahaan asing kehilangan asetnya. Barangkali kebetulan. Klien saya tidak membayar saya untuk percaya pada kebetulan.
 you: Klien Anda membayar dari rekening yang mana, Nyonya Ashdown?
-narrator: "Keberatan," kata Ashdown, tenang. Ketua majelis menunduk ke kertasnya sedikit lebih lama daripada yang ia perlukan.
+ashdown: (tenang) Keberatan.
+narrator @-: Ketua majelis menunduk ke kertasnya sedikit lebih lama daripada yang ia perlukan.
 narrator: Kamu berdiri. Di belakangmu, dua puluh peti berkas. Dari Tanjung Sela: putusan perkara Bupati Hartawan dan suap izin Sela Nikel. Dari Gedung Bundar: putusan perkara Wiratama dan Meridian Trust. Dari Waringin: akta-akta Notaris Wibisono yang menjadi pintu jaringan Tunas.
 ? Bagaimana kamu menyajikan pembelaan negara?
 * [10 i+3 l+2 ?b_halcyon_induk ?bupati_tersangka +b_suap_perisai +klaim_ditolak] Buktikan dari putusan pidana yang berkekuatan hukum tetap bahwa izin dan asetnya diperoleh lewat suap.
@@ -217,7 +222,10 @@ narrator: Kamu berdiri. Di belakangmu, dua puluh peti berkas. Dari Tanjung Sela:
 ! Argumen kedaulatan perlu didukung bukti konkret. Dalam arbitrase investasi, legalitas investasi sejak awal sering menjadi kunci.
 < you: Dengan segala hormat, tidak ada majelis asing yang berhak menilai hukum pidana Republik Indonesia.
 < ashdown: Kami tidak sedang menilainya, Tuan Jaksa Agung. Kami hanya bertanya apakah ia dipakai dengan jujur.
-narrator: Malam sebelum hari ketiga, Maya menggelar dua belas izin itu di lantai kamar hotel dan mematikan lampu. Dengan senter ponsel dari samping, dua belas tanda tangan itu melempar bayangan yang persis sama.
+@place Hotel Tua · Den Haag
+@time Malam sebelum hari ketiga
+narrator @maya: Malam sebelum hari ketiga, Maya menggelar dua belas izin itu di lantai kamar hotel dan mematikan lampu. Dengan senter ponsel dari samping, dua belas tanda tangan itu melempar bayangan yang persis sama.
+@place -
 ? Hari ketiga, Ashdown mengajukan dasar angka delapan koma empat miliar: dua belas izin perluasan konsesi bertanda tangan Bupati Tanjung Sela. Tim Jaksa Pengacara Negara memperhatikan dua hal. Tanda tangan di dua belas izin itu identik sampai ke getaran garis huruf terakhirnya. Dan tiga di antaranya bertanggal hari libur nasional, saat kantor bupati tutup.
 * [10 i+1 l+2] Minta pemeriksaan forensik dokumen yang independen, dan hadirkan register perizinan daerahnya.
 > Ahli yang ditunjuk majelis bekerja enam minggu. Kesimpulannya satu kalimat: kedua belas tanda tangan dicetak mesin dari satu dokumen asli yang sama. Register daerah tidak mencatat satu pun izin itu. Ashdown meminta jeda, dan tidak pernah kembali ke argumen tersebut.
@@ -228,13 +236,14 @@ narrator: Malam sebelum hari ketiga, Maya menggelar dua belas izin itu di lantai
 ! Tuduhan pemalsuan perlu dibuktikan. Tanpa pemeriksaan forensik, bantahan mudah dianggap sekadar sangkalan.
 < you: Tulis saja bantahannya. Siapa pun bisa melihat ini palsu.
 < maya: Kita yang melihat, Pak. Majelis hanya membaca.
-* [2 t+2] Umumkan kepada pers bahwa Halcyon memakai izin palsu. Harga sahamnya akan bicara lebih cepat daripada majelis.
+* [2 t+2 l-2] Umumkan kepada pers bahwa Halcyon memakai izin palsu. Harga sahamnya akan bicara lebih cepat daripada majelis.
 > Berita itu ramai sehari. Esoknya Ashdown mengajukan keberatan atas "kampanye media negara termohon", dan majelis menegur delegasi Indonesia.
 ! Menyerang di luar forum sebelum bukti diuji melemahkan posisi negara di depan majelis.
 < you: Pasar bereaksi lebih cepat daripada majelis. Umumkan.
+@place Istana Perdamaian · Tangga Depan
 ashdown [?klaim_ditolak]: (di tangga Istana Perdamaian) Di luar catatan. Berita acara dari Tanjung Sela itu. Mengapa Anda menuliskan pukul berapa saksinya makan siang?
 you [?klaim_ditolak]: Karena saksinya makan siang, Nyonya Ashdown.
-narrator [?klaim_ditolak]: Ia mengangguk perlahan, seperti menerima koreksi atas sesuatu yang sudah lama ia ajarkan kepada orang lain.
+narrator @ashdown [?klaim_ditolak]: Ia mengangguk perlahan, seperti menerima koreksi atas sesuatu yang sudah lama ia ajarkan kepada orang lain.
 
 === 6104 | Tawaran Damai
 @place Gedung Bundar · Ruang Jaksa Agung
@@ -242,16 +251,16 @@ narrator [?klaim_ditolak]: Ia mengangguk perlahan, seperti menerima koreksi atas
 @bg agung
 @focus Perdamaian dalam sengketa perdata tanpa mengorbankan perkara pidana.
 @note Sebelum majelis memutus, Halcyon menawarkan perdamaian. Menteri Keuangan membawa tawaran itu sendiri ke mejamu.
-narrator: Ratri Handayani datang tanpa ajudan, membawa map tipis. Ia duduk dan langsung bicara, seperti biasa.
+narrator @ratri: Ratri Handayani datang tanpa ajudan, membawa map tipis. Ia duduk dan langsung bicara, seperti biasa.
 ratri: Halcyon mencabut gugatan. Seluruhnya. Syaratnya tiga: aset Wiratama dilepas, Wiratama mendapat perjanjian penundaan penuntutan, dan status buron Edmund Kael dicabut. Pak Presiden menyerahkan keputusannya kepada Anda.
 ratri: Saya tidak akan berpura-pura. Delapan koma empat miliar dolar. Kalau kita kalah, saya yang harus menjelaskan kepada rakyat mengapa puskesmas mereka tidak dibangun.
 you: Berapa puskesmas?
 ratri: Enam ratus dua belas. Saya hafal karena saya yang menandatangani daftarnya.
-narrator: Edmund Kael. Nama itu sudah dua belas tahun di daftar pencarian. Sejak seorang insinyur bernama Fajar jatuh dari menara pendingin di Tanjung Sela.
+narrator @-: Edmund Kael. Nama itu sudah dua belas tahun di daftar pencarian. Sejak seorang insinyur bernama Fajar jatuh dari menara pendingin di Tanjung Sela.
 you: Kenapa Kael? Dua syarat pertama soal uang. Yang ketiga tidak.
 ratri: Saya juga bertanya begitu. Orang yang menyampaikan tawaran ini tiba-tiba harus menerima telepon.
 ? Apa keputusanmu?
-* [10 i+3 l+2 +damai_ditolak] Tolak syarat yang menyentuh perkara pidana. Berunding hanya soal perdata, terbuka, dan jelaskan risikonya kepada Presiden.
+* [10 i+3 l+2 t-1 +damai_ditolak] Tolak syarat yang menyentuh perkara pidana. Berunding hanya soal perdata, terbuka, dan jelaskan risikonya kepada Presiden.
 > Ratri menutup mapnya. "Saya berharap Anda bilang begitu. Kalau Anda setuju, saya akan mundur." Senyum tipis muncul di wajah yang sejak tadi kaku. "Sekarang, menangkan perkara ini."
 ! Perdamaian dalam sengketa perdata dimungkinkan, tetapi status tersangka, perjanjian penundaan penuntutan, dan daftar pencarian orang tidak dapat diperdagangkan di luar ketentuan hukum acara.
 < you: Enam ratus dua belas puskesmas itu tidak boleh saya pertaruhkan diam-diam, jadi risikonya saya sampaikan sendiri kepada Presiden, dengan angka Ibu. Uangnya boleh dirundingkan, di ruang yang pintunya terbuka. Tetapi Fajar Nugroho tidak pernah ada di kolom yang bisa ditawar.
@@ -264,7 +273,7 @@ ratri: Saya juga bertanya begitu. Orang yang menyampaikan tawaran ini tiba-tiba 
 > Gugatan dicabut. Wiratama mendapat penundaan penuntutan. Nama Edmund Kael dihapus dari daftar pencarian. Seminggu kemudian, kapal riset berbendera Arvena masuk perairan Indonesia, dengan Kael di anjungannya.
 ! Memperdagangkan perkara pidana untuk keuntungan perdata, betapapun besar nilainya, adalah penyalahgunaan kewenangan penuntutan.
 < you: Satu buron, Bu Ratri. Satu buron dan satu orang kaya, ditukar dengan enam ratus dua belas puskesmas.
-< narrator: Ratri tidak menjawab. Ia menutup pulpennya, dan bunyi kliknya terdengar jelas sekali.
+< narrator @ratri: Ratri tidak menjawab. Ia menutup pulpennya, dan bunyi kliknya terdengar jelas sekali.
 ratri: Waktu masih staf, saya pernah disuruh menghitung harga sebuah perkara. Tahu apa yang menakutkan? Hitungannya masuk akal.
 
 === 6105 | Putusan Sela
@@ -276,14 +285,15 @@ ratri: Waktu masih staf, saya pernah disuruh menghitung harga sebuah perkara. Ta
 narrator [?klaim_ditolak]: Putusan majelis: gugatan Halcyon ditolak seluruhnya. Investasi yang diperoleh lewat suap tidak dilindungi perjanjian. Ruang tim meledak dalam tepuk tangan. Kamu tidak ikut bertepuk tangan. Kamu memikirkan Arus Selatan.
 narrator [!klaim_ditolak]: Putusan majelis: Indonesia harus membayar sebagian ganti rugi, jauh lebih kecil dari tuntutan, karena sebagian suap tidak terbukti di forum arbitrase. Menteri Keuangan menghela napas panjang.
 narrator [?jpn_dibentuk]: Jaksa Pengacara Negara paling muda di tim itu membaca putusannya sambil berdiri, lalu duduk, lalu minta izin keluar untuk menelepon ibunya.
-ratri [?damai_ditolak ?klaim_ditolak]: (telepon) Enam ratus dua belas puskesmas. (diam agak lama) Jadi dibangun, Pak. Semuanya.
-narrator: Di layar sambungan jarak jauh, Victoria Ashdown merapikan kertasnya tanpa tergesa. Kliennya baru saja kehilangan gugatan bernilai miliaran dolar, dan ia melihat jam, seolah acaranya selesai tepat waktu.
-narrator: Telepon dari Badan Siber dan Sandi Negara datang pukul empat sore. "Pak Jaksa Agung, lalu lintas data beberapa kementerian disalin di suatu titik di dasar laut. Kami pikir kabel Arus Selatan."
+ratri @telepon [?damai_ditolak ?klaim_ditolak]: Enam ratus dua belas puskesmas. (diam agak lama) Jadi dibangun, Pak. Semuanya.
+narrator @ashdown @layar: Di layar sambungan jarak jauh, Victoria Ashdown merapikan kertasnya tanpa tergesa. Kliennya baru saja kehilangan gugatan bernilai miliaran dolar, dan ia melihat jam, seolah acaranya selesai tepat waktu.
+narrator: Telepon dari Badan Siber dan Sandi Negara datang pukul empat sore.
+siber @telepon: Pak Jaksa Agung, lalu lintas data beberapa kementerian disalin di suatu titik di dasar laut. Kami pikir kabel Arus Selatan.
 you: Berapa lama sudah disalin?
-narrator: Jeda di ujung sana. "Empat belas bulan, Pak. Sejak minggu gugatan itu didaftarkan."
-narrator [?bagas_pulih]: Bagas sudah di ruang tunggu sebelum telepon itu selesai. "Saya sedang diperbantukan ke Badan Siber, Pak. Kami yang menemukannya. Ada yang memasang penyadap di unit percabangan kabel, delapan belas kilometer dari pantai."
+siber @telepon: (jeda) Empat belas bulan, Pak. Sejak minggu gugatan itu didaftarkan.
+bagas [?bagas_pulih]: (sudah di ruang tunggu sebelum telepon itu selesai) Saya sedang diperbantukan ke Badan Siber, Pak. Kami yang menemukannya. Ada yang memasang penyadap di unit percabangan kabel, delapan belas kilometer dari pantai.
 ? Penyadapnya masih menempel di kabel, dan pemiliknya mungkin masih di atasnya. Siapa yang kamu gerakkan?
-* [10 i+1 l+2 +b_arus_selatan +siber_terkoordinasi] Bentuk tim gabungan siber, kepolisian, dan keamanan laut, dengan jaksa mendampingi sejak awal.
+* [10 i+1 l+2 t-2 +b_arus_selatan +siber_terkoordinasi L>=58] Bentuk tim gabungan siber, kepolisian, dan keamanan laut, dengan jaksa mendampingi sejak awal.
 > Rapat gabungan malam itu dihadiri dua belas lembaga. Kolonel Laut Rendra Wiguna membuka peta perairan. "Delapan belas kilometer. Masih laut teritorial kita. Kalau ada kapal di atas titik itu, kita berhak memeriksanya."
 ! Penyidikan tindak pidana siber dan keamanan laut melibatkan banyak lembaga. Pendampingan jaksa sejak awal membantu memastikan bukti diperoleh secara sah.
 < you: Kita sibuk melihat ke Den Haag selama empat belas bulan. Mereka memang ingin kita melihat ke sana. Kumpulkan semua orang yang punya kapal, kabel, atau borgol, malam ini, di satu meja. Dan jaksanya duduk di meja itu sejak awal, jangan dipanggil belakangan.
@@ -323,7 +333,7 @@ narrator: Fajar belum pecah. Lampu kapal riset Aster Grey memantul di permukaan 
 narrator [?siber_terkoordinasi]: Perintah geraknya memuat dua belas tanda tangan dari dua belas lembaga. Kamu sudah menghitungnya tiga kali sejak lepas pantai, karena setiap kali melihat ke luar kamu mual.
 rendra [?abk_diselamatkan]: Terakhir kali kita satu kapal, Pak, kita menemukan sebelas orang di ruang es. Sekarang kapalnya jauh lebih besar, dan lawannya jauh lebih sopan.
 rendra: Mereka bilang kapal pemerintah Arvena, kebal dari pemeriksaan. Tapi kapal pemerintah biasanya tidak menurunkan robot bawah air di atas kabel orang lain jam empat pagi.
-narrator: Suara di radio menjawab dalam bahasa Inggris yang ramah: mereka sedang mempelajari terumbu karang.
+narrator @-: Suara di radio menjawab dalam bahasa Inggris yang ramah: mereka sedang mempelajari terumbu karang.
 rendra: Di kedalaman ini terumbunya tinggal kenangan, Pak.
 narrator: Petugas di kapal patroli menyerahkan hasil pemeriksaan daftar kapal internasional: Aster Grey terdaftar atas nama perusahaan pelayaran swasta di Saint Corvin, disewa "Lembaga Riset Kelautan Arvena" untuk enam bulan.
 you: Kalau itu betul kapal negara, siapa yang akan marah kalau kita naik?
@@ -338,7 +348,7 @@ rendra: Negara. Kalau itu kapal sewaan, yang marah pengacara. Saya lebih sering 
 ! Kehati-hatian diplomatik penting, tetapi negara pantai memiliki kewenangan penegakan hukum di laut teritorialnya.
 < you: Bayangi dulu. Tunggu jawaban Jakarta.
 < rendra: Siap. (melihat peta) Laut teritorial kita tidak ikut menunggu, Pak.
-* [1 i-2 t+10] Perintahkan tembakan peringatan di depan haluannya. Mereka harus tahu ini wilayah siapa sebelum terlalu jauh.
+* [1 i-2 t+10 l-3] Perintahkan tembakan peringatan di depan haluannya. Mereka harus tahu ini wilayah siapa sebelum terlalu jauh.
 > Tembakan peringatan itu menjadi berita utama di Arvena: "Kapal Riset Ditembaki di Perairan Internasional." Sebutan itu salah, tetapi berita yang salah lebih cepat dari koreksinya.
 ! Penggunaan kekuatan dalam penegakan hukum di laut harus proporsional dan menjadi upaya terakhir.
 < you: Satu tembakan. Di depan haluan. Biar mereka tahu.
@@ -350,14 +360,14 @@ rendra: Negara. Kalau itu kapal sewaan, yang marah pengacara. Saya lebih sering 
 @bg sea
 @focus Pemeriksaan kapal, penyitaan perangkat, dan kewenangan jaksa di atas kapal berbendera asing.
 @note Tim pemeriksa naik ke kapal riset. Di anjungan, seorang lelaki berambut pirang memutar jam tangan dua zona waktunya, seolah menunggumu.
-narrator: Edmund Kael berdiri di anjungan dengan kemeja linen dan jam tangan yang sama. Dua belas tahun buron, dan kerahnya masih disetrika.
+narrator @kael: Edmund Kael berdiri di anjungan dengan kemeja linen dan jam tangan yang sama. Dua belas tahun buron, dan kerahnya masih disetrika.
 kael: Jaksa dari Tanjung Sela. Kini Jaksa Agung. Saya sudah membaca semua berkas Anda. Anda tahu, yang paling saya sukai adalah berita acara di menara pendingin. Rapi sekali.
 you: Fajar Nugroho.
 kael: Ya. Saya juga selalu memulainya dari situ. Tiga puluh empat tahun, takut ketinggian. Anda mau duduk? Saya punya teh yang layak, dan cerita yang cukup panjang.
 kael [?kapal_diperiksa]: Nakhoda saya sudah menyiapkan nota protes tentang tembakan peringatan. Tiga halaman. Lalu Anda tidak menembak. Sekarang ia bingung mau menulis apa.
-narrator: Ia terus bicara: tentang teh, tentang Tanjung Sela, tentang cuaca. Baru pada kalimat kelima kamu sadar bahwa ia sedang membeli waktu untuk seseorang di belakangnya.
+narrator @kael: Ia terus bicara: tentang teh, tentang Tanjung Sela, tentang cuaca. Baru pada kalimat kelima kamu sadar bahwa ia sedang membeli waktu untuk seseorang di belakangnya.
 narrator: Di layar anjungan, peta dasar laut. Sebuah titik merah berkedip di atas kabel Arus Selatan. Seorang awak buru-buru menekan tombol di konsol.
-narrator [?kael_dpo]: Nama Edmund Kael masih ada di daftar pencarian orang, sejak dua belas tahun lalu. Tersangka penganjuran pembunuhan Fajar Nugroho.
+narrator @- [?kael_dpo]: Nama Edmund Kael masih ada di daftar pencarian orang, sejak dua belas tahun lalu. Tersangka penganjuran pembunuhan Fajar Nugroho.
 ? Apa yang dilakukan tim pemeriksa?
 * [10 i+2 l+2 ->6251] Amankan konsolnya, lalu turun ke palka untuk mencari penyadapnya sebelum dibuang ke laut.
 > Petugas menahan tangan awak itu di atas tombol. Kamu sudah menuruni tangga besi ke palka, mengikuti kabel-kabel serat optik yang menjalar seperti akar.
@@ -380,10 +390,11 @@ narrator [?kael_dpo]: Nama Edmund Kael masih ada di daftar pencarian orang, seja
 narrator: Palka itu dingin dan kering, berbau oli dan ozon. Seorang teknisi berbadan kecil sedang mencabut diska keras satu per satu dan memasukkannya ke kantong pemberat.
 you: Berapa yang sudah dibuang?
 narrator: Teknisi itu berpikir sebentar, lalu mengangkat dua jari. Tangannya gemetar. Ia lulusan teknik kelautan, umurnya sebaya calon jaksa, dan ia mengira ini kapal riset sampai minggu ketiga.
-narrator [?bagas_pulih]: Bagas melompat dari tangga dan menahan kantong itu. "Jangan! Ini bukti!" Teknisi itu mengangkat tangan. Bagas langsung membaca label diska. "Pak, ini bukan cuma rekaman lalu lintas. Ada folder rapat. Terenkripsi."
+narrator @bagas [?bagas_pulih]: Bagas melompat dari tangga dan menahan kantong itu. Teknisi kapal mengangkat tangan.
+bagas [?bagas_pulih]: Jangan! Ini bukti! (membaca label diskanya) Pak, ini bukan cuma rekaman lalu lintas. Ada folder rapat. Terenkripsi.
 narrator [!bagas_pulih]: Ahli forensikmu menahan kantong itu tepat sebelum dilempar ke lubang pembuangan. Di label diska tertulis tanggal-tanggal dan satu kata berulang: "DEWAN".
 ? Bagaimana perangkat dan data diamankan?
-* [10 i+2 l+1 +b_penyadap_kabel +b_folder_dewan +sita_kapal_sah] Sita di tempat dengan berita acara, salin dengan nilai hash, dan catat rantai penguasaannya sejak masih di atas kapal.
+* [10 i+2 l+1 t-1 +b_penyadap_kabel +b_folder_dewan +sita_kapal_sah] Sita di tempat dengan berita acara, salin dengan nilai hash, dan catat rantai penguasaannya sejak masih di atas kapal.
 > Berita acara ditandatangani di palka, di atas meja laboratorium yang masih basah. Di antara diska yang disita, satu folder terenkripsi bernama "DEWAN". Membukanya akan butuh waktu, dan seseorang yang sangat pandai.
 ! Penyitaan di tempat dengan dokumentasi lengkap menjaga keaslian bukti, terutama bila bukti diperoleh di wilayah yang dapat dipersoalkan secara diplomatik.
 < you: Meja ini cukup. Nomor seri dulu, lalu nilai hash, lalu tanda tangan, urut seperti itu. Semua yang keluar dari palka ini harus bisa bercerita ia lahir di mana dan lewat tangan siapa.
@@ -399,12 +410,12 @@ narrator [!bagas_pulih]: Ahli forensikmu menahan kantong itu tepat sebelum dilem
 @bg detention
 @focus Hak warga asing yang ditahan, akses konsuler, dan tawaran kerja sama tersangka.
 @note Edmund Kael diperiksa. Ia menolak bicara sampai konsulat negaranya diberi tahu. Lalu ia meminta bertemu Jaksa Agung.
-narrator: Jam tangan Kael disita dan disimpan di kantong barang bukti. Zona waktu kedua ternyata bukan zona waktu Arvena. Itu waktu Saint Corvin.
-narrator [?b_jam_galang]: Tertinggal sebelas jam dari Bandar Karya. Kamu pernah menghitung selisih itu dengan pensil, di kertas lusuh seorang juru ledak. Jam kanan Galang dan jam kanan Kael menunjuk waktu yang sama.
+narrator @-: Jam tangan Kael disita dan disimpan di kantong barang bukti. Zona waktu kedua ternyata bukan zona waktu Arvena. Itu waktu Saint Corvin.
+narrator @- [?b_jam_galang]: Tertinggal sebelas jam dari Bandar Karya. Kamu pernah menghitung selisih itu dengan pensil, di kertas lusuh seorang juru ledak. Jam kanan Galang dan jam kanan Kael menunjuk waktu yang sama.
 kael: Saya perwira intelijen Arvena. Itu benar. Tapi Arvena hanya meminjamkan saya. Seperti perpustakaan meminjamkan buku. Pemilik saya adalah meja dengan tujuh kursi.
 kael: Saya bisa memberi Anda nama-nama di meja itu. Sebagai gantinya, kembalikan saya ke Arvena. Di sana saya hanya akan dipensiunkan dini. Di sini saya akan diadili untuk insinyur yang jatuh dari menara.
 kael: Saya menyuruh orang menakut-nakutinya. Orang itu punya tafsir sendiri. Dua belas tahun saya mengucapkan kalimat itu kepada diri saya sendiri, dan setiap kali saya memperbaiki tata bahasanya.
-narrator: Fajar Nugroho. Istrinya, Wulan, masih mengirimimu foto setiap tahun pada hari peringatannya. Sungai Sela kini cokelat biasa.
+narrator @-: Fajar Nugroho. Istrinya, Wulan, masih mengirimimu foto setiap tahun pada hari peringatannya. Sungai Sela kini cokelat biasa.
 you: Berapa orang yang duduk di meja itu, dan berapa yang pernah Anda lihat wajahnya?
 kael: Tujuh. Dan satu. (memutar pergelangan tangannya yang tidak lagi berjam) Yang satu itu tidak pernah melihat saya. Ia selalu menulis.
 ? Bagaimana kamu menanggapi Kael?
@@ -417,12 +428,12 @@ kael: Tujuh. Dan satu. (memutar pergelangan tangannya yang tidak lagi berjam) Ya
 ! Keterangan tersangka tetap dapat diuji dan dikuatkan bukti lain. Menolak mendengarnya sama sekali dapat menutup jalan menuju pelaku lain.
 < you: Saya tidak tertarik pada meja. Saya tertarik pada menara.
 < kael: Sayang sekali. Menaranya ada di atas meja itu.
-* [1 i-4 +kael_dilepas] Setujui. Nama-nama di meja itu lebih berharga daripada satu insinyur, dan keluarga Fajar akan mengerti suatu hari nanti.
+* [1 i-4 l-4 +kael_dilepas] Setujui. Nama-nama di meja itu lebih berharga daripada satu insinyur, dan keluarga Fajar akan mengerti suatu hari nanti.
 > Kael memberikan tujuh nama, enam di antaranya ternyata palsu. Ia terbang ke Arvena dengan pesawat terjadwal, kelas bisnis. Wulan berhenti mengirim foto.
 ! Membebaskan tersangka pembunuhan dengan imbalan informasi, di luar mekanisme hukum, mengkhianati korban dan proses peradilan.
 < you: Tujuh nama. Lalu Anda pulang.
 < kael: (untuk sesaat ia tampak kecewa) Saya kira Anda akan menawar lebih lama. Demi dia.
-wulan [?kael_diadili]: (pesan singkat) Tahun ini saya tidak kirim foto ya, Pak. Saya mau datang sendiri. Saya mau duduk di barisan paling depan, dan anak saya minta ikut.
+wulan @pesan [?kael_diadili]: Tahun ini saya tidak kirim foto ya, Pak. Saya mau datang sendiri. Saya mau duduk di barisan paling depan, dan anak saya minta ikut.
 
 === 6204 | Nota Diplomatik
 @place Kementerian Luar Negeri · Ruang Krisis
@@ -461,13 +472,13 @@ boni: Itu kata saya, Pak.
 @focus Analisis bukti siber: menelusuri tujuan pengiriman data tanpa menyimpulkan terlalu cepat.
 @note Analisis perangkat penyadap selesai. Lalu lintas data yang disalin dikirim ke dua tujuan, dan keduanya dibayar oleh pihak yang sama.
 narrator: Peta dunia di layar besar. Dua garis keluar dari titik kecil di Selat Damar. Satu ke stasiun bumi di Arvena. Satu ke satelit milik perusahaan negara Sorin.
-narrator [?bagas_pulih]: Bagas menunjuk sesuatu di layar. "Ini lucunya, Pak. Biaya sewa satelit Sorin dan biaya sewa stasiun bumi Arvena dibayar dari rekening yang sama. Corvin Futures Foundation. Saint Corvin."
-narrator [!bagas_pulih]: Analis Badan Siber menunjuk sesuatu di layar. "Biaya sewa satelit Sorin dan stasiun bumi Arvena dibayar dari rekening yang sama, Pak. Corvin Futures Foundation."
-narrator: Corvin Futures Foundation. Yayasan tempat Wexley duduk di dewan penasihat. Pendana Kanopi Advisory. Pengelola tujuh dana perwalian.
+bagas [?bagas_pulih]: (menunjuk layar) Ini lucunya, Pak. Biaya sewa satelit Sorin dan biaya sewa stasiun bumi Arvena dibayar dari rekening yang sama. Corvin Futures Foundation. Saint Corvin.
+siber [!bagas_pulih]: (menunjuk layar) Biaya sewa satelit Sorin dan stasiun bumi Arvena dibayar dari rekening yang sama, Pak. Corvin Futures Foundation.
+narrator @-: Corvin Futures Foundation. Yayasan tempat Wexley duduk di dewan penasihat. Pendana Kanopi Advisory. Pengelola tujuh dana perwalian.
 you: Kalau dua-duanya dibayar dari dompet yang sama, mereka bertengkar untuk siapa?
 narrator: Tidak ada yang menjawab. Di layar, dua garis itu tampak seperti dua lengan dari badan yang belum kelihatan kepalanya.
 ? Dua musuh, satu dompet. Kepada siapa kamu membuka temuan ini?
-* [10 i+2 l+2 +b_dua_tujuan] Laporkan lengkap kepada Presiden, dan minta Saint Corvin membuka siapa pemilik manfaat Corvin Futures.
+* [10 i+2 l+2 t-2 +b_dua_tujuan] Laporkan lengkap kepada Presiden, dan minta Saint Corvin membuka siapa pemilik manfaat Corvin Futures.
 > Presiden membaca analisismu sampai tehnya dingin. "Dua negara yang saling mengancam, dibayar dari dompet yang sama. Seperti dua boneka di tangan yang sama." Lalu ia menulis satu kata di buku catatannya: "Siapa?"
 ! Analisis yang menghubungkan pola keuangan lintas negara menjadi dasar permintaan kerja sama hukum internasional.
 < you: Laporan lengkap ke Presiden malam ini, tanpa satu kata sifat pun. Lalu surat ke Saint Corvin. Kita tidak bertanya siapa yang menyadap kita. Kita bertanya siapa yang membayar listriknya.
@@ -476,4 +487,5 @@ narrator: Tidak ada yang menjawab. Di layar, dua garis itu tampak seperti dua le
 ! Temuan yang memengaruhi kebijakan negara perlu disampaikan kepada pengambil keputusan melalui jalur yang aman.
 < you: Jangan ada yang keluar dari ruangan ini dulu. Istana pernah bocor.
 < narrator: Kepala tim siber mencatat perintahmu, lalu di bawahnya ia menulis nama tiga kementerian yang bulan ini akan bertemu Sorin.
-narrator: Di papan ruang tim, Maya menulis satu kata: SIAPA. Di bawahnya masih banyak tempat kosong, jadi ia menggambar tujuh kotak.
+@place Gedung Bundar · Ruang Tim Kanopi
+narrator @maya: Di papan ruang tim, Maya menulis satu kata: SIAPA. Di bawahnya masih banyak tempat kosong, jadi ia menggambar tujuh kotak.

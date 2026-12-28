@@ -65,6 +65,7 @@ menemukan gambar yang belum ada.
 | `@@GLOSS` | `istilah @bab \| definisi` untuk glosarium. `@bab` adalah id bab pertama yang memakai istilah itu; istilah baru tampil setelah bab itu dibuka. |
 | `@@REF` | `sumber @bab \| judul \| catatan` untuk rujukan hukum, dengan aturan `@bab` yang sama. |
 | `@@JENJANG` | Tangga jabatan: `kunci \| jabatan \| tingkat \| pangkat \| tugas \| dasar hukum`, urut dari paling rendah ke paling tinggi. Tampil di tab **Karier** dan baris "Tugas jabatan" pada kartu bab. |
+| `@@JABATAN` | Jabatan yang berubah menurut waktu cerita: `kunci @bab [?syarat] \| jabatan · satuan \| label \| perkenalan`. Baris terakhir yang babnya sudah dibuka dan syaratnya cocok dipakai di papan nama dan tab Tokoh. Perkenalan boleh dikosongkan. |
 | `@@CALLBACKS` | Beat yang ditambahkan ke epilog setiap akhir saga dan akhir final, misalnya `bagas [?final_tiba ?bagas_pulih]: ...`. Beri syarat `?final_tiba` agar hanya tampil di akhir final. |
 
 ## Bukti dan pohon perkara
@@ -162,7 +163,26 @@ Nilai `@bg`: `office`, `archive`, `market`, `court`, `night`, `village`,
 narrator: Teks narasi.
 you: Ucapan protagonis (nama pemain).
 maya [?b_server_kilat !maya_cuti]: Beat yang hanya tampil bila syarat terpenuhi.
+endah @telepon: Ucapan lewat telepon; potretnya tampil dalam bingkai berlabel.
+narrator @nakhoda: Narasi tentang seseorang yang ada di depanmu; potretnya ikut tampil.
+narrator @-: Narasi tanpa potret siapa pun.
+@place Lapas Kelas IIA Waringin · Gerbang
+@time Tahun 6 · Bulan ke-5 · 16.40
+narrator: Mulai baris ini latar dan keterangan tempatnya berganti.
 ```
+
+**Siapa yang tampil.** Saat tokoh berbicara, potretnya tampil. Saat narasi, latar
+tampil sendirian kecuali narasinya diberi `@kunci`. Tandai seseorang hanya bila ia
+benar-benar hadir di tempat itu. Yang tidak hadir memakai salah satu jalur: `@telepon`,
+`@pesan`, `@surat`, `@surel`, `@layar`, `@rekaman`, atau `@radio`.
+
+**Orang yang berbicara adalah tokoh.** Jangan menaruh ucapan orang di dalam narasi;
+buat entri `@@CAST` dan potretnya. Suara tanpa wajah memakai tokoh `suara`. Narasi
+hanya mengutip tulisan, pesan lama, dan ingatan.
+
+**Pindah tempat.** `@place` dan `@time` boleh ditulis di antara beat, di antara reaksi,
+sebelum keputusan, dan di penutup. Tempat itu berlaku sampai diganti atau sampai babnya
+selesai, dan tokoh yang sedang tampil dibersihkan dari layar.
 
 Beat sebelum keputusan pertama adalah **pembuka** bab. Beat juga boleh ditulis
 sesudah opsi terakhir sebuah keputusan; adegan lalu berlanjut di sana:
@@ -233,7 +253,7 @@ Token opsi:
 | Token | Arti |
 | --- | --- |
 | `10` | Poin. |
-| `i+2`, `l-1`, `t+5` | Ubah integritas, kepemimpinan, ancaman (dibatasi 0–100). |
+| `i+2`, `l-1`, `t+5` | Ubah integritas, kepemimpinan, ancaman (0–100, makin kecil geraknya di dekat ujung skala). |
 | `+flag` | Beri flag. |
 | `?flag`, `?a\|b`, `!flag` | Syarat: punya flag, punya salah satu, tidak punya. |
 | `I>=80`, `L<50`, `T>=90`, `P>=0.8` | Syarat statistik; `P` adalah persentase poin (0..1). |
@@ -243,7 +263,23 @@ Token opsi:
 | `FIN:pool` | Pilih ending pertama yang cocok dari pool (`s5`, `final`, ...). |
 | `syarat&syarat->target` | Rute bersyarat pada opsi. |
 
-Opsi yang terkunci hanya karena kurang bukti tetap ditampilkan sebagai petunjuk.
+Opsi yang terkunci hanya karena kurang bukti, integritas (`I>=`), atau kepemimpinan
+(`L>=`) tetap ditampilkan beserta alasannya, tanpa isinya. Setiap keputusan wajib
+punya pilihan lain yang tidak terkunci.
+
+### Tiga indikator
+
+Aturannya ada di `js/vn-rules.js` dan dipakai bersama oleh mesin dan pemeriksa naskah.
+
+- **Integritas** turun bila tokoh utama memilih jalan pintas, menutupi kesalahan, atau
+  menjanjikan yang bukan wewenangnya.
+- **Kepemimpinan** turun bila ia bertindak sendirian, mengorbankan bawahan, menghindar,
+  atau mengabaikan masukan tim. Indikator ini juga turun setiap kali ia pindah tugas.
+- **Ancaman** turun bila saksi dilindungi, langkahnya resmi dan tercatat, atau lawan
+  kehilangan alat menekannya. Setiap akta punya tingkat ancaman wajarnya sendiri.
+
+Pilihan yang benar tidak selalu menaikkan semuanya: langkah yang tepat sering menaikkan
+ancaman, dan pilihan yang aman bagi dirimu sering menurunkan kepemimpinan.
 
 ## Ending
 

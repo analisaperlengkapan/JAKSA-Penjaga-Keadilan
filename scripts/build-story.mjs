@@ -12,6 +12,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
+import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -27,6 +28,7 @@ function warn(where, msg) { warnings.push(`${where}: ${msg}`); }
 const data = {
   meta: {},
   cast: {},
+  titles: {},
   glossary: [],
   references: [],
   ranks: [],
@@ -113,14 +115,24 @@ function parseTarget(str, where) {
 }
 
 /* ---------- baris beat ---------- */
+// Cara tokoh hadir bila ia tidak berada di tempat adegan: potretnya tampil di dalam bingkai.
+const VIA = ['telepon', 'pesan', 'surat', 'surel', 'layar', 'rekaman', 'radio'];
+// "ibu @telepon [syarat]: teks", "narrator @seno: teks" (tokoh yang diceritakan), "narrator @-: teks" (latar saja).
 function parseBeat(line, where) {
-  const m = line.match(/^([a-z][a-z0-9_]*)\s*(?:\[([^\]]*)\])?\s*:\s*(.+)$/);
+  const m = line.match(/^([a-z][a-z0-9_]*)((?:\s+@(?:-|[a-z][a-z0-9_]*))*)\s*(?:\[([^\]]*)\])?\s*:\s*(.+)$/);
   if (!m) return null;
-  const beat = { who: m[1], text: m[3].trim() };
-  if (m[2]) {
-    const c = compactCond(parseCondString(m[2], where));
+  const beat = { who: m[1], text: m[4].trim() };
+  m[2].trim().split(/\s+/).filter(Boolean).forEach((tok) => {
+    const v = tok.slice(1);
+    if (VIA.includes(v) && beat.who !== 'you') beat.via = v;
+    else if (beat.who === 'narrator' && beat.show === undefined) beat.show = v;
+    else fail(where, `tanda "${tok}" tidak sah untuk "${beat.who}" (cara hadir: ${VIA.join(', ')})`);
+  });
+  if (m[3]) {
+    const c = compactCond(parseCondString(m[3], where));
     if (c) beat.if = c;
   }
+  Object.defineProperty(beat, '_where', { value: where, enumerable: false });
   return beat;
 }
 
@@ -175,7 +187,23 @@ function parseFile(file) {
 
   let epiAt = {}; // tempat, waktu, dan pakaian yang berlaku untuk baris epilog berikutnya
 
-  function closeChapter() { chapter = null; choice = null; option = null; }
+  // Tempat dan waktu di dalam bab. "seq" berlaku untuk alur utama bab, "opt" hanya untuk reaksi satu opsi,
+  // dan "next" menunggu baris berikutnya untuk tahu miliknya yang mana. null berarti tempat pembuka bab.
+  const at = { seq: null, opt: undefined, next: undefined };
+  const resetAt = () => { at.seq = null; at.opt = undefined; at.next = undefined; };
+  const nowAt = () => (at.opt !== undefined ? at.opt : at.seq);
+  const stampAt = (obj, pos) => (pos ? Object.assign(obj, pos) : obj);
+  function setAt(kind, value) {
+    if (kind === 'place') { at.next = value === '-' ? null : { place: value }; return; }
+    at.next = Object.assign({}, at.next !== undefined ? at.next : nowAt(), { time: value });
+  }
+  function takeSeq() {
+    at.opt = undefined;
+    if (at.next !== undefined) { at.seq = at.next; at.next = undefined; }
+    return at.seq;
+  }
+
+  function closeChapter() { chapter = null; choice = null; option = null; resetAt(); }
   function closeAll() { closeChapter(); ending = null; saga = null; act = null; epiAt = {}; }
   function setEpiAt(line) {
     const r = line.match(/^@(place|time|wear)\s+(.+)$/);
@@ -198,6 +226,15 @@ function parseFile(file) {
         if (!key || !name || !intro) { fail(where, 'baris cast butuh 8 kolom'); return; }
         if (data.cast[key]) fail(where, `cast ganda "${key}"`);
         data.cast[key] = { name, initials, role, label, tone, look, intro };
+      } else if (block === 'titles') {
+        const h = (parts[0] || '').match(/^([a-z][a-z0-9_]*)\s+@(\d+)(?:\s+\[([^\]]*)\])?$/);
+        if (!h || parts.length < 3) { fail(where, 'jabatan tokoh butuh "kunci @bab [syarat] | peran | label | perkenalan"'); return; }
+        const t = { from: parseInt(h[2], 10), role: parts[1], label: parts[2] };
+        if (parts[3]) t.intro = parts[3];
+        const c = compactCond(parseCondString(h[3] || '', where));
+        if (c) t.if = c;
+        Object.defineProperty(t, '_where', { value: where, enumerable: false });
+        (data.titles[h[1]] ||= []).push(t);
       } else if (block === 'gloss') {
         if (parts.length < 2) { fail(where, 'glosarium butuh "istilah @bab | definisi"'); return; }
         const [term, from] = splitFrom(parts[0], where);
@@ -224,6 +261,7 @@ function parseFile(file) {
     let m;
     if ((m = line.match(/^META\s+([a-z]+)\s*:\s*(.+)$/))) { data.meta[m[1]] = m[2].trim(); return; }
     if (line === '@@CAST') { closeAll(); block = 'cast'; return; }
+    if (line === '@@JABATAN') { closeAll(); block = 'titles'; return; }
     if (line === '@@GLOSS') { closeAll(); block = 'gloss'; return; }
     if (line === '@@REF') { closeAll(); block = 'ref'; return; }
     if (line === '@@CALLBACKS') { closeAll(); block = 'callbacks'; return; }
@@ -343,6 +381,8 @@ function parseFile(file) {
     if (!chapter) { fail(where, `baris di luar bab: ${line}`); return; }
 
     if (line.startsWith('@')) {
+      // @place dan @time kedua dan seterusnya memindahkan adegan di tengah bab.
+      if ((m = line.match(/^@(place|time)\s+(.+)$/)) && (chapter[m[1]] || chapter.beats.length)) { setAt(m[1], m[2].trim()); return; }
       if ((m = line.match(/^@(place|time|bg|focus|note|puzzle|echelon)\s+(.+)$/))) {
         chapter[m[1] === 'note' ? 'caseNote' : m[1]] = m[2].trim();
         return;
@@ -364,7 +404,7 @@ function parseFile(file) {
     }
     // "??" adalah teka-teki: keputusan yang jawabannya dihitung dari lampiran.
     if ((m = line.match(/^(\?\??)\s+(.+)$/))) {
-      choice = { prompt: m[2].trim(), options: [] };
+      choice = stampAt({ prompt: m[2].trim(), options: [] }, takeSeq());
       if (m[1] === '??') choice.exhibit = { title: '', head: [], rows: [], note: '', hint: '', _where: where };
       if (chapter.tail.length) { choice.lead = chapter.tail; chapter.tail = []; }
       chapter.choices.push(choice);
@@ -387,6 +427,9 @@ function parseFile(file) {
     }
     if (line.startsWith('* ')) {
       if (!choice) { fail(where, 'opsi tanpa pertanyaan'); return; }
+      if (at.next !== undefined) fail(where, '@place atau @time di sini tidak dipakai baris mana pun');
+      at.opt = undefined;
+      at.next = undefined;
       option = parseOption(line, where);
       if (option) { option._where = where; choice.options.push(option); }
       return;
@@ -406,12 +449,14 @@ function parseFile(file) {
       if (!option) { fail(where, 'reaksi tanpa opsi'); return; }
       const react = parseBeat(line.slice(2).trim(), where);
       if (!react) { fail(where, `reaksi harus berbentuk "< tokoh: teks": ${line}`); return; }
-      (option.react ||= []).push(react);
+      if (at.next !== undefined) { at.opt = at.next; at.next = undefined; }
+      (option.react ||= []).push(stampAt(react, nowAt()));
       return;
     }
     const beat = parseBeat(line, where);
     if (!beat) { fail(where, `baris tidak dikenal: ${line}`); return; }
     if (choice && !choice.options.length) { fail(where, `beat di antara pertanyaan dan opsinya: ${line}`); return; }
+    stampAt(beat, takeSeq());
     // Beat sesudah opsi menyambung adegan: menjadi pembuka keputusan berikutnya, atau penutup bab.
     if (choice) { chapter.tail.push(beat); option = null; return; }
     chapter.beats.push(beat);
@@ -435,6 +480,78 @@ const byId = new Map();
 data.chapters.forEach((ch) => {
   if (byId.has(ch.id)) fail(ch._where, `id bab ganda ${ch.id}`);
   byId.set(ch.id, ch);
+});
+/* ---------- tokoh yang tampil saat narasi ---------- */
+// Narasi tidak menampilkan siapa pun, kecuali naskah menyebut tokohnya ("narrator @seno:"), narasi menyebut nama
+// tokoh yang bicara di tempat yang sama, atau narasi melanjutkan gerak-gerik pembicara sebelumnya ("Ia ...").
+const TITLES = new Set(['majelis', 'hakim', 'haji', 'daeng']);
+const nameTokens = new Map(Object.entries(data.cast).map(([k, c]) => [k, c.name.replace(/["().]/g, ' ').split(/\s+/).filter((w) => w.length >= 4 && !TITLES.has(w.toLowerCase()))]));
+const hasWord = (text, w) => {
+  const i = text.search(new RegExp(`(^|[^A-Za-zÀ-ÿ])${w}(?![A-Za-zÀ-ÿ])`));
+  return i;
+};
+function castNarration(seqs) {
+  const spot = (b) => `${b.place || ''}|${b.time || ''}`;
+  const present = new Map();
+  seqs.flat().forEach((b) => {
+    if (b.who === 'narrator' || b.who === 'you' || b.via || !data.cast[b.who]) return;
+    if (!present.has(spot(b))) present.set(spot(b), new Set());
+    present.get(spot(b)).add(b.who);
+  });
+  seqs.forEach((seq) => {
+    let last = null; // tokoh yang terakhir terlihat, beserta tempatnya
+    seq.forEach((b, at) => {
+      if (b.who !== 'narrator') {
+        if (b.who !== 'you') last = b.via ? null : { who: b.who, spot: spot(b) };
+        return;
+      }
+      if (b.show === undefined) {
+        const here = [...(present.get(spot(b)) || [])];
+        const named = here.map((k) => [k, Math.min(...(nameTokens.get(k) || []).map((w) => hasWord(b.text, w)).filter((i) => i >= 0), Infinity)])
+          .filter(([, i]) => i < Infinity).sort((x, y) => x[1] - y[1]);
+        if (named.length) b.show = named[0][0];
+        else if (last && last.spot === spot(b) && /^(Ia|Dia)[ ,]/.test(b.text)) b.show = last.who;
+        else {
+          // Narasi pendek di tengah ucapan tokoh yang sama tidak mengosongkan panggung.
+          const near = (step) => {
+            for (let i = at + step, far = 0; seq[i] && far < 2; i += step) {
+              if (seq[i].who === 'narrator') { far += 1; continue; }
+              if (seq[i].who !== 'you') return seq[i];
+            }
+            return null;
+          };
+          const before = near(-1);
+          const after = near(1);
+          const fits = (x) => x && data.cast[x.who] && spot(x) === spot(b) && (!x.if || JSON.stringify(x.if) === JSON.stringify(b.if));
+          if (fits(before) && fits(after) && before.who === after.who && before.via === after.via) {
+            b.show = before.who;
+            if (before.via) b.via = before.via;
+          }
+        }
+        if (b.show) Object.defineProperty(b, '_auto', { value: true, enumerable: false });
+      } else if (b.show === '-') delete b.show;
+      else if (!data.cast[b.show]) fail(b._where, `tokoh tidak dikenal "@${b.show}"`);
+      if (b.via && !b.show) fail(b._where, `"@${b.via}" pada narasi butuh tokoh`);
+      if (b.show) last = b.via ? null : { who: b.show, spot: spot(b) };
+    });
+  });
+}
+data.chapters.forEach((ch) => {
+  // Reaksi dibaca sesudah pembuka keputusannya, jadi deretnya dimulai dari situ.
+  const seqs = [ch.beats];
+  ch.choices.forEach((c) => {
+    if (c.lead) seqs.push(c.lead);
+    c.options.forEach((o) => { if (o.react) seqs.push(o.react); });
+  });
+  if (ch.tail.length) seqs.push(ch.tail);
+  castNarration(seqs);
+});
+data.endings.forEach((e) => castNarration([e.epilogue]));
+castNarration([data.callbacks]);
+// Jabatan tokoh menurut waktu cerita.
+Object.entries(data.titles).forEach(([key, list]) => {
+  if (!data.cast[key]) fail(list[0]._where, `tokoh tidak dikenal "${key}"`);
+  list.forEach((t) => { if (!byId.has(t.from)) fail(t._where, `bab @${t.from} tidak ada`); });
 });
 // Istilah dan rujukan baru tampil setelah bab @from dibuka, supaya tidak membocorkan perkara berikutnya.
 [...data.glossary, ...data.references].forEach((g) => {
@@ -588,6 +705,7 @@ pools.forEach((list, pool) => {
   const last = list[list.length - 1];
   if (last.if) warn(`kumpulan ${pool}`, `ending terakhir (${last.id}) sebaiknya tanpa syarat agar selalu ada cadangan`);
 });
+Object.entries(data.titles).forEach(([k, list]) => list.forEach((t) => noteUse(t.if, `jabatan ${k}`)));
 data.nodes.forEach((n) => noteUse(n.if, `node ${n.id}`));
 data.links.forEach((l) => {
   noteUse(l.if, `link ${l.from}-${l.to}`);
@@ -630,6 +748,13 @@ while (queue.length) {
   }
 }
 data.chapters.forEach((ch) => { if (!reach.has(ch.id)) warn(ch._where, `bab ${ch.id} tidak terjangkau`); });
+// Ending pemberhentian dipicu aturan indikator, bukan naskah.
+const rulesBox = { window: {} };
+vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'js', 'vn-rules.js'), 'utf8'), rulesBox);
+rulesBox.window.VN_RULES.firedEndings.forEach((id) => {
+  if (!data.endings.some((e) => e.id === id)) fail(`ending ${id}`, 'dipakai js/vn-rules.js tetapi tidak ada di naskah');
+  endReach.add(id);
+});
 data.endings.forEach((e) => {
   if (e.pool ? !poolReach.has(e.pool) : !endReach.has(e.id)) warn(`ending ${e.id}`, 'tidak terjangkau');
 });
@@ -690,6 +815,7 @@ const out = {
   defaultName: data.meta.defaultname || 'Arka',
   stats,
   cast: data.cast,
+  titles: data.titles,
   sagas: data.sagas,
   acts: data.acts,
   chapters: data.chapters,

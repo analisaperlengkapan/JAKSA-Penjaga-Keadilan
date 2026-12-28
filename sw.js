@@ -5,7 +5,7 @@
    Daftar di antara tanda BERKAS ditulis oleh scripts/build-pwa.mjs; jangan disunting langsung. */
 'use strict';
 /* BERKAS:mulai */
-const VERSI = '05debc15';
+const VERSI = 'ec880ef2';
 const INTI = [
  "classic.html",
  "download.html",
@@ -19,15 +19,16 @@ const INTI = [
  "js/game.js?v=7104726f",
  "js/profile.js?v=7c8a32e1",
  "js/pwa.js?v=d7f9712e",
- "js/vn-data.js?v=c1490798",
- "js/vn-media.js?v=1e3bb427",
- "js/vn.js?v=0408b9e0",
+ "js/vn-data.js?v=42736cde",
+ "js/vn-media.js?v=f07bad67",
+ "js/vn-rules.js?v=1564ed0b",
+ "js/vn.js?v=3afd651d",
  "klasik.css?v=040cfb5e",
  "profile.css?v=34fb9f20",
  "pwa.css?v=8820377d",
  "styles.css?v=bfe314a2",
  "unslop.css?v=6eb575f0",
- "vn.css?v=758aae8e"
+ "vn.css?v=304ca724"
 ];
 const GAMBAR = {
  "img/bukti/akta.webp": "954c2884",
@@ -217,6 +218,7 @@ const GAMBAR = {
  "img/tokoh/dimas.webp": "e49ae34e",
  "img/tokoh/dodi.webp": "4bd9fc7e",
  "img/tokoh/endah-2.webp": "147e2db1",
+ "img/tokoh/endah-wakajati.webp": "cd545493",
  "img/tokoh/endah.webp": "a60f5472",
  "img/tokoh/fadli.webp": "95a8f082",
  "img/tokoh/fajar.webp": "d54452bd",
@@ -275,6 +277,7 @@ const GAMBAR = {
  "img/tokoh/kecil/dimas.webp": "92535fab",
  "img/tokoh/kecil/dodi.webp": "e5eb06e5",
  "img/tokoh/kecil/endah-2.webp": "ea94f2c0",
+ "img/tokoh/kecil/endah-wakajati.webp": "5f6ff09c",
  "img/tokoh/kecil/endah.webp": "5f6ff09c",
  "img/tokoh/kecil/fadli.webp": "8f0da21b",
  "img/tokoh/kecil/fajar.webp": "de033d68",
@@ -317,6 +320,7 @@ const GAMBAR = {
  "img/tokoh/kecil/mira.webp": "2faaabf6",
  "img/tokoh/kecil/mirah.webp": "3b2a0900",
  "img/tokoh/kecil/nadia.webp": "435d1159",
+ "img/tokoh/kecil/ningsih-2.webp": "f2deb7df",
  "img/tokoh/kecil/ningsih.webp": "0bb839c7",
  "img/tokoh/kecil/paulus.webp": "eee97399",
  "img/tokoh/kecil/penenun.webp": "ac77a6bf",
@@ -377,6 +381,7 @@ const GAMBAR = {
  "img/tokoh/mira.webp": "ffe2fa1a",
  "img/tokoh/mirah.webp": "6c7d0418",
  "img/tokoh/nadia.webp": "9fe7cd3b",
+ "img/tokoh/ningsih-2.webp": "5ba3420a",
  "img/tokoh/ningsih.webp": "e2eb10e8",
  "img/tokoh/paulus.webp": "e28dc2ef",
  "img/tokoh/penenun.webp": "395744b8",
