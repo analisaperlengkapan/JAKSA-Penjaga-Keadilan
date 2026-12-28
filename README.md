@@ -148,7 +148,7 @@ lalu ketuk **Pasang aplikasi** di layar judul, atau:
 - **Windows, Mac, Linux**: ikon pasang di kolom alamat Chrome atau Edge, atau
   **File → Tambahkan ke Dock** di Safari.
 
-Saat pertama kali dibuka sesudah dipasang, semua gambar (± 12 MB) disimpan ke
+Saat pertama kali dibuka sesudah dipasang, semua gambar (± 16 MB) disimpan ke
 perangkat. Setelah itu seluruh game, termasuk Mode Klasik, berjalan tanpa
 internet dan memperbarui diri sendiri setiap kali ada versi baru.
 
@@ -158,7 +158,7 @@ Halaman unduhan: **`download.html`**
 
 APK yang saat ini tersimpan di repositori:
 
-- Berkas: [`download/JAKSA-Penjaga-Keadilan-v12.9.0.apk`](download/JAKSA-Penjaga-Keadilan-v12.9.0.apk) (± 13 MB)
+- Berkas: [`download/JAKSA-Penjaga-Keadilan-v12.9.0.apk`](download/JAKSA-Penjaga-Keadilan-v12.9.0.apk) (± 17 MB)
 - Versi: **12.9.0** (`versionCode 64`), isinya sama dengan versi web
 - Minimum Android: **6.0 (API 23)**
 - SHA-256: lihat [`download/JAKSA-Penjaga-Keadilan-v12.9.0.apk.sha256`](download/JAKSA-Penjaga-Keadilan-v12.9.0.apk.sha256)
