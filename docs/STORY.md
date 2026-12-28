@@ -295,9 +295,9 @@ Contoh cabang yang bergabung kembali dan bercabang lagi:
 | 5252 → 5253 | Tamu kedua di Ruang Dingin 7 | 5203 | Konsultan asing, hak konsuler, kunci "MEJA"; pemaksaan berujung akhir **Kunci yang Dipaksa**. |
 | 6352 → 6353 | Kode agen di Corvin Papers | 6305 | Pabrik nama Saint Corvin dan Rio Pradana; tawaran deponering berujung akhir **Impunitas yang Ditawar**. |
 | 7351 → 7352 | Pintu samping istana (7302) atau penundaan penyelidikan (7301) | 7303 atau 7304 | Cabang dari 7302 bisa menyeberang ke cabang 7352 yang juga dibuka dari 7301; bocoran dari Jenewa bisa menjatuhkan Jaksa Agung. |
-| 5352 Rumah Aman | Ancaman ≥ 90 | 5305 | Kirana bisa selamat atau tewas; memengaruhi epilog final. |
+| 5352 Rumah Aman | Ancaman ≥ 50 | 5305 | Kirana bisa selamat atau tewas; memengaruhi epilog final. |
 | 6451 Kalimat Kunci | Pilihan di 6403 | 6404 | Rekaman Dewan dan suara Penenun, pembuka Saga VII. |
-| 7451 Balkon Timur | Ancaman ≥ 95 | 7402 atau akhir | Pleno aman, protagonis terluka, atau gugur (akhir **Tumbang di Ujung**). |
+| 7451 Balkon Timur | Ancaman ≥ 66 | 7402 atau akhir | Pleno aman, protagonis terluka, atau gugur (akhir **Tumbang di Ujung**). |
 
 ## Teka-teki berlampiran
 
@@ -329,14 +329,14 @@ tanpa petunjuk.
 - **Integritas** (0–100): kejujuran dan kepatuhan prosedur.
 - **Kepemimpinan** (0–100): kemampuan menggerakkan tim dan lembaga.
 - **Ancaman** (0–100): seberapa besar lawan menganggapmu bahaya. Ancaman tinggi
-  membuka bab berbahaya (serangan rumah aman di Saga V pada ancaman ≥ 90,
-  balkon pleno di Saga VII pada ancaman ≥ 95) dan sebagian akhir tragis.
+  membuka bab berbahaya (serangan rumah aman di Saga V pada ancaman ≥ 50,
+  balkon pleno di Saga VII pada ancaman ≥ 66) dan sebagian akhir tragis.
 - **Poin**: kualitas keputusan; peringkat akhir dihitung dari poin dibanding
   poin maksimum pada jalur yang benar-benar kamu lalui.
 
 ## Peta akhir
 
-Total **73 akhir**: 44 akhir cepat, 20 akhir saga (tiga atau empat per saga
+Total **75 akhir**: 46 akhir cepat, 20 akhir saga (tiga atau empat per saga
 I–VI), dan 9 akhir final. Akhir saga dan final dipilih dari yang paling khusus ke yang
 paling umum; yang terakhir di setiap kelompok selalu tersedia.
 
@@ -349,6 +349,7 @@ paling umum; yang terakhir di setiap kelompok selalu tersedia.
 | V | Sangkar Emas, Arsip Merah, Kudeta Selembar Kertas, Kekebalan yang Dilanggar, Kunci yang Dipaksa | Mahkota di Bawah Hukum → Jaksa Agung → Mahkota yang Utuh |
 | VI | Damai yang Dibeli, Tawanan yang Ditukar, Bukti Curian, Kursi Ketujuh, Impunitas yang Ditawar | Kanopi Tersingkap → Jaksa di Panggung Dunia → Kanopi yang Rapat |
 | VII | Murid Sang Penenun, Algoritma yang Berkuasa, Kanopi yang Berpindah, Skor yang Dikubur, Kaca yang Pecah, Surat Pengunduran Diri, Istana yang Berutang, Istana yang Kosong | — |
+| Semua | Majelis Kehormatan (integritas di bawah 20 sampai Akta 22), Selembar Keputusan Presiden (sesudahnya) | — |
 
 Akhir final (urutan pemeriksaan):
 
@@ -362,7 +363,7 @@ Akhir final (urutan pemeriksaan):
    (`istana_kaca`), kewenangan ditolak, dan Konvensi dikoreksi atau ditunda.
 7. **Benih di Tangan Rakyat**: integritas ≥ 75, kewenangan ditolak, dan
    Konvensi dikoreksi, ditunda, atau ditolak.
-8. **Akar yang Tumbuh Kembali**: integritas ≥ 76.
+8. **Akar yang Tumbuh Kembali**: integritas ≥ 76 dan kepemimpinan ≥ 58.
 9. **Kanopi Menaungi Dunia**: cadangan bila terlalu banyak celah.
 
 ## Dasar hukum yang dipakai

@@ -40,17 +40,19 @@ you: Kalau tidak ada di berkas mana pun, siapa yang tahu bukti itu ada?
 endah: Saya. Sekarang kamu. Dan orang yang ditakuti oleh isinya.
 narrator: Ia meletakkan kunci kecil di telapak tanganmu. Kunci kotak deposit, dengan nomor yang diukir tangan.
 endah: Kalau saya kenapa-kenapa, buka kotak itu. Jangan sebelumnya. Dan jangan bilang siapa pun. Termasuk Dimas.
-narrator: "Termasuk Dimas." Kalimat itu menggantung lebih lama dari yang lain.
+narrator @endah: "Termasuk Dimas." Kalimat itu menggantung lebih lama dari yang lain.
 you: Dimas teman saya sejak pendidikan, Bu.
 endah: Saya tahu. Justru teman yang selalu ditanya lebih dulu.
+@place Rumah Dinas · Ruang Depan
+@time Pukul 23.00
 narrator: Pulang malam itu, di bawah pintu rumah dinasmu, amplop bercap merpati. Satu baris.
-merpati: "Jangan biarkan dia naik mobil itu."
+merpati @surat: "Jangan biarkan dia naik mobil itu."
 ? Apa yang kamu lakukan dengan peringatan Merpati?
-* [10 i+1 l+2 +peringatan_diteruskan] Sampaikan kepada Endah malam ini juga, dan usulkan pengamanan perjalanan resmi.
+* [10 i+1 l+2 t-2 +peringatan_diteruskan] Sampaikan kepada Endah malam ini juga, dan usulkan pengamanan perjalanan resmi.
 > Endah membaca foto surat itu di ponselnya. "Saya sudah menerima yang sama tadi siang. Pengamanan sudah diatur, rutenya diubah." Ia diam sebentar. "Terima kasih sudah memberi tahu. Itu lebih dari yang dulu saya lakukan."
 ! Informasi ancaman terhadap pejabat harus segera diteruskan dan ditindaklanjuti dengan langkah pengamanan resmi.
 < you: (telepon) Bu, saya mendapat surat lagi. Isinya soal mobil Ibu. Kali ini saya tidak mau menyimpannya sendirian.
-* [3] Simpan saja dulu. Merpati selalu bicara dalam teka-teki, dan Endah punya sumber yang jauh lebih baik darimu.
+* [3 l-1] Simpan saja dulu. Merpati selalu bicara dalam teka-teki, dan Endah punya sumber yang jauh lebih baik darimu.
 > Kamu meletakkan surat itu di laci, di atas surat-surat merpati sebelumnya. Kamu tidur gelisah dan bermimpi tentang mobil hitam yang tidak berhenti.
 ! Peringatan ancaman, sekalipun samar, sebaiknya diteruskan kepada pihak yang terancam dan aparat pengamanan.
 < narrator: Kamu menekan nomornya, lalu membatalkannya sebelum tersambung. Sudah hampir tengah malam. Ia pasti sudah tahu.
@@ -75,35 +77,38 @@ narrator: Endah keluar tanpa menoleh. Di ambang pintu ia berhenti sebentar, sepe
 < you: Hentikan dia dari perkara hari ini, periksa besok, dan beri dia kesempatan menjawab. Tiga-tiganya, Bu Maya. Kalau saya melewatkan satu saja, tolong ingatkan.
 < maya: Dia dulu yang meminjami saya catatan kuliah.
 < you: Saya tahu. Karena itu saya minta kamu tidak ikut memeriksanya.
-* [4 l+1] Selesaikan di dalam dengan teguran tertulis dan mutasi ke daerah terpencil. Hukumannya nyata, dan nama korps terjaga.
+* [4 l-2] Selesaikan di dalam dengan teguran tertulis dan mutasi ke daerah terpencil. Hukumannya nyata, dan nama korps terjaga.
 > Ia dimutasi ke Kejari paling ujung provinsi. Enam bulan kemudian namanya muncul lagi, kali ini di laporan pengawasan Kejati lain, dengan pemasok yang sama.
 ! Sanksi internal tanpa menuntaskan dugaan pidana hanya memindahkan masalah ke tempat lain. Mutasi bukan hukuman.
 < you: Pindahkan dia. Jauh. Biar yang di sini belajar.
 < maya: Yang di sana belajar apa, Pak?
-* [1 i-2] Tutup laporannya. Korps sedang diserang dari luar, dan satu berita buruk bisa menjatuhkan seluruh perkara tenda.
+* [1 i-2 l-4] Tutup laporannya. Korps sedang diserang dari luar, dan satu berita buruk bisa menjatuhkan seluruh perkara tenda.
 > Laporan itu masuk lemari arsip. Seminggu kemudian salinannya tiba di meja redaksi, dikirim seseorang yang tahu kamu menutupnya.
 ! Menutupi pelanggaran demi nama baik korps justru merusak kepercayaan publik dan membuka celah pemerasan.
 < you: Tutup saja. Setelah perkara tendanya diputus, kita buka lagi.
 < maya: Bapak yakin nanti masih ada yang mau membukanya?
-narrator: Dari jendela lantai enam kamu melihat mobil dinas Endah di bawah pohon trembesi. Sopirnya, Pak Marno, sedang mengelap kaca depan yang sudah bersih. Ia melambai. Kamu melambai balik.
+narrator @-: Dari jendela lantai enam kamu melihat mobil dinas Endah di bawah pohon trembesi. Sopirnya, Pak Marno, sedang mengelap kaca depan yang sudah bersih. Ia melambai. Kamu melambai balik.
+@time Menjelang malam
 ? Menjelang malam, ajudan Endah menemuimu dengan wajah cemas. Bu Kajati menolak pengawalan Polda untuk perjalanan ke bandara besok. Rute barunya ia tulis sendiri dan tidak diberikan kepada siapa pun, termasuk ajudannya.
-* [10 l+2 i+1] Minta pengamanan pejabat secara tertulis kepada Polda, beri tahu Endah, dan catat bila ia tetap menolak.
+* [10 l+2 i+1 t-2] Minta pengamanan pejabat secara tertulis kepada Polda, beri tahu Endah, dan catat bila ia tetap menolak.
 > Polda menyiapkan satu mobil pengawal untuk pukul lima pagi. Endah menandatangani surat penolakan tanpa membacanya. "Kamu akan jadi Kajati yang baik, {nama}." Kalimat itu terdengar seperti pamit.
 ! Pengamanan pejabat yang terancam dimintakan secara resmi kepada kepolisian. Bila pejabat menolak, penolakan itu dicatat agar tanggung jawab jelas.
 < you: Saya tidak meminta izin, Bu. Saya memberi tahu. Tembusannya sudah di Polda.
-< endah: (telepon) Siapa yang mengajarimu keras kepala begini?
+< endah @telepon: Siapa yang mengajarimu keras kepala begini?
 < you: Ibu.
-< endah: Yang mana?
+< endah @telepon: Yang mana?
 * [5] Hormati keputusan Endah. Ia Kajati, ia paling tahu ancaman terhadap dirinya, dan seorang wakil tidak melangkahi atasannya.
 > Ajudan mengangguk, tidak puas. Malam itu kamu menelepon Endah sekali. Suaranya tenang dengan cara yang aneh: "Tidurlah. Besok hari yang panjang untukmu."
 ! Menghormati atasan tidak berarti mengabaikan kewajiban mengamankan lembaga. Keputusan pengamanan sebaiknya tercatat dan melibatkan aparat yang berwenang.
 < you: Beliau pasti punya alasan, Pak.
-* [3 t+2] Perintahkan staf intelijen membuntuti mobil Endah besok pagi, tanpa memberi tahu siapa pun, termasuk Endah.
+* [3 t+2 l-3] Perintahkan staf intelijen membuntuti mobil Endah besok pagi, tanpa memberi tahu siapa pun, termasuk Endah.
 > Staf intelijen yang kamu tugasi menunggu di ujung jalan rumah dinas sejak pukul empat. Mobil Endah keluar lebih awal dari jadwal, lewat gerbang belakang yang tidak pernah dipakai.
 ! Pengamanan tanpa perintah resmi dan tanpa sepengetahuan pejabat yang diamankan menempatkan petugas dan lembaga dalam posisi rawan.
 < you: Ikuti dari jauh. Jangan sampai beliau tahu. Jangan sampai siapa pun tahu.
-narrator: Lewat pukul sebelas malam, satu pesan masuk dari Endah.
-endah: (pesan singkat) Tolong sampaikan kepada ibumu: nasinya enak.
+@place Rumah Dinas · Ruang Depan
+@time Pukul 23.00
+narrator @endah @pesan: Lewat pukul sebelas malam, satu pesan masuk dari Endah.
+endah @pesan: Tolong sampaikan kepada ibumu: nasinya enak.
 narrator: Kamu membacanya dua kali, lalu membalas: "Nasi yang mana, Bu?" Pesan itu terkirim. Pesan itu dibaca. Tidak ada jawaban.
 
 === 3301 | Simpang Lima, Pukul 05.47
@@ -112,33 +117,38 @@ narrator: Kamu membacanya dua kali, lalu membalas: "Nasi yang mana, Bu?" Pesan i
 @bg crisis
 @focus Kepemimpinan dalam krisis: pengamanan lembaga, saksi, dan bukti, tanpa menyimpulkan terlalu cepat.
 @note Mobil dinas Kajati meledak di Simpang Lima dalam perjalanan ke bandara. Endah Larasati dinyatakan meninggal bersama sopirnya. Sebagai Wakajati, kamu menjadi Pelaksana Tugas Kepala Kejati.
+@place Rumah Dinas · Ruang Depan
+@time Pukul 05.47
 narrator: Ledakan itu terdengar sampai ke rumah dinasmu. Kaca jendela bergetar. Dua menit kemudian, ponselmu tidak berhenti berbunyi.
+@place -
 narrator: Simpang Lima berasap. Bangkai mobil dinas hitam terbalik di depan patung pahlawan, apinya sudah padam tetapi panasnya masih terasa dari balik garis polisi. Bau besi terbakar dan sesuatu yang tidak ingin kamu namai.
 maya: Pak... Bu Kajati dan sopirnya. Tim gegana sudah di lokasi. Rutenya sudah diubah, Pak. Rute yang baru hanya diketahui segelintir orang.
-sari: (menangis) Saya mau ke sana. Saya mau lihat sendiri.
-narrator: Ponselmu bergetar lagi. Dimas, dari ibu kota. Pukul 05.51. Berita belum ada di televisi mana pun.
-dimas: Kamu baik-baik saja? Saya... saya dengar ada ledakan. Endah? Ya Tuhan. Ya Tuhan.
-narrator: Kamu tidak sempat bertanya bagaimana Dimas sudah mendengar. Telepon dari Kejaksaan Agung masuk: kamu ditetapkan sebagai Pelaksana Tugas Kepala Kejaksaan Tinggi, berlaku saat itu juga.
+sari @telepon: (menangis) Saya mau ke sana. Saya mau lihat sendiri.
+narrator @dimas @telepon: Ponselmu bergetar lagi. Dimas, dari ibu kota. Pukul 05.51. Berita belum ada di televisi mana pun.
+dimas @telepon: Kamu baik-baik saja? Saya... saya dengar ada ledakan. Endah? Ya Tuhan. Ya Tuhan.
+narrator @-: Kamu tidak sempat bertanya bagaimana Dimas sudah mendengar. Telepon dari Kejaksaan Agung masuk: kamu ditetapkan sebagai Pelaksana Tugas Kepala Kejaksaan Tinggi, berlaku saat itu juga.
 narrator: Di layar ponselmu, pertanyaan tentang nasi itu masih menjadi pesan terakhir. Kamu menggulirnya ke atas, supaya tidak kelihatan.
 narrator [?peringatan_diteruskan]: Kamu sudah memperingatkannya. Ia sudah berterima kasih. Rutenya sudah diubah. Kamu mengulang tiga kalimat itu berurutan, mencari mana yang salah.
 narrator [!peringatan_diteruskan]: Di laci meja rumahmu ada amplop itu: "Jangan biarkan dia naik mobil itu." Kamu memutuskan untuk menyimpannya dulu. Sampai sekarang masih tersimpan, rapi sekali.
 ? Apa perintah pertamamu sebagai Plt. Kajati?
-* [10 i+2 l+4 +krisis_terkendali] Koordinasi dengan Polda dan gegana, amankan ruang kerja Endah serta para saksi, dan jangan menuduh siapa pun.
+* [10 i+2 l+4 t-4 +krisis_terkendali] Koordinasi dengan Polda dan gegana, amankan ruang kerja Endah serta para saksi, dan jangan menuduh siapa pun.
 > Ruang kerja Endah disegel sebelum pukul tujuh. Ferdinand, Tiara, dan saksi lain dipindahkan ke rumah aman. Pernyataanmu di depan kamera hanya empat kalimat, dan tidak satu pun menyebut nama kelompok mana pun.
 ! Dalam krisis, pimpinan memastikan keselamatan, keberlanjutan perkara, dan pengamanan bukti. Penyidikan peristiwa ledakan adalah kewenangan kepolisian; kejaksaan berkoordinasi dan mengawal prapenuntutan.
 < you: Maya, segel ruangannya. Sari, kamu di sini bersama saya, bukan di sana. Saya butuh orang yang bisa menghitung ketika semua orang menangis.
-< sari: Saya juga menangis, Pak.
+< sari @telepon: Saya juga menangis, Pak.
 < you: Saya tahu. Kamu bisa dua-duanya.
 * [5 l+2 t+5] Umumkan bahwa serangan ini balasan atas perkara Gubernur. Publik harus tahu siapa yang diuntungkan sebelum jejaknya dingin.
 > Pernyataanmu disiarkan berulang-ulang. Gubernur mengumumkan akan menggugatmu, dan perhatian publik beralih dari bom ke pertengkaran kalian berdua.
 ! Menuduh pihak tertentu tanpa bukti dalam situasi krisis dapat mengganggu penyidikan dan membuka gugatan terhadap lembaga.
 < you: Kita semua tahu siapa yang diuntungkan!
 < maya: Pak, mikrofonnya sudah menyala.
-* [2 i-1] Tunggu instruksi Jakarta sebelum melakukan apa pun. Seorang pelaksana tugas tidak boleh salah langkah di jam pertama.
+* [2 i-1 l-4] Tunggu instruksi Jakarta sebelum melakukan apa pun. Seorang pelaksana tugas tidak boleh salah langkah di jam pertama.
 > Instruksi datang empat jam kemudian. Saat itu, seseorang sudah masuk ke ruang kerja Endah "untuk mengambil barang pribadi".
 ! Pelaksana tugas memegang kewenangan memimpin. Menunggu terlalu lama dalam krisis membuka celah hilangnya bukti.
 < maya: Pak, semua orang menunggu Bapak bicara.
 < you: Saya menunggu Jakarta.
+@place Kejati Nusa Karya · Lobi Utama
+@time Pukul 10.00
 narrator: Pukul sepuluh pagi, istri Pak Marno datang ke Kejati membawa rantang. Tidak ada yang memberitahunya bahwa hari ini tidak ada makan siang. Kamu yang menemuinya. Kamu tidak ingat apa yang kamu katakan, hanya bahwa rantang itu masih hangat.
 
 === 3302 | Surat Pengakuan
@@ -164,7 +174,7 @@ narrator: Tanjung Sela. Sungai merah. Smelter. Benang yang kamu tinggalkan tiga 
 > Catatan gudang menunjukkan batch itu "dimusnahkan" tiga bulan lalu, ditandatangani juru ledak yang dipecat seminggu kemudian. Namanya Galang Prakoso.
 ! Bukti ilmiah seperti kode batch dapat menguji atau membantah dugaan awal. Penuntut umum perlu memperhatikan bukti yang meringankan maupun memberatkan.
 < you: Setiap batang bahan peledak tambang punya akta lahir. Cari siapa yang menandatangani akta kematiannya.
-* [4 +b_bahan_peledak] Catat temuan itu sebagai pelengkap. Bahan peledak industri banyak beredar di pasar gelap, dan mahasiswa bisa saja membelinya.
+* [4 l-1 +b_bahan_peledak] Catat temuan itu sebagai pelengkap. Bahan peledak industri banyak beredar di pasar gelap, dan mahasiswa bisa saja membelinya.
 > Temuan dicatat sebagai "asal-usul bahan masih didalami". Berkas tiga mahasiswa terus disusun.
 ! Dugaan tanpa dasar bahwa barang diperoleh dari pasar gelap tidak boleh menggantikan penelusuran asal-usul bukti.
 < maya: Jadi kita tulis apa, Pak?
@@ -204,7 +214,7 @@ forensik: Data gigi sah sebagai data primer, Pak. Tapi saya tidak suka kebetulan
 > Sampel DNA dikirim ke laboratorium pusat. Hasilnya akan memakan waktu berminggu-minggu. Sari menyimpan salinan berkas identifikasi di brankasnya sendiri.
 ! Identifikasi korban dapat dikonfirmasi dengan beberapa metode. Kejanggalan dicatat resmi agar dapat ditelusuri tanpa menimbulkan spekulasi publik.
 < you: Kita berduka, Dok. Kita juga mencatat. Tolong dua-duanya jalan.
-* [4] Terima hasilnya. Data gigi sudah sah secara ilmiah, dan keluarganya tidak perlu ditambah beban dengan keraguan.
+* [4 l-1] Terima hasilnya. Data gigi sudah sah secara ilmiah, dan keluarganya tidak perlu ditambah beban dengan keraguan.
 > Kamu menandatangani berita acara penerimaan jenazah. Sari menunggu kamu berubah pikiran. Lalu ia menutup buku catatannya.
 ! Prosedur yang sah memang cukup secara hukum, tetapi kejanggalan yang nyata layak dicatat dan ditelusuri.
 < you: Kita cukupkan di sini, Dok. Beliau berhak dimakamkan.
@@ -218,15 +228,18 @@ forensik: Data gigi sah sebagai data primer, Pak. Tapi saya tidak suka kebetulan
 @jenjang plt_kajati
 @focus Bukti yang ditemukan pejabat sendiri: penyerahan kepada penyidik, autentikasi, dan rantai penguasaan.
 @note Kotak deposit Endah berisi USB buku besar Jaringan Tunas dan sepucuk surat untukmu. Bukti itu hanya bernilai bila diperoleh dan ditangani sesuai prosedur.
-narrator: Endah dimakamkan hari Kamis, dengan upacara, hujan, dan peti yang tidak boleh dibuka. Ibu datang sendiri dari Rengasgede, sembilan jam naik bus, memakai kebaya hitam yang biasanya ia pinjamkan kepada tetangga.
+@place Pemakaman Umum Bandar Karya
+@time Hari Kamis
+narrator @ibu: Endah dimakamkan hari Kamis, dengan upacara, hujan, dan peti yang tidak boleh dibuka. Ibu datang sendiri dari Rengasgede, sembilan jam naik bus, memakai kebaya hitam yang biasanya ia pinjamkan kepada tetangga.
 you: Ibu tidak perlu jauh-jauh ke sini. Ibu kan tidak kenal beliau.
 narrator: Ibu berdiri di tepi liang lebih lama daripada para pejabat. Bibirnya bergerak. Kamu mengira ia sedang berdoa.
 ibu: Waktu itu dia makan sedikit sekali.
 you: Siapa, Bu?
 ibu: Nanti. Ini bukan tempatnya.
-narrator: Ia pulang malam itu juga. Tiga hari kemudian, kamu memutar kunci kecil dengan nomor yang diukir tangan.
+@place -
+narrator @-: Ia pulang malam itu juga. Tiga hari kemudian, kamu memutar kunci kecil dengan nomor yang diukir tangan.
 narrator: Ruang kotak deposit berbau logam, dan pintunya menutup tanpa bunyi. Kotak nomor 1147 berisi tiga benda: USB berbungkus plastik, selembar kertas yang dilipat empat, dan amplop bertuliskan namamu dengan tulisan tangannya.
-endah: (surat) "Kalau kamu membaca ini, saya sudah tidak bisa bersaksi. USB ini berisi buku besar Tunas yang saya kumpulkan tiga tahun. Jangan cari siapa yang membunuh saya. Cari siapa yang diuntungkan. Dan jangan pernah percaya sesuatu sudah selesai hanya karena semua orang mengatakannya."
+endah @surat: "Kalau kamu membaca ini, saya sudah tidak bisa bersaksi. USB ini berisi buku besar Tunas yang saya kumpulkan tiga tahun. Jangan cari siapa yang membunuh saya. Cari siapa yang diuntungkan. Dan jangan pernah percaya sesuatu sudah selesai hanya karena semua orang mengatakannya."
 narrator: Kertas yang dilipat itu sebuah halaman agenda, sobekan dari agenda yang ia wariskan kepadamu di Waringin. Tujuh lingkaran tersusun seperti kursi di meja bundar. Satu lingkaran diberi tanda tanya. Di bawahnya: "Kanopi. Tujuh kursi. Penenun?"
 narrator: Kamu mencocokkan gerigi sobekannya dengan agenda di tasmu. Pas, di bagian paling belakang. Halaman pertama tetap tidak ada, dan di kotak ini pun tidak ada.
 ? Bagaimana USB itu diperlakukan?
@@ -238,7 +251,7 @@ narrator: Kamu mencocokkan gerigi sobekannya dengan agenda di tasmu. Pas, di bag
 > Isinya luar biasa. Tetapi tanpa berita acara pembukaan kotak, buku besar itu akan dipersoalkan di setiap sidang yang memakainya.
 ! Bukti yang kuat secara isi bisa lemah secara prosedur. Rantai penguasaan sejak ditemukan menentukan nilai pembuktian.
 < you: Malam ini juga harus ada salinannya. Kalau yang ini hilang, tidak ada lagi.
-* [1 i-3 +usb_disembunyikan] Simpan USB itu sendiri di tempat yang hanya kamu tahu. Endah mempercayakannya kepadamu, bukan kepada kantor.
+* [1 i-3 l-2 +usb_disembunyikan] Simpan USB itu sendiri di tempat yang hanya kamu tahu. Endah mempercayakannya kepadamu, bukan kepada kantor.
 > USB itu tersimpan di saku dalam jasmu, di samping kunci rumah. Setiap kali kamu ingin memakainya, kamu harus menjelaskan dari mana asalnya, dan kamu tidak bisa.
 ! Menyimpan bukti secara pribadi di luar prosedur menghilangkan nilai pembuktian dan dapat dianggap menghalangi penyidikan.
 < narrator: USB itu lebih ringan daripada kunci rumahmu. Petugas bank menanyakan apakah ada yang perlu dicatat. Kamu menggeleng.
@@ -253,11 +266,11 @@ narrator: Kamu mencocokkan gerigi sobekannya dengan agenda di tasmu. Pas, di bag
 @note Berkas tiga mahasiswa dikirim penyidik dengan tekanan dari banyak pihak agar segera dinyatakan lengkap. Bukti utama: pengakuan dan tas bahan peledak di kamar kos Fikri.
 @puzzle Kapan tas itu masuk ke kamar Fikri?
 narrator: Berkas tiga mahasiswa itu tebalnya sejengkal dan selesai dalam tiga minggu. Berkas dua karung cabai Bu Mirah saja butuh waktu lebih lama. Pengakuan Fikri ditandatangani pukul 03.40 pagi, setelah pemeriksaan sembilan belas jam.
-fikri: (dalam rekaman pemeriksaan) Saya demo soal tenda, Pak. Kenapa saya yang meledakkan orang yang menuntut koruptor tenda?
-narrator: Penasihat hukum Fikri menyerahkan salinan rekaman CCTV warung di seberang kos. Penggeledahan dimulai pukul 10.05. Pukul 10.22, seorang lelaki berjaket hitam, bukan anggota tim yang tercantum di surat perintah, masuk membawa tas olahraga biru. Tas yang sama dengan foto barang bukti.
-narrator: Telepon dari ibu kota: "Publik butuh kepastian, Pak Plt. Kami harap berkas ini segera P-21."
+fikri @rekaman: (dalam pemeriksaan) Saya demo soal tenda, Pak. Kenapa saya yang meledakkan orang yang menuntut koruptor tenda?
+narrator @-: Penasihat hukum Fikri menyerahkan salinan rekaman CCTV warung di seberang kos. Penggeledahan dimulai pukul 10.05. Pukul 10.22, seorang lelaki berjaket hitam, bukan anggota tim yang tercantum di surat perintah, masuk membawa tas olahraga biru. Tas yang sama dengan foto barang bukti.
+suara @telepon: (dari ibu kota) Publik butuh kepastian, Pak Plt. Kami harap berkas ini segera P-21.
 you: Bapak sudah membaca berkasnya?
-narrator: Orang di ujung telepon terdiam, lalu tertawa pendek. "Pak Plt., saya membaca survei."
+suara @telepon: (diam sebentar, lalu tertawa pendek) Pak Plt., saya membaca survei.
 ? Bagaimana sikapmu terhadap berkas tiga mahasiswa?
 * [10 i+4 l+2 ?b_bahan_peledak +b_tas_ditanam +pemuda_bebas] Kembalikan dengan petunjuk rinci: rekaman CCTV, lelaki berjaket hitam, batch bahan peledak, dan pemeriksaan sembilan belas jam.
 > Penyidik membaca petunjukmu dengan wajah tegang. Dua minggu kemudian, ketiga mahasiswa dilepaskan karena masa penahanan tidak dapat diperpanjang tanpa bukti baru. Fikri keluar dari rutan dan langsung menuju makam Endah.
@@ -271,7 +284,7 @@ narrator: Orang di ujung telepon terdiam, lalu tertawa pendek. "Pak Plt., saya m
 * [0 i-15 END:kambing_hitam] Nyatakan lengkap. Ada tiga pengakuan, tekanan terlalu besar, dan pengadilan bisa menilai sendiri keabsahannya.
 > Tiga mahasiswa dilimpahkan ke pengadilan. Pembunuh Endah tidak pernah dicari. Di suatu tempat, seseorang yang memakai dua jam tangan melihat keduanya, lalu tidur nyenyak.
 ! Penuntut umum adalah penyaring terakhir sebelum pengadilan. Melimpahkan perkara yang ia sendiri ragukan karena tekanan adalah pelanggaran berat terhadap keadilan.
-< fikri: (dalam rekaman) Pak, saya boleh tidur dulu?
+< fikri @rekaman: Pak, saya boleh tidur dulu?
 < narrator: Kamu mematikan rekaman itu sebelum mendengar jawabannya, dan menandatangani surat di bawah lampu yang sama.
 
 === 3305 | Dua Jam Tangan
@@ -293,7 +306,7 @@ narrator: Ia mendorong kertas lusuh ke arahmu. Dua nama, dua jadwal. "E. Larasat
 you: Apa yang Anda tunggu untuk menjadwalkan saya?
 galang: Saya tidak menunggu apa-apa, Pak. Saya ini jam. Orang lain yang memutar.
 ? Bagaimana kamu memastikan Galang tetap hidup dan keterangannya sah?
-* [10 i+2 l+2 t+10 +b_target_kedua +galang_ditangkap +galang_bersaksi] Tempatkan di sel isolasi yang diamankan khusus, ajukan ke LPSK, dan rekam setiap pemeriksaannya.
+* [10 i+2 l+2 t-2 +b_target_kedua +galang_ditangkap +galang_bersaksi] Tempatkan di sel isolasi yang diamankan khusus, ajukan ke LPSK, dan rekam setiap pemeriksaannya.
 > Galang bersaksi selama tiga hari. Setiap kalimat direkam, setiap rekaman diberi hash. Ia menyebut siapa yang membayar, siapa yang memberi rute, dan satu frasa yang membuatmu dingin: "Perintahnya dari orang Jalan Merdeka."
 ! Saksi pelaku yang terancam berhak atas perlindungan. Pemeriksaan yang direkam dan didampingi penasihat hukum membuat keterangannya sulit dicabut atau dibantah.
 < you: Anda akan tidur di sel yang pintunya diawasi dua lembaga yang saling tidak percaya. Itu tempat teraman yang bisa saya pikirkan.
@@ -320,7 +333,9 @@ galang: Minggu lalu waktu diserang, jam kiri saya pecah. Yang kanan masih jalan.
 * [3] Pukul 05.35. Dua belas menit sebelum ledakan, tepat ketika mobil itu keluar dari gerbang.
 > Galang menggeleng. "Dua belas menit tidak cukup untuk memindahkan barang saya, Pak. Saya butuh satu jam. Saya selalu dapat satu jam." Hitungan yang benar: 03.35.
 ! Waktu ibu kota lebih lambat, jadi satu jam dikurangkan, bukan ditambahkan: 17.35 + 11 jam = 04.35 waktu Bandar Karya = 03.35 waktu ibu kota.
-narrator: Tujuh puluh dua menit. Kamu menuliskannya di telapak tangan, kebiasaan lama sejak kuliah, lalu mencucinya di wastafel. Angkanya hilang. Hitungannya tidak.
+@place Kejati Nusa Karya · Ruang Kepala Kejaksaan Tinggi
+@time Malam itu
+narrator @-: Tujuh puluh dua menit. Kamu menuliskannya di telapak tangan, kebiasaan lama sejak kuliah, lalu mencucinya di wastafel. Angkanya hilang. Hitungannya tidak.
 ? Satu pertanyaan terus mengganggumu: siapa yang memberi tahu Galang rute baru mobil Endah?
 * [10 i+1 ?galang_bersaksi +rute_bocor_jakarta] Telusuri nomor sekali pakai yang mengiriminya rute. Catat hasilnya, dan jangan menuduh siapa pun dulu.
 > Nomor itu aktif hanya lima menit, di sekitar kompleks Kejaksaan Agung. Kamu memandang nama-nama orang di ibu kota yang tahu rute itu. Daftarnya pendek. Kamu menutup berkas dan tidak tidur malam itu.
@@ -366,7 +381,7 @@ narrator: Uang Tunas ternyata mengalir ke tangan yang sama dengan tangan yang me
 maya: Jadi dia pencurinya atau pelapornya, Pak?
 you: Bagaimana kalau dua-duanya?
 ? Bagaimana kamu mengarahkan penanganan perkara sebesar ini?
-* [10 i+2 l+3 +b_peta_tunas +tunas_terkoordinasi] Minta supervisi JAM Pidsus, tetapkan tersangka bertahap dari bukti terkuat, dan sisihkan "JM" ke penyelidikan terbatas.
+* [10 i+2 l+3 t-1 +b_peta_tunas +tunas_terkoordinasi] Minta supervisi JAM Pidsus, tetapkan tersangka bertahap dari bukti terkuat, dan sisihkan "JM" ke penyelidikan terbatas.
 > Supervisi dari Gedung Bundar datang dalam bentuk satu tim kecil. Ketuanya kamu kenal: Dimas Anggara, kini Kepala Subdirektorat pada Direktorat Penyidikan. Ia memelukmu terlalu lama di lobi.
 ! Perkara lintas wilayah dapat disupervisi Kejaksaan Agung. Penetapan tersangka bertahap berdasarkan kekuatan bukti mencegah perkara runtuh di praperadilan.
 < you: Bukti yang paling kuat jalan lebih dulu. Yang paling menakutkan jalan paling belakang, dan jangan ditulis di dinding ini.
@@ -374,7 +389,7 @@ you: Bagaimana kalau dua-duanya?
 > Penetapan massal itu menjadi berita besar. Seratus dua puluh praperadilan diajukan bersamaan, dan sebagian dikabulkan karena bukti per orang belum lengkap.
 ! Penetapan tersangka harus didasarkan pada bukti yang cukup untuk setiap orang. Penetapan massal tanpa bukti individual mudah digugurkan.
 < ratna: Dua ratus empat belas tersangka, Pak Plt.? Di dinding ini saja saya belum hafal semuanya.
-* [2 i-1] Fokus pada Gubernur saja. Jaringan ini terlalu besar untuk satu Kejati, dan satu kemenangan lebih baik daripada seratus berkas.
+* [2 i-1 l-3] Fokus pada Gubernur saja. Jaringan ini terlalu besar untuk satu Kejati, dan satu kemenangan lebih baik daripada seratus berkas.
 > Gubernur menjadi target tunggal. Dua ratus empat belas entitas mengganti nama dalam tiga bulan.
 ! Perkara pencucian uang berjejaring perlu ditangani sebagai jaringan. Memotong satu cabang membiarkan akarnya tumbuh kembali.
 < maya: Dua simpul lainnya saya cabut dari dinding, Pak?
@@ -389,22 +404,22 @@ dimas: Masih bocor. Dokternya bilang tunggu. Saya sudah jago menunggu.
 @bg night
 @focus Penangkapan buronan di properti pejabat: surat perintah, koordinasi, dan keselamatan.
 @note Wibisono, yang kabur saat berstatus tahanan kota, terlacak bersembunyi di vila keluarga Gubernur. Vila dijaga petugas keamanan swasta bersenjata.
-@route T>=72 -> 3452
+@route T>=38 -> 3452
 narrator: Kabut menelan pohon pinus satu per satu. Vila keluarga Atmaja berdiri di ujung jalan berbatu, lampu terasnya menyala, empat penjaga berjaket gelap berjalan bolak-balik.
 maya: Pelacakan ponsel istri Wibisono menunjuk ke sini. Penjaganya dari Garda Sakti. Bersenjata, berizin, tapi tetap bersenjata.
-dimas: (telepon) Saya dengar kalian mau ke Bukit Pinus. Hati-hati. Saya tidak mau kehilangan dua orang dalam setahun.
-narrator: Kamu tidak memberi tahu Dimas soal Bukit Pinus. Kamu hanya memberi tahu tim inti dan Polda.
+dimas @telepon: Saya dengar kalian mau ke Bukit Pinus. Hati-hati. Saya tidak mau kehilangan dua orang dalam setahun.
+narrator @-: Kamu tidak memberi tahu Dimas soal Bukit Pinus. Kamu hanya memberi tahu tim inti dan Polda.
 you: Dari mana kamu dengar?
-dimas: (telepon) Apa? Suaramu putus-putus. Pokoknya hati-hati.
+dimas @telepon: Apa? Suaramu putus-putus. Pokoknya hati-hati.
 narrator [?rute_bocor_jakarta]: Kamu teringat daftar pendek di berkas Galang, yang kamu tutup malam itu dan belum kamu buka lagi.
 ? Bagaimana penangkapan dilakukan?
-* [10 i+2 l+2 +wibisono_tertangkap] Serahkan kepada tim gabungan kepolisian dengan surat perintah. Kamu menunggu di pos komando.
+* [10 i+2 l+2 t-4 +wibisono_tertangkap L>=52] Serahkan kepada tim gabungan kepolisian dengan surat perintah. Kamu menunggu di pos komando.
 > Negosiasi berjalan empat puluh menit. Penjaga Garda Sakti meletakkan senjata satu per satu. Wibisono ditemukan di ruang bawah tanah, memeluk koper berisi hard disk, memakai piyama sutra.
 ! Penangkapan dilaksanakan penyidik dengan surat perintah dan perencanaan keamanan. Jaksa tidak memimpin operasi bersenjata.
 < you: Saya di sini saja. Kalau saya masuk, separuh perhatian mereka habis untuk menjaga saya.
 < maya: Bapak yakin tidak penasaran?
 < you: Saya penasaran sampai sakit perut. Teruskan.
-* [4 t+5 +wibisono_tertangkap] Masuk bersama tim pada gelombang pertama. Tujuh tahun kamu mengejarnya, dan kamu ingin melihat wajahnya sendiri.
+* [4 t+5 l-3 +wibisono_tertangkap] Masuk bersama tim pada gelombang pertama. Tujuh tahun kamu mengejarnya, dan kamu ingin melihat wajahnya sendiri.
 > Penangkapan berhasil, tetapi seorang penjaga sempat mengokang senjata ke arahmu sebelum dilumpuhkan. Laporan operasi mencatat kehadiranmu sebagai "risiko tidak perlu".
 ! Kehadiran pejabat kejaksaan di garis depan operasi bersenjata membahayakan diri dan operasi.
 < you: Saya ikut gelombang pertama.
@@ -448,7 +463,7 @@ wibisono: Jalan Merdeka itu bukan orang. Itu alamat. Orang-orang di lingkaran is
 wibisono: Dan, Pak. Merpati. Anda kira Merpati membantu Anda? Setiap perkara yang Anda menangkan menyingkirkan saingan satu kelompok. Darto tidak. Bagas tidak. Mereka kecil. Tapi Seno, Darsa, Bupati, Gubernur... semuanya menghalangi jalan seseorang.
 you: Kalau Merpati memakai saya, kenapa ia memperingatkan saya soal mobil itu?
 wibisono: Nah. Itu juga yang tidak bisa saya jahit. Orang yang memakai Anda ingin Anda menang. Orang yang memperingatkan Anda ingin Anda hidup. Biasanya itu dua orang yang berbeda.
-narrator: Kamu ingat Merpati di Sukamaju: "Periksa siapa yang memegang stempel." Di Tanjung Sela: "Jangan percaya yang paling ramah." Di malam sebelum Simpang Lima: "Jangan biarkan dia naik mobil itu." Merpati selalu benar. Merpati selalu tahu lebih dulu.
+narrator @-: Kamu ingat Merpati di Sukamaju: "Periksa siapa yang memegang stempel." Di Tanjung Sela: "Jangan percaya yang paling ramah." Di malam sebelum Simpang Lima: "Jangan biarkan dia naik mobil itu." Merpati selalu benar. Merpati selalu tahu lebih dulu.
 wibisono: Saya punya rekaman. Gubernur memerintahkan yayasan istrinya dipakai sebagai keran dana bencana. Rekaman itu bagian dari harga perlindungan saya.
 ? Bagaimana kamu menanggapi Wibisono?
 * [10 i+2 l+1 +b_jalan_merdeka +b_rekaman_gubernur +wibisono_jc] Catat dalam pemeriksaan resmi bersama penasihat hukumnya, uji keaslian rekamannya, dan jelaskan bahwa keringanan diputus hakim.
@@ -461,7 +476,7 @@ wibisono: Saya punya rekaman. Gubernur memerintahkan yayasan istrinya dipakai se
 ! Informasi tentang pelaku di tingkat lebih tinggi sebaiknya dicatat resmi meskipun belum dapat dibuktikan, agar dapat ditelusuri kemudian.
 < you: Kita bicara soal Gubernur saja.
 < wibisono: Lagi-lagi begitu. Anda selalu berhenti satu pintu sebelum ruangannya.
-* [1 i-2] Tolak kerja samanya. Wibisono pembohong profesional, dan hakim akan bertanya mengapa jaksa mempercayainya.
+* [1 i-2 l-1] Tolak kerja samanya. Wibisono pembohong profesional, dan hakim akan bertanya mengapa jaksa mempercayainya.
 > Wibisono dituntut berat. Ia tersenyum di sidang terakhirnya. "Anda baru saja melindungi pemesan saya, Pak."
 ! Menolak kerja sama boleh, tetapi kehilangan keterangan perancang jaringan berarti kehilangan jalan menuju pemesan.
 < you: Saya tidak membeli apa-apa dari Anda, Pak Wibisono.
@@ -494,7 +509,7 @@ you: Saya tahu. Saya hanya ingin publik di belakang kita juga tahu.
 > Hakim menimbang lama, lalu menolak permohonan Gubernur. Pertimbangannya menyebut berita acara pembukaan kotak deposit sebagai "contoh kehati-hatian penyidikan".
 ! Bukti yang diperoleh dengan prosedur yang terdokumentasi sulit digugurkan di praperadilan.
 < narrator: Nama Endah dibacakan dari berita acara, di antara nomor kotak dan jam pembukaan. Ruangan yang sejak pagi ribut mendadak bisa mendengar pendingin udara.
-* [3 +gubernur_lolos_praperadilan] Keterangan Galang dan Wibisono. Undang-undang meminta dua alat bukti, dan dua saksi yang saling menguatkan sudah cukup.
+* [3 l-1 +gubernur_lolos_praperadilan] Keterangan Galang dan Wibisono. Undang-undang meminta dua alat bukti, dan dua saksi yang saling menguatkan sudah cukup.
 > Hadi membongkar kredibilitas keduanya: seorang pembunuh bayaran dan seorang buronan. Hakim mengabulkan sebagian permohonan. Penetapan tersangka harus diulang dengan bukti baru.
 ! Keterangan saksi pelaku perlu dikuatkan bukti lain. Bergantung hanya pada keterangan orang yang kredibilitasnya mudah diserang berisiko di praperadilan.
 < hadi: Saksi yang mana, Pak? Yang membunuh atau yang buron?
@@ -513,15 +528,17 @@ hadi: Pernah, sekali. Waktu masih sangat muda. Bukan praperadilan, tapi ia menan
 narrator: Aula utama Kejati dihias janur dan foto besar Endah Larasati di samping panggung. Kamu dilantik di bawah tatapan foto itu.
 ibu: Bintangnya miring sedikit. Sini.
 narrator: Di depan dua ratus undangan, Ibu membetulkan tanda pangkatmu dengan peniti dari kerah bajunya sendiri. Lalu ia menengok ke foto itu dan mengangguk kecil, seperti kepada tetangga.
-narrator [?gubernur_tersangka_sah]: Gubernur Surya Atmaja duduk di kursi terdakwa Pengadilan Tipikor sejak bulan lalu. Ny. Melinda menjadi saksi yang paling banyak menangis.
-narrator [?gubernur_lolos_praperadilan]: Penetapan tersangka Gubernur Surya Atmaja harus diulang dari awal. Sepuluh minggu, sebelas alat bukti baru, dan sekarang ia akhirnya duduk di kursi terdakwa. Hadi mengirim bunga untuk pelantikanmu, ukurannya sopan.
+narrator @- [?gubernur_tersangka_sah]: Gubernur Surya Atmaja duduk di kursi terdakwa Pengadilan Tipikor sejak bulan lalu. Ny. Melinda menjadi saksi yang paling banyak menangis.
+narrator @- [?gubernur_lolos_praperadilan]: Penetapan tersangka Gubernur Surya Atmaja harus diulang dari awal. Sepuluh minggu, sebelas alat bukti baru, dan sekarang ia akhirnya duduk di kursi terdakwa. Hadi mengirim bunga untuk pelantikanmu, ukurannya sopan.
 narrator [?pemuda_bebas]: Fikri lulus sarjana teknik bulan ini. Skripsinya tentang sistem peringatan dini longsor untuk Lembah Hijau. Halaman persembahannya: "Untuk Bu Endah, yang tidak sempat saya kenal."
+@place Kejati Nusa Karya · Ruang Kepala Kejaksaan Tinggi
 sari: Hasil DNA pembanding sudah datang, Pak. Cocok, katanya. Tapi sampel pembandingnya dari sikat gigi di rumah dinas Bu Endah, yang dikirim "asisten rumah tangga" yang sudah berhenti bekerja.
 narrator [?dvi_dicatat]: Sari meletakkan berkas itu di mejamu dan menutupnya pelan, seperti menutup peti.
 maya: Tim penuntut perkara Gubernur menyerahkan rencana tuntutan, Pak. Lima belas tahun penjara, uang pengganti sesuai aliran yang terbukti, dan perampasan vila Bukit Pinus. Mereka butuh persetujuan Kajati minggu ini.
-narrator: Sore harinya, telepon dari nomor Jakarta yang tidak kamu kenal. Suara laki-laki, sopan sekali: "Pak Kajati baru. Selamat. Kami hanya berharap tuntutannya manusiawi. Beliau sudah tua, dan banyak jasanya."
+narrator: Sore harinya masuk telepon dari nomor Jakarta yang tidak kamu kenal.
+suara @telepon: (sopan sekali) Pak Kajati baru. Selamat. Kami hanya berharap tuntutannya manusiawi. Beliau sudah tua, dan banyak jasanya.
 you: "Kami" itu siapa, Pak?
-narrator: "Oh, hanya kawan-kawan beliau," kata suara itu, dan menutup telepon dengan sangat lembut.
+suara @telepon: Oh, hanya kawan-kawan beliau. (menutup telepon dengan sangat lembut)
 ? Bagaimana kamu memeriksa rencana tuntutan perkara Gubernur?
 * [10 i+2 l+2 +rentut_objektif] Uji terhadap fakta persidangan dan kerugian negaranya, tulis alasan setiap koreksi, dan laporkan telepon tadi sebagai intervensi.
 > Kamu mengoreksi satu hal: uang pengganti ditambah dengan aliran Jaringan Tunas yang sudah dibuktikan di persidangan. Catatanmu tiga halaman. Tim penuntut membacanya dan berhenti bertanya-tanya apakah Kajati baru akan "bermain".
@@ -533,13 +550,15 @@ narrator: "Oh, hanya kawan-kawan beliau," kata suara itu, dan menutup telepon de
 < you: Kalian yang paling tahu. Saya setujui.
 < maya: Tidak ada catatan, Pak?
 < you: Tidak ada.
-* [1 i-6 +rentut_ditawar] Turunkan tuntutan menjadi sepuluh tahun. "Manusiawi", kata penelepon itu, dan kamu baru seminggu di kursi ini.
+* [1 i-6 l-3 +rentut_ditawar] Turunkan tuntutan menjadi sepuluh tahun. "Manusiawi", kata penelepon itu, dan kamu baru seminggu di kursi ini.
 > Tim penuntut membacakan tuntutan sepuluh tahun dengan suara datar. Di bangku pengunjung, Fikri berdiri dan keluar ruangan tanpa menoleh.
 ! Menurunkan tuntutan karena permintaan pihak luar, tanpa dasar fakta persidangan, adalah penyalahgunaan kewenangan pimpinan dalam sistem rencana tuntutan.
 < maya: Sepuluh, Pak? Hitungannya dari mana?
 < you: Beliau sudah tua.
 < maya: Pak Marno juga sudah tua.
-narrator: Aula sudah kosong ketika kamu kembali mengambil topi. Ibu masih di sana, duduk di baris paling depan, menghadap foto Endah.
+@place Kejati Nusa Karya · Aula Utama
+@time Malam itu
+narrator @ibu: Aula sudah kosong ketika kamu kembali mengambil topi. Ibu masih di sana, duduk di baris paling depan, menghadap foto Endah.
 you: Ibu kenal beliau, ya?
 ibu: (berdiri, merapikan kebaya) Kalau kamu sudah siap membaca isi laci Ibu, nanti Ibu cerita.
 you: Tahun ini belum, Bu.
@@ -560,9 +579,9 @@ epi danakilat: (di lorong, menjabat tanganmu dengan dua tangan) Terima kasih, Pa
 @place Kejati Nusa Karya · Ruang Kerja
 @time Minggu malam
 epi narrator: Telepon berdering pukul delapan tepat. Mesin jahit di ujung sana berhenti. Kali ini Ibu tidak bertanya apakah kamu sudah makan.
-epi ibu: Ada surat dari kantormu. Untuk Bapak.
+epi ibu @telepon: Ada surat dari kantormu. Untuk Bapak.
 epi you: Bapak siapa, Bu?
-epi ibu: Bapakmu. Karsono. Disuruh datang hari Rabu, jam sembilan, sebagai tersangka. (bunyi kertas dilipat, hati-hati) Yang tanda tangan kamu, {nama}. Ibu harus jawab apa? Orangnya sudah tidak bisa naik bus.
+epi ibu @telepon: Bapakmu. Karsono. Disuruh datang hari Rabu, jam sembilan, sebagai tersangka. (bunyi kertas dilipat, hati-hati) Yang tanda tangan kamu, {nama}. Ibu harus jawab apa? Orangnya sudah tidak bisa naik bus.
 @place Pengadilan Negeri Bandar Karya · Ruang Sidang
 @time Dua bulan kemudian
 epi narrator: Empat puluh permohonan praperadilan dikabulkan dalam satu pagi. Hakim membaca nama mereka satu per satu, dan kamu diwajibkan duduk sampai selesai. Nomor 3.118 dinyatakan gugur karena pemohonnya meninggal enam belas tahun sebelum mengajukan kredit.
@@ -593,7 +612,7 @@ epi narrator: Kamu tahu. Kamu memberi garis bawah di halaman dua belas, malam se
 @time Lima tahun kemudian
 @wear you-2-sipil
 epi narrator: Rekaman warung itu akhirnya beredar. Delapan belas detik. Lelaki berjaket hitam masuk ke kos dengan tas, keluar tanpa tas. Pukul 10.22. Nadia Suryana memasang jam itu sebagai judul.
-epi nadia: Kutipannya satu kalimat saja. Kapan pertama kali kamu melihat rekaman ini?
+epi nadia @telepon: Kutipannya satu kalimat saja. Kapan pertama kali kamu melihat rekaman ini?
 epi you: Lima tahun lalu.
 epi narrator: Di ujung sambungan, bunyi ketikannya berhenti. Kamu menunggu pertanyaan berikutnya. Ia tidak bertanya lagi, dan esok paginya kalimatmu dimuat apa adanya.
 @place Kamar Kos · alamat tidak diketahui
@@ -610,15 +629,15 @@ epi wibisono: Siapa yang tertembak? (melihat, lalu lama tidak bersuara) Saya seb
 @place TPU Rengasgede
 @time Tiga hari kemudian
 epi dimas: Saya mengangkat peti Bu Endah belum setahun yang lalu. Sekarang kamu. (memegang sapu tangan yang sudah tidak berguna) Alya bertanya apa Om juga naik tangga yang tinggi. Saya jawab iya. Saya bilang Om lari.
-epi narrator: Ibu memeriksa seragam itu untuk terakhir kalinya sebelum petinya ditutup. Ada satu lubang kecil di dada kiri. Ia mengeluarkan jarum dari kerah bajunya, dan semua orang menunggu, dan tidak ada satu pun pejabat yang berani melihat jam.
+epi narrator @ibu: Ibu memeriksa seragam itu untuk terakhir kalinya sebelum petinya ditutup. Ada satu lubang kecil di dada kiri. Ia mengeluarkan jarum dari kerah bajunya, dan semua orang menunggu, dan tidak ada satu pun pejabat yang berani melihat jam.
 epi ibu: Dari luar tidak kelihatan. (menggigit putus benangnya) Tapi dia pasti tahu.
-epi merpati: "Aku mengirim surat ke alamat yang sudah kosong. Kamu berlari ke arah yang benar. Tidak ada yang mengajarimu bahwa itu juga bisa ditunggu."
+epi merpati @surat: "Aku mengirim surat ke alamat yang sudah kosong. Kamu berlari ke arah yang benar. Tidak ada yang mengajarimu bahwa itu juga bisa ditunggu."
 
 @@ENDING kurir_hilang | Kurir yang Hilang | early
 Kamu menarik tim dan membiarkan saksi berusia sembilan belas tahun pulang sendirian di bawah pengawasan pembuntut.
 @place Pasar Subuh Bandar Karya
 @time Tiga hari kemudian · 04.30
-epi narrator: Ponselnya ditemukan tukang ikan di saluran air, terbungkus plastik es. Layarnya masih menyala. Ada sebelas panggilan tak terjawab dari "Mama", dan satu pesan yang belum terkirim kepada nomor Irawati: "Bu, saya diikuti. Saya belok ke mana?"
+epi narrator @-: Ponselnya ditemukan tukang ikan di saluran air, terbungkus plastik es. Layarnya masih menyala. Ada sebelas panggilan tak terjawab dari "Mama", dan satu pesan yang belum terkirim kepada nomor Irawati: "Bu, saya diikuti. Saya belok ke mana?"
 epi irawati: Saya baca ulang radio malam itu, Pak. Saya mengetiknya sendiri buat laporan. "Tarik semua. Penyamaran harus dijaga." (melipat kertas itu menjadi persegi kecil) Penyamaran siapa? Anak itu tidak menyamar. Dia pakai nama aslinya.
 epi you: Kita masih mencari.
 epi irawati: Ibunya juga. Beliau di depan kantor saya sejak Senin. Bawa rantang. Bapak mau turun, atau saya lagi?
@@ -626,21 +645,21 @@ epi irawati: Ibunya juga. Beliau di depan kantor saya sejak Senin. Bawa rantang.
 @time Siang itu
 epi narrator: Ibu Dodi tidak menuduh siapa pun. Ia hanya ingin tahu anaknya pakai jaket atau tidak malam itu, karena di pasar dingin. Kamu membuka mulut, dan baru sadar bahwa kamu melihat anak itu di layar selama dua puluh menit dan tidak tahu jawabannya.
 epi narrator: BNN menarik diri dari kerja sama. Sipir berjaket hitam itu kembali bertugas hari Senin, dengan surat cuti yang sah. Paket berikutnya ditempel di tempat yang sama, dengan kurir yang lebih muda.
-epi merpati: "Kamu menyelamatkan operasinya. Selamat. Operasi berikutnya butuh tunas yang baru."
+epi merpati @surat: "Kamu menyelamatkan operasinya. Selamat. Operasi berikutnya butuh tunas yang baru."
 
 @@ENDING kripto_raib | Dompet yang Raib | early
 Kamu memindahkan aset kripto sitaan ke dompet yang dipegang satu orang. Empat ratus ribu dolar hilang bersama orang itu.
 @place Kejati Nusa Karya · Ruang Bidang Tindak Pidana Khusus
 @time Tiga minggu kemudian
 epi narrator: Penyidik itu tidak masuk hari Senin. Hari Selasa kursinya masih kosong, dengan jaket tergantung di sandarannya. Hari Rabu Maya memeriksa saku jaket itu dan menemukan label harga yang belum dilepas.
-epi vania: Keluar pukul 03.11, sekali transaksi, empat ratus ribu. (membagikan layarnya) Alamat tujuannya sudah dipecah jadi sembilan puluh. Saya bisa menunjukkan ke mana perginya, Pak. Saya cuma tidak bisa memintanya kembali.
+epi vania @layar: Keluar pukul 03.11, sekali transaksi, empat ratus ribu. (membagikan layarnya) Alamat tujuannya sudah dipecah jadi sembilan puluh. Saya bisa menunjukkan ke mana perginya, Pak. Saya cuma tidak bisa memintanya kembali.
 epi you: Kalau saya bilang ini kelalaian satu orang?
-epi vania: Surel saya pukul dua pagi itu menyebut dompet bersama, tiga pemegang kunci, seratus delapan puluh kata. Balasan Bapak dua kata. (membacakannya) "Orang saya."
+epi vania @layar: Surel saya pukul dua pagi itu menyebut dompet bersama, tiga pemegang kunci, seratus delapan puluh kata. Balasan Bapak dua kata. (membacakannya) "Orang saya."
 @place Pengadilan Negeri Bandar Karya · Ruang Sidang
 @time Satu bulan kemudian
 epi hadi: Klien saya dituduh menguasai aset yang asal-usulnya gelap, Yang Mulia. (menoleh sopan ke mejamu) Pemohon bertanya, dengan segala hormat: aset itu sekarang di mana?
 epi narrator: Praperadilan Kalapas Benny Tarigan dikabulkan dalam dua puluh menit. Ia keluar lewat pintu depan dan menyalami petugas pengadilan satu per satu.
-epi ratih: (telepon) Pak, saya baca beritanya. Akunnya atas nama saya, ya? Yang hilang itu? (menghela napas panjang) Berarti sekarang saya juga pencurinya, atau korbannya? Formulirnya beda soalnya.
+epi ratih @telepon: Pak, saya baca beritanya. Akunnya atas nama saya, ya? Yang hilang itu? (menghela napas panjang) Berarti sekarang saya juga pencurinya, atau korbannya? Formulirnya beda soalnya.
 
 @@ENDING s3_batang_kokoh | Batang yang Kokoh | saga:s3 | I>=76 ?b_usb_endah ?b_jalan_merdeka !baskara_deal #3:pemuda_bebas,galang_bersaksi,gubernur_tersangka_sah,korban_dipulihkan,usb_sah,tuntutan_berat_sah,b_server_kilat
 Kamu menegakkan batang di tengah badai: bank yang dirampok mesin, bencana yang dijual, bom yang menyasar mentormu. Dan kamu menemukan alamat yang tidak tercantum di peta mana pun: Jalan Merdeka.
@@ -656,7 +675,7 @@ epi narrator: Kamu tidak menjawab. Di laci ada surat Endah yang menjelaskannya, 
 epi fikri [?pemuda_bebas]: Sensornya di atas sana, Pak, di bawah pohon itu. Kalau tanahnya bergeser dua milimeter, sirenenya bunyi. (menepuk kotak logam bercat kuning) Warga yang memberi nama. "Endah sudah bangun," kata mereka, terus semua orang turun.
 epi narrator [?pemuda_bebas]: Sirenenya diuji pukul sepuluh. Empat ratus orang turun dari lereng sambil mengobrol dan membawa ayam. Kamu berdiri di antara mereka sampai suaranya berhenti.
 epi narrator [!pemuda_bebas]: Di lereng yang dulu longsor, warga menanam pinus. Barisannya tidak lurus. Tiara mencatat tanggal tanamnya satu per satu di buku tulis yang sama.
-epi merpati: "Kamu tahu terlalu banyak untuk tidur nyenyak, dan memilih tetap tinggal. Aku menunggumu di dahan cukup lama. Kursinya sekarang kuberikan kepada orang yang lebih mudah ditebak."
+epi merpati @surat: "Kamu tahu terlalu banyak untuk tidur nyenyak, dan memilih tetap tinggal. Aku menunggumu di dahan cukup lama. Kursinya sekarang kuberikan kepada orang yang lebih mudah ditebak."
 
 @@ENDING s3_dinding_runtuh | Dinding yang Runtuh | saga:s3 | I>=70 ?kalapas_disidik ?kripto_dibekukan !baskara_deal
 Kamu memimpin Kejati Nusa Karya dan meruntuhkan dinding yang selama ini melindungi peredaran dari dalam lapas.
@@ -670,10 +689,10 @@ epi dodi [?dodi_selamat]: Masih. Sekarang bawa soal ujian. Beliau ikut kuliah ju
 epi narrator [!dodi_selamat]: Di papan pengumuman lapas ada daftar kunjungan keluarga. Setiap Jumat ada satu nama ibu yang tetap menandatanganinya, walau yang dijenguk sudah lama tidak ada di dalam. Tidak ada petugas yang menolaknya.
 @place Kejati Nusa Karya · Ruang Kerja
 @time Malam itu
-epi vania: (surel) Dompet penampung di Saint Corvin itu bergerak lagi tadi malam, Pak. Setelah tiga tahun diam. Nilainya kecil sekali, satu dolar. Saya rasa itu bukan transaksi. Itu orang mencoba apakah pintunya masih terkunci.
-epi merpati: "Satu akun yang kamu temukan itu hanya pintu belakang. Gedungnya punya dua juta kamar. Tetapi baiklah. Dinding yang satu ini memang runtuh, dan aku ikut senang mendengarnya."
+epi vania @surel: Dompet penampung di Saint Corvin itu bergerak lagi tadi malam, Pak. Setelah tiga tahun diam. Nilainya kecil sekali, satu dolar. Saya rasa itu bukan transaksi. Itu orang mencoba apakah pintunya masih terkunci.
+epi merpati @surat: "Satu akun yang kamu temukan itu hanya pintu belakang. Gedungnya punya dua juta kamar. Tetapi baiklah. Dinding yang satu ini memang runtuh, dan aku ikut senang mendengarnya."
 
-@@ENDING s3_kajati_nusa | Kajati Nusa Karya | saga:s3 | I>=78
+@@ENDING s3_kajati_nusa | Kajati Nusa Karya | saga:s3 | I>=78 L>=52
 Kamu memimpin Kejati yang kehilangan pemimpinnya, dan membuatnya berdiri lagi. Tidak semua akar tercabut, tetapi batangnya tidak tumbang.
 @place Kejati Nusa Karya · Ruang Barang Bukti
 @time Tiga tahun kemudian

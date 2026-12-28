@@ -42,6 +42,93 @@ plt_ja | Pelaksana Tugas Jaksa Agung | Kejaksaan Agung | Jaksa Utama (IV/e) | Me
 ja | Jaksa Agung Republik Indonesia | Pejabat negara | Pejabat Negara | Penuntut umum tertinggi dan pengacara negara tertinggi: menetapkan serta mengendalikan kebijakan penegakan hukum, mengesampingkan perkara demi kepentingan umum, mengajukan kasasi demi kepentingan hukum, mengoordinasikan penanganan perkara tertentu, dan memimpin kerja sama hukum internasional Kejaksaan. Diangkat dan diberhentikan oleh Presiden. | UU Kejaksaan Pasal 18, Pasal 19, dan Pasal 35 ayat (1)
 @@END
 
+// ---------------------------------------------------------------------
+// Jabatan dan status tokoh menurut waktu cerita.
+// kunci @bab [syarat] | peran resmi | label papan nama | perkenalan (opsional)
+// @bab boleh diganti kunci akhir cerita, untuk jabatan yang hanya berlaku di epilog itu.
+// Baris terakhir yang babnya sudah tercapai dan syaratnya terpenuhi dipakai.
+// Sebelum itu berlaku peran dan label di @@CAST.
+// ---------------------------------------------------------------------
+@@JABATAN
+endah @2101 | Wakil Kepala Kejaksaan Tinggi Nusa Karya | Wakajati Nusa Karya
+endah @2505 | Kepala Kejaksaan Tinggi Nusa Karya | Kajati Nusa Karya
+endah @3303 | Mantan Kepala Kejaksaan Tinggi Nusa Karya · dimakamkan di Bandar Karya | Mantan Kajati Nusa Karya
+dimas @1100 | Calon Jaksa · rekan seangkatan diklat PPPJ | Calon Jaksa · Rekan
+dimas @1101 | Jaksa Fungsional · Kejari Waringin · rekan seangkatan | Jaksa · Rekan
+dimas @3301 | Jaksa · Direktorat Penyidikan, Jaksa Agung Muda Tindak Pidana Khusus | Jaksa Gedung Bundar
+dimas @3401 | Kepala Subdirektorat · Direktorat Penyidikan, Jaksa Agung Muda Tindak Pidana Khusus | Kasubdit Penyidikan
+dimas @4202 | Mantan Kepala Subdirektorat · Direktorat Penyidikan | Mantan Kasubdit
+dimas @sahabat_dilindungi | Mantan Kepala Subdirektorat · Direktorat Penyidikan · Tersangka | Mantan Kasubdit
+sari @3101 | Bidang Pemulihan Aset · Kejati Nusa Karya | Staf Pemulihan Aset
+mirah @1152 | Pedagang sayur Pasar Kembang · Terdakwa | Pedagang · Terdakwa
+mirah @1105 | Pedagang sayur · Pasar Kembang Waringin | Pedagang Sayur | Memilih cabai sambil memejamkan mata, dan tidak pernah salah.
+udin @1201 | Pedagang bawang · Pasar Kembang | Pedagang Bawang
+udin @3602 | Awak KM Cahaya Laut 12 · dulu pedagang bawang Pasar Kembang | Awak Kapal | Dulu menjual bawang di Blok C, dan mencatat semuanya di buku tulis bergambar kartun.
+udin @3607 [?abk_diselamatkan] | Pedagang bawang · Pasar Kembang | Pedagang Bawang
+bagas @2101 | Pemuda Waringin · perkaranya kamu tangani di tahun pertama | Pemuda Waringin | Enam belas tahun ketika kamu pertama kali membaca namanya di sebuah berkas.
+bagas @2251 [?bagas_pulih] | Peserta magang · Laboratorium Forensik Digital | Magang Lab Forensik
+bagas @4402 [?bagas_pulih] | Analis · Laboratorium Forensik Nasional | Analis Forensik Digital
+bagas @4451 [?bagas_lpka] | Pemrogram lepas · pembuat rekaman untuk PT Rupa Data | Pemrogram Rupa Data
+bagas @4405 [?bagas_kembali] | Saksi pelaku · dalam pelindungan LPSK | Saksi Pelaku
+bagas @5202 [?bagas_pulih] | Kepala Tim Siber · Laboratorium Forensik Nasional | Kepala Tim Siber
+bagas @6105 [?bagas_pulih] | Kepala Tim Siber · diperbantukan ke Badan Siber | Tim Badan Siber
+bagas @6351 | Perantau dari Waringin · Saint Corvin | Perantau Waringin
+bagas @7101 [?bagas_kembali] | Saksi · membantu tim penyidikan | Saksi
+laras @2101 | Kakak Bagas · Waringin | Kakak Bagas
+ratih @2101 | Guru SD Negeri 3 Waringin | Guru SD | Suaranya terdengar sampai kelas sebelah, dan tidak pernah karena marah.
+rio @6353 | Petugas pendaftar T-114 · Corvin Digital Custody | Pendaftar T-114
+nadia @3201 | Jurnalis · media nasional | Jurnalis
+nadia @6304 | Jurnalis · konsorsium jurnalis internasional | Jurnalis
+ratna @4102 | Direktur Analisis dan Pemeriksaan II · PPATK | Direktur Analisis PPATK
+danakilat @3103 | Direktur Kepatuhan · PT Kilat Data Nusantara | Direktur Kepatuhan
+kobra @2101 | Mantan penagih utang · Terpidana | Terpidana
+kobra @3501 | Narapidana · Lapas Kelas I Bandar Karya | Narapidana
+wibisono @2304 | Notaris & PPAT · Tersangka | Notaris · Tersangka
+wibisono @3402 | Mantan notaris · Tersangka | Mantan Notaris
+rusdi @2401 | Jaksa Fungsional · mantan Kepala Kejaksaan Negeri Tanjung Sela | Mantan Kajari
+reza @2406 [?b_reza_bocor] | Mantan Kepala Seksi Intelijen · Kejari Tanjung Sela | Mantan Kasi Intel
+forensik @3351 | Dokter Spesialis Forensik · Provinsi Nusa Karya | Dokter Forensik
+forensik @7101 | Kepala Laboratorium Forensik Nasional | Kepala Lab Forensik
+kael @2301 | Mantan Direktur Teknik · PT Sela Nikel Perkasa | Mantan Direktur Teknik
+kael @6202 | Mantan Direktur Teknik PT Sela Nikel Perkasa · Buronan | Buronan
+kael @6204 | Perwira intelijen Federasi Arvena | Intelijen Arvena
+darmi @2505 | Buruh tani · Desa Sungai Rambai | Buruh Tani
+ningsih @7301 | Kepala Kejaksaan Negeri | Kajari
+fadli @5404 | Jaksa · Bandar Karya | Jaksa
+rangga @2505 [?pilkada_bersih] | Bupati Bukit Kemuning | Bupati Bukit Kemuning
+rangga @7101 | Petani kopi · Bukit Kemuning | Petani Kopi | Telapak tangannya kapalan. Kopinya ditimbang sendiri, dan notanya selalu lengkap.
+rangga @7101 [?pilkada_bersih] | Mantan Bupati Bukit Kemuning · petani kopi | Mantan Bupati | Dua periode memimpin Bukit Kemuning, lalu pulang ke kebun. Notanya selalu lengkap.
+aldo @7353 | Mantan analis data Pusat Kajian Demokrasi Digital · Saksi | Saksi
+maya @4203 | Kepala Subdirektorat · Direktorat Penyidikan, Jaksa Agung Muda Tindak Pidana Khusus | Kasubdit Penyidikan
+maya @4301 | Direktur Penyidikan · Jaksa Agung Muda Tindak Pidana Khusus | Direktur Penyidikan
+gubernur @3405 | Gubernur Nusa Karya nonaktif · Terdakwa | Gubernur Nonaktif
+fikri @3405 [?pemuda_bebas] | Sarjana Teknik · Bandar Karya | Sarjana Teknik
+fikri @7405 [?pemuda_bebas] | Advokat | Advokat | Kuliah teknik, lalu hukum. Suaranya di ruang sidang tidak pernah perlu mobil komando.
+dodi @3505 [?dodi_selamat] | Mahasiswa · menjalani pidana dan perawatan | Mahasiswa
+benny @3505 [?kalapas_disidik] | Mantan Kepala Lapas Kelas I Bandar Karya · Tersangka | Mantan Kalapas
+yusran @3607 [?yusran_diproses] | Mantan Asisten Pengawasan · Kejati Kepulauan Sagara | Mantan Aswas
+yusran @3607 [?yusran_mundur] | Mantan Asisten Pengawasan · Kejati Kepulauan Sagara | Mantan Aswas
+hendarto @4105 | Mantan Direktur Jenderal Mineral · Tersangka | Mantan Dirjen
+iskandar @4204 [?menteri_diperiksa] | Mantan Menteri Mineral dan Hilirisasi · Tersangka | Mantan Menteri
+hasan @4301 | Guru besar hukum pidana · mantan Jaksa Agung Muda Tindak Pidana Khusus | Mantan JAM Pidsus
+teddy @4304 | Mantan pejabat pengadilan · Tersangka | Makelar · Tersangka
+johan @4404 | Mantan Wakil Jaksa Agung · Tersangka | Mantan Wakil JA
+heru @4404 [?heru_lpsk] | Mantan staf Bagian Tata Usaha Pimpinan · dalam pelindungan LPSK | Saksi
+arief @5301 | Mantan Jaksa Agung Republik Indonesia | Mantan Jaksa Agung
+kirana @5104 | Kepala Staf Wakil Presiden | Kepala Staf Wapres
+kirana @5352 | Mantan Kepala Staf Wakil Presiden · Saksi | Saksi
+hartono @5404 [?mk_bukti_kuat] | Mantan Wakil Presiden · Tersangka | Mantan Wapres
+citra @7204 | Analis Data · Kejaksaan Agung | Analis Data | Empat tahun merapikan data orang lain, sampai suatu hari satu barisnya ia kenal.
+yudha @5404 | Direktur Utama · PT Kilat Data Nusantara · Tersangka | Dirut · Tersangka
+brenner @5451 | Atase Ekonomi · Kedutaan Besar Federasi Arvena | Atase Ekonomi Arvena
+brenner @7203 | Utusan organisasi internasional · warga Federasi Arvena | Utusan Internasional
+siber @6201 | Analis · Badan Siber dan Sandi Negara | Badan Siber
+nakhoda @4151 | Nakhoda MV Lintang Timur | MV Lintang Timur
+penenun @7404 [?endah_berbalik] | Mantan Kepala Kejaksaan Tinggi Nusa Karya · Terdakwa | Terdakwa
+penenun @7405 [?endah_berbalik] | Mantan Kepala Kejaksaan Tinggi Nusa Karya · Saksi | Saksi
+penenun @7406 [?endah_berbalik] | Mantan Kepala Kejaksaan Tinggi Nusa Karya | Mantan Kajati
+@@END
+
 @@GLOSS
 Pidum @1101 | Tindak pidana umum. Di Kejaksaan Negeri ditangani Seksi Tindak Pidana Umum, yang terdiri atas Subseksi Prapenuntutan serta Subseksi Penuntutan, Eksekusi, dan Eksaminasi.
 Pidsus @1401 | Tindak pidana khusus, terutama korupsi dan pencucian uang. Di Kejaksaan Negeri ditangani Seksi Tindak Pidana Khusus, yang terdiri atas Subseksi Penyidikan dan Pengendalian Operasi serta Subseksi Penuntutan, Upaya Hukum Luar Biasa, dan Eksekusi.

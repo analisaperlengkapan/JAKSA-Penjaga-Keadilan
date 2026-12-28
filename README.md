@@ -12,7 +12,7 @@ terungkap ketika kamu sampai di sana.
 > adalah fiksi untuk edukasi. Game ini bukan produk resmi dan tidak berafiliasi
 > dengan Kejaksaan RI.
 
-## Ringkasan (versi 12.8.0)
+## Ringkasan (versi 12.9.0)
 
 - **7 saga**, **32 akta**, **220 bab** (168 bab utama dan 52 cabang)
 - **17 jenjang jabatan**, dimulai dari calon jaksa, dengan mutasi antarsatuan
@@ -21,15 +21,19 @@ terungkap ketika kamu sampai di sana.
   penjelasan hukum
 - **14 teka-teki berlampiran**: tabel data asli perkara yang harus dihitung
   sendiri, dengan petunjuk opsional
-- **73 akhir**: 44 akhir cepat, 20 akhir saga, dan 9 akhir final, masing-masing
+- **75 akhir**: 46 akhir cepat, 20 akhir saga, dan 9 akhir final, masing-masing
   sebuah adegan dengan tempat, waktu, dan percakapannya sendiri
-- **145 bukti**, **109 tokoh**, **84 istilah** glosarium, **35 rujukan** hukum
+- **145 bukti**, **126 tokoh**, **84 istilah** glosarium, **35 rujukan** hukum
 - Sekitar **120 ribu kata** naskah, ditulis dalam format teks di `story/`
 - **Adegan yang menanggapi pilihanmu**: tokoh utama ikut bicara, lawan bicaranya
   menjawab, dan banyak bab ditutup kejadian yang menarik ke bab berikutnya
 - **Pilihan lama yang kembali**: hampir setiap keputusan disinggung lagi di bab
   berikutnya, kadang jauh sesudah kamu melupakannya
-- **Ilustrasi realistis** satu layar penuh: potret semua tokoh, 73 latar lokasi,
+- **Nilai yang bisa dibaca**: tiga indikator yang bisa naik dan turun, masing-masing
+  dengan dampaknya, lalu nilai 0–100 dan predikat di setiap akhir cerita
+- **Kembali ke keputusan lama**: pilihan yang keliru bisa diulang dari titik mana
+  pun tanpa memulai dari awal
+- **Ilustrasi realistis** satu layar penuh: potret semua tokoh, 104 latar lokasi,
   dan 83 foto barang bukti
 - **Seragam, tanda pangkat, dan atribut Kejaksaan** mengikuti Peraturan
   Kejaksaan 4/2021, dan berganti sesuai jabatan serta adegan
@@ -64,27 +68,46 @@ dan mengubah akhir final.
 ## Fitur
 
 - Alur bercabang dengan konsekuensi pada **poin, integritas, kepemimpinan, dan
-  ancaman**. Ancaman yang terlalu tinggi membuka bab berbahaya.
-- **Opsi bergembok bukti**: pilihan terbaik sering baru terbuka setelah kamu
-  menemukan bukti di cabang sebelumnya; opsi yang terkunci tampil bertanda
-  tanya, tanpa isinya.
+  ancaman** (lihat [Indikator dan nilai](#indikator-dan-nilai)).
+- **Opsi bergembok**: pilihan terbaik sering baru terbuka setelah kamu menemukan
+  bukti di cabang sebelumnya, atau setelah integritas atau kepemimpinanmu cukup.
+  Opsi yang terkunci tampil bertanda tanya beserta alasannya, tanpa isinya.
+- **Ubah pilihan**: tombol **Ubah Pilihan** muncul sesudah setiap keputusan. Di
+  **Riwayat**, tab **Keputusan** mencatat semua pilihanmu; ketuk **Ulangi dari
+  sini** untuk kembali ke salah satunya. Layar akhir punya tombol yang sama.
 - **Kartu bab** dengan lokasi, waktu, fokus hukum, teka-teki, serta tugas jabatan
   yang sedang kamu pegang.
+- **Rapor** berisi nilai sementara dan arti setiap indikator, bisa dibuka dengan
+  mengetuk ketiga meter di layar.
 - **Berkas** berisi catatan perkara, **Bukti**, **Pohon Perkara** yang
   menyambungkan pelaku lintas saga, **Karier**, **Tokoh**, **Glosarium**, dan
   **Riwayat** dialog.
 - Akhir saga di ujung setiap saga: berhenti dengan akhir yang ditentukan
   pilihanmu, atau lanjut ke saga berikutnya. Saga yang sudah dicapai bisa
   dimulai langsung dari menu **Pilih Saga**.
-- **Koleksi akhir** dan rapor akhir dengan peringkat karier.
+- **Koleksi akhir** dan nilai akhir 0–100 dengan predikat, rincian, dan gelar.
 - **Autosave**, tombol **Simpan & Keluar**, auto-play, dan tiga kecepatan teks.
 - **Profil pemain lokal**: beberapa orang dapat memakai perangkat yang sama
   dengan progres masing-masing.
 - Mode klasik berisi bank soal, glosarium, dan referensi peraturan.
-- Tampilan sinematik satu layar penuh: tokoh berhadapan di depan foto lokasi,
-  suasana mengikuti jam kejadian, dan protagonis menua seiring kariernya.
+- Tampilan sinematik satu layar penuh: tokoh dan latar mengikuti kejadian yang
+  sedang diceritakan, penelepon tampil dalam bingkai, suasana mengikuti jam
+  kejadian, dan jabatan serta seragam tokoh berubah seiring waktu cerita.
 - Barang bukti tampil sebagai foto di hasil keputusan dan di Papan Bukti.
 - Seluruh aset dimuat dari repositori ini, tanpa CDN.
+
+## Indikator dan nilai
+
+| Indikator | Naik bila | Turun bila | Dampak |
+| --- | --- | --- | --- |
+| **Integritas** | jujur, menolak imbalan, taat hukum acara | jalan pintas, menutupi kesalahan, janji di luar wewenang | Syarat sebagian pilihan dan akhir terbaik. Di bawah 40 kamu diperiksa Pengawasan; di bawah 20 kamu diberhentikan. |
+| **Kepemimpinan** | membagi tugas, melindungi bawahan, bertanggung jawab | bertindak sendirian, menyalahkan bawahan, dan setiap pindah tugas | Syarat pilihan yang butuh tim solid. Mulai 70, tim memberi petunjuk teka-teki tanpa mengurangi nilai. |
+| **Ancaman** | menyentuh orang kuat, gegabah, membuka rencana terlalu dini | melindungi saksi, melapor lewat jalur resmi, dan ketika perkara selesai | Membuka jalur berbahaya di beberapa bab. Mulai 75, integritas dan kepemimpinan tergerus di setiap berkas baru. |
+
+Nilai akhir 0–100 dihitung dari ketepatan keputusan (60%), integritas (20%),
+kepemimpinan (10%), dan keamanan, yaitu 100 dikurangi ancaman (10%). Predikatnya
+Sangat Baik (85 ke atas), Baik (70), Butuh Perbaikan (55), Kurang (40), dan Sangat
+Kurang. Nilai terbaik setiap saga tersimpan di menu **Pilih Saga**.
 
 ## Tangkapan layar
 
@@ -125,7 +148,7 @@ lalu ketuk **Pasang aplikasi** di layar judul, atau:
 - **Windows, Mac, Linux**: ikon pasang di kolom alamat Chrome atau Edge, atau
   **File → Tambahkan ke Dock** di Safari.
 
-Saat pertama kali dibuka sesudah dipasang, semua gambar (± 12 MB) disimpan ke
+Saat pertama kali dibuka sesudah dipasang, semua gambar (± 16 MB) disimpan ke
 perangkat. Setelah itu seluruh game, termasuk Mode Klasik, berjalan tanpa
 internet dan memperbarui diri sendiri setiap kali ada versi baru.
 
@@ -135,12 +158,12 @@ Halaman unduhan: **`download.html`**
 
 APK yang saat ini tersimpan di repositori:
 
-- Berkas: [`download/JAKSA-Penjaga-Keadilan-v12.8.0.apk`](download/JAKSA-Penjaga-Keadilan-v12.8.0.apk) (± 13 MB)
-- Versi: **12.8.0** (`versionCode 63`), isinya sama dengan versi web
+- Berkas: [`download/JAKSA-Penjaga-Keadilan-v12.9.0.apk`](download/JAKSA-Penjaga-Keadilan-v12.9.0.apk) (± 17 MB)
+- Versi: **12.9.0** (`versionCode 64`), isinya sama dengan versi web
 - Minimum Android: **6.0 (API 23)**
-- SHA-256: lihat [`download/JAKSA-Penjaga-Keadilan-v12.8.0.apk.sha256`](download/JAKSA-Penjaga-Keadilan-v12.8.0.apk.sha256)
+- SHA-256: lihat [`download/JAKSA-Penjaga-Keadilan-v12.9.0.apk.sha256`](download/JAKSA-Penjaga-Keadilan-v12.9.0.apk.sha256)
 
-APK 12.5.0 sampai 12.7.0 bisa langsung diperbarui dengan APK ini. Versi 11 harus dihapus dulu:
+APK 12.5.0 sampai 12.8.0 bisa langsung diperbarui dengan APK ini. Versi 11 harus dihapus dulu:
 sertifikatnya berbeda sehingga Android menolak pembaruan langsung. Simpanan di
 aplikasi lama ikut terhapus. Untuk membuat APK sendiri, jalankan `./scripts/build-apk.sh` (lihat
 **Build APK**).
@@ -159,7 +182,7 @@ npm run build:windows
 Hasil build:
 
 ```text
-download/JAKSA-Penjaga-Keadilan-v12.8.0-windows-x64.zip
+download/JAKSA-Penjaga-Keadilan-v12.9.0-windows-x64.zip
 ```
 
 Ekstrak ZIP, lalu jalankan `JAKSA-Penjaga-Keadilan.exe`. Progres permainan disimpan di `localStorage` Electron, dipisahkan per profil pemain. Tautan peraturan eksternal dibuka di browser default.
@@ -190,6 +213,7 @@ Arsip Windows berukuran besar sehingga tidak di-commit ke Git. Build memerlukan 
 │   └── bukti/                 # Foto barang bukti
 ├── js/
 │   ├── vn.js                  # Mesin visual novel, save/load, audio
+│   ├── vn-rules.js            # Aturan indikator dan nilai
 │   ├── vn-media.js            # Peta gambar: tempat, tokoh, dan bukti
 │   ├── pwa.js                 # Pemasangan dari web dan penyimpanan gambar
 │   ├── profile.js             # Profil pemain dan namespace progres lokal
@@ -276,9 +300,9 @@ dan integritas rendah. Pemeriksaan ini juga menghitung ulang jawaban setiap
 teka-teki langsung dari tabelnya (`scripts/check-puzzles.mjs`) dan menjaga agar
 jawaban terbaik tidak bisa ditebak dari panjang teksnya. Perkenalan tokoh juga
 dijaga: nama dan jabatan tidak dijelaskan dua kali, dan "Jaksa Muda" hanya
-dipakai sebagai pangkat (III/d). Pada versi 12.8.0
-seluruh 220 bab dan 73 akhir dapat dicapai, dan jalur terbaik dari Saga I sampai
-akhir final bernilai 2764/2764 poin.
+dipakai sebagai pangkat (III/d). Pada versi 12.9.0
+seluruh 220 bab dan 75 akhir dapat dicapai, dan jalur terbaik dari Saga I sampai
+akhir final bernilai 2730/2730 poin.
 
 ### Tanda tangan rilis
 

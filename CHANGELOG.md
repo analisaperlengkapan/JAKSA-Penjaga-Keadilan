@@ -2,6 +2,64 @@
 
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/).
 
+## [12.9.0] - 2026-12-28
+
+Gambar kini mengikuti cerita, setiap orang yang berbicara tampil sebagai tokoh, dan
+pilihan yang keliru bisa diulang. Catatan ini bebas bocoran.
+
+### Tokoh dan latar
+
+- Potret dan latar mengikuti kalimat yang sedang dibaca. Saat narasi, tokoh hanya
+  tampil bila ia benar-benar ada di tempat itu.
+- Latar dan keterangan tempat berganti di tengah bab ketika adegannya berpindah.
+- Penelepon, pengirim pesan, dan orang di layar tampil dalam bingkai berlabel, tidak
+  lagi berdiri di ruangan yang sama.
+- Jabatan, papan nama, dan seragam tokoh lain berubah menurut waktu cerita. Tokoh
+  yang sudah berhenti bertugas atau ditahan tidak lagi memakai seragam dan pakaian
+  lamanya.
+- Tanda pangkat dan tanda jabatan pada seragam cocok dengan jabatan yang tertulis di
+  setiap bab, dan kenaikan pangkat berjalan bertahap. Pemeriksaan otomatis menjaganya.
+- Lebih dari seratus ucapan yang dulu tersembunyi di dalam narasi menjadi dialog
+  langsung, dengan 17 tokoh baru.
+- Potret dirapikan: bekas sambungan di leher, kerah, dan tepi jilbab hilang, mata
+  yang tidak seimbang diperbaiki, dan sisa latar di tepi rambut dibersihkan. Wajah
+  Arka, Dimas, dan Endah tetap sama.
+- 31 latar baru, termasuk versi siang dan malam dari tempat yang sama.
+- Potret yang gagal dimuat karena sinyal putus kini dimuat ulang sendiri. Selama
+  menunggu, tokoh yang berbicara diwakili siluet, tidak lagi hilang.
+
+### Kembali ke keputusan lama
+
+- Tombol **Ubah Pilihan** muncul sesudah setiap keputusan.
+- **Riwayat → Keputusan** mencatat semua pilihan, dan **Ulangi dari sini** membawamu
+  kembali ke salah satunya. Poin, indikator, dan bukti ikut kembali.
+- Layar akhir punya **Kembali ke Keputusan Terakhir** dan **Pilih Keputusan Lain**.
+
+### Indikator dan nilai
+
+- Integritas, kepemimpinan, dan ancaman kini bisa naik dan turun di setiap saga.
+  Lebih dari 280 pilihan ditimbang ulang.
+- Masing-masing punya dampak nyata: membuka atau mengunci pilihan (alasannya
+  ditampilkan), bantuan tim memecahkan teka-teki, jalur berbahaya, dan
+  pemberhentian bila integritas habis. Dua akhir baru.
+- Pilihan antara tugas dan keluarga dinilai lebih adil. Mendahulukan tugas sejalan
+  dengan sumpah pegawai negeri dan tidak lagi mengurangi integritas; penjelasannya
+  menerangkan mengapa jalan lain bernilai lebih tinggi.
+- Perubahan saat pindah tugas atau berganti perkara tampil di kartu bab beserta
+  sebabnya.
+- **Nilai akhir 0–100** dengan predikat dan rinciannya tampil di setiap akhir cerita.
+  Tab **Rapor**, yang juga terbuka saat meter diketuk, menampilkan nilai sementara,
+  arti setiap indikator, dan ketepatan per saga.
+
+### Teknis
+
+- `js/vn-rules.js` memuat aturan indikator dan nilai untuk mesin dan pemeriksa naskah.
+- Format naskah mengenal `@telepon` dan jalur lain, `narrator @kunci`, `narrator @-`,
+  `@place` dan `@time` di tengah bab, serta blok `@@JABATAN`.
+- Pemeriksa menolak ucapan orang di dalam narasi, indikator yang hanya bergerak ke satu
+  arah, dan tempat di tengah bab yang tidak punya gambar.
+- Simpanan lama tetap bisa dilanjutkan.
+
 ## [12.8.0] - 2026-12-27
 
 Semua akhir cerita ditulis ulang, dan pilihan lama kini kembali menemuimu.

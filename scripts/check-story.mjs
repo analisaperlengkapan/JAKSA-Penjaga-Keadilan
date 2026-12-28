@@ -16,8 +16,9 @@
  *
  * 4. Menghitung ulang jawaban setiap teka-teki (scripts/check-puzzles.mjs).
  * 5. Menjaga agar jawaban terbaik tidak bisa ditebak dari panjang teksnya.
- * 6. Menjaga perkenalan tokoh: "Jaksa Muda" hanya untuk pangkat III/d, dan
- *    nama atau jabatan tokoh tidak dijelaskan dua kali saat ia baru muncul.
+ * 6. Menjaga perkenalan tokoh: "Jaksa Muda" hanya untuk pangkat III/d, nama atau
+ *    jabatan tokoh tidak dijelaskan dua kali saat ia baru muncul, dan orang yang
+ *    berbicara tampil sebagai tokoh, bukan kutipan di dalam narasi.
  *
  *   node scripts/check-story.mjs            # pemeriksaan standar
  *   node scripts/check-story.mjs --runs=2000 # simulasi lebih banyak
@@ -53,7 +54,9 @@ if (fs.readFileSync(tmp, 'utf8') !== committed) {
 const ctx = { window: {} };
 vm.createContext(ctx);
 vm.runInContext(committed, ctx);
+vm.runInContext(fs.readFileSync(path.join(ROOT, 'js', 'vn-rules.js'), 'utf8'), ctx);
 const D = ctx.window.VN_DATA;
+const R = ctx.window.VN_RULES;
 assert.ok(D && Array.isArray(D.chapters), 'window.VN_DATA tidak terbaca');
 
 /* ---------- 2. struktur ---------- */
@@ -131,7 +134,9 @@ if (meanRatio < 0.85 || meanRatio > 1.15 || share('longest') > 60 || share('shor
 }
 
 /* ---------- 3. simulasi ---------- */
-const clamp = (v) => Math.max(0, Math.min(100, v));
+// Indikator dihitung dengan aturan yang sama dengan mesin (js/vn-rules.js).
+const actByNumber = new Map(D.acts.map((a) => [a.number, a]));
+const rankOf = (ch) => ch.echelon || actByNumber.get(ch.act).rank;
 function freshState(saga) {
   return {
     chapter: saga.start, decision: 0, score: 0, maxScore: 0,
@@ -193,7 +198,8 @@ function play(sagaNum, strategy, { carry = false, rng = Math.random, variant = n
         // dan tanpa mengambil flag yang memicu ending khusus (gugur, kursi tinggi, ...).
         const plain = safe.filter((o) => !(o.flags || []).some((f) => SPECIAL_FLAGS.has(f)));
         const pool = plain.length ? plain : safe.length ? safe : avail;
-        opt = pool.slice().sort((a, b) => (a.integrity || 0) - (b.integrity || 0) || (a.points || 0) - (b.points || 0))[0];
+        const onward = carry ? pool.filter((o) => !o.fin) : pool;
+        opt = (onward.length ? onward : pool).slice().sort((a, b) => (a.integrity || 0) - (b.integrity || 0) || (a.points || 0) - (b.points || 0))[0];
       } else if (strategy === 'survive') {
         // Pilihan terburuk yang tidak langsung mengakhiri cerita; di akhir saga memilih berhenti.
         const pool = safe.length ? safe : avail;
@@ -206,9 +212,7 @@ function play(sagaNum, strategy, { carry = false, rng = Math.random, variant = n
       const best = Math.max(0, ...avail.map((o) => o.points || 0));
       st.score += opt.points || 0;
       st.maxScore += best;
-      st.integrity = clamp(st.integrity + (opt.integrity || 0));
-      st.leadership = clamp(st.leadership + (opt.leadership || 0));
-      st.threat = clamp(st.threat + (opt.threat || 0));
+      R.apply(st, opt);
       (opt.flags || []).forEach((f) => st.flags.add(f));
       const last = st.decision >= choices.length - 1;
       exit = (opt.routes || []).find((r) => check(r.if))
@@ -227,6 +231,12 @@ function play(sagaNum, strategy, { carry = false, rng = Math.random, variant = n
     if (target.saga !== ch.saga && !carry) {
       // Berhenti di perbatasan saga seperti pemain yang memilih lanjut: dihitung sukses.
       return { crossed: target.saga, path, st };
+    }
+    R.enter(st, { act: ch.act, rank: rankOf(ch) }, { act: target.act, rank: rankOf(target) });
+    const out = R.fired(st, ch.act);
+    if (out) {
+      reachedEndings.set(out, (reachedEndings.get(out) || 0) + 1);
+      return { ending: endingById.get(out), path, st };
     }
     st.chapter = exit.next;
     st.decision = 0;
@@ -278,6 +288,12 @@ for (const n of sagaNums) {
     reachedEndings.set(e.id, (reachedEndings.get(e.id) || 0) + 1);
   }
   summary.push(`Saga ${n} integritas rendah (I=${r.st.integrity}) → ${e ? e.id : `lanjut ke Saga ${r.crossed}`}`);
+}
+// Integritas yang terus ditekan melewati batas saga berakhir dengan pemberhentian.
+for (const n of sagaNums) {
+  const r = play(n, 'sink', { carry: true });
+  if (r.error) problem(`saga ${n} (integritas habis): ${r.error}`);
+  else summary.push(`Saga ${n} terus menekan integritas (I=${r.st.integrity}) → ${r.ending.id}, ${r.path.length} bab`);
 }
 // Permainan penuh dari Saga I sampai akhir final.
 const full = play(sagaNums[0], 'best', { carry: true });
@@ -365,10 +381,35 @@ D.chapters.forEach((ch) => allBeats(ch).forEach((b) => {
   if (nameWords(c).some((w) => hasWord(b.text, w))) problem(`bab ${ch.id}: ${b.who} menyebut namanya sendiri di kalimat pertama, padahal papan nama sudah menampilkannya`);
 }));
 
+// Orang yang berbicara tampil sebagai tokoh dengan potret dan papan nama, bukan kutipan di dalam
+// narasi. Tulisan, pesan tertulis, dan ingatan boleh dikutip narasi.
+const SPOKEN = /[.,?!]" (kata|ujar|bisik|jawab|tanya|seru|sahut|teriak)(nya)?\b|\b(berkata|bertanya|menjawab|berteriak|berbisik|berseru)(, |: )"/;
+const YOURS = /\b(kamu berkata|katamu)\b/i; // ucapan pemain sendiri yang diringkas
+D.chapters.forEach((ch) => allBeats(ch).forEach((b) => {
+  if (b.who === 'narrator' && SPOKEN.test(b.text) && !YOURS.test(b.text)) problem(`bab ${ch.id}: ucapan orang di dalam narasi, jadikan dialog tokoh · ${b.text.slice(0, 80)}`);
+}));
+
+// Ketiga indikator harus bisa naik dan turun di setiap saga.
+D.sagas.forEach((sg) => {
+  const opts = D.chapters.filter((c) => c.saga === sg.number).flatMap((c) => c.choices.flatMap((q) => q.options));
+  [['integrity', 'integritas'], ['leadership', 'kepemimpinan'], ['threat', 'ancaman']].forEach(([key, name]) => {
+    const up = opts.filter((o) => o[key] > 0).length;
+    const down = opts.filter((o) => o[key] < 0).length;
+    if (up < 5 || down < 5) problem(`saga ${sg.number}: ${name} naik di ${up} pilihan dan turun di ${down}, masing-masing minimal 5`);
+  });
+});
+// Opsi yang dikunci indikator selalu punya pilihan lain yang tetap terbuka.
+D.chapters.forEach((ch) => ch.choices.forEach((q, i) => {
+  if (!q.options.some((o) => !o.if)) problem(`bab ${ch.id} keputusan ${i + 1}: semua pilihan bersyarat`);
+}));
+
 /* ---------- 7. bocoran cerita ---------- */
 // Kartu saga, akta, dan bab, serta layar judul dibaca sebelum babnya dimainkan. Teksnya
 // tidak boleh menyebut tokoh yang belum muncul atau jabatan yang belum dicapai.
-const NAME_NOISE = new Set(['Jaksa', 'Kepala', 'Kajari', 'Direktur', 'Presiden', 'Wakil', 'Hakim', 'Ketua', 'Mbah', 'Kapten', 'Arbiter', 'Petugas']);
+const NAME_NOISE = new Set(['Jaksa', 'Kepala', 'Kajari', 'Direktur', 'Presiden', 'Wakil', 'Hakim', 'Ketua', 'Mbah', 'Kapten', 'Arbiter', 'Petugas',
+  // tokoh yang dinamai menurut pekerjaannya, bukan nama diri
+  'Kurir', 'Lelaki', 'Dermaga', 'Pemilik', 'Suara', 'Dokter', 'Nakhoda', 'Penjaga', 'Agen', 'Teknisi', 'Vendor', 'Analis', 'Siber', 'Sopir', 'Dinas',
+  'Marbot', 'Masjid', 'Makam', 'Penjual', 'Gorengan', 'Pemeriksa', 'Pengawasan', 'Baru', 'Dikenal', 'Laboratorium', 'Ekspedisi', 'Kapal', 'Induk', 'Juru', 'Kunci']);
 const TITLE_NAMES_OK = new Set(['Merpati', 'Daeng', 'Rusli']); // sengaja diperkenalkan lewat judul bab
 const castWords = new Set(Object.values(D.cast).flatMap((c) => c.name.split(/[^\p{L}]+/u)
   .filter((w) => w.length >= 4 && /^\p{Lu}/u.test(w) && !NAME_NOISE.has(w) && !TITLE_NAMES_OK.has(w))));

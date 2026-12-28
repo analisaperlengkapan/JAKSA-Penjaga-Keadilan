@@ -10,7 +10,7 @@ story/*.txt ──(scripts/build-story.mjs)──► js/vn-data.js ──► js/
 ```
 
 - `index.html` memuat `vn.css`, `profile.css`, `js/audio.js`, `js/profile.js`,
-  `js/vn-data.js`, `js/vn-media.js`, `js/vn.js`, dan `js/pwa.js`. Parameter `?v=` pada JS dan CSS berisi sidik isi berkas dan
+  `js/vn-data.js`, `js/vn-rules.js`, `js/vn-media.js`, `js/vn.js`, dan `js/pwa.js`. Parameter `?v=` pada JS dan CSS berisi sidik isi berkas dan
   ditulis oleh `npm run build:pwa`, jadi peramban tidak pernah memakai berkas lama.
 - `classic.html` memuat `styles.css`, `unslop.css`, `profile.css`, `klasik.css`,
   `js/profile.js`, `js/color_arcs.js`, `js/data.js`, dan `js/game.js`.
@@ -31,7 +31,7 @@ GitHub Pages.
   jaringan tidak menjawab dalam 4 detik.
 - **Berkas inti** (JS, CSS, font; ± 2,4 MB): disimpan saat service worker dipasang,
   satu cache per versi (`jaksa-pk-inti-<versi>`).
-- **Gambar** (± 12 MB): cache tersendiri (`jaksa-pk-gambar`) dengan sidik per
+- **Gambar** (± 16 MB): cache tersendiri (`jaksa-pk-gambar`) dengan sidik per
   gambar, jadi pembaruan hanya mengunduh gambar yang berubah. Pengunjung biasa
   hanya menyimpan gambar yang tampil; sesudah game dipasang, `js/pwa.js` meminta
   semua gambar yang belum ada, kecuali perangkat memakai mode hemat data.
@@ -68,16 +68,18 @@ window.VN_DATA = {
   build, // sidik susunan bab; berubah bila jumlah bab, beat (termasuk reaksi, sambungan, penutup), atau opsi berubah
   title, subtitle, tagline, intro, disclaimer, creator, closing, defaultName,
   cast: { kunci: { name, initials, role, label, tone, look, intro } },
+  titles: { kunci: [{ from, if, role, label, intro }] }, // jabatan menurut waktu cerita
   sagas: [{ number, title, difficulty, blurb, start, stats, flags, acts }],
   acts: [{ number, saga, title, motif, rank, jenjang, summary, promote, difficulty }],
   ladder: [{ key, title, level, pangkat, duty, basis }],
   chapters: [{
     id, saga, act, title, prolog, place, time, bg, focus, caseNote, puzzle, echelon, jenjang,
     branch, after, next, end, routes: [{ if, next | end | fin }],
-    beats: [{ who, text, if }], // pembuka
+    beats: [{ who, text, if, via, show, place, time }], // pembuka; empat field terakhir hanya bila ada
     tail: [{ who, text, if }],  // penutup, hanya bila ada
     choices: [{
       lead: [{ who, text, if }], // sambungan dari keputusan sebelumnya, hanya bila ada
+      place, time, // hanya bila keputusan diambil di tempat lain
       prompt, exhibit: { title, head, rows, note, hint }, // exhibit hanya pada teka-teki
       options: [{
         label, points, integrity, leadership, threat, flags, if,
@@ -109,16 +111,53 @@ menangani:
 - layar judul, peta saga, koleksi akhir, dan dialog nama;
 - kartu bab, dialog dengan efek mesin tik, pilihan, akibat, epilog, dan layar
   akhir;
-- penilaian poin, integritas, kepemimpinan, dan ancaman (dibatasi 0–100);
-- opsi bergembok: opsi yang hanya kurang bukti ditampilkan terkunci sebagai
-  petunjuk, opsi lain yang tidak memenuhi syarat disembunyikan;
-- Berkas (catatan, bukti, pohon perkara, karier, tokoh, glosarium, riwayat);
+- penilaian poin, integritas, kepemimpinan, dan ancaman menurut `js/vn-rules.js`;
+- kembali ke keputusan lama dari akibat, Riwayat, dan layar akhir;
+- opsi bergembok: opsi yang hanya kurang bukti, integritas, atau kepemimpinan
+  ditampilkan terkunci beserta alasannya, opsi lain yang tidak memenuhi syarat
+  disembunyikan;
+- Berkas (rapor, catatan, bukti, pohon perkara, karier, tokoh, glosarium,
+  riwayat);
 - auto-play, kecepatan teks, audio, navigasi keyboard, simpan, dan jeda.
 
 `document.body.dataset.phase` selalu mencerminkan fase saat ini (`chapter`,
 `dialogue`, `choice`, `outcome`, `epilogue`, `ending`) sehingga CSS dapat
 menyesuaikan tata letak per fase. `dataset.time` (`day`/`night`) mengatur
 suasana dan `dataset.speaker` menandai siapa yang sedang bicara.
+
+### Tokoh dan latar di layar
+
+- `enterSpot()` memasang latar dan keterangan tempat untuk beat, keputusan, atau
+  akibat yang sedang tampil. Bila tempatnya berubah, tokoh yang tampil dibersihkan.
+- Saat tokoh berbicara, `setActor()` menampilkan potretnya. Beat dengan `via`
+  (telepon, surat, layar, dan sebagainya) menampilkannya dalam bingkai berlabel.
+- Saat narasi, panggung kosong kecuali beat itu punya `show`. Compiler mengisi `show`
+  bila teksnya jelas menyebut tokoh yang sedang hadir; naskah bisa menimpanya.
+- Gambar yang gagal dimuat dicoba lagi menurut jeda `RETRY` dan saat koneksi pulih.
+  Selama itu potret memakai kelas `is-waiting`, yang menampilkan siluet dari CSS.
+  `sw.js` meneruskan kegagalan apa adanya dan tidak pernah membalas gambar kosong.
+- `castOf(key)` memakai jabatan terakhir di `titles` yang babnya sudah dibuka.
+
+### Indikator dan nilai
+
+`js/vn-rules.js` (`window.VN_RULES`) dipakai oleh mesin, compiler, dan
+`check-story.mjs`, jadi simulasi selalu menghitung dengan cara yang sama:
+
+- `apply(state, opsi)` menerapkan `i`, `l`, dan `t` sebuah opsi. Makin dekat ke 0 atau
+  100, makin kecil geraknya;
+- `enter(state, dari, ke)` dijalankan saat berkas baru dibuka: kepemimpinan surut saat
+  pindah tugas, ancaman bergerak ke tingkat wajar aktanya, dan ancaman 75 ke atas
+  menggerus dua indikator lain. Hasilnya tampil di kartu bab beserta sebabnya;
+- `fired(state, akta)` memberi id akhir pemberhentian bila integritas di bawah 20;
+- `mark(ketepatan, state)` menghitung nilai 0–100 dan predikatnya.
+
+### Kembali ke keputusan lama
+
+`markDecision()` mencatat keadaan sebelum setiap pilihan ke `state.trail`: bab, nomor
+keputusan, opsi yang diambil, poin, tiga indikator, dan panjang daftar flag, catatan,
+bab, tokoh, serta riwayat. `rewind(n)` mengembalikan semuanya dan membuka keputusan itu
+lagi. Daftar yang hanya bertambah cukup dipotong ke panjang lamanya, jadi simpanan
+tetap kecil.
 
 ### Gambar
 
@@ -127,10 +166,11 @@ berkas gambar:
 
 - `scene(bg, place, time)` memilih latar dari nama tempat dan jam kejadian,
   dengan cadangan per `@bg`;
-- `face(key, when)` memilih potret. `when` adalah bab (atau nomor akta, untuk
-  daftar tokoh). Urutannya: `OUTFIT` (pakaian khusus per bab), `RANKS` (seragam
-  protagonis menurut `@echelon` bab), lalu `AGES` (usia atau kenaikan pangkat
-  tokoh lain per akta);
+- `face(key, when, ending)` memilih potret. `when` adalah bab (atau nomor akta,
+  untuk daftar tokoh); `ending` kunci akhir cerita selama epilognya dimainkan.
+  Urutannya: `OUTFIT` (pakaian khusus per bab atau per akhir), `RANKS` (seragam
+  protagonis menurut `@echelon` bab), lalu `AGES` (usia, kenaikan pangkat, atau
+  pakaian sesudah berhenti dan ditahan, per akta);
 - `plate(file)` memberi letak papan nama kosong pada potret protagonis; mesin
   menulis nama pemain di sana dengan huruf kapital;
 - `clue(id)` memilih foto bukti; satu foto boleh dipakai beberapa bukti;
@@ -239,7 +279,7 @@ Kunci per profil (`<id>` = id profil aktif):
 | Kunci | Isi |
 | --- | --- |
 | `jaksa.vn.v3.profile.<id>` | Posisi permainan visual novel. |
-| `jaksa.vn.v3.meta.profile.<id>` | Saga yang terbuka, koleksi akhir, ketepatan terbaik, jumlah permainan. |
+| `jaksa.vn.v3.meta.profile.<id>` | Saga yang terbuka, koleksi akhir, ketepatan terbaik, nilai terbaik per saga (`marks`), jumlah permainan. |
 | `jaksa.v1.profile.<id>` | Progres mode klasik. |
 | `jaksa.vn.settings` | Pengaturan global (kecepatan teks). |
 
@@ -262,6 +302,10 @@ Save visual novel versi 12 (`v: 3`):
   "visited": [1101, 1102],
   "seenCast": ["endah", "dimas"],
   "log": [{ "who": "maya", "text": "..." }],
+  "logTotal": 412,
+  "trail": [[1101, 0, 2, 0, 0, 60, 50, 10, 0, 1, 1, 3, 9]],
+  "rewinds": 0,
+  "shift": [],
   "phase": "dialogue",
   "optionOrders": {},
   "outcome": null,
@@ -277,7 +321,7 @@ Save visual novel versi 12 (`v: 3`):
 dan mengisi field yang hilang dengan nilai bawaan. Save cerita lama
 (`jaksa.vn.v2…`, versi 11 ke bawah) tidak dipakai lagi karena struktur
 ceritanya berbeda total; progres mode klasik tetap utuh. Riwayat dialog yang
-disimpan dibatasi 80 baris terakhir.
+disimpan dibatasi 80 baris terakhir (160 selama permainan berjalan).
 
 Penyimpanan dipanggil saat render dialog, pilihan, akibat, bab baru, dan beat
 epilog; saat pengguna menekan simpan/jeda; dan saat dokumen menjadi `hidden`
@@ -301,10 +345,11 @@ atau memicu `pagehide`. Saat berpindah profil halaman dimuat ulang, dan flag
   sementara untuk mendeteksi `js/vn-data.js` yang basi, memeriksa struktur,
   lalu menyimulasikan permainan dengan aturan yang sama seperti mesin.
   Strategi: terbaik, terburuk, acak, campuran (dengan variasi jejak saga
-  sebelumnya), bertahan, dan integritas rendah, termasuk permainan penuh dari
-  Saga I sampai akhir final. Pemeriksaan gagal bila ada jalan buntu, data
+  sebelumnya), bertahan, integritas rendah, dan integritas yang terus ditekan,
+  termasuk permainan penuh dari Saga I sampai akhir final. Pemeriksaan gagal bila ada jalan buntu, data
   basi, akhir cepat yang tidak tercapai, perkenalan tokoh yang mengulang nama
-  atau jabatannya, atau "jaksa muda" yang bukan pangkat.
+  atau jabatannya, "jaksa muda" yang bukan pangkat, ucapan orang yang ditulis
+  sebagai narasi, atau indikator yang hanya bisa bergerak ke satu arah.
 - `python3 scripts/check_links.py` memeriksa tautan lokal dan checksum APK.
 - `npm run check:pwa` gagal bila tanda versi, daftar berkas di `sw.js`, ikon, atau
   ukuran di manifest tidak cocok dengan isi repositori.
@@ -363,6 +408,9 @@ ada. Untuk keystore sendiri, salin `android/keystore.properties.example`.
 - Mulai permainan baru, isi nama, baca kartu bab, maju beberapa dialog, pilih
   opsi, lalu muat ulang halaman; tombol **Lanjutkan** harus melanjutkan posisi
   terakhir.
+- Tekan **Ubah Pilihan** sesudah sebuah keputusan, lalu ulangi keputusan lama dari
+  **Riwayat → Keputusan**; poin dan indikator harus kembali seperti semula.
+- Ketuk ketiga meter; tab Rapor harus terbuka.
 - Buka Berkas dan periksa tab Bukti, Pohon Perkara, Karier, Tokoh, Glosarium,
   dan Riwayat.
 - Buka dialog jeda, pilih **Lanjut Baca**, lalu **Simpan & Keluar ke Judul**.

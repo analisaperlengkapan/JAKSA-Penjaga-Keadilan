@@ -15,16 +15,25 @@ const problems = [];
 const used = new Set(['img/latar/judul.webp', 'img/latar/akhir-terang.webp', 'img/latar/akhir-kelam.webp']);
 const use = (url, why) => { used.add(url); if (!fs.existsSync(path.join(ROOT, url))) problems.push(`tidak ada: ${url} (${why})`); };
 
+const beatsOf = (c) => [...c.beats, ...c.choices.flatMap((q) => [...(q.lead || []), ...q.options.flatMap((o) => o.react || [])]), ...(c.tail || [])];
+
 for (const c of D.chapters) {
   const key = M.scene(c.bg, c.place, c.time);
   if (process.argv.includes('--peta')) console.log(`${key.padEnd(18)} ${c.bg.padEnd(10)} ${c.id} ${c.place} · ${c.time}`);
   if (!M.places.some((p) => p[0].test(c.place))) problems.push(`bab ${c.id}: tempat "${c.place}" hanya memakai latar cadangan`);
   use(M.sceneUrl(key), `bab ${c.id}`);
+  // Perpindahan tempat di tengah bab: @place di antara dialog, sebelum keputusan, atau di epilog.
+  for (const b of [...beatsOf(c), ...c.choices]) {
+    if (!b.place && !b.time) continue;
+    const place = b.place || c.place;
+    if (!M.places.some((p) => p[0].test(place))) problems.push(`bab ${c.id}: tempat "${place}" hanya memakai latar cadangan`);
+    use(M.sceneUrl(M.scene(c.bg, place, b.time || c.time)), `bab ${c.id}`);
+  }
 }
 M.sagaCover.filter(Boolean).forEach((k) => use(M.sceneUrl(k), 'sampul saga'));
 // Potret mengikuti jabatan dan pakaian di setiap bab; kepala kecil dipakai daftar tokoh dan Pohon Perkara.
 for (const c of D.chapters) {
-  for (const k of new Set(['you', ...[...c.beats, ...c.choices.flatMap((q) => [...(q.lead || []), ...q.options.flatMap((o) => o.react || [])]), ...(c.tail || [])].map((b) => b.who).filter((w) => D.cast[w])])) use(M.faceUrl(M.face(k, c)), `tokoh ${k} di bab ${c.id}`);
+  for (const k of new Set(['you', ...beatsOf(c).flatMap((b) => [b.who, b.show]).filter((w) => D.cast[w])])) use(M.faceUrl(M.face(k, c)), `tokoh ${k} di bab ${c.id}`);
   if (M.face('you', c) === 'you' && !/· Ajun Jaksa Madya ·/.test(c.echelon)) problems.push(`bab ${c.id}: jabatan "${c.echelon}" belum punya potret`);
 }
 for (const [where, b] of [...D.endings.flatMap((e) => e.epilogue.map((x) => [`akhir ${e.id}`, x])), ...D.callbacks.map((x) => ['epilog bersama', x])]) {
@@ -32,6 +41,38 @@ for (const [where, b] of [...D.endings.flatMap((e) => e.epilogue.map((x) => [`ak
   if (!b.place) continue;
   if (!M.places.some((p) => p[0].test(b.place))) problems.push(`${where}: tempat "${b.place}" hanya memakai latar cadangan`);
   use(M.sceneUrl(M.scene('', b.place, b.time)), where);
+}
+// Tokoh di epilog memakai potret menurut bab terakhir sebelum akhir itu, atau pakaian khusus akhir itu.
+for (const e of D.endings) {
+  const from = D.chapters.filter((c) => c.choices.some((q) => q.options.some((o) => o.end === e.id)));
+  const last = D.chapters.filter((c) => !c.branch && (!e.saga || c.saga === e.saga)).pop();
+  for (const c of from.length ? from : [last]) for (const b of e.epilogue) for (const k of [b.who, b.show]) if (D.cast[k]) use(M.faceUrl(M.face(k, c, e.id)), `akhir ${e.id}`);
+}
+// Tanda pangkat dan tanda jabatan pada potret harus cocok dengan jabatan yang tertulis di bab yang sama.
+const POST = {
+  endah: /^Kepala Kejaksaan Negeri/, 'endah-wakajati': /^Wakil Kepala Kejaksaan Tinggi/, 'endah-2': /^(Mantan )?Kepala Kejaksaan Tinggi/,
+  'dimas-calon': /^Calon Jaksa/, dimas: /^Jaksa Fungsional/, 'dimas-2': /^Jaksa Fungsional/, 'dimas-3': /^Jaksa Fungsional/,
+  'dimas-gb': /^Jaksa ·/, 'dimas-4': /^Kepala Subdirektorat/, 'dimas-5': /^Mantan/,
+  maya: /^Kepala Seksi/, 'maya-kasubdit': /^Kepala Subdirektorat/, 'maya-2': /^Direktur/, 'maya-3': /^Direktur/,
+  sari: /^Pengelola Barang Bukti/, 'sari-2': /^Bidang Pemulihan Aset/, reza: /^Kepala Seksi/, 'reza-2': /^Mantan/,
+  rusdi: /^Kepala Kejaksaan Negeri/, 'rusdi-2': /^Jaksa Fungsional/, ningsih: /^Kepala Seksi/, 'ningsih-2': /^Kepala Kejaksaan Negeri/,
+  fadli: /^Kepala Seksi/, 'fadli-2': /^Jaksa ·/, andi: /^Jaksa Fungsional/, gunadi: /^Kepala Kejaksaan Tinggi/, meilani: /^Asisten/, yusran: /^Asisten/,
+  hasan: /^Jaksa Agung Muda/, johan: /^Wakil Jaksa Agung/, 'johan-tahanan': /^Mantan/, arief: /^Jaksa Agung Republik/, 'arief-sipil': /^Mantan/
+};
+const order = D.chapters.map((c) => c.id);
+const roles = (k, id) => {
+  let out = [D.cast[k].role];
+  for (const t of D.titles[k] || []) {
+    if (typeof t.from !== 'number' || order.indexOf(t.from) > order.indexOf(id)) continue;
+    out = t.when || t.if || t.cond ? [...out, t.role] : [t.role];
+  }
+  return out;
+};
+for (const c of D.chapters) {
+  for (const k of new Set(beatsOf(c).flatMap((b) => [b.who, b.show]).filter((w) => D.cast[w]))) {
+    const file = M.face(k, c);
+    if (POST[file] && !roles(k, c.id).some((r) => POST[file].test(r))) problems.push(`bab ${c.id}: potret ${file} tidak cocok dengan jabatan "${roles(k, c.id).join(' / ')}"`);
+  }
 }
 use(M.faceUrl('you'), 'layar judul');
 for (const k of Object.keys(D.cast)) for (const f of M.ages[k] ? M.ages[k].map((a) => a[1]) : [k]) { use(M.faceUrl(f), `tokoh ${k}`); use(M.thumbUrl(f), `tokoh ${k}`); }

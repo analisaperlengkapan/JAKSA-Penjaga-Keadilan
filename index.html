@@ -20,7 +20,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="JAKSA">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <link rel="stylesheet" href="vn.css?v=758aae8e">
+  <link rel="stylesheet" href="vn.css?v=15b55ece">
   <link rel="stylesheet" href="profile.css?v=34fb9f20">
   <link rel="stylesheet" href="pwa.css?v=8820377d">
 </head>
@@ -91,11 +91,11 @@
           <div class="hud-progress" id="hud-progress" aria-hidden="true"></div>
         </div>
         <div class="hud-stats">
-          <div class="meters" aria-label="Statistik">
-            <div class="meter integrity"><span>Integritas</span><b id="v-integrity">60</b><i id="m-integrity"></i></div>
-            <div class="meter leadership"><span>Kepemimpinan</span><b id="v-leadership">50</b><i id="m-leadership"></i></div>
-            <div class="meter threat"><span>Ancaman</span><b id="v-threat">10</b><i id="m-threat"></i></div>
-          </div>
+          <button class="meters" type="button" data-open="report" aria-label="Integritas, kepemimpinan, dan ancaman. Buka rapor">
+            <span class="meter integrity"><span>Integritas</span><b id="v-integrity">60</b><i id="m-integrity"></i></span>
+            <span class="meter leadership"><span>Kepemimpinan</span><b id="v-leadership">50</b><i id="m-leadership"></i></span>
+            <span class="meter threat"><span>Ancaman</span><b id="v-threat">10</b><i id="m-threat"></i></span>
+          </button>
           <p class="counters"><span>Poin <b id="v-score">0</b></span><span>Bukti <b id="v-clues">0</b></span><span>Benang <b id="v-threads">0</b></span></p>
         </div>
       </header>
@@ -203,9 +203,10 @@
 
   <script src="js/audio.js?v=1f14feb6"></script>
   <script src="js/profile.js?v=7c8a32e1"></script>
-  <script src="js/vn-data.js?v=c1490798"></script>
-  <script src="js/vn-media.js?v=1e3bb427"></script>
-  <script src="js/vn.js?v=0408b9e0"></script>
+  <script src="js/vn-data.js?v=e5b6c3a1"></script>
+  <script src="js/vn-rules.js?v=1564ed0b"></script>
+  <script src="js/vn-media.js?v=f169ae14"></script>
+  <script src="js/vn.js?v=3fe91e00"></script>
   <script src="js/pwa.js?v=d7f9712e"></script>
 </body>
 </html>

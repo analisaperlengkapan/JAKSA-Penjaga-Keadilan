@@ -29,6 +29,7 @@ danakilat | Bram Sasongko | BS | Kepala Legal · PT Kilat Data Nusantara (DanaKi
 kobra | Bambang "Kobra" Sukirno | KB | Penagih utang · PT Garda Tagih | Penagih Utang | #7d6b58 | cap beard | Dibayar untuk menagih. Lebih sering mengancam.
 saptono | Saptono Adi | SA | Jaksa senior · pembimbing praktik PPPJ · Kejari Lembah Sari | Jaksa Pembimbing | #b8a27a | suit grey mustache | Dua puluh delapan tahun menuntut, dan masih menulis setiap tuntutan dengan pensil lebih dulu.
 kosim | Kosim Rahmat | KR | Pengelola Barang Bukti · Kejari Lembah Sari | Pengelola Barang Bukti | #9a8f6e | cap mustache | Ramah, cepat, dan selalu kekurangan satu tanda tangan.
+pemeriksa | Pemeriksa Pengawasan | PP | Pemeriksa · Bidang Pengawasan | Pemeriksa Pengawasan | #8b8478 | glasses | Bertanya pelan, mencatat lambat, dan tidak pernah mengulang pertanyaan yang sama.
 @@END
 
 @@SAGA 1 | Akar Serabut | Dasar | Kejaksaan Negeri Waringin, kota kecil tempat semua orang saling kenal. Perkara yang sampai ke mejamu kecil-kecil. Justru pada perkara kecil, kata para jaksa senior, orang paling mudah salah.
@@ -49,7 +50,7 @@ kosim | Kosim Rahmat | KR | Pengelola Barang Bukti · Kejari Lembah Sari | Penge
 @@NODE mirah_korban | Bu Sumirah | 1 | Dilaporkan mencuri cabai miliknya sendiri | ?perkara_mirah_dihentikan|b_tanggal_banjir
 
 === 1100 | Sumpah Jaksa
-@place Kejari Lembah Sari · Ruang Barang Bukti
+@place Kejari Lembah Sari · Ruang Jaksa
 @time Tahun 0 · Minggu terakhir praktik kerja PPPJ
 @bg archive
 @echelon Calon Jaksa · CPNS golongan III/a · Kejari Lembah Sari (praktik PPPJ)
@@ -62,13 +63,17 @@ narrator: Tiga minggu lagi kamu mengucapkan sumpah jaksa. Sampai hari itu tiba, 
 saptono: {nama}, hari ini kamu tidak ikut sidang. Baca daftar barang bukti yang dimusnahkan kemarin, cocokkan dengan registernya, lalu ringkas jadi satu halaman.
 saptono: Membosankan, saya tahu. Justru karena itu kejahatan betah tinggal di sana. Tidak ada yang mau menengok.
 dimas: Saya dapat tugas memfotokopi putusan. Seratus dua belas halaman. Kalau saya tidak kembali, kabari ibu saya bahwa anaknya gugur sebagai pahlawan administrasi.
+@place Kejari Lembah Sari · Ruang Barang Bukti
 narrator: Ruang barang bukti berbau debu, plastik segel, dan obat nyamuk bakar. Penjaganya, Pak Kosim, hafal isi setiap rak tanpa membuka register. Ia sedang merapikan sebuah map biru.
 kosim: Nah, kebetulan. Tolong teken di sini, Dik. Saksi pemusnahan kurang satu. Yang seharusnya teken cuti mendadak.
 kosim: Pemusnahannya kemarin, di halaman belakang. Ganja tiga kilo, dua puluh ponsel, satu senapan angin. Semua sudah dibakar dan digiling. Fotonya lengkap. Cuma formalitas.
 narrator: Kemarin kamu seharian di ruang sidang, mencatat tuntutan Pak Saptono kata demi kata. Kamu tidak melihat api apa pun.
 kosim: Semua calon jaksa sebelum kamu juga teken. Masa saya harus menunggu seminggu cuma gara-gara satu paraf?
 narrator: Di kolom "Saksi II", namamu sudah diketik rapi. Rupanya kehadiranmu kemarin sudah diputuskan tanpa perlu bertanya kepadamu.
+@place Gudang Beras Rengasgede
+@time Tujuh belas tahun lalu
 narrator: Bapakmu dulu juru tulis gudang beras di Rengasgede. Suatu sore ia meneken tanda terima empat puluh ton beras yang tidak pernah ia lihat, karena kepala gudangnya bilang itu cuma formalitas. Kamu delapan tahun waktu itu. Delapan bulan lamanya Ibu menyebut penjara sebagai "tempat kerja Bapak yang baru".
+@place Kejari Lembah Sari · Ruang Barang Bukti
 ? Pak Kosim menyodorkan pulpen yang sudah terbuka tutupnya. Apa yang kamu lakukan?
 * [10 i+3 l+1 +sumpah_bersih] Tolak dengan sopan, karena kamu tidak hadir dan tidak bisa bersaksi. Tawarkan mencocokkan daftar pemusnahannya dengan register.
 > Kosim mendengus, tetapi membiarkanmu membuka register. Di halaman ketiga kamu berhenti. Register mencatat dua puluh dua ponsel; berita acara pemusnahan hanya dua puluh. Dua ponsel lenyap di antara dua dokumen yang ditulis tangan yang sama.
@@ -79,16 +84,18 @@ narrator: Bapakmu dulu juru tulis gudang beras di Rengasgede. Suatu sore ia mene
 > "Ya sudah, tanya saja," kata Kosim, lalu menutup map lebih cepat dari yang perlu. Saat kamu kembali bersama Pak Saptono, map biru itu sudah tidak ada di meja.
 ! Bertanya kepada pembimbing adalah langkah aman bagi calon jaksa yang belum berwenang. Tetapi menunda tanpa mengamankan dokumen memberi waktu bagi orang lain untuk merapikan jejak.
 < you: Sebentar, Pak. Pak Saptono suka tersinggung kalau saya meneken apa pun tanpa bilang.
-* [0 i-4 +sumpah_teken] Teken saja. Kamu masih calon, tanda tangan saksi kedua hanya formalitas, dan Pak Kosim yang bertanggung jawab atas isinya.
+* [0 i-4 l-2 +sumpah_teken] Teken saja. Kamu masih calon, tanda tangan saksi kedua hanya formalitas, dan Pak Kosim yang bertanggung jawab atas isinya.
 > Tanda tanganmu kecil dan rapi di kolom "Saksi II". Kosim menepuk bahumu. "Nah, begitu. Cepat belajar." Malamnya, saat menyusun ringkasan untuk Pak Saptono, kamu memandangi foto pemusnahan itu lagi. Tidak ada satu ponsel pun di dalam api.
 ! Formalitas adalah tempat favorit penyimpangan. Tanda tangan saksi menjamin bahwa peristiwa itu benar terjadi. Tanpa kehadiran, tanda tangan itu adalah kebohongan dengan namamu di bawahnya.
 < you: Di sini, Pak?
 < kosim: Di situ. Yang jelas tulisannya, biar tidak dikira orang lain.
+@place Aula Pelantikan · Kursi Tunggu
+@time Tiga minggu kemudian · Pagi
 narrator: Ibu datang dengan bus malam, membawa seragam cokelatmu di dalam sarung bantal supaya tidak kusut. Penjahit dinas memasang kancing ketiganya miring dua milimeter. Ibu tidak bisa memaafkannya. Sekarang ia duduk di kursi tunggu aula dengan jarum di bibir.
 ibu: Dari luar tidak kelihatan, memang. Tapi jahitan yang baik dilihat dari dalam, {nama}. Yang luar itu untuk orang. Yang dalam untuk yang memakai.
 you: Bu, upacaranya dua puluh menit lagi.
 ibu: Negara bisa menunggu satu kancing.
-narrator: Dari ujung lorong, Pak Saptono berjalan mendekat. Ia tidak membawa apa-apa di tangannya, dan justru itu yang membuatmu gugup.
+narrator @saptono: Dari ujung lorong, Pak Saptono berjalan mendekat. Ia tidak membawa apa-apa di tangannya, dan justru itu yang membuatmu gugup.
 ? Tiga minggu kemudian, pagi hari pelantikan. Sebelum upacara, Pak Saptono menanyakan map biru itu. Apa jawabanmu?
 * [10 i+2 l+1 ?sumpah_bersih +sumpah_lapor +sumpah_w] Serahkan catatan tertulis tentang selisih dua ponsel, disertai halaman register dan berita acara yang tidak kamu tandatangani.
 > Pak Saptono membaca catatanmu dengan jari menyusuri tiap baris, lalu memasukkannya ke amplop untuk Kepala Kejari dan bidang pengawasan. Seminggu setelah pelantikan, kabar menyusul: dua ponsel itu ditemukan di konter servis milik keponakan Kosim. Satu masih menyimpan kontak bernama "W. Notaris". Di aula, kamu mengucapkan sumpah jaksa dengan suara yang tidak gemetar.
@@ -102,6 +109,8 @@ narrator: Dari ujung lorong, Pak Saptono berjalan mendekat. Ia tidak membawa apa
 * [0 i-3 +sumpah_diam] Diam. Hari ini hari pelantikanmu, sebentar lagi kamu ditempatkan di kabupaten lain, dan map itu urusan Kejari Lembah Sari.
 > "Tidak ada apa-apa, Pak." Pak Saptono mengangguk, tetapi matanya tinggal sedetik lebih lama di wajahmu. Kamu mengucapkan sumpah jaksa dengan lancar; hanya kata "jujur" yang terasa lebih panjang dari kata-kata lainnya. Di bus menuju tempat tugas pertamamu, kamu baru sadar: "itu urusan orang lain" adalah keputusan pertamamu sebagai jaksa.
 ! Jaksa yang mengetahui dugaan penyimpangan barang bukti wajib melaporkannya, dan pindah tempat tugas tidak menghapus apa yang sudah diketahui. Kebohongan atau diam di hari pertama menjadi utang yang biasanya ditagih oleh orang yang paling tidak kamu harapkan.
+@place Halaman Aula Pelantikan
+@time Tiga minggu kemudian · Siang
 narrator: Setelah upacara, Ibu merapikan kerahmu di halaman aula, lalu berhenti dan membaca papan nama di dadamu, pelan, huruf demi huruf.
 ibu: Jaksanya Bapak dulu tidak pernah menatap Bapak. Sidangnya empat belas menit. Ibu hitung pakai jam dinding pengadilan.
 ibu: Jadi kalau nanti kamu menuntut orang, lihat dulu mukanya. Tanya dia sudah makan atau belum. Itu saja pesan Ibu. Sisanya kan sudah diajari negara.
@@ -113,7 +122,9 @@ ibu: Jadi kalau nanti kamu menuntut orang, lihat dulu mukanya. Tanya dia sudah m
 @bg office
 @focus Penunjukan jaksa dan tahap prapenuntutan setelah SPDP diterima.
 @note SPDP perkara pencurian di Pasar Kembang masuk. Jaksa yang ditunjuk mengikuti perkembangan penyidikan sejak awal agar berkas yang dilimpahkan memenuhi syarat formil dan materiil.
+@place Kejari Waringin · Halaman Depan
 narrator: Tiga minggu setelah sumpah, SK penempatan mengirimmu ke kota yang harus kamu cari dulu di peta: Waringin. Hujan pagi membuat papan nama Kejaksaan Negerinya berkilat, dan sepatu dinasmu masih terlalu keras untuk dipakai berjalan.
+@place -
 endah: Jaksa {nama}? Masuklah. Selamat datang di kota yang semua orangnya saling kenal, termasuk orang-orang yang seharusnya tidak saling kenal.
 dimas: Saya ditempatkan di sini juga. Diklat bareng, praktik bareng, sekarang satu ruangan. Nilai akhir kita beda tipis, dan beda tipisnya ke arahmu, sayangnya.
 endah: Hari ini kalian bukan lagi peserta diklat. Satu paraf kalian bisa membuat orang pulang ke rumah atau tidur di tahanan.
@@ -140,10 +151,12 @@ endah: "Paling-paling." Kalimat yang sudah memenjarakan banyak orang yang salah.
 < endah: Kamu mau menelepon siapa?
 < you: Pelapornya, Bu. Supaya dia tenang.
 < endah: Yang perlu ditenangkan biasanya bukan pihak yang melapor.
+@place Kos Jaksa · Ruang Tamu
+@time Minggu malam · 20.00
 narrator: Minggu malam, telepon di ruang tamu kos berdering pukul delapan tepat. Di ujung sana, bunyi mesin jahit berhenti.
-ibu: Sudah punya perkara?
+ibu @telepon: Sudah punya perkara?
 you: Sudah, Bu. Pencurian cabai. Dua belas kilo. Tersangkanya ibu-ibu, enam puluh dua tahun.
-ibu: Dua belas kilo itu berat, lho, untuk orang seumur itu. Masa maling pilih barang yang tidak bisa dibawa lari?
+ibu @telepon: Dua belas kilo itu berat, lho, untuk orang seumur itu. Masa maling pilih barang yang tidak bisa dibawa lari?
 narrator: Kamu membuka mulut untuk menjelaskan bahwa unsur pencurian tidak mensyaratkan kemampuan berlari. Lalu kamu menutupnya lagi, dan menulis kalimat Ibu di sampul map.
 
 === 1102 | Berkas Bu Mirah
@@ -178,7 +191,7 @@ you: Kalau barangnya milik sendiri, unsur mengambil barang milik orang lain tida
 < dimas: Secepat itu?
 < you: Pengakuannya ada, Dim.
 < dimas: Pengakuan mengambil. Bukan pengakuan mencuri.
-* [0 i-3 t+2 +vonis_dini +mirah_ditahan ->1152] Nyatakan lengkap, dan minta Bu Mirah ditahan karena pedagang tanpa lapak tetap mudah berpindah tempat.
+* [0 i-3 t+2 l-1 +vonis_dini +mirah_ditahan ->1152] Nyatakan lengkap, dan minta Bu Mirah ditahan karena pedagang tanpa lapak tetap mudah berpindah tempat.
 > Penahanan diajukan. Malam itu seorang perempuan enam puluh dua tahun tidur di sel karena dua karung cabai.
 ! Penahanan harus memenuhi syarat dan alasan yang sah serta proporsional. Menahan lansia untuk perkara bernilai kecil tanpa alasan kuat bertentangan dengan asas kebutuhan.
 < mirah: Ditahan? Tapi cucu saya di rumah sendirian, Nak. Siapa yang membukakan pintu kalau dia pulang mengaji?
@@ -233,7 +246,7 @@ metro: Kalau semuanya begitu, Pak, saya periksa semuanya. Saya bawa bekal.
 < yoga: Pak Jaksa, kameranya diturunkan dulu. Ini pasar, bukan panggung.
 < you: Kalau seluruh pasar melihat, dia tidak bisa mengganti timbangannya.
 < yoga: Betul. Pengacaranya juga ikut melihat.
-* [2 i-1] Bawa timbangan ke kantor sendiri sekarang juga. Kalau ditinggal semalam, barang itu pasti hilang.
+* [2 i-1 l-1] Bawa timbangan ke kantor sendiri sekarang juga. Kalau ditinggal semalam, barang itu pasti hilang.
 > Timbangan aman di mejamu, tetapi tanpa berita acara penyitaan. Yoga menghela napas panjang. "Itu barang bukti, bukan oleh-oleh."
 ! Jaksa tidak menyita barang bukti tanpa prosedur. Barang yang dipindahkan tanpa catatan rentan dipersoalkan keasliannya.
 < you: Bantu saya angkat. Malam ini juga masuk kantor.
@@ -241,11 +254,11 @@ metro: Kalau semuanya begitu, Pak, saya periksa semuanya. Saya bawa bekal.
 narrator: Kabar tentang timbangan itu berjalan lebih cepat daripada truk sayur. Dalam sepuluh menit, tiga lapak di ujung blok mendadak menurunkan harga cabai.
 you: Pak Yoga, pemuda bawang itu. Sudah tiga kali dia mau bicara, dan sudah tiga kali dia mengikat bawang yang sama.
 ? Pemuda penjual bawang tampak ingin bicara. Bagaimana kamu mendekatinya?
-* [10 i+1 ->1151] Temui ia bersama penyidik setelah pasar sepi, dan tawarkan perlindungan bila ia bersedia bersaksi secara resmi.
+* [10 i+1 t-1 ->1151] Temui ia bersama penyidik setelah pasar sepi, dan tawarkan perlindungan bila ia bersedia bersaksi secara resmi.
 > Ia menulis sesuatu di kertas pembungkus bawang dan menyelipkannya ke tangan Yoga: "Musala belakang. Jam sebelas."
 ! Saksi yang takut perlu pendekatan yang aman. Keterangan saksi dicatat penyidik, dan perlindungan dapat dimintakan kepada LPSK bila ada ancaman serius.
 < you: Mas tidak perlu bicara di sini. Cukup beri tahu Pak Yoga, jam berapa pasar ini benar-benar sepi.
-* [4] Panggil semua pedagang Blok C ke kantor polisi besok pagi, supaya tidak ada yang merasa ditunjuk sendirian.
+* [4 l-1] Panggil semua pedagang Blok C ke kantor polisi besok pagi, supaya tidak ada yang merasa ditunjuk sendirian.
 > Besok paginya hanya dua pedagang datang, dan keduanya tidak tahu apa-apa. Pemuda penjual bawang tidak termasuk.
 ! Pemanggilan massal di tengah tekanan membuat saksi takut. Pendekatan individual yang aman biasanya menghasilkan keterangan yang lebih jujur.
 < you: Besok pagi semua pedagang Blok C kita minta keterangan. Semua. Biar adil.
@@ -269,7 +282,7 @@ yoga: Ini lain dengan buku yang dia serahkan ke kami. Yang ini jujur.
 udin [?b_buku_rapi]: Yang diserahkan itu disalin semalam suntuk, Pak. Keponakannya yang menulis. Upahnya nasi goreng, makanya halaman belakangnya berminyak.
 udin: Kalau dia tahu saya kasih ini, lapak saya habis. Istri saya baru melahirkan bulan lalu.
 ? Buku utang itu bisa membalik perkara, dan membahayakan orang yang menyimpannya. Bagaimana kamu memakainya?
-* [10 i+2 +b_buku_utang +udin_dilindungi] Minta penyidik menyita buku itu secara sah, dan bantu Udin mengajukan perlindungan.
+* [10 i+2 t-2 +b_buku_utang +udin_dilindungi] Minta penyidik menyita buku itu secara sah, dan bantu Udin mengajukan perlindungan.
 > Buku utang masuk berita acara penyitaan. Udin pulang dengan nomor petugas perlindungan di saku dan punggung yang sedikit lebih tegak.
 ! Buku utang asli adalah surat yang dapat menjadi alat bukti. Saksi yang terancam dapat mengajukan perlindungan kepada LPSK berdasarkan UU 31/2014.
 < udin: Kalau saya kenapa-kenapa, lapak saya siapa yang jaga?
@@ -279,7 +292,7 @@ udin: Kalau dia tahu saya kasih ini, lapak saya habis. Istri saya baru melahirka
 ! Salinan foto membantu penyidikan, tetapi kekuatan pembuktiannya lebih lemah bila aslinya tidak disita dan diuji.
 < you: Saya foto dulu, lalu buku ini kembali ke tempatnya sebelum subuh. Dia tidak akan tahu.
 < yoga: Hakim nanti juga tidak akan tahu, Pak. Dari mana foto itu berasal, maksud saya.
-* [0 i-2 t+5 +udin_terbuka] Minta Udin bersaksi langsung di depan Darto besok pagi. Keterangan yang diucapkan terbuka lebih sulit dibantah.
+* [0 i-2 t+5 l-2 +udin_terbuka] Minta Udin bersaksi langsung di depan Darto besok pagi. Keterangan yang diucapkan terbuka lebih sulit dibantah.
 > Udin pucat. Dua hari kemudian lapaknya dibongkar dengan alasan "tunggakan retribusi".
 ! Mengonfrontasi saksi rentan dengan terlapor tanpa perlindungan membahayakan saksi dan bisa menghilangkan keterangannya.
 < udin: Di depan dia? Besok Bapak pulang ke kantor. Saya besok buka lapak di sebelahnya.
@@ -292,8 +305,8 @@ udin: Kalau dia tahu saya kasih ini, lapak saya habis. Istri saya baru melahirka
 @focus Pembuktian di persidangan dan kewajiban penuntut umum menyatakan bila dakwaan tidak terbukti.
 @note Perkara Bu Mirah sampai di sidang. Keterangan pelapor bisa diuji silang dengan fakta yang kamu ketahui. Jaksa mewakili kepentingan hukum, bukan mengejar kemenangan.
 @puzzle Fakta apa yang membuat keterangan Darto mustahil?
-narrator [?mirah_ditahan]: Bu Mirah masuk ruang sidang dengan rompi tahanan yang kebesaran. Tangannya gemetar memegang tasbih plastik.
-narrator [!mirah_ditahan]: Bu Mirah masuk ruang sidang dengan kebaya lusuh terbaiknya. Ia memegang tasbih plastik sangat erat.
+narrator @mirah [?mirah_ditahan]: Bu Mirah masuk ruang sidang dengan rompi tahanan yang kebesaran. Tangannya gemetar memegang tasbih plastik.
+narrator @mirah [!mirah_ditahan]: Bu Mirah masuk ruang sidang dengan kebaya lusuh terbaiknya. Ia memegang tasbih plastik sangat erat.
 bantuan: Berkas klien saya baru sampai kemarin sore, Yang Mulia. Satu malam untuk membaca nasib seseorang. Kami tetap akan membela sebaik-baiknya.
 hakim [?berkas_terburu]: Penuntut umum, berkas ini diteliti berapa lama?
 you [?berkas_terburu]: Satu hari, Yang Mulia.
@@ -319,7 +332,7 @@ hakim: Penuntut umum, ada pertanyaan untuk saksi?
 > Darto menyebut dua anak buahnya. Keduanya hadir minggu depan dan bercerita dengan kalimat yang nyaris sama.
 ! Pertanyaan terbuka tanpa fakta pembanding memberi kesempatan saksi memperkuat versinya sendiri.
 hakim: Penuntut umum, sebelum sampai ke tuntutan, majelis ingin bertanya sekali saja. Saudara masih yakin dengan dakwaan ini?
-narrator: Bu Mirah tidak memandang hakim. Ia memandangmu. Tujuh belas tahun lalu, di ruang sidang lain, Bapak menunggu seseorang di mejamu mengangkat kepala.
+narrator @mirah: Bu Mirah tidak memandang hakim. Ia memandangmu. Tujuh belas tahun lalu, di ruang sidang lain, Bapak menunggu seseorang di mejamu mengangkat kepala.
 ? Apa yang kamu ajukan dalam tuntutan?
 * [10 i+3 ?b_tanggal_banjir +perkara_mirah_dihentikan +darto_diproses ->1105] Ajukan tuntutan bebas, dan laporkan dugaan keterangan palsu Darto.
 > Ruang sidang hening. Lalu Bu Mirah tertawa kecil di tengah tangisnya, seperti lupa bagaimana caranya lega. Majelis membebaskannya seminggu kemudian.
@@ -358,8 +371,8 @@ darto: Damai itu murah, Bu. Penjara lebih mahal.
 darto [?video_viral]: Dan video itu tolong dihapus, Pak Jaksa. Enam ribu orang menonton timbangan saya. Beli rokok saja saya ditanya jarumnya lurus atau tidak.
 dimas: Kalau dilihat dari daftar syarat, keadilan restoratif bisa: ancaman pidananya di bawah lima tahun, tersangka belum pernah dihukum, kerugiannya kecil.
 endah: Dari daftar syarat. Tetapi keadilan restoratif mengandaikan ada pelaku dan korban. Di meja ini, siapa sebenarnya korbannya?
-narrator [?b_timbangan]: Di depanmu tergeletak berita acara penera: timbangan Darto dimodifikasi untuk mencurangi petani dan pedagang selama berbulan-bulan.
-narrator [!b_timbangan]: Kamu tidak punya hasil pemeriksaan timbangan. Yang ada hanya cerita Bu Mirah dan buku Darto yang terlalu rapi.
+narrator @- [?b_timbangan]: Di depanmu tergeletak berita acara penera: timbangan Darto dimodifikasi untuk mencurangi petani dan pedagang selama berbulan-bulan.
+narrator @- [!b_timbangan]: Kamu tidak punya hasil pemeriksaan timbangan. Yang ada hanya cerita Bu Mirah dan buku Darto yang terlalu rapi.
 ? Apa sikapmu sebagai penuntut umum?
 * [10 i+3 l+2 ?b_timbangan +perkara_mirah_dihentikan +darto_diproses] Hentikan penuntutan karena perbuatannya bukan tindak pidana, dan teruskan temuan timbangan serta utang berbunga sebagai perkara Darto.
 > Darto berdiri terlalu cepat sampai kursinya terguling. Pengacaranya menarik lengannya. Bu Mirah memegang tanganmu dengan dua tangan yang kasar dan dingin.
@@ -374,7 +387,7 @@ narrator [!b_timbangan]: Kamu tidak punya hasil pemeriksaan timbangan. Yang ada 
 > Bu Mirah menunduk dan meminta maaf atas sesuatu yang bukan kesalahannya. Darto menyalaminya seperti pemenang lomba.
 ! Keadilan restoratif bukan alat memaksa pihak lemah mengaku salah. Bila perbuatan bukan tindak pidana, penghentianlah yang tepat.
 < mirah: Saya harus bilang apa, Nak? Maaf sudah mengambil punya saya sendiri?
-* [0 i-3 +mirah_dituntut ->1152] Tetap limpahkan ke pengadilan. Berkasnya sudah dinyatakan lengkap, dan yang berwenang memutus salah atau tidak adalah hakim.
+* [0 i-3 l-1 +mirah_dituntut ->1152] Tetap limpahkan ke pengadilan. Berkasnya sudah dinyatakan lengkap, dan yang berwenang memutus salah atau tidak adalah hakim.
 > Berkas dilimpahkan. Rosa Damanik dari Posbakum menerima berkas pembelaan sehari sebelum sidang.
 ! Penuntut umum tidak boleh melimpahkan perkara yang ia sendiri ragukan. Kewenangan penuntutan disertai tanggung jawab menyaring perkara.
 < endah: Benar, hakim yang memutus. Tetapi yang mengantar orang ini ke depan hakim adalah kamu.
@@ -393,13 +406,14 @@ narrator [!darto_diproses]: Dua bulan kemudian, Blok C kembali seperti biasa. Da
 mirah [?perkara_mirah_dihentikan]: Nak Jaksa, ini cabai. Bukan suap, ya. Cabai saya sendiri, ditimbang pakai timbangan yang benar.
 mirah [?mirah_dihukum_ringan]: Saya tidak dipenjara, Nak. Tapi orang-orang masih memanggil saya maling. Itu lebih lama dari penjara.
 udin [?udin_dilindungi]: Lapak saya aman. Petugas perlindungan masih menelepon tiap minggu. Terima kasih sudah tidak membuat saya jadi tumbal.
+@place Kejari Waringin · Ruang Seksi Tindak Pidana Umum
 yoga: Saya dengar Darto mau "berterima kasih" juga. Pengacaranya titip amplop di pos satpam kantormu. Tebalnya bukan main.
 you: Diantar jam berapa, Pak Yoga? Dan satpamnya sempat menandatangani sesuatu?
 yoga: Jam enam, waktu ganti piket. Orang begini selalu hafal jam ganti piket.
 endah: Perkara ini tidak punya dalang, {nama}. Tidak ada jaringan, tidak ada pejabat besar. Hanya satu orang serakah dan satu timbangan yang dicongkel. Kadang kejahatan memang sesederhana itu.
 endah: Tetapi cara kita menangani perkara kecil menentukan apakah orang percaya kepada kita ketika perkara besar datang.
 ? Amplop dari pengacara Darto menunggu di pos satpam, belum dibuka. Apa yang kamu lakukan?
-* [10 i+3 +tolak_amplop_darto] Tolak, catat, dan laporkan kepada pimpinan dan pengawasan.
+* [10 i+3 t-2 +tolak_amplop_darto] Tolak, catat, dan laporkan kepada pimpinan dan pengawasan.
 > Amplop dikembalikan dengan berita acara. Endah menandatanganinya tanpa komentar, tetapi pagi berikutnya ia menyapamu lebih dulu.
 ! Gratifikasi yang berhubungan dengan jabatan wajib ditolak atau dilaporkan. Melapor juga melindungi dirimu dari tuduhan di kemudian hari.
 < you: Jangan dibuka. Catat jamnya, foto segelnya, lalu kembalikan di depan dua saksi. Saya yang menulis laporannya.
@@ -426,6 +440,8 @@ narrator: Endah membuka agendanya. Kamu baru memperhatikan bahwa ia selalu melew
 > Endah mengangkat alis. "Banyak yang berpikir begitu. Itu sebabnya berkas kita tidak pernah habis."
 ! Penerangan dan penyuluhan hukum termasuk tugas Kejaksaan. Jaksa tidak hanya menunggu perkara.
 < you: Jaksa kita cuma sembilan, Bu. Perkara yang masuk saja belum terkejar.
+@place Kejari Waringin · Ruang Seksi Tindak Pidana Umum
+@time Bulan ke-4 · Kamis malam
 narrator: Bulan keempat, hujan berhenti. Pada suatu Kamis malam Endah menerima telepon di lorong dan tidak bicara selama hampir satu menit. Setelah menutupnya, ia menulis satu baris di agenda, lalu menulis baris yang sama sekali lagi.
 endah: {nama}. Besok pagi, ruang tunggu anak. Umurnya enam belas.
 
@@ -467,7 +483,7 @@ endah: Yang menelepon saya lebih banyak. Ada yang ingin anak ini dijadikan conto
 > Bagas menangis lalu berhenti bicara sama sekali. Keterangan yang sudah dicatat kelak dipersoalkan penasihat hukumnya.
 ! Pemeriksaan anak tanpa pendampingan melanggar hak anak dan dapat membuat keterangannya cacat.
 < pk: Memeriksa anak tanpa pendamping, malam-malam? Pak Jaksa, saya akan menuliskan keberatan saya di litmas, dengan jamnya.
-* [0 i-3 +bagas_dicap] Umumkan perkara ini tanpa menyebut nama sekolahnya, sebagai peringatan bagi pelajar lain di Waringin.
+* [0 i-3 l-2 +bagas_dicap] Umumkan perkara ini tanpa menyebut nama sekolahnya, sebagai peringatan bagi pelajar lain di Waringin.
 > Wajah Bagas yang diburamkan tetap dikenali satu sekolah. Ibunya berhenti berjualan gorengan karena malu.
 ! Identitas anak yang berhadapan dengan hukum wajib dirahasiakan. Pemberitaan yang membuka identitas anak dilarang UU SPPA.
 < endah: Kamu yakin yang butuh peringatan itu pelajar lain?
@@ -503,14 +519,14 @@ endah: Lebih ringan, tetapi tidak benar. Kita tidak memilih pasal karena kasihan
 ! Kualifikasi hukum harus sesuai fakta. Menyebut anak sebagai pengguna padahal bukan dapat merugikannya dan menutupi pelaku dewasa yang sebenarnya.
 < you: Kalau kita sebut pengguna, minggu depan dia sudah pulang.
 < endah: Dan seumur hidupnya ada satu kertas negara yang bilang ia pernah memakai sabu. Siapa yang akan menjelaskan kertas itu waktu ia melamar kerja?
-* [1 i-2 +bagas_perantara] Kenakan pasal perantara. Barangnya ada di dalam tas, tertangkap tangan, dan unsur pasalnya terpenuhi.
+* [1 i-2 l-1 +bagas_perantara] Kenakan pasal perantara. Barangnya ada di dalam tas, tertangkap tangan, dan unsur pasalnya terpenuhi.
 > Bagas dipindahkan ke LPAS. Laras berdiri di luar pagar kantor Kejari sampai malam, tanpa berkata apa-apa.
 ! Menuntut anak dengan pasal berat tanpa memeriksa paksaan dan peran orang dewasa mengabaikan asas kepentingan terbaik anak.
 < laras: Tapi saya yang melaporkan, Pak. Saya kira kalau saya yang melaporkan, kalian akan tahu dia tidak bersalah.
 narrator: Sebuah motor lewat pelan di depan kios. Laras berhenti di tengah kalimat dan baru melanjutkan setelah bunyi knalpotnya hilang di tikungan.
 laras: Bukan dia. Suara motornya lain. Sekarang saya hafal semua suara motor.
 ? Laras takut pamannya tahu ia yang melapor. Apa langkahmu?
-* [10 i+1 l+1 +laras_dilindungi] Ajukan perlindungan saksi ke LPSK, dan minta penyidik mengamankannya.
+* [10 i+1 l+1 t-2 +laras_dilindungi] Ajukan perlindungan saksi ke LPSK, dan minta penyidik mengamankannya.
 > Petugas LPSK datang dua hari kemudian. Laras dan ibunya dipindahkan sementara ke rumah kerabat di desa sebelah.
 ! Saksi dan pelapor yang terancam berhak mengajukan perlindungan kepada LPSK, termasuk perlindungan fisik dan tempat tinggal sementara.
 < you: Malam ini jangan pulang dulu. Bu Hesti menunggu di mobil. Ibumu sudah kami jemput.
@@ -530,21 +546,22 @@ you: Atau dia tahu, dan sedang mengecek siapa yang memegang ponselnya.
 @focus Teknik penyidikan narkotika, batas etis, dan larangan memakai anak sebagai umpan.
 @note Jarot meminta Bagas mengantar paket lagi. Penyerahan di bawah pengawasan adalah teknik penyidik, tetapi anak tidak boleh dijadikan umpan. Ponsel Bagas berisi pesan yang perlu disita secara sah.
 narrator: Bengkel Jaya Motor berdiri di bawah papan reklame obat batuk yang catnya mengelupas. Bau oli dan karet terbakar terbawa angin dari terminal.
+@place Polres Waringin · Ruang Rapat
 yoga: Jarot mengirim pesan ke nomor Bagas tadi pagi. Kami yang pegang ponselnya sekarang. Dia minta antar paket malam ini, jam sembilan, di belakang terminal.
 yoga: Komandan saya punya ide. Bagas yang antar, kami tunggu di sekitar. Jarot tidak akan percaya orang lain.
 pk: Tidak. Dia anak. Dia trauma. Kalau ada apa-apa, siapa yang tanggung jawab?
 dimas: Tapi kalau Jarot lolos, Bagas yang menanggung semua tuduhan. Tanpa Jarot, perkara ini cuma soal anak dengan tas penuh sabu.
 pk [?sppa_benar]: Hari pertama, Pak {nama} menunggu pendampingnya lengkap dulu, baru menanyakan namanya. Saya mencatat itu. Tolong hari ini juga begitu.
 bagas: Saya bisa, Pak. Kalau itu bikin Ibu sama Kak Laras aman, saya bisa.
-narrator: Tidak ada yang tahu sudah berapa lama ia berdiri di pintu. Suaranya mantap. Lututnya tidak.
+narrator @bagas: Tidak ada yang tahu sudah berapa lama ia berdiri di pintu. Suaranya mantap. Lututnya tidak.
 narrator: Di layar ponsel Bagas, ada belasan pesan suara dari kontak bernama "Om J". Yang terakhir berdurasi dua puluh tiga detik. Di latar belakangnya terdengar dengung kompresor angin.
 ? Bagaimana menangkap Jarot?
-* [10 i+2 l+2 +b_chat_jarot ->1251] Tolak melibatkan Bagas. Sarankan petugas sendiri yang menyamar, dan sita ponsel Bagas dengan izin pengadilan.
+* [10 i+2 l+2 t-1 +b_chat_jarot ->1251] Tolak melibatkan Bagas. Sarankan petugas sendiri yang menyamar, dan sita ponsel Bagas dengan izin pengadilan.
 > Yoga menyampaikan keberatanmu ke komandannya. Malam itu operasi berjalan tanpa Bagas, dan ponselnya dikirim ke laboratorium forensik digital.
 ! Penyerahan di bawah pengawasan adalah teknik penyidikan yang sah, tetapi anak tidak boleh ditempatkan dalam bahaya. Bukti elektronik diperoleh lewat penyitaan yang sah dan diperiksa ahli.
 < you: Bagas, dengar. Kamu tidak berutang keberanian kepada siapa pun di ruangan ini. Yang bertugas menangkap orang digaji untuk itu, dan mereka sudah dewasa.
 < yoga: Saya punya orang yang badannya kecil, Pak. Kalau pakai jaket sekolah, dari jauh lumayan.
-* [3 i-2 t+12 +bagas_umpan ->1252] Setujui Bagas jadi umpan dengan pengawalan dua regu. Hanya dia yang dipercaya Jarot, dan kesempatan ini tidak terulang.
+* [3 i-2 t+12 l-2 +bagas_umpan ->1252] Setujui Bagas jadi umpan dengan pengawalan dua regu. Hanya dia yang dipercaya Jarot, dan kesempatan ini tidak terulang.
 > Hesti menolak menandatangani apa pun dan keluar ruangan. Pukul delapan malam, Bagas diberi jaket dan nomor darurat.
 ! Menjadikan anak sebagai umpan membahayakan keselamatannya dan bertentangan dengan prinsip perlindungan anak.
 < you: Dua regu. Kalau ada yang ganjil sedikit saja, kita masuk.
@@ -565,7 +582,8 @@ narrator: Di layar ponsel Bagas, ada belasan pesan suara dari kontak bernama "Om
 @note Ahli forensik mengekstrak pesan suara dari ponsel Bagas. Bukti elektronik harus dijaga keasliannya dengan nilai hash dan berita acara.
 @puzzle Apa yang membuktikan bahwa suara "Om J" adalah Jarot, di bengkelnya?
 narrator: Ruang laboratorium dingin dan sunyi, kecuali dengung kipas server. Pesan suara dua puluh tiga detik diputar ulang lewat pengeras suara kecil.
-narrator: "Gas. Antar sekarang. Kalau kamu nggak mau, ibumu yang Om urus. Paham?" Di latar belakang, kompresor berdengung, berhenti, lalu berdengung lagi dengan ritme yang khas.
+jarot @rekaman: Gas. Antar sekarang. Kalau kamu nggak mau, ibumu yang Om urus. Paham?
+narrator @-: Di latar belakang rekaman itu, kompresor berdengung, berhenti, lalu berdengung lagi dengan ritme yang khas.
 yoga: Jarot bisa bilang itu bukan suaranya. Banyak orang bisa meniru.
 you: Dengungnya itu apa? Bisa diperdengarkan sendiri, tanpa suaranya?
 narrator: Teknisi memotong frekuensi suara manusia. Yang tersisa hanya bunyi mesin tua: tujuh detik hidup, dua detik mati, batuk kecil, lalu hidup lagi.
@@ -584,6 +602,7 @@ yoga [?jarot_tertangkap]: Operasi semalam berhasil. Jarot ditangkap saat menerim
 > Hesti menolak keras. Bagas menangis di ruang tunggu, dan rencana itu dibatalkan.
 ! Konfrontasi anak dengan pelaku yang mengancamnya berisiko memperparah trauma dan tidak diperlukan bila bukti lain tersedia.
 < pk: Pak Jaksa sedang meminta seorang anak menatap orang yang mengancam ibunya, lalu menebak suaranya. Tolong dengarkan kalimat itu sekali lagi.
+@place Mobil Polres · Jalan Pulang
 narrator: Di mobil, Yoga menyetir tanpa radio. Setelah satu jam, ia baru bicara.
 yoga: Dua puluh tiga detik, Pak. Itu lebih pendek daripada lampu merah di depan terminal. Cukup untuk membuat anak orang tidak berani pulang.
 
@@ -602,7 +621,7 @@ bagas: Om... saya cuma disuruh kasih ini...
 narrator: Kamu melihat Bagas melirik ke arahmu, sekali. Jarot juga melihatnya.
 yoga: Dia curiga. Kalau Bagas naik motor itu, kita bisa kehilangan dia.
 ? Apa keputusanmu dalam tiga detik ini?
-* [10 i+3 l+1 +operasi_dibatalkan +jarot_kabur] Batalkan operasi sekarang.
+* [10 i+3 l+1 t-3 +operasi_dibatalkan +jarot_kabur] Batalkan operasi sekarang.
 > Yoga memberi isyarat. Petugas menarik Bagas ke balik bus. Jarot melesat pergi. Bagas memelukmu sambil gemetar, dan kamu tahu kamu tidak akan mengulangi kesalahan ini.
 ! Ketika operasi membahayakan anak, menghentikannya adalah keputusan yang benar. Pelaku masih bisa dikejar dengan cara lain.
 < you: Batal. Tarik anaknya. Sekarang!
@@ -615,6 +634,8 @@ yoga: Dia curiga. Kalau Bagas naik motor itu, kita bisa kehilangan dia.
 ! Membiarkan anak dibawa pelaku demi mengungkap jaringan adalah pelanggaran serius terhadap kewajiban melindungi anak.
 < yoga: Pak, anaknya naik. Pak!
 < you: Biarkan. Kita ikuti dari jauh.
+@place RSUD Waringin · Lorong
+@time Malam itu · 23.30
 pk [?operasi_dibatalkan]: Saya tetap akan menulis malam ini di laporan saya. Semuanya. Termasuk bahwa Bapak yang menghentikannya.
 pk [?bagas_trauma]: Lengannya akan sembuh dalam enam minggu, kata dokter. Saya tidak bertanya soal yang lainnya. Dokternya juga tidak.
 
@@ -661,13 +682,13 @@ narrator: Tidak seorang pun tertawa. Panitera menulisnya juga, karena tidak tahu
 > Hadi terlihat terkejut. Hakim mencatat perubahan sikapmu dengan saksama, lalu menjatuhkan tindakan pengembalian kepada orang tua.
 ! Penuntut umum boleh mengubah penilaiannya ketika fakta persidangan berubah. Itu bukan kelemahan, tetapi kewajiban.
 < you: Pasal yang saya pilih dulu tidak berubah, Yang Mulia. Saya yang keliru memakainya. Izinkan saya mengoreksinya di sini, sebelum palu yang mengoreksinya untuk saya.
-* [1 i-3 ?bagas_perantara +bagas_lpka] Tuntut pembinaan di LPKA sesuai pasal perantara. Lingkungan yang terkendali akan menjauhkannya dari jaringan pamannya.
+* [1 i-3 l-1 ?bagas_perantara +bagas_lpka] Tuntut pembinaan di LPKA sesuai pasal perantara. Lingkungan yang terkendali akan menjauhkannya dari jaringan pamannya.
 > Bagas dijatuhi pembinaan di LPKA. Saat digiring keluar, ia menoleh kepadamu sekali. Ia tidak tampak marah. Justru itu yang membuatmu tidak bisa tidur.
 ! Pidana perampasan kemerdekaan bagi anak harus menjadi upaya terakhir. Mengabaikan paksaan dan eksploitasi membuat korban menanggung kesalahan pelaku.
 < pk: Pak Jaksa membaca litmas saya?
 < you: Sudah, Bu Hesti.
 < pk: Kalau begitu saya tidak punya pertanyaan lagi.
-* [3 +bagas_pulih] Ikuti rekomendasi litmas tanpa menambahkan sikap apa pun, karena pembimbing kemasyarakatan yang paling memahami anak.
+* [3 l-1 +bagas_pulih] Ikuti rekomendasi litmas tanpa menambahkan sikap apa pun, karena pembimbing kemasyarakatan yang paling memahami anak.
 > Hakim mengikuti litmas. Bagas pulang. Tetapi tidak ada satu pun dokumen yang mencatat bahwa ia dipaksa.
 ! Rekomendasi litmas penting, tetapi penuntut umum tetap perlu menyatakan sikap hukumnya berdasarkan fakta.
 hadi: Debut yang menarik, Pak Jaksa. Anak pasar, anak sekolah. Saudara memilih klien yang tidak bisa membayar siapa-siapa.
@@ -682,14 +703,15 @@ hadi: Klien yang itu justru paling sering lupa membayar. Sampai jumpa di perkara
 @note Jarot dan Darto tidak saling kenal dan tidak punya jaringan. Tidak semua kejahatan adalah konspirasi; tetapi semua perkara meninggalkan orang yang harus hidup dengan akibatnya.
 narrator: Surat itu datang tanpa perangko, diselipkan di bawah pintu kosmu. Kertas bergaris dari buku tulis, dilipat empat.
 narrator [?tolak_amplop_darto]: Laras rupanya sudah mencoba menitipkannya di kantor. Sejak berita acara amplop Darto itu, satpammu menolak titipan apa pun, termasuk kue ulang tahun Bu Sari.
-laras [?bagas_pulih]: "Bagas sudah sekolah lagi. Dia bilang kalau besar nanti mau kerja di laboratorium yang memutar pesan suara itu. Katanya, biar tidak ada anak lain yang tidak dipercaya."
-laras [?bagas_lpka]: "Bagas tidak mau bicara dengan saya. Dia bilang semua orang dewasa sama saja. Saya tidak tahu harus bilang apa kepadanya. Mungkin Anda tahu."
-laras [?bagas_audiovisual ?bagas_pulih]: "Dia minta saya menulis ini juga: terima kasih untuk ruangan hijau itu. Katanya di situ dia bisa mendengar suaranya sendiri."
-laras [?jarot_tertangkap]: "Om Jarot divonis. Ibu menangis, tapi bukan karena sedih."
-laras [?jarot_kabur]: "Om Jarot belum ketemu. Kadang saya lihat motor seperti motornya, lalu saya tidak bisa tidur."
-laras [?laras_dilindungi]: "Kami sudah pulang ke rumah. Petugas perlindungan mengganti semua kuncinya. Ibu tetap menaruh lemari di belakang pintu."
-laras [!laras_dilindungi ?jarot_tertangkap]: "Waktu itu saya disuruh tinggal di rumah dan bersikap biasa. Saya bersikap biasa sebelas hari. Sekarang saya lupa biasanya saya bagaimana."
-laras [?bagas_dicap]: "Ibu sudah berjualan gorengan lagi, di gang sebelah. Di gang kami orang masih ingat pengumuman Bapak."
+laras @surat [?bagas_pulih]: "Bagas sudah sekolah lagi. Dia bilang kalau besar nanti mau kerja di laboratorium yang memutar pesan suara itu. Katanya, biar tidak ada anak lain yang tidak dipercaya."
+laras @surat [?bagas_lpka]: "Bagas tidak mau bicara dengan saya. Dia bilang semua orang dewasa sama saja. Saya tidak tahu harus bilang apa kepadanya. Mungkin Anda tahu."
+laras @surat [?bagas_audiovisual ?bagas_pulih]: "Dia minta saya menulis ini juga: terima kasih untuk ruangan hijau itu. Katanya di situ dia bisa mendengar suaranya sendiri."
+laras @surat [?jarot_tertangkap]: "Om Jarot divonis. Ibu menangis, tapi bukan karena sedih."
+laras @surat [?jarot_kabur]: "Om Jarot belum ketemu. Kadang saya lihat motor seperti motornya, lalu saya tidak bisa tidur."
+laras @surat [?laras_dilindungi]: "Kami sudah pulang ke rumah. Petugas perlindungan mengganti semua kuncinya. Ibu tetap menaruh lemari di belakang pintu."
+laras @surat [!laras_dilindungi ?jarot_tertangkap]: "Waktu itu saya disuruh tinggal di rumah dan bersikap biasa. Saya bersikap biasa sebelas hari. Sekarang saya lupa biasanya saya bagaimana."
+laras @surat [?bagas_dicap]: "Ibu sudah berjualan gorengan lagi, di gang sebelah. Di gang kami orang masih ingat pengumuman Bapak."
+@place Kejari Waringin · Ruang Seksi Tindak Pidana Umum
 endah: Dua perkara, dua pelaku. Darto dan Jarot tidak saling kenal. Tidak ada benang di antara mereka.
 endah: Ingat itu, {nama}. Suatu hari kamu akan melihat benang di mana-mana. Sebagian benar. Sebagian hanya bayangan dari ketakutanmu sendiri.
 dimas: Bu Kajari bicara seperti orang yang pernah salah menarik benang.
@@ -709,16 +731,18 @@ narrator: Matanya berhenti di wajahmu sedetik lebih lama daripada yang diperluka
 ! Anak di LPKA tetap berhak atas pendidikan dan pembinaan. Mengakui kesalahan penanganan adalah bagian dari tanggung jawab profesional.
 < you: Saya mau ke LPKA hari Sabtu.
 < endah: Jangan datang untuk dimaafkan. Datanglah untuk melihat keadaannya. Itu dua kunjungan yang berbeda.
-* [4] Simpan suratnya di laci. Perkara itu sudah selesai, dan jaksa yang terlalu dekat dengan keluarga perkara bisa disalahpahami.
+* [4 l-1] Simpan suratnya di laci. Perkara itu sudah selesai, dan jaksa yang terlalu dekat dengan keluarga perkara bisa disalahpahami.
 > Surat itu menguning di laci bersama nota-nota lama. Kadang kamu membacanya lagi, dan selalu berhenti di kalimat yang sama.
 ! Putusan mengakhiri perkara, tetapi tidak selalu mengakhiri tanggung jawab moral aparat terhadap anak.
 < dimas: Tidak dibalas?
 < you: Nanti dikira macam-macam.
 < dimas: Iya. Nanti dikira kita peduli.
+@place Kos Jaksa · Ruang Tamu
+@time Minggu malam
 narrator: Minggu malam, kamu menceritakan perkara Bagas kepada Ibu tanpa menyebut namanya. Mesin jahit di ujung sana diam cukup lama.
-ibu: Dulu waktu Bapakmu di sana, kamu juga berhenti pegang sendok. Seminggu. Ibu suapi. Kamu tidak ingat, ya?
+ibu @telepon: Dulu waktu Bapakmu di sana, kamu juga berhenti pegang sendok. Seminggu. Ibu suapi. Kamu tidak ingat, ya?
 you: Tidak, Bu.
-ibu: Bagus. Mudah-mudahan anak itu juga nanti tidak ingat.
+ibu @telepon: Bagus. Mudah-mudahan anak itu juga nanti tidak ingat.
 
 // ---------------------------------------------------------------------
 @@ACT 3 | Arisan Berkah | Delapan ratus ribu pengikut, empat puluh guru, dan rekening yang berlapis | Jaksa Fungsional Seksi Tindak Pidana Umum · Ajun Jaksa · Kejari Waringin
@@ -763,12 +787,12 @@ narrator: Logo petir kuning itu kamu kenal. Aplikasi pinjaman dan dompet digital
 ! Penegak hukum dapat meminta PPATK menganalisis transaksi mencurigakan. Pendataan korban sejak awal penting untuk pembuktian dan pemulihan kerugian.
 < you: Semua nama, semua nomor tujuan, semua jam transfer. Tidak ada yang pulang sebelum bukti transfernya difoto.
 < dimas: Empat puluh guru disuruh antre. Mereka langsung berbaris menurut abjad tanpa diminta. Saya terharu.
-* [4 +arisan_dibuka] Tunggu Mira sembuh dan diperiksa dulu. Tanpa keterangan tersangka, pemblokiran apa pun mudah digugat pengacaranya.
+* [4 l-2 +arisan_dibuka] Tunggu Mira sembuh dan diperiksa dulu. Tanpa keterangan tersangka, pemblokiran apa pun mudah digugat pengacaranya.
 > Seminggu berlalu. Unggahan Mira tetap aktif, dan dua rekening penampung tiba-tiba kosong.
 ! Dalam perkara penipuan dan pencucian uang, kecepatan mengamankan aset menentukan apakah korban bisa dipulihkan.
 < you: Kita tunggu Mira bisa diperiksa dulu.
 < yoga: Sakitnya agak aneh, Pak. Tadi pagi masih sempat mengunggah foto sarapan.
-* [1 i-2 t+3 +arisan_dibuka +janji_korban] Tenangkan para guru dengan janji bahwa uang mereka pasti kembali, supaya mereka mau bersaksi.
+* [1 i-2 t+3 l-1 +arisan_dibuka +janji_korban] Tenangkan para guru dengan janji bahwa uang mereka pasti kembali, supaya mereka mau bersaksi.
 > Tepuk tangan memenuhi aula. Dimas tidak ikut bertepuk. Ia tahu kamu baru saja menandatangani cek kosong.
 ! Jaksa tidak boleh menjanjikan hasil. Pemulihan kerugian bergantung pada aset yang ditemukan dan putusan pengadilan.
 < you: Bapak, Ibu, saya berjanji. Uang itu akan kembali.
@@ -783,8 +807,8 @@ you: Kalau begitu kita pasang proyektornya.
 @bg office
 @focus Hubungan dengan media, asas praduga tak bersalah, dan kerahasiaan penyidikan.
 @note Mira menyiarkan permintaan maaf dan mengaku akunnya diretas. Seorang jurnalis lokal menawarkan temuan tentang gaya hidup suaminya.
-narrator: Malam itu Mira siaran langsung. Empat puluh ribu penonton. Matanya sembap, maskaranya utuh.
-mira: Aku juga korban. Akunku diretas. Aku nggak pernah pegang uang itu. Aku cuma promosi, sama kayak teman-teman influencer lain promosi skincare.
+narrator @-: Malam itu Mira siaran langsung. Empat puluh ribu penonton. Matanya sembap, maskaranya utuh.
+mira @layar: Aku juga korban. Akunku diretas. Aku nggak pernah pegang uang itu. Aku cuma promosi, sama kayak teman-teman influencer lain promosi skincare.
 narrator: Di sudut layar, sekilas terlihat tangan laki-laki dengan jam tangan emas menyodorkan tisu. Wajahnya tidak masuk bingkai.
 nadia: Saya menunggu di lobi sejak sore, Jaksa. Bukan untuk minta bocoran. Saya justru mau memberi sesuatu.
 nadia: Vila di Bali yang sering muncul di unggahan Mira itu disewa atas nama Rio Pradana, suaminya. Dibayar tunai untuk dua tahun. Pemiliknya sudah bicara kepada saya.
@@ -805,7 +829,7 @@ narrator: Hadi menyerahkan kartu nama berbahan logam. Dingin, berat, dan tidak b
 < nadia: Sampai kapan?
 < you: Sampai selesai.
 < nadia: Perkaranya, atau uangnya?
-* [1 i-3 t+5 +bocor_media] Balas dengan kabar bahwa Rio akan segera diperiksa. Lentera dapat berita eksklusif, dan hubungan kalian terjaga.
+* [1 i-3 t+5 l-1 +bocor_media] Balas dengan kabar bahwa Rio akan segera diperiksa. Lentera dapat berita eksklusif, dan hubungan kalian terjaga.
 > Berita terbit pukul enam pagi. Pukul tujuh, Rio mematikan semua ponselnya.
 ! Membocorkan rencana penyidikan dapat membuat tersangka melarikan diri atau menghilangkan bukti.
 < you: Rio akan diperiksa lusa. Itu belum diumumkan.
@@ -847,7 +871,7 @@ ratna: Sejak jam enam sore. Lihat ini: lima ratus ribu keluar, satu juta keluar,
 < ratna: Dompetnya tidak ada di tangan Mira.
 < you: Wajahnya ada di mana-mana, Bu. Kalau dia ditahan, yang lain akan keluar.
 < ratna: Uang tidak punya wajah. Itu sebabnya ia selalu keluar lebih dulu.
-* [3 +b_va_danakilat +b_login_rio] Kumpulkan bukti satu bulan lagi. Berkas yang sempurna lebih penting daripada tindakan cepat yang mudah digugat.
+* [3 l-2 +b_va_danakilat +b_login_rio] Kumpulkan bukti satu bulan lagi. Berkas yang sempurna lebih penting daripada tindakan cepat yang mudah digugat.
 > Bukti terkumpul rapi. Tetapi ketika surat pemblokiran dikirim, rekening induk tinggal menyisakan sembilan juta rupiah.
 ! Kehati-hatian penting, tetapi dalam perkara aset digital, penundaan sering berarti kehilangan.
 < you: Saya tidak mau membawa berkas bolong ke hakim. Beri saya satu bulan.
@@ -858,7 +882,7 @@ sari: Kalau ini sampai ke sidang, pertanyaan pertama Pak Hadi pasti tidak soal b
 > Berkas digital disimpan di dua tempat, masing-masing dengan nilai hash tercatat. Sari mengarsipkannya dengan label merah: JANGAN DIPINDAHKAN TANPA BERITA ACARA.
 ! Bukti elektronik harus dijaga keasliannya. Nilai hash dan berita acara memastikan bukti tidak berubah sejak disita.
 < ratna: Nilai hash itu sidik jari. Ganti satu huruf saja di dalam berkasnya, sidik jarinya menjadi milik orang lain.
-* [4] Cetak semua tangkapan layar dan simpan di map. Kertas lebih mudah dibaca hakim dan tidak bisa diretas.
+* [4 l-1] Cetak semua tangkapan layar dan simpan di map. Kertas lebih mudah dibaca hakim dan tidak bisa diretas.
 > Map berkas bertambah tebal. Tetapi tidak ada cara membuktikan tangkapan layar itu tidak disunting.
 ! Cetakan tangkapan layar tanpa autentikasi mudah dibantah. Bukti elektronik perlu dijaga dalam bentuk aslinya.
 < dimas: Sembilan ratus lembar. Printernya minta cuti.
@@ -879,17 +903,19 @@ you: Ibu Bapak sakit apa, Pak Pradipta?
 rio: Jantung.
 you: Saya ikut prihatin. Menurut data kependudukan, Bapak sendiri sudah meninggal dua tahun lalu.
 ? Bagaimana penangkapan Rio dilakukan?
-* [10 i+2 +rio_tertangkap +b_paspor_rio] Tunjukkan surat perintah, tangkap sebelum ia naik kapal, lalu sita tas dan KTP palsunya.
+* [10 i+2 t-2 +rio_tertangkap +b_paspor_rio] Tunjukkan surat perintah, tangkap sebelum ia naik kapal, lalu sita tas dan KTP palsunya.
 > Tas Rio berisi dua ponsel, tiga dompet kripto perangkat keras, dan uang tunai dolar Singapura. Rio tidak berkata apa-apa sampai pengacaranya datang.
 ! Penangkapan harus dilakukan berdasarkan surat perintah dan alasan yang sah. Pemalsuan identitas untuk melarikan diri dapat menjadi tindak pidana tersendiri.
 < yoga: Rio Pradana, ini surat perintah penangkapannya. Namanya sudah kami betulkan.
-* [4 t+5 +rio_tertangkap] Tangkap dulu, surat menyusul. Kapal berangkat dua puluh menit lagi, dan setelah Batam ia bisa ke mana saja.
+* [4 t+5 l-1 +rio_tertangkap] Tangkap dulu, surat menyusul. Kapal berangkat dua puluh menit lagi, dan setelah Batam ia bisa ke mana saja.
 > Rio tertangkap. Sebulan kemudian, Hadi Prasetyo mengajukan praperadilan atas penangkapan yang dokumennya disusulkan.
 ! Upaya paksa tanpa dokumen yang sah membuka celah praperadilan, meskipun tersangka memang bersalah.
 < yoga: Suratnya belum turun, Pak.
 < you: Kapalnya juga belum berangkat. Cuma itu yang kita punya.
+@place Mobil Polres · Jalan Pulang
+@time Tahun 2 · Bulan ke-3 · 07.00
 narrator: Topi nelayan itu tertinggal di jok mobil. Di balik pitanya terselip secarik kertas berisi dua puluh empat kata bahasa Inggris yang tidak membentuk kalimat apa pun: "river, cousin, velvet, ladder..."
-ratna: (telepon) Jangan dilipat, jangan difoto pakai ponsel pribadi. Itu kunci pemulihan dompetnya. Dua puluh empat kata itu, Pak Jaksa, adalah uang empat puluh guru.
+ratna @telepon: Jangan dilipat, jangan difoto pakai ponsel pribadi. Itu kunci pemulihan dompetnya. Dua puluh empat kata itu, Pak Jaksa, adalah uang empat puluh guru.
 
 === 1304 | Di Luar Bingkai
 @place Kejari Waringin · Ruang Pemeriksaan
@@ -897,13 +923,15 @@ ratna: (telepon) Jangan dilipat, jangan difoto pakai ponsel pribadi. Itu kunci p
 @bg office
 @focus Pengakuan bersalah dalam KUHAP 2025, saksi pelaku, dan permintaan data kepada platform.
 @note Mira bersedia mengakui perannya dan bersaksi terhadap Rio. KUHAP 2025 mengenal mekanisme pengakuan bersalah di bawah pengawasan hakim, tetapi itu bukan barter untuk membebaskan pelaku.
-narrator [?rio_tertangkap]: Rio duduk di ruang sebelah dan belum mengucapkan satu kata pun. Di ruang ini, Mira akhirnya tidak memakai riasan.
-narrator [!rio_tertangkap]: Rio menghilang dua hari sebelum surat penangkapan terbit. Mira sendirian, tanpa riasan, tanpa cahaya cincin kamera.
+narrator @mira [?rio_tertangkap]: Rio duduk di ruang sebelah dan belum mengucapkan satu kata pun. Di ruang ini, Mira akhirnya tidak memakai riasan.
+narrator @mira [!rio_tertangkap]: Rio menghilang dua hari sebelum surat penangkapan terbit. Mira sendirian, tanpa riasan, tanpa cahaya cincin kamera.
 mira: Rio yang pegang semuanya. Password, rekening, isi caption. Aku cuma baca naskah. Tapi aku tahu itu salah. Aku tahu dari bulan kedua. Aku cuma... suka hidup kayak gitu.
 mira [?b_villa_rio]: Vila yang di Bali itu disewa per jam. Kami datang bawa sepuluh baju ganti. Aku belum pernah tidur di sana, Pak.
 hadi: Klien saya bersedia mengakui perannya dan bersaksi tentang Rio. Kami ingin menempuh mekanisme pengakuan bersalah. Dan tentu, kami berharap tuntutan yang sangat ringan. Mungkin sangat-sangat ringan.
+@place Kejari Waringin · Ruang Rapat
 danakilat: Mengenai permintaan data pengguna, kami perlu penetapan pengadilan. PT Kilat Data Nusantara adalah bagian dari Meridian Capital Asia, dan kami tunduk pada prosedur grup global.
 narrator: Bram menjawab dengan nada orang yang tahu jawabannya akan membuat semua orang menunggu berbulan-bulan.
+@place -
 ? Bagaimana kamu menanggapi tawaran Mira?
 * [10 i+2 l+1 +mira_mengaku] Terima jalur pengakuan bersalah, asal ia bersaksi lengkap dan memulihkan kerugian. Tuntutan tetap mencerminkan perannya.
 > Mira membaca pernyataannya tiga kali sebelum menandatangani. Hadi masih tersenyum, sampai matanya tiba di angka pemulihan kerugian yang kamu minta.
@@ -916,11 +944,12 @@ narrator: Bram menjawab dengan nada orang yang tahu jawabannya akan membuat semu
 ! Menolak kerja sama pelaku boleh, tetapi kehilangan keterangan orang dalam dapat melemahkan pembuktian terhadap pengendali utama.
 < hadi: Klien saya baru saja menyerahkan suaminya kepada Saudara, dan Saudara mengembalikannya.
 < you: Empat puluh guru itu percaya kepada wajahnya, Pak Hadi.
-* [0 i-4 +mira_dibebaskan] Janjikan Mira tidak akan dituntut sama sekali asal mau bersaksi. Tanpa dia, peran Rio sulit dibuktikan.
+* [0 i-4 l-1 +mira_dibebaskan] Janjikan Mira tidak akan dituntut sama sekali asal mau bersaksi. Tanpa dia, peran Rio sulit dibuktikan.
 > Hadi langsung setuju. Para guru, yang mendengar kabar itu dari Nadia, berdiri di depan kantor Kejari membawa spanduk.
 ! Jaksa tidak dapat menjanjikan kekebalan penuntutan sebagai imbalan kesaksian. Saksi pelaku dapat memperoleh keringanan sesuai ketentuan, bukan pembebasan.
 < you: Baik. Mbak Mira bersaksi, dan tidak ada dakwaan.
 < hadi: Boleh kita tuliskan malam ini juga?
+@place Kejari Waringin · Ruang Rapat
 danakilat: Kami tentu mendukung penegakan hukum. Dalam waktu yang wajar.
 you: Berapa lama waktu yang wajar?
 danakilat: Tergantung siapa yang bertanya.
@@ -931,7 +960,7 @@ danakilat: Tergantung siapa yang bertanya.
 < you: Kami tidak meminta seluruh pengguna, Pak Bram. Dua ratus empat belas rekening, enam bulan, nama dan jam. Penetapannya akan berbunyi persis begitu.
 < danakilat: Persis?
 < you: Sampai ke komanya.
-* [3 t+3] Sampaikan kepada Bram bahwa DanaKilat bisa ikut diproses karena menghalangi penyidikan, sampai ia menyerahkan datanya.
+* [3 t+3 l-1] Sampaikan kepada Bram bahwa DanaKilat bisa ikut diproses karena menghalangi penyidikan, sampai ia menyerahkan datanya.
 > "Tentu," kata Bram, terlalu cepat. Dua hari kemudian, Kejari menerima surat dari kantor hukum besar di Jakarta.
 ! Menolak tanpa penetapan pengadilan bukan perintangan bila hukum memang mensyaratkannya. Ancaman tanpa dasar justru melemahkan posisi penegak hukum.
 < you: Menghalangi penyidikan itu pidana. Grup global Bapak pasti punya terjemahannya.
@@ -970,10 +999,12 @@ ratih: Semua orang menekan "setuju", Pak. Tulisannya kecil sekali.
 ! Mengabaikan tagihan tidak menghentikan penyalahgunaan data. Pelaporan resmi diperlukan agar penyalahgunaan bisa diusut.
 < you: Tagihannya abaikan saja, Bu. Ibu memang tidak pernah meminjam.
 < ratih: Saya percaya, Pak. Masalahnya, ponsel saya tidak.
-* [2] Ini di luar perkaramu. Sarankan Bu Ratih menghubungi layanan pelanggan DanaKilat dengan membawa KTP asli.
+* [2 l-1] Ini di luar perkaramu. Sarankan Bu Ratih menghubungi layanan pelanggan DanaKilat dengan membawa KTP asli.
 > Layanan pelanggan DanaKilat menjawab dengan pesan otomatis. Tiga minggu kemudian, foto Bu Ratih tersebar di grup alumni dengan tulisan "PENGUTANG".
 ! Jaksa tidak harus menangani semua perkara, tetapi menunjukkan saluran hukum yang tepat kepada korban adalah bagian dari pelayanan.
 < ratih: Jadi saya harus menelepon mereka untuk memberi tahu bahwa saya tidak pernah menelepon mereka?
+@place Kejari Waringin · Ruang Kepala Kejaksaan Negeri
+@time Senin berikutnya · 07.00
 narrator: Senin berikutnya, Endah memanggilmu sebelum apel. Di mejanya ada nota dinas satu baris dan segelas teh yang tidak disentuh.
 endah: Mulai besok kamu di Pidsus, {nama}. Selama ini kamu menghadapi orang yang mencuri karena lapar. Sekarang kamu akan bertemu orang yang mencuri sehabis makan.
 endah: Berkas mereka selalu rapi. Jadi balik dulu. Jahitan yang baik dilihat dari dalam.
