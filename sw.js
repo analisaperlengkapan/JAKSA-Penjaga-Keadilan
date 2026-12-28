@@ -5,7 +5,7 @@
    Daftar di antara tanda BERKAS ditulis oleh scripts/build-pwa.mjs; jangan disunting langsung. */
 'use strict';
 /* BERKAS:mulai */
-const VERSI = '10c57ec7';
+const VERSI = 'fcac5a64';
 const INTI = [
  "classic.html",
  "download.html",
@@ -256,7 +256,7 @@ const GAMBAR = {
  "img/tokoh/endah-2.webp": "acb40ccf",
  "img/tokoh/endah-wakajati.webp": "6c5628d6",
  "img/tokoh/endah.webp": "8e8b834c",
- "img/tokoh/fadli.webp": "e9a36283",
+ "img/tokoh/fadli.webp": "2c6ad0fd",
  "img/tokoh/fajar.webp": "227510c6",
  "img/tokoh/ferdinand.webp": "93a9908c",
  "img/tokoh/fikri.webp": "b3b33e5d",
@@ -273,7 +273,7 @@ const GAMBAR = {
  "img/tokoh/harun-sipil.webp": "061ebed8",
  "img/tokoh/harun.webp": "2cbcdf7c",
  "img/tokoh/hasan-sipil.webp": "9c40344e",
- "img/tokoh/hasan.webp": "e6f4539a",
+ "img/tokoh/hasan.webp": "f53ada4f",
  "img/tokoh/hendarto.webp": "0a5f2c88",
  "img/tokoh/hendra.webp": "707e190b",
  "img/tokoh/heru-sipil.webp": "a53086b3",
@@ -324,7 +324,7 @@ const GAMBAR = {
  "img/tokoh/kecil/endah-2.webp": "444d0ea4",
  "img/tokoh/kecil/endah-wakajati.webp": "ab32bebe",
  "img/tokoh/kecil/endah.webp": "ab32bebe",
- "img/tokoh/kecil/fadli.webp": "c39176d7",
+ "img/tokoh/kecil/fadli.webp": "a2fdcc64",
  "img/tokoh/kecil/fajar.webp": "e25c3911",
  "img/tokoh/kecil/ferdinand.webp": "26cec5d1",
  "img/tokoh/kecil/fikri.webp": "1ebfa760",
@@ -339,7 +339,7 @@ const GAMBAR = {
  "img/tokoh/kecil/hartono.webp": "e702db10",
  "img/tokoh/kecil/harun.webp": "4db71cd9",
  "img/tokoh/kecil/hasan-sipil.webp": "3c939f48",
- "img/tokoh/kecil/hasan.webp": "5a44e669",
+ "img/tokoh/kecil/hasan.webp": "ca7acccc",
  "img/tokoh/kecil/hendarto.webp": "8e9c5d04",
  "img/tokoh/kecil/hendra.webp": "fc152178",
  "img/tokoh/kecil/heru.webp": "03137b59",
@@ -393,7 +393,7 @@ const GAMBAR = {
  "img/tokoh/kecil/rio.webp": "c9573f2d",
  "img/tokoh/kecil/rizal.webp": "12811a9d",
  "img/tokoh/kecil/rudy.webp": "ccc8b640",
- "img/tokoh/kecil/rusdi.webp": "eef1a4c4",
+ "img/tokoh/kecil/rusdi.webp": "8c5e4abe",
  "img/tokoh/kecil/rusli.webp": "b107f5d2",
  "img/tokoh/kecil/saptono.webp": "b77eb146",
  "img/tokoh/kecil/sari.webp": "52323597",
@@ -424,7 +424,7 @@ const GAMBAR = {
  "img/tokoh/kecil/wulan.webp": "43770d38",
  "img/tokoh/kecil/yoga.webp": "4e120280",
  "img/tokoh/kecil/yudha.webp": "61382f84",
- "img/tokoh/kecil/yusran.webp": "5c8fb5b6",
+ "img/tokoh/kecil/yusran.webp": "4e9107f8",
  "img/tokoh/kirana.webp": "666a2167",
  "img/tokoh/kobra.webp": "b21517b8",
  "img/tokoh/kosim.webp": "a04d5e68",
@@ -465,7 +465,7 @@ const GAMBAR = {
  "img/tokoh/rio.webp": "3b3a8072",
  "img/tokoh/rizal.webp": "b9601724",
  "img/tokoh/rudy.webp": "42a666d2",
- "img/tokoh/rusdi.webp": "3eea48fd",
+ "img/tokoh/rusdi.webp": "31f8e938",
  "img/tokoh/rusli.webp": "ed0e9104",
  "img/tokoh/saptono.webp": "28e42835",
  "img/tokoh/sari.webp": "dc7b4ced",
@@ -523,7 +523,7 @@ const GAMBAR = {
  "img/tokoh/you-toga.webp": "16cac8f2",
  "img/tokoh/you.webp": "c3f64aca",
  "img/tokoh/yudha.webp": "19a92d32",
- "img/tokoh/yusran.webp": "7a7f68d1"
+ "img/tokoh/yusran.webp": "c833593a"
 };
 /* BERKAS:akhir */
 
