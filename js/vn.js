@@ -1060,11 +1060,9 @@
       }).join('') + '</div>' : '') +
       '<p class="outcome-label">' + (choice.exhibit ? 'Cara Memecahkannya' : 'Catatan Hukum') + '</p>' +
       '<p class="outcome-why">' + fmt(opt.why) + '</p>' +
-      '<div class="outcome-actions"><button class="btn btn-gold" id="btn-next" type="button">' + esc(label) + '</button>' +
-        (decisionAt(state.trail.length - 1) ? '<button class="btn btn-ghost" id="btn-undo" type="button">Ubah Pilihan</button>' : '') + '</div>';
+      '<button class="btn btn-gold" id="btn-next" type="button">' + esc(label) + '</button>';
     els.outcome.hidden = false;
     $('btn-next').onclick = function () { sound('click'); proceed(exit); };
-    if ($('btn-undo')) $('btn-undo').onclick = function () { rewind(state.trail.length - 1); };
     if (fresh) {
       var d0 = state.lastDelta || {};
       pushLog('beat', 'narrator', plain(opt.outcome));

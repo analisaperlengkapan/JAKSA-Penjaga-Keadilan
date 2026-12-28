@@ -2,6 +2,12 @@
 
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/).
 
+## [12.9.1] - 2026-12-28
+
+- Tombol **Ubah Pilihan** dihapus dari layar hasil keputusan supaya cerita mengalir.
+  Keputusan lama tetap bisa diulang dari **Riwayat → Keputusan** dan dari layar akhir
+  cerita.
+
 ## [12.9.0] - 2026-12-28
 
 Gambar kini mengikuti cerita, setiap orang yang berbicara tampil sebagai tokoh, dan

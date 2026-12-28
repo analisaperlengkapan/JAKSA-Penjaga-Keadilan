@@ -12,7 +12,7 @@ terungkap ketika kamu sampai di sana.
 > adalah fiksi untuk edukasi. Game ini bukan produk resmi dan tidak berafiliasi
 > dengan Kejaksaan RI.
 
-## Ringkasan (versi 12.9.0)
+## Ringkasan (versi 12.9.1)
 
 - **7 saga**, **32 akta**, **220 bab** (168 bab utama dan 52 cabang)
 - **17 jenjang jabatan**, dimulai dari calon jaksa, dengan mutasi antarsatuan
@@ -72,9 +72,9 @@ dan mengubah akhir final.
 - **Opsi bergembok**: pilihan terbaik sering baru terbuka setelah kamu menemukan
   bukti di cabang sebelumnya, atau setelah integritas atau kepemimpinanmu cukup.
   Opsi yang terkunci tampil bertanda tanya beserta alasannya, tanpa isinya.
-- **Ubah pilihan**: tombol **Ubah Pilihan** muncul sesudah setiap keputusan. Di
-  **Riwayat**, tab **Keputusan** mencatat semua pilihanmu; ketuk **Ulangi dari
-  sini** untuk kembali ke salah satunya. Layar akhir punya tombol yang sama.
+- **Ulangi keputusan**: di **Riwayat**, tab **Keputusan** mencatat semua pilihanmu;
+  ketuk **Ulangi dari sini** untuk kembali ke salah satunya. Layar akhir cerita
+  juga punya tombol untuk itu.
 - **Kartu bab** dengan lokasi, waktu, fokus hukum, teka-teki, serta tugas jabatan
   yang sedang kamu pegang.
 - **Rapor** berisi nilai sementara dan arti setiap indikator, bisa dibuka dengan
@@ -158,12 +158,12 @@ Halaman unduhan: **`download.html`**
 
 APK yang saat ini tersimpan di repositori:
 
-- Berkas: [`download/JAKSA-Penjaga-Keadilan-v12.9.0.apk`](download/JAKSA-Penjaga-Keadilan-v12.9.0.apk) (± 17 MB)
-- Versi: **12.9.0** (`versionCode 64`), isinya sama dengan versi web
+- Berkas: [`download/JAKSA-Penjaga-Keadilan-v12.9.1.apk`](download/JAKSA-Penjaga-Keadilan-v12.9.1.apk) (± 17 MB)
+- Versi: **12.9.1** (`versionCode 65`), isinya sama dengan versi web
 - Minimum Android: **6.0 (API 23)**
-- SHA-256: lihat [`download/JAKSA-Penjaga-Keadilan-v12.9.0.apk.sha256`](download/JAKSA-Penjaga-Keadilan-v12.9.0.apk.sha256)
+- SHA-256: lihat [`download/JAKSA-Penjaga-Keadilan-v12.9.1.apk.sha256`](download/JAKSA-Penjaga-Keadilan-v12.9.1.apk.sha256)
 
-APK 12.5.0 sampai 12.8.0 bisa langsung diperbarui dengan APK ini. Versi 11 harus dihapus dulu:
+APK 12.5.0 sampai 12.9.0 bisa langsung diperbarui dengan APK ini. Versi 11 harus dihapus dulu:
 sertifikatnya berbeda sehingga Android menolak pembaruan langsung. Simpanan di
 aplikasi lama ikut terhapus. Untuk membuat APK sendiri, jalankan `./scripts/build-apk.sh` (lihat
 **Build APK**).
@@ -182,7 +182,7 @@ npm run build:windows
 Hasil build:
 
 ```text
-download/JAKSA-Penjaga-Keadilan-v12.9.0-windows-x64.zip
+download/JAKSA-Penjaga-Keadilan-v12.9.1-windows-x64.zip
 ```
 
 Ekstrak ZIP, lalu jalankan `JAKSA-Penjaga-Keadilan.exe`. Progres permainan disimpan di `localStorage` Electron, dipisahkan per profil pemain. Tautan peraturan eksternal dibuka di browser default.
@@ -300,7 +300,7 @@ dan integritas rendah. Pemeriksaan ini juga menghitung ulang jawaban setiap
 teka-teki langsung dari tabelnya (`scripts/check-puzzles.mjs`) dan menjaga agar
 jawaban terbaik tidak bisa ditebak dari panjang teksnya. Perkenalan tokoh juga
 dijaga: nama dan jabatan tidak dijelaskan dua kali, dan "Jaksa Muda" hanya
-dipakai sebagai pangkat (III/d). Pada versi 12.9.0
+dipakai sebagai pangkat (III/d). Pada versi 12.9.1
 seluruh 220 bab dan 75 akhir dapat dicapai, dan jalur terbaik dari Saga I sampai
 akhir final bernilai 2730/2730 poin.
 
