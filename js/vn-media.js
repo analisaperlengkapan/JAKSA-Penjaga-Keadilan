@@ -73,10 +73,10 @@
     // Rumah dan kamar.
     [/Kos |Penginapan/, 'kos', 'kos-malam'],
     [/Rumah Ibu/, 'rumah-jahit'],
-    [/Rumah Tono/, 'rumah-siang', 'rumah-malam'],
+    [/Rumah Tono/, 'rumah-marmer'],
     [/Rumah Dinas Gubernur|Pendopo/, 'pendopo'],
     [/Rumah Dinas Jaksa Agung · Ruang Kerja/, 'agung-malam'],
-    [/Rumah.*Teras/, 'rumah-siang', 'rumah-malam'],
+    [/Rumah.*Teras/, 'rumah-malam'],
     [/^Rumah|Rumah Kepala Desa|Kediaman|Apartemen/, 'ruang-keluarga-siang', 'ruang-keluarga'],
     [/^Desa/, 'desa-siang'],
     // Pengadilan dan lembaga negara.

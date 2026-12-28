@@ -133,6 +133,9 @@ suasana dan `dataset.speaker` menandai siapa yang sedang bicara.
   (telepon, surat, layar, dan sebagainya) menampilkannya dalam bingkai berlabel.
 - Saat narasi, panggung kosong kecuali beat itu punya `show`. Compiler mengisi `show`
   bila teksnya jelas menyebut tokoh yang sedang hadir; naskah bisa menimpanya.
+- Gambar yang gagal dimuat dicoba lagi menurut jeda `RETRY` dan saat koneksi pulih.
+  Selama itu potret memakai kelas `is-waiting`, yang menampilkan siluet dari CSS.
+  `sw.js` meneruskan kegagalan apa adanya dan tidak pernah membalas gambar kosong.
 - `castOf(key)` memakai jabatan terakhir di `titles` yang babnya sudah dibuka.
 
 ### Indikator dan nilai

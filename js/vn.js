@@ -339,9 +339,11 @@
   var R = window.VN_RULES;
   var M = window.VN_MEDIA;
   var loaded = {};
+  var RETRY = [700, 2500, 8000, 20000]; // jeda sebelum gambar yang gagal dimuat dicoba lagi
   function preload(url) {
     if (loaded[url]) return;
     loaded[url] = new Image();
+    loaded[url].onerror = function () { delete loaded[url]; }; // boleh dicoba lagi nanti
     loaded[url].src = url;
   }
   // when: bab atau nomor akta; kosong berarti bab yang sedang dimainkan.
@@ -351,7 +353,7 @@
   }
   // Gambar yang gagal dimuat disembunyikan; cerita tetap terbaca.
   function img(url, cls, lazy) {
-    return '<img src="' + esc(url) + '" alt=""' + (cls ? ' class="' + cls + '"' : '') + (lazy ? ' loading="lazy"' : '') + ' decoding="async" draggable="false" onerror="this.style.visibility=\'hidden\'">';
+    return '<img src="' + esc(url) + '" alt=""' + (cls ? ' class="' + cls + '"' : '') + (lazy ? ' loading="lazy"' : '') + ' decoding="async" draggable="false">';
   }
   function sceneOf(ch) { return M.scene(ch.bg, ch.place, ch.time); }
   // Muat dulu potret dan semua latar bab ini serta latar bab berikutnya selagi kartu bab dibaca.
@@ -587,7 +589,13 @@
         next.className = 'is-shown';
         setTimeout(function () { while (next.parentNode && next.previousSibling) next.parentNode.removeChild(next.previousSibling); }, 900);
       };
-      next.onerror = function () { if (next.src.indexOf('judul.webp') === -1) next.src = M.sceneUrl('judul'); };
+      var tries = 0;
+      next.onerror = function () {
+        if (next.src.indexOf('judul.webp') !== -1) return;
+        if (tries === RETRY.length) { next.src = M.sceneUrl('judul'); return; }
+        setTimeout(function () { if (next.parentNode) next.src = M.sceneUrl(key); }, RETRY[tries]);
+        tries += 1;
+      };
       next.src = M.sceneUrl(key);
       els.sceneArt.appendChild(next);
     }
@@ -625,6 +633,8 @@
     el.dataset.via = via ? VIA[via] : '';
     el.classList.toggle('is-via', !!via);
     el.innerHTML = file ? img(M.faceUrl(file)) + (who === 'you' ? nameplate(file) : '') : '';
+    var pic = el.querySelector('img');
+    el.classList.toggle('is-waiting', !!pic && !(pic.complete && pic.naturalWidth));
     el.classList.remove('is-enter');
     void el.offsetWidth;
     if (file) el.classList.add('is-enter');
@@ -957,7 +967,7 @@
     state.notes.length = t[10];
     state.seenCast.length = t[11];
     state.log.splice(Math.max(0, state.log.length - (state.logTotal - t[12])));
-    state.logTotal = t[12];
+    state.logTotal = t[12] - (state.log.length ? 0 : 1); // riwayat habis: pertanyaannya dicatat ulang
     state.trail.length = n;
     state.rewinds += 1;
     var kept = {};
@@ -1844,12 +1854,27 @@
       els.pauseSound.hidden = true;
     }
   }
-  /* Gambar yang gagal dimuat disembunyikan supaya tidak tampak ikon rusak. */
+  /* Gambar yang gagal dimuat disembunyikan supaya tidak tampak ikon rusak, lalu dicoba lagi beberapa kali.
+   * Selama itu tokoh yang berbicara diwakili siluet (kelas is-waiting). */
+  function ownImage(el) {
+    return !!el && !!el.tagName && /^img$/i.test(el.tagName) && !(el.parentNode && el.parentNode.id === 'scene-art');
+  }
+  function reload(el) { if (document.contains(el)) el.src = el.getAttribute('src'); }
   document.addEventListener('error', function (e) {
     var el = e.target;
-    if (!el || !el.tagName || !/^(img|image)$/i.test(el.tagName) || (el.parentNode && el.parentNode.id === 'scene-art')) return;
+    if (!ownImage(el)) return;
+    var n = Number(el.dataset.tries || 0);
     el.style.visibility = 'hidden';
+    el.dataset.tries = n + 1;
+    if (n < RETRY.length) setTimeout(function () { reload(el); }, RETRY[n]);
   }, true);
+  document.addEventListener('load', function (e) {
+    var el = e.target;
+    if (!ownImage(el)) return;
+    if (el.dataset.tries) { el.style.visibility = ''; delete el.dataset.tries; }
+    if (el.parentNode) el.parentNode.classList.remove('is-waiting');
+  }, true);
+  window.addEventListener('online', function () { [].slice.call(document.querySelectorAll('img[data-tries]')).forEach(reload); });
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape') {
       if (!els.nameModal.hidden) { els.nameModal.hidden = true; return; }
