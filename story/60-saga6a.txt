@@ -54,17 +54,17 @@ maya @pesan: Bapak di mana pun, tolong kabari saya harus menjawab apa.
 ibu: Yang kamu tinggal di kantor itu, siapa yang pegang?
 ? Ibu masuk ruang tindakan hari Rabu, dan Istana menunggu hari Kamis. Apa yang kamu lakukan dengan empat hari ke depan?
 * [10 i+2 l+3 t-2 +cuti_delegasi] Minta izin resmi kepada Presiden, tunjuk pelaksana harian lewat surat, dan tuliskan batas kewenangannya.
-> Dalam empat hari, sebelas keputusan diambil tanpa kamu. Sembilan sama persis dengan yang akan kamu ambil. Dua lebih baik. Presiden membalas suratmu dengan pensil: "Disetujui. Jaga ibu Anda. Negara ini punya baut lain."
-! UU 30/2014 tentang Administrasi Pemerintahan mengenal pelaksana harian untuk tugas rutin ketika pejabat berhalangan sementara. Keputusan strategis tetap menunggu pejabatnya. Lembaga yang sehat tidak bergantung pada satu orang.
+> Rapat hari Kamis dihadiri pelaksana harianmu, membawa bahan yang kamu susun sendiri. Dalam empat hari, sebelas keputusan rutin diambil tanpa kamu. Sembilan sama persis dengan yang akan kamu ambil. Dua lebih baik. Presiden membalas suratmu dengan pensil: "Disetujui. Jaga ibu Anda. Negara ini punya baut lain."
+! Sumpah pegawai negeri mendahulukan kepentingan negara, dan izin resmi tidak melanggarnya: tugas tetap berjalan di tangan yang sah. UU 30/2014 tentang Administrasi Pemerintahan mengenal pelaksana harian untuk tugas rutin; keputusan strategis tetap menunggu pejabatnya.
 < you: Suratnya pendek saja, Maya. Siapa menggantikan saya, sampai kapan, apa yang boleh ia putuskan, dan apa yang harus menunggu. Kalau Kejaksaan berhenti karena saya menunggui ibu saya, berarti selama ini saya membangunnya dengan salah.
-* [5 i+1] Tetap bekerja dari kursi di samping ranjang. Lorongnya punya colokan listrik, dan tidak ada yang perlu tahu bahwa kamu tidak di kantor.
+* [2 i-1 l-2] Tetap bekerja dari kursi di samping ranjang. Lorongnya punya colokan listrik, dan tidak ada yang perlu tahu bahwa kamu tidak di kantor.
 > Surat ketiga puluh tujuh kamu setujui lewat ponsel pukul tiga pagi, dengan dua angka tertukar. Ralatnya memakan waktu dua bulan. Setiap kali kamu mengetik, Ibu pura-pura tidur supaya kamu tidak merasa bersalah.
 ! Ketidakhadiran pejabat sebaiknya dinyatakan terbuka supaya pelimpahan tugasnya sah dan bisa ditelusuri. Keputusan yang diambil diam-diam dalam keadaan lelah merugikan orang yang diputuskan nasibnya.
 < you: Kirim saja semuanya ke sini, Maya. Saya bisa.
 < ibu: (dengan mata terpejam) Memasang kancing kok sambil lari.
-* [2 i-1 l-2] Kembali ke Jakarta malam ini juga. Gugatan delapan miliar dolar tidak menunggu siapa pun, dan Ibu pasti mengerti.
-> Ibu mengerti. Ia melambaikan tangan yang tidak diinfus dan menyuruhmu membawa payung. Kabar bahwa tindakannya berhasil kamu terima dari tetangga, lewat pesan yang baru kamu baca dua jam kemudian, sesudah rapat.
-! Peraturan kepegawaian menyediakan cuti karena alasan penting, termasuk ketika orang tua sakit keras. Merasa tidak tergantikan sering tampak seperti pengabdian, padahal ia kelemahan sebuah lembaga.
+* [6 i+1 l-1] Kembali ke Jakarta malam ini juga. Sumpahmu mendahulukan kepentingan negara, dan Ibu pasti mengerti.
+> Ibu mengerti. Ia melambaikan tangan yang tidak diinfus dan menyuruhmu membawa payung. Hari Kamis kamu duduk di kursimu, dan pertanyaan Presiden terjawab semua. Kabar bahwa tindakan Ibu berhasil kamu terima dari tetangga, lewat pesan yang baru terbaca dua jam sesudah rapat.
+! Pilihan ini sah dan sejalan dengan sumpah pegawai negeri, yang mengutamakan kepentingan negara. Nilainya tidak penuh karena dua kewajiban itu bisa dipenuhi sekaligus: peraturan kepegawaian menyediakan cuti karena alasan penting ketika orang tua sakit keras, dan tugas rutin boleh dilimpahkan secara sah.
 < you: Hari Jumat saya kembali, Bu.
 < ibu: Iya. Yang bisa disuruh menunggu itu cuma kancing. Ibu sendiri yang bilang.
 @time Hari Jumat

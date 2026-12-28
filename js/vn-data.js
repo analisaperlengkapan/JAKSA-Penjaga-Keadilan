@@ -25,7 +25,7 @@ window.VN_DATA = {
   "finalEndings": 9,
   "clues": 145,
   "cast": 126,
-  "words": 123663
+  "words": 123705
  },
  "cast": {
   "ibu": {
@@ -29028,8 +29028,8 @@ window.VN_DATA = {
        "flags": [
         "cuti_delegasi"
        ],
-       "outcome": "Dalam empat hari, sebelas keputusan diambil tanpa kamu. Sembilan sama persis dengan yang akan kamu ambil. Dua lebih baik. Presiden membalas suratmu dengan pensil: \"Disetujui. Jaga ibu Anda. Negara ini punya baut lain.\"",
-       "why": "UU 30/2014 tentang Administrasi Pemerintahan mengenal pelaksana harian untuk tugas rutin ketika pejabat berhalangan sementara. Keputusan strategis tetap menunggu pejabatnya. Lembaga yang sehat tidak bergantung pada satu orang.",
+       "outcome": "Rapat hari Kamis dihadiri pelaksana harianmu, membawa bahan yang kamu susun sendiri. Dalam empat hari, sebelas keputusan rutin diambil tanpa kamu. Sembilan sama persis dengan yang akan kamu ambil. Dua lebih baik. Presiden membalas suratmu dengan pensil: \"Disetujui. Jaga ibu Anda. Negara ini punya baut lain.\"",
+       "why": "Sumpah pegawai negeri mendahulukan kepentingan negara, dan izin resmi tidak melanggarnya: tugas tetap berjalan di tangan yang sah. UU 30/2014 tentang Administrasi Pemerintahan mengenal pelaksana harian untuk tugas rutin; keputusan strategis tetap menunggu pejabatnya.",
        "react": [
         {
          "who": "you",
@@ -29039,8 +29039,9 @@ window.VN_DATA = {
       },
       {
        "label": "Tetap bekerja dari kursi di samping ranjang. Lorongnya punya colokan listrik, dan tidak ada yang perlu tahu bahwa kamu tidak di kantor.",
-       "points": 5,
-       "integrity": 1,
+       "points": 2,
+       "integrity": -1,
+       "leadership": -2,
        "outcome": "Surat ketiga puluh tujuh kamu setujui lewat ponsel pukul tiga pagi, dengan dua angka tertukar. Ralatnya memakan waktu dua bulan. Setiap kali kamu mengetik, Ibu pura-pura tidur supaya kamu tidak merasa bersalah.",
        "why": "Ketidakhadiran pejabat sebaiknya dinyatakan terbuka supaya pelimpahan tugasnya sah dan bisa ditelusuri. Keputusan yang diambil diam-diam dalam keadaan lelah merugikan orang yang diputuskan nasibnya.",
        "react": [
@@ -29055,12 +29056,12 @@ window.VN_DATA = {
        ]
       },
       {
-       "label": "Kembali ke Jakarta malam ini juga. Gugatan delapan miliar dolar tidak menunggu siapa pun, dan Ibu pasti mengerti.",
-       "points": 2,
-       "integrity": -1,
-       "leadership": -2,
-       "outcome": "Ibu mengerti. Ia melambaikan tangan yang tidak diinfus dan menyuruhmu membawa payung. Kabar bahwa tindakannya berhasil kamu terima dari tetangga, lewat pesan yang baru kamu baca dua jam kemudian, sesudah rapat.",
-       "why": "Peraturan kepegawaian menyediakan cuti karena alasan penting, termasuk ketika orang tua sakit keras. Merasa tidak tergantikan sering tampak seperti pengabdian, padahal ia kelemahan sebuah lembaga.",
+       "label": "Kembali ke Jakarta malam ini juga. Sumpahmu mendahulukan kepentingan negara, dan Ibu pasti mengerti.",
+       "points": 6,
+       "integrity": 1,
+       "leadership": -1,
+       "outcome": "Ibu mengerti. Ia melambaikan tangan yang tidak diinfus dan menyuruhmu membawa payung. Hari Kamis kamu duduk di kursimu, dan pertanyaan Presiden terjawab semua. Kabar bahwa tindakan Ibu berhasil kamu terima dari tetangga, lewat pesan yang baru terbaca dua jam sesudah rapat.",
+       "why": "Pilihan ini sah dan sejalan dengan sumpah pegawai negeri, yang mengutamakan kepentingan negara. Nilainya tidak penuh karena dua kewajiban itu bisa dipenuhi sekaligus: peraturan kepegawaian menyediakan cuti karena alasan penting ketika orang tua sakit keras, dan tugas rutin boleh dilimpahkan secara sah.",
        "react": [
         {
          "who": "you",

@@ -40,6 +40,9 @@ pilihan yang keliru bisa diulang. Catatan ini bebas bocoran.
 - Masing-masing punya dampak nyata: membuka atau mengunci pilihan (alasannya
   ditampilkan), bantuan tim memecahkan teka-teki, jalur berbahaya, dan
   pemberhentian bila integritas habis. Dua akhir baru.
+- Pilihan antara tugas dan keluarga dinilai lebih adil. Mendahulukan tugas sejalan
+  dengan sumpah pegawai negeri dan tidak lagi mengurangi integritas; penjelasannya
+  menerangkan mengapa jalan lain bernilai lebih tinggi.
 - Perubahan saat pindah tugas atau berganti perkara tampil di kartu bab beserta
   sebabnya.
 - **Nilai akhir 0–100** dengan predikat dan rinciannya tampil di setiap akhir cerita.
