@@ -522,7 +522,7 @@ sekar: Itu bukan pertanyaan yang bisa dijawab meja ini, Pak. Meja ini cuma punya
 < sekar: Pak, kalau Bapak umumkan sekarang, besok saya harus menjelaskan kepada dua belas kota kenapa kami tidak punya buktinya.
 
 === 5205 | Laci yang Dikunci
-@place Gedung Bundar · Ruang Jaksa Agung
+@place Kejaksaan Agung · Ruang Jaksa Agung
 @time Tahun 14 · Bulan ke-7 · 21.00
 @bg agung
 @focus Loyalitas kepada pimpinan dan kewajiban mencatat apa yang ia katakan.

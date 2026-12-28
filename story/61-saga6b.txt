@@ -167,7 +167,7 @@ narrator @bagas: Ia tertawa kecil, tanpa suara. Di luar, kapal-kapal pesiar berl
 bagas: Pak. Waktu itu di ruang tunggu anak, sebelum bertanya soal paket, Bapak bertanya saya sudah makan atau belum. Itu tidak ada di berkas. Mesinnya tidak tahu.
 
 === 6304 | Corvin Papers
-@place Gedung Bundar · Ruang Jaksa Agung
+@place Kejaksaan Agung · Ruang Jaksa Agung
 @time Tahun 17 · Bulan ke-7
 @bg agung
 @focus Data bocoran sebagai petunjuk, verifikasi, dan transparansi harta pejabat.
@@ -569,7 +569,7 @@ Kamu membeli data registri Saint Corvin dari seorang peretas. Kanopi tidak perlu
 epi narrator: Konferensi persnya di lobi yang sama, di sebelah tanaman palem yang sama. Marcus Delaine memutar rekaman kamera sudut itu di layar. Lelaki bertopi berjalan ke mejamu. Kamu menoleh ke kamera. Gambarnya dibekukan di situ.
 epi delaine: Kami negara kecil dengan jam yang terlambat empat menit. Bapak Jaksa Agung tidak sabar menunggu empat menit kami. (menyesuaikan dasinya, betul-betul tampak sedih) Permintaan resmi Bapak sebenarnya sudah selesai diproses. Rencananya kami kabulkan hari Senin.
 epi narrator: Ia mengangkat surat itu. Bernomor, bertanda tangan, bertanggal kemarin.
-@place Gedung Bundar · Ruang Jaksa Agung
+@place Kejaksaan Agung · Ruang Jaksa Agung
 @time Malam itu
 epi maya: Tiga negara mengembalikan bukti kita. Dengan bungkusnya. (menurunkan kardus di lantai) Lelaki bertopi itu pegawai Corvin, Pak. Kartu pegawainya dipasang di bawah topi. Bagian humas.
 epi bagas [?bagas_pulih]: Saya sudah punya jalurnya, Pak. Yang sah. Tujuh bulan lagi. Saya sudah bilang ke Bapak tujuh bulan lagi. (membuka laptopnya, menutupnya) Waktu saya enam belas tahun, saya juga dikasih tahu cuma mengantar. Tidak akan ada yang tahu.
@@ -583,7 +583,7 @@ epi narrator: Rapatnya dua kali setahun. Tujuh cangkir, tujuh kolom, tidak ada n
 epi varga: Asia Tenggara: sembilan puluh persen hijau. (menyentuhkan cangkirnya ke cangkirmu) Lihat? Lima tahun. Persis seperti yang saya janjikan. Tidak ada satu sidang pun.
 epi you: Yang sepuluh persen itu ke mana mereka?
 epi varga: Pulang ke rumah. Mengurus keluarga. (benar-benar tidak mengerti pertanyaannya) Bukankah itu yang Anda inginkan? Tidak ada yang dipenjara.
-@place Gedung Bundar · Lobi
+@place Kejaksaan Agung · Lobi
 @time Minggu berikutnya
 epi narrator: Lobi itu sepi. Tidak ada lagi orang antre membawa map plastik. Laporan masyarakat turun sembilan puluh empat persen. Petugas loket mengisi teka-teki silang, dan menanyakan kepadamu kata enam huruf untuk "keberatan".
 epi arifin: Saya tidak datang untuk marah. (sudah bukan presiden, memakai sandal) Kakak ipar tetangga saya guru. Kemarin ia berhenti mengajar. Merah. Tidak tahu kenapa. Saya bilang, saya kenal orang yang bisa menanyakannya.
@@ -601,7 +601,7 @@ epi varga: Kami tidak memerlukan contoh dari negara yang jaksanya buruk. Contoh 
 epi rio @layar: Bapak marah? Jangan, Pak. (membetulkan kerah kemejanya, yang kameranya sudah dilepas) Dulu Bapak menangkap saya karena saya menjual nama orang. Kemarin Bapak menjual pasal. Harganya lebih mahal, itu saja.
 epi you: Kamu bilang mau bicara.
 epi rio @layar: Saya mau. Betul. Saya menunggu Bapak bilang tidak bisa. (diam sebentar, dan sekali itu tidak kelihatan sedang bercanda) Orang seperti saya cuma bisa bicara kepada orang yang bilang tidak bisa.
-@place Gedung Bundar · Ruang Jaksa Agung
+@place Kejaksaan Agung · Ruang Jaksa Agung
 @time Esok paginya
 epi nadia: Waktu namamu ditanam di Corvin Papers, aku menulis delapan ribu kata untuk membelamu. Aku tidak tidur empat hari. (meletakkan alat perekamnya di meja, menyala) Yang ini tidak ada yang menanam. Kamu mau bicara dari mana dulu?
 epi narrator: Skormu di LUMEN berubah pada pukul sembilan. Merah. Maya memeriksa metodologinya dua kali, mencari kesalahan seperti biasa, dan tidak menemukannya.

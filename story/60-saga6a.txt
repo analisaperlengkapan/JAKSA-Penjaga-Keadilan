@@ -246,7 +246,7 @@ you [?klaim_ditolak]: Karena saksinya makan siang, Nyonya Ashdown.
 narrator @ashdown [?klaim_ditolak]: Ia mengangguk perlahan, seperti menerima koreksi atas sesuatu yang sudah lama ia ajarkan kepada orang lain.
 
 === 6104 | Tawaran Damai
-@place Gedung Bundar · Ruang Jaksa Agung
+@place Kejaksaan Agung · Ruang Jaksa Agung
 @time Tahun 16 · Bulan ke-4
 @bg agung
 @focus Perdamaian dalam sengketa perdata tanpa mengorbankan perkara pidana.

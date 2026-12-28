@@ -1041,6 +1041,7 @@
     if (d.l) chips.push('<span class="chip ' + (d.l > 0 ? 'up' : 'down') + '">Kepemimpinan ' + signed(d.l) + '</span>');
     if (d.t) chips.push('<span class="chip ' + (d.t > 0 ? 'threat-up' : 'threat-down') + '">Ancaman ' + signed(d.t) + '</span>');
     if (d.links > 0) chips.push('<span class="chip thread">Benang merah +' + d.links + '</span>');
+    if (d.i || d.l || d.t) chips.push('<button class="chip-help" type="button" data-open="report">Apa artinya?</button>');
     els.outcome.innerHTML =
       (chips.length ? '<div class="chips">' + chips.join('') + '</div>' : '') +
       ((d.clues || []).length ? '<div class="finds">' + d.clues.map(function (f) {

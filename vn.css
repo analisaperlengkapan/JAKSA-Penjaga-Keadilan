@@ -302,6 +302,7 @@ button.option:focus-visible { border-color: var(--gold); background: rgba(34, 58
 .chip { padding: 4px 12px; border-radius: 999px; background: rgba(255, 255, 255, 0.1); font-size: 13px; font-weight: 650; }
 .chip.up, .chip.threat-down { background: rgba(80, 190, 130, 0.2); color: #a5f0c6; }
 .chip.down, .chip.threat-up { background: rgba(217, 75, 56, 0.26); color: #ffc0b2; }
+.chip-help { min-height: 32px; padding: 4px 6px; border: 0; background: none; color: var(--gold-2); font: inherit; font-size: 13px; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 .chip.thread { background: rgba(217, 75, 56, 0.26); color: #ffc0b2; }
 .finds { display: grid; gap: 10px; margin: 0 0 16px; }
 .find { display: grid; grid-template-columns: 168px 1fr; gap: 16px; align-items: center; padding: 10px; border-radius: 6px; background: var(--paper); color: var(--paper-ink); box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45); animation: found 520ms cubic-bezier(.2, .8, .2, 1); }

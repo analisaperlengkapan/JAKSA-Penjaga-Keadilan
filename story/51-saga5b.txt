@@ -286,7 +286,7 @@ alya @surat [?alya_aman]: (karangan bunga kecil, spidol ungu) Selamat, Om. Jantu
 ratih @surat [?gakkumdu_jalan]: (huruf sambung yang rapi) Kata Bawaslu, saya termasuk yang akan dikirimi pesan ancaman. Saya periksa tiap malam. Sampai hari ini tidak ada. Terima kasih.
 narrator @arief [?arief_diperiksa]: Arief Wicaksono datang tanpa ajudan dan duduk di baris paling belakang, dekat pintu. Di sebelahnya duduk anaknya, dengan kemeja batik yang masih ada bekas lipatan tokonya.
 narrator @- [?arief_berutang]: Di baris belakang ada kursi dengan kertas bertuliskan nama Arief Wicaksono. Kursi itu kosong sampai acara selesai. Kamu tidak menanyakannya kepada protokol.
-@place Gedung Bundar · Ruang Jaksa Agung
+@place Kejaksaan Agung · Ruang Jaksa Agung
 @time Hari pertama
 narrator @-: Surat pertama di mejamu sebagai Jaksa Agung datang dari Komisi Hukum DPR.
 rizal @surat: Kejaksaan diminta menyerahkan seluruh bukti terkait, termasuk arsip yang disebut Arsip Merah, dalam tujuh hari.
@@ -446,7 +446,7 @@ yudha [!mk_bukti_kuat]: Satu, Pak. Katanya yang paling jarang bicara. Kalau dia 
 < you: Borgol. Hari ini juga.
 < maya: Syaratnya, Pak?
 < you: Nanti kita cari.
-@place Gedung Bundar · Ruang Jaksa Agung
+@place Kejaksaan Agung · Ruang Jaksa Agung
 @time Beberapa hari kemudian
 narrator @fadli: Fadli Ramadhan mengantar berkas itu sendiri dari Bandar Karya. Pensil merahnya masih yang dulu ia pakai di Bukit Kemuning. Di halaman terakhir satu tanggal sudah ia lingkari: tenggat kasasi, lewat dua hari.
 ? Dari Bandar Karya, kabar buruk: Pengadilan Tinggi membebaskan direktur cabang Kilat Data dengan pertimbangan bahwa centang "izin akses" di aplikasi sudah merupakan persetujuan sah atas semua penggunaan data. Jaksa setempat terlambat mengajukan kasasi. Putusan itu kini berkekuatan hukum tetap, dan para pengacara mulai mengutipnya di perkara lain.
@@ -589,7 +589,7 @@ epi narrator: Abu amplop itu sudah lama dibuang. Kamu masih ingat kalimatnya, da
 
 @@ENDING s5_jaksa_agung | Jaksa Agung | saga:s5 | I>=62 L>=52
 Kamu menjadi Jaksa Agung di masa paling genting. Tidak semua orang jatuh, tetapi kursi Presiden tidak pernah dikosongkan dengan selembar kertas.
-@place Gedung Bundar · Ruang Jaksa Agung
+@place Kejaksaan Agung · Ruang Jaksa Agung
 @time Empat tahun kemudian
 epi narrator @hartono @layar [?mk_bukti_kuat]: Hartono Sasmita divonis hari ini. Kamu menonton pembacaannya dengan suara dimatikan. Ia mengucapkan terima kasih kepada semua hakim dengan menyebut nama mereka satu per satu, dan tidak ada yang salah.
 epi narrator [!mk_bukti_kuat]: Hartono Sasmita menyelesaikan masa jabatannya sampai hari terakhir. Di upacara perpisahannya ia menyalamimu dan menanyakan kabar ibumu, lengkap dengan namanya.

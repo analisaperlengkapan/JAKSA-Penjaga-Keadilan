@@ -311,7 +311,7 @@ epi narrator @ibu: Kamu datang naik mobil dinas. Ibu sudah meminyaki laci mesin 
 epi ibu: Kamu bilang iya sama dia?
 epi you: Beliau tidak meminta apa-apa untuk dirinya sendiri, Bu.
 epi ibu: Iya. Dia memang begitu dari dulu. (memutar kunci laci itu, mencabutnya, dan memasukkannya ke saku kebaya) Ya sudah. Kalau kamu sudah percaya, tidak perlu lihat isinya.
-@place Gedung Bundar · Ruang Jaksa Agung
+@place Kejaksaan Agung · Ruang Jaksa Agung
 @time Lima tahun kemudian
 epi narrator: Skor itu keluar pukul dua dini hari. Merah. Namamu, dan di bawahnya kolom alasan yang menurut Pasal 9 tidak wajib ditampilkan. Tiga puluh hari. Lencanamu diminta oleh petugas yang dulu kamu lantik.
 epi you: Saya boleh mengajukan keberatan ke mana?
@@ -354,7 +354,7 @@ epi varga @telepon: (kepadamu, dari kota yang tidak disebutkan) Bapak benar tent
 
 @@ENDING skor_dikubur | Skor yang Dikubur | early
 Kamu mengubur temuan tentang data kampanye Presiden agar LUMEN tidak terbukti benar. Kanopi tidak membutuhkan izinmu untuk menggalinya.
-@place Gedung Bundar · Lobi
+@place Kejaksaan Agung · Lobi
 @time Dua minggu kemudian
 epi narrator: Foto itu diambil di gudang barang buktimu sendiri. Segel baru, tanda tanganmu, tanggalnya jelas. Jenewa menerbitkannya bersama isi folder yang kamu suruh lupakan. Judulnya tiga kata: "Disegel oleh Hukum."
 epi bondan: Saya mau menyerahkan diri. (memegang map plastik, berkeringat, dikelilingi mikrofon) Enam tahun saya menunggu ditelepon Kejaksaan, Pak. Setiap ada nomor tidak dikenal, saya berdiri. Minggu lalu akhirnya ada yang menelepon. Wartawan.
@@ -373,7 +373,7 @@ Kamu membantah dokumen yang asli untuk melindungi keluarga Presiden. Dua jam kem
 epi narrator: Mereka memutar dua rekaman berurutan. Pukul tujuh: kamu, "dokumen itu palsu, buatan asing". Pukul sembilan: Bondan Satria di lobi kantormu, "dokumennya asli, saya yang tanda tangan". Jeda di antaranya sembilan detik. Terasa lebih lama.
 epi rizal: Saudara Jaksa Agung, saya cuma mau tanya satu. (menikmatinya, dan tidak menyembunyikannya) Pukul tujuh itu Saudara tahu, atau tidak tahu?
 epi maya: (dipanggil sebagai saksi, tidak menoleh kepadamu) Beliau tahu. Saya yang menyegel lemarinya, dan saya mengatakannya kepada beliau pukul tiga pagi.
-@place Gedung Bundar · Ruang Jaksa Agung
+@place Kejaksaan Agung · Ruang Jaksa Agung
 @time Sore itu
 epi maya: Saya minta maaf soal tadi, Pak.
 epi you: Kamu menjawab yang benar.
@@ -396,7 +396,7 @@ epi narrator: Kamu mengajar di diklat dua hari seminggu. Murid-murid menyukaimu.
 
 @@ENDING istana_berutang | Istana yang Berutang | early
 Kamu menukar penundaan perkara keluarga Presiden dengan kewenangan tanpa batas. Kanopi tidak perlu menang; kamu sudah menjadi seperti mereka.
-@place Gedung Bundar · Lobi
+@place Kejaksaan Agung · Lobi
 @time Satu tahun kemudian
 epi narrator: Empat ratus rekening dalam sebelas bulan. Tanpa hakim, tanpa surat, tanpa satu pun salah ketik. Petugas lobi sudah membuatkan nomor antrean untuk orang-orang yang datang bertanya, dan mesin nomornya sering macet.
 epi rangga: Pak Kajari. Eh, Pak Jaksa Agung. (berdiri, memegang helm, telapak tangannya kapalan) Rangga, Pak. Bukit Kemuning. Saya sekarang menanam kopi. Rekening koperasi saya diblokir, padahal minggu ini gajian pemetik.
@@ -436,7 +436,7 @@ epi ibu: Dia dari kecil begitu, Pak. Kalau ada yang lari, ikut lari. (merapikan 
 epi narrator: Di barisan paling belakang berdiri seorang perempuan sangat tua dengan kantong plastik. Ia naik bus malam dari Waringin, dua belas jam. Di dalam kantong itu cabai, setengah kilo. Ia sudah menimbangnya sendiri sebelum berangkat.
 epi penenun [?endah_berbalik]: (di antara dua petugas, borgolnya ditutupi kerudung) Peluru yang pertama itu untukku. Ia menatap ke arahku sebelum lari. Dua puluh tahun aku menyuruhnya menatap orang. (tidak mendekat ke liang sampai Ibu yang menghampirinya) Bu Sulastri. Saya…
 epi ibu [?endah_berbalik]: Nanti. Ikut pulang dulu. Kamu pasti belum makan.
-@place Gedung Bundar · Ruang Jaksa Agung
+@place Kejaksaan Agung · Ruang Jaksa Agung
 @time Malam itu
 epi maya: Bapak yang mengajari saya. Tunggu petugas yang terlatih. Saya menulisnya di halaman depan buku saya, di Bukit Pinus. (duduk di kursi tamu, karena tidak bisa duduk di kursi yang satu lagi) Kali ini Bapak yang lupa.
 epi narrator [?pleno_bukti]: Bukti itu tetap di tas petugas, tersegel. Seratus delapan puluh negara menunda pemungutan suara karena tidak ada yang sanggup mengangkat papan namanya. Ketika sidang dibuka lagi, Maya yang naik ke podium, dengan sebelas halamanmu, dan membacanya tanpa satu pun peribahasa.
@@ -468,7 +468,7 @@ epi narrator: Teleponmu akan berdering sebentar lagi. Kamu sudah tahu siapa, dan
 
 @@ENDING f_kursi_tinggi | Kursi yang Terlalu Tinggi | final:final | ?kursi_tinggi
 Kamu menerima kewenangan tanpa batas waktu dan tanpa pengawasan. Sisa-sisa Kanopi memang habis, dan bersama mereka, habis pula kemampuan siapa pun untuk mengoreksimu.
-@place Gedung Bundar · Ruang Jaksa Agung
+@place Kejaksaan Agung · Ruang Jaksa Agung
 @time Tahun 32
 @wear you-3-ja
 epi narrator: Sepuluh tahun. Tiga presiden menandatangani perpanjanganmu, dan yang ketiga tidak membacanya lagi. Di lobi ada fotomu, lebih besar daripada foto pendahulu-pendahulumu. Kamu sudah meminta ukurannya dikurangi. Tidak ada yang berani mengerjakannya.
@@ -478,7 +478,7 @@ epi jaksabaru: Atas perintah Bapak.
 epi narrator @jaksabaru: Kamu menunggu ia menyebut nama pemilik rumahnya. Ia menunggu kamu menyuruhnya keluar.
 epi you: Kalau menurutmu ini keliru, bilang saja.
 epi narrator: Ia menatapmu dengan ketakutan yang sungguh-sungguh. Kamu mengenal tatapan itu. Bu Mirah melihatmu begitu, di meja pemeriksaan, tiga puluh satu tahun lalu, sebelum kamu menyuruhnya minum.
-@place Gedung Bundar · Lobi
+@place Kejaksaan Agung · Lobi
 @time Sore itu
 epi arifin: Tadi saya ditanya mau bertemu siapa dan keperluannya apa. (berjalan dengan tongkat, umurnya delapan puluh lebih) Saya bilang mau tanya, apa ada keputusan Anda yang pernah dibatalkan hakim. Anak itu menjawab, "Tidak pernah, Pak!" Bangga sekali dia.
 epi you: Praperadilannya memang tidak berlaku untuk perkara khusus.
@@ -544,7 +544,7 @@ Kamu mengoreksi Konvensi dengan cara yang paling sulit: memeriksa keluarga Presi
 @time Tahun 21
 epi bondan: Saya tidak mengajukan banding, Yang Mulia. (menoleh ke belakang, ke bangku pengunjung, tempat kakak perempuannya duduk di sebelah Presiden) Saya cuma mau bilang kepada Mas Arifin. Waktu itu saya mau cerita. Setiap Lebaran saya mau cerita. Terus opornya keburu datang.
 epi narrator @arifin: Presiden mengangguk dari baris kedua. Ia datang naik mobil sendiri, dan kena tilang parkir. Slipnya ia simpan di saku, bersama pensil.
-@place Gedung Bundar · Lobi
+@place Kejaksaan Agung · Lobi
 @time Tahun 22
 epi narrator: Di Jenewa, LUMEN dimatikan untuk audit independen. Auditnya belum selesai. Setiap kali ada yang bertanya kapan, timnya mengirim daftar kesalahan yang baru ditemukan, dan daftarnya sekarang setebal buku telepon.
 epi narrator: Ruang konferensi pers itu tidak pernah diberi papan nama lagi. Orang menyebutnya "yang kaca". Setiap jaksa yang akan memeriksa pejabat disuruh mengumumkannya di situ, dengan tirai terbuka, supaya kelihatan siapa yang berkeringat.
@@ -580,7 +580,7 @@ epi narrator: Kanopi masih ada, kata orang. Dengan nama lain, di atas danau yang
 
 @@ENDING f_akar_tumbuh | Akar yang Tumbuh Kembali | final:final | I>=76 L>=58
 Kanopi tidak sepenuhnya tumbang, dan tidak semua pilihanmu tepat. Tetapi akar-akar yang kamu jaga sejak Waringin tetap hidup dan tumbuh kembali.
-@place Gedung Bundar · Ruang Jaksa Agung
+@place Kejaksaan Agung · Ruang Jaksa Agung
 @time Tahun 22 · Hari terakhir
 epi maya: Kolom terakhir, Pak. (membuka buku register serah terima) "Perkara yang belum selesai." Bapak mau saya isi berapa?
 epi you: Kamu sudah menghitungnya?
@@ -610,7 +610,7 @@ epi narrator [?konvensi_dikoreksi]: Pasal 9 dihapus di atas kertas, dan kertasny
 epi citra [?citra_dilindungi]: Saya tanya mereka mesinnya dari mana. Katanya buatan sendiri. (memperlihatkan satu baris kode di ponselnya, dengan salah ketik yang ia hafal) "Dipsute." Dulu saya juga menemukan yang ini. Orang yang mengetiknya sudah bekerja di sembilan puluh negara.
 epi you: Siapa yang bisa kita gugat?
 epi narrator: Tidak ada yang menjawab. Di layar, seorang ibu dengan map plastik mendapat warna kuning, dan bertanya kepada satpam apa arti kuning. Satpam itu bertanya kepada layar.
-@place Gedung Bundar · Ruang Jaksa Agung
+@place Kejaksaan Agung · Ruang Jaksa Agung
 @time Malam itu
 epi varga @telepon: Saya tidak menelepon untuk menyombongkan diri. Saya sudah tua. Saya hanya ingin tahu, karena Bapak orang yang jujur: waktu pintu-pintu kecil itu dibiarkan terbuka, satu demi satu, sejak kota kecil Bapak yang pertama, Bapak menyadarinya?
 epi narrator: Kamu ingat semuanya. Pintu mana, tanggal berapa, alasan apa. Kamu menutup telepon tanpa menjawab, dan Varga, di seberang sana, tentu menganggapnya jawaban.

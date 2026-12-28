@@ -70,7 +70,7 @@ narrator: Di luar pagar Gedung Bundar, demonstran membawa poster Presiden yang d
 === 7352 | Bocoran dari Jenewa
 @branch 7301
 @next 7304
-@place Gedung Bundar · Ruang Jaksa Agung
+@place Kejaksaan Agung · Ruang Jaksa Agung
 @time Tahun 19 · Bulan ke-12 · 03.10
 @bg crisis
 @focus Krisis kepercayaan publik, mengakui kekeliruan, dan pertanggungjawaban pimpinan lembaga.

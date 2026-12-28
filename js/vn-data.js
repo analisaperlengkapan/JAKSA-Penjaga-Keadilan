@@ -455,7 +455,7 @@ window.VN_DATA = {
    "name": "Suara Tak Dikenal",
    "initials": "?",
    "role": "Tidak memperkenalkan diri",
-   "label": "Tak Dikenal",
+   "label": "Anonim",
    "tone": "#6d6a63",
    "look": "hood",
    "intro": "Kamu hanya mendengar suaranya atau membaca kata-katanya. Wajahnya tidak pernah kamu lihat."
@@ -27042,7 +27042,7 @@ window.VN_DATA = {
      "text": "Saya pengecut. Tapi saya tidak pernah menghapus."
     }
    ],
-   "place": "Gedung Bundar · Ruang Jaksa Agung",
+   "place": "Kejaksaan Agung · Ruang Jaksa Agung",
    "time": "Tahun 14 · Bulan ke-7 · 21.00",
    "bg": "agung",
    "focus": "Loyalitas kepada pimpinan dan kewajiban mencatat apa yang ia katakan.",
@@ -28014,32 +28014,32 @@ window.VN_DATA = {
     {
      "who": "narrator",
      "text": "Surat pertama di mejamu sebagai Jaksa Agung datang dari Komisi Hukum DPR.",
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Hari pertama"
     },
     {
      "who": "rizal",
      "text": "Kejaksaan diminta menyerahkan seluruh bukti terkait, termasuk arsip yang disebut Arsip Merah, dalam tujuh hari.",
      "via": "surat",
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Hari pertama"
     },
     {
      "who": "narrator",
      "text": "Rizal Fahmi. Utang judi empat miliar. Ia tidak meminta bukti tentang Wakil Presiden. Ia meminta daftar orang yang bisa diperas.",
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Hari pertama"
     },
     {
      "who": "you",
      "text": "Tujuh hari. Kenapa ia begitu terburu-buru?",
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Hari pertama"
     },
     {
      "who": "maya",
      "text": "Karena di hari kedelapan orang mulai bertanya, Pak.",
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Hari pertama"
     }
    ],
@@ -28066,7 +28066,7 @@ window.VN_DATA = {
         {
          "who": "you",
          "text": "Kirim semua yang menyangkut Wakil Presiden, lengkap, dengan daftar isinya. Arsip Merah tetap di pengadilan. Di dalamnya ada tiga ribu dua ratus korban, dan salah satunya sedang menandatangani surat ini kepada saya.",
-         "place": "Gedung Bundar · Ruang Jaksa Agung",
+         "place": "Kejaksaan Agung · Ruang Jaksa Agung",
          "time": "Hari pertama"
         }
        ]
@@ -28083,13 +28083,13 @@ window.VN_DATA = {
         {
          "who": "you",
          "text": "Mereka wakil rakyat. Beri semua yang mereka minta.",
-         "place": "Gedung Bundar · Ruang Jaksa Agung",
+         "place": "Kejaksaan Agung · Ruang Jaksa Agung",
          "time": "Hari pertama"
         },
         {
          "who": "maya",
          "text": "Semuanya, Pak? (menutup map itu sedikit lebih rapat) Baik.",
-         "place": "Gedung Bundar · Ruang Jaksa Agung",
+         "place": "Kejaksaan Agung · Ruang Jaksa Agung",
          "time": "Hari pertama"
         }
        ]
@@ -28105,13 +28105,13 @@ window.VN_DATA = {
         {
          "who": "you",
          "text": "Tidak satu lembar pun. Ini penyidikan, bukan tontonan.",
-         "place": "Gedung Bundar · Ruang Jaksa Agung",
+         "place": "Kejaksaan Agung · Ruang Jaksa Agung",
          "time": "Hari pertama"
         }
        ]
       }
      ],
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Hari pertama"
     }
    ],
@@ -28119,19 +28119,19 @@ window.VN_DATA = {
     {
      "who": "ibu",
      "text": "Kamu tadi mengucapkan sumpahnya terlalu cepat.",
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Hari pertama"
     },
     {
      "who": "you",
      "text": "Gugup, Bu.",
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Hari pertama"
     },
     {
      "who": "ibu",
      "text": "Bapakmu juga begitu waktu menikah. (melipat selembar serbet Istana ke dalam tasnya) Ini Ibu pinjam. Mau lihat jahitan pinggirnya.",
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Hari pertama"
     }
    ],
@@ -28779,7 +28779,7 @@ window.VN_DATA = {
         {
          "who": "you",
          "text": "Orangnya tidak akan kita sentuh lagi. Kalimatnya yang harus kita kejar. Kasasi demi kepentingan hukum, dan saya sendiri yang menandatanganinya. Lalu tanyakan kepada jaksa setempat kenapa kalendernya berhenti.",
-         "place": "Gedung Bundar · Ruang Jaksa Agung",
+         "place": "Kejaksaan Agung · Ruang Jaksa Agung",
          "time": "Beberapa hari kemudian"
         }
        ]
@@ -28794,14 +28794,14 @@ window.VN_DATA = {
         {
          "who": "you",
          "text": "Ajukan PK. Kekhilafannya nyata sekali.",
-         "place": "Gedung Bundar · Ruang Jaksa Agung",
+         "place": "Kejaksaan Agung · Ruang Jaksa Agung",
          "time": "Beberapa hari kemudian"
         },
         {
          "who": "narrator",
          "text": "Pensil merah Fadli melayang di atas kata \"bebas\", lalu turun lagi. Ia melirik buku putusan Mahkamah Konstitusi di rak belakangmu dan tidak berkata apa-apa.",
          "show": "fadli",
-         "place": "Gedung Bundar · Ruang Jaksa Agung",
+         "place": "Kejaksaan Agung · Ruang Jaksa Agung",
          "time": "Beberapa hari kemudian"
         }
        ]
@@ -28817,20 +28817,20 @@ window.VN_DATA = {
         {
          "who": "you",
          "text": "Sudah inkrah. Lanjut ke yang lain.",
-         "place": "Gedung Bundar · Ruang Jaksa Agung",
+         "place": "Kejaksaan Agung · Ruang Jaksa Agung",
          "time": "Beberapa hari kemudian"
         }
        ]
       }
      ],
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Beberapa hari kemudian",
      "lead": [
       {
        "who": "narrator",
        "text": "Fadli Ramadhan mengantar berkas itu sendiri dari Bandar Karya. Pensil merahnya masih yang dulu ia pakai di Bukit Kemuning. Di halaman terakhir satu tanggal sudah ia lingkari: tenggat kasasi, lewat dua hari.",
        "show": "fadli",
-       "place": "Gedung Bundar · Ruang Jaksa Agung",
+       "place": "Kejaksaan Agung · Ruang Jaksa Agung",
        "time": "Beberapa hari kemudian"
       }
      ]
@@ -29853,7 +29853,7 @@ window.VN_DATA = {
      "text": "Waktu masih staf, saya pernah disuruh menghitung harga sebuah perkara. Tahu apa yang menakutkan? Hitungannya masuk akal."
     }
    ],
-   "place": "Gedung Bundar · Ruang Jaksa Agung",
+   "place": "Kejaksaan Agung · Ruang Jaksa Agung",
    "time": "Tahun 16 · Bulan ke-4",
    "bg": "agung",
    "focus": "Perdamaian dalam sengketa perdata tanpa mengorbankan perkara pidana.",
@@ -31336,7 +31336,7 @@ window.VN_DATA = {
      ]
     }
    ],
-   "place": "Gedung Bundar · Ruang Jaksa Agung",
+   "place": "Kejaksaan Agung · Ruang Jaksa Agung",
    "time": "Tahun 17 · Bulan ke-7",
    "bg": "agung",
    "focus": "Data bocoran sebagai petunjuk, verifikasi, dan transparansi harta pejabat.",
@@ -34482,7 +34482,7 @@ window.VN_DATA = {
    "branch": true,
    "after": 7301,
    "next": 7304,
-   "place": "Gedung Bundar · Ruang Jaksa Agung",
+   "place": "Kejaksaan Agung · Ruang Jaksa Agung",
    "time": "Tahun 19 · Bulan ke-12 · 03.10",
    "bg": "crisis",
    "focus": "Krisis kepercayaan publik, mengakui kekeliruan, dan pertanggungjawaban pimpinan lembaga.",
@@ -40418,7 +40418,7 @@ window.VN_DATA = {
        "mk_bukti_kuat"
       ]
      },
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Empat tahun kemudian"
     },
     {
@@ -40429,25 +40429,25 @@ window.VN_DATA = {
        "mk_bukti_kuat"
       ]
      },
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Empat tahun kemudian"
     },
     {
      "who": "maya",
      "text": "Sudah tidak ada yang sakit di sini, Pak? (menengok ke lorong yang kosong) Tahun lalu setiap Kamis ada saja yang mengancam. Sekarang saya sampai rindu.",
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Empat tahun kemudian"
     },
     {
      "who": "you",
      "text": "Kamu masih menyimpan berita acara yang sebelas bulan itu?",
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Empat tahun kemudian"
     },
     {
      "who": "maya",
      "text": "Rangkap tiga. Yang asli sudah saya laminasi. Anak-anak baru saya suruh baca halaman empat, yang Bapak tulis \"pukul 22.47\" lalu Bapak coret jadi \"22.46\".",
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Empat tahun kemudian"
     },
     {
@@ -40678,7 +40678,7 @@ window.VN_DATA = {
     {
      "who": "maya",
      "text": "Tiga negara mengembalikan bukti kita. Dengan bungkusnya. (menurunkan kardus di lantai) Lelaki bertopi itu pegawai Corvin, Pak. Kartu pegawainya dipasang di bawah topi. Bagian humas.",
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Malam itu"
     },
     {
@@ -40689,13 +40689,13 @@ window.VN_DATA = {
        "bagas_pulih"
       ]
      },
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Malam itu"
     },
     {
      "who": "narrator",
      "text": "Kamu menulis surat pengunduran diri. Kalimat pertamanya panjang dan memuat kata \"namun\" dua kali. Kamu mencoretnya, dan mulai lagi dari \"Saya\".",
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Malam itu"
     }
    ],
@@ -40735,25 +40735,25 @@ window.VN_DATA = {
     {
      "who": "narrator",
      "text": "Lobi itu sepi. Tidak ada lagi orang antre membawa map plastik. Laporan masyarakat turun sembilan puluh empat persen. Petugas loket mengisi teka-teki silang, dan menanyakan kepadamu kata enam huruf untuk \"keberatan\".",
-     "place": "Gedung Bundar · Lobi",
+     "place": "Kejaksaan Agung · Lobi",
      "time": "Minggu berikutnya"
     },
     {
      "who": "arifin",
      "text": "Saya tidak datang untuk marah. (sudah bukan presiden, memakai sandal) Kakak ipar tetangga saya guru. Kemarin ia berhenti mengajar. Merah. Tidak tahu kenapa. Saya bilang, saya kenal orang yang bisa menanyakannya.",
-     "place": "Gedung Bundar · Lobi",
+     "place": "Kejaksaan Agung · Lobi",
      "time": "Minggu berikutnya"
     },
     {
      "who": "you",
      "text": "Tidak ada yang bisa ditanya, Pak. Tidak ada berkasnya.",
-     "place": "Gedung Bundar · Lobi",
+     "place": "Kejaksaan Agung · Lobi",
      "time": "Minggu berikutnya"
     },
     {
      "who": "arifin",
      "text": "Oh. (memandangi loket yang kosong itu cukup lama) Jadi rapi, ya, sekarang.",
-     "place": "Gedung Bundar · Lobi",
+     "place": "Kejaksaan Agung · Lobi",
      "time": "Minggu berikutnya"
     }
    ],
@@ -40802,13 +40802,13 @@ window.VN_DATA = {
     {
      "who": "nadia",
      "text": "Waktu namamu ditanam di Corvin Papers, aku menulis delapan ribu kata untuk membelamu. Aku tidak tidur empat hari. (meletakkan alat perekamnya di meja, menyala) Yang ini tidak ada yang menanam. Kamu mau bicara dari mana dulu?",
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Esok paginya"
     },
     {
      "who": "narrator",
      "text": "Skormu di LUMEN berubah pada pukul sembilan. Merah. Maya memeriksa metodologinya dua kali, mencari kesalahan seperti biasa, dan tidak menemukannya.",
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Esok paginya"
     }
    ],
@@ -41088,19 +41088,19 @@ window.VN_DATA = {
     {
      "who": "narrator",
      "text": "Skor itu keluar pukul dua dini hari. Merah. Namamu, dan di bawahnya kolom alasan yang menurut Pasal 9 tidak wajib ditampilkan. Tiga puluh hari. Lencanamu diminta oleh petugas yang dulu kamu lantik.",
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Lima tahun kemudian"
     },
     {
      "who": "you",
      "text": "Saya boleh mengajukan keberatan ke mana?",
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Lima tahun kemudian"
     },
     {
      "who": "maya",
      "text": "Saya juga dulu bertanya begitu, Pak. Malam itu saya menulis empat halaman keberatan kepada Bapak. (mengambilkan jasmu dari sandaran kursi) Bapak menjawab \"sudah dipertimbangkan\".",
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Lima tahun kemudian"
     },
     {
@@ -41243,25 +41243,25 @@ window.VN_DATA = {
     {
      "who": "narrator",
      "text": "Foto itu diambil di gudang barang buktimu sendiri. Segel baru, tanda tanganmu, tanggalnya jelas. Jenewa menerbitkannya bersama isi folder yang kamu suruh lupakan. Judulnya tiga kata: \"Disegel oleh Hukum.\"",
-     "place": "Gedung Bundar · Lobi",
+     "place": "Kejaksaan Agung · Lobi",
      "time": "Dua minggu kemudian"
     },
     {
      "who": "bondan",
      "text": "Saya mau menyerahkan diri. (memegang map plastik, berkeringat, dikelilingi mikrofon) Enam tahun saya menunggu ditelepon Kejaksaan, Pak. Setiap ada nomor tidak dikenal, saya berdiri. Minggu lalu akhirnya ada yang menelepon. Wartawan.",
-     "place": "Gedung Bundar · Lobi",
+     "place": "Kejaksaan Agung · Lobi",
      "time": "Dua minggu kemudian"
     },
     {
      "who": "you",
      "text": "Pak Bondan, mari masuk. Kita bicara di atas.",
-     "place": "Gedung Bundar · Lobi",
+     "place": "Kejaksaan Agung · Lobi",
      "time": "Dua minggu kemudian"
     },
     {
      "who": "bondan",
      "text": "Di atas? (melihat ke kamera, lalu kepadamu) Kalau di atas nanti disegel juga, Pak?",
-     "place": "Gedung Bundar · Lobi",
+     "place": "Kejaksaan Agung · Lobi",
      "time": "Dua minggu kemudian"
     },
     {
@@ -41314,25 +41314,25 @@ window.VN_DATA = {
     {
      "who": "maya",
      "text": "Saya minta maaf soal tadi, Pak.",
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Sore itu"
     },
     {
      "who": "you",
      "text": "Kamu menjawab yang benar.",
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Sore itu"
     },
     {
      "who": "maya",
      "text": "Itu yang saya minta maafkan. Kalau pagi itu Bapak bilang \"saya keliru\", saya tidak perlu jadi saksi. (membantumu membawa kardus kedua) Dua kata, Pak. Kita punya tiga minggu untuk memperbaikinya.",
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Sore itu"
     },
     {
      "who": "narrator",
      "text": "Penggantimu membuka penyelidikan dari halaman pertama. Hari pemungutan suara ia baru sampai halaman sembilan puluh. Di Lampiran C Konvensi ada satu kalimat tentang negara yang jaksa agungnya membantah bukti yang asli. Namanya tidak disebut. Tidak ada yang perlu bertanya.",
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Sore itu"
     }
    ],
@@ -41401,25 +41401,25 @@ window.VN_DATA = {
     {
      "who": "narrator",
      "text": "Empat ratus rekening dalam sebelas bulan. Tanpa hakim, tanpa surat, tanpa satu pun salah ketik. Petugas lobi sudah membuatkan nomor antrean untuk orang-orang yang datang bertanya, dan mesin nomornya sering macet.",
-     "place": "Gedung Bundar · Lobi",
+     "place": "Kejaksaan Agung · Lobi",
      "time": "Satu tahun kemudian"
     },
     {
      "who": "rangga",
      "text": "Pak Kajari. Eh, Pak Jaksa Agung. (berdiri, memegang helm, telapak tangannya kapalan) Rangga, Pak. Bukit Kemuning. Saya sekarang menanam kopi. Rekening koperasi saya diblokir, padahal minggu ini gajian pemetik.",
-     "place": "Gedung Bundar · Lobi",
+     "place": "Kejaksaan Agung · Lobi",
      "time": "Satu tahun kemudian"
     },
     {
      "who": "you",
      "text": "Alasannya tertulis apa?",
-     "place": "Gedung Bundar · Lobi",
+     "place": "Kejaksaan Agung · Lobi",
      "time": "Satu tahun kemudian"
     },
     {
      "who": "rangga",
      "text": "\"Keadaan mendesak.\" Saya tanya petugasnya, siapa yang mendesak? Dia juga tidak tahu. (menyerahkan sekantong biji kopi, lalu menariknya lagi) Maaf. Nanti dikira apa-apa.",
-     "place": "Gedung Bundar · Lobi",
+     "place": "Kejaksaan Agung · Lobi",
      "time": "Satu tahun kemudian"
     },
     {
@@ -41547,7 +41547,7 @@ window.VN_DATA = {
     {
      "who": "maya",
      "text": "Bapak yang mengajari saya. Tunggu petugas yang terlatih. Saya menulisnya di halaman depan buku saya, di Bukit Pinus. (duduk di kursi tamu, karena tidak bisa duduk di kursi yang satu lagi) Kali ini Bapak yang lupa.",
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Malam itu"
     },
     {
@@ -41558,7 +41558,7 @@ window.VN_DATA = {
        "pleno_bukti"
       ]
      },
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Malam itu",
      "show": "maya"
     },
@@ -41570,7 +41570,7 @@ window.VN_DATA = {
        "pleno_bukti"
       ]
      },
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Malam itu"
     },
     {
@@ -41709,28 +41709,28 @@ window.VN_DATA = {
     {
      "who": "narrator",
      "text": "Sepuluh tahun. Tiga presiden menandatangani perpanjanganmu, dan yang ketiga tidak membacanya lagi. Di lobi ada fotomu, lebih besar daripada foto pendahulu-pendahulumu. Kamu sudah meminta ukurannya dikurangi. Tidak ada yang berani mengerjakannya.",
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Tahun 32",
      "wear": "you-3-ja"
     },
     {
      "who": "narrator",
      "text": "Seorang jaksa baru mengantar berkas. Tangannya gemetar. Kamu menunjuk kursi, dan ia tetap berdiri.",
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Tahun 32",
      "wear": "you-3-ja"
     },
     {
      "who": "you",
      "text": "Ini penyitaan rumah atas nama siapa?",
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Tahun 32",
      "wear": "you-3-ja"
     },
     {
      "who": "jaksabaru",
      "text": "Atas perintah Bapak.",
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Tahun 32",
      "wear": "you-3-ja"
     },
@@ -41738,21 +41738,21 @@ window.VN_DATA = {
      "who": "narrator",
      "text": "Kamu menunggu ia menyebut nama pemilik rumahnya. Ia menunggu kamu menyuruhnya keluar.",
      "show": "jaksabaru",
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Tahun 32",
      "wear": "you-3-ja"
     },
     {
      "who": "you",
      "text": "Kalau menurutmu ini keliru, bilang saja.",
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Tahun 32",
      "wear": "you-3-ja"
     },
     {
      "who": "narrator",
      "text": "Ia menatapmu dengan ketakutan yang sungguh-sungguh. Kamu mengenal tatapan itu. Bu Mirah melihatmu begitu, di meja pemeriksaan, tiga puluh satu tahun lalu, sebelum kamu menyuruhnya minum.",
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Tahun 32",
      "wear": "you-3-ja",
      "show": "jaksabaru"
@@ -41760,21 +41760,21 @@ window.VN_DATA = {
     {
      "who": "arifin",
      "text": "Tadi saya ditanya mau bertemu siapa dan keperluannya apa. (berjalan dengan tongkat, umurnya delapan puluh lebih) Saya bilang mau tanya, apa ada keputusan Anda yang pernah dibatalkan hakim. Anak itu menjawab, \"Tidak pernah, Pak!\" Bangga sekali dia.",
-     "place": "Gedung Bundar · Lobi",
+     "place": "Kejaksaan Agung · Lobi",
      "time": "Sore itu",
      "wear": "you-3-ja"
     },
     {
      "who": "you",
      "text": "Praperadilannya memang tidak berlaku untuk perkara khusus.",
-     "place": "Gedung Bundar · Lobi",
+     "place": "Kejaksaan Agung · Lobi",
      "time": "Sore itu",
      "wear": "you-3-ja"
     },
     {
      "who": "arifin",
      "text": "Saya tahu. Saya membangun jembatan empat puluh tahun. Yang tidak pernah berbunyi sama sekali justru yang saya tutup duluan. (menepuk tiang lobi dengan tongkatnya, mendengarkan) Tiang yang satu ini bagus. Yang lain mana?",
-     "place": "Gedung Bundar · Lobi",
+     "place": "Kejaksaan Agung · Lobi",
      "time": "Sore itu",
      "wear": "you-3-ja"
     },
@@ -42067,13 +42067,13 @@ window.VN_DATA = {
     {
      "who": "narrator",
      "text": "Di Jenewa, LUMEN dimatikan untuk audit independen. Auditnya belum selesai. Setiap kali ada yang bertanya kapan, timnya mengirim daftar kesalahan yang baru ditemukan, dan daftarnya sekarang setebal buku telepon.",
-     "place": "Gedung Bundar · Lobi",
+     "place": "Kejaksaan Agung · Lobi",
      "time": "Tahun 22"
     },
     {
      "who": "narrator",
      "text": "Ruang konferensi pers itu tidak pernah diberi papan nama lagi. Orang menyebutnya \"yang kaca\". Setiap jaksa yang akan memeriksa pejabat disuruh mengumumkannya di situ, dengan tirai terbuka, supaya kelihatan siapa yang berkeringat.",
-     "place": "Gedung Bundar · Lobi",
+     "place": "Kejaksaan Agung · Lobi",
      "time": "Tahun 22"
     },
     {
@@ -42269,37 +42269,37 @@ window.VN_DATA = {
     {
      "who": "maya",
      "text": "Kolom terakhir, Pak. (membuka buku register serah terima) \"Perkara yang belum selesai.\" Bapak mau saya isi berapa?",
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Tahun 22 · Hari terakhir"
     },
     {
      "who": "you",
      "text": "Kamu sudah menghitungnya?",
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Tahun 22 · Hari terakhir"
     },
     {
      "who": "maya",
      "text": "Sudah. Saya mau dengar dari Bapak dulu.",
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Tahun 22 · Hari terakhir"
     },
     {
      "who": "you",
      "text": "Tiga ratus empat belas.",
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Tahun 22 · Hari terakhir"
     },
     {
      "who": "maya",
      "text": "Tiga ratus enam belas. (menulisnya) Dua lagi baru masuk tadi pagi. Yang satu soal timbangan.",
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Tahun 22 · Hari terakhir"
     },
     {
      "who": "narrator",
      "text": "Konvensi berjalan dengan cacat-cacatnya. Setiap bulan ada yang menggugatnya, dan setiap bulan ada pasal yang berubah sedikit. Di televisi orang menyebutnya kekacauan. Boni mengirimimu guntingan koran itu dengan satu kata di pinggirnya: \"Bagus.\"",
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Tahun 22 · Hari terakhir"
     },
     {
@@ -42407,13 +42407,13 @@ window.VN_DATA = {
      "who": "varga",
      "text": "Saya tidak menelepon untuk menyombongkan diri. Saya sudah tua. Saya hanya ingin tahu, karena Bapak orang yang jujur: waktu pintu-pintu kecil itu dibiarkan terbuka, satu demi satu, sejak kota kecil Bapak yang pertama, Bapak menyadarinya?",
      "via": "telepon",
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Malam itu"
     },
     {
      "who": "narrator",
      "text": "Kamu ingat semuanya. Pintu mana, tanggal berapa, alasan apa. Kamu menutup telepon tanpa menjawab, dan Varga, di seberang sana, tentu menganggapnya jawaban.",
-     "place": "Gedung Bundar · Ruang Jaksa Agung",
+     "place": "Kejaksaan Agung · Ruang Jaksa Agung",
      "time": "Malam itu"
     },
     {
