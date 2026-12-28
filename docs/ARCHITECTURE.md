@@ -408,7 +408,7 @@ ada. Untuk keystore sendiri, salin `android/keystore.properties.example`.
 - Mulai permainan baru, isi nama, baca kartu bab, maju beberapa dialog, pilih
   opsi, lalu muat ulang halaman; tombol **Lanjutkan** harus melanjutkan posisi
   terakhir.
-- Tekan **Ubah Pilihan** sesudah sebuah keputusan, lalu ulangi keputusan lama dari
+- Ulangi keputusan terakhir, lalu keputusan yang lebih lama, dari
   **Riwayat → Keputusan**; poin dan indikator harus kembali seperti semula.
 - Ketuk ketiga meter; tab Rapor harus terbuka.
 - Buka Berkas dan periksa tab Bukti, Pohon Perkara, Karier, Tokoh, Glosarium,

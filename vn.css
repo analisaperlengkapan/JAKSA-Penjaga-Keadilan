@@ -315,7 +315,6 @@ button.option:focus-visible { border-color: var(--gold); background: rgba(34, 58
 .find p { margin: 4px 0 0; color: #51472f; font-size: 14.5px; line-height: 1.5; }
 .outcome-label { margin: 0; color: var(--gold-2); font-size: 14px; font-weight: 650; }
 .outcome-why { margin: 4px 0 16px; color: #ece5d2; font-size: 15.5px; }
-.outcome-actions { display: flex; flex-wrap: wrap; gap: 8px; }
 
 /* ---------- lampiran teka-teki ---------- */
 .exhibit {
