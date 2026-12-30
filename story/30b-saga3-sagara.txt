@@ -320,45 +320,46 @@ rendra @telepon: Langit bersih, tidak ada bulan. Kalau saya jadi mereka, saya be
 === 3652 | Titik Temu Tanpa Lampu
 @branch 3604
 @next 3605
-@place Laut Sagara · Kapal Patroli
+@place Pos Radio · Dermaga Patroli Muara Sagara
 @time Tahun 9 · Bulan ke-4 · 23.40
 @bg sea
-@focus Peran jaksa dalam operasi di laut: mengawal keabsahan bukti, bukan memimpin penyerbuan.
-@note Radio nelayan menangkap seseorang membacakan jadwal patroli. Jadwal itu palsu, dan hanya diberikan kepada satu orang.
-narrator: Kapal patroli mematikan mesin. Tanpa bulan, laut dan langit menyatu, dan satu-satunya suara adalah air yang menjilat lambung.
-narrator: Lalu radio berderak. Suaranya tenang, tanpa salam, seperti membaca pengumuman.
+@focus Peran jaksa dalam operasi di laut: mengawal keabsahan bukti dari darat, bukan memimpin penyerbuan.
+@note Radio nelayan menangkap seseorang membacakan jadwal patroli. Jadwal itu palsu, dan hanya diberikan kepada satu orang. Rendra memimpin di laut. Kamu di pos radio dermaga, dua belas mil di belakangnya.
+narrator: Pos radio itu sebesar kamar mandi: satu meja, satu lampu, dan peta laut yang ujungnya menggulung karena lembap. Dua belas mil di depan, Rendra mematikan mesin kapalnya. Yang kamu dengar sekarang cuma air yang menjilat lambung orang lain.
+narrator: Lalu radio nelayan di sudut meja berderak. Suaranya tenang, tanpa salam, seperti membaca pengumuman.
 suara @radio: Selatan, pukul dua. Utara bersih sampai subuh.
 narrator: Selatan, pukul dua. Kamu menulis kalimat itu dengan tanganmu sendiri tadi siang, di kertas yang kamu serahkan kepada Yusran Halim.
 you: Dia membacakannya dari kertas saya.
-rendra: Siapa, Pak?
+rendra @radio: Siapa, Pak?
 you: Orang yang membuatkan saya minuman setiap pagi.
-rendra: Itu mereka, Pak. Satu kapal induk, tujuh kapal kecil menempel di lambungnya. Lampunya mati semua. Mereka kira kita di selatan.
-narrator: Di layar radar, delapan titik diam berkumpul seperti keluarga di meja makan.
-? Rendra menunggu. Perahu karet sudah diturunkan. Dari kapal induk terdengar bunyi sesuatu yang berat dijatuhkan ke air.
-* [10 i+2 l+2 t-2 +kapal_induk_dicegat ->3653] Rekam siaran radio itu, biarkan Rendra menghentikan dan mengamankan kapalnya, lalu naiklah setelah ia menyatakan aman.
-> Lampu sorot menyala serentak. Tujuh kapal kecil buyar seperti ikan. Yang besar tidak sempat. Pukul 00.52 Rendra melambaikan senter dari geladaknya: tiga ayunan pendek. Aman.
+@place Siaran Langsung · Laut Sagara · Kapal Patroli
+rendra @radio: Itu mereka, Pak. Satu kapal induk, tujuh kapal kecil menempel di lambungnya. Lampunya mati semua. Mereka kira kita di selatan.
+narrator: Di layar radar yang diteruskan ke mejamu, delapan titik diam berkumpul seperti keluarga di meja makan. Titik kesembilan, yang sendirian, adalah Rendra dan sebelas anak buahnya.
+? Rendra menunggu kalimatmu. Perahu karetnya sudah diturunkan. Dari mikrofonnya terdengar sesuatu yang berat dijatuhkan ke air.
+* [10 i+2 l+2 t-2 +kapal_induk_dicegat ->3653] Rekam siaran radio itu, serahkan penghentian kapalnya kepada Rendra, dan naiklah ke sana hanya setelah ia menyatakan aman.
+> Lampu sorot menyala serentak di layar. Tujuh kapal kecil buyar seperti ikan. Yang besar tidak sempat. Sesudah itu radio sunyi sebelas menit, dan sebelas menit itu tidak ada yang bisa kamu perbuat. Pukul 00.52 terdengar tiga ketukan pendek di mikrofon. Aman.
 ! Penghentian dan pemeriksaan kapal dilakukan aparat yang berwenang di laut. Jaksa memastikan rekaman, penyitaan, dan pemeriksaan awak memenuhi syarat pembuktian, dan tidak menggantikan tugas petugas lapangan.
-< you: Rekam sampai habis, lalu lampu. Kapten yang naik lebih dulu. Saya baru naik kalau Kapten bilang boleh.
-< rendra: Pertama kali ada pejabat yang bilang begitu ke saya.
+< you: Rekam sampai habis, lalu lampu. Sesudah itu laut milik Kapten. Saya tidak akan bersuara sampai Kapten memanggil.
+< rendra @radio: Pertama kali ada pejabat yang bilang begitu ke saya.
 * [5 +kapal_induk_dicegat] Bayangi sampai fajar. Menghentikan kapal sebesar itu dalam gelap terlalu berbahaya bagi awak kapal patroli.
 > Fajar datang. Kapal induk itu sendirian, geladaknya basah dan bersih, palkanya kosong. Yang tersisa hanya nakhoda yang mengaku tersesat.
 ! Keselamatan petugas memang pertimbangan sah, tetapi pembuangan barang bukti yang sedang berlangsung menuntut tindakan segera yang terukur, bukan menunggu.
-< rendra: Kalau kita cuma melihat, Pak, mereka juga cuma melihat.
-* [0 t+20 END:hilang_di_laut] Lompat ke perahu karet pertama. Orang-orang di palka itu bisa ditenggelamkan sebelum tim kedua siap.
-> Rendra meneriakkan namamu. Perahu karet itu sudah melaju, dan suaranya tertinggal di belakang bersama lampu.
-! Jaksa bukan pasukan penindak. Bertindak sendirian di luar kendali komandan operasi membahayakan diri, petugas, dan orang yang hendak diselamatkan.
+< rendra @radio: Kalau kita cuma melihat, Pak, mereka juga cuma melihat.
+* [0 t+20 END:hilang_di_laut] Lompat ke perahu karet cadangan di dermaga dan susul mereka. Orang-orang di palka itu bisa ditenggelamkan sebelum tim kedua siap.
+> Rendra memanggil namamu di radio tiga kali. Perahu karet itu sudah melaju keluar muara, dan radionya tertinggal menyala di atas meja.
+! Jaksa bukan pasukan penindak. Meninggalkan pos dan bertindak sendirian di luar kendali komandan operasi membahayakan diri, petugas, dan orang yang hendak diselamatkan.
 < you: Itu tadi bunyi orang.
-< rendra: Pak, tunggu tim dua. Pak!
+< rendra @radio: Tunggu tim dua, Pak. Pak!
 
 === 3653 | Palka Nomor Tiga
 @branch 3652
 @next 3605
 @place Kapal Induk MV Selat Mutiara · Palka Nomor Tiga
-@time Tahun 9 · Bulan ke-4 · 01.10
+@time Tahun 9 · Bulan ke-4 · 05.10
 @bg sea
 @focus Penyitaan di kapal berbendera asing, bukti perdagangan orang, dan kemungkinan pembebasan kapal dengan uang jaminan.
-@note Di palka ketiga tersimpan empat puluh paspor dan KTP dalam kaleng biskuit, serta setumpuk pelat kuningan: cetakan nama kapal.
-narrator: Palka pertama berisi ikan. Palka kedua berisi ikan. Palka ketiga berbau cat.
+@note Kapal induk itu ditarik ke mulut muara, dan kamu naik setelah Rendra menyatakannya aman. Di palka ketiga penyidik menemukan empat puluh paspor dan KTP dalam kaleng biskuit, serta setumpuk pelat kuningan: cetakan nama kapal.
+narrator: Rendra menjemputmu di tangga lambung dan berjalan di depan. Para penyidik sudah bekerja sejak pukul satu. Palka pertama berisi ikan. Palka kedua berisi ikan. Palka ketiga berbau cat.
 narrator: Di raknya tersusun pelat-pelat kuningan berlubang, cetakan untuk mengecat nama di lambung. SAMUDRA JAYA. CAHAYA LAUT. BINTANG REZEKI. Lubang-lubangnya penuh kerak cat biru, putih, hijau, lapis demi lapis, seperti lingkaran umur pohon.
 rendra: Berapa kali kapal-kapal itu lahir di sini, Pak?
 you: Hitung lapisan catnya.
@@ -371,7 +372,7 @@ you: Nama Anda siapa, Kapten?
 nakhoda: (menyebut tiga nama, satu untuk setiap paspor yang ia miliki, lalu tersenyum) Pilih yang paling mudah ditulis.
 ? Ia mungkin benar. Kapal berbendera asing dapat dilepas dengan uang jaminan yang layak. Apa yang harus tetap tinggal bila kapalnya pergi?
 * [10 i+2 l+2 +b_pelat_lintang +dokumen_abk] Sita pelat, paspor, dan catatan navigasinya sebagai bukti terpisah, dan periksa awaknya sekarang selagi mereka masih di sini.
-> Dua belas awak diperiksa sebelum matahari naik. Tiga bulan kemudian kapal itu memang berlayar, persis seperti kata nakhodanya. Tetapi pelat kuningannya tinggal di lemari besi Meilani, dan empat puluh orang mendapatkan kembali namanya.
+> Dua belas awak diperiksa sebelum tengah hari. Tiga bulan kemudian kapal itu memang berlayar, persis seperti kata nakhodanya. Tetapi pelat kuningannya tinggal di lemari besi Meilani, dan empat puluh orang mendapatkan kembali namanya.
 ! Hukum laut mengenal pembebasan kapal dan awaknya dengan jaminan yang layak. Karena itu bukti yang tidak bergantung pada kapal, seperti dokumen, benda, rekaman, dan keterangan saksi, harus diamankan sejak hari pertama.
 < you: Kapalnya boleh pergi. Namanya tinggal di sini. Bu Meilani punya lemari untuk itu.
 * [5 +b_pelat_lintang] Pusatkan tenaga untuk menolak uang jaminannya. Selama kapalnya tertahan, semua buktinya ikut tertahan.
@@ -383,7 +384,7 @@ nakhoda: (menyebut tiga nama, satu untuk setiap paspor yang ia miliki, lalu ters
 > Rendra menatapmu sampai kamu sendiri mendengar apa yang baru saja kamu ucapkan. "Saya anggap Bapak lelah," katanya. Ia tidak pernah melaporkannya. Ia juga tidak pernah lagi menurunkan perahu karet untukmu.
 ! Pemusnahan kapal hanya dapat dilakukan menurut undang-undang dan penetapan yang berwenang. Merusak barang bukti dengan sengaja adalah tindak pidana, apa pun alasannya.
 < rendra: Bapak bilang apa barusan?
-@place Laut Sagara · Kapal Patroli
+@place Muara Sagara · Kapal Patroli
 @time Pukul 06.10
 narrator @-: Matahari terbit di antara tujuh kapal kecil. Satu per satu orang-orang di atasnya dipanggil menurut kartu yang diikat karet. Setiap kali sebuah nama disebut, ada jeda sebelum pemiliknya menjawab, seolah ia harus mengingat dulu bahwa itu memang dirinya.
 
@@ -393,6 +394,7 @@ narrator @-: Matahari terbit di antara tujuh kapal kecil. Satu per satu orang-or
 @bg market
 @focus Pemilik manfaat di balik pinjaman nama; membedakan direktur di atas kertas dari pengendali sebenarnya.
 @note CV Tunas Bahari memenangkan dua lelang kapal. Direkturnya tercatat bernama Sarpin, dengan alamat sebuah lapak becak di depan Pasar Muara.
+narrator: Dua jaksa penyelidikmu sudah tiga hari mencari kantor pusat CV Tunas Bahari. Pagi ini mereka menelepon, malu-malu, dan minta kamu datang sebentar. Mereka tidak tahu harus menulis apa di kolom "alamat".
 narrator: Alamat kantor pusat CV Tunas Bahari ternyata pohon ketapang. Di bawahnya, seorang lelaki tidur di jok becaknya dengan topi menutupi wajah.
 sarpin: Direktur? Saya? Bapak salah orang. Saya cuma pernah difoto pegang KTP. Dikasih dua ratus ribu. Katanya buat lomba.
 narrator: Kamu memperlihatkan aktanya. Sarpin membaca pelan, menunjuk setiap kata dengan jari.
@@ -551,11 +553,11 @@ epi gunadi: Dokumennya lengkap! (kepada pemeriksa, kepada dinding, kepada siapa 
 epi narrator: Pemeriksa itu mengangguk dan membalik halaman. Memang tidak ada yang kurang. Ia menghitungnya dua kali, seratus empat lembar, dan menaruh foto sembilan orang itu di atasnya sebagai lembar yang keseratus lima.
 
 @@ENDING hilang_di_laut | Hilang di Laut | early
-Kamu melompat ke perahu karet pertama. Perahu itu ditemukan dua hari kemudian, terbalik, tanpa penumpang.
+Kamu meninggalkan pos radio dan melompat ke perahu karet di dermaga. Perahu itu ditemukan dua hari kemudian, terbalik, tanpa penumpang.
 @place Pelabuhan Patroli · Muara Sagara
 @time Hari kelima
 epi narrator: Perahu karet itu ditemukan terbalik di dekat karang, dua hari sesudahnya. Mesinnya masih hangat oleh matahari. Rendra menulis namamu di laporan, lalu menghapus kata "gugur" dan menggantinya dengan "belum kembali".
-epi rendra: Dia mendengar bunyi itu dan langsung melompat. Saya juga mendengarnya, Bu. Saya menghitung sampai sepuluh dulu. Aturannya sepuluh. (tidak bisa meneruskan) Saya sampai di hitungan enam.
+epi rendra: Dia mendengar bunyi itu dari radio dan langsung berangkat. Saya mendengarnya dari dekat, Bu. Saya menghitung sampai sepuluh dulu. Aturannya sepuluh. (tidak bisa meneruskan) Saya sampai di hitungan enam.
 epi narrator @ibu: Ibu datang naik dua bus dan satu kapal, dengan tas belanja. Ia tidak menangis di depan orang-orang berseragam itu. Ia minta melihat pelampung yang sejenis, membaliknya, dan menarik jahitannya kuat-kuat dengan kuku ibu jari.
 epi ibu: Ini benang nilon. Tidak putus kena air garam. (mengembalikannya kepada Rendra) Jadi tolong dicari lagi, ya, Pak. Dia pakai yang begini.
 @place Kejati Kepulauan Sagara · Ruang Pengawasan

@@ -65,6 +65,7 @@ mirah @1105 | Pedagang sayur · Pasar Kembang Waringin | Pedagang Sayur | Memili
 udin @1201 | Pedagang bawang · Pasar Kembang | Pedagang Bawang
 udin @3602 | Awak KM Cahaya Laut 12 · dulu pedagang bawang Pasar Kembang | Awak Kapal | Dulu menjual bawang di Blok C, dan mencatat semuanya di buku tulis bergambar kartun.
 udin @3607 [?abk_diselamatkan] | Pedagang bawang · Pasar Kembang | Pedagang Bawang
+andi @4101 | Jaksa Fungsional · Direktorat Penyidikan Kejaksaan Agung | Jaksa Penyidik | Pendiam, rapi, dan selalu datang paling pagi. Dulu di Tanjung Sela, sekarang di ruangan tanpa jendela di Gedung Bundar.
 bagas @2101 | Pemuda Waringin · perkaranya kamu tangani di tahun pertama | Pemuda Waringin | Enam belas tahun ketika kamu pertama kali membaca namanya di sebuah berkas.
 bagas @2251 [?bagas_pulih] | Peserta magang · Laboratorium Forensik Digital | Magang Lab Forensik
 bagas @4402 [?bagas_pulih] | Analis · Laboratorium Forensik Nasional | Analis Forensik Digital

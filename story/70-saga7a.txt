@@ -66,12 +66,12 @@ you: Belum tahu.
 makam: (memandangi tulisan yang lama) Dulu Bapak yakin sekali.
 
 === 7102 | Elena Laras
-@place Kantor Imigrasi · Ruang Data Perlintasan
+@place Kejaksaan Agung · Ruang Jaksa Agung
 @time Tahun 19 · Bulan ke-3
-@bg archive
+@bg agung
 @focus Penelusuran identitas palsu dan jejak lintas negara melalui kerja sama resmi.
 @note Tim menelusuri catatan perlintasan pada hari bom meledak di Simpang Lima, sembilan tahun lalu.
-narrator @maya: Ribuan baris data perlintasan dari hari itu. Maya menyaring: perempuan, lima puluhan, keluar dari bandara Bandar Karya dalam enam jam setelah ledakan.
+narrator @maya: Maya empat hari tidak kelihatan. Ia di ruang data imigrasi, menyaring ribuan baris perlintasan dari hari itu: perempuan, lima puluhan, keluar dari bandara Bandar Karya dalam enam jam setelah ledakan. Malam ini ia datang membawa satu baris.
 maya: Ini. Elena Laras. Paspor Saint Corvin. Keluar pukul 09.40, hampir empat jam setelah bom. Foto paspornya... Pak, lihat sendiri.
 narrator @-: Foto itu buram, tanpa kerudung, rambut dipotong pendek, tanpa kacamata. Tetapi caranya menatap kamera, sedikit mengangkat dagu, seperti sedang menilai saksi yang berbohong. Kamu mengenal tatapan itu.
 maya: Sistem memberi kecocokan enam puluh satu persen. (mematikan layar sistem itu) Saya tidak perlu sistemnya, Pak. Saya pernah dipandang begitu waktu salah menyusun surat dakwaan.
@@ -181,6 +181,7 @@ maya: "Biaya keheningan." (menggeser kertas itu ke tengah meja) Dua juta sebulan
 @focus Barang milik korban sebagai bukti dan pembuktian melalui data operator.
 @note Ayu Rahmawati, putri Sumarni, menerima kabar itu di kamar kosnya. Setelah lama diam, ia mengambil kotak sepatu dari bawah ranjang.
 narrator @ayu: Kamar kos itu sempit, rapi, dan penuh buku anatomi. Ayu duduk di tepi ranjang, memegang kotak sepatu bergambar bunga. Petugas LPSK duduk di sampingnya, diam.
+narrator @andi: Andi berdiri di ambang pintu dengan map penyitaan yang belum dibuka. Pekerjaannya baru boleh dimulai setelah kamu selesai. Kamu yang memintanya begitu.
 ayu: Ini barang-barang Ibu yang dikirim kantor setelah ia "pindah". Saya tidak pernah membukanya. Saya marah. Saya pikir Ibu meninggalkan saya.
 you: Ibumu tidak meninggalkanmu, Ayu. Saya datang untuk mengatakan itu dulu. Yang lain menyusul.
 narrator @ayu: Ia mengangguk seperti perawat yang mendengar hasil laboratorium. Baru beberapa detik kemudian tangannya mencari tepi ranjang.
@@ -192,13 +193,13 @@ ayu: Bu Kajati yang menyuruhnya? Perempuan yang dimakamkan dengan nama orang lai
 * [10 i+3 l+2 +b_ponsel_lokasi +sumarni_dipulihkan] Sita dengan persetujuan Ayu, minta data lokasi pengirim pada pukul 05.20, dan ajukan restitusi untuknya.
 > Data operator datang tiga minggu kemudian. Ponsel Endah pada pukul 05.20 berada di gedung kantor Kanopi Advisory, Bandar Karya. Endah sendiri, menurut rekaman kamera, sudah di bandara sejak pukul 04.50. Bukan Endah yang mengirim pesan itu.
 ! Barang milik korban yang relevan disita dengan persetujuan dan berita acara. Data lokasi dari operator diperoleh dengan penetapan pengadilan sesuai hukum acara.
-< you: Ponsel ini milikmu, Ayu, jadi saya minta izin dulu. Saya buatkan tanda terimanya, dan nanti dikembalikan. Pesan itu datang dari ponsel Bu Kajati. Saya belum bilang bahwa Bu Kajati yang mengetiknya.
+< you: Ponsel ini milikmu, Ayu, jadi kami minta izin dulu. Pak Andi yang menulis tanda terimanya, dan nanti dikembalikan. Pesan itu datang dari ponsel Bu Kajati. Saya belum bilang bahwa Bu Kajati yang mengetiknya.
 < ayu: Ada bedanya?
 < you: Buat ibumu tidak. Buat orang yang mengetiknya, ada.
 * [5 +b_ponsel_lokasi] Bawa ponsel itu ke laboratorium, dan baca isinya secepat mungkin. Surat-suratnya bisa dilengkapi setelah hasilnya keluar.
 > Laboratorium membaca isinya. Tanpa penetapan untuk data operator, kamu hanya tahu pesan itu dari ponsel Endah, bukan siapa yang memegangnya.
 ! Isi ponsel penting, tetapi keterangan lokasi pengirim memerlukan data operator yang diperoleh dengan penetapan pengadilan.
-< you: Saya bawa dulu. Surat-suratnya menyusul.
+< you: Bawa dulu, Andi. Surat-suratnya menyusul.
 < narrator @ayu: Petugas LPSK menatapmu. Ayu tidak. Ia sudah terbiasa dengan orang kantor yang mengambil sesuatu dan berjanji menyusulkan kertasnya.
 @place Pemakaman Umum · Bandar Karya
 @time Akhir bulan itu
@@ -411,7 +412,7 @@ maya: Ia dijadwalkan bertemu "konsultan Corvin" malam ini di hotel delegasi. Kon
 narrator @brenner @layar [?brenner_png]: Brenner pernah dinyatakan persona non grata. Kini ia kembali dengan bendera organisasi internasional. Kekebalan fungsional: untuk tugas resmi. Memberi suap kepada anggota parlemen bukan tugas resmi siapa pun.
 ? Bagaimana operasi ini dijalankan?
 * [10 i+3 l+2 t+5 ->7251] Tindak Rizal karena ia tidak kebal. Terhadap Brenner, rekam semuanya dan siapkan pencabutan kekebalannya.
-> Tim mengambil posisi di lantai dua belas hotel delegasi. Kamu menunggu di mobil komando di basement, mendengarkan radio, seperti dua puluh tahun lalu di depan bengkel Jaya Motor.
+> Tim mengambil posisi di lantai dua belas hotel delegasi. Kamu menunggu di ruang kendali, dua belas kilometer dari sana. Dua puluh tahun lalu, di depan bengkel Jaya Motor, kamu setidaknya bisa melihat pintunya.
 ! Anggota parlemen dapat diproses dalam perkara suap. Kekebalan fungsional pemberi suap tidak menghalangi pemrosesan penerima, dan dapat dimintakan pencabutannya.
 < you: Rizal tidak punya kekebalan apa pun, jadi dia yang kita pegang. Brenner jangan disentuh, seujung jari pun. Yang kita ambil darinya cuma gambarnya, dari tiga sudut, dengan jam di pojoknya.
 * [5 +b_hibah_delegasi] Panggil Rizal sebagai saksi besok pagi. Operasi di hotel tempat para delegasi menginap terlalu berisiko.
@@ -428,30 +429,33 @@ narrator @brenner @layar [?brenner_png]: Brenner pernah dinyatakan persona non g
 === 7251 | Lantai Dua Belas
 @branch 7203
 @next 7204
-@place Hotel Delegasi · Lantai 12
+@place Siaran Langsung · Hotel Delegasi · Lantai 12
 @time Tahun 19 · Bulan ke-11 · 22.40
 @bg night
 @focus Tertangkap tangan dan kekebalan fungsional dalam satu ruangan.
-@note Rizal Fahmi menerima koper dari Lukas Brenner di kamar 1207. Tim menunggu aba-aba.
+@note Rizal Fahmi menerima koper dari Lukas Brenner di kamar 1207. Andi dan timnya di balik pintu seberang, menunggu aba-aba dari ruang kendali.
 suara @radio: Koper diterima. Rizal membuka koper. Uang tunai dolar. Brenner berdiri di dekat jendela.
-narrator @rizal: Tim masuk. Rizal menjatuhkan koper dan uang berhamburan di karpet. Brenner tidak bergerak.
-brenner: (mengangkat kartu identitas biru organisasi internasional, tersenyum) Selamat malam. Kekebalan fungsional. Saya yakin Jaksa Agung Anda sudah membacanya.
-narrator @rizal [?sopir_saksi]: Ponsel Rizal masih tersambung ke nomor sopirnya. Dari pengeras suaranya terdengar Pak Asep, sopan seperti sembilan belas tahun terakhir, menjelaskan bahwa malam ini ia tidak bisa menjemput.
-narrator @rizal: Rizal berteriak bahwa ia anggota Komisi Hukum. Ia mengulanginya, kali ini lebih pelan, sambil memunguti uang yang bukan lagi miliknya.
-brenner @radio: (ketika kamu tiba) Kita bertemu lagi, Bapak. Saya bilang dulu: di tempat yang lebih besar.
+narrator: Di ruang kendali tidak ada yang mengetik. Andi menatap kamera, tangannya di gagang pintu.
+you: Masuk.
+narrator @rizal @layar: Rizal menjatuhkan koper, dan uang berhamburan di karpet. Brenner tidak bergerak.
+brenner @layar: (mengangkat kartu identitas biru organisasi internasional, tersenyum) Selamat malam. Kekebalan fungsional. Saya yakin Jaksa Agung Anda sudah membacanya.
+narrator @rizal @layar [?sopir_saksi]: Ponsel Rizal masih tersambung ke nomor sopirnya. Dari pengeras suaranya terdengar Pak Asep, sopan seperti sembilan belas tahun terakhir, menjelaskan bahwa malam ini ia tidak bisa menjemput.
+narrator @rizal @layar: Rizal berteriak bahwa ia anggota Komisi Hukum. Ia mengulanginya, kali ini lebih pelan, sambil memunguti uang yang bukan lagi miliknya.
+brenner @layar: (mencari kamera di dada Andi, lalu menemukannya) Kita bertemu lagi, Bapak. Saya bilang dulu: di tempat yang lebih besar.
 you: Ini memang tempat yang lebih besar, Tuan Brenner. Kameranya juga lebih banyak.
-? Bagaimana tim menangani keduanya?
+andi @layar: (tanpa menoleh ke kamera) Saya berdiri satu meter dari orang ini, Pak. Saya tahu mana yang Bapak mau. Saya menunggu mana yang Bapak perintahkan.
+? Bagaimana Andi harus memperlakukan kedua orang di kamar itu?
 * [10 i+2 l+2 t-2 +b_hibah_delegasi +rizal_ditangkap +brenner_dicabut] Tangkap Rizal, sita kopernya, jangan sentuh Brenner, dan kirim permintaan pencabutan kekebalannya malam ini juga.
 > Rizal digiring keluar dengan jaket menutupi kepala. Brenner berjalan keluar dengan langkah santai. Tetapi rekaman video suap itu sampai di meja seratus delapan puluh delegasi sebelum fajar. Pukul sepuluh pagi, tiga puluh negara menuntut kekebalan Brenner dicabut.
 ! Dalam tertangkap tangan, penerima suap dapat ditangkap. Terhadap pemilik kekebalan, negara mengumpulkan bukti dan meminta pencabutan melalui jalur yang tersedia.
-< you: Tuan Brenner boleh pergi. Tolong bukakan pintunya, dan catat jam berapa ia melewatinya. Permintaan pencabutan kekebalannya berangkat sebelum ia sampai di lobi.
-< brenner: (berhenti di ambang pintu) Anda belajar sabar, Bapak. Itu tidak ada di berkas Anda.
+< you: Tuan Brenner boleh pergi. Bukakan pintunya, Andi, dan catat jam berapa ia melewatinya. Permintaan pencabutan kekebalannya berangkat sebelum ia sampai di lobi.
+< brenner @layar: (berhenti di ambang pintu) Anda belajar sabar, Bapak. Itu tidak ada di berkas Anda.
 * [5 +b_hibah_delegasi +rizal_ditangkap] Tangkap Rizal, dan biarkan Brenner pergi tanpa dokumentasi tambahan supaya tidak menjadi insiden diplomatik.
 > Rizal ditangkap. Brenner pergi. Tanpa permintaan pencabutan kekebalan yang cepat, ia sudah di luar negeri sebelum ada yang sempat bertanya.
 ! Bukti terhadap pemilik kekebalan tetap perlu dikumpulkan dan dipakai untuk meminta pencabutan kekebalan atau penuntutan di negara asalnya.
 < you: Biarkan dia. Jangan ada foto, jangan ada catatan. Satu masalah saja malam ini.
-< narrator @brenner: Brenner mengucapkan terima kasih. Dari semua yang ia ucapkan malam itu, hanya itu yang terdengar tulus.
-narrator: Di bawah lapisan uang ada selembar kertas. Tiga puluh empat nama negara, tiga puluh empat angka. Di sebelah Indonesia tidak ada angkanya. Hanya dua kata: "ditangani langsung."
+< narrator @brenner @layar: Brenner mengucapkan terima kasih. Dari semua yang ia ucapkan malam itu, hanya itu yang terdengar tulus.
+narrator: Andi menghitung uang itu di depan dua saksi hotel. Di bawah lapisan terakhir ada selembar kertas, dan ia mengangkatnya ke kamera tanpa berkata apa-apa. Tiga puluh empat nama negara, tiga puluh empat angka. Di sebelah Indonesia tidak ada angkanya. Hanya dua kata: "ditangani langsung."
 
 === 7204 | Skor Merah
 @place Istana Negara · Ruang Kerja Presiden

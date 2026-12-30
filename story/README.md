@@ -355,7 +355,33 @@ seksi lain hanya boleh muncul bila keganjilan itu memang bagian dari cerita.
 | Menelusuri, merampas, menyimpan, melelang, dan mengembalikan aset; gudang barang bukti | Seksi Pemulihan Aset dan Pengelolaan Barang Bukti | Asisten Bidang Pemulihan Aset; Badan Pemulihan Aset | Pasal 979-980; 908J-908O; 691A-691C |
 | Memeriksa pelanggaran disiplin dan etik pegawai | Kepala Kejaksaan Negeri (pengawasan intern) | Asisten Bidang Pengawasan | Pasal 957; 909-910 |
 
-Nomor pasal di atas untuk Kejaksaan Negeri tipe A; tipe B diatur dengan pola yang
+#### Siapa turun ke lapangan
+
+Makin tinggi jabatan tokoh utama, makin sedikit yang ia kerjakan dengan tangannya sendiri
+dan makin besar yang ia tanggung.
+
+| Jenjang | Peran dalam adegan |
+| --- | --- |
+| Calon jaksa sampai Kepala Seksi | Turun langsung: memeriksa, menggeledah, menyita, bersidang. |
+| Kepala Kejaksaan Negeri sampai Kepala Kejaksaan Tinggi | Memimpin gelar perkara, menerbitkan surat perintah, menyetujui langkah, dan sesekali meninjau setelah keadaan aman. |
+| Direktur sampai Jaksa Agung | Menentukan arah, sumber daya, dan risiko. Tim di lapangan melapor lewat `@layar`, `@radio`, atau `@telepon`. |
+
+Dasarnya Perpres 38/2010 yang terakhir diubah dengan Perpres 15/2024: Pasal 6 (Jaksa
+Agung), Pasal 41 dan Pasal 46 (Kajati dan Kajari mengendalikan pelaksanaan tugas di daerah
+hukumnya), serta Pasal 67 (setiap pimpinan satuan memimpin, mengoordinasikan, dan memberi
+petunjuk kepada bawahan).
+
+Adegan lapangan tetap boleh menegangkan. Tulis tempatnya sebagai
+`@place Siaran Langsung · <tempat>` supaya latarnya tetap tempat kejadian, beri nama orang
+yang berdiri di sana, lalu letakkan ketegangannya pada keputusan: gambar yang terpotong,
+waktu yang habis, anak buah dalam bahaya, dan nama siapa yang tertulis di kolom "atas
+perintah". Anak buah punya pertimbangan sendiri dan boleh meminta perintah itu tertulis.
+
+Pimpinan hadir sendiri bila memang ia yang diminta (saksi atau tersangka yang hanya mau
+bicara kepadanya), pada acara kenegaraan, sidang, dan pertemuan antarpimpinan, dalam urusan
+pribadi, atau ketika kehadirannya itu justru kesalahan yang sedang diceritakan.
+
+Nomor pasal pada tabel pertama untuk Kejaksaan Negeri tipe A; tipe B diatur dengan pola yang
 sama pada Pasal 986-1010.
 
 ## Gema pilihan

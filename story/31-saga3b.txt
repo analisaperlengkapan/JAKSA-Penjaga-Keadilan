@@ -296,8 +296,9 @@ suara @telepon: (diam sebentar, lalu tertawa pendek) Pak Plt., saya membaca surv
 @echelon Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya
 @jenjang plt_kajati
 @focus Melindungi tersangka yang menjadi kunci pembuktian dan saksi pelaku.
-@note Galang "Si Jam" ditangkap di perbatasan provinsi. Dua hari kemudian, seorang tahanan lain mencoba menusuknya. Galang bersedia bicara bila dilindungi.
+@note Galang "Si Jam" ditangkap di perbatasan provinsi. Dua hari kemudian, seorang tahanan lain mencoba menusuknya. Galang bersedia bicara bila dilindungi, dan hanya kepada orang yang tanda tangannya bisa memindahkannya dari sana.
 narrator: Galang duduk dengan tangan diborgol ke meja. Ia memakai dua jam tangan, satu di masing-masing pergelangan, bahkan di rutan. Petugas sudah menyerah melarangnya.
+narrator: Maya sudah memeriksanya tiga kali minggu ini, dan tiga kali pulang membawa halaman kosong. Jaminan yang diminta Galang memang bukan wewenang Maya. Itu sebabnya kamu yang duduk di sini.
 galang: Jam kiri waktu Bandar Karya. Jam kanan waktu orang yang membayar saya. Saya selalu tepat waktu, Pak Plt. Itu sebabnya saya masih hidup. Sampai minggu lalu.
 galang [?batch_ditelusuri]: Berita acara pemusnahan yang Bapak temukan itu memang saya yang teken. Barangnya tidak pernah dimusnahkan. Jarang ada orang yang memeriksa yang begitu.
 narrator [?batch_ditelusuri ?sumpah_teken]: Lembah Sari. Kolom "Saksi II". Pulpenmu berhenti di tengah kalimat, dan baru bergerak lagi setelah Galang menatapnya.
@@ -402,23 +403,26 @@ you: Bagaimana jantungnya?
 dimas: Masih bocor. Dokternya bilang tunggu. Saya sudah jago menunggu.
 
 === 3402 | Vila di Bukit Pinus
-@place Bukit Pinus · Vila Peristirahatan Keluarga Atmaja
+@place Bukit Pinus · Pos Komando
 @time Tahun 10 · Bulan ke-5 · 04.30
 @bg night
 @focus Penangkapan buronan di properti pejabat: surat perintah, koordinasi, dan keselamatan.
-@note Wibisono, yang kabur saat berstatus tahanan kota, terlacak bersembunyi di vila keluarga Gubernur. Vila dijaga petugas keamanan swasta bersenjata.
+@note Wibisono, yang kabur saat berstatus tahanan kota, terlacak bersembunyi di vila keluarga Gubernur. Vila dijaga petugas keamanan swasta bersenjata. Tim taktis Polda memimpin operasinya, dan Maya membawa surat perintahnya.
 @route T>=38 -> 3452
-narrator: Kabut menelan pohon pinus satu per satu. Vila keluarga Atmaja berdiri di ujung jalan berbatu, lampu terasnya menyala, empat penjaga berjaket gelap berjalan bolak-balik.
+narrator: Pos komando itu cuma tenda di tikungan jalan, delapan ratus meter dari sasaran. Kabut menelan pohon pinus satu per satu. Di layar teropong malam, vila keluarga Atmaja tinggal sebuah lampu teras dan empat bayangan berjaket gelap yang berjalan bolak-balik.
 maya: Pelacakan ponsel istri Wibisono menunjuk ke sini. Penjaganya dari Garda Sakti. Bersenjata, berizin, tapi tetap bersenjata.
+maya: (mengencangkan rompi antipeluru yang kebesaran) Tim taktis minta satu orang yang mengenali wajahnya dan tahu hard disk mana yang harus diselamatkan. Itu saya, Pak.
+you: Kamu pernah ikut operasi bersenjata?
+maya: Belum. Bapak juga belum.
 dimas @telepon: Saya dengar kalian mau ke Bukit Pinus. Hati-hati. Saya tidak mau kehilangan dua orang dalam setahun.
 narrator @-: Kamu tidak memberi tahu Dimas soal Bukit Pinus. Kamu hanya memberi tahu tim inti dan Polda.
 you: Dari mana kamu dengar?
 dimas @telepon: Apa? Suaramu putus-putus. Pokoknya hati-hati.
 narrator [?rute_bocor_jakarta]: Kamu teringat daftar pendek di berkas Galang, yang kamu tutup malam itu dan belum kamu buka lagi.
-? Bagaimana penangkapan dilakukan?
-* [10 i+2 l+2 t-4 +wibisono_tertangkap L>=52] Serahkan kepada tim gabungan kepolisian dengan surat perintah. Kamu menunggu di pos komando.
-> Negosiasi berjalan empat puluh menit. Penjaga Garda Sakti meletakkan senjata satu per satu. Wibisono ditemukan di ruang bawah tanah, memeluk koper berisi hard disk, memakai piyama sutra.
-! Penangkapan dilaksanakan penyidik dengan surat perintah dan perencanaan keamanan. Jaksa tidak memimpin operasi bersenjata.
+? Tenda itu diam. Komandan taktis, Maya, dan dua belas orang bersenjata menunggu satu kalimat darimu. Bagaimana penangkapan dilakukan?
+* [10 i+2 l+2 t-4 +wibisono_tertangkap L>=52] Serahkan cara dan waktunya kepada komandan taktis, termasuk kapan Maya boleh masuk. Kamu menunggu di pos komando.
+> Negosiasi berjalan empat puluh menit. Kamu mengikutinya lewat radio, dan tidak satu pun menit itu bisa kamu percepat. Penjaga Garda Sakti meletakkan senjata satu per satu. Maya masuk paling akhir dan menemukan Wibisono di ruang bawah tanah, memeluk koper berisi hard disk, memakai piyama sutra.
+! Penangkapan dilaksanakan penyidik dengan surat perintah dan perencanaan keamanan. Jaksa tidak memimpin operasi bersenjata. Tugas pimpinan adalah memastikan perintahnya sah, bekalnya cukup, dan orang-orangnya pulang.
 < you: Saya di sini saja. Kalau saya masuk, separuh perhatian mereka habis untuk menjaga saya.
 < maya: Bapak yakin tidak penasaran?
 < you: Saya penasaran sampai sakit perut. Teruskan.
@@ -428,6 +432,12 @@ narrator [?rute_bocor_jakarta]: Kamu teringat daftar pendek di berkas Galang, ya
 < you: Saya ikut gelombang pertama.
 < maya: Pak, itu bukan...
 < you: Tujuh tahun, Maya.
+* [3 i-1 t+3 l-1 +wibisono_tertangkap] Perintahkan penyerbuan sekarang juga, selagi kabut masih tebal. Setiap menit menunggu memberi Wibisono waktu membakar kopernya.
+> Pintunya jebol dalam empat menit. Dua penjaga dan seorang polisi muda tertembak; ketiganya selamat. Separuh hard disk sudah terendam di bak mandi. Pada laporan operasi, di kolom "atas perintah", tertulis namamu.
+! Penggunaan kekuatan adalah pilihan terakhir, sesudah perundingan. Pimpinan yang memaksakan waktu kepada komandan di lapangan ikut menanggung akibatnya.
+< maya: Komandannya minta empat puluh menit, Pak.
+< you: Dia dapat empat.
+narrator @wibisono: Mereka membawa Wibisono turun ke pos komando, masih berpiyama, dengan selimut darurat berwarna perak di bahunya. Maya berjalan di belakangnya, membawa koper itu dengan dua tangan. Rompinya sudah miring. Ia tidak apa-apa. Kamu memeriksanya dua kali.
 wibisono [?wibisono_tertangkap]: Ah. Pak Kasi. Maaf, sudah Plt. Kajati, ya. Saya sebetulnya mau menelepon Anda. Orang-orang di depan itu bukan menjaga saya, Pak. Mereka menunggu perintah.
 
 === 3452 | Tembakan di Bukit Pinus
@@ -437,7 +447,7 @@ wibisono [?wibisono_tertangkap]: Ah. Pak Kasi. Maaf, sudah Plt. Kajati, ya. Saya
 @time Tahun 10 · Bulan ke-5 · 04.52
 @bg night
 @focus Keselamatan dalam operasi berisiko tinggi ketika ancaman sudah memuncak.
-@note Ancaman terhadapmu sudah terlalu tinggi. Ketika tim mendekat, tembakan terdengar dari arah vila. Seseorang sudah menunggu kedatanganmu.
+@note Ancaman terhadapmu sudah terlalu tinggi. Mobilmu belum sampai di pos komando ketika tembakan terdengar dari arah vila. Seseorang sudah menunggu kedatanganmu.
 maya: (pukul 04.50, berbisik) Penjaganya empat, Pak. Dari tadi yang kelihatan cuma tiga.
 narrator: Tembakan pertama memecah kaca mobil di depanmu. Tembakan kedua menghantam batang pinus sejengkal dari kepalamu. Ini bukan penjaga yang panik. Ini seseorang yang membidik.
 maya: Pak! Turun! Mereka tahu mobil Bapak yang mana!
@@ -476,8 +486,8 @@ maya: Dia minta air, Pak. Kalau mau ditanyai, sekarang waktunya. Sebentar lagi a
 @time Tahun 10 · Bulan ke-6
 @bg office
 @focus Saksi pelaku yang bekerja sama dalam pencucian uang dan informasi tentang pelaku di tingkat lebih tinggi.
-@note Wibisono bersedia menjadi saksi pelaku yang bekerja sama. Ia takut bernasib seperti Endah. Ia mengungkap siapa pemesan Jaringan Tunas.
-narrator: Wibisono tanpa batik sutra dan tanpa senyum terlihat sepuluh tahun lebih tua. Ia meminta segelas teh manis dan menghabiskannya sebelum bicara.
+@note Wibisono bersedia menjadi saksi pelaku yang bekerja sama. Maya memimpin pemeriksaannya. Syarat Wibisono cuma satu: Plt. Kajati duduk di ruangan itu. Ia mengungkap siapa pemesan Jaringan Tunas.
+narrator: Maya yang bertanya, dan Maya yang mencatat. Kamu duduk di kursi dekat pintu, sebagai syarat. Wibisono, tanpa batik sutra dan tanpa senyum, terlihat sepuluh tahun lebih tua. Ia meminta segelas teh manis dan menghabiskannya sebelum bicara.
 wibisono: Saya tukang jahit, Pak. Saya sudah bilang. Saya menjahit perusahaan, akta, koperasi. Pemesannya dua. Pak Baskara, untuk bisnis. Dan "Jalan Merdeka", untuk politik.
 wibisono [?tunas_dicatat]: Dulu Anda bilang ibu Anda tidak pernah menjahit baju untuk orang mati. Kalimat itu saya bawa ke mana-mana, Pak. Saya biasanya selalu punya jawaban.
 wibisono [?wibisono_tetap_ditahan]: Dan malam itu, di rumah sakit, waktu Bapak bilang brankas kedua saya sudah kosong? Baru malam itu saya sungguh-sungguh sesak napas.

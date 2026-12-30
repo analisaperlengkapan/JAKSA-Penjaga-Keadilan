@@ -140,7 +140,7 @@ arifin [?cuti_delegasi]: Kapan Anda cuti lagi?
 narrator: Profesor Adrian Wexley menulis buku tentang etika arbitrase. Halaman pertama bukunya berbunyi: "Arbiter yang tidak mengungkapkan konfliknya telah memutus perkaranya sendiri."
 narrator: Di halaman persembahannya, dengan huruf kecil: "Untuk Margaret, yang selalu tahu kapan aku berbohong."
 maya: Kami menemukan ini di kardus Kanopi Advisory, Pak. Daftar dewan penasihat sebuah yayasan Saint Corvin bernama Corvin Futures Foundation. Yayasan itu pendana utama Kanopi Advisory. Nama ketiga: A. Wexley.
-narrator [?b_pilot_tiga]: Di presentasi pohon besar yang kamu sita di lantai 41, ada catatan kaki kecil: "Penasihat hukum: CFF Advisory Council." Corvin Futures Foundation.
+narrator [?b_pilot_tiga]: Di presentasi pohon besar yang disita Maya di lantai 41, ada catatan kaki kecil: "Penasihat hukum: CFF Advisory Council." Corvin Futures Foundation.
 maya: Pernyataan pengungkapannya kepada majelis kosong. Ia tidak menyebut yayasan itu sama sekali.
 you: Lupa, atau disembunyikan?
 maya: Orang yang menulis satu bab tentang lupa, Pak?
@@ -302,8 +302,8 @@ bagas [?bagas_pulih]: (sudah di ruang tunggu sebelum telepon itu selesai) Saya s
 ! Ancaman siber yang melibatkan tindak pidana membutuhkan koordinasi penegak hukum sejak awal, bukan hanya penanganan teknis.
 < you: Ini urusan orang teknis. Panggil kami kalau sudah ada tersangkanya.
 rendra: Saya butuh satu jaksa di kapal, Pak. Kalau bisa yang tidak mabuk laut.
-you: Saya mabuk laut sejak Tanjung Sela.
-rendra: Berarti Bapak sudah berpengalaman.
+you: Saya punya satu yang mabuk laut, Kolonel, tetapi tulisannya tetap rapi.
+rendra: Berarti sudah berpengalaman.
 
 // ---------------------------------------------------------------------
 @@ACT 26 | Selat Damar | Laut yang tenang, dan kapal yang lambungnya terlalu bersih | Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung
@@ -324,94 +324,100 @@ rendra: Berarti Bapak sudah berpengalaman.
 @@LINK arus_selatan | sorin | Salinan data ke satelit Sorin | ?b_penyadap_kabel
 
 === 6201 | Kapal yang Terlalu Bersih
-@place Laut Teritorial · Selat Damar · Kapal Patroli
+@place Kejaksaan Agung · Ruang Kendali
 @time Tahun 16 · Bulan ke-6 · 04.30
 @bg sea
 @focus Kedaulatan di laut teritorial, kekebalan kapal pemerintah asing, dan dasar pemeriksaan kapal.
-@note Kapal patroli menemukan kapal riset Aster Grey berbendera Arvena tepat di atas unit percabangan kabel. Kapten kapal menolak diperiksa dan mengklaim kekebalan.
-narrator: Fajar belum pecah. Lampu kapal riset Aster Grey memantul di permukaan air yang hitam dan tenang. Lambungnya putih bersih, tanpa karat, tanpa jaring, tanpa satu pun goresan dermaga.
-narrator [?siber_terkoordinasi]: Perintah geraknya memuat dua belas tanda tangan dari dua belas lembaga. Kamu sudah menghitungnya tiga kali sejak lepas pantai, karena setiap kali melihat ke luar kamu mual.
-rendra [?abk_diselamatkan]: Terakhir kali kita satu kapal, Pak, kita menemukan sebelas orang di ruang es. Sekarang kapalnya jauh lebih besar, dan lawannya jauh lebih sopan.
-rendra: Mereka bilang kapal pemerintah Arvena, kebal dari pemeriksaan. Tapi kapal pemerintah biasanya tidak menurunkan robot bawah air di atas kabel orang lain jam empat pagi.
-narrator @-: Suara di radio menjawab dalam bahasa Inggris yang ramah: mereka sedang mempelajari terumbu karang.
-rendra: Di kedalaman ini terumbunya tinggal kenangan, Pak.
-narrator: Petugas di kapal patroli menyerahkan hasil pemeriksaan daftar kapal internasional: Aster Grey terdaftar atas nama perusahaan pelayaran swasta di Saint Corvin, disewa "Lembaga Riset Kelautan Arvena" untuk enam bulan.
+@note Kapal patroli menemukan kapal riset Aster Grey berbendera Arvena tepat di atas unit percabangan kabel. Rendra memimpin di laut dengan Andi sebagai jaksa pendampingnya, dan kamu mengendalikan dari Jakarta. Kapten kapal menolak diperiksa dan mengklaim kekebalan.
+narrator [?siber_terkoordinasi]: Perintah geraknya memuat dua belas tanda tangan dari dua belas lembaga. Kamu sudah menghitungnya tiga kali malam ini. Kalau terjadi sesuatu di laut itu, yang akan ditanya cuma satu.
+@place Siaran Langsung · Selat Damar · Kapal Patroli
+narrator: Di layar terbesar ruang kendali, fajar belum pecah. Lampu kapal riset Aster Grey memantul di permukaan air yang hitam dan tenang. Lambungnya putih bersih, tanpa karat, tanpa jaring, tanpa satu pun goresan dermaga.
+rendra @radio [?abk_diselamatkan]: Terakhir kali kita satu kapal, Pak, kita menemukan sebelas orang di ruang es. Kali ini Bapak di darat saja. Kapalnya jauh lebih besar, dan lawannya jauh lebih sopan.
+rendra @radio: Mereka bilang kapal pemerintah Arvena, kebal dari pemeriksaan. Tapi kapal pemerintah biasanya tidak menurunkan robot bawah air di atas kabel orang lain jam empat pagi.
+narrator @-: Kapten Aster Grey menjawab lewat radio dalam bahasa Inggris yang ramah: mereka sedang mempelajari terumbu karang.
+rendra @radio: Di kedalaman ini terumbunya tinggal kenangan, Pak.
+narrator: Andi mengirim hasil pemeriksaan daftar kapal internasional: Aster Grey terdaftar atas nama perusahaan pelayaran swasta di Saint Corvin, disewa "Lembaga Riset Kelautan Arvena" untuk enam bulan.
 you: Kalau itu betul kapal negara, siapa yang akan marah kalau kita naik?
-rendra: Negara. Kalau itu kapal sewaan, yang marah pengacara. Saya lebih sering bertemu yang kedua.
-? Apa saranmu kepada komandan patroli?
+rendra @radio: Negara. Kalau itu kapal sewaan, yang marah pengacara. Saya lebih sering bertemu yang kedua.
+andi @layar: (rompi pelampungnya terlalu besar) Dua puluh orang sudah di perahu karet, Pak. Di kapal itu ada tiga puluh. Yang bersenjata berapa, kami belum tahu.
+? Rendra memegang kapalnya, dan kamu memegang alasannya. Tidak seorang pun naik sebelum kamu bicara. Apa saranmu kepada komandan patroli?
 * [10 i+2 l+2 t+5 +b_kapal_sewa +kapal_diperiksa] Kapal itu kapal komersial sewaan, bukan kapal negara yang kebal. Hentikan dan periksa, dan catat setiap langkahnya.
-> Rendra mengangguk dan meraih radio. "Aster Grey, ini kapal patroli Republik Indonesia. Anda berada di laut teritorial Indonesia. Hentikan mesin dan bersiap untuk diperiksa." Lampu anjungan kapal riset itu padam.
+> Radio berbunyi klik. "Aster Grey, ini kapal patroli Republik Indonesia. Anda berada di laut teritorial Indonesia. Hentikan mesin dan bersiap untuk diperiksa." Lampu anjungan kapal riset itu padam. Lalu, satu per satu, titik-titik kecil bernama Andi, Rendra, dan delapan belas orang lain bergerak ke arahnya di layar.
 ! Di laut teritorial, negara pantai berdaulat. Kapal perang dan kapal pemerintah untuk tujuan non-komersial memiliki kekebalan, tetapi kapal komersial sewaan pada umumnya tidak.
-< you: Pemiliknya perusahaan di Saint Corvin, penyewanya sebuah lembaga, dan tidak ada satu lembar pun yang menyebutnya kapal negara. Kekebalan tidak bisa disewa per enam bulan. Hentikan, periksa, rekam semuanya, termasuk suara saya barusan.
+< you: Pemiliknya perusahaan di Saint Corvin, penyewanya sebuah lembaga, dan tidak ada satu lembar pun yang menyebutnya kapal negara. Kekebalan tidak bisa disewa per enam bulan. Hentikan, periksa, rekam semuanya, termasuk suara saya barusan. Kalau nanti ada yang bertanya siapa yang menyuruh, putarkan yang itu.
 * [5] Minta kapal patroli membayangi sampai ada kejelasan diplomatik. Salah langkah di laut bisa menjadi insiden dua negara.
 > Kapal patroli membayangi Aster Grey selama sembilan jam. Pada jam kesepuluh, kapal itu keluar dari laut teritorial dan robot bawah airnya tidak pernah ditemukan.
 ! Kehati-hatian diplomatik penting, tetapi negara pantai memiliki kewenangan penegakan hukum di laut teritorialnya.
-< you: Bayangi dulu. Tunggu jawaban Jakarta.
-< rendra: Siap. (melihat peta) Laut teritorial kita tidak ikut menunggu, Pak.
+< you: Bayangi dulu. Tunggu jawaban Kementerian Luar Negeri.
+< rendra @radio: Siap. (jeda) Laut teritorial kita tidak ikut menunggu, Pak.
 * [1 i-2 t+10 l-3] Perintahkan tembakan peringatan di depan haluannya. Mereka harus tahu ini wilayah siapa sebelum terlalu jauh.
 > Tembakan peringatan itu menjadi berita utama di Arvena: "Kapal Riset Ditembaki di Perairan Internasional." Sebutan itu salah, tetapi berita yang salah lebih cepat dari koreksinya.
 ! Penggunaan kekuatan dalam penegakan hukum di laut harus proporsional dan menjadi upaya terakhir.
 < you: Satu tembakan. Di depan haluan. Biar mereka tahu.
-< rendra: Bapak yang menjawab teleponnya nanti?
+< rendra @radio: Bapak yang menjawab teleponnya nanti?
 
 === 6202 | Anjungan
-@place Kapal Riset Aster Grey · Anjungan
+@place Siaran Langsung · Kapal Riset Aster Grey · Anjungan
 @time Tahun 16 · Bulan ke-6 · 06.10
 @bg sea
 @focus Pemeriksaan kapal, penyitaan perangkat, dan kewenangan jaksa di atas kapal berbendera asing.
-@note Tim pemeriksa naik ke kapal riset. Di anjungan, seorang lelaki berambut pirang memutar jam tangan dua zona waktunya, seolah menunggumu.
-narrator @kael: Edmund Kael berdiri di anjungan dengan kemeja linen dan jam tangan yang sama. Dua belas tahun buron, dan kerahnya masih disetrika.
-kael: Jaksa dari Tanjung Sela. Kini Jaksa Agung. Saya sudah membaca semua berkas Anda. Anda tahu, yang paling saya sukai adalah berita acara di menara pendingin. Rapi sekali.
+@note Rendra dan Andi naik ke kapal riset bersama tim pemeriksa. Di anjungan, seorang lelaki berambut pirang memutar jam tangan dua zona waktunya, seolah menunggu kameranya menyala.
+narrator @kael @layar: Edmund Kael berdiri di anjungan dengan kemeja linen dan jam tangan yang sama. Dua belas tahun buron, dan kerahnya masih disetrika.
+kael @layar: (tersenyum ke kamera di dada Andi) Jaksa dari Tanjung Sela. Kini Jaksa Agung. Saya sudah membaca semua berkas Anda. Anda tahu, yang paling saya sukai adalah berita acara di menara pendingin. Rapi sekali.
 you: Fajar Nugroho.
-kael: Ya. Saya juga selalu memulainya dari situ. Tiga puluh empat tahun, takut ketinggian. Anda mau duduk? Saya punya teh yang layak, dan cerita yang cukup panjang.
-kael [?kapal_diperiksa]: Nakhoda saya sudah menyiapkan nota protes tentang tembakan peringatan. Tiga halaman. Lalu Anda tidak menembak. Sekarang ia bingung mau menulis apa.
-narrator @kael: Ia terus bicara: tentang teh, tentang Tanjung Sela, tentang cuaca. Baru pada kalimat kelima kamu sadar bahwa ia sedang membeli waktu untuk seseorang di belakangnya.
-narrator: Di layar anjungan, peta dasar laut. Sebuah titik merah berkedip di atas kabel Arus Selatan. Seorang awak buru-buru menekan tombol di konsol.
+kael @layar: Ya. Saya juga selalu memulainya dari situ. Tiga puluh empat tahun, takut ketinggian. Sayang Anda tidak ikut naik. Saya punya teh yang layak, dan cerita yang cukup panjang.
+kael @layar [?kapal_diperiksa]: Nakhoda saya sudah menyiapkan nota protes tentang tembakan peringatan. Tiga halaman. Lalu Anda tidak menembak. Sekarang ia bingung mau menulis apa.
+narrator @kael @layar: Ia terus bicara: tentang teh, tentang Tanjung Sela, tentang cuaca. Baru pada kalimat kelima kamu sadar bahwa ia sedang membeli waktu untuk seseorang di belakangnya.
+narrator: Orang-orang di anjungan itu menatap Kael. Dari Jakarta kamu melihat seluruh ruangannya. Di layar kemudi, titik merah berkedip di atas kabel Arus Selatan. Di sudut gambar, seorang awak menggeser tangannya pelan-pelan ke sebuah tombol di konsol.
 narrator @- [?kael_dpo]: Nama Edmund Kael masih ada di daftar pencarian orang, sejak dua belas tahun lalu. Tersangka penganjuran pembunuhan Fajar Nugroho.
-? Apa yang dilakukan tim pemeriksa?
-* [10 i+2 l+2 ->6251] Amankan konsolnya, lalu turun ke palka untuk mencari penyadapnya sebelum dibuang ke laut.
-> Petugas menahan tangan awak itu di atas tombol. Kamu sudah menuruni tangga besi ke palka, mengikuti kabel-kabel serat optik yang menjalar seperti akar.
+? Kamu punya satu saluran radio, dan waktu untuk satu kalimat. Apa perintahmu?
+* [10 i+2 l+2 ->6251] Amankan konsolnya, lalu kirim Andi ke palka untuk mencari penyadapnya sebelum dibuang ke laut.
+> Petugas menahan tangan awak itu di atas tombol. Andi sudah menuruni tangga besi ke palka, dan gambarnya terputus-putus mengikuti kabel-kabel serat optik yang menjalar seperti akar.
 ! Bukti elektronik harus diamankan sebelum dapat dihapus. Pemeriksaan kapal dilakukan oleh aparat berwenang dengan pendampingan ahli.
 < you: Tangannya! Tahan di situ, jangan ditekan, jangan diangkat. Tuan Kael bisa menunggu. Ia sudah dua belas tahun berlatih.
 * [5 +b_penyadap_kabel] Tangkap Kael sekarang, dan geledah kapalnya setelah ia diborgol. Dua belas tahun kita mengejarnya.
 > Kael ditangkap. Konsol anjungan menghapus dirinya sendiri dalam empat menit, dan robot bawah air dilepaskan ke dasar laut. Yang tersisa hanya perangkat penyadap yang masih menempel di kabel.
 ! Penangkapan tersangka penting, tetapi bukti elektronik yang mudah dihapus perlu diamankan bersamaan.
-< you: Edmund Kael, Anda ditahan atas penganjuran pembunuhan Fajar Nugroho.
-< kael: (mengulurkan tangan, melirik jamnya) Empat menit. Terima kasih, Tuan Jaksa Agung.
+< you: Tahan dia, Andi. Penganjuran pembunuhan Fajar Nugroho. Bacakan haknya sampai selesai.
+< kael @layar: (mengulurkan tangan, melirik jamnya) Empat menit. Terima kasih, Tuan Jaksa Agung.
 
 === 6251 | Palka Kering
 @branch 6202
 @next 6203
-@place Kapal Riset Aster Grey · Palka
+@place Siaran Langsung · Kapal Riset Aster Grey · Palka
 @time Tahun 16 · Bulan ke-6 · 06.20
 @bg server
 @focus Penyitaan perangkat dan data di kapal asing.
 @note Palka kapal riset berisi laboratorium kedap air. Di tengahnya, rak server kecil yang tersambung ke robot bawah air, dan seorang teknisi yang sedang menarik diska keras.
-narrator: Palka itu dingin dan kering, berbau oli dan ozon. Seorang teknisi berbadan kecil sedang mencabut diska keras satu per satu dan memasukkannya ke kantong pemberat.
-you: Berapa yang sudah dibuang?
+narrator: Gambar dari palka itu gelap dan berbutir. Dingin dan kering, kata Andi, baunya oli dan ozon. Seorang teknisi berbadan kecil sedang mencabut diska keras satu per satu dan memasukkannya ke kantong pemberat.
+andi @layar: Berapa yang sudah dibuang?
 narrator: Teknisi itu berpikir sebentar, lalu mengangkat dua jari. Tangannya gemetar. Ia lulusan teknik kelautan, umurnya sebaya calon jaksa, dan ia mengira ini kapal riset sampai minggu ketiga.
-narrator @bagas [?bagas_pulih]: Bagas melompat dari tangga dan menahan kantong itu. Teknisi kapal mengangkat tangan.
-bagas [?bagas_pulih]: Jangan! Ini bukti! (membaca label diskanya) Pak, ini bukan cuma rekaman lalu lintas. Ada folder rapat. Terenkripsi.
+narrator @bagas @layar [?bagas_pulih]: Bagas melompat dari tangga dan menahan kantong itu. Teknisi kapal mengangkat tangan.
+bagas @layar [?bagas_pulih]: Jangan! Ini bukti! (membaca label diskanya) Pak, ini bukan cuma rekaman lalu lintas. Ada folder rapat. Terenkripsi.
 narrator [!bagas_pulih]: Ahli forensikmu menahan kantong itu tepat sebelum dilempar ke lubang pembuangan. Di label diska tertulis tanggal-tanggal dan satu kata berulang: "DEWAN".
-? Bagaimana perangkat dan data diamankan?
+rendra @radio: (di atas suara angin) Cuacanya berubah, Pak. Setengah jam lagi saya tarik semua orang dari kapal ini, selesai atau tidak.
+? Setengah jam. Yang menulis di bawah sana Andi, dan yang menjawabnya di pengadilan nanti kamu. Bagaimana perangkat dan data itu diamankan?
 * [10 i+2 l+1 t-1 +b_penyadap_kabel +b_folder_dewan +sita_kapal_sah] Sita di tempat dengan berita acara, salin dengan nilai hash, dan catat rantai penguasaannya sejak masih di atas kapal.
-> Berita acara ditandatangani di palka, di atas meja laboratorium yang masih basah. Di antara diska yang disita, satu folder terenkripsi bernama "DEWAN". Membukanya akan butuh waktu, dan seseorang yang sangat pandai.
+> Berita acara ditandatangani di palka, di atas meja laboratorium yang masih basah, dua menit sebelum Rendra menarik semua orang. Di antara diska yang disita, satu folder terenkripsi bernama "DEWAN". Membukanya akan butuh waktu, dan seseorang yang sangat pandai.
 ! Penyitaan di tempat dengan dokumentasi lengkap menjaga keaslian bukti, terutama bila bukti diperoleh di wilayah yang dapat dipersoalkan secara diplomatik.
-< you: Meja ini cukup. Nomor seri dulu, lalu nilai hash, lalu tanda tangan, urut seperti itu. Semua yang keluar dari palka ini harus bisa bercerita ia lahir di mana dan lewat tangan siapa.
+< you: Pakai meja itu, Andi. Nomor seri dulu, lalu nilai hash, lalu tanda tangan, urut seperti itu. Semua yang keluar dari palka itu harus bisa bercerita ia lahir di mana dan lewat tangan siapa.
+< andi @layar: Kalau tidak keburu, Pak?
+< you: Yang tidak keburu ditulis, tinggalkan.
 * [5 +b_penyadap_kabel] Bawa semua barang ke darat dulu sebelum cuaca memburuk. Berita acara bisa dibuat dengan lebih rapi di kantor.
 > Semua barang sampai di darat. Di pengadilan nanti, pengacara Kael bertanya bagaimana diska dari kapal bisa berpindah tangan empat kali tanpa catatan.
 ! Rantai penguasaan bukti dimulai sejak barang ditemukan. Celah dokumentasi dapat dipakai untuk meragukan keaslian bukti.
 < you: Naikkan semuanya, cepat, sebelum ombaknya datang. Kertasnya nanti di darat.
-< rendra: Kapten kapal selalu menulis log sebelum merapat, Pak. Sesudah merapat, semua orang ingatannya bagus.
+< rendra @radio: Kapten kapal selalu menulis log sebelum merapat, Pak. Sesudah merapat, semua orang ingatannya bagus.
 
 === 6203 | Dua Zona Waktu
 @place Gedung Bundar · Ruang Pemeriksaan Khusus
 @time Tahun 16 · Bulan ke-7
 @bg detention
 @focus Hak warga asing yang ditahan, akses konsuler, dan tawaran kerja sama tersangka.
-@note Edmund Kael diperiksa. Ia menolak bicara sampai konsulat negaranya diberi tahu. Lalu ia meminta bertemu Jaksa Agung.
+@note Maya memeriksa Edmund Kael. Ia menolak bicara sampai konsulat negaranya diberi tahu. Lalu ia meminta bertemu Jaksa Agung.
 narrator @-: Jam tangan Kael disita dan disimpan di kantong barang bukti. Zona waktu kedua ternyata bukan zona waktu Arvena. Itu waktu Saint Corvin.
 narrator @- [?b_jam_galang]: Tertinggal sebelas jam dari Bandar Karya. Kamu pernah menghitung selisih itu dengan pensil, di kertas lusuh seorang juru ledak. Jam kanan Galang dan jam kanan Kael menunjuk waktu yang sama.
+narrator @maya: Maya menggeser kursinya ke samping supaya kamu bisa duduk, tetapi tidak menyerahkan berkasnya. Pemeriksaan ini tetap miliknya. Kamu tamu yang diminta.
 kael: Saya perwira intelijen Arvena. Itu benar. Tapi Arvena hanya meminjamkan saya. Seperti perpustakaan meminjamkan buku. Pemilik saya adalah meja dengan tujuh kursi.
 kael: Saya bisa memberi Anda nama-nama di meja itu. Sebagai gantinya, kembalikan saya ke Arvena. Di sana saya hanya akan dipensiunkan dini. Di sini saya akan diadili untuk insinyur yang jatuh dari menara.
 kael: Saya menyuruh orang menakut-nakutinya. Orang itu punya tafsir sendiri. Dua belas tahun saya mengucapkan kalimat itu kepada diri saya sendiri, dan setiap kali saya memperbaiki tata bahasanya.

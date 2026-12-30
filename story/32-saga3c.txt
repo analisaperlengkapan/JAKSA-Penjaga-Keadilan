@@ -118,12 +118,12 @@ irawati: Saya jujur saja, Pak. Dua informan saya itu, yang satu umurnya dua pulu
 === 3551 | Titik Tempel di Pasar Subuh
 @branch 3502
 @next 3503
-@place Pasar Subuh Bandar Karya
+@place Siaran Langsung · Pasar Subuh Bandar Karya
 @time Tahun 10 · Bulan ke-12 · 02.40
 @bg market
 @focus Operasi penyerahan di bawah pengawasan, keselamatan pihak yang bekerja sama, dan kapan sebuah operasi harus dihentikan.
-@note Dodi meninggalkan paket kosong yang sudah ditandai di bawah pot bunga di sudut Pasar Subuh, memfotonya, dan mengirim koordinatnya kepada Pak Dhe. Penyidik BNN mengintai dari tiga titik. Kamu mendengarkan dari mobil komando.
-narrator: Pasar Subuh belum buka. Hanya pedagang ikan yang menurunkan es dari truk, dan anjing kurus yang mengendus kardus. Radio berdesis pelan.
+@note Dodi meninggalkan paket kosong yang sudah ditandai di bawah pot bunga di sudut Pasar Subuh, memfotonya, dan mengirim koordinatnya kepada Pak Dhe. Penyidik BNN mengintai dari tiga titik. Irawati memimpin di lapangan. Kamu mengikuti dari ruang kendali BNN, enam kilometer dari sana.
+narrator: Di layar ruang kendali, Pasar Subuh belum buka. Hanya pedagang ikan yang menurunkan es dari truk, dan anjing kurus yang mengendus kardus. Dari ruangan ber-AC ini kamu tidak bisa mencium apa-apa. Radio berdesis pelan.
 irawati @radio: Pengambil datang. Laki-laki, jaket hitam, motor bebek. Ambil paket. Saya ulangi: ambil paket.
 narrator @-: Kamera pengintai memperbesar wajahnya. Radio diam beberapa detik.
 irawati @radio: (pelan) Saya kenal orang ini. Dia sipir Lapas Kelas I. Seharusnya sedang cuti.
@@ -149,27 +149,28 @@ irawati @radio: Pak, ada pembuntut di belakang anak itu. Kita bisa ikuti terus u
 === 3552 | Gudang Ikan Asin
 @branch 3551
 @next 3503
-@place Pelabuhan Bandar Karya · Gudang Nomor 11
+@place Siaran Langsung · Pelabuhan Bandar Karya · Gudang Nomor 11
 @time Tahun 10 · Bulan ke-12 · 03.35
 @bg harbor
 @focus Penggeledahan dalam keadaan sangat perlu dan mendesak, penyitaan perangkat kripto, dan keselamatan.
-@note Pembuntut membawa Dodi ke gudang ikan asin di pelabuhan. Dari luar terdengar dengung kipas pendingin dan generator. Penyidik BNN mengepung, belum ada surat izin penggeledahan.
-narrator: Gudang Nomor 11 berbau garam dan solar. Di balik tumpukan karung ikan asin ada ruangan berpendingin: dua laptop, lemari berisi ponsel, dan papan tulis berisi daftar nama sipir dengan jadwal jaga mereka.
+@note Pembuntut membawa Dodi ke gudang ikan asin di pelabuhan. Dari luar terdengar dengung kipas pendingin dan generator. Irawati dan penyidiknya mengepung, dan belum ada surat izin penggeledahan.
+narrator: Kamera kecil di bahu Irawati bergoyang mengikuti napasnya. Lewat celah dinding Gudang Nomor 11, di balik tumpukan karung ikan asin, terlihat ruangan berpendingin: dua laptop, lemari berisi ponsel, dan papan tulis berisi daftar nama sipir dengan jadwal jaga mereka.
 narrator @dodi: Dodi berdiri di tengah ruangan, gemetar. Pembuntutnya, laki-laki berkaus singlet, memegang ponsel dan sedang menelepon seseorang.
-irawati: (berbisik) Mereka akan menghapus laptop itu, Pak. Kita tidak sempat minta izin pengadilan. Undang-undang membolehkan penggeledahan dalam keadaan sangat perlu dan mendesak, dengan persetujuan pengadilan menyusul.
-? Apa yang kamu sarankan kepada penyidik?
+irawati @radio: (berbisik) Mereka akan menghapus laptop itu, Pak. Kita tidak sempat minta izin pengadilan. Undang-undang membolehkan penggeledahan dalam keadaan sangat perlu dan mendesak, dengan persetujuan pengadilan menyusul.
+irawati @radio: Yang masuk nanti saya. Yang menjelaskan ke hakim, Bapak. Jadi saya perlu mendengarnya dari Bapak.
+? Irawati di depan pintu itu, dan kamu enam kilometer jauhnya dengan undang-undang di tangan. Apa jawabmu?
 * [10 i+2 l+2 t-2 +b_dompet_kripto +dodi_selamat ->3503] Masuk sekarang dengan dasar keadaan sangat mendesak, amankan Dodi lebih dulu, dan segera mintakan persetujuan pengadilan.
-> Dua menit. Pembuntut tertangkap dengan ponsel masih tersambung. Laptop diamankan dalam keadaan menyala, dan penyidik forensik BNN menyalin dompet kripto sebelum perintah hapus jarak jauh sempat berjalan. Dodi duduk di lantai, menangis, lalu mengangkat wajah dan menatap matamu.
+> Dua menit. Pembuntut tertangkap dengan ponsel masih tersambung. Laptop diamankan dalam keadaan menyala, dan penyidik forensik BNN menyalin dompet kripto sebelum perintah hapus jarak jauh sempat berjalan. Dodi duduk di lantai, menangis, lalu mengangkat wajah ke kamera di bahu Irawati, seolah tahu ada orang yang sejak tadi menahan napas di seberangnya.
 ! Hukum acara memungkinkan penggeledahan tanpa izin lebih dahulu dalam keadaan sangat perlu dan mendesak, dengan kewajiban segera meminta persetujuan pengadilan. Perangkat elektronik diamankan dengan cara yang menjaga keutuhan datanya.
 < you: Anak itu dulu, laptop kemudian. Catat jam masuk, catat alasannya, dan besok pagi saya sendiri yang mengantar permohonannya ke pengadilan.
 * [5 ->3503] Tunggu surat izin pengadilan sambil menjaga gudang dari luar. Bukti yang diperoleh tanpa izin bisa gugur semuanya.
 > Surat izin terbit pukul delapan pagi. Laptopnya sudah kosong. Dodi berhasil dikeluarkan, tetapi pembuntutnya keluar lewat pintu belakang yang menghadap laut.
 ! Menunggu izin adalah prosedur normal, tetapi keadaan mendesak yang terdokumentasi membolehkan langkah lebih cepat demi mencegah hilangnya bukti dan menyelamatkan orang.
-< irawati: (berbisik) Pak, dia sedang menelepon untuk minta perintah.
+< irawati @radio: (berbisik) Pak, dia sedang menelepon untuk minta perintah.
 < you: Tunggu suratnya.
 @place Pelabuhan Bandar Karya · Ambulans
 @time Fajar
-narrator @dodi: Fajar. Dodi duduk di ambulans memegang gelas plastik. Ia menanyakan apakah ini berarti ia orang baik atau orang jahat. Irawati bilang, hari ini ia orang yang masih hidup; yang lain bisa dibicarakan siangnya.
+narrator @dodi: Kamu tiba ketika semuanya sudah selesai. Dodi duduk di ambulans memegang gelas plastik. Ia menanyakan apakah ini berarti ia orang baik atau orang jahat. Irawati bilang, hari ini ia orang yang masih hidup; yang lain bisa dibicarakan siangnya.
 
 === 3503 | Sel Sembilan
 @place Lapas Kelas I Bandar Karya · Blok C

@@ -397,7 +397,7 @@ narrator @-: Di pesawat pulang, kamu tidak bisa tidur. Tujuh juta putusan, empat
 @bg server
 @focus Membuka bukti terenkripsi secara sah.
 @note Folder "DEWAN" dari kapal riset Aster Grey masih terkunci. Tanpa kuncinya, isinya hanya derau.
-narrator [?b_folder_dewan]: Folder DEWAN terbuka di layar seperti pintu baja: dua ratus berkas audio, semuanya terkunci enkripsi berlapis. Para ahli sudah mencoba selama berbulan-bulan.
+narrator [?b_folder_dewan]: Folder DEWAN terbuka di layar seperti pintu baja: dua ratus berkas audio, semuanya terkunci enkripsi berlapis. Setiap Senin para ahli memaparkan kemajuannya kepadamu. Sudah enam belas Senin, dan gambar di layarnya selalu sama.
 narrator [?sita_kapal_sah]: Catatan rantai penguasaannya sudah sembilan belas baris. Baris pertama ditulis di atas meja basah di palka, dan tidak ada satu baris pun yang kosong. Pengacara Kael sudah tiga kali memeriksanya.
 narrator [!b_folder_dewan]: Diska dari kapal riset itu tidak pernah disita dengan baik. Yang tersisa hanya potongan metadata: tanggal-tanggal rapat, tujuh peserta, dan satu kata yang berulang, "Penenun".
 you: Apa yang belum kita coba?
@@ -422,7 +422,7 @@ narrator @-: Pagi itu datang surat dari pengacara para terdakwa kapal riset. Kli
 * [10 i+2 l+1 ?b_folder_dewan ->6451] Minta izin pengadilan untuk membukanya, lalu cari kuncinya lewat ahli atau keterangan tersangka.
 > Penetapan pengadilan keluar dalam seminggu. Kamu tahu siapa yang mungkin punya kuncinya. Ia sedang menunggu sidang di rumah tahanan.
 ! Pembukaan isi bukti elektronik yang disita dilakukan dengan dasar hukum yang jelas, agar hasilnya sah sebagai alat bukti.
-< you: Buatkan permohonan izinnya dulu, supaya apa pun yang keluar dari sana punya surat lahir. Lalu siapkan mobil ke rumah tahanan. Orang yang mengunci pintu biasanya ingin ada yang bertanya di mana kuncinya.
+< you: Buatkan permohonan izinnya dulu, supaya apa pun yang keluar dari sana punya surat lahir. Lalu Bu Maya ke rumah tahanan. Orang yang mengunci pintu biasanya ingin ada yang bertanya di mana kuncinya.
 * [5] Hentikan upaya dekripsi. Berbulan-bulan tanpa hasil, dan waktu tim lebih baik dipakai untuk bukti yang sudah terbuka.
 > Folder itu disimpan di gudang barang bukti. Apa yang dibicarakan tujuh kursi tentang negerimu tetap menjadi rahasia mereka.
 ! Memprioritaskan bukti yang tersedia itu wajar, tetapi bukti kunci yang terkunci layak diupayakan melalui jalur yang sah.
@@ -431,30 +431,31 @@ narrator @-: Pagi itu datang surat dari pengacara para terdakwa kapal riset. Kli
 === 6451 | Kalimat Kunci
 @branch 6403
 @next 6404
-@place Rumah Tahanan · Ruang Kunjungan Khusus
+@place Siaran Langsung · Rumah Tahanan · Ruang Kunjungan Khusus
 @time Tahun 18 · Bulan ke-2
 @bg detention
 @focus Keterangan tersangka yang sah dan kunci yang tidak terduga.
-@note Kamu menemui Edmund Kael, didampingi penasihat hukumnya dan penyidik. Ia sudah menunggu, seolah tahu kamu akan datang.
-narrator @kael [?kael_diadili]: Kael duduk di ruang kunjungan dengan kaus tahanan. Tanpa jam tangan dua zona waktu, pergelangan tangannya tampak telanjang.
-narrator [!kael_diadili]: Kael tidak di rumah tahanan. Ia sudah lama di Arvena. Yang kamu temui adalah teknisi kapal riset yang dulu hendak membuang diska ke laut. Ia gemetar, dan ia tahu satu hal.
-kael [?kael_diadili ?barter_ditolak]: Pengacara saya tersinggung oleh surat Anda. Tiga baris. (hampir tersenyum) Saya minta salinannya untuk disimpan.
-narrator @- [!kael_diadili ?barter_ditolak]: Tiga kali ia bertanya apakah betul ia tidak akan mendapat apa-apa. Tiga kali kamu menjawab betul, hakim yang akan menilai. Yang ketiga kalinya ia kelihatan lega.
-kael [?kael_diadili]: Kuncinya bukan angka, Jaksa Agung. Penenun memilih kalimat. Ia bilang kalimat itu hanya akan dipahami oleh satu orang di dunia. Saya kira ia sedang sentimental.
-kael [?kael_diadili]: "Pohon yang ditebang dari daunnya tidak akan mati." Tanpa spasi, huruf kecil semua. Anda kenal kalimat itu, bukan? Wajah Anda bilang begitu.
+@note Maya menemui Edmund Kael, didampingi penasihat hukumnya dan seorang penyidik. Kamu mengikuti lewat layar dari ruanganmu. Ia sudah menunggu, seolah tahu siapa yang menonton.
+narrator @kael @layar [?kael_diadili]: Kael duduk di ruang kunjungan dengan kaus tahanan. Tanpa jam tangan dua zona waktu, pergelangan tangannya tampak telanjang.
+narrator [!kael_diadili]: Kael tidak di rumah tahanan. Ia sudah lama di Arvena. Yang ditemui Maya adalah teknisi kapal riset yang dulu hendak membuang diska ke laut. Ia gemetar, dan ia tahu satu hal.
+kael @layar [?kael_diadili ?barter_ditolak]: Pengacara saya tersinggung oleh surat Anda. Tiga baris. (hampir tersenyum) Saya minta salinannya untuk disimpan.
+narrator @- [!kael_diadili ?barter_ditolak]: Tiga kali ia bertanya apakah betul ia tidak akan mendapat apa-apa. Tiga kali Maya menjawab betul, hakim yang akan menilai. Yang ketiga kalinya ia kelihatan lega.
+kael @layar [?kael_diadili]: Kuncinya bukan angka, Jaksa Agung. Penenun memilih kalimat. Ia bilang kalimat itu hanya akan dipahami oleh satu orang di dunia. Saya kira ia sedang sentimental.
+kael @layar [?kael_diadili]: "Pohon yang ditebang dari daunnya tidak akan mati." Tanpa spasi, huruf kecil semua. Bu Maya tidak kenal kalimat itu. (menatap lurus ke kamera) Tetapi di seberang sana mendadak sunyi, bukan?
 narrator @- [!kael_diadili]: Teknisi itu menuliskan kuncinya di kertas, huruf demi huruf: sebuah kalimat panjang dalam bahasa Indonesia, tanpa spasi. "pohonyangditebangdaridaunnyatidakakanmati".
-kael [?kael_diadili]: Ia menyukai Anda, kalau itu bisa menghibur. Saya pernah mengusulkan sebuah kecelakaan untuk Anda. Empat orang setuju. Ia menulis satu baris dan menggeser kertasnya ke tengah meja. Setelah itu tidak ada yang mengusulkannya lagi.
+kael @layar [?kael_diadili]: Ia menyukai Anda, kalau itu bisa menghibur. Saya pernah mengusulkan sebuah kecelakaan untuk Anda. Empat orang setuju. Ia menulis satu baris dan menggeser kertasnya ke tengah meja. Setelah itu tidak ada yang mengusulkannya lagi.
 narrator @-: Kalimat Endah. Di ruang kecil Kejari Waringin, hampir dua puluh tahun lalu. "Jangan terburu-buru. Pohon yang ditebang dari daunnya tidak akan mati."
-narrator: Hujan di halaman rumah tahanan mulai turun. Kamu mendengar suaramu meminta segelas air, dan suara itu terdengar seperti suara orang lain.
+maya @layar: (mengangkat wajah dari catatannya) Pak? Sambungannya putus?
+narrator: Kamu mendengar suaramu menjawab tidak, dan suara itu terdengar seperti suara orang lain.
 ? Bagaimana keterangan itu ditindaklanjuti?
 * [10 i+2 l+1 t-1 +b_rekaman_dewan +b_suara_penenun +kunci_sah] Catat dalam berita acara, lalu buka di laboratorium dengan disaksikan ahli dan salinan ber-hash.
 > Folder DEWAN terbuka pukul 01.12. Dua ratus rekaman rapat. Tujuh suara. Kamu memasang pengeras suara di ruang tanpa jendela dan menekan tombol putar pada rekaman terakhir.
 ! Keterangan tersangka yang membuka akses bukti harus dicatat resmi, dan proses pembukaan bukti didokumentasikan agar dapat diuji di persidangan.
-< you: Tuliskan di berita acara, persis seperti yang ia ucapkan. Dan tulis juga bahwa pemeriksa mengenali kalimat itu. Saya tidak mau ada yang menemukannya belakangan.
+< you: Tuliskan di berita acara, Maya, persis seperti yang ia ucapkan. Dan tulis juga bahwa Jaksa Agung mengenali kalimat itu. Saya tidak mau ada yang menemukannya belakangan.
 * [5 +b_rekaman_dewan +b_suara_penenun] Coba kunci itu sendiri di laptopmu malam ini juga. Kalau salah, tidak ada yang perlu dipermalukan besok pagi.
 > Folder terbuka di laptopmu. Rekaman-rekamannya asli. Tetapi pengacara siapa pun kelak akan bertanya mengapa bukti terpenting dibuka sendirian di rumah dinas Jaksa Agung.
 ! Pembukaan bukti elektronik oleh satu orang tanpa saksi dan dokumentasi melemahkan keasliannya di persidangan.
-< you: Terima kasih. Berita acaranya besok saja.
+< you: Terima kasih, Maya. Berita acaranya besok saja.
 @place Mobil Dinas · Perjalanan Pulang
 @time Malam itu
 < narrator @-: Kamu menyetir sendiri malam itu, dengan radio mati, mengeja empat puluh satu huruf di dalam kepala.

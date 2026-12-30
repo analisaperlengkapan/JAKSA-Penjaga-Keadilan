@@ -5,7 +5,7 @@
    Daftar di antara tanda BERKAS ditulis oleh scripts/build-pwa.mjs; jangan disunting langsung. */
 'use strict';
 /* BERKAS:mulai */
-const VERSI = '83efd7ce';
+const VERSI = 'acc2e3c6';
 const INTI = [
  "classic.html",
  "download.html",
@@ -19,8 +19,8 @@ const INTI = [
  "js/game.js?v=7104726f",
  "js/profile.js?v=7c8a32e1",
  "js/pwa.js?v=d7f9712e",
- "js/vn-data.js?v=4fba085b",
- "js/vn-media.js?v=837787db",
+ "js/vn-data.js?v=1ddc19fa",
+ "js/vn-media.js?v=692a6e6b",
  "js/vn-rules.js?v=1564ed0b",
  "js/vn.js?v=e9f1ab83",
  "klasik.css?v=040cfb5e",
@@ -402,6 +402,7 @@ const GAMBAR = {
  "img/tokoh/kecil/rinjani.webp": "33306403",
  "img/tokoh/kecil/rio.webp": "c9573f2d",
  "img/tokoh/kecil/rizal.webp": "12811a9d",
+ "img/tokoh/kecil/rosmini.webp": "6718459f",
  "img/tokoh/kecil/rudy.webp": "ccc8b640",
  "img/tokoh/kecil/rusdi-2.webp": "3c7618c1",
  "img/tokoh/kecil/rusdi.webp": "8c5e4abe",
@@ -482,6 +483,7 @@ const GAMBAR = {
  "img/tokoh/rinjani.webp": "d096e19f",
  "img/tokoh/rio.webp": "3b3a8072",
  "img/tokoh/rizal.webp": "b9601724",
+ "img/tokoh/rosmini.webp": "58a920e5",
  "img/tokoh/rudy.webp": "42a666d2",
  "img/tokoh/rusdi-2.webp": "4a111746",
  "img/tokoh/rusdi.webp": "31f8e938",

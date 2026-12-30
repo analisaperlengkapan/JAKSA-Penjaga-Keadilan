@@ -18,6 +18,7 @@ forensik | Yohanes Tambunan | YT | Dokter Spesialis Forensik · RS Bhayangkara |
 kael | Edmund Kael | EK | Direktur Teknik · PT Sela Nikel Perkasa | Direktur Teknik | #a9b6c9 | suit blond short pale | Warga negara Federasi Arvena. Bahasa Indonesianya sempurna, senyumnya juga.
 garda | Sarmin | SA | Petugas Keamanan · PT Garda Sakti | Satpam Kontrak | #7f7466 | cap mustache | Penjaga kawasan smelter. Seragamnya bertuliskan Garda Sakti, anak usaha Garda Tagih.
 sopir | Sopir Dinas | SD | Pengemudi · Subbagian Pembinaan Kejari Tanjung Sela | Pengemudi Kantor | #7f8b96 | mustache | Mengecek ban, oli, dan rem setiap pagi, dalam urutan itu.
+rosmini | Rosmini Yunus | RY | Kepala Subbagian Pembinaan · Kejari Tanjung Sela | Kasubbag Pembinaan | #a8927a | hijab | Dua puluh enam tahun menjaga gedung, gaji, dan kunci orang lain. Pulpennya diikat tali supaya tidak ikut dipinjam.
 marbot | Marbot Masjid | MM | Penjaga masjid di tepi teluk | Penjaga Masjid | #7f8b96 | beard cap | Bangun lebih dulu daripada azannya sendiri.
 suara | Suara Tak Dikenal | ? | Tidak memperkenalkan diri | Anonim | #6d6a63 | hood | Kamu hanya mendengar suaranya atau membaca kata-katanya. Wajahnya tidak pernah kamu lihat.
 @@END
@@ -59,9 +60,9 @@ reza: (tertawa) Di sini semua orang tahu semua orang, Pak Kasi. Nanti juga terbi
 narrator: Ini orang kedua dalam setahun yang menanyakan jahitan ibumu tanpa pernah kamu beri tahu.
 narrator: Kalimat di surat merpati kedua lewat di kepalamu: "Jangan percaya yang paling ramah."
 narrator @sopir: Di samping mobil dinas, seorang pengemudi menunggu dengan map plastik di dada. Ia baru mendekat setelah Reza menjauh untuk menerima telepon.
-sopir: Dari Subbagian Pembinaan, Pak Kasi. Dititipi pesan Bu Kasubbag. Rumah dinas dan mobil ini tanggungan beliau, dan berita acara serah terimanya belum Bapak teken.
+sopir: Dari Subbagian Pembinaan, Pak Kasi. Dititipi pesan Bu Rosmini, Kasubbag kami. Rumah dinas dan mobil ini tanggungan beliau, dan berita acara serah terimanya belum Bapak teken.
 you: Kuncinya sudah di tangan Pak Reza.
-sopir: Itu yang ditanyakan Ibu. Dipinjam dua hari lalu. Di buku pinjamnya ditulis "untuk dibersihkan". (melirik Reza) Rumahnya sudah kami bersihkan minggu lalu, Pak.
+sopir: Itu yang ditanyakan Bu Rosmini. Dipinjam dua hari lalu. Di buku pinjamnya ditulis "untuk dibersihkan". (melirik Reza) Rumahnya sudah kami bersihkan minggu lalu, Pak.
 @place Kejari Tanjung Sela · Ruang Kepala Kejaksaan Negeri
 rusdi: Selamat datang, Pak Kasi. Saya dua tahun lagi pensiun, dan saya ingin dua tahun yang tenang. Tolong bantu saya mewujudkannya.
 @place Halaman Kejari Tanjung Sela
@@ -70,9 +71,9 @@ iyah: Pak Jaksa yang baru? Suami saya tiga minggu tidak melaut. SPBU Nelayan sel
 dimas @telepon: Bagaimana kota barumu? Di sini hujan terus. Oh, dan istri saya sudah tujuh bulan. Katanya anak perempuan.
 ? Apa yang kamu lakukan di hari pertamamu?
 * [10 i+2 l+2 +peta_perkara] Pelajari perkara dan pengaduan yang tertunda, temui perwakilan nelayan secara resmi, dan catat setiap "fasilitas" yang ditawarkan.
-> Sore itu Kasubbag Pembinaan mengelilingi rumah dinas dengan daftar inventaris, mengganti semua gemboknya, dan baru menyerahkan kunci setelah berita acaranya diteken. "Pak Kasi teliti sekali," kata Reza. Ia tertawa sedikit terlalu cepat.
+> Reza menyerahkan serenceng kunci itu kembali, satu anak kunci demi satu anak kunci. "Pak Kasi teliti sekali," katanya. Ia tertawa sedikit terlalu cepat.
 ! Pejabat baru perlu memetakan perkara dan menjaga independensi sejak awal. Di Kejaksaan Negeri, rumah dinas dan kendaraan diurus Subbagian Pembinaan. Fasilitas yang datang lewat pintu lain patut dicatat, siapa pun yang membawanya.
-< you: Kuncinya kembalikan dulu ke Bu Kasubbag, Pak Reza. Saya mau lihat lemari berkas.
+< you: Kuncinya kembalikan dulu ke Bu Rosmini, Pak Reza. Saya mau lihat lemari berkas.
 < reza: Hari Minggu, Pak?
 < you: Lemarinya libur?
 * [5 l+1] Terima sambutan Reza dan ikuti jadwal perkenalannya. Ia orang lokal yang paling mengerti kota ini.
@@ -84,6 +85,20 @@ dimas @telepon: Bagaimana kota barumu? Di sini hujan terus. Oh, dan istri saya s
 ! Jaksa tidak mengurus distribusi BBM dan tidak boleh menjanjikan hasil di luar kewenangannya. Pengaduan masyarakat dijawab dengan langkah hukum yang nyata.
 < you: Minggu depan solarnya ada. Saya jamin.
 < iyah: Jaksa yang sebelum Bapak juga bilang begitu. Beliau sekarang di mana, ya?
+@place Rumah Dinas · Ruang Depan
+@time Sore itu
+narrator @rosmini: Sore itu seorang perempuan berseragam berdiri di depan pintu dengan papan jepit, sekantong gembok, dan pulpen yang diikat tali. Ia mengetuk, padahal rumah itu ia yang menjaga.
+rosmini: Saya Pembinaan, Pak. Listrik Bapak, gaji Bapak, kursi yang nanti Bapak duduki, semuanya lewat meja saya. Perkara Bapak tidak.
+you: Berarti saya harus baik-baik dengan Ibu.
+rosmini: Tidak usah baik, Pak. Cukup teken. (membaca dari papan jepit) Kursi tamu empat, satu goyang. Kompor satu. Cermin kamar mandi retak di pojok kiri.
+you: Yang retak juga dicatat?
+rosmini: Yang retak dicatat paling dulu. Kalau tidak, nanti Bapak yang dituduh memecahkannya.
+rosmini [?peta_perkara]: Gemboknya saya ganti semua, rumah, pagar, garasi. Kunci yang lama pernah keluar dua hari, dan sebuah kunci tidak bisa ditanyai habis dari mana.
+rosmini [!peta_perkara]: Kunci ini pernah keluar dua hari, Pak. Saya sarankan gemboknya diganti sore ini. Bapak penghuninya, jadi Bapak yang meneken permintaannya.
+you [!peta_perkara]: Besok saja, Bu. Saya sudah ditunggu makan malam.
+narrator @rosmini [!peta_perkara]: Ia tidak membantah. Di kolom keterangan ia menulis satu kata, "Besok", lalu jamnya.
+you: Kalau Ibu keberatan kuncinya dipinjam, kenapa dipinjamkan?
+rosmini: Yang meminjam kepala seksi. Saya cuma bisa menyuruh beliau menulis nama. (menepuk buku tebal di ketiaknya) Orang yang meneken biasanya lupa, Pak. Buku ini tidak.
 @place Rumah Dinas · Teras
 @time Malam pertama
 narrator: Malam pertama di Tanjung Sela, listrik mati dua kali. Kamu makan durian Reza di teras sambil membaca berkas dengan senter ponsel. Duriannya memang yang terbaik. Itu yang membuatmu kesal.
@@ -243,7 +258,7 @@ andi: Pak Kasi, buku penjualan Haji Darsa sudah dibuka tim. Kolom "Pembeli" cuma
 @focus Pertanggungjawaban pembeli BBM subsidi dan korporasi; batas perkara yang sedang ditangani.
 @note Buku penjualan Darsa menunjukkan pembeli terbesar adalah kontraktor pengangkutan bijih nikel untuk PT Sela Nikel Perkasa. Perkara Darsa dan Supomo siap dilimpahkan.
 narrator: Buku penjualan Haji Darsa terbuka di meja. Kolom terakhir, "Pembeli", diisi satu nama berulang-ulang: CV Bintang Angkut Sela. Alamat: Kawasan Industri, Blok SNP-3.
-narrator [?tolak_wakaf]: Di sebelahnya ada ember. Perbaikan atap musala sudah diusulkan Subbagian Pembinaan dan menunggu anggaran tahun depan. Sejak kamu menolak sumbangan Haji Darsa, bocornya merambat sampai ke ruang rapat, dan Bu Kasubbag mencatat setiap embernya sebagai barang inventaris.
+narrator [?tolak_wakaf]: Di sebelahnya ada ember. Perbaikan atap musala sudah diusulkan Subbagian Pembinaan dan menunggu anggaran tahun depan. Sejak kamu menolak sumbangan Haji Darsa, bocornya merambat sampai ke ruang rapat, dan Bu Rosmini mencatat setiap embernya sebagai barang inventaris.
 andi [?darsa_ditangguhkan]: Cuma ini yang selamat, Pak. Yang lain terbakar malam beliau keluar. Buku ini sudah lebih dulu dibawa pulang istrinya, untuk mengganjal pintu.
 andi: CV Bintang Angkut mengangkut bijih untuk PT Sela Nikel Perkasa. Kontraknya ada di situs pengadaan perusahaan. Solar subsidi menggerakkan truk tambang.
 andi [?tongkang_tercatat]: Nomor lambung, plat truk, jamnya, semua cocok dengan catatan Bapak dari Teluk Batu. Meleset empat menit. Jam tangan Pak Kasi yang terlambat.
