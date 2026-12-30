@@ -70,6 +70,8 @@ petunjuk kepada bawahannya.
   baru benar-benar diterapkan.
 - Posisi dialog dicari lewat ID baris, sehingga menghapus atau menyisipkan baris lain
   tidak membuat pemain melewatkan dialog yang belum dibaca.
+- Simpanan lama tanpa ID baris memulai segmen dari awal, bukan memakai indeks lama
+  yang bisa sudah bergeser.
 - Posisi pertanyaan yang dibuka lewat Ulangi tetap tersimpan saat simpanan dilanjutkan.
 - Setelah tahanan rumah disetujui di Folder DEWAN, cerita menjelaskan mengapa
   pemeriksaan tetap dilakukan di rumah tahanan.

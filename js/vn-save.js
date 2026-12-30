@@ -342,8 +342,8 @@
       // ada baris baru di depannya; mulai dari awal segmen agar tidak terlewat.
       s.beat = typeof s.beat === 'number' && idx > s.beat ? 0 : idx;
     } else {
-      var moved = !!(s.chapterFp && ch.fp && s.chapterFp !== ch.fp);
-      if (s.beatId || moved || typeof s.beat !== 'number' || s.beat < 0 || s.beat >= beats.length) s.beat = 0;
+      var trusted = !!(s.chapterFp && ch.fp && s.chapterFp === ch.fp);
+      if (!trusted || !s.beatId || typeof s.beat !== 'number' || s.beat < 0 || s.beat >= beats.length) s.beat = 0;
     }
     s.beatId = beats[s.beat] && beats[s.beat].bid || '';
     return true;

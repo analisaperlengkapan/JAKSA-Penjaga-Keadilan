@@ -315,6 +315,25 @@ assert.equal(S.prepareResume(insertedBeat, insertedById), false, 'baris baru mal
 assert.equal(insertedBeat.beat, 0);
 assert.equal(insertedBeat.beatId, 'bid-baru');
 
+// Simpanan lama belum punya chapterFp maupun beatId. Tanpa identitas baris,
+// mulai dari awal segmen daripada memakai indeks yang bisa sudah bergeser.
+const legacyBeat = resumeFixture({
+  build: D.build,
+  chapterFp: '',
+  chapterLogic: undefined,
+  phase: 'dialogue',
+  seg: 'open',
+  beat: 1,
+  beatId: undefined,
+  decision: 0,
+  outcome: null,
+  trail: []
+});
+S.migrate(legacyBeat, trimmedById);
+assert.equal(S.prepareResume(legacyBeat, trimmedById, D.build, D.build), false, 'simpanan tanpa identitas baris malah mengulang bab');
+assert.equal(legacyBeat.beat, 0, 'simpanan tanpa identitas baris memakai indeks lama');
+assert.equal(legacyBeat.beatId, trimmedChapter.beats[0].bid);
+
 // Build e839 menambahkan penanda kael_tahanan_rumah pada opsi yang sudah ada.
 // Bab 6403 harus dipulihkan supaya penanda itu ikut diterapkan saat dijawab ulang.
 const e839Reject = resumeFixture({ build: 'e839333e4241' });
