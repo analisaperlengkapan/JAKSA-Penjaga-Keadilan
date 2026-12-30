@@ -384,7 +384,7 @@ arifin @telepon [?kajian_konstitusi]: Kalimat di halaman terakhir kajian Anda. H
 you [?kajian_konstitusi]: Dari seorang penjahit, Pak Presiden. Aslinya tentang jahitan. Bahasa aslinya lebih bagus.
 
 === 7203 | Hibah Integritas
-@place Hotel Delegasi · Jakarta
+@place Gedung Bundar · Ruang Pemeriksaan Lantai Dua
 @time Tahun 19 · Bulan ke-11
 @bg night
 @focus Suap kepada anggota parlemen dan batas kekebalan pemberi suap.

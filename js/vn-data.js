@@ -25,7 +25,7 @@ window.VN_DATA = {
   "finalEndings": 9,
   "clues": 145,
   "cast": 126,
-  "words": 128402
+  "words": 128408
  },
  "cast": {
   "ibu": {
@@ -28898,7 +28898,7 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "Isinya presentasi bergambar pohon besar. Akar bertuliskan \"data\". Batang bertuliskan \"elite lokal\". Mahkota bertuliskan \"kepala negara\". Dan di atasnya, kanopi lebar: \"Otoritas Integritas Global — LUMEN\"."
+     "text": "Kamu berjongkok dan membuka kardus itu. Isinya presentasi bergambar pohon besar. Akar bertuliskan \"data\". Batang bertuliskan \"elite lokal\". Mahkota bertuliskan \"kepala negara\". Dan di atasnya, kanopi lebar: \"Otoritas Integritas Global — LUMEN\"."
     },
     {
      "who": "narrator",
@@ -35059,7 +35059,7 @@ window.VN_DATA = {
      ]
     }
    ],
-   "place": "Hotel Delegasi · Jakarta",
+   "place": "Gedung Bundar · Ruang Pemeriksaan Lantai Dua",
    "time": "Tahun 19 · Bulan ke-11",
    "bg": "night",
    "focus": "Suap kepada anggota parlemen dan batas kekebalan pemberi suap.",

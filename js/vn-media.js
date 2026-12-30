@@ -39,7 +39,7 @@
     [/Lapas|Rutan|Tahanan/, 'blok-sel'],
     // Lorong, halaman, dan teras gedung negara; istana memakai gambarnya sendiri.
     [/^(?!Istana).*(Koridor|Selasar|Lorong)/, 'koridor', 'koridor-malam'],
-    [/^(?!Rumah).*(Halaman|Teras)/, 'halaman', 'halaman-malam'],
+    [/^(?!Rumah).*(Halaman|Teras)|Garasi/, 'halaman', 'halaman-malam'],
     // Luar negeri, laut, dan pelabuhan.
     [/Kedai Kopi/, 'kedai-pelabuhan'],
     [/Hotel Tua/, 'den-haag'],

@@ -337,7 +337,7 @@ ibu: Bapakmu juga begitu waktu menikah. (melipat selembar serbet Istana ke dalam
 @note Penggeledahan kantor Kanopi Advisory menemukan ruangan kosong, kecuali satu kardus dokumen. Lukas Brenner dikabarkan akan meninggalkan Indonesia malam ini.
 narrator: Lantai 41 berkarpet abu-abu dan berbau cat baru. Semua meja kosong. Di sudut, satu kardus berlabel "untuk dihancurkan" yang belum sempat dihancurkan.
 maya: Karpetnya masih ada bekas kaki meja, Pak. Dua puluh enam meja. (menyentuh dinding) Dan catnya baru. Orang mengecat kantor kalau mau pindah masuk. Mereka mengecatnya waktu pindah keluar.
-narrator: Isinya presentasi bergambar pohon besar. Akar bertuliskan "data". Batang bertuliskan "elite lokal". Mahkota bertuliskan "kepala negara". Dan di atasnya, kanopi lebar: "Otoritas Integritas Global — LUMEN".
+narrator @-: Kamu berjongkok dan membuka kardus itu. Isinya presentasi bergambar pohon besar. Akar bertuliskan "data". Batang bertuliskan "elite lokal". Mahkota bertuliskan "kepala negara". Dan di atasnya, kanopi lebar: "Otoritas Integritas Global — LUMEN".
 narrator: Slide berikutnya: tiga peta. Dua negara yang tidak kamu kenal, dicentang. Yang ketiga Indonesia, dengan tulisan "Pilot 3 · tertunda".
 you: Siapa dua negara itu?
 narrator @maya: Maya membuka peta di ponselnya. Satu di pesisir Afrika, satu di Samudra Hindia. Dalam tiga tahun terakhir keduanya mengganti presiden tanpa satu peluru pun, dan keduanya masuk berita selama dua hari.
