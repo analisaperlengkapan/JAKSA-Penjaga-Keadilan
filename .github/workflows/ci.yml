@@ -25,6 +25,8 @@ jobs:
           done
       - name: Validate story script and simulate playthroughs
         run: node scripts/check-story.mjs
+      - name: Check save migration
+        run: node scripts/check-save.mjs
       - name: Check images
         run: node scripts/check-media.mjs
       - name: Check PWA manifest, icons and offline file list

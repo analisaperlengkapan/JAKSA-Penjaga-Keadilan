@@ -56,6 +56,32 @@ petunjuk kepada bawahannya.
 
 ### Perbaikan
 
+- Simpanan 12.9.1 tidak lagi menampilkan atau mengulang keputusan yang salah setelah
+  enam bab mendapat keputusan baru di depannya. Riwayat dan tombol Ulangi memakai
+  ID keputusan yang stabil, dan simpanan lama dimigrasikan sekali saat dimuat.
+- Melanjutkan simpanan setelah pembaruan tidak lagi menghitung keputusan yang sudah
+  dijawab dua kali. Bab yang berubah dimulai dari keadaan sebelum keputusan pertamanya.
+- Simpanan lama yang babnya berubah dipulihkan sebelum keputusan pertama, sehingga
+  penanda baru seperti persetujuan tahanan rumah dan `nur_bertahan` ikut diterapkan.
+- Perubahan dialog yang hanya menggeser sidik bab tidak lagi memaksa bab diulang bila
+  pertanyaan, opsi, dan segmen aktif masih cocok; jawaban lama tidak dihitung dua kali.
+- Hasil keputusan mengikuti opsi yang tercatat di riwayat meskipun urutan opsi berubah.
+- Perubahan efek opsi, seperti poin atau penanda baru, memulai ulang bab supaya aturan
+  baru benar-benar diterapkan.
+- Posisi dialog dicari lewat ID baris, sehingga menghapus atau menyisipkan baris lain
+  tidak membuat pemain melewatkan dialog yang belum dibaca.
+- Simpanan lama tanpa ID baris memulai segmen dari awal, bukan memakai indeks lama
+  yang bisa sudah bergeser.
+- Simpanan yang jejaknya tidak menyimpan snapshot tidak dipindahkan ke awal bab,
+  sehingga skor dan indikator tidak menjadi kosong atau terhitung dua kali.
+- Lanjutkan tidak lagi mereset kursor sendiri di luar `prepareResume`; bila
+  pemulihan tidak aman, kursor simpanan dipakai apa adanya.
+- Epilog lama tanpa sidik naskah mulai dari baris pertama, sehingga dialog baru
+  atau yang ditulis ulang tidak terlewat setelah pembaruan. Catatan dialog
+  epilog yang diputar ulang juga dibuang dari Riwayat Bacaan.
+- Posisi pertanyaan yang dibuka lewat Ulangi tetap tersimpan saat simpanan dilanjutkan.
+- Setelah tahanan rumah disetujui di Folder DEWAN, cerita menjelaskan mengapa
+  pemeriksaan tetap dilakukan di rumah tahanan.
 - Mengetuk dialog dua kali dengan cepat tidak lagi ikut memilih jawaban yang baru muncul
   di bawah jari.
 - Latar beberapa adegan kini cocok dengan tempatnya.
@@ -67,6 +93,11 @@ petunjuk kepada bawahannya.
 - Potret Rosmini Yunus dirakit dari potret sintetis yang sudah ada di proyek ini.
 - `check:story` kini menjalankan 3000 simulasi acak per saga supaya cabang yang dalam
   tidak lolos karena kebetulan.
+- Setiap keputusan dan opsi punya ID isi yang tidak bergantung pada posisinya, dan
+  setiap bab punya sidik isi serta sidik penuh. Simpanan lama dibandingkan dengan
+  sidik build sumbernya sebelum build aktif dicap, jadi bab yang berubah tidak lolos
+  sebagai bab yang sama; `check:save` menguji migrasi 12.9.1, kursor yang masih cocok,
+  pemulihan bab yang berubah, dan posisi Ulangi di CI.
 - Perubahan ini untuk versi web. APK dan paket Windows 12.9.1 belum dibangun ulang.
 
 ## [12.9.1] - 2026-12-28

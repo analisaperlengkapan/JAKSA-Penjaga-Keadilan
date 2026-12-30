@@ -1,0 +1,728 @@
+#!/usr/bin/env node
+/*
+ * Pemeriksa migrasi dan resume simpanan JAKSA.
+ *
+ * Simpanan 12.9.1 menyimpan indeks keputusan, bukan ID. Enam bab mendapat
+ * keputusan baru di depan keputusan lamanya, jadi indeks lama harus digeser
+ * sebelum riwayat dan tombol Ulangi membacanya. Pemeriksaan ini juga memastikan
+ * resume mempertahankan kursor yang cocok dan memulihkan keadaan sebelum
+ * keputusan pertama bila babnya berubah.
+ */
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import vm from 'node:vm';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const ctx = { window: {} };
+vm.createContext(ctx);
+for (const file of ['js/vn-data.js', 'js/vn-save.js']) {
+  vm.runInContext(fs.readFileSync(path.join(ROOT, file), 'utf8'), ctx);
+}
+const D = ctx.window.VN_DATA;
+const S = ctx.window.VN_SAVE;
+const byId = Object.fromEntries(D.chapters.map((ch) => [ch.id, ch]));
+
+assert.ok(S, 'window.VN_SAVE tidak terbaca');
+assert.equal(S.legacyBuild, '7c9ad488d06a', 'build 12.9.1 berubah');
+
+// Simpanan 12.9.1: pemain sudah melewati Hasil Darah dan memilih pengintaian
+// (keputusan 0, opsi 0), lalu melanjutkan ke Shift Malam.
+const save = {
+  v: 3,
+  build: '7c9ad488d06a',
+  chapter: 5351,
+  trail: [
+    [5301, 0, 0, 0, 0, 60, 50, 10, 0, 0, 0, 0, 0],
+    [5302, 0, 0, 0, 0, 60, 50, 10, 0, 0, 0, 0, 0],
+    [5351, 0, 0, 0, 0, 60, 50, 10, 0, 0, 0, 0, 0]
+  ]
+};
+S.migrate(save, byId);
+
+const entry = save.trail[1];
+const hasilDarah = byId[5302];
+assert.equal(entry[1], 1, 'keputusan Hasil Darah tidak digeser ke pertanyaan kedua');
+assert.equal(entry[2], 0, 'opsi pengintaian berpindah');
+assert.equal(entry[13], hasilDarah.choices[1].qid, 'ID keputusan tidak dicatat');
+assert.equal(entry[14], hasilDarah.choices[1].options[0].oid, 'ID opsi tidak dicatat');
+assert.equal(save.layout, S.layout, 'penanda susunan tidak diperbarui');
+assert.equal(save.visitStart, 0, 'titik mulai kunjungan biasa berubah');
+assert.equal(save.trail[0][1], 0, 'keputusan sebelum Hasil Darah ikut digeser');
+assert.equal(save.trail[2][1], 0, 'keputusan sesudah Hasil Darah ikut digeser');
+
+const resolved = S.resolve(entry, byId);
+assert.match(resolved.choice.prompt, /Bagaimana pelakunya dicari/);
+assert.match(resolved.opt.label, /^Perbaiki pengobatannya diam-diam/);
+
+// Dimuat dua kali tidak menggeser dua kali.
+S.migrate(save, byId);
+assert.equal(save.trail[1][1], 1);
+assert.equal(save.trail[1][2], 0);
+
+// Semua bab yang mendapat keputusan baru di depan harus memakai pemetaan yang sama.
+for (const id of Object.keys(S.inserted)) {
+  const legacy = { v: 3, build: S.legacyBuild, trail: [[+id, 0, 0]] };
+  S.migrate(legacy, byId);
+  assert.equal(legacy.trail[0][1], 1, `bab ${id} tidak digeser ke keputusan kedua`);
+  const r = S.resolve(legacy.trail[0], byId);
+  assert.equal(r.choice, byId[id].choices[1], `bab ${id} menunjuk keputusan yang salah`);
+}
+
+// Bangunan sesudah perbaikan tidak boleh terkena geseran lama.
+const post = { v: 3, build: 'bangunan-baru', trail: [[5302, 0, 0]] };
+S.migrate(post, byId);
+assert.equal(post.trail[0][1], 0, 'simpanan baru ikut digeser');
+
+// Perubahan berikutnya: keputusan disisipkan di depan, ID tetap menemukan yang benar.
+const folder = byId[6403];
+const future = {
+  v: 3,
+  build: 'bangunan-masa-depan',
+  layout: S.layout,
+  trail: [[6403, 1, 0, 0, 0, 60, 50, 10, 0, 0, 0, 0, 0, folder.choices[1].qid, folder.choices[1].options[0].oid]]
+};
+const shifted = {
+  ...folder,
+  choices: [{ prompt: 'Pertanyaan baru?', qid: 'q-baru', options: [{ label: 'Opsi baru', oid: 'o-baru' }] }, ...folder.choices]
+};
+S.migrate(future, Object.fromEntries(D.chapters.map((ch) => [ch.id, ch === folder ? shifted : ch])));
+assert.equal(future.trail[0][1], 2, 'ID tidak menemukan keputusan sesudah penyisipan');
+assert.equal(future.trail[0][2], 0);
+
+// Kursor aktif 12.9.1 di Folder DEWAN ikut bergeser; pilihan lama sekarang
+// berada di keputusan kedua.
+const oldFolder = {
+  v: 3,
+  build: S.legacyBuild,
+  chapter: 6403,
+  phase: 'outcome',
+  decision: 0,
+  outcome: 0,
+  trail: [[6403, 0, 0, 0, 0, 60, 50, 10, 0, 0, 0, 0, 0]]
+};
+S.migrate(oldFolder, byId);
+assert.equal(oldFolder.decision, 1, 'kursor Folder DEWAN tidak ikut bergeser');
+assert.equal(oldFolder.trail[0][1], 1, 'jejak Folder DEWAN tidak ikut bergeser');
+assert.equal(oldFolder.visitStart, 1, 'titik mulai kunjungan lama tidak dicatat');
+
+// Build defd sudah memuat penanda tahanan rumah. Tanpa sidik pun bab yang tidak
+// berubah harus melanjutkan kursor yang cocok.
+function resumeFixture(overrides) {
+  return Object.assign({
+    v: 3,
+    build: 'defd75fefa91',
+    chapter: 6403,
+    phase: 'outcome',
+    decision: 0,
+    outcome: 0,
+    score: 10,
+    maxScore: 10,
+    integrity: 62,
+    leadership: 51,
+    threat: 10,
+    flags: ['barter_ditolak'],
+    notes: [6403],
+    visited: [6403],
+    seenCast: ['maya', 'kael'],
+    log: Array.from({ length: 6 }, (_, i) => ({ k: 'beat', w: 'narrator', t: `log ${i}` })),
+    logTotal: 6,
+    trail: [[6403, 0, 0, 0, 0, 60, 50, 10, 0, 1, 0, 2, 5]],
+    optionOrders: { '6403:0': [0, 1, 2] },
+    puzzles: {},
+    hints: {},
+    chapterFp: '',
+    chapterLogic: byId[6403].logic
+  }, overrides);
+}
+
+assert.equal(S.chapterChanged('7c9ad488d06a', byId[2401]), true, 'bab 2401 tidak terdeteksi berubah');
+assert.equal(S.chapterChanged('e839333e4241', byId[6403]), true, 'Folder DEWAN tidak terdeteksi berubah');
+assert.equal(S.chapterChanged('e839333e4241', byId[5302]), false, 'bab yang tidak berubah malah dianggap berubah');
+assert.equal(S.chapterChanged('defd75fefa91', byId[6403]), false, 'build defd tidak boleh dianggap berubah');
+assert.equal(S.chapterChanged('bangunan-tak-dikenal', byId[6403]), true, 'build asing harus dianggap berubah');
+
+const compatibleResume = resumeFixture();
+S.migrate(compatibleResume, byId);
+assert.equal(S.prepareResume(compatibleResume, byId), false, 'bab yang tidak berubah malah diulang');
+assert.equal(compatibleResume.phase, 'outcome', 'kursor hasil keputusan hilang');
+assert.equal(compatibleResume.decision, 0);
+assert.equal(compatibleResume.score, 10, 'poin simpanan berubah');
+assert.equal(compatibleResume.maxScore, 10);
+assert.deepEqual(compatibleResume.flags, ['barter_ditolak']);
+assert.equal(compatibleResume.trail.length, 1);
+assert.equal(compatibleResume.visitStart, 0);
+assert.equal(compatibleResume.chapterFp, byId[6403].fp, 'sidik bab tidak dicatat');
+
+// Dialog yang berubah menggeser sidik bab, tetapi pertanyaan dan opsi lama
+// masih sama. Kursor harus dipertahankan supaya jawaban tidak dihitung dua kali.
+const folderChoice = byId[6403].choices[0];
+const compatibleFpMismatch = resumeFixture({
+  chapterFp: 'sidik-lama',
+  chapterLogic: byId[6403].logic,
+  outcome: 2,
+  score: 2,
+  maxScore: 2,
+  integrity: 57,
+  flags: ['barter_ditolak'],
+  trail: [[6403, 0, 2, 0, 0, 60, 50, 10, 0, 1, 0, 2, 4, folderChoice.qid, folderChoice.options[2].oid]]
+});
+S.migrate(compatibleFpMismatch, byId);
+assert.equal(S.prepareResume(compatibleFpMismatch, byId), false, 'sidik berubah tetapi susunan cocok malah mengulang bab');
+assert.equal(compatibleFpMismatch.phase, 'outcome');
+assert.equal(compatibleFpMismatch.outcome, 2);
+assert.equal(compatibleFpMismatch.score, 2, 'poin lama hilang saat kursor dipertahankan');
+assert.deepEqual(compatibleFpMismatch.flags, ['barter_ditolak']);
+assert.equal(compatibleFpMismatch.trail.length, 1, 'jejak lama hilang saat kursor dipertahankan');
+assert.equal(compatibleFpMismatch.chapterFp, byId[6403].fp, 'sidik bab tidak diperbarui');
+
+// Kalau pertanyaan/opsinya sudah tidak ada, bab harus dimulai ulang dari
+// snapshot sebelum keputusan pertama dan jejak lama dibuang.
+const incompatibleFpMismatch = resumeFixture({
+  chapterFp: 'sidik-lama',
+  chapterLogic: byId[6403].logic,
+  outcome: 2,
+  score: 2,
+  maxScore: 2,
+  integrity: 57,
+  flags: ['kael_tahanan_rumah'],
+  trail: [[6403, 0, 2, 0, 0, 60, 50, 10, 0, 1, 0, 2, 4, 'qid-lama', 'oid-lama']]
+});
+S.migrate(incompatibleFpMismatch, byId);
+assert.equal(S.prepareResume(incompatibleFpMismatch, byId), true, 'opsi yang hilang tidak memulai ulang bab');
+assert.equal(incompatibleFpMismatch.phase, 'chapter');
+assert.equal(incompatibleFpMismatch.score, 0, 'poin keputusan lama tidak dibuang');
+assert.equal(incompatibleFpMismatch.maxScore, 0);
+assert.equal(incompatibleFpMismatch.integrity, 60);
+assert.deepEqual(incompatibleFpMismatch.flags, [], 'flag keputusan lama tidak dibuang');
+assert.equal(incompatibleFpMismatch.trail.length, 0, 'jejak keputusan lama tidak dibuang');
+assert.equal(incompatibleFpMismatch.chapterFp, byId[6403].fp);
+
+// Simpanan dari build sebelum sidik aturan ada. Tanpa pembanding efek, bab
+// harus dipulihkan dari snapshot agar jawaban lama tidak dihitung dua kali.
+const noLogicFingerprint = resumeFixture({
+  chapterFp: 'sidik-lama',
+  chapterLogic: undefined,
+  outcome: 2,
+  score: 2,
+  maxScore: 2,
+  integrity: 57,
+  flags: ['barter_ditolak'],
+  trail: [[6403, 0, 2, 0, 0, 60, 50, 10, 0, 1, 0, 2, 4, folderChoice.qid, folderChoice.options[2].oid]]
+});
+S.migrate(noLogicFingerprint, byId);
+assert.equal(S.prepareResume(noLogicFingerprint, byId), true, 'simpanan tanpa sidik aturan tidak dipulihkan');
+assert.equal(noLogicFingerprint.phase, 'chapter');
+assert.equal(noLogicFingerprint.score, 0);
+assert.equal(noLogicFingerprint.maxScore, 0);
+assert.equal(noLogicFingerprint.integrity, 60);
+assert.deepEqual(noLogicFingerprint.flags, []);
+assert.equal(noLogicFingerprint.trail.length, 0);
+assert.equal(noLogicFingerprint.chapterLogic, byId[6403].logic);
+
+// Build lama bisa menyimpan baris jejak tanpa snapshot. Jangan mengubah kursor
+// dan jangan membuat skor/indikator menjadi undefined.
+const shortTrail = resumeFixture({
+  build: S.legacyBuild,
+  chapterFp: '',
+  chapterLogic: undefined,
+  outcome: 0,
+  score: 10,
+  maxScore: 10,
+  integrity: 62,
+  leadership: 51,
+  threat: 10,
+  flags: ['barter_ditolak'],
+  trail: [[6403, 0, 0]]
+});
+S.migrate(shortTrail, byId);
+assert.equal(S.prepareResume(shortTrail, byId, S.legacyBuild, D.build), false, 'baris tanpa snapshot tidak boleh memindahkan kursor');
+assert.equal(shortTrail.phase, 'outcome');
+assert.equal(shortTrail.score, 10);
+assert.equal(shortTrail.integrity, 62);
+assert.equal(shortTrail.leadership, 51);
+assert.equal(shortTrail.threat, 10);
+assert.equal(shortTrail.chapterFp, byId[6403].fp);
+assert.equal(shortTrail.chapterLogic, byId[6403].logic);
+
+// Baris dengan snapshot harus dipulihkan sebelum keputusan pertama.
+const snapshotTrail = resumeFixture({
+  build: S.legacyBuild,
+  chapterFp: '',
+  chapterLogic: undefined,
+  outcome: 0,
+  score: 10,
+  maxScore: 10,
+  integrity: 62,
+  leadership: 51,
+  threat: 10,
+  flags: ['barter_ditolak'],
+  trail: [[6403, 0, 0, 0, 0, 60, 50, 10, 0, 1, 0, 2, 4, folderChoice.qid, folderChoice.options[0].oid]]
+});
+S.migrate(snapshotTrail, byId);
+assert.equal(S.prepareResume(snapshotTrail, byId, S.legacyBuild, D.build), true, 'snapshot tidak memulai ulang bab');
+assert.equal(snapshotTrail.phase, 'chapter');
+assert.equal(snapshotTrail.score, 0);
+assert.equal(snapshotTrail.maxScore, 0);
+assert.equal(snapshotTrail.integrity, 60);
+assert.equal(snapshotTrail.leadership, 50);
+assert.equal(snapshotTrail.threat, 10);
+assert.deepEqual(snapshotTrail.flags, []);
+assert.equal(snapshotTrail.trail.length, 0);
+
+// Simulasi menjawab ulang setelah pemulihan. Hasilnya harus sama dengan
+// menjawab sekali dari awal bab, bukan simpanan lama ditambah efek baru.
+function applyAnswer(s, ch, index) {
+  var choice = ch.choices[s.decision];
+  var opt = choice.options[index];
+  var snapshot = [ch.id, s.decision, index, s.score, s.maxScore, s.integrity, s.leadership, s.threat,
+    s.flags.length, s.visited.length, s.notes.length, s.seenCast.length, s.logTotal, choice.qid, opt.oid];
+  s.score += opt.points || 0;
+  s.maxScore += opt.points || 0;
+  s.integrity += opt.integrity || 0;
+  s.leadership += opt.leadership || 0;
+  s.threat += opt.threat || 0;
+  (opt.flags || []).forEach(function (f) { if (s.flags.indexOf(f) === -1) s.flags.push(f); });
+  s.trail.push(snapshot);
+}
+const freshAnswer = resumeFixture({
+  phase: 'chapter',
+  outcome: null,
+  score: 0,
+  maxScore: 0,
+  integrity: 60,
+  leadership: 50,
+  threat: 10,
+  flags: [],
+  trail: []
+});
+applyAnswer(freshAnswer, byId[6403], 0);
+applyAnswer(snapshotTrail, byId[6403], 0);
+assert.equal(snapshotTrail.score, freshAnswer.score, 'skor menjawab ulang tidak sama dengan menjawab sekali');
+assert.equal(snapshotTrail.maxScore, freshAnswer.maxScore);
+assert.equal(snapshotTrail.integrity, freshAnswer.integrity);
+assert.equal(snapshotTrail.leadership, freshAnswer.leadership);
+assert.equal(snapshotTrail.threat, freshAnswer.threat);
+assert.deepEqual(snapshotTrail.flags, freshAnswer.flags);
+assert.equal(snapshotTrail.trail.length, 1);
+assert.equal(snapshotTrail.trail[0][3], 0, 'snapshot jawaban ulang bukan keadaan awal bab');
+
+// Tanpa jawaban lama di bab ini, kursor boleh direset tetapi keadaan tidak
+// boleh berubah menjadi undefined.
+const noTrail = resumeFixture({
+  chapterFp: '',
+  chapterLogic: undefined,
+  outcome: 0,
+  score: 10,
+  maxScore: 10,
+  integrity: 62,
+  leadership: 51,
+  threat: 10,
+  flags: ['barter_ditolak'],
+  trail: []
+});
+S.migrate(noTrail, byId);
+assert.equal(S.prepareResume(noTrail, byId, S.legacyBuild, D.build), true, 'bab tanpa jawaban tidak direset');
+assert.equal(noTrail.phase, 'chapter');
+assert.equal(noTrail.decision, 0);
+assert.equal(noTrail.outcome, null);
+assert.equal(noTrail.trail.length, 0);
+assert.equal(noTrail.score, 10);
+assert.equal(noTrail.integrity, 62);
+assert.equal(noTrail.leadership, 51);
+assert.equal(noTrail.threat, 10);
+
+// Epilog: posisi lama hanya boleh dipertahankan bila sidik naskahnya terbukti
+// sama. Tanpa sidik, mulai dari baris pertama.
+const epiEnding = D.endings.find((e) => e.id === 'kajari_viral');
+assert.ok(epiEnding && epiEnding.epilogue.length > 2, 'epilog uji tidak ditemukan');
+const epiFp = S.epilogueSignature(epiEnding);
+const epiLog = [
+  { k: 'beat', w: 'narrator', t: 'dialog bab' },
+  { k: 'choice', w: 'you', t: 'pilihan bab' },
+  { k: 'epi', w: 'narrator', t: 'dialog epilog A' },
+  { k: 'epi', w: 'ningsih', t: 'dialog epilog B' },
+  { k: 'epi', w: 'hadi', t: 'dialog epilog C' }
+];
+function epiFixture(overrides) {
+  return resumeFixture(Object.assign({
+    build: S.legacyBuild,
+    phase: 'epilogue',
+    pendingEnding: epiEnding.id,
+    epi: 2
+  }, overrides));
+}
+const epiLegacy = epiFixture({
+  epiFp: undefined,
+  log: epiLog.slice(),
+  logTotal: epiLog.length
+});
+assert.equal(S.prepareResume(epiLegacy, byId, S.legacyBuild, D.build, epiEnding), false);
+assert.equal(epiLegacy.epi, 0, 'epilog lama tanpa sidik tidak diulang dari awal');
+assert.equal(epiLegacy.pendingEnding, epiEnding.id, 'akhir yang dipilih berubah');
+assert.equal(epiLegacy.score, 10, 'skor berubah saat mengulang epilog');
+assert.equal(epiLegacy.epiFp, epiFp, 'sidik epilog tidak dicatat');
+assert.deepEqual(epiLegacy.log.map((x) => x.k), ['beat', 'choice'], 'dialog bab ikut terhapus');
+assert.equal(epiLegacy.logTotal, 2, 'logTotal tidak disesuaikan dengan dialog epilog yang dibuang');
+
+const epiSame = epiFixture({
+  epiFp: epiFp,
+  log: epiLog.slice(),
+  logTotal: epiLog.length
+});
+assert.equal(S.prepareResume(epiSame, byId, S.legacyBuild, D.build, epiEnding), false);
+assert.equal(epiSame.epi, 2, 'epilog dengan sidik yang cocok malah diulang');
+assert.equal(epiSame.log.length, epiLog.length, 'riwayat epilog yang cocok ikut dibuang');
+assert.equal(epiSame.logTotal, epiLog.length, 'logTotal berubah padahal epilog tidak diulang');
+
+const epiStale = epiFixture({ epiFp: 'sidik-epilog-lama' });
+assert.equal(S.prepareResume(epiStale, byId, S.legacyBuild, D.build, epiEnding), false);
+assert.equal(epiStale.epi, 0, 'epilog dengan sidik lama tidak diulang dari awal');
+
+const epiNoProof = epiFixture({ build: D.build, epiFp: undefined });
+assert.equal(S.prepareResume(epiNoProof, byId, D.build, D.build, epiEnding), false);
+assert.equal(epiNoProof.epi, 0, 'epilog tanpa sidik harus mulai dari awal meski build sama');
+
+// Opsi kedua Folder DEWAN ditukar urutannya. Hasil harus tetap memakai opsi
+// yang tercatat di riwayat, bukan indeks lama yang sekarang menunjuk opsi lain.
+const swappedChapter = JSON.parse(JSON.stringify(byId[6403]));
+swappedChapter.fp = 'sidik-baru';
+swappedChapter.choices[1].options.reverse();
+const swappedById = Object.assign({}, byId, { 6403: swappedChapter });
+const secondChoice = byId[6403].choices[1];
+const oldTargetOption = secondChoice.options[0];
+const reorderedOutcome = resumeFixture({
+  chapterFp: 'sidik-lama',
+  chapterLogic: byId[6403].logic,
+  decision: 1,
+  outcome: 0,
+  score: 6,
+  maxScore: 6,
+  trail: [
+    [6403, 0, 0, 0, 0, 60, 50, 10, 0, 1, 0, 2, 4, folderChoice.qid, folderChoice.options[0].oid],
+    [6403, 1, 0, 0, 0, 62, 51, 10, 1, 1, 1, 1, 2, secondChoice.qid, oldTargetOption.oid]
+  ]
+});
+S.migrate(reorderedOutcome, swappedById);
+assert.equal(S.prepareResume(reorderedOutcome, swappedById), false, 'opsi yang ditukar malah mengulang bab');
+assert.equal(reorderedOutcome.outcome, 1, 'indeks hasil tidak mengikuti opsi lama');
+assert.equal(swappedChapter.choices[1].options[reorderedOutcome.outcome].oid, oldTargetOption.oid);
+assert.equal(swappedChapter.choices[1].options[reorderedOutcome.outcome].next, 6451);
+assert.equal(reorderedOutcome.trail[1][2], 1, 'indeks jejak tidak ikut dipetakan');
+
+// Label dan oid tetap, tetapi efek opsi berubah. Simpanan harus dimulai ulang
+// supaya poin/penanda baru benar-benar diterapkan.
+const changedLogic = resumeFixture({
+  chapterFp: 'sidik-lama',
+  chapterLogic: 'logic-lama',
+  outcome: 2,
+  score: 2,
+  maxScore: 2,
+  integrity: 57,
+  flags: ['kael_tahanan_rumah'],
+  trail: [[6403, 0, 2, 0, 0, 60, 50, 10, 0, 1, 0, 2, 4, folderChoice.qid, folderChoice.options[2].oid]]
+});
+S.migrate(changedLogic, byId);
+assert.equal(S.prepareResume(changedLogic, byId), true, 'efek opsi yang berubah tidak memulai ulang bab');
+assert.equal(changedLogic.phase, 'chapter');
+assert.equal(changedLogic.score, 0);
+assert.equal(changedLogic.maxScore, 0);
+assert.equal(changedLogic.integrity, 60);
+assert.deepEqual(changedLogic.flags, []);
+assert.equal(changedLogic.trail.length, 0);
+assert.equal(changedLogic.chapterLogic, byId[6403].logic);
+
+// Baris pembuka dihapus. Baris yang sedang dibuka harus dicari lewat bid, bukan
+// indeks lama yang kini menunjuk baris berikutnya.
+const trimmedChapter = JSON.parse(JSON.stringify(byId[6403]));
+const originalBeats = byId[6403].beats;
+trimmedChapter.beats.shift();
+trimmedChapter.fp = 'sidik-baru';
+const trimmedById = Object.assign({}, byId, { 6403: trimmedChapter });
+const shiftedBeat = resumeFixture({
+  chapterFp: 'sidik-lama',
+  chapterLogic: byId[6403].logic,
+  phase: 'dialogue',
+  seg: 'open',
+  beat: 1,
+  beatId: originalBeats[1].bid,
+  decision: 0,
+  outcome: null,
+  trail: []
+});
+S.migrate(shiftedBeat, trimmedById);
+assert.equal(S.prepareResume(shiftedBeat, trimmedById), false, 'baris dialog yang bergeser malah mengulang bab');
+assert.equal(shiftedBeat.beat, 0, 'baris dialog yang sama tidak ditemukan');
+assert.equal(shiftedBeat.beatId, trimmedChapter.beats[0].bid, 'ID baris tidak diperbarui');
+
+// Baris baru disisipkan sebelum posisi simpan. Jangan lompat ke baris lama;
+// mulai dari awal segmen agar baris baru ikut dibaca.
+const insertedChapter = JSON.parse(JSON.stringify(byId[6403]));
+insertedChapter.beats.unshift({ who: 'narrator', text: 'Baris pembuka baru.', bid: 'bid-baru' });
+insertedChapter.fp = 'sidik-baru';
+const insertedById = Object.assign({}, byId, { 6403: insertedChapter });
+const insertedBeat = resumeFixture({
+  chapterFp: 'sidik-lama',
+  chapterLogic: byId[6403].logic,
+  phase: 'dialogue',
+  seg: 'open',
+  beat: 1,
+  beatId: originalBeats[1].bid,
+  decision: 0,
+  outcome: null,
+  trail: []
+});
+S.migrate(insertedBeat, insertedById);
+assert.equal(S.prepareResume(insertedBeat, insertedById), false, 'baris baru malah melewati dialog');
+assert.equal(insertedBeat.beat, 0);
+assert.equal(insertedBeat.beatId, 'bid-baru');
+
+// Simpanan lama belum punya chapterFp maupun beatId. Tanpa identitas baris,
+// mulai dari awal segmen daripada memakai indeks yang bisa sudah bergeser.
+const legacyBeat = resumeFixture({
+  build: D.build,
+  chapterFp: '',
+  chapterLogic: undefined,
+  phase: 'dialogue',
+  seg: 'open',
+  beat: 1,
+  beatId: undefined,
+  decision: 0,
+  outcome: null,
+  trail: []
+});
+S.migrate(legacyBeat, trimmedById);
+assert.equal(S.prepareResume(legacyBeat, trimmedById, D.build, D.build), false, 'simpanan tanpa identitas baris malah mengulang bab');
+assert.equal(legacyBeat.beat, 0, 'simpanan tanpa identitas baris memakai indeks lama');
+assert.equal(legacyBeat.beatId, trimmedChapter.beats[0].bid);
+
+// Build e839 menambahkan penanda kael_tahanan_rumah pada opsi yang sudah ada.
+// Bab 6403 harus dipulihkan supaya penanda itu ikut diterapkan saat dijawab ulang.
+const e839Reject = resumeFixture({ build: 'e839333e4241' });
+S.migrate(e839Reject, byId);
+assert.equal(S.prepareResume(e839Reject, byId), true, 'Folder DEWAN yang berubah tidak dimulai ulang');
+assert.equal(e839Reject.phase, 'chapter');
+assert.equal(e839Reject.decision, 0);
+assert.equal(e839Reject.score, 0, 'poin penolakan lama tidak dibuang');
+assert.deepEqual(e839Reject.flags, [], 'flag penolakan lama tidak dibuang');
+assert.equal(e839Reject.trail.length, 0, 'jejak penolakan lama tidak dibuang');
+assert.equal(e839Reject.visitStart, 0);
+
+const e839HouseArrest = resumeFixture({
+  build: 'e839333e4241',
+  outcome: 2,
+  score: 2,
+  maxScore: 2,
+  integrity: 57,
+  flags: [],
+  trail: [[6403, 0, 2, 0, 0, 60, 50, 10, 0, 1, 0, 2, 4]],
+  log: Array.from({ length: 5 }, (_, i) => ({ k: 'beat', w: 'narrator', t: `log ${i}` })),
+  logTotal: 5
+});
+S.migrate(e839HouseArrest, byId);
+const e839OriginBuild = e839HouseArrest.build;
+// Aplikasi menimpa build aktif sebelum resume; build asal tetap dipakai untuk
+// mendeteksi perubahan bab supaya simpanan lama tidak lolos begitu saja.
+e839HouseArrest.build = 'defd75fefa91';
+assert.equal(S.prepareResume(e839HouseArrest, byId, e839OriginBuild, 'defd75fefa91'), true, 'persetujuan tahanan rumah lama tidak dimulai ulang');
+assert.equal(e839HouseArrest.build, 'defd75fefa91', 'build aktif tidak dicap sesudah resume');
+assert.equal(e839HouseArrest.phase, 'chapter');
+assert.equal(e839HouseArrest.score, 0);
+assert.deepEqual(e839HouseArrest.flags, [], 'flag persetujuan lama tidak dibuang');
+assert.equal(e839HouseArrest.trail.length, 0);
+assert.ok(byId[6403].choices[0].options[2].flags.includes('kael_tahanan_rumah'), 'opsi tahanan rumah tidak menambah penanda');
+
+// Simpanan 12.9.1 di bab 2401 juga kehilangan nur_bertahan bila melanjutkan
+// hasil lama tanpa menjalankan ulang pilihan.
+const legacy2401 = resumeFixture({
+  build: '7c9ad488d06a',
+  chapter: 2401,
+  phase: 'outcome',
+  decision: 1,
+  outcome: 0,
+  score: 20,
+  maxScore: 20,
+  integrity: 64,
+  leadership: 53,
+  flags: [],
+  notes: [2401],
+  visited: [2401],
+  seenCast: ['rosmini'],
+  log: Array.from({ length: 5 }, (_, i) => ({ k: 'beat', w: 'narrator', t: `log ${i}` })),
+  logTotal: 5,
+  trail: [
+    [2401, 0, 0, 0, 0, 60, 50, 10, 0, 1, 0, 1, 2],
+    [2401, 1, 0, 10, 10, 62, 51, 10, 0, 1, 1, 2, 4]
+  ],
+  optionOrders: { '2401:0': [0, 1, 2], '2401:1': [0, 1, 2] },
+  puzzles: { '2401:0': 1 }
+});
+S.migrate(legacy2401, byId);
+assert.equal(S.prepareResume(legacy2401, byId), true, 'bab 2401 yang berubah tidak dimulai ulang');
+assert.equal(legacy2401.phase, 'chapter');
+assert.equal(legacy2401.score, 0, 'poin draf lama tidak dibuang');
+assert.deepEqual(legacy2401.flags, [], 'flag draf lama tidak dibuang');
+assert.equal(legacy2401.trail.length, 0);
+assert.ok(byId[2401].choices[1].options[0].flags.includes('nur_bertahan'), 'opsi tolak kedua draf tidak menambah nur_bertahan');
+
+// Simpanan yang terlanjur dimulai ulang oleh build lama: kursor di awal bab,
+// tetapi jejak dan poin keputusan lama masih ada. Replay harus mulai bersih.
+const buggyResume = resumeFixture({
+  phase: 'chapter',
+  decision: 0,
+  outcome: 0,
+  log: Array.from({ length: 8 }, (_, i) => ({ k: 'beat', w: 'narrator', t: `log ${i}` })),
+  logTotal: 8,
+  flags: ['barter_ditolak', 'kael_tahanan_rumah'],
+  notes: [6403],
+  seenCast: ['maya', 'kael', 'bagas'],
+  trail: [[6403, 0, 0, 0, 0, 60, 50, 10, 0, 1, 0, 2, 5]]
+});
+assert.equal(S.prepareResume(buggyResume, byId), true, 'jejak lama tidak dibuang');
+assert.equal(buggyResume.phase, 'chapter');
+assert.equal(buggyResume.decision, 0);
+assert.equal(buggyResume.outcome, null);
+assert.equal(buggyResume.score, 0, 'poin sebelum keputusan tidak dipulihkan');
+assert.equal(buggyResume.maxScore, 0);
+assert.equal(buggyResume.integrity, 60);
+assert.equal(buggyResume.leadership, 50);
+assert.equal(buggyResume.threat, 10);
+assert.deepEqual(buggyResume.flags, [], 'flag keputusan lama tidak dibuang');
+assert.equal(buggyResume.trail.length, 0, 'jejak keputusan lama tidak dibuang');
+assert.equal(buggyResume.notes.length, 0);
+assert.equal(buggyResume.seenCast.length, 2);
+assert.equal(buggyResume.log.length, 5);
+assert.equal(buggyResume.logTotal, 5);
+assert.equal(buggyResume.chapterFp, byId[6403].fp);
+
+// Bab yang berubah: pulihkan snapshot sebelum keputusan pertama, buang
+// keputusan sesudahnya, dan bersihkan teka-teki/urutan opsi bab itu.
+const changedChapter = resumeFixture({
+  build: 'bangunan-berubah',
+  phase: 'outcome',
+  decision: 1,
+  outcome: 0,
+  score: 20,
+  maxScore: 20,
+  integrity: 59,
+  leadership: 51,
+  threat: 10,
+  flags: ['barter_ditolak', 'kael_tahanan_rumah'],
+  notes: [6403],
+  visited: [6403],
+  seenCast: ['maya', 'kael'],
+  log: Array.from({ length: 10 }, (_, i) => ({ k: 'beat', w: 'narrator', t: `log ${i}` })),
+  logTotal: 10,
+  trail: [
+    [6403, 0, 0, 0, 0, 60, 50, 10, 0, 1, 0, 2, 5],
+    [6403, 1, 0, 10, 10, 62, 51, 10, 1, 1, 1, 3, 8]
+  ],
+  chapterFp: 'sidik-lama',
+  optionOrders: { '6403:0': [0, 1, 2], '6403:1': [0, 1], '5302:0': [0, 1] },
+  puzzles: { '6403:0': 1, '5302:0': 1 }
+});
+assert.equal(S.prepareResume(changedChapter, byId), true, 'bab berubah tidak dimulai ulang');
+assert.equal(changedChapter.phase, 'chapter');
+assert.equal(changedChapter.decision, 0);
+assert.equal(changedChapter.outcome, null);
+assert.equal(changedChapter.score, 0);
+assert.equal(changedChapter.maxScore, 0);
+assert.equal(changedChapter.integrity, 60);
+assert.equal(changedChapter.leadership, 50);
+assert.equal(changedChapter.threat, 10);
+assert.deepEqual(changedChapter.flags, []);
+assert.equal(changedChapter.trail.length, 0);
+assert.equal(changedChapter.notes.length, 0);
+assert.equal(changedChapter.visited.length, 1);
+assert.equal(changedChapter.seenCast.length, 2);
+assert.equal(changedChapter.log.length, 5);
+assert.equal(changedChapter.logTotal, 5);
+assert.deepEqual(changedChapter.puzzles, {});
+assert.deepEqual(changedChapter.optionOrders, { '5302:0': [0, 1] });
+assert.equal(changedChapter.visitStart, 0);
+assert.equal(changedChapter.chapterFp, byId[6403].fp);
+
+// Ulangi ke keputusan lama yang tidak punya entri pembuka baru: kunjungan
+// dimulai dari keputusan 1, jadi validasi harus memakai titik mulai itu.
+const rewindSave = resumeFixture({
+  build: D.build,
+  chapter: 5302,
+  chapterFp: byId[5302].fp,
+  phase: 'choice',
+  decision: 1,
+  outcome: null,
+  score: 0,
+  maxScore: 0,
+  integrity: 60,
+  leadership: 50,
+  threat: 10,
+  flags: [],
+  notes: [],
+  visited: [5302],
+  seenCast: [],
+  log: [],
+  logTotal: 0,
+  trail: [],
+  visitStart: 1,
+  optionOrders: {},
+  puzzles: {}
+});
+S.migrate(rewindSave, byId);
+assert.equal(S.prepareResume(rewindSave, byId), false, 'pertanyaan lama sesudah Ulangi malah mengulang bab');
+assert.equal(rewindSave.phase, 'choice');
+assert.equal(rewindSave.decision, 1);
+assert.equal(rewindSave.visitStart, 1);
+assert.equal(rewindSave.trail.length, 0);
+
+const rewindAnswered = Object.assign({}, rewindSave, {
+  phase: 'outcome',
+  outcome: 0,
+  score: 4,
+  maxScore: 4,
+  integrity: 58,
+  trail: [[5302, 1, 0, 0, 0, 60, 50, 10, 0, 1, 0, 1, 2]]
+});
+S.migrate(rewindAnswered, byId);
+assert.equal(S.prepareResume(rewindAnswered, byId), false, 'jawaban sesudah Ulangi malah dibuang');
+assert.equal(rewindAnswered.phase, 'outcome');
+assert.equal(rewindAnswered.decision, 1);
+assert.equal(rewindAnswered.trail.length, 1);
+assert.equal(rewindAnswered.score, 4);
+
+const duplicateRewrite = Object.assign({}, rewindAnswered, {
+  trail: [rewindAnswered.trail[0], rewindAnswered.trail[0]]
+});
+S.migrate(duplicateRewrite, byId);
+assert.equal(S.prepareResume(duplicateRewrite, byId), true, 'jawaban ganda sesudah Ulangi tidak dibuang');
+assert.equal(duplicateRewrite.phase, 'chapter');
+assert.equal(duplicateRewrite.score, 0);
+assert.equal(duplicateRewrite.trail.length, 0);
+assert.equal(duplicateRewrite.visitStart, 0);
+
+const normalDuplicate = Object.assign({}, rewindSave, {
+  visitStart: 0,
+  phase: 'choice',
+  decision: 2,
+  trail: [
+    [5302, 0, 0, 0, 0, 60, 50, 10, 0, 1, 0, 1, 2],
+    [5302, 0, 0, 0, 0, 60, 50, 10, 0, 1, 0, 1, 2]
+  ]
+});
+S.migrate(normalDuplicate, byId);
+assert.equal(S.prepareResume(normalDuplicate, byId), true, 'jejak ganda pada kunjungan biasa tidak dibuang');
+assert.equal(normalDuplicate.phase, 'chapter');
+
+const inferredRewind = {
+  v: 3,
+  build: 'defd75fefa91',
+  chapter: 5302,
+  phase: 'choice',
+  decision: 1,
+  trail: []
+};
+S.migrate(inferredRewind, byId);
+assert.equal(inferredRewind.visitStart, 1, 'titik mulai Ulangi tidak diisi dari kursor');
+assert.equal(S.prepareResume(inferredRewind, byId), false, 'simpanan Ulangi tanpa titik mulai tidak dilanjutkan');
+
+console.log('OK: migrasi simpanan 12.9.1, ID keputusan stabil, dan resume tidak menghitung ganda.');

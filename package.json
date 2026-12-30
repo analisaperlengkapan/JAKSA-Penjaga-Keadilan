@@ -13,6 +13,7 @@
     "build:story": "node scripts/build-story.mjs && node scripts/build-pwa.mjs",
     "build:pwa": "node scripts/build-pwa.mjs",
     "check:story": "node scripts/check-story.mjs",
+    "check:save": "node scripts/check-save.mjs",
     "check:media": "node scripts/check-media.mjs",
     "check:pwa": "node scripts/build-pwa.mjs --periksa"
   },

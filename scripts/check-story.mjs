@@ -80,16 +80,32 @@ function targetOk(t, where) {
   if (t.end && !endingById.has(t.end)) problem(`${where}: ending ${t.end} tidak ada`);
   if (t.fin && !pools[t.fin]) problem(`${where}: pool ending ${t.fin} tidak ada`);
 }
+const chapterFps = new Set();
+const chapterSigs = new Set();
 for (const ch of D.chapters) {
   const where = `bab ${ch.id}`;
+  if (!ch.fp) problem(`${where}: fp kosong`);
+  else if (chapterFps.has(ch.fp)) problem(`${where}: fp ganda`);
+  chapterFps.add(ch.fp);
+  if (!ch.sig) problem(`${where}: sig kosong`);
+  else if (chapterSigs.has(ch.sig)) problem(`${where}: sig ganda`);
+  chapterSigs.add(ch.sig);
   targetOk(ch, where);
   (ch.routes || []).forEach((r) => targetOk(r, `${where} (rute)`));
   if (allBeats(ch).some((b) => b.who !== 'narrator' && b.who !== 'you' && !D.cast[b.who])) problem(`${where}: tokoh tidak dikenal`);
+  const qids = new Set();
   (ch.choices || []).forEach((choice, di) => {
+    if (!choice.qid) problem(`${where} keputusan ${di + 1}: qid kosong`);
+    else if (qids.has(choice.qid)) problem(`${where} keputusan ${di + 1}: qid ganda`);
+    qids.add(choice.qid);
     if (choice.options.length < 2) problem(`${where} keputusan ${di + 1}: kurang dari dua opsi`);
     if (!choice.options.some((o) => !o.if)) problem(`${where} keputusan ${di + 1}: tidak ada opsi tanpa syarat`);
+    const oids = new Set();
     choice.options.forEach((o, oi) => {
       const w = `${where} keputusan ${di + 1} opsi ${oi + 1}`;
+      if (!o.oid) problem(`${w}: oid kosong`);
+      else if (oids.has(o.oid)) problem(`${w}: oid ganda`);
+      oids.add(o.oid);
       targetOk(o, w);
       (o.routes || []).forEach((r) => targetOk(r, `${w} (rute)`));
       if (!o.outcome || !o.why) problem(`${w}: hasil (>) atau alasan (!) kosong`);

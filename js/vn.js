@@ -51,6 +51,7 @@
       beat: 0,
       seg: 'open',
       decision: 0,
+      visitStart: 0,
       score: 0,
       maxScore: 0,
       integrity: stats.integrity,
@@ -70,12 +71,15 @@
       puzzles: {},
       hints: {},
       build: D.build || '',
+      layout: window.VN_SAVE ? window.VN_SAVE.layout : 2,
       outcome: null,
       lastDelta: null,
       pendingEnding: null,
       epi: 0,
       name: name || D.defaultName || 'Arka',
-      startSaga: saga.number
+      startSaga: saga.number,
+      beatId: '',
+      chapterLogic: ''
     };
   }
 
@@ -398,11 +402,22 @@
   /* ------------------------------------------------------------------ *
    * Simpan & muat
    * ------------------------------------------------------------------ */
+  function activeBeatId() {
+    if (state.phase !== 'dialogue') return '';
+    var beat = beatsOf(chapter(), state.seg)[state.beat];
+    return beat && beat.bid || '';
+  }
   function save() {
     try {
       var copy = {};
       for (var k in state) if (Object.prototype.hasOwnProperty.call(state, k)) copy[k] = state[k];
       copy.log = state.log.slice(-80);
+      var current = byId[state.chapter];
+      copy.chapterFp = current ? current.fp || '' : '';
+      copy.chapterLogic = current ? current.logic || '' : '';
+      copy.beatId = activeBeatId();
+      copy.epiFp = state.pendingEnding && window.VN_SAVE && window.VN_SAVE.epilogueSignature
+        ? window.VN_SAVE.epilogueSignature(endingById[state.pendingEnding]) : '';
       localStorage.setItem(storeKey(SAVE_BASE), JSON.stringify(copy));
       return true;
     } catch (e) { return false; }
@@ -413,7 +428,10 @@
       if (!raw) return null;
       var s = JSON.parse(raw);
       if (!s || s.v !== 3 || !byId[s.chapter]) return null;
+      var originBuild = s.build;
       var sameBuild = s.build === (D.build || '');
+      // Migrasi harus membaca build lama sebelum nilai bawaan menimpa penanda susunannya.
+      if (window.VN_SAVE) window.VN_SAVE.migrate(s, byId);
       var base = freshState(s.startSaga || 1, s.name);
       for (var k in base) if (Object.prototype.hasOwnProperty.call(base, k) && s[k] == null) s[k] = base[k];
       if (!Array.isArray(s.flags)) s.flags = [];
@@ -424,15 +442,15 @@
       if (typeof s.optionOrders !== 'object' || !s.optionOrders) s.optionOrders = {};
       if (typeof s.puzzles !== 'object' || !s.puzzles) s.puzzles = {};
       if (typeof s.hints !== 'object' || !s.hints) s.hints = {};
+      if (window.VN_SAVE && window.VN_SAVE.prepareResume) {
+        // Bab yang masih cocok melanjutkan kursor; bab yang berubah dipulihkan
+        // ke keadaan sebelum keputusan pertamanya agar tidak dihitung dua kali.
+        // Bandingkan dengan build asal simpanan, sebelum build aktif menimpanya.
+        var _prep = window.VN_SAVE.prepareResume(s, byId, originBuild, D.build || '', endingById[s.pendingEnding]);
+        if (_prep) s.optionOrders = {};
+      }
       if (!sameBuild) {
-        // Susunan bab berubah sejak disimpan: ulangi bab ini dari awal supaya nomor keputusan tetap cocok.
         s.build = D.build || '';
-        s.optionOrders = {};
-        if (s.phase === 'choice' || s.phase === 'outcome' || s.phase === 'dialogue') {
-          s.phase = 'chapter'; s.beat = 0; s.seg = 'open'; s.decision = 0; s.outcome = null; s.lastDelta = null;
-        } else if (s.phase === 'epilogue') {
-          s.epi = 0;
-        }
       }
       if (s.pendingEnding && !endingById[s.pendingEnding]) s.pendingEnding = null;
       return s;
@@ -693,6 +711,7 @@
     state.beat = 0;
     state.seg = 'open';
     state.decision = 0;
+    state.visitStart = 0;
     state.outcome = null;
     clearAuto();
     enterSpot();
@@ -943,13 +962,23 @@
    * ------------------------------------------------------------------ */
   // Catat keadaan tepat sebelum memilih. Daftar-daftar di status hanya bertambah, jadi cukup panjangnya yang disimpan.
   function markDecision(ch, index) {
+    var choice = choicesOf(ch)[state.decision];
+    var opt = choice && choice.options[index];
     state.trail.push([ch.id, state.decision, index, state.score, state.maxScore, state.integrity, state.leadership, state.threat,
-      state.flags.length, state.visited.length, state.notes.length, state.seenCast.length, state.logTotal]);
+      state.flags.length, state.visited.length, state.notes.length, state.seenCast.length, state.logTotal,
+      choice ? choice.qid || '' : '', opt ? opt.oid || '' : '']);
   }
   // Keputusan di jejak ke-n; kosong bila babnya sudah berubah di versi baru.
   function decisionAt(n) {
     var t = state.trail[n];
-    var ch = t && byId[t[0]];
+    if (!t) return null;
+    var r = window.VN_SAVE && window.VN_SAVE.resolve(t, byId);
+    if (r) {
+      t[1] = r.decision;
+      t[2] = r.option;
+      return { ch: r.ch, choice: r.choice, opt: r.opt };
+    }
+    var ch = byId[t[0]];
     var choice = ch && choicesOf(ch)[t[1]];
     var opt = choice && choice.options[t[2]];
     return opt ? { ch: ch, choice: choice, opt: opt } : null;
@@ -975,6 +1004,14 @@
     state.log.splice(Math.max(0, state.log.length - (state.logTotal - t[12])));
     state.logTotal = t[12] - (state.log.length ? 0 : 1); // riwayat habis: pertanyaannya dicatat ulang
     state.trail.length = n;
+    var visitStart = t[1];
+    var current = chapter();
+    for (var i = state.trail.length - 1; i >= 0; i -= 1) {
+      var x = state.trail[i];
+      if (!x || x[0] !== current.id) break;
+      visitStart = x[1];
+    }
+    state.visitStart = visitStart;
     state.rewinds += 1;
     var kept = {};
     state.trail.forEach(function (x) { kept[x[0] + ':' + x[1]] = true; });
@@ -1678,6 +1715,7 @@
     lastSpeaker = null;
     showScreen('screen-game');
     var ch = chapter();
+    state.chapterLogic = ch.logic || '';
     clearActors();
     preloadChapter(ch);
     enterSpot();

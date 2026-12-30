@@ -761,6 +761,54 @@ data.endings.forEach((e) => {
 
 data.chapters.forEach((ch) => { delete ch._where; });
 
+/* ---------- ID keputusan yang stabil ---------- */
+// Jejak simpanan lama memakai indeks posisi, yang bergeser bila keputusan disisipkan
+// di depannya. ID ini mengikuti isi, jadi riwayat tetap menunjuk pilihan yang sama.
+const stableId = (parts) => crypto.createHash('sha1').update(parts.join('\u0000')).digest('hex').slice(0, 10);
+data.chapters.forEach((ch) => {
+  // Sidik isi tanpa ID keputusan, dipakai untuk membandingkan simpanan lama.
+  var sig = stableId(['s', JSON.stringify(ch)]);
+  ch.choices.forEach((choice) => {
+    choice.qid = stableId(['q', ch.id, choice.prompt]);
+    choice.options.forEach((opt) => { opt.oid = stableId(['o', choice.qid, opt.label]); });
+  });
+  // Sidik per bab agar simpanan bisa membedakan perubahan global dari perubahan
+  // bab yang sedang dibuka.
+  ch.fp = stableId(['f', JSON.stringify(ch)]);
+  ch.sig = sig;
+  // Aturan/efek keputusan, tanpa dialog dan tanpa urutan opsi. Dipakai untuk
+  // memutuskan apakah hasil simpanan masih sah setelah naskah berubah.
+  ch.logic = stableId(['l', JSON.stringify({
+    id: ch.id,
+    next: ch.next == null ? null : ch.next,
+    end: ch.end || null,
+    routes: ch.routes || [],
+    choices: ch.choices.map((choice) => ({
+      qid: choice.qid,
+      if: choice.if || null,
+      options: (choice.options || []).slice().sort((a, b) => String(a.oid).localeCompare(String(b.oid))).map((opt) => ({
+        oid: opt.oid,
+        points: opt.points || 0,
+        integrity: opt.integrity || 0,
+        leadership: opt.leadership || 0,
+        threat: opt.threat || 0,
+        flags: (opt.flags || []).slice().sort(),
+        if: opt.if || null,
+        next: opt.next == null ? null : opt.next,
+        end: opt.end || null,
+        fin: opt.fin || null,
+        routes: opt.routes || []
+      }))
+    })).sort((a, b) => String(a.qid).localeCompare(String(b.qid)))
+  })]);
+});
+// ID baris dialog stabil terhadap penyisipan/penghapusan baris lain.
+data.chapters.forEach((ch) => {
+  allBeats(ch).forEach((beat) => {
+    beat.bid = stableId(['b', ch.id, beat.who || '', beat.text || '']);
+  });
+});
+
 /* ---------- laporan ---------- */
 const stats = {
   sagas: data.sagas.length,
