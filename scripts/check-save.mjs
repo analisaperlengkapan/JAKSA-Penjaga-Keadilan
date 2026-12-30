@@ -199,6 +199,28 @@ assert.deepEqual(incompatibleFpMismatch.flags, [], 'flag keputusan lama tidak di
 assert.equal(incompatibleFpMismatch.trail.length, 0, 'jejak keputusan lama tidak dibuang');
 assert.equal(incompatibleFpMismatch.chapterFp, byId[6403].fp);
 
+// Simpanan dari build sebelum sidik aturan ada. Tanpa pembanding efek, bab
+// harus dipulihkan dari snapshot agar jawaban lama tidak dihitung dua kali.
+const noLogicFingerprint = resumeFixture({
+  chapterFp: 'sidik-lama',
+  chapterLogic: undefined,
+  outcome: 2,
+  score: 2,
+  maxScore: 2,
+  integrity: 57,
+  flags: ['barter_ditolak'],
+  trail: [[6403, 0, 2, 0, 0, 60, 50, 10, 0, 1, 0, 2, 4, folderChoice.qid, folderChoice.options[2].oid]]
+});
+S.migrate(noLogicFingerprint, byId);
+assert.equal(S.prepareResume(noLogicFingerprint, byId), true, 'simpanan tanpa sidik aturan tidak dipulihkan');
+assert.equal(noLogicFingerprint.phase, 'chapter');
+assert.equal(noLogicFingerprint.score, 0);
+assert.equal(noLogicFingerprint.maxScore, 0);
+assert.equal(noLogicFingerprint.integrity, 60);
+assert.deepEqual(noLogicFingerprint.flags, []);
+assert.equal(noLogicFingerprint.trail.length, 0);
+assert.equal(noLogicFingerprint.chapterLogic, byId[6403].logic);
+
 // Opsi kedua Folder DEWAN ditukar urutannya. Hasil harus tetap memakai opsi
 // yang tercatat di riwayat, bukan indeks lama yang sekarang menunjuk opsi lain.
 const swappedChapter = JSON.parse(JSON.stringify(byId[6403]));
