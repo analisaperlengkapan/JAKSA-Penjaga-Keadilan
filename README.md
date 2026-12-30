@@ -17,14 +17,14 @@ terungkap ketika kamu sampai di sana.
 - **7 saga**, **32 akta**, **220 bab** (168 bab utama dan 52 cabang)
 - **17 jenjang jabatan**, dimulai dari calon jaksa, dengan mutasi antarsatuan
   kerja
-- **292 keputusan** dengan **792 pilihan**, masing-masing dengan akibat dan
+- **303 keputusan** dengan **825 pilihan**, masing-masing dengan akibat dan
   penjelasan hukum
 - **14 teka-teki berlampiran**: tabel data asli perkara yang harus dihitung
   sendiri, dengan petunjuk opsional
 - **75 akhir**: 46 akhir cepat, 20 akhir saga, dan 9 akhir final, masing-masing
   sebuah adegan dengan tempat, waktu, dan percakapannya sendiri
-- **145 bukti**, **126 tokoh**, **84 istilah** glosarium, **35 rujukan** hukum
-- Sekitar **120 ribu kata** naskah, ditulis dalam format teks di `story/`
+- **145 bukti**, **126 tokoh**, **87 istilah** glosarium, **35 rujukan** hukum
+- Sekitar **128 ribu kata** naskah, ditulis dalam format teks di `story/`
 - **Adegan yang menanggapi pilihanmu**: tokoh utama ikut bicara, lawan bicaranya
   menjawab, dan banyak bab ditutup kejadian yang menarik ke bab berikutnya
 - **Pilihan lama yang kembali**: hampir setiap keputusan disinggung lagi di bab
@@ -300,9 +300,9 @@ dan integritas rendah. Pemeriksaan ini juga menghitung ulang jawaban setiap
 teka-teki langsung dari tabelnya (`scripts/check-puzzles.mjs`) dan menjaga agar
 jawaban terbaik tidak bisa ditebak dari panjang teksnya. Perkenalan tokoh juga
 dijaga: nama dan jabatan tidak dijelaskan dua kali, dan "Jaksa Muda" hanya
-dipakai sebagai pangkat (III/d). Pada versi 12.9.1
+dipakai sebagai pangkat (III/d). Pada naskah saat ini
 seluruh 220 bab dan 75 akhir dapat dicapai, dan jalur terbaik dari Saga I sampai
-akhir final bernilai 2730/2730 poin.
+akhir final bernilai 2820/2820 poin.
 
 ### Tanda tangan rilis
 

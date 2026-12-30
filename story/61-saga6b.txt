@@ -402,6 +402,22 @@ narrator [?sita_kapal_sah]: Catatan rantai penguasaannya sudah sembilan belas ba
 narrator [!b_folder_dewan]: Diska dari kapal riset itu tidak pernah disita dengan baik. Yang tersisa hanya potongan metadata: tanggal-tanggal rapat, tujuh peserta, dan satu kata yang berulang, "Penenun".
 you: Apa yang belum kita coba?
 maya: Bertanya, Pak. Selama berbulan-bulan kita bertanya kepada mesinnya. Belum kepada orangnya.
+bagas [?bagas_pulih ?b_folder_dewan]: Saya sudah coba semua yang biasa dipakai orang, Pak. Tanggal lahir, nama anak, nama kapal. Dulu ada folder yang terbuka dengan nama panggilan istri. (menggosok matanya) Yang ini dikunci orang yang tidak punya siapa-siapa. Atau cuma punya satu.
+siber [!bagas_pulih ?b_folder_dewan]: Kami sudah coba semua yang biasa dipakai orang, Pak. Tanggal lahir, nama anak, nama kapal. Yang mengunci ini tidak memakai kebiasaan orang. Ia memakai kebiasaan satu orang.
+narrator @-: Pagi itu datang surat dari pengacara para terdakwa kapal riset. Kliennya "mungkin mengingat sesuatu" tentang rapat-rapat itu, bila statusnya diubah menjadi tahanan rumah. Batas jawabannya hari Jumat.
+? Sebuah kunci ditawarkan dengan harga. Apa jawabanmu?
+* [10 i+2 l+1 +barter_ditolak] Tolak tawar-menawarnya. Bila kliennya mau bekerja sama, ada jalur saksi pelaku, dan keringanannya diputus hakim.
+> Suratmu tiga baris. Pengacaranya menelepon dua kali untuk memastikan memang cuma tiga. Hari Jumat lewat, dan hari Senin kliennya bertanya apa saja syarat menjadi saksi pelaku.
+! Kerja sama tersangka dihargai melalui mekanisme yang sah dan dinilai hakim. Status penahanan bukan alat tukar untuk sebuah keterangan.
+< you: Tulis bahwa kami menghargai ingatannya. Yang tidak kami jual adalah kunci selnya.
+* [4 l-1] Minta satu contoh dulu. Kalau satu rekaman saja terbukti bisa dibuka, tahanan rumah layak dipertimbangkan.
+> Contohnya datang: tiga detik suara orang berdeham. Pengacaranya kini punya surat bahwa Kejaksaan pernah menawar.
+! Menawar status penahanan dengan imbalan informasi membuka tuduhan bahwa keterangan itu dibeli, dan melemahkan nilainya di sidang.
+< maya: Tiga detik, Pak. Ahli kita bilang ia sedang pilek.
+* [2 i-3] Setujui tahanan rumah. Isi rapat Dewan jauh lebih berharga daripada satu orang di dalam sel.
+> Ia pulang hari Sabtu dan lupa hari Minggu. "Ingatan klien saya terganggu oleh tekanan," tulis pengacaranya, dengan lampiran surat dokter.
+! Mengubah status penahanan di luar pertimbangan hukum adalah penyalahgunaan kewenangan, sekalipun tujuannya membuka bukti penting.
+< maya: Pak, kita baru saja membayar di muka.
 ? Bagaimana kamu membuka jalan ke isi rapat Dewan?
 * [10 i+2 l+1 ?b_folder_dewan ->6451] Minta izin pengadilan untuk membukanya, lalu cari kuncinya lewat ahli atau keterangan tersangka.
 > Penetapan pengadilan keluar dalam seminggu. Kamu tahu siapa yang mungkin punya kuncinya. Ia sedang menunggu sidang di rumah tahanan.
@@ -422,6 +438,8 @@ maya: Bertanya, Pak. Selama berbulan-bulan kita bertanya kepada mesinnya. Belum 
 @note Kamu menemui Edmund Kael, didampingi penasihat hukumnya dan penyidik. Ia sudah menunggu, seolah tahu kamu akan datang.
 narrator @kael [?kael_diadili]: Kael duduk di ruang kunjungan dengan kaus tahanan. Tanpa jam tangan dua zona waktu, pergelangan tangannya tampak telanjang.
 narrator [!kael_diadili]: Kael tidak di rumah tahanan. Ia sudah lama di Arvena. Yang kamu temui adalah teknisi kapal riset yang dulu hendak membuang diska ke laut. Ia gemetar, dan ia tahu satu hal.
+kael [?kael_diadili ?barter_ditolak]: Pengacara saya tersinggung oleh surat Anda. Tiga baris. (hampir tersenyum) Saya minta salinannya untuk disimpan.
+narrator @- [!kael_diadili ?barter_ditolak]: Tiga kali ia bertanya apakah betul ia tidak akan mendapat apa-apa. Tiga kali kamu menjawab betul, hakim yang akan menilai. Yang ketiga kalinya ia kelihatan lega.
 kael [?kael_diadili]: Kuncinya bukan angka, Jaksa Agung. Penenun memilih kalimat. Ia bilang kalimat itu hanya akan dipahami oleh satu orang di dunia. Saya kira ia sedang sentimental.
 kael [?kael_diadili]: "Pohon yang ditebang dari daunnya tidak akan mati." Tanpa spasi, huruf kecil semua. Anda kenal kalimat itu, bukan? Wajah Anda bilang begitu.
 narrator @- [!kael_diadili]: Teknisi itu menuliskan kuncinya di kertas, huruf demi huruf: sebuah kalimat panjang dalam bahasa Indonesia, tanpa spasi. "pohonyangditebangdaridaunnyatidakakanmati".

@@ -348,6 +348,7 @@ ibu @telepon: Ibu sudah isi formulirnya. Pakai huruf besar semua. (bunyi kertas 
 narrator @penenun: Masjid kecil itu sepi, hanya seorang marbot yang menyapu teras. Endah duduk di serambi dengan mukena abu-abu, agenda kecilnya di pangkuan. Dulu ia yang mengajarimu duduk tegak di depan hakim. Malam ini punggungnya sendiri yang membungkuk.
 penenun [?istana_kaca]: Aku melihat konferensi persmu. Kamu memeriksa Presidenmu sendiri sepuluh hari sebelum pemungutan suara. Varga bersumpah tidak ada jaksa di dunia yang berani melakukannya. Aku juga dulu percaya itu.
 penenun [?guru_ditolak]: Di Waringin kemarin kamu menolakku sebelum aku selesai bicara. Dulu aku yang mengajarimu menunggu orang selesai. (menggeser agendanya supaya ada tempat) Duduklah. Kali ini aku yang menunggu.
+penenun [?tulisan_dicocokkan]: Kudengar tulisanku sudah kamu kirim ke ahli. (memutar pensilnya) Bagus. Dulu kamu percaya begitu saja pada semua yang kutulis di pinggir berkasmu.
 penenun: Besok semuanya selesai, {nama}. Atau dimulai. Aku hanya ingin melihatmu sekali lagi, sebelum dunia berubah.
 you: Ibu tidak pernah bilang bahwa Ibu yang menuntut bapak saya.
 penenun: (lama tidak menjawab) Jadi ibumu sudah membuka lacinya.

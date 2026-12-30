@@ -96,7 +96,7 @@ ibu @telepon: Berarti kalau jatuh lebih sakit. Pegangan.
 @time Tahun 6 · Bulan ke-5
 @bg office
 @focus Prapenuntutan, pencurian ringan (Pasal 478 KUHP), syarat penahanan, keadilan restoratif, dan pemaafan hakim (Pasal 54 ayat (2) KUHP).
-@note Video Mbah Darmi, 68 tahun, digiring ke Polsek karena memungut sembilan kilogram brondolan sawit di tepi kebun PT Kemuning Agro Lestari, ditonton dua juta kali. Berkasnya tiba dengan sangkaan pencurian dengan pemberatan dan permintaan perpanjangan penahanan.
+@note Video Mbah Darmi, 71 tahun, digiring ke Polsek karena memungut sembilan kilogram brondolan sawit di tepi kebun PT Kemuning Agro Lestari, ditonton dua juta kali. Berkasnya tiba dengan sangkaan pencurian dengan pemberatan dan permintaan perpanjangan penahanan.
 @puzzle Apakah pasal yang disangkakan cocok dengan tempat kejadian dan nilai barangnya?
 narrator: Brondolan: buah sawit yang lepas dari tandannya dan jatuh ke tanah. Harganya di pengepul tiga ribu rupiah per kilo. Sembilan kilo. Dua puluh tujuh ribu rupiah.
 fadli: Sangkaannya Pasal 477, Pak. Pencurian pada malam hari, di pekarangan tertutup, dilakukan dua orang atau lebih. Penyidik minta perpanjangan penahanan.

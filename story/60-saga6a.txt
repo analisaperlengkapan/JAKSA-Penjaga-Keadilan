@@ -476,7 +476,25 @@ bagas [?bagas_pulih]: (menunjuk layar) Ini lucunya, Pak. Biaya sewa satelit Sori
 siber [!bagas_pulih]: (menunjuk layar) Biaya sewa satelit Sorin dan stasiun bumi Arvena dibayar dari rekening yang sama, Pak. Corvin Futures Foundation.
 narrator @-: Corvin Futures Foundation. Yayasan tempat Wexley duduk di dewan penasihat. Pendana Kanopi Advisory. Pengelola tujuh dana perwalian.
 you: Kalau dua-duanya dibayar dari dompet yang sama, mereka bertengkar untuk siapa?
+siber: Bukan cuma rekeningnya yang sama, Pak. Dibayarnya pada hari yang sama. Jam yang sama. Selisih empat detik. Seperti orang yang membayar listrik dua rumah.
+maya: Kalau begitu Arvena dan Sorin saling tahu?
+you: Atau dua-duanya merasa sedang menipu yang lain, dan ada orang ketiga yang menikmatinya.
 narrator: Tidak ada yang menjawab. Di layar, dua garis itu tampak seperti dua lengan dari badan yang belum kelihatan kepalanya.
+siber: Kolom kesimpulannya masih kosong, Pak. (kursornya berkedip) Saya harus menulis apa?
+? Satu kalimat di kolom itu akan dibaca sebagai sikap sebuah negara. Apa yang boleh ditulis?
+* [10 i+2 l+1 +laporan_dua_kolom] Yang terbukti saja: satu pembayar, dua tujuan. Dugaan bahwa kedua negara diadu ditulis terpisah, sebagai dugaan.
+> Kolom kiri selesai dalam empat baris. Kolom kanan memakan dua halaman dan penuh kata "mungkin". Justru kolom kanan itu yang kelak dibaca Presiden berulang-ulang.
+! Laporan analisis memisahkan fakta dari penilaian. Pembuat keputusan berhak tahu bagian mana yang sudah terbukti dan bagian mana yang masih perlu diuji.
+< siber: Jadi saya boleh menulis "tidak tahu", Pak?
+< you: Harus. Yang tidak pernah menulis itu biasanya sedang menjual sesuatu.
+* [4] Tulis bahwa Arvena dan Sorin bekerja sama menyadap kita. Datanya menunjuk ke dua negara itu, dan pembayarnya satu.
+> Dua minggu kemudian kedua kedutaan membantahnya dengan kalimat yang sama sekali berbeda. Dua-duanya benar.
+! Pembayar yang sama tidak membuktikan bahwa kedua penerima bekerja sama. Kesimpulan yang melampaui data mudah dipatahkan dan merusak hubungan antarnegara.
+< maya: Bekerja sama, Pak? Bulan lalu kapal mereka hampir bertabrakan.
+* [3 i-1] Kosongkan saja, dan sampaikan kesimpulannya secara lisan. Semakin sedikit yang tertulis, semakin aman.
+> Tiga pejabat mendengar penjelasan lisan itu dan membawa pulang tiga cerita yang berbeda. Tidak ada kertas yang bisa memilih salah satunya.
+! Kesimpulan yang hanya disampaikan lisan tidak dapat diuji atau dikoreksi. Kerahasiaan dijaga dengan membatasi pembaca, bukan dengan menghilangkan catatannya.
+< siber: (mengetik satu spasi, lalu menghapusnya)
 ? Dua musuh, satu dompet. Kepada siapa kamu membuka temuan ini?
 * [10 i+2 l+2 t-2 +b_dua_tujuan] Laporkan lengkap kepada Presiden, dan minta Saint Corvin membuka siapa pemilik manfaat Corvin Futures.
 > Presiden membaca analisismu sampai tehnya dingin. "Dua negara yang saling mengancam, dibayar dari dompet yang sama. Seperti dua boneka di tangan yang sama." Lalu ia menulis satu kata di buku catatannya: "Siapa?"

@@ -207,6 +207,8 @@ narrator: Ruang identifikasi dingin dan terang. dr. Yohanes, yang kini bertugas 
 forensik: Identifikasi berdasarkan data gigi, yang termasuk data primer. Rekam medis gigi dikirim oleh praktik dokter gigi Bu Endah. Cocok.
 sari: Dok, cincinnya mana? Bu Endah tidak pernah melepas cincin kawinnya. Dua puluh tahun. Bahkan setelah suaminya meninggal.
 forensik: Tidak ada cincin di daftar barang korban. Bisa terlempar saat ledakan.
+you: Mungkin tertinggal di rumahnya, Mbak.
+sari: Saya dari sana tadi pagi, Pak, mengambil kebaya untuk pemakaman. Tidak ada. Cangkirnya sudah dicuci, kompornya kering, pot bunganya basah sampai ke tatakan. (membuka daftar barang itu lagi dari awal) Rapi sekali. Seperti rumah orang yang tidak ditunggu siapa-siapa.
 narrator: Sari menelepon praktik dokter gigi Endah. Resepsionis menjawab: dokter giginya pindah ke luar negeri sebulan lalu. Rekam medis dikirim lewat surel oleh "asisten" yang namanya tidak dikenal resepsionis.
 forensik: Data gigi sah sebagai data primer, Pak. Tapi saya tidak suka kebetulan. Saya akan mencatat keberatan ini.
 ? Rekam medis dari pengirim tanpa wajah, dan keluarga yang menunggu pemakaman. Apa yang kamu putuskan?
@@ -372,6 +374,7 @@ narrator @-: Tujuh puluh dua menit. Kamu menuliskannya di telapak tangan, kebias
 @focus Membangun perkara pencucian uang berjejaring dan koordinasi dengan Kejaksaan Agung.
 @note Data PPATK, server Kilat Data, dan USB Endah digabungkan. Jaringan Tunas terdiri atas 214 entitas di empat provinsi yang mengalirkan dana ke kampanye Gubernur, anak usaha Wiratama, dan rekening berkode JM.
 narrator: Ruang rapat lantai tujuh kini disebut staf "ruang perang". Satu dinding penuh peta: 214 titik kecil terhubung benang merah, menyatu ke tiga simpul besar seperti akar yang naik menjadi batang.
+sari: Bidang saya menghitungnya dari belakang, Pak. Orang Pidsus mencari siapa pelakunya. Kami mencari siapa yang sekarang menyimpan barangnya. (menusukkan pin hijau) Sering kali yang kedua itu ketemu lebih dulu.
 maya [?serah_tunas]: Halaman tiga puluh satu memori serah terima Bapak saya salin ke sudut kiri. Lengkap dengan garis yang salah. Biar Bapak ingat.
 ratna: Simpul pertama: rekening kampanye Gubernur Surya Atmaja. Simpul kedua: lima anak usaha Wiratama Group. Simpul ketiga: rekening atas nama yayasan pendidikan di ibu kota, iuran bulanan, kode JM.
 maya: Namanya Yayasan Adiwangsa Cendekia, Pak. Di atas kertas, kegiatannya beasiswa.
@@ -435,6 +438,7 @@ wibisono [?wibisono_tertangkap]: Ah. Pak Kasi. Maaf, sudah Plt. Kajati, ya. Saya
 @bg night
 @focus Keselamatan dalam operasi berisiko tinggi ketika ancaman sudah memuncak.
 @note Ancaman terhadapmu sudah terlalu tinggi. Ketika tim mendekat, tembakan terdengar dari arah vila. Seseorang sudah menunggu kedatanganmu.
+maya: (pukul 04.50, berbisik) Penjaganya empat, Pak. Dari tadi yang kelihatan cuma tiga.
 narrator: Tembakan pertama memecah kaca mobil di depanmu. Tembakan kedua menghantam batang pinus sejengkal dari kepalamu. Ini bukan penjaga yang panik. Ini seseorang yang membidik.
 maya: Pak! Turun! Mereka tahu mobil Bapak yang mana!
 ? Penembak itu mengenali mobilmu, dan lampu vila masih menyala di depan. Ke mana kamu bergerak?
@@ -447,6 +451,25 @@ maya: Pak! Turun! Mereka tahu mobil Bapak yang mana!
 > Kamu berlari tiga langkah. Langkah keempat tidak pernah ada.
 ! Mengejar buronan di bawah tembakan tanpa perlindungan adalah keputusan yang tidak dapat dibenarkan, sepenting apa pun perkaranya.
 < maya: Pak, jangan!
+@place Bukit Pinus · Pos Komando
+@time Pukul 05.40
+narrator: Kabut mulai menipis. Penembak itu duduk di bak mobil taktis dengan bahu dibebat, belum tiga puluh tahun. Di ranselnya ada nasi bungkus yang belum dibuka, dan foto mobilmu, dicetak di kertas foto yang bagus.
+narrator: Ia tidak menatap wajahmu. Ia menatap sepatumu, seperti orang yang baru tahu bahwa sasarannya punya kaki.
+maya: Dia minta air, Pak. Kalau mau ditanyai, sekarang waktunya. Sebentar lagi ambulansnya sampai.
+? Orang ini baru saja mencoba membunuhmu, dan ia sedang kehilangan darah. Apa yang kamu perintahkan?
+* [10 i+3 l+1 t-2 +penembak_dirawat] Beri air, lalu rumah sakit dengan pengawalan. Fotonya disita terpisah, dan jangan sampai baliknya terusap.
+> Di balik foto itu ada cap toko cetak di Bandar Karya, bertanggal kemarin sore. Mobil itu baru kamu pakai sejak kemarin siang. Orang yang tahu pergantiannya bisa dihitung dengan satu tangan.
+! Tersangka yang terluka berhak atas perawatan sebelum diperiksa. Keterangan yang diambil dari orang yang kesakitan mudah gugur, sedangkan barang bukti yang dijaga dengan baik tetap bicara.
+< you: Dia minum dulu. Pertanyaan saya bisa menunggu. Lukanya tidak.
+* [4 i-1 t+2] Tanyai ia sepuluh menit di sini, selagi masih gentar. Setelah pengacaranya datang, ia tidak akan bicara lagi.
+> Ia menyebut satu nama. Tiga hari kemudian kalian tahu pemilik nama itu sudah meninggal dua tahun lalu, dan rekaman suaranya yang meminta air diputar di sidang praperadilan.
+! Memeriksa tersangka yang terluka tanpa perawatan dan tanpa penasihat hukum melanggar haknya dan merusak nilai keterangannya.
+< maya: Pak, bajunya sudah basah semua.
+* [2 i-2 l-1] Unggah fotonya sekarang supaya publik tahu siapa yang mengincarmu, dan supaya pemesannya panik.
+> Siang itu seluruh negeri mengenal wajahnya. Sore itu toko cetak di Bandar Karya tutup, dan pemiliknya pindah tanpa meninggalkan alamat.
+! Menyebarkan identitas tersangka dan barang bukti melanggar praduga tak bersalah, dan memperingatkan pihak yang memesan kejahatannya.
+< you: Biar semua orang lihat.
+< narrator: Kamu menekan tombol kirim. Nasi bungkus itu masih di atas ransel, karetnya belum dilepas.
 
 === 3403 | Tukang Jahit Bicara
 @place Kejati Nusa Karya · Ruang Pemeriksaan Khusus
@@ -458,6 +481,7 @@ narrator: Wibisono tanpa batik sutra dan tanpa senyum terlihat sepuluh tahun leb
 wibisono: Saya tukang jahit, Pak. Saya sudah bilang. Saya menjahit perusahaan, akta, koperasi. Pemesannya dua. Pak Baskara, untuk bisnis. Dan "Jalan Merdeka", untuk politik.
 wibisono [?tunas_dicatat]: Dulu Anda bilang ibu Anda tidak pernah menjahit baju untuk orang mati. Kalimat itu saya bawa ke mana-mana, Pak. Saya biasanya selalu punya jawaban.
 wibisono [?wibisono_tetap_ditahan]: Dan malam itu, di rumah sakit, waktu Bapak bilang brankas kedua saya sudah kosong? Baru malam itu saya sungguh-sungguh sesak napas.
+maya [?penembak_dirawat]: Penembaknya akhirnya bicara, Pak. Sedikit. Ia dibayar tunai, dan yang mengantar amplopnya berseragam Garda Sakti. Ia juga titip tanya apakah nasi bungkusnya boleh diminta lagi.
 wibisono [?selamat_bukit_pinus]: Tembakan di jalan berbatu itu juga tidak ada dalam pesanan saya. Saya sedang menyeduh teh, Pak. Dua cangkir. Saya mengira yang datang duluan Bapak.
 wibisono: Jalan Merdeka itu bukan orang. Itu alamat. Orang-orang di lingkaran istana. Rekening JM dikelola yayasan yang tidak pernah Anda lihat di berita, karena yayasan itu sendiri yang menulis beritanya.
 wibisono: Dan, Pak. Merpati. Anda kira Merpati membantu Anda? Setiap perkara yang Anda menangkan menyingkirkan saingan satu kelompok. Darto tidak. Bagas tidak. Mereka kecil. Tapi Seno, Darsa, Bupati, Gubernur... semuanya menghalangi jalan seseorang.

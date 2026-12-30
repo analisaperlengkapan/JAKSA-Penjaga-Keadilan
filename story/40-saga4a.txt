@@ -252,7 +252,7 @@ narrator: Kasubdit itu membawa tiga lembar perhitungan, empat puluh satu triliun
 ? Sebelum berkas Gunung Lintang dilimpahkan, ahli lingkungan menghitung kerusakan hutan dan pesisir di wilayah tambangnya: empat puluh satu triliun rupiah. Seorang Kasubdit ingin seluruhnya dimasukkan sebagai kerugian keuangan negara dalam dakwaan korupsi.
 * [10 i+1 l+2] Pilah. Dakwaan korupsi memuat kerugian yang nyata dari ekspor ilegal; kerusakan lingkungan lewat gugatan pemulihan.
 > Angka di dakwaanmu jauh lebih kecil dari yang diharapkan media: enam triliun, bukan empat puluh tujuh. Tetapi setiap rupiahnya bertahan sampai tingkat kasasi. Gugatan pemulihan berjalan di jalurnya sendiri, dan bekas tambang Gunung Lintang akhirnya punya penanggung jawab yang jelas.
-! Kerugian keuangan negara dalam perkara korupsi harus nyata dan pasti jumlahnya. Dalam perkara tata niaga timah, Mahkamah Agung menegaskan bahwa kerusakan lingkungan bukan kerugian keuangan negara dalam rezim tindak pidana korupsi; pemulihannya ditempuh melalui hukum lingkungan hidup. Memilah keduanya membuat dakwaan kuat dan lingkungan tetap dipulihkan.
+! Kerugian keuangan negara dalam perkara korupsi harus nyata dan pasti jumlahnya. Dalam perkara tata niaga timah, Mahkamah Agung menegaskan bahwa kerusakan lingkungan bukan kerugian keuangan negara dalam rezim tindak pidana korupsi; pemulihannya ditempuh melalui hukum lingkungan hidup, antara lain gugatan yang diajukan Jaksa Pengacara Negara. Memilah keduanya membuat dakwaan kuat dan lingkungan tetap dipulihkan.
 < you: Setiap rupiah di dakwaan ini harus bisa saya jelaskan kepada ibu saya. Yang enam triliun bisa. Yang empat puluh satu juga nyata, tapi itu gugatan lain, meja lain, hakim lain.
 * [4 l+1 t+2] Masukkan seluruhnya. Angkanya dihitung ahli, dan empat puluh satu triliun membuat publik paham seriusnya perkara ini.
 > Judul berita menyebut "korupsi empat puluh tujuh triliun". Dua tahun kemudian, Mahkamah Agung mengoreksi kerugian negara menjadi enam triliun dan menyebut perhitungan kerusakan lingkungan salah tempat. Para terdakwa tersenyum di depan kamera: "Lihat, angkanya dibesar-besarkan."
@@ -363,14 +363,31 @@ alya: Itu Ayah. Ayah lagi kerja jauh. Kata Ibu, Ayah lagi memperbaiki sesuatu ya
 ! Bantuan pribadi dari penyidik kepada saksi dalam perkara yang sama dapat dianggap memengaruhi kesaksian. Jalur resmi lebih aman bagi semua pihak.
 < you: Ibu tidak usah pikirkan biayanya.
 < nita: (menatap kartu bankmu cukup lama) Dulu juga ada yang bilang begitu.
+narrator @nita: Nita keluar menemui dokter. Kamu ditinggal berdua dengan Alya dan dua belas krayon. Ia memberimu yang cokelat, warna yang paling jarang dipakai.
+alya: Om. Yang Ayah rusakkan itu apa?
+? Ia berumur delapan tahun, dan ia bertanya sambil terus mewarnai. Apa jawabanmu?
+* [10 i+2 l+1 +alya_jujur] Katakan ayahnya berbuat salah kepada orang baik, dan sekarang sedang mengakuinya. Itu bukan salah Alya.
+> Alya berhenti mewarnai. Lalu ia mengambil kertas baru dan menggambar satu orang, tanpa warna sama sekali. "Ini yang harus Ayah mintai maaf," katanya. "Nanti kuwarnai kalau sudah."
+! Anak dari orang yang berperkara bukan bagian dari perkaranya. Ia berhak atas penjelasan yang jujur sesuai umurnya, dijauhkan dari rinciannya, dan diyakinkan bahwa ia tidak bersalah.
+< you: Mengaku itu susah sekali, Alya. Lebih susah daripada disuntik. Ayahmu sedang belajar.
+< alya: Disuntik aku cuma nangis sedikit.
+* [6] Minta ia menanyakannya kepada Ibu nanti. Kamu bukan orang tuanya, dan kamu penyidik perkara ayahnya.
+> Alya mengangguk, seperti anak yang sudah tahu arti kata nanti. Ia mengambil kembali krayon cokelatnya.
+! Orang tua memang yang paling tepat menjelaskan, dan jarak penyidik perlu dijaga. Tetapi pertanyaan anak sebaiknya tidak dibiarkan tanpa ada orang dewasa yang benar-benar menjawabnya.
+< alya: Semua orang bilang tanya Ibu. Ibu bilang tanya Ayah.
+* [2 i-2] Bilang ayahnya sedang menjalankan tugas rahasia yang penting. Ia terlalu kecil untuk tahu yang sebenarnya.
+> Alya menceritakannya ke seluruh bangsal. Tiga minggu kemudian televisi di ruang tunggu menyiarkan ayahnya memakai rompi tahanan, dan seluruh bangsal menoleh kepadanya.
+! Kebohongan yang baik hati kepada anak dalam perkara yang diliput media hampir pasti terbongkar, dan ia yang menanggung malunya.
+< alya: (berbisik) Aku jaga rahasianya, Om.
 
 === 4202 | Meridian Trust
 @place Gedung Bundar · Ruang Analisis
 @time Tahun 11 · Bulan ke-10
 @bg server
-@focus Penelusuran aset lintas negara dan bantuan timbal balik dalam masalah pidana.
+@focus Penelusuran aset lintas negara bersama Badan Pemulihan Aset, dan bantuan timbal balik dalam masalah pidana.
 @note Pembayaran untuk Dimas, rekening JM, dan pengacara Galang berasal dari rekening yang sama di Singapura: Meridian Trust. Bank di luar negeri hanya memberi data melalui jalur resmi.
 narrator @ratna: Ratna menggambar lingkaran di papan tulis dan menulis "MERIDIAN TRUST" di tengahnya. Dari lingkaran itu, garis-garis keluar ke segala arah, seperti jari-jari roda.
+narrator @-: Di ujung meja duduk dua orang dari Badan Pemulihan Aset. Tugasmu mencari orangnya, tugas mereka mencari hartanya. Malam ini, untuk pertama kalinya, kedua daftar itu berhenti di alamat yang sama.
 ratna: Yayasan Wiratama Peduli bukan sumber uangnya. Ia hanya pintu. Uangnya dari Meridian Trust. Dari rekening yang sama: biaya operasi Alya, pengacara Galang "Si Jam", dan iuran ke rekening JM.
 ratna: Meridian Trust juga pemegang saham Meridian Resources, yang punya 49 persen PT Sela Nikel Perkasa. Dan induk Meridian Capital Asia, yang punya DanaKilat.
 narrator: Akar-akar itu, dari Waringin, Tanjung Sela, Nusa Karya, semuanya menjalar ke satu batang di seberang laut.
@@ -379,7 +396,7 @@ ratna: Orang mengira uang kotor itu ada baunya. Tidak, Pak Direktur. Baunya sama
 ? Bagaimana memperoleh data Meridian Trust secara sah?
 * [10 i+2 l+2 +b_yayasan_wiratama +b_meridian_trust +mla_meridian] Lewat bantuan timbal balik otoritas pusat dengan bukti yang cukup, sambil PPATK bertukar informasi dengan mitranya di sana.
 > Pertukaran antar-lembaga intelijen keuangan bergerak lebih cepat: tiga minggu. Data awal mengonfirmasi aliran ke rekening JM dan ke Dimas. Permintaan resmi masih berjalan, tetapi arahnya sudah jelas.
-! Bantuan timbal balik dalam masalah pidana dijalankan melalui otoritas pusat. Pertukaran informasi antar-lembaga intelijen keuangan dapat memberi petunjuk awal, sedangkan bukti resmi diperoleh melalui jalur MLA.
+! Bantuan timbal balik dalam masalah pidana dijalankan melalui otoritas pusat, dan penelusuran aset di luar negeri dikerjakan Badan Pemulihan Aset bersama penyidiknya. Pertukaran informasi antar-lembaga intelijen keuangan dapat memberi petunjuk awal, sedangkan bukti resmi diperoleh melalui jalur MLA.
 < you: Lewat pintu depan, Bu Ratna. Ketuk, tunggu, catat jamnya. Kita berhadapan dengan orang yang sudah menyiapkan jawaban untuk setiap jendela.
 * [4 l-1 +b_yayasan_wiratama] Lewat Dimas. Sebagai saksi pelaku, ia bisa membuka rekeningnya sendiri dan menunjukkan siapa pengirim dananya.
 > Dimas menunjukkan mutasi rekeningnya. Pengirimnya tercatat sebagai "Yayasan Wiratama Peduli". Di balik itu, dinding.
@@ -393,6 +410,7 @@ ratna: Orang mengira uang kotor itu ada baunya. Tidak, Pak Direktur. Baunya sama
 @time Beberapa minggu kemudian
 narrator @dimas: Kamu menjenguk Dimas sekali di rutan. Ia lebih kurus dan bercukur rapi. Kaki meja di antara kalian dipaku ke lantai.
 dimas: Alya sekarang menggambar jantung. Semuanya diberi kaki, supaya bisa lari. Kakimu masih tiga.
+dimas [?alya_jujur]: Di surat terakhirnya ada gambar orang yang belum diwarnai. Katanya, itu orang yang harus Ayah mintai maaf. Warnanya menunggu Ayah selesai. (menutup mulutnya sebentar) Siapa yang bilang begitu ke dia?
 you: Harga cabai naik lagi.
 dimas: Di sini cabainya dibagi per orang. Satu. (hampir tertawa) Kamu ingat dosen diklat yang selalu memanggil saya Dimas Anggoro? Penjaga di sini juga begitu. Saya tidak pernah membetulkan. Rasanya seperti orang lain yang sedang ditahan.
 dimas [?dimas_diproses]: Mereka datang pukul enam pagi itu. Alya sedang mencari kaus kaki yang sebelah. Saya cuma sempat bilang, coba lihat di bawah ranjang.

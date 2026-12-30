@@ -2,6 +2,44 @@
 
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/).
 
+## [Belum dirilis]
+
+Tugas setiap jabatan dicocokkan dengan aturan organisasi Kejaksaan, dan bab-bab yang
+paling tipis diperdalam. Catatan ini bebas bocoran.
+
+### Tugas dan fungsi jabatan
+
+Acuannya PER-006/A/JA/07/2017 yang terakhir diubah dengan Peraturan Kejaksaan 3/2024.
+
+- Rumah dinas, mobil dinas, dan inventaris kini diurus Subbagian Pembinaan, bukan
+  Seksi Intelijen.
+- Penelusuran, penyimpanan, lelang, dan pengembalian aset dikerjakan Seksi Pemulihan
+  Aset dan Pengelolaan Barang Bukti di Kejari, Asisten Bidang Pemulihan Aset di
+  Kejati, dan Badan Pemulihan Aset di Kejaksaan Agung. Bidang Tindak Pidana Khusus
+  tetap menyita untuk pembuktian dan melaksanakan sita eksekusi.
+- Penerangan hukum, Jaksa Masuk Sekolah, dan pendampingan dana desa berjalan lewat
+  Seksi Intelijen.
+- Perkara pencemaran, pembunuhan, dan pemalsuan akta disidik Polri dan penyidik
+  lingkungan hidup bersama Seksi Tindak Pidana Umum. Seksi Tindak Pidana Khusus masuk
+  untuk korupsinya, lewat tim gabungan.
+- Kartu jabatan, glosarium, dan mode klasik memakai pembagian yang sama, dengan pasal
+  yang mendasarinya.
+
+### Cerita
+
+- Kedatangan di Tanjung Sela ditulis ulang: siapa yang memegang kunci rumah dinasmu
+  kini punya akibat jauh di belakang.
+- Sebelas keputusan baru di bab-bab yang tadinya paling singkat, masing-masing dengan
+  tiga pilihan, akibat, dan penjelasan hukumnya.
+- Lebih banyak pilihan lama yang kembali, sebagian baru terasa bertahun-tahun
+  kemudian.
+
+### Teknis
+
+- Pedoman naskah mendapat tabel "Siapa mengerjakan apa" beserta pasalnya, supaya
+  adegan baru tidak salah alamat.
+- Perubahan ini untuk versi web. APK dan paket Windows 12.9.1 belum dibangun ulang.
+
 ## [12.9.1] - 2026-12-28
 
 - Tombol **Ubah Pilihan** dihapus dari layar hasil keputusan supaya cerita mengalir.

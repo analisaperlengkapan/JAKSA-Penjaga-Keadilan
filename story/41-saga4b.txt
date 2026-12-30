@@ -73,6 +73,7 @@ you: Tolong antar ke atas.
 @note Penggeledahan rumah Teddy menemukan uang tunai dalam berbagai mata uang dan emas batangan. Buku catatannya memuat nomor perkara, inisial, dan nominal.
 narrator: Brankas pertama dibuka. Lalu yang kedua. Lalu lemari pakaian yang ternyata berisi tumpukan uang dolar dalam kantong plastik vakum, disusun seperti bantal.
 maya: Hitungan sementara sembilan ratus dua puluh miliar dalam rupiah, ditambah emas batangan lima puluh satu kilogram. Mesin hitung kami panas, Pak.
+narrator @-: Truk Badan Pemulihan Aset sudah menunggu di depan pagar sejak subuh. Petugasnya menimbang ulang setiap batang emas, memotretnya, dan baru mau meneken tanda terima setelah angkanya cocok tiga kali. Kamu menyita. Merekalah yang akan menjaganya sampai hakim memutuskan ini milik siapa.
 narrator: Di meja kerja Teddy, buku catatan bersampul kulit. Nomor perkara, inisial, nominal. Puluhan perkara selama bertahun-tahun. Beberapa inisial dilingkari, beberapa dicoret, satu diberi tanda silang dan kata "MENOLAK".
 teddy: Itu catatan harapan, Pak. Bukan catatan transaksi. Separuh nama di situ tidak pernah menerima apa pun. Saya hanya menjual kesan bahwa saya bisa.
 you: Kenapa ada yang mau membayar untuk kesan?

@@ -72,6 +72,24 @@ narrator: Kantong infus yang terpasang berlabel benar. Isinya tidak.
 doklab: (berbisik) Bukan kesalahan, Pak. Kesalahan tidak terjadi tiga malam berturut-turut, selalu di jam yang sama.
 you: Jam berapa?
 doklab: 02.47. Seperti orang yang memasang alarm.
+you: Siapa lagi yang sudah melihat lembar ini?
+doklab: Mesin cetaknya, Pak. Lalu saya. (melipat tangannya supaya tidak kelihatan bergetar) Nama saya ada di pojok bawah. Kalau saya salah, saya habis. Kalau saya benar, mungkin saya juga habis.
+narrator: Di rak pendingin tinggal satu tabung darah malam tadi. Labelnya hanya nomor. Besok pukul enam, menurut jadwal, petugas akan membuang semua sampel yang sudah selesai diperiksa.
+? Satu tabung, dan kurang dari lima jam. Bagaimana kamu mengamankannya?
+* [10 i+2 l+1 +darah_dua_lab] Bagi dua di depan saksi, segel, lalu kirim ke dua laboratorium berbeda tanpa nama pasien.
+> Dua kurir berangkat lewat dua pintu. Tiga hari kemudian dua amplop kembali, dari dua kota. Angkanya sama sampai koma kedua.
+! Sampel medis yang menjadi bukti dibagi, disegel, dan dicatat rantai penguasaannya. Uji di dua laboratorium yang tidak saling tahu membuat hasilnya sulit dibantah.
+< you: Dokter yang membagi, saya yang menulis jamnya. Kalau salah satu mobil itu tidak pernah sampai, masih ada satu yang bisa bercerita.
+< doklab: Saya belum pernah menulis berita acara, Pak.
+< you: Tulis seperti resep. Yang penting bisa dibaca orang yang tidak percaya kepada kita.
+* [5] Simpan di rak itu, tempelkan larangan membuang, dan minta dokter muda itu memegang sendiri kuncinya.
+> Pukul lima pagi listrik lantai itu padam empat puluh menit. Tabungnya utuh, kuncinya utuh. Darahnya sudah tidak bisa diperiksa lagi.
+! Barang bukti yang mudah rusak perlu dipindahkan ke tempat yang aman dan segera diuji. Satu sampel di satu tempat berarti satu titik kegagalan.
+< doklab: Kuncinya saya kalungkan di leher, Pak.
+* [2 i-2 t+4] Kirim semuanya ke satu laboratorium malam ini, dengan nama Presiden di labelnya supaya didahulukan.
+> Hasilnya memang cepat. Yang lebih cepat adalah foto labelnya, yang sudah beredar di grup wartawan sebelum tabungnya dibuka.
+! Data kesehatan seseorang bersifat rahasia, termasuk milik kepala negara. Mencantumkan nama pada sampel membuka rahasia itu dan memperingatkan pelakunya.
+< you: Tulis namanya. Tidak ada yang berani menunda nama itu.
 ? Bagaimana kamu menyelidikinya?
 * [10 i+2 l+2 t-2 +b_infus_diganti ->5351] Bersama pengamanan presiden, perbaiki pengobatannya diam-diam, dan siapkan pengintaian sah di lorong paviliun.
 > Pengamanan presiden memasang kamera tambahan dengan izin yang tercatat. Infus Presiden diganti dari stok yang diambil langsung dari pabrik. Malam keempat, kalian menunggu.
@@ -318,10 +336,27 @@ ibu: Bapakmu juga begitu waktu menikah. (melipat selembar serbet Istana ke dalam
 @focus Pencegahan ke luar negeri dan pejabat asing dengan kekebalan.
 @note Penggeledahan kantor Kanopi Advisory menemukan ruangan kosong, kecuali satu kardus dokumen. Lukas Brenner dikabarkan akan meninggalkan Indonesia malam ini.
 narrator: Lantai 41 berkarpet abu-abu dan berbau cat baru. Semua meja kosong. Di sudut, satu kardus berlabel "untuk dihancurkan" yang belum sempat dihancurkan.
+maya: Karpetnya masih ada bekas kaki meja, Pak. Dua puluh enam meja. (menyentuh dinding) Dan catnya baru. Orang mengecat kantor kalau mau pindah masuk. Mereka mengecatnya waktu pindah keluar.
 narrator: Isinya presentasi bergambar pohon besar. Akar bertuliskan "data". Batang bertuliskan "elite lokal". Mahkota bertuliskan "kepala negara". Dan di atasnya, kanopi lebar: "Otoritas Integritas Global — LUMEN".
 narrator: Slide berikutnya: tiga peta. Dua negara yang tidak kamu kenal, dicentang. Yang ketiga Indonesia, dengan tulisan "Pilot 3 · tertunda".
 you: Siapa dua negara itu?
 narrator @maya: Maya membuka peta di ponselnya. Satu di pesisir Afrika, satu di Samudra Hindia. Dalam tiga tahun terakhir keduanya mengganti presiden tanpa satu peluru pun, dan keduanya masuk berita selama dua hari.
+you: Kantor serapi ini, dan yang tertinggal justru yang paling penting.
+? Kardus itu bisa keteledoran, bisa juga umpan. Bagaimana kamu memperlakukannya?
+* [10 i+2 l+1 +kardus_diuji] Potret letaknya, sita dengan berita acara, dan uji sidik jari serta tanggal cetaknya sebelum isinya dipercaya.
+> Sidik jari di sudutnya milik petugas kebersihan. Mesin penghancurnya macet dua hari lalu, katanya, dan tidak ada lagi orang di kantor itu yang bisa ia tanyai. Itu bukan umpan. Itu nasib buruk seseorang.
+! Dokumen yang ditemukan di tempat yang sudah dikosongkan tetap harus diuji asal-usulnya. Bukti palsu yang sengaja ditinggalkan dapat meruntuhkan seluruh perkara.
+< maya: Jadi Kanopi dikalahkan mesin yang macet, Pak.
+< you: Lebih sering begitu daripada yang mereka akui.
+* [5] Sita dan langsung pakai. Isinya cocok dengan semua yang sudah kita tahu, dan malam ini tidak ada waktu untuk curiga.
+> Isinya memang asli. Tetapi ketika ditanya di sidang bagaimana kamu yakin, kamu cuma bisa menjawab bahwa isinya cocok dengan dugaanmu.
+! Kecocokan dengan dugaan bukan pengujian. Justru bukti yang terlalu cocok perlu diperiksa asal-usulnya.
+< you: Bawa. Kita sudah tahu ini benar.
+* [2 i-1 l-1] Masukkan ke mobilmu sekarang dan baca sambil jalan. Berita acaranya bisa dibuat besok pagi.
+> Kamu membacanya di bawah lampu kabin. Besok paginya ada empat versi tentang di sudut mana kardus itu ditemukan, dan keempatnya ditulis orang jujur.
+! Letak dan keadaan barang saat ditemukan adalah bagian dari buktinya. Yang tidak dicatat di tempat tidak bisa diulang.
+< maya: Pak, belum difoto.
+narrator @-: Ponsel Maya bergetar di atas kardus.
 maya: Brenner punya tiket penerbangan pukul 23.40, Pak. Kita punya tiga jam.
 ? Kardus itu di tanganmu, dan pemiliknya sedang menuju bandara. Bagaimana kamu memakai tiga jam itu?
 * [10 i+2 l+2 t-2 +b_pilot_tiga +cegah_diminta ->5451] Sita dokumennya, minta pencegahan Brenner ke luar negeri, dan hubungi Kementerian Luar Negeri.
@@ -372,6 +407,7 @@ narrator @hadi: Sembilan hakim konstitusi duduk di bawah lambang Garuda. Kursi p
 narrator @hadi [?dpr_dilayani]: Di meja kuasa DPR, map-map dari Kejaksaan berderet menurut nomor. Hadi sudah menghitungnya sebelum sidang dibuka, dan kelihatannya jumlahnya tidak ia sukai.
 hadi: Yang Mulia, Nota Kesepahaman ini diserahkan oleh seorang kepala staf yang sakit hati, kepada Jaksa Agung yang pernah ia bantu selama sebelas tahun. Bagaimana kita tahu ini bukan rekayasa?
 narrator @hadi: Ia benar, dan ia tahu bahwa ia benar. Dua ratus orang di kursi pengunjung menoleh kepadamu bersamaan.
+narrator @hadi [?darah_dua_lab]: Dua amplop laboratorium tergeletak bersebelahan di meja majelis, dari dua kota, dengan angka yang sama. Hadi sudah membacanya dua kali. Ia menggeser salah satunya sedikit lebih jauh, seolah jarak bisa mengubahnya.
 narrator @- [?kirana_tewas]: Saksi kuncinya sudah tiada. Yang tersisa hanya berita acara yang ia tandatangani sebelum tewas di tangga rumah aman.
 narrator @kirana [?kirana_saksi !kirana_tewas]: Kirana Adiwangsa duduk di kursi saksi dengan pengawalan LPSK, wajahnya tenang.
 kirana [?kirana_saksi !kirana_tewas]: Saya mengetik draf medis itu sendiri. Saya menyesal. Nota ini asli; saya menyaksikan penandatanganannya.
@@ -382,7 +418,8 @@ hadi: Saya tidak menuduh Saudara Jaksa Agung berbohong. Saya hanya bertanya, kal
 > Hadi membaca laporan pertemuan di rumah makan Jalan Merdeka Selatan, yang kamu tulis sebelas bulan lalu. Ia menutup mapnya. "Saya tidak punya pertanyaan lagi, Yang Mulia."
 ! Bukti yang kuat adalah bukti yang saling menguatkan dan terdokumentasi sejak awal. Pemberhentian Wakil Presiden memerlukan putusan Mahkamah Konstitusi bahwa pendapat DPR terbukti.
 < you: Yang Mulia, Bapak Hadi benar. Jangan percaya kepada saya. Karena itu saya tidak membawa kesaksian saya; saya membawa berkas yang tidak bisa saya ubah.
-< you: Nilai hash yang dicatat panitera pada hari yang sama. Darah yang diperiksa dua laboratorium. Uang yang berjalan melewati empat bank.
+< you: Nilai hash yang dicatat panitera pada hari yang sama. Hasil darah dengan jam cetaknya. Uang yang berjalan melewati empat bank.
+< you [?kardus_diuji]: Satu kardus yang selamat karena sebuah mesin macet, lengkap dengan sidik jari petugas kebersihan yang tidak tahu apa isinya.
 < you [?pertemuan_dicatat]: Dan laporan pertemuan saya dengan Kirana Adiwangsa, yang saya tulis malam itu juga, ketika saya belum tahu suatu hari Bapak Hadi akan menanyakannya.
 * [5] Tegaskan bahwa Kejaksaan menjamin keaslian bukti itu, dengan reputasimu dan sumpah jabatanmu sebagai jaminannya.
 > Hakim konstitusi mencatat jaminanmu dengan sopan. "Reputasi bukan alat bukti, Saudara Jaksa Agung." Putusan menjadi lebih sulit diprediksi.

@@ -215,10 +215,10 @@ narrator: Di layar, riwayat pengiriman berlangganan yang sama: puluhan amplop, k
 you: Puluhan kantor. Berapa yang menindaklanjuti?
 kurir: (menggulir layarnya ke bawah) Kalau yang kartu balasannya kembali... sebelas, Pak. Sama punya Bapak, dua belas.
 ? Apa yang kamu lakukan dengan temuan ini?
-* [10 i+2 t-1 +b_merpati_jejak +merpati_dicatat] Catat sebagai informasi intelijen, dan rahasiakan identitas pelapornya.
+* [10 i+2 t-1 +b_merpati_jejak +merpati_dicatat] Laporkan tertulis untuk diteruskan ke Seksi Intelijen, dan rahasiakan identitas pelapornya.
 > Endah membaca laporanmu tanpa berkata apa-apa, lalu berdiri di depan jendela cukup lama. "Simpan ini. Jangan dibicarakan di grup mana pun."
-! Pelapor tindak pidana korupsi berhak atas perlindungan identitas. Informasi yang belum jelas relevansinya disimpan dan dilaporkan melalui jalur yang tepat.
-< you: Masukkan ke laporan intelijen. Nama yayasannya cukup ditulis satu kali, di satu lembar, di satu brankas.
+! Pelapor tindak pidana korupsi berhak atas perlindungan identitas. Informasi yang belum menjadi bukti perkara diteruskan ke Seksi Intelijen, yang bertugas menilai dan menyimpannya.
+< you: Kita penyidik, Dim, bukan intelijen. Kita lapor, mereka yang menilai. Nama yayasannya cukup ditulis satu kali, di satu lembar, di satu brankas.
 * [5 +b_merpati_jejak] Telepon yayasan itu dan tanyakan langsung siapa yang mengirim. Cara terbuka lebih jujur daripada menyelidiki diam-diam.
 > Telepon diangkat mesin penjawab dengan suara perempuan yang sangat sopan. Seminggu kemudian, langganan ekspedisi itu dihentikan.
 ! Mengonfirmasi langsung kepada pihak yang belum jelas perannya bisa membuat sumber informasi menutup diri.
@@ -301,9 +301,9 @@ narrator: Bangku pengunjung tertawa. Salah satu hakim anggota ikut tersenyum. Ru
 seno: Saya cuma kontraktor kecil, Yang Mulia. Kalau semua kontraktor kecil dipenjara, siapa yang membangun jalan desa?
 you: Enam ratus meter, Yang Mulia. Itu jawaban atas pertanyaan terdakwa.
 ? Apa yang kamu tuntut dari Seno?
-* [10 i+2 ?b_buku_kas_tono +seno_dipenjara +uang_pengganti] Penjara, denda, dan uang pengganti sebesar yang dinikmatinya, dengan perampasan aset bila tidak dibayar.
-> Majelis menjatuhkan pidana sesuai tuntutanmu, termasuk uang pengganti. Mobil Seno yang terlalu mengilap kini berdebu di halaman Rupbasan.
-! Dalam perkara korupsi, pidana tambahan uang pengganti bertujuan memulihkan kerugian negara. Aset terpidana dapat disita dan dilelang bila uang pengganti tidak dibayar.
+* [10 i+2 ?b_buku_kas_tono +seno_dipenjara +uang_pengganti] Penjara, denda, dan uang pengganti sebesar yang dinikmatinya, dengan sita eksekusi atas hartanya bila tidak dibayar.
+> Majelis menjatuhkan pidana sesuai tuntutanmu, termasuk uang pengganti. Mobil Seno yang terlalu mengilap ditemukan Sari dari sebuah kuitansi cuci mobil. Kini ia berdebu di halaman Kejari, dengan label bernomor di setirnya.
+! Uang pengganti memulihkan kerugian negara. Bila tidak dibayar, Seksi Tindak Pidana Khusus melakukan sita eksekusi. Seksi Pemulihan Aset dan Pengelolaan Barang Bukti menelusuri hartanya, menyimpannya, lalu mengurus lelangnya.
 < hadi: Mobil itu atas nama istrinya, Pak Jaksa.
 < you: Dan jalan itu atas nama warga, Pak Hadi.
 * [6 ?b_buku_kas_tono +seno_dipenjara] Penjara saja, tetapi lama. Uang pengganti sulit dieksekusi dan hanya menambah tunggakan di laporan tahunan.
@@ -336,9 +336,9 @@ endah: Maka kita baru melihat satu daun dari pohon yang besar. Jangan terburu-bu
 you: Kalau tidak dari daunnya, dari mana, Bu?
 endah: Dari tanahnya. Cari apa yang membuat semua itu bisa tumbuh.
 ? Desa meminta bantuan agar kejadian ini tidak terulang. Apa usulmu?
-* [10 l+3 +jaga_desa] Pendampingan dana desa bersama inspektorat, papan informasi APBDes, dan kanal pengaduan.
+* [10 l+3 +jaga_desa] Usulkan Seksi Intelijen mendampingi dana desa bersama inspektorat, dengan papan APBDes dan kanal pengaduan.
 > Papan informasi APBDes berdiri di depan balai desa dua bulan kemudian, dengan angka-angka yang bisa dibaca warga dari atas sepeda motor.
-! Kejaksaan dapat memberikan pendampingan dan penerangan hukum untuk mencegah penyimpangan. Transparansi anggaran membuat warga ikut mengawasi.
+! Pendampingan dan penerangan hukum untuk desa dijalankan bidang intelijen, antara lain lewat program Jaga Desa. Penyidik yang tahu celahnya memberi bahan. Transparansi anggaran membuat warga ikut mengawasi.
 < harun: Papannya ditaruh di mana, Nak?
 < you: Di tempat orang berhenti menunggu, Pak. Yang hurufnya bisa dibaca tanpa turun dari motor.
 * [4 l-1] Serahkan pencegahannya kepada inspektorat kabupaten. Tugas penuntut umum selesai ketika putusan sudah dijalankan.
@@ -595,7 +595,7 @@ endah: Saya akan mengatakan sesuatu yang tidak akan saya ulangi, {nama}. Tujuh t
 you: Siapa, Bu?
 endah: Orang yang tidak bersalah. Untuk hari ini, itu saja yang perlu kamu tahu.
 ? Apa yang kamu lakukan dengan surat merpati kedua?
-* [10 i+1 l+2 t-2 +merpati_2] Laporkan sebagai informasi intelijen, dan teruskan berkas Wibisono ke Kejari Tanjung Sela dengan catatan yang lengkap.
+* [10 i+1 l+2 t-2 +merpati_2] Teruskan suratnya ke Seksi Intelijen, dan kirim berkas Wibisono ke Kejari Tanjung Sela dengan catatan yang lengkap.
 > Endah menandatangani surat pengantar berkas ke Tanjung Sela sebagai tindakan terakhirnya di Waringin. Lalu ia menyerahkan agenda kecilnya yang lama kepadamu. "Isinya membosankan. Simpan saja."
 ! Informasi yang belum terverifikasi tetap dicatat dan diteruskan melalui jalur resmi. Penyerahan berkas antarsatuan kerja menjaga kesinambungan penanganan perkara.
 < you: Kalau pengirimnya ingin saya bergerak sendirian, saya akan mengecewakannya. Suratnya saya catat, dan catatannya saya kirim resmi.

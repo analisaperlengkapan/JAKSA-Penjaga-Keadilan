@@ -324,6 +324,21 @@ boni: Mereka bilang ini standar. Saya bilang menarik. Kalau kita tolak, Konvensi
 you: Siapa yang meminta frasa itu dihapus?
 boni: Penasihat senior komisi persiapan. Catatannya di pinggir halaman, tulisan tangan. Kecil, rapi, sedikit miring ke kiri. (menutup map) Menarik, Pak. Orang zaman sekarang jarang menulis tangan.
 narrator: Tanpa frasa itu, Endah dan Varga kebal atas segala perbuatan, termasuk yang terjadi hampir sepuluh tahun lalu di Simpang Lima.
+narrator @-: Kamu meminta map itu lagi. Tiga kata di pinggir halaman, dengan pensil: "Terlalu sempit. Longgarkan." Huruf g-nya menutup seperti kait. Kamu hafal kait itu. Dulu ia menulis di pinggir semua berkasmu.
+? Tulisan itu ada di salinan milik Kementerian, dan pensilnya masih bisa dihapus. Apa yang kamu lakukan?
+* [10 i+2 l+1 +tulisan_dicocokkan] Minta Kementerian menyerahkan salinannya secara resmi, dan biarkan ahli mencocokkannya dengan agenda dari Waringin.
+> Laporan ahli hanya satu halaman. Jarak antarkata sama, tekanan pensil sama, kait huruf g-nya sama. Kamu membacanya sambil berdiri, lalu baru sadar kursimu ada di belakangmu sejak tadi.
+! Perbandingan tulisan tangan oleh ahli dapat menguatkan identitas penulis. Dokumen organisasi internasional dapat dilindungi kekebalan, jadi yang dipakai adalah salinan milik negara sendiri dan diperoleh secara resmi.
+< boni: Bapak mengenali tulisan ini?
+< you: Saya pernah dimarahi dengan tulisan itu, Pak Menteri. Bertahun-tahun.
+* [4] Kembalikan mapnya tanpa berkata apa-apa. Kamu sudah tahu siapa yang menulisnya, dan tahu saja sudah cukup.
+> Map itu kembali ke rak perundingan. Seminggu kemudian versi barunya diketik ulang, bersih, tanpa satu coretan pun.
+! Pengetahuan pribadi pejabat bukan alat bukti. Yang dikenali perlu dicatat dan diuji supaya bisa dipakai orang lain.
+< boni: (menerima mapnya kembali) Menarik. Bapak baru saja tidak mengatakan sesuatu.
+* [2 i-2 l-1] Balas di pinggir halaman itu juga, dengan pensil: "Saya masih ingat pelajarannya. Ibu?"
+> Jawabannya datang dua hari kemudian, di bawah tulisanmu: "Tulisanmu masih miring ke kanan kalau marah." Kamu tidak bisa memasukkannya ke berkas mana pun tanpa menjelaskan kalimat yang pertama.
+! Berkomunikasi diam-diam dengan orang yang sedang disidik merusak objektivitas dan dapat dianggap memberi peringatan kepadanya.
+< narrator: Pensil itu milik Kementerian. Kamu baru sadar masih membawanya ketika sudah sampai di mobil.
 ? Apa pertimbangan hukummu?
 * [10 i+2 l+3 +kekebalan_dibatasi] Tolak perluasannya. Kekebalan hanya untuk tugas resmi, bisa dimintakan pencabutan, dan tidak berlaku surut.
 > Komisi persiapan memprotes selama seminggu, lalu menyerah. Konvensi tetap di Jakarta. Frasa "dalam rangka tugas resmi" tetap ada, dan kamu menyimpan salinan perjanjian itu di laci, di samping agenda Endah.
@@ -376,6 +391,21 @@ you [?kajian_konstitusi]: Dari seorang penjahit, Pak Presiden. Aslinya tentang j
 @note Tim penyidikan bersama menemukan "hibah integritas" dari Corvin Futures kepada delegasi beberapa negara dan seorang anggota DPR yang paling gencar mendukung ratifikasi tanpa perubahan.
 narrator @rizal @layar: Rizal Fahmi. Anggota Komisi Hukum yang dulu menuntut Arsip Merah. Kini ia memimpin kaukus pendukung ratifikasi, dan baru saja membeli rumah ketiga.
 maya: Rumah ketiganya atas nama sopirnya, Pak. Sopirnya belum tahu.
+you: Belum tahu?
+maya: Sekarang sudah. (menunjuk ke balik kaca) Ia di ruang tunggu sejak sore. Namanya Pak Asep. Sembilan belas tahun menyetir untuk Rizal, dan baru hari ini membaca bahwa ia punya rumah sembilan miliar dengan kolam renang. Ia bertanya apakah ia harus membayar pajaknya.
+? Pak Asep adalah pemilik di atas kertas, dan malam ini ia seharusnya mengantar Rizal ke hotel. Bagaimana kamu memperlakukannya?
+* [10 i+2 l+1 +sopir_saksi] Periksa sebagai saksi dengan pendamping, jamin keamanannya, dan minta Badan Pemulihan Aset memblokir sertifikatnya malam ini.
+> Pak Asep menangis waktu diberi tahu bahwa ia tidak ditahan. Badan Pemulihan Aset memblokir tiga sertifikat sebelum kantor pertanahan tutup. Dua di antaranya, ternyata, juga atas nama orang yang belum tahu.
+! Orang yang namanya dipinjam belum tentu ikut bersalah; perannya diuji dulu sebagai saksi. Badan Pemulihan Aset menelusuri dan mengamankan asetnya, sementara penyidik mengejar pelakunya.
+< you: Bapak tidak punya rumah itu, Pak Asep. Rumah itu yang meminjam Bapak.
+* [4 l-1] Tetapkan ia tersangka pencucian uang. Namanya tercantum di sertifikat, dan tekanan akan membuatnya bicara.
+> Ia memang bicara: selama empat jam, tentang anaknya, tentang cicilan motornya, dan tentang lembar kosong yang pernah ia teken. Tidak satu pun dari itu membuatnya bersalah.
+! Tercantum sebagai pemilik tidak cukup untuk menetapkan tersangka. Harus ada bukti bahwa ia tahu atau patut menduga asal-usul hartanya.
+< maya: Pak, ia minta izin menelepon majikannya. Takut dimarahi karena terlambat.
+* [2 i-3 l-1] Suruh ia tetap mengantar Rizal dengan alat perekam di dasbornya. Tidak ada yang lebih dekat dengan Rizal daripada sopirnya.
+> Tangannya gemetar sepanjang jalan. Rizal bertanya apakah ia sakit. Pertanyaan itu, yang diajukan dengan tulus, adalah satu-satunya isi rekaman yang bisa didengar jelas.
+! Menyuruh orang yang ketakutan menyadap majikannya tanpa dasar dan tanpa perlindungan membahayakannya, dan hasilnya mudah digugurkan.
+< narrator: Pak Asep merapikan kerah seragamnya sebelum keluar. Ia masih mengira kalian sedang menolongnya.
 maya: Ia dijadwalkan bertemu "konsultan Corvin" malam ini di hotel delegasi. Konsultannya Lukas Brenner, Pak. Ia kembali sebagai staf komisi persiapan, dengan kekebalan baru.
 narrator @brenner @layar [?brenner_png]: Brenner pernah dinyatakan persona non grata. Kini ia kembali dengan bendera organisasi internasional. Kekebalan fungsional: untuk tugas resmi. Memberi suap kepada anggota parlemen bukan tugas resmi siapa pun.
 ? Bagaimana operasi ini dijalankan?
@@ -405,6 +435,7 @@ narrator @brenner @layar [?brenner_png]: Brenner pernah dinyatakan persona non g
 suara @radio: Koper diterima. Rizal membuka koper. Uang tunai dolar. Brenner berdiri di dekat jendela.
 narrator @rizal: Tim masuk. Rizal menjatuhkan koper dan uang berhamburan di karpet. Brenner tidak bergerak.
 brenner: (mengangkat kartu identitas biru organisasi internasional, tersenyum) Selamat malam. Kekebalan fungsional. Saya yakin Jaksa Agung Anda sudah membacanya.
+narrator @rizal [?sopir_saksi]: Ponsel Rizal masih tersambung ke nomor sopirnya. Dari pengeras suaranya terdengar Pak Asep, sopan seperti sembilan belas tahun terakhir, menjelaskan bahwa malam ini ia tidak bisa menjemput.
 narrator @rizal: Rizal berteriak bahwa ia anggota Komisi Hukum. Ia mengulanginya, kali ini lebih pelan, sambil memunguti uang yang bukan lagi miliknya.
 brenner @radio: (ketika kamu tiba) Kita bertemu lagi, Bapak. Saya bilang dulu: di tempat yang lebih besar.
 you: Ini memang tempat yang lebih besar, Tuan Brenner. Kameranya juga lebih banyak.
