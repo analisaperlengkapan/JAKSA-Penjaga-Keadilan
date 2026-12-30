@@ -34997,7 +34997,8 @@ window.VN_DATA = {
        "react": [
         {
          "who": "you",
-         "text": "Rizal tidak punya kekebalan apa pun, jadi dia yang kita pegang. Brenner jangan disentuh, seujung jari pun. Yang kita ambil darinya cuma gambarnya, dari tiga sudut, dengan jam di pojoknya."
+         "text": "Rizal tidak punya kekebalan apa pun, jadi dia yang kita pegang. Brenner jangan disentuh, seujung jari pun. Yang kita ambil darinya cuma gambarnya, dari tiga sudut, dengan jam di pojoknya.",
+         "place": "Hotel Delegasi · Jakarta"
         }
        ]
       },
@@ -35012,11 +35013,13 @@ window.VN_DATA = {
        "react": [
         {
          "who": "you",
-         "text": "Terlalu banyak bendera di hotel itu. Panggil Rizal dengan surat, besok pagi."
+         "text": "Terlalu banyak bendera di hotel itu. Panggil Rizal dengan surat, besok pagi.",
+         "place": "Hotel Delegasi · Jakarta"
         },
         {
          "who": "maya",
-         "text": "Besok pagi kopernya sudah punya cerita lain, Pak."
+         "text": "Besok pagi kopernya sudah punya cerita lain, Pak.",
+         "place": "Hotel Delegasi · Jakarta"
         }
        ]
       },
@@ -35031,15 +35034,18 @@ window.VN_DATA = {
        "react": [
         {
          "who": "you",
-         "text": "Dua-duanya, di lobi, sekarang. Saya mau lihat negara mana yang berani membela koper."
+         "text": "Dua-duanya, di lobi, sekarang. Saya mau lihat negara mana yang berani membela koper.",
+         "place": "Hotel Delegasi · Jakarta"
         },
         {
          "who": "maya",
-         "text": "Bukan kopernya yang akan mereka bela, Pak. Kartunya."
+         "text": "Bukan kopernya yang akan mereka bela, Pak. Kartunya.",
+         "place": "Hotel Delegasi · Jakarta"
         }
        ]
       }
      ],
+     "place": "Hotel Delegasi · Jakarta",
      "lead": [
       {
        "who": "maya",
@@ -35054,7 +35060,8 @@ window.VN_DATA = {
         "all": [
          "brenner_png"
         ]
-       }
+       },
+       "place": "Hotel Delegasi · Jakarta"
       }
      ]
     }

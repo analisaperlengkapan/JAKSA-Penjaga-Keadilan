@@ -407,6 +407,7 @@ maya: Sekarang sudah. (menunjuk ke balik kaca) Ia di ruang tunggu sejak sore. Na
 ! Menyuruh orang yang ketakutan menyadap majikannya tanpa dasar dan tanpa perlindungan membahayakannya, dan hasilnya mudah digugurkan.
 < narrator: Pak Asep merapikan kerah seragamnya sebelum keluar. Ia masih mengira kalian sedang menolongnya.
 maya: Ia dijadwalkan bertemu "konsultan Corvin" malam ini di hotel delegasi. Konsultannya Lukas Brenner, Pak. Ia kembali sebagai staf komisi persiapan, dengan kekebalan baru.
+@place Hotel Delegasi · Jakarta
 narrator @brenner @layar [?brenner_png]: Brenner pernah dinyatakan persona non grata. Kini ia kembali dengan bendera organisasi internasional. Kekebalan fungsional: untuk tugas resmi. Memberi suap kepada anggota parlemen bukan tugas resmi siapa pun.
 ? Bagaimana operasi ini dijalankan?
 * [10 i+3 l+2 t+5 ->7251] Tindak Rizal karena ia tidak kebal. Terhadap Brenner, rekam semuanya dan siapkan pencabutan kekebalannya.

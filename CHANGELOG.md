@@ -34,6 +34,12 @@ Acuannya PER-006/A/JA/07/2017 yang terakhir diubah dengan Peraturan Kejaksaan 3/
 - Lebih banyak pilihan lama yang kembali, sebagian baru terasa bertahun-tahun
   kemudian.
 
+### Perbaikan
+
+- Mengetuk dialog dua kali dengan cepat tidak lagi ikut memilih jawaban yang baru muncul
+  di bawah jari.
+- Latar beberapa adegan kini cocok dengan tempatnya.
+
 ### Teknis
 
 - Pedoman naskah mendapat tabel "Siapa mengerjakan apa" beserta pasalnya, supaya
