@@ -447,6 +447,11 @@
     if (originBuild == null) originBuild = s.build;
     if (typeof s.stableTrailIds !== 'boolean') s.stableTrailIds = hasStableTrailIds(s);
     function stamp() { if (currentBuild) s.build = currentBuild; }
+    function finishResume() {
+      s.chapterFp = ch.fp || '';
+      s.chapterLogic = ch.logic || '';
+      stamp();
+    }
     s.chapterFp = s.chapterFp || '';
     if (s.phase === 'epilogue' || s.phase === 'ending') {
       var epiFp = epilogueSignature(ending);
@@ -458,9 +463,7 @@
         trimEpilogueLog(s);
       }
       s.epiFp = epiFp;
-      s.chapterFp = ch.fp || '';
-      s.chapterLogic = ch.logic || '';
-      stamp();
+      finishResume();
       return false;
     }
     var sameChapter;
@@ -476,9 +479,7 @@
       sameChapter = !chapterChanged(originBuild, ch) && layoutCompatible(s, ch);
     }
     if (sameChapter) {
-      s.chapterFp = ch.fp || '';
-      s.chapterLogic = ch.logic || '';
-      stamp();
+      finishResume();
       return false;
     }
     var first = chapterTrailStart(s, ch);
@@ -491,9 +492,7 @@
     if (!restartChapter(s, ch, first)) {
       // Jawaban lama ada, tetapi build itu tidak menyimpan snapshot. Jangan
       // memindahkan kursor; cap sidik baru supaya pertanyaan tidak diulang.
-      s.chapterFp = ch.fp || '';
-      s.chapterLogic = ch.logic || '';
-      stamp();
+      finishResume();
       return false;
     }
     stamp();

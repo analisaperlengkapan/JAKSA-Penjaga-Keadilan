@@ -345,13 +345,17 @@ const epiLog = [
   { k: 'epi', w: 'ningsih', t: 'dialog epilog B' },
   { k: 'epi', w: 'hadi', t: 'dialog epilog C' }
 ];
-const epiLegacy = resumeFixture({
-  build: S.legacyBuild,
-  phase: 'epilogue',
-  pendingEnding: epiEnding.id,
-  epi: 2,
+function epiFixture(overrides) {
+  return resumeFixture(Object.assign({
+    build: S.legacyBuild,
+    phase: 'epilogue',
+    pendingEnding: epiEnding.id,
+    epi: 2
+  }, overrides));
+}
+const epiLegacy = epiFixture({
   epiFp: undefined,
-  log: epiLog,
+  log: epiLog.slice(),
   logTotal: epiLog.length
 });
 assert.equal(S.prepareResume(epiLegacy, byId, S.legacyBuild, D.build, epiEnding), false);
@@ -362,36 +366,21 @@ assert.equal(epiLegacy.epiFp, epiFp, 'sidik epilog tidak dicatat');
 assert.deepEqual(epiLegacy.log.map((x) => x.k), ['beat', 'choice'], 'dialog bab ikut terhapus');
 assert.equal(epiLegacy.logTotal, 2, 'logTotal tidak disesuaikan dengan dialog epilog yang dibuang');
 
-const epiSame = resumeFixture({
-  build: S.legacyBuild,
-  phase: 'epilogue',
-  pendingEnding: epiEnding.id,
-  epi: 2,
+const epiSame = epiFixture({
   epiFp: epiFp,
-  log: epiLog,
+  log: epiLog.slice(),
   logTotal: epiLog.length
 });
 assert.equal(S.prepareResume(epiSame, byId, S.legacyBuild, D.build, epiEnding), false);
 assert.equal(epiSame.epi, 2, 'epilog dengan sidik yang cocok malah diulang');
 assert.equal(epiSame.log.length, epiLog.length, 'riwayat epilog yang cocok ikut dibuang');
+assert.equal(epiSame.logTotal, epiLog.length, 'logTotal berubah padahal epilog tidak diulang');
 
-const epiStale = resumeFixture({
-  build: S.legacyBuild,
-  phase: 'epilogue',
-  pendingEnding: epiEnding.id,
-  epi: 2,
-  epiFp: 'sidik-epilog-lama'
-});
+const epiStale = epiFixture({ epiFp: 'sidik-epilog-lama' });
 assert.equal(S.prepareResume(epiStale, byId, S.legacyBuild, D.build, epiEnding), false);
 assert.equal(epiStale.epi, 0, 'epilog dengan sidik lama tidak diulang dari awal');
 
-const epiNoProof = resumeFixture({
-  build: D.build,
-  phase: 'epilogue',
-  pendingEnding: epiEnding.id,
-  epi: 2,
-  epiFp: undefined
-});
+const epiNoProof = epiFixture({ build: D.build, epiFp: undefined });
 assert.equal(S.prepareResume(epiNoProof, byId, D.build, D.build, epiEnding), false);
 assert.equal(epiNoProof.epi, 0, 'epilog tanpa sidik harus mulai dari awal meski build sama');
 
