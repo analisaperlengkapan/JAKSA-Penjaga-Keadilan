@@ -766,6 +766,8 @@ data.chapters.forEach((ch) => { delete ch._where; });
 // di depannya. ID ini mengikuti isi, jadi riwayat tetap menunjuk pilihan yang sama.
 const stableId = (parts) => crypto.createHash('sha1').update(parts.join('\u0000')).digest('hex').slice(0, 10);
 data.chapters.forEach((ch) => {
+  // Sidik isi tanpa ID keputusan, dipakai untuk membandingkan simpanan lama.
+  var sig = stableId(['s', JSON.stringify(ch)]);
   ch.choices.forEach((choice) => {
     choice.qid = stableId(['q', ch.id, choice.prompt]);
     choice.options.forEach((opt) => { opt.oid = stableId(['o', choice.qid, opt.label]); });
@@ -773,6 +775,7 @@ data.chapters.forEach((ch) => {
   // Sidik per bab agar simpanan bisa membedakan perubahan global dari perubahan
   // bab yang sedang dibuka.
   ch.fp = stableId(['f', JSON.stringify(ch)]);
+  ch.sig = sig;
 });
 
 /* ---------- laporan ---------- */

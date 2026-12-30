@@ -51,6 +51,7 @@
       beat: 0,
       seg: 'open',
       decision: 0,
+      visitStart: 0,
       score: 0,
       maxScore: 0,
       integrity: stats.integrity,
@@ -416,6 +417,7 @@
       if (!raw) return null;
       var s = JSON.parse(raw);
       if (!s || s.v !== 3 || !byId[s.chapter]) return null;
+      var originBuild = s.build;
       var sameBuild = s.build === (D.build || '');
       // Migrasi harus membaca build lama sebelum nilai bawaan menimpa penanda susunannya.
       if (window.VN_SAVE) window.VN_SAVE.migrate(s, byId);
@@ -429,14 +431,12 @@
       if (typeof s.optionOrders !== 'object' || !s.optionOrders) s.optionOrders = {};
       if (typeof s.puzzles !== 'object' || !s.puzzles) s.puzzles = {};
       if (typeof s.hints !== 'object' || !s.hints) s.hints = {};
-      if (!sameBuild) {
-        s.build = D.build || '';
-        if (s.phase === 'epilogue') s.epi = 0;
-      }
       if (window.VN_SAVE && window.VN_SAVE.prepareResume) {
         // Bab yang masih cocok melanjutkan kursor; bab yang berubah dipulihkan
         // ke keadaan sebelum keputusan pertamanya agar tidak dihitung dua kali.
-        if (window.VN_SAVE.prepareResume(s, byId)) s.optionOrders = {};
+        // Bandingkan dengan build asal simpanan, sebelum build aktif menimpanya.
+        var _prep = window.VN_SAVE.prepareResume(s, byId, originBuild, D.build || '');
+        if (_prep) s.optionOrders = {};
       } else if (!sameBuild) {
         // Cadangan bila modul simpanan tidak termuat.
         s.optionOrders = {};
@@ -445,6 +445,10 @@
         } else if (s.phase === 'epilogue') {
           s.epi = 0;
         }
+      }
+      if (!sameBuild) {
+        s.build = D.build || '';
+        if (s.phase === 'epilogue') s.epi = 0;
       }
       if (s.pendingEnding && !endingById[s.pendingEnding]) s.pendingEnding = null;
       return s;
@@ -705,6 +709,7 @@
     state.beat = 0;
     state.seg = 'open';
     state.decision = 0;
+    state.visitStart = 0;
     state.outcome = null;
     clearAuto();
     enterSpot();
@@ -997,6 +1002,14 @@
     state.log.splice(Math.max(0, state.log.length - (state.logTotal - t[12])));
     state.logTotal = t[12] - (state.log.length ? 0 : 1); // riwayat habis: pertanyaannya dicatat ulang
     state.trail.length = n;
+    var visitStart = t[1];
+    var current = chapter();
+    for (var i = state.trail.length - 1; i >= 0; i -= 1) {
+      var x = state.trail[i];
+      if (!x || x[0] !== current.id) break;
+      visitStart = x[1];
+    }
+    state.visitStart = visitStart;
     state.rewinds += 1;
     var kept = {};
     state.trail.forEach(function (x) { kept[x[0] + ':' + x[1]] = true; });

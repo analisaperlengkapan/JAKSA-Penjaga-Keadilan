@@ -81,11 +81,15 @@ function targetOk(t, where) {
   if (t.fin && !pools[t.fin]) problem(`${where}: pool ending ${t.fin} tidak ada`);
 }
 const chapterFps = new Set();
+const chapterSigs = new Set();
 for (const ch of D.chapters) {
   const where = `bab ${ch.id}`;
   if (!ch.fp) problem(`${where}: fp kosong`);
   else if (chapterFps.has(ch.fp)) problem(`${where}: fp ganda`);
   chapterFps.add(ch.fp);
+  if (!ch.sig) problem(`${where}: sig kosong`);
+  else if (chapterSigs.has(ch.sig)) problem(`${where}: sig ganda`);
+  chapterSigs.add(ch.sig);
   targetOk(ch, where);
   (ch.routes || []).forEach((r) => targetOk(r, `${where} (rute)`));
   if (allBeats(ch).some((b) => b.who !== 'narrator' && b.who !== 'you' && !D.cast[b.who])) problem(`${where}: tokoh tidak dikenal`);

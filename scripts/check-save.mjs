@@ -48,6 +48,7 @@ assert.equal(entry[2], 0, 'opsi pengintaian berpindah');
 assert.equal(entry[13], hasilDarah.choices[1].qid, 'ID keputusan tidak dicatat');
 assert.equal(entry[14], hasilDarah.choices[1].options[0].oid, 'ID opsi tidak dicatat');
 assert.equal(save.layout, S.layout, 'penanda susunan tidak diperbarui');
+assert.equal(save.visitStart, 0, 'titik mulai kunjungan biasa berubah');
 assert.equal(save.trail[0][1], 0, 'keputusan sebelum Hasil Darah ikut digeser');
 assert.equal(save.trail[2][1], 0, 'keputusan sesudah Hasil Darah ikut digeser');
 
@@ -104,57 +105,137 @@ const oldFolder = {
 S.migrate(oldFolder, byId);
 assert.equal(oldFolder.decision, 1, 'kursor Folder DEWAN tidak ikut bergeser');
 assert.equal(oldFolder.trail[0][1], 1, 'jejak Folder DEWAN tidak ikut bergeser');
+assert.equal(oldFolder.visitStart, 1, 'titik mulai kunjungan lama tidak dicatat');
 
-// Simpanan cabang sebelumnya (e839) berhenti di hasil penolakan tahanan rumah.
-// Sidik global berubah karena dialog baru, tetapi bab aktif masih cocok.
-const oldResume = {
-  v: 3,
+// Build defd sudah memuat penanda tahanan rumah. Tanpa sidik pun bab yang tidak
+// berubah harus melanjutkan kursor yang cocok.
+function resumeFixture(overrides) {
+  return Object.assign({
+    v: 3,
+    build: 'defd75fefa91',
+    chapter: 6403,
+    phase: 'outcome',
+    decision: 0,
+    outcome: 0,
+    score: 10,
+    maxScore: 10,
+    integrity: 62,
+    leadership: 51,
+    threat: 10,
+    flags: ['barter_ditolak'],
+    notes: [6403],
+    visited: [6403],
+    seenCast: ['maya', 'kael'],
+    log: Array.from({ length: 6 }, (_, i) => ({ k: 'beat', w: 'narrator', t: `log ${i}` })),
+    logTotal: 6,
+    trail: [[6403, 0, 0, 0, 0, 60, 50, 10, 0, 1, 0, 2, 5]],
+    optionOrders: { '6403:0': [0, 1, 2] },
+    puzzles: {},
+    hints: {},
+    chapterFp: ''
+  }, overrides);
+}
+
+assert.equal(S.chapterChanged('7c9ad488d06a', byId[2401]), true, 'bab 2401 tidak terdeteksi berubah');
+assert.equal(S.chapterChanged('e839333e4241', byId[6403]), true, 'Folder DEWAN tidak terdeteksi berubah');
+assert.equal(S.chapterChanged('e839333e4241', byId[5302]), false, 'bab yang tidak berubah malah dianggap berubah');
+assert.equal(S.chapterChanged('defd75fefa91', byId[6403]), false, 'build defd tidak boleh dianggap berubah');
+assert.equal(S.chapterChanged('bangunan-tak-dikenal', byId[6403]), true, 'build asing harus dianggap berubah');
+
+const compatibleResume = resumeFixture();
+S.migrate(compatibleResume, byId);
+assert.equal(S.prepareResume(compatibleResume, byId), false, 'bab yang tidak berubah malah diulang');
+assert.equal(compatibleResume.phase, 'outcome', 'kursor hasil keputusan hilang');
+assert.equal(compatibleResume.decision, 0);
+assert.equal(compatibleResume.score, 10, 'poin simpanan berubah');
+assert.equal(compatibleResume.maxScore, 10);
+assert.deepEqual(compatibleResume.flags, ['barter_ditolak']);
+assert.equal(compatibleResume.trail.length, 1);
+assert.equal(compatibleResume.visitStart, 0);
+assert.equal(compatibleResume.chapterFp, byId[6403].fp, 'sidik bab tidak dicatat');
+
+// Build e839 menambahkan penanda kael_tahanan_rumah pada opsi yang sudah ada.
+// Bab 6403 harus dipulihkan supaya penanda itu ikut diterapkan saat dijawab ulang.
+const e839Reject = resumeFixture({ build: 'e839333e4241' });
+S.migrate(e839Reject, byId);
+assert.equal(S.prepareResume(e839Reject, byId), true, 'Folder DEWAN yang berubah tidak dimulai ulang');
+assert.equal(e839Reject.phase, 'chapter');
+assert.equal(e839Reject.decision, 0);
+assert.equal(e839Reject.score, 0, 'poin penolakan lama tidak dibuang');
+assert.deepEqual(e839Reject.flags, [], 'flag penolakan lama tidak dibuang');
+assert.equal(e839Reject.trail.length, 0, 'jejak penolakan lama tidak dibuang');
+assert.equal(e839Reject.visitStart, 0);
+
+const e839HouseArrest = resumeFixture({
   build: 'e839333e4241',
-  chapter: 6403,
+  outcome: 2,
+  score: 2,
+  maxScore: 2,
+  integrity: 57,
+  flags: [],
+  trail: [[6403, 0, 2, 0, 0, 60, 50, 10, 0, 1, 0, 2, 4]],
+  log: Array.from({ length: 5 }, (_, i) => ({ k: 'beat', w: 'narrator', t: `log ${i}` })),
+  logTotal: 5
+});
+S.migrate(e839HouseArrest, byId);
+const e839OriginBuild = e839HouseArrest.build;
+// Aplikasi menimpa build aktif sebelum resume; build asal tetap dipakai untuk
+// mendeteksi perubahan bab supaya simpanan lama tidak lolos begitu saja.
+e839HouseArrest.build = 'defd75fefa91';
+assert.equal(S.prepareResume(e839HouseArrest, byId, e839OriginBuild, 'defd75fefa91'), true, 'persetujuan tahanan rumah lama tidak dimulai ulang');
+assert.equal(e839HouseArrest.build, 'defd75fefa91', 'build aktif tidak dicap sesudah resume');
+assert.equal(e839HouseArrest.phase, 'chapter');
+assert.equal(e839HouseArrest.score, 0);
+assert.deepEqual(e839HouseArrest.flags, [], 'flag persetujuan lama tidak dibuang');
+assert.equal(e839HouseArrest.trail.length, 0);
+assert.ok(byId[6403].choices[0].options[2].flags.includes('kael_tahanan_rumah'), 'opsi tahanan rumah tidak menambah penanda');
+
+// Simpanan 12.9.1 di bab 2401 juga kehilangan nur_bertahan bila melanjutkan
+// hasil lama tanpa menjalankan ulang pilihan.
+const legacy2401 = resumeFixture({
+  build: '7c9ad488d06a',
+  chapter: 2401,
   phase: 'outcome',
-  decision: 0,
+  decision: 1,
   outcome: 0,
-  score: 10,
-  maxScore: 10,
-  integrity: 62,
-  leadership: 51,
-  threat: 10,
-  flags: ['barter_ditolak'],
-  notes: [6403],
-  visited: [6403],
-  seenCast: ['maya', 'kael'],
-  log: Array.from({ length: 6 }, (_, i) => ({ k: 'beat', w: 'narrator', t: `log ${i}` })),
-  logTotal: 6,
-  trail: [[6403, 0, 0, 0, 0, 60, 50, 10, 0, 1, 0, 2, 5]],
-  optionOrders: { '6403:0': [0, 1, 2] },
-  puzzles: {},
-  hints: {}
-};
-S.migrate(oldResume, byId);
-assert.equal(S.prepareResume(oldResume, byId), false, 'bab yang tidak berubah malah diulang');
-assert.equal(oldResume.phase, 'outcome', 'kursor hasil keputusan hilang');
-assert.equal(oldResume.decision, 0);
-assert.equal(oldResume.score, 10, 'poin simpanan berubah');
-assert.equal(oldResume.maxScore, 10);
-assert.deepEqual(oldResume.flags, ['barter_ditolak']);
-assert.equal(oldResume.trail.length, 1);
-assert.equal(oldResume.chapterFp, byId[6403].fp, 'sidik bab tidak dicatat');
+  score: 20,
+  maxScore: 20,
+  integrity: 64,
+  leadership: 53,
+  flags: [],
+  notes: [2401],
+  visited: [2401],
+  seenCast: ['rosmini'],
+  log: Array.from({ length: 5 }, (_, i) => ({ k: 'beat', w: 'narrator', t: `log ${i}` })),
+  logTotal: 5,
+  trail: [
+    [2401, 0, 0, 0, 0, 60, 50, 10, 0, 1, 0, 1, 2],
+    [2401, 1, 0, 10, 10, 62, 51, 10, 0, 1, 1, 2, 4]
+  ],
+  optionOrders: { '2401:0': [0, 1, 2], '2401:1': [0, 1, 2] },
+  puzzles: { '2401:0': 1 }
+});
+S.migrate(legacy2401, byId);
+assert.equal(S.prepareResume(legacy2401, byId), true, 'bab 2401 yang berubah tidak dimulai ulang');
+assert.equal(legacy2401.phase, 'chapter');
+assert.equal(legacy2401.score, 0, 'poin draf lama tidak dibuang');
+assert.deepEqual(legacy2401.flags, [], 'flag draf lama tidak dibuang');
+assert.equal(legacy2401.trail.length, 0);
+assert.ok(byId[2401].choices[1].options[0].flags.includes('nur_bertahan'), 'opsi tolak kedua draf tidak menambah nur_bertahan');
 
 // Simpanan yang terlanjur dimulai ulang oleh build lama: kursor di awal bab,
 // tetapi jejak dan poin keputusan lama masih ada. Replay harus mulai bersih.
-const buggyResume = {
-  ...oldResume,
+const buggyResume = resumeFixture({
   phase: 'chapter',
   decision: 0,
   outcome: 0,
-  chapterFp: '',
   log: Array.from({ length: 8 }, (_, i) => ({ k: 'beat', w: 'narrator', t: `log ${i}` })),
   logTotal: 8,
   flags: ['barter_ditolak', 'kael_tahanan_rumah'],
   notes: [6403],
   seenCast: ['maya', 'kael', 'bagas'],
   trail: [[6403, 0, 0, 0, 0, 60, 50, 10, 0, 1, 0, 2, 5]]
-};
+});
 assert.equal(S.prepareResume(buggyResume, byId), true, 'jejak lama tidak dibuang');
 assert.equal(buggyResume.phase, 'chapter');
 assert.equal(buggyResume.decision, 0);
@@ -174,10 +255,8 @@ assert.equal(buggyResume.chapterFp, byId[6403].fp);
 
 // Bab yang berubah: pulihkan snapshot sebelum keputusan pertama, buang
 // keputusan sesudahnya, dan bersihkan teka-teki/urutan opsi bab itu.
-const changedChapter = {
-  v: 3,
+const changedChapter = resumeFixture({
   build: 'bangunan-berubah',
-  chapter: 6403,
   phase: 'outcome',
   decision: 1,
   outcome: 0,
@@ -198,9 +277,8 @@ const changedChapter = {
   ],
   chapterFp: 'sidik-lama',
   optionOrders: { '6403:0': [0, 1, 2], '6403:1': [0, 1], '5302:0': [0, 1] },
-  puzzles: { '6403:0': 1, '5302:0': 1 },
-  hints: {}
-};
+  puzzles: { '6403:0': 1, '5302:0': 1 }
+});
 assert.equal(S.prepareResume(changedChapter, byId), true, 'bab berubah tidak dimulai ulang');
 assert.equal(changedChapter.phase, 'chapter');
 assert.equal(changedChapter.decision, 0);
@@ -219,6 +297,89 @@ assert.equal(changedChapter.log.length, 5);
 assert.equal(changedChapter.logTotal, 5);
 assert.deepEqual(changedChapter.puzzles, {});
 assert.deepEqual(changedChapter.optionOrders, { '5302:0': [0, 1] });
+assert.equal(changedChapter.visitStart, 0);
 assert.equal(changedChapter.chapterFp, byId[6403].fp);
+
+// Ulangi ke keputusan lama yang tidak punya entri pembuka baru: kunjungan
+// dimulai dari keputusan 1, jadi validasi harus memakai titik mulai itu.
+const rewindSave = resumeFixture({
+  build: D.build,
+  chapter: 5302,
+  chapterFp: byId[5302].fp,
+  phase: 'choice',
+  decision: 1,
+  outcome: null,
+  score: 0,
+  maxScore: 0,
+  integrity: 60,
+  leadership: 50,
+  threat: 10,
+  flags: [],
+  notes: [],
+  visited: [5302],
+  seenCast: [],
+  log: [],
+  logTotal: 0,
+  trail: [],
+  visitStart: 1,
+  optionOrders: {},
+  puzzles: {}
+});
+S.migrate(rewindSave, byId);
+assert.equal(S.prepareResume(rewindSave, byId), false, 'pertanyaan lama sesudah Ulangi malah mengulang bab');
+assert.equal(rewindSave.phase, 'choice');
+assert.equal(rewindSave.decision, 1);
+assert.equal(rewindSave.visitStart, 1);
+assert.equal(rewindSave.trail.length, 0);
+
+const rewindAnswered = Object.assign({}, rewindSave, {
+  phase: 'outcome',
+  outcome: 0,
+  score: 4,
+  maxScore: 4,
+  integrity: 58,
+  trail: [[5302, 1, 0, 0, 0, 60, 50, 10, 0, 1, 0, 1, 2]]
+});
+S.migrate(rewindAnswered, byId);
+assert.equal(S.prepareResume(rewindAnswered, byId), false, 'jawaban sesudah Ulangi malah dibuang');
+assert.equal(rewindAnswered.phase, 'outcome');
+assert.equal(rewindAnswered.decision, 1);
+assert.equal(rewindAnswered.trail.length, 1);
+assert.equal(rewindAnswered.score, 4);
+
+const duplicateRewrite = Object.assign({}, rewindAnswered, {
+  trail: [rewindAnswered.trail[0], rewindAnswered.trail[0]]
+});
+S.migrate(duplicateRewrite, byId);
+assert.equal(S.prepareResume(duplicateRewrite, byId), true, 'jawaban ganda sesudah Ulangi tidak dibuang');
+assert.equal(duplicateRewrite.phase, 'chapter');
+assert.equal(duplicateRewrite.score, 0);
+assert.equal(duplicateRewrite.trail.length, 0);
+assert.equal(duplicateRewrite.visitStart, 0);
+
+const normalDuplicate = Object.assign({}, rewindSave, {
+  visitStart: 0,
+  phase: 'choice',
+  decision: 2,
+  trail: [
+    [5302, 0, 0, 0, 0, 60, 50, 10, 0, 1, 0, 1, 2],
+    [5302, 0, 0, 0, 0, 60, 50, 10, 0, 1, 0, 1, 2]
+  ]
+});
+S.migrate(normalDuplicate, byId);
+assert.equal(S.prepareResume(normalDuplicate, byId), true, 'jejak ganda pada kunjungan biasa tidak dibuang');
+assert.equal(normalDuplicate.phase, 'chapter');
+
+const inferredRewind = {
+  v: 3,
+  build: 'defd75fefa91',
+  chapter: 5302,
+  phase: 'choice',
+  decision: 1,
+  trail: []
+};
+S.migrate(inferredRewind, byId);
+assert.equal(inferredRewind.visitStart, 1, 'titik mulai Ulangi tidak diisi dari kursor');
+assert.equal(S.prepareResume(inferredRewind, byId), false, 'simpanan Ulangi tanpa titik mulai tidak dilanjutkan');
 
 console.log('OK: migrasi simpanan 12.9.1, ID keputusan stabil, dan resume tidak menghitung ganda.');

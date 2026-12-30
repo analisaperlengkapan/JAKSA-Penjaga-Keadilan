@@ -61,6 +61,9 @@ petunjuk kepada bawahannya.
   ID keputusan yang stabil, dan simpanan lama dimigrasikan sekali saat dimuat.
 - Melanjutkan simpanan setelah pembaruan tidak lagi menghitung keputusan yang sudah
   dijawab dua kali. Bab yang berubah dimulai dari keadaan sebelum keputusan pertamanya.
+- Simpanan lama yang babnya berubah dipulihkan sebelum keputusan pertama, sehingga
+  penanda baru seperti persetujuan tahanan rumah dan `nur_bertahan` ikut diterapkan.
+- Posisi pertanyaan yang dibuka lewat Ulangi tetap tersimpan saat simpanan dilanjutkan.
 - Setelah tahanan rumah disetujui di Folder DEWAN, cerita menjelaskan mengapa
   pemeriksaan tetap dilakukan di rumah tahanan.
 - Mengetuk dialog dua kali dengan cepat tidak lagi ikut memilih jawaban yang baru muncul
@@ -75,8 +78,10 @@ petunjuk kepada bawahannya.
 - `check:story` kini menjalankan 3000 simulasi acak per saga supaya cabang yang dalam
   tidak lolos karena kebetulan.
 - Setiap keputusan dan opsi punya ID isi yang tidak bergantung pada posisinya, dan
-  setiap bab punya sidik sendiri. `check:save` menguji migrasi simpanan 12.9.1,
-  kursor yang masih cocok, dan pemulihan bab yang berubah di CI.
+  setiap bab punya sidik isi serta sidik penuh. Simpanan lama dibandingkan dengan
+  sidik build sumbernya sebelum build aktif dicap, jadi bab yang berubah tidak lolos
+  sebagai bab yang sama; `check:save` menguji migrasi 12.9.1, kursor yang masih cocok,
+  pemulihan bab yang berubah, dan posisi Ulangi di CI.
 - Perubahan ini untuk versi web. APK dan paket Windows 12.9.1 belum dibangun ulang.
 
 ## [12.9.1] - 2026-12-28
