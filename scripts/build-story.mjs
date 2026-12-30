@@ -761,6 +761,17 @@ data.endings.forEach((e) => {
 
 data.chapters.forEach((ch) => { delete ch._where; });
 
+/* ---------- ID keputusan yang stabil ---------- */
+// Jejak simpanan lama memakai indeks posisi, yang bergeser bila keputusan disisipkan
+// di depannya. ID ini mengikuti isi, jadi riwayat tetap menunjuk pilihan yang sama.
+const stableId = (parts) => crypto.createHash('sha1').update(parts.join('\u0000')).digest('hex').slice(0, 10);
+data.chapters.forEach((ch) => {
+  ch.choices.forEach((choice) => {
+    choice.qid = stableId(['q', ch.id, choice.prompt]);
+    choice.options.forEach((opt) => { opt.oid = stableId(['o', choice.qid, opt.label]); });
+  });
+});
+
 /* ---------- laporan ---------- */
 const stats = {
   sagas: data.sagas.length,

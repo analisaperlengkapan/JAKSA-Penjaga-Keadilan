@@ -70,6 +70,7 @@
       puzzles: {},
       hints: {},
       build: D.build || '',
+      layout: window.VN_SAVE ? window.VN_SAVE.layout : 2,
       outcome: null,
       lastDelta: null,
       pendingEnding: null,
@@ -414,6 +415,8 @@
       var s = JSON.parse(raw);
       if (!s || s.v !== 3 || !byId[s.chapter]) return null;
       var sameBuild = s.build === (D.build || '');
+      // Migrasi harus membaca build lama sebelum nilai bawaan menimpa penanda susunannya.
+      if (window.VN_SAVE) window.VN_SAVE.migrate(s, byId);
       var base = freshState(s.startSaga || 1, s.name);
       for (var k in base) if (Object.prototype.hasOwnProperty.call(base, k) && s[k] == null) s[k] = base[k];
       if (!Array.isArray(s.flags)) s.flags = [];
@@ -943,13 +946,23 @@
    * ------------------------------------------------------------------ */
   // Catat keadaan tepat sebelum memilih. Daftar-daftar di status hanya bertambah, jadi cukup panjangnya yang disimpan.
   function markDecision(ch, index) {
+    var choice = choicesOf(ch)[state.decision];
+    var opt = choice && choice.options[index];
     state.trail.push([ch.id, state.decision, index, state.score, state.maxScore, state.integrity, state.leadership, state.threat,
-      state.flags.length, state.visited.length, state.notes.length, state.seenCast.length, state.logTotal]);
+      state.flags.length, state.visited.length, state.notes.length, state.seenCast.length, state.logTotal,
+      choice ? choice.qid || '' : '', opt ? opt.oid || '' : '']);
   }
   // Keputusan di jejak ke-n; kosong bila babnya sudah berubah di versi baru.
   function decisionAt(n) {
     var t = state.trail[n];
-    var ch = t && byId[t[0]];
+    if (!t) return null;
+    var r = window.VN_SAVE && window.VN_SAVE.resolve(t, byId);
+    if (r) {
+      t[1] = r.decision;
+      t[2] = r.option;
+      return { ch: r.ch, choice: r.choice, opt: r.opt };
+    }
+    var ch = byId[t[0]];
     var choice = ch && choicesOf(ch)[t[1]];
     var opt = choice && choice.options[t[2]];
     return opt ? { ch: ch, choice: choice, opt: opt } : null;

@@ -56,6 +56,11 @@ petunjuk kepada bawahannya.
 
 ### Perbaikan
 
+- Simpanan 12.9.1 tidak lagi menampilkan atau mengulang keputusan yang salah setelah
+  enam bab mendapat keputusan baru di depannya. Riwayat dan tombol Ulangi memakai
+  ID keputusan yang stabil, dan simpanan lama dimigrasikan sekali saat dimuat.
+- Setelah tahanan rumah disetujui di Folder DEWAN, cerita menjelaskan mengapa
+  pemeriksaan tetap dilakukan di rumah tahanan.
 - Mengetuk dialog dua kali dengan cepat tidak lagi ikut memilih jawaban yang baru muncul
   di bawah jari.
 - Latar beberapa adegan kini cocok dengan tempatnya.
@@ -67,6 +72,8 @@ petunjuk kepada bawahannya.
 - Potret Rosmini Yunus dirakit dari potret sintetis yang sudah ada di proyek ini.
 - `check:story` kini menjalankan 3000 simulasi acak per saga supaya cabang yang dalam
   tidak lolos karena kebetulan.
+- Setiap keputusan dan opsi punya ID isi yang tidak bergantung pada posisinya, dan
+  `check:save` menguji migrasi simpanan 12.9.1 di CI.
 - Perubahan ini untuk versi web. APK dan paket Windows 12.9.1 belum dibangun ulang.
 
 ## [12.9.1] - 2026-12-28

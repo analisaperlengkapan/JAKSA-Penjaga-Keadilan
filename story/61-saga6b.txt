@@ -414,10 +414,11 @@ narrator @-: Pagi itu datang surat dari pengacara para terdakwa kapal riset. Kli
 > Contohnya datang: tiga detik suara orang berdeham. Pengacaranya kini punya surat bahwa Kejaksaan pernah menawar.
 ! Menawar status penahanan dengan imbalan informasi membuka tuduhan bahwa keterangan itu dibeli, dan melemahkan nilainya di sidang.
 < maya: Tiga detik, Pak. Ahli kita bilang ia sedang pilek.
-* [2 i-3] Setujui tahanan rumah. Isi rapat Dewan jauh lebih berharga daripada satu orang di dalam sel.
+* [2 i-3 +kael_tahanan_rumah] Setujui tahanan rumah. Isi rapat Dewan jauh lebih berharga daripada satu orang di dalam sel.
 > Ia pulang hari Sabtu dan lupa hari Minggu. "Ingatan klien saya terganggu oleh tekanan," tulis pengacaranya, dengan lampiran surat dokter.
 ! Mengubah status penahanan di luar pertimbangan hukum adalah penyalahgunaan kewenangan, sekalipun tujuannya membuka bukti penting.
 < maya: Pak, kita baru saja membayar di muka.
+narrator @- [?kael_tahanan_rumah]: Tahanan rumah itu tidak bertahan seminggu. Klien itu tidak kembali ke rumah pada jam malam yang ditetapkan, dan pengadilan mencabut penangguhannya hari Selasa. Sejak itu ia kembali ditahan di rumah tahanan, sehingga pemeriksaan tetap dilakukan di sana.
 ? Bagaimana kamu membuka jalan ke isi rapat Dewan?
 * [10 i+2 l+1 ?b_folder_dewan ->6451] Minta izin pengadilan untuk membukanya, lalu cari kuncinya lewat ahli atau keterangan tersangka.
 > Penetapan pengadilan keluar dalam seminggu. Kamu tahu siapa yang mungkin punya kuncinya. Ia sedang menunggu sidang di rumah tahanan.
