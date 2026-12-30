@@ -353,28 +353,15 @@
     if (Array.isArray(list) && typeof n === 'number' && n >= 0 && n <= list.length) list.length = n;
   }
 
-  // Pulihkan keadaan sebelum keputusan pertama bab ini, lalu buang jejaknya.
-  function restartChapter(s, ch, first) {
-    var t = first >= 0 ? s.trail[first] : null;
-    if (t) {
-      s.score = t[3];
-      s.maxScore = t[4];
-      s.integrity = t[5];
-      s.leadership = t[6];
-      s.threat = t[7];
-      truncate(s.flags, t[8]);
-      truncate(s.visited, t[9]);
-      truncate(s.notes, t[10]);
-      truncate(s.seenCast, t[11]);
-      if (Array.isArray(s.log) && typeof s.logTotal === 'number' && typeof t[12] === 'number') {
-        s.log.splice(Math.max(0, s.log.length - (s.logTotal - t[12])));
-        s.logTotal = t[12] - (s.log.length ? 0 : 1);
-      }
-      s.trail.length = first;
-      var kept = {};
-      s.trail.forEach(function (x) { kept[x[0] + ':' + x[1]] = true; });
-      Object.keys(s.puzzles || {}).forEach(function (k) { if (!kept[k]) delete s.puzzles[k]; });
-    }
+  // Baris jejak lama belum tentu menyimpan keadaan sebelum memilih.
+  function hasSnapshot(t) {
+    return Array.isArray(t) && t.length > 11 &&
+      typeof t[3] === 'number' && typeof t[4] === 'number' &&
+      typeof t[5] === 'number' && typeof t[6] === 'number' &&
+      typeof t[7] === 'number';
+  }
+
+  function resetCursor(s, ch) {
     if (s.optionOrders && typeof s.optionOrders === 'object') {
       Object.keys(s.optionOrders).forEach(function (k) {
         if (k.indexOf(ch.id + ':') === 0) delete s.optionOrders[k];
@@ -392,6 +379,32 @@
     s.epi = 0;
     s.chapterFp = ch.fp || '';
     s.chapterLogic = ch.logic || '';
+  }
+
+  // Pulihkan keadaan sebelum keputusan pertama bab ini, lalu buang jejaknya.
+  // Tanpa snapshot, jangan ubah apa pun; pemanggil mempertahankan kursor.
+  function restartChapter(s, ch, first) {
+    var t = first >= 0 ? s.trail[first] : null;
+    if (!hasSnapshot(t)) return false;
+    s.score = t[3];
+    s.maxScore = t[4];
+    s.integrity = t[5];
+    s.leadership = t[6];
+    s.threat = t[7];
+    truncate(s.flags, t[8]);
+    truncate(s.visited, t[9]);
+    truncate(s.notes, t[10]);
+    truncate(s.seenCast, t[11]);
+    if (Array.isArray(s.log) && typeof s.logTotal === 'number' && typeof t[12] === 'number') {
+      s.log.splice(Math.max(0, s.log.length - (s.logTotal - t[12])));
+      s.logTotal = t[12] - (s.log.length ? 0 : 1);
+    }
+    s.trail.length = first;
+    var kept = {};
+    s.trail.forEach(function (x) { kept[x[0] + ':' + x[1]] = true; });
+    Object.keys(s.puzzles || {}).forEach(function (k) { if (!kept[k]) delete s.puzzles[k]; });
+    resetCursor(s, ch);
+    return true;
   }
 
   // Siapkan kursor simpanan: pertahankan bila bab dan segmennya masih cocok,
@@ -431,7 +444,19 @@
     }
     var first = chapterTrailStart(s, ch);
     if (first >= (s.trail || []).length) first = -1;
-    restartChapter(s, ch, first);
+    if (first === -1) {
+      resetCursor(s, ch);
+      stamp();
+      return true;
+    }
+    if (!restartChapter(s, ch, first)) {
+      // Jawaban lama ada, tetapi build itu tidak menyimpan snapshot. Jangan
+      // memindahkan kursor; cap sidik baru supaya pertanyaan tidak diulang.
+      s.chapterFp = ch.fp || '';
+      s.chapterLogic = ch.logic || '';
+      stamp();
+      return false;
+    }
     stamp();
     return true;
   }

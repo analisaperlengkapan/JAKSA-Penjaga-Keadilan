@@ -72,6 +72,8 @@ petunjuk kepada bawahannya.
   tidak membuat pemain melewatkan dialog yang belum dibaca.
 - Simpanan lama tanpa ID baris memulai segmen dari awal, bukan memakai indeks lama
   yang bisa sudah bergeser.
+- Simpanan yang jejaknya tidak menyimpan snapshot tidak dipindahkan ke awal bab,
+  sehingga skor dan indikator tidak menjadi kosong atau terhitung dua kali.
 - Posisi pertanyaan yang dibuka lewat Ulangi tetap tersimpan saat simpanan dilanjutkan.
 - Setelah tahanan rumah disetujui di Folder DEWAN, cerita menjelaskan mengapa
   pemeriksaan tetap dilakukan di rumah tahanan.

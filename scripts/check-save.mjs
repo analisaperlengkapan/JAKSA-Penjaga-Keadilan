@@ -221,6 +221,56 @@ assert.deepEqual(noLogicFingerprint.flags, []);
 assert.equal(noLogicFingerprint.trail.length, 0);
 assert.equal(noLogicFingerprint.chapterLogic, byId[6403].logic);
 
+// Build lama bisa menyimpan baris jejak tanpa snapshot. Jangan mengubah kursor
+// dan jangan membuat skor/indikator menjadi undefined.
+const shortTrail = resumeFixture({
+  build: S.legacyBuild,
+  chapterFp: '',
+  chapterLogic: undefined,
+  outcome: 0,
+  score: 10,
+  maxScore: 10,
+  integrity: 62,
+  leadership: 51,
+  threat: 10,
+  flags: ['barter_ditolak'],
+  trail: [[6403, 0, 0]]
+});
+S.migrate(shortTrail, byId);
+assert.equal(S.prepareResume(shortTrail, byId, S.legacyBuild, D.build), false, 'baris tanpa snapshot tidak boleh memindahkan kursor');
+assert.equal(shortTrail.phase, 'outcome');
+assert.equal(shortTrail.score, 10);
+assert.equal(shortTrail.integrity, 62);
+assert.equal(shortTrail.leadership, 51);
+assert.equal(shortTrail.threat, 10);
+assert.equal(shortTrail.chapterFp, byId[6403].fp);
+assert.equal(shortTrail.chapterLogic, byId[6403].logic);
+
+// Tanpa jawaban lama di bab ini, kursor boleh direset tetapi keadaan tidak
+// boleh berubah menjadi undefined.
+const noTrail = resumeFixture({
+  chapterFp: '',
+  chapterLogic: undefined,
+  outcome: 0,
+  score: 10,
+  maxScore: 10,
+  integrity: 62,
+  leadership: 51,
+  threat: 10,
+  flags: ['barter_ditolak'],
+  trail: []
+});
+S.migrate(noTrail, byId);
+assert.equal(S.prepareResume(noTrail, byId, S.legacyBuild, D.build), true, 'bab tanpa jawaban tidak direset');
+assert.equal(noTrail.phase, 'chapter');
+assert.equal(noTrail.decision, 0);
+assert.equal(noTrail.outcome, null);
+assert.equal(noTrail.trail.length, 0);
+assert.equal(noTrail.score, 10);
+assert.equal(noTrail.integrity, 62);
+assert.equal(noTrail.leadership, 51);
+assert.equal(noTrail.threat, 10);
+
 // Opsi kedua Folder DEWAN ditukar urutannya. Hasil harus tetap memakai opsi
 // yang tercatat di riwayat, bukan indeks lama yang sekarang menunjuk opsi lain.
 const swappedChapter = JSON.parse(JSON.stringify(byId[6403]));
