@@ -416,6 +416,8 @@
       copy.chapterFp = current ? current.fp || '' : '';
       copy.chapterLogic = current ? current.logic || '' : '';
       copy.beatId = activeBeatId();
+      copy.epiFp = state.pendingEnding && window.VN_SAVE && window.VN_SAVE.epilogueSignature
+        ? window.VN_SAVE.epilogueSignature(endingById[state.pendingEnding]) : '';
       localStorage.setItem(storeKey(SAVE_BASE), JSON.stringify(copy));
       return true;
     } catch (e) { return false; }
@@ -444,7 +446,7 @@
         // Bab yang masih cocok melanjutkan kursor; bab yang berubah dipulihkan
         // ke keadaan sebelum keputusan pertamanya agar tidak dihitung dua kali.
         // Bandingkan dengan build asal simpanan, sebelum build aktif menimpanya.
-        var _prep = window.VN_SAVE.prepareResume(s, byId, originBuild, D.build || '');
+        var _prep = window.VN_SAVE.prepareResume(s, byId, originBuild, D.build || '', endingById[s.pendingEnding]);
         if (_prep) s.optionOrders = {};
       }
       if (!sameBuild) {

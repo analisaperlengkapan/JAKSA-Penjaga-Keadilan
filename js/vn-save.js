@@ -136,6 +136,23 @@
 
   function choicesOf(ch) { return ch && ch.choices || []; }
 
+  // Sidik isi epilog, terpisah dari sidik bab. Dipakai untuk memastikan
+  // penambahan atau penulisan ulang dialog tidak melewati baris baru.
+  function epilogueSignature(ending) {
+    var beats = ending && ending.epilogue || [];
+    var text = (ending && ending.id || '') + '\u0000';
+    for (var i = 0; i < beats.length; i += 1) {
+      var b = beats[i] || {};
+      text += [b.who || '', b.text || '', b.place || '', b.time || '', b.show || '', b.via || ''].join('\u0001') + '\u0002';
+    }
+    var h = 2166136261;
+    for (var j = 0; j < text.length; j += 1) {
+      h ^= text.charCodeAt(j);
+      h = Math.imul(h, 16777619);
+    }
+    return (h >>> 0).toString(16);
+  }
+
   // Build yang tidak dikenal belum terbukti tidak berubah, jadi bab aktifnya
   // lebih aman dipulihkan daripada melanjutkan dengan penanda yang mungkin hilang.
   function chapterChanged(build, ch) {
@@ -411,7 +428,7 @@
   // selain itu mulai bab dari keadaan sebelum keputusan pertamanya.
   // originBuild adalah build asal simpanan; currentBuild hanya dicap setelah
   // keputusan resume diambil supaya build aktif tidak menyamarkan perubahan bab.
-  function prepareResume(s, byId, originBuild, currentBuild) {
+  function prepareResume(s, byId, originBuild, currentBuild, ending) {
     var ch = byId[s.chapter];
     if (!ch) return false;
     if (originBuild == null) originBuild = s.build;
@@ -419,6 +436,12 @@
     function stamp() { if (currentBuild) s.build = currentBuild; }
     s.chapterFp = s.chapterFp || '';
     if (s.phase === 'epilogue' || s.phase === 'ending') {
+      var epiFp = epilogueSignature(ending);
+      // Build cerita tidak menghitung isi epilog, jadi sidik tersimpan adalah
+      // satu-satunya bukti bahwa baris yang sudah dilewati masih sama. Simpanan
+      // lama tanpa sidik harus mulai dari awal epilog.
+      if (s.phase === 'epilogue' && (!s.epiFp || !epiFp || s.epiFp !== epiFp)) s.epi = 0;
+      s.epiFp = epiFp;
       s.chapterFp = ch.fp || '';
       s.chapterLogic = ch.logic || '';
       stamp();
@@ -467,6 +490,7 @@
     inserted: INSERTED,
     resolve: resolve,
     chapterChanged: chapterChanged,
+    epilogueSignature: epilogueSignature,
     migrate: migrate,
     prepareResume: prepareResume
   };

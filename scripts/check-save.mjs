@@ -333,6 +333,54 @@ assert.equal(noTrail.integrity, 62);
 assert.equal(noTrail.leadership, 51);
 assert.equal(noTrail.threat, 10);
 
+// Epilog: posisi lama hanya boleh dipertahankan bila sidik naskahnya terbukti
+// sama. Tanpa sidik, mulai dari baris pertama.
+const epiEnding = D.endings.find((e) => e.id === 'kajari_viral');
+assert.ok(epiEnding && epiEnding.epilogue.length > 2, 'epilog uji tidak ditemukan');
+const epiFp = S.epilogueSignature(epiEnding);
+const epiLegacy = resumeFixture({
+  build: S.legacyBuild,
+  phase: 'epilogue',
+  pendingEnding: epiEnding.id,
+  epi: 2,
+  epiFp: undefined
+});
+assert.equal(S.prepareResume(epiLegacy, byId, S.legacyBuild, D.build, epiEnding), false);
+assert.equal(epiLegacy.epi, 0, 'epilog lama tanpa sidik tidak diulang dari awal');
+assert.equal(epiLegacy.pendingEnding, epiEnding.id, 'akhir yang dipilih berubah');
+assert.equal(epiLegacy.score, 10, 'skor berubah saat mengulang epilog');
+assert.equal(epiLegacy.epiFp, epiFp, 'sidik epilog tidak dicatat');
+
+const epiSame = resumeFixture({
+  build: S.legacyBuild,
+  phase: 'epilogue',
+  pendingEnding: epiEnding.id,
+  epi: 2,
+  epiFp: epiFp
+});
+assert.equal(S.prepareResume(epiSame, byId, S.legacyBuild, D.build, epiEnding), false);
+assert.equal(epiSame.epi, 2, 'epilog dengan sidik yang cocok malah diulang');
+
+const epiStale = resumeFixture({
+  build: S.legacyBuild,
+  phase: 'epilogue',
+  pendingEnding: epiEnding.id,
+  epi: 2,
+  epiFp: 'sidik-epilog-lama'
+});
+assert.equal(S.prepareResume(epiStale, byId, S.legacyBuild, D.build, epiEnding), false);
+assert.equal(epiStale.epi, 0, 'epilog dengan sidik lama tidak diulang dari awal');
+
+const epiNoProof = resumeFixture({
+  build: D.build,
+  phase: 'epilogue',
+  pendingEnding: epiEnding.id,
+  epi: 2,
+  epiFp: undefined
+});
+assert.equal(S.prepareResume(epiNoProof, byId, D.build, D.build, epiEnding), false);
+assert.equal(epiNoProof.epi, 0, 'epilog tanpa sidik harus mulai dari awal meski build sama');
+
 // Opsi kedua Folder DEWAN ditukar urutannya. Hasil harus tetap memakai opsi
 // yang tercatat di riwayat, bukan indeks lama yang sekarang menunjuk opsi lain.
 const swappedChapter = JSON.parse(JSON.stringify(byId[6403]));
