@@ -77,7 +77,8 @@ petunjuk kepada bawahannya.
 - Lanjutkan tidak lagi mereset kursor sendiri di luar `prepareResume`; bila
   pemulihan tidak aman, kursor simpanan dipakai apa adanya.
 - Epilog lama tanpa sidik naskah mulai dari baris pertama, sehingga dialog baru
-  atau yang ditulis ulang tidak terlewat setelah pembaruan.
+  atau yang ditulis ulang tidak terlewat setelah pembaruan. Catatan dialog
+  epilog yang diputar ulang juga dibuang dari Riwayat Bacaan.
 - Posisi pertanyaan yang dibuka lewat Ulangi tetap tersimpan saat simpanan dilanjutkan.
 - Setelah tahanan rumah disetujui di Folder DEWAN, cerita menjelaskan mengapa
   pemeriksaan tetap dilakukan di rumah tahanan.

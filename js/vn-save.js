@@ -153,6 +153,19 @@
     return (h >>> 0).toString(16);
   }
 
+  // Saat epilog diulang, catatan dialog epilog yang sudah dibaca juga harus
+  // dibuang supaya Riwayat Bacaan tidak menampilkan dialog yang sama dua kali.
+  function trimEpilogueLog(s) {
+    var log = s.log;
+    if (!Array.isArray(log)) return;
+    var cut = log.length;
+    while (cut > 0 && log[cut - 1] && log[cut - 1].k === 'epi') cut -= 1;
+    var removed = log.length - cut;
+    if (!removed) return;
+    log.length = cut;
+    s.logTotal = Math.max(0, (typeof s.logTotal === 'number' ? s.logTotal : 0) - removed);
+  }
+
   // Build yang tidak dikenal belum terbukti tidak berubah, jadi bab aktifnya
   // lebih aman dipulihkan daripada melanjutkan dengan penanda yang mungkin hilang.
   function chapterChanged(build, ch) {
@@ -440,7 +453,10 @@
       // Build cerita tidak menghitung isi epilog, jadi sidik tersimpan adalah
       // satu-satunya bukti bahwa baris yang sudah dilewati masih sama. Simpanan
       // lama tanpa sidik harus mulai dari awal epilog.
-      if (s.phase === 'epilogue' && (!s.epiFp || !epiFp || s.epiFp !== epiFp)) s.epi = 0;
+      if (s.phase === 'epilogue' && (!s.epiFp || !epiFp || s.epiFp !== epiFp)) {
+        s.epi = 0;
+        trimEpilogueLog(s);
+      }
       s.epiFp = epiFp;
       s.chapterFp = ch.fp || '';
       s.chapterLogic = ch.logic || '';
