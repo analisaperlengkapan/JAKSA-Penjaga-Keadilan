@@ -74,6 +74,8 @@ petunjuk kepada bawahannya.
   yang bisa sudah bergeser.
 - Simpanan yang jejaknya tidak menyimpan snapshot tidak dipindahkan ke awal bab,
   sehingga skor dan indikator tidak menjadi kosong atau terhitung dua kali.
+- Lanjutkan tidak lagi mereset kursor sendiri di luar `prepareResume`; bila
+  pemulihan tidak aman, kursor simpanan dipakai apa adanya.
 - Posisi pertanyaan yang dibuka lewat Ulangi tetap tersimpan saat simpanan dilanjutkan.
 - Setelah tahanan rumah disetujui di Folder DEWAN, cerita menjelaskan mengapa
   pemeriksaan tetap dilakukan di rumah tahanan.

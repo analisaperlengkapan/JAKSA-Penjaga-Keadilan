@@ -246,6 +246,68 @@ assert.equal(shortTrail.threat, 10);
 assert.equal(shortTrail.chapterFp, byId[6403].fp);
 assert.equal(shortTrail.chapterLogic, byId[6403].logic);
 
+// Baris dengan snapshot harus dipulihkan sebelum keputusan pertama.
+const snapshotTrail = resumeFixture({
+  build: S.legacyBuild,
+  chapterFp: '',
+  chapterLogic: undefined,
+  outcome: 0,
+  score: 10,
+  maxScore: 10,
+  integrity: 62,
+  leadership: 51,
+  threat: 10,
+  flags: ['barter_ditolak'],
+  trail: [[6403, 0, 0, 0, 0, 60, 50, 10, 0, 1, 0, 2, 4, folderChoice.qid, folderChoice.options[0].oid]]
+});
+S.migrate(snapshotTrail, byId);
+assert.equal(S.prepareResume(snapshotTrail, byId, S.legacyBuild, D.build), true, 'snapshot tidak memulai ulang bab');
+assert.equal(snapshotTrail.phase, 'chapter');
+assert.equal(snapshotTrail.score, 0);
+assert.equal(snapshotTrail.maxScore, 0);
+assert.equal(snapshotTrail.integrity, 60);
+assert.equal(snapshotTrail.leadership, 50);
+assert.equal(snapshotTrail.threat, 10);
+assert.deepEqual(snapshotTrail.flags, []);
+assert.equal(snapshotTrail.trail.length, 0);
+
+// Simulasi menjawab ulang setelah pemulihan. Hasilnya harus sama dengan
+// menjawab sekali dari awal bab, bukan simpanan lama ditambah efek baru.
+function applyAnswer(s, ch, index) {
+  var choice = ch.choices[s.decision];
+  var opt = choice.options[index];
+  var snapshot = [ch.id, s.decision, index, s.score, s.maxScore, s.integrity, s.leadership, s.threat,
+    s.flags.length, s.visited.length, s.notes.length, s.seenCast.length, s.logTotal, choice.qid, opt.oid];
+  s.score += opt.points || 0;
+  s.maxScore += opt.points || 0;
+  s.integrity += opt.integrity || 0;
+  s.leadership += opt.leadership || 0;
+  s.threat += opt.threat || 0;
+  (opt.flags || []).forEach(function (f) { if (s.flags.indexOf(f) === -1) s.flags.push(f); });
+  s.trail.push(snapshot);
+}
+const freshAnswer = resumeFixture({
+  phase: 'chapter',
+  outcome: null,
+  score: 0,
+  maxScore: 0,
+  integrity: 60,
+  leadership: 50,
+  threat: 10,
+  flags: [],
+  trail: []
+});
+applyAnswer(freshAnswer, byId[6403], 0);
+applyAnswer(snapshotTrail, byId[6403], 0);
+assert.equal(snapshotTrail.score, freshAnswer.score, 'skor menjawab ulang tidak sama dengan menjawab sekali');
+assert.equal(snapshotTrail.maxScore, freshAnswer.maxScore);
+assert.equal(snapshotTrail.integrity, freshAnswer.integrity);
+assert.equal(snapshotTrail.leadership, freshAnswer.leadership);
+assert.equal(snapshotTrail.threat, freshAnswer.threat);
+assert.deepEqual(snapshotTrail.flags, freshAnswer.flags);
+assert.equal(snapshotTrail.trail.length, 1);
+assert.equal(snapshotTrail.trail[0][3], 0, 'snapshot jawaban ulang bukan keadaan awal bab');
+
 // Tanpa jawaban lama di bab ini, kursor boleh direset tetapi keadaan tidak
 // boleh berubah menjadi undefined.
 const noTrail = resumeFixture({

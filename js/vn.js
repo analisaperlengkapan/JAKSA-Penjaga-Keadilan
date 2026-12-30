@@ -446,18 +446,9 @@
         // Bandingkan dengan build asal simpanan, sebelum build aktif menimpanya.
         var _prep = window.VN_SAVE.prepareResume(s, byId, originBuild, D.build || '');
         if (_prep) s.optionOrders = {};
-      } else if (!sameBuild) {
-        // Cadangan bila modul simpanan tidak termuat.
-        s.optionOrders = {};
-        if (s.phase === 'choice' || s.phase === 'outcome' || s.phase === 'dialogue') {
-          s.phase = 'chapter'; s.beat = 0; s.seg = 'open'; s.decision = 0; s.outcome = null; s.lastDelta = null;
-        } else if (s.phase === 'epilogue') {
-          s.epi = 0;
-        }
       }
       if (!sameBuild) {
         s.build = D.build || '';
-        if (s.phase === 'epilogue') s.epi = 0;
       }
       if (s.pendingEnding && !endingById[s.pendingEnding]) s.pendingEnding = null;
       return s;
