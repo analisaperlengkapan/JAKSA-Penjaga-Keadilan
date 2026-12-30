@@ -80,8 +80,12 @@ function targetOk(t, where) {
   if (t.end && !endingById.has(t.end)) problem(`${where}: ending ${t.end} tidak ada`);
   if (t.fin && !pools[t.fin]) problem(`${where}: pool ending ${t.fin} tidak ada`);
 }
+const chapterFps = new Set();
 for (const ch of D.chapters) {
   const where = `bab ${ch.id}`;
+  if (!ch.fp) problem(`${where}: fp kosong`);
+  else if (chapterFps.has(ch.fp)) problem(`${where}: fp ganda`);
+  chapterFps.add(ch.fp);
   targetOk(ch, where);
   (ch.routes || []).forEach((r) => targetOk(r, `${where} (rute)`));
   if (allBeats(ch).some((b) => b.who !== 'narrator' && b.who !== 'you' && !D.cast[b.who])) problem(`${where}: tokoh tidak dikenal`);

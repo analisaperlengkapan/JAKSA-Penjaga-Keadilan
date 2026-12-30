@@ -770,6 +770,9 @@ data.chapters.forEach((ch) => {
     choice.qid = stableId(['q', ch.id, choice.prompt]);
     choice.options.forEach((opt) => { opt.oid = stableId(['o', choice.qid, opt.label]); });
   });
+  // Sidik per bab agar simpanan bisa membedakan perubahan global dari perubahan
+  // bab yang sedang dibuka.
+  ch.fp = stableId(['f', JSON.stringify(ch)]);
 });
 
 /* ---------- laporan ---------- */

@@ -59,6 +59,8 @@ petunjuk kepada bawahannya.
 - Simpanan 12.9.1 tidak lagi menampilkan atau mengulang keputusan yang salah setelah
   enam bab mendapat keputusan baru di depannya. Riwayat dan tombol Ulangi memakai
   ID keputusan yang stabil, dan simpanan lama dimigrasikan sekali saat dimuat.
+- Melanjutkan simpanan setelah pembaruan tidak lagi menghitung keputusan yang sudah
+  dijawab dua kali. Bab yang berubah dimulai dari keadaan sebelum keputusan pertamanya.
 - Setelah tahanan rumah disetujui di Folder DEWAN, cerita menjelaskan mengapa
   pemeriksaan tetap dilakukan di rumah tahanan.
 - Mengetuk dialog dua kali dengan cepat tidak lagi ikut memilih jawaban yang baru muncul
@@ -73,7 +75,8 @@ petunjuk kepada bawahannya.
 - `check:story` kini menjalankan 3000 simulasi acak per saga supaya cabang yang dalam
   tidak lolos karena kebetulan.
 - Setiap keputusan dan opsi punya ID isi yang tidak bergantung pada posisinya, dan
-  `check:save` menguji migrasi simpanan 12.9.1 di CI.
+  setiap bab punya sidik sendiri. `check:save` menguji migrasi simpanan 12.9.1,
+  kursor yang masih cocok, dan pemulihan bab yang berubah di CI.
 - Perubahan ini untuk versi web. APK dan paket Windows 12.9.1 belum dibangun ulang.
 
 ## [12.9.1] - 2026-12-28

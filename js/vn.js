@@ -404,6 +404,8 @@
       var copy = {};
       for (var k in state) if (Object.prototype.hasOwnProperty.call(state, k)) copy[k] = state[k];
       copy.log = state.log.slice(-80);
+      var current = byId[state.chapter];
+      copy.chapterFp = current ? current.fp || '' : '';
       localStorage.setItem(storeKey(SAVE_BASE), JSON.stringify(copy));
       return true;
     } catch (e) { return false; }
@@ -428,8 +430,15 @@
       if (typeof s.puzzles !== 'object' || !s.puzzles) s.puzzles = {};
       if (typeof s.hints !== 'object' || !s.hints) s.hints = {};
       if (!sameBuild) {
-        // Susunan bab berubah sejak disimpan: ulangi bab ini dari awal supaya nomor keputusan tetap cocok.
         s.build = D.build || '';
+        if (s.phase === 'epilogue') s.epi = 0;
+      }
+      if (window.VN_SAVE && window.VN_SAVE.prepareResume) {
+        // Bab yang masih cocok melanjutkan kursor; bab yang berubah dipulihkan
+        // ke keadaan sebelum keputusan pertamanya agar tidak dihitung dua kali.
+        if (window.VN_SAVE.prepareResume(s, byId)) s.optionOrders = {};
+      } else if (!sameBuild) {
+        // Cadangan bila modul simpanan tidak termuat.
         s.optionOrders = {};
         if (s.phase === 'choice' || s.phase === 'outcome' || s.phase === 'dialogue') {
           s.phase = 'chapter'; s.beat = 0; s.seg = 'open'; s.decision = 0; s.outcome = null; s.lastDelta = null;
