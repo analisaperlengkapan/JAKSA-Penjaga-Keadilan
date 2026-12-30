@@ -776,6 +776,37 @@ data.chapters.forEach((ch) => {
   // bab yang sedang dibuka.
   ch.fp = stableId(['f', JSON.stringify(ch)]);
   ch.sig = sig;
+  // Aturan/efek keputusan, tanpa dialog dan tanpa urutan opsi. Dipakai untuk
+  // memutuskan apakah hasil simpanan masih sah setelah naskah berubah.
+  ch.logic = stableId(['l', JSON.stringify({
+    id: ch.id,
+    next: ch.next == null ? null : ch.next,
+    end: ch.end || null,
+    routes: ch.routes || [],
+    choices: ch.choices.map((choice) => ({
+      qid: choice.qid,
+      if: choice.if || null,
+      options: (choice.options || []).slice().sort((a, b) => String(a.oid).localeCompare(String(b.oid))).map((opt) => ({
+        oid: opt.oid,
+        points: opt.points || 0,
+        integrity: opt.integrity || 0,
+        leadership: opt.leadership || 0,
+        threat: opt.threat || 0,
+        flags: (opt.flags || []).slice().sort(),
+        if: opt.if || null,
+        next: opt.next == null ? null : opt.next,
+        end: opt.end || null,
+        fin: opt.fin || null,
+        routes: opt.routes || []
+      }))
+    })).sort((a, b) => String(a.qid).localeCompare(String(b.qid)))
+  })]);
+});
+// ID baris dialog stabil terhadap penyisipan/penghapusan baris lain.
+data.chapters.forEach((ch) => {
+  allBeats(ch).forEach((beat) => {
+    beat.bid = stableId(['b', ch.id, beat.who || '', beat.text || '']);
+  });
 });
 
 /* ---------- laporan ---------- */

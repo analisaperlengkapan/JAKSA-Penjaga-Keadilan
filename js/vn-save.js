@@ -301,7 +301,52 @@
 
   // Kursor dan seluruh jawaban bab ini masih cocok dengan susunan sekarang.
   function layoutCompatible(s, ch) {
-    return cursorCompatible(s, ch) && trailConsistent(s, ch) && trailResolves(s, ch);
+    return alignOutcome(s, ch) && alignBeat(s, ch) &&
+      cursorCompatible(s, ch) && trailConsistent(s, ch) && trailResolves(s, ch);
+  }
+
+  function answerRow(s, ch, decision) {
+    var rows = chapterTrail(s, ch);
+    for (var i = rows.length - 1; i >= 0; i -= 1) if (rows[i][1] === decision) return rows[i];
+    return null;
+  }
+
+  // Indeks hasil mudah bergeser saat opsi diurutkan ulang. Pakai oid dari
+  // jawaban yang tersimpan supaya teks hasil dan tujuan berikutnya tetap sama.
+  function alignOutcome(s, ch) {
+    var afterChoice = s.phase === 'outcome' ||
+      (s.phase === 'dialogue' && (s.seg === 'react' || s.outcome != null));
+    if (!afterChoice) return true;
+    var choice = choicesOf(ch)[s.decision];
+    if (!choice) return false;
+    var row = answerRow(s, ch, s.decision);
+    if (!row) return false;
+    if (row[OPTION_ID]) {
+      var oi = findIndex(choice.options || [], row[OPTION_ID], 'oid', -1);
+      if (oi < 0) return false;
+      s.outcome = oi;
+      return true;
+    }
+    return !s.stableTrailIds && typeof s.outcome === 'number' && !!choice.options[s.outcome];
+  }
+
+  // Baris dialog dicari lewat bid. Bila baris aktif hilang, mulai lagi dari awal
+  // segmen agar dialog yang belum dibaca tidak terlewat.
+  function alignBeat(s, ch) {
+    if (s.phase !== 'dialogue') return true;
+    var beats = segBeats(ch, s, s.seg || 'open');
+    if (!beats.length) return false;
+    var idx = s.beatId ? findIndex(beats, s.beatId, 'bid', -1) : -1;
+    if (idx >= 0) {
+      // Baris yang bergeser ke belakang aman diikuti. Jika bergeser ke depan,
+      // ada baris baru di depannya; mulai dari awal segmen agar tidak terlewat.
+      s.beat = typeof s.beat === 'number' && idx > s.beat ? 0 : idx;
+    } else {
+      var moved = !!(s.chapterFp && ch.fp && s.chapterFp !== ch.fp);
+      if (s.beatId || moved || typeof s.beat !== 'number' || s.beat < 0 || s.beat >= beats.length) s.beat = 0;
+    }
+    s.beatId = beats[s.beat] && beats[s.beat].bid || '';
+    return true;
   }
 
   function truncate(list, n) {
@@ -337,6 +382,7 @@
     }
     s.phase = 'chapter';
     s.beat = 0;
+    s.beatId = '';
     s.seg = 'open';
     s.decision = 0;
     s.visitStart = 0;
@@ -345,6 +391,7 @@
     s.pendingEnding = null;
     s.epi = 0;
     s.chapterFp = ch.fp || '';
+    s.chapterLogic = ch.logic || '';
   }
 
   // Siapkan kursor simpanan: pertahankan bila bab dan segmennya masih cocok,
@@ -360,6 +407,7 @@
     s.chapterFp = s.chapterFp || '';
     if (s.phase === 'epilogue' || s.phase === 'ending') {
       s.chapterFp = ch.fp || '';
+      s.chapterLogic = ch.logic || '';
       stamp();
       return false;
     }
@@ -367,8 +415,9 @@
     if (s.chapterFp && ch.fp) {
       if (s.chapterFp === ch.fp) sameChapter = layoutCompatible(s, ch);
       // Dialog yang berubah menggeser sidik seluruh bab. Pertahankan kursor
-      // bila pertanyaan, opsi, dan segmennya masih menunjuk isi yang sama.
-      else sameChapter = s.stableTrailIds === true && layoutCompatible(s, ch);
+      // hanya bila aturan/efek dan isi pertanyaan/opsi terbukti masih sama.
+      else sameChapter = s.stableTrailIds === true && !!s.chapterLogic &&
+        s.chapterLogic === ch.logic && layoutCompatible(s, ch);
     } else if (s.chapterFp) {
       sameChapter = false;
     } else {
@@ -376,6 +425,7 @@
     }
     if (sameChapter) {
       s.chapterFp = ch.fp || '';
+      s.chapterLogic = ch.logic || '';
       stamp();
       return false;
     }

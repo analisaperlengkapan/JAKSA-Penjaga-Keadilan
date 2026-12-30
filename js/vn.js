@@ -77,7 +77,9 @@
       pendingEnding: null,
       epi: 0,
       name: name || D.defaultName || 'Arka',
-      startSaga: saga.number
+      startSaga: saga.number,
+      beatId: '',
+      chapterLogic: ''
     };
   }
 
@@ -400,6 +402,11 @@
   /* ------------------------------------------------------------------ *
    * Simpan & muat
    * ------------------------------------------------------------------ */
+  function activeBeatId() {
+    if (state.phase !== 'dialogue') return '';
+    var beat = beatsOf(chapter(), state.seg)[state.beat];
+    return beat && beat.bid || '';
+  }
   function save() {
     try {
       var copy = {};
@@ -407,6 +414,8 @@
       copy.log = state.log.slice(-80);
       var current = byId[state.chapter];
       copy.chapterFp = current ? current.fp || '' : '';
+      copy.chapterLogic = current ? current.logic || '' : '';
+      copy.beatId = activeBeatId();
       localStorage.setItem(storeKey(SAVE_BASE), JSON.stringify(copy));
       return true;
     } catch (e) { return false; }
@@ -1713,6 +1722,7 @@
     lastSpeaker = null;
     showScreen('screen-game');
     var ch = chapter();
+    state.chapterLogic = ch.logic || '';
     clearActors();
     preloadChapter(ch);
     enterSpot();

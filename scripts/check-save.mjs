@@ -132,7 +132,8 @@ function resumeFixture(overrides) {
     optionOrders: { '6403:0': [0, 1, 2] },
     puzzles: {},
     hints: {},
-    chapterFp: ''
+    chapterFp: '',
+    chapterLogic: byId[6403].logic
   }, overrides);
 }
 
@@ -159,6 +160,7 @@ assert.equal(compatibleResume.chapterFp, byId[6403].fp, 'sidik bab tidak dicatat
 const folderChoice = byId[6403].choices[0];
 const compatibleFpMismatch = resumeFixture({
   chapterFp: 'sidik-lama',
+  chapterLogic: byId[6403].logic,
   outcome: 2,
   score: 2,
   maxScore: 2,
@@ -179,6 +181,7 @@ assert.equal(compatibleFpMismatch.chapterFp, byId[6403].fp, 'sidik bab tidak dip
 // snapshot sebelum keputusan pertama dan jejak lama dibuang.
 const incompatibleFpMismatch = resumeFixture({
   chapterFp: 'sidik-lama',
+  chapterLogic: byId[6403].logic,
   outcome: 2,
   score: 2,
   maxScore: 2,
@@ -195,6 +198,100 @@ assert.equal(incompatibleFpMismatch.integrity, 60);
 assert.deepEqual(incompatibleFpMismatch.flags, [], 'flag keputusan lama tidak dibuang');
 assert.equal(incompatibleFpMismatch.trail.length, 0, 'jejak keputusan lama tidak dibuang');
 assert.equal(incompatibleFpMismatch.chapterFp, byId[6403].fp);
+
+// Opsi kedua Folder DEWAN ditukar urutannya. Hasil harus tetap memakai opsi
+// yang tercatat di riwayat, bukan indeks lama yang sekarang menunjuk opsi lain.
+const swappedChapter = JSON.parse(JSON.stringify(byId[6403]));
+swappedChapter.fp = 'sidik-baru';
+swappedChapter.choices[1].options.reverse();
+const swappedById = Object.assign({}, byId, { 6403: swappedChapter });
+const secondChoice = byId[6403].choices[1];
+const oldTargetOption = secondChoice.options[0];
+const reorderedOutcome = resumeFixture({
+  chapterFp: 'sidik-lama',
+  chapterLogic: byId[6403].logic,
+  decision: 1,
+  outcome: 0,
+  score: 6,
+  maxScore: 6,
+  trail: [
+    [6403, 0, 0, 0, 0, 60, 50, 10, 0, 1, 0, 2, 4, folderChoice.qid, folderChoice.options[0].oid],
+    [6403, 1, 0, 0, 0, 62, 51, 10, 1, 1, 1, 1, 2, secondChoice.qid, oldTargetOption.oid]
+  ]
+});
+S.migrate(reorderedOutcome, swappedById);
+assert.equal(S.prepareResume(reorderedOutcome, swappedById), false, 'opsi yang ditukar malah mengulang bab');
+assert.equal(reorderedOutcome.outcome, 1, 'indeks hasil tidak mengikuti opsi lama');
+assert.equal(swappedChapter.choices[1].options[reorderedOutcome.outcome].oid, oldTargetOption.oid);
+assert.equal(swappedChapter.choices[1].options[reorderedOutcome.outcome].next, 6451);
+assert.equal(reorderedOutcome.trail[1][2], 1, 'indeks jejak tidak ikut dipetakan');
+
+// Label dan oid tetap, tetapi efek opsi berubah. Simpanan harus dimulai ulang
+// supaya poin/penanda baru benar-benar diterapkan.
+const changedLogic = resumeFixture({
+  chapterFp: 'sidik-lama',
+  chapterLogic: 'logic-lama',
+  outcome: 2,
+  score: 2,
+  maxScore: 2,
+  integrity: 57,
+  flags: ['kael_tahanan_rumah'],
+  trail: [[6403, 0, 2, 0, 0, 60, 50, 10, 0, 1, 0, 2, 4, folderChoice.qid, folderChoice.options[2].oid]]
+});
+S.migrate(changedLogic, byId);
+assert.equal(S.prepareResume(changedLogic, byId), true, 'efek opsi yang berubah tidak memulai ulang bab');
+assert.equal(changedLogic.phase, 'chapter');
+assert.equal(changedLogic.score, 0);
+assert.equal(changedLogic.maxScore, 0);
+assert.equal(changedLogic.integrity, 60);
+assert.deepEqual(changedLogic.flags, []);
+assert.equal(changedLogic.trail.length, 0);
+assert.equal(changedLogic.chapterLogic, byId[6403].logic);
+
+// Baris pembuka dihapus. Baris yang sedang dibuka harus dicari lewat bid, bukan
+// indeks lama yang kini menunjuk baris berikutnya.
+const trimmedChapter = JSON.parse(JSON.stringify(byId[6403]));
+const originalBeats = byId[6403].beats;
+trimmedChapter.beats.shift();
+trimmedChapter.fp = 'sidik-baru';
+const trimmedById = Object.assign({}, byId, { 6403: trimmedChapter });
+const shiftedBeat = resumeFixture({
+  chapterFp: 'sidik-lama',
+  chapterLogic: byId[6403].logic,
+  phase: 'dialogue',
+  seg: 'open',
+  beat: 1,
+  beatId: originalBeats[1].bid,
+  decision: 0,
+  outcome: null,
+  trail: []
+});
+S.migrate(shiftedBeat, trimmedById);
+assert.equal(S.prepareResume(shiftedBeat, trimmedById), false, 'baris dialog yang bergeser malah mengulang bab');
+assert.equal(shiftedBeat.beat, 0, 'baris dialog yang sama tidak ditemukan');
+assert.equal(shiftedBeat.beatId, trimmedChapter.beats[0].bid, 'ID baris tidak diperbarui');
+
+// Baris baru disisipkan sebelum posisi simpan. Jangan lompat ke baris lama;
+// mulai dari awal segmen agar baris baru ikut dibaca.
+const insertedChapter = JSON.parse(JSON.stringify(byId[6403]));
+insertedChapter.beats.unshift({ who: 'narrator', text: 'Baris pembuka baru.', bid: 'bid-baru' });
+insertedChapter.fp = 'sidik-baru';
+const insertedById = Object.assign({}, byId, { 6403: insertedChapter });
+const insertedBeat = resumeFixture({
+  chapterFp: 'sidik-lama',
+  chapterLogic: byId[6403].logic,
+  phase: 'dialogue',
+  seg: 'open',
+  beat: 1,
+  beatId: originalBeats[1].bid,
+  decision: 0,
+  outcome: null,
+  trail: []
+});
+S.migrate(insertedBeat, insertedById);
+assert.equal(S.prepareResume(insertedBeat, insertedById), false, 'baris baru malah melewati dialog');
+assert.equal(insertedBeat.beat, 0);
+assert.equal(insertedBeat.beatId, 'bid-baru');
 
 // Build e839 menambahkan penanda kael_tahanan_rumah pada opsi yang sudah ada.
 // Bab 6403 harus dipulihkan supaya penanda itu ikut diterapkan saat dijawab ulang.

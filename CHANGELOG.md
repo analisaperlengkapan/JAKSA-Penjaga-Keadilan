@@ -65,6 +65,11 @@ petunjuk kepada bawahannya.
   penanda baru seperti persetujuan tahanan rumah dan `nur_bertahan` ikut diterapkan.
 - Perubahan dialog yang hanya menggeser sidik bab tidak lagi memaksa bab diulang bila
   pertanyaan, opsi, dan segmen aktif masih cocok; jawaban lama tidak dihitung dua kali.
+- Hasil keputusan mengikuti opsi yang tercatat di riwayat meskipun urutan opsi berubah.
+- Perubahan efek opsi, seperti poin atau penanda baru, memulai ulang bab supaya aturan
+  baru benar-benar diterapkan.
+- Posisi dialog dicari lewat ID baris, sehingga menghapus atau menyisipkan baris lain
+  tidak membuat pemain melewatkan dialog yang belum dibaca.
 - Posisi pertanyaan yang dibuka lewat Ulangi tetap tersimpan saat simpanan dilanjutkan.
 - Setelah tahanan rumah disetujui di Folder DEWAN, cerita menjelaskan mengapa
   pemeriksaan tetap dilakukan di rumah tahanan.
