@@ -18,7 +18,7 @@ window.GAME_DATA = {
     },
     {
       id: 'Operasi Khusus II', name: 'Operasi Khusus II', kicker: 'TPPU', icon: 'coins',
-      desc: 'Pelacakan aset dan penuntutan tindak pidana pencucian uang.'
+      desc: 'Penyidikan dan penuntutan tindak pidana pencucian uang, bersama bidang Pemulihan Aset.'
     }
   ],
 
@@ -670,7 +670,7 @@ window.GAME_DATA = {
   communityZones: [
     {
       id: 'penyuluhan', name: 'Penerangan Hukum', full: 'Penerangan & Penyuluhan Hukum', icon: 'book',
-      desc: 'Jaksa Masuk Sekolah dan desa; literasi hukum preventif.'
+      desc: 'Jaksa Masuk Sekolah dan desa; literasi hukum preventif. Di Kejari dijalankan Seksi Intelijen.'
     },
     {
       id: 'restoratif', name: 'Keadilan Restoratif', full: 'Restorative Justice', icon: 'user',
@@ -1906,13 +1906,13 @@ window.GAME_DATA = {
     title: 'Jejak Uang',
     caseNo: 'OPS-02/NK/2026',
     brief: 'Pencucian Uang Hasil Korupsi Bantuan Sosial',
-    facts: 'Aliran dana Rp 4,8 miliar dari kasus bantuan sosial diduga dicuci melalui perusahaan cangkang, pembelian properti, dan transaksi tunai. Kamu memimpin pelacakan aset dan penyiapan penuntutan TPPU.',
+    facts: 'Aliran dana Rp 4,8 miliar dari kasus bantuan sosial diduga dicuci melalui perusahaan cangkang, pembelian properti, dan transaksi tunai. Kamu memimpin penyidikan dan penyiapan penuntutan TPPU, sementara bidang Pemulihan Aset menelusuri hartanya.',
     tag: 'Kasus Khusus · TPPU',
     actions: [
       { t: 'Menelusuri aliran dana melalui rekening dan perusahaan cangkang', valid: true, why: 'Pelacakan transaksi menunjukkan hubungan antara dana korupsi, rekening, dan pihak penerima manfaat.' },
       { t: 'Meminta data transaksi ke PPATK melalui mekanisme resmi', valid: true, why: 'Permintaan melalui jalur resmi menjaga legalitas dan kerahasiaan data keuangan.' },
       { t: 'Menyusun kronologi transaksi dan profil aset', valid: true, why: 'Kronologi dan profil aset memudahkan penyidik membuktikan pola pencucian uang.' },
-      { t: 'Berkoordinasi dengan penyidik dan pengelola aset', valid: true, why: 'Koordinasi lintas instansi diperlukan untuk pelacakan, pemblokiran, dan penyitaan aset.' },
+      { t: 'Berkoordinasi dengan penyidik dan bidang Pemulihan Aset', valid: true, why: 'Penyidik menyita untuk pembuktian. Penelusuran, pengelolaan, dan pengembalian asetnya dikerjakan bidang Pemulihan Aset.' },
       { t: 'Membekukan rekening tanpa dasar kewenangan', valid: false, why: 'Pemblokiran harus melalui mekanisme dan kewenangan yang sah, bukan tindakan sepihak.' },
       { t: 'Menyebarkan identitas tersangka ke media sosial', valid: false, why: 'Menyebarkan identitas tersangka melanggar praduga tak bersalah dan merusak proses hukum.' },
       { t: 'Memakai data nasabah dari bocoran', valid: false, why: 'Data nasabah yang diperoleh secara tidak sah tidak dapat dijadikan dasar tindakan dan melanggar privasi.' },
@@ -2001,11 +2001,12 @@ window.GAME_DATA = {
     { term: 'TPPU', tag: 'Pidsus', def: 'Tindak Pidana Pencucian Uang, yaitu menyamarkan asal harta hasil tindak pidana. KUHP 2023 Pasal 607 memuat rumusan barunya.' },
     { term: 'LTKM', tag: 'Pidsus', def: 'Laporan Transaksi Keuangan Mencurigakan yang disampaikan kepada PPATK untuk dianalisis.' },
     { term: 'Perusahaan Cangkang', tag: 'Pidsus', def: 'Perusahaan yang didirikan tanpa kegiatan usaha nyata dan digunakan untuk menyamarkan aliran dana atau kepemilikan aset.' },
-    { term: 'Pemulihan Aset', tag: 'Eksekusi', def: 'Rangkaian tindakan untuk melacak, mengamankan, dan mengembalikan aset hasil tindak pidana kepada negara atau korban.' },
+    { term: 'Pemulihan Aset', tag: 'Bidang', def: 'Rangkaian tindakan untuk melacak, mengamankan, dan mengembalikan aset hasil tindak pidana kepada negara atau korban. Dikerjakan Badan Pemulihan Aset, Asisten Bidang Pemulihan Aset di Kejati, dan Seksi Pemulihan Aset dan Pengelolaan Barang Bukti di Kejari.' },
+    { term: 'Pembinaan', tag: 'Bidang', def: 'Bidang yang mengurus kepegawaian, keuangan, serta perlengkapan seperti gedung, rumah dinas, dan kendaraan dinas. Di Kejari dijalankan Subbagian Pembinaan.' },
     { term: 'Pidsus', tag: 'Bidang', def: 'Bidang Tindak Pidana Khusus, menangani antara lain korupsi, suap, gratifikasi, dan TPPU.' },
     { term: 'Pidum', tag: 'Bidang', def: 'Bidang Tindak Pidana Umum, menangani perkara pidana umum dan narkotika.' },
     { term: 'Datun', tag: 'Bidang', def: 'Bidang Perdata dan Tata Usaha Negara yang mewakili negara di luar perkara pidana.' },
-    { term: 'Intelijen', tag: 'Bidang', def: 'Bidang yang melakukan deteksi dini, pemetaan kerawanan, dan penyelidikan intelijen penegakan hukum.' },
+    { term: 'Intelijen', tag: 'Bidang', def: 'Bidang yang melakukan deteksi dini, pemetaan kerawanan, dan penyelidikan intelijen penegakan hukum, serta penerangan hukum kepada masyarakat.' },
     { term: 'Pengawasan', tag: 'Bidang', def: 'Bidang yang mengawasi pelaksanaan tugas, kode etik, dan disiplin jaksa serta pegawai kejaksaan.' },
     { term: 'Tri Krama Adhyaksa', tag: 'Integritas', def: 'Tiga nilai dasar: Satya (kesetiaan pada kebenaran), Adhi (keutamaan), dan Wicaksana (bijaksana).' },
     { term: 'Jenjang Fungsional Jaksa', tag: 'Karier', def: 'Sembilan tingkat keahlian jaksa: Ajun Jaksa Madya, Ajun Jaksa, Jaksa Pratama, Jaksa Muda, Jaksa Madya, Jaksa Utama Pratama, Jaksa Utama Muda, Jaksa Utama Madya, dan Jaksa Utama.' },
@@ -2118,7 +2119,7 @@ window.GAME_DATA = {
       { h: '19. Berkas Hitam', p: 'Setelah Berkas Bayangan selesai, buka Berkas Hitam. Lima adegan, pilihan bukti dan kepercayaan, serta empat akhir menanti.' },
       { h: '20. Berkas Merah', p: 'Setelah Berkas Hitam selesai, buka Berkas Merah. Enam adegan peninjauan kembali dengan tiga jalur—hukum, kemanusiaan, institusi—dan lima akhir.' },
       { h: '21. Berkas Kuning', p: 'Setelah Berkas Merah selesai, buka Berkas Kuning. Tiga adegan awal, pilihan Litigasi/Negosiasi/Mediasi, dua adegan jalur, dan satu adegan akhir dengan empat ending.' },
-      { h: '22. Kode Warna Berkas', p: 'Putih untuk pimpinan; Kuning Tua untuk Pembinaan/Pemulihan Aset; Hijau Muda untuk Intelijen; Merah Tua untuk Pidum; Merah Muda untuk Pidsus; Kuning Muda untuk Datun; Biru Muda untuk Pengawasan.' },
+      { h: '22. Kode Warna Berkas', p: 'Putih untuk pimpinan; Kuning Tua untuk Pembinaan, dan di mode ini dipakai juga untuk berkas Pemulihan Aset; Hijau Muda untuk Intelijen; Merah Tua untuk Pidum; Merah Muda untuk Pidsus; Kuning Muda untuk Datun; Biru Muda untuk Pengawasan.' },
       { h: '23. Berkas Merah Tua dan Putih', p: 'Berkas Merah Tua menutup pidana umum; Berkas Putih adalah berkas kebijakan pimpinan penutup setelah semua berkas bidang selesai.' },
       { h: '24. Berkas Buronan', p: 'Berkas Merah Muda: Buronan adalah arc ekstradisi enam adegan. Nilai Diplomasi dan Keadilan menentukan apakah bankir Nusa Karya pulang, terlambat, atau lepas.' },
       { h: '25. Berkas Tikus Kantor', p: 'Berkas Hijau: Tikus Kantor adalah arc kontra-intelijen enam adegan. Nilai Informasi dan Kepercayaan menentukan apakah tikus tertangkap, kantor jadi paranoid, atau operasi bocor.' },
@@ -2331,7 +2332,9 @@ window.GAME_DATA = {
       { h: 'Pidum', p: 'Tindak Pidana Umum: kejahatan umum dan narkotika.' },
       { h: 'Pidsus', p: 'Tindak Pidana Khusus: korupsi, suap, gratifikasi, TPPU.' },
       { h: 'Datun', p: 'Perdata dan Tata Usaha Negara: mewakili negara.' },
-      { h: 'Intelijen', p: 'Deteksi dini dan pemetaan kerawanan.' },
+      { h: 'Intelijen', p: 'Deteksi dini, pemetaan kerawanan, dan penerangan hukum.' },
+      { h: 'Pemulihan Aset', p: 'Penelusuran, perampasan, pengelolaan, dan pengembalian aset.' },
+      { h: 'Pembinaan', p: 'Kepegawaian, keuangan, gedung, rumah dinas, dan kendaraan.' },
       { h: 'Pengawasan', p: 'Kode etik, disiplin, dan kinerja.' }
     ]
   }

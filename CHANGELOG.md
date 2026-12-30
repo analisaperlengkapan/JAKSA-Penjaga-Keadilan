@@ -2,6 +2,73 @@
 
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/).
 
+## [Belum dirilis]
+
+Tugas setiap jabatan dicocokkan dengan aturan organisasi Kejaksaan, dan bab-bab yang
+paling tipis diperdalam. Catatan ini bebas bocoran.
+
+### Tugas dan fungsi jabatan
+
+Acuannya PER-006/A/JA/07/2017 yang terakhir diubah dengan Peraturan Kejaksaan 3/2024.
+
+- Rumah dinas, mobil dinas, dan inventaris kini diurus Subbagian Pembinaan, bukan
+  Seksi Intelijen.
+- Penelusuran, penyimpanan, lelang, dan pengembalian aset dikerjakan Seksi Pemulihan
+  Aset dan Pengelolaan Barang Bukti di Kejari, Asisten Bidang Pemulihan Aset di
+  Kejati, dan Badan Pemulihan Aset di Kejaksaan Agung. Bidang Tindak Pidana Khusus
+  tetap menyita untuk pembuktian dan melaksanakan sita eksekusi.
+- Penerangan hukum, Jaksa Masuk Sekolah, dan pendampingan dana desa berjalan lewat
+  Seksi Intelijen.
+- Perkara pencemaran, pembunuhan, dan pemalsuan akta disidik Polri dan penyidik
+  lingkungan hidup bersama Seksi Tindak Pidana Umum. Seksi Tindak Pidana Khusus masuk
+  untuk korupsinya, lewat tim gabungan.
+- Kartu jabatan, glosarium, dan mode klasik memakai pembagian yang sama, dengan pasal
+  yang mendasarinya.
+
+### Pimpinan memimpin, tim turun ke lapangan
+
+Dasarnya Perpres 38/2010 yang terakhir diubah dengan Perpres 15/2024: Jaksa Agung
+memimpin dan mengendalikan, Kepala Kejaksaan Tinggi dan Negeri mengendalikan
+pelaksanaan tugas di daerahnya, dan setiap pimpinan satuan memimpin serta memberi
+petunjuk kepada bawahannya.
+
+- Sampai Kepala Seksi, tokoh utama masih turun langsung. Mulai Kepala Kejaksaan Negeri
+  ia memimpin gelar perkara, menyetujui langkah, dan sesekali meninjau. Mulai Direktur
+  sampai Jaksa Agung ia memutuskan dari ruang kendali.
+- Penggeledahan, penangkapan, pemeriksaan kapal, dan pengintaian di hampir lima puluh
+  bab kini dikerjakan tim di lapangan, yang melapor lewat radio, video, atau telepon.
+- Keputusan dari jauh ada ongkosnya: laporan yang tidak lengkap, anak buah yang dalam
+  bahaya, dan perintah keliru yang harus kamu tanggung sendiri.
+- Andi Syahputra, jaksa muda dari Tanjung Sela, kembali sebagai penyidik di Gedung
+  Bundar dan sering menjadi mata dan telingamu.
+
+### Cerita
+
+- Tokoh baru: Rosmini Yunus, Kepala Subbagian Pembinaan Kejari Tanjung Sela, dengan
+  potret, percakapan, dan satu keputusan sendiri.
+
+- Kedatangan di Tanjung Sela ditulis ulang: siapa yang memegang kunci rumah dinasmu
+  kini punya akibat jauh di belakang.
+- Dua belas keputusan baru di bab-bab yang tadinya paling singkat, masing-masing dengan
+  tiga pilihan, akibat, dan penjelasan hukumnya.
+- Lebih banyak pilihan lama yang kembali, sebagian baru terasa bertahun-tahun
+  kemudian.
+
+### Perbaikan
+
+- Mengetuk dialog dua kali dengan cepat tidak lagi ikut memilih jawaban yang baru muncul
+  di bawah jari.
+- Latar beberapa adegan kini cocok dengan tempatnya.
+
+### Teknis
+
+- Pedoman naskah mendapat tabel "Siapa mengerjakan apa" beserta pasalnya, supaya
+  adegan baru tidak salah alamat, dan tabel "Siapa turun ke lapangan" menurut jenjang.
+- Potret Rosmini Yunus dirakit dari potret sintetis yang sudah ada di proyek ini.
+- `check:story` kini menjalankan 3000 simulasi acak per saga supaya cabang yang dalam
+  tidak lolos karena kebetulan.
+- Perubahan ini untuk versi web. APK dan paket Windows 12.9.1 belum dibangun ulang.
+
 ## [12.9.1] - 2026-12-28
 
 - Tombol **Ubah Pilihan** dihapus dari layar hasil keputusan supaya cerita mengalir.

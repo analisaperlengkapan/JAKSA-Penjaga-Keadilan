@@ -64,7 +64,7 @@ alasannya sebagai pengecualian.
 | 2 | Jaksa Fungsional Seksi Tindak Pidana Umum | Kejari Waringin | Prapenuntutan, dakwaan, tuntutan, diversi, keadilan restoratif |
 | 3 | Jaksa Fungsional Seksi Tindak Pidana Khusus | Kejari Waringin (rotasi antarseksi) | Penyelidikan dan penyidikan korupsi dana desa |
 | 4 | Kepala Subseksi Penyidikan dan Pengendalian Operasi | Kejari Waringin | Rencana penyidikan, memimpin tim, rantai barang bukti |
-| 5 | Kepala Seksi Tindak Pidana Khusus | Kejari Tanjung Sela | Seluruh perkara tindak pidana khusus satu kabupaten, pidana lingkungan |
+| 5 | Kepala Seksi Tindak Pidana Khusus | Kejari Tanjung Sela | Seluruh perkara tindak pidana khusus satu kabupaten; tim gabungan dengan Seksi Tindak Pidana Umum dan penyidik Polri untuk perkara sungai dan tanah |
 | 6 | Plt. Kepala Kejari | Kejari Tanjung Sela | Batas mandat (UU 30/2014), Jaksa Pengacara Negara, kebocoran internal |
 | 7 | Kepala Kejari | Kejari Bukit Kemuning | Serah terima perkara, Forkopimda, pilkada dan Sentra Gakkumdu, pemaafan hakim |
 | 8 | Aspidsus | Kejati Nusa Karya | Supervisi dan pengambilalihan perkara Kejari |

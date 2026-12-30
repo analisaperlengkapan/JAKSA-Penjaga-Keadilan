@@ -41,7 +41,8 @@ vania | Vania Kristanti | VK | Kepala Kepatuhan · PT Koinara Digital Aset | Kep
 @bg hq
 @focus Narapidana yang menawarkan keterangan: batas kewenangan jaksa, perlindungan saksi, dan koordinasi dengan pemasyarakatan.
 @note Minggu kedua sebagai Kajati definitif. Surat tulisan tangan dari Lapas Kelas I Bandar Karya tiba di mejamu, dari narapidana pembakaran gudang bukti Kejari Waringin. Pagi yang sama, seorang sipir lapas ditemukan tewas di tangga blok C.
-narrator: Kertasnya bergaris, tulisannya miring, dan tintanya menembus ke halaman belakang. Di pojok kanan atas, nomor registrasi narapidana dan satu kata: KOBRA.
+narrator [?nur_bertahan]: Pagi itu ada dua surat. Yang pertama kertas tempel kuning dari Tanjung Sela, dalam amplop dinas: "Sudah Kajati. Termosnya boleh dikembalikan." Kamu masih tersenyum ketika membuka yang kedua.
+narrator: Surat dari lapas itu ditulis di kertas bergaris. Tulisannya miring, dan tintanya menembus ke halaman belakang. Di pojok kanan atas, nomor registrasi narapidana dan satu kata: KOBRA.
 kobra @surat: "Pak Kajati. Tujuh tahun saya diam soal api di Waringin. Sekarang saya mau bicara. Yang bayar bukan cuma Seno. Pindahkan saya dari sel sembilan sebelum saya jatuh di tangga seperti Pak Jumadi."
 maya: Ada catatan kecil di amplopnya, Pak. "Surat ini dititip Pak Jumadi. Beliau bilang Bapak membaca." Pak Jumadi itu nama sipirnya.
 you: Sipir yang jatuh di tangga.
@@ -117,12 +118,12 @@ irawati: Saya jujur saja, Pak. Dua informan saya itu, yang satu umurnya dua pulu
 === 3551 | Titik Tempel di Pasar Subuh
 @branch 3502
 @next 3503
-@place Pasar Subuh Bandar Karya
+@place Siaran Langsung · Pasar Subuh Bandar Karya
 @time Tahun 10 · Bulan ke-12 · 02.40
 @bg market
 @focus Operasi penyerahan di bawah pengawasan, keselamatan pihak yang bekerja sama, dan kapan sebuah operasi harus dihentikan.
-@note Dodi meninggalkan paket kosong yang sudah ditandai di bawah pot bunga di sudut Pasar Subuh, memfotonya, dan mengirim koordinatnya kepada Pak Dhe. Penyidik BNN mengintai dari tiga titik. Kamu mendengarkan dari mobil komando.
-narrator: Pasar Subuh belum buka. Hanya pedagang ikan yang menurunkan es dari truk, dan anjing kurus yang mengendus kardus. Radio berdesis pelan.
+@note Dodi meninggalkan paket kosong yang sudah ditandai di bawah pot bunga di sudut Pasar Subuh, memfotonya, dan mengirim koordinatnya kepada Pak Dhe. Penyidik BNN mengintai dari tiga titik. Irawati memimpin di lapangan. Kamu mengikuti dari ruang kendali BNN, enam kilometer dari sana.
+narrator: Di layar ruang kendali, Pasar Subuh belum buka. Hanya pedagang ikan yang menurunkan es dari truk, dan anjing kurus yang mengendus kardus. Dari ruangan ber-AC ini kamu tidak bisa mencium apa-apa. Radio berdesis pelan.
 irawati @radio: Pengambil datang. Laki-laki, jaket hitam, motor bebek. Ambil paket. Saya ulangi: ambil paket.
 narrator @-: Kamera pengintai memperbesar wajahnya. Radio diam beberapa detik.
 irawati @radio: (pelan) Saya kenal orang ini. Dia sipir Lapas Kelas I. Seharusnya sedang cuti.
@@ -148,27 +149,28 @@ irawati @radio: Pak, ada pembuntut di belakang anak itu. Kita bisa ikuti terus u
 === 3552 | Gudang Ikan Asin
 @branch 3551
 @next 3503
-@place Pelabuhan Bandar Karya · Gudang Nomor 11
+@place Siaran Langsung · Pelabuhan Bandar Karya · Gudang Nomor 11
 @time Tahun 10 · Bulan ke-12 · 03.35
 @bg harbor
 @focus Penggeledahan dalam keadaan sangat perlu dan mendesak, penyitaan perangkat kripto, dan keselamatan.
-@note Pembuntut membawa Dodi ke gudang ikan asin di pelabuhan. Dari luar terdengar dengung kipas pendingin dan generator. Penyidik BNN mengepung, belum ada surat izin penggeledahan.
-narrator: Gudang Nomor 11 berbau garam dan solar. Di balik tumpukan karung ikan asin ada ruangan berpendingin: dua laptop, lemari berisi ponsel, dan papan tulis berisi daftar nama sipir dengan jadwal jaga mereka.
+@note Pembuntut membawa Dodi ke gudang ikan asin di pelabuhan. Dari luar terdengar dengung kipas pendingin dan generator. Irawati dan penyidiknya mengepung, dan belum ada surat izin penggeledahan.
+narrator: Kamera kecil di bahu Irawati bergoyang mengikuti napasnya. Lewat celah dinding Gudang Nomor 11, di balik tumpukan karung ikan asin, terlihat ruangan berpendingin: dua laptop, lemari berisi ponsel, dan papan tulis berisi daftar nama sipir dengan jadwal jaga mereka.
 narrator @dodi: Dodi berdiri di tengah ruangan, gemetar. Pembuntutnya, laki-laki berkaus singlet, memegang ponsel dan sedang menelepon seseorang.
-irawati: (berbisik) Mereka akan menghapus laptop itu, Pak. Kita tidak sempat minta izin pengadilan. Undang-undang membolehkan penggeledahan dalam keadaan sangat perlu dan mendesak, dengan persetujuan pengadilan menyusul.
-? Apa yang kamu sarankan kepada penyidik?
+irawati @radio: (berbisik) Mereka akan menghapus laptop itu, Pak. Kita tidak sempat minta izin pengadilan. Undang-undang membolehkan penggeledahan dalam keadaan sangat perlu dan mendesak, dengan persetujuan pengadilan menyusul.
+irawati @radio: Yang masuk nanti saya. Yang menjelaskan ke hakim, Bapak. Jadi saya perlu mendengarnya dari Bapak.
+? Irawati di depan pintu itu, dan kamu enam kilometer jauhnya dengan undang-undang di tangan. Apa jawabmu?
 * [10 i+2 l+2 t-2 +b_dompet_kripto +dodi_selamat ->3503] Masuk sekarang dengan dasar keadaan sangat mendesak, amankan Dodi lebih dulu, dan segera mintakan persetujuan pengadilan.
-> Dua menit. Pembuntut tertangkap dengan ponsel masih tersambung. Laptop diamankan dalam keadaan menyala, dan penyidik forensik BNN menyalin dompet kripto sebelum perintah hapus jarak jauh sempat berjalan. Dodi duduk di lantai, menangis, lalu mengangkat wajah dan menatap matamu.
+> Dua menit. Pembuntut tertangkap dengan ponsel masih tersambung. Laptop diamankan dalam keadaan menyala, dan penyidik forensik BNN menyalin dompet kripto sebelum perintah hapus jarak jauh sempat berjalan. Dodi duduk di lantai, menangis, lalu mengangkat wajah ke kamera di bahu Irawati, seolah tahu ada orang yang sejak tadi menahan napas di seberangnya.
 ! Hukum acara memungkinkan penggeledahan tanpa izin lebih dahulu dalam keadaan sangat perlu dan mendesak, dengan kewajiban segera meminta persetujuan pengadilan. Perangkat elektronik diamankan dengan cara yang menjaga keutuhan datanya.
 < you: Anak itu dulu, laptop kemudian. Catat jam masuk, catat alasannya, dan besok pagi saya sendiri yang mengantar permohonannya ke pengadilan.
 * [5 ->3503] Tunggu surat izin pengadilan sambil menjaga gudang dari luar. Bukti yang diperoleh tanpa izin bisa gugur semuanya.
 > Surat izin terbit pukul delapan pagi. Laptopnya sudah kosong. Dodi berhasil dikeluarkan, tetapi pembuntutnya keluar lewat pintu belakang yang menghadap laut.
 ! Menunggu izin adalah prosedur normal, tetapi keadaan mendesak yang terdokumentasi membolehkan langkah lebih cepat demi mencegah hilangnya bukti dan menyelamatkan orang.
-< irawati: (berbisik) Pak, dia sedang menelepon untuk minta perintah.
+< irawati @radio: (berbisik) Pak, dia sedang menelepon untuk minta perintah.
 < you: Tunggu suratnya.
 @place Pelabuhan Bandar Karya · Ambulans
 @time Fajar
-narrator @dodi: Fajar. Dodi duduk di ambulans memegang gelas plastik. Ia menanyakan apakah ini berarti ia orang baik atau orang jahat. Irawati bilang, hari ini ia orang yang masih hidup; yang lain bisa dibicarakan siangnya.
+narrator @dodi: Kamu tiba ketika semuanya sudah selesai. Dodi duduk di ambulans memegang gelas plastik. Ia menanyakan apakah ini berarti ia orang baik atau orang jahat. Irawati bilang, hari ini ia orang yang masih hidup; yang lain bisa dibicarakan siangnya.
 
 === 3503 | Sel Sembilan
 @place Lapas Kelas I Bandar Karya · Blok C
@@ -222,8 +224,8 @@ ratna @layar: (dari PPATK) Penarikan bulanannya ke kustodian di Saint Corvin. Co
 narrator [?b_dompet_kripto]: Laptop dari gudang Nomor 11 memberi kunci dompet kedua: cadangan yang belum sempat ditarik, empat ratus ribu dolar dalam stablecoin.
 ? Bagaimana aset kripto itu diamankan?
 * [10 i+2 l+2 +kripto_dibekukan +b_corvin_custody +b_dompet_kripto] Hentikan transaksinya lewat PPATK, bekukan akunnya lewat permintaan resmi, ajukan izin sita, dan pulihkan nama Ratih.
-> Koinara membekukan akun dalam dua jam. Pengadilan memberi izin penyitaan dalam tiga hari. Untuk pertama kalinya, nama "Saint Corvin" tercatat dalam berkas perkara Kejati Nusa Karya, dengan alamat dompet dan nomor akun.
-! Pengawasan pedagang aset kripto beralih dari Bappebti ke OJK sejak Januari 2025 (UU 4/2023 dan POJK 27/2024). PPATK dapat menghentikan sementara transaksi yang diduga hasil tindak pidana, dan penyitaan aset tetap memerlukan izin pengadilan.
+> Koinara membekukan akun dalam dua jam. Pengadilan memberi izin penyitaan dalam tiga hari. Isinya dipindahkan ke dompet penyimpanan Badan Pemulihan Aset, dengan kunci yang dibagi tiga orang. Sari memegang sepotong. Untuk pertama kalinya, nama "Saint Corvin" tercatat dalam berkas perkara Kejati Nusa Karya, dengan alamat dompet dan nomor akun.
+! Pengawasan pedagang aset kripto beralih dari Bappebti ke OJK sejak Januari 2025 (UU 4/2023 dan POJK 27/2024). PPATK dapat menghentikan sementara transaksi yang diduga hasil tindak pidana, dan penyitaan tetap memerlukan izin pengadilan. Penyidik menyitanya untuk pembuktian; penyimpanan dan pengelolaannya diserahkan kepada bidang pemulihan aset.
 < you: Bu Ratih saya telepon sendiri, malam ini, sebelum ia tahu dari orang lain. Permintaan bekunya jalan sekarang.
 < vania: Kami tunggu suratnya, Pak. Tombolnya sudah di bawah jari saya.
 * [5 +kripto_dibekukan] Minta Koinara membekukan akunnya saja. Saint Corvin di luar jangkauan, dan sisa asetnya cukup untuk dakwaan.
@@ -233,7 +235,7 @@ narrator [?b_dompet_kripto]: Laptop dari gudang Nomor 11 memberi kunci dompet ke
 < you: Catat saja di pinggir.
 * [0 i-10 END:kripto_raib] Minta Koinara memindahkan semua aset ke dompet yang dipegang penyidik Kejati. Dalam sepuluh menit semuanya aman.
 > Dompet itu dipegang satu orang. Tiga minggu kemudian, orang itu tidak masuk kerja, dan dompetnya kosong.
-! Penguasaan aset sitaan harus melalui penyitaan yang sah dan disimpan dengan mekanisme yang dapat diaudit. Memindahkan aset ke dompet yang dikuasai perorangan membuka jalan bagi penggelapan.
+! Aset sitaan harus diperoleh lewat penyitaan yang sah dan dikelola bidang pemulihan aset dengan mekanisme yang dapat diaudit. Memindahkan aset ke dompet yang dikuasai perorangan membuka jalan bagi penggelapan.
 < vania: Dompet pribadi penyidik, Pak? Yang memegang kuncinya siapa?
 < you: Orang saya.
 < vania: Itu bukan jawaban, Pak. Itu nama panggilan.

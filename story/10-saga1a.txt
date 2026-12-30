@@ -432,9 +432,9 @@ dimas: Saya kira perkara pertama kita bakal seperti di film. Ada kejar-kejaranny
 endah: Ada, Dimas. Hanya saja yang lari angkanya.
 narrator: Endah membuka agendanya. Kamu baru memperhatikan bahwa ia selalu melewati halaman pertama dengan ibu jari, cepat, seperti melewati rumah orang yang tidak ingin ia sapa.
 ? Endah bertanya apa yang sebaiknya Kejari lakukan agar kasus seperti ini tidak terulang.
-* [10 l+3 +penerangan_pasar] Penerangan hukum di pasar bersama dinas perdagangan dan metrologi, dengan kanal pengaduan pedagang yang diperiksa setiap bulan.
-> Tiga minggu kemudian, tenda penerangan hukum berdiri di depan Blok C. Pedagang mengantre bertanya, sebagian besar tentang utang.
-! Kejaksaan, melalui bidang intelijen, menyelenggarakan penerangan dan penyuluhan hukum. Pencegahan sering lebih murah daripada penindakan.
+* [10 l+3 +penerangan_pasar] Ajak Seksi Intelijen membuka penerangan hukum di pasar bersama dinas metrologi, dengan kanal pengaduan yang diperiksa setiap bulan.
+> Seksi Intelijen meminjamkan tenda, pengeras suara, dan satu jaksa yang pandai melucu. Tiga minggu kemudian tenda itu berdiri di depan Blok C. Pedagang mengantre bertanya, sebagian besar tentang utang.
+! Penerangan dan penyuluhan hukum di Kejaksaan Negeri dijalankan Seksi Intelijen. Jaksa pidum yang tahu masalahnya datang sebagai narasumber, tidak berjalan sendiri. Pencegahan sering lebih murah daripada penindakan.
 < you: Kalau pedagang punya tempat bertanya yang buka setiap bulan, orang seperti Darto kehilangan separuh dagangannya, Bu. Dagangannya kan ketakutan.
 * [4 l+1] Cukup tangani perkara yang masuk dengan baik. Pencegahan di pasar urusan dinas, dan jaksa tidak punya anggarannya.
 > Endah mengangkat alis. "Banyak yang berpikir begitu. Itu sebabnya berkas kita tidak pernah habis."
@@ -721,9 +721,9 @@ you: Ibu pernah?
 endah: Pernah. Waktu saya seumur kalian. Berkasnya lengkap, pengakuannya ada, dan sidangnya cepat sekali. Namanya masih saya ingat.
 narrator: Matanya berhenti di wajahmu sedetik lebih lama daripada yang diperlukan sebuah jawaban. Lalu ia menutup agendanya, dan kalian bertiga pura-pura mendengarkan hujan.
 ? Apa yang kamu lakukan dengan surat Laras?
-* [10 l+2 ?bagas_pulih +bagas_mentor] Balas suratnya, lalu tawarkan diri mengisi penerangan hukum di sekolah Bagas.
+* [10 l+2 ?bagas_pulih +bagas_mentor] Balas suratnya, lalu minta ikut program Jaksa Masuk Sekolah milik Seksi Intelijen, di sekolah Bagas.
 > Tiga bulan kemudian, kamu berdiri di depan kelas sebelas dan bicara tentang hak anak. Di bangku ketiga, Bagas mencatat lebih rajin daripada siapa pun.
-! Penerangan hukum di sekolah membantu mencegah anak menjadi korban eksploitasi. Kehadiran yang konsisten membangun kepercayaan.
+! Jaksa Masuk Sekolah adalah penerangan hukum yang dikelola bidang intelijen, dan jaksa bidang lain dapat menjadi pengisinya. Program ini membantu mencegah anak menjadi korban eksploitasi. Kehadiran yang konsisten membangun kepercayaan.
 < you: Saya tidak pandai menulis surat, Dim. Kalau bicara di depan kelas, mungkin bisa.
 < dimas: Kamu gemetar waktu bicara di depan tiga hakim. Ini empat puluh anak kelas sebelas. Jauh lebih kejam.
 * [8 i+1 ?bagas_lpka +bagas_dikunjungi] Kunjungi Bagas di LPKA, minta maaf atas caramu menangani perkaranya, dan pastikan haknya atas pendidikan terpenuhi.
@@ -974,7 +974,7 @@ ratna [?danakilat_disita]: Untuk nanti, Pak Jaksa. Orang tidak menanam sebanyak 
 @bg village
 @focus Pemulihan kerugian korban, restitusi, dan pola pencurian identitas.
 @note Pengadilan memerintahkan aset yang disita dikembalikan kepada korban secara proporsional. Lalu seorang penagih utang datang menagih Bu Ratih atas pinjaman yang tidak pernah ia ajukan.
-narrator [?aset_diblokir]: Putusan dibacakan di bulan keenam. Aset yang dibekukan dikembalikan kepada para korban secara proporsional. Bu Ratih menerima enam puluh persen uangnya.
+narrator [?aset_diblokir]: Putusan dibacakan di bulan keenam. Aset yang dibekukan dikembalikan kepada para korban secara proporsional. Sari dan seksinya menghitung bagian empat puluh orang sampai ke rupiah terakhir, lalu menelepon mereka satu per satu. Bu Ratih menerima enam puluh persen uangnya.
 narrator [!aset_diblokir]: Putusan dibacakan di bulan keenam. Hanya sedikit aset yang tersisa. Bu Ratih menerima sembilan persen uangnya.
 ratih: Operasi anak saya dijadwalkan bulan depan. Saya pikir semuanya sudah selesai.
 ratih [?janji_korban ?aset_diblokir]: Waktu di aula itu Bapak bilang uangnya pasti kembali. Suami saya menangis di parkiran. (melipat kuitansi putusan) Bapak sendiri waktu itu yakin, tidak?

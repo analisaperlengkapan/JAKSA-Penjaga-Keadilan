@@ -39,7 +39,7 @@
     [/Lapas|Rutan|Tahanan/, 'blok-sel'],
     // Lorong, halaman, dan teras gedung negara; istana memakai gambarnya sendiri.
     [/^(?!Istana).*(Koridor|Selasar|Lorong)/, 'koridor', 'koridor-malam'],
-    [/^(?!Rumah).*(Halaman|Teras)/, 'halaman', 'halaman-malam'],
+    [/^(?!Rumah).*(Halaman|Teras)|Garasi/, 'halaman', 'halaman-malam'],
     // Luar negeri, laut, dan pelabuhan.
     [/Kedai Kopi/, 'kedai-pelabuhan'],
     [/Hotel Tua/, 'den-haag'],
@@ -77,7 +77,7 @@
     [/Rumah Dinas Gubernur|Pendopo/, 'pendopo'],
     [/Rumah Dinas Jaksa Agung · Ruang Kerja/, 'agung-malam'],
     [/Rumah.*Teras/, 'rumah-malam'],
-    [/^Rumah|Rumah Kepala Desa|Kediaman|Apartemen/, 'ruang-keluarga-siang', 'ruang-keluarga'],
+    [/^Rumah|Rumah (Kepala Desa|Aman)|Kediaman|Apartemen/, 'ruang-keluarga-siang', 'ruang-keluarga'],
     [/^Desa/, 'desa-siang'],
     // Pengadilan dan lembaga negara.
     [/Ruang Tunggu Jaksa/, 'kantor-siang', 'kantor-malam'],
@@ -97,7 +97,7 @@
     [/Ramah Anak/, 'ruang-anak'],
     [/Ruang Server|Pusat Data|Menara Kilat/, 'server'],
     [/Laboratorium|Badan Siber|PPATK|Ruang Analisis|Mitra Survei|Demonstrasi/, 'analisis'],
-    [/Ruang Perang|Ruang Krisis|Tim Simpang Lima/, 'ruang-perang'],
+    [/Ruang Perang|Ruang Krisis|Ruang Kendali|Tim Simpang Lima/, 'ruang-perang'],
     [/Gedung Bundar.*(Rapat|Tim|Gelar|Video|Kajian)|Perundingan/, 'rapat-agung'],
     [/(Sekolah|Lembaga Pembinaan).*Aula/, 'aula-sekolah'],
     [/Aula/, 'aula'],

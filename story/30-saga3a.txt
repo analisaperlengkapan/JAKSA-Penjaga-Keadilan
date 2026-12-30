@@ -16,7 +16,7 @@ tiara | Tiara Puspita | TP | Relawan Posko Pengungsi · Lembah Hijau | Relawan |
 @@SAGA 3 | Batang | Sulit | Kejaksaan Tinggi Nusa Karya. Dari lantai tujuh kamu mengawasi perkara belasan kejaksaan negeri sekaligus. Di tingkat ini, orang yang ingin menghentikanmu tidak lagi datang ke kantormu. Mereka menelepon atasanmu.
 @start 3101
 @stats I=76 L=61 T=30
-@flags b_akta_berkah b_merpati_jejak b_hash_arisan wibisono_disidik merpati_2 bagas_pulih aset_diblokir danakilat_curiga b_email_kael b_saham_snp b_bw_baskara b_tunas_jaringan b_reza_bocor kael_dpo baskara_dicatat berkas_utuh solar_snp b_hgu_kemuning hgu_diperiksa darmi_dimaafkan pilkada_bersih aldo_saksi b_pkdd_kemuning pkdd_dilaporkan serah_terima_rapi
+@flags b_akta_berkah b_merpati_jejak b_hash_arisan wibisono_disidik merpati_2 bagas_pulih nur_bertahan aset_diblokir danakilat_curiga b_email_kael b_saham_snp b_bw_baskara b_tunas_jaringan b_reza_bocor kael_dpo baskara_dicatat berkas_utuh solar_snp b_hgu_kemuning hgu_diperiksa darmi_dimaafkan pilkada_bersih aldo_saksi b_pkdd_kemuning pkdd_dilaporkan serah_terima_rapi
 
 // ---------------------------------------------------------------------
 @@ACT 11 | Debitur Hantu | Enam ratus empat puluh miliar, dan tidak satu cicilan pun | Asisten Tindak Pidana Khusus · Jaksa Madya · Kejati Nusa Karya
@@ -204,6 +204,8 @@ narrator: Lampu ruang server berkedip biru. Suhunya diatur untuk mesin, bukan un
 narrator: Di layar laptop: perintah penghapusan berjalan. 37 persen. 38 persen.
 maya: Penetapan izin penyitaan dari pengadilan sudah keluar sejam lalu. Kita sah di sini.
 narrator @-: Teknisi yang paling muda bilang mereka cuma disuruh merapikan. Jarinya masih di atas papan ketik, tidak berani menekan dan tidak berani diangkat.
+you: Merapikan apa, Mas?
+narrator @-: Ia melihat layarnya sendiri seolah baru pertama kali membacanya. 39 persen. Tidak ada yang memberitahunya bahwa yang dirapikan itu orang.
 ? Penghapusan berjalan. Apa yang kamu minta tim lakukan?
 * [10 i+2 +b_server_kilat +server_diamankan] Minta ahli forensik menghentikan prosesnya secara terdokumentasi, lalu membuat citra setiap disk dan nilai hash-nya di depan saksi.
 > Proses dihentikan di 41 persen. Citra forensik dibuat semalaman. Di salah satu disk, folder berlabel KNP-SEA: data jutaan pengguna dikirim setiap minggu ke "Meridian Analytics, Singapura".
@@ -218,6 +220,19 @@ narrator @-: Teknisi yang paling muda bilang mereka cuma disuruh merapikan. Jari
 maya: Pak, folder ini tidak cuma berisi data pinjaman. Ada data kesehatan, data pajak, dan satu subfolder yang tidak saya mengerti. Namanya "PUTUSAN_LAMA". Tujuh juta berkas.
 you: Putusan apa?
 maya: Pengadilan. Pidana. Yang paling tua lebih dari empat puluh tahun. Untuk apa perusahaan pinjaman membaca putusan pengadilan?
+? Izin penyitaan malam ini hanya menyebut data pinjaman. Folder "PUTUSAN_LAMA" tidak disebut di mana pun. Apa yang kamu putuskan?
+* [10 i+2 l+1 +putusan_disegel] Jangan dibuka. Catat keberadaannya, segel bersama disk-nya, dan minta perluasan izin besok pagi.
+> Perluasan izin terbit hari Senin. Maya membaca daftar isinya saja: nomor perkara, nama terdakwa, nama hakim, nama jaksa. Tujuh juta orang yang pernah diadili, disusun menurut abjad.
+! Penyitaan dan pemeriksaan bukti elektronik terikat pada izin pengadilan. Temuan di luar izin dicatat, diamankan, lalu dimintakan izin tambahan, supaya seluruh bukti tidak ikut gugur.
+< you: Kalau saya membukanya malam ini, besok pengacara mereka tidak perlu membahas isinya. Cukup membahas saya.
+* [4 l-1] Buka lima menit saja, sekadar tahu isinya. Kalau penting, izinnya bisa menyusul dan tidak ada yang dirugikan.
+> Isinya putusan-putusan tua yang belum kalian pahami gunanya. Yang langsung dipahami pengacara Kilat Data adalah lima menitnya.
+! Membuka data di luar izin memberi alasan untuk mempersoalkan seluruh penyitaan, termasuk bagian yang sudah sah.
+< maya: Lima menit, Pak? Catatan aksesnya menghitung sampai detik.
+* [3 i-1] Lewati. Folder itu tidak menyangkut pinjaman, dan berkas ini sudah cukup tebal untuk dua sidang.
+> Folder itu ikut tersalin tanpa disebut dalam berita acara. Maya menulis namanya di telapak tangan, seperti nomor telepon yang belum diketahui milik siapa.
+! Temuan yang tidak terkait langsung tetap perlu dicatat. Yang tidak tertulis di berita acara sulit dipakai ketika suatu hari menjadi penting.
+narrator @-: Teknisi muda itu masih berdiri di sana ketika kalian selesai, pukul lima pagi. Ia bertanya apakah namanya sendiri ada di dalam. Maya tidak menjawab, dan itu juga jawaban.
 
 @@NODE meridian_analytics | Meridian Analytics | 6 | Penerima data pengguna DanaKilat | ?b_server_kilat
 @@LINK meridian_analytics | meridian | Bagian dari grup Meridian | ?b_server_kilat
@@ -258,7 +273,7 @@ narrator @-: Nota itu kembali dengan disposisi Endah yang biasa. Hanya saja, di 
 @place Pasar Kembang · Waringin
 @time Tahun 7 · Bulan ke-11
 @bg market
-@focus Pemulihan korban dan aset dalam perkara korupsi berbasis data.
+@focus Pemulihan korban dan aset dalam perkara korupsi berbasis data, dan siapa yang mengerjakannya.
 @note Putusan perkara Bank Karya menyatakan ribuan kredit fiktif. Korban pencurian identitas perlu nama mereka dibersihkan dari catatan kredit, dan aset yang disita dikembalikan ke kas daerah.
 narrator: Pasar Kembang tidak banyak berubah. Timbangan di setiap lapak bertempel stiker "Sudah Ditera". Bu Mirah lebih bungkuk, tetapi suaranya masih bisa menghentikan anak-anak berlari di lorong.
 mirah: Nak Jaksa! Sudah jadi orang penting, katanya. Tapi masih ke pasar. Itu baru penting.
@@ -269,10 +284,11 @@ mirah [?debitur_ditekan]: Si Parto yang jual gorengan di depan itu pindah, Nak. 
 you [?debitur_ditekan]: Anak buah saya, Bu. Jadi saya.
 mirah [?ferdinand_jc]: Saya dapat surat dari orang bank. Tulisan tangan. Katanya dia sedang menulis ke tiga ribu empat ratus orang, dan saya nomor seratus dua belas. Dia minta maaf. Saya tidak kenal orangnya, jadi ya saya maafkan.
 narrator [?debitur_korban]: Kamu sudah mengirim surat kepada Bank Karya dan otoritas jasa keuangan dengan lampiran putusan. Tetapi surat dan kenyataan sering berjalan dengan kecepatan berbeda.
+sari: (menyusulmu ke lapak dengan dua map) Asetnya sudah jalan, Pak. Dua rumah dan empat mobil laku dilelang bidang saya, uangnya masuk kas daerah. Bagian Pidsus tinggal melaporkan eksekusinya. (mengangkat map yang lebih tebal) Yang ini tidak bisa dilelang siapa pun. Tiga ribu empat ratus nama baik.
 ? Bagaimana kamu memastikan korban benar-benar pulih?
 * [10 i+2 l+2 +korban_dipulihkan] Pastikan putusan memerintahkan penghapusan kredit fiktifnya, lalu kawal pembersihan catatan setiap korban.
 > Enam minggu kemudian, cucu Bu Mirah mengirim foto motor bekasnya. Di jok belakang, Bu Mirah duduk menyamping dengan kantong cabai.
-! Pemulihan korban termasuk pemulihan hak-hak yang terdampak kejahatan. Pelaksanaan putusan perlu dikawal agar benar-benar dirasakan korban.
+! Bidang tindak pidana khusus melaksanakan putusannya, sedangkan penelusuran, pengelolaan, dan lelang asetnya dikerjakan Asisten Bidang Pemulihan Aset. Hak korban di luar aset, seperti catatan kredit yang bersih, tetap harus dikawal sampai benar-benar dirasakan.
 < you: Putusannya sudah bilang Ibu tidak berutang. Sekarang saya tinggal memastikan komputernya ikut mendengar.
 * [5 +korban_dipulihkan] Kirim salinan putusan kepada bank dan biarkan bank memprosesnya. Jaksa tidak punya wewenang atas sistem informasi kredit.
 > Bank memproses pelan-pelan. Sebagian korban baru pulih setahun kemudian; sebagian lagi menyerah mengurusnya.
@@ -281,6 +297,7 @@ narrator [?debitur_korban]: Kamu sudah mengirim surat kepada Bank Karya dan otor
 @place Kejati Nusa Karya · Lantai Tujuh
 @time Menjelang malam
 narrator: Lantai tujuh sudah kosong ketika kamu sampai. Endah berdiri di dekat jendela tanpa menyalakan lampu.
+endah [?putusan_disegel]: Tujuh juta putusan lama, dan kamu menyegelnya tanpa membuka satu pun. (masih menghadap jendela) Kebanyakan orang akan mencari namanya sendiri dulu.
 endah: Baris tiga ribu seratus delapan belas itu. Sudah kamu tanyakan dari mana mereka mendapatkan fotonya?
 you: Dari pindaian putusan pengadilan, Bu. Perkara lama. Saya sendiri belum pernah membacanya.
 endah: Belum pernah.
@@ -365,6 +382,7 @@ maya [!bencana_disidik]: Arsip yayasannya sudah jadi serpihan, Pak. Dua karung. 
 narrator: Gudang Sungai Lima berbau karet dan kardus lembap. Penyidik membuka pintu gudang ketiga. Tumpukan tenda pleton masih terbungkus plastik, labelnya dicopot setengah.
 agus: Saya tanda tangan tanda terima di kantor provinsi, Pak. Mereka bilang truk sudah berangkat. Saya percaya. Waktu itu saya sedang menggali jenazah dengan tangan.
 maya: Tanda terima bertanggal hari keempat. Data GPS truk pengangkut yang kami minta dari perusahaan ekspedisi: hari keempat sampai ketiga belas, truk-truk itu tidak pernah keluar dari Bandar Karya. Jalan ke Lembah Hijau baru dibuka hari ketiga belas.
+maya [?buku_truk]: Cocok dengan buku tulis bergambar beruang itu. Dua puluh tiga hari, tiga puluh satu truk, tidak satu pun tenda. Di hari kelima ia menulis nama anak-anak yang meninggal, pakai pensil warna. Saya berhenti di halaman itu cukup lama, Pak.
 agus: Tujuh anak itu, Pak. Yang terakhir umurnya dua tahun. Saya ada di sana. Saya bilang ke bapaknya, tenda sudah di jalan. Saya bilang begitu karena saya sudah tanda tangan.
 narrator: Di lantai gudang, kardus berisi stiker baru: "Tenda Perkemahan Premium. Cocok untuk Outbound Perusahaan." Di sebelahnya, faktur penjualan ke sebuah resor di pegunungan.
 ? Apa simpulanmu dan langkah berikutnya?
@@ -433,6 +451,10 @@ you: Kutip jumlah tendanya.
 @focus Perlindungan saksi dan pelapor dalam situasi rentan.
 @note Setelah menyerahkan kartu memori, Tiara diancam dua lelaki yang mengaku relawan yayasan. Ponselnya dirampas, tetapi salinan foto sudah ada di penyidik.
 narrator @-: Tiara menelepon pukul sepuluh malam dengan suara berbisik. Dua lelaki berompi oranye mendatangi tendanya, merampas ponselnya, dan berkata ia "tidak lagi diterima sebagai relawan".
+tiara @telepon: Mereka sopan sekali, Pak. Yang satu melipat selimut saya dulu sebelum mengambil ponselnya. Ini saya pinjam punya bidan.
+you: Selain ponsel, apa yang mereka cari?
+tiara @telepon: Tidak bilang. Tapi bantal saya dibelah.
+narrator @-: Di belakang suaranya terdengar hujan di atas terpal. Seorang anak batuk tiga kali, berhenti, lalu tiga kali lagi. Kamu jadi ikut menghitung.
 tiara @telepon: Mereka bilang tahu alamat ibu saya di kota. Pak, saya tidak takut untuk diri saya. Tapi ibu saya tinggal sendirian.
 ? Ancaman itu sudah tahu alamat ibunya. Apa yang bisa kamu jamin untuk Tiara malam ini?
 * [10 i+2 l+1 t-5 +tiara_dilindungi] Minta polisi mengamankan Tiara dan ibunya malam ini, ajukan ke LPSK, dan laporkan pengancamannya.
@@ -445,6 +467,20 @@ tiara @telepon: Mereka bilang tahu alamat ibu saya di kota. Pak, saya tidak taku
 ! Saran untuk menghindar tidak menggantikan perlindungan resmi bagi saksi yang terancam.
 < you: Pulang saja dulu. Temani ibumu.
 < tiara @telepon: Siapa yang nanti menghitung truknya, Pak?
+tiara @telepon: Yang mereka cari itu buku truk saya. Buku tulis, gambar beruang. Dari hari pertama sampai hari ini. (napasnya masih pendek) Saya simpan di ember popok bekas, di tenda bayi. Rompi sebersih itu tidak akan mau membukanya.
+? Buku itu mencatat setiap truk selama dua puluh tiga hari. Siapa yang mengambilnya malam ini?
+* [10 i+2 +buku_truk] Penyidik, disaksikan kepala posko, dengan berita acara. Tiara tidak perlu keluar dari tenda sama sekali.
+> Buku bergambar beruang itu masuk kantong bukti pukul 23.10, sedikit bau. Kepala posko meneken berita acaranya di atas kardus mi instan.
+! Catatan yang dibuat saksi pada saat kejadian sangat berharga untuk menguji dokumen resmi. Penyitaan dengan berita acara dan saksi menjaga asal-usulnya, sekaligus menjauhkan pembuatnya dari bahaya.
+< you: Kamu sudah mencatat dua puluh tiga hari, Tiara. Malam ini biar orang lain yang menulis.
+* [5 l-1] Tiara sendiri, dikawal dari jauh. Hanya ia yang tahu letak persisnya, dan orang lain akan mencurigakan.
+> Buku itu selamat. Tetapi separuh tenda melihat siapa yang mengambilnya dan dari mana, dan sejak malam itu bidan yang meminjamkan ponsel ikut takut tidur.
+! Saksi yang baru diancam tidak dipakai untuk mengambil barang bukti. Risikonya bukan hanya untuk dia, tetapi juga untuk orang-orang di sekitarnya.
+< tiara @telepon: Kalau ada yang tanya, saya bilang mau ganti popok, ya, Pak.
+* [2 i-2 l-1] Kamu sendiri. Penginapanmu hanya empat puluh menit dari posko, dan kamu yang paling tahu nilai buku itu.
+> Kamu pulang basah kuyup dengan buku itu di balik kemeja. Di sidang nanti, pertanyaan pertama tentangnya bukan soal isi, melainkan mengapa ia pernah berada di balik kemeja seorang jaksa.
+! Jaksa yang mengambil sendiri barang bukti tanpa berita acara menjadikan dirinya saksi dalam perkaranya, dan membuka celah untuk meragukan bukti itu.
+< narrator: Wiper mobilmu menghitung sampai seribu sebelum lampu posko kelihatan.
 @place Penginapan Lembah Hijau · Kamar
 @time Pukul 23.00
 narrator @ibu @telepon: Sebelum tidur kamu menelepon Ibu, menanyakan apakah pintu dapur sudah dikunci. Ibu bertanya siapa yang mengajarimu jadi orang tua.

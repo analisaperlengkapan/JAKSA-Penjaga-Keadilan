@@ -66,18 +66,19 @@ maya: Oh ya. Ruang Direktur itu, Pak. Laci paling bawahnya macet. Saya dobrak. I
 you: Tolong antar ke atas.
 
 === 4302 | Rumah yang Dindingnya Uang
-@place Kediaman Teddy Kurniawan · Jakarta Selatan
+@place Siaran Langsung · Kediaman Teddy Kurniawan · Jakarta Selatan
 @time Tahun 12 · Bulan ke-6 · 06.00
 @bg night
 @focus Penggeledahan, penyitaan aset dalam jumlah besar, dan menjaga kehormatan lembaga lain.
-@note Penggeledahan rumah Teddy menemukan uang tunai dalam berbagai mata uang dan emas batangan. Buku catatannya memuat nomor perkara, inisial, dan nominal.
-narrator: Brankas pertama dibuka. Lalu yang kedua. Lalu lemari pakaian yang ternyata berisi tumpukan uang dolar dalam kantong plastik vakum, disusun seperti bantal.
-maya: Hitungan sementara sembilan ratus dua puluh miliar dalam rupiah, ditambah emas batangan lima puluh satu kilogram. Mesin hitung kami panas, Pak.
-narrator: Di meja kerja Teddy, buku catatan bersampul kulit. Nomor perkara, inisial, nominal. Puluhan perkara selama bertahun-tahun. Beberapa inisial dilingkari, beberapa dicoret, satu diberi tanda silang dan kata "MENOLAK".
-teddy: Itu catatan harapan, Pak. Bukan catatan transaksi. Separuh nama di situ tidak pernah menerima apa pun. Saya hanya menjual kesan bahwa saya bisa.
-you: Kenapa ada yang mau membayar untuk kesan?
-teddy: Pak, orang yang bersalah membeli keringanan. Orang yang tidak bersalah membeli tidur. Yang kedua itu pasarnya jauh lebih besar.
-narrator @teddy: Kalimat itu, anehnya, mungkin benar. Dan itu justru membuat buku catatan ini berbahaya bagi orang-orang yang tidak bersalah.
+@note Maya memimpin penggeledahan rumah Teddy dan menemukan uang tunai dalam berbagai mata uang dan emas batangan. Buku catatannya memuat nomor perkara, inisial, dan nominal.
+narrator: Kamera Maya masuk lebih dulu daripada orangnya. Brankas pertama dibuka. Lalu yang kedua. Lalu lemari pakaian yang ternyata berisi tumpukan uang dolar dalam kantong plastik vakum, disusun seperti bantal.
+maya @layar: Hitungan sementara sembilan ratus dua puluh miliar dalam rupiah, ditambah emas batangan lima puluh satu kilogram. Mesin hitung kami panas, Pak.
+narrator @-: Truk Badan Pemulihan Aset sudah menunggu di depan pagar sejak subuh. Petugasnya menimbang ulang setiap batang emas, memotretnya, dan baru mau meneken tanda terima setelah angkanya cocok tiga kali. Penyidik menyita. Merekalah yang akan menjaganya sampai hakim memutuskan ini milik siapa.
+narrator: Di meja kerja Teddy, Maya membuka buku catatan bersampul kulit di depan kamera, halaman demi halaman. Nomor perkara, inisial, nominal. Puluhan perkara selama bertahun-tahun. Beberapa inisial dilingkari, beberapa dicoret, satu diberi tanda silang dan kata "MENOLAK".
+teddy @layar: Itu catatan harapan, Pak. Bukan catatan transaksi. Separuh nama di situ tidak pernah menerima apa pun. Saya hanya menjual kesan bahwa saya bisa.
+maya @layar: Kenapa ada yang mau membayar untuk kesan?
+teddy @layar: Bu, orang yang bersalah membeli keringanan. Orang yang tidak bersalah membeli tidur. Yang kedua itu pasarnya jauh lebih besar.
+narrator @teddy @layar: Kalimat itu, anehnya, mungkin benar. Dan itu justru membuat buku catatan ini berbahaya bagi orang-orang yang tidak bersalah. Maya menutupnya, lalu memandang ke kamera dan menunggu.
 ? Bagaimana kamu menangani buku catatan dan inisial di dalamnya?
 * [10 i+3 l+2 t-1 +b_catatan_makelar +catatan_dijaga] Sita, rahasiakan semua inisialnya, uji masing-masing dengan aliran dana, dan serahkan sisi etiknya kepada Komisi Yudisial.
 > Dari tiga puluh inisial, hanya empat yang terbukti menerima aliran dana. Inisial yang diberi tanda "MENOLAK" membawamu ke seorang hakim agung yang menyimpan sesuatu.
@@ -87,11 +88,11 @@ narrator @teddy: Kalimat itu, anehnya, mungkin benar. Dan itu justru membuat buk
 > Pemanggilan terbuka puluhan hakim mengguncang pengadilan. Sebagian besar tidak bersalah, dan namanya kini selamanya terkait dengan "buku Teddy".
 ! Pemeriksaan terbuka atas nama-nama yang belum diuji dapat merusak kehormatan orang yang tidak bersalah dan membuat lembaga peradilan defensif.
 < you: Panggil semua. Yang bersih pasti datang.
-< maya: Yang bersih yang paling terluka, Pak.
+< maya @layar: Yang bersih yang paling terluka, Pak.
 * [1 i-3 t+5 l-3] Bocorkan beberapa inisial ke media. Tanpa tekanan publik, buku ini akan dikubur seperti buku-buku sebelumnya.
 > Media berpesta. Dua hakim yang tidak bersalah mengajukan gugatan. Teddy tertawa di sel. "Anda melakukan pekerjaan saya, Pak: menjual kesan."
 ! Membocorkan bahan penyidikan yang belum diuji melanggar kerahasiaan dan dapat merugikan pihak yang tidak bersalah.
-< teddy: (dari ujung ruangan) Yang inisialnya bagus-bagus dulu, Pak. Itu yang paling laku.
+< teddy @layar: (dari ujung ruangan) Yang inisialnya bagus-bagus dulu, Pak. Itu yang paling laku.
 @place Gedung Bundar · Ruang Jaksa Agung Muda Tindak Pidana Khusus
 @time Pukul 02.00
 narrator @maya: Pukul dua pagi. Maya menggelar enam baris pertama di lantai karena mejanya sudah tidak muat. Ia melepas sepatunya sebelum menginjak kertas, seperti orang masuk masjid.
@@ -167,12 +168,12 @@ narrator @-: Di mobil, kamu memutar bagian itu berulang-ulang sampai sopir diam-
 === 4352 | Utusan Kedua
 @branch 4351
 @next 4303
-@place Pusat Laboratorium Forensik · Unit Audio
+@place Gedung Bundar · Ruang Jaksa Agung Muda Tindak Pidana Khusus
 @time Tahun 12 · Bulan ke-7 · 22.00
-@bg server
+@bg agung
 @focus Pembuktian ilmiah lewat analisis suara, dan kerahasiaan penyelidikan.
 @note Ahli forensik suara mencocokkan suara utusan dalam rekaman Hakim Agung Paulus dengan arsip rekaman rapat internal Kejaksaan Agung. Hasilnya mengarah ke dalam gedungmu sendiri.
-narrator: Unit audio laboratorium forensik hanya punya satu jendela, dan jendela itu menghadap tembok. Ahli suaranya sudah dua hari tidak pulang.
+narrator @rinjani: Rinjani datang sendiri, membawa laptop dan mata yang sudah dua hari tidak tidur. Ia menolak mengirim hasilnya lewat surel, lewat kurir, atau lewat siapa pun yang bekerja di gedung ini. Ia menutup pintumu sebelum duduk.
 rinjani: Spektrogramnya cocok, Pak. Bukan hanya warna suara. Cara dia menahan napas sebelum huruf "p". Kebiasaan seperti itu tidak bisa dipalsukan, kecuali oleh mesin, dan rekaman ini dibuat sebelum mesin semacam itu murah.
 narrator @heru @layar: Nama di layar: Heru Lesmana. Staf Bagian Tata Usaha Pimpinan Kejaksaan Agung. Lima belas tahun mengantar surat dari lantai ke lantai: ke meja Jaksa Agung, Wakil Jaksa Agung, dan para Jaksa Agung Muda.
 narrator @-: Kamu pernah satu lift dengannya. Ia menahan pintu untukmu dan menanyakan apakah Bu Sulastri sudah sembuh batuknya. Waktu itu kamu mengira ia hanya orang yang baik.

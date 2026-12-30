@@ -207,6 +207,8 @@ narrator: Ruang identifikasi dingin dan terang. dr. Yohanes, yang kini bertugas 
 forensik: Identifikasi berdasarkan data gigi, yang termasuk data primer. Rekam medis gigi dikirim oleh praktik dokter gigi Bu Endah. Cocok.
 sari: Dok, cincinnya mana? Bu Endah tidak pernah melepas cincin kawinnya. Dua puluh tahun. Bahkan setelah suaminya meninggal.
 forensik: Tidak ada cincin di daftar barang korban. Bisa terlempar saat ledakan.
+you: Mungkin tertinggal di rumahnya, Mbak.
+sari: Saya dari sana tadi pagi, Pak, mengambil kebaya untuk pemakaman. Tidak ada. Cangkirnya sudah dicuci, kompornya kering, pot bunganya basah sampai ke tatakan. (membuka daftar barang itu lagi dari awal) Rapi sekali. Seperti rumah orang yang tidak ditunggu siapa-siapa.
 narrator: Sari menelepon praktik dokter gigi Endah. Resepsionis menjawab: dokter giginya pindah ke luar negeri sebulan lalu. Rekam medis dikirim lewat surel oleh "asisten" yang namanya tidak dikenal resepsionis.
 forensik: Data gigi sah sebagai data primer, Pak. Tapi saya tidak suka kebetulan. Saya akan mencatat keberatan ini.
 ? Rekam medis dari pengirim tanpa wajah, dan keluarga yang menunggu pemakaman. Apa yang kamu putuskan?
@@ -294,8 +296,9 @@ suara @telepon: (diam sebentar, lalu tertawa pendek) Pak Plt., saya membaca surv
 @echelon Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya
 @jenjang plt_kajati
 @focus Melindungi tersangka yang menjadi kunci pembuktian dan saksi pelaku.
-@note Galang "Si Jam" ditangkap di perbatasan provinsi. Dua hari kemudian, seorang tahanan lain mencoba menusuknya. Galang bersedia bicara bila dilindungi.
+@note Galang "Si Jam" ditangkap di perbatasan provinsi. Dua hari kemudian, seorang tahanan lain mencoba menusuknya. Galang bersedia bicara bila dilindungi, dan hanya kepada orang yang tanda tangannya bisa memindahkannya dari sana.
 narrator: Galang duduk dengan tangan diborgol ke meja. Ia memakai dua jam tangan, satu di masing-masing pergelangan, bahkan di rutan. Petugas sudah menyerah melarangnya.
+narrator: Maya sudah memeriksanya tiga kali minggu ini, dan tiga kali pulang membawa halaman kosong. Jaminan yang diminta Galang memang bukan wewenang Maya. Itu sebabnya kamu yang duduk di sini.
 galang: Jam kiri waktu Bandar Karya. Jam kanan waktu orang yang membayar saya. Saya selalu tepat waktu, Pak Plt. Itu sebabnya saya masih hidup. Sampai minggu lalu.
 galang [?batch_ditelusuri]: Berita acara pemusnahan yang Bapak temukan itu memang saya yang teken. Barangnya tidak pernah dimusnahkan. Jarang ada orang yang memeriksa yang begitu.
 narrator [?batch_ditelusuri ?sumpah_teken]: Lembah Sari. Kolom "Saksi II". Pulpenmu berhenti di tengah kalimat, dan baru bergerak lagi setelah Galang menatapnya.
@@ -372,6 +375,7 @@ narrator @-: Tujuh puluh dua menit. Kamu menuliskannya di telapak tangan, kebias
 @focus Membangun perkara pencucian uang berjejaring dan koordinasi dengan Kejaksaan Agung.
 @note Data PPATK, server Kilat Data, dan USB Endah digabungkan. Jaringan Tunas terdiri atas 214 entitas di empat provinsi yang mengalirkan dana ke kampanye Gubernur, anak usaha Wiratama, dan rekening berkode JM.
 narrator: Ruang rapat lantai tujuh kini disebut staf "ruang perang". Satu dinding penuh peta: 214 titik kecil terhubung benang merah, menyatu ke tiga simpul besar seperti akar yang naik menjadi batang.
+sari: Bidang saya menghitungnya dari belakang, Pak. Orang Pidsus mencari siapa pelakunya. Kami mencari siapa yang sekarang menyimpan barangnya. (menusukkan pin hijau) Sering kali yang kedua itu ketemu lebih dulu.
 maya [?serah_tunas]: Halaman tiga puluh satu memori serah terima Bapak saya salin ke sudut kiri. Lengkap dengan garis yang salah. Biar Bapak ingat.
 ratna: Simpul pertama: rekening kampanye Gubernur Surya Atmaja. Simpul kedua: lima anak usaha Wiratama Group. Simpul ketiga: rekening atas nama yayasan pendidikan di ibu kota, iuran bulanan, kode JM.
 maya: Namanya Yayasan Adiwangsa Cendekia, Pak. Di atas kertas, kegiatannya beasiswa.
@@ -399,23 +403,26 @@ you: Bagaimana jantungnya?
 dimas: Masih bocor. Dokternya bilang tunggu. Saya sudah jago menunggu.
 
 === 3402 | Vila di Bukit Pinus
-@place Bukit Pinus · Vila Peristirahatan Keluarga Atmaja
+@place Bukit Pinus · Pos Komando
 @time Tahun 10 · Bulan ke-5 · 04.30
 @bg night
 @focus Penangkapan buronan di properti pejabat: surat perintah, koordinasi, dan keselamatan.
-@note Wibisono, yang kabur saat berstatus tahanan kota, terlacak bersembunyi di vila keluarga Gubernur. Vila dijaga petugas keamanan swasta bersenjata.
+@note Wibisono, yang kabur saat berstatus tahanan kota, terlacak bersembunyi di vila keluarga Gubernur. Vila dijaga petugas keamanan swasta bersenjata. Tim taktis Polda memimpin operasinya, dan Maya membawa surat perintahnya.
 @route T>=38 -> 3452
-narrator: Kabut menelan pohon pinus satu per satu. Vila keluarga Atmaja berdiri di ujung jalan berbatu, lampu terasnya menyala, empat penjaga berjaket gelap berjalan bolak-balik.
+narrator: Pos komando itu cuma tenda di tikungan jalan, delapan ratus meter dari sasaran. Kabut menelan pohon pinus satu per satu. Di layar teropong malam, vila keluarga Atmaja tinggal sebuah lampu teras dan empat bayangan berjaket gelap yang berjalan bolak-balik.
 maya: Pelacakan ponsel istri Wibisono menunjuk ke sini. Penjaganya dari Garda Sakti. Bersenjata, berizin, tapi tetap bersenjata.
+maya: (mengencangkan rompi antipeluru yang kebesaran) Tim taktis minta satu orang yang mengenali wajahnya dan tahu hard disk mana yang harus diselamatkan. Itu saya, Pak.
+you: Kamu pernah ikut operasi bersenjata?
+maya: Belum. Bapak juga belum.
 dimas @telepon: Saya dengar kalian mau ke Bukit Pinus. Hati-hati. Saya tidak mau kehilangan dua orang dalam setahun.
 narrator @-: Kamu tidak memberi tahu Dimas soal Bukit Pinus. Kamu hanya memberi tahu tim inti dan Polda.
 you: Dari mana kamu dengar?
 dimas @telepon: Apa? Suaramu putus-putus. Pokoknya hati-hati.
 narrator [?rute_bocor_jakarta]: Kamu teringat daftar pendek di berkas Galang, yang kamu tutup malam itu dan belum kamu buka lagi.
-? Bagaimana penangkapan dilakukan?
-* [10 i+2 l+2 t-4 +wibisono_tertangkap L>=52] Serahkan kepada tim gabungan kepolisian dengan surat perintah. Kamu menunggu di pos komando.
-> Negosiasi berjalan empat puluh menit. Penjaga Garda Sakti meletakkan senjata satu per satu. Wibisono ditemukan di ruang bawah tanah, memeluk koper berisi hard disk, memakai piyama sutra.
-! Penangkapan dilaksanakan penyidik dengan surat perintah dan perencanaan keamanan. Jaksa tidak memimpin operasi bersenjata.
+? Tenda itu diam. Komandan taktis, Maya, dan dua belas orang bersenjata menunggu satu kalimat darimu. Bagaimana penangkapan dilakukan?
+* [10 i+2 l+2 t-4 +wibisono_tertangkap L>=52] Serahkan cara dan waktunya kepada komandan taktis, termasuk kapan Maya boleh masuk. Kamu menunggu di pos komando.
+> Negosiasi berjalan empat puluh menit. Kamu mengikutinya lewat radio, dan tidak satu pun menit itu bisa kamu percepat. Penjaga Garda Sakti meletakkan senjata satu per satu. Maya masuk paling akhir dan menemukan Wibisono di ruang bawah tanah, memeluk koper berisi hard disk, memakai piyama sutra.
+! Penangkapan dilaksanakan penyidik dengan surat perintah dan perencanaan keamanan. Jaksa tidak memimpin operasi bersenjata. Tugas pimpinan adalah memastikan perintahnya sah, bekalnya cukup, dan orang-orangnya pulang.
 < you: Saya di sini saja. Kalau saya masuk, separuh perhatian mereka habis untuk menjaga saya.
 < maya: Bapak yakin tidak penasaran?
 < you: Saya penasaran sampai sakit perut. Teruskan.
@@ -425,6 +432,12 @@ narrator [?rute_bocor_jakarta]: Kamu teringat daftar pendek di berkas Galang, ya
 < you: Saya ikut gelombang pertama.
 < maya: Pak, itu bukan...
 < you: Tujuh tahun, Maya.
+* [3 i-1 t+3 l-1 +wibisono_tertangkap] Perintahkan penyerbuan sekarang juga, selagi kabut masih tebal. Setiap menit menunggu memberi Wibisono waktu membakar kopernya.
+> Pintunya jebol dalam empat menit. Dua penjaga dan seorang polisi muda tertembak; ketiganya selamat. Separuh hard disk sudah terendam di bak mandi. Pada laporan operasi, di kolom "atas perintah", tertulis namamu.
+! Penggunaan kekuatan adalah pilihan terakhir, sesudah perundingan. Pimpinan yang memaksakan waktu kepada komandan di lapangan ikut menanggung akibatnya.
+< maya: Komandannya minta empat puluh menit, Pak.
+< you: Dia dapat empat.
+narrator @wibisono: Mereka membawa Wibisono turun ke pos komando, masih berpiyama, dengan selimut darurat berwarna perak di bahunya. Maya berjalan di belakangnya, membawa koper itu dengan dua tangan. Rompinya sudah miring. Ia tidak apa-apa. Kamu memeriksanya dua kali.
 wibisono [?wibisono_tertangkap]: Ah. Pak Kasi. Maaf, sudah Plt. Kajati, ya. Saya sebetulnya mau menelepon Anda. Orang-orang di depan itu bukan menjaga saya, Pak. Mereka menunggu perintah.
 
 === 3452 | Tembakan di Bukit Pinus
@@ -434,7 +447,8 @@ wibisono [?wibisono_tertangkap]: Ah. Pak Kasi. Maaf, sudah Plt. Kajati, ya. Saya
 @time Tahun 10 · Bulan ke-5 · 04.52
 @bg night
 @focus Keselamatan dalam operasi berisiko tinggi ketika ancaman sudah memuncak.
-@note Ancaman terhadapmu sudah terlalu tinggi. Ketika tim mendekat, tembakan terdengar dari arah vila. Seseorang sudah menunggu kedatanganmu.
+@note Ancaman terhadapmu sudah terlalu tinggi. Mobilmu belum sampai di pos komando ketika tembakan terdengar dari arah vila. Seseorang sudah menunggu kedatanganmu.
+maya: (pukul 04.50, berbisik) Penjaganya empat, Pak. Dari tadi yang kelihatan cuma tiga.
 narrator: Tembakan pertama memecah kaca mobil di depanmu. Tembakan kedua menghantam batang pinus sejengkal dari kepalamu. Ini bukan penjaga yang panik. Ini seseorang yang membidik.
 maya: Pak! Turun! Mereka tahu mobil Bapak yang mana!
 ? Penembak itu mengenali mobilmu, dan lampu vila masih menyala di depan. Ke mana kamu bergerak?
@@ -447,17 +461,37 @@ maya: Pak! Turun! Mereka tahu mobil Bapak yang mana!
 > Kamu berlari tiga langkah. Langkah keempat tidak pernah ada.
 ! Mengejar buronan di bawah tembakan tanpa perlindungan adalah keputusan yang tidak dapat dibenarkan, sepenting apa pun perkaranya.
 < maya: Pak, jangan!
+@place Bukit Pinus · Pos Komando
+@time Pukul 05.40
+narrator: Kabut mulai menipis. Penembak itu duduk di bak mobil taktis dengan bahu dibebat, belum tiga puluh tahun. Di ranselnya ada nasi bungkus yang belum dibuka, dan foto mobilmu, dicetak di kertas foto yang bagus.
+narrator: Ia tidak menatap wajahmu. Ia menatap sepatumu, seperti orang yang baru tahu bahwa sasarannya punya kaki.
+maya: Dia minta air, Pak. Kalau mau ditanyai, sekarang waktunya. Sebentar lagi ambulansnya sampai.
+? Orang ini baru saja mencoba membunuhmu, dan ia sedang kehilangan darah. Apa yang kamu perintahkan?
+* [10 i+3 l+1 t-2 +penembak_dirawat] Beri air, lalu rumah sakit dengan pengawalan. Fotonya disita terpisah, dan jangan sampai baliknya terusap.
+> Di balik foto itu ada cap toko cetak di Bandar Karya, bertanggal kemarin sore. Mobil itu baru kamu pakai sejak kemarin siang. Orang yang tahu pergantiannya bisa dihitung dengan satu tangan.
+! Tersangka yang terluka berhak atas perawatan sebelum diperiksa. Keterangan yang diambil dari orang yang kesakitan mudah gugur, sedangkan barang bukti yang dijaga dengan baik tetap bicara.
+< you: Dia minum dulu. Pertanyaan saya bisa menunggu. Lukanya tidak.
+* [4 i-1 t+2] Tanyai ia sepuluh menit di sini, selagi masih gentar. Setelah pengacaranya datang, ia tidak akan bicara lagi.
+> Ia menyebut satu nama. Tiga hari kemudian kalian tahu pemilik nama itu sudah meninggal dua tahun lalu, dan rekaman suaranya yang meminta air diputar di sidang praperadilan.
+! Memeriksa tersangka yang terluka tanpa perawatan dan tanpa penasihat hukum melanggar haknya dan merusak nilai keterangannya.
+< maya: Pak, bajunya sudah basah semua.
+* [2 i-2 l-1] Unggah fotonya sekarang supaya publik tahu siapa yang mengincarmu, dan supaya pemesannya panik.
+> Siang itu seluruh negeri mengenal wajahnya. Sore itu toko cetak di Bandar Karya tutup, dan pemiliknya pindah tanpa meninggalkan alamat.
+! Menyebarkan identitas tersangka dan barang bukti melanggar praduga tak bersalah, dan memperingatkan pihak yang memesan kejahatannya.
+< you: Biar semua orang lihat.
+< narrator: Kamu menekan tombol kirim. Nasi bungkus itu masih di atas ransel, karetnya belum dilepas.
 
 === 3403 | Tukang Jahit Bicara
 @place Kejati Nusa Karya · Ruang Pemeriksaan Khusus
 @time Tahun 10 · Bulan ke-6
 @bg office
 @focus Saksi pelaku yang bekerja sama dalam pencucian uang dan informasi tentang pelaku di tingkat lebih tinggi.
-@note Wibisono bersedia menjadi saksi pelaku yang bekerja sama. Ia takut bernasib seperti Endah. Ia mengungkap siapa pemesan Jaringan Tunas.
-narrator: Wibisono tanpa batik sutra dan tanpa senyum terlihat sepuluh tahun lebih tua. Ia meminta segelas teh manis dan menghabiskannya sebelum bicara.
+@note Wibisono bersedia menjadi saksi pelaku yang bekerja sama. Maya memimpin pemeriksaannya. Syarat Wibisono cuma satu: Plt. Kajati duduk di ruangan itu. Ia mengungkap siapa pemesan Jaringan Tunas.
+narrator: Maya yang bertanya, dan Maya yang mencatat. Kamu duduk di kursi dekat pintu, sebagai syarat. Wibisono, tanpa batik sutra dan tanpa senyum, terlihat sepuluh tahun lebih tua. Ia meminta segelas teh manis dan menghabiskannya sebelum bicara.
 wibisono: Saya tukang jahit, Pak. Saya sudah bilang. Saya menjahit perusahaan, akta, koperasi. Pemesannya dua. Pak Baskara, untuk bisnis. Dan "Jalan Merdeka", untuk politik.
 wibisono [?tunas_dicatat]: Dulu Anda bilang ibu Anda tidak pernah menjahit baju untuk orang mati. Kalimat itu saya bawa ke mana-mana, Pak. Saya biasanya selalu punya jawaban.
 wibisono [?wibisono_tetap_ditahan]: Dan malam itu, di rumah sakit, waktu Bapak bilang brankas kedua saya sudah kosong? Baru malam itu saya sungguh-sungguh sesak napas.
+maya [?penembak_dirawat]: Penembaknya akhirnya bicara, Pak. Sedikit. Ia dibayar tunai, dan yang mengantar amplopnya berseragam Garda Sakti. Ia juga titip tanya apakah nasi bungkusnya boleh diminta lagi.
 wibisono [?selamat_bukit_pinus]: Tembakan di jalan berbatu itu juga tidak ada dalam pesanan saya. Saya sedang menyeduh teh, Pak. Dua cangkir. Saya mengira yang datang duluan Bapak.
 wibisono: Jalan Merdeka itu bukan orang. Itu alamat. Orang-orang di lingkaran istana. Rekening JM dikelola yayasan yang tidak pernah Anda lihat di berita, karena yayasan itu sendiri yang menulis beritanya.
 wibisono: Dan, Pak. Merpati. Anda kira Merpati membantu Anda? Setiap perkara yang Anda menangkan menyingkirkan saingan satu kelompok. Darto tidak. Bagas tidak. Mereka kecil. Tapi Seno, Darsa, Bupati, Gubernur... semuanya menghalangi jalan seseorang.

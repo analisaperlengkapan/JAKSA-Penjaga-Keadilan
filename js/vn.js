@@ -875,8 +875,13 @@
         }).join('') +
       '</div>';
     els.choice.hidden = false;
+    // Pilihan muncul tepat di bawah jari yang baru mengetuk dialog, jadi ketukan ganda jangan sampai ikut memilih.
+    var shownAt = Date.now();
     Array.prototype.forEach.call(els.choice.querySelectorAll('[data-choice]'), function (btn) {
-      btn.addEventListener('click', function () { choose(parseInt(btn.dataset.choice, 10)); });
+      btn.addEventListener('click', function (e) {
+        if (e.isTrusted && Date.now() - shownAt < 400) return;
+        choose(parseInt(btn.dataset.choice, 10));
+      });
     });
     var wide = els.choice.querySelector('.exhibit-scroll');
     if (wide && wide.scrollWidth > wide.clientWidth + 4) wide.parentNode.classList.add('is-wide');

@@ -115,7 +115,7 @@
       disclaimer: 'Berkas Hijau adalah cerita fiktif tentang fungsi intelijen penegakan hukum. Tidak merujuk orang atau instansi nyata.'
     },
     {
-      id: 'asset', title: 'Berkas Kuning Tua', color: 'Kuning Tua', bidang: 'Pembinaan · Pemulihan Aset',
+      id: 'asset', title: 'Berkas Kuning Tua', color: 'Kuning Tua', bidang: 'Pemulihan Aset',
       kicker: 'Berkas Lanjutan VII · Pemulihan Aset',
       intro: 'Uang hasil korupsi tidak hanya berpindah rekening; ia berubah menjadi rumah, saham, dan tanah. Kamu mendapat mandat menelusuri aset yang disembunyikan di dalam dan luar negeri. Pertanyaannya bukan hanya berapa yang bisa dirampas, tetapi siapa yang berhak menerima pemulihannya.',
       locked: 'Selesaikan berkas sebelumnya untuk membuka berkas ini.',
@@ -963,7 +963,7 @@
           ]
         },
         {
-          id: 'aset', label: 'Adegan 09', title: 'Jejak di Tiga Rekening', place: 'Pusat Pemulihan Aset · Layar Peta', time: 'Hari 732 · 14.00',
+          id: 'aset', label: 'Adegan 09', title: 'Jejak di Tiga Rekening', place: 'Badan Pemulihan Aset · Layar Peta', time: 'Hari 732 · 14.00',
           text: 'Uang mengalir ke tiga rekening, sebuah apartemen, dan perusahaan cangkang. Saksi 07 takut namanya muncul di berkas aset. Pasal 30A UU Kejaksaan memberi kewenangan pemulihan aset; Pasal 607 KUHP menjadi dasar TPPU.',
           question: 'Apa strategi pemulihan aset?',
           options: [
@@ -1245,7 +1245,7 @@
           ]
         },
         {
-          id: 'eksekusi', label: 'Adegan 12', title: 'Eksekusi', place: 'Pusat Pemulihan Aset · Pagi', time: 'Hari 1000 · 08.00',
+          id: 'eksekusi', label: 'Adegan 12', title: 'Eksekusi', place: 'Badan Pemulihan Aset · Pagi', time: 'Hari 1000 · 08.00',
           text: 'Putusan harus dieksekusi. Ada keuntungan korporasi yang disembunyikan, biaya pemulihan yang membengkak, dan warga yang menunggu. Pasal 30A UU Kejaksaan memberi kewenangan penelusuran, perampasan, dan pengembalian aset.',
           question: 'Bagaimana kamu mengeksekusi putusan?',
           options: [
@@ -3489,7 +3489,7 @@
 
   D.material.fileColors = [
     { color: 'Putih', hex: '#f1ead8', bidang: 'Jaksa Agung dan Wakil Jaksa Agung', note: 'Naskah dinas pimpinan.' },
-    { color: 'Kuning Tua', hex: '#a8792c', bidang: 'Pembinaan, termasuk Pusat Pemulihan Aset', note: 'Pemulihan aset memakai warna ini.' },
+    { color: 'Kuning Tua', hex: '#a8792c', bidang: 'Pembinaan', note: 'Di mode ini dipakai juga untuk berkas pemulihan aset.' },
     { color: 'Hijau Muda', hex: '#7f9b6a', bidang: 'Intelijen, termasuk Pusat Penerangan Hukum', note: 'Penyelidikan, pengamanan, dan penggalangan.' },
     { color: 'Merah Tua', hex: '#8c3434', bidang: 'Tindak Pidana Umum (Pidum)', note: 'Penuntutan pidana umum.' },
     { color: 'Merah Muda', hex: '#c46a6a', bidang: 'Tindak Pidana Khusus (Pidsus)', note: 'Korupsi, pencucian uang, dan pidana khusus lain.' },

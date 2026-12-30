@@ -34,7 +34,7 @@ import { checkPuzzles } from './check-puzzles.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const runsArg = process.argv.find((a) => a.startsWith('--runs='));
-const RUNS = runsArg ? parseInt(runsArg.slice(7), 10) : 600;
+const RUNS = runsArg ? parseInt(runsArg.slice(7), 10) : 3000; // cukup banyak supaya cabang tiga lapis pun pasti terkunjungi
 const problems = [];
 const warnings = [];
 const problem = (msg) => problems.push(msg);

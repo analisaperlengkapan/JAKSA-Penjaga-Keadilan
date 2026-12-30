@@ -95,34 +95,37 @@ kirana: Orang yang tidak bisa lagi kita tanyai.
 === 5151 | Sebelas Amplop
 @branch 5101
 @next 5102
-@place Agen Kurir Ekspres · Waringin
+@place Siaran Langsung · Agen Kurir Ekspres · Waringin
 @time Tahun 13 · Bulan ke-7
 @bg village
 @focus Pola informan dan bagaimana penegakan hukum bisa diarahkan dari luar.
-@note Agen kurir di Waringin yang dulu mengirim surat merpati masih menyimpan buku pengiriman berlangganan milik Yayasan Adiwangsa Cendekia.
-narrator: Agen kurir itu kini menjual pulsa dan paket data juga. Pemiliknya sudah beruban, tetapi masih mengenalimu.
-agen: Pak Jaksa yang dulu bertanya soal ongkos kirim! Sekarang di televisi terus.
+@note Andi berangkat ke Waringin. Agen kurir di sana, yang dulu mengirim surat merpati, masih menyimpan buku pengiriman berlangganan milik Yayasan Adiwangsa Cendekia.
+narrator: Agen kurir itu kini menjual pulsa dan paket data juga. Andi menyandarkan ponselnya ke stoples permen, menghadap pemiliknya. Orang itu sudah beruban, tetapi masih mengenalimu.
+agen @layar: Pak Jaksa yang dulu bertanya soal ongkos kirim! Sekarang di televisi terus. (melambai ke ponsel) Ini juga di televisi, Pak?
 you: Siapa yang membayar langganannya, Pak?
-agen: Selalu tunai. Selalu perempuan, selalu beda orang. Yang satu pernah saya tanya, ini surat cinta atau surat utang? Dia jawab, dua-duanya.
+agen @layar: Selalu tunai. Selalu perempuan, selalu beda orang. Yang satu pernah saya tanya, ini surat cinta atau surat utang? Dia jawab, dua-duanya.
 narrator: Buku pengiriman berlangganan itu setebal kitab, dua puluh tahun catatan. Penerimanya bukan hanya kamu. Sebelas nama lain, semuanya jaksa, di sebelas kota.
-narrator: Kamu menelusuri nasib mereka satu per satu. Tiga dipromosikan cepat. Dua dimutasi ke daerah terpencil setelah menolak mengikuti petunjuk. Satu tewas dalam kecelakaan lalu lintas yang tidak pernah diselidiki. Lima pensiun dalam diam.
+narrator: Andi menelusuri nasib mereka satu per satu dan membacakannya kepadamu. Tiga dipromosikan cepat. Dua dimutasi ke daerah terpencil setelah menolak mengikuti petunjuk. Satu tewas dalam kecelakaan lalu lintas yang tidak pernah diselidiki. Lima pensiun dalam diam.
 you: Yang di jalan tol ini. Umurnya berapa?
-agen: (memakai kacamatanya) Dua puluh enam. Baru setahun jadi jaksa. Suratnya kembali ke sini, Pak. Penerima meninggal dunia.
+agen @layar: (memakai kacamatanya) Dua puluh enam. Baru setahun jadi jaksa. Suratnya kembali ke sini, Pak. Penerima meninggal dunia.
+andi @layar: Dua puluh enam, Pak. (membalik halaman itu lagi, padahal sudah dibacanya) Waktu Bapak tiba di Tanjung Sela, umur saya dua puluh enam.
 narrator: Nama kesebelas ditulis dengan pensil, dua puluh tahun lalu: "E. Larasati, Kejari Waringin."
 narrator: Kamu ingat suara Endah di ruangannya, bertahun-tahun lalu: "Tujuh tahun lalu, saya menerima surat seperti ini. Saya mengabaikannya. Seseorang meninggal karena itu."
 ? Apa yang kamu lakukan dengan buku pengiriman itu?
 * [10 i+2 l+1 t-1 +b_merpati_sebelas +kurir_disita] Sita secara sah, dan minta kecelakaan jaksa yang tewas itu diperiksa ulang.
 > Buku itu kini bernomor barang bukti. Penyelidikan ulang kecelakaan itu dibuka di kepolisian setempat. Kamu menulis sebelas nama di papan, dan menambahkan namamu sendiri di baris kedua belas.
 ! Bukti pola perbuatan dapat menunjukkan motif dan niat. Kematian yang mencurigakan dan belum diselidiki tetap dapat dibuka kembali bila ada bukti baru.
-< you: Buku ini saya bawa dengan tanda terima. Dan anak dua puluh enam tahun itu, saya mau tahu mobil siapa yang ada di belakangnya.
+< you: Bawa bukunya dengan tanda terima, Andi. Dan anak dua puluh enam tahun itu, saya mau tahu mobil siapa yang ada di belakangnya.
 * [5 +b_merpati_sebelas] Foto halaman-halamannya saja. Penyitaan resmi akan menarik perhatian, dan orang yang pernah membunuh satu jaksa bisa mengulanginya.
-> Foto-foto itu tersimpan di ponselmu. Dua minggu kemudian, agen kurir itu terbakar. Penyebabnya korsleting, kata laporan.
+> Foto-foto itu tersimpan di ponsel Andi dan di ponselmu. Dua minggu kemudian, agen kurir itu terbakar. Penyebabnya korsleting, kata laporan.
 ! Dokumen asli yang tidak disita mudah hilang atau dimusnahkan. Foto tanpa berita acara lebih mudah dipersoalkan.
-< you: Tolong halaman ini dibuka lebih lebar. Saya foto saja.
-< agen: (kecewa) Tidak dibawa, Pak? Saya sudah lama ingin buku ini pergi dari sini.
+< you: Foto saja halamannya, Andi. Bukunya tinggal.
+< agen @layar: (kecewa) Tidak dibawa, Pak? Saya sudah lama ingin buku ini pergi dari sini.
 @place Bus Antarkota · Perjalanan Pulang
 @time Malam itu
-narrator @-: Di bus malam pulang, kamu menghitung mundur. Tujuh tahun sebelum kamu datang ke Waringin, Endah menerima suratnya. Ia tidak pernah bercerita siapa yang meninggal. Kamu merindukannya dengan cara yang tidak menyenangkan, seperti merindukan orang yang masih berutang cerita.
+andi @telepon [?kurir_disita]: Bukunya saya pangku, Pak. Saya bungkus jaket. Orang di sebelah saya mengira ini kitab, jadi dia tidak berani makan kacang.
+andi @telepon [!kurir_disita]: Saya sudah di bus, Pak. Bukunya tidak ikut. Dari jendela tadi saya lihat bapak itu berdiri di depan tokonya sampai busnya belok.
+narrator @-: Sesudah telepon itu ditutup, kamu menghitung mundur. Tujuh tahun sebelum kamu datang ke Waringin, Endah menerima suratnya. Ia tidak pernah bercerita siapa yang meninggal. Kamu merindukannya dengan cara yang tidak menyenangkan, seperti merindukan orang yang masih berutang cerita.
 
 === 5102 | Sumpah di Istana
 @place Istana Negara · Ruang Kredensial
@@ -250,17 +253,17 @@ hartono: Ibu Anda sehat? Jalan ke Rengasgede sekarang mulus. Saya yang meresmika
 narrator @-: Ajudan mengejarmu sampai ke mobil dengan bingkisan: kain batik tulis, dibungkus rapi, katanya untuk ibumu. Malamnya kain itu sampai di meja petugas gratifikasi, dengan formulir yang kamu isi sendiri. Petugasnya sudah hafal tulisan tanganmu.
 
 === 5105 | Map Bertanda AM-80
-@place Kantor Yayasan Adiwangsa Cendekia · Menteng
+@place Siaran Langsung · Kantor Yayasan Adiwangsa Cendekia · Menteng
 @time Tahun 14 · Bulan ke-2 · 05.00
 @bg archive
 @focus Penggeledahan atas lembaga yang terhubung dengan pejabat tinggi dan bukti yang membuka perkara baru.
-@note Penggeledahan Yayasan Adiwangsa Cendekia dilakukan dengan izin pengadilan. Di kantornya hanya satu lemari besi yang terkunci.
+@note Maya memimpin penggeledahan Yayasan Adiwangsa Cendekia dengan izin pengadilan, dan kamu mengikutinya dari Kejaksaan Agung. Di kantornya hanya satu lemari besi yang terkunci.
 narrator [?wapres_ditunda]: Penggeledahan baru bisa dilakukan setelah enam bulan penundaan. Kantor yayasan sudah hampir kosong. Hanya satu lemari besi tertinggal, terkunci, terlalu berat untuk dipindahkan dengan terburu-buru.
 narrator [!wapres_ditunda]: Kantor yayasan itu rapi seperti kantor yang tahu akan didatangi. Rak-rak buku pendidikan, piala lomba cerdas cermat, dan satu lemari besi terkunci.
-narrator: Lemari besi itu dibuka ahli kunci yang kamu bawa. Isinya hanya satu map tebal. Di sampulnya, tulisan tangan miring ke kanan: "AM-80".
-maya: Daftar isi, Pak. Bukan arsipnya. Ini indeks. "Delapan puluh juta profil. Kategori: pemilih, debitur, pejabat. Sumber: Kilat Data. Bagian merah: tiga ribu dua ratus profil khusus."
+narrator: Ahli kunci yang dibawa Maya memerlukan sebelas menit. Isinya hanya satu map tebal. Maya mendekatkannya ke kamera. Di sampulnya, tulisan tangan miring ke kanan: "AM-80".
+maya @layar: Daftar isi, Pak. Bukan arsipnya. Ini indeks. "Delapan puluh juta profil. Kategori: pemilih, debitur, pejabat. Sumber: Kilat Data. Bagian merah: tiga ribu dua ratus profil khusus."
 you: Kenapa orang menyimpan daftar isi, tapi arsipnya tidak?
-maya: Supaya tahu siapa yang bisa ditagih, Pak.
+maya @layar: Supaya tahu siapa yang bisa ditagih, Pak.
 narrator: Di halaman terakhir, satu catatan tulisan tangan: "Kami hanya pembeli. Penjualnya masih menjual. —K."
 you: "Kami." Ia menulis "kami". Dan ia meninggalkannya supaya kita temukan.
 ? Apa yang kamu lakukan dengan indeks AM-80?
@@ -272,7 +275,7 @@ you: "Kami." Ia menulis "kami". Dan ia meninggalkannya supaya kita temukan.
 > Indeks itu masuk lemari barang bukti. Sementara itu, Kilat Data mengumumkan "pemutakhiran sistem keamanan" dan memindahkan servernya.
 ! Perkara yang saling terkait perlu ditangani paralel bila buktinya berisiko hilang.
 < you: Satu per satu, Maya. JM dulu. Yang ini masuk lemari.
-< maya: Baik, Pak. (menulis label) "Menunggu". Lemari kita penuh dengan kata itu.
+< maya @layar: Baik, Pak. (menulis label) "Menunggu". Lemari kita penuh dengan kata itu.
 @place Rumah Dinas · Ruang Keluarga
 @time Keesokan harinya, pukul 04.00
 narrator @-: Pukul empat pagi, pos jaga menelepon. Ada perempuan yang berdiri di gerbang sejak tengah malam, memeluk tas, dan menolak menyebut nama. Ia hanya bilang bahwa dialah yang memberi nomor pada map itu.
@@ -307,7 +310,7 @@ narrator @-: Pukul empat pagi, pos jaga menelepon. Ada perempuan yang berdiri di
 @time Tahun 14 · Bulan ke-3
 @bg village
 @focus Pelapor (whistleblower), perlindungan saksi, dan pelanggaran data pribadi.
-@note Seorang mantan analis data Kilat Data menghubungi Kejaksaan melalui jalur pengaduan resmi. Ia membawa bukti, dan ketakutan.
+@note Seorang mantan analis data Kilat Data menghubungi Kejaksaan melalui jalur pengaduan resmi. Ia membawa bukti, dan ketakutan. Di datanya ada nama-nama orang dari gedungmu sendiri, jadi ia menolak diperiksa siapa pun sebelum bertemu denganmu.
 narrator @citra: Rumah aman itu berdinding hijau pucat dan berbau minyak kayu putih. Citra memeluk tas laptop di pangkuannya, dan belum melepasnya sejak turun dari mobil.
 citra: Mereka menyebutnya Proyek Cermin. Setiap orang yang pernah meminjam di DanaKilat memberi izin akses kontak, lokasi, galeri foto. Delapan puluh juta orang. Kami menggabungkannya dengan data lain dan membuat profil.
 citra: Siapa yang berutang, siapa yang berjudi, siapa yang selingkuh, siapa yang anaknya sakit. Lalu profil itu dijual ke tim kampanye: pesan yang berbeda untuk setiap orang. Yang berutang dijanji pemutihan. Yang takut diancam.
@@ -334,29 +337,29 @@ narrator @citra: Ia memutar layarnya ke arahmu. Ratih Kusumawati, guru SD, Warin
 citra: Ibu masih mengajar, Pak. Kalau ada murid yang disuruh temannya mengisi daftar hadir dan tidak mau, Ibu memberi nilai tambah. Katanya ia belajar itu dari seorang jaksa.
 
 === 5202 | Menara Kilat
-@place Menara Kilat Data · Kawasan Bisnis Selatan
+@place Siaran Langsung · Menara Kilat Data · Kawasan Bisnis Selatan
 @time Tahun 14 · Bulan ke-4 · 06.00
 @bg server
 @focus Penggeledahan sistem elektronik: perintah hapus otomatis, salinan forensik, dan rantai bukti.
-@note Penggeledahan kantor pusat Kilat Data dimulai pukul enam pagi. Dalam dua belas menit, layar-layar di ruang server mulai menampilkan hitung mundur.
-narrator: Lantai tiga puluh Menara Kilat dingin dan berdengung. Rak-rak server berderet, lampunya berkedip biru. Lalu, satu per satu, berubah merah.
+@note Maya masuk ke kantor pusat Kilat Data pukul enam pagi, dan kamu mengendalikannya dari Kejaksaan Agung. Dalam dua belas menit, layar-layar di ruang server mulai menampilkan hitung mundur.
+narrator: Dari ruang kendali, lantai tiga puluh Menara Kilat tampak seperti akuarium. Rak-rak server berderet di layar Maya, lampunya berkedip biru. Lalu, satu per satu, berubah merah.
 narrator [?am_diusut]: Surat perintahnya sampai tiga minggu lebih cepat daripada jadwal pemindahan server mereka. Di lorong masih ada troli dengan kardus-kardus kosong, dilipat rapi, belum sempat dipakai.
-bagas [?bagas_pulih]: (sudah berlutut di depan rak pertama) Perintah hapus otomatis, Pak. Terpicu saat kartu akses kita dipakai. Empat puluh menit. Tapi ini bukan server utama. Ini cermin.
-bagas [?bagas_kembali]: (di sampingmu, dengan rompi saksi pelaku dan wajah pucat) Saya tahu sistem ini, Pak. Saya pernah bekerja di lantai ini. Server utamanya bukan di sini. Ada pusat data di Cikarang.
-siber [!bagas_pulih !bagas_kembali]: (berteriak di antara deru kipas pendingin) Perintah hapus otomatis! Empat puluh menit! Dan ini hanya cermin. Server utamanya di tempat lain!
-yudha: (berdiri di pintu, dengan kopi) Data adalah minyak baru, Pak. Dan minyak, Anda tahu, mudah terbakar.
-you: Bapak membawa kopi ke penggeledahan?
-yudha: Empat puluh menit itu lama, Pak. Saya tidak suka menunggu dengan tangan kosong.
-? Apa yang kamu lakukan dalam empat puluh menit?
-* [10 i+2 l+2 ->5251 L>=55] Salin server di sini sekarang juga, dan pimpin tim kedua ke Cikarang dengan izin penggeledahan tambahan.
-> Hakim jaga menandatangani izin tambahan lewat surat elektronik dalam sembilan menit. Kamu sudah di jalan tol ketika tanda tangannya masuk.
+bagas @layar [?bagas_pulih]: (sudah berlutut di depan rak pertama) Perintah hapus otomatis, Pak. Terpicu saat kartu akses kita dipakai. Empat puluh menit. Tapi ini bukan server utama. Ini cermin.
+bagas [?bagas_kembali]: (di sampingmu di ruang kendali, dengan rompi saksi pelaku dan wajah pucat) Saya tahu sistem ini, Pak. Saya pernah bekerja di lantai ini. Server utamanya bukan di sini. Ada pusat data di Cikarang.
+siber @layar [!bagas_pulih !bagas_kembali]: (berteriak di antara deru kipas pendingin) Perintah hapus otomatis! Empat puluh menit! Dan ini hanya cermin. Server utamanya di tempat lain!
+yudha @layar: (berdiri di pintu, dengan kopi, menghadap kamera Maya) Data adalah minyak baru, Pak Wakil. Dan minyak, Anda tahu, mudah terbakar.
+maya @layar: Bapak membawa kopi ke penggeledahan?
+yudha @layar: Empat puluh menit itu lama, Bu. Saya tidak suka menunggu dengan tangan kosong.
+? Satu tim, dua gedung, dan izin yang baru mencakup salah satunya. Apa perintahmu untuk empat puluh menit itu?
+* [10 i+2 l+2 ->5251 L>=55] Maya menyalin server di sini sekarang juga. Andi membawa tim kedua ke Cikarang dan baru masuk begitu izin tambahannya terbit.
+> Hakim jaga menandatangani izin tambahan lewat surat elektronik dalam sembilan menit. Andi sudah di jalan tol ketika tanda tangannya masuk.
 ! Penggeledahan di tempat lain memerlukan izin pengadilan. Dalam keadaan mendesak, hukum acara memberi jalur untuk memperoleh izin dengan cepat.
-< you: Setengah di sini, setengah ikut saya. Maya, telepon hakim jaga. Bilang saya minta maaf membangunkannya, dan bilang saya tidak menyesal.
+< you: Setengah tetap dengan Maya, setengah ikut Andi. Hakim jaga saya yang telepon. Saya akan minta maaf sudah membangunkannya, dan bilang saya tidak menyesal. Andi, jangan sentuh apa pun sebelum suratnya ada di ponselmu.
 * [5 +b_proyek_cermin] Kerahkan semua orang untuk menyelamatkan data di gedung ini. Membagi tim berarti gagal di dua tempat sekaligus.
-> Tim berhasil menyalin sepertiga data sebelum hitung mundur selesai. Pusat data Cikarang tidak pernah kamu datangi tepat waktu.
+> Tim berhasil menyalin sepertiga data sebelum hitung mundur selesai. Pusat data Cikarang tidak pernah terkejar.
 ! Bukti elektronik perlu diamankan secepat mungkin, termasuk di lokasi lain yang terhubung.
 < you: Semua di sini! Selamatkan yang bisa diselamatkan!
-< yudha: (mengaduk kopinya) Pilihan yang wajar. Hampir semua orang memilih itu.
+< yudha @layar: (mengaduk kopinya) Pilihan yang wajar. Hampir semua orang memilih itu.
 * [2 i-2 t+5 l-3] Cabut kabel listrik semua server sekarang juga. Penghapusan tidak bisa berjalan di mesin yang mati.
 > Server mati. Hitung mundur berhenti. Tetapi data yang terenkripsi di memori ikut hilang, dan kunci dekripsinya tidak pernah ditemukan.
 ! Mematikan sistem secara paksa dapat merusak bukti elektronik. Penanganan bukti digital memerlukan ahli dan prosedur forensik.
@@ -366,17 +369,17 @@ yudha: Empat puluh menit itu lama, Pak. Saya tidak suka menunggu dengan tangan k
 === 5251 | Kamar Dingin
 @branch 5202
 @next 5203
-@place Pusat Data · Cikarang
+@place Siaran Langsung · Pusat Data · Cikarang
 @time Tahun 14 · Bulan ke-4 · 06.40
 @bg server
 @focus Penggeledahan pusat data, penyitaan elektronik, dan pengamanan pihak ketiga.
-@note Pusat data di Cikarang menyewakan ruang kepada ratusan perusahaan. Rak milik Kilat Data ada di Ruang Dingin 7, dan seseorang sudah lebih dulu di sana.
-narrator: Ruang Dingin 7 berdengung seperti sarang lebah. Seorang teknisi berseragam vendor sedang memasukkan diska lepas ke rak Kilat Data. Ia menoleh, lalu mencoba lari.
-bagas [?bagas_pulih|bagas_kembali]: (menarik kabel jaringan dari panel atas dengan satu gerakan) Hapus jarak jauh terputus. Sekarang mereka harus datang sendiri ke sini untuk menghapusnya. Dan mereka sudah datang.
+@note Andi masuk dengan izin yang umurnya baru dua belas menit. Pusat data di Cikarang menyewakan ruang kepada ratusan perusahaan. Rak milik Kilat Data ada di Ruang Dingin 7, dan seseorang sudah lebih dulu di sana.
+narrator: Kamera Andi masuk ke Ruang Dingin 7, yang berdengung seperti sarang lebah. Seorang teknisi berseragam vendor sedang memasukkan diska lepas ke rak Kilat Data. Ia menoleh, lalu mencoba lari. Gambar berguncang, lalu tenang lagi.
+bagas @telepon [?bagas_pulih|bagas_kembali]: Panel atas, Pak Andi. Kabel yang biru, cuma itu. (bunyi klik) Nah. Hapus jarak jauh terputus. Sekarang mereka harus datang sendiri ke situ untuk menghapusnya. Dan mereka sudah datang.
 narrator @-: Diska di tangan teknisi itu berisi perintah penghapusan dan, ironisnya, salinan cadangan terakhir. Ia dibayar lima puluh juta rupiah oleh "orang Kilat" untuk satu kunjungan.
-you: Lima puluh juta untuk satu kunjungan. Bapak tidak heran?
-teknisi: Saya heran, Pak. Tapi anak saya baru masuk kuliah. Saya memutuskan untuk heran nanti.
-? Bagaimana server dan diska itu diamankan?
+andi @layar: Lima puluh juta untuk satu kunjungan. Bapak tidak heran?
+teknisi @layar: Saya heran, Pak. Tapi anak saya baru masuk kuliah. Saya memutuskan untuk heran nanti.
+? Andi punya enam orang, empat puluh rak, dan pengelola gedung yang mulai bertanya. Bagaimana server dan diska itu diamankan?
 * [10 i+2 l+1 +b_server_cadangan +server_aman] Sita hanya diska dan rak Kilat Data dengan salinan ber-hash, dan jangan sentuh rak penyewa lain.
 > Pengelola pusat data menyaksikan penyitaan dan menandatangani berita acara. Salinan cadangan Proyek Cermin kini lengkap: delapan puluh juta profil, dan satu folder bernama "MERAH".
 ! Penyitaan elektronik harus dibatasi pada barang yang relevan, disaksikan pihak terkait, dan didokumentasikan agar keasliannya dapat dibuktikan.
@@ -388,10 +391,12 @@ teknisi: Saya heran, Pak. Tapi anak saya baru masuk kuliah. Saya memutuskan untu
 < narrator: Pengelola pusat data membuka mulut, melihat jumlah petugas, lalu menutupnya lagi.
 narrator: Kamera di langit-langit berkedip. Di layar kecil dekat pintu, suhu turun satu derajat. Rak yang kosong ternyata membuat ruangan lebih dingin.
 ? Teknisi itu mendekap lututnya di sudut ruangan. "Saya cuma disuruh datang duluan, Pak. Jam sembilan nanti ada tamu kedua. Orang asing. Dia yang bawa kuncinya." Apa yang kamu lakukan?
-* [10 i+1 l+1 t-1 ->5252] Kembalikan ruangan seperti semula, minta penetapan pengadilan, dan tunggu tamu itu bersama penyidik.
+* [10 i+1 l+1 t-1 ->5252] Kembalikan ruangan seperti semula, minta penetapan pengadilan, dan biarkan Andi menunggu tamu itu di dalam.
 > Pukul sembilan kurang lima, pintu Ruang Dingin 7 berdesis terbuka.
 ! Penyitaan atas benda yang belum ada di tangan penyidik tetap memerlukan dasar hukum. Menyiapkannya lebih dulu membuat tindakan di lapangan sah.
 < you: Pasang lagi panelnya. Nyalakan lampunya. Bapak duduk di sana saja, seperti tadi. Orang yang mengirim dua tamu pasti ingin tamu kedua tidak bertemu yang pertama.
+< andi @layar: Kalau tamunya tidak datang sendirian, Pak?
+< you: Di parkiran ada delapan orang Polda. Kalau kamu bilang "sarapan", mereka masuk.
 * [5] Cukup. Datanya sudah aman, dan menunggu orang asing yang tidak dikenal hanya menambah risiko. Tinggalkan Cikarang.
 > Pukul sembilan, kamera pusat data merekam lelaki jangkung berjas abu-abu berdiri di depan rak kosong Kilat Data selama sebelas detik. Lalu ia berbalik dan pergi.
 ! Petunjuk tentang pihak lain yang terlibat perlu ditindaklanjuti selama ada dasar hukumnya.
@@ -400,64 +405,66 @@ narrator: Kamera di langit-langit berkedip. Di layar kecil dekat pintu, suhu tur
 === 5252 | Tamu Pukul Sembilan
 @branch 5251
 @next 5203
-@place Pusat Data · Cikarang · Ruang Dingin 7
+@place Siaran Langsung · Pusat Data · Cikarang · Ruang Dingin 7
 @time Tahun 14 · Bulan ke-4 · 09.00
 @bg server
 @focus Warga negara asing yang diperiksa: hak pemberitahuan konsuler, penyitaan perangkat, dan larangan pemaksaan.
 @note Tamu kedua adalah konsultan keamanan Kanopi Advisory, warga negara Federasi Arvena. Ia membawa kunci perangkat keras yang dapat membuka bagian terenkripsi Proyek Cermin.
-narrator @rennard: Lelaki itu jangkung, berjas abu-abu, dan membawa kotak logam seukuran bungkus rokok. Ia berhenti di ambang pintu, melihat rak yang kosong, lalu melihatmu. Ia tidak lari. Orang seperti dia jarang berlari.
-rennard: Paspor Arvena, kontrak dengan Kilat Data. Saya bukan diplomat, kalau itu pertanyaan Anda berikutnya. Dan kotak ini milik klien saya.
-rennard: Anda tahu beda pencuri dan tukang kunci? Tukang kunci dipanggil.
+narrator @rennard @layar: Lelaki itu jangkung, berjas abu-abu, dan membawa kotak logam seukuran bungkus rokok. Ia berhenti di ambang pintu, melihat rak yang kosong, lalu Andi, lalu kamera kecil di dada Andi. Ia tidak lari. Orang seperti dia jarang berlari.
+rennard @layar: (kepada kamera) Anda pasti yang duduk di seberang. Paspor Arvena, kontrak dengan Kilat Data. Saya bukan diplomat, kalau itu pertanyaan Anda berikutnya. Dan kotak ini milik klien saya.
+rennard @layar: Anda tahu beda pencuri dan tukang kunci? Tukang kunci dipanggil.
 narrator @-: Di dalam kotak logam itu ada kunci perangkat keras dengan layar kecil. Di layarnya, satu kata: "MEJA".
-bagas [?bagas_pulih|bagas_kembali]: (menatap kunci itu seperti melihat hantu lama) Itu kunci bagian Proyek Cermin yang tidak boleh dibuka analis biasa, Pak. Saya cuma pernah dengar namanya.
-rennard: Saya ingin perwakilan negara saya diberi tahu. Itu hak saya, bukan?
+bagas @telepon [?bagas_pulih|bagas_kembali]: (suaranya mengecil, seperti melihat hantu lama) Itu kunci bagian Proyek Cermin yang tidak boleh dibuka analis biasa, Pak. Saya cuma pernah dengar namanya.
+rennard @layar: Saya ingin perwakilan negara saya diberi tahu. Itu hak saya, bukan?
 you: Siapa yang memanggil Anda?
-rennard: Orang yang lupa membawa kunci rumahnya sendiri. Itu sering terjadi pada orang yang rumahnya banyak.
-? Apa yang kamu lakukan terhadap Rennard dan kuncinya?
+rennard @layar: Orang yang lupa membawa kunci rumahnya sendiri. Itu sering terjadi pada orang yang rumahnya banyak.
+? Andi berdiri di antara Rennard dan pintu, menunggu perintahmu. Apa yang harus ia lakukan?
 * [10 i+2 l+2 +b_kunci_kanopi +rennard_diperiksa] Sita kuncinya dengan penetapan pengadilan, beri tahu konsulatnya, dan periksa ia bersama penerjemah serta penasihat hukum.
 > Tiga minggu kemudian, ahli forensik membuka "MEJA" secara sah. Isinya bukan data rakyat, melainkan daftar pesanan analisis dari tujuh klien bernomor, K1 sampai K7. Di ruang pemeriksaan, Rennard hanya berkata: "Saya tukang kunci. Saya tidak pernah duduk di meja."
 ! Warga negara asing yang ditahan berhak meminta agar perwakilan konsuler negaranya diberi tahu tanpa ditunda, menurut Konvensi Wina 1963 tentang Hubungan Konsuler yang telah diratifikasi Indonesia. Bukan diplomat berarti tidak kebal, tetapi hak-haknya tetap harus dipenuhi.
 < you: Itu hak Anda, dan saya sendiri yang akan menelepon konsulatnya. Pukul sembilan lewat empat menit, satu kunci perangkat keras, disita dari Tuan Tobias Rennard. Ada yang mau Anda koreksi?
-< rennard: (setelah jeda) Ejaannya. Dua huruf n.
+< rennard @layar: (setelah jeda) Ejaannya. Dua huruf n.
 * [5 +kunci_tanpa_pin] Sita kuncinya, catat identitas Rennard, lalu lepaskan dia. Belum ada bukti ia terlibat, dan ia warga negara asing.
 > Rennard mengangguk sopan dan pergi. Kunci itu tersimpan di ruang barang bukti, layarnya meminta PIN yang tidak pernah kamu dapatkan.
 ! Menyita barang bukti tanpa memeriksa pembawanya dapat membuat bukti itu sulit dibuka dan sulit dijelaskan asal-usulnya.
 < you: Kuncinya tinggal. Anda boleh pergi.
-* [1 i-4 t+10 l-4 ->5253] Tahan dia di ruang server, dan paksa ia membuka kunci sekarang, sebelum kedutaannya tahu ia ada di sini.
-> Kamu menutup pintu Ruang Dingin 7. Suhunya delapan belas derajat. Rennard melepas jasnya dan duduk di lantai. "Anda punya waktu, Pak Wakil Jaksa Agung. Saya juga."
-! Menahan orang tanpa prosedur dan memaksanya memberi keterangan atau membuka perangkat melanggar hak tersangka, dan dapat membuat bukti tidak sah.
+* [1 i-4 t+10 l-4 ->5253] Perintahkan Andi menahannya di ruang server sampai ia membuka kunci itu, sebelum kedutaannya tahu ia ada di sana.
+> Pintu Ruang Dingin 7 ditutup atas perintahmu. Suhunya delapan belas derajat. Rennard melepas jasnya, duduk di lantai, dan mendongak ke kamera. "Anda punya waktu, Pak Wakil Jaksa Agung. Saya juga."
+! Perintah menahan orang tanpa prosedur dan memaksanya memberi keterangan atau membuka perangkat melanggar hak tersangka, dan dapat membuat bukti tidak sah.
 < you: Konsulat bisa menunggu. Tutup pintunya.
-< narrator: Seorang penyidik melihat jam tangannya, lalu menuliskan angkanya di telapak tangan. Kamu mengenali gerakan itu. Kamu yang mengajarinya.
+< andi @layar: (lama) Pintunya ditutup, Pak. Alasannya saya tulis apa?
+< narrator: Kamu tidak menjawab. Di belakang Andi, seorang penyidik muda melihat jam tangannya, lalu menuliskan angkanya di telapak tangan. Kamu mengenali gerakan itu. Kamu yang mengajarinya.
 
 === 5253 | Dua Jam di Ruang Dingin
 @branch 5252
 @next 5203
-@place Pusat Data · Cikarang · Ruang Dingin 7
+@place Siaran Langsung · Pusat Data · Cikarang · Ruang Dingin 7
 @time Tahun 14 · Bulan ke-4 · 11.10
 @bg server
-@focus Bukti yang diperoleh dengan cara tidak sah, dan keberanian menghentikan kekeliruan sendiri.
-@note Sudah dua jam Rennard ditahan tanpa berita acara. Kabarnya sudah sampai ke luar ruangan.
-narrator @rennard: Dua jam. Rennard masih duduk di lantai. Penyidik di sampingmu tidak lagi menatap matamu.
+@focus Bukti yang diperoleh dengan cara tidak sah, dan tanggung jawab atas perintah yang keliru.
+@note Sudah dua jam Rennard ditahan tanpa berita acara, atas perintahmu, oleh orang-orang yang bukan kamu. Kabarnya sudah sampai ke luar ruangan.
+narrator @rennard @layar: Dua jam. Di layar, Rennard masih duduk di lantai. Andi tidak lagi menatap kamera.
 narrator: Ponselmu bergetar. Pesan dari Kementerian Luar Negeri: Kedutaan Besar Arvena menanyakan keberadaan warga negaranya yang "terakhir terlihat memasuki pusat data Cikarang bersama aparat Indonesia".
 kirana @pesan: Orang Arvena di Cikarang? Hati-hati. Mereka menunggu kamu membuat kesalahan yang bisa mereka foto.
-you: Kenapa ia begitu yakin saya akan membuat kesalahan?
-narrator: Tidak ada yang menjawab. Penyidik termudamu, yang setahun lalu lulus PPPJ, sedang menatap sepatunya sendiri.
-rennard: Saya bisa membuka kunci ini, Pak. Tapi Anda tahu dan saya tahu: apa pun isinya, hakim mana pun akan membuangnya, karena Anda mendapatkannya di ruangan dingin, tanpa pengacara, tanpa kertas.
+narrator @jaksabaru @layar: Penyidik termuda di ruangan itu, yang setahun lalu lulus PPPJ, memegang jas Rennard dengan dua tangan. Tidak ada yang menyuruhnya. Ia hanya tidak tahu harus menaruhnya di mana.
+andi @layar: (menjauh dari yang lain) Pak, anak ini bertanya apakah namanya perlu ditulis di berita acara. Saya bilang belum ada berita acaranya.
+andi @layar: Kalau nanti ada yang bertanya siapa yang memerintahkan, saya akan menjawab jujur, Pak. Saya minta izin untuk itu dari sekarang.
+rennard @layar: Saya bisa membuka kunci ini, Pak. Tapi Anda tahu dan saya tahu: apa pun isinya, hakim mana pun akan membuangnya, karena Anda mendapatkannya di ruangan dingin, tanpa pengacara, tanpa kertas.
 ? Setiap menit yang lewat membuat isi kunci itu makin tidak berharga. Apa yang kamu lakukan dengan menit berikutnya?
-* [6 i+2 l+1 +b_kunci_kanopi +rennard_diperiksa +kekeliruan_dicatat] Hentikan. Catat apa adanya, beri tahu konsulat, dan laporkan kekeliruanmu sendiri ke pengawasan.
-> Pengawasan menegurmu secara tertulis. Kedutaan Arvena mengirim nota protes. Tetapi tiga minggu kemudian ahli membuka "MEJA" dengan izin pengadilan, terpisah dari dua jam itu, dan hakim menerima buktinya: daftar pesanan tujuh klien bernomor, K1 sampai K7.
+* [6 i+2 l+1 +b_kunci_kanopi +rennard_diperiksa +kekeliruan_dicatat] Hentikan. Catat apa adanya, beri tahu konsulat, dan laporkan perintahmu sendiri ke pengawasan.
+> Pengawasan menegurmu secara tertulis. Andi dan penyidik muda itu tidak ikut ditegur, karena kamu sudah lebih dulu menulis atas perintah siapa. Kedutaan Arvena mengirim nota protes. Tetapi tiga minggu kemudian ahli membuka "MEJA" dengan izin pengadilan, terpisah dari dua jam itu, dan hakim menerima buktinya: daftar pesanan tujuh klien bernomor, K1 sampai K7.
 ! Kekeliruan dalam penegakan hukum harus dihentikan dan diakui. Bukti yang kemudian diperoleh secara sah dan terpisah dari pelanggaran dapat dipertimbangkan, tetapi pelanggarannya tetap harus dipertanggungjawabkan.
-< you: Buka pintunya. Ambilkan jasnya. Dan tolong tulis pukul sebelas lewat dua belas: Wakil Jaksa Agung menahan seseorang tanpa dasar selama dua jam. Pakai nama lengkap saya.
-* [3 i-2 l-3 +rennard_insiden] Lepaskan dia diam-diam, dan anggap dua jam itu tidak pernah terjadi. Kuncinya tetap di tanganmu, dan tidak ada yang terluka.
-> Rennard memakai jasnya kembali, mengambil kotak logam dari tanganmu dengan sopan, lalu pergi. Malam itu Kedutaan Arvena mencatat sebuah "insiden" yang bisa mereka buka kapan saja mereka butuhkan.
+< you: Buka pintunya. Ambilkan jasnya. Dan tolong tulis pukul sebelas lewat dua belas: Wakil Jaksa Agung memerintahkan seseorang ditahan tanpa dasar selama dua jam. Pakai nama lengkap saya. Nama kalian jangan ada di kalimat yang sama.
+* [3 i-2 l-3 +rennard_insiden] Suruh mereka melepaskannya diam-diam, dan anggap dua jam itu tidak pernah terjadi. Kuncinya sudah di tanganmu, dan tidak ada yang terluka.
+> Rennard memakai jasnya kembali, mengambil kotak logam dari tangan Andi dengan sopan, lalu pergi. Andi menulis sesuatu di buku kecilnya. Kamu tidak bertanya apa. Malam itu Kedutaan Arvena mencatat sebuah "insiden" yang bisa mereka buka kapan saja mereka butuhkan.
 ! Menutupi pelanggaran prosedur menciptakan rahasia yang dapat dipakai pihak lain untuk menekanmu.
 < you: Kita tidak pernah bertemu, Tuan Rennard.
-< rennard: Tentu. Kamera di langit-langit itu juga tidak pernah ada.
+< rennard @layar: Tentu. Kamera di langit-langit itu juga tidak pernah ada.
 * [0 i-12 END:kunci_paksa] Teruskan. Satu jam lagi, dan kunci itu akan terbuka.
 > Pukul satu siang, Rennard mengetik PIN. "MEJA" terbuka. Pukul tiga, foto Rennard duduk di lantai ruang server tersebar di media Arvena. Pukul lima, pengacara Kilat Data mengajukan praperadilan.
 ! Keterangan dan akses yang diperoleh dengan paksaan melanggar hak asasi dan hukum acara, dan dapat menggugurkan perkara yang semestinya kuat.
 < you: Satu jam lagi.
-< rennard: Terima kasih, Pak. Sungguh.
+< rennard @layar: Terima kasih, Pak. Sungguh.
 
 === 5203 | Arsip Merah
 @place Gedung Bundar · Ruang Tanpa Jendela

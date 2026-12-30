@@ -673,6 +673,9 @@ narrator [?final_tiba ?bagas_lpka !bagas_kembali]: Setiap kali ada berkas tanpa 
 @place Desa Sukamaju
 @time Hari Jumat
 narrator [?final_tiba ?harun_dilepas]: Pak Harun dimakamkan di sebelah balai desa yang dulu disegel. Warga iuran untuk nisannya dan bertengkar tiga malam soal tulisannya. Yang menang usul anak SD: "Stempelnya hilang, orangnya jujur."
+@place Kejari Tanjung Sela · Ruang Subbagian Pembinaan
+@time Sebelum jam pulang
+narrator [?final_tiba ?rosmini_saksi]: Buku pinjam kunci di Kejari Tanjung Sela sudah sampai jilid kesembilan. Kolom terakhirnya, "Dilaporkan kepada", tidak ada di formulir mana pun. Pegawai baru tidak tahu siapa yang dulu menambahkannya. Mereka hanya tahu kolom itu tidak boleh kosong.
 @place Pesisir Pasir Putih
 @time Musim timur
 narrator [?final_tiba ?pasir_putih_pulih]: Cucu Pak Lamri menurunkan perahu ke Sungai Sela. Airnya cokelat, cokelat biasa, dan ada ikan yang melompat tanpa alasan.
