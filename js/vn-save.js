@@ -155,18 +155,37 @@
     var ch = t && byId[t[0]];
     if (!ch) return null;
     var choices = choicesOf(ch);
-    var ci = findIndex(choices, t[CHOICE_ID], 'qid', t[1]);
+    var ci;
+    if (t[CHOICE_ID]) {
+      ci = findIndex(choices, t[CHOICE_ID], 'qid', -1);
+      if (ci < 0) return null;
+    } else ci = t[1];
     var choice = choices[ci];
     if (!choice) return null;
     var options = choice.options || [];
-    var oi = findIndex(options, t[OPTION_ID], 'oid', t[2]);
+    var oi;
+    if (t[OPTION_ID]) {
+      oi = findIndex(options, t[OPTION_ID], 'oid', -1);
+      if (oi < 0) return null;
+    } else oi = t[2];
     var opt = options[oi];
     if (!opt) return null;
     return { ch: ch, choice: choice, opt: opt, decision: ci, option: oi };
   }
 
+  // Jejak baru punya qid/oid; jejak lama hanya indeks, jadi tidak boleh dipakai
+  // untuk mempertahankan kursor saat sidik bab berubah.
+  function hasStableTrailIds(s) {
+    var trail = Array.isArray(s.trail) ? s.trail : [];
+    for (var i = 0; i < trail.length; i += 1) {
+      if (!Array.isArray(trail[i]) || !trail[i][CHOICE_ID] || !trail[i][OPTION_ID]) return false;
+    }
+    return true;
+  }
+
   function migrate(s, byId) {
     if (!Array.isArray(s.trail)) s.trail = [];
+    s.stableTrailIds = hasStableTrailIds(s);
     // Build cabang yang sudah memakai susunan baru juga belum punya layout, jadi
     // geseran hanya berlaku untuk build lama yang dikenal.
     var legacy = s.layout == null && (!s.build || s.build === LEGACY_BUILD);
@@ -180,8 +199,10 @@
       if (!r) return;
       t[1] = r.decision;
       t[2] = r.option;
-      if (r.choice.qid) t[CHOICE_ID] = r.choice.qid;
-      if (r.opt.oid) t[OPTION_ID] = r.opt.oid;
+      // ID asli dipertahankan saat tidak ditemukan, supaya perubahan susunan
+      // tidak tersamar sebagai kecocokan setelah cadangan indeks dipakai.
+      if (!t[CHOICE_ID] && r.choice.qid) t[CHOICE_ID] = r.choice.qid;
+      if (!t[OPTION_ID] && r.opt.oid) t[OPTION_ID] = r.opt.oid;
     });
     // Kursor aktif juga bergeser bila pemain sudah melewati keputusan baru itu.
     if (legacy && INSERTED[s.chapter] && activeAnswered && s.phase !== 'chapter') {
@@ -260,6 +281,29 @@
     return true;
   }
 
+  // Setiap jawaban lama harus masih menunjuk pertanyaan dan opsi yang sama.
+  // Jejak tanpa ID (simpanan lama) hanya boleh diuji lewat indeksnya.
+  function trailResolves(s, ch) {
+    var rows = chapterTrail(s, ch);
+    var choices = choicesOf(ch);
+    for (var i = 0; i < rows.length; i += 1) {
+      var t = rows[i];
+      if (!Array.isArray(t)) return false;
+      var ci = t[CHOICE_ID] ? findIndex(choices, t[CHOICE_ID], 'qid', -1) : t[1];
+      var choice = choices[ci];
+      if (!choice) return false;
+      var options = choice.options || [];
+      var oi = t[OPTION_ID] ? findIndex(options, t[OPTION_ID], 'oid', -1) : t[2];
+      if (!options[oi]) return false;
+    }
+    return true;
+  }
+
+  // Kursor dan seluruh jawaban bab ini masih cocok dengan susunan sekarang.
+  function layoutCompatible(s, ch) {
+    return cursorCompatible(s, ch) && trailConsistent(s, ch) && trailResolves(s, ch);
+  }
+
   function truncate(list, n) {
     if (Array.isArray(list) && typeof n === 'number' && n >= 0 && n <= list.length) list.length = n;
   }
@@ -311,6 +355,7 @@
     var ch = byId[s.chapter];
     if (!ch) return false;
     if (originBuild == null) originBuild = s.build;
+    if (typeof s.stableTrailIds !== 'boolean') s.stableTrailIds = hasStableTrailIds(s);
     function stamp() { if (currentBuild) s.build = currentBuild; }
     s.chapterFp = s.chapterFp || '';
     if (s.phase === 'epilogue' || s.phase === 'ending') {
@@ -319,10 +364,17 @@
       return false;
     }
     var sameChapter;
-    if (s.chapterFp && ch.fp) sameChapter = s.chapterFp === ch.fp;
-    else if (s.chapterFp) sameChapter = false;
-    else sameChapter = !chapterChanged(originBuild, ch) && cursorCompatible(s, ch);
-    if (sameChapter && trailConsistent(s, ch)) {
+    if (s.chapterFp && ch.fp) {
+      if (s.chapterFp === ch.fp) sameChapter = layoutCompatible(s, ch);
+      // Dialog yang berubah menggeser sidik seluruh bab. Pertahankan kursor
+      // bila pertanyaan, opsi, dan segmennya masih menunjuk isi yang sama.
+      else sameChapter = s.stableTrailIds === true && layoutCompatible(s, ch);
+    } else if (s.chapterFp) {
+      sameChapter = false;
+    } else {
+      sameChapter = !chapterChanged(originBuild, ch) && layoutCompatible(s, ch);
+    }
+    if (sameChapter) {
       s.chapterFp = ch.fp || '';
       stamp();
       return false;

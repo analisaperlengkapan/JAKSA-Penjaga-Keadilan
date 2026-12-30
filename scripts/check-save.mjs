@@ -154,6 +154,48 @@ assert.equal(compatibleResume.trail.length, 1);
 assert.equal(compatibleResume.visitStart, 0);
 assert.equal(compatibleResume.chapterFp, byId[6403].fp, 'sidik bab tidak dicatat');
 
+// Dialog yang berubah menggeser sidik bab, tetapi pertanyaan dan opsi lama
+// masih sama. Kursor harus dipertahankan supaya jawaban tidak dihitung dua kali.
+const folderChoice = byId[6403].choices[0];
+const compatibleFpMismatch = resumeFixture({
+  chapterFp: 'sidik-lama',
+  outcome: 2,
+  score: 2,
+  maxScore: 2,
+  integrity: 57,
+  flags: ['barter_ditolak'],
+  trail: [[6403, 0, 2, 0, 0, 60, 50, 10, 0, 1, 0, 2, 4, folderChoice.qid, folderChoice.options[2].oid]]
+});
+S.migrate(compatibleFpMismatch, byId);
+assert.equal(S.prepareResume(compatibleFpMismatch, byId), false, 'sidik berubah tetapi susunan cocok malah mengulang bab');
+assert.equal(compatibleFpMismatch.phase, 'outcome');
+assert.equal(compatibleFpMismatch.outcome, 2);
+assert.equal(compatibleFpMismatch.score, 2, 'poin lama hilang saat kursor dipertahankan');
+assert.deepEqual(compatibleFpMismatch.flags, ['barter_ditolak']);
+assert.equal(compatibleFpMismatch.trail.length, 1, 'jejak lama hilang saat kursor dipertahankan');
+assert.equal(compatibleFpMismatch.chapterFp, byId[6403].fp, 'sidik bab tidak diperbarui');
+
+// Kalau pertanyaan/opsinya sudah tidak ada, bab harus dimulai ulang dari
+// snapshot sebelum keputusan pertama dan jejak lama dibuang.
+const incompatibleFpMismatch = resumeFixture({
+  chapterFp: 'sidik-lama',
+  outcome: 2,
+  score: 2,
+  maxScore: 2,
+  integrity: 57,
+  flags: ['kael_tahanan_rumah'],
+  trail: [[6403, 0, 2, 0, 0, 60, 50, 10, 0, 1, 0, 2, 4, 'qid-lama', 'oid-lama']]
+});
+S.migrate(incompatibleFpMismatch, byId);
+assert.equal(S.prepareResume(incompatibleFpMismatch, byId), true, 'opsi yang hilang tidak memulai ulang bab');
+assert.equal(incompatibleFpMismatch.phase, 'chapter');
+assert.equal(incompatibleFpMismatch.score, 0, 'poin keputusan lama tidak dibuang');
+assert.equal(incompatibleFpMismatch.maxScore, 0);
+assert.equal(incompatibleFpMismatch.integrity, 60);
+assert.deepEqual(incompatibleFpMismatch.flags, [], 'flag keputusan lama tidak dibuang');
+assert.equal(incompatibleFpMismatch.trail.length, 0, 'jejak keputusan lama tidak dibuang');
+assert.equal(incompatibleFpMismatch.chapterFp, byId[6403].fp);
+
 // Build e839 menambahkan penanda kael_tahanan_rumah pada opsi yang sudah ada.
 // Bab 6403 harus dipulihkan supaya penanda itu ikut diterapkan saat dijawab ulang.
 const e839Reject = resumeFixture({ build: 'e839333e4241' });
