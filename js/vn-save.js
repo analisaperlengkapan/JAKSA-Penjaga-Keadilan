@@ -16,6 +16,18 @@
   // Build 12.9.1 dan 12.9.0: enam bab di bawah belum punya keputusan pembukanya.
   var LEGACY_BUILD = '7c9ad488d06a';
   var INSERTED = { 5302: 1, 5402: 1, 6205: 1, 6403: 1, 7201: 1, 7203: 1 };
+  // Pertanyaan dan opsi yang kalimatnya ditulis ulang tanpa mengubah maksud, poin, dan
+  // penandanya. ID ikut isi, jadi jejak lama diarahkan ke ID yang sekarang.
+  // - 1100: pagi pelantikan menjadi pagi keberangkatan ke Badiklat (pelantikan pindah ke 1003).
+  // - 4401: penonaktifan menjadi pembebastugasan sementara (PP 46/2026).
+  var RENAMED = {
+    fbbf69e5a7: '301fb3e9a7',
+    daea5cf102: 'a82cf19514', d405f50f24: '6c2777c07b', '3f5510d5c3': 'ee72866cba', '243a8048ca': 'd0b56b1b81',
+    '97f14bc7cc': '7ae05eba08'
+  };
+  // Sidik aturan 4401 ikut bergeser karena ID opsinya; akibat setiap pilihannya sama. Bab 1100
+  // sengaja tidak ada di sini: adegannya berubah, jadi pemain di dalamnya mengulang bab itu.
+  var SAME_LOGIC = { fea2816b93: 'c2f5782b36' };
   // Sidik isi tiap bab pada build sebelum sidik disimpan di berkas simpanan.
   // Simpanan baru membawa chapterFp; peta ini hanya untuk simpanan lama.
   var LEGACY_SIG = {
@@ -248,6 +260,11 @@
 
   function migrate(s, byId) {
     if (!Array.isArray(s.trail)) s.trail = [];
+    s.trail.forEach(function (t) {
+      if (!Array.isArray(t)) return;
+      if (RENAMED[t[CHOICE_ID]]) t[CHOICE_ID] = RENAMED[t[CHOICE_ID]];
+      if (RENAMED[t[OPTION_ID]]) t[OPTION_ID] = RENAMED[t[OPTION_ID]];
+    });
     s.stableTrailIds = hasStableTrailIds(s);
     // Build cabang yang sudah memakai susunan baru juga belum punya layout, jadi
     // geseran hanya berlaku untuk build lama yang dikenal.
@@ -535,7 +552,7 @@
       // Dialog yang berubah menggeser sidik seluruh bab. Pertahankan kursor
       // hanya bila aturan/efek dan isi pertanyaan/opsi terbukti masih sama.
       else sameChapter = s.stableTrailIds === true && !!s.chapterLogic &&
-        s.chapterLogic === ch.logic && layoutCompatible(s, ch);
+        (SAME_LOGIC[s.chapterLogic] || s.chapterLogic) === ch.logic && layoutCompatible(s, ch);
     } else if (s.chapterFp) {
       sameChapter = false;
     } else {
@@ -566,6 +583,8 @@
     layout: LAYOUT,
     legacyBuild: LEGACY_BUILD,
     inserted: INSERTED,
+    renamed: RENAMED,
+    sameLogic: SAME_LOGIC,
     resolve: resolve,
     chapterChanged: chapterChanged,
     epilogueSignature: epilogueSignature,

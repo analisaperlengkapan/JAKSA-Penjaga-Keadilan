@@ -5,7 +5,7 @@
    Daftar di antara tanda BERKAS ditulis oleh scripts/build-pwa.mjs; jangan disunting langsung. */
 'use strict';
 /* BERKAS:mulai */
-const VERSI = 'ef79bef8';
+const VERSI = '92a945f0';
 const INTI = [
  "classic.html",
  "download.html",
@@ -15,15 +15,15 @@ const INTI = [
  "index.html",
  "js/audio.js?v=1f14feb6",
  "js/color_arcs.js?v=37d7ed66",
- "js/data.js?v=5d65df95",
+ "js/data.js?v=752ca0ac",
  "js/game.js?v=7104726f",
  "js/profile.js?v=7c8a32e1",
  "js/pwa.js?v=d7f9712e",
- "js/vn-data.js?v=dc3fde69",
- "js/vn-media.js?v=692a6e6b",
+ "js/vn-data.js?v=e9ad8653",
+ "js/vn-media.js?v=1c1b769b",
  "js/vn-rules.js?v=1564ed0b",
- "js/vn-save.js?v=be6e6104",
- "js/vn.js?v=0d2a1509",
+ "js/vn-save.js?v=4cb1cde3",
+ "js/vn.js?v=2a299445",
  "klasik.css?v=040cfb5e",
  "profile.css?v=34fb9f20",
  "pwa.css?v=8820377d",
@@ -253,6 +253,7 @@ const GAMBAR = {
  "img/tokoh/dimas-4.webp": "a69579c1",
  "img/tokoh/dimas-5.webp": "7c198d24",
  "img/tokoh/dimas-calon.webp": "11580ed4",
+ "img/tokoh/dimas-capeg.webp": "23013600",
  "img/tokoh/dimas-gb.webp": "6dfff5df",
  "img/tokoh/dimas.webp": "7a534e09",
  "img/tokoh/dodi.webp": "4bd9fc7e",
@@ -436,6 +437,7 @@ const GAMBAR = {
  "img/tokoh/kecil/wardah.webp": "ac9687a1",
  "img/tokoh/kecil/wexley.webp": "9921e38c",
  "img/tokoh/kecil/wibisono.webp": "ed2044f4",
+ "img/tokoh/kecil/widyaiswara.webp": "f834f833",
  "img/tokoh/kecil/wulan.webp": "43770d38",
  "img/tokoh/kecil/yoga.webp": "4e120280",
  "img/tokoh/kecil/yudha.webp": "61382f84",
@@ -519,6 +521,7 @@ const GAMBAR = {
  "img/tokoh/wexley.webp": "9ba356bd",
  "img/tokoh/wibisono-rawat.webp": "1eea60cf",
  "img/tokoh/wibisono.webp": "9a28682f",
+ "img/tokoh/widyaiswara.webp": "9f84d710",
  "img/tokoh/wulan.webp": "2e11d08a",
  "img/tokoh/yoga-sipil.webp": "cb9d183f",
  "img/tokoh/yoga.webp": "c8eb1bea",
@@ -539,6 +542,7 @@ const GAMBAR = {
  "img/tokoh/you-3-waja.webp": "eb233c6a",
  "img/tokoh/you-ajun.webp": "c1b79494",
  "img/tokoh/you-calon.webp": "d2eed28f",
+ "img/tokoh/you-capeg.webp": "e4fc1b67",
  "img/tokoh/you-kajari.webp": "7ef55056",
  "img/tokoh/you-kasi.webp": "9adb679e",
  "img/tokoh/you-kasi2.webp": "7d3c4eae",

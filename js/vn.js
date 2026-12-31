@@ -258,19 +258,22 @@
     return j;
   }
   var PANGKAT = [
-    ['Pejabat Negara', { stars: 4 }],
-    ['Jaksa Utama Pratama', { flowers: 3 }],
-    ['Jaksa Utama Madya', { stars: 2 }],
-    ['Jaksa Utama Muda', { stars: 1 }],
-    ['Jaksa Utama', { stars: 3 }],
-    ['Jaksa Madya', { flowers: 2 }],
-    ['Jaksa Muda', { flowers: 1 }],
-    ['Jaksa Pratama', { bars: 3 }],
-    ['Ajun Jaksa Madya', { bars: 1 }],
-    ['Ajun Jaksa', { bars: 2 }],
-    ['CPNS', { cadet: true }]
+    ['Adhyaksa Utama', { stars: 4 }],
+    ['Nindya Pati Jaksa', { stars: 3 }],
+    ['Madya Pati Jaksa', { stars: 2 }],
+    ['Muda Pati Jaksa', { stars: 1 }],
+    ['Nindya Wira Jaksa', { flowers: 3 }],
+    ['Adi Wira Jaksa', { flowers: 2 }],
+    ['Sena Wira Jaksa', { flowers: 1 }],
+    ['Madya Wira Jaksa', { bars: 3 }],
+    ['Muda Wira Jaksa', { bars: 2 }],
+    ['Yuana Wira Jaksa', { bars: 1 }],
+    ['Penata Muda', { bars: 1, office: true }],
+    ['Siswa PPPJ', { cadet: true }]
   ];
+  // Nama pangkat menurut Pasal 17 dan 18 PP 46/2026.
   // Tanda pangkat PDH menurut Lampiran II Peraturan Kejaksaan Nomor 4 Tahun 2021 (hlm. 77-96).
+  // Calon jaksa belum memakai tulisan JAKSA: tandanya tanda Tata Usaha, KEJAKSAAN RI. Tanda siswa hanya selama diklat.
   // Lis merah = tanda pangkat komando: Jaksa Agung, Wakil Jaksa Agung, Kajati, Wakajati, dan Kajari.
   // Pelaksana Tugas tetap memakai tanda pangkat dari jabatan definitifnya.
   var KOMANDO = /^(Kepala Kejaksaan|Wakil Kepala Kejaksaan|Pelaksana Tugas Kepala Kejaksaan Tinggi|Wakil Jaksa Agung|Pelaksana Tugas Jaksa Agung(?! Muda)|Jaksa Agung(?! Muda))/;
@@ -285,7 +288,7 @@
     var b = info.spec;
     if (b.cadet) return 'tanda siswa PPPJ, dasar hitam berlis kuning';
     var t = b.bars ? b.bars + ' balok kuning' : b.flowers ? b.flowers + ' melati kuning' : b.stars + ' bintang emas bersudut tiga';
-    return t + (info.komando ? ', lis merah tanda pangkat komando' : ', lis coklat tua');
+    return t + (info.komando ? ', lis merah tanda pangkat komando' : ', lis coklat tua') + (b.office ? ', tulisan KEJAKSAAN RI' : '');
   }
   // Dasar tanda pangkat digambar oleh CSS (.pangkat), bukan SVG: mode gelap paksa membalik isian SVG yang gelap.
   function badgeSvg(rank) {
@@ -304,7 +307,7 @@
     if (s.stars) for (i = 0, n = s.stars; i < n; i += 1) body += star(20, (n === 4 ? 25.4 : 27.5) - (n - 1) * 5.2 + i * 10.4, 6.6);
     return '<span class="pangkat' + (info.komando ? ' is-komando' : '') + '"><svg viewBox="0 0 40 56" aria-hidden="true" focusable="false">' +
       (s.stars ? '' : logo(20, 10.2, 5.4)) + body +
-      '<text x="20" y="51" text-anchor="middle" font-family="Arial Narrow, Arial, sans-serif" font-weight="700" font-size="7.4" textLength="20" lengthAdjust="spacingAndGlyphs" fill="' + (s.stars ? '#f3dfa0' : '#e9bd22') + '">JAKSA</text></svg></span>';
+      '<text x="20" y="51" text-anchor="middle" font-family="Arial Narrow, Arial, sans-serif" font-weight="700" font-size="7.4" textLength="' + (s.office ? 28 : 20) + '" lengthAdjust="spacingAndGlyphs" fill="' + (s.stars ? '#f3dfa0' : '#e9bd22') + '">' + (s.office ? 'KEJAKSAAN RI' : 'JAKSA') + '</text></svg></span>';
   }
   // Logo Kejaksaan yang disederhanakan: timbangan dan pedang di dalam padi dan kapas.
   function logo(cx, cy, r) {
@@ -1093,6 +1096,7 @@
     else {
       var target = byId[exit.next];
       if (!target) label = 'Lanjut';
+      else if (target.prolog) label = 'Lanjutkan Prolog';
       else if (target.saga !== ch.saga || (ch.prolog && !target.prolog)) label = 'Masuk Saga ' + roman(target.saga);
       else if (target.branch) label = 'Masuk Cabang';
       else if (ch.branch) label = 'Kembali ke Alur Utama · Bab ' + pad(mainNumber(target.id), 3);

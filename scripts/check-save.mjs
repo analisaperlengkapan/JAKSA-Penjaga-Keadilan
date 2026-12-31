@@ -859,4 +859,39 @@ assert.equal(enters(passed, 1), false, 'Ulangi masih membuka Rumah Aman setelah 
 assert.equal(enters({ flags: ['awal', 'kirana_saksi'], trail: [[5352, 0, 0, 0, 0, 0, 0, 0, 1]] }, 0), false);
 assert.equal(enters({ flags: ['awal', 'kirana_saksi'], trail: [[5352, 0, 0, 0, 0, 0, 0, 0, 2]] }, 0), true, 'Rumah Aman tidak bisa diulang oleh pemain yang melindungi Kirana');
 
+// Kalimat yang ditulis ulang: setiap ID tujuan harus ada, dan ID asalnya tidak boleh hidup lagi.
+const liveIds = new Set(D.chapters.flatMap((c) => c.choices.flatMap((q) => [q.qid, ...q.options.map((o) => o.oid)])));
+for (const [from, to] of Object.entries(S.renamed)) {
+  assert.ok(liveIds.has(to), `ID pengganti ${from} -> ${to} tidak ada di naskah`);
+  assert.ok(!liveIds.has(from), `ID lama ${from} masih dipakai di naskah`);
+}
+assert.ok(Object.values(S.sameLogic).every((logic) => D.chapters.some((c) => c.logic === logic)), 'sidik aturan pengganti tidak ada di naskah');
+
+// Simpanan versi 31 Desember 2026 yang sudah melewati 1100: keempat jawaban pagi pelantikan harus
+// terbaca sebagai jawaban pagi keberangkatan, dengan penanda yang sama, dan bab aktifnya tidak diulang.
+[['daea5cf102', 'sumpah_w'], ['d405f50f24', 'sumpah_lapor'], ['3f5510d5c3', 'sumpah_akui'], ['243a8048ca', 'sumpah_diam']].forEach(([oid, flag], i) => {
+  const s = resumeFixture({
+    build: '1ac498cb0ab7', chapter: 1101, phase: 'chapter', outcome: null, flags: [flag], visited: [1100, 1101],
+    trail: [[1100, 1, i, 0, 0, 60, 50, 10, 0, 1, 0, 0, 0, 'fbbf69e5a7', oid]],
+    chapterFp: 'sidik-lama', chapterLogic: byId[1101].logic
+  });
+  S.migrate(s, byId);
+  const hit = S.resolve(s.trail[0], byId);
+  assert.ok(hit, `jawaban ${oid} hilang dari Riwayat`);
+  assert.ok(hit.opt.flags.includes(flag), `jawaban ${oid} terbaca sebagai pilihan lain`);
+  assert.equal(S.prepareResume(s, byId), false, 'bab sesudah prolog malah diulang');
+  assert.equal(s.chapter, 1101);
+});
+
+// Pemain yang berhenti di layar akibat 4401 tetap di sana.
+const suspended = resumeFixture({
+  build: '1ac498cb0ab7', chapter: 4401, flags: ['taat_pemeriksaan'], visited: [4401],
+  trail: [[4401, 0, 0, 0, 0, 60, 50, 10, 0, 1, 0, 0, 0, byId[4401].choices[0].qid, '97f14bc7cc']],
+  chapterFp: 'sidik-lama', chapterLogic: 'fea2816b93'
+});
+S.migrate(suspended, byId);
+assert.equal(S.prepareResume(suspended, byId), false, 'bab 4401 diulang padahal akibat pilihannya sama');
+assert.equal(suspended.phase, 'outcome');
+assert.equal(byId[4401].choices[0].options[suspended.outcome].oid, S.renamed['97f14bc7cc']);
+
 console.log('OK: migrasi simpanan 12.9.1, ID keputusan stabil, dan resume tidak menghitung ganda.');

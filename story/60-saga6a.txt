@@ -17,7 +17,7 @@ rendra | Rendra Wiguna | RW | Perwira Laut · Komandan Patroli Keamanan Laut | K
 @flags b_akta_berkah b_merpati_jejak wibisono_disidik bagas_pulih b_email_kael b_saham_snp b_bw_baskara b_tunas_jaringan kael_dpo baskara_dicatat b_server_kilat b_usb_endah usb_sah b_jalan_merdeka b_peta_tunas galang_bersaksi pemuda_bebas endah_dipercaya b_pola_baskara dimas_jc alya_aman b_meridian_trust b_pasir_kuarsa wiratama_disidik menteri_tersangka b_johan_pesan johan_kpk taat_pemeriksaan b_kirana_merpati pertemuan_dicatat b_merpati_sebelas b_jm_aliran jm_diblokir b_proyek_cermin citra_dilindungi b_server_cadangan b_arsip_merah data_disegel b_draf_medis sinta_dilindungi b_infus_diganti b_perintah_lukas b_kanopi_nota kirana_saksi opini_jujur presiden_tahu b_pilot_tiga b_brenner_paspor brenner_png mk_bukti_kuat hartono_adil bupati_tersangka snp_dituntut b_hgu_kemuning hgu_diperiksa darmi_dimaafkan pilkada_bersih aldo_saksi b_pkdd_kemuning pkdd_dilaporkan serah_terima_rapi rentut_objektif b_corvin_custody b_garda_corvin corvin_dicatat kalapas_disidik kripto_dibekukan dodi_selamat kobra_dilindungi b_utusan_kejaksaan utusan_dilaporkan b_kunci_kanopi rennard_diperiksa b_rekening_diam abk_diselamatkan b_kapal_sama b_sandi_aswas b_lelang_atur b_jaminan_tunas b_pelat_lintang yusran_diproses kapal_nelayan surat_kapal b_jam_galang
 
 // ---------------------------------------------------------------------
-@@ACT 25 | Arbitrase Senyap | Delapan koma empat miliar dolar untuk menghentikan sebuah penuntutan | Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung
+@@ACT 25 | Arbitrase Senyap | Delapan koma empat miliar dolar untuk menghentikan sebuah penuntutan | Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung
 @summary Halcyon Meridian Group, induk semua perusahaan bernama Meridian, menggugat Indonesia di arbitrase internasional. Salah satu arbiter menyimpan rahasia.
 @difficulty Global
 @jenjang ja
@@ -306,7 +306,7 @@ you: Saya punya satu yang mabuk laut, Kolonel, tetapi tulisannya tetap rapi.
 rendra: Berarti sudah berpengalaman.
 
 // ---------------------------------------------------------------------
-@@ACT 26 | Selat Damar | Laut yang tenang, dan kapal yang lambungnya terlalu bersih | Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung
+@@ACT 26 | Selat Damar | Laut yang tenang, dan kapal yang lambungnya terlalu bersih | Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung
 @summary Sebuah kapal riset berbendera Arvena menyadap kabel bawah laut di perairan Indonesia. Di anjungannya, buron yang kamu kejar sejak Tanjung Sela.
 @jenjang ja
 // ---------------------------------------------------------------------

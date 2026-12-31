@@ -29,7 +29,7 @@ suara | Suara Tak Dikenal | ? | Tidak memperkenalkan diri | Anonim | #6d6a63 | h
 @flags b_akta_berkah b_buku_kas_tono b_merpati_jejak b_hash_arisan wibisono_disidik merpati_2 seno_dipenjara kobra_tertangkap bagas_pulih aset_diblokir perkara_mirah_dihentikan darto_diproses danakilat_curiga
 
 // ---------------------------------------------------------------------
-@@ACT 6 | Solar untuk Siapa | Nelayan yang tidak bisa melaut, dan truk tangki yang selalu keluar penuh | Kepala Seksi Tindak Pidana Khusus · Jaksa Pratama · Kejari Tanjung Sela
+@@ACT 6 | Solar untuk Siapa | Nelayan yang tidak bisa melaut, dan truk tangki yang selalu keluar penuh | Kepala Seksi Tindak Pidana Khusus · Madya Wira Jaksa · Kejari Tanjung Sela
 @promote Mutasi dan promosi: SK menempatkanmu sebagai Kepala Seksi Tindak Pidana Khusus Kejaksaan Negeri Tanjung Sela, kota pelabuhan tiga ratus kilometer dari Waringin. Kamu datang tanpa kenalan, dan di kota yang semua orangnya berutang budi kepada seseorang, itu keuntungan.
 @jenjang kasi
 // ---------------------------------------------------------------------
@@ -301,7 +301,7 @@ ibu @telepon: Bagus. Terus yang berutang sama dia, siapa yang mengirimi?
 @@LINK meridian | danakilat | Induk usaha PT Kilat Data Nusantara | ?solar_snp|b_saham_snp
 
 // ---------------------------------------------------------------------
-@@ACT 7 | Sungai Merah | Air yang berubah warna, dan insinyur yang tidak sempat menjelaskan sebabnya | Kepala Seksi Tindak Pidana Khusus · Jaksa Pratama · Kejari Tanjung Sela
+@@ACT 7 | Sungai Merah | Air yang berubah warna, dan insinyur yang tidak sempat menjelaskan sebabnya | Kepala Seksi Tindak Pidana Khusus · Madya Wira Jaksa · Kejari Tanjung Sela
 @jenjang kasi
 // ---------------------------------------------------------------------
 

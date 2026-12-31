@@ -11,8 +11,8 @@ baskara | Baskara Wiratama | BW | Pemilik Wiratama Group | Konglomerat | #d8c38f
 @@END
 
 // ---------------------------------------------------------------------
-@@ACT 8 | Sertifikat Ganda | Satu kampung, dua pemilik, dan rumah yang belum pernah dijual | Kepala Seksi Tindak Pidana Khusus · Jaksa Muda · Kejari Tanjung Sela
-@promote Kenaikan pangkat: Jaksa Pratama menjadi Jaksa Muda. Jabatanmu masih Kasi Pidsus Tanjung Sela, tetapi para pengusaha pelabuhan mulai menyapamu dengan nada yang berbeda.
+@@ACT 8 | Sertifikat Ganda | Satu kampung, dua pemilik, dan rumah yang belum pernah dijual | Kepala Seksi Tindak Pidana Khusus · Sena Wira Jaksa · Kejari Tanjung Sela
+@promote Kenaikan pangkat: Madya Wira Jaksa menjadi Sena Wira Jaksa. Tiga balokmu diganti satu melati. Jabatanmu masih Kasi Pidsus Tanjung Sela, tetapi para pengusaha pelabuhan mulai menyapamu dengan nada yang berbeda.
 @jenjang kasi
 // ---------------------------------------------------------------------
 
@@ -40,7 +40,7 @@ lamri: Yang ini paling berharga.
 narrator: Ia menyodorkan foto pernikahannya, bukan sertifikatnya. Di belakang kedua mempelai berdiri tiang rumah yang sama dengan yang kini kamu sandari.
 andi: PT Pelabuhan Sela Jaya punya sertifikat HGB yang terbit dua tahun lalu. Bidangnya tumpang tindih dengan empat puluh rumah. Dasarnya akta jual beli dari "ahli waris" warga.
 iyah: Ahli waris siapa? Tidak ada satu pun dari kami yang pernah menjual.
-narrator: Kamu baru saja naik pangkat, dari Jaksa Pratama menjadi Jaksa Muda. SK-nya masih terlipat di laci. Rasanya tidak penting di depan kaleng biskuit itu.
+narrator: Kamu baru saja naik pangkat, dari Madya Wira Jaksa menjadi Sena Wira Jaksa. SK-nya masih terlipat di laci. Rasanya tidak penting di depan kaleng biskuit itu.
 andi: Kalau akta palsu saja, Pak, itu meja Bu Nur sama polisi. Meja kita baru kena kalau ada orang pertanahan yang dibayar.
 you: Sertifikat tidak terbit sendiri, Pak Andi. Ada yang mencetak, ada yang meneken, ada yang tidak bertanya.
 you: Yang menanam patok ini, Pak Lamri, sempat bicara dengan Bapak?
@@ -262,7 +262,7 @@ iyah: (membawa ikan asin untuk ibumu, dibungkus koran, diikat tali rafia) Bilang
 narrator @rusdi: Di kantor, lampu ruang Kajari menyala sampai larut. Rusdi sedang mengosongkan laci.
 
 // ---------------------------------------------------------------------
-@@ACT 9 | Bupati di Ujung Dermaga | Kursi pinjaman, dan rahasia yang selalu tiba lebih dulu di tempat tujuan | Pelaksana Tugas Kepala Kejaksaan Negeri · Jaksa Muda · Kejari Tanjung Sela
+@@ACT 9 | Bupati di Ujung Dermaga | Kursi pinjaman, dan rahasia yang selalu tiba lebih dulu di tempat tujuan | Pelaksana Tugas Kepala Kejaksaan Negeri · Sena Wira Jaksa · Kejari Tanjung Sela
 @promote Kajari Rusdi Halim dimutasi mendadak menjadi jaksa fungsional di Kejati. Sampai Kajari definitif dilantik, Kepala Kejaksaan Tinggi menunjukmu sebagai Pelaksana Tugas Kepala Kejaksaan Negeri Tanjung Sela: penuh untuk perkara, terbatas untuk organisasi, kepegawaian, dan anggaran.
 @jenjang plt_kajari
 // ---------------------------------------------------------------------
@@ -355,7 +355,7 @@ narrator: Andi mengatakannya kepada lantai. Reza menggeleng sedih, dan gelengann
 < you: Tulis empat nama, Pak Asisten. Nama saya taruh paling atas.
 * [0 i-5 l-5 +andi_dituduh] Ikuti saran Reza. Nonaktifkan Andi sekarang dan laporkan dia, sebelum satu penggeledahan lagi gagal karena bocor.
 > Andi meletakkan kartu identitasnya di mejamu, lurus dengan tepi meja, lalu keluar tanpa bertanya. Malam itu, tanpa Andi di kantor, kebocoran berikutnya terjadi lagi.
-! Menuduh tanpa bukti merusak orang yang mungkin tidak bersalah dan membiarkan pelaku sebenarnya bebas.
+! Menuduh tanpa bukti merusak orang yang mungkin tidak bersalah dan membiarkan pelaku sebenarnya bebas. Kepala kejaksaan negeri juga tidak bisa menonaktifkan jaksa sendiri: pembebastugasan sementara selama pemeriksaan adalah wewenang Jaksa Agung (PP 46/2026 Pasal 129).
 < you: Serahkan kunci lemarimu, Andi.
 < andi: Boleh saya bereskan meja dulu, Pak? Ada foto anak saya.
 
@@ -383,11 +383,11 @@ reza: Tidak, Pak. Itu dari map kepegawaian Bapak, kiriman Kejati. Ada catatan tu
 ? Apa yang kamu lakukan terhadap Reza?
 * [10 i+3 l+1 t-2 +b_reza_bocor +reza_diproses] Serahkan ke bidang pengawasan, teruskan dugaan pidananya ke penyidik, dan catat resmi keterangannya tentang "BW".
 > Reza menyerahkan kartu identitas dan ponselnya. Di ponsel itu ada kontak "BW", nomor yang sama dengan di ponsel Seno. Andi berdiri di ujung lorong sampai pintu tertutup, lalu membuang kopi yang tadi pagi dibuatkan Reza untuknya.
-! Aparat yang membocorkan perkara dan menerima pemberian dapat dijatuhi hukuman disiplin sekaligus diproses pidana. Kedua jalur dapat berjalan bersamaan.
+! Jaksa yang membocorkan perkara dan menerima pemberian dapat dijatuhi sanksi kode perilaku, yang terberat pemberhentian tidak dengan hormat (PP 46/2026 Pasal 47), sekaligus diproses pidana. Kedua jalur dapat berjalan bersamaan.
 < you: Saya tidak akan bilang saya tidak marah. Tapi yang mencatat keterangan Anda nanti orang lain, supaya marah saya tidak ikut tertulis.
 * [5 +b_reza_bocor +reza_dimutasi] Selesaikan diam-diam. Usulkan ia dipindahkan tanpa proses pidana, demi keluarganya dan demi nama baik kantor ini.
 > Reza dimutasi ke daerah terpencil tanpa catatan. Ponselnya, dan kontak "BW" di dalamnya, ikut pergi bersamanya.
-! Menyelesaikan pelanggaran pidana hanya secara administratif melindungi citra sesaat, tetapi menghilangkan bukti dan efek jera.
+! Mutasi tidak ada dalam daftar sanksi kode perilaku jaksa (PP 46/2026 Pasal 47). Memindahkan orang tanpa pemeriksaan melindungi citra sesaat, tetapi menghilangkan bukti dan efek jera.
 < you: Pulanglah ke ibu Anda, Pak Reza. Besok ada surat pindah.
 < reza: Terima kasih, Pak. Terima kasih. Bapak orang baik.
 @place Rumah Dinas · Ruang Depan
@@ -604,10 +604,10 @@ baskara @telepon: Karena semua orang lain menelepon saya.
 @place Kejari Tanjung Sela · Halaman Depan
 @time Tahun 6 · Bulan ke-3
 @bg office
-@echelon Kepala Kejaksaan Negeri · Jaksa Madya · Kejari Bukit Kemuning
+@echelon Kepala Kejaksaan Negeri · Adi Wira Jaksa · Kejari Bukit Kemuning
 @jenjang kajari
 @focus Mutasi dan promosi, serah terima perkara kepada pejabat baru, dan kerahasiaan berkas perkara.
-@note Bupati Hartawan Lubis divonis. SK datang: kamu menjadi Kepala Kejaksaan Negeri Bukit Kemuning dengan pangkat Jaksa Madya. Pelaksana tugas jarang didefinitifkan di kursi yang sama; Tanjung Sela menerima Kajari baru, dan semua perkara harus diserahterimakan dengan rapi sebelum kamu menyeberang ke kabupaten di punggung bukit.
+@note Bupati Hartawan Lubis divonis. SK datang: kamu menjadi Kepala Kejaksaan Negeri Bukit Kemuning dengan pangkat Adi Wira Jaksa. Pelaksana tugas jarang didefinitifkan di kursi yang sama; Tanjung Sela menerima Kajari baru, dan semua perkara harus diserahterimakan dengan rapi sebelum kamu menyeberang ke kabupaten di punggung bukit.
 narrator [?bupati_tersangka]: Bupati Hartawan Lubis divonis sembilan tahun. Dermaga Pelabuhan Sela Jaya dibekukan. Di televisi kantor, pada berita yang sama, Baskara Wiratama menggunting pita pabrik baterai di provinsi lain.
 @place Kampung Pasir Putih
 narrator [?pasir_putih_pulih]: Di Pasir Putih, anak-anak bermain bola di atas tanah yang dulu dipatok merah.
@@ -765,7 +765,7 @@ epi hadi: Selamat pagi, Pak Kajari. Saya datang untuk satu tanda tangan. Saya me
 epi aldo: (di antrean, ransel dipeluk) Waktu Bapak bilang soal orang yang umurnya tujuh puluh satu itu, tangan saya sudah di ritsleting. Bapak tahu? Sudah saya buka separuh.
 epi you: Kenapa tidak diteruskan?
 epi aldo: Bapak berteriak. (menyerahkan paspornya kepada petugas) Kalau orang berteriak, saya balik jadi analis.
-epi narrator: Di empat belas desa, pemungutan suara berlangsung pukul delapan pagi. Yang sudah terjadi pukul empat subuh tidak dicatat siapa pun. Surat nonaktifmu dikirim lewat pos biasa, dan karena jalannya macet musim panen, kamu menerimanya paling akhir di kantor itu.
+epi narrator: Di empat belas desa, pemungutan suara berlangsung pukul delapan pagi. Yang sudah terjadi pukul empat subuh tidak dicatat siapa pun. Surat pembebastugasanmu dikirim lewat pos biasa, dan karena jalannya macet musim panen, kamu menerimanya paling akhir di kantor itu.
 
 @@ENDING s2_akar_tunggang | Akar Tunggang | saga:s2 | I>=74 ?b_bw_baskara !baskara_deal #3:b_email_kael,b_reza_bocor,pasir_putih_pulih,kael_dpo,sarmin_mengaku,b_garda_sarmin
 Kamu menelusuri akar sampai ke tunggangnya: solar, sungai, tanah, dan bupati, semua bermuara pada satu inisial yang ternyata bukan notaris tua dari Waringin.

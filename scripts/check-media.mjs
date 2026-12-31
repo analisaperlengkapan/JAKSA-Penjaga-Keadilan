@@ -34,7 +34,7 @@ M.sagaCover.filter(Boolean).forEach((k) => use(M.sceneUrl(k), 'sampul saga'));
 // Potret mengikuti jabatan dan pakaian di setiap bab; kepala kecil dipakai daftar tokoh dan Pohon Perkara.
 for (const c of D.chapters) {
   for (const k of new Set(['you', ...beatsOf(c).flatMap((b) => [b.who, b.show]).filter((w) => D.cast[w])])) use(M.faceUrl(M.face(k, c)), `tokoh ${k} di bab ${c.id}`);
-  if (M.face('you', c) === 'you' && !/· Ajun Jaksa Madya ·/.test(c.echelon)) problems.push(`bab ${c.id}: jabatan "${c.echelon}" belum punya potret`);
+  if (M.face('you', c) === 'you' && !/· Yuana Wira Jaksa ·/.test(c.echelon)) problems.push(`bab ${c.id}: jabatan "${c.echelon}" belum punya potret`);
 }
 for (const [where, b] of [...D.endings.flatMap((e) => e.epilogue.map((x) => [`akhir ${e.id}`, x])), ...D.callbacks.map((x) => ['epilog bersama', x])]) {
   if (b.wear) use(M.faceUrl(b.wear), where);
@@ -51,7 +51,7 @@ for (const e of D.endings) {
 // Tanda pangkat dan tanda jabatan pada potret harus cocok dengan jabatan yang tertulis di bab yang sama.
 const POST = {
   endah: /^Kepala Kejaksaan Negeri/, 'endah-wakajati': /^Wakil Kepala Kejaksaan Tinggi/, 'endah-2': /^(Mantan )?Kepala Kejaksaan Tinggi/,
-  'dimas-calon': /^Calon Jaksa/, dimas: /^Jaksa Fungsional/, 'dimas-2': /^Jaksa Fungsional/, 'dimas-3': /^Jaksa Fungsional/,
+  'dimas-capeg': /^Calon Jaksa/, 'dimas-calon': /^Calon Jaksa/, dimas: /^Jaksa Fungsional/, 'dimas-2': /^Jaksa Fungsional/, 'dimas-3': /^Jaksa Fungsional/,
   'dimas-gb': /^Jaksa ·/, 'dimas-4': /^Kepala Subdirektorat/, 'dimas-5': /^Mantan/,
   maya: /^Kepala Seksi/, 'maya-kasubdit': /^Kepala Subdirektorat/, 'maya-2': /^Direktur/, 'maya-3': /^Direktur/,
   sari: /^Pengelola Barang Bukti/, 'sari-2': /^Bidang Pemulihan Aset/, reza: /^Kepala Seksi/, 'reza-2': /^Mantan/,

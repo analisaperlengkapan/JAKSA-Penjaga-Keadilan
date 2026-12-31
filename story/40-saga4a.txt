@@ -20,7 +20,7 @@ nita | Nita Anggara | NA | Istri Dimas Anggara | Istri Dimas | #6f8fa3 | hijab |
 @flags b_akta_berkah b_merpati_jejak wibisono_disidik bagas_pulih b_email_kael b_saham_snp b_bw_baskara b_tunas_jaringan kael_dpo baskara_dicatat b_server_kilat b_usb_endah usb_sah b_jalan_merdeka b_peta_tunas galang_bersaksi rute_bocor_jakarta b_dvi_ragu dvi_dicatat pemuda_bebas gubernur_tersangka_sah endah_dipercaya b_hgu_kemuning hgu_diperiksa darmi_dimaafkan pilkada_bersih aldo_saksi b_pkdd_kemuning pkdd_dilaporkan serah_terima_rapi rentut_objektif b_corvin_custody b_garda_corvin corvin_dicatat kalapas_disidik kripto_dibekukan dodi_selamat kobra_dilindungi b_rekening_diam abk_diselamatkan b_kapal_sama b_sandi_aswas b_lelang_atur b_jaminan_tunas b_pelat_lintang yusran_diproses kapal_nelayan surat_kapal b_jam_galang
 
 // ---------------------------------------------------------------------
-@@ACT 17 | Gedung Bundar | Dua koma empat juta ton "tanah urug" | Direktur Penyidikan · Jaksa Utama Muda · Kejaksaan Agung
+@@ACT 17 | Gedung Bundar | Dua koma empat juta ton "tanah urug" | Direktur Penyidikan · Muda Pati Jaksa · Kejaksaan Agung
 @promote Jaksa Agung mendefinitifkanmu sebagai Kepala Kejaksaan Tinggi Nusa Karya selama perkara Gubernur berjalan. Lima bulan kemudian kamu ditarik ke Gedung Bundar sebagai Direktur Penyidikan pada Jaksa Agung Muda Bidang Tindak Pidana Khusus. Dari memimpin satu provinsi ke menyidik perkara seluruh negeri.
 @jenjang dirdik
 // ---------------------------------------------------------------------
@@ -275,8 +275,8 @@ narrator: Kasubdit itu membawa tiga lembar perhitungan, empat puluh satu triliun
 < you: Itu bukan urusan kita. Coret.
 
 // ---------------------------------------------------------------------
-@@ACT 18 | Kuota Bijih | Seorang menteri, seorang konglomerat, dan kebocoran yang harus kamu telusuri sendiri | Direktur Penyidikan · Jaksa Utama Madya · Kejaksaan Agung
-@promote Kenaikan pangkat: Jaksa Utama Madya. Di Gedung Bundar, pangkat hanya menentukan siapa yang ditanya pertama kali ketika sebuah perkara bocor.
+@@ACT 18 | Kuota Bijih | Seorang menteri, seorang konglomerat, dan kebocoran yang harus kamu telusuri sendiri | Direktur Penyidikan · Madya Pati Jaksa · Kejaksaan Agung
+@promote Kenaikan pangkat: Muda Pati Jaksa menjadi Madya Pati Jaksa. Di Gedung Bundar, pangkat hanya menentukan siapa yang ditanya pertama kali ketika sebuah perkara bocor.
 @jenjang dirdik
 // ---------------------------------------------------------------------
 
@@ -301,6 +301,9 @@ narrator: Kasubdit itu membawa tiga lembar perhitungan, empat puluh satu triliun
 @focus Kebocoran di lingkungan sendiri: kewajiban hukum, kejujuran, dan kemanusiaan.
 @note Dimas meminta bertemu di atap Gedung Bundar. Ia tahu pemeriksaan pengawasan sudah dekat. Ia memutuskan bicara lebih dulu.
 narrator @dimas: Dimas memintamu naik lewat pesan yang tidak pakai lelucon. Ia membawa dua gelas teh dari kantin dan meletakkannya di pagar atap, berdampingan, seperti dulu di asrama diklat.
+dimas [?dimas_izin]: Dulu kamu bilang akan berdiri di depan meja Pak Subroto sampai izinnya keluar. Malam ini saya butuh teman yang merepotkan itu lagi.
+dimas [?dimas_kosong]: Dulu, waktu saya melompat dari jendela asrama, kamu diam saja. Saya tidak marah. Saya cuma jadi terbiasa pergi sendirian.
+dimas [?dimas_diparaf]: Dulu kamu memaraf nama saya di daftar apel. Dua jam, demi Ibu. Sejak malam itu saya percaya semua hal bisa diparaf, asal alasannya cukup sedih.
 narrator: Atap Gedung Bundar berangin. Lampu kota berkedip sampai cakrawala, dan dari sini Monas terlihat seperti korek api yang tegak.
 dimas [?pengawasan_dimas]: Kamu melaporkan log itu. Sebelas akun, termasuk akunmu sendiri. Saya marah dua hari. Hari ketiga saya sadar, saya marah karena akhirnya ada yang memeriksa.
 dimas [!pengawasan_dimas]: Log itu tidak pernah kamu laporkan. Saya tahu, {nama}. Setiap pagi saya masuk kantor dan berharap hari itu kamu melaporkannya.
@@ -422,7 +425,10 @@ narrator @dimas: Kamu menjenguk Dimas sekali di rutan. Ia lebih kurus dan bercuk
 dimas: Alya sekarang menggambar jantung. Semuanya diberi kaki, supaya bisa lari. Kakimu masih tiga.
 dimas [?alya_jujur]: Di surat terakhirnya ada gambar orang yang belum diwarnai. Katanya, itu orang yang harus Ayah mintai maaf. Warnanya menunggu Ayah selesai. (menutup mulutnya sebentar) Siapa yang bilang begitu ke dia?
 you: Harga cabai naik lagi.
-dimas: Di sini cabainya dibagi per orang. Satu. (hampir tertawa) Kamu ingat dosen diklat yang selalu memanggil saya Dimas Anggoro? Penjaga di sini juga begitu. Saya tidak pernah membetulkan. Rasanya seperti orang lain yang sedang ditahan.
+dimas: Suratnya sudah datang. "Diberhentikan sementara." (memutar gelasnya) Sementara. Kata yang sopan, ya?
+you: Itu bunyinya memang begitu kalau jaksa ditahan.
+dimas: Saya tahu. Saya pernah menghafalnya untuk ujian.
+dimas: Di sini cabainya dibagi per orang. Satu. (hampir tertawa) Kamu ingat Pak Subroto, yang selalu memanggil saya Dimas Anggoro? Penjaga di sini juga begitu. Saya tidak pernah membetulkan. Rasanya seperti orang lain yang sedang ditahan.
 dimas [?dimas_diproses]: Mereka datang pukul enam pagi itu. Alya sedang mencari kaus kaki yang sebelah. Saya cuma sempat bilang, coba lihat di bawah ranjang.
 dimas [?dimas_jc]: Istri saya sudah tahu semuanya. Dia tidak bilang apa-apa. Dia menyetrika kemeja ini, lalu mengantarnya kemari.
 narrator @dimas: Petugas mengetuk pintu. Kalian berdiri bersamaan. Selama dua puluh menit, tidak seorang pun berani menyebut nama Endah.

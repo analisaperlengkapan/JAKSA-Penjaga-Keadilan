@@ -12,7 +12,7 @@ rizal | Rizal Fahmi | RF | Anggota DPR · Komisi Hukum | Anggota DPR | #b8a6c8 |
 @@END
 
 // ---------------------------------------------------------------------
-@@ACT 19 | Harga Sebuah Palu | Dua pihak yang berperkara, dan satu orang yang menawari keduanya | Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus · Jaksa Utama Madya · Kejaksaan Agung
+@@ACT 19 | Harga Sebuah Palu | Dua pihak yang berperkara, dan satu orang yang menawari keduanya | Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus · Madya Pati Jaksa · Kejaksaan Agung
 @promote JAM Pidsus Hasan Basri mengundurkan diri "karena alasan kesehatan". Jaksa Agung menunjukmu sebagai Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus, satu lantai di atas ruang Direktur yang baru dua tahun kamu tempati.
 @jenjang plt_jampidsus
 // ---------------------------------------------------------------------
@@ -34,7 +34,7 @@ rizal | Rizal Fahmi | RF | Anggota DPR · Komisi Hukum | Anggota DPR | #b8a6c8 |
 @place Gedung Bundar · Ruang Jaksa Agung Muda Tindak Pidana Khusus
 @time Tahun 12 · Bulan ke-5
 @bg agung
-@echelon Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus · Jaksa Utama Madya · Kejaksaan Agung
+@echelon Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus · Madya Pati Jaksa · Kejaksaan Agung
 @jenjang plt_jampidsus
 @focus Mafia peradilan: pengumpulan bukti suap terhadap proses pengadilan dan penyadapan yang sah.
 @note Perkara Menteri Iskandar dan Lintang sampai di tingkat kasasi. Seorang perantara menghubungi stafmu: Teddy Kurniawan, mantan pejabat pengadilan, "bisa memastikan" kasasi dimenangkan penuntut umum.
@@ -292,8 +292,8 @@ narrator @-: Malamnya, amplop bercap merpati di meja rumah dinasmu. Kamu tidak t
 narrator @johan: Dua bulan kemudian Istana mengumumkan namamu sebagai Jaksa Agung Muda. Johan yang pertama memberi selamat. Ia menepuk bahumu. Kamu menghitung.
 
 // ---------------------------------------------------------------------
-@@ACT 20 | Wajah Palsu | Dua puluh detik yang cukup untuk menghapus tiga belas tahun | Jaksa Agung Muda Tindak Pidana Khusus · Jaksa Utama · Kejaksaan Agung
-@promote Atas usul Jaksa Agung, Keputusan Presiden mengangkatmu sebagai Jaksa Agung Muda Tindak Pidana Khusus definitif dengan pangkat Jaksa Utama. Kini setiap perkara korupsi besar di negeri ini berujung di mejamu.
+@@ACT 20 | Wajah Palsu | Dua puluh detik yang cukup untuk menghapus tiga belas tahun | Jaksa Agung Muda Tindak Pidana Khusus · Nindya Pati Jaksa · Kejaksaan Agung
+@promote Atas usul Jaksa Agung, Keputusan Presiden mengangkatmu sebagai Jaksa Agung Muda Tindak Pidana Khusus definitif dengan pangkat Nindya Pati Jaksa. Kini setiap perkara korupsi besar di negeri ini berujung di mejamu.
 @jenjang jampidsus
 // ---------------------------------------------------------------------
 
@@ -314,20 +314,20 @@ narrator @johan: Dua bulan kemudian Istana mengumumkan namamu sebagai Jaksa Agun
 @time Tahun 13 · Bulan ke-1 · 05.30
 @bg night
 @focus Ketika penegak hukum dituduh: menghormati pemeriksaan, bukan melawannya.
-@note Video dua puluh detik menyebar: kamu menerima tas berisi uang dari seorang lelaki di parkiran. Wajahmu, suaramu, jam tanganmu. Jaksa Agung menonaktifkanmu sementara sambil menunggu pemeriksaan.
-narrator: Kamu baru sebulan dilantik sebagai Jaksa Agung Muda Tindak Pidana Khusus. Pangkat Jaksa Utama. Seragam barumu masih berbau toko.
+@note Video dua puluh detik menyebar: kamu menerima tas berisi uang dari seorang lelaki di parkiran. Wajahmu, suaramu, jam tanganmu. Jaksa Agung membebastugaskanmu sementara selama pemeriksaan.
+narrator: Kamu baru sebulan dilantik sebagai Jaksa Agung Muda Tindak Pidana Khusus. Pangkat Nindya Pati Jaksa, tiga bintang. Seragam barumu masih berbau toko.
 narrator: Ponselmu berbunyi pukul 05.30. Lalu tidak berhenti. Video dua puluh detik, diunggah akun anonim, ditonton empat juta kali sebelum matahari terbit. Kamu, di parkiran gelap, menerima tas hitam. Kamu berkata, "Aman. Wiratama tidak akan disentuh." Suaramu. Caramu menggaruk alis.
 narrator: Kamu tidak pernah berada di parkiran itu. Kamu tahu itu. Empat juta orang tidak.
 ibu @telepon: Ibu sudah lihat videonya. Itu bukan kamu.
 you: Semua ibu pasti bilang begitu, Bu.
 ibu @telepon: Kancing ketiganya miring. Punyamu tidak pernah miring. Waktu kamu mau disumpah, Ibu lepas dan Ibu jahit lagi. Sejak itu semua seragammu lewat tangan Ibu dulu. Yang di video itu jahitan penjahit dinas.
 narrator @-: Kamu memutar video itu lagi, sampai detik kesebelas. Dua milimeter. Empat juta orang menatap wajahmu, dan hanya satu orang yang melihat bajunya.
-arief @telepon: Saya harus menonaktifkan Anda sementara. Bukan karena saya percaya video itu. Karena prosedur. Pengawasan akan memeriksa. Biarkan mereka bekerja.
+arief @telepon: Saya harus membebastugaskan Anda sementara. Bukan karena saya percaya video itu. Karena prosedur. Gaji Anda tetap jalan, wewenang Anda tidak. Pengawasan akan memeriksa. Biarkan mereka bekerja.
 johan @pesan: Saya sangat prihatin. Saya tahu Anda orang baik. Kalau butuh apa pun, pintu saya selalu terbuka.
 ? Bagaimana kamu menghadapi tuduhan itu?
-* [10 i+3 l+2 t-2 +taat_pemeriksaan] Terima penonaktifannya, serahkan diri pada pemeriksaan, dan minta forensik independen atas video itu.
+* [10 i+3 l+2 t-2 +taat_pemeriksaan] Terima pembebastugasan itu, serahkan diri pada pemeriksaan, dan minta forensik independen atas video itu.
 > Kamu menyerahkan kartu identitas dinas dan ponsel kerjamu dengan berita acara. Di luar rumah dinas, wartawan berkerumun. Kamu hanya berkata: "Saya akan diperiksa. Itu yang semestinya."
-! Pejabat yang dituduh wajib tunduk pada pemeriksaan. Manipulasi informasi elektronik agar seolah-olah autentik dapat dipidana menurut UU ITE, dan penggunaan data biometrik tanpa hak melanggar UU Pelindungan Data Pribadi.
+! Jaksa Agung dapat membebastugaskan jaksa untuk sementara supaya pemeriksaan lancar; itu bukan sanksi, dan berakhir bila pelanggaran tidak ditemukan (PP 46/2026 Pasal 129). Manipulasi informasi elektronik agar seolah-olah autentik dapat dipidana menurut UU ITE, dan penggunaan data biometrik tanpa hak melanggar UU Pelindungan Data Pribadi.
 < you: Tolong tulis di berita acaranya, Pak: saya menyerahkan ponsel ini dalam keadaan menyala, tanpa menghapus apa pun. Termasuk yang memalukan.
 * [4 t+5 l-2] Gelar konferensi pers sendiri malam ini, dan sebut video itu rekayasa Wiratama sebelum publik telanjur percaya.
 > Konferensi pers itu ditonton dua juta orang. Satu juta percaya padamu. Satu juta lagi menganggapmu panik. Pengawasan mencatat bahwa kamu "mendahului pemeriksaan".

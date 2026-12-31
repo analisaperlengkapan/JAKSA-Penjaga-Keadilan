@@ -18,9 +18,9 @@ gorengan | Penjual Gorengan | PG | Pedagang kecil · penerima pesan DanaKilat | 
 @@END
 
 // ---------------------------------------------------------------------
-@@ACT 10 | Kemuning Memilih | Sawit di lereng, kopi di puncak, dan pilkada tujuh bulan lagi | Kepala Kejaksaan Negeri · Jaksa Madya · Kejari Bukit Kemuning
+@@ACT 10 | Kemuning Memilih | Sawit di lereng, kopi di puncak, dan pilkada tujuh bulan lagi | Kepala Kejaksaan Negeri · Adi Wira Jaksa · Kejari Bukit Kemuning
 @summary Setahun pertama sebagai Kajari definitif: Forkopimda, prapenuntutan, Sentra Gakkumdu, dan uji coba yang kelak menjadi senjata nasional.
-@promote Mutasi dan promosi: SK Jaksa Agung menempatkanmu sebagai Kepala Kejaksaan Negeri Bukit Kemuning dengan kenaikan pangkat menjadi Jaksa Madya. Tanjung Sela menerima Kajari definitif baru, dan kamu menyeberang ke kabupaten di punggung bukit: kebun sawit di lereng, kopi di puncak, dan pilkada tujuh bulan lagi.
+@promote Mutasi dan promosi: SK Jaksa Agung menempatkanmu sebagai Kepala Kejaksaan Negeri Bukit Kemuning dengan kenaikan pangkat menjadi Adi Wira Jaksa. Tanjung Sela menerima Kajari definitif baru, dan kamu menyeberang ke kabupaten di punggung bukit: kebun sawit di lereng, kopi di puncak, dan pilkada tujuh bulan lagi.
 @jenjang kajari
 // ---------------------------------------------------------------------
 

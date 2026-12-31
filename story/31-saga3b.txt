@@ -9,7 +9,7 @@ galang | Galang Prakoso | GP | "Si Jam" · Mantan juru ledak kontraktor tambang 
 @@END
 
 // ---------------------------------------------------------------------
-@@ACT 14 | Simpang Lima | Kembali ke kantor lama, dan bukti yang tidak ada di berkas mana pun | Wakil Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya
+@@ACT 14 | Simpang Lima | Kembali ke kantor lama, dan bukti yang tidak ada di berkas mana pun | Wakil Kepala Kejaksaan Tinggi · Nindya Wira Jaksa · Kejati Nusa Karya
 @promote Mutasi setara: hampir setahun di Kepulauan Sagara, SK Jaksa Agung memindahkanmu kembali ke Bandar Karya sebagai Wakil Kepala Kejaksaan Tinggi Nusa Karya, atas permintaan tertulis Kajati Endah Larasati. Kembali ke satuan kerja lama bukan hal biasa. Alasannya tertulis di SK: perkara Jaringan Tunas.
 @jenjang wakajati
 // ---------------------------------------------------------------------
@@ -27,7 +27,7 @@ galang | Galang Prakoso | GP | "Si Jam" · Mantan juru ledak kontraktor tambang 
 
 === 3205 | Kunci Kotak Deposit
 @place Kejati Nusa Karya · Ruang Kepala Kejaksaan Tinggi
-@echelon Wakil Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya
+@echelon Wakil Kepala Kejaksaan Tinggi · Nindya Wira Jaksa · Kejati Nusa Karya
 @jenjang wakajati
 @time Tahun 9 · Bulan ke-11 · 21.00
 @bg hq
@@ -79,7 +79,7 @@ narrator: Endah keluar tanpa menoleh. Di ambang pintu ia berhenti sebentar, sepe
 < you: Saya tahu. Karena itu saya minta kamu tidak ikut memeriksanya.
 * [4 l-2] Selesaikan di dalam dengan teguran tertulis dan mutasi ke daerah terpencil. Hukumannya nyata, dan nama korps terjaga.
 > Ia dimutasi ke Kejari paling ujung provinsi. Enam bulan kemudian namanya muncul lagi, kali ini di laporan pengawasan Kejati lain, dengan pemasok yang sama.
-! Sanksi internal tanpa menuntaskan dugaan pidana hanya memindahkan masalah ke tempat lain. Mutasi bukan hukuman.
+! Teguran tertulis adalah sanksi kode perilaku ringan, dan mutasi bukan sanksi sama sekali (PP 46/2026 Pasal 47). Menerima uang dalam perkara menuntut sanksi berat dan proses pidana; tanpa itu, masalahnya hanya pindah kantor.
 < you: Pindahkan dia. Jauh. Biar yang di sini belajar.
 < maya: Yang di sana belajar apa, Pak?
 * [1 i-2 l-4] Tutup laporannya. Korps sedang diserang dari luar, dan satu berita buruk bisa menjatuhkan seluruh perkara tenda.
@@ -155,7 +155,7 @@ narrator: Pukul sepuluh pagi, istri Pak Marno datang ke Kejati membawa rantang. 
 @place Polda Nusa Karya · Ruang Gelar Perkara
 @time Tahun 9 · Bulan ke-11
 @bg office
-@echelon Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya
+@echelon Pelaksana Tugas Kepala Kejaksaan Tinggi · Nindya Wira Jaksa · Kejati Nusa Karya
 @jenjang plt_kajati
 @focus Prapenuntutan perkara terorisme dan pengujian bukti ilmiah.
 @note Kelompok tak dikenal bernama "Front Pembebasan Lembah" mengaku bertanggung jawab. Polisi menangkap tiga mahasiswa, termasuk Fikri, koordinator aksi Lembah Hijau. Laboratorium menemukan kode batch pada sisa bahan peledak.
@@ -199,7 +199,7 @@ sari: Saya tidak minta melihat wajahnya, Pak. Saya minta melihat barang-barangny
 @place RS Bhayangkara · Ruang Identifikasi Korban
 @time Tahun 9 · Bulan ke-11
 @bg hospital
-@echelon Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya
+@echelon Pelaksana Tugas Kepala Kejaksaan Tinggi · Nindya Wira Jaksa · Kejati Nusa Karya
 @jenjang plt_kajati
 @focus Identifikasi korban bencana dan kejahatan: data primer dan sekunder.
 @note Tim identifikasi menyatakan jenazah adalah Endah Larasati berdasarkan data gigi. Sari memperhatikan hal-hal yang tidak ada di laporan.
@@ -226,7 +226,7 @@ forensik: Data gigi sah sebagai data primer, Pak. Tapi saya tidak suka kebetulan
 @place Bank Pemerintah Cabang Bandar Karya · Ruang Kotak Deposit
 @time Tahun 9 · Bulan ke-12
 @bg archive
-@echelon Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya
+@echelon Pelaksana Tugas Kepala Kejaksaan Tinggi · Nindya Wira Jaksa · Kejati Nusa Karya
 @jenjang plt_kajati
 @focus Bukti yang ditemukan pejabat sendiri: penyerahan kepada penyidik, autentikasi, dan rantai penguasaan.
 @note Kotak deposit Endah berisi USB buku besar Jaringan Tunas dan sepucuk surat untukmu. Bukti itu hanya bernilai bila diperoleh dan ditangani sesuai prosedur.
@@ -262,7 +262,7 @@ narrator: Kamu mencocokkan gerigi sobekannya dengan agenda di tasmu. Pas, di bag
 @place Kejati Nusa Karya · Ruang Penelitian Berkas
 @time Tahun 10 · Bulan ke-1
 @bg archive
-@echelon Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya
+@echelon Pelaksana Tugas Kepala Kejaksaan Tinggi · Nindya Wira Jaksa · Kejati Nusa Karya
 @jenjang plt_kajati
 @focus Meneliti berkas yang dibuat di bawah tekanan: pengakuan, penggeledahan, dan bukti yang ditanam.
 @note Berkas tiga mahasiswa dikirim penyidik dengan tekanan dari banyak pihak agar segera dinyatakan lengkap. Bukti utama: pengakuan dan tas bahan peledak di kamar kos Fikri.
@@ -293,7 +293,7 @@ suara @telepon: (diam sebentar, lalu tertawa pendek) Pak Plt., saya membaca surv
 @place Rutan Polda Nusa Karya · Ruang Isolasi
 @time Tahun 10 · Bulan ke-3
 @bg detention
-@echelon Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Nusa Karya
+@echelon Pelaksana Tugas Kepala Kejaksaan Tinggi · Nindya Wira Jaksa · Kejati Nusa Karya
 @jenjang plt_kajati
 @focus Melindungi tersangka yang menjadi kunci pembuktian dan saksi pelaku.
 @note Galang "Si Jam" ditangkap di perbatasan provinsi. Dua hari kemudian, seorang tahanan lain mencoba menusuknya. Galang bersedia bicara bila dilindungi, dan hanya kepada orang yang tanda tangannya bisa memindahkannya dari sana.
@@ -354,8 +354,8 @@ narrator @-: Tujuh puluh dua menit. Kamu menuliskannya di telapak tangan, kebias
 < you: Kita tidur dengannya.
 
 // ---------------------------------------------------------------------
-@@ACT 15 | Jaringan Tunas | Kursi yang terasa pinjaman, dan peta yang memenuhi satu dinding | Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Muda · Kejati Nusa Karya
-@promote Sejak bom Simpang Lima kamu memegang jabatan Pelaksana Tugas Kepala Kejaksaan Tinggi Nusa Karya. Pangkatmu naik menjadi Jaksa Utama Muda, tetapi kursi Endah tetap terasa pinjaman.
+@@ACT 15 | Jaringan Tunas | Kursi yang terasa pinjaman, dan peta yang memenuhi satu dinding | Pelaksana Tugas Kepala Kejaksaan Tinggi · Muda Pati Jaksa · Kejati Nusa Karya
+@promote Sejak bom Simpang Lima kamu memegang jabatan Pelaksana Tugas Kepala Kejaksaan Tinggi Nusa Karya. Pangkatmu naik menjadi Muda Pati Jaksa, tetapi kursi Endah tetap terasa pinjaman.
 @jenjang plt_kajati
 // ---------------------------------------------------------------------
 
@@ -555,7 +555,7 @@ hadi: Pernah, sekali. Waktu masih sangat muda. Bukan praperadilan, tapi ia menan
 @place Kejati Nusa Karya · Aula Utama
 @time Tahun 10 · Bulan ke-11
 @bg hq
-@echelon Kepala Kejaksaan Tinggi · Jaksa Utama Muda · Kejati Nusa Karya
+@echelon Kepala Kejaksaan Tinggi · Muda Pati Jaksa · Kejati Nusa Karya
 @jenjang kajati
 @focus Pelantikan Kajati; rencana tuntutan berjenjang dan tanggung jawab pimpinan atas tuntutan perkara besar.
 @note Gubernur Surya Atmaja didakwa. Pelaksana tugas biasanya tidak didefinitifkan di kursi yang sama, tetapi Jaksa Agung membuat pengecualian selama perkara Gubernur berjalan: kamu dilantik sebagai Kepala Kejaksaan Tinggi Nusa Karya. Pekerjaan pertamamu sudah menunggu di meja: rencana tuntutan perkara Gubernur.
