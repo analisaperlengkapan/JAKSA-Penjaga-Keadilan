@@ -139,7 +139,7 @@ function resumeFixture(overrides) {
 
 assert.equal(S.chapterChanged('7c9ad488d06a', byId[2401]), true, 'bab 2401 tidak terdeteksi berubah');
 assert.equal(S.chapterChanged('e839333e4241', byId[6403]), true, 'Folder DEWAN tidak terdeteksi berubah');
-assert.equal(S.chapterChanged('e839333e4241', byId[5302]), false, 'bab yang tidak berubah malah dianggap berubah');
+assert.equal(S.chapterChanged('e839333e4241', byId[5402]), false, 'bab yang tidak berubah malah dianggap berubah');
 assert.equal(S.chapterChanged('defd75fefa91', byId[6403]), false, 'build defd tidak boleh dianggap berubah');
 assert.equal(S.chapterChanged('bangunan-tak-dikenal', byId[6403]), true, 'build asing harus dianggap berubah');
 
@@ -480,8 +480,10 @@ assert.equal(insertedBeat.beatId, 'bid-baru');
 
 // Simpanan lama belum punya chapterFp maupun beatId. Tanpa identitas baris,
 // mulai dari awal segmen daripada memakai indeks yang bisa sudah bergeser.
+// Build defd dipakai langsung karena sidiknya ada di peta lama; D.build berganti
+// setiap kali susunan naskah berubah.
 const legacyBeat = resumeFixture({
-  build: D.build,
+  build: 'defd75fefa91',
   chapterFp: '',
   chapterLogic: undefined,
   phase: 'dialogue',
@@ -493,7 +495,7 @@ const legacyBeat = resumeFixture({
   trail: []
 });
 S.migrate(legacyBeat, trimmedById);
-assert.equal(S.prepareResume(legacyBeat, trimmedById, D.build, D.build), false, 'simpanan tanpa identitas baris malah mengulang bab');
+assert.equal(S.prepareResume(legacyBeat, trimmedById, 'defd75fefa91', 'defd75fefa91'), false, 'simpanan tanpa identitas baris malah mengulang bab');
 assert.equal(legacyBeat.beat, 0, 'simpanan tanpa identitas baris memakai indeks lama');
 assert.equal(legacyBeat.beatId, trimmedChapter.beats[0].bid);
 
@@ -716,7 +718,7 @@ assert.equal(normalDuplicate.phase, 'chapter');
 const inferredRewind = {
   v: 3,
   build: 'defd75fefa91',
-  chapter: 5302,
+  chapter: 5402,
   phase: 'choice',
   decision: 1,
   trail: []

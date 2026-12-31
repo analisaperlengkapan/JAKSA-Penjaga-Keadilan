@@ -82,6 +82,8 @@ petunjuk kepada bawahannya.
 - Posisi pertanyaan yang dibuka lewat Ulangi tetap tersimpan saat simpanan dilanjutkan.
 - Setelah tahanan rumah disetujui di Folder DEWAN, cerita menjelaskan mengapa
   pemeriksaan tetap dilakukan di rumah tahanan.
+- Beberapa adegan di Saga II, III, V, dan VI kini mengikuti pilihan sebelumnya. Orang
+  yang sudah pulang, ditahan, atau meninggal tidak lagi muncul seolah belum terjadi apa-apa.
 - Mengetuk dialog dua kali dengan cepat tidak lagi ikut memilih jawaban yang baru muncul
   di bawah jari.
 - Latar beberapa adegan kini cocok dengan tempatnya.

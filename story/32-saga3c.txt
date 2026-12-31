@@ -88,16 +88,18 @@ irawati: (di rapat koordinasi) Kalau anak ini mau bekerja sama, BNN bisa menjala
 > Penyidik memeriksa ulang. Dodi mengaku semuanya dalam satu jam, menangis, dan meminta satu hal: "Jangan bilang ibu saya kalau saya kurir. Bilang saja saya pemakai." Kamu tidak menjanjikan apa pun.
 ! Pedoman penyelesaian perkara penyalahguna narkotika melalui rehabilitasi berlaku bagi pemakai yang memenuhi syarat, bukan bagi perantara peredaran. Penuntut umum menilai seluruh alat bukti, bukan hanya hasil asesmen, sambil tetap memperhatikan hak tersangka atas perawatan.
 < you: Rawat dia, Maya. Dan jangan bohongi dia. Orang yang sakit bisa sekaligus menjadi kurir. Kita berutang dua hal kepadanya, dan dua-duanya harus benar.
-* [5] Setujui rehabilitasi. Semua syarat dalam pedoman sudah terpenuhi di atas kertas, dan asesmennya ditandatangani dokter.
+* [5 +dodi_kabur] Setujui rehabilitasi. Semua syarat dalam pedoman sudah terpenuhi di atas kertas, dan asesmennya ditandatangani dokter.
 > Dodi masuk panti rehabilitasi. Dua minggu kemudian ia kabur, dan ponselnya kembali menerima koordinat baru dari Pak Dhe.
 ! Syarat administratif bukan satu-satunya ukuran. Bukti yang menunjukkan peran sebagai kurir semestinya diperiksa sebelum persetujuan diberikan.
 < you: Asesmennya lengkap. Kita tidak mau dituduh menghukum orang sakit.
 < maya: Lampiran sembilannya bagaimana?
 < you: Lampirkan saja.
-* [2 i-2 l-1] Tolak rehabilitasi, dan minta Dodi dituntut seberat-beratnya sebagai pengedar. Kelonggaran inilah yang dijual orang.
+* [2 i-2 l-1 +dodi_dituntut] Tolak rehabilitasi, dan minta Dodi dituntut seberat-beratnya sebagai pengedar. Kelonggaran inilah yang dijual orang.
 > Dodi dituntut sebagai pengedar dan tidak mau bicara lagi. Pak Dhe mengganti kurirnya dalam seminggu.
 ! Tuntutan harus sesuai peran yang terbukti. Menyamakan kurir kecil yang kecanduan dengan bandar mengabaikan fakta dan menutup jalan untuk membongkar jaringan.
 < irawati: Kalau semua kurir dituntut begitu, Pak, bosnya tinggal pasang lowongan.
+irawati [?dodi_kabur]: Anak itu kami temukan di bawah jembatan, Pak, di koordinat ketiga puluh satu. Ia tidak lari. Ia bilang ia capek, dan mau bicara asal tidak pulang ke Pak Dhe.
+irawati [?dodi_dituntut]: Dua bulan ia diam. Lalu ibunya datang membawa surat permohonan yang dulu, yang kata "baik"-nya ditebalkan. Malam itu juga ia minta dipanggilkan pemeriksa.
 irawati: Saya jujur saja, Pak. Dua informan saya itu, yang satu umurnya dua puluh. Saya masih menyimpan nomor ibunya. Belum pernah berani saya hapus.
 ? Dodi bersedia bekerja sama. Bagaimana kesempatan ini dipakai?
 * [10 i+2 l+2 ?dodi_kurir +operasi_bnn ->3551] Serahkan operasinya kepada BNN Provinsi, dengan rencana penghentian bila Dodi terancam dan informasi yang sangat terbatas.
