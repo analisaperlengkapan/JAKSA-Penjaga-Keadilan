@@ -18,9 +18,9 @@ nakhoda | Nakhoda | NK | Nakhoda MV Selat Mutiara | MV Selat Mutiara | #7f8b96 |
 @@END
 
 // ---------------------------------------------------------------------
-@@ACT 13 | Laut Sagara | Sembilan belas kapal sitaan, seorang juru kunci, dan provinsi yang lebih banyak airnya daripada tanahnya | Wakil Kepala Kejaksaan Tinggi · Jaksa Utama Pratama · Kejati Kepulauan Sagara
+@@ACT 13 | Laut Sagara | Sembilan belas kapal sitaan, seorang juru kunci, dan provinsi yang lebih banyak airnya daripada tanahnya | Wakil Kepala Kejaksaan Tinggi · Nindya Wira Jaksa · Kejati Kepulauan Sagara
 @summary Mutasi pertamamu sebagai orang kedua di sebuah provinsi. Kapal pencuri ikan dirampas, dilelang negara, dibeli pemilik lamanya lewat orang lain, berganti nama, dan kembali mencuri. Seseorang di dalam kantor memberi tahu mereka kapan laut kosong.
-@promote Promosi lintas provinsi: SK Jaksa Agung mengangkatmu sebagai Wakil Kepala Kejaksaan Tinggi Kepulauan Sagara. Dua hari perjalanan laut dan udara dari Nusa Karya. Pangkatmu tetap Jaksa Utama Pratama, tetapi kini setiap bidang di satu provinsi melapor kepadamu lebih dulu.
+@promote Promosi lintas provinsi: SK Jaksa Agung mengangkatmu sebagai Wakil Kepala Kejaksaan Tinggi Kepulauan Sagara. Dua hari perjalanan laut dan udara dari Nusa Karya. Pangkatmu tetap Nindya Wira Jaksa, tetapi kini setiap bidang di satu provinsi melapor kepadamu lebih dulu.
 @jenjang wakajati
 // ---------------------------------------------------------------------
 
@@ -443,11 +443,11 @@ narrator: Dari laci, Yusran mengeluarkan sebuah buku bersampul hitam dan mendoro
 ? Bagaimana Yusran diproses?
 * [10 i+3 l+2 t-2 +yusran_diproses +laporan_lama_dibuka] Pemeriksaan disiplin dan pidananya berjalan bersama, dan laporan sembilan tahun lalu itu dibuka kembali sebagai bukti.
 > Yusran berdiri dan menyerahkan kartu identitasnya. Ketika mendengar nomor laporannya disebut, untuk pertama kalinya tangannya gemetar. "Bapak membacanya," katanya. "Sampai habis?" Kamu mengangguk. Ia menangis tanpa suara.
-! Pemeriksaan disiplin tidak menggantikan proses pidana. Sejak Putusan MK 15/PUU-XXIII/2025, jaksa yang disangka melakukan tindak pidana khusus dapat diperiksa tanpa menunggu izin Jaksa Agung. Laporan lama yang diabaikan juga layak diuji kembali.
+! Pemeriksaan kode perilaku tidak menggantikan proses pidana. Sejak Putusan MK 15/PUU-XXIII/2025, jaksa yang disangka melakukan tindak pidana khusus dapat diperiksa tanpa menunggu izin Jaksa Agung. Laporan lama yang diabaikan juga layak diuji kembali.
 < you: Laporan nomor 14 itu kami buka lagi, Pak. Sebagai bukti. Nama Bapak ada di sampulnya, sebagai penulis.
 * [4 l-2 +yusran_mundur] Terima surat pengunduran dirinya. Membuka perkara Asisten Pengawasan akan menggugurkan kepercayaan pada semua hukuman yang pernah ia jatuhkan.
 > Ia pensiun dini dengan upacara kecil dan sepotong kue dari Gunadi. Setahun kemudian ia tercatat sebagai "konsultan kepatuhan" sebuah perusahaan pelayaran.
-! Pengunduran diri tidak menghapus dugaan pidana. Menutupinya demi wibawa lembaga membuat pelanggaran itu tetap hidup di tempat lain.
+! Berhenti atas permintaan sendiri tidak menghapus dugaan pidana. Menutupinya demi wibawa lembaga membuat pelanggaran itu tetap hidup di tempat lain.
 < yusran: Pensiun. Terima kasih, Pak. Bapak juga pandai berhitung rupanya.
 * [2 i-3 l-3 +yusran_dipakai] Biarkan ia bekerja seperti biasa, tetapi untukmu. Orang yang dipercaya para penyelundup lebih berguna di luar daripada di dalam sel.
 > Selama dua bulan ia memberimu informasi yang bagus. Pada bulan ketiga kamu sadar, informasi yang ia berikan kepada mereka juga bagus.

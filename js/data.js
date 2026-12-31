@@ -543,7 +543,7 @@ window.GAME_DATA = {
     },
     endings: [
       {
-        min: 80, title: 'Adhyaksa Utama',
+        min: 80, title: 'Adhyaksa Teladan',
         short: 'Dengan integritas terjaga, kamu menutup berkas Nusa Karya tanpa kompromi. Baron dan Baskara dijatuhi hukuman, aset negara kembali, dan sekolah Suka Maju berdiri lagi. Rina mengirim foto kelas baru: bukti bahwa keberanian kecil bisa mengubah banyak hal.',
         text: 'Dengan integritas terjaga, kamu menutup berkas Nusa Karya tanpa kompromi. Baron dan Baskara dijatuhi hukuman, aset negara kembali, dan sekolah Suka Maju berdiri lagi. Rina mengirim foto kelas baru: jendela bening, dinding utuh, dan anak-anak yang tidak lagi belajar di bawah atap bocor. Di meja Jaksa Agung, kamu menulis catatan penutup: keadilan bukan satu putusan, tetapi rangkaian keberanian kecil yang dijaga sampai akhir.'
       },
@@ -1214,12 +1214,12 @@ window.GAME_DATA = {
     {
       q: 'Jenjang fungsional jaksa tertinggi dalam sembilan jenjang adalah...',
       opts: [
-        { t: 'Jaksa Utama (IV/e)', correct: true },
-        { t: 'Jaksa Utama Madya (IV/d)', correct: false },
+        { t: 'Jaksa Utama', correct: true },
+        { t: 'Jaksa Utama Madya', correct: false },
         { t: 'Jaksa Agung Muda', correct: false },
         { t: 'Ajun Jaksa Madya', correct: false }
       ],
-      why: 'Jaksa Utama (IV/e) adalah jenjang tertinggi Jabatan Fungsional Jaksa; Jaksa Agung Muda adalah jabatan struktural, bukan jenjang fungsional.'
+      why: 'Jaksa Utama, dengan pangkat Nindya Pati Jaksa (IV/e), adalah jenjang tertinggi Jabatan Fungsional Jaksa; Jaksa Agung Muda adalah jabatan struktural, bukan jenjang fungsional.'
     },
     {
       q: 'Wakil Jaksa Agung, Jaksa Agung Muda, dan Kepala Badan berada pada eselon...',
@@ -1592,62 +1592,62 @@ window.GAME_DATA = {
 
   stages: [
     {
-      id: 1, role: 'Ajun Jaksa', rank: 'Jaksa Ahli Pertama · Ajun Jaksa (III/b)', echelon: 'Fungsional', icon: 'folder', title: 'Verifikasi Laporan', kicker: 'Intelijen & Klasifikasi',
+      id: 1, role: 'Ajun Jaksa', rank: 'Muda Wira Jaksa · Jaksa Ahli Pertama (III/b)', echelon: 'Fungsional', icon: 'folder', title: 'Verifikasi Laporan', kicker: 'Intelijen & Klasifikasi',
       desc: 'Laporan masyarakat menumpuk. Klasifikasikan setiap laporan ke bidang yang berwenang sebelum terlambat.',
       skill: 'Mengenal bidang Pidsus, Pidum, Datun, Intelijen, dan Pengawasan.'
     },
     {
-      id: 2, role: 'Kacabjari', rank: 'Jaksa Pratama · Jaksa Ahli Muda (III/c)', echelon: 'Eselon IV.a', icon: 'doc', title: 'Berkas Penuntutan', kicker: 'Penyusunan Berkas',
+      id: 2, role: 'Kacabjari', rank: 'Madya Wira Jaksa · Jaksa Ahli Muda (III/c)', echelon: 'Eselon IV.a', icon: 'doc', title: 'Berkas Penuntutan', kicker: 'Penyusunan Berkas',
       desc: 'Susun alat bukti yang sah dan tentukan pasal yang tepat untuk tiga berkas perkara.',
       skill: 'Memahami alat bukti dan kualifikasi pasal.'
     },
     {
-      id: 3, role: 'Kajari', rank: 'Jaksa Muda · Jaksa Ahli Muda (III/d)', echelon: 'Eselon III.a', icon: 'scale', title: 'Ruang Sidang', kicker: 'Uji Kompetensi',
+      id: 3, role: 'Kajari', rank: 'Sena Wira Jaksa · Jaksa Ahli Muda (III/d)', echelon: 'Eselon III.a', icon: 'scale', title: 'Ruang Sidang', kicker: 'Uji Kompetensi',
       desc: 'Penasihat hukum mengajukan bantahan. Jawab lima belas pertanyaan sebelum waktu habis.',
       skill: 'Menguasai tugas, fungsi, dan asas Kejaksaan.'
     },
     {
-      id: 4, role: 'Wakajati', rank: 'Jaksa Madya · Jaksa Ahli Madya (IV/a)', echelon: 'Eselon II.b', icon: 'gavel', title: 'Eksekusi & Pemulihan Aset', kicker: 'Pelaksanaan Putusan',
+      id: 4, role: 'Wakajati', rank: 'Adi Wira Jaksa · Jaksa Ahli Madya (IV/a)', echelon: 'Eselon II.b', icon: 'gavel', title: 'Eksekusi & Pemulihan Aset', kicker: 'Pelaksanaan Putusan',
       desc: 'Cocokkan delapan pasangan putusan atau upaya hukum dengan tindakan eksekusi yang benar.',
       skill: 'Memahami upaya hukum dan pelaksanaan putusan.'
     },
     {
-      id: 5, role: 'Kajati', rank: 'Jaksa Utama Pratama · Jaksa Ahli Madya (IV/b)', echelon: 'Eselon II.a', icon: 'search', title: 'Rekonstruksi Alur Perkara', kicker: 'Koordinasi Penuntutan',
+      id: 5, role: 'Kajati', rank: 'Nindya Wira Jaksa · Jaksa Ahli Madya (IV/b)', echelon: 'Eselon II.a', icon: 'search', title: 'Rekonstruksi Alur Perkara', kicker: 'Koordinasi Penuntutan',
       desc: 'Susun alur penanganan perkara pidana dari laporan masyarakat hingga eksekusi putusan.',
       skill: 'Memahami tahapan penyelidikan, penyidikan, penuntutan, dan eksekusi.'
     },
     {
-      id: 6, role: 'Jaksa Agung Muda', rank: 'Jaksa Utama Muda · Jaksa Ahli Madya (IV/c)', echelon: 'Eselon I.a', icon: 'check', title: 'Audit Berkas', kicker: 'Pengawasan Mutu',
+      id: 6, role: 'Jaksa Agung Muda', rank: 'Muda Pati Jaksa · Jaksa Ahli Utama (IV/c)', echelon: 'Eselon I.a', icon: 'check', title: 'Audit Berkas', kicker: 'Pengawasan Mutu',
       desc: 'Temukan pelanggaran prosedur dalam dua berkas perkara sebelum berkas itu merusak penuntutan.',
       skill: 'Menguasai kepatuhan prosedur, hak tersangka, dan rantai bukti.'
     },
     {
-      id: 7, role: 'Wakil Jaksa Agung', rank: 'Jaksa Utama Madya · Jaksa Ahli Utama (IV/d)', echelon: 'Eselon I.a', icon: 'shield', title: 'Manajemen Krisis', kicker: 'Kepemimpinan Operasional',
+      id: 7, role: 'Wakil Jaksa Agung', rank: 'Madya Pati Jaksa · Jaksa Ahli Utama (IV/d)', echelon: 'Eselon I.a', icon: 'shield', title: 'Manajemen Krisis', kicker: 'Kepemimpinan Operasional',
       desc: 'Ambil keputusan tepat dalam empat situasi krisis yang menguji integritas dan koordinasi.',
       skill: 'Mengelola risiko, integritas, komunikasi publik, dan keamanan data.'
     },
     {
-      id: 8, role: 'Jaksa Agung RI', rank: 'Pejabat Negara · Pimpinan Kejaksaan', echelon: 'Pimpinan', icon: 'star', title: 'Sidang Paripurna', kicker: 'Ujian Akhir Karier',
+      id: 8, role: 'Jaksa Agung RI', rank: 'Adhyaksa Utama · Pimpinan Kejaksaan', echelon: 'Pimpinan', icon: 'star', title: 'Sidang Paripurna', kicker: 'Ujian Akhir Karier',
       desc: 'Hadapi ujian campuran dari seluruh jenjang. Buktikan penguasaan hukum dan kepemimpinanmu.',
       skill: 'Menguasai tugas, fungsi, struktur, dan etika Kejaksaan.'
     }
   ],
 
   ranks: [
-    { name: 'Ajun Jaksa', short: 'Ajun Jaksa', rank: 'Jaksa Ahli Pertama · III/b', echelon: 'Fungsional', desc: 'Jaksa tahap awal yang melaksanakan tugas penuntutan dan tugas lain sesuai penugasan.' },
-    { name: 'Kepala Cabang Kejaksaan Negeri', short: 'Kacabjari', rank: 'Jaksa Pratama · III/c', echelon: 'Eselon IV.a', desc: 'Memimpin cabang kejaksaan negeri di wilayah kerja yang ditetapkan.' },
-    { name: 'Kepala Kejaksaan Negeri', short: 'Kajari', rank: 'Jaksa Muda · III/d', echelon: 'Eselon III.a', desc: 'Memimpin Kejaksaan Negeri tipe A di wilayah kabupaten/kota.' },
-    { name: 'Wakil Kepala Kejaksaan Tinggi', short: 'Wakajati', rank: 'Jaksa Madya · IV/a', echelon: 'Eselon II.b', desc: 'Membantu Kepala Kejaksaan Tinggi mengoordinasikan penuntutan dan pengawasan.' },
-    { name: 'Kepala Kejaksaan Tinggi', short: 'Kajati', rank: 'Jaksa Utama Pratama · IV/b', echelon: 'Eselon II.a', desc: 'Memimpin Kejaksaan Tinggi di wilayah provinsi.' },
-    { name: 'Jaksa Agung Muda', short: 'JAM', rank: 'Jaksa Utama Muda · IV/c', echelon: 'Eselon I.a', desc: 'Memimpin bidang tertentu di Kejaksaan Agung, seperti Pidum, Pidsus, Datun, Intelijen, atau Pengawasan.' },
-    { name: 'Wakil Jaksa Agung', short: 'WJA', rank: 'Jaksa Utama Madya · IV/d', echelon: 'Eselon I.a', desc: 'Membantu Jaksa Agung dalam menjalankan tugas dan kewenangannya.' },
-    { name: 'Jaksa Agung Republik Indonesia', short: 'Jaksa Agung RI', rank: 'Pejabat Negara', echelon: 'Pimpinan', desc: 'Pimpinan tertinggi Kejaksaan Republik Indonesia; diangkat dan diberhentikan Presiden.' }
+    { name: 'Ajun Jaksa', short: 'Ajun Jaksa', rank: 'Muda Wira Jaksa · III/b', echelon: 'Fungsional', desc: 'Jaksa tahap awal yang melaksanakan tugas penuntutan dan tugas lain sesuai penugasan.' },
+    { name: 'Kepala Cabang Kejaksaan Negeri', short: 'Kacabjari', rank: 'Madya Wira Jaksa · III/c', echelon: 'Eselon IV.a', desc: 'Memimpin cabang kejaksaan negeri di wilayah kerja yang ditetapkan.' },
+    { name: 'Kepala Kejaksaan Negeri', short: 'Kajari', rank: 'Sena Wira Jaksa · III/d', echelon: 'Eselon III.a', desc: 'Memimpin Kejaksaan Negeri tipe A di wilayah kabupaten/kota.' },
+    { name: 'Wakil Kepala Kejaksaan Tinggi', short: 'Wakajati', rank: 'Adi Wira Jaksa · IV/a', echelon: 'Eselon II.b', desc: 'Membantu Kepala Kejaksaan Tinggi mengoordinasikan penuntutan dan pengawasan.' },
+    { name: 'Kepala Kejaksaan Tinggi', short: 'Kajati', rank: 'Nindya Wira Jaksa · IV/b', echelon: 'Eselon II.a', desc: 'Memimpin Kejaksaan Tinggi di wilayah provinsi.' },
+    { name: 'Jaksa Agung Muda', short: 'JAM', rank: 'Muda Pati Jaksa · IV/c', echelon: 'Eselon I.a', desc: 'Memimpin bidang tertentu di Kejaksaan Agung, seperti Pidum, Pidsus, Datun, Intelijen, atau Pengawasan.' },
+    { name: 'Wakil Jaksa Agung', short: 'WJA', rank: 'Madya Pati Jaksa · IV/d', echelon: 'Eselon I.a', desc: 'Membantu Jaksa Agung dalam menjalankan tugas dan kewenangannya.' },
+    { name: 'Jaksa Agung Republik Indonesia', short: 'Jaksa Agung RI', rank: 'Adhyaksa Utama', echelon: 'Pimpinan', desc: 'Pimpinan tertinggi Kejaksaan Republik Indonesia; diangkat dan diberhentikan Presiden.' }
   ],
 
   predikat: [
-    { min: 90, name: 'Adhyaksa Utama', desc: 'Penguasaan hukum, integritas, dan kepemimpinan luar biasa.' },
-    { min: 80, name: 'Adhyaksa Madya', desc: 'Kompetensi tinggi dengan pemahaman yang kuat.' },
-    { min: 70, name: 'Adhyaksa Muda', desc: 'Kompetensi baik; teruskan pengembangan diri.' },
+    { min: 90, name: 'Adhyaksa Teladan', desc: 'Penguasaan hukum, integritas, dan kepemimpinan luar biasa.' },
+    { min: 80, name: 'Adhyaksa Cakap', desc: 'Kompetensi tinggi dengan pemahaman yang kuat.' },
+    { min: 70, name: 'Adhyaksa Tumbuh', desc: 'Kompetensi baik; teruskan pengembangan diri.' },
     { min: 0, name: 'Perlu Pembinaan', desc: 'Pelajari kembali materi dan ulangi tahap yang lemah.' }
   ],
 
@@ -2010,6 +2010,7 @@ window.GAME_DATA = {
     { term: 'Pengawasan', tag: 'Bidang', def: 'Bidang yang mengawasi pelaksanaan tugas, kode etik, dan disiplin jaksa serta pegawai kejaksaan.' },
     { term: 'Tri Krama Adhyaksa', tag: 'Integritas', def: 'Tiga nilai dasar: Satya (kesetiaan pada kebenaran), Adhi (keutamaan), dan Wicaksana (bijaksana).' },
     { term: 'Jenjang Fungsional Jaksa', tag: 'Karier', def: 'Sembilan tingkat keahlian jaksa: Ajun Jaksa Madya, Ajun Jaksa, Jaksa Pratama, Jaksa Muda, Jaksa Madya, Jaksa Utama Pratama, Jaksa Utama Muda, Jaksa Utama Madya, dan Jaksa Utama.' },
+    { term: 'Pangkat Jaksa', tag: 'Karier', def: 'Menurut PP 46/2026: Yuana, Muda, Madya, dan Sena Wira Jaksa (III/a sampai III/d); Adi dan Nindya Wira Jaksa (IV/a dan IV/b); Muda, Madya, dan Nindya Pati Jaksa (IV/c sampai IV/e). Jaksa Agung berpangkat Adhyaksa Utama.' },
     { term: 'Eselon', tag: 'Karier', def: 'Tingkat jabatan struktural dalam birokrasi, dari Eselon I.a sampai Eselon V.a. Jaksa Agung adalah pejabat negara, bukan jabatan eselon.' },
     { term: 'KUHP 2023', tag: 'Hukum 2026', def: 'UU No. 1 Tahun 2023 tentang KUHP, berlaku 2 Januari 2026. Memuat Pasal 603–607 tentang korupsi dan pencucian uang, serta Pasal 45–49 tentang pertanggungjawaban korporasi.' },
     { term: 'KUHAP 2025', tag: 'Hukum 2026', def: 'UU No. 20 Tahun 2025 tentang KUHAP, berlaku 2 Januari 2026 dan mencabut UU No. 8 Tahun 1981. Mengatur pengakuan bersalah, keadilan restoratif, bukti elektronik, praperadilan, dan pemaafan hakim.' },
@@ -2064,26 +2065,26 @@ window.GAME_DATA = {
   material: {
     intro: 'Kejaksaan Republik Indonesia adalah lembaga pemerintah yang melaksanakan kekuasaan negara di bidang penuntutan serta kewenangan lain berdasarkan undang-undang (Pasal 2 UU No. 16 Tahun 2004 jo. UU No. 11 Tahun 2021).',
     career: [
-      { h: 'Ajun Jaksa', p: 'Jaksa Ahli Pertama, pangkat Ajun Jaksa (III/b). Titik awal karier fungsional jaksa di satuan kerja.' },
-      { h: 'Kacabjari', p: 'Kepala Cabang Kejaksaan Negeri, jabatan struktural Eselon IV.a; umumnya diisi Jaksa Pratama (III/c).' },
-      { h: 'Kajari', p: 'Kepala Kejaksaan Negeri tipe A, jabatan struktural Eselon III.a; diisi Jaksa Muda (III/d).' },
-      { h: 'Wakajati', p: 'Wakil Kepala Kejaksaan Tinggi, jabatan struktural Eselon II.b; diisi Jaksa Madya (IV/a).' },
-      { h: 'Kajati', p: 'Kepala Kejaksaan Tinggi, jabatan struktural Eselon II.a; diisi Jaksa Utama Pratama (IV/b).' },
-      { h: 'Jaksa Agung Muda', p: 'Jabatan struktural Eselon I.a; diisi Jaksa Utama Muda (IV/c) dan memimpin bidang di Kejaksaan Agung.' },
-      { h: 'Wakil Jaksa Agung', p: 'Jabatan struktural Eselon I.a; diisi Jaksa Utama Madya (IV/d) dan membantu Jaksa Agung.' },
-      { h: 'Jaksa Agung RI', p: 'Pejabat Negara dan pimpinan tertinggi Kejaksaan; diangkat dan diberhentikan oleh Presiden.' }
+      { h: 'Ajun Jaksa', p: 'Jaksa Ahli Pertama, pangkat Muda Wira Jaksa (III/b). Jenjang di bawahnya, Ajun Jaksa Madya, berpangkat Yuana Wira Jaksa (III/a).' },
+      { h: 'Kacabjari', p: 'Kepala Cabang Kejaksaan Negeri, jabatan struktural Eselon IV.a; umumnya diisi Madya Wira Jaksa (III/c).' },
+      { h: 'Kajari', p: 'Kepala Kejaksaan Negeri tipe A, jabatan struktural Eselon III.a; diisi Sena Wira Jaksa (III/d).' },
+      { h: 'Wakajati', p: 'Wakil Kepala Kejaksaan Tinggi, jabatan struktural Eselon II.b; diisi Adi Wira Jaksa (IV/a).' },
+      { h: 'Kajati', p: 'Kepala Kejaksaan Tinggi, jabatan struktural Eselon II.a; diisi Nindya Wira Jaksa (IV/b).' },
+      { h: 'Jaksa Agung Muda', p: 'Jabatan struktural Eselon I.a; diisi Muda Pati Jaksa (IV/c) dan memimpin bidang di Kejaksaan Agung.' },
+      { h: 'Wakil Jaksa Agung', p: 'Jabatan struktural Eselon I.a; diisi Madya Pati Jaksa (IV/d) dan membantu Jaksa Agung.' },
+      { h: 'Jaksa Agung RI', p: 'Pejabat Negara dan pimpinan tertinggi Kejaksaan, berpangkat Adhyaksa Utama; diangkat dan diberhentikan oleh Presiden.' }
     ],
     careerLadder: {
       functional: [
-        { rank: 'Ajun Jaksa Madya', gol: 'III/a', group: 'Jaksa Ahli Pertama' },
-        { rank: 'Ajun Jaksa', gol: 'III/b', group: 'Jaksa Ahli Pertama' },
-        { rank: 'Jaksa Pratama', gol: 'III/c', group: 'Jaksa Ahli Muda' },
-        { rank: 'Jaksa Muda', gol: 'III/d', group: 'Jaksa Ahli Muda' },
-        { rank: 'Jaksa Madya', gol: 'IV/a', group: 'Jaksa Ahli Madya' },
-        { rank: 'Jaksa Utama Pratama', gol: 'IV/b', group: 'Jaksa Ahli Madya' },
-        { rank: 'Jaksa Utama Muda', gol: 'IV/c', group: 'Jaksa Ahli Madya' },
-        { rank: 'Jaksa Utama Madya', gol: 'IV/d', group: 'Jaksa Ahli Utama' },
-        { rank: 'Jaksa Utama', gol: 'IV/e', group: 'Jaksa Ahli Utama' }
+        { rank: 'Ajun Jaksa Madya', gol: 'III/a', group: 'Jaksa Ahli Pertama · Yuana Wira Jaksa' },
+        { rank: 'Ajun Jaksa', gol: 'III/b', group: 'Jaksa Ahli Pertama · Muda Wira Jaksa' },
+        { rank: 'Jaksa Pratama', gol: 'III/c', group: 'Jaksa Ahli Muda · Madya Wira Jaksa' },
+        { rank: 'Jaksa Muda', gol: 'III/d', group: 'Jaksa Ahli Muda · Sena Wira Jaksa' },
+        { rank: 'Jaksa Madya', gol: 'IV/a', group: 'Jaksa Ahli Madya · Adi Wira Jaksa' },
+        { rank: 'Jaksa Utama Pratama', gol: 'IV/b', group: 'Jaksa Ahli Madya · Nindya Wira Jaksa' },
+        { rank: 'Jaksa Utama Muda', gol: 'IV/c', group: 'Jaksa Ahli Utama · Muda Pati Jaksa' },
+        { rank: 'Jaksa Utama Madya', gol: 'IV/d', group: 'Jaksa Ahli Utama · Madya Pati Jaksa' },
+        { rank: 'Jaksa Utama', gol: 'IV/e', group: 'Jaksa Ahli Utama · Nindya Pati Jaksa' }
       ],
       structural: [
         { position: 'Wakil Jaksa Agung · Jaksa Agung Muda · Kepala Badan', echelon: 'Eselon I.a' },

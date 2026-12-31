@@ -16,7 +16,7 @@
  *
  * 4. Menghitung ulang jawaban setiap teka-teki (scripts/check-puzzles.mjs).
  * 5. Menjaga agar jawaban terbaik tidak bisa ditebak dari panjang teksnya.
- * 6. Menjaga perkenalan tokoh: "Jaksa Muda" hanya untuk pangkat III/d, nama atau
+ * 6. Menjaga perkenalan tokoh: "Jaksa Muda" hanya untuk nama jenjang jabatan, nama atau
  *    jabatan tokoh tidak dijelaskan dua kali saat ia baru muncul, dan orang yang
  *    berbicara tampil sebagai tokoh, bukan kutipan di dalam narasi.
  *
@@ -93,9 +93,9 @@ for (const ch of D.chapters) {
   if (!ch.fp) problem(`${where}: fp kosong`);
   else if (chapterFps.has(ch.fp)) problem(`${where}: fp ganda`);
   chapterFps.add(ch.fp);
-  if (!ch.sig) problem(`${where}: sig kosong`);
-  else if (chapterSigs.has(ch.sig)) problem(`${where}: sig ganda`);
-  chapterSigs.add(ch.sig);
+  if (!ch.rules) problem(`${where}: rules kosong`);
+  else if (chapterSigs.has(ch.rules)) problem(`${where}: rules ganda`);
+  chapterSigs.add(ch.rules);
   targetOk(ch, where);
   (ch.routes || []).forEach((r) => targetOk(r, `${where} (rute)`));
   if (allBeats(ch).some((b) => b.who !== 'narrator' && b.who !== 'you' && !D.cast[b.who])) problem(`${where}: tokoh tidak dikenal`);
@@ -354,12 +354,12 @@ D.endings.forEach((e) => {
 });
 
 /* ---------- 6. perkenalan tokoh ---------- */
-// "Jaksa Muda" adalah pangkat (III/d). Huruf kecil berarti "jaksa yang masih
+// "Jaksa Muda" adalah nama jenjang jabatan. Huruf kecil berarti "jaksa yang masih
 // muda" dan mudah disalahpahami, jadi naskah memakai kata lain untuk itu.
 const YOUNG = /\b[Jj]aksa(-jaksa)? muda\b/;
 (function scan(value, where) {
   if (typeof value === 'string') {
-    if (YOUNG.test(value)) problem(`${where}: "jaksa muda" rancu dengan pangkat Jaksa Muda (III/d), pakai "jaksa baru" atau kata lain`);
+    if (YOUNG.test(value)) problem(`${where}: "jaksa muda" rancu dengan jenjang Jaksa Muda, pakai "jaksa baru" atau kata lain`);
   } else if (value && typeof value === 'object') {
     Object.keys(value).forEach((k) => scan(value[k], `${where}/${value[k] && value[k].id ? value[k].id : k}`));
   }

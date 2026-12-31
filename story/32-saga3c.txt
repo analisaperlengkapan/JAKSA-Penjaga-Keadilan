@@ -13,7 +13,7 @@ vania | Vania Kristanti | VK | Kepala Kepatuhan · PT Koinara Digital Aset | Kep
 @@END
 
 // ---------------------------------------------------------------------
-@@ACT 16 | Dinding yang Berlubang | Surat dari sel sembilan, dan sipir yang jatuh di tangga | Kepala Kejaksaan Tinggi · Jaksa Utama Muda · Kejati Nusa Karya
+@@ACT 16 | Dinding yang Berlubang | Surat dari sel sembilan, dan sipir yang jatuh di tangga | Kepala Kejaksaan Tinggi · Muda Pati Jaksa · Kejati Nusa Karya
 @summary Tiga bulan sebagai Kajati definitif: koordinasi lintas lembaga, rehabilitasi atau penuntutan, aset kripto, dan benang yang menghubungkan api di Waringin, menara di Tanjung Sela, dan bom di Simpang Lima.
 @promote Plt. Kajati didefinitifkan di kursi yang sama, sebuah pengecualian yang tertulis di SK: berlaku selama perkara Gubernur berjalan. Kamu Kepala Kejaksaan Tinggi Nusa Karya, membawahi semua Kejari di provinsi ini.
 @jenjang kajati

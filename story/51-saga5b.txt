@@ -12,7 +12,7 @@ jaksabaru | Jaksa Baru | JB | Baru lulus pendidikan jaksa | Baru Dilantik | #b99
 @@END
 
 // ---------------------------------------------------------------------
-@@ACT 23 | Kursi Kosong | Selembar surat, dan seorang dokter yang harus menandatanganinya malam ini | Pelaksana Tugas Jaksa Agung · Jaksa Utama · Kejaksaan Agung
+@@ACT 23 | Kursi Kosong | Selembar surat, dan seorang dokter yang harus menandatanganinya malam ini | Pelaksana Tugas Jaksa Agung · Nindya Pati Jaksa · Kejaksaan Agung
 @summary Presiden jatuh sakit. Sebuah surat keterangan medis sudah ditulis sebelum pemeriksaan, dan cairan infus Presiden diganti.
 @promote Jaksa Agung Arief Wicaksono mundur. Presiden menunjukmu sebagai Pelaksana Tugas Jaksa Agung.
 @jenjang plt_ja
@@ -282,9 +282,9 @@ narrator @-: Kamu menanyakannya hari Minggu. Ibu tidak perlu berpikir.
 ibu @telepon: Dibuka jahitannya. Kainnya tidak salah apa-apa.
 
 // ---------------------------------------------------------------------
-@@ACT 24 | Mahkota | Kemenangan yang terasa terlalu cepat | Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung
+@@ACT 24 | Mahkota | Kemenangan yang terasa terlalu cepat | Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung
 @summary Kamu menjadi Jaksa Agung. Wakil Presiden menghadapi proses pemberhentian, dan direktur Kanopi Advisory mencoba pulang dengan paspor diplomatik.
-@promote Presiden mengangkatmu sebagai Jaksa Agung Republik Indonesia.
+@promote Presiden mengangkatmu sebagai Jaksa Agung Republik Indonesia, dengan pangkat Adhyaksa Utama. Sebagai pejabat negara, kamu dibebaskan sementara dari jabatan fungsional jaksa.
 @jenjang ja
 // ---------------------------------------------------------------------
 

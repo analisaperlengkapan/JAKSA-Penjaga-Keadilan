@@ -19,6 +19,13 @@ const joinList = (a) => a.length < 2 ? a.join('') : a.length === 2 ? a.join(' da
 
 // Setiap pemecah mengembalikan awalan opsi yang benar.
 const SOLVERS = {
+  1002: ({ rows, note }) => {
+    const at = (r) => dayOf(r[1]) * 1440 + clock(r[2]);
+    const basis = rows.find((r) => r[0].toLowerCase() === note.match(/dasarnya: "([^"]+)"/)[1]);
+    if (!basis) throw new Error('dokumen dasar tidak ada di tabel');
+    const early = rows.filter((r) => r !== basis && !/^Laporan polisi/.test(r[0]) && at(r) < at(basis));
+    return only(early, 'dokumen yang mendahului dasarnya')[0].replace(/ motor$/, '');
+  },
   1103: ({ rows, note }) => {
     const ratio = rows.map((r) => num(r[1]) / num(r[0]));
     if (ratio.some((x) => Math.abs(x - ratio[0]) > 1e-9)) throw new Error('perbandingan timbangan tidak tetap');

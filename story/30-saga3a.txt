@@ -19,7 +19,7 @@ tiara | Tiara Puspita | TP | Relawan Posko Pengungsi · Lembah Hijau | Relawan |
 @flags b_akta_berkah b_merpati_jejak b_hash_arisan wibisono_disidik merpati_2 bagas_pulih nur_bertahan aset_diblokir danakilat_curiga b_email_kael b_saham_snp b_bw_baskara b_tunas_jaringan b_reza_bocor kael_dpo baskara_dicatat berkas_utuh solar_snp b_hgu_kemuning hgu_diperiksa darmi_dimaafkan pilkada_bersih aldo_saksi b_pkdd_kemuning pkdd_dilaporkan serah_terima_rapi
 
 // ---------------------------------------------------------------------
-@@ACT 11 | Debitur Hantu | Enam ratus empat puluh miliar, dan tidak satu cicilan pun | Asisten Tindak Pidana Khusus · Jaksa Madya · Kejati Nusa Karya
+@@ACT 11 | Debitur Hantu | Enam ratus empat puluh miliar, dan tidak satu cicilan pun | Asisten Tindak Pidana Khusus · Adi Wira Jaksa · Kejati Nusa Karya
 @promote Setahun memimpin Kejari Bukit Kemuning, lalu promosi ke tingkat provinsi atas usul Kajati Endah Larasati: Asisten Tindak Pidana Khusus Kejaksaan Tinggi Nusa Karya. Kamu pindah ke Bandar Karya, ibu kota provinsi, dan kini menyupervisi perkara belasan Kejari.
 @jenjang aspidsus
 // ---------------------------------------------------------------------
@@ -314,8 +314,8 @@ narrator: Endah menyalakan lampu. Butuh beberapa detik sebelum ia mau berbalik m
 < you: Perkaranya selesai, Bu. Semua terdakwanya sudah diputus.
 
 // ---------------------------------------------------------------------
-@@ACT 12 | Tenda yang Tak Pernah Tiba | Lembah yang tertimbun, dan bantuan yang lengkap di atas kertas | Asisten Tindak Pidana Khusus · Jaksa Utama Pratama · Kejati Nusa Karya
-@promote Kenaikan pangkat: Jaksa Madya menjadi Jaksa Utama Pratama. Jabatanmu tetap Aspidsus Nusa Karya. Perkara berikutnya akan menguji apakah pangkat baru membuatmu lebih berani atau lebih berhati-hati.
+@@ACT 12 | Tenda yang Tak Pernah Tiba | Lembah yang tertimbun, dan bantuan yang lengkap di atas kertas | Asisten Tindak Pidana Khusus · Nindya Wira Jaksa · Kejati Nusa Karya
+@promote Kenaikan pangkat: Adi Wira Jaksa menjadi Nindya Wira Jaksa. Jabatanmu tetap Aspidsus Nusa Karya. Perkara berikutnya akan menguji apakah pangkat baru membuatmu lebih berani atau lebih berhati-hati.
 @jenjang aspidsus
 // ---------------------------------------------------------------------
 

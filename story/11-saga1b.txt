@@ -15,7 +15,7 @@ kurir | Petugas Ekspedisi | PE | Petugas loket agen ekspedisi Waringin | Agen Ek
 @@END
 
 // ---------------------------------------------------------------------
-@@ACT 4 | Surat Merpati | Pengirim tanpa nama yang tahu terlalu banyak | Jaksa Fungsional Seksi Tindak Pidana Khusus · Ajun Jaksa · Kejari Waringin
+@@ACT 4 | Surat Merpati | Pengirim tanpa nama yang tahu terlalu banyak | Jaksa Fungsional Seksi Tindak Pidana Khusus · Muda Wira Jaksa · Kejari Waringin
 @promote Rotasi antarseksi: Kajari Endah memindahkanmu dari Seksi Tindak Pidana Umum ke Seksi Tindak Pidana Khusus Kejari Waringin. Dari perkara orang kecil ke perkara uang negara, dari menuntut ke menyidik.
 @jenjang pidsus
 // ---------------------------------------------------------------------
@@ -357,7 +357,7 @@ ibu @telepon: Oh. Itu namanya jadi ibu-ibu.
 narrator: Sebulan setelah pelantikan, telepon kos itu berdering lagi. Bukan hari Minggu, dan bukan pukul delapan.
 
 // ---------------------------------------------------------------------
-@@ACT 5 | Api di Gudang Bukti | Telepon pukul dua pagi, dan dua perkara yang ingin dilupakan seseorang | Kepala Subseksi Penyidikan dan Pengendalian Operasi · Ajun Jaksa · Kejari Waringin
+@@ACT 5 | Api di Gudang Bukti | Telepon pukul dua pagi, dan dua perkara yang ingin dilupakan seseorang | Kepala Subseksi Penyidikan dan Pengendalian Operasi · Muda Wira Jaksa · Kejari Waringin
 @promote Promosi pertama ke jabatan struktural: Kepala Subseksi Penyidikan dan Pengendalian Operasi pada Seksi Tindak Pidana Khusus Kejari Waringin. Biasanya promosi datang bersama surat pindah; kali ini Kajari Endah mengusulkan kamu tetap di Waringin sampai banding perkara desa selesai. Untuk pertama kalinya, kamu bertanggung jawab atas kerja orang lain.
 @jenjang kasubsi
 // ---------------------------------------------------------------------
@@ -620,8 +620,8 @@ narrator: Baru di anak tangga ketiga kamu berhenti. Kamu mencoba mengingat kapan
 @time Tahun 3 · Bulan ke-7
 @bg office
 @focus Mutasi dan promosi sebagai bagian pembinaan karier jaksa.
-@note Kamu dipromosikan menjadi Kepala Seksi Tindak Pidana Khusus Kejari Tanjung Sela dengan pangkat Jaksa Pratama. Tanjung Sela: kota pelabuhan, tambang nikel, dan sungai yang berubah warna.
-narrator: SK mutasi datang lewat surat elektronik pada Jumat sore. Kepala Seksi Tindak Pidana Khusus, Kejaksaan Negeri Tanjung Sela. Pangkat Jaksa Pratama.
+@note Kamu dipromosikan menjadi Kepala Seksi Tindak Pidana Khusus Kejari Tanjung Sela dengan pangkat Madya Wira Jaksa. Tanjung Sela: kota pelabuhan, tambang nikel, dan sungai yang berubah warna.
+narrator: SK mutasi datang lewat surat elektronik pada Jumat sore. Kepala Seksi Tindak Pidana Khusus, Kejaksaan Negeri Tanjung Sela. Pangkat Madya Wira Jaksa.
 dimas: Kasi Pidsus! Tiga tahun lalu kamu masih bingung membedakan SPDP dan SKPP. Jangan lupa saya waktu kamu jadi Jaksa Agung.
 you: Kalau itu terjadi, kamu yang saya suruh memfotokopi putusan.
 dimas: Seratus dua belas halaman?
@@ -681,7 +681,7 @@ Kamu menerima amplop dari pengacara Darto. Rekaman CCTV pos satpam sampai ke Bid
 @wear you-sipil
 epi narrator: Pemeriksanya memutar rekaman itu tanpa suara. Sebelas detik. Satpam yang baru masuk jaga, laci pos yang ditarik, dan kamu, yang menoleh ke kanan dan ke kiri dulu.
 epi you: Perkaranya sudah selesai waktu itu. Tidak ada yang saya jual.
-epi pemeriksa: Kami tidak menanyakan harganya. Kami menanyakan kenapa Saudara menoleh.
+epi pemeriksa: Kami tidak menanyakan harganya. Kami menanyakan kenapa Saudara menoleh. (menggeser selembar formulir) Saudara berhak membela diri di depan Majelis Kehormatan Jaksa. Kolomnya cukup panjang. Biasanya orang mengisinya sampai habis.
 @place Kejari Waringin · Ruang Jaksa
 @time Hari terakhir
 epi dimas: (memegangkan kardus, tidak tahu harus memandang ke mana) Kamu bisa bilang kepada saya. Ibumu sakit? Kamu punya utang?
@@ -707,7 +707,7 @@ epi pk: Tadi dia meminta saya melepas jaket dinas. Katanya semua yang ada lamban
 epi yoga: Gudang pamannya kosong. Sudah kosong dari sore. Kita tidak dapat apa-apa, Pak.
 @place Kejari Waringin · Ruang Kepala Kejaksaan Negeri
 @time Dua bulan kemudian
-epi endah: Keputusan etiknya sudah turun. Kamu tidak dipecat. Kamu hanya tidak boleh lagi memegang perkara orang. (diam sebentar) Kalau kamu bertanya kepada saya, itu lebih berat.
+epi endah: Sanksi kode perilakunya sudah turun. Kamu tidak dipecat. Dua puluh empat bulan kamu dilepas dari jabatan jaksa. Kamu tetap masuk kantor, tetapi tidak memegang perkara siapa pun. (diam sebentar) Kalau kamu bertanya kepada saya, itu lebih berat.
 epi narrator: Bagas pindah sekolah sebelum ujian. Surat dari sekolahnya yang lama masih datang ke mejamu, karena di kolom "orang dewasa yang bisa dihubungi" dulu ia menulis namamu.
 
 @@ENDING jalan_lintas | Jalan Lintas | early

@@ -6,6 +6,9 @@
 
   // [pola nama tempat, latar siang, latar malam]. Aturan pertama yang cocok dipakai, jadi yang khusus ditulis lebih dulu.
   var PLACE = [
+    // Diklat pembentukan jaksa.
+    [/Badiklat.*(Kelas|Sidang Semu)/, 'kelas'],
+    [/Badiklat.*Asrama/, 'kos', 'kos-malam'],
     // Kendaraan dan jalan.
     [/^Mobil/, 'mobil', 'mobil-malam'],
     [/^Bus /, 'bus'],
@@ -223,23 +226,24 @@
   // Potret tokoh utama per jabatan: [pola jabatan bab, berkas]. Pola pertama yang cocok dipakai.
   // Pelaksana tugas tetap memakai lambang jabatan definitifnya.
   var RANKS = [
-    [/^Calon Jaksa/, 'you-calon'],
+    [/^Calon Jaksa · Siswa PPPJ/, 'you-calon'], // tanda siswa hanya selama diklat
+    [/^Calon Jaksa/, 'you-capeg'], // satu balok, tulisan KEJAKSAAN RI
     [/^Jaksa Agung Republik/, 'you-3-ja'],
     [/^Wakil Jaksa Agung|^Pelaksana Tugas Jaksa Agung ·/, 'you-3-waja'],
     [/^Jaksa Agung Muda/, 'you-2-jam'],
-    [/^(Direktur|Pelaksana Tugas Jaksa Agung Muda).*Jaksa Utama Madya/, 'you-2-dirdik2'],
+    [/^(Direktur|Pelaksana Tugas Jaksa Agung Muda).*Madya Pati Jaksa/, 'you-2-dirdik2'],
     [/^Direktur/, 'you-2-dirdik'],
-    [/^Pelaksana Tugas Kepala Kejaksaan Tinggi · Jaksa Utama Muda/, 'you-2-plt'],
+    [/^Pelaksana Tugas Kepala Kejaksaan Tinggi · Muda Pati Jaksa/, 'you-2-plt'],
     [/^Kepala Kejaksaan Tinggi/, 'you-2-kajati'],
     [/Kejaksaan Tinggi.*Kepulauan Sagara/, 'you-2-sagara'],
     [/Kejaksaan Tinggi/, 'you-2-wakajati'],
-    [/^Asisten.*Jaksa Utama Pratama/, 'you-2-aspidsus'],
+    [/^Asisten.*Nindya Wira Jaksa/, 'you-2-aspidsus'],
     [/^Asisten/, 'you-2'],
     [/^Kepala Kejaksaan Negeri/, 'you-kajari'],
-    [/· Jaksa Muda ·/, 'you-kasi2'],
+    [/· Sena Wira Jaksa ·/, 'you-kasi2'],
     [/^Kepala Seksi/, 'you-kasi'],
     [/^Kepala Subseksi/, 'you-kasubsi'],
-    [/· Ajun Jaksa ·/, 'you-ajun']
+    [/· Muda Wira Jaksa ·/, 'you-ajun']
   ];
   // Pakaian khusus per bab atau per akhir cerita, selebihnya PDH.
   // - Sidang pidana: toga untuk penuntut umum dan advokat.
@@ -263,7 +267,7 @@
     harun: wear({ 'harun-sipil': [1452] }),
     johan: wear({ 'johan-tahanan': [4404] }),
     reza: wear({ 'reza-2': [2406] }), // sesudah tidak lagi menjabat Kepala Seksi Intelijen
-    dimas: wear({ 'dimas-calon': [1100], 'dimas-5': [4251, 4202, 4203, 4204, 'sahabat_dilindungi'] }), // ditahan sesudah malam di atap
+    dimas: wear({ 'dimas-capeg': [1100], 'dimas-calon': [1001, 1002, 1003], 'dimas-5': [4251, 4202, 4203, 4204, 'sahabat_dilindungi'] }), // ditahan sesudah malam di atap
     wibisono: wear({ 'wibisono-rawat': [2304] }),
     teddy: wear({ 'teddy-tahanan': [4304, 'palu_dibeli'] }),
     heru: wear({ 'heru-sipil': [4404] }),

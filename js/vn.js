@@ -174,27 +174,7 @@
     (list || []).forEach(function (f) { if (f && state.flags.indexOf(f) === -1) state.flags.push(f); });
   }
   function pct() { return state.maxScore > 0 ? state.score / state.maxScore : 0; }
-  function statValue(key) {
-    if (key === 'I') return state.integrity;
-    if (key === 'L') return state.leadership;
-    if (key === 'T') return state.threat;
-    if (key === 'P') return pct();
-    return 0;
-  }
-  function check(cond) {
-    if (!cond) return true;
-    var i;
-    if (cond.all) for (i = 0; i < cond.all.length; i += 1) if (!hasFlag(cond.all[i])) return false;
-    if (cond.none) for (i = 0; i < cond.none.length; i += 1) if (hasFlag(cond.none[i])) return false;
-    if (cond.any) for (i = 0; i < cond.any.length; i += 1) if (!cond.any[i].some(hasFlag)) return false;
-    if (cond.min) for (var k in cond.min) if (Object.prototype.hasOwnProperty.call(cond.min, k) && statValue(k) < cond.min[k]) return false;
-    if (cond.max) for (var m in cond.max) if (Object.prototype.hasOwnProperty.call(cond.max, m) && statValue(m) > cond.max[m]) return false;
-    if (cond.count) for (i = 0; i < cond.count.length; i += 1) {
-      var g = cond.count[i];
-      if (g.flags.filter(hasFlag).length < g.n) return false;
-    }
-    return true;
-  }
+  function check(cond) { return window.VN_RULES.holds(cond, state); }
   function isClue(f) { return !!(D.clues && D.clues[f]); }
   // Alasan sebuah opsi terkunci: kurang bukti, kurang dipercaya (integritas), atau tim belum siap
   // (kepemimpinan). Kosong berarti opsi itu tidak perlu diketahui pemain.
@@ -212,10 +192,7 @@
   // Adegan bab terbagi menjadi bagian: open (pembuka), react (reaksi atas pilihan),
   // lead (sambungan sebelum keputusan berikutnya), dan tail (penutup).
   function beatsOf(ch, seg) {
-    var choice = choicesOf(ch)[state.decision];
-    var opt = choice && choice.options[state.outcome];
-    var list = seg === 'react' ? opt && opt.react : seg === 'lead' ? choice && choice.lead : seg === 'tail' ? ch.tail : ch.beats;
-    return (list || []).filter(function (b) { return check(b.if); });
+    return window.VN_SAVE.beats(ch, state, seg);
   }
   function allBeats(ch) {
     var out = ch.beats.concat(ch.tail || []);
@@ -258,19 +235,22 @@
     return j;
   }
   var PANGKAT = [
-    ['Pejabat Negara', { stars: 4 }],
-    ['Jaksa Utama Pratama', { flowers: 3 }],
-    ['Jaksa Utama Madya', { stars: 2 }],
-    ['Jaksa Utama Muda', { stars: 1 }],
-    ['Jaksa Utama', { stars: 3 }],
-    ['Jaksa Madya', { flowers: 2 }],
-    ['Jaksa Muda', { flowers: 1 }],
-    ['Jaksa Pratama', { bars: 3 }],
-    ['Ajun Jaksa Madya', { bars: 1 }],
-    ['Ajun Jaksa', { bars: 2 }],
-    ['CPNS', { cadet: true }]
+    ['Adhyaksa Utama', { stars: 4 }],
+    ['Nindya Pati Jaksa', { stars: 3 }],
+    ['Madya Pati Jaksa', { stars: 2 }],
+    ['Muda Pati Jaksa', { stars: 1 }],
+    ['Nindya Wira Jaksa', { flowers: 3 }],
+    ['Adi Wira Jaksa', { flowers: 2 }],
+    ['Sena Wira Jaksa', { flowers: 1 }],
+    ['Madya Wira Jaksa', { bars: 3 }],
+    ['Muda Wira Jaksa', { bars: 2 }],
+    ['Yuana Wira Jaksa', { bars: 1 }],
+    ['Penata Muda', { bars: 1, office: true }],
+    ['Siswa PPPJ', { cadet: true }]
   ];
+  // Nama pangkat menurut Pasal 17 dan 18 PP 46/2026.
   // Tanda pangkat PDH menurut Lampiran II Peraturan Kejaksaan Nomor 4 Tahun 2021 (hlm. 77-96).
+  // Calon jaksa belum memakai tulisan JAKSA: tandanya tanda Tata Usaha, KEJAKSAAN RI. Tanda siswa hanya selama diklat.
   // Lis merah = tanda pangkat komando: Jaksa Agung, Wakil Jaksa Agung, Kajati, Wakajati, dan Kajari.
   // Pelaksana Tugas tetap memakai tanda pangkat dari jabatan definitifnya.
   var KOMANDO = /^(Kepala Kejaksaan|Wakil Kepala Kejaksaan|Pelaksana Tugas Kepala Kejaksaan Tinggi|Wakil Jaksa Agung|Pelaksana Tugas Jaksa Agung(?! Muda)|Jaksa Agung(?! Muda))/;
@@ -285,7 +265,7 @@
     var b = info.spec;
     if (b.cadet) return 'tanda siswa PPPJ, dasar hitam berlis kuning';
     var t = b.bars ? b.bars + ' balok kuning' : b.flowers ? b.flowers + ' melati kuning' : b.stars + ' bintang emas bersudut tiga';
-    return t + (info.komando ? ', lis merah tanda pangkat komando' : ', lis coklat tua');
+    return t + (info.komando ? ', lis merah tanda pangkat komando' : ', lis coklat tua') + (b.office ? ', tulisan KEJAKSAAN RI' : '');
   }
   // Dasar tanda pangkat digambar oleh CSS (.pangkat), bukan SVG: mode gelap paksa membalik isian SVG yang gelap.
   function badgeSvg(rank) {
@@ -304,7 +284,7 @@
     if (s.stars) for (i = 0, n = s.stars; i < n; i += 1) body += star(20, (n === 4 ? 25.4 : 27.5) - (n - 1) * 5.2 + i * 10.4, 6.6);
     return '<span class="pangkat' + (info.komando ? ' is-komando' : '') + '"><svg viewBox="0 0 40 56" aria-hidden="true" focusable="false">' +
       (s.stars ? '' : logo(20, 10.2, 5.4)) + body +
-      '<text x="20" y="51" text-anchor="middle" font-family="Arial Narrow, Arial, sans-serif" font-weight="700" font-size="7.4" textLength="20" lengthAdjust="spacingAndGlyphs" fill="' + (s.stars ? '#f3dfa0' : '#e9bd22') + '">JAKSA</text></svg></span>';
+      '<text x="20" y="51" text-anchor="middle" font-family="Arial Narrow, Arial, sans-serif" font-weight="700" font-size="' + (s.office ? 5 : 7.4) + '" textLength="' + (s.office ? 30 : 20) + '" lengthAdjust="spacingAndGlyphs" fill="' + (s.stars ? '#f3dfa0' : '#e9bd22') + '">' + (s.office ? 'KEJAKSAAN RI' : 'JAKSA') + '</text></svg></span>';
   }
   // Logo Kejaksaan yang disederhanakan: timbangan dan pedang di dalam padi dan kapas.
   function logo(cx, cy, r) {
@@ -1093,6 +1073,7 @@
     else {
       var target = byId[exit.next];
       if (!target) label = 'Lanjut';
+      else if (target.prolog) label = 'Lanjutkan Prolog';
       else if (target.saga !== ch.saga || (ch.prolog && !target.prolog)) label = 'Masuk Saga ' + roman(target.saga);
       else if (target.branch) label = 'Masuk Cabang';
       else if (ch.branch) label = 'Kembali ke Alur Utama · Bab ' + pad(mainNumber(target.id), 3);
@@ -1741,7 +1722,11 @@
       return;
     }
     if (state.phase === 'choice') { els.chapter.hidden = true; showChoice(); return; }
-    if (state.phase === 'dialogue') { els.chapter.hidden = true; renderBeat(); return; }
+    if (state.phase === 'dialogue') {
+      els.chapter.hidden = true;
+      if (beatsOf(ch, state.seg).length) renderBeat(); else endSeg();
+      return;
+    }
     showChapterCard();
   }
 

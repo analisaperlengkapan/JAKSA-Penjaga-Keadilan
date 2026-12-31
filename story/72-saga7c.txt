@@ -4,7 +4,7 @@
 // =====================================================================
 
 // ---------------------------------------------------------------------
-@@ACT 32 | Akar dan Kanopi | Dunia tanpa korupsi, atau dunia yang masih bisa mengoreksi dirinya | Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung
+@@ACT 32 | Akar dan Kanopi | Dunia tanpa korupsi, atau dunia yang masih bisa mengoreksi dirinya | Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung
 @summary Hari pemungutan suara Konvensi. Saksi kunci di podium, penembak di balkon, Ketua Dewan Kanopi di ruang tunggu, dan pilihan terakhir tentang apa yang kamu wariskan.
 @jenjang ja
 // ---------------------------------------------------------------------
