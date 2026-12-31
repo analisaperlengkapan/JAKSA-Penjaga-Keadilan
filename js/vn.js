@@ -983,10 +983,21 @@
     var opt = choice && choice.options[t[2]];
     return opt ? { ch: ch, choice: choice, opt: opt } : null;
   }
+  // Keputusan di cabang yang sekarang tertutup bagi pemain ini tetap tercatat, tetapi tidak
+  // bisa diulang: penanda sebelum keputusan itu tidak lagi mengizinkan masuk ke babnya.
+  function canRewind(n) {
+    var t = state.trail[n];
+    if (!decisionAt(n)) return false;
+    return !window.VN_SAVE || window.VN_SAVE.canEnter(t[0], state.flags.slice(0, t[8]));
+  }
+  function lastRewindable() {
+    for (var n = state.trail.length - 1; n >= 0; n -= 1) if (canRewind(n)) return n;
+    return -1;
+  }
   // Kembalikan status ke saat keputusan ke-n belum diambil. Semua yang terjadi sesudahnya dibatalkan.
   function rewind(n) {
     var t = state.trail[n];
-    if (!decisionAt(n)) return;
+    if (!canRewind(n)) return;
     clearInterval(typeTimer);
     typing = false;
     clearAuto();
@@ -1248,7 +1259,7 @@
         sagaScoresHtml() +
         '<p class="end-closing">' + fmt(D.closing) + '</p>' +
         '<div class="end-actions">' +
-          (decisionAt(state.trail.length - 1) ? '<button class="btn btn-gold" id="end-undo" type="button">Kembali ke Keputusan Terakhir</button>' : '') +
+          (lastRewindable() !== -1 ? '<button class="btn btn-gold" id="end-undo" type="button">Kembali ke Keputusan Terakhir</button>' : '') +
           (state.trail.length > 1 ? '<button class="btn" id="end-trail" type="button">Pilih Keputusan Lain</button>' : '') +
           '<button class="btn" id="end-restart" type="button">Mulai dari Awal</button>' +
           (finished.saga > 1 ? '<button class="btn" id="end-saga" type="button">Ulangi Saga ' + roman(finished.saga) + '</button>' : '') +
@@ -1259,7 +1270,7 @@
     showScreen('screen-end');
     sound(e.kind === 'early' ? 'gavel' : 'fanfare');
     if ($('end-trail')) $('end-trail').onclick = function () { logView = 'choices'; openCodex('log'); };
-    if ($('end-undo')) $('end-undo').onclick = function () { rewind(state.trail.length - 1); };
+    if ($('end-undo')) $('end-undo').onclick = function () { rewind(lastRewindable()); };
     $('end-restart').onclick = function () { askName(1); };
     if ($('end-saga')) $('end-saga').onclick = function () { askName(finished.saga); };
     $('end-collection').onclick = function () { openSheet('endings'); };
@@ -1489,12 +1500,12 @@
     if (logView === 'choices') {
       return head + (total ? '<p class="empty">Salah pilih? Kembali ke salah satu keputusan ini. Semua yang terjadi sesudahnya akan dimainkan ulang.</p>' +
         made.map(function (d, n) {
-          return d ? '<article class="log-pick"><small>' + esc(whereOf(d.ch)) + ' · ' + fmt(d.ch.title) + '</small><p>' + fmt(d.choice.prompt) + '</p><p class="log-mine"><b>Pilihanmu</b>' + fmt(d.opt.label) + '</p>' + againHtml(n) + '</article>' : '';
+          return d ? '<article class="log-pick"><small>' + esc(whereOf(d.ch)) + ' · ' + fmt(d.ch.title) + '</small><p>' + fmt(d.choice.prompt) + '</p><p class="log-mine"><b>Pilihanmu</b>' + fmt(d.opt.label) + '</p>' + (canRewind(n) ? againHtml(n) : '<p class="empty">Bab ini sudah tertutup oleh pilihanmu sebelumnya, jadi keputusannya tidak bisa diulang.</p>') + '</article>' : '';
         }).reverse().join('') : '<p class="empty">Belum ada keputusan yang bisa diulang.</p>');
     }
     return head + (state.log.length ? state.log.map(function (it) {
       var who = it.k === 'choice' ? 'Pilihan' : it.k === 'outcome' ? 'Keputusan' : it.w === 'narrator' ? 'Narasi' : it.w === 'you' ? state.name : castOf(it.w).name + (it.v ? ' · ' + VIA[it.v] : '');
-      return '<div class="log-item is-' + it.k + '"><strong>' + esc(who) + '</strong>' + esc(it.t) + (it.c != null && made[it.c] ? againHtml(it.c) : '') + '</div>';
+      return '<div class="log-item is-' + it.k + '"><strong>' + esc(who) + '</strong>' + esc(it.t) + (it.c != null && canRewind(it.c) ? againHtml(it.c) : '') + '</div>';
     }).join('') : '<p class="empty">Riwayat muncul setelah kamu mulai membaca.</p>');
   }
   function againHtml(n) { return '<div class="log-again"><button type="button" data-again="' + n + '">Ulangi dari sini</button></div>'; }

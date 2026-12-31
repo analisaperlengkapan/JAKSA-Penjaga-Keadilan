@@ -475,11 +475,17 @@
     return true;
   }
 
+  // Bolehkah bab ini dimasuki dengan penanda sebanyak itu? Dipakai juga oleh Ulangi.
+  function canEnter(id, flags) {
+    var rule = CLOSED[id];
+    return !rule || (flags || []).indexOf(rule.needs) !== -1;
+  }
+
   // Keluar dari cabang yang sekarang tertutup: jawaban di cabang itu dibatalkan, lalu
   // cerita dilanjutkan dari bab sesudahnya.
   function leaveClosedBranch(s, byId) {
     var rule = CLOSED[s.chapter];
-    if (!rule || !byId[rule.next] || !Array.isArray(s.flags) || s.flags.indexOf(rule.needs) !== -1) return false;
+    if (!rule || !byId[rule.next] || !Array.isArray(s.flags) || canEnter(s.chapter, s.flags)) return false;
     if (['chapter', 'dialogue', 'choice', 'outcome'].indexOf(s.phase) === -1) return false;
     var ch = byId[s.chapter];
     var first = chapterTrailStart(s, ch);
@@ -563,6 +569,7 @@
     resolve: resolve,
     chapterChanged: chapterChanged,
     epilogueSignature: epilogueSignature,
+    canEnter: canEnter,
     migrate: migrate,
     prepareResume: prepareResume
   };

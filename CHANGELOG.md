@@ -85,6 +85,7 @@ petunjuk kepada bawahannya.
 - Beberapa adegan di Saga II, III, V, dan VI kini mengikuti pilihan sebelumnya. Orang
   yang sudah pulang, ditahan, atau meninggal tidak lagi muncul seolah belum terjadi apa-apa.
   Simpanan yang sudah melewati pilihan itu ikut mendapat akibatnya.
+  Bab Rumah Aman yang sudah tertutup tidak lagi bisa dibuka dari Riwayat.
 - Sidang Mahkamah Konstitusi memberi jawaban yang sesuai dengan bukti yang kamu punya.
 - Mengetuk dialog dua kali dengan cepat tidak lagi ikut memilih jawaban yang baru muncul
   di bawah jari.

@@ -162,6 +162,8 @@ tetap kecil.
 Bila versi baru menambah flag pada opsi yang sudah pernah dipilih, `migrate()` di
 `js/vn-save.js` memasangnya ke simpanan lama tepat di batas keputusan itu dan menggeser
 batas keputusan sesudahnya, supaya `rewind(n)` tetap memotong di titik yang benar.
+Cabang yang kini butuh flag dicatat di `CLOSED`. Simpanan yang berada di dalamnya tanpa flag
+itu dipindah ke bab sesudahnya, dan keputusannya di Riwayat tampil tanpa tombol Ulangi.
 
 ### Gambar
 

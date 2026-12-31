@@ -836,4 +836,27 @@ S.migrate(stillOpen, byId);
 S.prepareResume(stillOpen, byId, 'defd75fefa91', D.build);
 assert.equal(stillOpen.chapter, 5352, 'Rumah Aman tertutup bagi pemain yang melindungi Kirana');
 
+// Simpanan yang sudah MELEWATI Rumah Aman: keputusannya tetap tercatat, tetapi awalan
+// penandanya tidak mengizinkan masuk lagi, jadi Ulangi harus menolaknya.
+const passed = laterFixture({
+  build: 'defd75fefa91',
+  chapter: 5305,
+  flags: ['awal', 'rumah_aman_selamat'],
+  visited: [5304, 5352, 5305],
+  trail: [
+    [5304, 0, 2, 20, 30, 60, 50, 60, 1, 1, 0, 0, 0],
+    [5352, 0, 0, 21, 40, 60, 50, 60, 1, 2, 1, 0, 0]
+  ]
+});
+S.migrate(passed, byId);
+S.prepareResume(passed, byId, 'defd75fefa91', D.build);
+const enters = (s, n) => S.canEnter(s.trail[n][0], s.flags.slice(0, s.trail[n][8]));
+assert.equal(passed.chapter, 5305);
+assert.equal(passed.trail.length, 2, 'riwayat Rumah Aman hilang');
+assert.equal(enters(passed, 0), true, 'penolakan Kirana tidak bisa diulang');
+assert.equal(enters(passed, 1), false, 'Ulangi masih membuka Rumah Aman setelah Kirana ditolak');
+// Penanda yang baru didapat sesudahnya tidak membuka bab itu; yang dilihat hanya awalannya.
+assert.equal(enters({ flags: ['awal', 'kirana_saksi'], trail: [[5352, 0, 0, 0, 0, 0, 0, 0, 1]] }, 0), false);
+assert.equal(enters({ flags: ['awal', 'kirana_saksi'], trail: [[5352, 0, 0, 0, 0, 0, 0, 0, 2]] }, 0), true, 'Rumah Aman tidak bisa diulang oleh pemain yang melindungi Kirana');
+
 console.log('OK: migrasi simpanan 12.9.1, ID keputusan stabil, dan resume tidak menghitung ganda.');
