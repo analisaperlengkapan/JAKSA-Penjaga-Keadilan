@@ -17,7 +17,7 @@ terungkap ketika kamu sampai di sana.
 - **7 saga**, **32 akta**, **220 bab** (168 bab utama dan 52 cabang)
 - **17 jenjang jabatan**, dimulai dari calon jaksa, dengan mutasi antarsatuan
   kerja
-- **304 keputusan** dengan **829 pilihan**, masing-masing dengan akibat dan
+- **304 keputusan** dengan **832 pilihan**, masing-masing dengan akibat dan
   penjelasan hukum
 - **14 teka-teki berlampiran**: tabel data asli perkara yang harus dihitung
   sendiri, dengan petunjuk opsional

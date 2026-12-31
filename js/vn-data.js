@@ -1,6 +1,6 @@
 /* Berkas ini dihasilkan oleh scripts/build-story.mjs dari story/*.txt. Jangan diedit langsung. */
 window.VN_DATA = {
- "build": "9017516e039e",
+ "build": "1ac498cb0ab7",
  "title": "JAKSA",
  "subtitle": "Penjaga Keadilan",
  "tagline": "Setiap perkara kecil bisa berdiri sendiri, atau menjadi akar dari sesuatu yang jauh lebih besar.",
@@ -17,15 +17,15 @@ window.VN_DATA = {
   "chapters": 220,
   "decisions": 304,
   "puzzles": 14,
-  "options": 829,
-  "beats": 3898,
+  "options": 832,
+  "beats": 3905,
   "endings": 75,
   "early": 46,
   "sagaEndings": 20,
   "finalEndings": 9,
   "clues": 145,
   "cast": 127,
-  "words": 131679
+  "words": 132038
  },
  "cast": {
   "ibu": {
@@ -34375,6 +34375,17 @@ window.VN_DATA = {
      "who": "hadi",
      "text": "Saya tidak menuduh Saudara Jaksa Agung berbohong. Saya hanya bertanya, kalau beliau keliru, dari mana kita akan tahu?",
      "bid": "2e6edfd84d"
+    },
+    {
+     "who": "narrator",
+     "text": "Yang ia serang bukan cuma nota yang sudah jadi abu. Kalau ceritamu tentang nota itu jatuh, setiap bukti lain yang kamu antar ke ruangan ini ikut diragukan.",
+     "show": "hadi",
+     "if": {
+      "none": [
+       "kirana_saksi"
+      ]
+     },
+     "bid": "a80657fc3f"
     }
    ],
    "choices": [
@@ -34434,6 +34445,11 @@ window.VN_DATA = {
       {
        "label": "Tegaskan bahwa Kejaksaan menjamin keaslian bukti itu, dengan reputasimu dan sumpah jabatanmu sebagai jaminannya.",
        "points": 5,
+       "if": {
+        "all": [
+         "kirana_saksi"
+        ]
+       },
        "outcome": "Hakim konstitusi mencatat jaminanmu dengan sopan. \"Reputasi bukan alat bukti, Saudara Jaksa Agung.\" Putusan menjadi lebih sulit diprediksi.",
        "why": "Keaslian bukti dibuktikan dengan dokumentasi dan pengujian, bukan dengan reputasi pejabat yang menghadirkannya.",
        "react": [
@@ -34449,6 +34465,86 @@ window.VN_DATA = {
         }
        ],
        "oid": "740f016734"
+      },
+      {
+       "label": "Akui bahwa ingatanmu tidak bisa diuji. Minta nota itu dikesampingkan, dan majelis menilai bukti yang masih ada saja.",
+       "points": 10,
+       "integrity": 3,
+       "leadership": 1,
+       "if": {
+        "none": [
+         "kirana_saksi"
+        ]
+       },
+       "outcome": "Hadi berdiri, lalu duduk lagi tanpa bicara. Ketua majelis mencoret satu baris dari daftar bukti. Yang tersisa lebih pendek daripada yang kamu harapkan, dan tidak ada satu pun yang bergantung pada ingatanmu.",
+       "why": "Mahkamah Konstitusi menilai alat bukti dari persesuaiannya dengan alat bukti lain (UU MK Pasal 37), dan permohonan hanya dapat dikabulkan dengan sekurang-kurangnya dua alat bukti (Pasal 45 ayat (2)). Ingatan satu orang tentang dokumen yang sudah tidak ada sangat lemah bila tidak didukung bukti lain.",
+       "react": [
+        {
+         "who": "you",
+         "text": "Bapak Hadi benar, Yang Mulia. Kalau saya keliru tentang nota itu, tidak seorang pun di ruangan ini bisa tahu. Jadi jangan pakai ingatan saya.",
+         "bid": "039363a656"
+        },
+        {
+         "who": "you",
+         "text": "Pakailah yang tidak perlu mengingat: nilai hash yang dicatat panitera, dan uang yang berjalan melewati empat bank.",
+         "bid": "bf5ae569a8"
+        },
+        {
+         "who": "hadi",
+         "text": "(merapikan map yang sudah rapi) Saya menyiapkan enam pertanyaan untuk Saudara. Sayang sekali.",
+         "bid": "c901364b66"
+        }
+       ],
+       "oid": "f06845fb9d"
+      },
+      {
+       "label": "Bersumpah bahwa ingatanmu tentang isi nota itu benar, baris demi baris, dengan sumpah jabatanmu sebagai jaminannya.",
+       "points": 4,
+       "integrity": -1,
+       "if": {
+        "none": [
+         "kirana_saksi"
+        ]
+       },
+       "outcome": "Hadi memintamu mengulang isinya dari awal. Pada baris ketiga kamu menyebut angka yang berbeda dari laporanmu sendiri. Bedanya kecil. Seluruh ruangan mendengarnya.",
+       "why": "Orang boleh menerangkan apa yang ia lihat sendiri, dan keterangan itu dinilai bersama alat bukti lain. Sumpah jabatan tidak menambah bobotnya, apalagi bila dokumennya sudah tidak ada untuk dibandingkan.",
+       "react": [
+        {
+         "who": "you",
+         "text": "Saya membacanya sendiri, Yang Mulia. Saya ingat setiap barisnya.",
+         "bid": "2254045a1b"
+        },
+        {
+         "who": "hadi",
+         "text": "Setiap baris. (membuka tutup pulpennya) Kalau begitu, mari kita mulai dari yang pertama.",
+         "bid": "abefa79918"
+        }
+       ],
+       "oid": "5eebbd5ca0"
+      },
+      {
+       "label": "Hadirkan nota itu dengan uji tanda tangannya, dan akui bahwa soal infus kamu belum punya bukti yang bisa diuji.",
+       "points": 7,
+       "integrity": 1,
+       "leadership": 1,
+       "if": {
+        "all": [
+         "kirana_saksi"
+        ],
+        "none": [
+         "b_infus_diganti"
+        ]
+       },
+       "outcome": "Ahli menerangkan dua tanda tangan itu selama empat puluh menit, dan Hadi tidak menyela sekali pun. Soal infus, majelis mencatat pengakuanmu kata demi kata. Satu tuduhan berdiri. Satu lagi tidak.",
+       "why": "Mahkamah Konstitusi menilai alat bukti dari persesuaiannya satu sama lain. Mengakui batas pembuktian lebih baik daripada memaksakan tuduhan yang tidak didukung bukti dan melemahkan tuduhan yang lain.",
+       "react": [
+        {
+         "who": "you",
+         "text": "Nota ini boleh Bapak Hadi uji sesukanya. Soal infus, saya punya keyakinan, Yang Mulia. Keyakinan bukan alat bukti.",
+         "bid": "ad93b75feb"
+        }
+       ],
+       "oid": "e24a310a66"
       }
      ],
      "qid": "2180816418"
@@ -34582,9 +34678,9 @@ window.VN_DATA = {
    "caseNote": "DPR meminta Mahkamah Konstitusi memeriksa pendapatnya bahwa Wakil Presiden melakukan pelanggaran hukum. Kejaksaan diminta menghadirkan bukti dan saksi.",
    "echelon": "Jaksa Agung Republik Indonesia · Pejabat Negara · Kejaksaan Agung",
    "next": 5404,
-   "fp": "0091dd7f57",
-   "sig": "7bea9bc6d9",
-   "logic": "c17b04a47d"
+   "fp": "f57e7431fa",
+   "sig": "36121d219b",
+   "logic": "c066f6e1d9"
   },
   {
    "id": 5404,

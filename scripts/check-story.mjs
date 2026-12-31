@@ -75,6 +75,12 @@ for (const [pool, list] of Object.entries(pools)) {
 }
 if (!pools.final) problem('tidak ada ending final');
 
+// Setiap jalur butuh jawaban: satu opsi tanpa syarat, atau sepasang opsi yang syaratnya saling melengkapi (?tanda dan !tanda).
+function alwaysAnswerable(options) {
+  const only = (o, key) => (o.if && Object.keys(o.if).length === 1 && (o.if[key] || []).length === 1 ? o.if[key][0] : null);
+  const having = new Set(options.map((o) => only(o, 'all')).filter(Boolean));
+  return options.some((o) => !o.if || having.has(only(o, 'none')));
+}
 function targetOk(t, where) {
   if (t.next != null && !byId.has(t.next)) problem(`${where}: bab tujuan ${t.next} tidak ada`);
   if (t.end && !endingById.has(t.end)) problem(`${where}: ending ${t.end} tidak ada`);
@@ -99,7 +105,7 @@ for (const ch of D.chapters) {
     else if (qids.has(choice.qid)) problem(`${where} keputusan ${di + 1}: qid ganda`);
     qids.add(choice.qid);
     if (choice.options.length < 2) problem(`${where} keputusan ${di + 1}: kurang dari dua opsi`);
-    if (!choice.options.some((o) => !o.if)) problem(`${where} keputusan ${di + 1}: tidak ada opsi tanpa syarat`);
+    if (!alwaysAnswerable(choice.options)) problem(`${where} keputusan ${di + 1}: ada jalur tanpa jawaban`);
     const oids = new Set();
     choice.options.forEach((o, oi) => {
       const w = `${where} keputusan ${di + 1} opsi ${oi + 1}`;
@@ -416,7 +422,7 @@ D.sagas.forEach((sg) => {
 });
 // Opsi yang dikunci indikator selalu punya pilihan lain yang tetap terbuka.
 D.chapters.forEach((ch) => ch.choices.forEach((q, i) => {
-  if (!q.options.some((o) => !o.if)) problem(`bab ${ch.id} keputusan ${i + 1}: semua pilihan bersyarat`);
+  if (!alwaysAnswerable(q.options)) problem(`bab ${ch.id} keputusan ${i + 1}: semua pilihan bersyarat`);
 }));
 
 /* ---------- 7. bocoran cerita ---------- */

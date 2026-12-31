@@ -165,7 +165,7 @@ const compatibleFpMismatch = resumeFixture({
   score: 2,
   maxScore: 2,
   integrity: 57,
-  flags: ['barter_ditolak'],
+  flags: ['kael_tahanan_rumah'],
   trail: [[6403, 0, 2, 0, 0, 60, 50, 10, 0, 1, 0, 2, 4, folderChoice.qid, folderChoice.options[2].oid]]
 });
 S.migrate(compatibleFpMismatch, byId);
@@ -173,7 +173,7 @@ assert.equal(S.prepareResume(compatibleFpMismatch, byId), false, 'sidik berubah 
 assert.equal(compatibleFpMismatch.phase, 'outcome');
 assert.equal(compatibleFpMismatch.outcome, 2);
 assert.equal(compatibleFpMismatch.score, 2, 'poin lama hilang saat kursor dipertahankan');
-assert.deepEqual(compatibleFpMismatch.flags, ['barter_ditolak']);
+assert.deepEqual(compatibleFpMismatch.flags, ['kael_tahanan_rumah']);
 assert.equal(compatibleFpMismatch.trail.length, 1, 'jejak lama hilang saat kursor dipertahankan');
 assert.equal(compatibleFpMismatch.chapterFp, byId[6403].fp, 'sidik bab tidak diperbarui');
 
@@ -726,5 +726,114 @@ const inferredRewind = {
 S.migrate(inferredRewind, byId);
 assert.equal(inferredRewind.visitStart, 1, 'titik mulai Ulangi tidak diisi dari kursor');
 assert.equal(S.prepareResume(inferredRewind, byId), false, 'simpanan Ulangi tanpa titik mulai tidak dilanjutkan');
+
+/* ---------- penanda baru pada opsi yang sudah dilewati ---------- */
+// 12.9.1: menolak Kirana di 5304 (ancaman di bawah 50), lalu sudah sampai di 5305.
+function laterFixture(overrides) {
+  return Object.assign({
+    v: 3,
+    build: S.legacyBuild,
+    chapter: 5305,
+    phase: 'dialogue',
+    seg: 'open',
+    beat: 0,
+    decision: 0,
+    outcome: null,
+    score: 21,
+    maxScore: 30,
+    integrity: 70,
+    leadership: 60,
+    threat: 40,
+    flags: ['awal', 'b_infus_diganti', 'opini_jujur'],
+    notes: [5302, 5303, 5304],
+    visited: [5302, 5303, 5304, 5305],
+    seenCast: [],
+    log: [],
+    logTotal: 0,
+    trail: [
+      [5302, 0, 0, 0, 0, 60, 50, 10, 1, 1, 0, 0, 0],
+      [5303, 0, 0, 10, 10, 60, 50, 10, 2, 2, 1, 0, 0],
+      [5304, 0, 2, 20, 20, 60, 50, 10, 3, 3, 2, 0, 0]
+    ],
+    optionOrders: {},
+    puzzles: {},
+    hints: {}
+  }, overrides);
+}
+const refused = laterFixture();
+S.migrate(refused, byId);
+assert.deepEqual(refused.flags, ['awal', 'b_infus_diganti', 'opini_jujur', 'kirana_tewas'], 'penolakan Kirana di simpanan lama tidak menambah penandanya');
+assert.deepEqual(refused.trail.map((t) => t[8]), [1, 2, 3], 'batas penanda bergeser tanpa alasan');
+S.prepareResume(refused, byId, S.legacyBuild, D.build);
+assert.equal(refused.chapter, 5305, 'bab aktif berpindah');
+assert.ok(refused.flags.includes('kirana_tewas'), 'penanda baru hilang saat dilanjutkan');
+const complete = () => JSON.stringify([refused.flags, refused.trail]);
+const onceMore = complete();
+S.migrate(refused, byId);
+assert.equal(complete(), onceMore, 'migrasi kedua mengubah simpanan yang sudah lengkap');
+
+// Penanda di tengah jejak: batas keputusan sesudahnya ikut bergeser, yang sebelumnya tidak.
+const announced = laterFixture({
+  flags: ['awal', 'opini_jujur'],
+  trail: [
+    [5302, 0, 2, 0, 0, 60, 50, 10, 1, 1, 0, 0, 0],
+    [5303, 0, 0, 1, 10, 60, 50, 10, 1, 2, 1, 0, 0],
+    [5304, 0, 2, 11, 20, 60, 50, 10, 2, 3, 2, 0, 0]
+  ]
+});
+S.migrate(announced, byId);
+assert.deepEqual(announced.flags, ['awal', 'racun_diumumkan', 'opini_jujur', 'kirana_tewas']);
+assert.deepEqual(announced.trail.map((t) => t[8]), [1, 2, 3], 'Ulangi akan membuang penanda yang salah');
+
+// Penanda yang sudah ada, tetapi baru didapat dari keputusan sesudahnya, dipindah ke keputusan aslinya.
+const lateFlag = laterFixture({
+  build: 'defd75fefa91',
+  flags: ['awal', 'opini_jujur', 'kirana_tewas', 'presiden_tahu'],
+  trail: [
+    [5304, 0, 2, 0, 0, 60, 50, 10, 1, 1, 0, 0, 0],
+    [5303, 0, 0, 0, 0, 60, 50, 10, 1, 2, 1, 0, 0],
+    [5352, 0, 2, 0, 0, 60, 50, 10, 2, 2, 1, 0, 0],
+    [5305, 0, 0, 0, 0, 60, 50, 10, 3, 3, 2, 0, 0]
+  ]
+});
+S.migrate(lateFlag, byId);
+assert.deepEqual(lateFlag.flags, ['awal', 'kirana_tewas', 'opini_jujur', 'presiden_tahu']);
+assert.deepEqual(lateFlag.trail.map((t) => t[8]), [1, 2, 3, 3]);
+
+// Build yang tidak dikenal dan tanpa ID opsi: indeksnya belum tentu menunjuk opsi yang sama.
+const strange = laterFixture({ build: 'bangunan-tak-dikenal', layout: 2 });
+S.migrate(strange, byId);
+assert.deepEqual(strange.flags, ['awal', 'b_infus_diganti', 'opini_jujur'], 'penanda ditebak dari indeks yang tidak dikenal');
+
+// Kirana ditolak, tetapi simpanan berhenti di Rumah Aman, yang kini tertutup tanpa kirana_saksi.
+const closed = laterFixture({
+  build: 'defd75fefa91',
+  chapter: 5352,
+  phase: 'outcome',
+  outcome: 0,
+  score: 31,
+  maxScore: 40,
+  threat: 56,
+  flags: ['awal', 'rumah_aman_selamat'],
+  notes: [5304, 5352],
+  visited: [5304, 5352],
+  trail: [
+    [5304, 0, 2, 20, 30, 60, 50, 60, 1, 1, 0, 0, 0],
+    [5352, 0, 0, 21, 40, 60, 50, 60, 1, 2, 1, 0, 0]
+  ]
+});
+S.migrate(closed, byId);
+assert.equal(S.prepareResume(closed, byId, 'defd75fefa91', D.build), true);
+assert.equal(closed.chapter, 5305, 'Kirana yang sudah meninggal masih ditemui di Rumah Aman');
+assert.equal(closed.phase, 'chapter');
+assert.deepEqual(closed.flags, ['awal', 'kirana_tewas']);
+assert.deepEqual(closed.visited, [5304]);
+assert.equal(closed.score, 21, 'nilai dari Rumah Aman yang dibatalkan masih terhitung');
+assert.equal(closed.trail.length, 1);
+assert.equal(closed.chapterFp, byId[5305].fp);
+const stillOpen = laterFixture({ build: 'defd75fefa91', chapter: 5352, phase: 'chapter', flags: ['b_kanopi_nota', 'kirana_saksi'], visited: [5304], trail: [[5304, 0, 0, 20, 30, 60, 50, 60, 0, 1, 0, 0, 0]] });
+S.migrate(stillOpen, byId);
+S.prepareResume(stillOpen, byId, 'defd75fefa91', D.build);
+assert.equal(stillOpen.chapter, 5352, 'Rumah Aman tertutup bagi pemain yang melindungi Kirana');
 
 console.log('OK: migrasi simpanan 12.9.1, ID keputusan stabil, dan resume tidak menghitung ganda.');

@@ -9,6 +9,10 @@
   var LAYOUT = 2;
   var CHOICE_ID = 13;
   var OPTION_ID = 14;
+  var FLAG_COUNT = 8;
+  // Cabang yang dulu bisa dimasuki tanpa syarat ini. Pemain yang sedang berada di
+  // dalamnya tanpa penandanya dipindahkan ke bab sesudahnya.
+  var CLOSED = { 5352: { needs: 'kirana_saksi', next: 5305 } };
   // Build 12.9.1 dan 12.9.0: enam bab di bawah belum punya keputusan pembukanya.
   var LEGACY_BUILD = '7c9ad488d06a';
   var INSERTED = { 5302: 1, 5402: 1, 6205: 1, 6403: 1, 7201: 1, 7203: 1 };
@@ -213,6 +217,35 @@
     return true;
   }
 
+  function flagsEnd(s, n) {
+    for (var i = n + 1; i < s.trail.length; i += 1) {
+      var t = s.trail[i];
+      if (Array.isArray(t) && typeof t[FLAG_COUNT] === 'number') return Math.min(t[FLAG_COUNT], s.flags.length);
+    }
+    return s.flags.length;
+  }
+
+  // Versi baru bisa menambah penanda pada opsi yang sudah pernah dipilih. Penanda itu
+  // dipasang tepat di batas keputusannya, dan batas keputusan sesudahnya ikut digeser,
+  // supaya Ulangi dan pemulihan bab membuangnya di titik yang benar. Simpanan yang
+  // sudah lengkap tidak berubah.
+  function backfillFlags(s, picked) {
+    if (!Array.isArray(s.flags)) return;
+    picked.forEach(function (opt, n) {
+      (opt && opt.flags || []).forEach(function (flag) {
+        var end = flagsEnd(s, n);
+        var at = s.flags.indexOf(flag);
+        if (at !== -1 && at < end) return;
+        if (at !== -1) s.flags.splice(at, 1);
+        s.flags.splice(end, 0, flag);
+        for (var i = n + 1; i < s.trail.length; i += 1) {
+          var t = s.trail[i];
+          if (Array.isArray(t) && typeof t[FLAG_COUNT] === 'number' && (at === -1 || t[FLAG_COUNT] <= at)) t[FLAG_COUNT] += 1;
+        }
+      });
+    });
+  }
+
   function migrate(s, byId) {
     if (!Array.isArray(s.trail)) s.trail = [];
     s.stableTrailIds = hasStableTrailIds(s);
@@ -220,13 +253,17 @@
     // geseran hanya berlaku untuk build lama yang dikenal.
     var legacy = s.layout == null && (!s.build || s.build === LEGACY_BUILD);
     var activeAnswered = s.decision > 0 || s.outcome != null;
-    s.trail.forEach(function (t) {
+    // Jejak tanpa ID hanya dipercaya bila build asalnya dikenal.
+    var known = legacy || Object.prototype.hasOwnProperty.call(LEGACY_SIG, s.build);
+    var picked = [];
+    s.trail.forEach(function (t, n) {
       if (!Array.isArray(t) || !byId[t[0]]) return;
       // Simpanan 12.9.1: keputusan lama di bab ini sekarang satu langkah lebih belakang.
       if (legacy && t[1] === 0 && INSERTED[t[0]]) t[1] = INSERTED[t[0]];
       if (t[0] === s.chapter) activeAnswered = true;
       var r = resolve(t, byId);
       if (!r) return;
+      if (known || t[OPTION_ID]) picked[n] = r.opt;
       t[1] = r.decision;
       t[2] = r.option;
       // ID asli dipertahankan saat tidak ditemukan, supaya perubahan susunan
@@ -234,6 +271,7 @@
       if (!t[CHOICE_ID] && r.choice.qid) t[CHOICE_ID] = r.choice.qid;
       if (!t[OPTION_ID] && r.opt.oid) t[OPTION_ID] = r.opt.oid;
     });
+    backfillFlags(s, picked);
     // Kursor aktif juga bergeser bila pemain sudah melewati keputusan baru itu.
     if (legacy && INSERTED[s.chapter] && activeAnswered && s.phase !== 'chapter') {
       s.decision += INSERTED[s.chapter];
@@ -437,6 +475,21 @@
     return true;
   }
 
+  // Keluar dari cabang yang sekarang tertutup: jawaban di cabang itu dibatalkan, lalu
+  // cerita dilanjutkan dari bab sesudahnya.
+  function leaveClosedBranch(s, byId) {
+    var rule = CLOSED[s.chapter];
+    if (!rule || !byId[rule.next] || !Array.isArray(s.flags) || s.flags.indexOf(rule.needs) !== -1) return false;
+    if (['chapter', 'dialogue', 'choice', 'outcome'].indexOf(s.phase) === -1) return false;
+    var ch = byId[s.chapter];
+    var first = chapterTrailStart(s, ch);
+    if (first < (s.trail || []).length && !restartChapter(s, ch, first)) return false;
+    if (Array.isArray(s.visited) && s.visited[s.visited.length - 1] === ch.id) s.visited.pop();
+    s.chapter = rule.next;
+    resetCursor(s, byId[rule.next]);
+    return true;
+  }
+
   // Siapkan kursor simpanan: pertahankan bila bab dan segmennya masih cocok,
   // selain itu mulai bab dari keadaan sebelum keputusan pertamanya.
   // originBuild adalah build asal simpanan; currentBuild hanya dicap setelah
@@ -451,6 +504,10 @@
       s.chapterFp = ch.fp || '';
       s.chapterLogic = ch.logic || '';
       stamp();
+    }
+    if (leaveClosedBranch(s, byId)) {
+      stamp();
+      return true;
     }
     s.chapterFp = s.chapterFp || '';
     if (s.phase === 'epilogue' || s.phase === 'ending') {

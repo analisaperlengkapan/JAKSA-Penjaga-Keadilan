@@ -424,6 +424,7 @@ narrator @kirana [?kirana_saksi !kirana_tewas]: Kirana Adiwangsa duduk di kursi 
 kirana [?kirana_saksi !kirana_tewas]: Saya mengetik draf medis itu sendiri. Saya menyesal. Nota ini asli; saya menyaksikan penandatanganannya.
 narrator @kirana [?rumah_aman_selamat ?kirana_saksi !kirana_tewas]: Di bawah kursinya ada tas kecil. Sejak malam di Bogor itu ia tidak pernah lagi meletakkan tasnya lebih dari satu langkah dari kaki.
 hadi: Saya tidak menuduh Saudara Jaksa Agung berbohong. Saya hanya bertanya, kalau beliau keliru, dari mana kita akan tahu?
+narrator @hadi [!kirana_saksi]: Yang ia serang bukan cuma nota yang sudah jadi abu. Kalau ceritamu tentang nota itu jatuh, setiap bukti lain yang kamu antar ke ruangan ini ikut diragukan.
 ? Bagaimana kamu menghadapi serangan terhadap keaslian bukti?
 * [10 i+3 l+2 ?b_kanopi_nota ?b_infus_diganti +mk_bukti_kuat] Hadirkan bukti yang saling menguatkan: nilai hash, uji tanda tangan, hasil laboratorium, dr. Sinta, dan aliran dananya.
 > Hadi membaca laporan pertemuan di rumah makan Jalan Merdeka Selatan, yang kamu tulis sebelas bulan lalu. Ia menutup mapnya. "Saya tidak punya pertanyaan lagi, Yang Mulia."
@@ -432,11 +433,26 @@ hadi: Saya tidak menuduh Saudara Jaksa Agung berbohong. Saya hanya bertanya, kal
 < you: Nilai hash yang dicatat panitera pada hari yang sama. Hasil darah dengan jam cetaknya. Uang yang berjalan melewati empat bank.
 < you [?kardus_diuji]: Satu kardus yang selamat karena sebuah mesin macet, lengkap dengan sidik jari petugas kebersihan yang tidak tahu apa isinya.
 < you [?pertemuan_dicatat]: Dan laporan pertemuan saya dengan Kirana Adiwangsa, yang saya tulis malam itu juga, ketika saya belum tahu suatu hari Bapak Hadi akan menanyakannya.
-* [5] Tegaskan bahwa Kejaksaan menjamin keaslian bukti itu, dengan reputasimu dan sumpah jabatanmu sebagai jaminannya.
+* [5 ?kirana_saksi] Tegaskan bahwa Kejaksaan menjamin keaslian bukti itu, dengan reputasimu dan sumpah jabatanmu sebagai jaminannya.
 > Hakim konstitusi mencatat jaminanmu dengan sopan. "Reputasi bukan alat bukti, Saudara Jaksa Agung." Putusan menjadi lebih sulit diprediksi.
 ! Keaslian bukti dibuktikan dengan dokumentasi dan pengujian, bukan dengan reputasi pejabat yang menghadirkannya.
 < you: Yang Mulia, saya bersumpah atas jabatan saya bahwa bukti itu asli.
 < hadi: (duduk kembali, nyaris menyesal) Terima kasih. Itu jawaban yang saya harapkan.
+* [10 i+3 l+1 !kirana_saksi] Akui bahwa ingatanmu tidak bisa diuji. Minta nota itu dikesampingkan, dan majelis menilai bukti yang masih ada saja.
+> Hadi berdiri, lalu duduk lagi tanpa bicara. Ketua majelis mencoret satu baris dari daftar bukti. Yang tersisa lebih pendek daripada yang kamu harapkan, dan tidak ada satu pun yang bergantung pada ingatanmu.
+! Mahkamah Konstitusi menilai alat bukti dari persesuaiannya dengan alat bukti lain (UU MK Pasal 37), dan permohonan hanya dapat dikabulkan dengan sekurang-kurangnya dua alat bukti (Pasal 45 ayat (2)). Ingatan satu orang tentang dokumen yang sudah tidak ada sangat lemah bila tidak didukung bukti lain.
+< you: Bapak Hadi benar, Yang Mulia. Kalau saya keliru tentang nota itu, tidak seorang pun di ruangan ini bisa tahu. Jadi jangan pakai ingatan saya.
+< you: Pakailah yang tidak perlu mengingat: nilai hash yang dicatat panitera, dan uang yang berjalan melewati empat bank.
+< hadi: (merapikan map yang sudah rapi) Saya menyiapkan enam pertanyaan untuk Saudara. Sayang sekali.
+* [4 i-1 !kirana_saksi] Bersumpah bahwa ingatanmu tentang isi nota itu benar, baris demi baris, dengan sumpah jabatanmu sebagai jaminannya.
+> Hadi memintamu mengulang isinya dari awal. Pada baris ketiga kamu menyebut angka yang berbeda dari laporanmu sendiri. Bedanya kecil. Seluruh ruangan mendengarnya.
+! Orang boleh menerangkan apa yang ia lihat sendiri, dan keterangan itu dinilai bersama alat bukti lain. Sumpah jabatan tidak menambah bobotnya, apalagi bila dokumennya sudah tidak ada untuk dibandingkan.
+< you: Saya membacanya sendiri, Yang Mulia. Saya ingat setiap barisnya.
+< hadi: Setiap baris. (membuka tutup pulpennya) Kalau begitu, mari kita mulai dari yang pertama.
+* [7 i+1 l+1 ?kirana_saksi !b_infus_diganti] Hadirkan nota itu dengan uji tanda tangannya, dan akui bahwa soal infus kamu belum punya bukti yang bisa diuji.
+> Ahli menerangkan dua tanda tangan itu selama empat puluh menit, dan Hadi tidak menyela sekali pun. Soal infus, majelis mencatat pengakuanmu kata demi kata. Satu tuduhan berdiri. Satu lagi tidak.
+! Mahkamah Konstitusi menilai alat bukti dari persesuaiannya satu sama lain. Mengakui batas pembuktian lebih baik daripada memaksakan tuduhan yang tidak didukung bukti dan melemahkan tuduhan yang lain.
+< you: Nota ini boleh Bapak Hadi uji sesukanya. Soal infus, saya punya keyakinan, Yang Mulia. Keyakinan bukan alat bukti.
 @place Gedung Mahkamah Konstitusi · Selasar
 narrator @maya: Sidang diskors dua puluh menit. Maya mendatangimu di selasar dengan map kuning dan wajah yang tidak bertanya apakah kamu sempat makan.
 ? Di tengah sidang Mahkamah Konstitusi, berkas lain tiba di mejamu. Kilat Data melaporkan Citra Lestiani ke polisi atas akses ilegal dan pencurian data perusahaan. Berkasnya sudah lengkap, dan unsur pidananya, kata JAM Pidum, terpenuhi. LPSK, Komnas HAM, dan ribuan pesan publik memintamu menghentikannya.
