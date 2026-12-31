@@ -5,7 +5,7 @@
    Daftar di antara tanda BERKAS ditulis oleh scripts/build-pwa.mjs; jangan disunting langsung. */
 'use strict';
 /* BERKAS:mulai */
-const VERSI = 'f6163984';
+const VERSI = 'ef79bef8';
 const INTI = [
  "classic.html",
  "download.html",
@@ -19,11 +19,11 @@ const INTI = [
  "js/game.js?v=7104726f",
  "js/profile.js?v=7c8a32e1",
  "js/pwa.js?v=d7f9712e",
- "js/vn-data.js?v=5cffa5fa",
+ "js/vn-data.js?v=dc3fde69",
  "js/vn-media.js?v=692a6e6b",
  "js/vn-rules.js?v=1564ed0b",
- "js/vn-save.js?v=591f16a1",
- "js/vn.js?v=25ac39d2",
+ "js/vn-save.js?v=be6e6104",
+ "js/vn.js?v=0d2a1509",
  "klasik.css?v=040cfb5e",
  "profile.css?v=34fb9f20",
  "pwa.css?v=8820377d",

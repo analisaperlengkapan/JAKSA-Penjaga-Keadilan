@@ -463,6 +463,13 @@ function parseFile(file) {
   });
 }
 
+// Setiap jalur butuh jawaban: satu opsi tanpa syarat, atau sepasang opsi yang syaratnya saling melengkapi (?tanda dan !tanda).
+function alwaysAnswerable(options) {
+  const only = (o, key) => (o.if && Object.keys(o.if).length === 1 && (o.if[key] || []).length === 1 ? o.if[key][0] : null);
+  const having = new Set(options.map((o) => only(o, 'all')).filter(Boolean));
+  return options.some((o) => !o.if || having.has(only(o, 'none')));
+}
+
 /* ---------- jalankan ---------- */
 if (!fs.existsSync(STORY_DIR)) {
   console.error('Folder story/ tidak ditemukan.');
@@ -656,8 +663,7 @@ data.chapters.forEach((ch) => {
       const top = Math.max(...choice.options.map((o) => o.points));
       if (choice.options.filter((o) => o.points === top).length !== 1) fail(ew, 'teka-teki harus punya tepat satu jawaban terbaik');
     }
-    const unconditional = choice.options.filter((o) => !o.if);
-    if (!unconditional.length) fail(where, `keputusan ${ci + 1} butuh minimal satu opsi tanpa syarat`);
+    if (!alwaysAnswerable(choice.options)) fail(where, `keputusan ${ci + 1} butuh satu opsi tanpa syarat, atau sepasang opsi "?tanda" dan "!tanda"`);
     choice.options.forEach((o) => {
       const ow = o._where;
       if (!o.outcome) fail(ow, 'opsi butuh hasil (> ...)');

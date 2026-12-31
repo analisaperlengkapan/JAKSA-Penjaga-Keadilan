@@ -160,7 +160,7 @@ narrator: Di luar, sebuah motor berhenti di depan koperasi. Lampunya tetap menya
 > Buku catatan Rusli disita dengan berita acara malam itu juga. Petugas LPSK menghubunginya keesokan harinya. Motor di luar sudah pergi.
 ! Orang yang terlibat karena tekanan tetap bertanggung jawab, tetapi keterangannya penting untuk menjerat pelaku utama. Saksi yang terancam berhak atas perlindungan.
 < you: Malam ini Daeng jangan pulang sendirian. Ada orang dari LPSK yang akan menelepon. Selama ini Daeng menulis sendirian; mulai sekarang ada yang ikut membaca.
-* [5 +b_utang_rusli] Tetapkan Rusli tersangka sekarang. Ia sendiri mengaku menandatangani, dan pengakuan itu bisa ditarik besok.
+* [5 +b_utang_rusli +rusli_ditahan] Tetapkan Rusli tersangka sekarang. Ia sendiri mengaku menandatangani, dan pengakuan itu bisa ditarik besok.
 > Rusli ditahan. Bukunya disita. Tetapi ia berhenti bicara, dan Haji Darsa mengirim pengacara untuk "membantu" keluarganya.
 ! Penetapan tersangka harus mempertimbangkan peran dan kepentingan pembuktian. Menahan pelaku kecil lebih dulu bisa memutus jalan ke pelaku utama.
 < rusli: Anak saya semester enam, Pak. Tolong jangan dia tahu dari televisi.
@@ -169,7 +169,9 @@ narrator: Di luar, sebuah motor berhenti di depan koperasi. Lampunya tetap menya
 ! Keterangan yang tidak dicatat secara sah tidak bernilai pembuktian dan membuat saksi tanpa perlindungan.
 < you: Untuk sekarang, saya tidak menulis bagian tanda tangannya.
 < rusli: Terima kasih, Pak. Tapi kalau saya mati, siapa yang tahu saya pernah bicara?
-rusli: Truknya datang kalau bulan tidak ada. Di halaman paling belakang ada jadwalnya sampai akhir bulan. Mereka memang memakai kalender pasang surut, sama seperti kami.
+narrator [?rusli_ditahan]: Karena Rusli tidak mau bicara lagi, bukunya kamu baca sendiri di bawah lampu koperasi. Di halaman paling belakang ada jadwal truk sampai akhir bulan, dengan bulatan kecil di setiap malam tanpa bulan.
+iyah [?rusli_ditahan]: Itu kalender pasang surut, Pak. Kami semua hafal. Rupanya mereka juga.
+rusli [!rusli_ditahan]: Truknya datang kalau bulan tidak ada. Di halaman paling belakang ada jadwalnya sampai akhir bulan. Mereka memang memakai kalender pasang surut, sama seperti kami.
 ? Buku catatan Rusli menyebut truk tangki keluar setiap malam ke Teluk Batu. Apa langkahmu?
 * [10 i+1 l+1 ->2151] Atur pengintaian malam bersama penyidik, supaya isi buku itu punya saksi mata dan foto.
 > Andi menyiapkan peta pesisir. Reza menawarkan diri ikut. Kamu bilang tim sudah cukup.
@@ -530,6 +532,7 @@ narrator [?b_kobra_tato]: Garda Sakti. Anak usaha Garda Tagih. Perusahaan yang d
 @place Kawasan Industri Sela · Kantor Direksi PT SNP
 < kael: Terima kasih, Pak Kasi. Jarang sekali saya bertemu pejabat yang seterbuka ini.
 @place Polres Tanjung Sela · Ruang Pemeriksaan
+narrator @- [!sarmin_ditangkap]: Polres menjemput Sarmin sore itu juga, dengan data kartu akses yang sudah ada di tangan mereka. Tasnya sudah ia kemas. Kabar dari ruang direksi berjalan lebih cepat daripada mobil polisi.
 narrator @-: Yang memeriksa penyidik Polres. Kamu dan Bu Nur duduk di belakangnya. Kamu diizinkan masuk karena nama perusahaan yang sama ada di berkas solarmu.
 narrator: Sarmin lebih kecil daripada yang kamu bayangkan. Tangannya tidak. Ia menaruhnya di atas meja seolah itu barang titipan orang.
 garda: Saya juga pernah naik ke menara itu cuma untuk melihat laut, Pak. Pak Fajar orangnya baik. Tiap Lebaran saya dikirimi sarung.
@@ -549,7 +552,8 @@ garda: Saya juga pernah naik ke menara itu cuma untuk melihat laut, Pak. Pak Faj
 < you: Sebutkan dulu namanya.
 @place Kejari Tanjung Sela · Ruang Seksi Tindak Pidana Khusus
 @time Lewat tengah malam
-narrator: Lewat tengah malam kamu masih menunggu kabar dari Kejaksaan Agung. Andi tertidur di atas tumpukan map. Di seberang laut, lampu bandara khusus kawasan industri menyala, padahal malam itu tidak ada jadwal penerbangan.
+narrator [?cegah_kael]: Lewat tengah malam kamu masih menunggu kabar dari Kejaksaan Agung. Andi tertidur di atas tumpukan map. Di seberang laut, lampu bandara khusus kawasan industri menyala, padahal malam itu tidak ada jadwal penerbangan.
+narrator [!cegah_kael]: Lewat tengah malam kamu masih di kantor. Permintaan pencegahan yang disarankan Andi baru kamu kirim sore tadi. Andi tertidur di atas tumpukan map. Di seberang laut, lampu bandara khusus kawasan industri menyala, padahal malam itu tidak ada jadwal penerbangan.
 
 === 2205 | Tawaran dari Singapura
 @place Kejari Tanjung Sela · Ruang Kepala Kejaksaan Negeri

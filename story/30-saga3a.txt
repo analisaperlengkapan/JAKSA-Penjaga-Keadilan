@@ -463,7 +463,7 @@ tiara @telepon: Mereka bilang tahu alamat ibu saya di kota. Pak, saya tidak taku
 < you: Alamat ibumu, Tiara. Sekarang. Saya kirim orang ke sana lebih dulu, baru ke kamu. Boleh?
 < tiara @telepon: (menangis) Boleh, Pak. Itu yang mau saya minta dari tadi.
 * [4 l-1] Sarankan Tiara pulang ke kota dan berhenti menjadi relawan sementara. Jauh dari posko, ia jauh dari ancaman.
-> Tiara pulang. Posko kehilangan satu-satunya relawan yang mencatat segalanya. Foto-foto berikutnya tidak pernah ada.
+> Tiara pulang dengan bus pertama besok paginya. Posko kehilangan satu-satunya relawan yang mencatat segalanya. Foto-foto berikutnya tidak pernah ada.
 ! Saran untuk menghindar tidak menggantikan perlindungan resmi bagi saksi yang terancam.
 < you: Pulang saja dulu. Temani ibumu.
 < tiara @telepon: Siapa yang nanti menghitung truknya, Pak?

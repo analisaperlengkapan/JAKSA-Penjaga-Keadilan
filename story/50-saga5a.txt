@@ -329,11 +329,12 @@ narrator @citra: Ia memutar layarnya ke arahmu. Ratih Kusumawati, guru SD, Warin
 < you: Mbak pulang dulu, bersikap biasa. Besok kita urus perlindungannya.
 < citra: Besok, Pak?
 < narrator: Ia mengucapkannya tanpa nada menuduh. Itu yang membuatmu tidak enak.
-* [1 i-3 l-1] Periksa Citra sebagai tersangka dulu. Orang dalam yang datang tengah malam biasanya sedang menyelamatkan diri sendiri.
+* [1 i-3 l-1 +citra_ditekan] Periksa Citra sebagai tersangka dulu. Orang dalam yang datang tengah malam biasanya sedang menyelamatkan diri sendiri.
 > Citra berhenti bicara dan meminta pengacara. Bukti di laptopnya tetap disita, tetapi penjelasannya, yang paling berharga, hilang.
 ! Pelapor yang beriktikad baik perlu dilindungi. Memperlakukannya sebagai tersangka tanpa dasar akan membuat orang lain takut melapor.
 < you: Empat tahun Mbak ikut mengerjakannya. Mulai dari situ dulu.
 < narrator: Tangan Citra kembali ke tali tasnya.
+narrator @citra [?citra_ditekan]: Sambil menunggu pengacaranya ia tidak menjawab satu pertanyaan pun. Yang keluar cuma satu cerita, dan ia minta itu tidak dicatat.
 citra: Ibu masih mengajar, Pak. Kalau ada murid yang disuruh temannya mengisi daftar hadir dan tidak mau, Ibu memberi nilai tambah. Katanya ia belajar itu dari seorang jaksa.
 
 === 5202 | Menara Kilat
@@ -360,7 +361,7 @@ yudha @layar: Empat puluh menit itu lama, Bu. Saya tidak suka menunggu dengan ta
 ! Bukti elektronik perlu diamankan secepat mungkin, termasuk di lokasi lain yang terhubung.
 < you: Semua di sini! Selamatkan yang bisa diselamatkan!
 < yudha @layar: (mengaduk kopinya) Pilihan yang wajar. Hampir semua orang memilih itu.
-* [2 i-2 t+5 l-3] Cabut kabel listrik semua server sekarang juga. Penghapusan tidak bisa berjalan di mesin yang mati.
+* [2 i-2 t+5 l-3 +kilat_dicabut] Cabut kabel listrik semua server sekarang juga. Penghapusan tidak bisa berjalan di mesin yang mati.
 > Server mati. Hitung mundur berhenti. Tetapi data yang terenkripsi di memori ikut hilang, dan kunci dekripsinya tidak pernah ditemukan.
 ! Mematikan sistem secara paksa dapat merusak bukti elektronik. Penanganan bukti digital memerlukan ahli dan prosedur forensik.
 < you: Cabut. Semuanya. Sekarang.
@@ -473,6 +474,7 @@ rennard @layar: Saya bisa membuka kunci ini, Pak. Tapi Anda tahu dan saya tahu: 
 @focus Bukti yang dapat menjadi senjata: kerahasiaan, korban pemerasan, dan godaan kekuasaan.
 @note Folder "MERAH" berisi 3.200 profil pejabat, hakim, anggota DPR, dan wartawan, lengkap dengan rahasia yang dipakai untuk memeras mereka.
 narrator: Tim membuka folder "MERAH" di komputer yang tidak tersambung ke jaringan apa pun. Tiga ribu dua ratus nama. Tiga ribu dua ratus rahasia.
+narrator [?kilat_dicabut]: Server yang kamu matikan di Menara Kilat tidak pernah bisa dibaca lagi. Folder ini selamat karena ada salinannya di laptop Citra, di bawah nama yang ia sendiri tidak kenal.
 narrator [?server_aman]: Salinannya utuh, nilai hash-nya cocok. Dua ratus perusahaan lain di Cikarang bekerja seperti biasa pagi itu, tanpa tahu siapa yang pernah berdiri di depan rak mereka.
 narrator: Anggota DPR yang paling keras di rapat dengar pendapat, Rizal Fahmi: utang judi daring empat miliar. Dua hakim tinggi. Seorang pemimpin redaksi. Seorang kepala daerah yang dielu-elukan sebagai reformis. Dan banyak, sangat banyak orang yang namanya tidak pernah kamu sangka.
 narrator: Kamu mencari namamu sendiri. Profilmu ada. Isinya satu baris: "Belum ditemukan. Pantau."

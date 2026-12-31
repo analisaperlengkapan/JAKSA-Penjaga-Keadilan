@@ -100,7 +100,7 @@ narrator: Di rak pendingin tinggal satu tabung darah malam tadi. Labelnya hanya 
 ! Keselamatan korban utama, tetapi penggantian massal tanpa penyelidikan dapat menghilangkan kesempatan mengungkap pelaku.
 < you: Semua perawat diganti. Sekarang. Saya tidak mau berjudi dengan nyawa Presiden.
 < narrator: Dua belas orang pulang lebih awal malam itu. Salah satunya menekan tombol lift dua kali.
-* [1 i-3 t+10 l-2] Umumkan bahwa Presiden diracun. Pelaku tidak akan berani melanjutkan bila seluruh negeri sedang melihat.
+* [1 i-3 t+10 l-2 +racun_diumumkan] Umumkan bahwa Presiden diracun. Pelaku tidak akan berani melanjutkan bila seluruh negeri sedang melihat.
 > Pengumuman itu memicu kepanikan nasional dan teori konspirasi. Pelaku menghilang. Pasar saham ditutup sementara.
 ! Mengumumkan dugaan tindak pidana sebelum pelaku teridentifikasi dapat menghilangkan bukti dan memicu kekacauan.
 < you: Biar seluruh negeri tahu. Tidak ada yang berani menyentuhnya kalau semua orang melihat.
@@ -146,6 +146,7 @@ kirana: Kami hanya membantu supaya Bapak tidak kelelahan.
 narrator: "Kelelahan." Kata yang sama dengan yang tertulis di siaran pers rumah sakit.
 narrator @kirana: Kirana meletakkan map di depanmu. Pendapat hukum yang sudah diketik. Tinggal ditandatangani. Kop suratnya kop Kejaksaan Agung.
 hartono: Ini hanya selembar kertas, Pak Plt. Kalau besok beliau pulih, kita robek bersama-sama. Saya sendiri yang akan menuangkan tehnya.
+hartono [?racun_diumumkan]: Dua hari lalu Anda mengumumkan bahwa beliau diracun, dan bursa harus ditutup. Saya tidak menyalahkan Anda. Saya hanya bertanya, siapa yang sekarang bisa menenangkan rakyat, kalau bukan yang masih duduk di meja ini?
 hartono [?wapres_dicatat]: Yang ini juga boleh Anda catat dua halaman, seperti yang dulu.
 narrator: Dua puluh tiga menteri melihat ke arah kertas itu. Tidak satu pun melihat ke arahmu.
 ? Pena sudah diletakkan di sampingmu, dan semua orang menunggu. Apa yang kamu tulis, atau tidak kamu tulis?
@@ -172,7 +173,7 @@ narrator @kirana [!opini_jujur]: Di lorong, Kirana berhenti di depan jam dinding
 @time Tahun 14 · Bulan ke-8 · 00.40
 @bg agung
 @focus Pelaku yang ingin bekerja sama: syarat saksi pelaku dan kejujuran tentang apa yang bisa dijanjikan.
-@route T>=50 -> 5352
+@route T>=50 ?kirana_saksi -> 5352
 @note Lewat tengah malam, Kirana Adiwangsa datang sendirian ke lobi Gedung Bundar. Ia tidak membawa pengacara. Ia membawa satu map.
 narrator @kirana: Kirana duduk di bangku lobi tanpa ajudan dan tanpa map. Untuk sekali ini, tidak ada satu pun yang sudah ia susun lebih dulu.
 kirana: Satpammu menyuruhku mengisi buku tamu.
@@ -198,7 +199,7 @@ kirana: Malam ini aku tidak bisa membedakannya. Boleh dua-duanya?
 ! Menjanjikan status atau keringanan yang tidak sesuai ketentuan dapat merusak keabsahan kesaksian dan kepercayaan pada proses.
 < you: Baik. Saksi pelaku. Asal semuanya diserahkan malam ini.
 < kirana: (menatapmu, sedikit terlalu lama) Kamu tidak pandai berbohong. Tapi aku terlalu lelah untuk menolaknya.
-* [1 i-2 l-1] Tolak. Kesaksian dari dalang yang bertahun-tahun mempermainkan Kejaksaan tidak akan dipercaya hakim mana pun.
+* [1 i-2 l-1 +kirana_tewas] Tolak. Kesaksian dari dalang yang bertahun-tahun mempermainkan Kejaksaan tidak akan dipercaya hakim mana pun.
 > Kirana memasukkan map itu kembali ke tasnya dan pergi. Seminggu kemudian, map itu ditemukan terbakar di mobilnya di jalan tol, dengan Kirana di dalamnya.
 ! Keterangan pelaku tetap dapat diuji dan dikuatkan bukti lain. Menolaknya sama sekali dapat menghilangkan bukti penting dan membahayakan nyawa.
 < you: Tidak ada hakim yang akan percaya kepadamu, Kirana. Termasuk saya.
@@ -255,7 +256,8 @@ arifin: Berapa orang yang harus setia supaya saya hidup sampai malam ini. Delapa
 arifin: Mereka bilang saya hampir meninggal dua kali. Sekali karena stroke, sekali karena kantong infus. Ceritakan semuanya. Jangan ada yang disaring.
 arifin [?perawat_ditangkap]: Wahyu, perawat itu. Dari semua perawat di sini, dia yang paling pelan memasang jarum. Itu bagian yang tidak bisa saya mengerti.
 narrator: Kamu menceritakan semuanya. Draf keterangan medis. Infus. Nota Kesepahaman. Dan Proyek Cermin di pemilu yang memenangkannya.
-narrator @arifin [?kirana_tewas]: Kamu juga menceritakan Kirana, yang tewas di tangga rumah aman. Presiden memejamkan mata lama.
+narrator @arifin [?kirana_tewas ?kirana_saksi]: Kamu juga menceritakan Kirana, yang tewas di tangga rumah aman. Presiden memejamkan mata lama.
+narrator @arifin [?kirana_tewas !kirana_saksi]: Kamu juga menceritakan Kirana: malam ia datang ke lobi, jawabanmu, dan mobil yang terbakar seminggu kemudian. Presiden tidak bertanya siapa yang salah. Ia hanya berhenti menulis.
 arifin: Kemenangan saya... dibantu data curian, dan saya tidak tahu. Lalu wakil saya menjual negeri ini dengan syarat saya mati lebih dulu. Saya ingin memberhentikannya besok pagi.
 arifin: Saya punya hak itu, bukan? Katakan bahwa saya punya hak itu.
 ? Apa nasihatmu kepada Presiden?
@@ -413,14 +415,16 @@ brenner @layar: Satu pertanyaan, karena Bapak sopan. Berapa lama sebuah negara b
 @note DPR meminta Mahkamah Konstitusi memeriksa pendapatnya bahwa Wakil Presiden melakukan pelanggaran hukum. Kejaksaan diminta menghadirkan bukti dan saksi.
 narrator @hadi: Sembilan hakim konstitusi duduk di bawah lambang Garuda. Kursi pengunjung penuh. Di meja kuasa hukum Wakil Presiden, Hadi Prasetyo merapikan dasinya, seperti belasan tahun lalu di Pengadilan Negeri Waringin.
 narrator @hadi [?dpr_dilayani]: Di meja kuasa DPR, map-map dari Kejaksaan berderet menurut nomor. Hadi sudah menghitungnya sebelum sidang dibuka, dan kelihatannya jumlahnya tidak ia sukai.
-hadi: Yang Mulia, Nota Kesepahaman ini diserahkan oleh seorang kepala staf yang sakit hati, kepada Jaksa Agung yang pernah ia bantu selama sebelas tahun. Bagaimana kita tahu ini bukan rekayasa?
+hadi [!b_kanopi_nota]: Yang Mulia, Jaksa Agung menceritakan sebuah Nota Kesepahaman yang pernah ia baca di lobi kantornya, lewat tengah malam. Notanya terbakar. Pembawanya meninggal. Bagaimana kita menguji sebuah ingatan?
+hadi [?b_kanopi_nota]: Yang Mulia, Nota Kesepahaman ini diserahkan oleh seorang kepala staf yang sakit hati, kepada Jaksa Agung yang pernah ia bantu selama sebelas tahun. Bagaimana kita tahu ini bukan rekayasa?
 narrator @hadi: Ia benar, dan ia tahu bahwa ia benar. Dua ratus orang di kursi pengunjung menoleh kepadamu bersamaan.
 narrator @hadi [?darah_dua_lab]: Dua amplop laboratorium tergeletak bersebelahan di meja majelis, dari dua kota, dengan angka yang sama. Hadi sudah membacanya dua kali. Ia menggeser salah satunya sedikit lebih jauh, seolah jarak bisa mengubahnya.
-narrator @- [?kirana_tewas]: Saksi kuncinya sudah tiada. Yang tersisa hanya berita acara yang ia tandatangani sebelum tewas di tangga rumah aman.
+narrator @- [?kirana_tewas ?kirana_saksi]: Saksi kuncinya sudah tiada. Yang tersisa hanya berita acara yang ia tandatangani sebelum tewas di tangga rumah aman.
 narrator @kirana [?kirana_saksi !kirana_tewas]: Kirana Adiwangsa duduk di kursi saksi dengan pengawalan LPSK, wajahnya tenang.
 kirana [?kirana_saksi !kirana_tewas]: Saya mengetik draf medis itu sendiri. Saya menyesal. Nota ini asli; saya menyaksikan penandatanganannya.
 narrator @kirana [?rumah_aman_selamat ?kirana_saksi !kirana_tewas]: Di bawah kursinya ada tas kecil. Sejak malam di Bogor itu ia tidak pernah lagi meletakkan tasnya lebih dari satu langkah dari kaki.
 hadi: Saya tidak menuduh Saudara Jaksa Agung berbohong. Saya hanya bertanya, kalau beliau keliru, dari mana kita akan tahu?
+narrator @hadi [!kirana_saksi]: Yang ia serang bukan cuma nota yang sudah jadi abu. Kalau ceritamu tentang nota itu jatuh, setiap bukti lain yang kamu antar ke ruangan ini ikut diragukan.
 ? Bagaimana kamu menghadapi serangan terhadap keaslian bukti?
 * [10 i+3 l+2 ?b_kanopi_nota ?b_infus_diganti +mk_bukti_kuat] Hadirkan bukti yang saling menguatkan: nilai hash, uji tanda tangan, hasil laboratorium, dr. Sinta, dan aliran dananya.
 > Hadi membaca laporan pertemuan di rumah makan Jalan Merdeka Selatan, yang kamu tulis sebelas bulan lalu. Ia menutup mapnya. "Saya tidak punya pertanyaan lagi, Yang Mulia."
@@ -429,11 +433,26 @@ hadi: Saya tidak menuduh Saudara Jaksa Agung berbohong. Saya hanya bertanya, kal
 < you: Nilai hash yang dicatat panitera pada hari yang sama. Hasil darah dengan jam cetaknya. Uang yang berjalan melewati empat bank.
 < you [?kardus_diuji]: Satu kardus yang selamat karena sebuah mesin macet, lengkap dengan sidik jari petugas kebersihan yang tidak tahu apa isinya.
 < you [?pertemuan_dicatat]: Dan laporan pertemuan saya dengan Kirana Adiwangsa, yang saya tulis malam itu juga, ketika saya belum tahu suatu hari Bapak Hadi akan menanyakannya.
-* [5] Tegaskan bahwa Kejaksaan menjamin keaslian bukti itu, dengan reputasimu dan sumpah jabatanmu sebagai jaminannya.
+* [5 ?kirana_saksi] Tegaskan bahwa Kejaksaan menjamin keaslian bukti itu, dengan reputasimu dan sumpah jabatanmu sebagai jaminannya.
 > Hakim konstitusi mencatat jaminanmu dengan sopan. "Reputasi bukan alat bukti, Saudara Jaksa Agung." Putusan menjadi lebih sulit diprediksi.
 ! Keaslian bukti dibuktikan dengan dokumentasi dan pengujian, bukan dengan reputasi pejabat yang menghadirkannya.
 < you: Yang Mulia, saya bersumpah atas jabatan saya bahwa bukti itu asli.
 < hadi: (duduk kembali, nyaris menyesal) Terima kasih. Itu jawaban yang saya harapkan.
+* [10 i+3 l+1 !kirana_saksi] Akui bahwa ingatanmu tidak bisa diuji. Minta nota itu dikesampingkan, dan majelis menilai bukti yang masih ada saja.
+> Hadi berdiri, lalu duduk lagi tanpa bicara. Ketua majelis mencoret satu baris dari daftar bukti. Yang tersisa lebih pendek daripada yang kamu harapkan, dan tidak ada satu pun yang bergantung pada ingatanmu.
+! Mahkamah Konstitusi menilai alat bukti dari persesuaiannya dengan alat bukti lain (UU MK Pasal 37), dan permohonan hanya dapat dikabulkan dengan sekurang-kurangnya dua alat bukti (Pasal 45 ayat (2)). Ingatan satu orang tentang dokumen yang sudah tidak ada sangat lemah bila tidak didukung bukti lain.
+< you: Bapak Hadi benar, Yang Mulia. Kalau saya keliru tentang nota itu, tidak seorang pun di ruangan ini bisa tahu. Jadi jangan pakai ingatan saya.
+< you: Pakailah yang tidak perlu mengingat: nilai hash yang dicatat panitera, dan uang yang berjalan melewati empat bank.
+< hadi: (merapikan map yang sudah rapi) Saya menyiapkan enam pertanyaan untuk Saudara. Sayang sekali.
+* [4 i-1 !kirana_saksi] Bersumpah bahwa ingatanmu tentang isi nota itu benar, baris demi baris, dengan sumpah jabatanmu sebagai jaminannya.
+> Hadi memintamu mengulang isinya dari awal. Pada baris ketiga kamu menyebut angka yang berbeda dari laporanmu sendiri. Bedanya kecil. Seluruh ruangan mendengarnya.
+! Orang boleh menerangkan apa yang ia lihat sendiri, dan keterangan itu dinilai bersama alat bukti lain. Sumpah jabatan tidak menambah bobotnya, apalagi bila dokumennya sudah tidak ada untuk dibandingkan.
+< you: Saya membacanya sendiri, Yang Mulia. Saya ingat setiap barisnya.
+< hadi: Setiap baris. (membuka tutup pulpennya) Kalau begitu, mari kita mulai dari yang pertama.
+* [7 i+1 l+1 ?kirana_saksi !b_infus_diganti] Hadirkan nota itu dengan uji tanda tangannya, dan akui bahwa soal infus kamu belum punya bukti yang bisa diuji.
+> Ahli menerangkan dua tanda tangan itu selama empat puluh menit, dan Hadi tidak menyela sekali pun. Soal infus, majelis mencatat pengakuanmu kata demi kata. Satu tuduhan berdiri. Satu lagi tidak.
+! Mahkamah Konstitusi menilai alat bukti dari persesuaiannya satu sama lain. Mengakui batas pembuktian lebih baik daripada memaksakan tuduhan yang tidak didukung bukti dan melemahkan tuduhan yang lain.
+< you: Nota ini boleh Bapak Hadi uji sesukanya. Soal infus, saya punya keyakinan, Yang Mulia. Keyakinan bukan alat bukti.
 @place Gedung Mahkamah Konstitusi · Selasar
 narrator @maya: Sidang diskors dua puluh menit. Maya mendatangimu di selasar dengan map kuning dan wajah yang tidak bertanya apakah kamu sempat makan.
 ? Di tengah sidang Mahkamah Konstitusi, berkas lain tiba di mejamu. Kilat Data melaporkan Citra Lestiani ke polisi atas akses ilegal dan pencurian data perusahaan. Berkasnya sudah lengkap, dan unsur pidananya, kata JAM Pidum, terpenuhi. LPSK, Komnas HAM, dan ribuan pesan publik memintamu menghentikannya.

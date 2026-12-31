@@ -217,7 +217,12 @@ Ucapan tokoh utama (`you`) sebelum keputusan sebaiknya berupa pertanyaan atau
 keraguan; sikap tegasnya ditaruh di reaksi supaya jawaban terbaik tidak tertebak.
 
 Satu bab boleh memiliki beberapa keputusan berurutan. Setiap keputusan butuh
-minimal dua opsi dan minimal satu opsi tanpa syarat.
+minimal dua opsi, dan setiap jalur harus punya jawaban: minimal satu opsi tanpa syarat,
+atau sepasang opsi yang syaratnya saling melengkapi (`?tanda` dan `!tanda`).
+
+Bila hasil sebuah pilihan mengubah keadaan (seseorang ditahan, pergi, atau meninggal),
+beri tanda dan sesuaikan adegan berikutnya, termasuk di bab yang sama. Tanda baru pada
+opsi lama dipasang sendiri ke simpanan pemain yang sudah melewatinya (`js/vn-save.js`).
 
 ### Teka-teki berlampiran
 
