@@ -5,7 +5,7 @@
    Daftar di antara tanda BERKAS ditulis oleh scripts/build-pwa.mjs; jangan disunting langsung. */
 'use strict';
 /* BERKAS:mulai */
-const VERSI = 'a60a367c';
+const VERSI = '58a51e66';
 const INTI = [
  "classic.html",
  "download.html",
@@ -237,7 +237,7 @@ const GAMBAR = {
  "img/tokoh/bantuan.webp": "41a2f7e4",
  "img/tokoh/baskara.webp": "3cc68e49",
  "img/tokoh/benny.webp": "ae30780d",
- "img/tokoh/bondan-rutan.webp": "9571258a",
+ "img/tokoh/bondan-rutan.webp": "fda71f9f",
  "img/tokoh/bondan.webp": "fb518eb6",
  "img/tokoh/boni.webp": "f0061879",
  "img/tokoh/brenner.webp": "f357d3e0",
@@ -251,7 +251,7 @@ const GAMBAR = {
  "img/tokoh/dimas-2.webp": "2afe9f76",
  "img/tokoh/dimas-3.webp": "24980fef",
  "img/tokoh/dimas-4.webp": "a69579c1",
- "img/tokoh/dimas-5.webp": "7c198d24",
+ "img/tokoh/dimas-5.webp": "6bd6fcdc",
  "img/tokoh/dimas-calon.webp": "11580ed4",
  "img/tokoh/dimas-capeg.webp": "23013600",
  "img/tokoh/dimas-gb.webp": "6dfff5df",
@@ -324,7 +324,7 @@ const GAMBAR = {
  "img/tokoh/kecil/dimas-2.webp": "0971f6c7",
  "img/tokoh/kecil/dimas-3.webp": "3896e332",
  "img/tokoh/kecil/dimas-4.webp": "daf312f3",
- "img/tokoh/kecil/dimas-5.webp": "d5b5af24",
+ "img/tokoh/kecil/dimas-5.webp": "4a79de9a",
  "img/tokoh/kecil/dimas-gb.webp": "2be8a832",
  "img/tokoh/kecil/dimas.webp": "7466f4e7",
  "img/tokoh/kecil/dodi.webp": "e5eb06e5",
