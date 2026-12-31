@@ -421,7 +421,7 @@ ratna: Orang mengira uang kotor itu ada baunya. Tidak, Pak Direktur. Baunya sama
 < ratna: Pak, kalau datanya datang lewat situ, saya tidak pernah melihatnya. Tolong jangan perlihatkan kepada saya.
 @place Rutan Negara · Ruang Kunjungan
 @time Beberapa minggu kemudian
-narrator @dimas: Kamu menjenguk Dimas sekali di rutan. Ia lebih kurus dan bercukur rapi. Kaki meja di antara kalian dipaku ke lantai.
+narrator @dimas: Kamu menjenguk Dimas sekali di rutan. Ia lebih kurus dan bercukur rapi, dan masih berusaha tersenyum seperti dulu. Kaki meja di antara kalian dipaku ke lantai.
 dimas: Alya sekarang menggambar jantung. Semuanya diberi kaki, supaya bisa lari. Kakimu masih tiga.
 dimas [?alya_jujur]: Di surat terakhirnya ada gambar orang yang belum diwarnai. Katanya, itu orang yang harus Ayah mintai maaf. Warnanya menunggu Ayah selesai. (menutup mulutnya sebentar) Siapa yang bilang begitu ke dia?
 you: Harga cabai naik lagi.

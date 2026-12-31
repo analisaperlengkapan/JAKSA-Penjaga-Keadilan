@@ -25,7 +25,7 @@ window.VN_DATA = {
   "finalEndings": 9,
   "clues": 145,
   "cast": 128,
-  "words": 134284
+  "words": 134290
  },
  "cast": {
   "ibu": {
@@ -28427,11 +28427,11 @@ window.VN_DATA = {
    "tail": [
     {
      "who": "narrator",
-     "text": "Kamu menjenguk Dimas sekali di rutan. Ia lebih kurus dan bercukur rapi. Kaki meja di antara kalian dipaku ke lantai.",
+     "text": "Kamu menjenguk Dimas sekali di rutan. Ia lebih kurus dan bercukur rapi, dan masih berusaha tersenyum seperti dulu. Kaki meja di antara kalian dipaku ke lantai.",
      "show": "dimas",
      "place": "Rutan Negara · Ruang Kunjungan",
      "time": "Beberapa minggu kemudian",
-     "bid": "c2a55f81bb"
+     "bid": "13fc0f5028"
     },
     {
      "who": "dimas",
@@ -28527,7 +28527,7 @@ window.VN_DATA = {
    "caseNote": "Pembayaran untuk Dimas, rekening JM, dan pengacara Galang berasal dari rekening yang sama di Singapura: Meridian Trust. Bank di luar negeri hanya memberi data melalui jalur resmi.",
    "echelon": "Direktur Penyidikan · Madya Pati Jaksa · Kejaksaan Agung",
    "next": 4203,
-   "fp": "92f47e66d6",
+   "fp": "4234518ccf",
    "rules": "5965fa2906",
    "logic": "608c7692ba"
   },
