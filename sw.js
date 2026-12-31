@@ -5,7 +5,7 @@
    Daftar di antara tanda BERKAS ditulis oleh scripts/build-pwa.mjs; jangan disunting langsung. */
 'use strict';
 /* BERKAS:mulai */
-const VERSI = 'fa15f034';
+const VERSI = 'a60a367c';
 const INTI = [
  "classic.html",
  "download.html",
@@ -437,7 +437,7 @@ const GAMBAR = {
  "img/tokoh/kecil/wardah.webp": "ac9687a1",
  "img/tokoh/kecil/wexley.webp": "9921e38c",
  "img/tokoh/kecil/wibisono.webp": "ed2044f4",
- "img/tokoh/kecil/widyaiswara.webp": "f834f833",
+ "img/tokoh/kecil/widyaiswara.webp": "669ba798",
  "img/tokoh/kecil/wulan.webp": "43770d38",
  "img/tokoh/kecil/yoga.webp": "4e120280",
  "img/tokoh/kecil/yudha.webp": "61382f84",
@@ -521,7 +521,7 @@ const GAMBAR = {
  "img/tokoh/wexley.webp": "9ba356bd",
  "img/tokoh/wibisono-rawat.webp": "1eea60cf",
  "img/tokoh/wibisono.webp": "9a28682f",
- "img/tokoh/widyaiswara.webp": "9f84d710",
+ "img/tokoh/widyaiswara.webp": "a34d438c",
  "img/tokoh/wulan.webp": "2e11d08a",
  "img/tokoh/yoga-sipil.webp": "cb9d183f",
  "img/tokoh/yoga.webp": "c8eb1bea",
