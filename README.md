@@ -1,8 +1,8 @@
 # JAKSA: Penjaga Keadilan
 
 Visual novel edukasi interaktif tentang tugas dan fungsi **Kejaksaan Republik
-Indonesia**. Cerita dibuka ketika kamu masih **calon jaksa**, tiga minggu sebelum
-mengucapkan sumpah, dan diminta menandatangani berita acara pemusnahan yang tidak
+Indonesia**. Cerita dibuka ketika kamu masih **calon jaksa** di satuan kerja
+pertamamu, dan diminta menandatangani berita acara pemusnahan yang tidak
 pernah kamu saksikan. Jabatan, tempat, tokoh, dan perkara berikutnya baru
 terungkap ketika kamu sampai di sana.
 
@@ -14,17 +14,17 @@ terungkap ketika kamu sampai di sana.
 
 ## Ringkasan (versi 12.9.1)
 
-- **7 saga**, **32 akta**, **220 bab** (168 bab utama dan 52 cabang)
+- **7 saga**, **32 akta**, **223 bab** (171 bab utama dan 52 cabang)
 - **17 jenjang jabatan**, dimulai dari calon jaksa, dengan mutasi antarsatuan
   kerja
-- **304 keputusan** dengan **832 pilihan**, masing-masing dengan akibat dan
+- **309 keputusan** dengan **847 pilihan**, masing-masing dengan akibat dan
   penjelasan hukum
-- **14 teka-teki berlampiran**: tabel data asli perkara yang harus dihitung
+- **15 teka-teki berlampiran**: tabel data asli perkara yang harus dihitung
   sendiri, dengan petunjuk opsional
 - **75 akhir**: 46 akhir cepat, 20 akhir saga, dan 9 akhir final, masing-masing
   sebuah adegan dengan tempat, waktu, dan percakapannya sendiri
-- **145 bukti**, **127 tokoh**, **87 istilah** glosarium, **35 rujukan** hukum
-- Sekitar **131 ribu kata** naskah, ditulis dalam format teks di `story/`
+- **145 bukti**, **128 tokoh**, **93 istilah** glosarium, **36 rujukan** hukum
+- Sekitar **134 ribu kata** naskah, ditulis dalam format teks di `story/`
 - **Adegan yang menanggapi pilihanmu**: tokoh utama ikut bicara, lawan bicaranya
   menjawab, dan banyak bab ditutup kejadian yang menarik ke bab berikutnya
 - **Pilihan lama yang kembali**: hampir setiap keputusan disinggung lagi di bab
@@ -37,6 +37,8 @@ terungkap ketika kamu sampai di sana.
   dan 83 foto barang bukti
 - **Seragam, tanda pangkat, dan atribut Kejaksaan** mengikuti Peraturan
   Kejaksaan 4/2021, dan berganti sesuai jabatan serta adegan
+- **Alur calon jaksa, nama pangkat, dan sanksi** mengikuti PP 46/2026 tentang
+  Manajemen Kepegawaian Jaksa
 - **Nama jabatan dan satuan kerja** mengikuti PER-006/A/JA/07/2017 yang terakhir
   diubah dengan Peraturan Kejaksaan 3/2024
 - Mode **visual novel** dan **mode klasik** berbasis kuis
@@ -300,9 +302,9 @@ dan integritas rendah. Pemeriksaan ini juga menghitung ulang jawaban setiap
 teka-teki langsung dari tabelnya (`scripts/check-puzzles.mjs`) dan menjaga agar
 jawaban terbaik tidak bisa ditebak dari panjang teksnya. Perkenalan tokoh juga
 dijaga: nama dan jabatan tidak dijelaskan dua kali, dan "Jaksa Muda" hanya
-dipakai sebagai pangkat (III/d). Pada naskah saat ini
-seluruh 220 bab dan 75 akhir dapat dicapai, dan jalur terbaik dari Saga I sampai
-akhir final bernilai 2830/2830 poin.
+dipakai sebagai jenjang jabatan. Pada naskah saat ini
+seluruh 223 bab dan 75 akhir dapat dicapai, dan jalur terbaik dari Saga I sampai
+akhir final bernilai 2880/2880 poin.
 
 ### Tanda tangan rilis
 

@@ -7,6 +7,33 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/).
 Tugas setiap jabatan dicocokkan dengan aturan organisasi Kejaksaan, dan bab-bab yang
 paling tipis diperdalam. Catatan ini bebas bocoran.
 
+### Dari calon jaksa sampai disumpah
+
+- Pembukaan cerita ditulis ulang dan bertambah tiga bab. Kamu bekerja dulu di satuan
+  kerja pertamamu, dipanggil mengikuti Pendidikan dan Pelatihan Pembentukan Jaksa (PPPJ)
+  di Badiklat, menjalani praktik kerja lapangan, disumpah, lalu ditempatkan di kota lain.
+- Tanda pangkat pertamamu satu balok. Papan PPPJ hanya dipakai selama diklat, dan sesudah
+  sumpah yang berganti adalah tulisannya.
+- Tokoh baru di Badiklat, satu teka-teki baru, dan lima keputusan baru. Sebagian
+  kembali bertahun-tahun kemudian.
+
+### Menyesuaikan dengan PP 46/2026
+
+- Nama pangkat memakai yang baru, dari Yuana Wira Jaksa sampai Nindya Pati Jaksa, dan
+  Adhyaksa Utama untuk Jaksa Agung. Sebutan lama tetap ada sebagai jenjang jabatan. Mode
+  klasik ikut disesuaikan, termasuk nama predikat yang tadinya sama dengan pangkat itu.
+- Bentuk tanda pangkat tidak berubah, karena peraturan pelaksananya belum ditemukan.
+- Sanksi, pembebastugasan, dan pemberhentian sementara jaksa memakai istilah dan wewenang
+  yang berlaku. Mutasi tidak lagi digambarkan sebagai hukuman.
+- Glosarium dan rujukan bertambah: PPPJ, pangkat, sanksi kode perilaku, Majelis Kehormatan
+  Jaksa, dan pembebastugasan sementara.
+
+### Simpanan lama
+
+- Simpanan yang sudah melewati prolog tetap di tempatnya; Riwayat dan Ulangi mengenali
+  jawaban prolog yang kalimatnya ditulis ulang. Yang sedang di dalam prolog mengulang
+  bab itu dari awal.
+
 ### Tugas dan fungsi jabatan
 
 Acuannya PER-006/A/JA/07/2017 yang terakhir diubah dengan Peraturan Kejaksaan 3/2024.

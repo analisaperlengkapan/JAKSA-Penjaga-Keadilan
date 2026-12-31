@@ -192,25 +192,27 @@ lebih dulu supaya pergantian adegan tidak berkedip. Jalankan
 
 Dasarnya PER-002/A/JA/04/2018 sebagaimana diubah dengan Peraturan Kejaksaan
 13/2020 dan 4/2021. Bentuk lambang mengikuti Lampiran II Peraturan Kejaksaan
-4/2021.
+4/2021. Nama pangkat mengikuti PP 46/2026; bentuk lambangnya belum diubah karena
+peraturan pelaksananya belum ditemukan (31 Desember 2026).
 
 | Potret | Pangkat dan jabatan | Tanda pangkat |
 | --- | --- | --- |
-| `you-calon` | calon jaksa (siswa PPPJ) | papan PPPJ |
-| `you` | Ajun Jaksa Madya (III/a) | satu balok |
-| `you-ajun`, `you-kasubsi` | Ajun Jaksa (III/b) | dua balok |
-| `you-kasi` | Jaksa Pratama (III/c), kepala seksi | tiga balok |
-| `you-kasi2` | Jaksa Muda (III/d), kepala seksi | satu melati |
-| `you-kajari` | Jaksa Madya (IV/a), Kajari | dua melati, lis merah |
-| `you-2` | Jaksa Madya (IV/a), asisten | dua melati |
-| `you-2-aspidsus` | Jaksa Utama Pratama (IV/b), asisten | tiga melati |
+| `you-capeg` | calon jaksa di satuan kerja (III/a) | satu balok, tulisan KEJAKSAAN RI |
+| `you-calon` | calon jaksa selama diklat (siswa PPPJ) | papan PPPJ |
+| `you` | Yuana Wira Jaksa (III/a) | satu balok |
+| `you-ajun`, `you-kasubsi` | Muda Wira Jaksa (III/b) | dua balok |
+| `you-kasi` | Madya Wira Jaksa (III/c), kepala seksi | tiga balok |
+| `you-kasi2` | Sena Wira Jaksa (III/d), kepala seksi | satu melati |
+| `you-kajari` | Adi Wira Jaksa (IV/a), Kajari | dua melati, lis merah |
+| `you-2` | Adi Wira Jaksa (IV/a), asisten | dua melati |
+| `you-2-aspidsus` | Nindya Wira Jaksa (IV/b), asisten | tiga melati |
 | `you-2-sagara`, `you-2-wakajati` | IV/b, Wakajati | tiga melati, lis merah |
-| `you-2-plt`, `you-2-kajati` | Jaksa Utama Muda (IV/c), Kajati | satu bintang, lis merah |
+| `you-2-plt`, `you-2-kajati` | Muda Pati Jaksa (IV/c), Kajati | satu bintang, lis merah |
 | `you-2-dirdik` | IV/c, direktur | satu bintang |
-| `you-2-dirdik2` | Jaksa Utama Madya (IV/d) | dua bintang |
-| `you-2-jam` | Jaksa Utama (IV/e), JAM | tiga bintang |
+| `you-2-dirdik2` | Madya Pati Jaksa (IV/d) | dua bintang |
+| `you-2-jam` | Nindya Pati Jaksa (IV/e), JAM | tiga bintang |
 | `you-3-waja` | Wakil Jaksa Agung | tiga bintang, lis merah |
-| `you-3-ja` | Jaksa Agung | empat bintang, lis merah |
+| `you-3-ja` | Jaksa Agung (Adhyaksa Utama) | empat bintang, lis merah |
 
 Pakaian selain PDH diatur per bab di `OUTFIT`: toga untuk sidang pidana, pakaian
 biasa untuk perkara anak dan di luar dinas, serta PSL dengan lencana Kejaksaan

@@ -122,12 +122,28 @@ JAM Pidsus, Wakil Jaksa Agung, Plt. Jaksa Agung, dan Jaksa Agung. Satuan kerja
 praktik kenaikan jabatan disertai mutasi (*tour of duty* dan *tour of area*).
 Bila tokoh tetap di satuan kerja yang sama, jelaskan alasannya di `@promote`.
 
+### Alur calon jaksa, pangkat, dan sanksi
+
+Acuannya PP 46/2026 tentang Manajemen Kepegawaian Jaksa.
+
+- Urutannya: diangkat dengan formasi calon jaksa dan bekerja di satuan kerja pertama,
+  dipanggil PPPJ di Badiklat, lulus dan diangkat Jaksa Agung, mengucapkan sumpah, lalu
+  ditempatkan (Pasal 30 sampai 36). Lama PPPJ berbeda tiap angkatan; di cerita enam bulan.
+- Tanda pangkat calon jaksa satu balok dengan tulisan KEJAKSAAN RI. Papan PPPJ hanya
+  dipakai selama diklat. Sesudah sumpah tetap satu balok, tulisannya JAKSA.
+- Pangkat (Pasal 17 dan 18) dan jenjang jabatan (Pasal 12) punya nama yang berbeda.
+  Kolom kedua `@@ACT` dan `@echelon` berisi pangkat, misalnya `Sena Wira Jaksa`.
+- Sanksi kode perilaku ada di Pasal 47. Mutasi bukan sanksi. "Dibebastugaskan sementara"
+  (Pasal 129) dipakai selama pemeriksaan; "diberhentikan sementara" (Pasal 128) dipakai
+  antara lain bila jaksa ditahan. Keduanya wewenang Jaksa Agung.
+
 ### Penomoran bab
 
 `id = saga × 1000 + akta-dalam-saga × 100 + urutan`. Urutan 01–49 untuk bab
 utama, 51–99 untuk cabang. Urutan 00 dipakai untuk bab pembuka yang disisipkan
 sebelum bab 01, misalnya prolog `1100` (calon jaksa) dan `3300` (hari pertama
-Wakajati). Bab utama dimainkan menurut urutan di berkas, bukan menurut angka.
+Wakajati). Bab prolog lain memakai akta 0: `1001` sampai `1003` (diklat, praktik,
+dan sumpah), dimainkan sesudah `1100`. Bab utama dimainkan menurut urutan di berkas, bukan menurut angka.
 Pengecualian: Akta 13 (Kejati Kepulauan Sagara) memakai `3601`–`3653` walau
 letaknya sebelum `3300`, supaya id bab lama dan simpanan pemain tidak berubah.
 Contoh: `5302` adalah bab utama kedua akta ketiga
@@ -143,7 +159,7 @@ Saga V; `5351` adalah cabang pertama akta itu.
 @focus Perintangan penyidikan; pembuktian ilmiah
 @note Catatan berkas yang tampil di tab Berkas.
 @puzzle Teka-teki yang tampil di kartu bab.
-@prolog Tiga minggu sebelum sumpah   // bab pembuka sebelum akta pertama; di luar hitungan bab
+@prolog Satuan kerja pertama   // bab pembuka sebelum akta pertama; di luar hitungan bab
 @echelon Jabatan khusus untuk bab ini (menimpa jabatan akta)
 @jenjang plt_kajati     // jenjang khusus untuk bab ini (menimpa jenjang akta)
 @branch 5302            // hanya untuk bab cabang: bab asal
@@ -371,7 +387,7 @@ dan makin besar yang ia tanggung.
 | Kepala Kejaksaan Negeri sampai Kepala Kejaksaan Tinggi | Memimpin gelar perkara, menerbitkan surat perintah, menyetujui langkah, dan sesekali meninjau setelah keadaan aman. |
 | Direktur sampai Jaksa Agung | Menentukan arah, sumber daya, dan risiko. Tim di lapangan melapor lewat `@layar`, `@radio`, atau `@telepon`. |
 
-Dasarnya Perpres 38/2010 yang terakhir diubah dengan Perpres 15/2024: Pasal 6 (Jaksa
+Dasarnya Perpres 38/2010 yang terakhir diubah dengan Perpres 45/2026: Pasal 6 (Jaksa
 Agung), Pasal 41 dan Pasal 46 (Kajati dan Kajari mengendalikan pelaksanaan tugas di daerah
 hukumnya), serta Pasal 67 (setiap pimpinan satuan memimpin, mengoordinasikan, dan memberi
 petunjuk kepada bawahan).
@@ -421,7 +437,7 @@ gagal bila ada jalan buntu, data basi, ending cepat yang tidak tercapai,
 teka-teki yang jawabannya tidak cocok dengan tabelnya, atau jawaban terbaik yang
 terlalu sering paling panjang atau paling pendek (batas 60%).
 Pemeriksaan juga gagal bila naskah memakai "jaksa muda" dengan huruf kecil
-(rancu dengan pangkat Jaksa Muda, III/d; tulis "jaksa baru"), atau bila
+(rancu dengan jenjang jabatan Jaksa Muda; tulis "jaksa baru"), atau bila
 perkenalan tokoh berulang. Papan nama sudah menampilkan nama dan jabatan, jadi
 keterangan tokoh di `@@CAST` dan kalimat pertamanya harus menambah hal baru.
 

@@ -22,18 +22,20 @@ untuk menanam tatanan dunia baru.
 
 | Saga | Judul | Tingkat | Wilayah | Jabatan protagonis |
 | --- | --- | --- | --- | --- |
-| I | Akar Serabut | Dasar | Kejari Lembah Sari → Kejari Waringin | Calon jaksa → Jaksa Pidum → Jaksa Pidsus → Kasubsi Penyidikan (Ajun Jaksa Madya → Ajun Jaksa) |
-| II | Akar Tunggang | Menengah | Kejari Tanjung Sela → Kejari Bukit Kemuning | Kasi Pidsus (Jaksa Pratama → Jaksa Muda) → Plt. Kajari → Kajari |
+| I | Akar Serabut | Dasar | Kejari Lembah Sari → Kejari Waringin | Calon jaksa → Jaksa Pidum → Jaksa Pidsus → Kasubsi Penyidikan (Yuana Wira Jaksa → Muda Wira Jaksa) |
+| II | Akar Tunggang | Menengah | Kejari Tanjung Sela → Kejari Bukit Kemuning | Kasi Pidsus (Madya Wira Jaksa → Sena Wira Jaksa) → Plt. Kajari → Kajari |
 | III | Batang | Sulit | Kejati Nusa Karya → Kejati Kepulauan Sagara → Kejati Nusa Karya | Aspidsus → Wakajati → Plt. Kajati → Kajati |
 | IV | Dahan | Sangat Sulit | Kejaksaan Agung (Gedung Bundar) | Direktur Penyidikan → Plt. JAM Pidsus → JAM Pidsus |
 | V | Mahkota | Ekstrem | Jakarta, pusat kekuasaan | Wakil Jaksa Agung → Plt. Jaksa Agung → Jaksa Agung |
 | VI | Kanopi | Global | Lintas negara | Jaksa Agung Republik Indonesia |
 | VII | Benih | Puncak | Konvensi dunia di Jakarta | Jaksa Agung Republik Indonesia |
 
-Urutan pangkat fungsional mengikuti jenjang jaksa: Ajun Jaksa Madya (III/a),
-Ajun Jaksa (III/b), Jaksa Pratama (III/c), Jaksa Muda (III/d), Jaksa Madya
-(IV/a), Jaksa Utama Pratama (IV/b), Jaksa Utama Muda (IV/c), Jaksa Utama Madya
-(IV/d), dan Jaksa Utama (IV/e). Jabatan struktural naik bertahap: seksi di
+Pangkat mengikuti Pasal 17 dan 18 PP 46/2026: Yuana Wira Jaksa (III/a), Muda
+Wira Jaksa (III/b), Madya Wira Jaksa (III/c), Sena Wira Jaksa (III/d), Adi Wira
+Jaksa (IV/a), Nindya Wira Jaksa (IV/b), Muda Pati Jaksa (IV/c), Madya Pati Jaksa
+(IV/d), Nindya Pati Jaksa (IV/e), dan Adhyaksa Utama untuk Jaksa Agung. Sebutan
+lama (Ajun Jaksa Madya sampai Jaksa Utama) sekarang nama jenjang jabatan
+fungsional, bukan pangkat. Jabatan struktural naik bertahap: seksi di
 Kejari, pimpinan Kejari, asisten dan pimpinan Kejati, direktur dan Jaksa Agung
 Muda di Kejaksaan Agung, Wakil Jaksa Agung, lalu Jaksa Agung yang diangkat
 Presiden. Setelah menjadi Jaksa Agung tidak ada gelar karangan: tantangan
@@ -51,8 +53,8 @@ negara dan kerugian lingkungan oleh Direktur Penyidikan, pemeriksaan jaksa
 tanpa izin Jaksa Agung setelah Putusan MK 15/PUU-XXIII/2025, serta
 pengesampingan perkara dan kasasi demi kepentingan hukum oleh Jaksa Agung.
 
-Kenaikan jabatan disertai mutasi: Kejari Lembah Sari (praktik calon jaksa),
-Kejari Waringin, Kejari Tanjung Sela, Kejari Bukit Kemuning, Kejati Nusa
+Kenaikan jabatan disertai mutasi: Kejari Lembah Sari (satuan kerja
+pertama sebagai calon jaksa), Badiklat Kejaksaan (PPPJ), Kejari Waringin, Kejari Tanjung Sela, Kejari Bukit Kemuning, Kejati Nusa
 Karya, Kejati Kepulauan Sagara, kembali ke Kejati Nusa Karya, lalu Kejaksaan
 Agung. Bila tokoh bertahan di satuan kerja yang sama
 (Kasubsi di Waringin, Plt. Kajati dan Kajati di Nusa Karya), cerita menyebut
@@ -60,7 +62,7 @@ alasannya sebagai pengecualian.
 
 | No. | Jenjang | Satuan kerja di cerita | Wewenang yang diuji |
 | --- | --- | --- | --- |
-| 1 | Calon Jaksa | Kejari Lembah Sari (praktik PPPJ) | Belum berwenang; berita acara dan sumpah jaksa |
+| 1 | Calon Jaksa | Kejari Lembah Sari, lalu Badiklat Kejaksaan (PPPJ) | Belum berwenang; berita acara, daftar hadir, praktik kerja lapangan, calo penempatan, dan sumpah jaksa |
 | 2 | Jaksa Fungsional Seksi Tindak Pidana Umum | Kejari Waringin | Prapenuntutan, dakwaan, tuntutan, diversi, keadilan restoratif |
 | 3 | Jaksa Fungsional Seksi Tindak Pidana Khusus | Kejari Waringin (rotasi antarseksi) | Penyelidikan dan penyidikan korupsi dana desa |
 | 4 | Kepala Subseksi Penyidikan dan Pengendalian Operasi | Kejari Waringin | Rencana penyidikan, memimpin tim, rantai barang bukti |
