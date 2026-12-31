@@ -771,17 +771,13 @@ data.chapters.forEach((ch) => { delete ch._where; });
 // Jejak simpanan lama memakai indeks posisi, yang bergeser bila keputusan disisipkan
 // di depannya. ID ini mengikuti isi, jadi riwayat tetap menunjuk pilihan yang sama.
 const stableId = (parts) => crypto.createHash('sha1').update(parts.join('\u0000')).digest('hex').slice(0, 10);
-// Pergantian sebutan pangkat (PP 46/2026) bukan perubahan isi bab. Sidik untuk simpanan
-// lama dihitung dengan sebutan yang lama, supaya kursornya tidak diulang karenanya.
-const FORMER_RANK = {
-  'Yuana Wira Jaksa': 'Ajun Jaksa Madya', 'Muda Wira Jaksa': 'Ajun Jaksa', 'Madya Wira Jaksa': 'Jaksa Pratama', 'Sena Wira Jaksa': 'Jaksa Muda',
-  'Adi Wira Jaksa': 'Jaksa Madya', 'Nindya Wira Jaksa': 'Jaksa Utama Pratama', 'Muda Pati Jaksa': 'Jaksa Utama Muda',
-  'Madya Pati Jaksa': 'Jaksa Utama Madya', 'Nindya Pati Jaksa': 'Jaksa Utama', 'Adhyaksa Utama': 'Pejabat Negara'
-};
-const formerEchelon = (text) => (text || '').split(' · ').map((part) => FORMER_RANK[part] || part).join(' · ');
 data.chapters.forEach((ch) => {
-  // Sidik isi tanpa ID keputusan, dipakai untuk membandingkan simpanan lama.
-  var sig = stableId(['s', JSON.stringify(ch, (key, value) => key === 'echelon' ? formerEchelon(value) : value)]);
+  // Susunan keputusan, urutan opsi, dan akibatnya, tanpa kalimat apa pun. Simpanan yang belum
+  // membawa ID atau sidik hanya punya indeks, dan indeks itu tetap sah selama nilai ini sama.
+  const rules = stableId(['r', ch.id, JSON.stringify(ch.choices.map((choice) => [choice.if || null, choice.options.map((opt) => [
+    opt.points || 0, opt.integrity || 0, opt.leadership || 0, opt.threat || 0, opt.flags || [], opt.if || null,
+    opt.next == null ? null : opt.next, opt.end || null, opt.fin || null, opt.routes || []
+  ])]))]);
   ch.choices.forEach((choice) => {
     choice.qid = stableId(['q', ch.id, choice.prompt]);
     choice.options.forEach((opt) => { opt.oid = stableId(['o', choice.qid, opt.label]); });
@@ -789,7 +785,7 @@ data.chapters.forEach((ch) => {
   // Sidik per bab agar simpanan bisa membedakan perubahan global dari perubahan
   // bab yang sedang dibuka.
   ch.fp = stableId(['f', JSON.stringify(ch)]);
-  ch.sig = sig;
+  ch.rules = rules;
   // Aturan/efek keputusan, tanpa dialog dan tanpa urutan opsi. Dipakai untuk
   // memutuskan apakah hasil simpanan masih sah setelah naskah berubah.
   ch.logic = stableId(['l', JSON.stringify({

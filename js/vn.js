@@ -174,27 +174,7 @@
     (list || []).forEach(function (f) { if (f && state.flags.indexOf(f) === -1) state.flags.push(f); });
   }
   function pct() { return state.maxScore > 0 ? state.score / state.maxScore : 0; }
-  function statValue(key) {
-    if (key === 'I') return state.integrity;
-    if (key === 'L') return state.leadership;
-    if (key === 'T') return state.threat;
-    if (key === 'P') return pct();
-    return 0;
-  }
-  function check(cond) {
-    if (!cond) return true;
-    var i;
-    if (cond.all) for (i = 0; i < cond.all.length; i += 1) if (!hasFlag(cond.all[i])) return false;
-    if (cond.none) for (i = 0; i < cond.none.length; i += 1) if (hasFlag(cond.none[i])) return false;
-    if (cond.any) for (i = 0; i < cond.any.length; i += 1) if (!cond.any[i].some(hasFlag)) return false;
-    if (cond.min) for (var k in cond.min) if (Object.prototype.hasOwnProperty.call(cond.min, k) && statValue(k) < cond.min[k]) return false;
-    if (cond.max) for (var m in cond.max) if (Object.prototype.hasOwnProperty.call(cond.max, m) && statValue(m) > cond.max[m]) return false;
-    if (cond.count) for (i = 0; i < cond.count.length; i += 1) {
-      var g = cond.count[i];
-      if (g.flags.filter(hasFlag).length < g.n) return false;
-    }
-    return true;
-  }
+  function check(cond) { return window.VN_RULES.holds(cond, state); }
   function isClue(f) { return !!(D.clues && D.clues[f]); }
   // Alasan sebuah opsi terkunci: kurang bukti, kurang dipercaya (integritas), atau tim belum siap
   // (kepemimpinan). Kosong berarti opsi itu tidak perlu diketahui pemain.
@@ -212,10 +192,7 @@
   // Adegan bab terbagi menjadi bagian: open (pembuka), react (reaksi atas pilihan),
   // lead (sambungan sebelum keputusan berikutnya), dan tail (penutup).
   function beatsOf(ch, seg) {
-    var choice = choicesOf(ch)[state.decision];
-    var opt = choice && choice.options[state.outcome];
-    var list = seg === 'react' ? opt && opt.react : seg === 'lead' ? choice && choice.lead : seg === 'tail' ? ch.tail : ch.beats;
-    return (list || []).filter(function (b) { return check(b.if); });
+    return window.VN_SAVE.beats(ch, state, seg);
   }
   function allBeats(ch) {
     var out = ch.beats.concat(ch.tail || []);
@@ -1745,7 +1722,11 @@
       return;
     }
     if (state.phase === 'choice') { els.chapter.hidden = true; showChoice(); return; }
-    if (state.phase === 'dialogue') { els.chapter.hidden = true; renderBeat(); return; }
+    if (state.phase === 'dialogue') {
+      els.chapter.hidden = true;
+      if (beatsOf(ch, state.seg).length) renderBeat(); else endSeg();
+      return;
+    }
     showChapterCard();
   }
 

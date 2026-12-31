@@ -84,5 +84,31 @@
     return GRADES[GRADES.length - 1].name;
   }
 
-  window.VN_RULES = { limit: LIMIT, grades: GRADES, move: move, apply: apply, enter: enter, fired: fired, firedEndings: FIRED, mark: mark, grade: grade };
+  /* ---------- syarat ---------- */
+  // Apakah syarat (penanda dan nilai) terpenuhi pada status s. Dipakai mesin dan pemulihan
+  // simpanan, supaya baris bersyarat yang terlihat selalu dihitung dengan cara yang sama.
+  function statValue(key, s) {
+    if (key === 'I') return s.integrity;
+    if (key === 'L') return s.leadership;
+    if (key === 'T') return s.threat;
+    if (key === 'P') return s.maxScore > 0 ? s.score / s.maxScore : 0;
+    return 0;
+  }
+  function holds(cond, s) {
+    if (!cond) return true;
+    var flags = s.flags || [];
+    function has(f) { return flags.indexOf(f) !== -1; }
+    var i;
+    if (cond.all) for (i = 0; i < cond.all.length; i += 1) if (!has(cond.all[i])) return false;
+    if (cond.none) for (i = 0; i < cond.none.length; i += 1) if (has(cond.none[i])) return false;
+    if (cond.any) for (i = 0; i < cond.any.length; i += 1) if (!cond.any[i].some(has)) return false;
+    if (cond.min) for (var k in cond.min) if (Object.prototype.hasOwnProperty.call(cond.min, k) && statValue(k, s) < cond.min[k]) return false;
+    if (cond.max) for (var m in cond.max) if (Object.prototype.hasOwnProperty.call(cond.max, m) && statValue(m, s) > cond.max[m]) return false;
+    if (cond.count) for (i = 0; i < cond.count.length; i += 1) {
+      if (cond.count[i].flags.filter(has).length < cond.count[i].n) return false;
+    }
+    return true;
+  }
+
+  window.VN_RULES = { holds: holds, limit: LIMIT, grades: GRADES, move: move, apply: apply, enter: enter, fired: fired, firedEndings: FIRED, mark: mark, grade: grade };
 }());

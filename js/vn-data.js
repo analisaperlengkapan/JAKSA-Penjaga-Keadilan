@@ -2851,7 +2851,7 @@ window.VN_DATA = {
    "puzzle": "Mengapa berita acara pemusnahan membutuhkan tanda tangan orang yang tidak hadir?",
    "next": 1001,
    "fp": "c0a5be9aaf",
-   "sig": "47b67151e5",
+   "rules": "a0f2b667f9",
    "logic": "17e7cd45e6"
   },
   {
@@ -3132,7 +3132,7 @@ window.VN_DATA = {
    "puzzle": "Apa yang harus dilakukan penuntut umum ketika saksinya sendiri berubah pikiran?",
    "next": 1002,
    "fp": "ed43dc647d",
-   "sig": "bfc96253c4",
+   "rules": "0ee076a7ab",
    "logic": "8c91798fdd"
   },
   {
@@ -3316,7 +3316,7 @@ window.VN_DATA = {
    "puzzle": "Bagaimana sebuah barang bisa disita sebelum ada yang melapor?",
    "next": 1003,
    "fp": "de4bb29b16",
-   "sig": "f4da47bbe5",
+   "rules": "8f540c139b",
    "logic": "32f1eeb15d"
   },
   {
@@ -3610,7 +3610,7 @@ window.VN_DATA = {
    "puzzle": "Berapa harga sebuah penempatan yang dekat dengan rumah?",
    "next": 1101,
    "fp": "d43e4b3aa0",
-   "sig": "a0aa05fa52",
+   "rules": "0443d16919",
    "logic": "852e35c102"
   },
   {
@@ -3809,7 +3809,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Yuana Wira Jaksa · Kejari Waringin",
    "next": 1102,
    "fp": "ed12e3fd65",
-   "sig": "b6d260319c",
+   "rules": "8015b2aede",
    "logic": "eecf527751"
   },
   {
@@ -4033,7 +4033,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Yuana Wira Jaksa · Kejari Waringin",
    "next": 1103,
    "fp": "4e070164e5",
-   "sig": "3f481088d5",
+   "rules": "36eabbafa7",
    "logic": "4a1f35c856"
   },
   {
@@ -4299,7 +4299,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Yuana Wira Jaksa · Kejari Waringin",
    "next": 1104,
    "fp": "eab5849341",
-   "sig": "7678fca41b",
+   "rules": "27b14bd613",
    "logic": "70c4c5a996"
   },
   {
@@ -4447,7 +4447,7 @@ window.VN_DATA = {
    "caseNote": "Udin menyerahkan buku utang asli: Darto meminjamkan uang berbunga sepuluh persen seminggu dan menahan barang pedagang yang telat bayar.",
    "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Yuana Wira Jaksa · Kejari Waringin",
    "fp": "b9c281a3bf",
-   "sig": "5b3383a93d",
+   "rules": "f10a73d392",
    "logic": "f92d53ab57"
   },
   {
@@ -4749,7 +4749,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Yuana Wira Jaksa · Kejari Waringin",
    "next": 1103,
    "fp": "281f1ca2a5",
-   "sig": "e243598110",
+   "rules": "89202635e2",
    "logic": "13afa66b11"
   },
   {
@@ -4984,7 +4984,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Yuana Wira Jaksa · Kejari Waringin",
    "next": 1105,
    "fp": "2ea5025895",
-   "sig": "9b7e25e8f1",
+   "rules": "dad1fac105",
    "logic": "66a1c86ec0"
   },
   {
@@ -5242,7 +5242,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Yuana Wira Jaksa · Kejari Waringin",
    "next": 1201,
    "fp": "902f2e5767",
-   "sig": "c4526e45aa",
+   "rules": "5f7a97dca2",
    "logic": "76334950e1"
   },
   {
@@ -5415,7 +5415,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Yuana Wira Jaksa · Kejari Waringin",
    "next": 1202,
    "fp": "c9c4e61cdb",
-   "sig": "51b23b9d4e",
+   "rules": "df5a3146a3",
    "logic": "ce5eb077de"
   },
   {
@@ -5635,7 +5635,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Yuana Wira Jaksa · Kejari Waringin",
    "next": 1203,
    "fp": "776d8c9d59",
-   "sig": "9f503c15bb",
+   "rules": "8a0374cfea",
    "logic": "d26bd1762b"
   },
   {
@@ -5802,7 +5802,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Yuana Wira Jaksa · Kejari Waringin",
    "next": 1204,
    "fp": "5667726366",
-   "sig": "08a7f1291a",
+   "rules": "b17b0567c8",
    "logic": "86f1036a6e"
   },
   {
@@ -5943,7 +5943,7 @@ window.VN_DATA = {
    "puzzle": "Apa yang membuktikan bahwa suara \"Om J\" adalah Jarot, di bengkelnya?",
    "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Yuana Wira Jaksa · Kejari Waringin",
    "fp": "d018d4bd84",
-   "sig": "98c1987601",
+   "rules": "7e70440338",
    "logic": "60f0c5a90d"
   },
   {
@@ -6092,7 +6092,7 @@ window.VN_DATA = {
    "caseNote": "Bagas dijadikan umpan. Jarot curiga. Setiap detik menambah risiko bagi anak yang seharusnya dilindungi.",
    "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Yuana Wira Jaksa · Kejari Waringin",
    "fp": "aa1ad572a6",
-   "sig": "8f308a105b",
+   "rules": "7a4b70ab4d",
    "logic": "8fc1c8cfc1"
   },
   {
@@ -6397,7 +6397,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Yuana Wira Jaksa · Kejari Waringin",
    "next": 1205,
    "fp": "d7de2473e9",
-   "sig": "a3c047780a",
+   "rules": "3cb2c4298f",
    "logic": "d45333bed8"
   },
   {
@@ -6700,7 +6700,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Yuana Wira Jaksa · Kejari Waringin",
    "next": 1301,
    "fp": "2bced1031c",
-   "sig": "a429f7f16e",
+   "rules": "2161f6d2f5",
    "logic": "ba50edccb5"
   },
   {
@@ -6873,7 +6873,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Muda Wira Jaksa · Kejari Waringin",
    "next": 1302,
    "fp": "065710b562",
-   "sig": "9c8533c34f",
+   "rules": "10de019898",
    "logic": "0304029bb9"
   },
   {
@@ -7065,7 +7065,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Muda Wira Jaksa · Kejari Waringin",
    "next": 1303,
    "fp": "a35b1eda2a",
-   "sig": "4bbba31889",
+   "rules": "55b542749b",
    "logic": "72bf1da4a2"
   },
   {
@@ -7287,7 +7287,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Muda Wira Jaksa · Kejari Waringin",
    "next": 1304,
    "fp": "d4e36b9bd5",
-   "sig": "b329974445",
+   "rules": "06f88ad4e9",
    "logic": "f03344288c"
   },
   {
@@ -7411,7 +7411,7 @@ window.VN_DATA = {
    "caseNote": "Rio membeli tiket kapal ke Batam dengan KTP palsu. Penangkapan harus didasarkan pada status tersangka dan surat perintah yang sah.",
    "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Muda Wira Jaksa · Kejari Waringin",
    "fp": "902e909d0c",
-   "sig": "5cd74ee284",
+   "rules": "ce87419e0b",
    "logic": "fc0214e0e2"
   },
   {
@@ -7675,7 +7675,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Muda Wira Jaksa · Kejari Waringin",
    "next": 1305,
    "fp": "aa893925d2",
-   "sig": "15ec5d518c",
+   "rules": "1840c49f69",
    "logic": "a06253ba3f"
   },
   {
@@ -7910,7 +7910,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Muda Wira Jaksa · Kejari Waringin",
    "next": 1401,
    "fp": "54b6903572",
-   "sig": "4c1227e56e",
+   "rules": "8a90125ab0",
    "logic": "c59fdd9ff0"
   },
   {
@@ -8060,7 +8060,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Fungsional Seksi Tindak Pidana Khusus · Muda Wira Jaksa · Kejari Waringin",
    "next": 1402,
    "fp": "eb27786b1d",
-   "sig": "f660e983c0",
+   "rules": "27fc127988",
    "logic": "8b700e84e1"
   },
   {
@@ -8352,7 +8352,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Fungsional Seksi Tindak Pidana Khusus · Muda Wira Jaksa · Kejari Waringin",
    "next": 1403,
    "fp": "775c1ffd60",
-   "sig": "4f95581603",
+   "rules": "3c9a0db3f8",
    "logic": "793a43e0b5"
   },
   {
@@ -8486,7 +8486,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Fungsional Seksi Tindak Pidana Khusus · Muda Wira Jaksa · Kejari Waringin",
    "next": 1403,
    "fp": "37f3487039",
-   "sig": "c5a72c175e",
+   "rules": "5a78668d1f",
    "logic": "a8fcc51b1d"
   },
   {
@@ -8645,7 +8645,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Fungsional Seksi Tindak Pidana Khusus · Muda Wira Jaksa · Kejari Waringin",
    "next": 1404,
    "fp": "4bc7ac0b66",
-   "sig": "a6d55229a6",
+   "rules": "f904f8d7c3",
    "logic": "ed2d70d9cf"
   },
   {
@@ -8765,7 +8765,7 @@ window.VN_DATA = {
    "caseNote": "Data ekspedisi menunjukkan ongkos kirim dibayar dari rekening sebuah yayasan di ibu kota. Identitas pelapor tindak pidana korupsi dilindungi undang-undang.",
    "echelon": "Jaksa Fungsional Seksi Tindak Pidana Khusus · Muda Wira Jaksa · Kejari Waringin",
    "fp": "93d2be8809",
-   "sig": "e03c7a49a4",
+   "rules": "267746d334",
    "logic": "3860716189"
   },
   {
@@ -8942,7 +8942,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Fungsional Seksi Tindak Pidana Khusus · Muda Wira Jaksa · Kejari Waringin",
    "next": 1405,
    "fp": "148bc40405",
-   "sig": "6cba5fdce2",
+   "rules": "d073a54473",
    "logic": "dcca4985dc"
   },
   {
@@ -9208,7 +9208,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Fungsional Seksi Tindak Pidana Khusus · Muda Wira Jaksa · Kejari Waringin",
    "next": 1406,
    "fp": "4fdca7e220",
-   "sig": "70f0b562f4",
+   "rules": "d7007896e9",
    "logic": "7b1037e125"
   },
   {
@@ -9408,7 +9408,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Fungsional Seksi Tindak Pidana Khusus · Muda Wira Jaksa · Kejari Waringin",
    "next": 1501,
    "fp": "ea919b05b8",
-   "sig": "cb725e4ab0",
+   "rules": "4736917783",
    "logic": "5a2bb4e962"
   },
   {
@@ -9720,7 +9720,7 @@ window.VN_DATA = {
    "echelon": "Kepala Subseksi Penyidikan dan Pengendalian Operasi · Muda Wira Jaksa · Kejari Waringin",
    "next": 1502,
    "fp": "53f566cf23",
-   "sig": "f35b983fe4",
+   "rules": "b0e378ee8f",
    "logic": "0be1f46c61"
   },
   {
@@ -9888,7 +9888,7 @@ window.VN_DATA = {
    "echelon": "Kepala Subseksi Penyidikan dan Pengendalian Operasi · Muda Wira Jaksa · Kejari Waringin",
    "next": 1503,
    "fp": "cdadae5ff2",
-   "sig": "e9d87af911",
+   "rules": "90131f81ff",
    "logic": "9adb99fea0"
   },
   {
@@ -10016,7 +10016,7 @@ window.VN_DATA = {
    "caseNote": "Kamu mengejar Kobra sendirian di jalan lintas provinsi. Truk-truk besar, hujan, dan tidak ada sinyal.",
    "echelon": "Kepala Subseksi Penyidikan dan Pengendalian Operasi · Muda Wira Jaksa · Kejari Waringin",
    "fp": "0b55b0eb00",
-   "sig": "7da843910e",
+   "rules": "f2bee9371c",
    "logic": "1df5023439"
   },
   {
@@ -10221,7 +10221,7 @@ window.VN_DATA = {
    "echelon": "Kepala Subseksi Penyidikan dan Pengendalian Operasi · Muda Wira Jaksa · Kejari Waringin",
    "next": 1504,
    "fp": "e88c8231f1",
-   "sig": "ba82cba99d",
+   "rules": "b4c7176a09",
    "logic": "9343b6190c"
   },
   {
@@ -10346,7 +10346,7 @@ window.VN_DATA = {
    "caseNote": "Wibisono menawarkan \"bantuan\" agar kamu dipromosikan ke kota besar, ditambah amplop untuk \"biaya pindah\". Itu tawaran suap, dan setiap jawaban selain menolak dan melapor akan menjeratmu.",
    "echelon": "Kepala Subseksi Penyidikan dan Pengendalian Operasi · Muda Wira Jaksa · Kejari Waringin",
    "fp": "5902528deb",
-   "sig": "1010782151",
+   "rules": "2b2fc56177",
    "logic": "f8e26e877f"
   },
   {
@@ -10611,7 +10611,7 @@ window.VN_DATA = {
    "echelon": "Kepala Subseksi Penyidikan dan Pengendalian Operasi · Muda Wira Jaksa · Kejari Waringin",
    "next": 1505,
    "fp": "8d9f61ca50",
-   "sig": "54c922defd",
+   "rules": "6607310cf8",
    "logic": "824b8dae47"
   },
   {
@@ -10813,7 +10813,7 @@ window.VN_DATA = {
    "caseNote": "Kamu dipromosikan menjadi Kepala Seksi Tindak Pidana Khusus Kejari Tanjung Sela dengan pangkat Madya Wira Jaksa. Tanjung Sela: kota pelabuhan, tambang nikel, dan sungai yang berubah warna.",
    "echelon": "Kepala Subseksi Penyidikan dan Pengendalian Operasi · Muda Wira Jaksa · Kejari Waringin",
    "fp": "3006ceafbd",
-   "sig": "dd32bef6ef",
+   "rules": "4541ba6fd9",
    "logic": "4505b2f09e"
   },
   {
@@ -11138,7 +11138,7 @@ window.VN_DATA = {
    "echelon": "Kepala Seksi Tindak Pidana Khusus · Madya Wira Jaksa · Kejari Tanjung Sela",
    "next": 2102,
    "fp": "7ff93cbdb1",
-   "sig": "6128a185fb",
+   "rules": "6ab6cc2330",
    "logic": "701733c727"
   },
   {
@@ -11285,7 +11285,7 @@ window.VN_DATA = {
    "echelon": "Kepala Seksi Tindak Pidana Khusus · Madya Wira Jaksa · Kejari Tanjung Sela",
    "next": 2103,
    "fp": "7239b22411",
-   "sig": "247c412145",
+   "rules": "80e3813212",
    "logic": "ee720dbd1c"
   },
   {
@@ -11509,7 +11509,7 @@ window.VN_DATA = {
    "echelon": "Kepala Seksi Tindak Pidana Khusus · Madya Wira Jaksa · Kejari Tanjung Sela",
    "next": 2104,
    "fp": "4133a877a5",
-   "sig": "0f8fe4ab78",
+   "rules": "2299178e19",
    "logic": "6022a9b110"
   },
   {
@@ -11616,7 +11616,7 @@ window.VN_DATA = {
    "caseNote": "Di dermaga pribadi Haji Darsa, solar dari truk tangki dipompa ke tongkang. Tongkang itu menuju kawasan industri smelter.",
    "echelon": "Kepala Seksi Tindak Pidana Khusus · Madya Wira Jaksa · Kejari Tanjung Sela",
    "fp": "0ec559b3c4",
-   "sig": "3e9b028e63",
+   "rules": "44ded94339",
    "logic": "51588bd4f9"
   },
   {
@@ -11824,7 +11824,7 @@ window.VN_DATA = {
    "echelon": "Kepala Seksi Tindak Pidana Khusus · Madya Wira Jaksa · Kejari Tanjung Sela",
    "next": 2105,
    "fp": "e11d8d7d81",
-   "sig": "c3e700c591",
+   "rules": "8bd1a3aa7b",
    "logic": "a221201f60"
   },
   {
@@ -12051,7 +12051,7 @@ window.VN_DATA = {
    "echelon": "Kepala Seksi Tindak Pidana Khusus · Madya Wira Jaksa · Kejari Tanjung Sela",
    "next": 2201,
    "fp": "370df48f48",
-   "sig": "d6e7e0a994",
+   "rules": "e6fc22f8bc",
    "logic": "e11bda5d51"
   },
   {
@@ -12285,7 +12285,7 @@ window.VN_DATA = {
    "echelon": "Kepala Seksi Tindak Pidana Khusus · Madya Wira Jaksa · Kejari Tanjung Sela",
    "next": 2202,
    "fp": "286ad3c282",
-   "sig": "b30ef21366",
+   "rules": "8e018fe4c3",
    "logic": "ee7df8aa10"
   },
   {
@@ -12512,7 +12512,7 @@ window.VN_DATA = {
    "echelon": "Kepala Seksi Tindak Pidana Khusus · Madya Wira Jaksa · Kejari Tanjung Sela",
    "next": 2203,
    "fp": "6c1891ef70",
-   "sig": "3cb41e5ac9",
+   "rules": "1b615d9689",
    "logic": "8e1cb0c809"
   },
   {
@@ -12714,7 +12714,7 @@ window.VN_DATA = {
    "echelon": "Kepala Seksi Tindak Pidana Khusus · Madya Wira Jaksa · Kejari Tanjung Sela",
    "next": 2204,
    "fp": "581df4fa62",
-   "sig": "235f614bbc",
+   "rules": "d03934416b",
    "logic": "4be3ab40cd"
   },
   {
@@ -12880,7 +12880,7 @@ window.VN_DATA = {
    "caseNote": "Laptop Fajar memiliki folder terenkripsi. Isinya data lingkungan asli, surel internal, dan dokumen struktur kepemilikan perusahaan.",
    "echelon": "Kepala Seksi Tindak Pidana Khusus · Madya Wira Jaksa · Kejari Tanjung Sela",
    "fp": "5eec75a5c7",
-   "sig": "b50c61da03",
+   "rules": "4503061c93",
    "logic": "542d0d4b01"
   },
   {
@@ -13208,7 +13208,7 @@ window.VN_DATA = {
    "echelon": "Kepala Seksi Tindak Pidana Khusus · Madya Wira Jaksa · Kejari Tanjung Sela",
    "next": 2205,
    "fp": "ded8d07212",
-   "sig": "6932160a2c",
+   "rules": "0170a7b402",
    "logic": "939cf964cc"
   },
   {
@@ -13474,7 +13474,7 @@ window.VN_DATA = {
    "echelon": "Kepala Seksi Tindak Pidana Khusus · Madya Wira Jaksa · Kejari Tanjung Sela",
    "next": 2301,
    "fp": "f757ad19da",
-   "sig": "d56883fe84",
+   "rules": "82c00dd384",
    "logic": "d251758a0c"
   },
   {
@@ -13631,7 +13631,7 @@ window.VN_DATA = {
    "echelon": "Kepala Seksi Tindak Pidana Khusus · Sena Wira Jaksa · Kejari Tanjung Sela",
    "next": 2302,
    "fp": "26428a538b",
-   "sig": "2fd523c898",
+   "rules": "4fb90eec5f",
    "logic": "decf82aa13"
   },
   {
@@ -13843,7 +13843,7 @@ window.VN_DATA = {
    "echelon": "Kepala Seksi Tindak Pidana Khusus · Sena Wira Jaksa · Kejari Tanjung Sela",
    "next": 2303,
    "fp": "4fdbb2d40f",
-   "sig": "c790c6f321",
+   "rules": "6bf41f3139",
    "logic": "8922f337f2"
   },
   {
@@ -13970,7 +13970,7 @@ window.VN_DATA = {
    "caseNote": "Pemeriksaan sel Seno bersama petugas Lapas dan penyidik menemukan ponsel selundupan. Isinya panggilan ke kontak \"BW\" dan ke ajudan Bupati Tanjung Sela.",
    "echelon": "Kepala Seksi Tindak Pidana Khusus · Sena Wira Jaksa · Kejari Tanjung Sela",
    "fp": "131a7d9e45",
-   "sig": "ed2dabe21e",
+   "rules": "daaedb2c25",
    "logic": "c52968dbf3"
   },
   {
@@ -14193,7 +14193,7 @@ window.VN_DATA = {
    "echelon": "Kepala Seksi Tindak Pidana Khusus · Sena Wira Jaksa · Kejari Tanjung Sela",
    "next": 2304,
    "fp": "efc8f18329",
-   "sig": "76731d1df0",
+   "rules": "915976ac37",
    "logic": "1809773465"
   },
   {
@@ -14421,7 +14421,7 @@ window.VN_DATA = {
    "echelon": "Kepala Seksi Tindak Pidana Khusus · Sena Wira Jaksa · Kejari Tanjung Sela",
    "next": 2305,
    "fp": "b0305357a6",
-   "sig": "ca144969ea",
+   "rules": "3c4176a542",
    "logic": "ba42e09e27"
   },
   {
@@ -14551,7 +14551,7 @@ window.VN_DATA = {
    "echelon": "Kepala Seksi Tindak Pidana Khusus · Sena Wira Jaksa · Kejari Tanjung Sela",
    "next": 2401,
    "fp": "be972ed3f6",
-   "sig": "41d7bb7022",
+   "rules": "2920063138",
    "logic": "2ed8b2e577"
   },
   {
@@ -14792,7 +14792,7 @@ window.VN_DATA = {
    "echelon": "Pelaksana Tugas Kepala Kejaksaan Negeri · Sena Wira Jaksa · Kejari Tanjung Sela",
    "next": 2402,
    "fp": "aac7b81845",
-   "sig": "2d31847051",
+   "rules": "26a1e4c6d5",
    "logic": "6926c6b1d9"
   },
   {
@@ -14943,7 +14943,7 @@ window.VN_DATA = {
    "echelon": "Pelaksana Tugas Kepala Kejaksaan Negeri · Sena Wira Jaksa · Kejari Tanjung Sela",
    "next": 2403,
    "fp": "8f9b8f4809",
-   "sig": "ab4eaeef9f",
+   "rules": "345982919a",
    "logic": "5823052fdc"
   },
   {
@@ -15128,7 +15128,7 @@ window.VN_DATA = {
    "caseNote": "Versi rencana yang hanya diberikan kepada Reza bocor ke ajudan Bupati. Tim pengawasan merekam pertemuan keduanya di parkiran pelabuhan.",
    "echelon": "Pelaksana Tugas Kepala Kejaksaan Negeri · Sena Wira Jaksa · Kejari Tanjung Sela",
    "fp": "83a4b083a3",
-   "sig": "31b9c6224d",
+   "rules": "783eec684f",
    "logic": "6924cd7bff"
   },
   {
@@ -15431,7 +15431,7 @@ window.VN_DATA = {
    "echelon": "Pelaksana Tugas Kepala Kejaksaan Negeri · Sena Wira Jaksa · Kejari Tanjung Sela",
    "next": 2404,
    "fp": "8a6f302db6",
-   "sig": "a32143e4d7",
+   "rules": "41360b36b1",
    "logic": "a13a574bea"
   },
   {
@@ -15813,7 +15813,7 @@ window.VN_DATA = {
    "echelon": "Pelaksana Tugas Kepala Kejaksaan Negeri · Sena Wira Jaksa · Kejari Tanjung Sela",
    "next": 2405,
    "fp": "34ba54d4af",
-   "sig": "aba445915d",
+   "rules": "aab90e3826",
    "logic": "ecf72eb098"
   },
   {
@@ -15997,7 +15997,7 @@ window.VN_DATA = {
    "caseNote": "Ancaman terhadapmu sudah terlalu tinggi. Dua motor membuntuti mobilmu di jalan pelabuhan yang sepi.",
    "echelon": "Pelaksana Tugas Kepala Kejaksaan Negeri · Sena Wira Jaksa · Kejari Tanjung Sela",
    "fp": "f5ca4b5650",
-   "sig": "1f0319d241",
+   "rules": "643931ebba",
    "logic": "32d8987129"
   },
   {
@@ -16199,7 +16199,7 @@ window.VN_DATA = {
    "echelon": "Pelaksana Tugas Kepala Kejaksaan Negeri · Sena Wira Jaksa · Kejari Tanjung Sela",
    "next": 2406,
    "fp": "6868a99c7b",
-   "sig": "289fe558d9",
+   "rules": "7af3433160",
    "logic": "6830f01bd9"
   },
   {
@@ -16464,7 +16464,7 @@ window.VN_DATA = {
    "caseNote": "Bupati Hartawan Lubis divonis. SK datang: kamu menjadi Kepala Kejaksaan Negeri Bukit Kemuning dengan pangkat Adi Wira Jaksa. Pelaksana tugas jarang didefinitifkan di kursi yang sama; Tanjung Sela menerima Kajari baru, dan semua perkara harus diserahterimakan dengan rapi sebelum kamu menyeberang ke kabupaten di punggung bukit.",
    "next": 2501,
    "fp": "1a7fa399e3",
-   "sig": "d2189ea874",
+   "rules": "d4ad2ac99f",
    "logic": "daf4bfbf2d"
   },
   {
@@ -16707,7 +16707,7 @@ window.VN_DATA = {
    "echelon": "Kepala Kejaksaan Negeri · Adi Wira Jaksa · Kejari Bukit Kemuning",
    "next": 2502,
    "fp": "03cf5d5096",
-   "sig": "26355c9cb9",
+   "rules": "c01cef74b2",
    "logic": "aa7cddbc0e"
   },
   {
@@ -16922,7 +16922,7 @@ window.VN_DATA = {
    "echelon": "Kepala Kejaksaan Negeri · Adi Wira Jaksa · Kejari Bukit Kemuning",
    "next": 2503,
    "fp": "a1f646db96",
-   "sig": "92a0fc1ffe",
+   "rules": "ee12c61903",
    "logic": "2f1f73094f"
   },
   {
@@ -17068,7 +17068,7 @@ window.VN_DATA = {
    "caseNote": "Seksi Intelijen memetakan empat puluh dua laporan pencurian sawit tahun ini. Semuanya dari dua desa yang menolak menjual ladang, dan semuanya dibuat setelah rapat sosialisasi perluasan kebun.",
    "echelon": "Kepala Kejaksaan Negeri · Adi Wira Jaksa · Kejari Bukit Kemuning",
    "fp": "f66b2751f2",
-   "sig": "b3ccbf2af6",
+   "rules": "a93065dadc",
    "logic": "d5f612435d"
   },
   {
@@ -17306,7 +17306,7 @@ window.VN_DATA = {
    "echelon": "Kepala Kejaksaan Negeri · Adi Wira Jaksa · Kejari Bukit Kemuning",
    "next": 2504,
    "fp": "fd5be0e81c",
-   "sig": "5110f2ce6d",
+   "rules": "3dd57bae10",
    "logic": "e4804b32af"
   },
   {
@@ -17435,7 +17435,7 @@ window.VN_DATA = {
    "caseNote": "Penyidik Sentra Gakkumdu menggeledah kantor konsultan tim Nomor 1, didampingi Ningsih. Kamu mengikuti dari Posko Pilkada. Di balik \"lembaga survei\" lokal itu ada subkontraktor dari ibu kota: Pusat Kajian Demokrasi Digital (PKDD).",
    "echelon": "Kepala Kejaksaan Negeri · Adi Wira Jaksa · Kejari Bukit Kemuning",
    "fp": "ac2b01437d",
-   "sig": "79d4ee46e5",
+   "rules": "04e30e8151",
    "logic": "8e9060f2e3"
   },
   {
@@ -17581,7 +17581,7 @@ window.VN_DATA = {
    "caseNote": "Ningsih menelepon dari bandara. Aldo Wirasena duduk di ruang tunggu gerbang 4 dengan ransel laptop di pangkuan. Surat pencegahan belum terbit. Ia bukan tersangka. Pesawatnya naik dua puluh menit lagi.",
    "echelon": "Kepala Kejaksaan Negeri · Adi Wira Jaksa · Kejari Bukit Kemuning",
    "fp": "1a6c95724c",
-   "sig": "7c21b22969",
+   "rules": "c9c7c222dd",
    "logic": "192b43a3a7"
   },
   {
@@ -17837,7 +17837,7 @@ window.VN_DATA = {
    "echelon": "Kepala Kejaksaan Negeri · Adi Wira Jaksa · Kejari Bukit Kemuning",
    "next": 2505,
    "fp": "86882b780c",
-   "sig": "702a995a3b",
+   "rules": "2c2e2db1c3",
    "logic": "345e29584e"
   },
   {
@@ -18002,7 +18002,7 @@ window.VN_DATA = {
    "caseNote": "Pukul empat pagi di hari pencoblosan, tim Gakkumdu menangkap tangan Kaswadi dan dua relawan membagikan amplop di balai dusun Lubuk Tua. Kamu memantau dari Posko Pilkada di Kejari. Di jok motornya: Rp380 juta dalam amplop dan daftar nama yang dicetak dengan kop kecil \"PKDD\".",
    "echelon": "Kepala Kejaksaan Negeri · Adi Wira Jaksa · Kejari Bukit Kemuning",
    "fp": "15e6ea5349",
-   "sig": "ff613fcf78",
+   "rules": "fc7bb3b7c3",
    "logic": "52086584f8"
   },
   {
@@ -18309,7 +18309,7 @@ window.VN_DATA = {
    "caseNote": "Pilkada usai, dan sengketanya belum. Lembaga di balik \"uji coba Kemuning\" berkantor di ibu kota, di luar wilayah hukummu. Lalu Endah Larasati menelepon.",
    "echelon": "Kepala Kejaksaan Negeri · Adi Wira Jaksa · Kejari Bukit Kemuning",
    "fp": "aa978ce9ac",
-   "sig": "aae99fd3e5",
+   "rules": "91ad3bd63c",
    "logic": "048d938501"
   },
   {
@@ -18564,7 +18564,7 @@ window.VN_DATA = {
    "echelon": "Asisten Tindak Pidana Khusus · Adi Wira Jaksa · Kejati Nusa Karya",
    "next": 3102,
    "fp": "f5eb44d2bf",
-   "sig": "c2161c6a7c",
+   "rules": "7d387fb5db",
    "logic": "9788db3bce"
   },
   {
@@ -18744,7 +18744,7 @@ window.VN_DATA = {
    "echelon": "Asisten Tindak Pidana Khusus · Adi Wira Jaksa · Kejati Nusa Karya",
    "next": 3103,
    "fp": "2177de9959",
-   "sig": "cadb5559d4",
+   "rules": "d119223183",
    "logic": "5776faa859"
   },
   {
@@ -18996,7 +18996,7 @@ window.VN_DATA = {
    "echelon": "Asisten Tindak Pidana Khusus · Adi Wira Jaksa · Kejati Nusa Karya",
    "next": 3104,
    "fp": "c95fd5917f",
-   "sig": "f9930d7170",
+   "rules": "b1d7b30156",
    "logic": "ce42e1d301"
   },
   {
@@ -19171,7 +19171,7 @@ window.VN_DATA = {
    "caseNote": "Tim TI Kilat Data diperintahkan menghapus log dan basis data. Penyitaan pusat data harus cepat tetapi tetap sah.",
    "echelon": "Asisten Tindak Pidana Khusus · Adi Wira Jaksa · Kejati Nusa Karya",
    "fp": "7246f1a134",
-   "sig": "ea6b953e96",
+   "rules": "7857bff2ac",
    "logic": "b4aacdd6c0"
   },
   {
@@ -19317,7 +19317,7 @@ window.VN_DATA = {
    "echelon": "Asisten Tindak Pidana Khusus · Adi Wira Jaksa · Kejati Nusa Karya",
    "next": 3105,
    "fp": "e8d020168f",
-   "sig": "2ebc47cbeb",
+   "rules": "f786de628e",
    "logic": "58be9b8f33"
   },
   {
@@ -19552,7 +19552,7 @@ window.VN_DATA = {
    "echelon": "Asisten Tindak Pidana Khusus · Adi Wira Jaksa · Kejati Nusa Karya",
    "next": 3201,
    "fp": "2c75b4f96b",
-   "sig": "d18194c4c9",
+   "rules": "451b2e0641",
    "logic": "e07afd4081"
   },
   {
@@ -19734,7 +19734,7 @@ window.VN_DATA = {
    "echelon": "Asisten Tindak Pidana Khusus · Nindya Wira Jaksa · Kejati Nusa Karya",
    "next": 3202,
    "fp": "3e05a704fb",
-   "sig": "c5a0c68749",
+   "rules": "9b84301d71",
    "logic": "f2bb640f01"
   },
   {
@@ -19893,7 +19893,7 @@ window.VN_DATA = {
    "echelon": "Asisten Tindak Pidana Khusus · Nindya Wira Jaksa · Kejati Nusa Karya",
    "next": 3203,
    "fp": "4313eadcac",
-   "sig": "fa4dc953ec",
+   "rules": "8254da7b92",
    "logic": "6c0f061338"
   },
   {
@@ -20057,7 +20057,7 @@ window.VN_DATA = {
    "echelon": "Asisten Tindak Pidana Khusus · Nindya Wira Jaksa · Kejati Nusa Karya",
    "next": 3204,
    "fp": "68d79e1a3e",
-   "sig": "91edd924c8",
+   "rules": "8686d55b8c",
    "logic": "bf36865f38"
   },
   {
@@ -20240,7 +20240,7 @@ window.VN_DATA = {
    "caseNote": "Setelah menyerahkan kartu memori, Tiara diancam dua lelaki yang mengaku relawan yayasan. Ponselnya dirampas, tetapi salinan foto sudah ada di penyidik.",
    "echelon": "Asisten Tindak Pidana Khusus · Nindya Wira Jaksa · Kejati Nusa Karya",
    "fp": "c17142e965",
-   "sig": "c3e9ea03b8",
+   "rules": "81193b2a97",
    "logic": "7d06a51c55"
   },
   {
@@ -20388,7 +20388,7 @@ window.VN_DATA = {
    "echelon": "Asisten Tindak Pidana Khusus · Nindya Wira Jaksa · Kejati Nusa Karya",
    "next": 3206,
    "fp": "c060cca656",
-   "sig": "4ecb4d2f9c",
+   "rules": "ab22c3e6df",
    "logic": "47460059b2"
   },
   {
@@ -20612,7 +20612,7 @@ window.VN_DATA = {
    "echelon": "Asisten Tindak Pidana Khusus · Nindya Wira Jaksa · Kejati Nusa Karya",
    "next": 3601,
    "fp": "fe21c5d388",
-   "sig": "e30cc210e0",
+   "rules": "749b0472f3",
    "logic": "c91f37489c"
   },
   {
@@ -20922,7 +20922,7 @@ window.VN_DATA = {
    "echelon": "Wakil Kepala Kejaksaan Tinggi · Nindya Wira Jaksa · Kejati Kepulauan Sagara",
    "next": 3602,
    "fp": "e5d509895f",
-   "sig": "c43215dc22",
+   "rules": "a10fba1772",
    "logic": "65cb70bd4c"
   },
   {
@@ -21193,7 +21193,7 @@ window.VN_DATA = {
    "echelon": "Wakil Kepala Kejaksaan Tinggi · Nindya Wira Jaksa · Kejati Kepulauan Sagara",
    "next": 3603,
    "fp": "a5afc81d75",
-   "sig": "f1ff760487",
+   "rules": "5bb2834b65",
    "logic": "2275af1497"
   },
   {
@@ -21403,7 +21403,7 @@ window.VN_DATA = {
    "puzzle": "TBXTB. Lima huruf yang harus dibaca dari arah yang salah.",
    "echelon": "Wakil Kepala Kejaksaan Tinggi · Nindya Wira Jaksa · Kejati Kepulauan Sagara",
    "fp": "c4726ab587",
-   "sig": "e924b1c42a",
+   "rules": "25b5daa312",
    "logic": "6887354f12"
   },
   {
@@ -21665,7 +21665,7 @@ window.VN_DATA = {
    "echelon": "Wakil Kepala Kejaksaan Tinggi · Nindya Wira Jaksa · Kejati Kepulauan Sagara",
    "next": 3604,
    "fp": "5e61643a2d",
-   "sig": "a9d8355c4e",
+   "rules": "aa2f5ee13b",
    "logic": "21d9527458"
   },
   {
@@ -21955,7 +21955,7 @@ window.VN_DATA = {
    "echelon": "Wakil Kepala Kejaksaan Tinggi · Nindya Wira Jaksa · Kejati Kepulauan Sagara",
    "next": 3605,
    "fp": "7ce68bebeb",
-   "sig": "bca41d1e20",
+   "rules": "dcc8ab0eab",
    "logic": "3ff8a33c48"
   },
   {
@@ -22106,7 +22106,7 @@ window.VN_DATA = {
    "caseNote": "Radio nelayan menangkap seseorang membacakan jadwal patroli. Jadwal itu palsu, dan hanya diberikan kepada satu orang. Rendra memimpin di laut. Kamu di pos radio dermaga, dua belas mil di belakangnya.",
    "echelon": "Wakil Kepala Kejaksaan Tinggi · Nindya Wira Jaksa · Kejati Kepulauan Sagara",
    "fp": "e4aec9e746",
-   "sig": "e8eecbff8a",
+   "rules": "e819156f98",
    "logic": "508419fe40"
   },
   {
@@ -22260,7 +22260,7 @@ window.VN_DATA = {
    "caseNote": "Kapal induk itu ditarik ke mulut muara, dan kamu naik setelah Rendra menyatakannya aman. Di palka ketiga penyidik menemukan empat puluh paspor dan KTP dalam kaleng biskuit, serta setumpuk pelat kuningan: cetakan nama kapal.",
    "echelon": "Wakil Kepala Kejaksaan Tinggi · Nindya Wira Jaksa · Kejati Kepulauan Sagara",
    "fp": "a375221040",
-   "sig": "ced363b367",
+   "rules": "60ef83080b",
    "logic": "40f758669d"
   },
   {
@@ -22423,7 +22423,7 @@ window.VN_DATA = {
    "echelon": "Wakil Kepala Kejaksaan Tinggi · Nindya Wira Jaksa · Kejati Kepulauan Sagara",
    "next": 3606,
    "fp": "bc1864cce1",
-   "sig": "f075f44621",
+   "rules": "a795c0da47",
    "logic": "aa2338cf68"
   },
   {
@@ -22659,7 +22659,7 @@ window.VN_DATA = {
    "echelon": "Wakil Kepala Kejaksaan Tinggi · Nindya Wira Jaksa · Kejati Kepulauan Sagara",
    "next": 3607,
    "fp": "cc10382573",
-   "sig": "e32868b5f7",
+   "rules": "a42e571ab0",
    "logic": "6c32404975"
   },
   {
@@ -22908,7 +22908,7 @@ window.VN_DATA = {
    "echelon": "Wakil Kepala Kejaksaan Tinggi · Nindya Wira Jaksa · Kejati Kepulauan Sagara",
    "next": 3205,
    "fp": "d7ce3ad9c9",
-   "sig": "39d20a9a72",
+   "rules": "fefd6a6240",
    "logic": "f94c070f9a"
   },
   {
@@ -23044,7 +23044,7 @@ window.VN_DATA = {
    "caseNote": "Endah berencana memberikan keterangan di Kejaksaan Agung tentang Gubernur Surya Atmaja dan Jaringan Tunas. Kamu baru dua hari kembali ke Bandar Karya, kali ini sebagai Wakil Kepala Kejaksaan Tinggi Nusa Karya.",
    "next": 3300,
    "fp": "658990fdf7",
-   "sig": "f6abd26041",
+   "rules": "a0a71b3692",
    "logic": "bbf186353f"
   },
   {
@@ -23283,7 +23283,7 @@ window.VN_DATA = {
    "echelon": "Wakil Kepala Kejaksaan Tinggi · Nindya Wira Jaksa · Kejati Nusa Karya",
    "next": 3301,
    "fp": "fe437873fe",
-   "sig": "7853e32317",
+   "rules": "3f5d9102cc",
    "logic": "292f1619d0"
   },
   {
@@ -23457,7 +23457,7 @@ window.VN_DATA = {
    "echelon": "Wakil Kepala Kejaksaan Tinggi · Nindya Wira Jaksa · Kejati Nusa Karya",
    "next": 3302,
    "fp": "1b26c2abac",
-   "sig": "56e6bbab3c",
+   "rules": "dbe8e9360c",
    "logic": "e4d5c75f85"
   },
   {
@@ -23641,7 +23641,7 @@ window.VN_DATA = {
    "puzzle": "Dari mana bahan peledaknya berasal?",
    "next": 3303,
    "fp": "7b274578d9",
-   "sig": "6a005a1013",
+   "rules": "a20d59d798",
    "logic": "08082384ee"
   },
   {
@@ -23751,7 +23751,7 @@ window.VN_DATA = {
    "focus": "Identifikasi korban bencana dan kejahatan: data primer dan sekunder.",
    "caseNote": "Tim identifikasi menyatakan jenazah adalah Endah Larasati berdasarkan data gigi. Sari memperhatikan hal-hal yang tidak ada di laporan.",
    "fp": "e73bc4bed7",
-   "sig": "03bddb777a",
+   "rules": "e99a5991f2",
    "logic": "892a5247f5"
   },
   {
@@ -23904,7 +23904,7 @@ window.VN_DATA = {
    "caseNote": "Kotak deposit Endah berisi USB buku besar Jaringan Tunas dan sepucuk surat untukmu. Bukti itu hanya bernilai bila diperoleh dan ditangani sesuai prosedur.",
    "next": 3304,
    "fp": "2150465354",
-   "sig": "dbdf2f1ecd",
+   "rules": "ccdeab6ac5",
    "logic": "fb9b87f1bc"
   },
   {
@@ -24036,7 +24036,7 @@ window.VN_DATA = {
    "puzzle": "Kapan tas itu masuk ke kamar Fikri?",
    "next": 3305,
    "fp": "f989f3a9e1",
-   "sig": "18f85bbb6a",
+   "rules": "cfd8ff6f5a",
    "logic": "a02a8e07db"
   },
   {
@@ -24335,7 +24335,7 @@ window.VN_DATA = {
    "caseNote": "Galang \"Si Jam\" ditangkap di perbatasan provinsi. Dua hari kemudian, seorang tahanan lain mencoba menusuknya. Galang bersedia bicara bila dilindungi, dan hanya kepada orang yang tanda tangannya bisa memindahkannya dari sana.",
    "next": 3401,
    "fp": "79fe0560b0",
-   "sig": "901c5d8420",
+   "rules": "7d40d74b9c",
    "logic": "4f547df929"
   },
   {
@@ -24503,7 +24503,7 @@ window.VN_DATA = {
    "echelon": "Pelaksana Tugas Kepala Kejaksaan Tinggi · Muda Pati Jaksa · Kejati Nusa Karya",
    "next": 3402,
    "fp": "c4a1631135",
-   "sig": "34de6eab67",
+   "rules": "b0d06c4b49",
    "logic": "929e84db33"
   },
   {
@@ -24703,7 +24703,7 @@ window.VN_DATA = {
    "echelon": "Pelaksana Tugas Kepala Kejaksaan Tinggi · Muda Pati Jaksa · Kejati Nusa Karya",
    "next": 3403,
    "fp": "53b6777800",
-   "sig": "82a84ce004",
+   "rules": "867ee90887",
    "logic": "1207b8709c"
   },
   {
@@ -24884,7 +24884,7 @@ window.VN_DATA = {
    "caseNote": "Ancaman terhadapmu sudah terlalu tinggi. Mobilmu belum sampai di pos komando ketika tembakan terdengar dari arah vila. Seseorang sudah menunggu kedatanganmu.",
    "echelon": "Pelaksana Tugas Kepala Kejaksaan Tinggi · Muda Pati Jaksa · Kejati Nusa Karya",
    "fp": "a5a37c7e0f",
-   "sig": "45046a1af9",
+   "rules": "0f8b613be2",
    "logic": "4550b50ae9"
   },
   {
@@ -25067,7 +25067,7 @@ window.VN_DATA = {
    "echelon": "Pelaksana Tugas Kepala Kejaksaan Tinggi · Muda Pati Jaksa · Kejati Nusa Karya",
    "next": 3404,
    "fp": "22e89c6c27",
-   "sig": "67dea09412",
+   "rules": "3bc1ee97bb",
    "logic": "36ae383238"
   },
   {
@@ -25242,7 +25242,7 @@ window.VN_DATA = {
    "echelon": "Pelaksana Tugas Kepala Kejaksaan Tinggi · Muda Pati Jaksa · Kejati Nusa Karya",
    "next": 3405,
    "fp": "5c8457de74",
-   "sig": "1077b269fe",
+   "rules": "114365b0a0",
    "logic": "6f4b27704f"
   },
   {
@@ -25485,7 +25485,7 @@ window.VN_DATA = {
    "caseNote": "Gubernur Surya Atmaja didakwa. Pelaksana tugas biasanya tidak didefinitifkan di kursi yang sama, tetapi Jaksa Agung membuat pengecualian selama perkara Gubernur berjalan: kamu dilantik sebagai Kepala Kejaksaan Tinggi Nusa Karya. Pekerjaan pertamamu sudah menunggu di meja: rencana tuntutan perkara Gubernur.",
    "next": 3501,
    "fp": "e5ee92cab5",
-   "sig": "e5ae1350ac",
+   "rules": "4a66fe667a",
    "logic": "3d8e6c29cf"
   },
   {
@@ -25644,7 +25644,7 @@ window.VN_DATA = {
    "echelon": "Kepala Kejaksaan Tinggi · Muda Pati Jaksa · Kejati Nusa Karya",
    "next": 3502,
    "fp": "5954944ede",
-   "sig": "52b383dc88",
+   "rules": "686318c652",
    "logic": "5c82bb119a"
   },
   {
@@ -25867,7 +25867,7 @@ window.VN_DATA = {
    "echelon": "Kepala Kejaksaan Tinggi · Muda Pati Jaksa · Kejati Nusa Karya",
    "next": 3503,
    "fp": "b9cf007bff",
-   "sig": "e2ae26174e",
+   "rules": "c64636dc45",
    "logic": "8e023266d4"
   },
   {
@@ -26002,7 +26002,7 @@ window.VN_DATA = {
    "caseNote": "Dodi meninggalkan paket kosong yang sudah ditandai di bawah pot bunga di sudut Pasar Subuh, memfotonya, dan mengirim koordinatnya kepada Pak Dhe. Penyidik BNN mengintai dari tiga titik. Irawati memimpin di lapangan. Kamu mengikuti dari ruang kendali BNN, enam kilometer dari sana.",
    "echelon": "Kepala Kejaksaan Tinggi · Muda Pati Jaksa · Kejati Nusa Karya",
    "fp": "2f11c51e9e",
-   "sig": "010e5cd1c0",
+   "rules": "b5931dbb9f",
    "logic": "2afd583ba3"
   },
   {
@@ -26106,7 +26106,7 @@ window.VN_DATA = {
    "caseNote": "Pembuntut membawa Dodi ke gudang ikan asin di pelabuhan. Dari luar terdengar dengung kipas pendingin dan generator. Irawati dan penyidiknya mengepung, dan belum ada surat izin penggeledahan.",
    "echelon": "Kepala Kejaksaan Tinggi · Muda Pati Jaksa · Kejati Nusa Karya",
    "fp": "4879e729d7",
-   "sig": "090e285ff5",
+   "rules": "d937b13bd1",
    "logic": "0b33790f28"
   },
   {
@@ -26288,7 +26288,7 @@ window.VN_DATA = {
    "echelon": "Kepala Kejaksaan Tinggi · Muda Pati Jaksa · Kejati Nusa Karya",
    "next": 3504,
    "fp": "d1bda1bab3",
-   "sig": "0ac404f904",
+   "rules": "428cd0659d",
    "logic": "a001016358"
   },
   {
@@ -26439,7 +26439,7 @@ window.VN_DATA = {
    "echelon": "Kepala Kejaksaan Tinggi · Muda Pati Jaksa · Kejati Nusa Karya",
    "next": 3505,
    "fp": "ddf3b897e3",
-   "sig": "008202062e",
+   "rules": "6fcd5c7055",
    "logic": "065839aacd"
   },
   {
@@ -26681,7 +26681,7 @@ window.VN_DATA = {
    "caseNote": "Tiga bulan sebagai Kajati definitif. Kalapas dan jaringan sel sembilan diproses. Benang dari api gudang Waringin, menara pendingin Tanjung Sela, dan bom Simpang Lima ternyata bertemu di satu akun di Saint Corvin. Lalu Kejaksaan Agung memanggilmu.",
    "echelon": "Kepala Kejaksaan Tinggi · Muda Pati Jaksa · Kejati Nusa Karya",
    "fp": "ed8a021710",
-   "sig": "ee349fde01",
+   "rules": "4f355e2dbb",
    "logic": "8c3819b291"
   },
   {
@@ -26854,7 +26854,7 @@ window.VN_DATA = {
    "echelon": "Direktur Penyidikan · Muda Pati Jaksa · Kejaksaan Agung",
    "next": 4102,
    "fp": "81b9d97552",
-   "sig": "6104fcee84",
+   "rules": "a3e2d2dce3",
    "logic": "dea24dfcf0"
   },
   {
@@ -27046,7 +27046,7 @@ window.VN_DATA = {
    "echelon": "Direktur Penyidikan · Muda Pati Jaksa · Kejaksaan Agung",
    "next": 4103,
    "fp": "2c20f736ca",
-   "sig": "15193eb391",
+   "rules": "82d3bdf879",
    "logic": "356f26daa9"
   },
   {
@@ -27207,7 +27207,7 @@ window.VN_DATA = {
    "caseNote": "Kapal patroli mencegat MV Lintang Timur. Andi dan seorang rekannya ikut di kapal; kamu mengikuti dari Gedung Bundar. Manifes menyebut tanah urug. Nakhoda menolak membuka palka tanpa izin pemilik kapal.",
    "echelon": "Direktur Penyidikan · Muda Pati Jaksa · Kejaksaan Agung",
    "fp": "21cb453f90",
-   "sig": "f7d2dafae3",
+   "rules": "9c93d90c01",
    "logic": "425865f158"
   },
   {
@@ -27372,7 +27372,7 @@ window.VN_DATA = {
    "echelon": "Direktur Penyidikan · Muda Pati Jaksa · Kejaksaan Agung",
    "next": 4104,
    "fp": "b42948bcb7",
-   "sig": "7780d450f0",
+   "rules": "e4e4a7aad1",
    "logic": "68ad2188f9"
   },
   {
@@ -27602,7 +27602,7 @@ window.VN_DATA = {
    "echelon": "Direktur Penyidikan · Muda Pati Jaksa · Kejaksaan Agung",
    "next": 4105,
    "fp": "273f8ddc53",
-   "sig": "f00a6c911c",
+   "rules": "c862384eb1",
    "logic": "8ed0da6e82"
   },
   {
@@ -27843,7 +27843,7 @@ window.VN_DATA = {
    "echelon": "Direktur Penyidikan · Muda Pati Jaksa · Kejaksaan Agung",
    "next": 4201,
    "fp": "8fa76d2106",
-   "sig": "742216063f",
+   "rules": "076aabc160",
    "logic": "f07f2b937b"
   },
   {
@@ -28147,7 +28147,7 @@ window.VN_DATA = {
    "echelon": "Direktur Penyidikan · Madya Pati Jaksa · Kejaksaan Agung",
    "next": 4202,
    "fp": "795aa654ed",
-   "sig": "1d4ca0cf0f",
+   "rules": "248b6c9a92",
    "logic": "ec4c08f650"
   },
   {
@@ -28313,7 +28313,7 @@ window.VN_DATA = {
    "caseNote": "Yayasan Wiratama Peduli menghentikan pembiayaan kontrol pascaoperasi Alya begitu Dimas bersaksi. Istri Dimas menghubungimu.",
    "echelon": "Direktur Penyidikan · Madya Pati Jaksa · Kejaksaan Agung",
    "fp": "87d295c941",
-   "sig": "00fef64109",
+   "rules": "441d43f4b0",
    "logic": "e9842a91e5"
   },
   {
@@ -28528,7 +28528,7 @@ window.VN_DATA = {
    "echelon": "Direktur Penyidikan · Madya Pati Jaksa · Kejaksaan Agung",
    "next": 4203,
    "fp": "92f47e66d6",
-   "sig": "aae19dd7f1",
+   "rules": "5965fa2906",
    "logic": "608c7692ba"
   },
   {
@@ -28702,7 +28702,7 @@ window.VN_DATA = {
    "echelon": "Direktur Penyidikan · Madya Pati Jaksa · Kejaksaan Agung",
    "next": 4204,
    "fp": "6467593eac",
-   "sig": "e2c2be9761",
+   "rules": "59a2a70d81",
    "logic": "db7f8e37af"
   },
   {
@@ -28844,7 +28844,7 @@ window.VN_DATA = {
    "echelon": "Direktur Penyidikan · Madya Pati Jaksa · Kejaksaan Agung",
    "next": 4301,
    "fp": "e169332e85",
-   "sig": "5ce502eac7",
+   "rules": "a03aee7d9e",
    "logic": "d63cd835fe"
   },
   {
@@ -28998,7 +28998,7 @@ window.VN_DATA = {
    "caseNote": "Perkara Menteri Iskandar dan Lintang sampai di tingkat kasasi. Seorang perantara menghubungi stafmu: Teddy Kurniawan, mantan pejabat pengadilan, \"bisa memastikan\" kasasi dimenangkan penuntut umum.",
    "next": 4302,
    "fp": "e056261465",
-   "sig": "743d46008e",
+   "rules": "5c9d12b85d",
    "logic": "6e4f47a39d"
   },
   {
@@ -29286,7 +29286,7 @@ window.VN_DATA = {
    "echelon": "Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus · Madya Pati Jaksa · Kejaksaan Agung",
    "next": 4303,
    "fp": "de32892fa3",
-   "sig": "1f7fba381a",
+   "rules": "aa3ee71a5f",
    "logic": "d7fc0c3ab0"
   },
   {
@@ -29446,7 +29446,7 @@ window.VN_DATA = {
    "caseNote": "Hakim Agung Paulus Hendrawan menyimpan dokumentasi setiap upaya suap yang ia tolak selama dua belas tahun.",
    "echelon": "Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus · Madya Pati Jaksa · Kejaksaan Agung",
    "fp": "eeb913bcc0",
-   "sig": "96e2a8a20d",
+   "rules": "83c827524f",
    "logic": "74ca2a9cf6"
   },
   {
@@ -29574,7 +29574,7 @@ window.VN_DATA = {
    "caseNote": "Ahli forensik suara mencocokkan suara utusan dalam rekaman Hakim Agung Paulus dengan arsip rekaman rapat internal Kejaksaan Agung. Hasilnya mengarah ke dalam gedungmu sendiri.",
    "echelon": "Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus · Madya Pati Jaksa · Kejaksaan Agung",
    "fp": "7c4c4288f8",
-   "sig": "2647872e91",
+   "rules": "cf53421c03",
    "logic": "1159766a6e"
   },
   {
@@ -29701,7 +29701,7 @@ window.VN_DATA = {
    "caseNote": "Kamu memutar rekaman di depan Heru tanpa penyidik dan tanpa berita acara. Dua puluh menit kemudian, ponselmu berdering.",
    "echelon": "Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus · Madya Pati Jaksa · Kejaksaan Agung",
    "fp": "3f0f4a7eee",
-   "sig": "84c86ceb3d",
+   "rules": "e06f474acc",
    "logic": "728ecc52cb"
   },
   {
@@ -29853,7 +29853,7 @@ window.VN_DATA = {
    "echelon": "Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus · Madya Pati Jaksa · Kejaksaan Agung",
    "next": 4304,
    "fp": "920ebc7509",
-   "sig": "8df4d6a1f9",
+   "rules": "83c7d6ef67",
    "logic": "ba3c20f575"
   },
   {
@@ -29991,7 +29991,7 @@ window.VN_DATA = {
    "echelon": "Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus · Madya Pati Jaksa · Kejaksaan Agung",
    "next": 4401,
    "fp": "3135a73b89",
-   "sig": "8344c528e5",
+   "rules": "f77f585e9d",
    "logic": "b6f42cf8bb"
   },
   {
@@ -30186,7 +30186,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Muda Tindak Pidana Khusus · Nindya Pati Jaksa · Kejaksaan Agung",
    "next": 4402,
    "fp": "87c65af209",
-   "sig": "ac4895fa65",
+   "rules": "fe2a48546e",
    "logic": "c2f5782b36"
   },
   {
@@ -30380,7 +30380,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Muda Tindak Pidana Khusus · Nindya Pati Jaksa · Kejaksaan Agung",
    "next": 4403,
    "fp": "e945e5cd15",
-   "sig": "d74af36f7b",
+   "rules": "8d3d79358c",
    "logic": "30e81e2e37"
   },
   {
@@ -30495,7 +30495,7 @@ window.VN_DATA = {
    "caseNote": "Penyidik menemukan Bagas, kini dua puluh tujuh tahun, di apartemen penuh perangkat komputer. Ia dibayar Kilat Data untuk membuat video itu.",
    "echelon": "Jaksa Agung Muda Tindak Pidana Khusus · Nindya Pati Jaksa · Kejaksaan Agung",
    "fp": "08473b3d65",
-   "sig": "85a20e4af4",
+   "rules": "939f3078a0",
    "logic": "1a3ada7207"
   },
   {
@@ -30723,7 +30723,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Muda Tindak Pidana Khusus · Nindya Pati Jaksa · Kejaksaan Agung",
    "next": 4404,
    "fp": "4dcc90efb0",
-   "sig": "55f13fc8ee",
+   "rules": "be4cf0445a",
    "logic": "68da34c78a"
   },
   {
@@ -30862,7 +30862,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Muda Tindak Pidana Khusus · Nindya Pati Jaksa · Kejaksaan Agung",
    "next": 4405,
    "fp": "b8867b29a5",
-   "sig": "94fbce550a",
+   "rules": "b34ad86819",
    "logic": "0eec9d7baa"
   },
   {
@@ -31018,7 +31018,7 @@ window.VN_DATA = {
    "caseNote": "Hasil pemeriksaan menyatakan video itu palsu. Kamu dipulihkan sebagai Jaksa Agung Muda Tindak Pidana Khusus. Lalu datang undangan dari pengirim surat yang selama ini tak bernama.",
    "echelon": "Jaksa Agung Muda Tindak Pidana Khusus · Nindya Pati Jaksa · Kejaksaan Agung",
    "fp": "abbef8e06b",
-   "sig": "ee1bd9a4ab",
+   "rules": "daea6e39ce",
    "logic": "fa8f656bc0"
   },
   {
@@ -31226,7 +31226,7 @@ window.VN_DATA = {
    "caseNote": "Kamu datang ke alamat dalam surat terakhir merpati, dengan sepengetahuan Jaksa Agung dan pengamanan di sekitar lokasi. Seorang perempuan menunggumu di meja paling belakang.",
    "next": 5102,
    "fp": "515604a774",
-   "sig": "0d295cc9a8",
+   "rules": "add308fe70",
    "logic": "0085811432"
   },
   {
@@ -31396,7 +31396,7 @@ window.VN_DATA = {
    "caseNote": "Andi berangkat ke Waringin. Agen kurir di sana, yang dulu mengirim surat merpati, masih menyimpan buku pengiriman berlangganan milik Yayasan Adiwangsa Cendekia.",
    "echelon": "Wakil Jaksa Agung · Nindya Pati Jaksa · Kejaksaan Agung",
    "fp": "bfdcc65cb4",
-   "sig": "21d9dbd867",
+   "rules": "39794819cf",
    "logic": "ae8b633a63"
   },
   {
@@ -31543,7 +31543,7 @@ window.VN_DATA = {
    "echelon": "Wakil Jaksa Agung · Nindya Pati Jaksa · Kejaksaan Agung",
    "next": 5103,
    "fp": "e949c5c745",
-   "sig": "683b06ffa5",
+   "rules": "d79e5f07c2",
    "logic": "acf4b94b99"
   },
   {
@@ -31809,7 +31809,7 @@ window.VN_DATA = {
    "echelon": "Wakil Jaksa Agung · Nindya Pati Jaksa · Kejaksaan Agung",
    "next": 5104,
    "fp": "4d612b6be0",
-   "sig": "ecfa9ed373",
+   "rules": "776d51fa6a",
    "logic": "4300a26538"
   },
   {
@@ -31943,7 +31943,7 @@ window.VN_DATA = {
    "echelon": "Wakil Jaksa Agung · Nindya Pati Jaksa · Kejaksaan Agung",
    "next": 5105,
    "fp": "263aa30a72",
-   "sig": "65c0664d5b",
+   "rules": "24ce5fcd6d",
    "logic": "a551aaeb4c"
   },
   {
@@ -32074,7 +32074,7 @@ window.VN_DATA = {
    "echelon": "Wakil Jaksa Agung · Nindya Pati Jaksa · Kejaksaan Agung",
    "next": 5201,
    "fp": "306cf1f321",
-   "sig": "0240b15067",
+   "rules": "981b543e99",
    "logic": "85ee4ea6ef"
   },
   {
@@ -32229,7 +32229,7 @@ window.VN_DATA = {
    "echelon": "Wakil Jaksa Agung · Nindya Pati Jaksa · Kejaksaan Agung",
    "next": 5202,
    "fp": "c892af383e",
-   "sig": "9792f53a6c",
+   "rules": "25ddd1d56b",
    "logic": "d2051f4b3d"
   },
   {
@@ -32392,7 +32392,7 @@ window.VN_DATA = {
    "echelon": "Wakil Jaksa Agung · Nindya Pati Jaksa · Kejaksaan Agung",
    "next": 5203,
    "fp": "a076681163",
-   "sig": "63245d24a6",
+   "rules": "e49619170b",
    "logic": "f297007bb7"
   },
   {
@@ -32554,7 +32554,7 @@ window.VN_DATA = {
    "caseNote": "Andi masuk dengan izin yang umurnya baru dua belas menit. Pusat data di Cikarang menyewakan ruang kepada ratusan perusahaan. Rak milik Kilat Data ada di Ruang Dingin 7, dan seseorang sudah lebih dulu di sana.",
    "echelon": "Wakil Jaksa Agung · Nindya Pati Jaksa · Kejaksaan Agung",
    "fp": "aa67d28ecf",
-   "sig": "7eefb2f60e",
+   "rules": "6c265669fc",
    "logic": "41c0e0ef8c"
   },
   {
@@ -32709,7 +32709,7 @@ window.VN_DATA = {
    "caseNote": "Tamu kedua adalah konsultan keamanan Kanopi Advisory, warga negara Federasi Arvena. Ia membawa kunci perangkat keras yang dapat membuka bagian terenkripsi Proyek Cermin.",
    "echelon": "Wakil Jaksa Agung · Nindya Pati Jaksa · Kejaksaan Agung",
    "fp": "f686b2219f",
-   "sig": "6a2b62deed",
+   "rules": "3b2b973603",
    "logic": "7691048ade"
   },
   {
@@ -32848,7 +32848,7 @@ window.VN_DATA = {
    "caseNote": "Sudah dua jam Rennard ditahan tanpa berita acara, atas perintahmu, oleh orang-orang yang bukan kamu. Kabarnya sudah sampai ke luar ruangan.",
    "echelon": "Wakil Jaksa Agung · Nindya Pati Jaksa · Kejaksaan Agung",
    "fp": "3b04640995",
-   "sig": "dd554a8978",
+   "rules": "c53f1f2978",
    "logic": "24584b820b"
   },
   {
@@ -33016,7 +33016,7 @@ window.VN_DATA = {
    "echelon": "Wakil Jaksa Agung · Nindya Pati Jaksa · Kejaksaan Agung",
    "next": 5204,
    "fp": "95ae332c75",
-   "sig": "260d7308a4",
+   "rules": "3dcb9aff86",
    "logic": "dfa0fd2bd2"
   },
   {
@@ -33143,7 +33143,7 @@ window.VN_DATA = {
    "echelon": "Wakil Jaksa Agung · Nindya Pati Jaksa · Kejaksaan Agung",
    "next": 5205,
    "fp": "cc3dc79abd",
-   "sig": "fbff351ffd",
+   "rules": "0c6142d2ac",
    "logic": "c244f5d0e3"
   },
   {
@@ -33296,7 +33296,7 @@ window.VN_DATA = {
    "echelon": "Wakil Jaksa Agung · Nindya Pati Jaksa · Kejaksaan Agung",
    "next": 5301,
    "fp": "3a4b1cfdc8",
-   "sig": "8e46cba52f",
+   "rules": "b6029ba20d",
    "logic": "1eaf61edcb"
   },
   {
@@ -33430,7 +33430,7 @@ window.VN_DATA = {
    "echelon": "Pelaksana Tugas Jaksa Agung · Nindya Pati Jaksa · Kejaksaan Agung",
    "next": 5302,
    "fp": "d06a9a678d",
-   "sig": "d720cbfcab",
+   "rules": "6a8eb78266",
    "logic": "49e9f59c54"
   },
   {
@@ -33629,7 +33629,7 @@ window.VN_DATA = {
    "echelon": "Pelaksana Tugas Jaksa Agung · Nindya Pati Jaksa · Kejaksaan Agung",
    "next": 5303,
    "fp": "8384d34a07",
-   "sig": "e5f7f06172",
+   "rules": "471d6917c5",
    "logic": "578c032dc5"
   },
   {
@@ -33740,7 +33740,7 @@ window.VN_DATA = {
    "caseNote": "Pukul 02.47, seorang perawat jaga masuk ke kamar Presiden membawa kantong infus dari saku jaketnya, bukan dari troli.",
    "echelon": "Pelaksana Tugas Jaksa Agung · Nindya Pati Jaksa · Kejaksaan Agung",
    "fp": "a99f7a24a4",
-   "sig": "ea89640f8a",
+   "rules": "bf9f684cbb",
    "logic": "3785f65789"
   },
   {
@@ -33925,7 +33925,7 @@ window.VN_DATA = {
    "echelon": "Pelaksana Tugas Jaksa Agung · Nindya Pati Jaksa · Kejaksaan Agung",
    "next": 5304,
    "fp": "c23fffce77",
-   "sig": "5ff3cbadfc",
+   "rules": "2c1b8c6c87",
    "logic": "61035fe061"
   },
   {
@@ -34123,7 +34123,7 @@ window.VN_DATA = {
    "echelon": "Pelaksana Tugas Jaksa Agung · Nindya Pati Jaksa · Kejaksaan Agung",
    "next": 5305,
    "fp": "4289b1665f",
-   "sig": "231607819c",
+   "rules": "f8319a3d3a",
    "logic": "c8208c1790"
   },
   {
@@ -34320,7 +34320,7 @@ window.VN_DATA = {
    "caseNote": "Ancaman terhadapmu dan saksi-saksimu sudah di titik tertinggi. Tiga hari setelah Kirana masuk perlindungan, listrik di rumah aman padam. Andi ada di sana, menyelesaikan berita acaranya. Kamu empat puluh kilometer jauhnya, tertidur.",
    "echelon": "Pelaksana Tugas Jaksa Agung · Nindya Pati Jaksa · Kejaksaan Agung",
    "fp": "662fd30e1e",
-   "sig": "75c52fe224",
+   "rules": "1bdc248d49",
    "logic": "9b8bd54abc"
   },
   {
@@ -34500,7 +34500,7 @@ window.VN_DATA = {
    "echelon": "Pelaksana Tugas Jaksa Agung · Nindya Pati Jaksa · Kejaksaan Agung",
    "next": 5401,
    "fp": "385ae6cd09",
-   "sig": "b87b332e7a",
+   "rules": "89a651a9e1",
    "logic": "9469c3acad"
   },
   {
@@ -34742,7 +34742,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 5402,
    "fp": "d22e7b3e15",
-   "sig": "29533eb5e7",
+   "rules": "bef0f16e58",
    "logic": "60fc07e5f5"
   },
   {
@@ -34926,7 +34926,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 5403,
    "fp": "feb1de39ae",
-   "sig": "8fb79578aa",
+   "rules": "28330dab13",
    "logic": "5cfda657dc"
   },
   {
@@ -35082,7 +35082,7 @@ window.VN_DATA = {
    "caseNote": "Petugas imigrasi menahan Brenner di konter keberangkatan. Ia tidak marah. Ia menyerahkan paspor berwarna hitam kepada Maya, lalu meminta bicara dengan Jaksa Agung.",
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "fp": "76e5c6aa56",
-   "sig": "1b5a3257ca",
+   "rules": "3807d45895",
    "logic": "0be7e1d86b"
   },
   {
@@ -35506,7 +35506,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 5404,
    "fp": "49bbb23056",
-   "sig": "36121d219b",
+   "rules": "53ae340fa5",
    "logic": "c066f6e1d9"
   },
   {
@@ -35784,7 +35784,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 5405,
    "fp": "3b69a5f495",
-   "sig": "2fd6dc54ac",
+   "rules": "4da22631fc",
    "logic": "fc95a24aeb"
   },
   {
@@ -35890,7 +35890,7 @@ window.VN_DATA = {
    "caseNote": "Malam di rumah dinas Jaksa Agung. Sebuah amplop tergeletak di meja kerjamu, dan penjaga bersumpah tidak ada yang masuk.",
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "fp": "3db210b1cc",
-   "sig": "a10f53a9f5",
+   "rules": "baa32f35c7",
    "logic": "720175bf27"
   },
   {
@@ -36149,7 +36149,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 6101,
    "fp": "0bf1dab3e3",
-   "sig": "10ad1f5a20",
+   "rules": "c41308a749",
    "logic": "6deee4935b"
   },
   {
@@ -36322,7 +36322,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 6102,
    "fp": "533cf120d1",
-   "sig": "e584b53e43",
+   "rules": "cef47fda59",
    "logic": "f6e6f6e6aa"
   },
   {
@@ -36496,7 +36496,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 6103,
    "fp": "6fa60fa8ab",
-   "sig": "92627eb441",
+   "rules": "6b84a92edf",
    "logic": "633c8a7254"
   },
   {
@@ -36610,7 +36610,7 @@ window.VN_DATA = {
    "caseNote": "Wexley datang ke ruang pertemuan hotel tanpa pengacara. Ia tampak lebih tua dari foto di bukunya. Kuasa hukum negara duduk di sampingmu, mencatat.",
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "fp": "1a08214e99",
-   "sig": "0d9bce17f9",
+   "rules": "e87529e143",
    "logic": "5c6b6df5c9"
   },
   {
@@ -36839,7 +36839,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 6104,
    "fp": "1d8a481e59",
-   "sig": "cd3e05e94d",
+   "rules": "3cb47d318c",
    "logic": "4ea3de5d9a"
   },
   {
@@ -36975,7 +36975,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 6105,
    "fp": "f61f508347",
-   "sig": "4e750c4075",
+   "rules": "bc700ac08f",
    "logic": "bfb0d06c01"
   },
   {
@@ -37142,7 +37142,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 6201,
    "fp": "e360712f30",
-   "sig": "9c4be492e0",
+   "rules": "ec3980a205",
    "logic": "c590faa0e2"
   },
   {
@@ -37314,7 +37314,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 6202,
    "fp": "b9b3e0e04e",
-   "sig": "755e9f09ce",
+   "rules": "dc5e756a6a",
    "logic": "397f151d3c"
   },
   {
@@ -37437,7 +37437,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 6203,
    "fp": "e9eb182c5b",
-   "sig": "3ec983cac5",
+   "rules": "e597d3bea3",
    "logic": "0066ec896f"
   },
   {
@@ -37576,7 +37576,7 @@ window.VN_DATA = {
    "caseNote": "Palka kapal riset berisi laboratorium kedap air. Di tengahnya, rak server kecil yang tersambung ke robot bawah air, dan seorang teknisi yang sedang menarik diska keras.",
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "fp": "60cf9d585b",
-   "sig": "d036eea9ba",
+   "rules": "8476c55d79",
    "logic": "8e969fa696"
   },
   {
@@ -37735,7 +37735,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 6204,
    "fp": "d680f9ae02",
-   "sig": "1682f24255",
+   "rules": "fa292b9dd7",
    "logic": "2aa6cc08fe"
   },
   {
@@ -37861,7 +37861,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 6205,
    "fp": "89cc3343dd",
-   "sig": "da408b7cf7",
+   "rules": "02e747b574",
    "logic": "293606bd4a"
   },
   {
@@ -38057,7 +38057,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 6301,
    "fp": "b896e889e0",
-   "sig": "eba131feab",
+   "rules": "e34d9f9a56",
    "logic": "06116d0e86"
   },
   {
@@ -38186,7 +38186,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 6302,
    "fp": "282a8871d1",
-   "sig": "4e8811adc0",
+   "rules": "2652360a45",
    "logic": "645b23a740"
   },
   {
@@ -38318,7 +38318,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 6303,
    "fp": "081e5bceba",
-   "sig": "eb7a880052",
+   "rules": "a338d52b58",
    "logic": "5803f31941"
   },
   {
@@ -38526,7 +38526,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 6304,
    "fp": "62d6886feb",
-   "sig": "63949436ec",
+   "rules": "fdbbe72055",
    "logic": "692604d9ee"
   },
   {
@@ -38646,7 +38646,7 @@ window.VN_DATA = {
    "caseNote": "Bagas, kini tiga puluh satu tahun, bekerja untuk tim teknis LUMEN di Saint Corvin. Ia tidak menyangka orang yang ia tawari data adalah kamu.",
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "fp": "558d357a5f",
-   "sig": "de8c6bd2de",
+   "rules": "abe9c1c560",
    "logic": "c181119891"
   },
   {
@@ -38838,7 +38838,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 6305,
    "fp": "d3bd25910a",
-   "sig": "0e3dfcd083",
+   "rules": "3c8509fec9",
    "logic": "b7309b0cd9"
   },
   {
@@ -38992,7 +38992,7 @@ window.VN_DATA = {
    "caseNote": "Entri palsu atas namamu dibuat melalui agen pendaftar yang sama dengan entri palsu lima reformis di empat negara lain. Kodenya \"CDC/T-114\".",
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "fp": "d491b4b4ee",
-   "sig": "b166353a98",
+   "rules": "b0dc51dce6",
    "logic": "0fe902bc4c"
   },
   {
@@ -39160,7 +39160,7 @@ window.VN_DATA = {
    "caseNote": "Petugas T-114 memberi keterangan melalui konferensi video dari kantor polisi Saint Corvin, di hadapan penyidik kedua negara. Ia meminta bicara langsung dengan Jaksa Agung Indonesia.",
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "fp": "5289ea31b9",
-   "sig": "f3ff0dd9c7",
+   "rules": "326392ca01",
    "logic": "7996511517"
   },
   {
@@ -39321,7 +39321,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 6401,
    "fp": "93050be15f",
-   "sig": "6addc61de9",
+   "rules": "0e5f7b0b90",
    "logic": "b92ca4dcdb"
   },
   {
@@ -39449,7 +39449,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 6402,
    "fp": "e6c9187c51",
-   "sig": "4932e19f87",
+   "rules": "e21ba9d961",
    "logic": "dd75a631fb"
   },
   {
@@ -39616,7 +39616,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 6403,
    "fp": "a40ef5fae2",
-   "sig": "a459df2533",
+   "rules": "d1bf4a0dbc",
    "logic": "f8b5a7a736"
   },
   {
@@ -39817,7 +39817,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 6404,
    "fp": "26236ae3bd",
-   "sig": "17ff1353d1",
+   "rules": "bc9fcbac7b",
    "logic": "13e12cf626"
   },
   {
@@ -39998,7 +39998,7 @@ window.VN_DATA = {
    "caseNote": "Maya menemui Edmund Kael, didampingi penasihat hukumnya dan seorang penyidik. Kamu mengikuti lewat layar dari ruanganmu. Ia sudah menunggu, seolah tahu siapa yang menonton.",
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "fp": "90baab3d7f",
-   "sig": "fc5c497012",
+   "rules": "8f833e1ce1",
    "logic": "a4d1cef70e"
   },
   {
@@ -40220,7 +40220,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 6405,
    "fp": "8a7c3e495f",
-   "sig": "751240bf1c",
+   "rules": "a0ed107845",
    "logic": "87cd63bee8"
   },
   {
@@ -40390,7 +40390,7 @@ window.VN_DATA = {
    "caseNote": "Rekaman terakhir Dewan Kanopi diputar di ruang tanpa jendela. Atau, bila rekaman itu tak pernah terbuka, sebuah amplop bercap tenun menunggumu.",
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "fp": "ceef5e54b5",
-   "sig": "8273ae2e6e",
+   "rules": "5bbdf2204d",
    "logic": "104fe101ea"
   },
   {
@@ -40533,7 +40533,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 7102,
    "fp": "b6f8a4d1d2",
-   "sig": "30a5a43ee8",
+   "rules": "579f3128cd",
    "logic": "8ba342cec1"
   },
   {
@@ -40675,7 +40675,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 7103,
    "fp": "4141acb96f",
-   "sig": "9c6881d19d",
+   "rules": "263e59f9cf",
    "logic": "51221e0f2a"
   },
   {
@@ -40925,7 +40925,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 7104,
    "fp": "2d289c1bac",
-   "sig": "e0f6b092c2",
+   "rules": "7143d6c075",
    "logic": "6d5e054bbc"
   },
   {
@@ -41050,7 +41050,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 7105,
    "fp": "73b058c993",
-   "sig": "3d9bf296de",
+   "rules": "728fb8d517",
    "logic": "a9d53935ff"
   },
   {
@@ -41190,7 +41190,7 @@ window.VN_DATA = {
    "caseNote": "Ayu Rahmawati, putri Sumarni, menerima kabar itu di kamar kosnya. Setelah lama diam, ia mengambil kotak sepatu dari bawah ranjang.",
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "fp": "7f6316d495",
-   "sig": "584f5709cc",
+   "rules": "2de3902367",
    "logic": "2775946a06"
   },
   {
@@ -41315,7 +41315,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 7106,
    "fp": "dfbb4d9fec",
-   "sig": "3bd75c5a46",
+   "rules": "5b102ffbe4",
    "logic": "3c5fa3f17a"
   },
   {
@@ -41641,7 +41641,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 7201,
    "fp": "07ec80ac36",
-   "sig": "e7c352e8a9",
+   "rules": "e30c674a60",
    "logic": "def5e571e8"
   },
   {
@@ -41807,7 +41807,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 7202,
    "fp": "7974434de7",
-   "sig": "46b0266bc4",
+   "rules": "0f8f329715",
    "logic": "93ff27ea6b"
   },
   {
@@ -41974,7 +41974,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 7203,
    "fp": "135252758d",
-   "sig": "c5b2a0d9d4",
+   "rules": "603ad95328",
    "logic": "74c5d1729c"
   },
   {
@@ -42166,7 +42166,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 7204,
    "fp": "d42811b2cf",
-   "sig": "9ec0a99644",
+   "rules": "0982f4e1b5",
    "logic": "1dcd50624a"
   },
   {
@@ -42319,7 +42319,7 @@ window.VN_DATA = {
    "caseNote": "Rizal Fahmi menerima koper dari Lukas Brenner di kamar 1207. Andi dan timnya di balik pintu seberang, menunggu aba-aba dari ruang kendali.",
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "fp": "45ec848c0a",
-   "sig": "c8124f81aa",
+   "rules": "49a933377d",
    "logic": "94f71ae04c"
   },
   {
@@ -42492,7 +42492,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 7301,
    "fp": "c4bacb7565",
-   "sig": "5369e3e8be",
+   "rules": "9e374718c4",
    "logic": "7f3e7cca1f"
   },
   {
@@ -42674,7 +42674,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 7302,
    "fp": "92f55df38f",
-   "sig": "8588a00c8c",
+   "rules": "9957815220",
    "logic": "ef85b038ca"
   },
   {
@@ -42814,7 +42814,7 @@ window.VN_DATA = {
    "caseNote": "Varga membocorkan berkas Bondan kepada media dunia dengan judul yang sama di dua puluh bahasa: \"Jaksa Agung Indonesia Menyembunyikan Kejahatan Keluarga Presiden.\" Pemungutan suara tinggal tiga minggu.",
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "fp": "83b00ab2f0",
-   "sig": "dc58b8e127",
+   "rules": "b9560cee48",
    "logic": "37a1f28125"
   },
   {
@@ -42970,7 +42970,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 7303,
    "fp": "307a1d420e",
-   "sig": "b7559d544a",
+   "rules": "91666d9c99",
    "logic": "8d7216fcc6"
   },
   {
@@ -43118,7 +43118,7 @@ window.VN_DATA = {
    "caseNote": "Menteri Sekretaris Negara menerimamu tanpa notulis. Di mejanya, draf Peraturan Presiden yang belum bernomor.",
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "fp": "a34d8c2cad",
-   "sig": "d815bd9bef",
+   "rules": "f83792ffc0",
    "logic": "15ecbbf6ad"
   },
   {
@@ -43379,7 +43379,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 7304,
    "fp": "e92ca7dc8c",
-   "sig": "43fa185977",
+   "rules": "a03781f114",
    "logic": "cfce9ec581"
   },
   {
@@ -43632,7 +43632,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 7305,
    "fp": "0160ea5dca",
-   "sig": "68015bf01e",
+   "rules": "0ea9d54c3d",
    "logic": "8fcd306778"
   },
   {
@@ -43792,7 +43792,7 @@ window.VN_DATA = {
    "caseNote": "Arsip Bukit Kemuning membawa dua nama kembali. Maya memeriksa keduanya, dan keduanya minta bertemu denganmu lebih dulu: analis yang dulu membuat model uji coba, dan calon bupati yang hendak dijebak dengannya.",
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "fp": "c4c6df6440",
-   "sig": "ebba1185c2",
+   "rules": "45f88810be",
    "logic": "b877c36545"
   },
   {
@@ -43983,7 +43983,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 7306,
    "fp": "4b099e7e13",
-   "sig": "529d1ec3b4",
+   "rules": "14c3c9139a",
    "logic": "b2626b0710"
   },
   {
@@ -44360,7 +44360,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 7401,
    "fp": "b61285bf54",
-   "sig": "1125ad189f",
+   "rules": "846e9f2c00",
    "logic": "6dd01b41e1"
   },
   {
@@ -44629,7 +44629,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 7402,
    "fp": "63dc618d2b",
-   "sig": "15dc125492",
+   "rules": "b5d83113f2",
    "logic": "91e7e83bbc"
   },
   {
@@ -44771,7 +44771,7 @@ window.VN_DATA = {
    "caseNote": "Ancaman terhadapmu telah mencapai puncaknya. Saat kamu turun dari podium, seorang petugas keamanan melihat kilatan di balkon timur.",
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "fp": "398bcf14c3",
-   "sig": "6153a15988",
+   "rules": "64482a39ab",
    "logic": "2145a9a14c"
   },
   {
@@ -45004,7 +45004,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 7403,
    "fp": "459389d598",
-   "sig": "d45a70f7fc",
+   "rules": "036197e2ec",
    "logic": "5a33e8b666"
   },
   {
@@ -45283,7 +45283,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 7404,
    "fp": "92a17ce1ab",
-   "sig": "2018f7bed0",
+   "rules": "3cf6bf70fb",
    "logic": "1f11b8f803"
   },
   {
@@ -45509,7 +45509,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 7405,
    "fp": "9ce20bc746",
-   "sig": "63bc139baa",
+   "rules": "a529853ad2",
    "logic": "f7ae2697c1"
   },
   {
@@ -45880,7 +45880,7 @@ window.VN_DATA = {
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 7406,
    "fp": "b4d425d0fe",
-   "sig": "dd37f4451a",
+   "rules": "732187ff7f",
    "logic": "d2ceb716ea"
   },
   {
@@ -46020,7 +46020,7 @@ window.VN_DATA = {
    "caseNote": "Dua tahun setelah Konvensi. Masa jabatanmu akan berakhir bersama masa jabatan Presiden. Kamu kembali ke Waringin, ke pasar tempat semuanya dimulai.",
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "fp": "1f9cff39b1",
-   "sig": "12af1d2a37",
+   "rules": "4408899ce2",
    "logic": "2750a7cea3"
   }
  ],

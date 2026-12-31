@@ -33,6 +33,11 @@ paling tipis diperdalam. Catatan ini bebas bocoran.
 - Simpanan yang sudah melewati prolog tetap di tempatnya; Riwayat dan Ulangi mengenali
   jawaban prolog yang kalimatnya ditulis ulang. Yang sedang di dalam prolog mengulang
   bab itu dari awal.
+- Lanjutkan kembali tepat ke baris yang terakhir dibaca. Sebelumnya, di adegan yang punya
+  baris bersyarat, posisinya bisa mundur ke awal adegan.
+- Simpanan 12.9.1 di bab yang hanya disunting kalimatnya tidak lagi mengulang bab itu;
+  jawaban, poin, dan penandanya dipertahankan. Bab diulang hanya bila susunan pilihan
+  atau akibatnya berubah.
 
 ### Tugas dan fungsi jabatan
 

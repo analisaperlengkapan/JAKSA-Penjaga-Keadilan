@@ -93,9 +93,9 @@ for (const ch of D.chapters) {
   if (!ch.fp) problem(`${where}: fp kosong`);
   else if (chapterFps.has(ch.fp)) problem(`${where}: fp ganda`);
   chapterFps.add(ch.fp);
-  if (!ch.sig) problem(`${where}: sig kosong`);
-  else if (chapterSigs.has(ch.sig)) problem(`${where}: sig ganda`);
-  chapterSigs.add(ch.sig);
+  if (!ch.rules) problem(`${where}: rules kosong`);
+  else if (chapterSigs.has(ch.rules)) problem(`${where}: rules ganda`);
+  chapterSigs.add(ch.rules);
   targetOk(ch, where);
   (ch.routes || []).forEach((r) => targetOk(r, `${where} (rute)`));
   if (allBeats(ch).some((b) => b.who !== 'narrator' && b.who !== 'you' && !D.cast[b.who])) problem(`${where}: tokoh tidak dikenal`);

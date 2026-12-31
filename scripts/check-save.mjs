@@ -17,7 +17,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const ctx = { window: {} };
 vm.createContext(ctx);
-for (const file of ['js/vn-data.js', 'js/vn-save.js']) {
+for (const file of ['js/vn-data.js', 'js/vn-rules.js', 'js/vn-save.js']) {
   vm.runInContext(fs.readFileSync(path.join(ROOT, file), 'utf8'), ctx);
 }
 const D = ctx.window.VN_DATA;
@@ -436,8 +436,9 @@ assert.equal(changedLogic.chapterLogic, byId[6403].logic);
 // Baris pembuka dihapus. Baris yang sedang dibuka harus dicari lewat bid, bukan
 // indeks lama yang kini menunjuk baris berikutnya.
 const trimmedChapter = JSON.parse(JSON.stringify(byId[6403]));
-const originalBeats = byId[6403].beats;
-trimmedChapter.beats.shift();
+// Posisi simpan dihitung dari baris yang terlihat, bukan dari daftar lengkap di naskah.
+const originalBeats = S.beats(byId[6403], resumeFixture(), 'open');
+trimmedChapter.beats = trimmedChapter.beats.filter((b) => b.bid !== originalBeats[0].bid);
 trimmedChapter.fp = 'sidik-baru';
 const trimmedById = Object.assign({}, byId, { 6403: trimmedChapter });
 const shiftedBeat = resumeFixture({
@@ -454,7 +455,7 @@ const shiftedBeat = resumeFixture({
 S.migrate(shiftedBeat, trimmedById);
 assert.equal(S.prepareResume(shiftedBeat, trimmedById), false, 'baris dialog yang bergeser malah mengulang bab');
 assert.equal(shiftedBeat.beat, 0, 'baris dialog yang sama tidak ditemukan');
-assert.equal(shiftedBeat.beatId, trimmedChapter.beats[0].bid, 'ID baris tidak diperbarui');
+assert.equal(shiftedBeat.beatId, originalBeats[1].bid, 'ID baris tidak diperbarui');
 
 // Baris baru disisipkan sebelum posisi simpan. Jangan lompat ke baris lama;
 // mulai dari awal segmen agar baris baru ikut dibaca.
@@ -497,7 +498,7 @@ const legacyBeat = resumeFixture({
 S.migrate(legacyBeat, trimmedById);
 assert.equal(S.prepareResume(legacyBeat, trimmedById, 'defd75fefa91', 'defd75fefa91'), false, 'simpanan tanpa identitas baris malah mengulang bab');
 assert.equal(legacyBeat.beat, 0, 'simpanan tanpa identitas baris memakai indeks lama');
-assert.equal(legacyBeat.beatId, trimmedChapter.beats[0].bid);
+assert.equal(legacyBeat.beatId, originalBeats[1].bid);
 
 // Build e839 menambahkan penanda kael_tahanan_rumah pada opsi yang sudah ada.
 // Bab 6403 harus dipulihkan supaya penanda itu ikut diterapkan saat dijawab ulang.
@@ -894,4 +895,97 @@ assert.equal(S.prepareResume(suspended, byId), false, 'bab 4401 diulang padahal 
 assert.equal(suspended.phase, 'outcome');
 assert.equal(byId[4401].choices[0].options[suspended.outcome].oid, S.renamed['97f14bc7cc']);
 
+// ---------------------------------------------------------------------------
+// Uji menyeluruh 1: simpan di setiap baris yang terlihat, lalu Lanjutkan.
+// Posisi, jawaban, dan nilai harus persis sama. Baris bersyarat membuat posisi pemain
+// berbeda dari urutan di naskah, jadi tiap segmen diuji dengan beberapa kombinasi penanda.
+// ---------------------------------------------------------------------------
+// Cabang tertutup hanya bisa ditempati pemain yang membawa penandanya.
+const CLOSED_FLAGS = (ch) => S.canEnter(ch.id, []) ? [] : ['kirana_saksi'];
+const condFlags = (cond) => cond ? [...(cond.all || []), ...(cond.none || []), ...(cond.any || []).flat(), ...(cond.count || []).flatMap((c) => c.flags)] : [];
+// Jejak dan penanda sesudah menjawab `upto` keputusan, ditulis seperti js/vn.js menulisnya.
+function answered(ch, upto, last, base, ids = true) {
+  const flags = base.slice();
+  const trail = Array.from({ length: upto }, (_, d) => {
+    const o = d === upto - 1 && last != null ? last : 0;
+    const row = [ch.id, d, o, 0, 0, 60, 50, 10, flags.length, 1, 0, 0, 0];
+    (ch.choices[d].options[o].flags || []).forEach((f) => { if (!flags.includes(f)) flags.push(f); });
+    return ids ? [...row, ch.choices[d].qid, ch.choices[d].options[o].oid] : row;
+  });
+  return { trail, flags };
+}
+function segmentsOf(ch) {
+  const n = ch.choices.length;
+  const out = [{ seg: 'open', decision: 0, outcome: null, done: 0, beats: ch.beats }];
+  ch.choices.forEach((q, d) => {
+    if (d) out.push({ seg: 'lead', decision: d, outcome: null, done: d, beats: q.lead });
+    q.options.forEach((o, i) => out.push({ seg: 'react', decision: d, outcome: i, done: d + 1, beats: o.react }));
+  });
+  if (n) out.push({ seg: 'tail', decision: n - 1, outcome: 0, done: n, beats: ch.tail });
+  return out.filter((x) => x.beats && x.beats.length);
+}
+const resumed = { rows: 0, hidden: 0, chapters: new Set() };
+for (const ch of D.chapters) {
+  for (const part of segmentsOf(ch)) {
+    const names = [...new Set(part.beats.flatMap((b) => condFlags(b.if)))];
+    // Tanpa penanda, semua penanda, satu per satu, semua kecuali satu, dan berselang-seling.
+    const combos = names.length ? [[], names, ...names.map((f) => [f]), ...names.map((f) => names.filter((g) => g !== f)), names.filter((_, i) => i % 2)] : [[]];
+    const stats = part.beats.some((b) => b.if && (b.if.min || b.if.max)) ? [5, 45, 95] : [60];
+    for (const flags of combos) for (const stat of stats) {
+      const live = Object.assign(resumeFixture(), {
+        build: D.build, chapter: ch.id, phase: 'dialogue', seg: part.seg, decision: part.decision, outcome: part.outcome,
+        integrity: stat, leadership: stat, threat: stat, visited: [ch.id], visitStart: 0, layout: S.layout,
+        chapterFp: ch.fp, chapterLogic: ch.logic
+      });
+      // Akibat jawaban sudah terpasang sebelum baris berikutnya tampil.
+      Object.assign(live, answered(ch, part.done, part.outcome, CLOSED_FLAGS(ch).concat(flags)));
+      const beats = S.beats(ch, live, part.seg);
+      beats.forEach((beat, at) => {
+        const saved = JSON.parse(JSON.stringify(Object.assign({}, live, { beat: at, beatId: beat.bid })));
+        const before = JSON.stringify([saved.chapter, saved.phase, saved.seg, saved.decision, saved.outcome, saved.beat, saved.beatId, saved.score, saved.flags, saved.trail]);
+        S.migrate(saved, byId);
+        const redone = S.prepareResume(saved, byId, D.build, D.build);
+        const after = JSON.stringify([saved.chapter, saved.phase, saved.seg, saved.decision, saved.outcome, saved.beat, saved.beatId, saved.score, saved.flags, saved.trail]);
+        const where = `bab ${ch.id} ${part.seg} keputusan ${part.decision} baris ${at} penanda [${flags}]`;
+        assert.equal(redone, false, `${where}: Lanjutkan mengulang bab yang tidak berubah`);
+        assert.equal(after, before, `${where}: posisi berubah sesudah Lanjutkan`);
+        assert.equal(S.beats(ch, saved, saved.seg)[saved.beat].text, beat.text, `${where}: Lanjutkan membuka baris lain`);
+        resumed.rows += 1;
+        if (part.beats.indexOf(beat) !== at) { resumed.hidden += 1; resumed.chapters.add(ch.id); }
+      });
+    }
+  }
+}
+assert.ok(resumed.hidden > 1000, 'uji posisi tidak lagi menyentuh baris sesudah baris bersyarat');
+
+// ---------------------------------------------------------------------------
+// Uji menyeluruh 2: simpanan tanpa sidik bab, berhenti di layar hasil tiap pilihan.
+// Bab yang susunan dan akibatnya sama tetap di sana walau kalimatnya disunting; daftar di
+// bawah adalah bab yang memang harus diulang.
+// ---------------------------------------------------------------------------
+const REDO = {
+  '7c9ad488d06a': [1100, 1001, 1002, 1003, 2103, 2401, 2404, 2452, 3151, 3251, 3402, 3452, 3502, 4251, 5201, 5202, 5302, 5304, 5402, 5403, 6205, 6403, 7201, 7203],
+  e839333e4241: [1100, 1001, 1002, 1003, 2103, 3502, 5201, 5202, 5302, 5304, 5403, 6403],
+  defd75fefa91: [1100, 1001, 1002, 1003, 2103, 3502, 5201, 5202, 5302, 5304, 5403]
+};
+let kept = 0;
+for (const [build, redo] of Object.entries(REDO)) {
+  assert.deepEqual([...D.chapters].filter((c) => S.chapterChanged(build, c)).map((c) => c.id).sort(), redo.slice().sort(), `daftar bab yang diulang dari build ${build} berubah`);
+  for (const ch of D.chapters.filter((c) => !redo.includes(c.id))) {
+    ch.choices.forEach((q, d) => q.options.forEach((opt, i) => {
+      const s = resumeFixture({
+        build, chapter: ch.id, phase: 'outcome', decision: d, outcome: i, visited: [ch.id], ...answered(ch, d + 1, i, CLOSED_FLAGS(ch), false),
+        chapterFp: undefined, chapterLogic: undefined
+      });
+      S.migrate(s, byId);
+      const where = `build ${build} bab ${ch.id} keputusan ${d} opsi ${i}`;
+      assert.equal(S.prepareResume(s, byId, build, D.build), false, `${where}: jawaban bab aktif dibuang`);
+      assert.deepEqual([s.chapter, s.phase, s.decision, s.outcome, s.score, s.trail.length], [ch.id, 'outcome', d, i, 10, d + 1], `${where}: layar hasil berubah`);
+      assert.equal(s.trail[d][14], opt.oid, `${where}: jawaban terbaca sebagai opsi lain`);
+      kept += 1;
+    }));
+  }
+}
+
+console.log(`Lanjutkan: ${resumed.rows} posisi baris diuji (${resumed.hidden} sesudah baris bersyarat, ${resumed.chapters.size} bab) · ${kept} layar hasil simpanan lama bertahan.`);
 console.log('OK: migrasi simpanan 12.9.1, ID keputusan stabil, dan resume tidak menghitung ganda.');
