@@ -307,7 +307,7 @@
     if (s.stars) for (i = 0, n = s.stars; i < n; i += 1) body += star(20, (n === 4 ? 25.4 : 27.5) - (n - 1) * 5.2 + i * 10.4, 6.6);
     return '<span class="pangkat' + (info.komando ? ' is-komando' : '') + '"><svg viewBox="0 0 40 56" aria-hidden="true" focusable="false">' +
       (s.stars ? '' : logo(20, 10.2, 5.4)) + body +
-      '<text x="20" y="51" text-anchor="middle" font-family="Arial Narrow, Arial, sans-serif" font-weight="700" font-size="7.4" textLength="' + (s.office ? 28 : 20) + '" lengthAdjust="spacingAndGlyphs" fill="' + (s.stars ? '#f3dfa0' : '#e9bd22') + '">' + (s.office ? 'KEJAKSAAN RI' : 'JAKSA') + '</text></svg></span>';
+      '<text x="20" y="51" text-anchor="middle" font-family="Arial Narrow, Arial, sans-serif" font-weight="700" font-size="' + (s.office ? 5 : 7.4) + '" textLength="' + (s.office ? 30 : 20) + '" lengthAdjust="spacingAndGlyphs" fill="' + (s.stars ? '#f3dfa0' : '#e9bd22') + '">' + (s.office ? 'KEJAKSAAN RI' : 'JAKSA') + '</text></svg></span>';
   }
   // Logo Kejaksaan yang disederhanakan: timbangan dan pedang di dalam padi dan kapas.
   function logo(cx, cy, r) {
