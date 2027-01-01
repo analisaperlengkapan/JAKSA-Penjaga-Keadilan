@@ -82,6 +82,7 @@ for (const [node, k] of Object.entries(M.nodeFace)) {
   if (!D.nodes.some((n) => n.id === node)) problems.push(`simpul "${node}" tidak ada di naskah`);
   if (!D.cast[k]) problems.push(`simpul "${node}" memakai tokoh "${k}" yang tidak ada`);
 }
+for (const c of D.chapters) for (const q of c.choices) for (const x of q.pick ? q.pick.items : []) use(M.clueUrl(x.img), `kartu "${x.name}" di bab ${c.id}`);
 for (const id of Object.keys(D.clues)) { if (!M.clue(id)) problems.push(`bukti ${id} belum punya foto`); else use(M.clueUrl(M.clue(id)), id); }
 
 // Tekstur yang dipanggil langsung dari lembar gaya.

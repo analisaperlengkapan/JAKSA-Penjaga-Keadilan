@@ -298,12 +298,24 @@ bukan bukti, tulis sebutannya: `?b 3 surat: ...`.
 
 ### Debat
 
-Bab dengan `@debat lawan | siapa yang harus diyakinkan | penanda_menang` berisi minimal tiga
-ronde `?d`. Setiap opsi diberi cara berargumen, yang tampil sebagai label kecil.
+Bab dengan `@debat lawan | siapa yang harus diyakinkan | penanda_menang` berisi minimal lima
+ronde. Ada tiga jenis ronde, dan semuanya punya nama dalam kurung siku:
+
+- `?d [Nama] pertanyaan`: pilih argumen. Setiap opsi diberi cara berargumen, yang tampil
+  sebagai label kecil.
+- `?db 2 [Nama] pertanyaan`: ajukan dua bukti. Kartunya ditulis seperti `?b`.
+- `?dc [Nama] pertanyaan`: temukan celah. Opsinya kutipan dari kalimat lawan yang baru saja
+  terdengar, tanpa cara berargumen. Kutipan harus sama persis dengan dialognya.
+
+Setiap ronde wajib punya `~ siasat: nama | penjelasan` (akal di balik kalimat lawan) atau
+`~ ujian: nama | penjelasan` (yang sedang diuji hakim, saksi, atau kawan sendiri). Keduanya
+baru dibuka sesudah ronde itu dijawab.
 
 ```text
 @debat theo | majelis hakim | theo_terpatahkan
-?d Terdakwa disebut hanya mengetik. Apa jawabanmu?
+theo: Klien saya hanya mengetik, Yang Mulia. Ia tidak pernah masuk ke hutan.
+?d [Hanya mengetik] Terdakwa disebut hanya mengetik. Apa jawabanmu?
+~ siasat: Memperkecil perbuatan | Yang besar dipotong menjadi bagian-bagian yang tampak sepele.
 * [10 #logika] Bandingkan tanggalnya.
 * [5 #hukum] Jelaskan pasal penyertaan.
 * [2 #rasa] Putar video yang mengharukan.
@@ -311,8 +323,10 @@ ronde `?d`. Setiap opsi diberi cara berargumen, yang tampil sebagai label kecil.
 
 Cara berargumen: `#bukti`, `#hukum`, `#logika`, `#tanya`, `#akui`, `#gertak`, `#rasa`, `#tunda`.
 Jangan membuat satu cara selalu benar; yang dinilai adalah apakah ia menjawab dalil lawan pada
-ronde itu. Pengukur keyakinan dihitung `js/vn-rules.js`; pada 60% ke atas pemain menang dan
-mendapat penandanya.
+ronde itu. Jawaban terbaik juga jangan selalu yang paling panjang. Kalimat terakhir sebelum
+giliran pemain tampil lagi di atas pilihannya, jadi harus bisa dijawab tanpa membaca ulang.
+Pengukur keyakinan dihitung `js/vn-rules.js`; pada 65% ke atas pemain menang dan mendapat
+penandanya.
 
 Token opsi:
 
@@ -329,7 +343,7 @@ Token opsi:
 | `FIN:pool` | Pilih ending pertama yang cocok dari pool (`s5`, `final`, ...). |
 | `syarat&syarat->target` | Rute bersyarat pada opsi. |
 | `baru` | Opsi tambahan sesudah rilis; ditulis paling akhir dan tidak mengubah sidik bab. |
-| `#bukti`, `#hukum`, ... | Cara berargumen, hanya di ronde debat. |
+| `#bukti`, `#hukum`, ... | Cara berargumen, hanya di ronde `?d`. |
 
 Opsi yang terkunci hanya karena kurang bukti, integritas (`I>=`), atau kepemimpinan
 (`L>=`) tetap ditampilkan beserta alasannya, tanpa isinya. Setiap keputusan wajib

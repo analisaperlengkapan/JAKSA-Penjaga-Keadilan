@@ -10,6 +10,7 @@
 // ---------------------------------------------------------------------
 
 @@CLUE b_kesaksian_pleno | Kesaksian di pleno | Di depan seratus delapan puluh delegasi, Penenun membuka perintah-perintah Ketua Dewan Kanopi dan asal-usul data LUMEN.
+@@CLUE b_juru_tulis | Juru tulis yang selalu merah | Tiga tahun ditandai LUMEN karena namanya sama dengan seorang terpidana di kota lain. Dalam uji ulang, satu berkas dengan nama kota yang diganti mendapat skor yang terpaut empat puluh satu.
 
 @@LINK penenun | varga | Bersaksi melawan Ketua Dewan | ?b_kesaksian_pleno
 
@@ -136,7 +137,7 @@ varga: Tiga belas dari seratus. Baik. Anda menyebut mereka tidak bersalah. Saya 
 = dosir | Riwayat hidup Ilse Varga | Termasuk satu tesis yang ditarik kembali. | tidak | Mesin itu tidak menjadi benar atau salah karena pembuatnya pernah bercerai.
 ~ Satu percobaan yang bisa diulang, dan satu manusia.
 ~ siasat: Membalik beban pembuktian | "Buktikan ia tidak bersalah" terdengar adil sampai kamu membayangkan dirimu yang harus membuktikannya. Jawab tantangannya, lalu kembalikan bebannya.
-* [10 i+2] Satu percobaan, dan satu orang yang bernama.
+* [10 i+2 +b_juru_tulis] Satu percobaan, dan satu orang yang bernama.
 > Juru tulis itu hadir di galeri atas, dengan kemeja yang masih ada lipatan tokonya. Ketika namanya disebut, ia berdiri setengah, lalu tidak tahu apakah harus duduk lagi. Seluruh ruang pleno menoleh ke atas.
 ! Sistem penilai otomatis harus bisa diuji dan dijelaskan. Bias karena lokasi atau kesamaan nama membuktikan bahwa skor tidak sama dengan perbuatan.
 < you: Anda meminta satu, Doktor. Namanya Joko Santoso. Di negeri saya ada ribuan.

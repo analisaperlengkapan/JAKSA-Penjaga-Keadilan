@@ -80,6 +80,41 @@ alasannya sebagai pengecualian.
 | 16 | Plt. Jaksa Agung | Kejaksaan Agung | Kekosongan kekuasaan, batas pelaksana tugas |
 | 17 | Jaksa Agung | Kejaksaan Agung | Deponering, kasasi demi kepentingan hukum, JPN di arbitrase, kerja sama internasional |
 
+### Garis waktu karier
+
+Kenaikan pangkat mengikuti jarak yang wajar bagi pegawai negeri: reguler sekitar empat tahun,
+pilihan struktural sesudah sedikitnya satu tahun dalam pangkat dan satu tahun dalam jabatan, dan
+pelaksana tugas paling lama tiga bulan yang hanya dapat diperpanjang tiga bulan lagi. "T10·b3"
+berarti tahun ke-10 bulan ke-3 sejak cerita dimulai.
+
+| Waktu | Jabatan | Pangkat |
+| --- | --- | --- |
+| T0·b7 | Calon jaksa, Kejari Lembah Sari | Yuana Wira Jaksa (III/a) |
+| T1·b2 | Jaksa, Kejari Waringin | |
+| T3·b2 | | Muda Wira Jaksa (III/b) |
+| T5·b3 | Kasubsi Penyidikan, Kejari Waringin | |
+| T6·b1 | Kasi Tindak Pidana Khusus, Kejari Tanjung Sela | Madya Wira Jaksa (III/c) |
+| T8·b1 | | Sena Wira Jaksa (III/d) |
+| T9·b10–T10·b3 | Plt. Kajari Tanjung Sela | |
+| T10·b3 | Kajari Bukit Kemuning | Adi Wira Jaksa (IV/a) |
+| T11·b5 | Aspidsus Kejati Nusa Karya | |
+| T13·b2 | | Nindya Wira Jaksa (IV/b) |
+| T13·b11 | Wakajati Kepulauan Sagara | |
+| T14·b11 | Wakajati Nusa Karya, merangkap Plt. Kajati sampai T15·b5 | |
+| T15·b2 | | Muda Pati Jaksa (IV/c) |
+| T15·b5 | Kajati Nusa Karya | |
+| T16·b2 | Direktur Penyidikan | |
+| T17·b8 | | Madya Pati Jaksa (IV/d) |
+| T19·b5–T19·b11 | Plt. JAM Pidsus | |
+| T20·b1 | JAM Pidsus | Nindya Pati Jaksa (IV/e) |
+| T20·b7 | Wakil Jaksa Agung | |
+| T21·b8 | Plt. Jaksa Agung | |
+| T21·b10 | Jaksa Agung | Adhyaksa Utama |
+| T27·b1 | Konvensi dan akhir cerita | |
+
+Waktu pada `@time` di setiap bab tidak boleh mendahului baris ini, dan usia, masa kerja, serta
+"bertahun-tahun yang lalu" di dialog dihitung dari sini.
+
 ### Yang tidak boleh bocor di layar
 
 Pemain hanya melihat apa yang sudah dicapai tokohnya. Mesin menyembunyikan saga,
@@ -132,7 +167,7 @@ muncul, dan jabatan yang belum dicapai. `scripts/check-story.mjs` memeriksanya.
     yang juga membayar Garda Holding, dan kelak menanam nama protagonis di
     Corvin Papers (Saga VI).
 11. **Rio Pradana.** Operator arisan daring di Saga I memakai KTP palsu atas
-    nama "R. Pradipta". Empat belas tahun kemudian ia adalah petugas pendaftar
+    nama "R. Pradipta". Dua puluh satu tahun kemudian ia adalah petugas pendaftar
     T-114 di "pabrik nama" Saint Corvin (Saga VI).
 12. **Kapal rampasan → Tunas → Lintang Timur.** Uang jaminan pembeli kapal
     rampasan di Kepulauan Sagara (Saga III) dibayar CV Tunas Keamanan di Bandar
@@ -351,15 +386,38 @@ utama tidak bergantung padanya; sebagian meninggalkan satu benang yang ditagih b
 
 ## Pilih bukti dan debat
 
-Sembilan keputusan meminta pemain memilih kartu (1206, 2106, 2506, 3207, 3506, 4305, 5406,
-6306, 7307). Pengecohnya selalu benda yang wajar ada di perkara itu tetapi tidak menjawab apa
-yang harus dibuktikan, atau diperoleh dengan cara yang membuatnya mudah ditolak.
+Dua puluh enam keputusan meminta pemain memilih kartu bukti: sembilan berdiri sendiri (1206,
+2106, 2506, 3207, 3506, 4305, 5406, 6306, 7307) dan tujuh belas menjadi ronde di dalam debat.
+Pengecohnya selalu benda yang wajar ada di perkara itu tetapi tidak menjawab apa yang harus
+dibuktikan, atau diperoleh dengan cara yang membuatnya mudah ditolak.
 
-Delapan bab berisi debat tiga ronde. Lawannya: Theo (1306, 2407), Syahrial (2507), Hadi
-Prasetyo (3404), Rizal (4303), Hartono (5303), Ashdown (6103), dan Varga (7407). Setiap lawan
-membawa dalil yang benar sebagian. Menang memberi penanda yang disebut lagi di adegan
-berikutnya; kalah tidak pernah menutup cerita, hanya membuat jalannya lebih berat.
+Delapan belas bab berisi debat lima atau enam ronde. Setiap lawan membawa dalil yang benar
+sebagian, dan setiap ronde membuka nama siasatnya sesudah dijawab. Dalam satu debat ada ronde
+memilih argumen, biasanya satu ronde mengajukan bukti, dan satu ronde mencari kalimat lawan yang
+membantah kalimatnya sendiri. Menang memberi penanda yang disebut lagi di adegan berikutnya;
+kalah tidak pernah menutup cerita, hanya membuat jalannya lebih berat. Ronde bukti yang tepat
+sering membuka barang bukti baru.
 
+| Bab | Lawan | Yang harus diyakinkan | Pokoknya |
+| --- | --- | --- | --- |
+| 1004 | Dimas | majelis semu | Peradilan semu: mencuri tujuh potong jemuran |
+| 1306 | Theo | majelis hakim | Penjual kukang yang mengaku hanya mengetik |
+| 1405 | Hadi | majelis hakim | Jalan yang selesai di kertas |
+| 2104 | Haji Darsa | wakil para nelayan | Utang yang tidak pernah habis |
+| 2407 | Theo | pemilik perusahaan | Iuran 612 pekerja yang dipotong tetapi tidak disetor |
+| 2502 | Sutan | camat dan dua kepala desa | Sembilan kilo brondolan |
+| 2507 | Syahrial | warga di pendopo | Dapur penambang dan raksa di sungai |
+| 3204 | Theo | majelis hakim | Tenda bantuan dan kematian anak-anak |
+| 3404 | Hadi | hakim praperadilan | Sah tidaknya penetapan tersangka Gubernur |
+| 4303 | Rizal | Komisi Hukum DPR | Bijih nikel yang dijual sebagai tanah |
+| 4305 | Restu | tiga ahli pasar modal | Kapan kerugian menjadi kejahatan |
+| 5303 | Hartono | dua puluh tiga menteri | Pasal 8 dan surat bertanggal kemarin |
+| 5403 | Hadi | sembilan hakim konstitusi | Pendapat DPR tentang Wakil Presiden |
+| 6103 | Ashdown | majelis arbiter | Investasi yang lahir dari suap |
+| 6204 | Marsh | Menteri Luar Negeri | Kael sebagai alat tukar |
+| 6402 | Varga | para tamu demonstrasi | Mesin yang katanya tidak bisa disuap |
+| 7305 | Nadia | pers dari tiga puluh negara | Apakah Jaksa Agung bebas memeriksa Presiden |
+| 7407 | Varga | para delegasi | Pasal 9 |
 ## Statistik
 
 - **Integritas** (0–100): kejujuran dan kepatuhan prosedur.

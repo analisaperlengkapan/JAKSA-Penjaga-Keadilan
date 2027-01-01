@@ -291,6 +291,7 @@ narrator @rusdi: Di kantor, lampu ruang Kajari menyala sampai larut. Rusdi sedan
 @@CLUE b_uang_mesin | Uang di peti mesin kapal | Rp27 miliar tunai di peti-peti mesin kapal di gudang rumah dinas Bupati.
 @@CLUE b_bw_baskara | "BW" yang sebenarnya | Nomor "BW" di ponsel Bupati dan Seno dipakai oleh asisten pribadi Baskara Wiratama, bukan Bayu Wibisono.
 @@CLUE b_dokumen_baskara | Bukti yang diserahkan Baskara | Dokumen yang menjerat Bupati, diserahkan kubu Baskara: lengkap, rapi, dan sama sekali tidak menyebut Wiratama.
+@@CLUE b_slip_iuran | Slip gaji dengan potongan iuran | Iuran jaminan sosial dipotong dari gaji setiap bulan, tetapi tidak pernah disetorkan. Daftar hadirnya ditulis mandor perusahaan itu sendiri.
 
 @@NODE reza | Reza Mahendra | 1 | Kasi Intel yang membocorkan perkara | ?b_reza_bocor
 @@NODE bupati | Bupati Hartawan Lubis | 2 | Proyek dermaga dan suap | ?b_uang_mesin
@@ -656,7 +657,7 @@ theo: Sebentar. Enam ratus dua belas itu angka dari mana? Separuhnya pekerja lep
 = formulir | Formulir santunan yang kosong | Dibawa pulang istri Marto. | tidak | Itu akibatnya. Simpan untuk orang di ujung meja, bukan untuk pertanyaan ini.
 ~ Cari yang dibuat perusahaannya sendiri, berulang-ulang, untuk banyak orang.
 ~ siasat: Mengganti nama | Kewajiban dihindari dengan mengubah sebutan: pekerja menjadi "lepas", potongan menjadi "administrasi". Yang menentukan adalah kenyataannya, bukan istilahnya.
-* [10 l+1] Dua catatan yang dibuat perusahaannya sendiri.
+* [10 l+1 +b_slip_iuran] Dua catatan yang dibuat perusahaannya sendiri.
 > Theo membaca slip itu, lalu daftar hadirnya, lalu slip itu lagi. Di ujung meja Kasim menutup mata sebentar. Ia mengenali tulisan tangan mandornya.
 ! Hubungan kerja dinilai dari adanya pekerjaan, upah, dan perintah. Catatan upah dan kehadiran yang dibuat pemberi kerja sendiri sulit dibantah olehnya.
 < irvan: Yang memotong iurannya bagian keuangan Bapak sendiri, Pak Theo. Kami cuma menjumlahkan.

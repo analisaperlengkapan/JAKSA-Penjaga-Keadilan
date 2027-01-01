@@ -28,6 +28,7 @@ rendra | Rendra Wiguna | RW | Perwira Laut · Komandan Patroli Keamanan Laut | K
 @@CLUE b_wexley_kanopi | Arbiter dan Kanopi | Arbiter Adrian Wexley duduk di dewan penasihat sebuah yayasan Saint Corvin yang mendanai Kanopi Advisory, dan tidak pernah mengungkapkannya.
 @@CLUE b_suap_perisai | Suap sebagai perisai | Putusan pidana perkara Bupati Hartawan dan Wiratama membuktikan izin Sela Nikel dan aset Wiratama diperoleh lewat suap.
 @@CLUE b_arus_selatan | Konsorsium Arus Selatan | Halcyon memegang saham pengendali konsorsium kabel bawah laut Arus Selatan, yang izin pendaratannya tercantum dalam Nota Kesepahaman Kanopi.
+@@CLUE b_ongkos_sukses | Ongkos sukses | Perantara izin dibayar dari rekening anak usaha Halcyon sebelum izinnya terbit. Keterangan transfernya dua kata: ongkos sukses.
 
 @@NODE halcyon | Halcyon Meridian Group | 7 | Induk semua Meridian · Saint Corvin | ?b_halcyon_induk
 @@NODE wexley | Arbiter Wexley | 6 | Arbiter yang tidak mengungkap hubungannya | ?b_wexley_kanopi
@@ -276,7 +277,7 @@ ashdown: Klien saya membangun pabrik. Membuka sembilan ribu lapangan kerja. Memb
 ashdown: (membuka catatannya untuk pertama kali) Kalaupun pernah ada pembayaran yang tidak pantas, itu ulah perantara setempat. Klien saya korban di sini, sama seperti negara Anda.
 ?d [Siapa korbannya] Ashdown menyalahkan perantara lokal dan menyebut kliennya korban. Apa tanggapanmu?
 ~ siasat: Menyalahkan orang yang tidak hadir | Perantara itu tidak duduk di ruangan ini, jadi ia bisa dibebani apa saja. Yang hadir adalah rekening yang membayarnya.
-* [10 #bukti i+1] Buka putusannya di halaman 214. Perantara itu dibayar dari rekening anak usaha Halcyon, sebelum izinnya terbit.
+* [10 #bukti i+1 +b_ongkos_sukses] Buka putusannya di halaman 214. Perantara itu dibayar dari rekening anak usaha Halcyon, sebelum izinnya terbit.
 > Tiga arbiter membuka halaman yang sama pada saat yang sama. Di ruangan sesunyi itu, tiga halaman yang dibalik terdengar seperti satu pintu yang ditutup.
 ! Pembayaran kepada perantara yang dananya berasal dari perusahaan, berdekatan waktunya dengan terbitnya izin, menunjukkan perusahaan mengetahui suapnya.
 < you: Korban, Nyonya Ashdown, biasanya tidak menulis "ongkos sukses" di bukti transfernya.
@@ -441,6 +442,7 @@ rendra: Berarti sudah berpengalaman.
 @@CLUE b_folder_dewan | Folder DEWAN | Diska dari palka Aster Grey memuat folder terenkripsi berlabel "DEWAN": rekaman rapat yang disadap dari jalur komunikasi Kanopi sendiri.
 @@CLUE b_dua_tujuan | Satu dompet, dua bendera | Sewa stasiun bumi Arvena dan satelit Sorin untuk data sadapan dibayar dari rekening yang sama: Corvin Futures Foundation.
 @@CLUE b_kapal_sewa | Kapal sewaan | Kapal riset Aster Grey terdaftar sebagai kapal komersial sewaan, bukan kapal pemerintah, sehingga tidak memiliki kekebalan.
+@@CLUE b_kolom_karang | Kolom contoh karang yang kosong | Kontrak sewa kapal risetnya menulis muatan "perangkat jaringan". Kapal itu diam tiga jam tepat di atas kabel Arus Selatan.
 
 @@NODE kael_intel | Kael · intelijen Arvena | 6 | Perwira intelijen yang dipinjamkan | ?b_kael_intel
 @@LINK kael | kael_intel | Identitas sebenarnya | ?b_kael_intel
@@ -631,7 +633,7 @@ marsh: Mari kita kembali ke kemanusiaan. Mereka peneliti kelautan. Terumbu karan
 = grafik | Kerugian ekonomi sejak kabel disadap | Ditaksir oleh empat kementerian. | tidak | Itu akibatnya, dan masih taksiran. Marsh sedang membantah perbuatannya.
 ~ Jawab dua hal: di mana kapal itu diam, dan apa yang dibawanya.
 ~ siasat: Nama yang terhormat | Lembaganya mungkin memang tua dan terhormat. Yang sedang dibicarakan adalah satu kapal, pada satu pagi.
-* [10 i+1 l+1] Tempatnya, dan muatannya.
+* [10 i+1 l+1 +b_kolom_karang] Tempatnya, dan muatannya.
 > Boni memakai kacamata bacanya, sesuatu yang jarang ia lakukan di depan tamu. Ia membaca kolom contoh karang itu, memiringkan kertasnya, lalu memiringkannya ke arah lain, seolah karangnya mungkin jatuh keluar.
 ! Riset ilmiah kelautan di laut teritorial hanya boleh dilakukan dengan persetujuan tegas negara pantai (UNCLOS Pasal 245). Posisi dan muatan kapal menunjukkan kegiatan yang sebenarnya.
 < boni: Kosong, Nyonya Duta Besar. Karangnya pemalu sekali.

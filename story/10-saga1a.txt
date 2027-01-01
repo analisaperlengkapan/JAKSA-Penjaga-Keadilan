@@ -735,6 +735,7 @@ endah: {nama}. Besok pagi, ruang tunggu anak. Umurnya enam belas.
 @@CLUE b_kesaksian_laras | Kesaksian Laras | Laras mengaku sendiri yang menelepon polisi agar Bagas lepas dari pamannya; Bagas dipaksa mengantar "suku cadang".
 @@CLUE b_urine_negatif | Tes urine negatif | Hasil tes urine dan asesmen: Bagas bukan pemakai narkotika.
 @@CLUE b_chat_jarot | Pesan suara "Om J" | Pesan suara di ponsel Bagas: suara Jarot dengan bunyi kompresor bengkelnya, mengancam bila Bagas menolak mengantar.
+@@CLUE b_visum_malam | Visum pukul 23.50 | Tulang hasta retak, diperiksa malam itu juga. Cocok dengan rekaman bel pintu tetangga dan pesan "Bilang saja jatuh di kamar mandi."
 
 @@NODE jarot | Jarot Wibowo | 1 | Paman yang memperalat keponakan | ?jarot_tertangkap|b_chat_jarot
 
@@ -1029,14 +1030,14 @@ endah: Theo Panjaitan akan bilang satu saksi bukan saksi. Ia selalu bilang begit
 endah: Tapi "cukup" bukan kata yang ingin saya dengar dari jaksa yang lawannya pandai bicara. Bawa tiga.
 ?b 3 Enam benda ada di meja rapat. Mana tiga yang kamu ajukan ke sidang?
 # Guntur Prakasa memukul istrinya pada malam tanggal dua belas, di rumah mereka, dan berusaha menutupinya.
-= autopsi | Visum dokter Puskesmas | Diperiksa pukul 23.50 malam itu juga: memar lengan kiri, retak tulang hasta. | ya | Dibuat dokter pada malam kejadian, atas permintaan penyidik. Lukanya cocok dengan waktu dan cara yang diceritakan Safira.
+= stetoskop | Visum dokter Puskesmas | Diperiksa pukul 23.50 malam itu juga: memar lengan kiri, retak tulang hasta. | ya | Dibuat dokter pada malam kejadian, atas permintaan penyidik. Lukanya cocok dengan waktu dan cara yang diceritakan Safira.
 = audio | Rekaman bel pintu tetangga | Suara dari seberang pagar, 22.17 sampai 22.31, lengkap dengan jam perangkat. | ya | Suara itu direkam mesin yang tidak mengenal siapa-siapa, pada jam yang sama dengan keterangan korban.
 = ponsel | Pesan Guntur pukul 23.05 | "Bilang saja jatuh di kamar mandi. Jangan ke dokter dulu." | ya | Orang yang istrinya benar-benar terjatuh tidak perlu mengarang tempat jatuhnya. Pesan ini menunjukkan ia tahu dan menutupi.
 = buku-tulis | Buku "Keluarga Juara" | Bab 4: jangan pernah tidur sambil marah. | tidak | Buku itu membuktikan ia pandai menulis nasihat. Apa yang terjadi malam itu tidak ada di dalamnya.
 = tanda-tangan | Pernyataan empat puluh peserta seminar | Semuanya menyebut Guntur orang yang sabar. | tidak | Empat puluh orang itu mengenalnya di panggung. Tidak satu pun berada di rumahnya pukul 22.17.
 = foto-lapangan | Foto wajah sembap tanpa nama | Beredar di grup arisan, tidak jelas kapan dan siapa pemotretnya. | tidak | Asal dan tanggalnya tidak bisa diuji. Theo akan menghabiskan satu jam di foto itu, dan hakim akan lupa pada dua bukti lainnya.
 ~ Cari yang lahir pada malam itu juga dan bisa diperiksa siapa pembuatnya.
-* [10 i+2 l+1 +guntur_terbukti] Tiga bukti yang saling mengunci.
+* [10 i+2 l+1 +guntur_terbukti +b_visum_malam] Tiga bukti yang saling mengunci.
 > Hakim membaca pesan pukul 23.05 itu dua kali, yang kedua dengan suara keras. Guntur Prakasa dipidana penjara dan diwajibkan mengikuti program konseling. Seminar bulan berikutnya dibatalkan "karena alasan keluarga".
 ! Pasal 55 UU 23/2004: keterangan seorang saksi korban sudah cukup bila disertai satu alat bukti sah lain. Bukti yang dibuat pada saat kejadian jauh lebih sulit dibantah daripada penilaian orang tentang watak terdakwa.
 @place Pengadilan Negeri Waringin · Ruang Sidang Cakra
@@ -1401,6 +1402,7 @@ theo: Baik, ia berjualan. Tetapi dari mana ia tahu kukang itu dilindungi? Mukany
 = gunting-kuku | Gunting kuku berkarat | Ditemukan penyidik di laci meja kerjanya. | tidak | Gunting itu membuktikan kekejamannya, dan akan berguna nanti. Yang sedang ditanyakan adalah pengetahuannya.
 = rekening | Mutasi rekening toko | Masuk delapan juta rupiah dalam dua bulan. | tidak | Uang masuk menunjukkan ia berjualan. Theo baru saja mengakuinya sendiri.
 = swafoto | Swafoto dengan seekor kukang | Terdakwa tersenyum, kukangnya menutup mata. | tidak | Foto itu menunjukkan ia memegangnya, bukan apa yang ia ketahui tentangnya.
+= kandang | Kandang kawat di gudangnya | Pintunya diikat dengan tali rafia. | tidak | Kandang boleh dimiliki siapa saja, dan yang ini tidak mengatakan apa pun tentang isi kepalanya.
 ~ Orang yang tidak tahu barangnya terlarang tidak akan menyembunyikannya.
 ~ siasat: Bersembunyi di balik ketidaktahuan | "Tidak tahu" terdengar manusiawi dan sulit dibantah dengan pasal. Ia dibantah dengan perbuatan yang hanya dilakukan orang yang tahu.
 * [10 i+1] Keduanya perbuatan orang yang tahu.

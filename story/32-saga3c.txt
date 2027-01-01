@@ -251,7 +251,7 @@ irvan: Adminnya dua puluh tiga tahun, lulusan terbaik sekolahnya. Ia mengaku bek
 # Admin itu tidak bekerja sendiri; ada pihak yang memiliki situs, mengatur hasilnya, dan mengambil uangnya.
 = rekening | Mutasi rekening penampung | Tiga ratus setoran sehari, lalu disapu habis setiap pukul 02.00 ke satu dompet kripto. | ya | Uangnya tidak berhenti di admin. Ada orang lain yang mengambilnya dengan jadwal tetap.
 = log-layar | Catatan masuk server situs | Ada dua pengguna. Yang satu, dari luar negeri, mengatur kemungkinan menang menjadi empat persen. | ya | Admin itu hanya pengguna kedua. Yang mengatur permainannya orang lain.
-= tagihan | Slip gaji admin | Empat juta setiap tanggal 25, dari PT Garda Tagih. | ya | Orang yang bekerja sendiri tidak menerima slip gaji. Namanya pun kamu kenal.
+= slip-gaji | Slip gaji admin | Empat juta setiap tanggal 25, dari PT Garda Tagih. | ya | Orang yang bekerja sendiri tidak menerima slip gaji. Namanya pun kamu kenal.
 = judi | Ponsel Slamet | Empat ribu seratus dua belas putaran dalam sembilan bulan. | tidak | Membuktikan berapa besar kerugian seorang pemain. Siapa bandarnya tidak tertulis di sana.
 = swafoto | Foto pemengaruh yang mempromosikan situsnya | Sembilan ratus ribu penayangan. | tidak | Promosi judi adalah perkara tersendiri, dan pemengaruh itu dibayar lewat perantara yang tidak ia kenal.
 = uang | Uang tunai tiga juta di kamar kos | Dalam kaleng biskuit. | tidak | Jumlahnya lebih kecil daripada gajinya sebulan. Itu tabungan, bukan hasil bandar.

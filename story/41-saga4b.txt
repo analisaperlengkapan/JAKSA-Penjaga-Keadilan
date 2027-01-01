@@ -25,6 +25,8 @@ restu | Restu Mahardhika | RM | Manajer investasi · Terlapor | Manajer Investas
 @@CLUE b_teddy_pelanggan | Pelanggan di gedungmu | Teddy menyebut seorang pejabat tinggi Kejaksaan pernah memakai jasanya: "orang yang suka menepuk bahu".
 
 @@CLUE b_utusan_kejaksaan | Suara utusan kedua | Pencocokan suara resmi: "orang Kejaksaan" dalam rekaman Hakim Agung Paulus adalah Heru Lesmana, staf Bagian Tata Usaha Pimpinan yang melayani beberapa pimpinan sekaligus. Ia menelepon saluran bersama Tata Usaha Pimpinan tiga kali pada hari amplop diantar.
+@@CLUE b_urukan_nikel | Berangkat tanah, tiba nikel | Laporan tahunan Wiratama menulis "material urukan". Statistik negara pembeli mencatat muatan yang sama sebagai bijih nikel.
+@@CLUE b_koper_restu | Koper di lemari kantor | Restu menjual sahamnya sendiri sebelas hari sebelum harganya jatuh. Izin tinggalnya di luar negeri terbit sebulan sebelumnya.
 
 @@NODE teddy | Teddy Kurniawan | 4 | Makelar perkara di pengadilan tertinggi | ?b_sadap_teddy|b_catatan_makelar
 @@LINK teddy | iskandar | Menawarkan pengaturan putusan kasasi | ?b_sadap_teddy
@@ -272,12 +274,12 @@ rizal: Termahal di dunia, katanya! Dari mana angkanya? Dari berkas rahasia Sauda
 # Harga "tanah" itu tidak masuk akal, dan siapa pun bisa memeriksanya tanpa membuka materi penyidikan.
 = peta-dunia | Statistik impor negara pembeli | Terbit setiap tahun. Barangnya tercatat sebagai bijih nikel. | ya | Dokumen terbuka milik negara lain. Di pelabuhan yang satu namanya tanah, di pelabuhan seberang namanya nikel.
 = buku-besar | Laporan tahunan Wiratama | Diumumkan di bursa. Ada satu baris "penjualan material urukan". | ya | Perusahaan itu sendiri yang mengumumkan jumlah dan harganya kepada para pemegang saham.
-= tes-lab | Hasil laboratorium muatan kapal | Kadar nikelnya satu koma delapan persen. | tidak | Ini bukti paling kuat yang kamu punya, dan justru karena itu tempatnya di persidangan.
+= bijih | Hasil laboratorium muatan kapal | Kadar nikelnya satu koma delapan persen. | tidak | Ini bukti paling kuat yang kamu punya, dan justru karena itu tempatnya di persidangan.
 = buku-tulis | Buku catatan Teddy | Nama, tanggal, dan jumlah. | tidak | Isinya belum diuji. Membukanya di sini sama dengan menghukum orang lewat televisi.
 = kesaksian | Keterangan awak kapal | Ditandatangani, lengkap dengan alamat rumahnya. | tidak | Alamat itu akan dibaca juga oleh orang yang tidak ingin ia bicara.
 ~ Pilih yang sudah terbuka sebelum kamu masuk ke ruangan ini.
 ~ siasat: Jebakan dua arah | Kalau kamu diam, kamu menyembunyikan sesuatu. Kalau kamu membuka berkasnya, kamu membocorkan rahasia. Jalan keluarnya adalah dokumen yang memang sudah terbuka.
-* [10 i+1 l+1] Dua dokumen yang sudah terbuka untuk siapa saja.
+* [10 i+1 l+1 +b_urukan_nikel] Dua dokumen yang sudah terbuka untuk siapa saja.
 > Staf membagikan fotokopinya. Seorang anggota dewan mencocokkan dua angka itu dengan telunjuk: berangkat sebagai tanah, tiba sebagai nikel. Ia meminta Rizal menjelaskan keajaiban di tengah laut itu.
 ! Materi penyidikan wajib dirahasiakan, tetapi data yang sudah diumumkan boleh dipakai siapa saja. Membedakan keduanya adalah cara menjawab DPR tanpa merusak perkara.
 < you: Tidak ada yang rahasia di kertas ini, Pimpinan. Saya cuma menaruhnya bersebelahan.
@@ -398,10 +400,10 @@ restu: (menyilangkan kaki ke arah sebaliknya) Yang penting tidak ada yang bisa m
 = koper | Koper di lemari kantornya | Surat izin tinggal di luar negeri, terbit sebulan sebelumnya. | ya | Orang yang tidak menduga apa-apa tidak mengurus izin tinggal untuk seluruh keluarganya.
 = grafik | Grafik kejatuhannya | Tujuh bulan, turun terus. | tidak | Grafik itu menunjukkan apa yang terjadi, bukan siapa yang sudah tahu.
 = jam-tangan | Jam tangannya | Dibeli tunai, tiga tahun lalu. | tidak | Itu kemewahan lama. Ia kaya sebelum jatuh, dan tidak membantahnya.
-= tagihan | Polis Bu Ratih | Iuran terakhirnya dibayar dua hari sebelum gagal bayar. | tidak | Ini menunjukkan korbannya tidak tahu. Yang dicari: siapa yang tahu.
+= polis | Polis Bu Ratih | Iuran terakhirnya dibayar dua hari sebelum gagal bayar. | tidak | Ini menunjukkan korbannya tidak tahu. Yang dicari: siapa yang tahu.
 ~ Lihat apa yang ia lakukan dengan miliknya sendiri, bukan dengan milik orang lain.
 ~ siasat: Ketidaktahuan yang dibagi rata | Dengan berkata tidak seorang pun tahu, ia bersembunyi di antara semua orang yang memang tidak tahu. Pisahkan ia dari kerumunan itu.
-* [10 i+1] Uangnya turun lebih dulu, dan kopernya sudah siap.
+* [10 i+1 +b_koper_restu] Uangnya turun lebih dulu, dan kopernya sudah siap.
 > Restu meminta tanggalnya dibacakan ulang. Maya membacakannya. Di balik kaca, ahli yang paling tua melepas kacamatanya dan berhenti menulis.
 ! Perbuatan menyelamatkan harta sendiri sebelum kerugian terjadi adalah petunjuk kuat tentang pengetahuan pelaku.
 < you: Nelayan yang lain tidak dikabari, Pak Restu.
@@ -465,9 +467,9 @@ narrator [!restu_terjepit]: Dua puluh menit kemudian tiga lembar pendapat diseli
 = bagan-saham | Bagan pemilik rekening | Penjual, pembeli, dan perantaranya berujung pada satu orang. | ya | Pasar membutuhkan dua pihak. Di sini satu orang menjual kepada dirinya sendiri dengan uang dua belas ribu guru.
 = log-layar | Catatan transaksi bursa | Saham yang sama berpindah empat puluh kali sehari. Harganya naik sembilan ratus persen. | ya | Perdagangan semu seperti ini membentuk harga palsu. Cuaca tidak bergerak empat puluh kali sehari di antara empat rekening.
 = memo | Surel komite investasi | "Beli dulu di harga penutupan. Kajiannya menyusul." | ya | Direksi membeli sebelum ada kajian. Itu menunjukkan kesengajaan, bukan salah perhitungan.
-= kalender | Grafik harga sesudah sahamnya jatuh | Dari 2.400 menjadi 50 rupiah dalam tujuh bulan. | tidak | Grafik itu menunjukkan akibatnya. Tanpa sebabnya, ia justru mendukung cerita tentang nasib buruk.
+= grafik | Grafik harga sesudah sahamnya jatuh | Dari 2.400 menjadi 50 rupiah dalam tujuh bulan. | tidak | Grafik itu menunjukkan akibatnya. Tanpa sebabnya, ia justru mendukung cerita tentang nasib buruk.
 = polis | Brosur polisnya | "Dijamin aman. Milik negara." | tidak | Berguna untuk perlindungan konsumen, tetapi tidak menunjukkan siapa yang mengatur harga sahamnya.
-= jam | Jam tangan Restu | Harganya setara sebelas ribu bulan iuran. | tidak | Gaya hidup bisa menjadi petunjuk ke mana uangnya lari. Ia tidak membuktikan perbuatannya.
+= jam-tangan | Jam tangan Restu | Harganya setara sebelas ribu bulan iuran. | tidak | Gaya hidup bisa menjadi petunjuk ke mana uangnya lari. Ia tidak membuktikan perbuatannya.
 ~ Siapa yang berjual beli, bagaimana harganya dibentuk, dan kapan keputusannya diambil?
 * [10 i+2 l+1 +polis_terbukti +b_polis_ratih] Pelakunya, caranya, dan kesengajaannya.
 > Restu menatap bagan itu lama. Empat rekening, satu orang, dan garis-garis yang semuanya pulang ke rumah yang sama. "Prospek," kata Maya pelan, kepada dirinya sendiri.

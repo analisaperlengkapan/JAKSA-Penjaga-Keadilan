@@ -503,6 +503,8 @@ function parseFile(file) {
 }
 
 // Setiap jalur butuh jawaban: satu opsi tanpa syarat, atau sepasang opsi yang syaratnya saling melengkapi (?tanda dan !tanda).
+// Huruf dan angka saja, untuk mencocokkan kutipan dengan dialognya.
+function bare(text) { return text.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); }
 function alwaysAnswerable(options) {
   const only = (o, key) => (o.if && Object.keys(o.if).length === 1 && (o.if[key] || []).length === 1 ? o.if[key][0] : null);
   const having = new Set(options.map((o) => only(o, 'all')).filter(Boolean));
@@ -715,6 +717,10 @@ data.chapters.forEach((ch) => {
     if (choice.debate && !ch.debate) fail(where, 'ronde debat (?d) butuh @debat');
     if (choice.debate && !choice.ploy) fail(where, `ronde "${choice.round}" butuh "~ siasat: nama | penjelasan" atau "~ ujian: nama | penjelasan"`);
     if (choice.crack && choice.options.some((o) => o.tactic)) fail(where, 'opsi "?dc" adalah kalimat lawan, jadi tanpa cara berargumen');
+    if (choice.crack) {
+      const said = bare((ci ? choice.lead || [] : ch.beats).filter((b) => !b.if && b.who !== 'you' && b.who !== 'narrator').map((b) => b.text).join(' '));
+      choice.options.forEach((o) => { if (!said.includes(bare(o.label))) fail(o._where, `kutipan tidak pernah diucapkan di adegan ini: "${o.label}"`); });
+    }
     if (!choice.debate && choice.options.some((o) => o.tactic)) fail(where, 'cara berargumen hanya untuk ronde debat (?d)');
     if (choice.options.some((o, i) => o._added && choice.options.slice(i + 1).some((x) => !x._added))) fail(where, `keputusan ${ci + 1}: opsi "baru" harus di akhir daftar`);
     if (!alwaysAnswerable(choice.options)) fail(where, `keputusan ${ci + 1} butuh satu opsi tanpa syarat, atau sepasang opsi "?tanda" dan "!tanda"`);

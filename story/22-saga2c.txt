@@ -34,6 +34,8 @@ bujang | Bujang Selamat | BS | Penambang emas · mantan penyadap karet | Penamba
 @@CLUE b_daftar_penunggak | Daftar penunggak | Penerima isi saldo dipilih dari peminjam DanaKilat yang sedang menunggak: orang yang paling mudah ditekan dan paling takut melapor.
 @@CLUE b_pkdd_kemuning | Invoice "Uji Coba Kemuning" | Tagihan Pusat Kajian Demokrasi Digital kepada Mitra Survei: "Uji coba model persuasi tingkat kabupaten. Sumber data: mitra KDN." Didanai hibah riset dari luar negeri.
 @@CLUE b_jadwal_fajar | Jadwal fase dua | Ponsel analis PKDD memuat jadwal "fase dua": pembagian tunai dini hari di empat belas desa yang hasil survei Nomor 1-nya paling tipis.
+@@CLUE b_gembok_muda | Gembok yang terlalu muda | Gerbang kebun baru dikunci tiga hari sesudah Mbah Darmi ditangkap. Brondolannya dipungut dari bahu jalan desa.
+@@CLUE b_raksa_murid | Raksa di rambut murid SD | Sembilan belas dari tiga puluh murid di atas ambang batas. Di hilir tambang, raksa dalam air sungai enam kali batas aman.
 
 @@NODE tim_satu | Tim Nomor 1 | 2 | Pengirim "amplop digital" yang menyamar | ?b_sumber_topup
 @@NODE pkdd | Pusat Kajian Demokrasi Digital | 6 | Lembaga kajian penguji model persuasi | ?b_pkdd_kemuning
@@ -111,11 +113,11 @@ fadli: Minggu lalu surat undangan perkawinan nyasar ke Seksi Tindak Pidana Khusu
 ningsih: Tiga yang paling tipis sudah saya bereskan. Yang enam ini saya serahkan kepada Bapak.
 ?b 3 surat: Enam surat sudah diberi usulan tujuan oleh petugas tata usaha. Tiga di antaranya salah alamat. Yang mana?
 # Tiga usulan disposisi yang keliru menurut tugas tiap seksi dan subbagian.
-= nota | Rumah sakit daerah minta pendapat hukum tentang kontrak alat kesehatan | Usulan: Seksi Tindak Pidana Umum | ya | Pendapat hukum untuk instansi pemerintah adalah tugas Seksi Perdata dan Tata Usaha Negara. Di Seksi Tindak Pidana Umum surat ini akan menunggu tersangka yang tidak pernah ada.
+= stetoskop | Rumah sakit daerah minta pendapat hukum tentang kontrak alat kesehatan | Usulan: Seksi Tindak Pidana Umum | ya | Pendapat hukum untuk instansi pemerintah adalah tugas Seksi Perdata dan Tata Usaha Negara. Di Seksi Tindak Pidana Umum surat ini akan menunggu tersangka yang tidak pernah ada.
 = lelang | Tiga truk sitaan, putusannya sudah tetap, belum juga dilelang | Usulan: Subbagian Pembinaan | ya | Merawat, menyelesaikan, dan melelang barang rampasan adalah tugas Seksi Pemulihan Aset dan Pengelolaan Barang Bukti. Pembinaan mengurus pegawai, anggaran, dan perlengkapan kantor.
-= kalender | SMA Negeri 2 minta penyuluhan hukum tentang perundungan | Usulan: Seksi Tindak Pidana Khusus | ya | Penyuluhan dan Jaksa Masuk Sekolah ada di Seksi Intelijen. Seksi Tindak Pidana Khusus menangani korupsi.
-= timbangan | Pemberitahuan penyidikan pencurian sawit dari Polsek | Usulan: Seksi Tindak Pidana Umum | tidak | Sudah benar. Perkara pidana umum dari kepolisian diikuti oleh Seksi Tindak Pidana Umum sejak pemberitahuan penyidikannya.
-= rekening | Laporan warga: pupuk bersubsidi sudah dibayar, tidak pernah datang | Usulan: Seksi Tindak Pidana Khusus | tidak | Sudah benar. Pupuk bersubsidi dibayar dengan uang negara, dan penyimpangannya menjadi urusan Seksi Tindak Pidana Khusus.
+= formulir | SMA Negeri 2 minta penyuluhan hukum tentang perundungan | Usulan: Seksi Tindak Pidana Khusus | ya | Penyuluhan dan Jaksa Masuk Sekolah ada di Seksi Intelijen. Seksi Tindak Pidana Khusus menangani korupsi.
+= brondolan | Pemberitahuan penyidikan pencurian sawit dari Polsek | Usulan: Seksi Tindak Pidana Umum | tidak | Sudah benar. Perkara pidana umum dari kepolisian diikuti oleh Seksi Tindak Pidana Umum sejak pemberitahuan penyidikannya.
+= kuitansi | Laporan warga: pupuk bersubsidi sudah dibayar, tidak pernah datang | Usulan: Seksi Tindak Pidana Khusus | tidak | Sudah benar. Pupuk bersubsidi dibayar dengan uang negara, dan penyimpangannya menjadi urusan Seksi Tindak Pidana Khusus.
 = kartu-pegawai | Usul kenaikan pangkat tiga pegawai | Usulan: Subbagian Pembinaan | tidak | Sudah benar. Kepegawaian ada di Subbagian Pembinaan.
 ~ Baca tujuannya, bukan isinya. Siapa yang membela instansi negara, siapa yang menjaga barang rampasan, dan siapa yang turun ke sekolah?
 * [10 l+2 i+1] Semua surat sampai ke meja yang benar.
@@ -205,9 +207,10 @@ sutan: Kebun kami bukan hutan tak bertuan. Ada pagar, ada gerbang, ada satpam du
 = swafoto | Video yang ditonton dua juta orang | Mbah Darmi digiring, kakinya tanpa alas. | tidak | Video itu memperlihatkan penangkapannya, bukan tempat ia memungut.
 = surat-tugas | Jadwal jaga satpam | Dua puluh empat jam, tiga regu. | tidak | Jadwal itu malah mendukung ucapan Sutan, dan belum membuktikan ada yang berdiri di sana.
 = peta-lahan | Peta ladang sebelum ada kebun | Nama bapak Mbah Darmi tertulis dengan pensil. | tidak | Penting untuk sengketa tanahnya kelak. Hari ini yang dibahas ada pagarnya atau tidak.
+= sepatu-bot | Sepatu bot satpam | Berlumpur sampai ke mata kaki. | tidak | Satpamnya rajin berkeliling. Justru itu yang sedang dikatakan Sutan.
 ~ Satu menjawab "sejak kapan dipagari", satu lagi menjawab "di mana dipungut".
 ~ siasat: Memindahkan waktu | Pagar yang ada hari ini diceritakan seolah sudah ada pada hari kejadian. Tanyakan tanggalnya.
-* [10 i+1] Tanggal gemboknya, dan tempat brondolannya.
+* [10 i+1 +b_gembok_muda] Tanggal gemboknya, dan tempat brondolannya.
 > Camat meminta kuitansi itu, membaca tanggalnya, lalu membaca tanggal di laporan polisi. Ia mengembalikan keduanya kepada Sutan, bukan kepadamu.
 ! Unsur pekarangan tertutup dinilai pada saat kejadian. Keadaan yang dibuat sesudahnya tidak bisa dipakai memberatkan orang.
 < you: Gemboknya bagus, Pak Sutan. Terlambat tiga hari.
@@ -234,7 +237,7 @@ sutan: Pak Kajari, hak guna usaha kami sah. Ditandatangani negara. Semua yang tu
 > Sutan terdiam, karena kamu baru saja setuju dengannya. Ia memeriksa kalimat itu dari beberapa arah, mencari jebakannya, dan jebakannya ternyata cuma angka.
 ! Mengakui hak korban tidak berarti menyetujui pasal yang berlebihan. Nilai barang dan keadaan perbuatan menentukan beratnya perkara.
 < you: Saya tidak mengurangi hak Bapak satu kilo pun. Saya juga tidak menambahnya.
-sutan: (menutup map kedua) Baik. Lalu soal empat puluh dua laporan itu. Kami tidak pernah memilih-milih orang. Semua laporan kami murni soal sawit. Warga yang sudah menjual ladangnya kepada kami pun memungut, dan sampai sekarang belum pernah kami laporkan. Jadi jangan bilang kami membenci orang kampung.
+sutan: (menutup map kedua) Baik. Lalu soal empat puluh dua laporan itu. Kami tidak pernah memilih-milih orang. Semua laporan kami murni soal sawit. Warga yang sudah menjual ladangnya pun memungut, dan belum pernah kami laporkan. Jadi jangan bilang kami membenci orang kampung.
 ?dc [Temukan celahnya] Sutan baru saja menjelaskan polanya sendiri. Kalimat yang mana?
 ~ siasat: Contoh kebaikan yang memberatkan | Ia menyebut siapa yang dimaafkan supaya tampak murah hati. Dengar baik-baik apa yang membedakan mereka dari yang dilaporkan.
 * [2] Jangan bilang kami membenci orang kampung.
@@ -374,9 +377,10 @@ syahrial: Raksa itu sudah dipakai sejak zaman kakek kami. Kakek saya umur sembil
 = raksa | Sebotol raksa dari pondok | Separuh terpakai, tutupnya dari kain. | tidak | Tidak ada yang membantah raksanya dipakai. Yang diragukan adalah akibatnya.
 = wajan | Wajan dapur Bujang | Dasarnya keperakan. | tidak | Wajan itu akan mempermalukan satu orang miskin di depan tetangganya, dan belum membuktikan siapa yang sakit.
 = koran | Guntingan koran dari luar negeri | Kota nelayan yang diracuni raksa puluhan tahun lalu. | tidak | Ceritanya benar, tetapi jauh. Syahrial tinggal berkata bahwa orang sana berbeda.
+= dulang | Dulang kayu milik Bujang | Pinggirnya sudah tipis. | tidak | Ini alat kerjanya, dan semua orang di pendopo punya yang sama. Siapa yang sakit tidak terbaca dari sana.
 ~ Yang dibantah adalah "di sini". Cari bukti yang berasal dari sini.
 ~ siasat: Satu kakek yang sehat | Satu contoh yang selamat dipakai untuk membantah bahaya bagi semua orang. Contoh dijawab dengan ukuran, bukan dengan contoh lain.
-* [10 i+1] Ukuran dari sungai ini dan tubuh anak-anaknya.
+* [10 i+1 +b_raksa_murid] Ukuran dari sungai ini dan tubuh anak-anaknya.
 > Dokter puskesmas membaca hasilnya pelan-pelan, karena beberapa orang tuanya ada di ruangan. Seorang ibu di baris ketiga memegang kepala anaknya dan menciumnya lama sekali.
 ! Merkuri menumpuk perlahan dan merusak saraf, terutama pada anak. Data yang diambil dengan izin orang tua dan dibacakan tanpa nama melindungi anak sekaligus menjawab bantahan.
 < you: Kakek Bapak minum air sungai sebelum ada sebelas mesin di hulunya, Pak Ketua.

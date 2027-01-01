@@ -24,6 +24,7 @@ hapsoro | Hapsoro Adi | HA | Jaksa Agung Muda Tindak Pidana Umum | JAM Pidum | #
 @@CLUE b_infus_diganti | Infus yang diganti | Hasil laboratorium: kadar obat pengencer darah dalam tubuh Presiden berkali lipat dari resep. Cairan infusnya diganti.
 @@CLUE b_perintah_lukas | Perintah "Pak Lukas" | Perawat yang mengganti infus dibayar melalui Meridian Trust atas perintah seseorang yang ia kenal sebagai "Pak Lukas".
 @@CLUE b_kanopi_nota | Nota Kesepahaman Kanopi | Nota rahasia yang ditandatangani Wakil Presiden dengan Kanopi Advisory: dana, data, dan dukungan internasional ditukar konsesi tambang, kabel bawah laut, dan akses data negara.
+@@CLUE b_tanggal_kemarin | Surat bertanggal kemarin | Surat yang katanya baru disusun malam itu sudah bertanggal sehari sebelum kabinet berkumpul.
 
 @@NODE brenner | Lukas Brenner | 6 | Direktur Kanopi Advisory | ?b_perintah_lukas|b_kanopi_nota
 @@NODE kanopi | Proyek Kanopi | 7 | Jaringan di atas mahkota | ?b_kanopi_nota
@@ -228,7 +229,7 @@ hartono: Anda terlalu curiga, Pak Plt. Mari saya jelaskan supaya tenang. Saya ti
 > Kamu bertanya apa yang sebenarnya ia inginkan. Hartono menjawab dengan kenangan tentang ibunya selama tiga menit, dan dua menteri mengusap mata.
 ! Isi hati seseorang tidak bisa dibuktikan di meja rapat. Serang yang bisa diperiksa.
 < hartono: Ibu saya dulu berpesan, jabatan itu titipan.
-* [10 i+1 l+1] Surat ini baru disusun tadi, sesudah kita semua berkumpul di sini.
+* [10 i+1 l+1 +b_tanggal_kemarin] Surat ini baru disusun tadi, sesudah kita semua berkumpul di sini.
 > Kamu memutar kertas itu supaya bisa dibaca dari sisi lain meja dan meletakkan jarimu di sudut kanan atas. Tanggal kemarin. Kertas itu berkeliling, lebih pelan daripada buku kecil tadi, dan tidak ada yang mau memegangnya terlalu lama.
 ! Tanggal dan asal-usul dokumen adalah bagian dari pemeriksaan keabsahannya. Surat yang disiapkan sebelum keadaannya terjadi menunjukkan bahwa kesimpulannya sudah ditentukan lebih dulu.
 < you: Kertas ini satu hari lebih tua daripada rapatnya, Bapak Wakil Presiden.
@@ -395,6 +396,7 @@ ibu @telepon: Dibuka jahitannya. Kainnya tidak salah apa-apa.
 
 @@CLUE b_brenner_paspor | Akreditasi kilat | Lukas Brenner didaftarkan sebagai atase ekonomi Kedutaan Arvena hanya tiga hari setelah Wahyu ditangkap. Akreditasinya diminta langsung oleh kantor menteri luar negeri Arvena.
 @@CLUE b_pilot_tiga | Negara Percontohan Ketiga | Dokumen Kanopi: Indonesia adalah "pilot ketiga" setelah dua negara lain. Tujuan akhir: Otoritas Integritas Global dan sistem penilai bernama LUMEN.
+@@CLUE b_buku_tamu | Buku tamu Istana Wakil Presiden | Direktur Kanopi Advisory datang tujuh kali, dan tujuh kali pula diterima tanpa staf. Kolom keperluannya ditulis "pribadi".
 
 @@NODE arvena | Federasi Arvena | 6 | Negara yang melindungi Brenner | ?b_brenner_paspor
 @@LINK arvena | brenner | Akreditasi diplomatik kilat | ?b_brenner_paspor
@@ -542,8 +544,8 @@ hapsoro: Dulu, Pak, ada pimpinan yang memutus semuanya sendiri. Sampai warna cat
 = kesaksian | Tiga desa, empat puluh satu orang hilang | Hasil penyelidikan Komnas HAM tentang peristiwa dua puluh tiga tahun lalu. | ya | Penyidikan dan penuntutan pelanggaran hak asasi manusia yang berat ada pada Jaksa Agung, menurut UU 26/2000.
 = putusan-lama | Putusan pengadilan tinggi yang keliru membaca undang-undang | Terdakwanya sudah bebas, tetapi kekeliruannya terus dikutip pengadilan lain. | ya | Putusannya sudah tetap dan batas waktu kasasinya lewat. Yang tersisa hanya kasasi demi kepentingan hukum, dan itu hanya dapat diajukan Jaksa Agung. Tujuannya meluruskan hukum, bukan menghukum orangnya lagi.
 = identitas | Polisi minta izin memeriksa seorang jaksa | Kepala seksi di daerah, diduga menganiaya seorang juru parkir. | ya | Undang-undang mensyaratkan izin Jaksa Agung sebelum seorang jaksa diperiksa, dengan beberapa pengecualian. Izin itu tidak bisa ditandatangani orang lain.
-= lelang | Lelang empat belas kapal rampasan | Termasuk dua yang sudah ditumbuhi pohon. | tidak | Badan Pemulihan Aset berwenang melaksanakannya. Yang dibutuhkan dari Jaksa Agung hanya target dan pengawasan.
-= kotak-berkas | Tim koneksitas pencurian bahan bakar | Empat prajurit dan enam orang sipil. | tidak | Jaksa Agung Muda Pidana Militer mengoordinasikannya bersama polisi militer dan oditur.
+= kapal-nelayan | Lelang empat belas kapal rampasan | Termasuk dua yang sudah ditumbuhi pohon. | tidak | Badan Pemulihan Aset berwenang melaksanakannya. Yang dibutuhkan dari Jaksa Agung hanya target dan pengawasan.
+= jeriken | Tim koneksitas pencurian bahan bakar | Empat prajurit dan enam orang sipil. | tidak | Jaksa Agung Muda Pidana Militer mengoordinasikannya bersama polisi militer dan oditur.
 = buku-tulis | Kurikulum baru pendidikan jaksa | Menambah mata ajar bukti elektronik dan mengurangi baris-berbaris. | tidak | Badan Pendidikan dan Pelatihan bisa memutusnya sendiri, dan sudah menunggu tiga tahun supaya ada yang mengatakannya.
 ~ Yang satu menyangkut peristiwa paling berat, yang satu meluruskan hukum, yang satu menyangkut orang kita sendiri.
 * [10 i+2 l+3 +ham_berat_dibuka] Tiga map tinggal di mejamu, sisanya pulang dengan pemiliknya.
@@ -605,13 +607,13 @@ hadi: Baik. Katakanlah ada pelanggaran. Istana Wakil Presiden mempekerjakan dua 
 ?db 2 [Tangannya sendiri] Hadi menyalahkan staf dan konsultan. Dua bukti mana yang berujung pada Wakil Presiden sendiri?
 # Ia melakukannya sendiri, bukan hanya membiarkan orang lain melakukannya.
 = memo | Notulen rapat kabinet malam itu | "Wakil Presiden meminta Pelaksana Tugas Jaksa Agung menandatangani pendapat hukum." | ya | Ia memintanya dengan mulutnya sendiri, di depan dua puluh tiga menteri.
-= buku-tulis | Buku tamu Istana Wakil Presiden | Direktur Kanopi Advisory datang tujuh kali. Tujuh kali pula diterima tanpa staf. | ya | Tidak ada staf yang bisa disalahkan atas pertemuan yang melarang staf masuk.
+= buku-tamu | Buku tamu Istana Wakil Presiden | Direktur Kanopi Advisory datang tujuh kali. Tujuh kali pula diterima tanpa staf. | ya | Tidak ada staf yang bisa disalahkan atas pertemuan yang melarang staf masuk.
 = dokumen-niat | Presentasi dari kantor Kanopi | Gambar pohon dengan tulisan "elite lokal". | tidak | Itu menunjukkan rencana Kanopi. Hadi akan bertanya di halaman berapa nama kliennya tertulis.
 = chip | Peladen berisi data warga | Delapan puluh juta nama. | tidak | Ini besarnya akibat bagi korban. Siapa yang memerintahkannya belum terjawab dari sini.
 = konstitusi | UUD 1945 dari meja kerjanya | Ada pembatas halaman di Pasal 8. | tidak | Membaca konstitusi bukan pelanggaran. Semua pejabat seharusnya begitu.
 ~ Cari ucapan dan pertemuan yang tidak bisa diwakilkan kepada staf.
 ~ siasat: Mengorbankan pion | Semakin banyak nama yang disebut, semakin jauh jaraknya dari orang yang paling atas. Cari sesuatu yang hanya bisa ia lakukan sendiri.
-* [10 i+2] Kata-katanya sendiri, dan tamunya sendiri.
+* [10 i+2 +b_buku_tamu] Kata-katanya sendiri, dan tamunya sendiri.
 > Hadi meminta buku tamu itu, membacanya dari depan, lalu dari belakang. "Kolom keperluannya ditulis 'pribadi'," katanya akhirnya. "Ya," jawabmu. "Itu maksud saya."
 ! Pertanggungjawaban pejabat dibuktikan dari perbuatan dan pengetahuannya sendiri. Ucapan di depan saksi dan pertemuan tanpa staf menutup jalan untuk melempar kesalahan ke bawah.
 < you: Stafnya dua ratus orang, Yang Mulia. Tujuh kali itu semuanya diminta menunggu di luar.

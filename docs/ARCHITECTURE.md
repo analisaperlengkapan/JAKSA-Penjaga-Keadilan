@@ -83,7 +83,8 @@ window.VN_DATA = {
       place, time, // hanya bila keputusan diambil di tempat lain
       prompt, exhibit: { title, head, rows, note, hint }, // exhibit hanya pada teka-teki
       pick: { n, noun, title, items: [{ img, name, desc, ok, why }], hint }, // hanya pada pilih bukti
-      debate: true, // hanya pada ronde debat
+      debate: true, round, crack, // hanya pada ronde debat; crack: mencari celah kalimat lawan
+      ploy: { name, text, test }, // siasat lawan, atau ujian bila test
       options: [{
         label, tactic, points, integrity, leadership, threat, flags, if,
         next | end | fin, routes, outcome, why,
@@ -155,6 +156,7 @@ suasana dan `dataset.speaker` menandai siapa yang sedang bicara.
 - `mark(ketepatan, state)` menghitung nilai 0–100 dan predikatnya;
 - `pickTier(keputusan, kartu)` memilih tingkat hasil dari jumlah kartu bukti yang meleset;
 - `debate(poin, ronde)` menghitung pengukur keyakinan; `debateWin` ke atas berarti menang.
+  Geraknya dibagi jumlah ronde, jadi debat lima dan enam ronde sama beratnya.
 
 Kartu yang dipilih disimpan di `state.picks`, dengan kunci yang sama seperti `state.puzzles`,
 dan ikut terhapus bila keputusannya diulang.

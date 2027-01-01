@@ -391,6 +391,7 @@ narrator @-: Tujuh puluh dua menit. Kamu menuliskannya di telapak tangan, kebias
 @@CLUE b_peta_tunas | Peta akar Tunas | Peta gabungan PPATK, server Kilat Data, dan USB Endah: 214 entitas Tunas mengalirkan dana ke kampanye Gubernur, anak usaha Wiratama, dan rekening berkode JM.
 @@CLUE b_jalan_merdeka | "Jalan Merdeka" | Keterangan Wibisono: rekening JM dikelola orang di lingkaran istana; pemesan Tunas adalah Baskara dan "Jalan Merdeka", dan Merpati tahu keduanya.
 @@CLUE b_rekaman_gubernur | Rekaman pertemuan | Rekaman yang disimpan Wibisono: Gubernur memerintahkan Yayasan Kasih Bunda dipakai sebagai "keran" dana bencana.
+@@CLUE b_gudang_bersama | Kunci gudang bahan peledak | Seratus empat puluh kilogram hilang sedikit demi sedikit dari gudang yang dijaga bersama. Bintara gudangnya mengenali pembelinya: Galang.
 
 @@NODE jm | Rekening "JM" | 5 | Penerima "iuran bulanan" dari Jaringan Tunas | ?b_jalan_merdeka|b_usb_endah
 @@LINK tunas | jm | Iuran bulanan ke rekening JM | ?b_peta_tunas|b_usb_endah
@@ -737,7 +738,7 @@ bima: Saya dua puluh enam tahun menjaga nama baik satuan, Pak. Yang merusaknya t
 > Di sidang, dua pegawai sipil itu bertanya kepada hakim siapa yang memegang kunci gudangnya. Tidak ada yang bisa menjawab, karena orangnya sudah dipindahkan ke pulau lain.
 ! Mengeluarkan satu pelaku dari perkara demi nama baik lembaga berarti menyembunyikan fakta dan merusak pembuktian terhadap yang lain.
 < bima: Siap. (menurunkan lengan kemejanya dan mengancingkannya sampai rapat)
-* [10 i+2 l+2 +gudang_dibenahi] Datangi komandannya bersama Bima. Serahkan salinan buktinya, dan tawarkan satuannya yang pertama mengumumkan bahwa gudangnya sudah dibenahi.
+* [10 i+2 l+2 +gudang_dibenahi +b_gudang_bersama] Datangi komandannya bersama Bima. Serahkan salinan buktinya, dan tawarkan satuannya yang pertama mengumumkan bahwa gudangnya sudah dibenahi.
 > Komandan itu membaca berkasnya sambil berdiri. Dua hari kemudian ia mengumumkan sendiri pencurian di gudangnya, nama pelakunya, dan kunci barunya. Koran menulis satu kalimat tentang pencurian itu dan tiga paragraf tentang keberaniannya.
 ! Menghormati lembaga lain tidak berarti mengikuti permintaannya. Keterbukaan lebih menjaga kehormatan satuan daripada penyelesaian diam-diam.
 < you: Kalau kita yang mengumumkan, itu aib. Kalau beliau yang mengumumkan, itu kepemimpinan. Berkasnya sama.

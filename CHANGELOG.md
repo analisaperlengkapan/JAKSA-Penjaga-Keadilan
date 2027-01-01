@@ -4,9 +4,10 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/).
 
 ## [13.0.0] - 2027-01-01
 
-Empat belas bab baru dengan perkara dari bidang yang belum pernah tampil, dua cara bermain
-baru (memilih alat bukti dan berdebat), dan minimal tiga pilihan di setiap keputusan. Tugas
-setiap jabatan dicocokkan dengan aturan organisasi Kejaksaan. Catatan ini bebas bocoran.
+Lima belas bab baru, dua cara bermain baru (memilih alat bukti dan berdebat dalam lima sampai
+enam ronde), dan minimal tiga pilihan di setiap keputusan. Tugas setiap jabatan dicocokkan
+dengan aturan organisasi Kejaksaan, dan jarak antarkenaikan pangkat dibuat wajar. Catatan ini
+bebas bocoran.
 
 ### Perkara yang lebih beragam
 
@@ -16,18 +17,31 @@ setiap jabatan dicocokkan dengan aturan organisasi Kejaksaan. Catatan ini bebas 
 - Lebih banyak bidang yang mendapat adegannya sendiri: Perdata dan Tata Usaha Negara,
   Pembinaan, Intelijen, Pidana Militer, Pemulihan Aset, sampai Badan Pendidikan dan Pelatihan,
   bersama penyidik dari luar Kejaksaan seperti Bea dan Cukai dan polisi kehutanan.
-- Empat belas tokoh, tiga latar, dan enam foto barang bukti baru.
+- Delapan belas tokoh dan tiga latar baru. Semua tokoh yang berbicara punya potret.
 
 ### Memilih alat bukti
 
-- Sembilan keputusan menampilkan kartu berfoto. Kamu memilih mana yang benar-benar menjawab
+- Dua puluh enam keputusan menampilkan kartu berfoto. Kamu memilih mana yang benar-benar menjawab
   apa yang harus dibuktikan, lalu setiap kartu dijelaskan, termasuk yang tidak kamu pilih.
 
 ### Debat
 
-- Delapan bab berisi adu argumen tiga ronde. Setiap jawaban punya cara berargumen: tunjukkan
-  bukti, pakai aturan, uji logikanya, balik bertanya, dan seterusnya. Pengukur keyakinan
-  bergerak setelah setiap ronde, dan hasil debatnya disebut lagi kemudian.
+- Delapan belas bab berisi adu argumen lima sampai enam ronde, sejak pendidikan jaksa. Setiap
+  jawaban punya cara berargumen: tunjukkan bukti, pakai aturan, uji logikanya, balik bertanya,
+  dan seterusnya. Pengukur keyakinan bergerak setelah setiap ronde, dan hasil debatnya disebut
+  lagi kemudian.
+- Dua jenis ronde khusus: mengajukan dua bukti yang membantah lawan, dan menemukan kalimat
+  lawan yang membantah kalimatnya sendiri.
+- Sesudah setiap ronde, siasat di balik ucapan lawan dibuka namanya. Di Rapor ada catatan
+  debat yang kamu menangkan.
+- Kedua pihak tampil berhadapan selama debat, di ponsel maupun di layar lebar.
+
+### Barang bukti
+
+- Dua puluh barang bukti baru, sebagian hanya terbuka lewat ronde debat yang tepat, sehingga
+  seluruhnya menjadi 171.
+- Empat puluh tujuh foto baru. Beberapa bukti lama yang tadinya berbagi foto kini punya foto
+  sendiri.
 
 ### Minimal tiga pilihan
 
@@ -39,6 +53,9 @@ setiap jabatan dicocokkan dengan aturan organisasi Kejaksaan. Catatan ini bebas 
 
 - Seluruh naskah dibaca ulang dari awal sampai akhir. Urutan waktu, kenaikan jabatan, siapa
   yang hadir, dan siapa yang tahu apa dibetulkan di tempat yang janggal.
+- Kenaikan pangkat dan jabatan tokoh utama memakai jarak yang wajar menurut ketentuan: reguler,
+  pilihan, dan pelaksana tugas yang masanya terbatas. Tahun, usia, dan masa kerja di dialog ikut
+  dihitung ulang.
 - Kenaikan jabatan tokoh lain diceritakan bertahap: kapan dilantik, sejak kapan menjabat, dan
   tanda pangkat yang ikut berubah.
 

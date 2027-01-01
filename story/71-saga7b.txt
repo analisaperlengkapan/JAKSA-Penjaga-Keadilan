@@ -20,6 +20,8 @@ utami | Utami Rahayu | UR | Menteri Sekretaris Negara | Mensesneg | #b7a6b8 | hi
 @@CLUE b_racun_kanopi | Racun yang dijual Kanopi | Corvin Futures membiayai PKDD, PKDD menguji model di Bukit Kemuning, lalu menjualnya murah kepada calon presiden. Data yang sama melatih LUMEN, yang kemudian menilai Presiden "merah" karena memakainya.
 @@CLUE b_halaman_pertama | Halaman pertama agenda | Halaman yang disobek Endah sebelum mewariskan agendanya: "Karsono. Perkara pertamaku yang salah. Buku timbang sudah kubaca. Berasnya tidak pernah ada."
 @@CLUE b_benih_kemuning | Laporan Uji Coba Kemuning | Laporan internal PKDD: "Target tahap berikut: tim calon presiden yang paling bergantung pada data. Ketergantungan adalah pengaruh."
+@@CLUE b_dibayar_penuh | Siaran pers dari Jenewa | Kalimat pertamanya berkata LUMEN tidak pernah membeli data pribadi. Kalimat ketiganya berkata data Indonesia sudah dibayar penuh.
+@@CLUE b_dua_belanja | Satu rekening, dua belanja | Uang yang membiayai LUMEN dan uang yang membeli surveinya keluar dari rekening yang sama di Corvin Futures.
 
 @@NODE cakra | PT Cakra Survei Nusantara | 5 | Penjual data kampanye (d/h PKDD) | ?b_kontrak_cakra
 @@NODE bondan | Bondan Satria | 5 | Bendahara kampanye, adik ipar Presiden | ?b_kontrak_cakra
@@ -387,7 +389,7 @@ nadia: (mengangkat ponselnya) Ini baru masuk, dari kantor Doktor Varga di Jenewa
 > Kamu menyebut siapa yang membiayainya. Sebagian wartawan mencatat, sebagian meminta bukti, dan pembicaraan menyebar ke tiga benua.
 ! Keberpihakan sulit dibuktikan dalam satu kalimat di konferensi pers. Ada pertentangan yang sudah tertulis di kertas yang sama.
 < nadia: Itu akan saya tanyakan kepada mereka. Mereka akan menjawab "tidak", Pak.
-* [10 l+2] Kami memperolehnya dengan lisensi yang dibayar penuh kepada mitra setempat.
+* [10 l+2 +b_dibayar_penuh] Kami memperolehnya dengan lisensi yang dibayar penuh kepada mitra setempat.
 > Lobi itu hening selama orang-orang membaca ulang ponsel masing-masing. Lalu, hampir bersamaan, tiga puluh orang mulai mengetik. "Tidak pernah membeli," gumam wartawan Jenewa. "Dibayar penuh."
 ! Membayar lisensi atas data curian tetap berarti membelinya. Pernyataan resmi yang bertentangan dengan dirinya sendiri tidak membutuhkan bantahan, cukup dibacakan berdampingan.
 < you: Saya tidak punya tanggapan, Mbak Nadia. Kalimat ketiga sudah menanggapi kalimat pertama.
@@ -456,7 +458,7 @@ narrator @-: Seperempat abad berkas disusutkan menjadi enam map di meja gelar pe
 = podium | Jajak pendapat dunia | Tujuh puluh dua persen responden tidak setuju Pasal 9. | tidak | Jajak pendapat menunjukkan apa yang disukai orang, bukan apa yang benar. Kalau minggu depan angkanya berubah, lampiranmu ikut berubah.
 = dosir | Riwayat hidup Ilse Varga | Termasuk tiga perceraian dan satu tesis yang ditarik kembali. | tidak | Itu menyerang orangnya. Delegasi yang tadinya ragu akan mulai bertanya apa yang tidak bisa kamu jawab.
 ~ Asal datanya, asal uangnya, dan asal niatnya.
-* [10 i+2 l+2 +lampiran_kokoh] Data, uang, dan niat. Ketiganya bisa diuji siapa saja.
+* [10 i+2 l+2 +lampiran_kokoh +b_dua_belanja] Data, uang, dan niat. Ketiganya bisa diuji siapa saja.
 > Dalam dua hari, ahli dari sebelas negara meminta izin mengulang ujinya. Semuanya mendapat angka yang sama. Seorang di antaranya menulis surel pendek kepada Citra: terima kasih sudah tidak meminta kami percaya.
 ! Di hadapan forum mana pun, bukti yang paling kuat adalah yang bisa diuji ulang pihak yang tidak menyukaimu. Sumber, rantai penguasaan, dan metode harus dapat diperiksa.
 < citra: Saya sudah menunggu surel seperti itu sejak saya keluar dari Menara Kilat, Pak. (menyalinnya ke buku kecil)

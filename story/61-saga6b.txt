@@ -25,6 +25,7 @@ makam | Penjaga Makam | PM | Penjaga TPU Bandar Karya | Penjaga Makam | #7f8b96 
 @@CLUE b_agen_t114 | Agen pendaftar T-114 | Entri palsu Corvin Papers atas namamu dan lima reformis lain dibuat petugas pendaftar T-114 di Corvin Digital Custody. T-114 juga mendaftarkan Kemuning Agro Holdings Ltd., pemegang saham PT Kemuning Agro Lestari.
 @@CLUE b_perintah_weaver | Mandat Weaver | Keterangan resmi petugas T-114: perintah menanam namamu di registri datang melalui mandat Weaver Trust bertanda tangan "E.L.", dengan catatan: "Biar ia tahu rasanya dituduh oleh data."
 @@CLUE b_lumen_kode | Kode LUMEN | Berkas kerja tim teknis LUMEN yang diserahkan secara sukarela: model dilatih dengan data Proyek Cermin dan berkas-berkas perkaramu.
+@@CLUE b_padanan_pasal | Tabel padanan pasal | Suap dan pencucian uang menurut hukum dua negara, berdampingan. Lampiran ini membuat hakim Saint Corvin mengabulkan permintaan Indonesia.
 
 @@NODE corvin | Corvin Futures Foundation | 7 | Yayasan dengan tujuh dana perwalian | ?b_dua_tujuan|b_tujuh_perwalian
 @@NODE weaver | Weaver Trust · "Penenun" | 7 | Kursi Asia Tenggara | ?b_weaver_trust
@@ -191,12 +192,12 @@ narrator @maya: Semua orang di ruangan itu memandang diska tersebut dengan cara 
 # Yayasan Corvin Futures menyimpan hasil perbuatan yang juga merupakan kejahatan menurut hukum Saint Corvin, dan buktinya diperoleh secara sah.
 = putusan-lama | Putusan perkara Meridian Trust | Sudah berkekuatan hukum tetap, diterjemahkan penerjemah tersumpah. | ya | Hakim asing tidak mengadili ulang perkaranya. Ia perlu tahu bahwa pengadilan sudah mengujinya.
 = rekening | Mutasi empat bank | Disita dengan izin pengadilan, lengkap dengan berita acara dan nilai hash. | ya | Uangnya bisa diikuti dari perbuatan sampai ke yayasan itu, dan setiap halamannya punya asal-usul.
-= akta | Tabel padanan pasal | Suap dan pencucian uang menurut hukum Indonesia dan hukum Saint Corvin, berdampingan. | ya | Permintaan bantuan bisa ditolak bila perbuatannya bukan kejahatan di negara yang diminta. Tabel ini menutup pintu itu.
+= konstitusi | Tabel padanan pasal | Suap dan pencucian uang menurut hukum Indonesia dan hukum Saint Corvin, berdampingan. | ya | Permintaan bantuan bisa ditolak bila perbuatannya bukan kejahatan di negara yang diminta. Tabel ini menutup pintu itu.
 = diska | Registri dari pengirim tanpa nama | Lengkap, rapi, dan muncul begitu saja di kotak surat. | tidak | Cara memperolehnya tidak diketahui dan mungkin kejahatan di negeri hakim itu sendiri. Satu bukti curian bisa merobohkan seluruh permintaan.
 = podium | Pidato Presiden tentang pengembalian aset | Disambut tepuk tangan tujuh menit. | tidak | Pidato politik memberi pihak lawan alasan untuk menyebut permintaan ini bermotif politik, dan itu salah satu dasar penolakan.
-= peta-dunia | Liputan pers internasional tentang Saint Corvin | Judulnya "Pulau yang Tidak Pernah Bertanya". | tidak | Liputan itu menyinggung negeri hakimnya dan tidak membuktikan rekening siapa pun.
+= koran | Liputan pers internasional tentang Saint Corvin | Judulnya "Pulau yang Tidak Pernah Bertanya". | tidak | Liputan itu menyinggung negeri hakimnya dan tidak membuktikan rekening siapa pun.
 ~ Hakim itu akan bertanya tiga hal. Sudah diuji pengadilan belum? Uangnya benar ke sini? Apakah itu kejahatan juga di tempat saya?
-* [10 i+2 l+1 +hakim_corvin_setuju] Tiga lampiran, dan tidak ada yang perlu ia tanyakan lagi.
+* [10 i+2 l+1 +hakim_corvin_setuju +b_padanan_pasal] Tiga lampiran, dan tidak ada yang perlu ia tanyakan lagi.
 > Jawabannya datang sebelas hari kemudian, ditulis tangan. Hakim itu mengabulkan permintaan tersebut dan menambahkan satu kalimat: ia sudah lama ingin membaca berkas yang tidak meminta dipercaya.
 ! Permintaan bantuan timbal balik (UU 1/2006 dan Konvensi PBB Antikorupsi) diajukan melalui otoritas pusat dan harus memuat dasar perkara, uraian perbuatan dan pasalnya, serta hubungan asetnya. Kejahatan ganda dan asal-usul bukti menjadi pertanyaan pertama pengadilan asing.
 < maya: Diskanya, Pak?
@@ -385,6 +386,7 @@ narrator @-: Malam itu kamu mengeluarkan agenda Endah dan meletakkan bagan itu d
 @@CLUE b_lumen_data | LUMEN dan data curian | LUMEN dilatih dengan data Proyek Cermin dan Arsip Merah, serta merekomendasikan "intervensi" terhadap pejabat yang dinilai berisiko, termasuk Presiden.
 @@CLUE b_rekaman_dewan | Rekaman Dewan | Rekaman rapat Dewan Kanopi dari folder DEWAN: tujuh suara membahas Indonesia sebagai "pilot ketiga".
 @@CLUE b_suara_penenun | Suara Penenun | Analisis suara: suara Penenun dalam rekaman Dewan cocok 97% dengan rekaman pidato Endah Larasati.
+@@CLUE b_contoh_batal | Contoh belajar yang sudah dibatalkan | LUMEN belajar dari putusan yang sudah dibatalkan Mahkamah Agung, dan dari pengakuan orang yang diperiksa tanpa advokat.
 
 @@NODE lumen | LUMEN | 7 | Mesin penilai integritas Kanopi | ?b_lumen_data|b_lumen_kode
 @@NODE endah_hidup | Endah Larasati? | 7 | Suara yang seharusnya sudah diam | ?b_suara_penenun
@@ -466,7 +468,7 @@ varga: Anda khawatir soal pelajarannya. Saya bisa menenangkan Anda. LUMEN hanya 
 = peta-dunia | Jumlah bahasa | Seratus dua belas bahasa, dengan satu logat. | tidak | Itu kesan tentang pembuatnya, bukan bukti tentang datanya.
 ~ Cari putusan yang salah, tetapi tetap dipakai mengajar.
 ~ siasat: Meminjam wibawa pengadilanmu | Kalau kamu meragukan datanya, kamu tampak meragukan pengadilanmu sendiri. Jawabannya: pengadilan berharga justru karena bisa mengoreksi.
-* [10 i+2] Yang sudah dibatalkan, dan yang mengaku karena sendirian.
+* [10 i+2 +b_contoh_batal] Yang sudah dibatalkan, dan yang mengaku karena sendirian.
 > Kamu meminta operator mengetikkan satu nomor perkara lama. Layar menampilkannya: BERSALAH, bobot penuh. Lalu kamu membacakan tanggal pembatalannya. Operator itu menoleh kepada Varga, dan layarnya dipadamkan demi "pemeliharaan".
 ! Sistem yang dilatih dari putusan lama mewarisi kekeliruannya. Koreksi melalui upaya hukum harus ikut masuk, kalau tidak, orang yang sudah dibebaskan dihukum lagi oleh arsip.
 < you: Pengadilan kami pernah keliru, Doktor. Bedanya, pengadilan kami pernah mengaku.

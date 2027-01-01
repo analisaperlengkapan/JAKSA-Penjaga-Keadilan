@@ -337,6 +337,7 @@ narrator: Endah menyalakan lampu. Butuh beberapa detik sebelum ia mau berbalik m
 @@CLUE b_tenda_dijual | Tenda yang dijual lagi | Tenda bantuan ditemukan di gudang distributor, labelnya diganti dan dijual ke proyek perkemahan swasta.
 @@CLUE b_yayasan_tunas | Yayasan dan Tunas | Pengadaan Yayasan Kasih Bunda dikerjakan oleh CV Tunas Logistik, salah satu dari 214 entitas Jaringan Tunas.
 @@CLUE b_rekam_medis | Rekam medis kembar | Dua ratus dua belas pasien dengan tekanan darah yang sama. Daftar namanya kolom demi kolom sama dengan daftar debitur Bank Karya.
+@@CLUE b_hari_keenam | Faktur hari keenam | Dua ratus tenda bantuan dijual ke sebuah resor pada hari keenam bencana. Anak yang pertama meninggal pada hari ketujuh.
 
 @@NODE melinda | Yayasan Kasih Bunda | 3 | Penyalur dana bencana, diketuai istri Gubernur | ?b_yayasan_tunas|b_tenda_dijual
 @@NODE gubernur | Gubernur Surya Atmaja | 3 | Kepala daerah Nusa Karya | ?b_yayasan_tunas
@@ -533,7 +534,7 @@ narrator @-: Ia mengatakannya tanpa berkedip, seperti menjelaskan hasil laborato
 = memo | Notulen rapat direksi | "Target klaim bulan ini 2,1 miliar. Pakai data yang lama." Diparaf direktur utama. | ya | Dua bukti lain menunjukkan klaimnya palsu. Yang ini menunjukkan siapa yang tahu dan menyuruh.
 = yayasan | Foto lobi rumah sakit | Marmer, lampu kristal, dan akuarium sepanjang enam meter. | tidak | Kemewahan bisa menjadi petunjuk ke mana uangnya pergi, tetapi tidak membuktikan klaimnya fiktif.
 = ponsel | Ulasan bintang satu di internet | "Antre empat jam, dokternya tidak ada." | tidak | Menarik, tetapi penulisnya tidak dikenal dan tanggalnya berbeda. Keluhan pelayanan bukan bukti klaim palsu.
-= swafoto | Piagam "Rumah Sakit Ramah Pasien" | Diberikan tahun lalu oleh sebuah majalah. | tidak | Piagam itu justru akan dipakai pembela. Ia tidak menjawab apa pun tentang klaim.
+= surat-tugas | Piagam "Rumah Sakit Ramah Pasien" | Diberikan tahun lalu oleh sebuah majalah. | tidak | Piagam itu justru akan dipakai pembela. Ia tidak menjawab apa pun tentang klaim.
 ~ Satu yang menunjukkan berkasnya disalin, satu yang membuatnya mustahil, satu yang menunjukkan siapa yang tahu.
 * [10 i+2 l+1 +klaim_terbukti +b_rekam_medis] Palsu, mustahil, dan disengaja.
 > Dokter Anggun membaca notulen itu dua kali. Pada bacaan kedua ia meletakkan tasnya di lantai, seperti orang yang baru sadar pertemuan ini akan lama.
@@ -596,13 +597,13 @@ theo: Tendanya ada, Yang Mulia. Masih terbungkus, di gudang. Kalau niatnya jahat
 ?db 2 [Gunung yang tidak mau minggir] Theo berkata tendanya hanya tertahan longsor. Dua bukti mana yang membantahnya?
 # Tenda itu tidak sedang menunggu jalan dibuka. Tenda itu sudah dialihkan.
 = tenda | Stiker "Tenda Perkemahan Premium" | Sudah menempel di separuh tumpukan. Label bantuannya dilepas. | ya | Barang yang sedang menunggu dikirim tidak perlu berganti nama.
-= faktur | Faktur ke sebuah resor di pegunungan | Dua ratus tenda. Tertanggal hari keenam bencana. | ya | Longsornya belum dibersihkan ketika tendanya sudah dijual. Jalan ke resor itu rupanya terbuka.
+= tenda-resor | Faktur ke sebuah resor di pegunungan | Dua ratus tenda. Tertanggal hari keenam bencana. | ya | Longsornya belum dibersihkan ketika tendanya sudah dijual. Jalan ke resor itu rupanya terbuka.
 = gps | Data GPS truk ekspedisi | Tidak keluar dari kota sampai hari ketiga belas. | tidak | Ini justru cocok dengan cerita Theo: truknya menunggu jalan. Ia akan berterima kasih kepadamu.
 = foto-lapangan | Foto longsoran di kilometer empat puluh | Tebing menutup jalan selama sembilan hari. | tidak | Longsornya nyata, dan tidak ada yang membantahnya.
 = stetoskop | Catatan petugas kesehatan | Tujuh anak, radang paru. | tidak | Ini tentang akibatnya. Yang sedang dibahas adalah ke mana tendanya akan pergi.
 ~ Barang yang tertahan menunggu. Cari tanda bahwa yang ini tidak sedang menunggu.
 ~ siasat: Alasan yang separuhnya benar | Longsornya ada, tanggalnya cocok, dan gudangnya memang penuh. Yang harus dibantah hanya satu kata: "tertahan".
-* [10 i+1] Namanya sudah diganti, dan sebagian sudah dijual.
+* [10 i+1 +b_hari_keenam] Namanya sudah diganti, dan sebagian sudah dijual.
 > Hakim ketua meminta tanggal faktur itu dibacakan. Hari keenam. Lalu ia meminta satu hal lagi dibacakan, tanpa menjelaskan alasannya: tanggal kematian anak yang pertama. Hari ketujuh.
 ! Niat pelaku dibaca dari perlakuannya terhadap barang. Mengganti label dan menjualnya menunjukkan barang itu tidak lagi dimaksudkan untuk korban bencana.
 < you: Gunungnya memang tidak bisa minggir, Yang Mulia. Tendanya bisa.

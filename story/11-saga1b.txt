@@ -26,6 +26,7 @@ kurir | Petugas Ekspedisi | PE | Petugas loket agen ekspedisi Waringin | Agen Ek
 @@CLUE b_akta_tunas | Akta CV Tunas Mandiri | CV Tunas Mandiri didirikan di kantor Notaris Bayu Wibisono; direkturnya Seno, adik ipar Sekdes Tono.
 @@CLUE b_buku_kas_tono | Buku kas kedua | Buku kas tulisan tangan Tono: pembagian uang proyek, termasuk catatan "Pak W — jasa legal 10%".
 @@CLUE b_merpati_jejak | Ongkos kirim dari yayasan | Kurir surat merpati dibayar oleh rekening "Yayasan Adiwangsa Cendekia" di ibu kota.
+@@CLUE b_jalan_kertas | Jalan yang selesai di kertas | Berita acaranya "seratus persen" dan faktur betonnya untuk dua ribu meter. Di lapangan, jalannya berhenti pada meter ke-600.
 
 @@NODE tono | Tono Sutisna | 1 | Sekdes, pemalsu laporan dana desa | ?b_ttd_tempel|b_buku_kas_tono
 @@NODE seno | Seno Hartanto | 1 | Kontraktor fiktif CV Tunas Mandiri | ?b_akta_tunas|b_invoice_tunas
@@ -346,9 +347,10 @@ hadi: Baik. Sekarang jalannya. Penuntut Umum selalu menyebut enam ratus meter, s
 = meteran | Hasil pengukuran lapangan | Enam ratus meter, diukur tiga kali. | tidak | Hadi tidak membantah panjangnya. Ia baru saja menyebutnya sendiri.
 = aspal | Contoh beton dari lokasi | Tebalnya kurang empat sentimeter. | tidak | Ini soal mutu. Berguna, tetapi tidak menjawab apakah pekerjaannya masih berjalan.
 = foto-lapangan | Foto ujung jalan | Seekor kerbau berdiri di tempat meter ke-601. | tidak | Foto itu membuktikan jalannya berhenti. Hadi berkata berhentinya sementara.
+= helm-proyek | Helm proyek di bawah pohon asam | Kuning, tergores, tanpa pemilik. | tidak | Pernah ada yang bekerja di sana, dan Hadi memang tidak membantahnya. Kapan mereka berhenti, helmnya tidak tahu.
 ~ Yang dibantah adalah kata "akan". Cari surat yang berkata "sudah".
 ~ siasat: Mengubah yang hilang menjadi yang belum | "Belum selesai" jauh lebih ringan daripada "tidak pernah dikerjakan". Bandingkan dengan apa yang ditulis kliennya ketika menagih.
-* [10 i+1] Menurut kertasnya sendiri, jalan itu sudah selesai.
+* [10 i+1 +b_jalan_kertas] Menurut kertasnya sendiri, jalan itu sudah selesai.
 > Hakim ketua membacakan "seratus persen" itu dua kali, yang kedua sambil memandang Seno. Hadi membuka buku catatannya, dan tidak menulis apa-apa.
 ! Pernyataan yang ditandatangani terdakwa sendiri ketika menagih pembayaran lebih berbobot daripada penjelasan yang baru muncul di sidang.
 < you: Yang Mulia, jalan itu sudah selesai dua kali. Sekali di kertas, sekali di rekening. Di sawahnya belum.

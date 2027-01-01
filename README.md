@@ -14,14 +14,14 @@ terungkap ketika kamu sampai di sana.
 
 ## Ringkasan (versi 13.0.0)
 
-- **7 saga**, **32 akta**, **237 bab** (185 bab utama dan 52 cabang)
+- **7 saga**, **32 akta**, **238 bab** (186 bab utama dan 52 cabang)
 - **17 jenjang jabatan**, dimulai dari calon jaksa, dengan mutasi antarsatuan
   kerja
-- **356 keputusan** dengan **1.112 pilihan**, minimal tiga di setiap keputusan kecuali
+- **427 keputusan** dengan **1.327 pilihan**, minimal tiga di setiap keputusan kecuali
   persimpangan karier dan penutup saga, masing-masing dengan akibat dan penjelasan hukum
-- **9 pilihan alat bukti**: dari beberapa benda di meja, mana yang benar-benar
+- **26 pilihan alat bukti**: dari beberapa benda di meja, mana yang benar-benar
   menjawab apa yang harus dibuktikan
-- **8 debat**: adu argumen tiga ronde melawan orang yang dalilnya masuk akal
+- **18 debat**: adu argumen lima sampai enam ronde melawan orang yang dalilnya masuk akal
 - **Perkara dari banyak bidang**: pidana umum, korupsi, pencucian uang, narkotika,
   siber, tambang, kelautan, kehutanan, satwa, lingkungan, tanah, cukai, perbankan,
   asuransi, kesehatan, pemilu, perdagangan orang, koneksitas, perdata, dan lintas negara
@@ -29,8 +29,8 @@ terungkap ketika kamu sampai di sana.
   sendiri, dengan petunjuk opsional
 - **75 akhir**: 46 akhir cepat, 20 akhir saga, dan 9 akhir final, masing-masing
   sebuah adegan dengan tempat, waktu, dan percakapannya sendiri
-- **151 bukti**, **142 tokoh**, **102 istilah** glosarium, **42 rujukan** hukum
-- Sekitar **159 ribu kata** naskah, ditulis dalam format teks di `story/`
+- **171 bukti**, **146 tokoh**, **102 istilah** glosarium, **42 rujukan** hukum
+- Sekitar **178 ribu kata** naskah, ditulis dalam format teks di `story/`
 - **Adegan yang menanggapi pilihanmu**: tokoh utama ikut bicara, lawan bicaranya
   menjawab, dan banyak bab ditutup kejadian yang menarik ke bab berikutnya
 - **Pilihan lama yang kembali**: hampir setiap keputusan disinggung lagi di bab
@@ -40,7 +40,7 @@ terungkap ketika kamu sampai di sana.
 - **Kembali ke keputusan lama**: pilihan yang keliru bisa diulang dari titik mana
   pun tanpa memulai dari awal
 - **Ilustrasi realistis** satu layar penuh: potret semua tokoh, 108 latar lokasi,
-  dan 89 foto barang bukti
+  dan 136 foto barang bukti
 - **Seragam, tanda pangkat, dan atribut Kejaksaan** mengikuti Peraturan
   Kejaksaan 4/2021, dan berganti sesuai jabatan serta adegan
 - **Alur calon jaksa, nama pangkat, dan sanksi** mengikuti PP 46/2026 tentang
@@ -85,8 +85,8 @@ dan mengubah akhir final.
   juga punya tombol untuk itu.
 - **Kartu bukti**: pilih benda yang relevan, lalu baca mengapa setiap kartu mengena atau
   tidak.
-- **Debat**: pengukur keyakinan bergerak menurut jawabanmu, dan tiap jawaban punya cara
-  berargumen sendiri.
+- **Debat**: pengukur keyakinan bergerak menurut jawabanmu. Pilih cara berargumen, ajukan
+  bukti, atau temukan celah di kalimat lawan; siasatnya dibuka sesudah kamu menjawab.
 - **Kartu bab** dengan lokasi, waktu, fokus hukum, teka-teki, serta tugas jabatan
   yang sedang kamu pegang.
 - **Rapor** berisi nilai sementara dan arti setiap indikator, bisa dibuka dengan
