@@ -19,7 +19,6 @@
     [/Mata Garuda · Ruang Layar/, 'ruang-layar'],
     [/Ruang Sidang Praperadilan/, 'sidang'],
     [/Gerbang Depan|Jeruji Gerbang/, 'gerbang-malam'],
-    [/Jamuan/, 'jamuan'],
     [/Polda.*Lapangan Upacara/, 'halaman', 'halaman-malam'],
     // Hari kerja di berbagai kantor.
     [/Gudang Pupuk/, 'gudang-karung'],
