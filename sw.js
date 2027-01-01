@@ -5,7 +5,7 @@
    Daftar di antara tanda BERKAS ditulis oleh scripts/build-pwa.mjs; jangan disunting langsung. */
 'use strict';
 /* BERKAS:mulai */
-const VERSI = '687ffb94';
+const VERSI = '9c36dcbc';
 const INTI = [
  "classic.html",
  "download.html",
@@ -62,7 +62,7 @@ const GAMBAR = {
  "img/bukti/indeks.webp": "b3099e4d",
  "img/bukti/infus.webp": "9446bbb4",
  "img/bukti/jam.webp": "efc12a19",
- "img/bukti/judi.webp": "c1674892",
+ "img/bukti/judi.webp": "18fd1a35",
  "img/bukti/kabel.webp": "c75a8442",
  "img/bukti/kalender.webp": "f3261934",
  "img/bukti/kapal-kargo.webp": "10020783",
@@ -100,7 +100,7 @@ const GAMBAR = {
  "img/bukti/ponsel.webp": "46d2be51",
  "img/bukti/putusan-lama.webp": "6fb688e7",
  "img/bukti/ransel.webp": "2d454e4c",
- "img/bukti/rekam-medis.webp": "587e4f9c",
+ "img/bukti/rekam-medis.webp": "b1c7a62a",
  "img/bukti/rekening.webp": "4039171a",
  "img/bukti/resi.webp": "5dac5558",
  "img/bukti/rokok.webp": "3fbaf6f3",
@@ -474,7 +474,7 @@ const GAMBAR = {
  "img/tokoh/kecil/widyaiswara.webp": "669ba798",
  "img/tokoh/kecil/wulan.webp": "43770d38",
  "img/tokoh/kecil/yoga.webp": "4e120280",
- "img/tokoh/kecil/yosef.webp": "3444f838",
+ "img/tokoh/kecil/yosef.webp": "88e85ab8",
  "img/tokoh/kecil/you-2-dirdik2.webp": "4209af0e",
  "img/tokoh/kecil/you-2-plt.webp": "ed551bca",
  "img/tokoh/kecil/you-3-ja.webp": "2d1cd5d9",
@@ -578,7 +578,7 @@ const GAMBAR = {
  "img/tokoh/wulan.webp": "2e11d08a",
  "img/tokoh/yoga-sipil.webp": "cb9d183f",
  "img/tokoh/yoga.webp": "c8eb1bea",
- "img/tokoh/yosef.webp": "c1ad2675",
+ "img/tokoh/yosef.webp": "00133ab9",
  "img/tokoh/you-2-aspidsus.webp": "ec73c162",
  "img/tokoh/you-2-dirdik.webp": "198857fc",
  "img/tokoh/you-2-dirdik2.webp": "51353f20",
