@@ -41,6 +41,10 @@ narrator [?endah_pergi]: Di meja komisi persiapan ada satu papan nama yang mengh
 ! Kisah pribadi dapat menyentuh, tetapi keputusan hukum dan kebijakan membutuhkan bukti.
 < you: Dua puluh tahun lalu, di sebuah pasar, ada seorang ibu dengan dua karung cabai...
 < boni: (berbisik, dari belakang) Pak, sebelas halamannya masih di tangan saya.
+* [5 baru l+1 +pleno_bukti] Bagikan seluruh berkasnya kepada setiap delegasi, dua ribu halaman dalam enam bahasa, dan biarkan mereka membaca sendiri.
+> Seratus delapan puluh kardus tiba di ruang sidang. Sebagian besar delegasi membuka halaman pertama, dan hampir semuanya berhenti di daftar isi. Varga mempersilakan semua orang "membacanya dengan tenang sepulang dari sini".
+! Keterbukaan penuh itu baik, tetapi bukti yang tidak disusun sulit dipahami dalam waktu yang terbatas. Di forum seperti ini, ringkasan yang bisa dilacak ke lampirannya lebih berguna.
+< boni: Delegasi Islandia bertanya apakah kardusnya boleh ditinggal, Pak.
 varga [?b_kesaksian_pleno]: (menunggu tepuk tangan itu reda; ia pandai menunggu) Saksi ini memalsukan kematiannya sendiri. Mengapa sidang harus percaya kepada satu pun kalimatnya?
 penenun [?b_kesaksian_pleno]: Jangan percaya. Periksa. Saya yang memilihkan tujuh juta putusan untuk mesin ini, dan salah satunya perkara saya sendiri. Karsono, juru tulis gudang beras.
 penenun [?b_kesaksian_pleno]: Sidangnya empat belas menit. Saya tahu putusan itu keliru, dan saya memasukkannya untuk menguji mesin kami. Nilainya sembilan puluh delapan.
@@ -53,7 +57,7 @@ boni [!pleno_bukti]: Pidatonya bagus sekali, Pak. (menutup map yang tidak jadi d
 
 === 7451 | Balkon Timur
 @branch 7401
-@next 7402
+@next 7407
 @place Gedung Konvensi · Ruang Sidang Pleno
 @time Tahun 20 · Bulan ke-1 · 10.12
 @bg crisis
@@ -65,7 +69,7 @@ narrator [!endah_berbalik]: Penembak itu membidikmu. Peluru pertama memecahkan g
 narrator @-: Entah dari mana, yang terlintas di kepalamu suara Ibu di rumah makan bertahun-tahun lalu, menyuruhmu duduk di dekat pintu.
 ? Delapan puluh meter ke balkon, satu langkah ke orang di sampingmu. Ke mana tubuhmu bergerak?
 * [10 i+2 l+3 t-5 +pleno_aman] Tiarap, biarkan petugas bertindak, dan arahkan evakuasi saksi lewat jalur yang sudah direncanakan.
-> Petugas pengamanan melumpuhkan penembak dalam empat puluh detik. Tidak ada delegasi yang terluka. Diska bukti tetap di tas petugas, bersegel. Di lantai, di sampingmu, Endah memegang tanganmu erat seperti dua puluh tahun lalu di gudang bukti yang terbakar.
+> Petugas pengamanan melumpuhkan penembak dalam empat puluh detik. Tidak ada delegasi yang terluka. Diska bukti tetap di tas petugas, bersegel. Di lantai, di sampingmu, Endah memegang tanganmu erat seperti dulu, di gudang bukti yang terbakar.
 ! Dalam serangan, keselamatan dijaga dengan mengikuti protokol dan membiarkan petugas terlatih bertindak. Pengamanan bukti tetap bagian dari prosedur.
 < you: Tiarap! Semua tiarap! Biarkan petugas lewat. Saksi keluar lewat pintu kiri, seperti latihan kemarin.
 * [5 t+5 +protag_terluka +pleno_aman] Lindungi orang di dekatmu dengan tubuhmu, apa pun yang terjadi pada dirimu sesudahnya.
@@ -80,6 +84,64 @@ narrator @-: Entah dari mana, yang terlintas di kepalamu suara Ibu di rumah maka
 narrator @- [?protag_terluka]: Di ambulans, perawat menggunting lengan seragammu. Kamu hampir memintanya berhenti. Itu jahitan Ibu.
 maya: Penembaknya dua puluh tiga tahun, Pak. Dibayar lewat dompet digital, separuh di muka. Dia tidak tahu siapa Bapak. Dia kira disuruh menakut-nakuti orang film.
 narrator: Dua puluh tahun, dan yang memegang pistol masih saja anak yang disuruh mengantar.
+
+=== 7407 | Hak Jawab
+@place Gedung Konvensi · Ruang Sidang Pleno
+@time Tahun 20 · Bulan ke-1 · 11.20
+@bg summit
+@focus Adu argumen di depan seratus delapan puluh negara: mesin penilai, hakim yang bisa keliru, dan siapa yang boleh mengoreksinya.
+@note Sebagai ketua komisi persiapan, Ilse Varga memakai hak jawabnya. Peraturan sidang memberi Indonesia kesempatan menanggapi tiga kali.
+@debat varga | para delegasi | pleno_diyakinkan
+narrator @varga: Varga turun dari kursi ketua dan berdiri di podium yang sama, tanpa catatan. Ia menurunkan mikrofonnya sedikit, seperti orang yang sudah tahu seluruh ruangan akan mencondongkan badan untuk mendengarnya.
+boni: (berbisik) Tiga kali, Pak. Lampu hijau dua menit. Kalau lampunya merah, mikrofonnya mati, dan tidak ada yang akan menyalakannya lagi untuk kita.
+narrator [?lampiran_kokoh]: Di meja-meja delegasi, tiga lampiran dari Indonesia sudah penuh coretan tangan. Ada yang memberinya pembatas halaman dari bungkus permen.
+narrator [?negara_kecil]: Di barisan belakang, dua orang dari negara kepulauan itu membuka salinan mereka pada halaman yang semalam ditunjukkan Citra.
+varga: Dalam sepuluh tahun terakhir, tujuh belas negara di ruangan ini kehilangan pemimpinnya karena korupsi. Tujuh belas kali, hakimnya datang terlambat. LUMEN tidak pernah terlambat.
+?d Varga membandingkan hakim yang terlambat dengan mesin yang selalu tepat waktu. Apa tanggapanmu?
+* [5 #hukum] Ingatkan sidang bahwa asas praduga tak bersalah sudah dijamin perjanjian internasional yang diratifikasi hampir semua negara di sini.
+> Para penasihat hukum mengangguk. Para menteri, yang akan menekan tombolnya, melihat jam.
+! Praduga tak bersalah dijamin Pasal 14 ayat (2) Kovenan Internasional Hak Sipil dan Politik. Dasarnya kuat, tetapi belum menjawab keluhan bahwa hakim terlalu lambat.
+< varga: Tujuh belas presiden itu juga dipraduga tak bersalah, Bapak. Selama bertahun-tahun.
+* [10 #akui i+1] Akui bahwa hakim sering terlambat. Lalu bertanya: kalau mesin yang tidak pernah terlambat itu keliru, orangnya naik banding kepada siapa?
+> Penerjemah di bilik-bilik kaca selesai satu per satu. Seorang menteri perempuan di blok Afrika melepas penyuara telinganya, menoleh kepada penasihatnya, dan penasihatnya tidak punya jawaban.
+! Hak untuk menguji putusan kepada pengadilan yang lebih tinggi adalah bagian dari peradilan yang adil. Sistem yang tidak menyediakan koreksi memindahkan kesalahan, bukan menghapusnya.
+< you: Hakim kami memang sering terlambat, Doktor. Karena itu kami bangun gedung di atasnya, dan satu lagi di atas yang itu. Di atas mesin Anda ada apa?
+* [2 #gertak l-1] Katakan terus terang bahwa beberapa dari tujuh belas pemimpin itu dijatuhkan oleh Kanopi sendiri.
+> Ruangan gaduh. Ketua sementara memintamu menarik kalimat itu atau membuktikannya sekarang juga, dan lampumu sudah merah.
+! Tuduhan besar yang belum bisa dibuktikan di tempat itu juga akan menutupi semua bukti yang sudah kamu punya.
+< varga: Tujuh belas? (dengan lembut) Anda terlalu murah hati kepada kami.
+varga: Akurasi kami delapan puluh tujuh persen, dan sudah diumumkan kepada siapa saja. Boleh saya tahu berapa akurasi jaksa-jaksa Anda?
+?d Varga membanggakan akurasi delapan puluh tujuh persen. Apa tanggapanmu?
+* [10 #logika l+2] Minta setiap delegasi menghitung seribu pegawai jujur di negaranya. Kalau mesinnya keliru tiga belas dari seratus, seratus tiga puluh orang akan kehilangan jabatan tanpa berbuat apa-apa.
+> Pulpen-pulpen bergerak. Di layar penerjemah muncul angka yang sama dalam dua puluh bahasa. Seratus tiga puluh. Seseorang di barisan tengah menuliskan nama, bukan angka.
+! Angka akurasi yang tinggi tetap menghasilkan banyak korban bila diterapkan pada jumlah orang yang besar. Karena itu hasil mesin hanya boleh menjadi petunjuk awal.
+< you: Delapan puluh tujuh itu angka yang bagus untuk ulangan, Doktor. Untuk menghukum orang, yang tiga belas itu punya alamat.
+* [2 #bukti] Tampilkan statistik kejaksaan: sembilan puluh enam persen tuntutan kita dikabulkan hakim tahun lalu, lebih tinggi daripada mesinnya.
+> Varga menunggu sampai grafikmu selesai ditampilkan. Kemudian ia mengingatkan sidang, tanpa nada menang, bahwa dikabulkan dan benar adalah dua hal yang berbeda. Tidak ada orang di ruangan itu yang lebih tahu daripada kamu.
+! Tingkat penghukuman bukan ukuran kebenaran. Angka itu justru bisa berarti pengadilan jarang mengoreksi jaksanya.
+< varga: Sembilan puluh enam persen. Termasuk yang empat belas menit?
+* [5 #akui] Akui bahwa jaksa juga bisa keliru, dan bacakan jumlah putusan yang dibatalkan Mahkamah Agung sepanjang tahun lalu.
+> Kejujuran itu dihargai. Varga berterima kasih, lalu memakainya sebagai alasan mengapa dunia membutuhkan LUMEN.
+! Mengakui kelemahan membangun kepercayaan, tetapi harus diikuti alasan mengapa sistem yang bisa dikoreksi tetap lebih baik.
+< varga: Terima kasih, Bapak. Itulah yang selama ini kami coba sampaikan.
+varga: Terakhir. Kalau Pasal 9 jatuh sore ini, semua koruptor di dunia tidur nyenyak malam ini. Itukah yang Anda perjuangkan selama dua puluh tahun?
+?d Varga berkata hanya koruptor yang diuntungkan bila Pasal 9 ditolak. Apa tanggapanmu?
+* [5 #rasa] Ceritakan satu orang tak bersalah yang hidupnya habis karena satu putusan yang salah, tanpa menyebut siapa dia bagimu.
+> Ruangan itu mendengarkan dengan sungguh-sungguh. Ketika kamu selesai, delegasi Selatan bertanya dengan sopan: lalu usul Indonesia apa?
+! Kisah satu korban membuat kerugiannya terasa. Forum yang akan memutuskan sesuatu tetap membutuhkan rumusan yang bisa dipilih.
+< varga: Saya ikut berduka. Sungguh. Dan para korban korupsi, siapa yang menceritakan mereka?
+* [1 #tunda] Minta waktu tambahan kepada ketua sementara supaya jawabannya bisa disiapkan lebih lengkap oleh delegasi Indonesia.
+> Permintaanmu dicatat dan ditolak dalam satu tarikan napas. Dua menitmu habis untuk memintanya.
+! Kesempatan menjawab yang dipakai untuk meminta waktu akan dibaca sebagai tidak punya jawaban.
+< boni: (menutup matanya) Lampunya, Pak. Merah.
+* [10 #hukum i+1 l+1] Tunjukkan gantinya. Penilaian mesin boleh membuka pemeriksaan, tetapi hanya pengadilan yang boleh menangguhkan, dan setiap orang berhak membantah datanya. Rumusannya satu halaman.
+> Boni sudah berdiri sebelum kalimatmu selesai, membawa setumpuk kertas yang masih hangat dari mesin cetak. Ia membagikannya dari barisan paling belakang ke depan. Varga menerima lembarnya paling akhir.
+! Menolak sebuah pasal paling kuat bila disertai rumusan pengganti yang tetap melawan korupsi sekaligus menjaga hak membela diri dan pengujian oleh pengadilan.
+< you: Saya ingin mereka tidak tidur nyenyak, Doktor. Tapi yang membangunkan mereka harus hakim.
+narrator @varga [?pleno_diyakinkan]: Tidak ada tepuk tangan; peraturannya melarang. Yang terdengar hanya kertas, seratus delapan puluh lembar, dibalik hampir bersamaan. Varga kembali ke kursi ketua lewat jalan yang lebih panjang, dan seorang delegasi yang biasanya berdiri untuk menyalaminya sedang sibuk membaca.
+narrator @varga [!pleno_diyakinkan]: Varga kembali ke kursi ketua lewat lorong tengah. Tiga delegasi berdiri untuk menyalaminya. Yang lain belum memutuskan, dan itu kelihatan dari cara mereka merapikan meja yang sudah rapi.
+boni [?pleno_diyakinkan]: Kopinya saya yang bayar, Pak.
+boni [!pleno_diyakinkan]: Sidangnya belum selesai, Pak. (menepuk sebelas halamannya) Kertas lebih sabar daripada lampu merah.
 
 === 7402 | Penundaan Dua Jam
 @place Gedung Konvensi · Ruang Tunggu Pimpinan
@@ -130,6 +192,8 @@ narrator @arifin: Presiden Arifin berdiri di podium dengan pensil di saku jas da
 narrator @- [?b_kesaksian_pleno]: Setelah kesaksian Endah, ruangan itu tidak lagi sama. Delegasi-delegasi yang tadi pagi siap menyetujui kini berbisik, mencatat, menelepon ibu kota mereka.
 narrator [?pleno_bukti]: Di baris kelima, delegasi dari negara kepulauan kecil itu sedang menulis satu nama di punggung kartu pengenalnya, huruf demi huruf, sambil bertanya ejaannya kepada penerjemah.
 arifin: Indonesia tidak menolak dunia tanpa korupsi. Indonesia menolak dunia tanpa koreksi. Jaksa Agung kami akan menjelaskan usulan kami.
+narrator [?negara_kecil]: Dua orang dari negara kepulauan itu mengangkat salinan mereka ke arah Boni. Di halaman terakhir, dengan pulpen, mereka sudah mengulang sendiri semua hitungannya.
+narrator [?pleno_diyakinkan]: Angka seratus tiga puluh ditulis di mana-mana: di punggung tangan, di serbet, di tepi naskah pidato. Tidak ada yang menanyakan lagi angka delapan puluh tujuh.
 narrator [?b_dokumen_niat]: Di meja setiap delegasi ada satu halaman yang sama, dengan nomor bukti K-2. "Jual murah, lalu nilai pembelinya." Beberapa delegasi membacanya, membaliknya, membacanya lagi, lalu menoleh ke layar tempat skor negaranya sendiri pernah ditampilkan.
 ?? Boni menaruh selembar kertas di bawah lampu podium. "Ketua sidang hanya memberi tempat untuk tiga perubahan, Pak. Butuh seratus dua puluh suara dari seratus delapan puluh. Tiga yang mana?"
 # Peta suara Konvensi. P: Pasal 9 dihapus. U: putusan bisa diuji pengadilan nasional. M: skor mesin hanya petunjuk. D: dana transisi. S: sekretariat tetap di Saint Corvin
@@ -170,6 +234,10 @@ boni: Hitungannya sudah. Sekarang bunyinya, Pak. Satu kalimat, tiga titik koma. 
 ! Kedaulatan tidak berarti menutup diri. Korupsi lintas negara hanya dapat dihadapi dengan kerja sama lintas negara.
 < you: Kita keluar. Dari semuanya.
 < arifin: Dari semuanya, Bapak? (menatap naskah itu) Jembatan yang ditutup dari dua sisi juga aman. Tidak ada yang lewat.
+* [4 baru l+1 +konvensi_ditolak] Tanda tangani dengan satu catatan: Pasal 9 tidak berlaku bagi Indonesia.
+> Sekretaris sidang membacakan pasal penutup: tidak ada catatan yang diperkenankan. Ikut seluruhnya, atau tidak sama sekali. Indonesia meletakkan penanya. Konvensi disahkan oleh negara-negara lain, tanpa satu tanda tangan darimu.
+! Negara boleh mengajukan reservasi kecuali perjanjiannya melarang. Bila reservasi dilarang, perubahan isi pasal harus diperjuangkan sebelum pemungutan suara.
+< boni: Satu catatan, Pak. Mereka menulis perjanjian ini delapan tahun, dan yang paling dijaga ternyata pintu yang itu.
 @time Malam itu
 narrator [?konvensi_dikoreksi]: Malamnya layar raksasa di ruang pleno padam satu per satu. Skor seratus delapan puluh negara menghilang, dan ruangan itu tiba-tiba hanya ruangan: kursi, karpet, dan petugas kebersihan yang mulai bekerja dari baris paling belakang.
 @time Malam itu
@@ -371,7 +439,8 @@ Kamu membantah dokumen yang asli untuk melindungi keluarga Presiden. Dua jam kem
 @place Gedung DPR · Ruang Rapat Panitia Khusus
 @time Dua minggu kemudian
 epi narrator: Mereka memutar dua rekaman berurutan. Pukul tujuh: kamu, "dokumen itu palsu, buatan asing". Pukul sembilan: Bondan Satria di lobi kantormu, "dokumennya asli, saya yang tanda tangan". Jeda di antaranya sembilan detik. Terasa lebih lama.
-epi rizal: Saudara Jaksa Agung, saya cuma mau tanya satu. (menikmatinya, dan tidak menyembunyikannya) Pukul tujuh itu Saudara tahu, atau tidak tahu?
+epi rizal [!rizal_ditangkap]: Saudara Jaksa Agung, saya cuma mau tanya satu. (menikmatinya, dan tidak menyembunyikannya) Pukul tujuh itu Saudara tahu, atau tidak tahu?
+epi narrator [?rizal_ditangkap]: Kursi Rizal Fahmi sudah diisi penggantinya. Orang itu hanya ingin tahu satu hal: pukul tujuh itu kamu tahu, atau tidak tahu.
 epi maya: (dipanggil sebagai saksi, tidak menoleh kepadamu) Beliau tahu. Saya yang menyegel lemarinya, dan saya mengatakannya kepada beliau pukul tiga pagi.
 @place Kejaksaan Agung · Ruang Jaksa Agung
 @time Sore itu
@@ -513,7 +582,7 @@ Dari dua belas kilo cabai sampai seratus delapan puluh negara, kamu tidak pernah
 @place Kejari Waringin · Aula
 @time Tahun 23 · Bulan ke-3
 epi narrator: Dua puluh dua jaksa baru duduk tegak sekali. Mereka diberi tahu pengajarnya mantan Jaksa Agung, dan mereka menunggu cerita tentang seratus delapan puluh negara. Kamu menaruh sebuah timbangan tua di meja.
-epi you: Ini kurang seratus gram. Siapa yang tahu dari mana kita tahu?
+epi you: Ini kurang delapan puluh gram. Siapa yang tahu dari mana kita tahu?
 epi narrator @-: Hening. Lalu seseorang di baris ketiga mengangkat tangan separuh.
 epi jaksabaru: (pelan) Ditimbang pakai yang lain, Pak?
 epi you: Betul. Itu seluruh kuliahnya. Sisanya nanti cuma contoh.
@@ -596,7 +665,7 @@ epi narrator [!mirah_divonis]: Di los sayur orang masih memanggilmu Nak Jaksa, p
 @place Rumah Dinas Lama · Waringin · Ruang Keluarga
 @time Malam itu
 epi narrator: Di mejamu ada agenda kecil Endah. Semua halamannya penuh, kecuali satu lembar di tengah yang rupanya menempel pada lembar sebelahnya, sehingga selama dua puluh tahun tidak ada yang tahu ia ada. Kamu memisahkannya dengan ujung kuku.
-epi narrator: Kosong. Kamu memegang pulpen di atasnya cukup lama. Lalu kamu menulis tanggal hari ini, dan di bawahnya, karena tidak terpikir kalimat yang lebih baik: "Dua kilo cabai di Blok C, kurang seratus gram. Besok dicek."
+epi narrator: Kosong. Kamu memegang pulpen di atasnya cukup lama. Lalu kamu menulis tanggal hari ini, dan di bawahnya, karena tidak terpikir kalimat yang lebih baik: "Sekilo cabai di Blok C, kurang delapan puluh gram. Besok dicek."
 
 @@ENDING f_kanopi_menaungi | Kanopi Menaungi Dunia | final:final
 Kamu sampai di puncak, tetapi terlalu banyak keputusan membuka celah. Konvensi disahkan, dan sisa-sisa Kanopi belajar menyusup lewat setiap celah yang kamu tinggalkan.
@@ -698,7 +767,7 @@ narrator [?final_tiba ?kapal_nelayan]: Kapal bernama "Terakhir" berangkat melaut
 meilani [?final_tiba ?buku_hitam_diserahkan]: Sekarang saya yang memimpin pengawasan. Saya sengaja datang paling siang, Pak. (menggantung serenceng kunci tanpa gembok di paku) Biar semua orang sempat memeriksa meja saya dulu.
 @place Sekolah Alya · Aula
 @time Final lomba debat
-narrator [?final_tiba ?alya_aman]: Mosinya tentang integritas penegak hukum. Alya Anggara, enam belas tahun, dapat sisi yang membela. Ayahnya duduk di kursi paling belakang, bebas bersyarat, dengan permen jahe di saku. Waktu Alya menyebut "manusia bisa salah dan harus bisa dikoreksi", ia keluar sebentar untuk mengambil napas.
+narrator [?final_tiba ?alya_aman]: Mosinya tentang integritas penegak hukum. Alya Anggara, sekarang pelajar SMA, dapat sisi yang membela. Ayahnya duduk di kursi paling belakang, bebas bersyarat, dengan permen jahe di saku. Waktu Alya menyebut "manusia bisa salah dan harus bisa dikoreksi", ia keluar sebentar untuk mengambil napas.
 @place Museum Antikorupsi · Aula Pameran
 @time Hari libur
 narrator [?final_tiba ?paulus_bersaksi]: Tiga puluh tujuh amplop Hakim Agung Paulus dipajang di balik kaca, semuanya masih tertutup. Pengunjung paling lama berdiri di depan yang keempat. Keterangannya pendek: "Setelah ini saya dipindah ke sengketa merek."

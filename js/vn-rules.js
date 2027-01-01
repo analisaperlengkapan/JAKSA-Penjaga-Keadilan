@@ -84,6 +84,20 @@
     return GRADES[GRADES.length - 1].name;
   }
 
+  /* ---------- pilih bukti & debat ---------- */
+  // Tingkat hasil pilihan bukti: 0 bila semua kartu relevan, lalu satu tingkat per kartu yang meleset.
+  function pickTier(choice, picked) {
+    var miss = choice.pick.n - picked.filter(function (i) { return choice.pick.items[i] && choice.pick.items[i].ok; }).length;
+    return Math.min(miss, choice.options.length - 1);
+  }
+  // Keyakinan majelis dalam debat: mulai dari 50, bergerak menurut mutu argumen tiap ronde.
+  function debate(points, rounds) {
+    return Math.round(clamp(points.reduce(function (v, p) {
+      return v + (p >= 10 ? 40 : p >= 7 ? 12 : p >= 4 ? 4 : -36) / rounds;
+    }, 50)));
+  }
+  var DEBATE_WIN = 60;
+
   /* ---------- syarat ---------- */
   // Apakah syarat (penanda dan nilai) terpenuhi pada status s. Dipakai mesin dan pemulihan
   // simpanan, supaya baris bersyarat yang terlihat selalu dihitung dengan cara yang sama.
@@ -110,5 +124,5 @@
     return true;
   }
 
-  window.VN_RULES = { holds: holds, limit: LIMIT, grades: GRADES, move: move, apply: apply, enter: enter, fired: fired, firedEndings: FIRED, mark: mark, grade: grade };
+  window.VN_RULES = { holds: holds, limit: LIMIT, grades: GRADES, move: move, apply: apply, enter: enter, fired: fired, firedEndings: FIRED, mark: mark, grade: grade, pickTier: pickTier, debate: debate, debateWin: DEBATE_WIN };
 }());

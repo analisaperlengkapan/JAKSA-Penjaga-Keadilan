@@ -42,7 +42,7 @@ citra: Harganya aneh. Tiga persen dari harga pasar. Seperti dijual rugi. Atau se
 you: Umpan untuk siapa?
 citra: Untuk siapa pun yang menang, Pak. Lawannya juga ditawari. Mereka menolak karena mengira itu jebakan.
 maya: Penandatangan kontraknya bendahara tim kampanye, Pak. Bondan Satria. Adik ipar Presiden.
-narrator [?b_pkdd_kemuning]: Model Persuasi v2.1. Kamu membuka arsip lama dari Bukit Kemuning yang dulu kamu kirim berjenjang: invoice PKDD, "Model Persuasi v0.3, Uji Coba Kabupaten". Tiga belas tahun di antara keduanya, dan satu pemilu nasional.
+narrator [?b_pkdd_kemuning]: Model Persuasi v2.1. Kamu membuka arsip lama dari Bukit Kemuning yang dulu kamu kirim berjenjang: invoice PKDD, "Model Persuasi v0.3, Uji Coba Kabupaten". Enam tahun di antara keduanya, dan satu pemilu nasional.
 narrator @- [!b_pkdd_kemuning]: Ningsih Paramitha, kini Kajari di kabupaten lain, mengirim satu berkas yang hampir hilang di gudang arsip Bukit Kemuning: invoice sebuah lembaga kajian, "Model Persuasi v0.3, Uji Coba Kabupaten". Debunya ikut terfoto.
 maya: Masalah hukumnya, Pak: tindak pidana pemilunya sudah lama lewat tenggat. Tapi pemrosesan data pribadi tanpa hak dan pencucian uangnya belum daluwarsa.
 maya: Kalau ini keluar, skor merah itu kelihatan benar.
@@ -303,6 +303,14 @@ narrator: Ketergantungan adalah pengaruh. Kanopi tidak membeli Presiden. Kanopi 
 ! Saksi yang menyerahkan bukti melawan jaringan berbahaya membutuhkan perlindungan agar kesaksiannya dapat dihadirkan di persidangan.
 < you: Laporannya cukup. Kamu boleh pulang.
 < aldo: Pulang ke mana, Pak? Mereka juga bisa membaca siapa saja yang keluar dari lobi ini.
+* [4 baru l-1 +b_benih_kemuning] Ajukan Aldo sebagai tersangka lebih dulu. Ia ikut menulis rencana itu, dan perlindungan bisa dibicarakan nanti.
+> Aldo memandang surat itu, mengangguk, dan berhenti menjawab. Pengacaranya, yang tidak pernah ia telepon, tiba dua puluh menit kemudian dengan jas abu-abu yang mahal.
+! Peran saksi pelaku tetap dinilai, tetapi orang yang datang sukarela membawa bukti sebaiknya didengar dan dilindungi dulu. Urutannya menentukan apakah ia masih mau bicara.
+< aldo: Saya tidak memanggil pengacara, Pak. (melihat kartu nama itu) Saya juga tidak tahu siapa yang memanggilnya.
+* [6 baru i+1 +b_benih_kemuning] Catat keterangannya sampai selesai malam ini, dan minta LPSK menilai perlindungannya besok pagi.
+> Keterangannya enam puluh halaman, rapi, dan ditandatangani. Ia menginap di ruang tamu kantormu dengan sepatu masih terpasang. Petugas LPSK datang pukul sepuluh dan menemukannya sudah duduk tegak sejak subuh.
+! Keterangan yang lengkap itu berharga. Perlindungan sementara dapat diminta pada malam yang sama bila ancamannya nyata, supaya saksi tidak perlu menunggu pagi sendirian.
+< aldo: Tidak apa-apa, Pak. Sofa ini lebih aman daripada rumah saya.
 narrator @-: Rangga meninggalkan dua kilo kopi di meja penerima tamu, dengan nota pembelian lengkap dan tulisan tangan di belakangnya: "Bukan gratifikasi. Sudah dibayar Pak Aldo."
 
 === 7305 | Konferensi Pers di Lantai Dasar
@@ -342,6 +350,53 @@ ibu @telepon: Kalau pengadilannya yang salah?
 you: Ada pengadilan di atasnya.
 ibu @telepon: Ibu sudah isi formulirnya. Pakai huruf besar semua. (bunyi kertas dibalik) Tinggal satu kotak yang kosong. "Keadaan baru." Itu diisi apa, {nama}?
 
+=== 7307 | Tiga Lampiran
+@place Gedung Bundar · Ruang Gelar Perkara
+@time Tahun 20 · Bulan ke-1
+@bg hq
+@focus Bukti untuk seratus delapan puluh negara: apa yang kamu tunjukkan, dan apa yang tidak boleh kamu janjikan.
+@note Seminggu sebelum pemungutan suara. Komisi Konvensi mengizinkan setiap negara membagikan sebelas halaman ringkasan dan tiga lampiran bukti.
+boni: Sebelas halaman dan tiga lampiran, Pak. Lebih dari itu mereka pakai untuk mengganjal meja. Saya sudah dua puluh tahun jadi diplomat; mejanya memang banyak yang goyang.
+citra: Lampirannya akan dibongkar ahli mereka, Pak. Baris demi baris. Kalau satu saja palsu, yang dua lagi ikut mati.
+maya: Jadi jangan pilih yang paling menggemparkan. Pilih yang paling susah dibantah.
+narrator @-: Dua puluh tahun berkas disusutkan menjadi enam map di meja gelar perkara. Kamu sudah pernah berdiri di depan meja seperti ini, di Waringin, dengan tiga bukti untuk satu malam di satu rumah. Cara berpikirnya ternyata tidak berubah.
+?b 3 lampiran: Enam map ada di meja, dan hanya tiga yang boleh dibagikan. Mana yang kamu pilih?
+# Skor LUMEN dibuat dari data curian, dibiayai pihak yang berkepentingan, dan direncanakan untuk menjatuhkan pemimpin yang dipilih rakyat.
+= kode | Hasil uji data latih LUMEN | Data delapan puluh juta warga yang dicuri ada di dalamnya, cocok baris demi baris. | ya | Ini membuktikan dari mana mesin itu belajar. Ahli negara mana pun bisa mengulang ujinya dan mendapat hasil yang sama.
+= hibah | Aliran uang Corvin Futures | Uang yang membiayai LUMEN dan uang yang membeli surveinya keluar dari rekening yang sama. | ya | Ini membuktikan kepentingan. Mutasinya disita dengan izin pengadilan dan bisa diperiksa halaman demi halaman.
+= dokumen-niat | Dokumen K-2 | "Jual murah, lalu nilai pembelinya." Dibuat sepuluh bulan sebelum kontrak. | ya | Ini membuktikan rencana. Tanggal dan perangkat lunaknya sudah diuji, dan isinya lahir sebelum peristiwanya.
+= audio | Empat puluh detik suara, tanpa pengirim | Tiba di surel Boni tadi malam. Kedengarannya seperti rapat Dewan. | tidak | Tidak ada yang tahu siapa merekam, kapan, dan dipotong di mana. Satu suara yang tidak bisa diuji membuat dua puluh tahun bukti ikut dicurigai.
+= podium | Jajak pendapat dunia | Tujuh puluh dua persen responden tidak setuju Pasal 9. | tidak | Jajak pendapat menunjukkan apa yang disukai orang, bukan apa yang benar. Kalau minggu depan angkanya berubah, lampiranmu ikut berubah.
+= dosir | Riwayat hidup Ilse Varga | Termasuk tiga perceraian dan satu tesis yang ditarik kembali. | tidak | Itu menyerang orangnya. Delegasi yang tadinya ragu akan mulai bertanya apa yang tidak bisa kamu jawab.
+~ Asal datanya, asal uangnya, dan asal niatnya.
+* [10 i+2 l+2 +lampiran_kokoh] Data, uang, dan niat. Ketiganya bisa diuji siapa saja.
+> Dalam dua hari, ahli dari sebelas negara meminta izin mengulang ujinya. Semuanya mendapat angka yang sama. Seorang di antaranya menulis surel pendek kepada Citra: terima kasih sudah tidak meminta kami percaya.
+! Di hadapan forum mana pun, bukti yang paling kuat adalah yang bisa diuji ulang pihak yang tidak menyukaimu. Sumber, rantai penguasaan, dan metode harus dapat diperiksa.
+< citra: Saya sudah menunggu surel seperti itu sejak saya keluar dari Menara Kilat, Pak. (menyalinnya ke buku kecil)
+* [5 i+1] Dua lampiran kokoh, yang ketiga membuka perdebatan.
+> Ahli-ahli itu mengulang dua lampiran dan mendapat hasil yang sama. Yang ketiga diperdebatkan sampai malam pemungutan suara, dan delegasi yang belum membaca apa pun hanya ingat bahwa ada yang diperdebatkan.
+! Lawan tidak perlu membantah semua bukti. Ia cukup memilih satu yang lemah dan membicarakannya terus-menerus.
+< boni: Dua dari tiga, Pak. Di Jenewa, orang ingat yang ketiga.
+* [2 l-2] Lampirannya ramai dibicarakan, tetapi bukan isinya.
+> Komisi Konvensi menarik salah satunya dari peredaran pada hari pertama "sampai asal-usulnya jelas". Sejak itu setiap delegasi yang ditemui Boni membuka percakapan dengan pertanyaan yang sama.
+! Bukti yang tidak jelas asalnya dan serangan terhadap pribadi lawan mengalihkan perhatian dari persoalan pokok. Kepercayaan yang hilang di awal sulit dibeli kembali.
+< boni: Mereka bertanya siapa yang merekam, Pak. Saya jawab, saya juga bertanya.
+boni: Satu lagi, Pak. Tadi malam delegasi sebuah negara kepulauan mengajak saya minum teh. Negaranya lebih kecil dari Tanjung Sela. Kata mereka, rumah sakitnya hidup dari dana yang dikirim Corvin Futures.
+boni: Kalau mereka menolak Pasal 9, dananya berhenti. Mereka tidak meminta. Mereka cuma bertanya, apa yang bisa Indonesia janjikan.
+? Satu negara kecil bertanya apa yang akan ia terima bila menolak Pasal 9. Apa jawabanmu?
+* [1 i-5] Janjikan dana pengganti yang sama besar asal suaranya menolak. Rumah sakit itu tidak boleh jadi korban, dan kita butuh setiap suara.
+> Suaranya kamu dapat. Dua hari kemudian Varga membacakan surat janji itu di depan sidang, tanpa menaikkan nada suaranya, dan bertanya apa bedanya dengan Kanopi.
+! Memberi janji bantuan sebagai imbalan suara adalah bentuk lain dari hal yang sedang dilawan. Kerja sama kemanusiaan harus dipisahkan dari pemungutan suara.
+< boni: Ini akan saya tulis sebagai kerja sama, Pak. (pulpennya tidak bergerak)
+* [10 i+2 l+2 +negara_kecil] Jangan menjanjikan apa pun untuk suaranya. Beri mereka buktinya, pinjamkan ahlinya, dan biarkan mereka memeriksa sendiri.
+> Citra duduk dengan dua orang delegasi itu sampai pukul satu dini hari, menunjukkan cara membaca kolom demi kolom. Pulangnya mereka membawa salinan, dan meninggalkan sekantong biskuit dari negara mereka.
+! Menghormati negara kecil berarti memberinya bahan untuk memutuskan sendiri, bukan harga untuk suaranya.
+< you: Bilang kepada mereka, kami tidak punya uang untuk suaranya, Pak Boni. Kami cuma punya berkasnya. Dan satu orang yang sabar menjelaskannya.
+* [5 l+1] Sampaikan simpati, dan tawarkan membahas kerja sama kesehatan dengan Kementerian Kesehatan sesudah pemungutan suara selesai.
+> Delegasi itu mengangguk dan berterima kasih. Kata "sesudah" mereka catat dengan hati-hati, seperti orang yang sudah sering mendengarnya.
+! Memisahkan kerja sama dari pemungutan suara sudah tepat. Yang masih kurang adalah bantuan agar mereka dapat menilai buktinya sendiri.
+< boni: Sesudah. (mencatat) Kata yang aman. Semua orang memakainya.
+
 === 7306 | Malam Sebelum Pemungutan Suara
 @place Masjid Kecil · Belakang Gedung Konvensi
 @time Tahun 20 · Bulan ke-1 · 23.00
@@ -350,7 +405,7 @@ ibu @telepon: Ibu sudah isi formulirnya. Pakai huruf besar semua. (bunyi kertas 
 @note Malam sebelum pemungutan suara, Endah memintamu bertemu di sebuah masjid kecil di belakang gedung Konvensi. Kamu membawa berkas Sumarni.
 narrator @penenun: Masjid kecil itu sepi, hanya seorang marbot yang menyapu teras. Endah duduk di serambi dengan mukena abu-abu, agenda kecilnya di pangkuan. Dulu ia yang mengajarimu duduk tegak di depan hakim. Malam ini punggungnya sendiri yang membungkuk.
 penenun [?istana_kaca]: Aku melihat konferensi persmu. Kamu memeriksa Presidenmu sendiri sepuluh hari sebelum pemungutan suara. Varga bersumpah tidak ada jaksa di dunia yang berani melakukannya. Aku juga dulu percaya itu.
-penenun [?guru_ditolak]: Di Waringin kemarin kamu menolakku sebelum aku selesai bicara. Dulu aku yang mengajarimu menunggu orang selesai. (menggeser agendanya supaya ada tempat) Duduklah. Kali ini aku yang menunggu.
+penenun [?guru_ditolak]: Di Waringin waktu itu kamu menolakku sebelum aku selesai bicara. Dulu aku yang mengajarimu menunggu orang selesai. (menggeser agendanya supaya ada tempat) Duduklah. Kali ini aku yang menunggu.
 penenun [?tulisan_dicocokkan]: Kudengar tulisanku sudah kamu kirim ke ahli. (memutar pensilnya) Bagus. Dulu kamu percaya begitu saja pada semua yang kutulis di pinggir berkasmu.
 penenun: Besok semuanya selesai, {nama}. Atau dimulai. Aku hanya ingin melihatmu sekali lagi, sebelum dunia berubah.
 you: Ibu tidak pernah bilang bahwa Ibu yang menuntut bapak saya.
@@ -367,7 +422,7 @@ penenun: Aku ingin ia menemukan kesalahanku. (memejamkan mata) Ia memberi putusa
 you: Dan Ibu meneruskannya.
 penenun: Yang sudah kubayar terlalu banyak untuk berhenti. Kamu akan mengerti, kalau kamu pernah punya yang seperti itu.
 narrator @penenun [?b_ponsel_lokasi]: Kamu meletakkan berkas di antara kalian: foto Sumarni, pesan "antarkan tas saya", dan data operator.
-you [?b_ponsel_lokasi]: Pukul 05.20 ponsel Ibu ada di kantor Kanopi Advisory. Ibu sudah di bandara sejak 04.50. Mereka memakai nama Ibu untuk menyuruh perempuan yang membersihkan ruangan Ibu setiap pagi naik ke mobil itu. Dua puluh tujuh menit sebelum meledak, ia masih membalas pesan.
+you [?b_ponsel_lokasi]: Pukul 05.20 ponsel Ibu ada di kantor Kanopi Advisory. Ibu sudah di bandara sejak 04.50. Mereka memakai nama Ibu untuk menyuruh perempuan yang membersihkan ruangan Ibu setiap pagi naik ke mobil itu. Dua puluh enam menit sebelum meledak, ia masih membalas pesan.
 narrator @penenun [?b_ponsel_lokasi]: Endah membaca berkas itu tiga kali. Pada kali ketiga, kertasnya bergetar.
 penenun [?b_ponsel_lokasi]: Mereka bilang perempuan itu diambil dari kamar jenazah. Varga bersumpah padaku, ia sudah meninggal sebelum diletakkan di sana.
 narrator @penenun [?b_ponsel_lokasi]: Ia menangis tanpa suara, seolah sudah lupa caranya.
@@ -393,6 +448,11 @@ narrator @penenun [!b_ponsel_lokasi]: Kamu tidak punya bukti yang bisa membantah
 > Endah tersenyum sedih. "Kamu menawarkan hal yang dulu aku tawarkan kepada diriku sendiri. Lihat ke mana aku sampai." Ia pergi tanpa menerima. Di tikar tempat ia duduk tertinggal selembar kertas kecil, dilipat delapan.
 ! Perlindungan di luar proses hukum terhadap pelaku, atas dasar hubungan pribadi, adalah penyalahgunaan jabatan.
 < you: Ada cara lain, Bu. Tidak lewat siapa-siapa. Saya bisa mengatur supaya Ibu aman, dan tidak ada yang perlu tahu.
+* [6 baru i+1 +endah_pergi +b_halaman_pertama] Jangan minta apa-apa. Tanyakan saja kenapa ia datang malam ini, dan dengarkan sampai ia selesai.
+> Ia bercerita tentang Waringin, tentang sebuah buku timbang, tentang empat belas menit yang tidak pernah ia lunasi. Menjelang subuh ia berdiri. "Kamu tidak bertanya apakah aku mau bersaksi," katanya. "Besok kamu akan menyesalinya." Di tikar ia meninggalkan selembar kertas kecil, dilipat delapan.
+! Mendengarkan pelaku dengan sabar sering membuka lebih banyak daripada mendesaknya. Bila kesaksiannya dibutuhkan, permintaan itu tetap harus diucapkan dengan jelas dan jujur.
+< you: Saya takut jawabannya, Bu.
+< penenun: Aku juga.
 you [?endah_berbalik]: Ibu saya titip satu pertanyaan.
 penenun [?endah_berbalik]: Tanyakan.
 you [?endah_berbalik]: Ibu sudah makan belum?

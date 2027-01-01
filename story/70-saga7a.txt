@@ -5,7 +5,7 @@
 
 @@CAST
 penenun | Endah Larasati | EL | Penenun · Kursi Asia Tenggara Dewan Kanopi | Penenun | #d1a85e | hijab glasses grey | Guru pertamamu. Dimakamkan hampir sepuluh tahun lalu.
-ayu | Ayu Rahmawati | AR | Mahasiswi keperawatan · putri almarhumah Sumarni | Putri Sumarni | #b8c9b0 | hijab | Selama delapan tahun ia marah kepada orang yang salah.
+ayu | Ayu Rahmawati | AR | Mahasiswi keperawatan · putri almarhumah Sumarni | Putri Sumarni | #b8c9b0 | hijab | Selama sembilan tahun ia marah kepada orang yang salah.
 @@END
 
 @@SAGA 7 | Benih | Puncak | Seratus delapan puluh negara akan berkumpul di Jakarta. Kamu tuan rumahnya, dan kamu menyimpan satu pertanyaan yang tidak bisa kamu ajukan kepada siapa pun.
@@ -90,6 +90,10 @@ narrator [?jit_dibentuk]: Tim penyidikan bersama mengirimkan data dari dua negar
 < you: Ini jangan masuk ke mana-mana dulu. Saya perlu waktu.
 < maya: Berapa lama, Pak?
 < narrator @-: Kamu tidak punya angka untuk itu.
+* [6 baru i+1 +b_paspor_elena] Serahkan seluruh penelusurannya kepada Maya, dan minta ia tidak memberitahumu apa pun sampai selesai.
+> Maya menurut selama dua minggu. Ia berhenti masuk ke ruanganmu tanpa alasan, berhenti makan siang di mejanya, dan akhirnya berdiri di ambang pintu. "Saya tidak pandai diam, Pak. Bapak yang mengajari saya mencatat."
+! Menyerahkan penelusuran kepada orang yang tidak punya hubungan pribadi itu baik. Pimpinan tetap perlu menerima laporan resminya dan mencatat hubungan itu di berkas.
+< maya: Kalau hasilnya jelek, Pak? ... Baik. Saya simpan sendiri dulu.
 narrator @maya [?kartu_bunga]: Maya meletakkan gambar dari kamera lorong RSUD Rengasgede di sebelah foto paspor itu. Perempuan berkerudung abu-abu, lima menit di balik kaca. Ia tidak berkata apa-apa. Ia hanya meluruskan kedua gambar itu sampai garis bahunya sejajar.
 narrator @-: Kamu teringat kartu di antara bunga sedap malam, dan Ibu yang memutarnya menghadap dinding. Ibu sudah tahu. Ibu tahu lebih dulu daripada seluruh Kejaksaan Republik Indonesia.
 
@@ -100,7 +104,7 @@ narrator @-: Kamu teringat kartu di antara bunga sedap malam, dan Ibu yang memut
 @focus Bertemu orang yang belum bisa kamu tangkap: kewajiban, kekebalan, dan godaan.
 @note Sebuah amplop bercap tenun memintamu datang ke bekas gedung Kejari Waringin, kini kosong dan menunggu dipugar. Kamu datang dengan sepengetahuan Presiden dan pengamanan di luar.
 narrator: Gedung tua itu berbau debu dan hujan. AC di ruang yang dulu ruanganmu masih bocor, meneteskan air ke ember plastik yang sama. Di ruang Kajari, satu lampu meja menyala.
-narrator @penenun: Ia duduk di kursi yang dulu ia duduki dua puluh tahun lalu, dengan kerudung abu-abu dan kacamata baru. Di depannya, agenda kecil, terbuka. Ia sedang menulis sesuatu.
+narrator @penenun: Ia duduk di kursi yang ia duduki delapan belas tahun lalu, dengan kerudung abu-abu dan kacamata baru. Di depannya, agenda kecil, terbuka. Ia sedang menulis sesuatu.
 narrator @penenun: Kamu sudah menyiapkan kalimat pertama sepanjang perjalanan. Kalimat itu bagus. Sekarang kamu tidak ingat satu kata pun.
 penenun: Jaksa {nama}. Duduklah. Kamu terlambat empat menit. Dulu kamu selalu datang lima menit lebih awal.
 you: Saya mengubur Ibu.
@@ -201,6 +205,10 @@ ayu: Bu Kajati yang menyuruhnya? Perempuan yang dimakamkan dengan nama orang lai
 ! Isi ponsel penting, tetapi keterangan lokasi pengirim memerlukan data operator yang diperoleh dengan penetapan pengadilan.
 < you: Bawa dulu, Andi. Surat-suratnya menyusul.
 < narrator @ayu: Petugas LPSK menatapmu. Ayu tidak. Ia sudah terbiasa dengan orang kantor yang mengambil sesuatu dan berjanji menyusulkan kertasnya.
+* [5 baru i+1 +sumarni_dipulihkan] Biarkan ponsel itu tetap pada Ayu. Foto pesannya, dan jangan ambil satu-satunya peninggalan ibunya.
+> Ayu memeluk kotak sepatu itu sampai kamu pulang. Di foto, pesannya terbaca jelas, dan tidak seorang pun di pengadilan bisa memastikan dari mana ia dikirim.
+! Menghormati barang peninggalan korban itu penting. Dengan persetujuan dan tanda terima, ponselnya bisa diperiksa ahli lalu dikembalikan dalam keadaan utuh.
+< ayu: Terima kasih, Pak. (jeda) Tapi kalau ini bisa menunjukkan orangnya, saya lebih suka Bapak membawanya.
 @place Pemakaman Umum · Bandar Karya
 @time Akhir bulan itu
 narrator @ayu: Nisan di Bandar Karya diganti bulan itu juga. Ayu memilih sendiri tulisannya: "Sumarni. Ibunya Ayu." Istri Pak Marno datang ke pemakaman kecil itu membawa rantang, dan kali ini ada yang membukanya.
@@ -230,6 +238,10 @@ ratna: Tangan juga punya rekening, Pak.
 ! Menunggu tanpa langkah memberi lawan waktu. Banyak tindakan hukum tetap dapat diambil terhadap pihak tanpa kekebalan dan terhadap aset.
 < you: Tunggu. Sekali gerak, semuanya kena.
 < ratna: Kalau mereka juga menunggu, Pak. Biasanya mereka tidak.
+* [4 baru l-1] Tangkap Varga dan Endah begitu mereka mendarat. Kekebalan bisa diperdebatkan setelah mereka ditahan.
+> Rencana itu sampai ke Menteri Luar Negeri sebelum sampai ke bandara. Ia datang sendiri ke ruanganmu, menutup pintu, lalu meletakkan salinan perjanjian tuan rumah di mejamu. Tanda tanganmu ada di halaman terakhir.
+! Menahan orang yang memiliki kekebalan melanggar kewajiban internasional dan dapat menggugurkan perkaranya. Yang tidak kebal bisa disidik sekarang, dan pencabutan kekebalan bisa diminta.
+< ratna: Kalau begitu pengacara mereka tidak perlu bekerja, Pak. Kita yang mengerjakannya untuk mereka.
 
 === 7106 | Laci Mesin Jahit
 @place Rumah Ibu · Rengasgede
@@ -293,7 +305,7 @@ ibu: Sekarang kamu yang paling tinggi. Ibu mau tanya, jawabnya jangan pakai baha
 < you: Satu telepon saja, Bu.
 < ibu: Dulu juga begitu. Satu telepon, empat belas menit.
 @time Menjelang pukul delapan malam
-narrator @ibu: Bus terakhir berangkat pukul delapan. Ibu menyelipkan sekotak nasi yang cukup untuk dua orang ke dalam tasmu, lalu merapikan kerahmu seperti di halaman aula, dua puluh tahun lalu.
+narrator @ibu: Bus terakhir berangkat pukul delapan. Ibu menyelipkan sekotak nasi yang cukup untuk dua orang ke dalam tasmu, lalu merapikan kerahmu seperti di halaman aula, hampir dua puluh tahun lalu.
 ibu: Kalau nanti dia ketemu, jangan lupa ditanyai, ya.
 you: Ditanyai apa, Bu?
 ibu: Ya yang biasa.
@@ -351,6 +363,10 @@ narrator @-: Kamu meminta map itu lagi. Tiga kata di pinggir halaman, dengan pen
 ! Pertimbangan hukum yang jelas dan tegas membantu pemerintah mengambil keputusan yang melindungi kedaulatan hukum.
 < you: Kejaksaan mencatat risikonya. Keputusannya di Bapak-bapak.
 < boni: Jadi Kejaksaan keberatan, tetapi tidak ingin terlihat keberatan. (menulis satu baris) Menarik.
+* [6 baru l+1] Setujui dengan syarat: daftar penerima kekebalannya diserahkan lebih dulu, lengkap dengan nama dan tugasnya.
+> Daftarnya datang: tiga ratus dua belas nama, semuanya dengan tugas "penasihat". Di antaranya ada seorang penata rambut, dua sopir, dan satu nama yang membuatmu meletakkan kertas itu sebentar.
+! Meminta daftar penerima itu perlu. Yang lebih menentukan adalah batasnya: kekebalan hanya untuk tugas resmi, dan dapat dimintakan pencabutannya.
+< boni: Tiga ratus dua belas penasihat. Saya jadi penasaran siapa yang dinasihati.
 boni: Satu hal lagi. Mereka tidak marah waktu usulnya kalah. Mereka mencatat siapa saja yang bertepuk tangan.
 
 === 7202 | Pasal 9
@@ -455,6 +471,10 @@ andi @layar: (tanpa menoleh ke kamera) Saya berdiri satu meter dari orang ini, P
 ! Bukti terhadap pemilik kekebalan tetap perlu dikumpulkan dan dipakai untuk meminta pencabutan kekebalan atau penuntutan di negara asalnya.
 < you: Biarkan dia. Jangan ada foto, jangan ada catatan. Satu masalah saja malam ini.
 < narrator @brenner @layar: Brenner mengucapkan terima kasih. Dari semua yang ia ucapkan malam itu, hanya itu yang terdengar tulus.
+* [1 baru i-5 t+10 +b_hibah_delegasi +rizal_ditangkap] Tahan keduanya sampai pagi. Brenner tertangkap tangan, dan kekebalannya bisa diurus sesudah semua orang bangun.
+> Brenner duduk di tepi tempat tidur dan meminta waktu untuk menelepon. Pukul lima pagi, sebelas kedutaan mengirim nota protes dengan kalimat pembuka yang sama. Siang itu Konvensi membicarakan hotelmu, dan tidak membicarakan kopernya.
+! Tertangkap tangan tidak menghapus kekebalan diplomatik. Menahan pemiliknya mengalihkan perhatian dari bukti suapnya sendiri.
+< brenner @layar: (melepas jasnya dan menggantungnya dengan rapi) Anda memang tidak pernah berubah, Bapak. Saya sangat mengandalkannya.
 narrator: Andi menghitung uang itu di depan dua saksi hotel. Di bawah lapisan terakhir ada selembar kertas, dan ia mengangkatnya ke kamera tanpa berkata apa-apa. Tiga puluh empat nama negara, tiga puluh empat angka. Di sebelah Indonesia tidak ada angkanya. Hanya dua kata: "ditangani langsung."
 
 === 7204 | Skor Merah
@@ -462,7 +482,7 @@ narrator: Andi menghitung uang itu di depan dua saksi hotel. Di bawah lapisan te
 @time Tahun 19 · Bulan ke-12
 @bg palace
 @focus Penilaian algoritma, tekanan publik, dan asas praduga tak bersalah.
-@note Seminggu sebelum pemungutan suara, LUMEN menerbitkan "Indeks Integritas Pejabat Dunia" secara terbuka. Presiden Indonesia dinilai merah.
+@note Sebulan sebelum pemungutan suara, LUMEN menerbitkan "Indeks Integritas Pejabat Dunia" secara terbuka. Presiden Indonesia dinilai merah.
 narrator @-: Indeks itu tersebar ke seluruh dunia dalam satu jam. Presiden Arifin Dirgantara: 23 dari 100. Merah. "Pola transaksi berisiko: kampanye yang memanfaatkan data ilegal."
 narrator @- [?rizal_ditangkap]: Rizal Fahmi, yang bulan lalu tertangkap dengan koper terbuka: 71 dari 100. Hijau muda.
 narrator: Di bawah daftar, satu nama lagi yang kamu kenal: namamu sendiri. 97 dari 100. Hijau tua. Dengan catatan: "Kandidat ideal Kepala Penuntut Otoritas Integritas Global."

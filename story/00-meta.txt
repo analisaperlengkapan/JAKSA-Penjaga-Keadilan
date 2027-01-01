@@ -102,7 +102,8 @@ rangga @7101 | Petani kopi · Bukit Kemuning | Petani Kopi | Telapak tangannya k
 rangga @7101 [?pilkada_bersih] | Mantan Bupati Bukit Kemuning · petani kopi | Mantan Bupati | Dua periode memimpin Bukit Kemuning, lalu pulang ke kebun. Notanya selalu lengkap.
 aldo @7353 | Mantan analis data Pusat Kajian Demokrasi Digital · Saksi | Saksi
 maya @4203 | Kepala Subdirektorat · Direktorat Penyidikan, Jaksa Agung Muda Tindak Pidana Khusus | Kasubdit Penyidikan
-maya @4301 | Direktur Penyidikan · Jaksa Agung Muda Tindak Pidana Khusus | Direktur Penyidikan
+maya @4301 | Pelaksana Tugas Direktur Penyidikan · Jaksa Agung Muda Tindak Pidana Khusus | Plt. Direktur Penyidikan
+maya @4401 | Direktur Penyidikan · Jaksa Agung Muda Tindak Pidana Khusus | Direktur Penyidikan
 gubernur @3405 | Gubernur Nusa Karya nonaktif · Terdakwa | Gubernur Nonaktif
 fikri @3405 [?pemuda_bebas] | Sarjana Teknik · Bandar Karya | Sarjana Teknik
 fikri @7405 [?pemuda_bebas] | Advokat | Advokat | Kuliah teknik, lalu hukum. Suaranya di ruang sidang tidak pernah perlu mobil komando.
@@ -129,6 +130,10 @@ nakhoda @4151 | Nakhoda MV Lintang Timur | MV Lintang Timur
 penenun @7404 [?endah_berbalik] | Mantan Kepala Kejaksaan Tinggi Nusa Karya · Terdakwa | Terdakwa
 penenun @7405 [?endah_berbalik] | Mantan Kepala Kejaksaan Tinggi Nusa Karya · Saksi | Saksi
 penenun @7406 [?endah_berbalik] | Mantan Kepala Kejaksaan Tinggi Nusa Karya | Mantan Kajati
+irvan @3506 | Kepala Seksi · Bidang Tindak Pidana Umum Kejati Nusa Karya | Kasi Bidang Pidum
+bima @5406 | Brigadir Jenderal · Direktur Penindakan, Jaksa Agung Muda Pidana Militer | Direktur Penindakan
+meilani @5406 | Kepala Pusat · Badan Pemulihan Aset Kejaksaan RI | Badan Pemulihan Aset
+meilani @7406 | Jaksa Agung Muda Pengawasan | JAM Pengawasan
 @@END
 
 @@GLOSS
@@ -196,7 +201,7 @@ Pemilik manfaat @3603 | Orang yang sebenarnya menikmati atau mengendalikan suatu
 Perjanjian internasional @6401 | Pengesahan perjanjian yang menyangkut kedaulatan atau hak berdaulat negara dilakukan dengan undang-undang, dengan persetujuan DPR (UU 24/2000).
 Ekshumasi @2203 | Penggalian jenazah untuk kepentingan peradilan, atas permintaan penyidik, dilakukan dokter forensik dengan memperhatikan keluarga.
 Pengesampingan perkara demi kepentingan umum @5403 | Wewenang Jaksa Agung (Pasal 35 ayat (1) huruf c UU Kejaksaan) untuk tidak menuntut perkara yang cukup bukti demi kepentingan bangsa, negara, atau masyarakat, setelah memperhatikan saran lembaga negara terkait. Dikenal juga sebagai deponering. Berbeda dari penghentian penuntutan karena tidak cukup bukti.
-Kasasi demi kepentingan hukum @5404 | Upaya hukum yang hanya dapat diajukan Jaksa Agung, satu kali, terhadap putusan berkekuatan hukum tetap dari pengadilan selain Mahkamah Agung, untuk meluruskan penerapan hukum. Putusannya tidak boleh merugikan pihak yang berperkara.
+Kasasi demi kepentingan hukum @5406 | Upaya hukum yang hanya dapat diajukan Jaksa Agung, satu kali, terhadap putusan berkekuatan hukum tetap dari pengadilan selain Mahkamah Agung, untuk meluruskan penerapan hukum. Putusannya tidak boleh merugikan pihak yang berperkara.
 Peninjauan kembali oleh jaksa @5404 | Putusan MK 20/PUU-XXI/2023 menyatakan kewenangan jaksa mengajukan peninjauan kembali dalam UU Kejaksaan tidak lagi mempunyai kekuatan hukum mengikat. Peninjauan kembali tetap menjadi hak terpidana atau ahli warisnya.
 Mutasi, rotasi, dan promosi @1505 | Perpindahan jabatan atau tempat tugas pegawai Kejaksaan menurut kebutuhan organisasi, pola karier, dan sistem merit. Dalam praktik dikenal tour of duty (berpindah jabatan) dan tour of area (berpindah wilayah), sehingga kenaikan jenjang biasanya disertai pindah satuan kerja. Pelaksana tugas tidak otomatis didefinitifkan di kursi yang sama.
 Pelaksana tugas (Plt.) @2401 | Pejabat yang menjalankan tugas jabatan yang kosong berdasarkan mandat. Ia memimpin pekerjaan sehari-hari, tetapi tidak berwenang mengambil keputusan strategis yang mengubah organisasi, kepegawaian, atau anggaran (UU 30/2014).
@@ -225,6 +230,15 @@ Pengawasan lapas @3501 | Lembaga pemasyarakatan diatur UU 22/2022. Petugas yang 
 Pemberitahuan konsuler @5252 | Warga negara asing yang ditahan, bila memintanya, berhak agar perwakilan konsuler negaranya diberi tahu tanpa ditunda. Hak ini berlaku juga bagi orang asing yang tidak punya kekebalan.
 Bukti yang diperoleh secara tidak sah @4202 | Keterangan yang diperoleh dengan paksaan atau tindakan yang melanggar hukum acara dapat dikesampingkan hakim, dan pelanggarannya harus dipertanggungjawabkan.
 Perwalian dan agen pendaftar @6303 | Di yurisdiksi kerahasiaan, perwalian dan perusahaan didaftarkan melalui agen. Data agen pendaftar sering menjadi pintu untuk menelusuri pemilik manfaat.
+Visum et repertum @1206 | Keterangan tertulis dokter tentang luka atau keadaan tubuh seseorang, dibuat atas permintaan penyidik dan dipakai sebagai alat bukti surat.
+Pita cukai @2106 | Tanda pelunasan cukai yang dilekatkan pada barang seperti rokok dan minuman beralkohol. Rokok yang dijual tanpa pita disebut rokok polos.
+Mediasi @2407 | Perundingan di pengadilan yang dipandu mediator sebelum gugatan perdata diperiksa. Bila berhasil, hasilnya dituangkan dalam akta perdamaian.
+Hukum yang hidup dalam masyarakat @2506 | Hukum adat yang diakui KUHP (Pasal 2) sepanjang berlaku di tempat itu, ditetapkan dengan peraturan daerah, dan sejalan dengan Pancasila serta hak asasi manusia.
+Pertambangan rakyat @2507 | Penambangan skala kecil oleh penduduk setempat atau koperasi dengan izin pertambangan rakyat, di dalam wilayah yang ditetapkan pemerintah.
+Koneksitas @3406 | Pemeriksaan perkara yang dilakukan bersama oleh orang sipil dan prajurit. Penyidikannya dilakukan tim bersama, dan pada dasarnya diadili di peradilan umum (Pasal 170–172 KUHAP 2025).
+Asisten Pidana Militer @3406 | Pejabat di Kejaksaan Tinggi yang mengoordinasikan penuntutan perkara koneksitas bersama polisi militer dan oditur. Di pusat ada Jaksa Agung Muda Pidana Militer.
+Pelanggaran HAM yang berat @5406 | Genosida dan kejahatan terhadap kemanusiaan. Komnas HAM menyelidiki; Jaksa Agung menyidik dan menuntut (UU 26/2000).
+Kejahatan ganda @6306 | Asas bahwa bantuan hukum antarnegara diberikan bila perbuatannya merupakan tindak pidana di kedua negara.
 @@END
 
 @@REF
@@ -264,4 +278,10 @@ UU 21/2007 @3602 | Pemberantasan Tindak Pidana Perdagangan Orang | Pelindungan d
 UU 31/2004 jo. UU 45/2009 @3601 | Perikanan | Penyidikan dan penuntutan perkara perikanan, pembebasan kapal dengan uang jaminan (Pasal 104), serta lelang, penyerahan kepada nelayan atau koperasi, dan pemusnahan benda sitaan atau rampasan.
 PMK 122/2023 @3603 | Petunjuk Pelaksanaan Lelang | Tata cara lelang negara, nilai limit, uang jaminan, dan pihak yang dilarang ikut lelang, antara lain tereksekusi dan terpidana atas barangnya sendiri (Pasal 22).
 PMK 145/PMK.06/2021 jo. PMK 162/2023 @3601 | Pengelolaan Barang Rampasan Negara | Penyelesaian barang milik negara yang berasal dari barang rampasan: lelang, penetapan status penggunaan, hibah, dan pemusnahan.
+UU 23/2004 @1206 | Penghapusan Kekerasan dalam Rumah Tangga | Kekerasan fisik yang menimbulkan luka bukan delik aduan; hanya kekerasan ringan antara suami istri yang merupakan delik aduan (Pasal 51 jo. Pasal 44 ayat (4)). Keterangan saksi korban cukup bila disertai satu alat bukti sah lain (Pasal 55).
+UU 5/1990 jo. UU 32/2024 @1306 | Konservasi Sumber Daya Alam Hayati dan Ekosistemnya | Larangan menangkap, memelihara, mengangkut, dan memperdagangkan satwa dilindungi, dengan ancaman pidana yang diperberat sejak 2024.
+UU 11/1995 jo. UU 39/2007 jo. UU 7/2021 @2106 | Cukai | Barang kena cukai tanpa pita, sanksi administratif, dan penghentian penyidikan untuk kepentingan penerimaan negara (Pasal 64; tata caranya dalam PP 54/2023).
+UU 24/2011 @2407 | Badan Penyelenggara Jaminan Sosial | Pemberi kerja wajib memungut iuran pekerja dan menyetorkannya (Pasal 19); pelanggarannya dapat dipidana (Pasal 55).
+UU 4/2009 sebagaimana terakhir diubah UU 2/2025 @2507 | Pertambangan Mineral dan Batubara | Penambangan tanpa izin (Pasal 158), penadahan hasil tambang (Pasal 161), serta wilayah dan izin pertambangan rakyat.
+UU 26/2000 @5406 | Pengadilan Hak Asasi Manusia | Penyelidikan pelanggaran HAM berat oleh Komnas HAM; penyidikan dan penuntutannya oleh Jaksa Agung (Pasal 21 dan 23).
 @@END

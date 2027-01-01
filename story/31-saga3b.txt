@@ -6,6 +6,7 @@
 @@CAST
 fikri | Fikri Ramadhan | FR | Mahasiswa · Koordinator Aksi Lembah Hijau | Mahasiswa · Tersangka | #9fc0d8 | short | Suaranya di atas mobil komando jauh lebih besar daripada tubuhnya.
 galang | Galang Prakoso | GP | "Si Jam" · Mantan juru ledak kontraktor tambang | Pelaku Bom | #85796a | short beard | Orang yang membayarnya tidak pernah tahu nama aslinya.
+bima | Bima Ardana | BA | Kolonel · Asisten Pidana Militer Kejati Nusa Karya | Aspidmil | #8d9a7c | suit short | Dua puluh enam tahun berseragam loreng. Di kejaksaan ia memakai jas, dan berdirinya tetap sama.
 @@END
 
 // ---------------------------------------------------------------------
@@ -56,6 +57,10 @@ merpati @surat: "Jangan biarkan dia naik mobil itu."
 > Kamu meletakkan surat itu di laci, di atas surat-surat merpati sebelumnya. Kamu tidur gelisah dan bermimpi tentang mobil hitam yang tidak berhenti.
 ! Peringatan ancaman, sekalipun samar, sebaiknya diteruskan kepada pihak yang terancam dan aparat pengamanan.
 < narrator: Kamu menekan nomornya, lalu membatalkannya sebelum tersambung. Sudah hampir tengah malam. Ia pasti sudah tahu.
+* [5 baru i+1] Ikuti sendiri mobil Endah dari belakang besok pagi, tanpa memberi tahu siapa pun.
+> Dua jam kamu menjaga jarak tiga mobil. Di persimpangan, pengawalnya menghentikanmu dan meminta surat kendaraan. Endah menurunkan kaca sebentar. "Kalau mau mengantar, duduk di depan."
+! Mengawal tanpa memberi tahu justru membingungkan petugas pengamanan. Peringatan berguna bila sampai kepada orang yang bisa mengatur perlindungan.
+< endah: Lain kali ketuk pintu, {nama}. Jangan kaca belakang.
 
 === 3300 | Sehari sebagai Wakil
 @place Kejati Nusa Karya · Ruang Wakil Kepala Kejaksaan Tinggi
@@ -180,6 +185,10 @@ narrator: Tanjung Sela. Sungai merah. Smelter. Benang yang kamu tinggalkan tiga 
 < maya: Jadi kita tulis apa, Pak?
 < you: Tulis saja asal-usulnya masih didalami.
 < maya: Itu artinya kita berhenti menggali.
+* [6 baru l+1 +b_bahan_peledak] Minta ketiga mahasiswa diperiksa ulang: dari mana mereka mendapat bahan itu, siapa yang menjual, dan kapan.
+> Ketiganya memberi tiga jawaban yang berbeda, dan semuanya keliru menyebut warnanya. Yang termuda akhirnya berkata, "Bapak mau saya jawab yang mana?"
+! Pemeriksaan ulang dapat menunjukkan bahwa pengakuan itu janggal. Jawaban tentang asal bahannya sendiri ada di catatan gudang, tidak di kepala tersangka.
+< maya: Mereka bahkan tidak bisa berbohong dengan benar, Pak.
 sari: Saya tidak minta melihat wajahnya, Pak. Saya minta melihat barang-barangnya. Dua puluh tahun saya mencatat barang orang lain. Biarkan saya yang mencatat barang Bu Endah.
 ? Sari meminta izin ikut membantu tim identifikasi korban di rumah sakit.
 * [10 i+1 ->3351] Izinkan, sebagai perwakilan Kejati yang mendampingi dr. Yohanes.
@@ -192,6 +201,10 @@ sari: Saya tidak minta melihat wajahnya, Pak. Saya minta melihat barang-barangny
 ! Pertimbangan psikologis wajar, tetapi orang yang mengenal korban kadang menyadari detail yang terlewat.
 < you: Biar tim identifikasi saja, Mbak Sari. Pulanglah.
 < sari: Pulang ke mana, Pak? Orang yang biasanya saya lapori kalau sudah sampai rumah, itu beliau.
+* [6 baru l+1] Izinkan, tetapi hanya sampai ruang tunggu, supaya ia bisa menemani keluarga Bu Endah.
+> Keluarganya dua orang, dan keduanya lebih tenang daripada Sari. Ia menghitung ubin, kursi, dan orang yang keluar dari pintu itu. Yang ingin ia hitung ada di balik pintu itu.
+! Mendampingi keluarga korban itu pantas. Orang yang hafal barang milik korban lebih berguna bila dilibatkan dalam pencatatannya.
+< sari: Ubinnya seratus dua belas, Pak. Satu retak.
 
 === 3351 | Identifikasi
 @branch 3302
@@ -221,6 +234,10 @@ forensik: Data gigi sah sebagai data primer, Pak. Tapi saya tidak suka kebetulan
 ! Prosedur yang sah memang cukup secara hukum, tetapi kejanggalan yang nyata layak dicatat dan ditelusuri.
 < you: Kita cukupkan di sini, Dok. Beliau berhak dimakamkan.
 < sari: Beliau juga berhak dihitung dengan benar, Pak.
+* [5 baru l-1 +b_dvi_ragu] Tunda pemakamannya, dan umumkan kepada pers bahwa identitas korban masih diragukan.
+> Sore itu juga semua stasiun televisi memasang foto Endah dengan tanda tanya di sebelahnya. Kakak sepupunya menelepon. Ia tidak marah. Ia hanya bertanya apa yang harus ia katakan kepada tetangga.
+! Keraguan perlu dicatat dan diuji dengan pembanding lain. Mengumumkannya sebelum ada hasil melukai keluarga dan memberi tahu pelaku apa yang sedang dicurigai.
+< forensik: Saya bilang mencatat, Pak. Bukan menyiarkan.
 
 === 3303 | Kotak Nomor 1147
 @place Bank Pemerintah Cabang Bandar Karya · Ruang Kotak Deposit
@@ -318,6 +335,10 @@ galang: Saya tidak menunggu apa-apa, Pak. Saya ini jam. Orang lain yang memutar.
 > Galang memberi keterangan sebagian. Pada malam keempat, ia ditemukan tak sadarkan diri karena "keracunan makanan". Ia selamat, tetapi berhenti bicara.
 ! Tersangka kunci yang terancam perlu perlindungan khusus. Keterangan yang terputus karena ancaman merugikan pembuktian.
 < galang: Di sel biasa ada empat puluh orang, Pak. Bapak kenal berapa?
+* [6 baru l+1 +b_target_kedua +galang_ditangkap +galang_bersaksi] Periksa ia malam ini sampai pagi tanpa jeda, sebelum pemberi bayarannya sempat bergerak.
+> Sampai subuh Galang menjawab semuanya dengan suara yang sama datarnya. Pengacaranya mencatat jam mulai, jam selesai, dan jumlah gelas air: satu.
+! Kecepatan bisa penting, tetapi pemeriksaan tanpa istirahat memberi alasan untuk menyerang keabsahan keterangannya. Perlindungan dan rekaman lebih tahan lama.
+< galang: Saya terbiasa begadang, Pak. Yang kelihatan lelah Bapak.
 galang: Minggu lalu waktu diserang, jam kiri saya pecah. Yang kanan masih jalan. Lucu, ya? Yang mati waktu di sini.
 ?? Galang mencatat hidupnya dengan jam kanan. Baris terakhir di kertasnya luntur kena keringat, dan jam kirinya hilang. Pukul berapa, menurut waktu ibu kota, seseorang mengirim rute baru mobil Endah?
 # Catatan waktu Galang, hari pengeboman
@@ -352,6 +373,14 @@ narrator @-: Tujuh puluh dua menit. Kamu menuliskannya di telapak tangan, kebias
 < you: Yang bisa kita buktikan dulu.
 < maya: Yang tidak bisa?
 < you: Kita tidur dengannya.
+* [3 baru l-1 +rute_bocor_jakarta] Tanyakan langsung di grup pimpinan: siapa saja yang mengetahui rute itu sebelum hari Kamis?
+> Sebelas orang membaca pesanmu dalam satu menit. Tidak ada yang menjawab. Besok paginya, dua orang dari ibu kota menelepon untuk menanyakan kesehatanmu.
+! Pertanyaan terbuka kepada semua orang yang mungkin terlibat hanya memperingatkan pelakunya. Kebocoran ditelusuri diam-diam lewat data.
+< maya: Ada satu yang membaca, lalu keluar dari grup, Pak. Lalu masuk lagi.
+* [6 baru l+1] Laporkan kebocoran rutenya ke pengawasan pusat, dan minta mereka yang mencarinya.
+> Pengawasan pusat membalas dengan nomor laporan dan ucapan duka cita. Tiga bulan kemudian nomor laporannya berubah, karena petugas yang menanganinya dipindahkan.
+! Dugaan kebocoran oleh aparat memang wewenang pengawasan. Jejak nomor teleponnya tetap perlu diamankan lebih dulu oleh penyidik, karena data operator tidak disimpan selamanya.
+< maya: Petugas barunya ramah, Pak. Ia bertanya siapa Bu Endah.
 
 // ---------------------------------------------------------------------
 @@ACT 15 | Jaringan Tunas | Kursi yang terasa pinjaman, dan peta yang memenuhi satu dinding | Pelaksana Tugas Kepala Kejaksaan Tinggi · Muda Pati Jaksa · Kejati Nusa Karya
@@ -437,6 +466,10 @@ narrator [?rute_bocor_jakarta]: Kamu teringat daftar pendek di berkas Galang, ya
 ! Penggunaan kekuatan adalah pilihan terakhir, sesudah perundingan. Pimpinan yang memaksakan waktu kepada komandan di lapangan ikut menanggung akibatnya.
 < maya: Komandannya minta empat puluh menit, Pak.
 < you: Dia dapat empat.
+* [6 baru l+1 +wibisono_tertangkap] Kepung vilanya, putus listrik dan airnya, lalu tunggu sampai ia keluar sendiri.
+> Ia keluar pukul tujuh malam, rapi, dengan sepatu yang disemir. Cerobong vilanya berasap sejak pagi. Yang tersisa di perapian: engsel koper dan empat cincin map.
+! Mengepung tanpa kekerasan itu aman. Lamanya waktu perlu diputuskan oleh komandan taktis, karena bukti di dalam bisa habis selagi semua orang menunggu.
+< wibisono: Maaf lama. Pekarangannya ramai, saya tidak enak kalau keluar belum mandi.
 narrator @wibisono: Mereka membawa Wibisono turun ke pos komando, masih berpiyama, dengan selimut darurat berwarna perak di bahunya. Maya berjalan di belakangnya, membawa koper itu dengan dua tangan. Rompinya sudah miring. Ia tidak apa-apa. Kamu memeriksanya dua kali.
 wibisono [?wibisono_tertangkap]: Ah. Pak Kasi. Maaf, sudah Plt. Kajati, ya. Saya sebetulnya mau menelepon Anda. Orang-orang di depan itu bukan menjaga saya, Pak. Mereka menunggu perintah.
 
@@ -461,6 +494,10 @@ maya: Pak! Turun! Mereka tahu mobil Bapak yang mana!
 > Kamu berlari tiga langkah. Langkah keempat tidak pernah ada.
 ! Mengejar buronan di bawah tembakan tanpa perlindungan adalah keputusan yang tidak dapat dibenarkan, sepenting apa pun perkaranya.
 < maya: Pak, jangan!
+* [3 baru t+5 +selamat_bukit_pinus +wibisono_tertangkap] Nyalakan mesin dan putar balik sekencang mungkin. Mobil yang bergerak lebih sulit dibidik.
+> Ban kiri belakang pecah sebelum mobil sempat berputar penuh. Mobilmu berhenti melintang di jalan, tepat di jalur tim taktis yang hendak maju. Mereka butuh empat menit lebih lama untuk sampai ke vila.
+! Bergerak tanpa mengetahui posisi penembak berbahaya dan dapat menghalangi tim di lapangan. Berlindung, lalu mundur atas aba-aba, adalah pilihan yang lebih aman.
+< maya: Diam di tempat, Pak! Diam!
 @place Bukit Pinus · Pos Komando
 @time Pukul 05.40
 narrator: Kabut mulai menipis. Penembak itu duduk di bak mobil taktis dengan bahu dibebat, belum tiga puluh tahun. Di ranselnya ada nasi bungkus yang belum dibuka, dan foto mobilmu, dicetak di kertas foto yang bagus.
@@ -524,6 +561,7 @@ wibisono: Satu lagi, Pak. Gratis. Saya pernah bertemu Merpati. Sekali, enam tahu
 @focus Praperadilan atas penetapan tersangka: minimal dua alat bukti yang sah.
 @note Gubernur Surya Atmaja ditetapkan tersangka dan mengajukan praperadilan. Hakim tunggal menguji apakah penetapan tersangka didasarkan pada minimal dua alat bukti yang sah.
 @puzzle Alat bukti mana yang paling kokoh di hadapan hakim praperadilan?
+@debat hadi | hakim praperadilan | praperadilan_mengena
 narrator: Ruang sidang praperadilan penuh. Pendukung Gubernur memakai kaus putih bertuliskan "Nusa Karya Berdaulat". Hadi Prasetyo duduk di kursi kuasa pemohon. Kali ini kamu yang tidak terkejut.
 hadi: Yang Mulia, penetapan tersangka klien kami didasarkan pada USB dari kotak deposit almarhumah, rekaman dari buronan, dan keterangan juru ledak. Semuanya bermasalah.
 hadi: Dan saya ingin bertanya kepada termohon: bagaimana USB itu diperoleh? Siapa yang membuka kotaknya? Dengan berita acara apa?
@@ -533,6 +571,51 @@ narrator [?usb_disembunyikan]: Kamu merasakan keringat dingin. USB itu pernah te
 you: Yang Mulia, pemohon menghabiskan empat puluh menit membahas bagaimana bukti itu ditemukan. Ia belum memakai satu menit pun untuk mengatakan isinya keliru.
 hadi: Karena itu bukan pokok praperadilan, Yang Mulia. Rekan saya tentu tahu.
 you: Saya tahu. Saya hanya ingin publik di belakang kita juga tahu.
+narrator @hadi: Hakim mengetuk sekali dan memberi kedua pihak waktu saling menanggapi. Hadi tidak berdiri. Orang yang yakin tidak perlu meninggikan badan.
+hadi: Empat hari, Yang Mulia. Rekaman itu diterima hari Senin, dan hari Jumat klien kami sudah tersangka. Kalau itu bukan tergesa-gesa, saya kehabisan kata.
+?d Hadi menyebut penetapan tersangka itu tergesa-gesa. Apa jawabanmu?
+* [5 #hukum] Jelaskan bahwa undang-undang hanya mensyaratkan jumlah dan keabsahan alat bukti, bukan berapa lama penyidik harus berpikir.
+> Hakim mengangguk kecil. Benar, dan kering. Di barisan belakang, kaus-kaus putih tetap menghitung sampai empat.
+! Praperadilan menguji apakah ada minimal dua alat bukti yang sah. Jarak waktu tidak diatur, tetapi membiarkan kesan tergesa-gesa tanpa jawaban melemahkan kepercayaan hakim.
+< hadi: Jadi benar, empat hari. Terima kasih, Saudara Termohon.
+* [10 #bukti i+1] Serahkan surat perintah penyidikannya. Terbit sebelas minggu sebelum rekaman itu datang, dengan dua puluh enam saksi yang sudah diperiksa.
+> Surat itu berpindah dari tanganmu ke panitera, dari panitera ke hakim. Hakim membaca tanggalnya, lalu membacanya sekali lagi, sedikit lebih keras.
+! Dokumen bertanggal menjawab tuduhan tergesa-gesa lebih baik daripada penjelasan. Rangkaian penyidikan dapat dilihat dari surat perintah dan berita acaranya.
+< you: Yang berumur empat hari hanya rekamannya, Yang Mulia. Perkaranya sudah bisa berjalan sendiri waktu rekaman itu lahir.
+* [1 #gertak l-1] Balas bahwa kliennya juga butuh empat hari untuk membuat ribuan tenda bantuan menghilang dari gudang.
+> Kaus-kaus putih berdiri serempak. Hakim menunggu mereka duduk, lalu menunggumu, dan kamu tidak punya lanjutannya.
+! Praperadilan tidak memeriksa pokok perkara. Menyindir perbuatan yang belum diadili membuat penuntut tampak sudah menghukum.
+< hadi: Mohon dicatat, Yang Mulia. Termohon sudah menjatuhkan putusan.
+hadi: Baik. Dua saksi, kata termohon. Galang menunjuk Wibisono, Wibisono menunjuk Galang. Itu bukan dua kesaksian, Yang Mulia. Itu satu cerita yang berjalan bolak-balik.
+?d Hadi menyebut dua saksimu hanya saling mengulang satu cerita. Apa jawabanmu?
+* [2 #rasa] Ingatkan sidang bahwa di Simpang Lima ada orang-orang yang tidak bisa lagi bersaksi, karena kedua orang itu.
+> Ruangan menjadi sangat sunyi. Hakim ikut menunduk. Sesudah itu ia bertanya dengan hati-hati apakah termohon akan menjawab pokok keberatannya.
+! Duka para korban nyata, tetapi tidak menjawab apakah kedua keterangan itu berdiri sendiri-sendiri.
+< hadi: Saya juga berduka, Yang Mulia. Sungguh. Tetapi pertanyaan saya belum dijawab.
+* [10 #logika l+1] Keduanya diperiksa di dua gedung, pada dua hari berbeda, dan menyebut angka yang sama sampai ke rupiah terakhir. Angka itu juga ada di mutasi bank.
+> Hadi berhenti menulis. Cerita bisa disepakati dua orang. Angka di mutasi bank tidak ikut rapat.
+! Keterangan saksi menjadi kuat bila bersesuaian satu sama lain dan dengan alat bukti lain yang tidak mungkin diatur para saksi.
+< you: Kalau ini satu cerita yang berjalan bolak-balik, Yang Mulia, berarti banknya ikut mengarang.
+* [5 #akui] Akui bahwa keterangan keduanya memang saling bergantung, lalu minta hakim menilainya bersama alat bukti yang lain.
+> Hakim menghargai pengakuan itu dan mencatatnya di kolom Hadi. Kata "yang lain" ditulisnya dengan tanda tanya.
+! Mengakui kelemahan itu baik, tetapi harus segera disambung dengan bukti penguatnya, bukan dijanjikan saja.
+< hadi: Saya setuju dengan termohon, Yang Mulia. Jarang-jarang.
+hadi: Terakhir, Yang Mulia, dan ini bukan soal pribadi. Penyidikan ini dikendalikan seorang pelaksana tugas. Kursinya pinjaman. Bolehkah orang yang kursinya pinjaman menetapkan seorang gubernur sebagai tersangka?
+?d Hadi mempersoalkan statusmu sebagai pelaksana tugas. Apa jawabanmu?
+* [10 #hukum l+1] Yang menetapkan tersangka adalah penyidik dengan surat perintah yang sah, bukan kursi pimpinannya. Kalau besok kursi ini berganti orang, surat itu tetap berlaku.
+> Hakim membuka buku acaranya, menemukan pasalnya, dan menutupnya lagi. Hadi mencoret satu baris di catatannya sendiri.
+! Penetapan tersangka adalah kewenangan penyidik berdasarkan alat bukti. Status pelaksana tugas pada pimpinan kantor tidak membatalkan tindakan penyidik yang mempunyai surat perintah.
+< you: Kursi saya memang pinjaman, Rekan Hadi. Semua kursi di gedung itu pinjaman. Yang menetap cuma berkasnya.
+* [5 #bukti] Tunjukkan surat penunjukanmu sebagai pelaksana tugas, lengkap dengan nomor, tanggal, dan tanda tangan Jaksa Agung.
+> Suratnya sah, dan tidak ada yang meragukannya sejak awal. Pertanyaan Hadi bergeser sedikit dan tetap berdiri.
+! Membuktikan keabsahan penunjukan itu perlu, tetapi yang dipersoalkan adalah siapa yang berwenang menetapkan tersangka.
+< hadi: Saya tidak bilang suratnya palsu, Yang Mulia. Saya bilang kursinya pinjaman.
+* [2 #tanya] Tanyakan balik kepadanya siapa menurutnya yang pantas duduk di kursi itu, sesudah pemiliknya tewas di depan kantornya sendiri.
+> Hadi menundukkan kepala, lama, dan sungguh-sungguh. Ia mengenal Endah lebih lama daripada kamu. Lalu ia berkata pelan bahwa itu bukan jawaban, dan ia benar.
+! Pertanyaan balik yang lahir dari luka pribadi mudah dimengerti, tetapi membuat keberatan lawan tidak terjawab.
+< hadi: (pelan) Jangan pakai namanya untuk itu. Beliau tidak akan suka.
+narrator @- [?praperadilan_mengena]: Hakim menggeser berkas pemohon ke pinggir meja dan menarik berkasmu ke tengah. Gerakannya kecil. Semua wartawan di ruangan itu melihatnya.
+narrator @- [!praperadilan_mengena]: Hakim membuat catatan panjang di berkas pemohon. Kali ini alat buktimu yang harus bicara lebih keras daripada kamu.
 ? Bukti apa yang kamu tonjolkan di praperadilan?
 * [10 i+2 ?b_rekaman_gubernur ?b_peta_tunas +gubernur_tersangka_sah] Rekaman Gubernur yang sudah diuji, aliran dana dari PPATK, dan keterangan saksi, masing-masing dengan bukti cara perolehannya.
 > Hakim praperadilan menolak permohonan Gubernur. Hadi membereskan berkasnya dengan tenang. "Babak pertama untuk Anda, Pak Plt. Ini pertandingan panjang."
@@ -547,9 +630,63 @@ you: Saya tahu. Saya hanya ingin publik di belakang kita juga tahu.
 > Hadi membongkar kredibilitas keduanya: seorang pembunuh bayaran dan seorang buronan. Hakim mengabulkan sebagian permohonan. Penetapan tersangka harus diulang dengan bukti baru.
 ! Keterangan saksi pelaku perlu dikuatkan bukti lain. Bergantung hanya pada keterangan orang yang kredibilitasnya mudah diserang berisiko di praperadilan.
 < hadi: Saksi yang mana, Pak? Yang membunuh atau yang buron?
+* [6 baru +gubernur_tersangka_sah] Kelengkapan penyidikannya: surat perintah, pemberitahuan, daftar bukti, dan berita acara gelar perkara, semuanya bertanggal.
+> Hakim memeriksa tanggalnya satu per satu, lalu menolak permohonan itu. Pertimbangannya setengah halaman. Kalimat terakhirnya: "Kekuatan buktinya akan diuji di tempat lain."
+! Praperadilan menguji sah tidaknya prosedur dan ada tidaknya dua alat bukti. Administrasi yang rapi sangat membantu, tetapi bukti dan cara memperolehnya tetap menjadi intinya.
+< hadi: Tanggalnya lengkap semua. Jarang saya lihat. Saya hampir terharu.
+* [1 baru l-2 +gubernur_lolos_praperadilan] Penderitaan warganya: tujuh anak, tenda yang tidak pernah tiba, dan lembah yang tertimbun. Hakim juga manusia.
+> Hakim melepas kacamatanya dan mendengarkan sampai selesai. Lalu ia bertanya surat mana yang membuktikan penetapan tersangkanya sah. Kamu mencari di mapmu, dan semua orang menunggu.
+! Praperadilan tidak memeriksa kesalahan maupun akibat perbuatan. Yang diuji adalah prosedur dan kecukupan alat bukti.
+< hadi: Saya juga menangis mendengarnya, Yang Mulia. Saya mohon permohonan kami dikabulkan.
+hadi [?praperadilan_mengena]: Tadi saya menyiapkan tiga pertanyaan supaya Anda marah. (membereskan pulpennya satu per satu) Anda malah menjawabnya. Merepotkan.
 hadi: Boleh saya bertanya sesuatu di luar tugas? Bu Endah itu, apakah ia pernah kalah di praperadilan?
 you: Tidak pernah.
 hadi: Pernah, sekali. Waktu masih sangat muda. Bukan praperadilan, tapi ia menang, dan itu lebih buruk. Beliau sendiri yang bilang begitu kepada saya. Tidak pernah mau menjelaskan.
+
+=== 3406 | Dua Seragam
+@place Kejati Nusa Karya · Ruang Kepala Kejaksaan Tinggi
+@time Tahun 10 · Bulan ke-9
+@bg office
+@focus Perkara koneksitas: satu kejahatan yang dilakukan bersama oleh orang sipil dan prajurit.
+@note Bahan peledak tambang yang dipakai jaringan Tunas ternyata dicuri dari gudang yang dijaga bersama. Pelakunya satu bintara dan dua pegawai sipil, dengan dua berkas di dua tempat.
+narrator @bima: Kolonel Bima Ardana datang lima menit lebih awal dengan jas hitam, dan baru duduk sesudah kamu duduk. Ia Asisten Pidana Militer: perwira yang bekerja di dalam kejaksaan, untuk perkara yang pelakunya memakai dua macam seragam.
+bima: Seratus empat puluh kilogram bahan peledak tambang, Pak. Hilang sedikit-sedikit selama dua tahun. Satu bintara gudang, dua pegawai sipil kontraktor. Bertiga mereka makan siang di warung yang sama setiap Kamis.
+maya: Penyidik polisi sudah memberkas yang sipil. Polisi militer memberkas yang bintara. Dua berkas, dua pengadilan, satu peledak.
+bima: Saya pernah melihat yang seperti ini. Di sidang yang satu, semuanya salah tentara. Di sidang yang satu lagi, semuanya salah orang sipil. (merapikan ujung kertasnya) Bulan berikutnya mereka makan siang bertiga lagi.
+? Satu kejahatan, tiga pelaku, dua macam seragam. Bagaimana perkara itu ditangani?
+* [10 i+2 l+2 +koneksitas_jalan] Jadikan satu perkara koneksitas: tim penyidik bersama, dan disidangkan di peradilan umum karena korbannya warga sipil.
+> Tim itu rapat pertama kali di ruanganmu: polisi, polisi militer, oditur, dan jaksa. Selama sepuluh menit mereka berdebat tentang siapa yang duduk di mana. Bima menyelesaikannya dengan mengangkat semua papan nama dari meja.
+! Tindak pidana yang dilakukan bersama oleh orang sipil dan prajurit diperiksa sebagai perkara koneksitas (Pasal 170–172 KUHAP 2025). Pada dasarnya diadili di peradilan umum, kecuali titik berat kerugiannya pada kepentingan militer.
+< bima: Satu berkas, Pak. Jadi nanti mereka cuma bisa saling menyalahkan di depan hakim yang sama.
+* [5] Biarkan dua berkas berjalan di dua pengadilan, tetapi samakan jadwalnya supaya keterangan mereka bisa dicocokkan setiap minggu.
+> Jadwalnya sama selama tiga minggu, sampai satu hakim cuti. Sesudah itu setiap sidang selalu menunggu kutipan dari sidang yang lain.
+! Pemisahan berkas diperbolehkan, tetapi pembuktiannya rawan saling bertentangan. Mekanisme koneksitas dibuat justru untuk mencegah itu.
+< maya: Saya jadi kurir di antara dua ruang sidang, Pak. Sepatunya saya ganti dulu.
+* [2 i-1 l-2] Tarik semuanya ke penyidik Kejati. Peledaknya membunuh orang sipil, jadi bintaranya ikut kita juga.
+> Panglima daerah mengirim surat satu halaman. Isinya tiga pasal dan satu salam. Berkasnya kembali ke dua tempat semula, kali ini tanpa ada yang mau saling menelepon.
+! Kejaksaan tidak dapat begitu saja mengambil alih penyidikan terhadap prajurit aktif. Jalannya melalui tim koneksitas yang melibatkan polisi militer dan oditur.
+< bima: (lama) Boleh saya menyarankan jalan yang ada pasalnya, Pak?
+@place Kejati Nusa Karya · Ruang Pemeriksaan Khusus
+@time Dua minggu kemudian
+narrator @bima: Bintara gudang itu duduk tegak seperti sedang difoto. Ia menjawab semua pertanyaan dengan "siap", sampai Bima mencopot jasnya, menyampirkannya di kursi, dan bertanya berapa umur anaknya.
+maya: Ia menunjuk foto Galang, Pak. Katanya orang itu yang selalu membeli. Bayarnya tunai, dan setiap kali pergi selalu melihat jam di tangan kiri, lalu jam di tangan kanan.
+bima: Komandan satuannya menelepon saya. Orangnya baik, kami satu angkatan. Ia minta bintaranya diselesaikan di dalam saja. Disiplin, pindah tugas, selesai. "Nama baik satuan", katanya.
+you: Menurut Kolonel?
+bima: Saya dua puluh enam tahun menjaga nama baik satuan, Pak. Yang merusaknya tidak pernah pengadilan.
+? Komandannya minta bintara itu diselesaikan di dalam satuan saja. Apa jawabanmu?
+* [5 i+1] Balas dengan surat resmi bahwa hukum berlaku sama untuk semua, lalu teruskan perkaranya tanpa perlu bertemu siapa pun.
+> Suratmu benar dari baris pertama sampai terakhir. Sejak itu setiap permintaan data ke satuan itu dijawab tepat pada hari terakhir, dan selalu kurang satu halaman.
+! Menolak intervensi adalah sikap yang benar. Kerja sama dengan atasan yang berhak menghukum tetap dibutuhkan selama penyidikan koneksitas berjalan.
+< bima: Saya antarkan suratnya sendiri, Pak. Supaya ada yang duduk bersamanya waktu ia membacanya.
+* [1 i-4 l-1] Setujui khusus untuk bintaranya. Dua pegawai sipil sudah cukup untuk menjelaskan ke mana peledak itu pergi.
+> Di sidang, dua pegawai sipil itu bertanya kepada hakim siapa yang memegang kunci gudangnya. Tidak ada yang bisa menjawab, karena orangnya sudah dipindahkan ke pulau lain.
+! Mengeluarkan satu pelaku dari perkara demi nama baik lembaga berarti menyembunyikan fakta dan merusak pembuktian terhadap yang lain.
+< bima: Siap. (memakai jasnya kembali, sampai kancing paling atas)
+* [10 i+2 l+2 +gudang_dibenahi] Datangi komandannya bersama Bima. Serahkan salinan buktinya, dan tawarkan satuannya yang pertama mengumumkan bahwa gudangnya sudah dibenahi.
+> Komandan itu membaca berkasnya sambil berdiri. Dua hari kemudian ia mengumumkan sendiri pencurian di gudangnya, nama pelakunya, dan kunci barunya. Koran menulis satu kalimat tentang pencurian itu dan tiga paragraf tentang keberaniannya.
+! Menghormati lembaga lain tidak berarti mengikuti permintaannya. Keterbukaan lebih menjaga kehormatan satuan daripada penyelesaian diam-diam.
+< you: Kalau kita yang mengumumkan, itu aib. Kalau beliau yang mengumumkan, itu kepemimpinan. Berkasnya sama.
+bima: Setiap perkara begini selesai, saya ditanya orang, saya ini tentara atau jaksa. (di pintu, sudah berdiri tegak lagi) Saya jawab, saya orang yang menandatangani dua-duanya.
 
 === 3405 | Di Bawah Foto Endah
 @place Kejati Nusa Karya · Aula Utama
@@ -731,7 +868,7 @@ Kamu memimpin Kejati yang kehilangan pemimpinnya, dan membuatnya berdiri lagi. T
 @place Kejati Nusa Karya · Ruang Barang Bukti
 @time Tiga tahun kemudian
 epi narrator: Sidang Gubernur Surya Atmaja sudah sampai ke tingkat kasasi. Fotonya masih tergantung di dua kantor camat. Setiap kali diturunkan, ada yang memasangnya lagi malam-malam.
-epi sari: Bapak pensiun besok, jadi ini harus Bapak putuskan hari ini. (membuka brankas kecil, mengeluarkan satu map) Berkas identifikasi Bu Endah. Saya simpan terpisah. Bapak tahu kenapa.
+epi sari: Besok Bapak serah terima jabatan, jadi ini harus Bapak putuskan hari ini. (membuka brankas kecil, mengeluarkan satu map) Berkas identifikasi Bu Endah. Saya simpan terpisah. Bapak tahu kenapa.
 epi you: Sikat gigi.
 epi sari: Sikat gigi. Dikirim asisten rumah tangga yang tidak pernah ada di daftar gaji mana pun. (tidak menyerahkan mapnya, tidak juga menyimpannya) Kalau saya kirim ke Jakarta, orang akan bilang saya gila. Kalau saya simpan, saya yang akan gila.
 epi narrator: Kalian berdua memandang map itu. Di lobi, foto Endah menghadap ke pintu masuk, seperti sedang menunggu seseorang datang terlambat.

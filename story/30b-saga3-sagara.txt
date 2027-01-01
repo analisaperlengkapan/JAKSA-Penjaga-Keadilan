@@ -47,7 +47,7 @@ nakhoda | Nakhoda | NK | Nakhoda MV Selat Mutiara | MV Selat Mutiara | #7f8b96 |
 @puzzle Apa yang tidak bisa diganti dari sebuah kapal?
 @place Kejati Kepulauan Sagara · Ruang Wakil Kepala Kejaksaan Tinggi
 narrator: Kepulauan Sagara lebih banyak airnya daripada tanahnya. Kantor Kejati berdiri menghadap pelabuhan, sehingga dari jendela ruang Wakajati kamu bisa menghitung barang bukti sambil minum kopi.
-gunadi: Selamat datang, Wakajati. Saya tujuh bulan lagi pensiun, jadi saya orang paling santai di gedung ini. Tanda tangan saya cepat, tetapi hati saya baik.
+gunadi: Selamat datang, Wakajati. Saya sebelas bulan lagi pensiun, jadi saya orang paling santai di gedung ini. Tanda tangan saya cepat, tetapi hati saya baik.
 narrator @gunadi: Selama bersalaman denganmu, ia menandatangani tiga surat. Tidak satu pun ia baca.
 you: Yang barusan Bapak teken itu surat apa, Pak Kajati?
 gunadi: Yang mana? (menengok) Oh. Pasti penting. Ada tiga parafnya.
@@ -297,7 +297,7 @@ narrator @-: Kamu mengucapkannya kepada ruangan yang kosong. Pena Gunadi masih t
 ! Pelaporan ke atas itu sah dan kadang perlu. Tetapi tanpa tanda bahwa pimpinannya terlibat, menyampaikan langsung lebih dulu biasanya lebih patut dan lebih cepat menghentikan kerugian.
 < meilani: Beliau pasti tersinggung kalau tahu dari orang lain, Pak.
 < you: Beliau meneken tanpa membaca sembilan kali. Sekarang saya tidak tahu siapa yang akan membacakannya.
-* [2 i-2 l-2] Simpan dulu. Tujuh bulan lagi ia pensiun, dan membuka ini sekarang hanya akan merusak akhir karier orang baik.
+* [2 i-2 l-2] Simpan dulu. Enam bulan lagi ia pensiun, dan membuka ini sekarang hanya akan merusak akhir karier orang baik.
 > Kamu mengembalikan map itu ke tumpukan. Sore harinya, izin kesepuluh ditandatangani.
 ! Rasa iba kepada pimpinan tidak menghapus kewajiban mencegah pelanggaran. Setiap hari penundaan berarti satu kapal lagi yang dilepas.
 < gunadi: Kue lapisnya dimakan, Wakajati. Hari ini saya yang beli sendiri.
@@ -316,6 +316,10 @@ rendra @telepon: Langit bersih, tidak ada bulan. Kalau saya jadi mereka, saya be
 > Laut malam itu tidak kosong. Nelayan di pulau utara melihat sebuah kapal besar tanpa lampu, dikelilingi tujuh kapal kecil, seperti induk babi dengan anak-anaknya.
 ! Kebocoran di dalam harus diproses, tetapi tidak dengan menghentikan penegakan hukum. Informasinya yang dibatasi, bukan operasinya.
 < rendra @telepon: Jadi kami di dermaga saja, Pak?
+* [6 baru l+1 +kapal_induk_lolos] Umumkan operasinya kepada semua orang satu jam sebelum berangkat, sesudah semua ponsel pegawai dikumpulkan dalam satu kotak.
+> Empat puluh satu ponsel masuk ke kotak biskuit. Kamu baru teringat telepon meja di ruang tata usaha ketika Rendra melaporkan laut yang kosong. Gagangnya masih hangat.
+! Membatasi waktu dan alat komunikasi mengurangi kebocoran, tetapi tidak menunjukkan sumbernya. Informasi yang dibedakan untuk tiap orang melakukan keduanya.
+< rendra @telepon: Kosong, Pak. Tapi airnya masih berminyak. Mereka baru saja di sini.
 
 === 3652 | Titik Temu Tanpa Lampu
 @branch 3604
@@ -522,7 +526,7 @@ meilani: (menyerahkan tali kecil dengan serenceng kunci yang sudah tidak ada pas
 // ---------------------------------------------------------------------
 
 @@ENDING setia_di_lantai_tujuh | Setia di Lantai Tujuh | early
-Kamu menolak SK ke Kepulauan Sagara dan memilih tetap di ruangan yang sudah kamu kenal. Dua tahun kemudian ruangan itu masih sama. Orang-orang di sekitarnya tidak.
+Kamu menolak SK ke Kepulauan Sagara dan memilih tetap di ruangan yang sudah kamu kenal. Setahun kemudian ruangan itu masih sama. Orang-orang di sekitarnya tidak.
 @place Kejati Nusa Karya · Lantai Tujuh
 @time Satu tahun kemudian
 epi narrator: Mejanya sama. Jendelanya sama. Tanaman di pojok sudah tiga generasi. Bagan Jaringan Tunas masih penuh garis yang hanya bisa kamu baca sendiri, dan belakangan kamu pun kadang lupa artinya.
@@ -532,7 +536,7 @@ epi maya: Saya melihat daftarnya di kepegawaian. Nama Bapak tidak dicoret. Tidak
 epi narrator: Telepon meja berdering. Sambungannya putus-putus, dengan bunyi angin dan mesin kapal di belakangnya. Seorang perempuan menyebut nama provinsi yang dulu hampir menjadi alamatmu.
 epi suara @telepon: Katanya tahun lalu ada yang mau dikirim ke sini. Saya menyiapkan mejanya. Saya cuma mau tanya satu hal. Bapak bisa menghitung kapal?
 epi narrator: Kamu bilang ia salah sambung. Ia minta maaf, sopan sekali.
-epi endah: (di pintu, sudah memakai mantel, tidak masuk) Teh saya selalu dua cangkir hari itu. Kamu ingat? Yang satu saya siapkan untuk kalau kamu berangkat.
+epi endah: (di pintu, sudah menjinjing tas, tidak masuk) Teh saya selalu dua cangkir hari itu. Kamu ingat? Yang satu saya siapkan untuk kalau kamu berangkat.
 epi you: Dan yang satu lagi?
 epi endah: Sama. (mematikan lampu lorong) Saya tidak menyiapkan apa-apa untuk kalau kamu tinggal.
 

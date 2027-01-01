@@ -9,16 +9,18 @@ paulus | Paulus Hendrawan | PH | Hakim Agung · Kamar Pidana | Hakim Agung | #c8
 heru | Heru Lesmana | HL | Staf Bagian Tata Usaha Pimpinan · Kejaksaan Agung | Utusan | #a9b3a0 | short mustache | Tidak pernah membaca satu pun surat yang dibawanya. Setidaknya, begitu yang selalu ia katakan.
 rinjani | Rinjani Putri | RP | Ahli Forensik Suara · Pusat Laboratorium Forensik | Ahli Suara | #a6c3c0 | short glasses | Headphone selalu melingkar di lehernya, seperti stetoskop dokter.
 rizal | Rizal Fahmi | RF | Anggota DPR · Komisi Hukum | Anggota DPR | #b8a6c8 | suit short mustache | Paling keras bertanya, paling cepat lupa pertanyaannya sendiri.
+restu | Restu Mahardhika | RM | Manajer investasi · Terlapor | Manajer Investasi | #b0a4c0 | suit short glasses | Menyebut uang orang lain "dana kelolaan", dan uangnya sendiri "uang".
 @@END
 
 // ---------------------------------------------------------------------
 @@ACT 19 | Harga Sebuah Palu | Dua pihak yang berperkara, dan satu orang yang menawari keduanya | Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus · Madya Pati Jaksa · Kejaksaan Agung
-@promote JAM Pidsus Hasan Basri mengundurkan diri "karena alasan kesehatan". Jaksa Agung menunjukmu sebagai Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus, satu lantai di atas ruang Direktur yang baru dua tahun kamu tempati.
+@promote JAM Pidsus Hasan Basri mengundurkan diri "karena alasan kesehatan". Jaksa Agung menunjukmu sebagai Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus, satu lantai di atas ruang Direktur yang baru setahun kamu tempati.
 @jenjang plt_jampidsus
 // ---------------------------------------------------------------------
 
 @@CLUE b_sadap_teddy | Percakapan Teddy | Hasil penyadapan yang sah: Teddy menawarkan "mengatur" putusan kasasi Menteri dan Lintang kepada kedua belah pihak sekaligus.
 @@CLUE b_catatan_makelar | Buku kode makelar | Catatan Teddy: nomor perkara, inisial, dan nominal. Sebagian inisial cocok dengan hakim; sebagian lagi tidak pernah menerima apa pun.
+@@CLUE b_polis_ratih | Polis nomor dua belas ribu | Uang para guru dibelikan saham yang diperjualbelikan satu orang dengan dirinya sendiri, sebelum kajiannya ditulis.
 @@CLUE b_rekaman_paulus | Amplop yang dikembalikan | Hakim Agung Paulus Hendrawan menyimpan foto dan rekaman setiap upaya suap yang ia tolak, termasuk dari utusan Teddy.
 @@CLUE b_teddy_pelanggan | Pelanggan di gedungmu | Teddy menyebut seorang pejabat tinggi Kejaksaan pernah memakai jasanya: "orang yang suka menepuk bahu".
 
@@ -40,7 +42,7 @@ rizal | Rizal Fahmi | RF | Anggota DPR · Komisi Hukum | Anggota DPR | #b8a6c8 |
 @note Perkara Menteri Iskandar dan Lintang sampai di tingkat kasasi. Seorang perantara menghubungi stafmu: Teddy Kurniawan, mantan pejabat pengadilan, "bisa memastikan" kasasi dimenangkan penuntut umum.
 narrator: Pesan itu datang ke ponsel sekretarismu dari nomor yang tidak terdaftar.
 suara @pesan: Pak JAM Pidsus tentu ingin kasasi berjalan lancar. Teman saya bisa membantu. Gratis untuk kali pertama.
-maya: (kini Direktur Penyidikan, menggantikanmu) Nomornya terhubung ke Teddy Kurniawan. Pensiunan pejabat pengadilan. Rumahnya di Jakarta Selatan punya garasi untuk sembilan mobil.
+maya: (kini Pelaksana Tugas Direktur Penyidikan, di kursimu yang lama) Nomornya terhubung ke Teddy Kurniawan. Pensiunan pejabat pengadilan. Rumahnya di Jakarta Selatan punya garasi untuk sembilan mobil.
 maya: Sumber kami di pihak Lintang bilang Teddy juga menawarkan hal yang sama kepada mereka: kasasi dimenangkan terdakwa. Ia menjual palu ke dua pihak, Pak.
 maya [?perkara_dikunci]: Buku catatan permintaan informasi itu saya teruskan. Bulan ini baru satu nama, dua kali. Nama yang sama dengan yang empat kali itu.
 narrator: "Gratis untuk kali pertama." Seperti penagih pinjaman daring yang menawarkan bunga nol persen di bulan pertama.
@@ -127,6 +129,10 @@ maya: Tinggal yang ini, Pak. Satu-satunya yang ditandai silang. Teddy menekan pu
 ! Saksi yang pernah ditawari suap dapat memberi gambaran modus dan bukti penting, meskipun ia menolak.
 < maya: Bapak tidak penasaran?
 < you: Orang yang menolak berhak dibiarkan tenang.
+* [4 baru l-1] Kirim surat kepada semua orang yang inisialnya cocok dengan P.H., dan minta mereka memberi klarifikasi.
+> Ada sembilan P.H. di lingkungan peradilan. Delapan orang tersinggung. Yang kesembilan tidak membalas, dan esoknya sebuah koran menulis bahwa kejaksaan sedang "memburu hakim".
+! Surat massal kepada hakim berdasarkan inisial merusak nama orang yang tidak terkait. Saksi dihubungi secara resmi, satu orang, dengan dasar yang jelas.
+< maya: Yang satu P.H.-nya Panitera Harian, Pak. Itu jabatan.
 
 === 4351 | Amplop yang Dikembalikan
 @branch 4302
@@ -153,6 +159,10 @@ suara @rekaman: Pak Hakim, ini titipan. Bukan dari Teddy saja. Ada orang Kejaksa
 > Flashdisk itu masuk tasmu. Tanpa berita acara, Hadi Prasetyo kelak bertanya di sidang: "Bagaimana kami tahu isinya tidak berubah sejak di tas Anda?"
 ! Bukti yang diserahkan tanpa berita acara rentan dipersoalkan keasliannya.
 < you: Terima kasih, Yang Mulia. Sampai di sini saja. Saya tidak mau merepotkan.
+* [6 baru i+1 +b_rekaman_paulus] Minta ia menyerahkannya sendiri ke Komisi Yudisial, supaya tidak ada yang menuduh jaksa menekan hakim.
+> Komisi Yudisial menerimanya dengan hormat dan memberi nomor. Tiga minggu kemudian salinannya sampai kepadamu, lengkap dengan stempel dan satu halaman yang tertinggal di mesin fotokopi.
+! Komisi Yudisial mengawasi perilaku hakim. Bukti suap dalam perkara pidana diserahkan kepada penyidik dengan berita acara, dan kemandirian hakim tetap bisa dihormati.
+< paulus: Saya sudah ke sana, Nak. Amplop kelima. Mereka memberi saya map yang bagus.
 @place Mobil Dinas · Perjalanan ke Gedung Bundar
 narrator @-: Di mobil, kamu memutar bagian itu berulang-ulang sampai sopir diam-diam menaikkan kaca pembatas. "Ada orang Kejaksaan juga." Suaranya ramah. Ia bahkan mengucapkan permisi.
 ? Kalimat itu, "ada orang Kejaksaan juga", tidak mau pergi dari kepalamu. Apa yang kamu lakukan dengannya?
@@ -164,6 +174,10 @@ narrator @-: Di mobil, kamu memutar bagian itu berulang-ulang sampai sopir diam-
 > Kalimat itu tersimpan di halaman sembilan berita acara, di antara jam kedatangan tamu dan merek amplop. Tidak ada yang membacanya dua kali, termasuk kamu.
 ! Mencatat keterangan sudah benar. Namun petunjuk tentang pelaku lain yang tidak ditindaklanjuti berisiko hilang bersama waktu.
 < you: Teddy dulu. Yang lain antre.
+* [3 baru l-1] Putar rekaman itu di rapat staf, dan perhatikan siapa yang wajahnya berubah.
+> Empat belas wajah berubah. Yang satu karena terkejut, yang satu karena sakit gigi, dan dua belas karena melihatmu sedang memperhatikan wajah mereka.
+! Memperdengarkan bukti rahasia kepada orang yang mungkin terlibat memberi mereka peringatan. Ekspresi wajah tidak dapat dijadikan dasar dugaan.
+< maya: Sekarang semuanya saling curiga, Pak. Termasuk kepada yang sakit gigi.
 
 === 4352 | Utusan Kedua
 @branch 4351
@@ -231,12 +245,59 @@ narrator: Yang melihat Heru masuk ke ruanganmu hanya satpam lorong dan kamera ya
 @bg palace
 @focus Akuntabilitas kepada DPR dan kerahasiaan materi penyidikan.
 @note Komisi Hukum DPR memanggil Kejaksaan Agung dalam rapat dengar pendapat. Beberapa anggota menuntut daftar nama dalam buku Teddy dan mempertanyakan penyidikan Wiratama.
+@debat rizal | Komisi Hukum | rizal_terdiam
 narrator: Ruang rapat Komisi Hukum berbentuk tapal kuda. Kamu duduk di samping Wakil Jaksa Agung Johan Saputra, yang mewakili Jaksa Agung. Kamera televisi menyala merah di setiap sudut.
 rizal: Saudara Plt. JAM Pidsus! Publik berhak tahu nama-nama hakim di buku makelar itu! Dan kenapa Saudara menyidik Wiratama, perusahaan yang membuka lapangan kerja untuk ratusan ribu rakyat? Apa ini pesanan pesaing?
 johan: (berbisik, menepuk bahumu dua kali di bawah meja) Jawab dengan tenang.
 johan: (keras, ke mikrofon) Kejaksaan tentu menghormati setiap masukan anggota dewan, termasuk soal fokus penyidikan.
 narrator: "Termasuk soal fokus penyidikan." Kalimat yang terdengar netral. Kalimat yang, di telinga wartawan, berarti Kejaksaan mungkin mengubah arah.
-rizal: Jadi arahnya bisa berubah, Saudara Plt.? Betul begitu? Ya atau tidak?
+narrator @rizal: Rizal Fahmi membetulkan letak papan namanya supaya terbaca kamera. Di depannya ada tiga lembar kertas dengan huruf besar-besar, seperti naskah untuk orang yang lupa membawa kacamata.
+rizal: Saya bacakan, ya. Yang diekspor Wiratama itu tanah urug! Tanah, Saudara Plt.! Sejak kapan di republik ini orang dipenjara karena menjual tanah?
+?d Rizal berkata Wiratama hanya menjual tanah. Apa jawabanmu?
+* [10 #logika l+1] Tanyakan mengapa pembelinya membayar empat puluh kali harga tanah, dan mengapa tidak ada sebutir pun yang dipakai menimbun.
+> Beberapa anggota dewan menunduk ke kalkulator ponselnya. Seorang anggota dari daerah pesisir berkata pelan, tetapi mikrofonnya menyala: "Di kampung saya tanah urug diantar gratis."
+! Selisih antara harga dan nama barang adalah petunjuk pengelabuan jenis ekspor. Membiarkan angka bicara lebih meyakinkan daripada istilah pertambangan.
+< you: Kalau benar tanah, Pimpinan, itu tanah termahal di dunia. Dan pembelinya melebur tanah itu.
+* [5 #hukum] Jelaskan kewajiban royalti dan larangan ekspor bijih mentah, lengkap dengan undang-undang dan peraturan pelaksananya.
+> Jawabanmu masuk risalah rapat sepanjang satu setengah halaman. Kamera televisi memakai waktunya untuk mengambil gambar langit-langit.
+! Dasar hukumnya tepat. Di rapat terbuka, penjelasan yang tidak bisa diikuti orang banyak mudah dikalahkan satu kalimat pendek.
+< rizal: Pasal, pasal, pasal. Rakyat makan pasal, Saudara Plt.?
+* [1 #gertak i-1 t+2] Tanyakan di depan kamera berapa sumbangan Wiratama untuk kampanye Saudara Rizal pada pemilihan yang lalu.
+> Ruangan meledak. Pimpinan komisi memintamu menarik kata-katamu. Kamu belum punya buktinya, dan Rizal tahu kamu belum punya.
+! Menuduh anggota dewan tanpa bukti di forum resmi merusak kedudukanmu sendiri dan dapat berujung pada pengaduan etik.
+< rizal: Cabut! Cabut, Saudara Plt.! (belum pernah kelihatan sesenang itu)
+rizal: Nah, ini. (mengangkat selembar foto yang dicetak besar) Lobi sebuah hotel, pukul sembilan malam. Ini Saudara! Yang di sebelahnya siapa? Rakyat menunggu!
+narrator: Kamu mengenali foto itu. Malam penggeledahan kantor perusahaan pelayaran yang menyewa dua lantai di hotel tersebut. Fotonya dipotong tepat di pinggir rompi tim.
+?d Rizal menunjukkan fotomu di lobi hotel pada malam hari. Apa jawabanmu?
+* [2 #rasa] Katakan dengan tenang bahwa nama baikmu dibangun dua belas tahun, dan tidak akan runtuh oleh selembar foto.
+> Kedengarannya gagah. Pertanyaan tentang siapa yang berdiri di sebelahmu masih tertinggal di udara, dan malam itu menjadi judul berita.
+! Membela kehormatan diri tanpa menjawab fakta yang ditanyakan membuat kecurigaan bertahan.
+< rizal: Saya tidak tanya nama baik. Saya tanya nama orangnya.
+* [5 #akui] Akui bahwa itu memang kamu, sedang bertugas malam itu, dan rinciannya tidak dapat dibuka karena masih penyidikan.
+> Jujur, dan separuh. Rizal menulis kata "tidak dapat dibuka" di kertasnya dengan huruf yang cukup besar untuk kamera.
+! Kerahasiaan penyidikan memang harus dijaga, tetapi penggeledahan yang sudah selesai dan sudah dibuatkan berita acara dapat dijelaskan seperlunya.
+< rizal: Bertugas! Di lobi hotel! Malam-malam!
+* [10 #bukti i+1] Minta staf menayangkan foto utuhnya, di sebelah surat tugas dan izin penggeledahannya. Yang berdiri di sebelahmu petugas hotel, sedang meneken berita acara sebagai saksi.
+> Foto yang sama muncul di layar besar, tetapi lebih lebar: sebelas rompi, empat kardus, dan seorang resepsionis yang sedang meneken dengan lidah sedikit keluar. Ruangan tertawa. Resepsionis itu kemudian diwawancarai tiga stasiun televisi.
+! Penggeledahan dilakukan dengan surat tugas, izin, dan saksi. Dokumen yang lengkap adalah perlindungan terbaik bagi penyidik yang difitnah.
+< you: Namanya Pak Tarno, Pimpinan. Beliau saksi yang baik. Beliau juga yang membuatkan kami kopi.
+rizal: Terakhir! Kejaksaan selalu bilang, menyelamatkan uang negara triliunan. Triliunan! Mana uangnya? Saya tidak pernah lihat!
+?d Rizal menantang: mana uang negara yang diselamatkan? Apa jawabanmu?
+* [5 #logika] Jelaskan perbedaan uang yang disita, yang dirampas dengan putusan, dan yang sudah disetor, karena ketiganya sering dicampuradukkan.
+> Ketua komisi mengangguk dan memintamu mengirimkan penjelasan tertulisnya. Rizal mengangguk juga, dengan cara orang yang tidak mendengarkan.
+! Perbedaan itu penting dan sering keliru dipahami publik. Ia paling kuat bila disertai angka yang bisa diperiksa.
+< rizal: Jadi belum ada, kan? Bilang saja belum ada.
+* [10 #bukti l+1] Bacakan nomor bukti setorannya ke kas negara, satu per satu, lalu serahkan daftarnya supaya komisi bisa memeriksanya sendiri ke Kementerian Keuangan.
+> Kamu membaca sebelas nomor. Pada nomor ketujuh Rizal melihat jam tangannya. Pada nomor kesebelas ketua komisi berkata bahwa untuk pertama kalinya ia menerima jawaban yang bisa ditelepon.
+! Uang rampasan dan uang pengganti disetor ke kas negara sebagai penerimaan negara bukan pajak, dengan bukti setor yang dapat ditelusuri.
+< you: Saya juga tidak pernah melihat uangnya, Pimpinan. Memang seharusnya begitu. Yang melihatnya kas negara.
+* [2 #tunda] Minta waktu seminggu untuk menyiapkan angkanya, karena datanya tersebar di beberapa bidang dan belum disatukan.
+> Minggu depan rapatnya sudah berganti tema. Potongan videomu yang berkata "belum disatukan" diputar selama dua bulan.
+! Data pemulihan aset semestinya siap setiap kali lembaga dipanggil mempertanggungjawabkan pekerjaannya kepada DPR.
+< rizal: Seminggu! Triliunan, tapi lupa menaruhnya di mana!
+narrator @rizal [?rizal_terdiam]: Rizal membalik kertas keempatnya. Kosong. Untuk pertama kali pagi itu kamera beralih ke orang lain.
+narrator @rizal [!rizal_terdiam]: Rizal bersandar puas. Di layar televisi kantin DPR, potongan pertanyaannya sudah diputar ulang, tanpa jawabanmu.
+rizal: Kembali ke Pak Wakil Jaksa Agung tadi. Jadi arahnya bisa berubah, Saudara Plt.? Betul begitu? Ya atau tidak?
 ? Bagaimana kamu menjawab di depan DPR?
 * [10 i+2 l+3 +rdp_tegas] Jelaskan proses dan dasar hukumnya secara terbuka, dan tolak menyebut nama yang belum diuji.
 > Rizal memotongmu tiga kali. Kamu menyelesaikan kalimatmu tiga kali. Di akhir rapat, ketua komisi berkata, "Jawaban yang membosankan, Saudara. Itu pujian." Johan tidak menepuk bahumu lagi.
@@ -258,6 +319,63 @@ narrator @ibu @telepon: Malam itu Ibu menelepon. Ia menonton rapatnya sambil men
 ibu @telepon: Yang duduk di sebelahmu itu siapa? Yang tangannya di bawah meja.
 you: Atasan saya, Bu. Orangnya baik.
 ibu @telepon: Orang baik tangannya di atas meja.
+
+=== 4305 | Polis Nomor Dua Belas Ribu
+@place Gedung Bundar · Ruang Pemeriksaan
+@time Tahun 12 · Bulan ke-9
+@bg hq
+@focus Pasar modal dan asuransi milik negara: membedakan nasib buruk dari kerugian yang direkayasa.
+@note PT Asuransi Jiwa Nusantara Sejahtera, perusahaan negara, gagal membayar dua belas ribu pemegang polis. Direksinya menyebutnya risiko pasar.
+narrator @ratih: Yang duduk di kursi saksi pagi ini tidak perlu memperkenalkan diri. Ratih Kusumawati minta izin sehari dari sekolahnya. Ia membawa map plastik bergambar buah, dan di dalamnya satu polis asuransi.
+ratih: Kali ini nama saya betul, Pak. Tanda tangannya betul. Fotonya juga saya sendiri. (menggeser polis itu) Cuma uangnya yang tidak ada.
+you: Berapa lama Ibu membayar?
+ratih: Sebelas tahun. Waktu saya sudah kapok sama arisan, sama pinjaman, sama semuanya. Ini buat hari tua. Saya pikir, yang ini punya negara. Kalau negara yang menipu, saya mengadu ke siapa?
+narrator @-: Maya mengambilkan air minum, padahal di meja sudah ada. Dua belas ribu polis. Sebagian besar pemegangnya guru.
+restu: (sesudah makan siang, di kursi yang sama) Saya ikut sedih, Pak. Tapi harga saham naik dan turun. Itu namanya pasar. Bapak tidak bisa memidanakan cuaca.
+you: Saham yang Anda beli itu, Pak Restu, perusahaannya membuat apa?
+restu: Prospek.
+?b 3 Enam temuan tim ada di meja. Mana tiga yang menunjukkan kerugian ini direkayasa?
+# Kerugian itu bukan risiko pasar; harga sahamnya diatur dan direksi sengaja membelinya.
+= bagan-saham | Bagan pemilik rekening | Penjual, pembeli, dan perantaranya berujung pada satu orang. | ya | Pasar membutuhkan dua pihak. Di sini satu orang menjual kepada dirinya sendiri dengan uang dua belas ribu guru.
+= log-layar | Catatan transaksi bursa | Saham yang sama berpindah empat puluh kali sehari. Harganya naik sembilan ratus persen. | ya | Perdagangan semu seperti ini membentuk harga palsu. Cuaca tidak bergerak empat puluh kali sehari di antara empat rekening.
+= memo | Surel komite investasi | "Beli dulu di harga penutupan. Kajiannya menyusul." | ya | Direksi membeli sebelum ada kajian. Itu menunjukkan kesengajaan, bukan salah perhitungan.
+= kalender | Grafik harga sesudah sahamnya jatuh | Dari 2.400 menjadi 50 rupiah dalam tujuh bulan. | tidak | Grafik itu menunjukkan akibatnya. Tanpa sebabnya, ia justru mendukung cerita tentang nasib buruk.
+= polis | Brosur polisnya | "Dijamin aman. Milik negara." | tidak | Berguna untuk perlindungan konsumen, tetapi tidak menunjukkan siapa yang mengatur harga sahamnya.
+= jam | Jam tangan Restu | Harganya setara sebelas ribu bulan iuran. | tidak | Gaya hidup bisa menjadi petunjuk ke mana uangnya lari. Ia tidak membuktikan perbuatannya.
+~ Siapa yang berjual beli, bagaimana harganya dibentuk, dan kapan keputusannya diambil?
+* [10 i+2 l+1 +polis_terbukti +b_polis_ratih] Pelakunya, caranya, dan kesengajaannya.
+> Restu menatap bagan itu lama. Empat rekening, satu orang, dan garis-garis yang semuanya pulang ke rumah yang sama. "Prospek," kata Maya pelan, kepada dirinya sendiri.
+! Manipulasi pasar dan pembelian tanpa kajian oleh pengelola dana perusahaan negara dapat membuktikan perbuatan melawan hukum dan kesengajaan. Risiko usaha hanya melindungi keputusan yang diambil dengan jujur dan hati-hati.
+< you: Cuaca tidak pernah menulis surel, Pak Restu.
+* [5 +polis_terbukti] Satu pertanyaan belum terjawab.
+> Restu memilih satu lubang itu dan berdiam di dalamnya selama empat sidang. Ia tetap dipidana, tetapi dua direktur lolos dengan alasan tidak tahu.
+! Dalam perkara pasar modal, pembela akan selalu kembali ke alasan risiko. Setiap celah pembuktian akan diisi dengan kata itu.
+< restu: Jadi bagian yang itu Bapak belum punya? (menulis sesuatu) Terima kasih. Saya cuma bertanya.
+* [2 l-1] Yang kamu pilih bercerita tentang akibatnya saja.
+> Ahli yang dihadirkan pembela menjelaskan grafik yang sama dengan nada sabar: harga naik, harga turun. Hakim mengangguk. Ratih juga mengangguk, karena ia tidak mengerti.
+! Kerugian besar tidak dengan sendirinya berarti kejahatan. Yang harus dibuktikan adalah cara kerugian itu dibuat.
+< restu: Persis seperti yang saya bilang, Pak. Cuaca.
+@place Gedung Bundar · Ruang Jaksa Agung Muda Tindak Pidana Khusus
+@time Sebulan kemudian
+maya: Aset yang sudah disita cukup untuk mengganti enam puluh satu persen, Pak. Sisanya tersebar di tanah, kapal pesiar, dan sebuah kebun anggur.
+maya: Oh ya. Orang pajak menitipkan satu berkas. Perusahaan-perusahaan yang sama ternyata saling menerbitkan faktur untuk barang yang tidak pernah ada. (menaruhnya paling atas) Penyidiknya bilang, "Mumpung orangnya sudah duduk."
+? Uang yang terkumpul baru enam puluh satu persen. Apa langkahmu untuk dua belas ribu pemegang polis itu?
+* [4] Jual cepat semua yang sudah disita supaya korban segera menerima sesuatu. Putusannya bisa menyusul.
+> Kebun anggurnya terjual sepertiga harga kepada pembeli yang belakangan diketahui sepupu Restu. Korban menerima uang lebih cepat, dan lebih sedikit.
+! Barang sitaan hanya boleh dijual sebelum putusan dalam keadaan tertentu, misalnya cepat rusak atau mahal dirawat, dan melalui lelang. Penjualan tergesa-gesa bisa menguntungkan pelakunya.
+< maya: Sepupunya menawar sendirian, Pak. Saya sudah curiga waktu ia tidak bertanya soal anggurnya.
+* [10 i+2 l+2 +polis_dibayar] Telusuri sisanya bersama Badan Pemulihan Aset, minta hakim mengarahkan rampasannya untuk para korban, dan umumkan daftarnya.
+> Enam bulan kemudian angkanya menjadi delapan puluh delapan persen. Daftar penerimanya ditempel di kantor-kantor pos, dan Maya memeriksa sendiri ejaan nama di baris 12.000.
+! Pemulihan aset diarahkan untuk mengganti kerugian korban melalui putusan pengadilan. Keterbukaan daftar penerima mencegah korban dirugikan dua kali.
+< you: Saya tidak mau ada satu pun guru yang tahu dari tetangganya, Maya. Kirimi mereka surat. Pakai kertas. Mereka suka kertas.
+* [5] Serahkan asetnya kepada perusahaan asuransi itu. Direksi barunya yang paling tahu siapa yang berhak dibayar lebih dulu.
+> Direksi baru membayar perusahaan rekanannya lebih dulu, menurut urutan kontrak. Para guru ada di halaman sembilan.
+! Mengembalikan aset kepada perusahaan tanpa syarat belum menjamin uangnya sampai kepada pemegang polis. Peruntukannya perlu ditegaskan di dalam putusan.
+< ratih: Halaman sembilan, ya? (menyimpan polisnya kembali) Tidak apa-apa. Saya sudah biasa mengoreksi sampai halaman belakang.
+@place Gedung Bundar · Lobi
+@time Sore itu
+ratih [?polis_dibayar]: Suratnya sudah sampai, Pak. Saya baca tiga kali. (tertawa) Saya cari salah ejanya. Tidak ada.
+ratih [!polis_dibayar]: Kalau nanti ada lagi yang memakai nama saya, Pak, tolong beri tahu. Siapa tahu yang itu lebih beruntung.
 
 === 4304 | Kasasi
 @place Gedung Bundar · Ruang Pemeriksaan
@@ -287,6 +405,10 @@ narrator @-: Malamnya, amplop bercap merpati di meja rumah dinasmu. Kamu tidak t
 ! Informasi penting yang tidak dicatat tidak dapat ditindaklanjuti secara resmi dan hilang bila sesuatu terjadi pada orang yang mengingatnya.
 < you: Yang tadi tidak usah dicatat.
 < teddy: Bijak. Atau takut. Dari kursi ini saya sulit membedakannya.
+* [6 baru l+1 +b_teddy_pelanggan] Catat, lalu kirim lewat jalur surat biasa kepada bidang pengawasan supaya prosedurnya sama untuk semua orang.
+> Surat itu melewati lima meja. Di meja ketiga ada yang membacanya lebih lama daripada yang lain. Kamu baru mengetahuinya seminggu kemudian, ketika orang itu menyapamu dengan nama kecilmu.
+! Dugaan terhadap orang dalam memang wewenang pengawasan. Bila yang diduga berpangkat tinggi, laporan langsung kepada pimpinan tertinggi membatasi jumlah orang yang membacanya.
+< teddy: Jalur biasa. (tersenyum) Saya paling suka jalur biasa. Banyak temannya.
 @place Gedung Bundar · Aula
 @time Dua bulan kemudian
 narrator @johan: Dua bulan kemudian Istana mengumumkan namamu sebagai Jaksa Agung Muda. Johan yang pertama memberi selamat. Ia menepuk bahumu. Kamu menghitung.
@@ -387,6 +509,10 @@ narrator: DanaKilat. Dari arisan para guru di Waringin sampai wajahmu sendiri. M
 > Pemeriksa pengawasan menerima laporan itu dan memasukkannya ke antrean. Kamu menunggu di rumah dinas, dengan televisi yang terus memutar wajahmu.
 ! Menunggu proses resmi itu benar, tetapi korban dapat aktif membantu penyidik dengan informasi yang relevan.
 < you: Saya sedang diperiksa. Saya tidak boleh memeriksa. Kirim saja lewat pintu depan.
+* [4 baru l-1 +b_deepfake_sumber] Matikan seluruh sistem absensi hari ini juga, dan umumkan gugatan terhadap Rupa Data di depan gedung.
+> Selama tiga hari delapan ribu pegawai kembali menulis nama di buku tamu. Rupa Data menyatakan siap bekerja sama, dan menghapus data pelatihannya "demi melindungi privasi semua pihak".
+! Menghentikan sumber kebocoran itu wajar. Mengumumkannya sebelum data di pihak pemasok disita memberi waktu untuk menghapus bukti tentang siapa pemesannya.
+< maya: Buku tamunya habis, Pak. Ada yang menulis di dinding.
 
 === 4451 | bgs16
 @branch 4402
@@ -413,6 +539,10 @@ narrator @bagas: Tangannya gemetar di atas papan ketik, sama seperti di ruang tu
 ! Pendekatan yang merendahkan dapat menutup kerja sama yang lebih dalam, sekalipun bukti tetap diperoleh.
 < you: Masa lalumu tidak membatalkan apa yang kamu buat malam ini, Bagas.
 < bagas: Saya hafal kalimat itu. Dulu juga begitu nadanya.
+* [6 baru i+1 +b_bagas_jc] Serahkan percakapannya kepada Maya. Kamu orang yang paling tidak pantas meminta sesuatu darinya.
+> Maya mendapatkan foldernya dalam dua jam. Bagas menjawab semua pertanyaan dengan lengkap. Di akhir pemeriksaan ia hanya bertanya apakah kamu masih di luar. Kamu masih di luar.
+! Menyerahkan pemeriksaan kepada orang yang tidak punya masa lalu dengan saksi itu bijaksana. Permintaan maaf yang ditunggu seseorang tetap tidak bisa diwakilkan.
+< bagas: Bilang padanya, Bu, pintunya tidak dikunci.
 
 === 4403 | Siapa yang Memesan Wajahmu
 @place Gedung Merah Putih · Ruang Koordinasi
@@ -424,13 +554,13 @@ narrator: Berkas "WAJAH-JP" dibuka di layar. Pesan terenkripsi, setelah dibuka a
 narrator: Pembayaran: Meridian Trust, Singapura. Rekening yang sama yang membayar biaya operasi Alya, pengacara Galang, dan iuran rekening JM.
 narrator [?mla_meridian]: Di sebelahnya, jawaban resmi dari Singapura atas permintaan yang kamu kirim tujuh belas bulan lalu. Tiga ratus halaman. Pada halaman dua ratus delapan belas ada satu tagihan dengan keterangan "produksi visual, 20 dtk".
 narrator @-: Kamu ingat tepukan dua kali di bahu. Di lobi pertama kali. Di rapat DPR. "Pintu saya selalu terbuka."
-you: Dia menyapa saya setiap pagi, Pak. Tiga belas bulan. Orang yang memesan wajah saya.
+you: Dia menyapa saya setiap pagi, Pak. Hampir dua tahun. Orang yang memesan wajah saya.
 arief: Saya makan siang dengannya setiap Kamis.
 arief [?petunjuk_dicatat]: Laporan Anda sesudah Teddy bicara itu masih di laci saya, terkunci. Kamis berikutnya saya tetap makan siang dengannya. Supaya ia tidak curiga, kata saya kepada diri sendiri.
 arief [!petunjuk_dicatat]: Anda pernah punya dugaan sebelum ini?
 you [!petunjuk_dicatat]: Pernah, Pak. Sejak Teddy memberi isyarat itu. Tidak saya tulis.
 arief [!petunjuk_dicatat]: Saya juga pernah. Saya juga tidak menulisnya. Itu yang nanti akan ditanyakan orang kepada kita berdua.
-narrator @- [?b_utusan_kejaksaan]: Di daftar kontak ponsel ajudan itu, satu nama muncul paling sering: Heru Lesmana. Suara di rekaman Hakim Agung Paulus. Setahun kamu menyimpan separuh jawaban. Malam ini separuhnya lagi datang.
+narrator @- [?b_utusan_kejaksaan]: Di daftar kontak ponsel ajudan itu, satu nama muncul paling sering: Heru Lesmana. Suara di rekaman Hakim Agung Paulus. Delapan bulan kamu menyimpan separuh jawaban. Malam ini separuhnya lagi datang.
 narrator @- [?utusan_disimpan]: Di daftar kontak ponsel ajudan itu, satu nama muncul paling sering: Heru Lesmana. Hasil pencocokan suaranya masih di laci mejamu, di bawah map rapat yang tidak pernah kamu buka.
 arief: Anda korban dalam perkara ini, dan orang yang diduga adalah Wakil Jaksa Agung. Siapa pun di gedung ini yang menyidiknya akan dituduh berpihak. Apa saran Anda?
 narrator @arief: Arief bertanya tanpa menatapmu. Di mejanya ada foto pelantikan: ia di tengah, kamu di kiri, Johan di kanan, satu tangan di bahumu.
@@ -439,10 +569,10 @@ narrator @arief: Arief bertanya tanpa menatapmu. Di mejanya ada foto pelantikan:
 > Jaksa Agung menandatangani surat koordinasi ke KPK malam itu. Kamu menyerahkan semua berkas WAJAH-JP dengan daftar inventaris dan nilai hash. Malam itu kamu tidur nyenyak, sesuatu yang tidak kamu rasakan selama setahun.
 ! KPK berwenang menangani korupsi yang melibatkan aparat penegak hukum. Menyerahkan perkara yang melibatkan pimpinan sendiri kepada lembaga lain menjaga objektivitas dan kepercayaan publik.
 < you: Bukan kita, Pak. Kalau kita yang memeriksa dan ia bersalah, orang akan bilang balas dendam. Kalau ia tidak bersalah, orang akan bilang perlindungan. Berikan semuanya kepada orang yang tidak pernah ditepuk bahunya oleh Johan.
-* [10 i+4 l+3 t-2 ?b_utusan_kejaksaan !b_bagas_jc +b_johan_pesan +johan_kpk] Serahkan ke KPK bersama laporan suara Heru yang setahun terkunci: dua bukti dari dua arah yang menunjuk pintu yang sama.
+* [10 i+4 l+3 t-2 ?b_utusan_kejaksaan !b_bagas_jc +b_johan_pesan +johan_kpk] Serahkan ke KPK bersama laporan suara Heru yang delapan bulan terkunci: dua bukti dari dua arah yang menunjuk pintu yang sama.
 > Arief membuka lemari besinya dan mengeluarkan laporanmu yang lama. "Saya bilang, biarkan kurir itu berjalan. Ternyata ia berhenti di pintu wakil saya sendiri." Surat koordinasi ke KPK ditandatangani malam itu.
 ! Bukti yang diperoleh dan didokumentasikan secara sah sejak awal dapat menguatkan bukti baru dari arah lain. KPK berwenang menangani korupsi yang melibatkan aparat penegak hukum.
-< you: Heru kita biarkan berjalan setahun, Pak. Ia berhenti di pintu sebelah ruangan Bapak. Sekarang buka lemari besinya, dan serahkan dua-duanya ke KPK.
+< you: Heru kita biarkan berjalan delapan bulan, Pak. Ia berhenti di pintu sebelah ruangan Bapak. Sekarang buka lemari besinya, dan serahkan dua-duanya ke KPK.
 * [6 i+1 +b_johan_pesan +johan_internal] Tangani di dalam Kejaksaan dengan tim khusus yang tidak melibatkanmu, supaya aibnya dibersihkan oleh tangan sendiri.
 > Tim khusus bekerja keras. Tetapi setiap langkahnya dipertanyakan: mampukah jaksa memeriksa Wakil Jaksa Agung dengan bebas?
 ! Penanganan internal dimungkinkan, tetapi dalam perkara yang melibatkan pimpinan tinggi, keterlibatan lembaga lain memperkuat kepercayaan pada hasilnya.
@@ -452,6 +582,10 @@ narrator @arief: Arief bertanya tanpa menatapmu. Di mejanya ada foto pelantikan:
 > Jaksa Agung menatapmu lama. "Anda korbannya. Anda tidak bisa menjadi penyidiknya." Permintaanmu ditolak, dan tercatat.
 ! Korban tidak boleh menyidik perkaranya sendiri. Konflik kepentingan merusak keabsahan dan kepercayaan pada proses.
 < you: Izinkan saya yang memimpin. Tidak ada yang lebih paham perkara ini.
+* [6 baru l+1 +b_johan_pesan +johan_kpk] Minta pertimbangan Komisi Kejaksaan dulu, supaya yang menentukan langkahnya orang luar.
+> Komisi Kejaksaan bersidang dua kali dan memberi rekomendasi satu kalimat: serahkan kepada KPK. Kalimat itu butuh lima minggu. Selama lima minggu itu Johan tetap datang setiap pagi dan menyapa semua orang.
+! Komisi Kejaksaan mengawasi kinerja dan perilaku jaksa serta memberi rekomendasi. Penyidikan pidana atas pimpinan lebih cepat bila langsung diserahkan kepada lembaga lain yang berwenang.
+< arief: Lima minggu. Saya satu lift dengannya sebelas kali.
 
 === 4404 | Penjaga Pintu
 @place Gedung Merah Putih · Ruang Pemeriksaan
@@ -480,6 +614,10 @@ narrator @johan: Johan melihat ke bawah. Kedua tangannya ada di pangkuan. Ia mem
 > Penasihat hukum Johan menghentikan pertemuan. Penyidik menegurmu dengan sopan. Johan hanya mengangkat bahu: "Lain kali."
 ! Mendesak tersangka di luar pemeriksaan resmi dapat mengganggu proses dan merugikan perkara.
 < you: Sebut namanya. Sekarang.
+* [6 baru l+1] Dengarkan sampai selesai tanpa menyela, lalu laporkan semuanya kepada penyidik sesudah ia dibawa pergi.
+> Johan bicara dua puluh menit tentang pintu, rumah, dan angin. Ketika kamu mengulanginya di depan penyidik, separuhnya terdengar seperti puisi dan separuhnya tidak bisa dipakai.
+! Mendengar tanpa memancing itu aman bagi korban. Keterangan yang langsung dicatat penyidik lebih kuat daripada ingatan orang yang mendengarnya.
+< johan: Anda pendengar yang baik. Dulu saya kira itu kelemahan.
 johan: Satu lagi. Bukan untuk berita acara. Waktu almarhumah Endah mengusulkan nama Anda dulu, untuk Waringin, saya yang duduk di Biro Kepegawaian. Beliau bukan menerima Anda. Beliau meminta Anda. Dengan nama lengkap. Saya selalu ingin tahu kenapa.
 
 === 4405 | Dari Dahan ke Mahkota
@@ -490,6 +628,7 @@ johan: Satu lagi. Bukan untuk berita acara. Waktu almarhumah Endah mengusulkan n
 @note Hasil pemeriksaan menyatakan video itu palsu. Kamu dipulihkan sebagai Jaksa Agung Muda Tindak Pidana Khusus. Lalu datang undangan dari pengirim surat yang selama ini tak bernama.
 narrator: Pemulihan namamu diumumkan dalam konferensi pers yang jauh lebih sepi dari konferensi pers tuduhan. Begitulah selalu: kebohongan berlari, kebenaran berjalan kaki.
 narrator [?johan_internal]: Hanya ada satu pertanyaan dari wartawan: apakah sebuah rumah bisa memeriksa pintunya sendiri. Juru bicara menjawab bahwa itu di luar tema hari ini.
+narrator [?polis_terbukti]: Di halaman ekonomi ada berita kecil: Restu Mahardhika divonis. Di sidang terakhir ia menyebut putusan itu "koreksi pasar".
 laras @pesan [?bagas_kembali]: Bagas sudah menjalani proses hukumnya sebagai saksi pelaku, Pak. Dia bilang, untuk pertama kalinya, ada yang meminta maaf kepadanya duluan.
 bagas @pesan [?bagas_pulih]: (foto piagam penghargaan dari laboratorium nasional) Impas, Pak.
 narrator @- [?alya_aman]: Alya, kini sembilan tahun, berlari di halaman rumah barunya. Dimas, dari balik jeruji, meminta istrinya mengirim video itu kepadamu setiap bulan.
@@ -586,9 +725,9 @@ epi you: Kamu bilang apa?
 epi dimas: Saya bilang, hujannya empat tahun lagi. (tertawa sedikit, lalu tidak) Datangnya jangan setahun sekali. Saya punya bahan lelucon yang basi semua, tidak ada yang mau dengar.
 @place Gedung Bundar · Ruang Jaksa Agung Muda Tindak Pidana Khusus
 @time Malam itu
-epi maya: Wiratama Group mengajukan saksi yang keenam puluh. Hadi bilang masih ada empat puluh lagi. (menjatuhkan jadwal sidang di mejamu) Mereka menunggu Bapak pensiun.
+epi maya: Wiratama Group mengajukan saksi yang keenam puluh. Hadi bilang masih ada empat puluh lagi. (menjatuhkan jadwal sidang di mejamu) Mereka menunggu Bapak diganti.
 epi you: Kapan saksi yang terakhir?
-epi maya: Delapan bulan sesudah Bapak pensiun. Mereka menghitungnya. (duduk, membuka buku catatannya) Jadi saya juga menghitung. Saya baru pensiun dua puluh dua tahun lagi.
+epi maya: Delapan bulan sesudah kursi ini biasanya berganti orang. Mereka menghitungnya. (duduk, membuka buku catatannya) Jadi saya juga menghitung. Saya baru pensiun dua puluh dua tahun lagi.
 epi narrator: Di asbak masih ada bekas kertas yang kamu bakar. Tidak pernah ada surat lagi. Kadang-kadang, sekitar pukul tujuh malam di hari Rabu, kamu melihat ke jam dan memikirkan sebuah meja di Jalan Merdeka Selatan, dengan dua cangkir di atasnya.
 epi narrator: Di kaca jendela seberang, seekor merpati hinggap, melihat ke dalam cukup lama, lalu terbang lebih tinggi.
 

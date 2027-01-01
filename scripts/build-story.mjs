@@ -147,6 +147,10 @@ function parseOption(line, where) {
   m[1].trim().split(/\s+/).filter(Boolean).forEach((tok) => {
     let r;
     if ((r = tok.match(/^(\d+)$/))) { opt.points = parseInt(r[1], 10); return; }
+    // "baru": opsi yang ditambahkan di akhir daftar sesudah simpanan lama beredar (lihat "ID keputusan").
+    if (tok === 'baru') { Object.defineProperty(opt, '_added', { value: true, enumerable: false }); return; }
+    // "#bukti": cara berargumen, hanya untuk sesi debat.
+    if ((r = tok.match(/^#([a-z]+)$/))) { if (TACTICS[r[1]]) opt.tactic = TACTICS[r[1]]; else fail(where, `cara berargumen tidak dikenal "${r[1]}"`); return; }
     if ((r = tok.match(/^([ilt])([+-]\d+)$/))) {
       const key = { i: 'integrity', l: 'leadership', t: 'threat' }[r[1]];
       opt[key] = parseInt(r[2], 10);
@@ -172,6 +176,8 @@ function parseOption(line, where) {
   if (routes.length) opt.routes = routes;
   return opt;
 }
+
+const TACTICS = { bukti: 'Tunjukkan bukti', hukum: 'Pakai aturan', logika: 'Uji logikanya', tanya: 'Balik bertanya', akui: 'Akui, lalu balas', gertak: 'Serang orangnya', rasa: 'Sentuh perasaan', tunda: 'Minta waktu' };
 
 /* ---------- parser berkas ---------- */
 function parseFile(file) {
@@ -388,6 +394,8 @@ function parseFile(file) {
         return;
       }
       if ((m = line.match(/^@jenjang\s+([a-z0-9_]+)$/))) { chapter.jenjang = m[1]; return; }
+      // @debat tokoh | siapa yang harus diyakinkan | penanda bila menang
+      if ((m = line.match(/^@debat\s+([a-z0-9_]+)\s*\|\s*(.+?)\s*\|\s*([a-z0-9_]+)$/))) { chapter.debate = { foe: m[1], judge: m[2], flag: m[3] }; return; }
       if ((m = line.match(/^@prolog\s+(.+)$/))) { chapter.prolog = m[1].trim(); return; }
       if ((m = line.match(/^@branch\s+(\d+)$/))) { chapter.branch = true; chapter.after = parseInt(m[1], 10); return; }
       if ((m = line.match(/^@next\s+(\d+)$/))) { chapter.next = parseInt(m[1], 10); return; }
@@ -403,12 +411,31 @@ function parseFile(file) {
       return;
     }
     // "??" adalah teka-teki: keputusan yang jawabannya dihitung dari lampiran.
-    if ((m = line.match(/^(\?\??)\s+(.+)$/))) {
+    // "?b 3" meminta pemain memilih tiga kartu; opsinya adalah tingkat hasil menurut jumlah yang meleset.
+    // Kartunya disebut "bukti", kecuali ditulis lain: "?b 3 surat: ...".
+    // "?d" adalah satu ronde debat; babnya butuh @debat.
+    if ((m = line.match(/^(\?\??|\?d|\?b\s+\d(?:\s+[a-z]+:)?)\s+(.+)$/))) {
       choice = stampAt({ prompt: m[2].trim(), options: [] }, takeSeq());
       if (m[1] === '??') choice.exhibit = { title: '', head: [], rows: [], note: '', hint: '', _where: where };
+      if (m[1] === '?d') choice.debate = true;
+      if (m[1].startsWith('?b')) {
+        const [, n, noun] = m[1].match(/^\?b\s+(\d)(?:\s+([a-z]+):)?$/);
+        choice.pick = { n: parseInt(n, 10), noun: noun || 'bukti', title: '', items: [], hint: '', _where: where };
+      }
       if (chapter.tail.length) { choice.lead = chapter.tail; chapter.tail = []; }
       chapter.choices.push(choice);
       option = null;
+      return;
+    }
+    if (choice && choice.pick && !option && (m = line.match(/^([#=~])\s*(.*)$/))) {
+      const pick = choice.pick;
+      if (m[1] === '#') pick.title = m[2].trim();
+      else if (m[1] === '~') pick.hint = m[2].trim();
+      else {
+        const cells = m[2].split('|').map((c) => c.trim());
+        if (cells.length !== 5 || cells.some((c) => !c) || !/^(ya|tidak)$/.test(cells[3])) { fail(where, `kartu bukti harus "= gambar | nama | keterangan | ya/tidak | alasan": ${line}`); return; }
+        pick.items.push({ img: cells[0], name: cells[1], desc: cells[2], ok: cells[3] === 'ya', why: cells[4] });
+      }
       return;
     }
     if (choice && !option && (m = line.match(/^([#|%~])\s*(.*)$/))) {
@@ -663,6 +690,19 @@ data.chapters.forEach((ch) => {
       const top = Math.max(...choice.options.map((o) => o.points));
       if (choice.options.filter((o) => o.points === top).length !== 1) fail(ew, 'teka-teki harus punya tepat satu jawaban terbaik');
     }
+    if (choice.pick) {
+      const pick = choice.pick;
+      const pw = pick._where;
+      delete pick._where;
+      if (!pick.title || !pick.hint) fail(pw, 'pilihan bukti butuh yang harus dibuktikan (# ...) dan petunjuk (~ ...)');
+      if (pick.items.length < pick.n + 2 || pick.items.length > 6) fail(pw, `pilihan bukti punya ${pick.items.length} kartu; butuh ${pick.n + 2} sampai 6`);
+      if (pick.items.filter((x) => x.ok).length !== pick.n) fail(pw, `kartu yang relevan harus tepat ${pick.n}`);
+      if (choice.options.length > pick.n + 1) fail(pw, 'tingkat hasil lebih banyak daripada kemungkinan meleset');
+      choice.options.forEach((o, i) => { if (o.if || o.tactic || (i && o.points >= choice.options[i - 1].points)) fail(o._where, 'tingkat hasil harus tanpa syarat, dari nilai tertinggi ke terendah'); });
+    }
+    if (choice.debate && !ch.debate) fail(where, 'ronde debat (?d) butuh @debat');
+    if (!choice.debate && choice.options.some((o) => o.tactic)) fail(where, 'cara berargumen hanya untuk ronde debat (?d)');
+    if (choice.options.some((o, i) => o._added && choice.options.slice(i + 1).some((x) => !x._added))) fail(where, `keputusan ${ci + 1}: opsi "baru" harus di akhir daftar`);
     if (!alwaysAnswerable(choice.options)) fail(where, `keputusan ${ci + 1} butuh satu opsi tanpa syarat, atau sepasang opsi "?tanda" dan "!tanda"`);
     choice.options.forEach((o) => {
       const ow = o._where;
@@ -675,6 +715,12 @@ data.chapters.forEach((ch) => {
       delete o._where;
     });
   });
+  if (ch.debate) {
+    const rounds = ch.choices.filter((c) => c.debate).length;
+    if (rounds < 3) fail(where, `debat punya ${rounds} ronde; butuh paling sedikit 3`);
+    if (!data.cast[ch.debate.foe]) fail(where, `lawan debat tidak dikenal "${ch.debate.foe}"`);
+    flagsSet.add(ch.debate.flag);
+  }
   if (ch.next != null) checkTarget({ next: ch.next }, where);
   if (ch.end) checkTarget({ end: ch.end }, where);
   (ch.routes || []).forEach((r) => { checkTarget(r, where); noteUse(r.if, where); });
@@ -770,11 +816,14 @@ data.chapters.forEach((ch) => { delete ch._where; });
 /* ---------- ID keputusan yang stabil ---------- */
 // Jejak simpanan lama memakai indeks posisi, yang bergeser bila keputusan disisipkan
 // di depannya. ID ini mengikuti isi, jadi riwayat tetap menunjuk pilihan yang sama.
+// Opsi bertanda "baru" selalu di akhir daftar, jadi indeks dan akibat opsi lama tidak berubah. Opsi itu
+// tidak dihitung dalam sidik aturan, supaya simpanan lama yang sedang di bab ini tidak mengulang.
+const settled = (options) => options.filter((o) => !o._added);
 const stableId = (parts) => crypto.createHash('sha1').update(parts.join('\u0000')).digest('hex').slice(0, 10);
 data.chapters.forEach((ch) => {
   // Susunan keputusan, urutan opsi, dan akibatnya, tanpa kalimat apa pun. Simpanan yang belum
   // membawa ID atau sidik hanya punya indeks, dan indeks itu tetap sah selama nilai ini sama.
-  const rules = stableId(['r', ch.id, JSON.stringify(ch.choices.map((choice) => [choice.if || null, choice.options.map((opt) => [
+  const rules = stableId(['r', ch.id, JSON.stringify(ch.choices.map((choice) => [choice.if || null, settled(choice.options).map((opt) => [
     opt.points || 0, opt.integrity || 0, opt.leadership || 0, opt.threat || 0, opt.flags || [], opt.if || null,
     opt.next == null ? null : opt.next, opt.end || null, opt.fin || null, opt.routes || []
   ])]))]);
@@ -796,7 +845,7 @@ data.chapters.forEach((ch) => {
     choices: ch.choices.map((choice) => ({
       qid: choice.qid,
       if: choice.if || null,
-      options: (choice.options || []).slice().sort((a, b) => String(a.oid).localeCompare(String(b.oid))).map((opt) => ({
+      options: settled(choice.options).sort((a, b) => String(a.oid).localeCompare(String(b.oid))).map((opt) => ({
         oid: opt.oid,
         points: opt.points || 0,
         integrity: opt.integrity || 0,
@@ -828,6 +877,8 @@ const stats = {
   chapters: data.chapters.length,
   decisions: data.chapters.reduce((n, c) => n + c.choices.length, 0),
   puzzles: data.chapters.reduce((n, c) => n + c.choices.filter((ch) => ch.exhibit).length, 0),
+  picks: data.chapters.reduce((n, c) => n + c.choices.filter((ch) => ch.pick).length, 0),
+  debates: data.chapters.filter((c) => c.debate).length,
   options: data.chapters.reduce((n, c) => n + c.choices.reduce((m, ch) => m + ch.options.length, 0), 0),
   beats: data.chapters.reduce((n, c) => n + allBeats(c).length, 0),
   endings: data.endings.length,
@@ -843,6 +894,7 @@ data.chapters.forEach((c) => {
   allBeats(c).forEach((b) => { stats.words += countWords(b.text); });
   c.choices.forEach((ch) => {
     stats.words += countWords(ch.prompt);
+    if (ch.pick) ch.pick.items.forEach((x) => { stats.words += countWords(x.name) + countWords(x.desc) + countWords(x.why); });
     ch.options.forEach((o) => { stats.words += countWords(o.label) + countWords(o.outcome) + countWords(o.why); });
   });
 });
@@ -890,7 +942,7 @@ const out = {
 
 console.log(
   `Saga ${stats.sagas} · akta ${stats.acts} · bab utama ${stats.main} · cabang ${stats.branches} · ` +
-  `keputusan ${stats.decisions} · teka-teki ${stats.puzzles} · opsi ${stats.options} · beat ${stats.beats} · ending ${stats.endings} ` +
+  `keputusan ${stats.decisions} · teka-teki ${stats.puzzles} · pilih bukti ${stats.picks} · debat ${stats.debates} · opsi ${stats.options} · beat ${stats.beats} · ending ${stats.endings} ` +
   `(cepat ${stats.early}, saga ${stats.sagaEndings}, final ${stats.finalEndings}) · bukti ${stats.clues} · ` +
   `tokoh ${stats.cast} · ±${stats.words.toLocaleString('id-ID')} kata`
 );

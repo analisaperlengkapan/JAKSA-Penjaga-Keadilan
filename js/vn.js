@@ -69,6 +69,7 @@
       shift: [],
       optionOrders: {},
       puzzles: {},
+      picks: {},
       hints: {},
       build: D.build || '',
       layout: window.VN_SAVE ? window.VN_SAVE.layout : 2,
@@ -422,6 +423,7 @@
       if (typeof s.optionOrders !== 'object' || !s.optionOrders) s.optionOrders = {};
       if (typeof s.puzzles !== 'object' || !s.puzzles) s.puzzles = {};
       if (typeof s.hints !== 'object' || !s.hints) s.hints = {};
+      if (typeof s.picks !== 'object' || !s.picks) s.picks = {};
       if (window.VN_SAVE && window.VN_SAVE.prepareResume) {
         // Bab yang masih cocok melanjutkan kursor; bab yang berubah dipulihkan
         // ke keadaan sebelum keputusan pertamanya agar tidak dihitung dua kali.
@@ -815,11 +817,140 @@
       '</tbody></table></div>' +
       '<p class="exhibit-swipe" aria-hidden="true">Geser tabel ke samping untuk kolom berikutnya →</p>' +
       (ex.note ? '<p class="exhibit-note">' + fmt(ex.note) + '</p>' : '') +
-      (state.hints[key]
-        ? '<p class="exhibit-hint"><b>Petunjuk</b> ' + fmt(ex.hint) + '</p>'
-        : '<button class="exhibit-ask" id="btn-hint" type="button">' + (state.leadership >= R.limit.team ? 'Tanya tim (tidak mengurangi nilai)' : 'Buka petunjuk') + '</button>') +
+      hintHtml(ex.hint, key) +
       '</figure>';
   }
+  function hintHtml(text, key) {
+    return state.hints[key]
+      ? '<p class="exhibit-hint"><b>Petunjuk</b> ' + fmt(text) + '</p>'
+      : '<button class="exhibit-ask" id="btn-hint" type="button">' + (state.leadership >= R.limit.team ? 'Tanya tim (tidak mengurangi nilai)' : 'Buka petunjuk') + '</button>';
+  }
+
+  /* ------------------------------------------------------------------ *
+   * Pilih bukti: beberapa kartu, hanya sebagian yang membuktikan unsurnya
+   * ------------------------------------------------------------------ */
+  function titled(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
+  var chosen = []; // kartu yang sedang ditandai; baru disimpan sesudah diajukan
+  function picksOf(ch, d) {
+    var choice = choicesOf(ch)[d];
+    var list = state.picks[ch.id + ':' + d];
+    return choice && choice.pick && Array.isArray(list) ? list.filter(function (i) { return choice.pick.items[i]; }) : [];
+  }
+  function pickNames(ch, d) {
+    return picksOf(ch, d).map(function (i) { return choicesOf(ch)[d].pick.items[i].name; }).join(', ');
+  }
+  function pickHtml(choice, order, key) {
+    var pick = choice.pick;
+    return '<div class="brief"><small>' + (pick.noun === 'bukti' ? 'Yang harus dibuktikan' : 'Yang dicari') + '</small><p>' + fmt(pick.title) + '</p>' + hintHtml(pick.hint, key) + '</div>' +
+      '<div class="cards">' + order.map(function (i, pos) {
+        var x = pick.items[i];
+        return '<button class="card" type="button" data-card="' + i + '" aria-pressed="false">' +
+          '<span class="card-pic">' + img(M.clueUrl(x.img)) + '<b>' + (pos + 1) + '</b></span>' +
+          '<span class="card-text"><strong>' + fmt(x.name) + '</strong><small>' + fmt(x.desc) + '</small></span></button>';
+      }).join('') + '</div>' +
+      '<button class="btn btn-gold cards-go" id="btn-pick" type="button" disabled></button>';
+  }
+  function bindPick(choice, shownAt) {
+    var go = $('btn-pick');
+    var cards = [].slice.call(els.choice.querySelectorAll('[data-card]'));
+    function draw() {
+      cards.forEach(function (b) {
+        var on = chosen.indexOf(+b.dataset.card) !== -1;
+        b.classList.toggle('is-on', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      var left = choice.pick.n - chosen.length;
+      go.disabled = left > 0;
+      go.textContent = left > 0 ? 'Pilih ' + left + (chosen.length ? ' lagi' : ' ' + choice.pick.noun) : 'Ajukan ' + choice.pick.n + ' ' + titled(choice.pick.noun) + ' Ini';
+    }
+    cards.forEach(function (b) {
+      b.addEventListener('click', function (e) {
+        if (e.isTrusted && Date.now() - shownAt < 400) return;
+        var i = +b.dataset.card;
+        var at = chosen.indexOf(i);
+        if (at !== -1) chosen.splice(at, 1);
+        else {
+          if (chosen.length === choice.pick.n) chosen.shift(); // kartu pertama dilepas, jadi pemain bisa langsung menukar
+          chosen.push(i);
+        }
+        sound('tick');
+        draw();
+      });
+    });
+    go.addEventListener('click', function () {
+      if (chosen.length !== choice.pick.n) return;
+      state.picks[chapter().id + ':' + state.decision] = chosen.slice();
+      choose(R.pickTier(choice, chosen));
+    });
+    draw();
+  }
+  // Ulasan tiap kartu sesudah bukti diajukan: yang tepat, yang keliru, dan yang terlewat.
+  function pickReviewHtml(ch, d) {
+    var pick = choicesOf(ch)[d].pick;
+    var mine = picksOf(ch, d);
+    if (!mine.length) return '';
+    var rows = pick.items.map(function (x, i) { return { x: x, mine: mine.indexOf(i) !== -1 }; })
+      .filter(function (r) { return r.mine || r.x.ok; })
+      .sort(function (a, b) { return (b.mine - a.mine) || (b.x.ok - a.x.ok); });
+    return '<ul class="review">' + rows.map(function (r) {
+      var kind = !r.mine ? ['is-missed', 'Terlewat'] : r.x.ok ? ['is-ok', 'Tepat'] : ['is-no', 'Keliru'];
+      return '<li class="' + kind[0] + '">' + img(M.clueUrl(r.x.img)) + '<div><strong>' + fmt(r.x.name) + '</strong><em>' + kind[1] + '</em><p>' + fmt(r.x.why) + '</p></div></li>';
+    }).join('') + '</ul>';
+  }
+  function pickTally() {
+    var out = { seen: 0, right: 0, full: 0 };
+    Object.keys(state.picks).forEach(function (k) {
+      var at = k.split(':');
+      var ch = byId[at[0]];
+      var list = ch ? picksOf(ch, +at[1]) : [];
+      if (!list.length) return;
+      var pick = choicesOf(ch)[+at[1]].pick;
+      var ok = list.filter(function (i) { return pick.items[i].ok; }).length;
+      out.seen += pick.n;
+      out.right += ok;
+      if (ok === pick.n) out.full += 1;
+    });
+    return out;
+  }
+
+  /* ------------------------------------------------------------------ *
+   * Debat: beberapa ronde, satu pengukur keyakinan
+   * ------------------------------------------------------------------ */
+  // Nilai pengukur sesudah ronde yang sudah dijawab, dihitung dari jejak supaya ikut mundur saat diulang.
+  function duelAt(ch, until) {
+    var points = [];
+    for (var n = state.trail.length - 1; n >= 0 && state.trail[n][0] === ch.id; n -= 1) {
+      var t = state.trail[n];
+      var q = choicesOf(ch)[t[1]];
+      if (t[1] <= until && q && q.debate && q.options[t[2]]) points.unshift(q.options[t[2]].points || 0);
+    }
+    return R.debate(points, duelRounds(ch).length);
+  }
+  function duelRounds(ch) {
+    return choicesOf(ch).map(function (c, i) { return c.debate ? i : -1; }).filter(function (i) { return i !== -1; });
+  }
+  function duelHtml(ch, from, to) {
+    var d = ch.debate;
+    var rounds = duelRounds(ch);
+    var foe = castOf(d.foe);
+    return '<div class="duel" id="duel" data-to="' + to + '" style="--v:' + from + '%">' +
+      '<figure>' + img(M.thumbUrl(faceOf('you'))) + '<figcaption>' + esc(state.name) + '</figcaption></figure>' +
+      '<div class="duel-mid"><p><span>Ronde ' + (rounds.indexOf(state.decision) + 1) + ' dari ' + rounds.length + '</span><b id="duel-v">' + from + '%</b></p>' +
+        '<div class="duel-bar" role="meter" aria-label="Keyakinan ' + esc(d.judge) + '" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' + to + '"><i></i></div>' +
+        '<small>Keyakinan ' + esc(d.judge) + ' · menang mulai ' + R.debateWin + '%</small></div>' +
+      '<figure class="is-foe">' + img(M.thumbUrl(faceOf(d.foe))) + '<figcaption>' + esc(foe.name.split(' ')[0]) + '</figcaption></figure></div>';
+  }
+  function runDuel() {
+    var el = $('duel');
+    if (!el || el.style.getPropertyValue('--v') === el.dataset.to + '%') return;
+    setTimeout(function () {
+      if (!document.body.contains(el)) return;
+      el.style.setProperty('--v', el.dataset.to + '%');
+      $('duel-v').textContent = el.dataset.to + '%';
+    }, 350);
+  }
+  function duelVerdict(points) { return points >= 10 ? ['is-hit', 'Mengena!'] : points >= 4 ? ['is-held', 'Tertahan'] : ['is-broken', 'Dipatahkan']; }
+
   function puzzleTally() {
     var out = { solved: 0, seen: 0, clean: 0 };
     Object.keys(state.puzzles).forEach(function (k) {
@@ -850,6 +981,8 @@
       if (check(opt.if)) visible.push(i);
       else if (lockReason(opt.if)) locked.push(lockReason(opt.if));
     });
+    if (choice.pick) visible = choice.pick.items.map(function (x, i) { return i; });
+    chosen = [];
     var key = ch.id + ':' + state.decision;
     var order = state.optionOrders[key];
     var valid = order && order.length === visible.length && order.every(function (i) { return visible.indexOf(i) !== -1; });
@@ -860,19 +993,20 @@
     }
     els.choice.classList.toggle('has-exhibit', !!choice.exhibit);
     els.choice.innerHTML =
-      '<p class="choice-label">' + (choice.exhibit ? 'Teka-teki' : 'Keputusan') + (choices.length > 1 ? ' ' + (state.decision + 1) + ' dari ' + choices.length : '') + '<span>urutan diacak</span></p>' +
+      '<p class="choice-label">' + (choice.exhibit ? 'Teka-teki' : choice.pick ? 'Pilih ' + titled(choice.pick.noun) : choice.debate ? 'Debat' : 'Keputusan') + (choices.length > 1 ? ' ' + (state.decision + 1) + ' dari ' + choices.length : '') + '<span>urutan diacak</span></p>' +
       (choice.exhibit ? exhibitHtml(choice.exhibit, key) : '') +
-      '<div class="options">' +
+      (choice.debate ? duelHtml(ch, duelAt(ch, state.decision - 1), duelAt(ch, state.decision - 1)) : '') +
+      (choice.pick ? pickHtml(choice, order, key) : '<div class="options">' +
         order.map(function (i, pos) {
           var opt = choice.options[i];
           var badges = optionCondBadges(opt);
-          return '<button class="option" type="button" data-choice="' + i + '"><b>' + (pos + 1) + '</b><span>' + fmt(opt.label) +
+          return '<button class="option" type="button" data-choice="' + i + '"><b>' + (pos + 1) + '</b><span>' + (opt.tactic ? '<i class="tactic">' + esc(opt.tactic) + '</i>' : '') + fmt(opt.label) +
             (badges.length ? '<em class="option-badges">' + badges.map(esc).join(' · ') + '</em>' : '') + '</span></button>';
         }).join('') +
         locked.map(function (why) {
           return '<div class="option is-locked" aria-disabled="true"><b>?</b><span>' + esc(why) + '</span></div>';
         }).join('') +
-      '</div>';
+      '</div>');
     els.choice.hidden = false;
     // Pilihan muncul tepat di bawah jari yang baru mengetuk dialog, jadi ketukan ganda jangan sampai ikut memilih.
     var shownAt = Date.now();
@@ -882,6 +1016,7 @@
         choose(parseInt(btn.dataset.choice, 10));
       });
     });
+    if (choice.pick) bindPick(choice, shownAt);
     var wide = els.choice.querySelector('.exhibit-scroll');
     if (wide && wide.scrollWidth > wide.clientWidth + 4) wide.parentNode.classList.add('is-wide');
     if ($('btn-hint')) $('btn-hint').onclick = function () {
@@ -890,7 +1025,7 @@
       save();
       var p = document.createElement('p');
       p.className = 'exhibit-hint';
-      p.innerHTML = '<b>Petunjuk</b> ' + fmt(choice.exhibit.hint);
+      p.innerHTML = '<b>Petunjuk</b> ' + fmt((choice.exhibit || choice.pick).hint);
       this.parentNode.replaceChild(p, this);
     };
     pushLog('choice', 'you', plain(choice.prompt));
@@ -930,8 +1065,16 @@
       state.puzzles[ch.id + ':' + state.decision] = state.lastDelta.best ? 1 : 0;
       state.lastDelta.puzzle = state.lastDelta.best ? 'ok' : 'miss';
     }
+    if (choice.debate) {
+      var rounds = duelRounds(ch);
+      state.lastDelta.duel = [duelAt(ch, state.decision - 1), duelAt(ch, state.decision)];
+      if (rounds[rounds.length - 1] === state.decision) {
+        state.lastDelta.won = state.lastDelta.duel[1] >= R.debateWin;
+        if (state.lastDelta.won) addFlags([ch.debate.flag]);
+      }
+    }
     if (state.notes.indexOf(ch.id) === -1) state.notes.push(ch.id);
-    pushLog('outcome', 'you', plain(opt.label));
+    pushLog('outcome', 'you', choice.pick ? 'Mengajukan: ' + plain(pickNames(ch, state.decision)) : plain(opt.label));
     state.outcome = index;
     if (beatsOf(ch, 'react').length) { sound('click'); playSeg('react'); return; }
     renderOutcome();
@@ -1006,7 +1149,7 @@
     state.rewinds += 1;
     var kept = {};
     state.trail.forEach(function (x) { kept[x[0] + ':' + x[1]] = true; });
-    Object.keys(state.puzzles).forEach(function (k) { if (!kept[k]) delete state.puzzles[k]; });
+    [state.puzzles, state.picks].forEach(function (m) { Object.keys(m).forEach(function (k) { if (!kept[k]) delete m[k]; }); });
     state.beat = 0;
     state.seg = t[1] ? 'lead' : 'open';
     state.outcome = null;
@@ -1081,21 +1224,30 @@
     }
     var d = state.lastDelta || {};
     var chips = [];
+    if (choice.pick) {
+      var right = picksOf(ch, state.decision).filter(function (i) { return choice.pick.items[i].ok; }).length;
+      chips.push('<span class="chip ' + (right === choice.pick.n ? 'up' : 'down') + '">' + right + ' dari ' + choice.pick.n + ' ' + choice.pick.noun + ' tepat</span>');
+    }
     if (d.puzzle) chips.push('<span class="chip ' + (d.puzzle === 'ok' ? 'up' : 'down') + '">' + (d.puzzle === 'ok' ? 'Teka-teki terpecahkan' : 'Teka-teki meleset') + '</span>');
     if (d.i) chips.push('<span class="chip ' + (d.i > 0 ? 'up' : 'down') + '">Integritas ' + signed(d.i) + '</span>');
     if (d.l) chips.push('<span class="chip ' + (d.l > 0 ? 'up' : 'down') + '">Kepemimpinan ' + signed(d.l) + '</span>');
     if (d.t) chips.push('<span class="chip ' + (d.t > 0 ? 'threat-up' : 'threat-down') + '">Ancaman ' + signed(d.t) + '</span>');
     if (d.links > 0) chips.push('<span class="chip thread">Benang merah +' + d.links + '</span>');
     if (d.i || d.l || d.t) chips.push('<button class="chip-help" type="button" data-open="report">Apa artinya?</button>');
+    var verdict = choice.debate && d.duel ? duelVerdict(opt.points || 0) : null;
     els.outcome.innerHTML =
+      (verdict ? '<div class="duel-wrap"><p class="duel-stamp ' + verdict[0] + '">' + verdict[1] + '</p>' + duelHtml(ch, fresh ? d.duel[0] : d.duel[1], d.duel[1]) +
+        (d.won != null ? '<p class="duel-result ' + (d.won ? 'is-won' : 'is-lost') + '">' + (d.won ? 'Kamu memenangkan adu argumen ini.' : 'Kali ini lawanmu lebih meyakinkan.') + '</p>' : '') + '</div>' : '') +
       (chips.length ? '<div class="chips">' + chips.join('') + '</div>' : '') +
       ((d.clues || []).length ? '<div class="finds">' + d.clues.map(function (f) {
         return '<article class="find">' + img(M.clueUrl(M.clue(f))) + '<div><small>Bukti baru</small><strong>' + esc(D.clues[f].name) + '</strong><p>' + fmt(D.clues[f].desc) + '</p></div></article>';
       }).join('') + '</div>' : '') +
+      (choice.pick ? pickReviewHtml(ch, state.decision) : '') +
       '<p class="outcome-label">' + (choice.exhibit ? 'Cara Memecahkannya' : 'Catatan Hukum') + '</p>' +
       '<p class="outcome-why">' + fmt(opt.why) + '</p>' +
       '<button class="btn btn-gold" id="btn-next" type="button">' + esc(label) + '</button>';
     els.outcome.hidden = false;
+    runDuel();
     $('btn-next').onclick = function () { sound('click'); proceed(exit); };
     if (fresh) {
       var d0 = state.lastDelta || {};
@@ -1221,6 +1373,7 @@
     var kindLabel = e.kind === 'early' ? 'Tamat Lebih Cepat' : e.kind === 'saga' ? 'Akhir Saga ' + roman(e.saga || finished.saga) : 'Akhir Final';
     var totalVisited = state.visited.length;
     var tally = puzzleTally();
+    var picked = pickTally();
     els.screenEnd.innerHTML =
       '<div class="end-art" aria-hidden="true">' + img(M.sceneUrl(endScene(e))) + '</div>' +
       '<article class="end-card is-' + e.kind + '">' +
@@ -1233,6 +1386,7 @@
           '<span>Poin<strong>' + state.score + ' / ' + state.maxScore + '</strong></span>' +
           '<span>Bukti<strong>' + ofTotal(cluesOwned().length, Object.keys(D.clues || {}).length, meta) + '</strong></span>' +
           (tally.seen ? '<span>Teka-teki<strong>' + tally.solved + ' / ' + tally.seen + (tally.clean ? ' · ' + tally.clean + ' tanpa petunjuk' : '') + '</strong></span>' : '') +
+          (picked.seen ? '<span>Kartu yang kamu pilih<strong>' + picked.right + ' / ' + picked.seen + ' tepat</strong></span>' : '') +
           (state.rewinds ? '<span>Keputusan diulang<strong>' + state.rewinds + ' kali</strong></span>' : '') +
           '<span>Berkas dibuka<strong>' + ofTotal(totalVisited, D.chapters.length, meta) + '</strong></span>' +
           '<span>Akhir ditemukan<strong>' + ofTotal(meta.endings.length, D.endings.length, meta) + '</strong></span>' +
@@ -1481,7 +1635,7 @@
     if (logView === 'choices') {
       return head + (total ? '<p class="empty">Salah pilih? Kembali ke salah satu keputusan ini. Semua yang terjadi sesudahnya akan dimainkan ulang.</p>' +
         made.map(function (d, n) {
-          return d ? '<article class="log-pick"><small>' + esc(whereOf(d.ch)) + ' · ' + fmt(d.ch.title) + '</small><p>' + fmt(d.choice.prompt) + '</p><p class="log-mine"><b>Pilihanmu</b>' + fmt(d.opt.label) + '</p>' + (canRewind(n) ? againHtml(n) : '<p class="empty">Bab ini sudah tertutup oleh pilihanmu sebelumnya, jadi keputusannya tidak bisa diulang.</p>') + '</article>' : '';
+          return d ? '<article class="log-pick"><small>' + esc(whereOf(d.ch)) + ' · ' + fmt(d.ch.title) + '</small><p>' + fmt(d.choice.prompt) + '</p><p class="log-mine"><b>Pilihanmu</b>' + fmt(mineOf(n, d)) + '</p>' + (canRewind(n) ? againHtml(n) : '<p class="empty">Bab ini sudah tertutup oleh pilihanmu sebelumnya, jadi keputusannya tidak bisa diulang.</p>') + '</article>' : '';
         }).reverse().join('') : '<p class="empty">Belum ada keputusan yang bisa diulang.</p>');
     }
     return head + (state.log.length ? state.log.map(function (it) {
@@ -1489,6 +1643,8 @@
       return '<div class="log-item is-' + it.k + '"><strong>' + esc(who) + '</strong>' + esc(it.t) + (it.c != null && canRewind(it.c) ? againHtml(it.c) : '') + '</div>';
     }).join('') : '<p class="empty">Riwayat muncul setelah kamu mulai membaca.</p>');
   }
+  // Untuk kartu bukti yang tercatat hanya tingkat hasilnya; nama kartunya dibaca dari state.picks.
+  function mineOf(n, d) { return d.choice.pick && pickNames(d.ch, state.trail[n][1]) || d.opt.label; }
   function againHtml(n) { return '<div class="log-again"><button type="button" data-again="' + n + '">Ulangi dari sini</button></div>'; }
   // Kembali membatalkan bacaan sesudahnya, jadi selalu ditanyakan dulu di tempat.
   function askAgain(btn) {
@@ -1924,7 +2080,7 @@
     if (document.body.dataset.screen !== 'game' || overlayOpen()) return;
     if (e.target && e.target.closest && e.target.closest('input, textarea, select')) return;
     if (state.phase === 'choice' && /^[1-9]$/.test(e.key)) {
-      var btn = els.choice.querySelectorAll('[data-choice]')[parseInt(e.key, 10) - 1];
+      var btn = els.choice.querySelectorAll('[data-choice], [data-card]')[parseInt(e.key, 10) - 1];
       if (btn) { e.preventDefault(); btn.click(); }
       return;
     }

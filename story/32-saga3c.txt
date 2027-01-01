@@ -10,6 +10,7 @@ benny | Benny Tarigan | BT | Kepala Lapas Kelas I Bandar Karya | Kalapas | #a296
 dodi | Dodi Pratama | DP | Mahasiswa · Tersangka Narkotika | Tersangka | #a9bcd0 | short | Sembilan belas tahun, semester tiga. Ditangkap dengan 0,8 gram sabu.
 irawati | Irawati Siahaan | IS | Kepala Bidang Pemberantasan dan Intelijen · BNN Provinsi Nusa Karya | Kabid Berantas BNNP | #9fb5a8 | short police | Selalu duduk menghadap pintu, dan selalu tahu siapa yang baru saja keluar.
 vania | Vania Kristanti | VK | Kepala Kepatuhan · PT Koinara Digital Aset | Kepatuhan Bursa Kripto | #c3a9c9 | long glasses | Bicara dalam alamat dompet dan nilai hash.
+slamet | Slamet Riyanto | SR | Sopir ekspedisi · Pemain judi daring | Sopir | #a89a80 | cap | Pernah menang empat puluh ribu, dan belum selesai membayarnya sampai sekarang.
 @@END
 
 // ---------------------------------------------------------------------
@@ -21,6 +22,7 @@ vania | Vania Kristanti | VK | Kepala Kepatuhan · PT Koinara Digital Aset | Kep
 
 @@CLUE b_kurir_tempel | Foto titik tempel | Ponsel Dodi berisi tiga puluh foto pinggir jalan dengan koordinat: tanda kurir "tempel", bukan sekadar pemakai.
 @@CLUE b_sipir_kurir | Sipir yang mengambil paket | Pengambil paket di titik tempel Pasar Subuh adalah sipir Lapas Kelas I yang sedang cuti.
+@@CLUE b_server_judi | Server situs judi | Pemilik situs mengatur kemungkinan menang empat persen dan menyapu uangnya setiap pukul 02.00. Adminnya digaji PT Garda Tagih.
 @@CLUE b_buku_pakde | Buku "Pak Dhe" | Catatan setoran mingguan dari dalam sel 9: pemasok, kurir, sipir, dan "dinding" (Kalapas) dengan nominal masing-masing.
 @@CLUE b_dompet_kripto | Dompet setiap Jumat | Setoran stablecoin masuk ke dompet di Koinara setiap Jumat pukul 02.00, saat pergantian regu jaga lapas. Akunnya memakai identitas peminjam DanaKilat.
 @@CLUE b_corvin_custody | Corvin Digital Custody | Dari Koinara, aset kripto ditarik ke kustodian tak berizin di Saint Corvin, ke akun yang sama yang membayar PT Garda Holding.
@@ -116,6 +118,10 @@ irawati: Saya jujur saja, Pak. Dua informan saya itu, yang satu umurnya dua pulu
 < irawati: Tim Bapak pernah membuntuti orang?
 < you: Mereka cepat belajar.
 < irawati: Bandar juga begitu.
+* [5 baru i+1] Pindahkan Dodi dan ibunya ke provinsi lain dulu. Ia boleh bicara kapan pun ia siap, atau tidak sama sekali.
+> Dodi mulai bekerja di bengkel sepupunya. Ia menelepon Irawati empat bulan kemudian, dengan semua yang ia ketahui. Ketiga puluh satu titik itu sudah lama pindah.
+! Mendahulukan keselamatan saksi muda itu layak dipuji. Keterangannya tetap bisa dicatat secara resmi sebelum ia dipindahkan, dengan perlindungan yang sama.
+< irawati: Nomornya saya simpan di sebelah nomor yang satu lagi, Pak.
 
 === 3551 | Titik Tempel di Pasar Subuh
 @branch 3502
@@ -170,6 +176,10 @@ irawati @radio: Yang masuk nanti saya. Yang menjelaskan ke hakim, Bapak. Jadi sa
 ! Menunggu izin adalah prosedur normal, tetapi keadaan mendesak yang terdokumentasi membolehkan langkah lebih cepat demi mencegah hilangnya bukti dan menyelamatkan orang.
 < irawati @radio: (berbisik) Pak, dia sedang menelepon untuk minta perintah.
 < you: Tunggu suratnya.
+* [6 baru i+1 ->3503] Minta Irawati menyelamatkan Dodi saja, lalu keluar. Gudangnya digeledah nanti kalau izin pengadilan sudah terbit.
+> Dodi selamat, dan itu yang pertama kali ia sadari. Ketika izinnya terbit, gudang itu sudah wangi pemutih lantai. Papan tulisnya masih ada, bersih, dengan spidol di tempatnya.
+! Mendahulukan nyawa itu benar. Keadaan sangat perlu dan mendesak juga membolehkan bukti yang hampir musnah diamankan, asal persetujuan pengadilan segera diminta.
+< irawati @radio: Anaknya dapat, Pak. Sisanya kita tinggalkan untuk mereka bereskan.
 @place Pelabuhan Bandar Karya · Ambulans
 @time Fajar
 narrator @dodi: Kamu tiba ketika semuanya sudah selesai. Dodi duduk di ambulans memegang gelas plastik. Ia menanyakan apakah ini berarti ia orang baik atau orang jahat. Irawati bilang, hari ini ia orang yang masih hidup; yang lain bisa dibicarakan siangnya.
@@ -210,6 +220,58 @@ benny: Dinding? (memandang sekeliling) Ini penjara, Pak. Di sini semuanya dindin
 < benny: Surat perintahnya mana, Pak Kajati?
 < narrator: Empat ratus orang ikut menunggu jawabanmu.
 
+=== 3506 | Putaran Gratis
+@place Kejati Nusa Karya · Ruang Rapat Bidang Tindak Pidana Umum
+@time Tahun 11 · Bulan ke-1
+@bg office
+@focus Judi daring: siapa pemain, siapa bandar, dan bukti apa yang menghubungkan keduanya.
+@note Bulan ini masuk empat puluh delapan berkas judi daring. Empat puluh tujuh tersangkanya pemain, satu orang admin situs.
+narrator @irvan: Irvan Maulana, yang dulu mengurus gugatan di Tanjung Sela, sekarang kepala seksi di Bidang Tindak Pidana Umum Kejati. Tehnya masih sama. Mejanya jauh lebih penuh.
+irvan: Empat puluh delapan berkas, Pak. Empat puluh tujuh pemain, satu admin. (menimbang salah satunya di tangan) Yang ini taruhannya dua ratus ribu. Ongkos berkasnya empat ratus.
+irvan: Satu orang saya minta datang. Bukan untuk diperiksa. Supaya kita ingat seperti apa orangnya.
+narrator @slamet: Slamet, sopir ekspedisi, duduk dengan topi di pangkuan. Motornya sudah dijual. Cincin kawinnya juga.
+slamet: Awalnya dikasih putaran gratis, Pak. Menang empat puluh ribu. Saya belikan martabak buat anak-anak. (tersenyum sebentar) Itu martabak paling mahal seumur hidup saya.
+you: Habisnya berapa?
+slamet: Sembilan puluh satu juta. Istri saya tahu waktu sekolah menelepon soal uang seragam.
+? Ada empat puluh tujuh pemain seperti Slamet dan satu admin. Apa arahanmu kepada para jaksa?
+* [2 l-2] Tuntut semua pemainnya seberat mungkin. Kalau tidak ada yang berani bermain, bandarnya akan mati sendiri.
+> Empat puluh tujuh orang masuk penjara. Situsnya berganti nama dalam empat jam, dan putaran gratisnya dinaikkan menjadi dua.
+! Pemain judi diancam pidana lebih ringan (Pasal 427 KUHP) daripada penyelenggaranya (Pasal 426 KUHP). Menghukum pemain saja tidak menyentuh keuntungan bandar.
+< irvan: Lapasnya penuh, Pak. Situsnya kosong tempat parkirnya saja tidak.
+* [5 l+1] Tuntut semuanya dengan pidana denda supaya cepat selesai, termasuk adminnya. Tenaga jaksa terbatas.
+> Empat puluh delapan perkara selesai dalam tiga minggu. Admin itu membayar dendanya dengan ponsel, sambil berdiri, di depan loket.
+! Pidana denda untuk pemain bisa masuk akal. Menyamakan admin dengan pemain berarti membiarkan pintu ke bandar tertutup.
+< slamet: Denda, Pak? (melihat ke dalam topinya) Saya cari dulu, ya.
+* [10 i+1 l+2 +judi_bandar] Pisahkan keduanya. Pemain yang bukan pengelola diarahkan ke penyelesaian ringan dan pemulihan, dan seluruh tenaga dipakai untuk mengejar pemilik situsnya.
+> Empat puluh satu pemain selesai tanpa penjara, dengan syarat konseling dan rekening yang diawasi keluarga. Enam lainnya ternyata merekrut orang lain. Lima jaksa yang tadinya mengurus pemain sekarang duduk mengelilingi satu berkas admin.
+! KUHP baru membedakan penyelenggara judi dan pemainnya. Penegakan hukum yang efektif mengejar penyelenggara, aliran uang, dan pencuciannya.
+< you: Yang empat puluh tujuh itu sudah dihukum tiap malam oleh ponselnya sendiri, Pak Irvan. Cari yang tidak pernah kalah.
+irvan: Adminnya dua puluh tiga tahun, lulusan terbaik sekolahnya. Ia mengaku bekerja sendiri dari kamar kos. Pemilik situsnya "tidak ada", katanya. Ini barang-barangnya.
+?b 3 Enam barang disita dari admin itu dan para pemain. Mana tiga yang membuktikan ada bandar di belakangnya?
+# Admin itu tidak bekerja sendiri; ada pihak yang memiliki situs, mengatur hasilnya, dan mengambil uangnya.
+= rekening | Mutasi rekening penampung | Tiga ratus setoran sehari, lalu disapu habis setiap pukul 02.00 ke satu dompet kripto. | ya | Uangnya tidak berhenti di admin. Ada orang lain yang mengambilnya dengan jadwal tetap.
+= log-layar | Catatan masuk server situs | Ada dua pengguna. Yang satu, dari luar negeri, mengatur kemungkinan menang menjadi empat persen. | ya | Admin itu hanya pengguna kedua. Yang mengatur permainannya orang lain.
+= tagihan | Slip gaji admin | Empat juta setiap tanggal 25, dari PT Garda Tagih. | ya | Orang yang bekerja sendiri tidak menerima slip gaji. Namanya pun kamu kenal.
+= judi | Ponsel Slamet | Empat ribu seratus dua belas putaran dalam sembilan bulan. | tidak | Membuktikan berapa besar kerugian seorang pemain. Siapa bandarnya tidak tertulis di sana.
+= swafoto | Foto pemengaruh yang mempromosikan situsnya | Sembilan ratus ribu penayangan. | tidak | Promosi judi adalah perkara tersendiri, dan pemengaruh itu dibayar lewat perantara yang tidak ia kenal.
+= uang | Uang tunai tiga juta di kamar kos | Dalam kaleng biskuit. | tidak | Jumlahnya lebih kecil daripada gajinya sebulan. Itu tabungan, bukan hasil bandar.
+~ Siapa yang mengambil uangnya, siapa yang mengatur permainannya, dan siapa yang menggajinya?
+* [10 i+2 l+1 +admin_bicara +b_server_judi] Uangnya, permainannya, dan majikannya.
+> Admin itu melihat slip gajinya sendiri di dalam plastik bukti dan berhenti mengaku bekerja sendirian. Ia baru tahu berapa persen kemungkinan menangnya. Ia juga bermain, katanya. Setiap malam.
+! Membongkar organisasi di belakang satu pelaku membutuhkan bukti tentang aliran uang, kendali, dan hubungan kerja, bukan hanya besarnya kerugian korban.
+< irvan: Empat persen. (menuang teh untuk anak itu) Yang membuat peraturannya digaji, Nak. Yang mematuhinya jual motor.
+* [5] Dua menunjuk ke bandar, satu menunjuk ke pemain.
+> Admin itu memperhatikan bukti yang keliru, lalu kembali ke cerita lamanya. Kepemilikan situsnya terbukti belakangan, sesudah pemiliknya sempat memindahkan dua dompet.
+! Satu bukti yang salah arah memberi waktu kepada orang yang sedang kamu cari.
+< irvan: Ia melihat kita ragu, Pak. Anak pintar.
+* [2 l-1] Yang terkumpul kisah para korbannya, bukan jejak bandarnya.
+> Admin itu dipidana sendirian. Di hari putusannya dibacakan, situs yang sama mengirim pesan promosi ke semua ponsel di ruang sidang.
+! Besarnya kerugian korban penting untuk tuntutan, tetapi tidak menjawab pertanyaan tentang siapa penyelenggaranya.
+< slamet: (melihat ponselnya, lalu cepat-cepat membaliknya) Dikirimi lagi, Pak.
+irvan: PT Garda Tagih, Pak. Yang dulu menagih Bu Ratih di Waringin?
+you: Yang sama. Dulu mereka menagih utang orang. Sekarang mereka membuatnya.
+irvan: Dan jam penyapuannya. (menggeser mutasi itu lebih dekat) Pukul dua dini hari. Di buku dari sel sembilan, setorannya juga pukul dua dini hari.
+
 === 3504 | Dompet Dingin
 @place Kejati Nusa Karya · Ruang Bidang Tindak Pidana Khusus
 @time Tahun 11 · Bulan ke-1
@@ -223,6 +285,7 @@ narrator @-: Ratih Kusumawati. Guru yang kehilangan tabungan operasi anaknya di 
 you: Dia pernah kehilangan uang dalam arisan, pernah dituduh berutang di pinjaman daring, pernah tercatat berutang di bank. Sekarang ia bandar narkotika.
 maya: Dengan swafoto yang sama, Pak. Lihat, taplak mejanya juga sama.
 ratna @layar: (dari PPATK) Penarikan bulanannya ke kustodian di Saint Corvin. Corvin Digital Custody. Tidak berizin di sini. Dan akun yang sama, Pak, membayar PT Garda Holding setiap triwulan.
+maya [?admin_bicara]: Admin situs judi itu menyebut alamat yang sama, Pak. Ia menghafalnya, karena setiap malam ia yang menyalinnya. Judi, sabu, satu dompet.
 narrator [?b_dompet_kripto]: Laptop dari gudang Nomor 11 memberi kunci dompet kedua: cadangan yang belum sempat ditarik, empat ratus ribu dolar dalam stablecoin.
 ? Bagaimana aset kripto itu diamankan?
 * [10 i+2 l+2 +kripto_dibekukan +b_corvin_custody +b_dompet_kripto] Hentikan transaksinya lewat PPATK, bekukan akunnya lewat permintaan resmi, ajukan izin sita, dan pulihkan nama Ratih.
@@ -255,6 +318,7 @@ narrator @- [?kobra_dilindungi]: Kobra bersaksi di sidang Kalapas dengan pendamp
 kobra [?kobra_dilindungi]: Bu Ratih. Bilang ke dia saya minta maaf. Dulu saya yang menggedor pintunya.
 narrator [?rentut_objektif]: Fikri mengirim skripsinya yang sudah dijilid. Di halaman terima kasih ada dosennya, ibu pemilik kos, penjual nasi bungkus, dan "jaksa yang mengembalikan berkas saya".
 narrator [?rentut_ditawar]: Fikri mengirim skripsinya yang sudah dijilid. Di halaman terima kasih ada dosennya, ibu pemilik kos, dan penjual nasi bungkus. Kamu membacanya sampai bawah, lalu dari atas lagi, memastikan namamu memang tidak ada.
+narrator [?judi_bandar]: Irvan mengirim laporan mingguannya. Dari empat puluh satu pemain, tiga puluh delapan belum kembali bermain. Kata "belum" ia tulis dengan huruf besar.
 maya: Kami menyusun bagan, Pak. Api di gudang bukti Waringin dibayar lewat Garda Tagih. Menara pendingin Tanjung Sela, lewat Garda Sakti. Juru ledak Simpang Lima, lewat CV Tunas Keamanan. Ketiganya menerima uang dari akun nominee yang sama di Saint Corvin.
 narrator: Tiga kekerasan di tiga kota yang pernah kamu tinggali, dan satu pembayar di negara kepulauan yang belum pernah kamu kunjungi. Di dinding lobi, foto Endah menghadap ke pintu masuk, seperti masih menunggu seseorang datang terlambat.
 dimas: (di lobi) Gedung Bundar sudah menunggumu, Direktur. Saya Kasubdit di bawahmu nanti. Lucu, ya? Seperti diklat dulu, kamu di depan, saya di belakang.
@@ -275,6 +339,14 @@ narrator: Amplop merpati, diselipkan di antara karangan bunga perpisahan: "Dari 
 ! Pencatatan sudah benar, tetapi temuan lintas negara semestinya diteruskan secara berjenjang agar dapat ditindaklanjuti melalui kerja sama internasional.
 < maya: Cuma satu halaman, Pak?
 < you: Yang membutuhkannya nanti pasti menemukannya.
+* [5 baru l-1 +b_garda_corvin] Serahkan salinannya kepada wartawan yang kamu percaya, supaya ada yang tetap mengejarnya sesudah kamu pindah.
+> Beritanya terbit tiga minggu kemudian di halaman dalam. Kantor di Saint Corvin menutup dua rekening pada hari yang sama, lalu membuka tiga yang lain.
+! Isi berkas perkara tidak diberikan kepada media selama penelusuran berjalan. Jalur resmi lebih lambat, tetapi tidak memberi tahu pemilik rekeningnya.
+< maya: Beritanya bagus, Pak. Yang paling cepat membacanya pasti mereka.
+* [6 baru l+1] Titipkan semua bahannya kepada Kajati penggantimu, lengkap dengan daftar apa yang harus ditanyakan dan kepada siapa.
+> Penggantimu membaca daftar itu dengan sungguh-sungguh, lalu bertanya di mana letak Saint Corvin. Pada minggu kedua ada banjir, pada minggu ketiga ada pilkada, dan daftar itu turun ke dasar tumpukan.
+! Serah terima yang tertib itu kewajiban. Permintaan kerja sama lintas negara sebaiknya diajukan dulu lewat Kejaksaan Agung, supaya tetap berjalan siapa pun Kajatinya.
+< maya: Beliau rajin, Pak. Tapi daftarnya ada empat belas, dan harinya cuma tujuh.
 @place Kejati Nusa Karya · Ruang Kepala Kejaksaan Tinggi
 narrator @-: Sebelum pulang kamu masuk ke ruang Endah, yang belum juga bisa kamu sebut ruanganmu. Kamu mengembalikan kursinya ke tinggi semula. Selama setahun ini kamu diam-diam menurunkannya dua sentimeter.
 ? Ke mana langkahmu berikutnya?

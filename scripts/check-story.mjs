@@ -138,7 +138,7 @@ puzzles.problems.forEach(problem);
 // beberapa jawaban terbaik tidak dihitung.
 const bias = { n: 0, longest: 0, shortest: 0, ratio: 0 };
 D.chapters.forEach((ch) => ch.choices.forEach((choice) => {
-  if (choice.exhibit) return;
+  if (choice.exhibit || choice.pick) return; // teka-teki dan pilih bukti dijawab dengan kartu, tidak dengan teks pilihan
   const top = Math.max(...choice.options.map((o) => o.points));
   const best = choice.options.filter((o) => o.points === top);
   if (best.length !== 1) return;
@@ -188,7 +188,12 @@ function pickEnding(pool, check) {
 const SPECIAL_FLAGS = new Set(D.endings
   .filter((e) => e.pool && e.if && e.if.all && e.if.all.length === 1 && !e.if.any && !e.if.min && !e.if.count)
   .map((e) => e.if.all[0]));
+const MIN_OPTIONS = 3;
 const visitedChapters = new Set();
+// Keputusan yang hanya menampilkan dua pilihan pada suatu jalur. Persimpangan (berkarier terus atau
+// berhenti di sini, selamat atau berakhir) memang bisa hanya punya dua arah.
+const thin = new Map();
+const isFork = (choice) => choice.options.some((o) => o.fin || o.end);
 const reachedEndings = new Map();
 
 // strategy: 'best' | 'worst' | 'random'; carry=false berhenti di akhir saga.
@@ -198,10 +203,11 @@ function play(sagaNum, strategy, { carry = false, rng = Math.random, variant = n
   if (variant) variant.forEach((f) => (f[0] === '-' ? st.flags.delete(f.slice(1)) : st.flags.add(f)));
   const check = makeCheck(st);
   const path = [];
+  let duel = [];
   for (let guard = 0; guard < 5000; guard += 1) {
     const ch = byId.get(st.chapter);
     if (!ch) return { error: `bab ${st.chapter} tidak ada`, path };
-    if (st.decision === 0) { path.push(ch.id); visitedChapters.add(ch.id); }
+    if (st.decision === 0) { duel = []; path.push(ch.id); visitedChapters.add(ch.id); }
     const choices = ch.choices || [];
     let exit;
     if (!choices.length) {
@@ -209,6 +215,10 @@ function play(sagaNum, strategy, { carry = false, rng = Math.random, variant = n
     } else {
       const choice = choices[st.decision];
       const avail = choice.options.filter((o) => check(o.if));
+      if (!choice.pick && !isFork(choice) && avail.length < MIN_OPTIONS) {
+        const key = `bab ${ch.id} keputusan ${st.decision + 1}`;
+        thin.set(key, Math.min(thin.get(key) ?? 9, avail.length));
+      }
       if (!avail.length) return { error: `bab ${ch.id} keputusan ${st.decision + 1}: tidak ada opsi tersedia`, path };
       let opt;
       const survives = (o) => !o.end && !(o.routes || []).some((r) => r.end);
@@ -236,6 +246,11 @@ function play(sagaNum, strategy, { carry = false, rng = Math.random, variant = n
       st.maxScore += best;
       R.apply(st, opt);
       (opt.flags || []).forEach((f) => st.flags.add(f));
+      if (choice.debate) {
+        duel.push(opt.points || 0);
+        const rounds = choices.filter((c) => c.debate).length;
+        if (duel.length === rounds && R.debate(duel, rounds) >= R.debateWin) st.flags.add(ch.debate.flag);
+      }
       const last = st.decision >= choices.length - 1;
       exit = (opt.routes || []).find((r) => check(r.if))
         || (opt.next != null ? { next: opt.next } : opt.end ? { end: opt.end } : opt.fin ? { fin: opt.fin } : null);
@@ -474,6 +489,7 @@ if (!D.glossary.some((g) => g.from < 1200)) problem('glosarium: tidak ada istila
 /* ---------- laporan ---------- */
 console.log(`Cerita: ${D.sagas.length} saga · ${D.chapters.length} bab · ${D.endings.length} ending · ${RUNS} simulasi acak per saga`);
 summary.forEach((s) => console.log(`  ${s}`));
+for (const [key, n] of [...thin].sort()) problem(`${key}: ada jalur yang hanya menampilkan ${n} pilihan, padahal minimal ${MIN_OPTIONS}`);
 console.log(`Bab terkunjungi: ${visitedChapters.size}/${D.chapters.length} · ending tercapai: ${reachedEndings.size}/${D.endings.length}`);
 console.log(`Teka-teki: ${puzzles.count} dihitung ulang · jawaban terbaik paling panjang ${share('longest')}%, paling pendek ${share('shortest')}%, rasio ${meanRatio.toFixed(2)}`);
 warnings.forEach((w) => console.log(`PERINGATAN ${w}`));

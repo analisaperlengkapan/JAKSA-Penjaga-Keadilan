@@ -36,7 +36,7 @@ kurir | Petugas Ekspedisi | PE | Petugas loket agen ekspedisi Waringin | Agen Ek
 
 === 1401 | Surat Bercap Merpati
 @place Kejari Waringin · Ruang Seksi Tindak Pidana Khusus
-@time Tahun 2 · Bulan ke-8
+@time Tahun 2 · Bulan ke-7
 @bg office
 @focus Menindaklanjuti pengaduan masyarakat: pengumpulan data dan keterangan sebelum penyelidikan.
 @note Pengaduan tanpa nama menuduh Kades Sukamaju menyelewengkan Dana Desa Rp1,2 miliar untuk jalan fiktif. Pengaduan anonim tetap bisa ditindaklanjuti, tetapi harus diverifikasi sebelum ada tindakan terhadap seseorang.
@@ -89,7 +89,7 @@ narrator: Tono tersenyum sopan. Di saku kemejanya, kotak stempel desa membuat to
 narrator: Malamnya, kamu menjajarkan tujuh lembar laporan realisasi di meja. Tanda tangan Harun di ketujuhnya bukan mirip, melainkan identik, sampai ke titik tinta yang sedikit melebar di ujung huruf H. Tidak ada manusia yang bisa menulis namanya sendiri dengan sama persis tujuh kali.
 ? Apa yang kamu lakukan dengan temuan tanda tangan itu?
 * [10 i+2 +b_ttd_tempel +ttd_diuji] Minta pemeriksaan laboratorium forensik atas dokumen aslinya, dan cocokkan tanggal-tanggalnya dengan catatan rumah sakit Harun.
-> Laboratorium menyimpulkan tanda tangan itu hasil cetak dari satu pindaian. Rumah sakit mencatat Harun dalam perawatan intensif pada empat dari tujuh tanggal itu.
+> Laboratorium menyimpulkan ketujuh tanda tangan itu hasil cetak dari satu pindaian. Rumah sakit provinsi berjanji mengirim catatan perawatan Harun minggu depan, lengkap dengan jam kunjungannya.
 ! Keaslian tanda tangan diuji melalui pemeriksaan ahli. Dokumen pembanding dan alibi yang tercatat dapat menguatkan atau membantah suatu tuduhan.
 < you: Kalau orang menulis namanya tujuh kali, hasilnya tujuh nama yang sedikit berbeda. Di sini hanya ada satu nama, lalu enam salinan.
 * [4 i+1 l-1 +b_ttd_tempel] Catat saja kecurigaanmu. Tanda tangan yang nyaris sama wajar untuk orang yang menandatangani ratusan lembar.
@@ -103,6 +103,7 @@ narrator: Malamnya, kamu menjajarkan tujuh lembar laporan realisasi di meja. Tan
 @place Desa Sukamaju · Rumah Kepala Desa
 < harun: Saya boleh ambil obat dulu, Nak? Di atas kulkas.
 @place Desa Sukamaju · Balai Desa
+@time Seminggu kemudian
 tono: Saya antar sendiri dokumennya tiap hari, Pak. Naik bus dua kali ganti. Tanya saja perawatnya.
 you: Tiap hari? Tanpa bolong satu hari pun?
 tono: Saya tidak pernah bolos mengurus Pak Kades.
@@ -122,14 +123,15 @@ tono: Saya tidak pernah bolos mengurus Pak Kades.
 > Dimas melingkari empat nomor itu, lalu berhenti di nomor tujuh. "Serah terima tanggal delapan. Pengecoran tahap satu tanggal sebelas." Ia menatapmu. "Mereka menyerahkan jalan yang belum dicor."
 ! Tanggal 6, 7, 8, dan 9 Agustus jatuh pada laporan 3, 5, 7, dan 2. Ada satu kejanggalan lagi: jalan diserahterimakan (8 Agustus) sebelum pengecoran tahap satu (11 Agustus).
 * [5] Laporan 1, 2, 3, 5, dan 7. Harun sudah dirawat sejak tanggal empat.
-> Harun mengernyit. "Tanggal lima saya masih duduk, masih makan bubur. Tono memang datang." Kamu mencoret satu nomor. Pembela Tono pasti akan menemukannya juga.
+> "Tanggal lima operasinya belum," kata Dimas. "Jam besuk masih dibuka. Tono memang tercatat datang." Kamu mencoret satu nomor. Pembela Tono pasti akan menemukannya juga.
 ! Pada 5 Agustus Harun sudah dirawat, tetapi belum dioperasi dan masih bisa dikunjungi. Yang mustahil hanya tanggal 6 sampai 9 Agustus: laporan 3, 5, 7, dan 2.
 * [3] Laporan 3, 4, 5, dan 6. Itu empat laporan yang berurutan sejak hari operasinya.
 > "Nomor empat tanggal sebelas," kata Dimas pelan. "Dia sudah di ruang rawat." Kamu mengulang dari awal, kali ini membaca kolom tanggal.
 ! Nomor laporan tidak mengikuti urutan tanggal. Laporan 4 (11 Agustus) dan 6 (10 Agustus) dibuat ketika Harun sudah boleh dikunjungi. Jawabannya laporan 2, 3, 5, dan 7.
 @place Desa Sukamaju · Rumah Kepala Desa
-narrator: Harun mengantar kalian sampai ke motor, lalu menyerahkan tiga lembar undangan sedekah bumi yang tintanya masih baru.
-harun: Hari Jumat, Nak. Datang, ya. Kalau jaksa mau makan bersama warga, warga juga mau bicara sama jaksa.
+narrator [!harun_ditahan]: Harun mengantar kalian sampai ke motor, lalu menyerahkan tiga lembar undangan sedekah bumi yang tintanya masih baru.
+narrator [?harun_ditahan]: Yang membukakan pintu istri Harun. Ia menyerahkan tiga lembar undangan sedekah bumi yang tintanya masih baru. Nama suaminya masih tercetak di bawah, sebagai tuan rumah.
+harun [!harun_ditahan]: Hari Jumat, Nak. Datang, ya. Kalau jaksa mau makan bersama warga, warga juga mau bicara sama jaksa.
 narrator: Kamu menyelipkan undangan itu ke map tanpa berpikir. Ternyata itulah barang paling penting yang kamu bawa pulang hari itu.
 
 === 1452 | Kepala Desa Mogok Makan
@@ -159,6 +161,10 @@ endah: Kesalahan prosedur bukan akhir karier, {nama}. Mempertahankannya, itu bar
 < harun: Jadi saya boleh pulang, tapi tetap penjahat?
 < you: Untuk sementara, Pak. Sampai penyidikannya selesai.
 < harun: Sementara. Umur saya enam puluh dua, Nak.
+* [1 baru i-3 +b_ttd_tempel +harun_dilepas] Keluarkan ia diam-diam malam ini lewat pintu samping, dan jangan jelaskan alasannya kepada siapa pun.
+> Harun keluar lewat pintu yang dipakai tukang sampah. Besoknya warga menyimpulkan sendiri bahwa keluarganya sudah membayar.
+! Membebaskan orang yang tidak bersalah tanpa penjelasan membiarkan namanya tetap kotor. Pemulihan nama baik adalah bagian dari perbaikannya.
+< harun: Lewat samping, Nak? (merapikan bajunya sebentar) Saya masuknya lewat depan.
 @place Kos Jaksa · Ruang Tamu
 @time Minggu malam
 narrator: Minggu itu kamu tidak mengangkat telepon Ibu. Kamu tahu persis apa yang akan ia tanyakan tentang orang yang kamu tahan.
@@ -187,6 +193,10 @@ endah: Seno Hartanto adalah adik istri Tono. Wibisono notaris setengah kota ini.
 < endah: Kamu punya faktur, garis tinta, dan firasat. Yang mana yang mau kamu perlihatkan lebih dulu kepada hakim?
 < you: Kalau mereka tertekan, mereka akan bicara, Bu.
 < endah: Orang yang tertekan memang bicara. Sayangnya, ia akan mengatakan apa saja.
+* [4 baru +b_invoice_tunas +b_akta_tunas] Minta inspektorat kabupaten memeriksa dulu. Desa itu wilayah pembinaan mereka, dan hasil auditnya bisa kita pakai nanti.
+> Inspektorat menjadwalkan pemeriksaannya sesudah Lebaran. Sampai saat itu, printernya sudah "diganti karena rusak", dan kamu harus mencari yang lama di tukang loak.
+! Koordinasi dengan pengawas internal pemerintah itu baik. Bila bukti awalnya sudah kuat, menyerahkan seluruhnya justru memberi waktu untuk menghilangkan bukti.
+< endah: Inspektorat akan datang dengan surat pemberitahuan, {nama}. Dua minggu sebelumnya.
 dimas: Semua yang ditulis si burung terbukti. Panjang jalan, nomor rekening, stempel. Siapa yang menyimpan data orang serapi ini?
 you: Atau, siapa yang menyimpan dendam serapi ini?
 ? Surat merpati itu juga perlu dipahami. Siapa yang mengirimnya, dan mengapa?
@@ -199,6 +209,10 @@ you: Atau, siapa yang menyimpan dendam serapi ini?
 ! Isi laporan memang yang terpenting. Namun memahami sumber informasi kadang membantu membaca gambaran yang lebih luas.
 < you: Isinya benar. Itu sudah cukup.
 < endah: Cukup untuk perkara yang ini.
+* [3 baru l-1] Pasang iklan kecil di koran kota: pengirim surat diminta menemui Seksi Tindak Pidana Khusus, kerahasiaannya dijamin.
+> Dalam tiga hari datang sebelas orang yang mengaku sebagai pengirim surat. Salah satunya membawa merpati.
+! Mengumumkan pencarian pelapor dapat membahayakannya dan memberi tahu pihak yang dilaporkan bahwa ada surat.
+< dimas: Yang membawa merpati itu saya suruh pulang. Burungnya tidak mau.
 
 === 1451 | Jejak Kurir Merpati
 @branch 1403
@@ -287,6 +301,10 @@ hakim: Penuntut umum, bagaimana sikap Saudara?
 < dimas: Kalau unsur "memperkaya diri"-nya goyah bagaimana?
 < you: Tidak akan goyah.
 < dimas: Kemarin kamu bilang begitu juga soal jemuran kos.
+* [6 baru] Dakwaan alternatif: korupsi atau penggelapan dalam jabatan, lalu biarkan hakim memilih mana yang paling terbukti.
+> Hakim ketua memintamu menjelaskan mana yang sebenarnya kamu yakini. Kamu menjawab keduanya, dan Hadi tersenyum kepada kata itu.
+! Dakwaan alternatif boleh dipakai bila penuntut umum belum pasti pasal mana yang paling tepat. Untuk korupsi dengan unsur yang bertingkat, susunan subsidiair lebih jelas bagi hakim.
+< hadi: "Atau", Yang Mulia. Kata yang sangat jujur.
 wibisono: Andai sumpah jabatan mengizinkan, sayalah orang pertama yang bercerita. Istri saya bilang saya ini terlalu cerewet untuk jadi notaris.
 narrator: Bangku pengunjung tertawa. Salah satu hakim anggota ikut tersenyum. Ruangan yang dingin itu mendadak terasa seperti ruang tamu, dan yang menjadi tuan rumahnya adalah saksi.
 ? Wibisono menolak bicara dengan alasan rahasia jabatan. Apa sikapmu?
@@ -298,6 +316,10 @@ narrator: Bangku pengunjung tertawa. Salah satu hakim anggota ikut tersenyum. Ru
 > Hadi keberatan, hakim mengabulkan. Wibisono melipat kacamatanya dengan sabar, seolah sudah membaca halaman terakhir lebih dulu.
 ! Pemeriksaan saksi harus relevan dan sesuai prosedur. Menekan saksi tanpa dasar justru memberi pembela alasan menyerang proses.
 < hadi: Keberatan, Yang Mulia. Penuntut umum sedang memeras, dan yang diperas sumpah jabatan orang.
+* [5 baru] Lepaskan saja saksi ini. Aktanya sudah jadi bukti surat, dan faktur desa bicara lebih jelas daripada notarisnya.
+> Wibisono membungkuk kepada majelis, kepadamu, dan kepada petugas keamanan. Ia meninggalkan ruangan tanpa satu kalimat pun yang bisa dikutip darinya.
+! Bukti surat memang bisa berdiri sendiri. Melepaskan saksi yang mengetahui asal-usul dokumen berarti kehilangan kesempatan mendengar siapa yang menyusunnya.
+< wibisono: Terima kasih, Pak Jaksa. Jarang ada yang menghargai waktu orang tua.
 seno: Saya cuma kontraktor kecil, Yang Mulia. Kalau semua kontraktor kecil dipenjara, siapa yang membangun jalan desa?
 you: Enam ratus meter, Yang Mulia. Itu jawaban atas pertanyaan terdakwa.
 ? Apa yang kamu tuntut dari Seno?
@@ -323,13 +345,13 @@ wibisono: Tuntutan yang bagus. Saya selalu senang melihat anak berbakat dari kot
 @time Tahun 3 · Bulan ke-3
 @bg village
 @focus Pemulihan kepercayaan, pendampingan pengelolaan dana desa, dan pencegahan korupsi.
-@note Perkara selesai di tingkat pertama. Desa butuh mekanisme pencegahan agar pengelolaan dana desa tidak lagi bergantung pada satu orang yang memegang stempel.
+@note Perkara selesai di tingkat pertama, dan Seno mengajukan banding. Desa butuh mekanisme pencegahan agar pengelolaan dana desa tidak lagi bergantung pada satu orang yang memegang stempel.
 narrator [?harun_dilepas]: Harun berdiri di depan balai desa, lebih kurus tetapi tegak. Warga yang dulu menonton penangkapannya kini datang membawa tumpeng kecil, dan tidak ada yang tahu siapa yang harus bicara lebih dulu.
 narrator [!harun_dilepas]: Harun berdiri di depan balai desa. Ia tidak pernah ditahan, tetapi ia tahu betapa dekatnya hal itu terjadi.
 harun: Stempel desa sekarang disimpan di brankas dengan dua kunci. Satu saya pegang, satu bendahara. Mahal juga pelajarannya.
-narrator @- [?seno_dipenjara]: Seno menjalani pidananya. Tono, sebagai saksi pelaku, mendapat pidana lebih ringan dan menangis ketika anak-anaknya menjenguk.
-harun [?uang_pengganti]: Uang penggantinya sudah masuk, Nak. Aspalnya disambung mulai Senin. Yang keberatan cuma kerbaunya.
-narrator @- [?seno_lolos]: Seno sudah bebas dan membuka perusahaan baru dengan nama lain. Aktanya dibuat di hadapan Notaris Bayu Wibisono.
+narrator @- [?seno_dipenjara]: Seno mengajukan banding dan menunggunya dari dalam rutan. Tono menerima putusannya. Sebagai orang yang membuka buku kasnya sendiri, ia dipidana lebih ringan, dan ia menangis ketika anak-anaknya menjenguk.
+harun [?uang_pengganti]: Uang penggantinya belum bisa dipakai, katanya tunggu banding. Kabupaten menalangi dulu, Nak. Betonnya disambung mulai Senin. Yang keberatan cuma kerbaunya.
+narrator @- [?seno_lolos]: Kejari mengajukan banding. Seno sudah bebas lebih dulu, karena pidananya habis dipotong masa tahanan, dan ia membuka perusahaan baru dengan nama lain. Aktanya dibuat di hadapan Notaris Bayu Wibisono.
 dimas: Satu hal mengganggu saya. "Pak W" dapat sepuluh persen dari proyek desa kecil. Kalau dia mengajari semua kontraktor di Waringin dengan cara yang sama...
 you [?wibisono_diperiksa]: Di sidang dia bilang "membantu menyusun". Orang yang mencatat akta tidak membantu menyusun.
 endah: Maka kita baru melihat satu daun dari pohon yang besar. Jangan terburu-buru, {nama}. Pohon yang ditebang dari daunnya tidak akan mati.
@@ -347,6 +369,10 @@ endah: Dari tanahnya. Cari apa yang membuat semua itu bisa tumbuh.
 < harun: Jadi habis ini kami sendiri lagi?
 < you: Ada inspektorat, Pak.
 < harun: Inspektorat datang setahun sekali. Biasanya pas panen durian.
+* [5 baru l+1] Latih tiga orang warga membaca laporan keuangan desa, dan minta Pak Harun memilih sendiri orangnya.
+> Yang dipilih Harun: seorang penjual pupuk, seorang guru mengaji, dan ibu yang dulu mengirim nasi ke tahanan. Mereka rajin sekali, sampai musim tanam tiba.
+! Warga yang paham anggaran adalah pengawas terbaik. Tanpa pendampingan tetap dan kanal pengaduan, semangatnya bergantung pada tiga orang itu saja.
+< harun: Tiga orang cukup, Nak. Dulu yang menandatangani cuma satu.
 @place Kos Jaksa · Ruang Tamu
 @time Hari Minggu
 narrator: Hari Minggu kamu menelepon Ibu lebih dulu. Kamu ingin memberi tahu bahwa namamu diusulkan menjadi kepala subseksi.
@@ -377,7 +403,7 @@ narrator: Sebulan setelah pelantikan, telepon kos itu berdering lagi. Bukan hari
 @time Tahun 3 · Bulan ke-4 · 02.10
 @bg night
 @focus Pengamanan lokasi kejadian, inventarisasi barang bukti, dan bukti cadangan.
-@note Gudang barang bukti terbakar dua hari sebelum memori banding perkara Seno diajukan. Di dalamnya ada dokumen asli perkara desa dan perangkat dompet kripto dari perkara arisan.
+@note Gudang barang bukti terbakar dua hari sebelum bukti asli perkara Seno dikirim ke Pengadilan Tinggi yang memeriksa bandingnya. Di dalamnya ada dokumen asli perkara desa dan perangkat dompet kripto dari perkara arisan.
 @place Kos Jaksa · Ruang Tamu
 narrator: Telepon berdering pukul dua lewat sepuluh.
 sari @telepon: Gudang, Pak. (suaranya hilang ditelan sirene) Gudang terbakar.
@@ -386,7 +412,7 @@ narrator: Langit di atas kantor Kejari berwarna jingga kotor. Dua mobil pemadam 
 sari: Rak dua sampai lima habis. Dokumen asli perkara Sukamaju di rak tiga. Dompet kripto perkara arisan di lemari besi rak lima. Lemari besinya... saya tidak tahu.
 you: Siapa yang terakhir memegang kunci?
 sari: Saya. Jam lima sore. Saya cek dua kali. Saya selalu cek dua kali, Pak.
-dimas: Dua puluh tahun gudang ini tidak pernah terbakar. Lalu terbakar dua hari sebelum memori banding Seno dan seminggu sebelum lelang aset arisan?
+dimas: Dua puluh tahun gudang ini tidak pernah terbakar. Lalu terbakar dua hari sebelum bukti Seno dikirim ke Pengadilan Tinggi, dan seminggu sebelum lelang sisa aset arisan?
 yoga: Tim pemadam bilang ada bau bensin di sisi belakang. Tapi mereka bukan penyelidik kebakaran.
 endah: {nama}. Apa yang kita lakukan dalam satu jam pertama menentukan apakah kebakaran ini menjadi perkara atau menjadi musibah.
 ? Apa langkah pertamamu?
@@ -421,10 +447,14 @@ yoga: Yang menyiram bensin bisa.
 * [5] Laporkan kerugian barang bukti kepada pimpinan dan pengadilan, lalu tunggu hasil olah TKP.
 > Laporan dikirim. Kamu menunggu, sementara apinya sudah padam dan pelakunya belum.
 ! Melaporkan kerugian barang bukti adalah kewajiban, tetapi upaya pemulihan juga perlu dilakukan secepatnya.
+* [4 baru l-1] Periksa ulang semua saksinya, dan minta mereka menceritakan apa saja isi bukti yang terbakar itu.
+> Dua puluh tiga saksi datang lagi. Mereka mengingat banyak hal, dan tidak ada dua orang yang mengingat angka yang sama. Hadi meminta salinan semua berita acaranya.
+! Ingatan saksi tidak menggantikan dokumen yang hilang. Bukti dipulihkan dari salinan yang dapat diuji, dan keterangan saksi hanya melengkapinya.
+< yoga: Yang satu bilang dua ratus juta. Istrinya bilang dua ratus ribu. Mereka datang satu motor, Pak.
 @place Kejari Waringin · Ruang Seksi Tindak Pidana Khusus
 @time Pukul 06.00
 narrator: Dua jaksa baru itu datang dengan sepatu yang masih mengilap dan rambut yang belum kering. Mereka berdiri di pintu dan menunggu seseorang memberi tahu di mana harus duduk. Kamu baru sadar yang mereka tunggu adalah kamu.
-? Pukul enam pagi, Endah menunjukmu memimpin tim penyidikan dugaan perintangan perkara korupsi di balik kebakaran. Timmu: Dimas, Sari, dan dua jaksa yang baru setahun dilantik. Tenggat memori banding tujuh hari. Bagaimana kamu memimpin tim?
+? Pukul enam pagi, Endah menunjukmu memimpin tim penyidikan dugaan perintangan perkara korupsi di balik kebakaran. Timmu: Dimas, Sari, dan dua jaksa yang baru setahun dilantik. Majelis banding memberi kalian tujuh hari untuk melaporkan bukti apa yang masih ada. Bagaimana kamu memimpin tim?
 * [10 l+3 i+1] Susun rencana penyidikan tertulis dengan pembagian tugas, dan evaluasi setiap sore.
 > Papan tulis ruang Pidsus penuh kolom dan nama. Pada hari kedua, anggota timmu yang paling pendiam menemukan rekaman CCTV toko bangunan di seberang jalan, yang dilewatkan semua orang. Ia menemukannya karena ia tahu persis apa tugasnya.
 ! Kepala Subseksi memimpin penyidikan di tingkat teknis: menyusun rencana penyidikan, membagi tugas, mengendalikan tenggat dan barang bukti, lalu melapor secara berjenjang. Tim yang tahu tugasnya bekerja lebih cepat daripada atasan yang mengerjakan semuanya sendiri.
@@ -468,6 +498,10 @@ yoga: Jam satu. Kalau tidak mampir makan.
 > Dimas berteriak memanggil namamu ketika kamu menyambar kunci mobil. Sari sudah memegang gagang telepon, tetapi tidak tahu harus menghubungi siapa.
 ! Jaksa tidak berwenang melakukan penangkapan sendiri dan tidak terlatih untuk pengejaran. Bertindak sendiri membahayakan diri sendiri dan proses hukum.
 < sari: Pak, suratnya belum ada. Pak!
+* [5 baru i+1 +b_kobra_ganda +kobra_tertangkap] Minta Yoga berangkat sekarang dengan dua orang yang siap dan mengawasi dari jauh, sementara timnya menyusul.
+> Kobra mengenali cara polisi memarkir motor. Ia sudah di atas motornya sendiri ketika tim tiba, dan baru tertangkap di tikungan ketiga, sesudah menabrak kandang ayam.
+! Pengawasan lebih dulu oleh penyidik itu sah dan masuk akal. Risikonya, tim kecil bisa dikenali sebelum kekuatan penuh tiba.
+< yoga: Dua orang cukup, Pak. Yang satu agak besar.
 yoga [?kobra_tertangkap]: Dia ketawa sepanjang jalan, Pak Jaksa. Katanya, "Kalian ini menangkap korek apinya."
 
 === 1551 | Jalan Lintas Provinsi
@@ -492,6 +526,10 @@ narrator: Tiba-tiba kamu ingat bahwa minggu ini kamu belum menelepon Ibu.
 > Lampu-lampu itu mengepungmu. Kamu tidak pernah melihat siapa yang memukul kaca mobil pertama kali.
 ! Keberanian tanpa perhitungan dan di luar kewenangan dapat mengorbankan diri sendiri dan perkara yang sedang ditangani.
 < narrator: Kamu mematikan lampu. Hujan langsung mengisi tempat yang ditinggalkannya.
+* [3 baru t+3 +kobra_lolos] Tunggu di mulut jalan dengan lampu menyala, dan catat setiap kendaraan yang keluar sampai polisi lewat.
+> Tidak ada polisi yang lewat. Yang keluar tiga motor, pelan-pelan, satu per satu. Setiap pengendaranya menoleh ke pelat mobilmu. Yang terakhir mengangkat tangan, seperti kepada tetangga.
+! Mengamati dari tempat terbuka sendirian tetap membahayakan. Lokasi dan arah lebih berguna bila segera sampai kepada penyidik.
+< narrator: Kamu menulis tiga nomor polisi di telapak tangan. Hujan menghapus dua.
 @place Kejari Waringin · Ruang Kepala Kejaksaan Negeri
 @time Lewat tengah malam
 endah [?kobra_lolos]: Kamu tahu siapa yang harus saya telepon kalau tadi malam kamu tidak pulang?
@@ -524,6 +562,10 @@ narrator: Baru sekarang kamu mengerti mengapa surat merpati itu menulis "periksa
 > Wibisono datang tepat waktu, membawa kue lapis untuk staf, dan menjawab semua pertanyaan dengan sangat membantu. Kamu pulang tanpa satu fakta baru pun.
 ! Memeriksa pihak yang diduga terlibat sebelum bukti cukup memberi mereka gambaran tentang arah penyidikan.
 < wibisono: Mendadak pun tidak apa-apa, Pak Jaksa. Saya malah sempat mampir membeli kue.
+* [5 baru l+1 +b_akta_berkah] Laporkan ketiga akta itu ke Majelis Pengawas Notaris dulu. Kalau izinnya dicabut, ia tidak bisa membuat pintu keempat.
+> Majelis mengagendakan sidang etiknya dua bulan lagi. Wibisono mengirim surat permohonan maaf yang sangat indah, dan membuka kantor "konsultan" di ruko sebelah.
+! Pengawasan etik notaris berjalan di luar pidana dan berguna. Ia tidak dapat menyita aliran uang atau membuktikan peran aktif seperti penyidikan.
+< endah: Kamu mengambil stempelnya. Ia masih punya pulpennya.
 @place Kejari Waringin · Ruang Seksi Tindak Pidana Khusus
 @time Pukul 23.00
 narrator: Pukul sebelas malam kamu masih di kantor, dikelilingi akta yang semuanya sah. Ponselmu menyala di atas tumpukan yang paling tinggi.
@@ -538,6 +580,10 @@ narrator: Pukul sebelas malam kamu masih di kantor, dikelilingi akta yang semuan
 < dimas: Kamu mau datang?
 < you: Cuma mendengarkan.
 < dimas: Semua orang yang tenggelam awalnya cuma mau cuci kaki.
+* [6 baru i+1 ->1504] Balas satu kalimat: silakan datang ke kantor pada jam kerja, bersama penasihat hukum.
+> Balasannya datang dalam semenit: gambar jempol. Ia tidak pernah datang. Baru esok siang kamu ingat untuk menceritakan pesan itu kepada Endah, dan alis Endah naik setengah senti.
+! Mengarahkan pihak berperkara ke jalur resmi sudah benar. Kontak seperti ini tetap perlu segera dilaporkan, supaya ada catatannya sebelum diputarbalikkan.
+< endah: Lain kali lapor dulu, {nama}. Balasnya boleh besok.
 
 === 1552 | Kopi di Hotel Nusa
 @branch 1503
@@ -548,7 +594,7 @@ narrator: Pukul sebelas malam kamu masih di kantor, dikelilingi akta yang semuan
 @focus Menolak suap dan tawaran jabatan; kewajiban melapor.
 @note Wibisono menawarkan "bantuan" agar kamu dipromosikan ke kota besar, ditambah amplop untuk "biaya pindah". Itu tawaran suap, dan setiap jawaban selain menolak dan melapor akan menjeratmu.
 narrator: Lounge lantai tujuh hampir kosong. Pianis memainkan lagu lama yang tidak didengarkan siapa pun. Wibisono sudah memesankan kopi untukmu, dan ia tahu kamu suka tanpa gula.
-wibisono: Saya mengagumi Anda, sungguh. Ajun Jaksa tiga tahun, sudah memegang perkara Tipikor. Orang seperti Anda terbuang di Waringin.
+wibisono: Saya mengagumi Anda, sungguh. Baru tiga tahun jadi jaksa, sudah memegang perkara Tipikor. Orang seperti Anda terbuang di Waringin.
 wibisono: Saya punya kawan-kawan di ibu kota. Kawan yang bisa memastikan nama Anda muncul di daftar promosi. Kejati, mungkin Kejaksaan Agung. Anda cukup tidak terlalu bersemangat soal kebakaran gudang.
 narrator: Ia menggeser amplop cokelat tebal di bawah tatakan cangkir. Kamu memeriksa sudutnya karena kebiasaan. Tidak ada cap merpati. Pengirim yang ini tidak perlu bersembunyi.
 wibisono: Ini bukan suap. Ini biaya pindah. Ibu kota mahal.
@@ -574,9 +620,11 @@ wibisono: Maka Anda tetap jaksa yang baik, di kota yang kecil, dengan ibu yang m
 @time Tahun 3 · Bulan ke-6
 @bg office
 @focus Pergantian pimpinan, kesinambungan perkara, dan informasi yang belum terverifikasi.
-@note Endah dipromosikan ke Kejaksaan Tinggi. Wibisono menutup kantornya di Waringin dan pindah ke Tanjung Sela sebelum penyidikan terhadapnya matang. Surat merpati kedua tiba.
+@note Endah dipromosikan menjadi Wakil Kepala Kejaksaan Tinggi Nusa Karya. Pelantikannya Senin depan; hari ini hari terakhirnya sebagai Kajari Waringin. Wibisono menutup kantornya di Waringin dan pindah ke Tanjung Sela sebelum penyidikan terhadapnya matang. Surat merpati kedua tiba.
 narrator: Kardus-kardus menumpuk di ruang Kajari. Endah menurunkan bingkai foto dari dinding: dirinya yang jauh lebih muda, berdiri di depan gedung kejaksaan yang sudah dirobohkan.
-endah: Wakil Kepala Kejaksaan Tinggi Nusa Karya. Kedengarannya penting. Isinya rapat.
+endah: Senin depan saya dilantik jadi Wakil Kepala Kejaksaan Tinggi Nusa Karya. Kedengarannya penting. Isinya rapat.
+narrator: Di atas kardus paling tinggi ada kotak kecil berisi sepasang tanda pangkat baru, masih dalam plastiknya. Yang di pundaknya masih yang lama.
+endah: Jangan dilihat terus. Sampai hari Senin saya masih Kajari Waringin, dan masih boleh menyuruhmu.
 endah [?wibisono_disidik]: Wibisono menutup kantornya minggu lalu. Notarisnya pindah wilayah kerja ke Tanjung Sela. Penyidikanmu belum cukup untuk menahannya. Belum.
 endah [!wibisono_disidik]: Wibisono menutup kantornya minggu lalu dan pindah ke Tanjung Sela. Tanpa penyidikan, kita tidak bisa mencegahnya.
 endah [?wibisono_dilaporkan]: Laporanmu tentang pesannya sudah di meja pengawasan. Ia tahu. Orang menutup kantor biasanya akhir bulan. Ia menutupnya hari Rabu.

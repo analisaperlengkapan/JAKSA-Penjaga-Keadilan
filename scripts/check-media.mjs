@@ -53,10 +53,10 @@ const POST = {
   endah: /^Kepala Kejaksaan Negeri/, 'endah-wakajati': /^Wakil Kepala Kejaksaan Tinggi/, 'endah-2': /^(Mantan )?Kepala Kejaksaan Tinggi/,
   'dimas-capeg': /^Calon Jaksa/, 'dimas-calon': /^Calon Jaksa/, dimas: /^Jaksa Fungsional/, 'dimas-2': /^Jaksa Fungsional/, 'dimas-3': /^Jaksa Fungsional/,
   'dimas-gb': /^Jaksa ·/, 'dimas-4': /^Kepala Subdirektorat/, 'dimas-5': /^Mantan/,
-  maya: /^Kepala Seksi/, 'maya-kasubdit': /^Kepala Subdirektorat/, 'maya-2': /^Direktur/, 'maya-3': /^Direktur/,
+  maya: /^Kepala Seksi/, 'maya-kasubdit': /^(Kepala Subdirektorat|Pelaksana Tugas Direktur)/, 'maya-2': /^Direktur/, 'maya-3': /^Direktur/,
   sari: /^Pengelola Barang Bukti/, 'sari-2': /^Bidang Pemulihan Aset/, reza: /^Kepala Seksi/, 'reza-2': /^Mantan/,
   rusdi: /^Kepala Kejaksaan Negeri/, 'rusdi-2': /^Jaksa Fungsional/, ningsih: /^Kepala Seksi/, 'ningsih-2': /^Kepala Kejaksaan Negeri/,
-  fadli: /^Kepala Seksi/, 'fadli-2': /^Jaksa ·/, andi: /^Jaksa Fungsional/, rosmini: /^Kepala Subbagian Pembinaan/, gunadi: /^Kepala Kejaksaan Tinggi/, meilani: /^Asisten/, yusran: /^Asisten/,
+  fadli: /^Kepala Seksi/, 'fadli-2': /^Jaksa ·/, andi: /^Jaksa Fungsional/, rosmini: /^Kepala Subbagian Pembinaan/, gunadi: /^Kepala Kejaksaan Tinggi/, meilani: /^Asisten/, 'meilani-2': /^Kepala Pusat/, 'meilani-3': /^Jaksa Agung Muda/, irvan: /^Kepala Seksi/, 'irvan-2': /^Kepala Seksi/, hapsoro: /^Jaksa Agung Muda/, yusran: /^Asisten/,
   hasan: /^Jaksa Agung Muda/, johan: /^Wakil Jaksa Agung/, 'johan-tahanan': /^Mantan/, arief: /^Jaksa Agung Republik/, 'arief-sipil': /^Mantan/
 };
 const order = D.chapters.map((c) => c.id);

@@ -392,6 +392,7 @@ swappedChapter.choices[1].options.reverse();
 const swappedById = Object.assign({}, byId, { 6403: swappedChapter });
 const secondChoice = byId[6403].choices[1];
 const oldTargetOption = secondChoice.options[0];
+const movedTo = secondChoice.options.length - 1; // dibalik, jadi opsi pertama pindah ke urutan terakhir
 const reorderedOutcome = resumeFixture({
   chapterFp: 'sidik-lama',
   chapterLogic: byId[6403].logic,
@@ -406,10 +407,10 @@ const reorderedOutcome = resumeFixture({
 });
 S.migrate(reorderedOutcome, swappedById);
 assert.equal(S.prepareResume(reorderedOutcome, swappedById), false, 'opsi yang ditukar malah mengulang bab');
-assert.equal(reorderedOutcome.outcome, 1, 'indeks hasil tidak mengikuti opsi lama');
+assert.equal(reorderedOutcome.outcome, movedTo, 'indeks hasil tidak mengikuti opsi lama');
 assert.equal(swappedChapter.choices[1].options[reorderedOutcome.outcome].oid, oldTargetOption.oid);
 assert.equal(swappedChapter.choices[1].options[reorderedOutcome.outcome].next, 6451);
-assert.equal(reorderedOutcome.trail[1][2], 1, 'indeks jejak tidak ikut dipetakan');
+assert.equal(reorderedOutcome.trail[1][2], movedTo, 'indeks jejak tidak ikut dipetakan');
 
 // Label dan oid tetap, tetapi efek opsi berubah. Simpanan harus dimulai ulang
 // supaya poin/penanda baru benar-benar diterapkan.
@@ -963,10 +964,13 @@ assert.ok(resumed.hidden > 1000, 'uji posisi tidak lagi menyentuh baris sesudah 
 // Bab yang susunan dan akibatnya sama tetap di sana walau kalimatnya disunting; daftar di
 // bawah adalah bab yang memang harus diulang.
 // ---------------------------------------------------------------------------
+// Sama untuk ketiga build: bab yang baru ada sesudahnya, dan bab lama yang keputusannya ditambah.
+const ADDED = [1206, 1306, 2106, 2407, 2506, 2507, 3207, 3406, 3506, 4305, 5406, 6306, 7307, 7407];
+const GREW = [1251, 3404, 4303, 5303, 6103];
 const REDO = {
-  '7c9ad488d06a': [1100, 1001, 1002, 1003, 2103, 2401, 2404, 2452, 3151, 3251, 3402, 3452, 3502, 4251, 5201, 5202, 5302, 5304, 5402, 5403, 6205, 6403, 7201, 7203],
-  e839333e4241: [1100, 1001, 1002, 1003, 2103, 3502, 5201, 5202, 5302, 5304, 5403, 6403],
-  defd75fefa91: [1100, 1001, 1002, 1003, 2103, 3502, 5201, 5202, 5302, 5304, 5403]
+  '7c9ad488d06a': [1100, 1001, 1002, 1003, 2103, 2401, 2404, 2452, 3151, 3251, 3402, 3452, 3502, 4251, 5201, 5202, 5302, 5304, 5402, 5403, 6205, 6403, 7201, 7203, ...ADDED, ...GREW],
+  e839333e4241: [1100, 1001, 1002, 1003, 2103, 3502, 5201, 5202, 5302, 5304, 5403, 6403, ...ADDED, ...GREW],
+  defd75fefa91: [1100, 1001, 1002, 1003, 2103, 3502, 5201, 5202, 5302, 5304, 5403, ...ADDED, ...GREW]
 };
 let kept = 0;
 for (const [build, redo] of Object.entries(REDO)) {

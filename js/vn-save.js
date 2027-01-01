@@ -493,7 +493,7 @@
     s.trail.length = first;
     var kept = {};
     s.trail.forEach(function (x) { kept[x[0] + ':' + x[1]] = true; });
-    Object.keys(s.puzzles || {}).forEach(function (k) { if (!kept[k]) delete s.puzzles[k]; });
+    [s.puzzles, s.picks].forEach(function (m) { Object.keys(m || {}).forEach(function (k) { if (!kept[k]) delete m[k]; }); });
     resetCursor(s, ch);
     return true;
   }
