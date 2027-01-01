@@ -211,7 +211,7 @@ narrator @-: Ia mengatakannya tanpa berkedip, seperti menjelaskan hasil laborato
 = memo | Notulen rapat direksi | "Target klaim bulan ini 2,1 miliar. Pakai data yang lama." Diparaf direktur utama. | ya | Dua bukti lain menunjukkan klaimnya palsu. Yang ini menunjukkan siapa yang tahu dan menyuruh.
 = yayasan | Foto lobi rumah sakit | Marmer, lampu kristal, dan akuarium sepanjang enam meter. | tidak | Kemewahan bisa menjadi petunjuk ke mana uangnya pergi, tetapi tidak membuktikan klaimnya fiktif.
 = ponsel | Ulasan bintang satu di internet | "Antre empat jam, dokternya tidak ada." | tidak | Menarik, tetapi penulisnya tidak dikenal dan tanggalnya berbeda. Keluhan pelayanan bukan bukti klaim palsu.
-= surat-tugas | Piagam "Rumah Sakit Ramah Pasien" | Diberikan tahun lalu oleh sebuah majalah. | tidak | Piagam itu justru akan dipakai pembela. Ia tidak menjawab apa pun tentang klaim.
+= piagam | Piagam "Rumah Sakit Ramah Pasien" | Diberikan tahun lalu oleh sebuah majalah. | tidak | Piagam itu justru akan dipakai pembela. Ia tidak menjawab apa pun tentang klaim.
 ~ Satu yang menunjukkan berkasnya disalin, satu yang membuatnya mustahil, satu yang menunjukkan siapa yang tahu.
 * [10 +klaim_terbukti +b_rekam_medis] Palsu, mustahil, dan disengaja.
 > Dokter Anggun membaca notulen itu dua kali. Pada bacaan kedua ia meletakkan tasnya di lantai, seperti orang yang baru sadar pertemuan ini akan lama.

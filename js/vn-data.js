@@ -33334,7 +33334,7 @@ window.VN_DATA = {
         "why": "Menarik, tetapi penulisnya tidak dikenal dan tanggalnya berbeda. Keluhan pelayanan bukan bukti klaim palsu."
        },
        {
-        "img": "surat-tugas",
+        "img": "piagam",
         "name": "Piagam \"Rumah Sakit Ramah Pasien\"",
         "desc": "Diberikan tahun lalu oleh sebuah majalah.",
         "ok": false,
@@ -33448,7 +33448,7 @@ window.VN_DATA = {
    "caseNote": "RS Sehat Medika menagih jaminan kesehatan nasional untuk 212 operasi katarak dalam satu hari. Rumah sakit itu punya dua kamar operasi dan satu dokter mata.",
    "echelon": "Asisten Tindak Pidana Khusus · Nindya Wira Jaksa · Kejati Nusa Karya",
    "next": 3204,
-   "fp": "794f1a3b54",
+   "fp": "3661efde00",
    "rules": "ee6445c0a2",
    "logic": "e7a4aec8dd"
   },
