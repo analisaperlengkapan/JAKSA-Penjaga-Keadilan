@@ -179,7 +179,7 @@
     'konstitusi': 'padanan_pasal',
     'chip': 'contoh_batal',
     'mikrofon': 'dibayar_penuh',
-    'grafik': 'dua_belanja',
+    'aliran': 'dua_belanja',
     'stempel': 'juru_tulis',
     'vial': 'perintah_lukas',
     'ponsel-jadul': 'ponsel_lapas pesan_meleset',

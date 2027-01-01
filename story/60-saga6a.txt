@@ -630,7 +630,7 @@ marsh: Mari kita kembali ke kemanusiaan. Mereka peneliti kelautan. Terumbu karan
 = kontrak | Kontrak sewa kapal | Kolom muatan: "perangkat jaringan". Kolom contoh karang: kosong. | ya | Kontraknya sendiri menyebut apa yang dibawa. Peneliti karang yang tidak membawa pulang karang perlu penjelasan.
 = foto-lapangan | Foto lambung Aster Grey | Putih bersih, tanpa satu goresan pun. | tidak | Kapal yang bersih mencurigakan, tetapi lambung bersih bukan pelanggaran.
 = jam-tangan | Jam dengan dua zona waktu | Yang kedua waktu Saint Corvin. | tidak | Menarik untuk penyidikan. Di meja ini, jam tangan hanya jam tangan.
-= grafik | Kerugian ekonomi sejak kabel disadap | Ditaksir oleh empat kementerian. | tidak | Itu akibatnya, dan masih taksiran. Marsh sedang membantah perbuatannya.
+= grafik-turun | Kerugian ekonomi sejak kabel disadap | Ditaksir oleh empat kementerian. | tidak | Itu akibatnya, dan masih taksiran. Marsh sedang membantah perbuatannya.
 ~ Jawab dua hal: di mana kapal itu diam, dan apa yang dibawanya.
 ~ siasat: Nama yang terhormat | Lembaganya mungkin memang tua dan terhormat. Yang sedang dibicarakan adalah satu kapal, pada satu pagi.
 * [10 +b_kolom_karang] Tempatnya, dan muatannya.

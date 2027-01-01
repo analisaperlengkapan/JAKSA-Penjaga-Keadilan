@@ -26491,7 +26491,7 @@ window.VN_DATA = {
         "why": "Video itu memperlihatkan penangkapannya, bukan tempat ia memungut."
        },
        {
-        "img": "surat-tugas",
+        "img": "kalender",
         "name": "Jadwal jaga satpam",
         "desc": "Dua puluh empat jam, tiga regu.",
         "ok": false,
@@ -26908,7 +26908,7 @@ window.VN_DATA = {
    "puzzle": "Apakah pasal yang disangkakan cocok dengan tempat kejadian dan nilai barangnya?",
    "echelon": "Kepala Kejaksaan Negeri · Adi Wira Jaksa · Kejari Bukit Kemuning",
    "next": 2509,
-   "fp": "9187261e5a",
+   "fp": "8954bcc223",
    "rules": "e720030b51",
    "logic": "1a33c9d7f5"
   },
@@ -47799,7 +47799,7 @@ window.VN_DATA = {
         "why": "Orang yang tidak menduga apa-apa tidak mengurus izin tinggal untuk seluruh keluarganya."
        },
        {
-        "img": "grafik",
+        "img": "grafik-turun",
         "name": "Grafik kejatuhannya",
         "desc": "Tujuh bulan, turun terus.",
         "ok": false,
@@ -48107,7 +48107,7 @@ window.VN_DATA = {
         "why": "Direksi membeli sebelum ada kajian. Itu menunjukkan kesengajaan, bukan salah perhitungan."
        },
        {
-        "img": "grafik",
+        "img": "grafik-turun",
         "name": "Grafik harga sesudah sahamnya jatuh",
         "desc": "Dari 2.400 menjadi 50 rupiah dalam tujuh bulan.",
         "ok": false,
@@ -48270,7 +48270,7 @@ window.VN_DATA = {
    },
    "echelon": "Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus · Madya Pati Jaksa · Kejaksaan Agung",
    "next": 4304,
-   "fp": "6f0ba36437",
+   "fp": "1697db7a52",
    "rules": "20d0cc64da",
    "logic": "c06e66ddc6"
   },
@@ -58900,7 +58900,7 @@ window.VN_DATA = {
         "why": "Menarik untuk penyidikan. Di meja ini, jam tangan hanya jam tangan."
        },
        {
-        "img": "grafik",
+        "img": "grafik-turun",
         "name": "Kerugian ekonomi sejak kabel disadap",
         "desc": "Ditaksir oleh empat kementerian.",
         "ok": false,
@@ -59220,7 +59220,7 @@ window.VN_DATA = {
    },
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 6205,
-   "fp": "5b89582fcc",
+   "fp": "619b90b54c",
    "rules": "1becc32c33",
    "logic": "d4709245a8"
   },

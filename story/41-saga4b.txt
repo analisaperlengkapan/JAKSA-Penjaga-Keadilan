@@ -455,7 +455,7 @@ restu: (menyilangkan kaki ke arah sebaliknya) Yang penting tidak ada yang bisa m
 # Restu sudah tahu harganya akan jatuh, dan menyelamatkan dirinya lebih dulu.
 = rekening | Rekening pribadinya | Semua saham yang sama ia jual sebelas hari sebelum harganya jatuh. | ya | Uangnya sendiri turun dari perahu sebelas hari sebelum badainya datang.
 = koper | Koper di lemari kantornya | Surat izin tinggal di luar negeri, terbit sebulan sebelumnya. | ya | Orang yang tidak menduga apa-apa tidak mengurus izin tinggal untuk seluruh keluarganya.
-= grafik | Grafik kejatuhannya | Tujuh bulan, turun terus. | tidak | Grafik itu menunjukkan apa yang terjadi, bukan siapa yang sudah tahu.
+= grafik-turun | Grafik kejatuhannya | Tujuh bulan, turun terus. | tidak | Grafik itu menunjukkan apa yang terjadi, bukan siapa yang sudah tahu.
 = jam-tangan | Jam tangannya | Dibeli tunai, tiga tahun lalu. | tidak | Itu kemewahan lama. Ia kaya sebelum jatuh, dan tidak membantahnya.
 = polis | Polis Bu Ratih | Iuran terakhirnya dibayar dua hari sebelum gagal bayar. | tidak | Ini menunjukkan korbannya tidak tahu. Yang dicari: siapa yang tahu.
 ~ Lihat apa yang ia lakukan dengan miliknya sendiri, bukan dengan milik orang lain.
@@ -524,7 +524,7 @@ narrator [!restu_terjepit]: Dua puluh menit kemudian tiga lembar pendapat diseli
 = bagan-saham | Bagan pemilik rekening | Penjual, pembeli, dan perantaranya berujung pada satu orang. | ya | Pasar membutuhkan dua pihak. Di sini satu orang menjual kepada dirinya sendiri dengan uang dua belas ribu guru.
 = log-layar | Catatan transaksi bursa | Saham yang sama berpindah empat puluh kali sehari. Harganya naik sembilan ratus persen. | ya | Perdagangan semu seperti ini membentuk harga palsu. Cuaca tidak bergerak empat puluh kali sehari di antara empat rekening.
 = memo | Surel komite investasi | "Beli dulu di harga penutupan. Kajiannya menyusul." | ya | Direksi membeli sebelum ada kajian. Itu menunjukkan kesengajaan, bukan salah perhitungan.
-= grafik | Grafik harga sesudah sahamnya jatuh | Dari 2.400 menjadi 50 rupiah dalam tujuh bulan. | tidak | Grafik itu menunjukkan akibatnya. Tanpa sebabnya, ia justru mendukung cerita tentang nasib buruk.
+= grafik-turun | Grafik harga sesudah sahamnya jatuh | Dari 2.400 menjadi 50 rupiah dalam tujuh bulan. | tidak | Grafik itu menunjukkan akibatnya. Tanpa sebabnya, ia justru mendukung cerita tentang nasib buruk.
 = polis | Brosur polisnya | "Dijamin aman. Milik negara." | tidak | Berguna untuk perlindungan konsumen, tetapi tidak menunjukkan siapa yang mengatur harga sahamnya.
 = jam-tangan | Jam tangan Restu | Harganya setara sebelas ribu bulan iuran. | tidak | Gaya hidup bisa menjadi petunjuk ke mana uangnya lari. Ia tidak membuktikan perbuatannya.
 ~ Siapa yang berjual beli, bagaimana harganya dibentuk, dan kapan keputusannya diambil?

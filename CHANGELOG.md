@@ -72,7 +72,8 @@ dibuat wajar. Catatan ini bebas bocoran.
 
 - Lima puluh satu barang bukti baru, sebagian hanya terbuka lewat ronde debat yang tepat, sehingga
   seluruhnya menjadi 196.
-- Lebih dari seratus foto baru. Bukti lama yang tadinya berbagi foto kini punya foto sendiri.
+- Tujuh puluh empat foto barang bukti baru, sehingga seluruhnya 157. Banyak bukti lama yang
+  tadinya berbagi foto kini punya foto sendiri.
 
 ### Minimal tiga pilihan
 
@@ -90,8 +91,10 @@ dibuat wajar. Catatan ini bebas bocoran.
 - Kenaikan jabatan tokoh lain diceritakan bertahap: kapan dilantik, sejak kapan menjabat, dan
   tanda pangkat yang ikut berubah.
 
-### Potret
+### Potret dan latar
 
+- Semua tokoh yang berbicara kini punya potret. Ada 59 berkas potret baru, termasuk versi menurut usia
+  dan pangkat, serta 15 latar baru.
 - Kepala dan kerudung yang tampak rusak pada beberapa potret dibuat ulang.
 - Tokoh utama yang bertambah usia kini tetap orang yang sama.
 - Pakaian bisa berganti di tengah bab ketika adegannya pindah, misalnya toga di ruang sidang.
