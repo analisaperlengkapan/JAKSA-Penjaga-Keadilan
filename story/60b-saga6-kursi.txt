@@ -47,6 +47,8 @@ narrator @maya: Maya memegang kertasnya di ujung-ujung. Di halaman kedua ada sat
 maya: Ini disimpan Bu Endah, Pak.
 you: Bu Endah sudah meninggal hampir sembilan tahun.
 maya: Berarti ada yang membuka lemarinya. (meletakkan kertas itu, lalu menjauhkan tangannya) Dan menunggu sampai Bapak duduk di kursi ini.
+you [?clearance_panji]: Dua tahun lalu saya menulis satu kalimat tentang perkara ini ke Istana, sebelum ia dilantik. Kembali dengan kertas kuning.
+maya [?clearance_panji]: "Tidak relevan." Bu Salmah masih menyimpannya, Pak. Dengan bekas kopinya.
 narrator: Telepon di meja menyala. Resepsionis di bawah terdengar seperti orang yang sedang berdiri tegak. Ada tamu. Tidak ada di jadwal.
 narrator @panji: Kapolri masuk sendirian. Empat bintang, dan dua gelas kertas di satu tangan.
 panji: Hitam, tanpa gula. (menaruh satu di depanmu, tepat di atas lingkaran bekas gelas yang lama) Saya lewat. Saya ingat kamu belum sarapan.
@@ -317,6 +319,8 @@ narrator [!ponsel_dilacak]: Pukul 23.04 lewat. Di kamar kerja rumah dinas Kapolr
 @note Panji Wardhana diberi kesempatan membela diri sebelum Presiden memutuskan. Ia datang tanpa pengacara. Ia membawa termos.
 @debat panji | Presiden dan Kompolnas | panji_jatuh
 narrator @panji: Ia menuangkan kopi untuk semua orang, berurutan, tanpa bertanya. Presiden memakai susu. Ketua Kompolnas tanpa gula karena diabetes. Semuanya benar, dan karena itu tidak ada yang berani meminumnya.
+arifin [?clearance_panji]: (menaruh selembar kertas dengan tempelan kuning) Ini dari Kejaksaan, sebelum Saudara saya lantik. Baru kemarin sampai ke meja saya. Siapa yang menahannya?
+panji [?clearance_panji]: (mengamati noda kopi di pojoknya) Aduh. Itu gelas saya, Pak Presiden. Mohon maaf. Biasanya saya pakai tatakan.
 panji: Supaya tidak bertele-tele, Pak Presiden. Pesan-pesan itu saya yang kirim. (duduk) Auditor itu sudah tidak ada. Ibunya masih menunggu. Saya memberi seorang ibu sebelas tahun yang tenang. Kalau belas kasihan itu kejahatan, silakan saya dihukum.
 ?d [Belas kasihan] Ia mengaku lebih dulu, dan seisi ruangan jadi iba. Apa tanggapanmu?
 ~ siasat: Mengaku yang kecil | Ia menyerahkan satu perbuatan dengan bungkus yang indah, supaya orang berhenti bertanya tentang yang besar. Tanyakan apa yang harus ia ketahui lebih dulu untuk bisa berbelas kasihan.

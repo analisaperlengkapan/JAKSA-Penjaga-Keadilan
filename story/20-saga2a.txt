@@ -29,7 +29,7 @@ irvan | Irvan Maulana | IM | Kepala Seksi Perdata dan Tata Usaha Negara · Kejar
 @@SAGA 2 | Akar Tunggang | Menengah | Kejaksaan Negeri Tanjung Sela, kota pelabuhan yang hidup dari ikan dan nikel. Semua orang di sini ramah kepada pejabat baru. Kamu datang tanpa kenalan, dan mereka sudah tahu namamu.
 @start 2101
 @stats S=74 W=58 T=22
-@flags b_akta_berkah b_buku_kas_tono b_merpati_jejak b_hash_arisan wibisono_disidik merpati_2 seno_dipenjara kobra_tertangkap bagas_pulih aset_diblokir perkara_mirah_dihentikan darto_diproses danakilat_curiga
+@flags b_akta_berkah b_buku_kas_tono b_merpati_jejak b_hash_arisan wibisono_disidik merpati_2 seno_dipenjara kobra_tertangkap bagas_pulih aset_diblokir perkara_mirah_dihentikan darto_diproses danakilat_curiga b_fidusia_terlambat b_daftar_buru
 
 // ---------------------------------------------------------------------
 @@ACT 7 | Solar untuk Siapa | Nelayan yang tidak bisa melaut, dan truk tangki yang selalu keluar penuh | Kepala Seksi Tindak Pidana Khusus · Madya Wira Jaksa · Kejari Tanjung Sela

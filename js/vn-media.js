@@ -21,6 +21,7 @@
     [/Gerbang Depan|Jeruji Gerbang/, 'gerbang-malam'],
     [/Polda.*Lapangan Upacara/, 'halaman', 'halaman-malam'],
     // Hari kerja di berbagai kantor.
+    [/Halaman Penampungan/, 'halaman-motor'],
     [/Gudang Pupuk/, 'gudang-karung'],
     [/Ruang Ketel/, 'ruang-ketel'],
     [/Dermaga Kecil/, 'pesisir', 'dermaga-malam'],

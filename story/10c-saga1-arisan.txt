@@ -3,6 +3,11 @@
 // Penipuan arisan daring dan pencucian uang; bab hari kerja satwa dilindungi.
 // =====================================================================
 
+@@CAST
+anwar | Anwar Sidik | AS | Pengemudi ojek · Tersangka | Pengemudi Ojek | #7f9a86 | short | Tidak pernah telat mengantar pesanan, termasuk pada malam motornya diambil orang.
+ferry | Ferry Gunawan | FG | Manajer Penagihan · PT Waringin Multi Finance | Manajer Penagihan | #b0a08a | suit short | Membungkus setiap dokumennya dengan plastik, dan setiap ancamannya dengan kata "mohon".
+@@END
+
 // ---------------------------------------------------------------------
 @@ACT 4 | Arisan Berkah | Delapan ratus ribu pengikut, empat puluh guru, dan rekening yang berlapis | Jaksa Fungsional Seksi Tindak Pidana Umum · Muda Wira Jaksa · Kejari Waringin
 @promote Kenaikan pangkat. Lebih dari dua tahun di golongan III/a, penilaian kinerjamu cukup, dan SK-nya keluar: Yuana Wira Jaksa menjadi Muda Wira Jaksa, jenjang Ajun Jaksa Madya menjadi Ajun Jaksa. Kamu masih di Seksi Tindak Pidana Umum Kejari Waringin, tetapi berkas yang mampir ke mejamu makin tebal dan makin cepat.
@@ -15,6 +20,8 @@
 @@CLUE b_paspor_rio | Identitas kedua Rio | Rio memakai KTP palsu atas nama "R. Pradipta" untuk membeli tiket kapal ke Batam.
 @@CLUE b_hash_arisan | Bukti elektronik ber-hash | Seluruh tangkapan layar, mutasi, dan rekaman siaran disalin dengan nilai hash dan berita acara.
 @@CLUE b_pinjol_palsu | Pinjaman atas nama Bu Ratih | DanaKilat menagih Bu Ratih atas pinjaman yang tidak pernah ia ajukan; datanya dipakai orang lain.
+@@CLUE b_fidusia_terlambat | Hak yang lahir terlambat | Motor diambil di jalan pada 16 Maret, sedangkan sertifikat jaminan fidusianya baru dicatat pada 18 Maret. Pada malam itu perusahaan belum punya hak apa pun.
+@@CLUE b_daftar_buru | Daftar buru "Elang Jalan" | Aplikasi langganan para penarik kendaraan: satu juta dua ratus ribu nomor pelat lengkap dengan nama, alamat, dan tunggakan pemiliknya. Asal datanya hanya ditulis "mitra".
 @@CLUE b_kobra_tato | Penagih bertato kobra | Penagih utang yang meneror Bu Ratih bertato kobra di lengan kiri dan mengaku dari PT Garda Tagih.
 
 @@NODE mira | Mira Kartika | 1 | Wajah "Arisan Berkah" | ?arisan_dibuka
@@ -239,6 +246,127 @@ danakilat: Tergantung siapa yang bertanya.
 ratna [?danakilat_disita]: Rekening-rekening aneh itu dibuka jam tiga pagi, lima puluh sekaligus. Pemiliknya bidan, sopir, penjual es. Tidak satu pun merasa pernah membukanya.
 you [?danakilat_disita]: Untuk apa orang membuat rekening atas nama orang yang tidak tahu?
 ratna [?danakilat_disita]: Untuk nanti, Pak Jaksa. Orang tidak menanam sebanyak ini kalau tidak berniat memanen.
+
+=== 1307 | Tiga Puluh Satu dari Tiga Puluh Enam
+@place Kejari Waringin · Ruang Jaksa
+@time Tahun 3 · Bulan ke-4 · Akhir bulan
+@bg office
+@focus Jaminan fidusia: siapa yang berhak mengambil kendaraan yang cicilannya macet, dan dengan cara apa.
+@note Seorang pengemudi ojek mengambil motornya sendiri dari halaman perusahaan pembiayaan, tengah malam, dengan kunci cadangan. Perusahaan itu melaporkannya sebagai pencuri. Di berkas yang sama ada kejadian lain yang tidak dilaporkan siapa pun.
+@puzzle Tujuh surat, semuanya asli. Satu tanggal merobohkan yang lain.
+narrator @yoga: Yoga menaruh berkas itu di mejamu, lalu menaruh sebuah helm ojek di atasnya. Di bagian dalamnya ada stiker kelinci yang sudah separuh terkelupas.
+yoga: Anwar Sidik, pengemudi ojek. Motornya ditarik di jalan karena telat dua bulan. Malamnya ia masuk ke halaman perusahaan pembiayaan lewat pagar belakang, dan pulang naik motornya sendiri. (menggeser helm itu sedikit) Pasalnya pencurian, Pak. Saya yang mengetik, dan saya tidak enak sejak paragraf kedua.
+anwar: Saya tidak merusak apa-apa, Pak. Pagarnya memang rendah. (memandangi helmnya) Waktu pulang, pintunya saya tutup lagi. Supaya yang lain tidak ikut hilang.
+you: Waktu ditarik, Bapak sedang apa?
+anwar: Mengantar martabak. Dua, telur semua. Pesanan Bu Bidan. (diam sebentar) Yang satu mencabut kunci. Yang satu duduk di belakang saya dan memeluk dari belakang, seperti kawan lama. Yang dua lagi tidak perlu berbuat apa-apa, Pak. Badannya sudah cukup.
+anwar: Saya pulang jalan kaki sebelas kilo. Martabaknya saya antar dulu.
+you: Dua bulan itu, kenapa?
+anwar: Istri saya operasi sesar. Uangnya pindah ke rumah sakit. Sebelum itu saya belum pernah telat, Pak. Tiga puluh satu kali bayar. Tinggal lima.
+narrator @ferry: Pelapornya datang sendiri, dengan map yang setiap lembarnya dibungkus plastik. Namanya Ferry Gunawan. Ia menyalami semua orang, termasuk Anwar.
+ferry: Saya tidak kejam, Pak Jaksa. Tahun ini empat ratus motor kami hilang di tangan orang yang wajahnya lebih memelas daripada Pak Anwar. (membuka map itu) Silakan diperiksa, semuanya lengkap. Sertifikat fidusia ini kekuatannya sama dengan putusan pengadilan. Motor itu kami ambil dengan hak.
+?? Ferry menyusun seluruh suratnya di mejamu menurut tanggal. Pada hari motor Anwar diambil di jalan, surat mana yang ternyata belum ada?
+# Map PT Waringin Multi Finance atas nama Anwar Sidik
+| Surat | Tanggal | Isinya |
+| Perjanjian pembiayaan | 3 Juni, tiga tahun lalu | 36 cicilan, disertai janji menjaminkan motor |
+| Surat peringatan pertama | 10 Februari | Telat satu cicilan |
+| Surat peringatan kedua | 10 Maret | Telat dua cicilan |
+| Surat kuasa penarikan | 14 Maret | Diberikan kepada empat orang |
+| Berita acara penarikan | 16 Maret | "Diserahkan dengan sukarela", pukul 19.10 |
+| Akta jaminan fidusia | 17 Maret | Dibuat di kantor notaris |
+| Sertifikat jaminan fidusia | 18 Maret | Dicatat di kantor pendaftaran |
+% Undang-undang menyebut jaminan fidusia lahir pada tanggal ia dicatat di kantor pendaftaran. Sebelum itu yang ada baru janji.
+~ Cari dulu hari motornya diambil. Lalu lihat surat mana yang dipakai Ferry sebagai haknya, dan kapan surat itu lahir.
+* [3] Surat kuasa penarikan. Empat orang itu bekerja di jalan tanpa izin dari siapa pun.
+> Ferry menunjuk tanggalnya dengan ujung pulpen, sopan sekali. Empat belas Maret. Kuasanya sudah ada dua hari sebelum penarikan. Yang tidak ada, kata Yoga pelan, adalah hak yang dikuasakan.
+! Surat kuasa tertanggal 14 Maret, dua hari sebelum penarikan 16 Maret. Yang belum ada adalah sertifikat jaminan fidusia, yang baru dicatat 18 Maret. Orang tidak dapat menguasakan hak yang belum ia punya.
+* [3] Surat peringatan kedua. Motornya ditarik sebelum Anwar sempat diperingatkan lagi.
+> Anwar sendiri yang menggeleng. Suratnya sampai, katanya, dan ia menyimpannya di bawah bantal bayinya supaya tidak lupa. Ferry tersenyum kepadanya, seperti orang yang dibela lawannya.
+! Peringatan kedua tertanggal 10 Maret, enam hari sebelum penarikan. Yang belum ada pada 16 Maret adalah sertifikat jaminan fidusia, yang baru dicatat 18 Maret.
+* [10 +b_fidusia_terlambat] Sertifikat jaminan fidusia. Jaminannya baru lahir dua hari sesudah motornya dibawa pergi.
+> Ferry membaca tanggal itu, lalu membacanya lagi dengan kacamata. Yoga menghitung dengan jari di bawah meja. Map yang rapi itu rupanya disusun terburu-buru, oleh seseorang yang baru ingat bahwa ia memerlukan hak untuk mengambil barang orang.
+! Jaminan fidusia lahir pada tanggal pencatatannya (Pasal 14 ayat (3) UU 42/1999). Sertifikatnya memang punya kekuatan eksekutorial, tetapi sesudah Putusan MK 18/PUU-XVII/2019 dan 2/PUU-XIX/2021, bila debitur keberatan menyerahkan barangnya, penarikannya lewat pengadilan. Di sini bahkan sertifikatnya belum ada.
+< ferry: (melepas kacamatanya) Bagian administrasi kami baru, Pak.
+ferry: Baik, tanggalnya kurang rapi. Tetapi utangnya tetap ada, Pak Jaksa, dan pagar itu tetap ia panjat. Saya minta itu saja yang dinilai.
+anwar: Memang saya panjat, Pak.
+yoga: (kepadamu, pelan) Kalau semua orang yang ditanya sejujur dia, pekerjaan saya selesai sebelum makan siang.
+? {P} Berkas Anwar menunggu jawabanmu. Apa yang kamu tulis?
+* [5] Ganti sangkaannya menjadi masuk pekarangan orang tanpa izin. Itulah yang memang ia lakukan, dan ia sendiri mengakuinya.
+> Sangkaan itu cocok, kecil, dan selesai dalam dua minggu. Anwar dihukum denda yang sama besarnya dengan satu cicilan. Empat orang di jalan itu datang ke sidangnya, duduk di baris belakang, dan pulang naik motor.
+! Unsur pasal itu mungkin terpenuhi. Tetapi penuntut umum melihat seluruh peristiwa: orang yang lebih dulu dipaksa menyerahkan barangnya dihukum, sedangkan yang memaksa belum diperiksa. Mulailah dari perbuatan yang pertama.
+< ferry: Nah, itu adil. Kecil, tapi adil.
+* [10 w+2 +anwar_dipulihkan] Kembalikan berkasnya dengan petunjuk tertulis: pencurian mensyaratkan barang orang lain. Periksa dulu kejadian pukul 19.10 itu.
+> Yoga membaca petunjukmu sambil berdiri, dan membetulkan sendiri satu koma yang kurang. Petunjuknya dua halaman. Halaman pertama tentang mengapa Anwar bukan pencuri. Halaman kedua isinya empat nama.
+! Pencurian berarti mengambil barang milik orang lain untuk dimiliki secara melawan hukum (Pasal 476 KUHP). Lewat prapenuntutan, penuntut umum dapat mengembalikan berkas dengan petunjuk, termasuk agar penyidik mendalami peristiwa lain yang tampak di dalamnya.
+< yoga: Saya boleh memanggil mereka sore ini, Pak? (sudah memakai jaketnya) Saya tahu mereka biasa minum kopi di mana.
+* [1 w-3] Nyatakan lengkap. Malam hari, lewat pagar, dan pelakunya mengaku. Biar hakim yang menimbang sisanya.
+> Anwar ditahan empat puluh hari. Bayinya belajar tengkurap pada hari kedua puluh. Di sidang, hakim membaca tanggal-tanggal di map Ferry sendiri, lalu bertanya kepadamu apakah kamu juga sudah membacanya.
+! Berkas dinyatakan lengkap bila unsur pasalnya terpenuhi, bukan karena tersangkanya mengaku. Mengirim orang ke sidang untuk pasal yang tidak cocok menghabiskan hidupnya, sekalipun ia akhirnya bebas.
+< anwar: (mengangguk) Helmnya boleh saya titip, Pak? Itu dipakai anak saya yang besar.
+@place PT Waringin Multi Finance · Halaman Penampungan
+@time Dua hari kemudian · Menjelang magrib
+narrator: Halaman di belakang kantor itu sepanjang lapangan voli. Motornya berderet enam baris, rapat, dengan nomor di setangnya. Enam puluh dua. Di beberapa spion masih tergantung jas hujan, dan di satu jok ada kotak bekal anak-anak.
+narrator @sari: Sari ikut karena gudangnyalah yang kelak harus menampung motor-motor itu. Ia berjalan di antara dua baris sambil mencatat nomor rangka. Di motor kesembilan belas ia berhenti menulis.
+sari: Pak. (suaranya biasa sekali) Yang ini motor saya.
+you: Motor Mbak Sari?
+sari: Hilang bulan Januari, di parkiran pasar. Lunasnya sudah dua tahun. (memegang gantungan kunci di setangnya: boneka rajut kecil tanpa mata) Ini buatan anak saya. Saya cari sampai ke kota sebelah, Pak. Ternyata dia di sini, pakai nomor.
+yoga: Laporan kehilangannya saya sendiri yang menerima. (membalik buku catatannya dengan kasar) Saya bilang waktu itu, mungkin sudah dibawa ke luar pulau.
+ferry: Pasti keliru satu huruf. (untuk pertama kalinya ia tidak menawarkan jabat tangan) Petugas kami bekerja dari daftar, Pak. Daftarnya dari aplikasi.
+narrator: Yoga meminta ponsel salah seorang petugas itu. Aplikasinya bernama Elang Jalan, gambarnya burung, langganannya tujuh puluh lima ribu sebulan. Yoga mengetik nomor pelat Sari. Muncul nama, alamat rumah, nama suaminya, dan satu kata merah: MACET.
+you: Ini daftar perusahaan siapa?
+ferry: Semua perusahaan, Pak. Satu juta dua ratus ribu kendaraan. Kami cuma berlangganan. (pelan) Datanya dari mana, kami tidak pernah bertanya. Biasanya benar.
+sari: Biasanya.
+narrator @yoga: Di kantor polsek malam itu, Yoga sudah mengumpulkan enam benda. Jaksa dan penyidik boleh bertengkar soal pasal, katanya, asal tidak bertengkar soal bendanya.
+?b 3 Kamu hendak membuktikan bahwa motor Anwar diambil dengan paksa, atas perintah perusahaan, dan tanpa hak. Tiga mana yang kamu pakai?
+# Paksaan, perintah, dan tidak adanya hak. Satu benda untuk masing-masing.
+= cctv-apotek | Rekaman kamera apotek, pukul 19.10 | Empat lelaki, satu motor, dan seorang pengemudi yang dipeluk dari belakang selama dua puluh detik. | ya | Tidak ada orang yang "menyerahkan dengan sukarela" sambil dipegangi. Ini paksaannya.
+= kuasa-tarik | Surat kuasa penarikan | Diteken Ferry. Di baris terakhir: imbalan sembilan ratus ribu rupiah per motor, dibayar bila motornya sudah di halaman. | ya | Yang turun ke jalan empat orang, tetapi yang menyuruh dan membayar ada di kantor. Ini perintahnya.
+= sertifikat-fidusia | Sertifikat jaminan fidusia | Dicatat 18 Maret. | ya | Lahir dua hari sesudah motornya diambil. Ini bukti bahwa pada malam itu haknya belum ada.
+= helm-ojek | Helm Anwar | Dengan stiker kelinci di dalamnya. | tidak | Membuat orang iba, tetapi tidak menceritakan apa yang terjadi pukul 19.10.
+= struk-operasi | Kuitansi rumah sakit | Operasi sesar, lunas, tanggalnya cocok dengan dua cicilan yang telat. | tidak | Menjelaskan mengapa ia telat. Yang diperiksa sekarang bukan utangnya, melainkan cara menagihnya.
+= buku-cicilan | Buku angsuran | Tiga puluh satu cap lunas, semuanya sebelum tanggal jatuh tempo. | tidak | Menunjukkan itikad baiknya. Orang yang tidak pernah membayar pun tidak boleh dipegangi berempat.
+~ Kelompokkan dulu: mana yang bercerita tentang Anwar, mana yang bercerita tentang malam itu.
+* [10 +penarik_diperiksa +b_daftar_buru] Tiga benda, tiga unsur. Ferry membacanya berurutan dan berhenti di surat kuasa yang ia teken sendiri.
+> Empat petugas itu diperiksa hari Selasa, dan Ferry hari Rabu. Yang paling muda menangis duluan. Ia baru seminggu bekerja, dan yang ia tarik pertama kali ternyata motor tetangganya. Nama aplikasi burung itu dicatat di halaman terakhir, sebagai perkara yang belum punya penyidik.
+! Memaksa orang menyerahkan barang dengan kekerasan atau ancaman untuk menguntungkan diri sendiri atau orang lain adalah pemerasan (Pasal 482 KUHP). Yang menyuruh dan yang ikut melakukan dapat dipidana bersama pelakunya.
+< ferry: Saya kira surat kuasa itu melindungi saya, Pak.
+< yoga: Melindungi dari apa, Pak Ferry? Itu surat perintahnya.
+* [5 +penarik_diperiksa +b_daftar_buru] Dua tepat, satu meleset. Perkaranya jalan, dengan satu lubang yang harus ditambal di sidang.
+> Penasihat hukum Ferry menemukan lubang itu dalam sepuluh menit. Yoga menambalnya tiga minggu, dengan seorang saksi yang kebetulan sedang membeli obat batuk.
+! Setiap unsur perlu buktinya sendiri: paksaannya, siapa yang menyuruh, dan tidak adanya hak. Bukti tentang keadaan korban berguna untuk pertimbangan, tetapi tidak mengisi unsur.
+< yoga: Yang satu ini nanti ditanya, Pak. Saya sudah hafal wajah orang yang mau bertanya.
+* [2 +b_daftar_buru] Dua atau tiga kartu meleset. Berkasnya bercerita panjang tentang Anwar, dan hampir tidak menyebut malam itu.
+> Hakim membaca sampai habis, lalu berkata bahwa ia turut prihatin. Empat petugas itu pulang sebelum zuhur. Dua hari kemudian mereka berdiri lagi di simpang yang sama.
+! Kemalangan korban tidak menggantikan pembuktian. Cari bukti tentang perbuatannya: rekaman kejadian, perintahnya, dan tidak adanya hak pada malam itu.
+< anwar: Tidak apa-apa, Pak. (melipat kuitansi rumah sakit itu kembali) Yang penting sudah ada yang membaca.
+@place Kejari Waringin · Ruang Rapat
+@time Seminggu kemudian
+narrator @ferry: Ferry datang lagi, tanpa map plastik. Kali ini ia duduk sebelum dipersilakan, seperti orang yang sudah beberapa malam kurang tidur.
+ferry: Saya punya usul supaya semua orang pulang. Sisa cicilan Pak Anwar kami hapus. Motor Bu Sari kami kembalikan dengan jok baru. Enam puluh satu yang lain kami lepas minggu ini juga. Gantinya, perkara empat petugas saya selesai di meja ini.
+ferry: Dan ini, Pak. (meletakkan satu lembar) Hendrik Salim. Mengambil tujuh motor dalam setahun dengan KTP orang lain, lalu dijual ke penadah. Semua fidusianya tercatat, tanggalnya benar. Kalau Bapak hanya mengejar saya, orang seperti dia yang bertepuk tangan.
+narrator @-: Lembar itu benar. Itulah yang membuatnya sulit. Enam puluh satu orang akan mendapat motornya kembali minggu ini, dan orang yang menawarkannya tidak berbohong.
+? {A} Apa jawabanmu kepada Ferry?
+* [4 w-1] Terima untuk enam puluh satu motor itu saja. Laporan tentang Hendrik dan perkara petugasnya ditunda sampai keadaan tenang.
+> Motor-motor itu pulang, dan untuk seminggu kamu menjadi orang yang disukai di pangkalan ojek. Hendrik mengambil yang kedelapan pada hari Kamis. Petugas yang empat tadi sudah bekerja di perusahaan sebelah.
+! Mengembalikan barang kepada pemiliknya tidak perlu menunggu perkara lain dihentikan. Menunda dua perkara supaya satu hal selesai memberi waktu kepada kedua pelakunya.
+< ferry: Tenang itu maksudnya sampai kapan, Pak? Supaya saya catat.
+* [1 s-4] Terima seluruhnya. Korban mendapat lebih banyak daripada yang bisa diberikan hakim mana pun, dan semua orang setuju.
+> Semua orang memang setuju. Sebulan kemudian ada perusahaan lain di kabupaten lain yang mengirim Ferry sebuah pesan, menanyakan berapa biayanya supaya perkara di Kejari Waringin selesai di meja.
+! Pemerasan diancam penjara paling lama sembilan tahun. Penuntut umum tidak dapat menukar perkara seperti itu dengan ganti rugi di ruang rapat, sebaik apa pun tawarannya bagi korban.
+< ferry: (menyalamimu dengan dua tangan) Bapak orang yang praktis.
+* [10 s+1 w+1 +dua_sisi_fidusia] Tolak barter itu. Motor dikembalikan karena memang bukan miliknya, petugasnya tetap diproses, dan Hendrik Salim dikejar juga.
+> Dalam tiga bulan ada dua sidang. Di yang pertama Ferry duduk sebagai terdakwa. Di yang kedua ia datang sebagai pelapor, dengan kemeja yang sama, dan Hendrik Salim dihukum karena menjual barang jaminan yang bukan haknya. Ferry menyalamimu dua kali pada hari yang sama, dan kedua-duanya kelihatan sungguh-sungguh.
+! Undang-undang melindungi kedua pihak. Debitur yang mengalihkan barang jaminan tanpa persetujuan tertulis dapat dipidana (Pasal 36 UU 42/1999, dengan pidana yang disesuaikan UU 1/2026). Kreditur yang mengambilnya dengan paksa juga dapat dipidana.
+< you: Kedua-duanya saya kerjakan, Pak Ferry. Yang satu karena Bapak benar, yang satu lagi karena Bapak salah.
+@place Kejari Waringin · Halaman
+@time Jumat pertama bulan berikutnya
+narrator @sari: Motor Sari sudah kembali di parkiran kejaksaan, di tempatnya yang lama. Boneka rajut di setangnya sekarang punya dua mata, dari kancing.
+anwar [?anwar_dipulihkan]: (di gerbang, dengan helm stiker kelinci) Mau ke mana, Pak? Saya antar. Tidak usah bayar.
+you [?anwar_dipulihkan]: Justru harus bayar, Pak Anwar. Lewat aplikasi, supaya ada catatannya.
+anwar [?anwar_dipulihkan]: (tertawa) Ya sudah. Lumayan, Pak. Cicilan ketiga puluh dua sudah masuk kemarin.
+you [?anwar_dipulihkan]: Kan sempat ditawari dihapus?
+anwar [?anwar_dipulihkan]: Utang ya utang, Pak. Yang saya tidak mau itu dipeluk orang yang tidak saya kenal.
+narrator @- [!anwar_dipulihkan]: Di gerbang, seseorang menitipkan kotak martabak kepada petugas jaga. Untuk Bapak Polisi yang mengetik, katanya. Yoga tidak sanggup memakannya. Petugas gratifikasi yang menghabiskannya, sesudah dicatat.
+narrator @yoga: Yoga masih menyimpan tangkapan layar aplikasi burung itu. Di bagian paling bawah, dengan huruf yang harus dibesarkan dulu, tertulis asal datanya: mitra. Tidak disebutkan mitra siapa.
 
 === 1306 | Kardus Nomor Sembilan
 @place Agen Ekspedisi Kilat Jaya · Jalan Pemuda

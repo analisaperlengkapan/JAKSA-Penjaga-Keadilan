@@ -31,6 +31,10 @@ const SOLVERS = {
     if (ratio.some((x) => Math.abs(x - ratio[0]) > 1e-9)) throw new Error('perbandingan timbangan tidak tetap');
     return `${Math.round(num(note.match(/rawit (\d+) kg/)[1]) / ratio[0] * 100) / 100} kilogram`;
   },
+  1307: ({ rows }) => {
+    const at = dayOf(rows.find((r) => /^Berita acara penarikan/.test(r[0]))[1]);
+    return only(rows.filter((r) => /fidusia|kuasa|peringatan/i.test(r[0]) && /^(Sertifikat|Surat)/.test(r[0]) && dayOf(r[1]) > at), 'surat yang belum ada pada hari penarikan')[0];
+  },
   1402: ({ rows, note }) => {
     const from = dayOf(note.match(/operasi (\d+ Agustus)/)[1]);
     const to = dayOf(note.match(/sampai (\d+ Agustus)/)[1]);
@@ -182,6 +186,14 @@ const SOLVERS = {
     const checks = rows.filter((r) => /^Cek/.test(r[0]));
     const hit = only(subsets(checks).filter((s) => s.reduce((n, r) => n + num(r[1]), 0) === missing), 'gabungan cek');
     return `${joinList(hit.map((r) => r[0].match(/C-\d/)[0]))}. Jumlahnya Rp${missing} miliar`;
+  },
+  5106: ({ rows }) => {
+    const bad = rows.filter((r) => num(r[2]) + (num(r[3]) <= 6 ? 1 : 0) > num(r[4]) || num(r[5]) > 6);
+    return only(bad, 'calon yang tidak bisa dilantik').slice(0, 2).join(', ').replace(/^/, 'Nomor ');
+  },
+  6307: ({ rows }) => {
+    const gram = (s) => { const m = s.match(/(\d+) bungkus @ ([\d,]+) gram/); return Math.round(m[1] * num(m[2]) * 100) / 100; };
+    return only(rows.filter((r) => gram(r[1]) > 1 || r[2] !== 'Tetap' || r[3] !== 'Tidak ada'), 'nama yang melanggar syarat')[0];
   },
   6404: () => {
     const next = (a, b) => Math.abs(a - b) === 1 || Math.abs(a - b) === 6;

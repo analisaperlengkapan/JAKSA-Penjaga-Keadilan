@@ -11,6 +11,7 @@ delegasi | Sera Tavake | ST | Delegasi Kepulauan Olua | Delegasi Olua | #9db7b0 
 varga | Ilse Varga | IV | Ketua Komisi Persiapan Otoritas Integritas Global | Ketua Komisi Persiapan | #e0d6c8 | bun grey glasses pale | Ruangan selalu hening sebelum ia mulai bicara, dan ia tidak pernah perlu memintanya.
 lelaki | Lelaki Bertopi | ? | Menunggu di lobi hotel | Tak Dikenal | #6d6a63 | cap | Tahu nomor kamarmu tanpa pernah bertanya.
 makam | Penjaga Makam | PM | Penjaga TPU Bandar Karya | Penjaga Makam | #7f8b96 | cap mustache | Menyapu lebih banyak daun daripada yang jatuh, supaya punya alasan untuk mendengarkan.
+tumirah | Tumirah | TM | Terpidana · Nusa Karya | Terpidana | #9aa7b5 | bun grey | Enam puluh delapan tahun, dan baru belajar menulis namanya sendiri di tahun ketiga.
 @@END
 
 // ---------------------------------------------------------------------
@@ -20,6 +21,7 @@ makam | Penjaga Makam | PM | Penjaga TPU Bandar Karya | Penjaga Makam | #7f8b96 
 // ---------------------------------------------------------------------
 
 @@CLUE b_dua_bendera | Dua bendera, satu meja | Kontrak Arvena dan Sorin dengan Indonesia disusun firma hukum Saint Corvin yang sama, dengan klausul arbitrase yang menunjuk daftar arbiter yang sama.
+@@CLUE b_kolom_skor | Kolom yang tidak diminta | Aplikasi penyaring data sumbangan lembaga luar negeri menambahkan kolom "Skor" ke daftar amnesti. Empat puluh tiga nama yang melanggar syarat semuanya berskor di atas sembilan puluh.
 @@CLUE b_tujuh_perwalian | Tujuh dana perwalian | Data resmi Saint Corvin: Corvin Futures Foundation dikendalikan tujuh dana perwalian, masing-masing mewakili satu kursi Dewan Kanopi.
 @@CLUE b_weaver_trust | Weaver Trust | Salah satu dana perwalian bernama Weaver Trust, wilayah Asia Tenggara. Pelindungnya hanya menandatangani dengan inisial "E.L.".
 @@CLUE b_agen_t114 | Agen pendaftar T-114 | Entri palsu Corvin Papers atas namamu dan lima reformis lain dibuat petugas pendaftar T-114 di Corvin Digital Custody. T-114 juga mendaftarkan Kemuning Agro Holdings Ltd., pemegang saham PT Kemuning Agro Lestari.
@@ -99,6 +101,196 @@ narrator [?tawaran_dicatat]: Di map yang sama ada laporanmu dari Nusa Dua, denga
 < maya: Mereka membetulkannya bersama-sama, Pak. Setidaknya itu menjawab satu pertanyaan.
 maya: Saya mencari "dipsute" di semua arsip kita, iseng. Ketemu satu lagi. Akta jaminan tongkang di Tanjung Sela, delapan belas tahun lalu.
 narrator @maya: Kalian berdua memandangi layar itu. Selama delapan belas tahun, seseorang di sebuah pulau berwarna pastel mengetik terlalu cepat, dan belum pernah ada orang yang cukup teliti untuk memberitahunya.
+
+=== 6307 | Tiga Kata untuk Ampun
+@place Istana Negara · Ruang Kerja Presiden
+@time Tahun 24 · Bulan ke-4 · Sabtu, 19.30
+@bg palace
+@focus Grasi, amnesti, dan abolisi: hak Presiden yang dibatasi pertimbangan lembaga lain, dan pertimbangan hukum dari Jaksa Agung.
+@note Presiden akan memutus tiga hal malam ini. Pertimbangan Mahkamah Agung dan DPR sudah ada di mejanya. Yang belum ia tanyai adalah orang yang dulu menuntut mereka.
+@debat rizal | Presiden | abolisi_terjawab
+@puzzle Seribu dua ratus nama, lima baris contoh. Satu baris melanggar syaratnya sendiri.
+narrator @arifin: Presiden menjejerkan tiga map di mejanya, lalu mengukur tebalnya dengan penggaris. Empat milimeter. Tiga puluh satu milimeter. Sembilan milimeter.
+arifin: Grasi, satu orang. Amnesti, seribu dua ratus empat orang. Abolisi, satu orang. (menaruh penggarisnya) Cucu saya bertanya apa bedanya. Saya jawab panjang, dan ia tertidur. Coba Anda.
+you: Grasi: hukumannya diampuni, perbuatannya tetap tercatat. Amnesti: akibat pidananya dihapus, biasanya untuk banyak orang sekaligus. Abolisi: perkaranya dihentikan sebelum hakim selesai.
+arifin: Berarti yang ketiga paling mahal. Yang lain mengampuni jawaban. Yang itu mengampuni pertanyaan.
+utami: Mahkamah Agung sudah memberi pertimbangan untuk grasi, dan DPR untuk dua yang lain. Undang-Undang Dasar tidak mengharuskan Bapak menanyai Jaksa Agung.
+arifin: Saya tahu. Saya tetap mau bertanya. (mengetuk map yang paling tipis) Yang meneken tuntutannya kan dia.
+hapsoro: Tumirah, enam puluh delapan tahun. Memukul suaminya dengan alu sewaktu suaminya tidur. Lima belas tahun, baru dijalani sembilan. Mahkamah Agung menyarankan dikabulkan. (membalik halaman lebih pelan) Perkaranya dari Nusa Karya, Pak.
+narrator @-: Di halaman terakhir ada rencana tuntutan. Disetujui oleh pelaksana tugas Kepala Kejaksaan Tinggi, empat puluh hari sesudah pemakaman Endah. Tanda tangannya tanda tanganmu. Hari itu kamu meneken sembilan belas berkas sebelum magrib. Yang ini nomor tujuh.
+narrator @hapsoro: Hapsoro meletakkan lampirannya di sebelah halaman itu, tanpa berkata apa-apa. Visum terdakwa. Empat belas patah tulang lama, di tangan, rusuk, dan rahang. Di dalam tuntutan, tidak satu kata pun menyebutnya.
+arifin: Ini tanda tangan Anda, Jaksa Agung?
+? {A} Mahkamah Agung sudah menyarankan grasinya dikabulkan. Presiden tetap menunggu jawabanmu. Apa katamu?
+* [4 s-1] Tuntutannya sah menurut hukum waktu itu. Tetapi keadaannya sudah berubah, dan saya mendukung grasinya.
+> Presiden mengangguk dan meneken. Pendapatmu masuk risalah kata demi kata, dan tidak ada yang keliru di dalamnya. Empat belas patah tulang itu tetap di lampiran. Hapsoro baru menyebutnya di mobil, dengan cara tidak bicara sepanjang jalan.
+! Mendukung grasinya sudah tepat. Tetapi pertimbangan hukum yang melewatkan kekeliruan penuntut sendiri membuat kekeliruan itu bisa terulang dengan nama lain.
+< arifin: Keadaannya yang berubah, atau pembacanya?
+* [10 s+3 w+2 +tumirah_diakui] Tanda tangan saya. Visumnya ada di lampiran, dan tidak saya baca.
+> Presiden meminta visum itu dan membacanya sampai patah tulang yang keempat belas. Lalu ia meneken, dan menulis satu baris di bawah tanda tangannya: menurut keterangan Jaksa Agung sendiri. Utami, yang biasanya langsung mengambil map itu, membiarkannya terbuka sebentar.
+! Kejaksaan dapat memberi pertimbangan hukum kepada Presiden (Pasal 34 UU Kejaksaan). Pertimbangan yang jujur juga memuat kekeliruan penuntutnya. Kekerasan yang bertahun-tahun dialami terdakwa seharusnya disebut dan ditimbang dalam tuntutan.
+< arifin: Saya pernah meneken gambar jembatan yang tidak saya periksa. (menutup pensilnya) Jembatannya masih berdiri. Saya tidak pernah mau lewat situ.
+* [1 s-4] Berkas itu disusun tim di daerah, Pak Presiden. Saya hanya menyetujuinya, bersama belasan berkas lain hari itu.
+> "Hanya," ulang Presiden, dan menuliskannya. Ia tetap meneken grasinya. Di ujung meja, Hapsoro menutup map dengan dua tangan, seperti orang menutup pintu kamar yang ada orang tidurnya.
+! Persetujuan atas rencana tuntutan adalah keputusan, bukan stempel. Yang menyetujui ikut bertanggung jawab atas apa yang tidak disebut di dalamnya.
+< hapsoro: (pelan) Timnya dua orang, Pak. Yang satu baru lulus Diklat. Saya sudah periksa.
+arifin: Yang tebal. (menarik map kedua) Amnesti. Pengguna narkotika, bukan pengedar. Saya setuju dengan niatnya. Kolom terakhir ini apa?
+utami: Skor. (mendekat, lalu berhenti) Kami tidak pernah minta kolom skor.
+narrator @utami: Seorang stafnya dipanggil. Aplikasi penyaring data itu gratis, katanya, sumbangan sebuah lembaga luar negeri. Pekerjaan tiga minggu selesai dalam satu malam. Kolom itu muncul sendiri. Sudah dua kali ia hapus. Paginya selalu ada lagi.
+hapsoro: Sembilan puluh tujuh itu artinya apa?
+utami: Kata petunjuknya, makin tinggi makin layak. Layak menurut siapa, tidak ditulis.
+?? Tiga syarat amnestinya ada di bawah tabel. Dari lima baris contoh ini, siapa yang tidak memenuhinya?
+# Rancangan daftar amnesti, halaman 31
+| Nama | Barang bukti | Putusan | Perkara lain | Skor |
+| Danu Prakoso | 3 bungkus @ 0,3 gram | Tetap | Tidak ada | 71 |
+| Astuti Rahmi | 1 bungkus @ 0,9 gram | Tetap | Tidak ada | 64 |
+| Toni Prabu | 4 bungkus @ 0,3 gram | Tetap | Tidak ada | 97 |
+| Yusup Lating | 2 bungkus @ 0,4 gram | Tetap | Tidak ada | 12 |
+| Gani Sitorus | 5 bungkus @ 0,2 gram | Tetap | Tidak ada | 58 |
+% Syarat di rancangan ini: pengguna dengan barang bukti seluruhnya paling banyak 1 gram, putusannya sudah tetap, dan tidak ada perkara lain.
+~ Syaratnya berbicara tentang seluruh barang bukti, bukan isi satu bungkus. Kalikan dulu. Jangan tergoda kolom terakhir.
+* [3 +b_kolom_skor] Yusup Lating. Skornya hanya dua belas, jauh di bawah yang lain.
+> Hapsoro mengalikan di tepi kertas. Dua kali nol koma empat, delapan per sepuluh gram. Yusup memenuhi semuanya. Lalu ia melihat baris di atasnya, mengalikan sekali lagi, dan menaruh pulpennya. Yang melewati batas justru yang berskor paling tinggi.
+! Yusup membawa 2 × 0,4 = 0,8 gram dan memenuhi ketiga syarat. Toni Prabu membawa 4 × 0,3 = 1,2 gram. Skor bukan salah satu syarat.
+* [3 +b_kolom_skor] Gani Sitorus. Lima bungkus, paling banyak di antara semuanya.
+> Lima kali nol koma dua. Tepat satu gram, dan tepat satu masih boleh. Presiden memeriksanya dengan penggaris hitungnya sendiri, lalu menggeser jarinya dua baris ke atas. Satu koma dua.
+! Gani membawa 5 × 0,2 = 1 gram, pas di batasnya. Toni Prabu membawa 4 × 0,3 = 1,2 gram dan melewatinya.
+* [10 +b_kolom_skor] Toni Prabu. Empat bungkusnya dijumlahkan sudah lebih dari satu gram.
+> Satu koma dua gram, dan skornya sembilan puluh tujuh. Yang paling layak menurut mesin itu justru satu-satunya yang melanggar syarat. Presiden menatap kedua angka itu bergantian, seperti menatap retakan yang letaknya terlalu rapi.
+! Toni Prabu membawa 4 × 0,3 = 1,2 gram, lebih dari batas 1 gram. Empat yang lain membawa 0,9; 0,9; 0,8; dan 1 gram. Skor tidak ada di antara syaratnya, jadi tidak boleh ikut menentukan.
+< arifin: Kalau ini jembatan, saya sudah menyuruh semua orang turun.
+narrator: Seluruh daftar dihitung ulang malam itu juga, dengan tangan, oleh empat belas orang dan dua teko kopi. Empat puluh tiga nama melanggar syarat. Semuanya berskor di atas sembilan puluh. Semuanya pernah dibela pengacara yang sama.
+arifin: Coret yang empat puluh tiga. Kolomnya juga. (kepada Utami) Aplikasinya kembalikan. Bilang terima kasih, kami masih punya tangan.
+narrator @rizal: Map ketiga datang bersama orangnya. Rizal Fahmi masuk membawa surat pertimbangan DPR. Untuk pertama kali sejak kamu mengenalnya, ia tidak menoleh mencari kamera.
+rizal: DPR sudah setuju, Pak Presiden. Abolisi untuk Pak Wijoyo Hadiningrat. Sidangnya sudah empat bulan. Partainya pecah, pengikutnya turun ke jalan, sampai harga beras pun ikut bingung. Demi persatuan, tutup saja. Semua pulang.
+?d [Demi persatuan] Tidak ada orang yang berani menentang kata itu. Apa jawabanmu?
+~ siasat: Kata yang tidak bisa ditolak | Persatuan dipakai untuk menutupi pertanyaan siapa yang bersatu dengan siapa. Jangan melawan katanya. Hitung orangnya.
+* [5 #hukum] Jelaskan bahwa abolisi diberikan untuk kepentingan negara, bukan untuk kepentingan sebuah partai.
+> Presiden mengangguk. Rizal juga mengangguk, lebih cepat. "Persis," katanya. "Dan negara sedang perlu tenang." Kalimatmu yang benar baru saja pindah ke pihaknya.
+! Dasarnya benar, tetapi terlalu umum. Kepentingan negara bisa diucapkan oleh kedua pihak, jadi tunjukkan faktanya.
+< rizal: Terima kasih, Pak Jaksa Agung. Saya tidak menyangka kita sepakat.
+* [10 #tanya] Surat ini disetujui dengan selisih enam suara. Siapa saja yang menolak, Pak Rizal?
+> Rizal menjawab bahwa selisih tetap selisih. Presiden meminta lembar terakhirnya dan menghitung sendiri. Dua fraksi menolak seluruhnya. Satu fraksi keluar ruangan. Persatuan yang dibawa malam itu tebalnya ternyata enam orang.
+! Pertimbangan DPR wajib didengar, tetapi Presiden tetap bebas memutus. Cara keputusan itu diambil ikut menentukan bobotnya. Tanyakan angkanya.
+< rizal: (membetulkan letak mapnya) Dua ratus lima puluh satu lawan dua ratus empat puluh lima. Itu... tetap menang, Pak Presiden.
+* [2 w-1 #gertak] Yang bersatu itu orang-orang yang sama-sama takut diperiksa.
+> Rizal duduk lebih tegak. Di luar dugaanmu, ia kelihatan terluka. Presiden membalik mapmu ke halaman kosong dan menunggu kalimat yang bisa ia tulis di situ.
+! Tuduhan umum tidak bisa dicatat sebagai pertimbangan hukum. Di depan Presiden, yang berguna hanya yang bisa diperiksa.
+< arifin: Itu pendapat, Jaksa Agung. Saya masih mencari angkanya.
+rizal: Dan orangnya, Pak Presiden. Pak Wijoyo itu sederhana. Rumahnya masih yang dulu. Beliau tidak pernah menerima sepeser pun dari siapa pun. Begitu mendengar ada yang tidak beres, beliau kembalikan empat puluh miliar ke kas negara, dari rekening pribadinya sendiri. Koruptor mana yang mau begitu? Saya saja belum tentu.
+?dc [Orang yang sederhana] Gambarnya mengharukan, dan ada satu bagian yang tidak muat di dalamnya. Kalimat mana yang kamu pegang?
+~ siasat: Kebaikan sebagai tameng | Pengembalian uang disajikan sebagai tanda kebersihan. Tanyakan dari mana uang itu datang sebelum ia dikembalikan.
+* [5] Rumahnya masih yang dulu.
+> Memang masih yang dulu. Kamu pernah melihat fotonya: genteng bocor, kursi rotan. Foto itu selalu diambil dari depan. Tetapi itu baru kecurigaan, dan Presiden menunggu hal yang lebih kuat.
+! Hidup sederhana bisa sungguhan, bisa juga dipamerkan. Ia tidak bertentangan dengan apa pun yang baru saja dikatakan. Cari dua pernyataan yang tidak bisa benar bersama-sama.
+< rizal: Atapnya bahkan bocor, Pak Jaksa Agung. Saya pernah kehujanan di ruang tamunya.
+* [10] Beliau kembalikan empat puluh miliar ke kas negara, dari rekening pribadinya sendiri.
+> Rizal membuka mulut, lalu menutupnya lagi. Presiden mengerjakan hitungannya di udara dengan ujung pensil. Gaji ketua umum partai, dikali berapa abad. "Yang dikembalikan itu," katanya pelan, "datangnya dari mana?"
+! Orang yang tidak pernah menerima sepeser pun tidak punya empat puluh miliar untuk dikembalikan. Pengembalian uang dapat meringankan hukuman, tetapi tidak menghapus pidananya (Pasal 4 UU 31/1999 tentang Pemberantasan Tindak Pidana Korupsi).
+< you: Tidak pernah menerima sepeser pun, Pak Rizal. Lalu empat puluh miliar itu kembali ke mana, kalau tidak pernah pergi?
+* [2] Saya saja belum tentu.
+> Kamu mengulang kalimat itu kepadanya. Ruangan hening dengan cara yang tidak nyaman. Rizal memerah sampai ke telinga, dan pokok persoalannya lepas dari tangan kalian berdua.
+! Kelakar yang kelepasan bukan keterangan tentang perkara. Menyerang orangnya membuat lawan bicara berhenti menjawab pertanyaan yang sebenarnya.
+< rizal: Itu kelakar, Pak Presiden. Mohon jangan dicatat.
+rizal: Baik, lupakan uangnya. Empat bulan sidang, dan apa hasilnya? Tidak ada. Tidak terbukti apa-apa. Kalau diteruskan pun hakim pasti membebaskannya. Abolisi hanya menghemat waktu semua orang.
+?db 2 [Empat bulan tanpa hasil] Ia berkata tidak ada yang terbukti di sidang. Dua bukti mana yang kamu tunjukkan kepada Presiden?
+~ siasat: Mendahului hakim | Ia meramalkan putusan supaya putusannya tidak diperlukan. Tunjukkan apa yang sudah didengar hakim, bukan apa yang dipikirkan orang.
+# Yang dituduhkan: menyuap anggota DPD supaya memilih seorang ketua. Cari bukti tentang uangnya dan penerimanya.
+= koper | Koper Sarah Waromi | Tiga miliar rupiah beserta kuitansinya. Nomor seri uangnya cocok dengan penarikan dari rekening Wijoyo. | ya | Penerimanya bersaksi, uangnya masih utuh, dan asalnya terlacak.
+= kas-partai | Buku bendahara partai | Empat puluh satu baris, satu baris untuk setiap anggota. Di setiap baris ada paraf yang sama: W.H. | ya | Ini menunjukkan perintahnya, dan bahwa Sarah bukan satu-satunya.
+= nota | Tagihan makan malam | Dibayar Wijoyo, empat juta di antaranya untuk bunga. | tidak | Ini tentang siapa yang mentraktir. Yang didakwakan adalah suap di Senayan.
+= survei-koran | Hasil jajak pendapat | Tujuh dari sepuluh orang ingin sidangnya diteruskan. | tidak | Perkara tidak diputus oleh jajak pendapat, termasuk ketika hasilnya menyenangkan.
+= spanduk | Foto unjuk rasa | Dua kelompok, dua warna, satu jalan. | tidak | Ini menunjukkan orang marah, bukan siapa menyuap siapa.
+~ Satu tentang uangnya, satu tentang siapa yang memerintahkan.
+* [10] Koper Sarah dan buku bendahara itu.
+> Presiden membaca empat puluh satu paraf itu dari atas ke bawah, dan menjelang akhir bibirnya ikut bergerak. Rizal mendekat untuk membacanya juga. Di baris dua puluh enam ia berhenti. Ia mengenal nama itu, dan kelihatannya ia baru tahu.
+! Bukti yang tepat menjawab kedua unsur: pemberiannya dan siapa yang memberi. Menilai kekuatannya tugas hakim. Yang ditunjukkan kepada Presiden hanya bahwa ramalan "pasti bebas" tidak berdasar.
+< rizal: (menunjuk baris itu tanpa menyentuhnya) Dia... duduk di sebelah saya. Empat tahun.
+* [5] Satu mengena. Yang satu lagi berbicara tentang hal lain.
+> Presiden menyisihkan yang satu dan mengetuk yang lain. Separuh jawabannya ada di meja. Rizal cepat-cepat menunjuk separuh yang tidak ada.
+! Dakwaannya suap kepada anggota DPD. Pilih bukti tentang uangnya dan tentang perintahnya, bukan tentang makan malam atau suasana di jalan.
+< rizal: Nah. Cuma satu. Empat bulan, cuma satu.
+* [2] Keduanya tidak menyentuh dakwaannya.
+> "Jadi ia dituduh apa?" tanya Presiden, dan kali ini ia sungguh-sungguh bertanya. Rizal tidak perlu berkata apa-apa.
+! Bukti yang ramai tetapi tidak menjawab dakwaan justru membenarkan ucapan bahwa tidak ada yang terbukti.
+< rizal: Saya juga sudah lama ingin menanyakan itu.
+rizal: (berdiri, dan suaranya kembali seperti di ruang rapat) Undang-Undang Dasar, Pak Presiden! Pasal empat belas. Ini hak Bapak. Jaksa Agung itu pembantu Bapak. Sejak kapan pembantu melarang yang empunya rumah?
+?d [Yang empunya rumah] Ia mengubah pertimbanganmu menjadi pembangkangan. Apa tanggapanmu?
+~ siasat: Mengadu dengan tuan rumah | Nasihat yang tidak enak dibungkus sebagai larangan, supaya yang dinasihati tersinggung. Kembalikan kepada siapa hak itu diberikan, dan dengan pagar apa.
+* [2 s-1 #gertak] Katakan bahwa Kejaksaan tidak akan menjalankan keputusan yang merusak hukum.
+> Utami mengangkat kepala dari catatannya. Presiden tidak. Ia hanya berhenti menggerakkan pensilnya, dan berhentinya itu lebih keras daripada suara Rizal.
+! Abolisi yang diberikan menurut Undang-Undang Dasar wajib dilaksanakan. Ancaman tidak patuh membenarkan tuduhan lawan, dan menghapus nilai nasihatmu.
+< rizal: (membuka tangan ke arahmu) Nah. Bapak dengar sendiri.
+* [10 #hukum] Hak itu milik Presiden, dan pasalnya menyuruh Presiden bertanya dulu. Kalau haknya boleh dipakai tanpa menimbang, pasal itu cukup satu kalimat.
+> Presiden mengambil Undang-Undang Dasar kecil dari laci, menemukan pasalnya, dan menghitung ayatnya. Dua. "Yang kedua memang cuma tentang bertanya," katanya kepada Rizal, dengan nada guru yang muridnya hampir benar.
+! Presiden memberi abolisi dengan memperhatikan pertimbangan DPR (Pasal 14 ayat (2) UUD 1945). Hak itu ada pada Presiden, dan kewajiban menimbangnya melekat padanya. Pendapat Jaksa Agung membantu, tidak melarang.
+< you: Saya tidak melarang siapa-siapa, Pak Rizal. Saya ditanya, dan saya masih menjawab.
+* [5 #bukti] Tunjukkan bahwa belum pernah ada abolisi untuk perkara suap pemilihan pimpinan lembaga negara.
+> Rizal menyebut dua abolisi lain yang juga belum pernah ada sebelumnya. Keduanya benar. Segala sesuatu pernah menjadi yang pertama, katanya, dan Presiden yang membangun jembatan pertama di provinsinya mengangguk tanpa sengaja.
+! Belum pernah terjadi tidak berarti tidak boleh. Dasarnya ada di Undang-Undang Dasar; yang diuji adalah alasan menggunakannya.
+< rizal: Saya juga belum pernah mengalahkan Bapak. Malam ini boleh, kan, jadi yang pertama?
+narrator @arifin: Presiden mengangkat tangan. Rizal duduk kembali. Di ruangan itu sekarang hanya terdengar jam dinding, yang menurut Presiden terlambat sebelas detik.
+arifin: Cukup pendapatnya. Saya minta urutannya. Kalau map ini saya teken malam ini, apa yang terjadi besok pagi? Jam per jam, Jaksa Agung.
+?d [Besok pagi, jam per jam] Ia seorang insinyur. Ia ingin tahu bagian mana yang menahan beban. Apa jawabanmu?
+~ ujian: Minta urutan, bukan pendapat | Ramalan yang besar tidak berguna baginya. Sebutkan kejadian berikutnya, lalu berikutnya lagi, yang masing-masing masuk akal.
+* [5 #rasa] Pukul delapan rakyat marah. Pukul sembilan mereka turun ke jalan. Pukul sepuluh tidak ada lagi yang percaya kepada pengadilan.
+> "Pukul berapa tepatnya kepercayaan habis?" tanya Presiden. Ia tidak mengejek; ia sungguh-sungguh memegang pensil. Kamu tidak punya jamnya.
+! Urutannya ada, tetapi isinya perasaan orang banyak, yang tidak bisa dipastikan. Mulailah dari kejadian yang hampir pasti menyusul menurut hukum.
+< arifin: Saya kira ada betulnya. Tetapi tidak bisa saya gambar.
+* [1 w-2 #gertak] Besok pagi orang turun ke jalan, dan saya tidak menjamin apa yang terjadi di sana.
+> Presiden menulis kata "menjamin", lalu memberinya tanda tanya. Rizal mencondongkan badan, tertarik. Ia juga sering memakai kalimat seperti itu.
+! Menakut-nakuti dengan kerusuhan adalah cara orang yang tidak punya alasan. Ia tidak pantas menjadi pertimbangan hukum.
+< rizal: Kalimat itu biasanya punya saya.
+* [10 #logika] Pukul delapan, tiga terdakwa lain meminta hal yang sama. Pukul sembilan, para saksi membaca beritanya. Pukul sepuluh, hakim mengetuk palu untuk perkara yang tidak jadi ia putus.
+> Presiden menggambar empat kotak dan menghubungkannya dengan garis. Lalu ia mencoret kotak yang pertama dan melihat tiga yang lain. "Semuanya menggantung di satu baut," katanya. Kamu teringat lampu kristal yang pernah ia ceritakan.
+! Akibat yang paling mungkin adalah akibat hukumnya: permohonan serupa dari terdakwa lain, saksi yang mundur, dan perkara yang berakhir tanpa jawaban. Ketiganya bisa diperiksa, jadi bisa ditimbang.
+< arifin: Sarah Waromi membaca berita jam sembilan. (menatap kotak itu) Ia menyimpan koper sebelas bulan untuk ini.
+arifin: Satu lagi, dan ini untuk Anda sendiri. Andaikan saya tidak setuju dengan Anda. Andaikan saya tetap meneken. Apa yang Anda lakukan?
+?d [Kalau tetap diteken] Rizal menoleh. Utami berhenti menulis. Apa jawabanmu?
+~ ujian: Taat dan jujur bersamaan | Yang diuji bukan keberanian membantah, melainkan apa yang tersisa sesudah bantahanmu tidak didengar.
+* [1 s-3 #gertak] Saya cari jalan supaya sidangnya tetap berlanjut. Selalu ada jalan.
+> Presiden memandangmu seperti memandang sambungan yang baru saja berbunyi. "Kalau begitu," katanya, "untuk apa saya bertanya?" Rizal, mungkin demi kebaikanmu, pura-pura mencari pulpen.
+! Mencari jalan memutar untuk mengabaikan keputusan Presiden yang sah adalah melawan hukum. Nasihat kehilangan nilainya bila penasihatnya hanya patuh ketika disetujui.
+< utami: Yang itu tidak saya catat, Pak Jaksa Agung. Sekali ini saja.
+* [10 s+2 #akui] Saya laksanakan malam ini juga. Pendapat tertulis saya tetap di dalam map itu, supaya kelak terbaca bahwa Bapak sudah diberi tahu.
+> Presiden memikirkannya cukup lama. Lalu ia menulis tanggal di pojok pendapatmu, membubuhkan paraf, dan memasukkannya sendiri ke dalam map. Tidak semua orang, katanya, bersedia dibaca dua puluh tahun lagi.
+! Jaksa Agung memberi pendapat yang jujur, dan tetap melaksanakan keputusan yang sah. Pendapat tertulis di dalam berkas membuat keduanya bisa dipertanggungjawabkan.
+< arifin: Orang yang selalu setuju tidak bisa saya pakai. Yang selalu melawan juga tidak. (hampir tersenyum) Anda merepotkan dengan takaran yang pas.
+* [5 #tunda] Saya mohon waktu untuk menyusun pendapat yang lebih lengkap sebelum Bapak memutus.
+> "Berapa lama?" Kamu menjawab dua minggu. Presiden menulis angka itu, lalu melihatmu. Bukan itu yang ia tanyakan, dan kalian berdua tahu.
+! Meminta waktu boleh. Tetapi pertanyaannya tentang sikapmu sesudah keputusan, dan itu tidak memerlukan dua minggu.
+< arifin: Saya tanya sesudahnya, Anda jawab sebelumnya.
+narrator [?abolisi_terjawab]: Presiden mengikat map ketiga itu dengan talinya, tanpa membuka tutup pulpen.
+arifin [?abolisi_terjawab]: Hakimnya sedang bekerja. Saya tidak suka memotong orang yang sedang bekerja.
+narrator [!abolisi_terjawab]: Presiden menyimpan map ketiga itu di laci, dan meminta waktu. Pada hari kesebelas, majelis hakim membacakan putusan lebih dulu: dua belas tahun. Map itu dikembalikan ke DPR, talinya masih dengan simpul yang sama.
+rizal: (mengumpulkan kertasnya di pintu, pelan) Saya sebenarnya menolak, Pak. Waktu pemungutan suara. (menaikkan kacamata yang tidak ia pakai) Saya kalah. Dan kata ketua, yang kalah yang mengantar.
+@place Kejaksaan Agung · Ruang Jaksa Agung
+@time Malam itu · 23.10
+hapsoro @telepon: Ada satu hal, Pak. Jaksa kita di Nusa Karya sudah berdiri di gerbang lapas perempuan. Di ponselnya ada foto keputusan grasi Bu Tumirah. Salinan resminya baru dikirim hari Senin. Kalapas mau membuka pintu. Jaksanya juga mau. Mereka menunggu Bapak.
+you: Bu Tumirah sudah tahu?
+hapsoro @telepon: Sudah. Sedang melipat selimut. (jeda) Ia minta maaf, katanya lipatannya kurang rapi.
+? {P} Keputusannya sudah diteken, tetapi kertasnya belum sampai. Apa perintahmu?
+* [5] Tunggu hari Senin. Dua malam lagi, dan sesudah itu tidak ada yang bisa mempersoalkannya.
+> Dua malam itu Tumirah tidur tanpa selimut. Selimutnya sudah telanjur dilipat, katanya kepada sipir, dan ia tidak enak membukanya lagi. Hari Senin pukul sembilan ia keluar, dengan surat yang lengkap dan flu.
+! Prosedurnya aman, tetapi orang yang sudah diampuni tetap terkurung dua malam. Kalau ada cara sah untuk mempercepatnya, cara itu yang dipakai.
+< hapsoro @telepon: Senin. (menulisnya) Jaksanya bertanya boleh tidak ia menitipkan jaketnya, Pak.
+* [2 w-2] Buka malam ini dari foto itu. Yang meneken Presiden, dan tanda tangannya jelas.
+> Ia keluar pukul 23.40. Tiga minggu kemudian ada foto keputusan lain, di ponsel jaksa lain, untuk orang lain. Tanda tangannya juga jelas. Keputusannya tidak pernah ada.
+! Pelepasan dilakukan berdasarkan salinan yang bisa dipastikan keasliannya. Kelonggaran yang dibuat untuk orang baik akan dipakai juga oleh orang yang pandai menyunting gambar.
+< hapsoro @telepon: Dari foto, Pak? (menurunkan suara) Baik. Semoga semua orang yang memotret sejujur dia.
+* [10 w+2 +tumirah_malam_itu] Minta Sekretariat Negara mengesahkan salinannya malam ini dan mengirimkannya secara resmi. Begitu diterima, buka pintunya dengan berita acara.
+> Utami sendiri yang membuka lagi kantornya, memakai sandal rumah. Salinan yang sah sampai pukul satu lewat seperempat. Jaksa, Kalapas, dan seorang sipir meneken berita acaranya di atas kap mobil, diterangi senter.
+! Salinan keputusan grasi disampaikan kepada terpidana, lapas, dan kejaksaan negeri yang dulu menuntutnya (UU 22/2002 jo. UU 5/2010). Penuntut umum melaksanakannya. Cepat dan sah bisa berjalan bersama kalau ada yang mau dibangunkan.
+< hapsoro @telepon: Bu Utami bertanya, apakah Kejaksaan selalu bekerja jam segini. Saya jawab, tidak, Bu. Kadang lebih malam.
+@place Desa Wanasari · Beranda Keponakan Tumirah
+@time Sepuluh hari kemudian · Sore
+narrator @tumirah: Kamu datang tanpa rombongan. Tumirah duduk di bangku panjang, kecil sekali, dengan buku tulis di pangkuan. Ia baru belajar membaca di dalam, pada tahun ketiga. Gurunya seorang penipu arisan, dan menurutnya sangat sabar.
+tumirah: Bapak yang meneken itu, ya? Yang dulu.
+you: Iya, Bu. Yang meneken, dan tidak membaca.
+tumirah: Saya juga belum bisa membaca, waktu itu. (menggeser badannya, memberi tempat) Duduk, Pak. Pegal, berdiri terus.
+narrator: Ia sedang menulis surat kepada Presiden. Sudah empat hari, baru dua baris. Pensilnya digigit di ujung yang sama, dan ada satu kata yang sudah tiga kali ia hapus sampai kertasnya tipis.
+tumirah: Ampun itu, Pak, huruf m-nya dua atau satu?
+you: Satu, Bu.
+tumirah: (menulisnya pelan-pelan, lalu memandanginya) Pendek, ya. Saya kira panjang.
 
 === 6303 | Saint Corvin
 @place Saint Corvin · Kantor Jaksa Agung
@@ -443,6 +635,7 @@ narrator @varga: Ia mengatakannya dengan lembut. Kamu mencoba membayangkan seper
 narrator @arifin @layar: Di layar, satu wajah yang kamu kenal: Presiden Arifin Dirgantara. Angkanya merah. Di bawahnya: "Risiko tinggi. Rekomendasi: intervensi." Kamu bertanya dari mana LUMEN mendapat datanya. Varga membenarkan letak kacamatanya dan membiarkan pertanyaan itu lewat.
 narrator @- [?b_lumen_kode]: Kamu tidak perlu jawabannya. Berkas kerja Bagas sudah memberitahumu: Proyek Cermin, delapan puluh juta orang Indonesia, dan Arsip Merah.
 narrator @varga: Lampu dinyalakan separuh. Ternyata kamu bukan satu-satunya tamu. Di kursi-kursi berlengan duduk delegasi dari sebelas negara, sebagian besar dari negara yang namanya harus dieja dulu kepada petugas bandara.
+narrator @- [?b_kolom_skor]: Warnanya baru, panggungnya baru. Tetapi hurufnya kamu kenal, dan letak angkanya juga: kolom paling kanan, tanpa penjelasan. Terakhir kali kamu melihatnya, ia memberi sembilan puluh tujuh kepada orang yang salah.
 varga: Bapak Jaksa Agung tampak belum yakin. Saya senang. Orang yang cepat yakin jarang berguna. Silakan, di depan semua orang saja. Apa yang dimiliki seorang hakim manusia yang tidak dimiliki LUMEN? Hakim bisa disuap. LUMEN tidak punya saku.
 ?d [Tidak punya saku] Varga berkata mesin tidak bisa disuap. Apa jawabanmu?
 ~ siasat: Menyembunyikan tangan di belakang mesin | Mesin memang tidak punya saku. Orang yang memilihkan pelajarannya punya. Cari tangan manusianya.
