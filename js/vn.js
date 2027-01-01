@@ -930,16 +930,63 @@
   function duelRounds(ch) {
     return choicesOf(ch).map(function (c, i) { return c.debate ? i : -1; }).filter(function (i) { return i !== -1; });
   }
+  // Di layar lebar kedua pihak berdiri berhadapan di kiri dan kanan panel selama ronde berlangsung.
+  function faceOff(ch, choice) {
+    var on = !!(choice && choice.debate && ch.debate);
+    document.body.classList.toggle('is-duel', on);
+    if (on) setActor(els.portrait, ch.debate.foe);
+  }
+  function duelFace(who) {
+    var file = faceOf(who);
+    return '<span class="duel-face">' + img(M.faceUrl(file)) + (who === 'you' ? nameplate(file) : '') + '</span>';
+  }
+  // Ronde yang sudah dijawab ditandai menurut mutunya; ronde berjalan berlingkar.
+  function duelPips(ch, rounds) {
+    var got = {};
+    for (var n = state.trail.length - 1; n >= 0 && state.trail[n][0] === ch.id; n -= 1) {
+      var q = choicesOf(ch)[state.trail[n][1]];
+      if (q && q.options[state.trail[n][2]] && got[state.trail[n][1]] == null) got[state.trail[n][1]] = q.options[state.trail[n][2]].points || 0;
+    }
+    return '<span class="duel-pips" aria-hidden="true">' + rounds.map(function (r) {
+      var done = got[r] != null && (r < state.decision || state.phase === 'outcome');
+      return '<i class="' + (done ? duelVerdict(got[r])[0] : '') + (r === state.decision ? ' is-now' : '') + '"></i>';
+    }).join('') + '</span>';
+  }
   function duelHtml(ch, from, to) {
     var d = ch.debate;
     var rounds = duelRounds(ch);
     var foe = castOf(d.foe);
+    var round = choicesOf(ch)[state.decision].round;
     return '<div class="duel" id="duel" data-to="' + to + '" style="--v:' + from + '%">' +
-      '<figure>' + img(M.thumbUrl(faceOf('you'))) + '<figcaption>' + esc(state.name) + '</figcaption></figure>' +
-      '<div class="duel-mid"><p><span>Ronde ' + (rounds.indexOf(state.decision) + 1) + ' dari ' + rounds.length + '</span><b id="duel-v">' + from + '%</b></p>' +
-        '<div class="duel-bar" role="meter" aria-label="Keyakinan ' + esc(d.judge) + '" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' + to + '"><i></i></div>' +
-        '<small>Keyakinan ' + esc(d.judge) + ' · menang mulai ' + R.debateWin + '%</small></div>' +
-      '<figure class="is-foe">' + img(M.thumbUrl(faceOf(d.foe))) + '<figcaption>' + esc(foe.name.split(' ')[0]) + '</figcaption></figure></div>';
+      '<figure>' + duelFace('you') + '<figcaption>' + esc(state.name) + '</figcaption></figure>' +
+      '<div class="duel-mid"><p class="duel-round"><small>Ronde ' + (rounds.indexOf(state.decision) + 1) + ' dari ' + rounds.length + '</small>' + (round ? '<strong>' + esc(round) + '</strong>' : '') + '</p>' +
+        duelPips(ch, rounds) + '<b id="duel-v">' + from + '%</b>' +
+        '<div class="duel-bar" role="meter" aria-label="Keyakinan ' + esc(d.judge) + '" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' + to + '"><i></i></div></div>' +
+      '<figure class="is-foe">' + duelFace(d.foe) + '<figcaption>' + esc(foe.name.replace(/^(Dr\.|Ny\.|Tn\.|H\.|Haji)\s+/, '').split(' ')[0]) + '</figcaption></figure>' +
+      '<p class="duel-goal">Keyakinan ' + esc(d.judge) + ' · menang mulai ' + R.debateWin + '%</p></div>';
+  }
+  // Kalimat terakhir sebelum giliranmu, supaya yang harus dijawab tetap terbaca di atas pilihan.
+  function duelQuote(ch) {
+    var said = beatsOf(ch, state.decision ? 'lead' : 'open').filter(function (b) { return b.who !== 'narrator' && b.who !== 'you' && D.cast[b.who]; }).pop();
+    if (!said) return '';
+    var foe = said.who === ch.debate.foe;
+    return '<blockquote class="duel-quote' + (foe ? ' is-foe' : '') + '">' + (foe ? '' : img(M.thumbUrl(faceOf(said.who)))) + '<p><strong>' + esc(castOf(said.who).name) + '</strong>' + esc(plain(said.text).replace(/^\([^)]*\)\s*/, '')) + '</p></blockquote>';
+  }
+  // Sesudah dijawab, siasat di balik kalimat lawan (atau yang sedang diuji hakim) dibuka namanya.
+  function ployHtml(ploy) {
+    return ploy ? '<div class="ploy"><small>' + (ploy.test ? 'Yang sedang diuji' : 'Siasat lawan') + '</small><strong>' + fmt(ploy.name) + '</strong><p>' + fmt(ploy.text) + '</p></div>' : '';
+  }
+  function debateTally() {
+    var out = { seen: 0, won: 0 };
+    var met = {};
+    state.trail.forEach(function (t) {
+      var ch = byId[t[0]];
+      if (!ch || !ch.debate || met[ch.id] || duelRounds(ch).slice(-1)[0] !== t[1]) return;
+      met[ch.id] = true;
+      out.seen += 1;
+      if (hasFlag(ch.debate.flag)) out.won += 1;
+    });
+    return out;
   }
   function runDuel() {
     var el = $('duel');
@@ -974,6 +1021,7 @@
     els.continueHint.hidden = true;
     enterSpot(choice);
     renderSpeaker({ who: 'you' });
+    faceOff(ch, choice);
     els.dialogue.classList.remove('is-typing');
     els.dialogue.innerHTML = '<span class="prompt">' + fmt(choice.prompt) + '</span>';
     var visible = [];
@@ -993,15 +1041,17 @@
       state.optionOrders[key] = order;
     }
     els.choice.classList.toggle('has-exhibit', !!choice.exhibit);
+    var heading = choice.debate ? 'Debat · ' + (choice.pick ? 'ajukan ' + choice.pick.n + ' ' + choice.pick.noun : choice.crack ? 'temukan celahnya' : 'pilih argumenmu') :
+      (choice.exhibit ? 'Teka-teki' : choice.pick ? 'Pilih ' + choice.pick.n + ' ' + titled(choice.pick.noun) : 'Keputusan') + (choices.length > 1 ? ' ' + (state.decision + 1) + ' dari ' + choices.length : '');
     els.choice.innerHTML =
-      '<p class="choice-label">' + (choice.exhibit ? 'Teka-teki' : choice.pick ? 'Pilih ' + titled(choice.pick.noun) : choice.debate ? 'Debat' : 'Keputusan') + (choices.length > 1 ? ' ' + (state.decision + 1) + ' dari ' + choices.length : '') + '<span>urutan diacak</span></p>' +
+      (choice.debate ? duelHtml(ch, duelAt(ch, state.decision - 1), duelAt(ch, state.decision - 1)) + duelQuote(ch) : '') +
+      '<p class="choice-label">' + heading + '<span>urutan diacak</span></p>' +
       (choice.exhibit ? exhibitHtml(choice.exhibit, key) : '') +
-      (choice.debate ? duelHtml(ch, duelAt(ch, state.decision - 1), duelAt(ch, state.decision - 1)) : '') +
       (choice.pick ? pickHtml(choice, order, key) : '<div class="options">' +
         order.map(function (i, pos) {
           var opt = choice.options[i];
           var badges = optionCondBadges(opt);
-          return '<button class="option" type="button" data-choice="' + i + '"><b>' + (pos + 1) + '</b><span>' + (opt.tactic ? '<i class="tactic">' + esc(opt.tactic) + '</i>' : '') + fmt(opt.label) +
+          return '<button class="option' + (choice.crack ? ' is-quote' : '') + '" type="button" data-choice="' + i + '"><b>' + (pos + 1) + '</b><span>' + (opt.tactic ? '<i class="tactic">' + esc(opt.tactic) + '</i>' : '') + fmt(opt.label) +
             (badges.length ? '<em class="option-badges">' + badges.map(esc).join(' · ') + '</em>' : '') + '</span></button>';
         }).join('') +
         locked.map(function (why) {
@@ -1205,6 +1255,7 @@
     enterSpot(beatsOf(ch, 'react').slice(-1)[0] || choice);
     setActor(els.portraitYou, 'you');
     renderSpeaker({ who: 'narrator' });
+    faceOff(ch, choice);
     els.nameplate.innerHTML = '<span>Catatan Berkas</span>';
     els.dialogue.classList.remove('is-typing');
     els.dialogue.textContent = plain(opt.outcome);
@@ -1244,6 +1295,7 @@
         return '<article class="find">' + img(M.clueUrl(M.clue(f))) + '<div><small>Bukti baru</small><strong>' + esc(D.clues[f].name) + '</strong><p>' + fmt(D.clues[f].desc) + '</p></div></article>';
       }).join('') + '</div>' : '') +
       (choice.pick ? pickReviewHtml(ch, state.decision) : '') +
+      (choice.debate ? ployHtml(choice.ploy) : '') +
       '<p class="outcome-label">' + (choice.exhibit ? 'Cara Memecahkannya' : 'Catatan Hukum') + '</p>' +
       '<p class="outcome-why">' + fmt(opt.why) + '</p>' +
       '<button class="btn btn-gold" id="btn-next" type="button">' + esc(label) + '</button>';
@@ -1375,6 +1427,7 @@
     var totalVisited = state.visited.length;
     var tally = puzzleTally();
     var picked = pickTally();
+    var duels = debateTally();
     els.screenEnd.innerHTML =
       '<div class="end-art" aria-hidden="true">' + img(M.sceneUrl(endScene(e))) + '</div>' +
       '<article class="end-card is-' + e.kind + '">' +
@@ -1388,6 +1441,7 @@
           '<span>Bukti<strong>' + ofTotal(cluesOwned().length, Object.keys(D.clues || {}).length, meta) + '</strong></span>' +
           (tally.seen ? '<span>Teka-teki<strong>' + tally.solved + ' / ' + tally.seen + (tally.clean ? ' · ' + tally.clean + ' tanpa petunjuk' : '') + '</strong></span>' : '') +
           (picked.seen ? '<span>Kartu yang kamu pilih<strong>' + picked.right + ' / ' + picked.seen + ' tepat</strong></span>' : '') +
+          (duels.seen ? '<span>Debat dimenangkan<strong>' + duels.won + ' / ' + duels.seen + '</strong></span>' : '') +
           (state.rewinds ? '<span>Keputusan diulang<strong>' + state.rewinds + ' kali</strong></span>' : '') +
           '<span>Berkas dibuka<strong>' + ofTotal(totalVisited, D.chapters.length, meta) + '</strong></span>' +
           '<span>Akhir ditemukan<strong>' + ofTotal(meta.endings.length, D.endings.length, meta) + '</strong></span>' +
@@ -1614,6 +1668,10 @@
   ];
   function reportHtml() {
     var made = state.maxScore > 0;
+    var duels = debateTally();
+    var tally = puzzleTally();
+    var picked = pickTally();
+    var feats = [[tally.seen, 'Teka-teki terpecahkan', tally.solved], [picked.seen, 'Kartu bukti tepat', picked.right], [duels.seen, 'Debat dimenangkan', duels.won]].filter(function (f) { return f[0]; });
     return (made ? markHtml(marks(), 'Nilai sementara') : '<p class="empty">Nilaimu muncul setelah keputusan pertama.</p>') +
       '<h3 class="group-title">Tiga indikator</h3><div class="stat-cards">' + STAT_INFO.map(function (s) {
         var v = Math.round(state[s[0]]);
@@ -1622,6 +1680,7 @@
           '<p>' + s[1] + '</p><p class="stat-now">' + now[1] + '</p>' +
           '<dl><dt>Naik bila</dt><dd>' + s[2] + '</dd><dt>Turun bila</dt><dd>' + s[3] + '</dd><dt>Dampak</dt><dd>' + s[4] + '</dd></dl></article>';
       }).join('') + '</div>' +
+      (feats.length ? '<h3 class="group-title">Ketajamanmu</h3><div class="end-stats">' + feats.map(function (f) { return '<span>' + f[1] + '<strong>' + f[2] + ' / ' + f[0] + '</strong></span>'; }).join('') + '</div>' : '') +
       (made ? '<h3 class="group-title">Ketepatan per saga</h3>' + sagaScoresHtml() : '') +
       '<p class="empty">Nilai akhir muncul di rapor setiap akhir cerita. Predikat: ' + R.grades.map(function (g) { return g.name + ' (' + g.min + ' ke atas)'; }).join(', ') + '.</p>';
   }

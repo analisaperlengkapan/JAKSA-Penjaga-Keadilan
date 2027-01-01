@@ -632,7 +632,8 @@ irvan: Besok mediasi. Pengacara mereka dari Waringin. (melihat suratnya) Katanya
 theo: Pak Jaksa! (menjabat tanganmu dengan dua tangan, dasinya kali ini bergambar burung bangau) Sekarang sudah pelaksana tugas Kajari. Saya masih pengacara. Di antara kita, siapa yang lebih cepat tua?
 narrator @-: Di ujung meja duduk Kasim, pendiri perusahaan, tujuh puluh empat tahun. Ia tidak memperkenalkan diri. Dua tangannya, yang besar dan penuh bekas luka kerja, terlipat di atas map yang belum dibuka. Irvan menulis di kertasnya: "Yang memutuskan dia."
 theo: Klien saya tidak pernah menolak membayar. Klien saya menunda. Menunda itu kata kerja yang sah. Semua orang di ruangan ini pernah menunda sesuatu.
-?d Theo menyebut tunggakan itu hanya penundaan. Apa jawabanmu?
+?d [Arti menunda] Theo menyebut tunggakan itu hanya penundaan. Apa jawabanmu?
+~ siasat: Memilih kata yang ramah | "Menunda" terdengar seperti urusan jadwal. Kata itu menyembunyikan milik siapa uang yang ditunda.
 * [5 #hukum] Jelaskan bahwa undang-undang mewajibkan pemberi kerja memungut dan menyetorkan iuran tepat waktu, lengkap dengan dendanya.
 > Theo mencatat nomor pasalnya dengan rajin. Kasim memandang jendela.
 ! UU 24/2011 mewajibkan pemberi kerja memungut iuran dari pekerja dan menyetorkannya. Aturannya jelas, tetapi orang yang harus diyakinkan belum mendengar akibatnya.
@@ -645,8 +646,31 @@ theo: Klien saya tidak pernah menolak membayar. Klien saya menunda. Menunda itu 
 > Theo tertawa paling keras. Honornya, katanya, dibayar di muka, justru karena ia tahu kebiasaan semua orang di ruangan ini.
 ! Pertanyaan balik yang lucu belum tentu menjawab pokok soalnya. Lawan yang berpengalaman akan ikut tertawa dan melanjutkan dalilnya.
 < theo: Saya dibayar di muka, Pak. Itu pelajaran pertama dari profesi saya.
+theo: Sebentar. Enam ratus dua belas itu angka dari mana? Separuhnya pekerja lepas, Pak Jaksa. Datang, angkat pasir, pulang. Yang lepas tidak wajib didaftarkan.
+?db 2 [Siapa pekerjanya] Theo berkata separuh dari mereka bukan pekerja tetap. Bukti mana yang membantahnya?
+# Mereka bekerja terus-menerus pada perusahaan itu dan upahnya dibayar dengan potongan iuran.
+= slip-gaji | Slip gaji empat belas bulan | Nama yang sama setiap bulan, dengan kolom "potongan iuran". | ya | Perusahaan sendiri yang memotong iurannya. Orang yang tidak wajib didaftarkan tidak perlu dipotong.
+= kalender | Daftar hadir dari mandor | Enam hari seminggu, dengan tanda tangan, selama dua tahun. | ya | Datang setiap hari selama dua tahun bukan pekerjaan lepas, apa pun nama yang dipakai di kontraknya.
+= helm-las | Helm las Marto Suwito | Inisialnya digores dengan paku. | tidak | Helm itu milik satu orang yang hubungan kerjanya tidak dibantah. Yang diragukan Theo adalah tiga ratus orang lainnya.
+= foto-lapangan | Foto jembatan yang hampir jadi | Diambil minggu lalu dari seberang sungai. | tidak | Jembatan itu membuktikan bahwa ada pekerjaan, bukan siapa yang mengerjakannya dan sejak kapan.
+= formulir | Formulir santunan yang kosong | Dibawa pulang istri Marto. | tidak | Itu akibatnya. Simpan untuk orang di ujung meja, bukan untuk pertanyaan ini.
+~ Cari yang dibuat perusahaannya sendiri, berulang-ulang, untuk banyak orang.
+~ siasat: Mengganti nama | Kewajiban dihindari dengan mengubah sebutan: pekerja menjadi "lepas", potongan menjadi "administrasi". Yang menentukan adalah kenyataannya, bukan istilahnya.
+* [10 l+1] Dua catatan yang dibuat perusahaannya sendiri.
+> Theo membaca slip itu, lalu daftar hadirnya, lalu slip itu lagi. Di ujung meja Kasim menutup mata sebentar. Ia mengenali tulisan tangan mandornya.
+! Hubungan kerja dinilai dari adanya pekerjaan, upah, dan perintah. Catatan upah dan kehadiran yang dibuat pemberi kerja sendiri sulit dibantah olehnya.
+< irvan: Yang memotong iurannya bagian keuangan Bapak sendiri, Pak Theo. Kami cuma menjumlahkan.
+* [5] Satu catatan perusahaan, satu cerita.
+> Theo setuju pada yang satu dan bertanya dengan ramah tentang yang satu lagi. Separuh dari enam ratus dua belas itu kembali menjadi tanda tanya.
+! Kesimpulan tentang ratusan orang perlu bukti yang mencakup ratusan orang. Bukti tentang satu orang hanya berbicara untuk orang itu.
+< theo: Untuk Marto, baik. Untuk yang tiga ratus lagi?
+* [2] Keduanya bercerita tentang akibatnya.
+> Ruangan menjadi sedih, dan angkanya tetap dua: enam ratus dua belas menurutmu, tiga ratus enam menurut Theo.
+! Yang dibantah adalah jumlah dan status pekerjanya. Bukti tentang penderitaan seseorang tidak menjawab itu.
+< theo: Saya turut prihatin. Jadi, angkanya berapa?
 theo: Baik, anggaplah begitu. Tapi kalau empat miliar ditarik sekarang, proyek jembatan berhenti. Enam ratus dua belas orang itu kehilangan pekerjaannya. Itu yang negara mau?
-?d Theo memperingatkan bahwa menagih berarti menghentikan proyek. Apa jawabanmu?
+?d [Ancaman jembatan] Theo memperingatkan bahwa menagih berarti menghentikan proyek. Apa jawabanmu?
+~ siasat: Dua pilihan palsu | Bayar semuanya sekarang, atau proyeknya mati. Di antara dua itu ada jalan ketiga, dan Theo berharap tidak ada yang menyebutnya.
 * [10 #logika l+2] Buka hitungannya: dicicil enam bulan dengan jaminan alat berat jauh lebih murah daripada denda yang berjalan setahun lagi.
 > Theo mulai menghitung di ponselnya dan berhenti di tengah jalan. Kasim sudah menghitungnya lebih dulu, di kertas, dengan pensil tukang.
 ! Penyelesaian di luar pengadilan boleh memakai cicilan dengan jaminan selama hak pekerja terpenuhi dan dituangkan dalam akta perdamaian. Tawaran yang bisa dihitung lebih kuat daripada peringatan.
@@ -659,8 +683,24 @@ theo: Baik, anggaplah begitu. Tapi kalau empat miliar ditarik sekarang, proyek j
 > Kasim mengangkat kepalanya dan memandangmu lama. Ia pernah membayar orang yang bicara persis seperti itu.
 ! Ancaman menghentikan proyek di luar wewenangmu merusak kedudukan jaksa pengacara negara dan dapat membatalkan hasil mediasi.
 < theo: (menulis, kali ini tanpa tersenyum) Satu telepon. Boleh diulang, Pak Jaksa? Supaya saya tidak salah kutip.
+theo: Cicilan. Baiklah, kata itu sopan. (membuka halaman baru) Saya usulkan rumusannya begini: perusahaan mengakui keterlambatan administrasi. Perusahaan membayar sesuai kemampuan. Pembayaran pertama selambatnya tiga puluh hari. Dan dengan ini semua tuntutan para pekerja dianggap selesai.
+?dc [Baca yang kecil] Empat kalimat rancangan Theo. Yang mana yang paling berbahaya bagi para pekerja?
+~ siasat: Racun di kalimat terakhir | Orang lelah membaca ketika sampai di akhir. Di sanalah hak enam ratus dua belas orang dilepaskan oleh sembilan kata.
+* [10 i+1] Dan dengan ini semua tuntutan para pekerja dianggap selesai.
+> Irvan sudah menggarisbawahinya sebelum kamu selesai menunjuk. Theo mencoretnya sendiri, dengan senyum orang yang ketahuan menyembunyikan kartu dan tidak terlalu keberatan.
+! Kuasa khusus diberikan untuk menagih iuran, bukan untuk melepaskan hak pekerja atas santunan. Klausul pelepasan hak harus ditolak bila pemilik haknya tidak pernah memberi kuasa.
+< you: Marto belum pernah memberi kuasa kepada saya untuk memaafkan, Pak Theo.
+* [5] Perusahaan membayar sesuai kemampuan.
+> Theo menggantinya dengan angka tanpa membantah. Ia kelihatan terlalu senang memberikannya. Irvan melihat ke kalimat di bawahnya dan menggaruk kepala.
+! Rumusan yang kabur memang harus diganti angka dan tanggal. Di rancangan ini ada yang lebih berat: hak orang yang tidak duduk di meja.
+< theo: Betul, betul. Kita tulis angkanya. Yang lain sudah cocok, ya?
+* [2] Perusahaan mengakui keterlambatan administrasi.
+> Setengah jam habis untuk memilih antara "keterlambatan" dan "kelalaian". Theo melayani perdebatan itu dengan sabar sekali.
+! Istilahnya memang terlalu lunak. Tetapi kata yang melukai perasaan berbeda dengan kalimat yang menghapus hak.
+< theo: "Kelalaian" juga boleh. Saya orangnya mudah.
 theo: Satu hal lagi, dan ini dari hati. Pak Kasim tidak tahu-menahu. Yang mengurus bagian keuangan itu menantunya. Apa adil orang setua ini dipermalukan?
-?d Theo berkata pemiliknya tidak tahu apa-apa. Apa jawabanmu?
+?d [Orang di ujung meja] Theo berkata pemiliknya tidak tahu apa-apa. Apa jawabanmu?
+~ siasat: Berlindung di balik orang tua | Theo membuat setiap jawaban terdengar seperti menyakiti kakek seseorang. Jalan keluarnya: berbicara kepada orangnya, bukan tentang orangnya.
 * [5 #akui] Terima bahwa ia mungkin tidak tahu, lalu ingatkan bahwa tanggung jawab perusahaan tetap melekat pada pengurusnya.
 > Benar, sopan, dan dingin. Kasim mengangguk seperti orang yang mendengar hasil pemeriksaan kesehatan.
 ! Ketidaktahuan pribadi tidak menghapus kewajiban perusahaan. Namun di meja mediasi, yang benar juga harus sampai kepada orangnya.
@@ -669,7 +709,7 @@ theo: Satu hal lagi, dan ini dari hati. Pak Kasim tidak tahu-menahu. Yang mengur
 > Kasim melipat kacamatanya. Irvan memejamkan mata sebentar. Ruang mediasi itu tiba-tiba terasa seperti ruang pemeriksaan.
 ! Ancaman pidananya memang ada dalam UU 24/2011, tetapi bukan di sini tempatnya. Mediasi perdata berjalan karena kedua pihak datang dengan sukarela.
 < theo: Delapan tahun. (menoleh kepada Kasim) Inilah yang saya maksud dengan dipermalukan.
-* [10 #rasa l+1] Ceritakan satu nama kepada Kasim: Marto Suwito, tukang las, dua puluh tahun. Istrinya datang minta santunan dan pulang membawa formulir kosong.
+* [10 #rasa l+1] Ceritakan satu nama kepada Kasim: Marto Suwito, tukang las. Istrinya pulang membawa formulir kosong.
 > Kasim tidak memandang siapa pun. Ia menulis satu baris di kertas Irvan dengan pensil tukangnya: "Marto saya yang ajari mengelas." Lalu ia membuka mapnya. Theo menutup mapnya pelan-pelan, karena ia tahu kapan seorang klien tidak lagi membutuhkannya.
 ! Argumen yang menyentuh paling kuat ketika ia benar, spesifik, dan ditujukan kepada orang yang berhak memutuskan. Ia bukan pengganti bukti, tetapi penutupnya.
 < you: Ia masih hafal nomor pegawainya, Pak. Nomor dua.

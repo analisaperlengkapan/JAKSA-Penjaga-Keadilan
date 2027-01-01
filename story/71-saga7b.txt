@@ -319,6 +319,7 @@ narrator @-: Rangga meninggalkan dua kilo kopi di meja penerima tamu, dengan not
 @bg agung
 @focus Keterbukaan informasi perkara, asas praduga tak bersalah, dan menjawab penilai asing dengan bukti yang sah.
 @note Sepuluh hari sebelum pemungutan suara Konvensi. Dunia menunggu Indonesia: apakah institusi nasional mampu memeriksa pemimpinnya sendiri?
+@debat nadia | pers dari tiga puluh negara | pers_mendengar
 narrator: Lobi Gedung Bundar penuh kamera dari tiga puluh negara. Di barisan depan, wartawan dari Jenewa yang dua minggu lalu menulis bahwa Indonesia tidak mampu memeriksa Presidennya.
 narrator @- [?presiden_bertahan]: Presiden masih menjabat. Di Istana, ia memimpin rapat kabinet seperti biasa, dengan pensil di saku.
 narrator [?korporasi_cakra]: PT Cakra Survei Nusantara sudah berstatus tersangka korporasi. Direksinya dicegah ke luar negeri.
@@ -326,6 +327,92 @@ narrator @- [?bondan_tersangka]: Bondan ditahan di rutan cabang. Setiap pagi ist
 nadia: Pertanyaan saya sederhana, Pak Jaksa Agung. Kenapa kami harus percaya kejaksaan, bukan LUMEN?
 nadia [?istana_ditunda]: Bapak sendiri sempat menundanya. Saya yang menulis beritanya, di halaman satu.
 narrator @nadia: Ia mengucapkannya tanpa senyum. Kamu ingat ia pernah menunggumu semalaman di lobi yang jauh lebih kecil, hanya untuk pertanyaan yang jauh lebih kecil.
+narrator @nadia: Yang satu ini bukan lawan. Justru itu yang membuatnya sulit. Lawan ingin kamu terpeleset. Nadia ingin jawabannya.
+nadia: Presiden yang mengangkat Bapak. Presiden juga bisa memberhentikan Bapak, besok pagi, dengan selembar surat. Bagaimana kami bisa percaya orang yang sedang memeriksa atasannya sendiri?
+?d [Selembar surat] Nadia bertanya bagaimana kamu bisa bebas dari orang yang mengangkatmu. Apa jawabanmu?
+~ ujian: Kelemahan yang nyata | Nadia benar, dan tiga puluh kamera tahu ia benar. Jangan membela kelemahannya. Tunjukkan apa yang tetap berjalan kalau surat itu benar-benar datang.
+* [5 #hukum] Jelaskan bahwa undang-undang menjamin kekuasaan penuntutan dijalankan secara merdeka, siapa pun presidennya.
+> Wartawan Jenewa menulisnya, dengan tanda tanya kecil di ujung kalimat. Ia pernah membaca undang-undang yang indah di banyak negara.
+! UU Kejaksaan memang menyatakan kekuasaan negara di bidang penuntutan dilaksanakan secara merdeka. Publik ingin tahu apa yang menjaganya dalam kenyataan.
+< nadia: Saya percaya undang-undangnya, Pak. Saya bertanya tentang hari Senin.
+* [10 #akui i+2] Bisa, Mbak. Besok pagi pun bisa. Karena itu setiap lembarnya bernomor dan ada salinannya pada hakim.
+> Nadia tidak langsung menulis. Ia memandangmu sebentar, seperti dulu, ketika ia masih menulis untuk koran yang medianya kecil. Lalu ia menulis, agak lama.
+! Jaksa Agung diangkat dan diberhentikan Presiden. Yang melindungi perkara dari pergantian orang adalah pencatatan, izin pengadilan, dan berkas yang bisa diteruskan siapa pun.
+< you: Yang bisa diberhentikan saya. Nomor berkasnya tidak bisa.
+* [1 #gertak] Ingatkan bahwa pertanyaan seperti itu meremehkan ribuan jaksa yang bekerja siang dan malam.
+> "Saya menulis tentang mereka sejak di Waringin, Pak," kata Nadia pelan. Di belakangnya, tiga puluh kamera mencatat siapa yang lebih dulu menaikkan suara.
+! Kritik terhadap sebuah sistem bukan hinaan terhadap orang-orangnya. Tersinggung adalah jawaban yang paling sering dikutip, dan paling sedikit menjelaskan.
+< nadia: Baik. Saya ulangi pertanyaannya, tanpa ribuan jaksa itu.
+nadia: Kalau begitu saya butuh sesuatu yang bisa dipegang. Pembaca saya sudah kenyang dengan janji. Pernahkah kejaksaan memeriksa orangnya sendiri?
+?db 2 [Yang bisa dipegang] Nadia meminta bukti bahwa kejaksaan bisa memeriksa dirinya sendiri. Dua mana yang kamu serahkan?
+# Kejaksaan pernah menghukum orangnya sendiri, dan pernah mengakui kekalahannya.
+= indeks | Daftar jaksa yang dipidana | Tiga tahun terakhir. Nama, perkara, dan nomor putusannya. | ya | Daftar yang tidak enak dibaca, dan bisa dicocokkan satu per satu dengan putusan pengadilan.
+= buku-besar | Daftar perkara yang kami kalah | Lengkap dengan alasan hakim, termasuk dua perkaramu sendiri. | ya | Lembaga yang menyimpan catatan kekalahannya bisa diperiksa oleh siapa saja.
+= spanduk | Dukungan dari masyarakat | Dua ratus karangan bunga minggu ini. | tidak | Karangan bunga menunjukkan siapa yang mampu membeli bunga.
+= podium | Pidato di hari jadi lembaga | "Kami bersih, dan akan selalu bersih." | tidak | Ini persis jenis janji yang baru saja ia tolak.
+= grafik | Angka perkara yang diselesaikan | Naik dua puluh persen. | tidak | Banyaknya pekerjaan tidak menjawab apakah lembaganya berani melihat ke dalam.
+~ Cari dokumen yang sebenarnya lebih nyaman disimpan di laci.
+~ ujian: Bukti yang merugikan pembawanya | Dokumen yang memujimu tidak akan dipercaya siapa pun di lobi ini. Yang dipercaya adalah yang membuatmu sedikit malu.
+* [10 i+2 l+1] Dua daftar yang tidak ingin dibaca lembaga mana pun.
+> Wartawan Jenewa membalik daftar pertama sampai halaman terakhir, mencari tempat daftar itu berhenti jujur. Ia tidak menemukannya. Ia meminta salinan yang kedua.
+! Keterbukaan atas kesalahan dan kekalahan adalah bukti akuntabilitas yang paling bisa diuji, karena dapat dicocokkan dengan putusan pengadilan.
+< nadia: (membalik halaman) Perkara nomor tujuh itu dulu saya yang menulis beritanya, Pak. Bapak marah sekali waktu itu.
+* [5] Satu bisa diperiksa, satu hanya bisa dipajang.
+> Nadia memotret yang satu. Yang satu lagi ia kembalikan dengan dua tangan, dengan sopan, seperti mengembalikan kue yang terlalu manis.
+! Satu dokumen yang jujur kehilangan separuh wibawanya kalau diserahkan bersama pujian.
+< nadia: Yang ini boleh untuk museum, Pak.
+* [2 l-1] Keduanya memuji pemiliknya.
+> Kamera-kamera itu diturunkan satu per satu. Di lobi yang penuh orang, bunyi tutup lensa terdengar jelas sekali.
+! Pujian dari dalam tidak menjawab pertanyaan dari luar.
+< nadia: Saya bisa menulis ini tanpa datang ke sini, Pak.
+nadia: Kalau begitu saya punya yang lebih sulit. Kalau Bapak menyatakan Presiden tidak bersalah, dunia akan bilang Bapak melindunginya. Kalau Bapak menyatakan ia bersalah, dunia akan bilang LUMEN benar. Dua-duanya merugikan Bapak. Jadi untuk apa diperiksa?
+?d [Dua jawaban buruk] Nadia menunjukkan bahwa kedua hasilnya merugikanmu. Apa jawabanmu?
+~ ujian: Pertanyaan bercabang | Kalau kamu memilih salah satu cabang, kamu sudah menjawab perkaranya sebelum diperiksa. Lihat apa yang dianggap benar oleh kedua cabang itu.
+* [10 #logika i+1 l+1] Mbak menghitung untung ruginya bagi saya. Pemeriksaan yang hasilnya harus menguntungkan saya namanya bukan pemeriksaan.
+> Nadia mengangkat alisnya sedikit, tanda yang dulu berarti ia akan mengutipmu utuh. Wartawan Jenewa meminta kalimat itu diulangi, pelan-pelan, untuk diterjemahkan.
+! Objektivitas penyidikan berarti hasilnya tidak ditentukan oleh akibatnya bagi pemeriksa. Yang menyatakan bersalah atau tidak pun bukan jaksa, melainkan pengadilan.
+< you: Dan yang menyatakan bersalah itu hakim, Mbak. Saya cuma memastikan hakimnya melihat semuanya.
+* [5 #tunda] Terlalu cepat untuk membicarakan hasilnya. Biarkan pemeriksaannya selesai dulu, lalu kita lihat bersama.
+> Jawaban yang hati-hati, dan semua orang sudah menulisnya sebelum kamu selesai mengucapkannya. Mereka punya singkatannya.
+! Berhati-hati itu tepat. Tetapi pertanyaannya tentang alasan memeriksa, dan alasan itu bisa dijelaskan tanpa menyebut hasilnya.
+< nadia: "Kita lihat bersama." Sudah saya ketik dari tadi pagi, Pak.
+* [1 #rasa i-1] Yakinkan mereka bahwa Presiden orang baik. Siapa pun yang pernah duduk semeja dengannya akan tahu itu.
+> Nadia berhenti menulis. Wartawan Jenewa tidak. Besok paginya kalimatmu muncul di bawah foto kalian berdua sedang berjabat tangan.
+! Menilai pribadi orang yang sedang diperiksa, baik memuji maupun mencela, merusak kepercayaan pada pemeriksaannya.
+< nadia: Saya juga menyukainya, Pak. Itu sebabnya saya tidak menuliskannya.
+nadia: (mengangkat ponselnya) Ini baru masuk, dari kantor Doktor Varga di Jenewa. Saya bacakan, tiga kalimat. "LUMEN tidak pernah membeli data pribadi. LUMEN tidak memihak negara mana pun. Adapun data Indonesia, kami memperolehnya dengan lisensi yang dibayar penuh kepada mitra setempat." Tanggapan Bapak?
+?dc [Siaran pers Jenewa] Salah satu kalimat itu membantah siaran persnya sendiri. Kalimat mana yang kamu tunjuk?
+~ siasat: Membela diri dengan kuitansi | Mereka ingin terdengar taat aturan, jadi mereka menyebut pembayarannya. Letakkan kalimat itu di samping kalimat pertama.
+* [5] LUMEN tidak memihak negara mana pun.
+> Kamu menyebut siapa yang membiayainya. Sebagian wartawan mencatat, sebagian meminta bukti, dan pembicaraan menyebar ke tiga benua.
+! Keberpihakan sulit dibuktikan dalam satu kalimat di konferensi pers. Ada pertentangan yang sudah tertulis di kertas yang sama.
+< nadia: Itu akan saya tanyakan kepada mereka. Mereka akan menjawab "tidak", Pak.
+* [10 l+2] Kami memperolehnya dengan lisensi yang dibayar penuh kepada mitra setempat.
+> Lobi itu hening selama orang-orang membaca ulang ponsel masing-masing. Lalu, hampir bersamaan, tiga puluh orang mulai mengetik. "Tidak pernah membeli," gumam wartawan Jenewa. "Dibayar penuh."
+! Membayar lisensi atas data curian tetap berarti membelinya. Pernyataan resmi yang bertentangan dengan dirinya sendiri tidak membutuhkan bantahan, cukup dibacakan berdampingan.
+< you: Saya tidak punya tanggapan, Mbak Nadia. Kalimat ketiga sudah menanggapi kalimat pertama.
+* [2] LUMEN tidak pernah membeli data pribadi.
+> "Mereka bilang tidak, Bapak bilang iya," kata Nadia. "Saya perlu lebih dari itu, Pak." Petunjuknya ada dua baris di bawah jarimu.
+! Membantah kalimatnya saja hanya menghasilkan satu kata melawan satu kata. Tunjuk kalimat yang membuktikannya.
+< nadia: Ada yang lain di siaran pers ini, Pak? Saya bacakan sekali lagi kalau perlu.
+narrator @nadia: Nadia menurunkan ponselnya. Ia melihat catatannya, mencoret satu pertanyaan, lalu mencoret satu lagi. Yang tersisa tinggal yang paling bawah, dan tulisannya lebih kecil daripada yang lain.
+nadia: Yang ini bukan untuk Jenewa, Pak. Ini dari saya. Selama hampir dua puluh enam tahun, pernahkah Bapak salah menuntut orang?
+?d [Pertanyaan paling bawah] Seluruh lobi menunggu. Apa jawabanmu?
+~ ujian: Yang membedakanmu dari mesin | Setiap jawaban akan dikutip. Hanya satu yang tidak bisa diucapkan oleh LUMEN.
+* [5 #hukum] Setiap putusan yang keliru bisa dikoreksi lewat upaya hukum, dan sistem kami menyediakan jalannya.
+> Jawaban yang benar tentang sebuah sistem. Nadia bertanya tentang seseorang. Ia menuliskannya, tetapi tidak menggarisbawahinya.
+! Upaya hukum memang jalan koreksinya. Tetapi yang ditanyakan adalah apakah orang yang memegang kewenangan berani mengakui kekeliruannya sendiri.
+< nadia: Itu jawaban kejaksaan, Pak. Saya bertanya kepada Bapak.
+* [1 #gertak i-2] Tidak pernah. Setiap perkara yang saya tangani sudah diuji oleh hakim sampai tingkat terakhir.
+> Nadia menatapmu lama. "LUMEN juga menjawab begitu, Pak," katanya. Kalimat itulah yang menjadi judul di dua puluh bahasa.
+! Mengaku tidak pernah keliru menghapus satu-satunya kelebihan manusia atas mesin di depan publik: kesediaan untuk dikoreksi.
+< narrator: Di layar ponsel wartawan Jenewa, tulisan "tidak pernah" sudah terkirim sebelum kamu sempat menambahkan apa-apa.
+* [10 #akui i+3] Pernah. Saya ingat namanya, dan ia berhak tidak menjadi berita dua kali.
+> Tidak ada yang mengetik. Lalu Nadia menutup bukunya, padahal konferensi pers belum selesai. "Terima kasih, Pak," katanya. Lebih dari dua puluh tahun kalian saling mengenal, dan baru sekali itu ia mengucapkannya lebih dulu.
+! Akuntabilitas berarti berani mengakui kekeliruan sekaligus melindungi orang yang pernah dirugikan. Mesin bisa diperbarui, tetapi tidak bisa meminta maaf.
+< you: Mesin itu tidak akan pernah bisa menjawab pertanyaan Mbak yang ini. Bukan karena ia tidak pernah salah.
+narrator [?pers_mendengar]: Seseorang di belakang mematikan lampu kilatnya. Lalu yang lain. Mereka ingin mendengar pengumumannya tanpa berkedip.
+narrator [!pers_mendengar]: Lampu kilat menyala lagi, lebih ramai daripada tadi. Mereka sudah mendapat judulnya. Sekarang mereka menunggu pengumumannya.
 ? Apa yang kamu umumkan?
 * [10 i+3 l+3 t-2 +istana_kaca] Fakta hukumnya saja: siapa tersangka, siapa saksi, dan siapa yang menjual data itu ke LUMEN. Yang bersalah ditentukan pengadilan.
 > Kalimat terakhir itu dikutip di dua puluh bahasa. Dua hari kemudian, enam negara yang ragu menyatakan mendukung usulan perubahan Pasal 9. Di Jenewa, LUMEN memperbarui skor Presiden Indonesia menjadi kuning, dan tidak ada yang peduli lagi.

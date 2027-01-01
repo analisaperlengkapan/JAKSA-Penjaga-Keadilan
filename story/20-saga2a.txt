@@ -229,9 +229,95 @@ marbot: Habis dari Teluk Batu, Pak? Lumpur di sana hitamnya lain. Sejak ada pabr
 @bg office
 @focus Tekanan massa, tokoh masyarakat, dan penegakan hukum yang tetap tenang.
 @note Haji Darsa ditetapkan tersangka. Ratusan orang yang berutang kepadanya berdemo di depan Kejari. Ia menawarkan sumbangan pembangunan musala kantor.
+@debat darsa | wakil para nelayan | darsa_dipertanyakan
 narrator: Halaman Kejari penuh orang berpeci dan bersarung. Spanduk baru: "HAJI DARSA DERMAWAN, BUKAN PENJAHAT". Pengeras suara memutar selawat bercampur orasi.
 @place Kejari Tanjung Sela · Ruang Tamu
 darsa: Pak Kasi, saya bangun dua masjid di kota ini. Saya pinjamkan uang ke orang yang tidak dilayani bank. Sekarang saya diperlakukan seperti bandar narkoba?
+narrator @darsa: Ia tidak datang sendirian. Di bangku belakangnya duduk enam wakil nelayan dengan sarung terbaik mereka. Darsa yang meminta mereka ikut, dan Darsa pula yang membayar becaknya.
+darsa: Silakan Bapak jelaskan di depan mereka. Apa salahnya orang ditolong? Bank tidak mau melihat muka mereka. Saya mau. Kalau saya penjahat, siapa yang selama ini mengisi tangki perahu mereka?
+?d [Bank yang ramah] Darsa berkata ia hanya menolong orang yang ditolak bank. Apa jawabanmu?
+~ siasat: Meminjam wajah orang yang ditolong | Enam orang dibawanya supaya setiap kata terhadapnya terdengar seperti kata terhadap mereka. Jangan bicara tentang mereka. Bicaralah kepada mereka.
+* [10 #tanya i+1] Bertanya kepada keenam tamunya: siapa di sini yang pernah diberi tahu berapa sisa utangnya?
+> Tidak ada yang mengangkat tangan. Seorang lelaki tua menoleh kepada tetangganya, tetangganya menoleh kepada Darsa, dan untuk pertama kalinya pagi itu Darsa menoleh ke jendela.
+! Pertanyaan yang dijawab pendengarnya sendiri lebih meyakinkan daripada tuduhan. Kamu juga tidak perlu membuka isi berkas yang masih disidik.
+< iyah: Saya pernah tanya, Pak. Katanya, "Nanti juga lunas." Itu lima tahun lalu.
+* [5 #hukum] Jelaskan bahwa meminjamkan uang dengan bunga sebagai usaha memerlukan izin, sebaik apa pun niatnya.
+> Darsa mengangguk sabar. "Izin," ulangnya kepada para tamunya, seperti menerjemahkan dari bahasa asing. Mereka ikut mengangguk.
+! Usaha pinjam-meminjam memang harus berizin. Bagi orang yang pernah ditolak bank, kata itu terdengar seperti alasan yang sama.
+< darsa: Waktu perahu mereka karam, Pak Kasi, yang datang bukan surat izin.
+* [1 #gertak l-1] Katakan bahwa penolong tidak ditetapkan sebagai tersangka, dan semua orang di ruangan ini tahu itu.
+> Enam pasang mata menatapmu. Yang mereka lihat seorang pejabat, sedang membentak orang yang membangunkan mereka masjid.
+! Status tersangka bukan bukti kesalahan. Memakainya sebagai argumen melanggar praduga tak bersalah.
+< darsa: Dengar sendiri, ya. Belum disidang, sudah dihukum.
+darsa: Lalu kalau ada yang belum lunas, itu salah saya? Cuaca buruk, Pak Kasi. Ikan sepi. Mereka sendiri tahu laut. Utang itu soal nasib.
+?db 2 [Utang dan nasib] Darsa menyalahkan cuaca. Dua benda mana yang kamu minta para nelayan letakkan di meja?
+# Utang itu tidak pernah lunas karena dibuat begitu, bukan karena ikannya sepi.
+= kuitansi | Kuitansi angsuran Mak Iyah | Pinjam tiga juta. Sudah dibayar tujuh juta. Sisanya tertulis empat juta. | ya | Cuaca tidak bisa membuat orang membayar dua kali lipat dan masih berutang lebih banyak daripada pinjamannya.
+= jeriken | Jeriken dengan harga di tutupnya | Solar bersubsidi, dijual dua kali harga resmi kepada yang berutang. | ya | Yang berutang wajib membeli di tempatnya, dengan harga itu. Setiap kali melaut, utangnya ikut bertambah.
+= jaring | Jaring yang sobek | Belum sempat ditambal sejak musim lalu. | tidak | Jaring sobek justru mendukung cerita tentang nasib buruk.
+= kotak-amal | Kotak amal Masjid Al-Darsa | Penuh setiap Jumat. | tidak | Itu menunjukkan ia disegani. Tidak ada yang membantahnya.
+= batu | Batu yang tadi mendarat di atap | Sebesar kepalan anak kecil. | tidak | Yang melemparnya orang yang berutang, bukan yang meminjamkan. Membawanya ke meja hanya mempermalukan mereka.
+~ Bukan berkas perkaramu. Cari benda milik mereka sendiri, yang angkanya bisa mereka baca.
+~ siasat: Menyalahkan sesuatu yang tidak bisa diperiksa | Laut tidak bisa dipanggil sebagai saksi. Angka di kertas milik mereka sendiri bisa.
+* [10 i+1] Kertas yang mereka simpan, dan jeriken yang mereka angkat sendiri.
+> Lelaki tua itu mengeluarkan kuitansinya sendiri dari lipatan peci, lalu orang di sebelahnya juga. Enam kertas berjajar di meja tamu. Hitungannya berbeda-beda, dan kelirunya selalu ke arah yang sama.
+! Dokumen milik korban bisa dibicarakan tanpa membuka materi penyidikan. Di situ juga letak pola pemerasannya: harga, bunga, dan kewajiban membeli di satu tempat.
+< iyah: Jadi bukan karena saya bodoh berhitung ya, Pak.
+* [5] Satu bisa dihitung, satu hanya bisa dikasihani.
+> Mereka mengerumuni kertas yang satu. Darsa mengangkat yang lain, menggeleng iba, dan berjanji menggantinya dengan yang baru. Dua orang berterima kasih.
+! Bukti yang melenceng memberi lawan kesempatan menjadi penolong sekali lagi.
+< darsa: Ini saya ganti besok. Catat saja dulu.
+* [2] Keduanya membuat ceritanya lebih kuat.
+> Darsa memegang kedua benda itu seperti piala. Para tamunya duduk lebih tegak di belakangnya.
+! Yang dicari adalah bukti tentang cara utangnya dibuat, bukan tentang kemiskinan atau kesalehan orangnya.
+< darsa: Nah. Bapak lihat sendiri, kan?
+darsa: (meluruskan peci) Saya bangun dua masjid, Pak Kasi. Anak-anak mereka mengaji di situ, gratis. Kalau uang saya kotor, apakah masjidnya juga kotor? Apakah mengajinya tidak sah? Silakan Bapak jawab di depan mereka.
+?d [Dua masjid] Darsa menaruh masjid di antara kamu dan dirinya. Apa jawabanmu?
+~ siasat: Berlindung di balik yang suci | Kalau kamu menyerangnya, kamu tampak menyerang masjid. Pisahkan rumah ibadahnya dari asal uangnya, dan hormati yang pertama.
+* [2 #rasa] Katakan bahwa Tuhan pun tidak akan menerima masjid yang dibangun dari keringat orang miskin.
+> Lelaki tua itu berdiri. Ia ikut mengangkat bata pertamanya, katanya pelan, dan cucunya belajar Alif di sana. Ruangan itu bukan lagi milikmu.
+! Jaksa tidak berwenang menilai ibadah orang. Kalimat seperti itu melukai orang yang justru ingin kamu lindungi.
+< darsa: Astagfirullah. Saya saja tidak berani bicara atas nama Tuhan.
+* [10 #akui i+2] Masjidnya tetap masjid. Urusan saya cuma satu: uang solar yang dipakai membangunnya.
+> Lelaki tua itu mengangguk, lega karena masjidnya boleh dibawa pulang. Lalu ia memandang Darsa dengan sebuah pertanyaan yang tadi belum ada.
+! Asal-usul uang dapat diperiksa tanpa menilai tujuannya. Memisahkan keduanya membuat orang tidak perlu memilih antara iman dan keadilan.
+< you: Saya ikut salat Jumat di sana, Pak Haji. Sejuk sekali. Saya hanya ingin tahu siapa yang sebenarnya membayar kipasnya.
+* [5 #hukum] Jelaskan bahwa menyamarkan hasil kejahatan lewat sumbangan bisa menjadi pencucian uang.
+> Dasarnya tepat. Keenam tamu itu mendengar "masjid" dan "kejahatan" dalam satu kalimat, dan tidak mendengar sisanya.
+! UU Pencucian Uang memang menjangkau penyamaran hasil kejahatan dalam bentuk apa pun, termasuk sumbangan. Di depan jemaahnya, penjelasannya perlu dipisahkan dengan hati-hati.
+< darsa: Mencuci. Di masjid memang tempatnya bersuci, Pak Kasi.
+darsa: (kepada para tamunya) Kalian semua kenal saya. Saya tidak pernah mengirim tukang pukul. Saya tidak pernah menagih siapa pun. Kalau ada yang terlambat, perahunya saya simpankan dulu di tempat saya, supaya aman. Dan siapa yang pernah saya usir dari pengajian?
+?dc [Temukan celahnya] Salah satu kalimat itu adalah penagihan yang paling keras. Yang mana?
+~ siasat: Kata yang dihaluskan | Darsa tidak berbohong. Ia hanya mengganti nama perbuatannya dengan kata yang lebih lembut. Cari kata yang kalau dibuka ternyata berarti kehilangan.
+* [5] Saya tidak pernah mengirim tukang pukul.
+> Benar, kata semua orang, memang tidak pernah. Darsa menunggu kelanjutan pertanyaanmu dengan wajah orang yang baru dibela.
+! Tidak adanya kekerasan memang tidak menghapus pemerasan. Tetapi kalimat ini benar, dan membantahnya menguntungkan dia.
+< darsa: Tidak perlu, Pak Kasi. Kami ini saudara.
+* [2] Siapa yang pernah saya usir dari pengajian?
+> Tidak ada yang menjawab, karena memang tidak ada. Pengajiannya terbuka, dan kuenya enak.
+! Pertanyaan yang sudah pasti jawabannya sengaja disediakan supaya kamu mengejarnya.
+< darsa: Kamis malam Bapak boleh datang juga.
+* [10 l+1] Kalau ada yang terlambat, perahunya saya simpankan dulu di tempat saya.
+> Kamu hanya bertanya: selama perahunya disimpan, mereka melaut pakai apa. Jawabannya datang dari bangku belakang, satu suara, nyaris tanpa marah: "Pakai perahu beliau, Pak. Sewa harian."
+! Menahan alat mata pencaharian orang yang berutang, lalu menyewakan gantinya, adalah tekanan yang membuat utangnya tidak mungkin lunas. Perbuatan dinilai dari akibatnya, bukan dari nama halusnya.
+< darsa: Supaya aman. (tidak ada yang mengangguk) Di luar itu banyak pencuri.
+iyah: (masih memegang kuitansinya) Saya mau tanya, Pak Jaksa. Kalau besok Pak Haji ditahan, hari ini perahu kami diisi solar oleh siapa?
+?d [Pertanyaan Mak Iyah] Ia tidak sedang membela Darsa. Besok suaminya harus melaut. Apa jawabanmu?
+~ ujian: Hidup sesudah penindakan | Kalau satu-satunya penjual solar hilang, yang pertama berhenti makan adalah korbannya. Mereka perlu tahu bahwa kamu sudah memikirkannya.
+* [5 #logika] Yakinkan bahwa penahanan satu orang tidak akan menghentikan penjualan solar di seluruh kota.
+> Mungkin benar. Mak Iyah menghitung dengan jarinya pom mana lagi yang bisa dicapai dengan berjalan kaki. Ia berhenti di angka satu.
+! Keyakinan umum belum menjawab kebutuhan besok pagi. Orang yang bergantung pada satu penjual memerlukan jalan yang jelas.
+< iyah: Pom yang lain jauhnya dua puluh kilo, Pak. Jeriken saya dua.
+* [1 #tunda] Katakan bahwa itu di luar wewenang kejaksaan, dan pertanyaannya sebaiknya disampaikan kepada Dinas Perikanan.
+> Mak Iyah melipat kuitansinya kembali. Darsa tidak berkata apa-apa. Ia hanya membukakan pintu untuk mereka.
+! Kewenangannya memang di instansi lain. Menutup pembicaraan di situ membuat korban kembali kepada orang yang memerasnya.
+< darsa: Nanti sore saya isi perahunya, Mak. Seperti biasa.
+* [10 #akui i+1 l+1] Solarnya tidak bisa saya janjikan. Yang bisa: siang ini saya minta pomnya tetap buka, dengan harga resmi.
+> Rusdi mengangkat telepon sebelum diminta, mungkin karena enam orang memandangnya. Sebelum zuhur, dinas dan penyalur resmi berjanji mengirim petugas ke pom itu besok pagi. Mak Iyah menulis nama petugasnya di balik kuitansi.
+! Penindakan sebaiknya disertai koordinasi supaya layanan untuk masyarakat tidak ikut berhenti. Menyebut batas kewenangan dengan jujur membuat janji yang tersisa bisa dipegang.
+< you: Kalau besok pagi pomnya tutup, Mak, telepon saya. Jangan telepon Pak Haji.
+narrator [?darsa_dipertanyakan]: Keenam tamu itu pulang berjalan kaki. Becaknya sudah dibayar sampai sore, tetapi tidak ada yang naik.
+narrator [!darsa_dipertanyakan]: Keenam tamu itu menyalami Darsa satu per satu sebelum pulang. Yang terakhir mencium tangannya, lalu memandangmu seperti memandang cuaca.
 darsa: Saya dengar musala kantor Kejari bocor. Biar saya yang perbaiki. Lillahi ta'ala. Tidak ada hubungannya dengan perkara.
 rusdi: Pak Kasi, massa makin banyak. Bupati sudah menelepon saya, tadi dan barusan. Mungkin penahanan Haji Darsa bisa kita tangguhkan dulu sampai suasana tenang?
 reza: Saya bisa bicara dengan tokoh-tokohnya, Pak. Saya kenal mereka semua. Serahkan ke saya.

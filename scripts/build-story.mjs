@@ -413,18 +413,30 @@ function parseFile(file) {
     // "??" adalah teka-teki: keputusan yang jawabannya dihitung dari lampiran.
     // "?b 3" meminta pemain memilih tiga kartu; opsinya adalah tingkat hasil menurut jumlah yang meleset.
     // Kartunya disebut "bukti", kecuali ditulis lain: "?b 3 surat: ...".
-    // "?d" adalah satu ronde debat; babnya butuh @debat.
-    if ((m = line.match(/^(\?\??|\?d|\?b\s+\d(?:\s+[a-z]+:)?)\s+(.+)$/))) {
+    // "?d" adalah satu ronde debat; babnya butuh @debat. "?dc" meminta pemain menunjuk kalimat lawan yang lemah,
+    // dan "?db 2" meminta bukti di tengah debat. Nama rondenya ditulis dalam kurung siku di depan pertanyaan.
+    if ((m = line.match(/^(\?\??|\?dc?|\?d?b\s+\d(?:\s+[a-z]+:)?)\s+(.+)$/))) {
       choice = stampAt({ prompt: m[2].trim(), options: [] }, takeSeq());
+      if (/^\?d/.test(m[1])) {
+        choice.debate = true;
+        const named = choice.prompt.match(/^\[([^\]]+)\]\s*(.+)$/);
+        if (named) { choice.round = named[1]; choice.prompt = named[2]; } else fail(where, 'ronde debat butuh nama: ?d [Nama ronde] pertanyaan');
+      }
+      if (m[1] === '?dc') choice.crack = true;
       if (m[1] === '??') choice.exhibit = { title: '', head: [], rows: [], note: '', hint: '', _where: where };
-      if (m[1] === '?d') choice.debate = true;
-      if (m[1].startsWith('?b')) {
-        const [, n, noun] = m[1].match(/^\?b\s+(\d)(?:\s+([a-z]+):)?$/);
+      if (/^\?d?b/.test(m[1])) {
+        const [, n, noun] = m[1].match(/^\?d?b\s+(\d)(?:\s+([a-z]+):)?$/);
         choice.pick = { n: parseInt(n, 10), noun: noun || 'bukti', title: '', items: [], hint: '', _where: where };
       }
       if (chapter.tail.length) { choice.lead = chapter.tail; chapter.tail = []; }
       chapter.choices.push(choice);
       option = null;
+      return;
+    }
+    // "~ siasat: nama | penjelasan" membuka siasat lawan sesudah ronde dijawab; "~ ujian:" untuk pertanyaan hakim.
+    if (choice && choice.debate && !option && (m = line.match(/^~\s*(siasat|ujian):\s*([^|]+)\|\s*(.+)$/))) {
+      choice.ploy = { name: m[2].trim(), text: m[3].trim() };
+      if (m[1] === 'ujian') choice.ploy.test = true;
       return;
     }
     if (choice && choice.pick && !option && (m = line.match(/^([#=~])\s*(.*)$/))) {
@@ -701,6 +713,8 @@ data.chapters.forEach((ch) => {
       choice.options.forEach((o, i) => { if (o.if || o.tactic || (i && o.points >= choice.options[i - 1].points)) fail(o._where, 'tingkat hasil harus tanpa syarat, dari nilai tertinggi ke terendah'); });
     }
     if (choice.debate && !ch.debate) fail(where, 'ronde debat (?d) butuh @debat');
+    if (choice.debate && !choice.ploy) fail(where, `ronde "${choice.round}" butuh "~ siasat: nama | penjelasan" atau "~ ujian: nama | penjelasan"`);
+    if (choice.crack && choice.options.some((o) => o.tactic)) fail(where, 'opsi "?dc" adalah kalimat lawan, jadi tanpa cara berargumen');
     if (!choice.debate && choice.options.some((o) => o.tactic)) fail(where, 'cara berargumen hanya untuk ronde debat (?d)');
     if (choice.options.some((o, i) => o._added && choice.options.slice(i + 1).some((x) => !x._added))) fail(where, `keputusan ${ci + 1}: opsi "baru" harus di akhir daftar`);
     if (!alwaysAnswerable(choice.options)) fail(where, `keputusan ${ci + 1} butuh satu opsi tanpa syarat, atau sepasang opsi "?tanda" dan "!tanda"`);
@@ -717,7 +731,7 @@ data.chapters.forEach((ch) => {
   });
   if (ch.debate) {
     const rounds = ch.choices.filter((c) => c.debate).length;
-    if (rounds < 3) fail(where, `debat punya ${rounds} ronde; butuh paling sedikit 3`);
+    if (rounds < 5) fail(where, `debat punya ${rounds} ronde; butuh paling sedikit 5`);
     if (!data.cast[ch.debate.foe]) fail(where, `lawan debat tidak dikenal "${ch.debate.foe}"`);
     flagsSet.add(ch.debate.flag);
   }

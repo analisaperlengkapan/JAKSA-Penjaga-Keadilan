@@ -7,6 +7,7 @@
 ratri | Ratri Handayani | RH | Menteri Keuangan | Menteri Keuangan | #c3b7a3 | hijab glasses | Tidak pernah meminta maaf atas sebuah angka.
 boni | Bonifasius Siregar | BS | Menteri Luar Negeri | Menteri Luar Negeri | #a9b9c6 | suit grey glasses | Diplomat karier. Berkata "menarik" ketika maksudnya "berbahaya".
 wexley | Adrian Wexley | AW | Guru besar hukum investasi · arbiter yang ditunjuk Halcyon | Arbiter | #d2c8bb | suit grey pale | Tiga puluh tahun ia duduk sebagai penilai. Malam ini ia memilih kursi yang lain.
+arbiter | Margit Halloran | MG | Ketua majelis arbitrase | Ketua Majelis | #b8c0c8 | grey glasses pale | Disepakati kedua pihak, karena kedua pihak sama-sama takut kepadanya.
 ashdown | Victoria Ashdown | VA | Kuasa hukum Halcyon Meridian Group | Kuasa Hukum Halcyon | #cdbfd6 | long pale suit | Tidak pernah meninggikan suara. Ia meninggikan angka.
 rendra | Rendra Wiguna | RW | Perwira Laut · Komandan Patroli Keamanan Laut | Komandan Patroli | #9fb3a6 | short police mustache | Dua puluh tahun di laut membuatnya curiga pada kapal yang terlalu bersih.
 @@END
@@ -221,12 +222,13 @@ ashdown: (tenang) Keberatan.
 narrator @-: Ketua majelis menunduk ke kertasnya sedikit lebih lama daripada yang ia perlukan.
 narrator: Kamu berdiri. Di belakangmu, dua puluh peti berkas. Dari Tanjung Sela: putusan perkara Bupati Hartawan dan suap izin Sela Nikel. Dari Gedung Bundar: putusan perkara Wiratama dan Meridian Trust. Dari Waringin: akta-akta Notaris Wibisono yang menjadi pintu jaringan Tunas.
 ashdown: Sebelum peti-peti itu dibuka, para arbiter, izinkan saya menghemat waktu. Orang asing datang, orang asing berhasil, orang asing dihukum. Saya sudah melihat cerita ini di banyak negara.
-?d Ashdown menuduh Indonesia hanya memburu investor asing. Apa tanggapanmu?
+?d [Pola] Ashdown menuduh Indonesia hanya memburu investor asing. Apa tanggapanmu?
+~ siasat: Membuat pola dari contoh pilihan | Ia hanya menyebut perkara yang cocok dengan ceritanya. Pola dibantah dengan daftar lengkapnya.
 * [5 #akui] Akui bahwa beberapa terpidana memang warga asing, lalu tegaskan bahwa kewarganegaraan tidak pernah menjadi pertimbangan hakim.
 > Majelis mengangguk sopan. Ashdown juga. Ia menulis kata "beberapa" dan melingkarinya.
 ! Mengakui fakta itu jujur, tetapi bantahan atas tuduhan diskriminasi perlu angka pembanding, bukan hanya penegasan.
 < ashdown: Beberapa. Terima kasih, Tuan Jaksa Agung. Boleh saya kutip?
-* [10 #bukti i+1] Serahkan daftarnya: dari enam puluh satu korporasi yang kami tuntut dalam sepuluh tahun, lima puluh tujuh milik orang Indonesia sendiri.
+* [10 #bukti i+1] Serahkan daftarnya: dari enam puluh satu korporasi yang kami tuntut, lima puluh tujuh milik orang Indonesia.
 > Daftar itu dua halaman. Ketua majelis menelusurinya dengan ujung pensil dan berhenti di nama seorang menteri, seorang gubernur, dan seorang bupati. Semuanya pemegang paspor yang sama dengan jaksanya.
 ! Tuduhan perlakuan diskriminatif dijawab dengan data pembanding. Penuntutan yang konsisten terhadap pelaku dalam negeri menunjukkan penegakan hukum yang tidak memilih kewarganegaraan.
 < you: Kalau ini perburuan orang asing, para arbiter, pemburunya sangat buruk. Ia terus-menerus mengenai saudaranya sendiri.
@@ -234,12 +236,35 @@ ashdown: Sebelum peti-peti itu dibuka, para arbiter, izinkan saya menghemat wakt
 > Para penerjemah mengecilkan suaranya. Majelis mendengarkan dengan hormat, lalu bertanya apakah peristiwa itu termasuk dalam pokok sengketa.
 ! Kisah korban penting, tetapi dalam arbitrase investasi ia harus dihubungkan dengan persoalan hukum yang sedang diputus.
 < ashdown: Tragedi yang menyedihkan. Dan di luar yurisdiksi majelis ini, saya khawatir.
+ashdown: Daftar yang rapi. Tetapi siapa yang membuatnya? Jaksa Tuan menuntut, lalu hakim Tuan mengabulkan. Di negara Tuan Jaksa Agung, apakah pengadilan pernah berkata tidak kepada kejaksaan?
+?db 2 [Hakim yang berkata tidak] Ashdown meragukan kemandirian pengadilan Indonesia. Dua mana yang kamu serahkan kepada majelis?
+# Pengadilan Indonesia memutus sendiri, termasuk ketika putusannya tidak disukai jaksa.
+= putusan-lama | Putusan yang membebaskan terdakwa kami | Korporasi nikel juga, dua tahun lalu. Kejaksaan kalah sampai kasasi. | ya | Pengadilan yang pernah mengalahkanmu dalam perkara sejenis adalah jawaban yang paling langsung.
+= palu | Putusan yang memotong tuntutan kami | Uang pengganti yang kami minta dikurangi sepertiganya. | ya | Hakim menghitung ulang angka jaksa dan menjelaskan alasannya. Itulah kemandirian yang bisa dibaca halaman demi halaman.
+= podium | Penghargaan untuk Kejaksaan | Diberikan lembaga antikorupsi dunia. | tidak | Penghargaan menunjukkan kamu disukai. Yang ditanyakan adalah apakah kamu pernah dikalahkan.
+= mikrofon | Pidato Presiden | "Pengadilan kita merdeka sepenuhnya." | tidak | Presiden yang berkata bahwa hakimnya merdeka adalah kalimat yang ada di setiap negara, termasuk yang hakimnya tidak merdeka.
+= grafik | Survei kepercayaan publik | Naik sebelas persen dalam tiga tahun. | tidak | Majelis tidak bertanya apakah rakyat percaya. Majelis bertanya apakah hakimnya berani.
+~ Kemandirian paling jelas terlihat dari kekalahan pihak yang kuat.
+~ siasat: Meragukan wasitnya | Kalau pengadilannya bisa dibuat tampak patuh, dua puluh peti putusan di belakangmu tidak lagi berharga.
+* [10 i+2] Dua kekalahan kejaksaan.
+> Seorang arbiter bertanya, dengan nada ingin tahu yang tulus, mengapa kejaksaan membawa kekalahannya sendiri ke Den Haag. Kamu menjawab bahwa itu dokumen terbaik yang kamu punya.
+! Kualitas proses peradilan dinilai dari kemandirian hakim dan hak para pihak. Putusan yang merugikan pemerintah atau kejaksaan menunjukkan pengadilan tidak bekerja atas perintah.
+< you: Yang paling sering berkata tidak kepada saya, para arbiter, memakai toga merah dan berkantor tiga kilometer dari ruangan saya.
+* [5] Satu kekalahan, satu tepukan di bahu sendiri.
+> Majelis membaca yang pertama dengan teliti. Yang kedua dikembalikan kepada panitera tanpa komentar.
+! Pujian kepada diri sendiri mengurangi bobot bukti yang jujur di sebelahnya.
+< ashdown: Yang satu saya hargai. Yang satu lagi bisa digantung di lobi Tuan.
+* [2 l-1] Dua pujian untuk diri sendiri.
+> Ashdown membacakan keduanya dengan suara yang sangat datar. Di ruangan itu, suara datar sudah cukup.
+! Yang diuji adalah perilaku pengadilan dalam perkara nyata, bukan kesan tentang pemerintah.
+< ashdown: Semua negara punya presiden yang memuji pengadilannya, Tuan Jaksa Agung.
 ashdown: Klien saya membangun pabrik. Membuka sembilan ribu lapangan kerja. Membayar pajak. Tuan Jaksa Agung ingin kita percaya semua itu lenyap karena satu tanda tangan di awal?
-?d Ashdown berkata pabrik dan pekerjaannya nyata, apa pun yang terjadi di awal. Apa tanggapanmu?
+?d [Cat di dinding] Ashdown berkata pabrik dan pekerjaannya nyata, apa pun yang terjadi di awal. Apa tanggapanmu?
+~ siasat: Hasil baik menghapus cara buruk | Semua yang disebutnya memang ada. Yang hilang dari kalimatnya adalah pertanyaan bagaimana pintunya dibuka.
 * [2 #gertak] Balas bahwa pencuri pun membayar parkir, dan pajak yang dibayar Halcyon tidak sampai seperseratus keuntungannya.
 > Penerjemah ragu sebentar di kata "pencuri". Ketua majelis memintamu menyebut pihak lawan dengan namanya.
 ! Forum internasional menilai sikap para pihak. Kata yang kasar menutupi argumen yang mungkin benar.
-< ashdown: Saya tidak tersinggung, Tuan Ketua. Klien saya mungkin.
+< ashdown: Saya tidak tersinggung, Nyonya Ketua. Klien saya mungkin.
 * [5 #hukum] Jelaskan bahwa perjanjian investasi hanya melindungi penanaman modal yang sesuai dengan hukum negara tuan rumah.
 > Rumusannya tepat dan dikenal majelis. Ashdown menjawab bahwa setiap pelanggaran kecil akan selalu bisa dipakai dengan cara itu, dan satu arbiter mengangkat alis.
 ! Banyak perjanjian memuat syarat kesesuaian dengan hukum tuan rumah. Majelis biasanya menuntut bukti bahwa pelanggarannya mendasar, bukan kecil.
@@ -249,11 +274,12 @@ ashdown: Klien saya membangun pabrik. Membuka sembilan ribu lapangan kerja. Memb
 ! Investasi yang izinnya diperoleh melalui suap cacat sejak awal. Kegiatan usaha sesudahnya tidak dapat menyembuhkan cara memperolehnya.
 < you: Kami berterima kasih atas catnya, Nyonya Ashdown. Tetapi rumah itu tetap bukan miliknya.
 ashdown: (membuka catatannya untuk pertama kali) Kalaupun pernah ada pembayaran yang tidak pantas, itu ulah perantara setempat. Klien saya korban di sini, sama seperti negara Anda.
-?d Ashdown menyalahkan perantara lokal dan menyebut kliennya korban. Apa tanggapanmu?
-* [10 #bukti i+1] Buka putusannya di halaman 214. Perantara itu dibayar dari rekening anak usaha Halcyon, tiga hari sebelum izinnya terbit, dengan keterangan "ongkos sukses".
+?d [Siapa korbannya] Ashdown menyalahkan perantara lokal dan menyebut kliennya korban. Apa tanggapanmu?
+~ siasat: Menyalahkan orang yang tidak hadir | Perantara itu tidak duduk di ruangan ini, jadi ia bisa dibebani apa saja. Yang hadir adalah rekening yang membayarnya.
+* [10 #bukti i+1] Buka putusannya di halaman 214. Perantara itu dibayar dari rekening anak usaha Halcyon, sebelum izinnya terbit.
 > Tiga arbiter membuka halaman yang sama pada saat yang sama. Di ruangan sesunyi itu, tiga halaman yang dibalik terdengar seperti satu pintu yang ditutup.
 ! Pembayaran kepada perantara yang dananya berasal dari perusahaan, berdekatan waktunya dengan terbitnya izin, menunjukkan perusahaan mengetahui suapnya.
-< you: Korban, Nyonya Ashdown, biasanya tidak menulis keterangan di bukti transfernya.
+< you: Korban, Nyonya Ashdown, biasanya tidak menulis "ongkos sukses" di bukti transfernya.
 * [5 #tanya] Tanyakan berapa banyak perantara yang masih dipakai kliennya sekarang, dan apakah mereka semua juga menipu perusahaannya.
 > Ashdown menjawab bahwa ia akan memeriksanya dan menyampaikannya secara tertulis. Jawaban itu tidak pernah datang, tetapi sidang keburu selesai.
 ! Pertanyaan yang tajam bisa membuka keraguan. Bila buktinya sudah ada di tangan, lebih baik langsung ditunjukkan.
@@ -262,6 +288,36 @@ ashdown: (membuka catatannya untuk pertama kali) Kalaupun pernah ada pembayaran 
 > Maya sudah memegang halamannya ketika kamu mengucapkan kata "tunda". Ia memandang halaman itu, lalu memandangmu, lalu menurunkannya kembali.
 ! Meminta waktu untuk mencari bukti yang sudah kamu miliki menunjukkan persiapan yang lemah di depan majelis.
 < maya: (berbisik) Ada di tangan saya, Pak. Dari tadi.
+ashdown: (membaca, kata demi kata) Posisi klien saya jelas, para arbiter. Halcyon tidak pernah mempekerjakan orang itu. Halcyon baru mendengar namanya dari persidangan di Indonesia. Kontraknya pun sudah kami akhiri pada tahun keempat. Dan Halcyon selalu bekerja sama dengan auditor.
+?dc [Temukan celahnya] Satu kalimat Ashdown meruntuhkan dua kalimat sebelumnya. Yang mana?
+~ siasat: Satu penjelasan terlalu banyak | Setiap tambahan dimaksudkan untuk menguatkan. Kalimat ketiga rupanya disusun orang lain, pada hari lain, dan tidak dicocokkan dengan kalimat pertama.
+* [2] Halcyon selalu bekerja sama dengan auditor.
+> Ashdown menyebut nama kantor auditornya, tahunnya, dan jumlah halamannya. Semuanya benar, dan semuanya menghabiskan waktumu.
+! Membantah pernyataan umum tanpa bukti di tangan memberi lawan kesempatan menampilkan hal-hal baik.
+< ashdown: Sebelas laporan, Tuan Jaksa Agung. Dengan senang hati saya bacakan ringkasannya.
+* [5] Halcyon baru mendengar namanya dari persidangan di Indonesia.
+> Kamu menunjukkan surel yang memuat nama perantara itu. Ashdown berkata surel itu dikirim anak usaha, bukan Halcyon. Perdebatan pindah ke bagan perusahaan, dan di sana ia nyaman.
+! Bantahannya benar, tetapi lawan punya jalan keluar melalui struktur perusahaan. Ada kalimat yang menutup jalan itu sendiri.
+< ashdown: Anak usaha, Nyonya Ketua. Kami punya empat puluh satu.
+* [10 l+2] Kontraknya pun sudah kami akhiri pada tahun keempat.
+> Kamu hanya mengulang kata "kontraknya". Ketua majelis menatap catatannya, lalu bertanya kepada Ashdown bagaimana caranya mengakhiri kontrak dengan orang yang tidak pernah dipekerjakan. Ashdown meminta waktu untuk berbicara dengan kliennya.
+! Pengakuan yang keluar dari pernyataan lawan sendiri termasuk bukti yang paling sulit ditarik kembali. Dalil yang saling bertentangan melemahkan seluruh pembelaannya.
+< you: Saya tidak pernah bisa berhenti dari pekerjaan yang tidak saya punya, Nyonya Ashdown.
+arbiter: Satu pertanyaan dari saya, Tuan Jaksa Agung. Kalau klaim ini kami tolak, apa yang terjadi dengan sembilan ribu pekerja itu?
+?d [Pertanyaan Ketua Majelis] Ketua majelis bertanya tentang nasib sembilan ribu pekerja. Apa jawabanmu?
+~ ujian: Tanggung jawab sesudah menang | Ketua majelis ingin tahu apakah ini perkara hukum bagi negaramu, atau sekadar perebutan pabrik.
+* [10 #akui i+2] Akui itu kekhawatiran yang benar, lalu serahkan rencananya: pabrik tetap jalan, dan upah dibayar paling dulu.
+> Ketua majelis membaca rencana itu sampai lampirannya, tempat sembilan ribu nama berderet dengan tanggal gajian masing-masing. Ia melipat sudut halaman terakhir.
+! Aset yang disita dapat tetap dikelola supaya nilainya terjaga dan pekerjanya terlindungi. Badan Pemulihan Aset mengurus pengelolaan itu sambil menunggu putusan.
+< you: Mereka tidak menyuap siapa pun, Nyonya Ketua. Mereka hanya masuk kerja jam tujuh.
+* [5 #hukum] Jelaskan bahwa nasib pekerja diatur hukum ketenagakerjaan Indonesia dan berada di luar kewenangan majelis arbiter ini.
+> Ketua majelis menerima penjelasan itu dengan sopan dan menulis satu baris pendek. Ia bertanya sebagai manusia, dan dijawab sebagai panitera.
+! Secara hukum tepat. Pertanyaan tentang akibat putusan adalah kesempatan menunjukkan iktikad baik negara, bukan hanya batas kewenangan.
+< ashdown: Di luar kewenangan. Akan saya sampaikan kepada mereka.
+* [1 #gertak] Katakan bahwa pertanyaan itu sebaiknya diajukan kepada Halcyon, karena merekalah yang membuat kekacauan ini.
+> Ketua majelis meletakkan pulpennya. "Saya bertanya kepada Tuan," katanya, dan tidak ada nada marah di dalamnya. Itu yang membuatnya lebih buruk.
+! Melempar pertanyaan majelis kepada lawan menunjukkan bahwa negara belum memikirkan akibat tindakannya.
+< boni: (berbisik) Kita punya rencananya, Pak. Empat puluh halaman. Di tas saya.
 narrator @ashdown [?ashdown_terdesak]: Ashdown menutup catatannya, membukanya lagi, dan minum. Klien di barisan belakangnya mengirim secarik kertas. Ia membacanya dan melipatnya tanpa menjawab.
 narrator @ashdown [!ashdown_terdesak]: Ashdown mengucapkan terima kasih kepada majelis dengan senyum orang yang masih punya banyak hari sidang.
 ? Bagaimana kamu menyajikan pembelaan negara?
@@ -524,6 +580,7 @@ wulan @pesan [?kael_diadili]: Tahun ini saya tidak kirim foto ya, Pak. Saya mau 
 @bg crisis
 @focus Tekanan negara asing, hubungan diplomatik, dan kemandirian penuntutan.
 @note Arvena mengirim nota diplomatik keras, mengancam sanksi dagang. Pada hari yang sama, Sorin menawarkan "kemitraan keamanan" untuk melawan Arvena.
+@debat marsh | Menteri Luar Negeri | marsh_terdesak
 narrator: Di layar ruang krisis, dua dokumen berdampingan. Kiri: nota diplomatik Arvena, menuntut pembebasan "warga negara kami yang ditahan secara sewenang-wenang". Kanan: proposal kemitraan keamanan Sorin, tiga puluh halaman, dengan foto-foto kapal patroli baru.
 boni: Arvena mengancam membekukan impor minyak sawit kita. Sorin menawarkan kapal patroli gratis dan pertukaran intelijen untuk "melindungi kedaulatan Indonesia dari Arvena". Keduanya sangat menarik.
 narrator: Kapal patroli gratis dari Sorin, negara yang membeli bijih nikel selundupan dengan manifes palsu. Kamu teringat MV Lintang Timur dan "tanah urug" dua koma empat juta ton.
@@ -531,22 +588,119 @@ you: Kapal patroli gratis. Siapa yang merawat radarnya?
 boni: Teknisi mereka. Selama dua puluh lima tahun.
 you: Menarik.
 boni: Itu kata saya, Pak.
+@place Kementerian Luar Negeri · Ruang Tamu Menteri
+@time Sore itu · 16.00
+narrator @marsh: Duta Besar Arvena tidak mengirim notanya lewat kurir. Ia mengantarkannya sendiri, memakai mantel berwarna gading, dan menolak teh tiga kali dengan tiga kalimat yang berbeda. Boni duduk di antara kalian, seperti wasit yang belum diberi tahu olahraganya.
+marsh: Pemerintah saya sangat prihatin, Tuan Jaksa Agung. Warga kami diambil dari kapalnya sebelum fajar, oleh orang-orang bersenjata, tanpa penjelasan. Di negara saya, kata untuk itu adalah "sewenang-wenang". Saya harap bahasa Anda punya kata yang lebih baik.
+?d [Sebelum fajar] Marsh menyebut penangkapan itu sewenang-wenang. Apa jawabanmu?
+~ siasat: Kata yang dipilih untuk surat kabar | "Sewenang-wenang" tidak ditujukan kepadamu. Kata itu ditujukan kepada pembaca di negaranya. Jawab dengan sesuatu yang bisa dikutip juga: dokumen.
+* [10 #bukti i+1] Serahkan tanda terimanya: konsulat diberi tahu pada hari pertama, pukul 10.15. Capnya cap kedutaan Nyonya sendiri.
+> Marsh membaca cap itu, tanggalnya, lalu paraf di bawahnya. Ia mengenali paraf itu, karena itu paraf orang yang membuatkan kopinya setiap pagi.
+! Negara yang menahan warga asing wajib memberitahukan haknya atas bantuan konsuler (Konvensi Wina 1963 tentang Hubungan Konsuler, Pasal 36). Tanda terimanya menjawab tuduhan lebih cepat daripada penjelasan.
+< boni: (kepada tehnya) Menarik. Jadi yang terlambat bukan kita.
+* [5 #hukum] Jelaskan bahwa penangkapan itu sah menurut hukum acara Indonesia, dari surat perintah sampai berita acaranya.
+> Marsh mendengarkan sampai selesai. "Saya yakin semuanya sah menurut hukum Anda," katanya, dan menekankan kata terakhir dengan sangat lembut.
+! Dasar hukum nasional memang penting. Dalam hubungan antarnegara, jawablah juga dengan ukuran yang diterima kedua pihak, yaitu hukum internasional.
+< marsh: Hukum Anda. Tentu.
+* [1 #gertak l-1] Ingatkan bahwa kapal mereka yang masuk sebelum fajar, tanpa izin, dan kata untuk itu adalah "maling".
+> Boni menutup mata. Marsh membuka buku catatannya, menulis kata itu, dan bertanya dengan sopan bagaimana mengejanya.
+! Penghinaan dalam pertemuan resmi menjadi bahan nota berikutnya. Jaksa Agung berbicara atas nama negara, bukan atas nama kekesalannya.
+< boni: Kata itu tidak ada di notulen, Nyonya Duta Besar. Mesinnya kebetulan mati.
+marsh: (meletakkan map tipis di meja) Parlemen kami akan bersidang minggu depan. Ada usul pembekuan impor minyak sawit. Dua juta petani Anda, kalau angka saya benar. Saya tidak mengancam, tentu saja. Ini hanya kekhawatiran yang bersahabat.
+?d [Kekhawatiran yang bersahabat] Marsh menaruh dua juta petani di atas meja. Apa jawabanmu?
+~ siasat: Ancaman yang tersenyum | Ia menyangkalnya sebelum kamu menyebutnya. Jangan berdebat soal kata "ancaman". Tunjukkan apa akibatnya kalau tawar-menawar itu berhasil.
+* [5 #hukum] Sampaikan bahwa pembekuan sepihak seperti itu melanggar aturan perdagangan dunia, dan bisa digugat.
+> "Bisa," Marsh setuju. "Gugatan seperti itu biasanya selesai dalam empat tahun." Ia membiarkan angka itu duduk di samping dua juta petani.
+! Sanksi dagang memang dapat dipersoalkan di forum perdagangan. Tetapi itu wilayah kementerian lain, dan tidak menjawab mengapa perkara pidana tidak bisa ditukar.
+< marsh: Empat tahun. Sawitnya dipanen dua minggu sekali, bukan?
+* [2 #rasa] Minta Nyonya Duta Besar memikirkan nasib dua juta keluarga yang tidak tahu apa-apa soal kapal itu.
+> "Saya memikirkannya setiap hari," jawab Marsh. "Karena itulah saya datang." Mapnya bergeser dua sentimeter ke arahmu.
+! Memperlihatkan bahwa ancamannya melukai akan membuat harganya naik.
+< marsh: Semuanya bisa selesai besok pagi, Tuan Jaksa Agung.
+* [10 #logika i+2] Kalau satu perkara bisa ditebus sawit, minggu depan negara lain datang membawa daftar harga.
+> Marsh diam sebentar. Dari caranya menarik kembali map itu, kamu tahu ia akan menulis kalimatmu dalam laporannya, dan menggarisbawahinya.
+! Kemandirian penuntutan melindungi negara dalam jangka panjang. Sekali perkara pidana menjadi alat tukar, setiap perkara berikutnya punya harga.
+< you: Saya percaya Nyonya tidak mengancam. Saya juga percaya Nyonya akan menyampaikan jawaban saya dengan sama bersahabatnya.
+marsh: Mari kita kembali ke kemanusiaan. Mereka peneliti kelautan. Terumbu karang! Lembaga Riset Kelautan kami didirikan sebelum Anda dan saya lahir.
+?db 2 [Terumbu karang] Marsh berkata kapal itu hanya meneliti karang. Dua bukti mana yang kamu letakkan di meja?
+# Kapal itu bekerja di atas kabel, dan memang disewa untuk itu.
+= log-layar | Rekaman layar kemudi | Tiga jam diam, tepat di atas kabel Arus Selatan. | ya | Di kedalaman itu tidak ada karang yang hidup. Yang ada hanya kabel.
+= kontrak | Kontrak sewa kapal | Kolom muatan: "perangkat jaringan". Kolom contoh karang: kosong. | ya | Kontraknya sendiri menyebut apa yang dibawa. Peneliti karang yang tidak membawa pulang karang perlu penjelasan.
+= foto-lapangan | Foto lambung Aster Grey | Putih bersih, tanpa satu goresan pun. | tidak | Kapal yang bersih mencurigakan, tetapi lambung bersih bukan pelanggaran.
+= jam-tangan | Jam dengan dua zona waktu | Yang kedua waktu Saint Corvin. | tidak | Menarik untuk penyidikan. Di meja ini, jam tangan hanya jam tangan.
+= grafik | Kerugian ekonomi sejak kabel disadap | Ditaksir oleh empat kementerian. | tidak | Itu akibatnya, dan masih taksiran. Marsh sedang membantah perbuatannya.
+~ Jawab dua hal: di mana kapal itu diam, dan apa yang dibawanya.
+~ siasat: Nama yang terhormat | Lembaganya mungkin memang tua dan terhormat. Yang sedang dibicarakan adalah satu kapal, pada satu pagi.
+* [10 i+1 l+1] Tempatnya, dan muatannya.
+> Boni memakai kacamata bacanya, sesuatu yang jarang ia lakukan di depan tamu. Ia membaca kolom contoh karang itu, memiringkan kertasnya, lalu memiringkannya ke arah lain, seolah karangnya mungkin jatuh keluar.
+! Riset ilmiah kelautan di laut teritorial hanya boleh dilakukan dengan persetujuan tegas negara pantai (UNCLOS Pasal 245). Posisi dan muatan kapal menunjukkan kegiatan yang sebenarnya.
+< boni: Kosong, Nyonya Duta Besar. Karangnya pemalu sekali.
+* [5] Satu menjawab, satu membuat penasaran saja.
+> Marsh menjawab yang kedua dengan senang hati, panjang, dan dengan istilah Latin.
+! Dalam perundingan, lawan bebas memilih mana yang dijawab. Jangan sediakan pilihan yang mudah.
+< marsh: Yang satu akan saya teruskan. Yang satu ini, izinkan saya bercerita sebentar.
+* [2] Keduanya hanya kesan.
+> "Jadi kapal kami terlalu bersih," simpul Marsh. Ia menuliskannya sebagai pujian.
+! Kecurigaan belum menjadi bukti. Di meja diplomatik, kecurigaan malah bisa menjadi bahan tertawaan.
+< marsh: Akan saya sampaikan kepada nakhodanya. Ia akan senang.
+marsh: (berdiri, merapikan sarung tangannya) Saya kira posisi kami sudah jelas. Mereka warga biasa. Pemerintah saya tidak mengetahui pekerjaan mereka di kapal itu. Kami hanya meminta mereka dipulangkan, bersama perangkat yang disita. Perangkat itu milik negara dan bersifat rahasia. Selebihnya kami serahkan kepada iktikad baik Anda.
+?dc [Temukan celahnya] Nyonya Duta Besar baru saja mengatakan lebih banyak daripada yang diperintahkan kepadanya. Kalimat mana?
+~ siasat: Permintaan kecil di ekor kalimat | Yang paling penting ditaruh paling akhir, dengan nada paling ringan, sesudah ia berdiri. Dengarkan yang itu.
+* [2] Selebihnya kami serahkan kepada iktikad baik Anda.
+> Kamu berkata iktikad baikmu selalu tersedia. Marsh berterima kasih, dan hampir sampai ke pintu.
+! Itu kalimat penutup yang sopan. Membahasnya memberi lawan jalan keluar yang rapi.
+< marsh: Saya tidak pernah meragukannya.
+* [5] Mereka warga biasa.
+> Kamu meragukannya. Marsh mengangkat bahu: semua orang warga biasa, katanya, sampai ada yang menulis berita acara tentang mereka.
+! Keraguan itu beralasan, tetapi ia bisa menyangkalnya tanpa batas. Yang tidak bisa disangkal adalah permintaannya sendiri.
+< marsh: Anda dan saya juga, Tuan Jaksa Agung.
+* [10 l+2] Perangkat itu milik negara dan bersifat rahasia.
+> Kamu bertanya milik negara yang mana. Marsh berhenti dengan satu sarung tangan terpasang. Boni, yang sudah ikut berdiri, duduk lagi. "Nyonya baru saja bilang pemerintah Nyonya tidak tahu apa-apa," katanya, hampir menyesal.
+! Mengaku memiliki perangkat berarti mengaku mengetahui kegiatannya. Pernyataan resmi seorang duta besar mengikat negaranya lebih erat daripada keterangan awak kapal.
+< marsh: (melepas lagi sarung tangannya) Mungkin saya akan minum teh itu sekarang.
+@place -
+@time Malam itu
+narrator @-: Mobil kedutaan sudah pergi. Proposal Sorin masih terbuka di layar sebelah kanan, dengan foto-foto kapal patrolinya yang mengilap.
+boni: Saya puas, Pak. Sebagai penonton. Tetapi besok pagi saya harus menelepon ibu kotanya, dan saya tidak bisa membawa kepuasan. Apa yang boleh saya tawarkan, kalau bukan tahanan Bapak?
+?d [Pertanyaan Boni] Menteri Luar Negeri perlu membawa sesuatu ke meja perundingan. Apa jawabanmu?
+~ ujian: Membantu tanpa menjual | Kalau kamu hanya berkata "tidak", diplomasi pulang dengan tangan kosong, dan yang membayar adalah petani. Carikan sesuatu yang memang boleh diberikan.
+* [5 #hukum] Tidak ada, Pak. Undang-undang tidak memberi ruang untuk menawarkan apa pun dalam perkara pidana.
+> Boni mengangguk. Ia menulis "tidak ada", lalu memandangi tulisan itu seperti orang memandangi lemari es yang kosong pada pukul dua pagi.
+! Perkaranya memang tidak bisa ditawar. Tetapi hukum menyediakan beberapa hal yang sah untuk diberikan, dan diplomat perlu mengetahuinya.
+< boni: Baik. Saya akan membawakan mereka "tidak ada", dengan bungkus yang bagus.
+* [10 #akui i+1 l+2] Sidang terbuka, pengacara pilihan mereka, dan perjanjian pemindahan narapidana sesudah putusan.
+> Boni menulis tiga baris, lalu membacanya ulang dengan bibir bergerak. "Ini bukan tawaran," katanya. "Ini undangan. Mereka paling sulit menolak undangan."
+! Hak atas peradilan yang adil dan bantuan konsuler memang wajib diberikan, jadi aman ditawarkan. Pemindahan narapidana sesudah putusan berkekuatan hukum tetap bisa dirundingkan antarnegara tanpa mengganggu penuntutan.
+< you: Semuanya boleh mereka lihat, Pak Menteri. Yang tidak boleh cuma membawanya pulang sebelum hakim selesai bicara.
+* [2 #tunda] Ulur saja waktunya, Pak. Parlemen mereka punya banyak urusan, dan sebulan lagi mereka akan lupa.
+> Boni tersenyum sedih. "Saya tiga puluh tahun mengulur waktu, Pak. Yang lupa biasanya kita."
+! Mengulur waktu tanpa isi membuat pihak lain mengisi kekosongannya dengan keputusan mereka sendiri.
+< boni: Parlemen mereka bersidang Selasa.
 ? Apa sikapmu sebagai Jaksa Agung?
-* [10 i+2 l+3 +diplomasi_tegas] Perkara Kael tidak dapat dipertukarkan. Dukung jalur diplomatik, dan ingatkan bahwa Sorin juga menerima data itu.
+* [10 i+2 l+3 !kael_dilepas +diplomasi_tegas] Perkara Kael tidak dapat dipertukarkan. Dukung jalur diplomatik, dan ingatkan bahwa Sorin juga menerima data itu.
 > Menteri Luar Negeri mengangkat alis. "Sorin juga?" Kamu menunjukkan analisis Badan Siber: salinan lalu lintas data mengalir ke dua tujuan. Ruang krisis hening. Dua negara yang saling bermusuhan menyadap kabel yang sama.
 ! Penuntutan tidak boleh diperdagangkan dalam hubungan diplomatik. Kemandirian Kejaksaan tetap dijaga, sementara diplomasi dijalankan lembaga yang berwenang.
 < you: Tahanan saya tidak ada di daftar ekspor-impor. Selebihnya medan Bapak, dan saya dukung sepenuhnya. Hanya, sebelum Bapak menerima tamu yang membawa hadiah, tolong lihat satu peta ini dulu. Garis yang sebelah kanan.
+* [10 i+2 l+3 ?kael_dilepas +diplomasi_tegas] Cukup satu orang yang pulang lewat pintu belakang. Perkara awak dan kapalnya tidak ditukar lagi, dan Sorin perlu dicek juga.
+> Boni tidak menanyakan siapa yang membuka pintu belakang itu dulu. Ia melihat analisis Badan Siber yang kamu tunjukkan: salinan lalu lintas data mengalir ke dua tujuan. "Sorin juga?" Dua negara yang saling bermusuhan menyadap kabel yang sama.
+! Kekeliruan yang lalu tidak menjadi alasan untuk mengulanginya. Penuntutan tetap tidak boleh diperdagangkan, dan informasi hukum yang penting disampaikan kepada lembaga yang berwenang.
+< you: Yang satu itu kesalahan saya, Pak Menteri, dan saya tidak mau ia menjadi kebiasaan. Sebelum Bapak menerima tamu yang membawa hadiah, tolong lihat garis yang sebelah kanan.
 * [5] Serahkan seluruh urusan diplomatik kepada Kementerian Luar Negeri tanpa pendapat, dan fokus pada perkaranya.
 > Kementerian Luar Negeri menangani nota Arvena dengan baik. Tetapi proposal Sorin hampir ditandatangani sebelum ada yang menyadari isi analisis Badan Siber.
 ! Fokus pada perkara itu tepat, tetapi informasi hukum yang relevan bagi keputusan negara perlu disampaikan kepada lembaga terkait.
 < you: Ini wilayah Bapak Menteri. Saya kembali ke perkara saya.
 < boni: Baik. (ragu) Kalau ada sesuatu yang perlu saya tahu, Bapak akan memberi tahu saya, bukan?
 < narrator: Kamu berjanji akan mengirimkan laporannya minggu depan.
-* [0 i-12 END:tawanan_ditukar] Usulkan pertukaran: Kael dipulangkan, dan sebagai gantinya Arvena mencabut sanksi serta menyerahkan seluruh data sadapan.
+* [0 i-12 !kael_dilepas END:tawanan_ditukar] Usulkan pertukaran: Kael dipulangkan, dan sebagai gantinya Arvena mencabut sanksi serta menyerahkan seluruh data sadapan.
 > Kael pulang. Arvena menyerahkan "data penyadapan" yang ternyata sudah disunting. Dunia belajar satu hal tentang Indonesia: tahanannya bisa ditawar.
 ! Tersangka bukan alat tukar diplomatik. Pemulangan di luar mekanisme hukum seperti ekstradisi atau pemindahan narapidana merusak kedaulatan hukum.
 < you: Kita punya satu orang yang mereka inginkan. Mereka punya data yang kita inginkan.
 < boni: Di kementerian saya itu ada namanya, Pak. Kami tidak menyebutnya keadilan.
+* [1 i-5 l-3 ?kael_dilepas] Pulangkan awaknya juga. Kael sudah pergi, dan menahan teknisinya saja hanya akan membuat kita terlihat kecil.
+> Sebelas orang naik pesawat yang sama. Arvena mengucapkan terima kasih, lalu tetap membekukan impor sawit selama tiga bulan, karena parlemennya sudah telanjur bersidang.
+! Membebaskan pelaku bawahan karena pelaku utamanya lolos menggandakan kekeliruan. Setiap orang dinilai menurut perbuatannya sendiri, melalui proses hukum.
+< boni: Sebelas orang, Pak. Dan saya tetap harus menelepon para petani itu.
+
 
 === 6205 | Dua Tujuan
 @place Badan Siber · Laboratorium Analisis

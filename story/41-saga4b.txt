@@ -253,7 +253,8 @@ johan: (keras, ke mikrofon) Kejaksaan tentu menghormati setiap masukan anggota d
 narrator: "Termasuk soal fokus penyidikan." Kalimat yang terdengar netral. Kalimat yang, di telinga wartawan, berarti Kejaksaan mungkin mengubah arah.
 narrator @rizal: Rizal Fahmi membetulkan letak papan namanya supaya terbaca kamera. Di depannya ada tiga lembar kertas dengan huruf besar-besar, seperti naskah untuk orang yang lupa membawa kacamata.
 rizal: Saya bacakan, ya. Yang diekspor Wiratama itu tanah urug! Tanah, Saudara Plt.! Sejak kapan di republik ini orang dipenjara karena menjual tanah?
-?d Rizal berkata Wiratama hanya menjual tanah. Apa jawabanmu?
+?d [Tanah urug] Rizal berkata Wiratama hanya menjual tanah. Apa jawabanmu?
+~ siasat: Menertawakan istilah | Perkara yang rumit dibuat terdengar konyol dengan satu kata sederhana. Kata sederhana dijawab dengan angka sederhana.
 * [10 #logika l+1] Tanyakan mengapa pembelinya membayar empat puluh kali harga tanah, dan mengapa tidak ada sebutir pun yang dipakai menimbun.
 > Beberapa anggota dewan menunduk ke kalkulator ponselnya. Seorang anggota dari daerah pesisir berkata pelan, tetapi mikrofonnya menyala: "Di kampung saya tanah urug diantar gratis."
 ! Selisih antara harga dan nama barang adalah petunjuk pengelabuan jenis ekspor. Membiarkan angka bicara lebih meyakinkan daripada istilah pertambangan.
@@ -266,9 +267,32 @@ rizal: Saya bacakan, ya. Yang diekspor Wiratama itu tanah urug! Tanah, Saudara P
 > Ruangan meledak. Pimpinan komisi memintamu menarik kata-katamu. Kamu belum punya buktinya, dan Rizal tahu kamu belum punya.
 ! Menuduh anggota dewan tanpa bukti di forum resmi merusak kedudukanmu sendiri dan dapat berujung pada pengaduan etik.
 < rizal: Cabut! Cabut, Saudara Plt.! (belum pernah kelihatan sesenang itu)
+rizal: Termahal di dunia, katanya! Dari mana angkanya? Dari berkas rahasia Saudara? Kalau rahasia, jangan dipamerkan. Kalau tidak rahasia, buka semuanya di sini, sekarang!
+?db 2 [Yang boleh dibuka] Ada lima dokumen di mapmu. Dua mana yang boleh kamu buka di rapat terbuka?
+# Harga "tanah" itu tidak masuk akal, dan siapa pun bisa memeriksanya tanpa membuka materi penyidikan.
+= peta-dunia | Statistik impor negara pembeli | Terbit setiap tahun. Barangnya tercatat sebagai bijih nikel. | ya | Dokumen terbuka milik negara lain. Di pelabuhan yang satu namanya tanah, di pelabuhan seberang namanya nikel.
+= buku-besar | Laporan tahunan Wiratama | Diumumkan di bursa. Ada satu baris "penjualan material urukan". | ya | Perusahaan itu sendiri yang mengumumkan jumlah dan harganya kepada para pemegang saham.
+= tes-lab | Hasil laboratorium muatan kapal | Kadar nikelnya satu koma delapan persen. | tidak | Ini bukti paling kuat yang kamu punya, dan justru karena itu tempatnya di persidangan.
+= buku-tulis | Buku catatan Teddy | Nama, tanggal, dan jumlah. | tidak | Isinya belum diuji. Membukanya di sini sama dengan menghukum orang lewat televisi.
+= kesaksian | Keterangan awak kapal | Ditandatangani, lengkap dengan alamat rumahnya. | tidak | Alamat itu akan dibaca juga oleh orang yang tidak ingin ia bicara.
+~ Pilih yang sudah terbuka sebelum kamu masuk ke ruangan ini.
+~ siasat: Jebakan dua arah | Kalau kamu diam, kamu menyembunyikan sesuatu. Kalau kamu membuka berkasnya, kamu membocorkan rahasia. Jalan keluarnya adalah dokumen yang memang sudah terbuka.
+* [10 i+1 l+1] Dua dokumen yang sudah terbuka untuk siapa saja.
+> Staf membagikan fotokopinya. Seorang anggota dewan mencocokkan dua angka itu dengan telunjuk: berangkat sebagai tanah, tiba sebagai nikel. Ia meminta Rizal menjelaskan keajaiban di tengah laut itu.
+! Materi penyidikan wajib dirahasiakan, tetapi data yang sudah diumumkan boleh dipakai siapa saja. Membedakan keduanya adalah cara menjawab DPR tanpa merusak perkara.
+< you: Tidak ada yang rahasia di kertas ini, Pimpinan. Saya cuma menaruhnya bersebelahan.
+* [5 l-1] Satu sudah terbuka, satu seharusnya tetap di brankas.
+> Ketua komisi membaca lembar kedua, lalu membalikkannya dengan cepat. Terlambat. Kamera di sudut kiri sudah mengambil gambarnya, dan pengacara Wiratama sudah menelepon.
+! Membuka materi penyidikan di forum terbuka dapat dipakai pembela untuk mempersoalkan perkara dan membahayakan saksi.
+< rizal: Nah, begitu. Terbuka! (sudah memotret lembarnya dengan ponsel)
+* [1 i-2 t+3] Kedua dokumen itu materi penyidikan.
+> Ruangan bersorak. Andi, yang menonton dari Gedung Bundar, mematikan televisinya dan mulai menelepon para saksi satu per satu, meminta mereka tidak pulang malam ini.
+! Kerahasiaan penyidikan melindungi saksi, tersangka, dan perkaranya sendiri. Desakan anggota dewan tidak menghapus kewajiban itu.
+< rizal: Ini baru transparan! Rakyat bertepuk tangan, Saudara Plt.!
 rizal: Nah, ini. (mengangkat selembar foto yang dicetak besar) Lobi sebuah hotel, pukul sembilan malam. Ini Saudara! Yang di sebelahnya siapa? Rakyat menunggu!
 narrator: Kamu mengenali foto itu. Malam penggeledahan kantor perusahaan pelayaran yang menyewa dua lantai di hotel tersebut. Fotonya dipotong tepat di pinggir rompi tim.
-?d Rizal menunjukkan fotomu di lobi hotel pada malam hari. Apa jawabanmu?
+?d [Foto di lobi] Rizal menunjukkan fotomu di lobi hotel pada malam hari. Apa jawabanmu?
+~ siasat: Gambar yang dipotong | Foto itu asli. Yang bohong adalah pinggirnya. Jangan membantah fotonya; tunjukkan bagian yang hilang.
 * [2 #rasa] Katakan dengan tenang bahwa nama baikmu dibangun delapan belas tahun, dan tidak akan runtuh oleh selembar foto.
 > Kedengarannya gagah. Pertanyaan tentang siapa yang berdiri di sebelahmu masih tertinggal di udara, dan malam itu menjadi judul berita.
 ! Membela kehormatan diri tanpa menjawab fakta yang ditanyakan membuat kecurigaan bertahan.
@@ -277,17 +301,33 @@ narrator: Kamu mengenali foto itu. Malam penggeledahan kantor perusahaan pelayar
 > Jujur, dan separuh. Rizal menulis kata "tidak dapat dibuka" di kertasnya dengan huruf yang cukup besar untuk kamera.
 ! Kerahasiaan penyidikan memang harus dijaga, tetapi penggeledahan yang sudah selesai dan sudah dibuatkan berita acara dapat dijelaskan seperlunya.
 < rizal: Bertugas! Di lobi hotel! Malam-malam!
-* [10 #bukti i+1] Minta staf menayangkan foto utuhnya, di sebelah surat tugas dan izin penggeledahannya. Yang berdiri di sebelahmu petugas hotel, sedang meneken berita acara sebagai saksi.
+* [10 #bukti i+1] Minta staf menayangkan foto utuhnya, di sebelah surat tugas dan izin penggeledahannya.
 > Foto yang sama muncul di layar besar, tetapi lebih lebar: sebelas rompi, empat kardus, dan seorang resepsionis yang sedang meneken dengan lidah sedikit keluar. Ruangan tertawa. Resepsionis itu kemudian diwawancarai tiga stasiun televisi.
 ! Penggeledahan dilakukan dengan surat tugas, izin, dan saksi. Dokumen yang lengkap adalah perlindungan terbaik bagi penyidik yang difitnah.
 < you: Namanya Pak Tarno, Pimpinan. Beliau saksi yang baik. Beliau juga yang membuatkan kami kopi.
+rizal: (mengatur napas, lalu kertas) Baik. Dengar, rakyat Indonesia! Saya berdiri di sini tanpa kepentingan. Saya tidak kenal seorang pun di perusahaan itu. Angka tenaga kerjanya dua ratus ribu orang, dikirim direksinya langsung ke telepon saya tadi pagi. Dan saya akan terus bertanya sampai suara saya habis!
+?dc [Temukan celahnya] Rizal baru saja mengucapkan dua kalimat yang tidak bisa tinggal serumah. Kalimat mana yang kamu angkat?
+~ siasat: Terlalu bersemangat | Orang yang berpidato lebih cepat daripada berpikir biasanya membantah dirinya sendiri. Tugasmu hanya mendengarkan, lalu mengulang pelan-pelan.
+* [5] Angka tenaga kerjanya dua ratus ribu orang.
+> Kamu menyebut angka resminya: enam puluh satu ribu. Rizal berkata itu angka lama. Perdebatan tentang angka berlangsung delapan menit, dan tidak seorang pun bertanya dari mana ia mendapatkannya.
+! Angka yang dilebih-lebihkan bisa diluruskan dengan data resmi. Di sini ada yang lebih penting daripada angkanya, yaitu pengirimnya.
+< rizal: Angka lama! Saya punya yang baru! Tadi pagi!
+* [10 l+1] Saya tidak kenal seorang pun di perusahaan itu.
+> Kamu hanya bertanya siapa yang mengirim angka tadi pagi ke teleponnya. Rizal membuka mulut. Tiga anggota dewan dari tiga fraksi yang berbeda tertawa pada saat yang sama, sesuatu yang sudah lama tidak terjadi di ruangan itu.
+! Anggota DPR wajib menghindari konflik kepentingan. Menunjukkan pertentangan dalam ucapannya sendiri tidak memerlukan tuduhan apa pun.
+< you: Saya tidak menuduh apa-apa, Pimpinan. Saya hanya ingin tahu siapa yang bangun sepagi itu.
+* [2] Saya akan terus bertanya sampai suara saya habis.
+> Kamu berkata bahwa itu juga haknya. Rizal berterima kasih dan memakai haknya selama empat menit penuh.
+! Mengomentari gaya bicara lawan membuang kesempatan menjawab isinya.
+< rizal: Empat menit itu belum apa-apa, Saudara Plt.!
 rizal: Terakhir! Kejaksaan selalu bilang, menyelamatkan uang negara triliunan. Triliunan! Mana uangnya? Saya tidak pernah lihat!
-?d Rizal menantang: mana uang negara yang diselamatkan? Apa jawabanmu?
+?d [Mana uangnya] Rizal menantang: mana uang negara yang diselamatkan? Apa jawabanmu?
+~ siasat: Pertanyaan yang benar dari orang yang salah | Pertanyaan ini sah, dan rakyat memang berhak bertanya. Jangan menjawab orangnya. Jawab pertanyaannya.
 * [5 #logika] Jelaskan perbedaan uang yang disita, yang dirampas dengan putusan, dan yang sudah disetor, karena ketiganya sering dicampuradukkan.
 > Ketua komisi mengangguk dan memintamu mengirimkan penjelasan tertulisnya. Rizal mengangguk juga, dengan cara orang yang tidak mendengarkan.
 ! Perbedaan itu penting dan sering keliru dipahami publik. Ia paling kuat bila disertai angka yang bisa diperiksa.
 < rizal: Jadi belum ada, kan? Bilang saja belum ada.
-* [10 #bukti l+1] Bacakan nomor bukti setorannya ke kas negara, satu per satu, lalu serahkan daftarnya supaya komisi bisa memeriksanya sendiri ke Kementerian Keuangan.
+* [10 #bukti l+1] Serahkan daftar nomor setorannya ke kas negara, supaya komisi bisa memeriksanya sendiri.
 > Kamu membaca sebelas nomor. Pada nomor ketujuh Rizal melihat jam tangannya. Pada nomor kesebelas ketua komisi berkata bahwa untuk pertama kalinya ia menerima jawaban yang bisa ditelepon.
 ! Uang rampasan dan uang pengganti disetor ke kas negara sebagai penerimaan negara bukan pajak, dengan bukti setor yang dapat ditelusuri.
 < you: Saya juga tidak pernah melihat uangnya, Pimpinan. Memang seharusnya begitu. Yang melihatnya kas negara.
@@ -326,6 +366,7 @@ ibu @telepon: Orang baik tangannya di atas meja.
 @bg hq
 @focus Pasar modal dan asuransi milik negara: membedakan nasib buruk dari kerugian yang direkayasa.
 @note PT Asuransi Jiwa Nusantara Sejahtera, perusahaan negara, gagal membayar dua belas ribu pemegang polis. Direksinya menyebutnya risiko pasar.
+@debat restu | tiga ahli pasar modal | restu_terjepit
 narrator @ratih: Yang duduk di kursi saksi pagi ini tidak perlu memperkenalkan diri. Ratih Kusumawati minta izin sehari dari sekolahnya. Ia membawa map plastik bergambar buah, dan di dalamnya satu polis asuransi.
 ratih: Kali ini nama saya betul, Pak. Tanda tangannya betul. Fotonya juga saya sendiri. (menggeser polis itu) Cuma uangnya yang tidak ada.
 you: Berapa lama Ibu membayar?
@@ -334,6 +375,91 @@ narrator @-: Maya mengambilkan air minum, padahal di meja sudah ada. Dua belas r
 restu: (sesudah makan siang, di kursi yang sama) Saya ikut sedih, Pak. Tapi harga saham naik dan turun. Itu namanya pasar. Bapak tidak bisa memidanakan cuaca.
 you: Saham yang Anda beli itu, Pak Restu, perusahaannya membuat apa?
 restu: Prospek.
+narrator @restu: Di balik kaca duduk tiga ahli pasar modal dengan buku catatan masing-masing. Jaksa Agung meminta pendapat kedua sebelum perkara ini diteruskan. Restu tahu mereka ada di sana. Ia duduk sedikit menyerong, supaya kelihatan dari balik kaca.
+restu: Saya jelaskan dengan gambar sederhana, Pak. Nelayan pergi melaut. Kadang dapat ikan, kadang dapat badai. Kami melaut dengan uang orang, dan tahun itu badainya besar. Apakah nelayannya dipenjara?
+?d [Badai] Restu menyamakan pasar dengan cuaca. Apa jawabanmu?
+~ siasat: Perumpamaan yang manis | Perumpamaan yang bagus membuat orang berhenti bertanya. Masuklah ke dalamnya, dan tanyakan satu hal yang tidak cocok.
+* [5 #logika] Bantah perumpamaannya: pasar dibuat manusia, sedangkan badai tidak, jadi keduanya tidak bisa disamakan.
+> Salah satu ahli mengangguk. Dua yang lain menunggu. Restu setuju, lalu mengganti badainya dengan gempa.
+! Bantahannya benar, tetapi berhenti di perumpamaannya. Yang perlu dibuka adalah transaksinya.
+< restu: Baik, jangan badai. Bagaimana kalau gempa?
+* [2 #rasa] Ingatkan ia pada Bu Ratih, yang tadi pagi duduk di kursi yang sama dengan polis di dalam map bergambar buah.
+> Restu memandang kursinya sebentar, lalu membersihkan lengannya dengan tisu. "Saya sudah bilang saya ikut sedih," katanya.
+! Penderitaan korban penting untuk pemulihan dan tuntutan. Ia tidak menjawab apakah kerugiannya direkayasa.
+< restu: Siapa namanya tadi? Retno?
+* [10 #tanya i+1] Masuk ke perahunya: ikannya dijual kepada siapa, dan siapa yang memegang timbangannya?
+> Restu tersenyum, lalu senyumnya tinggal sendirian. Di balik kaca, ketiga ahli itu menulis pada saat yang sama.
+! Pertanyaan tentang pihak lawan dalam transaksi membuka hubungan antara penjual dan pembeli. Itu awal pembuktian perdagangan semu.
+< restu: Pasar, Pak. Kepada pasar. Saya tidak hafal nama ikannya.
+restu: (menyilangkan kaki ke arah sebaliknya) Yang penting tidak ada yang bisa menduganya, Pak. Tidak saya, tidak direksi, tidak siapa pun. Kalau saya tahu harganya akan jatuh, apa saya diam saja?
+?db 2 [Tidak ada yang menduga] Restu berkata kejatuhan itu tidak bisa diduga. Dua temuan mana yang menunjukkan ia sudah menduganya?
+# Restu sudah tahu harganya akan jatuh, dan menyelamatkan dirinya lebih dulu.
+= rekening | Rekening pribadinya | Semua saham yang sama ia jual sebelas hari sebelum harganya jatuh. | ya | Uangnya sendiri turun dari perahu sebelas hari sebelum badainya datang.
+= koper | Koper di lemari kantornya | Surat izin tinggal di luar negeri, terbit sebulan sebelumnya. | ya | Orang yang tidak menduga apa-apa tidak mengurus izin tinggal untuk seluruh keluarganya.
+= grafik | Grafik kejatuhannya | Tujuh bulan, turun terus. | tidak | Grafik itu menunjukkan apa yang terjadi, bukan siapa yang sudah tahu.
+= jam-tangan | Jam tangannya | Dibeli tunai, tiga tahun lalu. | tidak | Itu kemewahan lama. Ia kaya sebelum jatuh, dan tidak membantahnya.
+= tagihan | Polis Bu Ratih | Iuran terakhirnya dibayar dua hari sebelum gagal bayar. | tidak | Ini menunjukkan korbannya tidak tahu. Yang dicari: siapa yang tahu.
+~ Lihat apa yang ia lakukan dengan miliknya sendiri, bukan dengan milik orang lain.
+~ siasat: Ketidaktahuan yang dibagi rata | Dengan berkata tidak seorang pun tahu, ia bersembunyi di antara semua orang yang memang tidak tahu. Pisahkan ia dari kerumunan itu.
+* [10 i+1] Uangnya turun lebih dulu, dan kopernya sudah siap.
+> Restu meminta tanggalnya dibacakan ulang. Maya membacakannya. Di balik kaca, ahli yang paling tua melepas kacamatanya dan berhenti menulis.
+! Perbuatan menyelamatkan harta sendiri sebelum kerugian terjadi adalah petunjuk kuat tentang pengetahuan pelaku.
+< you: Nelayan yang lain tidak dikabari, Pak Restu.
+* [5] Satu tentang yang ia tahu, satu tentang yang lain.
+> Restu menjawab yang satu dengan "kebetulan", dan yang lain dengan cerita panjang yang cukup menghibur.
+! Kebetulan satu kali masih bisa dipercaya. Karena itu bukti tentang pengetahuan perlu datang berpasangan.
+< restu: Sekali kebetulan itu wajar, Pak. Dua kali baru pola.
+* [2] Keduanya tidak berbicara tentang apa yang ia tahu.
+> Ketiga ahli di balik kaca menulis satu kata yang sama. Dari tempatmu duduk kelihatannya seperti "lalu?".
+! Akibat, kemewahan, dan nasib korban membangkitkan kemarahan, tetapi tidak membuktikan pengetahuan pelaku.
+< restu: Iya, Pak. Menyedihkan sekali. Lalu?
+restu: (menunjuk ke luar jendela) Tahun itu semua orang rugi. Bank rugi, dana pensiun rugi, tetangga saya rugi. Kalau semua yang rugi dipenjara, Pak, siapa yang menjaga penjaranya?
+?d [Semua orang rugi] Restu bersembunyi di antara semua orang yang ikut rugi tahun itu. Apa jawabanmu?
+~ siasat: Ikut menangis bersama korban badai | Tahun itu pasar memang turun. Kalau kamu membantahnya, kamu kalah. Bandingkan besarnya, bukan kejadiannya.
+* [5 #tanya] Tanyakan berapa kerugian bank dan dana pensiun yang ia sebut, dan dari mana ia tahu.
+> Restu tahu. Semuanya, sampai dua angka di belakang koma. Ia menyebutkannya selama sembilan menit dengan senang hati.
+! Pertanyaan terbuka kepada orang yang menguasai bidangnya memberi ia panggung. Siapkan dulu angkanya sendiri.
+< restu: Mau yang per triwulan juga, Pak?
+* [10 #bukti l+1] Benar, tahun itu pasar turun sebelas persen. Portofolio Saudara turun sembilan puluh delapan.
+> Kedua angka itu kamu tulis berdampingan di papan, tanpa menambahkan apa-apa. Restu memandangi jarak di antara keduanya. Jaraknya cukup lebar untuk dua belas ribu orang.
+! Perbandingan dengan indeks pasar membedakan kerugian wajar dari kerugian yang dibuat. Seluruh pasar turun sedikit; saham yang digoreng jatuh hampir habis.
+< you: Saya mau percaya ada badai, Pak Restu. Tapi yang lain pulang basah. Perahu Saudara saja yang tidak pulang.
+* [1 #gertak] Yakinkan ia bahwa penjaranya masih cukup, dan satu tempat sudah disiapkan untuknya.
+> Maya tidak mengetik kalimat itu. Ahli yang paling muda di balik kaca menulis sesuatu, menutup bukunya, dan meletakkan pulpen di atasnya.
+! Ancaman dalam pemeriksaan melanggar hak orang yang diperiksa dan merusak nilai berita acaranya.
+< restu: Boleh saya minta kalimat itu dimasukkan ke berita acara, Bu?
+restu: (membuka kancing jasnya) Bapak salah orang. Saya tidak pernah memilih saham apa pun. Komite yang memilih, direksi yang meneken. Saya cuma pesuruh yang mengantar kertas. Lagi pula setiap saham itu sudah saya kaji satu per satu, tiga bulan, sebelum saya sodorkan. Mana mungkin sembarangan?
+?dc [Temukan celahnya] Restu ingin terlihat kecil sekaligus teliti. Kalimat mana yang membongkarnya?
+~ siasat: Mengecil dan membesar sesuai keperluan | Sebagai pesuruh ia tidak bertanggung jawab. Sebagai pengkaji ia tidak sembarangan. Ia tidak bisa menjadi keduanya pada hari yang sama.
+* [10 l+1] Setiap saham itu sudah saya kaji satu per satu, tiga bulan, sebelum saya sodorkan.
+> Kamu bertanya sejak kapan pesuruh mengkaji isi kertas yang diantarnya. Maya mengetik pertanyaan itu. Ia juga mengetik jawabannya: "(diam, dua puluh satu detik)".
+! Pengakuan atas peran yang menentukan membantah alasan hanya menjalankan perintah. Siapa yang mengkaji dan menyodorkan ikut bertanggung jawab atas akibatnya.
+< restu: Mengkaji dalam arti... melihat-lihat, Pak.
+* [2] Mana mungkin sembarangan?
+> "Persis," kata Restu. Kamu baru saja membantunya mengucapkan kalimat itu untuk kedua kali.
+! Pertanyaan seperti itu tidak membutuhkan jawaban. Ia dibuat supaya kamu mengulanginya.
+< restu: Kita sepaham rupanya.
+* [5] Komite yang memilih, direksi yang meneken.
+> Kamu memperlihatkan notulen komite. Restu mengangguk: benar, ia hadir, sebagai undangan, di setiap rapat. Kamu harus mulai lagi dari daftar hadirnya.
+! Itu alasan yang harus dibantah dengan dokumen, dan butuh waktu. Kalimat sesudahnya sudah membantahnya secara cuma-cuma.
+< restu: Saya duduk di pojok, Pak. Dekat kopi.
+ratna: (keluar dari ruangan di balik kaca, membawa buku catatannya) Maaf memotong. Kami bertiga harus menulis pendapat malam ini, dan kami berbeda pendapat. Kalau setiap kerugian bisa dipidana, besok tidak ada yang berani menjadi direksi. Jadi garisnya di mana, Pak?
+?d [Garisnya di mana] Ratna bertanya kapan kerugian berubah menjadi kejahatan. Apa jawabanmu?
+~ ujian: Aturan yang bisa dipakai orang jujur | Jawabanmu akan dibaca direksi yang baik juga. Kalau garisnya kabur, mereka berhenti bekerja. Kalau garisnya longgar, Restu yang berikutnya lewat.
+* [2 #rasa] Garisnya di nurani. Orang yang berniat baik akan selalu tahu kapan ia sudah melewati batas.
+> Ratna menulisnya, lalu memandanginya. "Saya tidak bisa memasukkan nurani ke kolom mana pun, Pak," katanya, tanpa mengejek.
+! Hukum pidana memerlukan ukuran yang bisa diuji dari luar, bukan hanya perasaan pelakunya.
+< restu: Nurani saya tenang, kalau itu membantu.
+* [5 #logika] Di jumlahnya. Kerugian sebesar ini tidak mungkin terjadi tanpa kesengajaan seseorang.
+> Ratna menyebut tiga perusahaan jujur yang rugi lebih besar. Ia menyebutnya dengan nada minta maaf.
+! Besarnya kerugian bukan ukuran kejahatan. Usaha yang jujur pun bisa rugi besar.
+< ratna: Yang ketiga itu malah mendapat penghargaan tata kelola, Pak.
+* [10 #hukum i+1 l+1] Bukan di jumlahnya. Rugi itu boleh, asal jujur, hati-hati, dan tanpa kepentingan sendiri.
+> Ratna menulis tiga syarat itu ke bawah, diberi nomor. Ia mencoret ketiganya satu per satu sambil melihat ke arah Restu, lalu masuk kembali ke balik kaca.
+! Ini yang disebut perlindungan keputusan bisnis: direksi tidak bertanggung jawab atas kerugian bila beriktikad baik, berhati-hati, dan bebas dari benturan kepentingan (Pasal 97 ayat (5) UU Perseroan Terbatas).
+< you: Yang jujur tidak perlu takut, Bu Ratna. Yang perlu takut itu yang menjual ikan kepada dirinya sendiri.
+narrator [?restu_terjepit]: Dua puluh menit kemudian tiga lembar pendapat diselipkan lewat bawah pintu. Kalimatnya berbeda-beda. Simpulannya satu.
+narrator [!restu_terjepit]: Dua puluh menit kemudian tiga lembar pendapat diselipkan lewat bawah pintu. Dua setuju perkara ini diteruskan. Yang ketiga menulis: "Belum yakin. Tunjukkan rekayasanya."
 ?b 3 Enam temuan tim ada di meja. Mana tiga yang menunjukkan kerugian ini direkayasa?
 # Kerugian itu bukan risiko pasar; harga sahamnya diatur dan direksi sengaja membelinya.
 = bagan-saham | Bagan pemilik rekening | Penjual, pembeli, dan perantaranya berujung pada satu orang. | ya | Pasar membutuhkan dua pihak. Di sini satu orang menjual kepada dirinya sendiri dengan uang dua belas ribu guru.

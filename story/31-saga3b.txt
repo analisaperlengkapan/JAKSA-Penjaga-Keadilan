@@ -573,12 +573,13 @@ hadi: Karena itu bukan pokok praperadilan, Yang Mulia. Rekan saya tentu tahu.
 you: Saya tahu. Saya hanya ingin publik di belakang kita juga tahu.
 narrator @hadi: Hakim mengetuk sekali dan memberi kedua pihak waktu saling menanggapi. Hadi tidak berdiri. Orang yang yakin tidak perlu meninggikan badan.
 hadi: Empat hari, Yang Mulia. Rekaman itu diterima hari Senin, dan hari Jumat klien kami sudah tersangka. Kalau itu bukan tergesa-gesa, saya kehabisan kata.
-?d Hadi menyebut penetapan tersangka itu tergesa-gesa. Apa jawabanmu?
+?d [Empat hari] Hadi menyebut penetapan tersangka itu tergesa-gesa. Apa jawabanmu?
+~ siasat: Memilih titik awal | Hadi menghitung dari hari rekaman diterima, bukan dari hari penyidikan dimulai. Siapa yang menentukan titik awal, ia yang menentukan panjangnya.
 * [5 #hukum] Jelaskan bahwa undang-undang hanya mensyaratkan jumlah dan keabsahan alat bukti, bukan berapa lama penyidik harus berpikir.
 > Hakim mengangguk kecil. Benar, dan kering. Di barisan belakang, kaus-kaus putih tetap menghitung sampai empat.
 ! Praperadilan menguji apakah ada minimal dua alat bukti yang sah. Jarak waktu tidak diatur, tetapi membiarkan kesan tergesa-gesa tanpa jawaban melemahkan kepercayaan hakim.
 < hadi: Jadi benar, empat hari. Terima kasih, Saudara Termohon.
-* [10 #bukti i+1] Serahkan surat perintah penyidikannya. Terbit sebelas minggu sebelum rekaman itu datang, dengan dua puluh enam saksi yang sudah diperiksa.
+* [10 #bukti i+1] Serahkan surat perintah penyidikannya. Terbitnya sebelas minggu sebelum rekaman itu datang.
 > Surat itu berpindah dari tanganmu ke panitera, dari panitera ke hakim. Hakim membaca tanggalnya, lalu membacanya sekali lagi, sedikit lebih keras.
 ! Dokumen bertanggal menjawab tuduhan tergesa-gesa lebih baik daripada penjelasan. Rangkaian penyidikan dapat dilihat dari surat perintah dan berita acaranya.
 < you: Yang berumur empat hari hanya rekamannya, Yang Mulia. Perkaranya sudah bisa berjalan sendiri waktu rekaman itu lahir.
@@ -586,13 +587,36 @@ hadi: Empat hari, Yang Mulia. Rekaman itu diterima hari Senin, dan hari Jumat kl
 > Kaus-kaus putih berdiri serempak. Hakim menunggu mereka duduk, lalu menunggumu, dan kamu tidak punya lanjutannya.
 ! Praperadilan tidak memeriksa pokok perkara. Menyindir perbuatan yang belum diadili membuat penuntut tampak sudah menghukum.
 < hadi: Mohon dicatat, Yang Mulia. Termohon sudah menjatuhkan putusan.
+hadi: Lalu rekamannya. Percakapan pribadi klien kami di telepon, direkam diam-diam oleh seorang buronan. Hari ini, Yang Mulia, komputer bisa menirukan suara siapa saja. Suara saya pun bisa. Dengan tarif yang jauh lebih murah.
+?db 2 [Keaslian suara] Hadi berkata rekaman itu bisa saja buatan komputer. Dua bukti mana yang menjawabnya?
+# Rekaman itu asli, dan belum pernah diubah sejak disita.
+= perekam | Alat perekamnya sendiri | Disita dengan berita acara, disegel, dan dihitung nilai hash-nya hari itu juga. | ya | Rekaman asli punya perangkat asli. Nilai hash yang dicatat hari itu menunjukkan isinya belum berubah satu bit pun.
+= log-layar | Laporan dua laboratorium suara | Diperiksa terpisah. Keduanya menemukan dengung listrik kota pada malam itu. | ya | Dua ahli yang tidak saling tahu sampai pada hasil yang sama. Dengung listrik pada jam itu tidak bisa diminta kepada komputer.
+= dokumen-niat | Transkrip tiga puluh halaman | Diketik tim penyidik, rapi, dengan stabilo kuning. | tidak | Transkrip ditulis oleh pihakmu sendiri. Ia memudahkan membaca, tetapi tidak membuktikan keaslian suaranya.
+= mikrofon | Pidato Gubernur di televisi | Nada bicaranya mirip sekali. | tidak | "Mirip" justru alasan Hadi. Kemiripan bisa dibuat.
+= foto-lapangan | Foto vila Bukit Pinus | Tempat rekaman itu ditemukan. | tidak | Tempat penemuannya tidak dibantah. Yang dibantah adalah isinya.
+~ Satu menjawab "apakah diubah", satu lagi menjawab "apakah asli".
+~ siasat: Menabur ragu tanpa menuduh | Hadi tidak berkata rekaman itu palsu. Ia hanya berkata suara bisa dipalsukan. Keraguan yang umum dijawab dengan pengujian yang khusus.
+* [10 i+1] Perangkatnya, dan dua laboratorium yang tidak saling tahu.
+> Ahli kedua menjelaskan dengung listrik itu dengan jari telunjuk, naik dan turun. Hakim bertanya apakah dengung malam lain berbeda. "Selalu, Yang Mulia. Listrik juga punya sidik jari."
+! Keaslian bukti elektronik diuji dari perangkat asalnya, nilai hash, dan pemeriksaan ahli. Transkrip hanya alat bantu membaca.
+< hadi: (menutup pulpennya) Dengung listrik. Dua puluh delapan tahun jadi advokat, baru sekarang saya dibantah oleh tiang listrik.
+* [5] Satu menguji rekamannya, satu hanya menemaninya.
+> Hakim menerima yang satu dan bertanya untuk apa yang lain. Hadi, dengan sopan, menawarkan diri untuk menjelaskannya.
+! Keaslian rekaman memerlukan dua jawaban: rekaman itu tidak diubah, dan suaranya asli. Satu saja masih menyisakan celah.
+< hadi: Setengah jawaban itu kebiasaan yang mahal, Saudara Termohon.
+* [2] Keduanya tidak menguji apa pun.
+> Hadi berterima kasih. Tidak satu pun dari keduanya, katanya kepada hakim, pernah menyentuh rekaman itu sendiri.
+! Bahan yang dibuat penyidik atau sekadar mirip tidak membuktikan keaslian. Yang diperlukan adalah perangkat asal dan hasil pemeriksaan ahli.
+< hadi: Rapi sekali stabilonya, Yang Mulia. Saya tetap belum tahu suara siapa itu.
 hadi: Baik. Dua saksi, kata termohon. Galang menunjuk Wibisono, Wibisono menunjuk Galang. Itu bukan dua kesaksian, Yang Mulia. Itu satu cerita yang berjalan bolak-balik.
-?d Hadi menyebut dua saksimu hanya saling mengulang satu cerita. Apa jawabanmu?
+?d [Dua saksi] Hadi menyebut dua saksimu hanya saling mengulang satu cerita. Apa jawabanmu?
+~ siasat: Dua menjadi satu | Bila kedua saksi bisa dibuat tampak bersekongkol, jumlah alat buktimu berkurang tanpa satu pun dibantah isinya.
 * [2 #rasa] Ingatkan sidang bahwa di Simpang Lima ada orang-orang yang tidak bisa lagi bersaksi, karena kedua orang itu.
 > Ruangan menjadi sangat sunyi. Hakim ikut menunduk. Sesudah itu ia bertanya dengan hati-hati apakah termohon akan menjawab pokok keberatannya.
 ! Duka para korban nyata, tetapi tidak menjawab apakah kedua keterangan itu berdiri sendiri-sendiri.
 < hadi: Saya juga berduka, Yang Mulia. Sungguh. Tetapi pertanyaan saya belum dijawab.
-* [10 #logika l+1] Keduanya diperiksa di dua gedung, pada dua hari berbeda, dan menyebut angka yang sama sampai ke rupiah terakhir. Angka itu juga ada di mutasi bank.
+* [10 #logika l+1] Keduanya diperiksa di dua gedung pada dua hari berbeda, dan angkanya sama dengan mutasi bank.
 > Hadi berhenti menulis. Cerita bisa disepakati dua orang. Angka di mutasi bank tidak ikut rapat.
 ! Keterangan saksi menjadi kuat bila bersesuaian satu sama lain dan dengan alat bukti lain yang tidak mungkin diatur para saksi.
 < you: Kalau ini satu cerita yang berjalan bolak-balik, Yang Mulia, berarti banknya ikut mengarang.
@@ -600,9 +624,40 @@ hadi: Baik. Dua saksi, kata termohon. Galang menunjuk Wibisono, Wibisono menunju
 > Hakim menghargai pengakuan itu dan mencatatnya di kolom Hadi. Kata "yang lain" ditulisnya dengan tanda tanya.
 ! Mengakui kelemahan itu baik, tetapi harus segera disambung dengan bukti penguatnya, bukan dijanjikan saja.
 < hadi: Saya setuju dengan termohon, Yang Mulia. Jarang-jarang.
+hadi: Izinkan saya menggambarkan klien kami. Ia dua kali datang ketika dipanggil sebagai saksi. Ia tidak pernah meninggalkan provinsi ini tanpa izin. Nama Wibisono baru ia kenal dari surat kabar. Dan rumahnya sudah digeledah tanpa menghasilkan satu lembar uang pun.
+?dc [Temukan celahnya] Satu kalimat itu bertentangan dengan kalimat Hadi sendiri beberapa menit yang lalu. Yang mana?
+~ siasat: Dua cerita yang tidak saling sapa | Keberatan pertama mengakui itu percakapan kliennya sendiri. Gambaran kedua mengatakan ia tidak mengenal lawan bicaranya. Keduanya tidak bisa benar bersamaan.
+* [5] Rumahnya sudah digeledah tanpa menghasilkan satu lembar uang pun.
+> Kamu menunjukkan bahwa yang dicari memang dokumen, bukan uang. Hakim mencatatnya. Hadi berkata bahwa itulah persisnya yang ia katakan: tidak ada uang.
+! Hasil penggeledahan yang nihil tidak menghapus alat bukti lain. Meluruskannya berguna, tetapi tidak menggoyahkan inti keberatan lawan.
+< hadi: Jadi kita sepakat tidak ada uang. Terima kasih.
+* [2] Ia dua kali datang ketika dipanggil sebagai saksi.
+> Berita acaranya memang ada, dua, dengan tanda tangan Gubernur di setiap halaman. Yang membuatnya timmu sendiri.
+! Membantah fakta yang tercatat di berkas sendiri menunjukkan bahwa berkas itu tidak dikuasai.
+< hadi: Silakan Saudara Termohon membaca berkas Saudara Termohon. Halaman tujuh.
+* [10 l+2] Nama Wibisono baru ia kenal dari surat kabar.
+> Kamu meminta panitera membacakan kembali keberatan Hadi tentang rekaman: "percakapan pribadi klien kami di telepon". Hakim bertanya, pelan, percakapan dengan siapa. Di meja pemohon tidak ada yang bergerak.
+! Keterangan dan dalil satu pihak harus bersesuaian satu sama lain. Mendengarkan dengan teliti sering memberi lebih banyak daripada membawa bukti baru.
+< you: Kalau baru kenal dari surat kabar, Yang Mulia, cepat sekali akrabnya.
+hakim: Saya ingin bertanya kepada Termohon. Seandainya permohonan ini saya kabulkan, apa yang akan Saudara lakukan?
+?d [Pertanyaan hakim] Hakim bertanya apa yang kamu lakukan seandainya kalah. Apa jawabanmu?
+~ ujian: Sikap terhadap putusan yang tidak disukai | Hakim ingin tahu apakah ia sedang berbicara dengan penegak hukum atau dengan orang yang hanya ingin menang.
+* [2 #rasa l-1] Katakan bahwa putusan seperti itu akan melukai hati rakyat Nusa Karya yang sudah menunggu terlalu lama.
+> Kaus-kaus putih bersorak mengejek. Hakim menulis sesuatu yang pendek, dan tidak bertanya lagi kepadamu selama sepuluh menit.
+! Menekan hakim dengan perasaan publik melanggar penghormatan terhadap kebebasan hakim dan biasanya merugikan pihak yang melakukannya.
+< hakim: Saya juga rakyat Nusa Karya, Saudara Termohon.
+* [10 #akui i+2] Saya patuhi. Penetapannya saya cabut hari itu juga, dan yang keliru diulang dari awal.
+> Hakim memandangmu agak lama, lalu menoleh kepada Hadi, seolah ingin tahu apakah pertanyaan yang sama perlu diajukan kepadanya. Ia memutuskan tidak.
+! Putusan praperadilan wajib dilaksanakan. Penetapan tersangka yang dibatalkan dapat diulang dengan alat bukti yang sah menurut ketentuan yang berlaku.
+< you: Kalau saya keliru, Yang Mulia, lebih baik saya tahu di ruangan ini daripada di ruangan berikutnya.
+* [5 #hukum] Jelaskan bahwa penetapan tersangka boleh diulang dengan surat baru, jadi perkaranya tidak akan berhenti.
+> Benar menurut hukum. Hakim mengangguk, dengan raut orang yang baru diberi tahu bahwa pekerjaannya pagi ini tidak terlalu penting.
+! Penetapan ulang memang dimungkinkan. Menyampaikannya seperti jalan memutar memberi kesan bahwa putusan hakim hanya rintangan.
+< hadi: Terima kasih atas kejujurannya. Yang Mulia rupanya hanya sebuah formulir.
 hadi: Terakhir, Yang Mulia, dan ini bukan soal pribadi. Penyidikan ini dikendalikan seorang pelaksana tugas. Kursinya pinjaman. Bolehkah orang yang kursinya pinjaman menetapkan seorang gubernur sebagai tersangka?
-?d Hadi mempersoalkan statusmu sebagai pelaksana tugas. Apa jawabanmu?
-* [10 #hukum l+1] Yang menetapkan tersangka adalah penyidik dengan surat perintah yang sah, bukan kursi pimpinannya. Kalau besok kursi ini berganti orang, surat itu tetap berlaku.
+?d [Kursi pinjaman] Hadi mempersoalkan statusmu sebagai pelaksana tugas. Apa jawabanmu?
+~ siasat: Menyerang orang lewat kursinya | Ia berkata ini bukan soal pribadi, dan itu memang soal pribadi. Kembalikan ke pertanyaan hukumnya: siapa yang berwenang menetapkan tersangka.
+* [10 #hukum l+1] Yang menetapkan tersangka penyidik dengan surat perintah yang sah, bukan kursi pimpinannya.
 > Hakim membuka buku acaranya, menemukan pasalnya, dan menutupnya lagi. Hadi mencoret satu baris di catatannya sendiri.
 ! Penetapan tersangka adalah kewenangan penyidik berdasarkan alat bukti. Status pelaksana tugas pada pimpinan kantor tidak membatalkan tindakan penyidik yang mempunyai surat perintah.
 < you: Kursi saya memang pinjaman, Rekan Hadi. Semua kursi di gedung itu pinjaman. Yang menetap cuma berkasnya.

@@ -90,14 +90,15 @@ narrator: Dua puluh enam tahun, dan yang memegang pistol masih saja anak yang di
 @time Tahun 27 · Bulan ke-1 · 11.20
 @bg summit
 @focus Adu argumen di depan seratus delapan puluh negara: mesin penilai, hakim yang bisa keliru, dan siapa yang boleh mengoreksinya.
-@note Sebagai ketua komisi persiapan, Ilse Varga memakai hak jawabnya. Peraturan sidang memberi Indonesia kesempatan menanggapi tiga kali.
+@note Sebagai ketua komisi persiapan, Ilse Varga memakai hak jawabnya. Peraturan sidang memberi Indonesia kesempatan menanggapi enam kali.
 @debat varga | para delegasi | pleno_diyakinkan
 narrator @varga: Varga turun dari kursi ketua dan berdiri di podium yang sama, tanpa catatan. Ia menurunkan mikrofonnya sedikit, seperti orang yang sudah tahu seluruh ruangan akan mencondongkan badan untuk mendengarnya.
-boni: (berbisik) Tiga kali, Pak. Lampu hijau dua menit. Kalau lampunya merah, mikrofonnya mati, dan tidak ada yang akan menyalakannya lagi untuk kita.
+boni: (berbisik) Enam kali, Pak. Lampu hijau dua menit. Kalau lampunya merah, mikrofonnya mati, dan tidak ada yang akan menyalakannya lagi untuk kita.
 narrator [?lampiran_kokoh]: Di meja-meja delegasi, tiga lampiran dari Indonesia sudah penuh coretan tangan. Ada yang memberinya pembatas halaman dari bungkus permen.
 narrator [?negara_kecil]: Di barisan belakang, dua orang dari negara kepulauan itu membuka salinan mereka pada halaman yang semalam ditunjukkan Citra.
 varga: Dalam sepuluh tahun terakhir, tujuh belas negara di ruangan ini kehilangan pemimpinnya karena korupsi. Tujuh belas kali, hakimnya datang terlambat. LUMEN tidak pernah terlambat.
-?d Varga membandingkan hakim yang terlambat dengan mesin yang selalu tepat waktu. Apa tanggapanmu?
+?d [Tujuh belas pemimpin] Varga membandingkan hakim yang terlambat dengan mesin yang selalu tepat waktu. Apa tanggapanmu?
+~ siasat: Membandingkan yang terburuk dengan yang terbaik | Hakim dinilai dari kegagalannya, mesin dinilai dari janjinya. Tanyakan apa yang terjadi ketika mesinnya yang gagal.
 * [5 #hukum] Ingatkan sidang bahwa asas praduga tak bersalah sudah dijamin perjanjian internasional yang diratifikasi hampir semua negara di sini.
 > Para penasihat hukum mengangguk. Para menteri, yang akan menekan tombolnya, melihat jam.
 ! Praduga tak bersalah dijamin Pasal 14 ayat (2) Kovenan Internasional Hak Sipil dan Politik. Dasarnya kuat, tetapi belum menjawab keluhan bahwa hakim terlalu lambat.
@@ -111,8 +112,9 @@ varga: Dalam sepuluh tahun terakhir, tujuh belas negara di ruangan ini kehilanga
 ! Tuduhan besar yang belum bisa dibuktikan di tempat itu juga akan menutupi semua bukti yang sudah kamu punya.
 < varga: Tujuh belas? (dengan lembut) Anda terlalu murah hati kepada kami.
 varga: Akurasi kami delapan puluh tujuh persen, dan sudah diumumkan kepada siapa saja. Boleh saya tahu berapa akurasi jaksa-jaksa Anda?
-?d Varga membanggakan akurasi delapan puluh tujuh persen. Apa tanggapanmu?
-* [10 #logika l+2] Minta setiap delegasi menghitung seribu pegawai jujur di negaranya. Kalau mesinnya keliru tiga belas dari seratus, seratus tiga puluh orang akan kehilangan jabatan tanpa berbuat apa-apa.
+?d [Delapan puluh tujuh] Varga membanggakan akurasi delapan puluh tujuh persen. Apa tanggapanmu?
+~ siasat: Berlindung di balik persentase | Persentase tidak punya wajah. Kembalikan angkanya menjadi jumlah orang, dan semua orang akan menghitung sendiri.
+* [10 #logika l+2] Minta setiap delegasi menghitung seribu pegawai jujur di negaranya: seratus tiga puluh akan jatuh tanpa salah.
 > Pulpen-pulpen bergerak. Di layar penerjemah muncul angka yang sama dalam dua puluh bahasa. Seratus tiga puluh. Seseorang di barisan tengah menuliskan nama, bukan angka.
 ! Angka akurasi yang tinggi tetap menghasilkan banyak korban bila diterapkan pada jumlah orang yang besar. Karena itu hasil mesin hanya boleh menjadi petunjuk awal.
 < you: Delapan puluh tujuh itu angka yang bagus untuk ulangan, Doktor. Untuk menghukum orang, yang tiga belas itu punya alamat.
@@ -124,8 +126,62 @@ varga: Akurasi kami delapan puluh tujuh persen, dan sudah diumumkan kepada siapa
 > Kejujuran itu dihargai. Varga berterima kasih, lalu memakainya sebagai alasan mengapa dunia membutuhkan LUMEN.
 ! Mengakui kelemahan membangun kepercayaan, tetapi harus diikuti alasan mengapa sistem yang bisa dikoreksi tetap lebih baik.
 < varga: Terima kasih, Bapak. Itulah yang selama ini kami coba sampaikan.
+varga: Tiga belas dari seratus. Baik. Anda menyebut mereka tidak bersalah. Saya menyebutnya belum ketahuan. Tunjukkan satu saja, Bapak. Satu orang yang diberi skor merah tanpa sebab.
+?db 2 [Satu orang saja] Varga menantangmu menunjukkan satu kekeliruan LUMEN. Dua bukti mana yang kamu tayangkan?
+# LUMEN memberi skor buruk tanpa perbuatan apa pun, dan siapa saja bisa mengulang percobaannya.
+= kode | Uji ulang ahli tiga negara | Satu berkas yang sama dimasukkan dua kali. Hanya nama kotanya yang diganti. Skornya berbeda empat puluh satu. | ya | Perbuatannya sama, orangnya sama, skornya tidak. Percobaan itu bisa diulang malam ini juga oleh delegasi mana pun.
+= kartu-pegawai | Juru tulis pelabuhan bernama pasaran | Merah selama tiga tahun. Namanya sama dengan seorang terpidana di kota lain. | ya | Ia satu orang, punya nama, dan mengizinkan namanya dibacakan. Varga meminta satu.
+= koran | Tujuh belas pemimpin yang jatuh | Guntingan berita dari tujuh belas negara. | tidak | Itu daftar milik Varga. Sebagian dari mereka memang bersalah.
+= grafik | Angka keberhasilan jaksa Indonesia | Sembilan puluh enam persen tuntutan dikabulkan. | tidak | Angka itu membuat ruangan menilai kejaksaanmu, bukan mesinnya.
+= dosir | Riwayat hidup Ilse Varga | Termasuk satu tesis yang ditarik kembali. | tidak | Mesin itu tidak menjadi benar atau salah karena pembuatnya pernah bercerai.
+~ Satu percobaan yang bisa diulang, dan satu manusia.
+~ siasat: Membalik beban pembuktian | "Buktikan ia tidak bersalah" terdengar adil sampai kamu membayangkan dirimu yang harus membuktikannya. Jawab tantangannya, lalu kembalikan bebannya.
+* [10 i+2] Satu percobaan, dan satu orang yang bernama.
+> Juru tulis itu hadir di galeri atas, dengan kemeja yang masih ada lipatan tokonya. Ketika namanya disebut, ia berdiri setengah, lalu tidak tahu apakah harus duduk lagi. Seluruh ruang pleno menoleh ke atas.
+! Sistem penilai otomatis harus bisa diuji dan dijelaskan. Bias karena lokasi atau kesamaan nama membuktikan bahwa skor tidak sama dengan perbuatan.
+< you: Anda meminta satu, Doktor. Namanya Joko Santoso. Di negeri saya ada ribuan.
+* [5] Satu mengenai mesinnya, satu mengenai hal lain.
+> Varga menjawab yang satu dengan menyebutnya "kasus yang akan kami pelajari", dan memakai sisa waktunya untuk membahas yang lain.
+! Lawan akan selalu memilih menjawab bukti yang lebih mudah. Bukti yang melenceng memberinya pilihan itu.
+< varga: Yang satu itu kami catat. Yang satu lagi, izinkan saya menikmatinya sebentar.
+* [2 l-1] Keduanya tidak menunjukkan satu kekeliruan pun.
+> Varga menunggu sampai lampumu merah. "Satu orang," ulangnya. Tidak ada yang berdiri di galeri.
+! Tantangan yang khusus harus dijawab dengan contoh yang khusus. Angka umum dan serangan pribadi membuat tantangan itu tampak menang.
+< varga: Saya masih menunggu satu nama, Bapak.
+varga: (tersenyum kepada ruangan, bukan kepadamu) Mari kita luruskan. LUMEN bukan hakim. LUMEN hanya memberi saran. Setiap negara tetap bebas mengikuti atau mengabaikannya. Dan hak banding tetap ada, menurut hukum nasional masing-masing, sesudahnya.
+?dc [Temukan celahnya] Naskah Pasal 9 ada di setiap meja. Kalimat Varga yang mana yang dibantahnya?
+~ siasat: Menjelaskan naskah dengan kata yang tidak ada di naskah | Kata "saran" dan "bebas" lebih lembut daripada bunyi pasalnya. Ajak ruangan membaca yang tertulis, bukan yang diucapkan.
+* [10 l+2] Setiap negara tetap bebas mengikuti atau mengabaikannya.
+> Kamu meminta setiap delegasi membuka halaman sebelas dan membaca satu kata saja. Terdengar seratus delapan puluh halaman dibalik, lalu gumam dalam banyak bahasa: wajib. Di bilik kaca, para penerjemah mengangkat bahu. Dalam bahasa mana pun kata itu tidak punya arti lain.
+! Kewajiban dalam perjanjian ditentukan oleh bunyi naskahnya. "Wajib menangguhkan dalam tiga puluh hari" tidak memberi kebebasan kepada negara pihak.
+< you: Halaman sebelas, baris ketiga, para delegasi. Saya tidak perlu menerjemahkannya.
+* [5] Hak banding tetap ada, menurut hukum nasional masing-masing, sesudahnya.
+> Kamu menggarisbawahi kata "sesudahnya". Beberapa delegasi mengangguk. Varga berkata bahwa semua banding di dunia memang terjadi sesudahnya.
+! Banding sesudah penangguhan memang melemahkan praduga tak bersalah. Tetapi pertentangan dengan naskahnya lebih tajam di kalimat yang lain.
+< varga: Bapak pernah melihat banding yang diajukan sebelum putusan?
+* [2] LUMEN bukan hakim.
+> "Kita sepakat," jawab Varga, dan ruangan tertawa pelan bersamanya. Dua menitmu habis untuk membuktikan sesuatu yang baru saja ia katakan sendiri.
+! Membantah kalimat yang disetujui semua orang membuang kesempatan bicara yang sangat terbatas.
+< varga: Nah. Akhirnya kita menemukan sesuatu yang kita setujui.
+narrator @delegasi: Sebelum lampunya berganti, satu papan nama terangkat dari barisan paling belakang: Kepulauan Olua. Ketua sementara mempersilakannya bicara satu menit.
+delegasi: Di negara saya, presiden mengangkat semua hakim. Ia sepupu sebagian dari mereka. Saya mendukung Pasal 9 bukan karena percaya pada mesin. Saya tidak punya siapa-siapa lagi. Kalau bukan mesin, siapa yang akan menolong kami?
+?d [Pertanyaan dari barisan belakang] Delegasi negara kecil itu tidak sedang membela Varga. Ia sungguh bertanya. Apa jawabanmu?
+~ ujian: Kebutuhan yang nyata | Kalau kamu hanya menang debat, ia tetap pulang ke negara yang hakimnya sepupu presiden. Yang ia butuhkan adalah jalan, bukan bantahan.
+* [5 #rasa] Katakan bahwa kamu memahami keputusasaannya, karena negerimu pernah mengalami masa ketika hakim tidak bisa dipercaya.
+> Ia mengangguk kepadamu dengan hormat. Lalu ia melihat ke lampu hijau, menunggu kalimat berikutnya, dan kalimat itu tidak ada.
+! Empati membuka pintu. Orang yang bertanya tentang jalan keluar membutuhkan sesuatu yang bisa ia bawa pulang.
+< delegasi: Terima kasih, Bapak. Masa itu, berakhirnya bagaimana?
+* [10 #akui i+2] Akui pertanyaannya benar. Tawarkan penyelidik bersama, hakim dari negara lain, dan hak warganya mengadu ke komisi.
+> Delegasi itu menulis tiga hal di punggung tangannya, karena kertasnya sudah penuh. Di barisan belakang, dua papan nama lain terangkat, lalu empat. Mereka ingin salinannya.
+! Kerja sama penyidikan, tenaga ahli dari negara lain, dan pengaduan perorangan ke badan internasional adalah cara yang sudah dikenal untuk menolong negara yang peradilannya lemah, tanpa menghapus hak membela diri.
+< you: Ibu benar. Menolak mesin ini tanpa memberi gantinya sama saja meninggalkan Ibu sendirian. Jadi ini gantinya. Manusianya kami pinjamkan, dan ia bisa Ibu tanyai balik.
+* [1 #gertak l-2] Ingatkan bahwa memilih presiden yang lebih baik adalah urusan rakyatnya sendiri, bukan urusan Konvensi.
+> Kamu melihat papan nama itu turun. Ia tidak marah. Ia hanya menutup bukunya dengan rapi dan memindahkan kartu suaranya dari saku kiri ke saku kanan.
+! Menyalahkan pihak yang meminta pertolongan membuat forum kehilangan alasan untuk mendengarkanmu.
+< delegasi: Kami sudah mencobanya, Bapak. Empat kali.
 varga: Terakhir. Kalau Pasal 9 jatuh sore ini, semua koruptor di dunia tidur nyenyak malam ini. Itukah yang Anda perjuangkan selama dua puluh enam tahun?
-?d Varga berkata hanya koruptor yang diuntungkan bila Pasal 9 ditolak. Apa tanggapanmu?
+?d [Tidur nyenyak] Varga berkata hanya koruptor yang diuntungkan bila Pasal 9 ditolak. Apa tanggapanmu?
+~ siasat: Bersamaku atau bersama mereka | Kalau hanya ada dua kubu, siapa pun yang menolak Pasal 9 tampak membela koruptor. Yang meruntuhkannya adalah pilihan ketiga yang sudah tertulis.
 * [5 #rasa] Ceritakan satu orang tak bersalah yang hidupnya habis karena satu putusan yang salah, tanpa menyebut siapa dia bagimu.
 > Ruangan itu mendengarkan dengan sungguh-sungguh. Ketika kamu selesai, delegasi Selatan bertanya dengan sopan: lalu usul Indonesia apa?
 ! Kisah satu korban membuat kerugiannya terasa. Forum yang akan memutuskan sesuatu tetap membutuhkan rumusan yang bisa dipilih.
@@ -134,7 +190,7 @@ varga: Terakhir. Kalau Pasal 9 jatuh sore ini, semua koruptor di dunia tidur nye
 > Permintaanmu dicatat dan ditolak dalam satu tarikan napas. Dua menitmu habis untuk memintanya.
 ! Kesempatan menjawab yang dipakai untuk meminta waktu akan dibaca sebagai tidak punya jawaban.
 < boni: (menutup matanya) Lampunya, Pak. Merah.
-* [10 #hukum i+1 l+1] Tunjukkan gantinya. Penilaian mesin boleh membuka pemeriksaan, tetapi hanya pengadilan yang boleh menangguhkan, dan setiap orang berhak membantah datanya. Rumusannya satu halaman.
+* [10 #hukum i+1 l+1] Tunjukkan gantinya: mesin boleh membuka pemeriksaan, tetapi hanya pengadilan yang boleh menangguhkan.
 > Boni sudah berdiri sebelum kalimatmu selesai, membawa setumpuk kertas yang masih hangat dari mesin cetak. Ia membagikannya dari barisan paling belakang ke depan. Varga menerima lembarnya paling akhir.
 ! Menolak sebuah pasal paling kuat bila disertai rumusan pengganti yang tetap melawan korupsi sekaligus menjaga hak membela diri dan pengujian oleh pengadilan.
 < you: Saya ingin mereka tidak tidur nyenyak, Doktor. Tapi yang membangunkan mereka harus hakim.

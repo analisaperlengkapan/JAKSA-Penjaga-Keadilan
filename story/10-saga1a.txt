@@ -183,6 +183,107 @@ narrator: Daftar apel malam memang sedang giliranmu yang pegang. Siswa yang kelu
 ! Memaraf daftar hadir untuk orang lain adalah keterangan palsu dalam dokumen kedinasan. Yang paling berbahaya dari kebohongan kecil demi teman adalah bahwa ia berhasil.
 < narrator: Parafnya mudah ditiru: satu garis, satu titik. Tanganmu hafal lebih cepat daripada yang kamu harapkan.
 
+=== 1004 | Toga Pinjaman
+@place Badiklat Kejaksaan · Ruang Sidang Semu
+@time Tahun 0 · Bulan ke-10
+@bg court
+@echelon Calon Jaksa · Siswa PPPJ · Badan Pendidikan dan Pelatihan Kejaksaan
+@jenjang calon
+@prolog Ujian terakhir di Ruang Sidang Semu
+@focus Adu argumen: mengenali siasat lawan, memilih bukti yang menjawab, dan menemukan kalimat yang bertentangan.
+@note Di persidangan, penuntut umum dan penasihat hukum bergantian meyakinkan hakim. Yang dinilai bukan siapa yang paling keras, melainkan siapa yang menjawab persis apa yang ditanyakan.
+@debat dimas | majelis semu | semu_menang
+narrator: Dua minggu kemudian, perkara jemuran itu disidangkan sampai habis. Di papan tulis ada tiga kata tulisan tangan Pak Subroto: DENGAR, BARU, JAWAB. Kata pertama digarisbawahi dua kali.
+widyaiswara: Hari ini tidak ada naskah untuk siapa pun. Penuntut umum, {nama}. Penasihat hukum... (menurunkan daftarnya) Anggoro.
+dimas: (memakai toga pinjaman yang menyapu lantai) Hadir, Yang Mulia. Kemarin saya saksi, sekarang saya advokat. Karier saya cepat sekali.
+narrator @dimas: Terdakwanya sebuah kursi kosong, karena siswa yang seharusnya memerankannya sakit perut. Dimas menepuk sandaran kursi itu dengan penuh kasih sayang.
+dimas: Yang Mulia, klien saya dituduh mencuri tujuh potong jemuran. Saksinya cuma satu, dan saksi itu sudah mencabut keterangannya. Saya kenal orangnya. Tampan, tetapi tidak bisa dipegang omongannya. Tanpa saksi, apa yang tersisa?
+?d [Satu tiang roboh] Dimas berkata tanpa saksi perkaranya habis. Apa jawabanmu?
+~ siasat: Merobohkan satu, mengaku merobohkan semua | Satu bukti memang gugur. Dimas berbicara seolah semuanya ikut gugur. Hitung apa saja yang masih berdiri.
+* [5 #hukum] Ingatkan bahwa hakim tetap boleh mempertimbangkan alasan saksi itu mencabut keterangannya.
+> Pak Subroto mengangguk. Benar. Dimas mengangguk juga, lalu bertanya sekali lagi apa yang tersisa.
+! Aturannya tepat: alasan pencabutan ikut dinilai hakim. Tetapi pertanyaan lawan adalah bukti apa lagi yang ada.
+< dimas: Jadi yang tersisa adalah alasan. Terima kasih.
+* [10 #bukti i+1] Yang tersisa: tujuh baju di lemari terdakwa, jejak sandalnya di bawah jemuran, dan keterangan penyidik.
+> Dimas melirik kursi kosong itu dengan kecewa, seolah baru tahu isi lemarinya. Pak Subroto menulis satu kata di buku nilainya.
+! Perkara tidak bergantung pada satu saksi. Penuntut umum menyusun beberapa alat bukti yang saling menguatkan, supaya gugurnya satu tidak merobohkan semuanya.
+< dimas: (berbisik kepada kursi) Kamu tidak bilang soal lemari.
+* [1 #rasa l-1] Minta majelis mengabaikan pencabutan itu, karena semua orang di kelas ini tahu saksinya suka bercanda.
+> Kelas tertawa. Pak Subroto tidak. "Majelis ini tidak pernah mengenal saksi secara pribadi, Penuntut Umum."
+! Hakim memutus dari yang terungkap di sidang, bukan dari apa yang diketahui orang tentang seseorang di luar sidang.
+< dimas: Keberatan, Yang Mulia. Saksi itu sebenarnya sangat serius.
+dimas: Baik, Yang Mulia. Katakanlah bajunya ada di rumah klien saya. Baju bisa terbang. Malam itu angin kencang sekali. Siapa bilang klien saya pernah berada di bawah jemuran itu?
+?db 2 [Angin kencang] Dimas menyalahkan angin. Dua bukti mana yang menempatkan terdakwa di bawah jemuran itu?
+# Terdakwa sendiri yang berdiri di sana dan mengambil bajunya.
+= sandal | Sandal dengan tumit sobek | Milik terdakwa. Sobekannya cocok dengan jejak di tanah becek di bawah jemuran. | ya | Angin tidak memakai sandal. Jejak itu menempatkan satu orang di satu tempat.
+= jemuran | Tujuh jepitan kayu | Dilepas satu per satu dan tersusun rapi di bangku. | ya | Angin menjatuhkan jepitan ke mana-mana. Yang menyusunnya di bangku punya tangan.
+= kalender | Ramalan cuaca malam itu | Angin sedang, tanpa hujan. | tidak | Ini membantah anginnya kencang, tetapi belum menempatkan siapa pun di bawah jemuran.
+= slip-gaji | Keterangan dari pabrik | Terdakwa sudah empat bulan menganggur. | tidak | Banyak orang menganggur dan tidak mengambil jemuran siapa pun. Kemiskinan bukan bukti.
+= kesaksian | Kata tetangga | "Orangnya memang dari dulu mencurigakan." | tidak | Itu pendapat, bukan sesuatu yang dilihat. Dari dulu bukan berarti malam itu.
+~ Cari yang hanya bisa terjadi kalau ada orang berdiri di sana.
+~ siasat: Mengajukan penjelasan lain | Dimas tidak perlu membuktikan anginnya. Ia cukup membuatnya terdengar mungkin. Jawab dengan sesuatu yang tidak bisa dilakukan angin.
+* [10 i+1] Jejak kakinya, dan pekerjaan tangannya.
+> Dimas memandangi gambar tujuh jepitan itu lama sekali. "Anginnya rapi," katanya akhirnya, dan satu kelas roboh.
+! Bukti yang baik menutup penjelasan lain. Jejak menempatkan orangnya, dan jepitan yang tersusun menunjukkan perbuatan yang disengaja.
+< you: Kalau ada angin yang mau menyusun jepitan, Yang Mulia, saya mau mempekerjakannya di asrama.
+* [5] Satu menempatkan orangnya, satu belum.
+> Pak Subroto mengangkat satu kertas dan membiarkan yang lain di meja. "Yang ini menjawab. Yang itu menemani."
+! Setiap bukti punya tugas. Yang tidak menjawab pertanyaan hanya menambah tebal berkas.
+< dimas: Saya pilih berdebat dengan yang menemani, Yang Mulia.
+* [2] Keduanya berbicara tentang hal lain.
+> "Jadi klien saya mungkin miskin, mungkin dicurigai, dan cuacanya sedang," kata Dimas. "Semuanya bukan kejahatan."
+! Prasangka tentang orangnya tidak membuktikan perbuatannya. Pilih bukti yang menempatkan terdakwa di tempat kejadian.
+< widyaiswara: Saya juga pernah menganggur, Penuntut Umum.
+dimas: (meletakkan kedua tangan di sandaran kursi) Kalau pun ia ada di sana, Yang Mulia, lihat orangnya. Anaknya tiga. Yang bungsu demam malam itu, dan di rumahnya tidak ada selimut. Yang diambilnya baju hangat semua. Apakah kita sekejam itu?
+?d [Selimut] Dimas tidak lagi membantah. Ia meminta belas kasihan. Apa jawabanmu?
+~ siasat: Memindahkan sidang dari perbuatan ke perasaan | Ceritanya mungkin benar. Kalau kamu membantahnya, kamu kejam. Kalau kamu diam, perkaranya selesai. Ada jalan di antara keduanya.
+* [2 #gertak l-1] Tegaskan bahwa semua pencuri punya cerita sedih, dan kalau semuanya dimaafkan, tidak ada lagi jemuran yang aman.
+> Kelas mendadak sunyi. Kursi kosong itu, entah bagaimana, tampak lebih sedih daripada sebelumnya.
+! Merendahkan keadaan terdakwa tidak menguatkan pembuktian, dan membuat hakim meragukan apakah penuntut umum menilai perkaranya dengan adil.
+< dimas: (pelan) Yang Mulia, klien saya tidak perlu saya bela lagi.
+* [5 #hukum] Jelaskan bahwa unsur pencurian sudah terpenuhi, dan alasan mengambil barang tidak menghapus perbuatannya.
+> Semuanya benar. Pak Subroto mencatatnya, lalu mencatat sesuatu lagi di bawahnya, lebih panjang.
+! Motif memang tidak menghapus unsur. Tetapi KUHP juga mewajibkan keadaan pelaku dipertimbangkan ketika pidana dijatuhkan.
+< dimas: Terpenuhi, Yang Mulia. Seperti rak buku.
+* [10 #akui i+1] Kalau itu benar, saya tulis sebagai hal yang meringankan. Hari ini yang dibuktikan perbuatannya dulu.
+> Dimas membuka mulut, lalu menutupnya lagi. Pak Subroto mengangkat kepala untuk pertama kali hari itu.
+! Penuntut umum wajib mengemukakan juga hal yang meringankan. Mengakui bagian yang benar dari ucapan lawan, lalu menaruhnya di tempat yang tepat, lebih kuat daripada menyangkal semuanya.
+< you: Selimutnya urusan tuntutan, Yang Mulia. Dan saya tidak akan lupa.
+dimas: (mengembuskan napas) Izinkan saya menutup, Yang Mulia. Malam itu klien saya tidak keluar rumah sama sekali. Anaknya demam, ia menjaganya semalaman. Baju-baju itu ia temukan di jalan, sepulang dari warung. Dan waktu polisi datang, ia menyerahkannya sendiri, sudah dilipat.
+?dc [Temukan celahnya] Dengarkan lagi. Kalimat Dimas yang mana yang tidak bisa benar bersama kalimat pertamanya?
+~ siasat: Terlalu banyak pembelaan | Setiap kalimat Dimas terdengar masuk akal sendirian. Letakkan berdampingan, dan dua di antaranya saling meniadakan.
+* [2] Anaknya demam, ia menjaganya semalaman.
+> "Itu malah cocok dengan kalimat pertama," kata seorang siswa di barisan belakang, terlalu keras. Dimas membungkuk kepadanya.
+! Menjaga anak semalaman memang sejalan dengan tidak keluar rumah. Yang dicari adalah kalimat yang mengharuskannya keluar.
+< dimas: Terima kasih kepada hadirin.
+* [5] Waktu polisi datang, ia menyerahkannya sendiri, sudah dilipat.
+> Kamu bertanya mengapa orang melipat barang yang bukan miliknya. Pertanyaan yang bagus. Jawaban Dimas lebih bagus: "Karena ia rapi, Yang Mulia."
+! Itu kejanggalan, tetapi masih bisa dijelaskan. Pertentangan yang sebenarnya tidak bisa dijelaskan dengan cara apa pun.
+< dimas: Jepitannya juga rapi, ingat?
+* [10 l+1] Baju-baju itu ia temukan di jalan, sepulang dari warung.
+> Kamu hanya bertanya bagaimana caranya pulang dari warung tanpa keluar rumah. Dimas menoleh ke kursinya. Kursinya tidak membantu.
+! Dua keterangan yang saling bertentangan tidak bisa sama-sama dipercaya. Hakim menilai persesuaian antara satu keterangan dan keterangan lainnya.
+< dimas: (duduk) Warungnya... dekat sekali, Yang Mulia.
+widyaiswara: Majelis punya satu pertanyaan. Penuntut umum, seberapa yakin Saudara bahwa kursi ini bersalah?
+?d [Pertanyaan majelis] Pak Subroto bertanya seberapa yakin kamu. Apa jawabanmu?
+~ ujian: Keyakinan yang bisa dikoreksi | Majelis tidak sedang menawar angka. Majelis ingin tahu apakah kamu masih bisa berubah pikiran kalau buktinya berubah.
+* [10 #akui i+2] Yakin, selama tiga bukti tadi berdiri. Kalau runtuh, saya sendiri yang minta ia bebas.
+> Pak Subroto menutup buku nilainya. "Dua puluh tahun saya bertanya begitu," katanya. "Yang menjawab dengan syarat masih bisa dihitung dengan jari."
+! Penuntut umum mewakili negara, bukan pihak yang harus menang. Bila perbuatan tidak terbukti di sidang, ia dapat menuntut bebas.
+< you: Saya yakin kepada buktinya, Yang Mulia. Bukan kepada saya.
+* [3 #gertak] Seratus persen. Penuntut umum yang ragu di depan majelis tidak pantas berdiri di tempat ini.
+> "Seratus persen," ulang Pak Subroto sambil menulis angkanya. "Kalau begitu Saudara tidak memerlukan majelis."
+! Kepastian mutlak terdengar kuat, tetapi membuat orang berhenti memeriksa dirinya sendiri. Yang dibutuhkan hakim adalah alasannya.
+< dimas: Saya cuma sembilan puluh, Yang Mulia. Dan saya yang membelanya.
+* [5 #hukum] Keyakinan itu urusan majelis, Yang Mulia. Tugas saya hanya menghadapkan alat buktinya.
+> Jawaban yang aman dan benar. Pak Subroto menunggu sebentar, kalau-kalau masih ada lanjutannya.
+! Hakim memang memutus berdasarkan alat bukti dan keyakinannya. Tetapi penuntut umum juga tidak boleh menuntut orang yang menurut dirinya sendiri tidak terbukti bersalah.
+< widyaiswara: Kalau Saudara sendiri tidak yakin, buat apa Saudara membawanya kepada saya?
+widyaiswara [?semu_menang]: Putusannya: kursi ini bersalah. (menoleh kepada Dimas) Dan penasihat hukumnya dihukum mengembalikan toga saya dalam keadaan disetrika.
+widyaiswara [!semu_menang]: Putusannya: kursi ini bebas. (menunggu kelas selesai bersorak) Di sini boleh, Penuntut Umum. Di sini cuma kursi. Pulanglah, dan hitung di kalimat mana ia lolos.
+dimas [?dimas_izin]: (melipat toga) Ibu saya sudah boleh pulang dari rumah sakit. Ia menitip salam untuk teman saya yang merepotkan.
+dimas [!dimas_izin]: (melipat toga) Ibu saya sudah boleh pulang dari rumah sakit. Katanya saya kurusan. (diam sebentar) Saya belum cerita soal malam itu.
+
 === 1002 | Nak Jaksa
 @place Kejari di Ibu Kota · Ruang Seksi Tindak Pidana Umum
 @time Tahun 0 · Bulan ke-11
@@ -1260,7 +1361,7 @@ you: Kalau dilepas, bisa bertahan?
 yosef: Makanannya getah. Ia melubangi kulit pohon dengan gigi itu. Jadi tidak.
 sari: (memegang formulir barang bukti yang masih kosong) Kolomnya cuma ada "jumlah", "berat", dan "kondisi", Pak. Yang ini kondisinya takut.
 ? Barang buktinya hidup dan sakit, sedangkan sidangnya masih sebulan lagi. Apa yang kamu putuskan?
-* [10 i+1 l+2 +kukang_dirawat +b_kardus_kukang] Titipkan ke pusat rehabilitasi dengan berita acara, foto tiap ekor, dan keterangan dokter hewan. Yang dibawa ke sidang catatannya.
+* [10 i+1 l+2 +kukang_dirawat +b_kardus_kukang] Titipkan ke pusat rehabilitasi dengan berita acara, foto, dan keterangan dokter hewan. Yang ke sidang catatannya.
 > Dua belas kukang berangkat malam itu juga, masing-masing dengan nomor di kandangnya. Sari menambah satu kolom di formulirnya dengan tulisan tangan: "dititipkan kepada yang mengerti".
 ! Barang bukti berupa satwa hidup dapat dititiprawatkan atau dilepasliarkan sesuai aturan konservasi, dengan berita acara dan dokumentasi yang cukup untuk pembuktian. Merawatnya dan membuktikannya tidak harus saling mengorbankan.
 < yosef: Biasanya saya harus berdebat dulu tiga hari, Pak.
@@ -1278,7 +1379,8 @@ sari: (memegang formulir barang bukti yang masih kosong) Kolomnya cuma ada "juml
 narrator @theo: Terdakwanya pemuda dua puluh enam tahun, pemilik toko daring "Sahabat Satwa". Penasihat hukumnya sudah berdiri sebelum dipersilakan, dan toganya, entah bagaimana, kelihatan lebih mahal daripada togamu.
 theo: Yang Mulia, klien saya pencinta binatang. Ia merawat, ia memandikan, ia mencarikan mereka keluarga baru. Kalau itu kejahatan, mari kita penjarakan semua orang yang pernah memelihara kucing.
 narrator @-: Bangku pengunjung tertawa. Salah satu hakim anggota juga, sedikit. Endah pernah bilang, kalau hakim ikut tersenyum, kamu punya waktu satu jawaban.
-?d Terdakwa digambarkan sebagai pencinta binatang. Apa jawabanmu?
+?d [Pembukaan] Terdakwa digambarkan sebagai pencinta binatang. Apa jawabanmu?
+~ siasat: Mengganti pertanyaan | Yang didakwakan adalah menjual satwa dilindungi. Theo memindahkannya menjadi "apakah orang ini membenci binatang", pertanyaan yang tidak pernah diajukan siapa pun.
 * [10 #bukti i+1] Bacakan iklannya: "Empat ratus lima puluh ribu, gigi sudah aman." Pencinta binatang tidak memasang tarif untuk itu.
 > Hakim ketua meminta halaman itu dibacakan sekali lagi. Tidak ada yang tertawa pada bacaan kedua.
 ! Unsur memperniagakan dibuktikan dari penawaran, harga, dan pengiriman. Kata-kata terdakwa sendiri lebih kuat daripada julukan dari jaksa.
@@ -1291,13 +1393,36 @@ narrator @-: Bangku pengunjung tertawa. Salah satu hakim anggota juga, sedikit. 
 > Pengunjung bertepuk tangan. Hakim ketua mengetuk meja dan mengingatkan penuntut umum bahwa yang didakwa bukan sepatu.
 ! Menyerang pribadi lawan membuang giliranmu dan membuat hakim menilai sikapmu, bukan dalilmu.
 < theo: Sintetis, Yang Mulia. Tapi terima kasih sudah memperhatikan.
+theo: Baik, ia berjualan. Tetapi dari mana ia tahu kukang itu dilindungi? Mukanya seperti boneka, Yang Mulia. Klien saya lulusan SMK mesin. Ia kira itu sejenis kucing yang malas.
+?db 2 [Yang ia tahu] Theo berkata terdakwa tidak tahu kukang itu dilindungi. Bukti mana yang membantahnya?
+# Terdakwa tahu bahwa yang dijualnya terlarang.
+= kardus-satwa | Sembilan label "kue kering" | Ditempel sendiri oleh terdakwa, satu untuk setiap kardus. | ya | Orang yang merasa barangnya sah tidak perlu menyamarkan isinya. Ia mengulanginya sembilan kali.
+= ponsel | Pesannya kepada pembeli | "Di ulasan jangan tulis kukang, ya Kak. Tulis si mata besar." | ya | Ia melarang orang menyebut nama hewannya. Larangan itu hanya masuk akal kalau ia tahu apa akibat nama itu.
+= gunting-kuku | Gunting kuku berkarat | Ditemukan penyidik di laci meja kerjanya. | tidak | Gunting itu membuktikan kekejamannya, dan akan berguna nanti. Yang sedang ditanyakan adalah pengetahuannya.
+= rekening | Mutasi rekening toko | Masuk delapan juta rupiah dalam dua bulan. | tidak | Uang masuk menunjukkan ia berjualan. Theo baru saja mengakuinya sendiri.
+= swafoto | Swafoto dengan seekor kukang | Terdakwa tersenyum, kukangnya menutup mata. | tidak | Foto itu menunjukkan ia memegangnya, bukan apa yang ia ketahui tentangnya.
+~ Orang yang tidak tahu barangnya terlarang tidak akan menyembunyikannya.
+~ siasat: Bersembunyi di balik ketidaktahuan | "Tidak tahu" terdengar manusiawi dan sulit dibantah dengan pasal. Ia dibantah dengan perbuatan yang hanya dilakukan orang yang tahu.
+* [10 i+1] Keduanya perbuatan orang yang tahu.
+> Hakim anggota membaca pesan itu, lalu menatap label kue kering, lalu membaca pesannya sekali lagi. Kata "boneka" tidak muncul lagi sampai sidang selesai.
+! Pengetahuan pelaku jarang diakui, jadi disimpulkan dari perbuatannya. Cara menyamarkan barang dan percakapan dengan pembeli termasuk petunjuk yang paling kuat.
+< you: Kucing yang malas tidak perlu nama samaran, Yang Mulia.
+* [5] Satu mengena, satu menjawab pertanyaan lain.
+> Hakim ketua memisahkan dua kertas itu. Yang satu ditaruh di depannya, yang satu dikembalikan kepada panitera.
+! Setiap bukti menjawab pertanyaannya sendiri. Yang diajukan pada saat yang salah membuat bukti di sebelahnya ikut diragukan.
+< theo: Yang satu itu saya terima. Yang satu lagi, maaf, untuk apa ya?
+* [2] Keduanya benar, tetapi bukan jawaban atas pertanyaan ini.
+> Ruangan ikut marah melihatnya. Theo menunggu sampai semuanya selesai marah, lalu bertanya sekali lagi, dengan sabar, dari mana kliennya tahu.
+! Bukti yang menggugah belum tentu bukti yang relevan. Ukurannya selalu unsur yang sedang dibantah.
+< theo: Semua itu menyedihkan, Yang Mulia. Dan tidak satu pun berkata bahwa ia tahu.
 theo: Kalaupun ada yang keliru, klien saya hanya mengetik. Ia tidak masuk hutan. Ia tidak memegang gunting. Ia tidak mengantar paketnya. Sejak kapan mengetik menjadi kejahatan?
-?d Terdakwa disebut hanya mengetik. Apa jawabanmu?
+?d [Peran] Terdakwa disebut hanya mengetik. Apa jawabanmu?
+~ siasat: Memecah perbuatan | Kejahatan dipotong-potong sampai tiap potongnya tampak biasa: mengetik, mengemas, mengantar. Yang harus diperlihatkan kembali adalah rangkaiannya.
 * [5 #hukum] Jelaskan pasal penyertaan dalam KUHP: orang yang turut serta dan yang menyuruh melakukan dipidana sebagai pelaku juga.
 > Hakim mencatat pasalnya. Theo membiarkan kata "menyuruh" lewat, lalu meminta jaksa menunjukkan kapan kliennya pernah menyuruh siapa pun.
 ! Pasal 20 KUHP mengatur pelaku, yang menyuruh, yang turut serta, dan yang menganjurkan. Aturannya ada; yang belum kamu berikan adalah faktanya.
 < theo: Disuruhnya tanggal berapa, Pak Jaksa? Pakai kalimat apa?
-* [10 #logika l+1] Bandingkan tanggalnya. Pesanan masuk tanggal tiga, penangkapan di hutan tanggal lima. Ketikannya yang membuat orang lain berangkat.
+* [10 #logika l+1] Bandingkan tanggalnya. Pesanan masuk tanggal tiga, penangkapan di hutan tanggal lima. Ketikannya yang memulai.
 > Hakim anggota yang tadi tersenyum menggambar garis waktu kecil di tepi berkasnya, lalu memandang Theo, menunggu.
 ! Urutan waktu sering lebih meyakinkan daripada istilah hukum. Pesanan yang mendahului penangkapan menunjukkan siapa yang menggerakkan rangkaiannya.
 < you: Sembilan belas ekor ini punya pembeli dulu, Yang Mulia, baru punya pemburu.
@@ -1305,8 +1430,24 @@ theo: Kalaupun ada yang keliru, klien saya hanya mengetik. Ia tidak masuk hutan.
 > Beberapa pengunjung menangis. Pertanyaan Theo tadi masih menggantung di udara ketika lampu dinyalakan lagi.
 ! Gambar yang mengharukan boleh dihadirkan, tetapi harus menjawab pertanyaan yang sedang diperdebatkan. Di sini pertanyaannya adalah peran terdakwa.
 < theo: Saya juga sedih, Yang Mulia. Tapi klien saya tetap cuma mengetik.
-theo: Terakhir, Yang Mulia. Ayahnya sakit. Ia tulang punggung keluarga. Penuntut umum boleh pandai menghitung tanggal, tetapi hukum juga harus punya hati.
-?d Terdakwa punya ayah yang sakit. Apa jawabanmu?
+theo: (berdiri tegak, kali ini kepada majelis) Izinkan saya merangkumnya. Klien saya dua puluh enam tahun dan belum pernah dihukum. Ia tidak pernah masuk ke hutan. Seluruh usahanya terbuka, tidak ada satu pun yang ia sembunyikan. Dan semua pembelinya puas.
+?dc [Temukan celahnya] Ada satu kalimat Theo yang bertentangan dengan bukti yang sudah diperiksa. Yang mana?
+~ siasat: Kalimat salah di antara yang benar | Tiga kalimat yang benar membuat kalimat keempat ikut terdengar benar. Semakin lancar rangkumannya, semakin perlu dihitung satu per satu.
+* [2] Klien saya dua puluh enam tahun dan belum pernah dihukum.
+> Catatan kepolisiannya memang bersih. Hakim ketua memintamu berhati-hati, dan Theo membungkuk sedikit kepadamu, seperti menerima hadiah.
+! Belum pernah dihukum adalah fakta yang dapat meringankan. Membantah hal yang benar merusak kepercayaan pada bantahanmu yang lain.
+< theo: Silakan dicek, Pak Jaksa. Saya ikut senang kalau diperiksa.
+* [10 l+1] Seluruh usahanya terbuka, tidak ada satu pun yang ia sembunyikan.
+> Kamu tidak berkata apa-apa. Kamu mengangkat satu kardus kosong dari meja barang bukti dan membalik labelnya ke arah majelis. Theo melihatnya, lalu duduk pelan-pelan.
+! Rangkuman lawan perlu dicocokkan dengan bukti yang sudah sah di persidangan. Satu pertentangan yang jelas lebih berharga daripada lima bantahan umum.
+< you: Kue kering, Yang Mulia. Sembilan kali.
+* [5] Semua pembelinya puas.
+> Kamu membacakan dua ulasan pembeli yang kukangnya mati dalam seminggu. Theo mengangkat bahu. Kepuasan, katanya, memang bukan unsur pidana, dan dalam hal itu ia benar.
+! Kalimat itu memang bisa dibantah, tetapi tidak menentukan. Pilih bantahan yang mengguncang unsur perbuatannya.
+< theo: Dua ulasan buruk. Toko mana yang tidak punya?
+theo: (butuh waktu untuk berdiri lagi) Terakhir, Yang Mulia. Ayahnya sakit. Ia tulang punggung keluarga. Penuntut umum boleh pandai menghitung tanggal, tetapi hukum juga harus punya hati.
+?d [Penutup] Terdakwa punya ayah yang sakit. Apa jawabanmu?
+~ siasat: Memakai yang benar untuk menutupi yang lain | Ayahnya memang sakit. Siasatnya bukan di faktanya, melainkan di harapannya: bahwa kamu akan membantah hal yang benar di depan hakim.
 * [2 #tunda] Minta sidang ditunda seminggu supaya ada waktu memeriksa kebenaran cerita tentang ayahnya itu.
 > Permintaanmu ditolak. Keterangan dari rumah sakit itu rupanya sudah ada di berkasmu sejak awal, di halaman yang belum kamu baca.
 ! Penuntut umum seharusnya sudah memeriksa keadaan pribadi terdakwa sebelum menyusun tuntutan, termasuk yang meringankan.

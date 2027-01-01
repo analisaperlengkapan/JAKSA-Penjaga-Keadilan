@@ -7,6 +7,7 @@
 marsh | Helena Marsh | HM | Duta Besar Federasi Arvena | Dubes Arvena | #c9c2d6 | long pale suit | Menyebut ancaman sebagai "kekhawatiran yang bersahabat".
 vasq | Teodor Vasq | TV | Duta Besar Republik Sorin | Dubes Sorin | #b9c7b0 | suit short grey | Selalu membawa hadiah, dan hadiahnya selalu bernomor seri.
 delaine | Marcus Delaine | MD | Jaksa Agung Saint Corvin | Jaksa Agung Saint Corvin | #d3c4a6 | suit grey | Negaranya kecil, kantornya kecil, rahasianya besar.
+delegasi | Sera Tavake | ST | Delegasi Kepulauan Olua | Delegasi Olua | #9db7b0 | grey curly | Negaranya lebih kecil daripada sebuah kecamatan. Ia selalu datang paling pagi.
 varga | Ilse Varga | IV | Ketua Komisi Persiapan Otoritas Integritas Global | Ketua Komisi Persiapan | #e0d6c8 | bun grey glasses pale | Ruangan selalu hening sebelum ia mulai bicara, dan ia tidak pernah perlu memintanya.
 lelaki | Lelaki Bertopi | ? | Menunggu di lobi hotel | Tak Dikenal | #6d6a63 | cap | Tahu nomor kamarmu tanpa pernah bertanya.
 makam | Penjaga Makam | PM | Penjaga TPU Bandar Karya | Penjaga Makam | #7f8b96 | cap mustache | Menyapu lebih banyak daun daripada yang jatuh, supaya punya alasan untuk mendengarkan.
@@ -428,6 +429,7 @@ maya: Dari berkas kita, Pak. (menutup buku acaranya) Yang belum pernah kita kiri
 @bg server
 @focus Kecerdasan buatan dalam penegakan hukum: asas praduga tak bersalah, perlindungan data, dan kedaulatan.
 @note Varga mengundangmu ke demonstrasi tertutup sistem penilai integritas bernama LUMEN.
+@debat varga | para tamu demonstrasi | varga_diragukan
 narrator: Ruang demonstrasi gelap, hanya diterangi layar melengkung. Di layar, wajah-wajah pejabat dari banyak negara, masing-masing dengan angka di bawahnya. Hijau, kuning, merah.
 varga: LUMEN memprediksi korupsi dengan akurasi delapan puluh tujuh persen. Ia membaca transaksi, komunikasi, pola perjalanan, bahkan perubahan nada suara. Ia tidak lelah, tidak bisa disuap, dan tidak punya keluarga untuk diancam.
 varga: Ia belajar dari jaksa terbaik dunia. Dari berkas-berkas Anda, Bapak Jaksa Agung. Setiap berita acara yang rapi sejak Waringin. Kami berutang banyak kepada Anda.
@@ -438,6 +440,93 @@ varga: Tentu ada beberapa. Secara statistik, tidak bermakna.
 narrator @varga: Ia mengatakannya dengan lembut. Kamu mencoba membayangkan seperti apa wajah orang yang secara statistik tidak bermakna.
 narrator @arifin @layar: Di layar, satu wajah yang kamu kenal: Presiden Arifin Dirgantara. Angkanya merah. Di bawahnya: "Risiko tinggi. Rekomendasi: intervensi." Kamu bertanya dari mana LUMEN mendapat datanya. Varga membenarkan letak kacamatanya dan membiarkan pertanyaan itu lewat.
 narrator @- [?b_lumen_kode]: Kamu tidak perlu jawabannya. Berkas kerja Bagas sudah memberitahumu: Proyek Cermin, delapan puluh juta orang Indonesia, dan Arsip Merah.
+narrator @varga: Lampu dinyalakan separuh. Ternyata kamu bukan satu-satunya tamu. Di kursi-kursi berlengan duduk delegasi dari sebelas negara, sebagian besar dari negara yang namanya harus dieja dulu kepada petugas bandara.
+varga: Bapak Jaksa Agung tampak belum yakin. Saya senang. Orang yang cepat yakin jarang berguna. Silakan, di depan semua orang saja. Apa yang dimiliki seorang hakim manusia yang tidak dimiliki LUMEN? Hakim bisa disuap. LUMEN tidak punya saku.
+?d [Tidak punya saku] Varga berkata mesin tidak bisa disuap. Apa jawabanmu?
+~ siasat: Menyembunyikan tangan di belakang mesin | Mesin memang tidak punya saku. Orang yang memilihkan pelajarannya punya. Cari tangan manusianya.
+* [5 #logika] Hakim yang disuap hanya merusak satu perkara. Mesin yang keliru merusak semuanya sekaligus.
+> Dua delegasi menulis. Varga menerima perbandingan itu, lalu menambahkan bahwa mesin juga bisa diperbaiki sekaligus, semuanya, dalam satu malam.
+! Skala kesalahan adalah alasan yang baik. Tetapi ia belum menyentuh klaim bahwa mesin bebas dari pengaruh orang.
+< varga: Coba perbaiki semua hakim dalam satu malam, Bapak.
+* [10 #tanya i+1] LUMEN belajar dari putusan yang dipilihkan orang. Siapa orangnya, dan siapa yang membayarnya?
+> Varga menyebut kata "kurator" dan "independen". Seorang delegasi di barisan depan bertanya apakah kuratornya punya nama. Varga menjawab bahwa itu demi keamanan mereka. Di ruangan itu beberapa orang mulai melihat ke sekeliling.
+! Sistem otomatis membawa pilihan pembuatnya: data apa yang dimasukkan, apa yang dibuang, dan kesalahan mana yang dianggap wajar. Pertanyaan tentang penyusunnya adalah pertanyaan tentang kemandiriannya.
+< you: Jadi sakunya ada, Doktor. Hanya tidak di mesinnya.
+* [2 #rasa] Hakim punya hati nurani, dan nurani tidak akan pernah bisa diajarkan kepada mesin mana pun.
+> Beberapa delegasi bertepuk tangan. Delegasi yang lain, dari negara yang hakimnya baru ditangkap bulan lalu, tidak.
+! Nurani hakim berharga, tetapi bukan jaminan. Yang membuat hakim bisa dipercaya adalah alasannya tertulis dan putusannya bisa dibanding.
+< varga: Nurani. Ya. Berapa persen akurasinya?
+varga: Anda khawatir soal pelajarannya. Saya bisa menenangkan Anda. LUMEN hanya belajar dari yang sudah diuji: putusan pengadilan Anda sendiri. Apa yang lebih adil daripada itu?
+?db 2 [Pelajaran yang keliru] Varga berkata mesinnya belajar dari putusan yang sudah teruji. Dua contoh mana yang membantahnya?
+# LUMEN ikut menghafal kesalahan pengadilan, lalu menganggapnya kebenaran.
+= putusan-lama | Putusan yang sudah dibatalkan | Mahkamah Agung membebaskan orangnya. Di LUMEN ia masih tercatat bersalah. | ya | Pengadilan mengoreksi dirinya sendiri, dan mesinnya tidak ikut. Ini pelajaran yang sudah dicabut tetapi masih dihafalkan.
+= kode | Bobot kata "mengaku" | Terdakwa tanpa advokat lebih sering mengaku. Skornya lebih merah. | ya | Mesin itu mengira kemiskinan adalah tanda kesalahan, karena dulu pengadilannya juga begitu.
+= server-bukti | Daya komputernya | Setara listrik sebuah kota kecil. | tidak | Mahal dan boros, tetapi tidak membuktikan pelajarannya keliru.
+= dosir | Skor merah untuk Presiden | Tampil di layar selama demonstrasi. | tidak | Kamu diangkat olehnya. Membelanya di sini akan terdengar persis seperti yang mereka sangka.
+= peta-dunia | Jumlah bahasa | Seratus dua belas bahasa, dengan satu logat. | tidak | Itu kesan tentang pembuatnya, bukan bukti tentang datanya.
+~ Cari putusan yang salah, tetapi tetap dipakai mengajar.
+~ siasat: Meminjam wibawa pengadilanmu | Kalau kamu meragukan datanya, kamu tampak meragukan pengadilanmu sendiri. Jawabannya: pengadilan berharga justru karena bisa mengoreksi.
+* [10 i+2] Yang sudah dibatalkan, dan yang mengaku karena sendirian.
+> Kamu meminta operator mengetikkan satu nomor perkara lama. Layar menampilkannya: BERSALAH, bobot penuh. Lalu kamu membacakan tanggal pembatalannya. Operator itu menoleh kepada Varga, dan layarnya dipadamkan demi "pemeliharaan".
+! Sistem yang dilatih dari putusan lama mewarisi kekeliruannya. Koreksi melalui upaya hukum harus ikut masuk, kalau tidak, orang yang sudah dibebaskan dihukum lagi oleh arsip.
+< you: Pengadilan kami pernah keliru, Doktor. Bedanya, pengadilan kami pernah mengaku.
+* [5] Satu tentang pelajarannya, satu tentang yang lain.
+> Varga menjanjikan pemeriksaan untuk yang satu, dengan nomor tiket. Untuk yang lain ia menyediakan brosur.
+! Ia akan selalu lebih suka membahas hal yang ada brosurnya. Pilih bukti yang tidak menyisakan pilihan itu.
+< varga: Nomor tiket Anda empat puluh satu ribu dan seterusnya.
+* [2] Keduanya tidak menyentuh pelajarannya.
+> "Jadi keberatan Anda soal listrik," kata Varga, dan seorang delegasi tertawa, tanpa niat buruk.
+! Kritik yang melenceng membuat kritik yang benar terdengar sama ringannya.
+< varga: Saya akan meminta mereka mematikan lampunya.
+varga: (menyalakan kembali layarnya) Biarkan hasilnya yang berbicara. Dalam uji coba, hampir semua orang yang kami beri merah, ketika diperiksa, memang ditemukan sesuatu. Hampir semua, Bapak-bapak, Ibu-ibu. Itu bukan ramalan. Itu bukti.
+?d [Memang ditemukan sesuatu] Varga berkata yang merah selalu terbukti. Apa jawabanmu?
+~ siasat: Menemukan hanya di tempat yang dicari | Lampunya diarahkan ke satu kamar, lalu ia melaporkan bahwa debu hanya ada di kamar itu. Tanyakan kamar yang lain.
+* [10 #logika l+1] Yang hijau pernah diperiksa? Kalau semua orang digeledah, di rumah siapa kita tidak akan menemukan sesuatu?
+> Varga membuka mulut, lalu melihat ke layar, seolah jawabannya ada di sana. Jawabannya tidak ada di sana. Delegasi berambut keriting di barisan belakang menulis satu kata dan melingkarinya: HIJAU.
+! Kalau hanya orang berskor merah yang diperiksa, pelanggaran hanya akan ditemukan pada mereka. Angka seperti itu membuktikan ke mana penyidik melihat, bukan siapa yang bersalah.
+< varga: Memeriksa yang hijau... tidak efisien.
+< you: Persis. Jadi kita tidak pernah tahu.
+* [5 #hukum] Ingatkan bahwa menemukan sesuatu belum berarti bersalah. Yang menentukan adalah putusan pengadilan.
+> Benar, dan semua orang setuju, termasuk Varga. Ia bahkan mengutipmu di layar berikutnya, dengan huruf miring.
+! Praduga tak bersalah memang berlaku. Tetapi kekeliruan dalam cara menghitungnya belum terlihat oleh para tamu.
+< varga: Tentu. Kami hanya membantu mencarikan siapa yang perlu diputus.
+* [1 #gertak] Katakan bahwa "sesuatu" itu pasti mereka sendiri yang menaruhnya di sana sebelum pemeriksaan.
+> Ruangan itu menahan napas, menunggu buktinya. Kamu menunggu juga.
+! Tuduhan rekayasa tanpa bukti di forum internasional merugikan negaramu sendiri, sekalipun kelak terbukti benar.
+< varga: Itu tuduhan yang berat, Bapak. Anda punya dokumennya?
+varga: Saya tahu apa yang mengganggu Anda. Datanya. Mari saya luruskan. LUMEN tidak menyimpan data pribadi siapa pun. Ia hanya belajar, lalu lupa. Semuanya diperoleh menurut hukum negara tuan rumah kami. Dan siapa pun yang keberatan boleh mengirim surat, lalu data orang itu akan kami hapus.
+?dc [Temukan celahnya] Dua kalimat Varga tidak bisa tinggal di mesin yang sama. Kalimat mana yang membongkar yang pertama?
+~ siasat: Jaminan yang bertumpuk | Setiap jaminan dimaksudkan untuk menenangkan. Bacalah sebagai petunjuk pemakaian, dan cari langkah yang mustahil.
+* [5] Semuanya diperoleh menurut hukum negara tuan rumah kami.
+> Kamu bertanya bagaimana dengan hukum negara pemilik datanya. Varga menjawab dengan nama tiga perjanjian internasional, dan dua di antaranya memang ada.
+! Pertanyaannya penting dan akan kembali nanti. Di sini ia masih bisa berlindung di balik perjanjian. Kalimat yang lain tidak memberinya tempat berlindung.
+< varga: Kami punya sebelas penasihat hukum, Bapak. Mereka jarang sepakat, tetapi soal ini sepakat.
+* [2] Ia hanya belajar, lalu lupa.
+> "Seperti murid saya dulu," kata Varga, dan seluruh ruangan tersenyum. Kamu ikut tersenyum, dan giliranmu habis.
+! Itu kalimat yang dibahasnya dengan nyaman. Ujilah janji itu dengan janji lainnya.
+< varga: Murid yang baik, sebetulnya. Hanya lupa.
+* [10 l+2] Siapa pun yang keberatan boleh mengirim surat, lalu data orang itu akan kami hapus.
+> Kamu bertanya bagaimana cara menghapus sesuatu yang tidak disimpan. Varga membetulkan letak kacamatanya. Ia melakukannya sekali lagi beberapa detik kemudian, padahal kacamatanya tidak bergerak.
+! Janji menghapus data seseorang hanya mungkin dipenuhi kalau datanya disimpan dan bisa dikenali. Dua jaminan itu saling meniadakan.
+< you: Saya ingin mengirim surat itu malam ini juga, Doktor. Delapan puluh juta lembar. Alamatnya ke mana?
+delegasi: (dari barisan belakang) Boleh saya bertanya? Bukan kepada Doktor Varga. Kepada Bapak. Kalau datanya dibersihkan, kesalahannya diperbaiki, dan semua yang Bapak sebut tadi dibereskan... apakah Bapak akan menerimanya?
+?d [Pertanyaan dari Olua] Delegasi kecil itu bertanya apakah kamu menolak mesinnya, atau hanya kesalahannya. Apa jawabanmu?
+~ ujian: Batas yang tetap berlaku ketika mesinnya sempurna | Kalau keberatanmu hanya soal kesalahan, suatu hari kesalahannya akan habis. Apa yang masih akan kamu tolak pada hari itu?
+* [2 #gertak l-1] Tidak akan pernah. Mesin tidak punya tempat di dekat hukum, sebaik apa pun ia dibuat.
+> Delegasi itu mengangguk pelan. Di negaranya, pengadilan hanya punya satu komputer, dan ia sedang memperjuangkan yang kedua.
+! Menolak semua teknologi membuat keberatan yang masuk akal terdengar seperti ketakutan. Yang perlu dijaga adalah siapa yang memutuskan.
+< varga: Bapak datang ke sini naik pesawat, bukan?
+* [10 #akui i+2 l+1] Sebagai surat kaleng, ya. Surat kaleng boleh membuat saya memeriksa. Ia tidak boleh membuat saya menghukum.
+> Delegasi itu menulisnya dalam bahasanya sendiri. Kalimatnya lebih pendek daripada kalimatmu. Ia menutup bukunya dan, untuk pertama kali hari itu, tersenyum.
+! Hasil sistem otomatis dapat menjadi petunjuk awal yang harus diuji manusia. Keputusan yang menentukan nasib orang harus diambil oleh orang yang bisa ditanyai dan dikoreksi.
+< you: Perkara pertama saya yang besar dimulai dari sepucuk surat kaleng, Ibu. Saya berterima kasih kepada pengirimnya. Saya tetap harus mengukur jalannya sendiri.
+* [5 #tunda] Itu keputusan pemerintah saya, Ibu. Saya perlu membicarakannya dulu di Jakarta.
+> Jawaban yang tertib. Delegasi itu berkata ia mengerti. Ia sudah mendengar jawaban yang sama dari sebelas orang, katanya, dan semuanya sopan.
+! Sikap resmi memang keputusan pemerintah. Tetapi prinsip bahwa manusia yang memutuskan bisa dijelaskan oleh Jaksa Agung dari tugasnya sendiri.
+< delegasi: Kalau Jakarta sudah menjawab, maukah Bapak menulis kepada saya?
+narrator @varga [?varga_diragukan]: Para tamu keluar lebih lambat daripada ketika mereka masuk. Tidak ada yang mengambil brosur. Varga menunggu sampai pintu tertutup.
+narrator @varga [!varga_diragukan]: Para tamu keluar sambil membawa brosur. Tiga di antaranya menanyakan harga. Varga menunggu sampai pintu tertutup.
+varga: Nah. Tinggal kita berdua. Sekarang bolehkah saya mendengar sikap resmi Anda?
 ? Bagaimana sikapmu terhadap LUMEN?
 * [10 i+3 l+2 t+5 +b_lumen_data +lumen_ditolak] Nyatakan keberatan: data warga diolah tanpa dasar, dan algoritma tidak boleh menggantikan pembuktian. Minta datanya dihapus.
 > Varga mendengarkan keberatanmu sampai selesai. "Anda menolak mesin yang dibangun dari tangan Anda sendiri." "Saya menolak mesin yang tidak bisa diadili," jawabmu. Ia mencatat sesuatu di buku kecil. Senyumnya sudah tidak ada.

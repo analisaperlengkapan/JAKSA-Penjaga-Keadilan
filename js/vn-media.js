@@ -95,7 +95,7 @@
     [/Istana Wakil|Ruang Kerja (Presiden|Mensesneg)/, 'istana-malam'],
     [/Istana/, 'istana', 'istana-malam'],
     [/Pleno|Konferensi Tingkat|Forum Integritas Global · Jenewa/, 'pleno'],
-    [/Ruang Tunggu Pimpinan|Ruang Tunggu$|Ruang Tamu Direktur/, 'ruang-tunggu'],
+    [/Ruang Tunggu Pimpinan|Ruang Tunggu$|Ruang Tamu Direktur|Ruang Tamu Menteri/, 'ruang-tunggu'],
     // Ruang kerja menurut fungsinya.
     [/Kepulauan Sagara.*Pemeriksaan/, 'periksa'],
     [/Kepulauan Sagara/, 'sagara-siang', 'sagara-malam'],
@@ -278,7 +278,7 @@
     harun: wear({ 'harun-sipil': [1452] }),
     johan: wear({ 'johan-tahanan': [4404] }),
     reza: wear({ 'reza-2': [2406] }), // sesudah tidak lagi menjabat Kepala Seksi Intelijen
-    dimas: wear({ 'dimas-capeg': [1100], 'dimas-calon': [1001, 1002, 1003], 'dimas-5': [4251, 4202, 4203, 4204, 'sahabat_dilindungi'] }), // ditahan sesudah malam di atap
+    dimas: wear({ 'dimas-capeg': [1100], 'dimas-calon': [1001, 1004, 1002, 1003], 'dimas-5': [4251, 4202, 4203, 4204, 'sahabat_dilindungi'] }), // ditahan sesudah malam di atap
     wibisono: wear({ 'wibisono-rawat': [2304] }),
     teddy: wear({ 'teddy-tahanan': [4304, 'palu_dibeli'] }),
     heru: wear({ 'heru-sipil': [4404] }),

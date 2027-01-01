@@ -20,10 +20,15 @@
   // penandanya. ID ikut isi, jadi jejak lama diarahkan ke ID yang sekarang.
   // - 1100: pagi pelantikan menjadi pagi keberangkatan ke Badiklat (pelantikan pindah ke 1003).
   // - 4401: penonaktifan menjadi pembebastugasan sementara (PP 46/2026).
+  // - Sisanya: jumlah tahun, jabatan, dan jam yang dicocokkan dengan garis waktu cerita.
   var RENAMED = {
     fbbf69e5a7: '301fb3e9a7',
     daea5cf102: 'a82cf19514', d405f50f24: '6c2777c07b', '3f5510d5c3': 'ee72866cba', '243a8048ca': 'd0b56b1b81',
-    '97f14bc7cc': '7ae05eba08'
+    '97f14bc7cc': '7ae05eba08',
+    'e64aad07f7': 'da969c571f', 'def00ae49c': '72e53b92bc', 'e19107ca93': '20c99f083f', 'f0cc675437': '6465e28a55',
+    '57125d3cef': '6f839f3203', '0c3097d6aa': '0022b22bd3', '027264e9dc': '0e8ebff5aa', '61ef915c74': '56c5a91f7e',
+    '14c6e9a428': '94a523a2ae', '197e0c8365': '8bb6177c13', '8d28bbfe78': '1014e476aa', '158f942f00': '0c5f78e6aa',
+    '3b65094ac9': 'd830f1e9c0', '1a5da6f856': '70a8a07487', '5ef06bd3b4': '2ce2fe30cb', '5459f954a2': 'ae23a183ff'
   };
   // Sidik aturan 4401 ikut bergeser karena ID opsinya; akibat setiap pilihannya sama. Bab 1100
   // sengaja tidak ada di sini: adegannya berubah, jadi pemain di dalamnya mengulang bab itu.

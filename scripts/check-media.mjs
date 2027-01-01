@@ -35,7 +35,7 @@ M.sagaCover.filter(Boolean).forEach((k) => use(M.sceneUrl(k), 'sampul saga'));
 for (const c of D.chapters) {
   for (const k of new Set(['you', ...beatsOf(c).flatMap((b) => [b.who, b.show]).filter((w) => D.cast[w])])) use(M.faceUrl(M.face(k, c)), `tokoh ${k} di bab ${c.id}`);
   for (const b of beatsOf(c)) for (const k of ['you', b.who, b.show]) if (b.place && (k === 'you' || D.cast[k])) use(M.faceUrl(M.face(k, c, null, b.place)), `tokoh ${k} di bab ${c.id}, ${b.place}`);
-  if (c.debate) for (const k of ['you', c.debate.foe]) for (const q of c.choices.filter((x) => x.debate)) use(M.thumbUrl(M.face(k, c, null, q.place)), `pengukur debat bab ${c.id}`);
+  if (c.debate) for (const k of ['you', c.debate.foe]) for (const q of c.choices.filter((x) => x.debate)) use(M.faceUrl(M.face(k, c, null, q.place)), `pengukur debat bab ${c.id}`);
   if (M.face('you', c) === 'you' && !/· Yuana Wira Jaksa ·/.test(c.echelon)) problems.push(`bab ${c.id}: jabatan "${c.echelon}" belum punya potret`);
 }
 for (const [where, b] of [...D.endings.flatMap((e) => e.epilogue.map((x) => [`akhir ${e.id}`, x])), ...D.callbacks.map((x) => ['epilog bersama', x])]) {

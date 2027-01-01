@@ -283,6 +283,7 @@ tono [?b_buku_kas_tono]: Pak Jaksa. Kalau suatu hari Bapak bertemu Pak W, ingat 
 @bg court
 @focus Dakwaan subsidiaritas dalam perkara korupsi, pemeriksaan notaris, dan uang pengganti.
 @note Hitungan kerugian negara dan berkasnya memakan waktu lebih dari setahun. Kini Seno dan Tono disidangkan di Pengadilan Tipikor. Notaris Wibisono dipanggil sebagai saksi dan berlindung di balik rahasia jabatan. Pemanggilan notaris untuk proses peradilan memerlukan persetujuan Majelis Kehormatan Notaris.
+@debat hadi | majelis hakim | seno_terbantah
 narrator: Pengadilan Tipikor di ibu kota provinsi berbau lantai baru dan pendingin ruangan yang terlalu dingin. Seno duduk dengan jas biru tua, tenang seperti sedang menunggu rapat tender.
 hadi: Kita bertemu lagi, Jaksa {nama}. Arisan, sekarang jalan desa. Waringin kota kecil, ya? Saya membela Saudara Seno.
 narrator: Hadi Prasetyo menyalamimu dengan genggaman yang terlalu lama. Di belakangnya, di bangku pengunjung, seorang lelaki beruban berkacamata tersenyum ramah kepada semua orang.
@@ -320,6 +321,92 @@ narrator: Bangku pengunjung tertawa. Salah satu hakim anggota ikut tersenyum. Ru
 > Wibisono membungkuk kepada majelis, kepadamu, dan kepada petugas keamanan. Ia meninggalkan ruangan tanpa satu kalimat pun yang bisa dikutip darinya.
 ! Bukti surat memang bisa berdiri sendiri. Melepaskan saksi yang mengetahui asal-usul dokumen berarti kehilangan kesempatan mendengar siapa yang menyusunnya.
 < wibisono: Terima kasih, Pak Jaksa. Jarang ada yang menghargai waktu orang tua.
+@place Pengadilan Tipikor pada PN Bandar Karya
+@time Dua minggu kemudian · Sidang terakhir sebelum tuntutan
+hadi: Yang Mulia, sebelum Penuntut Umum menyebut angka, izinkan saya menyebut orangnya. Semua laporan jalan itu ditandatangani Kepala Desa. Semuanya distempel Sekretaris Desa. Klien saya menerima perintah kerja, lalu bekerja. Sejak kapan tukang bertanggung jawab atas surat tuan rumah?
+?d [Surat tuan rumah] Hadi menaruh semua kesalahan di kantor desa. Apa jawabanmu?
+~ siasat: Menunjuk orang yang sudah duduk di sebelahnya | Kesalahan orang lain itu nyata, jadi terdengar seperti pembebasan. Tunjukkan bagian mana yang hanya bisa dikerjakan kliennya.
+* [5 #hukum] Jelaskan bahwa orang yang turut serta dalam tindak pidana dipidana juga, siapa pun yang meneken suratnya.
+> Hakim ketua mengangguk. Hadi juga, sambil bertanya dengan sabar di mana turut sertanya.
+! Aturan penyertaan dalam KUHP memang menjangkau orang yang turut serta. Dalil itu baru berarti sesudah perbuatannya ditunjukkan.
+< hadi: Saya setuju dengan pasalnya. Saya sedang mencari orangnya.
+* [10 #bukti i+1] Faktur kliennya dicetak di printer kantor desa. Tuan rumah tidak biasa mencetak tagihan tamunya.
+> Sari menaruh dua lembar kertas di meja majelis, dan hakim anggota menerawangnya ke arah lampu. Dua sentimeter dari tepi kanan. Seno membetulkan kancing jasnya.
+! Persamaan cacat cetak menunjukkan dua dokumen berasal dari mesin yang sama. Di sini ia menunjukkan kerja sama antara penagih dan yang ditagih.
+< hadi: (menerawang lembar yang sama, lama) Printer desa memang sering dipinjam, Yang Mulia.
+* [2 #gertak] Ingatkan Hadi bahwa kliennya duduk di kursi terdakwa, dan kursi itu tidak diberikan kepada tukang.
+> Hadi menuliskannya kata demi kata. "Di kursi itu juga duduk orang yang belum terbukti bersalah, Saudara Penuntut Umum."
+! Terdakwa wajib dianggap tidak bersalah sebelum ada putusan berkekuatan hukum tetap. Statusnya bukan argumen.
+< hakim: Saya ingatkan Penuntut Umum. Silakan kepada buktinya.
+hadi: Baik. Sekarang jalannya. Penuntut Umum selalu menyebut enam ratus meter, seolah enam ratus meter itu tidak ada. Jalannya ada, Yang Mulia! Itu tahap pertama. Sisanya akan dikerjakan klien saya sesudah panen.
+?db 2 [Tahap pertama] Hadi berkata sisanya masih akan dikerjakan. Dua bukti mana yang membantahnya?
+# Menurut surat-suratnya sendiri, tidak ada lagi yang akan dikerjakan.
+= formulir | Berita acara serah terima | "Pekerjaan selesai seratus persen." Ada tanda tangan Seno. | ya | Ia sendiri menyatakan jalannya sudah selesai. Pekerjaan yang sudah selesai tidak punya tahap kedua.
+= faktur | Faktur beton untuk dua ribu meter | Dicap LUNAS pada bulan Agustus. | ya | Ia sudah menagih dan menerima uang untuk seluruh panjangnya. Uangnya tidak menunggu panen.
+= meteran | Hasil pengukuran lapangan | Enam ratus meter, diukur tiga kali. | tidak | Hadi tidak membantah panjangnya. Ia baru saja menyebutnya sendiri.
+= aspal | Contoh beton dari lokasi | Tebalnya kurang empat sentimeter. | tidak | Ini soal mutu. Berguna, tetapi tidak menjawab apakah pekerjaannya masih berjalan.
+= foto-lapangan | Foto ujung jalan | Seekor kerbau berdiri di tempat meter ke-601. | tidak | Foto itu membuktikan jalannya berhenti. Hadi berkata berhentinya sementara.
+~ Yang dibantah adalah kata "akan". Cari surat yang berkata "sudah".
+~ siasat: Mengubah yang hilang menjadi yang belum | "Belum selesai" jauh lebih ringan daripada "tidak pernah dikerjakan". Bandingkan dengan apa yang ditulis kliennya ketika menagih.
+* [10 i+1] Menurut kertasnya sendiri, jalan itu sudah selesai.
+> Hakim ketua membacakan "seratus persen" itu dua kali, yang kedua sambil memandang Seno. Hadi membuka buku catatannya, dan tidak menulis apa-apa.
+! Pernyataan yang ditandatangani terdakwa sendiri ketika menagih pembayaran lebih berbobot daripada penjelasan yang baru muncul di sidang.
+< you: Yang Mulia, jalan itu sudah selesai dua kali. Sekali di kertas, sekali di rekening. Di sawahnya belum.
+* [5] Satu menjawab, satu mengulang yang sudah diakui.
+> Hadi memilih yang kedua, mengucapkan terima kasih, dan berbicara enam menit tentang musim panen.
+! Bukti tentang hal yang tidak dibantah memberi lawan tempat bersembunyi.
+< hadi: Enam ratus meter. Kita sepakat. Sudah dua kali saya sepakat hari ini.
+* [2] Keduanya tidak membantah kata "akan".
+> "Persis," kata Hadi. "Belum selesai." Hakim anggota termuda mencatat kalimat itu, dan kamu melihatnya mencatat.
+! Kalau lawan mengakui faktanya tetapi memberi arti lain, yang harus dibantah adalah artinya.
+< hadi: Kerbaunya pun menunggu dengan sabar, Yang Mulia.
+hadi: Lalu kerugiannya. Delapan ratus dua belas juta, kata auditor. Auditor itu akuntan, Yang Mulia, bukan insinyur. Ia tidak pernah mengaduk semen seumur hidupnya. Angka itu taksiran.
+?d [Akuntan dan semen] Hadi menyebut hitungan kerugian itu taksiran orang yang tidak paham semen. Apa jawabanmu?
+~ siasat: Menyerang orangnya supaya angkanya tidak perlu dibantah | Hadi tidak menyebut angka lain. Ia hanya berkata orang ini tidak pantas menghitung.
+* [1 #rasa] Minta majelis menghormati auditor itu, yang sudah bekerja tiga bulan tanpa libur demi perkara ini.
+> Galih, di kursi ahli, terlihat sangat tidak nyaman dipuji. Hadi ikut memujinya, lalu kembali bertanya soal semen.
+! Kerja keras ahli tidak menjawab keraguan atas metodenya. Yang menjawab adalah cara menghitungnya.
+< auditor: Saya ambil libur satu hari, Yang Mulia. Supaya akurat.
+* [5 #hukum] Jelaskan bahwa lembaga pemeriksa berwenang menghitung kerugian negara, apa pun latar pendidikan auditornya.
+> Wewenangnya jelas. Hakim anggota masih mengetuk-ngetukkan pulpen di samping angka delapan ratus dua belas juta itu.
+! Kewenangan menghitung memang ada pada lembaga pemeriksa. Hakim tetap bebas menilai apakah hitungannya masuk akal.
+< hadi: Berwenang itu satu hal, Yang Mulia. Benar itu hal lain.
+* [10 #tanya l+1] Tidak perlu semen. Tanyakan berapa uang yang keluar, berapa panjang yang dibayar, dan berapa yang ada.
+> Galih menjawab dengan tiga angka dan satu pengurangan. Hakim ketua mengerjakannya sendiri di kertas buram, lalu meletakkan pulpennya. Hasilnya sama.
+! Kerugian negara harus nyata dan pasti jumlahnya, bukan perkiraan. Hitungan yang bisa diulang oleh hakim sendiri adalah hitungan yang paling sulit dibantah.
+< auditor: Saya memang belum pernah mengaduk semen, Yang Mulia. Ini cuma pengurangan.
+hadi: (tersenyum, kali ini lebih tipis) Izinkan saya menutup. Klien saya menerima uang persis sebanyak pekerjaannya, tidak lebih satu rupiah pun. Ia tidak pernah mengurus laporan desa. Kelebihan pembayarannya bahkan sudah ia sisihkan, siap dikembalikan kapan saja. Dan sampai hari ini, tidak ada satu warga pun yang mengadu kepadanya.
+?dc [Temukan celahnya] Salah satu kalimat Hadi membocorkan apa yang baru saja ia sangkal. Yang mana?
+~ siasat: Membela di dua tempat sekaligus | Ia ingin kliennya tidak bersalah, dan ingin kliennya tampak beriktikad baik. Kalimat untuk yang kedua merusak yang pertama.
+* [10 l+1] Kelebihan pembayarannya bahkan sudah ia sisihkan, siap dikembalikan kapan saja.
+> Kamu bertanya kelebihan dari apa. Hadi memandang catatannya sendiri seperti memandang orang yang baru ia kenal. Seno berbisik kepadanya, dan bisikan itu tertangkap mikrofon: "Kan Bapak yang suruh."
+! Mengakui adanya kelebihan pembayaran berarti mengakui uang yang diterima tidak sesuai pekerjaannya. Pertentangan dalam pembelaan sendiri sering lebih kuat daripada bantahan dari luar.
+< you: Kalau tidak lebih satu rupiah pun, Yang Mulia, yang disisihkan itu uang siapa?
+* [5] Ia tidak pernah mengurus laporan desa.
+> Kamu mengingatkan soal printer. Hadi berkata itu sudah dibahas, dan hakim setuju bahwa itu sudah dibahas.
+! Bantahannya benar, tetapi tidak menambah apa-apa. Cari yang baru: kalimat yang membantah dirinya sendiri.
+< hakim: Silakan maju ke hal yang lain, Penuntut Umum.
+* [2] Tidak ada satu warga pun yang mengadu kepadanya.
+> "Betul," kata Hadi. "Mereka mengadunya ke kejaksaan. Lewat surat kaleng." Bangku pengunjung tertawa, dan tawanya bukan untukmu.
+! Tidak adanya pengaduan kepada pelaku tidak membuktikan apa pun, jadi membantahnya pun tidak berguna.
+< hadi: Ada gambar burungnya, kalau tidak salah.
+hakim: Penuntut umum, satu hal dari majelis. Andaikan seluruh uang itu dikembalikan siang ini juga. Masih perlukah perkara ini diteruskan?
+?d [Pertanyaan majelis] Hakim bertanya apakah uang yang kembali menghentikan perkaranya. Apa jawabanmu?
+~ ujian: Tujuan menuntut | Hakim ingin tahu apakah kamu mengejar uangnya, orangnya, atau sesuatu yang lain. Jawaban yang terlalu lunak dan terlalu keras sama-sama salah.
+* [5 #logika] Masih, karena kalau berhenti, semua orang akan mencuri dulu dan mengembalikan hanya kalau tertangkap.
+> Alasan yang mudah dipahami. Hakim ketua menunggu dasar hukumnya, dan kamu baru teringat ketika ia sudah menutup catatannya.
+! Alasan pencegahan itu masuk akal, tetapi hakim memerlukan dasar hukumnya untuk bisa memakainya dalam putusan.
+< hakim: Saya paham maksudnya. Pasalnya?
+* [2 #tunda] Itu harus saya laporkan dulu kepada pimpinan, Yang Mulia. Majelis mohon menunggu sampai sidang berikutnya.
+> Hakim ketua memandang kalender di dinding, lalu memandangmu. "Undang-undangnya tidak perlu menunggu pimpinan Saudara."
+! Akibat hukum pengembalian kerugian sudah diatur undang-undang, dan penuntut umum harus menguasainya sebelum sidang.
+< hadi: Kami bersedia menunggu, Yang Mulia. Kami orangnya sabar.
+* [10 #hukum i+1] Masih. Mengembalikan kerugian tidak menghapus pidananya, tetapi akan saya catat sebagai hal yang meringankan.
+> Hakim anggota termuda tersenyum sebentar. Di kursinya, Seno menghitung sesuatu dengan jari, lalu berhenti menghitung.
+! Pasal 4 UU Pemberantasan Tindak Pidana Korupsi: pengembalian kerugian negara tidak menghapuskan dipidananya pelaku. Pengembalian itu dapat menjadi hal yang meringankan.
+< you: Uangnya boleh pulang siang ini, Yang Mulia. Perbuatannya sudah telanjur berangkat.
+narrator [?seno_terbantah]: Hadi mengumpulkan kertasnya lebih lambat daripada biasanya. Di bangku pengunjung, lelaki beruban berkacamata itu sudah tidak ada. Kursinya masih menghadap ke depan.
+narrator [!seno_terbantah]: Hadi menutup map dengan satu jari. Di bangku pengunjung, lelaki beruban berkacamata itu mengangguk kecil kepadanya, seperti orang yang puas dengan hidangannya.
 seno: Saya cuma kontraktor kecil, Yang Mulia. Kalau semua kontraktor kecil dipenjara, siapa yang membangun jalan desa?
 you: Enam ratus meter, Yang Mulia. Itu jawaban atas pertanyaan terdakwa.
 ? Apa yang kamu tuntut dari Seno?

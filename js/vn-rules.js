@@ -91,12 +91,13 @@
     return Math.min(miss, choice.options.length - 1);
   }
   // Keyakinan majelis dalam debat: mulai dari 50, bergerak menurut mutu argumen tiap ronde.
+  // Dalam lima ronde, tiga jawaban terbaik tanpa kesalahan besar sudah cukup; dua tidak.
   function debate(points, rounds) {
     return Math.round(clamp(points.reduce(function (v, p) {
-      return v + (p >= 10 ? 40 : p >= 7 ? 12 : p >= 4 ? 4 : -36) / rounds;
+      return v + (p >= 10 ? 45 : p >= 7 ? 14 : p >= 4 ? -6 : -38) / rounds;
     }, 50)));
   }
-  var DEBATE_WIN = 60;
+  var DEBATE_WIN = 65;
 
   /* ---------- syarat ---------- */
   // Apakah syarat (penanda dan nilai) terpenuhi pada status s. Dipakai mesin dan pemulihan

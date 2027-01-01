@@ -383,7 +383,7 @@ button.option:focus-visible { border-color: var(--gold); background: rgba(34, 58
 .card.is-on .card-pic b::after { content: "\2713"; position: absolute; inset: 0; display: grid; place-items: center; border-radius: 50%; background: var(--gold); font: 700 15px var(--sans); }
 @media (hover: hover) { .card:hover { border-color: rgba(240, 195, 90, 0.65); } }
 .cards-go { position: sticky; bottom: 0; z-index: 2; width: 100%; margin-top: 12px; min-height: 52px; box-shadow: 0 -10px 22px rgba(5, 11, 9, 0.75); }
-.cards-go:disabled { background: #2a3a34; border-color: transparent; color: #c8c5b5; opacity: 1; cursor: default; }
+.cards-go:disabled { position: static; box-shadow: none; background: #2a3a34; border-color: transparent; color: #c8c5b5; opacity: 1; cursor: default; }
 .review { display: grid; gap: 8px; margin: 0 0 14px; padding: 0; list-style: none; }
 .review li { display: grid; grid-template-columns: 92px 1fr; gap: 12px; align-items: start; padding: 8px; border-left: 4px solid var(--green); border-radius: 6px; background: rgba(255, 255, 255, 0.06); }
 .review li.is-no { border-left-color: var(--red-2); }
@@ -396,18 +396,42 @@ button.option:focus-visible { border-color: var(--gold); background: rgba(34, 58
 .review .is-missed em { color: var(--gold-2); }
 .review p { margin: 3px 0 0; color: #ddd8c6; font-size: 14.5px; line-height: 1.5; }
 
-/* Debat: dua pihak dan satu pengukur keyakinan */
-.duel { display: grid; grid-template-columns: 64px 1fr 64px; gap: 12px; align-items: center; margin: 0 0 12px; padding: 10px 12px; border: 1px solid var(--line-2); border-radius: 14px; background: linear-gradient(90deg, rgba(56, 160, 107, 0.2), rgba(9, 19, 16, 0.92) 40%, rgba(9, 19, 16, 0.92) 60%, rgba(168, 50, 31, 0.28)); }
-.duel figure { margin: 0; text-align: center; }
-.duel figure img { display: block; width: 64px; height: 64px; border: 2px solid var(--green); border-radius: 50%; background: #22352e; object-fit: cover; }
-.duel .is-foe img { border-color: var(--red-2); transform: scaleX(-1); }
-.duel figcaption { margin-top: 3px; overflow: hidden; font-size: 12.5px; font-weight: 650; text-overflow: ellipsis; white-space: nowrap; }
-.duel-mid p { display: flex; justify-content: space-between; align-items: baseline; margin: 0 0 5px; font-size: 14px; }
-.duel-mid b { color: var(--gold-2); font: 400 22px/1 var(--serif); }
-.duel-mid small { display: block; margin-top: 5px; color: var(--muted); font-size: 12.5px; line-height: 1.35; }
+/* Debat: dua pihak berhadapan dan satu pengukur keyakinan */
+.duel { position: relative; display: grid; grid-template-columns: 168px 1fr 168px; gap: 0 16px; align-items: end; margin: 0 0 12px; overflow: hidden; border: 1px solid var(--line-2); border-radius: 14px; background: linear-gradient(90deg, rgba(56, 160, 107, 0.34), rgba(9, 19, 16, 0.9) 38%, rgba(9, 19, 16, 0.9) 62%, rgba(168, 50, 31, 0.42)); }
+.duel figure { position: relative; margin: 0; }
+.duel-face { position: relative; display: block; height: 186px; overflow: hidden; }
+.duel-face img, .duel-face svg { position: absolute; top: 6px; left: -12%; width: 124%; height: auto; }
+.duel .is-foe .duel-face { transform: scaleX(-1); }
+.duel figcaption { position: absolute; right: 8px; bottom: 7px; left: 8px; overflow: hidden; padding: 2px 8px 3px; border-radius: 7px; background: rgba(5, 11, 9, 0.84); color: #d6f5e4; font-size: 14px; font-weight: 700; text-align: center; text-overflow: ellipsis; white-space: nowrap; }
+.duel .is-foe figcaption { color: #ffd9d0; }
+.duel-mid { align-self: center; min-width: 0; padding: 10px 0 8px; text-align: center; }
+.duel-mid > b { display: block; margin: 2px 0 6px; color: var(--gold-2); font: 400 32px/1.05 var(--serif); }
+.duel-round { margin: 0 0 6px; }
+.duel-round small { display: block; white-space: nowrap; color: #d2d8cf; font-size: 13.5px; }
+.duel-round strong { display: block; margin-top: 1px; font: 400 21px/1.2 var(--serif); }
+.duel-pips { display: flex; justify-content: center; gap: 6px; margin-bottom: 4px; }
+.duel-pips i { width: 11px; height: 11px; border-radius: 50%; background: rgba(255, 255, 255, 0.2); }
+.duel-pips .is-hit { background: var(--green); }
+.duel-pips .is-held { background: var(--gold); }
+.duel-pips .is-broken { background: var(--red-2); }
+.duel-pips .is-now { box-shadow: 0 0 0 2px var(--ink, #091310), 0 0 0 4px #fff7e2; }
 .duel-bar { position: relative; height: 14px; overflow: hidden; border-radius: 8px; background: linear-gradient(90deg, #a8321f, #ff8b75); }
 .duel-bar i { position: absolute; top: 0; bottom: 0; left: 0; width: var(--v, 50%); border-right: 3px solid #fff7e2; background: linear-gradient(90deg, #2c8a5a, #8ee6b6); transition: width 900ms cubic-bezier(.2, .8, .2, 1); }
-.duel-bar::after { content: ""; position: absolute; top: 0; bottom: 0; left: 60%; width: 2px; background: rgba(5, 11, 9, 0.75); }
+.duel-bar::after { content: ""; position: absolute; top: 0; bottom: 0; left: 65%; width: 2px; background: rgba(5, 11, 9, 0.8); }
+.duel-goal { text-wrap: balance; grid-column: 1 / -1; margin: 0; padding: 6px 12px 8px; border-top: 1px solid var(--line-2); background: rgba(5, 11, 9, 0.72); color: #d2d8cf; font-size: 13.5px; line-height: 1.35; text-align: center; }
+.duel-quote { position: relative; display: flex; gap: 11px; align-items: center; margin: 0 0 14px; padding: 11px 15px 12px; border: 1px solid var(--line-2); border-radius: 12px; background: rgba(238, 231, 208, 0.95); color: var(--paper-ink); }
+.duel-quote.is-foe { margin-top: 20px; }
+.duel-quote.is-foe::before { content: ""; position: absolute; top: -9px; right: 62px; width: 17px; height: 17px; background: rgba(238, 231, 208, 0.95); transform: rotate(45deg); }
+.duel-quote img { width: 46px; height: 46px; flex: none; border-radius: 50%; background: #22352e; object-fit: cover; }
+.duel-quote p { position: relative; margin: 0; font-size: 16px; line-height: 1.5; }
+.duel-quote strong { display: block; font-size: 13.5px; }
+.option.is-quote span { font-family: var(--serif); font-size: 1.06em; }
+.option.is-quote span::before { content: "\201C"; }
+.option.is-quote span::after { content: "\201D"; }
+.ploy { margin: 0 0 14px; padding: 11px 14px 12px; border: 1px solid rgba(255, 139, 117, 0.5); border-radius: 12px; background: rgba(168, 50, 31, 0.2); }
+.ploy small { display: block; color: #ffc9bd; font-size: 13px; font-weight: 650; }
+.ploy strong { display: block; margin: 1px 0 3px; font: 400 20px/1.25 var(--serif); }
+.ploy p { margin: 0; color: #ece7d6; font-size: 15.5px; line-height: 1.55; }
 .tactic { display: block; margin-bottom: 2px; color: var(--gold-2); font-size: 13px; font-style: normal; font-weight: 700; }
 .duel-wrap { position: relative; padding-top: 6px; }
 .duel-stamp { width: max-content; margin: 0 auto 12px; padding: 4px 20px 6px; border: 3px solid currentColor; border-radius: 8px; font: 400 30px/1.15 var(--serif); animation: stamp 460ms cubic-bezier(.2, 1.4, .4, 1) both; }
@@ -680,6 +704,20 @@ body[data-phase="ending"] .toast { top: auto; bottom: 18px; }
 .noscript { padding: 20px; text-align: center; }
 
 /* ---------- layar sedang & ponsel ---------- */
+/* Adu argumen di layar lebar: kedua pihak berdiri berhadapan, panel di tengah. */
+@media (min-width: 1081px) {
+  body.is-duel[data-phase="choice"] .play, body.is-duel[data-phase="outcome"] .play { padding-right: max(23vw, 270px); padding-left: max(23vw, 270px); }
+  body.is-duel[data-phase="choice"] .scene::after, body.is-duel[data-phase="outcome"] .scene::after { background: linear-gradient(90deg, rgba(5, 11, 9, 0.2), rgba(5, 11, 9, 0.78) 30%, rgba(5, 11, 9, 0.78) 70%, rgba(5, 11, 9, 0.2)); }
+  body.is-duel[data-phase="choice"] .actor, body.is-duel[data-phase="outcome"] .actor { --h: min(76vh, 860px); height: var(--h); opacity: 1; filter: none; transform: none; }
+  body.is-duel[data-phase="choice"] .actor.is-you, body.is-duel[data-phase="outcome"] .actor.is-you { left: calc(max(11.5vw, 135px) - var(--h) * 0.4); }
+  body.is-duel[data-phase="choice"] .actor.is-other, body.is-duel[data-phase="outcome"] .actor.is-other { right: calc(max(11.5vw, 135px) - var(--h) * 0.4); }
+  body.is-duel .duel { grid-template-columns: 1fr; }
+  body.is-duel .duel figure { display: none; }
+  body.is-duel .duel-mid { padding: 12px 22px 12px; }
+  body.is-duel .duel-round { display: flex; gap: 10px; align-items: baseline; justify-content: center; margin-bottom: 8px; }
+  body.is-duel .duel-round strong { margin: 0; }
+}
+
 @media (max-width: 1080px) {
   .title-cast .is-merpati { display: none; }
   .title-cast .is-you { right: -4%; }
@@ -732,8 +770,18 @@ body[data-phase="ending"] .toast { top: auto; bottom: 18px; }
   .card-text { padding: 8px 9px 10px; }
   .card-text strong { font-size: 16px; }
   .card-text small { font-size: 13px; }
-  .duel { grid-template-columns: 52px 1fr 52px; gap: 9px; padding: 9px; }
-  .duel figure img { width: 52px; height: 52px; }
+  .duel { grid-template-columns: 116px 1fr 116px; gap: 0 8px; }
+  .duel-face { height: 138px; }
+  .duel-face img, .duel-face svg { left: -16%; width: 132%; }
+  .duel figcaption { right: 4px; bottom: 5px; left: 4px; font-size: 13px; }
+  .duel-mid > b { font-size: 27px; }
+  .duel-round { position: relative; z-index: 1; margin: 0 -18px 6px; text-shadow: 0 1px 4px #05110c; }
+  .duel-round strong { font-size: 16.5px; line-height: 1.15; text-wrap: balance; }
+  .duel-pips { gap: 5px; }
+  .duel-pips i { width: 9px; height: 9px; }
+  .duel-quote { padding: 9px 12px 10px; }
+  .duel-quote p { font-size: 15px; }
+  .duel-quote.is-foe::before { right: 48px; }
   .review li { grid-template-columns: 76px 1fr; gap: 10px; }
   .find { grid-template-columns: 104px 1fr; gap: 12px; align-items: start; }
   .find strong { font-size: 18px; }
@@ -762,6 +810,7 @@ body[data-phase="ending"] .toast { top: auto; bottom: 18px; }
   .mark-sagas { font-size: 13px; }
   .log-switch { top: -14px; margin-top: -14px; }
 }
+@media (max-width: 380px) { .duel { grid-template-columns: 102px 1fr 102px; gap: 0 4px; } .duel-face { height: 122px; } }
 @media (max-height: 820px) and (min-width: 821px) {
   .title-copy { padding-top: 58px; padding-bottom: 12px; }
   .title-copy h1 { font-size: min(9vw, 14.5vh); }

@@ -574,8 +574,97 @@ narrator @-: Kamu mengenali tabel itu. Dua tahun lalu, tabel yang sama berutang 
 @focus Asas legalitas, perubahan undang-undang yang menguntungkan terdakwa, dan pemulihan bagi korban.
 @note Massa dan sebagian anggota DPRD menuntut pidana mati bagi pelaku korupsi dana bencana. Rumusan korupsi dalam KUHP baru tidak memuat pidana mati, dan status ancaman pidana mati "keadaan tertentu" dalam UU Tipikor diperdebatkan. Penuntut umum hanya menuntut pidana yang jelas diancamkan undang-undang.
 @puzzle Apa tuntutan yang paling berat sekaligus sah?
+@debat theo | majelis hakim | theo_bencana
 narrator: Di luar gedung pengadilan, spanduk-spanduk merah: "HUKUM MATI KORUPTOR BENCANA!" Di dalam, Direktur CV Tunas Logistik dan bendahara Yayasan Kasih Bunda duduk berdampingan, tanpa sekali pun saling memandang.
 narrator @- [?melinda_diperiksa]: Ny. Melinda sudah bersaksi pagi tadi, berbaju putih polos. Ia mengulang keterangannya tentang siapa yang memilihkan CV itu, kata demi kata, tetapi kali ini tanpa menyebut nama suaminya.
+theo: (berdiri, dengan toga yang masih kelihatan lebih mahal) Yang Mulia, sebelum Penuntut Umum menuntut, izinkan saya mengingatkan keadaannya. Jalan putus. Hujan belum berhenti. Orang menggali dengan tangan. Di hari seperti itu siapa yang sempat membaca aturan pengadaan? Klien saya bergerak cepat, dan sekarang kecepatannya dihukum.
+?d [Hari-hari darurat] Theo berlindung di balik keadaan darurat. Apa jawabanmu?
+~ siasat: Memakai bencana sebagai pelindung | Aturan pengadaan memang longgar dalam keadaan darurat. Theo ingin kelonggaran itu mencakup barang yang tidak pernah sampai.
+* [2 #gertak l-1] Katakan bahwa berlindung di balik bencana lebih hina daripada korupsinya sendiri, dan ia tahu itu.
+> Di luar, massa bersorak, seolah mendengarmu. Hakim ketua menunggu sorak itu selesai, lalu memintamu menjawab dalilnya.
+! Kemarahan publik bukan jawaban hukum. Hakim menilai apakah dalil lawan dibantah, bukan seberapa keras.
+< theo: Saya ikut mendengarkan, Yang Mulia. Dalilnya belum lewat.
+* [5 #hukum] Jelaskan bahwa pengadaan darurat tetap punya aturannya sendiri, lengkap dengan kewajiban mencatat.
+> Hakim anggota mencatat nomor peraturannya. Theo mengakui pencatatan kliennya buruk sekali, dan bertanya apakah tulisan tangan yang jelek termasuk korupsi.
+! Pengadaan darurat memang diatur tersendiri, dengan prosedur yang lebih ringkas dan pertanggungjawaban yang tetap wajib. Yang belum terjawab adalah kaitannya dengan barang yang hilang.
+< theo: Administrasi, Yang Mulia. Saya merasa pernah mengucapkan kata ini kepada Saudara Penuntut Umum.
+* [10 #logika i+1] Darurat boleh memotong antrean surat. Ia tidak boleh memotong jumlah tenda.
+> Ruangan hening sebentar. Hakim ketua menulis kalimat itu utuh, sampai titiknya.
+! Keadaan darurat membenarkan prosedur yang dipercepat, bukan barang yang dibayar tetapi tidak diserahkan. Memisahkan cara dari hasilnya menutup dalil itu.
+< you: Kalau tendanya sampai tanpa surat selembar pun, Yang Mulia, saya tidak akan berdiri di sini.
+theo: Tendanya ada, Yang Mulia. Masih terbungkus, di gudang. Kalau niatnya jahat, barangnya sudah tidak ada. Tenda itu tertahan karena jalannya tertutup longsor. Klien saya tidak bisa menyuruh gunung minggir.
+?db 2 [Gunung yang tidak mau minggir] Theo berkata tendanya hanya tertahan longsor. Dua bukti mana yang membantahnya?
+# Tenda itu tidak sedang menunggu jalan dibuka. Tenda itu sudah dialihkan.
+= tenda | Stiker "Tenda Perkemahan Premium" | Sudah menempel di separuh tumpukan. Label bantuannya dilepas. | ya | Barang yang sedang menunggu dikirim tidak perlu berganti nama.
+= faktur | Faktur ke sebuah resor di pegunungan | Dua ratus tenda. Tertanggal hari keenam bencana. | ya | Longsornya belum dibersihkan ketika tendanya sudah dijual. Jalan ke resor itu rupanya terbuka.
+= gps | Data GPS truk ekspedisi | Tidak keluar dari kota sampai hari ketiga belas. | tidak | Ini justru cocok dengan cerita Theo: truknya menunggu jalan. Ia akan berterima kasih kepadamu.
+= foto-lapangan | Foto longsoran di kilometer empat puluh | Tebing menutup jalan selama sembilan hari. | tidak | Longsornya nyata, dan tidak ada yang membantahnya.
+= stetoskop | Catatan petugas kesehatan | Tujuh anak, radang paru. | tidak | Ini tentang akibatnya. Yang sedang dibahas adalah ke mana tendanya akan pergi.
+~ Barang yang tertahan menunggu. Cari tanda bahwa yang ini tidak sedang menunggu.
+~ siasat: Alasan yang separuhnya benar | Longsornya ada, tanggalnya cocok, dan gudangnya memang penuh. Yang harus dibantah hanya satu kata: "tertahan".
+* [10 i+1] Namanya sudah diganti, dan sebagian sudah dijual.
+> Hakim ketua meminta tanggal faktur itu dibacakan. Hari keenam. Lalu ia meminta satu hal lagi dibacakan, tanpa menjelaskan alasannya: tanggal kematian anak yang pertama. Hari ketujuh.
+! Niat pelaku dibaca dari perlakuannya terhadap barang. Mengganti label dan menjualnya menunjukkan barang itu tidak lagi dimaksudkan untuk korban bencana.
+< you: Gunungnya memang tidak bisa minggir, Yang Mulia. Tendanya bisa.
+* [5] Satu membantah, satu malah menolongnya.
+> Theo menerima yang satu dengan dahi berkerut, dan yang lain dengan dua tangan.
+! Bukti yang cocok dengan cerita lawan akan dipakai lawan. Uji setiap bukti dengan pertanyaan: apakah ini juga benar kalau ia tidak bersalah?
+< theo: Yang ini akan saya kutip dalam pembelaan. Terima kasih.
+* [2 l-1] Keduanya cocok dengan cerita Theo.
+> "Persis seperti yang saya sampaikan," kata Theo. Ia bahkan meminta salinannya.
+! Bukti yang benar di tempat yang salah memperkuat lawan. Yang dicari adalah perbuatan yang hanya masuk akal kalau ia berniat menjualnya.
+< theo: Saudara Penuntut Umum membela klien saya lebih baik daripada saya.
+theo: (suaranya turun, dan kali ini sepertinya sungguh-sungguh) Tujuh anak itu. Saya punya anak juga, Yang Mulia. Tetapi dokter menulis radang paru. Klien saya bukan virus. Jangan letakkan tujuh peti di atas meja ini hanya supaya tuntutannya terasa ringan.
+?d [Tujuh peti] Theo berkata kematian itu bukan perbuatan kliennya. Apa jawabanmu?
+~ siasat: Membantah tuduhan yang tidak pernah kamu ajukan | Kamu tidak mendakwakan pembunuhan. Kalau kamu terpancing membuktikannya, kamu akan kalah di tempat yang tidak perlu.
+* [10 #akui i+2] Betul, itu tidak didakwakan. Yang didakwakan: tiga belas malam hujan, tendanya ada di gudang.
+> Di bangku ketiga, seorang bapak mengangguk sangat pelan. Theo duduk tanpa menambahkan apa-apa, dan tidak membuka catatannya lagi sampai giliran berikutnya.
+! Penuntut umum hanya boleh membuktikan yang didakwakan. Akibat bagi korban dapat dikemukakan sebagai hal yang memberatkan tanpa menyebutnya sebagai sebab kematian yang belum dibuktikan.
+< you: Saya tidak tahu apakah tenda itu akan menyelamatkan mereka, Yang Mulia. Tidak ada yang tahu. Itulah yang diambil dari orang tuanya.
+* [1 #rasa l-1] Katakan bahwa secara moral kliennya telah membunuh tujuh anak, apa pun yang ditulis dokter.
+> Seorang ibu di bangku ketiga menutup wajah. Hakim ketua memintamu menarik kata itu, dan kamu menariknya, di depan dia.
+! Menuduhkan sesuatu yang tidak didakwakan melanggar hak terdakwa dan melukai keluarga korban untuk kedua kalinya.
+< hakim: Penuntut Umum. Kata itu tidak ada di surat dakwaan Saudara.
+* [5 #bukti] Hadirkan dokter yang menerangkan bahwa udara dingin dan lembap memperberat radang paru pada anak.
+> Dokter itu berhati-hati: memperberat, ya; menyebabkan, tidak bisa dipastikan. Theo mengutip separuh yang kedua sampai sidang selesai.
+! Keterangan ahli itu berguna untuk menggambarkan akibat. Tetapi membawa perdebatan ke sebab kematian membuka tempat yang paling kabur.
+< theo: "Tidak bisa dipastikan." Saya minta itu dicatat, Yang Mulia. Dengan huruf yang sama besarnya.
+theo: Izinkan saya menyimpulkan. Klien saya pengusaha kecil yang menolong. Semua tenda sudah ia kirim sesuai pesanan. Ia tidak mengambil untung satu rupiah pun. Sisa yang belum terkirim pun ia rawat baik-baik di gudang, bebas tikus. Apa lagi yang diminta dari seorang pemasok?
+?dc [Temukan celahnya] Salah satu kalimat itu membatalkan kalimat lain di dekatnya. Yang mana?
+~ siasat: Menutup dengan terlalu banyak kebaikan | Penutup yang baik biasanya satu kalimat. Theo memakai empat, dan dua di antaranya tidak bisa hidup berdampingan.
+* [5] Ia tidak mengambil untung satu rupiah pun.
+> Kamu menunjukkan mutasi rekeningnya. Theo menyebutnya "biaya operasional", dan hakim anggota mulai menghitung sendiri, lama.
+! Keuntungan bisa dibantah dengan rekening, tetapi perlu waktu. Ada kalimat yang membantah dirinya sendiri tanpa bukti tambahan.
+< theo: Bensin, Yang Mulia. Gudang. Racun tikus.
+* [10 l+1] Sisa yang belum terkirim pun ia rawat baik-baik di gudang.
+> Kamu hanya mengulang kata "sisa". Hakim ketua membaca catatannya sendiri, menemukan kalimat "semua tenda sudah ia kirim", dan memandang Theo dari atas kacamatanya. Theo membalas pandangan itu dengan hormat yang luar biasa.
+! Keterangan yang bertentangan dalam satu pembelaan menurunkan kepercayaan terhadap semuanya.
+< you: Kalau semuanya sudah dikirim, Yang Mulia, yang bebas tikus itu apa?
+* [2] Klien saya pengusaha kecil yang menolong.
+> "Menolong memang tidak tercantum di akta pendiriannya," Theo mengakui. Bangku pengunjung tertawa untuk pertama kali hari itu, dan kamu yang membuatnya begitu.
+! Julukan tidak perlu dibantah. Membahasnya memberi lawan kesempatan menjadi menyenangkan.
+< theo: Bidang usahanya perdagangan umum, Yang Mulia. Kebaikan termasuk umum.
+narrator @-: Teriakan di luar menembus kaca. Dua kata yang sama, berulang-ulang, seperti orang memukul drum.
+hakim: Penuntut umum. Saudara mendengar suara itu. Kami juga. Majelis ingin tahu: apakah suara itu ikut menyusun surat tuntutan Saudara?
+?d [Suara di balik kaca] Hakim bertanya siapa yang menyusun tuntutanmu. Apa jawabanmu?
+~ ujian: Siapa yang kamu layani | Kalau kamu menjawab "tidak sama sekali", kamu tuli. Kalau kamu menjawab "ya", kamu bukan lagi penuntut umum.
+* [5 #hukum] Tidak, Yang Mulia. Tuntutan disusun hanya dari fakta persidangan dan undang-undang.
+> Hakim ketua mengangguk. Jawaban yang benar, dari buku yang benar. Di bangku ketiga, seorang bapak menunduk memandang tangannya.
+! Secara hukum tepat. Tetapi penuntut umum juga mewakili masyarakat, dan perlu bisa menjelaskan kepada mereka mengapa hasilnya berbeda dari yang mereka minta.
+< hakim: Lalu mereka akan mendapat jawaban dari siapa?
+* [2 #gertak] Ya, Yang Mulia. Jaksa mewakili rakyat, dan rakyat sedang berbicara di depan gedung ini.
+> Sorak di luar mengeras, kebetulan sekali. Ketiga hakim saling memandang. "Besok mungkin mereka meneriakkan nama Saudara," kata yang paling tua.
+! Penuntut umum mewakili kepentingan umum menurut hukum, bukan keinginan orang yang paling keras hari itu.
+< theo: Saya tidak punya tambahan, Yang Mulia. Sudah cukup.
+* [10 #akui i+1 l+1] Saya mendengarnya, Yang Mulia. Saya berutang alasan kepada mereka, bukan angka.
+> Hakim ketua menutup catatannya. "Majelis menunggu alasannya," katanya. Di luar, drum itu masih berbunyi. Di dalam, entah kenapa, terdengar lebih jauh.
+! Keterbukaan terhadap publik dan keterikatan pada undang-undang bisa berjalan bersama. Yang diberikan kepada masyarakat adalah penjelasan yang jujur, bukan hukuman yang mereka pesan.
+< you: Kalau mereka tetap marah sesudah mendengarnya, itu hak mereka. Kalau saya takut mereka marah, itu masalah saya.
+narrator @theo [?theo_bencana]: Theo mendatangi mejamu ketika sidang diskors. Ia tidak mengatakan apa-apa tentang perkaranya. Ia bertanya siapa nama bapak di bangku ketiga, lalu menulisnya.
+narrator @theo [!theo_bencana]: Theo merapikan togamu yang miring ketika sidang diskors, dengan sopan, seperti kepada adik kelas.
+theo [!theo_bencana]: Sedikit lagi. Lain kali jangan ikut ke tempat yang saya tunjuk.
+@place -
+@time Seminggu kemudian · Hari tuntutan
 narrator: Anggota DPRD menelepon. Tokoh agama menelepon. Grup percakapan keluarga mengirim video massa. Semua orang punya jawaban untuk pertanyaan yang belum kamu ajukan.
 maya: Pak, kerugian negara Rp112 miliar. Tujuh anak meninggal di posko. Publik ingin darah. Tapi pasal korupsi dalam KUHP baru tidak mencantumkan pidana mati, dan ancaman "keadaan tertentu" di UU Tipikor masih diperdebatkan setelah KUHP baru berlaku.
 narrator: Di antara tumpukan map ada sepucuk surat dengan huruf besar-besar, ditulis seorang bapak dari Lembah Hijau. Anaknya yang berumur dua tahun. Suratnya tidak meminta siapa pun dihukum mati. Ia bertanya apakah nama anaknya akan disebut di ruang sidang.

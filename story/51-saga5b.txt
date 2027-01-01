@@ -4,6 +4,7 @@
 // =====================================================================
 
 @@CAST
+hakimmk | Wirya Kusumanegara | WK | Ketua Mahkamah Konstitusi | Ketua Mahkamah | #c7a06a | grey glasses | Jarang bertanya. Kalau bertanya, biasanya hanya satu.
 sinta | dr. Sinta Maharani | SM | Ketua Tim Dokter Kepresidenan | Dokter Presiden | #b9d0c6 | hijab glasses | Tiga puluh tahun menolak menulis apa pun yang tidak ia periksa sendiri.
 wahyu | Wahyu Nugraha | WN | Perawat · Rumah Sakit Pusat Nasional | Perawat Jaga | #a8b8c8 | short | Empat malam berturut-turut ia menukar jadwal jaganya dengan orang lain.
 brenner | Lukas Brenner | LB | Direktur Kanopi Advisory · warga Federasi Arvena | Direktur Kanopi Advisory | #d6cfc2 | suit blond short pale | Fasih berbahasa Indonesia, termasuk pada bagian yang tidak diucapkan orang.
@@ -150,18 +151,19 @@ hartono: Saya hanya meminta satu hal dari Pelaksana Tugas Jaksa Agung: pendapat 
 you: Kop surat itu ada di brankas saya, Bu Kirana.
 kirana: Kami hanya membantu supaya Bapak tidak kelelahan.
 narrator: "Kelelahan." Kata yang sama dengan yang tertulis di siaran pers rumah sakit.
-narrator @kirana: Kirana meletakkan map di depanmu. Pendapat hukum yang sudah diketik. Tinggal ditandatangani. Kop suratnya kop Kejaksaan Agung.
+narrator @kirana: Kirana meletakkan map di depanmu. Pendapat hukum yang sudah diketik. Tinggal ditandatangani. Kop suratnya kop Kejaksaan Agung. Tanggalnya tanggal kemarin.
 hartono: Ini hanya selembar kertas, Pak Plt. Kalau besok beliau pulih, kita robek bersama-sama. Saya sendiri yang akan menuangkan tehnya.
 hartono [?racun_diumumkan]: Dua hari lalu Anda mengumumkan bahwa beliau diracun, dan bursa harus ditutup. Saya tidak menyalahkan Anda. Saya hanya bertanya, siapa yang sekarang bisa menenangkan rakyat, kalau bukan yang masih duduk di meja ini?
 hartono [?wapres_dicatat]: Yang ini juga boleh Anda catat dua halaman, seperti yang dulu.
 narrator: Dua puluh tiga menteri melihat ke arah kertas itu. Tidak satu pun melihat ke arahmu.
 hartono: Silakan kalau ada yang masih mengganjal, Pak Plt. Malam masih panjang. (menuangkan teh untuk menteri di sebelahnya) Saya cuma ingin menggantikan beliau sebentar. Apa yang salah dengan sebentar?
-?d Hartono berkata ia hanya akan menggantikan Presiden sebentar. Apa tanggapanmu?
+?d [Sebentar] Hartono berkata ia hanya akan menggantikan Presiden sebentar. Apa tanggapanmu?
+~ siasat: Mengecilkan langkah | Perubahan yang tidak bisa ditarik kembali disebut "sebentar" dan "selembar kertas". Ukurlah langkah itu dengan aturannya, bukan dengan kata sifatnya.
 * [2 #rasa] Ingatkan semua orang bahwa Presiden sedang berjuang hidup, dan membicarakan kursinya malam ini tidak pantas.
 > Beberapa menteri menunduk. Hartono menunduk paling dalam, paling lama, dan paling dulu mengangkat kepala.
 ! Kepatutan bukan jawaban atas kekosongan pemerintahan. Kekhawatiran para menteri itu nyata dan harus dijawab dengan aturan.
 < hartono: Justru karena beliau sedang berjuang, Pak Plt. Kita jangan menambah bebannya.
-* [10 #hukum l+1] Bacakan Pasal 8 sampai kata terakhir. Wakil Presiden menggantikan "sampai habis masa jabatannya". Tidak ada kata "sebentar" di sana.
+* [10 #hukum l+1] Bacakan Pasal 8 sampai kata terakhir: "sampai habis masa jabatannya". Tidak ada kata "sebentar".
 > Menteri tua di ujung meja mengeluarkan kacamatanya dan membuka buku kecil dari saku jasnya sendiri. Ia membaca pasal itu, lalu menggesernya ke menteri di sebelahnya. Buku itu berkeliling meja tanpa suara.
 ! Menurut Pasal 8 ayat (1) UUD 1945, Wakil Presiden menggantikan Presiden sampai habis masa jabatannya bila Presiden mangkat, berhenti, diberhentikan, atau tidak dapat melakukan kewajibannya. Penggantian itu bukan jabatan sementara.
 < you: Jadi kertas ini tidak bisa dirobek besok pagi sambil minum teh, Bapak Wakil Presiden. Pintunya hanya membuka ke satu arah.
@@ -170,8 +172,9 @@ hartono: Silakan kalau ada yang masih mengganjal, Pak Plt. Malam masih panjang. 
 ! Menggali maksud lawan itu berguna. Akan lebih kuat bila disertai aturan yang menunjukkan bahwa "sebentar" memang tidak dikenal.
 < hartono: Kita tentukan bersama-sama, Pak Plt. Bukankah itu indah?
 hartono: Bursa turun enam persen sore tadi. Duta besar menelepon bergantian. Setiap jam tanpa kepala negara ada harganya, Pak Plt. Anda mau menandatangani tagihannya?
-?d Hartono memakai kepanikan pasar sebagai alasan. Apa tanggapanmu?
-* [10 #logika i+1] Ajak mereka membayangkan lusa: Presiden siuman dan masih sah, sementara di kursinya sudah duduk orang lain yang juga dinyatakan sah. Pasar mana yang tenang melihat dua presiden?
+?d [Harga setiap jam] Hartono memakai kepanikan pasar sebagai alasan. Apa tanggapanmu?
+~ siasat: Membuat orang tergesa-gesa | Setiap jam dipasangi harga supaya tidak ada yang sempat bertanya. Keputusan yang hanya bisa diambil sambil panik biasanya memang dirancang begitu.
+* [10 #logika i+1] Ajak mereka membayangkan lusa: Presiden siuman, dan kursinya sudah terisi. Pasar mana yang tenang melihat dua presiden?
 > Menteri Keuangan, yang sejak tadi menulis angka, mencoret semuanya. "Itu bukan enam persen," katanya kepada kertasnya. "Itu tidak ada angkanya."
 ! Ketidakpastian hukum tentang siapa Presiden yang sah jauh lebih berbahaya daripada ketidakpastian beberapa hari. Selama itu, roda pemerintahan tetap dijalankan para menteri menurut tugasnya.
 < you: Enam persen bisa naik lagi hari Senin, Bapak-bapak. Dua presiden tidak bisa dikurangi satu dengan rapat.
@@ -183,8 +186,25 @@ hartono: Bursa turun enam persen sore tadi. Duta besar menelepon bergantian. Set
 > Dua puluh tiga pasang mata berpindah kepadamu sekaligus. Kirana membuka buku catatan dan menulis jamnya. Kamu tidak punya kalimat berikutnya.
 ! Melontarkan tuduhan tanpa bukti di sidang kabinet memberi alasan untuk menyingkirkanmu dari ruangan pada saat kamu paling dibutuhkan.
 < hartono: Siapa, Pak Plt.? (lembut sekali) Sebut saja. Kami semua keluarga di sini.
+ratri: Boleh saya bertanya, Pak Plt.? Ini bukan soal politik. Besok pukul delapan ada pembayaran gaji empat juta orang. Kalau kertas ini tidak ditandatangani, siapa yang meneken di kementerian saya?
+?d [Pertanyaan Menteri Keuangan] Ia bertanya dengan sungguh-sungguh: besok pagi siapa yang menjalankan pemerintahan? Apa jawabanmu?
+~ ujian: Kekhawatiran yang nyata | Menteri Keuangan bukan lawanmu. Kalau pertanyaannya tidak terjawab, ia akan menerima kertas itu hanya karena besok pagi harus ada yang bekerja.
+* [5 #logika] Yakinkan ia bahwa satu hari tanpa tanda tangan belum pernah meruntuhkan sebuah negara, dan gaji bisa menunggu sampai sore.
+> Secara umum itu benar. Menteri Keuangan mengangguk, lalu menulis angka empat juta di kertasnya dan memandanginya.
+! Menenangkan saja belum cukup. Orang yang memikul tanggung jawab membutuhkan jawaban tentang siapa yang berwenang.
+< ratri: Yang menunggu sampai sore itu bukan saya, Pak Plt.
+* [10 #hukum l+1] Ibu sendiri. Wewenang menteri tidak ikut pingsan bersama Presiden.
+> Menteri Keuangan menutup mapnya dengan suara yang jelas terdengar. Di sebelahnya Menteri Dalam Negeri mulai membuat daftar pendek: mana yang bisa ia teken sendiri. Daftar itu ternyata panjang.
+! Menteri memimpin kementeriannya berdasarkan UUD 1945 Pasal 17 dan undang-undang, dan kewenangan atributifnya tetap berjalan. Ketidakhadiran Presiden untuk sementara tidak menghentikan pelayanan.
+< you: Yang menunggu hanya keputusan yang memang harus diteken Presiden.
+< ratri: Jadi besok saya bekerja seperti biasa. (kepada dirinya sendiri) Seperti biasa. Kata yang bagus.
+* [2 #tunda] Katakan bahwa Kejaksaan akan mengkajinya malam ini, dan jawaban tertulisnya dikirim sebelum pukul tujuh pagi.
+> Empat juta gaji menggantung di kalimat itu. Hartono tidak perlu menambahkan apa-apa. Ia hanya menggeser pulpennya ke arah Menteri Keuangan.
+! Pertanyaan tentang kewenangan dasar harus bisa dijawab seketika. Keragu-raguan pada saat krisis mengisi ruang yang dicari pihak lain.
+< hartono: Pukul tujuh. Dan kalau terlambat sepuluh menit, Pak Plt.?
 hartono: Beliau tidak sadar sudah berhari-hari. Itu bukan pendapat saya. Itu kenyataan. Semua orang di meja ini tahu.
-?d Hartono berkata keadaan Presiden sudah diketahui semua orang. Apa tanggapanmu?
+?d [Semua orang tahu] Hartono berkata keadaan Presiden sudah diketahui semua orang. Apa tanggapanmu?
+~ siasat: Meminjam keyakinan orang banyak | Kalau semua orang dikatakan sudah tahu, orang yang bertanya tampak bodoh. Justru di situ perlu ada satu orang yang bertanya.
 * [5 #logika] Jelaskan bahwa tidak sadar hari ini belum tentu tidak mampu untuk seterusnya, dan hanya yang kedua yang dimaksud undang-undang dasar.
 > Ketua DPR mencatat kata "seterusnya" dan menggarisbawahinya. Beberapa menteri melihat ke pintu, seperti berharap ada dokter yang masuk.
 ! Keadaan sementara dan ketidakmampuan tetap adalah dua hal yang berbeda. Siapa yang berwenang menyatakannya secara medis masih perlu ditanyakan.
@@ -197,6 +217,36 @@ hartono: Beliau tidak sadar sudah berhari-hari. Itu bukan pendapat saya. Itu ken
 > Tidak ada yang menjawab. Menteri Kesehatan, yang mestinya paling tahu, berkata pelan bahwa ia juga belum pernah melihat suratnya. Ia baru menyadarinya sesudah mengucapkannya.
 ! Keadaan kesehatan dibuktikan dengan keterangan dokter yang memeriksa, yang dapat dimintai tanggung jawab. Kabar yang "diketahui semua orang" sering kali tidak diketahui siapa pun.
 < you: Dua puluh tiga orang di sini tahu. Saya cuma mencari satu yang memeriksa.
+hartono: Anda terlalu curiga, Pak Plt. Mari saya jelaskan supaya tenang. Saya tidak pernah menginginkan kursi itu. Surat ini baru disusun tadi, sesudah kita semua berkumpul di sini. Ketua DPR sudah saya hubungi sejak sore. Dan dokter kepresidenan bekerja tanpa tekanan dari siapa pun.
+?dc [Temukan celahnya] Satu kalimat itu bisa dibantah oleh kertas yang ada di depanmu. Yang mana?
+~ siasat: Ketenangan yang dipersiapkan | Hartono tidak pernah terdengar tergesa-gesa karena semuanya sudah siap sejak kemarin. Ia hanya lupa satu baris kecil di sudut kertasnya.
+* [5] Dokter kepresidenan bekerja tanpa tekanan dari siapa pun.
+> Kamu mengatakan bahwa hal itu sedang diselidiki. Kirana mengangkat mata dari catatannya. Hartono berkata ia akan mendukung penyelidikan apa pun, sesudah malam ini.
+! Keraguan itu beralasan, tetapi belum bisa dibuktikan dengan yang ada di meja. Membukanya terlalu awal memberi tahu lawan apa yang sedang kamu cari.
+< hartono: Selidiki, Pak Plt. Saya sendiri yang akan menandatangani dukungannya. Besok.
+* [2] Saya tidak pernah menginginkan kursi itu.
+> Kamu bertanya apa yang sebenarnya ia inginkan. Hartono menjawab dengan kenangan tentang ibunya selama tiga menit, dan dua menteri mengusap mata.
+! Isi hati seseorang tidak bisa dibuktikan di meja rapat. Serang yang bisa diperiksa.
+< hartono: Ibu saya dulu berpesan, jabatan itu titipan.
+* [10 i+1 l+1] Surat ini baru disusun tadi, sesudah kita semua berkumpul di sini.
+> Kamu memutar kertas itu supaya bisa dibaca dari sisi lain meja dan meletakkan jarimu di sudut kanan atas. Tanggal kemarin. Kertas itu berkeliling, lebih pelan daripada buku kecil tadi, dan tidak ada yang mau memegangnya terlalu lama.
+! Tanggal dan asal-usul dokumen adalah bagian dari pemeriksaan keabsahannya. Surat yang disiapkan sebelum keadaannya terjadi menunjukkan bahwa kesimpulannya sudah ditentukan lebih dulu.
+< you: Kertas ini satu hari lebih tua daripada rapatnya, Bapak Wakil Presiden.
+hartono: (tertawa kecil, untuk pertama kali tanpa suara) Baik, Pak Plt. Anda lebih pintar daripada kami semua. Kalau begitu Anda saja yang memutuskan malam ini. Katakan siapa yang pantas duduk di kursi itu. Kami ikut.
+?d [Kursi untukmu] Hartono menyerahkan keputusan itu kepadamu, di depan seluruh kabinet. Apa jawabanmu?
+~ siasat: Menawarkan kekuasaan kepada penjaganya | Kalau kamu memilih nama, siapa pun namanya, ruangan ini sudah menerima bahwa presiden bisa dipilih di meja rapat. Yang harus ditolak adalah pertanyaannya.
+* [5 #tunda] Minta semua orang pulang, karena malam ini tidak seorang pun pantas mengambil keputusan sebesar itu.
+> Separuh menteri memang ingin pulang. Separuh lagi menunggu apakah Hartono berdiri. Ia tidak berdiri.
+! Menunda itu lebih baik daripada memilih, tetapi belum menegaskan bahwa forum ini memang tidak punya wewenang untuk memilih.
+< hartono: Pulang. (melihat ke arah kursi kosong) Dan kursi itu, siapa yang menjaga?
+* [1 #rasa i-2] Sebut Ketua DPR. Ia dipilih rakyat, dihormati semua pihak, dan paling kecil kemungkinannya ditolak ruangan ini.
+> Ketua DPR memucat. Hartono mengangguk pelan, puas, karena yang ia butuhkan malam ini bukan namanya, melainkan seseorang yang mau menyebut nama.
+! Pengisian jabatan Presiden diatur Pasal 8 UUD 1945. Jaksa Agung, sidang kabinet, dan Wakil Presiden tidak berwenang menunjuk siapa pun.
+< hartono: Nah. Jadi memang bisa kita bicarakan, bukan?
+* [10 #akui i+2] Bukan saya, dan bukan rapat ini. Konstitusi sudah memilih orangnya: yang dipilih rakyat.
+> Hening yang panjang. Menteri tua di ujung meja memasukkan buku kecilnya kembali ke saku jas, seperti orang yang sudah selesai membaca dan tidak perlu diyakinkan lagi.
+! Kekuasaan Presiden bersumber dari pemilihan dan UUD 1945. Kekosongan jabatan hanya dapat terjadi menurut Pasal 8, dengan keadaan yang dibuktikan, bukan disepakati.
+< you: Saya ini jaksa, Bapak Wakil Presiden. Tugas saya menjaga supaya tidak ada yang bisa memutuskan hal itu di ruangan seperti ini. Termasuk saya.
 narrator @- [?kabinet_ragu]: Sesuatu bergeser di ruangan itu. Para menteri tidak lagi melihat ke arah kertas. Mereka saling melihat, dan dua orang di antaranya menutup pulpen yang tadi sudah terbuka.
 narrator @- [!kabinet_ragu]: Pulpen-pulpen di meja itu masih terbuka. Hartono menggeser cangkir tehmu lebih dekat, seperti tuan rumah yang tahu tamunya akan menginap.
 ? Pena sudah diletakkan di sampingmu, dan semua orang menunggu. Apa yang kamu tulis, atau tidak kamu tulis?
@@ -533,8 +583,111 @@ hapsoro: (melihat ke kertasnya) Retak.
 @bg court
 @focus Pembuktian di Mahkamah Konstitusi dan pentingnya rantai bukti yang terdokumentasi.
 @note DPR meminta Mahkamah Konstitusi memeriksa pendapatnya bahwa Wakil Presiden melakukan pelanggaran hukum. Kejaksaan diminta menghadirkan bukti dan saksi.
+@debat hadi | sembilan hakim konstitusi | mk_menyimak
 narrator @hadi: Sembilan hakim konstitusi duduk di bawah lambang Garuda. Kursi pengunjung penuh. Di meja kuasa hukum Wakil Presiden, Hadi Prasetyo merapikan dasinya, seperti hampir dua puluh tahun lalu di Pengadilan Negeri Waringin.
 narrator @hadi [?dpr_dilayani]: Di meja kuasa DPR, map-map dari Kejaksaan berderet menurut nomor. Hadi sudah menghitungnya sebelum sidang dibuka, dan kelihatannya jumlahnya tidak ia sukai.
+hadi: Yang Mulia, mari kita sebut perkara ini dengan nama aslinya. Ini politik yang meminjam toga. Partai-partai di seberang sana tidak berhasil mengalahkan klien saya di kotak suara, jadi sekarang mereka mencobanya di ruangan ini. Dan Jaksa Agung bersedia mengantarkan kotaknya.
+?d [Politik bertoga] Hadi menyebut seluruh perkara ini politik. Apa jawabanmu?
+~ siasat: Mengotori panggungnya | Kalau sidangnya sendiri dianggap politik, tidak ada lagi bukti yang perlu dibantah. Akui bagian yang memang politik, lalu tunjukkan bagian yang bukan.
+* [5 #hukum] Jelaskan bahwa Mahkamah ini diberi wewenang oleh Undang-Undang Dasar untuk memeriksa pendapat DPR.
+> Kesembilan hakim mengetahuinya, tentu saja. Beberapa di antaranya ikut menulis buku tentangnya. Hadi mengucapkan terima kasih atas kuliahnya.
+! Wewenang Mahkamah ada di Pasal 24C ayat (2) UUD 1945. Yang dipersoalkan Hadi adalah niatnya, bukan wewenangnya.
+< hadi: Saya tidak meragukan alamatnya, Yang Mulia. Saya meragukan siapa yang mengirim paketnya.
+* [10 #akui i+2] Bapak Hadi benar separuh. Yang di Senayan memang politik. Yang di sini pembuktiannya.
+> Ketua Mahkamah mengangkat kepala dari catatannya. Di seberang ruangan, Hadi menggerakkan pulpennya sedikit, seperti pemain catur yang baru melihat langkah lawannya.
+! UUD 1945 menaruh pemeriksaan hukum di tengah proses politik: DPR berpendapat, Mahkamah membuktikan, barulah MPR memutuskan (Pasal 7B). Tahap ini ada justru supaya jabatan tidak jatuh karena suara terbanyak saja.
+< you: Di gedung sebelah orang menghitung suara, Yang Mulia. Di sini orang menghitung bukti.
+* [1 #gertak l-1] Ingatkan bahwa klien Bapak Hadi sendiri yang paling pandai berpolitik di antara semua orang di ruangan ini.
+> Bangku pengunjung tertawa. Ketua Mahkamah mengetuk palunya satu kali, pelan, dan tawa itu langsung padam.
+! Membalas sindiran dengan sindiran membenarkan gambaran bahwa sidang ini arena politik.
+< hakimmk: Kami meminta Jaksa Agung menjawab dalilnya.
+hadi: Baik. Katakanlah ada pelanggaran. Istana Wakil Presiden mempekerjakan dua ratus orang. Ada staf yang terlalu setia, ada konsultan yang terlalu kreatif. Di mana tangan klien saya sendiri?
+?db 2 [Tangannya sendiri] Hadi menyalahkan staf dan konsultan. Dua bukti mana yang berujung pada Wakil Presiden sendiri?
+# Ia melakukannya sendiri, bukan hanya membiarkan orang lain melakukannya.
+= memo | Notulen rapat kabinet malam itu | "Wakil Presiden meminta Pelaksana Tugas Jaksa Agung menandatangani pendapat hukum." | ya | Ia memintanya dengan mulutnya sendiri, di depan dua puluh tiga menteri.
+= buku-tulis | Buku tamu Istana Wakil Presiden | Direktur Kanopi Advisory datang tujuh kali. Tujuh kali pula diterima tanpa staf. | ya | Tidak ada staf yang bisa disalahkan atas pertemuan yang melarang staf masuk.
+= dokumen-niat | Presentasi dari kantor Kanopi | Gambar pohon dengan tulisan "elite lokal". | tidak | Itu menunjukkan rencana Kanopi. Hadi akan bertanya di halaman berapa nama kliennya tertulis.
+= chip | Peladen berisi data warga | Delapan puluh juta nama. | tidak | Ini besarnya akibat bagi korban. Siapa yang memerintahkannya belum terjawab dari sini.
+= konstitusi | UUD 1945 dari meja kerjanya | Ada pembatas halaman di Pasal 8. | tidak | Membaca konstitusi bukan pelanggaran. Semua pejabat seharusnya begitu.
+~ Cari ucapan dan pertemuan yang tidak bisa diwakilkan kepada staf.
+~ siasat: Mengorbankan pion | Semakin banyak nama yang disebut, semakin jauh jaraknya dari orang yang paling atas. Cari sesuatu yang hanya bisa ia lakukan sendiri.
+* [10 i+2] Kata-katanya sendiri, dan tamunya sendiri.
+> Hadi meminta buku tamu itu, membacanya dari depan, lalu dari belakang. "Kolom keperluannya ditulis 'pribadi'," katanya akhirnya. "Ya," jawabmu. "Itu maksud saya."
+! Pertanggungjawaban pejabat dibuktikan dari perbuatan dan pengetahuannya sendiri. Ucapan di depan saksi dan pertemuan tanpa staf menutup jalan untuk melempar kesalahan ke bawah.
+< you: Stafnya dua ratus orang, Yang Mulia. Tujuh kali itu semuanya diminta menunggu di luar.
+* [5] Satu berujung padanya, satu berhenti di orang lain.
+> Hakim anggota di ujung kiri memindahkan satu dokumen ke tumpukan yang lain. Tumpukan itu tampak lebih tinggi, dan tidak lebih berguna.
+! Bukti yang menunjuk orang lain memperkuat cerita bahwa klien lawan hanya korban bawahannya.
+< hadi: Yang ini untuk orang lain, Yang Mulia. Saya tidak memegang kuasanya.
+* [2] Keduanya menunjuk orang lain.
+> "Jadi betul," kata Hadi, hampir ramah. "Konsultannya terlalu kreatif."
+! Besarnya kejahatan tidak menggantikan pembuktian siapa pelakunya.
+< hadi: Saya ikut prihatin soal delapan puluh juta itu. Nama saya juga ada di sana.
+hadi: Kalau begitu sederhana saja. Klien saya belum pernah dihukum pengadilan mana pun. Satu hari pun tidak. Bagaimana mungkin Mahkamah ini menyatakan seseorang bersalah, padahal tidak ada putusan pidananya?
+?d [Belum pernah dihukum] Hadi meminta putusan pidana lebih dulu. Apa jawabanmu?
+~ siasat: Meminta kunci dari pintu yang salah | Ia menukar pengadilan pidana dengan pengadilan konstitusi. Kalau urutannya diterima, perkara ini harus menunggu sampai masa jabatannya habis.
+* [10 #hukum l+1] Yang diperiksa di sini pendapat DPR, bukan dakwaan. Pengadilan pidananya tetap menunggu.
+> Hakim di sebelah Ketua berbisik, dan Ketua mengangguk. Hadi tidak membantah. Ia hanya mencoret satu halaman penuh dengan satu garis miring yang rapi.
+! Mahkamah memutus apakah pendapat DPR terbukti menurut hukum. Putusan itu tidak menutup kemungkinan perkaranya diajukan ke pengadilan pidana, perdata, atau tata usaha negara sesudahnya.
+< you: Kalau harus menunggu putusan pidana dulu, Yang Mulia, Pasal 7B itu ditulis untuk mantan pejabat.
+* [5 #logika] Kalau harus menunggu putusan pidana, pejabat yang melanggar akan selalu aman sampai ia pensiun.
+> Akibatnya digambarkan dengan tepat. Ketua Mahkamah mencatat, lalu menunggu pasal yang seharusnya menyusul di belakangnya.
+! Akal sehatnya benar. Di Mahkamah, akibat yang buruk perlu disertai dasar yang menunjukkan bahwa konstitusi memang mengatur jalan lain.
+< hadi: Aman dan tidak bersalah kadang-kadang kelihatan sama, Yang Mulia.
+* [2 #tunda] Minta Mahkamah menunda sampai penyidikan pidananya selesai, supaya kedua putusannya nanti sejalan.
+> Hadi berdiri untuk mendukung usulmu. Itu pertama kalinya ia berbuat begitu dalam dua puluh tahun, dan seharusnya sudah cukup sebagai peringatan.
+! Mahkamah wajib memutus pendapat DPR dalam sembilan puluh hari. Menunggu perkara pidana berarti membiarkan tenggat itu lewat.
+< hadi: Saya mendukung sepenuhnya, Yang Mulia. Sepenuhnya.
+hadi: (menutup map, lalu membukanya lagi) Izinkan saya bicara tentang malam di ruang kabinet itu. Klien saya orang yang teliti. Ia membaca setiap lembar sebelum sampai ke mejanya, dua kali. Surat itu disodorkan stafnya. Ia tidak sempat membaca isinya, apalagi tanggalnya. Ia sedang berduka.
+?dc [Temukan celahnya] Dua sifat tidak bisa dipakai orang yang sama pada malam yang sama. Kalimat mana yang membantah gambaran Hadi sendiri?
+~ siasat: Memuji sampai terlalu jauh | Hadi ingin kliennya tampak cakap sekaligus tidak tahu. Pujian yang pertama memakan pembelaan yang kedua.
+* [5] Surat itu disodorkan stafnya.
+> Kamu menyebut nama stafnya. Hadi mengangguk. Benar, katanya, staf itulah yang seharusnya duduk di sini. Kamu kembali ke tempat dua puluh menit yang lalu.
+! Itu pengulangan alasan yang sudah kamu jawab. Yang baru adalah kalimat yang bertentangan dengan kalimat sebelumnya.
+< hadi: Kita sepakat soal stafnya, rupanya.
+* [2] Ia sedang berduka.
+> Kamu meragukannya. Ruangan tidak menyukai itu, dan Hadi memberi waktu supaya mereka sempat tidak menyukainya.
+! Perasaan seseorang tidak bisa dibuktikan atau dibantah dari meja sidang.
+< hadi: Saya ada di sana, Saudara Jaksa Agung. Matanya merah.
+* [10 l+1] Ia tidak sempat membaca isinya, apalagi tanggalnya.
+> Kamu meminta panitera membacakan kembali kalimat pertamanya: setiap lembar, dua kali. Panitera membacakannya dengan suara datar. Hadi mengangkat satu tangan, seperti orang yang mengakui bola keluar lapangan.
+! Keterangan yang saling bertentangan tentang ketelitian dan ketidaktahuan membuat keduanya sulit dipercaya.
+< you: Setiap lembar dua kali, Yang Mulia. Kecuali lembar yang satu itu.
+hadi: (pelan, tanpa hiasan) Saya tidak punya banyak lagi, Yang Mulia. Hanya ini. Negara baru saja hampir kehilangan Presidennya. Sekarang ia diminta kehilangan Wakil Presidennya juga. Pikirkan pasar. Pikirkan perbatasan. Kadang-kadang keadilan perlu menunggu sampai rumahnya berhenti bergoyang.
+?d [Rumah yang bergoyang] Hadi meminta hukum menunggu demi ketenangan. Apa jawabanmu?
+~ siasat: Ketenangan sebagai alasan | Kata-katanya tulus, dan rasa takut itu nyata. Yang perlu dibalik adalah arahnya: siapa yang sebenarnya membuat rumah itu bergoyang.
+* [5 #bukti] Tunjukkan data bahwa pasar dan perbatasan tetap tenang selama persidangan ini berlangsung.
+> Angkanya baik. Hadi mengetuk meja dengan kayu di ujung pulpennya, untuk berjaga-jaga, dan beberapa hakim tersenyum.
+! Data keadaan hari ini membantu, tetapi bisa berubah besok. Mahkamah memerlukan alasan yang tetap berlaku kalaupun pasar turun.
+< hadi: Alhamdulillah. Jangan kita uji terlalu keras.
+* [10 #logika i+1 l+1] Rumah itu bergoyang karena tiangnya dipindahkan malam-malam. Kembalikan dulu tiangnya.
+> Di baris kedua, seorang mantan hakim konstitusi yang sudah sangat tua menepuk lututnya satu kali. Hanya itu bunyi di ruangan sebesar itu.
+! Kepastian bahwa pelanggaran diperiksa menurut aturan adalah bagian dari stabilitas. Tenggat sembilan puluh hari dibuat supaya prosesnya cepat tanpa dilewati.
+< you: Sembilan puluh hari, Yang Mulia. Konstitusi sudah menghitung berapa lama negara ini sanggup menahan napas.
+* [1 #rasa] Katakan bahwa Hadi sedang menakut-nakuti Mahkamah dengan nama rakyat, dan itu tidak pantas.
+> Ketua Mahkamah memandangmu agak lama. "Mahkamah ini tidak mudah takut, Saudara Jaksa Agung." Kamu meminta maaf, dan memang harus.
+! Menuduh lawan menekan hakim tanpa dasar merendahkan hakim itu sendiri.
+< hadi: Saya tidak tersinggung, Yang Mulia. Saya hanya mencatat tanggalnya.
+hakimmk: Mahkamah punya satu pertanyaan untuk Jaksa Agung. Dari semua yang Saudara bawa ke ruangan ini, mana yang paling lemah?
+?d [Pertanyaan Ketua Mahkamah] Ketua memintamu menunjuk kelemahan perkaramu sendiri. Apa jawabanmu?
+~ ujian: Kejujuran yang merugikan diri sendiri | Hadi berhenti menulis. Kalau kamu menjawab, kamu memberinya peta. Kalau kamu menghindar, sembilan orang di atas sana akan mencarinya sendiri.
+* [1 #gertak] Tidak ada yang lemah, Yang Mulia. Semuanya sudah kami periksa berulang kali sebelum kami bawa ke sini.
+> Ketua menulis jawabanmu, lalu membuka map buktimu dari halaman pertama. Kali ini ia membacanya sendiri, sangat pelan.
+! Mengaku tanpa kelemahan mengundang hakim mencarinya, dan menghilangkan kepercayaan ketika kelemahan itu ditemukan.
+< hakimmk: Semuanya. Baik. Kami mulai dari halaman satu.
+* [10 #akui i+2] Kapan rencana itu dimulai, Yang Mulia. Itu belum bisa kami buktikan.
+> Hadi memandangmu, bukan dengan wajah menang, melainkan dengan wajah orang yang kehilangan pertanyaan terbaiknya. Ketua Mahkamah mengangguk satu kali dan melepas kacamatanya.
+! Menyebut batas pembuktian sendiri membuat bagian yang lain lebih dipercaya. Mahkamah menilai bukti dari persesuaiannya, bukan dari keyakinan pihak yang membawanya.
+< you: Kami bisa membuktikan apa yang ia lakukan. Sejak kapan ia merencanakannya, belum.
+< hadi: (kepada rekannya) Itu halaman tiga puluh satu. Sudah, coret saja.
+* [5 #tunda] Saya mohon izin menyampaikannya secara tertulis, Yang Mulia, supaya tidak keliru menyebutkannya.
+> Ketua mengizinkan, dengan batas besok pagi pukul delapan. Malam itu kamu dan Maya menulis satu halaman yang seharusnya bisa kamu ucapkan dalam satu kalimat.
+! Jawaban tertulis diperbolehkan. Tetapi pertanyaan seperti itu mengukur apakah kamu sudah mengetahuinya sebelum ditanya.
+< hakimmk: Satu halaman, Saudara Jaksa Agung. Jangan dua.
+@place Gedung Mahkamah Konstitusi · Ruang Sidang Pleno
+@time Keesokan harinya · Hari kedua
+narrator @hadi [?mk_menyimak]: Pagi itu tiga surat kabar memuat pertanyaan Ketua, lengkap dengan jawabanmu. Hadi datang dengan map yang sama sekali baru. Kali ini ia tidak menyerang perkaranya. Ia menyerang buktinya, satu per satu.
+narrator @hadi [!mk_menyimak]: Pagi itu Hadi datang dengan map yang sama. Ia tidak perlu mengubah apa-apa. Ia hanya pindah dari perkaranya ke buktinya, satu per satu.
 hadi [!b_kanopi_nota]: Yang Mulia, Jaksa Agung menceritakan sebuah Nota Kesepahaman yang pernah ia baca di lobi kantornya, lewat tengah malam. Notanya terbakar. Pembawanya meninggal. Bagaimana kita menguji sebuah ingatan?
 hadi [?b_kanopi_nota]: Yang Mulia, Nota Kesepahaman ini diserahkan oleh seorang kepala staf yang sakit hati, kepada Jaksa Agung yang pernah ia bantu selama tujuh belas tahun. Bagaimana kita tahu ini bukan rekayasa?
 narrator @hadi: Ia benar, dan ia tahu bahwa ia benar. Dua ratus orang di kursi pengunjung menoleh kepadamu bersamaan.
