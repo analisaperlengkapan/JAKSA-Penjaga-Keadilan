@@ -1,5 +1,5 @@
 // =====================================================================
-// SAGA VI · KANOPI — bagian A (Akta 25–26)
+// SAGA VI · KANOPI — bagian A (Akta 29–30)
 // Arbitrase senyap dan kabel di dasar laut: lawan yang tidak punya alamat.
 // =====================================================================
 

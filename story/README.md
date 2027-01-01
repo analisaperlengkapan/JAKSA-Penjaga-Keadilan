@@ -13,8 +13,8 @@ node scripts/build-story.mjs --check   # validasi saja, tanpa menulis
 Berkas dibaca berurutan menurut nama (`00-meta.txt`, `10-saga1a.txt`, ...).
 Satu saga boleh dipecah ke beberapa berkas: konteks saga dan akta berlanjut ke
 berkas berikutnya. Contoh: Saga II ada di `20-saga2a.txt`, `21-saga2b.txt`, dan
-`22-saga2c.txt`; Akta 13 ada di `30b-saga3-sagara.txt`, dibaca di antara
-`30-saga3a.txt` dan `31-saga3b.txt`; Saga VII di `70-saga7a.txt` sampai `72-saga7c.txt`. Nomor
+`22-saga2c.txt`; Akta 16 ada di `30c-saga3-sagara.txt`, dibaca di antara
+`30b-saga3-tenda.txt` dan `31-saga3b.txt`; Saga VII di `70-saga7a.txt` sampai `72-saga7c.txt`. Nomor
 `@@ACT` harus berurutan di seluruh berkas, jadi menyisipkan akta di tengah
 berarti menomori ulang akta sesudahnya.
 
@@ -88,7 +88,7 @@ menemukan gambar yang belum ada.
 ```text
 @@SAGA 5 | Mahkota | Ekstrem | Jakarta, pusat kekuasaan. ...
 @start 5101
-@stats I=76 L=78 T=60
+@stats S=76 W=68 T=60
 @flags b_akta_berkah bagas_pulih ...
 
 @@ACT 18 | Merpati | Perempuan yang memilihkan musuh untukmu | Wakil Jaksa Agung · Jaksa Utama · Kejaksaan Agung
@@ -98,7 +98,7 @@ menemukan gambar yang belum ada.
 ```
 
 - `@@SAGA n | judul | tingkat | ringkasan`, lalu `@start` (bab pertama),
-  `@stats` (integritas, kepemimpinan, ancaman awal bila saga dimulai dari menu),
+  `@stats` (Satya, Wicaksana, ancaman awal bila saga dimulai dari menu),
   dan `@flags` (jejak kanonik saga sebelumnya untuk pemain yang memulai dari
   tengah).
 - `@@ACT n | judul | motif | jabatan · pangkat · satuan`, lalu `@jenjang`
@@ -144,7 +144,8 @@ utama, 51–99 untuk cabang. Urutan 00 dipakai untuk bab pembuka yang disisipkan
 sebelum bab 01, misalnya prolog `1100` (calon jaksa) dan `3300` (hari pertama
 Wakajati). Bab prolog lain memakai akta 0: `1001` sampai `1003` (diklat, praktik,
 dan sumpah), dimainkan sesudah `1100`. Bab utama dimainkan menurut urutan di berkas, bukan menurut angka.
-Pengecualian: Akta 13 (Kejati Kepulauan Sagara) memakai `3601`–`3653` walau
+Akta yang disisipkan memakai ratusan yang masih kosong (`1601`, `2601`, `3701`, `4501`, `6501`).
+Pengecualian: Akta 16 (Kejati Kepulauan Sagara) memakai `3601`–`3653` walau
 letaknya sebelum `3300`, supaya id bab lama dan simpanan pemain tidak berubah.
 Contoh: `5302` adalah bab utama kedua akta ketiga
 Saga V; `5351` adalah cabang pertama akta itu.
@@ -215,11 +216,11 @@ ditolak compiler.
 ### Keputusan
 
 ```text
-? Apa langkahmu?
-* [10 i+2 l+1 ?b_infus +infus_disita ->5351] Label pilihan.
+? {A} Apa langkahmu?
+* [10 s+2 w+1 ?b_infus +infus_disita ->5351] Label pilihan.
 > Akibat yang dibaca pemain.
 ! Penjelasan hukum: mengapa pilihan ini tepat atau keliru.
-* [3 i-4 END:kudeta_kertas] Pilihan lain.
+* [3 s-4 END:kudeta_kertas] Pilihan lain.
 < you: Ucapan atau kejadian tepat sesudah opsi ini dipilih.
 < maya [?maya_cuti]: Tanggapan lawan bicara (boleh bersyarat).
 > ...
@@ -238,7 +239,7 @@ bersyarat; `check:story` memeriksanya saat menyimulasikan permainan. Kekecualian
 persimpangan karier dan penutup saga (opsi `FIN:` atau `END:`), yang memang cuma punya dua jalan.
 
 Pilihan tambahan pada keputusan yang sudah pernah dirilis ditulis paling akhir dengan token
-`baru`, misalnya `* [5 baru l+1] Label.` Opsi seperti itu tidak mengubah sidik bab, jadi
+`baru`, misalnya `* [5 baru w+1] Label.` Opsi seperti itu tidak mengubah sidik bab, jadi
 simpanan lama tetap berlaku.
 
 Bila hasil sebuah pilihan mengubah keadaan (seseorang ditahan, pergi, atau meninggal),
@@ -258,7 +259,7 @@ ditulis sesudah pertanyaan dan sebelum opsi pertama.
 | 5 kg | 4 kg |
 % Catatan di bawah tabel (opsional).
 ~ Petunjuk yang muncul bila pemain menekan "Buka petunjuk" (wajib).
-* [10 i+2] Jawaban yang benar.
+* [10] Jawaban yang benar.
 > Akibat.
 ! Cara memecahkannya.
 ```
@@ -307,7 +308,7 @@ ronde. Ada tiga jenis ronde, dan semuanya punya nama dalam kurung siku:
 - `?dc [Nama] pertanyaan`: temukan celah. Opsinya kutipan dari kalimat lawan yang baru saja
   terdengar, tanpa cara berargumen. Kutipan harus sama persis dengan dialognya.
 
-Setiap ronde wajib punya `~ siasat: nama | penjelasan` (akal di balik kalimat lawan) atau
+Debat boleh lima sampai tujuh ronde. Setiap ronde wajib punya `~ siasat: nama | penjelasan` (akal di balik kalimat lawan) atau
 `~ ujian: nama | penjelasan` (yang sedang diuji hakim, saksi, atau kawan sendiri). Keduanya
 baru dibuka sesudah ronde itu dijawab.
 
@@ -333,10 +334,10 @@ Token opsi:
 | Token | Arti |
 | --- | --- |
 | `10` | Poin. |
-| `i+2`, `l-1`, `t+5` | Ubah integritas, kepemimpinan, ancaman (0–100, makin kecil geraknya di dekat ujung skala). |
+| `s+2`, `w-1`, `t+5` | Ubah Satya, Wicaksana, ancaman (0–100, makin kecil geraknya di dekat ujung skala). |
 | `+flag` | Beri flag. |
 | `?flag`, `?a\|b`, `!flag` | Syarat: punya flag, punya salah satu, tidak punya. |
-| `I>=80`, `L<50`, `T>=90`, `P>=0.8` | Syarat statistik; `P` adalah persentase poin (0..1). |
+| `S>=80`, `W<50`, `A>=60`, `T>=90`, `P>=0.8` | Syarat statistik: Satya, Wicaksana, Adhi, ancaman; `P` adalah persentase poin (0..1). |
 | `#3:a,b,c,d` | Syarat: minimal 3 dari daftar flag. |
 | `->5351` | Pindah ke bab. |
 | `END:id` | Langsung ke ending cepat. |
@@ -345,28 +346,38 @@ Token opsi:
 | `baru` | Opsi tambahan sesudah rilis; ditulis paling akhir dan tidak mengubah sidik bab. |
 | `#bukti`, `#hukum`, ... | Cara berargumen, hanya di ronde `?d`. |
 
-Opsi yang terkunci hanya karena kurang bukti, integritas (`I>=`), atau kepemimpinan
-(`L>=`) tetap ditampilkan beserta alasannya, tanpa isinya. Setiap keputusan wajib
+Opsi yang terkunci hanya karena kurang bukti, Satya (`S>=`), atau Wicaksana
+(`W>=`) tetap ditampilkan beserta alasannya, tanpa isinya. Setiap keputusan wajib
 punya pilihan lain yang tidak terkunci.
 
-### Tiga indikator
+### Tiga indikator dan satu cermin
 
-Aturannya ada di `js/vn-rules.js` dan dipakai bersama oleh mesin dan pemeriksa naskah.
+Aturannya ada di `js/vn-rules.js` dan dipakai bersama oleh mesin dan pemeriksa naskah. Rumusan
+Tri Krama Adhyaksa mengikuti Instruksi Jaksa Agung 2/2021.
 
-- **Integritas** turun bila tokoh utama memilih jalan pintas, menutupi kesalahan, atau
-  menjanjikan yang bukan wewenangnya.
-- **Kepemimpinan** turun bila ia bertindak sendirian, mengorbankan bawahan, menghindar,
-  atau mengabaikan masukan tim. Indikator ini juga turun setiap kali ia pindah tugas.
-- **Ancaman** turun bila saksi dilindungi, langkahnya resmi dan tercatat, atau lawan
-  kehilangan alat menekannya. Setiap akta punya tingkat ancaman wajarnya sendiri.
+- **Satya** (`s`): kesetiaan pada kejujuran. Turun bila tokoh utama menutupi kesalahan, menerima
+  imbalan, berbohong, atau mengambil jalan pintas yang ia tahu keliru. Fitnah, pindah tugas, dan
+  nasib buruk tidak mengubahnya.
+- **Adhi**: kesempurnaan dalam bertugas. Tidak punya token; mesin menghitungnya dari ketepatan dua
+  puluh keputusan terakhir. Jangan memakai `s` atau `w` untuk menghargai jawaban yang sekadar tepat.
+- **Wicaksana** (`w`): kebijaksanaan dalam tutur kata dan memakai kekuasaan. Turun bila ia
+  mempermalukan orang, mengorbankan bawahan, atau berlebihan; naik bila ia adil kepada yang lemah
+  maupun yang bersalah.
+- **Ancaman** (`t`): seberapa keras lawan mengincarnya. Ia bukan nilai. Langkah yang benar sering
+  menaikkannya.
 
-Pilihan yang benar tidak selalu menaikkan semuanya: langkah yang tepat sering menaikkan
-ancaman, dan pilihan yang aman bagi dirimu sering menurunkan kepemimpinan.
+Banyak keputusan yang baik menukar satu dengan yang lain, misalnya jujur tetapi melukai orang yang
+tidak bersalah. Isi dua indikator hanya bila pilihannya benar-benar menguji keduanya.
+
+Setiap keputusan menguji satu nilai Trapsila Adhyaksa BerAKHLAK, ditulis sesudah `?`:
+`{P}` Berorientasi Pelayanan, `{A}` Akuntabel, `{K}` Kompeten, `{H}` Harmonis, `{L}` Loyal,
+`{D}` Adaptif, `{B}` Kolaboratif. Teka-teki dan pilihan bukti otomatis `{K}`, ronde debat otomatis
+`{D}`. Keputusan biasa tanpa kode ditolak compiler.
 
 ## Ending
 
 ```text
-@@ENDING s5_mahkota_hukum | Mahkota di Bawah Hukum | saga:s5 | I>=80 ?mk_bukti_kuat #3:a,b,c,d
+@@ENDING s5_mahkota_hukum | Mahkota di Bawah Hukum | saga:s5 | S>=80 ?mk_bukti_kuat #3:a,b,c,d
 Deskripsi ending (boleh beberapa baris).
 @place Gedung Bundar · Lobi
 @time Dua tahun kemudian
@@ -494,7 +505,7 @@ bukti yang tidak pernah diberikan, atau pool ending yang ending terakhirnya
 masih bersyarat. Naskah yang dirilis sebaiknya tanpa peringatan.
 
 `scripts/check-story.mjs` lalu menyimulasikan permainan dengan strategi
-terbaik, terburuk, acak, campuran, bertahan, dan integritas rendah. Pemeriksaan
+terbaik, terburuk, acak, campuran, bertahan, dan Satya rendah. Pemeriksaan
 gagal bila ada jalan buntu, data basi, ending cepat yang tidak tercapai,
 teka-teki yang jawabannya tidak cocok dengan tabelnya, keputusan yang di salah satu
 jalur menampilkan kurang dari tiga pilihan, atau jawaban terbaik yang

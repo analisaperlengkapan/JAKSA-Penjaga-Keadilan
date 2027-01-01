@@ -4,29 +4,57 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/).
 
 ## [13.0.0] - 2027-01-01
 
-Lima belas bab baru, dua cara bermain baru (memilih alat bukti dan berdebat dalam lima sampai
-enam ronde), dan minimal tiga pilihan di setiap keputusan. Tugas setiap jabatan dicocokkan
-dengan aturan organisasi Kejaksaan, dan jarak antarkenaikan pangkat dibuat wajar. Catatan ini
-bebas bocoran.
+Cerita bertambah lebih dari separuhnya: lima akta baru, lima puluh enam bab baru, dua cara
+bermain baru (memilih alat bukti dan berdebat), dan indikator yang dirombak total menurut doktrin
+Kejaksaan. Tugas setiap jabatan dicocokkan dengan aturan organisasi, dan jarak antarkenaikan pangkat
+dibuat wajar. Catatan ini bebas bocoran.
 
-### Perkara yang lebih beragam
+### Lima akta baru
 
-- Empat belas bab utama baru, antara lain tentang satwa dilindungi, kekerasan dalam rumah
-  tangga, cukai, tambang emas di kawasan hutan, iuran pekerja, klaim jaminan kesehatan, judi
-  daring, asuransi, koneksitas, dan bantuan hukum timbal balik. Nomor bab sesudahnya bergeser.
-- Lebih banyak bidang yang mendapat adegannya sendiri: Perdata dan Tata Usaha Negara,
-  Pembinaan, Intelijen, Pidana Militer, Pemulihan Aset, sampai Badan Pendidikan dan Pelatihan,
-  bersama penyidik dari luar Kejaksaan seperti Bea dan Cukai dan polisi kehutanan.
-- Delapan belas tokoh dan tiga latar baru. Semua tokoh yang berbicara punya potret.
+- Satu akta mencekam tentang desa yang terlalu sunyi, dengan satu benang yang baru putus
+  bertahun-tahun kemudian. Ceritanya fiksi, dan korban diperlakukan dengan hormat.
+- Akta-akta tentang perkara yang melibatkan pejabat tinggi, dari gedung dewan di kabupaten
+  sampai pimpinan lembaga negara.
+- Lebih banyak lembaga ikut bekerja di dalam cerita: polsek, polres, polda, Bareskrim, Propam,
+  KPK, BPK, BPKP, PPATK, inspektorat daerah, TNI, DPR, dan DPD.
+- Empat akhir cepat baru. Nomor akta sesudahnya bergeser; simpanan lama ikut disesuaikan.
+
+### Semua jenis perkara
+
+- Dua puluh tiga bab berdiri sendiri, antara lain tentang satwa dilindungi, kekerasan dalam rumah
+  tangga, cukai, tambang di kawasan hutan, iuran pekerja, klaim jaminan kesehatan, judi daring,
+  asuransi, koneksitas, lalu lintas, uang palsu, konsumen, dana sekolah, pupuk bersubsidi, umrah,
+  kekerasan seksual, pekerja migran, perkawinan anak, keselamatan kerja, merek, cagar budaya,
+  penyelundupan manusia, obat palsu, pajak, pidana mati, dan pelanggaran HAM yang berat.
+- Kewenangan di luar penuntutan ikut dimainkan: Jaksa Pengacara Negara, pembubaran perseroan,
+  pembatalan perkawinan, kerja sosial, penghentian penyidikan pajak, denda damai, pemulihan aset,
+  sampai bantuan hukum timbal balik. Petanya ada di `docs/STORY.md` (berisi bocoran).
+- Rujukan dan glosarium memakai peraturan terbaru yang berlaku sampai akhir 2026. Peraturan yang
+  baru disetujui dan belum jelas nomornya ditulis apa adanya.
+- Empat puluh delapan tokoh baru. Semua tokoh yang berbicara punya potret.
+
+### Indikator dirombak total
+
+- **Integritas** dan **Kepemimpinan** diganti **Satya**, **Adhi**, dan **Wicaksana** dari Tri Krama
+  Adhyaksa. Dulu jawaban yang benar dihitung dua sampai tiga kali; kini ketiganya mengukur hal yang
+  berbeda, dan sembilan puluh enam pilihan benar-benar menukar yang satu dengan yang lain.
+- Adhi tidak bisa dikejar: ia dihitung dari ketepatan dua puluh keputusan terakhirmu.
+- Ancaman tidak lagi mengurangi nilai. Ia tampil sebagai kata, mengubah jalan cerita, dan puncaknya
+  dicatat di akhir sebagai bukti bahwa kamu tetap berdiri.
+- Predikat akhir mengikuti cara penilaian kinerja pegawai negeri: hasil kerja disilangkan dengan
+  perilaku kerja. Keputusan yang tepat saja tidak cukup, begitu pula niat yang baik.
+- Setiap keputusan menguji satu nilai **Trapsila Adhyaksa BerAKHLAK**, dan Rapor menampilkan
+  profilnya.
+- Simpanan lama dihitung ulang dengan aturan baru.
 
 ### Memilih alat bukti
 
-- Dua puluh enam keputusan menampilkan kartu berfoto. Kamu memilih mana yang benar-benar menjawab
+- Tiga puluh tujuh keputusan menampilkan kartu berfoto. Kamu memilih mana yang benar-benar menjawab
   apa yang harus dibuktikan, lalu setiap kartu dijelaskan, termasuk yang tidak kamu pilih.
 
 ### Debat
 
-- Delapan belas bab berisi adu argumen lima sampai enam ronde, sejak pendidikan jaksa. Setiap
+- Dua puluh dua bab berisi adu argumen lima sampai tujuh ronde, sejak pendidikan jaksa. Setiap
   jawaban punya cara berargumen: tunjukkan bukti, pakai aturan, uji logikanya, balik bertanya,
   dan seterusnya. Pengukur keyakinan bergerak setelah setiap ronde, dan hasil debatnya disebut
   lagi kemudian.
@@ -36,12 +64,15 @@ bebas bocoran.
   debat yang kamu menangkan.
 - Kedua pihak tampil berhadapan selama debat, di ponsel maupun di layar lebar.
 
+### Teka-teki
+
+- Delapan teka-teki berlampiran baru, sehingga seluruhnya menjadi dua puluh tiga.
+
 ### Barang bukti
 
-- Dua puluh barang bukti baru, sebagian hanya terbuka lewat ronde debat yang tepat, sehingga
-  seluruhnya menjadi 171.
-- Empat puluh tujuh foto baru. Beberapa bukti lama yang tadinya berbagi foto kini punya foto
-  sendiri.
+- Lima puluh satu barang bukti baru, sebagian hanya terbuka lewat ronde debat yang tepat, sehingga
+  seluruhnya menjadi 196.
+- Lebih dari seratus foto baru. Bukti lama yang tadinya berbagi foto kini punya foto sendiri.
 
 ### Minimal tiga pilihan
 
@@ -117,7 +148,7 @@ Acuannya PER-006/A/JA/07/2017 yang terakhir diubah dengan Peraturan Kejaksaan 3/
 
 ### Pimpinan memimpin, tim turun ke lapangan
 
-Dasarnya Perpres 38/2010 yang terakhir diubah dengan Perpres 15/2024: Jaksa Agung
+Dasarnya Perpres 38/2010 yang terakhir diubah dengan Perpres 45/2026: Jaksa Agung
 memimpin dan mengendalikan, Kepala Kejaksaan Tinggi dan Negeri mengendalikan
 pelaksanaan tugas di daerahnya, dan setiap pimpinan satuan memimpin serta memberi
 petunjuk kepada bawahannya.
@@ -129,7 +160,7 @@ petunjuk kepada bawahannya.
   bab kini dikerjakan tim di lapangan, yang melapor lewat radio, video, atau telepon.
 - Keputusan dari jauh ada ongkosnya: laporan yang tidak lengkap, anak buah yang dalam
   bahaya, dan perintah keliru yang harus kamu tanggung sendiri.
-- Andi Syahputra, jaksa muda dari Tanjung Sela, kembali sebagai penyidik di Gedung
+- Andi Syahputra, jaksa baru di Tanjung Sela, kembali sebagai penyidik di Gedung
   Bundar dan sering menjadi mata dan telingamu.
 
 ### Cerita

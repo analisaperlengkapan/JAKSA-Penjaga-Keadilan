@@ -14,29 +14,34 @@ terungkap ketika kamu sampai di sana.
 
 ## Ringkasan (versi 13.0.0)
 
-- **7 saga**, **32 akta**, **238 bab** (186 bab utama dan 52 cabang)
+- **7 saga**, **37 akta**, **279 bab** (226 bab utama dan 53 cabang)
 - **17 jenjang jabatan**, dimulai dari calon jaksa, dengan mutasi antarsatuan
   kerja
-- **427 keputusan** dengan **1.327 pilihan**, minimal tiga di setiap keputusan kecuali
+- **529 keputusan** dengan **1.637 pilihan**, minimal tiga di setiap keputusan kecuali
   persimpangan karier dan penutup saga, masing-masing dengan akibat dan penjelasan hukum
-- **26 pilihan alat bukti**: dari beberapa benda di meja, mana yang benar-benar
+- **37 pilihan alat bukti**: dari beberapa benda di meja, mana yang benar-benar
   menjawab apa yang harus dibuktikan
-- **18 debat**: adu argumen lima sampai enam ronde melawan orang yang dalilnya masuk akal
+- **22 debat**: adu argumen lima sampai tujuh ronde melawan orang yang dalilnya masuk akal
 - **Perkara dari banyak bidang**: pidana umum, korupsi, pencucian uang, narkotika,
-  siber, tambang, kelautan, kehutanan, satwa, lingkungan, tanah, cukai, perbankan,
-  asuransi, kesehatan, pemilu, perdagangan orang, koneksitas, perdata, dan lintas negara
-- **15 teka-teki berlampiran**: tabel data asli perkara yang harus dihitung
+  siber, tambang, kelautan, kehutanan, satwa, lingkungan, tanah, cukai, pajak, perbankan,
+  asuransi, kesehatan, konsumen, lalu lintas, ketenagakerjaan, perkawinan, cagar budaya, merek,
+  pemilu, kekerasan seksual, perdagangan orang, pekerja migran, koneksitas, perdata, pelanggaran
+  HAM yang berat, dan lintas negara
+- **Babak mencekam dan perkara besar**: desa yang terlalu sunyi, dan perkara yang menyentuh
+  pejabat tinggi negara, bersama polsek sampai Mabes Polri, KPK, BPK, BPKP, PPATK, dan
+  inspektorat daerah
+- **23 teka-teki berlampiran**: tabel data asli perkara yang harus dihitung
   sendiri, dengan petunjuk opsional
-- **75 akhir**: 46 akhir cepat, 20 akhir saga, dan 9 akhir final, masing-masing
+- **79 akhir**: 50 akhir cepat, 20 akhir saga, dan 9 akhir final, masing-masing
   sebuah adegan dengan tempat, waktu, dan percakapannya sendiri
-- **171 bukti**, **146 tokoh**, **102 istilah** glosarium, **42 rujukan** hukum
-- Sekitar **178 ribu kata** naskah, ditulis dalam format teks di `story/`
+- **196 bukti**, **176 tokoh**, **119 istilah** glosarium, **67 rujukan** hukum
+- Sekitar **215 ribu kata** naskah, ditulis dalam format teks di `story/`
 - **Adegan yang menanggapi pilihanmu**: tokoh utama ikut bicara, lawan bicaranya
   menjawab, dan banyak bab ditutup kejadian yang menarik ke bab berikutnya
 - **Pilihan lama yang kembali**: hampir setiap keputusan disinggung lagi di bab
   berikutnya, kadang jauh sesudah kamu melupakannya
-- **Nilai yang bisa dibaca**: tiga indikator yang bisa naik dan turun, masing-masing
-  dengan dampaknya, lalu nilai 0–100 dan predikat di setiap akhir cerita
+- **Satya, Adhi, Wicaksana**: tiga indikator dari doktrin Tri Krama Adhyaksa, profil Trapsila
+  Adhyaksa BerAKHLAK, dan predikat akhir menurut cara penilaian kinerja pegawai negeri
 - **Kembali ke keputusan lama**: pilihan yang keliru bisa diulang dari titik mana
   pun tanpa memulai dari awal
 - **Ilustrasi realistis** satu layar penuh: potret semua tokoh, 108 latar lokasi,
@@ -75,10 +80,10 @@ dan mengubah akhir final.
 
 ## Fitur
 
-- Alur bercabang dengan konsekuensi pada **poin, integritas, kepemimpinan, dan
+- Alur bercabang dengan konsekuensi pada **poin, Satya, Adhi, Wicaksana, dan
   ancaman** (lihat [Indikator dan nilai](#indikator-dan-nilai)).
 - **Opsi bergembok**: pilihan terbaik sering baru terbuka setelah kamu menemukan
-  bukti di cabang sebelumnya, atau setelah integritas atau kepemimpinanmu cukup.
+  bukti di cabang sebelumnya, atau setelah Satya atau Wicaksanamu cukup.
   Opsi yang terkunci tampil bertanda tanya beserta alasannya, tanpa isinya.
 - **Ulangi keputusan**: di **Riwayat**, tab **Keputusan** mencatat semua pilihanmu;
   ketuk **Ulangi dari sini** untuk kembali ke salah satunya. Layar akhir cerita
@@ -90,7 +95,7 @@ dan mengubah akhir final.
 - **Kartu bab** dengan lokasi, waktu, fokus hukum, teka-teki, serta tugas jabatan
   yang sedang kamu pegang.
 - **Rapor** berisi nilai sementara dan arti setiap indikator, bisa dibuka dengan
-  mengetuk ketiga meter di layar.
+  mengetuk meter di layar.
 - **Berkas** berisi catatan perkara, **Bukti**, **Pohon Perkara** yang
   menyambungkan pelaku lintas saga, **Karier**, **Tokoh**, **Glosarium**, dan
   **Riwayat** dialog.
@@ -110,16 +115,25 @@ dan mengubah akhir final.
 
 ## Indikator dan nilai
 
-| Indikator | Naik bila | Turun bila | Dampak |
-| --- | --- | --- | --- |
-| **Integritas** | jujur, menolak imbalan, taat hukum acara | jalan pintas, menutupi kesalahan, janji di luar wewenang | Syarat sebagian pilihan dan akhir terbaik. Di bawah 40 kamu diperiksa Pengawasan; di bawah 20 kamu diberhentikan. |
-| **Kepemimpinan** | membagi tugas, melindungi bawahan, bertanggung jawab | bertindak sendirian, menyalahkan bawahan, dan setiap pindah tugas | Syarat pilihan yang butuh tim solid. Mulai 70, tim memberi petunjuk teka-teki tanpa mengurangi nilai. |
-| **Ancaman** | menyentuh orang kuat, gegabah, membuka rencana terlalu dini | melindungi saksi, melapor lewat jalur resmi, dan ketika perkara selesai | Membuka jalur berbahaya di beberapa bab. Mulai 75, integritas dan kepemimpinan tergerus di setiap berkas baru. |
+Ketiga indikator memakai rumusan resmi **Tri Krama Adhyaksa**, doktrin Kejaksaan yang namanya juga
+tertulis di lambangnya.
 
-Nilai akhir 0–100 dihitung dari ketepatan keputusan (60%), integritas (20%),
-kepemimpinan (10%), dan keamanan, yaitu 100 dikurangi ancaman (10%). Predikatnya
-Sangat Baik (85 ke atas), Baik (70), Butuh Perbaikan (55), Kurang (40), dan Sangat
-Kurang. Nilai terbaik setiap saga tersimpan di menu **Pilih Saga**.
+| Indikator | Artinya | Cara berubah | Dampak |
+| --- | --- | --- | --- |
+| **Satya** | Kesetiaan yang bersumber pada rasa jujur, kepada Tuhan Yang Maha Esa, diri pribadi dan keluarga, maupun sesama manusia. | Naik bila jujur ketika jujur itu merugikanmu; turun bila menutupi kesalahan, menerima imbalan, atau berbohong. Fitnah tidak mengubahnya. | Syarat sebagian pilihan dan akhir. Di bawah 40 kamu diperiksa Pengawasan; di bawah 20 kamu diberhentikan. |
+| **Adhi** | Kesempurnaan dalam bertugas, berunsur utama rasa tanggung jawab. | Dihitung dari ketepatan dua puluh keputusan terakhirmu. Tidak ada jalan lain untuk menaikkannya. | Keyakinan awal di setiap debat. |
+| **Wicaksana** | Bijaksana dalam tutur kata dan tingkah laku, khususnya dalam menerapkan kekuasaan dan kewenangan. | Naik bila adil kepada yang lemah maupun yang bersalah; turun bila mempermalukan, mengorbankan bawahan, atau berlebihan. | Syarat sebagian pilihan. Mulai 70, tim memberi petunjuk teka-teki tanpa mengurangi catatanmu. |
+
+**Ancaman** tampil sebagai kata: Tenang, Diawasi, Diincar, Diburu. Ia mengubah jalan cerita dan membuka
+jalur berbahaya, tetapi tidak pernah mengurangi nilai; puncaknya dicatat di akhir cerita.
+
+Predikat akhir mengikuti cara penilaian kinerja pegawai negeri (PermenPANRB 6/2022): **hasil kerja**,
+yaitu ketepatan seluruh keputusanmu, disilangkan dengan **perilaku kerja**, yaitu rata-rata Satya dan
+Wicaksana. Hasilnya Sangat Baik, Baik, Butuh Perbaikan, Kurang, atau Sangat Kurang, dengan angka 0–100.
+
+Setiap keputusan juga menguji satu nilai **Trapsila Adhyaksa BerAKHLAK** (Berorientasi Pelayanan,
+Akuntabel, Kompeten, Harmonis, Loyal, Adaptif, Kolaboratif). Profilnya tampil di Rapor sebagai cermin,
+tanpa memengaruhi nilai.
 
 ## Tangkapan layar
 
@@ -237,7 +251,7 @@ Arsip Windows berukuran besar sehingga tidak di-commit ke Git. Build memerlukan 
 ├── story/
 │   ├── README.md              # Format naskah
 │   ├── 00-meta.txt            # Metadata, peringkat, glosarium, rujukan
-│   └── 10-saga1a.txt … 71-saga7b.txt  # Naskah Saga I–VII
+│   └── 10-saga1a.txt … 72-saga7c.txt  # Naskah Saga I–VII
 ├── docs/
 │   ├── screenshots/           # Gambar untuk dokumentasi
 │   ├── ARCHITECTURE.md        # Catatan teknis dan skema save
@@ -308,13 +322,13 @@ Jalankan `npm run build:pwa` setiap kali HTML, CSS, JS, atau gambar berubah;
 `build:story` sudah menjalankannya. `check:story` memastikan `js/vn-data.js` tidak basi, memeriksa struktur
 (target, opsi, ending cadangan, sambungan antarsaga), lalu menyimulasikan
 ribuan permainan dengan strategi terbaik, terburuk, acak, campuran, bertahan,
-dan integritas rendah. Pemeriksaan ini juga menghitung ulang jawaban setiap
+dan Satya rendah. Pemeriksaan ini juga menghitung ulang jawaban setiap
 teka-teki langsung dari tabelnya (`scripts/check-puzzles.mjs`) dan menjaga agar
 jawaban terbaik tidak bisa ditebak dari panjang teksnya. Perkenalan tokoh juga
 dijaga: nama dan jabatan tidak dijelaskan dua kali, dan "Jaksa Muda" hanya
 dipakai sebagai jenjang jabatan. Pada naskah saat ini
-seluruh 237 bab dan 75 akhir dapat dicapai, dan jalur terbaik dari Saga I sampai
-akhir final bernilai 3350/3350 poin.
+seluruh 279 bab dan 79 akhir dapat dicapai, dan jalur terbaik dari Saga I sampai
+akhir final bernilai 5050/5050 poin.
 
 ### Tanda tangan rilis
 

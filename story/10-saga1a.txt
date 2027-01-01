@@ -1,5 +1,5 @@
 // =====================================================================
-// SAGA I · AKAR SERABUT — bagian A (Akta 1–3)
+// SAGA I · AKAR SERABUT — bagian A (Akta 1–2)
 // Perkara kecil yang berdiri sendiri. Belajar membaca berkas.
 // =====================================================================
 

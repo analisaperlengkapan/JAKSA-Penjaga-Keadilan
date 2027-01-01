@@ -104,7 +104,7 @@ window.VN_DATA = {
 ```
 
 Syarat (`if`) berbentuk
-`{ all: [flag], any: [[flag, flag]], none: [flag], min: { I, L, T, P }, max: {...}, count: [{ n, flags }] }`.
+`{ all: [flag], any: [[flag, flag]], none: [flag], min: { S, W, A, T, P }, max: {...}, count: [{ n, flags }] }`.
 `P` adalah persentase poin (0..1) terhadap poin maksimum jalur yang dilalui.
 
 ## Mesin visual novel
@@ -115,9 +115,9 @@ menangani:
 - layar judul, peta saga, koleksi akhir, dan dialog nama;
 - kartu bab, dialog dengan efek mesin tik, pilihan, akibat, epilog, dan layar
   akhir;
-- penilaian poin, integritas, kepemimpinan, dan ancaman menurut `js/vn-rules.js`;
+- penilaian poin, Satya, Adhi, Wicaksana, dan ancaman menurut `js/vn-rules.js`;
 - kembali ke keputusan lama dari akibat, Riwayat, dan layar akhir;
-- opsi bergembok: opsi yang hanya kurang bukti, integritas, atau kepemimpinan
+- opsi bergembok: opsi yang hanya kurang bukti, Satya, atau Wicaksana
   ditampilkan terkunci beserta alasannya, opsi lain yang tidak memenuhi syarat
   disembunyikan;
 - Berkas (rapor, catatan, bukti, pohon perkara, karier, tokoh, glosarium,
@@ -147,16 +147,20 @@ suasana dan `dataset.speaker` menandai siapa yang sedang bicara.
 `js/vn-rules.js` (`window.VN_RULES`) dipakai oleh mesin, compiler, dan
 `check-story.mjs`, jadi simulasi selalu menghitung dengan cara yang sama:
 
-- `apply(state, opsi)` menerapkan `i`, `l`, dan `t` sebuah opsi. Makin dekat ke 0 atau
+- `apply(state, opsi)` menerapkan `s`, `w`, dan `t` sebuah opsi. Makin dekat ke 0 atau
   100, makin kecil geraknya;
-- `enter(state, dari, ke)` dijalankan saat berkas baru dibuka: kepemimpinan surut saat
-  pindah tugas, ancaman bergerak ke tingkat wajar aktanya, dan ancaman 75 ke atas
-  menggerus dua indikator lain. Hasilnya tampil di kartu bab beserta sebabnya;
-- `fired(state, akta)` memberi id akhir pemberhentian bila integritas di bawah 20;
-- `mark(ketepatan, state)` menghitung nilai 0–100 dan predikatnya;
+- `adhi(state)` menghitung Adhi dari dua puluh keputusan terakhir. Ia tidak pernah disimpan;
+- `enter(state, dari, ke)` dijalankan saat berkas baru dibuka: hanya ancaman yang
+  bergerak, menuju tingkat wajar aktanya. Satya dan Wicaksana tidak berubah karena fitnah atau
+  pindah tugas. Hasilnya tampil di kartu bab beserta sebabnya;
+- `fired(state, akta)` memberi id akhir pemberhentian bila Satya di bawah 20;
+- `mark(ketepatan, state)` menyilangkan hasil kerja dengan perilaku kerja (kuadran PermenPANRB
+  6/2022) menjadi predikat, lalu memberi angka 0–100 di dalam rentang predikat itu;
 - `pickTier(keputusan, kartu)` memilih tingkat hasil dari jumlah kartu bukti yang meleset;
-- `debate(poin, ronde)` menghitung pengukur keyakinan; `debateWin` ke atas berarti menang.
-  Geraknya dibagi jumlah ronde, jadi debat lima dan enam ronde sama beratnya.
+- `debateStart(state)` memberi keyakinan awal: 50, ditambah atau dikurangi Adhi, dan berkurang bila
+  kamu sedang diburu;
+- `debate(poin, ronde, awal)` menghitung pengukur keyakinan; `debateWin` ke atas berarti menang.
+  Geraknya dibagi jumlah ronde, jadi debat lima dan tujuh ronde sama beratnya.
 
 Kartu yang dipilih disimpan di `state.picks`, dengan kunci yang sama seperti `state.puzzles`,
 dan ikut terhapus bila keputusannya diulang.
@@ -365,7 +369,7 @@ atau memicu `pagehide`. Saat berpindah profil halaman dimuat ulang, dan flag
   sementara untuk mendeteksi `js/vn-data.js` yang basi, memeriksa struktur,
   lalu menyimulasikan permainan dengan aturan yang sama seperti mesin.
   Strategi: terbaik, terburuk, acak, campuran (dengan variasi jejak saga
-  sebelumnya), bertahan, integritas rendah, dan integritas yang terus ditekan,
+  sebelumnya), bertahan, Satya rendah, dan Satya yang terus ditekan,
   termasuk permainan penuh dari Saga I sampai akhir final. Pemeriksaan gagal bila ada jalan buntu, data
   basi, akhir cepat yang tidak tercapai, perkenalan tokoh yang mengulang nama
   atau jabatannya, "jaksa muda" yang bukan pangkat, ucapan orang yang ditulis
