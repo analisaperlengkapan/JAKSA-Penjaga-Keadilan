@@ -14,7 +14,7 @@ makam | Penjaga Makam | PM | Penjaga TPU Bandar Karya | Penjaga Makam | #7f8b96 
 @@END
 
 // ---------------------------------------------------------------------
-@@ACT 28 | Dua Bendera | Dua negara yang saling mengancam, dan kamu di antaranya | Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung
+@@ACT 29 | Dua Bendera | Dua negara yang saling mengancam, dan kamu di antaranya | Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung
 @summary Arvena dan Sorin bersaing merebut Indonesia. Di belakang keduanya, firma yang sama, yayasan yang sama, dan tujuh dana perwalian di sebuah negara pulau kecil.
 @jenjang ja
 // ---------------------------------------------------------------------
@@ -377,7 +377,7 @@ narrator @- [?b_perintah_weaver]: Inisial yang sama dengan tanda tangan di manda
 narrator @-: Malam itu kamu mengeluarkan agenda Endah dan meletakkan bagan itu di sebelahnya. Kamu membandingkan huruf L-nya. Lalu kamu mematikan lampu, seolah-olah itu bisa mengubah hurufnya.
 
 // ---------------------------------------------------------------------
-@@ACT 29 | Meja Bundar | Aula kaca di tepi danau, dan pujian yang terasa seperti undangan | Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung
+@@ACT 30 | Meja Bundar | Aula kaca di tepi danau, dan pujian yang terasa seperti undangan | Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung
 @summary Kanopi menampilkan wajah terhormatnya di forum dunia: Otoritas Integritas Global dan mesin penilai LUMEN. Di balik panggung, satu kursi ditawarkan kepadamu.
 @jenjang ja
 // ---------------------------------------------------------------------

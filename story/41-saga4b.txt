@@ -13,7 +13,7 @@ restu | Restu Mahardhika | RM | Manajer investasi · Terlapor | Manajer Investas
 @@END
 
 // ---------------------------------------------------------------------
-@@ACT 20 | Harga Sebuah Palu | Dua pihak yang berperkara, dan satu orang yang menawari keduanya | Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus · Madya Pati Jaksa · Kejaksaan Agung
+@@ACT 21 | Harga Sebuah Palu | Dua pihak yang berperkara, dan satu orang yang menawari keduanya | Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus · Madya Pati Jaksa · Kejaksaan Agung
 @promote JAM Pidsus Hasan Basri mengundurkan diri "karena alasan kesehatan". Jaksa Agung menunjukmu sebagai Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus, satu lantai di atas ruang Direktur yang tiga tahun kamu tempati.
 @jenjang plt_jampidsus
 // ---------------------------------------------------------------------
@@ -542,7 +542,7 @@ narrator @-: Malamnya, amplop bercap merpati di meja rumah dinasmu. Kamu tidak t
 narrator @johan: Sebulan kemudian Istana mengumumkan namamu sebagai Jaksa Agung Muda. Johan yang pertama memberi selamat. Ia menepuk bahumu. Kamu menghitung.
 
 // ---------------------------------------------------------------------
-@@ACT 21 | Wajah Palsu | Dua puluh detik yang cukup untuk menghapus dua puluh tahun | Jaksa Agung Muda Tindak Pidana Khusus · Nindya Pati Jaksa · Kejaksaan Agung
+@@ACT 22 | Wajah Palsu | Dua puluh detik yang cukup untuk menghapus dua puluh tahun | Jaksa Agung Muda Tindak Pidana Khusus · Nindya Pati Jaksa · Kejaksaan Agung
 @promote Masa pelaksana tugasmu habis di bulan keenam, tepat ketika Keputusan Presiden terbit: atas usul Jaksa Agung, kamu diangkat sebagai Jaksa Agung Muda Tindak Pidana Khusus definitif. Dua tahun lebih di golongan IV/d, pangkatmu naik menjadi Nindya Pati Jaksa. Kini setiap perkara korupsi besar di negeri ini berujung di mejamu.
 @jenjang jampidsus
 // ---------------------------------------------------------------------

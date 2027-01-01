@@ -18,10 +18,11 @@ gorengan | Penjual Gorengan | PG | Pedagang kecil · penerima pesan DanaKilat | 
 syahrial | Syahrial Tanjung | ST | Ketua DPRD Kabupaten Bukit Kemuning | Ketua DPRD | #b89a66 | peci mustache | Tidak pernah meletakkan mikrofon yang sudah berada di tangannya.
 rukiah | Rukiah | RU | Istri penambang · Desa Hulu Rambai | Warga Hulu Rambai | #b08d78 | hijab | Datang ke setiap rapat tanpa pernah diundang, dan selalu duduk di baris ketiga.
 bujang | Bujang Selamat | BS | Penambang emas · mantan penyadap karet | Penambang | #9c8a6c | cap | Dulu hafal setiap pohon karet di hulu. Sekarang hafal setiap lubangnya.
+barus | Hasudungan Barus | HB | Komandan Kodim Bukit Kemuning · Letnan Kolonel TNI | Komandan Kodim | #8f9a78 | short cap | Lebih banyak mendengar daripada memerintah, dan anak buahnya justru karena itu bergerak cepat.
 @@END
 
 // ---------------------------------------------------------------------
-@@ACT 11 | Kemuning Memilih | Sawit di lereng, kopi di puncak, dan pilkada tujuh bulan lagi | Kepala Kejaksaan Negeri · Adi Wira Jaksa · Kejari Bukit Kemuning
+@@ACT 12 | Kemuning Memilih | Sawit di lereng, kopi di puncak, dan pilkada tujuh bulan lagi | Kepala Kejaksaan Negeri · Adi Wira Jaksa · Kejari Bukit Kemuning
 @summary Setahun pertama sebagai Kajari definitif: Forkopimda, prapenuntutan, Sentra Gakkumdu, dan uji coba yang kelak menjadi senjata nasional.
 @promote Mutasi dan promosi: empat tahun sebagai kepala seksi memenuhi syaratnya, dan SK Jaksa Agung menempatkanmu sebagai Kepala Kejaksaan Negeri Bukit Kemuning dengan kenaikan pangkat menjadi Adi Wira Jaksa. Tanjung Sela menerima Kajari definitif baru, dan kamu menyeberang ke kabupaten di punggung bukit: kebun sawit di lereng, kopi di puncak, dan pilkada tujuh bulan lagi.
 @jenjang kajari
@@ -627,7 +628,7 @@ ibu @telepon: Ada pesanan toga. Besok ada anak orang yang mau jadi hakim. Ibu pe
 
 === 2554 | Serangan Fajar
 @branch 2504
-@next 2505
+@next 2508
 @place Siaran Langsung · Desa Lubuk Tua · Balai Dusun
 @time Tahun 10 · Bulan ke-11 · 04.10
 @bg village
@@ -661,6 +662,86 @@ narrator: Matahari belum terbit. Pukul tujuh, tempat pemungutan suara dibuka.
 @place Desa Lubuk Tua · Tempat Pemungutan Suara
 @time Pukul 07.00
 narrator @darmi: Pukul tujuh, sebagai Kajari, kamu berkeliling meninjau. Di Lubuk Tua, Mbah Darmi datang paling pagi dengan kebaya cokelat. Ia lama sekali di bilik suara. Ketika keluar, ia mengangkat kelingkingnya yang ungu ke arahmu seperti anak kecil memamerkan gigi tanggal.
+
+=== 2508 | Tanda Silang
+@place Desa Sungai Rambai · Rumah Mbah Darmi
+@time Tahun 11 · Bulan ke-1 · 23.15
+@bg night
+@focus Fitnah sebagai dukun santet, melindungi orang yang dituduh, dan apa yang sebenarnya diancam pidana oleh KUHP.
+@note Dalam sembilan malam, sembilan pintu di tiga desa diberi tanda silang merah. Siapa pun yang pintunya ditandai akan didatangi orang banyak pada malam berikutnya.
+@puzzle Siapa yang memilih pintunya, dan dengan dasar apa?
+narrator: Yang pertama pindah ke rumah anaknya di kota. Yang kedua dilempari batu sampai gentingnya habis. Yang ketiga ditemukan pagi-pagi di kandang kambingnya sendiri, hidup, tetapi sejak itu ia tidak mau berada di ruangan yang ada jendelanya.
+narrator: Malam ini tanda kesepuluh. Catnya belum kering. Kamu menyentuhnya tanpa sengaja waktu mendorong pintu, dan warna itu menempel di telapak tanganmu sampai dua hari.
+darmi: Masuk, Nak. Hati-hati, catnya masih basah. (menyodorkan kain lap) Saya dengar waktu mereka mengecat. Saya kira tikus. Tikusnya pakai sandal.
+you: Mbah tidak lari?
+darmi: Ke mana? Yang lari tadi siang malah dikejar. (duduk di dipan, kakinya tidak sampai ke lantai) Cucu saya sudah saya titipkan. Saya mandi dulu, pakai kebaya yang bagus. Kalau memang malam ini, saya tidak mau ditemukan dengan daster.
+narrator @ningsih: Ningsih mengintip lewat celah papan. Ia menutupi cahaya ponselnya dengan telapak tangan, lalu menghitung tanpa suara. Bibirnya berhenti di angka enam puluh.
+ningsih: Lampunya dimatikan semua, Pak. Mereka jalan pelan. (mundur selangkah) Saya lebih suka kalau mereka teriak.
+narrator: Lalu terdengar ketukannya. Bukan di pintu. Di dinding, rendah, di sekeliling rumah, dari segala arah. Tok. Tok. Tok. Sabar sekali, seperti menanyakan apakah ada orang di dalam.
+barus @telepon: Pak Kajari, Kapolres sudah minta bantuan kami. Dua truk sudah jalan. Dua puluh lima menit. Jangan ada yang keluar.
+? Dua puluh lima menit. Di dalam ada seorang nenek, kamu, dan Ningsih. Di luar ada enam puluh orang yang yakin sedang menyelamatkan desanya. Apa yang kamu lakukan?
+* [3 l-2 t+2] Buka pintu, perkenalkan diri, dan sebutkan pasal yang akan kamu kenakan kepada setiap orang yang menyentuh rumah ini.
+> Mereka tahu siapa kamu. Seseorang berteriak bahwa Kajari saja sudah kena guna-guna. Batu pertama mengenai kusen, dan truk tentara datang ketika papan dinding belakang sudah lepas tiga.
+! Menyebut ancaman pidana kepada kerumunan yang sedang takut jarang meredakannya. Keselamatan orang yang terancam didahulukan, penindakan menyusul.
+< darmi: (dari dalam) Nak, sudah. Masuk. Nanti kamu yang kena.
+* [10 i+2 l+2 t-2 +darmi_selamat] Nyalakan semua lampu, buka jendela depan, dan minta Mbah Darmi membuatkan kopi. Panggil nama tiga orang yang kalian kenali, dan tanyakan anaknya sakit apa.
+> "Pak Samin. Anaknya yang demam itu sudah dibawa ke Puskesmas belum?" Ketukan di dinding berhenti. Lama sekali. Lalu sebuah suara menjawab bahwa belum, tidak ada bensin. Orang keempat yang dipanggil namanya mulai menangis. Ketika truk tentara datang, di beranda ada tujuh gelas kopi, dan dua di antaranya sudah kosong.
+! Kerumunan terdiri dari orang-orang yang punya nama dan ketakutan sendiri-sendiri. Memisahkan mereka menjadi perorangan, sambil menunggu aparat yang berwenang, adalah perlindungan yang paling aman di sini.
+< you: Yang kecil masih batuk, Pak Samin? Masuk saja dulu. Gelapnya sama saja di dalam.
+< darmi: (sudah menyalakan kompor) Gulanya tinggal sedikit. Yang marah tidak saya kasih gula.
+* [5] Selimuti Mbah Darmi, bawa ia lewat pintu dapur, dan bersembunyi di kebun kopi sampai truknya datang.
+> Kalian bertiga tiarap di antara batang kopi. Dari sana kalian melihat rumah itu dibongkar papan demi papan, dengan tertib, seperti orang bergotong royong. Mbah Darmi menonton sampai selesai. Yang ia tanyakan cuma kompornya.
+! Menyelamatkan orangnya sudah benar. Tetapi keluar ke tempat gelap yang sudah dikepung sangat berisiko, dan rumah korban hilang tanpa seorang pun yang dikenali.
+< ningsih: (berbisik) Itu Pak Samin yang melepas engselnya. Dia tukang kayu. Rapi sekali.
+@place Balai Desa Sungai Rambai
+@time Pagi harinya · 06.30
+narrator @barus: Letkol Barus duduk di lantai balai desa bersama warga, baretnya dilipat di bawah pahanya. Ia mendengarkan jauh lebih banyak daripada berbicara. Tentaranya sedang memasang kembali genteng rumah kedua.
+barus: Mereka bukan penjahat, Pak Kajari. Mereka ketakutan, dan ada yang memberi mereka daftar. (menyerahkan selembar kertas lecek) Ini beredar di grup ronda. Sepuluh nama. Nomor sepuluhnya nenek yang tadi malam membuatkan saya kopi.
+fadli: Dan mereka merasa dilindungi undang-undang, Pak. Di grup itu ada yang menulis: "Sekarang santet sudah ada pasalnya. Kalau polisi tidak bergerak, kita boleh."
+? Kepala desa memintamu menjelaskan pasal itu kepada dua ratus orang yang semalam tidak tidur. Apa yang kamu katakan?
+* [10 i+1 l+2 +pasal_santet_jelas] Pasal itu untuk orang yang mengaku sakti dan menjual jasanya. Siapa di antara yang sepuluh ini pernah menawarkan santet? Ada yang punya kuitansinya?
+> Orang saling pandang. Seseorang di belakang tertawa, lalu buru-buru menutup mulut. Tidak ada yang punya kuitansinya. Yang ada cuma daftar, dan tiba-tiba semua orang ingin tahu siapa yang mengirimkannya pertama kali.
+! Pasal 252 KUHP mengancam orang yang menyatakan dirinya punya kekuatan gaib, lalu memberi harapan, menawarkan, atau memberikan bantuan jasa untuk mencelakai orang lain. Pasal itu dibuat justru untuk mencegah main hakim sendiri. Orang yang dituduh tetap dilindungi.
+< you: Yang dilarang itu jualannya, Bapak-Ibu. Bukan keriputnya.
+< darmi: (mengangkat tangan) Saya jualan pisang. Apa itu masuk?
+* [5] Bacakan bunyi pasalnya lengkap, lalu ancaman untuk kekerasan bersama-sama di muka umum.
+> Kamu membacanya dengan jelas dan benar. Dua ratus orang mengangguk. Di warung, sejam kemudian, versi yang beredar adalah bahwa santet kena satu tahun enam bulan dan memukul dukun kena lima tahun, jadi dukunnya lebih murah.
+! Penerangan hukum yang baik menjawab ketakutan pendengarnya, bukan hanya membacakan undang-undang. Isi yang tepat bisa dipahami terbalik.
+< fadli: Secara hukum semuanya benar, Pak. (melihat ke arah warung) Secara warung, belum.
+* [2 i-1] Katakan santet itu tidak ada, dan orang zaman sekarang seharusnya malu mempercayainya.
+> Balai desa itu menjadi dingin. Tidak ada yang membantah. Sesudah kamu pulang, seorang bapak tua berkata pelan bahwa Pak Kajari orangnya baik, cuma belum pernah kena saja.
+! Aparat menegakkan hukum atas perbuatan, dan tidak perlu memenangkan perdebatan tentang keyakinan. Merendahkan orang yang takut menutup telinga mereka.
+< barus: (pelan) Waktu saya bertugas di perbatasan, Pak, saya juga pernah bilang begitu. Sekali.
+@place Kejari Bukit Kemuning · Ruang Rapat
+@time Tiga hari kemudian
+narrator @ningsih: Ningsih yang pertama melihatnya. Ia menancapkan sepuluh jarum merah di peta desa, mundur tiga langkah, dan memiringkan kepala.
+ningsih: Dukun itu biasanya tinggalnya berpencar, kan, Pak? (menarik benang dari jarum pertama ke jarum terakhir) Yang ini kok antre.
+?b 3 Mana tiga yang menunjukkan bahwa daftar itu dibuat untuk mendapatkan tanah?
+# Bukan siapa yang takut. Siapa yang untung kalau mereka takut.
+= peta-lahan | Sepuluh jarum di peta | Kesepuluh rumah berada di satu garis lurus, tepat di rencana jalan baru menuju tambang batu. | ya | Ketakutan tidak pernah lurus. Rencana jalan selalu lurus.
+= cat-merah | Kaleng cat merah | Ditemukan di gudang kantor makelar tanah. Campurannya sama dengan cat di pintu Mbah Darmi. | ya | Ini menghubungkan tangan yang mengecat dengan orang yang mau membeli.
+= kafan | Bungkusan kain putih dan jarum | Ditemukan warga di bawah tangga rumah ketiga. | tidak | Benda seperti ini menakutkan dan gampang ditaruh siapa saja. Ia menjelaskan mengapa orang percaya, bukan siapa yang berkepentingan.
+= kontrak | Tiga surat jual beli tanah | Ditandatangani sehari sesudah tandanya muncul, dengan harga sepersepuluh. | ya | Urutannya jelas: tanda, malam yang panjang, lalu tanda tangan.
+= rekam-medis | Kartu Puskesmas tiga warga yang sakit | Dua radang paru-paru, satu demam berdarah. | tidak | Ini membantah santetnya. Ia belum menunjukkan siapa yang membuat daftar.
+= ponsel | Grup ronda, 214 anggota | Hampir semua orang meneruskan daftar itu. | tidak | Meneruskan berita bohong itu salah, tetapi dua ratus empat belas orang yang takut bukan pembuat rencananya.
+~ Cari tiga benda yang tetap masuk akal kalau kata "santet" dihapus dari ceritanya.
+* [10 i+2 l+2 +daftar_tanah] Garisnya, catnya, dan surat jual belinya.
+> Makelar itu punya nama, kantor, dan kalender dengan sepuluh tanggal dilingkari. Yang kesebelas juga sudah dilingkari. Ningsih mencari nama di tanggal itu, menemukannya, lalu diam: pemiliknya penjual gorengan di depan kantor Bawaslu.
+! Menyebarkan fitnah yang memicu kekerasan, menghasut orang banyak, dan memperoleh tanah dengan ancaman adalah tindak pidana yang berbeda-beda. Pembuat rencananya dituntut atas semuanya; orang yang ikut-ikutan dinilai menurut perannya.
+< ningsih: Sepersepuluh harga, Pak. Ternyata itu tarifnya takut.
+* [5 +daftar_tanah] Dua menunjuk ke makelarnya. Satu hanya menjelaskan mengapa orang takut.
+> Fadli memindahkan satu benda ke meja lain. "Ini untuk penyuluhan," katanya. "Yang ini untuk sidang." Kalian butuh dua hari lagi untuk menemukan penggantinya.
+! Membedakan bukti yang membantah kabar bohong dari bukti yang menunjukkan pembuatnya membuat perkara tetap lurus.
+< fadli: Jangan dibuang, Pak. Ditaruh di tempat yang benar saja.
+* [2 l-1] Kamu masih mencari siapa dukunnya.
+> Ningsih mencabut benang itu dan memasangnya kembali, lebih kencang. "Lihat garisnya, Pak," katanya. "Jangan lihat pintunya."
+! Selama pertanyaannya masih tentang santet, pembuat daftar itu aman. Tanyakan siapa yang diuntungkan.
+< ningsih: Semua orang melihat ke tempat yang dia suruh lihat, Pak. Termasuk kita.
+@place Desa Sungai Rambai · Rumah Mbah Darmi
+@time Sebulan kemudian · sore
+narrator @darmi [?darmi_selamat]: Pak Samin mengecat ulang pintu itu, hijau, tanpa diminta. Ia tidak meminta maaf dengan kata-kata. Ia mengecat tiga lapis.
+narrator @darmi [!darmi_selamat]: Pintu barunya dibuat Pak Samin, dari kayu yang lebih bagus daripada pintu yang dulu. Ia tidak berani mengetuk. Ia menyandarkannya di dinding waktu Mbah Darmi sedang ke ladang.
+darmi: Saya dengar Nak Kajari mau dipindah. (menyodorkan kopi) Di kota nanti, kalau ada yang mengetuk dinding, jangan dijawab, ya. Nyalakan lampu. Yang mau berbuat baik selalu mengetuk pintu.
 
 === 2505 | Kemuning Memilih
 @place Kejari Bukit Kemuning · Halaman Depan

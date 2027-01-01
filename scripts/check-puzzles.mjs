@@ -65,6 +65,17 @@ const SOLVERS = {
     });
     return `${only(hits, 'desa')}.`;
   },
+  2602: ({ rows }) => {
+    const count = (s, re) => num((s.match(re) || ['0'])[0]);
+    const seats = rows.map((r) => ({ name: r[0], p: count(r[1], /\d+ (Wakil )?Ketua DPRD/), k: count(r[1], /\d+ ketua fraksi/), a: count(r[1], /\d+ anggota/), got: num(r[2]) }));
+    const hits = [];
+    for (let a = 1; a < 20; a += 1) for (let k = a + 1; k < 25; k += 1) for (let p = k + 1; p < 30; p += 1) {
+      const short = seats.map((s) => ({ ...s, less: s.p * p + s.k * k + s.a * a - s.got })).filter((s) => s.less);
+      const role = short.length === 1 && { [a]: 'Seorang anggota biasa dari', [k]: 'Ketua', [p]: 'Pimpinan DPRD dari' }[short[0].less];
+      if (role) hits.push(`${role} Fraksi ${short[0].name}`);
+    }
+    return only(hits, 'orang yang tidak menerima');
+  },
   3103: ({ rows }) => {
     const net = {};
     rows.forEach(([from, to, v]) => { net[from] = (net[from] || 0) - num(v); net[to] = (net[to] || 0) + num(v); });

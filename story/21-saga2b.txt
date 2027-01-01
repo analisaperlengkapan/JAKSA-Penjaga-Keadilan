@@ -11,7 +11,7 @@ baskara | Baskara Wiratama | BW | Pemilik Wiratama Group | Konglomerat | #d8c38f
 @@END
 
 // ---------------------------------------------------------------------
-@@ACT 9 | Sertifikat Ganda | Satu kampung, dua pemilik, dan rumah yang belum pernah dijual | Kepala Seksi Tindak Pidana Khusus · Sena Wira Jaksa · Kejari Tanjung Sela
+@@ACT 10 | Sertifikat Ganda | Satu kampung, dua pemilik, dan rumah yang belum pernah dijual | Kepala Seksi Tindak Pidana Khusus · Sena Wira Jaksa · Kejari Tanjung Sela
 @promote Lebih dari setahun sudah lewat sejak perkara sungai. Dua tahun genap di golongan III/c, kamu naik pangkat: Madya Wira Jaksa menjadi Sena Wira Jaksa. Tiga balokmu diganti satu melati. Jabatanmu masih Kasi Pidsus Tanjung Sela, tetapi para pengusaha pelabuhan mulai menyapamu dengan nada yang berbeda.
 @jenjang kasi
 // ---------------------------------------------------------------------
@@ -282,7 +282,7 @@ iyah: (membawa ikan asin untuk ibumu, dibungkus koran, diikat tali rafia) Bilang
 narrator @rusdi: Di kantor, lampu ruang Kajari menyala sampai larut. Rusdi sedang mengosongkan laci.
 
 // ---------------------------------------------------------------------
-@@ACT 10 | Bupati di Ujung Dermaga | Kursi pinjaman, dan rahasia yang selalu tiba lebih dulu di tempat tujuan | Pelaksana Tugas Kepala Kejaksaan Negeri · Sena Wira Jaksa · Kejari Tanjung Sela
+@@ACT 11 | Bupati di Ujung Dermaga | Kursi pinjaman, dan rahasia yang selalu tiba lebih dulu di tempat tujuan | Pelaksana Tugas Kepala Kejaksaan Negeri · Sena Wira Jaksa · Kejari Tanjung Sela
 @promote Kajari Rusdi Halim dimutasi mendadak menjadi jaksa fungsional di Kejati. Sampai Kajari definitif dilantik, Kepala Kejaksaan Tinggi menunjukmu sebagai Pelaksana Tugas Kepala Kejaksaan Negeri Tanjung Sela: penuh untuk perkara, terbatas untuk organisasi, kepegawaian, dan anggaran. Surat perintahnya berlaku tiga bulan, dan hanya bisa diperpanjang satu kali.
 @jenjang plt_kajari
 // ---------------------------------------------------------------------

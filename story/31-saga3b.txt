@@ -10,7 +10,7 @@ bima | Bima Ardana | BA | Kolonel · Asisten Pidana Militer Kejati Nusa Karya | 
 @@END
 
 // ---------------------------------------------------------------------
-@@ACT 15 | Simpang Lima | Kembali ke kantor lama, dan bukti yang tidak ada di berkas mana pun | Wakil Kepala Kejaksaan Tinggi · Nindya Wira Jaksa · Kejati Nusa Karya
+@@ACT 16 | Simpang Lima | Kembali ke kantor lama, dan bukti yang tidak ada di berkas mana pun | Wakil Kepala Kejaksaan Tinggi · Nindya Wira Jaksa · Kejati Nusa Karya
 @promote Mutasi setara: hampir setahun di Kepulauan Sagara, SK Jaksa Agung memindahkanmu kembali ke Bandar Karya sebagai Wakil Kepala Kejaksaan Tinggi Nusa Karya, atas permintaan tertulis Kajati Endah Larasati. Kembali ke satuan kerja lama bukan hal biasa. Alasannya tertulis di SK: perkara Jaringan Tunas.
 @jenjang wakajati
 // ---------------------------------------------------------------------
@@ -383,7 +383,7 @@ narrator @-: Tujuh puluh dua menit. Kamu menuliskannya di telapak tangan, kebias
 < maya: Petugas barunya ramah, Pak. Ia bertanya siapa Bu Endah.
 
 // ---------------------------------------------------------------------
-@@ACT 16 | Jaringan Tunas | Kursi yang terasa pinjaman, dan peta yang memenuhi satu dinding | Pelaksana Tugas Kepala Kejaksaan Tinggi · Muda Pati Jaksa · Kejati Nusa Karya
+@@ACT 17 | Jaringan Tunas | Kursi yang terasa pinjaman, dan peta yang memenuhi satu dinding | Pelaksana Tugas Kepala Kejaksaan Tinggi · Muda Pati Jaksa · Kejati Nusa Karya
 @promote Sejak bom Simpang Lima kamu memegang jabatan Pelaksana Tugas Kepala Kejaksaan Tinggi Nusa Karya, dan surat perintahnya baru saja diperpanjang untuk tiga bulan terakhir. Dua tahun di golongan IV/b genap bulan ini: pangkatmu naik menjadi Muda Pati Jaksa. Kursi Endah tetap terasa pinjaman.
 @jenjang plt_kajati
 // ---------------------------------------------------------------------

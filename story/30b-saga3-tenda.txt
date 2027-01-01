@@ -4,7 +4,7 @@
 // =====================================================================
 
 // ---------------------------------------------------------------------
-@@ACT 13 | Tenda yang Tak Pernah Tiba | Lembah yang tertimbun, dan bantuan yang lengkap di atas kertas | Asisten Tindak Pidana Khusus · Nindya Wira Jaksa · Kejati Nusa Karya
+@@ACT 14 | Tenda yang Tak Pernah Tiba | Lembah yang tertimbun, dan bantuan yang lengkap di atas kertas | Asisten Tindak Pidana Khusus · Nindya Wira Jaksa · Kejati Nusa Karya
 @promote Hampir tiga tahun berpangkat Adi Wira Jaksa, kamu naik menjadi Nindya Wira Jaksa. Jabatanmu tetap Aspidsus Nusa Karya. Perkara berikutnya akan menguji apakah pangkat baru membuatmu lebih berani atau lebih berhati-hati.
 @jenjang aspidsus
 // ---------------------------------------------------------------------

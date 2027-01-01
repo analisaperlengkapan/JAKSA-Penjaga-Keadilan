@@ -20,7 +20,7 @@ nita | Nita Anggara | NA | Istri Dimas Anggara | Istri Dimas | #6f8fa3 | hijab |
 @flags b_akta_berkah b_merpati_jejak wibisono_disidik bagas_pulih b_email_kael b_saham_snp b_bw_baskara b_tunas_jaringan kael_dpo baskara_dicatat b_server_kilat b_usb_endah usb_sah b_jalan_merdeka b_peta_tunas galang_bersaksi rute_bocor_jakarta b_dvi_ragu dvi_dicatat pemuda_bebas gubernur_tersangka_sah endah_dipercaya b_hgu_kemuning hgu_diperiksa darmi_dimaafkan pilkada_bersih aldo_saksi b_pkdd_kemuning pkdd_dilaporkan serah_terima_rapi rentut_objektif b_corvin_custody b_garda_corvin corvin_dicatat kalapas_disidik kripto_dibekukan dodi_selamat kobra_dilindungi b_rekening_diam abk_diselamatkan b_kapal_sama b_sandi_aswas b_lelang_atur b_jaminan_tunas b_pelat_lintang yusran_diproses kapal_nelayan surat_kapal b_jam_galang
 
 // ---------------------------------------------------------------------
-@@ACT 18 | Gedung Bundar | Dua koma empat juta ton "tanah urug" | Direktur Penyidikan · Muda Pati Jaksa · Kejaksaan Agung
+@@ACT 19 | Gedung Bundar | Dua koma empat juta ton "tanah urug" | Direktur Penyidikan · Muda Pati Jaksa · Kejaksaan Agung
 @promote Mutasi setingkat: perkara Gubernur sudah diputus di tingkat pertama, dan setelah delapan bulan sebagai Kepala Kejaksaan Tinggi Nusa Karya kamu ditarik ke Gedung Bundar sebagai Direktur Penyidikan pada Jaksa Agung Muda Bidang Tindak Pidana Khusus. Dari memimpin satu provinsi ke menyidik perkara seluruh negeri.
 @jenjang dirdik
 // ---------------------------------------------------------------------
@@ -291,7 +291,7 @@ narrator: Kasubdit itu membawa tiga lembar perhitungan, empat puluh satu triliun
 < you: Itu bukan urusan kita. Coret.
 
 // ---------------------------------------------------------------------
-@@ACT 19 | Kuota Bijih | Seorang menteri, seorang konglomerat, dan kebocoran yang harus kamu telusuri sendiri | Direktur Penyidikan · Madya Pati Jaksa · Kejaksaan Agung
+@@ACT 20 | Kuota Bijih | Seorang menteri, seorang konglomerat, dan kebocoran yang harus kamu telusuri sendiri | Direktur Penyidikan · Madya Pati Jaksa · Kejaksaan Agung
 @promote Kenaikan pangkat: dua setengah tahun di golongan IV/c, Muda Pati Jaksa menjadi Madya Pati Jaksa. Di Gedung Bundar, pangkat hanya menentukan siapa yang ditanya pertama kali ketika sebuah perkara bocor.
 @jenjang dirdik
 // ---------------------------------------------------------------------
