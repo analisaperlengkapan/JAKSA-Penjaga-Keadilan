@@ -140,6 +140,13 @@ penenun @7405 [?endah_berbalik] | Mantan Kepala Kejaksaan Tinggi Nusa Karya · S
 penenun @7406 [?endah_berbalik] | Mantan Kepala Kejaksaan Tinggi Nusa Karya | Mantan Kajati
 irvan @3506 | Kepala Seksi · Bidang Tindak Pidana Umum Kejati Nusa Karya | Kasi Bidang Pidum
 bima @5406 | Brigadir Jenderal · Direktur Penindakan, Jaksa Agung Muda Pidana Militer | Direktur Penindakan
+panji @6501 | Kepala Kepolisian Negara Republik Indonesia · Jenderal Polisi | Kapolri
+desmond @6503 | Mantan Menteri Transformasi Digital · Terpidana | Terpidana
+tirta @6504 | Ketua Komisi Pemberantasan Korupsi nonaktif · Tersangka | Tersangka
+bima @6505 | Mayor Jenderal · Jaksa Agung Muda Pidana Militer | JAM Pidmil
+sundari @6505 | Divisi Profesi dan Pengamanan Polri · Komisaris Besar Polisi | Divpropam Polri
+panji @6506 | Kepala Kepolisian Negara Republik Indonesia nonaktif · Jenderal Polisi | Kapolri Nonaktif
+bonar @6507 | Auditor Ahli Utama · Deputi Bidang Investigasi BPKP | Auditor BPKP
 meilani @5406 | Kepala Pusat · Badan Pemulihan Aset Kejaksaan RI | Badan Pemulihan Aset
 meilani @7406 | Jaksa Agung Muda Pengawasan | JAM Pengawasan
 @@END
@@ -298,4 +305,9 @@ UU 11/1995 jo. UU 39/2007 jo. UU 7/2021 @2106 | Cukai | Barang kena cukai tanpa 
 UU 24/2011 @2407 | Badan Penyelenggara Jaminan Sosial | Pemberi kerja wajib memungut iuran pekerja dan menyetorkannya (Pasal 19); pelanggarannya dapat dipidana (Pasal 55).
 UU 4/2009 sebagaimana terakhir diubah UU 2/2025 @2507 | Pertambangan Mineral dan Batubara | Penambangan tanpa izin (Pasal 158), penadahan hasil tambang (Pasal 161), serta wilayah dan izin pertambangan rakyat.
 UU 26/2000 @5406 | Pengadilan Hak Asasi Manusia | Penyelidikan pelanggaran HAM berat oleh Komnas HAM; penyidikan dan penuntutannya oleh Jaksa Agung (Pasal 21 dan 23).
+UU 15/2006 @4504 | Badan Pemeriksa Keuangan | Anggota BPK diperiksa atas perintah Jaksa Agung sesudah ada persetujuan tertulis Presiden (Pasal 24).
+UU 17/2014 sebagaimana diubah terakhir UU 13/2019 @4504 | MPR, DPR, DPD, dan DPRD | Pemeriksaan anggota DPR memerlukan persetujuan tertulis Presiden, kecuali antara lain bila ia disangka melakukan tindak pidana khusus (Pasal 245; lihat Putusan MK 76/PUU-XII/2014).
+UU 30/2002 sebagaimana diubah terakhir UU 19/2019 @4502 | Komisi Pemberantasan Tindak Pidana Korupsi | Koordinasi, supervisi, dan pengambilalihan perkara korupsi; pimpinan yang menjadi tersangka tindak pidana kejahatan diberhentikan sementara (Pasal 32).
+Perpres 66/2025 @6505 | Pelindungan Negara terhadap Jaksa | Pelindungan jaksa dan keluarganya oleh Polri, dan pelindungan institusi Kejaksaan oleh TNI.
+UU 2/2002 @6504 | Kepolisian Negara Republik Indonesia | Kapolri diangkat dan diberhentikan Presiden dengan persetujuan DPR. Dalam keadaan mendesak Presiden dapat memberhentikannya sementara, lalu meminta persetujuan DPR (Pasal 11).
 @@END

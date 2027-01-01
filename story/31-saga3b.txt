@@ -255,8 +255,16 @@ narrator: Ibu berdiri di tepi liang lebih lama daripada para pejabat. Bibirnya b
 ibu: Waktu itu dia makan sedikit sekali.
 you: Siapa, Bu?
 ibu: Nanti. Ini bukan tempatnya.
-@place -
-narrator @-: Ia pulang malam itu juga. Tiga hari kemudian, kamu memutar kunci kecil dengan nomor yang diukir tangan.
+@place Jalan Pulang · Di Dalam Mobil
+@time Malam itu · 23.04
+@bg road
+narrator: Ibu pulang malam itu juga. Sepulang dari terminal mobilmu mogok di tengah hujan, dan kamu duduk di dalamnya dengan lampu mati. Lalu ponselmu bergetar. Nomor yang tidak kamu kenal.
+narrator: "Saya sehat. Jangan dicari, ya."
+narrator: Kamu tahu kalimat itu. Kamu tahu orang seperti apa yang mengirimkannya, dan kepada siapa. Di rumah, kamu menyalakan semua lampu dan tidak mematikannya sampai pagi.
+@place Bank Pemerintah Cabang Bandar Karya · Ruang Kotak Deposit
+@time Tiga hari kemudian
+@bg archive
+narrator @-: Kamu memutar kunci kecil dengan nomor yang diukir tangan.
 narrator: Ruang kotak deposit berbau logam, dan pintunya menutup tanpa bunyi. Kotak nomor 1147 berisi tiga benda: USB berbungkus plastik, selembar kertas yang dilipat empat, dan amplop bertuliskan namamu dengan tulisan tangannya.
 endah @surat: "Kalau kamu membaca ini, saya sudah tidak bisa bersaksi. USB ini berisi buku besar Tunas yang saya kumpulkan tiga tahun. Jangan cari siapa yang membunuh saya. Cari siapa yang diuntungkan. Dan jangan pernah percaya sesuatu sudah selesai hanya karena semua orang mengatakannya."
 narrator: Kertas yang dilipat itu sebuah halaman agenda, sobekan dari agenda yang ia wariskan kepadamu di Waringin. Tujuh lingkaran tersusun seperti kursi di meja bundar. Satu lingkaran diberi tanda tanya. Di bawahnya: "Kanopi. Tujuh kursi. Penenun?"

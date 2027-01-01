@@ -10,7 +10,7 @@ utami | Utami Rahayu | UR | Menteri Sekretaris Negara | Mensesneg | #b7a6b8 | hi
 @@END
 
 // ---------------------------------------------------------------------
-@@ACT 35 | Istana Kaca | Satu angka merah, dan perintah yang tidak kamu umumkan | Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung
+@@ACT 36 | Istana Kaca | Satu angka merah, dan perintah yang tidak kamu umumkan | Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung
 @summary LUMEN menilai Presiden merah. Sebagian tuduhannya ternyata benar, dan kebenaran itu sengaja ditanam bertahun-tahun lalu, mulai dari sebuah kabupaten di punggung bukit.
 @jenjang ja
 // ---------------------------------------------------------------------
@@ -496,6 +496,8 @@ narrator @penenun: Masjid kecil itu sepi, hanya seorang marbot yang menyapu tera
 penenun [?istana_kaca]: Aku melihat konferensi persmu. Kamu memeriksa Presidenmu sendiri sepuluh hari sebelum pemungutan suara. Varga bersumpah tidak ada jaksa di dunia yang berani melakukannya. Aku juga dulu percaya itu.
 penenun [?guru_ditolak]: Di Waringin waktu itu kamu menolakku sebelum aku selesai bicara. Dulu aku yang mengajarimu menunggu orang selesai. (menggeser agendanya supaya ada tempat) Duduklah. Kali ini aku yang menunggu.
 penenun [?tulisan_dicocokkan]: Kudengar tulisanku sudah kamu kirim ke ahli. (memutar pensilnya) Bagus. Dulu kamu percaya begitu saja pada semua yang kutulis di pinggir berkasmu.
+penenun [?b_pesan_meleset]: Waktu itu aku mengirimimu satu pesan. Dari Singapura, malam kamu menguburkan peti itu. (jarinya berhenti di atas agenda) "Saya sehat." Itu satu-satunya kalimat jujur yang masih bisa kukirim, dan kamu sudah belajar takut kepadanya.
+you [?b_pesan_meleset]: Saya menyalakan semua lampu di rumah, Bu.
 penenun: Besok semuanya selesai, {nama}. Atau dimulai. Aku hanya ingin melihatmu sekali lagi, sebelum dunia berubah.
 you: Ibu tidak pernah bilang bahwa Ibu yang menuntut bapak saya.
 penenun: (lama tidak menjawab) Jadi ibumu sudah membuka lacinya.

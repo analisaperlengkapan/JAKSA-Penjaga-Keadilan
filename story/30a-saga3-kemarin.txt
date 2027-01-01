@@ -5,7 +5,7 @@
 
 @@CAST
 hilman | Hilman Suryadi | HS | Direktur Reserse Narkoba · Polda Nusa Karya | Direktur Narkoba Polda | #97a3b4 | police short mustache | Selalu duduk menghadap pintu, dan belakangan selalu melihat ke arahnya.
-maryati | Maryati | MY | Ibu dari Ajeng Pramesti | Ibu Ajeng | #c8a78f | hijab grey glasses | Menyimpan dua belas ucapan ulang tahun di ponselnya, dan belum pernah menghapus satu pun.
+maryati | Maryati | MY | Ibu dari Ajeng Pramesti | Ibu Ajeng | #c8a78f | hijab grey glasses | Menyimpan sebelas ucapan ulang tahun di ponselnya, dan belum pernah menghapus satu pun.
 ajeng | Ajeng Pramesti | AP | Auditor BPKP | Auditor BPKP | #b7c4cf | glasses long | Laporan perjalanannya sebelas halaman, dan semuanya perlu.
 @@END
 
@@ -149,7 +149,7 @@ narrator: "Sudah malam. Kalian sudah makan?"
 < forensik: Saya ikut di mobil yang membawa dia. Dia sudah terlalu lama sendirian.
 @place Rumah Keluarga Ajeng · Ruang Tamu
 @time Tiga hari kemudian
-narrator @maryati: Di ruang tamu itu ada rak berisi dua belas kue ulang tahun. Bukan kuenya, hanya lilinnya, satu untuk setiap tahun, disusun menurut angka.
+narrator @maryati: Di ruang tamu itu ada rak berisi sebelas kue ulang tahun. Bukan kuenya, hanya lilinnya, satu untuk setiap tahun, disusun menurut angka.
 maryati: Jadi yang mengirimi saya selamat ulang tahun itu siapa, Pak?
 you: Kami sedang mencarinya, Bu.
 maryati: (menggeser ponselnya, lalu menariknya kembali ke dadanya) Dia selalu ingat jam lahir saya. Sebelas malam lewat sedikit. Ajeng sendiri tidak pernah ingat. Dia selalu telat sehari, lalu marah kalau saya goda. (lama) Saya kira dia sudah dewasa.
@@ -162,16 +162,16 @@ maryati: (menggeser ponselnya, lalu menariknya kembali ke dadanya) Dia selalu in
 @note Kombes Hilman Suryadi menyerahkan diri. Ia mengaku menukar lima kilogram sabu, membunuh seorang auditor, menguburnya, dan mengirim semua pesan itu. Seorang diri.
 @puzzle Siapa yang mengaku demi siapa?
 hilman: Semuanya saya. (menatap satu titik di meja) Sabunya saya. Auditornya saya. Ponselnya saya yang pegang. Tidak ada orang lain. Saya siap meneken.
-maya: Auditor itu meninggal dua belas tahun lalu, Pak Direktur. Waktu itu Bapak bertugas di mana?
+maya: Auditor itu meninggal hampir sebelas tahun lalu, Pak Direktur. Waktu itu Bapak bertugas di mana?
 hilman: (tanpa jeda) Cuti.
 maya: Selama sebelas bulan?
 narrator @hilman: Hilman tidak menjawab. Ia melihat ke pintu. Kamu baru sadar apa yang aneh dari caranya memandang pintu itu: ia tidak takut ada yang masuk. Ia sedang memastikan seseorang masih menunggu di luar.
-bonar: (di ruang sebelah, di depan laptop) Kartu memori di liontin itu rusak parah, Pak. Dua belas tahun di tanah basah. Laboratorium baru bisa menyelamatkan satu foto. (memutar layarnya) Dia auditor pengadaan kamera. Dan yang dia simpan di lehernya sampai mati ternyata foto orang makan malam.
+bonar: (di ruang sebelah, di depan laptop) Kartu memori di liontin itu rusak parah, Pak. Sebelas tahun di tanah basah. Laboratorium baru bisa menyelamatkan satu foto. (memutar layarnya) Dia auditor pengadaan kamera. Dan yang dia simpan di lehernya sampai mati ternyata foto orang makan malam.
 narrator: Sebuah meja panjang. Sebelas kursi. Di depan setiap piring ada kartu nama yang berdiri, dan semuanya terlalu buram, kecuali satu yang terkena cahaya lilin. Dua huruf. P.W.
 maya: Di bawah fotonya ada nama berkas. "Yang membayar kamera." (membaca lagi) Kamera apa yang dibayar sebelas orang?
 ?b 3 Mana tiga yang menunjukkan bahwa pengakuan Hilman tidak bisa dipercaya seluruhnya?
 # Bukan bahwa ia tidak bersalah. Hanya bahwa ia tidak sendirian.
-= surat-tugas | Surat tugas Hilman | Dua belas tahun lalu ia sedang mengikuti pendidikan di pulau lain, tinggal di asrama, dengan absensi harian. | ya | Orang yang mengaku membunuh di Waringin malam itu menandatangani daftar hadir delapan ratus kilometer dari sana.
+= surat-tugas | Surat tugas Hilman | Waktu itu ia sedang mengikuti pendidikan di pulau lain, tinggal di asrama, dengan absensi harian. | ya | Orang yang mengaku membunuh di Waringin malam itu menandatangani daftar hadir delapan ratus kilometer dari sana.
 = buku-tamu | Buku ruang barang bukti | Dibuka pukul 01.10 dengan izin tertulis atasan. Parafnya dua huruf, dan bukan huruf depan nama Hilman. | ya | Direktur Reserse Narkoba tidak perlu izin untuk masuk ke gudangnya sendiri, kecuali yang masuk memang bukan dia.
 = rekening | Rekening istri Hilman | Masuk Rp3 miliar, sehari sebelum ia menyerahkan diri. Keterangannya: "biaya sekolah anak". | ya | Ada yang membayar pengakuan itu. Orang tidak membayar orang lain untuk mengakui perbuatannya sendiri.
 = tawas | Lima bungkus tawas | Dibeli di toko kimia di belakang Polda. | tidak | Ini membuktikan penukarannya, dan Hilman memang ikut di situ. Ia tidak menjawab soal sendirian.

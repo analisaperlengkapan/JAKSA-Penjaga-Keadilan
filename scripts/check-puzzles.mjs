@@ -99,6 +99,29 @@ const SOLVERS = {
       return num(paid) === price && d > drafts[0].day && d < drafts[1].day;
     }).map(([day, paid]) => `${day}, ${paid}`), 'donasi yang membeli temuan');
   },
+  6502: ({ rows, note }) => {
+    // Semua jam agenda diubah ke WIB, lalu dibandingkan dengan jam pesan pada malam yang sama.
+    const ahead = { WIB: 0 };
+    [...note.matchAll(/([A-Z][\w ]+?)(?: dan ([A-Z][\w ]+?))? (satu|dua) jam lebih cepat/g)].forEach((m) =>
+      [m[1], m[2]].filter(Boolean).forEach((city) => { ahead[city.trim()] = m[3] === 'satu' ? 60 : 120; }));
+    const sent = 23 * 60 + 4;
+    const night = (n) => (n < 12 * 60 ? n + 1440 : n); // lewat tengah malam masih malam yang sama
+    return only(rows.filter(([, city, agenda]) => {
+      const t = night(clock(agenda)) - (ahead[city] || 0);
+      return /Lepas landas/.test(agenda) ? t < sent : t > sent;
+    }).map(([year, city]) => `${year}, ${city}`), 'pesan yang tidak mungkin');
+  },
+  6504: ({ rows }) => {
+    const people = rows.map((r) => r[1]);
+    const says = rows.map(([, , text]) => {
+      const named = people.filter((p) => text.includes(p));
+      return (payer) => (/bukan/.test(text) ? !named.includes(payer) : named.includes(payer));
+    });
+    const fits = people.map((payer) => ({ payer, liars: says.map((f, i) => (f(payer) ? null : people[i])).filter(Boolean) }))
+      .filter((x) => x.liars.length === 1);
+    const { payer, liars } = only(fits, 'pembayar makan malam');
+    return `${payer} yang membayar, dan ${liars[0]} yang berbohong`;
+  },
   3103: ({ rows }) => {
     const net = {};
     rows.forEach(([from, to, v]) => { net[from] = (net[from] || 0) - num(v); net[to] = (net[to] || 0) + num(v); });
