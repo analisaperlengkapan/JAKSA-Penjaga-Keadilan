@@ -41,6 +41,15 @@ const SOLVERS = {
     const late = days(note.match(/sampai pagi: ([^.]+)\./)[1]);
     return `${only(rows.filter((r) => days(r[2]) === late), 'wilayah')[1]}.`;
   },
+  1407: ({ rows, note }) => {
+    // Enam angka di tengah nomor induk: tanggal (+40 untuk perempuan), bulan, tahun.
+    const plus = num(note.match(/tanggal di nomor induk ditambah (\d+)/)[1]);
+    const fake = rows.filter(([, sex, born, six]) => {
+      const [d, m, y] = born.split('-');
+      return `${String(+d + (sex === 'P' ? plus : 0)).padStart(2, '0')}${m}${y.slice(2)}` !== six;
+    }).map((r) => r[0]);
+    return `${fake.slice(0, -1).join(', ')}, dan ${fake[fake.length - 1]}.`;
+  },
   2202: ({ rows, note }) => {
     const outlets = [...note.matchAll(/(tambang rakyat|smelter|bengkel galangan) di km (\d+,\d)/g)].map((m) => ({ name: m[1], km: num(m[2]) }));
     const limit = num(note.match(/Baku mutu (\d+,\d+)/)[1]);
@@ -86,6 +95,13 @@ const SOLVERS = {
     const hits = box.map((b) => ({ name: b.name, less: b.n * whole - b.w })).filter((b) => b.less && b.less !== sample)
       .map((b) => `Kotak ${b.name}, ${['', 'satu', 'dua', 'tiga', 'empat', 'lima', 'enam'][b.less / (whole - pure)]} paket`);
     return only(hits, 'kotak yang ditukar');
+  },
+  4306: ({ rows, note }) => {
+    // Lunas = pajaknya sendiri ditambah denda sekian kali, dan perkaranya belum di pengadilan.
+    const times = { dua: 2, tiga: 3, empat: 4 }[note.match(/denda (\w+) kali/)[1]] + 1;
+    const money = (x) => num(x.match(/Rp([\d.,]+) miliar/)[1]);
+    return only(rows.filter(([, tax, paid, stage]) => /^Penyidikan$/.test(stage)
+      && Math.abs(money(paid) - money(tax) * times) < 1e-6).map((r) => r[0]), 'perusahaan yang lunas');
   },
   4503: ({ rows, note }) => {
     // Naskah: "dicetak 11 Februari: … nilainya Rp2.318 miliar"; donasi yang membeli selisihnya

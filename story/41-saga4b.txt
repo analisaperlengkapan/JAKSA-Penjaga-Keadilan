@@ -362,6 +362,63 @@ ibu @telepon: Yang duduk di sebelahmu itu siapa? Yang tangannya di bawah meja.
 you: Atasan saya, Bu. Orangnya baik.
 ibu @telepon: Orang baik tangannya di atas meja.
 
+=== 4306 | Lima Kali Lipat
+@place Gedung Bundar · Ruang Jaksa Agung Muda Tindak Pidana Khusus
+@time Tahun 19 · Bulan ke-8 · Minggu terakhir
+@bg agung
+@focus Tindak pidana pajak dan kepabeanan: kapan negara lebih memilih uangnya kembali daripada orangnya dipenjara, dan siapa yang berwenang memilih.
+@note Undang-undang memberi satu pintu keluar bagi tersangka pidana pajak: melunasi semuanya, lalu Menteri Keuangan meminta Jaksa Agung menghentikan penyidikannya. Pintu itu tertutup begitu perkaranya dilimpahkan ke pengadilan.
+@puzzle Siapa yang sungguh-sungguh sudah lunas?
+narrator: Faktur pajak fiktif adalah kejahatan yang paling bersih. Tidak ada barang, tidak ada gudang, tidak ada truk. Yang ada hanya kertas, yang menyatakan bahwa semuanya pernah ada.
+andi: Satu alamat, Pak, seratus enam puluh perusahaan. Saya ke sana kemarin. (meletakkan selembar foto) Kios pulsa. Pemiliknya heran waktu saya beri tahu omzetnya empat triliun.
+maya: Penerbitnya tetap kita tuntut. Yang ramai sekarang para pembelinya. Empat perusahaan minta penyidikannya dihentikan. Keempatnya bersumpah sudah lunas.
+?? Permohonan siapa yang memenuhi syarat?
+# Empat permohonan penghentian penyidikan
+| Perusahaan | Pajak dalam faktur fiktif | Sudah disetor | Tahap perkara |
+| PT Arta Lancar | Rp3,1 miliar | Rp12,4 miliar | Penyidikan |
+| PT Bumi Perdana | Rp2,4 miliar | Rp12,0 miliar | Penyidikan |
+| PT Cakra Sentosa | Rp1,8 miliar | Rp9,0 miliar | Sudah dilimpahkan ke pengadilan |
+| PT Dwi Harapan | Rp5,2 miliar | Rp5,2 miliar, sisanya surat kesanggupan | Penyidikan |
+% Untuk faktur pajak fiktif, yang disetor harus sebesar pajak dalam fakturnya ditambah denda empat kali pajak itu. Penyidikan hanya dapat dihentikan sebelum perkaranya dilimpahkan ke pengadilan.
+~ Pajaknya satu kali, dendanya empat kali. Jadi berapa kali semuanya? Sesudah itu baru lihat kolom terakhir.
+* [10] PT Bumi Perdana. Setorannya pas, dan perkaranya masih di tingkat penyidikan.
+> Maya mengalikan 2,4 dengan lima di tepi kertas, lalu melingkari angka dua belas. Surat Menteri Keuangan diteruskan kepada Jaksa Agung sore itu juga. Tiga permohonan yang lain pulang dengan penjelasan satu halaman.
+! Pasal 44B UU KUP: 2,4 + (4 × 2,4) = 12,0. Arta Lancar hanya membayar dendanya (4 × 3,1 = 12,4), Cakra Sentosa sudah di pengadilan, dan Dwi Harapan baru membayar pokoknya. Penghentian diputus Jaksa Agung atas permintaan Menteri Keuangan.
+< maya: Satu dari empat, Pak. Sisanya lunas menurut perasaannya sendiri.
+* [5] PT Arta Lancar. Denda empat kali lipatnya sudah disetor penuh, sampai ke rupiah terakhir.
+> Andi menulis angka 3,1 di kertas kecil dan menempelkannya di dahi map. Dendanya memang lunas. Yang didenda belum.
+! Empat kali 3,1 memang 12,4, tetapi itu baru dendanya. Pajaknya sendiri, Rp3,1 miliar, belum disetor. Yang genap lima kali hanya PT Bumi Perdana.
+< you: Empat kali lipat, Maya.
+< maya: Ditambah yang dilipat, Pak.
+* [4] PT Cakra Sentosa. Angkanya genap lima kali, dan perusahaannya paling kecil di antara keempatnya.
+> Maya membalik halamannya tanpa bicara. Di sampul berkas itu sudah ada nomor perkara pengadilan, dan sidang pertamanya hari Kamis.
+! 1,8 × 5 = 9,0 memang genap. Tetapi perkaranya sudah dilimpahkan. Sesudah itu pelunasan hanya menjadi pertimbangan hakim, bukan alasan menghentikan penyidikan.
+< maya: Mereka lunas hari Rabu, Pak. Pintunya tutup hari Selasa.
+* [2 s-2] PT Dwi Harapan. Pajaknya paling besar, dan surat kesanggupannya diteken direktur utama di depan notaris.
+> Surat kesanggupan itu dibingkai bagus. Direktur utamanya diganti minggu berikutnya, dan penggantinya mengaku belum pernah menyanggupi apa pun.
+! Undang-undang meminta pelunasan, bukan kesanggupan. PT Dwi Harapan baru menyetor pajaknya; denda empat kali lipatnya, Rp20,8 miliar, masih berupa janji.
+< andi: Notarisnya saya kenal, Pak. Ia juga menotariskan kios pulsa itu.
+narrator @mathilda: Tamu berikutnya melirik karton di sudut ruanganmu sebelum melirikmu.
+mathilda: Itu isinya bukan berkas. (menekan karton itu sedikit dengan ujung sepatu) Mi instan. Dua dus. Pak Kasi belum berubah. (meralat) Pak Plt. Maaf. Tanjung Sela sudah lama sekali.
+you: Ibu sekarang yang menyidik seluruh Indonesia, katanya.
+mathilda: Kartonnya sama saja, Pak. Cuma lebih banyak. (membuka map) Dua importir tekstil, permohonannya sama: denda damai. Yang satu salah menulis kode barang, baru sekali, lalu datang sendiri membawa hitungannya. Yang satu lagi sudah tiga kali, dan yang ketiga dibantu pegawai kami.
+maya: Kalau dua-duanya didamaikan, tiga ratus miliar masuk kas negara minggu ini, Pak. Angkanya menggoda sekali.
+? {A} Denda damai hanya boleh diputus Jaksa Agung. Apa yang kamu usulkan kepadanya?
+* [5] Bawa keduanya ke pengadilan. Perlakuan yang sama untuk semua, dan tidak ada yang bisa menuduh kita berdagang perkara.
+> Importir yang pertama membayar pengacara selama tiga tahun dan menutup pabriknya pada tahun kedua. Empat ratus penjahitnya tidak pernah mengerti kesalahan siapa yang mereka tanggung.
+! Memperlakukan sama dua keadaan yang berbeda bukan keadilan. Undang-undang menyediakan denda damai supaya pelanggaran ekonomi yang dipulihkan penuh tidak harus menghancurkan usahanya.
+< mathilda: Yang datang sendiri itu, Pak. (menutup mapnya) Lain kali ia tidak akan datang.
+* [1 s-5] Usulkan damai untuk keduanya. Uangnya masuk minggu ini, dan pegawai yang membantu bisa dibina kantornya sendiri.
+> Tiga ratus miliar masuk, dan beritanya bagus. Dua bulan kemudian importir yang kedua mengurus kontainernya yang keempat. Kali ini ia membawa proposal damainya sekalian.
+! Denda damai bukan tarif. Pengulangan dan suap kepada pegawai adalah perkara yang harus dibuktikan di sidang; korupsi tidak dapat diselesaikan dengan denda damai.
+< mathilda: Pegawai saya bagaimana, Pak? (menunggu) Saya tanya karena ia masih masuk kerja.
+* [10 s+2 w+2] Yang pertama diusulkan damai, dengan hitungan kerugian yang dibuka. Yang kedua dibawa ke sidang, bersama pegawai yang membantunya.
+> Jaksa Agung menyetujui yang pertama sesudah meminta angkanya dihitung ulang oleh orang yang berbeda. Yang kedua disidang. Pegawai itu duduk di sebelahnya, dan baru di situ mereka berhenti saling menyapa.
+! Pasal 35 ayat (1) huruf k UU 11/2021: Jaksa Agung dapat menggunakan denda damai dalam tindak pidana ekonomi, termasuk perpajakan, kepabeanan, dan cukai. Denda damai tidak berlaku untuk suap dan korupsi.
+< you: Bedanya bukan pada uangnya, Maya. Yang satu datang membawa hitungan. Yang satu membawa orang dalam.
+< maya: (mencoret angka tiga ratus miliar, menulis yang lebih kecil) Yang ini lebih enak dibaca, Pak.
+mathilda: Oh ya. (di pintu) Mi instannya kedaluwarsa bulan depan. Kelihatan dari kartonnya.
+
 === 4305 | Polis Nomor Dua Belas Ribu
 @place Gedung Bundar · Ruang Pemeriksaan
 @time Tahun 19 · Bulan ke-9

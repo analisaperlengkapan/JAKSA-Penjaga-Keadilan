@@ -19,6 +19,7 @@ syahrial | Syahrial Tanjung | ST | Ketua DPRD Kabupaten Bukit Kemuning | Ketua D
 rukiah | Rukiah | RU | Istri penambang · Desa Hulu Rambai | Warga Hulu Rambai | #b08d78 | hijab | Datang ke setiap rapat tanpa pernah diundang, dan selalu duduk di baris ketiga.
 bujang | Bujang Selamat | BS | Penambang emas · mantan penyadap karet | Penambang | #9c8a6c | cap | Dulu hafal setiap pohon karet di hulu. Sekarang hafal setiap lubangnya.
 barus | Hasudungan Barus | HB | Komandan Kodim Bukit Kemuning · Letnan Kolonel TNI | Komandan Kodim | #8f9a78 | short cap | Lebih banyak mendengar daripada memerintah, dan anak buahnya justru karena itu bergerak cepat.
+intan | Intan Permata | IP | Pelajar · 15 tahun | Pelajar | #d3b38c | ponytail | Menghitung umurnya sendiri dengan jari, dan hasilnya selalu berbeda dari kertas.
 @@END
 
 // ---------------------------------------------------------------------
@@ -325,6 +326,88 @@ sutan @telepon: Pak Kajari, saya dengar Intel Bapak minta data HGU kami. Itu uru
 @place Jalan Provinsi · Musim Kampanye
 @time Tahun 10 · Bulan ke-8
 narrator: Kemudian datang musim kampanye, dan seluruh kabupaten mulai berbicara lebih keras. Baliho Bu Wardah menutupi pohon-pohon di jalan provinsi. Baliho Rangga dari kain bekas spanduk pupuk; kalau hujan, merek pupuknya muncul lagi.
+
+=== 2509 | Minggu yang Sepi
+@place Kejari Bukit Kemuning · Ruang Kepala Kejaksaan Negeri
+@time Tahun 10 · Bulan ke-7
+@bg office
+@focus Tugas kejaksaan yang jarang dilihat orang: membatalkan perkawinan yang tidak sah, keselamatan kerja, pemalsuan merek, dan mengawasi pidana kerja sosial.
+@note Wartawan kabupaten datang setiap Senin dengan pertanyaan yang sama: siapa yang ditangkap minggu ini? Minggu ini tidak ada. Yang ada hanya empat map.
+narrator: Kejaksaan dikenal orang dari tersangka yang dibawa keluar memakai rompi. Tidak ada rompi untuk map yang pertama.
+narrator @intan: Gadis itu datang sendirian, memakai seragam sekolah yang sudah enam minggu tidak boleh ia pakai.
+intan: Di kartu keluarga umur saya sembilan belas, Pak. Bulan Mei masih lima belas. (jeda) Kata guru saya, hitungannya aneh.
+ningsih: Umurnya dinaikkan petugas desa. Wali nikahnya bukan ayahnya dan bukan pamannya. Seorang lelaki yang dibayar seratus lima puluh ribu untuk membaca satu kalimat. Ayahnya sedang melaut dan tidak diberi tahu.
+you: Kamu maunya bagaimana, Intan?
+intan: (melihat Ningsih, lalu kamu, memastikan pertanyaannya memang untuknya) Ulangan umum tinggal dua minggu.
+? {P} Apa yang dilakukan Kejaksaan untuk Intan?
+* [1 w-3] Sarankan keluarganya bermusyawarah. Perkawinan adalah urusan pribadi, dan jaksa tidak punya tempat di meja makan orang.
+> Musyawarahnya dihadiri sebelas orang dewasa dan berlangsung empat jam. Intan mencuci gelasnya.
+! Umur terendah untuk menikah adalah 19 tahun (UU 16/2019). Undang-undang justru memberi jaksa wewenang meminta pembatalan, supaya anak seperti Intan tidak harus menunggu kesepakatan orang yang menikahkannya.
+< intan: Oh. (merapikan rok seragamnya) Saya kira Bapak jaksa.
+* [5] Bantu ia menggugat cerai. Formulirnya ada, jalurnya dikenal, dan hasil akhirnya sama saja: ia bebas.
+> Ia bebas. Di kartu keluarganya sekarang tertulis janda, sembilan belas tahun. Sekolahnya meminta surat keterangan yang tidak pernah ada contohnya.
+! Perceraian mengakui bahwa perkawinannya pernah sah. Pembatalan menyatakan perkawinan itu cacat sejak awal, dan data kependudukannya dapat dipulihkan.
+< intan: Kalau ditanya teman, saya jawab apa, Pak?
+* [10 w+3 +intan_sekolah] Mohonkan pembatalan perkawinannya ke pengadilan agama atas nama Kejaksaan, dan minta polisi mencari siapa yang mengubah umurnya.
+> Hakim cuma butuh dua kali sidang. Wali nikahnya hadir dan lupa nama pengantinnya. Hari Kamis Intan kembali ke kelas, ke bangku yang sama, dengan tujuh ulangan yang harus disusul.
+! Pasal 26 ayat (1) UU 1/1974: perkawinan dengan wali nikah yang tidak sah dapat dimintakan pembatalannya oleh keluarga, suami, istri, atau jaksa. Umur terendah untuk menikah 19 tahun (UU 16/2019).
+< intan: Jadi di kartu keluarga saya lima belas lagi, Pak? (menghitung dengan jari) Berarti saya masih punya empat tahun.
+@place Pabrik Kelapa Sawit PT Kemuning Agro Lestari · Ruang Ketel
+@time Hari yang sama · 14.00
+narrator @sutan: Di dinding ruang ketel tergantung papan yang catnya masih basah: "KESELAMATAN ADALAH NAPAS KAMI." Di bawahnya, ketel uap yang meledak hari Minggu.
+sutan: Satu orang, Pak Kajari. Dari delapan ratus empat puluh. Almarhum lupa membuka katup. Kami sudah mengirim santunan, karangan bunga, dan papan baru.
+fadli: (membaca kartu yang tergantung di ketel, pensil merah di tangan) Pemeriksaan berkalanya sudah lewat dua kali jatuh tempo, Pak.
+sutan: Itu cuma kertas. Kertas tidak pernah meledak.
+you: Betul, Pak Sutan. Yang meledak ketelnya.
+? {D} Polres menunggu pendapatmu. Ke mana perkara ini diarahkan?
+* [1 s-3] Tidak ke mana-mana. Korbannya sendiri yang lupa, dan keluarganya sudah menerima santunan dengan tanda tangan.
+> Ketel yang baru dipasang di tempat yang sama. Kartu pemeriksaannya ikut dipindahkan, lengkap dengan tanggal yang lama.
+! Santunan tidak menghapus pidana. Kealpaan yang mengakibatkan orang meninggal (Pasal 474 KUHP) tidak berhenti pada orang yang paling dekat dengan alatnya.
+< sutan: Bapak orang yang praktis. (menjabat tanganmu dengan dua tangan) Kebun ini butuh orang praktis.
+* [10 w+1 t+2] Minta ahli memeriksa ketelnya, lalu telusuri siapa yang menunda uji berkalanya. Kalau keputusan itu dari atas, perusahaannya ikut duduk.
+> Di kantor pusat ditemukan tiga surat permintaan biaya uji berkala. Ketiganya dijawab dengan tulisan tangan yang sama: "Tunda sampai panen selesai." Kelapa sawit tidak mengenal selesai panen.
+! Kealpaan yang mengakibatkan orang meninggal diancam Pasal 474 KUHP, dan korporasi dapat ikut dipertanggungjawabkan (Pasal 45 sampai 49 KUHP). Kewajiban pengurus menjaga keselamatan kerja diatur UU 1/1970.
+< sutan: (tidak lagi melihat papannya) Yang menulis itu direksi, Pak Kajari. Saya cuma membalas suratnya.
+* [5] Tuntut kepala regu yang bertugas malam itu. Ia yang mengawasi katupnya, ia ada di tempat, dan berkasnya sudah lengkap.
+> Kepala regu itu dipidana satu tahun. Ia menitipkan sepatu botnya kepada penggantinya, dan kepada penggantinya itu ia berpesan agar tidak pernah berdiri di dekat ketel.
+! Orang yang bertugas bisa lalai, tetapi uji berkala bukan keputusannya. Berhenti di kepala regu berarti mengabaikan sebab yang lebih dulu ada.
+< fadli: Lengkap, Pak. (menutup berkasnya tanpa mencoret apa pun) Jarang-jarang saya tidak suka berkas yang lengkap.
+@place Kejari Bukit Kemuning · Ruang Kepala Kejaksaan Negeri
+@time Keesokan paginya
+fadli: Yang ini kecil. (menaruh dua bungkus kopi) Kopi Kemuning. Yang kiri buatan koperasi petani di puncak. Yang kanan dari kota pelabuhan, separuhnya jagung.
+ningsih: Gambar gunungnya terbalik. (memutar bungkus yang kanan) Ini dicetak orang yang belum pernah ke sini.
+? {B} Petani kopi meminta Kejari menangkap pemalsunya hari ini juga. Apa jawabanmu?
+* [4] Kabulkan. Bungkus palsunya sudah ada di meja, orangnya ketahuan, dan surat aduannya bisa menyusul minggu depan.
+> Pemalsunya ditangkap hari Selasa dan dilepas hari Jumat oleh hakim praperadilan. Bungkus keluaran barunya memakai gunung yang benar.
+! Pelanggaran merek dan indikasi geografis adalah delik aduan (UU 20/2016). Tanpa aduan dari yang berhak, penangkapannya cacat sejak awal.
+< ningsih: Setidaknya sekarang gunungnya sudah tidak terbalik, Pak.
+* [10] Bantu koperasi menyiapkan aduannya ke penyidik. Nama daerah asalnya sudah terdaftar, dan perkaranya baru berjalan kalau pemiliknya mengadu.
+> Dua ratus petani mengantar aduan itu bersama-sama, karena tidak ada yang mau dianggap tidak ikut. Penyidiknya kehabisan kursi, lalu kehabisan gelas. Kopinya mereka bawa sendiri.
+! UU 20/2016 melindungi merek dan indikasi geografis, yaitu nama daerah yang melekat pada mutu barangnya. Pelanggarannya delik aduan, sehingga pemegang haknya harus mengadu lebih dulu.
+< fadli: Saya baru tahu, Pak. Sebuah gunung bisa punya pengacara.
+* [2] Ini urusan dagang, bukan pidana. Sarankan koperasi mengganti gambar bungkusnya supaya tidak tertukar lagi.
+> Koperasi mengganti gambarnya dengan cangkir. Tiga minggu kemudian bungkus yang palsu juga bergambar cangkir.
+! Memakai tanda yang sama dengan merek atau indikasi geografis milik orang lain tanpa hak adalah tindak pidana (UU 20/2016), bukan sekadar persaingan dagang.
+< ningsih: Jadi gunungnya yang disuruh pindah, Pak?
+fadli: Yang terakhir, Jumadi. Tukang kayu. Memukul tetangganya gara-gara ayam. Hakim menjatuhkan sembilan puluh jam kerja sosial, dan tempatnya kita yang menentukan.
+ningsih: Kantor Bupati sudah menelepon. Mereka mengusulkan pagar rumah dinas. Sekalian disiarkan langsung.
+? {K} Di mana Jumadi menjalani sembilan puluh jam itu?
+* [5] Di alun-alun setiap Minggu pagi, memakai rompi bertuliskan namanya, supaya warga bisa melihat hukumannya berjalan.
+> Videonya ditonton enam puluh ribu orang. Anak Jumadi berhenti masuk sekolah selama seminggu. Alun-alunnya memang bersih.
+! Pidana kerja sosial bertujuan memperbaiki, bukan mempermalukan. Jaksa mengawasi pelaksanaannya dan menjaga martabat orang yang menjalaninya.
+< fadli: Rompinya ukuran apa, Pak? (jeda) Saya tanya supaya ada yang bisa saya kerjakan selain menjawab ya.
+* [10 w+2 +meja_jumadi] Di sekolah dasar yang mejanya rusak, empat jam setiap Sabtu sesudah ia bekerja, dengan daftar hadir dan jaksa pengawas.
+> Empat puluh satu meja. Waktu jamnya habis, kepala sekolah menelepon Fadli dan bertanya dengan sangat hati-hati apakah Jumadi kira-kira masih bisa dihukum lagi.
+! Pasal 85 KUHP: kerja sosial paling singkat 8 jam dan paling lama 240 jam, paling lama 8 jam sehari, dengan memperhatikan mata pencaharian terpidana, dan tidak boleh dikomersialkan. Jaksa yang mengawasinya.
+< you: Tetangganya yang dipukul anaknya sekolah di mana?
+< fadli: (mencari di berkas) Di situ, Pak. Kelas dua. (pelan) Mejanya termasuk yang empat puluh satu itu.
+* [1 s-3] Di pagar rumah dinas, sesuai permintaan kantor Bupati. Itu gedung negara juga, dan mengawasinya mudah.
+> Pagarnya selesai dalam tiga Sabtu. Sesudah itu kamar mandinya, lalu kandang ayamnya. Jumadi pulang membawa sisa paku dan pertanyaan yang tidak ia ajukan.
+! Pidana kerja sosial tidak boleh dikomersialkan atau dipakai untuk kepentingan pribadi pejabat (Pasal 85 KUHP). Tempatnya dipilih menurut manfaatnya bagi masyarakat.
+< ningsih: Kandang ayam, Pak. (menutup buku batiknya) Orang itu dihukum gara-gara ayam.
+narrator: Hari Senin wartawan itu datang lagi. Ningsih menyuguhkan kopi dari bungkus yang gunungnya benar.
+ningsih: Ia bertanya siapa yang ditangkap minggu ini, Pak. Saya bilang tidak ada. Katanya, minggu yang sepi.
+narrator @intan [?intan_sekolah]: Di bawah kaca mejamu sekarang ada selembar kertas ulangan dengan nama Intan Permata. Nilainya enam puluh lima. Di sudutnya ia menulis: "Ini yang susulan, Pak. Yang berikutnya lebih bagus."
 
 === 2507 | Hulu Rambai
 @place Hulu Sungai Rambai · Kawasan Hutan Lindung
@@ -760,6 +843,8 @@ narrator [?hgu_diperiksa]: Pengukuran ulang tanah selesai. Ladang Sungai Rambai 
 narrator [?cukong_emas]: Pemilik toko solar itu divonis sebagai pemodal tambang Hulu Rambai. Di foto penangkapannya, untuk pertama kali kakinya basah.
 narrator [?warga_yakin]: Koperasi tambang rakyat mendapat wilayahnya sendiri, di luar hutan lindung. Bujang terdaftar nomor tiga. Ia mengirim foto wajan baru, dengan label harga yang belum dilepas.
 narrator [?adat_didengar]: Lubuk Tua berkabar bahwa dari seratus lima puluh pohon, seratus empat puluh delapan hidup. Tetuanya minta maaf untuk yang dua.
+narrator @- [?meja_jumadi]: Di SD Sungai Rambai, kotak suara diletakkan di atas meja buatan Jumadi. Ketua KPPS-nya menulis di berita acara, tanpa diminta siapa pun: meja tidak goyang.
+intan [?intan_sekolah]: Peringkat sebelas, Pak. Dari tiga puluh empat. (menyodorkan rapornya ke meja Ningsih) Bu Ningsih bilang Bapak suka angka yang jujur.
 narrator [?hibah_ditunda]: Penjabat Bupati mengirim lagi naskah hibah itu sebelum masa tugasnya habis, tanpa amplop, sesudah pilkada, persis seperti yang kamu minta. Ningsih menghitung mobilnya. Dari tiga tinggal dua.
 narrator [?gakkumdu_fokus_pemberi]: Penjual gorengan di lorong Bawaslu mengembalikan dua ratus ribunya ke posko. Ia minta kuitansi, dan menempelkannya di gerobak.
 rangga [?pilkada_bersih]: Saya tidak tahu harus berterima kasih atau tidak, Pak. Kata orang, Kajari tidak boleh dekat dengan bupati.

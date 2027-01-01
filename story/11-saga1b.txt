@@ -12,6 +12,7 @@ wibisono | Bayu Wibisono | BW | Notaris & PPAT · Waringin | Notaris | #b49a6a |
 auditor | Galih Saputra | GS | Auditor · Perwakilan BPKP Provinsi | Auditor Negara | #8fb3a3 | short glasses | Menghitung kerugian negara sampai ke pecahan rupiah.
 merpati | Merpati | ?? | Pengirim surat tanpa nama | Tak Dikenal | #b9bccb | shadow | Selalu tahu sedikit lebih banyak daripada kamu.
 kurir | Petugas Ekspedisi | PE | Petugas loket agen ekspedisi Waringin | Agen Ekspedisi | #b5604a | cap | Hafal nomor resi, dan bangga karenanya.
+karto | Karto Semito | KS | Petani · Desa Banyuurip | Petani | #a89a72 | cap grey | Bicaranya pelan, hitungannya musim. Sawahnya lebih kecil daripada halaman kantormu.
 @@END
 
 // ---------------------------------------------------------------------
@@ -277,6 +278,81 @@ narrator @- [?sumpah_w]: Kamu memikirkan hal lain: sebuah ponsel barang bukti di
 < dimas: {nama}. Kita ke luar sebentar.
 < you: Nanti, Dim.
 tono [?b_buku_kas_tono]: Pak Jaksa. Kalau suatu hari Bapak bertemu Pak W, ingat satu hal. Orangnya baik sekali. Itu yang harus Bapak waspadai. Baik sekali.
+
+=== 1407 | Yang Namanya Dipinjam
+@place Kejari Waringin · Ruang Seksi Tindak Pidana Khusus
+@time Tahun 4 · Bulan ke-6
+@bg office
+@focus Uang negara yang kecil-kecil: membedakan kesalahan administrasi dari korupsi, dan memeriksa daftar penerima subsidi.
+@note Sambil menunggu perkara jalan desa disidangkan, tiga laporan kecil masuk ke mejamu. Dua tentang sekolah, satu tentang pupuk. Nilainya tidak akan masuk koran.
+@puzzle Siapa saja di daftar itu yang tidak pernah lahir?
+narrator @ratih: Ratih Kusumawati datang pada jam istirahat, dengan peluit olahraga masih tergantung di lehernya. Ia meletakkan dua buku cerita yang tipis di mejamu.
+ratih: Sekolah saya membeli seribu dua ratus buku, Pak. Dari dana operasional sekolah. Kuitansinya ada, fotonya ada. Ini buku-bukunya.
+you: Yang lainnya?
+ratih: Itu semuanya, Pak. Dua. Waktu difoto memang dipindah-pindah.
+auditor: Lalu map yang satu lagi, SD Negeri 7. Kepala sekolahnya memakai dana yang sama untuk mengganti atap. Petunjuk teknisnya tidak membolehkan perbaikan sebesar itu. Kuitansinya lengkap sampai ke paku.
+narrator @-: Galih menggeser dua foto. Di foto sebelum, seorang murid mengerjakan ulangan sambil memegang payung. Di foto sesudah, murid yang sama memegang pensil dengan tangan yang itu.
+? {D} Dua kepala sekolah, dua laporan, pasal yang sama di sampulnya. Apa yang kamu lakukan?
+* [5 w-1] Sidik keduanya. Dua-duanya memakai uang negara di luar aturan, dan hukum tidak boleh memilih kepala sekolah kesayangan.
+> Kepala SD Negeri 7 diperiksa sebelas kali untuk empat puluh lembar seng. Sejak itu tidak ada kepala sekolah di Waringin yang berani memanggil tukang. Musim hujan datang tepat waktu.
+! Korupsi mensyaratkan perbuatan melawan hukum yang menguntungkan diri sendiri atau orang lain. Salah pos anggaran tanpa keuntungan pribadi lebih dulu diselesaikan lewat pengawasan intern pemerintah (UU 30/2014).
+< ratih: Yang atapnya, Pak? (mengambil bukunya kembali, pelan) Saya kira Bapak akan lebih lama melihat fotonya.
+* [10 w+3 +atap_utuh] Sidik yang buku. Yang atap serahkan dulu ke Inspektorat: dicatat, dikoreksi, dan tidak ada yang perlu dibawa ke sel.
+> Inspektorat memerintahkan pembukuannya dibetulkan, lalu mengumpulkan semua kepala sekolah untuk satu hari pelatihan. Perkara buku berjalan ke arah lain: percetakannya sebuah ruko kosong milik ipar kepala sekolah Ratih.
+! Kesalahan administrasi tanpa keuntungan pribadi diperiksa aparat pengawasan intern lebih dulu (UU 30/2014). Pembelian fiktif adalah perkara lain: uangnya keluar, barangnya tidak pernah ada, dan ada yang menikmatinya (Pasal 603 KUHP).
+< auditor: Empat puluh lembar seng saya hitung dua kali, Pak. Empat puluh. Jarang ada angka sejujur itu.
+* [2 s-2] Kembalikan kedua laporan itu. Nilainya kecil, dan seksi ini bukan tempat mengurus paku dan buku cerita.
+> Tahun ajaran berikutnya sekolah Ratih membeli tiga ribu buku. Fotonya lebih bagus. Ratih tidak melapor lagi.
+! Nilai yang kecil tidak menghapus sifat korupsinya. Laporan yang dikembalikan tanpa diperiksa mengajari pelakunya satu hal: batas amannya ternyata lebih tinggi.
+< ratih: Kecil, ya, Pak. (berdiri) Murid saya yang paling kecil juga bilang begitu soal bukunya.
+narrator @karto: Laporan ketiga tidak membawa map. Ia membawa caping, dan menunggu sampai dipersilakan dua kali baru duduk.
+karto: Saya mau mengambil jatah pupuk saya, Pak. Kata kiosnya sudah diambil. (jeda) Yang mengambil bapak saya.
+you: Bapaknya Mbah sekarang di mana?
+karto: Di kuburan desa, Pak. Sudah tiga puluh satu tahun.
+dimas: Tanda tangannya masih bagus untuk orang setua itu.
+auditor: Daftarnya memakai nomor induk kependudukan. Enam angka di tengahnya adalah tanggal, bulan, dan tahun lahir. Untuk perempuan, tanggalnya ditambah empat puluh. Orang yang mengarang nama biasanya lupa bagian itu.
+?? Tiga nama di daftar ini dikarang. Yang mana?
+# Penerima pupuk bersubsidi · Kelompok Tani Subur Makmur
+| Nama | L/P | Tanggal lahir | Enam angka di tengah | Luas sawah |
+| Karto Semito | L | 12-08-1955 | 120855 | 0,8 ha |
+| Painem | P | 03-05-1961 | 430561 | 0,5 ha |
+| Lastri | P | 09-11-1974 | 091174 | 1,9 ha |
+| Sumarno | L | 18-04-1977 | 180477 | 2,6 ha |
+| Bejo | L | 15-03-1968 | 550368 | 2,0 ha |
+| Wagiyem | P | 21-07-1959 | 610759 | 0,7 ha |
+| Warsini | P | 02-10-1963 | 521063 | 1,8 ha |
+% Pupuk bersubsidi hanya untuk petani dengan sawah paling luas 2 hektare. Untuk perempuan, tanggal di nomor induk ditambah 40.
+~ Ubah tanggal lahirnya menjadi enam angka, tambahkan 40 untuk perempuan, lalu cocokkan. Luas sawah menjawab pertanyaan yang berbeda.
+* [5] Lastri, Bejo, dan Sumarno.
+> Galih menggeleng pada nama ketiga. Nomornya cocok, orangnya ada, dan malam itu juga ia ditemukan sedang membajak sawahnya yang 2,6 hektare. Ia tidak berhak. Tetapi ia tidak dikarang.
+! Sumarno melampaui batas luas sawah, tetapi 180477 cocok dengan tanggal lahirnya. Yang nomornya salah adalah Warsini: 2 ditambah 40 adalah 42, bukan 52.
+< auditor: Yang itu melanggar, Pak. Tapi setidaknya ia bernapas.
+* [10] Lastri, Bejo, dan Warsini.
+> Galih mencentang tiga baris. Lastri lupa ditambah empat puluh, Bejo ikut ditambah padahal laki-laki, dan Warsini salah hitung. Dari satu kelompok tani itu saja, tiga orang yang tidak pernah lahir sudah menghabiskan pupuk untuk enam hektare.
+! 9 November 1974 untuk perempuan seharusnya 491174. 15 Maret 1968 untuk laki-laki seharusnya 150368. 2 Oktober 1963 untuk perempuan seharusnya 421063. Nama yang lain cocok.
+< dimas: Tiga orang tidak pernah lahir, satu orang tidak pernah berhenti meninggal. Desa ini ramai sekali.
+* [3] Painem, Wagiyem, dan Warsini.
+> Galih menulis rumusnya di sudut kertas: untuk perempuan, tanggalnya ditambah empat puluh. Painem dan Wagiyem justru benar. Besoknya Painem datang sendiri, membawa kartu dan sepiring singkong.
+! Angka 43 dan 61 di depan nomor perempuan memang seharusnya begitu: 3 + 40 dan 21 + 40. Yang keliru Lastri (09), Bejo (55), dan Warsini (52).
+< karto: Yu Painem itu ada, Pak. Galak malah.
+@place Gudang Pupuk · Kios Subur Makmur
+@time Tiga hari kemudian
+auditor: Pupuk jatah nama-nama itu dijual ke kebun besar, tiga kali harga. Delapan belas ton sisanya masih di sini. Barang bukti semua, Pak.
+karto: Hujan sudah turun dua kali. (meremas sejumput tanah di ambang pintu) Kalau pupuknya disuruh menunggu sidang, padi saya tidak ikut menunggu.
+? {P} Apa yang kamu lakukan dengan delapan belas ton pupuk itu?
+* [4] Segel semuanya sampai putusannya berkekuatan hukum tetap. Barang bukti tidak boleh berkurang satu butir pun.
+> Putusannya jatuh tujuh bulan kemudian. Petugas membuka segel dan menemukan delapan belas ton batu putih. Hakim memerintahkan barang bukti itu diserahkan kepada petani. Mereka memakainya untuk mengganjal jalan.
+! Benda sitaan yang mudah rusak tidak harus disimpan sampai putusan. KUHAP memungkinkan benda itu dijual atau dimanfaatkan lebih dulu, dengan contoh yang disisihkan untuk pembuktian.
+< karto: Tujuh bulan itu dua kali panen, Pak. Kalau ada pupuknya.
+* [10 w+2 +pupuk_tersalur] Timbang dan foto seluruhnya, sisihkan contohnya, lalu mintakan persetujuan supaya sisanya disalurkan kepada petani yang benar-benar ada.
+> Persetujuannya keluar dalam empat hari karena Galih mengantarkan berkasnya sendiri, naik motor. Dimas membacakan nama satu per satu, dan setiap orang harus menjawab "hadir". Karto menjawab paling keras.
+! Benda sitaan yang mudah rusak dapat dimanfaatkan atau dijual dengan persetujuan yang berwenang, sebagian disisihkan sebagai bukti. Penyaluran pupuk bersubsidi diatur Perpres 6/2025 jo. Perpres 113/2025.
+< karto: (membaca nama di karungnya) Karto Semito. (mengangkatnya ke bahu) Kali ini saya sendiri yang datang.
+* [1 s-3] Bagikan sore ini juga kepada siapa saja yang mau antre. Petani lebih membutuhkannya daripada hakim.
+> Antreannya panjang, dan yang paling depan membawa truk. Di sidang, pembela bertanya barang buktinya di mana. Kamu menjawab: di sawah. Tidak ada yang tahu sawah siapa.
+! Barang bukti yang dibagikan tanpa persetujuan, tanpa ditimbang, dan tanpa daftar merusak pembuktian, dan pupuknya belum tentu sampai ke petani yang berhak.
+< auditor: Saya belum sempat menimbangnya, Pak. (melihat ke gudang yang kosong) Sekarang saya sempat.
+ratih [?atap_utuh]: (di pintu gudang, mengantar murid-muridnya melihat karung) SD Tujuh kirim salam, Pak. Kemarin hujan lebat. Tidak ada satu pun yang membawa payung ke kelas.
 
 === 1405 | Notaris di Kursi Saksi
 @place Pengadilan Tipikor pada PN Bandar Karya
@@ -770,6 +846,7 @@ bagas @pesan [?bagas_lpka]: Saya ikut kelas komputer di sini. Saya tidak tahu ke
 bagas @pesan [?bagas_mentor]: Pak, yang soal hak anak itu di halaman berapa? Teman saya butuh.
 bagas @pesan [?bagas_dikunjungi]: Waktu Bapak ke sini, dua puluh menit kita diam. Saya hitung. Bapak tidak lihat jam sama sekali.
 narrator [?aset_diblokir]: Bu Ratih mengirim foto anaknya yang baru selesai operasi jantung, tersenyum lemah dengan jempol terangkat.
+narrator @- [?pupuk_tersalur]: Di meja piket ada sekarung beras dari Karto Semito. Di karungnya ia menulis sendiri: "5 kilo." Penjaga piket sudah menimbangnya, karena kantor ini memang begitu. Lima kilo dua ons.
 saptono @surat [?sumpah_akui]: (kartu pos dari Lembah Sari, dua kalimat) Berita acara koreksimu saya pakai mengajar. Namamu saya tutup.
 sari: Saya simpan semua salinan berkas perkara Anda. Dengan hash. Kalau suatu hari Anda butuh, Anda tahu harus menelepon siapa.
 @place Kos Jaksa · Ruang Tamu
@@ -786,6 +863,7 @@ narrator: Kamu tidak tahu apa artinya. Belum.
 ! Setiap jenjang karier punya pengabdiannya sendiri. Jaksa di daerah adalah wajah keadilan yang paling dekat dengan masyarakat.
 @place Terminal Waringin · Ruang Tunggu Bus
 @time Hari keberangkatan
+narrator @- [?bus_terakhir]: Kaca loketnya utuh, sebelas lembar. Di dalamnya tergantung sebuah jadwal bus yang sudah lama tidak berlaku, dibingkai rapi. Tidak ada petugas yang mau menurunkannya.
 narrator: Sebelum bus berangkat, Ibu menelepon, padahal hari ini bukan Minggu.
 ibu @telepon: Tanjung Sela itu panas. Seragam yang baru Ibu longgarkan sedikit di ketiak.
 you: Dari mana Ibu tahu ukuran saya sekarang?

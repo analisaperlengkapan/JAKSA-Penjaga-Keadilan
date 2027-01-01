@@ -15,6 +15,7 @@ tuwo | Rasyid Tuwo | RT | Nakhoda KM Cahaya Laut 12 | Nakhoda | #7f8b96 | beard 
 sarpin | Sarpin | SP | Pengayuh Becak · "Direktur" CV Tunas Bahari | Direktur di atas kertas | #c0a27a | cap mustache | Menurut akta perusahaan, ia memiliki tiga kapal dan dua kali memenangkan lelang negara.
 jurukunci | Juru Kunci Dermaga | JK | Penjaga dermaga kapal sitaan | Penjaga Dermaga | #7f8b96 | beard cap | Mengenali kapal dari bunyi lambungnya, bukan dari namanya.
 nakhoda | Nakhoda | NK | Nakhoda MV Selat Mutiara | MV Selat Mutiara | #7f8b96 | beard cap | Punya tiga paspor, tiga nama, dan satu senyum yang dipakai untuk ketiganya.
+ambo | Ambo Tang | AT | Nelayan · Pulau Sepat | Nelayan | #93a39a | cap beard | Empat puluh tahun melaut dan belum pernah meninggalkan apa pun yang masih bisa ditarik.
 @@END
 
 // ---------------------------------------------------------------------
@@ -265,6 +266,92 @@ meilani: Tahun lalu, waktu saya diperiksa tiga bulan itu, anak saya menuliskan p
 ! Paraf pejabat yang mengetahui adanya kejanggalan bukan formalitas. Membiarkan lelang yang diduga diatur berarti ikut memungkinkannya.
 < gunadi: Alhamdulillah. Satu paraf lagi, dan kita semua bisa tidur.
 
+=== 3608 | Tiga Muatan
+@place Kejati Kepulauan Sagara · Ruang Wakil Kepala Kejaksaan Tinggi
+@time Tahun 14 · Bulan ke-3
+@bg hq
+@focus Perkara yang datang lewat laut: pencurian cagar budaya, penyelundupan manusia, dan obat palsu.
+@note Di Sagara hampir semua perkara tiba dengan kapal, dan di atas kertas semuanya disebut muatan. Minggu ini ada tiga: batu, orang, dan obat.
+narrator: Di provinsi yang lautnya lebih luas daripada daratnya, pelabuhan adalah pintu depan, pintu belakang, dan jendela yang lupa dikunci.
+meilani: Muatan pertama, empat belas peti. Di surat kapalnya tertulis batu taman. Tiga belas memang batu taman. (meletakkan foto peti keempat belas) Yang ini punya wajah.
+yusran: Kepala arca, Pak. Tujuannya galeri di luar negeri. Pengirimnya tenang sekali. Katanya tiruan, dan suratnya ada.
+?b 3 kepala Tiruan, atau asli dan dicuri? Pilih tiga yang menjawabnya.
+# Kepala arca itu asli, baru saja dipotong, dan pengirimnya tahu.
+= foto-lapangan | Foto inventaris dinas kebudayaan | Diambil dua puluh enam tahun lalu di sebuah candi kecil. Arcanya masih utuh, dengan retak di telinga kiri. | ya | Retaknya sama persis dengan yang di dalam peti. Batu tidak bisa meniru retaknya sendiri.
+= tes-lab | Hasil uji permukaan batu | Kerak di pipinya tumbuh ratusan tahun. Bekas gergaji di lehernya paling lama sebulan. | ya | Satu lembar ini memuat dua umur: umur arcanya, dan umur pencuriannya.
+= ponsel | Pesan pengirim kepada pembeli | "Tulis tiruan di suratnya. Asli di harganya." | ya | Ia sendiri yang membedakan surat dan harga. Niatnya tidak perlu ditafsirkan lagi.
+= akta | Surat keterangan "replika seni" | Diterbitkan oleh galeri milik pengirimnya. | tidak | Surat itu hanya membuktikan pengirimnya punya stempel.
+= nota | Nota pembelian Rp2 juta | Untuk "satu buah kepala, batu". | tidak | Angka di nota ditulis oleh orang yang ingin kamu memercayai angka itu.
+= kesaksian | Pendapat seorang kolektor terkenal | "Terlalu kasar untuk barang asli." | tidak | Ia menilainya dari foto di ponsel, dan belum pernah melihat bendanya.
+~ Satu menunjukkan asalnya, satu menunjukkan umurnya, satu menunjukkan bahwa pengirimnya tahu.
+* [10] Asalnya, umurnya, dan niatnya.
+> Pengirimnya berhenti tenang pada bukti yang kedua. Di gudangnya ada sebelas leher lain yang masih menunggu suratnya.
+! UU 11/2010 melarang mencuri, merusak, dan memisahkan bagian cagar budaya, dan melarang membawanya ke luar negeri tanpa izin menteri. Kepala yang digergaji adalah tiga pelanggaran sekaligus.
+< meilani: Dua juta, katanya. (melihat wajah di foto itu) Mahal sedikit dari keramik kamar mandi.
+* [5] Dua menjawab, satu hanya menambah halaman.
+> Perkaranya tetap berjalan, tetapi pembelanya mendapat satu bukti lemah untuk dipegang sepanjang sidang. Ia memegangnya dengan dua tangan.
+! Keterangan dari orang yang tidak memeriksa bendanya, atau surat buatan pelakunya sendiri, tidak membuktikan keaslian.
+< yusran: Yang dua bagus, Pak. Yang satu itu titipan siapa?
+* [2] Yang kamu pilih berasal dari orang yang sama dengan petinya.
+> Hakim menerima surat "replika" itu. Peti keempat belas hampir berangkat kembali, dan hanya tertahan karena Meilani menolak meneken tanda terimanya.
+! Bukti yang dibuat oleh pelaku untuk membela dirinya perlu diuji, bukan dipakai. Cari catatan yang sudah ada sebelum bendanya dicuri.
+< meilani: Kalau memang tiruan, Pak, saya boleh beli? Dua juta saya punya.
+meilani: Ada tiga surat yang memintanya. Museum di ibu kota, tiga halaman. Kolektor itu, lewat pengacaranya, lima halaman. Desa asalnya satu baris. (membacakan) "Alasnya masih kami sapu setiap pagi."
+? {H} Ke mana kepala arca itu sesudah perkaranya selesai?
+* [1 s-4] Dilelang seperti barang rampasan lain. Uangnya masuk kas negara, dan pembelinya pasti orang yang sanggup merawatnya.
+> Balai lelang menolak permohonanmu dalam satu hari, dengan surat yang isinya undang-undang. Surat itu ditembuskan kepada Jaksa Agung.
+! Cagar budaya bukan barang rampasan biasa yang bisa dilelang kepada siapa saja. Negara wajib melestarikannya, dan pemindahannya tunduk pada UU 11/2010.
+< meilani: (pelan) Kolektornya pasti menawar paling tinggi, Pak. Ia sudah tahu ukurannya.
+* [6] Titipkan ke museum di ibu kota. Di sana ada penjaga, pendingin ruangan, dan asuransi. Desanya kita buatkan tiruannya.
+> Kepala itu dipajang di ruang berkaca, dengan keterangan dua bahasa. Tiruannya dikirim ke desa. Orang desa tetap menyapu alasnya, tetapi yang tiruan mereka simpan di balai desa.
+! Menyimpan di museum sah dan aman. Tetapi bila tempat asalnya dapat diamankan, pelestarian di tempat asal lebih menjaga makna bendanya bagi masyarakat yang merawatnya.
+< yusran: Aman di sana, Pak. (jeda) Cuma tidak ada yang menyapu.
+* [10 w+3 +arca_pulang] Kembalikan ke alasnya, sesudah ahli memasangnya dan desa itu punya juru pelihara, pagar, dan kamera.
+> Butuh lima bulan, dua ahli batu, dan satu perahu yang lajunya dibuat pelan sekali. Pada hari pemasangannya tidak ada pidato. Seorang nenek menyapu alasnya sekali lagi, lalu minggir.
+! UU 11/2010 mewajibkan pelestarian cagar budaya dan membuka peran masyarakat yang merawatnya. Barang bukti yang selesai dipakai dikembalikan kepada yang berhak.
+< meilani: Tahun ini saya sudah mengembalikan empat kapal, Pak. Baru kali ini ada yang menyambut.
+@place Pulau Sepat · Dermaga Kecil
+@time Tiga hari kemudian · 06.00
+yusran: Muatan kedua. Sebuah perahu kayu, mesinnya mati, hanyut empat hari. Nakhodanya sudah pindah ke perahu cepat sebelum mesinnya dimatikan. Yang ditinggal enam puluh dua penumpang dan satu awak.
+narrator @ambo: Di ujung dermaga, seorang nelayan menggulung tali tambang yang putus di dua tempat.
+ambo: Saya mencari tenggiri, Pak. Dapatnya enam puluh tiga orang.
+yusran: Polisi menulis Pak Ambo sebagai tersangka juga. Ia yang menarik perahu asing itu masuk ke perairan kita.
+ambo: Kalau anak-anaknya masih menangis, saya tarik pelan-pelan saja, Pak. Talinya sudah tua. (jeda) Ini tidak ada yang menangis. Ya saya tarik cepat.
+? {H} Siapa yang harus bertanggung jawab atas perahu itu?
+* [2 w-3] Semuanya diproses. Enam puluh dua orang masuk tanpa dokumen, dan nelayan itulah yang membawa mereka ke pantai.
+> Minggu berikutnya ada perahu lain yang mesinnya mati. Empat kapal nelayan melihatnya. Keempatnya mencatat posisinya dengan teliti, lalu pulang.
+! Orang yang diselundupkan tidak dipidana karena dirinya diselundupkan, dan menolong orang yang terancam di laut adalah kewajiban. Menghukum penolong membuat laut lebih mematikan.
+< ambo: Ikannya sudah saya lepas, Pak. Tempatnya tidak muat. (menyerahkan kunci mesinnya) Ini ditahan juga?
+* [10 w+3 +ambo_bebas] Awaknya dan jaringan yang menjual kursinya. Penumpang diurus sebagai pengungsi, dan Ambo ditulis sebagai penolong.
+> Awak itu menyebut harga satu kursi dan nama orang yang menerima uangnya. Enam puluh dua orang itu didata dan diberi makan di gedung sekolah. Di berita acara, kata "tersangka" di depan nama Ambo dicoret dan diparaf.
+! Penyelundupan manusia diancam Pasal 120 UU Keimigrasian (UU 6/2011, terakhir diubah dengan UU 63/2024), bagi yang mencari keuntungan darinya. Penanganan pengungsi dari luar negeri diatur Perpres 125/2016.
+< ambo: Jadi saya boleh melaut lagi, Pak? (sudah memegang talinya) Kalau ketemu lagi, bagaimana?
+< you: Tarik, Pak Ambo. Pelan atau cepat, Bapak yang lebih tahu.
+* [4 w-1] Awak perahunya, ditambah Ambo dengan tuntutan paling ringan. Nelayan lain harus tahu ada aturannya.
+> Ambo dipidana denda. Ia membayarnya dengan uang receh yang dikumpulkan tetangganya di dalam ember ikan.
+! Kewajiban menolong orang yang terancam di laut berlaku bagi setiap nakhoda. Tuntutan paling ringan pun keliru bila orangnya tidak bersalah.
+< yusran: Aturannya ada, Pak. (melihat ember itu) Justru aturannya menyuruh ia menolong.
+@place Kejati Kepulauan Sagara · Ruang Kepala Kejaksaan Tinggi
+@time Hari yang sama · 15.00
+gunadi: Muatan ketiga antibiotik, ya? Tiga ribu kotak, isinya tepung. (merapikan lengan bajunya) Minggu depan Menteri meresmikan rumah sakit baru. Pembangunannya dikawal Kejaksaan. Kita umumkan sesudah itu saja, supaya tidak panik.
+meilani: Sembilan puskesmas sudah menerimanya, Pak. Di Pulau Kerang ada dua anak yang demamnya tidak turun sejak Selasa.
+yusran: Penyidik pengawas obat minta waktu. Kalau diumumkan sekarang, pemasok besarnya pasti kabur.
+? {P} Apa yang kamu putuskan tentang obat itu?
+* [5] Tarik diam-diam dari sembilan puskesmas tanpa pengumuman, supaya pemasoknya tidak curiga sampai ia tertangkap.
+> Sembilan puskesmas bersih dalam dua hari, dan pemasoknya tertangkap pada hari kelima. Yang tidak terhitung: warung di dua pulau kecil yang membeli sisanya, dan orang yang membeli dari warung itu.
+! Penarikan tanpa pengumuman tidak menjangkau obat yang sudah berpindah tangan. Keselamatan pasien didahulukan daripada kejutan bagi tersangka.
+< yusran: Pemasoknya dapat, Pak. (melipat daftarnya) Warungnya belum semua.
+* [10 w+2 t+2] Tarik hari ini, umumkan nomor bets-nya sampai ke pulau terluar, dan susul pemasoknya malam ini juga. Kalau ia lari, biar ia yang lari.
+> Nomor betsnya dibacakan di radio nelayan, di masjid, di gereja, dan di pengeras suara penjual ikan. Pemasoknya memang lari, sejauh pelabuhan. Dua anak di Pulau Kerang mendapat obat yang benar malam itu juga.
+! Pasal 435 jo. Pasal 138 UU 17/2023: mengedarkan obat yang tidak memenuhi standar keamanan, khasiat, dan mutu diancam pidana penjara paling lama 12 tahun. Proyek yang dikawal Kejaksaan pun tidak kebal dari pemeriksaan.
+< gunadi: Menterinya tidak akan senang, Wakajati.
+< you: Menterinya tidak demam, Pak.
+* [1 s-4] Tunggu sampai kunjungan Menteri selesai. Satu minggu tidak lama, dan kepanikan juga bisa berbahaya.
+> Peresmiannya lancar. Menteri menggunting pita dengan gunting emas. Pada jam yang sama, sebuah perahu dari Pulau Kerang merapat membawa dua anak, dan dokter jaganya berlari.
+! Menunda peringatan tentang obat palsu demi acara resmi membahayakan nyawa. Pejabat yang tahu dan diam ikut memikul akibatnya.
+< meilani: (menutup pintu pelan sekali ketika keluar)
+jurukunci [?ambo_bebas]: (di dermaga, membunyikan lonceng kecil) Ambo lewat, Pak. Mesinnya saya hafal. Hari ini bunyinya ringan.
+
 === 3604 | Laut yang Selalu Kosong
 @place Kejati Kepulauan Sagara · Lantai Dua
 @time Tahun 14 · Bulan ke-4 · 04.50
@@ -489,6 +576,8 @@ narrator @yusran [?yusran_dipakai]: Di lantai dua, Yusran masih menyalakan lampu
 @place -
 rendra @telepon [?kapal_induk_lolos]: Yang besar itu lewat lagi semalam, Pak. Namanya sudah ganti. Saya lambaikan tangan. Mereka membalas.
 gunadi [?gunadi_sadar]: Saya pensiun bulan depan. Sejak hari itu saya membaca semua surat sampai habis, Wakajati. Ternyata banyak yang buruk sekali bahasanya.
+ambo [?ambo_bebas]: Kemarin saya tarik satu lagi, Pak. Dua orang, mesin mati. Petugasnya cuma tanya satu. (mengangkat tangannya yang dibalut kain) Talinya sudah diganti belum.
+narrator @- [?arca_pulang]: Dari desa candi itu datang satu amplop tanpa surat. Isinya foto: kepala dan badan yang akhirnya seumur lagi, dan sebatang sapu lidi yang tersandar di sampingnya.
 udin [?abk_diselamatkan]: Saya pulang besok, Pak. Naik kapal. Lucu, ya? Restitusinya cukup buat sewa lapak. Kali ini saya mau beli timbangan sendiri. Yang ditera.
 udin [?abk_diselamatkan]: Kalau Bapak ke Pasar Kembang, mampir ke lapak saya. Tapi bayar, ya, Pak. Nanti saya dituduh menyuap.
 udin [?dokumen_abk ?abk_diselamatkan]: KTP saya ketemu di kaleng biskuit itu. Fotonya masih gemuk. Petugas imigrasinya sampai menengok dua kali.

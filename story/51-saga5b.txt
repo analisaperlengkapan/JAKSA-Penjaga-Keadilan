@@ -11,6 +11,7 @@ brenner | Lukas Brenner | LB | Direktur Kanopi Advisory · warga Federasi Arvena
 doklab | Dokter Laboratorium | DL | Dokter muda di Rumah Sakit Pusat Nasional | Dokter Laboratorium | #8fb3b5 | glasses | Paling muda di timnya, dan satu-satunya yang membaca setiap hasil dua kali.
 jaksabaru | Jaksa Baru | JB | Baru lulus pendidikan jaksa | Baru Dilantik | #b9975b | hijab | Masih menulis jam dan tanggal di setiap catatannya, seperti yang diajarkan di kelas.
 hapsoro | Hapsoro Adi | HA | Jaksa Agung Muda Tindak Pidana Umum | JAM Pidum | #b6ab8c | suit grey glasses | Membawahi seratus empat puluh ribu perkara setahun, dan ingat nama orang-orang kecilnya.
+suminah | Suminah | SM | Ibu dari salah satu korban tiga desa | Ibu Korban | #b8a48e | hijab grey | Setiap Kamis berdiri di tempat yang sama, dan tidak pernah memakai kursi yang disediakan.
 @@END
 
 // ---------------------------------------------------------------------
@@ -759,6 +760,76 @@ hadi: (di tangga gedung, memegang rokok yang tidak jadi ia nyalakan) Hampir dua 
 you: Almarhumah Bu Endah.
 hadi: Ya. (memasukkan kembali rokoknya) Tentu saja beliau.
 
+=== 5407 | Map yang Paling Tipis
+@place Kejaksaan Agung · Ruang Kerja Jaksa Agung
+@time Tahun 22 · Bulan ke-3
+@bg agung
+@focus Keputusan yang hanya bisa dibuat Jaksa Agung: pelaksanaan pidana mati, penyidikan pelanggaran hak asasi manusia yang berat, dan eksekusi buronan.
+@note Hampir semua putusan jaksa bisa diperbaiki: ada banding, ada kasasi, ada peninjauan kembali. Hari ini Hapsoro membawa satu yang tidak bisa.
+narrator: Hapsoro membawa map itu dengan dua tangan, seperti orang membawa mangkuk yang terlalu penuh. Isinya cuma sebelas lembar.
+hapsoro: Tukiran, Pak. Pidana mati. Perampokan toko emas, dua orang meninggal. Banding, kasasi, grasi, semuanya sudah ditolak. Masa percobaan sepuluh tahunnya habis tanpa perubahan. Penilaiannya: tidak menunjukkan penyesalan.
+you: Ia bilang apa?
+hapsoro: (membaca) "Saya tidak bisa menyesali yang bukan perbuatan saya." Begitu terus, Pak. Setiap tahun, sepuluh kali.
+you: Lembar terakhir ini apa?
+hapsoro: Daftar barang bukti. Ada sarung tangan pelakunya. Di kolom pemeriksaan tertulis "belum diuji, biaya". (tidak melihatmu) Dua belas tahun di gudang kita.
+? {A} Di map itu tinggal tanda tanganmu yang belum ada. Apa yang kamu lakukan?
+* [1 s-4] Tanda tangani. Semua pengadilan sudah memutus, dan tugas jaksa melaksanakan putusan, bukan mengadilinya sekali lagi.
+> Pelaksanaannya pukul 00.15. Empat bulan kemudian seorang narapidana yang sakit keras di kota lain bercerita tentang sebuah toko emas, lengkap dengan letak lacinya. Di gudang, sarung tangan itu akhirnya diuji. Biayanya tidak sampai dua juta.
+! Jaksa memang melaksanakan putusan, tetapi pidana mati tidak dapat dipulihkan. Bukti yang belum pernah diuji harus diuji sebelum pelaksanaannya, bukan sesudahnya.
+< hapsoro: (menerima map itu, dengan satu tangan) Ringan sekali, Pak.
+* [10 s+3 w+2 +sarung_tangan_diuji] Tahan. Uji sarung tangannya minggu ini, dan serahkan hasilnya, apa pun bunyinya, kepada terpidana dan pengacaranya.
+> Hasilnya dua orang. Tidak satu pun bernama Tukiran. Pengacaranya mengajukan peninjauan kembali dengan surat hasil uji dari kantormu sendiri. Waktu kabar itu sampai ke selnya, kata petugas, Tukiran bertanya siapa yang membayar ujinya.
+! Keadaan baru menjadi dasar terpidana mengajukan peninjauan kembali (Pasal 318 KUHAP). Penuntut umum wajib membuka bukti yang meringankan. Pidana mati dijatuhkan dengan masa percobaan (Pasal 100 KUHP) justru karena hakim pun bisa keliru.
+< hapsoro: Kalau hasilnya buruk untuk kita, Pak?
+< you: Kalau hasilnya buruk untuk kita, Pak Hapsoro, berarti selama dua belas tahun hasilnya buruk untuk dia.
+* [4 w-2] Simpan map itu di laci paling bawah dan jangan dijawab. Selama tidak ada tanda tanganmu, tidak ada yang meninggal.
+> Tidak ada yang meninggal. Tukiran menunggu di sel yang lampunya tidak pernah dimatikan, dan setiap kali ada langkah kaki sesudah tengah malam ia duduk. Ia duduk tiga tahun lagi.
+! Menunda tanpa keputusan bukan belas kasihan. Bila ada keraguan, jaksa harus mengujinya dan memberi tahu pihak yang berhak, supaya jalan hukumnya terbuka.
+< hapsoro: Lacinya yang mana, Pak? (jeda) Supaya saya tahu kalau ada yang bertanya.
+@place Kejaksaan Agung · Ruang Tamu Pimpinan
+@time Kamis · 16.00
+narrator @suminah: Setiap Kamis mereka berdiri di seberang gerbang. Kamis ini yang paling tua kamu minta masuk. Ia membawa bungkusan kain, dan tidak mau bungkusannya dipegangkan.
+suminah: Tujuh puluh sembilan, Pak, kalau saya tidak salah ingat. Anak saya pamit membeli minyak tanah. Dua puluh tiga tahun. (membuka bungkusannya: sebuah jeriken kecil) Yang besar dibawa dia. Yang ini pasangannya.
+suminah: Saya tidak marah lagi, Pak. Capek. Saya cuma mau tahu, minyaknya sampai mana.
+hapsoro [?ham_berat_dibuka]: Tim yang Bapak bentuk sudah memilah empat puluh satu nama itu. Semua berhenti di tempat yang sama, Pak: berkasnya masih penyelidikan. Untuk memaksa orang datang, harus ada penyidikan.
+hapsoro [!ham_berat_dibuka]: Berkasnya sudah empat kali bolak-balik, Pak. Kita tulis "kurang lengkap", mereka melengkapi, kita tulis lagi.
+maya: Petunjuk kita yang terakhir meminta keterangan dari orang yang menolak datang. Yang boleh memaksa orang itu datang hanya penyidik. (jeda) Penyidiknya kita, Pak. Dari dulu kita.
+? {A} Apa yang kamu putuskan tentang tiga desa dan empat puluh satu nama itu?
+* [4 w-1] Kembalikan sekali lagi kepada Komnas HAM, kali ini dengan petunjuk yang jauh lebih rinci supaya tidak ada lagi yang kurang.
+> Petunjuknya sembilan belas halaman, dan memang rinci. Komnas HAM membalasnya dengan satu halaman: seluruhnya meminta hal yang hanya bisa dilakukan penyidik. Tanggalnya hari Kamis.
+! Komnas HAM berwenang menyelidiki, Jaksa Agung yang menyidik (Pasal 18 dan 21 UU 26/2000). Meminta hasil penyidikan kepada penyelidik membuat berkas berputar tanpa akhir.
+< suminah: Jadi kembali lagi, Pak? (membungkus jerikennya) Tidak apa-apa. Saya sudah hafal jalannya.
+* [2 s-3] Tawarkan santunan dan sebuah monumen. Pelakunya sudah tua, dan membuka lubang lama tidak akan memulangkan siapa pun.
+> Monumennya bagus, dari batu hitam. Empat puluh nama ditulis benar, satu keliru satu huruf. Suminah menemukan yang keliru itu dalam sepuluh detik.
+! Pemulihan korban penting dan dapat berjalan bersamaan, tetapi tidak menggantikan peradilan. Pelanggaran hak asasi manusia yang berat tidak mengenal kedaluwarsa (Pasal 46 UU 26/2000).
+< suminah: Batunya mahal, ya, Pak. (mengikat bungkusannya) Yang saya tanyakan tadi minyak.
+* [10 s+3 t+3 +tiga_desa_disidik] Mulai penyidikannya dengan surat perintahmu sendiri, angkat juga penyidik dari luar Kejaksaan, dan sebutkan tenggatnya kepada keluarga.
+> Surat perintahnya terbit malam itu. Tiga di antara penyidiknya bukan jaksa: seorang ahli tulang, seorang purnawirawan, dan seorang guru sejarah dari desa ketiga. Dua minggu kemudian orang yang selalu menolak datang akhirnya datang, karena kali ini ia dipanggil penyidik.
+! Pasal 21 dan 22 UU 26/2000: penyidikan pelanggaran HAM berat dilakukan Jaksa Agung, yang dapat mengangkat penyidik ad hoc dari unsur masyarakat, paling lama 90 hari dan dapat diperpanjang. Perkara ini tidak kedaluwarsa (Pasal 46).
+< you: Sembilan puluh hari, Bu, dan kalau belum selesai saya sendiri yang memberi tahu Ibu sebabnya. Bukan lewat surat.
+< suminah: (meletakkan jeriken itu di mejamu) Titip, Pak. Kalau pasangannya ketemu, tolong dicocokkan.
+@place Kejaksaan Agung · Ruang Kerja Jaksa Agung
+@time Malam itu · 19.30
+maya: Satu lagi, Pak. Tim buronan menemukan Salim Mukti. Bendahara rumah sakit, sebelas miliar, hilang sehari sebelum dieksekusi. Empat belas tahun lalu.
+hapsoro: Di luar negeri?
+maya: Di pulau yang kapalnya dua minggu sekali. Namanya sekarang Pak Guru. Ia mengajar mengaji, mengobati orang, dan mengasuh tiga puluh dua anak yatim. (jeda) Atap pantinya bagus sekali, Pak.
+? {H} Tiga puluh dua anak akan bangun besok pagi dan mencari Pak Guru. Apa perintahmu?
+* [5 w-1] Jemput subuh nanti bersama juru kamera. Buronan lain harus melihat bahwa empat belas tahun pun tidak cukup lama.
+> Videonya ditonton sembilan juta orang. Yang diingat orang bukan lelaki berborgol itu, melainkan anak kecil yang berlari di belakangnya membawa sandalnya.
+! Putusan wajib dilaksanakan, dan memburu buronan adalah tugas kejaksaan. Tetapi cara melaksanakannya tetap harus menjaga martabat orang dan melindungi anak-anak yang tidak bersalah.
+< hapsoro: Sandalnya sebelah, Pak. Saya melihatnya dua kali.
+* [1 s-4] Biarkan ia di sana. Empat belas tahun mengasuh anak yatim lebih berguna bagi negara daripada enam tahun penjara.
+> Beritanya bocor sebulan kemudian. Sejak itu setiap terpidana korupsi yang belum ditemukan rupanya sedang membangun panti asuhan.
+! Jaksa tidak berwenang membebaskan orang dari putusan yang sudah tetap. Perbuatan baik sesudah melarikan diri dapat dipertimbangkan dalam pembinaannya, bukan menggantikan pidananya.
+< maya: Rumah sakitnya sampai sekarang tidak punya alat cuci darah, Pak. Yang sebelas miliar itu anggarannya.
+* [10 w+3] Laksanakan putusannya, tanpa kamera, sesudah ada yang menggantikannya mengasuh. Lalu telusuri sisa uangnya, sampai ke atap itu.
+> Petugas datang dengan kapal yang sama dengan dua pengasuh dan seorang dokter. Ia minta waktu sampai selesai mengimami subuh, lalu berjalan sendiri ke dermaga. Atapnya tidak dibongkar. Negara mencatatnya, dan panti itu tetap menempatinya.
+! Jaksa melaksanakan putusan yang berkekuatan hukum tetap, termasuk menagih uang pengganti dari harta hasil korupsi. Perlindungan anak yang terdampak diurus bersamaan, bukan belakangan.
+< maya: Ia titip pertanyaan, Pak. Siapa yang besok mengajar?
+< you: Bilang kepadanya, pertanyaan itu sudah kita jawab sebelum kapalnya berangkat.
+narrator @hapsoro: Sesudah Maya pulang, Hapsoro masih membereskan mejamu, sesuatu yang tidak pernah ia lakukan.
+hapsoro: Dulu saya kira yang berat itu map yang tebal, Pak. (menaruh ketiganya bertumpuk, yang paling tipis di atas) Saya sudah tiga puluh tahun salah timbang.
+
 === 5404 | Piring di Meja Besar
 @place Gedung Bundar · Ruang Pemeriksaan
 @time Tahun 22 · Bulan ke-4
@@ -819,7 +890,9 @@ narrator @fadli: Fadli Ramadhan mengantar berkas itu sendiri dari Bandar Karya. 
 @focus Menutup perkara di dalam negeri, dan mencatat apa yang belum terjawab.
 @note Malam di rumah dinas Jaksa Agung. Sebuah amplop tergeletak di meja kerjamu, dan penjaga bersumpah tidak ada yang masuk.
 narrator [?penyidikan_lanjut]: Televisi di ruang kerja menyiarkan sidang Yudha tanpa suara. Hartono masih berkantor di istananya. Kemarin ia mengirim parsel, dan kamu mengembalikannya dengan tanda terima.
-narrator [?ham_berat_dibuka]: Di samping televisi ada foto kiriman Hapsoro, penggalian pertama di salah satu dari tiga desa itu. Di tepi lubangnya, seorang perempuan tua memayungi para penyidik, bukan dirinya sendiri.
+hapsoro @telepon [?sarung_tangan_diuji]: Tukiran keluar tadi pagi, Pak. Ia minta sarung tangannya. Saya bilang, itu bukan punyanya. (lama) Katanya, nah.
+narrator @- [?tiga_desa_disidik]: Di rak bukumu, di antara dua jilid undang-undang, ada sebuah jeriken kecil. Petugas kebersihan sudah diberi tahu: jangan dicuci, jangan dipindahkan, pasangannya sedang dicari.
+narrator [?ham_berat_dibuka|tiga_desa_disidik]: Di samping televisi ada foto kiriman Hapsoro, penggalian pertama di salah satu dari tiga desa itu. Di tepi lubangnya, seorang perempuan tua memayungi para penyidik, bukan dirinya sendiri.
 narrator [?izin_jaksa_diberi]: Di bawahnya ada kartu dari seorang juru parkir. Rahangnya sudah sembuh. Ia bertanya apakah mobil Jaksa Agung juga bayar parkir. Kamu sudah membalas: bayar.
 narrator: Amplop itu bukan bercap merpati. Capnya motif tenun: benang-benang yang saling silang membentuk pohon dengan kanopi lebar.
 narrator @-: Isinya satu kalimat, diketik: "Pohon yang ditebang dari daunnya tidak akan mati. Kamu baru memotong satu dahan. —Penenun"

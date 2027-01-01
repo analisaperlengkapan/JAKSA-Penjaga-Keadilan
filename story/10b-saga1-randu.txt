@@ -333,9 +333,9 @@ narrator: Gelas itu sudah setinggi dagu.
 > Yuli terlonjak, dan seteguk teh masuk sebelum gelasnya jatuh. Sundari sudah di dalam lubang itu sebelum kamu sempat berpikir. Tiga minggu di rumah sakit. Suaranya tidak pernah benar-benar kembali, tetapi anaknya bilang suara yang ini juga tidak apa-apa.
 ! Tembakan peringatan hanya boleh dilakukan dengan alasan yang kuat dan tidak membahayakan orang di sekitarnya. Di sini ia menghentikan pelaku, tetapi juga mengejutkan korban.
 * [10 w+3 +yuli_selamat] Panggil Yuli dengan suara biasa, seperti di pasar: "Bu Yuli, kain yang biru masih ada?"
-> Yuli menoleh. Gelasnya berhenti. Seumur hidup ia menjawab pertanyaan itu sebelum sempat berpikir. "Tinggal dua meter, Pak," katanya, lalu ia melihat lubangnya, tanahnya, cangkulnya, dan gelas di tangannya sendiri, seperti orang yang baru turun dari bus di kota yang salah.
+> Yuli menoleh. Gelasnya berhenti. Pertanyaan itu sudah ia jawab seumur hidup, selalu sebelum sempat berpikir. Kali ini pun mulutnya lebih dulu sampai daripada pikirannya.
 ! Orang yang berada di bawah pengaruh ritual bisa ditarik kembali oleh sesuatu yang sangat biasa dari hidupnya sendiri. Yang menyelamatkannya adalah ia sempat berhenti sebentar.
-< yuli: (gemetar, mengulurkan gelas itu jauh-jauh dari badannya) Ini... ini tolong dipegangkan dulu, Pak.
+< yuli: Tinggal dua meter, Pak. (melihat lubangnya, tanahnya, cangkulnya, lalu gelas di tangannya sendiri) Ini... ini tolong dipegangkan dulu.
 * [1 w-4 +yuli_meninggal] Tunggu sampai ia mengangkat cangkulnya. Tanpa itu, pembela akan bilang ini cuma upacara.
 > Ia tidak perlu mengangkat cangkulnya. Yuli minum sampai habis, tersenyum kepadanya, dan duduk. Kamu mendapatkan bukti yang sempurna. Sundari tidak pernah lagi memanggilmu "Pak". Ia memanggilmu "Jaksa".
 ! Aparat wajib mencegah kejahatan yang sedang berlangsung di depan matanya. Percobaan sudah dapat dipidana sejak ada permulaan pelaksanaan; tidak perlu menunggu korbannya meninggal.

@@ -8,6 +8,7 @@ lamri | Lamri Daeng Manai | LM | Nelayan tua · Kampung Pasir Putih | Pemilik Ta
 hendra | Hendra Kusnadi | HK | Kepala Seksi Survei dan Pemetaan · Kantor Pertanahan | Pejabat Pertanahan | #9aa0b0 | short glasses mustache | Hafal semua nomor bidang tanah, kecuali yang sedang ditanyakan.
 bupati | Hartawan Lubis | HL | Bupati Tanjung Sela | Bupati | #c7a66a | peci suit grey | Pandai berpidato tentang "kemajuan" dengan latar dermaga yang belum jadi.
 baskara | Baskara Wiratama | BW | Pemilik Wiratama Group | Konglomerat | #d8c38f | suit grey | Jarang terlihat, jarang bersuara, dan selalu didengar.
+nuraini | Nuraini | NR | Calon pekerja migran · 22 tahun | Calon Pekerja Migran | #c9a48f | hijab | Menghafal alamat restoran di negeri yang belum pernah ia lihat, lengkap dengan nomor pintunya.
 @@END
 
 // ---------------------------------------------------------------------
@@ -247,6 +248,91 @@ andi [?wibisono_tersangka]: Surat penetapan tersangkanya sampai kemarin siang, P
 < endah @telepon: Kamu benar, dan kamu akan kalah. Dua-duanya sekaligus. Biasakan dirimu.
 andi: Kalau berkasnya diambil, Pak, terus kita ini apa?
 you: Orang yang masih ingat isinya.
+
+=== 2308 | Meja Sebelah
+@place Kejari Tanjung Sela · Ruang Seksi Tindak Pidana Umum
+@time Tahun 9 · Bulan ke-3
+@bg office
+@focus Seminggu sebagai pelaksana harian di seksi lain: uang jemaah umrah, badan hukum yang dipakai menipu, kekerasan seksual, dan pekerja migran.
+@note Bu Nur, Kepala Seksi Tindak Pidana Umum, cuti seminggu karena cucu pertamanya lahir. Surat perintah pelaksana hariannya atas namamu. Mejanya di sebelah mejamu, tetapi orang yang duduk di depannya lain sama sekali.
+narrator: Di Seksi Tindak Pidana Khusus, yang datang biasanya kertas. Di seksi sebelah, yang datang orang. Kursi tamunya sembilan, dan pagi itu semuanya terisi.
+rosmini: Cucu Bu Nur laki-laki, Pak. Tiga kilo satu ons. (menyerahkan kunci lemari) Berkasnya lebih berat.
+narrator @lela: Di kursi paling depan duduk Mak Lela, pemilik warung Kampung Teluk Batu. Ia membawa buku bonnya.
+lela: Sembilan tahun saya menabung untuk umrah, Pak. Koper sudah dibagikan, kainnya sudah saya jahit. Berangkatnya diundur empat kali. (membuka halaman yang ditandai) Yang kelima, kantornya yang berangkat.
+andi: Seratus empat belas jemaah. Uangnya sudah menjadi dua ruko, satu bus, dan sebidang tanah. Pemiliknya menawarkan damai: semua jemaah diberangkatkan, asal perkaranya dicabut.
+you: Diberangkatkan pakai uang siapa?
+andi: Uang jemaah baru, Pak. Pendaftarannya masih buka.
+? {P} Apa yang kamu lakukan dengan perkara dan harta biro umrah itu?
+* [1 s-3] Terima tawarannya. Yang diinginkan jemaah adalah berangkat, bukan melihat orang dipenjara.
+> Tiga puluh orang berangkat, memakai uang dua ratus pendaftar baru. Mak Lela tidak termasuk yang tiga puluh. Namanya dipindahkan ke daftar gelombang berikutnya, di halaman yang belum dicetak.
+! Memberangkatkan korban lama dengan uang korban baru adalah kelanjutan penipuannya. Perdamaian tidak menghapus pidana penyelenggaraan umrah tanpa hak (UU 8/2019 sebagaimana terakhir diubah dengan UU 14/2025).
+< lela: Gelombang berikutnya itu kapan, Pak? (mencatatnya di buku bon) Saya tulis saja "utang".
+* [5] Sita semuanya dan minta dirampas untuk negara. Harta hasil kejahatan paling aman berada di kas negara.
+> Permintaanmu dikabulkan. Salah satu rukonya sekarang menjadi kantor dinas. Mak Lela melewatinya setiap Selasa ke pasar, dan ia selalu memperlambat langkahnya sedikit.
+! Negara boleh merampas harta hasil kejahatan. Tetapi bila pemilik uangnya jelas dan bisa didata, harta itu dapat diminta dikembalikan kepada korbannya.
+< lela: Jadi negara yang berangkat umrah, Pak?
+* [10 w+3 +jemaah_didata] Telusuri sampai pencucian uangnya, sita semuanya, dan minta hakim mengembalikannya kepada jemaah menurut daftar yang sudah diperiksa.
+> Andi mendata seratus empat belas orang dari kuitansi, buku tabungan, dan satu buku bon. Hasil lelangnya kembali tujuh puluh dua persen. Mak Lela menghitung uangnya dua kali, lalu menulis di buku bonnya: lunas sebagian.
+! Hasil penipuan yang dicuci menjadi ruko dan tanah dijerat juga dengan pencucian uang (UU 8/2010 dan Pasal 607 KUHP). Bila korbannya dapat didata, jaksa menuntut harta itu dikembalikan kepada mereka.
+< lela: Kurang dua puluh delapan persen. (menutup bukunya) Tidak apa-apa, Pak. Kakinya sudah saya latih jalan jauh sejak dulu.
+narrator @irvan: Irvan datang dari ruang Datun dengan segelas teh yang masih hangat dan sebuah tabel.
+irvan: Yang ditahan orangnya, Pak. Perusahaannya masih hidup. Tadi pagi mereka ganti spanduk: "Paket Ramadan, Berangkat Pasti."
+rusdi: (dari pintu, melihat jamnya) Perusahaan tidak bisa dipenjara, kan? Kita bisa apa?
+? {K} Apa yang bisa dilakukan Kejaksaan terhadap perusahaan itu?
+* [5] Surati pemerintah daerah dan kementerian supaya izinnya dicabut. Tanpa izin, perusahaan itu akan mati sendiri.
+> Jawabannya datang dua bulan kemudian: izinnya tidak dapat dicabut, karena perusahaan itu memang tidak pernah punya izin.
+! Pencabutan izin berguna, tetapi tidak membubarkan badan hukumnya. Selama perseroannya masih ada, ia dapat membuka rekening dan menipu dengan nama yang sama.
+< irvan: (menambah satu kolom di tabelnya) "Izin: tidak ada yang bisa dicabut."
+* [10] Mohonkan pembubaran perseroannya ke pengadilan negeri atas nama Kejaksaan, lengkap dengan likuidator yang menghitung utangnya kepada jemaah.
+> Irvan menyusun permohonannya dalam tiga malam. Hakim membubarkan perseroan itu, dan likuidatornya menemukan rekening ketiga yang tidak disebut siapa pun. Spanduknya diturunkan oleh tukang yang dulu memasangnya.
+! Pasal 146 UU 40/2007: kejaksaan dapat memohon pembubaran perseroan yang melanggar kepentingan umum atau peraturan perundang-undangan. Bila syarat utangnya terpenuhi, kejaksaan juga dapat memohon pailit demi kepentingan umum (Pasal 2 ayat (2) UU 37/2004).
+< irvan: Kolom terakhir, Pak. "Status: bubar." Sudah lama saya ingin mengisi kolom itu.
+* [2] Tidak ada. Jaksa pengacara negara hanya bergerak kalau ada instansi yang memberi kuasa, dan tidak ada yang meminta.
+> Perusahaan itu berganti direktur pada hari Senin dan berganti nama pada hari Rabu. Jemaah gelombang barunya seratus enam puluh orang.
+! Untuk membubarkan perseroan demi kepentingan umum, kejaksaan bertindak dengan wewenangnya sendiri menurut undang-undang, tanpa surat kuasa dari instansi lain.
+< rusdi: Nah. Tidak bisa apa-apa. (lega, lalu melihat wajah Irvan) Apa?
+@time Hari keempat
+narrator @rosmini: Hari keempat, Rosmini menutup pintu sebelum bicara. Selama ini ia hanya menutup pintu kalau ada tagihan listrik.
+rosmini: Ada anak magang di hotel, Pak. Dua puluh tahun. Atasannya. (jeda) Selebihnya ada di berkas. Namanya sudah saya minta diganti inisial, dan saya tidak akan menyebutnya di ruangan ini.
+rosmini: Di luar ada pamannya, duduk bersebelahan dengan paman si atasan. Mereka membawa surat damai. Dua puluh lima juta, dan lamaran.
+you: Anaknya ikut datang?
+rosmini: Tidak ada yang mengajaknya.
+? {H} Dua paman itu menunggu tanda terimamu. Apa jawabanmu?
+* [4 w-1] Tolak suratnya, lalu panggil anak itu besok untuk dipertemukan dengan atasannya, supaya jelas siapa yang berkata benar.
+> Ia datang tepat waktu, duduk sebelas menit, lalu minta izin ke kamar kecil. Ia tidak kembali. Sejak itu teleponnya tidak pernah diangkat.
+! Korban kekerasan seksual tidak boleh dipaksa berhadapan dengan pelakunya. Keterangannya dapat diambil dengan pendamping, dengan perekaman, dan di ruang terpisah (UU 12/2022).
+< rosmini: Sudah saya siapkan tehnya, Pak. (melihat gelas yang masih penuh) Dua-duanya.
+* [10 w+3 +magang_didampingi] Tolak suratnya. Kirim pendamping, pastikan anak itu aman, dan tanyakan kepadanya sendiri apa yang ia perlukan.
+> Yang ia perlukan tiga, ditulis di kertas kecil: pindah tempat magang, biaya psikolog, dan tidak ditanyai dua kali oleh orang yang berbeda. Ketiganya masuk ke dalam berkas. Kertasnya disimpan Rosmini.
+! Pasal 23 UU 12/2022: perkara kekerasan seksual tidak dapat diselesaikan di luar peradilan, kecuali pelakunya anak. Korban berhak atas pendampingan, pelindungan, pemulihan, dan restitusi.
+< rosmini: Saya saja yang keluar memberi tahu paman-pamannya, Pak. (melepas pulpennya dari tali) Supaya saya tidak lupa ini bukan urusan saya marah.
+* [0 s-4] Terima suratnya. Kedua keluarga sudah sepakat, nama baik anak itu terjaga, dan ia tidak perlu bercerita di depan hakim.
+> Undangannya dicetak minggu berikutnya. Rosmini menerima satu. Ia menaruhnya di laci paling bawah, menghadap ke bawah.
+! Kesepakatan dua keluarga tidak menghentikan perkara kekerasan seksual (Pasal 23 UU 12/2022). Mengawinkan korban dengan pelakunya bukan pemulihan, dan pemaksaan perkawinan adalah tindak pidana tersendiri.
+< rosmini: Saya ambilkan stempelnya, Pak. (tidak bergerak)
+@place Pelabuhan Tanjung Sela · Ruang Pemeriksaan
+@time Hari terakhir · 04.30
+narrator @nuraini: Polisi menemukan sebelas perempuan muda di sebuah kontrakan dekat dermaga. Sebelas paspor wisata, sebelas koper yang sama, dan satu alamat restoran di luar negeri.
+nuraini: Gajinya sembilan juta, kata Bu Yos. Saya disuruh menghafal: kalau ditanya petugas, jawab mau liburan.
+you: Sudah pernah lihat restorannya?
+nuraini: Fotonya. (jeda) Waktu saya besarkan, ada tulisan di pintunya. Saya kira "buka". Teman saya bisa membacanya, Pak. Tulisannya "dilarang keluar".
+andi: Bu Yos ini tetangganya sendiri. Sebelas orang itu semuanya dari satu kecamatan.
+? {B} Apa yang kamu lakukan dengan berkas ini?
+* [5] Tuntut Bu Yos dan pulangkan sebelas orang itu hari ini juga. Siapa yang menunggu di seberang adalah urusan negara di seberang.
+> Bu Yos dipidana. Sebulan kemudian kontrakan itu disewa lagi, oleh tetangga yang lain. Kopernya masih sama.
+! Orang perseorangan dilarang menempatkan pekerja migran (Pasal 69 dan 81 UU 18/2017). Tetapi perekrut hanya ujungnya. Yang membeli paspor dan menunggu di tujuan harus ikut ditelusuri.
+< nuraini: Terima kasih, Pak. (belum pergi) Yang sudah berangkat bulan lalu bagaimana?
+* [2 w-3] Proses semuanya. Sebelas orang itu tahu mereka disuruh berbohong kepada petugas, dan itu juga pelanggaran.
+> Sebelas orang itu ditahan di sel yang sama dengan Bu Yos. Dalam tiga hari, semua keterangan mereka menjadi sama persis.
+! Orang yang direkrut dengan tipuan untuk dieksploitasi adalah korban, dan tidak dipidana atas perbuatan yang dipaksakan kepadanya. Menahan mereka bersama perekrutnya menghancurkan kesaksiannya.
+< nuraini: Jadi saya benar harus bilang liburan, Pak?
+* [10 w+2 t+1 +jalur_migran] Jadikan kesebelasnya saksi korban yang dilindungi, tuntut perekrutnya, dan cari siapa yang membelikan paspor dan tiketnya.
+> Tiketnya dibeli dari satu kartu, dan kartu itu sudah membeli enam puluh empat tiket sejak Januari. Semuanya sekali jalan. Berkasnya kamu teruskan ke Polda dan Kementerian Luar Negeri pagi itu juga.
+! Orang perseorangan dilarang menempatkan pekerja migran (Pasal 69 dan 81 UU 18/2017), dan perekrutan dengan tipuan untuk dieksploitasi adalah perdagangan orang. Korbannya berhak atas pelindungan dan restitusi.
+< nuraini: Teman saya berangkat Januari. (menyodorkan ponselnya) Pesannya bagus terus, Pak. Setiap minggu. Bagus, dan mirip-mirip.
+< you: (lama melihat layar itu) Boleh saya baca semuanya? Dari yang pertama.
+narrator @rosmini: Hari Senin kuncinya kamu kembalikan. Rosmini menggantungnya di paku yang benar tanpa melihat.
+rosmini: Cucunya sudah bisa tidur, Pak. Neneknya belum. Jadi cocok kembali ke meja itu.
 
 === 2305 | Pasir Putih Tetap Milik Warga
 @place Kampung Pasir Putih · Pantai
@@ -788,6 +874,7 @@ narrator [?nur_dirotasi]: Bu Nur mengirim ucapan selamat dari kantor barunya, en
 rosmini: (dengan papan jepit yang sama) Kursi tamu empat, satu goyang. Kompor satu. Cermin kamar mandi, retak di pojok kiri.
 you: Itu retak yang lama, Bu.
 rosmini: Betul. Retak baru tidak ada. (mencentang, lalu menyerahkan pulpen bertali itu kepadamu) Jarang, Pak, ada penghuni yang pergi dari rumah itu dengan jumlah retak yang sama.
+rosmini [?magang_didampingi]: Anak magang yang dulu itu titip salam, Pak. Tanpa nama. (mencentang satu baris yang tidak ada di formulir) Katanya Bapak pasti tahu.
 rosmini [?rosmini_saksi]: Buku kunci yang dulu masih di pengadilan. Saya sudah buat yang baru, dan kolomnya saya tambah satu: "Dilaporkan kepada".
 narrator: Di meja Kajari ada tumpukan berita acara serah terima: daftar perkara, barang bukti, tunggakan eksekusi, dan satu lemari besi berisi berkas Wiratama yang belum boleh dibuka siapa pun selain penyidiknya. Kajari baru, Pak Sitompul, membaca daftar itu sambil mengernyit. Ia datang dari Kejari di pegunungan dan belum pernah melihat laut sedekat ini.
 narrator [?pelacak_ditelusuri]: Pada daftar barang bukti ada satu baris yang ditulis Suwito sendiri: "Pelacak, 1 buah, masih berkedip." Pembelinya PT Garda Sakti. Pak Sitompul membacanya, lalu bertanya di mana ia bisa memarkir mobilnya.
@@ -807,6 +894,8 @@ andi: (berbisik di sampingmu) Pak, berkas Wiratama itu... kalau Kajari baru tida
 < andi: Saya fotokopi malam ini, Pak. Rangkap satu.
 < narrator: Kamu tidak menjawab. Diammu itulah perintahnya.
 @place Pelabuhan Tanjung Sela · Dermaga Penumpang
+nuraini @pesan [?jalur_migran]: Teman saya sudah pulang, Pak. Yang Januari itu. Semua pesannya yang bagus-bagus dia hapus sendiri. Sekarang dia kirim kabar jelek juga. Saya senang sekali.
+lela [?jemaah_didata]: Saya berangkat bulan depan, Pak. Kantornya sudah saya datangi tiga kali. (pelan) Temboknya saya ketuk juga.
 iyah: Kirim salam untuk ibunya, Pak. Ikannya dimakan, ya, jangan disimpan. Yang disimpan terus nanti bau.
 narrator: Dari buritan kapal, Tanjung Sela mengecil sampai tinggal cerobongnya. Setelah itu cerobongnya pun hilang, dan yang tersisa hanya asapnya.
 

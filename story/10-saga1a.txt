@@ -35,6 +35,7 @@ safira | Safira Maulida | SM | Teller bank · Korban | Korban | #c9a0ab | hijab 
 guntur | Guntur Prakasa | GP | Pembicara seminar "Keluarga Juara" · Tersangka | Pembicara · Tersangka | #c2a36a | suit short | Punya jawaban untuk rumah tangga semua orang, kecuali rumah tangganya sendiri.
 theo | Theo Panjaitan | TP | Advokat · Panjaitan dan Rekan | Advokat | #a8584f | suit short mustache | Dasinya selalu lebih dulu masuk ruangan. Kalimat penutupnya sudah siap sebelum sidang dimulai.
 yosef | Yosef Wanggai | YW | Polisi Kehutanan · Balai Konservasi Sumber Daya Alam | Polisi Kehutanan | #8fae82 | short beard | Bicara kepada satwa lebih pelan daripada kepada manusia, dan lebih sering didengarkan.
+tarman | Tarman | TM | Sopir truk pasir · Tersangka | Sopir Truk | #a5937a | cap mustache | Dua puluh dua tahun di belakang setir, dan belum pernah menyerempet pagar orang.
 @@END
 
 @@SAGA 1 | Akar Serabut | Dasar | Kejaksaan Negeri Waringin, kota kecil tempat semua orang saling kenal. Perkara yang sampai ke mejamu kecil-kecil. Justru pada perkara kecil, kata para jaksa senior, orang paling mudah salah.
@@ -1060,6 +1061,102 @@ narrator @safira [?safira_didampingi]: Safira datang bersama pendampingnya untuk
 narrator @safira [!safira_didampingi]: Safira datang sendirian untuk mengambil salinan putusan. Ia duduk di kursi yang paling dekat dengan pintu.
 safira [?guntur_terbukti]: Semalam ada mobil lewat depan rumah, Pak. Mainannya dibiarkan saja berantakan di lantai. (tersenyum) Tidak saya bereskan. Saya duduk, saya lihat.
 safira [!guntur_terbukti]: Kami pindah ke rumah ibu saya, Pak. Garasinya tidak ada. (melipat salinan itu kecil-kecil) Jadi tidak akan ada mobil yang masuk.
+
+=== 1207 | Hari Rabu
+@place Kejari Waringin · Ruang Seksi Tindak Pidana Umum
+@time Tahun 1 · Bulan ke-8 · Hari Rabu
+@bg office
+@focus Menentukan siapa yang harus bertanggung jawab: pelakunya, penyuruhnya, atau orang yang tidak mampu bertanggung jawab.
+@note Setiap Rabu, empat polsek mengantar berkasnya sekaligus. Hari ini sembilan belas map. Lima belas selesai sebelum makan siang. Empat sisanya tidak mau pindah dari mejamu.
+narrator: Di televisi, jaksa hanya punya satu perkara, dan perkaranya selalu hujan-hujanan. Di Waringin, jaksa punya sembilan belas, dan yang kehujanan cuma ruang arsip.
+dimas: (menimbang tumpukan itu dengan dua tangan) Empat kilo dua ons. Minggu lalu tiga kilo.
+you: Kamu menimbang perkara?
+dimas: Bu Wening yang mengajari. Apa pun yang masuk ke kota ini harus ditimbang.
+yoga: Map pertama. Truk pasir, rem blong di turunan Kalimati. Dua pengendara motor meninggal. Sopirnya tidak lari, Pak. Waktu kami datang, ia duduk di trotoar, memegangi helm yang bukan miliknya.
+narrator @tarman: Sopir itu duduk di ujung kursi, seperti orang yang merasa belum boleh bersandar.
+tarman: Kampas remnya habis, Pak. Sudah saya tulis tiga hari berturut-turut. Kata Juragan, jalan dulu, gantinya menunggu setoran.
+you: Ditulis di mana?
+tarman: Buku kondisi kendaraan. Tiap pagi sopir wajib mengisi. (melihat tangannya sendiri) Bukunya di kantor Juragan.
+yoga: Juragannya bilang buku itu tidak pernah ada.
+? {D} Berkas polisi hanya memuat satu tersangka: sopirnya. Apa yang kamu lakukan?
+* [5 w-1] Terima berkasnya. Rem blong atau tidak, tangan di setir itu tangan Tarman, dan dua orang sudah meninggal.
+> Tarman dipidana dan tidak membantah sepatah pun. Sebulan kemudian truk lain milik juragan yang sama meluncur di turunan yang sama. Kali ini yang menahannya sebuah warung, untungnya sedang tutup.
+! Pasal 310 UU 22/2009 memang menjerat pengemudi yang lalai. Tetapi bila kelalaian itu berakar pada perintah perusahaan, menghukum sopirnya saja membiarkan sebabnya tetap berada di jalan.
+< tarman: Iya, Pak. (mengangguk, terlalu cepat) Saya yang menyetir.
+* [10 w+3 +juragan_diperiksa] Kembalikan berkasnya dengan petunjuk: cari buku itu, periksa riwayat uji kendaraannya, dan dudukkan juga pemilik truknya.
+> Yoga menemukan bukunya di dapur kantor, menjadi ganjal kaki meja. Tiga halaman terakhirnya berbunyi sama: "Rem habis. Tarman." Di bawah setiap tulisan ada paraf juragannya.
+! Pasal 315 UU 22/2009: tindak pidana lalu lintas oleh perusahaan angkutan umum dapat dipertanggungjawabkan kepada perusahaan dan pengurusnya. Sopir tetap diperiksa, tetapi kadar kesalahannya dinilai bersama perintah yang ia terima.
+< yoga: Mejanya sekarang goyang, Pak. Juragannya juga.
+* [2 s-3] Hentikan perkara sopirnya hari ini juga. Ia hanya menjalankan perintah, dan sudah jelas siapa yang bersalah.
+> Tarman pulang. Buku itu tidak pernah dicari lagi, karena tidak ada lagi perkara yang membutuhkannya. Keluarga dua pengendara itu menerima surat yang tidak menyebut nama siapa pun.
+! Perintah atasan tidak otomatis menghapus kesalahan orang yang tahu remnya habis. Menghentikan perkara sebelum buktinya dikumpulkan membebaskan semua orang sekaligus, termasuk yang memerintah.
+< tarman: Pulang, Pak? (tidak berdiri) Helmnya anak itu masih baru.
+narrator @udin: Map kedua datang bersama tersangkanya, sebuah tas plastik, dan bau bawang.
+udin: Kita ini ketemunya kok di kantor terus, Pak. Sekali-sekali di lapak. (menaruh tiga lembar seratus ribuan) Saya setor ke bank. Uangnya ditahan, saya ikut ditahan.
+yoga: Tiga-tiganya bernomor seri sama. Yang mencetak malas.
+udin: Saya dagang bawang, Pak. Yang saya terawang ya bawangnya.
+? {L} Tiga lembar itu palsu, dan disetor atas nama Udin. Apa yang kamu lakukan?
+* [3] Teruskan perkaranya. Uang palsunya nyata, penyetornya jelas, dan biar hakim yang menilai ia tahu atau tidak.
+> Udin lima kali bolak-balik ke pengadilan dan diputus bebas pada yang kelima. Selama itu, seratus ribuan bernomor sama muncul di tiga pasar lain.
+! Pasal 375 KUHP menghukum orang yang mengedarkan uang yang diketahuinya palsu. Bila tidak ada bukti bahwa ia tahu, perkaranya belum layak dibawa ke sidang.
+< udin: Lima kali sidang, Pak. Bawang saya keburu bertunas.
+* [2 s-2] Sobek uangnya dan suruh Udin pulang. Orangnya jujur, nilainya kecil, dan perkara sebesar ini tidak perlu map.
+> Tiga minggu kemudian Bank Indonesia menanyakan nomor seri itu, karena empat kota lain sudah lebih dulu bertanya. Contoh pertama yang pernah ditemukan ada di tempat sampahmu.
+! Uang palsu adalah barang bukti sekaligus petunjuk ke pencetaknya. Merusaknya memutus jejak itu, sebaik apa pun niatnya.
+< udin: Disobek, Pak? (memungut satu sobekan) Ini modal saya tiga ratus ribu, lho.
+* [10] Jadikan Udin saksi, kirim uangnya untuk diperiksa, dan tanyakan siapa saja yang membayar dengan lembar seperti itu.
+> Udin tidak perlu mengingat-ingat. Ia mencatat pembelinya di buku tulis bergambar kartun: setengah kilo, seratus ribu, topi biru, tiga kali, selalu hari Jumat. Jumat berikutnya Yoga membeli bawang di lapak sebelah.
+! Pasal 375 KUHP mensyaratkan pengedarnya tahu uang itu palsu. Pedagang yang ikut tertipu adalah saksi, dan sering kali saksi yang terbaik.
+< udin: Saya kira orang kaya, Pak. Beli bawang setengah kilo kok lagaknya seperti beli mobil.
+bantuan: Map ketiga punya saya. (menarik kursi) Klien saya memecahkan kaca loket terminal, Pak. Sebelas lembar.
+yoga: Tidak kooperatif. Ditanya nama, jawabnya jadwal bus.
+bantuan: Ia sangat kooperatif. Saya cocokkan jadwalnya. Benar semua, untuk tahun ketika ibunya masih hidup.
+narrator @-: Di luar jendela, seorang lelaki kurus berdiri di bawah jam dinding. Petugas menawarinya kursi. Ia menggeleng sopan, seperti orang yang busnya sebentar lagi datang.
+? {H} Apa yang kamu minta untuk lelaki itu?
+* [4] Tuntut seringan-ringannya, sebanyak hari yang sudah ia jalani, supaya besok ia sudah keluar dan tidak ada yang rugi.
+> Ia keluar hari Jumat dengan catatan pidana dan tanpa obat. Hari Senin kaca loketnya pecah lagi. Sebelas lembar, baru semuanya.
+! Pidana ringan tetap pidana, dan hanya pantas bagi orang yang mampu bertanggung jawab. Yang ia butuhkan perawatan, bukan hitungan hari.
+< bantuan: Ringan sekali, Pak. Saya hampir saja berterima kasih.
+* [10 w+3 +bus_terakhir] Minta dokter jiwa memeriksanya dan cari keluarganya. Kalau ahli menyatakan ia sedang kambuh, kita minta perawatan, bukan pidana.
+> Ahlinya butuh dua minggu. Kakaknya cukup dua hari: ia sudah mencari adiknya sejak Lebaran. Hakim menetapkan perawatan. Kepala terminal tidak meminta ganti kaca. Ia menitipkan selembar karcis, tanpa tanggal.
+! Pasal 39 KUHP: orang yang pada saat berbuat mengalami kekambuhan akut disertai gambaran psikotik tidak dapat dijatuhi pidana, tetapi dapat dikenai tindakan seperti rehabilitasi atau perawatan (Pasal 103). Ahli yang menilai, hakim yang memutuskan.
+< bantuan: Enam tahun saya datang ke meja ini membawa map seperti itu. Baru sekali ini saya pulang lebih cepat dari jadwal.
+* [1 w-2] Lepaskan ia sekarang lewat pintu depan. Orang sakit jiwa tidak bisa dipidana, dan siapa pun bisa melihatnya sendiri.
+> Ia berjalan ke arah terminal. Tidak ada yang tahu ia sampai atau tidak, karena tidak ada yang mencatat ke mana ia pergi.
+! Tidak mampu bertanggung jawab ditentukan dengan keterangan ahli, bukan kesan sekilas. Melepasnya tanpa perawatan dan tanpa keluarga membahayakan dirinya dan orang lain.
+< bantuan: Dilepas ke mana, Pak?
+@place Kejari Waringin · Ruang Barang Bukti
+@time Hari yang sama · 16.20
+sari: Map keempat tidak muat di map. (membuka pintu gudang) Tiga ratus karung beras, Pak. Semuanya premium, semuanya lima kilo. Begitu kata karungnya.
+metro: (menepuk timbangannya) Yang ini belum sepakat dengan karungnya.
+dimas: Pemasok bilang kiosnya yang nakal. Kiosnya bilang pemasoknya. Dua-duanya bersumpah, dan sumpahnya sama bagus.
+?b 3 karung Siapa yang mengurangi isi dan menipu mutunya? Pilih tiga yang menunjuk ke pemasok.
+# Karung itu sudah dicurangi sebelum sampai di kios.
+= timbangan | Tera ulang Bu Wening | Dua puluh karung yang jahitan pabriknya masih utuh. Tertulis 5 kg, isinya 4,6 kg. | ya | Karung itu belum pernah dibuka di kios. Kekurangannya ikut dijahit sejak dari gudang pemasok.
+= tes-lab | Uji laboratorium pangan | Diambil dari karung yang belum dibuka: butir patah 41 persen, padahal labelnya premium. | ya | Mutu di dalam karung yang masih terjahit hanya bisa ditentukan oleh orang yang mengisinya.
+= resi | Surat jalan pemasok | Tiga ratus karung, berat muatan 1.380 kg, diteken pemasoknya sendiri. | ya | 1.380 dibagi tiga ratus adalah 4,6. Pemasok sudah tahu beratnya sebelum truknya berangkat.
+= foto-lapangan | Foto lantai kios | Beras tercecer di sekitar karung yang terbuka. | tidak | Beras tercecer ada di kios mana pun. Karung yang sudah terbuka justru tidak bisa menunjukkan siapa yang menguranginya.
+= spanduk | Spanduk "Harga Jujur" | Dipasang di depan kios sejak dua tahun lalu. | tidak | Spanduk membuktikan pemiliknya punya uang untuk mencetak spanduk.
+= tanda-tangan | Petisi dua belas pedagang | Semuanya menyebut kios itu curang sejak dulu. | tidak | Mereka saingannya. Tidak satu pun pernah melihat karung itu dijahit.
+~ Barang yang belum pernah dibuka tidak mungkin dicurangi oleh orang yang membukanya.
+* [10] Tiga bukti, satu gudang.
+> Pemasok itu dikenal dermawan: setiap Ramadan ia menyumbang seratus karung ke masjid. Bu Wening meminta izin menimbang yang itu juga. Beratnya sama.
+! Pasal 8 dan Pasal 62 UU 8/1999: pelaku usaha dilarang menjual barang yang isi, berat, atau mutunya tidak sesuai dengan yang tertulis di label.
+< metro: Ia adil, Pak. Pembeli dan penerima sumbangan dikurangi sama banyak.
+* [5] Dua tepat, satu hanya ramai.
+> Pemasoknya tetap dijerat, tetapi pembelanya menghabiskan satu sidang penuh untuk membahas bukti yang keliru itu. Pemilik kios ikut menunggu di lorong, dua bulan lebih lama.
+! Bukti yang tidak menunjuk siapa pun memberi lawan bahan bicara. Pilih yang hanya punya satu penjelasan.
+< sari: Yang satu itu saya kembalikan ke rak, Pak. Jauh di belakang.
+* [2] Yang kamu pilih lebih banyak bercerita tentang kiosnya daripada karungnya.
+> Hakim membebaskan keduanya, pemasok dan pemilik kios, karena tidak yakin siapa yang memulai. Minggu depannya harga beras premium naik. Isinya tetap.
+! Pembuktian harus menjawab siapa dan di mana. Kesan buruk tentang satu kios tidak menunjukkan di gudang mana karung itu dikurangi.
+< metro: (melipat timbangannya) Timbangan saya sudah bicara, Pak. Rupanya tidak ada yang mendengarkan.
+dimas: Sembilan belas. (mematikan lampu) Besok Kamis.
+you: Kamis hari apa?
+dimas: Hari map-map yang kurang lengkap hari Rabu.
+narrator @tarman: Di bangku depan, Tarman masih menunggu. Kantor sudah tutup, dan tidak ada yang menyuruhnya tinggal.
+tarman [?juragan_diperiksa]: Juragan tadi menyapa saya duluan, Pak. Dua puluh dua tahun, baru sekali ini.
+tarman: Helm anak itu di Bu Sari, Pak. Kalau perkaranya sudah selesai, boleh saya sendiri yang mengantarkannya ke rumahnya? (jeda) Saya tidak minta dimaafkan. Saya cuma mau helmnya sampai.
 
 === 1205 | Surat dari Laras
 @place Kos Jaksa · Jalan Melati
