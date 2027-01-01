@@ -5,7 +5,7 @@
    Daftar di antara tanda BERKAS ditulis oleh scripts/build-pwa.mjs; jangan disunting langsung. */
 'use strict';
 /* BERKAS:mulai */
-const VERSI = '55fe75c0';
+const VERSI = '467367ca';
 const INTI = [
  "classic.html",
  "download.html",
@@ -51,6 +51,7 @@ const GAMBAR = {
  "img/bukti/dosir.webp": "9de1b632",
  "img/bukti/draf.webp": "dfc1c167",
  "img/bukti/dua-ponsel.webp": "197eecbe",
+ "img/bukti/emas.webp": "5280a6e7",
  "img/bukti/faktur.webp": "6e751741",
  "img/bukti/flashdisk.webp": "6df6522d",
  "img/bukti/foto-lapangan.webp": "7b2416a6",
@@ -61,10 +62,12 @@ const GAMBAR = {
  "img/bukti/indeks.webp": "b3099e4d",
  "img/bukti/infus.webp": "9446bbb4",
  "img/bukti/jam.webp": "efc12a19",
+ "img/bukti/judi.webp": "c1674892",
  "img/bukti/kabel.webp": "c75a8442",
  "img/bukti/kalender.webp": "f3261934",
  "img/bukti/kapal-kargo.webp": "10020783",
  "img/bukti/kapal-nelayan.webp": "69f70a0d",
+ "img/bukti/kardus-satwa.webp": "dc4cefd5",
  "img/bukti/kartu-akses.webp": "0b32fc46",
  "img/bukti/kartu-pegawai.webp": "76e26b78",
  "img/bukti/kesaksian.webp": "7b219e02",
@@ -93,11 +96,14 @@ const GAMBAR = {
  "img/bukti/peta-dunia.webp": "cd0793ae",
  "img/bukti/peta-lahan.webp": "52ac0f72",
  "img/bukti/podium.webp": "0f24757e",
+ "img/bukti/polis.webp": "84e80822",
  "img/bukti/ponsel.webp": "46d2be51",
  "img/bukti/putusan-lama.webp": "6fb688e7",
  "img/bukti/ransel.webp": "2d454e4c",
+ "img/bukti/rekam-medis.webp": "587e4f9c",
  "img/bukti/rekening.webp": "4039171a",
  "img/bukti/resi.webp": "5dac5558",
+ "img/bukti/rokok.webp": "3fbaf6f3",
  "img/bukti/sampel-air.webp": "2eabd6b4",
  "img/bukti/sandi.webp": "d3a742f6",
  "img/bukti/satelit.webp": "a0108b6e",
@@ -171,6 +177,7 @@ const GAMBAR = {
  "img/latar/mahkamah.webp": "a8614e5f",
  "img/latar/makam.webp": "be2504df",
  "img/latar/masjid.webp": "ba253df5",
+ "img/latar/mediasi.webp": "ee0b959b",
  "img/latar/menara.webp": "8160727e",
  "img/latar/mobil-malam.webp": "703aa022",
  "img/latar/mobil.webp": "7c560599",
@@ -211,6 +218,7 @@ const GAMBAR = {
  "img/latar/sidang.webp": "407dce03",
  "img/latar/smelter.webp": "0a0d97d2",
  "img/latar/tahanan.webp": "377539d5",
+ "img/latar/tambang-emas.webp": "b4a9d2ac",
  "img/latar/tangga.webp": "7857b5b9",
  "img/latar/tekstur-gabus.webp": "872d9c0c",
  "img/latar/terminal.webp": "aae64ecb",
@@ -218,6 +226,7 @@ const GAMBAR = {
  "img/latar/tinggi-siang.webp": "c681722f",
  "img/latar/vila-danau.webp": "f1cb2f12",
  "img/latar/vila-pinus.webp": "42771046",
+ "img/latar/warung-kelontong.webp": "8b737300",
  "img/latar/warung-siang.webp": "7551dd87",
  "img/latar/warung.webp": "86952c60",
  "img/tokoh/agen.webp": "ce592499",
