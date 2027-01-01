@@ -287,6 +287,8 @@
   };
   // Pakaian yang berganti karena adegannya pindah ke tempat lain di bab yang sama: [tokoh, bab, pola tempat, berkas].
   var SPOT_WEAR = [
+    ['you', 1206, /Ruang Sidang/, 'you-toga'],
+    ['theo', 1206, /Ruang Sidang/, 'theo-toga'],
     ['you', 1306, /Ruang Sidang/, 'you-toga'],
     ['theo', 1306, /Ruang Sidang/, 'theo-toga']
   ];

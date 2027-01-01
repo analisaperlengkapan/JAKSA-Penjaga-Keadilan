@@ -938,6 +938,8 @@ endah: Tapi "cukup" bukan kata yang ingin saya dengar dari jaksa yang lawannya p
 * [10 i+2 l+1 +guntur_terbukti] Tiga bukti yang saling mengunci.
 > Hakim membaca pesan pukul 23.05 itu dua kali, yang kedua dengan suara keras. Guntur Prakasa dipidana penjara dan diwajibkan mengikuti program konseling. Seminar bulan berikutnya dibatalkan "karena alasan keluarga".
 ! Pasal 55 UU 23/2004: keterangan seorang saksi korban sudah cukup bila disertai satu alat bukti sah lain. Bukti yang dibuat pada saat kejadian jauh lebih sulit dibantah daripada penilaian orang tentang watak terdakwa.
+@place Pengadilan Negeri Waringin · Ruang Sidang Cakra
+@time Sebulan kemudian
 < theo: Satu saksi, Yang Mulia, bukanlah... (melihat tiga map di mejamu) Saya lanjutkan sesudah rehat.
 * [5 +guntur_terbukti] Dua mengena, satu memberi lawan bahan bicara.
 > Theo memakai bukti yang keliru itu sebagai pintu masuk dan tinggal di sana hampir sejam. Guntur tetap dipidana, tetapi lebih ringan daripada tuntutanmu.
@@ -1280,7 +1282,7 @@ narrator @-: Bangku pengunjung tertawa. Salah satu hakim anggota juga, sedikit. 
 * [10 #bukti i+1] Bacakan iklannya: "Empat ratus lima puluh ribu, gigi sudah aman." Pencinta binatang tidak memasang tarif untuk itu.
 > Hakim ketua meminta halaman itu dibacakan sekali lagi. Tidak ada yang tertawa pada bacaan kedua.
 ! Unsur memperniagakan dibuktikan dari penawaran, harga, dan pengiriman. Kata-kata terdakwa sendiri lebih kuat daripada julukan dari jaksa.
-< theo: (membetulkan dasinya) Bahasanya memang kurang puitis, Yang Mulia.
+< theo: (merapikan kerah toganya) Bahasanya memang kurang puitis, Yang Mulia.
 * [5 #hukum] Jelaskan bahwa kukang ada dalam daftar satwa dilindungi, sehingga memeliharanya tanpa izin saja sudah melanggar undang-undang.
 > Semuanya benar. Theo mengangguk setuju, lalu mengulanginya dengan nada lain: jadi kesalahan kliennya ternyata cuma urusan izin.
 ! UU 5/1990 sebagaimana diubah UU 32/2024 melarang menangkap, memelihara, dan memperniagakan satwa dilindungi. Dasar hukumnya tepat, tetapi belum menjawab gambaran yang dibangun lawan.

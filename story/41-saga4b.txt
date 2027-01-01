@@ -329,7 +329,7 @@ ibu @telepon: Orang baik tangannya di atas meja.
 narrator @ratih: Yang duduk di kursi saksi pagi ini tidak perlu memperkenalkan diri. Ratih Kusumawati minta izin sehari dari sekolahnya. Ia membawa map plastik bergambar buah, dan di dalamnya satu polis asuransi.
 ratih: Kali ini nama saya betul, Pak. Tanda tangannya betul. Fotonya juga saya sendiri. (menggeser polis itu) Cuma uangnya yang tidak ada.
 you: Berapa lama Ibu membayar?
-ratih: Sebelas tahun. Waktu saya sudah kapok sama arisan, sama pinjaman, sama semuanya. Ini buat hari tua. Saya pikir, yang ini punya negara. Kalau negara yang menipu, saya mengadu ke siapa?
+ratih: Sepuluh tahun. Waktu saya sudah kapok sama arisan, sama pinjaman, sama semuanya. Ini buat hari tua. Saya pikir, yang ini punya negara. Kalau negara yang menipu, saya mengadu ke siapa?
 narrator @-: Maya mengambilkan air minum, padahal di meja sudah ada. Dua belas ribu polis. Sebagian besar pemegangnya guru.
 restu: (sesudah makan siang, di kursi yang sama) Saya ikut sedih, Pak. Tapi harga saham naik dan turun. Itu namanya pasar. Bapak tidak bisa memidanakan cuaca.
 you: Saham yang Anda beli itu, Pak Restu, perusahaannya membuat apa?

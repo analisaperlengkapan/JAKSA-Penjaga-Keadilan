@@ -27,7 +27,7 @@ window.VN_DATA = {
   "finalEndings": 9,
   "clues": 151,
   "cast": 142,
-  "words": 159397
+  "words": 159394
  },
  "cast": {
   "ibu": {
@@ -6813,8 +6813,8 @@ window.VN_DATA = {
         {
          "who": "theo",
          "text": "Satu saksi, Yang Mulia, bukanlah... (melihat tiga map di mejamu) Saya lanjutkan sesudah rehat.",
-         "place": "Kejari Waringin · Ruang Rapat",
-         "time": "Dua minggu kemudian",
+         "place": "Pengadilan Negeri Waringin · Ruang Sidang Cakra",
+         "time": "Sebulan kemudian",
          "bid": "8b71e9db6b"
         }
        ],
@@ -6987,7 +6987,7 @@ window.VN_DATA = {
    "caseNote": "Safira Maulida melaporkan suaminya, Guntur Prakasa, pembicara seminar \"Keluarga Juara\". Berkasnya baru tiba, dan pelapornya datang untuk menarik semuanya kembali.",
    "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Yuana Wira Jaksa · Kejari Waringin",
    "next": 1205,
-   "fp": "c1651bdf88",
+   "fp": "143aa376d5",
    "rules": "8ef490c529",
    "logic": "93e525836f"
   },
@@ -8450,10 +8450,10 @@ window.VN_DATA = {
        "react": [
         {
          "who": "theo",
-         "text": "(membetulkan dasinya) Bahasanya memang kurang puitis, Yang Mulia.",
+         "text": "(merapikan kerah toganya) Bahasanya memang kurang puitis, Yang Mulia.",
          "place": "Pengadilan Negeri Waringin · Ruang Sidang Cakra",
          "time": "Sebulan kemudian",
-         "bid": "1b61c774d5"
+         "bid": "e7c9d2c50c"
         }
        ],
        "oid": "495d00e9e7"
@@ -8750,7 +8750,7 @@ window.VN_DATA = {
    },
    "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Muda Wira Jaksa · Kejari Waringin",
    "next": 1305,
-   "fp": "106ec144f6",
+   "fp": "7df5f5b76d",
    "rules": "165142ad80",
    "logic": "76d5a6afc1"
   },
@@ -19746,7 +19746,7 @@ window.VN_DATA = {
        "oid": "d3256a5ab3"
       },
       {
-       "label": "Kepada tidak siapa pun dulu. Pemilihan bupati tinggal tiga bulan, dan penertiban apa pun akan dibaca sebagai politik.",
+       "label": "Belum kepada siapa pun. Pemilihan bupati tinggal tiga bulan, dan penertiban apa pun akan dibaca sebagai politik.",
        "points": 1,
        "integrity": -2,
        "leadership": -2,
@@ -19759,7 +19759,7 @@ window.VN_DATA = {
          "bid": "97cc86ac5e"
         }
        ],
-       "oid": "ec21349b00"
+       "oid": "72d9894449"
       }
      ],
      "qid": "ae6d7a4184"
@@ -19987,7 +19987,7 @@ window.VN_DATA = {
    "tail": [
     {
      "who": "narrator",
-     "text": "Syahrial meneken sebagai saksi, di bawah tepuk tangan orang-orang bersepatu bot. Ia tersenyum ke arah kamera, lalu meneleponnya sendiri di balik pilar, dengan punggung menghadap semua orang.",
+     "text": "Syahrial meneken sebagai saksi, di bawah tepuk tangan orang-orang bersepatu bot. Ia tersenyum ke arah kamera, lalu menelepon seseorang dari balik pilar, membelakangi semua orang.",
      "show": "syahrial",
      "if": {
       "all": [
@@ -19996,7 +19996,7 @@ window.VN_DATA = {
      },
      "place": "Pendopo Kabupaten Bukit Kemuning · Halaman",
      "time": "Sore itu",
-     "bid": "b4cc43517f"
+     "bid": "ed7fcdf0f1"
     },
     {
      "who": "narrator",
@@ -20079,9 +20079,9 @@ window.VN_DATA = {
    },
    "echelon": "Kepala Kejaksaan Negeri · Adi Wira Jaksa · Kejari Bukit Kemuning",
    "next": 2503,
-   "fp": "60394faf00",
+   "fp": "d6a790c55b",
    "rules": "d6f2bf22e2",
-   "logic": "8037667af1"
+   "logic": "c666445813"
   },
   {
    "id": 2503,
@@ -30565,8 +30565,8 @@ window.VN_DATA = {
        "react": [
         {
          "who": "irvan",
-         "text": "Lapasnya penuh, Pak. Situsnya kosong tempat parkirnya saja tidak.",
-         "bid": "6ea63f0379"
+         "text": "Lapasnya sudah penuh, Pak. Situsnya tidak pernah penuh.",
+         "bid": "af5923a90d"
         }
        ],
        "oid": "e33783c03c"
@@ -30745,7 +30745,7 @@ window.VN_DATA = {
    "caseNote": "Bulan ini masuk empat puluh delapan berkas judi daring. Empat puluh tujuh tersangkanya pemain, satu orang admin situs.",
    "echelon": "Kepala Kejaksaan Tinggi · Muda Pati Jaksa · Kejati Nusa Karya",
    "next": 3504,
-   "fp": "a7d63171d8",
+   "fp": "bf036dc5a0",
    "rules": "47219d4ee8",
    "logic": "c720c4fc50"
   },
@@ -34792,8 +34792,8 @@ window.VN_DATA = {
     },
     {
      "who": "ratih",
-     "text": "Sebelas tahun. Waktu saya sudah kapok sama arisan, sama pinjaman, sama semuanya. Ini buat hari tua. Saya pikir, yang ini punya negara. Kalau negara yang menipu, saya mengadu ke siapa?",
-     "bid": "07f22f7706"
+     "text": "Sepuluh tahun. Waktu saya sudah kapok sama arisan, sama pinjaman, sama semuanya. Ini buat hari tua. Saya pikir, yang ini punya negara. Kalau negara yang menipu, saya mengadu ke siapa?",
+     "bid": "2cd885d88b"
     },
     {
      "who": "narrator",
@@ -35036,7 +35036,7 @@ window.VN_DATA = {
    "caseNote": "PT Asuransi Jiwa Nusantara Sejahtera, perusahaan negara, gagal membayar dua belas ribu pemegang polis. Direksinya menyebutnya risiko pasar.",
    "echelon": "Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus · Madya Pati Jaksa · Kejaksaan Agung",
    "next": 4304,
-   "fp": "5a615d4e26",
+   "fp": "91510db416",
    "rules": "f726828dc6",
    "logic": "a95a910986"
   },

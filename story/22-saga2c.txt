@@ -254,7 +254,7 @@ narrator @-: Di gubuk itu, seorang anak perempuan sedang meniup api di bawah waj
 > Bon pembelian solar sebelas mesin itu ternyata atas nama satu toko di kota. Pemiliknya punya tiga rumah walet dan tidak pernah sekali pun basah kakinya. Bujang menjadi saksi pertama yang mau menyebut namanya.
 ! Penegakan hukum tambang ilegal perlu diarahkan kepada pemodal dan penadah, termasuk dengan UU Minerba, UU Kehutanan, UU lingkungan hidup, dan ketentuan pencucian uang.
 < you: Sebelas mesin minum solar setiap hari. Cari yang membayar solarnya, Bu. Orang itu tidak akan berdiri di dalam lubang.
-* [1 i-2 l-2] Kepada tidak siapa pun dulu. Pemilihan bupati tinggal tiga bulan, dan penertiban apa pun akan dibaca sebagai politik.
+* [1 i-2 l-2] Belum kepada siapa pun. Pemilihan bupati tinggal tiga bulan, dan penertiban apa pun akan dibaca sebagai politik.
 > Tiga bulan kemudian kolam cokelatnya bertambah empat belas. Dua orang tertimbun pada bulan kedua. Kedua calon bupati mengirim karangan bunga.
 ! Menunda penegakan hukum karena jadwal politik juga merupakan keputusan politik. Kejahatan yang berlangsung dan membahayakan nyawa tidak menunggu hari pemungutan suara.
 < ningsih: Saya catat tanggalnya, Pak. Kalau ada yang tertimbun sebelum itu, mereka tahu harus menyalahkan kalender.
@@ -305,7 +305,7 @@ syahrial: Baik. Anggap semua itu benar. Lalu gantinya apa? Kejaksaan bisa membua
 < you: Kejaksaan tidak bisa membuat pekerjaan, Pak Ketua. Tapi kami bisa membuat surat. Yang ini tinggal satu tanda tangan.
 @place Pendopo Kabupaten Bukit Kemuning · Halaman
 @time Sore itu
-narrator @syahrial [?warga_yakin]: Syahrial meneken sebagai saksi, di bawah tepuk tangan orang-orang bersepatu bot. Ia tersenyum ke arah kamera, lalu meneleponnya sendiri di balik pilar, dengan punggung menghadap semua orang.
+narrator @syahrial [?warga_yakin]: Syahrial meneken sebagai saksi, di bawah tepuk tangan orang-orang bersepatu bot. Ia tersenyum ke arah kamera, lalu menelepon seseorang dari balik pilar, membelakangi semua orang.
 narrator @syahrial [!warga_yakin]: Penertibannya tetap berjalan, dengan dua truk polisi dan lemparan lumpur. Syahrial pulang dengan mobil yang bannya bersih.
 syahrial [?warga_yakin]: Saya cuma menyampaikan aspirasi, Pak Kajari.
 syahrial [!warga_yakin]: Jangan diambil hati, Pak Kajari. Saya cuma menyampaikan aspirasi.

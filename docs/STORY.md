@@ -336,10 +336,10 @@ utama tidak bergantung padanya; sebagian meninggalkan satu benang yang ditagih b
 | --- | --- | --- | --- |
 | 1206 | Rumah Paling Rukun | Kekerasan dalam rumah tangga · Seksi Tindak Pidana Umum | Guntur Prakasa, pembicara "Keluarga Juara", memukul Safira. Pilih tiga bukti. |
 | 1306 | Kardus Nomor Sembilan | Satwa dilindungi, penyidik kehutanan | Sembilan belas kukang di kardus kue kering. Debat pertama melawan advokat Theo Panjaitan, yang kembali di 2407. |
-| 2106 | Rokok Tanpa Nama | Cukai · penyidik Bea dan Cukai | Pemilik warung dan distributor disangka sama; yang harus dicari adalah pemasoknya. Pilih bukti. |
+| 2106 | Rokok Tanpa Nama | Cukai · penyidik Bea dan Cukai | Pemilik warung dan distributor disangka sama berat. Pilih bukti bahwa Burhan, distributornya, tahu dan mengedarkan. |
 | 2407 | Kuasa Khusus | Seksi Perdata dan Tata Usaha Negara | Jaksa Pengacara Negara menagih iuran 612 pekerja. Debat kedua melawan Theo, di meja mediasi. |
 | 2506 | Sembilan Surat Sebelum Pukul Sembilan | Semua seksi dan subbagian Kejari | Disposisi sembilan surat: siapa mengurus apa. |
-| 2507 | Hulu Rambai | Tambang emas tanpa izin, kawasan hutan, merkuri | Debat melawan Syahrial Batubara, juru bicara penambang, di depan warga. |
+| 2507 | Hulu Rambai | Tambang emas tanpa izin, kawasan hutan, merkuri | Debat melawan Ketua DPRD Syahrial Tanjung, yang bicara atas nama dapur para penambang, di depan warga. |
 | 3207 | Dua Ratus Dua Belas Operasi | Klaim jaminan kesehatan · penuntutan korupsi | Operasi katarak fiktif. Pilih bukti. |
 | 3406 | Dua Seragam | Koneksitas · Asisten Pidana Militer | Bahan peledak tambang yang dipakai Galang di Simpang Lima dicuri seorang bintara dan dua pegawai sipil. Jam kanan Galang disebut lagi. |
 | 3506 | Putaran Gratis | Judi daring | Empat puluh tujuh pemain dan satu admin; pilih bukti yang menghubungkan ke bandar. |
@@ -356,7 +356,7 @@ Sembilan keputusan meminta pemain memilih kartu (1206, 2106, 2506, 3207, 3506, 4
 yang harus dibuktikan, atau diperoleh dengan cara yang membuatnya mudah ditolak.
 
 Delapan bab berisi debat tiga ronde. Lawannya: Theo (1306, 2407), Syahrial (2507), Hadi
-Susetyo (3404), Rizal (4303), Hartono (5303), Ashdown (6103), dan Varga (7407). Setiap lawan
+Prasetyo (3404), Rizal (4303), Hartono (5303), Ashdown (6103), dan Varga (7407). Setiap lawan
 membawa dalil yang benar sebagian. Menang memberi penanda yang disebut lagi di adegan
 berikutnya; kalah tidak pernah menutup cerita, hanya membuat jalannya lebih berat.
 
