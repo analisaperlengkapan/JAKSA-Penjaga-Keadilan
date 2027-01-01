@@ -36,6 +36,11 @@ const SOLVERS = {
     const to = dayOf(note.match(/sampai (\d+ Agustus)/)[1]);
     return `Laporan ${joinList(rows.filter((r) => dayOf(r[2]) >= from && dayOf(r[2]) <= to).map((r) => r[0]))}`;
   },
+  1603: ({ rows, note }) => {
+    const days = (s) => [...s.matchAll(/\d+ [A-Z]\w+/g)].map((m) => m[0]).sort().join();
+    const late = days(note.match(/sampai pagi: ([^.]+)\./)[1]);
+    return `${only(rows.filter((r) => days(r[2]) === late), 'wilayah')[1]}.`;
+  },
   2202: ({ rows, note }) => {
     const outlets = [...note.matchAll(/(tambang rakyat|smelter|bengkel galangan) di km (\d+,\d)/g)].map((m) => ({ name: m[1], km: num(m[2]) }));
     const limit = num(note.match(/Baku mutu (\d+,\d+)/)[1]);

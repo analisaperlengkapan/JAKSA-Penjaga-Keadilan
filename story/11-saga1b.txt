@@ -15,7 +15,7 @@ kurir | Petugas Ekspedisi | PE | Petugas loket agen ekspedisi Waringin | Agen Ek
 @@END
 
 // ---------------------------------------------------------------------
-@@ACT 4 | Surat Merpati | Pengirim tanpa nama yang tahu terlalu banyak | Jaksa Fungsional Seksi Tindak Pidana Khusus · Muda Wira Jaksa · Kejari Waringin
+@@ACT 5 | Surat Merpati | Pengirim tanpa nama yang tahu terlalu banyak | Jaksa Fungsional Seksi Tindak Pidana Khusus · Muda Wira Jaksa · Kejari Waringin
 @promote Rotasi antarseksi: Kajari Endah memindahkanmu dari Seksi Tindak Pidana Umum ke Seksi Tindak Pidana Khusus Kejari Waringin. Dari perkara orang kecil ke perkara uang negara, dari menuntut ke menyidik.
 @jenjang pidsus
 // ---------------------------------------------------------------------
@@ -472,7 +472,7 @@ ibu @telepon: Oh. Itu namanya jadi ibu-ibu.
 narrator: Sebulan setelah pelantikan, telepon kos itu berdering lagi. Bukan hari Minggu, dan bukan pukul delapan.
 
 // ---------------------------------------------------------------------
-@@ACT 5 | Api di Gudang Bukti | Telepon pukul dua pagi, dan dua perkara yang ingin dilupakan seseorang | Kepala Subseksi Penyidikan dan Pengendalian Operasi · Muda Wira Jaksa · Kejari Waringin
+@@ACT 6 | Api di Gudang Bukti | Telepon pukul dua pagi, dan dua perkara yang ingin dilupakan seseorang | Kepala Subseksi Penyidikan dan Pengendalian Operasi · Muda Wira Jaksa · Kejari Waringin
 @promote Promosi pertama ke jabatan struktural: Kepala Subseksi Penyidikan dan Pengendalian Operasi pada Seksi Tindak Pidana Khusus Kejari Waringin. Biasanya promosi datang bersama surat pindah; kali ini Kajari Endah mengusulkan kamu tetap di Waringin sampai banding perkara desa selesai. Untuk pertama kalinya, kamu bertanggung jawab atas kerja orang lain.
 @jenjang kasubsi
 // ---------------------------------------------------------------------

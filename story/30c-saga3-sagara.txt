@@ -18,7 +18,7 @@ nakhoda | Nakhoda | NK | Nakhoda MV Selat Mutiara | MV Selat Mutiara | #7f8b96 |
 @@END
 
 // ---------------------------------------------------------------------
-@@ACT 13 | Laut Sagara | Sembilan belas kapal sitaan, seorang juru kunci, dan provinsi yang lebih banyak airnya daripada tanahnya | Wakil Kepala Kejaksaan Tinggi · Nindya Wira Jaksa · Kejati Kepulauan Sagara
+@@ACT 14 | Laut Sagara | Sembilan belas kapal sitaan, seorang juru kunci, dan provinsi yang lebih banyak airnya daripada tanahnya | Wakil Kepala Kejaksaan Tinggi · Nindya Wira Jaksa · Kejati Kepulauan Sagara
 @summary Mutasi pertamamu sebagai orang kedua di sebuah provinsi. Kapal pencuri ikan dirampas, dilelang negara, dibeli pemilik lamanya lewat orang lain, berganti nama, dan kembali mencuri. Seseorang di dalam kantor memberi tahu mereka kapan laut kosong.
 @promote Promosi lintas provinsi: lebih dari tiga tahun sebagai Kajari dan Asisten, lalu SK Jaksa Agung mengangkatmu sebagai Wakil Kepala Kejaksaan Tinggi Kepulauan Sagara. Dua hari perjalanan laut dan udara dari Nusa Karya. Pangkatmu tetap Nindya Wira Jaksa, tetapi kini setiap bidang di satu provinsi melapor kepadamu lebih dulu.
 @jenjang wakajati

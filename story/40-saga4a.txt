@@ -20,7 +20,7 @@ nita | Nita Anggara | NA | Istri Dimas Anggara | Istri Dimas | #6f8fa3 | hijab |
 @flags b_akta_berkah b_merpati_jejak wibisono_disidik bagas_pulih b_email_kael b_saham_snp b_bw_baskara b_tunas_jaringan kael_dpo baskara_dicatat b_server_kilat b_usb_endah usb_sah b_jalan_merdeka b_peta_tunas galang_bersaksi rute_bocor_jakarta b_dvi_ragu dvi_dicatat pemuda_bebas gubernur_tersangka_sah endah_dipercaya b_hgu_kemuning hgu_diperiksa darmi_dimaafkan pilkada_bersih aldo_saksi b_pkdd_kemuning pkdd_dilaporkan serah_terima_rapi rentut_objektif b_corvin_custody b_garda_corvin corvin_dicatat kalapas_disidik kripto_dibekukan dodi_selamat kobra_dilindungi b_rekening_diam abk_diselamatkan b_kapal_sama b_sandi_aswas b_lelang_atur b_jaminan_tunas b_pelat_lintang yusran_diproses kapal_nelayan surat_kapal b_jam_galang
 
 // ---------------------------------------------------------------------
-@@ACT 17 | Gedung Bundar | Dua koma empat juta ton "tanah urug" | Direktur Penyidikan · Muda Pati Jaksa · Kejaksaan Agung
+@@ACT 18 | Gedung Bundar | Dua koma empat juta ton "tanah urug" | Direktur Penyidikan · Muda Pati Jaksa · Kejaksaan Agung
 @promote Mutasi setingkat: perkara Gubernur sudah diputus di tingkat pertama, dan setelah delapan bulan sebagai Kepala Kejaksaan Tinggi Nusa Karya kamu ditarik ke Gedung Bundar sebagai Direktur Penyidikan pada Jaksa Agung Muda Bidang Tindak Pidana Khusus. Dari memimpin satu provinsi ke menyidik perkara seluruh negeri.
 @jenjang dirdik
 // ---------------------------------------------------------------------
@@ -291,7 +291,7 @@ narrator: Kasubdit itu membawa tiga lembar perhitungan, empat puluh satu triliun
 < you: Itu bukan urusan kita. Coret.
 
 // ---------------------------------------------------------------------
-@@ACT 18 | Kuota Bijih | Seorang menteri, seorang konglomerat, dan kebocoran yang harus kamu telusuri sendiri | Direktur Penyidikan · Madya Pati Jaksa · Kejaksaan Agung
+@@ACT 19 | Kuota Bijih | Seorang menteri, seorang konglomerat, dan kebocoran yang harus kamu telusuri sendiri | Direktur Penyidikan · Madya Pati Jaksa · Kejaksaan Agung
 @promote Kenaikan pangkat: dua setengah tahun di golongan IV/c, Muda Pati Jaksa menjadi Madya Pati Jaksa. Di Gedung Bundar, pangkat hanya menentukan siapa yang ditanya pertama kali ketika sebuah perkara bocor.
 @jenjang dirdik
 // ---------------------------------------------------------------------
@@ -493,38 +493,3 @@ baskara @telepon: Lalu saya tetap mengambilnya. Anda juga begitu, Pak Direktur. 
 @place Gedung Bundar · Ruang Direktur Penyidikan
 @time Seminggu kemudian
 maya: (kini Kasubdit, di ruangan yang dikosongkan Dimas) Pak, ada yang aneh. Sebelum kita memanggil Baskara, sudah ada wartawan di lobi. Mereka tahu jamnya. Dan kali ini Dimas ada di rutan.
-
-=== 4204 | Kursi yang Mendadak Kosong
-@place Gedung Bundar · Ruang Jaksa Agung Muda Tindak Pidana Khusus
-@time Tahun 19 · Bulan ke-4
-@bg agung
-@focus Kesinambungan kepemimpinan dan menjaga perkara dari pergantian pejabat.
-@note Setahun lebih persidangan. Pengadilan tingkat pertama menyatakan Daniel Lintang dan Menteri Iskandar Mulya bersalah; keduanya mengajukan banding. JAM Pidsus Hasan Basri tiba-tiba mengundurkan diri "karena alasan kesehatan". Jaksa Agung menunjukmu sebagai Pelaksana Tugas JAM Pidsus.
-narrator @hasan: Hasan Basri membereskan rak bukunya sendiri. Ia menolak bantuan staf dan menyusun buku-buku hukum pidana ke dalam kardus seperti orang menyusun batu bata.
-hasan: Kesehatan saya baik-baik saja, Direktur. Yang tidak sehat adalah telepon-telepon yang saya terima sejak Anda memanggil Baskara. Setahun lagi saya pensiun. Saya ingin mengajar lagi, bukan berperang.
-hasan [?menteri_dilindungi]: Sejak kita menunda memeriksa menteri itu, teleponnya malah bertambah. Orang jadi mengira kita bisa ditelepon.
-hasan: Satu pesan dari orang tua: Wakil Jaksa Agung bertanya kepada saya dua kali minggu ini tentang berkas Wiratama. Dua kali. Ia tidak pernah bertanya tentang berkas apa pun.
-you: Pak Hasan tidak pernah melaporkan telepon-telepon itu?
-hasan: Saya mencatatnya. Dua buku. (menepuk satu kardus) Saya mengajar hukum pembuktian, Direktur. Saya tahu persis kapan sebuah bukti masih terlalu muda.
-@place Kejaksaan Agung · Ruang Jaksa Agung
-arief: (di ruang Jaksa Agung) Saya menunjuk Anda Plt. JAM Pidsus. Saya membaca semua berita acara Anda. Saya suka berita acara yang lengkap. Jangan buat saya menyesal.
-@place Gedung Bundar · Ruang Tunggu
-narrator @iskandar @layar [?menteri_diperiksa]: Di layar televisi ruang tunggu, Menteri Iskandar Mulya keluar dari ruang sidang dengan rompi tahanan, beberapa menit setelah divonis bersalah. Ia masih berteriak tentang mafia tambang. Separuh teriakannya benar.
-@place -
-? Apa langkah pertamamu sebagai Plt. JAM Pidsus?
-* [10 i+2 l+3 t-3 +menteri_tersangka +perkara_dikunci] Jaga semua tim tetap utuh, buat matriks perkara untuk Jaksa Agung, dan catat siapa pun yang bertanya soal Wiratama.
-> Dalam dua minggu, buku catatan permintaan informasi itu berisi satu nama, empat kali: Wakil Jaksa Agung Johan Saputra.
-! Pergantian pimpinan tidak boleh menghentikan perkara. Pencatatan permintaan informasi menjaga akuntabilitas dan menunjukkan pola intervensi bila ada.
-< you: Tidak ada yang dipindah. Semua orang tetap di kursinya, semua pintu tetap di tempatnya. Kalau ada yang bertanya soal Wiratama, jawab dengan sopan, lalu tulis namanya di buku ini.
-< maya: Siapa pun, Pak?
-< you: Terutama yang pertanyaannya sopan.
-* [5 l+2 +menteri_tersangka] Rombak tim dan susun prioritas baru. Setelah pengkhianatan Dimas, setiap orang lama patut dicurigai.
-> Tim baru butuh waktu belajar. Dua jaksa senior yang paling paham berkas Wiratama dipindahkan ke direktorat lain atas usul Wakil Jaksa Agung.
-! Perubahan tim di tengah perkara besar berisiko kehilangan pengetahuan perkara dan membuka celah intervensi.
-< maya: Bapak merombak tim yang bersih untuk mencari yang kotor?
-< you: Saya dulu juga yakin tim saya bersih.
-* [6 baru l+1 +menteri_tersangka] Ambil sendiri perkara Wiratama, dan pegang semua berkasnya di ruanganmu sampai selesai.
-> Selama tiga minggu tidak ada yang bocor, dan hampir tidak ada yang bergerak. Dua belas perkara lain menunggu tanda tanganmu di luar pintu, diantar dengan troli.
-! Pimpinan mengendalikan perkara, dan tidak mengerjakannya sendirian. Perkara yang bergantung pada satu orang mudah berhenti bila orang itu diganti.
-< maya: Trolinya sudah dua, Pak. Saya taruh di mana yang ketiga?
-narrator @-: Hasan meninggalkan satu buku di mejamu. Bukan buku hukum. Buku lagu anak-anak, dengan nama cucunya di sampul dan secarik kertas di dalamnya: "Buku kedua. Dibaca kalau saya sudah tidak bisa dihubungi."

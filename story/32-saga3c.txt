@@ -14,7 +14,7 @@ slamet | Slamet Riyanto | SR | Sopir ekspedisi · Pemain judi daring | Sopir | #
 @@END
 
 // ---------------------------------------------------------------------
-@@ACT 16 | Dinding yang Berlubang | Surat dari sel sembilan, dan sipir yang jatuh di tangga | Kepala Kejaksaan Tinggi · Muda Pati Jaksa · Kejati Nusa Karya
+@@ACT 17 | Dinding yang Berlubang | Surat dari sel sembilan, dan sipir yang jatuh di tangga | Kepala Kejaksaan Tinggi · Muda Pati Jaksa · Kejati Nusa Karya
 @summary Tujuh bulan sebagai Kajati definitif: koordinasi lintas lembaga, rehabilitasi atau penuntutan, aset kripto, dan benang yang menghubungkan api di Waringin, menara di Tanjung Sela, dan bom di Simpang Lima.
 @promote Tujuh bulan sejak pelantikanmu. Masa pelaksana tugas paling lama enam bulan, dan pada bulan terakhirnya Jaksa Agung mendefinitifkanmu di kursi yang sama, pengecualian yang alasannya tertulis di SK: perkara Gubernur. Kamu Kepala Kejaksaan Tinggi Nusa Karya, membawahi semua Kejari di provinsi ini.
 @jenjang kajati
