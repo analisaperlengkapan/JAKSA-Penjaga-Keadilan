@@ -16,7 +16,7 @@ setiap jabatan dicocokkan dengan aturan organisasi Kejaksaan. Catatan ini bebas 
 - Lebih banyak bidang yang mendapat adegannya sendiri: Perdata dan Tata Usaha Negara,
   Pembinaan, Intelijen, Pidana Militer, Pemulihan Aset, sampai Badan Pendidikan dan Pelatihan,
   bersama penyidik dari luar Kejaksaan seperti Bea dan Cukai dan polisi kehutanan.
-- Empat belas tokoh, latar, dan foto barang bukti baru.
+- Empat belas tokoh, tiga latar, dan enam foto barang bukti baru.
 
 ### Memilih alat bukti
 
