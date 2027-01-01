@@ -15,19 +15,19 @@ arief: (di ruang Jaksa Agung) Saya menunjuk Anda Plt. JAM Pidsus. Saya membaca s
 @place Gedung Bundar · Ruang Tunggu
 narrator @iskandar @layar [?menteri_diperiksa]: Di layar televisi ruang tunggu, Menteri Iskandar Mulya keluar dari ruang sidang dengan rompi tahanan, beberapa menit setelah divonis bersalah. Ia masih berteriak tentang mafia tambang. Separuh teriakannya benar.
 @place -
-? Apa langkah pertamamu sebagai Plt. JAM Pidsus?
-* [10 i+2 l+3 t-3 +menteri_tersangka +perkara_dikunci] Jaga semua tim tetap utuh, buat matriks perkara untuk Jaksa Agung, dan catat siapa pun yang bertanya soal Wiratama.
+? {B} Apa langkah pertamamu sebagai Plt. JAM Pidsus?
+* [10 w+3 t-3 +menteri_tersangka +perkara_dikunci] Jaga semua tim tetap utuh, buat matriks perkara untuk Jaksa Agung, dan catat siapa pun yang bertanya soal Wiratama.
 > Dalam dua minggu, buku catatan permintaan informasi itu berisi satu nama, empat kali: Wakil Jaksa Agung Johan Saputra.
 ! Pergantian pimpinan tidak boleh menghentikan perkara. Pencatatan permintaan informasi menjaga akuntabilitas dan menunjukkan pola intervensi bila ada.
 < you: Tidak ada yang dipindah. Semua orang tetap di kursinya, semua pintu tetap di tempatnya. Kalau ada yang bertanya soal Wiratama, jawab dengan sopan, lalu tulis namanya di buku ini.
 < maya: Siapa pun, Pak?
 < you: Terutama yang pertanyaannya sopan.
-* [5 l+2 +menteri_tersangka] Rombak tim dan susun prioritas baru. Setelah pengkhianatan Dimas, setiap orang lama patut dicurigai.
+* [5 w-2 +menteri_tersangka] Rombak tim dan susun prioritas baru. Setelah pengkhianatan Dimas, setiap orang lama patut dicurigai.
 > Tim baru butuh waktu belajar. Dua jaksa senior yang paling paham berkas Wiratama dipindahkan ke direktorat lain atas usul Wakil Jaksa Agung.
 ! Perubahan tim di tengah perkara besar berisiko kehilangan pengetahuan perkara dan membuka celah intervensi.
 < maya: Bapak merombak tim yang bersih untuk mencari yang kotor?
 < you: Saya dulu juga yakin tim saya bersih.
-* [6 baru l+1 +menteri_tersangka] Ambil sendiri perkara Wiratama, dan pegang semua berkasnya di ruanganmu sampai selesai.
+* [6 w-1 baru +menteri_tersangka] Ambil sendiri perkara Wiratama, dan pegang semua berkasnya di ruanganmu sampai selesai.
 > Selama tiga minggu tidak ada yang bocor, dan hampir tidak ada yang bergerak. Dua belas perkara lain menunggu tanda tanganmu di luar pintu, diantar dengan troli.
 ! Pimpinan mengendalikan perkara, dan tidak mengerjakannya sendirian. Perkara yang bergantung pada satu orang mudah berhenti bila orang itu diganti.
 < maya: Trolinya sudah dua, Pak. Saya taruh di mana yang ketiga?

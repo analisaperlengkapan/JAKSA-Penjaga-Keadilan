@@ -44,16 +44,16 @@ narrator @halimah: Ia mengeluarkan map terakhir dengan dua tangan. Ruangan itu k
 halimah: Semua jembatan itu masuk anggaran lewat usulan anggota dewan. Dan semuanya disahkan pada malam yang sama. Rapat paripurna bulan November, selesai pukul dua belas lewat empat puluh malam. Yang bikin saya tidak bisa tidur bukan jamnya.
 you: Lalu apa?
 halimah: Nota konsumsinya. Anggota dewannya tiga puluh. Nasi kotaknya seratus empat puluh empat.
-? Halimah sudah tiga kali menyurati atasannya dan tidak pernah dibalas. Apa yang kamu lakukan dengan laporannya?
-* [4] Sarankan ia menunggu hasil pemeriksaan BPK tahun depan, supaya angkanya keluar dari lembaga yang lebih tinggi.
+? {B} Halimah sudah tiga kali menyurati atasannya dan tidak pernah dibalas. Apa yang kamu lakukan dengan laporannya?
+* [4 w-2] Sarankan ia menunggu hasil pemeriksaan BPK tahun depan, supaya angkanya keluar dari lembaga yang lebih tinggi.
 > Halimah mengangguk, memasukkan mapnya kembali, dan berhenti di pintu. "Tahun depan," katanya, "jembatannya sudah delapan tahun tidak ada, Pak." Kamu memanggilnya kembali seminggu kemudian.
 ! Penyelidikan tidak perlu menunggu pemeriksaan BPK. Laporan pengawas internal dengan data awal yang cukup sudah boleh ditindaklanjuti oleh Kejaksaan.
 < halimah: Tahun lalu saya juga disuruh menunggu tahun depan.
-* [10 i+2 l+1 +b_piagam_wajar +halimah_dilindungi] Terima sebagai laporan resmi, minta surat tugas untuk tim gabungan, dan tulis bahwa ia melapor karena jabatannya.
+* [10 w+2 t+2 +b_piagam_wajar +halimah_dilindungi] Terima sebagai laporan resmi, minta surat tugas untuk tim gabungan, dan tulis bahwa ia melapor karena jabatannya.
 > Halimah membaca tanda terima itu dua kali. Ia mengusap cap Kejaksaan dengan ibu jari, seperti orang yang memastikan tintanya kering. "Saya kira saya akan ditanya siapa yang menyuruh saya," katanya.
 ! Aparat pengawasan internal pemerintah dan Kejaksaan berkoordinasi menangani laporan dugaan korupsi di daerah. Pejabat yang melapor karena tugasnya perlu dicatat sebagai pelapor yang beriktikad baik.
 < you: Ibu tidak sedang mengadukan tetangga. Ibu sedang bekerja. Saya tulis begitu.
-* [5 l-1 +b_piagam_wajar] Datangi jembatan-jembatan itu sendiri bersama Andi besok pagi, sebelum ada yang sempat membangunnya.
+* [5 +b_piagam_wajar] Datangi jembatan-jembatan itu sendiri bersama Andi besok pagi, sebelum ada yang sempat membangunnya.
 > Kalian menemukan tujuh sawah, tujuh papan proyek yang sudah jadi kandang ayam, dan satu petani yang bertanya apakah jembatannya jadi datang tahun ini. Sorenya seluruh kantor bupati sudah tahu apa yang kalian cari.
 ! Memeriksa lapangan itu wajib, tetapi lakukan dalam penyelidikan yang resmi, bersama ahli yang berwenang mengukur. Peninjauan tanpa surat tugas sulit dipakai dan memperingatkan orang yang diperiksa.
 < andi: (menutup payung) Secara teknis, Pak, kita sekarang berdiri di atas jembatan.
@@ -91,24 +91,24 @@ narrator: Dari notulen rapat kamu menyalin susunan kursinya. Dari buku Mak Lela 
 * [4] Ketua Fraksi Bahari, karena fraksinya paling jauh dari hitungan yang seharusnya.
 > Andi menggeleng pelan. "Kalau ketua fraksinya yang tidak ikut, kurangnya enam, Pak. Ini kurang empat." Ia mendorong tutup nasinya ke arahmu, dan kalian menghitung lagi.
 ! Menemukan kelompoknya baru separuh jawaban. Besar kekurangannya menunjukkan kedudukan orangnya.
-* [10 l+2 +b_kotak_nasi +b_daftar_fraksi] Seorang anggota biasa dari Fraksi Bahari. Kurangnya pas empat kotak.
+* [10 +b_kotak_nasi +b_daftar_fraksi] Seorang anggota biasa dari Fraksi Bahari. Kurangnya pas empat kotak.
 > Empat untuk anggota, enam untuk ketua fraksi, sepuluh untuk pimpinan. Semua meja pas sampai kotak terakhir, kecuali satu. "Seratus empat puluh empat kotak," kata Andi, "dan satu orang yang pulang lapar."
 ! Dari dua fraksi yang berbeda satu anggota terlihat tarif anggota, yaitu empat kotak. Dengan tarif itu setiap fraksi bisa dihitung, dan hanya Fraksi Bahari yang kurang, sebesar jatah satu anggota.
 * [3] Seorang anggota Fraksi Nurani. Jumlah kotaknya yang paling sedikit.
 > "Yang paling sedikit itu karena orangnya paling sedikit, Pak," kata Andi. Enam tambah delapan. Empat belas. Fraksi itu lengkap.
 ! Angka yang kecil belum tentu kurang. Bandingkan dengan yang seharusnya, bukan dengan yang lain.
 lela: Pak Jaksa. (meremas celemeknya) Saya ini ikut salah, tidak?
-? Apa jawabanmu kepada Mak Lela?
-* [10 i+2 t-1 +lela_dilindungi] Ibu saksi, dan catatan Ibu yang membuat semuanya terang. Bukunya saya pinjam dengan tanda terima, dan Ibu boleh minta pelindungan.
+? {P} Apa jawabanmu kepada Mak Lela?
+* [10 s+1 w+2 t-1 +lela_dilindungi] Ibu saksi, dan catatan Ibu yang membuat semuanya terang. Bukunya saya pinjam dengan tanda terima, dan Ibu boleh minta pelindungan.
 > Mak Lela meminta tanda terimanya ditulis dengan huruf besar supaya bisa ia tempel di samping daftar harga. Malam itu Andi memfotokopi bukunya sampai ke halaman utang, termasuk utang Andi sendiri.
 ! Orang yang tidak tahu bahwa jasanya dipakai untuk kejahatan adalah saksi. Penyitaan bukti harus dengan tanda terima, dan saksi berhak atas pelindungan.
 < you: Ibu meminjamkan kotak. Yang mengisi orang lain.
 < lela: Saya isi nasi, Pak. Sumpah. Saya isi nasi.
-* [3 i-1] Jangan cerita kepada siapa pun dulu. Kalau ada yang bertanya, bilang saja bukunya hilang.
+* [3 s-2] Jangan cerita kepada siapa pun dulu. Kalau ada yang bertanya, bilang saja bukunya hilang.
 > Tiga hari kemudian memang ada yang bertanya. Mak Lela bilang bukunya hilang, sambil gemetar, dan orang itu tahu ia berbohong sebelum kalimatnya selesai.
 ! Jangan pernah meminta saksi berbohong, kepada siapa pun. Saksi dilindungi dengan prosedur, bukan dengan karangan.
 < lela: Saya tidak pandai bohong, Pak. Saya jual nasi.
-* [5] Belum bisa saya pastikan, Bu. Semua orang yang terlibat malam itu akan diperiksa.
+* [5 s+1] Belum bisa saya pastikan, Bu. Semua orang yang terlibat malam itu akan diperiksa.
 > Jawaban itu benar. Mak Lela menutup warungnya dua hari, lalu membukanya lagi dengan tulisan baru di kaca: TIDAK MENERIMA PESANAN RAPAT.
 ! Berhati-hati sebelum memeriksa itu baik, tetapi orang berhak tahu dalam kedudukan apa ia dimintai keterangan.
 < lela: Diperiksa. (duduk pelan-pelan) Anak saya juga, Pak? Dia baru kelas dua SMA.
@@ -126,17 +126,17 @@ tamrin: Saya sudah tanda tangan, Pak. Sudah. Malam itu, pukul dua belas lewat. S
 narrator @tamrin: Besok paginya ia naik motor ke rumah Ketua DPRD dengan empat kotak di keranjang ikan, dan mengembalikannya lewat pembantu. Ia minta tanda terima. Pembantunya menulis: "Telah dikembalikan nasi 4 kotak, utuh."
 andi: (menerima kertas itu, membacanya tiga kali) Ini... barang bukti paling jujur yang pernah saya pegang.
 tamrin: Sesudah itu saya dipindah dari komisi perikanan ke komisi yang tidak ada rapatnya. Kursi saya di ruang sidang digeser ke belakang tiang. (menggigit benang) Tidak apa-apa. Tiangnya sejuk.
-? Tamrin bersedia bersaksi, tetapi satu hal mengganggunya: ia juga ikut mengesahkan anggaran itu. Apa yang kamu katakan?
-* [10 i+2 l+1 t-1 +tamrin_bersaksi] Ceritakan juga bagian yang itu, Pak, persis seperti tadi. Saya ajukan pelindungan untuk Bapak dan keluarga sejak hari ini.
+? {A} Tamrin bersedia bersaksi, tetapi satu hal mengganggunya: ia juga ikut mengesahkan anggaran itu. Apa yang kamu katakan?
+* [10 s+3 t-1 +tamrin_bersaksi] Ceritakan juga bagian yang itu, Pak, persis seperti tadi. Saya ajukan pelindungan untuk Bapak dan keluarga sejak hari ini.
 > Tamrin bercerita dua jam, dan tidak sekali pun membuat dirinya terdengar lebih pintar daripada yang sebenarnya. Belakangan, kalimat "saya lapar dan mengantuk" itulah yang paling dipercaya hakim.
 ! Saksi yang mengakui kelemahannya sendiri lebih kuat daripada saksi yang sempurna. Penerima gratifikasi yang segera mengembalikan atau melaporkannya tidak diperlakukan sama dengan penerima suap.
 < you: Kalau bagian itu Bapak lewati, pengacaranya yang akan menceritakannya. Ceritanya akan lain.
 < tamrin: Istri saya juga bilang begitu. Kalian kenal?
-* [4 i-1] Bagian itu tidak usah disebut. Cukup cerita tentang kotak yang dikembalikan.
+* [4 s-3] Bagian itu tidak usah disebut. Cukup cerita tentang kotak yang dikembalikan.
 > Tamrin menurut. Di sidang, penasihat hukum lawan membacakan daftar hadir dan hasil pemungutan suara dengan senyum lebar, dan Tamrin harus menjelaskan mengapa ia tidak pernah mengatakannya.
 ! Menyembunyikan kelemahan saksi dari berkas merusak kepercayaan kepada saksi itu, dan kepada penuntut umumnya.
 < tamrin: (ragu) Nanti kalau ditanya, saya jawab apa, Pak?
-* [3 l-1] Mintalah surat pengunduran diri dulu, supaya kesaksiannya tidak dianggap urusan antarpartai.
+* [3 w-1] Mintalah surat pengunduran diri dulu, supaya kesaksiannya tidak dianggap urusan antarpartai.
 > Tamrin melipat jaringnya. "Yang mengembalikan uang disuruh keluar," katanya, "yang menyimpan uang tetap duduk." Ia tetap bersaksi, tetapi tidak pernah lagi menemuimu di dermaga.
 ! Anggota dewan bisa menjadi saksi tanpa meninggalkan jabatannya. Meminta saksi yang jujur mundur justru menghukumnya.
 < tamrin: Mundur dari mana, Pak? Saya dipilih tujuh ribu orang. Satu-satu saya datangi.
@@ -146,16 +146,16 @@ fuad: (melepas jam tangannya, menaruhnya di meja) Atas nama rakyat, saya keberat
 you: Yang terjadi dalam rapat, Pak Ketua?
 fuad: Yang terjadi dalam rapat.
 narrator @fuad: Ia kelihatan senang dengan kalimatnya. Di luar jendela, tiga bus pendukungnya membentangkan spanduk, dan satu di antaranya dieja keliru.
-? Ketua DPRD berlindung di balik hak imunitas. Apa tanggapanmu?
+? {K} Ketua DPRD berlindung di balik hak imunitas. Apa tanggapanmu?
 * [5] Jawab bahwa korupsi adalah kejahatan luar biasa, jadi hak imunitas tidak berlaku untuknya.
 > "Pasal berapa?" tanya pengacaranya. Kamu butuh satu menit untuk menemukan bahwa kalimatmu itu kalimat pidato, bukan kalimat undang-undang.
 ! Kesimpulannya mendekati benar, tetapi alasannya keliru. Imunitas tetap ada; yang perlu dijelaskan adalah batasnya.
 < fuad: Luar biasa. (tersenyum kepada pengacaranya) Catat itu.
-* [10 i+1 l+2 +fuad_diperiksa] Setuju: yang Bapak ucapkan di rapat kebal. Saya tidak bertanya tentang ucapan. Saya bertanya tentang sepuluh kotak nasi.
+* [10 t+3 +fuad_diperiksa] Setuju: yang Bapak ucapkan di rapat kebal. Saya tidak bertanya tentang ucapan. Saya bertanya tentang sepuluh kotak nasi.
 > Fuad melihat jam tangannya, lalu teringat jam itu tidak lagi di pergelangannya. Pengacaranya meminta istirahat. Pertanyaan berikutnya baru dijawab keesokan harinya, dengan kalimat yang jauh lebih pendek.
 ! Hak imunitas melindungi pernyataan, pertanyaan, dan pendapat anggota dewan dalam rapat. Ia tidak melindungi penerimaan uang untuk mengambil keputusan.
 < you: Kata-kata Bapak di rapat itu milik rakyat, dan tidak bisa saya sentuh. Kotaknya bukan kata-kata.
-* [2 l-2] Hentikan pemeriksaan sampai ada izin dari gubernur, supaya tidak dipersoalkan.
+* [2 s-1] Hentikan pemeriksaan sampai ada izin dari gubernur, supaya tidak dipersoalkan.
 > Surat izin yang tidak diperlukan itu kamu tunggu lima minggu. Pada minggu ketiga, kuitansi katering di sekretariat dewan terkena tumpahan kopi, tepat di bagian jumlahnya.
 ! Periksa dulu apakah suatu izin memang diwajibkan undang-undang untuk tindak pidana yang disidik. Meminta izin yang tidak perlu memberi waktu untuk menghilangkan bukti.
 < andi: (setelah Fuad pulang) Izin yang mana, Pak? Saya cari sejak kemarin, tidak ketemu pasalnya.
@@ -177,13 +177,13 @@ you: Tidak ada yang mencari?
 bonar: Mau mencari bagaimana? Orangnya ada. Setiap tahun, tepat hari ulang tahun ibunya, dia berkirim kabar. Ibunya meneruskannya kepada saya supaya saya tenang. (mencari di ponselnya, lalu menaruhnya di depanmu) Sopan sekali. Itu yang bikin saya tidak tenang.
 narrator: Di layar itu ada satu kalimat. Kamu membacanya, dan bunyi kipas angin di ruangan itu seperti menjauh.
 narrator: "Bu, saya sehat. Jangan dicari, ya."
-? Kalimat itu seharusnya sudah berhenti di tahun keduamu menjadi jaksa. Apa yang kamu lakukan?
-* [10 i+2 l+1 t+2 +b_pesan_ajeng +ajeng_dilaporkan] Katakan di mana kamu pernah membaca kalimat itu. Lalu bantu Bonar membuat laporan orang hilang malam ini juga.
+? {H} Kalimat itu seharusnya sudah berhenti di tahun keduamu menjadi jaksa. Apa yang kamu lakukan?
+* [10 s+2 w+1 t+2 +b_pesan_ajeng +ajeng_dilaporkan] Katakan di mana kamu pernah membaca kalimat itu. Lalu bantu Bonar membuat laporan orang hilang malam ini juga.
 > Bonar tidak berkata apa-apa sampai kamu selesai. Lalu ia melepas kacamatanya, mengelapnya lama sekali, dan bertanya dengan suara yang sangat biasa bagaimana cara menulis "terakhir kali terlihat" untuk orang yang setiap tahun masih berkirim kabar.
 ! Laporan orang hilang boleh dibuat siapa saja yang mengkhawatirkan seseorang, dan kabar lewat pesan tidak membuktikan bahwa orangnya selamat. Mengatakan yang kamu tahu lebih jujur daripada membiarkannya berharap.
 < you: Saya pernah melihat sebelas keluarga menerima kabar seperti ini, Pak. Yang menulis bukan anaknya.
 < bonar: (lama) Sebelas. (menutup laptop) Terakhir dia ditugaskan memeriksa pengadaan kamera dan radio, di sebuah Polres. Waringin. Itu tempatnya?
-* [4 i-1 +b_pesan_ajeng] Foto pesannya diam-diam, dan simpan sendiri dulu. Kamu tidak mau menakutinya tanpa bukti.
+* [4 s-2 +b_pesan_ajeng] Foto pesannya diam-diam, dan simpan sendiri dulu. Kamu tidak mau menakutinya tanpa bukti.
 > Kamu memotretnya ketika Bonar ke kamar kecil. Dua tahun kemudian, ketika ia akhirnya tahu, yang membuatnya marah bukan isinya. "Malam itu," katanya, "Bapak bertanya apakah saya mau mi lagi."
 ! Menahan kabar yang belum pasti kadang dilakukan demi kebaikan, tetapi orang terdekat korban adalah sumber keterangan pertama, dan berhak tahu bahwa ada alasan untuk khawatir.
 < bonar: (kembali dari kamar kecil) Bapak kenapa? Muka Bapak seperti orang dipanggil.
@@ -216,28 +216,28 @@ narrator: Di meja rapat, Andi menata enam benda dari gudang barang bukti. Ketua 
 = uang | Rp200 juta dari rumah seorang anggota | Ikatannya masih utuh. | tidak | Ini membuktikan satu anggota menerima. Ketua DPRD akan bilang: silakan tanya dia.
 = jam | Jam tangan Ketua DPRD | Harganya setara satu jembatan. | tidak | Gaya hidup menimbulkan pertanyaan, tetapi belum menjawab dari mana uangnya dan apa yang ia tahu malam itu.
 ~ Cari tiga benda yang menempatkan Ketua DPRD sendiri di dalam ceritanya: di rumahnya, di pintunya, dan di pesannya.
-* [10 i+1 l+2 +fuad_tersangka +b_kotak_nasi] Rumahnya, pintunya, dan pesannya sendiri.
+* [10 +fuad_tersangka +b_kotak_nasi] Rumahnya, pintunya, dan pesannya sendiri.
 > Rusdi membaca pesan pukul 00.20 itu keras-keras, lalu sekali lagi dengan pelan. "Kotaknya jangan diturunkan dulu," ulangnya. "Empat puluh tahun lagi orang akan mengira kita mengarangnya."
 ! Suap dibuktikan dengan hubungan antara pemberian dan perbuatan dalam jabatan (Pasal 12 huruf a UU Tipikor; pemberinya dengan Pasal 605 KUHP). Pesan itu menghubungkan kotak dengan pemungutan suara.
 * [5 +fuad_tersangka] Dua menunjuk kepadanya. Satu hanya menunjuk kepada orang di sekitarnya.
 > Andi menyingkirkan satu benda dan menggantinya tanpa berkata apa-apa. Anak itu sudah belajar membetulkan atasannya tanpa membuatnya malu.
 ! Setiap tersangka harus dibuktikan dengan alat buktinya sendiri. Bukti terhadap anggota lain tidak otomatis menjadi bukti terhadap ketuanya.
-* [2 l-1 +fuad_tersangka] Yang kamu pilih membuktikan ada uang, bukan siapa yang mengaturnya.
+* [2 +fuad_tersangka] Yang kamu pilih membuktikan ada uang, bukan siapa yang mengaturnya.
 > "Ini cukup untuk menahan brankas," kata Irvan hati-hati. Kalian menyusunnya lagi sampai sore.
 ! Keberadaan uang adalah awal. Yang harus dibuktikan terhadap seorang pemimpin adalah pengetahuan dan perannya.
 narrator: Telepon di meja Rusdi berdering. Ia mendengarkan, berdiri tanpa sadar, lalu menyerahkan gagangnya kepadamu.
 wijoyo @telepon: Selamat siang. Saya tidak menelepon untuk meminta apa-apa. Saya hanya ingin bilang, kader saya yang salah silakan diproses. (jeda yang hangat) Bagaimana kabar ibu Saudara? Masih menjahit?
-? Ketua umum partai pemenang pemilu menanyakan ibumu, dan tidak meminta apa-apa. Apa yang kamu lakukan?
-* [3 i-1 t+2] Tutup teleponnya. Ia tidak berhak menyebut ibumu.
+? {A} Ketua umum partai pemenang pemilu menanyakan ibumu, dan tidak meminta apa-apa. Apa yang kamu lakukan?
+* [3 t+2] Tutup teleponnya. Ia tidak berhak menyebut ibumu.
 > Di ujung sana ia pasti tersenyum. Sore itu beredar cerita bahwa seorang kepala seksi di Tanjung Sela tidak tahu sopan santun, dan cerita itu sampai ke Jakarta lebih cepat daripada berkasmu.
 ! Marah itu manusiawi, tetapi tanpa catatan, telepon tadi tidak pernah terjadi. Kontak dari pihak yang berkepentingan harus dilaporkan.
 < rusdi: (menerima gagang yang dingin itu) Kamu baru menutup telepon orang yang mengangkat menteri.
-* [10 i+2 l+1 t-1 +telepon_wijoyo] Ucapkan terima kasih, akhiri dengan sopan, lalu tulis waktu dan isi percakapannya di depan Rusdi.
+* [10 s+1 t-1 +telepon_wijoyo] Ucapkan terima kasih, akhiri dengan sopan, lalu tulis waktu dan isi percakapannya di depan Rusdi.
 > Rusdi menandatangani catatan itu sebagai saksi, dengan tangan yang tidak terlalu tenang. "Masa jabatan saya tinggal dua tahun," katanya. "Saya ingin sekali saja meneken sesuatu yang membuat saya takut."
 ! Telepon dari pihak yang berkepentingan, seramah apa pun, dicatat dan dilaporkan kepada atasan. Ancaman yang sopan hanya terlihat bila seluruh kalimatnya tertulis.
 < you: Kabarnya baik, Pak. Terima kasih. Percakapan ini saya catat, ya, seperti semua percakapan tentang perkara.
 < wijoyo @telepon: (sebentar) Tentu. Orang yang mencatat itu langka. Saya akan mengingatnya.
-* [5] Jawab seperlunya, lalu minta Kajari saja yang menerima telepon berikutnya.
+* [5 w-1] Jawab seperlunya, lalu minta Kajari saja yang menerima telepon berikutnya.
 > Telepon berikutnya datang dua hari kemudian. Rusdi menjawabnya sendiri, dan keluar dari ruangannya dengan wajah orang yang baru saja diberi selamat ulang tahun enam bulan lebih awal.
 ! Menyerahkan urusan kepada pimpinan itu tertib. Tetap lengkapi dengan catatan tertulis, karena pimpinanmu juga perlu dilindungi.
 < wijoyo @telepon: Ah, tidak perlu merepotkan beliau. Beliau sebentar lagi pensiun, bukan?

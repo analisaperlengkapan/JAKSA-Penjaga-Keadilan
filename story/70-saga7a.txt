@@ -10,11 +10,11 @@ ayu | Ayu Rahmawati | AR | Mahasiswi keperawatan · putri almarhumah Sumarni | P
 
 @@SAGA 7 | Benih | Puncak | Seratus delapan puluh negara akan berkumpul di Jakarta. Kamu tuan rumahnya, dan kamu menyimpan satu pertanyaan yang tidak bisa kamu ajukan kepada siapa pun.
 @start 7101
-@stats I=84 L=78 T=63
+@stats S=84 W=78 T=63
 @flags b_akta_berkah b_merpati_jejak wibisono_disidik bagas_pulih kael_dpo b_usb_endah usb_sah b_jalan_merdeka b_dvi_ragu dvi_dicatat pemuda_bebas endah_dipercaya perkara_mirah_dihentikan korban_dipulihkan harun_dilepas pasir_putih_pulih tiara_dilindungi dimas_jc alya_aman b_meridian_trust b_johan_pesan paulus_bersaksi b_kirana_merpati pertemuan_dicatat b_merpati_sebelas b_proyek_cermin citra_dilindungi b_arsip_merah data_disegel b_infus_diganti b_kanopi_nota kirana_saksi presiden_tahu b_pilot_tiga brenner_png mk_bukti_kuat hartono_adil b_halcyon_induk arbiter_ditolak klaim_ditolak b_arus_selatan b_penyadap_kabel b_folder_dewan b_kael_intel kael_diadili konsuler_dipenuhi diplomasi_tegas b_dua_tujuan b_dua_bendera corvin_mla lhkpn_terbuka b_tujuh_perwalian b_weaver_trust jit_dibentuk forum_tegas b_lumen_data lumen_ditolak b_rekaman_dewan b_suara_penenun kunci_sah kursi_ditolak b_hgu_kemuning hgu_diperiksa darmi_dimaafkan pilkada_bersih aldo_saksi b_pkdd_kemuning pkdd_dilaporkan serah_terima_rapi rentut_objektif b_corvin_custody b_garda_corvin corvin_dicatat kalapas_disidik kripto_dibekukan dodi_selamat kobra_dilindungi b_utusan_kejaksaan utusan_dilaporkan b_kunci_kanopi rennard_diperiksa b_agen_t114 t114_dilacak rio_bersaksi b_perintah_weaver b_rekening_diam abk_diselamatkan b_kapal_sama b_sandi_aswas b_lelang_atur b_jaminan_tunas b_pelat_lintang yusran_diproses kapal_nelayan surat_kapal b_jam_galang b_satu_suara
 
 // ---------------------------------------------------------------------
-@@ACT 31 | Penenun | Satu nisan, satu nama, dan pertanyaan yang kamu takuti jawabannya | Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung
+@@ACT 32 | Penenun | Satu nisan, satu nama, dan pertanyaan yang kamu takuti jawabannya | Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung
 @summary Endah Larasati tidak pernah mati. Seseorang lain tewas di mobilnya, dan gurumu kini duduk di salah satu dari tujuh kursi.
 @promote Presiden Arifin terpilih kembali dan mengangkatmu kembali sebagai Jaksa Agung Republik Indonesia.
 @difficulty Puncak
@@ -45,17 +45,17 @@ narrator @forensik: Dokter Yohanes Tambunan, kini kepala laboratorium forensik n
 forensik: Sebelas tahun lalu saya menulis "identifikasi belum meyakinkan" di laporan saya. Seseorang mengubahnya menjadi "teridentifikasi" sebelum dikirim. Saya sudah lama menunggu ada yang membuka ini.
 you: Siapa yang mengubahnya, Dokter?
 forensik: Saya bertanya setiap tahun, lewat surat, satu kali. (membetulkan sarung tangannya) Sebelas surat. Tembusannya ada di saya. Balasannya tidak ada.
-? Bagaimana ekshumasi dilaksanakan?
-* [10 i+2 l+2 +b_dna_berbeda +ekshumasi_sah] Dengan persetujuan keluarga, dipimpin dokter forensik, dan setiap sampelnya dicatat dalam berita acara.
+? {H} Bagaimana ekshumasi dilaksanakan?
+* [10 w+3 +b_dna_berbeda +ekshumasi_sah] Dengan persetujuan keluarga, dipimpin dokter forensik, dan setiap sampelnya dicatat dalam berita acara.
 > Hasil DNA keluar sembilan hari kemudian. Dokter Yohanes membacakannya sendiri kepadamu. "Bukan Endah. Perempuan, empat puluhan, pernah melahirkan. Kami belum tahu siapa dia." Adik Endah menangis, dan kamu tidak tahu apakah karena lega atau takut.
 ! Ekshumasi untuk kepentingan peradilan dilakukan atas permintaan penyidik, dengan memperhatikan keluarga, dan dilaksanakan dokter forensik dengan berita acara.
 < you: Keluarga yang memutuskan boleh atau tidak. Dokter Yohanes yang memimpin. Saya hanya menandatangani bahwa saya hadir, dan apa pun yang keluar dari tanah ini, tulis dulu, baru kita terkejut.
-* [5 +b_dna_berbeda] Diam-diam di malam hari, tanpa memberi tahu keluarga. Kalau dugaanmu keliru, tidak ada yang perlu tersakiti.
+* [5 w-3 +b_dna_berbeda] Diam-diam di malam hari, tanpa memberi tahu keluarga. Kalau dugaanmu keliru, tidak ada yang perlu tersakiti.
 > Hasilnya sama: bukan Endah. Tetapi ketika keluarga mengetahuinya dari media tiga bulan kemudian, mereka menggugat, dan hasil DNA itu dipersoalkan di pengadilan.
 ! Ekshumasi tanpa memperhatikan keluarga dan prosedur dapat melukai pihak yang berhak dan melemahkan keabsahan hasilnya.
 < you: Malam ini. Lampunya jangan terlalu terang. Keluarganya biar saya yang urus, nanti.
 < forensik: Dulu ada orang yang juga mengurus laporan saya "nanti", Pak Jaksa Agung.
-* [1 i-3 t+5 l-2] Setelah publik diberi tahu bahwa Endah mungkin masih hidup, supaya tidak ada yang berani menghalangi penggaliannya.
+* [1 s-2 w-2 t+5] Setelah publik diberi tahu bahwa Endah mungkin masih hidup, supaya tidak ada yang berani menghalangi penggaliannya.
 > Pengumuman itu menjadi berita dunia. Dalam sehari, semua jejak "Elena Laras" di sistem perbankan Asia Tenggara terhapus.
 ! Mengumumkan dugaan sebelum bukti diperoleh memberi kesempatan kepada pihak terkait untuk menghilangkan jejak.
 < you: Umumkan dulu. Kalau semua orang melihat ke sini, tidak ada yang bisa menghentikan kita.
@@ -77,20 +77,20 @@ narrator @-: Foto itu buram, tanpa kerudung, rambut dipotong pendek, tanpa kacam
 maya: Sistem memberi kecocokan enam puluh satu persen. (mematikan layar sistem itu) Saya tidak perlu sistemnya, Pak. Saya pernah dipandang begitu waktu salah menyusun surat dakwaan.
 narrator [?surat_kapal]: "Kapal bisa berganti nama. Orang juga." Satu baris dalam amplop merpati, dua belas tahun lalu, di dermaga Sagara. Kamu mengira surat itu bicara tentang kapal.
 narrator [?jit_dibentuk]: Tim penyidikan bersama mengirimkan data dari dua negara pilot: Elena Laras tercatat sebagai pelindung Weaver Trust, dan penasihat senior komisi persiapan Otoritas Integritas Global.
-? Nama di paspor itu Elena Laras. Nama yang ingin kamu ucapkan bukan itu. Apa langkahmu?
-* [10 i+2 l+2 +b_paspor_elena +elena_dilacak] Minta data perlintasan Elena Laras lewat jalur resmi, dan masukkan ke berkas bom Simpang Lima yang dibuka kembali.
+? {A} Nama di paspor itu Elena Laras. Nama yang ingin kamu ucapkan bukan itu. Apa langkahmu?
+* [10 s+3 +b_paspor_elena +elena_dilacak] Minta data perlintasan Elena Laras lewat jalur resmi, dan masukkan ke berkas bom Simpang Lima yang dibuka kembali.
 > Berkas bom Simpang Lima dibuka kembali dengan nomor baru. Di halaman pertama, kamu menulis kalimat yang tidak pernah kamu bayangkan akan kamu tulis: "Terduga: Endah Larasati, alias Elena Laras."
 ! Penelusuran identitas lintas negara dilakukan melalui kerja sama resmi agar hasilnya dapat dipakai di pengadilan.
 < you: Tulis namanya lengkap. Dua-duanya. Dan tulis juga bahwa Jaksa Agung mengenal terduga secara pribadi, bekas atasannya, pembawa petinya. Saya tidak mau orang lain yang menemukan kalimat itu.
 < maya: (mengetik, lalu berhenti) Kata "terduga"-nya Bapak yang ucapkan, atau saya?
 < you: Saya.
-* [5 +b_paspor_elena] Simpan temuan ini untuk dirimu sendiri dulu. Kamu belum siap membagikannya, dan satu kebocoran akan membuatnya menghilang.
+* [5 s-2 +b_paspor_elena] Simpan temuan ini untuk dirimu sendiri dulu. Kamu belum siap membagikannya, dan satu kebocoran akan membuatnya menghilang.
 > Temuan itu tinggal di laptopmu selama sebulan. Selama sebulan itu, kamu membuka foto paspor itu setiap malam.
 ! Temuan penting dalam penyidikan harus dicatat dan dibagikan dalam tim. Hubungan pribadi tidak boleh menahan proses.
 < you: Ini jangan masuk ke mana-mana dulu. Saya perlu waktu.
 < maya: Berapa lama, Pak?
 < narrator @-: Kamu tidak punya angka untuk itu.
-* [6 baru i+1 +b_paspor_elena] Serahkan seluruh penelusurannya kepada Maya, dan minta ia tidak memberitahumu apa pun sampai selesai.
+* [6 s+1 w+1 baru +b_paspor_elena] Serahkan seluruh penelusurannya kepada Maya, dan minta ia tidak memberitahumu apa pun sampai selesai.
 > Maya menurut selama dua minggu. Ia berhenti masuk ke ruanganmu tanpa alasan, berhenti makan siang di mejanya, dan akhirnya berdiri di ambang pintu. "Saya tidak pandai diam, Pak. Bapak yang mengajari saya mencatat."
 ! Menyerahkan penelusuran kepada orang yang tidak punya hubungan pribadi itu baik. Pimpinan tetap perlu menerima laporan resminya dan mencatat hubungan itu di berkas.
 < maya: Kalau hasilnya jelek, Pak? ... Baik. Saya simpan sendiri dulu.
@@ -125,18 +125,18 @@ you: Ibu yang meminta saya ditempatkan di sini. Dengan nama lengkap. Waktu itu s
 penenun: (memasang tutup penanya, pelan) Di agenda yang kuberikan kepadamu ada satu halaman yang tidak ada. Dua puluh tahun lebih kamu menyimpannya, dan kamu tidak pernah menanyakannya.
 you: Saya kira hilang.
 penenun: Tidak pernah ada yang hilang dari tanganku. Tanyakan kepada ibumu.
-? Apa jawabanmu kepada Endah?
-* [10 i+4 l+2 t+5 +guru_ditolak] Tolak. Ia akan dimintai pertanggungjawaban, termasuk atas perempuan di mobilnya. Laporkan pertemuan ini malam ini juga.
+? {L} Apa jawabanmu kepada Endah?
+* [10 s+4 t+5 +guru_ditolak] Tolak. Ia akan dimintai pertanggungjawaban, termasuk atas perempuan di mobilnya. Laporkan pertemuan ini malam ini juga.
 > Endah menutup agendanya. "Kamu tidak bertanya siapa perempuan itu. Kamu langsung menyebutnya korban. Aku mengajarimu dengan baik." Ia berdiri, merapikan kerudung, dan melangkah ke hujan. Di meja, ia meninggalkan satu nama: "Sumarni."
 ! Hubungan pribadi tidak menghapus kewajiban penegakan hukum. Kekebalan berdasarkan perjanjian tidak berarti pelaku bebas selamanya; ia membatasi cara dan waktu penegakan.
 < you: Di mobil itu ada dua korban, Bu. Yang satu bernama Marno. Yang satu lagi saya kuburkan dengan nama Ibu, karena saya percaya pada selembar kertas.
 < you: Malam ini saya tidak bisa menangkap Ibu, dan Ibu tahu itu. Tetapi pertemuan ini akan saya laporkan, lengkap dengan jamnya, termasuk empat menit saya terlambat.
-* [5] Dengarkan semuanya tanpa menjawab apa pun. Kamu butuh waktu, dan diam tidak mengikatmu pada apa-apa.
+* [5 s-1] Dengarkan semuanya tanpa menjawab apa pun. Kamu butuh waktu, dan diam tidak mengikatmu pada apa-apa.
 > Endah tersenyum. "Diam juga jawaban, {nama}. Aku akan menunggu." Ia pergi tanpa meninggalkan apa pun kecuali bau melati dan pertanyaan.
 ! Tidak menjawab tawaran yang melawan hukum dapat ditafsirkan sebagai pertimbangan. Sikap tegas lebih melindungi diri dan proses.
 < narrator @penenun: Air menetes ke ember. Kamu menghitungnya, seperti dulu, supaya tidak harus menatapnya. Sebelas tetes. Dua belas.
 < penenun: Kamu dulu juga begitu kalau tidak yakin. Menghitung sesuatu.
-* [0 i-25 END:murid_penenun] Setujui. Kalau ada orang yang bisa mengakhiri korupsi tanpa menjadi korup, orang itu adalah gurumu.
+* [0 s-25 END:murid_penenun] Setujui. Kalau ada orang yang bisa mengakhiri korupsi tanpa menjadi korup, orang itu adalah gurumu.
 > Endah memelukmu. Dalam dua puluh lima tahun, ia belum pernah melakukannya. "Aku tahu kamu akan mengerti." Di luar, hujan Waringin turun seperti biasa, tidak peduli siapa yang baru saja menjual negerinya.
 ! Mendukung jaringan rahasia yang ingin mengendalikan negara, atas dasar kesetiaan pribadi, adalah pengkhianatan terhadap sumpah jabatan.
 < you: Apa yang harus saya katakan kepada Presiden?
@@ -160,17 +160,17 @@ narrator @- [?ekshumasi_sah]: Adik Endah menandatangani satu surat lagi: nisan i
 maya: Kiriman uangnya dari rekening Meridian Trust, Pak. Mereka membayar keluarganya supaya tidak mencari.
 you: Ditulis sebagai apa di pembukuan mereka?
 maya: "Biaya keheningan." (menggeser kertas itu ke tengah meja) Dua juta sebulan. Lebih murah daripada sewa mesin fotokopi kita.
-? Bagaimana kamu menangani keluarga Sumarni?
-* [10 i+3 l+1 t-1 +b_korban_sumarni ->7151] Temui putrinya sendiri bersama LPSK, sampaikan kebenarannya, dan sidik kematian Sumarni sebagai pembunuhan.
+? {P} Bagaimana kamu menangani keluarga Sumarni?
+* [10 s+1 w+3 t-1 +b_korban_sumarni ->7151] Temui putrinya sendiri bersama LPSK, sampaikan kebenarannya, dan sidik kematian Sumarni sebagai pembunuhan.
 > Kamu memesan tiket ke Bandar Karya untuk keesokan pagi. Di pesawat, kamu menulis dan menghapus kalimat pembuka sebelas kali. Tidak ada kalimat yang cukup baik untuk memberi tahu seseorang bahwa ibunya tidak pernah pergi.
 ! Keluarga korban berhak atas informasi, pendampingan, dan restitusi. Penyampaian kabar duka dalam perkara pidana dilakukan dengan menghormati martabat keluarga.
 < you: Saya tidak mau dia membacanya di layar ponsel, sendirian, di antara dua jadwal kuliah. Saya yang mengubur ibunya dengan nama orang lain. Saya yang harus mengembalikan namanya.
-* [5 +b_korban_sumarni] Kirim surat resmi yang lengkap kepada keluarganya, dan buka penyidikan. Kehadiran Jaksa Agung hanya akan mengundang kamera.
+* [5 w-1 +b_korban_sumarni] Kirim surat resmi yang lengkap kepada keluarganya, dan buka penyidikan. Kehadiran Jaksa Agung hanya akan mengundang kamera.
 > Surat itu sampai di kamar kos putri Sumarni. Ia membacanya sendirian, di lantai, sampai pagi.
 ! Penyampaian resmi itu benar, tetapi kabar sebesar ini lebih baik disampaikan langsung dengan pendampingan.
 < you: Kalau saya datang, wartawan ikut. Kirim suratnya. Yang lengkap.
 < maya: Selengkap apa pun, Pak, itu tetap kertas.
-* [1 i-3 l-2] Tunda kabar ini sampai Endah tertangkap. Tidak ada gunanya membuka luka lama bila pelakunya belum bisa dihukum.
+* [1 s-3 w-3] Tunda kabar ini sampai Endah tertangkap. Tidak ada gunanya membuka luka lama bila pelakunya belum bisa dihukum.
 > Putri Sumarni baru tahu dua tahun kemudian, dari berita televisi. "Jaksa Agung sudah tahu sejak lama," kata pembaca berita.
 ! Menunda hak keluarga korban atas kebenaran demi kepentingan penyidikan, tanpa alasan yang sah, melanggar hak korban.
 < you: Tunggu sampai kita punya terdakwanya.
@@ -193,8 +193,8 @@ narrator: Di dalam kotak: kerudung, dompet, dan ponsel tua yang sudah mati. Keti
 narrator: Di bawahnya ada balasan, terkirim semenit kemudian: "Siap, Bu. Saya bawakan sarapannya sekalian." Dua puluh enam menit sebelum ledakan.
 ayu: Ibu belum pernah naik mobil dinas. (mengusap layar yang retak dengan ibu jarinya) Pasti ia duduk tegak sekali. Pasti ia tidak berani menyentuh apa-apa.
 ayu: Bu Kajati yang menyuruhnya? Perempuan yang dimakamkan dengan nama orang lain itu?
-? Bagaimana kamu menindaklanjuti pesan itu?
-* [10 i+3 l+2 +b_ponsel_lokasi +sumarni_dipulihkan] Sita dengan persetujuan Ayu, minta data lokasi pengirim pada pukul 05.20, dan ajukan restitusi untuknya.
+? {K} Bagaimana kamu menindaklanjuti pesan itu?
+* [10 w+1 +b_ponsel_lokasi +sumarni_dipulihkan] Sita dengan persetujuan Ayu, minta data lokasi pengirim pada pukul 05.20, dan ajukan restitusi untuknya.
 > Data operator datang tiga minggu kemudian. Ponsel Endah pada pukul 05.20 berada di gedung kantor Kanopi Advisory, Bandar Karya. Endah sendiri, menurut rekaman kamera, sudah di bandara sejak pukul 04.50. Bukan Endah yang mengirim pesan itu.
 ! Barang milik korban yang relevan disita dengan persetujuan dan berita acara. Data lokasi dari operator diperoleh dengan penetapan pengadilan sesuai hukum acara.
 < you: Ponsel ini milikmu, Ayu, jadi kami minta izin dulu. Pak Andi yang menulis tanda terimanya, dan nanti dikembalikan. Pesan itu datang dari ponsel Bu Kajati. Saya belum bilang bahwa Bu Kajati yang mengetiknya.
@@ -205,7 +205,7 @@ ayu: Bu Kajati yang menyuruhnya? Perempuan yang dimakamkan dengan nama orang lai
 ! Isi ponsel penting, tetapi keterangan lokasi pengirim memerlukan data operator yang diperoleh dengan penetapan pengadilan.
 < you: Bawa dulu, Andi. Surat-suratnya menyusul.
 < narrator @ayu: Petugas LPSK menatapmu. Ayu tidak. Ia sudah terbiasa dengan orang kantor yang mengambil sesuatu dan berjanji menyusulkan kertasnya.
-* [5 baru i+1 +sumarni_dipulihkan] Biarkan ponsel itu tetap pada Ayu. Foto pesannya, dan jangan ambil satu-satunya peninggalan ibunya.
+* [5 w+1 baru +sumarni_dipulihkan] Biarkan ponsel itu tetap pada Ayu. Foto pesannya, dan jangan ambil satu-satunya peninggalan ibunya.
 > Ayu memeluk kotak sepatu itu sampai kamu pulang. Di foto, pesannya terbaca jelas, dan tidak seorang pun di pengadilan bisa memastikan dari mana ia dikirim.
 ! Menghormati barang peninggalan korban itu penting. Dengan persetujuan dan tanda terima, ponselnya bisa diperiksa ahli lalu dikembalikan dalam keadaan utuh.
 < ayu: Terima kasih, Pak. (jeda) Tapi kalau ini bisa menunjukkan orangnya, saya lebih suka Bapak membawanya.
@@ -228,17 +228,17 @@ hasan @surat: (tulisan tangan) "Saya tidak melaporkannya. Saya takut pada dua ha
 ratna: Kita tidak bisa menyentuh Varga dan Endah selama Konvensi; mereka kebal untuk tugas resmi. Tapi kekebalan itu tidak melindungi uang, dan tidak melindungi orang-orang yang bekerja untuk mereka tanpa kekebalan.
 you: Jadi yang bisa kita sentuh hanya tangannya. Bukan kepalanya.
 ratna: Tangan juga punya rekening, Pak.
-? Bagaimana kamu menyusun strategi perkara?
-* [10 i+2 l+3 +strategi_berlapis] Berlapis: sidik yang tidak kebal sekarang, blokir asetnya, dan siapkan pencabutan kekebalan bagi sisanya.
+? {D} Bagaimana kamu menyusun strategi perkara?
+* [10 w+1 +strategi_berlapis] Berlapis: sidik yang tidak kebal sekarang, blokir asetnya, dan siapkan pencabutan kekebalan bagi sisanya.
 > Dalam tiga bulan, sebelas operator Kanopi tanpa kekebalan ditetapkan tersangka di tiga negara. Aset senilai dua miliar dolar diblokir. Dan permintaan pencabutan kekebalan Elena Laras dikirim ke komisi persiapan, dengan tembusan ke seratus delapan puluh negara.
 ! Kekebalan fungsional umumnya hanya melindungi perbuatan dalam rangka tugas resmi. Negara dapat meminta pencabutan kekebalan, dan pihak lain tanpa kekebalan tetap dapat diproses.
 < you: Dari bawah ke atas, seperti dulu. Yang menimbang, yang mengantar, yang mencatat, baru yang memerintah. Dan untuk dua orang yang kebal, kirimkan permintaan pencabutan kekebalannya sekarang, supaya ketika semua orang bertanya kita sudah bisa menunjukkan tanggalnya.
-* [5] Tunggu Konvensi selesai. Setelah itu kekebalan mereka berakhir, dan semuanya bisa ditangkap dalam satu malam.
+* [5 s+1] Tunggu Konvensi selesai. Setelah itu kekebalan mereka berakhir, dan semuanya bisa ditangkap dalam satu malam.
 > Kamu menunggu. Kanopi tidak. Dalam lima bulan, mereka memindahkan aset, membeli suara delegasi, dan menyiapkan LUMEN untuk menilai siapa pun yang menghalangi.
 ! Menunggu tanpa langkah memberi lawan waktu. Banyak tindakan hukum tetap dapat diambil terhadap pihak tanpa kekebalan dan terhadap aset.
 < you: Tunggu. Sekali gerak, semuanya kena.
 < ratna: Kalau mereka juga menunggu, Pak. Biasanya mereka tidak.
-* [4 baru l-1] Tangkap Varga dan Endah begitu mereka mendarat. Kekebalan bisa diperdebatkan setelah mereka ditahan.
+* [4 s-1 t+5 baru] Tangkap Varga dan Endah begitu mereka mendarat. Kekebalan bisa diperdebatkan setelah mereka ditahan.
 > Rencana itu sampai ke Menteri Luar Negeri sebelum sampai ke bandara. Ia datang sendiri ke ruanganmu, menutup pintu, lalu meletakkan salinan perjanjian tuan rumah di mejamu. Tanda tanganmu ada di halaman terakhir.
 ! Menahan orang yang memiliki kekebalan melanggar kewajiban internasional dan dapat menggugurkan perkaranya. Yang tidak kebal bisa disidik sekarang, dan pencabutan kekebalan bisa diminta.
 < ratna: Kalau begitu pengacara mereka tidak perlu bekerja, Pak. Kita yang mengerjakannya untuk mereka.
@@ -269,19 +269,19 @@ ibu: (menggigit putus benangnya) Nah. Itu.
 ibu: Semua orang pernah salah jahit, {nama}. Yang Ibu tidak bisa terima, dia tahu salahnya di sebelah mana, dia nangis di kursi yang kamu duduki itu, dia makan nasi Ibu. Terus dia pulang, dan jahitannya tidak dia buka.
 you: Kenapa Ibu tidak pernah bilang kepada saya?
 ibu: Tiap Minggu kamu telepon. "Bu Kajari menyuruh saya membaca sampai habis, Bu. Bu Kajari menyuruh saya menatap orangnya." Ibu pikir, oh, jadi begini caranya dia membayar. Ya sudah. Ibu biarkan dia mencicil.
-? Orang yang kamu kejar pernah memenjarakan bapakmu. Apa yang kamu lakukan dengan tujuh lembar itu besok pagi?
-* [10 i+3 l+1 t-3 +konflik_dilaporkan +b_putusan_karsono] Laporkan tertulis kepada Presiden, dengan putusan itu sebagai lampiran, dan biarkan orang lain menentukan batas peranmu.
+? {A} Orang yang kamu kejar pernah memenjarakan bapakmu. Apa yang kamu lakukan dengan tujuh lembar itu besok pagi?
+* [10 s+4 t-3 +konflik_dilaporkan +b_putusan_karsono] Laporkan tertulis kepada Presiden, dengan putusan itu sebagai lampiran, dan biarkan orang lain menentukan batas peranmu.
 > Presiden mengembalikan notamu dengan pensil: "Anda tetap memimpin. Setiap keputusan tentang dia ditandatangani dua orang, dan yang kedua harus orang yang tidak takut kepada Anda." Kamu tidak perlu berpikir lama. Maya belum pernah takut kepadamu.
 ! UU 30/2014 tentang Administrasi Pemerintahan mewajibkan pejabat yang berpotensi memiliki konflik kepentingan memberitahukannya kepada atasannya. Pemberitahuan itu tidak selalu berarti mundur, tetapi batas perannya ditentukan orang lain.
 < ibu: Nanti orang-orang baca nama bapakmu.
 < you: Iya, Bu. Boleh?
 < ibu: Namanya bagus, kok. Bacanya yang keras.
-* [4 l-3 +konflik_disimpan +b_putusan_karsono] Simpan dulu sampai perkaranya selesai. Kalau Kanopi tahu, setiap langkahmu terhadap Endah akan disebut balas dendam.
+* [4 s-3 +konflik_disimpan +b_putusan_karsono] Simpan dulu sampai perkaranya selesai. Kalau Kanopi tahu, setiap langkahmu terhadap Endah akan disebut balas dendam.
 > Kamu memasukkan putusan itu ke dasar tas dan tidak menceritakannya kepada siapa pun. Di Jenewa, salinan yang sama sudah terpindai sejak bertahun-tahun lalu, sebagai satu dari tujuh juta.
 ! Potensi konflik kepentingan yang disembunyikan tidak hilang. Ia hanya menunggu ditemukan orang yang paling diuntungkan oleh diammu.
 < you: Ini urusan kita, Bu. Bukan urusan kantor.
 < ibu: (tanpa mengangkat muka dari jahitannya) Dia juga dulu bilang begitu.
-* [1 i-5 t+5 l-4 +konflik_disimpan +b_putusan_karsono] Kirim fotonya kepada Nadia malam ini juga. Seluruh negeri harus tahu siapa sebenarnya Endah Larasati.
+* [1 s-3 w-3 t+5 +konflik_disimpan +b_putusan_karsono] Kirim fotonya kepada Nadia malam ini juga. Seluruh negeri harus tahu siapa sebenarnya Endah Larasati.
 > Nadia tidak memuatnya. "Dokumennya asli, Pak. Tapi yang mengirim anaknya, dan anaknya sedang mengejar dia dengan seluruh kantor kejaksaan. Kalau saya muat, kalimat itu harus ikut." Ia menyarankan kamu melapor kepada atasanmu lebih dulu. Kamu tidak membalas.
 ! Membocorkan dokumen perkara pribadi untuk menjatuhkan terduga mencampurkan dendam dengan penegakan hukum, dan memberi pembela alasan sah untuk mempersoalkan semua yang sudah dikerjakan tim.
 < you: Biar semua orang tahu, Bu.
@@ -289,17 +289,17 @@ ibu: Tiap Minggu kamu telepon. "Bu Kajari menyuruh saya membaca sampai habis, Bu
 @time Sore itu
 narrator @ibu: Sore turun ke pohon mangga. Ibu memasukkan benang ke lubang jarum dan baru berhasil pada percobaan ketiga. Dulu sekali jadi. Kamu pura-pura melihat ke luar.
 ibu: Sekarang kamu yang paling tinggi. Ibu mau tanya, jawabnya jangan pakai bahasa kantor. Nama bapakmu itu bisa dibetulkan tidak?
-? Ibu menunggu, jarumnya berhenti di udara. Apa jawabmu?
-* [10 i+2 l+3 +pk_dijanjikan] Bisa. Yang meminta harus Ibu sebagai ahli warisnya, dengan bukti baru, dan saya tidak boleh menyentuhnya.
+? {H} Ibu menunggu, jarumnya berhenti di udara. Apa jawabmu?
+* [10 s+1 w+2 +pk_dijanjikan] Bisa. Yang meminta harus Ibu sebagai ahli warisnya, dengan bukti baru, dan saya tidak boleh menyentuhnya.
 > Ibu mengucapkan "ahli waris" pelan, lalu sekali lagi, seperti mencoba ukurannya. "Buktinya apa?" Buku timbang itu sudah musnah bersama arsip gudang. Yang tersisa hanya ingatan satu orang, dan orang itu menurut catatan negara dikubur di Bandar Karya.
 ! Peninjauan kembali adalah hak terpidana atau ahli warisnya (Pasal 318 KUHAP, UU 20/2025), antara lain bila ada keadaan baru yang, seandainya diketahui waktu sidang, akan menghasilkan putusan lain.
 < you: Kalau saya yang mengurus, orang akan bilang Bapak bersih karena anaknya Jaksa Agung.
 < ibu: Iya. Bapakmu dulu dihukum karena tanda tangan. Jangan dibersihkan pakai tanda tangan juga.
-* [4] Sulit, Bu. Perkaranya sudah terlalu lama, Bapak sudah tidak ada, dan buku timbangnya pasti sudah dimusnahkan.
+* [4 w-2] Sulit, Bu. Perkaranya sudah terlalu lama, Bapak sudah tidak ada, dan buku timbangnya pasti sudah dimusnahkan.
 > "Oh," kata Ibu. Ia melipat putusan itu mengikuti lipatan lamanya. Dua minggu kemudian, pos bantuan hukum di Rengasgede menerima tamu: seorang penjahit hampir delapan puluh tahun, membawa fotokopi, bertanya apa artinya "ahli waris".
 ! Meninggalnya terpidana tidak menutup jalan peninjauan kembali. Ahli warisnya tetap berhak memintanya, dan lamanya waktu bukan alasan untuk menolak lebih dulu.
 < ibu: Itu bahasa kantor, {nama}.
-* [1 i-5 l-3] Bisa, dan cepat. Besok saya perintahkan Kejari Rengasgede membuka lagi berkasnya, sebelum minggu ini habis.
+* [1 s-6] Bisa, dan cepat. Besok saya perintahkan Kejari Rengasgede membuka lagi berkasnya, sebelum minggu ini habis.
 > Hari Senin kamu menelepon. Hari Selasa Ibu yang menelepon. "Ada tiga orang kejaksaan di depan rumah, bawa parsel buah. Ibu suruh pulang. Kamu juga berhenti."
 ! Kejaksaan tidak dapat membatalkan putusan pengadilan; itu wewenang Mahkamah Agung lewat peninjauan kembali. Memakai jabatan untuk perkara keluarga sendiri adalah penyalahgunaan wewenang.
 < you: Satu telepon saja, Bu.
@@ -311,7 +311,7 @@ you: Ditanyai apa, Bu?
 ibu: Ya yang biasa.
 
 // ---------------------------------------------------------------------
-@@ACT 32 | Konvensi | Seratus delapan puluh negara, dan satu pasal yang hanya setengah halaman | Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung
+@@ACT 33 | Konvensi | Seratus delapan puluh negara, dan satu pasal yang hanya setengah halaman | Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung
 @summary Jakarta menjadi tuan rumah Konvensi Integritas Global. Di balik pidato tentang dunia tanpa korupsi, sebuah pasal hendak menempatkan LUMEN di atas pengadilan setiap negara.
 @jenjang ja
 // ---------------------------------------------------------------------
@@ -338,8 +338,8 @@ you: Siapa yang meminta frasa itu dihapus?
 boni: Penasihat senior komisi persiapan. Catatannya di pinggir halaman, tulisan tangan. Kecil, rapi, sedikit miring ke kiri. (menutup map) Menarik, Pak. Orang zaman sekarang jarang menulis tangan.
 narrator: Tanpa frasa itu, Endah dan Varga kebal atas segala perbuatan, termasuk yang terjadi hampir dua belas tahun lalu di Simpang Lima.
 narrator @-: Kamu meminta map itu lagi. Tiga kata di pinggir halaman, dengan pensil: "Terlalu sempit. Longgarkan." Huruf g-nya menutup seperti kait. Kamu hafal kait itu. Dulu ia menulis di pinggir semua berkasmu.
-? Tulisan itu ada di salinan milik Kementerian, dan pensilnya masih bisa dihapus. Apa yang kamu lakukan?
-* [10 i+2 l+1 +tulisan_dicocokkan] Minta Kementerian menyerahkan salinannya secara resmi, dan biarkan ahli mencocokkannya dengan agenda dari Waringin.
+? {K} Tulisan itu ada di salinan milik Kementerian, dan pensilnya masih bisa dihapus. Apa yang kamu lakukan?
+* [10 t-1 +tulisan_dicocokkan] Minta Kementerian menyerahkan salinannya secara resmi, dan biarkan ahli mencocokkannya dengan agenda dari Waringin.
 > Laporan ahli hanya satu halaman. Jarak antarkata sama, tekanan pensil sama, kait huruf g-nya sama. Kamu membacanya sambil berdiri, lalu baru sadar kursimu ada di belakangmu sejak tadi.
 ! Perbandingan tulisan tangan oleh ahli dapat menguatkan identitas penulis. Dokumen organisasi internasional dapat dilindungi kekebalan, jadi yang dipakai adalah salinan milik negara sendiri dan diperoleh secara resmi.
 < boni: Bapak mengenali tulisan ini?
@@ -348,22 +348,22 @@ narrator @-: Kamu meminta map itu lagi. Tiga kata di pinggir halaman, dengan pen
 > Map itu kembali ke rak perundingan. Seminggu kemudian versi barunya diketik ulang, bersih, tanpa satu coretan pun.
 ! Pengetahuan pribadi pejabat bukan alat bukti. Yang dikenali perlu dicatat dan diuji supaya bisa dipakai orang lain.
 < boni: (menerima mapnya kembali) Menarik. Bapak baru saja tidak mengatakan sesuatu.
-* [2 i-2 l-1] Balas di pinggir halaman itu juga, dengan pensil: "Saya masih ingat pelajarannya. Ibu?"
+* [2 s-2] Balas di pinggir halaman itu juga, dengan pensil: "Saya masih ingat pelajarannya. Ibu?"
 > Jawabannya datang dua hari kemudian, di bawah tulisanmu: "Tulisanmu masih miring ke kanan kalau marah." Kamu tidak bisa memasukkannya ke berkas mana pun tanpa menjelaskan kalimat yang pertama.
 ! Berkomunikasi diam-diam dengan orang yang sedang disidik merusak objektivitas dan dapat dianggap memberi peringatan kepadanya.
 < narrator: Pensil itu milik Kementerian. Kamu baru sadar masih membawanya ketika sudah sampai di mobil.
-? Apa pertimbangan hukummu?
-* [10 i+2 l+3 +kekebalan_dibatasi] Tolak perluasannya. Kekebalan hanya untuk tugas resmi, bisa dimintakan pencabutan, dan tidak berlaku surut.
+? {L} Apa pertimbangan hukummu?
+* [10 s+2 t+2 +kekebalan_dibatasi] Tolak perluasannya. Kekebalan hanya untuk tugas resmi, bisa dimintakan pencabutan, dan tidak berlaku surut.
 > Komisi persiapan memprotes selama seminggu, lalu menyerah. Konvensi tetap di Jakarta. Frasa "dalam rangka tugas resmi" tetap ada, dan kamu menyimpan salinan perjanjian itu di laci, di samping agenda Endah.
 ! Kekebalan organisasi internasional dan stafnya umumnya bersifat fungsional. Perluasan kekebalan yang menghapus batas tugas resmi melemahkan penegakan hukum negara tuan rumah.
 < you: Kekebalan itu melindungi pekerjaannya. Orangnya tidak ikut. Kalau besok ada staf mereka menabrak pedagang di jalan depan gedung ini, saya mau pedagang itu tahu pintu mana yang boleh ia ketuk.
 < boni: Saya sampaikan dalam bahasa Prancis, Pak. Penolakan kedengarannya lebih sopan di sana.
-* [5] Serahkan kepada Kementerian Luar Negeri. Kejaksaan cukup mencatat risikonya, supaya tidak dianggap mengganggu tuan rumah.
+* [5 s-1] Serahkan kepada Kementerian Luar Negeri. Kejaksaan cukup mencatat risikonya, supaya tidak dianggap mengganggu tuan rumah.
 > Kementerian memilih jalan tengah: frasa itu dihapus untuk "pimpinan komisi" saja. Pimpinan komisi termasuk Varga, dan penasihat seniornya.
 ! Pertimbangan hukum yang jelas dan tegas membantu pemerintah mengambil keputusan yang melindungi kedaulatan hukum.
 < you: Kejaksaan mencatat risikonya. Keputusannya di Bapak-bapak.
 < boni: Jadi Kejaksaan keberatan, tetapi tidak ingin terlihat keberatan. (menulis satu baris) Menarik.
-* [6 baru l+1] Setujui dengan syarat: daftar penerima kekebalannya diserahkan lebih dulu, lengkap dengan nama dan tugasnya.
+* [6 w+1 baru] Setujui dengan syarat: daftar penerima kekebalannya diserahkan lebih dulu, lengkap dengan nama dan tugasnya.
 > Daftarnya datang: tiga ratus dua belas nama, semuanya dengan tugas "penasihat". Di antaranya ada seorang penata rambut, dua sopir, dan satu nama yang membuatmu meletakkan kertas itu sebentar.
 ! Meminta daftar penerima itu perlu. Yang lebih menentukan adalah batasnya: kekebalan hanya untuk tugas resmi, dan dapat dimintakan pencabutannya.
 < boni: Tiga ratus dua belas penasihat. Saya jadi penasaran siapa yang dinasihati.
@@ -382,8 +382,8 @@ maya [?konflik_dilaporkan]: "…juru tulis gudang yang dinilai berisiko tinggi, 
 maya [!konflik_dilaporkan]: "…juru tulis gudang yang dinilai berisiko tinggi, dalam tiga puluh hari." (menunggu) Kenapa juru tulis gudang, Pak?
 you [!konflik_dilaporkan]: Tidak apa-apa. Lanjutkan.
 narrator @- [?b_lumen_data]: Kamu ingat wajah Presiden Arifin di layar LUMEN di Jenewa. Merah. "Rekomendasi: intervensi."
-? Bagaimana Kejaksaan menyikapi Pasal 9?
-* [10 i+3 l+2 +b_pasal_sembilan +kajian_konstitusi] Kajian untuk Presiden dan DPR: Pasal 9 melanggar praduga tak bersalah. Usulkan penilaian mesin hanya menjadi petunjuk.
+? {P} Bagaimana Kejaksaan menyikapi Pasal 9?
+* [10 s+1 w+2 t+2 +b_pasal_sembilan +kajian_konstitusi] Kajian untuk Presiden dan DPR: Pasal 9 melanggar praduga tak bersalah. Usulkan penilaian mesin hanya menjadi petunjuk.
 > Kajianmu setebal sembilan puluh halaman. Presiden membacanya dengan pensil di tangan dan menggarisbawahi satu kalimat di halaman terakhir: "Hukum yang tidak bisa dikoreksi bukan hukum." Ia mengirim kajian itu kepada delegasi dua puluh negara lain.
 ! Pengesahan perjanjian internasional yang menyangkut kedaulatan negara dilakukan dengan undang-undang melalui persetujuan DPR (UU 24/2000). Kekuasaan kehakiman yang merdeka dan praduga tak bersalah dijamin konstitusi.
 < you: Tulis untuk pembaca yang ingin setuju dengan Pasal 9. Mereka orang baik yang sudah lelah ditipu. Jangan tunjukkan bahwa mereka bodoh. Tunjukkan siapa yang akan mengetuk pintu mereka ketika angkanya keliru.
@@ -392,7 +392,7 @@ narrator @- [?b_lumen_data]: Kamu ingat wajah Presiden Arifin di layar LUMEN di 
 ! Kajian hukum tentang perjanjian yang menyangkut kedaulatan sebaiknya disampaikan sejak dini agar dapat memengaruhi posisi negara.
 < you: Simpan keberatan kita. Kalau Istana bertanya, baru kita jawab.
 < maya: Kalau Istana tidak bertanya?
-* [1 i-3 l-3] Bocorkan draf itu ke media. Rakyat berhak menolak sebelum ada yang menandatanganinya atas nama mereka.
+* [1 s-3] Bocorkan draf itu ke media. Rakyat berhak menolak sebelum ada yang menandatanganinya atas nama mereka.
 > Draf itu viral. Komisi persiapan menyebutnya "draf lama yang sudah diubah" dan menerbitkan versi yang tampak lebih lunak. Isinya sama; kalimatnya lebih panjang.
 ! Membocorkan dokumen perundingan yang bersifat rahasia melanggar kewajiban jabatan dan mudah dibalikkan oleh pihak lawan.
 < you: Biar rakyat yang baca duluan.
@@ -410,24 +410,24 @@ narrator @rizal @layar: Rizal Fahmi. Anggota Komisi Hukum yang dulu menuntut Ars
 maya: Rumah ketiganya atas nama sopirnya, Pak. Sopirnya belum tahu.
 you: Belum tahu?
 maya: Sekarang sudah. (menunjuk ke balik kaca) Ia di ruang tunggu sejak sore. Namanya Pak Asep. Sembilan belas tahun menyetir untuk Rizal, dan baru hari ini membaca bahwa ia punya rumah sembilan miliar dengan kolam renang. Ia bertanya apakah ia harus membayar pajaknya.
-? Pak Asep adalah pemilik di atas kertas, dan malam ini ia seharusnya mengantar Rizal ke hotel. Bagaimana kamu memperlakukannya?
-* [10 i+2 l+1 +sopir_saksi] Periksa sebagai saksi dengan pendamping, jamin keamanannya, dan minta Badan Pemulihan Aset memblokir sertifikatnya malam ini.
+? {H} Pak Asep adalah pemilik di atas kertas, dan malam ini ia seharusnya mengantar Rizal ke hotel. Bagaimana kamu memperlakukannya?
+* [10 w+2 +sopir_saksi] Periksa sebagai saksi dengan pendamping, jamin keamanannya, dan minta Badan Pemulihan Aset memblokir sertifikatnya malam ini.
 > Pak Asep menangis waktu diberi tahu bahwa ia tidak ditahan. Badan Pemulihan Aset memblokir tiga sertifikat sebelum kantor pertanahan tutup. Dua di antaranya, ternyata, juga atas nama orang yang belum tahu.
 ! Orang yang namanya dipinjam belum tentu ikut bersalah; perannya diuji dulu sebagai saksi. Badan Pemulihan Aset menelusuri dan mengamankan asetnya, sementara penyidik mengejar pelakunya.
 < you: Bapak tidak punya rumah itu, Pak Asep. Rumah itu yang meminjam Bapak.
-* [4 l-1] Tetapkan ia tersangka pencucian uang. Namanya tercantum di sertifikat, dan tekanan akan membuatnya bicara.
+* [4 w-2] Tetapkan ia tersangka pencucian uang. Namanya tercantum di sertifikat, dan tekanan akan membuatnya bicara.
 > Ia memang bicara: selama empat jam, tentang anaknya, tentang cicilan motornya, dan tentang lembar kosong yang pernah ia teken. Tidak satu pun dari itu membuatnya bersalah.
 ! Tercantum sebagai pemilik tidak cukup untuk menetapkan tersangka. Harus ada bukti bahwa ia tahu atau patut menduga asal-usul hartanya.
 < maya: Pak, ia minta izin menelepon majikannya. Takut dimarahi karena terlambat.
-* [2 i-3 l-1] Suruh ia tetap mengantar Rizal dengan alat perekam di dasbornya. Tidak ada yang lebih dekat dengan Rizal daripada sopirnya.
+* [2 w-4] Suruh ia tetap mengantar Rizal dengan alat perekam di dasbornya. Tidak ada yang lebih dekat dengan Rizal daripada sopirnya.
 > Tangannya gemetar sepanjang jalan. Rizal bertanya apakah ia sakit. Pertanyaan itu, yang diajukan dengan tulus, adalah satu-satunya isi rekaman yang bisa didengar jelas.
 ! Menyuruh orang yang ketakutan menyadap majikannya tanpa dasar dan tanpa perlindungan membahayakannya, dan hasilnya mudah digugurkan.
 < narrator: Pak Asep merapikan kerah seragamnya sebelum keluar. Ia masih mengira kalian sedang menolongnya.
 maya: Rizal dijadwalkan bertemu "konsultan Corvin" malam ini di hotel delegasi. Konsultannya Lukas Brenner, Pak. Ia kembali sebagai staf komisi persiapan, dengan kekebalan baru.
 @place Hotel Delegasi · Jakarta
 narrator @brenner @layar [?brenner_png]: Brenner pernah dinyatakan persona non grata. Kini ia kembali dengan bendera organisasi internasional. Kekebalan fungsional: untuk tugas resmi. Memberi suap kepada anggota parlemen bukan tugas resmi siapa pun.
-? Bagaimana operasi ini dijalankan?
-* [10 i+3 l+2 t+5 ->7251] Tindak Rizal karena ia tidak kebal. Terhadap Brenner, rekam semuanya dan siapkan pencabutan kekebalannya.
+? {K} Bagaimana operasi ini dijalankan?
+* [10 s+1 t+5 ->7251] Tindak Rizal karena ia tidak kebal. Terhadap Brenner, rekam semuanya dan siapkan pencabutan kekebalannya.
 > Tim mengambil posisi di lantai dua belas hotel delegasi. Kamu menunggu di ruang kendali, dua belas kilometer dari sana. Dua puluh lima tahun lalu, di depan bengkel Jaya Motor, kamu setidaknya bisa melihat pintunya.
 ! Anggota parlemen dapat diproses dalam perkara suap. Kekebalan fungsional pemberi suap tidak menghalangi pemrosesan penerima, dan dapat dimintakan pencabutannya.
 < you: Rizal tidak punya kekebalan apa pun, jadi dia yang kita pegang. Brenner jangan disentuh, seujung jari pun. Yang kita ambil darinya cuma gambarnya, dari tiga sudut, dengan jam di pojoknya.
@@ -436,7 +436,7 @@ narrator @brenner @layar [?brenner_png]: Brenner pernah dinyatakan persona non g
 ! Pemanggilan terbuka sebelum bukti kuat diperoleh memberi kesempatan pihak terkait menyusun cerita dan menghilangkan bukti.
 < you: Terlalu banyak bendera di hotel itu. Panggil Rizal dengan surat, besok pagi.
 < maya: Besok pagi kopernya sudah punya cerita lain, Pak.
-* [1 i-4 t+10 l-4] Tangkap Brenner dan Rizal sekaligus di lobi hotel, di depan kamera. Tidak ada negara yang berani membelanya setelah itu.
+* [1 s-3 t+10] Tangkap Brenner dan Rizal sekaligus di lobi hotel, di depan kamera. Tidak ada negara yang berani membelanya setelah itu.
 > Rizal ditangkap. Brenner menunjukkan kartu kekebalan dan dilepas dalam satu jam. Konvensi mengecam "pelecehan terhadap staf internasional", dan foto penangkapan itu dipakai sebagai bukti bahwa Indonesia tidak layak menjadi tuan rumah.
 ! Kekebalan fungsional harus dihormati sampai dicabut. Penindakan yang mengabaikan hukum internasional merugikan perkara dan posisi negara.
 < you: Dua-duanya, di lobi, sekarang. Saya mau lihat negara mana yang berani membela koper.
@@ -460,8 +460,8 @@ narrator @rizal @layar: Rizal berteriak bahwa ia anggota Komisi Hukum. Ia mengul
 brenner @layar: (mencari kamera di dada Andi, lalu menemukannya) Kita bertemu lagi, Bapak. Saya bilang dulu: di tempat yang lebih besar.
 you: Ini memang tempat yang lebih besar, Tuan Brenner. Kameranya juga lebih banyak.
 andi @layar: (tanpa menoleh ke kamera) Saya berdiri satu meter dari orang ini, Pak. Saya tahu mana yang Bapak mau. Saya menunggu mana yang Bapak perintahkan.
-? Bagaimana Andi harus memperlakukan kedua orang di kamar itu?
-* [10 i+2 l+2 t-2 +b_hibah_delegasi +rizal_ditangkap +brenner_dicabut] Tangkap Rizal, sita kopernya, jangan sentuh Brenner, dan kirim permintaan pencabutan kekebalannya malam ini juga.
+? {B} Bagaimana Andi harus memperlakukan kedua orang di kamar itu?
+* [10 w+1 t-2 +b_hibah_delegasi +rizal_ditangkap +brenner_dicabut] Tangkap Rizal, sita kopernya, jangan sentuh Brenner, dan kirim permintaan pencabutan kekebalannya malam ini juga.
 > Rizal digiring keluar dengan jaket menutupi kepala. Brenner berjalan keluar dengan langkah santai. Tetapi rekaman video suap itu sampai di meja seratus delapan puluh delegasi sebelum fajar. Pukul sepuluh pagi, tiga puluh negara menuntut kekebalan Brenner dicabut.
 ! Dalam tertangkap tangan, penerima suap dapat ditangkap. Terhadap pemilik kekebalan, negara mengumpulkan bukti dan meminta pencabutan melalui jalur yang tersedia.
 < you: Tuan Brenner boleh pergi. Bukakan pintunya, Andi, dan catat jam berapa ia melewatinya. Permintaan pencabutan kekebalannya berangkat sebelum ia sampai di lobi.
@@ -471,7 +471,7 @@ andi @layar: (tanpa menoleh ke kamera) Saya berdiri satu meter dari orang ini, P
 ! Bukti terhadap pemilik kekebalan tetap perlu dikumpulkan dan dipakai untuk meminta pencabutan kekebalan atau penuntutan di negara asalnya.
 < you: Biarkan dia. Jangan ada foto, jangan ada catatan. Satu masalah saja malam ini.
 < narrator @brenner @layar: Brenner mengucapkan terima kasih. Dari semua yang ia ucapkan malam itu, hanya itu yang terdengar tulus.
-* [1 baru i-5 t+10 +b_hibah_delegasi +rizal_ditangkap] Tahan keduanya sampai pagi. Brenner tertangkap tangan, dan kekebalannya bisa diurus sesudah semua orang bangun.
+* [1 s-4 t+10 baru +b_hibah_delegasi +rizal_ditangkap] Tahan keduanya sampai pagi. Brenner tertangkap tangan, dan kekebalannya bisa diurus sesudah semua orang bangun.
 > Brenner duduk di tepi tempat tidur dan meminta waktu untuk menelepon. Pukul lima pagi, sebelas kedutaan mengirim nota protes dengan kalimat pembuka yang sama. Siang itu Konvensi membicarakan hotelmu, dan tidak membicarakan kopernya.
 ! Tertangkap tangan tidak menghapus kekebalan diplomatik. Menahan pemiliknya mengalihkan perhatian dari bukti suapnya sendiri.
 < brenner @layar: (melepas jasnya dan menggantungnya dengan rapi) Anda memang tidak pernah berubah, Bapak. Saya sangat mengandalkannya.
@@ -489,17 +489,17 @@ narrator: Di bawah daftar, satu nama lagi yang kamu kenal: namamu sendiri. 97 da
 you: Kapan saya melamar pekerjaan itu?
 maya: Kelihatannya Bapak sudah diterima.
 arifin: Rakyat bertanya kenapa Jaksa Agung tidak memeriksa Presiden yang "merah". Partai-partai bertanya kenapa saya tidak mundur. Varga mengirim surat: kalau Indonesia meratifikasi, skor saya akan "ditinjau ulang". Apa yang harus saya lakukan?
-? Apa nasihatmu, dan apa sikap Kejaksaan?
-* [10 i+3 l+3 t-2 +skor_ditolak] Skor itu tidak punya kekuatan hukum. Siapa pun diperiksa berdasarkan bukti, dan tolak "kandidatmu" sebagai Kepala Penuntut.
+? {L} Apa nasihatmu, dan apa sikap Kejaksaan?
+* [10 s+2 w+1 t-2 +skor_ditolak] Skor itu tidak punya kekuatan hukum. Siapa pun diperiksa berdasarkan bukti, dan tolak "kandidatmu" sebagai Kepala Penuntut.
 > Konferensi persmu berlangsung empat menit. Kalimat terakhirnya dikutip di dua puluh bahasa: "Di negeri ini, yang menentukan bersalah adalah hakim, bukan angka." Surat Varga kepada Presiden kamu masukkan ke berkas, sebagai bukti percobaan pemerasan.
 ! Penilaian algoritma tidak dapat menggantikan pembuktian di pengadilan. Asas praduga tak bersalah berlaku bagi setiap orang, termasuk kepala negara.
 < you: Bapak Presiden tidak perlu saya bela, dan angka itu tidak perlu saya lawan. Kalau ada buktinya, saya periksa. Kalau yang ada hanya angkanya, itu urusan guru matematika. Soal jabatan yang mereka tawarkan, tolong sampaikan bahwa saya sudah punya pekerjaan.
-* [5] Jangan berkomentar tentang skor itu. Kejaksaan tidak menanggapi penilaian pihak asing, dan diam lebih berwibawa.
+* [5 w-1] Jangan berkomentar tentang skor itu. Kejaksaan tidak menanggapi penilaian pihak asing, dan diam lebih berwibawa.
 > Diammu ditafsirkan dua cara: sebagai keteguhan atau sebagai ketakutan. Kedua tafsiran itu memenuhi media selama seminggu.
 ! Diam dapat dipahami, tetapi ketika penilaian tanpa dasar hukum memengaruhi publik, penjelasan tentang prinsip hukum dapat menenangkan.
 < you: Kita tidak menanggapi. Biarkan reda sendiri.
 < arifin: Air yang tidak diperiksa tidak reda, Bapak. Ia merembes. (menyelipkan pensilnya) Tetapi saya hormati.
-* [0 i-15 END:algoritma_berkuasa] Buka penyelidikan terhadap Presiden. LUMEN belum pernah salah soal pejabat merah, dan publik menunggu keberanianmu.
+* [0 s-15 END:algoritma_berkuasa] Buka penyelidikan terhadap Presiden. LUMEN belum pernah salah soal pejabat merah, dan publik menunggu keberanianmu.
 > Penyelidikan diumumkan sore itu. Presiden mundur seminggu kemudian. Indonesia meratifikasi konvensi tanpa perubahan, dan kamu menjadi Jaksa Agung pertama yang memulai perkara karena perintah mesin.
 ! Membuka penyelidikan semata-mata berdasarkan skor algoritma yang dibangun dari data ilegal melanggar asas praduga tak bersalah dan menyerahkan penegakan hukum kepada pihak asing.
 < you: Kejaksaan membuka penyelidikan sore ini. Tidak ada orang yang di atas angka itu.

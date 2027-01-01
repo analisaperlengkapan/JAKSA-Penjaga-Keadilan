@@ -4,7 +4,7 @@
 // =====================================================================
 
 // ---------------------------------------------------------------------
-@@ACT 14 | Tenda yang Tak Pernah Tiba | Lembah yang tertimbun, dan bantuan yang lengkap di atas kertas | Asisten Tindak Pidana Khusus · Nindya Wira Jaksa · Kejati Nusa Karya
+@@ACT 15 | Tenda yang Tak Pernah Tiba | Lembah yang tertimbun, dan bantuan yang lengkap di atas kertas | Asisten Tindak Pidana Khusus · Nindya Wira Jaksa · Kejati Nusa Karya
 @promote Hampir tiga tahun berpangkat Adi Wira Jaksa, kamu naik menjadi Nindya Wira Jaksa. Jabatanmu tetap Aspidsus Nusa Karya. Perkara berikutnya akan menguji apakah pangkat baru membuatmu lebih berani atau lebih berhati-hati.
 @jenjang aspidsus
 // ---------------------------------------------------------------------
@@ -36,33 +36,33 @@ nadia: Kita bertemu lagi. Saya sekarang di media nasional. Saya sudah dua minggu
 melinda @layar: (di layar ponsel Nadia, konferensi pers) Yayasan kami sudah menyalurkan seribu dua ratus tenda. Mungkin ada kendala distribusi di lapangan. Kami terus memantau dengan cinta.
 you: Mbak Tiara, yang datang bersama kameranya itu apa saja?
 tiara: Mi instan, Pak. Dan orang yang mengajari kami cara mengucapkan terima kasih.
-? Apa langkah pertamamu di Lembah Hijau?
-* [10 i+2 l+2 +b_foto_tiara +bencana_disidik] Amankan dokumen pengadaan dan foto-foto Tiara, tanpa menghambat penyaluran bantuan darurat.
+? {P} Apa langkah pertamamu di Lembah Hijau?
+* [10 w+1 +b_foto_tiara +bencana_disidik] Amankan dokumen pengadaan dan foto-foto Tiara, tanpa menghambat penyaluran bantuan darurat.
 > Tiara menyerahkan kartu memori kameranya dengan berita acara. Kamu juga meminta Pemda segera mendatangkan tenda dari stok darurat provinsi, dan untuk sekali itu, birokrasi bergerak cepat.
 ! Penegakan hukum dalam bencana harus cepat tanpa menghambat penyelamatan korban. Bukti digital dengan metadata asli sangat bernilai untuk membuktikan waktu dan tempat.
 < you: Kartu memorinya saya terima dengan berita acara, Mbak. Tapi sebelum itu, siapa di kabupaten ini yang memegang kunci gudang tenda darurat? Saya mau bicara dengannya sekarang.
-* [5 l+1 +b_foto_tiara] Bantu pengungsi dulu dengan seluruh tim. Penyelidikan bisa menunggu sampai masa darurat dicabut, dan dokumennya tidak ke mana-mana.
+* [5 w+2 +b_foto_tiara] Bantu pengungsi dulu dengan seluruh tim. Penyelidikan bisa menunggu sampai masa darurat dicabut, dan dokumennya tidak ke mana-mana.
 > Kamu membantu mendirikan tenda darurat dari Kejati. Sementara itu, di Bandar Karya, mesin penghancur kertas di sebuah kantor yayasan bekerja lembur.
 ! Empati penting, tetapi dokumen pengadaan rawan dihilangkan. Pengamanan bukti dapat berjalan bersamaan dengan bantuan kemanusiaan.
 < you: Semua turun dulu. Kemeja bisa dicuci.
 < nadia: Siapa yang menjaga kertasnya sementara kalian menjaga orangnya?
-* [2 t+5 l-2] Gelar konferensi pers di posko, dan umumkan bahwa korupsi dana bencana akan dituntut hukuman mati.
+* [2 t+5] Gelar konferensi pers di posko, dan umumkan bahwa korupsi dana bencana akan dituntut hukuman mati.
 > Kerumunan bersorak. Video itu viral. Tiga hari kemudian, pengacara yayasan mengutip pernyataanmu sebagai bukti bahwa jaksa sudah menghakimi sebelum menyelidiki.
 ! Penegak hukum tidak menjanjikan jenis pidana sebelum perkara diperiksa. Pernyataan prematur merusak asas praduga tak bersalah.
 < nadia: Kamu sadar kamera saya menyala?
 < you: Justru itu.
 narrator: Hujan mulai lagi. Seorang anak berlari melewatimu memakai spanduk Kasih Bunda sebagai jas hujan; huruf "K"-nya tepat di punggung.
-? Sebelum kamu pergi, Tiara berbisik: sejak kemarin dua lelaki berompi oranye yayasan terus mengamati tendanya.
-* [10 i+1 l+1 t-2 ->3251] Catat ciri mereka, tinggalkan nomormu kepada Tiara, dan beri tahu polsek setempat.
+? {H} Sebelum kamu pergi, Tiara berbisik: sejak kemarin dua lelaki berompi oranye yayasan terus mengamati tendanya.
+* [10 w+2 t-2 ->3251] Catat ciri mereka, tinggalkan nomormu kepada Tiara, dan beri tahu polsek setempat.
 > Tiara menyimpan nomormu di bawah nama "Om Sayur", supaya tidak ada yang curiga. Di mobil, kamu berkali-kali menoleh ke belakang. Dua rompi oranye itu masih berdiri di tempat yang sama.
 ! Saksi yang menyerahkan bukti penting perlu diperhatikan keselamatannya sejak awal, bukan setelah ada ancaman.
 < you: Simpan nomor ini. Kalau ada apa-apa, jangan menunggu yakin dulu.
-* [4 l-1] Tenangkan Tiara. Rompi oranye itu memang seragam relawan yayasan, dan prasangka bisa merusak kerja sama di posko.
+* [4 w-2] Tenangkan Tiara. Rompi oranye itu memang seragam relawan yayasan, dan prasangka bisa merusak kerja sama di posko.
 > Tiara mengangguk ragu. Malam itu, dua lelaki berompi oranye mendatangi tendanya.
 ! Mengabaikan tanda-tanda intimidasi terhadap saksi dapat berujung pada ancaman yang lebih serius.
 < you: Mereka relawan juga, Mbak.
 < tiara: Rompinya bersih, Pak. Di sini cuma mereka yang rompinya bersih.
-* [5 baru l+1] Tegur kedua orang itu langsung, tanyakan nama dan tugasnya di depan para pengungsi.
+* [5 t+2 baru] Tegur kedua orang itu langsung, tanyakan nama dan tugasnya di depan para pengungsi.
 > Mereka menyebut nama dengan sopan dan menunjukkan kartu relawan yang masih berbau mesin cetak. Setelah kamu pergi, mereka tahu persis siapa yang tadi berbisik kepadamu.
 ! Menegur terang-terangan dapat membuka siapa sumber informasinya. Ciri dan identitas lebih aman dicatat, lalu diteruskan kepada polisi setempat.
 < tiara: (pelan) Sekarang mereka melihat ke sini, Pak.
@@ -81,17 +81,17 @@ maya: Tanda terima bertanggal hari keempat. Data GPS truk pengangkut yang kami m
 maya [?buku_truk]: Cocok dengan buku tulis bergambar beruang itu. Dua puluh tiga hari, tiga puluh satu truk, tidak satu pun tenda. Di hari kelima ia menulis nama anak-anak yang meninggal, pakai pensil warna. Saya berhenti di halaman itu cukup lama, Pak.
 agus: Tujuh anak itu, Pak. Yang terakhir umurnya dua tahun. Saya ada di sana. Saya bilang ke bapaknya, tenda sudah di jalan. Saya bilang begitu karena saya sudah tanda tangan.
 narrator: Di lantai gudang, kardus berisi stiker baru: "Tenda Perkemahan Premium. Cocok untuk Outbound Perusahaan." Di sebelahnya, faktur penjualan ke sebuah resor di pegunungan.
-? Apa simpulanmu dan langkah berikutnya?
-* [10 i+2 t+5 +b_truk_gps +b_tenda_dijual +gudang_disita] Tanda terimanya fiktif. Sita tenda dan faktur, tetapkan penyedia sebagai tersangka, dan nilai peran Agus dari buktinya.
+? {K} Apa simpulanmu dan langkah berikutnya?
+* [10 t+5 +b_truk_gps +b_tenda_dijual +gudang_disita] Tanda terimanya fiktif. Sita tenda dan faktur, tetapkan penyedia sebagai tersangka, dan nilai peran Agus dari buktinya.
 > Tenda-tenda itu disita lalu, atas penetapan pengadilan, segera dimanfaatkan untuk pengungsi yang masih bertahan. Penyediannya ternyata CV Tunas Logistik.
 ! Benda sitaan yang dibutuhkan untuk kepentingan mendesak dapat dimanfaatkan berdasarkan ketentuan dan penetapan yang berwenang. Bukti independen seperti GPS menguji kebenaran dokumen.
 < you: Buka semuanya. Hitung satu per satu. Lalu carikan saya dasar hukum tercepat supaya malam ini juga tenda-tenda ini berhenti menjadi barang bukti dan mulai menjadi tenda.
-* [5 +b_truk_gps] Agus yang menandatangani penerimaan barang yang tidak pernah ada. Tetapkan dia tersangka utama, penyedianya menyusul.
+* [5 w-2 +b_truk_gps] Agus yang menandatangani penerimaan barang yang tidak pernah ada. Tetapkan dia tersangka utama, penyedianya menyusul.
 > Agus ditahan. Ia menangis di ruang pemeriksaan, masih dengan lumpur kering di sela kukunya.
 ! Penanda tangan dokumen fiktif dapat bertanggung jawab, tetapi bukti juga harus diarahkan kepada pihak yang merancang dan menikmati hasilnya.
 < agus: Iya, Pak. Memang tangan saya.
 < narrator: Ia mengulurkan kedua pergelangannya sebelum ada yang meminta.
-* [2 i-1 l-2] Gudang ini milik swasta, dan kerugiannya belum dihitung. Tunggu laporan audit BPK sebelum bertindak.
+* [2 w-2] Gudang ini milik swasta, dan kerugiannya belum dihitung. Tunggu laporan audit BPK sebelum bertindak.
 > Ketika laporan audit terbit empat bulan kemudian, gudang Sungai Lima sudah kosong dan disewa perusahaan lain.
 ! Audit penting untuk menghitung kerugian, tetapi barang bukti yang terlihat jelas perlu segera diamankan.
 < maya: Kalau nanti kosong, Pak?
@@ -121,16 +121,16 @@ you: Tujuh anak meninggal di posko itu, Pak Gubernur.
 gubernur: Saya tahu. Saya yang menandatangani santunannya. Pak Aspidsus, saya memimpin sembilan juta orang. Setiap pagi ada yang meninggal karena sesuatu yang bisa saya kerjakan lebih cepat.
 gubernur: Kalau saya berhenti untuk setiap satu, saya tidak akan sampai ke yang berikutnya. Anda cuma perlu benar. Saya perlu selesai.
 endah @pesan: Gubernur menelepon saya. Saya bilang perkara berjalan sesuai bukti. Kamu jalan terus. Saya di belakangmu.
-? Bagaimana kamu memeriksa Ny. Melinda?
-* [10 i+2 +b_yayasan_tunas +melinda_diperiksa] Periksa resmi sebagai saksi di kantor Kejati, bukan pendopo: penunjukan mitra, rekening yayasan, dan CV Tunas Logistik.
+? {A} Bagaimana kamu memeriksa Ny. Melinda?
+* [10 s+1 t+3 +b_yayasan_tunas +melinda_diperiksa] Periksa resmi sebagai saksi di kantor Kejati, bukan pendopo: penunjukan mitra, rekening yayasan, dan CV Tunas Logistik.
 > Ny. Melinda datang ke Kejati dengan rombongan, lalu masuk ruang pemeriksaan sendirian. Ketika ditanya siapa yang memilih CV Tunas Logistik, ia menjawab, "Teman suami saya merekomendasikan. Pak Wibisono, notaris."
 ! Saksi diperiksa sesuai prosedur dan di tempat yang menjamin kemandirian pemeriksaan. Kedudukan sosial tidak mengubah kewajiban memberi keterangan.
 < you: Surat panggilannya saya kirim ke kantor Ibu, bukan ke pendopo. Di Kejati ada kursi, ada air putih, dan tidak ada gamelan.
-* [4 l+1] Periksa di pendopo sesuai permintaan protokol Gubernur. Tempatnya berbeda, tetapi pertanyaan dan berita acaranya sama.
+* [4 s-1] Periksa di pendopo sesuai permintaan protokol Gubernur. Tempatnya berbeda, tetapi pertanyaan dan berita acaranya sama.
 > Pemeriksaan berlangsung sambil makan siang. Ny. Melinda menjawab setiap pertanyaan dengan senyum dan kalimat yang sudah disiapkan ajudannya.
 ! Pemeriksaan di tempat yang dikendalikan pihak berpengaruh dapat mengurangi kemandirian keterangan saksi.
 < melinda: Saya sudah pesankan ikan bakar. Bapak tidak alergi, kan?
-* [0 i-10 END:tenda_kosong] Gubernur benar soal stabilitas. Hentikan penyelidikan sampai pemulihan bencana selesai dan warga sudah berumah lagi.
+* [0 s-9 END:tenda_kosong] Gubernur benar soal stabilitas. Hentikan penyelidikan sampai pemulihan bencana selesai dan warga sudah berumah lagi.
 > Penyelidikan dihentikan "sementara". Sementara itu menjadi selamanya. Tujuh anak di posko Lembah Hijau tidak pernah mendapatkan namanya di berkas siapa pun.
 ! Menghentikan perkara karena tekanan politik melanggar independensi kejaksaan dan mengkhianati korban.
 < gubernur: Saya selalu bilang ke Kajati, Anda ini orang yang bisa melihat gambar besarnya.
@@ -152,32 +152,32 @@ you: Selain ponsel, apa yang mereka cari?
 tiara @telepon: Tidak bilang. Tapi bantal saya dibelah.
 narrator @-: Di belakang suaranya terdengar hujan di atas terpal. Seorang anak batuk tiga kali, berhenti, lalu tiga kali lagi. Kamu jadi ikut menghitung.
 tiara @telepon: Mereka bilang tahu alamat ibu saya di kota. Pak, saya tidak takut untuk diri saya. Tapi ibu saya tinggal sendirian.
-? Ancaman itu sudah tahu alamat ibunya. Apa yang bisa kamu jamin untuk Tiara malam ini?
-* [10 i+2 l+1 t-5 +tiara_dilindungi] Minta polisi mengamankan Tiara dan ibunya malam ini, ajukan ke LPSK, dan laporkan pengancamannya.
+? {P} Ancaman itu sudah tahu alamat ibunya. Apa yang bisa kamu jamin untuk Tiara malam ini?
+* [10 w+2 t-5 +tiara_dilindungi] Minta polisi mengamankan Tiara dan ibunya malam ini, ajukan ke LPSK, dan laporkan pengancamannya.
 > Patroli polisi tiba sebelum tengah malam. Seminggu kemudian, LPSK menempatkan Tiara dan ibunya di rumah aman. Dua lelaki berompi oranye ditangkap di warung kopi dekat posko.
 ! Saksi dan pelapor yang terancam berhak atas perlindungan. Pengancaman terhadap saksi dapat dipidana tersendiri.
 < you: Alamat ibumu, Tiara. Sekarang. Saya kirim orang ke sana lebih dulu, baru ke kamu. Boleh?
 < tiara @telepon: (menangis) Boleh, Pak. Itu yang mau saya minta dari tadi.
-* [4 l-1] Sarankan Tiara pulang ke kota dan berhenti menjadi relawan sementara. Jauh dari posko, ia jauh dari ancaman.
+* [4 w-2] Sarankan Tiara pulang ke kota dan berhenti menjadi relawan sementara. Jauh dari posko, ia jauh dari ancaman.
 > Tiara pulang dengan bus pertama besok paginya. Posko kehilangan satu-satunya relawan yang mencatat segalanya. Foto-foto berikutnya tidak pernah ada.
 ! Saran untuk menghindar tidak menggantikan perlindungan resmi bagi saksi yang terancam.
 < you: Pulang saja dulu. Temani ibumu.
 < tiara @telepon: Siapa yang nanti menghitung truknya, Pak?
-* [6 baru i+1] Jemput sendiri Tiara malam ini dengan mobil dinas, dan antar ia sampai ke rumah ibunya.
+* [6 w+1 baru] Jemput sendiri Tiara malam ini dengan mobil dinas, dan antar ia sampai ke rumah ibunya.
 > Kamu menyetir lima jam pergi dan lima jam pulang. Ibunya memelukmu di depan pagar. Di seberang jalan, sebuah motor menyala lalu pergi tanpa lampu.
 ! Kepedulian itu baik, tetapi mengantar saksi ke alamat yang sudah diketahui pengancamnya tidak membuatnya aman. Pengamanan perlu dilakukan oleh yang berwenang.
 < tiara: Bapak tidak tidur, ya? Ibu saya juga tidak. Kami bertiga sekarang.
 tiara @telepon: Yang mereka cari itu buku truk saya. Buku tulis, gambar beruang. Dari hari pertama sampai hari ini. (napasnya masih pendek) Saya simpan di ember popok bekas, di tenda bayi. Rompi sebersih itu tidak akan mau membukanya.
-? Buku itu mencatat setiap truk selama dua puluh tiga hari. Siapa yang mengambilnya malam ini?
-* [10 i+2 +buku_truk] Penyidik, disaksikan kepala posko, dengan berita acara. Tiara tidak perlu keluar dari tenda sama sekali.
+? {K} Buku itu mencatat setiap truk selama dua puluh tiga hari. Siapa yang mengambilnya malam ini?
+* [10 +buku_truk] Penyidik, disaksikan kepala posko, dengan berita acara. Tiara tidak perlu keluar dari tenda sama sekali.
 > Buku bergambar beruang itu masuk kantong bukti pukul 23.10, sedikit bau. Kepala posko meneken berita acaranya di atas kardus mi instan.
 ! Catatan yang dibuat saksi pada saat kejadian sangat berharga untuk menguji dokumen resmi. Penyitaan dengan berita acara dan saksi menjaga asal-usulnya, sekaligus menjauhkan pembuatnya dari bahaya.
 < you: Kamu sudah mencatat dua puluh tiga hari, Tiara. Malam ini biar orang lain yang menulis.
-* [5 l-1] Tiara sendiri, dikawal dari jauh. Hanya ia yang tahu letak persisnya, dan orang lain akan mencurigakan.
+* [5 w-2] Tiara sendiri, dikawal dari jauh. Hanya ia yang tahu letak persisnya, dan orang lain akan mencurigakan.
 > Buku itu selamat. Tetapi separuh tenda melihat siapa yang mengambilnya dan dari mana, dan sejak malam itu bidan yang meminjamkan ponsel ikut takut tidur.
 ! Saksi yang baru diancam tidak dipakai untuk mengambil barang bukti. Risikonya bukan hanya untuk dia, tetapi juga untuk orang-orang di sekitarnya.
 < tiara @telepon: Kalau ada yang tanya, saya bilang mau ganti popok, ya, Pak.
-* [2 i-2 l-1] Kamu sendiri. Penginapanmu hanya empat puluh menit dari posko, dan kamu yang paling tahu nilai buku itu.
+* [2 s-1] Kamu sendiri. Penginapanmu hanya empat puluh menit dari posko, dan kamu yang paling tahu nilai buku itu.
 > Kamu pulang basah kuyup dengan buku itu di balik kemeja. Di sidang nanti, pertanyaan pertama tentangnya bukan soal isi, melainkan mengapa ia pernah berada di balik kemeja seorang jaksa.
 ! Jaksa yang mengambil sendiri barang bukti tanpa berita acara menjadikan dirinya saksi dalam perkaranya, dan membuka celah untuk meragukan bukti itu.
 < narrator: Wiper mobilmu menghitung sampai seribu sebelum lampu posko kelihatan.
@@ -213,7 +213,7 @@ narrator @-: Ia mengatakannya tanpa berkedip, seperti menjelaskan hasil laborato
 = ponsel | Ulasan bintang satu di internet | "Antre empat jam, dokternya tidak ada." | tidak | Menarik, tetapi penulisnya tidak dikenal dan tanggalnya berbeda. Keluhan pelayanan bukan bukti klaim palsu.
 = surat-tugas | Piagam "Rumah Sakit Ramah Pasien" | Diberikan tahun lalu oleh sebuah majalah. | tidak | Piagam itu justru akan dipakai pembela. Ia tidak menjawab apa pun tentang klaim.
 ~ Satu yang menunjukkan berkasnya disalin, satu yang membuatnya mustahil, satu yang menunjukkan siapa yang tahu.
-* [10 i+2 l+1 +klaim_terbukti +b_rekam_medis] Palsu, mustahil, dan disengaja.
+* [10 +klaim_terbukti +b_rekam_medis] Palsu, mustahil, dan disengaja.
 > Dokter Anggun membaca notulen itu dua kali. Pada bacaan kedua ia meletakkan tasnya di lantai, seperti orang yang baru sadar pertemuan ini akan lama.
 ! Klaim fiktif kepada program jaminan kesehatan nasional merugikan dana jaminan sosial dan dapat disidik sebagai korupsi. Kesengajaan pimpinan harus dibuktikan tersendiri, tidak cukup dari banyaknya berkas palsu.
 < maya: Pakai data yang lama. (menutup map) Setidaknya mereka hemat kertas, Pak.
@@ -221,7 +221,7 @@ narrator @-: Ia mengatakannya tanpa berkedip, seperti menjelaskan hasil laborato
 > Dokter Anggun menyalahkan bagian rekam medis, lalu bagian rekam medis menyalahkan aplikasinya. Butuh dua bulan lagi untuk sampai kembali ke meja direksi.
 ! Membuktikan perbuatannya tanpa membuktikan siapa yang mengetahuinya sering berakhir pada pegawai paling bawah.
 < anggun: Aplikasi kami memang sudah tua, Pak. Saya juga sering mengeluh.
-* [2 l-1] Yang kamu pilih membuktikan rumah sakit itu megah, bukan curang.
+* [2] Yang kamu pilih membuktikan rumah sakit itu megah, bukan curang.
 > Pengacaranya berterima kasih atas foto lobi yang bagus itu dan meminta salinannya untuk brosur. Maya menahan napas sampai orang itu keluar.
 ! Bukti harus menjawab unsur pasalnya: perbuatan curang, kerugian negara, dan kesengajaan. Kesan tentang kemewahan bukan salah satunya.
 < maya: Kita mulai lagi dari rekam medisnya ya, Pak.
@@ -229,16 +229,16 @@ narrator @-: Ia mengatakannya tanpa berkedip, seperti menjelaskan hasil laborato
 @time Esok harinya
 maya: Badan penyelenggaranya mau memutus kerja sama dengan rumah sakit itu besok pagi, Pak. Secara aturan boleh.
 maya: Masalahnya, itu satu-satunya rumah sakit dengan mesin cuci darah di tiga kabupaten. Enam puluh pasien. Jadwalnya dua kali seminggu. Yang ini sungguhan semua.
-? Rumah sakit yang curang itu juga yang mencuci darah enam puluh orang. Apa yang kamu minta?
-* [5] Biarkan kerja samanya diputus sesuai aturan. Urusan pelayanan kesehatan ada pada dinasnya, bukan pada kejaksaan.
+? {P} Rumah sakit yang curang itu juga yang mencuci darah enam puluh orang. Apa yang kamu minta?
+* [5 w-3] Biarkan kerja samanya diputus sesuai aturan. Urusan pelayanan kesehatan ada pada dinasnya, bukan pada kejaksaan.
 > Kerja samanya putus hari Rabu. Dinas kesehatan menemukan tempat untuk empat puluh satu pasien. Sembilan belas lainnya menempuh tujuh jam perjalanan dua kali seminggu, sampai tinggal empat belas.
 ! Pemutusan kerja sama memang kewenangan badan penyelenggara. Tetapi penegak hukum yang mengetahui akibatnya perlu menyampaikannya sebelum keputusan diambil.
 < maya: Yang fiktif dua ratus dua belas, Pak. Yang sungguhan enam puluh. Kita cuma ribut soal yang fiktif.
-* [10 i+1 l+2 +cuci_darah_jalan] Sidik direksinya dan kejar uangnya, tetapi minta layanan cuci darah tetap berjalan di bawah pengawasan sampai ada penggantinya.
+* [10 w+3 t+1 +cuci_darah_jalan] Sidik direksinya dan kejar uangnya, tetapi minta layanan cuci darah tetap berjalan di bawah pengawasan sampai ada penggantinya.
 > Dinas kesehatan menempatkan dua orang di ruang cuci darah, dan setiap tagihannya diperiksa dengan pasien yang benar-benar berbaring di sana. Direksinya diganti. Mesinnya tidak pernah berhenti.
 ! Penyidikan terhadap pengurus tidak harus menghentikan layanan bagi masyarakat. Koordinasi dengan badan penyelenggara dan dinas kesehatan menjaga kedua-duanya.
 < you: Yang mencuri itu direksinya, Maya. Mesinnya tidak ikut rapat.
-* [1 i-3 l-1] Minta rumah sakit mengembalikan uangnya dulu. Kalau sudah lunas, perkaranya bisa dianggap selesai dan pelayanannya tidak terganggu.
+* [1 s-3] Minta rumah sakit mengembalikan uangnya dulu. Kalau sudah lunas, perkaranya bisa dianggap selesai dan pelayanannya tidak terganggu.
 > Uangnya kembali dalam seminggu. Tiga bulan kemudian, rumah sakit yang sama menagih seratus sembilan puluh operasi hernia.
 ! Pasal 4 UU Tipikor: pengembalian kerugian negara tidak menghapus pidananya, hanya dapat menjadi hal yang meringankan.
 < anggun: Kami sangat menghargai pengertian Bapak. Sangat.
@@ -258,7 +258,7 @@ narrator @- [?melinda_diperiksa]: Ny. Melinda sudah bersaksi pagi tadi, berbaju 
 theo: (berdiri, dengan toga yang masih kelihatan lebih mahal) Yang Mulia, sebelum Penuntut Umum menuntut, izinkan saya mengingatkan keadaannya. Jalan putus. Hujan belum berhenti. Orang menggali dengan tangan. Di hari seperti itu siapa yang sempat membaca aturan pengadaan? Klien saya bergerak cepat, dan sekarang kecepatannya dihukum.
 ?d [Hari-hari darurat] Theo berlindung di balik keadaan darurat. Apa jawabanmu?
 ~ siasat: Memakai bencana sebagai pelindung | Aturan pengadaan memang longgar dalam keadaan darurat. Theo ingin kelonggaran itu mencakup barang yang tidak pernah sampai.
-* [2 #gertak l-1] Katakan bahwa berlindung di balik bencana lebih hina daripada korupsinya sendiri, dan ia tahu itu.
+* [2 w-1 #gertak] Katakan bahwa berlindung di balik bencana lebih hina daripada korupsinya sendiri, dan ia tahu itu.
 > Di luar, massa bersorak, seolah mendengarmu. Hakim ketua menunggu sorak itu selesai, lalu memintamu menjawab dalilnya.
 ! Kemarahan publik bukan jawaban hukum. Hakim menilai apakah dalil lawan dibantah, bukan seberapa keras.
 < theo: Saya ikut mendengarkan, Yang Mulia. Dalilnya belum lewat.
@@ -266,7 +266,7 @@ theo: (berdiri, dengan toga yang masih kelihatan lebih mahal) Yang Mulia, sebelu
 > Hakim anggota mencatat nomor peraturannya. Theo mengakui pencatatan kliennya buruk sekali, dan bertanya apakah tulisan tangan yang jelek termasuk korupsi.
 ! Pengadaan darurat memang diatur tersendiri, dengan prosedur yang lebih ringkas dan pertanggungjawaban yang tetap wajib. Yang belum terjawab adalah kaitannya dengan barang yang hilang.
 < theo: Administrasi, Yang Mulia. Saya merasa pernah mengucapkan kata ini kepada Saudara Penuntut Umum.
-* [10 #logika i+1] Darurat boleh memotong antrean surat. Ia tidak boleh memotong jumlah tenda.
+* [10 #logika] Darurat boleh memotong antrean surat. Ia tidak boleh memotong jumlah tenda.
 > Ruangan hening sebentar. Hakim ketua menulis kalimat itu utuh, sampai titiknya.
 ! Keadaan darurat membenarkan prosedur yang dipercepat, bukan barang yang dibayar tetapi tidak diserahkan. Memisahkan cara dari hasilnya menutup dalil itu.
 < you: Kalau tendanya sampai tanpa surat selembar pun, Yang Mulia, saya tidak akan berdiri di sini.
@@ -280,7 +280,7 @@ theo: Tendanya ada, Yang Mulia. Masih terbungkus, di gudang. Kalau niatnya jahat
 = stetoskop | Catatan petugas kesehatan | Tujuh anak, radang paru. | tidak | Ini tentang akibatnya. Yang sedang dibahas adalah ke mana tendanya akan pergi.
 ~ Barang yang tertahan menunggu. Cari tanda bahwa yang ini tidak sedang menunggu.
 ~ siasat: Alasan yang separuhnya benar | Longsornya ada, tanggalnya cocok, dan gudangnya memang penuh. Yang harus dibantah hanya satu kata: "tertahan".
-* [10 i+1 +b_hari_keenam] Namanya sudah diganti, dan sebagian sudah dijual.
+* [10 +b_hari_keenam] Namanya sudah diganti, dan sebagian sudah dijual.
 > Hakim ketua meminta tanggal faktur itu dibacakan. Hari keenam. Lalu ia meminta satu hal lagi dibacakan, tanpa menjelaskan alasannya: tanggal kematian anak yang pertama. Hari ketujuh.
 ! Niat pelaku dibaca dari perlakuannya terhadap barang. Mengganti label dan menjualnya menunjukkan barang itu tidak lagi dimaksudkan untuk korban bencana.
 < you: Gunungnya memang tidak bisa minggir, Yang Mulia. Tendanya bisa.
@@ -288,18 +288,18 @@ theo: Tendanya ada, Yang Mulia. Masih terbungkus, di gudang. Kalau niatnya jahat
 > Theo menerima yang satu dengan dahi berkerut, dan yang lain dengan dua tangan.
 ! Bukti yang cocok dengan cerita lawan akan dipakai lawan. Uji setiap bukti dengan pertanyaan: apakah ini juga benar kalau ia tidak bersalah?
 < theo: Yang ini akan saya kutip dalam pembelaan. Terima kasih.
-* [2 l-1] Keduanya cocok dengan cerita Theo.
+* [2] Keduanya cocok dengan cerita Theo.
 > "Persis seperti yang saya sampaikan," kata Theo. Ia bahkan meminta salinannya.
 ! Bukti yang benar di tempat yang salah memperkuat lawan. Yang dicari adalah perbuatan yang hanya masuk akal kalau ia berniat menjualnya.
 < theo: Saudara Penuntut Umum membela klien saya lebih baik daripada saya.
 theo: (suaranya turun, dan kali ini sepertinya sungguh-sungguh) Tujuh anak itu. Saya punya anak juga, Yang Mulia. Tetapi dokter menulis radang paru. Klien saya bukan virus. Jangan letakkan tujuh peti di atas meja ini hanya supaya tuntutannya terasa ringan.
 ?d [Tujuh peti] Theo berkata kematian itu bukan perbuatan kliennya. Apa jawabanmu?
 ~ siasat: Membantah tuduhan yang tidak pernah kamu ajukan | Kamu tidak mendakwakan pembunuhan. Kalau kamu terpancing membuktikannya, kamu akan kalah di tempat yang tidak perlu.
-* [10 #akui i+2] Betul, itu tidak didakwakan. Yang didakwakan: tiga belas malam hujan, tendanya ada di gudang.
+* [10 s+1 #akui] Betul, itu tidak didakwakan. Yang didakwakan: tiga belas malam hujan, tendanya ada di gudang.
 > Di bangku ketiga, seorang bapak mengangguk sangat pelan. Theo duduk tanpa menambahkan apa-apa, dan tidak membuka catatannya lagi sampai giliran berikutnya.
 ! Penuntut umum hanya boleh membuktikan yang didakwakan. Akibat bagi korban dapat dikemukakan sebagai hal yang memberatkan tanpa menyebutnya sebagai sebab kematian yang belum dibuktikan.
 < you: Saya tidak tahu apakah tenda itu akan menyelamatkan mereka, Yang Mulia. Tidak ada yang tahu. Itulah yang diambil dari orang tuanya.
-* [1 #rasa l-1] Katakan bahwa secara moral kliennya telah membunuh tujuh anak, apa pun yang ditulis dokter.
+* [1 #rasa] Katakan bahwa secara moral kliennya telah membunuh tujuh anak, apa pun yang ditulis dokter.
 > Seorang ibu di bangku ketiga menutup wajah. Hakim ketua memintamu menarik kata itu, dan kamu menariknya, di depan dia.
 ! Menuduhkan sesuatu yang tidak didakwakan melanggar hak terdakwa dan melukai keluarga korban untuk kedua kalinya.
 < hakim: Penuntut Umum. Kata itu tidak ada di surat dakwaan Saudara.
@@ -314,7 +314,7 @@ theo: Izinkan saya menyimpulkan. Klien saya pengusaha kecil yang menolong. Semua
 > Kamu menunjukkan mutasi rekeningnya. Theo menyebutnya "biaya operasional", dan hakim anggota mulai menghitung sendiri, lama.
 ! Keuntungan bisa dibantah dengan rekening, tetapi perlu waktu. Ada kalimat yang membantah dirinya sendiri tanpa bukti tambahan.
 < theo: Bensin, Yang Mulia. Gudang. Racun tikus.
-* [10 l+1] Sisa yang belum terkirim pun ia rawat baik-baik di gudang.
+* [10] Sisa yang belum terkirim pun ia rawat baik-baik di gudang.
 > Kamu hanya mengulang kata "sisa". Hakim ketua membaca catatannya sendiri, menemukan kalimat "semua tenda sudah ia kirim", dan memandang Theo dari atas kacamatanya. Theo membalas pandangan itu dengan hormat yang luar biasa.
 ! Keterangan yang bertentangan dalam satu pembelaan menurunkan kepercayaan terhadap semuanya.
 < you: Kalau semuanya sudah dikirim, Yang Mulia, yang bebas tikus itu apa?
@@ -330,11 +330,11 @@ hakim: Penuntut umum. Saudara mendengar suara itu. Kami juga. Majelis ingin tahu
 > Hakim ketua mengangguk. Jawaban yang benar, dari buku yang benar. Di bangku ketiga, seorang bapak menunduk memandang tangannya.
 ! Secara hukum tepat. Tetapi penuntut umum juga mewakili masyarakat, dan perlu bisa menjelaskan kepada mereka mengapa hasilnya berbeda dari yang mereka minta.
 < hakim: Lalu mereka akan mendapat jawaban dari siapa?
-* [2 #gertak] Ya, Yang Mulia. Jaksa mewakili rakyat, dan rakyat sedang berbicara di depan gedung ini.
+* [2 w-1 #gertak] Ya, Yang Mulia. Jaksa mewakili rakyat, dan rakyat sedang berbicara di depan gedung ini.
 > Sorak di luar mengeras, kebetulan sekali. Ketiga hakim saling memandang. "Besok mungkin mereka meneriakkan nama Saudara," kata yang paling tua.
 ! Penuntut umum mewakili kepentingan umum menurut hukum, bukan keinginan orang yang paling keras hari itu.
 < theo: Saya tidak punya tambahan, Yang Mulia. Sudah cukup.
-* [10 #akui i+1 l+1] Saya mendengarnya, Yang Mulia. Saya berutang alasan kepada mereka, bukan angka.
+* [10 s+1 #akui] Saya mendengarnya, Yang Mulia. Saya berutang alasan kepada mereka, bukan angka.
 > Hakim ketua menutup catatannya. "Majelis menunggu alasannya," katanya. Di luar, drum itu masih berbunyi. Di dalam, entah kenapa, terdengar lebih jauh.
 ! Keterbukaan terhadap publik dan keterikatan pada undang-undang bisa berjalan bersama. Yang diberikan kepada masyarakat adalah penjelasan yang jujur, bukan hukuman yang mereka pesan.
 < you: Kalau mereka tetap marah sesudah mendengarnya, itu hak mereka. Kalau saya takut mereka marah, itu masalah saya.
@@ -347,22 +347,22 @@ narrator: Anggota DPRD menelepon. Tokoh agama menelepon. Grup percakapan keluarg
 maya: Pak, kerugian negara Rp112 miliar. Tujuh anak meninggal di posko. Publik ingin darah. Tapi pasal korupsi dalam KUHP baru tidak mencantumkan pidana mati, dan ancaman "keadaan tertentu" di UU Tipikor masih diperdebatkan setelah KUHP baru berlaku.
 narrator: Di antara tumpukan map ada sepucuk surat dengan huruf besar-besar, ditulis seorang bapak dari Lembah Hijau. Anaknya yang berumur dua tahun. Suratnya tidak meminta siapa pun dihukum mati. Ia bertanya apakah nama anaknya akan disebut di ruang sidang.
 endah: Ingat, {nama}. Jaksa yang menuntut untuk tepuk tangan suatu hari akan menuntut untuk ditelepon.
-? Apa yang kamu tuntut?
-* [10 i+3 l+2 ?b_tenda_dijual +tuntutan_berat_sah +restitusi_bencana] Penjara yang berat, denda, uang pengganti, dan perampasan aset. Nyatakan terbuka bahwa jaksa terikat asas legalitas.
+? {K} Apa yang kamu tuntut?
+* [10 s+1 w+1 ?b_tenda_dijual +tuntutan_berat_sah +restitusi_bencana] Penjara yang berat, denda, uang pengganti, dan perampasan aset. Nyatakan terbuka bahwa jaksa terikat asas legalitas.
 > Ruang sidang hening ketika kamu membacakan alasan mengapa tuntutanmu bukan pidana mati. Lalu majelis menjatuhkan pidana berat sesuai tuntutanmu. Di luar, sebagian massa mengecammu. Sebagian lagi, para orang tua dari Lembah Hijau, menunggu untuk menyalamimu.
 ! Asas legalitas mengikat penuntut umum: hanya pidana yang diancamkan undang-undang yang boleh dituntut. Bila undang-undang berubah, berlaku aturan yang paling menguntungkan terdakwa. Pemulihan kerugian dan korban tetap dapat dituntut maksimal.
 < you: (membaca tuntutan) Yang Mulia, sebelum sampai pada pasal, izinkan kami membacakan tujuh nama.
 < narrator: Kamu membacanya pelan-pelan. Di bangku ketiga, seorang bapak berdiri ketika nama anaknya disebut, dan ia tetap berdiri sampai kamu selesai.
-* [3 t+5 +tuntutan_mati] Pidana mati. Keadaan bencana cukup menjadi dasarnya, publik mendukung, dan biar hakim yang menilai syaratnya.
+* [3 s-1 t+5 +tuntutan_mati] Pidana mati. Keadaan bencana cukup menjadi dasarnya, publik mendukung, dan biar hakim yang menilai syaratnya.
 > Tuntutanmu menjadi berita utama nasional. Majelis menolaknya dengan pertimbangan panjang tentang asas legalitas. Putusan banding menggunakan pertimbangan yang sama, kali ini sambil menegur penuntut umum.
 ! Penuntut umum tidak boleh menuntut pidana yang dasar hukumnya tidak pasti demi tekanan publik. Tuntutan yang tidak berdasar mudah ditolak dan melemahkan wibawa penuntutan.
 < narrator: Teriakan di luar menembus kaca ketika dua kata itu kamu ucapkan. Hakim ketua menulis sesuatu, pendek sekali, dan tidak mengangkat kepala.
-* [2 i-1 l-1] Tuntut ringan saja, karena terdakwa kooperatif sejak awal dan sudah mengembalikan sebagian uangnya.
+* [2 s-3 w-2] Tuntut ringan saja, karena terdakwa kooperatif sejak awal dan sudah mengembalikan sebagian uangnya.
 > Terdakwa divonis lima tahun. Orang tua dari Lembah Hijau meninggalkan ruang sidang sebelum putusan selesai dibacakan.
 ! Pengembalian kerugian dapat dipertimbangkan, tetapi tidak menghapus pidana dan tidak boleh membuat tuntutan tidak sebanding dengan akibat perbuatan.
 < maya: Pak, bapak-bapak dari Lembah Hijau duduk di bangku ketiga.
 < you: Saya lihat.
-* [6 baru l+1 +tuntutan_berat_sah] Penjara yang berat, tanpa uang pengganti. Soal uangnya bisa digugat secara perdata nanti, supaya sidangnya lekas selesai.
+* [6 baru +tuntutan_berat_sah] Penjara yang berat, tanpa uang pengganti. Soal uangnya bisa digugat secara perdata nanti, supaya sidangnya lekas selesai.
 > Majelis menjatuhkan pidana berat. Gugatan perdatanya didaftarkan empat bulan kemudian. Pada saat itu rumah, mobil, dan perahu terdakwa sudah atas nama tiga keponakan.
 ! Uang pengganti dan perampasan aset sebaiknya dituntut bersama pidana pokoknya, selama asetnya masih bisa disita. Menundanya memberi waktu untuk memindahkannya.
 < maya: Perahunya juga, Pak. Padahal ia tidak bisa berenang.
@@ -389,8 +389,8 @@ maya: Peta 214 akar itu bagaimana, Pak? Kalau Bapak pergi, siapa yang hafal gari
 narrator [?klaim_terbukti]: Lewat pintu yang terbuka kamu mendengar suara dari televisi pos jaga: sidang pertama Dokter Anggun Prameswari. Dengan sabar ia menjelaskan kepada hakim bahwa tidak ada pasien yang dirugikan.
 narrator [?cuci_darah_jalan]: Di dindingmu ada kartu ucapan dengan enam puluh tanda tangan. Di bawahnya seseorang menulis jadwal cuci darah berikutnya, seolah kamu perlu tahu bahwa jadwal itu masih ada.
 narrator: Di mejamu, bagan Jaringan Tunas penuh catatan tangan yang hanya bisa kamu baca sendiri. Kamu baru sadar betapa berbahayanya itu.
-? Aspidsus penggantimu tiba lusa. Bagaimana kamu menyerahkan perkara Tunas?
-* [10 i+1 l+2 t-2 +serah_tunas] Tulis ulang semua catatanmu menjadi memori serah terima, gelar bersama penggantimu, dan pastikan Maya tetap di tim.
+? {A} Aspidsus penggantimu tiba lusa. Bagaimana kamu menyerahkan perkara Tunas?
+* [10 w+1 t-2 +serah_tunas] Tulis ulang semua catatanmu menjadi memori serah terima, gelar bersama penggantimu, dan pastikan Maya tetap di tim.
 > Butuh dua malam. Pada halaman ke-31 kamu menemukan satu garis yang salah kamu tarik sejak tahun lalu. Maya memperbaikinya sebelum tintanya kering. "Untung Bapak dipindah," katanya, dan kali itu ia tersenyum.
 ! Perkara adalah milik lembaga, bukan milik jaksanya. Memori serah terima yang lengkap menjaga kesinambungan penyidikan ketika pejabatnya dimutasi.
 < you: Kalau perkara ini cuma bisa dibaca oleh saya, Bu Maya, berarti ini belum berkas. Ini masih catatan harian.
@@ -399,7 +399,7 @@ narrator: Di mejamu, bagan Jaringan Tunas penuh catatan tangan yang hanya bisa k
 ! Mengandalkan ingatan pejabat lama membuat perkara rapuh. Serah terima harus bisa dipahami tanpa kehadiran orang yang menyerahkannya.
 < maya: Telepon Bapak ada sinyalnya di sana?
 < you: Kadang-kadang.
-* [3 i-1 l-2] Bawa salinan lengkap bagannya ke Sagara. Perkara ini terlalu penting untuk ditinggalkan kepada orang yang belum kamu kenal.
+* [3 s-3] Bawa salinan lengkap bagannya ke Sagara. Perkara ini terlalu penting untuk ditinggalkan kepada orang yang belum kamu kenal.
 > Salinan itu ikut terbang dua hari melintasi laut, tanpa berita acara. Seandainya koper itu hilang, dua ratus empat belas nama ikut hilang bersamanya.
 ! Dokumen penyidikan tidak dibawa pindah tanpa dasar dan pencatatan. Kerahasiaan dan rantai penguasaan bukti berlaku juga bagi pejabat yang menyusunnya.
 < maya: Bapak membawa bagannya?
@@ -408,13 +408,13 @@ narrator: Di mejamu, bagan Jaringan Tunas penuh catatan tangan yang hanya bisa k
 < you: Sekarang, kamu.
 @place -
 narrator: Tehnya sudah dingin. Endah menggeser salah satu cangkir sampai pegangannya sejajar dengan yang lain. Kamu baru pertama kali melihat tangannya tidak setenang suaranya.
-? Endah meletakkan SK itu di antara dua cangkir. "Kamu masih bisa mengajukan keberatan. Ada yang melakukannya. Tidak ada yang menghukum mereka. Mereka hanya tidak pernah ditanya lagi."
-* [10 l+2 i+1 ->3601] Berangkat. Kamu bersumpah bersedia ditempatkan di mana saja, bukan di mana kamu merasa nyaman.
+? {L} Endah meletakkan SK itu di antara dua cangkir. "Kamu masih bisa mengajukan keberatan. Ada yang melakukannya. Tidak ada yang menghukum mereka. Mereka hanya tidak pernah ditanya lagi."
+* [10 s+2 ->3601] Berangkat. Kamu bersumpah bersedia ditempatkan di mana saja, bukan di mana kamu merasa nyaman.
 > Endah mengantarmu sampai lift, sesuatu yang belum pernah ia lakukan. "Di laut, perhatikan apa yang tidak ada," katanya sebelum pintu menutup. Kamu baru memahami kalimat itu lima bulan kemudian.
 ! Jaksa bersedia ditempatkan di seluruh wilayah Republik Indonesia. Promosi ke jabatan pimpinan lazim disertai perpindahan provinsi untuk memperluas pengalaman dan mencegah kedekatan yang terlalu lama dengan satu daerah.
 < you: Dua hari perjalanan, Bu. Ibu saya pasti menyuruh saya bawa minyak angin.
 < endah: Bawa dua botol.
-* [3 l-2 END:setia_di_lantai_tujuh] Ajukan keberatan. Perkara Tunas belum selesai, dan tidak ada orang lain di gedung ini yang memahaminya sepertimu.
+* [3 s-1 END:setia_di_lantai_tujuh] Ajukan keberatan. Perkara Tunas belum selesai, dan tidak ada orang lain di gedung ini yang memahaminya sepertimu.
 > Keberatanmu dikabulkan tanpa pertanyaan. Endah menerima tembusannya, membacanya, lalu melipatnya menjadi dua. "Baik," katanya. Hanya itu.
 ! Keberatan atas mutasi boleh disampaikan, tetapi menganggap diri tak tergantikan melemahkan lembaga dan menutup jalan karier.
 < you: Saya belum selesai di sini, Bu.

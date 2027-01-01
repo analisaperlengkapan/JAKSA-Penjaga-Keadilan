@@ -40,7 +40,19 @@ const data = {
   acts: [],
   chapters: [],
   endings: [],
-  callbacks: []
+  callbacks: [],
+  // Nilai dasar Kejaksaan "Trapsila Adhyaksa BerAKHLAK" (Instruksi Jaksa Agung 3/2023), dikelompokkan
+  // menurut Tri Krama Adhyaksa. Setiap keputusan menguji satu di antaranya.
+  values: [
+    { key: 'A', name: 'Akuntabel', krama: 'satya', desc: 'Jujur, bertanggung jawab, dan tidak menyalahgunakan wewenang.' },
+    { key: 'L', name: 'Loyal', krama: 'satya', desc: 'Setia pada konstitusi, sumpah, dan rahasia jabatan.' },
+    { key: 'K', name: 'Kompeten', krama: 'adhi', desc: 'Menguasai hukum dan pembuktian, dan mengerjakannya sebaik mungkin.' },
+    { key: 'D', name: 'Adaptif', krama: 'adhi', desc: 'Cepat membaca keadaan dan bertindak sebelum terlambat.' },
+    { key: 'P', name: 'Berorientasi Pelayanan', krama: 'wicaksana', desc: 'Bekerja untuk orang yang mencari keadilan.' },
+    { key: 'H', name: 'Harmonis', krama: 'wicaksana', desc: 'Menghargai setiap orang, siapa pun dia.' },
+    { key: 'B', name: 'Kolaboratif', krama: 'wicaksana', desc: 'Melibatkan orang dan lembaga yang tepat.' }
+  ],
+  tested: {}
 };
 
 // "Istilah @1101" -> ['Istilah', 1101]
@@ -80,7 +92,7 @@ function parseCondToken(tok, cond, where) {
     return true;
   }
   if ((m = tok.match(/^!([a-z0-9_]+)$/))) { cond.none.push(m[1]); return true; }
-  if ((m = tok.match(/^([ILTP])(>=|<=|>|<)(-?\d+(?:\.\d+)?)$/))) {
+  if ((m = tok.match(/^([SWATP])(>=|<=|>|<)(-?\d+(?:\.\d+)?)$/))) {
     const key = m[1];
     let val = parseFloat(m[3]);
     const op = m[2];
@@ -151,8 +163,8 @@ function parseOption(line, where) {
     if (tok === 'baru') { Object.defineProperty(opt, '_added', { value: true, enumerable: false }); return; }
     // "#bukti": cara berargumen, hanya untuk sesi debat.
     if ((r = tok.match(/^#([a-z]+)$/))) { if (TACTICS[r[1]]) opt.tactic = TACTICS[r[1]]; else fail(where, `cara berargumen tidak dikenal "${r[1]}"`); return; }
-    if ((r = tok.match(/^([ilt])([+-]\d+)$/))) {
-      const key = { i: 'integrity', l: 'leadership', t: 'threat' }[r[1]];
+    if ((r = tok.match(/^([swt])([+-]\d+)$/))) {
+      const key = { s: 'satya', w: 'wicaksana', t: 'threat' }[r[1]];
       opt[key] = parseInt(r[2], 10);
       return;
     }
@@ -305,7 +317,7 @@ function parseFile(file) {
     if ((m = line.match(/^@@SAGA\s+(.+)$/))) {
       closeAll();
       const [num, title, difficulty, blurb] = m[1].split('|').map((s) => s.trim());
-      saga = { number: parseInt(num, 10), title, difficulty, blurb, start: null, stats: { integrity: 60, leadership: 50, threat: 10 }, flags: [] };
+      saga = { number: parseInt(num, 10), title, difficulty, blurb, start: null, stats: { satya: 60, wicaksana: 50, threat: 10 }, flags: [] };
       data.sagas.push(saga);
       sagaCtx = saga;
       return;
@@ -352,9 +364,9 @@ function parseFile(file) {
       if ((m = line.match(/^@start\s+(\d+)$/))) { saga.start = parseInt(m[1], 10); return; }
       if ((m = line.match(/^@stats\s+(.+)$/))) {
         m[1].split(/\s+/).forEach((tok) => {
-          const r = tok.match(/^([ILT])=(\d+)$/);
+          const r = tok.match(/^([SWT])=(\d+)$/);
           if (!r) { fail(where, `stat tidak sah "${tok}"`); return; }
-          saga.stats[{ I: 'integrity', L: 'leadership', T: 'threat' }[r[1]]] = parseInt(r[2], 10);
+          saga.stats[{ S: 'satya', W: 'wicaksana', T: 'threat' }[r[1]]] = parseInt(r[2], 10);
         });
         return;
       }
@@ -417,6 +429,13 @@ function parseFile(file) {
     // dan "?db 2" meminta bukti di tengah debat. Nama rondenya ditulis dalam kurung siku di depan pertanyaan.
     if ((m = line.match(/^(\?\??|\?dc?|\?d?b\s+\d(?:\s+[a-z]+:)?)\s+(.+)$/))) {
       choice = stampAt({ prompt: m[2].trim(), options: [] }, takeSeq());
+      // "{P}" di depan pertanyaan menamai nilai BerAKHLAK yang diuji. Teka-teki dan pilihan bukti
+      // menguji kecakapan (K), dan ronde debat menguji ketangkasan (D), kecuali ditulis lain.
+      const akhlak = choice.prompt.match(/^\{([A-Z])\}\s*(.+)$/);
+      if (akhlak) choice.prompt = akhlak[2];
+      const value = akhlak ? akhlak[1] : m[1] === '?' ? '' : /^\?d/.test(m[1]) ? 'D' : 'K';
+      if (!data.values.some((v) => v.key === value)) fail(where, value ? `nilai BerAKHLAK tidak dikenal "${value}"` : 'pertanyaan butuh nilai BerAKHLAK yang diuji: ? {P} pertanyaan');
+      data.tested[`${chapter.id}:${chapter.choices.length}`] = value;
       if (/^\?d/.test(m[1])) {
         choice.debate = true;
         const named = choice.prompt.match(/^\[([^\]]+)\]\s*(.+)$/);
@@ -843,8 +862,9 @@ const stableId = (parts) => crypto.createHash('sha1').update(parts.join('\u0000'
 data.chapters.forEach((ch) => {
   // Susunan keputusan, urutan opsi, dan akibatnya, tanpa kalimat apa pun. Simpanan yang belum
   // membawa ID atau sidik hanya punya indeks, dan indeks itu tetap sah selama nilai ini sama.
+  // Pengaruh pada indikator tidak ikut dihitung: menimbangnya ulang tidak membatalkan jawaban pemain.
   const rules = stableId(['r', ch.id, JSON.stringify(ch.choices.map((choice) => [choice.if || null, settled(choice.options).map((opt) => [
-    opt.points || 0, opt.integrity || 0, opt.leadership || 0, opt.threat || 0, opt.flags || [], opt.if || null,
+    opt.points || 0, opt.flags || [], opt.if || null,
     opt.next == null ? null : opt.next, opt.end || null, opt.fin || null, opt.routes || []
   ])]))]);
   ch.choices.forEach((choice) => {
@@ -868,9 +888,6 @@ data.chapters.forEach((ch) => {
       options: settled(choice.options).sort((a, b) => String(a.oid).localeCompare(String(b.oid))).map((opt) => ({
         oid: opt.oid,
         points: opt.points || 0,
-        integrity: opt.integrity || 0,
-        leadership: opt.leadership || 0,
-        threat: opt.threat || 0,
         flags: (opt.flags || []).slice().sort(),
         if: opt.if || null,
         next: opt.next == null ? null : opt.next,
@@ -951,6 +968,8 @@ const out = {
   chapters: data.chapters,
   endings: data.endings,
   callbacks: data.callbacks,
+  values: data.values,
+  tested: data.tested,
   ranks: data.ranks.sort((a, b) => b.minPct - a.minPct),
   ladder: data.ladder,
   clues: data.clues,

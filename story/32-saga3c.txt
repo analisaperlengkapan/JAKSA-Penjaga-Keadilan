@@ -14,7 +14,7 @@ slamet | Slamet Riyanto | SR | Sopir ekspedisi · Pemain judi daring | Sopir | #
 @@END
 
 // ---------------------------------------------------------------------
-@@ACT 18 | Dinding yang Berlubang | Surat dari sel sembilan, dan sipir yang jatuh di tangga | Kepala Kejaksaan Tinggi · Muda Pati Jaksa · Kejati Nusa Karya
+@@ACT 19 | Dinding yang Berlubang | Surat dari sel sembilan, dan sipir yang jatuh di tangga | Kepala Kejaksaan Tinggi · Muda Pati Jaksa · Kejati Nusa Karya
 @summary Tujuh bulan sebagai Kajati definitif: koordinasi lintas lembaga, rehabilitasi atau penuntutan, aset kripto, dan benang yang menghubungkan api di Waringin, menara di Tanjung Sela, dan bom di Simpang Lima.
 @promote Tujuh bulan sejak pelantikanmu. Masa pelaksana tugas paling lama enam bulan, dan pada bulan terakhirnya Jaksa Agung mendefinitifkanmu di kursi yang sama, pengecualian yang alasannya tertulis di SK: perkara Gubernur. Kamu Kepala Kejaksaan Tinggi Nusa Karya, membawahi semua Kejari di provinsi ini.
 @jenjang kajati
@@ -52,18 +52,18 @@ maya: Sehari setelah menitipkan surat ini.
 maya: Sipir itu ditemukan pukul lima pagi tadi, Pak. Kalapas melapor ke Polres: terpeleset. Tapi sipir itu yang bulan lalu menyita sebelas ponsel dari blok C.
 narrator: Maya membuka satu map lagi. Enam bulan terakhir, tiga Kejari di provinsi ini menangani perkara narkotika dengan satu nama yang sama di ponsel para kurir: "Pak Dhe".
 benny @telepon: Pak Kajati, saya dengar ada surat dari warga binaan saya. Mohon maaf, Pak. Warga binaan kami banyak yang suka mengarang supaya dipindah ke lapas yang lebih nyaman.
-? Bagaimana kamu menanggapi surat Kobra?
-* [10 i+2 l+2 t-2 +kobra_dilindungi] Utus jaksa dan penyidik memeriksanya secara resmi, minta pengamanan, dan jangan janjikan apa pun di luar wewenangmu.
+? {D} Bagaimana kamu menanggapi surat Kobra?
+* [10 w+1 t-2 +kobra_dilindungi] Utus jaksa dan penyidik memeriksanya secara resmi, minta pengamanan, dan jangan janjikan apa pun di luar wewenangmu.
 > Kanwil Pemasyarakatan memindahkan Kobra ke sel isolasi di blok lain malam itu juga. LPSK mengirim petugas esok paginya. Di ruang pemeriksaan, Kobra menatap jaksamu lama, lalu berkata, "Ternyata surat saya sampai."
 ! Penempatan dan pemindahan narapidana adalah kewenangan pemasyarakatan; jaksa dapat meminta pengamanan dan LPSK dapat memberi perlindungan kepada saksi yang terancam. Remisi tidak dapat dijanjikan jaksa.
 < you: Pindahkan dulu orangnya, baru kita tanya. Kalau urutannya dibalik, kita akan bertanya kepada tangga yang sama.
-* [5] Arsipkan surat itu. Narapidana sering mengarang untuk mendapat fasilitas, dan Kobra pernah membohongimu di Waringin.
+* [5 w-2] Arsipkan surat itu. Narapidana sering mengarang untuk mendapat fasilitas, dan Kobra pernah membohongimu di Waringin.
 > Dua minggu kemudian, Kobra masuk rumah sakit lapas dengan tiga tulang rusuk patah. "Jatuh dari ranjang susun," kata laporan Kalapas.
 ! Keterangan narapidana memang harus diuji, tetapi informasi tentang ancaman terhadap nyawa dan tindak pidana yang sedang berlangsung patut ditindaklanjuti melalui jalur resmi.
 < maya: Kalau kali ini dia jujur, Pak?
 < you: Kobra?
 < maya: Orang yang berbohong sepuluh tahun juga bisa capek.
-* [2 i-2 t+8 l-2 +kobra_dijanjikan] Datangi lapas malam ini tanpa pemberitahuan, dan janjikan Kobra remisi bila ia bicara sebelum ada yang mendahului.
+* [2 s-3 t+8 +kobra_dijanjikan] Datangi lapas malam ini tanpa pemberitahuan, dan janjikan Kobra remisi bila ia bicara sebelum ada yang mendahului.
 > Kobra bicara banyak malam itu. Besok paginya, seluruh lapas tahu Kajati datang malam-malam ke sel sembilan, dan Kalapas sudah menyiapkan cerita untuk setiap kalimat Kobra.
 ! Jaksa tidak berwenang menjanjikan remisi, dan pemeriksaan di luar prosedur membuat keterangan mudah dibantah serta membahayakan saksi.
 @place Lapas Kelas I Bandar Karya · Ruang Kunjungan
@@ -85,8 +85,8 @@ narrator: Kamu mengenali pola itu dari berkas-berkas Kejari lain. Kurir "tempel"
 narrator: Di kolom "alasan" pada surat permohonan, ibunya menulis dengan tangan: "Anak saya anak baik. Dia cuma salah teman." Huruf "baik"-nya ditebalkan dua kali.
 dodi @rekaman: (dalam pemeriksaan) Saya disuruh, Pak. Satu titik dibayar lima puluh ribu. Saya pakai uangnya buat beli lagi. Yang nyuruh namanya Pak Dhe. Saya tidak pernah lihat orangnya. Dia selalu telepon dari nomor yang beda.
 irawati: (di rapat koordinasi) Kalau anak ini mau bekerja sama, BNN bisa menjalankan penyerahan di bawah pengawasan. Tapi Bapak harus tahu: dua informan kami terakhir hilang. Ada yang membocorkan dari dalam.
-? Apa keputusanmu atas permohonan rehabilitasi Dodi?
-* [10 i+2 l+1 +b_kurir_tempel +dodi_kurir] Tunda. Minta penyidik memeriksa ulang perannya dari isi ponsel, sambil tetap merawat kecanduannya.
+? {K} Apa keputusanmu atas permohonan rehabilitasi Dodi?
+* [10 w+1 +b_kurir_tempel +dodi_kurir] Tunda. Minta penyidik memeriksa ulang perannya dari isi ponsel, sambil tetap merawat kecanduannya.
 > Penyidik memeriksa ulang. Dodi mengaku semuanya dalam satu jam, menangis, dan meminta satu hal: "Jangan bilang ibu saya kalau saya kurir. Bilang saja saya pemakai." Kamu tidak menjanjikan apa pun.
 ! Pedoman penyelesaian perkara penyalahguna narkotika melalui rehabilitasi berlaku bagi pemakai yang memenuhi syarat, bukan bagi perantara peredaran. Penuntut umum menilai seluruh alat bukti, bukan hanya hasil asesmen, sambil tetap memperhatikan hak tersangka atas perawatan.
 < you: Rawat dia, Maya. Dan jangan bohongi dia. Orang yang sakit bisa sekaligus menjadi kurir. Kita berutang dua hal kepadanya, dan dua-duanya harus benar.
@@ -96,29 +96,29 @@ irawati: (di rapat koordinasi) Kalau anak ini mau bekerja sama, BNN bisa menjala
 < you: Asesmennya lengkap. Kita tidak mau dituduh menghukum orang sakit.
 < maya: Lampiran sembilannya bagaimana?
 < you: Lampirkan saja.
-* [2 i-2 l-1 +dodi_dituntut] Tolak rehabilitasi, dan minta Dodi dituntut seberat-beratnya sebagai pengedar. Kelonggaran inilah yang dijual orang.
+* [2 w-3 +dodi_dituntut] Tolak rehabilitasi, dan minta Dodi dituntut seberat-beratnya sebagai pengedar. Kelonggaran inilah yang dijual orang.
 > Dodi dituntut sebagai pengedar dan tidak mau bicara lagi. Pak Dhe mengganti kurirnya dalam seminggu.
 ! Tuntutan harus sesuai peran yang terbukti. Menyamakan kurir kecil yang kecanduan dengan bandar mengabaikan fakta dan menutup jalan untuk membongkar jaringan.
 < irawati: Kalau semua kurir dituntut begitu, Pak, bosnya tinggal pasang lowongan.
 irawati [?dodi_kabur]: Anak itu kami temukan di bawah jembatan, Pak, di koordinat ketiga puluh satu. Ia tidak lari. Ia bilang ia capek, dan mau bicara asal tidak pulang ke Pak Dhe.
 irawati [?dodi_dituntut]: Dua bulan ia diam. Lalu ibunya datang membawa surat permohonan yang dulu, yang kata "baik"-nya ditebalkan. Malam itu juga ia minta dipanggilkan pemeriksa.
 irawati: Saya jujur saja, Pak. Dua informan saya itu, yang satu umurnya dua puluh. Saya masih menyimpan nomor ibunya. Belum pernah berani saya hapus.
-? Dodi bersedia bekerja sama. Bagaimana kesempatan ini dipakai?
-* [10 i+2 l+2 ?dodi_kurir +operasi_bnn ->3551] Serahkan operasinya kepada BNN Provinsi, dengan rencana penghentian bila Dodi terancam dan informasi yang sangat terbatas.
+? {B} Dodi bersedia bekerja sama. Bagaimana kesempatan ini dipakai?
+* [10 w+1 ?dodi_kurir +operasi_bnn ->3551] Serahkan operasinya kepada BNN Provinsi, dengan rencana penghentian bila Dodi terancam dan informasi yang sangat terbatas.
 > Irawati memilih lima penyidik dan tidak memberi tahu atasannya sendiri sampai satu jam sebelum operasi. "Kebocoran kami selalu dari atas, Pak," katanya. "Hari ini atasnya Bapak."
 ! Penyerahan di bawah pengawasan dan pembelian terselubung adalah teknik penyidikan yang diatur UU Narkotika dan dijalankan penyidik yang berwenang. Keselamatan pihak yang bekerja sama harus menjadi syarat operasi.
 < you: Kalau dia berkeringat, berhenti. Kalau ada motor yang lewat dua kali, berhenti. Saya tidak akan pernah menanyakan kenapa operasinya gagal. Saya hanya akan menanyakan apakah anaknya pulang.
-* [6] Ambil keterangannya saja. Operasi lapangan terlalu berisiko untuk anak sembilan belas tahun, sekalipun ia bersedia.
+* [6 w+1] Ambil keterangannya saja. Operasi lapangan terlalu berisiko untuk anak sembilan belas tahun, sekalipun ia bersedia.
 > Keterangan Dodi dicatat lengkap. Tanpa operasi, Pak Dhe tetap hanya nama di ponsel yang selalu berganti nomor.
 ! Melindungi saksi muda dari risiko adalah pertimbangan yang sah, meski teknik penyidikan yang diatur undang-undang mungkin dapat membuka jaringan lebih cepat.
 < irawati: Sayang. Tapi saya mengerti. Ibunya pasti lebih mengerti lagi.
-* [1 i-3 t+5 l-3] Jalankan operasinya dengan tim Kejati sendiri. Dua penggerebekan bocor dari BNN, dan yang ketiga tidak boleh gagal.
+* [1 w-4 t+5] Jalankan operasinya dengan tim Kejati sendiri. Dua penggerebekan bocor dari BNN, dan yang ketiga tidak boleh gagal.
 > Tim Kejati tidak terlatih untuk operasi narkotika di lapangan. Dodi dikenali di titik pertama, dan operasi dibatalkan sebelum dimulai.
 ! Penyerahan di bawah pengawasan dilakukan penyidik yang berwenang menurut UU Narkotika. Jaksa mengoordinasikan dan menjaga keabsahan bukti, bukan menjalankan operasi lapangan.
 < irawati: Tim Bapak pernah membuntuti orang?
 < you: Mereka cepat belajar.
 < irawati: Bandar juga begitu.
-* [5 baru i+1] Pindahkan Dodi dan ibunya ke provinsi lain dulu. Ia boleh bicara kapan pun ia siap, atau tidak sama sekali.
+* [5 w+2 baru] Pindahkan Dodi dan ibunya ke provinsi lain dulu. Ia boleh bicara kapan pun ia siap, atau tidak sama sekali.
 > Dodi mulai bekerja di bengkel sepupunya. Ia menelepon Irawati empat bulan kemudian, dengan semua yang ia ketahui. Ketiga puluh satu titik itu sudah lama pindah.
 ! Mendahulukan keselamatan saksi muda itu layak dipuji. Keterangannya tetap bisa dicatat secara resmi sebelum ia dipindahkan, dengan perlindungan yang sama.
 < irawati: Nomornya saya simpan di sebelah nomor yang satu lagi, Pak.
@@ -137,19 +137,19 @@ narrator @-: Kamera pengintai memperbesar wajahnya. Radio diam beberapa detik.
 irawati @radio: (pelan) Saya kenal orang ini. Dia sipir Lapas Kelas I. Seharusnya sedang cuti.
 narrator @-: Lalu satu motor lain menyala di ujung jalan dan mulai membuntuti Dodi, yang berjalan pulang sesuai rencana. Seseorang tahu ada operasi malam ini.
 irawati @radio: Pak, ada pembuntut di belakang anak itu. Kita bisa ikuti terus untuk tahu siapa bosnya. Atau kita hentikan sekarang. Keputusan Bapak, Bapak yang minta operasi ini.
-? Apa perintahmu?
-* [10 i+2 l+2 t-3 +b_sipir_kurir +dodi_selamat ->3503] Hentikan operasi. Tangkap sipir pengambil paket, dan amankan Dodi sekarang juga.
+? {P} Apa perintahmu?
+* [10 w+2 t-3 +b_sipir_kurir +dodi_selamat ->3503] Hentikan operasi. Tangkap sipir pengambil paket, dan amankan Dodi sekarang juga.
 > Sipir itu ditangkap di lampu merah dengan paket bertanda di jok motornya. Dodi dijemput mobil BNN dua puluh meter sebelum pembuntutnya sempat menyusul. Pembuntut itu berbelok dan menghilang. Malam itu kalian kehilangan sang bos, tetapi tidak kehilangan siapa pun.
 ! Rencana operasi yang baik memuat syarat penghentian. Keselamatan pihak yang bekerja sama lebih penting daripada kelanjutan operasi, dan bukti yang sudah diperoleh tetap sah.
 < you: Hentikan. Jemput anaknya sekarang.
 < irawati @radio: Bosnya lepas, Pak.
 < you: Bosnya sudah lepas dari dulu. Dodi belum.
-* [6 +b_sipir_kurir ->3552] Teruskan dengan jarak lebih rapat. Biarkan pembuntut itu membawa kita ke bosnya, dan tim tetap melihat Dodi.
+* [6 w-2 +b_sipir_kurir ->3552] Teruskan dengan jarak lebih rapat. Biarkan pembuntut itu membawa kita ke bosnya, dan tim tetap melihat Dodi.
 > Pembuntut tidak menyerang. Ia menyalip Dodi dan memberi isyarat: ikut. Dodi, ketakutan, mengikuti motor itu ke arah pelabuhan. Radio Irawati berbunyi: "Semua tim, bergerak ke pelabuhan. Jaga jarak."
 ! Melanjutkan operasi dapat membuka jaringan yang lebih besar, tetapi risiko terhadap pihak yang bekerja sama harus dinilai terus-menerus.
 < you: Ikuti. Tapi jangan sampai dia hilang dari mata kalian satu detik pun.
 < irawati @radio: Satu detik itu lama sekali, Pak, kalau di pasar.
-* [0 i-6 END:kurir_hilang] Tarik semua tim agar penyamaran tidak terbongkar. Dodi pulang sendiri seperti biasa, dan operasi diulang minggu depan.
+* [0 w-6 END:kurir_hilang] Tarik semua tim agar penyamaran tidak terbongkar. Dodi pulang sendiri seperti biasa, dan operasi diulang minggu depan.
 > Tim mundur. Dodi berjalan pulang sendirian. Ia tidak pernah sampai di rumah.
 ! Meninggalkan pihak yang bekerja sama tanpa perlindungan saat ancaman sudah terlihat bertentangan dengan kewajiban melindungi saksi dan dapat berujung pada hilangnya nyawa.
 < irawati @radio: Ulangi, Pak? Tarik semuanya?
@@ -166,17 +166,17 @@ narrator: Kamera kecil di bahu Irawati bergoyang mengikuti napasnya. Lewat celah
 narrator @dodi: Dodi berdiri di tengah ruangan, gemetar. Pembuntutnya, laki-laki berkaus singlet, memegang ponsel dan sedang menelepon seseorang.
 irawati @radio: (berbisik) Mereka akan menghapus laptop itu, Pak. Kita tidak sempat minta izin pengadilan. Undang-undang membolehkan penggeledahan dalam keadaan sangat perlu dan mendesak, dengan persetujuan pengadilan menyusul.
 irawati @radio: Yang masuk nanti saya. Yang menjelaskan ke hakim, Bapak. Jadi saya perlu mendengarnya dari Bapak.
-? Irawati di depan pintu itu, dan kamu enam kilometer jauhnya dengan undang-undang di tangan. Apa jawabmu?
-* [10 i+2 l+2 t-2 +b_dompet_kripto +dodi_selamat ->3503] Masuk sekarang dengan dasar keadaan sangat mendesak, amankan Dodi lebih dulu, dan segera mintakan persetujuan pengadilan.
+? {D} Irawati di depan pintu itu, dan kamu enam kilometer jauhnya dengan undang-undang di tangan. Apa jawabmu?
+* [10 w+2 t-2 +b_dompet_kripto +dodi_selamat ->3503] Masuk sekarang dengan dasar keadaan sangat mendesak, amankan Dodi lebih dulu, dan segera mintakan persetujuan pengadilan.
 > Dua menit. Pembuntut tertangkap dengan ponsel masih tersambung. Laptop diamankan dalam keadaan menyala, dan penyidik forensik BNN menyalin dompet kripto sebelum perintah hapus jarak jauh sempat berjalan. Dodi duduk di lantai, menangis, lalu mengangkat wajah ke kamera di bahu Irawati, seolah tahu ada orang yang sejak tadi menahan napas di seberangnya.
 ! Hukum acara memungkinkan penggeledahan tanpa izin lebih dahulu dalam keadaan sangat perlu dan mendesak, dengan kewajiban segera meminta persetujuan pengadilan. Perangkat elektronik diamankan dengan cara yang menjaga keutuhan datanya.
 < you: Anak itu dulu, laptop kemudian. Catat jam masuk, catat alasannya, dan besok pagi saya sendiri yang mengantar permohonannya ke pengadilan.
-* [5 ->3503] Tunggu surat izin pengadilan sambil menjaga gudang dari luar. Bukti yang diperoleh tanpa izin bisa gugur semuanya.
+* [5 w-2 ->3503] Tunggu surat izin pengadilan sambil menjaga gudang dari luar. Bukti yang diperoleh tanpa izin bisa gugur semuanya.
 > Surat izin terbit pukul delapan pagi. Laptopnya sudah kosong. Dodi berhasil dikeluarkan, tetapi pembuntutnya keluar lewat pintu belakang yang menghadap laut.
 ! Menunggu izin adalah prosedur normal, tetapi keadaan mendesak yang terdokumentasi membolehkan langkah lebih cepat demi mencegah hilangnya bukti dan menyelamatkan orang.
 < irawati @radio: (berbisik) Pak, dia sedang menelepon untuk minta perintah.
 < you: Tunggu suratnya.
-* [6 baru i+1 ->3503] Minta Irawati menyelamatkan Dodi saja, lalu keluar. Gudangnya digeledah nanti kalau izin pengadilan sudah terbit.
+* [6 w+1 baru ->3503] Minta Irawati menyelamatkan Dodi saja, lalu keluar. Gudangnya digeledah nanti kalau izin pengadilan sudah terbit.
 > Dodi selamat, dan itu yang pertama kali ia sadari. Ketika izinnya terbit, gudang itu sudah wangi pemutih lantai. Papan tulisnya masih ada, bersih, dengan spidol di tempatnya.
 ! Mendahulukan nyawa itu benar. Keadaan sangat perlu dan mendesak juga membolehkan bukti yang hampir musnah diamankan, asal persetujuan pengadilan segera diminta.
 < irawati @radio: Anaknya dapat, Pak. Sisanya kita tinggalkan untuk mereka bereskan.
@@ -205,8 +205,8 @@ irawati @telepon [?operasi_bnn]: Lima penyidik saya, yang bocor nol, Pak. Itu re
 benny: (di lorong, menghadang jaksamu) Ini lapas saya, Pak Kajati. Saya yang bertanggung jawab atas keamanan. Penggeledahan ini merusak program pembinaan.
 you: Pak Benny, buku ini ditulis di dalam lapas Bapak, dengan pulpen lapas Bapak. Siapa yang disebut "Dinding"?
 benny: Dinding? (memandang sekeliling) Ini penjara, Pak. Di sini semuanya dinding.
-? Bagaimana Kejati menangani Kalapas Benny Tarigan?
-* [10 i+2 l+2 t-2 +b_buku_pakde +kalapas_disidik] Sidik dugaan suapnya dari buku setoran dan aliran dana, dan minta kementeriannya menonaktifkannya.
+? {K} Bagaimana Kejati menangani Kalapas Benny Tarigan?
+* [10 s+1 t-2 +b_buku_pakde +kalapas_disidik] Sidik dugaan suapnya dari buku setoran dan aliran dana, dan minta kementeriannya menonaktifkannya.
 > Benny Tarigan dinonaktifkan pukul sepuluh pagi. Pukul sebelas, ia datang ke Kejati bersama Hadi Prasetyo. "Klien saya korban fitnah warga binaan," kata Hadi. Kamu menyerahkan fotokopi buku bersampul kartun itu kepadanya, dan menunggu sampai ia tiba di halaman terakhir.
 ! Suap kepada penyelenggara negara adalah tindak pidana korupsi yang dapat disidik kejaksaan, sementara tindak pidana narkotikanya disidik penyidik BNN atau Polri. Penonaktifan pejabat diputuskan oleh instansinya atas permintaan penegak hukum.
 < you: Saya tidak menahan siapa pun di lorong. Suratnya besok pagi, uangnya sudah kami ikuti sampai ke rekening adik ipar Bapak. Silakan pulang dulu, pakai mobil dinasnya. Mumpung masih.
@@ -214,7 +214,7 @@ benny: Dinding? (memandang sekeliling) Ini penjara, Pak. Di sini semuanya dindin
 > Benny Tarigan dimutasi ke kantor wilayah dengan jabatan staf ahli. Buku bersampul kartun itu disimpan di laci yang bukan milikmu.
 ! Pelanggaran disiplin dan tindak pidana adalah dua jalur yang berbeda. Suap kepada pejabat tidak cukup diselesaikan sebagai pelanggaran disiplin.
 < maya: Atasannya yang memeriksa, Pak? Atasannya yang tiap bulan dapat parsel darinya?
-* [1 i-4 t+5 l-2] Tahan Kalapas di lorong itu juga, di depan para narapidana. Mereka harus melihat bahwa seragamnya tidak kebal.
+* [1 s-3 w-1 t+5] Tahan Kalapas di lorong itu juga, di depan para narapidana. Mereka harus melihat bahwa seragamnya tidak kebal.
 > Narapidana bersorak. Benny tersenyum dan meminta surat perintah. Tidak ada. Ia pulang dengan mobil dinasnya, dan sorakan berubah menjadi kerusuhan kecil di blok C.
 ! Penahanan hanya dapat dilakukan berdasarkan surat perintah dan syarat yang ditentukan undang-undang, terhadap tersangka yang sudah ditetapkan secara sah.
 < benny: Surat perintahnya mana, Pak Kajati?
@@ -233,16 +233,16 @@ narrator @slamet: Slamet, sopir ekspedisi, duduk dengan topi di pangkuan. Motorn
 slamet: Awalnya dikasih putaran gratis, Pak. Menang empat puluh ribu. Saya belikan martabak buat anak-anak. (tersenyum sebentar) Itu martabak paling mahal seumur hidup saya.
 you: Habisnya berapa?
 slamet: Sembilan puluh satu juta. Istri saya tahu waktu sekolah menelepon soal uang seragam.
-? Ada empat puluh tujuh pemain seperti Slamet dan satu admin. Apa arahanmu kepada para jaksa?
-* [2 l-2] Tuntut semua pemainnya seberat mungkin. Kalau tidak ada yang berani bermain, bandarnya akan mati sendiri.
+? {P} Ada empat puluh tujuh pemain seperti Slamet dan satu admin. Apa arahanmu kepada para jaksa?
+* [2 w-4] Tuntut semua pemainnya seberat mungkin. Kalau tidak ada yang berani bermain, bandarnya akan mati sendiri.
 > Empat puluh tujuh orang masuk penjara. Situsnya berganti nama dalam empat jam, dan putaran gratisnya dinaikkan menjadi dua.
 ! Pemain judi diancam pidana lebih ringan (Pasal 427 KUHP) daripada penyelenggaranya (Pasal 426 KUHP). Menghukum pemain saja tidak menyentuh keuntungan bandar.
 < irvan: Lapasnya sudah penuh, Pak. Situsnya tidak pernah penuh.
-* [5 l+1] Tuntut semuanya dengan pidana denda supaya cepat selesai, termasuk adminnya. Tenaga jaksa terbatas.
+* [5] Tuntut semuanya dengan pidana denda supaya cepat selesai, termasuk adminnya. Tenaga jaksa terbatas.
 > Empat puluh delapan perkara selesai dalam tiga minggu. Admin itu membayar dendanya dengan ponsel, sambil berdiri, di depan loket.
 ! Pidana denda untuk pemain bisa masuk akal. Menyamakan admin dengan pemain berarti membiarkan pintu ke bandar tertutup.
 < slamet: Denda, Pak? (melihat ke dalam topinya) Saya cari dulu, ya.
-* [10 i+1 l+2 +judi_bandar] Pisahkan keduanya. Pemain yang bukan pengelola diarahkan ke penyelesaian ringan dan pemulihan, dan seluruh tenaga dipakai untuk mengejar pemilik situsnya.
+* [10 w+3 +judi_bandar] Pisahkan keduanya. Pemain yang bukan pengelola diarahkan ke penyelesaian ringan dan pemulihan, dan seluruh tenaga dipakai untuk mengejar pemilik situsnya.
 > Empat puluh satu pemain selesai tanpa penjara, dengan syarat konseling dan rekening yang diawasi keluarga. Enam lainnya ternyata merekrut orang lain. Lima jaksa yang tadinya mengurus pemain sekarang duduk mengelilingi satu berkas admin.
 ! KUHP baru membedakan penyelenggara judi dan pemainnya. Penegakan hukum yang efektif mengejar penyelenggara, aliran uang, dan pencuciannya.
 < you: Yang empat puluh tujuh itu sudah dihukum tiap malam oleh ponselnya sendiri, Pak Irvan. Cari yang tidak pernah kalah.
@@ -256,7 +256,7 @@ irvan: Adminnya dua puluh tiga tahun, lulusan terbaik sekolahnya. Ia mengaku bek
 = swafoto | Foto pemengaruh yang mempromosikan situsnya | Sembilan ratus ribu penayangan. | tidak | Promosi judi adalah perkara tersendiri, dan pemengaruh itu dibayar lewat perantara yang tidak ia kenal.
 = uang | Uang tunai tiga juta di kamar kos | Dalam kaleng biskuit. | tidak | Jumlahnya lebih kecil daripada gajinya sebulan. Itu tabungan, bukan hasil bandar.
 ~ Siapa yang mengambil uangnya, siapa yang mengatur permainannya, dan siapa yang menggajinya?
-* [10 i+2 l+1 +admin_bicara +b_server_judi] Uangnya, permainannya, dan majikannya.
+* [10 +admin_bicara +b_server_judi] Uangnya, permainannya, dan majikannya.
 > Admin itu melihat slip gajinya sendiri di dalam plastik bukti dan berhenti mengaku bekerja sendirian. Ia baru tahu berapa persen kemungkinan menangnya. Ia juga bermain, katanya. Setiap malam.
 ! Membongkar organisasi di belakang satu pelaku membutuhkan bukti tentang aliran uang, kendali, dan hubungan kerja, bukan hanya besarnya kerugian korban.
 < irvan: Empat persen. (menuang teh untuk anak itu) Yang membuat peraturannya digaji, Nak. Yang mematuhinya jual motor.
@@ -264,7 +264,7 @@ irvan: Adminnya dua puluh tiga tahun, lulusan terbaik sekolahnya. Ia mengaku bek
 > Admin itu memperhatikan bukti yang keliru, lalu kembali ke cerita lamanya. Kepemilikan situsnya terbukti belakangan, sesudah pemiliknya sempat memindahkan dua dompet.
 ! Satu bukti yang salah arah memberi waktu kepada orang yang sedang kamu cari.
 < irvan: Ia melihat kita ragu, Pak. Anak pintar.
-* [2 l-1] Yang terkumpul kisah para korbannya, bukan jejak bandarnya.
+* [2] Yang terkumpul kisah para korbannya, bukan jejak bandarnya.
 > Admin itu dipidana sendirian. Di hari putusannya dibacakan, situs yang sama mengirim pesan promosi ke semua ponsel di ruang sidang.
 ! Besarnya kerugian korban penting untuk tuntutan, tetapi tidak menjawab pertanyaan tentang siapa penyelenggaranya.
 < slamet: (melihat ponselnya, lalu cepat-cepat membaliknya) Dikirimi lagi, Pak.
@@ -287,8 +287,8 @@ maya: Dengan swafoto yang sama, Pak. Lihat, taplak mejanya juga sama.
 ratna @layar: (dari PPATK) Penarikan bulanannya ke kustodian di Saint Corvin. Corvin Digital Custody. Tidak berizin di sini. Dan akun yang sama, Pak, membayar PT Garda Holding setiap triwulan.
 maya [?admin_bicara]: Admin situs judi itu menyebut alamat yang sama, Pak. Ia menghafalnya, karena setiap malam ia yang menyalinnya. Judi, sabu, satu dompet.
 narrator [?b_dompet_kripto]: Laptop dari gudang Nomor 11 memberi kunci dompet kedua: cadangan yang belum sempat ditarik, empat ratus ribu dolar dalam stablecoin.
-? Bagaimana aset kripto itu diamankan?
-* [10 i+2 l+2 +kripto_dibekukan +b_corvin_custody +b_dompet_kripto] Hentikan transaksinya lewat PPATK, bekukan akunnya lewat permintaan resmi, ajukan izin sita, dan pulihkan nama Ratih.
+? {D} Bagaimana aset kripto itu diamankan?
+* [10 +kripto_dibekukan +b_corvin_custody +b_dompet_kripto] Hentikan transaksinya lewat PPATK, bekukan akunnya lewat permintaan resmi, ajukan izin sita, dan pulihkan nama Ratih.
 > Koinara membekukan akun dalam dua jam. Pengadilan memberi izin penyitaan dalam tiga hari. Isinya dipindahkan ke dompet penyimpanan Badan Pemulihan Aset, dengan kunci yang dibagi tiga orang. Sari memegang sepotong. Untuk pertama kalinya, nama "Saint Corvin" tercatat dalam berkas perkara Kejati Nusa Karya, dengan alamat dompet dan nomor akun.
 ! Pengawasan pedagang aset kripto beralih dari Bappebti ke OJK sejak Januari 2025 (UU 4/2023 dan POJK 27/2024). PPATK dapat menghentikan sementara transaksi yang diduga hasil tindak pidana, dan penyitaan tetap memerlukan izin pengadilan. Penyidik menyitanya untuk pembuktian; penyimpanan dan pengelolaannya diserahkan kepada bidang pemulihan aset.
 < you: Bu Ratih saya telepon sendiri, malam ini, sebelum ia tahu dari orang lain. Permintaan bekunya jalan sekarang.
@@ -298,7 +298,7 @@ narrator [?b_dompet_kripto]: Laptop dari gudang Nomor 11 memberi kunci dompet ke
 ! Pembekuan akun mencegah kerugian bertambah, tetapi penelusuran lengkap ke luar negeri dibutuhkan untuk perampasan dan kerja sama internasional di kemudian hari.
 < ratna @layar: Alamat di Saint Corvin itu saya coret, Pak?
 < you: Catat saja di pinggir.
-* [0 i-10 END:kripto_raib] Minta Koinara memindahkan semua aset ke dompet yang dipegang penyidik Kejati. Dalam sepuluh menit semuanya aman.
+* [0 s-10 END:kripto_raib] Minta Koinara memindahkan semua aset ke dompet yang dipegang penyidik Kejati. Dalam sepuluh menit semuanya aman.
 > Dompet itu dipegang satu orang. Tiga minggu kemudian, orang itu tidak masuk kerja, dan dompetnya kosong.
 ! Aset sitaan harus diperoleh lewat penyitaan yang sah dan dikelola bidang pemulihan aset dengan mekanisme yang dapat diaudit. Memindahkan aset ke dompet yang dikuasai perorangan membuka jalan bagi penggelapan.
 < vania: Dompet pribadi penyidik, Pak? Yang memegang kuncinya siapa?
@@ -329,8 +329,8 @@ you: Siapa yang membantu, Dim?
 dimas: Yayasan. Banyak yayasan baik di luar sana. Nanti saya cerita.
 narrator: Kalian berdua sudah lama sekali memakai kata "nanti" sampai kata itu tidak lagi berarti waktu.
 narrator: Amplop merpati, diselipkan di antara karangan bunga perpisahan: "Dari batang ke dahan. Di dahan, angin lebih kencang dan semua orang bisa melihatmu. Aku juga."
-? Apa yang kamu lakukan dengan benang Saint Corvin?
-* [10 i+2 l+2 ?b_corvin_custody +b_garda_corvin +corvin_dicatat] Ajukan bantuan timbal balik lewat Kejaksaan Agung sebagai jalur resminya, dan satukan tiga kekerasan itu dalam satu memo analisis.
+? {B} Apa yang kamu lakukan dengan benang Saint Corvin?
+* [10 ?b_corvin_custody +b_garda_corvin +corvin_dicatat] Ajukan bantuan timbal balik lewat Kejaksaan Agung sebagai jalur resminya, dan satukan tiga kekerasan itu dalam satu memo analisis.
 > Memo itu dua puluh dua halaman. Di halaman terakhir kamu menulis satu kalimat yang tidak pernah kamu tulis di berkas mana pun: "Pembayar yang sama mungkin juga membayar bom yang menewaskan Kajati kita." Memo itu kamu bawa sendiri ke Jakarta.
 ! Permintaan bantuan timbal balik dalam masalah pidana diajukan melalui otoritas pusat sesuai UU 1/2006. Kejati menyiapkan bahan dan mengajukannya berjenjang melalui Kejaksaan Agung.
 < you: Tiga kejadian ini di atas kertas tidak saling kenal. Pembayarnya sama. Saya mau ada satu lembar yang mengatakannya terus terang, dan saya mau nama saya ada di bawahnya.
@@ -339,18 +339,18 @@ narrator: Amplop merpati, diselipkan di antara karangan bunga perpisahan: "Dari 
 ! Pencatatan sudah benar, tetapi temuan lintas negara semestinya diteruskan secara berjenjang agar dapat ditindaklanjuti melalui kerja sama internasional.
 < maya: Cuma satu halaman, Pak?
 < you: Yang membutuhkannya nanti pasti menemukannya.
-* [5 baru l-1 +b_garda_corvin] Serahkan salinannya kepada wartawan yang kamu percaya, supaya ada yang tetap mengejarnya sesudah kamu pindah.
+* [5 s-1 baru +b_garda_corvin] Serahkan salinannya kepada wartawan yang kamu percaya, supaya ada yang tetap mengejarnya sesudah kamu pindah.
 > Beritanya terbit tiga minggu kemudian di halaman dalam. Kantor di Saint Corvin menutup dua rekening pada hari yang sama, lalu membuka tiga yang lain.
 ! Isi berkas perkara tidak diberikan kepada media selama penelusuran berjalan. Jalur resmi lebih lambat, tetapi tidak memberi tahu pemilik rekeningnya.
 < maya: Beritanya bagus, Pak. Yang paling cepat membacanya pasti mereka.
-* [6 baru l+1] Titipkan semua bahannya kepada Kajati penggantimu, lengkap dengan daftar apa yang harus ditanyakan dan kepada siapa.
+* [6 baru] Titipkan semua bahannya kepada Kajati penggantimu, lengkap dengan daftar apa yang harus ditanyakan dan kepada siapa.
 > Penggantimu membaca daftar itu dengan sungguh-sungguh, lalu bertanya di mana letak Saint Corvin. Pada minggu kedua ada banjir, pada minggu ketiga ada pilkada, dan daftar itu turun ke dasar tumpukan.
 ! Serah terima yang tertib itu kewajiban. Permintaan kerja sama lintas negara sebaiknya diajukan dulu lewat Kejaksaan Agung, supaya tetap berjalan siapa pun Kajatinya.
 < maya: Beliau rajin, Pak. Tapi daftarnya ada empat belas, dan harinya cuma tujuh.
 @place Kejati Nusa Karya · Ruang Kepala Kejaksaan Tinggi
 narrator @-: Sebelum pulang kamu masuk ke ruang Endah, yang belum juga bisa kamu sebut ruanganmu. Kamu mengembalikan kursinya ke tinggi semula. Selama setahun ini kamu diam-diam menurunkannya dua sentimeter.
-? Ke mana langkahmu berikutnya?
-* [10 i+1 l+1 ->4101] Terima panggilan ke Kejaksaan Agung sebagai Direktur Penyidikan.
+? {L} Ke mana langkahmu berikutnya?
+* [10 ->4101] Terima panggilan ke Kejaksaan Agung sebagai Direktur Penyidikan.
 > Kamu menyerahkan jabatan Kajati kepada penggantimu setelah delapan bulan. Di koper: agenda Endah, USB berlabel hash, memo Saint Corvin, dan daftar pendek nama-nama di ibu kota yang tahu rute ke bandara.
 ! Penugasan ke Kejaksaan Agung memberi kewenangan menangani perkara berskala nasional, termasuk supervisi perkara besar di daerah.
 < ibu @telepon: Jakarta? Di sana makan apa?

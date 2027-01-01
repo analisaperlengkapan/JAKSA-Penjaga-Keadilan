@@ -76,6 +76,17 @@ const SOLVERS = {
     }
     return only(hits, 'orang yang tidak menerima');
   },
+  3702: ({ rows, note }) => {
+    const pure = num(note.match(/tepat ([\d.]+) gram/)[1].replace('.', ''));
+    const sample = num(note.match(/contoh (\d+) gram/)[1]);
+    const box = rows.map((r) => ({ name: r[0], n: num(r[1].match(/\d+/)[0]), w: num(r[2].match(/[\d.]+/)[0].replace('.', '')) }));
+    // Berat satu paket utuh: angka yang muncul di kotak terbanyak.
+    const each = box.map((b) => b.w / b.n);
+    const whole = each.slice().sort((a, b) => each.filter((x) => x === b).length - each.filter((x) => x === a).length)[0];
+    const hits = box.map((b) => ({ name: b.name, less: b.n * whole - b.w })).filter((b) => b.less && b.less !== sample)
+      .map((b) => `Kotak ${b.name}, ${['', 'satu', 'dua', 'tiga', 'empat', 'lima', 'enam'][b.less / (whole - pure)]} paket`);
+    return only(hits, 'kotak yang ditukar');
+  },
   3103: ({ rows }) => {
     const net = {};
     rows.forEach(([from, to, v]) => { net[from] = (net[from] || 0) - num(v); net[to] = (net[to] || 0) + num(v); });

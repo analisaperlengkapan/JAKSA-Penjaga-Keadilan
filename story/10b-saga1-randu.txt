@@ -58,30 +58,30 @@ sundari: Mobil Kejaksaan mogok di desa yang kuburannya dibuka orang. (mencatat) 
 sundari: Tiga minggu, empat liang. Tidak ada gigi emas yang hilang, tidak ada tali, tidak ada tanah yang dibawa. Cuma dibuka, dilihat, lalu ditutup. Yang ini tidak sempat ditutup karena ada yang lewat.
 suara: Sarkam! Siapa lagi! Tiap malam dia di sini! Dia makan, Bu! Dia makan orang mati!
 narrator: Di ujung makam, obor pertama dinyalakan. Lalu yang kedua. Sesudah itu kamu berhenti menghitung.
-? Empat puluh orang mulai berjalan ke gubuk Sarkam membawa obor. Polisinya satu, jaksanya dua. Apa yang kamu lakukan?
-* [5 l+1 +sarkam_selamat] Berdiri di tengah jalan, dan umumkan bahwa siapa pun yang membakar gubuk itu akan dituntut malam ini juga.
+? {P} Empat puluh orang mulai berjalan ke gubuk Sarkam membawa obor. Polisinya satu, jaksanya dua. Apa yang kamu lakukan?
+* [5 t+2 +sarkam_selamat] Berdiri di tengah jalan, dan umumkan bahwa siapa pun yang membakar gubuk itu akan dituntut malam ini juga.
 > Mereka berhenti. Mereka juga menghafal wajahmu. Gubuk itu tidak jadi dibakar. Kacanya saja yang pecah semua, dan Sarkam ditemukan meringkuk di bawah dipan dengan pelipis sobek.
 ! Kekerasan bersama-sama di muka umum terhadap orang atau barang adalah tindak pidana (Pasal 262 KUHP). Ancaman pidana menahan sebagian orang, tetapi tidak memindahkan calon korbannya ke tempat aman.
 < you: Saya jaksa! Yang membakar rumah orang malam ini, besok duduk di depan saya!
 < dimas: (pelan, dari belakangmu) Besok mobil kita juga masih mogok, tolong diingat.
-* [10 i+2 l+2 t-1 +sarkam_selamat +saksi_antre] Minta Sundari menjemput Sarkam lewat jalan belakang. Kalian berdua menahan warga di makam dengan mencatat kesaksian mereka satu per satu.
+* [10 w+2 t-1 +sarkam_selamat +saksi_antre] Minta Sundari menjemput Sarkam lewat jalan belakang. Kalian berdua menahan warga di makam dengan mencatat kesaksian mereka satu per satu.
 > Empat puluh orang yang marah ternyata mau antre kalau ditanya nama, umur, dan apa yang ia lihat sendiri. Pada orang kesebelas sudah jelas bahwa tidak ada yang melihat apa-apa. Pada orang kedelapan belas, motor Sundari sudah sampai di Polsek dengan seorang laki-laki kurus di boncengannya.
 ! Orang yang diduga berbuat pidana tetap berhak atas keselamatannya. Memindahkannya lebih dulu ke tempat aman melindungi dia dan warga yang nyaris ikut menjadi pelaku.
 < you: Satu-satu, Pak. Nama, umur, dan yang Bapak lihat sendiri. Bukan yang Bapak dengar.
 < dimas: (membuka buku tulis, tangannya gemetar) Silakan. Yang membawa obor tolong agak jauh dari buku saya.
-* [2 i-2 l-1 +gubuk_terbakar] Ikuti warga dari belakang sambil menelepon Polres. Mengamankan orang bukan wewenang jaksa.
+* [2 w-3 +gubuk_terbakar] Ikuti warga dari belakang sambil menelepon Polres. Mengamankan orang bukan wewenang jaksa.
 > Polres menjawab lima puluh menit lagi. Gubuk itu hanya butuh sembilan menit. Sarkam keluar lewat jendela dengan tangan melepuh, memeluk sebuah bungkusan plastik. Semua miliknya yang lain tinggal di dalam.
 ! Benar bahwa jaksa tidak berwenang menangkap dalam keadaan ini. Tetapi setiap orang yang melihat nyawa terancam wajib menolong semampunya, dan memberi tahu polisi dari jauh tidak cukup ketika polisinya berdiri di sampingmu.
 < you: Ini urusan polisi, Dim.
 < dimas: Polisinya satu orang. Dia di sana. Dia sedang melihat kita.
 narrator: Langit mulai kelabu pukul lima. Kamu kembali ke makam, karena ada sesuatu di sana yang belum selesai kamu lihat. Sundari sudah lebih dulu jongkok di antara nisan-nisan kayu, dengan daftar di lututnya.
 sundari: Empat liang. Kalau dia memang gila, yang digali kan yang paling dekat, atau yang paling baru. Ini tidak dua-duanya.
-? Apa yang lebih dulu kamu tanyakan tentang empat liang itu?
-* [3] Riwayat kesehatan jiwa Sarkam. Orang waras tidak membuka makam.
+? {K} Apa yang lebih dulu kamu tanyakan tentang empat liang itu?
+* [3 w-1] Riwayat kesehatan jiwa Sarkam. Orang waras tidak membuka makam.
 > Puskesmas punya kartunya: tiga kali berobat karena tidak bisa tidur. Di kolom keluhan tertulis "pasien mengatakan anaknya belum pulang". Di kolom tindakan tertulis "diberi vitamin".
 ! Keadaan jiwa pelaku bisa menentukan pertanggungjawaban pidananya. Tetapi memulai dari sana berarti menjawab "mengapa" sebelum mengetahui "apa".
 < sundari: Saya juga tidak waras kalau tiga minggu tidak tidur, Pak.
-* [10 i+1 l+1 +b_makam_tanpa_nama] Siapa yang dikubur di sana.
+* [10 w+2 +b_makam_tanpa_nama] Siapa yang dikubur di sana.
 > Tiga dari empat papan itu kosong: jenazah perempuan tanpa identitas, titipan rumah sakit daerah. Yang keempat milik Mbok Rah, dan tulisannya luntur kena hujan. Pembuka liang itu tidak memilih makam yang baru. Ia memilih yang tidak bernama.
 ! Membaca korban lebih dulu sering membuka maksud pelaku. Pola pemilihan korban adalah petunjuk, dan petunjuk ini tidak ada di laporan mana pun.
 < sundari: (menurunkan pulpennya) Tanpa nama. Semuanya tanpa nama.
@@ -116,18 +116,18 @@ narrator: Ruangan itu mendadak terasa kekurangan udara.
 sarkam: Menulis namanya saja tidak bisa. Kelas dua berhenti, mengurus adiknya. Kalau mau kirim kabar, dia telepon. Dia teriak. Dikiranya orang jauh harus diteriaki. (hampir tersenyum) Tiga puluh empat kali saya telepon balik. Nyambung. Bunyi. Tidak pernah diangkat.
 dimas: (hati-hati) Mungkin ada teman yang mengetikkan, Pak.
 sarkam: Tiga tahun, Pak. Temannya tidak pernah ganti. Dan Rum tidak pernah panggil saya "Bapak". (mengusap layar retak itu dengan ibu jari) Pak'e. Dari kecil begitu. Pak'e.
-? Sarkam mengaku membuka empat makam. Ia juga baru saja melaporkan sesuatu yang lain. Apa yang kamu sarankan kepada Sundari?
-* [2 i-2] Kirim ia ke rumah sakit jiwa dulu. Keterangannya baru bisa dipakai kalau dokter bilang ia sehat.
+? {P} Sarkam mengaku membuka empat makam. Ia juga baru saja melaporkan sesuatu yang lain. Apa yang kamu sarankan kepada Sundari?
+* [2 w-3] Kirim ia ke rumah sakit jiwa dulu. Keterangannya baru bisa dipakai kalau dokter bilang ia sehat.
 > Sundari menatapmu cukup lama untuk membuatmu memeriksa ulang kalimatmu sendiri. Dua hari kemudian ia membawa pesan-pesan itu ke Kejari atas kemauannya sendiri, dan menaruhnya di mejamu tanpa bicara.
 ! Orang dengan gangguan jiwa pun tetap bisa menjadi pelapor dan saksi. Menolak laporan karena keadaan pelapornya sudah terjadi sebelas kali dalam perkara ini.
 < sundari: Berarti ini penolakan yang kedua belas, ya, Pak. Saya catat.
-* [10 i+3 l+1 +b_pesan_rum +sarkam_didengar] Catat laporan anaknya hari ini juga, dengan tiga puluh empat pesan itu sebagai lampiran. Soal makamnya diproses terpisah.
+* [10 s+1 w+3 +b_pesan_rum +sarkam_didengar] Catat laporan anaknya hari ini juga, dengan tiga puluh empat pesan itu sebagai lampiran. Soal makamnya diproses terpisah.
 > Laporan itu diterima pukul 08.05 pada kunjungannya yang kedua belas. Sarkam membubuhkan cap jempol, lalu melihat jempolnya yang biru seperti melihat sesuatu yang baru pertama kali berhasil.
 ! Setiap laporan tentang dugaan tindak pidana wajib diterima dan dicatat. Membuka makam tanpa hak memang dapat dipidana (Pasal 271 KUHP), tetapi perbuatan seseorang tidak menggugurkan haknya untuk melapor.
 < you: Dua perkara, Bu. Yang satu dia pelakunya. Yang satu lagi dia pelapornya. Jangan sampai yang pertama menelan yang kedua.
 < sundari: (sudah menulis) Nama anaknya siapa, Pak Sarkam?
 < sarkam: Rumiyati. (lama) Ibu orang pertama yang tanya.
-* [5 i+1 +b_pesan_rum] Selesaikan perkara makamnya dulu. Cerita tentang anaknya dimasukkan sebagai keadaan yang meringankan.
+* [5 w-1 +b_pesan_rum] Selesaikan perkara makamnya dulu. Cerita tentang anaknya dimasukkan sebagai keadaan yang meringankan.
 > Berkas makam itu rapi dalam seminggu. Cerita tentang Rum menempati setengah halaman di bagian akhir. Sundari membacanya, mencabut halaman itu, dan memfotokopinya untuk dirinya sendiri.
 ! Alasan pelaku memang meringankan. Tetapi alasan yang satu ini berisi dugaan kejahatan lain, yang harus dicatat dan diselidiki sendiri.
 < sarkam: Meringankan siapa, Pak?
@@ -167,7 +167,7 @@ sundari: Operator butuh surat, dan suratnya butuh perkara. Saya baru punya sebel
 * [4] Wanasari. Ketiga malam itu semuanya ada di jadwalnya.
 > Sundari menunjuk tanggal 16 Maret. Malam itu Wanasari gelap sampai subuh, dan empat keluarga menerima kabar pukul setengah delapan. "Bukan dari sana," katanya. Yang tersisa tinggal satu baris.
 ! Petunjuk harus cocok dua arah: menjelaskan yang terjadi, dan tidak bertentangan dengan yang tidak terjadi.
-* [10 l+2 +b_malam_padam] Kalisuwung. Hanya di sana malam padamnya sama persis dengan malam yang sunyi.
+* [10 +b_malam_padam] Kalisuwung. Hanya di sana malam padamnya sama persis dengan malam yang sunyi.
 > Tidak ada yang bersuara. 9 Februari. Kalian berdua ingat malam itu. Kalian tidur di atas tikar di desa itu, listriknya padam, dan di suatu tempat tidak jauh dari kalian, sebelas ponsel sedang menunggu sinyal.
 ! Data yang kelihatannya tidak berhubungan bisa menjadi petunjuk bila polanya tepat, termasuk pada hari-hari yang tidak terjadi apa-apa.
 * [3] Sidorame dan Tegalarum. Dua dari tiga malamnya cocok, dan penduduknya paling banyak.
@@ -175,16 +175,16 @@ sundari: Operator butuh surat, dan suratnya butuh perkara. Saya baru punya sebel
 ! "Sebagian besar cocok" belum cukup. Satu malam yang tidak cocok menggugurkan seluruh dugaan.
 dimas: (duduk pelan-pelan) Jangkriknya. Saya bilang kan. Saya bilang tidak ada jangkriknya.
 endah: Sekarang bagian yang lebih sulit. Sebelas keluarga masih percaya anaknya sehat. Mereka akan menerima kabar lagi hari Kamis.
-? Apa yang kamu katakan kepada sebelas keluarga itu?
-* [6 +keluarga_menunggu] Belum sekarang. Pinjam ponselnya dengan alasan pemeriksaan operator, dan beri tahu mereka sesudah ada kepastian.
+? {A} Apa yang kamu katakan kepada sebelas keluarga itu?
+* [6 s-1 +keluarga_menunggu] Belum sekarang. Pinjam ponselnya dengan alasan pemeriksaan operator, dan beri tahu mereka sesudah ada kepastian.
 > Sepuluh keluarga meminjamkannya. Yang kesebelas bertanya apakah anaknya berbuat salah. Sundari menjawab tidak, lalu duduk di motornya selama sepuluh menit sebelum bisa menyalakan mesinnya.
 ! Menunda pemberitahuan kadang diperlukan demi penyelidikan. Tetapi korban dan keluarganya berhak tahu perkembangan perkara, dan alasan yang dibuat-buat akan mereka ingat.
 < sundari: Dia tanya, "Anak saya nakal, ya, Bu?" (diam) Saya polisi sebelas tahun nanti juga tidak akan lupa itu.
-* [2 i-1 t+2 +umpan_dibaca] Minta satu keluarga membalas bahwa ibunya meninggal, lalu lihat siapa yang datang melayat.
+* [2 w-3 t+2 +umpan_dibaca] Minta satu keluarga membalas bahwa ibunya meninggal, lalu lihat siapa yang datang melayat.
 > Tidak ada yang datang melayat. Malam Jumat berikutnya ada tambahan dua ratus ribu, dengan keterangan "buat kembang". Sejak malam itu semua pesan menjadi lebih pendek.
 ! Penyidik tidak boleh memperalat keluarga korban untuk memancing pelaku tanpa perlindungan dan tanpa memberi tahu risikonya. Siasat seperti ini juga memperingatkan pelaku.
 < endah: Kamu menyuruh seorang ibu menulis bahwa ia sudah mati, kepada anaknya yang mungkin sudah mati.
-* [10 i+2 l+1 +keluarga_diberi_tahu] Yang kita tahu, dan yang belum kita tahu. Lalu minta mereka membalas pesannya seperti biasa.
+* [10 s+2 w+2 +keluarga_diberi_tahu] Yang kita tahu, dan yang belum kita tahu. Lalu minta mereka membalas pesannya seperti biasa.
 > Sebelas ruang tamu. Sebelas kali kalimat yang sama, dan tidak sekali pun lebih mudah. Seorang ibu mendengarkan sampai selesai, lalu bertanya apakah ia masih boleh membalas "iya, Nduk, jaga kesehatan" malam Jumat nanti. Kamu bilang boleh.
 ! Keluarga korban berhak atas kabar yang jujur tentang perkaranya. Menyebut batas pengetahuan sendiri melindungi mereka dari harapan palsu, dan membuat mereka mau membantu.
 < you: Kita tidak bilang anaknya meninggal. Kita tidak tahu. Kita bilang yang mengetik bukan anaknya.
@@ -213,18 +213,18 @@ randu: Tidak ada yang bilang. (mengelap meja) Orang yang datang ke sini membawa 
 narrator @yuli: Di kursi kesebelas duduk seorang perempuan yang memeluk tas kain. Ia memeluknya seperti orang memeluk bayi di dalam bus.
 randu: Nah, itu Bu Yuli. Dagangannya sepi, orang yang menagih banyak. Sudah saya carikan jalan. Malam Jumat nanti, ya, Bu? Sendirian saja. Kalau ada yang tahu, batal.
 yuli: (menunduk) Iya, Mbah.
-? Mbah Randu masuk sebentar mengambil gula. Kamu punya kira-kira satu menit dengan Yuli. Apa yang kamu lakukan?
-* [10 i+2 l+1 t-1 +yuli_diperingatkan] Duduk di sebelahnya. Beri nomormu, dan minta ia mengatakan kepada satu orang yang ia percaya ke mana ia pergi malam Jumat.
+? {P} Mbah Randu masuk sebentar mengambil gula. Kamu punya kira-kira satu menit dengan Yuli. Apa yang kamu lakukan?
+* [10 w+2 t-1 +yuli_diperingatkan] Duduk di sebelahnya. Beri nomormu, dan minta ia mengatakan kepada satu orang yang ia percaya ke mana ia pergi malam Jumat.
 > Yuli tidak menjawab. Ia mengambil pensil dari tasnya dan menulis nomormu di tepi kain dagangannya, kecil sekali, di tempat yang nanti tertutup jahitan.
 ! Orang yang sedang diperdaya jarang percaya kalau langsung diberi tahu. Yang bisa diberikan adalah jalan keluar yang bisa ia pakai sendiri nanti, tanpa harus mengaku sekarang.
 < you: Saya tidak melarang Ibu datang. Saya cuma minta satu orang tahu Ibu ke sini. Satu saja.
 < yuli: (sangat pelan) Katanya nanti batal.
 < you: Kalau batal karena itu, Bu, berarti yang batal bukan rezekinya.
-* [4 l-1] Minta Sundari membawanya ke Polsek sekarang untuk dimintai keterangan.
+* [4 w-1] Minta Sundari membawanya ke Polsek sekarang untuk dimintai keterangan.
 > Yuli menyangkal semuanya: tidak ada utang, tidak ada malam Jumat, ia cuma mampir minum. Dua jam kemudian ia pulang. Sejak itu teleponnya tidak pernah ia angkat kalau nomornya tidak ia kenal.
 ! Orang hanya bisa dipanggil sebagai saksi dengan cara yang sah, dan saksi yang dipaksa saat ia ketakutan jarang berkata benar.
 < yuli: Saya tidak salah apa-apa, Bu. Tolong jangan bilang suami saya.
-* [3 l-1] Katakan dengan suara keras bahwa menggandakan uang itu penipuan, supaya ia dan semua tamu di luar mendengar.
+* [3 w-1 t+1] Katakan dengan suara keras bahwa menggandakan uang itu penipuan, supaya ia dan semua tamu di luar mendengar.
 > Beberapa tamu tertawa. Mbah Randu kembali membawa gula dan ikut tertawa, paling pelan dan paling lama. Yuli memindahkan kursinya menjauh darimu.
 ! Peringatan di depan orang banyak sering membuat orang yang diperdaya justru membela penipunya, karena mengakui berarti malu.
 < randu: Betul kata Pak Jaksa. Banyak yang palsu. (menaruh gula di cangkir Yuli) Hati-hati, ya, Bu.
@@ -238,18 +238,18 @@ narrator: Kamu membaca foto itu sampai ke baris paling bawah. Dagangan sepi. Kak
 you: Bapak saya tidak ada di sini.
 sundari: Apa?
 you: Tidak apa-apa, Bu.
-? Ada satu hal yang tidak berasal dari buku warung itu. Kepada siapa kamu mengatakannya?
+? {A} Ada satu hal yang tidak berasal dari buku warung itu. Kepada siapa kamu mengatakannya?
 * [5 +b_catatan_warung] Cukup kepada Dimas, malam itu, di kos.
 > Dimas mendengarkan tanpa satu lelucon pun, dan itu lebih menakutkan daripada ceritanya. "Kalau bukan dari buku itu," katanya akhirnya, "berarti ada orang yang memberi tahu dia siapa kamu sebelum kamu datang."
 ! Informasi pribadi jaksa yang jatuh ke tangan orang yang sedang diselidiki adalah ancaman terhadap penanganan perkara. Teman bisa menguatkan, tetapi hanya pimpinan yang bisa menindaklanjuti.
 < dimas: Kenapa kamu tidak pernah cerita?
 < you: Kamu tidak pernah tanya.
 < dimas: Saya tanya sekarang.
-* [10 i+3 l+1 +b_catatan_warung +bocoran_dicatat] Kepada Endah, dan minta dicatat bahwa keterangan pribadimu sudah sampai ke orang yang sedang diselidiki.
+* [10 s+3 +b_catatan_warung +bocoran_dicatat] Kepada Endah, dan minta dicatat bahwa keterangan pribadimu sudah sampai ke orang yang sedang diselidiki.
 > Pulpen Endah berhenti di tengah kata. "Delapan bulan," katanya pelan, lalu ia menulis berita acaranya sendiri, tidak menyuruh staf. Baru di tangga kamu sadar: kamu tidak menyebut berapa lama.
 ! Jaksa yang keterangan pribadinya dipegang pihak yang berperkara wajib melapor, supaya pimpinan bisa menilai risiko tekanan dan benturan kepentingan sejak awal.
 < you: Ia menyebut perkara Bapak saya, Bu. Saya tidak pernah menceritakannya kepada siapa pun di kantor ini.
-* [2 i-1 t+2 +b_catatan_warung] Tidak kepada siapa-siapa. Itu urusan keluargamu, bukan urusan perkara.
+* [2 s-2 t+2 +b_catatan_warung] Tidak kepada siapa-siapa. Itu urusan keluargamu, bukan urusan perkara.
 > Kamu menyimpannya. Malamnya kamu bermimpi tentang ruang sidang yang pintunya tidak bisa kamu temukan. Di kursi pengunjung, seseorang menuang teh.
 ! Rahasia yang dipegang lawan lebih berbahaya kalau hanya kamu dan dia yang tahu. Itulah yang membuat orang bisa ditekan.
 < sundari: Muka Bapak pucat.
@@ -273,16 +273,16 @@ sundari: (suaranya tinggal napas) Nomor kedua.
 narrator: Azan. Dari tempat yang sama. Nomor ketiga: suara bayi tertawa. Nomor keempat, lagu ulang tahun. Kamu sadar sedang mendengarkan selera sebelas perempuan, satu per satu, dan tidak seorang pun akan mengangkatnya.
 dimas: (mencengkeram lenganmu) Ada yang mengetik di dalam. Dengar. Itu bunyi orang mengetik.
 ginah: (dari dalam, suaranya biasa saja) Mbah? Itu bunyi semua, Mbah. Banyak yang kangen malam ini.
-? Pintu dapur tidak dikunci. Izin penggeledahan belum ada. Yuli ada di suatu tempat di dalam pagar ini. Apa keputusanmu?
-* [10 i+2 l+2 t-1 +b_rak_ponsel +geledah_sah] Masuk sekarang lewat Sundari dan dua anggota Polsek. Catat jam dan alasannya, dan mintakan persetujuan pengadilan besok pagi.
+? {D} Pintu dapur tidak dikunci. Izin penggeledahan belum ada. Yuli ada di suatu tempat di dalam pagar ini. Apa keputusanmu?
+* [10 w+2 t-1 +b_rak_ponsel +geledah_sah] Masuk sekarang lewat Sundari dan dua anggota Polsek. Catat jam dan alasannya, dan mintakan persetujuan pengadilan besok pagi.
 > Sundari menulis "19.31, orang dalam bahaya" di telapak tangannya karena bukunya jatuh, lalu mendorong pintu itu dengan ujung sepatu.
 ! Dalam keadaan mendesak, penyidik boleh menggeledah tanpa izin lebih dulu, lalu meminta persetujuan ketua pengadilan negeri paling lama dua kali dua puluh empat jam (Pasal 113 KUHAP). Keselamatan orang adalah alasan yang mendesak.
 < you: Tulis jamnya dulu, Bu. Satu baris. Sesudah itu tidak ada lagi yang perlu ditunggu.
-* [4 l-1 +b_rak_ponsel] Tahan di luar sampai izinnya keluar. Semua bukti di dalam percuma kalau cara mendapatkannya salah.
+* [4 w-2 +b_rak_ponsel] Tahan di luar sampai izinnya keluar. Semua bukti di dalam percuma kalau cara mendapatkannya salah.
 > Izin itu turun pukul 21.05 lewat telepon panitera. Ketika pintu dibuka, tungku dapur menyala terang untuk ukuran orang yang sudah selesai memasak. Dua ponsel sudah meleleh. Sembilan lainnya masih berderet di rak.
 ! Kehati-hatian soal izin itu benar untuk keadaan biasa. Undang-undang sudah menyediakan jalan untuk keadaan mendesak, dan nyawa orang termasuk di dalamnya.
 < sundari: Dua jam, Pak. (tidak melepaskan pandangannya dari pintu) Bapak yang nanti menghitungnya, atau saya?
-* [1 i-2 l-4 END:pohon_ketiga_belas] Jangan tunggu siapa pun. Ada cahaya senter di tengah kebun. Lompat pagar dan lari ke sana sendirian.
+* [1 w-3 t+3 END:pohon_ketiga_belas] Jangan tunggu siapa pun. Ada cahaya senter di tengah kebun. Lompat pagar dan lari ke sana sendirian.
 > Kamu tidak mendengar Dimas memanggil. Kapuknya tebal di tanah, dan langkahmu tidak berbunyi. Kamu mengira itu menguntungkanmu.
 ! Mendatangi pelaku sendirian, tanpa penyidik dan tanpa memberi tahu siapa pun, membahayakan dirimu dan orang yang ingin kamu selamatkan.
 < dimas: (berteriak dengan berbisik) Kamu ke mana?! Hei!
@@ -298,17 +298,17 @@ ginah: Di belakang. Semuanya di belakang. (menekan tombol kirim) Kasihan kalau o
 narrator: Di ujung rak ada satu ponsel lagi. Lebih baru daripada yang lain. Plesternya kosong. Sundari mengangkatnya dengan sapu tangan, menekan nomornya sendiri, dan di sakunya sebuah ponsel bergetar.
 ginah: Yang itu jangan, Bu. (untuk pertama kali, ia kelihatan cemas) Itu titipan.
 narrator: Dari arah kebun terdengar bunyi cangkul. Sekali. Lalu sekali lagi. Pelan, seperti orang yang tidak sedang terburu-buru.
-? Suara itu kira-kira enam puluh langkah dari dapur. Siapa pergi, dan siapa tinggal?
-* [4 l-1 +yuli_meninggal] Semua tetap di dapur menjaga rak ini sampai bantuan Polres datang. Ini bukti sebelas pembunuhan.
+? {B} Suara itu kira-kira enam puluh langkah dari dapur. Siapa pergi, dan siapa tinggal?
+* [4 w-1 +yuli_meninggal] Semua tetap di dapur menjaga rak ini sampai bantuan Polres datang. Ini bukti sebelas pembunuhan.
 > Bantuan datang empat puluh menit kemudian. Bukti di rak itu utuh. Di bawah lampu senter, Mbah Randu sedang memadatkan tanah dengan punggung cangkul, hati-hati, seperti orang menidurkan anak. Di sampingnya ada bibit randu yang akarnya masih dibungkus plastik.
 ! Menjaga bukti itu penting, tetapi tidak pernah lebih penting daripada orang yang masih bisa diselamatkan.
 < dimas: (memandangi rak itu, lalu pintu) Yang kedua belas belum ada plesternya. Masih ada waktu. Kenapa kita masih di sini?
-* [10 l+2 ->1651] Sundari, satu anggota, dan kamu ke kebun tanpa menyalakan senter. Dimas dan yang lain menjaga Ginah dan rak itu.
+* [10 w+2 ->1651] Sundari, satu anggota, dan kamu ke kebun tanpa menyalakan senter. Dimas dan yang lain menjaga Ginah dan rak itu.
 > Dimas berdiri di depan rak dengan kedua tangan terentang, seperti penjaga gawang, membelakangi sebelas orang yang tidak akan pernah ia kenal.
 ! Pembagian tugas menyelamatkan keduanya: orang yang terancam, dan bukti yang membuktikan nasib orang-orang sebelumnya.
 < you: Jangan disentuh. Jangan dimatikan. Kalau ada yang bunyi, tulis jamnya.
 < dimas: Kalau ada yang bunyi, saya pingsan. Tapi saya tulis dulu.
-* [5 l+1 +yuli_selamat +yuli_dirawat] Nyalakan semua lampu dan sirene mobil Polsek, biar ia tahu tempat ini sudah dikepung.
+* [5 +yuli_selamat +yuli_dirawat] Nyalakan semua lampu dan sirene mobil Polsek, biar ia tahu tempat ini sudah dikepung.
 > Lampu menyala, sirene meraung, dan di tengah kebun sebuah gelas jatuh. Mbah Randu ditangkap di pagar utara dengan sandal jepit. Yuli ditemukan duduk di dalam lubang, setengah gelas sudah ia minum. Tiga minggu kemudian barulah ia bisa bicara lagi.
 ! Kehadiran polisi yang mencolok bisa menghentikan kejahatan, tetapi juga bisa membuat korban dan pelaku bereaksi dengan cara yang tidak terduga.
 < sundari: Kalau dia panik, Pak?
@@ -328,15 +328,15 @@ randu: (dari belakangnya, bersandar pada cangkul, lembut sekali) Pelan-pelan saj
 narrator: Ada bagian dari kalimat itu yang benar, dan itu yang membuat perutmu mual.
 sundari: (bibirnya di telingamu) Sepuluh langkah. Kalau saya lari, dia kaget, dia minum. Kalau saya teriak, dia kaget, dia minum.
 narrator: Gelas itu sudah setinggi dagu.
-? Apa yang kamu lakukan?
-* [5 l+1 +yuli_selamat +yuli_dirawat] Beri isyarat kepada Sundari untuk melepaskan tembakan peringatan ke udara.
+? {D} Apa yang kamu lakukan?
+* [5 +yuli_selamat +yuli_dirawat] Beri isyarat kepada Sundari untuk melepaskan tembakan peringatan ke udara.
 > Yuli terlonjak, dan seteguk teh masuk sebelum gelasnya jatuh. Sundari sudah di dalam lubang itu sebelum kamu sempat berpikir. Tiga minggu di rumah sakit. Suaranya tidak pernah benar-benar kembali, tetapi anaknya bilang suara yang ini juga tidak apa-apa.
 ! Tembakan peringatan hanya boleh dilakukan dengan alasan yang kuat dan tidak membahayakan orang di sekitarnya. Di sini ia menghentikan pelaku, tetapi juga mengejutkan korban.
-* [10 i+1 l+2 +yuli_selamat] Panggil Yuli dengan suara biasa, seperti di pasar: "Bu Yuli, kain yang biru masih ada?"
+* [10 w+3 +yuli_selamat] Panggil Yuli dengan suara biasa, seperti di pasar: "Bu Yuli, kain yang biru masih ada?"
 > Yuli menoleh. Gelasnya berhenti. Seumur hidup ia menjawab pertanyaan itu sebelum sempat berpikir. "Tinggal dua meter, Pak," katanya, lalu ia melihat lubangnya, tanahnya, cangkulnya, dan gelas di tangannya sendiri, seperti orang yang baru turun dari bus di kota yang salah.
 ! Orang yang berada di bawah pengaruh ritual bisa ditarik kembali oleh sesuatu yang sangat biasa dari hidupnya sendiri. Yang menyelamatkannya adalah ia sempat berhenti sebentar.
 < yuli: (gemetar, mengulurkan gelas itu jauh-jauh dari badannya) Ini... ini tolong dipegangkan dulu, Pak.
-* [1 i-3 l-2 +yuli_meninggal] Tunggu sampai ia mengangkat cangkulnya. Tanpa itu, pembela akan bilang ini cuma upacara.
+* [1 w-4 +yuli_meninggal] Tunggu sampai ia mengangkat cangkulnya. Tanpa itu, pembela akan bilang ini cuma upacara.
 > Ia tidak perlu mengangkat cangkulnya. Yuli minum sampai habis, tersenyum kepadanya, dan duduk. Kamu mendapatkan bukti yang sempurna. Sundari tidak pernah lagi memanggilmu "Pak". Ia memanggilmu "Jaksa".
 ! Aparat wajib mencegah kejahatan yang sedang berlangsung di depan matanya. Percobaan sudah dapat dipidana sejak ada permulaan pelaksanaan; tidak perlu menunggu korbannya meninggal.
 < sundari: (menoleh kepadamu, tidak percaya) Menunggu apa?
@@ -376,13 +376,13 @@ narrator: Di meja lipat, Sundari menata enam benda. Ancaman pidananya bergantung
 = gelas-teh | Nota toko pertanian | Racun hama yang sama dengan isi gelas Yuli, dibeli tiga hari sebelumnya. Ia tidak punya ladang. | ya | Racunnya dibeli lebih dulu, oleh orang yang tidak memerlukannya untuk apa pun.
 = kesaksian | Kata kepala dusun | "Orangnya baik, selalu menyumbang kalau ada yang meninggal." | tidak | Itu penilaian tentang wataknya. Dan kalimat itu sekarang terdengar berbeda.
 ~ Cari tiga hal yang tanggalnya lebih tua daripada malam Jumat itu.
-* [10 i+1 l+2 +b_dua_belas_pohon +rencana_terbukti] Lubangnya, racunnya, dan namanya sudah siap sebelum orangnya datang.
+* [10 +b_dua_belas_pohon +rencana_terbukti] Lubangnya, racunnya, dan namanya sudah siap sebelum orangnya datang.
 > Dr. Yohanes membaca plester itu, lalu menaruhnya kembali dengan dua tangan. "Saya sudah melihat banyak rencana," katanya. "Belum pernah yang sudah menyiapkan ucapan rindunya."
 ! Pembunuhan berencana (Pasal 459 KUHP) menuntut bukti bahwa pelaku punya waktu untuk berpikir dengan tenang dan tetap melanjutkannya. Persiapan yang mendahului perbuatan adalah bukti terkuatnya.
 * [5 +b_dua_belas_pohon +rencana_terbukti] Dua mendahului malam itu. Satu hanya menjelaskan orangnya atau alasannya.
 > Sundari menggeser satu benda ke pinggir meja. "Ini nanti ditanya pembela sejam, Pak," katanya. Kalian menggantinya sebelum berkas dikirim.
 ! Motif dan watak membantu hakim memahami perkara, tetapi unsur rencana dibuktikan dengan waktu dan persiapan.
-* [2 l-1 +b_dua_belas_pohon] Yang kamu pilih menjelaskan mengapa, bukan kapan.
+* [2 +b_dua_belas_pohon] Yang kamu pilih menjelaskan mengapa, bukan kapan.
 > Dr. Yohanes mengulang pertanyaannya dengan sabar: kapan ia tahu Yuli tidak akan pulang? Kalian menyusun ulang meja itu dari awal, dan Sundari yang menemukan plesternya.
 ! Tanpa bukti persiapan, perbuatan yang sama bisa dinilai sebagai pembunuhan biasa dengan ancaman yang jauh lebih ringan.
 forensik: Satu hal lagi. Pohon kedua belas. Tanahnya pernah digali, ditutup, lalu digali lagi. Ada serat kain dan tiga kancing. (menutup mapnya) Orangnya tidak ada.
@@ -391,16 +391,16 @@ narrator @panji: Sebuah mobil hitam berhenti di luar pita. Yang turun menyalami 
 panji: Pak Jaksa yang mobilnya mogok. (menjabat tanganmu dengan hangat) Saya berutang kopi kepada mobil itu. Ini perkara terbesar di Waringin sejak saya lahir, dan Bapak menemukannya dari atas tikar.
 sundari: Siap, Komandan. Mohon izin, ponsel kedua belas belum ada di daftar barang bukti.
 panji: Saya yang ambil, Sun. Semalam. Itu milik informan kami; kalau nomornya keluar, dia mati. (mengeluarkan selembar kertas yang sudah dilipat rapi) Ini tanda terimanya. Saya teken sendiri, supaya Pak Jaksa tenang.
-? Apa yang kamu lakukan dengan ponsel kedua belas?
-* [5 l+1 +b_ponsel_kedua_belas] Terima penjelasannya, simpan salinan tanda terima itu, dan laporkan kepada Endah.
+? {A} Apa yang kamu lakukan dengan ponsel kedua belas?
+* [5 +b_ponsel_kedua_belas] Terima penjelasannya, simpan salinan tanda terima itu, dan laporkan kepada Endah.
 > Endah membaca tanda terima itu dua kali dan memasukkannya ke map yang bukan map perkara. "Informan," katanya. "Kata yang bagus. Tidak ada yang boleh bertanya sesudah kata itu."
 ! Identitas informan memang dilindungi. Tetapi perlindungan itu tidak menghapus kewajiban mencatat semua benda yang diambil dari tempat kejadian.
 < panji: Terima kasih pengertiannya. (menepuk bahumu) Jarang ada jaksa yang paham lapangan.
-* [3 i-2] Percayai saja. Kapolres tentu tahu apa yang ia kerjakan, dan perkaranya sudah cukup kuat tanpa itu.
+* [3 s-3] Percayai saja. Kapolres tentu tahu apa yang ia kerjakan, dan perkaranya sudah cukup kuat tanpa itu.
 > Panji tersenyum dan melipat kembali kertasnya. Sundari tidak. Malam itu ia menempelkan selembar kertas karbon di buku catatannya: bekas tekanan tanda tangan itu masih terbaca.
 ! Barang dari tempat kejadian yang tidak tercatat memutus rantai penguasaan bukti. Penuntut umum berwenang meminta berkas dilengkapi.
 < sundari: (setelah mobil itu pergi) Bapak percaya?
-* [10 i+3 t+3 +b_ponsel_kedua_belas +ponsel_ditagih] Tulis di petunjuk kelengkapan berkas: ponsel itu harus masuk daftar barang bukti, dengan tanda terima Kapolres sebagai lampiran.
+* [10 s+3 t+3 +b_ponsel_kedua_belas +ponsel_ditagih] Tulis di petunjuk kelengkapan berkas: ponsel itu harus masuk daftar barang bukti, dengan tanda terima Kapolres sebagai lampiran.
 > Jawaban Polres datang tepat waktu, sopan, dan tidak menjawab apa-apa: "Barang dimaksud tidak berkaitan dengan perkara." Kamu melampirkannya juga. Sekarang ada dua lembar kertas dengan tanda tangan yang sama.
 ! Penuntut umum dapat mengembalikan berkas dengan petunjuk untuk dilengkapi. Penolakan tertulis pun berguna, karena mencatat siapa yang bertanggung jawab atas benda yang hilang.
 < you: Informannya boleh dirahasiakan, Pak Kapolres. Ponselnya tidak. Saya hanya minta satu baris di daftar.
@@ -423,11 +423,11 @@ randu: Saya tidak pernah menjemput siapa-siapa. Pintu saya tidak dikunci. Mereka
 > Hakim anggota mencatatnya. Mbah Randu mengangguk-angguk, seperti guru yang mendengar muridnya hampir benar.
 ! Aturannya tepat, tetapi kalimat ini tanpa sengaja mengiyakan bahwa para korban setuju untuk mati. Mereka tidak pernah setuju.
 < randu: Nah. Jadi mereka setuju, kata Pak Jaksa.
-* [10 #logika i+1] Mereka turun karena dijanjikan akan naik lagi, Yang Mulia. Yang tahu mereka tidak akan naik cuma satu orang.
+* [10 #logika] Mereka turun karena dijanjikan akan naik lagi, Yang Mulia. Yang tahu mereka tidak akan naik cuma satu orang.
 > Ruangan itu sangat sunyi. Di kursi kesembilan, seseorang membetulkan letak foto yang miring.
 ! Kehendak yang lahir dari tipu daya bukan persetujuan. Pelaku memperalat ketidaktahuan korbannya, dan perbuatan itu tetap perbuatannya.
 < randu: (memiringkan kepala) Anak pintar.
-* [2 #gertak l-1] Tanyakan dengan suara keras apakah ia tidak malu mengatakan itu di depan sebelas kursi kosong.
+* [2 w-1 #gertak] Tanyakan dengan suara keras apakah ia tidak malu mengatakan itu di depan sebelas kursi kosong.
 > "Malu itu untuk yang masih kelihatan orangnya, Pak Jaksa," jawabnya ramah. Seorang ibu di barisan kedua mulai menangis, dan hakim harus menunggu.
 ! Kemarahan penuntut umum tidak membuktikan apa pun, dan memberi terdakwa kesempatan untuk tampak lebih tenang daripada negara.
 randu: Tehnya juga teh biasa. Kalau sesudah itu ada yang dipanggil, ya, karena memang sudah waktunya. Saya hanya menemani. Di mana salahnya orang menemani?
@@ -440,7 +440,7 @@ randu: Tehnya juga teh biasa. Kalau sesudah itu ada yang dipanggil, ya, karena m
 = uang | Uang para korban | Rp400 juta lebih dalam sebelas tahun. | tidak | Uang menjelaskan alasannya, bukan apakah kematian itu kebetulan.
 = piagam | Piagam "Ahli Spiritual Nasional" | Dibingkai, ada capnya. | tidak | Piagam itu hanya membuktikan ada orang yang menjual piagam.
 ~ Kebetulan tidak bisa memilih gelas, dan tidak bisa mencangkul lebih dulu.
-* [10 i+1] Gelasnya dibedakan, dan lubangnya mendahului tamunya.
+* [10] Gelasnya dibedakan, dan lubangnya mendahului tamunya.
 > "Dua hari," ulang ketua majelis, menulis. Mbah Randu melihat cangkulnya di meja barang bukti dengan kangen.
 ! Dua bukti ini saling mengunci: satu menunjukkan pengetahuan, satu menunjukkan persiapan. Bersama-sama keduanya menutup kemungkinan kebetulan.
 < you: Kalau memang sudah waktunya, Yang Mulia, mengapa waktunya selalu malam Jumat, dan lubangnya selalu sudah ada?
@@ -463,7 +463,7 @@ randu: Pengadilan ini percaya kepada yang kelihatan, Yang Mulia. Yang saya kerja
 > Ketua majelis mengangkat kepala pelan-pelan. Mbah Randu tersenyum lebar, untuk pertama kali memperlihatkan giginya.
 ! Mimpi bukan alat bukti. Dengan mengatakannya, penuntut umum mengakui gelanggang yang ditawarkan terdakwa.
 < randu: Tehnya manis, ya, di mimpi itu?
-* [10 #akui i+1] Ilmunya tidak saya tuntut. Silakan dipercaya. Yang saya tuntut cangkulnya, gelasnya, dan sebelas ponsel di dapurnya.
+* [10 s+1 #akui] Ilmunya tidak saya tuntut. Silakan dipercaya. Yang saya tuntut cangkulnya, gelasnya, dan sebelas ponsel di dapurnya.
 > Hakim anggota yang paling tua menyembunyikan senyumnya di balik berkas. Mbah Randu menghela napas, seperti orang yang kehabisan gula.
 ! Negara tidak mengadili keyakinan. Yang diadili adalah perbuatan yang bisa dilihat, diukur, dan diuji.
 < you: Yang tidak kelihatan bukan wewenang saya, Yang Mulia. Yang kelihatan saja sudah sebelas.
@@ -471,7 +471,7 @@ narrator @randu: Mbah Randu diam. Ia memandangmu dengan sayang, dan kamu tahu ap
 randu: Pak Jaksa ini sebenarnya tidak marah kepada saya. Ia marah kepada meja ini. (mengusap meja terdakwa) Bapaknya pernah duduk di sini juga, Yang Mulia. Delapan bulan. Untuk satu tanda tangan. Coba ditanya, yang ia kejar hari ini siapa?
 ?d [Meja yang sama] Semua mata di ruangan itu pindah kepadamu. Apa jawabanmu?
 ~ ujian: Menyeretmu ke kursimu sendiri | Ia ingin melihat apakah kamu akan marah, malu, atau bersembunyi. Ketiganya menguntungkannya. Yang tidak ia perkirakan adalah jawaban yang jujur dan pendek.
-* [10 #akui i+2] Benar, Yang Mulia. Karena itu semua bukti dalam berkas ini saya periksa dua kali. Boleh saya lanjutkan?
+* [10 s+1 #akui] Benar, Yang Mulia. Karena itu semua bukti dalam berkas ini saya periksa dua kali. Boleh saya lanjutkan?
 > Ketua majelis memandangmu cukup lama. "Silakan," katanya, dengan suara yang sedikit berbeda daripada sebelumnya. Di kursi pengunjung, Dimas menutup wajahnya dengan dua tangan.
 ! Serangan terhadap pribadi penuntut umum dijawab paling baik dengan kejujuran singkat, lalu kembali ke bukti. Menyangkal akan membuatnya terdengar seperti rahasia.
 < randu: (pelan, untuk dirinya sendiri) Sayang. Hampir.
@@ -479,7 +479,7 @@ randu: Pak Jaksa ini sebenarnya tidak marah kepada saya. Ia marah kepada meja in
 > Keberatanmu diterima. Semua orang di ruangan itu tetap mendengarnya, dan beberapa orang menuliskannya.
 ! Keberatan itu tepat secara acara. Tetapi yang ditanam terdakwa adalah keraguan tentang niatmu, dan keberatan saja tidak mencabutnya.
 < hakim: Diterima. Terdakwa menjawab yang ditanyakan saja.
-* [2 #gertak i-1] Jawab bahwa ayahmu tidak bersalah, dan suruh ia menutup mulutnya.
+* [2 w-1 #gertak] Jawab bahwa ayahmu tidak bersalah, dan suruh ia menutup mulutnya.
 > Suaramu pecah di kata "ayah". Mbah Randu mengangguk puas dan bersandar. Sidang diskors lima belas menit.
 ! Terdakwa mencari tempat untuk menekan, dan ia baru saja menemukannya. Penuntut umum yang kehilangan kendali membuat majelis meragukan penilaiannya.
 < dimas: (di koridor) Minum dulu. Bukan teh.
@@ -490,7 +490,7 @@ randu: Ya sudah. Saya ini orang tua, Yang Mulia. Tamu saya ratusan. Nama-nama ya
 > Itu penyangkalannya, dan sendirian ia masih bisa dipertahankan. Hakim menunggu kalimat yang merobohkannya.
 ! Bantahan baru runtuh bila diletakkan di samping kalimat lain yang tidak mungkin benar bersamanya.
 < randu: Betul. Tidak kenal.
-* [10 l+1] Rum itu pohonnya paling cepat besar.
+* [10] Rum itu pohonnya paling cepat besar.
 > Butuh tiga detik sebelum semua orang mengerti apa yang baru saja mereka dengar. Di barisan paling belakang, Sarkam berdiri. Ia tidak berkata apa-apa. Ia hanya berdiri sampai sidang hari itu selesai.
 ! Orang yang tidak ingat siapa Rum tidak mungkin tahu pohon mana yang miliknya. Keterangan terdakwa di sidang adalah alat bukti, termasuk yang terlepas tanpa sengaja.
 < you: Saya tidak punya pertanyaan lagi tentang siapa yang ia kenal, Yang Mulia.
@@ -509,7 +509,7 @@ hakim: Majelis punya satu pertanyaan untuk penuntut umum. Sebelas keluarga di ru
 > "Akan kami pertimbangkan," kata ketua majelis, dan menutup mapnya sedikit lebih cepat daripada yang kamu harapkan.
 ! Cara pelaku menyembunyikan perbuatannya memang dapat memberatkan. Tetapi pertanyaan majelis adalah tentang keluarga, bukan tentang terdakwa.
 < hakim: Itu untuk terdakwa. Saya bertanya tentang mereka.
-* [10 #akui i+2] Nyatakan palsu, Yang Mulia. Supaya sebelas orang ini resmi meninggal, dan keluarganya boleh berhenti menunggu.
+* [10 s+1 #akui] Nyatakan palsu, Yang Mulia. Supaya sebelas orang ini resmi meninggal, dan keluarganya boleh berhenti menunggu.
 > Tidak ada tepuk tangan; orang tidak bertepuk tangan di tempat seperti itu. Tetapi di barisan kedua, seorang ibu mengeluarkan ponselnya, menekan satu tombol lama sekali, dan memasukkannya kembali ke tas.
 ! Putusan pidana juga memberi kepastian tentang nasib korban. Keluarga membutuhkannya untuk akta kematian, hak waris, dan hal lain yang tidak bisa diselesaikan selama seseorang dianggap masih hidup.
 < hakim: (setelah beberapa saat) Dicatat.
@@ -524,23 +524,23 @@ narrator @endah: Endah menutup jendela supaya suara dari pagar tidak ikut masuk.
 endah: Ancaman tertingginya pidana mati. Undang-undang sekarang mengharuskan masa percobaan sepuluh tahun, dan hakim harus mempertimbangkan penyesalan serta perannya. Semua orang di luar pagar itu sudah tahu apa yang mereka mau. Saya ingin tahu apa yang kamu tulis.
 narrator [?yuli_meninggal]: Di sudut mejanya ada foto Yuli yang diserahkan anaknya. Anak itu delapan tahun. Ia menulis di belakangnya: "Ibu sudah bilang ke saya mau ke mana."
 narrator [?yuli_selamat]: Di kursi tamu ada bungkusan dari Yuli: dua meter kain biru. Di dalamnya ada secarik kertas. "Katanya masih dicari."
-? Apa isi halaman itu?
+? {A} Apa isi halaman itu?
 * [5 +tuntutan_disusun] Sebelas korban, sebelas tahun, dan pidana mati. Tidak perlu kata lain.
 > Endah mengembalikannya dengan satu lingkaran di tengah halaman yang kosong. "Ini benar," katanya. "Dan ini juga yang ditulis orang di pagar. Bedamu dengan mereka apa?"
 ! Tuntutan pidana wajib memuat pertimbangan tentang perbuatan, peran, keadaan yang memberatkan dan yang meringankan. Makin berat pidananya, makin lengkap alasannya.
 < you: Apa lagi yang harus ditulis, Bu?
 < endah: Yang membuat orang seratus tahun lagi percaya bahwa kita berpikir dulu.
-* [10 i+2 l+1 +tuntutan_disusun] Mengapa pidana terberat pantas diminta, lalu semua yang bisa dikatakan untuk meringankannya, ditulis sama jujurnya.
+* [10 s+1 w+2 +tuntutan_disusun] Mengapa pidana terberat pantas diminta, lalu semua yang bisa dikatakan untuk meringankannya, ditulis sama jujurnya.
 > Bagian kedua lebih lama kamu tulis daripada bagian pertama. Umurnya enam puluh tujuh. Ia tidak pernah menyangkal tempat para korban. Endah membacanya sampai selesai, lalu untuk pertama kali ia memanggil kamu dengan nama depanmu saja.
 ! Pasal 100 KUHP: pidana mati dijatuhkan dengan masa percobaan sepuluh tahun, dengan memperhatikan rasa penyesalan dan harapan untuk memperbaiki diri, atau peran terdakwa. Penuntut umum wajib mengemukakan keadaan yang meringankan juga.
 < you: Kalau saya cuma menulis yang membuat saya marah, Bu, itu bukan tuntutan. Itu surat.
-* [3 i-1] Serahkan seluruhnya kepada majelis. Perkara sebesar ini bukan untuk diputuskan jaksa baru.
+* [3 w-1] Serahkan seluruhnya kepada majelis. Perkara sebesar ini bukan untuk diputuskan jaksa baru.
 > Endah mendorong kertas itu kembali kepadamu. "Hakim memutus," katanya. "Tetapi sebelum itu negara harus berani bilang apa yang ia minta. Negara itu, sayangnya, malam ini kamu."
 ! Menuntut pidana adalah tugas penuntut umum. Menyerahkannya tanpa sikap berarti membiarkan hakim memutus tanpa mendengar negara.
 < endah: Tulis ulang. Saya tunggu. Saya tidak ada acara.
 endah: Sekarang istrinya. Ia tidak pernah memegang cangkul. Penasihat hukumnya bilang ia hanya disuruh mengetik.
-? Bagaimana kamu menempatkan peran Ginah?
-* [10 i+1 l+1 +ginah_dituntut] Ikut serta dalam pembunuhannya. Plester bertulisan "YULI" itu dibuat sebelum Yuli meninggal.
+? {K} Bagaimana kamu menempatkan peran Ginah?
+* [10 s+1 +ginah_dituntut] Ikut serta dalam pembunuhannya. Plester bertulisan "YULI" itu dibuat sebelum Yuli meninggal.
 > Ginah mendengarkan pembacaan dakwaan dengan kacamata bacanya, mengikuti setiap baris dengan jari. Ketika sampai ke namanya, ia bertanya kepada penasihat hukumnya siapa yang sekarang mengisi pulsa.
 ! Orang yang tahu rencananya dan menyiapkan bagian penting dari perbuatan itu sejak sebelum terjadi dapat dipidana sebagai peserta, bukan sekadar orang yang menutupi sesudahnya.
 < you: Orang yang cuma menutupi baru bekerja sesudah ada yang meninggal, Bu. Ia sudah menulis labelnya lebih dulu.
@@ -548,7 +548,7 @@ endah: Sekarang istrinya. Ia tidak pernah memegang cangkul. Penasihat hukumnya b
 > Ginah dipidana lebih ringan. Di ruang tahanan ia menata sandal tahanan lain menurut ukurannya, dan ulang tahun mereka ia hafal semua.
 ! Menyembunyikan kematian memang tindak pidana sendiri (Pasal 270 KUHP). Tetapi bukti menunjukkan perannya dimulai sebelum kematian terjadi.
 < endah: Sesudah? Coba lihat lagi plester yang terakhir.
-* [2 i-2] Jadikan saksi saja, dan bebaskan. Tanpa keterangannya, perkara suaminya bisa goyah.
+* [2 s-3] Jadikan saksi saja, dan bebaskan. Tanpa keterangannya, perkara suaminya bisa goyah.
 > Keterangannya menempati dua halaman dan tidak menambah apa pun. Sebulan kemudian seorang penjual pulsa di kecamatan lain melaporkan seorang ibu ramah yang membeli sebelas kartu perdana.
 ! Perlakuan khusus bagi pelaku yang bekerja sama punya syarat, dan tidak dapat diberikan kepada orang yang perannya besar, apalagi bila buktinya sudah cukup tanpa dia.
 < endah: Goyah? Kamu punya dua belas pohon.
