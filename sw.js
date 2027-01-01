@@ -5,7 +5,7 @@
    Daftar di antara tanda BERKAS ditulis oleh scripts/build-pwa.mjs; jangan disunting langsung. */
 'use strict';
 /* BERKAS:mulai */
-const VERSI = '64409dee';
+const VERSI = 'af264a8d';
 const INTI = [
  "classic.html",
  "download.html",
@@ -86,6 +86,7 @@ const GAMBAR = {
  "img/bukti/kapal-kargo.webp": "10020783",
  "img/bukti/kapal-nelayan.webp": "69f70a0d",
  "img/bukti/kapuk.webp": "fbd0c602",
+ "img/bukti/karangan.webp": "aaaff835",
  "img/bukti/kardus-satwa.webp": "dc4cefd5",
  "img/bukti/kartu-akses.webp": "0b32fc46",
  "img/bukti/kartu-meja.webp": "5e2500e6",
@@ -127,6 +128,7 @@ const GAMBAR = {
  "img/bukti/perwalian.webp": "89f254f2",
  "img/bukti/peta-dunia.webp": "cd0793ae",
  "img/bukti/peta-lahan.webp": "52ac0f72",
+ "img/bukti/peti.webp": "6620d2cf",
  "img/bukti/podium.webp": "0f24757e",
  "img/bukti/polis.webp": "84e80822",
  "img/bukti/ponsel-plastik.webp": "f73b35e3",
@@ -158,6 +160,7 @@ const GAMBAR = {
  "img/bukti/tes-lab.webp": "145d892b",
  "img/bukti/timbangan.webp": "078126a3",
  "img/bukti/tongkang.webp": "6882a83e",
+ "img/bukti/tutup-saji.webp": "853072e1",
  "img/bukti/uang.webp": "3604d2a2",
  "img/bukti/utang.webp": "8c8c1d50",
  "img/bukti/vial.webp": "2b1cb7bb",
@@ -194,6 +197,8 @@ const GAMBAR = {
  "img/latar/fotokopi.webp": "5fc91be6",
  "img/latar/gerbang-lapas.webp": "8bd2c447",
  "img/latar/gerbang-malam.webp": "390cb117",
+ "img/latar/gudang-karung.webp": "477ee8f9",
+ "img/latar/gudang-peti.webp": "f2b05561",
  "img/latar/gudang.webp": "3fb965cc",
  "img/latar/halaman-malam.webp": "9b89931b",
  "img/latar/halaman.webp": "2c964067",
@@ -255,6 +260,8 @@ const GAMBAR = {
  "img/latar/ruang-keluarga.webp": "334967ae",
  "img/latar/ruang-kepala-malam.webp": "63a5444a",
  "img/latar/ruang-kepala.webp": "863f87fd",
+ "img/latar/ruang-ketel.webp": "7b5f5554",
+ "img/latar/ruang-layar.webp": "d1c748ba",
  "img/latar/ruang-perang.webp": "dd4e7a98",
  "img/latar/ruang-rapat.webp": "afca7bbf",
  "img/latar/ruang-tunggu.webp": "138031ca",
