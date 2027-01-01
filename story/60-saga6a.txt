@@ -40,7 +40,7 @@ rendra | Rendra Wiguna | RW | Perwira Laut · Komandan Patroli Keamanan Laut | K
 
 === 6100 | Jam Besuk
 @place RSUD Rengasgede · Kamar Rawat
-@time Tahun 15 · Bulan ke-6 · 04.50
+@time Tahun 22 · Bulan ke-6 · 04.50
 @bg hospital
 @focus Cuti pejabat, pelaksana harian, dan benturan kepentingan ketika sebuah perkara menyentuh keluarga sendiri.
 @note Ibumu dirawat di RSUD Rengasgede setelah jatuh di depan mesin jahitnya. Rapat di Istana tinggal beberapa hari lagi, dan di mejamu ada empat puluh satu surat yang menunggu tanda tangan.
@@ -98,7 +98,7 @@ ibu: Jangan sekarang. Mukamu masih muka orang kantor.
 
 === 6101 | Delapan Koma Empat Miliar
 @place Istana Negara · Ruang Rapat Terbatas
-@time Tahun 15 · Bulan ke-7
+@time Tahun 22 · Bulan ke-7
 @bg palace
 @focus Arbitrase investasi internasional, peran Jaksa Pengacara Negara, dan pemisahan perkara pidana dari sengketa perdata.
 @note Halcyon Meridian Group menggugat Indonesia di arbitrase internasional berdasarkan perjanjian investasi bilateral dengan Saint Corvin. Tuntutannya: 8,4 miliar dolar dan penghentian "kampanye pidana" terhadap anak usahanya.
@@ -133,7 +133,7 @@ arifin [?cuti_delegasi]: Kapan Anda cuti lagi?
 
 === 6102 | Arbiter Ketiga
 @place Gedung Bundar · Ruang Tim Arbitrase
-@time Tahun 15 · Bulan ke-9
+@time Tahun 22 · Bulan ke-9
 @bg agung
 @focus Independensi arbiter dan hak mengajukan keberatan terhadap arbiter.
 @note Majelis arbitrase terdiri atas tiga arbiter: satu ditunjuk Indonesia, satu ditunjuk Halcyon, dan ketua yang disepakati. Tim menelusuri latar belakang Profesor Adrian Wexley, arbiter pilihan Halcyon.
@@ -178,7 +178,7 @@ narrator: Undangannya tiba lewat pos, ditulis tangan dengan tinta biru kehitaman
 @branch 6102
 @next 6103
 @place Hotel Tua · Den Haag
-@time Tahun 15 · Bulan ke-10 · 21.00
+@time Tahun 22 · Bulan ke-10 · 21.00
 @bg foreign
 @focus Etika komunikasi dengan arbiter dan pengakuan yang tidak terduga.
 @note Wexley datang ke ruang pertemuan hotel tanpa pengacara. Ia tampak lebih tua dari foto di bukunya. Kuasa hukum negara duduk di sampingmu, mencatat.
@@ -207,7 +207,7 @@ boni: Tujuh dana perwalian. (untuk sekali ini ia tidak menambahkan "menarik") Sa
 
 === 6103 | Suap sebagai Perisai
 @place Istana Perdamaian · Ruang Sidang Arbitrase
-@time Tahun 16 · Bulan ke-2
+@time Tahun 23 · Bulan ke-2
 @bg court
 @focus Pembelaan berdasarkan korupsi dalam arbitrase investasi dan kekuatan putusan pidana yang dibuat dengan benar.
 @note Sidang pokok perkara di Den Haag. Kuasa hukum Halcyon menyebut perkara-perkara pidana Indonesia sebagai "persekusi politik terhadap investor asing".
@@ -266,7 +266,7 @@ narrator @ashdown [?ashdown_terdesak]: Ashdown menutup catatannya, membukanya la
 narrator @ashdown [!ashdown_terdesak]: Ashdown mengucapkan terima kasih kepada majelis dengan senyum orang yang masih punya banyak hari sidang.
 ? Bagaimana kamu menyajikan pembelaan negara?
 * [10 i+3 l+2 ?b_halcyon_induk ?bupati_tersangka +b_suap_perisai +klaim_ditolak] Buktikan dari putusan pidana yang berkekuatan hukum tetap bahwa izin dan asetnya diperoleh lewat suap.
-> Ashdown mencoba menyerang satu berita acara dari Tanjung Sela, dua belas tahun lalu. Berita acara itu ditandatangani lengkap, dengan saksi dan jam. Ia beralih ke yang lain. Yang itu juga lengkap.
+> Ashdown mencoba menyerang satu berita acara dari Tanjung Sela, tujuh belas tahun lalu. Berita acara itu ditandatangani lengkap, dengan saksi dan jam. Ia beralih ke yang lain. Yang itu juga lengkap.
 ! Putusan pidana yang dibuat melalui proses yang sah dan terdokumentasi menjadi bukti kuat di forum internasional. Investasi yang diperoleh lewat korupsi dapat kehilangan perlindungan.
 < you: Saya tidak akan bicara tentang kedaulatan, para arbiter. Saya akan bicara tentang satu tanda tangan. Izin pertama Sela Nikel dibeli dari seorang bupati; hakim sudah memutusnya, dan putusan itu sudah tidak bisa dilawan.
 < you: Perjanjian ini ditulis untuk melindungi investor. Tidak seorang pun menulisnya untuk melindungi harga seorang bupati.
@@ -308,7 +308,7 @@ narrator @ashdown [?klaim_ditolak]: Ia mengangguk perlahan, seperti menerima kor
 
 === 6104 | Tawaran Damai
 @place Kejaksaan Agung · Ruang Jaksa Agung
-@time Tahun 16 · Bulan ke-4
+@time Tahun 23 · Bulan ke-4
 @bg agung
 @focus Perdamaian dalam sengketa perdata tanpa mengorbankan perkara pidana.
 @note Sebelum majelis memutus, Halcyon menawarkan perdamaian. Menteri Keuangan membawa tawaran itu sendiri ke mejamu.
@@ -317,7 +317,7 @@ ratri: Halcyon mencabut gugatan. Seluruhnya. Syaratnya tiga: aset Wiratama dilep
 ratri: Saya tidak akan berpura-pura. Delapan koma empat miliar dolar. Kalau kita kalah, saya yang harus menjelaskan kepada rakyat mengapa puskesmas mereka tidak dibangun.
 you: Berapa puskesmas?
 ratri: Enam ratus dua belas. Saya hafal karena saya yang menandatangani daftarnya.
-narrator @-: Edmund Kael. Nama itu sudah dua belas tahun di daftar pencarian. Sejak seorang insinyur bernama Fajar jatuh dari menara pendingin di Tanjung Sela.
+narrator @-: Edmund Kael. Nama itu sudah hampir tujuh belas tahun di daftar pencarian. Sejak seorang insinyur bernama Fajar jatuh dari menara pendingin di Tanjung Sela.
 you: Kenapa Kael? Dua syarat pertama soal uang. Yang ketiga tidak.
 ratri: Saya juga bertanya begitu. Orang yang menyampaikan tawaran ini tiba-tiba harus menerima telepon.
 ? Apa keputusanmu?
@@ -339,7 +339,7 @@ ratri: Waktu masih staf, saya pernah disuruh menghitung harga sebuah perkara. Ta
 
 === 6105 | Putusan Sela
 @place Gedung Bundar · Ruang Tim Arbitrase
-@time Tahun 16 · Bulan ke-6
+@time Tahun 23 · Bulan ke-6
 @bg agung
 @focus Menerima putusan arbitrase dan menggerakkan banyak lembaga dalam satu malam.
 @note Majelis arbitrase menjatuhkan putusan. Di hari yang sama, Badan Siber melaporkan anomali di jaringan komunikasi pemerintah.
@@ -394,7 +394,7 @@ rendra: Berarti sudah berpengalaman.
 
 === 6201 | Kapal yang Terlalu Bersih
 @place Kejaksaan Agung · Ruang Kendali
-@time Tahun 16 · Bulan ke-6 · 04.30
+@time Tahun 23 · Bulan ke-6 · 04.30
 @bg sea
 @focus Kedaulatan di laut teritorial, kekebalan kapal pemerintah asing, dan dasar pemeriksaan kapal.
 @note Kapal patroli menemukan kapal riset Aster Grey berbendera Arvena tepat di atas unit percabangan kabel. Rendra memimpin di laut dengan Andi sebagai jaksa pendampingnya, dan kamu mengendalikan dari Jakarta. Kapten kapal menolak diperiksa dan mengklaim kekebalan.
@@ -427,24 +427,24 @@ andi @layar: (rompi pelampungnya terlalu besar) Dua puluh orang sudah di perahu 
 
 === 6202 | Anjungan
 @place Siaran Langsung · Kapal Riset Aster Grey · Anjungan
-@time Tahun 16 · Bulan ke-6 · 06.10
+@time Tahun 23 · Bulan ke-6 · 06.10
 @bg sea
 @focus Pemeriksaan kapal, penyitaan perangkat, dan kewenangan jaksa di atas kapal berbendera asing.
 @note Rendra dan Andi naik ke kapal riset bersama tim pemeriksa. Di anjungan, seorang lelaki berambut pirang memutar jam tangan dua zona waktunya, seolah menunggu kameranya menyala.
-narrator @kael @layar: Edmund Kael berdiri di anjungan dengan kemeja linen dan jam tangan yang sama. Dua belas tahun buron, dan kerahnya masih disetrika.
+narrator @kael @layar: Edmund Kael berdiri di anjungan dengan kemeja linen dan jam tangan yang sama. Tujuh belas tahun buron, dan kerahnya masih disetrika.
 kael @layar: (tersenyum ke kamera di dada Andi) Jaksa dari Tanjung Sela. Kini Jaksa Agung. Saya sudah membaca semua berkas Anda. Anda tahu, yang paling saya sukai adalah berita acara di menara pendingin. Rapi sekali.
 you: Fajar Nugroho.
 kael @layar: Ya. Saya juga selalu memulainya dari situ. Tiga puluh empat tahun, takut ketinggian. Sayang Anda tidak ikut naik. Saya punya teh yang layak, dan cerita yang cukup panjang.
 kael @layar [?kapal_diperiksa]: Nakhoda saya sudah menyiapkan nota protes tentang tembakan peringatan. Tiga halaman. Lalu Anda tidak menembak. Sekarang ia bingung mau menulis apa.
 narrator @kael @layar: Ia terus bicara: tentang teh, tentang Tanjung Sela, tentang cuaca. Baru pada kalimat kelima kamu sadar bahwa ia sedang membeli waktu untuk seseorang di belakangnya.
 narrator: Orang-orang di anjungan itu menatap Kael. Dari Jakarta kamu melihat seluruh ruangannya. Di layar kemudi, titik merah berkedip di atas kabel Arus Selatan. Di sudut gambar, seorang awak menggeser tangannya pelan-pelan ke sebuah tombol di konsol.
-narrator @- [?kael_dpo]: Nama Edmund Kael masih ada di daftar pencarian orang, sejak dua belas tahun lalu. Tersangka penganjuran pembunuhan Fajar Nugroho.
+narrator @- [?kael_dpo]: Nama Edmund Kael masih ada di daftar pencarian orang, sejak tujuh belas tahun lalu. Tersangka penganjuran pembunuhan Fajar Nugroho.
 ? Kamu punya satu saluran radio, dan waktu untuk satu kalimat. Apa perintahmu?
 * [10 i+2 l+2 ->6251] Amankan konsolnya, lalu kirim Andi ke palka untuk mencari penyadapnya sebelum dibuang ke laut.
 > Petugas menahan tangan awak itu di atas tombol. Andi sudah menuruni tangga besi ke palka, dan gambarnya terputus-putus mengikuti kabel-kabel serat optik yang menjalar seperti akar.
 ! Bukti elektronik harus diamankan sebelum dapat dihapus. Pemeriksaan kapal dilakukan oleh aparat berwenang dengan pendampingan ahli.
-< you: Tangannya! Tahan di situ, jangan ditekan, jangan diangkat. Tuan Kael bisa menunggu. Ia sudah dua belas tahun berlatih.
-* [5 +b_penyadap_kabel] Tangkap Kael sekarang, dan geledah kapalnya setelah ia diborgol. Dua belas tahun kita mengejarnya.
+< you: Tangannya! Tahan di situ, jangan ditekan, jangan diangkat. Tuan Kael bisa menunggu. Ia sudah tujuh belas tahun berlatih.
+* [5 +b_penyadap_kabel] Tangkap Kael sekarang, dan geledah kapalnya setelah ia diborgol. Tujuh belas tahun kita mengejarnya.
 > Kael ditangkap. Konsol anjungan menghapus dirinya sendiri dalam empat menit, dan robot bawah air dilepaskan ke dasar laut. Yang tersisa hanya perangkat penyadap yang masih menempel di kabel.
 ! Penangkapan tersangka penting, tetapi bukti elektronik yang mudah dihapus perlu diamankan bersamaan.
 < you: Tahan dia, Andi. Penganjuran pembunuhan Fajar Nugroho. Bacakan haknya sampai selesai.
@@ -458,7 +458,7 @@ narrator @- [?kael_dpo]: Nama Edmund Kael masih ada di daftar pencarian orang, s
 @branch 6202
 @next 6203
 @place Siaran Langsung · Kapal Riset Aster Grey · Palka
-@time Tahun 16 · Bulan ke-6 · 06.20
+@time Tahun 23 · Bulan ke-6 · 06.20
 @bg server
 @focus Penyitaan perangkat dan data di kapal asing.
 @note Palka kapal riset berisi laboratorium kedap air. Di tengahnya, rak server kecil yang tersambung ke robot bawah air, dan seorang teknisi yang sedang menarik diska keras.
@@ -488,7 +488,7 @@ rendra @radio: (di atas suara angin) Cuacanya berubah, Pak. Setengah jam lagi sa
 
 === 6203 | Dua Zona Waktu
 @place Gedung Bundar · Ruang Pemeriksaan Khusus
-@time Tahun 16 · Bulan ke-7
+@time Tahun 23 · Bulan ke-7
 @bg detention
 @focus Hak warga asing yang ditahan, akses konsuler, dan tawaran kerja sama tersangka.
 @note Maya memeriksa Edmund Kael. Ia menolak bicara sampai konsulat negaranya diberi tahu. Lalu ia meminta bertemu Jaksa Agung.
@@ -497,7 +497,7 @@ narrator @- [?b_jam_galang]: Tertinggal sebelas jam dari Bandar Karya. Kamu pern
 narrator @maya: Maya menggeser kursinya ke samping supaya kamu bisa duduk, tetapi tidak menyerahkan berkasnya. Pemeriksaan ini tetap miliknya. Kamu tamu yang diminta.
 kael: Saya perwira intelijen Arvena. Itu benar. Tapi Arvena hanya meminjamkan saya. Seperti perpustakaan meminjamkan buku. Pemilik saya adalah meja dengan tujuh kursi.
 kael: Saya bisa memberi Anda nama-nama di meja itu. Sebagai gantinya, kembalikan saya ke Arvena. Di sana saya hanya akan dipensiunkan dini. Di sini saya akan diadili untuk insinyur yang jatuh dari menara.
-kael: Saya menyuruh orang menakut-nakutinya. Orang itu punya tafsir sendiri. Dua belas tahun saya mengucapkan kalimat itu kepada diri saya sendiri, dan setiap kali saya memperbaiki tata bahasanya.
+kael: Saya menyuruh orang menakut-nakutinya. Orang itu punya tafsir sendiri. Tujuh belas tahun saya mengucapkan kalimat itu kepada diri saya sendiri, dan setiap kali saya memperbaiki tata bahasanya.
 narrator @-: Fajar Nugroho. Istrinya, Wulan, masih mengirimimu foto setiap tahun pada hari peringatannya. Sungai Sela kini cokelat biasa.
 you: Berapa orang yang duduk di meja itu, dan berapa yang pernah Anda lihat wajahnya?
 kael: Tujuh. Dan satu. (memutar pergelangan tangannya yang tidak lagi berjam) Yang satu itu tidak pernah melihat saya. Ia selalu menulis.
@@ -505,7 +505,7 @@ kael: Tujuh. Dan satu. (memutar pergelangan tangannya yang tidak lagi berjam) Ya
 * [10 i+3 l+2 t+5 +konsuler_dipenuhi +b_kael_intel +kael_diadili] Beri tahu konsulatnya, proses atas pembunuhan Fajar dan penyadapan, dan jangan janjikan pemulangan apa pun di luar hukum.
 > Konsul Arvena datang keesokan harinya dan mengeluh panjang. Kael mendengarkan dengan tenang, lalu, ketika konsul pergi, berkata kepadamu: "Anda tahu? Saya akan bicara juga. Bukan untuk Anda. Untuk Fajar. Saya tidak pernah suka menara itu."
 ! Warga asing yang ditahan berhak atas akses konsuler menurut Konvensi Wina 1963. Keterangan tersangka dapat diterima tanpa janji yang melanggar hukum.
-< you: Tujuh nama itu berharga, Tuan Kael. Tetapi ada seorang perempuan yang mengirimi saya foto setiap tahun, dan selama dua belas tahun ia hanya meminta satu hal: hari sidang. Ia mengantre lebih dulu daripada Anda. Konsul Anda saya telepon sore ini.
+< you: Tujuh nama itu berharga, Tuan Kael. Tetapi ada seorang perempuan yang mengirimi saya foto setiap tahun, dan selama tujuh belas tahun ia hanya meminta satu hal: hari sidang. Ia mengantre lebih dulu daripada Anda. Konsul Anda saya telepon sore ini.
 * [5 +b_kael_intel +kael_diadili] Proses Kael tanpa memberinya panggung untuk bicara tentang jaringan. Ia akan berbohong, dan kita akan membuang waktu.
 > Kael diadili dan tidak mengatakan apa pun lagi. Nama-nama di meja tujuh kursi tetap di kepalanya, dan kepalanya kini di sel.
 ! Keterangan tersangka tetap dapat diuji dan dikuatkan bukti lain. Menolak mendengarnya sama sekali dapat menutup jalan menuju pelaku lain.
@@ -520,7 +520,7 @@ wulan @pesan [?kael_diadili]: Tahun ini saya tidak kirim foto ya, Pak. Saya mau 
 
 === 6204 | Nota Diplomatik
 @place Kementerian Luar Negeri · Ruang Krisis
-@time Tahun 16 · Bulan ke-8
+@time Tahun 23 · Bulan ke-8
 @bg crisis
 @focus Tekanan negara asing, hubungan diplomatik, dan kemandirian penuntutan.
 @note Arvena mengirim nota diplomatik keras, mengancam sanksi dagang. Pada hari yang sama, Sorin menawarkan "kemitraan keamanan" untuk melawan Arvena.
@@ -550,7 +550,7 @@ boni: Itu kata saya, Pak.
 
 === 6205 | Dua Tujuan
 @place Badan Siber · Laboratorium Analisis
-@time Tahun 16 · Bulan ke-9
+@time Tahun 23 · Bulan ke-9
 @bg server
 @focus Analisis bukti siber: menelusuri tujuan pengiriman data tanpa menyimpulkan terlalu cepat.
 @note Analisis perangkat penyadap selesai. Lalu lintas data yang disalin dikirim ke dua tujuan, dan keduanya dibayar oleh pihak yang sama.

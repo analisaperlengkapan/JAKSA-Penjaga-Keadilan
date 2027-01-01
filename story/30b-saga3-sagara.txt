@@ -20,7 +20,7 @@ nakhoda | Nakhoda | NK | Nakhoda MV Selat Mutiara | MV Selat Mutiara | #7f8b96 |
 // ---------------------------------------------------------------------
 @@ACT 13 | Laut Sagara | Sembilan belas kapal sitaan, seorang juru kunci, dan provinsi yang lebih banyak airnya daripada tanahnya | Wakil Kepala Kejaksaan Tinggi · Nindya Wira Jaksa · Kejati Kepulauan Sagara
 @summary Mutasi pertamamu sebagai orang kedua di sebuah provinsi. Kapal pencuri ikan dirampas, dilelang negara, dibeli pemilik lamanya lewat orang lain, berganti nama, dan kembali mencuri. Seseorang di dalam kantor memberi tahu mereka kapan laut kosong.
-@promote Promosi lintas provinsi: SK Jaksa Agung mengangkatmu sebagai Wakil Kepala Kejaksaan Tinggi Kepulauan Sagara. Dua hari perjalanan laut dan udara dari Nusa Karya. Pangkatmu tetap Nindya Wira Jaksa, tetapi kini setiap bidang di satu provinsi melapor kepadamu lebih dulu.
+@promote Promosi lintas provinsi: lebih dari tiga tahun sebagai Kajari dan Asisten, lalu SK Jaksa Agung mengangkatmu sebagai Wakil Kepala Kejaksaan Tinggi Kepulauan Sagara. Dua hari perjalanan laut dan udara dari Nusa Karya. Pangkatmu tetap Nindya Wira Jaksa, tetapi kini setiap bidang di satu provinsi melapor kepadamu lebih dulu.
 @jenjang wakajati
 // ---------------------------------------------------------------------
 
@@ -40,7 +40,7 @@ nakhoda | Nakhoda | NK | Nakhoda MV Selat Mutiara | MV Selat Mutiara | #7f8b96 |
 
 === 3601 | Dermaga Sitaan
 @place Muara Sagara · Dermaga Barang Rampasan Negara
-@time Tahun 8 · Bulan ke-11
+@time Tahun 13 · Bulan ke-11
 @bg harbor
 @focus Tugas Wakil Kepala Kejaksaan Tinggi: mengoordinasikan bidang, menguji pekerjaan sebelum sampai ke meja pimpinan; pengelolaan barang rampasan negara.
 @note Sembilan belas kapal rampasan perkara perikanan tertambat di dermaga. Lelang keempat dijadwalkan bulan depan. Juru kunci dermaga yakin pernah menjaga salah satunya dengan nama lain.
@@ -105,7 +105,7 @@ yusran: (dari balik pintu yang terbuka) Hari yang panjang, Pak? Kalau capek, dud
 
 === 3602 | Ruang Es
 @place Muara Sagara · Dermaga Patroli
-@time Tahun 8 · Bulan ke-12 · 02.30
+@time Tahun 13 · Bulan ke-12 · 02.30
 @bg sea
 @focus Memeriksa awak kapal yang tertangkap: siapa pelaku, siapa korban, dan apa akibat hukumnya.
 @note KM Cahaya Laut 12 ditangkap mencuri ikan. Dua puluh tiga orang di atas kapal. Sebelas di antaranya ditemukan terkunci di ruang es.
@@ -123,7 +123,7 @@ narrator: Udin Saprudin. Los sayur Blok C, Pasar Kembang. Musala belakang, pukul
 udin [?udin_terbuka]: Habis sidang Pak Darto, lapak saya dibongkar. Saya pindah-pindah. Lalu ada surat dari bank, katanya saya punya utang dua ratus juta.
 udin [!udin_terbuka]: Lapak saya dulu aman, Pak. Terus ada surat dari bank, katanya saya punya utang dua ratus juta. Tidak ada lagi yang mau kasih saya bawang tanpa bayar di muka.
 narrator: Bank Karya. Kamu pernah melihat nama itu bergulir di layar Maya, di antara tiga ribu empat ratus nama lain. Waktu itu kamu menghitungnya sebagai korban pencurian identitas. Kamu tidak pernah bertanya ke mana ia pergi sesudahnya.
-udin [?korban_dipulihkan]: Katanya nama saya sudah dibersihkan tahun ini. Terima kasih, Pak. Cuma waktu surat itu datang, saya sudah dua tahun di laut.
+udin [?korban_dipulihkan]: Katanya nama saya sudah dibersihkan. Terima kasih, Pak. Cuma waktu surat itu sampai di rumah, saya sudah di laut.
 udin: Agen bilang gajinya tiga kali lipat. KTP saya dipegang mereka. Sejak itu saya belum pernah menginjak darat.
 ? Penyidik perikanan sudah menyiapkan dua puluh tiga surat penetapan tersangka. "Semuanya tertangkap memegang jaring, Pak. Undang-undangnya jelas."
 * [10 i+3 l+1 t-1 +abk_diselamatkan] Pisahkan sebelas orang dari ruang es itu sebagai terduga korban, obati dulu, lalu selidiki siapa yang memaksa mereka melaut.
@@ -163,7 +163,7 @@ udin: Dua tahun, Pak. Saya sampai lupa kalau tanah itu diam.
 @branch 3602
 @next 3603
 @place Kejati Kepulauan Sagara · Ruang Wakil Kepala Kejaksaan Tinggi
-@time Tahun 8 · Bulan ke-12 · 23.15
+@time Tahun 13 · Bulan ke-12 · 23.15
 @bg archive
 @focus Membaca bukti surat yang disandikan, dan menentukan kepada siapa hasilnya boleh dilaporkan.
 @note Buku nakhoda memuat pembayaran bulanan kepada seseorang yang "memberi tahu sebelum patroli". Namanya ditulis dengan sandi.
@@ -212,7 +212,7 @@ narrator: Laron berjatuhan di atas buku itu. Kamu memikirkan sebuah ruangan yang
 
 === 3603 | Harga Limit
 @place Kejati Kepulauan Sagara · Ruang Pemulihan Aset
-@time Tahun 9 · Bulan ke-2
+@time Tahun 14 · Bulan ke-2
 @bg hq
 @focus Lelang barang rampasan negara: nilai limit, uang jaminan, dan persekongkolan peserta.
 @note Tiga lelang sebelumnya sah di atas kertas: diumumkan, ada tiga peserta, dan harganya melewati nilai limit. Ketiga kapalnya kembali tertangkap mencuri ikan.
@@ -267,7 +267,7 @@ meilani: Tahun lalu, waktu saya diperiksa tiga bulan itu, anak saya menuliskan p
 
 === 3604 | Laut yang Selalu Kosong
 @place Kejati Kepulauan Sagara · Lantai Dua
-@time Tahun 9 · Bulan ke-4 · 04.50
+@time Tahun 14 · Bulan ke-4 · 04.50
 @bg office
 @focus Menyampaikan keberatan kepada atasan secara patut; menjaga kerahasiaan operasi dari kebocoran di dalam.
 @note Tiga operasi patroli berturut-turut menemukan laut yang kosong. Hanya lima orang yang tahu jadwalnya. Kapal induk para pencuri ikan diperkirakan melintas malam ini.
@@ -325,7 +325,7 @@ rendra @telepon: Langit bersih, tidak ada bulan. Kalau saya jadi mereka, saya be
 @branch 3604
 @next 3605
 @place Pos Radio · Dermaga Patroli Muara Sagara
-@time Tahun 9 · Bulan ke-4 · 23.40
+@time Tahun 14 · Bulan ke-4 · 23.40
 @bg sea
 @focus Peran jaksa dalam operasi di laut: mengawal keabsahan bukti dari darat, bukan memimpin penyerbuan.
 @note Radio nelayan menangkap seseorang membacakan jadwal patroli. Jadwal itu palsu, dan hanya diberikan kepada satu orang. Rendra memimpin di laut. Kamu di pos radio dermaga, dua belas mil di belakangnya.
@@ -359,7 +359,7 @@ narrator: Di layar radar yang diteruskan ke mejamu, delapan titik diam berkumpul
 @branch 3652
 @next 3605
 @place Kapal Induk MV Selat Mutiara · Palka Nomor Tiga
-@time Tahun 9 · Bulan ke-4 · 05.10
+@time Tahun 14 · Bulan ke-4 · 05.10
 @bg sea
 @focus Penyitaan di kapal berbendera asing, bukti perdagangan orang, dan kemungkinan pembebasan kapal dengan uang jaminan.
 @note Kapal induk itu ditarik ke mulut muara, dan kamu naik setelah Rendra menyatakannya aman. Di palka ketiga penyidik menemukan empat puluh paspor dan KTP dalam kaleng biskuit, serta setumpuk pelat kuningan: cetakan nama kapal.
@@ -394,7 +394,7 @@ narrator @-: Matahari terbit di antara tujuh kapal kecil. Satu per satu orang-or
 
 === 3605 | Alamat Sang Direktur
 @place Muara Sagara · Pasar Muara
-@time Tahun 9 · Bulan ke-6
+@time Tahun 14 · Bulan ke-6
 @bg market
 @focus Pemilik manfaat di balik pinjaman nama; membedakan direktur di atas kertas dari pengendali sebenarnya.
 @note CV Tunas Bahari memenangkan dua lelang kapal. Direkturnya tercatat bernama Sarpin, dengan alamat sebuah lapak becak di depan Pasar Muara.
@@ -429,7 +429,7 @@ you: Lima. Tapi beliau sudah tahu kalian di sini.
 
 === 3606 | Lima Cangkir Kopi
 @place Kejati Kepulauan Sagara · Ruang Asisten Pengawasan
-@time Tahun 9 · Bulan ke-7 · 05.00
+@time Tahun 14 · Bulan ke-7 · 05.00
 @bg office
 @focus Memeriksa rekan sendiri: jalur disiplin, jalur pidana, dan penanganan data pegawai yang ditemukan.
 @note Tim pengawasan dari Kejaksaan Agung tiba tanpa pemberitahuan. Yusran Halim menerima mereka seperti menerima tamu yang sudah lama ditunggu.
@@ -477,7 +477,7 @@ yusran: Halaman tujuh menarik, Pak. Saya tidak bilang apa-apa. Cuma menarik.
 
 === 3607 | Nama yang Tidak Diganti Lagi
 @place Muara Sagara · Dermaga Barang Rampasan Negara
-@time Tahun 9 · Bulan ke-9
+@time Tahun 14 · Bulan ke-9
 @bg harbor
 @focus Pemanfaatan barang rampasan negara bagi masyarakat; pilihan karier dan mutasi setara.
 @note Pengadilan perikanan menjatuhkan putusan. Delapan belas kapal menunggu keputusan akhir. Lalu telepon berdering dari Bandar Karya.

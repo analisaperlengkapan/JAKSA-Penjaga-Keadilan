@@ -22,7 +22,7 @@ bujang | Bujang Selamat | BS | Penambang emas · mantan penyadap karet | Penamba
 // ---------------------------------------------------------------------
 @@ACT 10 | Kemuning Memilih | Sawit di lereng, kopi di puncak, dan pilkada tujuh bulan lagi | Kepala Kejaksaan Negeri · Adi Wira Jaksa · Kejari Bukit Kemuning
 @summary Setahun pertama sebagai Kajari definitif: Forkopimda, prapenuntutan, Sentra Gakkumdu, dan uji coba yang kelak menjadi senjata nasional.
-@promote Mutasi dan promosi: SK Jaksa Agung menempatkanmu sebagai Kepala Kejaksaan Negeri Bukit Kemuning dengan kenaikan pangkat menjadi Adi Wira Jaksa. Tanjung Sela menerima Kajari definitif baru, dan kamu menyeberang ke kabupaten di punggung bukit: kebun sawit di lereng, kopi di puncak, dan pilkada tujuh bulan lagi.
+@promote Mutasi dan promosi: empat tahun sebagai kepala seksi memenuhi syaratnya, dan SK Jaksa Agung menempatkanmu sebagai Kepala Kejaksaan Negeri Bukit Kemuning dengan kenaikan pangkat menjadi Adi Wira Jaksa. Tanjung Sela menerima Kajari definitif baru, dan kamu menyeberang ke kabupaten di punggung bukit: kebun sawit di lereng, kopi di puncak, dan pilkada tujuh bulan lagi.
 @jenjang kajari
 // ---------------------------------------------------------------------
 
@@ -43,7 +43,7 @@ bujang | Bujang Selamat | BS | Penambang emas · mantan penyadap karet | Penamba
 
 === 2501 | Rapat Forkopimda
 @place Pendopo Kabupaten Bukit Kemuning
-@time Tahun 6 · Bulan ke-4
+@time Tahun 10 · Bulan ke-4
 @bg office
 @focus Kajari di Forkopimda: koordinasi tanpa kehilangan independensi; hibah daerah dan gratifikasi di masa pilkada; Sentra Gakkumdu.
 @note Minggu pertamamu sebagai Kajari Bukit Kemuning. Pilkada tinggal tujuh bulan. Penjabat Bupati mengundang Forkopimda dan menawarkan hibah kendaraan "untuk mendukung pengamanan pilkada". Bawaslu meminta jaksa terbaik untuk Sentra Gakkumdu.
@@ -100,7 +100,7 @@ ibu @telepon: Berarti kalau jatuh lebih sakit. Pegangan.
 
 === 2506 | Sembilan Surat Sebelum Pukul Sembilan
 @place Kejari Bukit Kemuning · Ruang Kepala Kejaksaan Negeri
-@time Tahun 6 · Bulan ke-4 · 07.10
+@time Tahun 10 · Bulan ke-4 · 07.10
 @bg office
 @focus Membagi pekerjaan: seksi apa mengurus apa di sebuah kejaksaan negeri.
 @note Pekerjaan pertama seorang Kepala Kejaksaan Negeri setiap pagi adalah disposisi. Satu kata yang salah di lembar itu bisa membuat satu kampung menunggu setahun.
@@ -148,7 +148,7 @@ ningsih: Sekarang Polsek mau memproses perkara yang sama. Tetuanya bertanya, sop
 
 === 2502 | Sembilan Kilo Brondolan
 @place Kejari Bukit Kemuning · Ruang Kepala Kejaksaan Negeri
-@time Tahun 6 · Bulan ke-5
+@time Tahun 10 · Bulan ke-5
 @bg office
 @focus Prapenuntutan, pencurian ringan (Pasal 478 KUHP), syarat penahanan, keadilan restoratif, dan pemaafan hakim (Pasal 54 ayat (2) KUHP).
 @note Video Mbah Darmi, 71 tahun, digiring ke Polsek karena memungut sembilan kilogram brondolan sawit di tepi kebun PT Kemuning Agro Lestari, ditonton dua juta kali. Berkasnya tiba dengan sangkaan pencurian dengan pemberatan dan permintaan perpanjangan penahanan.
@@ -201,7 +201,7 @@ you: Yang Bapak minta ini hukuman, atau pagar?
 @branch 2502
 @next 2507
 @place Kejari Bukit Kemuning · Ruang Seksi Intelijen
-@time Tahun 6 · Bulan ke-6
+@time Tahun 10 · Bulan ke-6
 @bg archive
 @focus Laporan pidana sebagai alat tekan sengketa tanah; hak guna usaha yang habis; koordinasi lintas instansi.
 @note Seksi Intelijen memetakan empat puluh dua laporan pencurian sawit tahun ini. Semuanya dari dua desa yang menolak menjual ladang, dan semuanya dibuat setelah rapat sosialisasi perluasan kebun.
@@ -229,12 +229,12 @@ sutan @telepon: Pak Kajari, saya dengar Intel Bapak minta data HGU kami. Itu uru
 < you: Kita bicara dari hati ke hati saja, Pak Sutan.
 < sutan @telepon: Dengan senang hati. Saya bawa dua orang hati.
 @place Jalan Provinsi · Musim Kampanye
-@time Tahun 6 · Bulan ke-8
+@time Tahun 10 · Bulan ke-8
 narrator: Kemudian datang musim kampanye, dan seluruh kabupaten mulai berbicara lebih keras. Baliho Bu Wardah menutupi pohon-pohon di jalan provinsi. Baliho Rangga dari kain bekas spanduk pupuk; kalau hujan, merek pupuknya muncul lagi.
 
 === 2507 | Hulu Rambai
 @place Hulu Sungai Rambai · Kawasan Hutan Lindung
-@time Tahun 6 · Bulan ke-8
+@time Tahun 10 · Bulan ke-8
 @bg village
 @focus Tambang tanpa izin di hutan lindung: siapa yang ditangkap, siapa yang dibiarkan, dan apa yang harus dijawab di depan warga.
 @note Ratusan orang menambang emas tanpa izin di hutan lindung, memakai merkuri. Polres, penyidik kehutanan, dan pemerintah kabupaten meminta Kejari ikut menyusun penertibannya.
@@ -315,7 +315,7 @@ bujang [!warga_yakin]: Besok saya pindah ke hulu yang lain, Pak. (tidak marah, h
 
 === 2503 | Amplop Digital
 @place Sentra Gakkumdu · Kantor Bawaslu Bukit Kemuning
-@time Tahun 6 · Bulan ke-10
+@time Tahun 10 · Bulan ke-10
 @bg server
 @focus Politik uang dalam pilkada (Pasal 187A UU Pilkada), alat bukti elektronik, penjebakan lawan politik, dan prioritas penuntutan.
 @note Tiga minggu sebelum pemungutan suara, 3.112 pemilih menerima isi saldo Rp200.000 di dompet digital KilatPay dengan pesan "Salam Perubahan. Ingat No. 2." Tim Nomor 1 melapor ke Bawaslu dan menuntut Rangga didiskualifikasi.
@@ -371,7 +371,7 @@ gorengan: Dua ratus ribu itu langsung hilang, Pak. Dipotong utang. Saya belum se
 @branch 2503
 @next 2504
 @place Siaran Langsung · Kantor PT Mitra Survei Kemuning
-@time Tahun 6 · Bulan ke-10 · 17.20
+@time Tahun 10 · Bulan ke-10 · 17.20
 @bg server
 @focus Penggeledahan dan penyitaan bukti elektronik; rantai penguasaan bukti; pencegahan ke luar negeri.
 @note Penyidik Sentra Gakkumdu menggeledah kantor konsultan tim Nomor 1, didampingi Ningsih. Kamu mengikuti dari Posko Pilkada. Di balik "lembaga survei" lokal itu ada subkontraktor dari ibu kota: Pusat Kajian Demokrasi Digital (PKDD).
@@ -401,7 +401,7 @@ narrator: Di layar paling kiri, sebuah baris berkedip. Kamu minta Ningsih mendek
 @branch 2552
 @next 2504
 @place Siaran Langsung · Bandara Provinsi · Gerbang 4
-@time Tahun 6 · Bulan ke-10 · 18.45
+@time Tahun 10 · Bulan ke-10 · 18.45
 @bg road
 @focus Batas kewenangan di lapangan: perintah pimpinan yang dijalankan anak buah; memanggil saksi, bukan menangkap tanpa dasar; perekaman publik terhadap pejabat.
 @note Ningsih menelepon dari bandara. Aldo Wirasena duduk di ruang tunggu gerbang 4 dengan ransel laptop di pangkuan. Surat pencegahan belum terbit. Ia bukan tersangka. Pesawatnya naik dua puluh menit lagi.
@@ -432,7 +432,7 @@ ningsih @layar: (menjauh dua langkah, berbisik) Dia dengar, Pak. Tangannya di ri
 
 === 2504 | Masa Tenang
 @place Rumah Dinas · Ruang Tamu
-@time Tahun 6 · Bulan ke-11
+@time Tahun 10 · Bulan ke-11
 @bg night
 @focus Ancaman terhadap aparat penegak hukum, upaya memengaruhi perkara melalui advokat, dan pencegahan politik uang di masa tenang.
 @note Masa tenang tiga hari. Konsultan tim Nomor 1 diperiksa. Hadi Prasetyo tiba sebagai kuasa hukum PT Mitra Survei Kemuning, dan rumah dinasmu mulai difilmkan dari mobil yang diparkir di seberang jalan.
@@ -494,7 +494,7 @@ ibu @telepon: Ada pesanan toga. Besok ada anak orang yang mau jadi hakim. Ibu pe
 @branch 2504
 @next 2505
 @place Siaran Langsung · Desa Lubuk Tua · Balai Dusun
-@time Tahun 6 · Bulan ke-11 · 04.10
+@time Tahun 10 · Bulan ke-11 · 04.10
 @bg village
 @focus Tangkap tangan politik uang, penyitaan barang bukti, dan tawaran tersangka untuk menyebut nama atasan.
 @note Pukul empat pagi di hari pencoblosan, tim Gakkumdu menangkap tangan Kaswadi dan dua relawan membagikan amplop di balai dusun Lubuk Tua. Kamu memantau dari Posko Pilkada di Kejari. Di jok motornya: Rp380 juta dalam amplop dan daftar nama yang dicetak dengan kop kecil "PKDD".
@@ -529,7 +529,7 @@ narrator @darmi: Pukul tujuh, sebagai Kajari, kamu berkeliling meninjau. Di Lubu
 
 === 2505 | Kemuning Memilih
 @place Kejari Bukit Kemuning · Halaman Depan
-@time Tahun 7 · Bulan ke-4
+@time Tahun 11 · Bulan ke-4
 @bg village
 @focus Kepala Kejari dan perkara yang melampaui wilayahnya: pelaporan berjenjang, perlindungan data pribadi, dan pilihan karier.
 @note Pilkada usai, dan sengketanya belum. Lembaga di balik "uji coba Kemuning" berkantor di ibu kota, di luar wilayah hukummu. Lalu Endah Larasati menelepon.

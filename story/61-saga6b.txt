@@ -39,7 +39,7 @@ makam | Penjaga Makam | PM | Penjaga TPU Bandar Karya | Penjaga Makam | #7f8b96 
 
 === 6301 | KTT Samudra
 @place Konferensi Tingkat Tinggi Samudra · Nusa Dua
-@time Tahun 17 · Bulan ke-2
+@time Tahun 24 · Bulan ke-2
 @bg summit
 @focus Tawaran intelijen dari negara asing dan jalur resmi kerja sama hukum.
 @note Di sela konferensi tingkat tinggi kawasan, duta besar Arvena dan Sorin masing-masing meminta bertemu Jaksa Agung secara pribadi.
@@ -69,7 +69,7 @@ narrator @-: Di panel siang itu kamu bicara delapan menit. Di barisan ketiga, Ma
 
 === 6302 | Dua Tumpukan Kontrak
 @place Gedung Bundar · Ruang Tim Kanopi
-@time Tahun 17 · Bulan ke-3
+@time Tahun 24 · Bulan ke-3
 @bg agung
 @focus Analisis pola lintas dokumen dan membangun perkara dari keterhubungan.
 @note Tim membandingkan semua kontrak Arvena dan Sorin dengan Indonesia selama sepuluh tahun terakhir, termasuk kontrak yang ditandatangani di masa Hartono Sasmita.
@@ -95,12 +95,12 @@ narrator [?tawaran_dicatat]: Di map yang sama ada laporanmu dari Nusa Dua, denga
 > Dua jawaban datang pada hari yang sama. Salah ketiknya sudah dibetulkan di kedua versi, dan keduanya menyebut versi yang lama "konsep yang tidak pernah ada".
 ! Petunjuk yang belum diketahui lawan berguna selama belum diketahui. Analisisnya disusun lengkap lebih dulu, baru pertanyaannya diajukan lewat jalur resmi.
 < maya: Mereka membetulkannya bersama-sama, Pak. Setidaknya itu menjawab satu pertanyaan.
-maya: Saya mencari "dipsute" di semua arsip kita, iseng. Ketemu satu lagi. Akta jaminan tongkang di Tanjung Sela, tiga belas tahun lalu.
-narrator @maya: Kalian berdua memandangi layar itu. Selama tiga belas tahun, seseorang di sebuah pulau berwarna pastel mengetik terlalu cepat, dan belum pernah ada orang yang cukup teliti untuk memberitahunya.
+maya: Saya mencari "dipsute" di semua arsip kita, iseng. Ketemu satu lagi. Akta jaminan tongkang di Tanjung Sela, delapan belas tahun lalu.
+narrator @maya: Kalian berdua memandangi layar itu. Selama delapan belas tahun, seseorang di sebuah pulau berwarna pastel mengetik terlalu cepat, dan belum pernah ada orang yang cukup teliti untuk memberitahunya.
 
 === 6303 | Saint Corvin
 @place Saint Corvin · Kantor Jaksa Agung
-@time Tahun 17 · Bulan ke-5
+@time Tahun 24 · Bulan ke-5
 @bg foreign
 @focus Bantuan hukum timbal balik dengan yurisdiksi kerahasiaan, UNCAC, dan godaan bukti yang tidak sah.
 @note Kamu terbang ke Saint Corvin untuk meminta data pemilik manfaat Corvin Futures Foundation. Jaksa Agung Saint Corvin menyambutmu dengan teh dan penolakan yang sangat sopan.
@@ -112,7 +112,7 @@ delaine [?pola_tersusun]: Laporan Anda yang dua ratus halaman itu sudah saya bac
 delaine: Namun, jika Indonesia bersedia mendukung pencabutan negara kami dari daftar pengawasan lembaga antipencucian uang internasional, mungkin ada... jalan informal.
 you: Dan kalau kami mendukung, berapa lama jalan informal itu?
 delaine: Satu sore. (tersenyum menyesal) Birokrasi hanya lambat bagi mereka yang mengantre.
-narrator @- [?corvin_dicatat]: Di map di pangkuanmu ada memo yang kamu tulis sebagai Kajati Nusa Karya enam tahun lalu: Corvin Digital Custody, kustodian dompet kripto bandar Pakde. Permintaan bantuan hukum itu tidak pernah dijawab. Kali ini kamu datang sendiri untuk menanyakannya.
+narrator @- [?corvin_dicatat]: Di map di pangkuanmu ada memo yang kamu tulis sebagai Kajati Nusa Karya delapan tahun lalu: Corvin Digital Custody, kustodian dompet kripto bandar Pakde. Permintaan bantuan hukum itu tidak pernah dijawab. Kali ini kamu datang sendiri untuk menanyakannya.
 @place Saint Corvin · Lobi Hotel
 @time Malam itu
 narrator @lelaki: Di lobi hotel malam itu, seorang lelaki muda dengan topi menghampirimu.
@@ -146,10 +146,10 @@ lelaki: Pak Jaksa Agung? Saya bisa ambilkan data registri mereka malam ini. Tida
 @branch 6303
 @next 6306
 @place Saint Corvin · Kedai Kopi di Pelabuhan
-@time Tahun 17 · Bulan ke-5 · 23.00
+@time Tahun 24 · Bulan ke-5 · 23.00
 @bg harbor
 @focus Kesempatan kedua, kesaksian sukarela, dan perbedaan antara pelapor dan peretas bayaran.
-@note Bagas, kini tiga puluh dua tahun, bekerja untuk tim teknis LUMEN di Saint Corvin. Ia tidak menyangka orang yang ia tawari data adalah kamu.
+@note Bagas, kini tiga puluh sembilan tahun, bekerja untuk tim teknis LUMEN di Saint Corvin. Ia tidak menyangka orang yang ia tawari data adalah kamu.
 narrator @bagas: Kedai kopi di pelabuhan buka sampai tengah malam untuk para pelaut. Bagas memesan dua kopi tanpa bertanya, lalu duduk di depanmu dengan tangan di saku jaket.
 bagas: Saya tidak tahu itu Bapak. Sumpah. Mereka bilang ada pejabat Indonesia yang perlu data. Saya pikir... ya sudah, sama saja.
 you: Laras tahu kamu di sini?
@@ -176,7 +176,7 @@ bagas: Pak. Waktu itu di ruang tunggu anak, sebelum bertanya soal paket, Bapak b
 
 === 6306 | Syarat Seorang Hakim
 @place Gedung Bundar · Ruang Tim Kanopi
-@time Tahun 17 · Bulan ke-6
+@time Tahun 24 · Bulan ke-6
 @bg hq
 @focus Bantuan timbal balik: bukti apa yang mau dibaca hakim di negeri orang.
 @note Jaksa Agung Saint Corvin akhirnya meneruskan permintaan Indonesia ke pengadilannya. Hakimnya hanya mau membaca tiga lampiran.
@@ -226,7 +226,7 @@ maya: Di dalamnya pasti ada nama-nama lain, Pak. Tiga pengusaha besar kita, mini
 
 === 6304 | Corvin Papers
 @place Kejaksaan Agung · Ruang Jaksa Agung
-@time Tahun 17 · Bulan ke-7
+@time Tahun 24 · Bulan ke-7
 @bg agung
 @focus Data bocoran sebagai petunjuk, verifikasi, dan transparansi harta pejabat.
 @note Konsorsium jurnalis internasional menerbitkan "Corvin Papers": jutaan dokumen registri Saint Corvin. Salah satu jurnalisnya meneleponmu sebelum terbit.
@@ -278,15 +278,15 @@ nadia @telepon: Lihat pojoknya, Pak. Pemalsu yang baik tidak meninggalkan tanda 
 @branch 6304
 @next 6305
 @place Gedung Bundar · Laboratorium Forensik Digital
-@time Tahun 17 · Bulan ke-8
+@time Tahun 24 · Bulan ke-8
 @bg server
 @focus Forensik dokumen elektronik, keterhubungan lintas perkara, dan pemanfaatan bukti lama yang sah.
 @note Entri palsu atas namamu dibuat melalui agen pendaftar yang sama dengan entri palsu lima reformis di empat negara lain. Kodenya "CDC/T-114".
 narrator: Metadata tidak pernah berbohong. Ia hanya menunggu ditanya dengan benar. Entri atas namamu dibuat tiga minggu lalu, lalu tanggalnya dimundurkan sepuluh tahun dengan perangkat lunak registri yang sama untuk keenam nama.
 ratna: "CDC" itu Corvin Digital Custody, Pak. Divisi perwaliannya. T-114 nomor petugas pendaftar. Satu orang, satu meja, enam nama baik yang dirusak dalam satu minggu.
 you: Enam nama dalam satu minggu. Ia tidak pernah salah ketik?
-ratna: Sekali, Pak. Di berkas Bapak. Alamatnya ditulis "Jalan Melati". Itu alamat kos Bapak di Waringin. Alamat yang tidak pernah ada di dokumen negara mana pun sejak tiga belas tahun lalu.
-narrator [?b_corvin_custody]: Corvin Digital Custody. Kamu pernah membaca nama itu hampir tujuh tahun lalu di Nusa Karya: kustodian dompet kripto bandar Pakde, dompet atas nama Bu Ratih Kusumawati, yang uangnya membayar Garda Holding. Kustodian yang sama. Dulu ia menyimpan uang narkoba. Kini ia menyimpan nama baik orang lain, untuk dirusak.
+ratna: Sekali, Pak. Di berkas Bapak. Alamatnya ditulis "Jalan Melati". Itu alamat kos Bapak di Waringin. Alamat yang tidak pernah ada di dokumen negara mana pun sejak delapan belas tahun lalu.
+narrator [?b_corvin_custody]: Corvin Digital Custody. Kamu pernah membaca nama itu hampir sembilan tahun lalu di Nusa Karya: kustodian dompet kripto bandar Pakde, dompet atas nama Bu Ratih Kusumawati, yang uangnya membayar Garda Holding. Kustodian yang sama. Dulu ia menyimpan uang narkoba. Kini ia menyimpan nama baik orang lain, untuk dirusak.
 narrator [!b_corvin_custody]: Corvin Digital Custody. Nama itu belum berarti apa-apa bagimu.
 ratna: Dan T-114 mendaftarkan entitas lain juga, Pak. Salah satunya Kemuning Agro Holdings Ltd., pemegang saham PT Kemuning Agro Lestari.
 narrator: Bukit Kemuning. Kebun sawit dengan HGU yang habis. Sembilan kilogram brondolan dan seorang nenek di Polsek. Antara sembilan kilo itu dan Saint Corvin, ternyata hanya ada satu meja petugas pendaftar.
@@ -311,7 +311,7 @@ ratna: Dari dekat, Pak. Cukup dekat untuk mengingat nama jalannya.
 @branch 6352
 @next 6305
 @place Gedung Bundar · Ruang Konferensi Video
-@time Tahun 17 · Bulan ke-9
+@time Tahun 24 · Bulan ke-9
 @bg agung
 @focus Saksi pelaku di luar negeri, batas kewenangan pengesampingan perkara, dan godaan menukar perkara dengan kesaksian.
 @note Petugas T-114 memberi keterangan melalui konferensi video dari kantor polisi Saint Corvin, di hadapan penyidik kedua negara. Ia meminta bicara langsung dengan Jaksa Agung Indonesia.
@@ -321,8 +321,8 @@ narrator @rio @layar: Kamu mengenali kacamata itu sebelum mengenali wajahnya.
 rio @layar: Selamat siang, Pak Jaksa Agung. Dulu Bapak cuma jaksa baru yang berdiri di belakang penyidik di pelabuhan. Di sini nama saya R. Pradipta. Bapak masih ingat nama itu, kan?
 you: Jalan Melati nomor sembilan.
 rio @layar: (tertawa) Akhirnya ada yang memperhatikan. Saya sampai harus sengaja salah, Pak. Delapan tahun saya memalsukan orang dan tidak satu pun menyadari bahwa saya bagus.
-narrator @- [?rio_tertangkap]: R. Pradipta. Nama di KTP palsu yang ia pakai membeli tiket kapal ke Batam, lima belas tahun lalu. Ia menjalani hukumannya, bebas bersyarat, lalu menghilang. Ternyata ia tidak berhenti memalsukan nama. Ia hanya pindah ke negara yang menjadikannya profesi.
-narrator @- [!rio_tertangkap]: R. Pradipta. Nama di KTP palsu yang ia pakai membeli tiket kapal ke Batam, lima belas tahun lalu, dua hari sebelum surat penangkapannya terbit. Selama ini ia tidak bersembunyi. Ia bekerja di negara yang menjadikan pemalsuan nama sebagai profesi.
+narrator @- [?rio_tertangkap]: R. Pradipta. Nama di KTP palsu yang ia pakai membeli tiket kapal ke Batam, dua puluh satu tahun lalu. Ia menjalani hukumannya, bebas bersyarat, lalu menghilang. Ternyata ia tidak berhenti memalsukan nama. Ia hanya pindah ke negara yang menjadikannya profesi.
+narrator @- [!rio_tertangkap]: R. Pradipta. Nama di KTP palsu yang ia pakai membeli tiket kapal ke Batam, dua puluh satu tahun lalu, dua hari sebelum surat penangkapannya terbit. Selama ini ia tidak bersembunyi. Ia bekerja di negara yang menjadikan pemalsuan nama sebagai profesi.
 rio @layar: Arisan Mira itu latihan, Pak. Di sini saya mendaftarkan nama untuk orang-orang yang tidak mau punya nama. Kemuning Agro, Koinara, enam reformis. Satu klien, banyak nama. Dan saya punya salinan setiap mandat yang pernah masuk ke meja saya.
 rio @layar: Dan orang yang memesan nama Bapak itu, ia mengenal Bapak lebih lama daripada saya. Permintaannya aneh. Yang lain cukup "rusakkan". Yang ini ada catatannya: "Jangan sentuh nama ibunya."
 rio @layar: Saya bisa bicara. Tapi saya mau pulang tanpa perkara. Bapak Jaksa Agung. Bapak bisa mengesampingkan perkara demi kepentingan umum, kan? Saya sudah belajar hukum Indonesia di sini. Banyak waktu luang.
@@ -343,7 +343,7 @@ rio @layar: Saya bisa bicara. Tapi saya mau pulang tanpa perkara. Bapak Jaksa Ag
 
 === 6305 | Tujuh Wali Amanat
 @place Gedung Bundar · Ruang Tim Kanopi
-@time Tahun 17 · Bulan ke-10
+@time Tahun 24 · Bulan ke-10
 @bg archive
 @focus Kerja sama penyidikan lintas negara dan bukti yang diperoleh secara sah.
 @note Di bawah tekanan multilateral, Saint Corvin akhirnya menjawab permintaan bantuan hukum. Data resmi tiba dalam kotak bersegel diplomatik.
@@ -394,7 +394,7 @@ narrator @-: Malam itu kamu mengeluarkan agenda Endah dan meletakkan bagan itu d
 
 === 6401 | Jenewa
 @place Forum Integritas Global · Jenewa
-@time Tahun 18 · Bulan ke-1
+@time Tahun 25 · Bulan ke-1
 @bg summit
 @focus Kerja sama antikorupsi internasional dan batas kewenangan Jaksa Agung dalam komitmen antarnegara.
 @note Forum Integritas Global mempertemukan para pemimpin penegak hukum dunia. Ketua komisi persiapan Otoritas Integritas Global membuka forum dengan pidato tentang korupsi sebagai "penyakit kedaulatan".
@@ -424,7 +424,7 @@ maya: Dari berkas kita, Pak. (menutup buku acaranya) Yang belum pernah kita kiri
 
 === 6402 | LUMEN
 @place Forum Integritas Global · Ruang Demonstrasi
-@time Tahun 18 · Bulan ke-1
+@time Tahun 25 · Bulan ke-1
 @bg server
 @focus Kecerdasan buatan dalam penegakan hukum: asas praduga tak bersalah, perlindungan data, dan kedaulatan.
 @note Varga mengundangmu ke demonstrasi tertutup sistem penilai integritas bernama LUMEN.
@@ -432,7 +432,7 @@ narrator: Ruang demonstrasi gelap, hanya diterangi layar melengkung. Di layar, w
 varga: LUMEN memprediksi korupsi dengan akurasi delapan puluh tujuh persen. Ia membaca transaksi, komunikasi, pola perjalanan, bahkan perubahan nada suara. Ia tidak lelah, tidak bisa disuap, dan tidak punya keluarga untuk diancam.
 varga: Ia belajar dari jaksa terbaik dunia. Dari berkas-berkas Anda, Bapak Jaksa Agung. Setiap berita acara yang rapi sejak Waringin. Kami berutang banyak kepada Anda.
 you: Berkas saya cuma ratusan. Mesin sebesar ini belajar dari berapa?
-varga: Untuk negeri Anda, tujuh juta putusan. Semua yang pernah diarsipkan pengadilan Anda dalam empat puluh tahun. Penenun kami yang mengurasinya.
+varga: Untuk negeri Anda, tujuh juta putusan. Semua yang pernah diarsipkan pengadilan Anda dalam lima puluh tahun. Penenun kami yang mengurasinya.
 you: Termasuk yang keliru?
 varga: Tentu ada beberapa. Secara statistik, tidak bermakna.
 narrator @varga: Ia mengatakannya dengan lembut. Kamu mencoba membayangkan seperti apa wajah orang yang secara statistik tidak bermakna.
@@ -457,11 +457,11 @@ narrator @- [?b_lumen_kode]: Kamu tidak perlu jawabannya. Berkas kerja Bagas sud
 < varga: Sudah terpasang, Bapak. Anda hanya perlu mengetikkan nama.
 @place Pesawat · Penerbangan Pulang
 @time Malam itu
-narrator @-: Di pesawat pulang, kamu tidak bisa tidur. Tujuh juta putusan, empat puluh tahun. Di salah satu sudutnya ada sebuah sidang yang berlangsung empat belas menit.
+narrator @-: Di pesawat pulang, kamu tidak bisa tidur. Tujuh juta putusan, lima puluh tahun. Di salah satu sudutnya ada sebuah sidang yang berlangsung empat belas menit.
 
 === 6403 | Folder DEWAN
 @place Gedung Bundar · Laboratorium Forensik Digital
-@time Tahun 18 · Bulan ke-2
+@time Tahun 25 · Bulan ke-2
 @bg server
 @focus Membuka bukti terenkripsi secara sah.
 @note Folder "DEWAN" dari kapal riset Aster Grey masih terkunci. Tanpa kuncinya, isinya hanya derau.
@@ -517,7 +517,7 @@ narrator @- [?kael_tahanan_rumah]: Tahanan rumah itu tidak bertahan seminggu. Kl
 @branch 6403
 @next 6404
 @place Siaran Langsung · Rumah Tahanan · Ruang Kunjungan Khusus
-@time Tahun 18 · Bulan ke-2
+@time Tahun 25 · Bulan ke-2
 @bg detention
 @focus Keterangan tersangka yang sah dan kunci yang tidak terduga.
 @note Maya menemui Edmund Kael, didampingi penasihat hukumnya dan seorang penyidik. Kamu mengikuti lewat layar dari ruanganmu. Ia sudah menunggu, seolah tahu siapa yang menonton.
@@ -529,7 +529,7 @@ kael @layar [?kael_diadili]: Kuncinya bukan angka, Jaksa Agung. Penenun memilih 
 kael @layar [?kael_diadili]: "Pohon yang ditebang dari daunnya tidak akan mati." Tanpa spasi, huruf kecil semua. Bu Maya tidak kenal kalimat itu. (menatap lurus ke kamera) Tetapi di seberang sana mendadak sunyi, bukan?
 narrator @- [!kael_diadili]: Teknisi itu menuliskan kuncinya di kertas, huruf demi huruf: sebuah kalimat panjang dalam bahasa Indonesia, tanpa spasi. "pohonyangditebangdaridaunnyatidakakanmati".
 kael @layar [?kael_diadili]: Ia menyukai Anda, kalau itu bisa menghibur. Saya pernah mengusulkan sebuah kecelakaan untuk Anda. Empat orang setuju. Ia menulis satu baris dan menggeser kertasnya ke tengah meja. Setelah itu tidak ada yang mengusulkannya lagi.
-narrator @-: Kalimat Endah. Di ruang kecil Kejari Waringin, tujuh belas tahun lalu. "Jangan terburu-buru. Pohon yang ditebang dari daunnya tidak akan mati."
+narrator @-: Kalimat Endah. Di ruang kecil Kejari Waringin, lebih dari dua puluh tahun lalu. "Jangan terburu-buru. Pohon yang ditebang dari daunnya tidak akan mati."
 maya @layar: (mengangkat wajah dari catatannya) Pak? Sambungannya putus?
 narrator: Kamu mendengar suaramu menjawab tidak, dan suara itu terdengar seperti suara orang lain.
 ? Bagaimana keterangan itu ditindaklanjuti?
@@ -551,7 +551,7 @@ narrator: Kamu mendengar suaramu menjawab tidak, dan suara itu terdengar seperti
 
 === 6404 | Kursi Asia Tenggara
 @place Jenewa · Vila di Tepi Danau
-@time Tahun 18 · Bulan ke-3
+@time Tahun 25 · Bulan ke-3
 @bg foreign
 @focus Tawaran kekuasaan global dan kesetiaan pada hukum yang bisa dikoreksi.
 @note Dr. Ilse Varga mengundangmu ke sebuah vila di tepi danau. Tanpa delegasi. Kamu datang dengan sepengetahuan Presiden dan pengamanan kedutaan.
@@ -575,7 +575,7 @@ varga: Saya tahu. Nama anaknya Citra. Itu membuatnya lebih menyedihkan, bukan le
 | 6 | Penenun, kursi Asia Tenggara, menempati kursi yang tersisa.
 ~ Meja itu melingkar, jadi kursi 7 bersebelahan dengan kursi 1. Mulai dari aturan 2 dan 3 bersama-sama: hanya satu nomor yang mungkin untuk Penasihat Hukum.
 * [10 i+1 +b_satu_suara] Kursi 3, di antara Penasihat Hukum dan Sorin.
-> Varga memutar cangkir ketiga. "Tepat. Dan ini kejujuran saya: Penenun selalu abstain bila kami membahas negeri Anda. Selalu, kecuali satu kali. Delapan tahun lalu, tentang sebuah mobil di bundaran." Ia menyesap anggurnya. "Suaranya setuju."
+> Varga memutar cangkir ketiga. "Tepat. Dan ini kejujuran saya: Penenun selalu abstain bila kami membahas negeri Anda. Selalu, kecuali satu kali. Sepuluh tahun lalu, tentang sebuah mobil di bundaran." Ia menyesap anggurnya. "Suaranya setuju."
 ! Penasihat Hukum di kursi 2 atau 7. Kursi 7 mustahil, karena dua kalinya 14. Jadi Hukum di 2 dan Sorin di 4. Data, Keuangan, dan Arvena harus berurutan, dan hanya kursi 5, 6, 7 yang muat. Arvena tidak boleh di sebelah Sorin, jadi Arvena di 7. Tersisa kursi 3.
 * [5] Kursi 5, tepat di seberang Ketua dan Penasihat Hukum.
 > "Itu Data," kata Varga. "Data selalu merasa duduk di tengah segalanya." Ia menumpuk kembali cangkir-cangkirnya tanpa menjawab apa pun. Cangkir ketiga ia letakkan paling akhir.
@@ -604,13 +604,13 @@ narrator @-: Sebelum pintu tertutup, kamu melihat buku tamu vila itu. Tujuh kolo
 
 === 6405 | Suara Penenun
 @place Gedung Bundar · Ruang Tanpa Jendela
-@time Tahun 18 · Bulan ke-4 · 02.00
+@time Tahun 25 · Bulan ke-4 · 02.00
 @bg archive
 @focus Identifikasi suara secara forensik: apa yang dibuktikannya, dan apa yang belum.
 @note Rekaman terakhir Dewan Kanopi diputar di ruang tanpa jendela. Atau, bila rekaman itu tak pernah terbuka, sebuah amplop bercap tenun menunggumu.
 narrator [?b_rekaman_dewan]: Rekaman terakhir. Tujuh suara. Suara Varga memimpin rapat. Suara-suara lain menyebut angka dan nama negara. Lalu satu suara perempuan, tenang, hemat kata, yang membuat bulu kudukmu berdiri.
 suara @rekaman [?b_rekaman_dewan]: Jaksa Agung itu tidak bisa dibeli. Saya yang mendidiknya, sejak dua belas kilo cabai. Tetapi ia bisa diyakinkan. Beri saya waktu sampai Konvensi.
-narrator [?b_rekaman_dewan]: Analisis suara selesai pukul empat pagi. Cocok sembilan puluh tujuh persen dengan rekaman pidato Endah Larasati, Kepala Kejaksaan Tinggi Nusa Karya, yang dimakamkan di Bandar Karya delapan tahun lalu.
+narrator [?b_rekaman_dewan]: Analisis suara selesai pukul empat pagi. Cocok sembilan puluh tujuh persen dengan rekaman pidato Endah Larasati, Kepala Kejaksaan Tinggi Nusa Karya, yang dimakamkan di Bandar Karya sepuluh tahun lalu.
 narrator @maya [?b_rekaman_dewan]: Maya mematikan rekaman. Ia mengenal suara itu juga. Dulu suara itu pernah membetulkan cara duduknya.
 narrator [!b_rekaman_dewan]: Amplop bercap tenun di meja kerjamu. Kali ini bukan ketikan. Tulisan tangan kecil, rapi, sedikit condong ke kiri. "Paling-paling. Kalimat yang sudah memenjarakan banyak orang yang salah. Sampai jumpa di Konvensi."
 narrator: Kamu membuka agenda kecil Endah di laci. Tulisan tangannya. Kalimatnya. Suaranya, atau hantunya.

@@ -14,7 +14,7 @@ restu | Restu Mahardhika | RM | Manajer investasi · Terlapor | Manajer Investas
 
 // ---------------------------------------------------------------------
 @@ACT 19 | Harga Sebuah Palu | Dua pihak yang berperkara, dan satu orang yang menawari keduanya | Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus · Madya Pati Jaksa · Kejaksaan Agung
-@promote JAM Pidsus Hasan Basri mengundurkan diri "karena alasan kesehatan". Jaksa Agung menunjukmu sebagai Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus, satu lantai di atas ruang Direktur yang baru setahun kamu tempati.
+@promote JAM Pidsus Hasan Basri mengundurkan diri "karena alasan kesehatan". Jaksa Agung menunjukmu sebagai Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus, satu lantai di atas ruang Direktur yang tiga tahun kamu tempati.
 @jenjang plt_jampidsus
 // ---------------------------------------------------------------------
 
@@ -34,7 +34,7 @@ restu | Restu Mahardhika | RM | Manajer investasi · Terlapor | Manajer Investas
 
 === 4301 | Tawaran untuk Dua Pihak
 @place Gedung Bundar · Ruang Jaksa Agung Muda Tindak Pidana Khusus
-@time Tahun 12 · Bulan ke-5
+@time Tahun 19 · Bulan ke-5
 @bg agung
 @echelon Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus · Madya Pati Jaksa · Kejaksaan Agung
 @jenjang plt_jampidsus
@@ -69,7 +69,7 @@ you: Tolong antar ke atas.
 
 === 4302 | Rumah yang Dindingnya Uang
 @place Siaran Langsung · Kediaman Teddy Kurniawan · Jakarta Selatan
-@time Tahun 12 · Bulan ke-6 · 06.00
+@time Tahun 19 · Bulan ke-6 · 06.00
 @bg night
 @focus Penggeledahan, penyitaan aset dalam jumlah besar, dan menjaga kehormatan lembaga lain.
 @note Maya memimpin penggeledahan rumah Teddy dan menemukan uang tunai dalam berbagai mata uang dan emas batangan. Buku catatannya memuat nomor perkara, inisial, dan nominal.
@@ -138,7 +138,7 @@ maya: Tinggal yang ini, Pak. Satu-satunya yang ditandai silang. Teddy menekan pu
 @branch 4302
 @next 4303
 @place Mahkamah Agung · Ruang Kerja Hakim Agung
-@time Tahun 12 · Bulan ke-7
+@time Tahun 19 · Bulan ke-7
 @bg court
 @focus Hakim sebagai saksi dan bukti dari pihak yang menolak suap.
 @note Hakim Agung Paulus Hendrawan menyimpan dokumentasi setiap upaya suap yang ia tolak selama dua belas tahun.
@@ -183,7 +183,7 @@ narrator @-: Di mobil, kamu memutar bagian itu berulang-ulang sampai sopir diam-
 @branch 4351
 @next 4303
 @place Gedung Bundar · Ruang Jaksa Agung Muda Tindak Pidana Khusus
-@time Tahun 12 · Bulan ke-7 · 22.00
+@time Tahun 19 · Bulan ke-7 · 22.00
 @bg agung
 @focus Pembuktian ilmiah lewat analisis suara, dan kerahasiaan penyelidikan.
 @note Ahli forensik suara mencocokkan suara utusan dalam rekaman Hakim Agung Paulus dengan arsip rekaman rapat internal Kejaksaan Agung. Hasilnya mengarah ke dalam gedungmu sendiri.
@@ -213,7 +213,7 @@ narrator: Saluran bersama. Satu kabel, enam ruangan, dan setiap ruangan dihuni o
 @branch 4352
 @next 4303
 @place Gedung Bundar · Ruang Jaksa Agung Muda Tindak Pidana Khusus
-@time Tahun 12 · Bulan ke-7 · 22.40
+@time Tahun 19 · Bulan ke-7 · 22.40
 @bg agung
 @focus Kesalahan prosedur, kebocoran, dan keberanian mengakui kekeliruan sendiri.
 @note Kamu memutar rekaman di depan Heru tanpa penyidik dan tanpa berita acara. Dua puluh menit kemudian, ponselmu berdering.
@@ -241,7 +241,7 @@ narrator: Yang melihat Heru masuk ke ruanganmu hanya satpam lorong dan kamera ya
 
 === 4303 | Rapat Dengar Pendapat
 @place Gedung DPR · Ruang Rapat Komisi Hukum
-@time Tahun 12 · Bulan ke-8
+@time Tahun 19 · Bulan ke-8
 @bg palace
 @focus Akuntabilitas kepada DPR dan kerahasiaan materi penyidikan.
 @note Komisi Hukum DPR memanggil Kejaksaan Agung dalam rapat dengar pendapat. Beberapa anggota menuntut daftar nama dalam buku Teddy dan mempertanyakan penyidikan Wiratama.
@@ -269,7 +269,7 @@ rizal: Saya bacakan, ya. Yang diekspor Wiratama itu tanah urug! Tanah, Saudara P
 rizal: Nah, ini. (mengangkat selembar foto yang dicetak besar) Lobi sebuah hotel, pukul sembilan malam. Ini Saudara! Yang di sebelahnya siapa? Rakyat menunggu!
 narrator: Kamu mengenali foto itu. Malam penggeledahan kantor perusahaan pelayaran yang menyewa dua lantai di hotel tersebut. Fotonya dipotong tepat di pinggir rompi tim.
 ?d Rizal menunjukkan fotomu di lobi hotel pada malam hari. Apa jawabanmu?
-* [2 #rasa] Katakan dengan tenang bahwa nama baikmu dibangun dua belas tahun, dan tidak akan runtuh oleh selembar foto.
+* [2 #rasa] Katakan dengan tenang bahwa nama baikmu dibangun delapan belas tahun, dan tidak akan runtuh oleh selembar foto.
 > Kedengarannya gagah. Pertanyaan tentang siapa yang berdiri di sebelahmu masih tertinggal di udara, dan malam itu menjadi judul berita.
 ! Membela kehormatan diri tanpa menjawab fakta yang ditanyakan membuat kecurigaan bertahan.
 < rizal: Saya tidak tanya nama baik. Saya tanya nama orangnya.
@@ -322,7 +322,7 @@ ibu @telepon: Orang baik tangannya di atas meja.
 
 === 4305 | Polis Nomor Dua Belas Ribu
 @place Gedung Bundar · Ruang Pemeriksaan
-@time Tahun 12 · Bulan ke-9
+@time Tahun 19 · Bulan ke-9
 @bg hq
 @focus Pasar modal dan asuransi milik negara: membedakan nasib buruk dari kerugian yang direkayasa.
 @note PT Asuransi Jiwa Nusantara Sejahtera, perusahaan negara, gagal membayar dua belas ribu pemegang polis. Direksinya menyebutnya risiko pasar.
@@ -379,7 +379,7 @@ ratih [!polis_dibayar]: Kalau nanti ada lagi yang memakai nama saya, Pak, tolong
 
 === 4304 | Kasasi
 @place Gedung Bundar · Ruang Pemeriksaan
-@time Tahun 12 · Bulan ke-10
+@time Tahun 19 · Bulan ke-10
 @bg agung
 @focus Putusan kasasi, saksi pelaku yang ingin bekerja sama, dan cara memperlakukan petunjuk yang belum terbukti.
 @note Mahkamah Agung memutus kasasi Menteri Iskandar dan Daniel Lintang sesuai tuntutan. Teddy, yang terancam pidana berat, meminta bicara empat mata.
@@ -411,11 +411,11 @@ narrator @-: Malamnya, amplop bercap merpati di meja rumah dinasmu. Kamu tidak t
 < teddy: Jalur biasa. (tersenyum) Saya paling suka jalur biasa. Banyak temannya.
 @place Gedung Bundar · Aula
 @time Dua bulan kemudian
-narrator @johan: Dua bulan kemudian Istana mengumumkan namamu sebagai Jaksa Agung Muda. Johan yang pertama memberi selamat. Ia menepuk bahumu. Kamu menghitung.
+narrator @johan: Sebulan kemudian Istana mengumumkan namamu sebagai Jaksa Agung Muda. Johan yang pertama memberi selamat. Ia menepuk bahumu. Kamu menghitung.
 
 // ---------------------------------------------------------------------
-@@ACT 20 | Wajah Palsu | Dua puluh detik yang cukup untuk menghapus tiga belas tahun | Jaksa Agung Muda Tindak Pidana Khusus · Nindya Pati Jaksa · Kejaksaan Agung
-@promote Atas usul Jaksa Agung, Keputusan Presiden mengangkatmu sebagai Jaksa Agung Muda Tindak Pidana Khusus definitif dengan pangkat Nindya Pati Jaksa. Kini setiap perkara korupsi besar di negeri ini berujung di mejamu.
+@@ACT 20 | Wajah Palsu | Dua puluh detik yang cukup untuk menghapus dua puluh tahun | Jaksa Agung Muda Tindak Pidana Khusus · Nindya Pati Jaksa · Kejaksaan Agung
+@promote Masa pelaksana tugasmu habis di bulan keenam, tepat ketika Keputusan Presiden terbit: atas usul Jaksa Agung, kamu diangkat sebagai Jaksa Agung Muda Tindak Pidana Khusus definitif. Dua tahun lebih di golongan IV/d, pangkatmu naik menjadi Nindya Pati Jaksa. Kini setiap perkara korupsi besar di negeri ini berujung di mejamu.
 @jenjang jampidsus
 // ---------------------------------------------------------------------
 
@@ -433,7 +433,7 @@ narrator @johan: Dua bulan kemudian Istana mengumumkan namamu sebagai Jaksa Agun
 
 === 4401 | Dua Puluh Detik
 @place Rumah Dinas · Ruang Keluarga
-@time Tahun 13 · Bulan ke-1 · 05.30
+@time Tahun 20 · Bulan ke-1 · 05.30
 @bg night
 @focus Ketika penegak hukum dituduh: menghormati pemeriksaan, bukan melawannya.
 @note Video dua puluh detik menyebar: kamu menerima tas berisi uang dari seorang lelaki di parkiran. Wajahmu, suaramu, jam tanganmu. Jaksa Agung membebastugaskanmu sementara selama pemeriksaan.
@@ -477,12 +477,12 @@ narrator: Tukang sayur yang biasa lewat depan rumah dinas hari itu tidak lewat. 
 
 === 4402 | Wajah dari Data
 @place Pusat Laboratorium Forensik · Unit Siber
-@time Tahun 13 · Bulan ke-2
+@time Tahun 20 · Bulan ke-2
 @bg server
 @focus Pembuktian video palsu: analisis forensik, sumber data latih, dan rantai bukti.
 @note Laboratorium forensik memeriksa video. Pertanyaannya bukan hanya apakah video itu palsu, tetapi dari mana pembuatnya mendapatkan begitu banyak rekaman wajah dan suaramu.
 narrator: Ruang laboratorium unit siber gelap, hanya diterangi layar-layar besar. Video dua puluh detik diputar bingkai demi bingkai, dan wajahmu terlihat aneh dalam gerakan lambat, seperti topeng yang hampir pas.
-narrator @bagas [?bagas_pulih]: Analis yang memimpin pemeriksaan berdiri dan menyalamimu dengan kedua tangan. Bagas Saputra. Dua puluh tujuh tahun, kemeja putih, kartu identitas laboratorium nasional.
+narrator @bagas [?bagas_pulih]: Analis yang memimpin pemeriksaan berdiri dan menyalamimu dengan kedua tangan. Bagas Saputra. Tiga puluh empat tahun, kemeja putih, kartu identitas laboratorium nasional.
 bagas [?bagas_pulih]: Pak Jaksa. Saya sudah bilang ke kakak saya, suatu hari saya mau kerja di laboratorium yang memutar pesan suara. Saya tidak menyangka pesan suara yang saya periksa suatu hari adalah suara Bapak.
 bagas [?bagas_pulih]: Ini palsu, Pak. Pantulan cahaya di mata tidak konsisten, dan sinkronisasi bibirnya tertinggal empat milidetik pada konsonan. Tapi yang paling menarik bukan itu.
 narrator [?bagas_lpka]: Analis laboratorium menunjukkan sesuatu yang membuatmu menahan napas. Di metadata tersembunyi video, sebuah tanda tangan digital pembuatnya: "bgs16".
@@ -518,10 +518,10 @@ narrator: DanaKilat. Dari arisan para guru di Waringin sampai wajahmu sendiri. M
 @branch 4402
 @next 4403
 @place Apartemen Sewaan · Pinggir Ibu Kota
-@time Tahun 13 · Bulan ke-2 · 21.00
+@time Tahun 20 · Bulan ke-2 · 21.00
 @bg night
 @focus Pelaku muda yang pernah menjadi korban: tanggung jawab, kerja sama, dan kesempatan kedua.
-@note Penyidik menemukan Bagas, kini dua puluh tujuh tahun, di apartemen penuh perangkat komputer. Ia dibayar Kilat Data untuk membuat video itu.
+@note Penyidik menemukan Bagas, kini tiga puluh empat tahun, di apartemen penuh perangkat komputer. Ia dibayar Kilat Data untuk membuat video itu.
 narrator @bagas: Apartemen itu gelap, penuh kabel dan kotak mi instan. Bagas duduk di depan tiga monitor dan tidak berbalik ketika penyidik masuk. Ia sudah tahu kamu akan datang.
 bagas: Bapak lama sekali. Saya menandatangani video itu dengan "bgs16" supaya Bapak tahu. Saya mau Bapak tahu rasanya dituduh atas sesuatu yang tidak Bapak lakukan.
 bagas: Kilat Data merekrut saya waktu keluar LPKA. Tidak ada yang mau menerima anak bekas narkoba, kecuali mereka. Mereka bayar dua kali gaji jaksa.
@@ -546,15 +546,15 @@ narrator @bagas: Tangannya gemetar di atas papan ketik, sama seperti di ruang tu
 
 === 4403 | Siapa yang Memesan Wajahmu
 @place Gedung Merah Putih · Ruang Koordinasi
-@time Tahun 13 · Bulan ke-3
+@time Tahun 20 · Bulan ke-3
 @bg hq
 @focus Konflik kepentingan di lingkungan sendiri, dan koordinasi dengan lembaga lain.
 @note Berkas proyek "WAJAH-JP" menunjukkan pemesan video adalah ajudan Wakil Jaksa Agung Johan Saputra, dan pembayaran dari Meridian Trust. Kamu korban, dan orang yang diduga memesan adalah atasanmu.
 narrator: Berkas "WAJAH-JP" dibuka di layar. Pesan terenkripsi, setelah dibuka ahli: "Selesaikan sebelum JAM Pidsus menyentuh Wiratama. Bapak ingin ini rapi." Pengirim: nomor milik ajudan pribadi Wakil Jaksa Agung.
 narrator: Pembayaran: Meridian Trust, Singapura. Rekening yang sama yang membayar biaya operasi Alya, pengacara Galang, dan iuran rekening JM.
-narrator [?mla_meridian]: Di sebelahnya, jawaban resmi dari Singapura atas permintaan yang kamu kirim tujuh belas bulan lalu. Tiga ratus halaman. Pada halaman dua ratus delapan belas ada satu tagihan dengan keterangan "produksi visual, 20 dtk".
+narrator [?mla_meridian]: Di sebelahnya, jawaban resmi dari Singapura atas permintaan yang kamu kirim dua puluh sembilan bulan lalu. Tiga ratus halaman. Pada halaman dua ratus delapan belas ada satu tagihan dengan keterangan "produksi visual, 20 dtk".
 narrator @-: Kamu ingat tepukan dua kali di bahu. Di lobi pertama kali. Di rapat DPR. "Pintu saya selalu terbuka."
-you: Dia menyapa saya setiap pagi, Pak. Hampir dua tahun. Orang yang memesan wajah saya.
+you: Dia menyapa saya setiap pagi, Pak. Empat tahun. Orang yang memesan wajah saya.
 arief: Saya makan siang dengannya setiap Kamis.
 arief [?petunjuk_dicatat]: Laporan Anda sesudah Teddy bicara itu masih di laci saya, terkunci. Kamis berikutnya saya tetap makan siang dengannya. Supaya ia tidak curiga, kata saya kepada diri sendiri.
 arief [!petunjuk_dicatat]: Anda pernah punya dugaan sebelum ini?
@@ -589,7 +589,7 @@ narrator @arief: Arief bertanya tanpa menatapmu. Di mejanya ada foto pelantikan:
 
 === 4404 | Penjaga Pintu
 @place Gedung Merah Putih · Ruang Pemeriksaan
-@time Tahun 13 · Bulan ke-5
+@time Tahun 20 · Bulan ke-5
 @bg detention
 @focus Pemulihan nama baik dan keterangan pelaku tentang jaringan di atasnya.
 @note Johan Saputra ditahan. Sebelum diperiksa lebih lanjut, ia meminta bertemu denganmu, didampingi penyidik dan penasihat hukumnya.
@@ -622,7 +622,7 @@ johan: Satu lagi. Bukan untuk berita acara. Waktu almarhumah Endah mengusulkan n
 
 === 4405 | Dari Dahan ke Mahkota
 @place Gedung Bundar · Aula
-@time Tahun 13 · Bulan ke-7
+@time Tahun 20 · Bulan ke-7
 @bg agung
 @focus Rehabilitasi nama baik dan kesiapan menghadapi perkara di puncak kekuasaan.
 @note Hasil pemeriksaan menyatakan video itu palsu. Kamu dipulihkan sebagai Jaksa Agung Muda Tindak Pidana Khusus. Lalu datang undangan dari pengirim surat yang selama ini tak bernama.
@@ -631,7 +631,7 @@ narrator [?johan_internal]: Hanya ada satu pertanyaan dari wartawan: apakah sebu
 narrator [?polis_terbukti]: Di halaman ekonomi ada berita kecil: Restu Mahardhika divonis. Di sidang terakhir ia menyebut putusan itu "koreksi pasar".
 laras @pesan [?bagas_kembali]: Bagas sudah menjalani proses hukumnya sebagai saksi pelaku, Pak. Dia bilang, untuk pertama kalinya, ada yang meminta maaf kepadanya duluan.
 bagas @pesan [?bagas_pulih]: (foto piagam penghargaan dari laboratorium nasional) Impas, Pak.
-narrator @- [?alya_aman]: Alya, kini sembilan tahun, berlari di halaman rumah barunya. Dimas, dari balik jeruji, meminta istrinya mengirim video itu kepadamu setiap bulan.
+narrator @- [?alya_aman]: Alya, kini sepuluh tahun, berlari di halaman rumah barunya. Dimas, dari balik jeruji, meminta istrinya mengirim video itu kepadamu setiap bulan.
 @place Gedung Bundar · Ruang Jaksa Agung Muda Tindak Pidana Khusus
 maya: Pak JAM. Ada amplop di meja Bapak. Saya tidak tahu siapa yang meletakkannya. CCTV lorong mati selama dua menit.
 narrator: Cap merpati biru. Tetapi kali ini isinya tulisan tangan, bukan ketikan. Rapi, dan miring ke kanan.
@@ -727,7 +727,7 @@ epi dimas: Saya bilang, hujannya empat tahun lagi. (tertawa sedikit, lalu tidak)
 @time Malam itu
 epi maya: Wiratama Group mengajukan saksi yang keenam puluh. Hadi bilang masih ada empat puluh lagi. (menjatuhkan jadwal sidang di mejamu) Mereka menunggu Bapak diganti.
 epi you: Kapan saksi yang terakhir?
-epi maya: Delapan bulan sesudah kursi ini biasanya berganti orang. Mereka menghitungnya. (duduk, membuka buku catatannya) Jadi saya juga menghitung. Saya baru pensiun dua puluh dua tahun lagi.
+epi maya: Delapan bulan sesudah kursi ini biasanya berganti orang. Mereka menghitungnya. (duduk, membuka buku catatannya) Jadi saya juga menghitung. Saya baru pensiun lima belas tahun lagi.
 epi narrator: Di asbak masih ada bekas kertas yang kamu bakar. Tidak pernah ada surat lagi. Kadang-kadang, sekitar pukul tujuh malam di hari Rabu, kamu melihat ke jam dan memikirkan sebuah meja di Jalan Merdeka Selatan, dengan dua cangkir di atasnya.
 epi narrator: Di kaca jendela seberang, seekor merpati hinggap, melihat ke dalam cukup lama, lalu terbang lebih tinggi.
 

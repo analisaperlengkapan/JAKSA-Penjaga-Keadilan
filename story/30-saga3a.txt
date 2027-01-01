@@ -45,7 +45,7 @@ anggun | dr. Anggun Prameswari | AP | Direktur Utama · RS Sehat Medika | Direkt
 
 === 3101 | Kantor di Lantai Tujuh
 @place Kejati Nusa Karya · Ruang Asisten Tindak Pidana Khusus
-@time Tahun 7 · Bulan ke-5
+@time Tahun 11 · Bulan ke-5
 @bg hq
 @focus Penanganan dugaan korupsi di BUMD perbankan: kerugian negara dan pembuktian berbasis data.
 @note Laporan hasil pemeriksaan menemukan kredit macet Rp640 miliar di Bank Karya dari program kredit usaha mikro. Ribuan debitur tidak pernah membayar satu cicilan pun.
@@ -98,7 +98,7 @@ narrator: Belum sampai sebulan, telepon dari Waringin masuk tiga kali dalam seha
 
 === 3102 | Tiga Ribu Empat Ratus Nama
 @place Kejati Nusa Karya · Ruang Analisis Data
-@time Tahun 7 · Bulan ke-6
+@time Tahun 11 · Bulan ke-6
 @bg server
 @focus Korban pencurian identitas dalam kejahatan perbankan dan perlindungan data pribadi.
 @note Sampling menunjukkan sebagian besar "debitur" tidak pernah mengajukan kredit. Daftar nama itu memuat orang-orang dari perkaramu yang lama.
@@ -137,7 +137,7 @@ you: Itu bapak saya.
 
 === 3103 | Mesin yang Menyetujui
 @place Bank Karya · Kantor Pusat · Divisi Kredit
-@time Tahun 7 · Bulan ke-7
+@time Tahun 11 · Bulan ke-7
 @bg hq
 @focus Pertanggungjawaban direksi dan korporasi mitra; pemblokiran dan penelusuran aliran dana.
 @note Persetujuan kredit dijalankan otomatis lewat API "SKOR" milik PT Kilat Data Nusantara. Dana kredit disapu ke Koperasi Tunas Sejahtera dalam hitungan jam.
@@ -197,7 +197,7 @@ narrator: Tunas. Kata yang dibisikkan Wibisono di ruang pemeriksaan Tanjung Sela
 @branch 3103
 @next 3104
 @place Gedung Kilat Data Nusantara · Ruang Server
-@time Tahun 7 · Bulan ke-7 · 23.50
+@time Tahun 11 · Bulan ke-7 · 23.50
 @bg server
 @focus Penyitaan bukti elektronik di pusat data: pencitraan forensik dan izin pengadilan.
 @note Tim TI Kilat Data diperintahkan menghapus log dan basis data. Penyitaan pusat data harus cepat tetapi tetap sah.
@@ -244,7 +244,7 @@ narrator @-: Teknisi muda itu masih berdiri di sana ketika kalian selesai, pukul
 
 === 3104 | Direktur yang Menangis
 @place Kejati Nusa Karya · Ruang Pemeriksaan
-@time Tahun 7 · Bulan ke-8
+@time Tahun 11 · Bulan ke-8
 @bg office
 @focus Saksi pelaku yang bekerja sama dan pembuktian peran pejabat yang tidak menandatangani apa pun.
 @note Ferdinand bersedia bicara. Ia menyebut tekanan dari Komisaris Utama Rudy Atmaja, adik Gubernur, yang menentukan mitra penyalur dan mengawasi aliran dana.
@@ -276,7 +276,7 @@ narrator @-: Nota itu kembali dengan disposisi Endah yang biasa. Hanya saja, di 
 
 === 3105 | Nama yang Dipulihkan
 @place Pasar Kembang · Waringin
-@time Tahun 7 · Bulan ke-11
+@time Tahun 11 · Bulan ke-11
 @bg market
 @focus Pemulihan korban dan aset dalam perkara korupsi berbasis data, dan siapa yang mengerjakannya.
 @note Putusan perkara Bank Karya menyatakan ribuan kredit fiktif. Korban pencurian identitas perlu nama mereka dibersihkan dari catatan kredit, dan aset yang disita dikembalikan ke kas daerah.
@@ -328,7 +328,7 @@ narrator: Endah menyalakan lampu. Butuh beberapa detik sebelum ia mau berbalik m
 
 // ---------------------------------------------------------------------
 @@ACT 12 | Tenda yang Tak Pernah Tiba | Lembah yang tertimbun, dan bantuan yang lengkap di atas kertas | Asisten Tindak Pidana Khusus · Nindya Wira Jaksa · Kejati Nusa Karya
-@promote Kenaikan pangkat: Adi Wira Jaksa menjadi Nindya Wira Jaksa. Jabatanmu tetap Aspidsus Nusa Karya. Perkara berikutnya akan menguji apakah pangkat baru membuatmu lebih berani atau lebih berhati-hati.
+@promote Hampir tiga tahun berpangkat Adi Wira Jaksa, kamu naik menjadi Nindya Wira Jaksa. Jabatanmu tetap Aspidsus Nusa Karya. Perkara berikutnya akan menguji apakah pangkat baru membuatmu lebih berani atau lebih berhati-hati.
 @jenjang aspidsus
 // ---------------------------------------------------------------------
 
@@ -346,7 +346,7 @@ narrator: Endah menyalakan lampu. Butuh beberapa detik sebelum ia mau berbalik m
 
 === 3201 | Lembah Hijau
 @place Kabupaten Lembah Hijau · Posko Pengungsian Lapangan Bola
-@time Tahun 8 · Bulan ke-2
+@time Tahun 13 · Bulan ke-2
 @bg crisis
 @focus Pengamanan bukti dalam situasi bencana tanpa mengganggu penanganan darurat.
 @note Banjir bandang dan longsor menewaskan 140 orang. Dana tanggap darurat Rp180 miliar disalurkan untuk tenda dan logistik, sebagian melalui Yayasan Kasih Bunda Nusantara. Tiga minggu kemudian, pengungsi masih tidur di bawah terpal.
@@ -391,7 +391,7 @@ narrator: Hujan mulai lagi. Seorang anak berlari melewatimu memakai spanduk Kasi
 
 === 3202 | Hari Keempat
 @place Bandar Karya · Kawasan Pergudangan Sungai Lima
-@time Tahun 8 · Bulan ke-3
+@time Tahun 13 · Bulan ke-3
 @bg archive
 @focus Menguji dokumen serah terima dengan data independen.
 @note Agus Salimin, Kalak BPBD Lembah Hijau, menandatangani tanda terima 1.200 tenda pada hari ke-4 bencana. Jalan ke Lembah Hijau saat itu terputus longsor selama sembilan hari.
@@ -426,7 +426,7 @@ ibu @surat: "Tolong diantar. Tidak pakai spanduk. Kalau ada yang tanya dari siap
 
 === 3203 | Rompi Oranye yang Tak Pernah Kotor
 @place Rumah Dinas Gubernur · Pendopo
-@time Tahun 8 · Bulan ke-4
+@time Tahun 13 · Bulan ke-4
 @bg palace
 @focus Memeriksa pihak berpengaruh sebagai saksi, tekanan politik, dan independensi.
 @note Yayasan Kasih Bunda Nusantara ditunjuk melalui keputusan Gubernur sebagai mitra penyalur. Pengadaannya dikerjakan CV Tunas Logistik. Ketua yayasan, Ny. Melinda Atmaja, dipanggil sebagai saksi.
@@ -464,7 +464,7 @@ you: Kutip jumlah tendanya.
 @branch 3201
 @next 3202
 @place Posko Pengungsian Lembah Hijau
-@time Tahun 8 · Bulan ke-2 · Malam
+@time Tahun 13 · Bulan ke-2 · Malam
 @bg crisis
 @focus Perlindungan saksi dan pelapor dalam situasi rentan.
 @note Setelah menyerahkan kartu memori, Tiara diancam dua lelaki yang mengaku relawan yayasan. Ponselnya dirampas, tetapi salinan foto sudah ada di penyidik.
@@ -509,7 +509,7 @@ narrator @ibu @telepon: Sebelum tidur kamu menelepon Ibu, menanyakan apakah pint
 
 === 3207 | Dua Ratus Dua Belas Operasi
 @place Kejati Nusa Karya · Ruang Analisis Data
-@time Tahun 8 · Bulan ke-6
+@time Tahun 13 · Bulan ke-6
 @bg office
 @focus Kecurangan klaim jaminan kesehatan: uang negara yang dibayarkan untuk pasien yang tidak pernah datang.
 @note RS Sehat Medika menagih jaminan kesehatan nasional untuk 212 operasi katarak dalam satu hari. Rumah sakit itu punya dua kamar operasi dan satu dokter mata.
@@ -565,11 +565,11 @@ maya: Masalahnya, itu satu-satunya rumah sakit dengan mesin cuci darah di tiga k
 ! Pasal 4 UU Tipikor: pengembalian kerugian negara tidak menghapus pidananya, hanya dapat menjadi hal yang meringankan.
 < anggun: Kami sangat menghargai pengertian Bapak. Sangat.
 maya: Satu lagi, Pak. Daftar pasiennya itu dari mana? (memutar layarnya) Kolomnya sama. Urutannya sama. Salah eja nama Bu Ratih juga sama.
-narrator @-: Kamu mengenali tabel itu. Tahun lalu, tabel yang sama berutang di Bank Karya. Tahun ini ia dioperasi. Entah siapa yang memegangnya, ia menjual daftar itu kepada siapa saja yang sanggup membayar.
+narrator @-: Kamu mengenali tabel itu. Dua tahun lalu, tabel yang sama berutang di Bank Karya. Tahun ini ia dioperasi. Entah siapa yang memegangnya, ia menjual daftar itu kepada siapa saja yang sanggup membayar.
 
 === 3204 | Tuntutan yang Diteriakkan
 @place Pengadilan Tipikor Bandar Karya
-@time Tahun 8 · Bulan ke-9
+@time Tahun 13 · Bulan ke-9
 @bg court
 @focus Asas legalitas, perubahan undang-undang yang menguntungkan terdakwa, dan pemulihan bagi korban.
 @note Massa dan sebagian anggota DPRD menuntut pidana mati bagi pelaku korupsi dana bencana. Rumusan korupsi dalam KUHP baru tidak memuat pidana mati, dan status ancaman pidana mati "keadaan tertentu" dalam UU Tipikor diperdebatkan. Penuntut umum hanya menuntut pidana yang jelas diancamkan undang-undang.
@@ -605,7 +605,7 @@ endah: Wasit bisa pulang setelah sembilan puluh menit. Besok ke ruangan saya. Ad
 
 === 3206 | SK ke Kepulauan
 @place Kejati Nusa Karya · Ruang Kepala Kejaksaan Tinggi
-@time Tahun 8 · Bulan ke-10
+@time Tahun 13 · Bulan ke-10
 @bg hq
 @focus Promosi lintas provinsi, kesediaan ditempatkan di mana saja, dan serah terima perkara yang belum selesai.
 @note SK Jaksa Agung mengangkatmu sebagai Wakil Kepala Kejaksaan Tinggi Kepulauan Sagara, dua hari perjalanan dari sini. Perkara Jaringan Tunas belum selesai.

@@ -1011,7 +1011,7 @@ ibu @telepon: Bagus. Mudah-mudahan anak itu juga nanti tidak ingat.
 
 // ---------------------------------------------------------------------
 @@ACT 3 | Arisan Berkah | Delapan ratus ribu pengikut, empat puluh guru, dan rekening yang berlapis | Jaksa Fungsional Seksi Tindak Pidana Umum · Muda Wira Jaksa · Kejari Waringin
-@promote Kenaikan pangkat: Yuana Wira Jaksa menjadi Muda Wira Jaksa, dan jenjangmu naik dari Ajun Jaksa Madya ke Ajun Jaksa. Kamu masih di Seksi Tindak Pidana Umum Kejari Waringin, tetapi berkas yang mampir ke mejamu makin tebal dan makin cepat.
+@promote Kenaikan pangkat. Lebih dari dua tahun di golongan III/a, penilaian kinerjamu cukup, dan SK-nya keluar: Yuana Wira Jaksa menjadi Muda Wira Jaksa, jenjang Ajun Jaksa Madya menjadi Ajun Jaksa. Kamu masih di Seksi Tindak Pidana Umum Kejari Waringin, tetapi berkas yang mampir ke mejamu makin tebal dan makin cepat.
 @jenjang pidum
 // ---------------------------------------------------------------------
 
@@ -1033,7 +1033,7 @@ ibu @telepon: Bagus. Mudah-mudahan anak itu juga nanti tidak ingat.
 
 === 1301 | Empat Puluh Guru
 @place Kejari Waringin · Aula Lantai Dua
-@time Tahun 2 · Bulan ke-2
+@time Tahun 3 · Bulan ke-2
 @bg office
 @focus Penipuan daring berskala besar: peran jaksa sejak penyidikan dan kepentingan korban.
 @note Empat puluh guru kehilangan total Rp3,1 miliar dalam "Arisan Berkah Mira" yang menjanjikan keuntungan tiga puluh persen per bulan. Dana disetor ke rekening virtual sebuah aplikasi dompet digital.
@@ -1069,7 +1069,7 @@ you: Kalau begitu kita pasang proyektornya.
 
 === 1302 | Siaran Langsung Terakhir
 @place Ruang Rapat Seksi Tindak Pidana Umum · Layar Proyektor
-@time Tahun 2 · Bulan ke-2 · 20.00
+@time Tahun 3 · Bulan ke-2 · 20.00
 @bg office
 @focus Hubungan dengan media, asas praduga tak bersalah, dan kerahasiaan penyidikan.
 @note Mira menyiarkan permintaan maaf dan mengaku akunnya diretas. Seorang jurnalis lokal menawarkan temuan tentang gaya hidup suaminya.
@@ -1109,7 +1109,7 @@ dimas: Jadi siaran langsungnya pun tidak langsung. Mereka merekam air matanya du
 
 === 1303 | Rekening Berlapis
 @place Ruang Gelar Perkara · Polres Waringin
-@time Tahun 2 · Bulan ke-3
+@time Tahun 3 · Bulan ke-3
 @bg archive
 @focus Menelusuri aliran dana, penundaan transaksi, dan pemblokiran aset.
 @note Analis PPATK memetakan aliran dana: rekening virtual DanaKilat, perusahaan penampung, bursa aset kripto, lalu dompet pribadi. Semua akun Mira dikendalikan dari perangkat Rio.
@@ -1161,7 +1161,7 @@ sari: Kalau ini sampai ke sidang, pertanyaan pertama Pak Hadi pasti tidak soal b
 @branch 1303
 @next 1304
 @place Pelabuhan Waringin · Loket Kapal Antarpulau
-@time Tahun 2 · Bulan ke-3 · 05.30
+@time Tahun 3 · Bulan ke-3 · 05.30
 @bg harbor
 @focus Pencegahan pelarian tersangka dan pemalsuan identitas.
 @note Rio membeli tiket kapal ke Batam dengan KTP palsu. Penangkapan harus didasarkan pada status tersangka dan surat perintah yang sah.
@@ -1187,13 +1187,13 @@ you: Saya ikut prihatin. Menurut data kependudukan, Bapak sendiri sudah meningga
 ! Berkoordinasi dengan petugas pelabuhan adalah jalan yang sah selama alasan pemeriksaannya benar. Surat perintah yang disiapkan lebih awal tidak merugikan siapa pun.
 < rio: (melihat jam dinding) Dokumen saya lengkap, Pak. Dua-duanya.
 @place Mobil Polres · Jalan Pulang
-@time Tahun 2 · Bulan ke-3 · 07.00
+@time Tahun 3 · Bulan ke-3 · 07.00
 narrator: Topi nelayan itu tertinggal di jok mobil. Di balik pitanya terselip secarik kertas berisi dua puluh empat kata bahasa Inggris yang tidak membentuk kalimat apa pun: "river, cousin, velvet, ladder..."
 ratna @telepon: Jangan dilipat, jangan difoto pakai ponsel pribadi. Itu kunci pemulihan dompetnya. Dua puluh empat kata itu, Pak Jaksa, adalah uang empat puluh guru.
 
 === 1304 | Di Luar Bingkai
 @place Kejari Waringin · Ruang Pemeriksaan
-@time Tahun 2 · Bulan ke-4
+@time Tahun 3 · Bulan ke-4
 @bg office
 @focus Pengakuan bersalah dalam KUHAP 2025, saksi pelaku, dan permintaan data kepada platform.
 @note Mira bersedia mengakui perannya dan bersaksi terhadap Rio. KUHAP 2025 mengenal mekanisme pengakuan bersalah di bawah pengawasan hakim, tetapi itu bukan barter untuk membebaskan pelaku.
@@ -1248,7 +1248,7 @@ ratna [?danakilat_disita]: Untuk nanti, Pak Jaksa. Orang tidak menanam sebanyak 
 
 === 1306 | Kardus Nomor Sembilan
 @place Agen Ekspedisi Kilat Jaya · Jalan Pemuda
-@time Tahun 2 · Bulan ke-5
+@time Tahun 3 · Bulan ke-5
 @bg road
 @focus Perdagangan satwa dilindungi: barang bukti yang masih hidup, dan adu argumen pertamamu di ruang sidang.
 @note Petugas ekspedisi menolak sembilan kardus berlabel kue kering karena isinya bergerak. Polisi Kehutanan membukanya bersama polisi: sembilan belas kukang, satwa dilindungi, dengan gigi yang sudah dipotong.
@@ -1330,7 +1330,7 @@ yosef [!kukang_dirawat]: Kasusnya menang, kan, Pak? (memandangi sembilan kardus 
 
 === 1305 | Uang yang Kembali
 @place Rumah Bu Ratih · Gang Sawo
-@time Tahun 2 · Bulan ke-6
+@time Tahun 3 · Bulan ke-6
 @bg village
 @focus Pemulihan kerugian korban, restitusi, dan pola pencurian identitas.
 @note Pengadilan memerintahkan aset yang disita dikembalikan kepada korban secara proporsional. Lalu seorang penagih utang datang menagih Bu Ratih atas pinjaman yang tidak pernah ia ajukan.

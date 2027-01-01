@@ -11,7 +11,7 @@ citra | Citra Lestiani | CL | Mantan analis data · PT Kilat Data Nusantara | Pe
 yudha | Yudha Kartanegara | YK | Direktur Utama · PT Kilat Data Nusantara | Dirut Kilat Data | #b3a3c4 | suit short glasses | Berbicara tentang data seperti petani berbicara tentang panen.
 rennard | Tobias Rennard | TR | Konsultan keamanan siber · Kanopi Advisory · warga Federasi Arvena | Konsultan Kanopi | #c7ccd6 | suit blond short pale | Memegang kunci lemari orang lain, dan tidak pernah bertanya apa isinya.
 sekar | Sekar Wiranti | SW | Anggota Bawaslu | Anggota Bawaslu | #c4b49a | hijab glasses | Mengukur waktu dalam hitungan hari, karena hukum pemilu juga begitu.
-agen | Pemilik Agen Kurir | AK | Pemilik agen kurir di Waringin | Pemilik Agen | #8b8478 | glasses | Dua puluh tahun mencatat kiriman orang, dan ingat hampir semuanya.
+agen | Pemilik Agen Kurir | AK | Pemilik agen kurir di Waringin | Pemilik Agen | #8b8478 | glasses | Hampir tiga puluh tahun mencatat kiriman orang, dan ingat hampir semuanya.
 teknisi | Teknisi Vendor | TV | Teknisi pusat data | Teknisi · Saksi | #5f7a99 | mustache | Dibayar lima puluh juta untuk satu kunjungan, dan tidak bertanya mengapa.
 siber | Analis Siber | AS | Ahli forensik digital | Forensik Digital | #5f7a99 | glasses | Bicara cepat, mengetik lebih cepat, dan lupa makan siang sejak dua hari lalu.
 @@END
@@ -23,15 +23,15 @@ siber | Analis Siber | AS | Ahli forensik digital | Forensik Digital | #5f7a99 |
 
 // ---------------------------------------------------------------------
 @@ACT 21 | Merpati | Undangan makan malam dari orang yang selalu tahu lebih dulu | Wakil Jaksa Agung · Nindya Pati Jaksa · Kejaksaan Agung
-@summary Pengirim amplop merpati membuka wajahnya. Setiap perkara yang kamu menangkan selama sebelas tahun ternyata menyingkirkan lawan satu faksi.
-@promote Presiden mengangkatmu sebagai Wakil Jaksa Agung atas usul Jaksa Agung, menggantikan Johan Saputra.
+@summary Pengirim amplop merpati membuka wajahnya. Setiap perkara yang kamu menangkan selama tujuh belas tahun ternyata menyingkirkan lawan satu faksi.
+@promote Presiden mengangkatmu sebagai Wakil Jaksa Agung atas usul Jaksa Agung, menggantikan Johan Saputra. Kamu belum dua tahun menjabat Jaksa Agung Muda, jadi perpindahan secepat ini butuh persetujuan Presiden. Alasannya satu baris di surat usulannya: kursi itu kosong karena perkara.
 @difficulty Ekstrem
 @jenjang wakilja
 // ---------------------------------------------------------------------
 
 @@CLUE b_kirana_merpati | Wajah Merpati | Kirana Adiwangsa, kepala staf Wakil Presiden, mengaku sebagai pengirim surat merpati sejak Waringin.
 @@CLUE b_papan_faksi | Papan lawan faksi | Setiap tersangka besar yang kamu tangani (Bupati Hartawan, Gubernur Surya, Menteri Iskandar, Johan) adalah penghalang faksi Wakil Presiden.
-@@CLUE b_merpati_sebelas | Sebelas penerima | Buku catatan kurir: surat merpati dikirim kepada sebelas jaksa lain selama dua puluh tahun. Salah satunya E. Larasati.
+@@CLUE b_merpati_sebelas | Sebelas penerima | Buku catatan kurir: surat merpati dikirim kepada sebelas jaksa lain selama hampir tiga puluh tahun. Salah satunya E. Larasati.
 @@CLUE b_jm_aliran | Aliran rekening JM | Rekening JM menerima dana dari Tunas, Meridian Trust, dan Kilat Data; keluar ke lembaga survei, agensi pendengung, dan Kanopi Advisory.
 @@CLUE b_indeks_am | Indeks AM-80 | Map di Yayasan Adiwangsa: "AM-80", daftar isi sebuah arsip berisi profil delapan puluh juta orang, dengan bagian khusus bertanda merah.
 
@@ -46,7 +46,7 @@ siber | Analis Siber | AS | Ahli forensik digital | Forensik Digital | #5f7a99 |
 
 === 5101 | Jalan Merdeka Selatan
 @place Rumah Makan Kecil · Jalan Merdeka Selatan
-@time Tahun 13 · Bulan ke-7 · 19.00
+@time Tahun 20 · Bulan ke-7 · 19.00
 @bg night
 @echelon Jaksa Agung Muda Tindak Pidana Khusus · Nindya Pati Jaksa · Kejaksaan Agung
 @jenjang jampidsus
@@ -54,7 +54,7 @@ siber | Analis Siber | AS | Ahli forensik digital | Forensik Digital | #5f7a99 |
 @note Kamu datang ke alamat dalam surat terakhir merpati, dengan sepengetahuan Jaksa Agung dan pengamanan di sekitar lokasi. Seorang perempuan menunggumu di meja paling belakang.
 narrator @kirana: Rumah makan itu kecil, berbau kuah soto dan kretek, tiga ratus meter dari istana Wakil Presiden. Di meja paling belakang, seorang perempuan berblazer abu-abu menuang teh untuk dua orang.
 narrator @kirana: Ia mendorong sebuah amplop ke arahmu. Cap merpati biru. Kosong.
-kirana: Duduklah, atau pergilah. Keduanya boleh. Tapi kamu sudah menempuh sebelas tahun untuk sampai ke meja ini.
+kirana: Duduklah, atau pergilah. Keduanya boleh. Tapi kamu sudah menempuh tujuh belas tahun untuk sampai ke meja ini.
 kirana: Waringin. Tanjung Sela. Nusa Karya. Gedung Bundar. Setiap surat yang kukirim benar, bukan? Aku tidak pernah memintamu melanggar hukum. Aku hanya memilih pelanggar hukum mana yang kamu temukan lebih dulu.
 you: Kalau suratmu selalu benar, kenapa tidak dikirim ke polisi saja?
 kirana: Polisi akan bertanya siapa pengirimnya. Kamu bertanya apakah isinya benar. Itu jauh lebih berguna.
@@ -84,7 +84,7 @@ kirana: Orang yang tidak bisa lagi kita tanyai.
 < kirana: Kamu yang pertama akan tahu. Kamu selalu memeriksa. Itu sebabnya kamu tidak akan pernah merasa sedang dipakai.
 ? Sebelum pergi, Kirana meletakkan selembar kertas: "Tanyakan pada kurirku siapa lagi yang menerima suratku." Apa yang kamu lakukan dengan petunjuk itu?
 * [10 i+1 ->5151] Telusuri jaringan kurirnya secara resmi. Kamu perlu tahu apakah kamu satu-satunya.
-> Andi naik bus malam ke Waringin pukul sepuluh, dengan surat perintah di saku jaketnya. Kantor kurir itu masih di tempat yang sama, sebelas tahun kemudian.
+> Andi naik bus malam ke Waringin pukul sepuluh, dengan surat perintah di saku jaketnya. Kantor kurir itu masih di tempat yang sama, tujuh belas tahun kemudian.
 ! Pola komunikasi informan dengan aparat penegak hukum lain dapat mengungkap motif dan jaringan di balik informasi yang diberikan.
 < you: Kalau saya bukan satu-satunya, saya mau tahu bagaimana nasib yang lain.
 * [5] Abaikan. Kamu sudah tahu siapa Merpati, dan mengikuti petunjuknya berarti kembali berjalan di jalur yang ia pilihkan.
@@ -100,7 +100,7 @@ kirana: Orang yang tidak bisa lagi kita tanyai.
 @branch 5101
 @next 5102
 @place Siaran Langsung · Agen Kurir Ekspres · Waringin
-@time Tahun 13 · Bulan ke-7
+@time Tahun 20 · Bulan ke-7
 @bg village
 @focus Pola informan dan bagaimana penegakan hukum bisa diarahkan dari luar.
 @note Andi berangkat ke Waringin. Agen kurir di sana, yang dulu mengirim surat merpati, masih menyimpan buku pengiriman berlangganan milik Yayasan Adiwangsa Cendekia.
@@ -108,13 +108,13 @@ narrator: Agen kurir itu kini menjual pulsa dan paket data juga. Andi menyandark
 agen @layar: Pak Jaksa yang dulu bertanya soal ongkos kirim! Sekarang di televisi terus. (melambai ke ponsel) Ini juga di televisi, Pak?
 you: Siapa yang membayar langganannya, Pak?
 agen @layar: Selalu tunai. Selalu perempuan, selalu beda orang. Yang satu pernah saya tanya, ini surat cinta atau surat utang? Dia jawab, dua-duanya.
-narrator: Buku pengiriman berlangganan itu setebal kitab, dua puluh tahun catatan. Penerimanya bukan hanya kamu. Sebelas nama lain, semuanya jaksa, di sebelas kota.
+narrator: Buku pengiriman berlangganan itu setebal kitab, hampir tiga puluh tahun catatan. Penerimanya bukan hanya kamu. Sebelas nama lain, semuanya jaksa, di sebelas kota.
 narrator: Andi menelusuri nasib mereka satu per satu dan membacakannya kepadamu. Tiga dipromosikan cepat. Dua dimutasi ke daerah terpencil setelah menolak mengikuti petunjuk. Satu tewas dalam kecelakaan lalu lintas yang tidak pernah diselidiki. Lima pensiun dalam diam.
 you: Yang di jalan tol ini. Umurnya berapa?
 agen @layar: (memakai kacamatanya) Dua puluh enam. Baru setahun jadi jaksa. Suratnya kembali ke sini, Pak. Penerima meninggal dunia.
 andi @layar: Dua puluh enam, Pak. (membalik halaman itu lagi, padahal sudah dibacanya) Waktu Bapak tiba di Tanjung Sela, umur saya dua puluh enam.
 narrator: Nama kesebelas ditulis dengan pensil, di halaman-halaman yang paling tua: "E. Larasati, Kejari Waringin."
-narrator: Kamu ingat suara Endah di ruangannya, bertahun-tahun lalu: "Tujuh tahun lalu, saya menerima surat seperti ini. Saya mengabaikannya. Seseorang meninggal karena itu."
+narrator: Kamu ingat suara Endah di ruangannya, bertahun-tahun lalu: "Sebelas tahun lalu, saya menerima surat seperti ini. Saya mengabaikannya. Seseorang meninggal karena itu."
 ? Apa yang kamu lakukan dengan buku pengiriman itu?
 * [10 i+2 l+1 t-1 +b_merpati_sebelas +kurir_disita] Sita secara sah, dan minta kecelakaan jaksa yang tewas itu diperiksa ulang.
 > Buku itu kini bernomor barang bukti. Penyelidikan ulang kecelakaan itu dibuka di kepolisian setempat. Kamu menulis sebelas nama di papan, dan menambahkan namamu sendiri di baris kedua belas.
@@ -137,7 +137,7 @@ narrator @-: Sesudah telepon itu ditutup, kamu menghitung mundur. Tujuh tahun se
 
 === 5102 | Sumpah di Istana
 @place Istana Negara · Ruang Kredensial
-@time Tahun 13 · Bulan ke-9
+@time Tahun 20 · Bulan ke-9
 @bg palace
 @focus Sumpah jabatan dan tugas Wakil Jaksa Agung; merancang penyelidikan atas lingkar istana.
 @note Presiden mengangkatmu sebagai Wakil Jaksa Agung atas usul Jaksa Agung Arief Wicaksono. Wakil Presiden hadir di barisan depan, bertepuk tangan paling lama.
@@ -169,7 +169,7 @@ narrator @arief: Kamu mengira ia sedang berhati-hati.
 
 === 5103 | Rekening JM
 @place PPATK · Ruang Analisis
-@time Tahun 13 · Bulan ke-11
+@time Tahun 20 · Bulan ke-11
 @bg server
 @focus Analisis aliran dana, penundaan transaksi, dan pemblokiran rekening.
 @note PPATK memetakan aliran rekening JM. Uangnya masuk dari banyak arah, dan keluar ke tempat yang tidak kamu duga.
@@ -235,7 +235,7 @@ ratna: Kalau kita menekan tombol ini, Pak, mereka tahu dalam satu menit bahwa ki
 
 === 5104 | Undangan Wakil Presiden
 @place Istana Wakil Presiden · Ruang Kerja
-@time Tahun 14 · Bulan ke-1
+@time Tahun 21 · Bulan ke-1
 @bg palace
 @focus Intervensi halus dari pejabat tertinggi; mencatat dan melaporkan setiap upaya.
 @note Wakil Presiden mengundangmu "minum kopi". Undangan resmi, tanpa agenda tertulis. Kirana tidak terlihat di mana pun.
@@ -266,7 +266,7 @@ narrator @-: Ajudan mengejarmu sampai ke mobil dengan bingkisan: kain batik tuli
 
 === 5105 | Map Bertanda AM-80
 @place Siaran Langsung · Kantor Yayasan Adiwangsa Cendekia · Menteng
-@time Tahun 14 · Bulan ke-2 · 05.00
+@time Tahun 21 · Bulan ke-2 · 05.00
 @bg archive
 @focus Penggeledahan atas lembaga yang terhubung dengan pejabat tinggi dan bukti yang membuka perkara baru.
 @note Maya memimpin penggeledahan Yayasan Adiwangsa Cendekia dengan izin pengadilan, dan kamu mengikutinya dari Kejaksaan Agung. Di kantornya hanya satu lemari besi yang terkunci.
@@ -323,7 +323,7 @@ narrator @-: Pukul empat pagi, pos jaga menelepon. Ada perempuan yang berdiri di
 
 === 5201 | Delapan Puluh Juta
 @place Rumah Aman LPSK · Bogor
-@time Tahun 14 · Bulan ke-3
+@time Tahun 21 · Bulan ke-3
 @bg village
 @focus Pelapor (whistleblower), perlindungan saksi, dan pelanggaran data pribadi.
 @note Perempuan di gerbang itu mantan analis data Kilat Data. Laporannya kini tercatat di jalur pengaduan resmi, dan malam itu juga ia dibawa ke rumah aman. Ia membawa bukti, dan ketakutan. Di datanya ada nama-nama orang dari gedungmu sendiri, jadi ia menolak diperiksa siapa pun sebelum bertemu denganmu.
@@ -355,7 +355,7 @@ citra: Ibu masih mengajar, Pak. Kalau ada murid yang disuruh temannya mengisi da
 
 === 5202 | Menara Kilat
 @place Siaran Langsung · Menara Kilat Data · Kawasan Bisnis Selatan
-@time Tahun 14 · Bulan ke-4 · 06.00
+@time Tahun 21 · Bulan ke-4 · 06.00
 @bg server
 @focus Penggeledahan sistem elektronik: perintah hapus otomatis, salinan forensik, dan rantai bukti.
 @note Maya masuk ke kantor pusat Kilat Data pukul enam pagi, dan kamu mengendalikannya dari Kejaksaan Agung. Dalam dua belas menit, layar-layar di ruang server mulai menampilkan hitung mundur.
@@ -391,7 +391,7 @@ yudha @layar: Empat puluh menit itu lama, Bu. Saya tidak suka menunggu dengan ta
 @branch 5202
 @next 5203
 @place Siaran Langsung · Pusat Data · Cikarang
-@time Tahun 14 · Bulan ke-4 · 06.40
+@time Tahun 21 · Bulan ke-4 · 06.40
 @bg server
 @focus Penggeledahan pusat data, penyitaan elektronik, dan pengamanan pihak ketiga.
 @note Andi masuk dengan izin yang umurnya baru dua belas menit. Pusat data di Cikarang menyewakan ruang kepada ratusan perusahaan. Rak milik Kilat Data ada di Ruang Dingin 7, dan seseorang sudah lebih dulu di sana.
@@ -435,7 +435,7 @@ narrator: Kamera di langit-langit berkedip. Di layar kecil dekat pintu, suhu tur
 @branch 5251
 @next 5203
 @place Siaran Langsung · Pusat Data · Cikarang · Ruang Dingin 7
-@time Tahun 14 · Bulan ke-4 · 09.00
+@time Tahun 21 · Bulan ke-4 · 09.00
 @bg server
 @focus Warga negara asing yang diperiksa: hak pemberitahuan konsuler, penyitaan perangkat, dan larangan pemaksaan.
 @note Tamu kedua adalah konsultan keamanan Kanopi Advisory, warga negara Federasi Arvena. Ia membawa kunci perangkat keras yang dapat membuka bagian terenkripsi Proyek Cermin.
@@ -468,7 +468,7 @@ rennard @layar: Orang yang lupa membawa kunci rumahnya sendiri. Itu sering terja
 @branch 5252
 @next 5203
 @place Siaran Langsung · Pusat Data · Cikarang · Ruang Dingin 7
-@time Tahun 14 · Bulan ke-4 · 11.10
+@time Tahun 21 · Bulan ke-4 · 11.10
 @bg server
 @focus Bukti yang diperoleh dengan cara tidak sah, dan tanggung jawab atas perintah yang keliru.
 @note Sudah dua jam Rennard ditahan tanpa berita acara, atas perintahmu, oleh orang-orang yang bukan kamu. Kabarnya sudah sampai ke luar ruangan.
@@ -497,7 +497,7 @@ rennard @layar: Saya bisa membuka kunci ini, Pak. Tapi Anda tahu dan saya tahu: 
 
 === 5203 | Arsip Merah
 @place Gedung Bundar · Ruang Tanpa Jendela
-@time Tahun 14 · Bulan ke-5
+@time Tahun 21 · Bulan ke-5
 @bg archive
 @focus Bukti yang dapat menjadi senjata: kerahasiaan, korban pemerasan, dan godaan kekuasaan.
 @note Folder "MERAH" berisi 3.200 profil pejabat, hakim, anggota DPR, dan wartawan, lengkap dengan rahasia yang dipakai untuk memeras mereka.
@@ -532,7 +532,7 @@ you: Itu nama saya. Yang lain bukan hak saya.
 
 === 5204 | Sentra Gakkumdu
 @place Kantor Bawaslu · Ruang Sentra Gakkumdu
-@time Tahun 14 · Bulan ke-6
+@time Tahun 21 · Bulan ke-6
 @bg hq
 @focus Tindak pidana pemilu, batas waktu penanganan, dan pemisahan jalur perkara.
 @note Data Proyek Cermin menunjukkan dua hal: penargetan pemilih di pemilu yang lalu, dan kampanye pesan ancaman yang sedang disiapkan untuk pemilihan kepala daerah serentak enam bulan lagi.
@@ -560,7 +560,7 @@ sekar: Itu bukan pertanyaan yang bisa dijawab meja ini, Pak. Meja ini cuma punya
 
 === 5205 | Laci yang Dikunci
 @place Kejaksaan Agung · Ruang Jaksa Agung
-@time Tahun 14 · Bulan ke-7 · 21.00
+@time Tahun 21 · Bulan ke-7 · 21.00
 @bg agung
 @focus Loyalitas kepada pimpinan dan kewajiban mencatat apa yang ia katakan.
 @note Di Arsip Merah ada satu nama yang tidak kamu bacakan kepada siapa pun: Jaksa Agung Arief Wicaksono. Malam itu ia memanggilmu.

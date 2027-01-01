@@ -15,8 +15,8 @@ slamet | Slamet Riyanto | SR | Sopir ekspedisi · Pemain judi daring | Sopir | #
 
 // ---------------------------------------------------------------------
 @@ACT 16 | Dinding yang Berlubang | Surat dari sel sembilan, dan sipir yang jatuh di tangga | Kepala Kejaksaan Tinggi · Muda Pati Jaksa · Kejati Nusa Karya
-@summary Tiga bulan sebagai Kajati definitif: koordinasi lintas lembaga, rehabilitasi atau penuntutan, aset kripto, dan benang yang menghubungkan api di Waringin, menara di Tanjung Sela, dan bom di Simpang Lima.
-@promote Plt. Kajati didefinitifkan di kursi yang sama, sebuah pengecualian yang tertulis di SK: berlaku selama perkara Gubernur berjalan. Kamu Kepala Kejaksaan Tinggi Nusa Karya, membawahi semua Kejari di provinsi ini.
+@summary Tujuh bulan sebagai Kajati definitif: koordinasi lintas lembaga, rehabilitasi atau penuntutan, aset kripto, dan benang yang menghubungkan api di Waringin, menara di Tanjung Sela, dan bom di Simpang Lima.
+@promote Tujuh bulan sejak pelantikanmu. Masa pelaksana tugas paling lama enam bulan, dan pada bulan terakhirnya Jaksa Agung mendefinitifkanmu di kursi yang sama, pengecualian yang alasannya tertulis di SK: perkara Gubernur. Kamu Kepala Kejaksaan Tinggi Nusa Karya, membawahi semua Kejari di provinsi ini.
 @jenjang kajati
 // ---------------------------------------------------------------------
 
@@ -39,13 +39,13 @@ slamet | Slamet Riyanto | SR | Sopir ekspedisi · Pemain judi daring | Sopir | #
 
 === 3501 | Surat dari Sel Sembilan
 @place Kejati Nusa Karya · Ruang Kepala Kejaksaan Tinggi
-@time Tahun 10 · Bulan ke-12
+@time Tahun 15 · Bulan ke-12
 @bg hq
 @focus Narapidana yang menawarkan keterangan: batas kewenangan jaksa, perlindungan saksi, dan koordinasi dengan pemasyarakatan.
 @note Minggu kedua sebagai Kajati definitif. Surat tulisan tangan dari Lapas Kelas I Bandar Karya tiba di mejamu, dari narapidana pembakaran gudang bukti Kejari Waringin. Pagi yang sama, seorang sipir lapas ditemukan tewas di tangga blok C.
 narrator [?nur_bertahan]: Pagi itu ada dua surat. Yang pertama kertas tempel kuning dari Tanjung Sela, dalam amplop dinas: "Sudah Kajati. Termosnya boleh dikembalikan." Kamu masih tersenyum ketika membuka yang kedua.
 narrator: Surat dari lapas itu ditulis di kertas bergaris. Tulisannya miring, dan tintanya menembus ke halaman belakang. Di pojok kanan atas, nomor registrasi narapidana dan satu kata: KOBRA.
-kobra @surat: "Pak Kajati. Tujuh tahun saya diam soal api di Waringin. Sekarang saya mau bicara. Yang bayar bukan cuma Seno. Pindahkan saya dari sel sembilan sebelum saya jatuh di tangga seperti Pak Jumadi."
+kobra @surat: "Pak Kajati. Sepuluh tahun saya diam soal api di Waringin. Sekarang saya mau bicara. Yang bayar bukan cuma Seno. Pindahkan saya dari sel sembilan sebelum saya jatuh di tangga seperti Pak Jumadi."
 maya: Ada catatan kecil di amplopnya, Pak. "Surat ini dititip Pak Jumadi. Beliau bilang Bapak membaca." Pak Jumadi itu nama sipirnya.
 you: Sipir yang jatuh di tangga.
 maya: Sehari setelah menitipkan surat ini.
@@ -62,7 +62,7 @@ benny @telepon: Pak Kajati, saya dengar ada surat dari warga binaan saya. Mohon 
 ! Keterangan narapidana memang harus diuji, tetapi informasi tentang ancaman terhadap nyawa dan tindak pidana yang sedang berlangsung patut ditindaklanjuti melalui jalur resmi.
 < maya: Kalau kali ini dia jujur, Pak?
 < you: Kobra?
-< maya: Orang yang berbohong tujuh tahun juga bisa capek.
+< maya: Orang yang berbohong sepuluh tahun juga bisa capek.
 * [2 i-2 t+8 l-2 +kobra_dijanjikan] Datangi lapas malam ini tanpa pemberitahuan, dan janjikan Kobra remisi bila ia bicara sebelum ada yang mendahului.
 > Kobra bicara banyak malam itu. Besok paginya, seluruh lapas tahu Kajati datang malam-malam ke sel sembilan, dan Kalapas sudah menyiapkan cerita untuk setiap kalimat Kobra.
 ! Jaksa tidak berwenang menjanjikan remisi, dan pemeriksaan di luar prosedur membuat keterangan mudah dibantah serta membahayakan saksi.
@@ -74,7 +74,7 @@ benny @telepon: Pak Kajati, saya dengar ada surat dari warga binaan saya. Mohon 
 
 === 3502 | Rehabilitasi
 @place Kejati Nusa Karya · Ruang Rapat Bidang Tindak Pidana Umum
-@time Tahun 10 · Bulan ke-12
+@time Tahun 15 · Bulan ke-12
 @bg office
 @focus Penyelesaian perkara penyalahguna narkotika melalui rehabilitasi; membedakan pemakai, kurir, dan pengedar; penyerahan di bawah pengawasan (Pasal 75 UU Narkotika).
 @note Kejari Lembah Hijau mengajukan persetujuan penyelesaian perkara Dodi Pratama, 19 tahun, melalui rehabilitasi. Barang bukti 0,8 gram sabu. Hasil asesmen terpadu: pemakai tingkat ringan. Bidang Tindak Pidana Umum Kejati meminta Kajati memutuskan.
@@ -127,7 +127,7 @@ irawati: Saya jujur saja, Pak. Dua informan saya itu, yang satu umurnya dua pulu
 @branch 3502
 @next 3503
 @place Siaran Langsung · Pasar Subuh Bandar Karya
-@time Tahun 10 · Bulan ke-12 · 02.40
+@time Tahun 15 · Bulan ke-12 · 02.40
 @bg market
 @focus Operasi penyerahan di bawah pengawasan, keselamatan pihak yang bekerja sama, dan kapan sebuah operasi harus dihentikan.
 @note Dodi meninggalkan paket kosong yang sudah ditandai di bawah pot bunga di sudut Pasar Subuh, memfotonya, dan mengirim koordinatnya kepada Pak Dhe. Penyidik BNN mengintai dari tiga titik. Irawati memimpin di lapangan. Kamu mengikuti dari ruang kendali BNN, enam kilometer dari sana.
@@ -158,7 +158,7 @@ irawati @radio: Pak, ada pembuntut di belakang anak itu. Kita bisa ikuti terus u
 @branch 3551
 @next 3503
 @place Siaran Langsung · Pelabuhan Bandar Karya · Gudang Nomor 11
-@time Tahun 10 · Bulan ke-12 · 03.35
+@time Tahun 15 · Bulan ke-12 · 03.35
 @bg harbor
 @focus Penggeledahan dalam keadaan sangat perlu dan mendesak, penyitaan perangkat kripto, dan keselamatan.
 @note Pembuntut membawa Dodi ke gudang ikan asin di pelabuhan. Dari luar terdengar dengung kipas pendingin dan generator. Irawati dan penyidiknya mengepung, dan belum ada surat izin penggeledahan.
@@ -186,7 +186,7 @@ narrator @dodi: Kamu tiba ketika semuanya sudah selesai. Dodi duduk di ambulans 
 
 === 3503 | Sel Sembilan
 @place Lapas Kelas I Bandar Karya · Blok C
-@time Tahun 11 · Bulan ke-1
+@time Tahun 16 · Bulan ke-1
 @bg detention
 @focus Penggeledahan lapas lintas lembaga; dugaan suap kepada pejabat pemasyarakatan; keterangan narapidana sebagai saksi.
 @note Penggeledahan gabungan Kanwil Pemasyarakatan, BNN Provinsi, dan Polda di Lapas Kelas I Bandar Karya, dengan jaksa Kejati mendampingi. Sasaran: sel 9 blok C, tempat "Pak Dhe" mengendalikan peredaran.
@@ -222,7 +222,7 @@ benny: Dinding? (memandang sekeliling) Ini penjara, Pak. Di sini semuanya dindin
 
 === 3506 | Putaran Gratis
 @place Kejati Nusa Karya · Ruang Rapat Bidang Tindak Pidana Umum
-@time Tahun 11 · Bulan ke-1
+@time Tahun 16 · Bulan ke-1
 @bg office
 @focus Judi daring: siapa pemain, siapa bandar, dan bukti apa yang menghubungkan keduanya.
 @note Bulan ini masuk empat puluh delapan berkas judi daring. Empat puluh tujuh tersangkanya pemain, satu orang admin situs.
@@ -274,7 +274,7 @@ irvan: Dan jam penyapuannya. (menggeser mutasi itu lebih dekat) Pukul dua dini h
 
 === 3504 | Dompet Dingin
 @place Kejati Nusa Karya · Ruang Bidang Tindak Pidana Khusus
-@time Tahun 11 · Bulan ke-1
+@time Tahun 16 · Bulan ke-1
 @bg server
 @focus Penelusuran dan pemblokiran aset kripto: pedagang berizin yang diawasi OJK, penghentian sementara transaksi oleh PPATK, dan penyitaan dengan izin pengadilan.
 @note Dompet kripto Pak Dhe menerima setoran stablecoin setiap Jumat dini hari, lalu menariknya ke luar negeri. Akun di pedagang aset kripto berizin, PT Koinara Digital Aset, memakai identitas yang tidak asing.
@@ -308,10 +308,10 @@ ratih @telepon: Narkotika, Pak? (tertawa sampai batuk) Saya ini takut minum obat
 
 === 3505 | Dari Batang ke Dahan
 @place Kejati Nusa Karya · Lobi Utama
-@time Tahun 11 · Bulan ke-1
+@time Tahun 16 · Bulan ke-1
 @bg hq
 @focus Kerja sama internasional melalui jalur resmi, warisan seorang pimpinan, dan langkah ke tingkat nasional.
-@note Tiga bulan sebagai Kajati definitif. Kalapas dan jaringan sel sembilan diproses. Benang dari api gudang Waringin, menara pendingin Tanjung Sela, dan bom Simpang Lima ternyata bertemu di satu akun di Saint Corvin. Lalu Kejaksaan Agung memanggilmu.
+@note Delapan bulan sebagai Kajati definitif. Kalapas dan jaringan sel sembilan diproses. Benang dari api gudang Waringin, menara pendingin Tanjung Sela, dan bom Simpang Lima ternyata bertemu di satu akun di Saint Corvin. Lalu Kejaksaan Agung memanggilmu.
 narrator [?kalapas_disidik]: Benny Tarigan ditetapkan tersangka suap. Di sel sembilan sekarang tidak ada siapa pun.
 narrator [?dodi_selamat]: Dodi divonis sebagai perantara dengan pidana yang diperingan karena kerja samanya, dan menjalani perawatan kecanduan di dalam lapas yang kini dijaga regu baru. Ibunya menjenguk setiap Jumat. Bukan pukul dua dini hari.
 narrator @- [?kobra_dilindungi]: Kobra bersaksi di sidang Kalapas dengan pendamping LPSK di sampingnya. Setelah sidang, ia meminta bertemu denganmu satu menit.
@@ -324,7 +324,7 @@ narrator: Tiga kekerasan di tiga kota yang pernah kamu tinggali, dan satu pembay
 dimas: (di lobi) Gedung Bundar sudah menunggumu, Direktur. Saya Kasubdit di bawahmu nanti. Lucu, ya? Seperti diklat dulu, kamu di depan, saya di belakang.
 narrator: Dimas tertawa, tetapi matanya tidak. Ia memeriksa ponselnya tiga kali dalam satu menit.
 you: Alya apa kabar?
-dimas: (terlalu cepat) Baik. Baik sekali. Operasinya sudah dijadwalkan. Di luar negeri. Ada yang bantu biayanya.
+dimas: (terlalu cepat) Baik. Baik sekali. Sudah masuk daftar tunggu operasi. Di luar negeri. Ada yang bantu biayanya.
 you: Siapa yang membantu, Dim?
 dimas: Yayasan. Banyak yayasan baik di luar sana. Nanti saya cerita.
 narrator: Kalian berdua sudah lama sekali memakai kata "nanti" sampai kata itu tidak lagi berarti waktu.
@@ -351,7 +351,7 @@ narrator: Amplop merpati, diselipkan di antara karangan bunga perpisahan: "Dari 
 narrator @-: Sebelum pulang kamu masuk ke ruang Endah, yang belum juga bisa kamu sebut ruanganmu. Kamu mengembalikan kursinya ke tinggi semula. Selama setahun ini kamu diam-diam menurunkannya dua sentimeter.
 ? Ke mana langkahmu berikutnya?
 * [10 i+1 l+1 ->4101] Terima panggilan ke Kejaksaan Agung sebagai Direktur Penyidikan.
-> Kamu menyerahkan jabatan Kajati kepada penggantimu setelah tiga bulan. Di koper: agenda Endah, USB berlabel hash, memo Saint Corvin, dan daftar pendek nama-nama di ibu kota yang tahu rute ke bandara.
+> Kamu menyerahkan jabatan Kajati kepada penggantimu setelah delapan bulan. Di koper: agenda Endah, USB berlabel hash, memo Saint Corvin, dan daftar pendek nama-nama di ibu kota yang tahu rute ke bandara.
 ! Penugasan ke Kejaksaan Agung memberi kewenangan menangani perkara berskala nasional, termasuk supervisi perkara besar di daerah.
 < ibu @telepon: Jakarta? Di sana makan apa?
 < you: Rapat, Bu.

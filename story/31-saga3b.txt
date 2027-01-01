@@ -30,7 +30,7 @@ bima | Bima Ardana | BA | Kolonel · Asisten Pidana Militer Kejati Nusa Karya | 
 @place Kejati Nusa Karya · Ruang Kepala Kejaksaan Tinggi
 @echelon Wakil Kepala Kejaksaan Tinggi · Nindya Wira Jaksa · Kejati Nusa Karya
 @jenjang wakajati
-@time Tahun 9 · Bulan ke-11 · 21.00
+@time Tahun 14 · Bulan ke-11 · 21.00
 @bg hq
 @focus Kesaksian pejabat dalam perkara besar dan kesinambungan kepemimpinan.
 @note Endah berencana memberikan keterangan di Kejaksaan Agung tentang Gubernur Surya Atmaja dan Jaringan Tunas. Kamu baru dua hari kembali ke Bandar Karya, kali ini sebagai Wakil Kepala Kejaksaan Tinggi Nusa Karya.
@@ -64,7 +64,7 @@ merpati @surat: "Jangan biarkan dia naik mobil itu."
 
 === 3300 | Sehari sebagai Wakil
 @place Kejati Nusa Karya · Ruang Wakil Kepala Kejaksaan Tinggi
-@time Tahun 9 · Bulan ke-11 · Sehari sebelum Simpang Lima
+@time Tahun 14 · Bulan ke-11 · Sehari sebelum Simpang Lima
 @bg hq
 @focus Tugas Wakil Kepala Kejaksaan Tinggi: mengoordinasikan bidang, mengawasi disiplin pegawai, dan mewakili Kajati bila berhalangan.
 @note Hari pertamamu di ruang Wakajati Nusa Karya. Endah akan terbang ke ibu kota esok pagi dan menitipkan Kejati kepadamu. Di meja menunggu laporan pengawasan yang tidak bisa ditunda.
@@ -118,7 +118,7 @@ narrator: Kamu membacanya dua kali, lalu membalas: "Nasi yang mana, Bu?" Pesan i
 
 === 3301 | Simpang Lima, Pukul 05.47
 @place Bundaran Simpang Lima · Bandar Karya
-@time Tahun 9 · Bulan ke-11 · 05.47
+@time Tahun 14 · Bulan ke-11 · 05.47
 @bg crisis
 @focus Kepemimpinan dalam krisis: pengamanan lembaga, saksi, dan bukti, tanpa menyimpulkan terlalu cepat.
 @note Mobil dinas Kajati meledak di Simpang Lima dalam perjalanan ke bandara. Endah Larasati dinyatakan meninggal bersama sopirnya. Sebagai Wakajati, kamu menjadi Pelaksana Tugas Kepala Kejati.
@@ -158,7 +158,7 @@ narrator: Pukul sepuluh pagi, istri Pak Marno datang ke Kejati membawa rantang. 
 
 === 3302 | Surat Pengakuan
 @place Polda Nusa Karya · Ruang Gelar Perkara
-@time Tahun 9 · Bulan ke-11
+@time Tahun 14 · Bulan ke-11
 @bg office
 @echelon Pelaksana Tugas Kepala Kejaksaan Tinggi · Nindya Wira Jaksa · Kejati Nusa Karya
 @jenjang plt_kajati
@@ -173,7 +173,7 @@ maya [!krisis_terkendali]: Satu lagi, Pak. Laptop Ibu sudah tidak ada di ruangan
 maya: SBP. Sela Bahan Peledak. Kontraktor peledakan untuk tambang-tambang di sekitar kawasan PT Sela Nikel Perkasa. Bahan peledak tambang dicatat ketat per batch. Mahasiswa tidak punya akses ke gudangnya.
 you: Anak-anak itu mendirikan tenda, Maya. Setengah dari mereka tidak bisa menyalakan kompor minyak.
 maya: Surat pengakuannya juga aneh, Pak. Tanpa salah ketik. Tiga mahasiswa teknik, mengetik di tengah pelarian, tanpa satu pun salah ketik.
-narrator: Tanjung Sela. Sungai merah. Smelter. Benang yang kamu tinggalkan tiga tahun lalu ternyata tidak pernah putus.
+narrator: Tanjung Sela. Sungai merah. Smelter. Benang yang kamu tinggalkan hampir lima tahun lalu ternyata tidak pernah putus.
 ? Bagaimana kamu menyikapi temuan kode batch?
 * [10 i+2 t+5 +b_bahan_peledak +batch_ditelusuri] Telusuri keluar-masuk batch SBP-2207-K di gudang kontraktor, dan catat resmi bahwa temuan ini melemahkan dugaan terhadap mahasiswa.
 > Catatan gudang menunjukkan batch itu "dimusnahkan" tiga bulan lalu, ditandatangani juru ledak yang dipecat seminggu kemudian. Namanya Galang Prakoso.
@@ -210,7 +210,7 @@ sari: Saya tidak minta melihat wajahnya, Pak. Saya minta melihat barang-barangny
 @branch 3302
 @next 3303
 @place RS Bhayangkara · Ruang Identifikasi Korban
-@time Tahun 9 · Bulan ke-11
+@time Tahun 14 · Bulan ke-11
 @bg hospital
 @echelon Pelaksana Tugas Kepala Kejaksaan Tinggi · Nindya Wira Jaksa · Kejati Nusa Karya
 @jenjang plt_kajati
@@ -241,7 +241,7 @@ forensik: Data gigi sah sebagai data primer, Pak. Tapi saya tidak suka kebetulan
 
 === 3303 | Kotak Nomor 1147
 @place Bank Pemerintah Cabang Bandar Karya · Ruang Kotak Deposit
-@time Tahun 9 · Bulan ke-12
+@time Tahun 14 · Bulan ke-12
 @bg archive
 @echelon Pelaksana Tugas Kepala Kejaksaan Tinggi · Nindya Wira Jaksa · Kejati Nusa Karya
 @jenjang plt_kajati
@@ -277,7 +277,7 @@ narrator: Kamu mencocokkan gerigi sobekannya dengan agenda di tasmu. Pas, di bag
 
 === 3304 | Tiga Pemuda
 @place Kejati Nusa Karya · Ruang Penelitian Berkas
-@time Tahun 10 · Bulan ke-1
+@time Tahun 14 · Bulan ke-12
 @bg archive
 @echelon Pelaksana Tugas Kepala Kejaksaan Tinggi · Nindya Wira Jaksa · Kejati Nusa Karya
 @jenjang plt_kajati
@@ -308,7 +308,7 @@ suara @telepon: (diam sebentar, lalu tertawa pendek) Pak Plt., saya membaca surv
 
 === 3305 | Dua Jam Tangan
 @place Rutan Polda Nusa Karya · Ruang Isolasi
-@time Tahun 10 · Bulan ke-3
+@time Tahun 15 · Bulan ke-1
 @bg detention
 @echelon Pelaksana Tugas Kepala Kejaksaan Tinggi · Nindya Wira Jaksa · Kejati Nusa Karya
 @jenjang plt_kajati
@@ -384,7 +384,7 @@ narrator @-: Tujuh puluh dua menit. Kamu menuliskannya di telapak tangan, kebias
 
 // ---------------------------------------------------------------------
 @@ACT 15 | Jaringan Tunas | Kursi yang terasa pinjaman, dan peta yang memenuhi satu dinding | Pelaksana Tugas Kepala Kejaksaan Tinggi · Muda Pati Jaksa · Kejati Nusa Karya
-@promote Sejak bom Simpang Lima kamu memegang jabatan Pelaksana Tugas Kepala Kejaksaan Tinggi Nusa Karya. Pangkatmu naik menjadi Muda Pati Jaksa, tetapi kursi Endah tetap terasa pinjaman.
+@promote Sejak bom Simpang Lima kamu memegang jabatan Pelaksana Tugas Kepala Kejaksaan Tinggi Nusa Karya, dan surat perintahnya baru saja diperpanjang untuk tiga bulan terakhir. Dua tahun di golongan IV/b genap bulan ini: pangkatmu naik menjadi Muda Pati Jaksa. Kursi Endah tetap terasa pinjaman.
 @jenjang plt_kajati
 // ---------------------------------------------------------------------
 
@@ -399,7 +399,7 @@ narrator @-: Tujuh puluh dua menit. Kamu menuliskannya di telapak tangan, kebias
 
 === 3401 | Peta Akar
 @place Kejati Nusa Karya · Ruang Perang Lantai Tujuh
-@time Tahun 10 · Bulan ke-4
+@time Tahun 15 · Bulan ke-2
 @bg hq
 @focus Membangun perkara pencucian uang berjejaring dan koordinasi dengan Kejaksaan Agung.
 @note Data PPATK, server Kilat Data, dan USB Endah digabungkan. Jaringan Tunas terdiri atas 214 entitas di empat provinsi yang mengalirkan dana ke kampanye Gubernur, anak usaha Wiratama, dan rekening berkode JM.
@@ -433,7 +433,7 @@ dimas: Masih bocor. Dokternya bilang tunggu. Saya sudah jago menunggu.
 
 === 3402 | Vila di Bukit Pinus
 @place Bukit Pinus · Pos Komando
-@time Tahun 10 · Bulan ke-5 · 04.30
+@time Tahun 15 · Bulan ke-2 · 04.30
 @bg night
 @focus Penangkapan buronan di properti pejabat: surat perintah, koordinasi, dan keselamatan.
 @note Wibisono, yang kabur saat berstatus tahanan kota, terlacak bersembunyi di vila keluarga Gubernur. Vila dijaga petugas keamanan swasta bersenjata. Tim taktis Polda memimpin operasinya, dan Maya membawa surat perintahnya.
@@ -455,12 +455,12 @@ narrator [?rute_bocor_jakarta]: Kamu teringat daftar pendek di berkas Galang, ya
 < you: Saya di sini saja. Kalau saya masuk, separuh perhatian mereka habis untuk menjaga saya.
 < maya: Bapak yakin tidak penasaran?
 < you: Saya penasaran sampai sakit perut. Teruskan.
-* [4 t+5 l-3 +wibisono_tertangkap] Masuk bersama tim pada gelombang pertama. Tujuh tahun kamu mengejarnya, dan kamu ingin melihat wajahnya sendiri.
+* [4 t+5 l-3 +wibisono_tertangkap] Masuk bersama tim pada gelombang pertama. Hampir sepuluh tahun kamu mengejarnya, dan kamu ingin melihat wajahnya sendiri.
 > Penangkapan berhasil, tetapi seorang penjaga sempat mengokang senjata ke arahmu sebelum dilumpuhkan. Laporan operasi mencatat kehadiranmu sebagai "risiko tidak perlu".
 ! Kehadiran pejabat kejaksaan di garis depan operasi bersenjata membahayakan diri dan operasi.
 < you: Saya ikut gelombang pertama.
 < maya: Pak, itu bukan...
-< you: Tujuh tahun, Maya.
+< you: Hampir sepuluh tahun, Maya.
 * [3 i-1 t+3 l-1 +wibisono_tertangkap] Perintahkan penyerbuan sekarang juga, selagi kabut masih tebal. Setiap menit menunggu memberi Wibisono waktu membakar kopernya.
 > Pintunya jebol dalam empat menit. Dua penjaga dan seorang polisi muda tertembak; ketiganya selamat. Separuh hard disk sudah terendam di bak mandi. Pada laporan operasi, di kolom "atas perintah", tertulis namamu.
 ! Penggunaan kekuatan adalah pilihan terakhir, sesudah perundingan. Pimpinan yang memaksakan waktu kepada komandan di lapangan ikut menanggung akibatnya.
@@ -477,7 +477,7 @@ wibisono [?wibisono_tertangkap]: Ah. Pak Kasi. Maaf, sudah Plt. Kajati, ya. Saya
 @branch 3402
 @next 3403
 @place Bukit Pinus · Jalan Berbatu
-@time Tahun 10 · Bulan ke-5 · 04.52
+@time Tahun 15 · Bulan ke-2 · 04.52
 @bg night
 @focus Keselamatan dalam operasi berisiko tinggi ketika ancaman sudah memuncak.
 @note Ancaman terhadapmu sudah terlalu tinggi. Mobilmu belum sampai di pos komando ketika tembakan terdengar dari arah vila. Seseorang sudah menunggu kedatanganmu.
@@ -520,7 +520,7 @@ maya: Dia minta air, Pak. Kalau mau ditanyai, sekarang waktunya. Sebentar lagi a
 
 === 3403 | Tukang Jahit Bicara
 @place Kejati Nusa Karya · Ruang Pemeriksaan Khusus
-@time Tahun 10 · Bulan ke-6
+@time Tahun 15 · Bulan ke-2
 @bg office
 @focus Saksi pelaku yang bekerja sama dalam pencucian uang dan informasi tentang pelaku di tingkat lebih tinggi.
 @note Wibisono bersedia menjadi saksi pelaku yang bekerja sama. Maya memimpin pemeriksaannya. Syarat Wibisono cuma satu: Plt. Kajati duduk di ruangan itu. Ia mengungkap siapa pemesan Jaringan Tunas.
@@ -556,7 +556,7 @@ wibisono: Satu lagi, Pak. Gratis. Saya pernah bertemu Merpati. Sekali, enam tahu
 
 === 3404 | Praperadilan Gubernur
 @place Pengadilan Negeri Bandar Karya · Ruang Sidang Praperadilan
-@time Tahun 10 · Bulan ke-8
+@time Tahun 15 · Bulan ke-3
 @bg court
 @focus Praperadilan atas penetapan tersangka: minimal dua alat bukti yang sah.
 @note Gubernur Surya Atmaja ditetapkan tersangka dan mengajukan praperadilan. Hakim tunggal menguji apakah penetapan tersangka didasarkan pada minimal dua alat bukti yang sah.
@@ -645,7 +645,7 @@ hadi: Pernah, sekali. Waktu masih sangat muda. Bukan praperadilan, tapi ia menan
 
 === 3406 | Dua Seragam
 @place Kejati Nusa Karya · Ruang Kepala Kejaksaan Tinggi
-@time Tahun 10 · Bulan ke-9
+@time Tahun 15 · Bulan ke-4
 @bg office
 @focus Perkara koneksitas: satu kejahatan yang dilakukan bersama oleh orang sipil dan prajurit.
 @note Bahan peledak tambang yang dipakai jaringan Tunas ternyata dicuri dari gudang yang dijaga bersama. Pelakunya satu bintara dan dua pegawai sipil, dengan dua berkas di dua tempat.
@@ -690,12 +690,12 @@ bima: Setiap perkara begini selesai, saya ditanya orang, saya ini tentara atau j
 
 === 3405 | Di Bawah Foto Endah
 @place Kejati Nusa Karya · Aula Utama
-@time Tahun 10 · Bulan ke-11
+@time Tahun 15 · Bulan ke-5
 @bg hq
 @echelon Kepala Kejaksaan Tinggi · Muda Pati Jaksa · Kejati Nusa Karya
 @jenjang kajati
 @focus Pelantikan Kajati; rencana tuntutan berjenjang dan tanggung jawab pimpinan atas tuntutan perkara besar.
-@note Gubernur Surya Atmaja didakwa. Pelaksana tugas biasanya tidak didefinitifkan di kursi yang sama, tetapi Jaksa Agung membuat pengecualian selama perkara Gubernur berjalan: kamu dilantik sebagai Kepala Kejaksaan Tinggi Nusa Karya. Pekerjaan pertamamu sudah menunggu di meja: rencana tuntutan perkara Gubernur.
+@note Gubernur Surya Atmaja didakwa. Masa pelaksana tugas hanya tiga bulan dan bisa diperpanjang satu kali, dan enam bulanmu habis minggu ini. Pelaksana tugas biasanya tidak didefinitifkan di kursi yang sama, tetapi Jaksa Agung membuat pengecualian selama perkara Gubernur berjalan: kamu dilantik sebagai Kepala Kejaksaan Tinggi Nusa Karya.
 narrator: Aula utama Kejati dihias janur dan foto besar Endah Larasati di samping panggung. Kamu dilantik di bawah tatapan foto itu.
 ibu: Bintangnya miring sedikit. Sini.
 narrator: Di depan dua ratus undangan, Ibu membetulkan tanda pangkatmu dengan peniti dari kerah bajunya sendiri. Lalu ia menengok ke foto itu dan mengangguk kecil, seperti kepada tetangga.
@@ -705,9 +705,18 @@ narrator [?pemuda_bebas]: Fikri lulus sarjana teknik bulan ini. Skripsinya tenta
 @place Kejati Nusa Karya · Ruang Kepala Kejaksaan Tinggi
 sari: Hasil DNA pembanding sudah datang, Pak. Cocok, katanya. Tapi sampel pembandingnya dari sikat gigi di rumah dinas Bu Endah, yang dikirim "asisten rumah tangga" yang sudah berhenti bekerja.
 narrator [?dvi_dicatat]: Sari meletakkan berkas itu di mejamu dan menutupnya pelan, seperti menutup peti.
-maya: Tim penuntut perkara Gubernur menyerahkan rencana tuntutan, Pak. Lima belas tahun penjara, uang pengganti sesuai aliran yang terbukti, dan perampasan vila Bukit Pinus. Mereka butuh persetujuan Kajati minggu ini.
+@place Kejati Nusa Karya · Aula Utama
+@time Malam itu
+narrator @ibu: Aula sudah kosong ketika kamu kembali mengambil topi. Ibu masih di sana, duduk di baris paling depan, menghadap foto Endah.
+you: Ibu kenal beliau, ya?
+ibu: (berdiri, merapikan kebaya) Kalau kamu sudah siap membaca isi laci Ibu, nanti Ibu cerita.
+you: Tahun ini belum, Bu.
+ibu: Tidak apa-apa. Lacinya tidak ke mana-mana.
+@place Kejati Nusa Karya · Ruang Kepala Kejaksaan Tinggi
+@time Tiga bulan kemudian
+maya: Pemeriksaan saksi terakhir selesai kemarin, Pak. Tim penuntut perkara Gubernur menyerahkan rencana tuntutan. Lima belas tahun penjara, uang pengganti sesuai aliran yang terbukti, dan perampasan vila Bukit Pinus. Mereka butuh persetujuan Kajati minggu ini.
 narrator: Sore harinya masuk telepon dari nomor Jakarta yang tidak kamu kenal.
-suara @telepon: (sopan sekali) Pak Kajati baru. Selamat. Kami hanya berharap tuntutannya manusiawi. Beliau sudah tua, dan banyak jasanya.
+suara @telepon: (sopan sekali) Pak Kajati. Selamat atas jabatannya, maaf terlambat. Kami hanya berharap tuntutannya manusiawi. Beliau sudah tua, dan banyak jasanya.
 you: "Kami" itu siapa, Pak?
 suara @telepon: Oh, hanya kawan-kawan beliau. (menutup telepon dengan sangat lembut)
 ? Bagaimana kamu memeriksa rencana tuntutan perkara Gubernur?
@@ -721,19 +730,12 @@ suara @telepon: Oh, hanya kawan-kawan beliau. (menutup telepon dengan sangat lem
 < you: Kalian yang paling tahu. Saya setujui.
 < maya: Tidak ada catatan, Pak?
 < you: Tidak ada.
-* [1 i-6 l-3 +rentut_ditawar] Turunkan tuntutan menjadi sepuluh tahun. "Manusiawi", kata penelepon itu, dan kamu baru seminggu di kursi ini.
+* [1 i-6 l-3 +rentut_ditawar] Turunkan tuntutan menjadi sepuluh tahun. "Manusiawi", kata penelepon itu, dan kamu baru tiga bulan di kursi ini.
 > Tim penuntut membacakan tuntutan sepuluh tahun dengan suara datar. Di bangku pengunjung, Fikri berdiri dan keluar ruangan tanpa menoleh.
 ! Menurunkan tuntutan karena permintaan pihak luar, tanpa dasar fakta persidangan, adalah penyalahgunaan kewenangan pimpinan dalam sistem rencana tuntutan.
 < maya: Sepuluh, Pak? Hitungannya dari mana?
 < you: Beliau sudah tua.
 < maya: Pak Marno juga sudah tua.
-@place Kejati Nusa Karya · Aula Utama
-@time Malam itu
-narrator @ibu: Aula sudah kosong ketika kamu kembali mengambil topi. Ibu masih di sana, duduk di baris paling depan, menghadap foto Endah.
-you: Ibu kenal beliau, ya?
-ibu: (berdiri, merapikan kebaya) Kalau kamu sudah siap membaca isi laci Ibu, nanti Ibu cerita.
-you: Tahun ini belum, Bu.
-ibu: Tidak apa-apa. Lacinya tidak ke mana-mana.
 
 // ---------------------------------------------------------------------
 // ENDING SAGA III

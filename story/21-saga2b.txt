@@ -12,7 +12,7 @@ baskara | Baskara Wiratama | BW | Pemilik Wiratama Group | Konglomerat | #d8c38f
 
 // ---------------------------------------------------------------------
 @@ACT 8 | Sertifikat Ganda | Satu kampung, dua pemilik, dan rumah yang belum pernah dijual | Kepala Seksi Tindak Pidana Khusus · Sena Wira Jaksa · Kejari Tanjung Sela
-@promote Kenaikan pangkat: Madya Wira Jaksa menjadi Sena Wira Jaksa. Tiga balokmu diganti satu melati. Jabatanmu masih Kasi Pidsus Tanjung Sela, tetapi para pengusaha pelabuhan mulai menyapamu dengan nada yang berbeda.
+@promote Lebih dari setahun sudah lewat sejak perkara sungai. Dua tahun genap di golongan III/c, kamu naik pangkat: Madya Wira Jaksa menjadi Sena Wira Jaksa. Tiga balokmu diganti satu melati. Jabatanmu masih Kasi Pidsus Tanjung Sela, tetapi para pengusaha pelabuhan mulai menyapamu dengan nada yang berbeda.
 @jenjang kasi
 // ---------------------------------------------------------------------
 
@@ -29,7 +29,7 @@ baskara | Baskara Wiratama | BW | Pemilik Wiratama Group | Konglomerat | #d8c38f
 
 === 2301 | Satu Kampung, Dua Sertifikat
 @place Kampung Pasir Putih · Pesisir Timur Tanjung Sela
-@time Tahun 5 · Bulan ke-1
+@time Tahun 8 · Bulan ke-1
 @bg village
 @focus Mafia tanah: membedakan sengketa perdata dan tindak pidana pemalsuan.
 @note Empat puluh keluarga nelayan di Pasir Putih digugat pengusiran oleh PT Pelabuhan Sela Jaya yang memegang sertifikat hak guna bangunan atas tanah mereka. Warga memegang sertifikat dan surat tanah lama.
@@ -65,7 +65,7 @@ narrator: Dalam perjalanan pulang kamu menyuruh sopir berhenti di jembatan. Dari
 
 === 2302 | Warkah yang Hilang
 @place Kantor Pertanahan Tanjung Sela · Ruang Arsip
-@time Tahun 5 · Bulan ke-2
+@time Tahun 8 · Bulan ke-2
 @bg archive
 @focus Pembuktian pemalsuan akta: tanggal, identitas, dan dokumen pendukung.
 @note Warkah (dokumen pendukung) penerbitan sertifikat HGB tidak ditemukan. Salinan akta jual beli dibuat di hadapan PPAT Bayu Wibisono, yang kini berpraktik di Tanjung Sela.
@@ -121,7 +121,7 @@ andi: Resepsionis kantor notarisnya mau bicara, Pak. Katanya para "penjual" itu 
 @branch 2302
 @next 2303
 @place Lapas Kelas IIA Waringin · Blok B
-@time Tahun 5 · Bulan ke-2
+@time Tahun 8 · Bulan ke-2
 @bg detention
 @focus Penggeledahan di lembaga pemasyarakatan dan bukti dari ponsel selundupan.
 @note Pemeriksaan sel Seno bersama petugas Lapas dan penyidik menemukan ponsel selundupan. Isinya panggilan ke kontak "BW" dan ke ajudan Bupati Tanjung Sela.
@@ -153,7 +153,7 @@ narrator: Di gerbang Lapas kamu berpapasan dengan ibu-ibu yang antre membesuk. S
 
 === 2303 | Tamu Lama
 @place Kejari Tanjung Sela · Ruang Pemeriksaan
-@time Tahun 5 · Bulan ke-3
+@time Tahun 8 · Bulan ke-3
 @bg office
 @focus Pertanggungjawaban PPAT atas akta palsu dan pencucian uang; memecah jaringan.
 @note Tim gabungan Seksi Tindak Pidana Umum dan Khusus memeriksa Wibisono dengan persetujuan Majelis Kehormatan Notaris. Bukti akta palsu kuat. Berkas lama dari Waringin tentang perannya dalam CV Tunas Mandiri dan PT Berkah Digital Abadi sudah diteruskan ke Tanjung Sela.
@@ -202,7 +202,7 @@ narrator: Malam itu Wibisono mengeluh sesak napas. Dokter klinik mencatat denyut
 
 === 2304 | Tahanan yang Sakit
 @place RSUD Tanjung Sela · Ruang Perawatan Tahanan
-@time Tahun 5 · Bulan ke-4
+@time Tahun 8 · Bulan ke-4
 @bg hospital
 @focus Hak kesehatan tahanan, pembantaran, dan larangan membawa tahanan keluar tanpa prosedur.
 @note Wibisono mengeluh sakit jantung dan meminta dirawat di rumah sakit swasta. Lalu ia menawarkan "brankas kedua" berisi bukti pemesan Jaringan Tunas, asal kamu membawanya sendiri ke rumahnya malam ini.
@@ -250,10 +250,10 @@ you: Orang yang masih ingat isinya.
 
 === 2305 | Pasir Putih Tetap Milik Warga
 @place Kampung Pasir Putih · Pantai
-@time Tahun 5 · Bulan ke-6
+@time Tahun 9 · Bulan ke-8
 @bg village
 @focus Pemulihan hak korban mafia tanah: putusan pidana dan pembatalan sertifikat.
-@note Pengadilan menyatakan akta jual beli palsu dan Hendra bersalah. Warga Pasir Putih perlu kepastian bahwa sertifikat palsu dibatalkan dan tanah mereka kembali.
+@note Setahun lebih sejak patok merah itu ditanam, pengadilan menyatakan akta jual beli palsu dan Hendra bersalah. Warga Pasir Putih perlu kepastian bahwa sertifikat palsu dibatalkan dan tanah mereka kembali.
 @place Pengadilan Negeri Tanjung Sela
 narrator [?tanah_disidik]: Putusan dibacakan pada hari Jumat. Akta jual beli dinyatakan palsu. Hendra dipidana. Warga yang menunggu di luar ruang sidang bersorak, lalu terdiam ketika teringat masih ada patok merah di kampung mereka.
 narrator [!tanah_disidik]: Perkara pemalsuan berjalan tersendat karena bukti yang tipis. Warga menunggu di luar ruang sidang tanpa banyak harapan.
@@ -283,7 +283,7 @@ narrator @rusdi: Di kantor, lampu ruang Kajari menyala sampai larut. Rusdi sedan
 
 // ---------------------------------------------------------------------
 @@ACT 9 | Bupati di Ujung Dermaga | Kursi pinjaman, dan rahasia yang selalu tiba lebih dulu di tempat tujuan | Pelaksana Tugas Kepala Kejaksaan Negeri · Sena Wira Jaksa · Kejari Tanjung Sela
-@promote Kajari Rusdi Halim dimutasi mendadak menjadi jaksa fungsional di Kejati. Sampai Kajari definitif dilantik, Kepala Kejaksaan Tinggi menunjukmu sebagai Pelaksana Tugas Kepala Kejaksaan Negeri Tanjung Sela: penuh untuk perkara, terbatas untuk organisasi, kepegawaian, dan anggaran.
+@promote Kajari Rusdi Halim dimutasi mendadak menjadi jaksa fungsional di Kejati. Sampai Kajari definitif dilantik, Kepala Kejaksaan Tinggi menunjukmu sebagai Pelaksana Tugas Kepala Kejaksaan Negeri Tanjung Sela: penuh untuk perkara, terbatas untuk organisasi, kepegawaian, dan anggaran. Surat perintahnya berlaku tiga bulan, dan hanya bisa diperpanjang satu kali.
 @jenjang plt_kajari
 // ---------------------------------------------------------------------
 
@@ -303,15 +303,15 @@ narrator @rusdi: Di kantor, lampu ruang Kajari menyala sampai larut. Rusdi sedan
 
 === 2401 | Kursi yang Ditinggalkan
 @place Kejari Tanjung Sela · Ruang Kepala Kejaksaan Negeri
-@time Tahun 5 · Bulan ke-8
+@time Tahun 9 · Bulan ke-10
 @bg office
 @focus Kepemimpinan sementara dan pengamanan informasi perkara (need-to-know).
 @note Kajari Rusdi dimutasi mendadak sebagai jaksa fungsional di Kejati. Kamu ditunjuk sebagai Pelaksana Tugas Kepala Kejari. Semua benang perkara Tanjung Sela bermuara di satu proyek: dermaga milik Bupati.
 narrator: Rusdi memasukkan bingkai foto cucunya ke kardus. SK mutasinya datang tiga hari setelah ia menandatangani surat perintah penyelidikan proyek dermaga Bupati.
-rusdi: Saya cuma ingin dua tahun yang tenang, {nama}. Ternyata satu tanda tangan cukup untuk membuat saya tenang di tempat lain. Jaksa fungsional, tanpa jabatan, lima bulan sebelum pensiun.
+rusdi: Saya cuma ingin empat tahun yang tenang, {nama}. Ternyata satu tanda tangan cukup untuk membuat saya tenang di tempat lain. Jaksa fungsional, tanpa jabatan, lima bulan sebelum pensiun.
 rusdi: Jangan menyesal karena saya. Saya yang memilih menandatangani. Untuk pertama kalinya dalam sepuluh tahun, saya merasa seperti jaksa lagi.
 you: Siapa yang menelepon Bapak, waktu itu?
-rusdi: Waktu yang mana? Mereka menelepon setiap hari selama dua tahun. Hari itu saya cuma lupa mengangkatnya.
+rusdi: Waktu yang mana? Mereka menelepon setiap hari selama tiga tahun. Hari itu saya cuma lupa mengangkatnya.
 rusdi [?berkas_ditahan]: Soal berkas yang kamu tahan itu, saya yang menjawab surat Kejati. Saya tulis kamu sedang sakit gigi.
 narrator @-: Di papan gabus kantormu, semua benang mulai bertemu di satu titik: Pelabuhan Sela Jaya. Solar Darsa untuk truk smelter. Tanah Pasir Putih untuk jetty smelter. Sertifikat Wibisono. Dan Bupati Hartawan Lubis yang meresmikan semuanya.
 narrator: Amplop merpati ketiga datang bersama koran pagi.
@@ -355,7 +355,7 @@ rosmini: (meluruskan sudut map yang sudah lurus) Saya yang membawanya, Pak.
 
 === 2402 | Kantor yang Sudah Dibersihkan
 @place Kantor Bupati Tanjung Sela
-@time Tahun 5 · Bulan ke-9 · 07.00
+@time Tahun 9 · Bulan ke-11 · 07.00
 @bg palace
 @focus Menemukan sumber kebocoran tanpa menuduh orang yang salah; jalur pengawasan internal.
 @note Andi memimpin penggeledahan kantor Bupati dan menemukan lemari kosong, penghancur kertas yang panas, dan server yang diformat semalam. Seseorang membocorkan jadwalnya.
@@ -391,7 +391,7 @@ narrator: Andi mengatakannya kepada lantai. Reza menggeleng sedih, dan gelengann
 @branch 2402
 @next 2403
 @place Siaran Langsung · Pelabuhan Tanjung Sela · Parkiran Terminal
-@time Tahun 5 · Bulan ke-9 · 21.40
+@time Tahun 9 · Bulan ke-11 · 21.40
 @bg harbor
 @focus Pembuktian pelanggaran aparat internal dan penanganannya.
 @note Versi rencana yang hanya diberikan kepada Reza bocor ke ajudan Bupati. Tim pengawasan merekam pertemuan keduanya di parkiran pelabuhan.
@@ -431,7 +431,7 @@ wulan @telepon: (lama) Suami saya juga bilang begitu. "Orang kejaksaannya ramah,
 
 === 2403 | Mesin Tempel 40 PK
 @place Kejari Tanjung Sela · Ruang Kendali
-@time Tahun 5 · Bulan ke-10 · 05.00
+@time Tahun 9 · Bulan ke-12 · 05.00
 @bg night
 @focus Penggeledahan dan penyitaan, serta menguji identitas di balik inisial.
 @note Andi memimpin penggeledahan rumah dinas Bupati, dan kamu mengendalikannya dari kantor. Tim menemukan uang tunai di peti-peti mesin kapal dan ponsel dengan panggilan ke kontak "BW". Pengacara Bupati datang kepadamu dengan pesan yang tidak terduga.
@@ -492,7 +492,7 @@ andi: Kontraktornya menggugat, Pemkabnya langsung mau damai, Pak. Belum pernah s
 
 === 2404 | Karangan Bunga
 @place Rumah Dinas · Ruang Depan
-@time Tahun 5 · Bulan ke-10 · 23.00
+@time Tahun 9 · Bulan ke-12 · 23.00
 @bg night
 @focus Perlindungan negara bagi jaksa dan keluarganya dari ancaman; menangani kelalaian anak buah yang mengaku sendiri.
 @note Sebuah karangan bunga duka cita dikirim ke rumah dinasmu, bertuliskan namamu sendiri. Rem mobil dinas ditemukan longgar. UU Kejaksaan memberi hak perlindungan negara bagi jaksa dan keluarganya.
@@ -560,7 +560,7 @@ ibu @telepon: Sudah pulang. Ibu kasih teh. Anaknya sopan, tapi tangannya gemetar
 @branch 2404
 @next 2407
 @place Jalan Pelabuhan Lama · Tanjung Sela
-@time Tahun 5 · Bulan ke-10 · 01.05
+@time Tahun 9 · Bulan ke-12 · 01.05
 @bg road
 @focus Keselamatan diri ketika ancaman berubah menjadi serangan.
 @note Ancaman terhadapmu sudah terlalu tinggi. Dua motor membuntuti mobilmu di jalan pelabuhan yang sepi.
@@ -603,7 +603,7 @@ narrator: Belakangan kamu tahu nama petugas itu Suwito. Sejak malam itu kamu men
 
 === 2407 | Kuasa Khusus
 @place Kejari Tanjung Sela · Ruang Seksi Perdata dan Tata Usaha Negara
-@time Tahun 5 · Bulan ke-12
+@time Tahun 10 · Bulan ke-1
 @bg office
 @focus Jaksa sebagai pengacara negara: menagih hak orang banyak tanpa borgol dan tanpa ancaman.
 @note Badan penyelenggara jaminan sosial ketenagakerjaan memberi kuasa khusus kepada Kejari. PT Bahtera Sela Konstruksi empat belas bulan tidak menyetorkan iuran 612 pekerjanya.
@@ -684,7 +684,7 @@ irvan: Bulan depan ada orang lain lagi yang menunda, Pak. (menggulung tabelnya) 
 
 === 2405 | Telepon dari Jakarta
 @place Pengadilan Tipikor Bandar Karya · Ruang Tunggu Jaksa
-@time Tahun 6 · Bulan ke-1
+@time Tahun 10 · Bulan ke-2
 @bg court
 @focus Bukti yang ditawarkan pihak berkepentingan: menerima bukti, menolak kesepakatan.
 @note Menjelang sidang Bupati, kubu Baskara Wiratama menawarkan dokumen yang memperkuat dakwaan terhadap Bupati, dengan satu permintaan tersirat: jangan menyentuh Wiratama.
@@ -723,7 +723,7 @@ baskara @telepon: Karena semua orang lain menelepon saya.
 
 === 2406 | Serah Terima
 @place Kejari Tanjung Sela · Halaman Depan
-@time Tahun 6 · Bulan ke-3
+@time Tahun 10 · Bulan ke-3
 @bg office
 @echelon Kepala Kejaksaan Negeri · Adi Wira Jaksa · Kejari Bukit Kemuning
 @jenjang kajari
@@ -946,4 +946,4 @@ epi rusdi: Janda insinyur itu. Dia datang ke semua peresmian. Tidak pernah berbu
 epi narrator @wulan: Wulan memandang ke barisan depan, dari kiri ke kanan. Waktu sampai di kursimu, matanya berhenti sama lamanya dengan di kursi-kursi yang lain. Itu yang paling sulit kamu lupakan.
 @place Kejari Tanjung Sela · Halaman
 @time Sore itu
-epi rusdi: Sudah empat tahun saya pensiun, dan masih parkir di sini. Kebiasaan. (mencari kunci mobilnya, lama, padahal sudah di tangannya) Dulu saya minta dua tahun yang tenang, {nama}. Sekarang saya punya semuanya. Saya tidak bisa tidur kalau sepi.
+epi rusdi: Sudah empat tahun saya pensiun, dan masih parkir di sini. Kebiasaan. (mencari kunci mobilnya, lama, padahal sudah di tangannya) Dulu saya minta empat tahun yang tenang, {nama}. Sekarang saya punya semuanya. Saya tidak bisa tidur kalau sepi.

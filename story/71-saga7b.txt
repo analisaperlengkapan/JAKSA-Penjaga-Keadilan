@@ -31,7 +31,7 @@ utami | Utami Rahayu | UR | Menteri Sekretaris Negara | Mensesneg | #b7a6b8 | hi
 
 === 7301 | Setengah Benar
 @place Gedung Bundar · Ruang Analisis Data
-@time Tahun 19 · Bulan ke-12
+@time Tahun 26 · Bulan ke-12
 @bg agung
 @focus Skor algoritma sebagai petunjuk, bukan bukti; tenggat pidana pemilu yang singkat dan daluwarsa pidana data pribadi serta pencucian uang yang lebih panjang.
 @note Setelah menolak skor LUMEN di depan kamera, kamu memerintahkan tim memeriksa dasar tuduhannya. Bukan untuk membuktikan Presiden bersalah, melainkan untuk tahu apa yang sebenarnya dipegang Kanopi.
@@ -42,7 +42,7 @@ citra: Harganya aneh. Tiga persen dari harga pasar. Seperti dijual rugi. Atau se
 you: Umpan untuk siapa?
 citra: Untuk siapa pun yang menang, Pak. Lawannya juga ditawari. Mereka menolak karena mengira itu jebakan.
 maya: Penandatangan kontraknya bendahara tim kampanye, Pak. Bondan Satria. Adik ipar Presiden.
-narrator [?b_pkdd_kemuning]: Model Persuasi v2.1. Kamu membuka arsip lama dari Bukit Kemuning yang dulu kamu kirim berjenjang: invoice PKDD, "Model Persuasi v0.3, Uji Coba Kabupaten". Enam tahun di antara keduanya, dan satu pemilu nasional.
+narrator [?b_pkdd_kemuning]: Model Persuasi v2.1. Kamu membuka arsip lama dari Bukit Kemuning yang dulu kamu kirim berjenjang: invoice PKDD, "Model Persuasi v0.3, Uji Coba Kabupaten". Sembilan tahun di antara keduanya, dan satu pemilu nasional.
 narrator @- [!b_pkdd_kemuning]: Ningsih Paramitha, kini Kajari di kabupaten lain, mengirim satu berkas yang hampir hilang di gudang arsip Bukit Kemuning: invoice sebuah lembaga kajian, "Model Persuasi v0.3, Uji Coba Kabupaten". Debunya ikut terfoto.
 maya: Masalah hukumnya, Pak: tindak pidana pemilunya sudah lama lewat tenggat. Tapi pemrosesan data pribadi tanpa hak dan pencucian uangnya belum daluwarsa.
 maya: Kalau ini keluar, skor merah itu kelihatan benar.
@@ -71,7 +71,7 @@ narrator: Di luar pagar Gedung Bundar, demonstran membawa poster Presiden yang d
 @branch 7301
 @next 7304
 @place Kejaksaan Agung · Ruang Jaksa Agung
-@time Tahun 19 · Bulan ke-12 · 03.10
+@time Tahun 26 · Bulan ke-12 · 03.10
 @bg crisis
 @focus Krisis kepercayaan publik, mengakui kekeliruan, dan pertanggungjawaban pimpinan lembaga.
 @note Varga membocorkan berkas Bondan kepada media dunia dengan judul yang sama di dua puluh bahasa: "Jaksa Agung Indonesia Menyembunyikan Kejahatan Keluarga Presiden." Pemungutan suara tinggal tiga minggu.
@@ -102,7 +102,7 @@ maya: Bapak mau angkat? (melirik jam) Dering kesembilan.
 
 === 7302 | Adik Ipar
 @place Gedung Bundar · Ruang Pemeriksaan Lantai 3
-@time Tahun 19 · Bulan ke-12
+@time Tahun 26 · Bulan ke-12
 @bg agung
 @focus Penetapan tersangka terhadap keluarga pejabat tertinggi, saksi pelaku yang bekerja sama, dan pemeriksaan Presiden sebagai saksi.
 @note Maya memeriksa Bondan Satria sebagai saksi selama sembilan jam. Ia datang tanpa pengacara terkenal dan, di akhir pemeriksaan, meminta bertemu Jaksa Agung.
@@ -138,7 +138,7 @@ utami @telepon: Pak Jaksa Agung, Presiden bertanya kapan beliau perlu datang. Ta
 @branch 7302
 @next 7303
 @place Istana Negara · Ruang Kerja Mensesneg
-@time Tahun 19 · Bulan ke-12 · 23.10
+@time Tahun 26 · Bulan ke-12 · 23.10
 @bg palace
 @focus Tawaran kewenangan sebagai imbalan penundaan; batas hubungan Jaksa Agung dengan Presiden.
 @note Menteri Sekretaris Negara menerimamu tanpa notulis. Di mejanya, draf Peraturan Presiden yang belum bernomor.
@@ -170,7 +170,7 @@ narrator: Di sudut bawah halaman terakhir, tergeser separuh dari kertas, terting
 
 === 7303 | Saksi Nomor Satu
 @place Gedung Bundar · Ruang Pemeriksaan Lantai 3
-@time Tahun 19 · Bulan ke-12
+@time Tahun 26 · Bulan ke-12
 @bg agung
 @focus Pemeriksaan Presiden sebagai saksi; tanggung jawab hukum dan tanggung jawab politik; jalur konstitusional pemberhentian (Pasal 7A dan 7B UUD 1945).
 @note Senin pukul sembilan, Presiden Arifin Dirgantara datang ke Gedung Bundar sebagai saksi. Tanpa iring-iringan panjang. Ruang pemeriksaannya sama dengan yang dipakai Bondan.
@@ -221,35 +221,35 @@ narrator @arifin: Lewat tengah hari datang nasi kotak, sama dengan yang diterima
 
 === 7304 | Hibah Riset
 @place Gedung Bundar · Ruang Gelar Perkara
-@time Tahun 20 · Bulan ke-1
+@time Tahun 27 · Bulan ke-1
 @bg agung
 @focus Penelusuran aliran dana lintas negara, korporasi sebagai pelaku, dan konflik kepentingan sebuah sistem penilai.
 @note Aliran dana PKDD dan Cakra Survei dipetakan bersama PPATK. Benangnya membentang dari sebuah kabupaten di punggung bukit sampai Jenewa.
 @puzzle Cocokkan tanggalnya: hibah riset, uji coba Kemuning, kontrak kampanye, data latih LUMEN, dan skor merah.
 @route ?b_pkdd_kemuning -> 7353
-ratna: Hibah riset untuk PKDD datang tiga kali, Pak. Tahun kelima, keenam, dan kedua belas. Pengirimnya Corvin Futures Foundation, Saint Corvin.
+ratna: Hibah riset untuk PKDD datang tiga kali, Pak. Tahun kesembilan, kesepuluh, dan kesembilan belas. Pengirimnya Corvin Futures Foundation, Saint Corvin.
 citra: PKDD berganti nama menjadi Cakra Survei setahun sebelum pemilu. Data yang mereka jual ke tim kampanye berasal dari Proyek Cermin. Data yang sama kemudian dipakai melatih LUMEN.
 you: Jadi kampanye mereka, uji coba di Kemuning, dan mesin di Jenewa minum dari sumur yang sama.
 citra: Dan yang punya sumur mengirim surat peringatan soal airnya.
-narrator: Kamu menyusun garis waktu di papan tulis dengan spidol yang hampir habis. Tahun keenam: uji coba di Bukit Kemuning. Tahun kedua belas: model nasional dijual murah kepada calon presiden. Tahun kesembilan belas: mesin yang dilatih dengan data itu menilai sang Presiden merah karena memakai data itu.
+narrator: Kamu menyusun garis waktu di papan tulis dengan spidol yang hampir habis. Tahun kesepuluh: uji coba di Bukit Kemuning. Tahun kesembilan belas: model nasional dijual murah kepada calon presiden. Tahun kedua puluh enam: mesin yang dilatih dengan data itu menilai sang Presiden merah karena memakai data itu.
 maya: Mereka menjual racun, Pak. Lalu menilai siapa yang meminumnya.
 narrator [?b_garda_corvin]: Di ujung papan, kamu menempelkan memo lama dari Kejati Nusa Karya: akun nominee Saint Corvin yang membayar api, menara, dan bom. Rekening Corvin Futures ada di bank yang sama, dua nomor dari akun itu.
 narrator [?penundaan_diakui]: Tidak ada yang menyebut tiga minggu yang hilang. Semua orang di ruangan itu bekerja seperti ingin menebusnya.
 ?? Lima dokumen dari peladen Cakra Survei. Pembela pasti berkata skor merah itu akibat perbuatan Presiden, bukan rencana. Dokumen mana yang membuktikan rencana itu lebih dulu ada, dan akan bertahan bila keasliannya diuji di sidang?
-# Dokumen peladen Cakra. Kontrak data kampanye diteken Tahun 12 bulan ke-2
+# Dokumen peladen Cakra. Kontrak data kampanye diteken Tahun 19 bulan ke-2
 | Dokumen | Isi | Tanggal di berkas | Dibuat dengan | Versi itu dirilis
-| K-1 | "Pembeli data akan dinilai merah" | Tahun 10 bulan 3 | Lintas Kantor 14 | Tahun 13 bulan 1
-| K-2 | "Jual murah, lalu nilai pembelinya" | Tahun 11 bulan 4 | Lintas Kantor 11 | Tahun 9 bulan 6
-| K-3 | "Bobot akhir kriteria merah" | Tahun 11 bulan 9 | Lintas Kantor 12 | Tahun 11 bulan 11
-| K-4 | "Klien sudah membeli, siapkan skor" | Tahun 12 bulan 6 | Lintas Kantor 12 | Tahun 11 bulan 11
-| K-5 | "Daftar harga paket data" | Tahun 11 bulan 1 | Lintas Kantor 11 | Tahun 9 bulan 6
+| K-1 | "Pembeli data akan dinilai merah" | Tahun 17 bulan 3 | Lintas Kantor 14 | Tahun 20 bulan 1
+| K-2 | "Jual murah, lalu nilai pembelinya" | Tahun 18 bulan 4 | Lintas Kantor 11 | Tahun 16 bulan 6
+| K-3 | "Bobot akhir kriteria merah" | Tahun 18 bulan 9 | Lintas Kantor 12 | Tahun 18 bulan 11
+| K-4 | "Klien sudah membeli, siapkan skor" | Tahun 19 bulan 6 | Lintas Kantor 12 | Tahun 18 bulan 11
+| K-5 | "Daftar harga paket data" | Tahun 18 bulan 1 | Lintas Kantor 11 | Tahun 16 bulan 6
 ~ Dokumen tidak mungkin dibuat dengan perangkat lunak yang belum dirilis. Coret yang tanggalnya dimundurkan, lalu cari yang isinya membuktikan niat sebelum kontrak.
 * [10 i+2 +b_dokumen_niat] K-2. Tanggalnya masuk akal, isinya berniat, dan dibuat sepuluh bulan sebelum kontrak.
 > Citra membaca K-2 dengan suara datar: "Jual murah, lalu nilai pembelinya." Tidak ada yang bicara. Lalu Maya menunjuk K-1 dan K-3. "Dan mereka menaruh dua yang palsu di sebelahnya, supaya kita memilih yang salah."
 ! K-1 dan K-3 bertanggal lebih awal daripada rilis perangkat lunak yang membuatnya, jadi tanggalnya dimundurkan. K-4 dibuat sesudah kontrak. K-5 asli, tetapi hanya daftar harga. Hanya K-2 yang asli, mendahului kontrak, dan memuat niat.
 * [4] K-1. Dokumen itu paling tua, dan isinya paling terang menyebut rencana mereka.
 > Ahli forensik digital memeriksa metadatanya dan mengembalikan kertas itu dengan dua jari. "Dibuat dengan perangkat lunak yang baru lahir tiga tahun kemudian, Pak. Ini umpan." Yang asli ada di sebelahnya: K-2.
-! K-1 bertanggal Tahun 10, tetapi dibuat dengan versi yang baru dirilis Tahun 13. Tanggalnya palsu. Mengajukannya di sidang akan meruntuhkan bukti lain yang asli. Pilihan yang tahan uji adalah K-2.
+! K-1 bertanggal Tahun 17, tetapi dibuat dengan versi yang baru dirilis Tahun 20. Tanggalnya palsu. Mengajukannya di sidang akan meruntuhkan bukti lain yang asli. Pilihan yang tahan uji adalah K-2.
 * [4] K-3. Itu bobot akhir kriterianya, dan tanggalnya lima bulan sebelum kontrak.
 > "September," kata Citra. "Versi itu baru dirilis November." Selisih dua bulan, tersembunyi di kolom yang jarang dibaca orang. Kamu memindahkan jarimu ke K-2.
 ! K-3 bertanggal bulan ke-9, sedangkan perangkat lunaknya baru dirilis bulan ke-11 tahun yang sama. Tanggalnya dimundurkan. Yang asli dan memuat niat sebelum kontrak adalah K-2.
@@ -279,12 +279,12 @@ narrator: Hujan turun di kolam Gedung Bundar. Di meja, K-2 sudah dimasukkan ke p
 @branch 7304
 @next 7305
 @place Gedung Bundar · Ruang Saksi
-@time Tahun 20 · Bulan ke-1
+@time Tahun 27 · Bulan ke-1
 @bg agung
 @focus Saksi lama untuk perkara baru; saksi pelaku dan perlindungan LPSK; membuktikan niat jangka panjang.
 @note Arsip Bukit Kemuning membawa dua nama kembali. Maya memeriksa keduanya, dan keduanya minta bertemu denganmu lebih dulu: analis yang dulu membuat model uji coba, dan calon bupati yang hendak dijebak dengannya.
 narrator @aldo [?aldo_saksi]: Aldo Wirasena datang sendiri, tanpa dipanggil.
-aldo [?aldo_saksi]: Tiga belas tahun lalu di gerbang empat Bapak bisa menyuruh orang mengambil laptop saya. Bapak menyuruhnya membacakan surat. Sejak itu saya menyimpan semuanya, menunggu ditanya lagi.
+aldo [?aldo_saksi]: Enam belas tahun lalu di gerbang empat Bapak bisa menyuruh orang mengambil laptop saya. Bapak menyuruhnya membacakan surat. Sejak itu saya menyimpan semuanya, menunggu ditanya lagi.
 narrator @aldo [!aldo_saksi]: Aldo Wirasena datang dengan surat panggilan dan pengacara. Ia baru mau bicara setelah melihat kolom "Tekanan efektif" yang dulu ia buat, dicetak ulang di depan matanya.
 rangga [?pilkada_bersih]: Saya sudah dua periode jadi bupati, Pak, lalu pensiun jadi petani kopi. Saya kira perkara amplop digital itu sudah selesai. Ternyata itu baru gladi bersih.
 rangga [!pilkada_bersih]: Saya kalah di pilkada itu, Pak. Bertahun-tahun saya kira saya kalah karena kurang uang. Ternyata saya kalah karena jadi kelinci percobaan.
@@ -294,7 +294,7 @@ aldo: Saya yang membetulkan salah ketiknya, Pak.
 narrator: Ketergantungan adalah pengaruh. Kanopi tidak membeli Presiden. Kanopi membuatnya berutang, lalu menunggu tujuh tahun untuk menagih.
 ? Bagaimana kesaksian Aldo diperlakukan?
 * [10 i+2 l+2 t-3 +b_benih_kemuning +aldo_dilindungi I>=55] Periksa sebagai saksi pelaku yang dilindungi LPSK, uji keterangannya, dan sita laporan uji cobanya.
-> Aldo menandatangani berita acara dan menolak minum kopi yang ditawarkan. "Saya sudah tiga belas tahun tidak tidur nyenyak, Pak. Kopi tidak akan mengubah apa-apa." Rangga mengantarnya sampai lobi.
+> Aldo menandatangani berita acara dan menolak minum kopi yang ditawarkan. "Saya sudah enam belas tahun tidak tidur nyenyak, Pak. Kopi tidak akan mengubah apa-apa." Rangga mengantarnya sampai lobi.
 ! Saksi pelaku yang bekerja sama dapat dilindungi dan memperoleh keringanan, tetapi perannya tetap dinilai. Dokumen yang menunjukkan perencanaan jangka panjang menguatkan unsur kesengajaan.
 < you: Kamu akan dilindungi, dan kamu akan ditanyai habis-habisan oleh Bu Maya. Dua-duanya sekaligus, dan tidak ada yang bisa ditukar dengan yang lain. Laporannya disita dengan tanda terima. Kalau ada bagian yang membuatmu terlihat buruk, jangan dilewati.
 < aldo: Hampir semuanya, Pak.
@@ -315,7 +315,7 @@ narrator @-: Rangga meninggalkan dua kilo kopi di meja penerima tamu, dengan not
 
 === 7305 | Konferensi Pers di Lantai Dasar
 @place Gedung Bundar · Lobi Utama
-@time Tahun 20 · Bulan ke-1
+@time Tahun 27 · Bulan ke-1
 @bg agung
 @focus Keterbukaan informasi perkara, asas praduga tak bersalah, dan menjawab penilai asing dengan bukti yang sah.
 @note Sepuluh hari sebelum pemungutan suara Konvensi. Dunia menunggu Indonesia: apakah institusi nasional mampu memeriksa pemimpinnya sendiri?
@@ -352,20 +352,20 @@ ibu @telepon: Ibu sudah isi formulirnya. Pakai huruf besar semua. (bunyi kertas 
 
 === 7307 | Tiga Lampiran
 @place Gedung Bundar · Ruang Gelar Perkara
-@time Tahun 20 · Bulan ke-1
+@time Tahun 27 · Bulan ke-1
 @bg hq
 @focus Bukti untuk seratus delapan puluh negara: apa yang kamu tunjukkan, dan apa yang tidak boleh kamu janjikan.
 @note Seminggu sebelum pemungutan suara. Komisi Konvensi mengizinkan setiap negara membagikan sebelas halaman ringkasan dan tiga lampiran bukti.
 boni: Sebelas halaman dan tiga lampiran, Pak. Lebih dari itu mereka pakai untuk mengganjal meja. Saya sudah dua puluh tahun jadi diplomat; mejanya memang banyak yang goyang.
 citra: Lampirannya akan dibongkar ahli mereka, Pak. Baris demi baris. Kalau satu saja palsu, yang dua lagi ikut mati.
 maya: Jadi jangan pilih yang paling menggemparkan. Pilih yang paling susah dibantah.
-narrator @-: Dua puluh tahun berkas disusutkan menjadi enam map di meja gelar perkara. Kamu sudah pernah berdiri di depan meja seperti ini, di Waringin, dengan tiga bukti untuk satu malam di satu rumah. Cara berpikirnya ternyata tidak berubah.
+narrator @-: Seperempat abad berkas disusutkan menjadi enam map di meja gelar perkara. Kamu sudah pernah berdiri di depan meja seperti ini, di Waringin, dengan tiga bukti untuk satu malam di satu rumah. Cara berpikirnya ternyata tidak berubah.
 ?b 3 lampiran: Enam map ada di meja, dan hanya tiga yang boleh dibagikan. Mana yang kamu pilih?
 # Skor LUMEN dibuat dari data curian, dibiayai pihak yang berkepentingan, dan direncanakan untuk menjatuhkan pemimpin yang dipilih rakyat.
 = kode | Hasil uji data latih LUMEN | Data delapan puluh juta warga yang dicuri ada di dalamnya, cocok baris demi baris. | ya | Ini membuktikan dari mana mesin itu belajar. Ahli negara mana pun bisa mengulang ujinya dan mendapat hasil yang sama.
 = hibah | Aliran uang Corvin Futures | Uang yang membiayai LUMEN dan uang yang membeli surveinya keluar dari rekening yang sama. | ya | Ini membuktikan kepentingan. Mutasinya disita dengan izin pengadilan dan bisa diperiksa halaman demi halaman.
 = dokumen-niat | Dokumen K-2 | "Jual murah, lalu nilai pembelinya." Dibuat sepuluh bulan sebelum kontrak. | ya | Ini membuktikan rencana. Tanggal dan perangkat lunaknya sudah diuji, dan isinya lahir sebelum peristiwanya.
-= audio | Empat puluh detik suara, tanpa pengirim | Tiba di surel Boni tadi malam. Kedengarannya seperti rapat Dewan. | tidak | Tidak ada yang tahu siapa merekam, kapan, dan dipotong di mana. Satu suara yang tidak bisa diuji membuat dua puluh tahun bukti ikut dicurigai.
+= audio | Empat puluh detik suara, tanpa pengirim | Tiba di surel Boni tadi malam. Kedengarannya seperti rapat Dewan. | tidak | Tidak ada yang tahu siapa merekam, kapan, dan dipotong di mana. Satu suara yang tidak bisa diuji membuat seperempat abad bukti ikut dicurigai.
 = podium | Jajak pendapat dunia | Tujuh puluh dua persen responden tidak setuju Pasal 9. | tidak | Jajak pendapat menunjukkan apa yang disukai orang, bukan apa yang benar. Kalau minggu depan angkanya berubah, lampiranmu ikut berubah.
 = dosir | Riwayat hidup Ilse Varga | Termasuk tiga perceraian dan satu tesis yang ditarik kembali. | tidak | Itu menyerang orangnya. Delegasi yang tadinya ragu akan mulai bertanya apa yang tidak bisa kamu jawab.
 ~ Asal datanya, asal uangnya, dan asal niatnya.
@@ -399,7 +399,7 @@ boni: Kalau mereka menolak Pasal 9, dananya berhenti. Mereka tidak meminta. Mere
 
 === 7306 | Malam Sebelum Pemungutan Suara
 @place Masjid Kecil · Belakang Gedung Konvensi
-@time Tahun 20 · Bulan ke-1 · 23.00
+@time Tahun 27 · Bulan ke-1 · 23.00
 @bg night
 @focus Kebenaran sebagai kunci kerja sama, perlindungan saksi, dan pertanggungjawaban yang tetap berjalan.
 @note Malam sebelum pemungutan suara, Endah memintamu bertemu di sebuah masjid kecil di belakang gedung Konvensi. Kamu membawa berkas Sumarni.

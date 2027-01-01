@@ -33,7 +33,7 @@ irvan | Irvan Maulana | IM | Kepala Seksi Perdata dan Tata Usaha Negara · Kejar
 
 // ---------------------------------------------------------------------
 @@ACT 6 | Solar untuk Siapa | Nelayan yang tidak bisa melaut, dan truk tangki yang selalu keluar penuh | Kepala Seksi Tindak Pidana Khusus · Madya Wira Jaksa · Kejari Tanjung Sela
-@promote Mutasi dan promosi: SK menempatkanmu sebagai Kepala Seksi Tindak Pidana Khusus Kejaksaan Negeri Tanjung Sela, kota pelabuhan tiga ratus kilometer dari Waringin. Kamu datang tanpa kenalan, dan di kota yang semua orangnya berutang budi kepada seseorang, itu keuntungan.
+@promote Mutasi dan promosi: SK menempatkanmu sebagai Kepala Seksi Tindak Pidana Khusus Kejaksaan Negeri Tanjung Sela, kota pelabuhan tiga ratus kilometer dari Waringin. Hampir tiga tahun berpangkat Muda Wira Jaksa, kini kamu Madya Wira Jaksa. Kamu datang tanpa kenalan, dan di kota yang semua orangnya berutang budi kepada seseorang, itu keuntungan.
 @jenjang kasi
 // ---------------------------------------------------------------------
 
@@ -51,7 +51,7 @@ irvan | Irvan Maulana | IM | Kepala Seksi Perdata dan Tata Usaha Negara · Kejar
 
 === 2101 | Kota yang Ramah
 @place Pelabuhan Tanjung Sela · Dermaga Penumpang
-@time Tahun 4 · Bulan ke-1
+@time Tahun 6 · Bulan ke-1
 @bg harbor
 @focus Memetakan perkara baru sebagai Kepala Seksi Tindak Pidana Khusus dan menjaga jarak dengan semua pihak.
 @note Tanjung Sela: kota pelabuhan dengan kawasan smelter nikel. Nelayan memprotes solar bersubsidi yang selalu habis. Kamu baru tiba sebagai Kasi Pidsus.
@@ -68,11 +68,11 @@ sopir: Dari Subbagian Pembinaan, Pak Kasi. Dititipi pesan Bu Rosmini, Kasubbag k
 you: Kuncinya sudah di tangan Pak Reza.
 sopir: Itu yang ditanyakan Bu Rosmini. Dipinjam dua hari lalu. Di buku pinjamnya ditulis "untuk dibersihkan". (melirik Reza) Rumahnya sudah kami bersihkan minggu lalu, Pak.
 @place Kejari Tanjung Sela · Ruang Kepala Kejaksaan Negeri
-rusdi: Selamat datang, Pak Kasi. Saya dua tahun lagi pensiun, dan saya ingin dua tahun yang tenang. Tolong bantu saya mewujudkannya.
+rusdi: Selamat datang, Pak Kasi. Saya empat tahun lagi pensiun, dan saya ingin empat tahun yang tenang. Tolong bantu saya mewujudkannya.
 @place Halaman Kejari Tanjung Sela
 narrator @iyah: Di depan kantor Kejari, puluhan nelayan membentangkan spanduk: "SOLAR UNTUK NELAYAN, BUKAN UNTUK TAMBANG". Seorang perempuan berkerudung memegang jeriken kosong seperti memegang bayi.
 iyah: Pak Jaksa yang baru? Suami saya tiga minggu tidak melaut. SPBU Nelayan selalu bilang solar habis. Tapi tiap malam truk tangki keluar dari sana penuh.
-dimas @telepon: Bagaimana kota barumu? Di sini hujan terus. Oh, dan istri saya sudah delapan bulan. Katanya anak perempuan.
+dimas @telepon: Bagaimana kota barumu? Di sini hujan terus. Oh, dan istri saya titip salam. Katanya kamu harus segera menikah juga. Saya bilang, kasihan perempuannya.
 ? Apa yang kamu lakukan di hari pertamamu?
 * [10 i+2 l+2 +peta_perkara] Pelajari perkara dan pengaduan yang tertunda, temui perwakilan nelayan secara resmi, dan catat setiap "fasilitas" yang ditawarkan.
 > Reza menyerahkan serenceng kunci itu kembali, satu anak kunci demi satu anak kunci. "Pak Kasi teliti sekali," katanya. Ia tertawa sedikit terlalu cepat.
@@ -111,7 +111,7 @@ narrator [!peta_perkara]: Sebelum tidur kamu memutar kunci pintu depan dua kali.
 
 === 2102 | Buku Syahbandar
 @place Kantor Syahbandar · Pelabuhan Perikanan Tanjung Sela
-@time Tahun 4 · Bulan ke-2
+@time Tahun 6 · Bulan ke-2
 @bg harbor
 @focus Penyalahgunaan BBM bersubsidi dan rekomendasi pejabat sebagai pintu korupsi.
 @note Solar subsidi nelayan disalurkan berdasarkan surat rekomendasi Dinas Perikanan. Empat belas kapal penerima rekomendasi terbesar milik anggota Koperasi Bahari Sela.
@@ -145,7 +145,7 @@ andi: Itu yang tidak ada yang tahu, Pak. Mungkin Bapak.
 
 === 2103 | Utang Daeng Rusli
 @place Koperasi Nelayan Bahari Sela · Kampung Teluk Batu
-@time Tahun 4 · Bulan ke-2 · Malam
+@time Tahun 6 · Bulan ke-2 · Malam
 @bg village
 @focus Membedakan pelaku utama dan orang yang terjerat; peran saksi pelaku.
 @note Daeng Rusli menandatangani surat pengantar koperasi untuk kapal-kapal fiktif. Ia berutang besar kepada Haji Darsa.
@@ -196,7 +196,7 @@ iyah: Kalau nanti Pak Jaksa berhenti di tengah jalan, tolong bilang. Supaya kami
 @branch 2103
 @next 2104
 @place Teluk Batu · Dermaga Kayu Haji Darsa
-@time Tahun 4 · Bulan ke-2 · 01.30
+@time Tahun 6 · Bulan ke-2 · 01.30
 @bg sea
 @focus Pengamatan penyidik dan dokumentasi bukti yang sah.
 @note Di dermaga pribadi Haji Darsa, solar dari truk tangki dipompa ke tongkang. Tongkang itu menuju kawasan industri smelter.
@@ -225,7 +225,7 @@ marbot: Habis dari Teluk Batu, Pak? Lumpur di sana hitamnya lain. Sejak ada pabr
 
 === 2104 | Masjid Haji Darsa
 @place Halaman Kejari Tanjung Sela
-@time Tahun 4 · Bulan ke-3
+@time Tahun 6 · Bulan ke-3
 @bg office
 @focus Tekanan massa, tokoh masyarakat, dan penegakan hukum yang tetap tenang.
 @note Haji Darsa ditetapkan tersangka. Ratusan orang yang berutang kepadanya berdemo di depan Kejari. Ia menawarkan sumbangan pembangunan musala kantor.
@@ -271,7 +271,7 @@ andi: Pak Kasi, buku penjualan Haji Darsa sudah dibuka tim. Kolom "Pembeli" cuma
 
 === 2105 | Pembeli Terakhir
 @place Kejari Tanjung Sela · Ruang Rapat Seksi Tindak Pidana Khusus
-@time Tahun 4 · Bulan ke-4
+@time Tahun 6 · Bulan ke-4
 @bg archive
 @focus Pertanggungjawaban pembeli BBM subsidi dan korporasi; batas perkara yang sedang ditangani.
 @note Buku penjualan Darsa menunjukkan pembeli terbesar adalah kontraktor pengangkutan bijih nikel untuk PT Sela Nikel Perkasa. Perkara Darsa dan Supomo siap dilimpahkan.
@@ -305,7 +305,7 @@ rusdi: Tidak ada. Itulah masalahnya, Pak Kasi. Tidak pernah ada yang perlu menga
 ! Menjadikan pelaku kecil sebagai terdakwa utama demi kecepatan mengabaikan peran pelaku yang lebih besar dan merusak keadilan.
 < andi: Daeng Rusli, Pak? Yang memberi kita bukunya?
 < you: Tanda tangannya ada di semua lembar.
-rusdi: Dua tahun lagi saya pensiun, Pak Kasi. Dulu saya kira orang tenang karena tidak punya musuh. Ternyata bisa juga karena tidak pernah bertanya.
+rusdi: Empat tahun lagi saya pensiun, Pak Kasi. Dulu saya kira orang tenang karena tidak punya musuh. Ternyata bisa juga karena tidak pernah bertanya.
 @place Rumah Dinas · Ruang Depan
 @time Minggu malam
 ibu @telepon: Haji Darsa itu sudah makan?
@@ -314,7 +314,7 @@ ibu @telepon: Bagus. Terus yang berutang sama dia, siapa yang mengirimi?
 
 === 2106 | Rokok Tanpa Nama
 @place Kantor Bea dan Cukai Tanjung Sela · Gudang Penindakan
-@time Tahun 4 · Bulan ke-5
+@time Tahun 6 · Bulan ke-5
 @bg harbor
 @focus Cukai: kapan pelanggarnya didenda, kapan dipidana, dan siapa yang sebenarnya mengedarkan.
 @note Penyidik Bea dan Cukai menangkap dua orang dengan delapan ratus ribu batang rokok polos tanpa pita cukai: seorang distributor dan seorang pemilik warung. Keduanya dikenai sangkaan yang sama.
@@ -399,7 +399,7 @@ narrator @- [!cukai_pemasok]: Warung itu sudah dua minggu tidak buka. Di rolling
 
 === 2201 | Sungai yang Berubah Warna
 @place Sungai Sela · Muara Kampung Teluk Batu
-@time Tahun 4 · Bulan ke-6 · 05.40
+@time Tahun 6 · Bulan ke-6 · 05.40
 @bg village
 @focus Tindak pidana lingkungan hidup: siapa yang berwenang menyidik, pengambilan sampel, dan rantai penguasaan bukti.
 @note Setelah hujan semalam, Sungai Sela berwarna merah bata. Ikan mati mengapung, anak-anak mengalami ruam. Dua hari sebelumnya, insinyur lingkungan smelter, Fajar Nugroho, ditemukan tewas jatuh dari menara pendingin.
@@ -452,7 +452,7 @@ andi: Pak, polisi menutup perkara ini dalam empat hari. Saya cari rekornya. Penc
 
 === 2202 | Hasil Lab yang Terlalu Bersih
 @place Kejari Tanjung Sela · Ruang Gelar Perkara
-@time Tahun 4 · Bulan ke-6
+@time Tahun 6 · Bulan ke-6
 @bg archive
 @focus Menguji laporan ahli dan dokumen perusahaan; kontradiksi dalam data.
 @note Laboratorium perusahaan menyatakan air sungai aman. Laboratorium terakreditasi dari sampel resmi menemukan kromium heksavalen jauh di atas baku mutu.
@@ -506,7 +506,7 @@ wulan @pesan: Izin pembongkaran makamnya sudah saya tanda tangani, Pak. Dia past
 
 === 2203 | Penggalian Kedua
 @place TPU Kampung Teluk Batu
-@time Tahun 4 · Bulan ke-7
+@time Tahun 6 · Bulan ke-7
 @bg hospital
 @focus Ekshumasi dan autopsi ulang: hak keluarga dan pembuktian sebab kematian.
 @note Kematian Fajar dicatat sebagai bunuh diri tanpa autopsi lengkap. Atas petunjuk Kasi Pidum, penyidik Polres menggali kembali makamnya untuk pemeriksaan forensik, dengan pemberitahuan dan persetujuan keluarga.
@@ -556,7 +556,7 @@ narrator @reza: Di tempat parkir rumah sakit, Reza merokok sendirian dengan pons
 @branch 2203
 @next 2204
 @place Laboratorium Forensik Digital · Bandar Karya
-@time Tahun 4 · Bulan ke-7
+@time Tahun 6 · Bulan ke-7
 @bg server
 @focus Ekstraksi bukti elektronik terenkripsi dan relevansi isi.
 @note Laptop Fajar memiliki folder terenkripsi. Isinya data lingkungan asli, surel internal, dan dokumen struktur kepemilikan perusahaan.
@@ -590,7 +590,7 @@ wulan @telepon: "Anaksungai." Itu panggilan saya waktu kecil, Pak. Saya yang man
 
 === 2204 | Direktur yang Sopan
 @place Kawasan Industri Sela · Kantor Direksi PT SNP
-@time Tahun 4 · Bulan ke-8
+@time Tahun 6 · Bulan ke-8
 @bg smelter
 @focus Pemeriksaan saksi korporasi, pencegahan ke luar negeri, dan pelaku lapangan.
 @note Edmund Kael, warga negara Federasi Arvena, diperiksa tim gabungan sebagai saksi. Data kartu akses menunjukkan satpam kontrak naik ke menara pendingin bersama Fajar dan turun sendirian.
@@ -650,7 +650,7 @@ narrator [!cegah_kael]: Lewat tengah malam kamu masih di kantor. Permintaan penc
 
 === 2205 | Tawaran dari Singapura
 @place Kejari Tanjung Sela · Ruang Kepala Kejaksaan Negeri
-@time Tahun 4 · Bulan ke-9
+@time Tahun 6 · Bulan ke-9
 @bg office
 @focus Perjanjian penundaan penuntutan bagi korporasi dan batasnya: tidak menghapus pidana orang perorangan.
 @note Edmund Kael meninggalkan Indonesia dengan pesawat carter dari bandara khusus kawasan industri, beberapa jam sebelum pencegahan berlaku. Pengacara SNP menawarkan perjanjian penundaan penuntutan.

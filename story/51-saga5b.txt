@@ -34,7 +34,7 @@ hapsoro | Hapsoro Adi | HA | Jaksa Agung Muda Tindak Pidana Umum | JAM Pidum | #
 
 === 5301 | Kelelahan
 @place Rumah Sakit Pusat Nasional · Lantai Paviliun
-@time Tahun 14 · Bulan ke-8 · 23.30
+@time Tahun 21 · Bulan ke-8 · 23.30
 @bg hospital
 @focus Saksi yang ditekan dan dokumen yang dibuat sebelum faktanya ada.
 @note Presiden jatuh di tengah acara kenegaraan. Istana mengumumkan "kelelahan". Ketua tim dokter kepresidenan meminta bertemu Pelaksana Tugas Jaksa Agung, diam-diam.
@@ -64,7 +64,7 @@ narrator @-: Di ujung lorong seorang ajudan Wakil Presiden sedang memilih kopi d
 
 === 5302 | Hasil Darah
 @place Siaran Langsung · Rumah Sakit Pusat Nasional · Laboratorium
-@time Tahun 14 · Bulan ke-8
+@time Tahun 21 · Bulan ke-8
 @bg hospital
 @focus Penyelidikan senyap dan barang bukti medis di lingkungan yang dijaga ketat.
 @note Kondisi Presiden memburuk tiba-tiba di hari ketiga. Kamu tidak bisa datang lagi ke sana tanpa terlihat, jadi Andi masuk sebagai keluarga pasien. Seorang dokter muda di laboratorium menemukan sesuatu yang tidak sesuai resep.
@@ -110,7 +110,7 @@ narrator: Di rak pendingin tinggal satu tabung darah malam tadi. Labelnya hanya 
 @branch 5302
 @next 5303
 @place Siaran Langsung · Rumah Sakit Pusat Nasional · Lorong Paviliun
-@time Tahun 14 · Bulan ke-8 · 02.47
+@time Tahun 21 · Bulan ke-8 · 02.47
 @bg hospital
 @focus Tertangkap tangan dan penanganan barang bukti medis.
 @note Pukul 02.47, seorang perawat jaga masuk ke kamar Presiden membawa kantong infus dari saku jaketnya, bukan dari troli.
@@ -139,7 +139,7 @@ narrator @arifin: Paginya Presiden, yang belum boleh bicara banyak, menulis satu
 
 === 5303 | Rapat Malam di Istana
 @place Istana Negara · Ruang Sidang Kabinet
-@time Tahun 14 · Bulan ke-8 · 22.00
+@time Tahun 21 · Bulan ke-8 · 22.00
 @bg palace
 @focus Ketentuan konstitusi tentang Presiden yang tidak dapat melakukan kewajibannya, dan batas peran Kejaksaan.
 @note Wakil Presiden memanggil rapat darurat bersama sejumlah menteri dan pimpinan DPR. Agendanya satu: "kesinambungan pemerintahan".
@@ -220,7 +220,7 @@ narrator @kirana [!opini_jujur]: Di lorong, Kirana berhenti di depan jam dinding
 
 === 5304 | Tamu Lewat Tengah Malam
 @place Gedung Bundar · Lobi
-@time Tahun 14 · Bulan ke-8 · 00.40
+@time Tahun 21 · Bulan ke-8 · 00.40
 @bg agung
 @focus Pelaku yang ingin bekerja sama: syarat saksi pelaku dan kejujuran tentang apa yang bisa dijanjikan.
 @route T>=50 ?kirana_saksi -> 5352
@@ -228,7 +228,7 @@ narrator @kirana [!opini_jujur]: Di lorong, Kirana berhenti di depan jam dinding
 narrator @kirana: Kirana duduk di bangku lobi tanpa ajudan, dengan satu map di pangkuan. Untuk sekali ini, tidak ada satu kalimat pun yang sudah ia susun lebih dulu.
 kirana: Satpammu menyuruhku mengisi buku tamu.
 you: Terutama Ibu, Bu Kirana.
-kirana: Hampir dua puluh tahun aku mengirim surat tanpa nama. (melihat jarinya yang terkena tinta) Rasanya aneh menulis nama sendiri.
+kirana: Hampir tiga puluh tahun aku mengirim surat tanpa nama. (melihat jarinya yang terkena tinta) Rasanya aneh menulis nama sendiri.
 kirana [?kurir_disita]: Buku agen kurir itu ada padamu. Aku dengar kamu menambahkan nama kedua belas. (lama memandangi lantai) Yang di jalan tol itu, suratku kembali. Aku mengganti alamatnya, lalu menulis kepada orang berikutnya.
 kirana: Infus itu. Aku tidak tahu. Aku bersumpah aku tidak tahu. Aku ingin Hartono duduk di kursi itu. Aku tidak ingin Arifin mati.
 kirana: Orang-orang Kanopi tidak bertanya padaku. Mereka tidak pernah bertanya. Aku pikir aku memakai mereka. Ternyata mereka memakai kami semua.
@@ -264,7 +264,7 @@ kirana [?kirana_saksi]: Yang memintamu ke Waringin itu. Aku membaca lagi surat u
 @branch 5304
 @next 5305
 @place Rumah Dinas · Kamar Tidur
-@time Tahun 14 · Bulan ke-9 · 03.15
+@time Tahun 21 · Bulan ke-9 · 03.15
 @bg night
 @focus Perlindungan saksi di bawah serangan dan perintah yang diberikan dari jauh.
 @note Ancaman terhadapmu dan saksi-saksimu sudah di titik tertinggi. Tiga hari setelah Kirana masuk perlindungan, listrik di rumah aman padam. Andi ada di sana, menyelesaikan berita acaranya. Kamu empat puluh kilometer jauhnya, tertidur.
@@ -301,7 +301,7 @@ kirana [!kirana_tewas]: (setelah lama diam) Kamu tahu apa yang lucu? Selama bert
 
 === 5305 | Tanpa Ajudan
 @place Rumah Sakit Pusat Nasional · Kamar Presiden
-@time Tahun 14 · Bulan ke-9
+@time Tahun 21 · Bulan ke-9
 @bg hospital
 @focus Kemandirian Kejaksaan di hadapan Presiden dan mekanisme konstitusional pemberhentian Wakil Presiden.
 @note Dengan pengobatan yang benar, Presiden pulih. Hal pertama yang ia minta adalah bertemu Pelaksana Tugas Jaksa Agung, tanpa ajudan.
@@ -353,11 +353,11 @@ ibu @telepon: Dibuka jahitannya. Kainnya tidak salah apa-apa.
 
 === 5401 | Jaksa Agung
 @place Istana Negara · Ruang Upacara
-@time Tahun 14 · Bulan ke-10
+@time Tahun 21 · Bulan ke-10
 @bg palace
 @focus Kemandirian Jaksa Agung dan hubungan dengan DPR dalam proses pemberhentian Wakil Presiden.
 @note Kamu dilantik sebagai Jaksa Agung. Di saat yang sama, DPR memulai proses hak menyatakan pendapat terhadap Wakil Presiden, dan meminta Kejaksaan menyerahkan "seluruh bukti".
-narrator: Hampir empat belas tahun lalu kamu membaca berkas dua belas kilo cabai di ruang yang AC-nya bocor. Hari ini kamu mengucapkan sumpah Jaksa Agung di bawah lampu kristal, dan Presiden menyalamimu dengan tangan yang kini hangat.
+narrator: Hampir dua puluh satu tahun lalu kamu membaca berkas dua belas kilo cabai di ruang yang AC-nya bocor. Hari ini kamu mengucapkan sumpah Jaksa Agung di bawah lampu kristal, dan Presiden menyalamimu dengan tangan yang kini hangat.
 narrator [?kekeliruan_dicatat]: Protokol membacakan riwayat jabatanmu. Teguran tertulis soal dua jam di Ruang Dingin 7 tidak ikut dibaca. Kamu menyebutnya sendiri di dalam hati, pada urutannya.
 narrator @ibu: Ibu duduk di baris ketiga, memakai kebaya buatannya sendiri. Kursi di sebelahnya ia tempati dengan tas.
 ibu: (kepada setiap petugas yang bertanya) Ada orangnya.
@@ -398,7 +398,7 @@ ibu: Bapakmu juga begitu waktu menikah. (melipat selembar serbet Istana ke dalam
 
 === 5402 | Kantor Kosong
 @place Siaran Langsung · Kantor Kanopi Advisory · Lantai 41
-@time Tahun 14 · Bulan ke-11
+@time Tahun 21 · Bulan ke-11
 @bg foreign
 @focus Pencegahan ke luar negeri dan menguji bukti yang ditinggalkan.
 @note Maya memimpin penggeledahan kantor Kanopi Advisory dan menemukan ruangan kosong, kecuali satu kardus dokumen. Lukas Brenner dikabarkan akan meninggalkan Indonesia malam ini.
@@ -444,7 +444,7 @@ maya @layar: Brenner punya tiket penerbangan pukul 23.40, Pak. Kita punya tiga j
 @branch 5402
 @next 5406
 @place Siaran Langsung · Bandara Internasional · Terminal 3
-@time Tahun 14 · Bulan ke-11 · 23.10
+@time Tahun 21 · Bulan ke-11 · 23.10
 @bg road
 @focus Kekebalan diplomatik, persona non grata, dan batas kewenangan negara penerima.
 @note Petugas imigrasi menahan Brenner di konter keberangkatan. Ia tidak marah. Ia menyerahkan paspor berwarna hitam kepada Maya, lalu meminta bicara dengan Jaksa Agung.
@@ -476,7 +476,7 @@ brenner @layar: Satu pertanyaan, karena Bapak sopan. Berapa lama sebuah negara b
 
 === 5406 | Sembilan Map di Meja Panjang
 @place Kejaksaan Agung · Ruang Rapat Pimpinan
-@time Tahun 14 · Bulan ke-12
+@time Tahun 21 · Bulan ke-12
 @bg agung
 @focus Membagi pekerjaan di puncak: apa yang bisa diputus para Jaksa Agung Muda, dan apa yang hanya boleh diputus Jaksa Agung sendiri.
 @note Senin pagi, seluruh bidang duduk di satu meja: tujuh Jaksa Agung Muda, Badan Pendidikan dan Pelatihan, dan Badan Pemulihan Aset, atau yang mewakilinya. Masing-masing membawa satu map.
@@ -529,14 +529,14 @@ hapsoro: (melihat ke kertasnya) Retak.
 
 === 5403 | Mahkamah Konstitusi
 @place Gedung Mahkamah Konstitusi · Ruang Sidang Pleno
-@time Tahun 15 · Bulan ke-2
+@time Tahun 22 · Bulan ke-2
 @bg court
 @focus Pembuktian di Mahkamah Konstitusi dan pentingnya rantai bukti yang terdokumentasi.
 @note DPR meminta Mahkamah Konstitusi memeriksa pendapatnya bahwa Wakil Presiden melakukan pelanggaran hukum. Kejaksaan diminta menghadirkan bukti dan saksi.
-narrator @hadi: Sembilan hakim konstitusi duduk di bawah lambang Garuda. Kursi pengunjung penuh. Di meja kuasa hukum Wakil Presiden, Hadi Prasetyo merapikan dasinya, seperti belasan tahun lalu di Pengadilan Negeri Waringin.
+narrator @hadi: Sembilan hakim konstitusi duduk di bawah lambang Garuda. Kursi pengunjung penuh. Di meja kuasa hukum Wakil Presiden, Hadi Prasetyo merapikan dasinya, seperti hampir dua puluh tahun lalu di Pengadilan Negeri Waringin.
 narrator @hadi [?dpr_dilayani]: Di meja kuasa DPR, map-map dari Kejaksaan berderet menurut nomor. Hadi sudah menghitungnya sebelum sidang dibuka, dan kelihatannya jumlahnya tidak ia sukai.
 hadi [!b_kanopi_nota]: Yang Mulia, Jaksa Agung menceritakan sebuah Nota Kesepahaman yang pernah ia baca di lobi kantornya, lewat tengah malam. Notanya terbakar. Pembawanya meninggal. Bagaimana kita menguji sebuah ingatan?
-hadi [?b_kanopi_nota]: Yang Mulia, Nota Kesepahaman ini diserahkan oleh seorang kepala staf yang sakit hati, kepada Jaksa Agung yang pernah ia bantu selama sebelas tahun. Bagaimana kita tahu ini bukan rekayasa?
+hadi [?b_kanopi_nota]: Yang Mulia, Nota Kesepahaman ini diserahkan oleh seorang kepala staf yang sakit hati, kepada Jaksa Agung yang pernah ia bantu selama tujuh belas tahun. Bagaimana kita tahu ini bukan rekayasa?
 narrator @hadi: Ia benar, dan ia tahu bahwa ia benar. Dua ratus orang di kursi pengunjung menoleh kepadamu bersamaan.
 narrator @hadi [?darah_dua_lab]: Dua amplop laboratorium tergeletak bersebelahan di meja majelis, dari dua kota, dengan angka yang sama. Hadi sudah membacanya dua kali. Ia menggeser salah satunya sedikit lebih jauh, seolah jarak bisa mengubahnya.
 narrator @- [?kirana_tewas ?kirana_saksi]: Saksi kuncinya sudah tiada. Yang tersisa hanya berita acara yang ia tandatangani sebelum tewas di tangga rumah aman.
@@ -600,13 +600,13 @@ narrator @maya: Sidang diskors dua puluh menit. Maya mendatangimu di selasar den
 < you: Hukum tidak mengenal orang yang berjasa.
 < maya: Tidak, Pak. Tapi ia mengenal kepentingan umum.
 @place Gedung Mahkamah Konstitusi · Tangga Depan
-hadi: (di tangga gedung, memegang rokok yang tidak jadi ia nyalakan) Belasan tahun saya mencari satu berita acara Anda yang lupa diberi jam. Siapa yang mengajari Anda separah itu?
+hadi: (di tangga gedung, memegang rokok yang tidak jadi ia nyalakan) Hampir dua puluh tahun saya mencari satu berita acara Anda yang lupa diberi jam. Siapa yang mengajari Anda separah itu?
 you: Almarhumah Bu Endah.
 hadi: Ya. (memasukkan kembali rokoknya) Tentu saja beliau.
 
 === 5404 | Piring di Meja Besar
 @place Gedung Bundar · Ruang Pemeriksaan
-@time Tahun 15 · Bulan ke-4
+@time Tahun 22 · Bulan ke-4
 @bg detention
 @focus Memperlakukan mantan pejabat tertinggi secara adil, dan pengakuan tentang jaringan di atasnya.
 @note Mahkamah Konstitusi telah memutus. MPR telah bersidang. Hasilnya menentukan siapa yang duduk di ruang pemeriksaan Gedung Bundar hari ini.
@@ -659,7 +659,7 @@ narrator @fadli: Fadli Ramadhan mengantar berkas itu sendiri dari Bandar Karya. 
 
 === 5405 | Tenun di Amplop
 @place Rumah Dinas Jaksa Agung · Ruang Kerja
-@time Tahun 15 · Bulan ke-6
+@time Tahun 22 · Bulan ke-6
 @bg night
 @focus Menutup perkara di dalam negeri, dan mencatat apa yang belum terjawab.
 @note Malam di rumah dinas Jaksa Agung. Sebuah amplop tergeletak di meja kerjamu, dan penjaga bersumpah tidak ada yang masuk.
@@ -668,7 +668,7 @@ narrator [?ham_berat_dibuka]: Di samping televisi ada foto kiriman Hapsoro, peng
 narrator [?izin_jaksa_diberi]: Di bawahnya ada kartu dari seorang juru parkir. Rahangnya sudah sembuh. Ia bertanya apakah mobil Jaksa Agung juga bayar parkir. Kamu sudah membalas: bayar.
 narrator: Amplop itu bukan bercap merpati. Capnya motif tenun: benang-benang yang saling silang membentuk pohon dengan kanopi lebar.
 narrator @-: Isinya satu kalimat, diketik: "Pohon yang ditebang dari daunnya tidak akan mati. Kamu baru memotong satu dahan. —Penenun"
-narrator: Tanganmu dingin. Kalimat itu pernah kamu dengar sekali, belasan tahun lalu, di ruang kecil Kejari Waringin, dari seseorang yang selalu menulis sesuatu di agenda kecilnya. Seseorang yang sudah dimakamkan.
+narrator: Tanganmu dingin. Kalimat itu pernah kamu dengar sekali, lebih dari dua puluh tahun lalu, di ruang kecil Kejari Waringin, dari seseorang yang selalu menulis sesuatu di agenda kecilnya. Seseorang yang sudah dimakamkan.
 you: Bukan. (suaramu serak) Banyak orang bisa menulis kalimat seperti itu.
 narrator: Tidak ada siapa pun di ruangan itu yang membantahmu.
 boni @telepon: Halcyon Meridian Group menggugat Indonesia di arbitrase internasional. Delapan koma empat miliar dolar, atas penyitaan aset Sela Nikel dan Wiratama. Dan Arvena meminta kita menghentikan "kampanye terhadap diplomatnya". Kita butuh Anda besok pagi.

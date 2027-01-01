@@ -36,7 +36,7 @@ kurir | Petugas Ekspedisi | PE | Petugas loket agen ekspedisi Waringin | Agen Ek
 
 === 1401 | Surat Bercap Merpati
 @place Kejari Waringin · Ruang Seksi Tindak Pidana Khusus
-@time Tahun 2 · Bulan ke-7
+@time Tahun 3 · Bulan ke-7
 @bg office
 @focus Menindaklanjuti pengaduan masyarakat: pengumpulan data dan keterangan sebelum penyelidikan.
 @note Pengaduan tanpa nama menuduh Kades Sukamaju menyelewengkan Dana Desa Rp1,2 miliar untuk jalan fiktif. Pengaduan anonim tetap bisa ditindaklanjuti, tetapi harus diverifikasi sebelum ada tindakan terhadap seseorang.
@@ -69,7 +69,7 @@ dimas: Besok kita naik motor saya ke Sukamaju. Jangan pakai seragam, dan jangan 
 
 === 1402 | Jalan yang Hanya Ada di Kertas
 @place Desa Sukamaju · Jalan Usaha Tani
-@time Tahun 2 · Bulan ke-9
+@time Tahun 3 · Bulan ke-9
 @bg village
 @focus Membandingkan dokumen dengan kondisi fisik dan menguji keaslian tanda tangan.
 @note Jalan yang dilaporkan dua kilometer ternyata enam ratus meter. Semua laporan ditandatangani Kades Harun, padahal pada bulan itu ia menjalani operasi jantung di rumah sakit provinsi.
@@ -137,7 +137,7 @@ narrator: Kamu menyelipkan undangan itu ke map tanpa berpikir. Ternyata itulah b
 === 1452 | Kepala Desa Mogok Makan
 @branch 1402
 @place Rutan Waringin · Ruang Kunjungan
-@time Tahun 2 · Bulan ke-9
+@time Tahun 3 · Bulan ke-9
 @bg detention
 @focus Mengoreksi kekeliruan penahanan dan hak tersangka atas kesehatan.
 @note Harun mogok makan di rutan. Kondisinya memburuk, dan hasil laboratorium menunjukkan tanda tangannya ditempel. Penahanan dapat ditangguhkan atau dicabut bila alasannya tidak lagi terpenuhi.
@@ -171,7 +171,7 @@ narrator: Minggu itu kamu tidak mengangkat telepon Ibu. Kamu tahu persis apa yan
 
 === 1403 | Dua Sentimeter dari Tepi
 @place Kejari Waringin · Ruang Seksi Tindak Pidana Khusus
-@time Tahun 2 · Bulan ke-10
+@time Tahun 3 · Bulan ke-10
 @bg archive
 @focus Menemukan pembuat dokumen palsu melalui jejak fisik dokumen dan struktur badan usaha.
 @note Faktur CV Tunas Mandiri dan surat-surat desa tampak dicetak dari printer yang sama. CV itu didirikan di kantor Notaris Wibisono, dengan direktur adik ipar Sekdes Tono.
@@ -218,7 +218,7 @@ you: Atau, siapa yang menyimpan dendam serapi ini?
 @branch 1403
 @next 1404
 @place Agen Ekspedisi Kilat Jaya · Jalan Pemuda
-@time Tahun 2 · Bulan ke-10
+@time Tahun 3 · Bulan ke-10
 @bg road
 @focus Permintaan data kepada pihak swasta dan perlindungan identitas pelapor.
 @note Data ekspedisi menunjukkan ongkos kirim dibayar dari rekening sebuah yayasan di ibu kota. Identitas pelapor tindak pidana korupsi dilindungi undang-undang.
@@ -245,7 +245,7 @@ kurir: (menggulir layarnya ke bawah) Kalau yang kartu balasannya kembali... sebe
 
 === 1404 | Lantai Marmer
 @place Rumah Tono · Perumahan Griya Asri
-@time Tahun 2 · Bulan ke-11
+@time Tahun 3 · Bulan ke-11
 @bg night
 @focus Penggeledahan, saksi pelaku yang bekerja sama, dan batas negosiasi dengan tersangka.
 @note Penggeledahan rumah Tono menemukan buku kas kedua. Tono menawarkan diri menjadi saksi pelaku yang bekerja sama dan menyebut nama Seno serta "Pak W".
@@ -279,10 +279,10 @@ tono [?b_buku_kas_tono]: Pak Jaksa. Kalau suatu hari Bapak bertemu Pak W, ingat 
 
 === 1405 | Notaris di Kursi Saksi
 @place Pengadilan Tipikor pada PN Bandar Karya
-@time Tahun 3 · Bulan ke-2
+@time Tahun 5 · Bulan ke-2
 @bg court
 @focus Dakwaan subsidiaritas dalam perkara korupsi, pemeriksaan notaris, dan uang pengganti.
-@note Seno dan Tono disidangkan di Pengadilan Tipikor. Notaris Wibisono dipanggil sebagai saksi dan berlindung di balik rahasia jabatan. Pemanggilan notaris untuk proses peradilan memerlukan persetujuan Majelis Kehormatan Notaris.
+@note Hitungan kerugian negara dan berkasnya memakan waktu lebih dari setahun. Kini Seno dan Tono disidangkan di Pengadilan Tipikor. Notaris Wibisono dipanggil sebagai saksi dan berlindung di balik rahasia jabatan. Pemanggilan notaris untuk proses peradilan memerlukan persetujuan Majelis Kehormatan Notaris.
 narrator: Pengadilan Tipikor di ibu kota provinsi berbau lantai baru dan pendingin ruangan yang terlalu dingin. Seno duduk dengan jas biru tua, tenang seperti sedang menunggu rapat tender.
 hadi: Kita bertemu lagi, Jaksa {nama}. Arisan, sekarang jalan desa. Waringin kota kecil, ya? Saya membela Saudara Seno.
 narrator: Hadi Prasetyo menyalamimu dengan genggaman yang terlalu lama. Di belakangnya, di bangku pengunjung, seorang lelaki beruban berkacamata tersenyum ramah kepada semua orang.
@@ -342,7 +342,7 @@ wibisono: Tuntutan yang bagus. Saya selalu senang melihat anak berbakat dari kot
 
 === 1406 | Kepala Desa yang Pulang
 @place Desa Sukamaju · Balai Desa
-@time Tahun 3 · Bulan ke-3
+@time Tahun 5 · Bulan ke-3
 @bg village
 @focus Pemulihan kepercayaan, pendampingan pengelolaan dana desa, dan pencegahan korupsi.
 @note Perkara selesai di tingkat pertama, dan Seno mengajukan banding. Desa butuh mekanisme pencegahan agar pengelolaan dana desa tidak lagi bergantung pada satu orang yang memegang stempel.
@@ -400,7 +400,7 @@ narrator: Sebulan setelah pelantikan, telepon kos itu berdering lagi. Bukan hari
 
 === 1501 | Gudang Terbakar
 @place Kejari Waringin · Gudang Barang Bukti
-@time Tahun 3 · Bulan ke-4 · 02.10
+@time Tahun 5 · Bulan ke-4 · 02.10
 @bg night
 @focus Pengamanan lokasi kejadian, inventarisasi barang bukti, dan bukti cadangan.
 @note Gudang barang bukti terbakar dua hari sebelum bukti asli perkara Seno dikirim ke Pengadilan Tinggi yang memeriksa bandingnya. Di dalamnya ada dokumen asli perkara desa dan perangkat dompet kripto dari perkara arisan.
@@ -471,7 +471,7 @@ narrator: Dua jaksa baru itu datang dengan sepatu yang masih mengilap dan rambut
 
 === 1502 | Lelaki di Rekaman CCTV
 @place Kejari Waringin · Ruang Rapat
-@time Tahun 3 · Bulan ke-4
+@time Tahun 5 · Bulan ke-4
 @bg office
 @focus Menghubungkan bukti lintas perkara dan menangkap pelaku secara sah.
 @note Rekaman CCTV toko di seberang menunjukkan lelaki bertopi membawa jeriken. Lengan kirinya bertato kobra. Penyidik menemukan rekeningnya menerima gaji dari dua sumber yang tak terduga.
@@ -508,7 +508,7 @@ yoga [?kobra_tertangkap]: Dia ketawa sepanjang jalan, Pak Jaksa. Katanya, "Kalia
 @branch 1502
 @next 1503
 @place Jalan Lintas Provinsi · Kilometer 37
-@time Tahun 3 · Bulan ke-4 · 23.40
+@time Tahun 5 · Bulan ke-4 · 23.40
 @bg road
 @focus Batas kewenangan jaksa dan keselamatan diri dalam penegakan hukum.
 @note Kamu mengejar Kobra sendirian di jalan lintas provinsi. Truk-truk besar, hujan, dan tidak ada sinyal.
@@ -538,7 +538,7 @@ narrator [?kobra_lolos]: Endah tidak menjawab. Tangannya memegang tepi meja, dan
 
 === 1503 | "Pak W"
 @place Polres Waringin · Ruang Pemeriksaan
-@time Tahun 3 · Bulan ke-5
+@time Tahun 5 · Bulan ke-5
 @bg office
 @focus Menemukan benang merah antarperkara: membandingkan akta, rekening, dan riwayat panggilan.
 @note Ponsel Kobra berisi kontak "Pak W". Akta PT Berkah Digital Abadi, perusahaan penampung uang arisan Rio, ternyata juga dibuat di kantor Notaris Wibisono.
@@ -589,12 +589,12 @@ narrator: Pukul sebelas malam kamu masih di kantor, dikelilingi akta yang semuan
 @branch 1503
 @next 1504
 @place Hotel Nusa Waringin · Lounge Lantai Tujuh
-@time Tahun 3 · Bulan ke-5 · 20.00
+@time Tahun 5 · Bulan ke-5 · 20.00
 @bg night
 @focus Menolak suap dan tawaran jabatan; kewajiban melapor.
 @note Wibisono menawarkan "bantuan" agar kamu dipromosikan ke kota besar, ditambah amplop untuk "biaya pindah". Itu tawaran suap, dan setiap jawaban selain menolak dan melapor akan menjeratmu.
 narrator: Lounge lantai tujuh hampir kosong. Pianis memainkan lagu lama yang tidak didengarkan siapa pun. Wibisono sudah memesankan kopi untukmu, dan ia tahu kamu suka tanpa gula.
-wibisono: Saya mengagumi Anda, sungguh. Baru tiga tahun jadi jaksa, sudah memegang perkara Tipikor. Orang seperti Anda terbuang di Waringin.
+wibisono: Saya mengagumi Anda, sungguh. Baru empat tahun jadi jaksa, sudah memegang perkara Tipikor. Orang seperti Anda terbuang di Waringin.
 wibisono: Saya punya kawan-kawan di ibu kota. Kawan yang bisa memastikan nama Anda muncul di daftar promosi. Kejati, mungkin Kejaksaan Agung. Anda cukup tidak terlalu bersemangat soal kebakaran gudang.
 narrator: Ia menggeser amplop cokelat tebal di bawah tatakan cangkir. Kamu memeriksa sudutnya karena kebiasaan. Tidak ada cap merpati. Pengirim yang ini tidak perlu bersembunyi.
 wibisono: Ini bukan suap. Ini biaya pindah. Ibu kota mahal.
@@ -617,12 +617,13 @@ wibisono: Maka Anda tetap jaksa yang baik, di kota yang kecil, dengan ibu yang m
 
 === 1504 | Surat Merpati Kedua
 @place Kejari Waringin · Ruang Kepala Kejaksaan Negeri
-@time Tahun 3 · Bulan ke-6
+@time Tahun 5 · Bulan ke-6
 @bg office
 @focus Pergantian pimpinan, kesinambungan perkara, dan informasi yang belum terverifikasi.
 @note Endah dipromosikan menjadi Wakil Kepala Kejaksaan Tinggi Nusa Karya. Pelantikannya Senin depan; hari ini hari terakhirnya sebagai Kajari Waringin. Wibisono menutup kantornya di Waringin dan pindah ke Tanjung Sela sebelum penyidikan terhadapnya matang. Surat merpati kedua tiba.
 narrator: Kardus-kardus menumpuk di ruang Kajari. Endah menurunkan bingkai foto dari dinding: dirinya yang jauh lebih muda, berdiri di depan gedung kejaksaan yang sudah dirobohkan.
 endah: Senin depan saya dilantik jadi Wakil Kepala Kejaksaan Tinggi Nusa Karya. Kedengarannya penting. Isinya rapat.
+endah: Hampir lima tahun saya di kursi ini. Untuk seorang Kajari, itu rekor atau hukuman. Tidak pernah ada yang memberi tahu saya yang mana.
 narrator: Di atas kardus paling tinggi ada kotak kecil berisi sepasang tanda pangkat baru, masih dalam plastiknya. Yang di pundaknya masih yang lama.
 endah: Jangan dilihat terus. Sampai hari Senin saya masih Kajari Waringin, dan masih boleh menyuruhmu.
 endah [?wibisono_disidik]: Wibisono menutup kantornya minggu lalu. Notarisnya pindah wilayah kerja ke Tanjung Sela. Penyidikanmu belum cukup untuk menahannya. Belum.
@@ -632,14 +633,14 @@ narrator [?wibisono_curiga]: Di mejamu tadi pagi ada kartu nama Wibisono. Di bal
 narrator [?kobra_tertangkap]: Kobra tetap diam. Ia dituntut atas pembakaran, tetapi tidak satu kata pun tentang "Pak W" keluar dari mulutnya.
 narrator [?bukti_selamat ?seno_dipenjara]: Banding Seno ditolak. Majelis menyebut nilai hash empat kali dalam pertimbangannya, dan Sari menempelkan halaman itu di pintu gudang yang baru.
 narrator [?bukti_sebagian ?seno_dipenjara]: Banding Seno dikabulkan sebagian. Pada tiga halaman berturut-turut majelis menulis hal yang sama: "tidak dapat diverifikasi". Sari menggarisbawahinya memakai penggaris.
-dimas: Saya punya kabar juga. Istri saya hamil. Anak pertama. Jadi kalau kalian melihat saya makan rujak di jam kerja, itu solidaritas.
+dimas: Saya punya kabar juga. Bulan depan saya menikah. Jadi kalau kalian melihat saya menghitung kursi di jam kerja, itu bukan inventaris.
 sari: Bu Kajari, Pak {nama}. Ada amplop lagi.
 narrator: Cap merpati biru. Diketik rapi. Kali ini hanya tiga baris.
 merpati @surat: "Tanjung Sela. Sungai merah. Jangan percaya yang paling ramah."
 endah: Tanjung Sela. Tempat Wibisono pergi. Pengirim ini tahu ke mana orang-orang bergerak sebelum mereka bergerak.
 endah [?merpati_dicatat]: Laporanmu soal langganan ekspedisi itu masih di brankas. Yang pernah membacanya dua orang. Kalau nanti ada yang ketiga, kita berdua yang harus diperiksa.
 endah [?merpati_dibocorkan]: Wartawan Lentera itu pernah menelepon saya. Tidak untuk minta berita. Ia minta saya memperingatkanmu.
-endah: Saya akan mengatakan sesuatu yang tidak akan saya ulangi, {nama}. Tujuh tahun lalu, saya menerima surat seperti ini. Saya mengabaikannya. Seseorang meninggal karena itu.
+endah: Saya akan mengatakan sesuatu yang tidak akan saya ulangi, {nama}. Sebelas tahun lalu, saya menerima surat seperti ini. Saya mengabaikannya. Seseorang meninggal karena itu.
 you: Siapa, Bu?
 endah: Orang yang tidak bersalah. Untuk hari ini, itu saja yang perlu kamu tahu.
 ? Apa yang kamu lakukan dengan surat merpati kedua?
@@ -665,12 +666,12 @@ narrator: Baru di anak tangga ketiga kamu berhenti. Kamu mencoba mengingat kapan
 
 === 1505 | Surat Keputusan Mutasi
 @place Kejari Waringin · Halaman Depan
-@time Tahun 3 · Bulan ke-7
+@time Tahun 5 · Bulan ke-7
 @bg office
 @focus Mutasi dan promosi sebagai bagian pembinaan karier jaksa.
 @note Kamu dipromosikan menjadi Kepala Seksi Tindak Pidana Khusus Kejari Tanjung Sela dengan pangkat Madya Wira Jaksa. Tanjung Sela: kota pelabuhan, tambang nikel, dan sungai yang berubah warna.
 narrator: SK mutasi datang lewat surat elektronik pada Jumat sore. Kepala Seksi Tindak Pidana Khusus, Kejaksaan Negeri Tanjung Sela. Pangkat Madya Wira Jaksa.
-dimas: Kasi Pidsus! Tiga tahun lalu kamu masih bingung membedakan SPDP dan SKPP. Jangan lupa saya waktu kamu jadi Jaksa Agung.
+dimas: Kasi Pidsus! Empat tahun lalu kamu masih bingung membedakan SPDP dan SKPP. Jangan lupa saya waktu kamu jadi Jaksa Agung.
 you: Kalau itu terjadi, kamu yang saya suruh memfotokopi putusan.
 dimas: Seratus dua belas halaman?
 you: Dua rangkap.
