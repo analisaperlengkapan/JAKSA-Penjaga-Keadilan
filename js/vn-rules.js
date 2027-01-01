@@ -2,9 +2,10 @@
  * (scripts/check-story.mjs), supaya simulasi dan permainan selalu menghitung dengan cara yang sama.
  *
  * Tiga indikator mengikuti doktrin Tri Krama Adhyaksa, dan masing-masing mengukur hal yang berbeda:
- *   Satya      kejujuran. Hanya bergerak bila kejujuran sungguh diuji.
- *   Adhi       kecakapan. Ketepatan dua puluh keputusan terakhir, jadi tidak disimpan tersendiri.
- *   Wicaksana  kebijaksanaan memakai kuasa. Hanya bergerak bila ada orang yang terkena akibatnya.
+ *   Satya      kesetiaan yang bersumber pada rasa jujur. Hanya bergerak bila kejujuran sungguh diuji.
+ *   Adhi       kesempurnaan dalam bertugas. Ketepatan dua puluh keputusan terakhir, jadi tidak disimpan.
+ *   Wicaksana  bijaksana dalam tutur kata dan tingkah laku, khususnya saat memakai kewenangan. Hanya
+ *              bergerak bila ada orang yang terkena akibatnya.
  * Ancaman adalah keadaan, bukan nilai: ia mengubah jalan cerita, tetapi tidak pernah mengurangi rapor. */
 (function () {
   'use strict';

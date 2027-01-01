@@ -1,3 +1,407 @@
+// =====================================================================
+// SAGA IV · DAHAN — bagian Mata Garuda (Akta 22)
+// Pengadaan kamera nasional; anggota BPK, anggota DPR, menteri; tiga lembaga penyidik.
+// =====================================================================
+
+@@CAST
+tirta | Tirta Kusnadar | TK | Ketua Komisi Pemberantasan Korupsi | Ketua KPK | #b7bfae | grey bald glasses suit | Berangkat kerja naik bus, dan hafal halte mana yang ada wartawannya.
+lukito | Lukito Wiryawan | LW | Anggota Badan Pemeriksa Keuangan | Anggota BPK | #b9b09a | suit grey glasses | Membaca daftar isi lebih dulu, dan tidak pernah membiarkan kursi miring.
+clara | Clara Anindita | CA | Anggota Dewan Perwakilan Rakyat Republik Indonesia | Anggota DPR | #d3a4a8 | long suit | Tiga juta pengikut, dan tidak pernah sakit sampai surat panggilannya datang.
+desmond | Desmond Arwanto | DA | Menteri Transformasi Digital | Menteri | #9db4c9 | suit short | Menyebut proyeknya "anak saya", dan percaya pada semua yang tampil di layar.
+@@END
+
+// ---------------------------------------------------------------------
+@@ACT 22 | Mata Garuda | Seratus dua puluh ribu kamera, dan satu yang menyala | Direktur Penyidikan · Madya Pati Jaksa · Kejaksaan Agung
+@jenjang dirdik
+// ---------------------------------------------------------------------
+
+@@CLUE b_enam_peti | Enam peti | Kamera pengawas nasional yang sudah dibayar lunas. Lima peti berisi batu yang dibungkus selimut, dan satu berisi kamera yang menyala sendiri.
+@@CLUE b_sprindik_dini | Surat perintah yang terlalu pagi | Bareskrim menyidik "temuan enam peti" sepuluh hari sebelum peti pertama dibuka.
+@@CLUE b_paragraf_hilang | Temuan keempat belas | Delapan halaman hilang dari laporan pemeriksaan BPK, sesudah Rp38,64 miliar masuk ke sebuah yayasan beasiswa.
+@@CLUE b_mata_balik | Empat ribu mata | Kamera yang sungguh-sungguh ada tidak dipasang di jalan. Ia dipasang di rumah hakim, wartawan, auditor, dan seorang penjahit di Rengasgede.
+
+@@NODE desmond | Menteri Desmond Arwanto | 4 | Membeli mata yang tidak pernah ada | ?b_enam_peti
+@@NODE lukito | Lukito Wiryawan | 5 | Menghapus satu temuan dari laporan negara | ?b_paragraf_hilang
+@@LINK lukito | desmond | Menghilangkan temuan tentang kamera | ?b_paragraf_hilang
+@@LINK panji | desmond | Menyidik peti sebelum petinya dibuka | ?b_sprindik_dini
+@@LINK kilatdata | desmond | Menampung gambar dari empat ribu kamera | ?b_mata_balik
+
+=== 4501 | Enam Peti
+@place Polres Watulawang · Gudang
+@time Tahun 18 · Bulan ke-4 · 21.30
+@bg night
+@focus Mengamankan barang bukti elektronik yang masih bekerja, dan pemeriksaan contoh secara serentak.
+@note Di kota perbatasan, Kapolres diminta meneken penerimaan enam peti kamera pengawas. Ia menolak sebelum petinya dibuka.
+@puzzle Untuk apa seseorang mengirim kamera yang menyala di dalam peti tertutup?
+narrator: Pesawat ke Watulawang terbang dua kali seminggu, kalau kabutnya mengizinkan. Kamu datang untuk menandatangani kerja sama penyidikan di perbatasan. Yang menjemputmu di landasan sudah menulis sesuatu di buku catatannya sebelum kamu sempat menyapa.
+sundari: Selamat datang di tempat yang ada di peta, Pak Direktur. Itu kabar baiknya. (menutup buku) Kabar buruknya, malam ini saya perlu saksi yang pangkatnya tinggi dan perutnya kuat.
+you: Hampir enam tahun, Bu Kapolres. Cara Ibu menyambut orang masih sama.
+sundari: Di sini tidak ada yang bisa dipindahkan ke tempat yang lebih jauh. Jadi orangnya jujur-jujur.
+narrator: Gudang Polres itu berdinding seng. Di tengahnya berjajar enam peti kayu, masing-masing sepanjang orang dewasa, dan kamu menyesal telah membandingkannya dengan apa. Di setiap sisi ada cap seekor burung bermata satu. MATA GARUDA.
+sundari: Kamera pengawas nasional. Seratus dua puluh ribu unit. Kenal wajah, kenal pelat nomor, katanya sebentar lagi kenal niat. Lima koma sembilan triliun. Jatah kami enam peti.
+sundari: Berita acara penerimaannya sudah jadi. "Lengkap dan berfungsi baik." Saya tinggal teken. Saya minta petinya dibuka dulu, dan saya dimarahi orang yang belum pernah melihat kabut. Katanya garansinya hangus.
+narrator: Ia menyerahkan linggis kepadamu, seperti orang menyerahkan mikrofon.
+narrator: Paku terakhir peti pertama lepas dengan bunyi panjang. Di dalamnya sebuah gulungan selimut tentara, sepanjang peti, diikat tali rafia di tiga tempat: di leher, di pinggang, di mata kaki. Selama beberapa detik tidak ada yang bernapas di gudang itu.
+sundari: (pelan) Jangan ada yang pegang dulu.
+narrator: Ia berlutut dan menekan gulungan itu dengan ujung pulpen. Keras. Sekali lagi. Lalu ia memotong talinya.
+sundari: Batu kali. (menelan ludah, menulis) Dibungkus supaya tidak berbunyi, dan ditimbang supaya pas. Ada orang yang duduk dan memikirkan itu. Saya lebih takut pada orang yang rapi daripada orang yang jahat, Pak.
+narrator: Peti kedua sama. Ketiga, keempat, kelima. Kalian sudah hampir tertawa karena lega ketika tutup peti keenam terangkat, dan sebuah titik merah menyala dari dalam gelap.
+narrator: Satu kamera. Sungguhan. Tanpa kabel, tergeletak di atas serutan kayu. Lensanya berputar dengan bunyi yang sangat halus, berhenti di wajah Sundari, lalu pindah ke wajahmu. Titik merahnya berubah hijau.
+sundari: Kenapa hijau?
+narrator: Kamu memiringkan kepala sedikit ke kiri. Lensa itu ikut ke kiri.
+? {D} Kamera itu sedang mengirim sesuatu kepada seseorang. Apa yang kamu lakukan?
+* [5 +b_enam_peti] Matikan sekarang juga, masukkan ke kantong bukti, lalu segel. Jangan sampai ia mengirim lebih banyak lagi.
+> Titik hijaunya padam. Begitu juga alamat yang sedang ditujunya. Di laboratorium tiga hari kemudian memorinya sudah kosong. Ia menghapus dirinya sendiri begitu kehilangan daya.
+! Mematikan perangkat mencegah isinya berubah, tetapi menghilangkan data yang hanya ada selama ia menyala. Mintalah pendapat ahli sebelum memilih.
+< sundari: Saya lebih suka dia mati. Tapi saya juga lebih suka tahu siapa yang tadi mengenali kita.
+* [10 w+1 t+2 +b_enam_peti] Biarkan menyala. Rekam dari sudut yang tidak ia lihat, dan minta ahli digital melacak ke mana gambarnya pergi.
+> Sundari bercerita panjang lebar tentang harga cabai ke arah lensa, supaya yang menonton tidak pergi. Dua jam kemudian ahlinya menelepon. Gambar itu tidak dikirim ke kementerian. Ia singgah dulu di sebuah alamat di Jakarta yang tidak ada di kontrak mana pun.
+! Perangkat yang masih menyala menyimpan keterangan yang hilang kalau dimatikan. Pengamatannya dilakukan ahli, dicatat waktunya, dan dituangkan dalam berita acara.
+< sundari: (ke arah lensa) Di sini keriting sudah delapan puluh ribu sekilo, Pak. Di tempat Bapak berapa?
+* [2 w-1 t+4 +b_enam_peti] Dekatkan wajahmu ke lensa itu. Sebutkan nama dan jabatanmu, dan katakan bahwa kamu akan datang.
+> Titik hijaunya berkedip dua kali, seperti orang mengangguk, lalu padam sendiri. Besok paginya kementerian sudah ditelepon seseorang yang bertanya siapa yang mengizinkan peti itu dibuka.
+! Memberi tahu pihak yang diselidiki sebelum bukti diamankan hanya memberi mereka waktu.
+< sundari: Yang barusan itu untuk menakuti dia, Pak, atau kita?
+@place Polres Watulawang · Ruang Kapolres
+@time Pukul 01.10
+narrator @sundari: Di ruangannya hanya ada satu pemanas, dan ia menggesernya ke arahmu. Telepon di meja tersambung ke kantor BPKP, tempat seseorang rupanya juga belum tidur.
+bonar @telepon: Kalau di tempat Ibu Sundari isinya batu, saya jadi ingin tahu isi yang lain, Pak. Semua kabupaten dan kota dapat. Lunas seratus persen, sebelum barangnya berangkat. Saya hitung dua kali, lalu saya masak mi.
+? {B} Lebih dari lima ratus daerah menerima peti yang sama. Bagaimana kamu membuktikannya sebelum semuanya sempat diganti?
+* [4 w-1] Surati semua bupati dan wali kota. Minta mereka melaporkan isi petinya dalam empat belas hari.
+> Dalam empat belas hari, 488 daerah menjawab "lengkap dan berfungsi baik", dengan kalimat yang sama sampai ke titik komanya. Di pasar elektronik, harga kamera bekas naik tiga kali lipat.
+! Meminta pihak yang meneken penerimaan untuk memeriksa dirinya sendiri hanya menghasilkan tanda tangan kedua. Dan pemberitahuan itu memberi waktu untuk menutupinya.
+< bonar @telepon: Kompak sekali ya, Pak. Saya sampai terharu.
+* [2 w-1 t+3] Umumkan temuan Watulawang besok pagi. Biar warga di semua kota memeriksa petinya sendiri.
+> Sore harinya tujuh gudang di tujuh kabupaten terbakar. Korsleting, kata berita acaranya. Salah satu gudang itu belum punya sambungan listrik.
+! Keterbukaan kepada publik penting pada waktunya. Mengumumkan temuan sebelum bukti lain diamankan mengundang penghilangan barang bukti.
+< sundari: Saya jadi kangen peti isi batu.
+* [10 w+1 +uji_petik] Pilih empat puluh daerah secara acak. Buka semuanya pada jam yang sama, bersama Kejari, Inspektorat Daerah, dan BPKP.
+> Selasa, pukul sepuluh tepat. Pukul sepuluh lewat seperempat Bonar berhenti mencoret dan meletakkan pulpennya. Tiga puluh enam daerah berisi batu. Tiga daerah tidak pernah menerima apa-apa. Satu daerah berisi beras, dan berasnya sudah habis dimakan.
+! Contoh yang dipilih acak dan diperiksa serentak mencegah barang dipinjam dari satu tempat ke tempat lain. Hasilnya dibuat berita acara di setiap lokasi.
+< bonar @telepon: Yang beras itu saya masukkan ke kolom apa, Pak? Tidak ada kolom beras.
+sundari: (mengantarmu ke pintu) Pak. Percontohan kamera yang pertama itu di Polres Waringin, enam belas tahun lalu. Dua puluh empat unit juga. Auditornya satu orang. Mbak Ajeng.
+sundari: Kita kira waktu itu mereka mencuri dua puluh empat kamera. (memandang kabut) Saya sekarang berpikir, itu latihan.
+
+=== 4502 | Tiga Surat Perintah
+@place Gedung KPK · Ruang Rapat Pimpinan
+@time Tahun 18 · Bulan ke-5
+@bg summit
+@focus Koordinasi dan supervisi ketika Kejaksaan, KPK, dan Polri menyidik perkara yang sama.
+@note Dalam satu minggu, tiga lembaga menerbitkan surat perintah penyidikan untuk kamera yang sama. Ketua KPK mengundang semuanya ke satu meja.
+narrator: Dalam satu minggu, tiga lembaga meneken surat perintah penyidikan untuk kamera yang sama. Itu jarang terjadi. Biasanya setiap lembaga menunggu lembaga lain meneken lebih dulu.
+narrator @tirta: Ketua KPK datang naik bus, dan menyebutkan nomor busnya. Ia membuka bekal nasi dan tempe dari kotak yang tutupnya retak. Wartawan di lobi tadi sempat memotret kotak itu.
+tirta: Maaf, saya makan sambil rapat. Kebiasaan orang miskin. (tersenyum) Jadi, satu bangkai, tiga burung pemakan bangkai. Siapa yang mau menjelaskannya kepada rakyat?
+narrator: Pintu terbuka. Yang masuk lebih dulu kopi, empat gelas di atas nampan karton, lalu orang yang membawanya.
+panji: Hitam, tanpa gula. (menaruh satu di depanmu) Apa kabar, Pak Direktur? Ibunda sehat? Lututnya yang kiri masih ngilu kalau hujan?
+narrator: Yang kiri. Kamu sendiri baru tahu soal lutut itu bulan lalu.
+you: Selamat, Pak Kabareskrim. Tiga bintang.
+panji: Berat di pundak, ringan di timbangan. (duduk) Saya tidak mau berebut. Usul saya sederhana. KPK memegang menterinya, Kejaksaan memegang administrasinya, kami memegang barang palsunya. Semua kebagian. Semua bisa pulang sore.
+tirta: Masuk akal.
+narrator: Memang masuk akal. Karena itu kamu tidak menyentuh kopinya.
+? {B} Dengan pembagian itu, tidak ada satu lembaga pun yang memegang gambar utuhnya. Apa jawabanmu?
+* [10 w+2 t+1 +perkara_satu] Satu perkara, satu daftar barang bukti, satu jadwal gelar. KPK menyupervisi, dan semua meneken siapa memegang apa.
+> Kesepakatannya dua halaman. Panji membacanya lama, terutama bagian daftar barang bukti. "Semua barang dicatat," ulangnya. "Termasuk yang sudah lebih dulu ada di kami?" Termasuk. Ia meneken paling akhir.
+! KPK berwenang mengoordinasikan dan menyupervisi instansi yang menangani perkara korupsi (UU 19/2019). Pembagian tugas yang tertulis mencegah perkara dipecah sampai tidak ada yang memegang kepalanya.
+< you: Bapak boleh memegang barangnya. Saya cuma ingin semua orang di meja ini tahu barang apa saja.
+* [5 w-1] Serahkan seluruhnya kepada KPK. Perkara ini menyangkut menteri, dan undang-undang mereka paling kuat.
+> Berkasmu berangkat dengan dua mobil. Selama tiga bulan jawabannya sama setiap kali ditanya: masih didalami. Sesudah kali kedua belas, berkas itu dikembalikan, lebih tipis daripada waktu berangkat.
+! KPK mengambil alih penyidikan karena alasan yang ditentukan undang-undang, bukan karena ditawari. Sampai itu terjadi, penyidik yang sudah bekerja tetap bertanggung jawab atas perkaranya.
+< tirta: Kami terima amanah ini. (menutup kotak bekalnya) Berat, tapi kami terima.
+* [2 w-2 t+3] Tolak pembagian apa pun. Kejaksaan yang membuka peti itu, jadi Kejaksaan yang meneruskannya sendirian.
+> Saksi yang sama dipanggil tiga lembaga pada hari yang sama. Ia datang ke ketiganya, dan memberi tiga cerita. Pengacaranya berterima kasih.
+! Penyidikan yang berjalan sendiri-sendiri atas perbuatan yang sama membuat keterangan saksi saling bertentangan dan mudah diserang di sidang.
+< panji: Semangatnya bagus. Saya dulu juga begitu.
+narrator: Notulis membagikan salinan tiga surat perintah itu. Kamu membaca milik sendiri, milik KPK, lalu milik Bareskrim, dan jarimu berhenti di baris terakhir.
+narrator: "Berdasarkan temuan enam peti tanpa isi di Polres Watulawang." Diteken tanggal dua. Kamu dan Sundari membuka peti itu tanggal dua belas.
+panji: (memperhatikan jarimu) Ada yang salah ketik, Pak?
+? {K} Bareskrim sudah menyidik isi peti itu sepuluh hari sebelum ada yang membukanya. Apa yang kamu lakukan dengan surat itu?
+* [4 t+3 +b_sprindik_dini] Tunjukkan tanggalnya kepada semua orang di meja itu, dan tanyakan dari mana ia tahu.
+> "Astaga." Ia memanggil ajudannya. Surat itu dibetulkan di depan semua orang, diparaf, lalu diganti. Yang lama masuk ke saku ajudannya, dan kamu tinggal memegang ingatanmu sendiri.
+! Kejanggalan yang diungkap sebelum dokumennya diamankan memberi kesempatan untuk memperbaikinya. Amankan dulu, baru bertanya.
+< panji: Sekretaris saya masih muda. Jangan dimarahi, ya.
+* [2 s-1] Kembalikan suratnya tanpa komentar. Kerja sama yang baru diteken bisa bubar kalau soal kecil dibesarkan.
+> Seminggu kemudian lampiran resminya dikirim. Tanggalnya dua belas. Di seluruh negeri, hanya kamu yang ingat pernah ada tanggal dua.
+! Menjaga hubungan antarlembaga itu perlu, tetapi bukan dengan mendiamkan kejanggalan pada dokumen resmi.
+< panji: Terima kasih. Bapak memang tahu mana yang penting.
+* [10 s+1 +b_sprindik_dini] Jangan bilang apa-apa. Minta ketiga salinan dilegalisasi sekarang juga, supaya sama kuatnya sebagai lampiran kesepakatan.
+> Tiga surat, tiga cap, tiga paraf. Tanggal dua tetap tanggal dua. Panji mengembalikan pulpen notulis dengan kedua tangan. "Bapak dari dulu begitu," katanya. "Tidak pernah bertanya. Cuma menyimpan."
+! Dokumen yang janggal lebih berguna bila diamankan dulu dalam bentuk yang sah. Penjelasan bisa berubah. Salinan yang sudah dilegalisasi tidak.
+< you: Kebiasaan, Pak. Saya dibesarkan orang yang menyimpan semua benang sisa.
+narrator @tirta: Di lobi, Tirta menyusulmu sambil membawa kotak bekalnya. Ia menunggu sampai wartawan terakhir lewat.
+tirta: Kalau ada yang mau dibicarakan tentang Pak Menteri, ke rumah saya saja, Pak Direktur. Jangan ke kantor. Di kantor terlalu banyak telinga.
+
+=== 4503 | Temuan Keempat Belas
+@place Gedung Bundar · Ruang Analisis
+@time Tahun 18 · Bulan ke-7
+@bg archive
+@focus Laporan hasil pemeriksaan BPK, penghitungan oleh BPKP, dan pelindungan bagi auditor yang mau bersaksi.
+@note BPK sudah memeriksa pengadaan ini tahun lalu. Laporannya memuat tiga belas temuan kecil. Daftar isinya menyebut empat belas.
+@puzzle Berapa harga sebuah paragraf?
+narrator @bonar: Bonar datang membawa dua koper. Yang satu berisi kertas kerja. Yang satu lagi mi instan.
+bonar: BPK sudah memeriksa proyek ini tahun lalu, Pak. Tiga belas temuan, kecil-kecil semua. Lampu kantor. Uang makan. Satu dispenser. (membuka halaman pertama) Coba Bapak baca daftar isinya.
+narrator: Daftar isi itu menyebut empat belas temuan. Sesudah halaman 88, laporan itu langsung meloncat ke halaman 97.
+maya: Delapan halaman dicabut, dan daftar isinya lupa dibetulkan.
+bonar: Daftar isi dibuat mesin, Bu. Yang mencabut halaman itu tangan. (memelankan suara) Saya punya bekas junior di sana. Katanya ada tarifnya. Dua persen dari yang dihilangkan. Dibayar sesudah naskah ketua tim selesai, sebelum naskah berikutnya dicetak. Lewat beasiswa, supaya sopan.
+ratna: Yayasan Beasiswa Cakrawala. (memutar layarnya) Empat donasi besar dalam satu bulan. Semuanya terdengar sangat mendidik.
+?? Donasi mana yang membeli hilangnya temuan keempat belas?
+# Dana masuk ke Yayasan Beasiswa Cakrawala · Februari
+| Tanggal | Jumlah | Keterangan |
+| 9 Februari | Rp38,64 miliar | Beasiswa gelombang I |
+| 14 Februari | Rp46,36 miliar | Beasiswa gelombang II |
+| 17 Februari | Rp38,64 miliar | Beasiswa gelombang III |
+| 24 Februari | Rp7,72 miliar | Beasiswa gelombang IV |
+% Naskah ketua tim dicetak 11 Februari: empat belas temuan, nilainya Rp2.318 miliar. Naskah berikutnya dicetak 19 Februari: tiga belas temuan, nilainya Rp386 miliar. Tarifnya 2 persen dari nilai yang dihilangkan.
+~ Hitung dulu berapa nilai yang hilang di antara dua naskah itu, lalu ambil dua persennya. Sesudah itu baru lihat tanggalnya.
+* [4] 14 Februari, Rp46,36 miliar. Jumlahnya paling besar, dan tanggalnya pas di antara dua naskah.
+> Ratna mengalikan dengan pensil, lalu menggeser kertasnya kepadamu. Dua persen dari seluruh laporan, bukan dari yang dihilangkan. "Ini juga membeli sesuatu," katanya. "Tapi bukan yang ini."
+! Rp46,36 miliar adalah 2 persen dari Rp2.318 miliar, nilai semua temuan. Yang dihilangkan hanya Rp2.318 miliar dikurangi Rp386 miliar, yaitu Rp1.932 miliar; dua persennya Rp38,64 miliar.
+* [10 +b_paragraf_hilang] 17 Februari, Rp38,64 miliar. Jumlahnya dua persen dari yang hilang, dan tanggalnya jatuh di antara dua naskah.
+> Ratna melingkarinya sekali. Maya tidak ikut lega. Ia menunjuk baris pertama. "Yang tanggal sembilan jumlahnya sama persis, Pak. Berarti ada laporan lain yang juga kehilangan halaman."
+! Selisih dua naskah Rp1.932 miliar, dan 2 persennya Rp38,64 miliar. Dua donasi berjumlah sama, tetapi hanya yang tanggal 17 jatuh sesudah naskah 11 Februari dan sebelum naskah 19 Februari.
+* [5] 9 Februari, Rp38,64 miliar. Orang hati-hati membayar lebih dulu, baru barangnya dikirim.
+> Jumlahnya benar. Tanggalnya belum. Pada tanggal sembilan, temuan keempat belas belum selesai ditulis, dan tidak ada yang mau membeli paragraf yang belum ia baca.
+! Dua persen dari Rp1.932 miliar memang Rp38,64 miliar. Tetapi naskah yang memuat temuan itu baru dicetak 11 Februari, jadi pembayarannya yang tanggal 17.
+* [1] 24 Februari, Rp7,72 miliar. Uang jasa biasanya dibayar sesudah laporan akhirnya terbit.
+> "Ini tarif untuk yang tidak dihapus," kata Ratna. Ia mengatakannya tanpa tertawa.
+! Rp7,72 miliar adalah 2 persen dari Rp386 miliar, yaitu temuan yang tetap ada. Yang dicari 2 persen dari yang hilang, Rp1.932 miliar: Rp38,64 miliar.
+narrator: Di halaman terakhir laporan itu ada satu tanda tangan, tegak dan sangat rapi. Lukito Wiryawan, Anggota Badan Pemeriksa Keuangan. Orang yang seharusnya paling akhir meloloskan uang yang hilang.
+bonar: Junior saya mau bicara. Umurnya dua puluh enam. Ia yang mengetik delapan halaman itu. (melepas kacamatanya) Dia minta satu hal, Pak. Namanya jangan pernah ditulis.
+narrator @bonar: Ia membersihkan kacamata itu lama sekali, padahal kacanya sudah bersih.
+bonar: Saya tidak mau suatu malam menerima pesan dari nomor anak itu, yang isinya "saya sehat".
+? {A} Saksi itu takut, dan ia benar untuk takut. Apa yang kamu janjikan?
+* [2 s-4 +auditor_dijanjikan] Namanya tidak akan muncul di mana pun, sampai kapan pun. Yang penting sekarang ia mau bicara.
+> Ia bicara tiga jam. Empat bulan kemudian pengacara membuka daftar saksi di sidang terbuka, seperti yang memang menjadi haknya. Junior Bonar menutup teleponnya hari itu dan tidak pernah memasangnya lagi.
+! Jaksa tidak boleh menjanjikan yang tidak bisa ia penuhi. Terdakwa berhak mengetahui dan membantah keterangan yang dipakai melawannya; yang bisa diberikan adalah pelindungan menurut undang-undang.
+< bonar: Dia bertanya kepada saya apakah Bapak orang yang bisa dipercaya. Saya jawab ya.
+* [5 w-1] Tidak usah memakai dia. Daftar isi dan catatan bank itu sudah cukup membawa kita ke sana.
+> Bonar mengangguk cepat, lega sekali. Di sidang nanti, lawanmu akan bertanya siapa yang pernah melihat delapan halaman itu. Kamu akan punya mesin, dan tidak punya orang.
+! Melindungi saksi dengan tidak memakainya itu pilihan yang manusiawi, tetapi bisa meninggalkan lubang dalam pembuktian. Pelindungan resmi membuka jalan tengah.
+< bonar: Saya sampaikan. Dia pasti tidur malam ini.
+* [10 s+3 w+2 +auditor_dilindungi] Katakan batasnya terus terang: pembela kelak berhak tahu siapa dia. Karena itu, urus pelindungan LPSK dulu, baru keterangannya.
+> Ia berpikir semalam. Paginya ia datang sendiri, membawa delapan halaman yang dulu ia cetak dua kali. "Saya lebih takut pada orang yang bilang semuanya aman," katanya kepada Maya.
+! Pelindungan identitas dan keamanan saksi diatur UU 31/2014 dan dimintakan kepada LPSK. Saksi yang tahu batas pelindungannya lebih kuat daripada saksi yang dijanjikan semuanya.
+< you: Kalau saya bilang tidak akan ada yang tahu, saya berbohong. Kalau saya bilang ada yang menjaga, itu bisa saya teken.
+
+=== 4504 | Roh yang Hafal Undang-Undang
+@place Gedung Bundar · Ruang Pemeriksaan
+@time Tahun 18 · Bulan ke-9 · 19.20
+@bg agung
+@focus Pemeriksaan tersangka yang sakit, dan izin memeriksa anggota DPR serta anggota BPK.
+@note Clara Anindita, anggota DPR yang menambahkan anggaran kamera pada rapat terakhir, datang memenuhi panggilan. Ia ditemani pengacara, asisten, dan dua orang yang merekam.
+narrator @clara: Dua pertanyaan pertama ia jawab dengan senyum yang sama persis dengan fotonya di baliho. Yang ketiga: siapa yang menyuruhnya menambahkan Rp5,9 triliun pada pukul sebelas malam. Ia berhenti berkedip.
+narrator: Kepalanya jatuh ke belakang, pelan sekali, sampai tenggorokannya menghadap lampu. Tangannya mencengkeram meja. Lalu sesuatu berbicara dari dalam tenggorokan itu, dan itu bukan suaranya.
+clara: (berat, serak, seperti laki-laki yang sangat tua) Anak ini tidak tahu apa-apa.
+andi: (berbisik) Pak.
+clara: (matanya tinggal putih) Kalian membangunkan yang sudah tidur. Di kursi itu dulu ada yang mati.
+narrator: Kursi yang dimaksud kursi Andi. Andi berdiri dengan sangat sopan.
+narrator: Pengacara Clara sudah menelepon ambulans. Kamu melihat jam panggilannya di layar ponsel: 19.14. Sekarang pukul 19.20, dan kliennya baru kesurupan satu menit.
+clara: (menggeram) Anak ini dilindungi Pasal 245. Pemanggilan anggota dewan harus dengan persetujuan tertulis Presiden. Tunda sampai masa sidang berikutnya!
+narrator: Ruangan itu hening. Bahkan pendingin udaranya terasa berhenti untuk berpikir.
+you: Mbah dulu kuliah hukum di mana?
+? {H} Roh itu belum mau pergi, dan dua ponsel masih merekam. Apa yang kamu lakukan?
+* [5 w-1] Teruskan pemeriksaannya kepada roh itu. Ia kelihatannya lebih terbuka daripada pemilik badannya.
+> Roh itu menjawab empat pertanyaan dan menyebut dua nama. Besok paginya seluruh negeri menonton jaksa memeriksa makhluk halus. Berita acaranya tidak bisa ditandatangani siapa pun.
+! Keterangan tersangka hanya sah bila diberikan dengan sadar dan bebas. Ucapan dalam keadaan terganggu, sungguhan atau pura-pura, tidak dipakai.
+< andi: Di kolom pekerjaan saya tulis apa, Pak?
+* [10 w+2 +clara_diperiksa_dokter] Hentikan, catat jamnya, dan panggil dokter yang tidak dipilih siapa pun di ruangan ini. Lanjut setelah ia dinyatakan sehat.
+> Dokter itu memeriksa dua puluh menit. Nadinya tenang, pupilnya wajar. Waktu telapak kakinya disentuh, rohnya tertawa. Pemeriksaan dijadwalkan ulang hari Senin, dan kali ini surat dokternya sudah ada di berkas.
+! Tersangka yang sakit tidak diperiksa sampai ia sehat, dan yang menentukan sehat atau sakit adalah dokter. Mencatat jam serta keadaannya melindungi kedua belah pihak.
+< maya: (membaca surat dokter) "Sehat." (membalik kertasnya) Yang satunya lagi juga sehat, kata dokternya.
+* [2 s-1 w-3] Rekam juga, lalu biarkan rekamannya sampai ke wartawan. Biar rakyat yang menilai sendiri.
+> Videonya ditonton sebelas juta kali. Pada hari ketiga orang berhenti tertawa dan mulai bertanya siapa yang membocorkan rekaman dari ruang pemeriksaan. Jawabannya ada di sudut gambar: jam dinding Gedung Bundar.
+! Mempermalukan tersangka bukan bagian dari penyidikan. Membocorkan isi pemeriksaan melanggar kerahasiaan, dan memberi pembela alasan yang baik.
+< clara: (di tayangan malam itu, dengan suara sendiri) Saya korban.
+narrator @clara: Petugas ambulans mendudukkannya. Ketika tandunya lewat di sebelahmu, tangan Clara tiba-tiba memegang lengan bajumu. Dingin. Kali ini suaranya sendiri, dan bibirnya hampir tidak bergerak.
+clara: Tolong, Pak. Kursi saya nomor sembilan. (matanya tetap terpejam) Yang kesebelas belum datang.
+narrator: Ia dibawa keluar. Lampu kamera menyambutnya di lobi, dan di bawah lampu itu ia pingsan dengan sangat indah.
+@place Kejaksaan Agung · Ruang Jaksa Agung
+@time Keesokan paginya
+narrator @arief: Jaksa Agung Arief tidak bertanya soal roh. Ia menaruh dua map kosong di depanmu, seperti dosen membagikan kertas ujian.
+arief: Dua nama. Satu anggota BPK, satu anggota DPR. Orang mengira pintunya sama. (menyandarkan punggung) Coba.
+? {K} Surat apa yang harus ada sebelum masing-masing diperiksa sebagai tersangka?
+* [5] Untuk keduanya, persetujuan tertulis Presiden. Lebih baik terlalu sopan daripada dipersoalkan kelak.
+> Arief mencoret separuh jawabanmu dengan pensil. "Terlalu sopan juga salah," katanya. "Untuk yang satu ini, undang-undang sengaja tidak menyuruhmu mengetuk."
+! Persetujuan Presiden untuk memeriksa anggota DPR tidak diperlukan bila ia disangka melakukan tindak pidana khusus, termasuk korupsi (Pasal 245 UU MD3). Untuk anggota BPK, persetujuan itu wajib.
+< you: Jadi roh itu hanya hafal separuh pasalnya, Pak.
+* [10 s+1] Lukito: persetujuan tertulis Presiden, lalu perintah Jaksa Agung. Clara: cukup surat panggilan, karena ini perkara korupsi.
+> Arief menulis dua nomor surat dengan pulpennya sendiri. Sebelas hari kemudian map Lukito kembali dari Istana. Di dalamnya ada satu tanda tangan dan tidak ada satu pertanyaan pun.
+! Anggota BPK diperiksa dengan perintah Jaksa Agung sesudah ada persetujuan tertulis Presiden (Pasal 24 UU 15/2006). Untuk anggota DPR, syarat itu tidak berlaku bila ia disangka melakukan tindak pidana khusus (Pasal 245 UU MD3).
+< arief: Beliau cuma bertanya apakah saya yakin. Saya jawab, saya membaca semua berita acaramu.
+* [2 s-2] Tidak perlu surat untuk siapa pun. Semua orang sama di depan hukum, dan menunggu hanya memberi mereka waktu.
+> Arief menutup kedua map itu dan mengembalikannya kepadamu. "Ulang," katanya. Kamu mengulangnya tiga kali sebelum jam makan siang. Pada yang ketiga ia baru mengambil pulpen.
+! Kesamaan di depan hukum tidak menghapus syarat prosedur yang ditetapkan undang-undang. Pemeriksaan tanpa persetujuan yang diwajibkan akan dibatalkan di praperadilan.
+< arief: Semangat itu bukan nomor surat, Direktur.
+
+=== 4505 | Harga Sebuah Paragraf
+@place Pengadilan Negeri di Ibu Kota · Ruang Sidang Praperadilan
+@time Tahun 18 · Bulan ke-11
+@bg court
+@focus Praperadilan atas penetapan tersangka: yang diuji sah tidaknya prosedur dan kecukupan alat bukti.
+@note Lukito Wiryawan menggugat penetapannya sebagai tersangka. Ia datang tanpa pengacara, dan meminta izin berbicara sendiri.
+@debat lukito | hakim praperadilan | lukito_gugur
+narrator @lukito: Ia membawa satu map tipis. Sebelum duduk, ia menggeser kursinya dua sentimeter supaya sejajar dengan meja, lalu menggeser kursimu juga.
+lukito: Yang Mulia, tiga puluh satu tahun saya menghitung uang negara. Negara ini tidak rugi sebelum lembaga saya berkata rugi. Itu bukan kesombongan, itu undang-undang. Dan laporan saya berkata wajar. Jadi, apa yang sebetulnya dicuri?
+?d [Siapa yang berhak berkata rugi] Ia berlindung di balik kewenangan lembaganya. Apa tanggapanmu?
+~ siasat: Hakim atas perbuatan sendiri | Ia memakai wibawa lembaganya untuk menilai perbuatannya sendiri. Pisahkan orangnya dari lembaganya, jangan menyerang keduanya.
+* [5 #hukum] Jelaskan bahwa kerugian negara juga boleh dihitung lembaga lain, misalnya BPKP, dan hakimlah yang akhirnya menilai.
+> Hakim mengangguk, lalu mengingatkan bahwa hari ini bukan sidang tentang jumlah kerugian. Jawabanmu benar, untuk sidang yang lain.
+! Praperadilan menguji prosedur dan kecukupan bukti permulaan. Siapa yang menghitung kerugian dibuktikan nanti di pokok perkara.
+< lukito: Saya senang kita sepakat bahwa itu urusan lain kali.
+* [10 #logika] Lembaga Bapak belum berkata apa-apa. Yang berkata wajar adalah laporan yang kehilangan delapan halaman. Hari ini kita membicarakan delapan halaman itu.
+> Hakim membuka laporan itu sendiri. Delapan puluh delapan. Sembilan puluh tujuh. Ia membaliknya dua kali, seperti orang yang mencari kacamata di tempat yang sama.
+! Persoalannya bukan kewenangan BPK, melainkan apakah ada bukti permulaan bahwa seseorang mengubah laporannya. Memisahkan lembaga dari perbuatan anggotanya membuat bantahan pertamanya kehilangan pijakan.
+< lukito: (meluruskan pulpennya) Halaman yang hilang. Saya dengar.
+* [2 w-2 #gertak] Katakan bahwa lembaga itu sudah lama menjadi pasar, dan semua orang di ruangan ini tahu.
+> Dua auditor muda di bangku pengunjung menunduk. Mereka tidak menjual apa-apa. Salah satunya keluar sebelum sidang selesai.
+! Menyamaratakan satu lembaga menyakiti orang yang bekerja jujur di dalamnya, termasuk yang mungkin akan menjadi saksimu.
+< lukito: Dicatat, Yang Mulia. Penyidik menghina sembilan ribu pegawai saya.
+lukito: Kalau begitu, soal prosedur. Saya dijemput pukul enam pagi, di depan cucu saya. Undang-undang mensyaratkan dua lembar kertas untuk menyentuh orang seperti saya. (membuka tangan) Saya ingin melihat keduanya.
+?db 2 [Dua lembar kertas] Ia yakin salah satunya tidak ada. Dua bukti mana yang kamu serahkan?
+~ siasat: Menagih yang ia kira tidak ada | Ia hafal syaratnya dan berharap kamu lupa salah satu. Jawab persis yang ia minta, tanpa tambahan.
+# Yang diminta undang-undang, bukan yang terdengar paling meyakinkan.
+= surat-tugas | Persetujuan tertulis Presiden | Bernomor dan bertanggal, terbit lima hari sebelum penjemputan. | ya | Ini syarat pertama untuk memeriksa anggota BPK.
+= podium | Pernyataan pers bersama | "Seluruh langkah sudah dikoordinasikan dengan pihak terkait." | tidak | Koordinasi bukan persetujuan. Hakim tidak menilai siaran pers.
+= dokumen-niat | Perintah Jaksa Agung | Diteken sehari sesudah persetujuan Presiden terbit. | ya | Ini syarat kedua, dan urutannya benar.
+= foto-lapangan | Foto penjemputan | Tanpa borgol. Seorang petugas menutupi pandangan anak kecil di teras. | tidak | Cara yang baik, tetapi bukan dasar hukumnya.
+= amplop | Surat panggilan kedua | Diterima staf rumah tangga, tanpa tanda terima. | tidak | Malah mengundang pertanyaan baru.
+~ Pasal yang ia kutip menyebut dua jabatan. Cari dua surat dari dua jabatan itu.
+* [10] Persetujuan dari Istana, lalu perintah dari atasanmu. Tanggalnya berurutan.
+> Hakim mencocokkan dua tanggal itu dengan jam penjemputan. Lukito ikut mencondongkan badan, membaca nomor suratnya dari jauh, dan mengangguk kecil. Ia menghargai dokumen yang rapi, termasuk yang menjeratnya.
+! Persetujuan tertulis Presiden lebih dulu, kemudian perintah Jaksa Agung, baru tindakan terhadap anggota BPK (Pasal 24 UU 15/2006). Urutan yang benar menutup keberatan prosedur.
+< lukito: Lengkap. (hampir kagum) Jarang ada yang lengkap.
+* [5] Satu surat benar. Yang satu lagi tidak ia minta.
+> Hakim menerima satu dan menyisihkan yang lain. Kamu meminta waktu, dan Maya menemukan lembar yang kedua di map yang sama. Sidang menunggu empat menit yang terasa sangat panjang.
+! Jawablah syarat undang-undang dengan dokumen yang disebut undang-undang. Bahan lain, sebagus apa pun, mengaburkan jawaban.
+< lukito: Saya tidak terburu-buru. Saya sedang diliburkan.
+* [2] Dua-duanya bagus untuk dinding, bukan untuk pasal yang ia kutip.
+> Hakim membaca keduanya, lalu menatapmu. "Saya menunggu, Saudara Termohon." Lukito menunduk sopan supaya tidak terlihat tersenyum.
+! Yang diuji adalah ada tidaknya persetujuan dan perintah itu. Kesan baik tidak menggantikannya.
+< lukito: Saya punya foto yang lebih bagus di rumah.
+lukito: Baik. Saya jelaskan pekerjaan saya saja. Setiap laporan disunting, Yang Mulia. Setiap hari. Saya memperbaiki kalimat, saya membuang yang lemah. Sejak kapan menyunting menjadi kejahatan?
+?d [Hanya menyunting] Ia memilih kata kerja yang paling jinak. Apa jawabanmu?
+~ siasat: Kata kerja yang jinak | "Menghilangkan" berubah menjadi "menyunting". Jangan berdebat soal istilahnya. Tunjukkan berapa berat yang ikut terbuang.
+* [10 #bukti] Penyunting memperbaiki kalimat. Yang ini membuang Rp1.932 miliar, dan lupa bahwa daftar isinya masih menghitung sampai empat belas.
+> Di bangku pengunjung, seseorang tertawa pendek lalu menutup mulutnya. Hakim menulis angka itu di tepi kertas dan menggarisbawahinya dua kali.
+! Bandingkan naskah sebelum dan sesudah, lalu sebut akibatnya dengan angka. Dua naskah yang berbeda adalah bukti yang tidak perlu dibujuk.
+< lukito: Mesin itu memang tidak punya perasaan.
+* [5 #tanya] Tanyakan siapa yang memintanya menyunting, dan kapan permintaan itu datang.
+> "Tidak ada yang meminta. Saya yang rajin," jawabnya tenang. Kamu tahu itu bohong, dan kamu belum menaruh apa pun di meja untuk menunjukkannya.
+! Pertanyaan terbuka memberi lawan yang siap kesempatan membangun cerita. Dahulukan bukti, baru bertanya.
+< lukito: Ada pertanyaan lain?
+* [2 #rasa] Katakan bahwa di Watulawang orang membuka peti berisi batu, sementara ia duduk memperbaiki kalimat.
+> Gambar itu kuat, dan hakim ini sudah melihat banyak gambar yang kuat. Ia bertanya apa hubungannya dengan halaman 89. Kamu harus mulai dari awal.
+! Akibat bagi rakyat layak disampaikan di pokok perkara. Di praperadilan, hakim menunggu kaitan antara orang ini dan perbuatannya.
+< hakim: Saudara Termohon, halaman 89.
+lukito: Halaman 89. Baiklah. Temuan itu lemah, Yang Mulia. Saya tidak pernah melihat naskah yang empat belas itu. Yang sampai di meja saya sudah tiga belas. Saya membaca, saya meneken, selesai. Lagi pula delapan halaman itu isinya pengulangan. Kalau ada yang tercecer, tanyakan kepada mesin fotokopi.
+?dc [Temukan celahnya] Ia menjawab lancar, mungkin terlalu lancar. Kalimat mana yang membongkarnya?
+~ siasat: Saksi yang terlalu tahu | Ia ingin berada jauh dari halaman itu, dan sekaligus ingin meremehkan isinya. Orang tidak bisa melakukan keduanya.
+* [5] Yang sampai di meja saya sudah tiga belas.
+> "Betul," katanya. "Periksa buku ekspedisi saya." Buku itu memang mencatat tiga belas. Ia yang mengisinya sendiri.
+! Kalimat ini baru berguna kalau dihadapkan dengan kalimatnya yang lain. Cari pernyataan yang tidak mungkin benar bersamaan dengan ini.
+< lukito: Tulisan tangan saya rapi. Bapak pasti suka.
+* [2] Kalau ada yang tercecer, tanyakan kepada mesin fotokopi.
+> Mesin fotokopi itu sudah diperiksa Maya bulan lalu. Ia tidak bersalah. Kamu kehilangan satu menit untuk membelanya.
+! Ini ejekan, bukan keterangan. Dengarkan apa yang ia ketahui, bukan apa yang ia tertawakan.
+< maya: (berbisik) Mesinnya bersih, Pak.
+* [10] Delapan halaman itu isinya pengulangan.
+> Hakim berhenti menulis. Ia membaca ulang catatannya ke atas, sampai pada kalimat "tidak pernah melihat". Lalu ke bawah lagi. Lukito meluruskan map yang sudah lurus.
+! Ia mengaku tidak pernah melihat naskah itu, lalu menilai isinya. Dua pernyataan yang tidak bisa benar bersamaan lebih kuat daripada tuduhan apa pun.
+< you: Kalau Bapak tidak pernah melihatnya, Pak Lukito, dari mana Bapak tahu isinya pengulangan?
+lukito: (minum seteguk air) Uangnya, kalau begitu. Saya tidak menerima satu rupiah pun. Rekening saya terbuka. Yang menerima yayasan beasiswa. Anak-anak yang tidak mampu, Yang Mulia. Penyidik mau mengadili anak-anak itu?
+?d [Anak-anak itu] Ia berdiri di belakang anak-anak yang tidak ada di ruangan ini. Apa jawabanmu?
+~ siasat: Berlindung di balik anak kecil | Siapa pun yang menyerang yayasan itu akan terdengar memusuhi beasiswa. Jadi jangan diserang. Mintalah ia memperkenalkan anak-anaknya.
+* [2 #gertak] Sebut yayasan itu mesin cuci uang, dan minta semua pengurusnya diperiksa hari ini.
+> "Ibu-ibu pengurusnya sedang membagikan seragam," kata Lukito sedih. Besok paginya foto seragam itu ada di semua koran, dan fotomu di sebelahnya.
+! Tuduhan pencucian uang perlu dibuktikan dengan alirannya. Menyebutnya di praperadilan tanpa menaruh buktinya hanya memberi lawan panggung.
+< lukito: Kalau saya boleh, saya ingin kembali ke soal anak-anak.
+* [5 #bukti] Bacakan aliran dananya, dari rekanan kementerian sampai ke rekening yayasan.
+> Hakim mengikuti angkanya dengan pensil. Semua cocok. Yang belum terjawab hanya satu: apa hubungannya dengan orang yang duduk di kursi Pemohon?
+! Aliran dana itu perlu, tetapi berhenti di yayasan. Tunjukkan siapa yang menikmatinya.
+< lukito: Terima kasih sudah membantu anak-anak itu dikenal orang.
+* [10 #tanya] Berapa anak yang sudah menerima beasiswa itu, Pak? Sebutkan satu nama saja.
+> "Ratusan." Satu saja, Pak. Ia menyebut satu nama. Maya membuka daftar penerimanya, dan nama itu memang ada. Program sarjana hukum, lunas empat tahun. Tanggal lahirnya membuat penerimanya berumur lima. Ia menonton penjemputan itu dari teras.
+! Meminta rincian yang sederhana membuat cerita yang indah harus menyentuh tanah. Manfaat yang dinikmati keluarga pejabat adalah petunjuk bagi unsur menerima.
+< lukito: (lama) Ia anak yang cerdas.
+lukito: (melepas kacamatanya) Saya beri tahu sesuatu, Yang Mulia, sebagai orang yang sudah tua. Kalau paragraf saya dihitung, paragraf semua orang harus dihitung. Laporan tentang Kejaksaan juga lewat meja saya. Saya menyunting yang itu juga. (menoleh kepadamu) Masih mau diteruskan?
+?d [Paragraf milikmu] Semua orang di ruangan itu menoleh. Apa jawabanmu?
+~ siasat: Kalau saya tenggelam, kita tenggelam | Ia menawarkan diam dengan imbalan diam. Yang bisa mematahkannya hanya orang yang tidak keberatan dihitung.
+* [5 #tunda] Itu perkara lain, Yang Mulia. Permohonan hari ini hanya tentang penetapan tersangka Saudara Lukito.
+> Hakim setuju, dan secara hukum itu memang tepat. Tetapi selama sisa sidang, mata pengunjung tidak lagi memandang Lukito. Mereka memandangmu.
+! Membatasi pemeriksaan pada pokok permohonan itu benar. Hanya saja ancaman yang dijawab dengan "lain kali" terdengar seperti ancaman yang mengena.
+< lukito: Lain kali. (memakai kacamatanya lagi) Bapak belajar cepat.
+* [1 s-2 #gertak] Ancaman terhadap penyidik adalah tindak pidana. Minta ia ditahan sekarang juga atas ucapannya.
+> Hakim menolak dalam satu kalimat. Ucapan itu kini tercatat dua kali: sekali sebagai ancaman Lukito, dan sekali sebagai pertanyaan yang tidak kamu jawab.
+! Kemarahan yang tepat pada waktunya pun tidak menjawab pokoknya. Orang akan bertanya mengapa kamu tidak membantah isinya.
+< hakim: Saudara Termohon belum menjawab pertanyaannya.
+* [10 s+2 #akui] Hitung, Pak. Mulai dari laporan tentang kantor saya. Kalau nama saya ada di sana, sebut yang pertama.
+> Tidak ada yang bergerak. Hakim mencatat permintaan itu kata demi kata, lalu bertanya kepada Lukito apakah ia mau memulainya sekarang. Untuk pertama kalinya pagi itu, Lukito tidak membetulkan letak apa pun.
+! Ancaman membuka aib hanya bekerja pada orang yang ingin menutupnya. Meminta agar semuanya dihitung, termasuk lembaga sendiri, adalah arti akuntabel yang sebenarnya.
+< you: Bapak saya pernah dipenjara karena satu tanda tangan. Di keluarga kami tidak ada yang takut dihitung.
+narrator [?lukito_gugur]: Putusannya dibacakan sore itu. Permohonan ditolak. Penetapan tersangkanya sah. Lukito Wiryawan berdiri, merapikan kursinya, lalu kursimu, dan mengulurkan kedua pergelangan tangannya sebelum diminta.
+narrator [!lukito_gugur]: Putusannya dibacakan sore itu. Permohonan dikabulkan sebagian. Kamu boleh menetapkannya lagi sesudah buktinya dilengkapi, dan kamu melakukannya sembilan belas hari kemudian. Selama sembilan belas hari itu, tiga orang di kementerian lupa pernah bertemu dengannya.
+@place Pengadilan Negeri di Ibu Kota · Lorong Tahanan
+@time Menjelang magrib
+narrator @lukito: Di lorong yang menuju ruang tahanan, ia berhenti di sampingmu. Petugas membiarkannya sebentar.
+lukito: Yang membeli paragraf itu bukan menterinya, Pak Direktur. Kasihan orang itu. Ia sungguh-sungguh percaya kameranya ada.
+lukito: Kursi saya nomor empat. (meluruskan borgolnya) Ada orang yang menata kartu namanya setiap kali. Ia tidak pernah ikut makan. Ia menuangkan kopi.
+
+=== 4506 | Yang Melihat Balik
+@place Pusat Kendali Mata Garuda · Ruang Layar
+@time Tahun 19 · Bulan ke-2 · 22.40
+@bg server
+@focus Penyitaan bukti elektronik, pelindungan data pribadi, dan kuasa yang terlalu besar untuk dipegang satu orang.
+@note Dengan izin pengadilan, timmu menggeledah pusat kendali kamera nasional. Menteri Desmond Arwanto datang sendiri untuk memamerkannya.
+@puzzle Kalau seratus enam belas ribu kamera tidak ada, apa yang selama ini ditonton seorang menteri?
+narrator @desmond: Ia sendiri yang membukakan pintunya. Jaketnya bertulisan MATA GARUDA, dan ia tampak seperti orang yang akhirnya boleh memperkenalkan anaknya.
+desmond: Seratus dua puluh ribu mata, Pak Direktur. Bapak tidak bisa membuang puntung rokok di negeri ini tanpa saya tahu. Silakan digeledah. Saya justru bangga.
+narrator: Seluruh dindingnya layar. Ribuan kotak kecil: jalan, pasar, stasiun, orang-orang yang tidak tahu mereka sedang dilihat. Andi mendekat sampai hidungnya hampir menyentuh kaca. Lalu ia mundur selangkah, dan selangkah lagi.
+andi: Pak. Ibu yang menyeberang itu. (menunjuk) Tunggu sebentar. Nah. Dia menyeberang lagi.
+narrator: Setiap tiga puluh detik. Kotak di sebelahnya juga. Begitu kamu melihatnya, kamu tidak bisa berhenti melihatnya: satu negeri yang berputar di tempat, dengan hujan yang turun dari awan yang sama.
+desmond: Itu... sedang pemeliharaan. (menyentuh sebuah kotak dengan ujung jari) Ini jalan di depan rumah saya. Saya lihat tiap malam sebelum tidur. Lampunya tidak pernah mati. (suaranya mengecil) Lampunya memang tidak pernah mati.
+maya: (mengetik di meja operator) Seratus enam belas ribu rekaman, Pak. Yang sungguhan empat ribu. Dan yang empat ribu itu tidak dipasang di jalan.
+narrator: Ia memindahkannya ke layar besar. Ruang kerja seorang hakim. Tangga kantor advokat. Dapur seseorang, dengan kardus mi instan setinggi pinggang. Pintu sebuah kulkas, dengan gambar jantung warna biru ditempel di sana. Lalu sebuah mesin jahit.
+narrator @ibu: Rengasgede, pukul sebelas lewat empat. Ibu menggigit putus benangnya, mematikan lampu kerja, dan berdiri. Ia berhenti tepat di depan kamera. Ia memandang lurus ke arahmu.
+ibu @layar: Sudah makan? (menunggu sebentar, seperti orang yang memang biasa tidak dijawab) Ya sudah. Ibu tidur duluan.
+narrator @-: Maya mematikan suaranya. Tidak ada yang berani menoleh kepadamu.
+maya: Dipasang dua tahun lalu, Pak. Rekamannya ada semua. (sangat pelan) Setiap malam beliau bilang begitu.
+? {P} Empat ribu rumah sedang ditonton seseorang, dan salah satunya rumah ibumu. Apa yang lebih dulu kamu lakukan?
+* [4 w-1] Berangkat ke Rengasgede sekarang juga. Maya bisa meneruskan penggeledahan tanpa kamu.
+> Empat jam perjalanan. Ibu sudah tidur, dan kameranya kamu cabut sendiri dengan obeng pinjaman. Malam itu, di tiga ribu sembilan ratus sembilan puluh sembilan rumah lain, tidak ada yang datang.
+! Ingin melindungi keluarga sendiri itu manusiawi. Tetapi jabatanmu membuat kamu satu-satunya orang yang bisa melindungi semuanya malam itu.
+< ibu: (terbangun, mencari kacamatanya) Kok pulang? Kamu sudah makan?
+* [10 s+1 w+3 t-1 +ibu_tahu] Kerahkan Kejari setempat dan LPSK ke alamat yang paling rawan, dan telepon Ibu lebih dulu sebelum orang lain menelepon.
+> Menjelang subuh, seratus dua belas alamat pertama sudah dijaga. Yang paling lama dibujuk seorang hakim di timur, yang bersikeras kamera itu hadiah dari menantunya.
+! Korban pengawasan tanpa dasar berhak diberi tahu dan dilindungi. Dahulukan yang risikonya paling besar: saksi, hakim, wartawan, dan keluarganya.
+< ibu @telepon: Oh, yang di atas lemari itu? Yang memasang katanya dari kantormu. Ibu kira kamu yang mau lihat Ibu.
+< you: Bu. Itu bukan dari saya.
+< ibu @telepon: (lama sekali) Berarti selama ini Ibu pamit sama siapa?
+* [2 s-1 w-3] Diam dulu. Kalau orang tahu rumah ibumu ada di sana, pembela akan bilang perkara ini urusan pribadi.
+> Kamu tidak mengatakan apa-apa. Maya menulis daftar alamatnya, sampai pada baris ke-2.117, dan berhenti menulis. Ia menunggumu. Kamu menyuruhnya melanjutkan ke baris berikutnya.
+! Benturan kepentingan diselesaikan dengan melaporkannya kepada atasan, bukan dengan menyembunyikannya. Selagi kamu diam, orang-orang itu tetap ditonton.
+< maya: Yang ini saya lewati, Pak?
+narrator: Meja operator mencatat siapa saja yang membuka kamera mana. Rumah Ibu hanya pernah dibuka satu akun. Setiap malam, pukul sebelas lewat sedikit.
+maya: Akunnya milik Bareskrim. Operasi sandi. Ada surat perintahnya, lengkap dan sah di atas kertas. Nama pemegangnya dikosongkan. (menoleh) Bapak tahu siapa?
+you: Hitam, tanpa gula.
+narrator @desmond: Di lantai, bersandar ke dinding layarnya, Menteri Desmond Arwanto memeluk lutut. Ia melepas kartu di lehernya dan menyodorkannya kepadamu tanpa melihat.
+desmond: Kunci utamanya. Ambil saja. Dari situ Bapak bisa melihat yang empat ribu itu. Bisa mendengarkan juga. Bisa dipindah ke rumah siapa saja. Saya... saya tidak pernah tahu yang itu ada gunanya.
+andi: (sangat pelan) Pak. Dengan ini kita bisa mencari siapa saja. Orang yang membunuh Bu Endah. Malam ini juga.
+? {A} Empat ribu mata itu sekarang menunggu perintahmu. Apa yang kamu lakukan dengannya?
+* [5 +b_mata_balik] Sita dalam keadaan menyala. Biarkan semuanya tersambung di ruang barang bukti sampai ahlinya siap minggu depan.
+> Selama enam hari, empat ribu rumah terus berkedip di ruang barang bukti. Pada hari ketujuh seseorang masuk dari luar dan menghapus tiga bulan rekaman. Ternyata yang masih bisa menonton bukan hanya kalian.
+! Sistem yang menyala dan tersambung tetap bisa dimasuki dari luar. Ambil salinannya segera, lalu putuskan sambungannya.
+< maya: Mulai sekarang saya menutup lampu meja saya kalau berganti baju dinas, Pak.
+* [0 s-9 END:seminggu_saja] Pakai seminggu saja. Cari pembunuh Endah, lalu matikan sendiri dengan tanganmu.
+> Kartu itu masih hangat. Andi tidak berkata apa-apa. Ia hanya bergeser sedikit, supaya kamu bisa duduk di kursi operator.
+! Menyadap dan mengawasi orang tanpa dasar undang-undang dan izin yang sah adalah kejahatan, sebaik apa pun tujuannya. Kuasa yang dipinjam seminggu jarang sekali dikembalikan.
+< you: Seminggu. Sesudah itu saya sendiri yang mematikan.
+* [10 s+3 w+2 +b_mata_balik] Salin yang diizinkan pengadilan, matikan sistemnya di depan saksi, lalu kabari setiap orang yang pernah ditonton.
+> Pukul dua pagi Maya menekan tombolnya. Empat ribu kotak padam satu per satu, seperti kota yang akhirnya boleh tidur. Surat pemberitahuannya dikirim kepada sebelas ribu orang. Sebagian membalas dengan marah. Sebagian besar bertanya sejak kapan.
+! Bukti elektronik diambil sebatas izin pengadilan. Orang yang data pribadinya dilanggar berhak diberi tahu (UU 27/2022). Menolak memakai kuasa yang tidak sah adalah inti dari bijaksana.
+< andi: (menatap layar yang gelap) Saya malu, Pak. Yang tadi.
+< you: Kamu cuma mengucapkannya. Saya sempat menghitung berapa harinya.
+narrator: Menteri Desmond Arwanto ditahan pagi itu juga. Di mobil ia bertanya kepada Andi apakah jalan di depan rumahnya betul-betul ada.
+narrator @-: Clara Anindita sembuh dari kesurupannya pada hari Lukito masuk tahanan. Ia datang sendiri, minta dipertemukan dengan LPSK, dan memilih kursi yang tidak membelakangi jendela. Kepada Maya ia menggambar sebuah meja makan, dengan sebelas kursi, dan memberi nomor pada setiap kursi. Di kursi kesebelas ia hanya menggambar tanda tanya.
+
 === 4204 | Kursi yang Mendadak Kosong
 @place Gedung Bundar · Ruang Jaksa Agung Muda Tindak Pidana Khusus
 @time Tahun 19 · Bulan ke-4
@@ -32,3 +436,15 @@ narrator @iskandar @layar [?menteri_diperiksa]: Di layar televisi ruang tunggu, 
 ! Pimpinan mengendalikan perkara, dan tidak mengerjakannya sendirian. Perkara yang bergantung pada satu orang mudah berhenti bila orang itu diganti.
 < maya: Trolinya sudah dua, Pak. Saya taruh di mana yang ketiga?
 narrator @-: Hasan meninggalkan satu buku di mejamu. Bukan buku hukum. Buku lagu anak-anak, dengan nama cucunya di sampul dan secarik kertas di dalamnya: "Buku kedua. Dibaca kalau saya sudah tidak bisa dihubungi."
+
+@@ENDING seminggu_saja | Seminggu Saja | early
+Minggu pertama kamu mencari seorang pembunuh. Minggu kedua kamu mencari siapa yang menyebarkan kabar bahwa kamu sedang mencari. Sesudah itu kamu berhenti menghitung minggu.
+@place Gedung Bundar · Ruang Tanpa Nomor
+@time Empat bulan kemudian · 23.04
+epi narrator: Ruangan itu tidak ada di denah. Kursinya nyaman. Kamu sudah hafal jam tidur tiga hakim, dua wartawan, dan atasanmu sendiri. Pembunuh Endah belum ketemu. Yang ketemu selalu hal lain, dan selalu ada gunanya.
+epi andi: (di pintu, tidak masuk) Pak, saya mengajukan pindah. (lama) Bapak sudah tahu, ya? Saya baru menulisnya di rumah.
+epi narrator: Kamu memang sudah tahu. Kamu lupa berpura-pura terkejut.
+epi narrator: Pukul sebelas lewat empat, kamu membuka kotak yang sama seperti setiap malam. Sebuah mesin jahit. Lampu kerja padam, dan seseorang mendekat sampai wajahnya memenuhi layar.
+epi ibu @layar: Sudah makan?
+epi you: Sudah, Bu.
+epi narrator: Ia menunggu sebentar. Ia tidak bisa mendengarmu. Ia tidak pernah bisa mendengarmu. Lalu ia pamit tidur kepada sebuah kamera, dan kamu, yang menontonnya, baru ingat bahwa sudah empat bulan kamu tidak menelepon.

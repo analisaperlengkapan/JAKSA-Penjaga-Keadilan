@@ -10,7 +10,7 @@ utami | Utami Rahayu | UR | Menteri Sekretaris Negara | Mensesneg | #b7a6b8 | hi
 @@END
 
 // ---------------------------------------------------------------------
-@@ACT 34 | Istana Kaca | Satu angka merah, dan perintah yang tidak kamu umumkan | Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung
+@@ACT 35 | Istana Kaca | Satu angka merah, dan perintah yang tidak kamu umumkan | Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung
 @summary LUMEN menilai Presiden merah. Sebagian tuduhannya ternyata benar, dan kebenaran itu sengaja ditanam bertahun-tahun lalu, mulai dari sebuah kabupaten di punggung bukit.
 @jenjang ja
 // ---------------------------------------------------------------------

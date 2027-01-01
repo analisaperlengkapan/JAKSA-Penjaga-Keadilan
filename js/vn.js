@@ -1711,9 +1711,9 @@
     return ['is-bad', 'Fitnah mendahuluimu: setiap debat dimulai dengan keyakinan lebih rendah.'];
   }
   var STAT_INFO = [
-    ['satya', 'Kesetiaan yang bersumber pada rasa jujur.', 'mengatakan yang sebenarnya, menolak imbalan, dan mengakui kesalahan sendiri', 'berbohong, menjanjikan yang bukan wewenangmu, atau menutupi sesuatu, sekalipun niatnya baik', 'Membuka saksi yang takut, menentukan akhir cerita terbaik, dan menentukan apakah kamu tetap menjadi jaksa.'],
-    ['adhi', 'Kesempurnaan dan tanggung jawab dalam bertugas. Dihitung dari dua puluh keputusan terakhir.', 'keputusan yang tepat, teka-teki yang terpecahkan, bukti yang relevan, dan argumen yang mengena', 'salah langkah, salah baca bukti, atau dipatahkan dalam debat', 'Menentukan seberapa percaya majelis kepadamu ketika debat dimulai.'],
-    ['wicaksana', 'Bijaksana memakai wewenang terhadap siapa pun.', 'melindungi yang lemah, menghargai lawan, dan berbagi beban dengan tim', 'membiarkan orang lain menanggung akibat keputusanmu, atau bertindak sendirian', 'Membuka langkah yang membutuhkan kepercayaan orang lain, dan bantuan tim untuk teka-teki.']
+    ['satya', 'Kesetiaan yang bersumber pada rasa jujur: terhadap Tuhan Yang Maha Esa, diri pribadi dan keluarga, serta sesama manusia.', 'mengatakan yang sebenarnya, menolak imbalan, dan mengakui kesalahan sendiri', 'berbohong, menjanjikan yang bukan wewenangmu, atau menutupi sesuatu, sekalipun niatnya baik', 'Membuka saksi yang takut, menentukan akhir cerita terbaik, dan menentukan apakah kamu tetap menjadi jaksa.'],
+    ['adhi', 'Kesempurnaan dalam bertugas, yang unsur utamanya rasa tanggung jawab. Dihitung dari ketepatan dua puluh keputusan terakhir.', 'keputusan yang tepat, teka-teki yang terpecahkan, bukti yang relevan, dan argumen yang mengena', 'salah langkah, salah baca bukti, atau dipatahkan dalam debat', 'Menentukan seberapa percaya majelis kepadamu ketika debat dimulai.'],
+    ['wicaksana', 'Bijaksana dalam tutur kata dan tingkah laku, khususnya dalam menerapkan kekuasaan dan kewenangan.', 'melindungi yang lemah, menghargai lawan, dan berbagi beban dengan tim', 'membiarkan orang lain menanggung akibat keputusanmu, atau bertindak sendirian', 'Membuka langkah yang membutuhkan kepercayaan orang lain, dan bantuan tim untuk teka-teki.']
   ];
   // Ancaman terberat yang pernah ditanggung, dari jejak keputusan.
   function peakThreat() {

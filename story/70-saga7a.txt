@@ -14,7 +14,7 @@ ayu | Ayu Rahmawati | AR | Mahasiswi keperawatan · putri almarhumah Sumarni | P
 @flags b_akta_berkah b_merpati_jejak wibisono_disidik bagas_pulih kael_dpo b_usb_endah usb_sah b_jalan_merdeka b_dvi_ragu dvi_dicatat pemuda_bebas endah_dipercaya perkara_mirah_dihentikan korban_dipulihkan harun_dilepas pasir_putih_pulih tiara_dilindungi dimas_jc alya_aman b_meridian_trust b_johan_pesan paulus_bersaksi b_kirana_merpati pertemuan_dicatat b_merpati_sebelas b_proyek_cermin citra_dilindungi b_arsip_merah data_disegel b_infus_diganti b_kanopi_nota kirana_saksi presiden_tahu b_pilot_tiga brenner_png mk_bukti_kuat hartono_adil b_halcyon_induk arbiter_ditolak klaim_ditolak b_arus_selatan b_penyadap_kabel b_folder_dewan b_kael_intel kael_diadili konsuler_dipenuhi diplomasi_tegas b_dua_tujuan b_dua_bendera corvin_mla lhkpn_terbuka b_tujuh_perwalian b_weaver_trust jit_dibentuk forum_tegas b_lumen_data lumen_ditolak b_rekaman_dewan b_suara_penenun kunci_sah kursi_ditolak b_hgu_kemuning hgu_diperiksa darmi_dimaafkan pilkada_bersih aldo_saksi b_pkdd_kemuning pkdd_dilaporkan serah_terima_rapi rentut_objektif b_corvin_custody b_garda_corvin corvin_dicatat kalapas_disidik kripto_dibekukan dodi_selamat kobra_dilindungi b_utusan_kejaksaan utusan_dilaporkan b_kunci_kanopi rennard_diperiksa b_agen_t114 t114_dilacak rio_bersaksi b_perintah_weaver b_rekening_diam abk_diselamatkan b_kapal_sama b_sandi_aswas b_lelang_atur b_jaminan_tunas b_pelat_lintang yusran_diproses kapal_nelayan surat_kapal b_jam_galang b_satu_suara
 
 // ---------------------------------------------------------------------
-@@ACT 32 | Penenun | Satu nisan, satu nama, dan pertanyaan yang kamu takuti jawabannya | Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung
+@@ACT 33 | Penenun | Satu nisan, satu nama, dan pertanyaan yang kamu takuti jawabannya | Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung
 @summary Endah Larasati tidak pernah mati. Seseorang lain tewas di mobilnya, dan gurumu kini duduk di salah satu dari tujuh kursi.
 @promote Presiden Arifin terpilih kembali dan mengangkatmu kembali sebagai Jaksa Agung Republik Indonesia.
 @difficulty Puncak
@@ -311,7 +311,7 @@ you: Ditanyai apa, Bu?
 ibu: Ya yang biasa.
 
 // ---------------------------------------------------------------------
-@@ACT 33 | Konvensi | Seratus delapan puluh negara, dan satu pasal yang hanya setengah halaman | Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung
+@@ACT 34 | Konvensi | Seratus delapan puluh negara, dan satu pasal yang hanya setengah halaman | Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung
 @summary Jakarta menjadi tuan rumah Konvensi Integritas Global. Di balik pidato tentang dunia tanpa korupsi, sebuah pasal hendak menempatkan LUMEN di atas pengadilan setiap negara.
 @jenjang ja
 // ---------------------------------------------------------------------

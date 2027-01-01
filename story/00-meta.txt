@@ -115,6 +115,11 @@ benny @3505 [?kalapas_disidik] | Mantan Kepala Lapas Kelas I Bandar Karya · Ter
 yusran @3607 [?yusran_diproses] | Mantan Asisten Pengawasan · Kejati Kepulauan Sagara | Mantan Aswas
 yusran @3607 [?yusran_mundur] | Mantan Asisten Pengawasan · Kejati Kepulauan Sagara | Mantan Aswas
 hendarto @4105 | Mantan Direktur Jenderal Mineral · Tersangka | Mantan Dirjen
+sundari @4501 | Kepala Kepolisian Resor Watulawang · Ajun Komisaris Besar Polisi | Kapolres Watulawang
+bonar @4501 | Auditor Ahli Madya · Deputi Bidang Investigasi BPKP | Auditor BPKP
+panji @4502 | Kepala Badan Reserse Kriminal Polri · Komisaris Jenderal Polisi | Kabareskrim
+lukito @4505 | Anggota Badan Pemeriksa Keuangan nonaktif · Tersangka | Tersangka
+desmond @4204 | Mantan Menteri Transformasi Digital · Tersangka | Mantan Menteri
 iskandar @4204 [?menteri_diperiksa] | Mantan Menteri Mineral dan Hilirisasi · Tersangka | Mantan Menteri
 hasan @4301 | Guru besar hukum pidana · mantan Jaksa Agung Muda Tindak Pidana Khusus | Mantan JAM Pidsus
 teddy @4304 | Mantan pejabat pengadilan · Tersangka | Makelar · Tersangka
@@ -182,7 +187,7 @@ PPPJ @1100 | Pendidikan dan Pelatihan Pembentukan Jaksa di Badan Pendidikan dan 
 Sanksi kode perilaku jaksa @2451 | Ringan: peringatan, teguran lisan, teguran tertulis, atau pernyataan tidak puas. Sedang: tunjangan jaksa tidak dibayarkan tiga sampai dua belas bulan. Berat: dilepas dari jabatan 12 atau 24 bulan, atau diberhentikan dari jabatan jaksa (PP 46/2026 Pasal 47). Sanksi berat dapat diperiksa ulang di majelis kode perilaku (Pasal 50). Mutasi bukan sanksi.
 Majelis Kehormatan Jaksa @1505 | Majelis tempat jaksa yang diusulkan diberhentikan tidak dengan hormat dapat membela diri sebelum keputusan dijatuhkan.
 Pembebastugasan sementara @4401 | Jaksa Agung dapat membebastugaskan jaksa supaya pemeriksaan lancar; hak kepegawaiannya tetap diberikan (PP 46/2026 Pasal 129). Berbeda dengan pemberhentian sementara, yang berlaku antara lain bila jaksa ditahan (Pasal 128).
-Tri Krama Adhyaksa @1001 | Doktrin Kejaksaan: Satya (kesetiaan yang bersumber pada rasa jujur), Adhi (kesempurnaan dan tanggung jawab dalam bertugas), dan Wicaksana (bijaksana dalam tutur kata dan tingkah laku).
+Tri Krama Adhyaksa @1001 | Doktrin Kejaksaan. Satya: kesetiaan yang bersumber pada rasa jujur, baik terhadap Tuhan Yang Maha Esa, diri pribadi dan keluarga, maupun sesama manusia. Adhi: kesempurnaan dalam bertugas, yang unsur utamanya rasa tanggung jawab terhadap Tuhan Yang Maha Esa, keluarga, dan sesama manusia. Wicaksana: bijaksana dalam tutur kata dan tingkah laku, khususnya dalam menerapkan kekuasaan dan kewenangannya.
 Trapsila Adhyaksa BerAKHLAK @1001 | Nilai dasar insan Kejaksaan menurut Instruksi Jaksa Agung 3/2023: Berorientasi Pelayanan, Akuntabel, Kompeten, Harmonis, Loyal, Adaptif, dan Kolaboratif, yang diamalkan bersama Satya, Adhi, dan Wicaksana.
 Predikat kinerja @1101 | Penilaian kinerja pegawai ASN menurut PermenPANRB 6/2022. Hasil kerja dan perilaku kerja dinilai terpisah, lalu dipertemukan dalam kuadran: Sangat Baik, Baik, Butuh Perbaikan, Kurang, atau Sangat Kurang. Hasil yang bagus dengan perilaku di bawah ekspektasi tetap berpredikat Kurang.
 Jaksa Agung @1505 | Pimpinan dan penanggung jawab tertinggi Kejaksaan, diangkat dan diberhentikan oleh Presiden (UU 11/2021).
@@ -272,6 +277,7 @@ Perpres 38/2010 jo. Perpres 45/2026 @4101 | Organisasi dan Tata Kerja Kejaksaan 
 PER-006/A/JA/07/2017 jo. Peraturan Kejaksaan 3/2024 @1501 | Organisasi dan Tata Kerja Kejaksaan RI | Rincian tugas satuan kerja dari Kejaksaan Agung sampai seksi dan subseksi di Kejaksaan Negeri.
 UU 30/2014 @2401 | Administrasi Pemerintahan | Pejabat yang bertindak berdasarkan mandat, seperti pelaksana tugas, tidak berwenang mengambil keputusan strategis yang mengubah organisasi, kepegawaian, atau anggaran.
 UU 20/2023 @1505 | Aparatur Sipil Negara | Manajemen ASN berbasis sistem merit, termasuk pengembangan karier, mutasi, dan promosi.
+Instruksi Jaksa Agung 2/2021 @1001 | Penyeragaman Rumusan Doktrin Kejaksaan Tri Krama Adhyaksa | Rumusan resmi makna Satya, Adhi, dan Wicaksana, yang dipakai tiga indikator di permainan ini.
 Instruksi Jaksa Agung 3/2023 @1001 | Implementasi core values Trapsila Adhyaksa BerAKHLAK | Tujuh nilai dasar BerAKHLAK bagi insan Kejaksaan, sejalan dengan doktrin Tri Krama Adhyaksa: Satya, Adhi, Wicaksana.
 Peraturan Kejaksaan 4/2024 @1003 | Kode Perilaku Jaksa dan Tata Cara Pemeriksaan atas Pelanggaran Kode Perilaku Jaksa | Kewajiban dan larangan jaksa dalam tugas dan di luar tugas, serta tata cara pemeriksaannya. Menggantikan PER-014/A/JA/11/2012.
 PermenPANRB 6/2022 @1101 | Pengelolaan Kinerja Pegawai Aparatur Sipil Negara | Predikat kinerja ditentukan oleh kuadran hasil kerja dan perilaku kerja. Nilai di Rapor permainan ini mengikuti kuadran itu; angka 0–100 hanya alat bantu.

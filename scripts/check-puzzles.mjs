@@ -87,6 +87,18 @@ const SOLVERS = {
       .map((b) => `Kotak ${b.name}, ${['', 'satu', 'dua', 'tiga', 'empat', 'lima', 'enam'][b.less / (whole - pure)]} paket`);
     return only(hits, 'kotak yang ditukar');
   },
+  4503: ({ rows, note }) => {
+    // Naskah: "dicetak 11 Februari: … nilainya Rp2.318 miliar"; donasi yang membeli selisihnya
+    // jatuh di antara dua tanggal cetak dan besarnya tarif × yang dihilangkan.
+    const drafts = [...note.matchAll(/dicetak (\d+) Februari: .*?nilainya Rp([\d.]+) miliar/g)]
+      .map((m) => ({ day: num(m[1]), value: num(m[2]) }));
+    const rate = num(note.match(/Tarifnya (\d+) persen/)[1]) / 100;
+    const price = Math.round((drafts[0].value - drafts[1].value) * rate * 100) / 100;
+    return only(rows.filter(([day, paid]) => {
+      const d = num(day.match(/\d+/)[0]);
+      return num(paid) === price && d > drafts[0].day && d < drafts[1].day;
+    }).map(([day, paid]) => `${day}, ${paid}`), 'donasi yang membeli temuan');
+  },
   3103: ({ rows }) => {
     const net = {};
     rows.forEach(([from, to, v]) => { net[from] = (net[from] || 0) - num(v); net[to] = (net[to] || 0) + num(v); });

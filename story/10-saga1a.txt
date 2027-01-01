@@ -139,7 +139,7 @@ widyaiswara: Nama saya Subroto. Saya membaca absen setiap pagi, dan saya jarang 
 dimas: Anggara, Pak.
 widyaiswara: Dimas Anggoro, hadir.
 dimas: (berbisik) Enam bulan jadi Anggoro. Kasihan orang itu. Semoga nilainya bagus.
-widyaiswara: Ada tiga kata di dinding aula. Satya, Adhi, Wicaksana. Satya itu jujur. Adhi itu cakap dan bertanggung jawab. Wicaksana itu bijak memakai kuasa.
+widyaiswara: Ada tiga kata di dinding aula. Satya: kesetiaan yang bersumber pada rasa jujur. Adhi: kesempurnaan dalam bertugas, dan intinya tanggung jawab. Wicaksana: bijaksana dalam tutur kata dan tingkah laku, terutama waktu memakai kuasa.
 widyaiswara: Yang pertama tidak bisa saya ajarkan; kalian bawa dari rumah atau tidak sama sekali. Yang kedua pekerjaan saya. Yang ketiga baru ketahuan nanti, waktu ada orang yang nasibnya di tangan kalian.
 dimas: (berbisik) Tiga kata saja sudah sulit. Di pintu kantin masih ada tujuh.
 @place Badiklat Kejaksaan · Ruang Sidang Semu
