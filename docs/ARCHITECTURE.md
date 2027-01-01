@@ -74,6 +74,7 @@ window.VN_DATA = {
   ladder: [{ key, title, level, pangkat, duty, basis }],
   chapters: [{
     id, saga, act, title, prolog, place, time, bg, focus, caseNote, puzzle, echelon, jenjang,
+    debate: { foe, judge, flag }, // hanya pada bab berisi debat
     branch, after, next, end, routes: [{ if, next | end | fin }],
     beats: [{ who, text, if, via, show, place, time }], // pembuka; empat field terakhir hanya bila ada
     tail: [{ who, text, if }],  // penutup, hanya bila ada
@@ -81,8 +82,10 @@ window.VN_DATA = {
       lead: [{ who, text, if }], // sambungan dari keputusan sebelumnya, hanya bila ada
       place, time, // hanya bila keputusan diambil di tempat lain
       prompt, exhibit: { title, head, rows, note, hint }, // exhibit hanya pada teka-teki
+      pick: { n, noun, title, items: [{ img, name, desc, ok, why }], hint }, // hanya pada pilih bukti
+      debate: true, // hanya pada ronde debat
       options: [{
-        label, points, integrity, leadership, threat, flags, if,
+        label, tactic, points, integrity, leadership, threat, flags, if,
         next | end | fin, routes, outcome, why,
         react: [{ who, text, if }] // reaksi, hanya bila ada
       }]
@@ -149,7 +152,12 @@ suasana dan `dataset.speaker` menandai siapa yang sedang bicara.
   pindah tugas, ancaman bergerak ke tingkat wajar aktanya, dan ancaman 75 ke atas
   menggerus dua indikator lain. Hasilnya tampil di kartu bab beserta sebabnya;
 - `fired(state, akta)` memberi id akhir pemberhentian bila integritas di bawah 20;
-- `mark(ketepatan, state)` menghitung nilai 0–100 dan predikatnya.
+- `mark(ketepatan, state)` menghitung nilai 0–100 dan predikatnya;
+- `pickTier(keputusan, kartu)` memilih tingkat hasil dari jumlah kartu bukti yang meleset;
+- `debate(poin, ronde)` menghitung pengukur keyakinan; `debateWin` ke atas berarti menang.
+
+Kartu yang dipilih disimpan di `state.picks`, dengan kunci yang sama seperti `state.puzzles`,
+dan ikut terhapus bila keputusannya diulang.
 
 ### Kembali ke keputusan lama
 
@@ -172,9 +180,11 @@ berkas gambar:
 
 - `scene(bg, place, time)` memilih latar dari nama tempat dan jam kejadian,
   dengan cadangan per `@bg`;
-- `face(key, when, ending)` memilih potret. `when` adalah bab (atau nomor akta,
-  untuk daftar tokoh); `ending` kunci akhir cerita selama epilognya dimainkan.
-  Urutannya: `OUTFIT` (pakaian khusus per bab atau per akhir), `RANKS` (seragam
+- `face(key, when, ending, place)` memilih potret. `when` adalah bab (atau nomor akta,
+  untuk daftar tokoh); `ending` kunci akhir cerita selama epilognya dimainkan; `place`
+  tempat adegan bila sudah berbeda dari tempat pembuka bab.
+  Urutannya: `SPOT_WEAR` (pakaian yang berganti karena adegannya pindah, misalnya toga
+  di ruang sidang), `OUTFIT` (pakaian khusus per bab atau per akhir), `RANKS` (seragam
   protagonis menurut `@echelon` bab), lalu `AGES` (usia, kenaikan pangkat, atau
   pakaian sesudah berhenti dan ditahan, per akta);
 - `plate(file)` memberi letak papan nama kosong pada potret protagonis; mesin

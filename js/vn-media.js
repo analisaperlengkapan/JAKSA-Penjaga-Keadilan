@@ -285,13 +285,18 @@
     kirana: wear({ 'kirana-rutan': ['s5_mahkota_hukum'] }),
     bondan: wear({ 'bondan-rutan': ['istana_kosong'] })
   };
+  // Pakaian yang berganti karena adegannya pindah ke tempat lain di bab yang sama: [tokoh, bab, pola tempat, berkas].
+  var SPOT_WEAR = [
+    ['you', 1306, /Ruang Sidang/, 'you-toga'],
+    ['theo', 1306, /Ruang Sidang/, 'theo-toga']
+  ];
   function wear(map) {
     var out = {};
     Object.keys(map).forEach(function (file) { map[file].forEach(function (id) { out[id] = file; }); });
     return out;
   }
   // Papan nama kosong pada potret tokoh utama: [x, y, lebar, kain?] di bidang 640 x 800.
-  var PLATES = [[/^you-calon$/, [185.3, 575.7, 94.5, true]], [/^you-(2-|3-)?(sipil|toga)$/, null], [/^you-3-psl/, [162.1, 571.5, 85.4]], [/^you-3/, [183.9, 578.3, 90.5]], [/^you-2/, [178.6, 586.1, 93.7]], [/^you/, [185.3, 575.7, 89.4]]];
+  var PLATES = [[/^you-calon$/, [185.3, 575.7, 94.5, true]], [/^you-(2-|3-)?(sipil|toga)$/, null], [/^you-3-psl/, [162.1, 571.5, 85.4]], [/^you-3/, [183.9, 578.3, 90.5]], [/^you/, [185.3, 575.7, 89.4]]];
   // Simpul Pohon Perkara yang namanya berbeda dari kunci tokoh.
   var NODE_FACE = {
     mirah_korban: 'mirah', danakilat: 'danakilat', kobra: 'kobra', merpati: 'merpati', supomo: 'supomo', bupati: 'bupati',
@@ -318,11 +323,15 @@
   }
   // when: nomor akta, atau bab lengkap bila pakaian dan jabatannya ikut menentukan.
   // ending: kunci akhir cerita selama epilognya dimainkan.
-  function face(key, when, ending) {
+  // place: tempat adegan sekarang, bila sudah berbeda dari tempat pembuka bab.
+  function face(key, when, ending, place) {
     var ch = when && typeof when === 'object' ? when : null;
     var act = ch ? ch.act : when || 1;
     var i;
     if (ending && OUTFIT[key] && OUTFIT[key][ending]) return OUTFIT[key][ending];
+    for (i = 0; ch && place && i < SPOT_WEAR.length; i += 1) {
+      if (SPOT_WEAR[i][0] === key && SPOT_WEAR[i][1] === ch.id && SPOT_WEAR[i][2].test(place)) return SPOT_WEAR[i][3];
+    }
     if (ch && OUTFIT[key] && OUTFIT[key][ch.id]) return OUTFIT[key][ch.id];
     if (key === 'you') {
       for (i = 0; ch && i < RANKS.length; i += 1) {

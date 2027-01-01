@@ -1,4 +1,4 @@
-# Rancangan Cerita — JAKSA: Penjaga Keadilan (v12, rombak total)
+# Rancangan Cerita — JAKSA: Penjaga Keadilan (v13)
 
 > **Peringatan: dokumen ini membocorkan seluruh cerita**, termasuk pelaku, twist,
 > jabatan, dan akhir. Bacalah setelah tamat, atau bila kamu ikut menulis naskah.
@@ -303,7 +303,7 @@ Contoh cabang yang bergabung kembali dan bercabang lagi:
 
 ## Teka-teki berlampiran
 
-Empat belas keputusan menampilkan tabel data perkara. Jawabannya tidak bisa
+Lima belas keputusan menampilkan tabel data perkara. Jawabannya tidak bisa
 ditebak dari nada kalimat; pemain harus menghitung atau mencocokkan sendiri.
 Tingkatnya naik dari pembagian sederhana sampai kombinasi suara. Petunjuk boleh
 dibuka tanpa mengurangi poin, dan layar akhir mencatat berapa yang terpecahkan
@@ -311,6 +311,7 @@ tanpa petunjuk.
 
 | Bab | Teka-teki | Kemampuan yang diuji |
 | --- | --- | --- |
+| 1002 | Dokumen dalam berkas | Mencocokkan tanggal dan isi berita acara |
 | 1103 | Berat yang sebenarnya | Perbandingan timbangan |
 | 1402 | Laporan yang mustahil | Mencocokkan tanggal |
 | 2202 | Sumber kromium | Membaca perubahan sepanjang sungai |
@@ -325,6 +326,39 @@ tanpa petunjuk.
 | 6404 | Tujuh kursi Dewan | Logika tempat duduk |
 | 7304 | Kapan Istana tahu | Metadata dokumen |
 | 7403 | Menghitung suara | Koalisi dua pertiga suara |
+
+## Perkara berdiri sendiri, menurut bidangnya
+
+Empat belas bab utama menambah jenis perkara dan unit kerja yang belum pernah tampil. Alur
+utama tidak bergantung padanya; sebagian meninggalkan satu benang yang ditagih belakangan.
+
+| Bab | Judul | Perkara dan unit | Isi dan benangnya |
+| --- | --- | --- | --- |
+| 1206 | Rumah Paling Rukun | Kekerasan dalam rumah tangga · Seksi Tindak Pidana Umum | Guntur Prakasa, pembicara "Keluarga Juara", memukul Safira. Pilih tiga bukti. |
+| 1306 | Kardus Nomor Sembilan | Satwa dilindungi, penyidik kehutanan | Sembilan belas kukang di kardus kue kering. Debat pertama melawan advokat Theo Panjaitan, yang kembali di 2407. |
+| 2106 | Rokok Tanpa Nama | Cukai · penyidik Bea dan Cukai | Pemilik warung dan distributor disangka sama; yang harus dicari adalah pemasoknya. Pilih bukti. |
+| 2407 | Kuasa Khusus | Seksi Perdata dan Tata Usaha Negara | Jaksa Pengacara Negara menagih iuran 612 pekerja. Debat kedua melawan Theo, di meja mediasi. |
+| 2506 | Sembilan Surat Sebelum Pukul Sembilan | Semua seksi dan subbagian Kejari | Disposisi sembilan surat: siapa mengurus apa. |
+| 2507 | Hulu Rambai | Tambang emas tanpa izin, kawasan hutan, merkuri | Debat melawan Syahrial Batubara, juru bicara penambang, di depan warga. |
+| 3207 | Dua Ratus Dua Belas Operasi | Klaim jaminan kesehatan · penuntutan korupsi | Operasi katarak fiktif. Pilih bukti. |
+| 3406 | Dua Seragam | Koneksitas · Asisten Pidana Militer | Bahan peledak tambang yang dipakai Galang di Simpang Lima dicuri seorang bintara dan dua pegawai sipil. Jam kanan Galang disebut lagi. |
+| 3506 | Putaran Gratis | Judi daring | Empat puluh tujuh pemain dan satu admin; pilih bukti yang menghubungkan ke bandar. |
+| 4305 | Polis Nomor Dua Belas Ribu | Asuransi dan pasar modal | Ratih dari perkara arisan (Akta 3) termasuk pemegang polis. Pilih bukti rekayasa harga saham. |
+| 5406 | Sembilan Map di Meja Panjang | Semua bidang dan badan Kejaksaan Agung | Apa yang hanya boleh diputus Jaksa Agung sendiri. |
+| 6306 | Syarat Seorang Hakim | Bantuan timbal balik, Jaksa Agung Muda Pembinaan selaku pusat koordinasi | Tiga lampiran untuk hakim Saint Corvin. |
+| 7307 | Tiga Lampiran | Bukti untuk sidang internasional | Tiga bukti yang boleh ditunjukkan kepada delegasi tanpa membahayakan saksi. |
+| 7407 | Hak Jawab | Debat pleno | Debat terakhir melawan Ilse Varga. |
+
+## Pilih bukti dan debat
+
+Sembilan keputusan meminta pemain memilih kartu (1206, 2106, 2506, 3207, 3506, 4305, 5406,
+6306, 7307). Pengecohnya selalu benda yang wajar ada di perkara itu tetapi tidak menjawab apa
+yang harus dibuktikan, atau diperoleh dengan cara yang membuatnya mudah ditolak.
+
+Delapan bab berisi debat tiga ronde. Lawannya: Theo (1306, 2407), Syahrial (2507), Hadi
+Susetyo (3404), Rizal (4303), Hartono (5303), Ashdown (6103), dan Varga (7407). Setiap lawan
+membawa dalil yang benar sebagian. Menang memberi penanda yang disebut lagi di adegan
+berikutnya; kalah tidak pernah menutup cerita, hanya membuat jalannya lebih berat.
 
 ## Statistik
 
@@ -386,5 +420,10 @@ UU 21/2007 tentang Pemberantasan TPPO (korban tidak dipidana, Pasal 18);
 UU 31/2004 jo. UU 45/2009 tentang Perikanan; PMK 122/2023 (lelang) dan PMK
 145/PMK.06/2021 (barang rampasan negara); UU 1/2006 tentang Bantuan Timbal Balik; UU 1/1979 tentang Ekstradisi; UU 24/2000
 tentang Perjanjian Internasional; Perpres 13/2018 tentang pemilik manfaat;
+UU 23/2004 tentang Penghapusan KDRT (Pasal 55); UU 5/1990 jo. UU 32/2024 tentang
+Konservasi; UU 11/1995 jo. UU 39/2007 jo. UU 7/2021 tentang Cukai dan PP 54/2023; UU 3/2020
+tentang Minerba (Pasal 158); UU 41/1999 dan UU 18/2013 tentang Kehutanan; Perpres 5/2025
+tentang Penertiban Kawasan Hutan; UU 24/2011 tentang BPJS; UU 20/2025 Pasal 170–172
+(koneksitas); UU 1/2023 Pasal 426–427 (perjudian); UU 26/2000 tentang Pengadilan HAM;
 UUD 1945 Pasal 7A, 7B, dan 8 (pemberhentian dan penggantian Presiden/Wakil
 Presiden); Konvensi Wina 1961 dan 1963; UNCLOS (UU 17/1985); UNCAC.

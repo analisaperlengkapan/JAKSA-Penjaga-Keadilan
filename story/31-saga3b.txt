@@ -6,7 +6,7 @@
 @@CAST
 fikri | Fikri Ramadhan | FR | Mahasiswa · Koordinator Aksi Lembah Hijau | Mahasiswa · Tersangka | #9fc0d8 | short | Suaranya di atas mobil komando jauh lebih besar daripada tubuhnya.
 galang | Galang Prakoso | GP | "Si Jam" · Mantan juru ledak kontraktor tambang | Pelaku Bom | #85796a | short beard | Orang yang membayarnya tidak pernah tahu nama aslinya.
-bima | Bima Ardana | BA | Kolonel · Asisten Pidana Militer Kejati Nusa Karya | Aspidmil | #8d9a7c | suit short | Dua puluh enam tahun berseragam loreng. Di kejaksaan ia memakai jas, dan berdirinya tetap sama.
+bima | Bima Ardana | BA | Kolonel · Asisten Pidana Militer Kejati Nusa Karya | Aspidmil | #8d9a7c | suit short | Dua puluh enam tahun berseragam loreng. Di kejaksaan ia memakai kemeja putih, dan berdirinya tetap sama.
 @@END
 
 // ---------------------------------------------------------------------
@@ -649,7 +649,7 @@ hadi: Pernah, sekali. Waktu masih sangat muda. Bukan praperadilan, tapi ia menan
 @bg office
 @focus Perkara koneksitas: satu kejahatan yang dilakukan bersama oleh orang sipil dan prajurit.
 @note Bahan peledak tambang yang dipakai jaringan Tunas ternyata dicuri dari gudang yang dijaga bersama. Pelakunya satu bintara dan dua pegawai sipil, dengan dua berkas di dua tempat.
-narrator @bima: Kolonel Bima Ardana datang lima menit lebih awal dengan jas hitam, dan baru duduk sesudah kamu duduk. Ia Asisten Pidana Militer: perwira yang bekerja di dalam kejaksaan, untuk perkara yang pelakunya memakai dua macam seragam.
+narrator @bima: Kolonel Bima Ardana datang lima menit lebih awal dengan kemeja putih yang disetrika seperti seragam, dan baru duduk sesudah kamu duduk. Ia Asisten Pidana Militer: perwira yang bekerja di dalam kejaksaan, untuk perkara yang pelakunya memakai dua macam seragam.
 bima: Seratus empat puluh kilogram bahan peledak tambang, Pak. Hilang sedikit-sedikit selama dua tahun. Satu bintara gudang, dua pegawai sipil kontraktor. Bertiga mereka makan siang di warung yang sama setiap Kamis.
 maya: Penyidik polisi sudah memberkas yang sipil. Polisi militer memberkas yang bintara. Dua berkas, dua pengadilan, satu peledak.
 bima: Saya pernah melihat yang seperti ini. Di sidang yang satu, semuanya salah tentara. Di sidang yang satu lagi, semuanya salah orang sipil. (merapikan ujung kertasnya) Bulan berikutnya mereka makan siang bertiga lagi.
@@ -668,7 +668,7 @@ bima: Saya pernah melihat yang seperti ini. Di sidang yang satu, semuanya salah 
 < bima: (lama) Boleh saya menyarankan jalan yang ada pasalnya, Pak?
 @place Kejati Nusa Karya · Ruang Pemeriksaan Khusus
 @time Dua minggu kemudian
-narrator @bima: Bintara gudang itu duduk tegak seperti sedang difoto. Ia menjawab semua pertanyaan dengan "siap", sampai Bima mencopot jasnya, menyampirkannya di kursi, dan bertanya berapa umur anaknya.
+narrator @bima: Bintara gudang itu duduk tegak seperti sedang difoto. Ia menjawab semua pertanyaan dengan "siap", sampai Bima menggulung lengan kemejanya, memindahkan kursinya ke sebelah bintara itu, dan bertanya berapa umur anaknya.
 maya: Ia menunjuk foto Galang, Pak. Katanya orang itu yang selalu membeli. Bayarnya tunai, dan setiap kali pergi selalu melihat jam di tangan kiri, lalu jam di tangan kanan.
 bima: Komandan satuannya menelepon saya. Orangnya baik, kami satu angkatan. Ia minta bintaranya diselesaikan di dalam saja. Disiplin, pindah tugas, selesai. "Nama baik satuan", katanya.
 you: Menurut Kolonel?
@@ -681,7 +681,7 @@ bima: Saya dua puluh enam tahun menjaga nama baik satuan, Pak. Yang merusaknya t
 * [1 i-4 l-1] Setujui khusus untuk bintaranya. Dua pegawai sipil sudah cukup untuk menjelaskan ke mana peledak itu pergi.
 > Di sidang, dua pegawai sipil itu bertanya kepada hakim siapa yang memegang kunci gudangnya. Tidak ada yang bisa menjawab, karena orangnya sudah dipindahkan ke pulau lain.
 ! Mengeluarkan satu pelaku dari perkara demi nama baik lembaga berarti menyembunyikan fakta dan merusak pembuktian terhadap yang lain.
-< bima: Siap. (memakai jasnya kembali, sampai kancing paling atas)
+< bima: Siap. (menurunkan lengan kemejanya dan mengancingkannya sampai rapat)
 * [10 i+2 l+2 +gudang_dibenahi] Datangi komandannya bersama Bima. Serahkan salinan buktinya, dan tawarkan satuannya yang pertama mengumumkan bahwa gudangnya sudah dibenahi.
 > Komandan itu membaca berkasnya sambil berdiri. Dua hari kemudian ia mengumumkan sendiri pencurian di gudangnya, nama pelakunya, dan kunci barunya. Koran menulis satu kalimat tentang pencurian itu dan tiga paragraf tentang keberaniannya.
 ! Menghormati lembaga lain tidak berarti mengikuti permintaannya. Keterbukaan lebih menjaga kehormatan satuan daripada penyelesaian diam-diam.

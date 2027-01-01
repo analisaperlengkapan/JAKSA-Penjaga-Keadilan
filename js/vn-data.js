@@ -27,7 +27,7 @@ window.VN_DATA = {
   "finalEndings": 9,
   "clues": 151,
   "cast": 142,
-  "words": 159380
+  "words": 159397
  },
  "cast": {
   "ibu": {
@@ -856,7 +856,7 @@ window.VN_DATA = {
    "label": "Aspidmil",
    "tone": "#8d9a7c",
    "look": "suit short",
-   "intro": "Dua puluh enam tahun berseragam loreng. Di kejaksaan ia memakai jas, dan berdirinya tetap sama."
+   "intro": "Dua puluh enam tahun berseragam loreng. Di kejaksaan ia memakai kemeja putih, dan berdirinya tetap sama."
   },
   "benny": {
    "name": "Benny Tarigan",
@@ -18227,7 +18227,7 @@ window.VN_DATA = {
        "points": 10,
        "tactic": "Sentuh perasaan",
        "leadership": 1,
-       "outcome": "Kasim tidak memandang siapa pun. \"Marto itu saya yang ajari mengelas,\" katanya akhirnya, kepada meja. Theo menutup mapnya pelan-pelan, karena ia tahu kapan seorang klien tidak lagi membutuhkannya.",
+       "outcome": "Kasim tidak memandang siapa pun. Ia menulis satu baris di kertas Irvan dengan pensil tukangnya: \"Marto saya yang ajari mengelas.\" Lalu ia membuka mapnya. Theo menutup mapnya pelan-pelan, karena ia tahu kapan seorang klien tidak lagi membutuhkannya.",
        "why": "Argumen yang menyentuh paling kuat ketika ia benar, spesifik, dan ditujukan kepada orang yang berhak memutuskan. Ia bukan pengganti bukti, tetapi penutupnya.",
        "react": [
         {
@@ -18337,7 +18337,7 @@ window.VN_DATA = {
    },
    "echelon": "Pelaksana Tugas Kepala Kejaksaan Negeri · Sena Wira Jaksa · Kejari Tanjung Sela",
    "next": 2405,
-   "fp": "8d6975661b",
+   "fp": "171e948397",
    "rules": "ce7cbd4c4e",
    "logic": "42b57ec824"
   },
@@ -29231,9 +29231,9 @@ window.VN_DATA = {
    "beats": [
     {
      "who": "narrator",
-     "text": "Kolonel Bima Ardana datang lima menit lebih awal dengan jas hitam, dan baru duduk sesudah kamu duduk. Ia Asisten Pidana Militer: perwira yang bekerja di dalam kejaksaan, untuk perkara yang pelakunya memakai dua macam seragam.",
+     "text": "Kolonel Bima Ardana datang lima menit lebih awal dengan kemeja putih yang disetrika seperti seragam, dan baru duduk sesudah kamu duduk. Ia Asisten Pidana Militer: perwira yang bekerja di dalam kejaksaan, untuk perkara yang pelakunya memakai dua macam seragam.",
      "show": "bima",
-     "bid": "889e6126c7"
+     "bid": "a77b6c6d98"
     },
     {
      "who": "bima",
@@ -29337,10 +29337,10 @@ window.VN_DATA = {
        "react": [
         {
          "who": "bima",
-         "text": "Siap. (memakai jasnya kembali, sampai kancing paling atas)",
+         "text": "Siap. (menurunkan lengan kemejanya dan mengancingkannya sampai rapat)",
          "place": "Kejati Nusa Karya · Ruang Pemeriksaan Khusus",
          "time": "Dua minggu kemudian",
-         "bid": "ee36bf57b0"
+         "bid": "2cd31a015b"
         }
        ],
        "oid": "5687e492d2"
@@ -29372,11 +29372,11 @@ window.VN_DATA = {
      "lead": [
       {
        "who": "narrator",
-       "text": "Bintara gudang itu duduk tegak seperti sedang difoto. Ia menjawab semua pertanyaan dengan \"siap\", sampai Bima mencopot jasnya, menyampirkannya di kursi, dan bertanya berapa umur anaknya.",
+       "text": "Bintara gudang itu duduk tegak seperti sedang difoto. Ia menjawab semua pertanyaan dengan \"siap\", sampai Bima menggulung lengan kemejanya, memindahkan kursinya ke sebelah bintara itu, dan bertanya berapa umur anaknya.",
        "show": "bima",
        "place": "Kejati Nusa Karya · Ruang Pemeriksaan Khusus",
        "time": "Dua minggu kemudian",
-       "bid": "98c04b7cc8"
+       "bid": "a8bae60deb"
       },
       {
        "who": "maya",
@@ -29426,7 +29426,7 @@ window.VN_DATA = {
    "caseNote": "Bahan peledak tambang yang dipakai jaringan Tunas ternyata dicuri dari gudang yang dijaga bersama. Pelakunya satu bintara dan dua pegawai sipil, dengan dua berkas di dua tempat.",
    "echelon": "Pelaksana Tugas Kepala Kejaksaan Tinggi · Muda Pati Jaksa · Kejati Nusa Karya",
    "next": 3405,
-   "fp": "a828a9b8d0",
+   "fp": "0e8be7db86",
    "rules": "c8f8397159",
    "logic": "162aa06e6c"
   },

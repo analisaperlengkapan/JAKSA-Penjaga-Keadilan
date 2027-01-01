@@ -335,7 +335,7 @@
   // when: bab atau nomor akta; kosong berarti bab yang sedang dimainkan.
   function faceOf(key, when) {
     var beat = !when && key === 'you' && state.phase === 'epilogue' ? epiBeat() : null;
-    return beat && beat.wear || M.face(key, when || chapter(), state.pendingEnding);
+    return beat && beat.wear || M.face(key, when || chapter(), state.pendingEnding, when ? '' : String(spot || '').split('|')[0]);
   }
   // Gambar yang gagal dimuat disembunyikan; cerita tetap terbaca.
   function img(url, cls, lazy) {
@@ -348,7 +348,8 @@
     preload(M.faceUrl(faceOf('you', ch)));
     allBeats(ch).concat(choicesOf(ch)).forEach(function (b) {
       var who = b.show || b.who;
-      if (D.cast[who]) preload(M.faceUrl(faceOf(who, ch)));
+      if (D.cast[who]) preload(M.faceUrl(M.face(who, ch, null, b.place)));
+      if (b.place) preload(M.faceUrl(M.face('you', ch, null, b.place)));
       if (b.place || b.time) preload(M.sceneUrl(M.scene(ch.bg, b.place || ch.place, b.time || ch.time)));
     });
     if (byId[ch.next]) preload(M.sceneUrl(sceneOf(byId[ch.next])));

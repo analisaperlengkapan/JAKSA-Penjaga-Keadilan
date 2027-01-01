@@ -2,10 +2,51 @@
 
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/).
 
-## [Belum dirilis]
+## [13.0.0] - 2027-01-01
 
-Tugas setiap jabatan dicocokkan dengan aturan organisasi Kejaksaan, dan bab-bab yang
-paling tipis diperdalam. Catatan ini bebas bocoran.
+Empat belas bab baru dengan perkara dari bidang yang belum pernah tampil, dua cara bermain
+baru (memilih alat bukti dan berdebat), dan minimal tiga pilihan di setiap keputusan. Tugas
+setiap jabatan dicocokkan dengan aturan organisasi Kejaksaan. Catatan ini bebas bocoran.
+
+### Perkara yang lebih beragam
+
+- Empat belas bab utama baru, antara lain tentang satwa dilindungi, kekerasan dalam rumah
+  tangga, cukai, tambang emas di kawasan hutan, iuran pekerja, klaim jaminan kesehatan, judi
+  daring, asuransi, koneksitas, dan bantuan hukum timbal balik. Nomor bab sesudahnya bergeser.
+- Lebih banyak bidang yang mendapat adegannya sendiri: Perdata dan Tata Usaha Negara,
+  Pembinaan, Intelijen, Pidana Militer, Pemulihan Aset, sampai Badan Pendidikan dan Pelatihan,
+  bersama penyidik dari luar Kejaksaan seperti Bea dan Cukai dan polisi kehutanan.
+- Empat belas tokoh, latar, dan foto barang bukti baru.
+
+### Memilih alat bukti
+
+- Sembilan keputusan menampilkan kartu berfoto. Kamu memilih mana yang benar-benar menjawab
+  apa yang harus dibuktikan, lalu setiap kartu dijelaskan, termasuk yang tidak kamu pilih.
+
+### Debat
+
+- Delapan bab berisi adu argumen tiga ronde. Setiap jawaban punya cara berargumen: tunjukkan
+  bukti, pakai aturan, uji logikanya, balik bertanya, dan seterusnya. Pengukur keyakinan
+  bergerak setelah setiap ronde, dan hasil debatnya disebut lagi kemudian.
+
+### Minimal tiga pilihan
+
+- Semua keputusan kini punya sedikitnya tiga pilihan yang bisa diambil, di jalur mana pun
+  kamu sampai di sana. Hanya persimpangan karier dan penutup saga yang tetap dua.
+- Opsi tambahan tidak mengubah jawaban yang sudah tersimpan.
+
+### Alur dan logika
+
+- Seluruh naskah dibaca ulang dari awal sampai akhir. Urutan waktu, kenaikan jabatan, siapa
+  yang hadir, dan siapa yang tahu apa dibetulkan di tempat yang janggal.
+- Kenaikan jabatan tokoh lain diceritakan bertahap: kapan dilantik, sejak kapan menjabat, dan
+  tanda pangkat yang ikut berubah.
+
+### Potret
+
+- Kepala dan kerudung yang tampak rusak pada beberapa potret dibuat ulang.
+- Tokoh utama yang bertambah usia kini tetap orang yang sama.
+- Pakaian bisa berganti di tengah bab ketika adegannya pindah, misalnya toga di ruang sidang.
 
 ### Dari calon jaksa sampai disumpah
 
@@ -135,7 +176,9 @@ petunjuk kepada bawahannya.
   sidik build sumbernya sebelum build aktif dicap, jadi bab yang berubah tidak lolos
   sebagai bab yang sama; `check:save` menguji migrasi 12.9.1, kursor yang masih cocok,
   pemulihan bab yang berubah, dan posisi Ulangi di CI.
-- Perubahan ini untuk versi web. APK dan paket Windows 12.9.1 belum dibangun ulang.
+- `check:story` kini menolak keputusan yang menampilkan kurang dari tiga pilihan di salah satu
+  jalur, dan `check:media` memeriksa potret debat serta pakaian menurut tempat.
+- APK dibangun ulang. Paket Windows dibangun sendiri dari sumbernya (`desktop/README.md`).
 
 ## [12.9.1] - 2026-12-28
 

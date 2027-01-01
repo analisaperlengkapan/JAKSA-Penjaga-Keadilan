@@ -232,9 +232,14 @@ ditampilkan. Jangan mengulang akibatnya, dan jangan membocorkan nilai pilihan it
 Ucapan tokoh utama (`you`) sebelum keputusan sebaiknya berupa pertanyaan atau
 keraguan; sikap tegasnya ditaruh di reaksi supaya jawaban terbaik tidak tertebak.
 
-Satu bab boleh memiliki beberapa keputusan berurutan. Setiap keputusan butuh
-minimal dua opsi, dan setiap jalur harus punya jawaban: minimal satu opsi tanpa syarat,
-atau sepasang opsi yang syaratnya saling melengkapi (`?tanda` dan `!tanda`).
+Satu bab boleh memiliki beberapa keputusan berurutan. Setiap keputusan harus menampilkan
+**minimal tiga pilihan yang bisa diambil** di setiap jalur, juga ketika sebagian opsinya
+bersyarat; `check:story` memeriksanya saat menyimulasikan permainan. Kekecualiannya hanya
+persimpangan karier dan penutup saga (opsi `FIN:` atau `END:`), yang memang cuma punya dua jalan.
+
+Pilihan tambahan pada keputusan yang sudah pernah dirilis ditulis paling akhir dengan token
+`baru`, misalnya `* [5 baru l+1] Label.` Opsi seperti itu tidak mengubah sidik bab, jadi
+simpanan lama tetap berlaku.
 
 Bila hasil sebuah pilihan mengubah keadaan (seseorang ditahan, pergi, atau meninggal),
 beri tanda dan sesuaikan adegan berikutnya, termasuk di bab yang sama. Tanda baru pada
@@ -269,6 +274,46 @@ Teka-teki harus punya tepat satu jawaban terbaik. Setiap teka-teki juga butuh
 pemecah di `scripts/check-puzzles.mjs` yang menghitung ulang jawabannya dari
 tabel, jadi angka yang diubah tanpa memperbarui jawaban akan ketahuan.
 
+### Memilih alat bukti
+
+Keputusan yang dimulai dengan `?b N` menampilkan kartu berfoto. Pemain memilih tepat N kartu,
+dan opsinya adalah **tingkat hasil** menurut jumlah kartu yang meleset.
+
+```text
+?b 3 Enam benda ada di meja. Mana tiga yang kamu ajukan?
+# Yang harus dibuktikan, dalam satu kalimat.
+= ponsel | Pesan pukul 23.05 | "Bilang saja jatuh." | ya | Mengapa kartu ini berguna.
+= uang | Uang tunai di laci | Tiga juta rupiah. | tidak | Mengapa kartu ini tidak menjawab.
+~ Petunjuk (wajib).
+* [10 +terbukti] Semua tepat.
+> Akibat.
+! Penjelasan hukum.
+* [5] Satu meleset.
+* [2] Dua atau lebih meleset.
+```
+
+Kolom kartu: nama foto di `img/bukti/`, nama benda, keterangan, `ya` atau `tidak`, alasan.
+Jumlah kartu `ya` harus sama dengan N, dan kartu pengecohnya harus masuk akal. Kalau kartunya
+bukan bukti, tulis sebutannya: `?b 3 surat: ...`.
+
+### Debat
+
+Bab dengan `@debat lawan | siapa yang harus diyakinkan | penanda_menang` berisi minimal tiga
+ronde `?d`. Setiap opsi diberi cara berargumen, yang tampil sebagai label kecil.
+
+```text
+@debat theo | majelis hakim | theo_terpatahkan
+?d Terdakwa disebut hanya mengetik. Apa jawabanmu?
+* [10 #logika] Bandingkan tanggalnya.
+* [5 #hukum] Jelaskan pasal penyertaan.
+* [2 #rasa] Putar video yang mengharukan.
+```
+
+Cara berargumen: `#bukti`, `#hukum`, `#logika`, `#tanya`, `#akui`, `#gertak`, `#rasa`, `#tunda`.
+Jangan membuat satu cara selalu benar; yang dinilai adalah apakah ia menjawab dalil lawan pada
+ronde itu. Pengukur keyakinan dihitung `js/vn-rules.js`; pada 60% ke atas pemain menang dan
+mendapat penandanya.
+
 Token opsi:
 
 | Token | Arti |
@@ -283,6 +328,8 @@ Token opsi:
 | `END:id` | Langsung ke ending cepat. |
 | `FIN:pool` | Pilih ending pertama yang cocok dari pool (`s5`, `final`, ...). |
 | `syarat&syarat->target` | Rute bersyarat pada opsi. |
+| `baru` | Opsi tambahan sesudah rilis; ditulis paling akhir dan tidak mengubah sidik bab. |
+| `#bukti`, `#hukum`, ... | Cara berargumen, hanya di ronde debat. |
 
 Opsi yang terkunci hanya karena kurang bukti, integritas (`I>=`), atau kepemimpinan
 (`L>=`) tetap ditampilkan beserta alasannya, tanpa isinya. Setiap keputusan wajib
@@ -425,7 +472,8 @@ Compiler **menolak** naskah bila ada:
   pertamanya; `@bg` yang tidak dikenal;
 - flag yang dipakai sebagai syarat tetapi tidak pernah diberikan;
 - teka-teki tanpa judul, tabel, atau petunjuk, jumlah kolom yang tidak sama,
-  atau jawaban terbaik lebih dari satu.
+  atau jawaban terbaik lebih dari satu;
+- pilihan bukti yang jumlah kartu `ya`-nya tidak cocok, atau debat tanpa `@debat`.
 
 Compiler **memperingatkan** bila ada bab atau ending yang tidak terjangkau,
 bukti yang tidak pernah diberikan, atau pool ending yang ending terakhirnya
@@ -434,7 +482,8 @@ masih bersyarat. Naskah yang dirilis sebaiknya tanpa peringatan.
 `scripts/check-story.mjs` lalu menyimulasikan permainan dengan strategi
 terbaik, terburuk, acak, campuran, bertahan, dan integritas rendah. Pemeriksaan
 gagal bila ada jalan buntu, data basi, ending cepat yang tidak tercapai,
-teka-teki yang jawabannya tidak cocok dengan tabelnya, atau jawaban terbaik yang
+teka-teki yang jawabannya tidak cocok dengan tabelnya, keputusan yang di salah satu
+jalur menampilkan kurang dari tiga pilihan, atau jawaban terbaik yang
 terlalu sering paling panjang atau paling pendek (batas 60%).
 Pemeriksaan juga gagal bila naskah memakai "jaksa muda" dengan huruf kecil
 (rancu dengan jenjang jabatan Jaksa Muda; tulis "jaksa baru"), atau bila

@@ -13,7 +13,7 @@ const D = box.window.VN_DATA;
 const M = box.window.VN_MEDIA;
 const problems = [];
 const used = new Set(['img/latar/judul.webp', 'img/latar/akhir-terang.webp', 'img/latar/akhir-kelam.webp']);
-const use = (url, why) => { used.add(url); if (!fs.existsSync(path.join(ROOT, url))) problems.push(`tidak ada: ${url} (${why})`); };
+const use = (url, why) => { used.add(url); const gap = `tidak ada: ${url} (${why})`; if (!fs.existsSync(path.join(ROOT, url)) && !problems.includes(gap)) problems.push(gap); };
 
 const beatsOf = (c) => [...c.beats, ...c.choices.flatMap((q) => [...(q.lead || []), ...q.options.flatMap((o) => o.react || [])]), ...(c.tail || [])];
 
@@ -34,6 +34,8 @@ M.sagaCover.filter(Boolean).forEach((k) => use(M.sceneUrl(k), 'sampul saga'));
 // Potret mengikuti jabatan dan pakaian di setiap bab; kepala kecil dipakai daftar tokoh dan Pohon Perkara.
 for (const c of D.chapters) {
   for (const k of new Set(['you', ...beatsOf(c).flatMap((b) => [b.who, b.show]).filter((w) => D.cast[w])])) use(M.faceUrl(M.face(k, c)), `tokoh ${k} di bab ${c.id}`);
+  for (const b of beatsOf(c)) for (const k of ['you', b.who, b.show]) if (b.place && (k === 'you' || D.cast[k])) use(M.faceUrl(M.face(k, c, null, b.place)), `tokoh ${k} di bab ${c.id}, ${b.place}`);
+  if (c.debate) for (const k of ['you', c.debate.foe]) for (const q of c.choices.filter((x) => x.debate)) use(M.thumbUrl(M.face(k, c, null, q.place)), `pengukur debat bab ${c.id}`);
   if (M.face('you', c) === 'you' && !/· Yuana Wira Jaksa ·/.test(c.echelon)) problems.push(`bab ${c.id}: jabatan "${c.echelon}" belum punya potret`);
 }
 for (const [where, b] of [...D.endings.flatMap((e) => e.epilogue.map((x) => [`akhir ${e.id}`, x])), ...D.callbacks.map((x) => ['epilog bersama', x])]) {
