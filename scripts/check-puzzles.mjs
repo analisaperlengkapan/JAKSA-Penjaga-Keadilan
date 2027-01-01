@@ -36,6 +36,20 @@ const SOLVERS = {
     const to = dayOf(note.match(/sampai (\d+ Agustus)/)[1]);
     return `Laporan ${joinList(rows.filter((r) => dayOf(r[2]) >= from && dayOf(r[2]) <= to).map((r) => r[0]))}`;
   },
+  1603: ({ rows, note }) => {
+    const days = (s) => [...s.matchAll(/\d+ [A-Z]\w+/g)].map((m) => m[0]).sort().join();
+    const late = days(note.match(/sampai pagi: ([^.]+)\./)[1]);
+    return `${only(rows.filter((r) => days(r[2]) === late), 'wilayah')[1]}.`;
+  },
+  1407: ({ rows, note }) => {
+    // Enam angka di tengah nomor induk: tanggal (+40 untuk perempuan), bulan, tahun.
+    const plus = num(note.match(/tanggal di nomor induk ditambah (\d+)/)[1]);
+    const fake = rows.filter(([, sex, born, six]) => {
+      const [d, m, y] = born.split('-');
+      return `${String(+d + (sex === 'P' ? plus : 0)).padStart(2, '0')}${m}${y.slice(2)}` !== six;
+    }).map((r) => r[0]);
+    return `${fake.slice(0, -1).join(', ')}, dan ${fake[fake.length - 1]}.`;
+  },
   2202: ({ rows, note }) => {
     const outlets = [...note.matchAll(/(tambang rakyat|smelter|bengkel galangan) di km (\d+,\d)/g)].map((m) => ({ name: m[1], km: num(m[2]) }));
     const limit = num(note.match(/Baku mutu (\d+,\d+)/)[1]);
@@ -59,6 +73,70 @@ const SOLVERS = {
       if (at >= arrive && at <= t) hits.push(r[0]);
     });
     return `${only(hits, 'desa')}.`;
+  },
+  2602: ({ rows }) => {
+    const count = (s, re) => num((s.match(re) || ['0'])[0]);
+    const seats = rows.map((r) => ({ name: r[0], p: count(r[1], /\d+ (Wakil )?Ketua DPRD/), k: count(r[1], /\d+ ketua fraksi/), a: count(r[1], /\d+ anggota/), got: num(r[2]) }));
+    const hits = [];
+    for (let a = 1; a < 20; a += 1) for (let k = a + 1; k < 25; k += 1) for (let p = k + 1; p < 30; p += 1) {
+      const short = seats.map((s) => ({ ...s, less: s.p * p + s.k * k + s.a * a - s.got })).filter((s) => s.less);
+      const role = short.length === 1 && { [a]: 'Seorang anggota biasa dari', [k]: 'Ketua', [p]: 'Pimpinan DPRD dari' }[short[0].less];
+      if (role) hits.push(`${role} Fraksi ${short[0].name}`);
+    }
+    return only(hits, 'orang yang tidak menerima');
+  },
+  3702: ({ rows, note }) => {
+    const pure = num(note.match(/tepat ([\d.]+) gram/)[1].replace('.', ''));
+    const sample = num(note.match(/contoh (\d+) gram/)[1]);
+    const box = rows.map((r) => ({ name: r[0], n: num(r[1].match(/\d+/)[0]), w: num(r[2].match(/[\d.]+/)[0].replace('.', '')) }));
+    // Berat satu paket utuh: angka yang muncul di kotak terbanyak.
+    const each = box.map((b) => b.w / b.n);
+    const whole = each.slice().sort((a, b) => each.filter((x) => x === b).length - each.filter((x) => x === a).length)[0];
+    const hits = box.map((b) => ({ name: b.name, less: b.n * whole - b.w })).filter((b) => b.less && b.less !== sample)
+      .map((b) => `Kotak ${b.name}, ${['', 'satu', 'dua', 'tiga', 'empat', 'lima', 'enam'][b.less / (whole - pure)]} paket`);
+    return only(hits, 'kotak yang ditukar');
+  },
+  4306: ({ rows, note }) => {
+    // Lunas = pajaknya sendiri ditambah denda sekian kali, dan perkaranya belum di pengadilan.
+    const times = { dua: 2, tiga: 3, empat: 4 }[note.match(/denda (\w+) kali/)[1]] + 1;
+    const money = (x) => num(x.match(/Rp([\d.,]+) miliar/)[1]);
+    return only(rows.filter(([, tax, paid, stage]) => /^Penyidikan$/.test(stage)
+      && Math.abs(money(paid) - money(tax) * times) < 1e-6).map((r) => r[0]), 'perusahaan yang lunas');
+  },
+  4503: ({ rows, note }) => {
+    // Naskah: "dicetak 11 Februari: … nilainya Rp2.318 miliar"; donasi yang membeli selisihnya
+    // jatuh di antara dua tanggal cetak dan besarnya tarif × yang dihilangkan.
+    const drafts = [...note.matchAll(/dicetak (\d+) Februari: .*?nilainya Rp([\d.]+) miliar/g)]
+      .map((m) => ({ day: num(m[1]), value: num(m[2]) }));
+    const rate = num(note.match(/Tarifnya (\d+) persen/)[1]) / 100;
+    const price = Math.round((drafts[0].value - drafts[1].value) * rate * 100) / 100;
+    return only(rows.filter(([day, paid]) => {
+      const d = num(day.match(/\d+/)[0]);
+      return num(paid) === price && d > drafts[0].day && d < drafts[1].day;
+    }).map(([day, paid]) => `${day}, ${paid}`), 'donasi yang membeli temuan');
+  },
+  6502: ({ rows, note }) => {
+    // Semua jam agenda diubah ke WIB, lalu dibandingkan dengan jam pesan pada malam yang sama.
+    const ahead = { WIB: 0 };
+    [...note.matchAll(/([A-Z][\w ]+?)(?: dan ([A-Z][\w ]+?))? (satu|dua) jam lebih cepat/g)].forEach((m) =>
+      [m[1], m[2]].filter(Boolean).forEach((city) => { ahead[city.trim()] = m[3] === 'satu' ? 60 : 120; }));
+    const sent = 23 * 60 + 4;
+    const night = (n) => (n < 12 * 60 ? n + 1440 : n); // lewat tengah malam masih malam yang sama
+    return only(rows.filter(([, city, agenda]) => {
+      const t = night(clock(agenda)) - (ahead[city] || 0);
+      return /Lepas landas/.test(agenda) ? t < sent : t > sent;
+    }).map(([year, city]) => `${year}, ${city}`), 'pesan yang tidak mungkin');
+  },
+  6504: ({ rows }) => {
+    const people = rows.map((r) => r[1]);
+    const says = rows.map(([, , text]) => {
+      const named = people.filter((p) => text.includes(p));
+      return (payer) => (/bukan/.test(text) ? !named.includes(payer) : named.includes(payer));
+    });
+    const fits = people.map((payer) => ({ payer, liars: says.map((f, i) => (f(payer) ? null : people[i])).filter(Boolean) }))
+      .filter((x) => x.liars.length === 1);
+    const { payer, liars } = only(fits, 'pembayar makan malam');
+    return `${payer} yang membayar, dan ${liars[0]} yang berbohong`;
   },
   3103: ({ rows }) => {
     const net = {};

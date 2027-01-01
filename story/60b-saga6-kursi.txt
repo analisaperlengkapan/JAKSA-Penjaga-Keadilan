@@ -1,0 +1,502 @@
+// =====================================================================
+// SAGA VI · KANOPI — bagian Sebelas Kursi (Akta 31)
+// Kapolri, Ketua KPK, pimpinan DPR, DPD, dan BPK, serta ketua umum partai.
+// =====================================================================
+
+@@CAST
+gumilang | Gumilang Satriatama | GS | Ketua Dewan Perwakilan Rakyat | Ketua DPR | #b08a7a | suit short mustache | Menyela orang lain dengan kalimat "izinkan saya mendengarkan".
+bachtiar | Bachtiar Rumantir | BR | Ketua Dewan Perwakilan Daerah | Ketua DPD | #8fa59a | suit grey glasses | Selalu meminta maaf lebih dulu, lalu melakukannya.
+sylvana | Sylvana Hardjono | SH | Ketua Badan Pemeriksa Keuangan | Ketua BPK | #bda7c0 | bun suit | Membawa pulang bunga meja dari setiap jamuan, dan mencatat harganya.
+sarah | Sarah Waromi | SW | Anggota Dewan Perwakilan Daerah | Anggota DPD | #a98b6d | curly suit | Datang ke Senayan dengan satu koper, dan tidak pernah menambah isinya.
+hartati | Tiara Hartati | TH | Inspektur Polisi Satu · Komandan Peleton | Komandan Peleton | #8c9ab0 | police hijab | Anak buahnya lebih tua daripada dia, dan semuanya menunggu aba-abanya.
+@@END
+
+// ---------------------------------------------------------------------
+@@ACT 31 | Sebelas Kursi | Foto sebuah makan malam, dan kursi terakhir yang selalu kosong | Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung
+@summary Sebuah amplop tanpa nama pengirim membuka lagi perkara yang paling lama kamu simpan. Kali ini orang-orang di meja itu duduk di puncak hampir semua lembaga negara.
+@jenjang ja
+// ---------------------------------------------------------------------
+
+@@CLUE b_foto_pantulan | Empat nama di tutup saji | Nama yang benar-benar terekam kamera, terbaca terbalik di perak: Gumilang, Bachtiar, Sylvana, Wijoyo.
+@@CLUE b_pesan_meleset | Pesan dari orang lain | Empat pesan "Saya sehat", satu kalimat, dua pengirim. Yang dari Singapura bukan dari tangan yang sama.
+@@CLUE b_kotak_bekal | Dua kotak bekal | Dua kotak makan dengan retakan yang sama persis, bertukar pemilik setiap Jumat di halte ketujuh.
+@@CLUE b_perintah_lisan | Perintah yang tidak mau ditulis | Rekaman radio malam itu: enam peleton meminta perintah tertulis, dan tidak ada yang menjawab.
+@@CLUE b_suara_ajeng | Empat puluh satu detik | Ucapan ulang tahun yang direkam Ajeng, terlambat sehari, dan tidak pernah terkirim.
+
+@@NODE gumilang | Gumilang Satriatama | 6 | Ketua DPR di kursi kedua | ?b_foto_pantulan
+@@NODE bachtiar | Bachtiar Rumantir | 6 | Ketua DPD di kursi ketiga | ?b_foto_pantulan
+@@NODE sylvana | Sylvana Hardjono | 6 | Ketua BPK di kursi keenam | ?b_foto_pantulan
+@@NODE tirta | Tirta Kusnadar | 6 | Menjual surat perintah yang tidak jadi diteken | ?b_kotak_bekal
+@@LINK tirta | desmond | Memeras dengan surat perintah tanpa tanggal | ?b_kotak_bekal
+@@LINK wijoyo | gumilang | Ketua partainya | ?b_foto_pantulan
+@@LINK wijoyo | bachtiar | Membayar kursinya | ?b_foto_pantulan
+@@LINK sylvana | lukito | Duduk di meja yang sama | ?b_foto_pantulan
+@@LINK panji | wijoyo | Menata kartu namanya | ?b_foto_pantulan
+@@LINK panji | tirta | Memegang rahasianya | ?b_kotak_bekal
+
+=== 6501 | Tanpa Pengirim
+@place Kejaksaan Agung · Ruang Jaksa Agung
+@time Tahun 23 · Bulan ke-9 · 07.20
+@bg agung
+@focus Keaslian foto sebagai bukti, dan pelaporan perkara yang menyangkut pimpinan lembaga negara.
+@note Sebuah amplop tanpa nama pengirim tiba di mejamu. Isinya dokumen yang selama sebelas tahun hanya diketahui tempatnya oleh satu orang.
+narrator: Amplopnya tipis. Perangkonya bergambar pantai, dari negara yang hanya punya pantai dan bank. Tidak ada nama pengirim, dan alamatmu ditulis mesin.
+narrator [?panji_tertahan]: Di dalamnya ada notulen gelar perkara sebelas tahun lalu. Salinan ketiga. Yang dulu dimasukkan Endah ke sebuah map, dan tidak pernah ia katakan map yang mana.
+narrator [!panji_tertahan]: Di dalamnya ada tiga lembar catatan gelar perkara sebelas tahun lalu. Yang dulu dimasukkan Endah ke sebuah map, dan tidak pernah ia katakan map yang mana.
+narrator @maya: Maya memegang kertasnya di ujung-ujung. Di halaman kedua ada satu kata yang digarisbawahi dengan pensil, pelan dan lurus. Jaket.
+maya: Ini disimpan Bu Endah, Pak.
+you: Bu Endah sudah meninggal hampir sembilan tahun.
+maya: Berarti ada yang membuka lemarinya. (meletakkan kertas itu, lalu menjauhkan tangannya) Dan menunggu sampai Bapak duduk di kursi ini.
+narrator: Telepon di meja menyala. Resepsionis di bawah terdengar seperti orang yang sedang berdiri tegak. Ada tamu. Tidak ada di jadwal.
+narrator @panji: Kapolri masuk sendirian. Empat bintang, dan dua gelas kertas di satu tangan.
+panji: Hitam, tanpa gula. (menaruh satu di depanmu, tepat di atas lingkaran bekas gelas yang lama) Saya lewat. Saya ingat kamu belum sarapan.
+you: Masa dinas Bapak mestinya berakhir tahun lalu.
+panji: Presiden memperpanjang. Katanya sulit mencari orang yang ingatannya bagus. (melihat amplop itu) Perangkonya cantik. Dari siapa?
+you: Tidak ditulis.
+panji: (tersenyum) Yang begitu biasanya dari teman lama. (di pintu, tanpa menoleh) Salam untuk Ibu. Mangga di halamannya sudah boleh dipetik, yang sebelah timur.
+@place Gedung Bundar · Ruang Tim Kanopi
+@time Sore itu
+narrator @siber: Kartu memori dari liontin Ajeng sudah sebelas tahun di lemari pendingin laboratorium. Alatnya baru sekarang cukup bagus untuk bertanya lagi.
+siber: Saya punya dua, Pak. (menyalakan layar kiri) Yang ini sudah dipertajam kecerdasan buatan. Cantik. Sebelas nama, semuanya terbaca.
+siber: Yang ini tidak saya apa-apakan. (menyalakan layar kanan) Cuma saya tumpuk dari tujuh jepretan. Kartu namanya tetap buram. Tapi di tengah meja ada tutup saji dari perak. Empat kartu memantul di situ. Terbalik, dan bengkok.
+? {A} Sebelas nama yang jelas, atau empat nama yang bengkok. Foto mana yang masuk ke berkas?
+* [2 s-3] Yang sebelas nama. Untuk perkara sebesar ini, gambar harus bisa dibaca siapa saja.
+> Nama kedelapan di foto itu seorang menteri, dan menteri itu sudah meninggal dua tahun sebelum makan malamnya. Mesin itu tidak berbohong. Ia hanya menebak, dengan huruf yang bagus.
+! Kecerdasan buatan yang mempertajam gambar mengisi bagian yang hilang dengan tebakan. Hasilnya bukan rekaman peristiwa, jadi tidak bisa dipakai sebagai bukti tentang siapa yang hadir.
+< siber: Mesinnya sopan, Pak. Kalau tidak tahu, ia tidak mau bilang tidak tahu.
+* [10 s+2 +b_foto_pantulan] Yang empat nama. Catat caranya langkah demi langkah, dan tulis bahwa tujuh yang lain memang tidak terbaca.
+> Kalian membacanya dengan cermin kecil milik Maya. Gumilang. Bachtiar. Sylvana. Wijoyo. Ketua DPR, Ketua DPD, Ketua BPK, ketua umum partai. Sesudah nama keempat tidak ada yang minta cermin itu lagi.
+! Penggabungan beberapa jepretan hanya memakai apa yang sungguh terekam, dan langkahnya bisa diulang ahli lain. Menyebut yang tidak terbaca sama pentingnya dengan menyebut yang terbaca.
+< maya: (menutup cerminnya) Saya kira yang kita cari satu orang, Pak. Ternyata satu negara sedang makan malam.
+* [5 +b_foto_pantulan] Jangan pakai fotonya dulu. Tanyakan kepada Clara dan Lukito siapa saja yang duduk di sana.
+> Clara menyebut empat nama. Lukito menyebut empat nama yang sama, lalu membetulkan urutan duduknya. Baru sesudah itu kamu berani melihat pantulannya. Cocok. Tetapi pembela kelak akan bertanya siapa yang lebih dulu, ingatan atau fotonya.
+! Keterangan saksi dan foto saling menguatkan kalau diperiksa terpisah. Periksa bukti bendanya lebih dulu, supaya tidak dituduh dicocok-cocokkan dengan keterangan.
+< siber: Jadi yang bengkok ini nanti dipakai, Pak? Saya sudah telanjur sayang.
+narrator: Di papan, kamu menulis empat nama dan tiga nomor kursi yang sudah kamu tahu. Kapolri tidak ada di foto itu. Yang ada hanya kartunya, di depan kursi yang paling dekat dengan dapur. P.W. Tidak ada piring di depannya.
+? {B} Sebentar lagi kamu akan menyidik orang yang duduk di puncak hampir setiap lembaga. Siapa yang kamu beri tahu malam ini?
+* [4 s-1 w-1] Tidak seorang pun. Tunggu sampai berkasnya lengkap, karena siapa saja bisa pernah duduk di meja itu.
+> Tiga minggu kemudian Presiden mendengarnya dari Ketua DPR, dengan kata "kudeta" di dalamnya. Ia tidak marah. Ia hanya bertanya mengapa bukan kamu yang lebih dulu datang.
+! Kerahasiaan penyidikan perlu dijaga, tetapi Jaksa Agung bertanggung jawab kepada Presiden. Perkara yang bisa mengguncang lembaga negara dilaporkan lebih awal, langsung, dan terbatas.
+< arifin: Saya insinyur, Pak Jaksa Agung. Saya lebih suka diberi tahu sebelum jembatannya goyang.
+* [10 s+1 w+1 t+1 +tim_lima] Presiden, langsung dan tertulis, satu lembar saja. Lalu tim kecil lima orang yang disumpah, tanpa telepon.
+> Presiden membaca lembar itu dua kali, lalu menyimpannya di dalam buku tabel logaritma. "Di sini tidak ada yang pernah membuka," katanya. Ia mengantarmu sampai ke pintu, sesuatu yang biasanya tidak ia lakukan.
+! Jaksa Agung bertanggung jawab langsung kepada Presiden. Laporan tertulis yang dibatasi jumlah pembacanya menjaga rahasia sekaligus menjaga pertanggungjawaban.
+< you: Lima orang, Maya. Kalau bocor, kita tinggal menghitung sampai lima.
+* [1 s-1 w-2 t+5] Rakyat. Empat nama itu dibacakan di depan wartawan malam ini juga, sebelum ada yang sempat menghapus jejak.
+> Empat kantor mengeluarkan bantahan pada menit yang sama, dengan kalimat pembuka yang sama. Besoknya ada pesanan mesin penghancur kertas dari tiga gedung di Senayan. Penjualnya mengira itu lelang.
+! Mengumumkan nama sebelum ada penetapan dan bukti yang cukup melanggar praduga tidak bersalah, dan memberi peringatan kepada orang yang seharusnya digeledah lebih dulu.
+< maya: Cerminnya masih saya simpan, Pak. Kalau-kalau kita perlu bercermin.
+
+=== 6502 | Pukul 23.04
+@place Kejaksaan Agung · Ruang Jaksa Agung
+@time Malam itu · 23.01
+@bg night
+@focus Data lalu lintas telekomunikasi, izin pengadilan, dan membaca bukti tanpa lebih dulu memilih pelakunya.
+@note Selama sebelas tahun, pesan yang sama datang kepadamu dari nomor yang selalu baru. Kamu menyimpan semuanya, dan tidak pernah menceritakannya kepada siapa pun selain Maya.
+@puzzle Satu kalimat, empat kali. Apakah tangannya sama?
+narrator: Ponselmu ada di tengah meja. Kalian bertiga duduk mengelilinginya seperti orang menunggu sesuatu keluar dari lubang.
+maya: Mungkin malam ini tidak, Pak.
+you: Setiap kali saya menyentuh perkara ini, ia tahu.
+narrator: 23.02. Di luar, lampu lorong padam sendiri karena tidak ada lagi yang berjalan. 23.03. Siber menahan napas, lalu malu karena terdengar.
+narrator: 23.04. Ponsel itu bergetar. Ia bergeser setengah sentimeter di atas kayu, ke arahmu.
+narrator: "Saya sehat. Jangan dicari, ya."
+siber: (sangat pelan) Saya kira Bapak bercanda.
+maya: Yang kami punya ada empat yang menaranya masih tersimpan di operator. Izin pengadilannya sudah keluar. (meletakkan satu lembar) Dan ini agenda dinas Pak Kapolri pada empat malam itu.
+?? Pesan mana yang tidak mungkin dikirim Panji?
+# Empat pesan · semuanya diterima ponselmu pukul 23.04 WIB
+| Pesan | Dikirim dari | Agenda Panji malam itu, waktu setempat |
+| Tahun 12 | Bandar Karya | Rapat di Bandar Karya selesai pukul 22.30 |
+| Tahun 14 | Singapura | Lepas landas dari Singapura pukul 23.50 |
+| Tahun 17 | Kuala Lumpur | Mendarat di Kuala Lumpur pukul 23.55 |
+| Tahun 20 | Jayapura | Mendarat di Jayapura pukul 00.50 |
+% Bandar Karya memakai WIB. Singapura dan Kuala Lumpur satu jam lebih cepat daripada WIB. Jayapura dua jam lebih cepat. Nomornya berbeda-beda, dan semuanya hanya dipakai sekali.
+~ Ubah dulu semua jam agenda ke WIB, baru bandingkan dengan 23.04.
+* [3] Tahun 20, Jayapura. Pukul 23.04 pesawatnya jelas belum mendarat.
+> Siber menggeser penanya ke kolom jam. Pukul 00.50 di Jayapura baru 22.50 di sini. Ia sudah mendarat empat belas menit, cukup untuk menyalakan sebuah ponsel sambil menunggu kopernya.
+! 00.50 WIT sama dengan 22.50 WIB, jadi ia sudah berada di Jayapura. Yang tidak mungkin pesan tahun 14: 23.50 di Singapura sama dengan 22.50 WIB, dan ketika pesannya terkirim ia sudah di udara.
+* [3] Tahun 17, Kuala Lumpur. Ia baru mendarat hampir satu jam sesudah pesan itu terkirim.
+> "Jam setempat, Pak," kata Maya, sehalus mungkin. Di sini waktu itu baru 22.55. Ia sudah di darat sembilan menit.
+! 23.55 waktu Kuala Lumpur sama dengan 22.55 WIB, jadi ia sudah tiba. Yang tidak mungkin pesan tahun 14: pesawatnya meninggalkan Singapura 22.50 WIB, empat belas menit sebelum pesan dikirim dari kota itu.
+* [10 +b_pesan_meleset] Tahun 14, Singapura. Ketika pesan itu terkirim, ia sudah meninggalkan kota itu empat belas menit.
+> Maya menghitungnya sekali lagi dengan jari. Tiga pesan dari tangan yang sama. Satu bukan. "Yang ini malam sesudah pemakaman Bu Endah," katanya. Lalu, karena tidak ada yang menjawab: "Jadi yang satu ini siapa, Pak?"
+! 23.50 waktu Singapura sama dengan 22.50 WIB. Pukul 23.04 WIB Panji sudah di udara. Tiga pesan lain cocok: 22.30, 22.55, dan 22.50 WIB, semuanya sebelum 23.04 dan di kota yang benar.
+* [1] Tidak ada. Kalimatnya sama, jamnya sama, jadi pengirimnya pasti orang yang sama.
+> Siber membuka mulut, lalu menutupnya lagi. Maya menuliskan "semua" di berkasnya dengan pensil, bukan pulpen. Ia melakukannya supaya gampang dihapus.
+! Kalimat yang sama bisa ditiru siapa saja yang pernah membacanya. Periksa satu per satu: pesan tahun 14 dikirim dari Singapura 23.04 WIB, sedangkan pesawat Panji berangkat 22.50 WIB.
+narrator: Kalimat itu pernah kamu baca di dalam mobil yang mogok di tengah hujan. Waktu itu kamu mematikan layarnya dan menyalakan semua lampu di rumah. Kamu yakin sedang diancam. Sekarang kamu tidak yakin sedang apa.
+you: Kosongkan kolomnya. Jangan ditebak.
+maya: (menulis tanda tanya kecil) Ponselnya masih menyala, Pak. Yang malam ini. Siapa pun dia, dia belum mematikannya.
+? {K} Selama sebelas tahun kamu tidak pernah membalasnya. Nomor itu masih aktif. Apa yang kamu lakukan?
+* [10 w+1 t-1 +ponsel_dilacak] Jangan balas. Minta izin penyadapan malam ini, dan siapkan orang untuk tanggal berikutnya ia pasti menulis.
+> Kalian memeriksa kalender. Enam minggu lagi Maryati berulang tahun. Pukul sebelas malam lewat sedikit, seseorang di negeri ini akan memegang ponsel itu, karena ia tidak pernah lupa. Kali ini ada surat hakim yang menunggunya.
+! Penyadapan memerlukan dasar undang-undang dan izin pengadilan. Kebiasaan yang selalu tepat waktu adalah jejak: ia memberitahumu kapan barang bukti itu akan berada di tangan pemiliknya.
+< you: Dia bangga pada ingatannya. Biarkan ingatannya yang mengantar kita.
+* [5 t+2] Balas satu kalimat saja, supaya ia tetap menyalakan ponselnya: "Kamu di mana?"
+> Jawabannya datang dalam empat detik. Sebuah foto pohon mangga, diambil malam hari, dari luar pagar. Cabang yang sebelah timur. Kejari Rengasgede mengirim dua orang dalam sebelas menit. Tidak ada siapa-siapa. Foto itu diambil minggu lalu.
+! Memancing pelaku tanpa rencana pengamanan membuka risiko bagi orang yang bisa ia sakiti. Setiap kontak dengan terduga perlu dirancang bersama tim, bukan dilakukan karena kesal.
+< maya: (sudah menelepon) Ibu baik-baik saja, Pak. Beliau tanya kenapa petugasnya kurus-kurus.
+* [2 s-1 w-1 t+3] Telepon nomor itu, dan katakan bahwa kamu tahu siapa dia.
+> Ia mengangkatnya. Tidak ada suara. Hanya bunyi sendok yang diaduk pelan di dalam gelas, sembilan putaran, lalu diketukkan dua kali di bibirnya. Sambungan terputus. Ponsel itu tidak pernah menyala lagi.
+! Memberi tahu terduga bahwa ia sudah dikenali sebelum buktinya diamankan hampir selalu berakhir dengan hilangnya bukti itu.
+< siber: (menghitung tanpa sadar) Sembilan. Kenapa saya menghitungnya, ya.
+
+=== 6503 | Halte Ketujuh
+@place Lapas Kelas I · Ruang Kunjungan
+@time Tahun 23 · Bulan ke-10 · awal bulan
+@bg detention
+@focus Pemerasan oleh pejabat, pemberhentian sementara pimpinan KPK, dan menjaga lembaga tetap bekerja.
+@note Mantan menteri Desmond Arwanto sudah menjalani pidananya selama empat tahun. Ia baru mau bicara sesudah melihat sebuah wawancara televisi tentang hidup sederhana.
+@puzzle Bagaimana orang paling miskin di Jakarta menerima dua miliar sebulan?
+narrator @desmond: Ia menonton televisi di ruang kunjungan dengan punggung membelakangi layarnya. Katanya ia sudah tidak percaya pada apa pun yang ditampilkan kaca.
+desmond: Waktu kamera itu baru ketahuan, beliau memanggil saya ke rumahnya. Atapnya bocor. Saya disuguhi air putih. Di meja ada surat perintah penyidikan, atas nama saya. Sudah lengkap. Cuma belum ada tanggalnya.
+you: Beliau minta apa?
+desmond: Tidak minta. Beliau bilang, "Saya ini orang yang gampang lupa, Pak Menteri. Kalau ada yang mengingatkan saya setiap bulan, saya lupa menulis tanggalnya." (menelan ludah) Dua miliar. Setiap Jumat, seperempatnya.
+you: Lewat mana?
+desmond: Lewat bekal. (tertawa pendek, lalu tidak jadi) Ajudan saya disuruh naik bus. Membawa nasi.
+narrator: Ketua KPK sedang menjalani periode keduanya. Ia naik bus setiap hari, dan seluruh negeri tahu nomor busnya. Tidak ada orang yang lebih sulit dituduh daripada orang yang difoto sedang makan tempe.
+?b 3 Mana tiga yang menunjukkan bahwa ia memeras, bukan sekadar menerima?
+# Cari ancamannya, caranya, dan jadwalnya.
+= draf | Surat perintah tanpa tanggal | Ditemukan di laci rumahnya, atas nama Desmond. Kertasnya sudah menguning lima tahun. | ya | Inilah ancamannya. Surat yang benar diteken lalu dijalankan; yang ini disimpan supaya ada yang takut.
+= kotak-nasi | Dua kotak bekal yang retak | Retakannya sama persis, sampai ke cabang terkecil. Dibuat dengan mesin laser. | ya | Inilah caranya. Kotak yang satu naik di halte pertama, yang satunya turun di halte ketujuh.
+= kartu-akses | Catatan kartu bus | Tepat 41 hari Jumat ia turun di halte ketujuh, padahal kantornya di halte kesembilan. | ya | Inilah jadwalnya. Kartu itu dibelikan kantornya sendiri, untuk contoh kesederhanaan.
+= foto-lapangan | Foto ia makan tempe | Dimuat di sebelas koran. | tidak | Tempe bukan kejahatan. Ini hanya menjelaskan mengapa tidak ada yang memeriksa kotaknya.
+= podium | Rekaman ceramahnya | "Hidup sederhana adalah benteng." | tidak | Enak didengar, dan tidak membuktikan apa-apa.
+= tagihan | Tagihan perbaikan atap | Sudah lunas tiga tahun lalu, tetapi atapnya tidak pernah diperbaiki. | tidak | Lucu dan menyedihkan. Ini soal kesan yang ia jaga, bukan soal uang Desmond.
+~ Pemerasan punya tiga kaki: yang menakutkan, yang mengantar, dan kapan datangnya.
+* [10 +b_kotak_bekal] Suratnya, kotaknya, dan hari Jumatnya.
+> Kalian menaruh dua kotak itu berdampingan di meja pemeriksaan. Tirta memandanginya lama. "Yang kiri," katanya akhirnya. "Yang itu pemberian istri saya. Yang asli." Kalian menyita yang kanan lebih dulu.
+! Pejabat yang dengan menyalahgunakan kekuasaannya memaksa orang memberikan sesuatu melakukan pemerasan (Pasal 12 huruf e UU Tipikor). Ancamannya tidak harus berupa teriakan; surat tanpa tanggal sudah cukup.
+* [5 +b_kotak_bekal] Dua cukup kuat. Yang satu lagi cuma cocok untuk koran.
+> Penyidikmu mengumpulkan yang kurang dalam seminggu. Selama seminggu itu Tirta diwawancarai empat kali, dan di setiap wawancara ada kotak bekalnya.
+! Unsur pemerasan adalah paksaan dengan kekuasaan. Setiap bukti yang dipilih harus menunjuk ke salah satu bagiannya.
+* [2 +b_kotak_bekal] Semuanya tentang citranya. Tidak ada yang tentang perasnya.
+> Maya menyusun ulang mejanya tanpa berkata apa-apa. Ia menyingkirkan tempe itu paling dulu.
+! Membuktikan bahwa seseorang munafik tidak sama dengan membuktikan bahwa ia memeras.
+? {B} Ia Ketua KPK. Di gedungnya ada 140 perkara yang sedang berjalan. Bagaimana kamu menyentuhnya?
+* [3 w-2 t+2] Segel gedungnya dan angkut semua berkasnya ke Gedung Bundar, sebelum ada yang sempat menghilangkan sesuatu.
+> Selama sebelas hari, 140 perkara berhenti. Enam tersangka meminta bebas karena masa penahanannya lewat, dan empat mendapatkannya. Salah satunya mengirimimu parsel.
+! Penyidikan terhadap satu pimpinan tidak boleh melumpuhkan lembaganya. Penggeledahan dibatasi pada tempat dan dokumen yang berkaitan dengan perkaranya, dengan izin pengadilan.
+< maya: Parselnya saya catat sebagai gratifikasi, Pak. Isinya sirup.
+* [10 s+1 w+2 +kpk_tetap_jalan] Tetapkan ia, laporkan kepada Presiden agar diberhentikan sementara, dan duduk bersama empat pimpinan lain supaya 140 perkara itu tetap jalan.
+> Keputusan Presiden terbit dalam dua hari. Empat pimpinan yang tersisa datang ke kantormu lewat pintu samping, membawa daftar perkara. Mereka tidak meminta apa-apa. Mereka hanya ingin tahu apakah masih boleh bekerja.
+! Pimpinan KPK yang menjadi tersangka tindak pidana kejahatan diberhentikan sementara dengan Keputusan Presiden (Pasal 32 UU KPK). Lembaganya tetap berjalan, dan itulah yang harus dijaga.
+< you: Besok pagi, tolong, semua orang melihat gedung Ibu dan Bapak buka jam delapan. Lampunya dinyalakan semua.
+* [5 s-2] Temui ia diam-diam, dan minta ia mundur karena alasan kesehatan. Kepercayaan rakyat terlalu mahal untuk dipertaruhkan.
+> Ia setuju, dengan mata berkaca-kaca. Perpisahannya disiarkan langsung. Ia naik bus untuk terakhir kali, dan orang-orang di halte menangis. Kamu menonton dari kantor, dan tidak bisa menceritakan kepada siapa pun mengapa kamu mematikan televisinya.
+! Mundur diam-diam tidak menghapus pidananya. Menyembunyikan perkara demi nama baik lembaga justru yang merusak kepercayaan ketika akhirnya ketahuan.
+< maya: Di halte ketujuh ada yang menaruh bunga, Pak.
+@place Halte Ketujuh
+@time Jumat berikutnya · 06.10
+@bg road
+narrator @tirta: Ia turun dari bus dengan kotak bekal di pangkuan tangannya, dan melihat kalian berdiri di bawah papan halte. Ia tidak lari. Ia mencari-cari wartawan, lalu tampak kecewa karena tidak ada.
+tirta: Saya pulang naik bus, kan, Pak Jaksa Agung?
+you: Hari ini naik mobil kami.
+tirta: (duduk di bangku halte, tiba-tiba menjadi sangat tua) Kursi saya nomor tujuh. Kamu tahu aturannya? Setiap orang di meja itu menaruh satu map tentang dirinya sendiri. Supaya tidak ada yang berani pulang duluan.
+tirta: Semua map itu dipegang satu orang. Dia tidak pernah minta uang. (mengelus retakan di kotaknya) Waktu saya tanya ia mau apa, katanya ia cuma suka mengingat.
+
+=== 6504 | Satu yang Berbohong
+@place Gedung Bundar · Empat Ruang Pemeriksaan
+@time Tahun 23 · Bulan ke-10 · akhir bulan
+@bg agung
+@focus Pemeriksaan serentak pimpinan lembaga negara, dan pemberhentian sementara Kapolri.
+@note Empat orang dari foto itu diperiksa pada jam yang sama, di empat ruangan yang terpisah. Persetujuan Presiden untuk memeriksa Ketua BPK sudah terbit minggu lalu.
+@puzzle Empat orang sepakat untuk jujur, kecuali satu.
+narrator @sarah: Seorang perempuan menunggu di lobi sejak subuh dengan satu koper. Ia anggota DPD dari provinsi yang kabupaten terjauhnya baru punya listrik tahun lalu. Kopernya berisi uang, dan ia tampak jijik membawanya.
+sarah: Tiga miliar. Untuk memilih ketua yang benar. (mendorong koper itu dengan kaki) Saya tanda tangani kuitansinya dengan nama lengkap, supaya mereka merasa aman. Kampung saya belum punya jembatan, Pak. Saya tahu persis berapa jembatan yang ada di dalam situ.
+you: Ibu menyimpannya berapa lama?
+sarah: Sebelas bulan. Tiap malam saya tidur membelakangi lemari.
+narrator: Lalu empat pintu ditutup bersamaan. Maya berdiri di lorong dengan empat lembar kertas, dan membawa jawabannya dari satu pintu ke pintu yang lain seperti pelayan rumah makan.
+gumilang: Izinkan saya mendengarkan pertanyaannya sampai selesai. (tidak mendengarkan) Yang membayar makan malam itu Bachtiar. Semua orang tahu ia murah hati.
+bachtiar: Maaf sebelumnya. Bukan saya yang membayar. Bukan Bu Sylvana juga. Maaf.
+sylvana: Kalau bukan Gumilang, ya Wijoyo. Saya hanya mencatat harga bunganya. Empat juta rupiah. Saya bawa pulang.
+wijoyo: Gumilang? Membayar? (tertawa lembut sampai batuk) Saudara, ia ke toilet saja menunggu ditraktir. Bukan dia. (sesudah batuknya reda) Ibu Saudara masih menjahit?
+narrator [?telepon_wijoyo]: Di map ruang empat ada selembar catatan lama, diteken kamu dan Rusdi: sebuah telepon pada siang hari, enam belas tahun lalu. Pertanyaannya waktu itu sama persis.
+maya: Clara bilang ada aturannya, Pak. Kalau suatu hari tertangkap, tepat satu orang yang berbohong. Yang lain harus jujur, supaya ceritanya kelihatan hidup. (membalik kertasnya) Yang berbohong berganti-ganti. Yang menentukan gilirannya Panji.
+?? Siapa yang membayar makan malam itu, dan siapa yang berbohong?
+# Empat jawaban dari empat ruangan
+| Ruang | Siapa | Keterangannya |
+| 1 | Gumilang | Yang membayar Bachtiar |
+| 2 | Bachtiar | Yang membayar bukan Bachtiar dan bukan Sylvana |
+| 3 | Sylvana | Yang membayar Gumilang atau Wijoyo |
+| 4 | Wijoyo | Yang membayar bukan Gumilang |
+% Yang membayar salah satu dari mereka berempat. Tepat satu orang berbohong.
+~ Andaikan pembayarnya satu orang, lalu hitung berapa keterangan yang menjadi salah. Ulangi untuk orang berikutnya.
+* [3] Bachtiar yang membayar, dan Wijoyo yang berbohong.
+> Maya mencoba menyusunnya di papan. Kalau Bachtiar yang membayar, ia sendiri berbohong, dan Sylvana juga. Itu sudah dua, dan aturannya hanya mengizinkan satu.
+! Bila Bachtiar pembayarnya, keterangan Bachtiar dan Sylvana sama-sama salah. Hanya bila Wijoyo yang membayar jumlah yang salah tepat satu, yaitu keterangan Gumilang.
+* [10 +penjamu_ketahuan] Wijoyo yang membayar, dan Gumilang yang berbohong.
+> Kamu masuk ke ruang empat dan menaruh tagihan restoran di depannya, hanya setengah terbuka. Wijoyo berhenti tertawa. "Siapa yang giliran bohong hari ini?" tanyanya. Kamu menyebut namanya. Ia menggeleng. "Anak itu. Bohong saja tidak becus."
+! Kalau Wijoyo pembayarnya, hanya keterangan Gumilang yang salah; tiga lainnya benar. Untuk tiga kemungkinan lain, yang salah selalu dua atau lebih.
+* [4] Gumilang yang membayar, dan Gumilang pula yang berbohong.
+> Masuk akal untuk seorang politikus. Hanya saja Wijoyo bersumpah bukan Gumilang, jadi ia ikut berbohong. Dua orang. Maya menghapus papannya.
+! Bila Gumilang pembayarnya, keterangan Gumilang dan Wijoyo sama-sama salah. Yang menghasilkan tepat satu kebohongan hanya Wijoyo sebagai pembayar.
+* [2] Sylvana yang membayar, dan Bachtiar yang berbohong demi melindunginya.
+> Alasannya romantis, hitungannya tidak. Kalau Sylvana yang membayar, tiga keterangan menjadi salah, termasuk keterangannya sendiri.
+! Bila Sylvana pembayarnya, keterangan Gumilang, Bachtiar, dan Sylvana salah. Tepat satu kebohongan hanya muncul bila Wijoyo yang membayar.
+narrator: Sore itu empat orang keluar dari empat pintu dengan rompi yang warnanya sama. Mereka tidak saling menyapa. Di lorong, tanpa sadar, mereka berbaris menurut nomor kursi.
+arifin @telepon: Saya sudah baca. (lama) Kalau saya memberhentikan seorang Kapolri, saya perlu persetujuan DPR. Ketua DPR-nya sekarang duduk di lorong Saudara.
+? {K} Panji masih memimpin setengah juta polisi. Apa yang kamu sarankan kepada Presiden?
+* [5] Tunggu DPR memilih ketua baru dan bersidang. Prosedurnya begitu, dan prosedur sebaiknya jangan dikorbankan.
+> DPR akan bersidang lagi tujuh belas hari lagi. Pada hari ketiga, tujuh saksi menarik keterangannya. Pada hari kelima, dua di antaranya ditemukan sedang liburan di tempat yang tidak bisa dihubungi.
+! Persetujuan DPR memang diwajibkan. Tetapi untuk keadaan mendesak undang-undang menyediakan jalan lain yang sama sahnya, dan melindungi saksi termasuk keadaan mendesak.
+< arifin: Tujuh belas hari. Saya pernah kehilangan jembatan dalam tujuh belas menit.
+* [2 s-1 w-2 t+4] Biar jaksa yang menjemput Kapolri malam ini juga, langsung di kantornya.
+> Enam jaksa dengan map berdiri di depan gerbang markas besar. Di dalamnya ada empat ribu orang yang tidak tahu apa-apa, selain bahwa pimpinannya hendak dibawa pergi. Kalian pulang membawa map yang sama, dan malam itu juga gerbangmu sendiri dikunjungi balasan.
+! Menangkap pimpinan angkatan bersenjata di markasnya tanpa koordinasi dengan Presiden mengundang bentrokan. Kepemimpinannya diselesaikan lebih dulu, baru orangnya.
+< maya: Pak, saya minta izin duduk. Sebentar saja.
+* [10 s+1 w+1 +kapolri_sementara] Bapak boleh memberhentikannya sementara dan menunjuk pelaksana tugas, lalu meminta persetujuan DPR sesudahnya. Itu untuk keadaan mendesak.
+> Di ujung telepon terdengar halaman buku dibalik, lalu bunyi pensil. "Pasal sebelas," kata Presiden. "Saya lupa bahwa orang yang menulis undang-undang ini juga pernah ketakutan." Ia minta waktu sampai besok pagi. Panji ternyata tidak menunggu besok pagi.
+! Dalam keadaan mendesak Presiden dapat memberhentikan sementara Kapolri dan mengangkat pelaksana tugas, lalu meminta persetujuan DPR (Pasal 11 UU 2/2002 tentang Polri).
+< you: Undang-undangnya ada, Pak Presiden. Cuma belum pernah ada yang mau memakainya.
+
+=== 6505 | Gerbang
+@place Kejaksaan Agung · Gerbang Depan
+@time Malam itu · 22.10
+@bg night
+@focus Menghadapi orang bersenjata tanpa menembak, pelindungan jaksa oleh negara, dan perintah yang tidak sah.
+@note Dua ratus anggota kepolisian bersenjata lengkap mengepung Kejaksaan Agung, dengan alasan ada ancaman bom. Di dalam ada empat tersangka, dua belas saksi, dan semua map.
+narrator: Lampu jalan padam lebih dulu, dari ujung ke ujung, satu per satu, seperti ada yang berjalan sambil mematikannya. Sesudah itu baru terdengar truknya.
+narrator: Dua puluh truk. Helm, tameng, laras panjang. Mereka berbaris di seberang gerbang tanpa berteriak. Kamu teringat sesuatu yang pernah dikatakan Ningsih di sebuah rumah di desa: ia lebih suka kalau mereka teriak.
+suara @radio: Kepada seluruh penghuni gedung. Ada laporan ancaman bom. Demi keselamatan, semua orang dan semua barang bukti akan kami amankan. Buka gerbangnya dalam tiga puluh menit.
+bima: (sudah memakai loreng, untuk pertama kali sejak lama) Empat puluh prajurit saya di dalam pagar, Pak. Sah, sesuai perintah pelindungan. Mereka dua ratus. (mendekat) Anak-anak saya dan anak-anak itu umurnya sama. Kalau ada satu yang jarinya gemetar, besok pagi kita bukan lagi negara yang sama.
+narrator: Di jendela lantai empat, Gumilang, Bachtiar, Sylvana, dan Wijoyo berdiri berderet. Untuk pertama kalinya mereka sungguh-sungguh berharap kamu menang.
+? {H} Tiga puluh menit. Empat puluh laras di dalam, dua ratus di luar. Apa perintah pertamamu?
+* [0 w-9 t+5 END:dua_barisan] Majukan pasukan TNI sampai ke gerbang, laras ke depan. Mereka harus tahu bahwa kita tidak takut.
+> Bima memandangmu lama sekali. Ia mengulang perintahmu pelan-pelan, kata demi kata, seperti orang yang berharap salah dengar.
+! Mengadu dua barisan bersenjata dalam gelap adalah cara tercepat membuat orang mati tanpa ada yang pernah berniat membunuh.
+< bima: Siap. (tidak bergerak) Bapak yakin?
+* [10 w+3 t-2 +gerbang_tenang] Semua laras di dalam pagar diturunkan, lampu halaman dinyalakan penuh, lalu saya sendiri yang ke gerbang, bicara dengan komandan terdepannya.
+> Empat puluh laras turun bersamaan, dan bunyinya sampai ke seberang jalan. Halaman itu terang seperti lapangan bola. Dari sana mereka bisa melihat persis apa yang ada di balik pagar: perempuan yang membawa termos, tukang kebun, dan seorang Jaksa Agung tanpa rompi.
+! Meredakan ketegangan dimulai dari pihak yang lebih dulu berani terlihat. Pelindungan jaksa oleh TNI dan Polri diatur Perpres 66/2025, dan tujuannya melindungi, bukan berhadap-hadapan.
+< bima: Kalau Bapak ditembak, saya yang menulis laporannya. (menyerahkan senter) Tolong jangan. Saya tidak pandai menulis.
+* [5] Kunci semua pintu, matikan lampu, dan tunggu sampai Presiden memberi perintah.
+> Gelap bertemu gelap. Menjelang tengah malam seseorang di seberang menjatuhkan helmnya, dan dua ratus empat puluh orang mengokang senjata pada detik yang sama. Butuh sebelas menit sampai semuanya bernapas lagi.
+! Menunggu tidak salah, tetapi ketegangan tidak ikut menunggu. Kegelapan dan diam membuat kesalahan kecil bisa menjadi tembakan pertama.
+< bima: (berbisik) Helm. Cuma helm. Semua diam di tempat.
+@place Kejaksaan Agung · Jeruji Gerbang
+@time 22.31
+narrator @hartati: Komandan peleton terdepan seorang perempuan muda. Inspektur satu. Ia berdiri tegak sekali, cara orang berdiri kalau lututnya sebenarnya tidak setuju.
+hartati: Mohon izin, Pak. Gerbangnya harus dibuka.
+you: Siapa yang memerintah?
+hartati: Pimpinan, Pak. (ragu) Lewat telepon.
+narrator: Ia memandang wajahmu lebih lama daripada yang diperlukan. Lalu matanya turun ke dadanya sendiri, ke kantong yang dikancingkan. Ada sesuatu di dalamnya yang pinggirnya berwarna biru.
+hartati [?yuli_diperingatkan]: Bapak dulu pernah menulis nomor telepon di selembar kain. Saya yang menelepon malam itu. Saya delapan tahun. (suaranya pecah sedikit) Bapak yang mengangkat pada dering pertama.
+hartati [!yuli_diperingatkan]: Waktu saya delapan tahun, Ibu saya pergi ke Kebun Randu, Pak. Jualan kain. Helm saya ketinggalan di motornya. Bapak yang mencari dia malam itu.
+you [?yuli_selamat]: Kain yang biru masih ada?
+hartati [?yuli_selamat]: (hampir tersenyum, hampir menangis) Katanya disimpan, Pak. Takut ada yang mencari.
+you [!yuli_selamat]: Saya terlambat.
+hartati [!yuli_selamat]: Iya, Pak. Tapi Bapak datang. Saya jadi polisi karena ingin jadi yang datang.
+narrator: Radio di pundaknya berbunyi. Sepuluh menit. Di belakangnya tiga puluh orang menunggu aba-abanya, dan sebagian besar lebih tua daripada dia.
+hartati: Kalau saya menolak perintah, saya selesai, Pak. Kalau saya jalankan... (tidak melanjutkan) Saya harus bagaimana?
+? {D} Ia bertanya sungguh-sungguh, dan sepuluh menit itu sudah tinggal delapan. Apa jawabanmu?
+* [4] Jelaskan pasalnya: perintah yang tidak sah tidak menghapus pidana orang yang menjalankannya.
+> Ia mengangguk pada setiap kalimat. Semuanya benar. Tetapi sesudah kamu selesai, ia tetap berdiri sendirian di antara perintah dan gerbang, dan sekarang ia juga takut pada pasal.
+! Perintah jabatan yang diberikan tanpa wewenang tidak membebaskan pelaksananya, kecuali ia dengan iktikad baik mengira perintah itu sah. Orang yang sedang terjepit butuh jalan keluar, bukan hanya penjelasan.
+< hartati: Siap, Pak. Saya mengerti. (tangannya tidak berhenti bergetar) Lalu saya harus bagaimana?
+* [10 s+2 w+2 t-2 +b_perintah_lisan] Jangan menolak. Minta perintahnya secara tertulis, lewat radio, supaya semua orang mendengar.
+> Ia menekan tombolnya. "Peleton satu. Mohon perintah tertulis, Jenderal." Radio itu hening. Lama. Lalu suara lain, dari ujung barisan yang gelap. "Peleton dua. Mohon perintah tertulis." Peleton empat. Peleton tiga. Satu per satu, sampai enam. Tidak ada yang menjawab mereka.
+! Perintah yang sah berani ditulis dan diteken. Memintanya secara tertulis adalah hak bawahan, tidak melanggar apa pun, dan memindahkan tanggung jawab kembali ke tempatnya.
+< hartati: (menurunkan radionya) Kok tidak dijawab, Pak?
+< you: Sudah. Itu jawabannya.
+* [2 s-2] Janjikan kenaikan pangkat dan pelindungan penuh bila peletonnya berbalik malam ini.
+> Wajahnya berubah. Ia mundur setengah langkah dan berdiri tegak lagi, kali ini sungguhan. "Yang di telepon tadi juga menjanjikan itu, Pak," katanya.
+! Membalas bujukan dengan bujukan membuatmu kelihatan sama dengan orang yang kamu lawan. Dan kenaikan pangkat polisi bukan wewenang Jaksa Agung.
+< hartati: Saya kira Bapak beda.
+@time 23.02
+narrator @sundari: Sebuah sedan tua berhenti di belakang barisan truk. Yang turun seorang komisaris besar dari Divisi Profesi dan Pengamanan, dengan buku catatan di ketiak. Ia berjalan di antara dua ratus laras seperti orang mencari nomor kursi di bioskop.
+sundari: Keputusan Presiden, pukul dua puluh dua empat puluh. Ada pelaksana tugasnya. (menunjukkannya kepada barisan terdepan, satu per satu, sabar sekali) Silakan dibaca. Jangan percaya saya. Baca sendiri.
+sundari: (sampai di gerbang, memandang jam) Dua menit lagi sebelas lewat empat, Pak. Ada seorang ibu yang ulang tahun malam ini. Orang saya sudah berdiri di depan pintunya.
+narrator [?ponsel_dilacak]: Pukul 23.04, di kamar kerja rumah dinas Kapolri, sebuah ponsel tua menyala. Sebuah tangan mengetik dua kata, lalu berhenti, karena ada yang mengetuk pintu. Di layar itu masih tertulis: "Selamat ulang".
+narrator [!ponsel_dilacak]: Pukul 23.04 lewat. Di kamar kerja rumah dinas Kapolri, petugas menemukan sebuah ponsel tua dalam kotak cerutu, baterainya penuh, dengan plester kosong di punggungnya. Ia sedang menuang kopi untuk para petugas.
+
+=== 6506 | Kursi Kesebelas
+@place Istana Negara · Ruang Sidang Kabinet
+@time Tahun 23 · Bulan ke-11
+@bg palace
+@focus Adu argumen di sidang tertutup Presiden dan Komisi Kepolisian Nasional sebelum seorang Kapolri diberhentikan.
+@note Panji Wardhana diberi kesempatan membela diri sebelum Presiden memutuskan. Ia datang tanpa pengacara. Ia membawa termos.
+@debat panji | Presiden dan Kompolnas | panji_jatuh
+narrator @panji: Ia menuangkan kopi untuk semua orang, berurutan, tanpa bertanya. Presiden memakai susu. Ketua Kompolnas tanpa gula karena diabetes. Semuanya benar, dan karena itu tidak ada yang berani meminumnya.
+panji: Supaya tidak bertele-tele, Pak Presiden. Pesan-pesan itu saya yang kirim. (duduk) Auditor itu sudah tidak ada. Ibunya masih menunggu. Saya memberi seorang ibu sebelas tahun yang tenang. Kalau belas kasihan itu kejahatan, silakan saya dihukum.
+?d [Belas kasihan] Ia mengaku lebih dulu, dan seisi ruangan jadi iba. Apa tanggapanmu?
+~ siasat: Mengaku yang kecil | Ia menyerahkan satu perbuatan dengan bungkus yang indah, supaya orang berhenti bertanya tentang yang besar. Tanyakan apa yang harus ia ketahui lebih dulu untuk bisa berbelas kasihan.
+* [5 #rasa] Bacakan sebelas ucapan itu satu per satu, dengan suara Maryati yang direkam kemarin.
+> Ketua Kompolnas melepas kacamatanya. Semua orang tersentuh, termasuk Panji. Ia menyeka mata dengan sapu tangan, dan ternyata itu sungguhan. Kamu baru sadar bahwa kamu sedang membantunya.
+! Kesedihan korban penting, tetapi di sini justru memperkuat cerita tentang belas kasihan. Uji dulu ceritanya.
+< panji: Terima kasih. Saya sendiri tidak sanggup membacanya lagi.
+* [10 #logika] Pesan pertama dikirim dua malam sesudah Ajeng hilang. Kantornya sendiri baru sadar pada hari kelima. Dari mana Bapak tahu bahwa ia sudah tidak ada?
+> Presiden meletakkan pensilnya. Di meja panjang itu terdengar seseorang menggeser cangkir kopinya menjauh, pelan sekali, dengan satu jari.
+! Setiap pengakuan membawa pengetahuan di dalamnya. Tanyakan kapan dan dari mana pengetahuan itu datang, maka pengakuan yang kecil membuka yang besar.
+< panji: (memandangi cangkir yang digeser itu) Kopinya tidak apa-apa, lho.
+* [2 #gertak] Katakan bahwa orang seperti dia tidak pantas menyebut kata belas kasihan di gedung ini.
+> Ia menunduk menerima. "Mungkin Bapak benar," katanya. Di ujung meja, dua anggota Kompolnas memandangmu seperti memandang orang yang memukul orang tua.
+! Menghina lawan yang sedang mengaku membuatnya kelihatan seperti korban.
+< arifin: Kita dengarkan dulu, Pak Jaksa Agung.
+panji: Saya polisi. Polisi bisa menduga. (menuang lagi) Kebun itu sudah lama dibicarakan orang. Saya menduga ia dibunuh Mbah Randu, dan saya kalah cepat menemukannya. Dugaan bukan pengetahuan.
+?db 2 [Dugaan atau pengetahuan] Dua bukti mana yang menunjukkan bahwa ia bukan menduga, melainkan tahu?
+~ siasat: Turun satu anak tangga | Dari "tahu" ia mundur ke "menduga". Tunjukkan dua hal yang tidak bisa dicapai dengan menduga.
+# Orang yang menduga bertanya. Orang yang tahu menyiapkan tempatnya.
+= meteran | Gambar lantai Pos Nomor 12 | Tebal lantai diubah dari 10 menjadi 25 sentimeter. Tulisan tangannya sendiri, ditarik dengan penggaris. | ya | Tidak ada yang menebalkan lantai pos jaga karena menduga.
+= nota | Halaman yang bergaris pensil | "Pulang mengambil jaket yang ketinggalan di mobil." Diucapkan sebelum jaket itu disebut di mana pun. | ya | Ia menyebut isi liang itu sebelum isinya diumumkan.
+= ponsel-jadul | Ponsel tua di rumah dinasnya | Baterainya penuh, plesternya kosong. | tidak | Ini membuktikan pesannya, dan pesannya sudah ia akui. Jangan membuktikan hal yang sama dua kali.
+= kartu-meja | Kartu nama P.W. | Di depan kursi tanpa piring. | tidak | Ini soal meja makan. Yang ditanyakan sekarang soal liang.
+= karangan | Karangan bunga untuk keluarga Ajeng | Pitanya bertulis "Kami semua kehilangan". | tidak | Sopan, dan setiap pejabat mengirimnya.
+~ Satu tentang lantai, satu tentang ucapan.
+* [10] Lantainya dan jaketnya.
+> Ketua Kompolnas menaruh gambar lantai itu di samping kertas yang bergaris pensil. Ia dulu insinyur polisi. Ia tidak bertanya apa-apa. Ia hanya mengukur dua puluh lima sentimeter dengan jarinya, lalu melihat jarak itu cukup lama.
+! Pengetahuan terbukti dari tindakan yang menyesuaikan diri dengannya dan dari keterangan yang belum diketahui orang lain. Keduanya tidak bisa lahir dari dugaan.
+< you: Bapak menduga, lalu Bapak menebalkan lantainya lima belas sentimeter.
+* [5] Satu mengena. Yang satu lagi membuktikan hal yang sudah ia akui.
+> "Yang itu kan sudah saya katakan," ujar Panji, sabar seperti guru. Kamu kehilangan satu langkah untuk mengejar sesuatu yang sudah ada di tanganmu.
+! Jangan menghabiskan bukti untuk hal yang sudah diakui. Arahkan pada yang masih dibantah.
+< panji: Teliti sekali. Tapi sedikit terlambat.
+* [2] Keduanya tidak menjawab dari mana ia tahu.
+> Presiden menulis sesuatu lalu mencoretnya lagi. Di antara para hadirin, hanya Panji yang kelihatan ingin membantumu.
+! Pertanyaannya sempit: apakah ia tahu sebelum orang lain tahu? Pilih bukti yang menjawab itu.
+< panji: Coba yang lain, Nak. Saya tunggu.
+panji: Baik. Kamu yang menuntut Randu, sebelas nyawa. Hafal caranya: kebaya terbaik, segelas teh, menghadap timur, satu pohon untuk setiap orang. Ajeng punya pohon. Kenapa yang sebelas milik Randu, dan yang kedua belas tiba-tiba milik saya?
+?d [Yang kedua belas] Argumennya rapi, dan kamu sendiri dulu yang menyusunnya. Apa jawabanmu?
+~ siasat: Memakai tuntutanmu sendiri | Ia meminjam perkaramu yang lama sebagai tameng. Cari perbedaannya, bukan persamaannya.
+* [2 w-1 #akui] Akui bahwa dulu kamu mungkin keliru, dan semuanya perlu diperiksa ulang dari awal.
+> Sebelas keluarga akan membaca kalimat itu besok pagi. Panji mengangguk bijaksana. Tidak ada yang lebih berguna baginya daripada sebelas perkara yang kembali terbuka.
+! Mengakui kekeliruan itu baik kalau memang ada. Di sini tidak ada yang keliru; yang ada adalah perkara kedua belas yang berbeda.
+< panji: Jaksa yang mau mengaku salah. Saya bangga.
+* [10 #bukti] Randu tidak pernah memindahkan orang. Yang kedua belas dijemput lagi tujuh bulan kemudian, naik mobil dinas, lalu dicor di dalam pos polisi. Ia membunuh untuk pohonnya. Bapak cuma menitip.
+> Kata "menitip" jatuh di meja seperti sendok. Panji membetulkan letak termosnya. Ia melakukannya dua kali, dan pada kali kedua termos itu sebenarnya sudah lurus.
+! Cara kerja yang mirip tidak cukup untuk menentukan pelaku. Perbedaannya yang menentukan: sesudah kematiannya, jenazah ini diurus dengan sumber daya kantor kepolisian.
+< panji: (pelan) Ia menyiraminya tiap pagi. Saya suka caranya bekerja.
+* [5 #hukum] Jelaskan bahwa kemiripan cara kerja tidak membuktikan pelakunya sama.
+> Benar menurut buku. Kompolnas mencatatnya. Mereka menunggu lanjutannya, yaitu siapa kalau begitu, dan kamu berhenti satu kalimat terlalu cepat.
+! Membantah kesimpulan lawan baru separuh jalan. Lanjutkan dengan fakta yang menunjuk ke arah lain.
+< panji: Setuju. Jadi kita sama-sama tidak tahu.
+panji: Soal meja makan itu. Saya jelaskan supaya adil. Saya cuma menata kursi dan menuang kopi. Saya tidak pernah tahu apa yang dibicarakan. Bapak-bapak itu kalau sudah bicara, saya ke dapur. Pak Wijoyo paling cerewet, minta duduk jauh dari pendingin ruangan, sebab kalau batuk ia suka salah menyebut persenan. Saya ini pelayan saja, Pak Presiden.
+?dc [Temukan celahnya] Pelayan yang rendah hati, dengan ingatan yang terlalu bagus. Kalimat mana yang membongkarnya?
+~ siasat: Merendah sampai tidak terlihat | Ia mengecilkan diri menjadi pelayan. Tetapi orang yang bangga pada ingatannya sulit berhenti memamerkannya.
+* [5] Saya cuma menata kursi dan menuang kopi.
+> "Betul," katanya, dan mengangkat termosnya sedikit sebagai bukti. Sylvana dan Lukito juga menerangkan begitu. Kalimat itu benar, dan karena itu tidak berguna.
+! Kalimat yang benar bukan celah. Cari dua kalimat yang tidak bisa benar bersamaan.
+< panji: Kursinya sebelas. Saya tidak pernah salah hitung.
+* [2] Saya ini pelayan saja, Pak Presiden.
+> Itu cara orang merendah. Presiden sudah mendengarnya dari banyak orang, biasanya sesaat sebelum mereka minta sesuatu.
+! Merendahkan diri bukan keterangan tentang fakta. Dengarkan rincian yang ia selipkan di tengahnya.
+< arifin: Saya belum pernah punya pelayan berbintang empat.
+* [10] Kalau batuk ia suka salah menyebut persenan.
+> Presiden menoleh pelan-pelan. "Persenan apa?" Panji membuka mulut, dan untuk kedua kalinya seumur hidup ia kelihatan seperti orang yang salah menaruh sesuatu.
+! Ia berkata tidak pernah tahu apa yang dibicarakan, lalu menyebut isinya. Kebanggaan pada ingatan membuatnya menambahkan satu rincian yang tidak diminta.
+< you: Bapak di dapur, tetapi Bapak tahu kapan ia salah menyebutkan angkanya.
+narrator @panji: Ia diam sebentar. Lalu ia merogoh saku dalam, dan meletakkan sesuatu di meja, menghadap kepadamu. Kartu nama yang bisa berdiri. Kertasnya sudah menguning di tepi. Di situ tertulis namamu, lengkap, dengan gelar yang baru kamu dapat satu tahun sebelum kartu itu dicetak.
+panji: Kursi kesebelas. Dulu itu punya saya. Waktu kamu datang ke Waringin tahun kedua, kartunya saya ganti. (kepada Presiden) Dua puluh satu tahun, Pak. Setiap kali namanya dibahas di meja itu, saya yang bilang: jangan, yang ini disimpan. Kalian kira kenapa ia masih hidup? Kenapa ia bisa sampai di sini?
+?d [Kartu dengan namamu] Semua mata beralih kepadamu. Ia baru saja mengaku membesarkanmu. Apa jawabanmu?
+~ siasat: Kamu buatan saya | Ia tidak sedang membela diri lagi. Ia sedang menularkan dirinya. Yang takut diperiksa akan kelihatan seperti bagian dari meja itu.
+* [5 #tunda] Itu tidak ada hubungannya dengan perkara ini, dan saya mohon kartu itu dikesampingkan.
+> Secara hukum acara kamu benar. Presiden mengangguk. Tetapi kartu itu tetap berdiri di tengah meja sepanjang sisa sidang, dan tidak seorang pun berhasil berhenti membacanya.
+! Meminta hal yang memberatkan dikesampingkan terdengar seperti takut. Kalau memang bersih, pemeriksaan adalah pembelaan yang terbaik.
+< panji: Namanya bagus dicetak tebal, ya.
+* [1 s-3 w-1 #gertak] Bohong! Semua yang saya capai hasil kerja saya sendiri, dan tidak ada yang pernah menolong saya.
+> Suaramu memantul di ruangan itu. Endah menolongmu. Hasan, Arief, Maya, seorang penjahit di Rengasgede. Semua orang di ruangan itu tahu kalimatmu tidak benar, dan sekarang mereka bertanya-tanya kalimat mana lagi.
+! Bantahan yang berlebihan merusak bantahan yang benar. Tidak ada orang yang sampai di puncak tanpa pertolongan siapa pun.
+< panji: (lembut) Tidak pernah ada yang menolong? Aduh, Nak. Ibumu pasti sedih mendengarnya.
+* [10 s+3 w+1 #akui] Saya tidak tahu apakah itu benar. Karena itu, periksalah. Setiap mutasi dan kenaikan pangkat saya, mulai hari ini, oleh orang yang tidak saya pilih.
+> Presiden memandangmu, lalu kartu itu, lalu kamu lagi. Ia menulis perintahnya saat itu juga, di depanmu, dengan pensil. Panji mengikuti gerak pensil itu sampai titiknya. Untuk pertama kalinya ia tidak tahu apa yang akan terjadi berikutnya.
+! Orang yang meminta dirinya diperiksa mencabut senjata dari tangan pemerasnya. Akuntabel berarti bisa ditanya, termasuk tentang hal yang tidak kamu ketahui.
+< you: Kursi itu boleh ada namanya. Saya tidak pernah duduk di sana.
+panji: (menutup termosnya) Kalau begitu, hitungan terakhir. Saya memegang empat ribu map. Hakim, wartawan, menteri, dan beberapa orang di ruangan ini. Kalau besok saya tidak menelepon seseorang, semuanya dibuka. Saya tidak mengancam, Pak Presiden. Saya hanya mengingatkan.
+?d [Empat ribu map] Presiden berhenti menulis. Ancaman itu sudah menundukkan satu negara selama dua puluh tahun. Apa jawabanmu?
+~ siasat: Semua orang punya rahasia | Kekuasaannya hanya ada selama pemilik rahasia itu mengira dirinya sendirian. Cari apa yang sudah berubah sejak terakhir kali ia menghitung.
+* [3 #gertak] Tangkap orang yang akan ia telepon itu, dan sita mapnya sebelum besok pagi.
+> "Yang mana?" tanya Panji dengan sungguh-sungguh ingin tahu. Ia menyebut enam nama yang mungkin. Dua di antaranya menteri, satu di antaranya wartawan yang kamu kagumi.
+! Mengejar pemegang rahasia satu per satu berarti bermain di meja yang ia susun. Ubah permainannya.
+< arifin: Kita tidak akan menangkap enam orang sebelum makan siang.
+* [10 #logika] Kamera Bapak sudah mati lima tahun lalu, dan pemilik empat ribu rumah itu sudah diberi tahu. Yang ada di map Bapak hanya hal-hal yang sudah mereka ketahui sendiri.
+> Seorang anggota Kompolnas mengangkat tangan, seperti murid. "Saya menerima surat itu," katanya. "Saya menceritakannya kepada istri saya malam itu juga. Rasanya buruk, lalu selesai." Ketua Kompolnas ikut mengangkat tangan. Lalu, sesudah ragu sebentar, Presiden.
+! Pemerasan hidup dari ketakutan akan ketahuan. Memberi tahu setiap korban pengawasan, selain diwajibkan, juga mematikan nilai rahasianya.
+< panji: (memandangi tiga tangan itu, menghitungnya) Oh.
+* [5 #tanya] Tanyakan di mana map itu disimpan, dan tawarkan keringanan kalau ia menyerahkannya.
+> Ia mempertimbangkannya seperti orang memilih kue. "Berapa keringanannya?" Kini kalian sedang tawar-menawar di depan Presiden, di atas rahasia orang lain, dan ia kelihatan jauh lebih nyaman.
+! Keringanan bagi pelaku yang bekerja sama ada jalurnya, dan tidak ditawarkan di bawah ancaman. Menawar orang yang memeras berarti mengakui bahwa dagangannya laku.
+< panji: Nah. Sekarang kita bicara seperti orang dewasa.
+arifin: Cukup. (meletakkan pensilnya) Pak Jaksa Agung. Saya sudah mendengar semuanya. Sekarang Saudara minta apa dari saya?
+?d [Yang kamu minta] Kamu bisa meminta hampir apa saja pagi ini, dan mungkin akan dikabulkan. Apa yang kamu minta?
+~ ujian: Kuasa yang ditawarkan | Presiden sedang marah, dan orang marah memberi terlalu banyak. Mintalah yang memang menjadi bagianmu, dan kembalikan sisanya.
+* [10 s+1 w+2 #hukum] Uangnya, karena itu wewenang saya. Pembunuhannya disidik Polri sendiri, dipimpin orang yang dulu ia buang ke perbatasan.
+> Presiden mencari nama itu di daftar. Sundari Ayuningtyas. "Ia pernah mengembalikan surat ucapan selamat dari saya," katanya, "karena tanggalnya keliru." Ia meneken. Di kursi dekat dinding, Sundari menulis jam penandatanganannya.
+! Kejaksaan menyidik tindak pidana korupsi; pembunuhan disidik Polri lalu dituntut jaksa. Mengembalikan perkara kepada lembaganya juga berarti percaya bahwa lembaga itu masih punya orang baik.
+< you: Setengah juta orang polisi bangun pagi ini dan malu, Pak Presiden. Biarkan salah satu dari mereka yang membereskannya.
+* [4 w-2 #hukum] Serahkan semuanya kepada Kejaksaan, termasuk pembunuhannya. Polri tidak bisa menyidik pimpinannya sendiri.
+> Presiden bertanya pasal berapa. Ketua Kompolnas juga. Kamu menjawab dengan baik selama tujuh menit, dan pada menit kedelapan semua orang mengerti bahwa pasalnya tidak ada.
+! Wewenang penyidikan Kejaksaan terbatas pada tindak pidana tertentu. Mengambil alih perkara di luar itu membuat seluruh prosesnya bisa dibatalkan.
+< arifin: Saya kira Saudara yang paling tahu bedanya kuat dan berwenang.
+* [2 s-1 w-3 #gertak] Tempatkan Polri di bawah pengawasan Kejaksaan sampai semuanya bersih.
+> Hening. Panji yang lebih dulu tersenyum. Ia mendorong kartu bernama kamu itu sedikit lebih dekat ke arahmu, dengan satu jari, dan tidak perlu berkata apa-apa.
+! Menaruh satu lembaga bersenjata di bawah lembaga penuntut menghapus pengawasan timbal balik. Itu persis bentuk kekuasaan yang dikumpulkan di meja sebelas kursi.
+< panji: Duduklah. Kursinya masih hangat.
+narrator [?panji_jatuh]: Presiden meneken pemberhentiannya pukul 11.20. Panji melepas empat bintangnya sendiri, satu per satu, dan menyusunnya di meja dengan jarak yang sama. Lalu ia mengumpulkan cangkir-cangkir kopi yang tidak diminum. Ia ingat cangkir mana milik siapa.
+narrator [!panji_jatuh]: Presiden minta waktu tiga hari. Panji pulang dengan pengawalan, dan melambai kepada wartawan. Pada hari ketiga keputusannya diteken juga, sesudah rekaman radio dari gerbang itu diputar di ruang yang sama. Dalam tiga hari itu, seribu dua ratus map terbakar di sebuah halaman belakang.
+panji: (ketika borgolnya dipasang, kepadamu, pelan) Kamu tadi tidak minum kopinya.
+you: Tidak.
+panji: Bagus. (sungguh-sungguh) Dari dulu kamu selalu hati-hati. Makan yang teratur, ya.
+narrator: Baru di mobil kamu sadar di mana pernah mendengar kalimat itu. Kebun Randu, dari orang yang menyiram dua belas pohon.
+
+=== 6507 | Empat Puluh Satu Detik
+@place Kebun Randu · Kalisuwung
+@time Tahun 23 · Bulan ke-12 · 16.40
+@bg village
+@focus Hak keluarga korban atas kebenaran, dan apa yang dilakukan dengan tempat kejadian sesudah perkaranya selesai.
+@note Warga Kalisuwung meminta Kebun Randu ditebang habis. Sebelas keluarga diundang untuk memutuskannya bersama. Yang kedua belas datang paling awal.
+narrator @maryati: Maryati duduk di bangku bambu yang dulu dipakai tamu-tamu Mbah Randu. Ia memilih yang paling ujung. Ponselnya dipegang dengan dua tangan, seperti orang memegang burung.
+maryati: Sebelas ucapan. Semuanya dari orang itu? (kamu mengangguk) Yang tahun ketiga panjang sekali, Pak. Dia tanya apa asam urat saya masih kambuh. (menutup mata) Saya jawab. Saya cerita semuanya.
+bonar: Bu Maryati. (berlutut di tanah, mengeluarkan laptop dari tas mi instannya) Dari kartu memori di liontin itu ada satu berkas suara lagi. Baru kemarin bisa dibuka. Empat puluh satu detik. Saya belum mendengarkannya sampai habis. Rasanya itu bukan untuk saya.
+narrator: Mula-mula hanya bunyi jalan, dan kipas angin mobil yang rusak. Lalu seseorang berdeham, tertawa kepada dirinya sendiri, dan mulai bicara.
+ajeng @rekaman: Bu. Ini aku. Selamat ulang tahun. Iya, iya, kemarin. Aku telat sehari. Jangan diomeli dulu, sinyalnya jelek di sini, jadi aku rekam saja, nanti kukirim kalau sudah dapat sinyal. Aku ketemu sesuatu, Bu. Kayaknya besar. Besok aku pulang. Ibu masak apa?
+narrator: Empat puluh satu detik. Di ujungnya terdengar pintu mobil dibuka dari luar, dan suaranya berubah sopan, seperti menyapa orang yang ia kenal. "Oh. Malam, Pak." Lalu selesai.
+maryati: (lama sekali) Telat sehari. (tertawa, dan air matanya jatuh ke layar) Nah. Itu baru anak saya.
+narrator @-: Ia memutarnya lagi. Lalu ia membuka sebelas ucapan yang lain, yang selalu tepat waktu, selalu manis, dan menghapusnya satu per satu, dari yang pertama. Ia berhenti pada yang ketiga, menghapusnya juga.
+? {H} Warga sudah membawa dua belas gergaji mesin. Mereka ingin kebun ini hilang sebelum magrib. Apa yang kamu usulkan?
+* [5 +b_suara_ajeng] Ditebang saja. Tempat seperti ini membuat orang sulit tidur, dan perkaranya memang sudah selesai.
+> Dua belas pohon tumbang sebelum magrib. Kapuknya beterbangan di seluruh desa selama seminggu, masuk ke sumur, ke nasi, ke rambut anak-anak. Seorang ibu memungut segenggam dan menyimpannya di bantal.
+! Mengembalikan atau memusnahkan sesuatu sesudah perkara selesai ada aturannya. Tetapi sebelum memutuskan nasib sebuah tempat, dengarkan dulu keluarga yang kehilangan orang di sana.
+< maryati: Pohonnya tidak salah apa-apa, Pak.
+* [10 w+3 +kebun_dijaga +b_suara_ajeng] Tanyakan dulu kepada sebelas keluarga dan Bu Maryati, satu per satu. Warga menunggu, dan gergajinya diletakkan di tanah.
+> Sebelas ibu, suami, dan anak berkeliling membaca papan kecil di setiap pohon. Mereka tidak mau pohonnya ditebang. Mereka mau namanya diganti. Sejak hari itu tidak ada lagi yang menyebutnya Kebun Randu. Di peta desa tertulis: Kebun Dua Belas Nama.
+! Keluarga korban berhak didengar tentang hal yang menyangkut orang yang mereka cintai. Warga yang ketakutan juga berhak tenang, dan keduanya jarang bertentangan kalau dipertemukan.
+< maryati: (menyentuh pohon yang paling muda) Yang ini tidak pernah ada isinya, ya. Boleh saya tulis namanya juga?
+* [4 w-1 +b_suara_ajeng] Jadikan museum kejahatan, supaya orang dari seluruh Indonesia datang dan belajar.
+> Tiga bulan kemudian ada pedagang kaus. Yang paling laku bergambar segelas teh. Seorang anak dari keluarga kedelapan membeli satu, membawanya pulang, lalu membakarnya di dapur.
+! Tempat kejadian bisa menjadi pengingat yang baik bila keluarga korban yang memegang ceritanya. Tanpa mereka, ia cepat menjadi tontonan.
+< sundari: (melihat spanduk "buka sampai malam") Saya catat, ya. Sebagai kecelakaan.
+@place Kebun Randu · Tepi Jalan
+@time Menjelang magrib
+narrator @maya: Maya menyerahkan sebuah kantong bukti. Di dalamnya kartu nama yang bisa berdiri, dengan namamu. Pemeriksaan atas semua mutasi dan kenaikan pangkatmu selesai minggu lalu. Delapan belas halaman.
+maya: Bersih, Pak. Dia tidak pernah menolong Bapak sekali pun. (menutup mapnya) Yang ada, dua kali ia berusaha menghambat. Jadi kartu ini cuma... cuma harapan dia.
+? {A} Sidang sudah tidak memerlukan kartu itu, dan tidak ada yang akan tahu kalau ia hilang. Apa yang kamu lakukan dengannya?
+* [4 s-2] Bakar di sini. Tidak ada gunanya menyimpan kertas yang hanya dipakai orang untuk menghinamu.
+> Kertasnya tebal, sulit terbakar, dan namamu hilang paling akhir. Dua tahun kemudian seorang peneliti menemukan kartu itu di daftar barang bukti, dengan keterangan "tidak ditemukan", dan menulis satu bab tentangnya.
+! Barang bukti dikembalikan, dimusnahkan, atau disimpan menurut putusan dan berita acara. Jaksa Agung pun tidak boleh memusnahkannya sendiri di tepi jalan.
+< maya: Saya tulis apa di daftarnya, Pak?
+* [10 s+3 w+1 +kartu_diarsipkan] Masukkan ke berkas bersama laporan delapan belas halaman itu, terbuka untuk siapa saja yang kelak bertanya.
+> Maya menulis nomornya. Di kolom keterangan ia ragu, lalu kamu mendiktekannya: kursi yang disediakan, dan tidak pernah diduduki. Ia menulisnya dengan pulpen kali ini, bukan pensil.
+! Dokumen yang tidak enak tentang diri sendiri, kalau disimpan terbuka bersama penjelasannya, adalah pelindung terbaik dari fitnah. Yang disembunyikan selalu kelihatan lebih buruk daripada yang sebenarnya.
+< you: Orang setelah saya harus tahu bahwa kartunya dicetak jauh sebelum orangnya siap.
+* [6 s+1] Simpan di laci meja kerjamu, supaya setiap hari kamu ingat ada orang yang pernah yakin kamu akan duduk di sana.
+> Kartu itu berdiri di lacimu, di sebelah sejumput kapuk. Setiap membuka laci untuk mengambil pulpen, kamu membacanya. Kadang-kadang kamu menutupnya lagi tanpa mengambil pulpennya.
+! Pengingat pribadi itu baik. Tetapi barang bukti tetap milik berkas, dan sebaiknya yang kamu simpan hanya salinannya.
+< maya: Salinannya saja, Pak. Yang asli saya bawa.
+@place Rumah Dinas · Ruang Depan
+@time Malam itu · 23.04
+@bg night
+narrator: 23.03. Kamu duduk di depan ponselmu. 23.04. Layarnya tetap gelap. 23.05. Kamu baru sadar betapa lama kamu menunggunya, dan betapa aneh rasanya tidak didatangi.
+ibu @telepon: (baru berdering pukul 23.10) Kok diangkatnya cepat sekali? Kamu belum tidur? Sudah makan?
+you: Sudah, Bu. Ibu kok belum tidur?
+ibu @telepon: Ibu lupa. Biasanya kan pamit dulu sama yang di atas lemari. Sekarang tidak ada. Jadi Ibu telepon kamu.
+narrator [?b_pesan_meleset]: Di mejamu, lembar dengan empat baris itu masih terbuka. Tiga baris sudah dicoret. Satu baris belum. Tahun 14, Singapura, malam sesudah pemakaman. Di sebelahnya ada tanda tanya kecil dari Maya, dan kamu tidak menghapusnya.
+
+@@ENDING dua_barisan | Dua Barisan | early
+Tidak ada yang tahu siapa yang menembak lebih dulu. Ada dua puluh tiga laporan resmi tentang malam itu, dan semuanya menyebut pihak yang lain.
+@place Kejaksaan Agung · Halaman Depan
+@time Keesokan paginya · 05.50
+epi narrator: Petugas kebersihan datang seperti biasa, pukul enam kurang sepuluh. Ia berdiri di depan gerbang yang sudah tidak ada, memegang sapunya, dan tidak tahu harus mulai dari mana.
+epi bima: (duduk di tangga, helmnya di antara kedua kaki) Sebelas dari mereka. Sembilan dari kami. (lama) Saya hafal yang sembilan, Pak. Yang sebelas saya baru belajar.
+epi narrator: Di antara yang sebelas ada seorang inspektur satu. Ia ditemukan paling dekat dengan gerbang, menghadap ke barisannya sendiri, dengan kedua tangan terangkat ke samping. Di saku dadanya ada sepotong kain biru.
+epi maya: Empat tersangka itu hilang dari lantai empat. Semua mapnya juga. (suaranya datar) Gerbangnya kita yang buka, Pak. Waktu maju.
+epi narrator: Pukul tujuh, seorang jenderal bintang empat menyampaikan belasungkawa di televisi. Ia menyebut kedua puluh nama itu tanpa membaca catatan, lengkap dengan nama anak-anaknya. Seluruh negeri menangis bersamanya.
+epi narrator: Di mejamu ada kopi. Hitam, tanpa gula. Masih hangat.

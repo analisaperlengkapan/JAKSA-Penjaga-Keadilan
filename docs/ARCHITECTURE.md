@@ -29,9 +29,9 @@ GitHub Pages.
 - **Halaman** (`index.html`, `classic.html`, `download.html`): jaringan dulu supaya
   pemain selalu mendapat versi terbaru. Simpanan dipakai bila luring atau bila
   jaringan tidak menjawab dalam 4 detik.
-- **Berkas inti** (JS, CSS, font; ± 2,4 MB): disimpan saat service worker dipasang,
+- **Berkas inti** (JS, CSS, font; ± 4,6 MB): disimpan saat service worker dipasang,
   satu cache per versi (`jaksa-pk-inti-<versi>`).
-- **Gambar** (± 16 MB): cache tersendiri (`jaksa-pk-gambar`) dengan sidik per
+- **Gambar** (± 21 MB): cache tersendiri (`jaksa-pk-gambar`) dengan sidik per
   gambar, jadi pembaruan hanya mengunduh gambar yang berubah. Pengunjung biasa
   hanya menyimpan gambar yang tampil; sesudah game dipasang, `js/pwa.js` meminta
   semua gambar yang belum ada, kecuali perangkat memakai mode hemat data.
@@ -74,6 +74,7 @@ window.VN_DATA = {
   ladder: [{ key, title, level, pangkat, duty, basis }],
   chapters: [{
     id, saga, act, title, prolog, place, time, bg, focus, caseNote, puzzle, echelon, jenjang,
+    debate: { foe, judge, flag }, // hanya pada bab berisi debat
     branch, after, next, end, routes: [{ if, next | end | fin }],
     beats: [{ who, text, if, via, show, place, time }], // pembuka; empat field terakhir hanya bila ada
     tail: [{ who, text, if }],  // penutup, hanya bila ada
@@ -81,8 +82,11 @@ window.VN_DATA = {
       lead: [{ who, text, if }], // sambungan dari keputusan sebelumnya, hanya bila ada
       place, time, // hanya bila keputusan diambil di tempat lain
       prompt, exhibit: { title, head, rows, note, hint }, // exhibit hanya pada teka-teki
+      pick: { n, noun, title, items: [{ img, name, desc, ok, why }], hint }, // hanya pada pilih bukti
+      debate: true, round, crack, // hanya pada ronde debat; crack: mencari celah kalimat lawan
+      ploy: { name, text, test }, // siasat lawan, atau ujian bila test
       options: [{
-        label, points, integrity, leadership, threat, flags, if,
+        label, tactic, points, integrity, leadership, threat, flags, if,
         next | end | fin, routes, outcome, why,
         react: [{ who, text, if }] // reaksi, hanya bila ada
       }]
@@ -100,7 +104,7 @@ window.VN_DATA = {
 ```
 
 Syarat (`if`) berbentuk
-`{ all: [flag], any: [[flag, flag]], none: [flag], min: { I, L, T, P }, max: {...}, count: [{ n, flags }] }`.
+`{ all: [flag], any: [[flag, flag]], none: [flag], min: { S, W, A, T, P }, max: {...}, count: [{ n, flags }] }`.
 `P` adalah persentase poin (0..1) terhadap poin maksimum jalur yang dilalui.
 
 ## Mesin visual novel
@@ -111,9 +115,9 @@ menangani:
 - layar judul, peta saga, koleksi akhir, dan dialog nama;
 - kartu bab, dialog dengan efek mesin tik, pilihan, akibat, epilog, dan layar
   akhir;
-- penilaian poin, integritas, kepemimpinan, dan ancaman menurut `js/vn-rules.js`;
+- penilaian poin, Satya, Adhi, Wicaksana, dan ancaman menurut `js/vn-rules.js`;
 - kembali ke keputusan lama dari akibat, Riwayat, dan layar akhir;
-- opsi bergembok: opsi yang hanya kurang bukti, integritas, atau kepemimpinan
+- opsi bergembok: opsi yang hanya kurang bukti, Satya, atau Wicaksana
   ditampilkan terkunci beserta alasannya, opsi lain yang tidak memenuhi syarat
   disembunyikan;
 - Berkas (rapor, catatan, bukti, pohon perkara, karier, tokoh, glosarium,
@@ -143,13 +147,23 @@ suasana dan `dataset.speaker` menandai siapa yang sedang bicara.
 `js/vn-rules.js` (`window.VN_RULES`) dipakai oleh mesin, compiler, dan
 `check-story.mjs`, jadi simulasi selalu menghitung dengan cara yang sama:
 
-- `apply(state, opsi)` menerapkan `i`, `l`, dan `t` sebuah opsi. Makin dekat ke 0 atau
+- `apply(state, opsi)` menerapkan `s`, `w`, dan `t` sebuah opsi. Makin dekat ke 0 atau
   100, makin kecil geraknya;
-- `enter(state, dari, ke)` dijalankan saat berkas baru dibuka: kepemimpinan surut saat
-  pindah tugas, ancaman bergerak ke tingkat wajar aktanya, dan ancaman 75 ke atas
-  menggerus dua indikator lain. Hasilnya tampil di kartu bab beserta sebabnya;
-- `fired(state, akta)` memberi id akhir pemberhentian bila integritas di bawah 20;
-- `mark(ketepatan, state)` menghitung nilai 0–100 dan predikatnya.
+- `adhi(state)` menghitung Adhi dari dua puluh keputusan terakhir. Ia tidak pernah disimpan;
+- `enter(state, dari, ke)` dijalankan saat berkas baru dibuka: hanya ancaman yang
+  bergerak, menuju tingkat wajar aktanya. Satya dan Wicaksana tidak berubah karena fitnah atau
+  pindah tugas. Hasilnya tampil di kartu bab beserta sebabnya;
+- `fired(state, akta)` memberi id akhir pemberhentian bila Satya di bawah 20;
+- `mark(ketepatan, state)` menyilangkan hasil kerja dengan perilaku kerja (kuadran PermenPANRB
+  6/2022) menjadi predikat, lalu memberi angka 0–100 di dalam rentang predikat itu;
+- `pickTier(keputusan, kartu)` memilih tingkat hasil dari jumlah kartu bukti yang meleset;
+- `debateStart(state)` memberi keyakinan awal: 50, ditambah atau dikurangi Adhi, dan berkurang bila
+  kamu sedang diburu;
+- `debate(poin, ronde, awal)` menghitung pengukur keyakinan; `debateWin` ke atas berarti menang.
+  Geraknya dibagi jumlah ronde, jadi debat lima dan tujuh ronde sama beratnya.
+
+Kartu yang dipilih disimpan di `state.picks`, dengan kunci yang sama seperti `state.puzzles`,
+dan ikut terhapus bila keputusannya diulang.
 
 ### Kembali ke keputusan lama
 
@@ -172,9 +186,11 @@ berkas gambar:
 
 - `scene(bg, place, time)` memilih latar dari nama tempat dan jam kejadian,
   dengan cadangan per `@bg`;
-- `face(key, when, ending)` memilih potret. `when` adalah bab (atau nomor akta,
-  untuk daftar tokoh); `ending` kunci akhir cerita selama epilognya dimainkan.
-  Urutannya: `OUTFIT` (pakaian khusus per bab atau per akhir), `RANKS` (seragam
+- `face(key, when, ending, place)` memilih potret. `when` adalah bab (atau nomor akta,
+  untuk daftar tokoh); `ending` kunci akhir cerita selama epilognya dimainkan; `place`
+  tempat adegan bila sudah berbeda dari tempat pembuka bab.
+  Urutannya: `SPOT_WEAR` (pakaian yang berganti karena adegannya pindah, misalnya toga
+  di ruang sidang), `OUTFIT` (pakaian khusus per bab atau per akhir), `RANKS` (seragam
   protagonis menurut `@echelon` bab), lalu `AGES` (usia, kenaikan pangkat, atau
   pakaian sesudah berhenti dan ditahan, per akta);
 - `plate(file)` memberi letak papan nama kosong pada potret protagonis; mesin
@@ -353,7 +369,7 @@ atau memicu `pagehide`. Saat berpindah profil halaman dimuat ulang, dan flag
   sementara untuk mendeteksi `js/vn-data.js` yang basi, memeriksa struktur,
   lalu menyimulasikan permainan dengan aturan yang sama seperti mesin.
   Strategi: terbaik, terburuk, acak, campuran (dengan variasi jejak saga
-  sebelumnya), bertahan, integritas rendah, dan integritas yang terus ditekan,
+  sebelumnya), bertahan, Satya rendah, dan Satya yang terus ditekan,
   termasuk permainan penuh dari Saga I sampai akhir final. Pemeriksaan gagal bila ada jalan buntu, data
   basi, akhir cepat yang tidak tercapai, perkenalan tokoh yang mengulang nama
   atau jabatannya, "jaksa muda" yang bukan pangkat, ucapan orang yang ditulis

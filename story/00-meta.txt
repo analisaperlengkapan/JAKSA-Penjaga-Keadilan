@@ -28,14 +28,14 @@ pidum | Jaksa Fungsional Seksi Tindak Pidana Umum | Kejaksaan Negeri | Yuana Wir
 pidsus | Jaksa Fungsional Seksi Tindak Pidana Khusus | Kejaksaan Negeri | Muda Wira Jaksa (III/b) · jenjang Ajun Jaksa | Menyelidiki dan menyidik tindak pidana tertentu seperti korupsi dan pencucian uang, menyusun berkas, menuntut di pengadilan tipikor, dan melaksanakan putusannya, termasuk sita eksekusi untuk denda dan uang pengganti. Penelusuran dan pengembalian aset dikerjakan Seksi Pemulihan Aset dan Pengelolaan Barang Bukti. | UU Kejaksaan Pasal 30 ayat (1) huruf d; UU Tipikor; Peraturan Kejaksaan 3/2024 Pasal 971 sampai Pasal 974
 kasubsi | Kepala Subseksi Penyidikan dan Pengendalian Operasi, Seksi Tindak Pidana Khusus | Kejaksaan Negeri | Muda Wira Jaksa (III/b) · jenjang Ajun Jaksa | Memimpin satu tim penyidik: menyusun rencana penyidikan, membagi tugas, mengendalikan barang bukti dan tenggat penanganan, lalu melapor kepada Kepala Seksi Tindak Pidana Khusus. Jabatan pertama yang mempertanggungjawabkan kerja orang lain. | Peraturan organisasi dan tata kerja Kejaksaan (PER-006/A/JA/07/2017 jo. Peraturan Kejaksaan 3/2024)
 kasi | Kepala Seksi Tindak Pidana Khusus | Kejaksaan Negeri | Madya Wira Jaksa (III/c) sampai Sena Wira Jaksa (III/d) · jenjang Jaksa Pratama sampai Jaksa Muda | Memimpin seluruh penanganan perkara tindak pidana khusus di satu kabupaten/kota: penyelidikan, penyidikan, prapenuntutan, penuntutan, upaya hukum, dan eksekusi; bertanggung jawab kepada Kepala Kejaksaan Negeri. Aset hasil kejahatan, barang bukti, rumah dinas, dan penerangan hukum dipegang unit lain, jadi ia harus pandai bekerja sama. | UU Kejaksaan Pasal 30 ayat (1) huruf d; PER-006/A/JA/07/2017 jo. Peraturan Kejaksaan 3/2024 Pasal 971 sampai Pasal 974
-plt_kajari | Pelaksana Tugas Kepala Kejaksaan Negeri | Kejaksaan Negeri | Sena Wira Jaksa (III/d) · jenjang Jaksa Muda | Memimpin Kejaksaan Negeri untuk sementara: mengendalikan penuntutan dan rencana tuntutan, memimpin intelijen penegakan hukum dan Jaksa Pengacara Negara di daerah, serta menjaga integritas pegawai. Sebagai pelaksana tugas, tidak boleh mengambil keputusan strategis yang mengubah organisasi, kepegawaian, atau anggaran. | UU Kejaksaan Pasal 30 ayat (2) dan Pasal 30B; UU 30/2014 (Administrasi Pemerintahan) tentang batas kewenangan mandat
+plt_kajari | Pelaksana Tugas Kepala Kejaksaan Negeri | Kejaksaan Negeri | Sena Wira Jaksa (III/d) · jenjang Jaksa Muda | Memimpin Kejaksaan Negeri untuk sementara: mengendalikan penuntutan dan rencana tuntutan, memimpin intelijen penegakan hukum dan Jaksa Pengacara Negara di daerah, serta menjaga integritas pegawai. Sebagai pelaksana tugas, tidak boleh mengambil keputusan strategis yang mengubah organisasi, kepegawaian, atau anggaran. Masa tugasnya paling lama tiga bulan dan dapat diperpanjang paling lama tiga bulan. | UU Kejaksaan Pasal 30 ayat (2) dan Pasal 30B; UU 30/2014 (Administrasi Pemerintahan) tentang batas kewenangan mandat; SE Kepala BKN 1/SE/I/2021
 kajari | Kepala Kejaksaan Negeri | Kejaksaan Negeri | Sena Wira Jaksa (III/d) sampai Adi Wira Jaksa (IV/a) · jenjang Jaksa Muda sampai Jaksa Madya | Pimpinan dan penanggung jawab Kejaksaan Negeri: menetapkan arah penanganan perkara di wilayahnya, mengendalikan semua seksi dan Subbagian Pembinaan, memimpin ekspose keadilan restoratif, bertindak untuk pemerintah daerah sebagai Jaksa Pengacara Negara dengan surat kuasa khusus, dan bekerja sama dengan pimpinan daerah tanpa kehilangan independensi. | UU Kejaksaan Pasal 30; PER-006/A/JA/07/2017 jo. Peraturan Kejaksaan 3/2024
 aspidsus | Asisten Tindak Pidana Khusus | Kejaksaan Tinggi | Adi Wira Jaksa (IV/a) sampai Nindya Wira Jaksa (IV/b) · jenjang Jaksa Madya sampai Jaksa Utama Pratama | Membantu Kepala Kejaksaan Tinggi di bidang tindak pidana khusus: menyidik perkara besar tingkat provinsi, menyupervisi dan mengendalikan penanganan perkara di semua Kejaksaan Negeri, dan menarik penanganan perkara yang macet atau rawan intervensi ke Kejaksaan Tinggi. | UU Kejaksaan Pasal 30; PER-006/A/JA/07/2017 jo. Peraturan Kejaksaan 3/2024
 wakajati | Wakil Kepala Kejaksaan Tinggi | Kejaksaan Tinggi | Nindya Wira Jaksa (IV/b) · jenjang Jaksa Utama Pratama | Membantu Kepala Kejaksaan Tinggi memimpin, mengoordinasikan seluruh bidang, mengawasi pelaksanaan tugas dan disiplin pegawai, serta mewakili Kajati bila berhalangan. | PER-006/A/JA/07/2017 jo. Peraturan Kejaksaan 3/2024
-plt_kajati | Pelaksana Tugas Kepala Kejaksaan Tinggi | Kejaksaan Tinggi | Muda Pati Jaksa (IV/c) · jenjang Jaksa Utama Muda | Memimpin Kejaksaan Tinggi untuk sementara: mengendalikan penanganan perkara se-provinsi, memutus perkara penting yang memerlukan persetujuan pimpinan, dan menjaga lembaga dari tekanan politik daerah, dengan batas kewenangan seorang pelaksana tugas. | UU Kejaksaan; UU 30/2014 (Administrasi Pemerintahan)
+plt_kajati | Pelaksana Tugas Kepala Kejaksaan Tinggi | Kejaksaan Tinggi | Muda Pati Jaksa (IV/c) · jenjang Jaksa Utama Muda | Memimpin Kejaksaan Tinggi untuk sementara: mengendalikan penanganan perkara se-provinsi, memutus perkara penting yang memerlukan persetujuan pimpinan, dan menjaga lembaga dari tekanan politik daerah, dengan batas kewenangan seorang pelaksana tugas. Masa tugasnya paling lama tiga bulan dan dapat diperpanjang paling lama tiga bulan. | UU Kejaksaan; UU 30/2014 (Administrasi Pemerintahan); SE Kepala BKN 1/SE/I/2021
 kajati | Kepala Kejaksaan Tinggi | Kejaksaan Tinggi | Muda Pati Jaksa (IV/c) · jenjang Jaksa Utama Muda | Pimpinan Kejaksaan di tingkat provinsi: menetapkan arah penegakan hukum di wilayahnya, mengendalikan dan mengawasi seluruh Kejaksaan Negeri, dan bertanggung jawab kepada Jaksa Agung. | UU Kejaksaan; PER-006/A/JA/07/2017 jo. Peraturan Kejaksaan 3/2024
 dirdik | Direktur Penyidikan pada Jaksa Agung Muda Bidang Tindak Pidana Khusus | Kejaksaan Agung | Muda Pati Jaksa (IV/c) sampai Madya Pati Jaksa (IV/d) · jenjang Jaksa Utama Muda sampai Jaksa Utama Madya | Memimpin penyidikan perkara korupsi berskala nasional dan bernilai besar, berkoordinasi dengan KPK, Polri, PPATK, BPK, dan BPKP, meminta bantuan Badan Pemulihan Aset untuk menelusuri aset, termasuk yang di luar negeri, dan menyiapkan berkas untuk penuntutan. | UU Kejaksaan Pasal 30 ayat (1) huruf d; Peraturan Kejaksaan 3/2024 Pasal 374 sampai Pasal 376 dan Pasal 691A sampai Pasal 691C
-plt_jampidsus | Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus | Kejaksaan Agung | Madya Pati Jaksa (IV/d) · jenjang Jaksa Utama Madya | Menjalankan sementara tugas JAM Pidsus: merumuskan dan melaksanakan kebijakan penanganan tindak pidana khusus serta mengendalikan penyidikan, penuntutan, upaya hukum, dan eksekusi di seluruh Indonesia, dengan batas kewenangan seorang pelaksana tugas. | Perpres 38/2010 jo. Perpres 45/2026; UU 30/2014
+plt_jampidsus | Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus | Kejaksaan Agung | Madya Pati Jaksa (IV/d) · jenjang Jaksa Utama Madya | Menjalankan sementara tugas JAM Pidsus: merumuskan dan melaksanakan kebijakan penanganan tindak pidana khusus serta mengendalikan penyidikan, penuntutan, upaya hukum, dan eksekusi di seluruh Indonesia, dengan batas kewenangan seorang pelaksana tugas. Masa tugasnya paling lama tiga bulan dan dapat diperpanjang paling lama tiga bulan. | Perpres 38/2010 jo. Perpres 45/2026; UU 30/2014; SE Kepala BKN 1/SE/I/2021
 jampidsus | Jaksa Agung Muda Tindak Pidana Khusus | Kejaksaan Agung | Nindya Pati Jaksa (IV/e) · jenjang Jaksa Utama | Unsur pembantu pimpinan di bidang tindak pidana khusus: menetapkan kebijakan teknis penanganan korupsi, pencucian uang, dan tindak pidana khusus lain, mengendalikan perkara penting nasional, dan bertanggung jawab kepada Jaksa Agung. | Perpres 38/2010 jo. Perpres 45/2026
 wakilja | Wakil Jaksa Agung | Kejaksaan Agung | Nindya Pati Jaksa (IV/e) · jenjang Jaksa Utama | Membantu Jaksa Agung memimpin seluruh Kejaksaan, mengoordinasikan para Jaksa Agung Muda, dan menjalankan tugas Jaksa Agung bila berhalangan. Diangkat Presiden atas usul Jaksa Agung. | UU Kejaksaan; Perpres 38/2010 jo. Perpres 45/2026
 plt_ja | Pelaksana Tugas Jaksa Agung | Kejaksaan Agung | Nindya Pati Jaksa (IV/e) · jenjang Jaksa Utama | Memimpin Kejaksaan sampai Presiden mengangkat Jaksa Agung definitif. Menjalankan tugas Jaksa Agung sehari-hari, tetapi kebijakan strategis menunggu pejabat definitif. | UU Kejaksaan; UU 30/2014 (Administrasi Pemerintahan)
@@ -102,7 +102,11 @@ rangga @7101 | Petani kopi · Bukit Kemuning | Petani Kopi | Telapak tangannya k
 rangga @7101 [?pilkada_bersih] | Mantan Bupati Bukit Kemuning · petani kopi | Mantan Bupati | Dua periode memimpin Bukit Kemuning, lalu pulang ke kebun. Notanya selalu lengkap.
 aldo @7353 | Mantan analis data Pusat Kajian Demokrasi Digital · Saksi | Saksi
 maya @4203 | Kepala Subdirektorat · Direktorat Penyidikan, Jaksa Agung Muda Tindak Pidana Khusus | Kasubdit Penyidikan
-maya @4301 | Direktur Penyidikan · Jaksa Agung Muda Tindak Pidana Khusus | Direktur Penyidikan
+maya @4301 | Pelaksana Tugas Direktur Penyidikan · Jaksa Agung Muda Tindak Pidana Khusus | Plt. Direktur Penyidikan
+maya @4401 | Direktur Penyidikan · Jaksa Agung Muda Tindak Pidana Khusus | Direktur Penyidikan
+randu @3701 | Terpidana mati dalam masa percobaan · Lapas Kelas I Bandar Karya | Terpidana
+panji @3702 | Kepala Kepolisian Daerah Nusa Karya · Inspektur Jenderal Polisi | Kapolda Nusa Karya
+sundari @3703 | Perwira pemeriksa · Bidang Profesi dan Pengamanan Polda Nusa Karya | Propam Polda
 gubernur @3405 | Gubernur Nusa Karya nonaktif · Terdakwa | Gubernur Nonaktif
 fikri @3405 [?pemuda_bebas] | Sarjana Teknik · Bandar Karya | Sarjana Teknik
 fikri @7405 [?pemuda_bebas] | Advokat | Advokat | Kuliah teknik, lalu hukum. Suaranya di ruang sidang tidak pernah perlu mobil komando.
@@ -111,6 +115,11 @@ benny @3505 [?kalapas_disidik] | Mantan Kepala Lapas Kelas I Bandar Karya · Ter
 yusran @3607 [?yusran_diproses] | Mantan Asisten Pengawasan · Kejati Kepulauan Sagara | Mantan Aswas
 yusran @3607 [?yusran_mundur] | Mantan Asisten Pengawasan · Kejati Kepulauan Sagara | Mantan Aswas
 hendarto @4105 | Mantan Direktur Jenderal Mineral · Tersangka | Mantan Dirjen
+sundari @4501 | Kepala Kepolisian Resor Watulawang · Ajun Komisaris Besar Polisi | Kapolres Watulawang
+bonar @4501 | Auditor Ahli Madya · Deputi Bidang Investigasi BPKP | Auditor BPKP
+panji @4502 | Kepala Badan Reserse Kriminal Polri · Komisaris Jenderal Polisi | Kabareskrim
+lukito @4505 | Anggota Badan Pemeriksa Keuangan nonaktif · Tersangka | Tersangka
+desmond @4204 | Mantan Menteri Transformasi Digital · Tersangka | Mantan Menteri
 iskandar @4204 [?menteri_diperiksa] | Mantan Menteri Mineral dan Hilirisasi · Tersangka | Mantan Menteri
 hasan @4301 | Guru besar hukum pidana · mantan Jaksa Agung Muda Tindak Pidana Khusus | Mantan JAM Pidsus
 teddy @4304 | Mantan pejabat pengadilan · Tersangka | Makelar · Tersangka
@@ -129,6 +138,18 @@ nakhoda @4151 | Nakhoda MV Lintang Timur | MV Lintang Timur
 penenun @7404 [?endah_berbalik] | Mantan Kepala Kejaksaan Tinggi Nusa Karya · Terdakwa | Terdakwa
 penenun @7405 [?endah_berbalik] | Mantan Kepala Kejaksaan Tinggi Nusa Karya · Saksi | Saksi
 penenun @7406 [?endah_berbalik] | Mantan Kepala Kejaksaan Tinggi Nusa Karya | Mantan Kajati
+mathilda @4306 | Kepala Subdirektorat Penyidikan · Direktorat Jenderal Bea dan Cukai | Penyidik Bea Cukai
+irvan @3506 | Kepala Seksi · Bidang Tindak Pidana Umum Kejati Nusa Karya | Kasi Bidang Pidum
+bima @5406 | Brigadir Jenderal · Direktur Penindakan, Jaksa Agung Muda Pidana Militer | Direktur Penindakan
+panji @6501 | Kepala Kepolisian Negara Republik Indonesia · Jenderal Polisi | Kapolri
+desmond @6503 | Mantan Menteri Transformasi Digital · Terpidana | Terpidana
+tirta @6504 | Ketua Komisi Pemberantasan Korupsi nonaktif · Tersangka | Tersangka
+bima @6505 | Mayor Jenderal · Jaksa Agung Muda Pidana Militer | JAM Pidmil
+sundari @6505 | Divisi Profesi dan Pengamanan Polri · Komisaris Besar Polisi | Divpropam Polri
+panji @6506 | Kepala Kepolisian Negara Republik Indonesia nonaktif · Jenderal Polisi | Kapolri Nonaktif
+bonar @6507 | Auditor Ahli Utama · Deputi Bidang Investigasi BPKP | Auditor BPKP
+meilani @5406 | Kepala Pusat · Badan Pemulihan Aset Kejaksaan RI | Badan Pemulihan Aset
+meilani @7406 | Jaksa Agung Muda Pengawasan | JAM Pengawasan
 @@END
 
 @@GLOSS
@@ -174,7 +195,9 @@ PPPJ @1100 | Pendidikan dan Pelatihan Pembentukan Jaksa di Badan Pendidikan dan 
 Sanksi kode perilaku jaksa @2451 | Ringan: peringatan, teguran lisan, teguran tertulis, atau pernyataan tidak puas. Sedang: tunjangan jaksa tidak dibayarkan tiga sampai dua belas bulan. Berat: dilepas dari jabatan 12 atau 24 bulan, atau diberhentikan dari jabatan jaksa (PP 46/2026 Pasal 47). Sanksi berat dapat diperiksa ulang di majelis kode perilaku (Pasal 50). Mutasi bukan sanksi.
 Majelis Kehormatan Jaksa @1505 | Majelis tempat jaksa yang diusulkan diberhentikan tidak dengan hormat dapat membela diri sebelum keputusan dijatuhkan.
 Pembebastugasan sementara @4401 | Jaksa Agung dapat membebastugaskan jaksa supaya pemeriksaan lancar; hak kepegawaiannya tetap diberikan (PP 46/2026 Pasal 129). Berbeda dengan pemberhentian sementara, yang berlaku antara lain bila jaksa ditahan (Pasal 128).
-Tri Krama Adhyaksa @1003 | Doktrin Kejaksaan: Satya (kesetiaan yang bersumber pada rasa jujur), Adhi (kesempurnaan dan tanggung jawab dalam bertugas), dan Wicaksana (bijaksana dalam tutur kata dan tingkah laku).
+Tri Krama Adhyaksa @1001 | Doktrin Kejaksaan. Satya: kesetiaan yang bersumber pada rasa jujur, baik terhadap Tuhan Yang Maha Esa, diri pribadi dan keluarga, maupun sesama manusia. Adhi: kesempurnaan dalam bertugas, yang unsur utamanya rasa tanggung jawab terhadap Tuhan Yang Maha Esa, keluarga, dan sesama manusia. Wicaksana: bijaksana dalam tutur kata dan tingkah laku, khususnya dalam menerapkan kekuasaan dan kewenangannya.
+Trapsila Adhyaksa BerAKHLAK @1001 | Nilai dasar insan Kejaksaan menurut Instruksi Jaksa Agung 3/2023: Berorientasi Pelayanan, Akuntabel, Kompeten, Harmonis, Loyal, Adaptif, dan Kolaboratif, yang diamalkan bersama Satya, Adhi, dan Wicaksana.
+Predikat kinerja @1101 | Penilaian kinerja pegawai ASN menurut PermenPANRB 6/2022. Hasil kerja dan perilaku kerja dinilai terpisah, lalu dipertemukan dalam kuadran: Sangat Baik, Baik, Butuh Perbaikan, Kurang, atau Sangat Kurang. Hasil yang bagus dengan perilaku di bawah ekspektasi tetap berpredikat Kurang.
 Jaksa Agung @1505 | Pimpinan dan penanggung jawab tertinggi Kejaksaan, diangkat dan diberhentikan oleh Presiden (UU 11/2021).
 Wakil Jaksa Agung @4101 | Membantu Jaksa Agung dalam memimpin Kejaksaan. Diangkat Presiden atas usul Jaksa Agung.
 Jaksa Pengacara Negara @2403 | Jaksa yang, dengan kuasa khusus, mewakili negara atau pemerintah dalam perkara perdata dan tata usaha negara, termasuk sengketa yang melibatkan aset negara.
@@ -196,7 +219,7 @@ Pemilik manfaat @3603 | Orang yang sebenarnya menikmati atau mengendalikan suatu
 Perjanjian internasional @6401 | Pengesahan perjanjian yang menyangkut kedaulatan atau hak berdaulat negara dilakukan dengan undang-undang, dengan persetujuan DPR (UU 24/2000).
 Ekshumasi @2203 | Penggalian jenazah untuk kepentingan peradilan, atas permintaan penyidik, dilakukan dokter forensik dengan memperhatikan keluarga.
 Pengesampingan perkara demi kepentingan umum @5403 | Wewenang Jaksa Agung (Pasal 35 ayat (1) huruf c UU Kejaksaan) untuk tidak menuntut perkara yang cukup bukti demi kepentingan bangsa, negara, atau masyarakat, setelah memperhatikan saran lembaga negara terkait. Dikenal juga sebagai deponering. Berbeda dari penghentian penuntutan karena tidak cukup bukti.
-Kasasi demi kepentingan hukum @5404 | Upaya hukum yang hanya dapat diajukan Jaksa Agung, satu kali, terhadap putusan berkekuatan hukum tetap dari pengadilan selain Mahkamah Agung, untuk meluruskan penerapan hukum. Putusannya tidak boleh merugikan pihak yang berperkara.
+Kasasi demi kepentingan hukum @5406 | Upaya hukum yang hanya dapat diajukan Jaksa Agung, satu kali, terhadap putusan berkekuatan hukum tetap dari pengadilan selain Mahkamah Agung, untuk meluruskan penerapan hukum. Putusannya tidak boleh merugikan pihak yang berperkara.
 Peninjauan kembali oleh jaksa @5404 | Putusan MK 20/PUU-XXI/2023 menyatakan kewenangan jaksa mengajukan peninjauan kembali dalam UU Kejaksaan tidak lagi mempunyai kekuatan hukum mengikat. Peninjauan kembali tetap menjadi hak terpidana atau ahli warisnya.
 Mutasi, rotasi, dan promosi @1505 | Perpindahan jabatan atau tempat tugas pegawai Kejaksaan menurut kebutuhan organisasi, pola karier, dan sistem merit. Dalam praktik dikenal tour of duty (berpindah jabatan) dan tour of area (berpindah wilayah), sehingga kenaikan jenjang biasanya disertai pindah satuan kerja. Pelaksana tugas tidak otomatis didefinitifkan di kursi yang sama.
 Pelaksana tugas (Plt.) @2401 | Pejabat yang menjalankan tugas jabatan yang kosong berdasarkan mandat. Ia memimpin pekerjaan sehari-hari, tetapi tidak berwenang mengambil keputusan strategis yang mengubah organisasi, kepegawaian, atau anggaran (UU 30/2014).
@@ -225,6 +248,30 @@ Pengawasan lapas @3501 | Lembaga pemasyarakatan diatur UU 22/2022. Petugas yang 
 Pemberitahuan konsuler @5252 | Warga negara asing yang ditahan, bila memintanya, berhak agar perwakilan konsuler negaranya diberi tahu tanpa ditunda. Hak ini berlaku juga bagi orang asing yang tidak punya kekebalan.
 Bukti yang diperoleh secara tidak sah @4202 | Keterangan yang diperoleh dengan paksaan atau tindakan yang melanggar hukum acara dapat dikesampingkan hakim, dan pelanggarannya harus dipertanggungjawabkan.
 Perwalian dan agen pendaftar @6303 | Di yurisdiksi kerahasiaan, perwalian dan perusahaan didaftarkan melalui agen. Data agen pendaftar sering menjadi pintu untuk menelusuri pemilik manfaat.
+Visum et repertum @1206 | Keterangan tertulis dokter tentang luka atau keadaan tubuh seseorang, dibuat atas permintaan penyidik dan dipakai sebagai alat bukti surat.
+Pita cukai @2106 | Tanda pelunasan cukai yang dilekatkan pada barang seperti rokok dan minuman beralkohol. Rokok yang dijual tanpa pita disebut rokok polos.
+Mediasi @2407 | Perundingan di pengadilan yang dipandu mediator sebelum gugatan perdata diperiksa. Bila berhasil, hasilnya dituangkan dalam akta perdamaian.
+Hukum yang hidup dalam masyarakat @2506 | Hukum adat yang diakui KUHP (Pasal 2) sepanjang berlaku di tempat itu, ditetapkan dengan peraturan daerah, dan sejalan dengan Pancasila serta hak asasi manusia.
+Pertambangan rakyat @2507 | Penambangan skala kecil oleh penduduk setempat atau koperasi dengan izin pertambangan rakyat, di dalam wilayah yang ditetapkan pemerintah.
+Koneksitas @3406 | Pemeriksaan perkara yang dilakukan bersama oleh orang sipil dan prajurit. Penyidikannya dilakukan tim bersama, dan pada dasarnya diadili di peradilan umum (Pasal 170–172 KUHAP 2025).
+Asisten Pidana Militer @3406 | Pejabat di Kejaksaan Tinggi yang mengoordinasikan penuntutan perkara koneksitas bersama polisi militer dan oditur. Di pusat ada Jaksa Agung Muda Pidana Militer.
+Pelanggaran HAM yang berat @5406 | Genosida dan kejahatan terhadap kemanusiaan. Komnas HAM menyelidiki; Jaksa Agung menyidik dan menuntut (UU 26/2000).
+Kejahatan ganda @6306 | Asas bahwa bantuan hukum antarnegara diberikan bila perbuatannya merupakan tindak pidana di kedua negara.
+Kemampuan bertanggung jawab @1207 | Pasal 38 dan 39 KUHP membedakan orang dengan disabilitas mental yang pidananya dapat dikurangi dan orang yang, karena kekambuhan akut disertai gambaran psikotik, tidak dapat dipidana sama sekali. Yang terakhir dapat dikenai tindakan seperti rehabilitasi atau perawatan. Keadaannya dinilai ahli dan diputus hakim.
+Aparat pengawasan intern pemerintah (APIP) @1407 | Inspektorat dan BPKP. Kesalahan administrasi dalam penggunaan uang negara diperiksa lebih dulu oleh mereka; bila ditemukan perbuatan yang menguntungkan diri atau orang lain, perkaranya diteruskan sebagai pidana.
+Pelaksana harian (Plh.) @2308 | Pejabat yang menjalankan tugas sehari-hari atasan atau rekannya yang berhalangan sementara, misalnya cuti. Berbeda dari pelaksana tugas, yang mengisi jabatan yang kosong.
+Pembubaran perseroan oleh kejaksaan @2308 | Kejaksaan dapat meminta pengadilan negeri membubarkan perseroan yang melanggar kepentingan umum atau peraturan perundang-undangan (Pasal 146 UU 40/2007). Likuidator lalu membereskan harta dan utangnya.
+Kekerasan seksual dan perdamaian @2308 | Perkara kekerasan seksual tidak dapat diselesaikan di luar peradilan, kecuali pelakunya anak (Pasal 23 UU 12/2022). Korban berhak atas pendampingan, pelindungan, pemulihan, dan restitusi.
+Pembatalan perkawinan oleh jaksa @2509 | Jaksa termasuk pihak yang dapat meminta pembatalan perkawinan yang dilakukan dengan wali nikah yang tidak sah, di depan petugas yang tidak berwenang, atau tanpa dua saksi (Pasal 26 ayat (1) UU 1/1974).
+Delik aduan @2509 | Perkara yang baru dapat diproses bila pihak yang dirugikan mengadu, misalnya pelanggaran merek dan indikasi geografis (UU 20/2016).
+Pidana kerja sosial @2509 | Pengganti penjara pendek bagi perkara tertentu: 8 sampai 240 jam, paling lama 8 jam sehari, disesuaikan dengan pekerjaan terpidana, dan tidak boleh dikomersialkan (Pasal 85 KUHP). Jaksa mengawasi pelaksanaannya.
+Cagar budaya @3608 | Benda, bangunan, struktur, situs, atau kawasan yang dilindungi karena nilai sejarahnya. Dilarang dicuri, dirusak, dipisahkan bagiannya, atau dibawa ke luar negeri tanpa izin (UU 11/2010).
+Penyelundupan manusia @3608 | Membawa orang melintasi batas negara secara tidak sah untuk mencari keuntungan (Pasal 120 UU Keimigrasian). Yang dipidana penyelundupnya, bukan orang yang diselundupkan.
+Pengamanan pembangunan strategis @3608 | Pendampingan bidang Intelijen terhadap proyek negara supaya bebas dari gangguan dan penyimpangan. Proyek yang didampingi tetap dapat diperiksa.
+Penghentian penyidikan pajak @4306 | Untuk kepentingan penerimaan negara, Jaksa Agung atas permintaan Menteri Keuangan dapat menghentikan penyidikan pajak sesudah pajak dan dendanya dilunasi (Pasal 44B UU KUP). Untuk faktur pajak fiktif dendanya empat kali jumlah pajak.
+Denda damai @4306 | Penyelesaian tindak pidana ekonomi dengan pembayaran denda yang disetujui Jaksa Agung (Pasal 35 ayat (1) huruf k UU Kejaksaan). Tidak berlaku untuk korupsi.
+Tangkap Buronan (Tabur) @5407 | Program Kejaksaan mencari tersangka, terdakwa, dan terpidana yang melarikan diri, supaya putusan dapat dilaksanakan.
+Pelaksanaan pidana mati @5407 | Pidana mati dijatuhkan dengan masa percobaan sepuluh tahun (Pasal 100 KUHP) dan dilaksanakan jaksa sesudah semua upaya hukum selesai. Karena tidak dapat dipulihkan, setiap keraguan harus diuji lebih dulu.
 @@END
 
 @@REF
@@ -253,6 +300,10 @@ Perpres 38/2010 jo. Perpres 45/2026 @4101 | Organisasi dan Tata Kerja Kejaksaan 
 PER-006/A/JA/07/2017 jo. Peraturan Kejaksaan 3/2024 @1501 | Organisasi dan Tata Kerja Kejaksaan RI | Rincian tugas satuan kerja dari Kejaksaan Agung sampai seksi dan subseksi di Kejaksaan Negeri.
 UU 30/2014 @2401 | Administrasi Pemerintahan | Pejabat yang bertindak berdasarkan mandat, seperti pelaksana tugas, tidak berwenang mengambil keputusan strategis yang mengubah organisasi, kepegawaian, atau anggaran.
 UU 20/2023 @1505 | Aparatur Sipil Negara | Manajemen ASN berbasis sistem merit, termasuk pengembangan karier, mutasi, dan promosi.
+Instruksi Jaksa Agung 2/2021 @1001 | Penyeragaman Rumusan Doktrin Kejaksaan Tri Krama Adhyaksa | Rumusan resmi makna Satya, Adhi, dan Wicaksana, yang dipakai tiga indikator di permainan ini.
+Instruksi Jaksa Agung 3/2023 @1001 | Implementasi core values Trapsila Adhyaksa BerAKHLAK | Tujuh nilai dasar BerAKHLAK bagi insan Kejaksaan, sejalan dengan doktrin Tri Krama Adhyaksa: Satya, Adhi, Wicaksana.
+Peraturan Kejaksaan 4/2024 @1003 | Kode Perilaku Jaksa dan Tata Cara Pemeriksaan atas Pelanggaran Kode Perilaku Jaksa | Kewajiban dan larangan jaksa dalam tugas dan di luar tugas, serta tata cara pemeriksaannya. Menggantikan PER-014/A/JA/11/2012.
+PermenPANRB 6/2022 @1101 | Pengelolaan Kinerja Pegawai Aparatur Sipil Negara | Predikat kinerja ditentukan oleh kuadran hasil kerja dan perilaku kerja. Nilai di Rapor permainan ini mengikuti kuadran itu; angka 0–100 hanya alat bantu.
 PP 46/2026 @1100 | Manajemen Kepegawaian Jaksa | Berlaku sejak 9 Desember 2026. Mengatur calon jaksa dan PPPJ, pangkat dan jenjang jabatan jaksa, kode perilaku dan sanksinya, promosi dan mutasi, penugasan, serta pemberhentian jaksa.
 Peraturan Kejaksaan tentang Manajemen Karier Pegawai (BN 2019 No. 1573) @1505 | Pola karier Kejaksaan | Pangkat dan jabatan, pola karier, serta mutasi dan promosi pegawai Kejaksaan.
 PER-002/A/JA/04/2018 jo. Peraturan Kejaksaan 13/2020 dan 4/2021 @1101 | Pakaian Dinas Pegawai Kejaksaan RI | Jenis pakaian dinas, tanda pangkat, tanda jabatan, lencana, dan atribut lain. Lampiran I dan II yang berlaku adalah lampiran Peraturan Kejaksaan 4/2021.
@@ -264,4 +315,31 @@ UU 21/2007 @3602 | Pemberantasan Tindak Pidana Perdagangan Orang | Pelindungan d
 UU 31/2004 jo. UU 45/2009 @3601 | Perikanan | Penyidikan dan penuntutan perkara perikanan, pembebasan kapal dengan uang jaminan (Pasal 104), serta lelang, penyerahan kepada nelayan atau koperasi, dan pemusnahan benda sitaan atau rampasan.
 PMK 122/2023 @3603 | Petunjuk Pelaksanaan Lelang | Tata cara lelang negara, nilai limit, uang jaminan, dan pihak yang dilarang ikut lelang, antara lain tereksekusi dan terpidana atas barangnya sendiri (Pasal 22).
 PMK 145/PMK.06/2021 jo. PMK 162/2023 @3601 | Pengelolaan Barang Rampasan Negara | Penyelesaian barang milik negara yang berasal dari barang rampasan: lelang, penetapan status penggunaan, hibah, dan pemusnahan.
+UU 23/2004 @1206 | Penghapusan Kekerasan dalam Rumah Tangga | Kekerasan fisik yang menimbulkan luka bukan delik aduan; hanya kekerasan ringan antara suami istri yang merupakan delik aduan (Pasal 51 jo. Pasal 44 ayat (4)). Keterangan saksi korban cukup bila disertai satu alat bukti sah lain (Pasal 55).
+UU 5/1990 jo. UU 32/2024 @1306 | Konservasi Sumber Daya Alam Hayati dan Ekosistemnya | Larangan menangkap, memelihara, mengangkut, dan memperdagangkan satwa dilindungi, dengan ancaman pidana yang diperberat sejak 2024.
+UU 11/1995 jo. UU 39/2007 jo. UU 7/2021 @2106 | Cukai | Barang kena cukai tanpa pita, sanksi administratif, dan penghentian penyidikan untuk kepentingan penerimaan negara (Pasal 64; tata caranya dalam PP 54/2023).
+UU 24/2011 @2407 | Badan Penyelenggara Jaminan Sosial | Pemberi kerja wajib memungut iuran pekerja dan menyetorkannya (Pasal 19); pelanggarannya dapat dipidana (Pasal 55).
+UU 4/2009 sebagaimana terakhir diubah UU 2/2025 @2507 | Pertambangan Mineral dan Batubara | Penambangan tanpa izin (Pasal 158), penadahan hasil tambang (Pasal 161), serta wilayah dan izin pertambangan rakyat.
+UU 26/2000 @5406 | Pengadilan Hak Asasi Manusia | Penyelidikan pelanggaran HAM berat oleh Komnas HAM; penyidikan dan penuntutannya oleh Jaksa Agung (Pasal 21 dan 23).
+UU 15/2006 @4504 | Badan Pemeriksa Keuangan | Anggota BPK diperiksa atas perintah Jaksa Agung sesudah ada persetujuan tertulis Presiden (Pasal 24).
+UU 17/2014 sebagaimana diubah terakhir UU 13/2019 @4504 | MPR, DPR, DPD, dan DPRD | Pemeriksaan anggota DPR memerlukan persetujuan tertulis Presiden, kecuali antara lain bila ia disangka melakukan tindak pidana khusus (Pasal 245; lihat Putusan MK 76/PUU-XII/2014).
+UU 30/2002 sebagaimana diubah terakhir UU 19/2019 @4502 | Komisi Pemberantasan Tindak Pidana Korupsi | Koordinasi, supervisi, dan pengambilalihan perkara korupsi; pimpinan yang menjadi tersangka tindak pidana kejahatan diberhentikan sementara (Pasal 32).
+Perpres 66/2025 @6505 | Pelindungan Negara terhadap Jaksa | Pelindungan jaksa dan keluarganya oleh Polri, dan pelindungan institusi Kejaksaan oleh TNI.
+UU 2/2002 @6504 | Kepolisian Negara Republik Indonesia | Kapolri diangkat dan diberhentikan Presiden dengan persetujuan DPR. Dalam keadaan mendesak Presiden dapat memberhentikannya sementara, lalu meminta persetujuan DPR (Pasal 11).
+UU 22/2009 @1207 | Lalu Lintas dan Angkutan Jalan | Kelalaian yang mengakibatkan kecelakaan (Pasal 310), dan pertanggungjawaban perusahaan angkutan beserta pengurusnya (Pasal 315).
+UU 8/1999 @1207 | Perlindungan Konsumen | Larangan menjual barang yang isi, berat, atau mutunya tidak sesuai dengan labelnya (Pasal 8 dan 62).
+Perpres 6/2025 jo. Perpres 113/2025 @1407 | Tata Kelola Pupuk Bersubsidi | Penerima, batas luas lahan, dan penyaluran pupuk yang dibayar sebagian oleh negara.
+UU 8/2019 sebagaimana terakhir diubah UU 14/2025 @2308 | Penyelenggaraan Ibadah Haji dan Umrah | Hanya penyelenggara berizin yang boleh menghimpun dan memberangkatkan jemaah; pelanggarannya diancam pidana.
+UU 40/2007 dan UU 37/2004 @2308 | Perseroan Terbatas; Kepailitan | Wewenang kejaksaan memohon pembubaran perseroan dan memohon pailit demi kepentingan umum.
+UU 12/2022 @2308 | Tindak Pidana Kekerasan Seksual | Pendampingan dan pemulihan korban, restitusi, serta larangan penyelesaian di luar peradilan.
+UU 18/2017 @2308 | Pelindungan Pekerja Migran Indonesia | Larangan bagi orang perseorangan menempatkan pekerja migran (Pasal 69 dan 81).
+UU 1/1974 jo. UU 16/2019 @2509 | Perkawinan | Umur terendah 19 tahun, dan wewenang jaksa meminta pembatalan perkawinan yang tidak sah.
+UU 1/1970 @2509 | Keselamatan Kerja | Kewajiban pengurus perusahaan memeriksa alat berbahaya dan melindungi pekerjanya.
+UU 20/2016 @2509 | Merek dan Indikasi Geografis | Perlindungan merek dan nama daerah asal barang; pelanggarannya delik aduan.
+UU 11/2010 @3608 | Cagar Budaya | Pelestarian dan larangan mencuri, merusak, memisahkan, atau membawa cagar budaya ke luar negeri tanpa izin.
+Perpres 125/2016 @3608 | Penanganan Pengungsi dari Luar Negeri | Penemuan, penampungan, dan pengamanan pengungsi, termasuk yang ditemukan dalam keadaan darurat di laut.
+UU 17/2023 @3608 | Kesehatan | Larangan mengedarkan obat yang tidak memenuhi standar keamanan, khasiat, dan mutu (Pasal 138 dan 435).
+UU 6/1983 sebagaimana terakhir diubah UU 6/2023 dan PMK 17/2025 @4306 | Ketentuan Umum dan Tata Cara Perpajakan | Faktur pajak fiktif (Pasal 39A) dan penghentian penyidikan untuk penerimaan negara (Pasal 44B).
+UU 10/1995 jo. UU 17/2006 @4306 | Kepabeanan | Pemberitahuan pabean yang tidak benar, penyelundupan, dan sanksinya.
+UU tentang Tata Cara Pelaksanaan Pidana Mati @5407 | Disetujui DPR 17 Desember 2026 | Masa percobaan, pemberitahuan, dan pelaksanaan pidana mati. Nomor undang-undangnya belum dapat dipastikan ketika versi ini disusun.
 @@END

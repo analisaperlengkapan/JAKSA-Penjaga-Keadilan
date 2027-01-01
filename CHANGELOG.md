@@ -2,10 +2,102 @@
 
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/).
 
-## [Belum dirilis]
+## [13.0.0] - 2027-01-01
 
-Tugas setiap jabatan dicocokkan dengan aturan organisasi Kejaksaan, dan bab-bab yang
-paling tipis diperdalam. Catatan ini bebas bocoran.
+Cerita bertambah lebih dari separuhnya: lima akta baru, lima puluh enam bab baru, dua cara
+bermain baru (memilih alat bukti dan berdebat), dan indikator yang dirombak total menurut doktrin
+Kejaksaan. Tugas setiap jabatan dicocokkan dengan aturan organisasi, dan jarak antarkenaikan pangkat
+dibuat wajar. Catatan ini bebas bocoran.
+
+### Lima akta baru
+
+- Satu akta mencekam tentang desa yang terlalu sunyi, dengan satu benang yang baru putus
+  bertahun-tahun kemudian. Ceritanya fiksi, dan korban diperlakukan dengan hormat.
+- Akta-akta tentang perkara yang melibatkan pejabat tinggi, dari gedung dewan di kabupaten
+  sampai pimpinan lembaga negara.
+- Lebih banyak lembaga ikut bekerja di dalam cerita: polsek, polres, polda, Bareskrim, Propam,
+  KPK, BPK, BPKP, PPATK, inspektorat daerah, TNI, DPR, dan DPD.
+- Empat akhir cepat baru. Nomor akta sesudahnya bergeser; simpanan lama ikut disesuaikan.
+
+### Semua jenis perkara
+
+- Dua puluh tiga bab berdiri sendiri, antara lain tentang satwa dilindungi, kekerasan dalam rumah
+  tangga, cukai, tambang di kawasan hutan, iuran pekerja, klaim jaminan kesehatan, judi daring,
+  asuransi, koneksitas, lalu lintas, uang palsu, konsumen, dana sekolah, pupuk bersubsidi, umrah,
+  kekerasan seksual, pekerja migran, perkawinan anak, keselamatan kerja, merek, cagar budaya,
+  penyelundupan manusia, obat palsu, pajak, pidana mati, dan pelanggaran HAM yang berat.
+- Kewenangan di luar penuntutan ikut dimainkan: Jaksa Pengacara Negara, pembubaran perseroan,
+  pembatalan perkawinan, kerja sosial, penghentian penyidikan pajak, denda damai, pemulihan aset,
+  sampai bantuan hukum timbal balik. Petanya ada di `docs/STORY.md` (berisi bocoran).
+- Rujukan dan glosarium memakai peraturan terbaru yang berlaku sampai akhir 2026. Peraturan yang
+  baru disetujui dan belum jelas nomornya ditulis apa adanya.
+- Empat puluh delapan tokoh baru. Semua tokoh yang berbicara punya potret.
+
+### Indikator dirombak total
+
+- **Integritas** dan **Kepemimpinan** diganti **Satya**, **Adhi**, dan **Wicaksana** dari Tri Krama
+  Adhyaksa. Dulu jawaban yang benar dihitung dua sampai tiga kali; kini ketiganya mengukur hal yang
+  berbeda, dan sembilan puluh enam pilihan benar-benar menukar yang satu dengan yang lain.
+- Adhi tidak bisa dikejar: ia dihitung dari ketepatan dua puluh keputusan terakhirmu.
+- Ancaman tidak lagi mengurangi nilai. Ia tampil sebagai kata, mengubah jalan cerita, dan puncaknya
+  dicatat di akhir sebagai bukti bahwa kamu tetap berdiri.
+- Predikat akhir mengikuti cara penilaian kinerja pegawai negeri: hasil kerja disilangkan dengan
+  perilaku kerja. Keputusan yang tepat saja tidak cukup, begitu pula niat yang baik.
+- Setiap keputusan menguji satu nilai **Trapsila Adhyaksa BerAKHLAK**, dan Rapor menampilkan
+  profilnya.
+- Simpanan lama dihitung ulang dengan aturan baru.
+
+### Memilih alat bukti
+
+- Tiga puluh tujuh keputusan menampilkan kartu berfoto. Kamu memilih mana yang benar-benar menjawab
+  apa yang harus dibuktikan, lalu setiap kartu dijelaskan, termasuk yang tidak kamu pilih.
+
+### Debat
+
+- Dua puluh dua bab berisi adu argumen lima sampai tujuh ronde, sejak pendidikan jaksa. Setiap
+  jawaban punya cara berargumen: tunjukkan bukti, pakai aturan, uji logikanya, balik bertanya,
+  dan seterusnya. Pengukur keyakinan bergerak setelah setiap ronde, dan hasil debatnya disebut
+  lagi kemudian.
+- Dua jenis ronde khusus: mengajukan dua bukti yang membantah lawan, dan menemukan kalimat
+  lawan yang membantah kalimatnya sendiri.
+- Sesudah setiap ronde, siasat di balik ucapan lawan dibuka namanya. Di Rapor ada catatan
+  debat yang kamu menangkan.
+- Kedua pihak tampil berhadapan selama debat, di ponsel maupun di layar lebar.
+
+### Teka-teki
+
+- Delapan teka-teki berlampiran baru, sehingga seluruhnya menjadi dua puluh tiga.
+
+### Barang bukti
+
+- Lima puluh satu barang bukti baru, sebagian hanya terbuka lewat ronde debat yang tepat, sehingga
+  seluruhnya menjadi 196.
+- Tujuh puluh empat foto barang bukti baru, sehingga seluruhnya 157. Banyak bukti lama yang
+  tadinya berbagi foto kini punya foto sendiri.
+
+### Minimal tiga pilihan
+
+- Semua keputusan kini punya sedikitnya tiga pilihan yang bisa diambil, di jalur mana pun
+  kamu sampai di sana. Hanya persimpangan karier dan penutup saga yang tetap dua.
+- Opsi tambahan tidak mengubah jawaban yang sudah tersimpan.
+
+### Alur dan logika
+
+- Seluruh naskah dibaca ulang dari awal sampai akhir. Urutan waktu, kenaikan jabatan, siapa
+  yang hadir, dan siapa yang tahu apa dibetulkan di tempat yang janggal.
+- Kenaikan pangkat dan jabatan tokoh utama memakai jarak yang wajar menurut ketentuan: reguler,
+  pilihan, dan pelaksana tugas yang masanya terbatas. Tahun, usia, dan masa kerja di dialog ikut
+  dihitung ulang.
+- Kenaikan jabatan tokoh lain diceritakan bertahap: kapan dilantik, sejak kapan menjabat, dan
+  tanda pangkat yang ikut berubah.
+
+### Potret dan latar
+
+- Semua tokoh yang berbicara kini punya potret. Ada 59 berkas potret baru, termasuk versi menurut usia
+  dan pangkat, serta 15 latar baru.
+- Kepala dan kerudung yang tampak rusak pada beberapa potret dibuat ulang.
+- Tokoh utama yang bertambah usia kini tetap orang yang sama.
+- Pakaian bisa berganti di tengah bab ketika adegannya pindah, misalnya toga di ruang sidang.
 
 ### Dari calon jaksa sampai disumpah
 
@@ -59,27 +151,24 @@ Acuannya PER-006/A/JA/07/2017 yang terakhir diubah dengan Peraturan Kejaksaan 3/
 
 ### Pimpinan memimpin, tim turun ke lapangan
 
-Dasarnya Perpres 38/2010 yang terakhir diubah dengan Perpres 15/2024: Jaksa Agung
+Dasarnya Perpres 38/2010 yang terakhir diubah dengan Perpres 45/2026: Jaksa Agung
 memimpin dan mengendalikan, Kepala Kejaksaan Tinggi dan Negeri mengendalikan
 pelaksanaan tugas di daerahnya, dan setiap pimpinan satuan memimpin serta memberi
 petunjuk kepada bawahannya.
 
-- Sampai Kepala Seksi, tokoh utama masih turun langsung. Mulai Kepala Kejaksaan Negeri
-  ia memimpin gelar perkara, menyetujui langkah, dan sesekali meninjau. Mulai Direktur
-  sampai Jaksa Agung ia memutuskan dari ruang kendali.
+- Di awal karier tokoh utama masih turun langsung. Semakin besar tanggung jawabnya, semakin
+  sering ia memimpin gelar perkara, menyetujui langkah, dan memutuskan dari ruang kendali.
 - Penggeledahan, penangkapan, pemeriksaan kapal, dan pengintaian di hampir lima puluh
   bab kini dikerjakan tim di lapangan, yang melapor lewat radio, video, atau telepon.
 - Keputusan dari jauh ada ongkosnya: laporan yang tidak lengkap, anak buah yang dalam
   bahaya, dan perintah keliru yang harus kamu tanggung sendiri.
-- Andi Syahputra, jaksa muda dari Tanjung Sela, kembali sebagai penyidik di Gedung
-  Bundar dan sering menjadi mata dan telingamu.
+- Rekan dari bab-bab awal bisa kembali dengan tugas baru, dan menjadi mata dan telingamu.
 
 ### Cerita
 
-- Tokoh baru: Rosmini Yunus, Kepala Subbagian Pembinaan Kejari Tanjung Sela, dengan
-  potret, percakapan, dan satu keputusan sendiri.
-
-- Kedatangan di Tanjung Sela ditulis ulang: siapa yang memegang kunci rumah dinasmu
+- Subbagian Pembinaan kini punya tokohnya sendiri, lengkap dengan potret, percakapan, dan
+  satu keputusan.
+- Kedatanganmu di kota penempatan ditulis ulang: hal kecil yang kamu urus di hari pertama
   kini punya akibat jauh di belakang.
 - Dua belas keputusan baru di bab-bab yang tadinya paling singkat, masing-masing dengan
   tiga pilihan, akibat, dan penjelasan hukumnya.
@@ -94,7 +183,7 @@ petunjuk kepada bawahannya.
 - Melanjutkan simpanan setelah pembaruan tidak lagi menghitung keputusan yang sudah
   dijawab dua kali. Bab yang berubah dimulai dari keadaan sebelum keputusan pertamanya.
 - Simpanan lama yang babnya berubah dipulihkan sebelum keputusan pertama, sehingga
-  penanda baru seperti persetujuan tahanan rumah dan `nur_bertahan` ikut diterapkan.
+  penanda baru ikut diterapkan.
 - Perubahan dialog yang hanya menggeser sidik bab tidak lagi memaksa bab diulang bila
   pertanyaan, opsi, dan segmen aktif masih cocok; jawaban lama tidak dihitung dua kali.
 - Hasil keputusan mengikuti opsi yang tercatat di riwayat meskipun urutan opsi berubah.
@@ -112,13 +201,13 @@ petunjuk kepada bawahannya.
   atau yang ditulis ulang tidak terlewat setelah pembaruan. Catatan dialog
   epilog yang diputar ulang juga dibuang dari Riwayat Bacaan.
 - Posisi pertanyaan yang dibuka lewat Ulangi tetap tersimpan saat simpanan dilanjutkan.
-- Setelah tahanan rumah disetujui di Folder DEWAN, cerita menjelaskan mengapa
-  pemeriksaan tetap dilakukan di rumah tahanan.
+- Setelah permohonan tahanan rumah disetujui, cerita menjelaskan mengapa pemeriksaannya
+  tetap dilakukan di rumah tahanan.
 - Beberapa adegan di Saga II, III, V, dan VI kini mengikuti pilihan sebelumnya. Orang
   yang sudah pulang, ditahan, atau meninggal tidak lagi muncul seolah belum terjadi apa-apa.
   Simpanan yang sudah melewati pilihan itu ikut mendapat akibatnya.
-  Bab Rumah Aman yang sudah tertutup tidak lagi bisa dibuka dari Riwayat.
-- Sidang Mahkamah Konstitusi memberi jawaban yang sesuai dengan bukti yang kamu punya.
+  Bab cabang yang sudah tertutup tidak lagi bisa dibuka dari Riwayat.
+- Jawabanmu di satu sidang penting kini mengikuti bukti yang benar-benar kamu punya.
 - Mengetuk dialog dua kali dengan cepat tidak lagi ikut memilih jawaban yang baru muncul
   di bawah jari.
 - Latar beberapa adegan kini cocok dengan tempatnya.
@@ -127,7 +216,6 @@ petunjuk kepada bawahannya.
 
 - Pedoman naskah mendapat tabel "Siapa mengerjakan apa" beserta pasalnya, supaya
   adegan baru tidak salah alamat, dan tabel "Siapa turun ke lapangan" menurut jenjang.
-- Potret Rosmini Yunus dirakit dari potret sintetis yang sudah ada di proyek ini.
 - `check:story` kini menjalankan 3000 simulasi acak per saga supaya cabang yang dalam
   tidak lolos karena kebetulan.
 - Setiap keputusan dan opsi punya ID isi yang tidak bergantung pada posisinya, dan
@@ -135,7 +223,9 @@ petunjuk kepada bawahannya.
   sidik build sumbernya sebelum build aktif dicap, jadi bab yang berubah tidak lolos
   sebagai bab yang sama; `check:save` menguji migrasi 12.9.1, kursor yang masih cocok,
   pemulihan bab yang berubah, dan posisi Ulangi di CI.
-- Perubahan ini untuk versi web. APK dan paket Windows 12.9.1 belum dibangun ulang.
+- `check:story` kini menolak keputusan yang menampilkan kurang dari tiga pilihan di salah satu
+  jalur, dan `check:media` memeriksa potret debat serta pakaian menurut tempat.
+- APK dibangun ulang. Paket Windows dibangun sendiri dari sumbernya (`desktop/README.md`).
 
 ## [12.9.1] - 2026-12-28
 

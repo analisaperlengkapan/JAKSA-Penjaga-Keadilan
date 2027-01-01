@@ -20,135 +20,56 @@
   // penandanya. ID ikut isi, jadi jejak lama diarahkan ke ID yang sekarang.
   // - 1100: pagi pelantikan menjadi pagi keberangkatan ke Badiklat (pelantikan pindah ke 1003).
   // - 4401: penonaktifan menjadi pembebastugasan sementara (PP 46/2026).
+  // - Sisanya: jumlah tahun, jabatan, dan jam yang dicocokkan dengan garis waktu cerita.
   var RENAMED = {
     fbbf69e5a7: '301fb3e9a7',
     daea5cf102: 'a82cf19514', d405f50f24: '6c2777c07b', '3f5510d5c3': 'ee72866cba', '243a8048ca': 'd0b56b1b81',
-    '97f14bc7cc': '7ae05eba08'
+    '97f14bc7cc': '7ae05eba08',
+    'e64aad07f7': 'da969c571f', 'def00ae49c': '72e53b92bc', 'e19107ca93': '20c99f083f', 'f0cc675437': '6465e28a55',
+    '57125d3cef': '6f839f3203', '0c3097d6aa': '0022b22bd3', '027264e9dc': '0e8ebff5aa', '61ef915c74': '56c5a91f7e',
+    '14c6e9a428': '94a523a2ae', '197e0c8365': '8bb6177c13', '8d28bbfe78': '1014e476aa', '158f942f00': '0c5f78e6aa',
+    '3b65094ac9': 'd830f1e9c0', '1a5da6f856': '70a8a07487', '5ef06bd3b4': '2ce2fe30cb', '5459f954a2': 'ae23a183ff'
   };
-  // Sidik aturan 4401 ikut bergeser karena ID opsinya; akibat setiap pilihannya sama. Bab 1100
-  // sengaja tidak ada di sini: adegannya berubah, jadi pemain di dalamnya mengulang bab itu.
-  var SAME_LOGIC = { fea2816b93: 'c2f5782b36' };
-  // Susunan dan akibat keputusan tiap bab pada build yang simpanannya belum membawa sidik
-  // bab (ch.rules di js/vn-data.js). Bab yang hanya disunting kalimatnya tetap cocok, jadi
-  // jawaban di bab aktif tidak dibuang. Bab 1100 sengaja tidak ada: adegannya ditulis ulang.
+  // Susunan dan akibat keputusan (ch.rules di js/vn-data.js) yang tidak berubah sejak build-build yang
+  // pernah terbit. Bab yang hanya disunting kalimatnya atau ditimbang ulang indikatornya tetap cocok,
+  // jadi jawaban di bab aktif tidak dibuang. Bab yang tidak tercantum sudah berubah dan diulang.
   var LEGACY_RULES = {
-    '7c9ad488d06a': {
-      1101: '8015b2aede', 1102: '36eabbafa7', 1103: '27b14bd613', 1151: 'f10a73d392', 1152: '89202635e2', 1104: 'dad1fac105',
-      1105: '5f7a97dca2', 1201: 'df5a3146a3', 1202: '8a0374cfea', 1203: 'b17b0567c8', 1251: '7e70440338', 1252: '7a4b70ab4d',
-      1204: '3cb2c4298f', 1205: '2161f6d2f5', 1301: '10de019898', 1302: '55b542749b', 1303: '06f88ad4e9', 1351: 'ce87419e0b',
-      1304: '1840c49f69', 1305: '8a90125ab0', 1401: '27fc127988', 1402: '3c9a0db3f8', 1452: '5a78668d1f', 1403: 'f904f8d7c3',
-      1451: '267746d334', 1404: 'd073a54473', 1405: 'd7007896e9', 1406: '4736917783', 1501: 'b0e378ee8f', 1502: '90131f81ff',
-      1551: 'f2bee9371c', 1503: 'b4c7176a09', 1552: '2b2fc56177', 1504: '6607310cf8', 1505: '4541ba6fd9', 2101: '6ab6cc2330',
-      2102: '80e3813212', 2103: 'b9df3956cb', 2151: '44ded94339', 2104: '8bd1a3aa7b', 2105: 'e6fc22f8bc', 2201: '8e018fe4c3',
-      2202: '1b615d9689', 2203: 'd03934416b', 2251: '4503061c93', 2204: '0170a7b402', 2205: '82c00dd384', 2301: '4fb90eec5f',
-      2302: '6bf41f3139', 2351: 'daaedb2c25', 2303: '915976ac37', 2304: '3c4176a542', 2305: '2920063138', 2401: 'ba9edfb50e',
-      2402: '345982919a', 2451: '783eec684f', 2403: '41360b36b1', 2404: 'ae626a114a', 2452: '44f70dd76f', 2405: '7af3433160',
-      2406: 'd4ad2ac99f', 2501: 'c01cef74b2', 2502: 'ee12c61903', 2551: 'a93065dadc', 2503: '3dd57bae10', 2552: '04e30e8151',
-      2553: 'c9c7c222dd', 2504: '2c2e2db1c3', 2554: 'fc7bb3b7c3', 2505: '91ad3bd63c', 3101: '7d387fb5db', 3102: 'd119223183',
-      3103: 'b1d7b30156', 3151: 'e6407f558b', 3104: 'f786de628e', 3105: '451b2e0641', 3201: '9b84301d71', 3202: '8254da7b92',
-      3203: '8686d55b8c', 3251: 'e1ea6e87c8', 3204: 'ab22c3e6df', 3206: '749b0472f3', 3601: 'a10fba1772', 3602: '5bb2834b65',
-      3651: '25b5daa312', 3603: 'aa2f5ee13b', 3604: 'dcc8ab0eab', 3652: 'e819156f98', 3653: '60ef83080b', 3605: 'a795c0da47',
-      3606: 'a42e571ab0', 3607: 'fefd6a6240', 3205: 'a0a71b3692', 3300: '3f5d9102cc', 3301: 'dbe8e9360c', 3302: 'a20d59d798',
-      3351: 'e99a5991f2', 3303: 'ccdeab6ac5', 3304: 'cfd8ff6f5a', 3305: '7d40d74b9c', 3401: 'b0d06c4b49', 3402: '2c1db6c630',
-      3452: '4eb47b3298', 3403: '3bc1ee97bb', 3404: '114365b0a0', 3405: '4a66fe667a', 3501: '686318c652', 3502: '6b7fb32f18',
-      3551: 'b5931dbb9f', 3552: 'd937b13bd1', 3503: '428cd0659d', 3504: '6fcd5c7055', 3505: '4f355e2dbb', 4101: 'a3e2d2dce3',
-      4102: '82d3bdf879', 4151: '9c93d90c01', 4103: 'e4e4a7aad1', 4104: 'c862384eb1', 4105: '076aabc160', 4201: '248b6c9a92',
-      4251: '585fac253c', 4202: '5965fa2906', 4203: '59a2a70d81', 4204: 'a03aee7d9e', 4301: '5c9d12b85d', 4302: 'aa3ee71a5f',
-      4351: '83c827524f', 4352: 'cf53421c03', 4353: 'e06f474acc', 4303: '83c7d6ef67', 4304: 'f77f585e9d', 4401: 'fe2a48546e',
-      4402: '8d3d79358c', 4451: '939f3078a0', 4403: 'be4cf0445a', 4404: 'b34ad86819', 4405: 'daea6e39ce', 5101: 'add308fe70',
-      5151: '39794819cf', 5102: 'd79e5f07c2', 5103: '776d51fa6a', 5104: '24ce5fcd6d', 5105: '981b543e99', 5201: '6ac9f292b9',
-      5202: '4a829ff77f', 5251: '6c265669fc', 5252: '3b2b973603', 5253: 'c53f1f2978', 5203: '3dcb9aff86', 5204: '0c6142d2ac',
-      5205: 'b6029ba20d', 5301: '6a8eb78266', 5302: '7bc70ad1e2', 5351: 'bf9f684cbb', 5303: '2c1b8c6c87', 5304: '9869335018',
-      5352: '1bdc248d49', 5305: '89a651a9e1', 5401: 'bef0f16e58', 5402: 'c33acf3b76', 5451: '3807d45895', 5403: 'f8c48644b0',
-      5404: '4da22631fc', 5405: 'baa32f35c7', 6100: 'c41308a749', 6101: 'cef47fda59', 6102: '6b84a92edf', 6151: 'e87529e143',
-      6103: '3cb47d318c', 6104: 'bc700ac08f', 6105: 'ec3980a205', 6201: 'dc5e756a6a', 6202: 'e597d3bea3', 6251: '8476c55d79',
-      6203: 'fa292b9dd7', 6204: '02e747b574', 6205: 'c519685984', 6301: '2652360a45', 6302: 'a338d52b58', 6303: 'fdbbe72055',
-      6351: 'abe9c1c560', 6304: '3c8509fec9', 6352: 'b0dc51dce6', 6353: '326392ca01', 6305: '0e5f7b0b90', 6401: 'e21ba9d961',
-      6402: 'd1bf4a0dbc', 6403: '13ee2aefb6', 6451: '8f833e1ce1', 6404: 'a0ed107845', 6405: '5bbdf2204d', 7101: '579f3128cd',
-      7102: '263e59f9cf', 7103: '7143d6c075', 7104: '728fb8d517', 7151: '2de3902367', 7105: '5b102ffbe4', 7106: 'e30c674a60',
-      7201: '844cb538b3', 7202: '603ad95328', 7203: '260c18459a', 7251: '49a933377d', 7204: '9e374718c4', 7301: '9957815220',
-      7352: 'b9560cee48', 7302: '91666d9c99', 7351: 'f83792ffc0', 7303: 'a03781f114', 7304: '0ea9d54c3d', 7353: '45f88810be',
-      7305: '14c3c9139a', 7306: '846e9f2c00', 7401: 'b5d83113f2', 7451: '64482a39ab', 7402: '036197e2ec', 7403: '3cf6bf70fb',
-      7404: 'a529853ad2', 7405: '732187ff7f', 7406: '4408899ce2'
-    },
-    'e839333e4241': {
-      1101: '8015b2aede', 1102: '36eabbafa7', 1103: '27b14bd613', 1151: 'f10a73d392', 1152: '89202635e2', 1104: 'dad1fac105',
-      1105: '5f7a97dca2', 1201: 'df5a3146a3', 1202: '8a0374cfea', 1203: 'b17b0567c8', 1251: '7e70440338', 1252: '7a4b70ab4d',
-      1204: '3cb2c4298f', 1205: '2161f6d2f5', 1301: '10de019898', 1302: '55b542749b', 1303: '06f88ad4e9', 1351: 'ce87419e0b',
-      1304: '1840c49f69', 1305: '8a90125ab0', 1401: '27fc127988', 1402: '3c9a0db3f8', 1452: '5a78668d1f', 1403: 'f904f8d7c3',
-      1451: '267746d334', 1404: 'd073a54473', 1405: 'd7007896e9', 1406: '4736917783', 1501: 'b0e378ee8f', 1502: '90131f81ff',
-      1551: 'f2bee9371c', 1503: 'b4c7176a09', 1552: '2b2fc56177', 1504: '6607310cf8', 1505: '4541ba6fd9', 2101: '6ab6cc2330',
-      2102: '80e3813212', 2103: 'b9df3956cb', 2151: '44ded94339', 2104: '8bd1a3aa7b', 2105: 'e6fc22f8bc', 2201: '8e018fe4c3',
-      2202: '1b615d9689', 2203: 'd03934416b', 2251: '4503061c93', 2204: '0170a7b402', 2205: '82c00dd384', 2301: '4fb90eec5f',
-      2302: '6bf41f3139', 2351: 'daaedb2c25', 2303: '915976ac37', 2304: '3c4176a542', 2305: '2920063138', 2401: '26a1e4c6d5',
-      2402: '345982919a', 2451: '783eec684f', 2403: '41360b36b1', 2404: 'aab90e3826', 2452: '643931ebba', 2405: '7af3433160',
-      2406: 'd4ad2ac99f', 2501: 'c01cef74b2', 2502: 'ee12c61903', 2551: 'a93065dadc', 2503: '3dd57bae10', 2552: '04e30e8151',
-      2553: 'c9c7c222dd', 2504: '2c2e2db1c3', 2554: 'fc7bb3b7c3', 2505: '91ad3bd63c', 3101: '7d387fb5db', 3102: 'd119223183',
-      3103: 'b1d7b30156', 3151: '7857bff2ac', 3104: 'f786de628e', 3105: '451b2e0641', 3201: '9b84301d71', 3202: '8254da7b92',
-      3203: '8686d55b8c', 3251: '81193b2a97', 3204: 'ab22c3e6df', 3206: '749b0472f3', 3601: 'a10fba1772', 3602: '5bb2834b65',
-      3651: '25b5daa312', 3603: 'aa2f5ee13b', 3604: 'dcc8ab0eab', 3652: 'e819156f98', 3653: '60ef83080b', 3605: 'a795c0da47',
-      3606: 'a42e571ab0', 3607: 'fefd6a6240', 3205: 'a0a71b3692', 3300: '3f5d9102cc', 3301: 'dbe8e9360c', 3302: 'a20d59d798',
-      3351: 'e99a5991f2', 3303: 'ccdeab6ac5', 3304: 'cfd8ff6f5a', 3305: '7d40d74b9c', 3401: 'b0d06c4b49', 3402: '867ee90887',
-      3452: '0f8b613be2', 3403: '3bc1ee97bb', 3404: '114365b0a0', 3405: '4a66fe667a', 3501: '686318c652', 3502: '6b7fb32f18',
-      3551: 'b5931dbb9f', 3552: 'd937b13bd1', 3503: '428cd0659d', 3504: '6fcd5c7055', 3505: '4f355e2dbb', 4101: 'a3e2d2dce3',
-      4102: '82d3bdf879', 4151: '9c93d90c01', 4103: 'e4e4a7aad1', 4104: 'c862384eb1', 4105: '076aabc160', 4201: '248b6c9a92',
-      4251: '441d43f4b0', 4202: '5965fa2906', 4203: '59a2a70d81', 4204: 'a03aee7d9e', 4301: '5c9d12b85d', 4302: 'aa3ee71a5f',
-      4351: '83c827524f', 4352: 'cf53421c03', 4353: 'e06f474acc', 4303: '83c7d6ef67', 4304: 'f77f585e9d', 4401: 'fe2a48546e',
-      4402: '8d3d79358c', 4451: '939f3078a0', 4403: 'be4cf0445a', 4404: 'b34ad86819', 4405: 'daea6e39ce', 5101: 'add308fe70',
-      5151: '39794819cf', 5102: 'd79e5f07c2', 5103: '776d51fa6a', 5104: '24ce5fcd6d', 5105: '981b543e99', 5201: '6ac9f292b9',
-      5202: '4a829ff77f', 5251: '6c265669fc', 5252: '3b2b973603', 5253: 'c53f1f2978', 5203: '3dcb9aff86', 5204: '0c6142d2ac',
-      5205: 'b6029ba20d', 5301: '6a8eb78266', 5302: '88c27da606', 5351: 'bf9f684cbb', 5303: '2c1b8c6c87', 5304: '9869335018',
-      5352: '1bdc248d49', 5305: '89a651a9e1', 5401: 'bef0f16e58', 5402: '28330dab13', 5451: '3807d45895', 5403: 'f8c48644b0',
-      5404: '4da22631fc', 5405: 'baa32f35c7', 6100: 'c41308a749', 6101: 'cef47fda59', 6102: '6b84a92edf', 6151: 'e87529e143',
-      6103: '3cb47d318c', 6104: 'bc700ac08f', 6105: 'ec3980a205', 6201: 'dc5e756a6a', 6202: 'e597d3bea3', 6251: '8476c55d79',
-      6203: 'fa292b9dd7', 6204: '02e747b574', 6205: 'e34d9f9a56', 6301: '2652360a45', 6302: 'a338d52b58', 6303: 'fdbbe72055',
-      6351: 'abe9c1c560', 6304: '3c8509fec9', 6352: 'b0dc51dce6', 6353: '326392ca01', 6305: '0e5f7b0b90', 6401: 'e21ba9d961',
-      6402: 'd1bf4a0dbc', 6403: '9a68bfdc15', 6451: '8f833e1ce1', 6404: 'a0ed107845', 6405: '5bbdf2204d', 7101: '579f3128cd',
-      7102: '263e59f9cf', 7103: '7143d6c075', 7104: '728fb8d517', 7151: '2de3902367', 7105: '5b102ffbe4', 7106: 'e30c674a60',
-      7201: '0f8f329715', 7202: '603ad95328', 7203: '0982f4e1b5', 7251: '49a933377d', 7204: '9e374718c4', 7301: '9957815220',
-      7352: 'b9560cee48', 7302: '91666d9c99', 7351: 'f83792ffc0', 7303: 'a03781f114', 7304: '0ea9d54c3d', 7353: '45f88810be',
-      7305: '14c3c9139a', 7306: '846e9f2c00', 7401: 'b5d83113f2', 7451: '64482a39ab', 7402: '036197e2ec', 7403: '3cf6bf70fb',
-      7404: 'a529853ad2', 7405: '732187ff7f', 7406: '4408899ce2'
-    },
-    'defd75fefa91': {
-      1101: '8015b2aede', 1102: '36eabbafa7', 1103: '27b14bd613', 1151: 'f10a73d392', 1152: '89202635e2', 1104: 'dad1fac105',
-      1105: '5f7a97dca2', 1201: 'df5a3146a3', 1202: '8a0374cfea', 1203: 'b17b0567c8', 1251: '7e70440338', 1252: '7a4b70ab4d',
-      1204: '3cb2c4298f', 1205: '2161f6d2f5', 1301: '10de019898', 1302: '55b542749b', 1303: '06f88ad4e9', 1351: 'ce87419e0b',
-      1304: '1840c49f69', 1305: '8a90125ab0', 1401: '27fc127988', 1402: '3c9a0db3f8', 1452: '5a78668d1f', 1403: 'f904f8d7c3',
-      1451: '267746d334', 1404: 'd073a54473', 1405: 'd7007896e9', 1406: '4736917783', 1501: 'b0e378ee8f', 1502: '90131f81ff',
-      1551: 'f2bee9371c', 1503: 'b4c7176a09', 1552: '2b2fc56177', 1504: '6607310cf8', 1505: '4541ba6fd9', 2101: '6ab6cc2330',
-      2102: '80e3813212', 2103: 'b9df3956cb', 2151: '44ded94339', 2104: '8bd1a3aa7b', 2105: 'e6fc22f8bc', 2201: '8e018fe4c3',
-      2202: '1b615d9689', 2203: 'd03934416b', 2251: '4503061c93', 2204: '0170a7b402', 2205: '82c00dd384', 2301: '4fb90eec5f',
-      2302: '6bf41f3139', 2351: 'daaedb2c25', 2303: '915976ac37', 2304: '3c4176a542', 2305: '2920063138', 2401: '26a1e4c6d5',
-      2402: '345982919a', 2451: '783eec684f', 2403: '41360b36b1', 2404: 'aab90e3826', 2452: '643931ebba', 2405: '7af3433160',
-      2406: 'd4ad2ac99f', 2501: 'c01cef74b2', 2502: 'ee12c61903', 2551: 'a93065dadc', 2503: '3dd57bae10', 2552: '04e30e8151',
-      2553: 'c9c7c222dd', 2504: '2c2e2db1c3', 2554: 'fc7bb3b7c3', 2505: '91ad3bd63c', 3101: '7d387fb5db', 3102: 'd119223183',
-      3103: 'b1d7b30156', 3151: '7857bff2ac', 3104: 'f786de628e', 3105: '451b2e0641', 3201: '9b84301d71', 3202: '8254da7b92',
-      3203: '8686d55b8c', 3251: '81193b2a97', 3204: 'ab22c3e6df', 3206: '749b0472f3', 3601: 'a10fba1772', 3602: '5bb2834b65',
-      3651: '25b5daa312', 3603: 'aa2f5ee13b', 3604: 'dcc8ab0eab', 3652: 'e819156f98', 3653: '60ef83080b', 3605: 'a795c0da47',
-      3606: 'a42e571ab0', 3607: 'fefd6a6240', 3205: 'a0a71b3692', 3300: '3f5d9102cc', 3301: 'dbe8e9360c', 3302: 'a20d59d798',
-      3351: 'e99a5991f2', 3303: 'ccdeab6ac5', 3304: 'cfd8ff6f5a', 3305: '7d40d74b9c', 3401: 'b0d06c4b49', 3402: '867ee90887',
-      3452: '0f8b613be2', 3403: '3bc1ee97bb', 3404: '114365b0a0', 3405: '4a66fe667a', 3501: '686318c652', 3502: '6b7fb32f18',
-      3551: 'b5931dbb9f', 3552: 'd937b13bd1', 3503: '428cd0659d', 3504: '6fcd5c7055', 3505: '4f355e2dbb', 4101: 'a3e2d2dce3',
-      4102: '82d3bdf879', 4151: '9c93d90c01', 4103: 'e4e4a7aad1', 4104: 'c862384eb1', 4105: '076aabc160', 4201: '248b6c9a92',
-      4251: '441d43f4b0', 4202: '5965fa2906', 4203: '59a2a70d81', 4204: 'a03aee7d9e', 4301: '5c9d12b85d', 4302: 'aa3ee71a5f',
-      4351: '83c827524f', 4352: 'cf53421c03', 4353: 'e06f474acc', 4303: '83c7d6ef67', 4304: 'f77f585e9d', 4401: 'fe2a48546e',
-      4402: '8d3d79358c', 4451: '939f3078a0', 4403: 'be4cf0445a', 4404: 'b34ad86819', 4405: 'daea6e39ce', 5101: 'add308fe70',
-      5151: '39794819cf', 5102: 'd79e5f07c2', 5103: '776d51fa6a', 5104: '24ce5fcd6d', 5105: '981b543e99', 5201: '6ac9f292b9',
-      5202: '4a829ff77f', 5251: '6c265669fc', 5252: '3b2b973603', 5253: 'c53f1f2978', 5203: '3dcb9aff86', 5204: '0c6142d2ac',
-      5205: 'b6029ba20d', 5301: '6a8eb78266', 5302: '88c27da606', 5351: 'bf9f684cbb', 5303: '2c1b8c6c87', 5304: '9869335018',
-      5352: '1bdc248d49', 5305: '89a651a9e1', 5401: 'bef0f16e58', 5402: '28330dab13', 5451: '3807d45895', 5403: 'f8c48644b0',
-      5404: '4da22631fc', 5405: 'baa32f35c7', 6100: 'c41308a749', 6101: 'cef47fda59', 6102: '6b84a92edf', 6151: 'e87529e143',
-      6103: '3cb47d318c', 6104: 'bc700ac08f', 6105: 'ec3980a205', 6201: 'dc5e756a6a', 6202: 'e597d3bea3', 6251: '8476c55d79',
-      6203: 'fa292b9dd7', 6204: '02e747b574', 6205: 'e34d9f9a56', 6301: '2652360a45', 6302: 'a338d52b58', 6303: 'fdbbe72055',
-      6351: 'abe9c1c560', 6304: '3c8509fec9', 6352: 'b0dc51dce6', 6353: '326392ca01', 6305: '0e5f7b0b90', 6401: 'e21ba9d961',
-      6402: 'd1bf4a0dbc', 6403: 'bc9fcbac7b', 6451: '8f833e1ce1', 6404: 'a0ed107845', 6405: '5bbdf2204d', 7101: '579f3128cd',
-      7102: '263e59f9cf', 7103: '7143d6c075', 7104: '728fb8d517', 7151: '2de3902367', 7105: '5b102ffbe4', 7106: 'e30c674a60',
-      7201: '0f8f329715', 7202: '603ad95328', 7203: '0982f4e1b5', 7251: '49a933377d', 7204: '9e374718c4', 7301: '9957815220',
-      7352: 'b9560cee48', 7302: '91666d9c99', 7351: 'f83792ffc0', 7303: 'a03781f114', 7304: '0ea9d54c3d', 7353: '45f88810be',
-      7305: '14c3c9139a', 7306: '846e9f2c00', 7401: 'b5d83113f2', 7451: '64482a39ab', 7402: '036197e2ec', 7403: '3cf6bf70fb',
-      7404: 'a529853ad2', 7405: '732187ff7f', 7406: '4408899ce2'
-    }
+    1001: '3181de8edd', 1002: '301c828cc0', 1003: '3e4fd836a9', 1100: 'b5868a1f20', 1101: 'b074b1d2e3', 1102: 'f2c82b738a', 1103: '56918f8e40', 1104: '3a7863aa91',
+    1105: 'fef5ac227c', 1151: '94d630e7a7', 1152: '34e95c99ba', 1201: '6525c73668', 1202: '973c699ebc', 1203: '3d7682d66b', 1204: 'b67a5cbd13', 1205: '3658d3b008',
+    1252: 'f4c430ee04', 1301: '7bbb1d6c51', 1302: '74bb547190', 1303: 'b0bc6abd4b', 1304: '108ba72c8c', 1305: '8a24acd5fc', 1351: 'c9d8b11f54', 1401: 'ae43ee8040',
+    1402: '53c1f068b0', 1403: 'a0e10c2865', 1404: 'a9863b95d2', 1406: 'e762c8529e', 1451: '8de37317e0', 1452: '7ca2133fc3', 1501: '49829aa9ec', 1502: '2ba627eb09',
+    1503: 'b294974f8a', 1504: '34a889f1ae', 1505: '2dbfd15d9b', 1551: 'dce98d2aaf', 1552: '88a26fca41', 2101: 'f49116dcd9', 2102: 'b1c0b20188', 2103: '00630ba864',
+    2105: '5e0eb60b8a', 2151: '3161641863', 2201: '48d1e6250b', 2202: '02be21b176', 2203: 'a14264f2cb', 2204: 'f2f7c1ef2b', 2205: '12f85698b0', 2251: 'c1bcef2e55',
+    2301: 'a1bb5cd924', 2302: '48d5032088', 2303: '6d184d6110', 2304: 'd2789d753a', 2305: 'd7e56e1d0c', 2351: '137f9f979e', 2401: '98b0875b5c', 2402: 'aa6c620f53',
+    2403: '97d25e0827', 2404: '8ccc713be3', 2405: 'e84223172a', 2406: 'cf7b16c949', 2451: 'ae251fd061', 2452: 'f394b4d8e7', 2501: '8a4c95dece', 2503: 'fc19301e05',
+    2504: '257c7e364a', 2505: 'e913db7f2c', 2551: '56a4f5d038', 2552: '72d96c7990', 2553: '01bc075f80', 2554: '383f5f5bf1', 3101: '3fdda564b7', 3102: '8c80752028',
+    3103: '4eb82764da', 3104: 'ef8dc3a404', 3105: '1c1365fb09', 3151: '5f22164516', 3201: 'd154c61f8c', 3202: '8a9aad18d1', 3203: 'a3bc4bf7b4', 3205: '8d9b0c84b1',
+    3206: '0f48b4e679', 3251: '5193551fc9', 3300: '601b77e528', 3301: '6785b4c14e', 3302: 'd222520019', 3303: '3d0a2c770a', 3304: '0ca42ebbac', 3305: 'dae602727a',
+    3351: 'e1997aff29', 3401: '25033979e4', 3402: '2cdd2ba567', 3403: '2d645c9c18', 3405: '5666ec11d1', 3452: 'c8c7266cba', 3501: 'e3cc7dc629', 3502: 'ffaf9be6c2',
+    3503: 'b63145a572', 3504: '79dd59ecc6', 3505: '7b66fc4180', 3551: '2917b7efa8', 3552: 'b05d36f3a7', 3601: 'd27e4432f4', 3602: 'd7f3462b08', 3603: '180e50ccf6',
+    3604: '5645a1a27a', 3605: '2f0a107b80', 3606: '0bcc003b6c', 3607: 'd1ad6e0633', 3651: '5d15aff75b', 3652: '0f3dbd4851', 3653: '769ca9916b', 4101: 'e395ad230f',
+    4102: '6e03296fad', 4103: '5fa5e1f6a6', 4104: '6fe053bd05', 4105: '4bcf9d9d6e', 4151: 'c293154a89', 4201: '65fa7f65b0', 4202: 'ad5ed29545', 4203: '52f2114e44',
+    4204: 'aaee1729eb', 4251: '69ecc98b07', 4301: '2edeec8718', 4302: '7e1905b652', 4304: '9070c2f759', 4351: '77142e99ba', 4352: '89dc62a646', 4353: 'bad115fa6f',
+    4401: '6b09adbbef', 4402: '7b33834d75', 4403: '6ef5f9d228', 4404: '7b93294911', 4405: '871ba1843a', 4451: '7dad7222c2', 5101: '2d11f186b0', 5102: 'c9014161cc',
+    5103: '255bf9f801', 5104: 'f6f8a6164f', 5105: '90e592f5d4', 5151: '7228294821', 5201: '3b6c362235', 5202: '3ee185e427', 5203: 'e3facc89eb', 5204: 'b04ce09e9e',
+    5205: '98cc31617e', 5251: '8247fefc9d', 5252: 'c3488057a8', 5253: 'b56187e4bf', 5301: '78e07ac519', 5302: 'c3f32a99e3', 5304: '0694a54d6e', 5305: 'c9a6df5e38',
+    5351: 'edf45c9ad9', 5352: 'd41dd1a6c9', 5401: '08fb37404a', 5402: 'b74e19770a', 5404: '9424455823', 5405: '9e2a607db4', 5451: '4c3044327f', 6100: 'cb6cde88e4',
+    6101: 'ff495601b0', 6102: 'ec7c423353', 6104: '52618487dd', 6105: 'e725439f8b', 6151: 'bf12a66cda', 6201: '3177ce9ccb', 6202: '2782183dec', 6203: '22ffb912ae',
+    6205: 'fe67b1b80a', 6251: 'f7c5100284', 6301: 'd19d40615c', 6302: '8d41ea4be1', 6303: 'aafaa20eee', 6304: 'c0da758775', 6305: '56f9cab458', 6351: '536ec4caa4',
+    6352: '5beec4028c', 6353: '2a42e455ef', 6401: '6881711510', 6403: '37e11bc900', 6404: 'eb49db0ecd', 6405: '4a06c9c6f3', 6451: 'e1739c4fb6', 7101: 'e3fede6591',
+    7102: '956c8b7c06', 7103: 'e348475ae4', 7104: 'b6c4bb484a', 7105: '4a0db2b8e1', 7106: 'b9cc70f8a1', 7151: '51a0d1574c', 7201: 'dfb2fedfb0', 7202: 'c5ec9d67c6',
+    7203: '31723391f6', 7204: '204c1ce1b5', 7251: 'ff4488ffd3', 7301: '29fd3e7afc', 7302: '7af7f277fc', 7303: '9abd89e4bf', 7304: '7b8b10138c', 7306: '78e8f489e3',
+    7351: 'be8abe4943', 7352: '099af5b17c', 7353: '783e9d51cc', 7401: '7be5255915', 7402: '6fab3003f2', 7403: '8d91cbaab5', 7404: '792de08298', 7405: 'ba2ded9174',
+    7406: '2daa01b612', 7451: '1629d2c70c'
+  };
+  // Build yang pernah terbit, beserta bab di daftar atas yang pada build itu masih lain. Bab 1100
+  // tercantum di empat build pertama karena adegannya ditulis ulang sesudahnya.
+  var LEGACY_BUILDS = {
+    '7c9ad488d06a': [1001, 1002, 1003, 1100, 2103, 2401, 2404, 2452, 3151, 3251, 3402, 3452, 3502, 4251, 5201, 5202, 5302, 5304, 5402, 6205, 6403, 7201, 7203],
+    'e839333e4241': [1001, 1002, 1003, 1100, 2103, 3502, 5201, 5202, 5302, 5304, 6403],
+    'defd75fefa91': [1001, 1002, 1003, 1100, 2103, 3502, 5201, 5202, 5302, 5304],
+    '1ac498cb0ab7': [1001, 1002, 1003, 1100],
+    'babf1c44c7a6': []
   };
 
   function choicesOf(ch) { return ch && ch.choices || []; }
@@ -187,8 +108,8 @@
   // lebih aman dipulihkan daripada melanjutkan dengan penanda yang mungkin hilang.
   function chapterChanged(build, ch) {
     if (!build || !ch || !ch.rules) return true;
-    var map = LEGACY_RULES[build];
-    return !map || map[ch.id] !== ch.rules;
+    var redo = LEGACY_BUILDS[build];
+    return !redo || redo.indexOf(ch.id) >= 0 || LEGACY_RULES[ch.id] !== ch.rules;
   }
 
   function findIndex(list, key, field, fallback) {
@@ -259,6 +180,30 @@
     });
   }
 
+  // Simpanan sebelum 13.0.0 memakai Integritas dan Kepemimpinan. Keduanya dihitung ulang dari jejak
+  // keputusan sebagai Satya dan Wicaksana, mulai dari nilai awal permainan itu. Pembaruan tidak boleh
+  // membuat pemain langsung diberhentikan, jadi Satya paling rendah 40.
+  function renameStats(s, picked) {
+    if (s.integrity == null && s.leadership == null) return;
+    var move = window.VN_RULES.move;
+    var first = s.trail.filter(Array.isArray)[0];
+    var satya = first && typeof first[5] === 'number' ? first[5] : s.integrity;
+    var wicaksana = first && typeof first[6] === 'number' ? first[6] : s.leadership;
+    s.trail.forEach(function (t, n) {
+      if (!Array.isArray(t)) return;
+      t[5] = satya;
+      t[6] = wicaksana;
+      var opt = picked[n];
+      if (!opt) return;
+      satya = move(satya, opt.satya || 0);
+      wicaksana = move(wicaksana, opt.wicaksana || 0);
+    });
+    s.satya = Math.max(40, satya);
+    s.wicaksana = wicaksana;
+    delete s.integrity;
+    delete s.leadership;
+  }
+
   function migrate(s, byId) {
     if (!Array.isArray(s.trail)) s.trail = [];
     s.trail.forEach(function (t) {
@@ -272,7 +217,7 @@
     var legacy = s.layout == null && (!s.build || s.build === LEGACY_BUILD);
     var activeAnswered = s.decision > 0 || s.outcome != null;
     // Jejak tanpa ID hanya dipercaya bila build asalnya dikenal.
-    var known = legacy || Object.prototype.hasOwnProperty.call(LEGACY_RULES, s.build);
+    var known = legacy || Object.prototype.hasOwnProperty.call(LEGACY_BUILDS, s.build);
     var picked = [];
     s.trail.forEach(function (t, n) {
       if (!Array.isArray(t) || !byId[t[0]]) return;
@@ -290,6 +235,7 @@
       if (!t[OPTION_ID] && r.opt.oid) t[OPTION_ID] = r.opt.oid;
     });
     backfillFlags(s, picked);
+    renameStats(s, picked);
     // Kursor aktif juga bergeser bila pemain sudah melewati keputusan baru itu.
     if (legacy && INSERTED[s.chapter] && activeAnswered && s.phase !== 'chapter') {
       s.decision += INSERTED[s.chapter];
@@ -479,8 +425,8 @@
     if (!hasSnapshot(t)) return false;
     s.score = t[3];
     s.maxScore = t[4];
-    s.integrity = t[5];
-    s.leadership = t[6];
+    s.satya = t[5];
+    s.wicaksana = t[6];
     s.threat = t[7];
     truncate(s.flags, t[8]);
     truncate(s.visited, t[9]);
@@ -493,7 +439,7 @@
     s.trail.length = first;
     var kept = {};
     s.trail.forEach(function (x) { kept[x[0] + ':' + x[1]] = true; });
-    Object.keys(s.puzzles || {}).forEach(function (k) { if (!kept[k]) delete s.puzzles[k]; });
+    [s.puzzles, s.picks].forEach(function (m) { Object.keys(m || {}).forEach(function (k) { if (!kept[k]) delete m[k]; }); });
     resetCursor(s, ch);
     return true;
   }
@@ -556,9 +502,9 @@
     if (s.chapterFp && ch.fp) {
       if (s.chapterFp === ch.fp) sameChapter = layoutCompatible(s, ch);
       // Dialog yang berubah menggeser sidik seluruh bab. Pertahankan kursor
-      // hanya bila aturan/efek dan isi pertanyaan/opsi terbukti masih sama.
+      // hanya bila aturan dan isi pertanyaan/opsi terbukti masih sama.
       else sameChapter = s.stableTrailIds === true && !!s.chapterLogic &&
-        (SAME_LOGIC[s.chapterLogic] || s.chapterLogic) === ch.logic && layoutCompatible(s, ch);
+        (s.chapterLogic === ch.logic || !chapterChanged(originBuild, ch)) && layoutCompatible(s, ch);
     } else if (s.chapterFp) {
       sameChapter = false;
     } else {
@@ -590,7 +536,6 @@
     legacyBuild: LEGACY_BUILD,
     inserted: INSERTED,
     renamed: RENAMED,
-    sameLogic: SAME_LOGIC,
     resolve: resolve,
     chapterChanged: chapterChanged,
     beats: segBeats,

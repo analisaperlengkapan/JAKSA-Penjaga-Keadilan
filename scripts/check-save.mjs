@@ -119,8 +119,8 @@ function resumeFixture(overrides) {
     outcome: 0,
     score: 10,
     maxScore: 10,
-    integrity: 62,
-    leadership: 51,
+    satya: 62,
+    wicaksana: 51,
     threat: 10,
     flags: ['barter_ditolak'],
     notes: [6403],
@@ -164,7 +164,7 @@ const compatibleFpMismatch = resumeFixture({
   outcome: 2,
   score: 2,
   maxScore: 2,
-  integrity: 57,
+  satya: 57,
   flags: ['kael_tahanan_rumah'],
   trail: [[6403, 0, 2, 0, 0, 60, 50, 10, 0, 1, 0, 2, 4, folderChoice.qid, folderChoice.options[2].oid]]
 });
@@ -185,7 +185,7 @@ const incompatibleFpMismatch = resumeFixture({
   outcome: 2,
   score: 2,
   maxScore: 2,
-  integrity: 57,
+  satya: 57,
   flags: ['kael_tahanan_rumah'],
   trail: [[6403, 0, 2, 0, 0, 60, 50, 10, 0, 1, 0, 2, 4, 'qid-lama', 'oid-lama']]
 });
@@ -194,7 +194,7 @@ assert.equal(S.prepareResume(incompatibleFpMismatch, byId), true, 'opsi yang hil
 assert.equal(incompatibleFpMismatch.phase, 'chapter');
 assert.equal(incompatibleFpMismatch.score, 0, 'poin keputusan lama tidak dibuang');
 assert.equal(incompatibleFpMismatch.maxScore, 0);
-assert.equal(incompatibleFpMismatch.integrity, 60);
+assert.equal(incompatibleFpMismatch.satya, 60);
 assert.deepEqual(incompatibleFpMismatch.flags, [], 'flag keputusan lama tidak dibuang');
 assert.equal(incompatibleFpMismatch.trail.length, 0, 'jejak keputusan lama tidak dibuang');
 assert.equal(incompatibleFpMismatch.chapterFp, byId[6403].fp);
@@ -207,7 +207,7 @@ const noLogicFingerprint = resumeFixture({
   outcome: 2,
   score: 2,
   maxScore: 2,
-  integrity: 57,
+  satya: 57,
   flags: ['barter_ditolak'],
   trail: [[6403, 0, 2, 0, 0, 60, 50, 10, 0, 1, 0, 2, 4, folderChoice.qid, folderChoice.options[2].oid]]
 });
@@ -216,7 +216,7 @@ assert.equal(S.prepareResume(noLogicFingerprint, byId), true, 'simpanan tanpa si
 assert.equal(noLogicFingerprint.phase, 'chapter');
 assert.equal(noLogicFingerprint.score, 0);
 assert.equal(noLogicFingerprint.maxScore, 0);
-assert.equal(noLogicFingerprint.integrity, 60);
+assert.equal(noLogicFingerprint.satya, 60);
 assert.deepEqual(noLogicFingerprint.flags, []);
 assert.equal(noLogicFingerprint.trail.length, 0);
 assert.equal(noLogicFingerprint.chapterLogic, byId[6403].logic);
@@ -230,8 +230,8 @@ const shortTrail = resumeFixture({
   outcome: 0,
   score: 10,
   maxScore: 10,
-  integrity: 62,
-  leadership: 51,
+  satya: 62,
+  wicaksana: 51,
   threat: 10,
   flags: ['barter_ditolak'],
   trail: [[6403, 0, 0]]
@@ -240,8 +240,8 @@ S.migrate(shortTrail, byId);
 assert.equal(S.prepareResume(shortTrail, byId, S.legacyBuild, D.build), false, 'baris tanpa snapshot tidak boleh memindahkan kursor');
 assert.equal(shortTrail.phase, 'outcome');
 assert.equal(shortTrail.score, 10);
-assert.equal(shortTrail.integrity, 62);
-assert.equal(shortTrail.leadership, 51);
+assert.equal(shortTrail.satya, 62);
+assert.equal(shortTrail.wicaksana, 51);
 assert.equal(shortTrail.threat, 10);
 assert.equal(shortTrail.chapterFp, byId[6403].fp);
 assert.equal(shortTrail.chapterLogic, byId[6403].logic);
@@ -254,8 +254,8 @@ const snapshotTrail = resumeFixture({
   outcome: 0,
   score: 10,
   maxScore: 10,
-  integrity: 62,
-  leadership: 51,
+  satya: 62,
+  wicaksana: 51,
   threat: 10,
   flags: ['barter_ditolak'],
   trail: [[6403, 0, 0, 0, 0, 60, 50, 10, 0, 1, 0, 2, 4, folderChoice.qid, folderChoice.options[0].oid]]
@@ -265,8 +265,8 @@ assert.equal(S.prepareResume(snapshotTrail, byId, S.legacyBuild, D.build), true,
 assert.equal(snapshotTrail.phase, 'chapter');
 assert.equal(snapshotTrail.score, 0);
 assert.equal(snapshotTrail.maxScore, 0);
-assert.equal(snapshotTrail.integrity, 60);
-assert.equal(snapshotTrail.leadership, 50);
+assert.equal(snapshotTrail.satya, 60);
+assert.equal(snapshotTrail.wicaksana, 50);
 assert.equal(snapshotTrail.threat, 10);
 assert.deepEqual(snapshotTrail.flags, []);
 assert.equal(snapshotTrail.trail.length, 0);
@@ -276,12 +276,12 @@ assert.equal(snapshotTrail.trail.length, 0);
 function applyAnswer(s, ch, index) {
   var choice = ch.choices[s.decision];
   var opt = choice.options[index];
-  var snapshot = [ch.id, s.decision, index, s.score, s.maxScore, s.integrity, s.leadership, s.threat,
+  var snapshot = [ch.id, s.decision, index, s.score, s.maxScore, s.satya, s.wicaksana, s.threat,
     s.flags.length, s.visited.length, s.notes.length, s.seenCast.length, s.logTotal, choice.qid, opt.oid];
   s.score += opt.points || 0;
   s.maxScore += opt.points || 0;
-  s.integrity += opt.integrity || 0;
-  s.leadership += opt.leadership || 0;
+  s.satya += opt.satya || 0;
+  s.wicaksana += opt.wicaksana || 0;
   s.threat += opt.threat || 0;
   (opt.flags || []).forEach(function (f) { if (s.flags.indexOf(f) === -1) s.flags.push(f); });
   s.trail.push(snapshot);
@@ -291,8 +291,8 @@ const freshAnswer = resumeFixture({
   outcome: null,
   score: 0,
   maxScore: 0,
-  integrity: 60,
-  leadership: 50,
+  satya: 60,
+  wicaksana: 50,
   threat: 10,
   flags: [],
   trail: []
@@ -301,8 +301,8 @@ applyAnswer(freshAnswer, byId[6403], 0);
 applyAnswer(snapshotTrail, byId[6403], 0);
 assert.equal(snapshotTrail.score, freshAnswer.score, 'skor menjawab ulang tidak sama dengan menjawab sekali');
 assert.equal(snapshotTrail.maxScore, freshAnswer.maxScore);
-assert.equal(snapshotTrail.integrity, freshAnswer.integrity);
-assert.equal(snapshotTrail.leadership, freshAnswer.leadership);
+assert.equal(snapshotTrail.satya, freshAnswer.satya);
+assert.equal(snapshotTrail.wicaksana, freshAnswer.wicaksana);
 assert.equal(snapshotTrail.threat, freshAnswer.threat);
 assert.deepEqual(snapshotTrail.flags, freshAnswer.flags);
 assert.equal(snapshotTrail.trail.length, 1);
@@ -316,8 +316,8 @@ const noTrail = resumeFixture({
   outcome: 0,
   score: 10,
   maxScore: 10,
-  integrity: 62,
-  leadership: 51,
+  satya: 62,
+  wicaksana: 51,
   threat: 10,
   flags: ['barter_ditolak'],
   trail: []
@@ -329,8 +329,8 @@ assert.equal(noTrail.decision, 0);
 assert.equal(noTrail.outcome, null);
 assert.equal(noTrail.trail.length, 0);
 assert.equal(noTrail.score, 10);
-assert.equal(noTrail.integrity, 62);
-assert.equal(noTrail.leadership, 51);
+assert.equal(noTrail.satya, 62);
+assert.equal(noTrail.wicaksana, 51);
 assert.equal(noTrail.threat, 10);
 
 // Epilog: posisi lama hanya boleh dipertahankan bila sidik naskahnya terbukti
@@ -392,6 +392,7 @@ swappedChapter.choices[1].options.reverse();
 const swappedById = Object.assign({}, byId, { 6403: swappedChapter });
 const secondChoice = byId[6403].choices[1];
 const oldTargetOption = secondChoice.options[0];
+const movedTo = secondChoice.options.length - 1; // dibalik, jadi opsi pertama pindah ke urutan terakhir
 const reorderedOutcome = resumeFixture({
   chapterFp: 'sidik-lama',
   chapterLogic: byId[6403].logic,
@@ -406,20 +407,21 @@ const reorderedOutcome = resumeFixture({
 });
 S.migrate(reorderedOutcome, swappedById);
 assert.equal(S.prepareResume(reorderedOutcome, swappedById), false, 'opsi yang ditukar malah mengulang bab');
-assert.equal(reorderedOutcome.outcome, 1, 'indeks hasil tidak mengikuti opsi lama');
+assert.equal(reorderedOutcome.outcome, movedTo, 'indeks hasil tidak mengikuti opsi lama');
 assert.equal(swappedChapter.choices[1].options[reorderedOutcome.outcome].oid, oldTargetOption.oid);
 assert.equal(swappedChapter.choices[1].options[reorderedOutcome.outcome].next, 6451);
-assert.equal(reorderedOutcome.trail[1][2], 1, 'indeks jejak tidak ikut dipetakan');
+assert.equal(reorderedOutcome.trail[1][2], movedTo, 'indeks jejak tidak ikut dipetakan');
 
 // Label dan oid tetap, tetapi efek opsi berubah. Simpanan harus dimulai ulang
 // supaya poin/penanda baru benar-benar diterapkan.
 const changedLogic = resumeFixture({
+  build: 'build-lain',
   chapterFp: 'sidik-lama',
   chapterLogic: 'logic-lama',
   outcome: 2,
   score: 2,
   maxScore: 2,
-  integrity: 57,
+  satya: 57,
   flags: ['kael_tahanan_rumah'],
   trail: [[6403, 0, 2, 0, 0, 60, 50, 10, 0, 1, 0, 2, 4, folderChoice.qid, folderChoice.options[2].oid]]
 });
@@ -428,7 +430,7 @@ assert.equal(S.prepareResume(changedLogic, byId), true, 'efek opsi yang berubah 
 assert.equal(changedLogic.phase, 'chapter');
 assert.equal(changedLogic.score, 0);
 assert.equal(changedLogic.maxScore, 0);
-assert.equal(changedLogic.integrity, 60);
+assert.equal(changedLogic.satya, 60);
 assert.deepEqual(changedLogic.flags, []);
 assert.equal(changedLogic.trail.length, 0);
 assert.equal(changedLogic.chapterLogic, byId[6403].logic);
@@ -517,7 +519,7 @@ const e839HouseArrest = resumeFixture({
   outcome: 2,
   score: 2,
   maxScore: 2,
-  integrity: 57,
+  satya: 57,
   flags: [],
   trail: [[6403, 0, 2, 0, 0, 60, 50, 10, 0, 1, 0, 2, 4]],
   log: Array.from({ length: 5 }, (_, i) => ({ k: 'beat', w: 'narrator', t: `log ${i}` })),
@@ -546,8 +548,8 @@ const legacy2401 = resumeFixture({
   outcome: 0,
   score: 20,
   maxScore: 20,
-  integrity: 64,
-  leadership: 53,
+  satya: 64,
+  wicaksana: 53,
   flags: [],
   notes: [2401],
   visited: [2401],
@@ -588,8 +590,8 @@ assert.equal(buggyResume.decision, 0);
 assert.equal(buggyResume.outcome, null);
 assert.equal(buggyResume.score, 0, 'poin sebelum keputusan tidak dipulihkan');
 assert.equal(buggyResume.maxScore, 0);
-assert.equal(buggyResume.integrity, 60);
-assert.equal(buggyResume.leadership, 50);
+assert.equal(buggyResume.satya, 60);
+assert.equal(buggyResume.wicaksana, 50);
 assert.equal(buggyResume.threat, 10);
 assert.deepEqual(buggyResume.flags, [], 'flag keputusan lama tidak dibuang');
 assert.equal(buggyResume.trail.length, 0, 'jejak keputusan lama tidak dibuang');
@@ -608,8 +610,8 @@ const changedChapter = resumeFixture({
   outcome: 0,
   score: 20,
   maxScore: 20,
-  integrity: 59,
-  leadership: 51,
+  satya: 59,
+  wicaksana: 51,
   threat: 10,
   flags: ['barter_ditolak', 'kael_tahanan_rumah'],
   notes: [6403],
@@ -631,8 +633,8 @@ assert.equal(changedChapter.decision, 0);
 assert.equal(changedChapter.outcome, null);
 assert.equal(changedChapter.score, 0);
 assert.equal(changedChapter.maxScore, 0);
-assert.equal(changedChapter.integrity, 60);
-assert.equal(changedChapter.leadership, 50);
+assert.equal(changedChapter.satya, 60);
+assert.equal(changedChapter.wicaksana, 50);
 assert.equal(changedChapter.threat, 10);
 assert.deepEqual(changedChapter.flags, []);
 assert.equal(changedChapter.trail.length, 0);
@@ -657,8 +659,8 @@ const rewindSave = resumeFixture({
   outcome: null,
   score: 0,
   maxScore: 0,
-  integrity: 60,
-  leadership: 50,
+  satya: 60,
+  wicaksana: 50,
   threat: 10,
   flags: [],
   notes: [],
@@ -683,7 +685,7 @@ const rewindAnswered = Object.assign({}, rewindSave, {
   outcome: 0,
   score: 4,
   maxScore: 4,
-  integrity: 58,
+  satya: 58,
   trail: [[5302, 1, 0, 0, 0, 60, 50, 10, 0, 1, 0, 1, 2]]
 });
 S.migrate(rewindAnswered, byId);
@@ -742,8 +744,8 @@ function laterFixture(overrides) {
     outcome: null,
     score: 21,
     maxScore: 30,
-    integrity: 70,
-    leadership: 60,
+    satya: 70,
+    wicaksana: 60,
     threat: 40,
     flags: ['awal', 'b_infus_diganti', 'opini_jujur'],
     notes: [5302, 5303, 5304],
@@ -866,7 +868,26 @@ for (const [from, to] of Object.entries(S.renamed)) {
   assert.ok(liveIds.has(to), `ID pengganti ${from} -> ${to} tidak ada di naskah`);
   assert.ok(!liveIds.has(from), `ID lama ${from} masih dipakai di naskah`);
 }
-assert.ok(Object.values(S.sameLogic).every((logic) => D.chapters.some((c) => c.logic === logic)), 'sidik aturan pengganti tidak ada di naskah');
+
+// Simpanan sebelum 13.0.0: Integritas dan Kepemimpinan dihitung ulang menjadi Satya dan Wicaksana dari jejaknya.
+{
+  const pick = (id, d, test) => byId[id].choices[d].options.findIndex(test);
+  const a = pick(1104, 0, (o) => o.wicaksana);
+  const old = resumeFixture({
+    chapter: 1104, integrity: 88, leadership: 12, threat: 33, visited: [1104], flags: [],
+    trail: [[1104, 0, a, 0, 0, 60, 50, 10, 0, 1, 0, 0, 0]]
+  });
+  delete old.satya; delete old.wicaksana;
+  S.migrate(old, byId);
+  const move = ctx.window.VN_RULES.move;
+  assert.equal(old.satya, Math.max(40, move(60, byId[1104].choices[0].options[a].satya || 0)), 'Satya tidak dihitung ulang dari jejak');
+  assert.equal(old.wicaksana, move(50, byId[1104].choices[0].options[a].wicaksana), 'Wicaksana tidak dihitung ulang dari jejak');
+  assert.equal(old.threat, 33, 'Ancaman ikut berubah');
+  assert.ok(!('integrity' in old) && !('leadership' in old), 'nama indikator lama masih tersimpan');
+  const again = [old.satya, old.wicaksana, JSON.stringify(old.trail)];
+  S.migrate(old, byId);
+  assert.deepEqual([old.satya, old.wicaksana, JSON.stringify(old.trail)], again, 'indikator dihitung ulang dua kali');
+}
 
 // Simpanan versi 31 Desember 2026 yang sudah melewati 1100: keempat jawaban pagi pelantikan harus
 // terbaca sebagai jawaban pagi keberangkatan, dengan penanda yang sama, dan bab aktifnya tidak diulang.
@@ -888,7 +909,7 @@ assert.ok(Object.values(S.sameLogic).every((logic) => D.chapters.some((c) => c.l
 const suspended = resumeFixture({
   build: '1ac498cb0ab7', chapter: 4401, flags: ['taat_pemeriksaan'], visited: [4401],
   trail: [[4401, 0, 0, 0, 0, 60, 50, 10, 0, 1, 0, 0, 0, byId[4401].choices[0].qid, '97f14bc7cc']],
-  chapterFp: 'sidik-lama', chapterLogic: 'fea2816b93'
+  chapterFp: 'sidik-lama', chapterLogic: 'sidik-format-lama'
 });
 S.migrate(suspended, byId);
 assert.equal(S.prepareResume(suspended, byId), false, 'bab 4401 diulang padahal akibat pilihannya sama');
@@ -934,7 +955,7 @@ for (const ch of D.chapters) {
     for (const flags of combos) for (const stat of stats) {
       const live = Object.assign(resumeFixture(), {
         build: D.build, chapter: ch.id, phase: 'dialogue', seg: part.seg, decision: part.decision, outcome: part.outcome,
-        integrity: stat, leadership: stat, threat: stat, visited: [ch.id], visitStart: 0, layout: S.layout,
+        satya: stat, wicaksana: stat, threat: stat, visited: [ch.id], visitStart: 0, layout: S.layout,
         chapterFp: ch.fp, chapterLogic: ch.logic
       });
       // Akibat jawaban sudah terpasang sebelum baris berikutnya tampil.
@@ -963,10 +984,16 @@ assert.ok(resumed.hidden > 1000, 'uji posisi tidak lagi menyentuh baris sesudah 
 // Bab yang susunan dan akibatnya sama tetap di sana walau kalimatnya disunting; daftar di
 // bawah adalah bab yang memang harus diulang.
 // ---------------------------------------------------------------------------
+// Sama untuk semua build: bab yang baru ada sesudahnya, dan bab lama yang keputusannya ditambah.
+const ADDED = [1004, 1206, 1306, 1601, 1602, 1603, 1604, 1605, 1606, 1607, 1608, 1651, 2106, 2407, 2506, 2507, 2508, 2601, 2602, 2603, 2604, 2605, 3207, 3406, 3506, 3701, 3702, 3703, 3704, 3705, 3706, 4305, 4501, 4502, 4503, 4504, 4505, 4506, 5406, 6306, 6501, 6502, 6503, 6504, 6505, 6506, 6507, 7307, 7407,
+  1207, 1407, 2308, 2509, 3608, 4306, 5407];
+const GREW = [1251, 1405, 2104, 2502, 3204, 3404, 4303, 5303, 5403, 6103, 6204, 6402, 7305];
 const REDO = {
-  '7c9ad488d06a': [1100, 1001, 1002, 1003, 2103, 2401, 2404, 2452, 3151, 3251, 3402, 3452, 3502, 4251, 5201, 5202, 5302, 5304, 5402, 5403, 6205, 6403, 7201, 7203],
-  e839333e4241: [1100, 1001, 1002, 1003, 2103, 3502, 5201, 5202, 5302, 5304, 5403, 6403],
-  defd75fefa91: [1100, 1001, 1002, 1003, 2103, 3502, 5201, 5202, 5302, 5304, 5403]
+  '7c9ad488d06a': [1100, 1001, 1002, 1003, 2103, 2401, 2404, 2452, 3151, 3251, 3402, 3452, 3502, 4251, 5201, 5202, 5302, 5304, 5402, 6205, 6403, 7201, 7203, ...ADDED, ...GREW],
+  e839333e4241: [1100, 1001, 1002, 1003, 2103, 3502, 5201, 5202, 5302, 5304, 6403, ...ADDED, ...GREW],
+  defd75fefa91: [1100, 1001, 1002, 1003, 2103, 3502, 5201, 5202, 5302, 5304, ...ADDED, ...GREW],
+  '1ac498cb0ab7': [1100, 1001, 1002, 1003, ...ADDED, ...GREW],
+  babf1c44c7a6: [...ADDED, ...GREW]
 };
 let kept = 0;
 for (const [build, redo] of Object.entries(REDO)) {

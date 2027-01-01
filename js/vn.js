@@ -44,7 +44,7 @@
    * ------------------------------------------------------------------ */
   function freshState(sagaNum, name) {
     var saga = sagaByNum[sagaNum || 1] || D.sagas[0];
-    var stats = saga.stats || { integrity: 60, leadership: 50, threat: 10 };
+    var stats = saga.stats || { satya: 60, wicaksana: 50, threat: 10 };
     return {
       v: 3,
       chapter: saga.start || D.chapters[0].id,
@@ -54,8 +54,8 @@
       visitStart: 0,
       score: 0,
       maxScore: 0,
-      integrity: stats.integrity,
-      leadership: stats.leadership,
+      satya: stats.satya,
+      wicaksana: stats.wicaksana,
       threat: stats.threat,
       flags: (saga.flags || []).slice(),
       notes: [],
@@ -69,6 +69,7 @@
       shift: [],
       optionOrders: {},
       puzzles: {},
+      picks: {},
       hints: {},
       build: D.build || '',
       layout: window.VN_SAVE ? window.VN_SAVE.layout : 2,
@@ -176,8 +177,8 @@
   function pct() { return state.maxScore > 0 ? state.score / state.maxScore : 0; }
   function check(cond) { return window.VN_RULES.holds(cond, state); }
   function isClue(f) { return !!(D.clues && D.clues[f]); }
-  // Alasan sebuah opsi terkunci: kurang bukti, kurang dipercaya (integritas), atau tim belum siap
-  // (kepemimpinan). Kosong berarti opsi itu tidak perlu diketahui pemain.
+  // Alasan sebuah opsi terkunci: kurang bukti, kejujurannya belum dipercaya (Satya), belum dikenal
+  // cakap (Adhi), atau tim belum mau ikut (Wicaksana). Kosong berarti pemain tidak perlu tahu.
   function lockReason(cond) {
     if (!cond) return '';
     var missing = (cond.all || []).filter(function (f) { return !hasFlag(f); });
@@ -185,8 +186,9 @@
     if (!check({ none: cond.none, any: cond.any, max: cond.max, count: cond.count })) return '';
     if (missing.length) return 'Terkunci — butuh bukti yang belum kamu temukan di bab sebelumnya.';
     var min = cond.min || {};
-    if (min.I > state.integrity) return 'Terkunci — butuh integritas ' + min.I + ', kamu ' + Math.round(state.integrity) + '. Belum cukup orang yang memercayaimu untuk langkah ini.';
-    if (min.L > state.leadership) return 'Terkunci — butuh kepemimpinan ' + min.L + ', kamu ' + Math.round(state.leadership) + '. Timmu belum siap menjalankan langkah ini.';
+    if (min.S > state.satya) return 'Terkunci — butuh Satya ' + min.S + ', kamu ' + Math.round(state.satya) + '. Kejujuranmu belum cukup dipercaya untuk langkah ini.';
+    if (min.A > R.adhi(state)) return 'Terkunci — butuh Adhi ' + min.A + ', kamu ' + Math.round(R.adhi(state)) + '. Hasil kerjamu belakangan ini belum meyakinkan untuk langkah ini.';
+    if (min.W > state.wicaksana) return 'Terkunci — butuh Wicaksana ' + min.W + ', kamu ' + Math.round(state.wicaksana) + '. Timmu belum mau mengikutimu sejauh ini.';
     return '';
   }
   // Adegan bab terbagi menjadi bagian: open (pembuka), react (reaksi atas pilihan),
@@ -334,7 +336,7 @@
   // when: bab atau nomor akta; kosong berarti bab yang sedang dimainkan.
   function faceOf(key, when) {
     var beat = !when && key === 'you' && state.phase === 'epilogue' ? epiBeat() : null;
-    return beat && beat.wear || M.face(key, when || chapter(), state.pendingEnding);
+    return beat && beat.wear || M.face(key, when || chapter(), state.pendingEnding, when ? '' : String(spot || '').split('|')[0]);
   }
   // Gambar yang gagal dimuat disembunyikan; cerita tetap terbaca.
   function img(url, cls, lazy) {
@@ -347,7 +349,8 @@
     preload(M.faceUrl(faceOf('you', ch)));
     allBeats(ch).concat(choicesOf(ch)).forEach(function (b) {
       var who = b.show || b.who;
-      if (D.cast[who]) preload(M.faceUrl(faceOf(who, ch)));
+      if (D.cast[who]) preload(M.faceUrl(M.face(who, ch, null, b.place)));
+      if (b.place) preload(M.faceUrl(M.face('you', ch, null, b.place)));
       if (b.place || b.time) preload(M.sceneUrl(M.scene(ch.bg, b.place || ch.place, b.time || ch.time)));
     });
     if (byId[ch.next]) preload(M.sceneUrl(sceneOf(byId[ch.next])));
@@ -361,7 +364,7 @@
     'screen-title', 'screen-game', 'screen-end', 'title-lede', 'title-stats', 'btn-start', 'btn-resume', 'btn-sagas', 'btn-endings',
     'saga-tree', 'hud-kicker', 'hud-title', 'hud-progress', 'play', 'stage', 'scene-art', 'portrait', 'portrait-you', 'title-cast', 'nameplate', 'speaker-intro',
     'dialogue', 'continue-hint', 'choice', 'outcome', 'chapter', 'card-name', 'card-rank', 'card-badge', 'card-unit', 'card-pangkat',
-    'm-integrity', 'm-leadership', 'm-threat', 'v-integrity', 'v-leadership', 'v-threat', 'v-score', 'v-clues', 'v-threads', 'side-tools',
+    'm-satya', 'm-adhi', 'm-wicaksana', 'm-threat', 'v-satya', 'v-adhi', 'v-wicaksana', 'v-threat', 'v-score', 'v-clues', 'v-threads', 'side-tools',
     'btn-save', 'btn-exit', 'btn-auto', 'btn-sound', 'pause-sound', 'pause', 'pause-card', 'pause-title', 'pause-copy', 'pause-exit', 'pause-resume',
     'pause-where', 'speed-group', 'modal', 'modal-title', 'modal-tabs', 'modal-body', 'modal-close', 'sheet', 'sheet-title', 'sheet-body', 'sheet-close',
     'name-modal', 'name-form', 'name-input', 'name-cancel', 'name-saga', 'name-title', 'toast', 'scene-caption'
@@ -422,6 +425,7 @@
       if (typeof s.optionOrders !== 'object' || !s.optionOrders) s.optionOrders = {};
       if (typeof s.puzzles !== 'object' || !s.puzzles) s.puzzles = {};
       if (typeof s.hints !== 'object' || !s.hints) s.hints = {};
+      if (typeof s.picks !== 'object' || !s.picks) s.picks = {};
       if (window.VN_SAVE && window.VN_SAVE.prepareResume) {
         // Bab yang masih cocok melanjutkan kursor; bab yang berubah dipulihkan
         // ke keadaan sebelum keputusan pertamanya agar tidak dihitung dua kali.
@@ -561,10 +565,12 @@
     if (els.cardPangkat) els.cardPangkat.textContent = rp.pangkat;
     if (els.cardUnit) els.cardUnit.textContent = rp.satker;
     if (els.cardBadge) { els.cardBadge.innerHTML = badgeSvg(rank); els.cardBadge.title = 'Tanda pangkat PDH: ' + badgeLabel(rank); }
-    setMeter(els.mIntegrity, els.vIntegrity, state.integrity);
-    setMeter(els.mLeadership, els.vLeadership, state.leadership);
-    setMeter(els.mThreat, els.vThreat, state.threat);
-    document.body.classList.toggle('is-danger', state.threat >= 70);
+    setMeter(els.mSatya, els.vSatya, state.satya);
+    setMeter(els.mAdhi, els.vAdhi, R.adhi(state));
+    setMeter(els.mWicaksana, els.vWicaksana, state.wicaksana);
+    setMeter(els.mThreat, null, state.threat);
+    if (els.vThreat) els.vThreat.textContent = R.danger(state.threat);
+    document.body.classList.toggle('is-danger', state.threat >= R.limit.hunted);
     if (els.vScore) els.vScore.textContent = state.score;
     if (els.vClues) els.vClues.textContent = cluesOwned().length;
     if (els.vThreads) els.vThreads.textContent = visibleLinks().length;
@@ -674,7 +680,7 @@
    * Alur bab
    * ------------------------------------------------------------------ */
   // Apa yang berubah pada indikator ketika berkas ini dibuka, beserta sebabnya.
-  var STAT_NAMES = { integrity: 'Integritas', leadership: 'Kepemimpinan', threat: 'Ancaman' };
+  var STAT_NAMES = { satya: 'Satya', adhi: 'Adhi', wicaksana: 'Wicaksana', threat: 'Ancaman' };
   function shiftHtml() {
     var list = state.shift || [];
     if (!list.length) return '';
@@ -798,8 +804,9 @@
     var c = opt.if;
     if (!c) return out;
     (c.all || []).forEach(function (f) { if (isClue(f)) out.push('Bukti: ' + D.clues[f].name); });
-    if (c.min && c.min.I != null) out.push('Integritas ≥ ' + c.min.I);
-    if (c.min && c.min.L != null) out.push('Kepemimpinan ≥ ' + c.min.L);
+    if (c.min && c.min.S != null) out.push('Satya ≥ ' + c.min.S);
+    if (c.min && c.min.A != null) out.push('Adhi ≥ ' + c.min.A);
+    if (c.min && c.min.W != null) out.push('Wicaksana ≥ ' + c.min.W);
     if (c.min && c.min.T != null) out.push('Ancaman ≥ ' + c.min.T);
     return out;
   }
@@ -815,11 +822,208 @@
       '</tbody></table></div>' +
       '<p class="exhibit-swipe" aria-hidden="true">Geser tabel ke samping untuk kolom berikutnya →</p>' +
       (ex.note ? '<p class="exhibit-note">' + fmt(ex.note) + '</p>' : '') +
-      (state.hints[key]
-        ? '<p class="exhibit-hint"><b>Petunjuk</b> ' + fmt(ex.hint) + '</p>'
-        : '<button class="exhibit-ask" id="btn-hint" type="button">' + (state.leadership >= R.limit.team ? 'Tanya tim (tidak mengurangi nilai)' : 'Buka petunjuk') + '</button>') +
+      hintHtml(ex.hint, key) +
       '</figure>';
   }
+  function hintHtml(text, key) {
+    return state.hints[key]
+      ? '<p class="exhibit-hint"><b>Petunjuk</b> ' + fmt(text) + '</p>'
+      : '<button class="exhibit-ask" id="btn-hint" type="button">' + (state.wicaksana >= R.limit.team ? 'Tanya tim (tidak mengurangi nilai)' : 'Buka petunjuk') + '</button>';
+  }
+
+  /* ------------------------------------------------------------------ *
+   * Pilih bukti: beberapa kartu, hanya sebagian yang membuktikan unsurnya
+   * ------------------------------------------------------------------ */
+  function titled(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
+  var chosen = []; // kartu yang sedang ditandai; baru disimpan sesudah diajukan
+  function picksOf(ch, d) {
+    var choice = choicesOf(ch)[d];
+    var list = state.picks[ch.id + ':' + d];
+    return choice && choice.pick && Array.isArray(list) ? list.filter(function (i) { return choice.pick.items[i]; }) : [];
+  }
+  function pickNames(ch, d) {
+    return picksOf(ch, d).map(function (i) { return choicesOf(ch)[d].pick.items[i].name; }).join(', ');
+  }
+  function pickHtml(choice, order, key) {
+    var pick = choice.pick;
+    return '<div class="brief"><small>' + (pick.noun === 'bukti' ? 'Yang harus dibuktikan' : 'Yang dicari') + '</small><p>' + fmt(pick.title) + '</p>' + hintHtml(pick.hint, key) + '</div>' +
+      '<div class="cards">' + order.map(function (i, pos) {
+        var x = pick.items[i];
+        return '<button class="card" type="button" data-card="' + i + '" aria-pressed="false">' +
+          '<span class="card-pic">' + img(M.clueUrl(x.img)) + '<b>' + (pos + 1) + '</b></span>' +
+          '<span class="card-text"><strong>' + fmt(x.name) + '</strong><small>' + fmt(x.desc) + '</small></span></button>';
+      }).join('') + '</div>' +
+      '<button class="btn btn-gold cards-go" id="btn-pick" type="button" disabled></button>';
+  }
+  function bindPick(choice, shownAt) {
+    var go = $('btn-pick');
+    var cards = [].slice.call(els.choice.querySelectorAll('[data-card]'));
+    function draw() {
+      cards.forEach(function (b) {
+        var on = chosen.indexOf(+b.dataset.card) !== -1;
+        b.classList.toggle('is-on', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      var left = choice.pick.n - chosen.length;
+      go.disabled = left > 0;
+      go.textContent = left > 0 ? 'Pilih ' + left + (chosen.length ? ' lagi' : ' ' + choice.pick.noun) : 'Ajukan ' + choice.pick.n + ' ' + titled(choice.pick.noun) + ' Ini';
+    }
+    cards.forEach(function (b) {
+      b.addEventListener('click', function (e) {
+        if (e.isTrusted && Date.now() - shownAt < 400) return;
+        var i = +b.dataset.card;
+        var at = chosen.indexOf(i);
+        if (at !== -1) chosen.splice(at, 1);
+        else {
+          if (chosen.length === choice.pick.n) chosen.shift(); // kartu pertama dilepas, jadi pemain bisa langsung menukar
+          chosen.push(i);
+        }
+        sound('tick');
+        draw();
+      });
+    });
+    go.addEventListener('click', function () {
+      if (chosen.length !== choice.pick.n) return;
+      state.picks[chapter().id + ':' + state.decision] = chosen.slice();
+      choose(R.pickTier(choice, chosen));
+    });
+    draw();
+  }
+  // Ulasan tiap kartu sesudah bukti diajukan: yang tepat, yang keliru, dan yang terlewat.
+  function pickReviewHtml(ch, d) {
+    var pick = choicesOf(ch)[d].pick;
+    var mine = picksOf(ch, d);
+    if (!mine.length) return '';
+    var rows = pick.items.map(function (x, i) { return { x: x, mine: mine.indexOf(i) !== -1 }; })
+      .filter(function (r) { return r.mine || r.x.ok; })
+      .sort(function (a, b) { return (b.mine - a.mine) || (b.x.ok - a.x.ok); });
+    return '<ul class="review">' + rows.map(function (r) {
+      var kind = !r.mine ? ['is-missed', 'Terlewat'] : r.x.ok ? ['is-ok', 'Tepat'] : ['is-no', 'Keliru'];
+      return '<li class="' + kind[0] + '">' + img(M.clueUrl(r.x.img)) + '<div><strong>' + fmt(r.x.name) + '</strong><em>' + kind[1] + '</em><p>' + fmt(r.x.why) + '</p></div></li>';
+    }).join('') + '</ul>';
+  }
+  function pickTally() {
+    var out = { seen: 0, right: 0, full: 0 };
+    Object.keys(state.picks).forEach(function (k) {
+      var at = k.split(':');
+      var ch = byId[at[0]];
+      var list = ch ? picksOf(ch, +at[1]) : [];
+      if (!list.length) return;
+      var pick = choicesOf(ch)[+at[1]].pick;
+      var ok = list.filter(function (i) { return pick.items[i].ok; }).length;
+      out.seen += pick.n;
+      out.right += ok;
+      if (ok === pick.n) out.full += 1;
+    });
+    return out;
+  }
+
+  /* ------------------------------------------------------------------ *
+   * Debat: beberapa ronde, satu pengukur keyakinan
+   * ------------------------------------------------------------------ */
+  // Nilai pengukur sesudah ronde yang sudah dijawab, dihitung dari jejak supaya ikut mundur saat diulang.
+  // Keyakinan awal dihitung dari keadaan tepat sebelum ronde pertama, supaya tidak berubah di tengah debat.
+  function duelStart(ch) {
+    var first = -1;
+    for (var n = state.trail.length - 1; n >= 0 && state.trail[n][0] === ch.id; n -= 1) {
+      var q = choicesOf(ch)[state.trail[n][1]];
+      if (q && q.debate) first = n;
+    }
+    if (first < 0) return R.debateStart(state);
+    var t = state.trail[first];
+    return R.debateStart({ trail: state.trail.slice(0, first), score: t[3], maxScore: t[4], threat: t[7] });
+  }
+  function duelAt(ch, until) {
+    var points = [];
+    for (var n = state.trail.length - 1; n >= 0 && state.trail[n][0] === ch.id; n -= 1) {
+      var t = state.trail[n];
+      var q = choicesOf(ch)[t[1]];
+      if (t[1] <= until && q && q.debate && q.options[t[2]]) points.unshift(q.options[t[2]].points || 0);
+    }
+    return R.debate(points, duelRounds(ch).length, duelStart(ch).value);
+  }
+  function duelRounds(ch) {
+    return choicesOf(ch).map(function (c, i) { return c.debate ? i : -1; }).filter(function (i) { return i !== -1; });
+  }
+  // Di layar lebar kedua pihak berdiri berhadapan di kiri dan kanan panel selama ronde berlangsung.
+  function faceOff(ch, choice) {
+    var on = !!(choice && choice.debate && ch.debate);
+    document.body.classList.toggle('is-duel', on);
+    if (on) setActor(els.portrait, ch.debate.foe);
+  }
+  function duelFace(who) {
+    var file = faceOf(who);
+    return '<span class="duel-face">' + img(M.faceUrl(file)) + (who === 'you' ? nameplate(file) : '') + '</span>';
+  }
+  // Ronde yang sudah dijawab ditandai menurut mutunya; ronde berjalan berlingkar.
+  function duelPips(ch, rounds) {
+    var got = {};
+    for (var n = state.trail.length - 1; n >= 0 && state.trail[n][0] === ch.id; n -= 1) {
+      var q = choicesOf(ch)[state.trail[n][1]];
+      if (q && q.options[state.trail[n][2]] && got[state.trail[n][1]] == null) got[state.trail[n][1]] = q.options[state.trail[n][2]].points || 0;
+    }
+    return '<span class="duel-pips" aria-hidden="true">' + rounds.map(function (r) {
+      var done = got[r] != null && (r < state.decision || state.phase === 'outcome');
+      return '<i class="' + (done ? duelVerdict(got[r])[0] : '') + (r === state.decision ? ' is-now' : '') + '"></i>';
+    }).join('') + '</span>';
+  }
+  function duelHtml(ch, from, to) {
+    var d = ch.debate;
+    var rounds = duelRounds(ch);
+    var foe = castOf(d.foe);
+    var round = choicesOf(ch)[state.decision].round;
+    return '<div class="duel" id="duel" data-to="' + to + '" style="--v:' + from + '%">' +
+      '<figure>' + duelFace('you') + '<figcaption>' + esc(state.name) + '</figcaption></figure>' +
+      '<div class="duel-mid"><p class="duel-round"><small>Ronde ' + (rounds.indexOf(state.decision) + 1) + ' dari ' + rounds.length + '</small>' + (round ? '<strong>' + esc(round) + '</strong>' : '') + '</p>' +
+        duelPips(ch, rounds) + '<b id="duel-v">' + from + '%</b>' +
+        '<div class="duel-bar" role="meter" aria-label="Keyakinan ' + esc(d.judge) + '" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' + to + '"><i></i></div></div>' +
+      '<figure class="is-foe">' + duelFace(d.foe) + '<figcaption>' + esc(foe.name.replace(/^(Dr\.|Ny\.|Tn\.|H\.|Haji)\s+/, '').split(' ')[0]) + '</figcaption></figure>' +
+      '<p class="duel-goal">Keyakinan ' + esc(d.judge) + ' · menang mulai ' + R.debateWin + '%' + duelEdge(ch, rounds) + '</p></div>';
+  }
+  // Di ronde pertama, sebutkan mengapa keyakinan awalnya bukan lima puluh.
+  function duelEdge(ch, rounds) {
+    if (rounds[0] !== state.decision) return '';
+    var s = duelStart(ch);
+    var why = [];
+    if (s.fame > 0) why.push('kamu dikenal teliti +' + s.fame);
+    if (s.fame < 0) why.push('kerjamu belakangan ini diragukan −' + -s.fame);
+    if (s.slander) why.push('fitnah mendahuluimu −' + -s.slander);
+    return why.length ? '<br>Mulai dari ' + s.value + '%: ' + why.join(', ') : '';
+  }
+  // Kalimat terakhir sebelum giliranmu, supaya yang harus dijawab tetap terbaca di atas pilihan.
+  function duelQuote(ch) {
+    var said = beatsOf(ch, state.decision ? 'lead' : 'open').filter(function (b) { return b.who !== 'narrator' && b.who !== 'you' && D.cast[b.who]; }).pop();
+    if (!said) return '';
+    var foe = said.who === ch.debate.foe;
+    return '<blockquote class="duel-quote' + (foe ? ' is-foe' : '') + '">' + (foe ? '' : img(M.thumbUrl(faceOf(said.who)))) + '<p><strong>' + esc(castOf(said.who).name) + '</strong>' + esc(plain(said.text).replace(/^\([^)]*\)\s*/, '')) + '</p></blockquote>';
+  }
+  // Sesudah dijawab, siasat di balik kalimat lawan (atau yang sedang diuji hakim) dibuka namanya.
+  function ployHtml(ploy) {
+    return ploy ? '<div class="ploy"><small>' + (ploy.test ? 'Yang sedang diuji' : 'Siasat lawan') + '</small><strong>' + fmt(ploy.name) + '</strong><p>' + fmt(ploy.text) + '</p></div>' : '';
+  }
+  function debateTally() {
+    var out = { seen: 0, won: 0 };
+    var met = {};
+    state.trail.forEach(function (t) {
+      var ch = byId[t[0]];
+      if (!ch || !ch.debate || met[ch.id] || duelRounds(ch).slice(-1)[0] !== t[1]) return;
+      met[ch.id] = true;
+      out.seen += 1;
+      if (hasFlag(ch.debate.flag)) out.won += 1;
+    });
+    return out;
+  }
+  function runDuel() {
+    var el = $('duel');
+    if (!el || el.style.getPropertyValue('--v') === el.dataset.to + '%') return;
+    setTimeout(function () {
+      if (!document.body.contains(el)) return;
+      el.style.setProperty('--v', el.dataset.to + '%');
+      $('duel-v').textContent = el.dataset.to + '%';
+    }, 350);
+  }
+  function duelVerdict(points) { return points >= 10 ? ['is-hit', 'Mengena!'] : points >= 4 ? ['is-held', 'Tertahan'] : ['is-broken', 'Dipatahkan']; }
+
   function puzzleTally() {
     var out = { solved: 0, seen: 0, clean: 0 };
     Object.keys(state.puzzles).forEach(function (k) {
@@ -842,6 +1046,7 @@
     els.continueHint.hidden = true;
     enterSpot(choice);
     renderSpeaker({ who: 'you' });
+    faceOff(ch, choice);
     els.dialogue.classList.remove('is-typing');
     els.dialogue.innerHTML = '<span class="prompt">' + fmt(choice.prompt) + '</span>';
     var visible = [];
@@ -850,6 +1055,8 @@
       if (check(opt.if)) visible.push(i);
       else if (lockReason(opt.if)) locked.push(lockReason(opt.if));
     });
+    if (choice.pick) visible = choice.pick.items.map(function (x, i) { return i; });
+    chosen = [];
     var key = ch.id + ':' + state.decision;
     var order = state.optionOrders[key];
     var valid = order && order.length === visible.length && order.every(function (i) { return visible.indexOf(i) !== -1; });
@@ -859,20 +1066,23 @@
       state.optionOrders[key] = order;
     }
     els.choice.classList.toggle('has-exhibit', !!choice.exhibit);
+    var heading = choice.debate ? 'Debat · ' + (choice.pick ? 'ajukan ' + choice.pick.n + ' ' + choice.pick.noun : choice.crack ? 'temukan celahnya' : 'pilih argumenmu') :
+      (choice.exhibit ? 'Teka-teki' : choice.pick ? 'Pilih ' + choice.pick.n + ' ' + titled(choice.pick.noun) : 'Keputusan') + (choices.length > 1 ? ' ' + (state.decision + 1) + ' dari ' + choices.length : '');
     els.choice.innerHTML =
-      '<p class="choice-label">' + (choice.exhibit ? 'Teka-teki' : 'Keputusan') + (choices.length > 1 ? ' ' + (state.decision + 1) + ' dari ' + choices.length : '') + '<span>urutan diacak</span></p>' +
+      (choice.debate ? duelHtml(ch, duelAt(ch, state.decision - 1), duelAt(ch, state.decision - 1)) + duelQuote(ch) : '') +
+      '<p class="choice-label">' + heading + '<span>urutan diacak</span></p>' +
       (choice.exhibit ? exhibitHtml(choice.exhibit, key) : '') +
-      '<div class="options">' +
+      (choice.pick ? pickHtml(choice, order, key) : '<div class="options">' +
         order.map(function (i, pos) {
           var opt = choice.options[i];
           var badges = optionCondBadges(opt);
-          return '<button class="option" type="button" data-choice="' + i + '"><b>' + (pos + 1) + '</b><span>' + fmt(opt.label) +
+          return '<button class="option' + (choice.crack ? ' is-quote' : '') + '" type="button" data-choice="' + i + '"><b>' + (pos + 1) + '</b><span>' + (opt.tactic ? '<i class="tactic">' + esc(opt.tactic) + '</i>' : '') + fmt(opt.label) +
             (badges.length ? '<em class="option-badges">' + badges.map(esc).join(' · ') + '</em>' : '') + '</span></button>';
         }).join('') +
         locked.map(function (why) {
           return '<div class="option is-locked" aria-disabled="true"><b>?</b><span>' + esc(why) + '</span></div>';
         }).join('') +
-      '</div>';
+      '</div>');
     els.choice.hidden = false;
     // Pilihan muncul tepat di bawah jari yang baru mengetuk dialog, jadi ketukan ganda jangan sampai ikut memilih.
     var shownAt = Date.now();
@@ -882,15 +1092,16 @@
         choose(parseInt(btn.dataset.choice, 10));
       });
     });
+    if (choice.pick) bindPick(choice, shownAt);
     var wide = els.choice.querySelector('.exhibit-scroll');
     if (wide && wide.scrollWidth > wide.clientWidth + 4) wide.parentNode.classList.add('is-wide');
     if ($('btn-hint')) $('btn-hint').onclick = function () {
-      state.hints[key] = state.leadership >= R.limit.team ? 'tim' : 1;
+      state.hints[key] = state.wicaksana >= R.limit.team ? 'tim' : 1;
       sound('flip');
       save();
       var p = document.createElement('p');
       p.className = 'exhibit-hint';
-      p.innerHTML = '<b>Petunjuk</b> ' + fmt(choice.exhibit.hint);
+      p.innerHTML = '<b>Petunjuk</b> ' + fmt((choice.exhibit || choice.pick).hint);
       this.parentNode.replaceChild(p, this);
     };
     pushLog('choice', 'you', plain(choice.prompt));
@@ -911,16 +1122,18 @@
     var best = 0;
     choice.options.forEach(function (o) { if (check(o.if) && (o.points || 0) > best) best = o.points || 0; });
     markDecision(ch, index);
-    var before = { i: state.integrity, l: state.leadership, t: state.threat, clues: cluesOwned(), links: visibleLinks().length };
+    var before = { s: state.satya, a: R.adhi(state), w: state.wicaksana, t: state.threat, clues: cluesOwned(), links: visibleLinks().length };
     state.score += opt.points || 0;
     state.maxScore += best;
     R.apply(state, opt);
-    if (before.i >= R.limit.warned && state.integrity < R.limit.warned) toast('Integritasmu kritis. Bidang Pengawasan mulai memeriksamu.');
+    if (before.s >= R.limit.warned && state.satya < R.limit.warned) toast('Satya-mu kritis. Bidang Pengawasan mulai memeriksamu.');
+    if (before.t < R.limit.hunted && state.threat >= R.limit.hunted) toast('Kamu diburu. Fitnah akan mendahuluimu ke setiap ruang debat.');
     addFlags(opt.flags);
     var newClues = cluesOwned().filter(function (f) { return before.clues.indexOf(f) === -1; });
     state.lastDelta = {
-      i: tenth(state.integrity - before.i),
-      l: tenth(state.leadership - before.l),
+      s: tenth(state.satya - before.s),
+      a: tenth(R.adhi(state) - before.a),
+      w: tenth(state.wicaksana - before.w),
       t: tenth(state.threat - before.t),
       clues: newClues,
       links: visibleLinks().length - before.links,
@@ -930,8 +1143,16 @@
       state.puzzles[ch.id + ':' + state.decision] = state.lastDelta.best ? 1 : 0;
       state.lastDelta.puzzle = state.lastDelta.best ? 'ok' : 'miss';
     }
+    if (choice.debate) {
+      var rounds = duelRounds(ch);
+      state.lastDelta.duel = [duelAt(ch, state.decision - 1), duelAt(ch, state.decision)];
+      if (rounds[rounds.length - 1] === state.decision) {
+        state.lastDelta.won = state.lastDelta.duel[1] >= R.debateWin;
+        if (state.lastDelta.won) addFlags([ch.debate.flag]);
+      }
+    }
     if (state.notes.indexOf(ch.id) === -1) state.notes.push(ch.id);
-    pushLog('outcome', 'you', plain(opt.label));
+    pushLog('outcome', 'you', choice.pick ? 'Mengajukan: ' + plain(pickNames(ch, state.decision)) : plain(opt.label));
     state.outcome = index;
     if (beatsOf(ch, 'react').length) { sound('click'); playSeg('react'); return; }
     renderOutcome();
@@ -944,7 +1165,7 @@
   function markDecision(ch, index) {
     var choice = choicesOf(ch)[state.decision];
     var opt = choice && choice.options[index];
-    state.trail.push([ch.id, state.decision, index, state.score, state.maxScore, state.integrity, state.leadership, state.threat,
+    state.trail.push([ch.id, state.decision, index, state.score, state.maxScore, state.satya, state.wicaksana, state.threat,
       state.flags.length, state.visited.length, state.notes.length, state.seenCast.length, state.logTotal,
       choice ? choice.qid || '' : '', opt ? opt.oid || '' : '']);
   }
@@ -985,8 +1206,8 @@
     state.decision = t[1];
     state.score = t[3];
     state.maxScore = t[4];
-    state.integrity = t[5];
-    state.leadership = t[6];
+    state.satya = t[5];
+    state.wicaksana = t[6];
     state.threat = t[7];
     state.flags.length = t[8];
     state.visited.length = t[9];
@@ -1006,7 +1227,7 @@
     state.rewinds += 1;
     var kept = {};
     state.trail.forEach(function (x) { kept[x[0] + ':' + x[1]] = true; });
-    Object.keys(state.puzzles).forEach(function (k) { if (!kept[k]) delete state.puzzles[k]; });
+    [state.puzzles, state.picks].forEach(function (m) { Object.keys(m).forEach(function (k) { if (!kept[k]) delete m[k]; }); });
     state.beat = 0;
     state.seg = t[1] ? 'lead' : 'open';
     state.outcome = null;
@@ -1061,6 +1282,7 @@
     enterSpot(beatsOf(ch, 'react').slice(-1)[0] || choice);
     setActor(els.portraitYou, 'you');
     renderSpeaker({ who: 'narrator' });
+    faceOff(ch, choice);
     els.nameplate.innerHTML = '<span>Catatan Berkas</span>';
     els.dialogue.classList.remove('is-typing');
     els.dialogue.textContent = plain(opt.outcome);
@@ -1081,21 +1303,32 @@
     }
     var d = state.lastDelta || {};
     var chips = [];
+    if (choice.pick) {
+      var right = picksOf(ch, state.decision).filter(function (i) { return choice.pick.items[i].ok; }).length;
+      chips.push('<span class="chip ' + (right === choice.pick.n ? 'up' : 'down') + '">' + right + ' dari ' + choice.pick.n + ' ' + choice.pick.noun + ' tepat</span>');
+    }
     if (d.puzzle) chips.push('<span class="chip ' + (d.puzzle === 'ok' ? 'up' : 'down') + '">' + (d.puzzle === 'ok' ? 'Teka-teki terpecahkan' : 'Teka-teki meleset') + '</span>');
-    if (d.i) chips.push('<span class="chip ' + (d.i > 0 ? 'up' : 'down') + '">Integritas ' + signed(d.i) + '</span>');
-    if (d.l) chips.push('<span class="chip ' + (d.l > 0 ? 'up' : 'down') + '">Kepemimpinan ' + signed(d.l) + '</span>');
+    [['s', 'satya'], ['a', 'adhi'], ['w', 'wicaksana']].forEach(function (k) {
+      if (d[k[0]]) chips.push('<span class="chip ' + (d[k[0]] > 0 ? 'up' : 'down') + '">' + STAT_NAMES[k[1]] + ' ' + signed(d[k[0]]) + '</span>');
+    });
     if (d.t) chips.push('<span class="chip ' + (d.t > 0 ? 'threat-up' : 'threat-down') + '">Ancaman ' + signed(d.t) + '</span>');
     if (d.links > 0) chips.push('<span class="chip thread">Benang merah +' + d.links + '</span>');
-    if (d.i || d.l || d.t) chips.push('<button class="chip-help" type="button" data-open="report">Apa artinya?</button>');
+    if (d.s || d.a || d.w || d.t) chips.push('<button class="chip-help" type="button" data-open="report">Apa artinya?</button>');
+    var verdict = choice.debate && d.duel ? duelVerdict(opt.points || 0) : null;
     els.outcome.innerHTML =
+      (verdict ? '<div class="duel-wrap"><p class="duel-stamp ' + verdict[0] + '">' + verdict[1] + '</p>' + duelHtml(ch, fresh ? d.duel[0] : d.duel[1], d.duel[1]) +
+        (d.won != null ? '<p class="duel-result ' + (d.won ? 'is-won' : 'is-lost') + '">' + (d.won ? 'Kamu memenangkan adu argumen ini.' : 'Kali ini lawanmu lebih meyakinkan.') + '</p>' : '') + '</div>' : '') +
       (chips.length ? '<div class="chips">' + chips.join('') + '</div>' : '') +
       ((d.clues || []).length ? '<div class="finds">' + d.clues.map(function (f) {
         return '<article class="find">' + img(M.clueUrl(M.clue(f))) + '<div><small>Bukti baru</small><strong>' + esc(D.clues[f].name) + '</strong><p>' + fmt(D.clues[f].desc) + '</p></div></article>';
       }).join('') + '</div>' : '') +
+      (choice.pick ? pickReviewHtml(ch, state.decision) : '') +
+      (choice.debate ? ployHtml(choice.ploy) : '') +
       '<p class="outcome-label">' + (choice.exhibit ? 'Cara Memecahkannya' : 'Catatan Hukum') + '</p>' +
       '<p class="outcome-why">' + fmt(opt.why) + '</p>' +
       '<button class="btn btn-gold" id="btn-next" type="button">' + esc(label) + '</button>';
     els.outcome.hidden = false;
+    runDuel();
     $('btn-next').onclick = function () { sound('click'); proceed(exit); };
     if (fresh) {
       var d0 = state.lastDelta || {};
@@ -1221,6 +1454,8 @@
     var kindLabel = e.kind === 'early' ? 'Tamat Lebih Cepat' : e.kind === 'saga' ? 'Akhir Saga ' + roman(e.saga || finished.saga) : 'Akhir Final';
     var totalVisited = state.visited.length;
     var tally = puzzleTally();
+    var picked = pickTally();
+    var duels = debateTally();
     els.screenEnd.innerHTML =
       '<div class="end-art" aria-hidden="true">' + img(M.sceneUrl(endScene(e))) + '</div>' +
       '<article class="end-card is-' + e.kind + '">' +
@@ -1233,10 +1468,13 @@
           '<span>Poin<strong>' + state.score + ' / ' + state.maxScore + '</strong></span>' +
           '<span>Bukti<strong>' + ofTotal(cluesOwned().length, Object.keys(D.clues || {}).length, meta) + '</strong></span>' +
           (tally.seen ? '<span>Teka-teki<strong>' + tally.solved + ' / ' + tally.seen + (tally.clean ? ' · ' + tally.clean + ' tanpa petunjuk' : '') + '</strong></span>' : '') +
+          (picked.seen ? '<span>Kartu yang kamu pilih<strong>' + picked.right + ' / ' + picked.seen + ' tepat</strong></span>' : '') +
+          (duels.seen ? '<span>Debat dimenangkan<strong>' + duels.won + ' / ' + duels.seen + '</strong></span>' : '') +
           (state.rewinds ? '<span>Keputusan diulang<strong>' + state.rewinds + ' kali</strong></span>' : '') +
           '<span>Berkas dibuka<strong>' + ofTotal(totalVisited, D.chapters.length, meta) + '</strong></span>' +
           '<span>Akhir ditemukan<strong>' + ofTotal(meta.endings.length, D.endings.length, meta) + '</strong></span>' +
         '</div>' +
+        valuesHtml() +
         sagaScoresHtml() +
         '<p class="end-closing">' + fmt(D.closing) + '</p>' +
         '<div class="end-actions">' +
@@ -1401,9 +1639,23 @@
   function marks() { return R.mark(pct(), state); }
   function markHtml(m, label) {
     return '<div class="mark"><div class="mark-total"><small>' + esc(label) + '</small><strong>' + m.total + '</strong><em>' + esc(m.grade) + '</em></div>' +
+      '<div class="mark-side">' + quadrantHtml(m) +
       '<table class="mark-parts"><tbody>' + m.parts.map(function (p) {
         return '<tr><th scope="row">' + esc(p.label) + '</th><td>' + p.raw + ' × ' + p.weight + '%</td><td>' + String(p.points).replace('.', ',') + '</td></tr>';
-      }).join('') + '</tbody></table></div>';
+      }).join('') + '</tbody></table>' +
+      (m.sum !== m.total ? '<p class="mark-note">Jumlahnya ' + m.sum + ', tetapi predikat ' + esc(m.grade) + ' dibatasi ' + (m.sum > m.total ? 'paling tinggi ' : 'paling rendah ') + m.total + '.' + (m.sum > m.total && !m.conduct ? ' Hasil kerja yang bagus tidak menutupi perilaku kerja yang buruk.' : '') + '</p>' : '') +
+      '</div></div>';
+  }
+  // Kuadran kinerja: baris hasil kerja, kolom perilaku kerja, dan letak pemain di dalamnya.
+  function quadrantHtml(m) {
+    return '<table class="quadrant"><caption>Kuadran kinerja</caption><thead><tr><td></td>' + R.tiers.map(function (t) { return '<th scope="col">' + t + '</th>'; }).join('') + '</tr></thead><tbody>' +
+      [2, 1, 0].map(function (row) {
+        return '<tr><th scope="row">' + R.tiers[row] + '</th>' + [0, 1, 2].map(function (col) {
+          var g = R.quadrant[row][col];
+          var here = row === m.work && col === m.conduct;
+          return '<td class="g' + g + (here ? ' is-here' : '') + '"' + (here ? ' aria-current="true"' : '') + '>' + R.grades[g].name + '</td>';
+        }).join('') + '</tr>';
+      }).join('') + '</tbody><tfoot><tr><td></td><td colspan="3">↑ Hasil kerja · Perilaku kerja →</td></tr></tfoot></table>';
   }
   // Poin tiap saga dihitung dari jejak keputusan, jadi ikut terkoreksi ketika pemain kembali ke keputusan lama.
   function sagaScores() {
@@ -1438,37 +1690,88 @@
     saveMeta(m);
   }
   function statNow(key, v) {
-    if (key === 'integrity') {
-      if (v < R.limit.warned) return ['is-bad', 'Kritis. Bidang Pengawasan memeriksamu, dan di bawah ' + R.limit.fired + ' kamu diberhentikan.'];
-      if (v < 60) return ['is-mid', 'Goyah. Sebagian saksi dan pihak lain belum mau memercayaimu, jadi beberapa pilihan terkunci.'];
-      return ['is-good', 'Terjaga. Orang mau bersaksi dan bekerja sama karena namamu bersih.'];
+    if (key === 'satya') {
+      if (v < R.limit.warned) return ['is-bad', 'Kritis. Bidang Pengawasan memeriksamu. Di bawah ' + R.limit.fired + ', kamu diberhentikan.'];
+      if (v < 60) return ['is-mid', 'Goyah. Sebagian saksi belum berani menitipkan rahasianya kepadamu.'];
+      return ['is-good', 'Terjaga. Orang mau bersaksi karena kata-katamu bisa dipegang.'];
     }
-    if (key === 'leadership') {
-      if (v < 50) return ['is-bad', 'Lemah. Langkah yang membutuhkan tim solid terkunci.'];
+    if (key === 'adhi') {
+      if (v < 55) return ['is-bad', 'Diragukan. Lawan memulai debat selangkah di depanmu.'];
+      if (v < 80) return ['is-mid', 'Cukup cakap. Kamu memulai debat kira-kira seimbang.'];
+      return ['is-good', 'Disegani. Majelis sudah setengah percaya sebelum kamu bicara.'];
+    }
+    if (key === 'wicaksana') {
+      if (v < 50) return ['is-bad', 'Kaku. Langkah yang membutuhkan kepercayaan orang lain terkunci.'];
       if (v < R.limit.team) return ['is-mid', 'Cukup. Tim bergerak kalau diperintah. Mulai ' + R.limit.team + ', mereka membantu memecahkan teka-teki.'];
-      return ['is-good', 'Kuat. Timmu memberi petunjuk teka-teki tanpa mengurangi nilaimu.'];
+      return ['is-good', 'Dipercaya. Timmu memberi petunjuk teka-teki tanpa mengurangi nilaimu.'];
     }
-    if (v < 40) return ['is-good', 'Terkendali. Lawan belum menganggapmu sasaran utama.'];
-    if (v < R.limit.pressure) return ['is-mid', 'Waspada. Kamu diawasi, dan beberapa bab bisa berbelok ke jalur berbahaya.'];
-    return ['is-bad', 'Berbahaya. Setiap berkas baru menggerus integritas dan kepemimpinanmu lewat fitnah dan tekanan.'];
+    if (v < 25) return ['is-good', 'Belum ada yang menganggapmu berbahaya.'];
+    if (v < 50) return ['is-mid', 'Seseorang mencatat jadwalmu.'];
+    if (v < R.limit.hunted) return ['is-mid', 'Kamu sasaran. Beberapa bab bisa berbelok ke jalur berbahaya.'];
+    return ['is-bad', 'Fitnah mendahuluimu: setiap debat dimulai dengan keyakinan lebih rendah.'];
   }
   var STAT_INFO = [
-    ['integrity', 'Seberapa bersih namamu di mata orang lain.', 'jujur, menolak imbalan, dan taat hukum acara', 'mengambil jalan pintas, menutupi kesalahan, atau menjanjikan yang bukan wewenangmu', 'Menentukan akhir cerita terbaik, siapa yang mau bekerja sama, dan apakah kamu tetap menjadi jaksa.'],
-    ['leadership', 'Seberapa percaya tim kepadamu.', 'membagi tugas, melindungi bawahan, dan bertanggung jawab atas kesalahan', 'bertindak sendirian, menyalahkan bawahan, atau menghindar; juga setiap kali pindah tugas', 'Membuka pilihan yang butuh tim solid, bantuan memecahkan teka-teki, dan sebagian akhir cerita.'],
-    ['threat', 'Seberapa serius lawan mengincarmu.', 'menyentuh orang kuat, gegabah, atau membuka rencana terlalu dini', 'melindungi saksi, melapor lewat jalur resmi, dan meminta pengamanan; juga ketika perkara selesai', 'Membuka jalur berbahaya di beberapa bab. Mulai ' + R.limit.pressure + ', integritas dan kepemimpinan ikut tergerus.']
+    ['satya', 'Kesetiaan yang bersumber pada rasa jujur: terhadap Tuhan Yang Maha Esa, diri pribadi dan keluarga, serta sesama manusia.', 'mengatakan yang sebenarnya, menolak imbalan, dan mengakui kesalahan sendiri', 'berbohong, menjanjikan yang bukan wewenangmu, atau menutupi sesuatu, sekalipun niatnya baik', 'Membuka saksi yang takut, menentukan akhir cerita terbaik, dan menentukan apakah kamu tetap menjadi jaksa.'],
+    ['adhi', 'Kesempurnaan dalam bertugas, yang unsur utamanya rasa tanggung jawab. Dihitung dari ketepatan dua puluh keputusan terakhir.', 'keputusan yang tepat, teka-teki yang terpecahkan, bukti yang relevan, dan argumen yang mengena', 'salah langkah, salah baca bukti, atau dipatahkan dalam debat', 'Menentukan seberapa percaya majelis kepadamu ketika debat dimulai.'],
+    ['wicaksana', 'Bijaksana dalam tutur kata dan tingkah laku, khususnya dalam menerapkan kekuasaan dan kewenangan.', 'melindungi yang lemah, menghargai lawan, dan berbagi beban dengan tim', 'membiarkan orang lain menanggung akibat keputusanmu, atau bertindak sendirian', 'Membuka langkah yang membutuhkan kepercayaan orang lain, dan bantuan tim untuk teka-teki.']
   ];
+  // Ancaman terberat yang pernah ditanggung, dari jejak keputusan.
+  function peakThreat() {
+    return Math.round(state.trail.reduce(function (n, t) { return Math.max(n, t[7] || 0); }, state.threat));
+  }
+  function threatHtml() {
+    var now = statNow('threat', state.threat);
+    var v = Math.round(state.threat);
+    return '<article class="stat-card is-threat ' + now[0] + '"><h4>Ancaman<b>' + R.danger(state.threat) + '</b></h4><div class="meter threat"><i style="--v:' + v + '%"></i></div>' +
+      '<p class="stat-now">' + now[1] + '</p>' +
+      '<p>Naik bila kamu menyentuh orang kuat atau bertindak gegabah. Turun bila saksi terlindungi dan langkahmu resmi. <b>Ancaman tidak pernah mengurangi nilaimu</b>, karena jaksa yang berani memang diincar. Ancaman terberat yang pernah kamu tanggung: ' + peakThreat() + ' dari 100.</p></article>';
+  }
+  /* Tujuh nilai Trapsila Adhyaksa BerAKHLAK: ketepatan di keputusan yang menguji masing-masing nilai. */
+  function valueScores() {
+    var out = {};
+    state.trail.forEach(function (t, n) {
+      var key = (D.tested || {})[t[0] + ':' + t[1]];
+      var after = state.trail[n + 1] || [0, 0, 0, state.score, state.maxScore];
+      if (!key || after[4] <= t[4]) return;
+      var row = out[key] = out[key] || { got: 0, max: 0, made: 0 };
+      row.got += after[3] - t[3];
+      row.max += after[4] - t[4];
+      row.made += 1;
+    });
+    return out;
+  }
+  function valuesHtml() {
+    var rows = valueScores();
+    var known = (D.values || []).filter(function (v) { return rows[v.key]; });
+    if (!known.length) return '';
+    var rate = function (v) { return rows[v.key].got / rows[v.key].max; };
+    var ranked = known.filter(function (v) { return rows[v.key].made >= 3; }).sort(function (a, b) { return rate(b) - rate(a); });
+    var gap = ranked.length > 1 && rate(ranked[0]) - rate(ranked[ranked.length - 1]) >= 0.05;
+    return '<h3 class="group-title">Trapsila Adhyaksa BerAKHLAK</h3><p class="empty">Setiap keputusan menguji satu dari tujuh nilai dasar. Ini cermin, bukan nilai tambahan.</p><ul class="values">' + (D.values || []).map(function (v) {
+      var x = rows[v.key];
+      var p = x ? Math.round(rate(v) * 100) : 0;
+      return '<li class="k-' + v.krama + '"><div><strong>' + esc(v.name) + '</strong><b>' + (x ? p + '%' : '–') + '</b></div><div class="meter ' + v.krama + '"><i style="--v:' + p + '%"></i></div><small>' + esc(v.desc) + (x ? ' ' + x.made + ' keputusan.' : ' Belum diuji.') + '</small></li>';
+    }).join('') + '</ul>' + (gap ? '<p class="values-sum">Terkuat: <b>' + esc(ranked[0].name) + '</b>. Paling perlu diasah: <b>' + esc(ranked[ranked.length - 1].name) + '</b>.</p>' : '');
+  }
   function reportHtml() {
     var made = state.maxScore > 0;
+    var duels = debateTally();
+    var tally = puzzleTally();
+    var picked = pickTally();
+    var feats = [[tally.seen, 'Teka-teki terpecahkan', tally.solved], [picked.seen, 'Kartu bukti tepat', picked.right], [duels.seen, 'Debat dimenangkan', duels.won]].filter(function (f) { return f[0]; });
+    var stats = { satya: state.satya, adhi: R.adhi(state), wicaksana: state.wicaksana };
     return (made ? markHtml(marks(), 'Nilai sementara') : '<p class="empty">Nilaimu muncul setelah keputusan pertama.</p>') +
-      '<h3 class="group-title">Tiga indikator</h3><div class="stat-cards">' + STAT_INFO.map(function (s) {
-        var v = Math.round(state[s[0]]);
-        var now = statNow(s[0], state[s[0]]);
+      '<h3 class="group-title">Tri Krama Adhyaksa</h3><div class="stat-cards">' + STAT_INFO.map(function (s) {
+        var v = Math.round(stats[s[0]]);
+        var now = statNow(s[0], stats[s[0]]);
         return '<article class="stat-card ' + now[0] + '"><h4>' + STAT_NAMES[s[0]] + '<b>' + v + '</b></h4><div class="meter ' + s[0] + '"><i style="--v:' + v + '%"></i></div>' +
           '<p>' + s[1] + '</p><p class="stat-now">' + now[1] + '</p>' +
           '<dl><dt>Naik bila</dt><dd>' + s[2] + '</dd><dt>Turun bila</dt><dd>' + s[3] + '</dd><dt>Dampak</dt><dd>' + s[4] + '</dd></dl></article>';
-      }).join('') + '</div>' +
+      }).join('') + threatHtml() + '</div>' +
+      valuesHtml() +
+      (feats.length ? '<h3 class="group-title">Ketajamanmu</h3><div class="end-stats">' + feats.map(function (f) { return '<span>' + f[1] + '<strong>' + f[2] + ' / ' + f[0] + '</strong></span>'; }).join('') + '</div>' : '') +
       (made ? '<h3 class="group-title">Ketepatan per saga</h3>' + sagaScoresHtml() : '') +
-      '<p class="empty">Nilai akhir muncul di rapor setiap akhir cerita. Predikat: ' + R.grades.map(function (g) { return g.name + ' (' + g.min + ' ke atas)'; }).join(', ') + '.</p>';
+      '<p class="empty">Nilai akhir muncul di rapor setiap akhir cerita. Predikatnya mengikuti kuadran kinerja pegawai ASN: hasil kerja di atas ekspektasi mulai ' + R.cuts.work[1] + ', perilaku kerja di atas ekspektasi mulai ' + R.cuts.conduct[1] + '. Satya di bawah ' + R.limit.warned + ' selalu berarti perilaku kerja di bawah ekspektasi.</p>';
   }
   // Riwayat punya dua tampilan: bacaan (urut waktu) dan daftar keputusan (terbaru di atas).
   function logHtml() {
@@ -1481,7 +1784,7 @@
     if (logView === 'choices') {
       return head + (total ? '<p class="empty">Salah pilih? Kembali ke salah satu keputusan ini. Semua yang terjadi sesudahnya akan dimainkan ulang.</p>' +
         made.map(function (d, n) {
-          return d ? '<article class="log-pick"><small>' + esc(whereOf(d.ch)) + ' · ' + fmt(d.ch.title) + '</small><p>' + fmt(d.choice.prompt) + '</p><p class="log-mine"><b>Pilihanmu</b>' + fmt(d.opt.label) + '</p>' + (canRewind(n) ? againHtml(n) : '<p class="empty">Bab ini sudah tertutup oleh pilihanmu sebelumnya, jadi keputusannya tidak bisa diulang.</p>') + '</article>' : '';
+          return d ? '<article class="log-pick"><small>' + esc(whereOf(d.ch)) + ' · ' + fmt(d.ch.title) + '</small><p>' + fmt(d.choice.prompt) + '</p><p class="log-mine"><b>Pilihanmu</b>' + fmt(mineOf(n, d)) + '</p>' + (canRewind(n) ? againHtml(n) : '<p class="empty">Bab ini sudah tertutup oleh pilihanmu sebelumnya, jadi keputusannya tidak bisa diulang.</p>') + '</article>' : '';
         }).reverse().join('') : '<p class="empty">Belum ada keputusan yang bisa diulang.</p>');
     }
     return head + (state.log.length ? state.log.map(function (it) {
@@ -1489,6 +1792,8 @@
       return '<div class="log-item is-' + it.k + '"><strong>' + esc(who) + '</strong>' + esc(it.t) + (it.c != null && canRewind(it.c) ? againHtml(it.c) : '') + '</div>';
     }).join('') : '<p class="empty">Riwayat muncul setelah kamu mulai membaca.</p>');
   }
+  // Untuk kartu bukti yang tercatat hanya tingkat hasilnya; nama kartunya dibaca dari state.picks.
+  function mineOf(n, d) { return d.choice.pick && pickNames(d.ch, state.trail[n][1]) || d.opt.label; }
   function againHtml(n) { return '<div class="log-again"><button type="button" data-again="' + n + '">Ulangi dari sini</button></div>'; }
   // Kembali membatalkan bacaan sesudahnya, jadi selalu ditanyakan dulu di tempat.
   function askAgain(btn) {
@@ -1924,7 +2229,7 @@
     if (document.body.dataset.screen !== 'game' || overlayOpen()) return;
     if (e.target && e.target.closest && e.target.closest('input, textarea, select')) return;
     if (state.phase === 'choice' && /^[1-9]$/.test(e.key)) {
-      var btn = els.choice.querySelectorAll('[data-choice]')[parseInt(e.key, 10) - 1];
+      var btn = els.choice.querySelectorAll('[data-choice], [data-card]')[parseInt(e.key, 10) - 1];
       if (btn) { e.preventDefault(); btn.click(); }
       return;
     }

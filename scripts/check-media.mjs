@@ -13,7 +13,7 @@ const D = box.window.VN_DATA;
 const M = box.window.VN_MEDIA;
 const problems = [];
 const used = new Set(['img/latar/judul.webp', 'img/latar/akhir-terang.webp', 'img/latar/akhir-kelam.webp']);
-const use = (url, why) => { used.add(url); if (!fs.existsSync(path.join(ROOT, url))) problems.push(`tidak ada: ${url} (${why})`); };
+const use = (url, why) => { used.add(url); const gap = `tidak ada: ${url} (${why})`; if (!fs.existsSync(path.join(ROOT, url)) && !problems.includes(gap)) problems.push(gap); };
 
 const beatsOf = (c) => [...c.beats, ...c.choices.flatMap((q) => [...(q.lead || []), ...q.options.flatMap((o) => o.react || [])]), ...(c.tail || [])];
 
@@ -34,6 +34,10 @@ M.sagaCover.filter(Boolean).forEach((k) => use(M.sceneUrl(k), 'sampul saga'));
 // Potret mengikuti jabatan dan pakaian di setiap bab; kepala kecil dipakai daftar tokoh dan Pohon Perkara.
 for (const c of D.chapters) {
   for (const k of new Set(['you', ...beatsOf(c).flatMap((b) => [b.who, b.show]).filter((w) => D.cast[w])])) use(M.faceUrl(M.face(k, c)), `tokoh ${k} di bab ${c.id}`);
+  for (const b of beatsOf(c)) for (const k of ['you', b.who, b.show]) if (b.place && (k === 'you' || D.cast[k])) use(M.faceUrl(M.face(k, c, null, b.place)), `tokoh ${k} di bab ${c.id}, ${b.place}`);
+  if (c.debate) for (const k of ['you', c.debate.foe]) for (const q of c.choices.filter((x) => x.debate)) use(M.faceUrl(M.face(k, c, null, q.place)), `pengukur debat bab ${c.id}`);
+  // Kutipan di atas pilihan debat memakai kepala kecil tokoh yang terakhir bicara, kecuali kamu dan lawannya.
+  if (c.debate) for (const b of beatsOf(c)) if (D.cast[b.who] && b.who !== 'you' && b.who !== c.debate.foe) for (const at of ['', ...beatsOf(c).map((x) => x.place).filter(Boolean)]) use(M.thumbUrl(M.face(b.who, c, null, at)), `kutipan debat bab ${c.id}`);
   if (M.face('you', c) === 'you' && !/· Yuana Wira Jaksa ·/.test(c.echelon)) problems.push(`bab ${c.id}: jabatan "${c.echelon}" belum punya potret`);
 }
 for (const [where, b] of [...D.endings.flatMap((e) => e.epilogue.map((x) => [`akhir ${e.id}`, x])), ...D.callbacks.map((x) => ['epilog bersama', x])]) {
@@ -53,10 +57,10 @@ const POST = {
   endah: /^Kepala Kejaksaan Negeri/, 'endah-wakajati': /^Wakil Kepala Kejaksaan Tinggi/, 'endah-2': /^(Mantan )?Kepala Kejaksaan Tinggi/,
   'dimas-capeg': /^Calon Jaksa/, 'dimas-calon': /^Calon Jaksa/, dimas: /^Jaksa Fungsional/, 'dimas-2': /^Jaksa Fungsional/, 'dimas-3': /^Jaksa Fungsional/,
   'dimas-gb': /^Jaksa ·/, 'dimas-4': /^Kepala Subdirektorat/, 'dimas-5': /^Mantan/,
-  maya: /^Kepala Seksi/, 'maya-kasubdit': /^Kepala Subdirektorat/, 'maya-2': /^Direktur/, 'maya-3': /^Direktur/,
+  maya: /^Kepala Seksi/, 'maya-kasubdit': /^(Kepala Subdirektorat|Pelaksana Tugas Direktur)/, 'maya-2': /^Direktur/, 'maya-3': /^Direktur/,
   sari: /^Pengelola Barang Bukti/, 'sari-2': /^Bidang Pemulihan Aset/, reza: /^Kepala Seksi/, 'reza-2': /^Mantan/,
   rusdi: /^Kepala Kejaksaan Negeri/, 'rusdi-2': /^Jaksa Fungsional/, ningsih: /^Kepala Seksi/, 'ningsih-2': /^Kepala Kejaksaan Negeri/,
-  fadli: /^Kepala Seksi/, 'fadli-2': /^Jaksa ·/, andi: /^Jaksa Fungsional/, rosmini: /^Kepala Subbagian Pembinaan/, gunadi: /^Kepala Kejaksaan Tinggi/, meilani: /^Asisten/, yusran: /^Asisten/,
+  fadli: /^Kepala Seksi/, 'fadli-2': /^Jaksa ·/, andi: /^Jaksa Fungsional/, rosmini: /^Kepala Subbagian Pembinaan/, gunadi: /^Kepala Kejaksaan Tinggi/, meilani: /^Asisten/, 'meilani-2': /^Kepala Pusat/, 'meilani-3': /^Jaksa Agung Muda/, irvan: /^Kepala Seksi/, 'irvan-2': /^Kepala Seksi/, hapsoro: /^Jaksa Agung Muda/, yusran: /^Asisten/,
   hasan: /^Jaksa Agung Muda/, johan: /^Wakil Jaksa Agung/, 'johan-tahanan': /^Mantan/, arief: /^Jaksa Agung Republik/, 'arief-sipil': /^Mantan/
 };
 const order = D.chapters.map((c) => c.id);
@@ -80,6 +84,7 @@ for (const [node, k] of Object.entries(M.nodeFace)) {
   if (!D.nodes.some((n) => n.id === node)) problems.push(`simpul "${node}" tidak ada di naskah`);
   if (!D.cast[k]) problems.push(`simpul "${node}" memakai tokoh "${k}" yang tidak ada`);
 }
+for (const c of D.chapters) for (const q of c.choices) for (const x of q.pick ? q.pick.items : []) use(M.clueUrl(x.img), `kartu "${x.name}" di bab ${c.id}`);
 for (const id of Object.keys(D.clues)) { if (!M.clue(id)) problems.push(`bukti ${id} belum punya foto`); else use(M.clueUrl(M.clue(id)), id); }
 
 // Tekstur yang dipanggil langsung dari lembar gaya.

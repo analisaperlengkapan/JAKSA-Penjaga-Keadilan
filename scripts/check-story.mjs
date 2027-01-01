@@ -10,7 +10,7 @@
  *    setiap saga bisa diselesaikan, dan setiap bab serta ending dapat dicapai.
  *    Strategi: terbaik, terburuk, acak, campuran (sebagian besar terbaik,
  *    dengan variasi jejak saga sebelumnya), bertahan (pilihan terburuk yang
- *    tidak langsung mengakhiri cerita), dan integritas rendah.
+ *    tidak langsung mengakhiri cerita), dan Satya rendah.
  *    Galat menggagalkan pemeriksaan; bab/ending yang tidak tercapai hanya
  *    peringatan, kecuali ending cepat.
  *
@@ -138,7 +138,7 @@ puzzles.problems.forEach(problem);
 // beberapa jawaban terbaik tidak dihitung.
 const bias = { n: 0, longest: 0, shortest: 0, ratio: 0 };
 D.chapters.forEach((ch) => ch.choices.forEach((choice) => {
-  if (choice.exhibit) return;
+  if (choice.exhibit || choice.pick) return; // teka-teki dan pilih bukti dijawab dengan kartu, tidak dengan teks pilihan
   const top = Math.max(...choice.options.map((o) => o.points));
   const best = choice.options.filter((o) => o.points === top);
   if (best.length !== 1) return;
@@ -162,13 +162,13 @@ const rankOf = (ch) => ch.echelon || actByNumber.get(ch.act).rank;
 function freshState(saga) {
   return {
     chapter: saga.start, decision: 0, score: 0, maxScore: 0,
-    integrity: saga.stats.integrity, leadership: saga.stats.leadership, threat: saga.stats.threat,
-    flags: new Set(saga.flags || [])
+    satya: saga.stats.satya, wicaksana: saga.stats.wicaksana, threat: saga.stats.threat,
+    flags: new Set(saga.flags || []), trail: []
   };
 }
 function makeCheck(st) {
   const has = (f) => st.flags.has(f);
-  const stat = (k) => (k === 'I' ? st.integrity : k === 'L' ? st.leadership : k === 'T' ? st.threat : k === 'P' ? (st.maxScore ? st.score / st.maxScore : 0) : 0);
+  const stat = (k) => (k === 'S' ? st.satya : k === 'A' ? R.adhi(st) : k === 'W' ? st.wicaksana : k === 'T' ? st.threat : k === 'P' ? (st.maxScore ? st.score / st.maxScore : 0) : 0);
   return function check(c) {
     if (!c) return true;
     if (c.all && !c.all.every(has)) return false;
@@ -188,7 +188,12 @@ function pickEnding(pool, check) {
 const SPECIAL_FLAGS = new Set(D.endings
   .filter((e) => e.pool && e.if && e.if.all && e.if.all.length === 1 && !e.if.any && !e.if.min && !e.if.count)
   .map((e) => e.if.all[0]));
+const MIN_OPTIONS = 3;
 const visitedChapters = new Set();
+// Keputusan yang hanya menampilkan dua pilihan pada suatu jalur. Persimpangan (berkarier terus atau
+// berhenti di sini, selamat atau berakhir) memang bisa hanya punya dua arah.
+const thin = new Map();
+const isFork = (choice) => choice.options.some((o) => o.fin || o.end);
 const reachedEndings = new Map();
 
 // strategy: 'best' | 'worst' | 'random'; carry=false berhenti di akhir saga.
@@ -198,10 +203,12 @@ function play(sagaNum, strategy, { carry = false, rng = Math.random, variant = n
   if (variant) variant.forEach((f) => (f[0] === '-' ? st.flags.delete(f.slice(1)) : st.flags.add(f)));
   const check = makeCheck(st);
   const path = [];
+  let duel = [];
+  let duelStart = 50;
   for (let guard = 0; guard < 5000; guard += 1) {
     const ch = byId.get(st.chapter);
     if (!ch) return { error: `bab ${st.chapter} tidak ada`, path };
-    if (st.decision === 0) { path.push(ch.id); visitedChapters.add(ch.id); }
+    if (st.decision === 0) { duel = []; path.push(ch.id); visitedChapters.add(ch.id); }
     const choices = ch.choices || [];
     let exit;
     if (!choices.length) {
@@ -209,6 +216,10 @@ function play(sagaNum, strategy, { carry = false, rng = Math.random, variant = n
     } else {
       const choice = choices[st.decision];
       const avail = choice.options.filter((o) => check(o.if));
+      if (!choice.pick && !isFork(choice) && avail.length < MIN_OPTIONS) {
+        const key = `bab ${ch.id} keputusan ${st.decision + 1}`;
+        thin.set(key, Math.min(thin.get(key) ?? 9, avail.length));
+      }
       if (!avail.length) return { error: `bab ${ch.id} keputusan ${st.decision + 1}: tidak ada opsi tersedia`, path };
       let opt;
       const survives = (o) => !o.end && !(o.routes || []).some((r) => r.end);
@@ -216,12 +227,12 @@ function play(sagaNum, strategy, { carry = false, rng = Math.random, variant = n
       if (strategy === 'random') opt = avail[Math.floor(rng() * avail.length)];
       else if (strategy === 'mixed' && rng() < 0.25) opt = (safe.length ? safe : avail)[Math.floor(rng() * (safe.length || avail.length))];
       else if (strategy === 'sink') {
-        // Menekan integritas serendah mungkin tanpa langsung mengakhiri cerita
+        // menekan Satya serendah mungkin tanpa langsung mengakhiri cerita
         // dan tanpa mengambil flag yang memicu ending khusus (gugur, kursi tinggi, ...).
         const plain = safe.filter((o) => !(o.flags || []).some((f) => SPECIAL_FLAGS.has(f)));
         const pool = plain.length ? plain : safe.length ? safe : avail;
         const onward = carry ? pool.filter((o) => !o.fin) : pool;
-        opt = (onward.length ? onward : pool).slice().sort((a, b) => (a.integrity || 0) - (b.integrity || 0) || (a.points || 0) - (b.points || 0))[0];
+        opt = (onward.length ? onward : pool).slice().sort((a, b) => (a.satya || 0) - (b.satya || 0) || (a.points || 0) - (b.points || 0))[0];
       } else if (strategy === 'survive') {
         // Pilihan terburuk yang tidak langsung mengakhiri cerita; di akhir saga memilih berhenti.
         const pool = safe.length ? safe : avail;
@@ -232,10 +243,17 @@ function play(sagaNum, strategy, { carry = false, rng = Math.random, variant = n
         opt = sorted[0];
       }
       const best = Math.max(0, ...avail.map((o) => o.points || 0));
+      if (choice.debate && !duel.length) duelStart = R.debateStart(st).value;
+      st.trail.push([ch.id, st.decision, choice.options.indexOf(opt), st.score, st.maxScore]);
       st.score += opt.points || 0;
       st.maxScore += best;
       R.apply(st, opt);
       (opt.flags || []).forEach((f) => st.flags.add(f));
+      if (choice.debate) {
+        duel.push(opt.points || 0);
+        const rounds = choices.filter((c) => c.debate).length;
+        if (duel.length === rounds && R.debate(duel, rounds, duelStart) >= R.debateWin) st.flags.add(ch.debate.flag);
+      }
       const last = st.decision >= choices.length - 1;
       exit = (opt.routes || []).find((r) => check(r.if))
         || (opt.next != null ? { next: opt.next } : opt.end ? { end: opt.end } : opt.fin ? { fin: opt.fin } : null);
@@ -299,23 +317,23 @@ for (const n of sagaNums) {
   if (r.error) problem(`saga ${n} (bertahan): ${r.error}`);
   else summary.push(`Saga ${n} bertahan dengan pilihan terburuk → ${r.ending ? r.ending.id : `lanjut ke Saga ${r.crossed}`}`);
 }
-// Strategi menekan integritas: menguji ending cadangan berintegritas rendah.
+// Strategi menekan Satya: menguji ending cadangan ber-Satya rendah.
 // Bila simulasi sampai di perbatasan saga, ia dianggap berhenti di akhir saga itu.
 for (const n of sagaNums) {
   const r = play(n, 'sink');
-  if (r.error) { problem(`saga ${n} (integritas rendah): ${r.error}`); continue; }
+  if (r.error) { problem(`saga ${n} (Satya rendah): ${r.error}`); continue; }
   let e = r.ending;
   if (!e && pools[`s${n}`]) {
     e = pickEnding(`s${n}`, makeCheck(r.st));
     reachedEndings.set(e.id, (reachedEndings.get(e.id) || 0) + 1);
   }
-  summary.push(`Saga ${n} integritas rendah (I=${r.st.integrity}) → ${e ? e.id : `lanjut ke Saga ${r.crossed}`}`);
+  summary.push(`Saga ${n} Satya rendah (S=${r.st.satya}) → ${e ? e.id : `lanjut ke Saga ${r.crossed}`}`);
 }
-// Integritas yang terus ditekan melewati batas saga berakhir dengan pemberhentian.
+// Satya yang terus ditekan melewati batas saga berakhir dengan pemberhentian.
 for (const n of sagaNums) {
   const r = play(n, 'sink', { carry: true });
-  if (r.error) problem(`saga ${n} (integritas habis): ${r.error}`);
-  else summary.push(`Saga ${n} terus menekan integritas (I=${r.st.integrity}) → ${r.ending.id}, ${r.path.length} bab`);
+  if (r.error) problem(`saga ${n} (Satya habis): ${r.error}`);
+  else summary.push(`Saga ${n} terus menekan Satya (S=${r.st.satya}) → ${r.ending.id}, ${r.path.length} bab`);
 }
 // Permainan penuh dari Saga I sampai akhir final.
 const full = play(sagaNums[0], 'best', { carry: true });
@@ -411,10 +429,10 @@ D.chapters.forEach((ch) => allBeats(ch).forEach((b) => {
   if (b.who === 'narrator' && SPOKEN.test(b.text) && !YOURS.test(b.text)) problem(`bab ${ch.id}: ucapan orang di dalam narasi, jadikan dialog tokoh · ${b.text.slice(0, 80)}`);
 }));
 
-// Ketiga indikator harus bisa naik dan turun di setiap saga.
+// Satya, Wicaksana, dan Ancaman harus bisa naik dan turun di setiap saga. Adhi dihitung dari poin.
 D.sagas.forEach((sg) => {
   const opts = D.chapters.filter((c) => c.saga === sg.number).flatMap((c) => c.choices.flatMap((q) => q.options));
-  [['integrity', 'integritas'], ['leadership', 'kepemimpinan'], ['threat', 'ancaman']].forEach(([key, name]) => {
+  [['satya', 'Satya'], ['wicaksana', 'Wicaksana'], ['threat', 'Ancaman']].forEach(([key, name]) => {
     const up = opts.filter((o) => o[key] > 0).length;
     const down = opts.filter((o) => o[key] < 0).length;
     if (up < 5 || down < 5) problem(`saga ${sg.number}: ${name} naik di ${up} pilihan dan turun di ${down}, masing-masing minimal 5`);
@@ -474,6 +492,7 @@ if (!D.glossary.some((g) => g.from < 1200)) problem('glosarium: tidak ada istila
 /* ---------- laporan ---------- */
 console.log(`Cerita: ${D.sagas.length} saga · ${D.chapters.length} bab · ${D.endings.length} ending · ${RUNS} simulasi acak per saga`);
 summary.forEach((s) => console.log(`  ${s}`));
+for (const [key, n] of [...thin].sort()) problem(`${key}: ada jalur yang hanya menampilkan ${n} pilihan, padahal minimal ${MIN_OPTIONS}`);
 console.log(`Bab terkunjungi: ${visitedChapters.size}/${D.chapters.length} · ending tercapai: ${reachedEndings.size}/${D.endings.length}`);
 console.log(`Teka-teki: ${puzzles.count} dihitung ulang · jawaban terbaik paling panjang ${share('longest')}%, paling pendek ${share('shortest')}%, rasio ${meanRatio.toFixed(2)}`);
 warnings.forEach((w) => console.log(`PERINGATAN ${w}`));

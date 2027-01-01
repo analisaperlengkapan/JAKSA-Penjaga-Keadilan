@@ -1,5 +1,5 @@
 // =====================================================================
-// SAGA IV · DAHAN — bagian A (Akta 17–18)
+// SAGA IV · DAHAN — bagian A (Akta 20–21)
 // Gedung Bundar: tanah urug yang ternyata bijih, menteri, dan sahabat.
 // =====================================================================
 
@@ -16,12 +16,12 @@ nita | Nita Anggara | NA | Istri Dimas Anggara | Istri Dimas | #6f8fa3 | hijab |
 
 @@SAGA 4 | Dahan | Sangat Sulit | Kejaksaan Agung, Gedung Bundar. Perkara di sini berukuran negara, dan setiap langkahmu ditonton orang yang belum pernah kamu temui. Di dahan, angin bertiup dari segala arah.
 @start 4101
-@stats I=78 L=62 T=37
+@stats S=78 W=62 T=37
 @flags b_akta_berkah b_merpati_jejak wibisono_disidik bagas_pulih b_email_kael b_saham_snp b_bw_baskara b_tunas_jaringan kael_dpo baskara_dicatat b_server_kilat b_usb_endah usb_sah b_jalan_merdeka b_peta_tunas galang_bersaksi rute_bocor_jakarta b_dvi_ragu dvi_dicatat pemuda_bebas gubernur_tersangka_sah endah_dipercaya b_hgu_kemuning hgu_diperiksa darmi_dimaafkan pilkada_bersih aldo_saksi b_pkdd_kemuning pkdd_dilaporkan serah_terima_rapi rentut_objektif b_corvin_custody b_garda_corvin corvin_dicatat kalapas_disidik kripto_dibekukan dodi_selamat kobra_dilindungi b_rekening_diam abk_diselamatkan b_kapal_sama b_sandi_aswas b_lelang_atur b_jaminan_tunas b_pelat_lintang yusran_diproses kapal_nelayan surat_kapal b_jam_galang
 
 // ---------------------------------------------------------------------
-@@ACT 17 | Gedung Bundar | Dua koma empat juta ton "tanah urug" | Direktur Penyidikan · Muda Pati Jaksa · Kejaksaan Agung
-@promote Jaksa Agung mendefinitifkanmu sebagai Kepala Kejaksaan Tinggi Nusa Karya selama perkara Gubernur berjalan. Lima bulan kemudian kamu ditarik ke Gedung Bundar sebagai Direktur Penyidikan pada Jaksa Agung Muda Bidang Tindak Pidana Khusus. Dari memimpin satu provinsi ke menyidik perkara seluruh negeri.
+@@ACT 20 | Gedung Bundar | Dua koma empat juta ton "tanah urug" | Direktur Penyidikan · Muda Pati Jaksa · Kejaksaan Agung
+@promote Mutasi setingkat: perkara Gubernur sudah diputus di tingkat pertama, dan setelah delapan bulan sebagai Kepala Kejaksaan Tinggi Nusa Karya kamu ditarik ke Gedung Bundar sebagai Direktur Penyidikan pada Jaksa Agung Muda Bidang Tindak Pidana Khusus. Dari memimpin satu provinsi ke menyidik perkara seluruh negeri.
 @jenjang dirdik
 // ---------------------------------------------------------------------
 
@@ -40,7 +40,7 @@ nita | Nita Anggara | NA | Istri Dimas Anggara | Istri Dimas | #6f8fa3 | hijab |
 
 === 4101 | Gedung Bundar
 @place Kejaksaan Agung · Gedung Bundar · Ruang Direktur Penyidikan
-@time Tahun 11 · Bulan ke-2
+@time Tahun 16 · Bulan ke-2
 @bg agung
 @focus Penyidikan tindak pidana korupsi tingkat nasional dan menyusun tim yang dapat dipercaya.
 @note Gedung Bundar adalah markas Jaksa Agung Muda Tindak Pidana Khusus. Sebuah paket pengaduan dari dalam kementerian melaporkan ekspor "tanah urug" dalam jumlah yang mustahil.
@@ -57,19 +57,19 @@ narrator @andi: Di ujung lorong seseorang berdiri terlalu cepat sampai kursinya 
 andi: Saya lulus seleksi penyidik tahun lalu, Pak Direktur. Ruangan saya tidak ada jendelanya. (membetulkan kursinya) Saya senang sekali di sini.
 narrator [?corvin_dicatat]: Di antara berkas warisan di lemari Direktorat ada memo yang kamu kirim sebulan lalu sebagai Kajati Nusa Karya: permintaan bantuan hukum ke Saint Corvin tentang Corvin Digital Custody. Kini memo itu menunggu di meja penerimanya sendiri. Kamu.
 narrator: Di mejamu, paket pengaduan tanpa nama dari dalam Kementerian Mineral dan Hilirisasi: daftar ekspor "tanah urug" dua koma empat juta ton dalam setahun. Tanah urug, untuk menimbun pantai negara lain.
-? Bagaimana kamu menyusun tim penyidikan?
-* [10 i+2 l+3 t-1 +tim_divetting] Padukan usulan Dimas dengan jaksa pilihanmu sendiri, dan catat setiap akses ke berkasnya.
+? {B} Bagaimana kamu menyusun tim penyidikan?
+* [10 w+2 t-1 +tim_divetting] Padukan usulan Dimas dengan jaksa pilihanmu sendiri, dan catat setiap akses ke berkasnya.
 > Dimas mengangguk, tetapi matanya berhenti di tiga nama yang tidak ia usulkan. "Bijak, Direktur. Selalu bijak." Sistem akses berkas mulai mencatat setiap pembukaan dokumen.
 ! Penyusunan tim penyidikan perkara besar perlu mempertimbangkan integritas, kompetensi, dan pengamanan informasi. Akses berbasis peran membantu menelusuri kebocoran.
 < you: Empat dari daftarmu, tiga dari daftar saya, dan siapa pun yang membuka berkas, namanya tercatat. Termasuk saya.
 < dimas: Termasuk saya?
 < you: Termasuk kita.
-* [5 l+1] Percayakan sepenuhnya pada tim Dimas. Ia sahabatmu sejak diklat, dan ia sudah tiga tahun mengenal gedung ini.
+* [5 w+1] Percayakan sepenuhnya pada tim Dimas. Ia sahabatmu sejak diklat, dan ia sudah tiga tahun mengenal gedung ini.
 > Tim Dimas bekerja cepat dan kompak. Mereka juga saling menutupi kesalahan dengan sangat kompak.
 ! Kepercayaan pribadi penting, tetapi pengamanan informasi dalam perkara besar tidak boleh bergantung pada hubungan personal saja.
 < you: Kalau kamu yang memilih, saya tidak perlu memeriksa lagi.
 < narrator: Dimas membuka mulut, seperti hendak membantah, lalu menutupnya kembali.
-* [2 i-1 l-3] Minta Wakil Jaksa Agung memilihkan tim. Ia paling tahu orang-orang di gedung ini, dan dukungannya akan berguna.
+* [2 s-1 w-1] Minta Wakil Jaksa Agung memilihkan tim. Ia paling tahu orang-orang di gedung ini, dan dukungannya akan berguna.
 > Johan mengirim daftar dalam satu jam. Semua namanya orang yang berutang budi kepadanya.
 ! Penyidik dalam perkara besar dipilih melalui mekanisme organisasi, bukan rekomendasi pribadi pejabat yang mungkin punya kepentingan.
 < johan @telepon: Tepat sekali Anda menghubungi saya. Justru itu gunanya wakil.
@@ -77,10 +77,10 @@ hasan: Boleh saya beri nasihat yang tidak ada di buku? Di gedung ini lorongnya m
 
 === 4102 | Tanah Urug
 @place Gedung Bundar · Ruang Analisis
-@time Tahun 11 · Bulan ke-3
+@time Tahun 17 · Bulan ke-3
 @bg server
 @focus Analisis data perdagangan lintas negara untuk membuktikan penyelundupan dan korupsi.
-@note Dokumen ekspor menyebut "tanah urug". Ekspor bijih nikel mentah dilarang sesuai kebijakan hilirisasi. Data negara tujuan mungkin bercerita lain.
+@note Setahun pertama di Gedung Bundar habis untuk mengumpulkan dokumen ekspor dari empat pelabuhan. Semuanya menyebut "tanah urug". Ekspor bijih nikel mentah dilarang sesuai kebijakan hilirisasi. Data negara tujuan mungkin bercerita lain.
 @puzzle Bagaimana membuktikan bahwa "tanah urug" itu sebenarnya bijih nikel?
 narrator @ratna: Ratna, kini Direktur Analisis dan Pemeriksaan II di PPATK, duduk di ruang analisis dengan dua laptop terbuka dan termos teh manis.
 ratna: Data ekspor kita: dua koma empat juta ton tanah urug ke Republik Sorin, nilai sangat murah. Sekarang lihat data impor Sorin dari basis data perdagangan internasional.
@@ -90,8 +90,8 @@ you: Jadi ada kapal yang berangkat membawa tanah, lalu tiba membawa nikel.
 ratna: Laut memang ajaib, Pak Direktur. Saya cuma heran keajaibannya selalu punya nomor rekening.
 dimas: Eksportirnya PT Gunung Lintang Mineral. Rekomendasi ekspornya diteken Dirjen Hendarto.
 narrator @dimas: Dimas menyerahkan berkas, lalu keluar untuk menerima telepon. Lewat kaca pintu, kamu melihatnya bicara pelan dengan tangan menutup mulut.
-? Satu muatan, dua nama, selisih enam triliun. Apa langkah pertamamu?
-* [10 i+2 l+1 t+5 +b_mirror_data +b_rekom_hendarto +ekspor_disidik] Naikkan ke penyidikan dari data cermin itu, minta Bea Cukai mencegat pengiriman berikutnya, dan uji contoh muatannya di laboratorium.
+? {D} Satu muatan, dua nama, selisih enam triliun. Apa langkah pertamamu?
+* [10 t+5 +b_mirror_data +b_rekom_hendarto +ekspor_disidik] Naikkan ke penyidikan dari data cermin itu, minta Bea Cukai mencegat pengiriman berikutnya, dan uji contoh muatannya di laboratorium.
 > Bea Cukai merespons dalam dua hari: satu kapal pengangkut "tanah urug" akan berlayar dari pelabuhan muat di timur pekan depan.
 ! Ekspor barang dengan pemberitahuan palsu dapat dipidana menurut UU Kepabeanan. Bila disertai suap kepada pejabat penerbit rekomendasi, perbuatan itu juga korupsi.
 < you: Dua dokumen negara, dua-duanya resmi, dan salah satunya pasti bohong. Kita tidak perlu menunggu pengakuan siapa pun. Kita cuma perlu satu sekop dan satu laboratorium.
@@ -99,11 +99,15 @@ narrator @dimas: Dimas menyerahkan berkas, lalu keluar untuk menerima telepon. L
 > Permintaan dikirim lewat otoritas pusat. Jawaban diperkirakan delapan bulan lagi. Kapal-kapal tetap berlayar setiap bulan.
 ! Bantuan timbal balik penting untuk bukti resmi dari luar negeri, tetapi penyidikan dapat dimulai dengan data yang sudah tersedia sambil menunggu.
 < ratna: Delapan bulan itu tiga puluh dua kapal, Pak.
+* [6 baru +b_rekom_hendarto +ekspor_disidik] Mulai dari orangnya: panggil Dirjen Hendarto, dan minta ia menjelaskan rekomendasi yang ia teken.
+> Hendarto datang membawa tiga staf ahli dan satu map tebal berisi peraturan. Dua hari sesudah pemeriksaannya, jadwal kapal pekan depan dibatalkan "karena cuaca".
+! Memeriksa pejabat penerbit rekomendasi memang perlu. Bila dilakukan lebih dulu, pemeriksaannya memberi tahu pihak lain bahwa muatannya sedang dicari.
+< ratna: Cuacanya cerah sepanjang minggu, Pak Direktur. Saya sudah cek.
 @place Gedung Bundar · Ruang Direktur Penyidikan
 @time Lewat tengah malam
 narrator: Telepon dari Bea Cukai masuk tengah malam. Kapal yang sama, pelabuhan muat yang sama, manifes yang sama. Berangkat Selasa.
-? Bea Cukai menawarkan pencegatan kapal MV Lintang Timur di Selat Damar.
-* [10 i+1 l+1 ->4151] Dukung, dengan jaksa penyidik ikut di kapal untuk menjaga keabsahan penyitaan dan contoh muatannya.
+? {B} Bea Cukai menawarkan pencegatan kapal MV Lintang Timur di Selat Damar.
+* [10 ->4151] Dukung, dengan jaksa penyidik ikut di kapal untuk menjaga keabsahan penyitaan dan contoh muatannya.
 > Kamu menandatangani surat penugasan untuk dua jaksa penyidik, Andi dan seorang rekannya. Pada konsep pertama ada nama ketiga, namamu sendiri. Kamu mencoretnya sebelum surat itu diketik.
 ! Penindakan di laut dilakukan oleh instansi yang berwenang. Kehadiran penyidik membantu memastikan bukti yang disita dapat dipakai dalam perkara korupsi.
 < ibu @telepon: Kamu naik kapal lagi?
@@ -115,12 +119,16 @@ narrator: Telepon dari Bea Cukai masuk tengah malam. Kapal yang sama, pelabuhan 
 ! Koordinasi antarinstansi yang erat membantu menyambungkan bukti penyelundupan dengan bukti korupsi.
 < you: Serahkan pada yang ahlinya.
 < ratna @telepon: Yang ahli di laut banyak. Yang tahu harus bertanya apa kepada mualimnya, itu yang sedikit.
+* [6 baru] Minta kapal itu dibiarkan lewat, tetapi dibuntuti sampai pelabuhan tujuan di Sorin.
+> Kapal itu dibuntuti sampai batas perairan, lalu lampunya padam. Otoritas Sorin menjawab suratmu sebulan kemudian: muatannya sudah dibongkar, dilebur, dan dijual.
+! Pembuntutan melewati batas negara memerlukan kesepakatan dengan negara tujuan. Muatan yang masih di perairan sendiri lebih mudah disita dan diuji.
+< ratna @telepon: Di laut lepas kita cuma boleh melambaikan tangan, Pak.
 
 === 4151 | Selat Damar
 @branch 4102
 @next 4103
 @place Siaran Langsung · Selat Damar · Kapal Patroli Bea Cukai
-@time Tahun 11 · Bulan ke-3 · 03.20
+@time Tahun 17 · Bulan ke-3 · 03.20
 @bg sea
 @focus Penindakan di laut yang dikendalikan dari jauh, pengambilan contoh muatan, dan keterangan awak kapal.
 @note Kapal patroli mencegat MV Lintang Timur. Andi dan seorang rekannya ikut di kapal; kamu mengikuti dari Gedung Bundar. Manifes menyebut tanah urug. Nakhoda menolak membuka palka tanpa izin pemilik kapal.
@@ -135,8 +143,8 @@ narrator: Andi menunjukkan surat perintah. Palka dibuka. Di bawah lampu sorot, g
 andi @layar: Tanah urug biasanya tidak berkilat, Kapten.
 nakhoda @layar: (melihat ke arah lain) Tanah Indonesia memang subur, Pak.
 andi @layar: (rambutnya basah, suaranya harus mengalahkan angin) Ombaknya naik, Pak Direktur. Memeriksa semuanya di sini butuh empat jam. Rekan saya sudah muntah tiga kali. Kami ikut keputusan Bapak.
-? Empat jam di laut yang sedang naik, dengan dua orangmu di atasnya. Bagaimana bukti di kapal itu diamankan?
-* [10 i+2 +b_kapal_lintang +awak_bersaksi] Selama kapten patroli menyatakan aman, segel contoh muatan dengan berita acara, periksa awak secara terpisah, dan sita log komunikasinya.
+? {K} Empat jam di laut yang sedang naik, dengan dua orangmu di atasnya. Bagaimana bukti di kapal itu diamankan?
+* [10 w+2 +b_kapal_lintang +awak_bersaksi] Selama kapten patroli menyatakan aman, segel contoh muatan dengan berita acara, periksa awak secara terpisah, dan sita log komunikasinya.
 > Andi pulang dengan enam jahitan di alis karena terbentur pintu palka. Ia mengirimi kamu fotonya dengan keterangan: "Contohnya utuh, Pak." Laboratorium mengonfirmasi kadar nikel 1,9 persen. Seorang mualim muda, diperiksa terpisah, menyebut manifes diganti di pelabuhan muat atas perintah "orang Jakarta dari Gunung Lintang".
 ! Contoh barang bukti harus diambil dan disegel dengan prosedur agar hasil laboratorium dapat dipertanggungjawabkan. Pemeriksaan awak secara terpisah mencegah keterangan diseragamkan.
 < you: Tanya kapten patrolinya dulu. Kalau ia bilang aman, segel tiga contoh: satu untuk kita, satu untuk mereka, satu untuk hakim. Awaknya periksa satu-satu, jauh dari nakhoda, mulai dari yang paling muda. Yang paling muda biasanya belum hafal bohongnya.
@@ -145,12 +153,16 @@ andi @layar: (rambutnya basah, suaranya harus mengalahkan angin) Ombaknya naik, 
 ! Pengamanan bukti di tempat penindakan mencegah bukti berubah atau hilang selama pemindahan.
 < you: Kita tarik saja ke pelabuhan. Laut begini orang tidak bisa berpikir.
 < andi @layar: Dua hari perjalanan, Pak. Mereka semua sekamar.
+* [3 w-3 t+5 baru +b_kapal_lintang] Perintahkan semuanya diperiksa malam ini sampai tuntas, berapa pun tinggi ombaknya. Kesempatan ini tidak datang dua kali.
+> Semuanya diperiksa. Pada jam ketiga rekan Andi jatuh dari tangga palka dan patah pergelangan tangan. Contoh muatannya tercecer, dan berita acaranya basah separuh.
+! Keselamatan petugas diputuskan oleh kapten di lapangan. Bukti yang diambil dalam keadaan berbahaya mudah rusak, dan yang mengambilnya bisa celaka.
+< andi @layar: Siap, Pak. (lama tidak terdengar apa-apa selain angin) Siap.
 @time Menjelang subuh
 narrator: Mualim muda itu umurnya dua puluh tiga, kata Andi di telepon. Ia muntah dulu sebelum bicara, dan bukan karena ombak. Ia menanyakan apakah orang yang menyebut nama perusahaannya masih bisa melaut. Andi belum menjawab. Ia bertanya kepadamu, dan kamu juga belum.
 
 === 4103 | Berkas Biru dari Hadi
 @place Gedung Bundar · Ruang Tamu Direktur
-@time Tahun 11 · Bulan ke-4
+@time Tahun 17 · Bulan ke-4
 @bg agung
 @focus Menilai bukti dari pihak berkepentingan dan mengenali pola penggunaan penegak hukum sebagai alat persaingan.
 @note Hadi Prasetyo datang atas nama Baskara Wiratama dengan berkas lengkap tentang PT Gunung Lintang dan aliran dana ke Menteri Iskandar Mulya, menteri yang menolak izin smelter baru Wiratama.
@@ -165,18 +177,18 @@ hadi: Rahasia jabatan. Anda pernah menggugurkan alasan itu di depan seorang nota
 narrator: Kamu membuka catatan lamamu. Darsa jatuh, truk Wiratama tetap jalan. Bupati jatuh, Wiratama meresmikan pabrik. Gubernur jatuh, Wiratama memenangkan tender provinsi. Setiap kali, sebuah map biru.
 hadi: Saya ajukan satu pertanyaan jujur, dan setelah ini saya kembali menjadi pengacara. Kalau sebuah bukti asli, dan orangnya memang bersalah, apa bedanya siapa yang mengirim?
 narrator: Pertanyaannya bagus. Kamu sudah memikirkannya sejak Tanjung Sela, dan sampai sekarang jawabanmu selalu terdengar lebih lemah daripada pertanyaannya.
-? Bagaimana kamu menanggapi berkas biru itu?
-* [10 i+3 +b_pola_baskara +berkas_diuji] Terima dengan berita acara, uji sendiri setiap dokumennya, dan telusuri juga ekspor Wiratama yang tidak ia sebut.
+? {A} Bagaimana kamu menanggapi berkas biru itu?
+* [10 s+2 +b_pola_baskara +berkas_diuji] Terima dengan berita acara, uji sendiri setiap dokumennya, dan telusuri juga ekspor Wiratama yang tidak ia sebut.
 > Hadi membaca tanda terima yang kamu tanda tangani, lalu berhenti di kalimat terakhir: "dan dilakukan penelusuran terhadap pihak pemberi informasi." "Anda tidak pernah berubah, Pak Direktur," katanya, setengah kecewa, setengah kagum.
 ! Bukti dinilai dari keaslian dan relevansinya. Namun penegak hukum perlu waspada bila dijadikan alat persaingan, dan tidak boleh memilih sasaran hanya dari bukti yang disodorkan satu pihak.
 < you: Bedanya, Pak Hadi, saya jadi tahu ke arah mana saya sedang didorong. Map ini saya terima. Dorongannya saya catat.
-* [5 +berkas_diuji] Terima dan uji berkasnya. Siapa pun pemberinya dan apa pun maksudnya, Gunung Lintang tetap harus diperiksa.
+* [5 w+1 +berkas_diuji] Terima dan uji berkasnya. Siapa pun pemberinya dan apa pun maksudnya, Gunung Lintang tetap harus diperiksa.
 > Dokumen-dokumen itu terbukti asli. Penyidikan Gunung Lintang menguat. Wiratama tidak disebut sama sekali dalam telaahanmu.
 ! Menguji bukti itu benar. Tetapi mengabaikan motif pemberi bukti dapat membuat penegakan hukum menjadi selektif tanpa disadari.
 < hadi: Tidak bertanya apa-apa tentang pengirimnya?
 < you: Tidak perlu. Buktinya asli.
 < hadi: Benar. Sayang sekali Anda benar.
-* [1 i-3 l-1] Tolak berkas itu. Apa pun yang datang dari Baskara pasti tercemar, dan menerimanya berarti berutang kepadanya.
+* [1] Tolak berkas itu. Apa pun yang datang dari Baskara pasti tercemar, dan menerimanya berarti berutang kepadanya.
 > Hadi membawa map birunya pulang. Seminggu kemudian, isinya muncul di sebuah media daring, dan kamu dituduh "melindungi Gunung Lintang".
 ! Bukti yang relevan tidak otomatis tercemar karena asal pemberinya. Menolaknya tanpa menguji bisa menghilangkan bukti dan menimbulkan kecurigaan.
 < you: Bawa pulang, Pak Hadi.
@@ -186,7 +198,7 @@ narrator @dimas: Dimas sedang menunggu di lorong ketika Hadi keluar. Mereka bers
 
 === 4104 | Lemari yang Sudah Kosong
 @place Siaran Langsung · Kementerian Mineral dan Hilirisasi · Ruang Dirjen
-@time Tahun 11 · Bulan ke-5 · 07.00
+@time Tahun 17 · Bulan ke-5 · 07.00
 @bg hq
 @focus Kebocoran informasi di internal penegak hukum dan jalur pengawasan.
 @note Andi memimpin penggeledahan ruang Dirjen Hendarto, dan menemukan lemari kosong dan komputer yang baru diformat. Log sistem perkara menunjukkan berkas rencana penggeledahan dibuka dari akun Dimas pukul 23.10 malam sebelumnya.
@@ -208,18 +220,18 @@ you: Demamnya berapa?
 dimas: Tiga puluh sembilan.
 you: Tadi malam, jam sebelas lewat sepuluh, kamu di rumah atau di sini?
 narrator @dimas: Dimas menjawab setelah jeda yang pendek sekali. Orang lain tidak akan mendengar jeda itu. Kamu sudah mengenalnya sejak ia masih gugup mengangkat tangan di kelas.
-? Baris kuning itu bernama sahabatmu. Apa nasib log itu malam ini?
-* [10 i+3 l+1 t-2 +b_log_akses +pengawasan_dimas] Laporkan ke JAM Pengawasan beserta log semua akun, termasuk akunmu, tanpa menuduh siapa pun.
+? {A} Baris kuning itu bernama sahabatmu. Apa nasib log itu malam ini?
+* [10 s+4 w+1 t-2 +b_log_akses +pengawasan_dimas] Laporkan ke JAM Pengawasan beserta log semua akun, termasuk akunmu, tanpa menuduh siapa pun.
 > Laporanmu memuat sebelas akun yang membuka berkas itu. Dimas membacanya di mejanya, lalu menatapmu lama dari seberang ruangan. Ia tidak marah. Itu yang paling menakutkan.
 ! Dugaan pelanggaran aparat diperiksa oleh bidang pengawasan. Menyertakan semua data, termasuk akun sendiri, menjaga objektivitas pemeriksaan.
 < you: Saya kirim semua akun, Dim. Sebelas nama. Nama saya di nomor satu.
 < dimas: Kamu tidak perlu menjelaskan.
 < you: Saya tidak sedang menjelaskan. Saya sedang memberi tahu.
-* [5 +b_log_akses] Bicara empat mata dengan Dimas dulu. Ia sahabatmu, dan seorang sahabat berhak menjelaskan sebelum namanya tercatat.
+* [5 s-1 w+1 +b_log_akses] Bicara empat mata dengan Dimas dulu. Ia sahabatmu, dan seorang sahabat berhak menjelaskan sebelum namanya tercatat.
 > Dimas menjelaskan dengan panjang dan masuk akal. Kamu ingin percaya. Kamu menyimpan log itu di laci dan tidak melaporkannya.
 ! Memberi kesempatan menjelaskan itu manusiawi, tetapi dugaan kebocoran dalam perkara besar wajib diproses melalui jalur pengawasan.
 < you: Kita minum teh dulu. Berdua. Seperti dulu.
-* [1 i-2 t+5 l-4] Hapus baris log itu. Dimas tidak mungkin berkhianat, dan tim tidak boleh pecah karena satu baris jam dua pagi.
+* [1 s-6 w+1 t+5] Hapus baris log itu. Dimas tidak mungkin berkhianat, dan tim tidak boleh pecah karena satu baris pukul sebelas malam.
 > Staf TI menatapmu ragu, lalu menghapusnya. Tetapi sistem punya cadangan, dan cadangan itu kelak dibaca orang lain.
 ! Menghapus catatan sistem untuk melindungi seseorang adalah menghilangkan bukti dan dapat menjadi perintangan penyidikan.
 < you: Itu cuma satu baris. Hapus.
@@ -229,7 +241,7 @@ narrator @-: Malamnya kamu membuka laci dan menemukan gambar Alya: kamu, dengan 
 
 === 4105 | Menteri di Layar Kaca
 @place Gedung Bundar · Ruang Pemeriksaan Lantai Dua
-@time Tahun 11 · Bulan ke-6
+@time Tahun 17 · Bulan ke-6
 @bg agung
 @focus Memeriksa menteri sebagai saksi dan menyikapi serangan opini publik.
 @note Dirjen Hendarto ditahan. Andi memeriksa pemilik Gunung Lintang, Daniel Lintang. Keterangannya dan bukti aliran dana menyeret Menteri Iskandar Mulya. Menteri menggelar konferensi pers menyebut penyidikan sebagai "pesanan mafia tambang".
@@ -240,43 +252,47 @@ iskandar @layar: (di televisi) Saya menolak izin smelter konglomerat tertentu ti
 narrator @lintang: Tiga jam pertama Andi yang bertanya. Pada jam keempat Lintang menolak menjawab lagi sebelum bertemu orang yang menandatangani surat panggilannya. Kamu turun dua lantai dan duduk di kursi yang dikosongkan Andi.
 you: Boleh saya bertanya, Pak Lintang? Kalau Wiratama melakukan hal yang sama, apakah Anda merasa lebih bersih?
 lintang: Tidak. Saya merasa lebih bodoh. Mereka membayar orang yang benar.
-narrator @lintang: Ia tidak salah tentang siapa yang diuntungkan. Ia hanya salah tentang dirinya sendiri: rekening istrinya menerima transfer dari perusahaan konsultan milik Daniel Lintang, tiga belas kali.
 lintang: Saya dijebak, Pak Direktur. Semua orang di industri tahu Wiratama ingin kami mati. Kenapa hanya kami yang diperiksa?
 you [?berkas_diuji]: Dokumen yang menjerat Anda asli semua, Pak Lintang. Tim saya yang mengujinya. Saya juga sedang menguji siapa yang mengirimnya.
 iskandar @layar: (di televisi, lebih pelan) Saya akan jawab semuanya di pengadilan. Tapi ingat kata saya: yang menebang pohon ini tidak sedang membersihkan hutan. Ia sedang butuh kayu.
-? Seorang menteri di layar kaca, seorang pengusaha di ruang pemeriksaan, dan satu pihak yang diam-diam diuntungkan. Ke mana penyidikan diarahkan?
-* [10 i+2 l+2 t+5 ?b_pola_baskara +menteri_diperiksa +wiratama_ditelusuri] Panggil Menteri sebagai saksi tanpa perlakuan khusus, dan perkuat penelusuran ekspor Wiratama agar tidak tebang pilih.
+narrator @iskandar @layar: Menteri itu tidak salah tentang siapa yang diuntungkan. Ia hanya salah tentang dirinya sendiri: rekening istrinya menerima transfer dari perusahaan konsultan milik Daniel Lintang, tiga belas kali.
+? {L} Seorang menteri di layar kaca, seorang pengusaha di ruang pemeriksaan, dan satu pihak yang diam-diam diuntungkan. Ke mana penyidikan diarahkan?
+* [10 s+2 t+5 ?b_pola_baskara +menteri_diperiksa +wiratama_ditelusuri] Panggil Menteri sebagai saksi tanpa perlakuan khusus, dan perkuat penelusuran ekspor Wiratama agar tidak tebang pilih.
 > Menteri Iskandar datang dengan dua puluh wartawan di belakangnya, lalu pulang lewat pintu belakang. Di saat yang sama, tim kecilmu menemukan sesuatu: kapal-kapal Wiratama juga berlayar ke Sorin, dengan manifes "pasir kuarsa".
 ! Pemeriksaan pejabat negara sebagai saksi tidak memerlukan izin khusus. Penegakan hukum yang adil memeriksa semua pihak yang patut diduga, bukan hanya yang dilaporkan pesaingnya.
 < you: Menteri itu benar soal satu hal, jadi kita kerjakan juga bagian yang itu. Setengah tim tetap di sini. Setengahnya lagi cari kapal yang manifesnya terlalu sopan.
-* [6 i+1 +menteri_diperiksa] Panggil Menteri sebagai saksi, dan fokuskan seluruh tim pada bukti Gunung Lintang yang sudah hampir utuh.
+* [6 s+1 +menteri_diperiksa] Panggil Menteri sebagai saksi, dan fokuskan seluruh tim pada bukti Gunung Lintang yang sudah hampir utuh.
 > Menteri diperiksa sepuluh jam. Lintang dan Hendarto ditetapkan tersangka. Di luar gedung, papan reklame Wiratama Group berbunyi: "Bersih Itu Kuat."
 ! Fokus pada bukti yang kuat itu benar, tetapi tuduhan selektivitas perlu dijawab dengan pemeriksaan menyeluruh.
 < you: Selesaikan yang di depan mata dulu.
 < dimas: (cepat) Setuju. Wiratama bisa tahun depan.
-* [2 i-2 l-3 +menteri_dilindungi] Tunda pemeriksaan Menteri sampai situasi politik tenang. Penyidikan yang dituduh pesanan akan sulit dipercaya siapa pun.
+* [2 s-3 +menteri_dilindungi] Tunda pemeriksaan Menteri sampai situasi politik tenang. Penyidikan yang dituduh pesanan akan sulit dipercaya siapa pun.
 > Penundaan itu bocor ke media sebagai "Kejaksaan takut pada menteri". Di Gedung Bundar, jaksa-jaksa mulai bertanya siapa yang meneleponmu.
 ! Pertimbangan politik tidak boleh menunda pemeriksaan saksi yang diperlukan. Independensi penuntutan adalah prinsip kejaksaan.
 < hasan: Situasi politik tidak pernah tenang, Direktur. Saya sudah menunggunya sejak tahun pertama saya jadi jaksa.
+* [4 baru +menteri_diperiksa] Tetapkan Menteri sebagai tersangka hari ini juga. Tiga belas kali transfer ke rekening istrinya sudah lebih dari cukup.
+> Praperadilan membatalkannya dalam dua minggu: ia belum pernah diperiksa sebagai calon tersangka. Kamu mengulang semuanya dari surat panggilan pertama. Televisi menayangkan kedua kalinya dengan lebih gembira.
+! Penetapan tersangka memerlukan dua alat bukti yang sah dan pemeriksaan lebih dulu. Mendahuluinya memberi pihak lain kemenangan yang seharusnya tidak ada.
+< hasan: Kamu benar tentang orangnya, Direktur. Hakimnya benar tentang tanggalnya.
 narrator: Kasubdit itu membawa tiga lembar perhitungan, empat puluh satu triliun, dan mata yang berbinar. Kamu mengenali binar itu. Kamu dulu juga jatuh cinta pada angka besar.
-? Sebelum berkas Gunung Lintang dilimpahkan, ahli lingkungan menghitung kerusakan hutan dan pesisir di wilayah tambangnya: empat puluh satu triliun rupiah. Seorang Kasubdit ingin seluruhnya dimasukkan sebagai kerugian keuangan negara dalam dakwaan korupsi.
-* [10 i+1 l+2] Pilah. Dakwaan korupsi memuat kerugian yang nyata dari ekspor ilegal; kerusakan lingkungan lewat gugatan pemulihan.
+? {K} Sebelum berkas Gunung Lintang dilimpahkan, ahli lingkungan menghitung kerusakan hutan dan pesisir di wilayah tambangnya: empat puluh satu triliun rupiah. Seorang Kasubdit ingin seluruhnya dimasukkan sebagai kerugian keuangan negara dalam dakwaan korupsi.
+* [10] Pilah. Dakwaan korupsi memuat kerugian yang nyata dari ekspor ilegal; kerusakan lingkungan lewat gugatan pemulihan.
 > Angka di dakwaanmu jauh lebih kecil dari yang diharapkan media: enam triliun, bukan empat puluh tujuh. Tetapi setiap rupiahnya bertahan sampai tingkat kasasi. Gugatan pemulihan berjalan di jalurnya sendiri, dan bekas tambang Gunung Lintang akhirnya punya penanggung jawab yang jelas.
 ! Kerugian keuangan negara dalam perkara korupsi harus nyata dan pasti jumlahnya. Dalam perkara tata niaga timah, Mahkamah Agung menegaskan bahwa kerusakan lingkungan bukan kerugian keuangan negara dalam rezim tindak pidana korupsi; pemulihannya ditempuh melalui hukum lingkungan hidup, antara lain gugatan yang diajukan Jaksa Pengacara Negara. Memilah keduanya membuat dakwaan kuat dan lingkungan tetap dipulihkan.
 < you: Setiap rupiah di dakwaan ini harus bisa saya jelaskan kepada ibu saya. Yang enam triliun bisa. Yang empat puluh satu juga nyata, tapi itu gugatan lain, meja lain, hakim lain.
-* [4 l+1 t+2] Masukkan seluruhnya. Angkanya dihitung ahli, dan empat puluh satu triliun membuat publik paham seriusnya perkara ini.
-> Judul berita menyebut "korupsi empat puluh tujuh triliun". Dua tahun kemudian, Mahkamah Agung mengoreksi kerugian negara menjadi enam triliun dan menyebut perhitungan kerusakan lingkungan salah tempat. Para terdakwa tersenyum di depan kamera: "Lihat, angkanya dibesar-besarkan."
+* [4] Masukkan seluruhnya. Angkanya dihitung ahli, dan empat puluh satu triliun membuat publik paham seriusnya perkara ini.
+> Judul berita menyebut "korupsi empat puluh tujuh triliun". Di tingkat kasasi, Mahkamah Agung mengoreksi kerugian negara menjadi enam triliun dan menyebut perhitungan kerusakan lingkungan salah tempat. Para terdakwa tersenyum di depan kamera: "Lihat, angkanya dibesar-besarkan."
 ! Memasukkan kerusakan lingkungan sebagai kerugian keuangan negara berisiko dikoreksi pengadilan dan merusak kepercayaan publik pada angka yang benar.
 < you: Masukkan. Publik harus tahu seberapa besar lukanya.
 < hasan: Publik akan ingat angkanya. Mahkamah akan ingat dasarnya.
-* [2 i-1 l-1] Keluarkan kerusakan lingkungan sama sekali. Itu urusan kementerian lain, dan hanya memberi celah bagi pembela.
+* [2 s-1] Keluarkan kerusakan lingkungan sama sekali. Itu urusan kementerian lain, dan hanya memberi celah bagi pembela.
 > Berkasmu rapi. Bekas tambang Gunung Lintang dibiarkan menganga, dan tidak seorang pun diwajibkan menutupnya.
 ! Kejaksaan berperan dalam penegakan hukum lingkungan, antara lain melalui penuntutan pidana lingkungan dan Jaksa Pengacara Negara. Mengabaikannya berarti kerugian rakyat tidak pernah dipulihkan.
 < you: Itu bukan urusan kita. Coret.
 
 // ---------------------------------------------------------------------
-@@ACT 18 | Kuota Bijih | Seorang menteri, seorang konglomerat, dan kebocoran yang harus kamu telusuri sendiri | Direktur Penyidikan · Madya Pati Jaksa · Kejaksaan Agung
-@promote Kenaikan pangkat: Muda Pati Jaksa menjadi Madya Pati Jaksa. Di Gedung Bundar, pangkat hanya menentukan siapa yang ditanya pertama kali ketika sebuah perkara bocor.
+@@ACT 21 | Kuota Bijih | Seorang menteri, seorang konglomerat, dan kebocoran yang harus kamu telusuri sendiri | Direktur Penyidikan · Madya Pati Jaksa · Kejaksaan Agung
+@promote Kenaikan pangkat: dua setengah tahun di golongan IV/c, Muda Pati Jaksa menjadi Madya Pati Jaksa. Di Gedung Bundar, pangkat hanya menentukan siapa yang ditanya pertama kali ketika sebuah perkara bocor.
 @jenjang dirdik
 // ---------------------------------------------------------------------
 
@@ -296,7 +312,7 @@ narrator: Kasubdit itu membawa tiga lembar perhitungan, empat puluh satu triliun
 
 === 4201 | Atap Gedung Bundar
 @place Gedung Bundar · Atap
-@time Tahun 11 · Bulan ke-8 · 22.00
+@time Tahun 17 · Bulan ke-8 · 22.00
 @bg night
 @focus Kebocoran di lingkungan sendiri: kewajiban hukum, kejujuran, dan kemanusiaan.
 @note Dimas meminta bertemu di atap Gedung Bundar. Ia tahu pemeriksaan pengawasan sudah dekat. Ia memutuskan bicara lebih dulu.
@@ -308,32 +324,33 @@ narrator: Atap Gedung Bundar berangin. Lampu kota berkedip sampai cakrawala, dan
 dimas [?pengawasan_dimas]: Kamu melaporkan log itu. Sebelas akun, termasuk akunmu sendiri. Saya marah dua hari. Hari ketiga saya sadar, saya marah karena akhirnya ada yang memeriksa.
 dimas [!pengawasan_dimas]: Log itu tidak pernah kamu laporkan. Saya tahu, {nama}. Setiap pagi saya masuk kantor dan berharap hari itu kamu melaporkannya.
 dimas: Kamu ingat Alya. Lubang di jantungnya. Dokter di sini bilang harus operasi di luar negeri. Biayanya dua miliar. Gaji saya, kamu tahu berapa.
-dimas: Ada yayasan yang menawarkan bantuan. Yayasan Wiratama Peduli. Mereka bayar semuanya. Operasinya berhasil. Alya sekarang bisa lari.
+dimas: Ada yayasan yang menawarkan bantuan. Yayasan Wiratama Peduli. Mereka berjanji membayar semuanya, dan tiga bulan lalu janji itu ditepati. Operasinya berhasil. Alya sekarang bisa lari.
 narrator @dimas: Ia diam lama. Angin menerbangkan dasinya ke bahu.
-dimas: Lalu mereka minta "kabar". Kecil-kecil dulu. Jadwal rapat. Lalu rencana penggeledahan. Lalu... mereka bilang butuh rute Bu Endah ke bandara untuk "pengawalan tambahan". Saya percaya. Saya ingin percaya.
+dimas: Tapi sejak janji itu diucapkan, mereka minta "kabar". Kecil-kecil dulu. Jadwal rapat. Lalu... mereka bilang butuh rute Bu Endah ke bandara untuk "pengawalan tambahan". Saya percaya. Saya ingin percaya.
+dimas: Sesudah itu saya tidak bisa berhenti. Bukit Pinus. Rencana penggeledahan. Setiap kali saya bilang cukup, mereka menyebut tanggal operasi Alya.
 you: Jam berapa?
 dimas: Apa?
 you: Kamu mengirimnya jam berapa, Dim?
 dimas: Tiga tiga puluh lima. Saya ingat karena Alya baru saja tertidur. Dia tidur di dada saya. Saya mengetiknya dengan satu tangan, supaya dia tidak bangun.
-narrator [?b_jam_galang]: Pukul 03.35. Angka yang pernah kamu tulis di telapak tangan, lalu kamu cuci di wastafel Rutan Polda.
+narrator [?b_jam_galang]: Pukul 03.35. Angka yang pernah kamu tulis di telapak tangan, lalu kamu cuci malam itu juga.
 dimas: Saya yang memberi rute itu. Saya membunuh Endah, {nama}. Dengan jantung anak saya.
 you: Pagi itu kamu menelepon saya pukul 05.51. Beritanya belum keluar di mana pun.
 dimas: Saya mau dengar suaramu. Mereka bilang ada dua nama. Saya tidak tahu siapa yang kedua. Saya berdiri di dapur, dan saya berdoa supaya yang kena itu orang lain. Orang lain, {nama}. Saya berdoa untuk itu.
 narrator: Tehnya sudah dingin. Tidak ada yang menyentuhnya. Di bawah sana, di pos jaga, seorang satpam tertawa mendengar radio.
-? Yang duduk di depanmu adalah saksi, pelaku, dan sahabatmu sekaligus. Kamu memilih menjadi apa baginya?
-* [10 i+4 l+2 t-2 +b_pengakuan_dimas +dimas_jc] Katakan bahwa kamu wajib melapor, dampingi ia menyerahkan diri, dan minta perlindungan bagi keluarganya.
+? {A} Yang duduk di depanmu adalah saksi, pelaku, dan sahabatmu sekaligus. Kamu memilih menjadi apa baginya?
+* [10 s+3 w+3 t-2 +b_pengakuan_dimas +dimas_jc] Katakan bahwa kamu wajib melapor, dampingi ia menyerahkan diri, dan minta perlindungan bagi keluarganya.
 > Dimas menutup wajah dengan kedua tangan, lama sekali. "Ya," katanya akhirnya. Pukul satu dini hari, ia menandatangani berita acara keterangan sebagai saksi pelaku. Kamu duduk di sampingnya sampai halaman terakhir.
 ! Hubungan pribadi tidak menghapus kewajiban hukum. Saksi pelaku yang bekerja sama dapat dipertimbangkan keringanannya oleh hakim dan berhak atas perlindungan.
 < you: Saya tidak bisa memaafkanmu untuk Bu Endah, Dim. Bukan saya orangnya. Tapi saya bisa turun bersamamu, dan duduk di sebelahmu, sampai kamu selesai mengatakannya kepada orang yang harus mendengarnya.
 < dimas: Istri saya belum tahu.
 < you: Kita ke sana dulu. Setengah jam. Lalu kita ke sini lagi.
-* [5 i+1 +b_pengakuan_dimas +dimas_diproses] Laporkan pengakuannya kepada pimpinan malam ini. Mendampinginya hanya akan membuatmu terlihat ikut terlibat.
+* [5 s+3 w-2 +b_pengakuan_dimas +dimas_diproses] Laporkan pengakuannya kepada pimpinan malam ini. Mendampinginya hanya akan membuatmu terlihat ikut terlibat.
 > Dimas dijemput petugas pengawasan pukul enam pagi, di depan rumahnya, di depan Alya. Ia tidak menoleh ke arahmu di lobi.
 ! Melaporkan pelanggaran adalah kewajiban. Cara melaporkan dan perlindungan bagi keluarga yang tidak bersalah juga perlu dipikirkan.
 < you: Saya harus melaporkan ini. Malam ini juga.
 < dimas: Saya tahu. Saya cuma ingin kamu yang dengar lebih dulu.
 < narrator @-: Kamu turun lewat tangga yang satu. Ia turun lewat tangga yang lain.
-* [0 i-15 END:sahabat_dilindungi] Tutupi semuanya. Dimas sudah cukup menderita, Alya butuh ayahnya, dan Endah tidak akan kembali.
+* [0 s-12 w+1 END:sahabat_dilindungi] Tutupi semuanya. Dimas sudah cukup menderita, Alya butuh ayahnya, dan Endah tidak akan kembali.
 > Kamu menghapus log cadangan dan menulis laporan pengawasan yang bersih. Tiga bulan kemudian, Meridian Trust mengirim tangkapan layar percakapan kalian di atap kepada seorang wartawan.
 ! Menutupi tindak pidana sahabat adalah perintangan penyidikan dan menjadikan jaksa sandera pihak yang mengetahui rahasia itu.
 < you: Tidak ada yang mendengar ini. Kita tidak pernah naik ke atap.
@@ -342,22 +359,26 @@ narrator: Tehnya sudah dingin. Tidak ada yang menyentuhnya. Di bawah sana, di po
 @place Gedung Bundar · Ruang Kepala Subdirektorat
 @time Sepekan kemudian
 narrator @-: Sepekan kemudian ruang Kasubdit sudah kosong. Di laci paling bawah tertinggal sebungkus permen jahe, dan fotokopi sebuah putusan setebal seratus dua belas halaman. Rangkap kedua.
-? Seminggu kemudian istri Dimas menelepon sambil menangis: rumah sakit menagih biaya kontrol jantung Alya. Apa yang kamu lakukan?
-* [10 i+1 t-1 ->4251] Datangi keluarga itu bersama petugas perlindungan saksi, dan cari tahu apa yang terjadi.
+? {H} Seminggu kemudian istri Dimas menelepon sambil menangis: rumah sakit menagih biaya kontrol jantung Alya. Apa yang kamu lakukan?
+* [10 w+2 t-1 ->4251] Datangi keluarga itu bersama petugas perlindungan saksi, dan cari tahu apa yang terjadi.
 > Kamu menyetir sendiri ke rumah sakit. Di kursi belakang, petugas perlindungan saksi membaca berkas Alya.
 ! Keluarga saksi pelaku rentan ditekan. Memeriksa langsung kondisi mereka, dengan pendamping resmi, membantu menilai kebutuhan perlindungan.
 < you: Alya kenal saya, Bu. Bilang padanya omnya yang berkaki tiga sedang di jalan.
-* [5] Teruskan keluhannya kepada petugas perlindungan saksi. Kamu tidak boleh terlalu dekat dengan keluarga seorang saksi.
+* [5 w-1] Teruskan keluhannya kepada petugas perlindungan saksi. Kamu tidak boleh terlalu dekat dengan keluarga seorang saksi.
 > Petugas perlindungan saksi mencatat keluhan itu. Prosesnya tiga minggu. Alya menunggu tiga minggu.
 ! Menjaga jarak dari saksi itu benar, tetapi penanganan yang lambat dapat membuat keluarga saksi rentan terhadap tekanan.
 < you: Ada bagian yang mengurusnya, Bu. Nanti saya teruskan.
 < narrator: Kata itu lagi. Nanti.
+* [6 w+1 baru] Minta Andi yang datang menggantikanmu. Ia tidak punya kenangan apa pun dengan keluarga itu, jadi tidak ada yang bisa mempersoalkannya.
+> Andi duduk dua jam di sebelah Nita. Ia pulang membawa kuitansi, kronologi, dan gambar jantung berwarna biru yang dititipkan Alya untuk "Om Kaki Tiga".
+! Mengutus rekan menjaga jarak dari saksi dan tetap menunjukkan perhatian. Kebutuhan perlindungan sebaiknya dinilai langsung oleh petugasnya.
+< andi: Ia bertanya kenapa Bapak tidak ikut. Saya jawab Bapak rapat. Ia bilang ayahnya dulu juga rapat.
 
 === 4251 | Alya
 @branch 4201
 @next 4202
 @place Rumah Sakit Jantung Nasional · Ruang Anak
-@time Tahun 11 · Bulan ke-8
+@time Tahun 17 · Bulan ke-8
 @bg hospital
 @focus Melindungi pihak yang tidak bersalah dari dampak perkara.
 @note Yayasan Wiratama Peduli menghentikan pembiayaan kontrol pascaoperasi Alya begitu Dimas bersaksi. Istri Dimas menghubungimu.
@@ -366,36 +387,40 @@ nita: (menunjukkan surat dari yayasan) "Pembiayaan dihentikan karena perubahan p
 alya: (mengangkat gambarnya) Om, ini jantungku. Sudah tidak bolong.
 you: Bagus. Yang warna biru ini apa?
 alya: Itu Ayah. Ayah lagi kerja jauh. Kata Ibu, Ayah lagi memperbaiki sesuatu yang dia rusakkan.
-? Yayasan itu baru saja menagih harga sebuah kesaksian kepada seorang anak. Apa yang kamu lakukan untuk Alya?
-* [10 i+2 l+2 +alya_aman] Uruskan jaminan kesehatan dan bantuan resminya, dan catat penghentian biaya itu sebagai bukti tekanan terhadap seorang saksi.
+? {P} Yayasan itu baru saja menagih harga sebuah kesaksian kepada seorang anak. Apa yang kamu lakukan untuk Alya?
+* [10 w+2 +alya_aman] Uruskan jaminan kesehatan dan bantuan resminya, dan catat penghentian biaya itu sebagai bukti tekanan terhadap seorang saksi.
 > Program jaminan kesehatan menanggung kontrol Alya. Surat penghentian dari yayasan kini bernomor barang bukti, dan menjadi salah satu dokumen paling penting dalam perkara Wiratama.
 ! Penghentian bantuan sebagai balasan atas kesaksian dapat menjadi bentuk intimidasi terhadap saksi. Keluarga saksi berhak diarahkan ke layanan resmi yang tersedia.
 < you: Surat ini jangan dibuang, Bu. Ini barang bukti. Dan kontrolnya Alya besok tetap jalan; saya sudah tanya caranya, bukan kepada yayasan mana pun.
-* [4 i-1 l-1] Bayar biaya kontrol Alya dari uang pribadimu. Kamu mengenalnya sejak bayi, dan prosedur bantuan bisa berminggu-minggu.
+* [4 s-2 w+2] Bayar biaya kontrol Alya dari uang pribadimu. Kamu mengenalnya sejak bayi, dan prosedur bantuan bisa berminggu-minggu.
 > Niatmu baik. Tetapi jaksa yang membiayai keluarga saksi pelaku dalam perkaranya sendiri menimbulkan pertanyaan, dan Hadi Prasetyo pandai bertanya.
 ! Bantuan pribadi dari penyidik kepada saksi dalam perkara yang sama dapat dianggap memengaruhi kesaksian. Jalur resmi lebih aman bagi semua pihak.
 < you: Ibu tidak usah pikirkan biayanya.
 < nita: (menatap kartu bankmu cukup lama) Dulu juga ada yang bilang begitu.
+* [6 baru] Hubungi yayasan itu secara resmi, dan minta pembiayaannya dilanjutkan sampai kontrol bulan ini selesai.
+> Yayasan membalas dengan ramah: pembiayaan dapat ditinjau kembali "bila situasi keluarga sudah lebih jelas". Nita membaca kalimat itu dua kali. Ia tahu situasi apa yang dimaksud.
+! Meminta kembali bantuan dari pihak yang sedang diperiksa membuat keluarga saksi tetap bergantung kepadanya. Jalur jaminan kesehatan resmi tidak punya syarat semacam itu.
+< nita: Mereka sopan sekali, Pak. Dari dulu mereka sopan sekali.
 narrator @nita: Nita keluar menemui dokter. Kamu ditinggal berdua dengan Alya dan dua belas krayon. Ia memberimu yang cokelat, warna yang paling jarang dipakai.
 alya: Om. Yang Ayah rusakkan itu apa?
-? Ia berumur delapan tahun, dan ia bertanya sambil terus mewarnai. Apa jawabanmu?
-* [10 i+2 l+1 +alya_jujur] Katakan ayahnya berbuat salah kepada orang baik, dan sekarang sedang mengakuinya. Itu bukan salah Alya.
+? {H} Ia berumur delapan tahun, dan ia bertanya sambil terus mewarnai. Apa jawabanmu?
+* [10 s+2 w+2 +alya_jujur] Katakan ayahnya berbuat salah kepada orang baik, dan sekarang sedang mengakuinya. Itu bukan salah Alya.
 > Alya berhenti mewarnai. Lalu ia mengambil kertas baru dan menggambar satu orang, tanpa warna sama sekali. "Ini yang harus Ayah mintai maaf," katanya. "Nanti kuwarnai kalau sudah."
 ! Anak dari orang yang berperkara bukan bagian dari perkaranya. Ia berhak atas penjelasan yang jujur sesuai umurnya, dijauhkan dari rinciannya, dan diyakinkan bahwa ia tidak bersalah.
 < you: Mengaku itu susah sekali, Alya. Lebih susah daripada disuntik. Ayahmu sedang belajar.
 < alya: Disuntik aku cuma nangis sedikit.
-* [6] Minta ia menanyakannya kepada Ibu nanti. Kamu bukan orang tuanya, dan kamu penyidik perkara ayahnya.
+* [6 w-1] Minta ia menanyakannya kepada Ibu nanti. Kamu bukan orang tuanya, dan kamu penyidik perkara ayahnya.
 > Alya mengangguk, seperti anak yang sudah tahu arti kata nanti. Ia mengambil kembali krayon cokelatnya.
 ! Orang tua memang yang paling tepat menjelaskan, dan jarak penyidik perlu dijaga. Tetapi pertanyaan anak sebaiknya tidak dibiarkan tanpa ada orang dewasa yang benar-benar menjawabnya.
 < alya: Semua orang bilang tanya Ibu. Ibu bilang tanya Ayah.
-* [2 i-2] Bilang ayahnya sedang menjalankan tugas rahasia yang penting. Ia terlalu kecil untuk tahu yang sebenarnya.
+* [2 s-2 w+1] Bilang ayahnya sedang menjalankan tugas rahasia yang penting. Ia terlalu kecil untuk tahu yang sebenarnya.
 > Alya menceritakannya ke seluruh bangsal. Tiga minggu kemudian televisi di ruang tunggu menyiarkan ayahnya memakai rompi tahanan, dan seluruh bangsal menoleh kepadanya.
 ! Kebohongan yang baik hati kepada anak dalam perkara yang diliput media hampir pasti terbongkar, dan ia yang menanggung malunya.
 < alya: (berbisik) Aku jaga rahasianya, Om.
 
 === 4202 | Meridian Trust
 @place Gedung Bundar · Ruang Analisis
-@time Tahun 11 · Bulan ke-10
+@time Tahun 17 · Bulan ke-10
 @bg server
 @focus Penelusuran aset lintas negara bersama Badan Pemulihan Aset, dan bantuan timbal balik dalam masalah pidana.
 @note Pembayaran untuk Dimas, rekening JM, dan pengacara Galang berasal dari rekening yang sama di Singapura: Meridian Trust. Bank di luar negeri hanya memberi data melalui jalur resmi.
@@ -406,16 +431,16 @@ ratna: Meridian Trust juga pemegang saham Meridian Resources, yang punya 49 pers
 narrator: Akar-akar itu, dari Waringin, Tanjung Sela, Nusa Karya, semuanya menjalar ke satu batang di seberang laut.
 you: Biaya operasi seorang anak. Pengacara seorang pembunuh. Iuran sebuah istana. Dari satu dompet.
 ratna: Orang mengira uang kotor itu ada baunya. Tidak, Pak Direktur. Baunya sama. Itu sebabnya saya masih punya pekerjaan.
-? Bagaimana memperoleh data Meridian Trust secara sah?
-* [10 i+2 l+2 +b_yayasan_wiratama +b_meridian_trust +mla_meridian] Lewat bantuan timbal balik otoritas pusat dengan bukti yang cukup, sambil PPATK bertukar informasi dengan mitranya di sana.
+? {K} Bagaimana memperoleh data Meridian Trust secara sah?
+* [10 s+1 +b_yayasan_wiratama +b_meridian_trust +mla_meridian] Lewat bantuan timbal balik otoritas pusat dengan bukti yang cukup, sambil PPATK bertukar informasi dengan mitranya di sana.
 > Pertukaran antar-lembaga intelijen keuangan bergerak lebih cepat: tiga minggu. Data awal mengonfirmasi aliran ke rekening JM dan ke Dimas. Permintaan resmi masih berjalan, tetapi arahnya sudah jelas.
 ! Bantuan timbal balik dalam masalah pidana dijalankan melalui otoritas pusat, dan penelusuran aset di luar negeri dikerjakan Badan Pemulihan Aset bersama penyidiknya. Pertukaran informasi antar-lembaga intelijen keuangan dapat memberi petunjuk awal, sedangkan bukti resmi diperoleh melalui jalur MLA.
 < you: Lewat pintu depan, Bu Ratna. Ketuk, tunggu, catat jamnya. Kita berhadapan dengan orang yang sudah menyiapkan jawaban untuk setiap jendela.
-* [4 l-1 +b_yayasan_wiratama] Lewat Dimas. Sebagai saksi pelaku, ia bisa membuka rekeningnya sendiri dan menunjukkan siapa pengirim dananya.
+* [4 s-1 +b_yayasan_wiratama] Lewat Dimas. Sebagai saksi pelaku, ia bisa membuka rekeningnya sendiri dan menunjukkan siapa pengirim dananya.
 > Dimas menunjukkan mutasi rekeningnya. Pengirimnya tercatat sebagai "Yayasan Wiratama Peduli". Di balik itu, dinding.
 ! Keterangan dan dokumen saksi berguna, tetapi penelusuran lintas negara memerlukan jalur resmi agar sampai ke sumber dana.
 < ratna: Dimas cuma melihat ujung keran, Pak. Airnya dari mana, dia tidak pernah diberi tahu.
-* [1 i-3 t+5 l-2] Lewat kenalanmu di bank Singapura. Datanya dikirim diam-diam sekarang, dan permintaan resmi menyusul untuk melengkapi.
+* [1 s-4 t+5] Lewat kenalanmu di bank Singapura. Datanya dikirim diam-diam sekarang, dan permintaan resmi menyusul untuk melengkapi.
 > Data datang lewat surel pribadi. Tidak satu pun bisa dipakai di pengadilan, dan kenalanmu dipecat bulan berikutnya.
 ! Data perbankan luar negeri yang diperoleh di luar jalur resmi tidak sah sebagai bukti dan dapat melanggar hukum negara lain.
 < ratna: Pak, kalau datanya datang lewat situ, saya tidak pernah melihatnya. Tolong jangan perlihatkan kepada saya.
@@ -435,12 +460,12 @@ narrator @dimas: Petugas mengetuk pintu. Kalian berdiri bersamaan. Selama dua pu
 
 === 4203 | Pasir Kuarsa
 @place Siaran Langsung · Pelabuhan Khusus Wiratama · Teluk Bayan
-@time Tahun 12 · Bulan ke-1
+@time Tahun 18 · Bulan ke-1
 @bg harbor
 @focus Penegakan hukum tanpa pandang bulu terhadap pihak yang memberi bukti tentang orang lain.
 @note Kapal-kapal anak usaha Wiratama mengirim bijih ke Sorin dengan manifes "pasir kuarsa", memakai rekomendasi lama. Andi dan timnya sudah di gerbang pelabuhannya. Baskara selama ini menyerahkan bukti tentang pesaing sambil melakukan hal yang sama.
 narrator: Di layar, pelabuhan khusus Wiratama di Teluk Bayan bersih dan berpagar tinggi, dengan logo W emas di setiap derek. Di gerbangnya terbentang spanduk "Patuhi Larangan Ekspor Bijih Mentah, Dukung Hilirisasi". Andi berdiri tepat di bawah spanduk itu, memegang surat perintah yang kamu teken tadi malam.
-narrator [?wiratama_ditelusuri]: Timmu sudah empat bulan menelusuri. Data cermin kapal-kapal Wiratama menunjukkan pola yang sama dengan Gunung Lintang: "pasir kuarsa" di sini, "bijih nikel" di Sorin.
+narrator [?wiratama_ditelusuri]: Timmu sudah tujuh bulan menelusuri. Data cermin kapal-kapal Wiratama menunjukkan pola yang sama dengan Gunung Lintang: "pasir kuarsa" di sini, "bijih nikel" di Sorin.
 narrator [!wiratama_ditelusuri]: Petunjuk tentang kapal Wiratama datang dari mualim muda MV Lintang Timur, yang mengenali kapal-kapal itu di pelabuhan muat yang sama.
 andi @layar: Satpamnya minta kami menunggu, Pak. Katanya pemiliknya sedang menelepon seseorang.
 narrator: Telepon di mejamu berbunyi.
@@ -451,16 +476,16 @@ you: Apa?
 baskara @telepon: Dulu Anda menyebut nama itu, dan saya tidak tahu siapa dia. Itu memalukan. Jadi saya menghafalnya. Insinyur, tiga puluh empat tahun, takut ketinggian. Setiap kali harus mengambil keputusan yang berat, saya sebut namanya dulu di dalam hati.
 you: Lalu?
 baskara @telepon: Lalu saya tetap mengambilnya. Anda juga begitu, Pak Direktur. Bedanya, Anda menyebutnya hukum.
-? Baskara baru saja memintamu mengingat siapa yang membantumu. Di layar, Andi masih menunggu di depan gerbang. Apa yang kamu ingat?
-* [10 i+3 l+1 t+10 +b_pasir_kuarsa +wiratama_disidik] Perlakukan Wiratama persis seperti Gunung Lintang, dan catat telepon itu sebagai upaya intervensi.
+? {A} Baskara baru saja memintamu mengingat siapa yang membantumu. Di layar, Andi masih menunggu di depan gerbang. Apa yang kamu ingat?
+* [10 s+4 t+10 +b_pasir_kuarsa +wiratama_disidik] Perlakukan Wiratama persis seperti Gunung Lintang, dan catat telepon itu sebagai upaya intervensi.
 > Baskara Wiratama datang ke Gedung Bundar dengan tujuh pengacara dan satu kalimat untuk wartawan: "Saya warga negara yang taat hukum." Ia duduk di ruang pemeriksaan selama dua belas jam dan pulang tanpa berkeringat. Tetapi ia pulang sebagai saksi dalam perkara yang menyebut namanya.
 ! Kesetaraan di depan hukum berarti pemberi bukti tentang orang lain tetap dapat diperiksa atas perbuatannya sendiri. Upaya intervensi terhadap penyidik harus dicatat dan dilaporkan.
 < you: Bapak benar soal satu hal. Bapak membantu saya menjatuhkan tiga orang. Karena itu saya jadi hafal caranya. Panggilannya besok sampai, dengan format yang sama persis seperti milik Gunung Lintang. Sampai ke hurufnya.
-* [5 +b_pasir_kuarsa] Laporkan temuannya ke Bea Cukai untuk penindakan kepabeanan, tanpa membuka perkara korupsi baru di tahun yang sama.
+* [5 s-1 +b_pasir_kuarsa] Laporkan temuannya ke Bea Cukai untuk penindakan kepabeanan, tanpa membuka perkara korupsi baru di tahun yang sama.
 > Bea Cukai menjatuhkan sanksi administratif dan denda. Baskara membayarnya hari itu juga, lalu mengirimkan karangan bunga ucapan terima kasih ke Gedung Bundar.
 ! Sanksi kepabeanan penting, tetapi bila ada indikasi suap kepada pejabat penerbit rekomendasi, perkara korupsinya juga perlu disidik.
 < baskara @telepon: Kepabeanan. Denda. (terdengar lega) Itu bahasa yang saya mengerti.
-* [0 i-8 +baskara_deal] Simpan temuan itu untuk tahun depan. Satu konglomerat dalam satu tahun sudah cukup bagi gedung mana pun.
+* [0 s-8 +baskara_deal] Simpan temuan itu untuk tahun depan. Satu konglomerat dalam satu tahun sudah cukup bagi gedung mana pun.
 > Baskara mengirim pesan singkat tanpa kata: emoji jempol. Kamu menghapusnya, tetapi tidak bisa menghapus fakta bahwa ia tahu kamu menerimanya.
 ! Menyimpan temuan karena takut atau pertimbangan nonhukum adalah penegakan hukum selektif dan melanggar asas kesetaraan.
 < you: Tahun depan, Pak.
@@ -468,34 +493,3 @@ baskara @telepon: Lalu saya tetap mengambilnya. Anda juga begitu, Pak Direktur. 
 @place Gedung Bundar · Ruang Direktur Penyidikan
 @time Seminggu kemudian
 maya: (kini Kasubdit, di ruangan yang dikosongkan Dimas) Pak, ada yang aneh. Sebelum kita memanggil Baskara, sudah ada wartawan di lobi. Mereka tahu jamnya. Dan kali ini Dimas ada di rutan.
-
-=== 4204 | Kursi yang Mendadak Kosong
-@place Gedung Bundar · Ruang Jaksa Agung Muda Tindak Pidana Khusus
-@time Tahun 12 · Bulan ke-3
-@bg agung
-@focus Kesinambungan kepemimpinan dan menjaga perkara dari pergantian pejabat.
-@note Menteri Iskandar Mulya ditetapkan tersangka. JAM Pidsus Hasan Basri tiba-tiba mengundurkan diri "karena alasan kesehatan". Jaksa Agung menunjukmu sebagai Pelaksana Tugas JAM Pidsus.
-narrator @hasan: Hasan Basri membereskan rak bukunya sendiri. Ia menolak bantuan staf dan menyusun buku-buku hukum pidana ke dalam kardus seperti orang menyusun batu bata.
-hasan: Kesehatan saya baik-baik saja, Direktur. Yang tidak sehat adalah telepon-telepon yang saya terima sejak Anda memanggil Baskara. Setahun lagi saya pensiun. Saya ingin mengajar lagi, bukan berperang.
-hasan [?menteri_dilindungi]: Sejak kita menunda memeriksa menteri itu, teleponnya malah bertambah. Orang jadi mengira kita bisa ditelepon.
-hasan: Satu pesan dari orang tua: Wakil Jaksa Agung bertanya kepada saya dua kali minggu ini tentang berkas Wiratama. Dua kali. Ia tidak pernah bertanya tentang berkas apa pun.
-you: Pak Hasan tidak pernah melaporkan telepon-telepon itu?
-hasan: Saya mencatatnya. Dua buku. (menepuk satu kardus) Saya mengajar hukum pembuktian, Direktur. Saya tahu persis kapan sebuah bukti masih terlalu muda.
-@place Kejaksaan Agung · Ruang Jaksa Agung
-arief: (di ruang Jaksa Agung) Saya menunjuk Anda Plt. JAM Pidsus. Saya membaca semua berita acara Anda. Saya suka berita acara yang lengkap. Jangan buat saya menyesal.
-@place Gedung Bundar · Ruang Tunggu
-narrator @iskandar @layar [?menteri_diperiksa]: Di layar televisi ruang tunggu, Menteri Iskandar Mulya memakai rompi tahanan. Ia masih berteriak tentang mafia tambang. Separuh teriakannya benar.
-@place -
-? Apa langkah pertamamu sebagai Plt. JAM Pidsus?
-* [10 i+2 l+3 t-3 +menteri_tersangka +perkara_dikunci] Jaga semua tim tetap utuh, buat matriks perkara untuk Jaksa Agung, dan catat siapa pun yang bertanya soal Wiratama.
-> Dalam dua minggu, buku catatan permintaan informasi itu berisi satu nama, empat kali: Wakil Jaksa Agung Johan Saputra.
-! Pergantian pimpinan tidak boleh menghentikan perkara. Pencatatan permintaan informasi menjaga akuntabilitas dan menunjukkan pola intervensi bila ada.
-< you: Tidak ada yang dipindah. Semua orang tetap di kursinya, semua pintu tetap di tempatnya. Kalau ada yang bertanya soal Wiratama, jawab dengan sopan, lalu tulis namanya di buku ini.
-< maya: Siapa pun, Pak?
-< you: Terutama yang pertanyaannya sopan.
-* [5 l+2 +menteri_tersangka] Rombak tim dan susun prioritas baru. Setelah pengkhianatan Dimas, setiap orang lama patut dicurigai.
-> Tim baru butuh waktu belajar. Dua jaksa senior yang paling paham berkas Wiratama dipindahkan ke direktorat lain atas usul Wakil Jaksa Agung.
-! Perubahan tim di tengah perkara besar berisiko kehilangan pengetahuan perkara dan membuka celah intervensi.
-< maya: Bapak merombak tim yang bersih untuk mencari yang kotor?
-< you: Saya dulu juga yakin tim saya bersih.
-narrator @-: Hasan meninggalkan satu buku di mejamu. Bukan buku hukum. Buku lagu anak-anak, dengan nama cucunya di sampul dan secarik kertas di dalamnya: "Buku kedua. Dibaca kalau saya sudah tidak bisa dihubungi."

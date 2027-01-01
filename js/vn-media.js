@@ -6,6 +6,24 @@
 
   // [pola nama tempat, latar siang, latar malam]. Aturan pertama yang cocok dipakai, jadi yang khusus ditulis lebih dulu.
   var PLACE = [
+    // Kebun Randu dan perkara Kalisuwung.
+    [/Kebun Randu · Ruang Tunggu/, 'rumah-dukun', 'rumah-dukun-malam'],
+    [/Kebun Randu · Dapur/, 'dapur-malam'],
+    [/Warung Kebun Randu/, 'warung-siang', 'warung'],
+    [/^Kebun Randu/, 'kebun-siang', 'kebun-malam'],
+    [/Rumah Kepala Desa Kalisuwung|Rumah Mbah Darmi/, 'rumah-dukun', 'rumah-dukun-malam'],
+    [/Pos Polisi Nomor/, 'pos-polisi'],
+    [/^Polsek/, 'periksa'],
+    // Perkara pejabat tinggi.
+    [/Polres Watulawang · Gudang/, 'gudang-peti'],
+    [/Mata Garuda · Ruang Layar/, 'ruang-layar'],
+    [/Ruang Sidang Praperadilan/, 'sidang'],
+    [/Gerbang Depan|Jeruji Gerbang/, 'gerbang-malam'],
+    [/Polda.*Lapangan Upacara/, 'halaman', 'halaman-malam'],
+    // Hari kerja di berbagai kantor.
+    [/Gudang Pupuk/, 'gudang-karung'],
+    [/Ruang Ketel/, 'ruang-ketel'],
+    [/Dermaga Kecil/, 'pesisir', 'dermaga-malam'],
     // Diklat pembentukan jaksa.
     [/Badiklat.*(Kelas|Sidang Semu)/, 'kelas'],
     [/Badiklat.*Asrama/, 'kos', 'kos-malam'],
@@ -20,7 +38,7 @@
     [/Bundaran/, 'bundaran'],
     // Ibadah dan makam.
     [/Musala|Masjid/, 'masjid'],
-    [/TPU|Pemakaman/, 'makam'],
+    [/TPU|Pemakaman/, 'makam', 'makam-malam'],
     // Bagian gedung yang bentuknya sama di mana pun kantornya.
     [/Bekas Gedung/, 'bekas-gedung-siang', 'bekas-gedung'],
     [/Terbakar/, 'kebakaran'],
@@ -64,7 +82,9 @@
     [/Bandara/, 'bandara-siang', 'bandara'],
     [/Pasir Putih/, 'pesisir'],
     [/Terminal Waringin/, 'terminal', 'jalan-malam'],
+    [/Hulu Sungai Rambai/, 'tambang-emas'],
     // Pasar, desa, dan tempat umum.
+    [/Warung Mak Lela/, 'warung-kelontong'],
     [/Pasar/, 'pasar-siang', 'pasar-subuh'],
     [/Pelabuhan|Muara Sagara/, 'pelabuhan', 'pelabuhan-malam'],
     [/Posko/, 'posko', 'posko-malam'],
@@ -84,6 +104,7 @@
     [/^Desa/, 'desa-siang'],
     // Pengadilan dan lembaga negara.
     [/Ruang Tunggu Jaksa/, 'kantor-siang', 'kantor-malam'],
+    [/Ruang Mediasi/, 'mediasi'],
     [/Mahkamah Konstitusi/, 'mahkamah'],
     [/Hakim Agung/, 'ruang-kepala', 'ruang-kepala-malam'],
     [/Pengadilan/, 'sidang'],
@@ -92,7 +113,7 @@
     [/Istana Wakil|Ruang Kerja (Presiden|Mensesneg)/, 'istana-malam'],
     [/Istana/, 'istana', 'istana-malam'],
     [/Pleno|Konferensi Tingkat|Forum Integritas Global · Jenewa/, 'pleno'],
-    [/Ruang Tunggu Pimpinan|Ruang Tunggu$|Ruang Tamu Direktur/, 'ruang-tunggu'],
+    [/Ruang Tunggu Pimpinan|Ruang Tunggu$|Ruang Tamu Direktur|Ruang Tamu Menteri/, 'ruang-tunggu'],
     // Ruang kerja menurut fungsinya.
     [/Kepulauan Sagara.*Pemeriksaan/, 'periksa'],
     [/Kepulauan Sagara/, 'sagara-siang', 'sagara-malam'],
@@ -101,7 +122,7 @@
     [/Ruang Server|Pusat Data|Menara Kilat/, 'server'],
     [/Laboratorium|Badan Siber|PPATK|Ruang Analisis|Mitra Survei|Demonstrasi/, 'analisis'],
     [/Ruang Perang|Ruang Krisis|Ruang Kendali|Tim Simpang Lima/, 'ruang-perang'],
-    [/Gedung Bundar.*(Rapat|Tim|Gelar|Video|Kajian)|Perundingan/, 'rapat-agung'],
+    [/Gedung Bundar.*(Rapat|Tim|Gelar|Video|Kajian)|Kejaksaan Agung.*Rapat Pimpinan|Perundingan/, 'rapat-agung'],
     [/(Sekolah|Lembaga Pembinaan).*Aula/, 'aula-sekolah'],
     [/Aula/, 'aula'],
     [/Barang Bukti|Arsip|Penelitian Berkas|Perlintasan|Yayasan/, 'arsip-siang', 'arsip-malam'],
@@ -122,17 +143,68 @@
   };
   // Foto -> bukti yang memakainya (tanpa awalan b_).
   var CLUE_PHOTOS = {
+    'stetoskop': 'visum_malam',
+    'kafan': 'makam_tanpa_nama',
+    'ponsel-plastik': 'pesan_rum',
+    'menara-sinyal': 'ponsel_lokasi malam_padam',
+    'rak-ponsel': 'rak_ponsel',
+    'cangkul': 'dua_belas_pohon',
+    'piagam': 'piagam_wajar',
+    'kotak-nasi': 'kotak_nasi kotak_bekal',
+    'kartu-meja': 'daftar_fraksi',
+    'kapuk': 'surat_randu',
+    'tawas': 'lima_tawas',
+    'sepatu-bot': 'lantai_pos',
+    'liontin': 'liontin',
+    'kartu-memori': 'suara_ajeng',
+    'peti': 'enam_peti',
+    'kamera': 'mata_balik',
+    'laporan': 'paragraf_hilang',
+    'tutup-saji': 'foto_pantulan',
+    'radio': 'perintah_lisan',
+    'meteran': 'jalan_kertas',
+    'kuitansi': 'kuitansi_iyah',
+    'jaring': 'perahu_sandera',
+    'slip-gaji': 'slip_iuran',
+    'gembok': 'gembok_muda',
+    'raksa': 'raksa_murid',
+    'tenda-resor': 'hari_keenam',
+    'kunci-gudang': 'gudang_bersama',
+    'bijih': 'urukan_nikel',
+    'koper': 'koper_restu',
+    'surat-tugas': 'tanggal_kemarin sprindik_dini',
+    'buku-tamu': 'buku_tamu ponsel_kedua_belas paraf_gudang',
+    'bukti-transfer': 'ongkos_sukses',
+    'kontrak': 'kolom_karang',
+    'konstitusi': 'padanan_pasal',
+    'chip': 'contoh_batal',
+    'mikrofon': 'dibayar_penuh',
+    'aliran': 'dua_belanja',
+    'stempel': 'juru_tulis',
+    'vial': 'perintah_lukas',
+    'ponsel-jadul': 'ponsel_lapas pesan_meleset',
+    'mesin-absen': 'deepfake_sumber',
+    'kuesioner': 'kontrak_cakra',
+    'buku-tabungan': 'tunas_koperasi',
+    'brankas': 'rekening_diam',
+    'kartu-atm': 'kobra_ganda',
     'buku-besar': 'buku_rapi buku_kas_tono buku_darsa',
     'timbangan': 'timbangan',
-    'buku-tulis': 'buku_utang buku_pakde',
+    'buku-tulis': 'buku_utang buku_pakde catatan_warung',
     'kalender': 'tanggal_banjir jadwal_fajar',
     'kesaksian': 'kesaksian_laras pengakuan_dimas rekaman_wibisono jalan_merdeka bagas_jc satu_suara',
     'tes-lab': 'urine_negatif',
-    'ponsel': 'chat_jarot johan_pesan ponsel_lapas',
-    'rekening': 'va_danakilat kobra_ganda tunas_koperasi rekening_diam jm_aliran meridian_trust garda_corvin',
+    'kardus-satwa': 'kardus_kukang',
+    'rokok': 'setoran_rokok',
+    'emas': 'bon_solar',
+    'rekam-medis': 'rekam_medis',
+    'judi': 'server_judi',
+    'polis': 'polis_ratih',
+    'ponsel': 'chat_jarot johan_pesan pesan_ajeng',
+    'rekening': 'va_danakilat jm_aliran meridian_trust garda_corvin',
     'log-layar': 'login_rio log_akses api_skor',
     'identitas': 'paspor_rio',
-    'laptop-bukti': 'hash_arisan email_kael deepfake_sumber',
+    'laptop-bukti': 'hash_arisan email_kael',
     'tagihan': 'pinjol_palsu daftar_penunggak racun_kanopi',
     'tato': 'kobra_tato',
     'merpati': 'surat_merpati merpati_sebelas',
@@ -183,10 +255,10 @@
     'indeks': 'indeks_am',
     'cermin': 'proyek_cermin lumen_data',
     'arsip-merah': 'arsip_merah arief_diperas',
-    'kotak-suara': 'pemilu_lalu kontrak_cakra benih_kemuning',
+    'kotak-suara': 'pemilu_lalu benih_kemuning',
     'kunci-usb': 'kunci_kanopi',
     'draf': 'draf_medis pasal_sembilan',
-    'infus': 'infus_diganti perintah_lukas',
+    'infus': 'infus_diganti',
     'nota': 'kanopi_nota dua_bendera',
     'paspor': 'brenner_paspor paspor_elena',
     'peta-dunia': 'pilot_tiga',
@@ -200,7 +272,6 @@
     'kode': 'lumen_kode',
     'dna': 'dna_berbeda',
     'kartu-pegawai': 'korban_sumarni',
-    'menara-sinyal': 'ponsel_lokasi',
     'hibah': 'hibah_delegasi',
     'kunci-kuno': 'kunci_penenun',
     'dokumen-niat': 'dokumen_niat',
@@ -210,18 +281,24 @@
   // Seragam, tanda pangkat, dan tanda jabatan Kejaksaan mengikuti Lampiran I dan II Perja 4/2021.
   // Tokoh yang berhenti dari jabatan atau menjalani pidana tidak lagi memakai seragam dan pakaian lamanya.
   var AGES = {
-    arief: [[24, 'arief-sipil'], [1, 'arief']],
-    bagas: [[6, 'bagas-2'], [1, 'bagas']],
-    dimas: [[19, 'dimas-5'], [15, 'dimas-4'], [14, 'dimas-gb'], [6, 'dimas-3'], [3, 'dimas-2'], [1, 'dimas']],
-    endah: [[11, 'endah-2'], [6, 'endah-wakajati'], [1, 'endah']],
-    fadli: [[24, 'fadli-2'], [1, 'fadli']],
-    hasan: [[19, 'hasan-sipil'], [1, 'hasan']],
-    kobra: [[16, 'kobra-lapas'], [1, 'kobra']],
-    maya: [[25, 'maya-3'], [19, 'maya-2'], [18, 'maya-kasubdit'], [1, 'maya']],
-    ningsih: [[30, 'ningsih-2'], [1, 'ningsih']],
-    rusdi: [[9, 'rusdi-2'], [1, 'rusdi']],
-    sari: [[11, 'sari-2'], [1, 'sari']],
-    seno: [[8, 'seno-lapas'], [1, 'seno']]
+    arief: [[28, 'arief-sipil'], [1, 'arief']],
+    bagas: [[7, 'bagas-2'], [1, 'bagas']],
+    dimas: [[23, 'dimas-5'], [18, 'dimas-4'], [17, 'dimas-gb'], [7, 'dimas-3'], [4, 'dimas-2'], [1, 'dimas']],
+    endah: [[13, 'endah-2'], [7, 'endah-wakajati'], [1, 'endah']],
+    fadli: [[28, 'fadli-2'], [1, 'fadli']],
+    hasan: [[23, 'hasan-sipil'], [1, 'hasan']],
+    irvan: [[19, 'irvan-2'], [1, 'irvan']],
+    kobra: [[19, 'kobra-lapas'], [1, 'kobra']],
+    maya: [[29, 'maya-3'], [24, 'maya-2'], [21, 'maya-kasubdit'], [1, 'maya']],
+    meilani: [[37, 'meilani-3'], [28, 'meilani-2'], [1, 'meilani']],
+    ningsih: [[35, 'ningsih-2'], [1, 'ningsih']],
+    // Tanda pangkat Polri: balok dan melati untuk perwira pertama dan menengah, bintang untuk perwira tinggi.
+    panji: [[31, 'panji-4'], [22, 'panji-3'], [14, 'panji-2'], [1, 'panji']],
+    randu: [[14, 'randu-2'], [1, 'randu']],
+    rusdi: [[11, 'rusdi-2'], [1, 'rusdi']],
+    sari: [[13, 'sari-2'], [1, 'sari']],
+    seno: [[10, 'seno-lapas'], [1, 'seno']],
+    sundari: [[31, 'sundari-4'], [22, 'sundari-3'], [14, 'sundari-2'], [1, 'sundari']]
   };
   // Potret tokoh utama per jabatan: [pola jabatan bab, berkas]. Pola pertama yang cocok dipakai.
   // Pelaksana tugas tetap memakai lambang jabatan definitifnya.
@@ -253,34 +330,41 @@
   // - Nonaktif, di luar dinas, ditahan, atau purnatugas: tanpa seragam.
   var OUTFIT = {
     you: wear({
-      'you-toga': [1152, 1405, 2405],
+      'you-toga': [1152, 1405, 1607, 2405],
       'you-sipil': [1151, 1201, 1204, 1252, 1552],
       'you-2-sipil': [4402, 4451, 4403, 4404],
       'you-3-sipil': [5101, 5405, 6351, 7101, 7106, 7306, 7405, 7406],
       'you-3-psl-waja': [5102],
       'you-3-psl': [5401, 6151, 6103, 6301, 6303, 6401, 6402, 6404, 7401, 7451, 7402, 7403]
     }),
-    endah: wear({ 'endah-2': [2505] }), // dilantik menjadi Kajati di bab terakhir Akta 10
+    endah: wear({ 'endah-2': [2505] }), // dilantik menjadi Kajati di bab terakhir Akta 12
     yoga: wear({ 'yoga-sipil': [1151, 1201, 1252] }),
     hadi: wear({ 'hadi-toga': [1405, 3404, 5403] }),
     bantuan: wear({ 'bantuan-toga': [1152] }),
     harun: wear({ 'harun-sipil': [1452] }),
     johan: wear({ 'johan-tahanan': [4404] }),
     reza: wear({ 'reza-2': [2406] }), // sesudah tidak lagi menjabat Kepala Seksi Intelijen
-    dimas: wear({ 'dimas-capeg': [1100], 'dimas-calon': [1001, 1002, 1003], 'dimas-5': [4251, 4202, 4203, 4204, 'sahabat_dilindungi'] }), // ditahan sesudah malam di atap
+    dimas: wear({ 'dimas-capeg': [1100], 'dimas-calon': [1001, 1004, 1002, 1003], 'dimas-5': [4251, 4202, 4203, 4204, 'sahabat_dilindungi'] }), // ditahan sesudah malam di atap
     wibisono: wear({ 'wibisono-rawat': [2304] }),
     teddy: wear({ 'teddy-tahanan': [4304, 'palu_dibeli'] }),
     heru: wear({ 'heru-sipil': [4404] }),
     kirana: wear({ 'kirana-rutan': ['s5_mahkota_hukum'] }),
     bondan: wear({ 'bondan-rutan': ['istana_kosong'] })
   };
+  // Pakaian yang berganti karena adegannya pindah ke tempat lain di bab yang sama: [tokoh, bab, pola tempat, berkas].
+  var SPOT_WEAR = [
+    ['you', 1206, /Ruang Sidang/, 'you-toga'],
+    ['theo', 1206, /Ruang Sidang/, 'theo-toga'],
+    ['you', 1306, /Ruang Sidang/, 'you-toga'],
+    ['theo', 1306, /Ruang Sidang/, 'theo-toga']
+  ];
   function wear(map) {
     var out = {};
     Object.keys(map).forEach(function (file) { map[file].forEach(function (id) { out[id] = file; }); });
     return out;
   }
   // Papan nama kosong pada potret tokoh utama: [x, y, lebar, kain?] di bidang 640 x 800.
-  var PLATES = [[/^you-calon$/, [185.3, 575.7, 94.5, true]], [/^you-(2-|3-)?(sipil|toga)$/, null], [/^you-3-psl/, [162.1, 571.5, 85.4]], [/^you-3/, [183.9, 578.3, 90.5]], [/^you-2/, [178.6, 586.1, 93.7]], [/^you/, [185.3, 575.7, 89.4]]];
+  var PLATES = [[/^you-calon$/, [185.3, 575.7, 94.5, true]], [/^you-(2-|3-)?(sipil|toga)$/, null], [/^you-3-psl/, [162.1, 571.5, 85.4]], [/^you-3/, [183.9, 578.3, 90.5]], [/^you/, [185.3, 575.7, 89.4]]];
   // Simpul Pohon Perkara yang namanya berbeda dari kunci tokoh.
   var NODE_FACE = {
     mirah_korban: 'mirah', danakilat: 'danakilat', kobra: 'kobra', merpati: 'merpati', supomo: 'supomo', bupati: 'bupati',
@@ -307,11 +391,15 @@
   }
   // when: nomor akta, atau bab lengkap bila pakaian dan jabatannya ikut menentukan.
   // ending: kunci akhir cerita selama epilognya dimainkan.
-  function face(key, when, ending) {
+  // place: tempat adegan sekarang, bila sudah berbeda dari tempat pembuka bab.
+  function face(key, when, ending, place) {
     var ch = when && typeof when === 'object' ? when : null;
     var act = ch ? ch.act : when || 1;
     var i;
     if (ending && OUTFIT[key] && OUTFIT[key][ending]) return OUTFIT[key][ending];
+    for (i = 0; ch && place && i < SPOT_WEAR.length; i += 1) {
+      if (SPOT_WEAR[i][0] === key && SPOT_WEAR[i][1] === ch.id && SPOT_WEAR[i][2].test(place)) return SPOT_WEAR[i][3];
+    }
     if (ch && OUTFIT[key] && OUTFIT[key][ch.id]) return OUTFIT[key][ch.id];
     if (key === 'you') {
       for (i = 0; ch && i < RANKS.length; i += 1) {
