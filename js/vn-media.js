@@ -7,11 +7,11 @@
   // [pola nama tempat, latar siang, latar malam]. Aturan pertama yang cocok dipakai, jadi yang khusus ditulis lebih dulu.
   var PLACE = [
     // Kebun Randu dan perkara Kalisuwung.
-    [/Kebun Randu · Ruang Tunggu/, 'rumah-dukun'],
+    [/Kebun Randu · Ruang Tunggu/, 'rumah-dukun', 'rumah-dukun-malam'],
     [/Kebun Randu · Dapur/, 'dapur-malam'],
     [/Warung Kebun Randu/, 'warung-siang', 'warung'],
     [/^Kebun Randu/, 'kebun-siang', 'kebun-malam'],
-    [/Rumah Kepala Desa Kalisuwung|Rumah Mbah Darmi/, 'rumah-dukun'],
+    [/Rumah Kepala Desa Kalisuwung|Rumah Mbah Darmi/, 'rumah-dukun', 'rumah-dukun-malam'],
     [/Pos Polisi Nomor/, 'pos-polisi'],
     [/^Polsek/, 'periksa'],
     // Perkara pejabat tinggi.
