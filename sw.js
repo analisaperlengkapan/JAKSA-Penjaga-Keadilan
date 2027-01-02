@@ -5,7 +5,7 @@
    Daftar di antara tanda BERKAS ditulis oleh scripts/build-pwa.mjs; jangan disunting langsung. */
 'use strict';
 /* BERKAS:mulai */
-const VERSI = '1c41a78a';
+const VERSI = '0648f47b';
 const INTI = [
  "classic.html",
  "download.html",
@@ -176,6 +176,7 @@ const GAMBAR = {
  "img/bukti/kartu-sumarni.webp": "9e133a55",
  "img/bukti/kas-partai-polos.webp": "e5829380",
  "img/bukti/kata-kolektor.webp": "ac5ce87a",
+ "img/bukti/kerbau-jalan.webp": "8be525a1",
  "img/bukti/kode-lumen.webp": "40e4e5b3",
  "img/bukti/kode-makelar.webp": "c8e1ed2e",
  "img/bukti/kolom-skor.webp": "058cd6cb",
