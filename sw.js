@@ -5,7 +5,7 @@
    Daftar di antara tanda BERKAS ditulis oleh scripts/build-pwa.mjs; jangan disunting langsung. */
 'use strict';
 /* BERKAS:mulai */
-const VERSI = '0648f47b';
+const VERSI = '84f19d07';
 const INTI = [
  "classic.html",
  "download.html",
@@ -19,7 +19,7 @@ const INTI = [
  "js/game.js?v=7104726f",
  "js/profile.js?v=7c8a32e1",
  "js/pwa.js?v=d7f9712e",
- "js/vn-data.js?v=066af7f2",
+ "js/vn-data.js?v=2b1a3362",
  "js/vn-media.js?v=f7f47fab",
  "js/vn-rules.js?v=b50d767c",
  "js/vn-save.js?v=88a5fc37",
@@ -147,6 +147,7 @@ const GAMBAR = {
  "img/bukti/jajak-pasal9.webp": "133a9ddd",
  "img/bukti/jaksa-dipidana.webp": "2bef7c61",
  "img/bukti/jalan-beras.webp": "2104727c",
+ "img/bukti/jalan-sehat.webp": "b98941b8",
  "img/bukti/jam-tangan.webp": "82034998",
  "img/bukti/jam.webp": "efc12a19",
  "img/bukti/jaminan-tunas.webp": "abe83770",
@@ -160,10 +161,12 @@ const GAMBAR = {
  "img/bukti/kabel.webp": "c75a8442",
  "img/bukti/kafan.webp": "81cb4857",
  "img/bukti/kalender-banjir.webp": "341c3888",
+ "img/bukti/kaleng-uang.webp": "e1196f47",
  "img/bukti/kamera.webp": "8c2429f2",
  "img/bukti/kandang.webp": "4f6797d8",
  "img/bukti/kapal-kargo.webp": "10020783",
  "img/bukti/kapal-nelayan.webp": "69f70a0d",
+ "img/bukti/kapal-riset.webp": "751c0c13",
  "img/bukti/karangan.webp": "aaaff835",
  "img/bukti/kardus-satwa.webp": "dc4cefd5",
  "img/bukti/kartu-atm.webp": "d8239076",
@@ -185,6 +188,7 @@ const GAMBAR = {
  "img/bukti/kontrak-cakra.webp": "51dd59b3",
  "img/bukti/kontrak-karang-polos.webp": "836682c1",
  "img/bukti/kontrak-karang.webp": "a8682fc6",
+ "img/bukti/koper-uang.webp": "f79b5bef",
  "img/bukti/koper.webp": "576c3ad1",
  "img/bukti/koperasi-tunas.webp": "129967ae",
  "img/bukti/koran-corvin.webp": "e8405d07",
@@ -198,6 +202,7 @@ const GAMBAR = {
  "img/bukti/kuasa-tarik-polos.webp": "48961a55",
  "img/bukti/kuitansi-iyah-polos.webp": "676ce7e0",
  "img/bukti/kuitansi-iyah.webp": "8ac1848f",
+ "img/bukti/kukang.webp": "57d204e2",
  "img/bukti/kunci-gudang.webp": "d57f4511",
  "img/bukti/kunci-kuno.webp": "05b7a1ad",
  "img/bukti/kunci-usb.webp": "420f2cf5",
@@ -383,6 +388,7 @@ const GAMBAR = {
  "img/bukti/uji-ulang-polos.webp": "6c54a5d0",
  "img/bukti/uji-ulang.webp": "6e14b9d0",
  "img/bukti/ulasan-rs.webp": "d7b73748",
+ "img/bukti/unjuk-rasa.webp": "93a574fb",
  "img/bukti/utang-rusli.webp": "a29b0b25",
  "img/bukti/va-danakilat.webp": "d696967a",
  "img/bukti/video-viral.webp": "dd1bdc46",

@@ -31,7 +31,7 @@ GitHub Pages.
   jaringan tidak menjawab dalam 4 detik.
 - **Berkas inti** (JS, CSS, font; ± 4,6 MB): disimpan saat service worker dipasang,
   satu cache per versi (`jaksa-pk-inti-<versi>`).
-- **Gambar** (± 21 MB): cache tersendiri (`jaksa-pk-gambar`) dengan sidik per
+- **Gambar** (± 25 MB): cache tersendiri (`jaksa-pk-gambar`) dengan sidik per
   gambar, jadi pembaruan hanya mengunduh gambar yang berubah. Pengunjung biasa
   hanya menyimpan gambar yang tampil; sesudah game dipasang, `js/pwa.js` meminta
   semua gambar yang belum ada, kecuali perangkat memakai mode hemat data.

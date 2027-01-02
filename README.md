@@ -45,7 +45,7 @@ terungkap ketika kamu sampai di sana.
 - **Kembali ke keputusan lama**: pilihan yang keliru bisa diulang dari titik mana
   pun tanpa memulai dari awal
 - **Ilustrasi realistis** satu layar penuh: potret semua tokoh, 121 latar lokasi,
-  dan 233 foto barang bukti
+  dan 365 foto barang bukti
 - **Seragam, tanda pangkat, dan atribut Kejaksaan** mengikuti Peraturan
   Kejaksaan 4/2021, dan berganti sesuai jabatan serta adegan
 - **Alur calon jaksa, nama pangkat, dan sanksi** mengikuti PP 46/2026 tentang
@@ -175,7 +175,7 @@ lalu ketuk **Pasang aplikasi** di layar judul, atau:
 - **Windows, Mac, Linux**: ikon pasang di kolom alamat Chrome atau Edge, atau
   **File → Tambahkan ke Dock** di Safari.
 
-Saat pertama kali dibuka sesudah dipasang, semua gambar (± 21 MB) disimpan ke
+Saat pertama kali dibuka sesudah dipasang, semua gambar (± 25 MB) disimpan ke
 perangkat. Setelah itu seluruh game, termasuk Mode Klasik, berjalan tanpa
 internet dan memperbarui diri sendiri setiap kali ada versi baru.
 

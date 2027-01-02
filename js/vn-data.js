@@ -27,7 +27,7 @@ window.VN_DATA = {
   "finalEndings": 9,
   "clues": 200,
   "cast": 180,
-  "words": 222311
+  "words": 222316
  },
  "cast": {
   "ibu": {
@@ -13215,8 +13215,8 @@ window.VN_DATA = {
        },
        {
         "img": "kukang",
-        "name": "Swafoto dengan seekor kukang",
-        "desc": "Terdakwa tersenyum, kukangnya menutup mata.",
+        "name": "Foto seekor kukang di telapak tangan terdakwa",
+        "desc": "Dipajang di halaman tokonya. Kukangnya tidak berkedip.",
         "ok": false,
         "why": "Foto itu menunjukkan ia memegangnya, bukan apa yang ia ketahui tentangnya."
        },
@@ -13553,7 +13553,7 @@ window.VN_DATA = {
    },
    "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Muda Wira Jaksa · Kejari Waringin",
    "next": 1305,
-   "fp": "bd89e3692c",
+   "fp": "e3a2b009a3",
    "rules": "fc005f3fe4",
    "logic": "6d8f486e39"
   },

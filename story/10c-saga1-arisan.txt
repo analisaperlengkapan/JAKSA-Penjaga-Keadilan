@@ -421,7 +421,7 @@ theo: Baik, ia berjualan. Tetapi dari mana ia tahu kukang itu dilindungi? Mukany
 = pesan-kukang | Pesannya kepada pembeli | "Di ulasan jangan tulis kukang, ya Kak. Tulis si mata besar." | ya | Ia melarang orang menyebut nama hewannya. Larangan itu hanya masuk akal kalau ia tahu apa akibat nama itu.
 = gunting-kuku | Gunting kuku berkarat | Ditemukan penyidik di laci meja kerjanya. | tidak | Gunting itu membuktikan kekejamannya, dan akan berguna nanti. Yang sedang ditanyakan adalah pengetahuannya.
 = mutasi-toko | Mutasi rekening toko | Masuk delapan juta rupiah dalam dua bulan. | tidak | Uang masuk menunjukkan ia berjualan. Theo baru saja mengakuinya sendiri.
-= kukang | Swafoto dengan seekor kukang | Terdakwa tersenyum, kukangnya menutup mata. | tidak | Foto itu menunjukkan ia memegangnya, bukan apa yang ia ketahui tentangnya.
+= kukang | Foto seekor kukang di telapak tangan terdakwa | Dipajang di halaman tokonya. Kukangnya tidak berkedip. | tidak | Foto itu menunjukkan ia memegangnya, bukan apa yang ia ketahui tentangnya.
 = kandang | Kandang kawat di gudangnya | Pintunya diikat dengan tali rafia. | tidak | Kandang boleh dimiliki siapa saja, dan yang ini tidak mengatakan apa pun tentang isi kepalanya.
 ~ Orang yang tidak tahu barangnya terlarang tidak akan menyembunyikannya.
 ~ siasat: Bersembunyi di balik ketidaktahuan | "Tidak tahu" terdengar manusiawi dan sulit dibantah dengan pasal. Ia dibantah dengan perbuatan yang hanya dilakukan orang yang tahu.
