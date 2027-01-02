@@ -179,7 +179,7 @@ bonar: Saya tidak mau suatu malam menerima pesan dari nomor anak itu, yang isiny
 < bonar: Saya sampaikan. Dia pasti tidur malam ini.
 * [10 s+3 w+2 +auditor_dilindungi] Katakan batasnya terus terang: pembela kelak berhak tahu siapa dia. Karena itu, urus pelindungan LPSK dulu, baru keterangannya.
 > Ia berpikir semalam. Paginya ia datang sendiri, membawa delapan halaman yang dulu ia cetak dua kali. "Saya lebih takut pada orang yang bilang semuanya aman," katanya kepada Maya.
-! Pelindungan identitas dan keamanan saksi diatur UU 31/2014 dan dimintakan kepada LPSK. Saksi yang tahu batas pelindungannya lebih kuat daripada saksi yang dijanjikan semuanya.
+! Pelindungan identitas dan keamanan saksi diatur UU 3/2026 dan dimintakan kepada LPSK. Saksi yang tahu batas pelindungannya lebih kuat daripada saksi yang dijanjikan semuanya.
 < you: Kalau saya bilang tidak akan ada yang tahu, saya berbohong. Kalau saya bilang ada yang menjaga, itu bisa saya teken.
 
 === 4504 | Roh yang Hafal Undang-Undang

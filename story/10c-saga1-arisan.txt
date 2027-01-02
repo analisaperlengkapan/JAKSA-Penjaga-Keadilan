@@ -210,7 +210,7 @@ narrator: Bram menjawab dengan nada orang yang tahu jawabannya akan membuat semu
 ? {K} Bagaimana kamu menanggapi tawaran Mira?
 * [10 w+2 +mira_mengaku] Terima jalur pengakuan bersalah, asal ia bersaksi lengkap dan memulihkan kerugian. Tuntutan tetap mencerminkan perannya.
 > Mira membaca pernyataannya tiga kali sebelum menandatangani. Hadi masih tersenyum, sampai matanya tiba di angka pemulihan kerugian yang kamu minta.
-! Pengakuan bersalah dalam KUHAP 2025 diawasi hakim dan dapat menyederhanakan pemeriksaan. Ia tidak menghapus pertanggungjawaban, dan kepentingan korban tetap harus dipenuhi.
+! Pengakuan bersalah (Pasal 78 KUHAP) terbuka bagi orang yang baru pertama kali melakukan tindak pidana, dengan ancaman yang dibatasi undang-undang, dan bersedia mengganti kerugian. Perjanjiannya tertulis dan disetujui hakim. Ia tidak menghapus pertanggungjawaban.
 < you: Hukuman diputuskan hakim, Mbak Mira. Yang bisa saya janjikan cuma satu: yang Mbak katakan akan saya tulis persis, termasuk bagian yang tidak enak.
 < mira: Termasuk yang aku suka hidup kayak gitu?
 < you: Terutama yang itu.

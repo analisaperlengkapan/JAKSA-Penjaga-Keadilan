@@ -566,7 +566,7 @@ udin: Kalau dia tahu saya kasih ini, lapak saya habis. Istri saya baru melahirka
 ? {P} Buku utang itu bisa membalik perkara, dan membahayakan orang yang menyimpannya. Bagaimana kamu memakainya?
 * [10 w+2 t-2 +b_buku_utang +udin_dilindungi] Minta penyidik menyita buku itu secara sah, dan bantu Udin mengajukan perlindungan.
 > Buku utang masuk berita acara penyitaan. Udin pulang dengan nomor petugas perlindungan di saku dan punggung yang sedikit lebih tegak.
-! Buku utang asli adalah surat yang dapat menjadi alat bukti. Saksi yang terancam dapat mengajukan perlindungan kepada LPSK berdasarkan UU 31/2014.
+! Buku utang asli adalah surat yang dapat menjadi alat bukti. Saksi yang terancam dapat mengajukan pelindungan kepada LPSK berdasarkan UU 3/2026.
 < udin: Kalau saya kenapa-kenapa, lapak saya siapa yang jaga?
 < you: Karena itu Mas Udin tidak boleh kenapa-kenapa. Formulir perlindungannya saya antar sendiri. Malam ini.
 * [6 +b_buku_utang] Foto halaman yang penting, lalu kembalikan bukunya ke laci Darto supaya Udin tidak ketahuan.
@@ -651,7 +651,7 @@ darto: Karena saya orang baik, Pak Jaksa.
 mirah: Orang baik mengembalikan cabai, Pak.
 darto: Damai itu murah, Bu. Penjara lebih mahal.
 darto [?video_viral]: Dan video itu tolong dihapus, Pak Jaksa. Enam ribu orang menonton timbangan saya. Beli rokok saja saya ditanya jarumnya lurus atau tidak.
-dimas: Kalau dilihat dari daftar syarat, keadilan restoratif bisa: ancaman pidananya di bawah lima tahun, tersangka belum pernah dihukum, kerugiannya kecil.
+dimas: Kalau dilihat dari daftar syarat, keadilan restoratif bisa: ancaman pidananya tidak lebih dari lima tahun, tersangka belum pernah dihukum, kerugiannya kecil.
 endah: Dari daftar syarat. Tetapi keadilan restoratif mengandaikan ada pelaku dan korban. Di meja ini, siapa sebenarnya korbannya?
 narrator @- [?b_timbangan]: Di depanmu tergeletak berita acara penera: timbangan Darto dimodifikasi untuk mencurangi petani dan pedagang selama berbulan-bulan.
 narrator @- [!b_timbangan]: Kamu tidak punya hasil pemeriksaan timbangan. Yang ada hanya cerita Bu Mirah dan buku Darto yang terlalu rapi.

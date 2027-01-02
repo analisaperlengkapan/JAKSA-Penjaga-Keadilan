@@ -853,7 +853,7 @@ window.GAME_DATA = {
       charges: [
         { t: 'Pasal 603 KUHP tentang tindak pidana korupsi', ok: true, why: 'Unsur memperkaya diri secara melawan hukum dan merugikan keuangan negara terpenuhi melalui laporan fiktif dan aliran dana pribadi.' },
         { t: 'Pasal 604 KUHP tentang penyalahgunaan kewenangan', ok: false, why: 'Pasal 604 relevan, tetapi fakta pengambilan uang ke rekening pribadi lebih tepat didakwakan dengan Pasal 603.' },
-        { t: 'Pasal 362 KUHP tentang pencurian', ok: false, why: 'Pelaku memiliki kewenangan formal atas anggaran; perbuatannya adalah penyalahgunaan kewenangan, bukan pencurian biasa.' }
+        { t: 'Pasal 476 KUHP tentang pencurian', ok: false, why: 'Pelaku memiliki kewenangan formal atas anggaran; perbuatannya adalah penyalahgunaan kewenangan, bukan pencurian biasa.' }
       ],
       evidencePrompt: 'Pilih empat alat bukti yang sah dan paling relevan.',
       evidenceNeed: 4,
@@ -881,7 +881,7 @@ window.GAME_DATA = {
       charges: [
         { t: 'Pasal 112 ayat (2) UU No. 35 Tahun 2009 tentang Narkotika', ok: true, why: 'Menguasai atau menyimpan narkotika golongan I dalam jumlah besar memenuhi unsur Pasal 112 ayat (2).' },
         { t: 'Pasal 127 UU No. 35 Tahun 2009 tentang penyalahguna', ok: false, why: 'Pasal 127 menyasar penyalahguna untuk diri sendiri; fakta menunjukkan penguasaan 500 gram untuk orang lain.' },
-        { t: 'Pasal 362 KUHP tentang pencurian', ok: false, why: 'Tidak ada unsur pengambilan barang milik orang lain dalam perkara ini.' }
+        { t: 'Pasal 476 KUHP tentang pencurian', ok: false, why: 'Tidak ada unsur pengambilan barang milik orang lain dalam perkara ini.' }
       ],
       evidencePrompt: 'Pilih empat alat bukti yang sah dan paling relevan.',
       evidenceNeed: 4,
@@ -908,8 +908,8 @@ window.GAME_DATA = {
       chargePrompt: 'Pilih pasal dakwaan utama yang paling tepat.',
       charges: [
         { t: 'Pasal 607 KUHP tentang pencucian uang', ok: true, why: 'Unsur menyembunyikan atau menyamarkan asal-usul harta hasil tindak pidana terpenuhi melalui perusahaan cangkang dan properti.' },
-        { t: 'Pasal 378 KUHP tentang penipuan', ok: false, why: 'Penipuan dapat menjadi tindak pidana asal, tetapi fokus berkas ini adalah pencucian uangnya.' },
-        { t: 'Pasal 372 KUHP tentang penggelapan', ok: false, why: 'Dana dihimpun melalui investasi fiktif, bukan dititipkan lalu digelapkan.' }
+        { t: 'Pasal 492 KUHP tentang penipuan', ok: false, why: 'Penipuan dapat menjadi tindak pidana asal, tetapi fokus berkas ini adalah pencucian uangnya.' },
+        { t: 'Pasal 486 KUHP tentang penggelapan', ok: false, why: 'Dana dihimpun melalui investasi fiktif, bukan dititipkan lalu digelapkan.' }
       ],
       evidencePrompt: 'Pilih empat alat bukti yang sah dan paling relevan.',
       evidenceNeed: 4,
@@ -1043,7 +1043,7 @@ window.GAME_DATA = {
       articles: [
         { t: 'Pasal 603 KUHP tentang korupsi', correct: true, why: 'Unsur memperkaya diri secara melawan hukum dan merugikan keuangan negara terpenuhi. Pasal 2 ayat (1) UU Tipikor dicabut oleh Pasal 622 KUHP.' },
         { t: 'Pasal 604 KUHP tentang penyalahgunaan kewenangan', correct: false, why: 'Pasal 604 juga relevan, tetapi fakta menekankan pengambilan uang ke rekening pribadi; dakwaan utama lebih tepat memakai Pasal 603.' },
-        { t: 'Pasal 362 KUHP tentang pencurian', correct: false, why: 'Bukan pencurian: pelaku memiliki kewenangan formal atas anggaran, tetapi menyalahgunakannya.' }
+        { t: 'Pasal 476 KUHP tentang pencurian', correct: false, why: 'Bukan pencurian: pelaku memiliki kewenangan formal atas anggaran, tetapi menyalahgunakannya.' }
       ]
     },
     {
@@ -1063,7 +1063,7 @@ window.GAME_DATA = {
       ],
       articles: [
         { t: 'Pasal 112 ayat (2) UU No. 35 Tahun 2009 tentang Narkotika', correct: true, why: 'Menguasai atau menyimpan narkotika golongan I memenuhi unsur Pasal 112.' },
-        { t: 'Pasal 362 KUHP tentang pencurian', correct: false, why: 'Tidak ada unsur pengambilan barang milik orang lain.' },
+        { t: 'Pasal 476 KUHP tentang pencurian', correct: false, why: 'Tidak ada unsur pengambilan barang milik orang lain.' },
         { t: 'Pasal 603 KUHP', correct: false, why: 'Tidak ada penyalahgunaan kewenangan atau kerugian keuangan negara.' }
       ]
     },
@@ -1084,8 +1084,8 @@ window.GAME_DATA = {
       ],
       articles: [
         { t: 'Pasal 607 KUHP tentang pencucian uang', correct: true, why: 'Unsur menyembunyikan atau menyamarkan asal-usul harta kekayaan hasil tindak pidana terpenuhi.' },
-        { t: 'Pasal 378 KUHP tentang penipuan', correct: false, why: 'Penipuan dapat menjadi tindak pidana asal, tetapi fokus berkas ini adalah pencucian uangnya.' },
-        { t: 'Pasal 372 KUHP tentang penggelapan', correct: false, why: 'Dana tidak dititipkan kepada tersangka, melainkan dihimpun melalui investasi fiktif.' }
+        { t: 'Pasal 492 KUHP tentang penipuan', correct: false, why: 'Penipuan dapat menjadi tindak pidana asal, tetapi fokus berkas ini adalah pencucian uangnya.' },
+        { t: 'Pasal 486 KUHP tentang penggelapan', correct: false, why: 'Dana tidak dititipkan kepada tersangka, melainkan dihimpun melalui investasi fiktif.' }
       ]
     }
   ],
@@ -1573,7 +1573,7 @@ window.GAME_DATA = {
       opts: [
         { t: 'Pasal 45–49 KUHP', correct: true },
         { t: 'Pasal 184 KUHAP lama', correct: false },
-        { t: 'Pasal 362 KUHP', correct: false },
+        { t: 'Pasal 476 KUHP', correct: false },
         { t: 'Pasal 30A UU Kejaksaan', correct: false }
       ],
       why: 'Pasal 45–49 KUHP 2023 mengatur korporasi sebagai subjek tindak pidana, perbuatan oleh pengurus/pemilik manfaat, dan syarat pertanggungjawabannya.'
@@ -1872,8 +1872,8 @@ window.GAME_DATA = {
       { q: 'Pasal yang paling tepat untuk penyalahgunaan wewenang yang merugikan keuangan negara setelah 2 Januari 2026 adalah...', opts: [
         { t: 'Pasal 604 KUHP', correct: true },
         { t: 'Pasal 2 atau Pasal 3 UU Tipikor', correct: false },
-        { t: 'Pasal 351 KUHP', correct: false },
-        { t: 'Pasal 378 KUHP', correct: false }
+        { t: 'Pasal 466 KUHP', correct: false },
+        { t: 'Pasal 492 KUHP', correct: false }
       ], why: 'Pasal 604 KUHP mengatur penyalahgunaan kewenangan yang menguntungkan diri sendiri atau korporasi dan merugikan keuangan negara. Pasal 2 ayat (1) dan Pasal 3 UU Tipikor dicabut oleh Pasal 622 KUHP.' },
       { q: 'Untuk memulihkan kerugian negara, penuntut umum dapat menuntut...', opts: [
         { t: 'Pidana tambahan berupa pembayaran ganti rugi dan/atau perampasan keuntungan', correct: true },
@@ -2015,7 +2015,7 @@ window.GAME_DATA = {
     { term: 'KUHP 2023', tag: 'Hukum 2026', def: 'UU No. 1 Tahun 2023 tentang KUHP, berlaku 2 Januari 2026. Memuat Pasal 603–607 tentang korupsi dan pencucian uang, serta Pasal 45–49 tentang pertanggungjawaban korporasi.' },
     { term: 'KUHAP 2025', tag: 'Hukum 2026', def: 'UU No. 20 Tahun 2025 tentang KUHAP, berlaku 2 Januari 2026 dan mencabut UU No. 8 Tahun 1981. Mengatur pengakuan bersalah, keadilan restoratif, bukti elektronik, praperadilan, dan pemaafan hakim.' },
     { term: 'Pengakuan Bersalah', tag: 'Hukum 2026', def: 'Jalur khusus KUHAP 2025 Pasal 78 untuk tindak pidana pertama dengan ancaman paling lama 5 tahun atau denda kategori V, dan/atau bersedia membayar ganti rugi/restitusi. Tidak berlaku untuk korupsi yang ancamannya 20 tahun.' },
-    { term: 'Pemaafan Hakim', tag: 'Hukum 2026', def: 'Putusan yang menyatakan terdakwa terbukti bersalah tetapi tidak menjatuhkan pidana atau tindakan, berdasarkan KUHAP 2025 Pasal 246. Penggunaannya harus mempertimbangkan ringannya perbuatan, keadaan pelaku, dan keadilan korban.' },
+    { term: 'Pemaafan Hakim', tag: 'Hukum 2026', def: 'Putusan yang menyatakan terdakwa terbukti bersalah tetapi tidak menjatuhkan pidana atau tindakan, berdasarkan KUHAP 2025 Pasal 246 dan KUHP 2023 Pasal 54 ayat (2). Ukurannya dirinci dalam Perma 3/2026. Penggunaannya harus mempertimbangkan ringannya perbuatan, keadaan pelaku, dan keadilan korban.' },
     { term: 'Bukti Elektronik', tag: 'Hukum 2026', def: 'Informasi atau dokumen elektronik yang dapat menjadi alat bukti sah menurut KUHAP 2025 Pasal 235 dan Pasal 242, sepanjang autentisitas dan cara perolehannya dapat dibuktikan.' },
     { term: 'Perjanjian Penundaan Penuntutan', tag: 'Hukum 2026', def: 'Deferred Prosecution Agreement (DPA) menurut KUHAP 2025 Pasal 328. Hanya dapat diterapkan pada tindak pidana oleh korporasi, dengan syarat restitusi, program kepatuhan, kerja sama, dan pengesahan pengadilan.' },
     { term: 'Saksi Mahkota', tag: 'Hukum 2026', def: 'Tersangka yang bekerja sama mengungkap tersangka lain dan mendapat keringanan tuntutan melalui kesepakatan tertulis serta penetapan pengadilan (KUHAP 2025 Pasal 73–74).' },

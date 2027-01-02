@@ -44,3 +44,7 @@ legal/
 
 # Logs and temporary files
 *.log
+
+# Tangkapan layar hasil uji browser (bisa berisi bocoran cerita)
+/shots/
+/*.png

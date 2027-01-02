@@ -330,7 +330,7 @@ darsa: Yang lunas tidak pernah kembali menyapa saya, Pak Kasi. Yang belum lunas 
 ? {A} Bagaimana kamu menanggapi tawaran sumbangan Darsa?
 * [10 s+3 t-2 +tolak_wakaf] Tolak dengan sopan, catat, dan laporkan kepada pimpinan.
 > Darsa tersenyum tipis. "Pak Kasi tidak percaya niat baik." "Saya percaya prosedur, Pak Haji."
-! Pemberian dari pihak berperkara, termasuk dalam bentuk sumbangan untuk kantor, dapat menjadi gratifikasi atau suap dan wajib ditolak.
+! Pemberian dari pihak berperkara, termasuk dalam bentuk sumbangan untuk kantor, dapat menjadi gratifikasi atau suap. Jaksa dilarang menerimanya (Peraturan Kejaksaan 4/2024 Pasal 7 huruf c).
 < you: Atapnya memang bocor, Pak Haji. Biar saja bocor. Yang salat di bawahnya jaksa yang sedang memeriksa Bapak.
 * [0 s-12 END:wakaf_solar] Terima atas nama pengurus musala, dengan kuitansi. Atapnya memang bocor, dan sumbangan rumah ibadah bukan suap.
 > Tukang datang keesokan harinya. Musala kantor jadi indah. Tiga bulan kemudian, foto prasasti "Wakaf Haji Darsa" di musala Kejari beredar di media nasional.
@@ -417,7 +417,7 @@ andi: Dua koma empat miliar. (melipat surat itu) Gaji sopirnya saja menunggak ti
 ? {P} Burhan menawarkan denda supaya penyidikannya dihentikan. Mak Lela tidak punya uang sebanyak itu. Apa petunjukmu kepada penyidik?
 * [10 w+2 t+1 +cukai_pemasok] Telusuri dulu uang siapa yang dipakai membayar, dan pisahkan peran keduanya. Penghentian penyidikan ada tata caranya, dan bukan di meja ini.
 > Uangnya datang dari sebuah perusahaan pelayaran yang tidak pernah disebut Burhan. Mathilda menuliskan nama itu di kotak korek api, karena cuma itu kertas yang ada di dekatnya. Mak Lela diperiksa ulang sebagai saksi dan pulang sebelum magrib.
-! Penghentian penyidikan cukai untuk kepentingan penerimaan negara dilakukan Jaksa Agung atas permintaan Menteri Keuangan, sesudah denda dibayar (Pasal 64 UU Cukai sebagaimana diubah UU 7/2021 dan PP 54/2023). Denda tidak boleh menjadi cara menutup asal-usul barangnya.
+! Sesudah denda empat kali nilai cukai dibayar, penyidikan dapat dihentikan Jaksa Agung atau pejabat yang ditunjuknya, termasuk Kajari dengan persetujuan Jaksa Agung (Pasal 64 UU Cukai; Peraturan Kejaksaan 5/2024). Permintaan itu ditolak bila ada kepentingan hukum yang lebih besar, misalnya indikasi kerugian negara yang lebih besar.
 < you: Orang yang punya dua koma empat miliar dalam satu hari tidak meminjam mobil temannya untuk mengantar rokok.
 < mathilda: Akhirnya ada jaksa yang bisa berhitung.
 * [5] Teruskan permohonannya ke Jakarta sebagai niat baik. Uang sebesar itu lebih berguna bagi negara daripada satu terdakwa lagi.

@@ -574,20 +574,21 @@ Januari 2026); UU 20/2025 tentang KUHAP (berlaku 2 Januari 2026, antara lain
 keadilan restoratif Pasal 79–88, pengakuan bersalah Pasal 78, perjanjian
 penundaan penuntutan bagi korporasi Pasal 328); UU 1/2026 tentang Penyesuaian
 Pidana; UU 31/1999 jo. UU 20/2001 tentang Tipikor; UU 8/2010 tentang TPPU;
-UU 11/2012 tentang SPPA; UU 35/2009 tentang Narkotika; UU 31/2014 tentang
-Perlindungan Saksi dan Korban; UU 32/2009 tentang PPLH; UU 27/2022 tentang
+UU 11/2012 tentang SPPA; UU 35/2009 tentang Narkotika; UU 3/2026 tentang
+Pelindungan Saksi dan Korban (mencabut UU 13/2006 dan UU 31/2014); UU 32/2009 tentang PPLH; UU 27/2022 tentang
 Pelindungan Data Pribadi; UU ITE (UU 11/2008 jo. UU 19/2016 jo. UU 1/2024);
 UU 7/2017 tentang Pemilu (Sentra Gakkumdu); UU 1/2015 jo. UU 8/2015 jo. UU 10/2016
 tentang Pilkada (politik uang, Pasal 187A); UU 22/2022 tentang Pemasyarakatan;
-Pedoman Jaksa Agung 18/2021 (rehabilitasi penyalah guna narkotika); UU 4/2023
-dan POJK 27/2024 (pengawasan aset kripto oleh OJK); UU 6/2011 tentang Keimigrasian;
+Pedoman Jaksa Agung 18/2021 (rehabilitasi penyalah guna narkotika); UU 4/2023 sebagaimana
+diubah UU 4/2026, dan POJK 27/2024 jo. POJK 23/2025 (pengawasan aset kripto oleh OJK);
+Perma 3/2026 (putusan pemaafan hakim); SEMA 1/2026 dan SEMA 3/2026 (pedoman hakim, praperadilan); UU 6/2011 tentang Keimigrasian;
 UU 21/2007 tentang Pemberantasan TPPO (korban tidak dipidana, Pasal 18);
 UU 31/2004 jo. UU 45/2009 tentang Perikanan; PMK 122/2023 (lelang) dan PMK
 145/PMK.06/2021 (barang rampasan negara); UU 1/2006 tentang Bantuan Timbal Balik; UU 1/1979 tentang Ekstradisi; UU 24/2000
 tentang Perjanjian Internasional; Perpres 13/2018 tentang pemilik manfaat;
 UU 23/2004 tentang Penghapusan KDRT (Pasal 55); UU 5/1990 jo. UU 32/2024 tentang
-Konservasi; UU 11/1995 jo. UU 39/2007 jo. UU 7/2021 tentang Cukai dan PP 54/2023; UU 3/2020
-tentang Minerba (Pasal 158); UU 41/1999 dan UU 18/2013 tentang Kehutanan; Perpres 5/2025
+Konservasi; UU 11/1995 jo. UU 39/2007 jo. UU 7/2021 tentang Cukai dan PP 54/2023; UU 4/2009
+sebagaimana terakhir diubah UU 2/2025 tentang Minerba (Pasal 158); UU 41/1999 dan UU 18/2013 tentang Kehutanan; Perpres 5/2025
 tentang Penertiban Kawasan Hutan; UU 24/2011 tentang BPJS; UU 20/2025 Pasal 170–172
 (koneksitas); UU 1/2023 Pasal 426–427 (perjudian); UU 26/2000 tentang Pengadilan HAM;
 UUD 1945 Pasal 7A, 7B, dan 8 (pemberhentian dan penggantian Presiden/Wakil

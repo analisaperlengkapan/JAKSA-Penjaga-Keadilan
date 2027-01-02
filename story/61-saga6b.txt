@@ -355,7 +355,7 @@ narrator @bagas: Ia tertawa kecil, tanpa suara. Di luar, kapal-kapal pesiar berl
 ? {H} Apa yang kamu katakan kepada Bagas?
 * [10 s+2 w+2 t-1 +bagas_kembali +b_lumen_kode] Akui kesalahanmu dulu, tolak data curiannya, dan minta ia menyerahkan berkas kerjanya sendiri lewat jalur resmi.
 > Bagas menatap kopinya lama. "Bapak satu-satunya orang dewasa yang pernah minta maaf duluan ke saya." Ia pulang ke Indonesia dua minggu kemudian, dengan satu diska berisi berkas kerjanya sendiri dan surat pengunduran diri dari LUMEN.
-! Saksi dapat menyerahkan dokumen yang ia kuasai secara sah dengan sukarela. Perlindungan saksi dan pelapor tersedia menurut UU 31/2014.
+! Saksi dapat menyerahkan dokumen yang ia kuasai secara sah dengan sukarela. Pelindungan saksi dan pelapor tersedia menurut UU 3/2026.
 < you: Saya menuntutmu waktu masih ada pilihan lain, karena saya ingin terlihat tegas. Itu salah, dan salahnya di saya. Mesin itu belajar dari berkas yang saya tulis dengan buruk.
 < you: Kalau kamu mau membawa pulang pekerjaanmu sendiri, yang memang milikmu, saya tunggu di pintu depan. Bukan data orang lain, Bagas.
 * [5 w+1 +bagas_kembali] Katakan bahwa ia selalu punya jalan pulang, tinggalkan kartu namamu, dan jangan mendesaknya malam ini.

@@ -244,7 +244,7 @@ andi [?wibisono_tersangka]: Surat penetapan tersangkanya sampai kemarin siang, P
 < you: Saya percaya Bu Endah. Kirim malam ini.
 * [1 s-2 +berkas_ditahan] Tahan berkasnya sampai ada penjelasan tertulis. Kewenangan menyidik ada padamu sejak surat perintah pertama.
 > Penolakanmu dicatat sebagai pembangkangan. Berkas tetap diambil, kali ini oleh petugas yang datang tanpa pemberitahuan.
-! Keberatan atas perintah pimpinan disampaikan melalui jalur resmi, bukan dengan menahan berkas.
+! Keberatan atas perintah pimpinan disampaikan melalui jalur resmi, bukan dengan menahan berkas. Yang wajib ditolak adalah perintah yang bertentangan dengan peraturan atau kode perilaku (Peraturan Kejaksaan 4/2024 Pasal 8 huruf e).
 < endah @telepon: Kamu benar, dan kamu akan kalah. Dua-duanya sekaligus. Biasakan dirimu.
 andi: Kalau berkasnya diambil, Pak, terus kita ini apa?
 you: Orang yang masih ingat isinya.

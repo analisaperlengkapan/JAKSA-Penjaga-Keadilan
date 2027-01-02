@@ -265,7 +265,7 @@ narrator @- [?sumpah_w]: Kamu memikirkan hal lain: sebuah ponsel barang bukti di
 ? {A} Bagaimana kamu menanggapi tawaran Tono?
 * [10 s+1 t+1 +b_buku_kas_tono +tono_jc] Jelaskan syarat menjadi saksi pelaku yang bekerja sama. Keringanannya diputus hakim setelah keterangannya diuji, bukan dijanjikan jaksa.
 > Tono menandatangani berita acara keterangan setebal empat puluh halaman. Tetapi ketika ditanya siapa "Pak W", ia berhenti di nama itu. "Kalau saya sebut, anak saya yang bayar."
-! Saksi pelaku yang bekerja sama dapat memperoleh penanganan khusus dan pertimbangan keringanan pidana menurut UU Perlindungan Saksi dan Korban. Jaksa tidak boleh menjanjikan putusan.
+! Saksi pelaku yang bekerja sama dapat memperoleh penanganan khusus dan pertimbangan keringanan pidana menurut UU Pelindungan Saksi dan Korban (UU 3/2026). Jaksa tidak boleh menjanjikan putusan.
 < you: Saya tidak menjual keringanan, Pak Tono. Saya hanya bisa menuliskan bahwa Bapak membantu, kalau Bapak memang membantu.
 * [4 +b_buku_kas_tono] Tolak. Tono memalsukan dokumen dengan tangannya sendiri; memberi keringanan berarti menghargai kejahatan yang terencana.
 > Tono diam. Buku kas itu tetap bukti kuat, tetapi tanpa penjelasannya, "Pak W" hanya dua huruf di kertas.
