@@ -736,10 +736,10 @@ theo: Klien saya tidak pernah menolak membayar. Klien saya menunda. Menunda itu 
 theo: Sebentar. Enam ratus dua belas itu angka dari mana? Separuhnya pekerja lepas, Pak Jaksa. Datang, angkat pasir, pulang. Yang lepas tidak wajib didaftarkan.
 ?db 2 [Siapa pekerjanya] Theo berkata separuh dari mereka bukan pekerja tetap. Bukti mana yang membantahnya?
 # Mereka bekerja terus-menerus pada perusahaan itu dan upahnya dibayar dengan potongan iuran.
-= slip-gaji | Slip gaji empat belas bulan | Nama yang sama setiap bulan, dengan kolom "potongan iuran". | ya | Perusahaan sendiri yang memotong iurannya. Orang yang tidak wajib didaftarkan tidak perlu dipotong.
-= kalender | Daftar hadir dari mandor | Enam hari seminggu, dengan tanda tangan, selama dua tahun. | ya | Datang setiap hari selama dua tahun bukan pekerjaan lepas, apa pun nama yang dipakai di kontraknya.
+= slip-iuran-polos | Slip gaji empat belas bulan | Nama yang sama setiap bulan, dengan kolom "potongan iuran". | ya | Perusahaan sendiri yang memotong iurannya. Orang yang tidak wajib didaftarkan tidak perlu dipotong.
+= hadir-mandor | Daftar hadir dari mandor | Enam hari seminggu, dengan tanda tangan, selama dua tahun. | ya | Datang setiap hari selama dua tahun bukan pekerjaan lepas, apa pun nama yang dipakai di kontraknya.
 = helm-las | Helm las Marto Suwito | Inisialnya digores dengan paku. | tidak | Helm itu milik satu orang yang hubungan kerjanya tidak dibantah. Yang diragukan Theo adalah tiga ratus orang lainnya.
-= foto-lapangan | Foto jembatan yang hampir jadi | Diambil minggu lalu dari seberang sungai. | tidak | Jembatan itu membuktikan bahwa ada pekerjaan, bukan siapa yang mengerjakannya dan sejak kapan.
+= jembatan | Foto jembatan yang hampir jadi | Diambil minggu lalu dari seberang sungai. | tidak | Jembatan itu membuktikan bahwa ada pekerjaan, bukan siapa yang mengerjakannya dan sejak kapan.
 = formulir | Formulir santunan yang kosong | Dibawa pulang istri Marto. | tidak | Itu akibatnya. Simpan untuk orang di ujung meja, bukan untuk pertanyaan ini.
 ~ Cari yang dibuat perusahaannya sendiri, berulang-ulang, untuk banyak orang.
 ~ siasat: Mengganti nama | Kewajiban dihindari dengan mengubah sebutan: pekerja menjadi "lepas", potongan menjadi "administrasi". Yang menentukan adalah kenyataannya, bukan istilahnya.

@@ -29,7 +29,7 @@ irvan | Irvan Maulana | IM | Kepala Seksi Perdata dan Tata Usaha Negara · Kejar
 @@SAGA 2 | Akar Tunggang | Menengah | Kejaksaan Negeri Tanjung Sela, kota pelabuhan yang hidup dari ikan dan nikel. Semua orang di sini ramah kepada pejabat baru. Kamu datang tanpa kenalan, dan mereka sudah tahu namamu.
 @start 2101
 @stats S=74 W=58 T=22
-@flags b_akta_berkah b_buku_kas_tono b_merpati_jejak b_hash_arisan wibisono_disidik merpati_2 seno_dipenjara kobra_tertangkap bagas_pulih aset_diblokir perkara_mirah_dihentikan darto_diproses danakilat_curiga
+@flags b_akta_berkah b_buku_kas_tono b_merpati_jejak b_hash_arisan wibisono_disidik merpati_2 seno_dipenjara kobra_tertangkap bagas_pulih aset_diblokir perkara_mirah_dihentikan darto_diproses danakilat_curiga b_fidusia_terlambat b_daftar_buru
 
 // ---------------------------------------------------------------------
 @@ACT 7 | Solar untuk Siapa | Nelayan yang tidak bisa melaut, dan truk tangki yang selalu keluar penuh | Kepala Seksi Tindak Pidana Khusus · Madya Wira Jaksa · Kejari Tanjung Sela
@@ -254,7 +254,7 @@ darsa: Silakan Bapak jelaskan di depan mereka. Apa salahnya orang ditolong? Bank
 darsa: Lalu kalau ada yang belum lunas, itu salah saya? Cuaca buruk, Pak Kasi. Ikan sepi. Mereka sendiri tahu laut. Utang itu soal nasib.
 ?db 2 [Utang dan nasib] Darsa menyalahkan cuaca. Dua benda mana yang kamu minta para nelayan letakkan di meja?
 # Utang itu tidak pernah lunas karena dibuat begitu, bukan karena ikannya sepi.
-= kuitansi | Kuitansi angsuran Mak Iyah | Pinjam tiga juta. Sudah dibayar tujuh juta. Sisanya tertulis empat juta. | ya | Cuaca tidak bisa membuat orang membayar dua kali lipat dan masih berutang lebih banyak daripada pinjamannya.
+= kuitansi-iyah-polos | Kuitansi angsuran Mak Iyah | Pinjam tiga juta. Sudah dibayar tujuh juta. Sisanya tertulis empat juta. | ya | Cuaca tidak bisa membuat orang membayar dua kali lipat dan masih berutang lebih banyak daripada pinjamannya.
 = jeriken | Jeriken dengan harga di tutupnya | Solar bersubsidi, dijual dua kali harga resmi kepada yang berutang. | ya | Yang berutang wajib membeli di tempatnya, dengan harga itu. Setiap kali melaut, utangnya ikut bertambah.
 = jaring | Jaring yang sobek | Belum sempat ditambal sejak musim lalu. | tidak | Jaring sobek justru mendukung cerita tentang nasib buruk.
 = kotak-amal | Kotak amal Masjid Al-Darsa | Penuh setiap Jumat. | tidak | Itu menunjukkan ia disegani. Tidak ada yang membantahnya.
@@ -433,12 +433,12 @@ andi: Dua koma empat miliar. (melipat surat itu) Gaji sopirnya saja menunggak ti
 mathilda: Burhan sekarang bilang ia cuma menyewakan mobil. Rokoknya milik orang, ia tidak tahu pitanya tidak ada. (meletakkan enam benda berjejer) Yang mana yang Bapak mau masuk berkas?
 ?b 3 Enam benda hasil penindakan ada di meja. Mana tiga yang kamu minta masuk berkas?
 # Burhan Effendi tahu rokok itu tidak berpita cukai, dan dialah yang mengedarkannya.
-= buku-besar | Buku setoran di dasbor mobil | Empat puluh satu warung, jumlah karton, dan uang yang sudah dibayar. | ya | Tulisannya tulisan Burhan, dan ia menagih sendiri. Orang yang hanya menyewakan mobil tidak punya pelanggan.
-= ponsel | Pesan kepada sopirnya | "Yang polos taruh paling bawah, tutup ikan." | ya | Ia tahu barangnya polos dan tahu harus disembunyikan. Itu menjawab alasan "tidak tahu".
-= tes-lab | Hasil uji laboratorium Bea dan Cukai | Seluruh contoh adalah hasil tembakau, tidak satu pun berpita. | ya | Sebelum bicara siapa yang mengedarkan, harus dibuktikan dulu bahwa yang diedarkan memang barang kena cukai tanpa pita.
+= setoran-rokok-polos | Buku setoran di dasbor mobil | Empat puluh satu warung, jumlah karton, dan uang yang sudah dibayar. | ya | Tulisannya tulisan Burhan, dan ia menagih sendiri. Orang yang hanya menyewakan mobil tidak punya pelanggan.
+= pesan-sopir | Pesan kepada sopirnya | "Yang polos taruh paling bawah, tutup ikan." | ya | Ia tahu barangnya polos dan tahu harus disembunyikan. Itu menjawab alasan "tidak tahu".
+= lab-rokok | Hasil uji laboratorium Bea dan Cukai | Seluruh contoh adalah hasil tembakau, tidak satu pun berpita. | ya | Sebelum bicara siapa yang mengedarkan, harus dibuktikan dulu bahwa yang diedarkan memang barang kena cukai tanpa pita.
 = rokok | Sebungkus rokok dari warung sebelah | Dibeli warga sesudah penindakan, tanpa segel. | tidak | Tidak ada yang menghubungkan bungkus ini dengan mobil Burhan. Tanpa segel dan berita acara, ia hanya sebungkus rokok.
-= buku-tabungan | Buku tabungan Mak Lela | Saldo dua ratus dua belas ribu rupiah. | tidak | Menjelaskan siapa yang miskin di perkara ini, tetapi bukan siapa yang mengedarkan.
-= podium | Foto Burhan bersama pejabat kabupaten | Diambil saat jalan sehat tahun lalu. | tidak | Berfoto bersama pejabat bukan tindak pidana cukai. Menyertakannya hanya memancing perkara lain sebelum waktunya.
+= tabungan-lela | Buku tabungan Mak Lela | Saldo dua ratus dua belas ribu rupiah. | tidak | Menjelaskan siapa yang miskin di perkara ini, tetapi bukan siapa yang mengedarkan.
+= jalan-sehat | Foto Burhan bersama pejabat kabupaten | Diambil saat jalan sehat tahun lalu. | tidak | Berfoto bersama pejabat bukan tindak pidana cukai. Menyertakannya hanya memancing perkara lain sebelum waktunya.
 ~ Satu untuk barangnya, satu untuk pengetahuannya, satu untuk perbuatannya.
 * [10 +burhan_terbukti +b_setoran_rokok] Barangnya, pengetahuannya, dan perbuatannya terbukti.
 > Burhan berhenti menelepon pada hari buku setoran itu dibacakan. Dua hari kemudian ia menyebut dermaga tempat rokoknya diturunkan.

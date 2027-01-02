@@ -542,12 +542,12 @@ bima [?gudang_dibenahi]: Komandan yang dulu Bapak datangi sekarang mengajar di s
 hapsoro: Dulu, Pak, ada pimpinan yang memutus semuanya sendiri. Sampai warna cat pagar. Antreannya empat bulan, dan pagarnya keburu roboh.
 ?b 3 map: Enam map tersisa di meja. Tiga di antaranya menurut undang-undang hanya bisa diputus Jaksa Agung sendiri. Yang mana?
 # Tiga map yang tidak boleh didelegasikan.
-= kesaksian | Tiga desa, empat puluh satu orang hilang | Hasil penyelidikan Komnas HAM tentang peristiwa dua puluh tiga tahun lalu. | ya | Penyidikan dan penuntutan pelanggaran hak asasi manusia yang berat ada pada Jaksa Agung, menurut UU 26/2000.
+= laporan-ham | Tiga desa, empat puluh satu orang hilang | Hasil penyelidikan Komnas HAM tentang peristiwa dua puluh tiga tahun lalu. | ya | Penyidikan dan penuntutan pelanggaran hak asasi manusia yang berat ada pada Jaksa Agung, menurut UU 26/2000.
 = putusan-lama | Putusan pengadilan tinggi yang keliru membaca undang-undang | Terdakwanya sudah bebas, tetapi kekeliruannya terus dikutip pengadilan lain. | ya | Putusannya sudah tetap dan batas waktu kasasinya lewat. Yang tersisa hanya kasasi demi kepentingan hukum, dan itu hanya dapat diajukan Jaksa Agung. Tujuannya meluruskan hukum, bukan menghukum orangnya lagi.
-= identitas | Polisi minta izin memeriksa seorang jaksa | Kepala seksi di daerah, diduga menganiaya seorang juru parkir. | ya | Undang-undang mensyaratkan izin Jaksa Agung sebelum seorang jaksa diperiksa, dengan beberapa pengecualian. Izin itu tidak bisa ditandatangani orang lain.
+= izin-periksa | Polisi minta izin memeriksa seorang jaksa | Kepala seksi di daerah, diduga menganiaya seorang juru parkir. | ya | Undang-undang mensyaratkan izin Jaksa Agung sebelum seorang jaksa diperiksa, dengan beberapa pengecualian. Izin itu tidak bisa ditandatangani orang lain.
 = kapal-nelayan | Lelang empat belas kapal rampasan | Termasuk dua yang sudah ditumbuhi pohon. | tidak | Badan Pemulihan Aset berwenang melaksanakannya. Yang dibutuhkan dari Jaksa Agung hanya target dan pengawasan.
 = jeriken | Tim koneksitas pencurian bahan bakar | Empat prajurit dan enam orang sipil. | tidak | Jaksa Agung Muda Pidana Militer mengoordinasikannya bersama polisi militer dan oditur.
-= buku-tulis | Kurikulum baru pendidikan jaksa | Menambah mata ajar bukti elektronik dan mengurangi baris-berbaris. | tidak | Badan Pendidikan dan Pelatihan bisa memutusnya sendiri, dan sudah menunggu tiga tahun supaya ada yang mengatakannya.
+= kurikulum | Kurikulum baru pendidikan jaksa | Menambah mata ajar bukti elektronik dan mengurangi baris-berbaris. | tidak | Badan Pendidikan dan Pelatihan bisa memutusnya sendiri, dan sudah menunggu tiga tahun supaya ada yang mengatakannya.
 ~ Yang satu menyangkut peristiwa paling berat, yang satu meluruskan hukum, yang satu menyangkut orang kita sendiri.
 * [10 +ham_berat_dibuka] Tiga map tinggal di mejamu, sisanya pulang dengan pemiliknya.
 > Pukul 09.50 enam orang keluar dengan map yang boleh mereka putuskan sendiri, dan berjalan sedikit lebih tegak. Map yang paling tipis kamu buka paling akhir: empat puluh satu nama, tiga desa, dua puluh tiga tahun. Kamu membentuk timnya sebelum makan siang.
@@ -607,9 +607,9 @@ hadi: Yang Mulia, mari kita sebut perkara ini dengan nama aslinya. Ini politik y
 hadi: Baik. Katakanlah ada pelanggaran. Istana Wakil Presiden mempekerjakan dua ratus orang. Ada staf yang terlalu setia, ada konsultan yang terlalu kreatif. Di mana tangan klien saya sendiri?
 ?db 2 [Tangannya sendiri] Hadi menyalahkan staf dan konsultan. Dua bukti mana yang berujung pada Wakil Presiden sendiri?
 # Ia melakukannya sendiri, bukan hanya membiarkan orang lain melakukannya.
-= memo | Notulen rapat kabinet malam itu | "Wakil Presiden meminta Pelaksana Tugas Jaksa Agung menandatangani pendapat hukum." | ya | Ia memintanya dengan mulutnya sendiri, di depan dua puluh tiga menteri.
-= buku-tamu | Buku tamu Istana Wakil Presiden | Direktur Kanopi Advisory datang tujuh kali. Tujuh kali pula diterima tanpa staf. | ya | Tidak ada staf yang bisa disalahkan atas pertemuan yang melarang staf masuk.
-= dokumen-niat | Presentasi dari kantor Kanopi | Gambar pohon dengan tulisan "elite lokal". | tidak | Itu menunjukkan rencana Kanopi. Hadi akan bertanya di halaman berapa nama kliennya tertulis.
+= notulen-kabinet | Notulen rapat kabinet malam itu | "Wakil Presiden meminta Pelaksana Tugas Jaksa Agung menandatangani pendapat hukum." | ya | Ia memintanya dengan mulutnya sendiri, di depan dua puluh tiga menteri.
+= tamu-wapres-polos | Buku tamu Istana Wakil Presiden | Direktur Kanopi Advisory datang tujuh kali. Tujuh kali pula diterima tanpa staf. | ya | Tidak ada staf yang bisa disalahkan atas pertemuan yang melarang staf masuk.
+= slide-pohon | Presentasi dari kantor Kanopi | Gambar pohon dengan tulisan "elite lokal". | tidak | Itu menunjukkan rencana Kanopi. Hadi akan bertanya di halaman berapa nama kliennya tertulis.
 = chip | Peladen berisi data warga | Delapan puluh juta nama. | tidak | Ini besarnya akibat bagi korban. Siapa yang memerintahkannya belum terjawab dari sini.
 = konstitusi | UUD 1945 dari meja kerjanya | Ada pembatas halaman di Pasal 8. | tidak | Membaca konstitusi bukan pelanggaran. Semua pejabat seharusnya begitu.
 ~ Cari ucapan dan pertemuan yang tidak bisa diwakilkan kepada staf.

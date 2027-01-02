@@ -232,7 +232,7 @@ Nilai limit @3603 | Harga minimal barang yang dilelang, ditetapkan penjual. Harg
 Prinsip tidak dipidananya korban @3602 | Korban perdagangan orang yang melakukan tindak pidana karena dipaksa pelaku tidak dipidana (Pasal 18 UU 21/2007). Dikenal sebagai non-punishment principle.
 Pembebasan kapal dengan jaminan @3653 | Kapal asing dan awaknya yang ditahan karena perkara perikanan di zona ekonomi eksklusif dapat dilepas dengan uang jaminan yang layak (Pasal 73 Konvensi Hukum Laut PBB, Pasal 104 UU Perikanan). Buktinya harus diamankan terpisah.
 Pinjaman nama @3603 | Orang yang namanya dicantumkan sebagai direktur atau pemilik, padahal pengendali dan penikmatnya orang lain. Penyidik mencari pemilik manfaat di belakangnya.
-Perampasan aset tanpa pemidanaan @4202 | Perampasan aset hasil kejahatan tanpa menunggu pelakunya dipidana, misalnya karena pelaku buron atau meninggal. RUU Perampasan Aset disetujui DPR pada 19 November 2026; menurut pemberitaan, penerapannya menunggu terbentuknya badan pengelola aset yang diamanatkan.
+Perampasan aset tanpa pemidanaan @4202 | Perampasan aset hasil kejahatan tanpa menunggu pelakunya dipidana, misalnya karena pelaku buron atau meninggal. RUU Perampasan Aset disetujui DPR pada 19 November 2026; menurut pemberitaan, baru berlaku dua belas bulan sesudah diundangkan dan menunggu terbentuknya badan pengelola aset yang diamanatkan.
 Kerugian lingkungan dan kerugian negara @4105 | Dalam perkara korupsi, kerugian keuangan negara harus nyata dan pasti. Mahkamah Agung pernah mengoreksi perhitungan yang memasukkan kerusakan lingkungan ke dalam kerugian negara; pemulihan lingkungan ditempuh lewat hukum lingkungan, misalnya gugatan ganti rugi dan pemulihan.
 Pemeriksaan terhadap jaksa @3606 | Dahulu pemanggilan, pemeriksaan, penangkapan, dan penahanan jaksa memerlukan izin Jaksa Agung. Putusan MK 15/PUU-XXIII/2025 menyatakan syarat itu inkonstitusional bersyarat: izin tidak diperlukan bila jaksa tertangkap tangan atau disangka melakukan tindak pidana tertentu, antara lain tindak pidana khusus dan kejahatan terhadap keamanan negara.
 Pemalsuan dalam arbitrase investasi @6103 | Klaim investor yang dibangun di atas dokumen palsu atau suap dapat dinyatakan tidak dapat diterima. Negara harus membuktikan pemalsuan itu dengan bukti forensik yang kuat, misalnya tanda tangan yang dipindai atau diterakan dengan mesin.
@@ -272,6 +272,10 @@ Penghentian penyidikan pajak @4306 | Untuk kepentingan penerimaan negara, Jaksa 
 Denda damai @4306 | Penyelesaian tindak pidana ekonomi dengan pembayaran denda yang disetujui Jaksa Agung (Pasal 35 ayat (1) huruf k UU Kejaksaan). Tidak berlaku untuk korupsi.
 Tangkap Buronan (Tabur) @5407 | Program Kejaksaan mencari tersangka, terdakwa, dan terpidana yang melarikan diri, supaya putusan dapat dilaksanakan.
 Pelaksanaan pidana mati @5407 | Pidana mati dijatuhkan dengan masa percobaan sepuluh tahun (Pasal 100 KUHP) dan dilaksanakan jaksa sesudah semua upaya hukum selesai. Karena tidak dapat dipulihkan, setiap keraguan harus diuji lebih dulu.
+Jaminan fidusia @1307 | Jaminan atas benda yang tetap dipakai pemberinya, misalnya motor yang masih dicicil. Lahir pada tanggal dicatat di kantor pendaftaran fidusia. Sertifikatnya berkekuatan eksekutorial, tetapi bila debitur keberatan menyerahkan bendanya, penarikannya lewat pengadilan (Putusan MK 18/PUU-XVII/2019 dan 2/PUU-XIX/2021).
+Keterangan untuk jabatan publik (clearance) @5106 | Keterangan Kejaksaan tentang ada atau tidaknya dugaan pelanggaran hukum yang sedang atau telah diproses dalam perkara pidana, atas permintaan instansi yang berwenang (Pasal 30C UU Kejaksaan). Isinya status perkara, bukan penilaian watak atau desas-desus.
+Grasi @6307 | Pengampunan dari Presiden berupa perubahan, peringanan, pengurangan, atau penghapusan pelaksanaan pidana bagi terpidana, dengan memperhatikan pertimbangan Mahkamah Agung (UU 22/2002 jo. UU 5/2010).
+Amnesti dan abolisi @6307 | Hak Presiden dengan memperhatikan pertimbangan DPR. Amnesti menghapus semua akibat hukum pidana; abolisi meniadakan penuntutan (Pasal 14 ayat (2) UUD 1945 dan UU Darurat 11/1954).
 @@END
 
 @@REF
@@ -342,4 +346,9 @@ UU 17/2023 @3608 | Kesehatan | Larangan mengedarkan obat yang tidak memenuhi sta
 UU 6/1983 sebagaimana terakhir diubah UU 6/2023 dan PMK 17/2025 @4306 | Ketentuan Umum dan Tata Cara Perpajakan | Faktur pajak fiktif (Pasal 39A) dan penghentian penyidikan untuk penerimaan negara (Pasal 44B).
 UU 10/1995 jo. UU 17/2006 @4306 | Kepabeanan | Pemberitahuan pabean yang tidak benar, penyelundupan, dan sanksinya.
 UU tentang Tata Cara Pelaksanaan Pidana Mati @5407 | Disetujui DPR 17 Desember 2026 | Masa percobaan, pemberitahuan, dan pelaksanaan pidana mati. Nomor undang-undangnya belum dapat dipastikan ketika versi ini disusun.
+UU 42/1999 @1307 | Jaminan Fidusia | Pendaftaran (Pasal 11), lahirnya jaminan (Pasal 14), kekuatan eksekutorial (Pasal 15), dan larangan mengalihkan benda jaminan tanpa persetujuan tertulis (Pasal 36). Cara penarikannya ditafsirkan Putusan MK 18/PUU-XVII/2019 dan 2/PUU-XIX/2021.
+UU 11/2021 Pasal 30C dan 34 @5106 | Keterangan dan pertimbangan hukum Kejaksaan | Keterangan untuk pengisian jabatan publik atas permintaan instansi yang berwenang, dan pertimbangan hukum kepada Presiden serta instansi pemerintah lain.
+UUD 1945 Pasal 14 @6307 | Grasi, rehabilitasi, amnesti, dan abolisi | Grasi dan rehabilitasi dengan pertimbangan Mahkamah Agung; amnesti dan abolisi dengan pertimbangan DPR.
+UU 22/2002 jo. UU 5/2010 @6307 | Grasi | Permohonan, pertimbangan, dan penyampaian salinan keputusannya. Putusan MK 107/PUU-XIII/2015 menghapus batas waktu satu tahun untuk mengajukannya.
+UU Darurat 11/1954 @6307 | Amnesti dan Abolisi | Akibat hukum pemberian amnesti dan abolisi oleh Presiden.
 @@END

@@ -206,12 +206,12 @@ anggun: Dari negara. (dengan sabar) Justru itu maksud saya. Bukan dari pasien.
 narrator @-: Ia mengatakannya tanpa berkedip, seperti menjelaskan hasil laboratorium yang kabarnya baik.
 ?b 3 Enam temuan dari rumah sakit itu ada di meja. Mana tiga yang paling membuktikan perkaranya?
 # Klaim operasi itu fiktif, dan pimpinan rumah sakit mengetahuinya.
-= rekam-medis | Dua ratus dua belas rekam medis | Tekanan darahnya sama semua: 120 per 80. Salah ketiknya juga sama. | ya | Tidak ada dua ratus dua belas orang yang tekanan darahnya sama pada hari yang sama. Berkas itu disalin dari satu halaman.
-= kalender | Catatan penerbangan dokter mata | Pada hari operasi, ia naik pesawat pukul 06.10 dan pulang dua hari kemudian. | ya | Satu-satunya dokter yang bisa mengoperasi tidak berada di kota itu. Ini tidak bisa dijelaskan sebagai salah ketik.
-= memo | Notulen rapat direksi | "Target klaim bulan ini 2,1 miliar. Pakai data yang lama." Diparaf direktur utama. | ya | Dua bukti lain menunjukkan klaimnya palsu. Yang ini menunjukkan siapa yang tahu dan menyuruh.
-= yayasan | Foto lobi rumah sakit | Marmer, lampu kristal, dan akuarium sepanjang enam meter. | tidak | Kemewahan bisa menjadi petunjuk ke mana uangnya pergi, tetapi tidak membuktikan klaimnya fiktif.
-= ponsel | Ulasan bintang satu di internet | "Antre empat jam, dokternya tidak ada." | tidak | Menarik, tetapi penulisnya tidak dikenal dan tanggalnya berbeda. Keluhan pelayanan bukan bukti klaim palsu.
-= piagam | Piagam "Rumah Sakit Ramah Pasien" | Diberikan tahun lalu oleh sebuah majalah. | tidak | Piagam itu justru akan dipakai pembela. Ia tidak menjawab apa pun tentang klaim.
+= rekam-kembar-polos | Dua ratus dua belas rekam medis | Tekanan darahnya sama semua: 120 per 80. Salah ketiknya juga sama. | ya | Tidak ada dua ratus dua belas orang yang tekanan darahnya sama pada hari yang sama. Berkas itu disalin dari satu halaman.
+= tiket-dokter | Catatan penerbangan dokter mata | Pada hari operasi, ia naik pesawat pukul 06.10 dan pulang dua hari kemudian. | ya | Satu-satunya dokter yang bisa mengoperasi tidak berada di kota itu. Ini tidak bisa dijelaskan sebagai salah ketik.
+= notulen-klaim | Notulen rapat direksi | "Target klaim bulan ini 2,1 miliar. Pakai data yang lama." Diparaf direktur utama. | ya | Dua bukti lain menunjukkan klaimnya palsu. Yang ini menunjukkan siapa yang tahu dan menyuruh.
+= foto-lobi | Foto lobi rumah sakit | Marmer, lampu kristal, dan akuarium sepanjang enam meter. | tidak | Kemewahan bisa menjadi petunjuk ke mana uangnya pergi, tetapi tidak membuktikan klaimnya fiktif.
+= ulasan-rs | Ulasan bintang satu di internet | "Antre empat jam, dokternya tidak ada." | tidak | Menarik, tetapi penulisnya tidak dikenal dan tanggalnya berbeda. Keluhan pelayanan bukan bukti klaim palsu.
+= piagam-rs | Piagam "Rumah Sakit Ramah Pasien" | Diberikan tahun lalu oleh sebuah majalah. | tidak | Piagam itu justru akan dipakai pembela. Ia tidak menjawab apa pun tentang klaim.
 ~ Satu yang menunjukkan berkasnya disalin, satu yang membuatnya mustahil, satu yang menunjukkan siapa yang tahu.
 * [10 +klaim_terbukti +b_rekam_medis] Palsu, mustahil, dan disengaja.
 > Dokter Anggun membaca notulen itu dua kali. Pada bacaan kedua ia meletakkan tasnya di lantai, seperti orang yang baru sadar pertemuan ini akan lama.
@@ -275,8 +275,8 @@ theo: Tendanya ada, Yang Mulia. Masih terbungkus, di gudang. Kalau niatnya jahat
 # Tenda itu tidak sedang menunggu jalan dibuka. Tenda itu sudah dialihkan.
 = tenda | Stiker "Tenda Perkemahan Premium" | Sudah menempel di separuh tumpukan. Label bantuannya dilepas. | ya | Barang yang sedang menunggu dikirim tidak perlu berganti nama.
 = tenda-resor | Faktur ke sebuah resor di pegunungan | Dua ratus tenda. Tertanggal hari keenam bencana. | ya | Longsornya belum dibersihkan ketika tendanya sudah dijual. Jalan ke resor itu rupanya terbuka.
-= gps | Data GPS truk ekspedisi | Tidak keluar dari kota sampai hari ketiga belas. | tidak | Ini justru cocok dengan cerita Theo: truknya menunggu jalan. Ia akan berterima kasih kepadamu.
-= foto-lapangan | Foto longsoran di kilometer empat puluh | Tebing menutup jalan selama sembilan hari. | tidak | Longsornya nyata, dan tidak ada yang membantahnya.
+= gps-tenda-polos | Data GPS truk ekspedisi | Tidak keluar dari kota sampai hari ketiga belas. | tidak | Ini justru cocok dengan cerita Theo: truknya menunggu jalan. Ia akan berterima kasih kepadamu.
+= longsor | Foto longsoran di kilometer empat puluh | Tebing menutup jalan selama sembilan hari. | tidak | Longsornya nyata, dan tidak ada yang membantahnya.
 = stetoskop | Catatan petugas kesehatan | Tujuh anak, radang paru. | tidak | Ini tentang akibatnya. Yang sedang dibahas adalah ke mana tendanya akan pergi.
 ~ Barang yang tertahan menunggu. Cari tanda bahwa yang ini tidak sedang menunggu.
 ~ siasat: Alasan yang separuhnya benar | Longsornya ada, tanggalnya cocok, dan gudangnya memang penuh. Yang harus dibantah hanya satu kata: "tertahan".

@@ -171,12 +171,12 @@ narrator: Sebuah meja panjang. Sebelas kursi. Di depan setiap piring ada kartu n
 maya: Di bawah fotonya ada nama berkas. "Yang membayar kamera." (membaca lagi) Kamera apa yang dibayar sebelas orang?
 ?b 3 Mana tiga yang menunjukkan bahwa pengakuan Hilman tidak bisa dipercaya seluruhnya?
 # Bukan bahwa ia tidak bersalah. Hanya bahwa ia tidak sendirian.
-= surat-tugas | Surat tugas Hilman | Waktu itu ia sedang mengikuti pendidikan di pulau lain, tinggal di asrama, dengan absensi harian. | ya | Orang yang mengaku membunuh di Waringin malam itu menandatangani daftar hadir delapan ratus kilometer dari sana.
-= buku-tamu | Buku ruang barang bukti | Dibuka pukul 01.10 dengan izin tertulis atasan. Parafnya dua huruf, dan bukan huruf depan nama Hilman. | ya | Direktur Reserse Narkoba tidak perlu izin untuk masuk ke gudangnya sendiri, kecuali yang masuk memang bukan dia.
-= rekening | Rekening istri Hilman | Masuk Rp3 miliar, sehari sebelum ia menyerahkan diri. Keterangannya: "biaya sekolah anak". | ya | Ada yang membayar pengakuan itu. Orang tidak membayar orang lain untuk mengakui perbuatannya sendiri.
+= tugas-hilman | Surat tugas Hilman | Waktu itu ia sedang mengikuti pendidikan di pulau lain, tinggal di asrama, dengan absensi harian. | ya | Orang yang mengaku membunuh di Waringin malam itu menandatangani daftar hadir delapan ratus kilometer dari sana.
+= buku-barbuk | Buku ruang barang bukti | Dibuka pukul 01.10 dengan izin tertulis atasan. Parafnya dua huruf, dan bukan huruf depan nama Hilman. | ya | Direktur Reserse Narkoba tidak perlu izin untuk masuk ke gudangnya sendiri, kecuali yang masuk memang bukan dia.
+= rekening-hilman | Rekening istri Hilman | Masuk Rp3 miliar, sehari sebelum ia menyerahkan diri. Keterangannya: "biaya sekolah anak". | ya | Ada yang membayar pengakuan itu. Orang tidak membayar orang lain untuk mengakui perbuatannya sendiri.
 = tawas | Lima bungkus tawas | Dibeli di toko kimia di belakang Polda. | tidak | Ini membuktikan penukarannya, dan Hilman memang ikut di situ. Ia tidak menjawab soal sendirian.
 = ponsel-jadul | Ponsel kedua belas | Ia serahkan sendiri, dalam plastik, bersih dari sidik jari siapa pun. | tidak | Aneh, memang. Tetapi pengacaranya akan bilang ia membersihkannya karena malu. Dugaan kita belum tentu bukti.
-= rekam-medis | Catatan dokter jiwa | Hilman susah tidur sejak dua bulan lalu. | tidak | Orang bersalah dan orang ketakutan sama-sama susah tidur.
+= dokter-hilman | Catatan dokter jiwa | Hilman susah tidur sejak dua bulan lalu. | tidak | Orang bersalah dan orang ketakutan sama-sama susah tidur.
 ~ Cari tiga benda yang membutuhkan orang kedua.
 * [10 +b_paraf_gudang +b_liontin +pengakuan_diuji] Asramanya, parafnya, dan uang sekolahnya.
 > Kamu membacakan ketiganya dengan suara biasa. Sesudah yang ketiga, Hilman menutup mata. "Anak saya tiga," katanya. "Yang bungsu suka menelepon saya waktu istirahat. Sejak minggu lalu ada yang mengantarnya pulang setiap hari, Pak. Mobilnya bagus. Saya tidak pernah memesan mobil."
@@ -228,9 +228,9 @@ panji: Izin itu saya teken, benar. Direktur saya minta masuk malam karena takut 
 ?db 2 [Cuma formalitas] Ia memilih kata itu dengan sengaja. Dua bukti mana yang menunjukkan bahwa izin itu bukan sekadar formalitas?
 ~ siasat: Kata yang menyentuh lukamu | Ia memakai kata yang pernah menjatuhkan keluargamu, supaya kamu marah atau luluh. Jawab dengan dua benda yang tidak punya perasaan.
 # Orang yang meneken tanpa membaca tidak mengubah isinya.
-= surat-tugas | Konsep izin yang dicoret | Semula tertulis "petugas: Dir. Narkoba". Dicoret tangan, diganti "petugas: pembawa surat". Tintanya sama dengan parafnya. | ya | Ia membaca, menimbang, dan menghapus nama. Itu kebalikan dari formalitas.
-= kalender | Jadwal pemusnahan | Dimajukan dua minggu atas perintah lisan Kapolda, sehari sesudah izin itu dipakai. | ya | Orang yang tidak tahu apa-apa tidak tergesa-gesa membakar sisanya.
-= tawas | Nota lima kilogram tawas | Dibeli tunai oleh orang bertopi. | tidak | Ada yang membelinya. Nota ini tidak tahu siapa yang menyuruh.
+= izin-dicoret | Konsep izin yang dicoret | Semula tertulis "petugas: Dir. Narkoba". Dicoret tangan, diganti "petugas: pembawa surat". Tintanya sama dengan parafnya. | ya | Ia membaca, menimbang, dan menghapus nama. Itu kebalikan dari formalitas.
+= jadwal-musnah | Jadwal pemusnahan | Dimajukan dua minggu atas perintah lisan Kapolda, sehari sesudah izin itu dipakai. | ya | Orang yang tidak tahu apa-apa tidak tergesa-gesa membakar sisanya.
+= nota-tawas | Nota lima kilogram tawas | Dibeli tunai oleh orang bertopi. | tidak | Ada yang membelinya. Nota ini tidak tahu siapa yang menyuruh.
 = karangan | Karangan bunga Kapolda | "Selamat atas pengungkapan perkara." | tidak | Mengirim bunga itu sopan. Hanya terasa janggal.
 = ponsel-jadul | Pesan "Kalian sudah makan?" | Dikirim pada malam penggalian. | tidak | Mengerikan, tetapi belum bisa dibuktikan siapa pengirimnya.
 ~ Cari bukti bahwa ia membaca kertasnya, dan bukti bahwa ia bertindak sesudahnya.

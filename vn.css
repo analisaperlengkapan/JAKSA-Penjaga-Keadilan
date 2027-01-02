@@ -383,6 +383,21 @@ button.option:focus-visible { border-color: var(--gold); background: rgba(34, 58
 .card.is-on .card-pic b { background: var(--gold); color: #251a05; }
 .card.is-on .card-pic b::after { content: "\2713"; position: absolute; inset: 0; display: grid; place-items: center; border-radius: 50%; background: var(--gold); font: 700 15px var(--sans); }
 @media (hover: hover) { .card:hover { border-color: rgba(240, 195, 90, 0.65); } }
+.card-slot { position: relative; display: flex; }
+.card-slot .card { flex: 1; min-width: 0; }
+/* Foto yang bisa diperbesar */
+.zoom-pic { position: relative; display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.zoom-pic img { display: block; }
+.lens { position: absolute; right: 6px; bottom: 6px; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: rgba(5, 11, 9, 0.72); color: #fff; pointer-events: none; }
+.lens svg { width: 17px; height: 17px; }
+.zoom-mini { position: absolute; top: 0; right: 0; width: 46px; height: 46px; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.zoom-mini .lens { top: 8px; right: 8px; bottom: auto; }
+.zoom-pic:focus-visible, .zoom-mini:focus-visible { outline: 3px solid var(--gold-2); outline-offset: 2px; }
+.overlay.zoom { z-index: 110; padding: 12px; background: rgba(3, 7, 6, 0.93); cursor: zoom-out; }
+.zoom figure { margin: 0; width: min(100%, 860px, calc((100vh - 120px) * 4 / 3)); }
+.zoom img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; box-shadow: var(--shadow); }
+.zoom figcaption { margin-top: 12px; color: var(--text); font: 400 19px/1.3 var(--serif); text-align: center; }
+.zoom .close-btn { position: absolute; top: 14px; right: 14px; width: 44px; height: 44px; background: rgba(5, 11, 9, 0.72); }
 .cards-go { position: sticky; bottom: 0; z-index: 2; width: 100%; margin-top: 12px; min-height: 52px; box-shadow: 0 -10px 22px rgba(5, 11, 9, 0.75); }
 .cards-go:disabled { position: static; box-shadow: none; background: #2a3a34; border-color: transparent; color: #c8c5b5; opacity: 1; cursor: default; }
 .review { display: grid; gap: 8px; margin: 0 0 14px; padding: 0; list-style: none; }
@@ -537,7 +552,8 @@ button.option:focus-visible { border-color: var(--gold); background: rgba(34, 58
 .clue { position: relative; padding: 10px 10px 14px; border-radius: 3px; background: var(--paper); color: var(--paper-ink); box-shadow: 0 6px 16px rgba(30, 16, 4, 0.45); transform: rotate(-0.7deg); }
 .clue:nth-child(2n) { transform: rotate(0.8deg); }
 .clue::before { content: ""; position: absolute; top: -6px; left: 50%; z-index: 1; width: 14px; height: 14px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #ff9b86, #b52d1b 60%); box-shadow: 0 3px 4px rgba(0, 0, 0, 0.45); }
-.clue img { width: 100%; aspect-ratio: 4 / 3; margin-bottom: 9px; object-fit: cover; border-radius: 2px; }
+.clue img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 2px; }
+.clue .zoom-pic { margin-bottom: 9px; }
 .clue strong { display: block; font: 400 17px/1.25 var(--serif); }
 .clue p { margin: 4px 0 0; color: #51472f !important; font-size: 13.5px; line-height: 1.5; }
 .tree-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 14px; background: #0c1814; }

@@ -117,9 +117,9 @@ ningsih: Tiga yang paling tipis sudah saya bereskan. Yang enam ini saya serahkan
 # Tiga usulan disposisi yang keliru menurut tugas tiap seksi dan subbagian.
 = stetoskop | Rumah sakit daerah minta pendapat hukum tentang kontrak alat kesehatan | Usulan: Seksi Tindak Pidana Umum | ya | Pendapat hukum untuk instansi pemerintah adalah tugas Seksi Perdata dan Tata Usaha Negara. Di Seksi Tindak Pidana Umum surat ini akan menunggu tersangka yang tidak pernah ada.
 = lelang | Tiga truk sitaan, putusannya sudah tetap, belum juga dilelang | Usulan: Subbagian Pembinaan | ya | Merawat, menyelesaikan, dan melelang barang rampasan adalah tugas Seksi Pemulihan Aset dan Pengelolaan Barang Bukti. Pembinaan mengurus pegawai, anggaran, dan perlengkapan kantor.
-= formulir | SMA Negeri 2 minta penyuluhan hukum tentang perundungan | Usulan: Seksi Tindak Pidana Khusus | ya | Penyuluhan dan Jaksa Masuk Sekolah ada di Seksi Intelijen. Seksi Tindak Pidana Khusus menangani korupsi.
+= surat-sma | SMA Negeri 2 minta penyuluhan hukum tentang perundungan | Usulan: Seksi Tindak Pidana Khusus | ya | Penyuluhan dan Jaksa Masuk Sekolah ada di Seksi Intelijen. Seksi Tindak Pidana Khusus menangani korupsi.
 = brondolan | Pemberitahuan penyidikan pencurian sawit dari Polsek | Usulan: Seksi Tindak Pidana Umum | tidak | Sudah benar. Perkara pidana umum dari kepolisian diikuti oleh Seksi Tindak Pidana Umum sejak pemberitahuan penyidikannya.
-= kuitansi | Laporan warga: pupuk bersubsidi sudah dibayar, tidak pernah datang | Usulan: Seksi Tindak Pidana Khusus | tidak | Sudah benar. Pupuk bersubsidi dibayar dengan uang negara, dan penyimpangannya menjadi urusan Seksi Tindak Pidana Khusus.
+= laporan-pupuk | Laporan warga: pupuk bersubsidi sudah dibayar, tidak pernah datang | Usulan: Seksi Tindak Pidana Khusus | tidak | Sudah benar. Pupuk bersubsidi dibayar dengan uang negara, dan penyimpangannya menjadi urusan Seksi Tindak Pidana Khusus.
 = kartu-pegawai | Usul kenaikan pangkat tiga pegawai | Usulan: Subbagian Pembinaan | tidak | Sudah benar. Kepegawaian ada di Subbagian Pembinaan.
 ~ Baca tujuannya, bukan isinya. Siapa yang membela instansi negara, siapa yang menjaga barang rampasan, dan siapa yang turun ke sekolah?
 * [10] Semua surat sampai ke meja yang benar.
@@ -206,9 +206,9 @@ sutan: Kebun kami bukan hutan tak bertuan. Ada pagar, ada gerbang, ada satpam du
 # Waktu Mbah Darmi memungut, tidak ada pagar yang dilewati dan tidak ada yang dipetik.
 = gembok | Kuitansi gembok gerbang | Dibeli tiga hari sesudah Mbah Darmi ditangkap. | ya | Gerbangnya memang ada sekarang. Kuitansinya bercerita sejak kapan.
 = brondolan | Sembilan kilo brondolan | Semuanya dari bahu jalan desa. Tidak satu pun dari tandan yang dipotong. | ya | Yang dipungut sudah lepas dan jatuh di jalan umum. Ini bukan orang yang masuk untuk memanen.
-= swafoto | Video yang ditonton dua juta orang | Mbah Darmi digiring, kakinya tanpa alas. | tidak | Video itu memperlihatkan penangkapannya, bukan tempat ia memungut.
-= kalender | Jadwal jaga satpam | Dua puluh empat jam, tiga regu. | tidak | Jadwal itu malah mendukung ucapan Sutan, dan belum membuktikan ada yang berdiri di sana.
-= peta-lahan | Peta ladang sebelum ada kebun | Nama bapak Mbah Darmi tertulis dengan pensil. | tidak | Penting untuk sengketa tanahnya kelak. Hari ini yang dibahas ada pagarnya atau tidak.
+= video-viral | Video yang ditonton dua juta orang | Mbah Darmi digiring, kakinya tanpa alas. | tidak | Video itu memperlihatkan penangkapannya, bukan tempat ia memungut.
+= jaga-satpam | Jadwal jaga satpam | Dua puluh empat jam, tiga regu. | tidak | Jadwal itu malah mendukung ucapan Sutan, dan belum membuktikan ada yang berdiri di sana.
+= peta-darmi | Peta ladang sebelum ada kebun | Nama bapak Mbah Darmi tertulis dengan pensil. | tidak | Penting untuk sengketa tanahnya kelak. Hari ini yang dibahas ada pagarnya atau tidak.
 = sepatu-bot | Sepatu bot satpam | Berlumpur sampai ke mata kaki. | tidak | Satpamnya rajin berkeliling. Justru itu yang sedang dikatakan Sutan.
 ~ Satu menjawab "sejak kapan dipagari", satu lagi menjawab "di mana dipungut".
 ~ siasat: Memindahkan waktu | Pagar yang ada hari ini diceritakan seolah sudah ada pada hari kejadian. Tanyakan tanggalnya.
@@ -456,11 +456,11 @@ syahrial: Ini Pak Kajari, orang baru di Kemuning. Selamat datang, Pak. Empat rat
 syahrial: Raksa itu sudah dipakai sejak zaman kakek kami. Kakek saya umur sembilan puluh masih naik pohon. Mana yang mati?
 ?db 2 [Yang tidak kelihatan] Ketua DPRD berkata raksa tidak pernah membunuh siapa pun di sini. Dua mana yang kamu minta dibuka di pendopo?
 # Raksa dari hulu sudah masuk ke tubuh orang di kampung ini.
-= tes-lab | Uji rambut tiga puluh murid SD | Sembilan belas di atas ambang batas. Tanpa nama. | ya | Ini tubuh anak-anak kampung ini, diukur laboratorium, diambil dengan izin orang tuanya. Tidak ada yang lebih dekat dari itu.
+= lab-rambut | Uji rambut tiga puluh murid SD | Sembilan belas di atas ambang batas. Tanpa nama. | ya | Ini tubuh anak-anak kampung ini, diukur laboratorium, diambil dengan izin orang tuanya. Tidak ada yang lebih dekat dari itu.
 = sampel-air | Air sungai dari dua tempat | Di atas tambang jernih. Di bawahnya, raksa enam kali batas aman. | ya | Dua botol dari sungai yang sama menunjukkan di mana racunnya masuk. Kakek Syahrial minum dari sungai yang belum begitu.
 = raksa | Sebotol raksa dari pondok | Separuh terpakai, tutupnya dari kain. | tidak | Tidak ada yang membantah raksanya dipakai. Yang diragukan adalah akibatnya.
 = wajan | Wajan dapur Bujang | Dasarnya keperakan. | tidak | Wajan itu akan mempermalukan satu orang miskin di depan tetangganya, dan belum membuktikan siapa yang sakit.
-= koran | Guntingan koran dari luar negeri | Kota nelayan yang diracuni raksa puluhan tahun lalu. | tidak | Ceritanya benar, tetapi jauh. Syahrial tinggal berkata bahwa orang sana berbeda.
+= koran-raksa | Guntingan koran dari luar negeri | Kota nelayan yang diracuni raksa puluhan tahun lalu. | tidak | Ceritanya benar, tetapi jauh. Syahrial tinggal berkata bahwa orang sana berbeda.
 = dulang | Dulang kayu milik Bujang | Pinggirnya sudah tipis. | tidak | Ini alat kerjanya, dan semua orang di pendopo punya yang sama. Siapa yang sakit tidak terbaca dari sana.
 ~ Yang dibantah adalah "di sini". Cari bukti yang berasal dari sini.
 ~ siasat: Satu kakek yang sehat | Satu contoh yang selamat dipakai untuk membantah bahaya bagi semua orang. Contoh dijawab dengan ukuran, bukan dengan contoh lain.
@@ -801,12 +801,12 @@ narrator @ningsih: Ningsih yang pertama melihatnya. Ia menancapkan sepuluh jarum
 ningsih: Dukun itu biasanya tinggalnya berpencar, kan, Pak? (menarik benang dari jarum pertama ke jarum terakhir) Yang ini kok antre.
 ?b 3 Mana tiga yang menunjukkan bahwa daftar itu dibuat untuk mendapatkan tanah?
 # Bukan siapa yang takut. Siapa yang untung kalau mereka takut.
-= peta-lahan | Sepuluh jarum di peta | Kesepuluh rumah berada di satu garis lurus, tepat di rencana jalan baru menuju tambang batu. | ya | Ketakutan tidak pernah lurus. Rencana jalan selalu lurus.
+= jarum-peta | Sepuluh jarum di peta | Kesepuluh rumah berada di satu garis lurus, tepat di rencana jalan baru menuju tambang batu. | ya | Ketakutan tidak pernah lurus. Rencana jalan selalu lurus.
 = cat-merah | Kaleng cat merah | Ditemukan di gudang kantor makelar tanah. Campurannya sama dengan cat di pintu Mbah Darmi. | ya | Ini menghubungkan tangan yang mengecat dengan orang yang mau membeli.
 = kafan | Bungkusan kain putih dan jarum | Ditemukan warga di bawah tangga rumah ketiga. | tidak | Benda seperti ini menakutkan dan gampang ditaruh siapa saja. Ia menjelaskan mengapa orang percaya, bukan siapa yang berkepentingan.
-= kontrak | Tiga surat jual beli tanah | Ditandatangani sehari sesudah tandanya muncul, dengan harga sepersepuluh. | ya | Urutannya jelas: tanda, malam yang panjang, lalu tanda tangan.
-= rekam-medis | Kartu Puskesmas tiga warga yang sakit | Dua radang paru-paru, satu demam berdarah. | tidak | Ini membantah santetnya. Ia belum menunjukkan siapa yang membuat daftar.
-= ponsel | Grup ronda, 214 anggota | Hampir semua orang meneruskan daftar itu. | tidak | Meneruskan berita bohong itu salah, tetapi dua ratus empat belas orang yang takut bukan pembuat rencananya.
+= tiga-jualbeli | Tiga surat jual beli tanah | Ditandatangani sehari sesudah tandanya muncul, dengan harga sepersepuluh. | ya | Urutannya jelas: tanda, malam yang panjang, lalu tanda tangan.
+= kartu-puskesmas | Kartu Puskesmas tiga warga yang sakit | Dua radang paru-paru, satu demam berdarah. | tidak | Ini membantah santetnya. Ia belum menunjukkan siapa yang membuat daftar.
+= grup-ronda | Grup ronda, 214 anggota | Hampir semua orang meneruskan daftar itu. | tidak | Meneruskan berita bohong itu salah, tetapi dua ratus empat belas orang yang takut bukan pembuat rencananya.
 ~ Cari tiga benda yang tetap masuk akal kalau kata "santet" dihapus dari ceritanya.
 * [10 +daftar_tanah] Garisnya, catnya, dan surat jual belinya.
 > Makelar itu punya nama, kantor, dan kalender dengan sepuluh tanggal dilingkari. Yang kesebelas juga sudah dilingkari. Ningsih mencari nama di tanggal itu, menemukannya, lalu diam: pemiliknya penjual gorengan di depan kantor Bawaslu.

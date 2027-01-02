@@ -12,30 +12,30 @@ terungkap ketika kamu sampai di sana.
 > adalah fiksi untuk edukasi. Game ini bukan produk resmi dan tidak berafiliasi
 > dengan Kejaksaan RI.
 
-## Ringkasan (versi 13.0.0)
+## Ringkasan (versi 13.1.0)
 
-- **7 saga**, **37 akta**, **279 bab** (226 bab utama dan 53 cabang)
+- **7 saga**, **37 akta**, **282 bab** (229 bab utama dan 53 cabang)
 - **17 jenjang jabatan**, dimulai dari calon jaksa, dengan mutasi antarsatuan
   kerja
-- **529 keputusan** dengan **1.637 pilihan**, minimal tiga di setiap keputusan kecuali
+- **546 keputusan** dengan **1.689 pilihan**, minimal tiga di setiap keputusan kecuali
   persimpangan karier dan penutup saga, masing-masing dengan akibat dan penjelasan hukum
-- **37 pilihan alat bukti**: dari beberapa benda di meja, mana yang benar-benar
+- **39 pilihan alat bukti**: dari beberapa benda di meja, mana yang benar-benar
   menjawab apa yang harus dibuktikan
-- **22 debat**: adu argumen lima sampai tujuh ronde melawan orang yang dalilnya masuk akal
+- **23 debat**: adu argumen lima sampai tujuh ronde melawan orang yang dalilnya masuk akal
 - **Perkara dari banyak bidang**: pidana umum, korupsi, pencucian uang, narkotika,
   siber, tambang, kelautan, kehutanan, satwa, lingkungan, tanah, cukai, pajak, perbankan,
-  asuransi, kesehatan, konsumen, lalu lintas, ketenagakerjaan, perkawinan, cagar budaya, merek,
+  asuransi, jaminan fidusia, kesehatan, konsumen, lalu lintas, ketenagakerjaan, perkawinan, cagar budaya, merek,
   pemilu, kekerasan seksual, perdagangan orang, pekerja migran, koneksitas, perdata, pelanggaran
   HAM yang berat, dan lintas negara
 - **Babak mencekam dan perkara besar**: desa yang terlalu sunyi, dan perkara yang menyentuh
   pejabat tinggi negara, bersama polsek sampai Mabes Polri, KPK, BPK, BPKP, PPATK, dan
   inspektorat daerah
-- **23 teka-teki berlampiran**: tabel data asli perkara yang harus dihitung
+- **26 teka-teki berlampiran**: tabel data asli perkara yang harus dihitung
   sendiri, dengan petunjuk opsional
 - **79 akhir**: 50 akhir cepat, 20 akhir saga, dan 9 akhir final, masing-masing
   sebuah adegan dengan tempat, waktu, dan percakapannya sendiri
-- **196 bukti**, **176 tokoh**, **119 istilah** glosarium, **67 rujukan** hukum
-- Sekitar **215 ribu kata** naskah, ditulis dalam format teks di `story/`
+- **200 bukti**, **180 tokoh**, **123 istilah** glosarium, **72 rujukan** hukum
+- Sekitar **222 ribu kata** naskah, ditulis dalam format teks di `story/`
 - **Adegan yang menanggapi pilihanmu**: tokoh utama ikut bicara, lawan bicaranya
   menjawab, dan banyak bab ditutup kejadian yang menarik ke bab berikutnya
 - **Pilihan lama yang kembali**: hampir setiap keputusan disinggung lagi di bab
@@ -44,8 +44,8 @@ terungkap ketika kamu sampai di sana.
   Adhyaksa BerAKHLAK, dan predikat akhir menurut cara penilaian kinerja pegawai negeri
 - **Kembali ke keputusan lama**: pilihan yang keliru bisa diulang dari titik mana
   pun tanpa memulai dari awal
-- **Ilustrasi realistis** satu layar penuh: potret semua tokoh, 120 latar lokasi,
-  dan 157 foto barang bukti
+- **Ilustrasi realistis** satu layar penuh: potret semua tokoh, 121 latar lokasi,
+  dan 365 foto barang bukti
 - **Seragam, tanda pangkat, dan atribut Kejaksaan** mengikuti Peraturan
   Kejaksaan 4/2021, dan berganti sesuai jabatan serta adegan
 - **Alur calon jaksa, nama pangkat, dan sanksi** mengikuti PP 46/2026 tentang
@@ -110,7 +110,8 @@ dan mengubah akhir final.
 - Tampilan sinematik satu layar penuh: tokoh dan latar mengikuti kejadian yang
   sedang diceritakan, penelepon tampil dalam bingkai, suasana mengikuti jam
   kejadian, dan jabatan serta seragam tokoh berubah seiring waktu cerita.
-- Barang bukti tampil sebagai foto di hasil keputusan dan di Papan Bukti.
+- Barang bukti tampil sebagai foto di hasil keputusan dan di Papan Bukti. Ketuk
+  fotonya untuk memperbesar.
 - Seluruh aset dimuat dari repositori ini, tanpa CDN.
 
 ## Indikator dan nilai
@@ -174,7 +175,7 @@ lalu ketuk **Pasang aplikasi** di layar judul, atau:
 - **Windows, Mac, Linux**: ikon pasang di kolom alamat Chrome atau Edge, atau
   **File → Tambahkan ke Dock** di Safari.
 
-Saat pertama kali dibuka sesudah dipasang, semua gambar (± 21 MB) disimpan ke
+Saat pertama kali dibuka sesudah dipasang, semua gambar (± 25 MB) disimpan ke
 perangkat. Setelah itu seluruh game, termasuk Mode Klasik, berjalan tanpa
 internet dan memperbarui diri sendiri setiap kali ada versi baru.
 
@@ -184,10 +185,10 @@ Halaman unduhan: **`download.html`**
 
 APK yang saat ini tersimpan di repositori:
 
-- Berkas: [`download/JAKSA-Penjaga-Keadilan-v13.0.0.apk`](download/JAKSA-Penjaga-Keadilan-v13.0.0.apk) (± 23 MB)
-- Versi: **13.0.0** (`versionCode 66`), isinya sama dengan versi web
+- Berkas: [`download/JAKSA-Penjaga-Keadilan-v13.1.0.apk`](download/JAKSA-Penjaga-Keadilan-v13.1.0.apk) (± 26 MB)
+- Versi: **13.1.0** (`versionCode 67`), isinya sama dengan versi web
 - Minimum Android: **6.0 (API 23)**
-- SHA-256: lihat [`download/JAKSA-Penjaga-Keadilan-v13.0.0.apk.sha256`](download/JAKSA-Penjaga-Keadilan-v13.0.0.apk.sha256)
+- SHA-256: lihat [`download/JAKSA-Penjaga-Keadilan-v13.1.0.apk.sha256`](download/JAKSA-Penjaga-Keadilan-v13.1.0.apk.sha256)
 
 APK 12.5.0 sampai 12.9.1 bisa langsung diperbarui dengan APK ini. Versi 11 harus dihapus dulu:
 sertifikatnya berbeda sehingga Android menolak pembaruan langsung. Simpanan di
@@ -327,8 +328,8 @@ teka-teki langsung dari tabelnya (`scripts/check-puzzles.mjs`) dan menjaga agar
 jawaban terbaik tidak bisa ditebak dari panjang teksnya. Perkenalan tokoh juga
 dijaga: nama dan jabatan tidak dijelaskan dua kali, dan "Jaksa Muda" hanya
 dipakai sebagai jenjang jabatan. Pada naskah saat ini
-seluruh 279 bab dan 79 akhir dapat dicapai, dan jalur terbaik dari Saga I sampai
-akhir final bernilai 5050/5050 poin.
+seluruh 282 bab dan 79 akhir dapat dicapai, dan jalur terbaik dari Saga I sampai
+akhir final bernilai 5220/5220 poin.
 
 ### Tanda tangan rilis
 

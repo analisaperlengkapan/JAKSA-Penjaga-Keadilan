@@ -723,6 +723,7 @@ data.chapters.forEach((ch) => {
       const top = Math.max(...choice.options.map((o) => o.points));
       if (choice.options.filter((o) => o.points === top).length !== 1) fail(ew, 'teka-teki harus punya tepat satu jawaban terbaik');
     }
+    if (/^[a-z]/.test(choice.prompt)) fail(where, `keputusan ${ci + 1}: pertanyaan harus diawali huruf besar ("${choice.prompt.slice(0, 30)}"); sebutan kartu butuh titik dua: ?b 3 surat: ...`);
     if (choice.pick) {
       const pick = choice.pick;
       const pw = pick._where;

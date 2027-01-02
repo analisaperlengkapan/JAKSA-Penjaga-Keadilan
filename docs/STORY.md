@@ -350,7 +350,7 @@ Contoh cabang yang bergabung kembali dan bercabang lagi:
 
 ## Teka-teki berlampiran
 
-Dua puluh tiga keputusan menampilkan tabel data perkara. Jawabannya tidak bisa
+Dua puluh enam keputusan menampilkan tabel data perkara. Jawabannya tidak bisa
 ditebak dari nada kalimat; pemain harus menghitung atau mencocokkan sendiri.
 Tingkatnya naik dari pembagian sederhana sampai kombinasi suara. Petunjuk boleh
 dibuka tanpa mengurangi poin, dan layar akhir mencatat berapa yang terpecahkan
@@ -361,6 +361,7 @@ tanpa petunjuk.
 | 1002 | Dokumen dalam berkas | Mencocokkan tanggal dan isi berita acara |
 | 1103 | Berat yang sebenarnya | Perbandingan timbangan |
 | 1402 | Laporan yang mustahil | Mencocokkan tanggal |
+| 1307 | Tujuh surat | Mengurutkan tanggal surat dan mencari yang belum ada pada hari kejadian |
 | 1407 | Nama yang dipinjam | Nomor induk kependudukan dan tanggal lahir |
 | 1603 | Malam tanpa kabar | Mencocokkan jadwal padam dengan kabar yang terlambat |
 | 2202 | Sumber kromium | Membaca perubahan sepanjang sungai |
@@ -375,7 +376,9 @@ tanpa petunjuk.
 | 4302 | Penerima yang sebenarnya | Urutan tanggal dan jumlah uang |
 | 4306 | Empat permohonan | Pajak, denda empat kali, dan tahap perkaranya |
 | 4503 | Dari siapa untuk siapa | Menjumlahkan setoran dan mengurangi biaya |
+| 5106 | Satu hari pelantikan | Menghitung masa larangan dan syarat sampai hari pelantikan |
 | 5103 | Cek yang hilang dari buku | Rekonsiliasi saldo |
+| 6307 | Tiga syarat amnesti | Perkalian sederhana yang dikalahkan sebuah skor |
 | 6404 | Tujuh kursi Dewan | Logika tempat duduk |
 | 6502 | Empat pesan pukul 23.04 | Selisih zona waktu |
 | 6504 | Satu yang berbohong | Logika empat kesaksian |
@@ -393,6 +396,7 @@ utama tidak bergantung padanya; sebagian meninggalkan satu benang yang ditagih b
 | 1207 | Hari Rabu | Lalu lintas, uang palsu, disabilitas mental, konsumen · Seksi Tindak Pidana Umum | Rem truk pasir yang dilaporkan rusak tiga kali; rem itu milik juragannya. Uang palsu di kotak amal. Pelempar kaca loket yang sedang kambuh. Beras lima kilo yang beratnya empat kilo tiga ons. |
 | 1004 | Toga Pinjaman | Peradilan semu di Badiklat | Debat pertama, melawan Dimas, tentang pencuri tujuh potong jemuran. |
 | 1306 | Kardus Nomor Sembilan | Satwa dilindungi, penyidik kehutanan | Sembilan belas kukang di kardus kue kering. Debat pertama melawan advokat Theo Panjaitan, yang kembali di 2407. |
+| 1307 | Tiga Puluh Satu dari Tiga Puluh Enam | Jaminan fidusia dua arah, penagihan dengan kekerasan, data pribadi | Anwar, tukang ojek, kehilangan motornya di depan apotek dua hari sebelum hak perusahaan atas motor itu lahir. Kejahatan fidusia juga bisa dilakukan debitur: Hendrik Salim menjual tujuh motor yang belum lunas. |
 | 1407 | Yang Namanya Dipinjam | BOS, pupuk bersubsidi, barang bukti yang mudah busuk · Seksi Tindak Pidana Khusus | Kepala sekolah yang salah pos tetapi atapnya benar-benar ada. Petani yang jatah pupuknya diambil orang mati. |
 | 2106 | Rokok Tanpa Nama | Cukai · penyidik Bea dan Cukai | Pemilik warung dan distributor disangka sama berat. Pilih bukti bahwa Burhan, distributornya, tahu dan mengedarkan. |
 | 2308 | Meja Sebelah | Umrah dan pencucian uang, pembubaran perseroan, kekerasan seksual, pekerja migran | Seminggu menjadi pelaksana harian Kasi Tindak Pidana Umum. Korban kekerasan seksual tidak pernah ditampilkan; yang ditolak adalah "damai"-nya. |
@@ -409,6 +413,8 @@ utama tidak bergantung padanya; sebagian meninggalkan satu benang yang ditagih b
 | 4305 | Polis Nomor Dua Belas Ribu | Asuransi dan pasar modal | Ratih dari perkara arisan (Akta 4) termasuk pemegang polis. Pilih bukti rekayasa harga saham. |
 | 5406 | Sembilan Map di Meja Panjang | Semua bidang dan badan Kejaksaan Agung | Apa yang hanya boleh diputus Jaksa Agung sendiri. |
 | 5407 | Map yang Paling Tipis | Pidana mati, pelanggaran HAM yang berat, buronan · Jaksa Agung | Sarung tangan yang tidak pernah diuji. Ibu yang berdiri setiap Kamis. |
+| 5106 | Sedang atau Telah | Keterangan untuk calon pejabat (*clearance*) · Jaksa Agung Muda Intelijen | Delapan belas nama dari Istana. Nomor lima belas ditulis tangan. Panji ada di daftar itu, dan jawaban yang jujur tentangnya dipakai lagi di 6501 dan 6506. |
+| 6307 | Tiga Kata untuk Ampun | Pertimbangan hukum grasi, amnesti, dan abolisi | Presiden meminta tiga pertimbangan. Debat melawan Rizal tentang abolisi untuk rekan separtainya. Tumirah, istri orang yang meninggal di penjara karena kesaksian palsu, meminta pengakuan, bukan ampun. |
 | 6306 | Syarat Seorang Hakim | Bantuan timbal balik, Jaksa Agung Muda Pembinaan selaku pusat koordinasi | Tiga lampiran untuk hakim Saint Corvin. |
 | 7307 | Tiga Lampiran | Bukti untuk sidang internasional | Tiga bukti yang boleh ditunjukkan kepada delegasi tanpa membahayakan saksi. |
 | 7407 | Hak Jawab | Debat pleno | Debat terakhir melawan Ilse Varga. |
@@ -430,10 +436,11 @@ undang-undang yang memberi jaksa tugas khusus. Nomor di kolom kanan adalah bab.
 | KDRT, kekerasan seksual, perdagangan orang | 1206, 2308, 3602 |
 | Pekerja migran, penyelundupan manusia, keimigrasian | 2308, 3608, 2204 |
 | Lalu lintas, uang palsu, disabilitas mental, konsumen | 1207 |
-| Siber, data pribadi, judi daring, pemalsuan wajah | 1302, 3506, 4401, 5201 |
+| Siber, data pribadi, judi daring, pemalsuan wajah | 1302, 1307, 3506, 4401, 5201 |
 | Satwa, kehutanan, tambang, lingkungan hidup, perkebunan | 1306, 2502, 2507, 2201–2205 |
 | Perikanan dan pelayaran, termasuk peradilan perikanan | 2102, 3601–3607 |
 | Cagar budaya, merek dan indikasi geografis, obat palsu | 3608, 2509 |
+| Jaminan fidusia dan penagihan dengan kekerasan | 1307 |
 | Keselamatan kerja dan ketenagakerjaan | 2509, 2407 |
 | Pemilu, pilkada, Sentra Gakkumdu | 2501–2505, 2554, 5204 |
 | Terorisme dan bahan peledak | 3301–3305, 3406 |
@@ -452,6 +459,7 @@ undang-undang yang memberi jaksa tugas khusus. Nomor di kolom kanan adalah bab.
 | Pembubaran perseroan, pailit, pembatalan perkawinan | 2308, 2509 |
 | **Intelijen dan ketertiban umum** | |
 | Penyuluhan hukum, pengamanan proyek strategis, buronan, pencegahan ke luar negeri | 1105, 3608, 5407, 2204 |
+| Keterangan untuk pengisian jabatan publik (*clearance*) | 5106 |
 | **Pemulihan aset** | |
 | Penelusuran, lelang, pengembalian, pemusnahan barang bukti | 1501, 3603, 3105, 3702 |
 | **Pelaksanaan putusan dan pengawasan** | |
@@ -459,20 +467,22 @@ undang-undang yang memberi jaksa tugas khusus. Nomor di kolom kanan adalah bab.
 | Pengawasan dan disiplin jaksa | 2402, 3606, 4404 |
 | **Jaksa Agung** | |
 | Pengesampingan perkara, kasasi demi kepentingan hukum, peninjauan kembali, izin pemeriksaan jaksa | 5403–5406, 7405, 4404 |
+| Pertimbangan hukum kepada Presiden: grasi, amnesti, abolisi | 6307 |
 | Bantuan timbal balik, ekstradisi, perjanjian internasional | 2205, 6303, 6306, 7401–7403 |
 
-Yang hanya disinggung dan belum punya keputusan sendiri: pertimbangan hukum grasi dan amnesti, fidusia,
-serta penelusuran latar belakang calon pejabat (*clearance*).
+Peta ini dipakai untuk memeriksa bahwa setiap kewenangan punya sekurangnya satu keputusan di dalam
+cerita, bukan hanya disebut. Yang belum jelas aturan pelaksanaannya (misalnya Undang-Undang Perampasan
+Aset yang baru disetujui) hanya disebut apa adanya di glosarium.
 
 ## Pilih bukti dan debat
 
-Tiga puluh tujuh keputusan meminta pemain memilih kartu bukti: enam belas berdiri sendiri (1206, 1207,
-1606, 2106, 2605, 2506, 2508, 3704, 3207, 3608, 3506, 4305, 5406, 6503, 6306, 7307) dan dua puluh satu
+Tiga puluh sembilan keputusan meminta pemain memilih kartu bukti: tujuh belas berdiri sendiri (1206, 1207,
+1307, 1606, 2106, 2605, 2506, 2508, 3704, 3207, 3608, 3506, 4305, 5406, 6503, 6306, 7307) dan dua puluh dua
 menjadi ronde di dalam debat.
 Pengecohnya selalu benda yang wajar ada di perkara itu tetapi tidak menjawab apa yang harus
 dibuktikan, atau diperoleh dengan cara yang membuatnya mudah ditolak.
 
-Dua puluh dua bab berisi debat lima sampai tujuh ronde. Setiap lawan membawa dalil yang benar
+Dua puluh tiga bab berisi debat lima sampai tujuh ronde. Setiap lawan membawa dalil yang benar
 sebagian, dan setiap ronde membuka nama siasatnya sesudah dijawab. Dalam satu debat ada ronde
 memilih argumen, biasanya satu ronde mengajukan bukti, dan satu ronde mencari kalimat lawan yang
 membantah kalimatnya sendiri. Menang memberi penanda yang disebut lagi di adegan berikutnya;
@@ -500,6 +510,7 @@ sering membuka barang bukti baru.
 | 6103 | Ashdown | majelis arbiter | Investasi yang lahir dari suap |
 | 6204 | Marsh | Menteri Luar Negeri | Kael sebagai alat tukar |
 | 6506 | Panji | Presiden dan Kompolnas | Perintah yang tidak mau ditulis |
+| 6307 | Rizal | Presiden | Abolisi untuk perkara yang belum diputus |
 | 6402 | Varga | para tamu demonstrasi | Mesin yang katanya tidak bisa disuap |
 | 7305 | Nadia | pers dari tiga puluh negara | Apakah Jaksa Agung bebas memeriksa Presiden |
 | 7407 | Varga | para delegasi | Pasal 9 |

@@ -14,12 +14,13 @@ sekar | Sekar Wiranti | SW | Anggota Bawaslu | Anggota Bawaslu | #c4b49a | hijab
 agen | Pemilik Agen Kurir | AK | Pemilik agen kurir di Waringin | Pemilik Agen | #8b8478 | glasses | Hampir tiga puluh tahun mencatat kiriman orang, dan ingat hampir semuanya.
 teknisi | Teknisi Vendor | TV | Teknisi pusat data | Teknisi · Saksi | #5f7a99 | mustache | Dibayar lima puluh juta untuk satu kunjungan, dan tidak bertanya mengapa.
 siber | Analis Siber | AS | Ahli forensik digital | Forensik Digital | #5f7a99 | glasses | Bicara cepat, mengetik lebih cepat, dan lupa makan siang sejak dua hari lalu.
+salmah | Salmah Nasution | SN | Jaksa Agung Muda Intelijen | JAM Intelijen | #a7adb8 | suit short grey | Tahu banyak hal tentang banyak orang, dan dibayar untuk tidak menuliskannya.
 @@END
 
 @@SAGA 5 | Mahkota | Ekstrem | Jakarta, pusat kekuasaan. Pengirim surat yang mengikutimu sejak Waringin akhirnya punya alamat. Di mahkota, hukum diuji oleh orang-orang yang ikut membuatnya.
 @start 5101
 @stats S=80 W=66 T=46
-@flags b_akta_berkah b_merpati_jejak wibisono_disidik bagas_pulih b_email_kael b_saham_snp b_bw_baskara b_tunas_jaringan kael_dpo baskara_dicatat b_server_kilat b_usb_endah usb_sah b_jalan_merdeka b_peta_tunas galang_bersaksi rute_bocor_jakarta b_dvi_ragu dvi_dicatat pemuda_bebas gubernur_tersangka_sah endah_dipercaya b_pola_baskara b_pengakuan_dimas dimas_jc alya_aman b_yayasan_wiratama b_meridian_trust b_pasir_kuarsa wiratama_disidik menteri_tersangka b_rekaman_paulus paulus_bersaksi b_teddy_pelanggan b_deepfake_sumber b_johan_pesan johan_kpk johan_bicara taat_pemeriksaan b_hgu_kemuning hgu_diperiksa darmi_dimaafkan pilkada_bersih aldo_saksi b_pkdd_kemuning pkdd_dilaporkan serah_terima_rapi rentut_objektif b_corvin_custody b_garda_corvin corvin_dicatat kalapas_disidik kripto_dibekukan dodi_selamat kobra_dilindungi b_utusan_kejaksaan utusan_dilaporkan b_rekening_diam abk_diselamatkan b_kapal_sama b_sandi_aswas b_lelang_atur b_jaminan_tunas b_pelat_lintang yusran_diproses kapal_nelayan surat_kapal b_jam_galang
+@flags b_akta_berkah b_merpati_jejak wibisono_disidik bagas_pulih b_email_kael b_saham_snp b_bw_baskara b_tunas_jaringan kael_dpo baskara_dicatat b_server_kilat b_usb_endah usb_sah b_jalan_merdeka b_peta_tunas galang_bersaksi rute_bocor_jakarta b_dvi_ragu dvi_dicatat pemuda_bebas gubernur_tersangka_sah endah_dipercaya b_pola_baskara b_pengakuan_dimas dimas_jc alya_aman b_yayasan_wiratama b_meridian_trust b_pasir_kuarsa wiratama_disidik menteri_tersangka b_rekaman_paulus paulus_bersaksi b_teddy_pelanggan b_deepfake_sumber b_johan_pesan johan_kpk johan_bicara taat_pemeriksaan b_hgu_kemuning hgu_diperiksa darmi_dimaafkan pilkada_bersih aldo_saksi b_pkdd_kemuning pkdd_dilaporkan serah_terima_rapi rentut_objektif b_corvin_custody b_garda_corvin corvin_dicatat kalapas_disidik kripto_dibekukan dodi_selamat kobra_dilindungi b_utusan_kejaksaan utusan_dilaporkan b_rekening_diam abk_diselamatkan b_kapal_sama b_sandi_aswas b_lelang_atur b_jaminan_tunas b_pelat_lintang yusran_diproses kapal_nelayan surat_kapal b_jam_galang b_fidusia_terlambat b_daftar_buru
 
 // ---------------------------------------------------------------------
 @@ACT 25 | Merpati | Undangan makan malam dari orang yang selalu tahu lebih dulu | Wakil Jaksa Agung · Nindya Pati Jaksa · Kejaksaan Agung
@@ -33,6 +34,7 @@ siber | Analis Siber | AS | Ahli forensik digital | Forensik Digital | #5f7a99 |
 @@CLUE b_papan_faksi | Papan lawan faksi | Setiap tersangka besar yang kamu tangani (Bupati Hartawan, Gubernur Surya, Menteri Iskandar, Johan) adalah penghalang faksi Wakil Presiden.
 @@CLUE b_merpati_sebelas | Sebelas penerima | Buku catatan kurir: surat merpati dikirim kepada sebelas jaksa lain selama hampir tiga puluh tahun. Salah satunya E. Larasati.
 @@CLUE b_jm_aliran | Aliran rekening JM | Rekening JM menerima dana dari Tunas, Meridian Trust, dan Kilat Data; keluar ke lembaga survei, agensi pendengung, dan Kanopi Advisory.
+@@CLUE b_nama_titipan | Nomor lima belas | Lampiran surat Istana yang lembar keduanya ditukar: satu nama ditambahkan, dan angkanya ditulis tangan dengan tinta biru, miring ke kanan.
 @@CLUE b_indeks_am | Indeks AM-80 | Map di Yayasan Adiwangsa: "AM-80", daftar isi sebuah arsip berisi profil delapan puluh juta orang, dengan bagian khusus bertanda merah.
 
 @@NODE kirana | Kirana Adiwangsa | 5 | Merpati · kepala staf Wakil Presiden | ?b_kirana_merpati
@@ -264,6 +266,117 @@ hartono: Ibu Anda sehat? Jalan ke Rengasgede sekarang mulus. Saya yang meresmika
 @place Istana Wakil Presiden · Halaman
 narrator @-: Ajudan mengejarmu sampai ke mobil dengan bingkisan: kain batik tulis, dibungkus rapi, katanya untuk ibumu. Malamnya kain itu sampai di meja petugas gratifikasi, dengan formulir yang kamu isi sendiri. Petugasnya sudah hafal tulisan tanganmu.
 
+=== 5106 | Sedang atau Telah
+@place Kejaksaan Agung · Ruang Wakil Jaksa Agung
+@time Tahun 21 · Bulan ke-1 · Akhir bulan
+@bg agung
+@focus Keterangan Kejaksaan tentang calon pejabat publik: apa yang boleh ditulis, dan apa yang hanya boleh diketahui.
+@note Istana akan melantik delapan belas pejabat. Sebelum itu, Kejaksaan ditanya satu hal tentang masing-masing: adakah perkara pidana yang sedang atau telah diproses.
+@puzzle Lima calon, satu hari pelantikan. Ada satu yang tidak mungkin ikut.
+narrator @salmah: Salmah Nasution masuk membawa map abu-abu dan memilih kursi yang membelakangi jendela, kebiasaan orang yang tiga puluh tahun bekerja di bidang intelijen.
+salmah: Dari Kementerian Sekretariat Negara, Pak. Delapan belas nama, satu pertanyaan. (membacanya tanpa kacamata) "Apakah yang bersangkutan sedang atau telah diproses dalam perkara pidana." Ditunggu sampai Jumat.
+you: Cuma itu yang mereka tanyakan?
+salmah: Cuma itu yang boleh kita jawab. (meluruskan map itu dengan tepi meja) Yang sulit dari pekerjaan saya bukan mencari tahu, Pak. Yang sulit, tidak menuliskannya.
+narrator: Lima belas nama selesai sebelum makan siang. Satu pernah didenda karena menabrak gapura desa. Dendanya sudah dibayar, dan gapuranya sekarang lebih bagus. Tinggal tiga nama yang sejak tadi ditahan Salmah di bawah telapak tangannya.
+salmah: Ishak Nuwa, calon Kepala Badan Pangan. (memutar ponselnya ke arahmu) Videonya sudah ditonton empat juta kali. Seorang perempuan menangis, katanya ditipu soal tanah. Surat kalengnya juga ada. Laporan polisi tidak ada. Penyelidikan tidak ada. Saya cari dua kali.
+you: Perempuan di video itu siapa?
+salmah: Belum ada yang tahu. Di kolom komentarnya ada tiga ribu orang yang mengaku saudaranya.
+? {A} Video itu sudah ditonton empat juta orang, dan suratnya ada di tanganmu. Apa yang kamu tulis untuk Ishak Nuwa?
+* [5] "Ada informasi masyarakat yang masih didalami." Kalimatnya benar, dan Istana bebas menilainya sendiri.
+> Istana menilainya sendiri dalam satu hari. Nama Ishak dicoret. Sebulan kemudian perempuan di video itu ditemukan: pemain sinetron, dibayar per air mata. Ishak waktu itu sudah pulang ke kampungnya dan tidak lagi mengangkat telepon.
+! Yang dapat diberikan Kejaksaan adalah keterangan tentang dugaan pelanggaran hukum yang sedang atau telah diproses dalam perkara pidana (Pasal 30C UU Kejaksaan). Desas-desus yang ditulis di kertas berkop berubah menjadi fakta di mata pembacanya.
+< salmah: Kalimatnya memang benar, Pak. Itu yang membuatnya berbahaya.
+* [10 s+1 w+1] "Tidak ada." Surat kaleng dan videonya diteruskan terpisah, ke bidang yang memang bertugas memeriksa pengaduan.
+> Videonya diperiksa oleh orang yang dibayar untuk memeriksanya. Dalam sebulan perempuan itu ditemukan: pemain sinetron, dibayar per air mata. Ishak Nuwa dilantik tanpa pernah tahu betapa tipisnya hari itu.
+! Pertanyaannya sempit, maka jawabannya juga sempit: tidak ada perkara, ditulis tidak ada. Pengaduan masyarakat tetap diperiksa lewat jalurnya sendiri, sehingga keduanya tidak saling mengotori.
+< salmah: Tidak ada. (mencatat) Dua kata. Saya pernah melihat orang kehilangan jabatan karena kata ketiganya.
+* [2 w-1] Tahan dulu barisnya sampai videonya jelas. Terlambat lebih baik daripada salah menjamin orang.
+> Jumat lewat. Di kolom Ishak, Istana menulis "belum dijawab Kejaksaan", dan hari Sabtu kalimat itu sudah dibaca wartawan. Sejak itu tidak ada lagi yang menanyakan videonya. Semua orang menanyakan kenapa kamu diam.
+! Tidak menjawab pada waktunya juga sebuah jawaban, dan pembacanya bebas mengisinya. Kalau memang tidak ada perkara, katakan tidak ada.
+< salmah: Diamnya kita sudah lebih panjang daripada videonya, Pak.
+salmah: Yang kedua, Panji Wardhana. Calon Kapolri. (kali ini ia tidak memutar apa pun) Tidak pernah dilaporkan. Tidak pernah diperiksa. Tidak pernah ditilang. Saya sendiri punya dua tilang, Pak.
+narrator @-: Kamu teringat sebuah perkara di Nusa Karya yang berstatus "menunggu perkembangan", dan sudah sembilan tahun tidak berkembang. Seorang auditor yang hilang. Ponsel yang mengirim kabar setiap ulang tahun ibunya. Kapolda yang hafal minuman semua orang.
+you: Ada satu perkara orang hilang yang belum selesai. Waktu itu ia kapoldanya.
+salmah: Ia tersangkanya?
+you: Namanya tidak pernah ditulis di mana pun.
+salmah: (menaruh pulpennya) Catatan gelar perkaranya ada?
+you: Pernah ada. Yang menyimpannya sudah meninggal, dan tidak pernah bilang disimpan di mana.
+? {K} Yang kamu punya hanya sebuah nomor perkara dan ingatan. Apa yang kamu tulis untuk calon Kapolri?
+* [5] "Tidak ada." Persis seperti Ishak. Ukurannya harus sama untuk semua orang, termasuk orang yang kamu curigai.
+> Dua kata itu dibacakan di depan Komisi Hukum, sebagai tanda bahwa Kejaksaan sendiri tidak keberatan. Panji mengirim kartu ucapan terima kasih. Di dalamnya ada salam untuk ibumu, dengan nama lengkap.
+! Ukurannya memang harus sama. Tetapi kedua orang itu berbeda: tentang Ishak hanya ada desas-desus, sedangkan di wilayah tugas calon ini ada perkara terdaftar yang belum selesai. Fakta yang bernomor boleh disebutkan.
+< salmah: Kartunya wangi, Pak. Saya simpan di plastik.
+* [1 s-3 t+3] "Diduga terlibat hilangnya seorang auditor." Kalau tidak sekarang, kapan lagi ia bisa dihentikan.
+> Ia membacanya sebelum Presiden. Sore itu juga datang surat yang sangat sopan, meminta buktinya. Kamu tidak punya. Ia tahu kamu tidak punya, sebab ia sendiri yang memastikannya sembilan tahun yang lalu.
+! Menuduh tanpa bukti di surat resmi melanggar praduga tidak bersalah. Ia juga memberi lawan hal yang paling ia perlukan: kesempatan untuk tampak difitnah.
+< panji @pesan: Saya tidak marah. Saya cuma sedih, suratnya kurang rapi. Ada satu koma yang hilang.
+* [10 s+2 t+1 +clearance_panji] "Tidak pernah diproses. Satu perkara orang hilang di wilayah tugasnya belum selesai, nomornya terlampir. Mohon dibaca sebelum memilih."
+> Salmah membacanya dua kali, lalu membubuhkan paraf di sebelah parafmu tanpa diminta. Sembilan hari kemudian lembar itu kembali. Di atasnya tertempel kertas kuning kecil bertulis "tidak relevan", dan ada bekas lingkaran gelas kopi yang bukan dari kantormu.
+! Yang ditulis hanya hal yang bisa diperiksa: statusnya, nomor perkaranya, dan bahwa namanya tidak tercatat sebagai pihak. Pembacanya boleh tidak setuju, tetapi tidak bisa lagi berkata tidak pernah diberi tahu.
+< salmah: Kopi hitam, Pak. Tanpa gula. (mengamati nodanya) Kalau pakai gula, pinggirnya mengilat.
+narrator: Lembar terakhir ia keluarkan paling pelan, seperti orang membuka surat yang ditujukan kepada orang lain.
+salmah: Ini yang membuat saya datang sendiri. Bukan orangnya, Pak. Lembarannya. Ada yang tidak pas, dan saya sudah menatapnya sejak subuh.
+?? Semua calon dilantik serentak enam bulan lagi. Siapa di lembar ini yang tidak mungkin ikut dilantik?
+# Lampiran surat Mensesneg, lembar kedua
+| No. | Calon | Umur sekarang | Ulang tahun berikutnya | Umur paling tinggi | Kursinya kosong |
+| 14 | Kusuma Ratih | 57 tahun | 2 bulan lagi | 58 tahun | 1 bulan lagi |
+| 15 | Leonard Prawoto | 48 tahun | 1 bulan lagi | 60 tahun | 36 bulan lagi |
+| 16 | Gde Arsana | 59 tahun | 8 bulan lagi | 59 tahun | 4 bulan lagi |
+| 17 | Bahrul Ulum | 62 tahun | 5 bulan lagi | 63 tahun | 0 bulan lagi |
+| 18 | Tiur Manullang | 44 tahun | 7 bulan lagi | 55 tahun | 6 bulan lagi |
+% Umur dihitung pada hari pelantikan. Yang pas di batasnya masih boleh. Angka 0 berarti kursinya sudah kosong sekarang.
+~ Ada dua hal yang bisa menggagalkan pelantikan: orangnya terlalu tua, atau kursinya masih diduduki orang lain. Periksa keduanya untuk setiap baris.
+* [3 +b_nama_titipan] Nomor 16, Gde Arsana. Umurnya sudah pas di batas, dan sebentar lagi lewat.
+> Salmah menghitung dengan jari. Ulang tahunnya delapan bulan lagi, jadi pada hari pelantikan ia masih lima puluh sembilan. Jarinya lalu bergeser ke atas satu baris dan berhenti di kolom terakhir. Tiga puluh enam bulan.
+! Pada hari pelantikan Gde Arsana masih 59 tahun, pas di batasnya. Yang tidak mungkin dilantik adalah nomor 15: kursinya baru kosong tiga tahun lagi.
+* [10 +b_nama_titipan] Nomor 15, Leonard Prawoto. Kursi yang ia tuju baru kosong tiga tahun lagi.
+> Salmah menutup kelima baris itu dengan kertas, lalu membuka satu saja. Komisaris Pelabuhan Timur. Pejabat lamanya baru dua tahun duduk, sehat, dan tidak berniat ke mana-mana. Seseorang menanyakan riwayat orang yang tidak akan dilantik.
+! Yang lain lolos kedua syarat pada bulan keenam. Nomor 15 cukup muda, tetapi kursinya masih diduduki orang lain selama 36 bulan. Jadi namanya ada di daftar itu untuk keperluan lain.
+< salmah: Nah. Jadi yang meminta tidak memerlukan pejabat, Pak. Ia memerlukan jawaban kita.
+* [3 +b_nama_titipan] Nomor 14, Kusuma Ratih. Dua bulan lagi umurnya bertambah, dan ia melewati batas.
+> Lima puluh tujuh menjadi lima puluh delapan, dan batasnya lima puluh delapan. Pas. Salmah mencoret kecurigaanmu dengan sopan, lalu mengetuk baris di bawahnya dengan ujung pulpen. Tiga puluh enam bulan.
+! Umur 58 masih boleh bila batasnya 58. Yang tidak mungkin dilantik adalah nomor 15: kursinya baru kosong tiga tahun lagi.
+narrator @-: Leonard Prawoto. Kamu mengenal nama itu, dan seharusnya tidak ada orang di Istana yang tahu bahwa kamu mengenalnya. Ia bendahara Yayasan Adiwangsa Cendekia. Di map rekening JM, yang hanya dibaca enam orang, ia ada di halaman sebelas.
+salmah: Kalau kita tulis "tidak ada", kita berbohong. Kalau kita tulis "sedang", ia tahu malam ini juga. (mengangkat bahu, sesuatu yang mungkin baru dua kali ia lakukan di gedung ini) Pertanyaannya bagus sekali, Pak. Saya sampai ingin kenal dengan orangnya.
+? {H} Penyelidikan atas Leonard belum diketahui siapa pun di luar tim. Surat ini menanyakan tepat hal itu. Bagaimana kamu menjawab?
+* [2 s-1 t+4] "Sedang." Pertanyaannya resmi, yang bertanya berwenang, dan Kejaksaan tidak boleh berbohong kepada Istana.
+> Satu kata, enam huruf. Malam itu lampu di rumah Leonard menyala sampai pagi, dan dari cerobong yang seumur-umur hanya hiasan keluar asap tipis.
+! Jujur tidak sama dengan menceritakan semuanya. Penyelidikan yang belum terbuka dilindungi kerahasiaannya, dan undang-undang memakai kata "dapat" untuk keterangan seperti ini.
+< salmah: Enam huruf, Pak. Saya hitung di jalan.
+* [5 w+1] Kosongkan barisnya, dan jawab tujuh belas yang lain. Undang-undang berkata "dapat", bukan "wajib".
+> Semua orang di Istana bisa menghitung sampai tujuh belas. Menjelang magrib dua orang berbeda menelepon Salmah, menanyakan dengan santai kenapa nomor lima belas kosong. Yang kedua tidak menyebutkan nama.
+! Keterangan itu memang boleh tidak diberikan. Tetapi satu baris kosong di antara tujuh belas jawaban adalah jawaban juga. Cari dulu siapa yang bertanya.
+< salmah: Yang kedua menutup telepon sebelum saya selesai bilang "halo". Orang yang hafal prosedur pelacakan.
+* [1 s-5] "Tidak ada." Perkaranya rahasia, jadi secara resmi memang tidak ada.
+> Salmah memandangmu lama, lalu mengetiknya. Kalimat bohong itu keluar di kertas berkop, dengan nomor surat. Kelak, di depan kamera, pengacara Leonard mengangkatnya tinggi-tinggi: menurut Wakil Jaksa Agung sendiri, kliennya bersih.
+! Merahasiakan dibolehkan. Menulis keterangan yang kamu tahu tidak benar dalam surat resmi tidak. Kebohongan itu kelak dipakai untuk menyerang semua jawabanmu yang benar.
+< salmah: Saya arsipkan di mana, Pak? (berhenti) Di mana saja nanti pasti ketemu.
+* [10 s+1 w+2 t-1 +nama_titipan_dilacak] Jangan dijawab di kertas. Temui Mensesneg malam ini, dan tanyakan siapa yang menambahkan nama itu.
+> Salmah sudah berdiri sebelum kalimatmu selesai. Di lift ia bercerita bahwa dalam tiga puluh tahun baru kali ini ada yang bertanya balik. Biasanya orang hanya menjawab, katanya, dan dari situlah ia selama ini mendapat pekerjaan.
+! Keterangan Kejaksaan diberikan atas permintaan instansi yang berwenang. Karena itu sah untuk memastikan lebih dulu bahwa yang meminta memang instansi itu. Di sini pertanyaannya lebih penting daripada jawabannya.
+< you: Kita tidak menolak menjawab, Bu Salmah. Kita cuma ingin tahu siapa yang bertanya.
+@place Kementerian Sekretariat Negara · Ruang Kerja Mensesneg
+@time Malam itu · 21.15
+narrator @utami [?nama_titipan_dilacak]: Menteri Sekretaris Negara menerimamu sambil berdiri. Di mejanya sudah terbuka arsip surat yang sama, seolah-olah ia juga baru saja mulai menghitung.
+narrator @utami [!nama_titipan_dilacak]: Pukul delapan malam, Menteri Sekretaris Negara sendiri yang menelepon. Ia meminta kamu datang, dan membawa lampiran yang kamu terima. Yang asli, katanya. Bukan jawabannya.
+utami: Coba letakkan lembar Bapak di sini. (menaruh lembarnya sendiri di sebelahnya) Surat itu saya kirim hari Senin. Tujuh belas nama. Saya hitung dua kali, karena saya memang begitu.
+narrator: Lembar pertamanya sama. Lembar keduanya tidak. Di arsip Utami, sesudah Kusuma Ratih langsung Gde Arsana. Di lembarmu ada satu baris di antara keduanya. Kertasnya sama, stempelnya sama, hurufnya sama. Hanya satu hal yang ditulis tangan, dengan tinta biru dan miring ke kanan: angka 15.
+utami: Siapa pun yang menambahkannya punya kertas saya, stempel saya, dan waktu dua jam di antara gedung ini dan gedung Bapak. (melepas kacamatanya) Mesinnya ada. Kenapa satu angka itu ia tulis tangan?
+you: Supaya saya tahu itu sengaja.
+utami: Kalau ia mau melindungi orang ini, untuk apa ia menyebut namanya kepada Bapak?
+you: Mungkin ia tidak sedang melindungi siapa-siapa, Bu. Mungkin ia sedang menunjuk.
+utami: (lama) Yang bisa masuk ke ruang persuratan saya sesudah magrib ada sembilan orang. Tiga di antaranya bekerja untuk Wakil Presiden, dan tidak boleh saya tanyai tanpa menulis surat. (merapikan kedua lembar itu) Suratnya akan dibaca lebih dulu oleh ketiganya.
+@place Kejaksaan Agung · Koridor
+@time Malam itu · 23.05
+maya: Leonard itu orangnya teratur, Pak. Tim pemantau hafal. Setiap Jumat ia datang ke kantor yayasan, membuka satu lemari besi dengan kunci di kalungnya, sepuluh menit, lalu pulang. Lemari yang lain ia serahkan kepada sekretarisnya.
+you: Satu lemari.
+maya: Satu. Di Menteng. (menyodorkan rancangan permohonan izin penggeledahan) Alamatnya sudah saya ketik dari minggu lalu. Yang belum saya punya cuma alasan kenapa harus yang itu.
+narrator @maya: Kamu menaruh lembar bernomor lima belas itu di atas rancangannya. Maya membacanya, lalu memiringkan kepala ke kanan, mengikuti tulisannya.
+maya: Miringnya saya kenal, Pak.
+you: Saya juga. Biasanya ia mengirim burung.
+maya: Itu yayasan keluarganya sendiri. (memandangi angka itu lama) Kenapa orang menunjuk lemari di rumahnya sendiri?
+you: Itu yang saya belum tahu. Kita ini sedang dibantu, atau sedang diantar.
+
 === 5105 | Map Bertanda AM-80
 @place Siaran Langsung · Kantor Yayasan Adiwangsa Cendekia · Menteng
 @time Tahun 21 · Bulan ke-2 · 05.00
@@ -278,6 +391,7 @@ you: Kenapa orang menyimpan daftar isi, tapi arsipnya tidak?
 maya @layar: Supaya tahu siapa yang bisa ditagih, Pak.
 narrator: Di halaman terakhir, satu catatan tulisan tangan: "Kami hanya pembeli. Penjualnya masih menjual. —K."
 you: "Kami." Ia menulis "kami". Dan ia meninggalkannya supaya kita temukan.
+you [?b_nama_titipan]: Miring ke kanan, seperti angka lima belas itu. Ia menunjukkan lemarinya, lalu meninggalkan isinya.
 ? {K} Apa yang kamu lakukan dengan indeks AM-80?
 * [10 t-1 +b_indeks_am +am_diusut] Sita dengan berita acara, selidiki Kilat Data sebagai sumbernya, dan kunci isinya di dalam tim.
 > Malam itu kamu tidak tidur. Delapan puluh juta. Lebih dari sepertiga penduduk dewasa negeri ini, dikategorikan dan diberi harga. Dan tiga ribu dua ratus orang yang ditandai merah.
@@ -330,6 +444,9 @@ narrator @-: Pukul empat pagi, pos jaga menelepon. Ada perempuan yang berdiri di
 narrator @citra: Rumah aman itu berdinding hijau pucat dan berbau minyak kayu putih. Citra memeluk tas laptop di pangkuannya, dan belum melepasnya sejak turun dari mobil.
 citra: Mereka menyebutnya Proyek Cermin. Setiap orang yang pernah meminjam di DanaKilat memberi izin akses kontak, lokasi, galeri foto. Delapan puluh juta orang. Kami menggabungkannya dengan data lain dan membuat profil.
 citra: Siapa yang berutang, siapa yang berjudi, siapa yang selingkuh, siapa yang anaknya sakit. Lalu profil itu dijual ke tim kampanye: pesan yang berbeda untuk setiap orang. Yang berutang dijanji pemutihan. Yang takut diancam.
+citra [?b_daftar_buru]: Percobaan pertamanya kecil, Pak. Cuma nomor pelat motor yang cicilannya macet, dijual ke penagih di satu kabupaten. Waringin. Nama aplikasinya Elang Jalan. Ternyata laku.
+you [?b_daftar_buru]: Saya pernah melihat aplikasinya. Di situ asal datanya ditulis "mitra".
+citra [?b_daftar_buru]: Itu kami.
 you: Bagaimana mesinnya tahu siapa yang mudah ditekan?
 citra: Diajari, Pak. Mesin harus diberi contoh dulu seperti apa orang yang bersalah. Jadi kami memberinya putusan pengadilan. Tujuh juta putusan lama, dari seluruh Indonesia, termasuk yang cuma dua halaman. Waktu saya tanya siapa yang memilihkan, atasan saya bilang: orang hukum.
 citra: Saya berhenti waktu melihat nama ibu saya di daftar "rentan, mudah ditekan". Ibu meminjam tiga ratus ribu rupiah. Untuk obat jantung saya.

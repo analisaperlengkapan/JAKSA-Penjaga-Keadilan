@@ -418,11 +418,11 @@ hadi: Yang Mulia, sebelum Penuntut Umum menyebut angka, izinkan saya menyebut or
 hadi: Baik. Sekarang jalannya. Penuntut Umum selalu menyebut enam ratus meter, seolah enam ratus meter itu tidak ada. Jalannya ada, Yang Mulia! Itu tahap pertama. Sisanya akan dikerjakan klien saya sesudah panen.
 ?db 2 [Tahap pertama] Hadi berkata sisanya masih akan dikerjakan. Dua bukti mana yang membantahnya?
 # Menurut surat-suratnya sendiri, tidak ada lagi yang akan dikerjakan.
-= formulir | Berita acara serah terima | "Pekerjaan selesai seratus persen." Ada tanda tangan Seno. | ya | Ia sendiri menyatakan jalannya sudah selesai. Pekerjaan yang sudah selesai tidak punya tahap kedua.
-= faktur | Faktur beton untuk dua ribu meter | Dicap LUNAS pada bulan Agustus. | ya | Ia sudah menagih dan menerima uang untuk seluruh panjangnya. Uangnya tidak menunggu panen.
+= serah-terima | Berita acara serah terima | "Pekerjaan selesai seratus persen." Ada tanda tangan Seno. | ya | Ia sendiri menyatakan jalannya sudah selesai. Pekerjaan yang sudah selesai tidak punya tahap kedua.
+= faktur-beton | Faktur beton untuk dua ribu meter | Dicap LUNAS pada bulan Agustus. | ya | Ia sudah menagih dan menerima uang untuk seluruh panjangnya. Uangnya tidak menunggu panen.
 = meteran | Hasil pengukuran lapangan | Enam ratus meter, diukur tiga kali. | tidak | Hadi tidak membantah panjangnya. Ia baru saja menyebutnya sendiri.
 = aspal | Contoh beton dari lokasi | Tebalnya kurang empat sentimeter. | tidak | Ini soal mutu. Berguna, tetapi tidak menjawab apakah pekerjaannya masih berjalan.
-= foto-lapangan | Foto ujung jalan | Seekor kerbau berdiri di tempat meter ke-601. | tidak | Foto itu membuktikan jalannya berhenti. Hadi berkata berhentinya sementara.
+= kerbau-jalan | Foto ujung jalan | Seekor kerbau berdiri di tempat meter ke-601. | tidak | Foto itu membuktikan jalannya berhenti. Hadi berkata berhentinya sementara.
 = helm-proyek | Helm proyek di bawah pohon asam | Kuning, tergores, tanpa pemilik. | tidak | Pernah ada yang bekerja di sana, dan Hadi memang tidak membantahnya. Kapan mereka berhenti, helmnya tidak tahu.
 ~ Yang dibantah adalah kata "akan". Cari surat yang berkata "sudah".
 ~ siasat: Mengubah yang hilang menjadi yang belum | "Belum selesai" jauh lebih ringan daripada "tidak pernah dikerjakan". Bandingkan dengan apa yang ditulis kliennya ketika menagih.

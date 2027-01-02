@@ -15,7 +15,7 @@ rendra | Rendra Wiguna | RW | Perwira Laut · Komandan Patroli Keamanan Laut | K
 @@SAGA 6 | Kanopi | Global | Lintas negara. Di kanopi, lawanmu tidak punya alamat, dan hukummu berhenti di garis pantai.
 @start 6100
 @stats S=82 W=70 T=50
-@flags b_akta_berkah b_merpati_jejak wibisono_disidik bagas_pulih b_email_kael b_saham_snp b_bw_baskara b_tunas_jaringan kael_dpo baskara_dicatat b_server_kilat b_usb_endah usb_sah b_jalan_merdeka b_peta_tunas galang_bersaksi pemuda_bebas endah_dipercaya b_pola_baskara dimas_jc alya_aman b_meridian_trust b_pasir_kuarsa wiratama_disidik menteri_tersangka b_johan_pesan johan_kpk taat_pemeriksaan b_kirana_merpati pertemuan_dicatat b_merpati_sebelas b_jm_aliran jm_diblokir b_proyek_cermin citra_dilindungi b_server_cadangan b_arsip_merah data_disegel b_draf_medis sinta_dilindungi b_infus_diganti b_perintah_lukas b_kanopi_nota kirana_saksi opini_jujur presiden_tahu b_pilot_tiga b_brenner_paspor brenner_png mk_bukti_kuat hartono_adil bupati_tersangka snp_dituntut b_hgu_kemuning hgu_diperiksa darmi_dimaafkan pilkada_bersih aldo_saksi b_pkdd_kemuning pkdd_dilaporkan serah_terima_rapi rentut_objektif b_corvin_custody b_garda_corvin corvin_dicatat kalapas_disidik kripto_dibekukan dodi_selamat kobra_dilindungi b_utusan_kejaksaan utusan_dilaporkan b_kunci_kanopi rennard_diperiksa b_rekening_diam abk_diselamatkan b_kapal_sama b_sandi_aswas b_lelang_atur b_jaminan_tunas b_pelat_lintang yusran_diproses kapal_nelayan surat_kapal b_jam_galang
+@flags b_akta_berkah b_merpati_jejak wibisono_disidik bagas_pulih b_email_kael b_saham_snp b_bw_baskara b_tunas_jaringan kael_dpo baskara_dicatat b_server_kilat b_usb_endah usb_sah b_jalan_merdeka b_peta_tunas galang_bersaksi pemuda_bebas endah_dipercaya b_pola_baskara dimas_jc alya_aman b_meridian_trust b_pasir_kuarsa wiratama_disidik menteri_tersangka b_johan_pesan johan_kpk taat_pemeriksaan b_kirana_merpati pertemuan_dicatat b_merpati_sebelas b_jm_aliran jm_diblokir b_proyek_cermin citra_dilindungi b_server_cadangan b_arsip_merah data_disegel b_draf_medis sinta_dilindungi b_infus_diganti b_perintah_lukas b_kanopi_nota kirana_saksi opini_jujur presiden_tahu b_pilot_tiga b_brenner_paspor brenner_png mk_bukti_kuat hartono_adil bupati_tersangka snp_dituntut b_hgu_kemuning hgu_diperiksa darmi_dimaafkan pilkada_bersih aldo_saksi b_pkdd_kemuning pkdd_dilaporkan serah_terima_rapi rentut_objektif b_corvin_custody b_garda_corvin corvin_dicatat kalapas_disidik kripto_dibekukan dodi_selamat kobra_dilindungi b_utusan_kejaksaan utusan_dilaporkan b_kunci_kanopi rennard_diperiksa b_rekening_diam abk_diselamatkan b_kapal_sama b_sandi_aswas b_lelang_atur b_jaminan_tunas b_pelat_lintang yusran_diproses kapal_nelayan surat_kapal b_jam_galang b_fidusia_terlambat b_daftar_buru b_nama_titipan clearance_panji
 
 // ---------------------------------------------------------------------
 @@ACT 29 | Arbitrase Senyap | Delapan koma empat miliar dolar untuk menghentikan sebuah penuntutan | Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung
@@ -242,9 +242,9 @@ ashdown: Daftar yang rapi. Tetapi siapa yang membuatnya? Jaksa Tuan menuntut, la
 # Pengadilan Indonesia memutus sendiri, termasuk ketika putusannya tidak disukai jaksa.
 = putusan-lama | Putusan yang membebaskan terdakwa kami | Korporasi nikel juga, dua tahun lalu. Kejaksaan kalah sampai kasasi. | ya | Pengadilan yang pernah mengalahkanmu dalam perkara sejenis adalah jawaban yang paling langsung.
 = palu | Putusan yang memotong tuntutan kami | Uang pengganti yang kami minta dikurangi sepertiganya. | ya | Hakim menghitung ulang angka jaksa dan menjelaskan alasannya. Itulah kemandirian yang bisa dibaca halaman demi halaman.
-= podium | Penghargaan untuk Kejaksaan | Diberikan lembaga antikorupsi dunia. | tidak | Penghargaan menunjukkan kamu disukai. Yang ditanyakan adalah apakah kamu pernah dikalahkan.
+= piagam-dunia | Penghargaan untuk Kejaksaan | Diberikan lembaga antikorupsi dunia. | tidak | Penghargaan menunjukkan kamu disukai. Yang ditanyakan adalah apakah kamu pernah dikalahkan.
 = mikrofon | Pidato Presiden | "Pengadilan kita merdeka sepenuhnya." | tidak | Presiden yang berkata bahwa hakimnya merdeka adalah kalimat yang ada di setiap negara, termasuk yang hakimnya tidak merdeka.
-= grafik | Survei kepercayaan publik | Naik sebelas persen dalam tiga tahun. | tidak | Majelis tidak bertanya apakah rakyat percaya. Majelis bertanya apakah hakimnya berani.
+= survei-percaya | Survei kepercayaan publik | Naik sebelas persen dalam tiga tahun. | tidak | Majelis tidak bertanya apakah rakyat percaya. Majelis bertanya apakah hakimnya berani.
 ~ Kemandirian paling jelas terlihat dari kekalahan pihak yang kuat.
 ~ siasat: Meragukan wasitnya | Kalau pengadilannya bisa dibuat tampak patuh, dua puluh peti putusan di belakangmu tidak lagi berharga.
 * [10] Dua kekalahan kejaksaan.
@@ -626,11 +626,11 @@ marsh: (meletakkan map tipis di meja) Parlemen kami akan bersidang minggu depan.
 marsh: Mari kita kembali ke kemanusiaan. Mereka peneliti kelautan. Terumbu karang! Lembaga Riset Kelautan kami didirikan sebelum Anda dan saya lahir.
 ?db 2 [Terumbu karang] Marsh berkata kapal itu hanya meneliti karang. Dua bukti mana yang kamu letakkan di meja?
 # Kapal itu bekerja di atas kabel, dan memang disewa untuk itu.
-= log-layar | Rekaman layar kemudi | Tiga jam diam, tepat di atas kabel Arus Selatan. | ya | Di kedalaman itu tidak ada karang yang hidup. Yang ada hanya kabel.
-= kontrak | Kontrak sewa kapal | Kolom muatan: "perangkat jaringan". Kolom contoh karang: kosong. | ya | Kontraknya sendiri menyebut apa yang dibawa. Peneliti karang yang tidak membawa pulang karang perlu penjelasan.
-= foto-lapangan | Foto lambung Aster Grey | Putih bersih, tanpa satu goresan pun. | tidak | Kapal yang bersih mencurigakan, tetapi lambung bersih bukan pelanggaran.
+= layar-kemudi | Rekaman layar kemudi | Tiga jam diam, tepat di atas kabel Arus Selatan. | ya | Di kedalaman itu tidak ada karang yang hidup. Yang ada hanya kabel.
+= kontrak-karang-polos | Kontrak sewa kapal | Kolom muatan: "perangkat jaringan". Kolom contoh karang: kosong. | ya | Kontraknya sendiri menyebut apa yang dibawa. Peneliti karang yang tidak membawa pulang karang perlu penjelasan.
+= kapal-riset | Foto lambung Aster Grey | Putih bersih, tanpa satu goresan pun. | tidak | Kapal yang bersih mencurigakan, tetapi lambung bersih bukan pelanggaran.
 = jam-tangan | Jam dengan dua zona waktu | Yang kedua waktu Saint Corvin. | tidak | Menarik untuk penyidikan. Di meja ini, jam tangan hanya jam tangan.
-= grafik-turun | Kerugian ekonomi sejak kabel disadap | Ditaksir oleh empat kementerian. | tidak | Itu akibatnya, dan masih taksiran. Marsh sedang membantah perbuatannya.
+= rugi-kabel | Kerugian ekonomi sejak kabel disadap | Ditaksir oleh empat kementerian. | tidak | Itu akibatnya, dan masih taksiran. Marsh sedang membantah perbuatannya.
 ~ Jawab dua hal: di mana kapal itu diam, dan apa yang dibawanya.
 ~ siasat: Nama yang terhormat | Lembaganya mungkin memang tua dan terhormat. Yang sedang dibicarakan adalah satu kapal, pada satu pagi.
 * [10 +b_kolom_karang] Tempatnya, dan muatannya.

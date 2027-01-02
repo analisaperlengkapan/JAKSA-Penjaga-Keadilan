@@ -294,6 +294,9 @@ dan opsinya adalah **tingkat hasil** menurut jumlah kartu yang meleset.
 ```
 
 Kolom kartu: nama foto di `img/bukti/`, nama benda, keterangan, `ya` atau `tidak`, alasan.
+Fotonya bisa diperbesar pemain, jadi isinya harus cocok dengan uraian kartu dan tidak memberi
+tanda mana yang benar. Kalau foto buktinya sudah diberi lingkaran atau stabilo, pakai versi
+tanpa tanda yang namanya berakhiran `-polos`.
 Jumlah kartu `ya` harus sama dengan N, dan kartu pengecohnya harus masuk akal. Kalau kartunya
 bukan bukti, tulis sebutannya: `?b 3 surat: ...`.
 
