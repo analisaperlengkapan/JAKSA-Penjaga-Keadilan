@@ -5,7 +5,7 @@
    Daftar di antara tanda BERKAS ditulis oleh scripts/build-pwa.mjs; jangan disunting langsung. */
 'use strict';
 /* BERKAS:mulai */
-const VERSI = 'dd2a356e';
+const VERSI = '1c41a78a';
 const INTI = [
  "classic.html",
  "download.html",
@@ -44,6 +44,7 @@ const GAMBAR = {
  "img/bukti/amplop-merpati.webp": "5b01208e",
  "img/bukti/amplop.webp": "e4fe4d27",
  "img/bukti/api-skor.webp": "c5df724e",
+ "img/bukti/arca.webp": "b26eb0f7",
  "img/bukti/aspal.webp": "e735cbc5",
  "img/bukti/audio.webp": "3ff12056",
  "img/bukti/autopsi-kedua.webp": "0f0c860f",
@@ -151,6 +152,7 @@ const GAMBAR = {
  "img/bukti/jaminan-tunas.webp": "abe83770",
  "img/bukti/jaring.webp": "287d3e45",
  "img/bukti/jarum-peta.webp": "bda1c20b",
+ "img/bukti/jembatan.webp": "e9ad3ca3",
  "img/bukti/jemuran.webp": "a6373b63",
  "img/bukti/jeriken.webp": "9be8b4b8",
  "img/bukti/jual-duluan.webp": "3884df83",
@@ -217,6 +219,7 @@ const GAMBAR = {
  "img/bukti/liontin.webp": "7ccac9ec",
  "img/bukti/log-akses.webp": "a4d554cc",
  "img/bukti/login-rio.webp": "98a321c6",
+ "img/bukti/longsor.webp": "b053f0df",
  "img/bukti/malam-padam.webp": "503ecf6b",
  "img/bukti/mandat-weaver.webp": "4d67f54b",
  "img/bukti/manifes-kuarsa.webp": "5e0f1f5f",
