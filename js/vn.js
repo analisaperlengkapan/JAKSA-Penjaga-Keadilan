@@ -2325,6 +2325,9 @@
   ];
   var level = (window.history.state && window.history.state.jaksa) || 0;
   var quiet = false;
+  // Dimuat ulang di tengah permainan: browser masih menyimpan langkah lama. Langkah itu dibiarkan, supaya
+  // muat ulang berikutnya tidak berlomba dengan history.go() dan melempar pemain keluar dari game.
+  var leftover = false;
   function depth() {
     return layers.filter(function (l) { return l[0] && !l[0].hidden; }).length + (document.body.dataset.screen === 'title' ? 0 : 1);
   }
@@ -2334,7 +2337,8 @@
     goTitle();
   }
   function syncHistory() {
-    if (quiet) return;
+    if (quiet || (leftover && !depth())) return;
+    leftover = false;
     try {
       while (level < depth()) { window.history.pushState({ jaksa: level + 1 }, ''); level += 1; }
       if (level > depth()) { quiet = true; var back = depth() - level; level = depth(); window.history.go(back); setTimeout(function () { quiet = false; }, 800); }
@@ -2343,6 +2347,7 @@
   window.addEventListener('popstate', function (e) {
     if (quiet) { quiet = false; syncHistory(); return; }
     level = (e.state && e.state.jaksa) || 0;
+    if (leftover && !depth()) { leftover = false; window.history.go(-1 - level); return; }
     while (depth() > level) stepBack();
   });
   function syncSoon() { setTimeout(syncHistory, 0); }
@@ -2369,5 +2374,6 @@
   showScreen('screen-title');
   setupTitle();
   updateSoundButton();
+  leftover = level > depth();
   syncHistory();
 }());

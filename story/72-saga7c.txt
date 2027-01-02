@@ -25,6 +25,8 @@ narrator @varga: Ruang pleno berbentuk setengah lingkaran, berlapis kayu jati da
 boni: Dua puluh menit, Pak. Para penerjemah titip pesan: jangan pakai peribahasa.
 narrator @penenun [?endah_berbalik]: Kamu naik ke podium, lalu mempersilakan seorang perempuan berkerudung abu-abu naik bersamamu. Ruang pleno hening. Varga berhenti merapikan berkas.
 penenun [?endah_berbalik]: Nama saya Endah Larasati. Dua belas tahun lalu saya dinyatakan meninggal. Saya Penenun, pemegang kursi Asia Tenggara Dewan Kanopi. Saya mengundurkan diri dari komisi persiapan tadi pagi, dan saya melepaskan segala kekebalan saya. Saya di sini untuk bersaksi.
+narrator @- [?jalur_kedua]: Di lipatan kerudungnya masih menempel sehelai daun tomat. Tidak ada yang memberitahunya, dan kamu juga tidak.
+narrator @varga [?b_obat_tanpa_nama]: Varga melihat jam tangannya, lalu ke pintu samping, seperti orang yang sejak subuh menunggu sebuah kabar dan baru sekarang tahu isinya.
 narrator @varga [?endah_berbalik]: Mikrofon Varga mati, tetapi gerak bibirnya terbaca dari barisan depan. Satu kata. "Elena."
 narrator @varga [!endah_berbalik]: Kamu naik ke podium sendirian, membawa dua puluh menit dan seperempat abad berkas. Di kursi ketua, Varga menatapmu seperti guru yang menunggu murid menjawab soal yang mustahil.
 narrator [?endah_pergi]: Di meja komisi persiapan ada satu papan nama yang menghadap kursi kosong. Petugas protokol bertanya ke kiri dan ke kanan apakah papan itu perlu dibalik. Semua orang mendadak sibuk membaca.
@@ -50,6 +52,7 @@ varga [?b_kesaksian_pleno]: (menunggu tepuk tangan itu reda; ia pandai menunggu)
 penenun [?b_kesaksian_pleno]: Jangan percaya. Periksa. Saya yang memilihkan tujuh juta putusan untuk mesin ini, dan salah satunya perkara saya sendiri. Karsono, juru tulis gudang beras.
 penenun [?b_kesaksian_pleno]: Sidangnya empat belas menit. Saya tahu putusan itu keliru, dan saya memasukkannya untuk menguji mesin kami. Nilainya sembilan puluh delapan.
 you [!b_kesaksian_pleno ?pleno_bukti]: Satu hal terakhir. Mesin ini memberi saya nilai sembilan puluh tujuh. Nilai saya yang asli tiga puluh satu, merah, karena bapak saya pernah dipidana.
+narrator @- [!b_kesaksian_pleno ?pleno_bukti ?skor_tercatat]: Di layar muncul berita acara dua halaman, disegel pukul sebelas lewat delapan malam. Di kolom "pihak yang diuntungkan" namamu sendiri, ditulis tangan, cukup besar untuk dibaca dari baris terakhir.
 you [!b_kesaksian_pleno ?pleno_bukti]: Namanya Karsono. Putusannya keliru. Penuntutnya sendiri yang menulis begitu, dan mesin ini menilai putusan itu "sangat meyakinkan".
 narrator @- [?pleno_bukti]: Seorang delegasi dari negara kepulauan kecil mengangkat papan namanya. Suaranya pelan, penerjemahnya lebih pelan lagi. Ia hanya ingin tahu ada berapa banyak Karsono di dalam mesin itu.
 varga [?pleno_bukti]: Secara statistik...
@@ -81,10 +84,30 @@ narrator @-: Entah dari mana, yang terlintas di kepalamu suara Ibu di rumah maka
 > Kamu berlari menaiki tangga balkon. Penembak itu berbalik. Hal terakhir yang kamu dengar adalah suara seseorang memanggil namamu, seperti di hari pertamamu di Waringin.
 ! Pejabat yang bukan petugas pengamanan tidak semestinya mengejar pelaku bersenjata. Keputusan itu membahayakan diri dan orang lain.
 < maya: Pak! Jangan! Pak!
-@place Ambulans · Perjalanan ke Rumah Sakit
-narrator @- [?protag_terluka]: Di ambulans, perawat menggunting lengan seragammu. Kamu hampir memintanya berhenti. Itu jahitan Ibu.
+@place Gedung Konvensi · Ruang Medis
+@time Pukul 10.31
+narrator @- [?protag_terluka]: Di ruang medis, perawat menggunting lengan jasmu. Kamu hampir memintanya berhenti. Itu jahitan Ibu.
 maya: Penembaknya dua puluh tiga tahun, Pak. Dibayar lewat dompet digital, separuh di muka. Dia tidak tahu siapa Bapak. Dia kira disuruh menakut-nakuti orang film.
 narrator: Dua puluh enam tahun, dan yang memegang pistol masih saja anak yang disuruh mengantar.
+@place Gedung Konvensi · Selasar Ruang Pleno
+@time Pukul 10.50
+varga: Saya sungguh menyesal, Bapak. (suaranya pelan, mansetnya masih rapi) Ketua sementara sudah menyiapkan pengumumannya. Sidang ditutup. Negara-negara memilih dari ibu kotanya masing-masing, lewat jaringan. Demi keselamatan semua orang.
+boni: (menarikmu selangkah menjauh) Jaringannya punya sekretariat di Saint Corvin, Pak. Negara kecil tidak punya saluran sendiri; mereka akan menumpang. Dan kalau sidangnya ditutup, tidak ada lagi tanya jawab.
+narrator @-: Jadi penembak itu tidak perlu mengenai siapa pun. Ia hanya perlu membuat ruangan ini kosong.
+? {B} Ketua sementara menunggu pendapat tuan rumah. Apa yang kamu sampaikan?
+* [5] Terima usul itu, asal jaringannya diawasi bersama oleh beberapa negara. Tidak ada suara yang sebanding dengan nyawa.
+> Delegasi negara kepulauan itu yang lebih dulu menolak. Kapal yang akan membawa mereka pulang baru ada hari Kamis, dan mereka tidak mau memilih lewat saluran milik orang lain. Mereka duduk kembali di kursinya. Satu baris demi satu baris, ruangan itu terisi lagi.
+! Pengawasan bersama memang perlu, tetapi memindahkan pemungutan suara ke saluran yang dikuasai pihak berkepentingan, sesudah serangan, justru memberi penyerang apa yang ia cari.
+< boni: Untung mereka tidak punya kapal hari ini, Pak.
+* [10 w+2 t-3 +sidang_diteruskan] Teruskan hari ini, di ruang yang sama, segera sesudah polisi menyatakan setiap baris kursinya aman.
+> Penyisiran berlangsung dua puluh enam menit. Para delegasi menunggu di selasar tanpa jas, berbagi air minum, dan untuk pertama kalinya sejak pagi mereka saling bertanya nama. Tidak ada satu pun yang memesan mobil.
+! Tuan rumah bertanggung jawab atas keselamatan peserta sekaligus kelangsungan sidang. Ruangan dinyatakan aman oleh petugas yang berwenang lebih dulu, baru sidang dibuka lagi.
+< you: Ada yang ingin ruangan ini kosong, Yang Mulia. Jadi kami akan memeriksanya kursi demi kursi, lalu mempersilakan semua orang duduk lagi.
+< varga: (mengangguk sopan, dan lupa melepaskan tangannya dari gagang pintu)
+* [2 w-2] Teruskan sekarang juga, tanpa menunggu penyisiran. Berhenti sebentar saja sudah berarti kalah.
+> Kepala pengamanan tidak menjalankan perintahmu. Tujuh menit kemudian anak buahnya menemukan sebuah tas di bawah kursi baris kesembilan. Isinya kosong, dan selama empat menit tidak ada yang tahu itu.
+! Keberanian tidak menggantikan pemeriksaan. Mengembalikan ratusan orang ke ruangan yang baru diserang, sebelum dinyatakan aman, membahayakan semuanya.
+< maya: Baris kesembilan itu tempat duduk anak-anak magang kita, Pak. (menutup matanya sebentar) Enam orang.
 
 === 7407 | Hak Jawab
 @place Gedung Konvensi · Ruang Sidang Pleno
@@ -248,7 +271,9 @@ you: Dua perempuan, Doktor. Yang satu pernah duduk di meja Anda. Yang satu lagi 
 narrator @arifin: Presiden Arifin berdiri di podium dengan pensil di saku jas dan naskah yang kamu susun di tangannya. Ia membaca naskah itu dengan suara guru yang sudah mengajar ribuan mahasiswa.
 narrator @- [?b_kesaksian_pleno]: Setelah kesaksian Endah, ruangan itu tidak lagi sama. Delegasi-delegasi yang tadi pagi siap menyetujui kini berbisik, mencatat, menelepon ibu kota mereka.
 narrator [?pleno_bukti]: Di baris kelima, delegasi dari negara kepulauan kecil itu sedang menulis satu nama di punggung kartu pengenalnya, huruf demi huruf, sambil bertanya ejaannya kepada penerjemah.
+narrator @varga [?sidang_diteruskan]: Semua kursi yang pagi tadi diperiksa satu per satu sekarang terisi lagi. Varga menghitungnya dari depan, baris demi baris, dan tidak menemukan satu pun yang kosong.
 arifin: Indonesia tidak menolak dunia tanpa korupsi. Indonesia menolak dunia tanpa koreksi. Jaksa Agung kami akan menjelaskan usulan kami.
+narrator @arifin [?dpr_diyakinkan]: Di bawah naskah itu ada satu lembar lagi, dari Komisi Hukum DPR. Tiga baris. Yang paling bawah tanda tangan seorang guru kelas empat, dan Presiden menaruhnya paling atas sebelum mulai bicara.
 narrator [?negara_kecil]: Dua orang dari negara kepulauan itu mengangkat salinan mereka ke arah Boni. Di halaman terakhir, dengan pulpen, mereka sudah mengulang sendiri semua hitungannya.
 narrator [?pleno_diyakinkan]: Angka seratus tiga puluh ditulis di mana-mana: di punggung tangan, di serbet, di tepi naskah pidato. Tidak ada yang menanyakan lagi angka delapan puluh tujuh.
 narrator [?b_dokumen_niat]: Di meja setiap delegasi ada satu halaman yang sama, dengan nomor bukti K-2. "Jual murah, lalu nilai pembelinya." Beberapa delegasi membacanya, membaliknya, membacanya lagi, lalu menoleh ke layar tempat skor negaranya sendiri pernah ditampilkan.
@@ -305,6 +330,8 @@ narrator [!konvensi_dikoreksi]: Petugas kebersihan mulai bekerja dari baris pali
 @time Tahun 27 · Bulan ke-3
 @bg detention
 @focus Konflik kepentingan dalam perkara yang paling pribadi, dan godaan kekuasaan tanpa pengawasan.
+@route ?endah_berbalik -> 7408
+@route !endah_berbalik -> 7409
 @note Konvensi telah usai. Perkara bom Simpang Lima, infus Presiden, dan jaringan Weaver Trust memasuki tahap penuntutan.
 narrator @penenun [?endah_berbalik]: Endah duduk di ruang kunjungan dengan baju tahanan dan kerudung abu-abu. Hadi Prasetyo duduk di sampingnya.
 hadi [?endah_berbalik]: Saya membela orang-orang yang Anda tuntut selama dua puluh lima tahun. Yang ini yang terakhir. Saya memintanya sendiri.
@@ -324,7 +351,7 @@ narrator: Kamu mencoba berat kunci itu di telapak tangan. Ringan sekali. Seringa
 ! Pelaku yang melarikan diri dikejar melalui kerja sama internasional, termasuk permintaan penangkapan dan ekstradisi. Aset dan data hasil kejahatan dikelola melalui proses hukum.
 < you: Catat nomornya, segel, serahkan malam ini. Dan cari beliau lewat pintu yang benar. Kalau ketemu, saya mau dengar beliau masih hidup, dan sudah makan.
 * [5 s-2 +kunci_diserahkan] Pimpin sendiri penuntutannya. Kamu paling mengenal perkara ini, dan paling tahu kapan ia berbohong.
-> Kamu memimpin penuntutan. Hadi Prasetyo membuka pembelaannya dengan satu pertanyaan: "Apakah murid boleh menuntut gurunya sendiri?" Pertanyaan itu menghantui perkara sampai putusan.
+> Kamu memimpin penuntutan. Hadi Prasetyo menyambutmu di hari pertama dengan satu pertanyaan: "Apakah murid boleh menuntut gurunya sendiri?" Pertanyaan itu menghantui perkara sampai putusan.
 ! Pengetahuan mendalam tentang perkara tidak menghapus konflik kepentingan. Objektivitas penuntutan harus terlihat, bukan hanya diyakini.
 < you: Saya sendiri yang maju. Tidak ada yang mengenal berkas ini seperti saya.
 < hadi: Itu juga yang akan saya katakan kepada hakim, Pak Jaksa Agung. Kata demi kata.
@@ -338,6 +365,234 @@ hadi [?endah_berbalik]: Klien saya masih punya satu keterangan lagi yang harus d
 @place Rumah Ibu · Rengasgede
 @time Hari Minggu
 narrator @ibu [!endah_berbalik]: Hari Minggu kamu membawa halaman yang dilipat delapan itu ke Rengasgede. Ibu membacanya di bawah lampu mesin jahit, lalu mengisi kotak terakhir di formulirnya. KEADAAN BARU: JAKSANYA SENDIRI YANG BILANG.
+
+=== 7408 | Saksi Nomor Sembilan
+@branch 7404
+@next 7405
+@place Pengadilan Negeri Bandar Karya · Selasar
+@time Tahun 27 · Bulan ke-7 · 08.40
+@bg court
+@focus Kesaksian seorang jaksa di bawah sumpah, dan hak keluarga korban untuk didengar.
+@note Perkara Simpang Lima sudah mendengar delapan saksi. Yang kesembilan kamu.
+@debat hadi | majelis hakim | saksi_dipercaya
+narrator: Selama dua puluh enam tahun kamu masuk ruang sidang lewat pintu samping. Pagi ini petugas menunjuk bangku kayu di selasar, memberimu kartu bernomor sembilan, dan memintamu menunggu sampai dipanggil.
+maya [?mundur_dari_perkara]: (lewat dengan tiga map dan toga yang masih terlipat di lengan) Saya tidak boleh bicara dengan saksi, Pak. Jadi ini bukan bicara. Kerah Bapak miring.
+narrator @maya [!mundur_dari_perkara]: Kamu sempat duduk di meja penuntut. Lalu Hadi memintamu diperiksa sebagai saksi, dan jaksa yang menjadi saksi tidak bisa terus menuntut. Maya mengambil alih di hari sidang yang ketiga.
+maya [!mundur_dari_perkara]: Toga saya sudah saya bawa sejak sidang pertama, Pak. Di bagasi. (tidak menoleh) Saya tahu Pak Hadi akan meminta Bapak. Saya hanya tidak tahu hari apa.
+narrator @- [?penenun_baru]: Semalam kunci di lacimu membuka daftar pertanyaan Hadi dalam empat detik. Kamu sudah tahu apa saja yang akan ia tanyakan. Anehnya, kamu tetap tidak bisa tidur.
+narrator @ayu: Ayu sudah ada di ujung bangku yang sama, memegang selembar kertas yang dilipat kecil. Di sebelahnya duduk istri Pak Marno, dengan rantang di pangkuan.
+ayu: Petugas LPSK bilang nanti saya boleh bicara di depan hakim. Tentang Ibu. (membuka lipatan kertasnya, lalu menutupnya lagi) Saya menulis tiga halaman, Pak. Terus saya coret. Yang tersisa cuma sarapannya.
+narrator @wayan [?gerbang_tertutup]: Di depan pintu ruang sidang berdiri Wayan Sudarma. Endah masih dalam perlindungan LPSK, jadi ke mana pun ia dibawa, Wayan ikut. Ia memeriksa kartumu depan dan belakang, lalu tidak segera menyingkir.
+wayan [?gerbang_tertutup]: Sandinya, Pak? (wajahnya datar sekali, sampai kumisnya bergerak sedikit) Maaf. Kebiasaan.
+? {P} Ayu belum tahu apakah ia sanggup berdiri di dalam sana. Apa yang kamu katakan kepadanya?
+* [5 w+1] Besarkan hatinya supaya ia bicara. Hakim perlu mendengar langsung dari orang yang kehilangan.
+> Ayu mengangguk beberapa kali, terlalu cepat. Ia akan melakukannya. Kamu tidak yakin apakah ia melakukannya untuk ibunya atau supaya kamu tidak kecewa.
+! Mendorong korban bersuara berangkat dari niat baik, tetapi berbicara di sidang adalah hak, bukan kewajiban. Keputusannya sebaiknya lahir tanpa tekanan dari pihak mana pun.
+< ayu: Iya, Pak. Saya kuat kok. (melipat kertas itu sekali lagi, sampai tidak bisa dilipat lagi)
+* [10 w+2 +ayu_memilih] Katakan bahwa itu haknya, bukan tugasnya: boleh diucapkan, boleh dibacakan orang lain, boleh juga diam.
+> Ayu memikirkan ketiganya satu per satu, seperti orang memilih kursi di bus. Lalu ia meluruskan kertas itu di atas lututnya, dan lipatannya ia setrika dengan punggung jari.
+! Korban dan keluarganya berhak menyampaikan pernyataan tentang dampak tindak pidana yang mereka alami (Pasal 144 KUHAP, UU 20/2025). Hak itu termasuk hak untuk memilih caranya, dan hak untuk tidak memakainya.
+< you: Kalau di tengah jalan kamu berubah pikiran, duduk saja. Tidak ada yang boleh bertanya kenapa.
+< ayu: Kalau saya baca sendiri, boleh pelan-pelan?
+< you: Hakimnya punya waktu. Saya jamin yang itu.
+* [2 w-2 +ayu_dilatih] Bantu ia memilih bagian yang paling menyentuh, dan tandai di kalimat mana ia sebaiknya berhenti sebentar.
+> Kamu membubuhkan dua garis miring kecil di kertasnya, tanda jeda, seperti di naskah tuntutan. Ayu memandangi garis-garis itu. Sesudah itu ia tidak lagi membaca kertasnya; ia menghafalkannya.
+! Saksi tidak boleh melatih pernyataan keluarga korban. Pernyataan yang diatur kehilangan kejujurannya, dan memberi pembela alasan untuk meragukan seluruhnya.
+< kasmi: (melihat garis-garis itu) Itu tandanya apa, Pak? Tempat menangis?
+@place Pengadilan Negeri Bandar Karya · Ruang Sidang
+@time Pukul 09.15
+narrator: Kursi saksi ternyata lebih rendah daripada yang selama ini terlihat dari meja penuntut. Dari sini semua orang tampak lebih tinggi.
+hakim: Di luar sana orang berdiri kalau Saudara masuk. Di kursi ini tidak. Saudara mengerti?
+you: Mengerti, Yang Mulia.
+narrator @penenun: Endah duduk di kursi terdakwa dengan agenda di pangkuannya. Ia tidak melihat wajahmu. Ia melihat caramu duduk.
+narrator @hadi: Penuntut umum bertanya selama empat puluh menit, rapi dan kering. Kemudian Hadi Prasetyo berdiri, membetulkan toganya, dan berjalan ke arahmu tanpa membawa kertas.
+hadi: Dua belas tahun lalu Saudara ikut memikul peti klien saya ke pemakaman. Peti itu tidak boleh dibuka. Dan Saudara diam saja, sampai tanahnya rata. Betul?
+?d [Peti yang tidak dibuka] Hadi mulai dari hari paling buruk yang pernah kalian lewati bersama. Apa jawabanmu?
+~ siasat: Meruntuhkan saksi dari kekeliruannya | Ia memegang satu kekeliruanmu. Kalau kamu menutupinya, ia akan memegang dua.
+* [5 #hukum] Terangkan bahwa memeriksa jenazah adalah tugas tim identifikasi, dan waktu itu kamu hanya menerima hasilnya.
+> Hakim anggota mencatat. Hadi membiarkan jawabanmu menggantung sampai terdengar seperti kalimat yang dipinjam dari orang lain.
+! Pembagian tugas itu memang benar. Tetapi saksi yang berlindung di balik tugas orang lain kehilangan kepercayaan pada pertanyaan berikutnya.
+< hadi: Jadi bukan Saudara yang keliru. Saudara hanya memikulnya.
+* [10 s+1 #akui] Akui bahwa itu betul: petinya tidak boleh dibuka, dan kamu tetap memikulnya tanpa bertanya keras-keras.
+> Hadi menunggu lanjutannya: alasan, prosedur, nama orang lain. Kamu tidak memberinya apa-apa lagi. Di meja majelis, pulpen hakim ketua bergerak untuk pertama kalinya pagi itu.
+! Saksi yang mengakui kekeliruannya sendiri lebih mudah dipercaya dalam hal-hal lain. Sumpah saksi mencakup seluruh kebenaran, termasuk yang tidak nyaman baginya.
+< you [?dvi_dicatat]: Betul. Hari itu saya mencatat satu kejanggalan, dan catatannya ada di berkas. Tetapi di pinggir liang itu saya tidak mengucapkannya.
+< you [!dvi_dicatat]: Betul. Ada yang mengingatkan saya soal kejanggalannya. Saya jawab, kita cukupkan di sini.
+* [2 w-1 #gertak] Tanyakan kepada Hadi apakah yang sedang diadili hari ini terdakwa, atau kamu.
+> Palu diketuk sekali, pelan, hampir sopan. Kamu baru ingat bahwa selama dua puluh enam tahun kamu sendiri yang menyebut orang seperti ini "saksi yang sulit".
+! Saksi menjawab pertanyaan, bukan mengajukannya. Keberatan atas pertanyaan yang tidak pantas disampaikan oleh penuntut umum dan diputuskan oleh hakim.
+< hakim: Saudara Saksi. Yang bertanya bukan Saudara.
+hadi: Dua puluh enam tahun Saudara mengenal perempuan ini. Ia yang mengajari Saudara membaca berkas. Jadi saya tanya kepada orang yang paling tahu: sanggupkah ia membunuh?
+?d [Sanggupkah ia membunuh] Hadi tidak meminta apa yang kamu lihat. Ia meminta apa yang kamu rasakan. Apa jawabanmu?
+~ siasat: Meminta pendapat dengan wajah ramah | Saksi menerangkan yang ia lihat, dengar, dan alami sendiri. Pendapat bukan keterangan, ke mana pun condongnya.
+* [10 w+1 #bukti] Jangan menilai. Ulangi kalimat yang kamu dengar dari mulutnya sendiri di Waringin: "Aku menghitungnya setiap hari. Satu."
+> Ruang sidang itu diam cukup lama. Lalu Hadi, yang seharusnya marah, memejamkan mata sebentar. Kalimat itu menyakiti kliennya, dan kalimat itu juga satu-satunya yang bisa menolongnya.
+! Keterangan saksi adalah apa yang ia dengar, lihat, dan alami sendiri; pendapat dan rekaan bukan keterangan saksi. Saksi juga tidak memilih fakta menurut siapa yang diuntungkan.
+< hadi: Satu. (berbalik ke arah majelis) Korbannya dua, Yang Mulia. Klien saya menghitung satu, karena orang yang ia percaya bersumpah bahwa perempuan itu sudah meninggal sebelum ditaruh di sana. Mohon dicatat persis seperti diucapkan.
+* [2 s-1 #logika] Jawab sanggup. Orang yang bisa memalsukan kematiannya sendiri bisa melakukan apa saja.
+> Hadi berterima kasih, dan itu pertanda buruk. Ia meminta panitera mencatat bahwa saksi kunci penuntut umum menjawab dengan dugaan.
+! Kesimpulan tentang watak terdakwa adalah pendapat. Bila lahir dari kemarahan, pendapat itu merusak keterangan lain yang sebenarnya benar.
+< hadi: Terima kasih. "Bisa melakukan apa saja." (mengangguk kepada panitera) Kutipannya lengkap, ya.
+* [5 #rasa] Jawab tidak. Perempuan yang kamu kenal dulu tidak akan sanggup melakukannya dengan tangannya sendiri.
+> Endah menggeleng, kecil sekali, seperti dulu kalau kamu keliru menyebut pasal. Hakim ketua meminta bagian itu dicatat sebagai pendapat.
+! Jawaban itu jujur, tetapi tetap pendapat. Nilainya kecil sebagai bukti, dan di tempat saksi, pendapat yang baik pun tidak diminta.
+< hakim: Itu perasaan Saudara. Kami catat sebagai perasaan.
+hadi: Klien saya tidak pernah menyuruh siapa pun naik ke mobil itu. Ia juga tidak pernah mengenal nama perempuan itu sampai malam di masjid. Dan malam itu ia menangis, Saudara melihatnya sendiri.
+?dc [Tiga kalimat pembela] Dua kalimat sesuai dengan yang kamu saksikan. Kalimat mana yang harus kamu luruskan?
+~ ujian: Kebenaran yang diselipi | Pembela yang baik menaruh satu kalimat yang meleset di antara dua kalimat yang benar. Ingat secarik kertas di Waringin.
+* [5] Klien saya tidak pernah menyuruh siapa pun naik ke mobil itu.
+> Kamu mengingatkan bahwa pesan itu datang dari ponsel Endah. Hadi meminta data operator dibacakan lengkap, sampai ke jam dan tempatnya, dan kalimatnya ternyata berdiri.
+! Ponselnya memang milik terdakwa, tetapi data lokasi menunjukkan ia tidak memegangnya. Keterangan saksi harus selaras dengan alat bukti yang sudah diperiksa.
+< hadi: Pukul 05.20 ponselnya di mana, dan orangnya di mana? Saudara sendiri yang meminta datanya.
+* [10] Ia juga tidak pernah mengenal nama perempuan itu sampai malam di masjid.
+> Hadi berhenti di tengah langkah. Ia menoleh ke kliennya, dan kliennya sedang menulis tanggal yang baru saja kamu sebut.
+! Saksi wajib meluruskan pernyataan yang ia tahu keliru, sekalipun pernyataan itu disampaikan sebagai pengantar pertanyaan.
+< you: Beliau sendiri yang memberi saya nama itu, di secarik kertas, di Waringin. Sembilan bulan sebelum malam di masjid. Kertasnya bukti nomor empat belas.
+< hadi: (menurunkan suaranya ke arah kursi terdakwa) Yang ini Ibu tidak bilang kepada saya.
+* [2] Dan malam itu ia menangis, Saudara melihatnya sendiri.
+> Kamu berkata bahwa air mata bisa dibuat. Di bangku pengunjung duduk marbot masjid itu, saksi nomor tujuh. Kemarin ia sudah menceritakan malam yang sama, dan sekarang ia menatapmu dengan heran.
+! Membantah sesuatu yang kamu lihat sendiri, hanya karena menguntungkan terdakwa, melanggar sumpah saksi.
+< hadi: Jadi Saudara tidak melihatnya menangis?
+< you: (lama) Saya melihatnya.
+hakim: Sebentar, Penasihat Hukum. Yang ini saya yang bertanya. Kalau bukan malam di masjid itu, sejak kapan terdakwa tahu nama korban?
+hadi: Silakan, Saudara Saksi. Saya juga ingin tahu.
+?d [Sejak kapan] Satu tanggal bisa mengubah seluruh perkara, dan semua orang menunggumu menyebutkannya. Apa jawabanmu?
+~ ujian: Ruang kosong yang minta diisi | Semua orang ingin kamu menebak. Di kursi ini, tebakan yang benar pun tetap tebakan.
+* [2 s-1 #logika] Jawab sejak awal. Orang seteliti dia tidak mungkin tidak memeriksa siapa yang dikubur dengan namanya.
+> Dugaanmu masuk akal, dan karena itulah berbahaya. Hadi sudah berdiri sebelum kamu selesai, dan hakim ketua mencoret sesuatu di catatannya.
+! Kesimpulan yang masuk akal tetap bukan keterangan saksi. Menyampaikannya sebagai kepastian berarti menerangkan sesuatu yang tidak ia ketahui.
+< hakim: Saudara melihatnya, atau Saudara menyimpulkannya?
+* [5 #bukti] Minta majelis membaca pembukuan "biaya keheningan": kiriman kepada keluarga Sumarni dimulai sebulan sesudah bom.
+> Halaman itu dibuka dan dibaca. Nama Sumarni ada di sana, sejak bulan pertama. Nama orang yang memerintahkannya bukan nama Endah.
+! Dokumen itu menunjukkan bahwa jaringan tahu siapa korbannya. Ia belum menunjukkan kapan terdakwa sendiri mengetahuinya.
+< hakim: Ini menjawab kapan mereka tahu. Yang saya tanyakan, kapan terdakwa tahu.
+* [10 s+1 #akui] Jawab bahwa kamu tidak tahu, dan satu-satunya orang yang tahu sedang duduk di kursi terdakwa.
+> Tidak ada yang suka jawaban itu, kecuali hakim ketua. Ia meletakkan pulpennya dan memandang ke seberangmu.
+! "Tidak tahu" adalah keterangan yang sah, dan sering kali yang paling jujur. Saksi yang mengisi kekosongan dengan dugaan membahayakan perkara yang hendak dibelanya.
+< you: Saya tidak tahu, Yang Mulia. Saya punya dugaan, tetapi tadi saya tidak disumpah untuk menduga.
+narrator @penenun: Endah berdiri. Hadi memegang ujung lengan bajunya, dan Endah melepaskannya dengan halus, seperti melepaskan tangan anak kecil.
+penenun: Dua minggu, Yang Mulia. Dua minggu sesudah bom, di Singapura, saya membaca daftar pegawai yang "pindah ke luar kota". Saya kenal nama itu. Ia yang membersihkan ruangan saya setiap pagi. (jarinya menekan sampul agendanya) Saya tidak bertanya ke mana ia pindah. Saya menutup daftarnya.
+hadi: (menunggu kliennya duduk) Klien saya sudah menjawab. Jadi tinggal Saudara. Perempuan ini menuntut bapak Saudara empat puluh empat tahun lalu, dan putusannya keliru. Saudara membencinya?
+?d [Saudara membencinya] Kalau kamu menjawab tidak, tidak ada yang percaya. Kalau ya, seluruh kesaksianmu dipertanyakan. Apa jawabanmu?
+~ siasat: Dua pintu yang sama-sama tertutup | Ia menawarkan dua jawaban yang sama buruknya. Jawab yang benar, lalu tunjukkan mengapa jawabannya tidak perlu dipercaya begitu saja.
+* [2 s-2 #rasa] Jawab tidak pernah. Kamu sudah memaafkannya sejak pertama kali mendengar ceritanya.
+> Hadi membuka satu halaman, tanpa tergesa. Di berita acara pemeriksaanmu, sesudah nama Karsono disebut, tertulis: "Saksi meminta istirahat dua puluh menit."
+! Saksi yang menyangkal perasaan yang wajar mudah dipatahkan dengan catatannya sendiri, dan keterangan lain yang benar ikut diragukan.
+< hadi: Dua puluh menit, Saudara Saksi. Minum apa?
+* [10 s+1 #akui] Jawab pernah. Karena itu setiap hal yang kamu ucapkan pagi ini ada catatannya, dan majelis tidak perlu memercayaimu begitu saja.
+> Hakim ketua membalik daftar bukti, mencocokkan nomor demi nomor dengan apa yang sudah kamu katakan. Semuanya ada. Hadi memperhatikan jari hakim itu turun sampai ke nomor terakhir, lalu ia kembali ke mejanya.
+! Hubungan atau kepentingan saksi boleh diungkap untuk menilai kesaksiannya. Cara menjaganya bukan dengan menyangkal, melainkan dengan keterangan yang bisa diuji dengan alat bukti lain.
+< you [?konflik_dilaporkan]: Pernah. Itu sebabnya saya melaporkannya secara tertulis sebelum perkara ini berjalan, dan semua keputusan tentang beliau ditandatangani dua orang.
+< you [!konflik_dilaporkan]: Pernah. Dan saya terlambat mengatakannya kepada siapa pun. Keterlambatan itu juga ada di berkas.
+* [5 #hukum] Jawab bahwa perasaan saksi tidak relevan, dan kamu sudah bersumpah mengatakan yang sebenarnya.
+> Jawaban itu benar, dan terdengar seperti pintu yang ditutup. Beberapa orang di bangku pengunjung saling menoleh.
+! Saksi memang terikat sumpah. Tetapi hakim berhak menilai hubungan saksi dengan terdakwa, jadi pertanyaan itu relevan dan patut dijawab.
+< hakim: Relevan atau tidak, itu bagian saya. Tetapi lanjutkan.
+hadi: Pertanyaan terakhir. (melepas kacamatanya) Klien saya akan dihukum. Ia memintanya lebih dulu daripada jaksa. Adakah yang ingin Saudara minta kepada majelis, untuknya?
+?d [Pertanyaan terakhir] Hadi membuka pintu itu lebar-lebar. Apa yang kamu minta untuk gurumu?
+~ ujian: Pintu yang dibukakan lawan | Yang satu meminta ampun, yang lain meminta hukuman berat. Saksi tidak meminta keduanya.
+* [5 #rasa] Minta majelis mengingat puluhan tahun pengabdiannya, dan semua orang yang dulu ia bela.
+> Endah menunduk. Di bangku belakang istri Pak Marno juga menunduk, lalu membetulkan letak rantangnya.
+! Jasa dan riwayat hidup terdakwa dapat dipertimbangkan hakim, tetapi yang menyampaikannya adalah pembela. Dari kursi saksi, permintaan itu terdengar sebagai keberpihakan.
+< penenun: (pelan, hampir hanya untuk Hadi) Jangan yang itu. Yang itu sudah kupakai sendiri, bertahun-tahun.
+* [10 w+1 #bukti] Jangan meminta apa-apa. Sebutkan dua hal yang kamu saksikan: ia menyerahkan diri, dan sebelumnya ia diam dua belas tahun.
+> Dua kalimat. Yang satu meringankan, yang satu memberatkan, dan kamu mengucapkannya dengan nada yang sama. Hakim ketua menulis keduanya berdampingan.
+! Hakim wajib mempertimbangkan keadaan yang memberatkan dan yang meringankan. Saksi yang jujur menyampaikan keduanya dan menyerahkan timbangannya kepada hakim.
+< you: Beliau datang sendiri, Yang Mulia. Tidak ada yang menangkapnya. Dan beliau datang sesudah dua belas tahun. Dua-duanya saya lihat. Berapa beratnya, bukan saya yang menimbang.
+* [2 w-1 #gertak] Minta hukuman yang paling berat. Orang yang mengajarkan hukum tidak boleh dihukum sama seperti orang lain.
+> Ada yang bertepuk tangan di bangku pengunjung, dan petugas mendatanginya. Endah mengangguk, seolah kamu menjawab benar untuk soal yang salah.
+! Tuntutan pidana disampaikan oleh penuntut umum dalam surat tuntutannya. Saksi yang meminta hukuman tertentu menempatkan dirinya sebagai pihak.
+< hakim: Yang menuntut duduk di sebelah sana, Saudara Saksi. Bukan di situ.
+narrator @hakim [?saksi_dipercaya]: Ketiga hakim itu berbicara pelan di balik map. Kemudian hakim ketua mengembalikan kartu bernomor sembilan itu kepadamu dengan tangannya sendiri.
+hakim [?saksi_dipercaya]: Keterangan Saudara dicatat seluruhnya. Termasuk yang merugikan Saudara. Silakan kembali ke tempat duduk, dan terima kasih.
+hakim [!saksi_dipercaya]: Keterangan Saudara akan kami nilai bersama alat bukti yang lain. (menutup catatannya) Terutama bersama alat bukti yang lain.
+@time Pukul 13.20
+narrator @ayu [?ayu_dilatih]: Ayu berhenti persis di garis yang kamu gambar. Kemudian ia lupa kenapa harus berhenti di situ. Ia membalik kertasnya sampai tulisannya menghadap meja, dan mulai lagi dari awal dengan suaranya sendiri.
+narrator @ayu [!ayu_dilatih]: Ayu maju memakai seragam praktiknya; ia langsung dari jaga malam. Ia meletakkan kertas itu di meja, dan selama bicara tidak sekali pun melihatnya.
+ayu: Pagi itu Ibu membungkus dua sarapan. Satu buat Ibu. Satu lagi buat Bu Kajati. Kata Ibu, beliau orangnya suka lupa makan.
+narrator @penenun: Endah meletakkan pulpennya. Sampai sidang ditutup, ia tidak mengambilnya lagi.
+ayu: Saya tidak mau bicara soal hukumannya. Saya cuma minta nama Ibu dibaca. Yang keras. Dua belas tahun tidak ada yang membacanya.
+kasmi: Suami saya hari itu mestinya cuti. (berdiri dengan rantang masih di tangan) Saya tidak mengerti hukum, Pak Hakim. Saya cuma mau bilang, dia kalau menyetir tidak pernah mengebut. Itu saja. Supaya ada yang tahu.
+@time Tahun 27 · Bulan ke-8 · 10.00
+narrator @hakim: Sebulan kemudian putusan itu dibacakan. Hakim ketua tidak memulainya dari nama terdakwa.
+hakim: Sumarni. Empat puluh satu tahun. Petugas kebersihan. (menaikkan suaranya sampai terdengar ke selasar) Sumarni. Dan Marno, sopir, yang pada hari itu seharusnya libur.
+narrator @penenun: Lima belas tahun. Endah mendengarnya sambil berdiri, dan tidak meminta waktu untuk berpikir.
+hadi: Saya sarankan banding. Tidak didengar. (memasukkan toganya ke tas, melipatnya lebih lama daripada yang diperlukan) Empat puluh tahun saya mencari klien yang mengatakan semuanya. Begitu ketemu, saya kalah. Saya kira saya pensiun saja.
+penenun: (berhenti di depanmu, di antara dua petugas) Kamu duduknya bungkuk tadi.
+you: Kursinya rendah, Bu.
+penenun: Memang sengaja dibuat begitu.
+
+=== 7409 | Kursi yang Kosong
+@branch 7404
+@next 7405
+@place Gedung Bundar · Ruang Gelar Perkara
+@time Tahun 27 · Bulan ke-6
+@bg agung
+@focus Persidangan tanpa kehadiran terdakwa: kapan boleh, untuk perkara apa, dan apa yang tersisa bagi keluarga korban.
+@note Endah belum ditemukan. Undang-undang menyediakan satu jalan untuk mengadili kursi yang kosong, dan jalan itu sempit.
+narrator @maya: Maya menjajarkan empat map di meja. Keempatnya lengkap, dijilid, dan bernomor. Keempatnya kekurangan hal yang sama.
+maya: Empat berkas, Pak, dan tidak satu pun terdakwanya datang. Undang-undang mengizinkan kita jalan terus, tapi pintunya kecil. Kalau kita salah masuk, putusannya batal, dan semuanya mulai lagi dari nol.
+?? Hanya satu dari empat berkas ini yang boleh disidangkan tanpa menunggu terdakwanya. Map yang mana?
+# Empat berkas yang terdakwanya tidak datang
+| Map | Perkara | Dipanggil ke | Kabar terakhir
+| Merah | Pembunuhan di Simpang Lima | rumah terakhirnya, tiga kali | tidak ada
+| Biru | Pencucian uang Weaver Trust | rumah terakhirnya, tiga kali | tidak ada
+| Kuning | Pencucian uang Kanopi Advisory | rumah terakhirnya, tiga kali | surat rumah sakit, sudah diperiksa
+| Hijau | Suap Corvin Futures | rumah yang sudah dibongkar, tiga kali | surat panggilan kembali
+% Undang-undang membuka sidang tanpa terdakwa untuk perkara tertentu, di antaranya korupsi dan pencucian uang. Syaratnya dua: ia sudah dipanggil secara sah, dan ia tidak datang tanpa alasan yang sah.
+~ Tanyakan tiga hal kepada setiap map: perkaranya apa, suratnya sampai ke mana, dan apa alasan orangnya.
+* [4] Map merah. Perkaranya yang paling berat, dan keluarga korbannya sudah menunggu paling lama.
+> Maya tidak menjawab. Ia hanya meletakkan telapak tangannya di atas map itu sebentar, lalu menggesernya ke tepi meja. Ia juga berharap jawabannya yang merah.
+! Perkara pembunuhan menunggu terdakwanya hadir. Sidang tanpa terdakwa dibuka antara lain untuk pencucian uang (Pasal 79 ayat (1) UU 8/2010), jadi yang memenuhi syarat map biru.
+< maya: Saya juga mulai dari yang itu, Pak. Semalaman.
+* [4] Map kuning. Perkaranya pencucian uang, dan suratnya sudah sampai tiga kali.
+> Kamu membaca surat rumah sakitnya sampai ke nama dokternya. Orang itu sedang menjalani kemoterapi, dan dua jaksa sudah menjenguknya sendiri. Kamu menggeser map itu, lalu menarik yang biru.
+! Terdakwa yang sakit dengan keterangan yang sudah diperiksa mempunyai alasan yang sah. Map biru perkaranya sama, panggilannya sah, dan tidak ada alasan apa pun.
+< maya: Kalau ini kita paksakan, yang tidak hadir bukan cuma terdakwanya, Pak. Keadilannya juga.
+* [3] Map hijau. Suap termasuk korupsi, dan ia sudah dipanggil tiga kali tanpa datang.
+> Maya menunjukkan foto rumah itu. Yang tersisa hanya pagar, dan di pagar itu terselip tiga surat panggilan, basah dan tidak pernah dibuka.
+! Panggilan ke alamat yang sudah tidak ada bukan panggilan yang sah. Map biru dipanggil ke alamat yang benar, perkaranya termasuk yang dibolehkan, dan tidak ada alasan yang sah.
+< maya: Suratnya datang tiga kali, Pak. Rumahnya sudah tidak.
+* [10] Map biru. Perkaranya termasuk, suratnya sampai, dan tidak ada alasan apa pun.
+> Maya mengangkat map itu dan menimbangnya di tangan. Dari empat perkara, yang boleh berjalan hanya yang tentang uang. Ia tidak mengatakannya, dan kamu juga tidak.
+! Terdakwa pencucian uang yang sudah dipanggil secara sah dan patut tetapi tidak hadir tanpa alasan yang sah dapat diperiksa dan diputus tanpa kehadirannya (Pasal 79 ayat (1) UU 8/2010).
+< you: Yang merah jangan dimasukkan ke lemari, Maya. Taruh di meja saya. Di tempat yang kelihatan.
+@place Pengadilan Tipikor · Ruang Sidang
+@time Tahun 27 · Bulan ke-7 · 09.00
+narrator @-: Di depan kursi terdakwa ada segelas air. Petugas menaruhnya setiap pagi, karena jadwal kerjanya tidak menyebut apa yang harus dilakukan kalau kursinya kosong.
+narrator @hadi: Hadi Prasetyo duduk di bangku pengunjung, tanpa toga. Di tasnya ada surat kuasa yang sudah diketik rapi sejak bulan lalu. Yang kurang hanya tanda tangan, dan tidak ada yang tahu ke mana harus memintanya.
+hadi: Saya tidak mewakili siapa-siapa hari ini. Adiknya meminta saya menonton. (membuka buku catatan) Selama putusan belum dibaca, kalau beliau masuk lewat pintu itu, hakim wajib mendengarnya. Jadi saya menjaga pintunya.
+narrator @- [?kunci_diserahkan !endah_dikejar]: Kamu duduk di meja penuntut, seperti yang kamu putuskan sendiri. Di seberangmu hanya ada kursi itu, dan pertanyaan Hadi tentang murid dan guru terdengar lebih keras daripada seharusnya.
+narrator @- [?penenun_baru]: Kunci di lacimu mungkin bisa menemukan Endah sebelum makan siang. Kamu tidak mengatakannya kepada siapa pun, karena sesudah itu orang akan bertanya kunci yang mana.
+narrator @-: Setiap kali pintu itu terbuka, semua orang menoleh. Wartawan, petugas, mahasiswa magang. Kamu juga.
+@place Pengadilan Tipikor · Selasar
+@time Jam istirahat
+ayu [?b_ponsel_lokasi|sumarni_dipulihkan]: Pak. (berdiri dari bangku; seragam praktiknya masih bau obat) Saya naik bus malam. Saya baca di koran, hari ini sidangnya Bu Kajati.
+ayu [!b_ponsel_lokasi !sumarni_dipulihkan ?b_korban_sumarni]: Saya Ayu, Pak. Bapak pernah mengirimi saya surat. (mengeluarkannya dari tas; tepinya sudah lembut karena terlalu sering dibuka) Lengkap sekali. Saya sampai hafal nomornya.
+ayu [!b_ponsel_lokasi !sumarni_dipulihkan !b_korban_sumarni]: Saya Ayu, Pak. Anaknya Sumarni. Saya tahunya dari televisi. (tidak mengulurkan tangan) Katanya Bapak sudah tahu setahun sebelum saya.
+ayu: Yang di dalam itu soal uang, ya, Pak? (menoleh ke pintu) Ibu saya bukan soal uang.
+? {P} Perkara ibunya harus menunggu. Perkara uangnya berjalan hari ini. Apa yang kamu lakukan untuk Ayu?
+* [5 w+1] Jelaskan dengan jujur mengapa perkara ibunya harus menunggu, dan berikan nomor Maya untuk ditelepon kapan saja.
+> Ayu mendengarkan sampai selesai dan mengulanginya dengan kata-katanya sendiri, seperti yang diajarkan kepada perawat. Ia mengerti. Mengerti ternyata tidak banyak membantu.
+! Korban dan keluarganya berhak atas informasi mengenai perkembangan perkara. Penjelasan yang jujur adalah langkah pertama, dan masih ada langkah lain yang bisa diambil hari itu juga.
+< ayu: Jadi kalau orangnya ketemu, baru Ibu dihitung.
+* [2 s-2] Minta majelis sekalian mengadili pembunuhannya. Kursinya sama-sama kosong, dan Ayu sudah terlalu lama menunggu.
+> Hakim ketua menolaknya dalam satu kalimat, dan Hadi mencatat kalimat itu beserta jamnya. Di bangku belakang, Ayu mendengar nama ibunya disebut bersama kata "tidak dapat".
+! Perkara pembunuhan tidak termasuk yang dapat diputus tanpa kehadiran terdakwa. Memaksakannya akan membatalkan putusan, dan keluarga korban harus mulai lagi dari awal.
+< hadi: Kalau dikabulkan, Pak Jaksa Agung, saya yang pertama membatalkannya. Lalu anak itu menunggu dua kali.
+* [10 w+2 +nama_sumarni_dibaca] Minta Maya membuktikan "biaya keheningan" sebagai bagian dari aliran uangnya, dan ajukan ganti rugi untuk Ayu lewat LPSK.
+> Maya sudah menyiapkan lampirannya; ia hanya menunggu ada yang memintanya. Dua puluh empat kiriman, masing-masing dua juta rupiah, dan di kolom keterangan: nama seorang petugas kebersihan.
+! Aliran dana untuk menutupi kejahatan dapat dibuktikan dalam perkara pencucian uang. Permohonan restitusi bagi keluarga korban diajukan melalui LPSK, penyidik, atau penuntut umum.
+< you: Uangnya dikirim supaya tidak ada yang menyebut nama ibumu, Ayu. Jadi di dalam nanti kita akan menyebutnya. Dua puluh empat kali.
+@place Pengadilan Tipikor · Ruang Sidang
+@time Tahun 27 · Bulan ke-8 · 10.00
+narrator @hakim: Putusan itu dibacakan kepada sebuah kursi. Dua belas tahun, dan seluruh harta Weaver Trust yang ditemukan dirampas untuk negara. Hakim ketua tetap menatap ke kursi itu setiap kali menyebut kata "Terdakwa".
+hakim [?nama_sumarni_dibaca]: "…dua puluh empat kali, masing-masing dua juta rupiah, kepada keluarga Sumarni, petugas kebersihan, yang meninggal di Simpang Lima, supaya keluarganya tidak mencarinya."
+ayu [?nama_sumarni_dibaca]: (di baris paling belakang, kepada orang asing di sebelahnya) Itu Ibu saya.
+narrator @ayu [!nama_sumarni_dibaca]: Nama Sumarni tidak disebut. Ayu menunggu sampai halaman terakhir, memastikan, lalu pulang dengan bus malam.
+narrator @-: Sebelum kalimat terakhir, pintu itu terbuka. Semua orang menoleh. Petugas pengadilan, membawa gelas air yang baru.
+hadi: (menutup buku catatannya) Empat puluh tahun saya membela orang yang duduk di kursi itu. Baru kali ini saya berharap ada yang mendudukinya.
+narrator @-: Sore itu gelasnya diangkat. Petugas menyiramkan airnya ke pot bunga di selasar, lalu menulis di bukunya, di kolom yang entah siapa yang membuatnya: tidak diminum.
 
 === 7405 | Empat Belas Menit
 @place Pengadilan Negeri Rengasgede · Ruang Sidang
@@ -826,6 +1081,13 @@ meilani [?final_tiba ?buku_hitam_diserahkan]: Sekarang saya yang memimpin pengaw
 @place Sekolah Alya · Aula
 @time Final lomba debat
 narrator [?final_tiba ?alya_aman]: Mosinya tentang integritas penegak hukum. Alya Anggara, sekarang pelajar SMA, dapat sisi yang membela. Ayahnya duduk di kursi paling belakang, bebas bersyarat, dengan permen jahe di saku. Waktu Alya menyebut "manusia bisa salah dan harus bisa dikoreksi", ia keluar sebentar untuk mengambil napas.
+@place Sekolah Dasar Pulau Lera · Halaman
+@time Jam menggambar
+yustina [?final_tiba ?lera_dibuka]: Nomor laporan dari Bapak itu bergerak. Pelan, tapi bergerak. Yang meneken serah terimanya sudah diputus bulan lalu. (menggantung lonceng kuningan di tiang yang baru) Tiang ini sudah saya ketuk sendiri. Padat.
+narrator @yustina [?final_tiba ?dpr_diyakinkan !lera_dibuka]: Lonceng kuningan itu kembali ke Pulau Lera, di tiang yang baru. Setiap pagi muridnya berebut membunyikannya. Yustina selalu mengetuk tiangnya dulu, dan tidak menjelaskan kenapa.
+@place Rumah Hasan · Ruang Tengah
+@time Ulang tahun ketujuh belas
+narrator @- [?final_tiba ?buku_hasan]: Cucu Hasan minta diceritai kakeknya itu siapa. Neneknya mengambil sebuah salinan dari dalam buku lagu anak-anak, dan membacakan baris terakhirnya lebih dulu: "Saya takut pada dua hal." Anak itu bertanya hal apa. Neneknya membalik halamannya.
 @place Museum Antikorupsi · Aula Pameran
 @time Hari libur
 narrator [?final_tiba ?paulus_bersaksi]: Tiga puluh tujuh amplop Hakim Agung Paulus dipajang di balik kaca, semuanya masih tertutup. Pengunjung paling lama berdiri di depan yang keempat. Keterangannya pendek: "Setelah ini saya dipindah ke sengketa merek."

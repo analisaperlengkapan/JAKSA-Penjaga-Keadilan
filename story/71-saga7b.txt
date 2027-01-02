@@ -6,6 +6,7 @@
 
 @@CAST
 bondan | Bondan Satria | BS | Adik ipar Presiden · mantan bendahara tim kampanye | Bendahara Kampanye | #b39f86 | short glasses | Di keluarga itu hanya ia yang suka mencatat. Karena itulah uang kampanye dititipkan kepadanya.
+wayan | Wayan Sudarma | WS | Kepala regu pengawal LPSK | Pengawal LPSK | #9fae9a | short suit | Percaya pada dua hal: buku jaga, dan kata sandi yang diganti setiap dua jam.
 utami | Utami Rahayu | UR | Menteri Sekretaris Negara | Mensesneg | #b7a6b8 | hijab glasses | Mengatur jadwal Presiden sampai hitungan menit, dan pintu Istana sampai hitungan engsel.
 @@END
 
@@ -21,6 +22,9 @@ utami | Utami Rahayu | UR | Menteri Sekretaris Negara | Mensesneg | #b7a6b8 | hi
 @@CLUE b_halaman_pertama | Halaman pertama agenda | Halaman yang disobek Endah sebelum mewariskan agendanya: "Karsono. Perkara pertamaku yang salah. Buku timbang sudah kubaca. Berasnya tidak pernah ada."
 @@CLUE b_benih_kemuning | Laporan Uji Coba Kemuning | Laporan internal PKDD: "Target tahap berikut: tim calon presiden yang paling bergantung pada data. Ketergantungan adalah pengaruh."
 @@CLUE b_dibayar_penuh | Siaran pers dari Jenewa | Kalimat pertamanya berkata LUMEN tidak pernah membeli data pribadi. Kalimat ketiganya berkata data Indonesia sudah dibayar penuh.
+@@CLUE b_memori_fotokopi | Memori mesin fotokopi | Halaman yang tayang di Jenewa tidak bercap dan tidak bercoretan. Satu-satunya yang pernah melihatnya begitu adalah memori mesin fotokopi sewaan di Gedung Bundar.
+@@CLUE b_obat_tanpa_nama | Obat tanpa nama | Sebutir pil yang ditinggalkan dokter jaga di kamar saksi. Dosisnya disebut "secukupnya", dan dokternya membocorkan kata sandi yang sudah mati.
+@@CLUE b_lima_rompi | Lima rompi di kebun belakang | Rompi pengawal yang asli, hilang dua bulan sebelumnya dari gudang LPSK. Laporan kehilangannya ada, dan tidak ada yang membalas.
 @@CLUE b_dua_belanja | Satu rekening, dua belanja | Uang yang membiayai LUMEN dan uang yang membeli surveinya keluar dari rekening yang sama di Corvin Futures.
 
 @@NODE cakra | PT Cakra Survei Nusantara | 5 | Penjual data kampanye (d/h PKDD) | ?b_kontrak_cakra
@@ -84,7 +88,7 @@ maya: Ada yang memotret lemari besi kita, Pak. Dari dalam. Dan dua puluh negara 
 narrator @-: Ponselmu berdering. Presiden. Kamu belum mengangkatnya.
 maya: Bapak mau angkat? (melirik jam) Dering kesembilan.
 ? {A} Ponsel masih berdering, dan dunia menunggu kalimat pertamamu. Apa yang kamu katakan pagi ini?
-* [8 s+3 t-1 +istana_diselidiki +bondan_tersangka +presiden_saksi +penundaan_diakui ->7304] Akui bahwa penundaan itu keliru dan tanggung jawabmu. Buka penyelidikan hari ini, dan periksa kebocorannya.
+* [8 s+3 t-1 +istana_diselidiki +bondan_tersangka +presiden_saksi +penundaan_diakui] Akui bahwa penundaan itu keliru dan tanggung jawabmu. Buka penyelidikan hari ini, dan periksa kebocorannya.
 > Konferensi persmu pukul tujuh pagi berlangsung enam menit. Kalimat pertamanya: "Saya menunda, dan saya keliru." Bondan ditetapkan tersangka pukul sepuluh. Presiden diperiksa sebagai saksi dua hari kemudian. Di Jenewa, Varga kehilangan satu kalimat favoritnya.
 ! Pimpinan lembaga yang mengakui kekeliruan dan segera memperbaikinya melalui proses hukum menjaga kepercayaan pada institusi. Kebocoran dokumen dari dalam lembaga harus diperiksa sebagai pelanggaran.
 < you: Saya akan berdiri di depan kamera dan mengatakan saya keliru. Bukan "terjadi kekeliruan". Saya. Lalu kita buka berkasnya pukul delapan, dan pukul sembilan kita cari siapa yang punya kunci lemari besi itu selain kamu.
@@ -101,6 +105,39 @@ maya: Bapak mau angkat? (melirik jam) Dering kesembilan.
 < you: Tolong ambilkan kertas. Yang polos.
 < maya: Kalau Bapak pergi, siapa yang tahu kenapa halaman empat puluh itu penting?
 < narrator: Kamu sudah mulai menulis tanggalnya.
+@place Gedung Bundar · Ruang Berkas
+@time Pukul 13.00 hari itu
+maya: Kuncinya cuma dua, Pak. Satu di saya, satu di Bapak. Jadi saya berhenti memikirkan kuncinya. (menjajarkan lima lembar di meja) Saya memikirkan kertasnya.
+maya: Ini halaman empat puluh yang tayang di Jenewa. Bersih. Tidak ada cap, tidak ada coretan pensil saya. Tapi di tepi kanannya ada satu garis tipis, dari atas sampai bawah.
+?? Halaman itu hanya pernah ada di lima tempat. Dari tempat mana Jenewa mendapatkannya?
+# Halaman 40 berkas Bondan, di lima tempat
+| Tempat | Cap SALINAN | Coretan pensil | Garis di tepi kanan
+| Berkas asli di lemari besi | tidak ada | ada | tidak ada
+| Salinan di meja Maya | ada | tidak ada | ada
+| Salinan di ruang Citra | ada | tidak ada | ada
+| Salinan untuk PPATK | ada | ada | ada
+| Memori mesin fotokopi | tidak ada | tidak ada | ada
+% Cap ditekan dengan tangan sesudah kertasnya keluar dari mesin. Coretan pensil dibuat Maya di berkas aslinya malam itu, sesudah salinan pertama jadi. Kaca mesinnya tergores sejak tahun lalu.
+~ Cocokkan tiga cirinya satu per satu. Lalu bayangkan siapa yang melihat halaman itu sebelum dicap dan sebelum dicoret.
+* [4] Berkas asli di lemari besi. Foto lemari besinya saja sudah ada di tangan mereka.
+> Kamu membuka halaman empat puluh yang asli. Di sana coretan pensil Maya melintang dari sudut ke sudut, dan tidak ada garis apa pun di tepinya. Halaman di layar itu lahir di tempat lain.
+! Berkas asli memuat coretan dan tidak bergaris, jadi tidak cocok. Hanya memori mesin fotokopi yang menyimpan halaman tanpa cap, tanpa coretan, dan dengan garis dari kaca yang tergores.
+< maya: Fotonya umpan, Pak. Supaya kita sibuk mencurigai pemegang kunci. Saya, misalnya.
+* [4] Salinan di meja Maya. Berkas itu yang paling sering dibawa keluar masuk ruangan.
+> Maya sudah meletakkannya di depanmu sebelum kamu selesai bicara. Di pojok atasnya ada cap merah, sedikit miring. Halaman di layar itu tidak punya cap apa pun.
+! Semua salinan kertas sudah dicap. Halaman yang tayang tidak bercap, jadi diambil sebelum kertasnya keluar: dari memori mesin fotokopi.
+< maya: Boleh mencurigai saya, Pak. Saya juga sudah memeriksa diri saya sendiri tadi, pukul enam.
+* [10 +b_memori_fotokopi] Memori mesin fotokopi. Mesin itu melihat setiap halaman sebelum ada yang mencapnya.
+> Mesin itu dibuka di depan dua saksi. Di dalamnya ada cakram seukuran telapak tangan dengan sebelas ribu halaman, dua tahun kerja Gedung Bundar, dan satu alamat kirim di Saint Corvin.
+! Mesin fotokopi digital dapat menyimpan citra dokumen di media penyimpanannya. Perangkat sewaan yang dipakai untuk berkas rahasia harus diamankan, dan medianya dihapus atau ditahan sebelum mesin itu meninggalkan kantor.
+< maya: (menempelkan telapak tangannya ke tutup mesin yang masih hangat) Setiap hari saya menyuruhnya menyimpan rahasia, Pak. Ia menurut.
+* [3] Salinan untuk PPATK. Hanya berkas itu yang pernah meninggalkan gedung ini.
+> Ratna mengirim foto salinannya dalam dua menit. Ada cap, ada coretan, ada garis. Dua dari tiganya tidak ada di halaman yang tayang.
+! Salinan untuk PPATK dicap dan dibuat sesudah halaman itu dicoret. Halaman yang tayang tidak bercap dan tidak bercoretan; yang pernah menyimpannya begitu hanya memori mesin fotokopi.
+< maya: Salinan itu saya buat paling akhir, Pak. Coretan saya ikut.
+maya: Teknisinya datang setiap Selasa. Sopan sekali. Sambil menunggu tintanya turun, ia bisa memotret lemari besi itu dari kursi tamu saya.
+you: Kita menyewa mesin itu dari siapa?
+maya: (membalik kontraknya sampai halaman rekening) Anak perusahaan Meridian Trust. (lama tidak melepas kertas itu) Kita yang membayar mereka, Pak. Setiap bulan. Tidak pernah terlambat.
 
 === 7302 | Adik Ipar
 @place Gedung Bundar · Ruang Pemeriksaan Lantai 3
@@ -145,6 +182,20 @@ utami @telepon: Pak Jaksa Agung, Presiden bertanya kapan beliau perlu datang. Ta
 @focus Tawaran kewenangan sebagai imbalan penundaan; batas hubungan Jaksa Agung dengan Presiden.
 @note Menteri Sekretaris Negara menerimamu tanpa notulis. Di mejanya, draf Peraturan Presiden yang belum bernomor.
 narrator @utami: Ruang kerja Mensesneg berbau kertas baru dan teh melati yang sudah dingin. Presiden tidak ada. Hanya Utami Rahayu dan sebuah map biru tanpa nomor.
+utami: Tidak perlu dicatat, ya, Pak. (menunjuk saku jasmu dengan dagu) Ini cuma dua orang yang sama-sama tidak bisa tidur.
+? {A} Buku catatan kecil itu sudah ada di tanganmu sebelum kamu sempat berpikir. Kamu taruh di mana?
+* [5] Di saku jas. Semuanya akan kamu tulis di mobil nanti, selagi masih ingat.
+> Saku itu hangat dan sunyi. Sepanjang malam kamu menghafal kalimat-kalimatnya seperti dulu menghafal pasal, dan seperti dulu, yang paling dulu hilang adalah angkanya.
+! Catatan yang dibuat segera sesudah pertemuan masih berharga. Tetapi catatan yang dibuat terang-terangan saat itu juga mencegah salah paham tentang apa yang dibicarakan.
+< utami: Terima kasih, Bapak. (bahunya turun sedikit) Silakan, tehnya.
+* [10 s+1 +buku_terbuka] Di meja, terbuka. Tulis jamnya, tempatnya, dan dua nama yang hadir, sebelum siapa pun bicara.
+> Pulpenmu berbunyi kecil di ruangan yang terlalu rapi itu. Utami membaca tulisanmu terbalik dari seberang meja, sampai ke namanya sendiri. Sesudah itu setiap kalimatnya ia pikirkan dua kali.
+! Pejabat penegak hukum yang terlanjur bertemu pihak berkepentingan di luar prosedur melindungi dirinya, dan lawan bicaranya, dengan mencatat waktu, tempat, dan siapa yang hadir.
+< you: Saya orang pelupa, Mbak Utami. Kalau tidak saya tulis, besok saya akan mengingatnya lebih baik daripada yang sebenarnya.
+* [2 s-2] Di dalam tasmu, tertutup. Ia tuan rumahnya, dan kamu sendiri yang setuju datang lewat pintu samping.
+> Resleting tas itu terdengar lebih panjang daripada biasanya. Mulai detik itu hanya ada dua orang yang tahu apa yang diucapkan di sini, dan keduanya punya alasan untuk mengingatnya berbeda.
+! Pertemuan tanpa catatan antara penegak hukum dan pihak yang berkepentingan membuka celah intervensi, dan tidak ada yang bisa membuktikan bahwa tidak terjadi apa-apa.
+< utami: Bapak orang yang pengertian. (menuangkan teh ke cangkir kedua)
 utami: Presiden tidak tahu saya mengundang Bapak. Dengar dulu. Tunda pemeriksaan Bondan sampai Konvensi selesai. Tiga minggu saja. Sebagai gantinya, draf ini: Peraturan Presiden tentang kewenangan khusus Jaksa Agung untuk memberantas jaringan asing. Tanpa batas waktu.
 utami: Saya sudah mengabdi pada empat presiden. Yang ini satu-satunya yang mengembalikan pulpen saya. Saya hanya ingin beliau selamat.
 utami: Bapak bisa menghabisi sisa Kanopi dengan ini. Bukankah itu yang Bapak mau sejak Waringin?
@@ -184,6 +235,7 @@ maya: Silakan duduk, Saudara Saksi.
 arifin: (duduk, lalu mengukur tinggi meja dengan matanya) Kursi saya lebih rendah daripada kursi Bu Direktur. Bagus. Biarkan begitu.
 arifin [?istana_diselidiki]: Saya berjanji tidak akan menelepon Anda soal ini. Tiga kali saya angkat teleponnya, tiga kali saya letakkan lagi. Itu boleh dicatat.
 arifin [?pintu_samping_dicatat]: Dan saya sudah membaca catatan Anda tentang pintu samping. Bu Utami yang menyerahkannya, bersama surat pengunduran diri. Catatan Anda saya simpan. Suratnya saya kembalikan; ada salah ketik, dan saya butuh dia.
+arifin [?pintu_samping_dicatat ?buku_terbuka]: Jam, tempat, dan dua nama, sebelum satu kalimat pun. (mengangguk kecil) Mahasiswa saya perlu dua semester untuk bisa menulis begitu.
 arifin: Saya menandatangani laporan dana kampanye, termasuk baris "jasa survei dan analisis". Saya tidak membaca rinciannya. Itu kesalahan saya. Apakah itu kejahatan, gedung ini yang menentukan, bukan saya, dan bukan mesin di Jenewa.
 arifin: (menoleh ke ujung meja) Satu pertanyaan untuk Jaksa Agung, di luar berita acara. Haruskah saya mundur? Kalau saya mundur, LUMEN kehilangan sasarannya, dan Konvensi kehilangan alasannya.
 ? {A} Maya meletakkan pulpennya dan menunggu arahanmu. Bagaimana pemeriksaan Presiden dijalankan?
@@ -521,7 +573,7 @@ narrator @penenun [!b_ponsel_lokasi]: Kamu menunjukkan foto Sumarni. Endah menat
 penenun [!b_ponsel_lokasi]: Namanya aku tahu. Varga bilang ia sudah meninggal sebelum diletakkan di mobil itu.
 narrator @penenun [!b_ponsel_lokasi]: Kamu tidak punya bukti yang bisa membantahnya. Ia menutup berkas itu dan berdiri.
 ? {H} Gurumu baru tahu untuk apa namanya dipakai, atau pura-pura baru tahu. Apa yang kamu minta darinya?
-* [10 s+1 w+2 ?b_ponsel_lokasi +endah_berbalik +b_kunci_penenun +b_halaman_pertama S>=60] Minta ia mundur dari komisi, bersaksi besok, dan menyerahkan arsipnya. Katakan jujur bahwa ia tetap akan diadili.
+* [10 s+1 w+2 ?b_ponsel_lokasi +endah_berbalik +b_kunci_penenun +b_halaman_pertama ->7354 S>=60] Minta ia mundur dari komisi, bersaksi besok, dan menyerahkan arsipnya. Katakan jujur bahwa ia tetap akan diadili.
 > Halaman pertama sudah kembali kepadamu. Sekarang Endah merobek halaman terakhir: tujuh lingkaran, satu bertuliskan "E.L.", kini ia coret. Ia menyerahkan diska kecil dari balik mukenanya. "Arsip Weaver Trust. Perintah Varga untuk infus Presidenmu. Perintah untuk Simpang Lima. Asal-usul data LUMEN. Aku akan bersaksi. Lalu adili aku, muridku. Dengan berita acara yang rapi."
 ! Pelaku yang bersedia bersaksi dapat dilindungi, tetapi pertanggungjawaban pidananya tetap berjalan. Pengunduran diri dari jabatan organisasi dapat mengakhiri kekebalan fungsional untuk perbuatan di luar tugas resmi.
 < you: Saya tidak punya apa-apa untuk ditukar, Bu. Kalau Ibu bersaksi besok, lusa Ibu tetap tahanan, dan saya tidak akan bilang sebaliknya supaya Ibu mau. Saya hanya minta satu hal yang dulu tidak Ibu lakukan. Buka jahitannya.
@@ -550,3 +602,88 @@ you [?endah_berbalik]: Ibu sudah makan belum?
 narrator @penenun [?endah_berbalik]: Endah menutup mulutnya dengan ujung mukena. Marbot itu, yang rupanya mendengar lebih banyak daripada yang ia tunjukkan, meletakkan sebungkus nasi di antara kalian dan pergi mematikan lampu teras. Endah makan pelan-pelan. Kali ini ia menghabiskannya.
 narrator @- [!endah_berbalik]: Kamu membuka lipatannya. Halaman pertama agenda itu. Gigi-gigi sobekannya kamu kenal, juga tulisannya, kecil dan miring ke kiri: "Karsono. Perkara pertamaku yang salah. Buku timbang sudah kubaca. Berasnya tidak pernah ada. Empat belas menit. Jangan pernah lagi."
 narrator [!endah_berbalik]: Kamu mendekatkannya ke lampu teras. Tanpa orang yang menulisnya, itu hanya kertas. Kamu tahu persis apa yang akan dikatakan hakim, karena kamu sendiri pernah mengatakannya.
+
+=== 7354 | Pukul 02.40
+@branch 7306
+@next 7401
+@place Rumah Aman LPSK · Ruang Jaga
+@time Tahun 27 · Bulan ke-1 · 02.40
+@bg night
+@focus Perlindungan saksi: siapa yang boleh memindahkannya, atas perintah siapa, dan bagaimana memastikannya dalam gelap.
+@note Enam jam sebelum sidang pleno. Saksimu dititipkan di rumah aman LPSK, dan kamu duduk di ruang jaganya karena tidak akan bisa tidur di tempat lain.
+@puzzle Kata sandinya benar. Hanya jamnya yang salah.
+narrator: Dari luar, rumah itu seperti rumah mana pun di jalan itu: pagar besi, pot bunga, jemuran di samping. Bedanya, jemuran itu sudah tergantung di sana sejak tahun lalu, dan tidak ada yang pernah memakainya.
+narrator @wayan: Kepala regu jaganya Wayan Sudarma. Ia menuangkan kopi untukmu tanpa bertanya, dan tetap menyuruhmu menandatangani buku jaga sebelum gelasnya boleh disentuh.
+wayan: Di sini tidak ada pangkat, Pak. Ada buku jaga dan kata sandi. Sandinya saya ganti setiap dua jam. Jaksa Agung pun, kalau salah sebut, tidurnya di luar pagar.
+narrator @penenun: Dari celah pintu kamar belakang terlihat Endah masih duduk di bawah lampu kecil, menulis. Besok pagi ia akan berdiri di depan seratus delapan puluh negara dan menyebut namanya sendiri untuk pertama kali dalam dua belas tahun.
+narrator @-: Pukul 02.40 lampu itu padam. Semua lampu padam. Alarm kebakaran berbunyi, dan dari arah dapur datang bau asap, tipis dan manis, seperti plastik yang dibakar.
+@place Rumah Aman LPSK · Teras Depan
+@time Pukul 02.43
+suara @radio: Buka gerbangnya! Tim evakuasi! Rumah ini terbakar, saksi harus dipindahkan sekarang!
+narrator: Di balik pagar ada lima orang berompi dan satu mobil dengan mesin menyala. Yang paling depan mengangkat selembar surat ke arah kamera. Kop suratnya benar. Tanda tangannya juga.
+wayan: (pelan) Saya tidak pernah meminta evakuasi, Pak.
+? {D} Asapnya nyata, gelapnya nyata, dan orang-orang di luar itu terdengar tahu apa yang mereka kerjakan. Apa yang kamu lakukan?
+* [5 t+3] Bawa Endah keluar lewat pintu belakang sekarang juga, berdua saja. Soal sandi bisa diurus belakangan.
+> Pintu belakang membuka ke gang yang gelap. Sepuluh langkah dari sana ada puntung rokok yang masih menyala di tanah, dan tidak ada orangnya. Wayan menarik kalian berdua masuk kembali sebelum kamu sempat bertanya.
+! Menyelamatkan saksi dari bahaya memang yang utama. Tetapi memindahkannya tanpa pengawal dan tanpa memeriksa jalannya sering kali persis yang diharapkan penyerang.
+< penenun: Dulu aku mengajarimu lewat pintu belakang hanya kalau sudah tahu siapa yang berdiri di sana.
+* [10 w+2 t-3 +gerbang_tertutup] Tahan gerbangnya. Minta sandi yang berlaku, dan telepon pusat kendali LPSK lewat nomor di buku jaga, bukan nomor di surat itu.
+> Pusat kendali menjawab pada dering kedua: tidak ada perintah evakuasi malam ini. Di dapur, yang terbakar hanya seikat kabel di dalam kaleng biskuit. Seseorang sudah menaruhnya di sana sebelum kalian datang.
+! Saksi yang dilindungi hanya boleh dipindahkan atas perintah yang sudah dipastikan kebenarannya. Kepastian dicari lewat saluran yang sudah dikenal sebelumnya, bukan lewat nomor yang dibawa orang yang meminta.
+< you: Api kita padamkan dari dalam, Pak Wayan. Yang di luar biar menunggu. Kalau mereka betul tim evakuasi, mereka pasti mengerti kenapa saya bertanya.
+* [2 w-2 t+5] Buka gerbangnya. Suratnya lengkap, asapnya makin tebal, dan nyawa saksi lebih penting daripada prosedur.
+> Gerbang itu terbuka sejengkal. Yang pertama masuk sebuah sepatu, lalu sebuah tangan, dan tangan itu tidak memegang surat. Wayan membanting gerbang itu dengan seluruh berat badannya. Sejak malam itu dua jarinya tidak pernah lurus lagi.
+! Surat dan seragam mudah ditiru. Kepanikan dibuat justru supaya orang melewatkan pemeriksaan yang hanya butuh satu menit.
+< wayan: Sandinya dulu, Pak! Sandinya!
+wayan: Mereka menyebut "Kancing", Pak. Tiga kali, yakin sekali. (menyorotkan senter ke buku jaga) Sandi itu benar. Tadi. Pukul dua sudah saya ganti. Jadi ada yang memberi tahu mereka, dan orang itu sudah tidak di sini waktu saya menggantinya.
+?? "Kancing" hanya berlaku dari tengah malam sampai pukul dua. Siapa yang membawanya keluar?
+# Buku jaga rumah aman, malam itu
+| Nama | Masuk | Keluar
+| Juru masak | 20.00 | 23.10
+| Dokter jaga | 23.30 | 01.15
+| Teknisi genset | 00.20 | 01.40
+| Sopir saksi | 23.00 | 02.30
+| Pengawal regu dua | 22.00 | belum keluar
+% Sandi dibacakan tepat pada jam pergantian kepada semua orang yang sedang berada di dalam. Yang datang sesudah itu memakai kartu tamu dan tidak diberi tahu. Pergantian malam itu: 22.00 Melati, 00.00 Kancing, 02.00 Timbang.
+~ Orang itu mendengar "Kancing" dibacakan, dan tidak sempat mendengar "Timbang".
+* [4] Teknisi genset. Listriknya padam, dan ia pergi satu jam sebelum itu.
+> Wayan menggeleng dan menunjuk kolom kedua. Teknisi itu datang dua puluh menit sesudah sandi dibacakan, dan keluar masuk dengan kartu tamu. Kalau ditanya sandinya, ia tidak punya apa pun untuk dijual.
+! Teknisi genset masuk pukul 00.20, sesudah "Kancing" dibacakan. Yang berada di dalam pada tengah malam dan sudah keluar sebelum pukul dua hanya dokter jaga.
+< wayan: Gensetnya dimatikan dari luar, Pak. Bukan oleh dia. Dia masih punya anak bayi; tadi minta pulang cepat.
+* [4] Sopir saksi. Ia paling lama berada di dalam, dan pergi sepuluh menit sebelum alarm berbunyi.
+> Waktunya membuatmu hampir yakin. Lalu Wayan menunjuk angka 02.00. Sopir itu ikut mendengar "Timbang". Kalau ia yang membocorkannya, orang-orang di luar akan menyebut kata yang benar, dan gerbang itu sudah terbuka.
+! Sopir saksi masih di dalam pada pukul 02.00, jadi ia tahu sandi yang baru. Yang hanya tahu sandi lama adalah dokter jaga.
+< wayan: Untung bukan dia, Pak. Kalau dia, kita tidak sedang berdiri di sini.
+* [10 w+1 +b_obat_tanpa_nama] Dokter jaga. Ia ada di dalam pada tengah malam, dan sudah pergi sebelum pukul dua.
+> Wayan menelusuri barisnya sekali lagi dengan telunjuk, lalu kalian berdua mengangkat kepala pada saat yang sama. Dokter itu datang untuk memeriksa tekanan darah Endah. Sebelum pergi, ia meninggalkan obat.
+! Yang tahu "Kancing" tetapi tidak tahu "Timbang" harus berada di dalam pada pukul 00.00 dan sudah keluar sebelum pukul 02.00. Hanya dokter jaga, 23.30 sampai 01.15.
+< you: Obatnya, Pak Wayan. Obatnya sudah diminum?
+* [3] Juru masak. Dapurnya yang terbakar, dan ia yang paling mengenal isinya.
+> Juru masak itu pulang pukul 23.10, lima puluh menit sebelum "Kancing" ada. Yang ia tahu hanya "Melati", dan kata itu sudah tidak membuka apa pun.
+! Juru masak keluar sebelum tengah malam, jadi tidak pernah mendengar "Kancing". Yang mendengarnya dan pergi sebelum pukul dua hanya dokter jaga.
+< wayan: Kabel di kaleng itu bukan punya dapur, Pak. Itu kabel pengukur tekanan darah.
+@place Rumah Aman LPSK · Kamar Belakang
+narrator @penenun: Endah duduk di tepi ranjang dengan senter kecil di tangannya. Di meja ada segelas air yang masih penuh dan sebutir pil putih di atas secarik kertas.
+penenun: Kamu lama sekali. (menulis sampai titik sebelum mengangkat muka) Ia menyuruhku meminumnya pukul satu. Kutanya dosisnya berapa. Katanya, "secukupnya". Tidak ada dokter yang bilang secukupnya.
+you: Ibu tidak meminumnya.
+penenun: Di minggu pertamamu di Waringin aku bilang, jangan terima apa pun dari orang yang tidak mau menulis namanya di buku. (menutup agendanya) Aku hanya ingin tahu apakah kamu masih ingat untuk datang memeriksanya.
+narrator @penenun: Suaranya biasa saja, suara orang yang mengoreksi ejaan. Tetapi air di gelas itu bergetar, dan hanya tangannya yang menyentuh meja.
+? {K} Sudah pukul tiga lewat. Sidang dimulai pukul sembilan, dan rumah ini sudah tidak aman. Bagaimana Endah sampai ke sana?
+* [2 s-1 t+4 +b_lima_rompi] Dengan mobil dinasmu, malam ini juga, ke rumah dinas Jaksa Agung. Tidak ada rumah yang lebih dijaga.
+> Wayan menolak menandatangani buku keluarnya, dan kalian berdebat sebelas menit di dalam gelap. Ketika akhirnya kamu mengalah, kamu baru sadar bahwa selama sebelas menit itu semua orang berdiri di dekat jendela.
+! Saksi yang dilindungi LPSK dipindahkan oleh LPSK menurut prosedurnya. Menaruhnya di rumah pejabat penuntut merusak kenetralan kesaksiannya, dan tempat itu yang pertama akan ditebak orang.
+< wayan: Besok Varga akan bertanya saksi ini menginap di mana, Pak. Bapak mau menjawab apa?
+* [5 +b_lima_rompi] Tetap di rumah ini sampai pagi, dengan pengawal dua kali lipat. Memindahkan orang dalam gelap terlalu berbahaya.
+> Tidak ada yang tidur. Setiap motor yang lewat membuat enam orang berdiri bersamaan. Pukul tujuh pagi semuanya masih hidup, dan semuanya tampak sepuluh tahun lebih tua.
+! Bertahan bisa dibenarkan bila perpindahannya lebih berbahaya. Tetapi tempat yang alamatnya sudah diketahui penyerang sebaiknya ditinggalkan lewat rute yang belum diketahui siapa pun.
+< wayan: Kalau begitu sandinya saya ganti setiap setengah jam, Pak. (membuka halaman baru) Saya sudah hampir kehabisan kata.
+* [10 w+1 t-3 +jalur_kedua +b_lima_rompi] Lewat jalur cadangan LPSK: rumah lain, regu lain, dan rutenya baru dibuka di dalam mobil.
+> Dua mobil keluar lewat gerbang depan dengan lampu menyala, dan keduanya kosong. Yang ketiga, sebuah mobil sayur, keluar dua puluh menit kemudian. Endah duduk di antara peti tomat, memegang agendanya seperti penumpang angkot memegang dompet.
+! Rencana cadangan yang sudah disiapkan, regu yang berbeda, dan rute yang hanya diketahui seperlunya adalah cara yang lazim untuk memindahkan saksi yang terancam.
+< penenun: (melihat peti-peti itu) Cabai, {nama}. Dua karung. Kamu sengaja?
+< you: Tidak, Bu. Tapi saya senang.
+@place Rumah Aman LPSK · Kebun Belakang
+@time Menjelang subuh
+narrator: Hujan turun menjelang subuh. Di balik tembok kebun, regu pengganti menemukan lima rompi yang ditinggalkan orang, basah dan bertumpuk rapi.
+wayan: Rompinya asli, Pak. Nomor serinya punya gudang kami, hilang dua bulan lalu. (memotretnya satu per satu) Laporan kehilangannya saya sendiri yang menulis. Tidak ada yang membalas.
+penenun @telepon: {nama}. Kalau nanti aku berdiri di podium itu, jangan berdiri terlalu dekat denganku. (jeda, bunyi halaman dibalik) Orang-orang ini tidak pernah peduli siapa yang duduk di sebelahku.

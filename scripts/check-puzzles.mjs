@@ -202,6 +202,23 @@ const SOLVERS = {
         next(s.uang, s.data) && next(s.uang, s.arvena) && s.data !== s.arvena);
     return `Kursi ${only(seats, 'susunan kursi').penenun},`;
   },
+  7102: ({ rows }) => {
+    const days = (s) => s === 'tidak ada' ? null : /pagi itu/.test(s) ? 0 : num(s);
+    const odd = rows.filter((r) => r[1] !== 'Indonesia' && (days(r[2]) === null || days(r[2]) > num(r[3])));
+    return `${only(odd, 'penumpang yang mustahil')[0]}.`;
+  },
+  7352: ({ rows }) => `${only(rows.filter((r) => r[1] === 'tidak ada' && r[2] === 'tidak ada' && r[3] === 'ada'), 'asal halaman')[0]}.`,
+  7354: ({ rows, note }) => {
+    // Malam dihitung mulai pukul 12.00 supaya 23.30 mendahului 01.15.
+    const at = (s) => (clock(s) + 720) % 1440;
+    const [born, dead] = [note.match(/([\d.]+) Kancing/)[1], note.match(/([\d.]+) Timbang/)[1]].map(at);
+    const heard = rows.filter((r) => at(r[1]) <= born && (/belum/.test(r[2]) ? false : at(r[2]) > born && at(r[2]) < dead));
+    return `${only(heard, 'pembawa sandi')[0]}.`;
+  },
+  7409: ({ rows }) => {
+    const allowed = (r) => /Pencucian uang|Korupsi|Suap/.test(r[1]) && !/dibongkar/.test(r[2]) && !/rumah sakit/.test(r[3]);
+    return `Map ${only(rows.filter(allowed), 'berkas yang boleh disidangkan')[0].toLowerCase()}.`;
+  },
   7304: ({ title, rows }) => {
     const when = (s) => { const m = s.match(/Tahun (\d+) bulan (?:ke-)?(\d+)/); return m[1] * 12 + +m[2]; };
     const contract = when(title);

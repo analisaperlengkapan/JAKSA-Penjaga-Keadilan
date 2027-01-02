@@ -5,6 +5,8 @@
 
 @@CAST
 penenun | Endah Larasati | EL | Penenun · Kursi Asia Tenggara Dewan Kanopi | Penenun | #d1a85e | hijab glasses grey | Guru pertamamu. Dimakamkan lebih dari sebelas tahun lalu.
+kasmi | Kasmi | KS | Istri almarhum Pak Marno, sopir Kejati Nusa Karya | Istri Pak Marno | #cdbfa2 | hijab | Masih membawa rantang yang sama, dan masih memasak untuk dua orang.
+yustina | Yustina Kelen | YK | Anggota DPR · mantan guru sekolah dasar | Anggota DPR | #c9a27d | long | Membawa lonceng sekolahnya ke setiap rapat, dan tidak pernah membunyikannya.
 ayu | Ayu Rahmawati | AR | Mahasiswi keperawatan · putri almarhumah Sumarni | Putri Sumarni | #b8c9b0 | hijab | Selama sebelas tahun ia marah kepada orang yang salah.
 @@END
 
@@ -62,17 +64,56 @@ forensik: Saya bertanya setiap tahun, lewat surat, satu kali. (membetulkan sarun
 < forensik: Termasuk orang yang sedang kita cari, Pak. Dia juga punya televisi.
 narrator: Liang itu ditutup kembali sebelum matahari tinggi.
 makam: Nama siapa yang harus saya tulis di nisannya sekarang, Pak?
-you: Belum tahu.
-makam: (memandangi tulisan yang lama) Dulu Bapak yakin sekali.
+? {A} Hasil laboratorium baru keluar beberapa hari lagi, dan juru makam itu sudah memegang kuasnya. Apa jawabanmu?
+* [10 w+1 +nisan_bernomor] Kosongkan namanya. Tulis nomor berkas forensik dan tanggal hari ini saja.
+> Ia menulis angkanya besar-besar, seperti menulis nomor rumah. Adik Endah menunggu sampai catnya kering, memotretnya, dan menyimpan foto itu tanpa mengatakan untuk siapa.
+! Jenazah yang identitasnya belum pasti ditandai dengan nomor register, tanggal, dan tempat pemakamannya, supaya kelak bisa dicocokkan dan dikembalikan kepada keluarganya.
+< you: Belum tahu.
+< makam: (memandangi tulisan yang lama) Dulu Bapak yakin sekali.
+* [5] Biarkan nama Endah di situ sampai hasilnya keluar. Mencabutnya hari ini berarti mendahului laboratorium.
+> Nisan yang lama dipasang kembali. Selama sembilan hari orang yang lewat masih membacanya dan mengangguk, dan kamu tidak tahu kepada siapa mereka mengangguk.
+! Menunggu hasil sebelum mengubah identitas itu benar. Tetapi makam yang sudah dibuka perlu diberi tanda pemeriksaan, supaya siapa pun tahu bahwa identitasnya sedang diuji.
+< makam: Jadi yang ini saya pasang lagi. (mengelap tanahnya dengan lengan baju) Yang belum tentu benar.
+* [2 s-1] Tulis "Tidak Dikenal". Semua orang yang berdiri di sini sudah tahu bahwa itu bukan Endah.
+> Foto nisan itu beredar sebelum sore. Seminggu penuh orang membicarakan hasil yang belum keluar, dan Dokter Yohanes menerima tiga belas telepon dari orang yang sudah tahu jawabannya.
+! Kesimpulan tentang identitas baru boleh diumumkan sesudah pemeriksaannya selesai. Mendahului hasilnya melemahkan hasil itu sendiri.
+< forensik: Saya belum tahu, Pak Jaksa Agung. (melepas sarung tangannya satu per satu) Bapak sudah?
 
-=== 7102 | Elena Laras
+=== 7102 | Lima Paspor
 @place Kejaksaan Agung · Ruang Jaksa Agung
 @time Tahun 26 · Bulan ke-3
 @bg agung
 @focus Penelusuran identitas palsu dan jejak lintas negara melalui kerja sama resmi.
 @note Tim menelusuri catatan perlintasan pada hari bom meledak di Simpang Lima, sebelas tahun lalu.
-narrator @maya: Maya empat hari tidak kelihatan. Ia di ruang data imigrasi, menyaring ribuan baris perlintasan dari hari itu: perempuan, lima puluhan, keluar dari bandara Bandar Karya dalam enam jam setelah ledakan. Malam ini ia datang membawa satu baris.
-maya: Ini. Elena Laras. Paspor Saint Corvin. Keluar pukul 09.40, hampir empat jam setelah bom. Foto paspornya... Pak, lihat sendiri.
+narrator @maya: Maya empat hari tidak kelihatan. Ia di ruang data imigrasi, menyaring ribuan baris perlintasan dari hari itu: perempuan, lima puluhan, keluar dari bandara Bandar Karya dalam enam jam setelah ledakan. Malam ini ia datang membawa lima baris.
+maya: Saya sudah tahu yang mana, Pak. Tapi orang yang mencari sesuatu selama empat hari akan menemukannya di mana saja. (memutar kertas itu menghadapmu) Jadi sekarang Bapak yang mencari. Saya diam.
+?? Lima perempuan meninggalkan Bandar Karya dalam enam jam sesudah bom. Satu di antaranya mustahil ada di daftar ini. Yang mana?
+# Perlintasan Bandara Bandar Karya, hari bom Simpang Lima
+| Nama | Paspor | Cap masuk terakhir | Izin tinggal | Keluar
+| Dewi Anggraini | Indonesia | tidak ada | tidak perlu | 07.15
+| Maria Santos | Filipina | 12 hari sebelumnya | 30 hari | 08.05
+| Elena Laras | Saint Corvin | tidak ada | 30 hari | 09.40
+| Tan Siew Lan | Malaysia | pagi itu, 06.10 | 30 hari | 10.25
+| Ruth Hendriks | Belanda | 34 hari sebelumnya | 60 hari | 11.05
+% Warga negara Indonesia boleh keluar untuk pertama kalinya tanpa satu cap masuk pun. Orang asing harus masuk dulu sebelum bisa keluar.
+~ Ajukan dua pertanyaan kepada setiap orang asing: pernahkah ia masuk, dan masih berlakukah izinnya?
+* [10] Elena Laras. Menurut catatan, ia keluar dari negeri yang tidak pernah ia masuki.
+> Maya mengembuskan napas yang rupanya ia tahan sejak tadi. Di kertas itu sudah ada titik pensil kecil di samping baris ketiga, yang ia tutupi dengan ibu jarinya.
+! Setiap orang yang masuk atau keluar wilayah Indonesia wajib melalui pemeriksaan imigrasi. Orang asing yang tercatat keluar tanpa pernah tercatat masuk berarti masuk dengan identitas lain, atau baru menjadi orang asing sesudah berada di dalam.
+< maya: Tadi saya takut Bapak menunjuk yang lain. (menggeser ibu jarinya) Saya lebih takut lagi Bapak menunjuk yang ini.
+* [4] Dewi Anggraini. Ia berangkat paling pagi, dan tidak punya cap masuk sama sekali.
+> Dewi perawat yang berangkat bekerja untuk pertama kalinya. Telunjukmu turun dua baris, ke perempuan lain yang juga tidak punya cap masuk. Yang itu bukan warga negara Indonesia.
+! Warga negara Indonesia bisa keluar untuk pertama kali tanpa catatan masuk. Yang mustahil adalah orang asing yang keluar tanpa pernah masuk: Elena Laras.
+< maya: Coba lihat satu kolom ke kiri, Pak. Kolom paspornya.
+* [4] Ruth Hendriks. Ia sudah tiga puluh empat hari di sini, dan yang lain hanya diberi tiga puluh.
+> Izin Ruth enam puluh hari, dan ia pulang dengan sisa dua puluh enam. Kamu menaikkan telunjukmu dua baris, ke kolom cap masuk yang hanya berisi dua kata.
+! Izin tinggal Ruth 60 hari, jadi 34 hari tidak melanggar apa pun. Yang mustahil adalah orang asing yang keluar tanpa pernah tercatat masuk: Elena Laras.
+< maya: Ia peneliti burung, Pak. Saya sudah bicara dengannya. Lama sekali.
+* [3] Tan Siew Lan. Ia datang sesudah bom meledak, lalu pergi empat jam kemudian.
+> Tan Siew Lan hanya berganti pesawat; tasnya tidak pernah meninggalkan bandara. Waktunya janggal, tetapi catatannya lengkap. Satu baris di atasnya, yang lengkap hanya namanya.
+! Datang dan pergi pada hari yang sama tidak melanggar apa pun bila kedua capnya ada. Yang mustahil adalah orang asing yang keluar tanpa pernah tercatat masuk: Elena Laras.
+< maya: Saya juga sempat berhenti di situ, Pak. Satu malam.
+maya: Paspor Saint Corvin. Keluar pukul 09.40, hampir empat jam setelah bom. Foto paspornya... Pak, lihat sendiri.
 narrator @-: Foto itu buram, tanpa kerudung, rambut dipotong pendek, tanpa kacamata. Tetapi caranya menatap kamera, sedikit mengangkat dagu, seperti sedang menilai saksi yang berbohong. Kamu mengenal tatapan itu.
 maya: Sistem memberi kecocokan enam puluh satu persen. (mematikan layar sistem itu) Saya tidak perlu sistemnya, Pak. Saya pernah dipandang begitu waktu salah menyusun surat dakwaan.
 narrator [?surat_kapal]: "Kapal bisa berganti nama. Orang juga." Satu baris dalam amplop merpati, dua belas tahun lalu, di dermaga Sagara. Kamu mengira surat itu bicara tentang kapal.
@@ -132,7 +173,7 @@ penenun: Tidak pernah ada yang hilang dari tanganku. Tanyakan kepada ibumu.
 < you: Di mobil itu ada dua korban, Bu. Yang satu bernama Marno. Yang satu lagi saya kuburkan dengan nama Ibu, karena saya percaya pada selembar kertas.
 < you: Malam ini saya tidak bisa menangkap Ibu, dan Ibu tahu itu. Tetapi pertemuan ini akan saya laporkan, lengkap dengan jamnya, termasuk empat menit saya terlambat.
 * [5 s-1] Dengarkan semuanya tanpa menjawab apa pun. Kamu butuh waktu, dan diam tidak mengikatmu pada apa-apa.
-> Endah tersenyum. "Diam juga jawaban, {nama}. Aku akan menunggu." Ia pergi tanpa meninggalkan apa pun kecuali bau melati dan pertanyaan.
+> Endah tersenyum. "Diam juga jawaban, {nama}. Aku akan menunggu." Ia pergi tanpa meninggalkan jawaban. Di meja hanya ada bau melati, dan secarik kertas dengan satu nama: "Sumarni."
 ! Tidak menjawab tawaran yang melawan hukum dapat ditafsirkan sebagai pertimbangan. Sikap tegas lebih melindungi diri dan proses.
 < narrator @penenun: Air menetes ke ember. Kamu menghitungnya, seperti dulu, supaya tidak harus menatapnya. Sebelas tetes. Dua belas.
 < penenun: Kamu dulu juga begitu kalau tidak yakin. Menghitung sesuatu.
@@ -157,7 +198,28 @@ ibu @telepon: Ibu lihat di rumah sakit, di balik kaca. Ibu kira sudah giliran Ib
 narrator: Sumarni. Empat puluh satu tahun. Petugas kebersihan Kejati Nusa Karya selama sembilan tahun. Setelah bom, keluarganya diberi tahu bahwa ia mendapat pekerjaan di Malaysia. Kiriman uang bulanan datang selama dua tahun, lalu berhenti.
 narrator: DNA dari makam cocok dengan putri Sumarni yang kini kuliah keperawatan di Bandar Karya. Sebelas tahun ia mengira ibunya meninggalkannya.
 narrator @- [?ekshumasi_sah]: Adik Endah menandatangani satu surat lagi: nisan itu boleh memakai nama yang benar. Lalu ia bertanya apakah ia masih boleh menyapunya. Sebelas tahun ia yang menyapu.
-maya: Kiriman uangnya dari rekening Meridian Trust, Pak. Mereka membayar keluarganya supaya tidak mencari.
+maya: Kantor mencatat ia pindah. Keluarganya diberi tahu ia pindah. (membuka kotak arsip kepegawaian) Kalau kita mau bilang ia tidak pernah berangkat, kita harus bisa menunjukkannya, Pak.
+?b 2 Dua bukti mana yang menunjukkan bahwa Sumarni tidak pernah pergi ke Malaysia?
+# Pagi itu Sumarni masuk kerja, dan sesudahnya ia tidak pernah melewati satu perbatasan pun.
+= absen-sumarni | Catatan mesin absen Kejati | Sidik jari Sumarni, pukul 04.58, di hari bom. Kolom pulangnya kosong. | ya | Sidik jari tidak bisa dititipkan. Pukul 04.58 ia masih hidup, dan ia ada di kantor.
+= perlintasan-sumarni | Pencarian data perlintasan | Nama, tanggal lahir, dan nama ibu kandung. Hasilnya: tidak ditemukan. | ya | Orang yang bekerja di luar negeri pasti pernah keluar. Sumarni bahkan tidak pernah punya paspor.
+= surat-pindah | Surat pengunduran diri | Diketik rapi, bertanda tangan, bertanggal dua hari sebelum bom. | tidak | Surat ini menunjukkan apa yang harus dipercaya orang. Siapa yang mengundurkan diri, lalu tetap datang dua hari kemudian pukul lima pagi?
+= kiriman-bulanan | Bukti kiriman uang | Dua juta setiap bulan, selama dua tahun. | tidak | Ini menunjukkan ada yang membayar. Ia belum menunjukkan di mana Sumarni berada.
+= kartu-sumarni | Kartu petugas kebersihan | Nama, foto, dan masa kerja sembilan tahun. | tidak | Kartu ini membuktikan siapa Sumarni. Tidak ada yang membantah itu.
+~ Satu bukti menunjukkan ia datang. Satu lagi menunjukkan ia tidak pernah keluar.
+* [10 +sumarni_terbukti] Ia datang, dan ia tidak pernah keluar.
+> Maya meletakkan kedua lembar itu berdampingan. Satu jam kedatangan, dan satu halaman kosong. Di antara jam itu dan ledakan di Simpang Lima ada empat puluh sembilan menit.
+! Keberadaan seseorang dibuktikan dengan catatan yang lahir pada saat kejadian dan sulit dibuat-buat. Ketiadaan catatan perlintasan menjadi petunjuk yang kuat bila pencariannya lengkap dan hasilnya dituangkan dalam surat resmi.
+< maya: Sembilan tahun ia absen pukul lima kurang, Pak. Tidak ada satu pun yang terlambat. Saya sudah memeriksa semuanya.
+* [5] Separuhnya terbukti. Separuhnya masih bisa dibantah dengan satu kalimat.
+> Maya menyisihkan satu lembar dan menatap ruang kosong di sebelahnya. Sore itu juga ia meminta yang satu lagi, dan kamu menunggunya bersama-sama.
+! Membuktikan bahwa seseorang tidak pernah pergi membutuhkan dua hal: ia ada di sini sesudah tanggal kepergiannya, dan ia tidak pernah tercatat keluar.
+< maya: Pembela akan bilang, mungkin berangkatnya lewat jalur lain. Kita harus bisa menutup pintu itu juga.
+* [2] Lembar-lembar ini menceritakan versi yang dibuat untuk keluarganya.
+> Surat itu rapi, uang itu teratur, dan keduanya dibuat oleh orang yang sama. Maya mengembalikannya ke kotak dan mengambil dua lembar lain dari bawah.
+! Dokumen yang dibuat untuk menutupi kejahatan membuktikan adanya penutupan, tetapi tidak menjawab di mana korbannya berada.
+< maya: Ini yang dulu dipercaya Ayu, Pak. Sebelas tahun.
+maya: Kiriman uangnya dari rekening Meridian Trust. Mereka membayar keluarganya supaya tidak mencari.
 you: Ditulis sebagai apa di pembukuan mereka?
 maya: "Biaya keheningan." (menggeser kertas itu ke tengah meja) Dua juta sebulan. Lebih murah daripada sewa mesin fotokopi kita.
 ? {P} Bagaimana kamu menangani keluarga Sumarni?
@@ -171,7 +233,7 @@ maya: "Biaya keheningan." (menggeser kertas itu ke tengah meja) Dua juta sebulan
 < you: Kalau saya datang, wartawan ikut. Kirim suratnya. Yang lengkap.
 < maya: Selengkap apa pun, Pak, itu tetap kertas.
 * [1 s-3 w-3] Tunda kabar ini sampai Endah tertangkap. Tidak ada gunanya membuka luka lama bila pelakunya belum bisa dihukum.
-> Putri Sumarni baru tahu dua tahun kemudian, dari berita televisi. "Jaksa Agung sudah tahu sejak lama," kata pembaca berita.
+> Putri Sumarni baru tahu setahun kemudian, dari berita televisi. "Jaksa Agung sudah tahu sejak lama," kata pembaca berita.
 ! Menunda hak keluarga korban atas kebenaran demi kepentingan penyidikan, tanpa alasan yang sah, melanggar hak korban.
 < you: Tunggu sampai kita punya terdakwanya.
 < maya: Dia sudah menunggu sebelas tahun untuk ibu yang pulang. Bapak mau dia menunggu untuk apa lagi?
@@ -189,6 +251,8 @@ narrator @andi: Andi berdiri di ambang pintu dengan map penyitaan yang belum dib
 ayu: Ini barang-barang Ibu yang dikirim kantor setelah ia "pindah". Saya tidak pernah membukanya. Saya marah. Saya pikir Ibu meninggalkan saya.
 you: Ibumu tidak meninggalkanmu, Ayu. Saya datang untuk mengatakan itu dulu. Yang lain menyusul.
 narrator @ayu: Ia mengangguk seperti perawat yang mendengar hasil laboratorium. Baru beberapa detik kemudian tangannya mencari tepi ranjang.
+you [?sumarni_terbukti]: Pagi itu ia absen pukul 04.58. Sesudahnya, namanya tidak pernah tercatat keluar dari negeri ini.
+ayu [?sumarni_terbukti]: Dua menit sebelum jam lima. (hampir tersenyum) Ibu memang begitu, Pak. Supaya tidak ada yang sempat menegur.
 narrator: Di dalam kotak: kerudung, dompet, dan ponsel tua yang sudah mati. Ketika dinyalakan dengan pengisi daya pinjaman, pesan terakhirnya muncul. Dari kontak "Bu Kajati", pukul 05.20: "Mbak Sum, sudah di kantor? Tolong ikut Pak Marno, antarkan tas saya ke bandara. Saya menyusul. Duduk di belakang saja."
 narrator: Di bawahnya ada balasan, terkirim semenit kemudian: "Siap, Bu. Saya bawakan sarapannya sekalian." Dua puluh enam menit sebelum ledakan.
 ayu: Ibu belum pernah naik mobil dinas. (mengusap layar yang retak dengan ibu jarinya) Pasti ia duduk tegak sekali. Pasti ia tidak berani menyentuh apa-apa.
@@ -212,6 +276,7 @@ ayu: Bu Kajati yang menyuruhnya? Perempuan yang dimakamkan dengan nama orang lai
 @place Pemakaman Umum · Bandar Karya
 @time Akhir bulan itu
 narrator @ayu: Nisan di Bandar Karya diganti bulan itu juga. Ayu memilih sendiri tulisannya: "Sumarni. Ibunya Ayu." Istri Pak Marno datang ke pemakaman kecil itu membawa rantang, dan kali ini ada yang membukanya.
+narrator @- [?nisan_bernomor]: Angka yang dulu ditulis juru makam itu tidak dihapus. Ia memindahkannya ke sisi belakang nisan, kecil saja, supaya berkasnya tetap bisa ditemukan.
 
 === 7105 | Benang yang Ditarik
 @place Gedung Bundar · Ruang Tanpa Jendela
@@ -225,6 +290,19 @@ bagas [?bagas_pulih|bagas_kembali]: (menarik garis-garis merah di layar) Semua l
 narrator @-: Hasan Basri wafat bulan lalu, di rumahnya, setelah selesai mengoreksi ujian mahasiswa. Malam sesudah pemakamannya kamu akhirnya membuka buku kedua yang ia titipkan di dalam sampul lagu anak-anak.
 hasan @surat: (tulisan tangan) "Dua tahun setelah pemakaman itu, pukul sebelas malam. Perempuan, sopan, tidak menyebut nama. Ia bertanya apakah Direktur saya membaca berkas Wiratama sampai habis. Saya pernah menguji tesisnya. Saya hafal caranya bertanya."
 hasan @surat: (tulisan tangan) "Saya tidak melaporkannya. Saya takut pada dua hal: bahwa saya salah, dan bahwa saya benar."
+? {A} Halaman itu memuat kesaksian seorang sahabat, dan juga ketakutannya. Kamu apakan buku itu?
+* [5 w-1] Kutip bagian tentang perempuan itu saja. Yang tentang rasa takutnya cukup kamu yang tahu.
+> Kutipan itu masuk berkas, satu halaman, rapi. Di bawahnya ada ruang kosong selebar dua baris. Semua orang yang membacanya kelak akan bertanya apa yang dulu ada di situ.
+! Mengutip sebagian boleh, asal yang dihilangkan disebutkan. Kutipan yang dipotong diam-diam akan dipersoalkan pembela, dan yang dicurigai kemudian justru bagian yang benar.
+< ratna: Ini dipotong, Pak. (memegang halaman itu ke arah lampu) Seumur hidup saya membaca mutasi. Saya kenal bentuk baris yang hilang.
+* [10 s+1 w+1 +buku_hasan] Minta izin istrinya untuk memasukkannya ke berkas, utuh, bersama kalimat yang tidak membanggakan.
+> Istrinya membaca halaman itu di meja makan, memakai kacamata Hasan. Ia lama berhenti di baris terakhir. Lalu ia menandatangani tanda terimanya, dan meminta satu salinan untuk cucu mereka, kalau nanti sudah besar.
+! Catatan orang yang sudah meninggal dapat dipakai sebagai petunjuk atau surat bila diperoleh secara sah dari yang berhak dan isinya tidak dipilih-pilih. Bagian yang merugikan penulisnya justru membuat isinya lebih bisa dipercaya.
+< you: Beliau seumur hidup menegur orang yang melompati langkah. Saya tidak berani melompati langkah beliau.
+* [2 s-2] Kembalikan ke dalam sampul lagu anak-anak. Orangnya sudah meninggal, dan namanya tidak perlu diperiksa lagi.
+> Buku itu kembali ke rak, di antara lagu tentang bintang dan hujan. Satu-satunya orang yang pernah didatangi perempuan itu pukul sebelas malam kini tidak bisa ditanyai, dan tidak ada yang tahu bahwa ia pernah menulisnya.
+! Menyimpan sendiri petunjuk perkara demi menjaga nama baik seseorang menghilangkan bukti, dan mengulang persis kesalahan yang disesali penulisnya.
+< narrator @-: Ia juga menyimpannya, kamu ingat. Karena takut pada dua hal.
 ratna: Kita tidak bisa menyentuh Varga dan Endah selama Konvensi; mereka kebal untuk tugas resmi. Tapi kekebalan itu tidak melindungi uang, dan tidak melindungi orang-orang yang bekerja untuk mereka tanpa kekebalan.
 you: Jadi yang bisa kita sentuh hanya tangannya. Bukan kepalanya.
 ratna: Tangan juga punya rekening, Pak.
@@ -382,6 +460,28 @@ maya [?konflik_dilaporkan]: "…juru tulis gudang yang dinilai berisiko tinggi, 
 maya [!konflik_dilaporkan]: "…juru tulis gudang yang dinilai berisiko tinggi, dalam tiga puluh hari." (menunggu) Kenapa juru tulis gudang, Pak?
 you [!konflik_dilaporkan]: Tidak apa-apa. Lanjutkan.
 narrator @- [?b_lumen_data]: Kamu ingat wajah Presiden Arifin di layar LUMEN di Jenewa. Merah. "Rekomendasi: intervensi."
+maya: Kalau kita keberatan, keberatannya harus berdiri di atas sesuatu, Pak. (menjajarkan enam lembar di meja) Tiga saja. Lebih dari tiga, orang berhenti membaca.
+?b 3 dasar: Enam lembar ada di meja. Tiga mana yang menjadi dasar keberatan Indonesia?
+# Pasal 9 menghukum sebelum ada yang memeriksa, dan mengikat rakyat tanpa bertanya kepada wakilnya.
+= pasal-24 | UUD 1945, Pasal 24 ayat (1) | Kekuasaan kehakiman yang merdeka, untuk menegakkan hukum dan keadilan. | ya | Yang menentukan salah tidaknya seseorang adalah peradilan. Pasal 9 memindahkannya ke sebuah mesin di negara lain.
+= pasal-28d | UUD 1945, Pasal 28D ayat (1) | Kepastian hukum yang adil dan perlakuan yang sama di hadapan hukum. | ya | Ditangguhkan dulu dan diperiksa kemudian bukan kepastian hukum yang adil bagi siapa pun, pejabat sekalipun.
+= pasal-11 | UUD 1945, Pasal 11 ayat (2) | Perjanjian yang akibatnya luas dan mendasar bagi kehidupan rakyat harus dengan persetujuan DPR. | ya | Kewajiban sebesar ini tidak bisa lahir dari satu tanda tangan. Wakil rakyat harus ditanya lebih dulu.
+= uu-kejaksaan | Undang-Undang Kejaksaan | Kekuasaan negara di bidang penuntutan dilaksanakan secara merdeka. | tidak | Bunyinya benar, tetapi yang dilindunginya kewenanganmu sendiri. Pembaca akan mengira kamu sedang membela kursimu.
+= piagam-dunia | Piagam dari lembaga antikorupsi dunia | Untuk Kejaksaan Republik Indonesia. | tidak | Pujian yang lama tidak menjawab pasal yang baru.
+= daftar-ragu | Daftar negara yang masih ragu | Sebelas negara belum menentukan sikap. | tidak | Banyaknya yang ragu bukan dasar hukum. Kalau besok mereka yakin, keberatanmu hilang bersama mereka.
+~ Siapa yang berwenang memutus, apa hak orang yang diputus, dan siapa yang harus menyetujui.
+* [10] Yang memutus, yang diputus, dan yang menyetujui. Lengkap.
+> Maya membaca ketiganya keras-keras, berurutan, seperti membaca satu kalimat panjang. Ketika selesai, ia tidak menambahkan apa-apa. Ia mengambil kertas kosong dan mulai mengetik judulnya.
+! Pasal 24 ayat (1) menjaga siapa yang berwenang mengadili, Pasal 28D ayat (1) menjaga orang yang diadili, dan Pasal 11 ayat (2) menjaga rakyat yang akan terikat. Putusan Mahkamah Konstitusi 13/PUU-XVI/2018 menegaskan persetujuan DPR tidak terbatas pada jenis perjanjian yang disebut dalam undang-undangnya.
+< maya: Ibu Endah dulu bilang, keberatan yang baik itu bisa dihafal tukang parkir. (mengetik) Maaf. Kebiasaan.
+* [5] Dua berdiri tegak, yang satu lagi membuat keberatannya miring.
+> Maya membacanya dua kali, lalu mencabut satu lembar dan menggantinya tanpa bertanya. Naskah pertamamu selalu lebih jujur sesudah melewati tangannya.
+! Keberatan yang bercampur dengan kepentingan sendiri, pujian, atau jumlah pendukung memberi lawan satu bagian yang mudah dijatuhkan.
+< maya: Yang ini saya ganti, ya, Pak. Nanti kalau ada yang menyerang, mereka akan mulai dari situ.
+* [2] Lembar-lembar ini berbicara tentang kamu, bukan tentang Pasal 9.
+> Kamu membacanya sekali lagi dengan mata orang lain, dan yang terdengar adalah sebuah lembaga yang takut kehilangan sesuatu. Maya sudah membuka halaman Undang-Undang Dasar yang tepat.
+! Dasar keberatan terhadap perjanjian internasional dicari di konstitusi: kewenangan mengadili, hak orang yang diadili, dan persetujuan wakil rakyat.
+< maya: Undang-Undang Dasar, Pak. (mendorong buku kecil bersampul merah itu) Tipis, kok.
 ? {P} Bagaimana Kejaksaan menyikapi Pasal 9?
 * [10 s+1 w+2 t+2 +b_pasal_sembilan +kajian_konstitusi] Kajian untuk Presiden dan DPR: Pasal 9 melanggar praduga tak bersalah. Usulkan penilaian mesin hanya menjadi petunjuk.
 > Kajianmu setebal sembilan puluh halaman. Presiden membacanya dengan pensil di tangan dan menggarisbawahi satu kalimat di halaman terakhir: "Hukum yang tidak bisa dikoreksi bukan hukum." Ia mengirim kajian itu kepada delegasi dua puluh negara lain.
@@ -513,3 +613,134 @@ narrator @citra: Citra tidak tahu itu nama siapa. Ia hanya melihat mukamu, lalu 
 you: Siapa yang mengubahnya?
 citra: Kursi ketiga, pukul dua dini hari. Kolom alasannya cuma dua kata. "Putusan keliru."
 narrator @-: Jadi ia tahu mesin itu salah. Ia membetulkan satu angka milikmu, dan membiarkan putusannya tetap di dalam, bersama tujuh juta yang lain.
+citra: Kursornya masih di situ, Pak. (tangannya diangkat dari papan ketik) Saya bisa menyimpan catatan perubahannya. Saya juga bisa pulang, dan tidak ada yang tahu kita pernah membuka halaman ini.
+? {A} Ada orang yang memalsukan angkamu, dan palsunya menguntungkanmu. Apa yang kamu lakukan malam ini?
+* [5 s-1] Simpan catatannya di laci kamu dulu. Ini menyangkut nama Bapak, dan kamu butuh semalam untuk memikirkannya.
+> Semalam menjadi sepekan. Setiap kali ada yang menyebut angka sembilan puluh tujuh, kamu menyentuh gagang laci itu, dan setiap kali itu pula Citra melihat ke arah lain.
+! Bukti yang menyangkut pemeriksanya sendiri justru harus paling cepat dicatat. Semakin lama disimpan, semakin sulit menjelaskan mengapa disimpan.
+< citra: Baik, Pak. (menulis jam di buku kecilnya, lalu menutup buku itu) Saya cuma mencatat jam saya pulang.
+* [2 s-4] Minta Citra menutup halaman itu dan tidak menyebutnya kepada siapa pun. Angka itu bukan kamu yang minta.
+> Citra menutup halamannya. Ia pernah bekerja di tempat yang menyuruhnya melupakan angka, dan ia kenal nada suaranya. Besok paginya ia sudah menyalin semuanya ke map atas namanya sendiri, lengkap dengan kalimatmu.
+! Menyuruh bawahan mendiamkan manipulasi data yang menguntungkan atasannya adalah penyalahgunaan jabatan, sekalipun atasannya tidak pernah meminta manipulasi itu.
+< citra: Dulu di Menara Kilat juga begitu kalimatnya, Pak. "Bukan kita yang minta."
+* [10 s+2 +skor_tercatat] Masukkan ke berkas malam ini juga, angka aslinya dan sebabnya, lalu telepon Maya supaya ada yang tahu selain kamu.
+> Citra menyegel salinannya pukul sebelas lewat delapan menit. Berita acaranya dua halaman, dan di kolom "pihak yang diuntungkan" kamu menulis namamu sendiri, pelan-pelan, sampai hurufnya bisa dibaca siapa pun.
+! Manipulasi data yang menguntungkan pejabat harus dicatat dan diserahkan kepada orang yang tidak diuntungkan olehnya. Mengungkapnya sendiri, sebelum ditemukan orang lain, menjaga objektivitas perkara.
+< you: Maya, maaf malam-malam. Angka saya palsu. Yang asli tiga puluh satu, merah, karena bapak saya pernah dipidana. Namanya Karsono.
+< maya @telepon [?konflik_dilaporkan]: Saya tahu namanya, Pak. Saya yang menandatangani lembar kedua. (bunyi pulpen dibuka) Ejaan angkanya saya catat. Tiga puluh satu.
+< maya @telepon [!konflik_dilaporkan]: (diam cukup lama) Juru tulis gudang, Pak?
+
+=== 7205 | Jam Menggambar
+@place Gedung DPR · Ruang Rapat Komisi Hukum
+@time Tahun 26 · Bulan ke-12 · 22.50
+@bg summit
+@focus Persetujuan DPR atas perjanjian internasional, dan meyakinkan orang jujur yang sudah kehilangan kepercayaan kepada pengadilan.
+@note Komisi Hukum mengundang Jaksa Agung dalam rapat kerja tentang Pasal 9. Pendukung pasal itu yang paling didengar malam ini tidak pernah menerima hibah dari siapa pun.
+@debat yustina | anggota Komisi Hukum | dpr_diyakinkan
+narrator: Meja tapal kuda, empat puluh mikrofon, dan gelas-gelas air yang sudah hangat. Rapat ini dijadwalkan dua jam, dan sekarang sudah memasuki jam keempat.
+narrator @- [?rizal_ditangkap]: Kursi Rizal Fahmi kosong. Papan namanya sudah diangkat, tetapi bekas perekatnya masih terlihat di meja, dan tidak ada yang mau duduk di sebelahnya.
+narrator @- [!rizal_ditangkap]: Di ujung meja Rizal Fahmi duduk bersandar sambil tersenyum. Malam ini ia tidak perlu bicara. Ada orang yang jauh lebih dipercaya daripada dia untuk membela pasal yang sama.
+narrator @yustina: Yang memimpin rapat seorang perempuan dari timur, berselendang tenun, dengan lonceng kuningan kecil di samping palunya. Dua puluh tahun ia mengajar di sekolah dasar sebelum rakyat pulaunya mengirimnya ke sini.
+yustina: Saya dulu guru kelas empat di Pulau Lera, Bapak Jaksa Agung. Sebelas tahun lalu atap kelas saya jatuh pada jam menggambar. Dua belas anak. Tiangnya diisi pasir laut. Pemborongnya diadili, lalu bebas. Sekarang ia wakil bupati. Bapak meminta kami menolak Pasal 9 dan percaya kepada hakim. (menutup lidah loncengnya dengan satu jari) Hakim yang mana?
+?d [Jam menggambar] Yustina tidak sedang menyerangmu. Ia bertanya hakim mana yang harus ia percaya. Apa jawabanmu?
+~ ujian: Luka yang nyata | Jangan membela lembaga di depan orang yang pernah dikecewakannya. Cari dulu siapa yang sebenarnya gagal di sidang itu.
+* [5 #hukum] Jelaskan bahwa Undang-Undang Dasar menyerahkan perkara pidana kepada hakim, dan tidak menyediakan pengganti mana pun.
+> Beberapa anggota mencatat pasalnya. Yustina tidak. Ia menunggu, seperti menunggu murid yang baru mengerjakan separuh soal.
+! Kewenangan mengadili memang ada pada hakim. Tetapi yang ditanyakan adalah sebuah kegagalan, dan kegagalan itu perlu dijelaskan sebelum kepercayaannya diminta kembali.
+< yustina: Pasalnya saya hafal, Bapak. Saya mengajarkannya di kelas enam.
+* [1 w-1 #gertak] Minta musibah itu tidak dipakai untuk membenarkan sebuah pasal. Rapat ini membahas hukum, dan hukum tidak disusun dengan air mata.
+> Empat puluh mikrofon menyala, dan tidak ada suara di satu pun. Seorang staf yang sejak tadi berdiri di dekat pintu keluar sebentar, lalu tidak kembali.
+! Korban yang bertanya tentang kegagalan hukum sedang memakai haknya. Menyuruhnya diam membuat hukum tampak takut kepada orang yang seharusnya dilindunginya.
+< yustina: Saya tidak menangis, Bapak. Saya bertanya. Mau saya ulangi pertanyaannya?
+* [10 s+1 #akui] Akui bahwa yang gagal waktu itu kejaksaan: ahli bangunannya tidak pernah dipanggil ke sidang.
+> Yustina memandangmu beberapa saat. Lalu ia membuka buku catatannya dan, untuk pertama kalinya malam itu, menulis sesuatu.
+! Hakim hanya dapat memutus dari bukti yang dihadapkan kepadanya. Pembuktian adalah beban penuntut umum, jadi putusan bebas karena ahli tidak dihadirkan adalah kegagalan yang harus diakui kejaksaan.
+< you: Putusannya saya baca tadi malam, Bu. Empat puluh satu halaman. Hakimnya menulis, "ahli tidak dihadirkan", sampai tiga kali. Yang seharusnya menghadirkan itu kami.
+yustina: Baik. Sekarang giliran saya yang jujur. Indeks itu memberi saya dua puluh sembilan. Merah. Faktor terberatnya iuran atap dari orang tua murid, dua belas tahun lalu, waktu saya masih guru. Kami mengganti seng yang bocor, tujuh ribu rupiah seorang. Kalau Pasal 9 berlaku, tiga puluh hari lagi saya jatuh. Tidak apa-apa. Asal orang itu ikut jatuh.
+?d [Dua puluh sembilan] Yustina rela jatuh asal wakil bupati itu ikut jatuh. Apa tanggapanmu?
+~ ujian: Pengorbanan yang belum dihitung | Ia sudah tahu harga yang akan ia bayar. Ia belum memeriksa apakah barangnya benar-benar akan ia terima.
+* [10 +b_hijau_lera #tanya] Tanyakan berapa angka wakil bupati itu, di indeks yang sama.
+> Yustina mengetik namanya, menunggu, lalu mengetiknya sekali lagi lengkap dengan gelarnya. Ia memutar layarnya supaya semua orang bisa membaca. Delapan puluh enam. Hijau tua.
+! Sistem penilai yang belajar dari putusan akan mewarisi kekeliruan putusan itu. Orang yang bebas karena perkaranya dikerjakan dengan buruk terbaca sebagai orang yang bersih.
+< you: Mesin itu belajar dari putusan pengadilan, Bu. Tujuh juta. Termasuk yang membebaskannya.
+* [5 #logika] Jelaskan bahwa angkanya sendiri keliru, karena iuran seng yang bocor terbaca mesin sebagai pungutan liar.
+> Ia mengangguk pelan; ia sudah tahu. Yang tidak ia minta adalah pembelaan, dan kamu baru saja memakai satu giliran untuk memberinya.
+! Kekeliruan pada satu skor menunjukkan kelemahan mesin itu. Tetapi orang yang rela dinilai keliru demi tujuan yang lebih besar perlu tahu apakah tujuannya tercapai.
+< yustina: Saya tahu itu keliru, Bapak. Saya yang menghitung uangnya.
+* [2 #rasa] Puji keberaniannya, dan katakan bahwa rakyat membutuhkan lebih banyak wakil seperti dia.
+> Ada yang bertepuk tangan, sendirian, lalu berhenti. Yustina menunggu sampai ruangan itu tenang lagi.
+! Pujian tidak menjawab persoalan. Kepada orang yang sudah memutuskan berkorban, pujian justru terdengar seperti persetujuan.
+< yustina: Terima kasih. Di Pulau Lera, pujian seperti itu biasanya diucapkan sebelum orangnya dimakamkan.
+narrator @yustina: Layar di depannya masih menyala. Nama wakil bupati itu, delapan puluh enam, hijau tua. Beberapa anggota berdiri dari kursinya untuk melihat lebih dekat.
+yustina: (lama memandangi angka itu) Mesin bisa belajar lagi kalau keliru; orang jarang mau. Yang dinilainya pun hanya perbuatan selama orang itu menjabat. Dan anak-anak di pulau saya sudah terlalu lama menunggu.
+?dc [Tiga kalimat seorang guru] Salah satu kalimat itu dibantah oleh ceritanya sendiri. Kalimat mana yang kamu tunjuk?
+~ ujian: Kalimat dari brosur | Dua kalimat lahir dari hidupnya sendiri. Yang satu lagi ia baca di brosur LUMEN, dan belum pernah ia cocokkan dengan hidupnya.
+* [5] Mesin bisa belajar lagi kalau keliru; orang jarang mau.
+> Kamu bertanya dari siapa mesin itu akan belajar, kalau yang mengoreksinya boleh membuang koreksi. Pertanyaan itu bagus, dan jawabannya ada di Jenewa, bukan di ruangan ini.
+! Siapa yang mengoreksi mesin memang persoalan besar. Tetapi pertentangannya tidak bisa ditunjukkan dengan apa yang baru saja didengar ruangan ini.
+< yustina: Itu yang mereka janjikan, Bapak. Saya tidak bisa membuktikan sebaliknya malam ini. Bapak bisa?
+* [2] Dan anak-anak di pulau saya sudah terlalu lama menunggu.
+> Kamu berkata bahwa menunggu tidak membenarkan segalanya. Kalimat itu benar, dan seluruh ruangan berharap kamu tidak mengucapkannya.
+! Kalimat itu tidak dibantah apa pun. Menyanggah penantian korban menghabiskan kepercayaan yang baru saja terkumpul.
+< yustina: Sebelas tahun. Kalau menurut Bapak itu belum lama, saya catat.
+* [10] Yang dinilainya pun hanya perbuatan selama orang itu menjabat.
+> Kamu tidak perlu menambahkan apa-apa. Yustina membaca ulang faktor terberatnya, sampai ke angka tahunnya. Waktu iuran itu dikumpulkan, satu-satunya jabatannya adalah wali kelas.
+! Pernyataan resmi tentang cara kerja sebuah sistem harus dicocokkan dengan apa yang benar-benar dilakukannya. Skor Yustina sendiri dibangun dari masa ketika ia belum menjadi pejabat.
+< you: Iuran seng itu dua belas tahun lalu, Bu. Waktu itu Ibu menjabat apa?
+< yustina: (hampir tersenyum) Wali kelas.
+yustina: Kalau begitu saya butuh gantinya, dan jangan pidato. Dua lembar saja. Tunjukkan bahwa tanpa Pasal 9 pun uang curian bisa pulang, dan orangnya bisa dikejar sampai ke negara lain.
+?db 2 [Dua lembar saja] Yustina meminta pengganti yang bisa dipegang. Dua mana yang kamu serahkan?
+# Tanpa Pasal 9 pun, uang curian bisa pulang dan pelakunya bisa dikejar sampai ke negara lain.
+= ba-pengembalian | Berita acara pengembalian aset | Uang dari rekening di luar negeri, sudah masuk kas daerah dan menjadi puskesmas. | ya | Uangnya pulang, dan ada bangunannya. Siapa pun bisa datang mengetuk tiangnya.
+= bantuan-timbal | Permintaan bantuan timbal balik | Dikirim tanggal tiga, dijawab tanggal dua puluh dua. Rekeningnya diblokir hakim di sana. | ya | Kerja sama antarnegara itu sudah ada, dan di setiap ujungnya ada hakim yang membaca.
+= podium | Pidato Jaksa Agung di Hari Antikorupsi | "Tidak ada tempat bersembunyi bagi koruptor." | tidak | Ini persis yang ia minta jangan dibawa.
+= spanduk-jujur | Kampanye kejujuran di sekolah | Empat ratus spanduk, tiga provinsi. | tidak | Spanduk mengajak orang jujur. Ia tidak membawa pulang uang siapa pun.
+= koran | Tajuk yang memuji kajian Kejaksaan | Dari enam surat kabar, minggu lalu. | tidak | Pujian menunjukkan siapa yang setuju denganmu, bukan apa yang bisa kamu kerjakan.
+~ Satu lembar tentang uangnya, satu lembar tentang orangnya.
+~ ujian: Ganti yang bisa dipegang | Ia guru. Ia akan memeriksa apakah kertasnya menjawab soal yang ia tulis, kata demi kata.
+* [10] Satu uang yang pulang, dan satu pintu yang terbuka di negara lain.
+> Yustina membaca kedua lembar itu sampai ke tembusannya. Ia meminta alamat puskesmas itu, menuliskannya, dan menggarisbawahi nama desanya.
+! Pemulihan aset lintas negara berjalan lewat bantuan timbal balik dalam masalah pidana (UU 1/2006) dan putusan pengadilan. Setiap langkahnya diperiksa hakim, sehingga bisa dikoreksi.
+< yustina: Saya akan ke sana. Saya mau mengetuk tiangnya sendiri.
+* [5] Satu menjawab soalnya, satu hanya menghias jawabannya.
+> Yang satu ia simpan di map. Yang satu lagi ia kembalikan dengan sebuah tanda kecil di pojoknya, tanda yang dikenal siapa pun yang pernah menjadi muridnya.
+! Permintaan yang khusus perlu dijawab dengan dokumen yang khusus. Satu lembar yang melenceng membuat lembar yang benar ikut diragukan.
+< yustina: Yang ini bagus. Yang ini, Bapak belum membaca soalnya.
+* [2] Dua-duanya tidak membawa pulang apa-apa.
+> Ia menjajarkan keduanya, meluruskan tepinya, lalu mendorongnya kembali kepadamu. Seorang anggota di seberang mulai merapikan tasnya.
+! Ajakan, pidato, dan pujian tidak membuktikan kemampuan memulihkan aset atau mengejar pelaku.
+< yustina: Saya bilang jangan pidato, Bapak. Yang ini pidato yang dicetak.
+yustina: Satu hal lagi, dan maaf kalau kasar. Presiden bisa saja meneken perjanjian itu, lalu kami mengetahuinya dari televisi. Sudah sering begitu. Jadi untuk apa sebenarnya rapat ini?
+?d [Untuk apa rapat ini] Yustina curiga undangan ini hanya untuk foto. Apa jawabanmu?
+~ ujian: Undangan yang kosong | Ia tidak butuh diyakinkan bahwa ia penting. Ia ingin tahu apa yang tidak bisa terjadi tanpa dia.
+* [1 w-1 #tunda] Jawab bahwa urusan penandatanganan ada di Kementerian Luar Negeri, dan Kejaksaan hanya memberi pertimbangan hukum.
+> Jawaban itu benar di atas kertas organisasi. Di ruangan itu, empat puluh orang baru saja diberi tahu bahwa mereka sudah menghabiskan empat jam dengan orang yang salah.
+! Pembagian tugas antarlembaga memang ada. Tetapi kedudukan DPR dalam perjanjian internasional diatur Undang-Undang Dasar, dan itulah yang ditanyakan.
+< yustina: Jadi kami salah alamat. (melihat jam dinding) Sejak setengah delapan.
+* [10 #hukum] Jelaskan bahwa tanpa persetujuan DPR perjanjian ini tidak mengikat, lalu minta sikap mereka secara tertulis.
+> Kata "tertulis" membuat beberapa orang menegakkan duduknya. Notulis berhenti mengetik, menoleh kepada Yustina, dan Yustina mengangguk supaya kalimat itu dicatat utuh.
+! Perjanjian internasional yang akibatnya luas dan mendasar bagi kehidupan rakyat harus dengan persetujuan DPR (Pasal 11 ayat (2) UUD 1945). Pemerintah juga wajib berkonsultasi dengan DPR bila perjanjiannya menyangkut kepentingan publik (Pasal 2 UU 24/2000).
+< you: Presiden boleh meneken, Bu. Tetapi tanda tangannya belum mengikat siapa pun sebelum Ibu-ibu dan Bapak-bapak di sini setuju. Jadi rapat ini pintunya. Saya datang untuk mengetuk.
+* [5 #akui] Akui bahwa pemerintah dulu sering datang sesudah semuanya diteken, dan berjanji bahwa kali ini akan berbeda.
+> Pengakuan itu dihargai dengan anggukan, dan janjinya dicatat bersama janji-janji sebelumnya. Di meja itu ada satu map khusus untuk menyimpannya.
+! Mengakui kebiasaan lama itu jujur. Yang lebih menenangkan daripada janji adalah menunjukkan aturan yang membuat janji itu tidak bisa diingkari.
+< yustina: Kali ini berbeda. (menuliskannya) Ini yang ketujuh, Bapak.
+yustina: Terakhir. Lusa saya pulang ke Pulau Lera. Ada dua belas ibu yang akan bertanya apa yang saya bawa. Kalau mesin itu saya tolak, apa yang saya bawa pulang?
+?d [Yang dibawa pulang] Lonceng kecil itu ada di dekat tangannya. Seluruh ruangan menunggu. Apa jawabanmu?
+~ ujian: Janji yang bisa ditagih | Jangan memberinya hukuman yang belum tentu ada. Beri sesuatu yang bisa ia tagih kalau kamu ingkar.
+* [5 #rasa] Bawa permintaan maaf negara. Kamu sendiri yang akan menyeberang dan mengucapkannya kepada dua belas ibu itu.
+> Yustina menunduk sebentar. Permintaan maaf itu sudah ditunggu sebelas tahun, dan ia akan membawanya. Tetapi ia masih memandangmu, seperti orang yang menunggu kalimat kedua.
+! Permintaan maaf lembaga berharga bagi korban. Di samping itu mereka berhak tahu langkah hukum apa yang masih mungkin dilakukan.
+< yustina: Itu akan saya sampaikan. Mereka akan menyuguhkan kopi. Lalu mereka akan bertanya: sesudah itu apa?
+* [2 w-1 #gertak] Bawa janji bahwa wakil bupati itu akan masuk penjara sebelum masa jabatanmu berakhir.
+> Seseorang bertepuk tangan, lalu melihat wajah Yustina. Ia pernah mendengar janji yang persis sama, dari jaksa yang lupa memanggil ahlinya.
+! Jaksa tidak boleh menjanjikan hukuman. Orang yang sudah diputus bebas dengan putusan yang berkekuatan hukum tetap juga tidak dapat dituntut lagi atas perbuatan yang sama.
+< yustina: Dulu jaksa yang itu juga bilang begitu, Bapak. Di depan saya. Ia juga memakai kata "pasti".
+* [10 s+1 +lera_dibuka #akui] Bukan janji hukuman, melainkan satu nomor laporan: pejabat yang meneken serah terima gedung itu belum pernah diperiksa.
+> Kamu menuliskan nomornya di punggung kartu namamu. Yustina tidak memasukkannya ke tas. Ia menyelipkannya ke dalam lonceng, di tempat lidahnya menggantung.
+! Seseorang tidak dapat dituntut dua kali atas perkara yang sudah diputus dengan kekuatan hukum tetap (Pasal 134 KUHP, UU 1/2023). Pihak lain yang terlibat dan belum pernah diperiksa tetap bisa disidik selama belum daluwarsa.
+< you: Pemborongnya sudah diputus, Bu. Untuk perbuatan itu ia tidak bisa saya tuntut lagi, dan saya tidak akan berpura-pura bisa. Tapi ada orang yang meneken bahwa gedung itu layak dipakai. Namanya ada di halaman tiga puluh. Ini nomor laporannya. Kalau enam bulan lagi nomornya tidak bergerak, telepon saya. Jangan stafnya.
+narrator @yustina [?dpr_diyakinkan]: Ia tidak mengambil palunya. Ia mengangkat lonceng itu, lalu membunyikannya sekali. Bunyinya kecil dan jernih, dan empat puluh orang dewasa serentak meletakkan pulpen seperti anak-anak yang diperbolehkan pulang.
+yustina [?dpr_diyakinkan]: Sebelas tahun saya bawa ke mana-mana, baru malam ini berbunyi. (membungkusnya lagi dengan selendang) Besok sikap komisi saya kirim. Tiga baris. Yang paling bawah nama saya.
+narrator @yustina [!dpr_diyakinkan]: Rapat ditutup dengan palu biasa. Yustina membungkus loncengnya dengan ujung selendang, hati-hati, supaya lidahnya tidak menyentuh dinding.
+yustina [!dpr_diyakinkan]: Saya belum memutuskan, Bapak. Guru boleh lama memeriksa. (mengangkat tasnya) Tapi halaman ini saya lipat ujungnya. Artinya belum selesai.

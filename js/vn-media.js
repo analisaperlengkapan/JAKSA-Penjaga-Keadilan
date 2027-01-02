@@ -53,7 +53,7 @@
     [/(RS|Rumah Sakit).*Parkir/, 'parkiran'],
     [/(RS|Rumah Sakit).*(Lorong|Lantai Paviliun)/, 'rs-lorong'],
     [/(RS|Rumah Sakit).*(Autopsi|Identifikasi|Laboratorium)/, 'rs-lab'],
-    [/RSUD|RS |Rumah Sakit/, 'rs-kamar-siang', 'rs-kamar'],
+    [/RSUD|RS |Rumah Sakit|Ruang Medis/, 'rs-kamar-siang', 'rs-kamar'],
     // Penjara dan tahanan.
     [/Lapas.*Gerbang/, 'gerbang-lapas'],
     [/Lapas.*Ruang Belajar/, 'kelas'],
@@ -100,7 +100,10 @@
     [/Rumah Tono/, 'rumah-marmer'],
     [/Rumah Dinas Gubernur|Pendopo/, 'pendopo'],
     [/Rumah Dinas Jaksa Agung · Ruang Kerja/, 'agung-malam'],
+    [/Rumah Aman.*Teras/, 'rumah-padam'],
     [/Rumah.*Teras/, 'rumah-malam'],
+    [/Rumah Aman.*Kebun/, 'kebun-siang', 'kebun-malam'],
+    [/Rumah Aman.*Kamar/, 'kos-malam'],
     [/^Rumah|Rumah (Kepala Desa|Aman)|Kediaman|Apartemen/, 'ruang-keluarga-siang', 'ruang-keluarga'],
     [/^Desa/, 'desa-siang'],
     // Pengadilan dan lembaga negara.
@@ -145,6 +148,9 @@
   // Foto -> bukti yang memakainya (tanpa awalan b_).
   var CLUE_PHOTOS = {
     'visum-malam': 'visum_malam',
+    'halaman-40': 'memori_fotokopi',
+    'obat-tanpa-nama': 'obat_tanpa_nama',
+    'lima-rompi': 'lima_rompi',
     'kafan': 'makam_tanpa_nama',
     'pesan-rum': 'pesan_rum',
     'menara-sinyal': 'ponsel_lokasi',
@@ -401,13 +407,13 @@
       'you-toga': [1152, 1405, 1607, 2405],
       'you-sipil': [1151, 1201, 1204, 1252, 1552],
       'you-2-sipil': [4402, 4451, 4403, 4404],
-      'you-3-sipil': [5101, 5405, 6351, 7101, 7106, 7306, 7405, 7406],
+      'you-3-sipil': [5101, 5405, 6351, 7101, 7106, 7306, 7354, 7408, 7405, 7406],
       'you-3-psl-waja': [5102],
       'you-3-psl': [5401, 6151, 6103, 6301, 6303, 6401, 6402, 6404, 7401, 7451, 7402, 7403]
     }),
     endah: wear({ 'endah-2': [2505] }), // dilantik menjadi Kajati di bab terakhir Akta 12
     yoga: wear({ 'yoga-sipil': [1151, 1201, 1252] }),
-    hadi: wear({ 'hadi-toga': [1405, 3404, 5403] }),
+    hadi: wear({ 'hadi-toga': [1405, 3404, 5403, 7408] }),
     bantuan: wear({ 'bantuan-toga': [1152] }),
     harun: wear({ 'harun-sipil': [1452] }),
     johan: wear({ 'johan-tahanan': [4404] }),

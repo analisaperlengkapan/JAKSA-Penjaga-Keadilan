@@ -308,6 +308,20 @@ Ibu **tetap hidup** sampai akhir di semua jalur.
 | 36 | Istana Kaca | Bondan Satria, PT Cakra Survei Nusantara | Presiden yang kamu selamatkan di Saga V menang dengan model persuasi yang dijual murah Kanopi: racun yang ditanam supaya LUMEN kelak bisa menilainya "merah". |
 | 37 | Akar dan Kanopi | Seluruh jaringan | Penembak di balkon pleno, pemungutan suara Konvensi, sidang peninjauan kembali perkara Bapak (7405), dan pilihan terakhir: menolak atau menerima kewenangan tanpa batas (7406). |
 
+### Keputusan yang memperdalam Saga VII
+
+| Bab | Keputusan atau jejak | Ditagih di |
+| --- | --- | --- |
+| 7101 | `nisan_bernomor`: bagaimana memperlakukan makam yang isinya orang lain. Kasmi, juru kunci, pertama muncul di sini. | 7151 |
+| 7104 | `sumarni_terbukti`: dua bukti bahwa Sumarni tidak pernah ke Malaysia | 7151 |
+| 7105 | `buku_hasan`: buku catatan Hasan diserahkan, disalin, atau ditinggal | Rumah Hasan, sesudah tamat |
+| 7202 | Tiga dasar konstitusi untuk menolak Pasal 9 | 7205 |
+| 7204 | `skor_tercatat`: ada yang memalsukan skor LUMEN supaya menguntungkanmu | 7401 |
+| 7205 | `dpr_diyakinkan`, `b_hijau_lera`, `lera_dibuka`: atap sekolah Pulau Lera yang menewaskan dua belas murid, dan LUMEN memberinya nilai hijau | 7403, Pulau Lera sesudah tamat |
+| 7351 | `buku_terbuka`: buku catatanmu ditaruh terbuka di meja Mensesneg | 7303 |
+| 7354 | `gerbang_tertutup`, `jalur_kedua` | 7408, 7401 |
+| 7451 | `sidang_diteruskan`: sidang dilanjutkan di ruang yang sama sesudah disisir | 7403 |
+
 ## Struktur cabang
 
 - **Cabang samping** membuka bukti tambahan lalu kembali ke alur utama.
@@ -346,7 +360,10 @@ Contoh cabang yang bergabung kembali dan bercabang lagi:
 | 7351 → 7352 | Pintu samping istana (7302) atau penundaan penyelidikan (7301) | 7303 atau 7304 | Cabang dari 7302 bisa menyeberang ke cabang 7352 yang juga dibuka dari 7301; bocoran dari Jenewa bisa menjatuhkan Jaksa Agung. |
 | 5352 Rumah Aman | Ancaman ≥ 50 | 5305 | Kirana bisa selamat atau tewas; memengaruhi epilog final. |
 | 6451 Kalimat Kunci | Pilihan di 6403 | 6404 | Rekaman Dewan dan suara Penenun, pembuka Saga VII. |
-| 7451 Balkon Timur | Ancaman ≥ 66 | 7402 atau akhir | Pleno aman, protagonis terluka, atau gugur (akhir **Tumbang di Ujung**). |
+| 7354 Pukul 02.40 | Jawaban 10 poin di 7306 (`endah_berbalik`) | 7401 | Serangan ke rumah aman LPSK memakai sandi asli. Jejak `gerbang_tertutup`, `jalur_kedua`, bukti `b_obat_tanpa_nama` dan `b_lima_rompi`. |
+| 7451 Balkon Timur | Ancaman ≥ 66 | 7402 atau akhir | Pleno aman, protagonis terluka, atau gugur (akhir **Tumbang di Ujung**). Keputusan kedua di selasar (`sidang_diteruskan`): Varga menawarkan sidang jarak jauh lewat jaringannya sendiri. |
+| 7408 Saksi Nomor Sembilan | 7404 dengan `endah_berbalik` | 7405 | Kamu bersaksi melawan Endah dan dicecar Hadi (debat). Ayu memutuskan sendiri apakah mau bicara (`ayu_memilih` atau `ayu_dilatih`). Endah dihukum lima belas tahun dan tidak mengajukan banding. |
+| 7409 Kursi yang Kosong | 7404 tanpa `endah_berbalik` | 7405 | Endah disidang tanpa kehadirannya, hanya untuk pencucian uang: dua belas tahun. Perkara pembunuhannya tetap menunggu. `nama_sumarni_dibaca` menentukan apakah nama Sumarni masuk putusan. |
 
 ## Teka-teki berlampiran
 
@@ -382,8 +399,12 @@ tanpa petunjuk.
 | 6404 | Tujuh kursi Dewan | Logika tempat duduk |
 | 6502 | Empat pesan pukul 23.04 | Selisih zona waktu |
 | 6504 | Satu yang berbohong | Logika empat kesaksian |
+| 7102 | Lima paspor | Aturan perlintasan: orang asing yang keluar tanpa pernah masuk |
 | 7304 | Kapan Istana tahu | Metadata dokumen |
+| 7352 | Halaman 40 di lima tempat | Cap, coretan, dan goresan kaca: satu-satunya asal yang cocok memori mesin fotokopi |
+| 7354 | Siapa yang membawa sandi keluar | Jam masuk dan keluar dibanding pergantian sandi |
 | 7403 | Menghitung suara | Koalisi dua pertiga suara |
+| 7409 | Empat kursi kosong | Tiga syarat sidang tanpa kehadiran terdakwa |
 
 ## Perkara berdiri sendiri, menurut bidangnya
 
@@ -477,13 +498,13 @@ Aset yang baru disetujui) hanya disebut apa adanya di glosarium.
 
 ## Pilih bukti dan debat
 
-Tiga puluh sembilan keputusan meminta pemain memilih kartu bukti: tujuh belas berdiri sendiri (1206, 1207,
-1307, 1606, 2106, 2605, 2506, 2508, 3704, 3207, 3608, 3506, 4305, 5406, 6503, 6306, 7307) dan dua puluh dua
-menjadi ronde di dalam debat.
+Empat puluh dua keputusan meminta pemain memilih kartu bukti: sembilan belas berdiri sendiri (1206, 1207,
+1307, 1606, 2106, 2605, 2506, 2508, 3704, 3207, 3608, 3506, 4305, 5406, 6503, 6306, 7104, 7202, 7307) dan
+dua puluh tiga menjadi ronde di dalam debat.
 Pengecohnya selalu benda yang wajar ada di perkara itu tetapi tidak menjawab apa yang harus
 dibuktikan, atau diperoleh dengan cara yang membuatnya mudah ditolak.
 
-Dua puluh tiga bab berisi debat lima sampai tujuh ronde. Setiap lawan membawa dalil yang benar
+Dua puluh lima bab berisi debat lima sampai tujuh ronde. Setiap lawan membawa dalil yang benar
 sebagian, dan setiap ronde membuka nama siasatnya sesudah dijawab. Dalam satu debat ada ronde
 memilih argumen, biasanya satu ronde mengajukan bukti, dan satu ronde mencari kalimat lawan yang
 membantah kalimatnya sendiri. Menang memberi penanda yang disebut lagi di adegan berikutnya;
@@ -513,8 +534,10 @@ sering membuka barang bukti baru.
 | 6506 | Panji | Presiden dan Kompolnas | Perintah yang tidak mau ditulis |
 | 6307 | Rizal | Presiden | Abolisi untuk perkara yang belum diputus |
 | 6402 | Varga | para tamu demonstrasi | Mesin yang katanya tidak bisa disuap |
+| 7205 | Yustina | Komisi Hukum DPR | Mengapa Pasal 9 ditolak oleh orang yang tidak pernah menemukan keadilan di pengadilan |
 | 7305 | Nadia | pers dari tiga puluh negara | Apakah Jaksa Agung bebas memeriksa Presiden |
 | 7407 | Varga | para delegasi | Pasal 9 |
+| 7408 | Hadi | majelis hakim | Dapatkah murid bersaksi melawan gurunya |
 
 ## Statistik
 

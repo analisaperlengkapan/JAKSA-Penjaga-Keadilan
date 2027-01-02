@@ -2,6 +2,30 @@
 
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/).
 
+## [13.3.0] - 2027-01-02
+
+Bagian akhir cerita diperdalam. Simpanan lama tetap bisa dipakai. Catatan ini bebas bocoran.
+
+### Cerita
+
+- Empat bab baru dan dua puluh tujuh keputusan baru di saga terakhir. Dua di antara bab itu hanya
+  terbuka menurut pilihanmu sebelumnya, jadi satu kali main tidak menampilkan semuanya.
+- Dua debat baru, empat teka-teki berlampiran baru, dan tiga pilihan alat bukti baru.
+- Pilihan lama lebih sering ditagih: beberapa keputusan di saga terakhir disinggung lagi di bab
+  sesudahnya dan dalam adegan penutup.
+- Tiga tokoh baru dengan potretnya, tiga barang bukti baru, dan satu latar malam baru.
+
+### Dasar hukum
+
+- Cerita kini memakai hak korban menyampaikan dampak tindak pidana di sidang (KUHAP), sidang tanpa
+  kehadiran terdakwa untuk pencucian uang (UU 8/2010), dan peran DPR dalam perjanjian internasional
+  (UUD 1945 dan UU 24/2000).
+
+### Perbaikan
+
+- Menyegarkan halaman dua kali dengan cepat di tengah permainan bisa membuat game tertutup sendiri.
+  Simpanannya tidak pernah hilang, dan kini gamenya tetap terbuka.
+
 ## [13.2.0] - 2027-01-02
 
 Satu bab baru, penghargaan di Rapor, dan dasar hukum dari keputusan Kejaksaan terbaru. Simpanan
