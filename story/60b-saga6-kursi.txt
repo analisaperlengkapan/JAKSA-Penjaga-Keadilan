@@ -158,12 +158,12 @@ desmond: Lewat bekal. (tertawa pendek, lalu tidak jadi) Ajudan saya disuruh naik
 narrator: Ketua KPK sedang menjalani periode keduanya. Ia naik bus setiap hari, dan seluruh negeri tahu nomor busnya. Tidak ada orang yang lebih sulit dituduh daripada orang yang difoto sedang makan tempe.
 ?b 3 Mana tiga yang menunjukkan bahwa ia memeras, bukan sekadar menerima?
 # Cari ancamannya, caranya, dan jadwalnya.
-= draf | Surat perintah tanpa tanggal | Ditemukan di laci rumahnya, atas nama Desmond. Kertasnya sudah menguning lima tahun. | ya | Inilah ancamannya. Surat yang benar diteken lalu dijalankan; yang ini disimpan supaya ada yang takut.
+= perintah-kosong | Surat perintah tanpa tanggal | Ditemukan di laci rumahnya, atas nama Desmond. Kertasnya sudah menguning lima tahun. | ya | Inilah ancamannya. Surat yang benar diteken lalu dijalankan; yang ini disimpan supaya ada yang takut.
 = kotak-nasi | Dua kotak bekal yang retak | Retakannya sama persis, sampai ke cabang terkecil. Dibuat dengan mesin laser. | ya | Inilah caranya. Kotak yang satu naik di halte pertama, yang satunya turun di halte ketujuh.
-= kartu-akses | Catatan kartu bus | Tepat 41 hari Jumat ia turun di halte ketujuh, padahal kantornya di halte kesembilan. | ya | Inilah jadwalnya. Kartu itu dibelikan kantornya sendiri, untuk contoh kesederhanaan.
-= foto-lapangan | Foto ia makan tempe | Dimuat di sebelas koran. | tidak | Tempe bukan kejahatan. Ini hanya menjelaskan mengapa tidak ada yang memeriksa kotaknya.
+= kartu-bus | Catatan kartu bus | Tepat 41 hari Jumat ia turun di halte ketujuh, padahal kantornya di halte kesembilan. | ya | Inilah jadwalnya. Kartu itu dibelikan kantornya sendiri, untuk contoh kesederhanaan.
+= koran | Foto ia makan tempe | Dimuat di sebelas koran. | tidak | Tempe bukan kejahatan. Ini hanya menjelaskan mengapa tidak ada yang memeriksa kotaknya.
 = podium | Rekaman ceramahnya | "Hidup sederhana adalah benteng." | tidak | Enak didengar, dan tidak membuktikan apa-apa.
-= tagihan | Tagihan perbaikan atap | Sudah lunas tiga tahun lalu, tetapi atapnya tidak pernah diperbaiki. | tidak | Lucu dan menyedihkan. Ini soal kesan yang ia jaga, bukan soal uang Desmond.
+= tagihan-atap | Tagihan perbaikan atap | Sudah lunas tiga tahun lalu, tetapi atapnya tidak pernah diperbaiki. | tidak | Lucu dan menyedihkan. Ini soal kesan yang ia jaga, bukan soal uang Desmond.
 ~ Pemerasan punya tiga kaki: yang menakutkan, yang mengantar, dan kapan datangnya.
 * [10 +b_kotak_bekal] Suratnya, kotaknya, dan hari Jumatnya.
 > Kalian menaruh dua kotak itu berdampingan di meja pemeriksaan. Tirta memandanginya lama. "Yang kiri," katanya akhirnya. "Yang itu pemberian istri saya. Yang asli." Kalian menyita yang kanan lebih dulu.
@@ -340,10 +340,10 @@ panji: Saya polisi. Polisi bisa menduga. (menuang lagi) Kebun itu sudah lama dib
 ?db 2 [Dugaan atau pengetahuan] Dua bukti mana yang menunjukkan bahwa ia bukan menduga, melainkan tahu?
 ~ siasat: Turun satu anak tangga | Dari "tahu" ia mundur ke "menduga". Tunjukkan dua hal yang tidak bisa dicapai dengan menduga.
 # Orang yang menduga bertanya. Orang yang tahu menyiapkan tempatnya.
-= meteran | Gambar lantai Pos Nomor 12 | Tebal lantai diubah dari 10 menjadi 25 sentimeter. Tulisan tangannya sendiri, ditarik dengan penggaris. | ya | Tidak ada yang menebalkan lantai pos jaga karena menduga.
-= nota | Halaman yang bergaris pensil | "Pulang mengambil jaket yang ketinggalan di mobil." Diucapkan sebelum jaket itu disebut di mana pun. | ya | Ia menyebut isi liang itu sebelum isinya diumumkan.
+= gambar-lantai | Gambar lantai Pos Nomor 12 | Tebal lantai diubah dari 10 menjadi 25 sentimeter. Tulisan tangannya sendiri, ditarik dengan penggaris. | ya | Tidak ada yang menebalkan lantai pos jaga karena menduga.
+= garis-pensil | Halaman yang bergaris pensil | "Pulang mengambil jaket yang ketinggalan di mobil." Diucapkan sebelum jaket itu disebut di mana pun. | ya | Ia menyebut isi liang itu sebelum isinya diumumkan.
 = ponsel-jadul | Ponsel tua di rumah dinasnya | Baterainya penuh, plesternya kosong. | tidak | Ini membuktikan pesannya, dan pesannya sudah ia akui. Jangan membuktikan hal yang sama dua kali.
-= kartu-meja | Kartu nama P.W. | Di depan kursi tanpa piring. | tidak | Ini soal meja makan. Yang ditanyakan sekarang soal liang.
+= kartu-pw | Kartu nama P.W. | Di depan kursi tanpa piring. | tidak | Ini soal meja makan. Yang ditanyakan sekarang soal liang.
 = karangan | Karangan bunga untuk keluarga Ajeng | Pitanya bertulis "Kami semua kehilangan". | tidak | Sopan, dan setiap pejabat mengirimnya.
 ~ Satu tentang lantai, satu tentang ucapan.
 * [10] Lantainya dan jaketnya.

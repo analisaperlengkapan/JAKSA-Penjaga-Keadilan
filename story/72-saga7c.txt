@@ -130,7 +130,7 @@ varga: Akurasi kami delapan puluh tujuh persen, dan sudah diumumkan kepada siapa
 varga: Tiga belas dari seratus. Baik. Anda menyebut mereka tidak bersalah. Saya menyebutnya belum ketahuan. Tunjukkan satu saja, Bapak. Satu orang yang diberi skor merah tanpa sebab.
 ?db 2 [Satu orang saja] Varga menantangmu menunjukkan satu kekeliruan LUMEN. Dua bukti mana yang kamu tayangkan?
 # LUMEN memberi skor buruk tanpa perbuatan apa pun, dan siapa saja bisa mengulang percobaannya.
-= kode | Uji ulang ahli tiga negara | Satu berkas yang sama dimasukkan dua kali. Hanya nama kotanya yang diganti. Skornya berbeda empat puluh satu. | ya | Perbuatannya sama, orangnya sama, skornya tidak. Percobaan itu bisa diulang malam ini juga oleh delegasi mana pun.
+= uji-ulang-polos | Uji ulang ahli tiga negara | Satu berkas yang sama dimasukkan dua kali. Hanya nama kotanya yang diganti. Skornya berbeda empat puluh satu. | ya | Perbuatannya sama, orangnya sama, skornya tidak. Percobaan itu bisa diulang malam ini juga oleh delegasi mana pun.
 = kartu-pegawai | Juru tulis pelabuhan bernama pasaran | Merah selama tiga tahun. Namanya sama dengan seorang terpidana di kota lain. | ya | Ia satu orang, punya nama, dan mengizinkan namanya dibacakan. Varga meminta satu.
 = koran | Tujuh belas pemimpin yang jatuh | Guntingan berita dari tujuh belas negara. | tidak | Itu daftar milik Varga. Sebagian dari mereka memang bersalah.
 = grafik | Angka keberhasilan jaksa Indonesia | Sembilan puluh enam persen tuntutan dikabulkan. | tidak | Angka itu membuat ruangan menilai kejaksaanmu, bukan mesinnya.

@@ -221,9 +221,9 @@ dimas: Baik, Yang Mulia. Katakanlah bajunya ada di rumah klien saya. Baju bisa t
 # Terdakwa sendiri yang berdiri di sana dan mengambil bajunya.
 = sandal | Sandal dengan tumit sobek | Milik terdakwa. Sobekannya cocok dengan jejak di tanah becek di bawah jemuran. | ya | Angin tidak memakai sandal. Jejak itu menempatkan satu orang di satu tempat.
 = jemuran | Tujuh jepitan kayu | Dilepas satu per satu dan tersusun rapi di bangku. | ya | Angin menjatuhkan jepitan ke mana-mana. Yang menyusunnya di bangku punya tangan.
-= kalender | Ramalan cuaca malam itu | Angin sedang, tanpa hujan. | tidak | Ini membantah anginnya kencang, tetapi belum menempatkan siapa pun di bawah jemuran.
-= slip-gaji | Keterangan dari pabrik | Terdakwa sudah empat bulan menganggur. | tidak | Banyak orang menganggur dan tidak mengambil jemuran siapa pun. Kemiskinan bukan bukti.
-= kesaksian | Kata tetangga | "Orangnya memang dari dulu mencurigakan." | tidak | Itu pendapat, bukan sesuatu yang dilihat. Dari dulu bukan berarti malam itu.
+= ramalan-cuaca | Ramalan cuaca malam itu | Angin sedang, tanpa hujan. | tidak | Ini membantah anginnya kencang, tetapi belum menempatkan siapa pun di bawah jemuran.
+= surat-pabrik | Keterangan dari pabrik | Terdakwa sudah empat bulan menganggur. | tidak | Banyak orang menganggur dan tidak mengambil jemuran siapa pun. Kemiskinan bukan bukti.
+= bap-tetangga | Kata tetangga | "Orangnya memang dari dulu mencurigakan." | tidak | Itu pendapat, bukan sesuatu yang dilihat. Dari dulu bukan berarti malam itu.
 ~ Cari yang hanya bisa terjadi kalau ada orang berdiri di sana.
 ~ siasat: Mengajukan penjelasan lain | Dimas tidak perlu membuktikan anginnya. Ia cukup membuatnya terdengar mungkin. Jawab dengan sesuatu yang tidak bisa dilakukan angin.
 * [10] Jejak kakinya, dan pekerjaan tangannya.
@@ -1034,11 +1034,11 @@ endah: Theo Panjaitan akan bilang satu saksi bukan saksi. Ia selalu bilang begit
 endah: Tapi "cukup" bukan kata yang ingin saya dengar dari jaksa yang lawannya pandai bicara. Bawa tiga.
 ?b 3 Enam benda ada di meja rapat. Mana tiga yang kamu ajukan ke sidang?
 # Guntur Prakasa memukul istrinya pada malam tanggal dua belas, di rumah mereka, dan berusaha menutupinya.
-= stetoskop | Visum dokter Puskesmas | Diperiksa pukul 23.50 malam itu juga: memar lengan kiri, retak tulang hasta. | ya | Dibuat dokter pada malam kejadian, atas permintaan penyidik. Lukanya cocok dengan waktu dan cara yang diceritakan Safira.
+= visum-malam-polos | Visum dokter Puskesmas | Diperiksa pukul 23.50 malam itu juga: memar lengan kiri, retak tulang hasta. | ya | Dibuat dokter pada malam kejadian, atas permintaan penyidik. Lukanya cocok dengan waktu dan cara yang diceritakan Safira.
 = audio | Rekaman bel pintu tetangga | Suara dari seberang pagar, 22.17 sampai 22.31, lengkap dengan jam perangkat. | ya | Suara itu direkam mesin yang tidak mengenal siapa-siapa, pada jam yang sama dengan keterangan korban.
-= ponsel | Pesan Guntur pukul 23.05 | "Bilang saja jatuh di kamar mandi. Jangan ke dokter dulu." | ya | Orang yang istrinya benar-benar terjatuh tidak perlu mengarang tempat jatuhnya. Pesan ini menunjukkan ia tahu dan menutupi.
-= buku-tulis | Buku "Keluarga Juara" | Bab 4: jangan pernah tidur sambil marah. | tidak | Buku itu membuktikan ia pandai menulis nasihat. Apa yang terjadi malam itu tidak ada di dalamnya.
-= tanda-tangan | Pernyataan empat puluh peserta seminar | Semuanya menyebut Guntur orang yang sabar. | tidak | Empat puluh orang itu mengenalnya di panggung. Tidak satu pun berada di rumahnya pukul 22.17.
+= pesan-guntur | Pesan Guntur pukul 23.05 | "Bilang saja jatuh di kamar mandi. Jangan ke dokter dulu." | ya | Orang yang istrinya benar-benar terjatuh tidak perlu mengarang tempat jatuhnya. Pesan ini menunjukkan ia tahu dan menutupi.
+= buku-juara | Buku "Keluarga Juara" | Bab 4: jangan pernah tidur sambil marah. | tidak | Buku itu membuktikan ia pandai menulis nasihat. Apa yang terjadi malam itu tidak ada di dalamnya.
+= pernyataan-40 | Pernyataan empat puluh peserta seminar | Semuanya menyebut Guntur orang yang sabar. | tidak | Empat puluh orang itu mengenalnya di panggung. Tidak satu pun berada di rumahnya pukul 22.17.
 = foto-lapangan | Foto wajah sembap tanpa nama | Beredar di grup arisan, tidak jelas kapan dan siapa pemotretnya. | tidak | Asal dan tanggalnya tidak bisa diuji. Theo akan menghabiskan satu jam di foto itu, dan hakim akan lupa pada dua bukti lainnya.
 ~ Cari yang lahir pada malam itu juga dan bisa diperiksa siapa pembuatnya.
 * [10 +guntur_terbukti +b_visum_malam] Tiga bukti yang saling mengunci.
@@ -1130,14 +1130,14 @@ narrator @-: Di luar jendela, seorang lelaki kurus berdiri di bawah jam dinding.
 sari: Map keempat tidak muat di map. (membuka pintu gudang) Tiga ratus karung beras, Pak. Semuanya premium, semuanya lima kilo. Begitu kata karungnya.
 metro: (menepuk timbangannya) Yang ini belum sepakat dengan karungnya.
 dimas: Pemasok bilang kiosnya yang nakal. Kiosnya bilang pemasoknya. Dua-duanya bersumpah, dan sumpahnya sama bagus.
-?b 3 karung Siapa yang mengurangi isi dan menipu mutunya? Pilih tiga yang menunjuk ke pemasok.
+?b 3 Siapa yang mengurangi isi dan menipu mutunya? Pilih tiga yang menunjuk ke pemasok.
 # Karung itu sudah dicurangi sebelum sampai di kios.
-= timbangan | Tera ulang Bu Wening | Dua puluh karung yang jahitan pabriknya masih utuh. Tertulis 5 kg, isinya 4,6 kg. | ya | Karung itu belum pernah dibuka di kios. Kekurangannya ikut dijahit sejak dari gudang pemasok.
-= tes-lab | Uji laboratorium pangan | Diambil dari karung yang belum dibuka: butir patah 41 persen, padahal labelnya premium. | ya | Mutu di dalam karung yang masih terjahit hanya bisa ditentukan oleh orang yang mengisinya.
-= resi | Surat jalan pemasok | Tiga ratus karung, berat muatan 1.380 kg, diteken pemasoknya sendiri. | ya | 1.380 dibagi tiga ratus adalah 4,6. Pemasok sudah tahu beratnya sebelum truknya berangkat.
-= foto-lapangan | Foto lantai kios | Beras tercecer di sekitar karung yang terbuka. | tidak | Beras tercecer ada di kios mana pun. Karung yang sudah terbuka justru tidak bisa menunjukkan siapa yang menguranginya.
-= spanduk | Spanduk "Harga Jujur" | Dipasang di depan kios sejak dua tahun lalu. | tidak | Spanduk membuktikan pemiliknya punya uang untuk mencetak spanduk.
-= tanda-tangan | Petisi dua belas pedagang | Semuanya menyebut kios itu curang sejak dulu. | tidak | Mereka saingannya. Tidak satu pun pernah melihat karung itu dijahit.
+= tera-karung | Tera ulang Bu Wening | Dua puluh karung yang jahitan pabriknya masih utuh. Tertulis 5 kg, isinya 4,6 kg. | ya | Karung itu belum pernah dibuka di kios. Kekurangannya ikut dijahit sejak dari gudang pemasok.
+= lab-beras | Uji laboratorium pangan | Diambil dari karung yang belum dibuka: butir patah 41 persen, padahal labelnya premium. | ya | Mutu di dalam karung yang masih terjahit hanya bisa ditentukan oleh orang yang mengisinya.
+= jalan-beras | Surat jalan pemasok | Tiga ratus karung, berat muatan 1.380 kg, diteken pemasoknya sendiri. | ya | 1.380 dibagi tiga ratus adalah 4,6. Pemasok sudah tahu beratnya sebelum truknya berangkat.
+= foto-kios | Foto lantai kios | Beras tercecer di sekitar karung yang terbuka. | tidak | Beras tercecer ada di kios mana pun. Karung yang sudah terbuka justru tidak bisa menunjukkan siapa yang menguranginya.
+= spanduk-jujur | Spanduk "Harga Jujur" | Dipasang di depan kios sejak dua tahun lalu. | tidak | Spanduk membuktikan pemiliknya punya uang untuk mencetak spanduk.
+= petisi-pedagang | Petisi dua belas pedagang | Semuanya menyebut kios itu curang sejak dulu. | tidak | Mereka saingannya. Tidak satu pun pernah melihat karung itu dijahit.
 ~ Barang yang belum pernah dibuka tidak mungkin dicurangi oleh orang yang membukanya.
 * [10] Tiga bukti, satu gudang.
 > Pemasok itu dikenal dermawan: setiap Ramadan ia menyumbang seratus karung ke masjid. Bu Wening meminta izin menimbang yang itu juga. Beratnya sama.

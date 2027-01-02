@@ -371,10 +371,10 @@ narrator: Di meja lipat, Sundari menata enam benda. Ancaman pidananya bergantung
 # Sebelum Yuli turun ke lubang itu, semuanya sudah diputuskan.
 = cangkul | Lubang di dekat pohon terakhir | Digali dua hari sebelum malam Jumat. Tanah di bibirnya sudah kering. | ya | Orang yang menggali lubang sedalam pinggang dua hari sebelumnya sudah tahu akan ada yang mengisinya.
 = uang | Uang Yuli, Rp28 juta | Dibungkus kain, ditemukan di bawah kasur Mbah Randu. | tidak | Ini menjelaskan mengapa ia melakukannya. Yang ditanyakan adalah kapan ia memutuskannya.
-= ponsel-plastik | Selembar plester bertulisan "YULI" | Ditulis tangan Ginah: YULI, panggil "Nduk". Ponselnya masih ada di tas Yuli. | ya | Kabar dari orang yang sudah meninggal sudah disiapkan ketika orangnya masih hidup.
+= plester-yuli | Selembar plester bertulisan "YULI" | Ditulis tangan Ginah: YULI, panggil "Nduk". Ponselnya masih ada di tas Yuli. | ya | Kabar dari orang yang sudah meninggal sudah disiapkan ketika orangnya masih hidup.
 = kafan | Kain putih dan kemenyan | Dua puluh meter, disimpan di lemari. | tidak | Barang seperti ini ada di banyak rumah, dan punya kegunaan lain yang wajar.
-= gelas-teh | Nota toko pertanian | Racun hama yang sama dengan isi gelas Yuli, dibeli tiga hari sebelumnya. Ia tidak punya ladang. | ya | Racunnya dibeli lebih dulu, oleh orang yang tidak memerlukannya untuk apa pun.
-= kesaksian | Kata kepala dusun | "Orangnya baik, selalu menyumbang kalau ada yang meninggal." | tidak | Itu penilaian tentang wataknya. Dan kalimat itu sekarang terdengar berbeda.
+= nota-racun | Nota toko pertanian | Racun hama yang sama dengan isi gelas Yuli, dibeli tiga hari sebelumnya. Ia tidak punya ladang. | ya | Racunnya dibeli lebih dulu, oleh orang yang tidak memerlukannya untuk apa pun.
+= bap-kadus | Kata kepala dusun | "Orangnya baik, selalu menyumbang kalau ada yang meninggal." | tidak | Itu penilaian tentang wataknya. Dan kalimat itu sekarang terdengar berbeda.
 ~ Cari tiga hal yang tanggalnya lebih tua daripada malam Jumat itu.
 * [10 +b_dua_belas_pohon +rencana_terbukti] Lubangnya, racunnya, dan namanya sudah siap sebelum orangnya datang.
 > Dr. Yohanes membaca plester itu, lalu menaruhnya kembali dengan dua tangan. "Saya sudah melihat banyak rencana," katanya. "Belum pernah yang sudah menyiapkan ucapan rindunya."
@@ -434,7 +434,7 @@ randu: Tehnya juga teh biasa. Kalau sesudah itu ada yang dipanggil, ya, karena m
 ?db 2 [Teh biasa] Ia bilang kematian itu kebetulan. Dua bukti mana yang menunjukkan ia tahu siapa yang akan mati?
 ~ siasat: Kebetulan yang terlalu rapi | Ia menyebut kematian sebagai nasib, supaya tidak ada yang bertanya siapa yang menyiapkannya. Cari benda yang hanya masuk akal kalau ia sudah tahu.
 # Ia tahu gelas yang mana, dan ia tahu sebelum orangnya datang.
-= gelas-teh | Hasil laboratorium dua wadah teh | Gelas Yuli beracun. Teko yang dipakai Mbah Randu dan Ginah malam itu bersih. | ya | Kalau tehnya biasa, kedua wadah itu sama. Ia tahu gelas mana yang tidak boleh ia minum.
+= lab-teh | Hasil laboratorium dua wadah teh | Gelas Yuli beracun. Teko yang dipakai Mbah Randu dan Ginah malam itu bersih. | ya | Kalau tehnya biasa, kedua wadah itu sama. Ia tahu gelas mana yang tidak boleh ia minum.
 = cangkul | Lubang yang digali hari Selasa | Yuli datang hari Kamis. | ya | Orang yang hanya menemani tidak menggali lubang dua hari sebelumnya.
 = kafan | Kain putih dua puluh meter | Disimpan di lemari sejak lama. | tidak | Ini menimbulkan rasa ngeri, tetapi tidak menunjukkan apa yang ia tahu malam itu.
 = uang | Uang para korban | Rp400 juta lebih dalam sebelas tahun. | tidak | Uang menjelaskan alasannya, bukan apakah kematian itu kebetulan.

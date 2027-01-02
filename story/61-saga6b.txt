@@ -196,10 +196,10 @@ rizal: Baik, lupakan uangnya. Empat bulan sidang, dan apa hasilnya? Tidak ada. T
 ~ siasat: Mendahului hakim | Ia meramalkan putusan supaya putusannya tidak diperlukan. Tunjukkan apa yang sudah didengar hakim, bukan apa yang dipikirkan orang.
 # Yang dituduhkan: menyuap anggota DPD supaya memilih seorang ketua. Cari bukti tentang uangnya dan penerimanya.
 = koper | Koper Sarah Waromi | Tiga miliar rupiah beserta kuitansinya. Nomor seri uangnya cocok dengan penarikan dari rekening Wijoyo. | ya | Penerimanya bersaksi, uangnya masih utuh, dan asalnya terlacak.
-= kas-partai | Buku bendahara partai | Empat puluh satu baris, satu baris untuk setiap anggota. Di setiap baris ada paraf yang sama: W.H. | ya | Ini menunjukkan perintahnya, dan bahwa Sarah bukan satu-satunya.
-= nota | Tagihan makan malam | Dibayar Wijoyo, empat juta di antaranya untuk bunga. | tidak | Ini tentang siapa yang mentraktir. Yang didakwakan adalah suap di Senayan.
+= kas-partai-polos | Buku bendahara partai | Empat puluh satu baris, satu baris untuk setiap anggota. Di setiap baris ada paraf yang sama: W.H. | ya | Ini menunjukkan perintahnya, dan bahwa Sarah bukan satu-satunya.
+= tagihan-makan | Tagihan makan malam | Dibayar Wijoyo, empat juta di antaranya untuk bunga. | tidak | Ini tentang siapa yang mentraktir. Yang didakwakan adalah suap di Senayan.
 = survei-koran | Hasil jajak pendapat | Tujuh dari sepuluh orang ingin sidangnya diteruskan. | tidak | Perkara tidak diputus oleh jajak pendapat, termasuk ketika hasilnya menyenangkan.
-= spanduk | Foto unjuk rasa | Dua kelompok, dua warna, satu jalan. | tidak | Ini menunjukkan orang marah, bukan siapa menyuap siapa.
+= unjuk-rasa | Foto unjuk rasa | Dua kelompok, dua warna, satu jalan. | tidak | Ini menunjukkan orang marah, bukan siapa menyuap siapa.
 ~ Satu tentang uangnya, satu tentang siapa yang memerintahkan.
 * [10] Koper Sarah dan buku bendahara itu.
 > Presiden membaca empat puluh satu paraf itu dari atas ke bawah, dan menjelang akhir bibirnya ikut bergerak. Rizal mendekat untuk membacanya juga. Di baris dua puluh enam ia berhenti. Ia mengenal nama itu, dan kelihatannya ia baru tahu.
@@ -383,11 +383,11 @@ narrator @maya: Semua orang di ruangan itu memandang diska tersebut dengan cara 
 ?b 3 lampiran: Enam dokumen tersedia, dan hakim Saint Corvin hanya menerima tiga. Mana yang kamu kirim?
 # Yayasan Corvin Futures menyimpan hasil perbuatan yang juga merupakan kejahatan menurut hukum Saint Corvin, dan buktinya diperoleh secara sah.
 = putusan-lama | Putusan perkara Meridian Trust | Sudah berkekuatan hukum tetap, diterjemahkan penerjemah tersumpah. | ya | Hakim asing tidak mengadili ulang perkaranya. Ia perlu tahu bahwa pengadilan sudah mengujinya.
-= rekening | Mutasi empat bank | Disita dengan izin pengadilan, lengkap dengan berita acara dan nilai hash. | ya | Uangnya bisa diikuti dari perbuatan sampai ke yayasan itu, dan setiap halamannya punya asal-usul.
-= konstitusi | Tabel padanan pasal | Suap dan pencucian uang menurut hukum Indonesia dan hukum Saint Corvin, berdampingan. | ya | Permintaan bantuan bisa ditolak bila perbuatannya bukan kejahatan di negara yang diminta. Tabel ini menutup pintu itu.
+= mutasi-empat | Mutasi empat bank | Disita dengan izin pengadilan, lengkap dengan berita acara dan nilai hash. | ya | Uangnya bisa diikuti dari perbuatan sampai ke yayasan itu, dan setiap halamannya punya asal-usul.
+= padanan-pasal-polos | Tabel padanan pasal | Suap dan pencucian uang menurut hukum Indonesia dan hukum Saint Corvin, berdampingan. | ya | Permintaan bantuan bisa ditolak bila perbuatannya bukan kejahatan di negara yang diminta. Tabel ini menutup pintu itu.
 = diska | Registri dari pengirim tanpa nama | Lengkap, rapi, dan muncul begitu saja di kotak surat. | tidak | Cara memperolehnya tidak diketahui dan mungkin kejahatan di negeri hakim itu sendiri. Satu bukti curian bisa merobohkan seluruh permintaan.
 = podium | Pidato Presiden tentang pengembalian aset | Disambut tepuk tangan tujuh menit. | tidak | Pidato politik memberi pihak lawan alasan untuk menyebut permintaan ini bermotif politik, dan itu salah satu dasar penolakan.
-= koran | Liputan pers internasional tentang Saint Corvin | Judulnya "Pulau yang Tidak Pernah Bertanya". | tidak | Liputan itu menyinggung negeri hakimnya dan tidak membuktikan rekening siapa pun.
+= koran-corvin | Liputan pers internasional tentang Saint Corvin | Judulnya "Pulau yang Tidak Pernah Bertanya". | tidak | Liputan itu menyinggung negeri hakimnya dan tidak membuktikan rekening siapa pun.
 ~ Hakim itu akan bertanya tiga hal. Sudah diuji pengadilan belum? Uangnya benar ke sini? Apakah itu kejahatan juga di tempat saya?
 * [10 +hakim_corvin_setuju +b_padanan_pasal] Tiga lampiran, dan tidak ada yang perlu ia tanyakan lagi.
 > Jawabannya datang sebelas hari kemudian, ditulis tangan. Hakim itu mengabulkan permintaan tersebut dan menambahkan satu kalimat: ia sudah lama ingin membaca berkas yang tidak meminta dipercaya.
@@ -654,10 +654,10 @@ varga: Bapak Jaksa Agung tampak belum yakin. Saya senang. Orang yang cepat yakin
 varga: Anda khawatir soal pelajarannya. Saya bisa menenangkan Anda. LUMEN hanya belajar dari yang sudah diuji: putusan pengadilan Anda sendiri. Apa yang lebih adil daripada itu?
 ?db 2 [Pelajaran yang keliru] Varga berkata mesinnya belajar dari putusan yang sudah teruji. Dua contoh mana yang membantahnya?
 # LUMEN ikut menghafal kesalahan pengadilan, lalu menganggapnya kebenaran.
-= putusan-lama | Putusan yang sudah dibatalkan | Mahkamah Agung membebaskan orangnya. Di LUMEN ia masih tercatat bersalah. | ya | Pengadilan mengoreksi dirinya sendiri, dan mesinnya tidak ikut. Ini pelajaran yang sudah dicabut tetapi masih dihafalkan.
-= kode | Bobot kata "mengaku" | Terdakwa tanpa advokat lebih sering mengaku. Skornya lebih merah. | ya | Mesin itu mengira kemiskinan adalah tanda kesalahan, karena dulu pengadilannya juga begitu.
+= contoh-batal-polos | Putusan yang sudah dibatalkan | Mahkamah Agung membebaskan orangnya. Di LUMEN ia masih tercatat bersalah. | ya | Pengadilan mengoreksi dirinya sendiri, dan mesinnya tidak ikut. Ini pelajaran yang sudah dicabut tetapi masih dihafalkan.
+= bobot-mengaku | Bobot kata "mengaku" | Terdakwa tanpa advokat lebih sering mengaku. Skornya lebih merah. | ya | Mesin itu mengira kemiskinan adalah tanda kesalahan, karena dulu pengadilannya juga begitu.
 = server-bukti | Daya komputernya | Setara listrik sebuah kota kecil. | tidak | Mahal dan boros, tetapi tidak membuktikan pelajarannya keliru.
-= dosir | Skor merah untuk Presiden | Tampil di layar selama demonstrasi. | tidak | Kamu diangkat olehnya. Membelanya di sini akan terdengar persis seperti yang mereka sangka.
+= skor-presiden | Skor merah untuk Presiden | Tampil di layar selama demonstrasi. | tidak | Kamu diangkat olehnya. Membelanya di sini akan terdengar persis seperti yang mereka sangka.
 = peta-dunia | Jumlah bahasa | Seratus dua belas bahasa, dengan satu logat. | tidak | Itu kesan tentang pembuatnya, bukan bukti tentang datanya.
 ~ Cari putusan yang salah, tetapi tetap dipakai mengajar.
 ~ siasat: Meminjam wibawa pengadilanmu | Kalau kamu meragukan datanya, kamu tampak meragukan pengadilanmu sendiri. Jawabannya: pengadilan berharga justru karena bisa mengoreksi.

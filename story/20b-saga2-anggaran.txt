@@ -209,10 +209,10 @@ you: Katanya inisiatifnya sendiri, Pak. Ia mengatakannya tiga kali. Saya belum b
 narrator: Di meja rapat, Andi menata enam benda dari gudang barang bukti. Ketua DPRD tetap menyangkal: ia tidak tahu ada uang, dan kalaupun ada, itu urusan anggotanya.
 ?b 3 Mana tiga yang membuktikan bahwa Ketua DPRD tahu, menerima, dan mengatur?
 # Bukan bahwa uangnya ada, melainkan bahwa ia tahu.
-= kuitansi | "Nasi 4 kotak, utuh" | Tanda terima dari rumah Ketua DPRD, ditulis pembantunya, atas nama Tamrin. | ya | Orang yang mengembalikan uang mengantarnya ke rumah orang yang membagikannya. Ia tidak bertanya uang apa.
-= buku-tulis | Buku Mak Lela | Kotak per meja fraksi, pukul berapa, dan siapa yang menerima di pintu: "Bp. Ketua sendiri". | ya | Ia berdiri di pintu dan menerima semuanya, sebelum dibagi.
+= terima-kotak | "Nasi 4 kotak, utuh" | Tanda terima dari rumah Ketua DPRD, ditulis pembantunya, atas nama Tamrin. | ya | Orang yang mengembalikan uang mengantarnya ke rumah orang yang membagikannya. Ia tidak bertanya uang apa.
+= buku-lela | Buku Mak Lela | Kotak per meja fraksi, pukul berapa, dan siapa yang menerima di pintu: "Bp. Ketua sendiri". | ya | Ia berdiri di pintu dan menerima semuanya, sebelum dibagi.
 = piagam | Piagam opini wajar | Dipajang di ruang kerjanya. | tidak | Piagam itu menilai laporan keuangan kabupaten, dan tidak bicara apa-apa tentang malam itu.
-= ponsel | Pesan ke lima ketua fraksi | "Yang belum angkat tangan, kotaknya jangan diturunkan dulu." Pukul 00.20. | ya | Kotaknya ditukar dengan suara. Inilah kalimat yang menyatukan uang dan keputusan.
+= pesan-fraksi | Pesan ke lima ketua fraksi | "Yang belum angkat tangan, kotaknya jangan diturunkan dulu." Pukul 00.20. | ya | Kotaknya ditukar dengan suara. Inilah kalimat yang menyatukan uang dan keputusan.
 = uang | Rp200 juta dari rumah seorang anggota | Ikatannya masih utuh. | tidak | Ini membuktikan satu anggota menerima. Ketua DPRD akan bilang: silakan tanya dia.
 = jam | Jam tangan Ketua DPRD | Harganya setara satu jembatan. | tidak | Gaya hidup menimbulkan pertanyaan, tetapi belum menjawab dari mana uangnya dan apa yang ia tahu malam itu.
 ~ Cari tiga benda yang menempatkan Ketua DPRD sendiri di dalam ceritanya: di rumahnya, di pintunya, dan di pesannya.

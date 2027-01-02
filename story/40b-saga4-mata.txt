@@ -259,9 +259,9 @@ lukito: Kalau begitu, soal prosedur. Saya dijemput pukul enam pagi, di depan cuc
 ?db 2 [Dua lembar kertas] Ia yakin salah satunya tidak ada. Dua bukti mana yang kamu serahkan?
 ~ siasat: Menagih yang ia kira tidak ada | Ia hafal syaratnya dan berharap kamu lupa salah satu. Jawab persis yang ia minta, tanpa tambahan.
 # Yang diminta undang-undang, bukan yang terdengar paling meyakinkan.
-= surat-tugas | Persetujuan tertulis Presiden | Bernomor dan bertanggal, terbit lima hari sebelum penjemputan. | ya | Ini syarat pertama untuk memeriksa anggota BPK.
+= izin-presiden | Persetujuan tertulis Presiden | Bernomor dan bertanggal, terbit lima hari sebelum penjemputan. | ya | Ini syarat pertama untuk memeriksa anggota BPK.
 = podium | Pernyataan pers bersama | "Seluruh langkah sudah dikoordinasikan dengan pihak terkait." | tidak | Koordinasi bukan persetujuan. Hakim tidak menilai siaran pers.
-= dokumen-niat | Perintah Jaksa Agung | Diteken sehari sesudah persetujuan Presiden terbit. | ya | Ini syarat kedua, dan urutannya benar.
+= perintah-ja | Perintah Jaksa Agung | Diteken sehari sesudah persetujuan Presiden terbit. | ya | Ini syarat kedua, dan urutannya benar.
 = foto-lapangan | Foto penjemputan | Tanpa borgol. Seorang petugas menutupi pandangan anak kecil di teras. | tidak | Cara yang baik, tetapi bukan dasar hukumnya.
 = amplop | Surat panggilan kedua | Diterima staf rumah tangga, tanpa tanda terima. | tidak | Malah mengundang pertanyaan baru.
 ~ Pasal yang ia kutip menyebut dua jabatan. Cari dua surat dari dua jabatan itu.

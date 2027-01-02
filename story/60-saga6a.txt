@@ -242,7 +242,7 @@ ashdown: Daftar yang rapi. Tetapi siapa yang membuatnya? Jaksa Tuan menuntut, la
 # Pengadilan Indonesia memutus sendiri, termasuk ketika putusannya tidak disukai jaksa.
 = putusan-lama | Putusan yang membebaskan terdakwa kami | Korporasi nikel juga, dua tahun lalu. Kejaksaan kalah sampai kasasi. | ya | Pengadilan yang pernah mengalahkanmu dalam perkara sejenis adalah jawaban yang paling langsung.
 = palu | Putusan yang memotong tuntutan kami | Uang pengganti yang kami minta dikurangi sepertiganya. | ya | Hakim menghitung ulang angka jaksa dan menjelaskan alasannya. Itulah kemandirian yang bisa dibaca halaman demi halaman.
-= podium | Penghargaan untuk Kejaksaan | Diberikan lembaga antikorupsi dunia. | tidak | Penghargaan menunjukkan kamu disukai. Yang ditanyakan adalah apakah kamu pernah dikalahkan.
+= piagam | Penghargaan untuk Kejaksaan | Diberikan lembaga antikorupsi dunia. | tidak | Penghargaan menunjukkan kamu disukai. Yang ditanyakan adalah apakah kamu pernah dikalahkan.
 = mikrofon | Pidato Presiden | "Pengadilan kita merdeka sepenuhnya." | tidak | Presiden yang berkata bahwa hakimnya merdeka adalah kalimat yang ada di setiap negara, termasuk yang hakimnya tidak merdeka.
 = grafik | Survei kepercayaan publik | Naik sebelas persen dalam tiga tahun. | tidak | Majelis tidak bertanya apakah rakyat percaya. Majelis bertanya apakah hakimnya berani.
 ~ Kemandirian paling jelas terlihat dari kekalahan pihak yang kuat.
@@ -626,9 +626,9 @@ marsh: (meletakkan map tipis di meja) Parlemen kami akan bersidang minggu depan.
 marsh: Mari kita kembali ke kemanusiaan. Mereka peneliti kelautan. Terumbu karang! Lembaga Riset Kelautan kami didirikan sebelum Anda dan saya lahir.
 ?db 2 [Terumbu karang] Marsh berkata kapal itu hanya meneliti karang. Dua bukti mana yang kamu letakkan di meja?
 # Kapal itu bekerja di atas kabel, dan memang disewa untuk itu.
-= log-layar | Rekaman layar kemudi | Tiga jam diam, tepat di atas kabel Arus Selatan. | ya | Di kedalaman itu tidak ada karang yang hidup. Yang ada hanya kabel.
-= kontrak | Kontrak sewa kapal | Kolom muatan: "perangkat jaringan". Kolom contoh karang: kosong. | ya | Kontraknya sendiri menyebut apa yang dibawa. Peneliti karang yang tidak membawa pulang karang perlu penjelasan.
-= foto-lapangan | Foto lambung Aster Grey | Putih bersih, tanpa satu goresan pun. | tidak | Kapal yang bersih mencurigakan, tetapi lambung bersih bukan pelanggaran.
+= layar-kemudi | Rekaman layar kemudi | Tiga jam diam, tepat di atas kabel Arus Selatan. | ya | Di kedalaman itu tidak ada karang yang hidup. Yang ada hanya kabel.
+= kontrak-karang-polos | Kontrak sewa kapal | Kolom muatan: "perangkat jaringan". Kolom contoh karang: kosong. | ya | Kontraknya sendiri menyebut apa yang dibawa. Peneliti karang yang tidak membawa pulang karang perlu penjelasan.
+= kapal-riset | Foto lambung Aster Grey | Putih bersih, tanpa satu goresan pun. | tidak | Kapal yang bersih mencurigakan, tetapi lambung bersih bukan pelanggaran.
 = jam-tangan | Jam dengan dua zona waktu | Yang kedua waktu Saint Corvin. | tidak | Menarik untuk penyidikan. Di meja ini, jam tangan hanya jam tangan.
 = grafik-turun | Kerugian ekonomi sejak kabel disadap | Ditaksir oleh empat kementerian. | tidak | Itu akibatnya, dan masih taksiran. Marsh sedang membantah perbuatannya.
 ~ Jawab dua hal: di mana kapal itu diam, dan apa yang dibawanya.

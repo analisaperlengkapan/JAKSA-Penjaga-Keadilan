@@ -249,12 +249,12 @@ slamet: Sembilan puluh satu juta. Istri saya tahu waktu sekolah menelepon soal u
 irvan: Adminnya dua puluh tiga tahun, lulusan terbaik sekolahnya. Ia mengaku bekerja sendiri dari kamar kos. Pemilik situsnya "tidak ada", katanya. Ini barang-barangnya.
 ?b 3 Enam barang disita dari admin itu dan para pemain. Mana tiga yang membuktikan ada bandar di belakangnya?
 # Admin itu tidak bekerja sendiri; ada pihak yang memiliki situs, mengatur hasilnya, dan mengambil uangnya.
-= rekening | Mutasi rekening penampung | Tiga ratus setoran sehari, lalu disapu habis setiap pukul 02.00 ke satu dompet kripto. | ya | Uangnya tidak berhenti di admin. Ada orang lain yang mengambilnya dengan jadwal tetap.
-= log-layar | Catatan masuk server situs | Ada dua pengguna. Yang satu, dari luar negeri, mengatur kemungkinan menang menjadi empat persen. | ya | Admin itu hanya pengguna kedua. Yang mengatur permainannya orang lain.
-= slip-gaji | Slip gaji admin | Empat juta setiap tanggal 25, dari PT Garda Tagih. | ya | Orang yang bekerja sendiri tidak menerima slip gaji. Namanya pun kamu kenal.
+= mutasi-penampung | Mutasi rekening penampung | Tiga ratus setoran sehari, lalu disapu habis setiap pukul 02.00 ke satu dompet kripto. | ya | Uangnya tidak berhenti di admin. Ada orang lain yang mengambilnya dengan jadwal tetap.
+= masuk-server | Catatan masuk server situs | Ada dua pengguna. Yang satu, dari luar negeri, mengatur kemungkinan menang menjadi empat persen. | ya | Admin itu hanya pengguna kedua. Yang mengatur permainannya orang lain.
+= slip-admin | Slip gaji admin | Empat juta setiap tanggal 25, dari PT Garda Tagih. | ya | Orang yang bekerja sendiri tidak menerima slip gaji. Namanya pun kamu kenal.
 = judi | Ponsel Slamet | Empat ribu seratus dua belas putaran dalam sembilan bulan. | tidak | Membuktikan berapa besar kerugian seorang pemain. Siapa bandarnya tidak tertulis di sana.
-= swafoto | Foto pemengaruh yang mempromosikan situsnya | Sembilan ratus ribu penayangan. | tidak | Promosi judi adalah perkara tersendiri, dan pemengaruh itu dibayar lewat perantara yang tidak ia kenal.
-= uang | Uang tunai tiga juta di kamar kos | Dalam kaleng biskuit. | tidak | Jumlahnya lebih kecil daripada gajinya sebulan. Itu tabungan, bukan hasil bandar.
+= iklan-situs | Foto pemengaruh yang mempromosikan situsnya | Sembilan ratus ribu penayangan. | tidak | Promosi judi adalah perkara tersendiri, dan pemengaruh itu dibayar lewat perantara yang tidak ia kenal.
+= kaleng-uang | Uang tunai tiga juta di kamar kos | Dalam kaleng biskuit. | tidak | Jumlahnya lebih kecil daripada gajinya sebulan. Itu tabungan, bukan hasil bandar.
 ~ Siapa yang mengambil uangnya, siapa yang mengatur permainannya, dan siapa yang menggajinya?
 * [10 +admin_bicara +b_server_judi] Uangnya, permainannya, dan majikannya.
 > Admin itu melihat slip gajinya sendiri di dalam plastik bukti dan berhenti mengaku bekerja sendirian. Ia baru tahu berapa persen kemungkinan menangnya. Ia juga bermain, katanya. Setiap malam.

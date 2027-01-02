@@ -22,6 +22,10 @@ barang bukti. Catatan ini bebas bocoran.
 - Dulu seratus tujuh bukti berbagi foto dengan bukti lain. Sekarang kedua ratus bukti punya
   foto masing-masing, dan isinya sesuai dengan uraian buktinya: surat dengan tanggal yang dilingkari,
   buku catatan, percakapan di ponsel, tabel, dan rekaman layar.
+- Foto lama yang tulisannya acak atau terlalu umum diganti dokumen yang bisa dibaca, dan isinya
+  mengikuti cerita.
+- Kartu di keputusan memilih bukti juga begitu. Lebih dari seratus kartu kini memperlihatkan benda yang
+  disebut namanya, tanpa tanda yang membocorkan jawabannya.
 - Foto bukti bisa diketuk untuk diperbesar: di Papan Bukti, di layar hasil keputusan, dan di kartu
   pilihan bukti. Di kartu pilihan, tombol kaca pembesar tidak ikut memilih kartunya.
 
@@ -33,6 +37,8 @@ barang bukti. Catatan ini bebas bocoran.
 ### Dibetulkan
 
 - Judul keputusan memilih bukti tidak lagi terbaca seperti "Pilih 3 Bukti 3 dari 4".
+- Dua pertanyaan memilih bukti yang kalimatnya diawali kata yang tidak pada tempatnya. Pembuat naskah
+  kini menolak pertanyaan seperti itu.
 - Glosarium perampasan aset mengikuti undang-undang yang disetujui DPR pada November 2026. Nomornya
   belum bisa dipastikan, jadi tidak ditulis.
 - Empat istilah glosarium dan lima rujukan hukum baru, antara lain UU 42/1999 tentang Jaminan

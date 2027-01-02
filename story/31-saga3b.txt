@@ -600,10 +600,10 @@ hadi: Lalu rekamannya. Percakapan pribadi klien kami di telepon, direkam diam-di
 ?db 2 [Keaslian suara] Hadi berkata rekaman itu bisa saja buatan komputer. Dua bukti mana yang menjawabnya?
 # Rekaman itu asli, dan belum pernah diubah sejak disita.
 = perekam | Alat perekamnya sendiri | Disita dengan berita acara, disegel, dan dihitung nilai hash-nya hari itu juga. | ya | Rekaman asli punya perangkat asli. Nilai hash yang dicatat hari itu menunjukkan isinya belum berubah satu bit pun.
-= log-layar | Laporan dua laboratorium suara | Diperiksa terpisah. Keduanya menemukan dengung listrik kota pada malam itu. | ya | Dua ahli yang tidak saling tahu sampai pada hasil yang sama. Dengung listrik pada jam itu tidak bisa diminta kepada komputer.
-= dokumen-niat | Transkrip tiga puluh halaman | Diketik tim penyidik, rapi, dengan stabilo kuning. | tidak | Transkrip ditulis oleh pihakmu sendiri. Ia memudahkan membaca, tetapi tidak membuktikan keaslian suaranya.
+= lab-suara | Laporan dua laboratorium suara | Diperiksa terpisah. Keduanya menemukan dengung listrik kota pada malam itu. | ya | Dua ahli yang tidak saling tahu sampai pada hasil yang sama. Dengung listrik pada jam itu tidak bisa diminta kepada komputer.
+= transkrip | Transkrip tiga puluh halaman | Diketik tim penyidik, rapi, dengan stabilo kuning. | tidak | Transkrip ditulis oleh pihakmu sendiri. Ia memudahkan membaca, tetapi tidak membuktikan keaslian suaranya.
 = mikrofon | Pidato Gubernur di televisi | Nada bicaranya mirip sekali. | tidak | "Mirip" justru alasan Hadi. Kemiripan bisa dibuat.
-= foto-lapangan | Foto vila Bukit Pinus | Tempat rekaman itu ditemukan. | tidak | Tempat penemuannya tidak dibantah. Yang dibantah adalah isinya.
+= foto-vila | Foto vila Bukit Pinus | Tempat rekaman itu ditemukan. | tidak | Tempat penemuannya tidak dibantah. Yang dibantah adalah isinya.
 ~ Satu menjawab "apakah diubah", satu lagi menjawab "apakah asli".
 ~ siasat: Menabur ragu tanpa menuduh | Hadi tidak berkata rekaman itu palsu. Ia hanya berkata suara bisa dipalsukan. Keraguan yang umum dijawab dengan pengujian yang khusus.
 * [10] Perangkatnya, dan dua laboratorium yang tidak saling tahu.

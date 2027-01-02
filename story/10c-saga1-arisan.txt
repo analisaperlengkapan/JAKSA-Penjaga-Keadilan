@@ -319,8 +319,8 @@ narrator @yoga: Di kantor polsek malam itu, Yoga sudah mengumpulkan enam benda. 
 ?b 3 Kamu hendak membuktikan bahwa motor Anwar diambil dengan paksa, atas perintah perusahaan, dan tanpa hak. Tiga mana yang kamu pakai?
 # Paksaan, perintah, dan tidak adanya hak. Satu benda untuk masing-masing.
 = cctv-apotek | Rekaman kamera apotek, pukul 19.10 | Empat lelaki, satu motor, dan seorang pengemudi yang dipeluk dari belakang selama dua puluh detik. | ya | Tidak ada orang yang "menyerahkan dengan sukarela" sambil dipegangi. Ini paksaannya.
-= kuasa-tarik | Surat kuasa penarikan | Diteken Ferry. Di baris terakhir: imbalan sembilan ratus ribu rupiah per motor, dibayar bila motornya sudah di halaman. | ya | Yang turun ke jalan empat orang, tetapi yang menyuruh dan membayar ada di kantor. Ini perintahnya.
-= sertifikat-fidusia | Sertifikat jaminan fidusia | Dicatat 18 Maret. | ya | Lahir dua hari sesudah motornya diambil. Ini bukti bahwa pada malam itu haknya belum ada.
+= kuasa-tarik-polos | Surat kuasa penarikan | Diteken Ferry. Di baris terakhir: imbalan sembilan ratus ribu rupiah per motor, dibayar bila motornya sudah di halaman. | ya | Yang turun ke jalan empat orang, tetapi yang menyuruh dan membayar ada di kantor. Ini perintahnya.
+= sertifikat-fidusia-polos | Sertifikat jaminan fidusia | Dicatat 18 Maret. | ya | Lahir dua hari sesudah motornya diambil. Ini bukti bahwa pada malam itu haknya belum ada.
 = helm-ojek | Helm Anwar | Dengan stiker kelinci di dalamnya. | tidak | Membuat orang iba, tetapi tidak menceritakan apa yang terjadi pukul 19.10.
 = struk-operasi | Kuitansi rumah sakit | Operasi sesar, lunas, tanggalnya cocok dengan dua cicilan yang telat. | tidak | Menjelaskan mengapa ia telat. Yang diperiksa sekarang bukan utangnya, melainkan cara menagihnya.
 = buku-cicilan | Buku angsuran | Tiga puluh satu cap lunas, semuanya sebelum tanggal jatuh tempo. | tidak | Menunjukkan itikad baiknya. Orang yang tidak pernah membayar pun tidak boleh dipegangi berempat.
@@ -418,10 +418,10 @@ theo: Baik, ia berjualan. Tetapi dari mana ia tahu kukang itu dilindungi? Mukany
 ?db 2 [Yang ia tahu] Theo berkata terdakwa tidak tahu kukang itu dilindungi. Bukti mana yang membantahnya?
 # Terdakwa tahu bahwa yang dijualnya terlarang.
 = kardus-satwa | Sembilan label "kue kering" | Ditempel sendiri oleh terdakwa, satu untuk setiap kardus. | ya | Orang yang merasa barangnya sah tidak perlu menyamarkan isinya. Ia mengulanginya sembilan kali.
-= ponsel | Pesannya kepada pembeli | "Di ulasan jangan tulis kukang, ya Kak. Tulis si mata besar." | ya | Ia melarang orang menyebut nama hewannya. Larangan itu hanya masuk akal kalau ia tahu apa akibat nama itu.
+= pesan-kukang | Pesannya kepada pembeli | "Di ulasan jangan tulis kukang, ya Kak. Tulis si mata besar." | ya | Ia melarang orang menyebut nama hewannya. Larangan itu hanya masuk akal kalau ia tahu apa akibat nama itu.
 = gunting-kuku | Gunting kuku berkarat | Ditemukan penyidik di laci meja kerjanya. | tidak | Gunting itu membuktikan kekejamannya, dan akan berguna nanti. Yang sedang ditanyakan adalah pengetahuannya.
-= rekening | Mutasi rekening toko | Masuk delapan juta rupiah dalam dua bulan. | tidak | Uang masuk menunjukkan ia berjualan. Theo baru saja mengakuinya sendiri.
-= swafoto | Swafoto dengan seekor kukang | Terdakwa tersenyum, kukangnya menutup mata. | tidak | Foto itu menunjukkan ia memegangnya, bukan apa yang ia ketahui tentangnya.
+= mutasi-toko | Mutasi rekening toko | Masuk delapan juta rupiah dalam dua bulan. | tidak | Uang masuk menunjukkan ia berjualan. Theo baru saja mengakuinya sendiri.
+= kukang | Swafoto dengan seekor kukang | Terdakwa tersenyum, kukangnya menutup mata. | tidak | Foto itu menunjukkan ia memegangnya, bukan apa yang ia ketahui tentangnya.
 = kandang | Kandang kawat di gudangnya | Pintunya diikat dengan tali rafia. | tidak | Kandang boleh dimiliki siapa saja, dan yang ini tidak mengatakan apa pun tentang isi kepalanya.
 ~ Orang yang tidak tahu barangnya terlarang tidak akan menyembunyikannya.
 ~ siasat: Bersembunyi di balik ketidaktahuan | "Tidak tahu" terdengar manusiawi dan sulit dibantah dengan pasal. Ia dibantah dengan perbuatan yang hanya dilakukan orang yang tahu.
