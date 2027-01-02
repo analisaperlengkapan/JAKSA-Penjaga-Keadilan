@@ -44,8 +44,8 @@ terungkap ketika kamu sampai di sana.
   Adhyaksa BerAKHLAK, dan predikat akhir menurut cara penilaian kinerja pegawai negeri
 - **Kembali ke keputusan lama**: pilihan yang keliru bisa diulang dari titik mana
   pun tanpa memulai dari awal
-- **Ilustrasi realistis** satu layar penuh: potret semua tokoh, 120 latar lokasi,
-  dan 157 foto barang bukti
+- **Ilustrasi realistis** satu layar penuh: potret semua tokoh, 121 latar lokasi,
+  dan 233 foto barang bukti
 - **Seragam, tanda pangkat, dan atribut Kejaksaan** mengikuti Peraturan
   Kejaksaan 4/2021, dan berganti sesuai jabatan serta adegan
 - **Alur calon jaksa, nama pangkat, dan sanksi** mengikuti PP 46/2026 tentang
@@ -110,7 +110,8 @@ dan mengubah akhir final.
 - Tampilan sinematik satu layar penuh: tokoh dan latar mengikuti kejadian yang
   sedang diceritakan, penelepon tampil dalam bingkai, suasana mengikuti jam
   kejadian, dan jabatan serta seragam tokoh berubah seiring waktu cerita.
-- Barang bukti tampil sebagai foto di hasil keputusan dan di Papan Bukti.
+- Barang bukti tampil sebagai foto di hasil keputusan dan di Papan Bukti. Ketuk
+  fotonya untuk memperbesar.
 - Seluruh aset dimuat dari repositori ini, tanpa CDN.
 
 ## Indikator dan nilai

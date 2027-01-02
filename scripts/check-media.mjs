@@ -86,6 +86,8 @@ for (const [node, k] of Object.entries(M.nodeFace)) {
 }
 for (const c of D.chapters) for (const q of c.choices) for (const x of q.pick ? q.pick.items : []) use(M.clueUrl(x.img), `kartu "${x.name}" di bab ${c.id}`);
 for (const id of Object.keys(D.clues)) { if (!M.clue(id)) problems.push(`bukti ${id} belum punya foto`); else use(M.clueUrl(M.clue(id)), id); }
+const owner = {};
+for (const id of Object.keys(D.clues)) { const f = M.clue(id); if (owner[f]) problems.push(`bukti ${id} berbagi foto "${f}" dengan ${owner[f]}`); owner[f] = id; }
 
 // Tekstur yang dipanggil langsung dari lembar gaya.
 for (const m of fs.readFileSync(path.join(ROOT, 'vn.css'), 'utf8').matchAll(/url\("(img\/[^"]+)"\)/g)) use(m[1], 'vn.css');

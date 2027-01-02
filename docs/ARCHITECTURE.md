@@ -195,7 +195,7 @@ berkas gambar:
   pakaian sesudah berhenti dan ditahan, per akta);
 - `plate(file)` memberi letak papan nama kosong pada potret protagonis; mesin
   menulis nama pemain di sana dengan huruf kapital;
-- `clue(id)` memilih foto bukti; satu foto boleh dipakai beberapa bukti;
+- `clue(id)` memilih foto bukti; setiap bukti punya foto sendiri;
 - `NODE_FACE` menghubungkan simpul pohon perkara dengan tokoh.
 
 Ukuran baku: potret 640×800 dengan wajah selebar kira-kira 205 piksel di posisi
@@ -362,6 +362,15 @@ atau memicu `pagehide`. Saat berpindah profil halaman dimuat ulang, dan flag
 4. **Lanjut Baca** menutup dialog dan melanjutkan auto-play bila sebelumnya
    aktif.
 
+### Tombol kembali
+
+Tombol kembali Android, browser, dan aplikasi terpasang menutup lapisan teratas
+(foto besar, nama, lembar judul, Berkas, jeda), lalu pulang ke layar judul dengan
+progres tersimpan. Dari layar judul barulah tombol itu keluar dari game. Setiap
+lapisan mendapat satu entri `history`, dan `syncHistory()` menyamakan jumlahnya
+sesudah setiap ketukan, karena browser mengabaikan entri yang dibuat tanpa
+ketukan pemain. Lapisan baru cukup ditambahkan ke daftar `layers` di `js/vn.js`.
+
 ## Pemeriksaan otomatis
 
 - `npm run build:story` mengompilasi dan memvalidasi naskah.
@@ -437,6 +446,8 @@ ada. Untuk keystore sendiri, salin `android/keystore.properties.example`.
 - Ketuk ketiga meter; tab Rapor harus terbuka.
 - Buka Berkas dan periksa tab Bukti, Pohon Perkara, Karier, Tokoh, Glosarium,
   dan Riwayat.
+- Di Papan Bukti, ketuk satu foto sampai membesar, lalu tekan tombol kembali tiga
+  kali: foto tertutup, Berkas tertutup, layar judul tampil.
 - Buka dialog jeda, pilih **Lanjut Baca**, lalu **Simpan & Keluar ke Judul**.
 - Capai satu akhir cepat dan satu akhir saga; periksa epilog, layar akhir, dan
   koleksi akhir.

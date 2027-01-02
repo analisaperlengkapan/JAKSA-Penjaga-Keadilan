@@ -1090,7 +1090,8 @@
     }
     els.choice.classList.toggle('has-exhibit', !!choice.exhibit);
     var heading = choice.debate ? 'Debat · ' + (choice.pick ? 'ajukan ' + choice.pick.n + ' ' + choice.pick.noun : choice.crack ? 'temukan celahnya' : 'pilih argumenmu') :
-      (choice.exhibit ? 'Teka-teki' : choice.pick ? 'Pilih ' + choice.pick.n + ' ' + titled(choice.pick.noun) : 'Keputusan') + (choices.length > 1 ? ' ' + (state.decision + 1) + ' dari ' + choices.length : '');
+      (choice.exhibit ? 'Teka-teki' : choice.pick ? 'Pilih ' + choice.pick.n + ' ' + titled(choice.pick.noun) : 'Keputusan') +
+      (choices.length > 1 ? (choice.exhibit || choice.pick ? ' · keputusan ' : ' ') + (state.decision + 1) + ' dari ' + choices.length : '');
     els.choice.innerHTML =
       (choice.debate ? duelHtml(ch, duelAt(ch, state.decision - 1), duelAt(ch, state.decision - 1)) + duelQuote(ch) : '') +
       '<p class="choice-label">' + heading + '<span>urutan diacak</span></p>' +
@@ -2310,7 +2311,7 @@
     if (quiet) return;
     try {
       while (level < depth()) { window.history.pushState({ jaksa: level + 1 }, ''); level += 1; }
-      if (level > depth()) { quiet = true; var back = depth() - level; level = depth(); window.history.go(back); }
+      if (level > depth()) { quiet = true; var back = depth() - level; level = depth(); window.history.go(back); setTimeout(function () { quiet = false; }, 800); }
     } catch (e) { quiet = false; /* riwayat tidak tersedia: tombol kembali memakai perilaku bawaan */ }
   }
   window.addEventListener('popstate', function (e) {
