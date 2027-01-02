@@ -8,7 +8,7 @@ Bagian akhir cerita diperdalam. Simpanan lama tetap bisa dipakai. Catatan ini be
 
 ### Cerita
 
-- Empat bab baru dan dua puluh tujuh keputusan baru di saga terakhir. Dua di antara bab itu hanya
+- Empat bab baru dan dua puluh tujuh keputusan baru di saga terakhir. Tiga di antara bab itu hanya
   terbuka menurut pilihanmu sebelumnya, jadi satu kali main tidak menampilkan semuanya.
 - Dua debat baru, empat teka-teki berlampiran baru, dan tiga pilihan alat bukti baru.
 - Pilihan lama lebih sering ditagih: beberapa keputusan di saga terakhir disinggung lagi di bab
