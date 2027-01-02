@@ -185,7 +185,7 @@ Halaman unduhan: **`download.html`**
 
 APK yang saat ini tersimpan di repositori:
 
-- Berkas: [`download/JAKSA-Penjaga-Keadilan-v13.1.0.apk`](download/JAKSA-Penjaga-Keadilan-v13.1.0.apk) (± 23 MB)
+- Berkas: [`download/JAKSA-Penjaga-Keadilan-v13.1.0.apk`](download/JAKSA-Penjaga-Keadilan-v13.1.0.apk) (± 26 MB)
 - Versi: **13.1.0** (`versionCode 67`), isinya sama dengan versi web
 - Minimum Android: **6.0 (API 23)**
 - SHA-256: lihat [`download/JAKSA-Penjaga-Keadilan-v13.1.0.apk.sha256`](download/JAKSA-Penjaga-Keadilan-v13.1.0.apk.sha256)
