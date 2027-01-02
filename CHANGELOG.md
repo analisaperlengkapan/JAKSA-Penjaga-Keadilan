@@ -2,6 +2,34 @@
 
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/).
 
+## [13.1.0] - 2027-01-02
+
+Tiga bab baru untuk kewenangan Kejaksaan yang sebelumnya hanya disebut, dan foto sendiri untuk setiap
+barang bukti. Catatan ini bebas bocoran.
+
+### Tiga bab baru
+
+- Perkara jaminan fidusia, dilihat dari dua sisi: penagih yang mengambil kendaraan di jalan, dan
+  peminjam yang menjual barang yang belum lunas.
+- Keterangan Kejaksaan tentang calon pejabat publik, ketika satu kata di surat permintaannya bisa
+  mengubah nasib seseorang.
+- Pertimbangan hukum tentang grasi, amnesti, dan abolisi, termasuk satu debat enam ronde.
+- Tiga teka-teki berlampiran baru, satu keputusan memilih alat bukti, dan empat bukti baru. Beberapa
+  bab lama ikut menanggapi pilihan yang dibuat di sini.
+
+### Setiap barang bukti punya fotonya sendiri
+
+- Dulu seratus tujuh bukti berbagi foto dengan bukti lain. Sekarang kedua ratus bukti punya
+  foto masing-masing, dan isinya sesuai dengan uraian buktinya: surat dengan tanggal yang dilingkari,
+  buku catatan, percakapan di ponsel, tabel, dan rekaman layar.
+
+### Dibetulkan
+
+- Glosarium perampasan aset mengikuti undang-undang yang disetujui DPR pada November 2026. Nomornya
+  belum bisa dipastikan, jadi tidak ditulis.
+- Empat istilah glosarium dan lima rujukan hukum baru, antara lain UU 42/1999 tentang Jaminan
+  Fidusia dan UU 22/2002 jo. UU 5/2010 tentang Grasi.
+
 ## [13.0.0] - 2027-01-01
 
 Cerita bertambah lebih dari separuhnya: lima akta baru, lima puluh enam bab baru, dua cara

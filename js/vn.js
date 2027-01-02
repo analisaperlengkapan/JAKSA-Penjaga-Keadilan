@@ -342,6 +342,28 @@
   function img(url, cls, lazy) {
     return '<img src="' + esc(url) + '" alt=""' + (cls ? ' class="' + cls + '"' : '') + (lazy ? ' loading="lazy"' : '') + ' decoding="async" draggable="false">';
   }
+  // Foto bukti bisa diketuk untuk diperbesar. Di kartu pilihan, tombolnya terpisah supaya kartunya tidak ikut terpilih.
+  var LENS = '<span class="lens" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5M10.5 8v5M8 10.5h5"/></svg></span>';
+  var zoomFrom = null;
+  function zoomable(key, name, lazy) {
+    return '<button class="zoom-pic" type="button" data-zoom="' + esc(key) + '" aria-label="Perbesar foto: ' + esc(plain(name)) + '">' + img(M.clueUrl(key), '', lazy) + LENS + '</button>';
+  }
+  function zoomButton(key, name) {
+    return '<button class="zoom-mini" type="button" data-zoom="' + esc(key) + '" aria-label="Perbesar foto: ' + esc(plain(name)) + '">' + LENS + '</button>';
+  }
+  function openZoom(from) {
+    zoomFrom = from;
+    els.zoomImg.src = M.clueUrl(from.dataset.zoom);
+    els.zoomName.textContent = from.getAttribute('aria-label').replace(/^Perbesar foto: /, '');
+    els.zoomImg.alt = 'Foto ' + els.zoomName.textContent;
+    els.zoom.hidden = false;
+    try { els.zoomClose.focus(); } catch (e) { /* abaikan */ }
+  }
+  function closeZoom() {
+    els.zoom.hidden = true;
+    if (zoomFrom && document.contains(zoomFrom)) { try { zoomFrom.focus({ preventScroll: true }); } catch (e) { /* abaikan */ } }
+    zoomFrom = null;
+  }
   function sceneOf(ch) { return M.scene(ch.bg, ch.place, ch.time); }
   // Muat dulu potret dan semua latar bab ini serta latar bab berikutnya selagi kartu bab dibaca.
   function preloadChapter(ch) {
@@ -367,7 +389,8 @@
     'm-satya', 'm-adhi', 'm-wicaksana', 'm-threat', 'v-satya', 'v-adhi', 'v-wicaksana', 'v-threat', 'v-score', 'v-clues', 'v-threads', 'side-tools',
     'btn-save', 'btn-exit', 'btn-auto', 'btn-sound', 'pause-sound', 'pause', 'pause-card', 'pause-title', 'pause-copy', 'pause-exit', 'pause-resume',
     'pause-where', 'speed-group', 'modal', 'modal-title', 'modal-tabs', 'modal-body', 'modal-close', 'sheet', 'sheet-title', 'sheet-body', 'sheet-close',
-    'name-modal', 'name-form', 'name-input', 'name-cancel', 'name-saga', 'name-title', 'toast', 'scene-caption'
+    'name-modal', 'name-form', 'name-input', 'name-cancel', 'name-saga', 'name-title', 'toast', 'scene-caption',
+    'zoom', 'zoom-img', 'zoom-name', 'zoom-close'
   ].forEach(function (id) { els[id.replace(/-([a-z])/g, function (_, c) { return c.toUpperCase(); })] = $(id); });
 
   function showScreen(id) {
@@ -467,7 +490,7 @@
    * ------------------------------------------------------------------ */
   function clearAuto() { clearTimeout(autoTimer); autoTimer = null; }
   function overlayOpen() {
-    return (els.pause && !els.pause.hidden) || (els.modal && !els.modal.hidden) || (els.sheet && !els.sheet.hidden) || (els.nameModal && !els.nameModal.hidden);
+    return (els.pause && !els.pause.hidden) || (els.modal && !els.modal.hidden) || (els.sheet && !els.sheet.hidden) || (els.nameModal && !els.nameModal.hidden) || (els.zoom && !els.zoom.hidden);
   }
   function scheduleAuto() {
     clearAuto();
@@ -849,9 +872,9 @@
     return '<div class="brief"><small>' + (pick.noun === 'bukti' ? 'Yang harus dibuktikan' : 'Yang dicari') + '</small><p>' + fmt(pick.title) + '</p>' + hintHtml(pick.hint, key) + '</div>' +
       '<div class="cards">' + order.map(function (i, pos) {
         var x = pick.items[i];
-        return '<button class="card" type="button" data-card="' + i + '" aria-pressed="false">' +
+        return '<div class="card-slot"><button class="card" type="button" data-card="' + i + '" aria-pressed="false">' +
           '<span class="card-pic">' + img(M.clueUrl(x.img)) + '<b>' + (pos + 1) + '</b></span>' +
-          '<span class="card-text"><strong>' + fmt(x.name) + '</strong><small>' + fmt(x.desc) + '</small></span></button>';
+          '<span class="card-text"><strong>' + fmt(x.name) + '</strong><small>' + fmt(x.desc) + '</small></span></button>' + zoomButton(x.img, x.name) + '</div>';
       }).join('') + '</div>' +
       '<button class="btn btn-gold cards-go" id="btn-pick" type="button" disabled></button>';
   }
@@ -899,7 +922,7 @@
       .sort(function (a, b) { return (b.mine - a.mine) || (b.x.ok - a.x.ok); });
     return '<ul class="review">' + rows.map(function (r) {
       var kind = !r.mine ? ['is-missed', 'Terlewat'] : r.x.ok ? ['is-ok', 'Tepat'] : ['is-no', 'Keliru'];
-      return '<li class="' + kind[0] + '">' + img(M.clueUrl(r.x.img)) + '<div><strong>' + fmt(r.x.name) + '</strong><em>' + kind[1] + '</em><p>' + fmt(r.x.why) + '</p></div></li>';
+      return '<li class="' + kind[0] + '">' + zoomable(r.x.img, r.x.name) + '<div><strong>' + fmt(r.x.name) + '</strong><em>' + kind[1] + '</em><p>' + fmt(r.x.why) + '</p></div></li>';
     }).join('') + '</ul>';
   }
   function pickTally() {
@@ -1320,7 +1343,7 @@
         (d.won != null ? '<p class="duel-result ' + (d.won ? 'is-won' : 'is-lost') + '">' + (d.won ? 'Kamu memenangkan adu argumen ini.' : 'Kali ini lawanmu lebih meyakinkan.') + '</p>' : '') + '</div>' : '') +
       (chips.length ? '<div class="chips">' + chips.join('') + '</div>' : '') +
       ((d.clues || []).length ? '<div class="finds">' + d.clues.map(function (f) {
-        return '<article class="find">' + img(M.clueUrl(M.clue(f))) + '<div><small>Bukti baru</small><strong>' + esc(D.clues[f].name) + '</strong><p>' + fmt(D.clues[f].desc) + '</p></div></article>';
+        return '<article class="find">' + zoomable(M.clue(f), D.clues[f].name) + '<div><small>Bukti baru</small><strong>' + esc(D.clues[f].name) + '</strong><p>' + fmt(D.clues[f].desc) + '</p></div></article>';
       }).join('') + '</div>' : '') +
       (choice.pick ? pickReviewHtml(ch, state.decision) : '') +
       (choice.debate ? ployHtml(choice.ploy) : '') +
@@ -1564,7 +1587,7 @@
         if (!has.length && !missed) return;
         body += '<h3 class="group-title">Saga ' + roman(s.number) + ' · ' + esc(s.title) + (missed ? ' <small>' + missed + ' terlewat</small>' : '') + '</h3>' +
           (has.length ? '<div class="clue-grid">' + has.map(function (id) {
-            return '<article class="clue">' + img(M.clueUrl(M.clue(id)), '', true) + '<strong>' + esc(D.clues[id].name) + '</strong><p>' + fmt(D.clues[id].desc) + '</p></article>';
+            return '<article class="clue">' + zoomable(M.clue(id), D.clues[id].name, true) + '<strong>' + esc(D.clues[id].name) + '</strong><p>' + fmt(D.clues[id].desc) + '</p></article>';
           }).join('') + '</div>' : '');
       });
     } else if (modalTab === 'tree') {
@@ -2163,6 +2186,11 @@
     sound('click');
     openCodex(b.dataset.open);
   });
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-zoom]');
+    if (b) { sound('click'); openZoom(b); }
+  });
+  els.zoom.addEventListener('click', closeZoom);
   els.modalClose.addEventListener('click', closeCodex);
   els.modal.addEventListener('click', function (e) { if (e.target === els.modal) closeCodex(); });
   els.modalTabs.addEventListener('click', function (e) {
@@ -2220,6 +2248,7 @@
   window.addEventListener('online', function () { [].slice.call(document.querySelectorAll('img[data-tries]')).forEach(reload); });
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape') {
+      if (!els.zoom.hidden) { closeZoom(); return; }
       if (!els.nameModal.hidden) { els.nameModal.hidden = true; return; }
       if (!els.sheet.hidden) { closeSheet(); return; }
       if (!els.modal.hidden) { closeCodex(); return; }
@@ -2257,6 +2286,42 @@
   window.addEventListener('jaksa:kabar', function (e) { toast(e.detail); }); // dari js/pwa.js
   window.addEventListener('pagehide', persist);
 
+  /* Tombol kembali (Android, browser, aplikasi terpasang) menutup lapisan teratas dulu, lalu pulang ke layar
+   * judul. Baru dari layar judul tombol itu keluar dari game. Setiap lapisan punya satu entri riwayat, dan
+   * entrinya dibuat saat pemain mengetuk, karena browser mengabaikan entri yang muncul tanpa ketukan. */
+  var layers = [
+    [els.zoom, closeZoom],
+    [els.nameModal, function () { els.nameModal.hidden = true; }],
+    [els.sheet, closeSheet],
+    [els.modal, closeCodex],
+    [els.pause, closePause]
+  ];
+  var level = (window.history.state && window.history.state.jaksa) || 0;
+  var quiet = false;
+  function depth() {
+    return layers.filter(function (l) { return l[0] && !l[0].hidden; }).length + (document.body.dataset.screen === 'title' ? 0 : 1);
+  }
+  function stepBack() {
+    for (var i = 0; i < layers.length; i += 1) if (layers[i][0] && !layers[i][0].hidden) { layers[i][1](); return; }
+    persist();
+    goTitle();
+  }
+  function syncHistory() {
+    if (quiet) return;
+    try {
+      while (level < depth()) { window.history.pushState({ jaksa: level + 1 }, ''); level += 1; }
+      if (level > depth()) { quiet = true; var back = depth() - level; level = depth(); window.history.go(back); }
+    } catch (e) { quiet = false; /* riwayat tidak tersedia: tombol kembali memakai perilaku bawaan */ }
+  }
+  window.addEventListener('popstate', function (e) {
+    if (quiet) { quiet = false; syncHistory(); return; }
+    level = (e.state && e.state.jaksa) || 0;
+    while (depth() > level) stepBack();
+  });
+  function syncSoon() { setTimeout(syncHistory, 0); }
+  document.addEventListener('click', syncSoon);
+  document.addEventListener('keydown', syncSoon);
+
   // API kecil untuk uji otomatis.
   window.JaksaVN = {
     state: function () { return state; },
@@ -2277,4 +2342,5 @@
   showScreen('screen-title');
   setupTitle();
   updateSoundButton();
+  syncHistory();
 }());
