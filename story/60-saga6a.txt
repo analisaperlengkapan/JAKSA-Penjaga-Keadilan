@@ -82,7 +82,7 @@ narrator @-: Kamu berdiri memegang vas. Di luar rumah, kalimat di kartu itu hany
 ? {A} Rumah sakit menyimpan rekaman kamera lorong selama tujuh hari. Apa yang kamu lakukan?
 * [10 s+1 t-3 +kartu_bunga] Serahkan kepada Maya: kartu dan rekamannya diamankan secara resmi, dan kamu tidak ikut menanganinya.
 > Wajah di rekaman itu tertutup masker. Yang terlihat jelas hanya tangannya: sebelum pergi, ia meluruskan kartu di antara bunga. Maya memutarnya empat kali. "Pak, Bapak kenal cara orang ini berdiri?" Kamu memintanya menuliskan pertanyaan itu di berita acara, lebih dulu daripada jawabanmu.
-! Jaksa wajib menghindari benturan kepentingan. Ketika keluarga sendiri terkait, penanganannya diserahkan kepada orang lain, dan apa yang kamu ketahui disampaikan sebagai keterangan seperti saksi lain.
+! Jaksa wajib mengundurkan diri dari tugas yang mengandung konflik kepentingan (Peraturan Kejaksaan 4/2024 Pasal 8 huruf f). Ketika keluarga sendiri terkait, penanganannya diserahkan kepada orang lain, dan apa yang kamu ketahui disampaikan sebagai keterangan seperti saksi lain.
 < you: Ini ibu saya, jadi ini tidak boleh menjadi perkara saya. Kamu yang pegang, Maya. Kalau butuh keterangan saya, panggil saya dengan surat.
 * [5 w+1] Biarkan. Ibu sudah menjawab dengan caranya sendiri, dan dokter melarangnya cemas. Tidak semua hal harus menjadi berkas.
 > Pada hari kedelapan rekaman itu terhapus dengan sendirinya. Kartunya disimpan Ibu di dalam kaleng kancing. Kamu pura-pura tidak melihat.

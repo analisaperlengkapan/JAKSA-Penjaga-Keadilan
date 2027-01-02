@@ -301,7 +301,7 @@ suara @telepon: (diam sebentar, lalu tertawa pendek) Pak Plt., saya membaca surv
 ? {A} Bagaimana sikapmu terhadap berkas tiga mahasiswa?
 * [10 w+4 ?b_bahan_peledak +b_tas_ditanam +pemuda_bebas] Kembalikan dengan petunjuk rinci: rekaman CCTV, lelaki berjaket hitam, batch bahan peledak, dan pemeriksaan sembilan belas jam.
 > Penyidik membaca petunjukmu dengan wajah tegang. Dua minggu kemudian, ketiga mahasiswa dilepaskan karena masa penahanan tidak dapat diperpanjang tanpa bukti baru. Fikri keluar dari rutan dan langsung menuju makam Endah.
-! Penuntut umum wajib menilai apakah alat bukti sah dan cukup. Pengakuan yang diperoleh dengan tekanan dan barang bukti yang diragukan perolehannya tidak dapat menjadi dasar penuntutan.
+! Jaksa wajib menolak alat bukti yang patut diduga direkayasa atau diperoleh secara melawan hukum (Peraturan Kejaksaan 4/2024 Pasal 8 huruf k). Pengakuan yang diperoleh dengan tekanan tidak dapat menjadi dasar penuntutan.
 < you: Saya kembalikan dengan petunjuk, Pak. Sembilan nomor. Nomor satu: tolong tanyakan kepada lelaki berjaket hitam itu, tas birunya beli di mana.
 * [6 w+1 +b_tas_ditanam +pemuda_bebas] Kembalikan dengan petunjuk umum bahwa alat bukti belum cukup. Soal rekaman CCTV, simpan dulu untuk dirimu sendiri.
 > Berkas kembali ke penyidik. Prosesnya lebih lama, tetapi akhirnya ketiga mahasiswa dilepaskan. Lelaki berjaket hitam tidak pernah diperiksa.
@@ -310,7 +310,7 @@ suara @telepon: (diam sebentar, lalu tertawa pendek) Pak Plt., saya membaca surv
 < you: Belum. Simpan salinannya di dua tempat.
 * [0 s-8 w-6 END:kambing_hitam] Nyatakan lengkap. Ada tiga pengakuan, tekanan terlalu besar, dan pengadilan bisa menilai sendiri keabsahannya.
 > Tiga mahasiswa dilimpahkan ke pengadilan. Pembunuh Endah tidak pernah dicari. Di suatu tempat, seseorang yang memakai dua jam tangan melihat keduanya, lalu tidur nyenyak.
-! Penuntut umum adalah penyaring terakhir sebelum pengadilan. Melimpahkan perkara yang ia sendiri ragukan karena tekanan adalah pelanggaran berat terhadap keadilan.
+! Penuntut umum adalah penyaring terakhir sebelum pengadilan. Ia wajib bertugas mandiri, terlepas dari kekuasaan lain, tekanan publik, dan media (Peraturan Kejaksaan 4/2024 Pasal 8 huruf d).
 < fikri @rekaman: Pak, saya boleh tidur dulu?
 < narrator: Kamu mematikan rekaman itu sebelum mendengar jawabannya, dan menandatangani surat di bawah lampu yang sama.
 

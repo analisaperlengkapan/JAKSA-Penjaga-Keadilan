@@ -27,7 +27,7 @@ window.VN_DATA = {
   "finalEndings": 9,
   "clues": 200,
   "cast": 180,
-  "words": 222316
+  "words": 222434
  },
  "cast": {
   "ibu": {
@@ -5524,7 +5524,7 @@ window.VN_DATA = {
         "udin_dilindungi"
        ],
        "outcome": "Buku utang masuk berita acara penyitaan. Udin pulang dengan nomor petugas perlindungan di saku dan punggung yang sedikit lebih tegak.",
-       "why": "Buku utang asli adalah surat yang dapat menjadi alat bukti. Saksi yang terancam dapat mengajukan perlindungan kepada LPSK berdasarkan UU 31/2014.",
+       "why": "Buku utang asli adalah surat yang dapat menjadi alat bukti. Saksi yang terancam dapat mengajukan pelindungan kepada LPSK berdasarkan UU 3/2026.",
        "react": [
         {
          "who": "udin",
@@ -5593,7 +5593,7 @@ window.VN_DATA = {
    "focus": "Saksi yang takut, surat sebagai alat bukti, dan perlindungan saksi.",
    "caseNote": "Udin menyerahkan buku utang asli: Darto meminjamkan uang berbunga sepuluh persen seminggu dan menahan barang pedagang yang telat bayar.",
    "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Yuana Wira Jaksa · Kejari Waringin",
-   "fp": "6a6f11c5cb",
+   "fp": "01490bc130",
    "rules": "94d630e7a7",
    "logic": "285ad7ce72"
   },
@@ -5970,8 +5970,8 @@ window.VN_DATA = {
     },
     {
      "who": "dimas",
-     "text": "Kalau dilihat dari daftar syarat, keadilan restoratif bisa: ancaman pidananya di bawah lima tahun, tersangka belum pernah dihukum, kerugiannya kecil.",
-     "bid": "d1d5a3af2a"
+     "text": "Kalau dilihat dari daftar syarat, keadilan restoratif bisa: ancaman pidananya tidak lebih dari lima tahun, tersangka belum pernah dihukum, kerugiannya kecil.",
+     "bid": "372197bc8a"
     },
     {
      "who": "endah",
@@ -6132,7 +6132,7 @@ window.VN_DATA = {
    "puzzle": "Layakkah perkara ini \"didamaikan\", atau sejak awal ia bukan pencurian?",
    "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Yuana Wira Jaksa · Kejari Waringin",
    "next": 1105,
-   "fp": "154f58436f",
+   "fp": "4b1eb5beaa",
    "rules": "3a7863aa91",
    "logic": "c7074cf4d1"
   },
@@ -12108,7 +12108,7 @@ window.VN_DATA = {
         "mira_mengaku"
        ],
        "outcome": "Mira membaca pernyataannya tiga kali sebelum menandatangani. Hadi masih tersenyum, sampai matanya tiba di angka pemulihan kerugian yang kamu minta.",
-       "why": "Pengakuan bersalah dalam KUHAP 2025 diawasi hakim dan dapat menyederhanakan pemeriksaan. Ia tidak menghapus pertanggungjawaban, dan kepentingan korban tetap harus dipenuhi.",
+       "why": "Pengakuan bersalah (Pasal 78 KUHAP) terbuka bagi orang yang baru pertama kali melakukan tindak pidana, dengan ancaman yang dibatasi undang-undang, dan bersedia mengganti kerugian. Perjanjiannya tertulis dan disetujui hakim. Ia tidak menghapus pertanggungjawaban.",
        "react": [
         {
          "who": "you",
@@ -12305,7 +12305,7 @@ window.VN_DATA = {
    "caseNote": "Mira bersedia mengakui perannya dan bersaksi terhadap Rio. KUHAP 2025 mengenal mekanisme pengakuan bersalah di bawah pengawasan hakim, tetapi itu bukan barter untuk membebaskan pelaku.",
    "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Muda Wira Jaksa · Kejari Waringin",
    "next": 1307,
-   "fp": "cd1aeb75b7",
+   "fp": "0863d35276",
    "rules": "108ba72c8c",
    "logic": "e772678b0f"
   },
@@ -14809,7 +14809,7 @@ window.VN_DATA = {
         "tono_jc"
        ],
        "outcome": "Tono menandatangani berita acara keterangan setebal empat puluh halaman. Tetapi ketika ditanya siapa \"Pak W\", ia berhenti di nama itu. \"Kalau saya sebut, anak saya yang bayar.\"",
-       "why": "Saksi pelaku yang bekerja sama dapat memperoleh penanganan khusus dan pertimbangan keringanan pidana menurut UU Perlindungan Saksi dan Korban. Jaksa tidak boleh menjanjikan putusan.",
+       "why": "Saksi pelaku yang bekerja sama dapat memperoleh penanganan khusus dan pertimbangan keringanan pidana menurut UU Pelindungan Saksi dan Korban (UU 3/2026). Jaksa tidak boleh menjanjikan putusan.",
        "react": [
         {
          "who": "you",
@@ -14888,7 +14888,7 @@ window.VN_DATA = {
    "caseNote": "Penggeledahan rumah Tono menemukan buku kas kedua. Tono menawarkan diri menjadi saksi pelaku yang bekerja sama dan menyebut nama Seno serta \"Pak W\".",
    "echelon": "Jaksa Fungsional Seksi Tindak Pidana Khusus · Muda Wira Jaksa · Kejari Waringin",
    "next": 1407,
-   "fp": "4eb285f1ac",
+   "fp": "3c4f4b7be0",
    "rules": "a9863b95d2",
    "logic": "9c8cbdb9ec"
   },
@@ -18982,7 +18982,7 @@ window.VN_DATA = {
         "tolak_wakaf"
        ],
        "outcome": "Darsa tersenyum tipis. \"Pak Kasi tidak percaya niat baik.\" \"Saya percaya prosedur, Pak Haji.\"",
-       "why": "Pemberian dari pihak berperkara, termasuk dalam bentuk sumbangan untuk kantor, dapat menjadi gratifikasi atau suap dan wajib ditolak.",
+       "why": "Pemberian dari pihak berperkara, termasuk dalam bentuk sumbangan untuk kantor, dapat menjadi gratifikasi atau suap. Jaksa dilarang menerimanya (Peraturan Kejaksaan 4/2024 Pasal 7 huruf c).",
        "react": [
         {
          "who": "you",
@@ -19200,7 +19200,7 @@ window.VN_DATA = {
    },
    "echelon": "Kepala Seksi Tindak Pidana Khusus · Madya Wira Jaksa · Kejari Tanjung Sela",
    "next": 2105,
-   "fp": "347f873f2e",
+   "fp": "18401c37ca",
    "rules": "712686fd1f",
    "logic": "5696e3f7d4"
   },
@@ -19486,7 +19486,7 @@ window.VN_DATA = {
         "cukai_pemasok"
        ],
        "outcome": "Uangnya datang dari sebuah perusahaan pelayaran yang tidak pernah disebut Burhan. Mathilda menuliskan nama itu di kotak korek api, karena cuma itu kertas yang ada di dekatnya. Mak Lela diperiksa ulang sebagai saksi dan pulang sebelum magrib.",
-       "why": "Penghentian penyidikan cukai untuk kepentingan penerimaan negara dilakukan Jaksa Agung atas permintaan Menteri Keuangan, sesudah denda dibayar (Pasal 64 UU Cukai sebagaimana diubah UU 7/2021 dan PP 54/2023). Denda tidak boleh menjadi cara menutup asal-usul barangnya.",
+       "why": "Sesudah denda empat kali nilai cukai dibayar, penyidikan dapat dihentikan Jaksa Agung atau pejabat yang ditunjuknya, termasuk Kajari dengan persetujuan Jaksa Agung (Pasal 64 UU Cukai; Peraturan Kejaksaan 5/2024). Permintaan itu ditolak bila ada kepentingan hukum yang lebih besar, misalnya indikasi kerugian negara yang lebih besar.",
        "react": [
         {
          "who": "you",
@@ -19740,7 +19740,7 @@ window.VN_DATA = {
    "caseNote": "Penyidik Bea dan Cukai menangkap dua orang dengan delapan ratus ribu batang rokok polos tanpa pita cukai: seorang distributor dan seorang pemilik warung. Keduanya dikenai sangkaan yang sama.",
    "echelon": "Kepala Seksi Tindak Pidana Khusus · Madya Wira Jaksa · Kejari Tanjung Sela",
    "next": 2201,
-   "fp": "17685e081a",
+   "fp": "453a037866",
    "rules": "df26ee1b82",
    "logic": "ae74b13348"
   },
@@ -23183,7 +23183,7 @@ window.VN_DATA = {
         "berkas_ditahan"
        ],
        "outcome": "Penolakanmu dicatat sebagai pembangkangan. Berkas tetap diambil, kali ini oleh petugas yang datang tanpa pemberitahuan.",
-       "why": "Keberatan atas perintah pimpinan disampaikan melalui jalur resmi, bukan dengan menahan berkas.",
+       "why": "Keberatan atas perintah pimpinan disampaikan melalui jalur resmi, bukan dengan menahan berkas. Yang wajib ditolak adalah perintah yang bertentangan dengan peraturan atau kode perilaku (Peraturan Kejaksaan 4/2024 Pasal 8 huruf e).",
        "react": [
         {
          "who": "endah",
@@ -23225,7 +23225,7 @@ window.VN_DATA = {
    "caseNote": "Wibisono mengeluh sakit jantung dan meminta dirawat di rumah sakit swasta. Lalu ia menawarkan \"brankas kedua\" berisi bukti pemesan Jaringan Tunas, asal kamu membawanya sendiri ke rumahnya malam ini.",
    "echelon": "Kepala Seksi Tindak Pidana Khusus · Sena Wira Jaksa · Kejari Tanjung Sela",
    "next": 2308,
-   "fp": "034931f2f9",
+   "fp": "d27ca418c3",
    "rules": "d2789d753a",
    "logic": "8e02676e42"
   },
@@ -27451,7 +27451,7 @@ window.VN_DATA = {
         ]
        },
        "outcome": "Putusan hakim satu halaman: Mbah Darmi terbukti memungut brondolan, dan hakim tidak menjatuhkan pidana. Mbah Darmi mencium tangan Fadli, lalu tanganmu. Sore itu Ningsih masuk ruanganmu membawa peta yang penuh titik merah.",
-       "why": "Penghentian penuntutan berdasarkan keadilan restoratif membutuhkan perdamaian dengan korban. Bila korban menolak, KUHP baru masih memberi jalan: hakim dapat tidak menjatuhkan pidana dengan mempertimbangkan ringannya perbuatan, keadaan pribadi pelaku, dan keadaan saat perbuatan terjadi. Penuntut umum dapat memintanya dalam tuntutan.",
+       "why": "Penghentian penuntutan berdasarkan keadilan restoratif membutuhkan perdamaian dengan korban. Bila korban menolak, KUHP baru masih memberi jalan: hakim dapat tidak menjatuhkan pidana dengan mempertimbangkan ringannya perbuatan, keadaan pribadi pelaku, dan keadaan saat perbuatan terjadi (Pasal 54 ayat (2) KUHP). Menurut Perma 3/2026, tindak pidana yang hanya diancam denda ringan termasuk ukuran ringannya perbuatan.",
        "react": [
         {
          "who": "fadli",
@@ -27585,7 +27585,7 @@ window.VN_DATA = {
    "puzzle": "Apakah pasal yang disangkakan cocok dengan tempat kejadian dan nilai barangnya?",
    "echelon": "Kepala Kejaksaan Negeri · Adi Wira Jaksa · Kejari Bukit Kemuning",
    "next": 2509,
-   "fp": "1ce0052875",
+   "fp": "6b631737b2",
    "rules": "e720030b51",
    "logic": "1a33c9d7f5"
   },
@@ -28522,7 +28522,7 @@ window.VN_DATA = {
        "satya": 1,
        "tactic": "Akui, lalu balas",
        "outcome": "Ibu itu memikirkannya sambil berdiri. Lalu ia menyebut satu hari, satu jam, dan warna satu truk. Syahrial meletakkan mikrofonnya untuk pertama kali.",
-       "why": "Saksi dan pelapor berhak atas perlindungan menurut UU Perlindungan Saksi dan Korban, dan keterangan pelaku yang membantu mengungkap perkara dapat menjadi hal yang meringankan. Mengatakan batasnya membuat janjinya bisa dipercaya.",
+       "why": "Saksi dan pelapor berhak atas pelindungan menurut UU Pelindungan Saksi dan Korban (UU 3/2026), dan keterangan pelaku yang membantu mengungkap perkara dapat menjadi hal yang meringankan. Mengatakan batasnya membuat janjinya bisa dipercaya.",
        "react": [
         {
          "who": "you",
@@ -28749,7 +28749,7 @@ window.VN_DATA = {
    },
    "echelon": "Kepala Kejaksaan Negeri · Adi Wira Jaksa · Kejari Bukit Kemuning",
    "next": 2503,
-   "fp": "308b11321e",
+   "fp": "4e382b5ecb",
    "rules": "4af4a67eaf",
    "logic": "538f7b8e66"
   },
@@ -30377,7 +30377,7 @@ window.VN_DATA = {
        "points": 1,
        "satya": -3,
        "outcome": "Lentera Waringin menerbitkan \"Uji Coba di Bukit Kemuning\" tiga hari kemudian. PKDD mengganti nama dalam seminggu, dan server mereka sudah kosong sebelum ada yang sempat meminta.",
-       "why": "Membocorkan berkas perkara kepada media melanggar kewajiban kerahasiaan dan sering membuat pihak yang diselidiki sempat menghilangkan bukti.",
+       "why": "Membocorkan berkas perkara kepada media melanggar kewajiban menyimpan rahasia profesi (Peraturan Kejaksaan 4/2024 Pasal 6 huruf e) dan sering membuat pihak yang diselidiki sempat menghilangkan bukti.",
        "react": [
         {
          "who": "nadia",
@@ -30486,7 +30486,7 @@ window.VN_DATA = {
    "focus": "Kepala Kejari dan perkara yang melampaui wilayahnya: pelaporan berjenjang, perlindungan data pribadi, dan pilihan karier.",
    "caseNote": "Pilkada usai, dan sengketanya belum. Lembaga di balik \"uji coba Kemuning\" berkantor di ibu kota, di luar wilayah hukummu. Lalu Endah Larasati menelepon.",
    "echelon": "Kepala Kejaksaan Negeri · Adi Wira Jaksa · Kejari Bukit Kemuning",
-   "fp": "c7e91afda6",
+   "fp": "a4cb47cdae",
    "rules": "e913db7f2c",
    "logic": "e31ff08791"
   },
@@ -33602,7 +33602,7 @@ window.VN_DATA = {
        "satya": -9,
        "end": "tenda_kosong",
        "outcome": "Penyelidikan dihentikan \"sementara\". Sementara itu menjadi selamanya. Tujuh anak di posko Lembah Hijau tidak pernah mendapatkan namanya di berkas siapa pun.",
-       "why": "Menghentikan perkara karena tekanan politik melanggar independensi kejaksaan dan mengkhianati korban.",
+       "why": "Menghentikan perkara karena tekanan politik melanggar kewajiban jaksa untuk mandiri (Peraturan Kejaksaan 4/2024 Pasal 8 huruf d) dan mengkhianati korban.",
        "react": [
         {
          "who": "gubernur",
@@ -33638,7 +33638,7 @@ window.VN_DATA = {
    "caseNote": "Yayasan Kasih Bunda Nusantara ditunjuk melalui keputusan Gubernur sebagai mitra penyalur. Pengadaannya dikerjakan CV Tunas Logistik. Ketua yayasan, Ny. Melinda Atmaja, dipanggil sebagai saksi.",
    "echelon": "Asisten Tindak Pidana Khusus · Nindya Wira Jaksa · Kejati Nusa Karya",
    "next": 3207,
-   "fp": "bf4b407c4c",
+   "fp": "0864254f2a",
    "rules": "a3bc4bf7b4",
    "logic": "9dae8d94bc"
   },
@@ -38831,7 +38831,7 @@ window.VN_DATA = {
         ]
        },
        "outcome": "Penyidik membaca petunjukmu dengan wajah tegang. Dua minggu kemudian, ketiga mahasiswa dilepaskan karena masa penahanan tidak dapat diperpanjang tanpa bukti baru. Fikri keluar dari rutan dan langsung menuju makam Endah.",
-       "why": "Penuntut umum wajib menilai apakah alat bukti sah dan cukup. Pengakuan yang diperoleh dengan tekanan dan barang bukti yang diragukan perolehannya tidak dapat menjadi dasar penuntutan.",
+       "why": "Jaksa wajib menolak alat bukti yang patut diduga direkayasa atau diperoleh secara melawan hukum (Peraturan Kejaksaan 4/2024 Pasal 8 huruf k). Pengakuan yang diperoleh dengan tekanan tidak dapat menjadi dasar penuntutan.",
        "react": [
         {
          "who": "you",
@@ -38872,7 +38872,7 @@ window.VN_DATA = {
        "wicaksana": -6,
        "end": "kambing_hitam",
        "outcome": "Tiga mahasiswa dilimpahkan ke pengadilan. Pembunuh Endah tidak pernah dicari. Di suatu tempat, seseorang yang memakai dua jam tangan melihat keduanya, lalu tidur nyenyak.",
-       "why": "Penuntut umum adalah penyaring terakhir sebelum pengadilan. Melimpahkan perkara yang ia sendiri ragukan karena tekanan adalah pelanggaran berat terhadap keadilan.",
+       "why": "Penuntut umum adalah penyaring terakhir sebelum pengadilan. Ia wajib bertugas mandiri, terlepas dari kekuasaan lain, tekanan publik, dan media (Peraturan Kejaksaan 4/2024 Pasal 8 huruf d).",
        "react": [
         {
          "who": "fikri",
@@ -38901,7 +38901,7 @@ window.VN_DATA = {
    "caseNote": "Berkas tiga mahasiswa dikirim penyidik dengan tekanan dari banyak pihak agar segera dinyatakan lengkap. Bukti utama: pengakuan dan tas bahan peledak di kamar kos Fikri.",
    "puzzle": "Kapan tas itu masuk ke kamar Fikri?",
    "next": 3305,
-   "fp": "a6adb23b1e",
+   "fp": "fb8bed4db7",
    "rules": "0ca42ebbac",
    "logic": "590ff663b6"
   },
@@ -42286,7 +42286,7 @@ window.VN_DATA = {
         "b_dompet_kripto"
        ],
        "outcome": "Koinara membekukan akun dalam dua jam. Pengadilan memberi izin penyitaan dalam tiga hari. Isinya dipindahkan ke dompet penyimpanan Badan Pemulihan Aset, dengan kunci yang dibagi tiga orang. Sari memegang sepotong. Untuk pertama kalinya, nama \"Saint Corvin\" tercatat dalam berkas perkara Kejati Nusa Karya, dengan alamat dompet dan nomor akun.",
-       "why": "Pengawasan pedagang aset kripto beralih dari Bappebti ke OJK sejak Januari 2025 (UU 4/2023 dan POJK 27/2024). PPATK dapat menghentikan sementara transaksi yang diduga hasil tindak pidana, dan penyitaan tetap memerlukan izin pengadilan. Penyidik menyitanya untuk pembuktian; penyimpanan dan pengelolaannya diserahkan kepada bidang pemulihan aset.",
+       "why": "Pengawasan pedagang aset kripto beralih dari Bappebti ke OJK sejak Januari 2025 (UU 4/2023 dan perubahannya, serta POJK 27/2024). PPATK dapat menghentikan sementara transaksi yang diduga hasil tindak pidana, dan penyitaan tetap memerlukan izin pengadilan. Penyidik menyitanya untuk pembuktian; penyimpanan dan pengelolaannya diserahkan kepada bidang pemulihan aset.",
        "react": [
         {
          "who": "you",
@@ -42370,7 +42370,7 @@ window.VN_DATA = {
    "puzzle": "Setoran masuk setiap Jumat pukul 02.00. Ke mana keluarnya, dan atas nama siapa akunnya dibuka?",
    "echelon": "Kepala Kejaksaan Tinggi · Muda Pati Jaksa · Kejati Nusa Karya",
    "next": 3505,
-   "fp": "51aacfc313",
+   "fp": "1f0f1ea536",
    "rules": "79dd59ecc6",
    "logic": "3a39e8a4ea"
   },
@@ -45410,7 +45410,7 @@ window.VN_DATA = {
         "auditor_dilindungi"
        ],
        "outcome": "Ia berpikir semalam. Paginya ia datang sendiri, membawa delapan halaman yang dulu ia cetak dua kali. \"Saya lebih takut pada orang yang bilang semuanya aman,\" katanya kepada Maya.",
-       "why": "Pelindungan identitas dan keamanan saksi diatur UU 31/2014 dan dimintakan kepada LPSK. Saksi yang tahu batas pelindungannya lebih kuat daripada saksi yang dijanjikan semuanya.",
+       "why": "Pelindungan identitas dan keamanan saksi diatur UU 3/2026 dan dimintakan kepada LPSK. Saksi yang tahu batas pelindungannya lebih kuat daripada saksi yang dijanjikan semuanya.",
        "react": [
         {
          "who": "you",
@@ -45455,7 +45455,7 @@ window.VN_DATA = {
    "puzzle": "Berapa harga sebuah paragraf?",
    "echelon": "Direktur Penyidikan · Madya Pati Jaksa · Kejaksaan Agung",
    "next": 4504,
-   "fp": "99cd04cf61",
+   "fp": "89007ef7df",
    "rules": "b6f46edc8a",
    "logic": "b8670d136c"
   },
@@ -57561,7 +57561,7 @@ window.VN_DATA = {
         "kartu_bunga"
        ],
        "outcome": "Wajah di rekaman itu tertutup masker. Yang terlihat jelas hanya tangannya: sebelum pergi, ia meluruskan kartu di antara bunga. Maya memutarnya empat kali. \"Pak, Bapak kenal cara orang ini berdiri?\" Kamu memintanya menuliskan pertanyaan itu di berita acara, lebih dulu daripada jawabanmu.",
-       "why": "Jaksa wajib menghindari benturan kepentingan. Ketika keluarga sendiri terkait, penanganannya diserahkan kepada orang lain, dan apa yang kamu ketahui disampaikan sebagai keterangan seperti saksi lain.",
+       "why": "Jaksa wajib mengundurkan diri dari tugas yang mengandung konflik kepentingan (Peraturan Kejaksaan 4/2024 Pasal 8 huruf f). Ketika keluarga sendiri terkait, penanganannya diserahkan kepada orang lain, dan apa yang kamu ketahui disampaikan sebagai keterangan seperti saksi lain.",
        "react": [
         {
          "who": "you",
@@ -57684,7 +57684,7 @@ window.VN_DATA = {
    "caseNote": "Ibumu dirawat di RSUD Rengasgede setelah jatuh di depan mesin jahitnya. Rapat di Istana tinggal beberapa hari lagi, dan di mejamu ada empat puluh satu surat yang menunggu tanda tangan.",
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 6101,
-   "fp": "fb0cf53dd6",
+   "fp": "540d8357b1",
    "rules": "cb6cde88e4",
    "logic": "a4e67f6ddb"
   },
@@ -64260,7 +64260,7 @@ window.VN_DATA = {
         "b_lumen_kode"
        ],
        "outcome": "Bagas menatap kopinya lama. \"Bapak satu-satunya orang dewasa yang pernah minta maaf duluan ke saya.\" Ia pulang ke Indonesia dua minggu kemudian, dengan satu diska berisi berkas kerjanya sendiri dan surat pengunduran diri dari LUMEN.",
-       "why": "Saksi dapat menyerahkan dokumen yang ia kuasai secara sah dengan sukarela. Perlindungan saksi dan pelapor tersedia menurut UU 31/2014.",
+       "why": "Saksi dapat menyerahkan dokumen yang ia kuasai secara sah dengan sukarela. Pelindungan saksi dan pelapor tersedia menurut UU 3/2026.",
        "react": [
         {
          "who": "you",
@@ -64332,7 +64332,7 @@ window.VN_DATA = {
    "focus": "Kesempatan kedua, kesaksian sukarela, dan perbedaan antara pelapor dan peretas bayaran.",
    "caseNote": "Bagas, kini tiga puluh sembilan tahun, bekerja untuk tim teknis LUMEN di Saint Corvin. Ia tidak menyangka orang yang ia tawari data adalah kamu.",
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
-   "fp": "c1b74e6937",
+   "fp": "2ab7526080",
    "rules": "536ec4caa4",
    "logic": "3acf3037c5"
   },
@@ -73209,7 +73209,7 @@ window.VN_DATA = {
         ]
        },
        "outcome": "Endah memejamkan mata sebentar, seperti penguji yang akhirnya boleh berhenti menguji. \"Tim independen. Bagus. Aku dulu tidak akan melakukannya.\" Maya memimpin tim penuntut. Kamu menandatangani berita acara penyerahan kunci, lalu pulang dan tidur sebelas jam.",
-       "why": "Jaksa yang memiliki hubungan pribadi dengan terdakwa wajib menghindari konflik kepentingan. Akses ke data dan aset hasil kejahatan hanya dipakai melalui proses hukum yang sah.",
+       "why": "Jaksa yang memiliki hubungan pribadi dengan terdakwa wajib mengundurkan diri dari penanganan perkaranya (Peraturan Kejaksaan 4/2024 Pasal 8 huruf f). Akses ke data dan aset hasil kejahatan hanya dipakai melalui proses hukum yang sah.",
        "react": [
         {
          "who": "you",
@@ -73331,7 +73331,7 @@ window.VN_DATA = {
    "caseNote": "Konvensi telah usai. Perkara bom Simpang Lima, infus Presiden, dan jaringan Weaver Trust memasuki tahap penuntutan.",
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 7405,
-   "fp": "d27c7594d9",
+   "fp": "698c4f2a3f",
    "rules": "792de08298",
    "logic": "86f61ce2e4"
   },
@@ -80593,7 +80593,7 @@ window.VN_DATA = {
    "title": "Jaksa Agung Republik Indonesia",
    "level": "Pejabat negara",
    "pangkat": "Adhyaksa Utama",
-   "duty": "Penuntut umum tertinggi dan pengacara negara tertinggi: menetapkan serta mengendalikan kebijakan penegakan hukum, mengesampingkan perkara demi kepentingan umum, mengajukan kasasi demi kepentingan hukum, mengoordinasikan penanganan perkara tertentu, dan memimpin kerja sama hukum internasional Kejaksaan. Diangkat dan diberhentikan oleh Presiden.",
+   "duty": "Penuntut umum tertinggi dan pengacara negara: menetapkan serta mengendalikan kebijakan penegakan hukum, mengesampingkan perkara demi kepentingan umum, mengajukan kasasi demi kepentingan hukum, mengoordinasikan penanganan perkara tertentu, dan memimpin kerja sama hukum internasional Kejaksaan. Diangkat dan diberhentikan oleh Presiden.",
    "basis": "UU Kejaksaan Pasal 18, Pasal 19, dan Pasal 35 ayat (1); PP 46/2026 Pasal 18"
   }
  ],
@@ -84100,12 +84100,12 @@ window.VN_DATA = {
   },
   {
    "term": "Pengakuan bersalah",
-   "def": "Mekanisme dalam KUHAP 2025 ketika terdakwa mengakui perbuatannya dan pemeriksaan disederhanakan di bawah pengawasan hakim. Bukan barter kebebasan.",
+   "def": "Mekanisme dalam KUHAP 2025 (Pasal 78) ketika terdakwa mengakui perbuatannya dan pemeriksaan disederhanakan. Syaratnya antara lain baru pertama kali melakukan tindak pidana, ancaman pidananya masih dalam batas yang ditentukan undang-undang, serta bersedia mengganti kerugian. Perjanjiannya tertulis dan disetujui hakim. Bukan barter kebebasan.",
    "from": 1304
   },
   {
    "term": "Perjanjian penundaan penuntutan",
-   "def": "Mekanisme KUHAP 2025 khusus terdakwa korporasi: penuntutan ditunda dengan syarat pemulihan kerugian dan perbaikan kepatuhan, diawasi hakim; bila syarat dilanggar, penuntutan dilanjutkan.",
+   "def": "Mekanisme KUHAP 2025 khusus terdakwa korporasi: penuntutan ditunda dengan syarat pemulihan kerugian dan perbaikan kepatuhan, disahkan dan diawasi pengadilan; bila syarat dilanggar, penuntutan dilanjutkan.",
    "from": 2205
   },
   {
@@ -84160,7 +84160,7 @@ window.VN_DATA = {
   },
   {
    "term": "Praperadilan",
-   "def": "Mekanisme pengadilan untuk menguji sah tidaknya tindakan upaya paksa seperti penangkapan, penahanan, penyitaan, atau penetapan tersangka.",
+   "def": "Mekanisme pengadilan untuk menguji sah tidaknya tindakan upaya paksa seperti penangkapan, penahanan, penyitaan, atau penetapan tersangka. Selama permohonan yang diajukan lebih dulu belum diputus, pokok perkaranya belum boleh mulai diperiksa. Permohonan yang baru masuk sesudah perkara dilimpahkan tidak menghalangi sidangnya (SEMA 3/2026).",
    "from": 1351
   },
   {
@@ -84190,7 +84190,7 @@ window.VN_DATA = {
   },
   {
    "term": "LPSK",
-   "def": "Lembaga Perlindungan Saksi dan Korban. Memberi perlindungan fisik, hukum, dan pemenuhan hak saksi serta korban (UU 31/2014).",
+   "def": "Lembaga Pelindungan Saksi dan Korban. Lembaga negara yang memberi pelindungan dan hak lain kepada saksi, korban, saksi pelaku, pelapor, informan, dan ahli (UU 3/2026).",
    "from": 1103
   },
   {
@@ -84475,12 +84475,12 @@ window.VN_DATA = {
   },
   {
    "term": "Pencurian ringan",
-   "def": "Pasal 478 KUHP 2023: pencurian yang tidak dilakukan di dalam rumah atau pekarangan tertutup yang ada rumahnya, dengan nilai barang tidak lebih dari Rp500.000. Ancamannya jauh lebih ringan daripada pencurian dengan pemberatan.",
+   "def": "Pasal 478 KUHP 2023: pencurian yang tidak dilakukan di dalam rumah atau pekarangan tertutup yang ada rumahnya, dengan nilai barang tidak lebih dari Rp500.000. Ancamannya hanya denda, tanpa pidana penjara.",
    "from": 2502
   },
   {
    "term": "Pemaafan hakim",
-   "def": "Pasal 54 ayat (2) KUHP 2023: karena ringannya perbuatan, keadaan pribadi pelaku, atau keadaan saat dan sesudah tindak pidana, hakim dapat tidak menjatuhkan pidana atau tindakan dengan mempertimbangkan keadilan dan kemanusiaan.",
+   "def": "Pasal 54 ayat (2) KUHP 2023: karena ringannya perbuatan, keadaan pribadi pelaku, atau keadaan saat dan sesudah tindak pidana, hakim dapat tidak menjatuhkan pidana atau tindakan dengan mempertimbangkan keadilan dan kemanusiaan. Terdakwa tetap dinyatakan bersalah. Ukuran dan pengecualiannya diatur Perma 3/2026: antara lain tidak berlaku bagi korporasi dan orang yang mengulangi tindak pidana.",
    "from": 2502
   },
   {
@@ -84510,7 +84510,7 @@ window.VN_DATA = {
   },
   {
    "term": "Aset kripto dan OJK",
-   "def": "Sejak 10 Januari 2025, pengaturan dan pengawasan perdagangan aset kripto beralih dari Bappebti ke Otoritas Jasa Keuangan (UU 4/2023 dan POJK 27/2024). Pedagang berizin wajib menerapkan prinsip mengenali pengguna.",
+   "def": "Sejak 10 Januari 2025, pengaturan dan pengawasan perdagangan aset kripto beralih dari Bappebti ke Otoritas Jasa Keuangan (UU 4/2023 sebagaimana diubah UU 4/2026, dan POJK 27/2024 jo. POJK 23/2025). Pedagang berizin wajib menerapkan prinsip mengenali pengguna.",
    "from": 3504
   },
   {
@@ -84696,7 +84696,7 @@ window.VN_DATA = {
   {
    "source": "UU 1/2026",
    "title": "Penyesuaian Pidana",
-   "note": "Menyelaraskan ketentuan pidana di luar KUHP dan peraturan daerah dengan Buku I KUHP Nasional.",
+   "note": "Menyelaraskan ketentuan pidana di luar KUHP dan peraturan daerah dengan Buku I KUHP Nasional. Pidana minimum khusus dihapus, kecuali untuk pelanggaran HAM berat, terorisme, korupsi, dan pencucian uang.",
    "from": 3204
   },
   {
@@ -84724,9 +84724,9 @@ window.VN_DATA = {
    "from": 1202
   },
   {
-   "source": "UU 31/2014",
-   "title": "Perlindungan Saksi dan Korban",
-   "note": "Hak saksi dan korban, LPSK, restitusi, dan saksi pelaku yang bekerja sama.",
+   "source": "UU 3/2026",
+   "title": "Pelindungan Saksi dan Korban",
+   "note": "Berlaku 20 Mei 2026, menggantikan UU 13/2006 dan UU 31/2014. Hak saksi, korban, saksi pelaku, pelapor, informan, dan ahli, serta restitusi, kompensasi, dan Dana Abadi Korban.",
    "from": 1103
   },
   {
@@ -84840,7 +84840,7 @@ window.VN_DATA = {
   {
    "source": "Peraturan Kejaksaan 4/2024",
    "title": "Kode Perilaku Jaksa dan Tata Cara Pemeriksaan atas Pelanggaran Kode Perilaku Jaksa",
-   "note": "Kewajiban dan larangan jaksa dalam tugas dan di luar tugas, serta tata cara pemeriksaannya. Menggantikan PER-014/A/JA/11/2012.",
+   "note": "Tiga nilai keutamaan: integritas, profesionalitas, dan kebijaksanaan. Isinya kewajiban dan larangan jaksa dalam tugas dan di luar tugas, misalnya menolak perintah atasan yang bertentangan dengan aturan (Pasal 8 huruf e), serta tata cara pemeriksaannya. Menggantikan PER-014/A/JA/11/2012.",
    "from": 1003
   },
   {
@@ -84874,6 +84874,24 @@ window.VN_DATA = {
    "from": 2501
   },
   {
+   "source": "Perma 3/2026",
+   "title": "Putusan Pemaafan Hakim",
+   "note": "Pelaksanaan Pasal 54 ayat (2) KUHP dan Pasal 246 ayat (4) KUHAP: kapan perbuatan dinilai ringan, keadaan pelaku yang dipertimbangkan, dan perkara yang tidak boleh diberi pemaafan.",
+   "from": 2502
+  },
+  {
+   "source": "SEMA 3/2026",
+   "title": "Praperadilan dan pokok perkara",
+   "note": "Urutan pemeriksaan bila praperadilan dan pelimpahan perkara berjalan bersamaan.",
+   "from": 1351
+  },
+  {
+   "source": "SEMA 1/2026",
+   "title": "Pedoman penerapan KUHP 2023 dan KUHAP 2025",
+   "note": "Petunjuk Mahkamah Agung bagi hakim, antara lain tentang cara memeriksa pengakuan bersalah.",
+   "from": 1304
+  },
+  {
    "source": "UU 22/2022",
    "title": "Pemasyarakatan",
    "note": "Penyelenggaraan lembaga pemasyarakatan, hak dan kewajiban narapidana, serta pengamanan.",
@@ -84886,7 +84904,7 @@ window.VN_DATA = {
    "from": 3502
   },
   {
-   "source": "UU 4/2023 dan POJK 27/2024",
+   "source": "UU 4/2023 sebagaimana diubah UU 4/2026, dan POJK 27/2024 jo. POJK 23/2025",
    "title": "Pengembangan dan Penguatan Sektor Keuangan; Aset Keuangan Digital",
    "note": "Peralihan pengawasan aset kripto dari Bappebti ke OJK, dan kewajiban penyelenggara perdagangan aset kripto.",
    "from": 3504
@@ -84930,7 +84948,7 @@ window.VN_DATA = {
   {
    "source": "UU 11/1995 jo. UU 39/2007 jo. UU 7/2021",
    "title": "Cukai",
-   "note": "Barang kena cukai tanpa pita, sanksi administratif, dan penghentian penyidikan untuk kepentingan penerimaan negara (Pasal 64; tata caranya dalam PP 54/2023).",
+   "note": "Barang kena cukai tanpa pita, sanksi administratif, dan penghentian penyidikan untuk kepentingan penerimaan negara (Pasal 64; tata caranya dalam PP 54/2023 dan Peraturan Kejaksaan 5/2024).",
    "from": 2106
   },
   {

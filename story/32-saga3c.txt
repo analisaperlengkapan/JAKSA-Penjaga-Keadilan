@@ -290,7 +290,7 @@ narrator [?b_dompet_kripto]: Laptop dari gudang Nomor 11 memberi kunci dompet ke
 ? {D} Bagaimana aset kripto itu diamankan?
 * [10 +kripto_dibekukan +b_corvin_custody +b_dompet_kripto] Hentikan transaksinya lewat PPATK, bekukan akunnya lewat permintaan resmi, ajukan izin sita, dan pulihkan nama Ratih.
 > Koinara membekukan akun dalam dua jam. Pengadilan memberi izin penyitaan dalam tiga hari. Isinya dipindahkan ke dompet penyimpanan Badan Pemulihan Aset, dengan kunci yang dibagi tiga orang. Sari memegang sepotong. Untuk pertama kalinya, nama "Saint Corvin" tercatat dalam berkas perkara Kejati Nusa Karya, dengan alamat dompet dan nomor akun.
-! Pengawasan pedagang aset kripto beralih dari Bappebti ke OJK sejak Januari 2025 (UU 4/2023 dan POJK 27/2024). PPATK dapat menghentikan sementara transaksi yang diduga hasil tindak pidana, dan penyitaan tetap memerlukan izin pengadilan. Penyidik menyitanya untuk pembuktian; penyimpanan dan pengelolaannya diserahkan kepada bidang pemulihan aset.
+! Pengawasan pedagang aset kripto beralih dari Bappebti ke OJK sejak Januari 2025 (UU 4/2023 dan perubahannya, serta POJK 27/2024). PPATK dapat menghentikan sementara transaksi yang diduga hasil tindak pidana, dan penyitaan tetap memerlukan izin pengadilan. Penyidik menyitanya untuk pembuktian; penyimpanan dan pengelolaannya diserahkan kepada bidang pemulihan aset.
 < you: Bu Ratih saya telepon sendiri, malam ini, sebelum ia tahu dari orang lain. Permintaan bekunya jalan sekarang.
 < vania: Kami tunggu suratnya, Pak. Tombolnya sudah di bawah jari saya.
 * [5 +kripto_dibekukan] Minta Koinara membekukan akunnya saja. Saint Corvin di luar jangkauan, dan sisa asetnya cukup untuk dakwaan.

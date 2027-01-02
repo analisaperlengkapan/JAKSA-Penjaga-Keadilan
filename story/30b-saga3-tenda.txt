@@ -132,7 +132,7 @@ endah @pesan: Gubernur menelepon saya. Saya bilang perkara berjalan sesuai bukti
 < melinda: Saya sudah pesankan ikan bakar. Bapak tidak alergi, kan?
 * [0 s-9 END:tenda_kosong] Gubernur benar soal stabilitas. Hentikan penyelidikan sampai pemulihan bencana selesai dan warga sudah berumah lagi.
 > Penyelidikan dihentikan "sementara". Sementara itu menjadi selamanya. Tujuh anak di posko Lembah Hijau tidak pernah mendapatkan namanya di berkas siapa pun.
-! Menghentikan perkara karena tekanan politik melanggar independensi kejaksaan dan mengkhianati korban.
+! Menghentikan perkara karena tekanan politik melanggar kewajiban jaksa untuk mandiri (Peraturan Kejaksaan 4/2024 Pasal 8 huruf d) dan mengkhianati korban.
 < gubernur: Saya selalu bilang ke Kajati, Anda ini orang yang bisa melihat gambar besarnya.
 @place Kejati Nusa Karya · Ruang Asisten Tindak Pidana Khusus
 nadia @telepon: Baru saja dari humas provinsi: "Tidak ada pemeriksaan, hanya silaturahmi." Aku kutip itu, atau kutip kamu?

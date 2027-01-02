@@ -317,7 +317,7 @@ narrator: Kamu mencoba berat kunci itu di telapak tangan. Ringan sekali. Seringa
 ? {A} Satu kunci, ribuan rahasia, dan tidak seorang pun yang akan tahu. Kamu apakan kunci itu?
 * [10 s+4 t-2 ?endah_berbalik +mundur_dari_perkara +kunci_diserahkan] Mundur dari perkara Endah karena hubungan pribadi, dan serahkan kunci Weaver Trust kepada tim penyidikan bersama.
 > Endah memejamkan mata sebentar, seperti penguji yang akhirnya boleh berhenti menguji. "Tim independen. Bagus. Aku dulu tidak akan melakukannya." Maya memimpin tim penuntut. Kamu menandatangani berita acara penyerahan kunci, lalu pulang dan tidur sebelas jam.
-! Jaksa yang memiliki hubungan pribadi dengan terdakwa wajib menghindari konflik kepentingan. Akses ke data dan aset hasil kejahatan hanya dipakai melalui proses hukum yang sah.
+! Jaksa yang memiliki hubungan pribadi dengan terdakwa wajib mengundurkan diri dari penanganan perkaranya (Peraturan Kejaksaan 4/2024 Pasal 8 huruf f). Akses ke data dan aset hasil kejahatan hanya dipakai melalui proses hukum yang sah.
 < you: Ibu dulu menuntut orang tanpa menatapnya. Saya tidak akan bisa menuntut Ibu tanpa berhenti menatap. Dua-duanya jaksa yang buruk untuk perkara ini. Maya yang akan maju. Kuncinya dicatat sekarang, dengan saksi, dan saya tidak mau tahu bunyinya kalau diputar.
 * [10 s+4 !endah_berbalik +kunci_diserahkan +endah_dikejar] Serahkan kunci Weaver Trust kepada tim penyidikan bersama, dan ajukan ekstradisi Endah lewat jalur resmi.
 > Kunci itu diserahkan. Dua tahun kemudian, Endah ditangkap di sebuah kota kecil di negara anggota tim penyidikan bersama, sedang mengajar anak-anak membaca. Ia tidak melawan.

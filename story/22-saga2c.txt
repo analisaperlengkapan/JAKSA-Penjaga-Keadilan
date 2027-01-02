@@ -275,7 +275,7 @@ sutan: Soal perdamaian, jawaban kantor pusat tetap tidak, Pak Kajari. Saya cuma 
 ? {H} Perusahaan menolak berdamai. Bagaimana perkara ini diselesaikan?
 * [10 w+3 t+1 ?darmi_pasal_tepat +darmi_dimaafkan ->2551] Minta pemaafan hakim (Pasal 54 ayat (2) KUHP), dan minta Seksi Intelijen memetakan asal empat puluh dua laporan itu.
 > Putusan hakim satu halaman: Mbah Darmi terbukti memungut brondolan, dan hakim tidak menjatuhkan pidana. Mbah Darmi mencium tangan Fadli, lalu tanganmu. Sore itu Ningsih masuk ruanganmu membawa peta yang penuh titik merah.
-! Penghentian penuntutan berdasarkan keadilan restoratif membutuhkan perdamaian dengan korban. Bila korban menolak, KUHP baru masih memberi jalan: hakim dapat tidak menjatuhkan pidana dengan mempertimbangkan ringannya perbuatan, keadaan pribadi pelaku, dan keadaan saat perbuatan terjadi. Penuntut umum dapat memintanya dalam tuntutan.
+! Penghentian penuntutan berdasarkan keadilan restoratif membutuhkan perdamaian dengan korban. Bila korban menolak, KUHP baru masih memberi jalan: hakim dapat tidak menjatuhkan pidana dengan mempertimbangkan ringannya perbuatan, keadaan pribadi pelaku, dan keadaan saat perbuatan terjadi (Pasal 54 ayat (2) KUHP). Menurut Perma 3/2026, tindak pidana yang hanya diancam denda ringan termasuk ukuran ringannya perbuatan.
 < fadli: Saya akan minta hakimnya memaafkan. Dua belas tahun jadi jaksa, Pak, baru sekali ini saya menulis kalimat itu.
 * [7 w+1 +darmi_dimaafkan] Minta pemaafan hakim di sidang. Empat puluh dua laporan lainnya biar ditangani penyidiknya masing-masing.
 > Mbah Darmi dimaafkan. Laporan-laporan lain terus berdatangan ke Polsek, satu per minggu, dari dua desa yang sama.
@@ -501,7 +501,7 @@ rukiah: Yang dibacakan dokter tadi, mungkin anak saya. Suami saya kerja di luban
 < syahrial: (bertepuk tangan paling lama) Direkam, ya. Direkam semua.
 * [10 s+1 #akui] Itu tidak bisa kamu janjikan. Yang bisa: perlindungan sebagai saksi, dan keterangannya dihitung meringankan.
 > Ibu itu memikirkannya sambil berdiri. Lalu ia menyebut satu hari, satu jam, dan warna satu truk. Syahrial meletakkan mikrofonnya untuk pertama kali.
-! Saksi dan pelapor berhak atas perlindungan menurut UU Perlindungan Saksi dan Korban, dan keterangan pelaku yang membantu mengungkap perkara dapat menjadi hal yang meringankan. Mengatakan batasnya membuat janjinya bisa dipercaya.
+! Saksi dan pelapor berhak atas pelindungan menurut UU Pelindungan Saksi dan Korban (UU 3/2026), dan keterangan pelaku yang membantu mengungkap perkara dapat menjadi hal yang meringankan. Mengatakan batasnya membuat janjinya bisa dipercaya.
 < you: Yang bisa saya janjikan cuma ini, Bu. Kalau saya janjikan lebih, Ibu jangan percaya.
 * [5 #hukum] Jelaskan Pasal 158 apa adanya: setiap orang yang menambang tanpa izin dapat dipidana, termasuk suaminya.
 > Ibu itu berterima kasih, karena kamu jujur, dan duduk kembali, karena kamu jujur. Jam pengantaran solar itu ia simpan sendiri.
@@ -870,7 +870,7 @@ endah @telepon: (lama tidak menjawab) Atau dia cuma malas mengetik dua kali.
 < you: Kita tidak punya jangkauannya, Bu.
 * [1 s-3] Kirim semuanya ke Nadia Suryana. Nota resmi bisa mengendap bertahun-tahun, sedangkan berita terbit besok pagi.
 > Lentera Waringin menerbitkan "Uji Coba di Bukit Kemuning" tiga hari kemudian. PKDD mengganti nama dalam seminggu, dan server mereka sudah kosong sebelum ada yang sempat meminta.
-! Membocorkan berkas perkara kepada media melanggar kewajiban kerahasiaan dan sering membuat pihak yang diselidiki sempat menghilangkan bukti.
+! Membocorkan berkas perkara kepada media melanggar kewajiban menyimpan rahasia profesi (Peraturan Kejaksaan 4/2024 Pasal 6 huruf e) dan sering membuat pihak yang diselidiki sempat menghilangkan bukti.
 < nadia @telepon: Kamu yakin? Kalau terbit sekarang, mereka tahu kamu punya apa.
 < you: Terbitkan saja.
 * [6 w+1 baru] Ceritakan semuanya kepada Endah lewat telepon malam ini, dan biarkan ia yang menentukan siapa yang perlu tahu.

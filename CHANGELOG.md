@@ -2,6 +2,30 @@
 
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/).
 
+## [13.1.1] - 2027-01-02
+
+Pembaruan dasar hukum. Alur cerita, pilihan, dan nilainya tidak berubah, dan simpanan lama tetap
+bisa dipakai. Catatan ini bebas bocoran.
+
+### Mengikuti peraturan terbaru
+
+- UU Pelindungan Saksi dan Korban yang dikutip kini UU 3/2026, yang menggantikan UU 13/2006 dan
+  UU 31/2014.
+- Tiga rujukan baru dari Mahkamah Agung: Perma 3/2026 tentang putusan pemaafan hakim, SEMA 1/2026
+  tentang penerapan KUHP dan KUHAP baru, dan SEMA 3/2026 tentang praperadilan dan pokok perkara.
+- Pengawasan aset kripto menyebut perubahannya, yaitu UU 4/2026 dan POJK 23/2025.
+- Penjelasan UU 1/2026 menyebut penghapusan pidana minimum khusus dan empat pengecualiannya.
+
+### Lebih tepat
+
+- Penjelasan di delapan keputusan kini menyebut pasal Kode Perilaku Jaksa yang dipakai
+  (Peraturan Kejaksaan 4/2024), dicocokkan dengan naskah resminya.
+- Syarat pengakuan bersalah, ancaman pencurian ringan, batas ancaman untuk penghentian penuntutan
+  secara restoratif, dan penghentian penyidikan cukai ditulis lebih tepat.
+- Mode klasik tidak lagi memakai nomor pasal KUHP lama untuk pencurian, penipuan, penggelapan, dan
+  penganiayaan.
+- Tangkapan layar hasil uji yang ikut tersimpan di repositori dihapus. Game tidak memakainya.
+
 ## [13.1.0] - 2027-01-02
 
 Tiga bab baru untuk kewenangan Kejaksaan yang sebelumnya hanya disebut, dan foto sendiri untuk setiap
