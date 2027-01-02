@@ -431,8 +431,8 @@
     Object.keys(map).forEach(function (file) { map[file].forEach(function (id) { out[id] = file; }); });
     return out;
   }
-  // Papan nama kosong pada potret tokoh utama: [x, y, lebar, kain?] di bidang 640 x 800.
-  var PLATES = [[/^you-calon$/, [185.3, 575.7, 94.5, true]], [/^you-(2-|3-)?(sipil|toga)$/, null], [/^you-3-psl/, [162.1, 571.5, 85.4]], [/^you-3/, [183.9, 578.3, 90.5]], [/^you/, [185.3, 575.7, 89.4]]];
+  // Papan nama kosong pada potret tokoh utama: [x, y, lebar] di bidang 640 x 800.
+  var PLATES = [[/^you-(2-|3-)?(sipil|toga)$/, null], [/^you-3-psl/, [162.1, 571.5, 85.4]], [/^you-3/, [183.9, 578.3, 90.5]], [/^you/, [185.3, 575.7, 89.4]]];
   // Simpul Pohon Perkara yang namanya berbeda dari kunci tokoh.
   var NODE_FACE = {
     mirah_korban: 'mirah', danakilat: 'danakilat', kobra: 'kobra', merpati: 'merpati', supomo: 'supomo', bupati: 'bupati',

@@ -212,10 +212,14 @@ Dasarnya PER-002/A/JA/04/2018 sebagaimana diubah dengan Peraturan Kejaksaan
 4/2021. Nama pangkat mengikuti PP 46/2026; bentuk lambangnya belum diubah karena
 peraturan pelaksananya belum ditemukan (31 Desember 2026).
 
+Atribut siswa diklat (papan merah, emblem angkatan, topi merah) mengikuti Lampiran
+Keputusan Jaksa Agung Nomor 151 Tahun 2025. Topi hanya disebut di naskah: adegan
+apelnya dimulai sesudah topi dilepas, jadi potretnya tanpa topi.
+
 | Potret | Pangkat dan jabatan | Tanda pangkat |
 | --- | --- | --- |
 | `you-capeg` | calon jaksa di satuan kerja (III/a) | satu balok, tulisan KEJAKSAAN RI |
-| `you-calon` | calon jaksa selama diklat (siswa PPPJ) | papan PPPJ |
+| `you-calon` | calon jaksa selama diklat (siswa PPPJ) | papan merah PPPJ (Keputusan Jaksa Agung 151/2025) |
 | `you` | Yuana Wira Jaksa (III/a) | satu balok |
 | `you-ajun`, `you-kasubsi` | Muda Wira Jaksa (III/b) | dua balok |
 | `you-kasi` | Madya Wira Jaksa (III/c), kepala seksi | tiga balok |

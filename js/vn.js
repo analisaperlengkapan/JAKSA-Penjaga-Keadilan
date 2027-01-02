@@ -252,7 +252,8 @@
   ];
   // Nama pangkat menurut Pasal 17 dan 18 PP 46/2026.
   // Tanda pangkat PDH menurut Lampiran II Peraturan Kejaksaan Nomor 4 Tahun 2021 (hlm. 77-96).
-  // Calon jaksa belum memakai tulisan JAKSA: tandanya tanda Tata Usaha, KEJAKSAAN RI. Tanda siswa hanya selama diklat.
+  // Calon jaksa belum memakai tulisan JAKSA: tandanya tanda Tata Usaha, KEJAKSAAN RI.
+  // Tanda siswa hanya selama diklat, menurut Lampiran Keputusan Jaksa Agung Nomor 151 Tahun 2025 (hlm. 7).
   // Lis merah = tanda pangkat komando: Jaksa Agung, Wakil Jaksa Agung, Kajati, Wakajati, dan Kajari.
   // Pelaksana Tugas tetap memakai tanda pangkat dari jabatan definitifnya.
   var KOMANDO = /^(Kepala Kejaksaan|Wakil Kepala Kejaksaan|Pelaksana Tugas Kepala Kejaksaan Tinggi|Wakil Jaksa Agung|Pelaksana Tugas Jaksa Agung(?! Muda)|Jaksa Agung(?! Muda))/;
@@ -265,7 +266,7 @@
   function badgeLabel(rank) {
     var info = badgeSpec(rank);
     var b = info.spec;
-    if (b.cadet) return 'tanda siswa PPPJ, dasar hitam berlis kuning';
+    if (b.cadet) return 'tanda siswa PPPJ, dasar merah bertulisan kuning';
     var t = b.bars ? b.bars + ' balok kuning' : b.flowers ? b.flowers + ' melati kuning' : b.stars + ' bintang emas bersudut tiga';
     return t + (info.komando ? ', lis merah tanda pangkat komando' : ', lis coklat tua') + (b.office ? ', tulisan KEJAKSAAN RI' : '');
   }
@@ -277,9 +278,10 @@
     var i, n;
     if (s.cadet) {
       return '<span class="pangkat is-siswa"><svg viewBox="0 0 40 56" aria-hidden="true" focusable="false">' +
-        '<path d="M7.6 27.5h24.8" stroke="#f0b51f" stroke-width="1.6"/>' + logo(20, 15.5, 7) +
-        '<text x="20" y="38.5" text-anchor="middle" font-family="Arial Narrow, Arial, sans-serif" font-weight="700" font-size="9" textLength="19" lengthAdjust="spacingAndGlyphs" fill="#f0b51f">PPPJ</text>' +
-        '<text x="20" y="49.5" text-anchor="middle" font-family="Arial Narrow, Arial, sans-serif" font-weight="700" font-size="9" fill="#f0b51f">VIII</text></svg></span>';
+        logo(20, 12.4, 6) + '<g text-anchor="middle" font-family="Arial Narrow, Arial, sans-serif" font-weight="700" fill="#ffcf3f">' +
+        '<text x="20" y="27" font-size="5" textLength="15" lengthAdjust="spacingAndGlyphs">BADIKLAT</text>' +
+        '<text x="20" y="33" font-size="5" textLength="18" lengthAdjust="spacingAndGlyphs">KEJAKSAAN</text>' +
+        '<text x="20" y="48.5" font-size="11" font-style="italic" textLength="21" lengthAdjust="spacingAndGlyphs">PPPJ</text></g></svg></span>';
     }
     if (s.bars) for (i = 0, n = s.bars; i < n; i += 1) body += '<rect x="12" y="' + (29 - (n - 1) * 3.6 + i * 7.2) + '" width="16" height="4.4" rx=".8" fill="#e9bd22" stroke="#fbe38a" stroke-width=".4"/>';
     if (s.flowers) for (i = 0, n = s.flowers; i < n; i += 1) body += flower(20, (n > 2 ? 30.6 : 31) - (n - 1) * 4.7 + i * 9.4, n > 2 ? 4 : 4.7);
@@ -652,7 +654,7 @@
     var name = String(who || state.name || '').toUpperCase();
     if (!p || !name) return '';
     var size = Math.min(p[2] * 0.126, p[2] * 0.87 / (name.length * 0.7));
-    return '<svg class="uniform-name" viewBox="0 0 640 800" aria-hidden="true"><text x="' + p[0] + '" y="' + (p[1] + size * 0.36).toFixed(1) + '" font-size="' + size.toFixed(1) + '" fill="' + (p[3] ? '#e2ba2c' : '#efeee8') + '">' + esc(name) + '</text></svg>';
+    return '<svg class="uniform-name" viewBox="0 0 640 800" aria-hidden="true"><text x="' + p[0] + '" y="' + (p[1] + size * 0.36).toFixed(1) + '" font-size="' + size.toFixed(1) + '" fill="#efeee8">' + esc(name) + '</text></svg>';
   }
   // Tokoh yang tidak hadir secara fisik tampil dalam bingkai berlabel, bukan berdiri di ruangan.
   var VIA = { telepon: 'Telepon', pesan: 'Pesan', surat: 'Surat', surel: 'Surel', layar: 'Layar', rekaman: 'Rekaman', radio: 'Radio' };

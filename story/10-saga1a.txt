@@ -124,7 +124,7 @@ narrator @saptono: Pagi keberangkatanmu ia berdiri di depan mejamu yang sudah ko
 dimas: Saya bawa fotokopi putusan yang seratus dua belas halaman itu. Rangkap kedua. Siapa tahu di sana tidak ada bacaan.
 narrator: Ia tertidur sebelum bus keluar kota. Di kaca jendela yang gelap, balok di pundakmu terpantul dan kelihatan seperti dua.
 
-=== 1001 | Papan Hitam
+=== 1001 | Papan Merah
 @place Badiklat Kejaksaan · Halaman Upacara
 @time Tahun 0 · Bulan ke-8 · 06.30
 @bg school
@@ -132,9 +132,10 @@ narrator: Ia tertidur sebelum bus keluar kota. Di kaca jendela yang gelap, balok
 @jenjang calon
 @prolog Enam bulan di Badiklat
 @focus Saksi yang mencabut keterangan di sidang, dan kejujuran daftar hadir.
-@note PPPJ diselenggarakan Badan Pendidikan dan Pelatihan Kejaksaan. Selama diklat, siswa dilepas dari pekerjaan di satuan kerjanya, tinggal di asrama, dan memakai tanda pangkat siswa.
+@note PPPJ diselenggarakan Badan Pendidikan dan Pelatihan Kejaksaan. Selama diklat, siswa dilepas dari pekerjaan di satuan kerjanya, tinggal di asrama, dan memakai tanda pangkat siswa: dasar merah bertulisan kuning (Keputusan Jaksa Agung 151/2025).
 @puzzle Apa yang harus dilakukan penuntut umum ketika saksinya sendiri berubah pikiran?
-narrator: Di gerbang, balokmu dilepas. Petugas memasukkannya ke kantong plastik kecil berlabel namamu, lalu menyerahkan gantinya: sepasang papan hitam berlis kuning, dengan empat huruf di bawah lambang. PPPJ. Selama enam bulan semua orang di sini sama: siswa.
+narrator: Di gerbang, balokmu dilepas. Petugas memasukkannya ke kantong plastik kecil berlabel namamu, lalu menyerahkan gantinya: sepasang papan merah bertulisan kuning dan sebuah topi yang sama merahnya. Empat huruf di ujung papan itu paling besar. PPPJ. Selama enam bulan semua orang di sini sama: siswa.
+widyaiswara: Topinya dilepas dulu. Saya mau hafal muka kalian, bukan hafal topi.
 widyaiswara: Di kantor, kalian bekerja sambil belajar. Di sini tidak ada pekerjaan. Tidak ada berkas menumpuk, tidak ada atasan yang bisa ditelepon. Yang ada cuma kalian dan yang belum kalian tahu, dan itu banyak sekali.
 widyaiswara: Nama saya Subroto. Saya membaca absen setiap pagi, dan saya jarang salah. Dimas Anggoro!
 dimas: Anggara, Pak.
@@ -380,7 +381,7 @@ narrator [?sumpah_tanya ?sumpah_lapor]: Di tengah kalimat kamu teringat sebuah m
 narrator [?sumpah_akui]: Di kata "kebenaran" wajahmu panas. Rasa malu itu ternyata masih di tempatnya, dan anehnya kamu lega.
 narrator [?sumpah_diam]: Kamu mengucapkannya dengan lancar. Hanya kata "kebenaran" yang terasa lebih panjang dari kata-kata lainnya.
 narrator [?calo_didengar]: Di kata "pemberian", sebuah angka lewat di kepalamu. Dua belas juta. Setengahnya malam ini.
-narrator: Sesudah itu papan hitammu dilepas, dan kantong plastik berlabel namamu dikembalikan. Balokmu masih satu. Golonganmu masih III/a. Yang berganti hanya tulisan di ujungnya: dulu KEJAKSAAN RI, sekarang JAKSA. Pangkatmu kini bernama Yuana Wira Jaksa. Beratnya sama saja dengan enam bulan lalu. Pundakmu tidak setuju.
+narrator: Sesudah itu papan merahmu dilepas, dan kantong plastik berlabel namamu dikembalikan. Balokmu masih satu. Golonganmu masih III/a. Yang berganti hanya tulisan di ujungnya: dulu KEJAKSAAN RI, sekarang JAKSA. Pangkatmu kini bernama Yuana Wira Jaksa. Beratnya sama saja dengan enam bulan lalu. Pundakmu tidak setuju.
 narrator: Lampiran surat keputusan ditempel di papan pengumuman, urut menurut abjad. Dimas ada di urutannya: Kejaksaan Negeri Waringin. Kamu mencari namamu dua kali. Ternyata diketik paling akhir, sesudah huruf Z, seperti ditambahkan belakangan. Waringin juga.
 @place Halaman Aula Pelantikan
 @time Siang

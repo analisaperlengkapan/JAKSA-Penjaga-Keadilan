@@ -1,6 +1,6 @@
 /* Berkas ini dihasilkan oleh scripts/build-story.mjs dari story/*.txt. Jangan diedit langsung. */
 window.VN_DATA = {
- "build": "c3fb5e64b262",
+ "build": "b74a1bebeca2",
  "title": "JAKSA",
  "subtitle": "Penjaga Keadilan",
  "tagline": "Setiap perkara kecil bisa berdiri sendiri, atau menjadi akar dari sesuatu yang jauh lebih besar.",
@@ -20,14 +20,14 @@ window.VN_DATA = {
   "picks": 39,
   "debates": 23,
   "options": 1689,
-  "beats": 5923,
+  "beats": 5924,
   "endings": 79,
   "early": 50,
   "sagaEndings": 20,
   "finalEndings": 9,
   "clues": 200,
   "cast": 180,
-  "words": 222434
+  "words": 222453
  },
  "cast": {
   "ibu": {
@@ -3532,14 +3532,19 @@ window.VN_DATA = {
   },
   {
    "id": 1001,
-   "title": "Papan Hitam",
+   "title": "Papan Merah",
    "act": 1,
    "saga": 1,
    "beats": [
     {
      "who": "narrator",
-     "text": "Di gerbang, balokmu dilepas. Petugas memasukkannya ke kantong plastik kecil berlabel namamu, lalu menyerahkan gantinya: sepasang papan hitam berlis kuning, dengan empat huruf di bawah lambang. PPPJ. Selama enam bulan semua orang di sini sama: siswa.",
-     "bid": "616bbeea6d"
+     "text": "Di gerbang, balokmu dilepas. Petugas memasukkannya ke kantong plastik kecil berlabel namamu, lalu menyerahkan gantinya: sepasang papan merah bertulisan kuning dan sebuah topi yang sama merahnya. Empat huruf di ujung papan itu paling besar. PPPJ. Selama enam bulan semua orang di sini sama: siswa.",
+     "bid": "a107bea44b"
+    },
+    {
+     "who": "widyaiswara",
+     "text": "Topinya dilepas dulu. Saya mau hafal muka kalian, bukan hafal topi.",
+     "bid": "afede594bf"
     },
     {
      "who": "widyaiswara",
@@ -3820,10 +3825,10 @@ window.VN_DATA = {
    "jenjang": "calon",
    "prolog": "Enam bulan di Badiklat",
    "focus": "Saksi yang mencabut keterangan di sidang, dan kejujuran daftar hadir.",
-   "caseNote": "PPPJ diselenggarakan Badan Pendidikan dan Pelatihan Kejaksaan. Selama diklat, siswa dilepas dari pekerjaan di satuan kerjanya, tinggal di asrama, dan memakai tanda pangkat siswa.",
+   "caseNote": "PPPJ diselenggarakan Badan Pendidikan dan Pelatihan Kejaksaan. Selama diklat, siswa dilepas dari pekerjaan di satuan kerjanya, tinggal di asrama, dan memakai tanda pangkat siswa: dasar merah bertulisan kuning (Keputusan Jaksa Agung 151/2025).",
    "puzzle": "Apa yang harus dilakukan penuntut umum ketika saksinya sendiri berubah pikiran?",
    "next": 1004,
-   "fp": "a74d02cc3a",
+   "fp": "c96b103773",
    "rules": "3181de8edd",
    "logic": "b7f1961309"
   },
@@ -4663,10 +4668,10 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
-     "text": "Sesudah itu papan hitammu dilepas, dan kantong plastik berlabel namamu dikembalikan. Balokmu masih satu. Golonganmu masih III/a. Yang berganti hanya tulisan di ujungnya: dulu KEJAKSAAN RI, sekarang JAKSA. Pangkatmu kini bernama Yuana Wira Jaksa. Beratnya sama saja dengan enam bulan lalu. Pundakmu tidak setuju.",
+     "text": "Sesudah itu papan merahmu dilepas, dan kantong plastik berlabel namamu dikembalikan. Balokmu masih satu. Golonganmu masih III/a. Yang berganti hanya tulisan di ujungnya: dulu KEJAKSAAN RI, sekarang JAKSA. Pangkatmu kini bernama Yuana Wira Jaksa. Beratnya sama saja dengan enam bulan lalu. Pundakmu tidak setuju.",
      "place": "Aula Pelantikan",
      "time": "Pukul 08.00",
-     "bid": "e9cc96e4fe"
+     "bid": "d7e6be4412"
     },
     {
      "who": "narrator",
@@ -4751,7 +4756,7 @@ window.VN_DATA = {
    "caseNote": "Calon jaksa yang lulus PPPJ diangkat Jaksa Agung menjadi jaksa dan mengucapkan sumpah sebelum memangku jabatannya. Penempatan pertama mengikuti kebutuhan organisasi, dan sering kali bukan di satuan kerja asalnya.",
    "puzzle": "Berapa harga sebuah penempatan yang dekat dengan rumah?",
    "next": 1101,
-   "fp": "59fafd95a7",
+   "fp": "408689444c",
    "rules": "3e4fd836a9",
    "logic": "926e2ffd7e"
   },
@@ -84235,7 +84240,7 @@ window.VN_DATA = {
   },
   {
    "term": "Lambang pangkat jaksa",
-   "def": "Mengikuti Lampiran II Peraturan Kejaksaan 4/2021: satu sampai tiga balok untuk III/a sampai III/c, satu sampai tiga melati untuk III/d sampai IV/b, dan satu sampai tiga bintang untuk IV/c sampai IV/e. Sebelum disumpah, calon jaksa memakai satu balok dengan tulisan KEJAKSAAN RI; sesudahnya tulisannya JAKSA. Siswa PPPJ memakai tanda hitam berlis kuning selama diklat. Lis merah menandai jabatan komando, seperti Kajari, Kajati, dan Jaksa Agung.",
+   "def": "Mengikuti Lampiran II Peraturan Kejaksaan 4/2021: satu sampai tiga balok untuk III/a sampai III/c, satu sampai tiga melati untuk III/d sampai IV/b, dan satu sampai tiga bintang untuk IV/c sampai IV/e. Sebelum disumpah, calon jaksa memakai satu balok dengan tulisan KEJAKSAAN RI; sesudahnya tulisannya JAKSA. Siswa PPPJ memakai tanda merah bertulisan kuning selama diklat (Keputusan Jaksa Agung 151/2025). Lis merah menandai jabatan komando, seperti Kajari, Kajati, dan Jaksa Agung.",
    "from": 5401
   },
   {
@@ -84865,6 +84870,12 @@ window.VN_DATA = {
    "source": "PER-002/A/JA/04/2018 jo. Peraturan Kejaksaan 13/2020 dan 4/2021",
    "title": "Pakaian Dinas Pegawai Kejaksaan RI",
    "note": "Jenis pakaian dinas, tanda pangkat, tanda jabatan, lencana, dan atribut lain. Lampiran I dan II yang berlaku adalah lampiran Peraturan Kejaksaan 4/2021.",
+   "from": 1101
+  },
+  {
+   "source": "Keputusan Jaksa Agung 151/2025",
+   "title": "Atribut Pakaian Dinas Peserta Pendidikan dan Pelatihan",
+   "note": "Berlaku sejak 15 April 2025. Menetapkan topi, tanda pangkat, emblem, dan tali bahu peserta diklat di Badan Pendidikan dan Pelatihan Kejaksaan, termasuk siswa PPPJ.",
    "from": 1101
   },
   {
