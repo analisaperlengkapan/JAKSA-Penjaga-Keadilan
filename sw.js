@@ -5,7 +5,7 @@
    Daftar di antara tanda BERKAS ditulis oleh scripts/build-pwa.mjs; jangan disunting langsung. */
 'use strict';
 /* BERKAS:mulai */
-const VERSI = '8137bdd9';
+const VERSI = '663757e4';
 const INTI = [
  "classic.html",
  "download.html",
@@ -19,17 +19,17 @@ const INTI = [
  "js/game.js?v=7104726f",
  "js/profile.js?v=7c8a32e1",
  "js/pwa.js?v=d7f9712e",
- "js/vn-data.js?v=e5e59ff2",
- "js/vn-media.js?v=bbd9242b",
- "js/vn-rules.js?v=b50d767c",
+ "js/vn-data.js?v=e96add8a",
+ "js/vn-media.js?v=da41cb9b",
+ "js/vn-rules.js?v=1b358aec",
  "js/vn-save.js?v=88a5fc37",
- "js/vn.js?v=8acec753",
+ "js/vn.js?v=b12fb448",
  "klasik.css?v=040cfb5e",
  "profile.css?v=34fb9f20",
  "pwa.css?v=8820377d",
  "styles.css?v=bfe314a2",
  "unslop.css?v=6eb575f0",
- "vn.css?v=447f12d1"
+ "vn.css?v=e5fc7300"
 ];
 const GAMBAR = {
  "img/bukti/admin-judi.webp": "95292939",
@@ -566,6 +566,7 @@ const GAMBAR = {
  "img/tokoh/dimas-calon.webp": "5dcbcdbf",
  "img/tokoh/dimas-capeg.webp": "23013600",
  "img/tokoh/dimas-gb.webp": "6dfff5df",
+ "img/tokoh/dimas-toga.webp": "a83c2b98",
  "img/tokoh/dimas.webp": "7a534e09",
  "img/tokoh/dodi.webp": "4bd9fc7e",
  "img/tokoh/doklab.webp": "25aadf3f",

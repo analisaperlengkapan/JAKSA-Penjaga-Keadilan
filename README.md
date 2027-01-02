@@ -12,12 +12,12 @@ terungkap ketika kamu sampai di sana.
 > adalah fiksi untuk edukasi. Game ini bukan produk resmi dan tidak berafiliasi
 > dengan Kejaksaan RI.
 
-## Ringkasan (versi 13.1.2)
+## Ringkasan (versi 13.2.0)
 
-- **7 saga**, **37 akta**, **282 bab** (229 bab utama dan 53 cabang)
+- **7 saga**, **37 akta**, **283 bab** (230 bab utama dan 53 cabang)
 - **17 jenjang jabatan**, dimulai dari calon jaksa, dengan mutasi antarsatuan
   kerja
-- **546 keputusan** dengan **1.689 pilihan**, minimal tiga di setiap keputusan kecuali
+- **548 keputusan** dengan **1.699 pilihan**, minimal tiga di setiap keputusan kecuali
   persimpangan karier dan penutup saga, masing-masing dengan akibat dan penjelasan hukum
 - **39 pilihan alat bukti**: dari beberapa benda di meja, mana yang benar-benar
   menjawab apa yang harus dibuktikan
@@ -34,14 +34,16 @@ terungkap ketika kamu sampai di sana.
   sendiri, dengan petunjuk opsional
 - **79 akhir**: 50 akhir cepat, 20 akhir saga, dan 9 akhir final, masing-masing
   sebuah adegan dengan tempat, waktu, dan percakapannya sendiri
-- **200 bukti**, **180 tokoh**, **123 istilah** glosarium, **76 rujukan** hukum
-- Sekitar **222 ribu kata** naskah, ditulis dalam format teks di `story/`
+- **200 bukti**, **180 tokoh**, **125 istilah** glosarium, **84 rujukan** hukum
+- Sekitar **224 ribu kata** naskah, ditulis dalam format teks di `story/`
 - **Adegan yang menanggapi pilihanmu**: tokoh utama ikut bicara, lawan bicaranya
   menjawab, dan banyak bab ditutup kejadian yang menarik ke bab berikutnya
 - **Pilihan lama yang kembali**: hampir setiap keputusan disinggung lagi di bab
   berikutnya, kadang jauh sesudah kamu melupakannya
 - **Satya, Adhi, Wicaksana**: tiga indikator dari doktrin Tri Krama Adhyaksa, profil Trapsila
   Adhyaksa BerAKHLAK, dan predikat akhir menurut cara penilaian kinerja pegawai negeri
+- **Penghargaan dari Jaksa Agung**: tujuh penghargaan resmi yang bisa diraih, dengan syarat
+  yang mengikuti Peraturan Kejaksaan 1/2026
 - **Kembali ke keputusan lama**: pilihan yang keliru bisa diulang dari titik mana
   pun tanpa memulai dari awal
 - **Ilustrasi realistis** satu layar penuh: potret semua tokoh, 121 latar lokasi,
@@ -186,10 +188,10 @@ Halaman unduhan: **`download.html`**
 
 APK yang saat ini tersimpan di repositori:
 
-- Berkas: [`download/JAKSA-Penjaga-Keadilan-v13.1.2.apk`](download/JAKSA-Penjaga-Keadilan-v13.1.2.apk) (± 26 MB)
-- Versi: **13.1.2** (`versionCode 69`), isinya sama dengan versi web
+- Berkas: [`download/JAKSA-Penjaga-Keadilan-v13.2.0.apk`](download/JAKSA-Penjaga-Keadilan-v13.2.0.apk) (± 26 MB)
+- Versi: **13.2.0** (`versionCode 70`), isinya sama dengan versi web
 - Minimum Android: **6.0 (API 23)**
-- SHA-256: lihat [`download/JAKSA-Penjaga-Keadilan-v13.1.2.apk.sha256`](download/JAKSA-Penjaga-Keadilan-v13.1.2.apk.sha256)
+- SHA-256: lihat [`download/JAKSA-Penjaga-Keadilan-v13.2.0.apk.sha256`](download/JAKSA-Penjaga-Keadilan-v13.2.0.apk.sha256)
 
 APK 12.5.0 sampai 12.9.1 bisa langsung diperbarui dengan APK ini. Versi 11 harus dihapus dulu:
 sertifikatnya berbeda sehingga Android menolak pembaruan langsung. Simpanan di
@@ -210,7 +212,7 @@ npm run build:windows
 Hasil build:
 
 ```text
-download/JAKSA-Penjaga-Keadilan-v13.1.2-windows-x64.zip
+download/JAKSA-Penjaga-Keadilan-v13.2.0-windows-x64.zip
 ```
 
 Ekstrak ZIP, lalu jalankan `JAKSA-Penjaga-Keadilan.exe`. Progres permainan disimpan di `localStorage` Electron, dipisahkan per profil pemain. Tautan peraturan eksternal dibuka di browser default.
@@ -329,7 +331,7 @@ teka-teki langsung dari tabelnya (`scripts/check-puzzles.mjs`) dan menjaga agar
 jawaban terbaik tidak bisa ditebak dari panjang teksnya. Perkenalan tokoh juga
 dijaga: nama dan jabatan tidak dijelaskan dua kali, dan "Jaksa Muda" hanya
 dipakai sebagai jenjang jabatan. Pada naskah saat ini
-seluruh 282 bab dan 79 akhir dapat dicapai, dan jalur terbaik dari Saga I sampai
+seluruh 283 bab dan 79 akhir dapat dicapai, dan jalur terbaik dari Saga I sampai
 akhir final bernilai 5220/5220 poin.
 
 ### Tanda tangan rilis

@@ -33,6 +33,7 @@ const data = {
   references: [],
   ranks: [],
   ladder: [],
+  honors: [],
   clues: {},
   nodes: [],
   links: [],
@@ -267,6 +268,13 @@ function parseFile(file) {
         if (!FLAG_RE.test(key)) fail(where, `kunci jenjang tidak sah "${key}"`);
         if (data.ladder.some((l) => l.key === key)) fail(where, `jenjang ganda "${key}"`);
         data.ladder.push({ key, title, level: level || '', pangkat: pangkat || '', duty, basis: basis || '' });
+      } else if (block === 'honors') {
+        const [id, name, why, when, from, at, grade, cond] = parts;
+        if (!cond) { fail(where, 'penghargaan butuh "kunci | nama | alasan | kapan | bab awal | bab diterima | predikat | syarat"'); return; }
+        const h = { id, name, why, when, from: parseInt(from, 10), at: parseInt(at, 10) };
+        if (grade !== '-') h.grade = grade;
+        h.if = compactCond(parseCondString(cond, where));
+        data.honors.push(h);
       } else if (block === 'callbacks') {
         if (setEpiAt(line)) return;
         const beat = parseBeat(line, where);
@@ -284,6 +292,7 @@ function parseFile(file) {
     if (line === '@@REF') { closeAll(); block = 'ref'; return; }
     if (line === '@@CALLBACKS') { closeAll(); block = 'callbacks'; return; }
     if (line === '@@JENJANG') { closeAll(); block = 'ladder'; return; }
+    if (line === '@@PENGHARGAAN') { closeAll(); block = 'honors'; return; }
     if ((m = line.match(/^@@RANK\s+(.+)$/))) {
       const [pct, name, desc] = m[1].split('|').map((s) => s.trim());
       data.ranks.push({ minPct: parseFloat(pct), name, desc });
@@ -692,6 +701,13 @@ function noteUse(cond, where) {
   (cond.count || []).forEach((g) => g.flags.forEach((f) => flagsUsed.set(f, where)));
 }
 data.sagas.forEach((s) => s.flags.forEach((f) => flagsSet.add(f)));
+data.honors.forEach((h) => {
+  const where = `penghargaan ${h.id}`;
+  if (!byId.has(h.from) || !byId.has(h.at)) fail(where, `bab ${h.from} atau ${h.at} tidak ada`);
+  else if (data.chapters.indexOf(byId.get(h.from)) >= data.chapters.indexOf(byId.get(h.at))) fail(where, 'bab awal harus sebelum bab penentu');
+  if (!h.if) fail(where, 'butuh syarat');
+  noteUse(h.if, where);
+});
 const SCENE_KEYS = ['office', 'archive', 'market', 'court', 'night', 'village', 'school', 'harbor', 'smelter', 'hq', 'palace', 'crisis', 'summit', 'server', 'sea', 'detention', 'hospital', 'road', 'foreign', 'agung'];
 
 data.chapters.forEach((ch) => {
@@ -973,6 +989,7 @@ const out = {
   tested: data.tested,
   ranks: data.ranks.sort((a, b) => b.minPct - a.minPct),
   ladder: data.ladder,
+  honors: data.honors,
   clues: data.clues,
   nodes: data.nodes,
   links: data.links,

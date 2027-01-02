@@ -2,6 +2,40 @@
 
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/).
 
+## [13.2.0] - 2027-01-02
+
+Satu bab baru, penghargaan di Rapor, dan dasar hukum dari keputusan Kejaksaan terbaru. Simpanan
+lama tetap bisa dipakai. Catatan ini bebas bocoran.
+
+### Cerita
+
+- Bab sidang baru tentang batas daerah hukum penuntut umum, yaitu surat yang harus ada sebelum
+  jaksa dari daerah lain boleh menuntut (Pasal 67 ayat (3) KUHAP dan Keputusan Jaksa Agung
+  342/2026). Pilihannya disinggung lagi di beberapa bab sesudahnya.
+- Di prolog, nama jabatan calon jaksa mengikuti Keputusan Jaksa Agung 152/2025, dan upacara
+  sumpah kini menyebut lulusan terbaik angkatan.
+
+### Penghargaan
+
+- Tujuh penghargaan dari Jaksa Agung menurut Peraturan Kejaksaan 1/2026. Syaratnya dihitung dari
+  keputusanmu selama satu masa kerja.
+- Kabarnya muncul di kartu bab, dan daftarnya tersimpan di Rapor serta layar akhir. Penghargaan
+  yang belum diraih tidak disebut, supaya ceritanya tidak bocor.
+- Penghargaan dihitung dari jejak keputusan, jadi simpanan lama langsung ikut dinilai, dan hasilnya
+  berubah bila kamu kembali ke keputusan lama.
+
+### Dasar hukum
+
+- Delapan rujukan baru: Peraturan Kejaksaan 1/2026, Keputusan Jaksa Agung 152/2025, 399/2025, dan
+  342/2026, serta Pedoman Jaksa Agung 1/2025, 5/2025, 7/2025, dan 10/2025 (bersama Keputusan
+  Jaksa Agung 1040/2025).
+- Dua istilah glosarium baru, dan lima istilah lama diperbarui.
+
+### Lain-lain
+
+- Potret bertoga baru untuk adegan sidang. Wajah tokohnya tidak berubah.
+- Alat pembuat paket Windows memakai versi pustaka `glob` yang sudah diperbaiki. Isi gamenya sama.
+
 ## [13.1.2] - 2027-01-02
 
 Pembaruan atribut siswa diklat di prolog. Pilihan dan nilainya tidak berubah, dan simpanan lama

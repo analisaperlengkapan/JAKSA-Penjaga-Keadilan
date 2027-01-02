@@ -424,7 +424,9 @@
     ['you', 1206, /Ruang Sidang/, 'you-toga'],
     ['theo', 1206, /Ruang Sidang/, 'theo-toga'],
     ['you', 1306, /Ruang Sidang/, 'you-toga'],
-    ['theo', 1306, /Ruang Sidang/, 'theo-toga']
+    ['theo', 1306, /Ruang Sidang/, 'theo-toga'],
+    ['dimas', 2510, /Ruang Sidang/, 'dimas-toga'],
+    ['theo', 2510, /Ruang Sidang/, 'theo-toga']
   ];
   function wear(map) {
     var out = {};

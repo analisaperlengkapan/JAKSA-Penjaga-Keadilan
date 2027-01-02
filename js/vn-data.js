@@ -1,6 +1,6 @@
 /* Berkas ini dihasilkan oleh scripts/build-story.mjs dari story/*.txt. Jangan diedit langsung. */
 window.VN_DATA = {
- "build": "b74a1bebeca2",
+ "build": "f1fe1a8d1500",
  "title": "JAKSA",
  "subtitle": "Penjaga Keadilan",
  "tagline": "Setiap perkara kecil bisa berdiri sendiri, atau menjadi akar dari sesuatu yang jauh lebih besar.",
@@ -12,22 +12,22 @@ window.VN_DATA = {
  "stats": {
   "sagas": 7,
   "acts": 37,
-  "main": 229,
+  "main": 230,
   "branches": 53,
-  "chapters": 282,
-  "decisions": 546,
+  "chapters": 283,
+  "decisions": 548,
   "puzzles": 26,
   "picks": 39,
   "debates": 23,
-  "options": 1689,
-  "beats": 5924,
+  "options": 1699,
+  "beats": 5973,
   "endings": 79,
   "early": 50,
   "sagaEndings": 20,
   "finalEndings": 9,
   "clues": 200,
   "cast": 180,
-  "words": 222453
+  "words": 224288
  },
  "cast": {
   "ibu": {
@@ -3231,8 +3231,8 @@ window.VN_DATA = {
    "beats": [
     {
      "who": "narrator",
-     "text": "Di pundakmu ada satu balok. Golongan III/a, formasi calon jaksa. Empat belas bulan lalu SK-mu masih bertuliskan CPNS; sekarang kamu sudah disumpah sebagai pegawai negeri, tetapi belum sebagai jaksa.",
-     "bid": "dc3296ac0a"
+     "text": "Di pundakmu ada satu balok. Golongan III/a. Nama jabatan di SK-mu panjang sekali: Penelaah Penuntutan dan Penegakan Hukum. Di kantor tidak ada yang hafal, jadi semua orang menyebutnya calon jaksa. Empat belas bulan lalu kamu masih CPNS; sekarang kamu sudah disumpah sebagai pegawai negeri, tetapi belum sebagai jaksa.",
+     "bid": "7439cc1d95"
     },
     {
      "who": "narrator",
@@ -3526,7 +3526,7 @@ window.VN_DATA = {
    "caseNote": "Bulan keempat belas bekerja sebagai calon jaksa di Kejari Lembah Sari, menunggu panggilan Pendidikan dan Pelatihan Pembentukan Jaksa (PPPJ). Kejari baru memusnahkan barang bukti perkara yang sudah berkekuatan hukum tetap. Berita acara pemusnahannya kurang satu tanda tangan saksi.",
    "puzzle": "Mengapa berita acara pemusnahan membutuhkan tanda tangan orang yang tidak hadir?",
    "next": 1001,
-   "fp": "8f4b23eb5b",
+   "fp": "3bea1421d5",
    "rules": "b5868a1f20",
    "logic": "37dcb2a1e1"
   },
@@ -4675,6 +4675,30 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
+     "text": "Sebelum barisan dibubarkan, satu nama dipanggil maju sendirian: lulusan peringkat kesatu angkatan ini, penerima Penghargaan Adhi Adhyaksa. Kamu ikut mencari orangnya, sampai Dimas mendorong punggungmu.",
+     "if": {
+      "min": {
+       "P": 0.95
+      }
+     },
+     "place": "Aula Pelantikan",
+     "time": "Pukul 08.00",
+     "bid": "13648b3fa1"
+    },
+    {
+     "who": "narrator",
+     "text": "Sebelum barisan dibubarkan, satu nama dipanggil maju sendirian: lulusan peringkat kesatu angkatan ini, penerima Penghargaan Adhi Adhyaksa. Bukan kamu. Kamu bertepuk tangan, dan menghitung di keputusan yang mana selisihnya.",
+     "if": {
+      "max": {
+       "P": 0.9499
+      }
+     },
+     "place": "Aula Pelantikan",
+     "time": "Pukul 08.00",
+     "bid": "76c130d653"
+    },
+    {
+     "who": "narrator",
      "text": "Lampiran surat keputusan ditempel di papan pengumuman, urut menurut abjad. Dimas ada di urutannya: Kejaksaan Negeri Waringin. Kamu mencari namamu dua kali. Ternyata diketik paling akhir, sesudah huruf Z, seperti ditambahkan belakangan. Waringin juga.",
      "place": "Aula Pelantikan",
      "time": "Pukul 08.00",
@@ -4756,7 +4780,7 @@ window.VN_DATA = {
    "caseNote": "Calon jaksa yang lulus PPPJ diangkat Jaksa Agung menjadi jaksa dan mengucapkan sumpah sebelum memangku jabatannya. Penempatan pertama mengikuti kebutuhan organisasi, dan sering kali bukan di satuan kerja asalnya.",
    "puzzle": "Berapa harga sebuah penempatan yang dekat dengan rumah?",
    "next": 1101,
-   "fp": "408689444c",
+   "fp": "8354774d0e",
    "rules": "3e4fd836a9",
    "logic": "926e2ffd7e"
   },
@@ -28753,10 +28777,523 @@ window.VN_DATA = {
     "flag": "warga_yakin"
    },
    "echelon": "Kepala Kejaksaan Negeri · Adi Wira Jaksa · Kejari Bukit Kemuning",
-   "next": 2503,
-   "fp": "4e382b5ecb",
+   "next": 2510,
+   "fp": "e041af3742",
    "rules": "4af4a67eaf",
-   "logic": "538f7b8e66"
+   "logic": "c846b6a539"
+  },
+  {
+   "id": 2510,
+   "title": "Jaksa Pinjaman",
+   "act": 12,
+   "saga": 2,
+   "beats": [
+    {
+     "who": "narrator",
+     "text": "Pilkada menyedot orang seperti kemarau menyedot sumur. Di papan tulis Seksi Tindak Pidana Umum ada enam nama. Yang di Sentra Gakkumdu tidak boleh diganggu, satu cuti melahirkan, satu dipanggil diklat, satu dirawat karena demam berdarah. Yang tersisa Fadli, dan ia sedang bersin.",
+     "show": "fadli",
+     "bid": "f4b542f7be"
+    },
+    {
+     "who": "fadli",
+     "text": "(melipat saputangannya) Sidang kopi koperasi lusa pagi, Pak. Sebelas ton, seratus sembilan puluh petani, terdakwanya bendahara mereka sendiri. Di hari yang sama saya punya empat sidang lain. Kaki saya cuma dua.",
+     "bid": "8ffe329341"
+    },
+    {
+     "who": "ningsih",
+     "text": "Kejari Waringin bersedia meminjamkan satu jaksa. (membuka buku batiknya) Yang mengangkat tangan cuma satu orang. Katanya tidak perlu dijemput. Ia akan mencari kantor yang Kajarinya paling sering lupa makan.",
+     "bid": "e18871c676"
+    },
+    {
+     "who": "narrator",
+     "text": "Ia turun dari bus malam membawa tas toga, kemeja yang kusut di sebelah kiri, dan sekotak martabak yang sudah dingin. Sepuluh tahun lalu kalian naik bus seperti itu berdua, ke Jakarta.",
+     "show": "dimas",
+     "bid": "5d1d671e01"
+    },
+    {
+     "who": "dimas",
+     "text": "Jaksa pinjaman, hadir. (menaruh martabak itu di atas tumpukan disposisi) Anggara, Bu. Pakai a. Saya punya riwayat.",
+     "bid": "e512056a3a"
+    },
+    {
+     "who": "dimas",
+     "text": "(membaca papan nama di mejamu, lama) Kajari. Di bus saya latihan menyebutnya. Masih terdengar seperti orang lain.",
+     "bid": "dbb70c5319"
+    },
+    {
+     "who": "you",
+     "text": "Alya siapa yang jaga?",
+     "bid": "b3c5a46fa2"
+    },
+    {
+     "who": "dimas",
+     "text": "Ibunya, neneknya, dan dua tetangga. Dia yang mengatur jadwalnya. (tertawa) Uang perjalanan dinasnya lumayan. Itu separuh alasan saya mengangkat tangan. Separuhnya lagi sedang duduk di kursi bagus itu.",
+     "bid": "a1bea93d91"
+    },
+    {
+     "who": "fadli",
+     "text": "Berkasnya lengkap, saksinya siap. (pensil merahnya mengetuk satu baris) Ada satu hal, Pak. Pak Dimas jaksa di Waringin. Ruang sidangnya di sini.",
+     "bid": "c743dc13e3"
+    }
+   ],
+   "choices": [
+    {
+     "prompt": "Lusa pukul sembilan Dimas berdiri di depan majelis hakim Bukit Kemuning. Surat apa yang harus ia bawa?",
+     "options": [
+      {
+       "label": "Surat perintah yang diteken dua Kajari, Waringin dan kamu. Dua tanda tangan sudah lebih dari cukup untuk satu perkara kopi.",
+       "points": 3,
+       "flags": [
+        "dimas_perintah"
+       ],
+       "outcome": "Suratnya selesai dalam sepuluh menit. Fadli membacanya dua kali. Pensil merahnya berhenti di atas kata \"menuntut\", tidak mencoret, dan tidak juga pergi.",
+       "why": "Surat perintah membagi tugas di dalam kantor. KUHAP meminta lebih dari itu: penuntut umum yang menuntut di luar daerah hukumnya harus mendapat keputusan pengangkatan sementara dari Jaksa Agung (Pasal 67 ayat (3) UU 20/2025).",
+       "react": [
+        {
+         "who": "you",
+         "text": "Saya teken sekarang, Kajari Waringin meneken lewat surat elektronik. Beres sebelum martabaknya habis.",
+         "bid": "068bb2ef9a"
+        },
+        {
+         "who": "fadli",
+         "text": "Beres, Pak. (masih memegang pensilnya) Mudah-mudahan.",
+         "bid": "56754ef903"
+        }
+       ],
+       "oid": "4f84153d64"
+      },
+      {
+       "label": "Mintakan keputusan pengangkatan sementaranya lewat Kejaksaan Tinggi, khusus untuk perkara ini. Selama belum turun, Fadli yang maju.",
+       "points": 10,
+       "flags": [
+        "dimas_sk"
+       ],
+       "outcome": "Keputusan itu turun malam berikutnya: satu nama, satu perkara, satu daerah hukum. Fadli memasukkannya ke map bening dan menaruhnya paling depan, di atas surat dakwaannya sendiri.",
+       "why": "Penuntut umum yang menuntut di luar daerah hukumnya harus mendapat keputusan pengangkatan sementara dari Jaksa Agung sebagai jaksa di daerah hukum itu (Pasal 67 ayat (3) UU 20/2025). Penandatanganannya didelegasikan kepada para Jaksa Agung Muda dan, untuk perkara tertentu, Kepala Kejaksaan Tinggi. Keputusannya dibuat untuk setiap perkara (Keputusan Jaksa Agung 342/2026).",
+       "react": [
+        {
+         "who": "endah",
+         "text": "Pak Kajati baru saja meneken. Saya berdiri di samping mejanya, supaya tidak tertindih proposal. (membacakan nomornya dua kali) Bilang kepada Dimas, jangan dicatat di telapak tangan.",
+         "via": "telepon",
+         "bid": "d364637b2f"
+        },
+        {
+         "who": "dimas",
+         "text": "(menyembunyikan tangannya) Bagaimana beliau bisa tahu?",
+         "bid": "d85b715e3b"
+        }
+       ],
+       "oid": "22e3adcb15"
+      },
+      {
+       "label": "Tidak perlu surat kalau ia tidak menuntut. Dimas menyiapkan berkas dan saksi dari belakang, Fadli yang maju, sakit atau sehat.",
+       "points": 5,
+       "flags": [
+        "dimas_belakang"
+       ],
+       "outcome": "Fadli minum tiga macam obat dan menulis urutan sidangnya di punggung tangan: lima ruangan, satu suara. Dimas menyusun berkasnya sampai pukul dua pagi, dengan pembatas lima warna.",
+       "why": "Membantu menyiapkan perkara tidak sama dengan menuntut di sidang, jadi jalan ini sah. Tetapi perkaranya kini bergantung pada satu orang yang sedang sakit, padahal undang-undang sudah menyediakan jalan untuk meminjam penuntut umum.",
+       "react": [
+        {
+         "who": "dimas",
+         "text": "Saya jadi pembisik. Karier saya memang selalu dekat dengan panggung.",
+         "bid": "95483e72b8"
+        }
+       ],
+       "oid": "0bb01f662d"
+      },
+      {
+       "label": "Tidak perlu surat apa pun. Jaksa itu satu dan tidak terpisahkan, jadi setiap jaksa boleh menuntut di pengadilan mana pun.",
+       "points": 1,
+       "satya": -1,
+       "outcome": "Kalimat itu terdengar gagah di ruang kerjamu. Fadli menyalinnya di sudut berkas, lalu menambahkan tanda tanya yang kecil sekali.",
+       "why": "Satu dan tidak terpisahkan berarti tindakan seorang jaksa dipertanggungjawabkan sebagai tindakan Kejaksaan. Asas itu tidak menghapus batas daerah hukum, yang justru ditegaskan dalam Pasal 67 UU 20/2025.",
+       "react": [
+        {
+         "who": "dimas",
+         "text": "Saya suka kalimat itu. Kedengarannya seperti saya sudah diangkat di mana-mana.",
+         "bid": "3568e79d15"
+        }
+       ],
+       "oid": "246fd9da8f"
+      }
+     ],
+     "qid": "62c77d7e81"
+    },
+    {
+     "prompt": "Semua orang di ruang sidang memandangmu. Apa yang kamu lakukan?",
+     "options": [
+      {
+       "label": "Mengangguk ke map bening itu. Keputusannya diserahkan kepada majelis, dengan salinan untuk Theo.",
+       "points": 10,
+       "flags": [
+        "kopi_sah"
+       ],
+       "if": {
+        "all": [
+         "dimas_sk"
+        ]
+       },
+       "outcome": "Theo membacanya sambil berdiri, dari kepala surat sampai stempelnya. Satu nama, satu perkara, satu pengadilan. Ia mencocokkan nomor perkaranya dengan jari, hampir kecewa, lalu duduk. Sidang mundur sebelas menit, dan sesudah itu tidak pernah mundur lagi.",
+       "why": "Dengan keputusan pengangkatan sementara, jaksa itu menjadi jaksa di daerah hukum tempat penuntutan dilaksanakan, untuk perkara yang disebut di dalamnya (Pasal 67 ayat (3) UU 20/2025; Keputusan Jaksa Agung 342/2026). Kewenangan dibuktikan dengan surat, bukan dengan seragam.",
+       "react": [
+        {
+         "who": "dimas",
+         "text": "(mengangkat map itu dengan dua tangan) Nomor, tanggal, dan nama saya, Yang Mulia. Dengan a.",
+         "place": "Pengadilan Negeri Bukit Kemuning · Ruang Sidang",
+         "time": "Paginya · 09.00",
+         "bid": "238afe2508"
+        }
+       ],
+       "oid": "9cab2404b5"
+      },
+      {
+       "label": "Menggeleng pelan. Biarkan Theo menghabiskan keberatannya dulu, baru suratnya dikeluarkan di depan semua orang.",
+       "points": 5,
+       "wicaksana": -1,
+       "if": {
+        "all": [
+         "dimas_sk"
+        ]
+       },
+       "outcome": "Theo berbicara dua puluh lima menit tentang daerah hukum, pagar tetangga, dan kerajaan-kerajaan lama. Lalu map itu dibuka. Petani tertawa, dan leher Theo memerah sampai ke biji kopinya. Hakim tidak tertawa. Ia melihat jam.",
+       "why": "Surat yang menentukan kewenangan ditunjukkan begitu ditanyakan. Menyimpannya demi kejutan membuang waktu sidang dan membuat majelis merasa dipermainkan.",
+       "react": [
+        {
+         "who": "theo",
+         "text": "(melonggarkan kerah toganya) Saudara membiarkan saya sampai ke Majapahit.",
+         "place": "Pengadilan Negeri Bukit Kemuning · Ruang Sidang",
+         "time": "Paginya · 09.00",
+         "bid": "9727a5e362"
+        }
+       ],
+       "oid": "e77afd2e83"
+      },
+      {
+       "label": "Berdiri dan minta majelis menolak keberatan itu sekarang juga. Theo jelas hanya mengulur waktu.",
+       "points": 2,
+       "wicaksana": -2,
+       "if": {
+        "all": [
+         "dimas_sk"
+        ]
+       },
+       "outcome": "Hakim ketua menunggu sampai kamu duduk kembali, dan itu butuh waktu lebih lama daripada yang kamu harapkan. Dimas menyerahkan map itu sendiri, tanpa menunggu isyaratmu lagi.",
+       "why": "Terdakwa berhak mempersoalkan kewenangan penuntut umum, dan keberatan yang punya dasar hukum dijawab dengan dasar hukum. Orang di bangku pengunjung tidak ikut berbicara, apa pun jabatannya.",
+       "react": [
+        {
+         "who": "hakim",
+         "text": "Mengulur waktu atau tidak, itu pekerjaan saya yang menilai. Bapak yang di bangku pengunjung, silakan duduk.",
+         "place": "Pengadilan Negeri Bukit Kemuning · Ruang Sidang",
+         "time": "Paginya · 09.00",
+         "bid": "2d76262c60"
+        }
+       ],
+       "oid": "0e1eed780b"
+      },
+      {
+       "label": "Akui suratnya belum ada. Minta waktu sepuluh menit, pakai togamu sendiri, dan teruskan sidangnya sebagai jaksa di daerah hukum ini.",
+       "points": 9,
+       "satya": 1,
+       "wicaksana": 1,
+       "flags": [
+        "kopi_sah",
+        "toga_kajari"
+       ],
+       "if": {
+        "none": [
+         "dimas_sk"
+        ]
+       },
+       "outcome": "Togamu berbau kapur barus. Ningsih mengancingkannya dari belakang sambil berjalan. Kamu membaca dari halaman empat, dan pada menit kesepuluh tanganmu ingat lagi cara membalik berkas dengan satu jari. Theo menutup catatannya. Tidak ada yang bisa ia tanyakan tentang alamatmu.",
+       "why": "Kepala Kejaksaan Negeri adalah jaksa di daerah hukumnya sendiri, jadi ia berwenang menuntut tanpa pengangkatan sementara. Kekurangan yang diakui dan diperbaiki di tempat lebih murah daripada penuntutan yang dipersoalkan sampai putusan.",
+       "react": [
+        {
+         "who": "you",
+         "text": "Penasihat hukum terdakwa benar, Yang Mulia. Suratnya belum ada, dan itu kesalahan saya, bukan kesalahannya. Saya jaksa di daerah hukum ini. Mohon sepuluh menit.",
+         "place": "Pengadilan Negeri Bukit Kemuning · Ruang Sidang",
+         "time": "Paginya · 09.00",
+         "bid": "7f91798d47"
+        }
+       ],
+       "oid": "48ff0b5e5b"
+      },
+      {
+       "label": "Minta sidang ditunda seminggu, sampai keputusan pengangkatan sementaranya keluar.",
+       "points": 5,
+       "if": {
+        "none": [
+         "dimas_sk"
+        ]
+       },
+       "outcome": "Hakim mengabulkannya. Petani melipat karung kosong mereka dan berjalan kembali ke puncak, empat jam. Minggu depannya yang datang tinggal separuh.",
+       "why": "Penundaan menjaga keabsahan penuntutan. Yang membayarnya saksi dan korban, yang harus datang dua kali untuk surat yang seharusnya sudah ada.",
+       "react": [
+        {
+         "who": "hakim",
+         "text": "Seminggu. Dan tolong, Penuntut Umum, suratnya dulu, baru orangnya.",
+         "place": "Pengadilan Negeri Bukit Kemuning · Ruang Sidang",
+         "time": "Paginya · 09.00",
+         "bid": "4b83045643"
+        }
+       ],
+       "oid": "b19808f3db"
+      },
+      {
+       "label": "Berdiri dan jawab dari tempatmu: jaksa itu satu dan tidak terpisahkan, jadi surat seperti itu hanya formalitas.",
+       "points": 1,
+       "satya": -1,
+       "wicaksana": -1,
+       "if": {
+        "none": [
+         "dimas_sk"
+        ]
+       },
+       "outcome": "Hakim ketua bertanya siapa yang berbicara dari bangku pengunjung. Kamu menyebut jabatanmu. Ia mencatatnya, lalu mencatat juga bahwa keberatan penasihat hukum diterima. Perkaranya harus dilimpahkan ulang dari awal. Dua petani itu melipat karungnya tanpa suara.",
+       "why": "Penuntutan oleh jaksa yang tidak berwenang di daerah hukum itu dapat membuat dakwaannya tidak dapat diterima. Perkaranya masih bisa dilimpahkan lagi, tetapi waktu dan kepercayaan saksi tidak ikut kembali.",
+       "react": [
+        {
+         "who": "theo",
+         "text": "Formalitas. (menulis kata itu besar-besar di catatannya) Terima kasih, Pak Kajari.",
+         "place": "Pengadilan Negeri Bukit Kemuning · Ruang Sidang",
+         "time": "Paginya · 09.00",
+         "bid": "4b74d4cc97"
+        }
+       ],
+       "oid": "d5d6ad02f0"
+      }
+     ],
+     "place": "Pengadilan Negeri Bukit Kemuning · Ruang Sidang",
+     "time": "Paginya · 09.00",
+     "lead": [
+      {
+       "who": "narrator",
+       "text": "Kalian menghabiskan martabak dingin itu di tangga depan, seperti dulu di tangga asrama. Bedanya, sekarang satpam memberi hormat setiap kali lewat, dan kalian berdua menoleh ke belakang untuk melihat siapa yang dihormati.",
+       "show": "dimas",
+       "place": "Kejari Bukit Kemuning · Halaman Depan",
+       "time": "Malam sebelum sidang · 21.30",
+       "bid": "fe6d2898b0"
+      },
+      {
+       "who": "dimas",
+       "text": "Pernah kamu hitung, tidak? Kantor pertama sama. Kamar sama. Ruangan sama. (mengelap jarinya ke kertas pembungkus) Sekarang kalau mau pulang cepat, saya harus minta izinmu.",
+       "place": "Kejari Bukit Kemuning · Halaman Depan",
+       "time": "Malam sebelum sidang · 21.30",
+       "bid": "3236b60339"
+      },
+      {
+       "who": "you",
+       "text": "Kamu tidak pernah pulang cepat.",
+       "place": "Kejari Bukit Kemuning · Halaman Depan",
+       "time": "Malam sebelum sidang · 21.30",
+       "bid": "d0f492fd9e"
+      },
+      {
+       "who": "dimas",
+       "text": "Itu dia. (tertawa, sebentar) Tidak apa-apa. Ada orang yang jadi pohon, ada yang kebagian menunjuk. \"Itu pohon teman saya.\" Pekerjaan itu juga harus ada yang mengerjakan.",
+       "place": "Kejari Bukit Kemuning · Halaman Depan",
+       "time": "Malam sebelum sidang · 21.30",
+       "bid": "adb8209f72"
+      },
+      {
+       "who": "narrator",
+       "text": "Bangku pengunjung penuh. Petani kopi berangkat dari puncak sebelum subuh, dan dua di antaranya membawa karung kosong bertuliskan nama koperasi, siapa tahu sebelas ton itu dikembalikan hari ini juga. Kamu duduk di baris paling belakang, di antara dua termos.",
+       "place": "Pengadilan Negeri Bukit Kemuning · Ruang Sidang",
+       "time": "Paginya · 09.00",
+       "bid": "27e9e8bf88"
+      },
+      {
+       "who": "narrator",
+       "text": "Dimas berdiri dan mulai membaca dakwaan. Suaranya lain dari suara yang kamu kenal. Tidak ada lelucon di dalamnya.",
+       "show": "dimas",
+       "if": {
+        "none": [
+         "dimas_belakang"
+        ]
+       },
+       "place": "Pengadilan Negeri Bukit Kemuning · Ruang Sidang",
+       "time": "Paginya · 09.00",
+       "bid": "29b007f0c3"
+      },
+      {
+       "who": "narrator",
+       "text": "Fadli membaca dakwaan dengan suara yang tinggal separuh. Di halaman keempat suaranya habis sama sekali. Dimas, yang duduk di sebelahnya untuk membalik halaman, berdiri dan meneruskan kalimat itu tanpa berpikir. Ia memang selalu begitu.",
+       "show": "dimas",
+       "if": {
+        "all": [
+         "dimas_belakang"
+        ]
+       },
+       "place": "Pengadilan Negeri Bukit Kemuning · Ruang Sidang",
+       "time": "Paginya · 09.00",
+       "bid": "f5ba8ea3d2"
+      },
+      {
+       "who": "theo",
+       "text": "(berdiri; dari balik toganya mengintip dasi bergambar biji kopi) Yang Mulia, sebelum kopinya kita bicarakan, saya ingin berkenalan dulu. Saudara yang sedang membaca dakwaan itu, jaksa di mana?",
+       "place": "Pengadilan Negeri Bukit Kemuning · Ruang Sidang",
+       "time": "Paginya · 09.00",
+       "bid": "df924292a1"
+      },
+      {
+       "who": "dimas",
+       "text": "Kejaksaan Negeri Waringin, Pak Theo. Kita sudah kenal.",
+       "place": "Pengadilan Negeri Bukit Kemuning · Ruang Sidang",
+       "time": "Paginya · 09.00",
+       "bid": "32ce21e72b"
+      },
+      {
+       "who": "theo",
+       "text": "Waringin. (kepada majelis, sedih sekali) Semalaman naik bus dari sini, Yang Mulia. Ini Bukit Kemuning. Klien saya bersedia diadili. Ia hanya minta dituntut oleh orang yang memang berwenang menuntutnya.",
+       "place": "Pengadilan Negeri Bukit Kemuning · Ruang Sidang",
+       "time": "Paginya · 09.00",
+       "bid": "47885426c8"
+      },
+      {
+       "who": "hakim",
+       "text": "Penuntut umum, ini soal kewenangan. Perkara ini tidak akan maju satu langkah pun sebelum majelis mendapat jawabannya.",
+       "place": "Pengadilan Negeri Bukit Kemuning · Ruang Sidang",
+       "time": "Paginya · 09.00",
+       "bid": "9ffc759742"
+      },
+      {
+       "who": "narrator",
+       "text": "Dimas menoleh ke baris paling belakang. Seluruh bangku petani ikut menoleh.",
+       "show": "dimas",
+       "place": "Pengadilan Negeri Bukit Kemuning · Ruang Sidang",
+       "time": "Paginya · 09.00",
+       "bid": "bc0f76a9f5"
+      }
+     ],
+     "qid": "4810127cba"
+    }
+   ],
+   "tail": [
+    {
+     "who": "narrator",
+     "text": "Di halaman, Theo membeli dua bungkus kopi dari petani yang tadi pagi ia lawan. Ia membayar tanpa menawar, lalu meminta notanya.",
+     "show": "theo",
+     "if": {
+      "all": [
+       "kopi_sah"
+      ]
+     },
+     "place": "Pengadilan Negeri Bukit Kemuning · Halaman",
+     "time": "Sore itu",
+     "bid": "4bbd428b61"
+    },
+    {
+     "who": "theo",
+     "text": "Saya dibayar untuk mencari lubang, Pak Kajari. (menunjukkan notanya) Yang ini lubangnya sudah ditambal duluan. Menyebalkan. Kopinya enak.",
+     "if": {
+      "all": [
+       "kopi_sah"
+      ]
+     },
+     "place": "Pengadilan Negeri Bukit Kemuning · Halaman",
+     "time": "Sore itu",
+     "bid": "c2081dd4fb"
+    },
+    {
+     "who": "theo",
+     "text": "Jangan marah kepada saya, Pak Kajari. Saya cuma bertanya alamat. (menutup pintu mobilnya) Di luar negeri orang menyebutnya kehati-hatian. Di sini disebutnya pengacara.",
+     "if": {
+      "none": [
+       "kopi_sah"
+      ]
+     },
+     "place": "Pengadilan Negeri Bukit Kemuning · Halaman",
+     "time": "Sore itu",
+     "bid": "5725b60949"
+    },
+    {
+     "who": "dimas",
+     "text": "Waktu kamu masuk pakai toga itu, saya hampir berdiri dan menyanyikan lagu kebangsaan. (memandangi sepatunya) Saya yang mau berdiri di sana, {nama}. Seharusnya saya juga yang bertanya soal suratnya.",
+     "if": {
+      "all": [
+       "toga_kajari"
+      ]
+     },
+     "place": "Pengadilan Negeri Bukit Kemuning · Halaman",
+     "time": "Sore itu",
+     "bid": "aed9b8c45a"
+    },
+    {
+     "who": "dimas",
+     "text": "Surat itu boleh saya simpan? (sudah memasukkannya ke tas toga) \"Diangkat sebagai jaksa di Bukit Kemuning.\" Selama satu perkara, kita sekantor lagi.",
+     "if": {
+      "all": [
+       "dimas_sk"
+      ]
+     },
+     "place": "Pengadilan Negeri Bukit Kemuning · Halaman",
+     "time": "Sore itu",
+     "bid": "ff43b50f97"
+    },
+    {
+     "who": "dimas",
+     "text": "Ada petani yang menjabat tangan saya. Katanya, datang lagi ya, Pak, kalau suratnya sudah ada. (diam sebentar) Ia tidak marah sama sekali. Itu yang berat.",
+     "if": {
+      "none": [
+       "dimas_sk",
+       "toga_kajari"
+      ]
+     },
+     "place": "Pengadilan Negeri Bukit Kemuning · Halaman",
+     "time": "Sore itu",
+     "bid": "37738ef471"
+    },
+    {
+     "who": "narrator",
+     "text": "Putusannya turun tujuh minggu kemudian. Uang sebelas ton itu ditemukan di sebuah ruko yang belum sempat dicat, dan hakim memerintahkannya kembali kepada koperasi. Dua karung kosong itu, kata Fadli, sekarang dibingkai.",
+     "if": {
+      "all": [
+       "kopi_sah"
+      ]
+     },
+     "place": "Pengadilan Negeri Bukit Kemuning · Halaman",
+     "time": "Sore itu",
+     "bid": "b5a7263432"
+    },
+    {
+     "who": "narrator",
+     "text": "Perkaranya baru selesai sesudah musim panen berikutnya. Uang sebelas ton itu kembali separuh. Separuhnya lagi sudah menjadi ruko.",
+     "if": {
+      "none": [
+       "kopi_sah"
+      ]
+     },
+     "place": "Pengadilan Negeri Bukit Kemuning · Halaman",
+     "time": "Sore itu",
+     "bid": "3c805b5754"
+    },
+    {
+     "who": "narrator",
+     "text": "Busnya berangkat pukul tujuh malam. Dimas mengambil kursi dekat jendela dan mengangkat kotak martabak yang kosong, seperti orang mengangkat piala.",
+     "show": "dimas",
+     "place": "Pengadilan Negeri Bukit Kemuning · Halaman",
+     "time": "Sore itu",
+     "bid": "65f4419799"
+    },
+    {
+     "who": "dimas",
+     "text": "Lain kali kamu yang saya pinjam!",
+     "place": "Pengadilan Negeri Bukit Kemuning · Halaman",
+     "time": "Sore itu",
+     "bid": "063a92f989"
+    }
+   ],
+   "place": "Kejari Bukit Kemuning · Ruang Kepala Kejaksaan Negeri",
+   "time": "Tahun 10 · Bulan ke-9",
+   "bg": "office",
+   "focus": "Daerah hukum penuntut umum, dan surat yang harus ada sebelum jaksa dari kabupaten lain berdiri di ruang sidang.",
+   "caseNote": "Sebelas ton kopi milik koperasi petani lenyap dari gudangnya sendiri. Perkaranya siap disidangkan, tetapi jaksanya tidak cukup. Kejari Waringin meminjamkan satu orang.",
+   "puzzle": "Dua Kajari sudah setuju. Masih adakah yang kurang?",
+   "echelon": "Kepala Kejaksaan Negeri · Adi Wira Jaksa · Kejari Bukit Kemuning",
+   "next": 2503,
+   "fp": "2649e35146",
+   "rules": "24568ecd59",
+   "logic": "ca86f716b5"
   },
   {
    "id": 2503,
@@ -30209,6 +30746,16 @@ window.VN_DATA = {
     },
     {
      "who": "narrator",
+     "text": "Koperasi kopi mengirim fotokopi buku kasnya, tanpa diminta. Sebelas ton itu tertulis di kolom masuk. Bendaharanya sekarang dua orang, dan di halaman terakhir keduanya saling memaraf.",
+     "if": {
+      "all": [
+       "kopi_sah"
+      ]
+     },
+     "bid": "f9f3b74f90"
+    },
+    {
+     "who": "narrator",
      "text": "Lubuk Tua berkabar bahwa dari seratus lima puluh pohon, seratus empat puluh delapan hidup. Tetuanya minta maaf untuk yang dua.",
      "if": {
       "all": [
@@ -30491,7 +31038,7 @@ window.VN_DATA = {
    "focus": "Kepala Kejari dan perkara yang melampaui wilayahnya: pelaporan berjenjang, perlindungan data pribadi, dan pilihan karier.",
    "caseNote": "Pilkada usai, dan sengketanya belum. Lembaga di balik \"uji coba Kemuning\" berkantor di ibu kota, di luar wilayah hukummu. Lalu Endah Larasati menelepon.",
    "echelon": "Kepala Kejaksaan Negeri · Adi Wira Jaksa · Kejari Bukit Kemuning",
-   "fp": "a4cb47cdae",
+   "fp": "23ac60d0cb",
    "rules": "e913db7f2c",
    "logic": "e31ff08791"
   },
@@ -43917,6 +44464,26 @@ window.VN_DATA = {
     },
     {
      "who": "dimas",
+     "text": "Di Kemuning kamu pernah mencarikan saya satu surat, supaya saya boleh berdiri di ruang sidang itu. Suratnya masih di dompet saya. Yang akan saya katakan malam ini tidak butuh surat.",
+     "if": {
+      "all": [
+       "dimas_sk"
+      ]
+     },
+     "bid": "34c832df54"
+    },
+    {
+     "who": "dimas",
+     "text": "Di Kemuning saya pernah berdiri di tempat yang bukan tempat saya, dan kamu maju memakai toga. Kali ini jangan maju, {nama}. Dengarkan saja.",
+     "if": {
+      "all": [
+       "toga_kajari"
+      ]
+     },
+     "bid": "430b8319d4"
+    },
+    {
+     "who": "dimas",
      "text": "Dulu kamu memaraf nama saya di daftar apel. Dua jam, demi Ibu. Sejak malam itu saya percaya semua hal bisa diparaf, asal alasannya cukup sedih.",
      "if": {
       "all": [
@@ -44208,7 +44775,7 @@ window.VN_DATA = {
    "caseNote": "Dimas meminta bertemu di atap Gedung Bundar. Ia tahu pemeriksaan pengawasan sudah dekat. Ia memutuskan bicara lebih dulu.",
    "echelon": "Direktur Penyidikan · Madya Pati Jaksa · Kejaksaan Agung",
    "next": 4202,
-   "fp": "da3ece6f07",
+   "fp": "5832431c56",
    "rules": "65fa7f65b0",
    "logic": "f46ced7a54"
   },
@@ -73297,6 +73864,17 @@ window.VN_DATA = {
    "tail": [
     {
      "who": "narrator",
+     "text": "Malam itu keputusan pengangkatan sementara untuk Maya turun: satu nama, satu perkara, satu daerah hukum. JAM Pidsus yang menekennya, karena nama terdakwanya tidak boleh lewat di mejamu. Kamu mengenali bentuk surat itu. Yang pertama pernah kamu mintakan untuk sebuah perkara kopi.",
+     "if": {
+      "all": [
+       "mundur_dari_perkara",
+       "dimas_sk"
+      ]
+     },
+     "bid": "d2dabfafc8"
+    },
+    {
+     "who": "narrator",
      "text": "Di meja petugas tahanan ada rantang biru yang kamu kenal. Kertas di bawah ikatannya ditulis dengan huruf besar semua: UNTUK YANG DITAHAN, KALAU BELUM MAKAN.",
      "if": {
       "all": [
@@ -73336,7 +73914,7 @@ window.VN_DATA = {
    "caseNote": "Konvensi telah usai. Perkara bom Simpang Lima, infus Presiden, dan jaringan Weaver Trust memasuki tahap penuntutan.",
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 7405,
-   "fp": "698c4f2a3f",
+   "fp": "4328f28a57",
    "rules": "792de08298",
    "logic": "86f61ce2e4"
   },
@@ -80088,6 +80666,8 @@ window.VN_DATA = {
   "2507:3": "D",
   "2507:4": "D",
   "2507:5": "D",
+  "2510:0": "K",
+  "2510:1": "A",
   "2503:0": "K",
   "2503:1": "P",
   "2552:0": "B",
@@ -80470,8 +81050,8 @@ window.VN_DATA = {
    "title": "Calon Jaksa",
    "level": "Kejaksaan Negeri",
    "pangkat": "Penata Muda (III/a), satu balok · tanda siswa PPPJ hanya dipakai selama diklat",
-   "duty": "Bekerja di satuan kerja pertamanya dengan formasi calon jaksa dan berputar di beberapa bidang: membaca berkas, menyusun konsep dakwaan dan tuntutan, mengikuti sidang, dan mencatat. Kemudian dipanggil mengikuti Pendidikan dan Pelatihan Pembentukan Jaksa (PPPJ). Belum berwenang menuntut dan tidak boleh menandatangani dokumen perkara sebagai jaksa sebelum lulus, diangkat Jaksa Agung, dan mengucapkan sumpah.",
-   "basis": "UU Kejaksaan Pasal 9 dan Pasal 10; PP 46/2026 Pasal 30 sampai Pasal 37"
+   "duty": "Bekerja di satuan kerja pertamanya sebagai Penelaah Penuntutan dan Penegakan Hukum, nama jabatan bagi formasi calon jaksa, dan berputar di beberapa bidang: membaca berkas, menyusun konsep dakwaan dan tuntutan, mengikuti sidang, dan mencatat. Kemudian dipanggil mengikuti Pendidikan dan Pelatihan Pembentukan Jaksa (PPPJ). Belum berwenang menuntut dan tidak boleh menandatangani dokumen perkara sebagai jaksa sebelum lulus, diangkat Jaksa Agung, dan mengucapkan sumpah.",
+   "basis": "UU Kejaksaan Pasal 9 dan Pasal 10; PP 46/2026 Pasal 30 sampai Pasal 37; Keputusan Jaksa Agung 152/2025"
   },
   {
    "key": "pidum",
@@ -80600,6 +81180,152 @@ window.VN_DATA = {
    "pangkat": "Adhyaksa Utama",
    "duty": "Penuntut umum tertinggi dan pengacara negara: menetapkan serta mengendalikan kebijakan penegakan hukum, mengesampingkan perkara demi kepentingan umum, mengajukan kasasi demi kepentingan hukum, mengoordinasikan penanganan perkara tertentu, dan memimpin kerja sama hukum internasional Kejaksaan. Diangkat dan diberhentikan oleh Presiden.",
    "basis": "UU Kejaksaan Pasal 18, Pasal 19, dan Pasal 35 ayat (1); PP 46/2026 Pasal 18"
+  }
+ ],
+ "honors": [
+  {
+   "id": "adhi",
+   "name": "Adhi Adhyaksa",
+   "why": "Lulusan peringkat kesatu angkatanmu dalam Pendidikan dan Pelatihan Pembentukan Jaksa.",
+   "when": "Upacara sumpah jaksa",
+   "from": 1100,
+   "at": 1101,
+   "if": {
+    "min": {
+     "P": 0.95
+    }
+   }
+  },
+  {
+   "id": "banayaka_yasa",
+   "name": "Banayaka Yasa Adhyaksa",
+   "why": "Jasa bagi masyarakat. Surat usulannya ditandatangani juga oleh orang-orang Waringin yang pernah kamu dampingi.",
+   "when": "Hari lahir Kejaksaan, tahun ke-5",
+   "from": 1101,
+   "at": 2101,
+   "if": {
+    "min": {
+     "S": 55,
+     "W": 60
+    },
+    "count": [
+     {
+      "n": 4,
+      "flags": [
+       "penerangan_pasar",
+       "bagas_pulih",
+       "safira_didampingi",
+       "korban_didata",
+       "jaga_desa",
+       "pupuk_tersalur"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "adhigana",
+   "name": "Adhigana Adhyaksa",
+   "why": "Dedikasi, integritas, dan kinerja luar biasa selama dua tahun berturut-turut.",
+   "when": "Hari lahir Kejaksaan, tahun ke-9",
+   "from": 2601,
+   "at": 2401,
+   "grade": "Sangat Baik",
+   "if": {
+    "min": {
+     "S": 70,
+     "P": 0.9
+    }
+   }
+  },
+  {
+   "id": "dharma_seva",
+   "name": "Dharma Seva Adhyaksa",
+   "why": "Memimpin Kejaksaan Negeri Bukit Kemuning setahun penuh dengan predikat Sangat Baik.",
+   "when": "Hari lahir Kejaksaan, tahun ke-11",
+   "from": 2501,
+   "at": 3105,
+   "grade": "Sangat Baik",
+   "if": {
+    "min": {
+     "S": 70
+    }
+   }
+  },
+  {
+   "id": "nyaya_antyya",
+   "name": "Nyaya Antyya Adhyaksa",
+   "why": "Prakarsa pelayanan hukum bagi orang-orang di pulau terluar, yang hanya bisa didatangi dengan kapal.",
+   "when": "Hari lahir Kejaksaan, tahun ke-14",
+   "from": 3601,
+   "at": 3205,
+   "if": {
+    "min": {
+     "S": 55
+    },
+    "count": [
+     {
+      "n": 3,
+      "flags": [
+       "abk_diselamatkan",
+       "ambo_bebas",
+       "arca_pulang",
+       "kapal_nelayan"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "cipta",
+   "name": "Cipta Adhyaksa",
+   "why": "Cara kerja baru yang kamu mulai, lalu dipakai satuan kerja lain.",
+   "when": "Hari lahir Kejaksaan, tahun ke-16",
+   "from": 3406,
+   "at": 4102,
+   "if": {
+    "min": {
+     "S": 55
+    },
+    "count": [
+     {
+      "n": 4,
+      "flags": [
+       "gudang_dibenahi",
+       "judi_bandar",
+       "kripto_dibekukan",
+       "corvin_dicatat",
+       "tim_divetting"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "adiwigya_satya",
+   "name": "Adiwigya Satya Adhyaksa",
+   "why": "Prestasi luar biasa dalam perkara yang besar, rumit, dan menentukan kepercayaan orang kepada hukum.",
+   "when": "Hari lahir Kejaksaan, tahun ke-19",
+   "from": 4101,
+   "at": 4401,
+   "grade": "Sangat Baik",
+   "if": {
+    "min": {
+     "S": 70
+    },
+    "count": [
+     {
+      "n": 3,
+      "flags": [
+       "menteri_diperiksa",
+       "mla_meridian",
+       "wiratama_disidik",
+       "menteri_tersangka",
+       "polis_dibayar"
+      ]
+     }
+    ]
+   }
   }
  ],
  "clues": {
@@ -84075,7 +84801,7 @@ window.VN_DATA = {
   },
   {
    "term": "Seksi Pemulihan Aset dan Pengelolaan Barang Bukti",
-   "def": "Seksi di Kejaksaan Negeri yang menyimpan, merawat, dan mengembalikan barang bukti, serta menelusuri dan menyelesaikan aset hasil tindak pidana. Sebelum Peraturan Kejaksaan 3/2024 bernama Seksi Pengelolaan Barang Bukti dan Barang Rampasan.",
+   "def": "Seksi di Kejaksaan Negeri yang menyimpan, merawat, dan mengembalikan barang bukti, serta menelusuri dan menyelesaikan aset hasil tindak pidana. Sebelum Peraturan Kejaksaan 3/2024 bernama Seksi Pengelolaan Barang Bukti dan Barang Rampasan. Sejak Juli 2025 Kejaksaan Negeri juga mengelola rumah penyimpanan benda sitaan negara, yang dikenal sebagai Rupbasan (Keputusan Jaksa Agung 399/2025).",
    "from": 1501
   },
   {
@@ -84284,8 +85010,13 @@ window.VN_DATA = {
    "from": 1001
   },
   {
+   "term": "Penghargaan Karya Adhyaksa",
+   "def": "Kelompok penghargaan dari Jaksa Agung bagi pegawai Kejaksaan, masing-masing dengan syaratnya sendiri (Peraturan Kejaksaan 1/2026). Adhi Adhyaksa, misalnya, untuk lulusan peringkat kesatu PPPJ. Syarat umumnya integritas, loyalitas, dan keteladanan; penghargaan dapat dicabut bila penerimanya mencederai hukum. Yang kamu terima tercatat di Rapor.",
+   "from": 1101
+  },
+  {
    "term": "Predikat kinerja",
-   "def": "Penilaian kinerja pegawai ASN menurut PermenPANRB 6/2022. Hasil kerja dan perilaku kerja dinilai terpisah, lalu dipertemukan dalam kuadran: Sangat Baik, Baik, Butuh Perbaikan, Kurang, atau Sangat Kurang. Hasil yang bagus dengan perilaku di bawah ekspektasi tetap berpredikat Kurang.",
+   "def": "Penilaian kinerja pegawai ASN menurut PermenPANRB 6/2022. Hasil kerja dan perilaku kerja dinilai terpisah, lalu dipertemukan dalam kuadran: Sangat Baik, Baik, Butuh Perbaikan, Kurang, atau Sangat Kurang. Hasil yang bagus dengan perilaku di bawah ekspektasi tetap berpredikat Kurang. Di Kejaksaan, perilaku kerja diukur dengan nilai dasar Trapsila Adhyaksa BerAKHLAK (Pedoman Jaksa Agung 5/2025).",
    "from": 1101
   },
   {
@@ -84405,7 +85136,7 @@ window.VN_DATA = {
   },
   {
    "term": "Mutasi, rotasi, dan promosi",
-   "def": "Perpindahan jabatan atau tempat tugas pegawai Kejaksaan menurut kebutuhan organisasi, pola karier, dan sistem merit. Dalam praktik dikenal tour of duty (berpindah jabatan) dan tour of area (berpindah wilayah), sehingga kenaikan jenjang biasanya disertai pindah satuan kerja. Pelaksana tugas tidak otomatis didefinitifkan di kursi yang sama.",
+   "def": "Perpindahan jabatan atau tempat tugas pegawai Kejaksaan menurut kebutuhan organisasi, pola karier, dan sistem merit. Dalam praktik dikenal tour of duty (berpindah jabatan) dan tour of area (berpindah wilayah), sehingga kenaikan jenjang biasanya disertai pindah satuan kerja. Pelaksana tugas tidak otomatis didefinitifkan di kursi yang sama. Untuk jaksa, polanya diatur Pedoman Jaksa Agung 10/2025, dan satuan kerja dibagi dalam zona supaya kesempatan kariernya lebih merata (Keputusan Jaksa Agung 1040/2025).",
    "from": 1505
   },
   {
@@ -84425,7 +85156,7 @@ window.VN_DATA = {
   },
   {
    "term": "Badan Pemulihan Aset",
-   "def": "Badan di Kejaksaan Agung yang menelusuri, merampas, mengelola, dan mengembalikan aset hasil tindak pidana, di dalam maupun di luar negeri (Peraturan Kejaksaan 3/2024 Pasal 691A sampai Pasal 691C). Di Kejaksaan Tinggi tugasnya dijalankan Asisten Bidang Pemulihan Aset, di Kejaksaan Negeri Seksi Pemulihan Aset dan Pengelolaan Barang Bukti. Penyidik tindak pidana khusus menyita untuk pembuktian; mencari dan mengurus asetnya adalah kerja bidang ini.",
+   "def": "Badan di Kejaksaan Agung yang menelusuri, merampas, mengelola, dan mengembalikan aset hasil tindak pidana, di dalam maupun di luar negeri (Peraturan Kejaksaan 3/2024 Pasal 691A sampai Pasal 691C). Di Kejaksaan Tinggi tugasnya dijalankan Asisten Bidang Pemulihan Aset, di Kejaksaan Negeri Seksi Pemulihan Aset dan Pengelolaan Barang Bukti. Penyidik tindak pidana khusus menyita untuk pembuktian; mencari dan mengurus asetnya adalah kerja bidang ini. Tata caranya dalam Pedoman Jaksa Agung 7/2025.",
    "from": 3504
   },
   {
@@ -84619,8 +85350,13 @@ window.VN_DATA = {
    "from": 2509
   },
   {
+   "term": "Pengangkatan sementara (jaksa di luar daerah hukumnya)",
+   "def": "Penuntut umum hanya berwenang menuntut di daerah hukumnya. Bila ia harus menuntut di tempat lain, ia lebih dulu mendapat keputusan pengangkatan sementara dari Jaksa Agung sebagai jaksa di daerah hukum itu (Pasal 67 ayat (3) KUHAP). Keputusannya dibuat untuk setiap perkara, dan penandatanganannya didelegasikan kepada Jaksa Agung Muda serta, untuk perkara tertentu, Kepala Kejaksaan Tinggi (Keputusan Jaksa Agung 342/2026).",
+   "from": 2510
+  },
+  {
    "term": "Pidana kerja sosial",
-   "def": "Pengganti penjara pendek bagi perkara tertentu: 8 sampai 240 jam, paling lama 8 jam sehari, disesuaikan dengan pekerjaan terpidana, dan tidak boleh dikomersialkan (Pasal 85 KUHP). Jaksa mengawasi pelaksanaannya.",
+   "def": "Pengganti penjara pendek bagi perkara tertentu: 8 sampai 240 jam, paling lama 8 jam sehari, disesuaikan dengan pekerjaan terpidana, dan tidak boleh dikomersialkan (Pasal 85 KUHP). Jaksa mengawasi pelaksanaannya menurut Pedoman Jaksa Agung 1/2025.",
    "from": 2509
   },
   {
@@ -84877,6 +85613,54 @@ window.VN_DATA = {
    "title": "Atribut Pakaian Dinas Peserta Pendidikan dan Pelatihan",
    "note": "Berlaku sejak 15 April 2025. Menetapkan topi, tanda pangkat, emblem, dan tali bahu peserta diklat di Badan Pendidikan dan Pelatihan Kejaksaan, termasuk siswa PPPJ.",
    "from": 1101
+  },
+  {
+   "source": "Keputusan Jaksa Agung 152/2025",
+   "title": "Jabatan Calon Pejabat Fungsional di Lingkungan Kejaksaan",
+   "note": "Calon pejabat fungsional dengan formasi Jaksa Ahli Pertama memakai nama jabatan Penelaah Penuntutan dan Penegakan Hukum sampai diangkat menjadi jaksa.",
+   "from": 1100
+  },
+  {
+   "source": "Peraturan Kejaksaan 1/2026",
+   "title": "Pemberian Penghargaan oleh Kejaksaan Republik Indonesia",
+   "note": "Berlaku sejak 3 Juni 2026, menggantikan Peraturan Kejaksaan 5/2022. Jenis penghargaan, syarat penerima, tim penilai, dan pencabutannya. Penghargaan di Rapor mengikuti syarat di sini; angkanya disederhanakan untuk permainan.",
+   "from": 1101
+  },
+  {
+   "source": "Pedoman Jaksa Agung 5/2025",
+   "title": "Pengelolaan Kinerja Pegawai Kejaksaan",
+   "note": "Penerapan PermenPANRB 6/2022 di Kejaksaan. Perilaku kerja dinilai menurut nilai dasar Trapsila Adhyaksa BerAKHLAK.",
+   "from": 1101
+  },
+  {
+   "source": "Pedoman Jaksa Agung 10/2025 dan Keputusan Jaksa Agung 1040/2025",
+   "title": "Pola Penempatan, Mutasi, dan Promosi Jaksa; Zona Satuan Kerja",
+   "note": "Pengembangan karier jaksa menurut sistem merit, dengan pembagian zona satuan kerja supaya penempatannya lebih merata.",
+   "from": 1505
+  },
+  {
+   "source": "Keputusan Jaksa Agung 399/2025",
+   "title": "Kejaksaan Negeri sebagai Pengelola Rumah Penyimpanan Benda Sitaan Negara",
+   "note": "Ditetapkan 22 Juli 2025, bersamaan dengan penyerahan Rupbasan kepada Kejaksaan.",
+   "from": 1501
+  },
+  {
+   "source": "Pedoman Jaksa Agung 1/2025",
+   "title": "Penerapan Pidana Bersyarat, Pidana Pengawasan, dan Pidana Kerja Sosial",
+   "note": "Pegangan penuntut umum saat menuntut pidana selain penjara dan saat mengawasi pelaksanaannya.",
+   "from": 2509
+  },
+  {
+   "source": "Keputusan Jaksa Agung 342/2026",
+   "title": "Pengangkatan Sementara bagi Jaksa yang Menuntut di Luar Daerah Hukumnya",
+   "note": "Pendelegasian penandatanganan keputusan pengangkatan sementara menurut Pasal 67 ayat (3) UU 20/2025 kepada Jaksa Agung Muda dan, untuk perkara tertentu, Kepala Kejaksaan Tinggi.",
+   "from": 2510
+  },
+  {
+   "source": "Pedoman Jaksa Agung 7/2025",
+   "title": "Pemulihan Aset di Lingkungan Kejaksaan",
+   "note": "Penelusuran, pengamanan, pemeliharaan, perampasan, dan pengembalian aset hasil tindak pidana.",
+   "from": 3504
   },
   {
    "source": "UU 1/2015 jo. UU 8/2015 jo. UU 10/2016",

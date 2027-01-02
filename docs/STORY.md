@@ -404,6 +404,7 @@ utama tidak bergantung padanya; sebagian meninggalkan satu benang yang ditagih b
 | 2508 | Tanda Silang | Menghasut lewat isu dukun santet · Pasal 252 KUHP dan rapat Pakem | Empat belas pintu ditandai cat merah. Yang menandainya ingin tanahnya murah. |
 | 2506 | Sembilan Surat Sebelum Pukul Sembilan | Semua seksi dan subbagian Kejari | Disposisi sembilan surat: siapa mengurus apa. |
 | 2509 | Minggu yang Sepi | Pembatalan perkawinan, keselamatan kerja, merek dan indikasi geografis, kerja sosial | Intan, lima belas tahun, dengan akta yang menulis dua puluh satu. Ketel yang katupnya diikat kawat. Kopi yang namanya dipakai orang lain. |
+| 2510 | Jaksa Pinjaman | Daerah hukum penuntut umum · pengangkatan sementara (Pasal 67 ayat (3) KUHAP) | Dimas dipinjam dari Waringin untuk perkara kopi koperasi; Theo mempersoalkan alamat kantornya. Jejak `dimas_sk` atau `toga_kajari` disebut lagi di atap Gedung Bundar (4201), dan surat yang sama kembali untuk Maya di 7404. |
 | 2507 | Hulu Rambai | Tambang emas tanpa izin, kawasan hutan, merkuri | Debat melawan Ketua DPRD Syahrial Tanjung, yang bicara atas nama dapur para penambang, di depan warga. |
 | 3207 | Dua Ratus Dua Belas Operasi | Klaim jaminan kesehatan · penuntutan korupsi | Operasi katarak fiktif. Pilih bukti. |
 | 3406 | Dua Seragam | Koneksitas · Asisten Pidana Militer | Bahan peledak tambang yang dipakai Galang di Simpang Lima dicuri seorang bintara dan dua pegawai sipil. Jam kanan Galang disebut lagi. |

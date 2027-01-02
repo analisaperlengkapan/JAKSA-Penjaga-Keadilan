@@ -718,6 +718,11 @@
       return '<li class="' + (good ? 'is-good' : 'is-bad') + '"><b>' + STAT_NAMES[x.key] + ' ' + signed(x.delta) + '</b>' + esc(x.why) + '</li>';
     }).join('') + '</ul>';
   }
+  // Penghargaan diserahkan di antara dua bab, jadi kabarnya ada di kartu bab sesudahnya.
+  function honorCard(ch) {
+    var list = honorsEarned().filter(function (h) { return h.at === ch.id; });
+    return list.length ? '<p class="dossier-honor">Kamu menerima penghargaan</p><ul class="honors">' + list.map(honorItem).join('') + '</ul>' : '';
+  }
   function showChapterCard() {
     var ch = chapter();
     var act = actOf(ch);
@@ -749,6 +754,7 @@
           '<p class="dossier-kicker">' + (ch.prolog ? 'Prolog' : 'Saga ' + roman(saga.number) + ' · ' + esc(saga.title)) + '</p>' +
           '<p class="dossier-no">' + (ch.branch ? 'Cabang · setelah Bab ' + pad(mainNumber(ch.after), 3) : 'Berkas No. ' + pad(ch.id, 4) + (ch.prolog ? '' : ' · ' + babLabel(ch))) + '</p>' +
         '</header>' +
+        honorCard(ch) +
         (firstOfSaga ? '<p class="dossier-saga-blurb">' + esc(saga.blurb) + '</p>' : '') +
         (ch.prolog ? '<p class="dossier-act">' + esc(ch.prolog) + '</p>' : firstOfAct || firstOfSaga ? '<p class="dossier-act">Akta ' + pad(act.number) + ' — ' + esc(act.title) + (act.motif ? '<small>' + esc(act.motif) + '</small>' : '') + '</p>' : '<p class="dossier-act is-quiet">Akta ' + pad(act.number) + ' — ' + esc(act.title) + '</p>') +
         (ch.branch ? '<p class="dossier-stamp is-branch">Cabang</p>' : '<p class="dossier-stamp">' + esc(ch.prolog ? 'Prolog' : saga.difficulty || act.difficulty || '') + '</p>') +
@@ -1504,6 +1510,7 @@
           '<span>Berkas dibuka<strong>' + ofTotal(totalVisited, D.chapters.length, meta) + '</strong></span>' +
           '<span>Akhir ditemukan<strong>' + ofTotal(meta.endings.length, D.endings.length, meta) + '</strong></span>' +
         '</div>' +
+        honorsHtml() +
         valuesHtml() +
         sagaScoresHtml() +
         '<p class="end-closing">' + fmt(D.closing) + '</p>' +
@@ -1783,6 +1790,18 @@
       return '<li class="k-' + v.krama + '"><div><strong>' + esc(v.name) + '</strong><b>' + (x ? p + '%' : '–') + '</b></div><div class="meter ' + v.krama + '"><i style="--v:' + p + '%"></i></div><small>' + esc(v.desc) + (x ? ' ' + x.made + ' keputusan.' : ' Belum diuji.') + '</small></li>';
     }).join('') + '</ul>' + (gap ? '<p class="values-sum">Terkuat: <b>' + esc(ranked[0].name) + '</b>. Paling perlu diasah: <b>' + esc(ranked[ranked.length - 1].name) + '</b>.</p>' : '');
   }
+  // Penghargaan yang sudah diterima. Yang belum diraih tidak disebut, supaya jabatan berikutnya tidak bocor.
+  function honorsEarned() {
+    return (D.honors || []).filter(function (h) { return arrived(h.at) && R.honor(h, state, storyPos); });
+  }
+  var MEDAL = '<svg viewBox="0 0 48 60" aria-hidden="true"><path d="M13 2h9l5 20-9 4zM35 2h-9l-5 20 9 4z" fill="#8f2f25"/><path d="M16 2h3l5 20-4 2zM32 2h-3l-5 20 4 2z" fill="#e7bd62"/><circle cx="24" cy="40" r="17" fill="#c9973f"/><circle cx="24" cy="40" r="13" fill="#f0cf82" stroke="#7d5a1d" stroke-width="1.5"/><path d="M24 30l3 6.6 7.2.8-5.4 4.8 1.6 7.1L24 45.7l-6.4 3.6 1.6-7.1-5.4-4.8 7.2-.8z" fill="#7d5a1d"/></svg>';
+  function honorItem(h) {
+    return '<li>' + MEDAL + '<div><strong>' + esc(h.name) + '</strong><p>' + esc(h.why) + '</p><small>' + esc(h.when) + ' · dari Jaksa Agung</small></div></li>';
+  }
+  function honorsHtml() {
+    var list = honorsEarned();
+    return list.length ? '<h3 class="group-title">Penghargaan</h3><ul class="honors">' + list.map(honorItem).join('') + '</ul>' : '';
+  }
   function reportHtml() {
     var made = state.maxScore > 0;
     var duels = debateTally();
@@ -1791,6 +1810,7 @@
     var feats = [[tally.seen, 'Teka-teki terpecahkan', tally.solved], [picked.seen, 'Kartu bukti tepat', picked.right], [duels.seen, 'Debat dimenangkan', duels.won]].filter(function (f) { return f[0]; });
     var stats = { satya: state.satya, adhi: R.adhi(state), wicaksana: state.wicaksana };
     return (made ? markHtml(marks(), 'Nilai sementara') : '<p class="empty">Nilaimu muncul setelah keputusan pertama.</p>') +
+      honorsHtml() +
       '<h3 class="group-title">Tri Krama Adhyaksa</h3><div class="stat-cards">' + STAT_INFO.map(function (s) {
         var v = Math.round(stats[s[0]]);
         var now = statNow(s[0], stats[s[0]]);
