@@ -353,9 +353,13 @@
   }
   function openZoom(from) {
     zoomFrom = from;
-    els.zoomImg.src = M.clueUrl(from.dataset.zoom);
+    var old = els.zoom.querySelector('img'), img = document.createElement('img');
+    if (old) old.parentNode.removeChild(old);
     els.zoomName.textContent = from.getAttribute('aria-label').replace(/^Perbesar foto: /, '');
-    els.zoomImg.alt = 'Foto ' + els.zoomName.textContent;
+    img.alt = 'Foto ' + els.zoomName.textContent;
+    img.draggable = false;
+    img.src = M.clueUrl(from.dataset.zoom);
+    els.zoomName.parentNode.insertBefore(img, els.zoomName);
     els.zoom.hidden = false;
     try { els.zoomClose.focus(); } catch (e) { /* abaikan */ }
   }
@@ -390,7 +394,7 @@
     'btn-save', 'btn-exit', 'btn-auto', 'btn-sound', 'pause-sound', 'pause', 'pause-card', 'pause-title', 'pause-copy', 'pause-exit', 'pause-resume',
     'pause-where', 'speed-group', 'modal', 'modal-title', 'modal-tabs', 'modal-body', 'modal-close', 'sheet', 'sheet-title', 'sheet-body', 'sheet-close',
     'name-modal', 'name-form', 'name-input', 'name-cancel', 'name-saga', 'name-title', 'toast', 'scene-caption',
-    'zoom', 'zoom-img', 'zoom-name', 'zoom-close'
+    'zoom', 'zoom-name', 'zoom-close'
   ].forEach(function (id) { els[id.replace(/-([a-z])/g, function (_, c) { return c.toUpperCase(); })] = $(id); });
 
   function showScreen(id) {
