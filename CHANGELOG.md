@@ -2,6 +2,18 @@
 
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/id/1.1.0/).
 
+## [13.1.2] - 2027-01-02
+
+Pembaruan atribut siswa diklat di prolog. Pilihan dan nilainya tidak berubah, dan simpanan lama
+tetap bisa dipakai. Catatan ini bebas bocoran.
+
+- Tanda pangkat siswa Pendidikan dan Pelatihan Pembentukan Jaksa (PPPJ) kini merah bertulisan
+  kuning, mengikuti Lampiran Keputusan Jaksa Agung 151/2025. Sebelumnya masih hitam berlis kuning.
+  Potret, lencana di layar, dan naskah prolog ikut disesuaikan.
+- Siswa memakai emblem angkatan di lengan dan papan nama hitam, seperti pada gambar lampirannya.
+- Wajah tokoh tidak berubah.
+- Keputusan Jaksa Agung 151/2025 ditambahkan ke daftar rujukan.
+
 ## [13.1.1] - 2027-01-02
 
 Pembaruan dasar hukum. Alur cerita, pilihan, dan nilainya tidak berubah, dan simpanan lama tetap

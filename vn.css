@@ -220,8 +220,8 @@ body[data-phase="outcome"] .actor.is-you { filter: brightness(0.85); opacity: 1;
 .pangkat::before { background: #2f1d12; -webkit-clip-path: polygon(20.7% 2.3%, 79.3% 2.3%, 86% 97.7%, 14% 97.7%); clip-path: polygon(20.7% 2.3%, 79.3% 2.3%, 86% 97.7%, 14% 97.7%); }
 .pangkat::after { background: #4a3020; -webkit-clip-path: polygon(24.3% 4.8%, 75.7% 4.8%, 82% 95.2%, 18% 95.2%); clip-path: polygon(24.3% 4.8%, 75.7% 4.8%, 82% 95.2%, 18% 95.2%); }
 .pangkat.is-komando::before { background: #e0201c; -webkit-clip-path: polygon(19.7% 1.6%, 80.3% 1.6%, 87% 98.4%, 13% 98.4%); clip-path: polygon(19.7% 1.6%, 80.3% 1.6%, 87% 98.4%, 13% 98.4%); }
-.pangkat.is-siswa::before { background: #f0b51f; }
-.pangkat.is-siswa::after { background: #0c0b0a; }
+.pangkat.is-siswa::before { background: #8e1018; -webkit-clip-path: polygon(34% 2.3%, 66% 2.3%, 79.3% 14%, 86% 97.7%, 14% 97.7%, 20.7% 14%); clip-path: polygon(34% 2.3%, 66% 2.3%, 79.3% 14%, 86% 97.7%, 14% 97.7%, 20.7% 14%); }
+.pangkat.is-siswa::after { background: #bd1a24; -webkit-clip-path: polygon(35.5% 4.8%, 64.5% 4.8%, 75.7% 15.2%, 82% 95.2%, 18% 95.2%, 24.3% 15.2%); clip-path: polygon(35.5% 4.8%, 64.5% 4.8%, 75.7% 15.2%, 82% 95.2%, 18% 95.2%, 24.3% 15.2%); }
 .id-text { display: flex; flex-direction: column; min-width: 0; line-height: 1.3; }
 .id-text strong { font: 400 19px/1.2 var(--serif); }
 .id-text > span { font-size: 13px; white-space: normal; }
