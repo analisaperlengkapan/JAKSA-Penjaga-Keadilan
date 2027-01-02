@@ -160,7 +160,11 @@ suasana dan `dataset.speaker` menandai siapa yang sedang bicara.
 - `debateStart(state)` memberi keyakinan awal: 50, ditambah atau dikurangi Adhi, dan berkurang bila
   kamu sedang diburu;
 - `debate(poin, ronde, awal)` menghitung pengukur keyakinan; `debateWin` ke atas berarti menang.
-  Geraknya dibagi jumlah ronde, jadi debat lima dan tujuh ronde sama beratnya.
+  Geraknya dibagi jumlah ronde, jadi debat lima dan tujuh ronde sama beratnya;
+- `honor(penghargaan, state, urutan)` menentukan apakah sebuah penghargaan (`@@PENGHARGAAN` di
+  `story/00-meta.txt`) diraih. Masa kerjanya dipotong dari `state.trail`, jadi tidak ada yang
+  disimpan, simpanan lama ikut dinilai, dan hasilnya berubah bila keputusan lama diulang. Cerita
+  yang dimulai di tengah masa kerja itu tidak dinilai. Mesin hanya menampilkan yang sudah diraih.
 
 Kartu yang dipilih disimpan di `state.picks`, dengan kunci yang sama seperti `state.puzzles`,
 dan ikut terhapus bila keputusannya diulang.

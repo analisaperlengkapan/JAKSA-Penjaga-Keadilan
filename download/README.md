@@ -5,10 +5,10 @@ digunakan langsung di GitHub Pages.
 
 ## Berkas saat ini
 
-- `JAKSA-Penjaga-Keadilan-v13.1.2.apk`
-- `JAKSA-Penjaga-Keadilan-v13.1.2.apk.sha256`
+- `JAKSA-Penjaga-Keadilan-v13.2.0.apk`
+- `JAKSA-Penjaga-Keadilan-v13.2.0.apk.sha256`
 
-Isinya sama dengan versi web 13.1.2 dan bisa dipasang langsung di atas APK
+Isinya sama dengan versi web 13.2.0 dan bisa dipasang langsung di atas APK
 12.5.0 sampai 12.9.1. APK versi 11 harus dihapus dulu dari perangkat karena
 ditandatangani dengan sertifikat yang berbeda.
 

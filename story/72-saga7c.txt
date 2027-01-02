@@ -332,6 +332,7 @@ narrator: Kamu mencoba berat kunci itu di telapak tangan. Ringan sekali. Seringa
 > Kamu menyimpan kunci itu di laci, di samping agenda kecil Endah. Malam itu kamu membuka rekening seorang menteri tanpa surat perintah. Hanya untuk berjaga-jaga, katamu pada diri sendiri.
 ! Mengakses data dan rekening orang tanpa dasar hukum adalah pelanggaran hukum dan penyalahgunaan kekuasaan, apa pun niatnya.
 < narrator @maya: Kamu bilang kepada Maya bahwa kunci itu akan kamu serahkan besok. Ia mengangguk, menulis tanggal besok di buku register, dan tidak menghapusnya sampai berbulan-bulan kemudian.
+narrator [?mundur_dari_perkara ?dimas_sk]: Malam itu keputusan pengangkatan sementara untuk Maya turun: satu nama, satu perkara, satu daerah hukum. JAM Pidsus yang menekennya, karena nama terdakwanya tidak boleh lewat di mejamu. Kamu mengenali bentuk surat itu. Yang pertama pernah kamu mintakan untuk sebuah perkara kopi.
 narrator [?endah_berbalik]: Di meja petugas tahanan ada rantang biru yang kamu kenal. Kertas di bawah ikatannya ditulis dengan huruf besar semua: UNTUK YANG DITAHAN, KALAU BELUM MAKAN.
 hadi [?endah_berbalik]: Klien saya masih punya satu keterangan lagi yang harus diberikan. Bukan di sini. Di Rengasgede. (merapikan kerah bajunya yang sudah rapi) Yang ini juga saya sarankan jangan. Yang ini juga tidak didengar.
 @place Rumah Ibu · Rengasgede

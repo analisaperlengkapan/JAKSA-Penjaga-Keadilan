@@ -244,7 +244,7 @@ function play(sagaNum, strategy, { carry = false, rng = Math.random, variant = n
       }
       const best = Math.max(0, ...avail.map((o) => o.points || 0));
       if (choice.debate && !duel.length) duelStart = R.debateStart(st).value;
-      st.trail.push([ch.id, st.decision, choice.options.indexOf(opt), st.score, st.maxScore]);
+      st.trail.push([ch.id, st.decision, choice.options.indexOf(opt), st.score, st.maxScore, st.satya, st.wicaksana, st.threat, st.flags.size]);
       st.score += opt.points || 0;
       st.maxScore += best;
       R.apply(st, opt);
@@ -340,6 +340,19 @@ const full = play(sagaNums[0], 'best', { carry: true });
 if (full.error) problem(`permainan penuh: ${full.error}`);
 else if (!full.ending || full.ending.kind !== 'final') problem(`permainan penuh tidak mencapai akhir final (berhenti di ${full.ending && full.ending.id})`);
 else summary.push(`Permainan penuh: ${full.path.length} bab, ${full.st.score}/${full.st.maxScore} poin, akhir "${full.ending.id}"`);
+// Penghargaan: semuanya bisa diraih dengan pilihan terbaik, dan tidak satu pun jatuh ke tangan pemain terburuk.
+const mainAt = new Map(D.chapters.filter((c) => !c.branch).map((c, i) => [c.id, i]));
+const posOf = (id) => { let c = byId.get(id); while (c && c.branch) c = byId.get(c.after); return c ? mainAt.get(c.id) : -1; };
+const honorsOf = (r) => D.honors.filter((h) => r.path.some((id) => posOf(id) >= posOf(h.at)) && R.honor(h, { ...r.st, flags: [...r.st.flags], visited: r.path }, posOf)).map((h) => h.id);
+if (full.st) {
+  const got = honorsOf(full);
+  D.honors.filter((h) => !got.includes(h.id)).forEach((h) => problem(`penghargaan "${h.id}" tidak diraih meskipun semua pilihan terbaik`));
+  const low = play(sagaNums[0], 'survive', { carry: true });
+  if (low.st && honorsOf(low).length) problem(`penghargaan diberikan kepada pemain terburuk: ${honorsOf(low).join(', ')}`);
+  const tally = {};
+  for (let i = 0; i < 60; i += 1) { const r = play(sagaNums[0], 'mixed', { carry: true, rng }); if (r.st) honorsOf(r).forEach((id) => { tally[id] = (tally[id] || 0) + 1; }); }
+  summary.push(`Penghargaan: ${got.length}/${D.honors.length} dengan pilihan terbaik; dari 60 permainan campuran: ${D.honors.map((h) => `${h.id} ${tally[h.id] || 0}`).join(', ')}`);
+}
 for (let i = 0; i < Math.max(50, RUNS / 6); i += 1) {
   const r = play(sagaNums[0], 'random', { carry: true, rng });
   if (r.error) { problem(`permainan penuh acak: ${r.error}`); break; }

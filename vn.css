@@ -710,6 +710,22 @@ button.option:focus-visible { border-color: var(--gold); background: rgba(34, 58
 .end-card .mark { max-width: 700px; margin: 24px auto 0; }
 .end-card .mark-sagas, .end-card .values { max-width: 700px; margin: 14px auto 0; }
 
+/* ---------- penghargaan ---------- */
+.honors { display: grid; gap: 10px; margin: 12px 0 0; padding: 0; list-style: none; text-align: left; }
+.honors li { display: grid; grid-template-columns: 44px 1fr; gap: 14px; align-items: center; padding: 12px 16px; border: 1px solid var(--line-2); border-radius: 14px; background: rgba(231, 189, 98, 0.09); }
+.honors svg { width: 44px; height: 55px; }
+.honors strong { display: block; color: var(--gold-2); font: 500 18px/1.25 var(--serif); }
+.honors p { margin: 3px 0 4px; color: #d9d1bf; font-size: 14px; line-height: 1.45; }
+.honors small { display: block; color: var(--muted); font-size: 13px; line-height: 1.4; }
+/* Kartu bab berlatar kertas. */
+.dossier-honor { margin: 6px 0 0; color: #7b683d; font-size: 14px; font-weight: 600; }
+.dossier .honors { margin: 6px 0 18px; }
+.dossier .honors li { border-color: rgba(123, 104, 61, 0.4); background: rgba(176, 138, 58, 0.16); }
+.dossier .honors strong { color: #6b4a12; }
+.dossier .honors p { color: #3a3226; }
+.dossier .honors small { color: #6a5c43; }
+.end-card .honors { max-width: 700px; margin: 14px auto 0; }
+
 /* ---------- layar akhir ---------- */
 #screen-end.is-active { position: relative; display: grid; place-items: center; min-height: 100vh; min-height: 100dvh; padding: 90px 16px 40px; }
 .end-art { position: absolute; inset: 0; overflow: hidden; }

@@ -65,7 +65,7 @@ tarman | Tarman | TM | Sopir truk pasir · Tersangka | Sopir Truk | #a5937a | ca
 @focus Batas wewenang calon jaksa, dan berita acara sebagai kesaksian tertulis.
 @note Bulan keempat belas bekerja sebagai calon jaksa di Kejari Lembah Sari, menunggu panggilan Pendidikan dan Pelatihan Pembentukan Jaksa (PPPJ). Kejari baru memusnahkan barang bukti perkara yang sudah berkekuatan hukum tetap. Berita acara pemusnahannya kurang satu tanda tangan saksi.
 @puzzle Mengapa berita acara pemusnahan membutuhkan tanda tangan orang yang tidak hadir?
-narrator: Di pundakmu ada satu balok. Golongan III/a, formasi calon jaksa. Empat belas bulan lalu SK-mu masih bertuliskan CPNS; sekarang kamu sudah disumpah sebagai pegawai negeri, tetapi belum sebagai jaksa.
+narrator: Di pundakmu ada satu balok. Golongan III/a. Nama jabatan di SK-mu panjang sekali: Penelaah Penuntutan dan Penegakan Hukum. Di kantor tidak ada yang hafal, jadi semua orang menyebutnya calon jaksa. Empat belas bulan lalu kamu masih CPNS; sekarang kamu sudah disumpah sebagai pegawai negeri, tetapi belum sebagai jaksa.
 narrator: Bedanya terasa setiap hari. Kamu belum boleh menuntut, belum boleh menandatangani apa pun atas nama jabatan, dan masih menyeduh kopi untuk pembimbingmu, Pak Saptono. Kamu sudah diputar ke Intelijen, Datun, dan Pidsus. Sekarang giliran Pidum. Kopinya di semua ruangan sama.
 saptono: {nama}, hari ini kamu tidak ikut sidang. Baca daftar barang bukti yang dimusnahkan kemarin, cocokkan dengan registernya, lalu ringkas jadi satu halaman.
 saptono: Membosankan, saya tahu. Justru karena itu kejahatan betah tinggal di sana. Tidak ada yang mau menengok.
@@ -382,6 +382,8 @@ narrator [?sumpah_akui]: Di kata "kebenaran" wajahmu panas. Rasa malu itu ternya
 narrator [?sumpah_diam]: Kamu mengucapkannya dengan lancar. Hanya kata "kebenaran" yang terasa lebih panjang dari kata-kata lainnya.
 narrator [?calo_didengar]: Di kata "pemberian", sebuah angka lewat di kepalamu. Dua belas juta. Setengahnya malam ini.
 narrator: Sesudah itu papan merahmu dilepas, dan kantong plastik berlabel namamu dikembalikan. Balokmu masih satu. Golonganmu masih III/a. Yang berganti hanya tulisan di ujungnya: dulu KEJAKSAAN RI, sekarang JAKSA. Pangkatmu kini bernama Yuana Wira Jaksa. Beratnya sama saja dengan enam bulan lalu. Pundakmu tidak setuju.
+narrator [P>=0.95]: Sebelum barisan dibubarkan, satu nama dipanggil maju sendirian: lulusan peringkat kesatu angkatan ini, penerima Penghargaan Adhi Adhyaksa. Kamu ikut mencari orangnya, sampai Dimas mendorong punggungmu.
+narrator [P<=0.9499]: Sebelum barisan dibubarkan, satu nama dipanggil maju sendirian: lulusan peringkat kesatu angkatan ini, penerima Penghargaan Adhi Adhyaksa. Bukan kamu. Kamu bertepuk tangan, dan menghitung di keputusan yang mana selisihnya.
 narrator: Lampiran surat keputusan ditempel di papan pengumuman, urut menurut abjad. Dimas ada di urutannya: Kejaksaan Negeri Waringin. Kamu mencari namamu dua kali. Ternyata diketik paling akhir, sesudah huruf Z, seperti ditambahkan belakangan. Waringin juga.
 @place Halaman Aula Pelantikan
 @time Siang

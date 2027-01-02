@@ -319,6 +319,8 @@ narrator: Kasubdit itu membawa tiga lembar perhitungan, empat puluh satu triliun
 narrator @dimas: Dimas memintamu naik lewat pesan yang tidak pakai lelucon. Ia membawa dua gelas teh dari kantin dan meletakkannya di pagar atap, berdampingan, seperti dulu di asrama diklat.
 dimas [?dimas_izin]: Dulu kamu bilang akan berdiri di depan meja Pak Subroto sampai izinnya keluar. Malam ini saya butuh teman yang merepotkan itu lagi.
 dimas [?dimas_kosong]: Dulu, waktu saya melompat dari jendela asrama, kamu diam saja. Saya tidak marah. Saya cuma jadi terbiasa pergi sendirian.
+dimas [?dimas_sk]: Di Kemuning kamu pernah mencarikan saya satu surat, supaya saya boleh berdiri di ruang sidang itu. Suratnya masih di dompet saya. Yang akan saya katakan malam ini tidak butuh surat.
+dimas [?toga_kajari]: Di Kemuning saya pernah berdiri di tempat yang bukan tempat saya, dan kamu maju memakai toga. Kali ini jangan maju, {nama}. Dengarkan saja.
 dimas [?dimas_diparaf]: Dulu kamu memaraf nama saya di daftar apel. Dua jam, demi Ibu. Sejak malam itu saya percaya semua hal bisa diparaf, asal alasannya cukup sedih.
 narrator: Atap Gedung Bundar berangin. Lampu kota berkedip sampai cakrawala, dan dari sini Monas terlihat seperti korek api yang tegak.
 dimas [?pengawasan_dimas]: Kamu melaporkan log itu. Sebelas akun, termasuk akunmu sendiri. Saya marah dua hari. Hari ketiga saya sadar, saya marah karena akhirnya ada yang memeriksa.

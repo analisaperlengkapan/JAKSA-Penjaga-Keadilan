@@ -532,6 +532,95 @@ you: Aspirasi yang empat ratus, Pak Ketua, atau yang satu?
 bujang [?warga_yakin]: Kalau koperasinya jadi, saya daftar nomor berapa, Pak? (mengelap tangannya sebelum menjabat tanganmu) Wajannya sudah saya buang. Istri saya marah, itu wajan satu-satunya.
 bujang [!warga_yakin]: Besok saya pindah ke hulu yang lain, Pak. (tidak marah, hanya memberi tahu) Di sana katanya airnya masih jernih.
 
+=== 2510 | Jaksa Pinjaman
+@place Kejari Bukit Kemuning · Ruang Kepala Kejaksaan Negeri
+@time Tahun 10 · Bulan ke-9
+@bg office
+@focus Daerah hukum penuntut umum, dan surat yang harus ada sebelum jaksa dari kabupaten lain berdiri di ruang sidang.
+@note Sebelas ton kopi milik koperasi petani lenyap dari gudangnya sendiri. Perkaranya siap disidangkan, tetapi jaksanya tidak cukup. Kejari Waringin meminjamkan satu orang.
+@puzzle Dua Kajari sudah setuju. Masih adakah yang kurang?
+narrator: Pilkada menyedot orang seperti kemarau menyedot sumur. Di papan tulis Seksi Tindak Pidana Umum ada enam nama. Yang di Sentra Gakkumdu tidak boleh diganggu, satu cuti melahirkan, satu dipanggil diklat, satu dirawat karena demam berdarah. Yang tersisa Fadli, dan ia sedang bersin.
+fadli: (melipat saputangannya) Sidang kopi koperasi lusa pagi, Pak. Sebelas ton, seratus sembilan puluh petani, terdakwanya bendahara mereka sendiri. Di hari yang sama saya punya empat sidang lain. Kaki saya cuma dua.
+ningsih: Kejari Waringin bersedia meminjamkan satu jaksa. (membuka buku batiknya) Yang mengangkat tangan cuma satu orang. Katanya tidak perlu dijemput. Ia akan mencari kantor yang Kajarinya paling sering lupa makan.
+narrator @dimas: Ia turun dari bus malam membawa tas toga, kemeja yang kusut di sebelah kiri, dan sekotak martabak yang sudah dingin. Sepuluh tahun lalu kalian naik bus seperti itu berdua, ke Jakarta.
+dimas: Jaksa pinjaman, hadir. (menaruh martabak itu di atas tumpukan disposisi) Anggara, Bu. Pakai a. Saya punya riwayat.
+dimas: (membaca papan nama di mejamu, lama) Kajari. Di bus saya latihan menyebutnya. Masih terdengar seperti orang lain.
+you: Alya siapa yang jaga?
+dimas: Ibunya, neneknya, dan dua tetangga. Dia yang mengatur jadwalnya. (tertawa) Uang perjalanan dinasnya lumayan. Itu separuh alasan saya mengangkat tangan. Separuhnya lagi sedang duduk di kursi bagus itu.
+fadli: Berkasnya lengkap, saksinya siap. (pensil merahnya mengetuk satu baris) Ada satu hal, Pak. Pak Dimas jaksa di Waringin. Ruang sidangnya di sini.
+? {K} Lusa pukul sembilan Dimas berdiri di depan majelis hakim Bukit Kemuning. Surat apa yang harus ia bawa?
+* [3 +dimas_perintah] Surat perintah yang diteken dua Kajari, Waringin dan kamu. Dua tanda tangan sudah lebih dari cukup untuk satu perkara kopi.
+> Suratnya selesai dalam sepuluh menit. Fadli membacanya dua kali. Pensil merahnya berhenti di atas kata "menuntut", tidak mencoret, dan tidak juga pergi.
+! Surat perintah membagi tugas di dalam kantor. KUHAP meminta lebih dari itu: penuntut umum yang menuntut di luar daerah hukumnya harus mendapat keputusan pengangkatan sementara dari Jaksa Agung (Pasal 67 ayat (3) UU 20/2025).
+< you: Saya teken sekarang, Kajari Waringin meneken lewat surat elektronik. Beres sebelum martabaknya habis.
+< fadli: Beres, Pak. (masih memegang pensilnya) Mudah-mudahan.
+* [10 +dimas_sk] Mintakan keputusan pengangkatan sementaranya lewat Kejaksaan Tinggi, khusus untuk perkara ini. Selama belum turun, Fadli yang maju.
+> Keputusan itu turun malam berikutnya: satu nama, satu perkara, satu daerah hukum. Fadli memasukkannya ke map bening dan menaruhnya paling depan, di atas surat dakwaannya sendiri.
+! Penuntut umum yang menuntut di luar daerah hukumnya harus mendapat keputusan pengangkatan sementara dari Jaksa Agung sebagai jaksa di daerah hukum itu (Pasal 67 ayat (3) UU 20/2025). Penandatanganannya didelegasikan kepada para Jaksa Agung Muda dan, untuk perkara tertentu, Kepala Kejaksaan Tinggi. Keputusannya dibuat untuk setiap perkara (Keputusan Jaksa Agung 342/2026).
+< endah @telepon: Pak Kajati baru saja meneken. Saya berdiri di samping mejanya, supaya tidak tertindih proposal. (membacakan nomornya dua kali) Bilang kepada Dimas, jangan dicatat di telapak tangan.
+< dimas: (menyembunyikan tangannya) Bagaimana beliau bisa tahu?
+* [5 +dimas_belakang] Tidak perlu surat kalau ia tidak menuntut. Dimas menyiapkan berkas dan saksi dari belakang, Fadli yang maju, sakit atau sehat.
+> Fadli minum tiga macam obat dan menulis urutan sidangnya di punggung tangan: lima ruangan, satu suara. Dimas menyusun berkasnya sampai pukul dua pagi, dengan pembatas lima warna.
+! Membantu menyiapkan perkara tidak sama dengan menuntut di sidang, jadi jalan ini sah. Tetapi perkaranya kini bergantung pada satu orang yang sedang sakit, padahal undang-undang sudah menyediakan jalan untuk meminjam penuntut umum.
+< dimas: Saya jadi pembisik. Karier saya memang selalu dekat dengan panggung.
+* [1 s-1] Tidak perlu surat apa pun. Jaksa itu satu dan tidak terpisahkan, jadi setiap jaksa boleh menuntut di pengadilan mana pun.
+> Kalimat itu terdengar gagah di ruang kerjamu. Fadli menyalinnya di sudut berkas, lalu menambahkan tanda tanya yang kecil sekali.
+! Satu dan tidak terpisahkan berarti tindakan seorang jaksa dipertanggungjawabkan sebagai tindakan Kejaksaan. Asas itu tidak menghapus batas daerah hukum, yang justru ditegaskan dalam Pasal 67 UU 20/2025.
+< dimas: Saya suka kalimat itu. Kedengarannya seperti saya sudah diangkat di mana-mana.
+@place Kejari Bukit Kemuning · Halaman Depan
+@time Malam sebelum sidang · 21.30
+narrator @dimas: Kalian menghabiskan martabak dingin itu di tangga depan, seperti dulu di tangga asrama. Bedanya, sekarang satpam memberi hormat setiap kali lewat, dan kalian berdua menoleh ke belakang untuk melihat siapa yang dihormati.
+dimas: Pernah kamu hitung, tidak? Kantor pertama sama. Kamar sama. Ruangan sama. (mengelap jarinya ke kertas pembungkus) Sekarang kalau mau pulang cepat, saya harus minta izinmu.
+you: Kamu tidak pernah pulang cepat.
+dimas: Itu dia. (tertawa, sebentar) Tidak apa-apa. Ada orang yang jadi pohon, ada yang kebagian menunjuk. "Itu pohon teman saya." Pekerjaan itu juga harus ada yang mengerjakan.
+@place Pengadilan Negeri Bukit Kemuning · Ruang Sidang
+@time Paginya · 09.00
+narrator: Bangku pengunjung penuh. Petani kopi berangkat dari puncak sebelum subuh, dan dua di antaranya membawa karung kosong bertuliskan nama koperasi, siapa tahu sebelas ton itu dikembalikan hari ini juga. Kamu duduk di baris paling belakang, di antara dua termos.
+narrator @dimas [!dimas_belakang]: Dimas berdiri dan mulai membaca dakwaan. Suaranya lain dari suara yang kamu kenal. Tidak ada lelucon di dalamnya.
+narrator @dimas [?dimas_belakang]: Fadli membaca dakwaan dengan suara yang tinggal separuh. Di halaman keempat suaranya habis sama sekali. Dimas, yang duduk di sebelahnya untuk membalik halaman, berdiri dan meneruskan kalimat itu tanpa berpikir. Ia memang selalu begitu.
+theo: (berdiri; dari balik toganya mengintip dasi bergambar biji kopi) Yang Mulia, sebelum kopinya kita bicarakan, saya ingin berkenalan dulu. Saudara yang sedang membaca dakwaan itu, jaksa di mana?
+dimas: Kejaksaan Negeri Waringin, Pak Theo. Kita sudah kenal.
+theo: Waringin. (kepada majelis, sedih sekali) Semalaman naik bus dari sini, Yang Mulia. Ini Bukit Kemuning. Klien saya bersedia diadili. Ia hanya minta dituntut oleh orang yang memang berwenang menuntutnya.
+hakim: Penuntut umum, ini soal kewenangan. Perkara ini tidak akan maju satu langkah pun sebelum majelis mendapat jawabannya.
+narrator @dimas: Dimas menoleh ke baris paling belakang. Seluruh bangku petani ikut menoleh.
+? {A} Semua orang di ruang sidang memandangmu. Apa yang kamu lakukan?
+* [10 ?dimas_sk +kopi_sah] Mengangguk ke map bening itu. Keputusannya diserahkan kepada majelis, dengan salinan untuk Theo.
+> Theo membacanya sambil berdiri, dari kepala surat sampai stempelnya. Satu nama, satu perkara, satu pengadilan. Ia mencocokkan nomor perkaranya dengan jari, hampir kecewa, lalu duduk. Sidang mundur sebelas menit, dan sesudah itu tidak pernah mundur lagi.
+! Dengan keputusan pengangkatan sementara, jaksa itu menjadi jaksa di daerah hukum tempat penuntutan dilaksanakan, untuk perkara yang disebut di dalamnya (Pasal 67 ayat (3) UU 20/2025; Keputusan Jaksa Agung 342/2026). Kewenangan dibuktikan dengan surat, bukan dengan seragam.
+< dimas: (mengangkat map itu dengan dua tangan) Nomor, tanggal, dan nama saya, Yang Mulia. Dengan a.
+* [5 ?dimas_sk w-1] Menggeleng pelan. Biarkan Theo menghabiskan keberatannya dulu, baru suratnya dikeluarkan di depan semua orang.
+> Theo berbicara dua puluh lima menit tentang daerah hukum, pagar tetangga, dan kerajaan-kerajaan lama. Lalu map itu dibuka. Petani tertawa, dan leher Theo memerah sampai ke biji kopinya. Hakim tidak tertawa. Ia melihat jam.
+! Surat yang menentukan kewenangan ditunjukkan begitu ditanyakan. Menyimpannya demi kejutan membuang waktu sidang dan membuat majelis merasa dipermainkan.
+< theo: (melonggarkan kerah toganya) Saudara membiarkan saya sampai ke Majapahit.
+* [2 ?dimas_sk w-2] Berdiri dan minta majelis menolak keberatan itu sekarang juga. Theo jelas hanya mengulur waktu.
+> Hakim ketua menunggu sampai kamu duduk kembali, dan itu butuh waktu lebih lama daripada yang kamu harapkan. Dimas menyerahkan map itu sendiri, tanpa menunggu isyaratmu lagi.
+! Terdakwa berhak mempersoalkan kewenangan penuntut umum, dan keberatan yang punya dasar hukum dijawab dengan dasar hukum. Orang di bangku pengunjung tidak ikut berbicara, apa pun jabatannya.
+< hakim: Mengulur waktu atau tidak, itu pekerjaan saya yang menilai. Bapak yang di bangku pengunjung, silakan duduk.
+* [9 !dimas_sk s+1 w+1 +kopi_sah +toga_kajari] Akui suratnya belum ada. Minta waktu sepuluh menit, pakai togamu sendiri, dan teruskan sidangnya sebagai jaksa di daerah hukum ini.
+> Togamu berbau kapur barus. Ningsih mengancingkannya dari belakang sambil berjalan. Kamu membaca dari halaman empat, dan pada menit kesepuluh tanganmu ingat lagi cara membalik berkas dengan satu jari. Theo menutup catatannya. Tidak ada yang bisa ia tanyakan tentang alamatmu.
+! Kepala Kejaksaan Negeri adalah jaksa di daerah hukumnya sendiri, jadi ia berwenang menuntut tanpa pengangkatan sementara. Kekurangan yang diakui dan diperbaiki di tempat lebih murah daripada penuntutan yang dipersoalkan sampai putusan.
+< you: Penasihat hukum terdakwa benar, Yang Mulia. Suratnya belum ada, dan itu kesalahan saya, bukan kesalahannya. Saya jaksa di daerah hukum ini. Mohon sepuluh menit.
+* [5 !dimas_sk] Minta sidang ditunda seminggu, sampai keputusan pengangkatan sementaranya keluar.
+> Hakim mengabulkannya. Petani melipat karung kosong mereka dan berjalan kembali ke puncak, empat jam. Minggu depannya yang datang tinggal separuh.
+! Penundaan menjaga keabsahan penuntutan. Yang membayarnya saksi dan korban, yang harus datang dua kali untuk surat yang seharusnya sudah ada.
+< hakim: Seminggu. Dan tolong, Penuntut Umum, suratnya dulu, baru orangnya.
+* [1 !dimas_sk s-1 w-1] Berdiri dan jawab dari tempatmu: jaksa itu satu dan tidak terpisahkan, jadi surat seperti itu hanya formalitas.
+> Hakim ketua bertanya siapa yang berbicara dari bangku pengunjung. Kamu menyebut jabatanmu. Ia mencatatnya, lalu mencatat juga bahwa keberatan penasihat hukum diterima. Perkaranya harus dilimpahkan ulang dari awal. Dua petani itu melipat karungnya tanpa suara.
+! Penuntutan oleh jaksa yang tidak berwenang di daerah hukum itu dapat membuat dakwaannya tidak dapat diterima. Perkaranya masih bisa dilimpahkan lagi, tetapi waktu dan kepercayaan saksi tidak ikut kembali.
+< theo: Formalitas. (menulis kata itu besar-besar di catatannya) Terima kasih, Pak Kajari.
+@place Pengadilan Negeri Bukit Kemuning · Halaman
+@time Sore itu
+narrator @theo [?kopi_sah]: Di halaman, Theo membeli dua bungkus kopi dari petani yang tadi pagi ia lawan. Ia membayar tanpa menawar, lalu meminta notanya.
+theo [?kopi_sah]: Saya dibayar untuk mencari lubang, Pak Kajari. (menunjukkan notanya) Yang ini lubangnya sudah ditambal duluan. Menyebalkan. Kopinya enak.
+theo [!kopi_sah]: Jangan marah kepada saya, Pak Kajari. Saya cuma bertanya alamat. (menutup pintu mobilnya) Di luar negeri orang menyebutnya kehati-hatian. Di sini disebutnya pengacara.
+dimas [?toga_kajari]: Waktu kamu masuk pakai toga itu, saya hampir berdiri dan menyanyikan lagu kebangsaan. (memandangi sepatunya) Saya yang mau berdiri di sana, {nama}. Seharusnya saya juga yang bertanya soal suratnya.
+dimas [?dimas_sk]: Surat itu boleh saya simpan? (sudah memasukkannya ke tas toga) "Diangkat sebagai jaksa di Bukit Kemuning." Selama satu perkara, kita sekantor lagi.
+dimas [!dimas_sk !toga_kajari]: Ada petani yang menjabat tangan saya. Katanya, datang lagi ya, Pak, kalau suratnya sudah ada. (diam sebentar) Ia tidak marah sama sekali. Itu yang berat.
+narrator [?kopi_sah]: Putusannya turun tujuh minggu kemudian. Uang sebelas ton itu ditemukan di sebuah ruko yang belum sempat dicat, dan hakim memerintahkannya kembali kepada koperasi. Dua karung kosong itu, kata Fadli, sekarang dibingkai.
+narrator [!kopi_sah]: Perkaranya baru selesai sesudah musim panen berikutnya. Uang sebelas ton itu kembali separuh. Separuhnya lagi sudah menjadi ruko.
+narrator @dimas: Busnya berangkat pukul tujuh malam. Dimas mengambil kursi dekat jendela dan mengangkat kotak martabak yang kosong, seperti orang mengangkat piala.
+dimas: Lain kali kamu yang saya pinjam!
+
 === 2503 | Amplop Digital
 @place Sentra Gakkumdu · Kantor Bawaslu Bukit Kemuning
 @time Tahun 10 · Bulan ke-10
@@ -842,6 +931,7 @@ narrator [?darmi_ditahan_lama]: Video Mbah Darmi di balik jeruji masih beredar. 
 narrator [?hgu_diperiksa]: Pengukuran ulang tanah selesai. Ladang Sungai Rambai dan Lubuk Tua dikeluarkan dari permohonan HGU. Penyelidikan tindak pidana khusus atas pemanfaatan tanah negara tanpa hak naik ke penyidikan.
 narrator [?cukong_emas]: Pemilik toko solar itu divonis sebagai pemodal tambang Hulu Rambai. Di foto penangkapannya, untuk pertama kali kakinya basah.
 narrator [?warga_yakin]: Koperasi tambang rakyat mendapat wilayahnya sendiri, di luar hutan lindung. Bujang terdaftar nomor tiga. Ia mengirim foto wajan baru, dengan label harga yang belum dilepas.
+narrator [?kopi_sah]: Koperasi kopi mengirim fotokopi buku kasnya, tanpa diminta. Sebelas ton itu tertulis di kolom masuk. Bendaharanya sekarang dua orang, dan di halaman terakhir keduanya saling memaraf.
 narrator [?adat_didengar]: Lubuk Tua berkabar bahwa dari seratus lima puluh pohon, seratus empat puluh delapan hidup. Tetuanya minta maaf untuk yang dua.
 narrator @- [?meja_jumadi]: Di SD Sungai Rambai, kotak suara diletakkan di atas meja buatan Jumadi. Ketua KPPS-nya menulis di berita acara, tanpa diminta siapa pun: meja tidak goyang.
 intan [?intan_sekolah]: Peringkat sebelas, Pak. Dari tiga puluh empat. (menyodorkan rapornya ke meja Ningsih) Bu Ningsih bilang Bapak suka angka yang jujur.

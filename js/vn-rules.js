@@ -148,5 +148,21 @@
     return true;
   }
 
-  window.VN_RULES = { holds: holds, limit: LIMIT, grades: GRADES, grade: grade, tiers: TIERS, quadrant: QUADRANT, cuts: CUTS, danger: danger, adhi: adhi, move: move, apply: apply, enter: enter, fired: fired, firedEndings: FIRED, mark: mark, pickTier: pickTier, debateStart: debateStart, debate: debate, debateWin: DEBATE_WIN };
+  /* ---------- penghargaan ---------- */
+  // Penghargaan dinilai dari satu masa kerja: bab h.from sampai sebelum bab h.at. Semuanya dihitung dari jejak
+  // keputusan, jadi tidak ada yang disimpan, dan hasilnya ikut berubah bila pemain kembali ke keputusan lama.
+  // pos(id) memberi urutan bab. Cerita yang dimulai sesudah h.from tidak ikut dinilai.
+  function honor(h, s, pos) {
+    if ((s.visited || []).indexOf(h.from) === -1) return false;
+    var flags = s.flags || [];
+    function rowAt(id) { return (s.trail || []).filter(function (t) { return pos(t[0]) >= pos(id); })[0]; }
+    var first = rowAt(h.from);
+    if (!first) return false;
+    var last = rowAt(h.at) || [0, 0, 0, s.score, s.maxScore, s.satya, s.wicaksana, s.threat, flags.length];
+    var then = { score: last[3] - first[3], maxScore: last[4] - first[4], satya: last[5], wicaksana: last[6], threat: last[7], flags: flags.slice(0, last[8]), trail: [] };
+    if (then.maxScore <= 0 || !holds(h['if'], then)) return false;
+    return !h.grade || mark(then.score / then.maxScore, then).grade === h.grade;
+  }
+
+  window.VN_RULES = { honor: honor, holds: holds, limit: LIMIT, grades: GRADES, grade: grade, tiers: TIERS, quadrant: QUADRANT, cuts: CUTS, danger: danger, adhi: adhi, move: move, apply: apply, enter: enter, fired: fired, firedEndings: FIRED, mark: mark, pickTier: pickTier, debateStart: debateStart, debate: debate, debateWin: DEBATE_WIN };
 }());
