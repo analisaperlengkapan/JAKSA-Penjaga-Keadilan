@@ -10692,7 +10692,7 @@ window.VN_DATA = {
         "why": "Uang menjelaskan alasannya, bukan apakah kematian itu kebetulan."
        },
        {
-        "img": "piagam",
+        "img": "piagam-ahli",
         "name": "Piagam \"Ahli Spiritual Nasional\"",
         "desc": "Dibingkai, ada capnya.",
         "ok": false,
@@ -10993,7 +10993,7 @@ window.VN_DATA = {
    },
    "echelon": "Jaksa Fungsional Seksi Tindak Pidana Umum · Yuana Wira Jaksa · Kejari Waringin",
    "next": 1608,
-   "fp": "a3a23b5d09",
+   "fp": "a25d4f3563",
    "rules": "9d02cf05ef",
    "logic": "306b586c58"
   },
@@ -22075,7 +22075,7 @@ window.VN_DATA = {
         "why": "Ia berdiri di pintu dan menerima semuanya, sebelum dibagi."
        },
        {
-        "img": "piagam",
+        "img": "piagam-wajar",
         "name": "Piagam opini wajar",
         "desc": "Dipajang di ruang kerjanya.",
         "ok": false,
@@ -22226,7 +22226,7 @@ window.VN_DATA = {
    "caseNote": "Dua puluh sembilan dari tiga puluh anggota DPRD diduga menerima uang. Kalau semuanya ditahan, gedung itu tinggal dihuni Tamrin dan seorang petugas kebersihan.",
    "echelon": "Kepala Seksi Tindak Pidana Khusus · Madya Wira Jaksa · Kejari Tanjung Sela",
    "next": 2301,
-   "fp": "d0027fa28a",
+   "fp": "d05a8fe48e",
    "rules": "7f7ecd3775",
    "logic": "2ad775163b"
   },
@@ -32680,7 +32680,7 @@ window.VN_DATA = {
         "why": "Orang yang tidak tahu apa-apa tidak tergesa-gesa membakar sisanya."
        },
        {
-        "img": "tawas",
+        "img": "nota-tawas",
         "name": "Nota lima kilogram tawas",
         "desc": "Dibeli tunai oleh orang bertopi.",
         "ok": false,
@@ -32936,7 +32936,7 @@ window.VN_DATA = {
    },
    "echelon": "Asisten Tindak Pidana Khusus · Adi Wira Jaksa · Kejati Nusa Karya",
    "next": 3706,
-   "fp": "9b36e38bb5",
+   "fp": "90039211e6",
    "rules": "b771d6f527",
    "logic": "bcb0973723"
   },
@@ -34011,7 +34011,7 @@ window.VN_DATA = {
         "why": "Menarik, tetapi penulisnya tidak dikenal dan tanggalnya berbeda. Keluhan pelayanan bukan bukti klaim palsu."
        },
        {
-        "img": "piagam",
+        "img": "piagam-rs",
         "name": "Piagam \"Rumah Sakit Ramah Pasien\"",
         "desc": "Diberikan tahun lalu oleh sebuah majalah.",
         "ok": false,
@@ -34125,7 +34125,7 @@ window.VN_DATA = {
    "caseNote": "RS Sehat Medika menagih jaminan kesehatan nasional untuk 212 operasi katarak dalam satu hari. Rumah sakit itu punya dua kamar operasi dan satu dokter mata.",
    "echelon": "Asisten Tindak Pidana Khusus · Nindya Wira Jaksa · Kejati Nusa Karya",
    "next": 3204,
-   "fp": "9854fdb380",
+   "fp": "ca20fc692e",
    "rules": "ee6445c0a2",
    "logic": "e7a4aec8dd"
   },
@@ -47664,7 +47664,7 @@ window.VN_DATA = {
       "title": "Harga \"tanah\" itu tidak masuk akal, dan siapa pun bisa memeriksanya tanpa membuka materi penyidikan.",
       "items": [
        {
-        "img": "peta-dunia",
+        "img": "impor-nikel",
         "name": "Statistik impor negara pembeli",
         "desc": "Terbit setiap tahun. Barangnya tercatat sebagai bijih nikel.",
         "ok": true,
@@ -48052,7 +48052,7 @@ window.VN_DATA = {
    },
    "echelon": "Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus · Madya Pati Jaksa · Kejaksaan Agung",
    "next": 4306,
-   "fp": "81e92ad2e7",
+   "fp": "04ecbea6b6",
    "rules": "cb6d201b06",
    "logic": "311689e2cf"
   },
@@ -48469,7 +48469,7 @@ window.VN_DATA = {
         "why": "Uangnya sendiri turun dari perahu sebelas hari sebelum badainya datang."
        },
        {
-        "img": "koper",
+        "img": "izin-tinggal",
         "name": "Koper di lemari kantornya",
         "desc": "Surat izin tinggal di luar negeri, terbit sebulan sebelumnya.",
         "ok": true,
@@ -48947,7 +48947,7 @@ window.VN_DATA = {
    },
    "echelon": "Pelaksana Tugas Jaksa Agung Muda Tindak Pidana Khusus · Madya Pati Jaksa · Kejaksaan Agung",
    "next": 4304,
-   "fp": "33e8f96c8b",
+   "fp": "65c34b500f",
    "rules": "20d0cc64da",
    "logic": "c06e66ddc6"
   },
@@ -58364,7 +58364,7 @@ window.VN_DATA = {
         "why": "Hakim menghitung ulang angka jaksa dan menjelaskan alasannya. Itulah kemandirian yang bisa dibaca halaman demi halaman."
        },
        {
-        "img": "piagam",
+        "img": "piagam-dunia",
         "name": "Penghargaan untuk Kejaksaan",
         "desc": "Diberikan lembaga antikorupsi dunia.",
         "ok": false,
@@ -58378,7 +58378,7 @@ window.VN_DATA = {
         "why": "Presiden yang berkata bahwa hakimnya merdeka adalah kalimat yang ada di setiap negara, termasuk yang hakimnya tidak merdeka."
        },
        {
-        "img": "grafik",
+        "img": "survei-percaya",
         "name": "Survei kepercayaan publik",
         "desc": "Naik sebelas persen dalam tiga tahun.",
         "ok": false,
@@ -58892,7 +58892,7 @@ window.VN_DATA = {
    },
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 6104,
-   "fp": "2425e81d38",
+   "fp": "46ab50d042",
    "rules": "99b651ef52",
    "logic": "d467a71e4d"
   },
@@ -60153,7 +60153,7 @@ window.VN_DATA = {
         "why": "Menarik untuk penyidikan. Di meja ini, jam tangan hanya jam tangan."
        },
        {
-        "img": "grafik-turun",
+        "img": "rugi-kabel",
         "name": "Kerugian ekonomi sejak kabel disadap",
         "desc": "Ditaksir oleh empat kementerian.",
         "ok": false,
@@ -60473,7 +60473,7 @@ window.VN_DATA = {
    },
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 6205,
-   "fp": "8b29c52819",
+   "fp": "f62931672c",
    "rules": "1becc32c33",
    "logic": "d4709245a8"
   },
@@ -63533,7 +63533,7 @@ window.VN_DATA = {
       "title": "Yang dituduhkan: menyuap anggota DPD supaya memilih seorang ketua. Cari bukti tentang uangnya dan penerimanya.",
       "items": [
        {
-        "img": "koper",
+        "img": "koper-uang",
         "name": "Koper Sarah Waromi",
         "desc": "Tiga miliar rupiah beserta kuitansinya. Nomor seri uangnya cocok dengan penarikan dari rekening Wijoyo.",
         "ok": true,
@@ -63985,7 +63985,7 @@ window.VN_DATA = {
    "puzzle": "Seribu dua ratus nama, lima baris contoh. Satu baris melanggar syaratnya sendiri.",
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 6303,
-   "fp": "34c14e9a9d",
+   "fp": "6a0dbf7cd5",
    "rules": "cf220592be",
    "logic": "e734fa3472"
   },
@@ -70597,7 +70597,7 @@ window.VN_DATA = {
         "why": "Ini persis jenis janji yang baru saja ia tolak."
        },
        {
-        "img": "grafik",
+        "img": "perkara-selesai",
         "name": "Angka perkara yang diselesaikan",
         "desc": "Naik dua puluh persen.",
         "ok": false,
@@ -70973,7 +70973,7 @@ window.VN_DATA = {
    },
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 7307,
-   "fp": "4b6604f656",
+   "fp": "9cce57451f",
    "rules": "dd37b2d1b5",
    "logic": "768d8398ae"
   },
@@ -72277,7 +72277,7 @@ window.VN_DATA = {
         "why": "Itu daftar milik Varga. Sebagian dari mereka memang bersalah."
        },
        {
-        "img": "grafik",
+        "img": "tuntutan-dikabulkan",
         "name": "Angka keberhasilan jaksa Indonesia",
         "desc": "Sembilan puluh enam persen tuntutan dikabulkan.",
         "ok": false,
@@ -72562,7 +72562,7 @@ window.VN_DATA = {
    },
    "echelon": "Jaksa Agung Republik Indonesia · Adhyaksa Utama · Kejaksaan Agung",
    "next": 7402,
-   "fp": "74c2ff59fc",
+   "fp": "d29015ec49",
    "rules": "520eae8873",
    "logic": "e3a141db91"
   },

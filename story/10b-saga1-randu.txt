@@ -438,7 +438,7 @@ randu: Tehnya juga teh biasa. Kalau sesudah itu ada yang dipanggil, ya, karena m
 = cangkul | Lubang yang digali hari Selasa | Yuli datang hari Kamis. | ya | Orang yang hanya menemani tidak menggali lubang dua hari sebelumnya.
 = kafan | Kain putih dua puluh meter | Disimpan di lemari sejak lama. | tidak | Ini menimbulkan rasa ngeri, tetapi tidak menunjukkan apa yang ia tahu malam itu.
 = uang | Uang para korban | Rp400 juta lebih dalam sebelas tahun. | tidak | Uang menjelaskan alasannya, bukan apakah kematian itu kebetulan.
-= piagam | Piagam "Ahli Spiritual Nasional" | Dibingkai, ada capnya. | tidak | Piagam itu hanya membuktikan ada orang yang menjual piagam.
+= piagam-ahli | Piagam "Ahli Spiritual Nasional" | Dibingkai, ada capnya. | tidak | Piagam itu hanya membuktikan ada orang yang menjual piagam.
 ~ Kebetulan tidak bisa memilih gelas, dan tidak bisa mencangkul lebih dulu.
 * [10] Gelasnya dibedakan, dan lubangnya mendahului tamunya.
 > "Dua hari," ulang ketua majelis, menulis. Mbah Randu melihat cangkulnya di meja barang bukti dengan kangen.

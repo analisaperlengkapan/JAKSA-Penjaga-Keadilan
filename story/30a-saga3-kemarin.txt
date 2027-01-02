@@ -230,7 +230,7 @@ panji: Izin itu saya teken, benar. Direktur saya minta masuk malam karena takut 
 # Orang yang meneken tanpa membaca tidak mengubah isinya.
 = izin-dicoret | Konsep izin yang dicoret | Semula tertulis "petugas: Dir. Narkoba". Dicoret tangan, diganti "petugas: pembawa surat". Tintanya sama dengan parafnya. | ya | Ia membaca, menimbang, dan menghapus nama. Itu kebalikan dari formalitas.
 = jadwal-musnah | Jadwal pemusnahan | Dimajukan dua minggu atas perintah lisan Kapolda, sehari sesudah izin itu dipakai. | ya | Orang yang tidak tahu apa-apa tidak tergesa-gesa membakar sisanya.
-= tawas | Nota lima kilogram tawas | Dibeli tunai oleh orang bertopi. | tidak | Ada yang membelinya. Nota ini tidak tahu siapa yang menyuruh.
+= nota-tawas | Nota lima kilogram tawas | Dibeli tunai oleh orang bertopi. | tidak | Ada yang membelinya. Nota ini tidak tahu siapa yang menyuruh.
 = karangan | Karangan bunga Kapolda | "Selamat atas pengungkapan perkara." | tidak | Mengirim bunga itu sopan. Hanya terasa janggal.
 = ponsel-jadul | Pesan "Kalian sudah makan?" | Dikirim pada malam penggalian. | tidak | Mengerikan, tetapi belum bisa dibuktikan siapa pengirimnya.
 ~ Cari bukti bahwa ia membaca kertasnya, dan bukti bahwa ia bertindak sesudahnya.

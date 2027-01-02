@@ -242,9 +242,9 @@ ashdown: Daftar yang rapi. Tetapi siapa yang membuatnya? Jaksa Tuan menuntut, la
 # Pengadilan Indonesia memutus sendiri, termasuk ketika putusannya tidak disukai jaksa.
 = putusan-lama | Putusan yang membebaskan terdakwa kami | Korporasi nikel juga, dua tahun lalu. Kejaksaan kalah sampai kasasi. | ya | Pengadilan yang pernah mengalahkanmu dalam perkara sejenis adalah jawaban yang paling langsung.
 = palu | Putusan yang memotong tuntutan kami | Uang pengganti yang kami minta dikurangi sepertiganya. | ya | Hakim menghitung ulang angka jaksa dan menjelaskan alasannya. Itulah kemandirian yang bisa dibaca halaman demi halaman.
-= piagam | Penghargaan untuk Kejaksaan | Diberikan lembaga antikorupsi dunia. | tidak | Penghargaan menunjukkan kamu disukai. Yang ditanyakan adalah apakah kamu pernah dikalahkan.
+= piagam-dunia | Penghargaan untuk Kejaksaan | Diberikan lembaga antikorupsi dunia. | tidak | Penghargaan menunjukkan kamu disukai. Yang ditanyakan adalah apakah kamu pernah dikalahkan.
 = mikrofon | Pidato Presiden | "Pengadilan kita merdeka sepenuhnya." | tidak | Presiden yang berkata bahwa hakimnya merdeka adalah kalimat yang ada di setiap negara, termasuk yang hakimnya tidak merdeka.
-= grafik | Survei kepercayaan publik | Naik sebelas persen dalam tiga tahun. | tidak | Majelis tidak bertanya apakah rakyat percaya. Majelis bertanya apakah hakimnya berani.
+= survei-percaya | Survei kepercayaan publik | Naik sebelas persen dalam tiga tahun. | tidak | Majelis tidak bertanya apakah rakyat percaya. Majelis bertanya apakah hakimnya berani.
 ~ Kemandirian paling jelas terlihat dari kekalahan pihak yang kuat.
 ~ siasat: Meragukan wasitnya | Kalau pengadilannya bisa dibuat tampak patuh, dua puluh peti putusan di belakangmu tidak lagi berharga.
 * [10] Dua kekalahan kejaksaan.
@@ -630,7 +630,7 @@ marsh: Mari kita kembali ke kemanusiaan. Mereka peneliti kelautan. Terumbu karan
 = kontrak-karang-polos | Kontrak sewa kapal | Kolom muatan: "perangkat jaringan". Kolom contoh karang: kosong. | ya | Kontraknya sendiri menyebut apa yang dibawa. Peneliti karang yang tidak membawa pulang karang perlu penjelasan.
 = kapal-riset | Foto lambung Aster Grey | Putih bersih, tanpa satu goresan pun. | tidak | Kapal yang bersih mencurigakan, tetapi lambung bersih bukan pelanggaran.
 = jam-tangan | Jam dengan dua zona waktu | Yang kedua waktu Saint Corvin. | tidak | Menarik untuk penyidikan. Di meja ini, jam tangan hanya jam tangan.
-= grafik-turun | Kerugian ekonomi sejak kabel disadap | Ditaksir oleh empat kementerian. | tidak | Itu akibatnya, dan masih taksiran. Marsh sedang membantah perbuatannya.
+= rugi-kabel | Kerugian ekonomi sejak kabel disadap | Ditaksir oleh empat kementerian. | tidak | Itu akibatnya, dan masih taksiran. Marsh sedang membantah perbuatannya.
 ~ Jawab dua hal: di mana kapal itu diam, dan apa yang dibawanya.
 ~ siasat: Nama yang terhormat | Lembaganya mungkin memang tua dan terhormat. Yang sedang dibicarakan adalah satu kapal, pada satu pagi.
 * [10 +b_kolom_karang] Tempatnya, dan muatannya.

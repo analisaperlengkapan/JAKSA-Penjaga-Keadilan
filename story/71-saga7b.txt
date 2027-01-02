@@ -352,7 +352,7 @@ nadia: Kalau begitu saya butuh sesuatu yang bisa dipegang. Pembaca saya sudah ke
 = daftar-kalah | Daftar perkara yang kami kalah | Lengkap dengan alasan hakim, termasuk dua perkaramu sendiri. | ya | Lembaga yang menyimpan catatan kekalahannya bisa diperiksa oleh siapa saja.
 = karangan | Dukungan dari masyarakat | Dua ratus karangan bunga minggu ini. | tidak | Karangan bunga menunjukkan siapa yang mampu membeli bunga.
 = podium | Pidato di hari jadi lembaga | "Kami bersih, dan akan selalu bersih." | tidak | Ini persis jenis janji yang baru saja ia tolak.
-= grafik | Angka perkara yang diselesaikan | Naik dua puluh persen. | tidak | Banyaknya pekerjaan tidak menjawab apakah lembaganya berani melihat ke dalam.
+= perkara-selesai | Angka perkara yang diselesaikan | Naik dua puluh persen. | tidak | Banyaknya pekerjaan tidak menjawab apakah lembaganya berani melihat ke dalam.
 ~ Cari dokumen yang sebenarnya lebih nyaman disimpan di laci.
 ~ ujian: Bukti yang merugikan pembawanya | Dokumen yang memujimu tidak akan dipercaya siapa pun di lobi ini. Yang dipercaya adalah yang membuatmu sedikit malu.
 * [10] Dua daftar yang tidak ingin dibaca lembaga mana pun.

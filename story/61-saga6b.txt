@@ -195,7 +195,7 @@ rizal: Baik, lupakan uangnya. Empat bulan sidang, dan apa hasilnya? Tidak ada. T
 ?db 2 [Empat bulan tanpa hasil] Ia berkata tidak ada yang terbukti di sidang. Dua bukti mana yang kamu tunjukkan kepada Presiden?
 ~ siasat: Mendahului hakim | Ia meramalkan putusan supaya putusannya tidak diperlukan. Tunjukkan apa yang sudah didengar hakim, bukan apa yang dipikirkan orang.
 # Yang dituduhkan: menyuap anggota DPD supaya memilih seorang ketua. Cari bukti tentang uangnya dan penerimanya.
-= koper | Koper Sarah Waromi | Tiga miliar rupiah beserta kuitansinya. Nomor seri uangnya cocok dengan penarikan dari rekening Wijoyo. | ya | Penerimanya bersaksi, uangnya masih utuh, dan asalnya terlacak.
+= koper-uang | Koper Sarah Waromi | Tiga miliar rupiah beserta kuitansinya. Nomor seri uangnya cocok dengan penarikan dari rekening Wijoyo. | ya | Penerimanya bersaksi, uangnya masih utuh, dan asalnya terlacak.
 = kas-partai-polos | Buku bendahara partai | Empat puluh satu baris, satu baris untuk setiap anggota. Di setiap baris ada paraf yang sama: W.H. | ya | Ini menunjukkan perintahnya, dan bahwa Sarah bukan satu-satunya.
 = tagihan-makan | Tagihan makan malam | Dibayar Wijoyo, empat juta di antaranya untuk bunga. | tidak | Ini tentang siapa yang mentraktir. Yang didakwakan adalah suap di Senayan.
 = survei-koran | Hasil jajak pendapat | Tujuh dari sepuluh orang ingin sidangnya diteruskan. | tidak | Perkara tidak diputus oleh jajak pendapat, termasuk ketika hasilnya menyenangkan.

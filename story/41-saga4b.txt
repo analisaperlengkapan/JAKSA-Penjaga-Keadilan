@@ -272,7 +272,7 @@ rizal: Saya bacakan, ya. Yang diekspor Wiratama itu tanah urug! Tanah, Saudara P
 rizal: Termahal di dunia, katanya! Dari mana angkanya? Dari berkas rahasia Saudara? Kalau rahasia, jangan dipamerkan. Kalau tidak rahasia, buka semuanya di sini, sekarang!
 ?db 2 [Yang boleh dibuka] Ada lima dokumen di mapmu. Dua mana yang boleh kamu buka di rapat terbuka?
 # Harga "tanah" itu tidak masuk akal, dan siapa pun bisa memeriksanya tanpa membuka materi penyidikan.
-= peta-dunia | Statistik impor negara pembeli | Terbit setiap tahun. Barangnya tercatat sebagai bijih nikel. | ya | Dokumen terbuka milik negara lain. Di pelabuhan yang satu namanya tanah, di pelabuhan seberang namanya nikel.
+= impor-nikel | Statistik impor negara pembeli | Terbit setiap tahun. Barangnya tercatat sebagai bijih nikel. | ya | Dokumen terbuka milik negara lain. Di pelabuhan yang satu namanya tanah, di pelabuhan seberang namanya nikel.
 = laporan-wiratama | Laporan tahunan Wiratama | Diumumkan di bursa. Ada satu baris "penjualan material urukan". | ya | Perusahaan itu sendiri yang mengumumkan jumlah dan harganya kepada para pemegang saham.
 = bijih | Hasil laboratorium muatan kapal | Kadar nikelnya satu koma delapan persen. | tidak | Ini bukti paling kuat yang kamu punya, dan justru karena itu tempatnya di persidangan.
 = buku-teddy | Buku catatan Teddy | Nama, tanggal, dan jumlah. | tidak | Isinya belum diuji. Membukanya di sini sama dengan menghukum orang lewat televisi.
@@ -454,7 +454,7 @@ restu: (menyilangkan kaki ke arah sebaliknya) Yang penting tidak ada yang bisa m
 ?db 2 [Tidak ada yang menduga] Restu berkata kejatuhan itu tidak bisa diduga. Dua temuan mana yang menunjukkan ia sudah menduganya?
 # Restu sudah tahu harganya akan jatuh, dan menyelamatkan dirinya lebih dulu.
 = jual-duluan | Rekening pribadinya | Semua saham yang sama ia jual sebelas hari sebelum harganya jatuh. | ya | Uangnya sendiri turun dari perahu sebelas hari sebelum badainya datang.
-= koper | Koper di lemari kantornya | Surat izin tinggal di luar negeri, terbit sebulan sebelumnya. | ya | Orang yang tidak menduga apa-apa tidak mengurus izin tinggal untuk seluruh keluarganya.
+= izin-tinggal | Koper di lemari kantornya | Surat izin tinggal di luar negeri, terbit sebulan sebelumnya. | ya | Orang yang tidak menduga apa-apa tidak mengurus izin tinggal untuk seluruh keluarganya.
 = grafik-turun | Grafik kejatuhannya | Tujuh bulan, turun terus. | tidak | Grafik itu menunjukkan apa yang terjadi, bukan siapa yang sudah tahu.
 = jam-tangan | Jam tangannya | Dibeli tunai, tiga tahun lalu. | tidak | Itu kemewahan lama. Ia kaya sebelum jatuh, dan tidak membantahnya.
 = polis-guru-polos | Polis Bu Ratih | Iuran terakhirnya dibayar dua hari sebelum gagal bayar. | tidak | Ini menunjukkan korbannya tidak tahu. Yang dicari: siapa yang tahu.

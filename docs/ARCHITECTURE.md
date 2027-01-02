@@ -195,7 +195,8 @@ berkas gambar:
   pakaian sesudah berhenti dan ditahan, per akta);
 - `plate(file)` memberi letak papan nama kosong pada potret protagonis; mesin
   menulis nama pemain di sana dengan huruf kapital;
-- `clue(id)` memilih foto bukti; setiap bukti punya foto sendiri;
+- `clue(id)` memilih foto bukti; setiap bukti punya foto sendiri, dan tulisan di fotonya
+  mengikuti uraian buktinya;
 - `NODE_FACE` menghubungkan simpul pohon perkara dengan tokoh.
 
 Ukuran baku: potret 640×800 dengan wajah selebar kira-kira 205 piksel di posisi
